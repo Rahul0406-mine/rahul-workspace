@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Slide 3 v2 — zone grid</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream: #F2EFE9;
+    --ink: #1F1D1A;
+    --muted: #55524C;
+    --orange: #E8622C;
+    --violet: #7C5CE0;
+    --green: #4C9A45;
+    --panel-dark: #161616;
+    --panel-light: #FAF7F2;
+    --border: #E3DDD2;
+  }
+
+  html, body { width: 1080px; height: 1350px; }
+
+  body {
+    background: var(--cream);
+    font-family: "Segoe UI Variable Text", "Segoe UI", Inter, Arial, sans-serif;
+    color: var(--ink);
+    padding: 64px 72px;
+    display: grid;
+    grid-template-rows: auto 1fr auto auto; /* Z1 / Z2 / Z3 / Z4 */
+    row-gap: 44px;
+  }
+
+  /* ---------- Z1: header strip — badge + section tagline ---------- */
+  .z1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .badge {
+    background: var(--orange);
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 10px 22px;
+    border-radius: 12px;
+  }
+  .z1 .sep { width: 1px; height: 30px; background: #C9C2B4; }
+  .z1 .tagline {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: var(--muted);
+  }
+
+  /* ---------- Z2: content block — 2 columns ---------- */
+  .z2 {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    column-gap: 48px;
+    align-items: center;
+  }
+
+  h1 {
+    font-family: "Segoe UI Variable Display", "Segoe UI", Inter, Arial, sans-serif;
+    font-size: 96px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.06;
+    margin-bottom: 18px;
+  }
+  h1 .accent { color: var(--orange); }
+
+  .lede { font-size: 31px; line-height: 1.5; color: var(--muted); margin-bottom: 34px; }
+  .lede b { color: var(--ink); font-weight: 650; }
+
+  .fact-rows { display: flex; flex-direction: column; }
+  .fact {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 24px 0;
+  }
+  .fact + .fact { border-top: 1px dashed var(--border); }
+  .chip {
+    flex: none;
+    width: 58px; height: 58px;
+    border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .chip.orange { background: #F8E7DC; }
+  .chip.violet { background: #ECE7F9; }
+  .chip.green  { background: #E4EFE1; }
+  .fact .txt { font-size: 28px; line-height: 1.4; color: var(--ink); }
+  .fact .txt .hl-o { color: var(--orange); font-weight: 650; }
+  .fact .txt .hl-v { color: var(--violet); font-weight: 650; }
+
+  .character {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    position: relative;
+  }
+  .character .shadow {
+    position: absolute; bottom: 2px; left: 50%;
+    transform: translateX(-50%);
+    width: 250px; height: 24px;
+    background: rgba(30, 25, 15, .10);
+    border-radius: 50%;
+  }
+
+  /* ---------- Z3: evidence strip — terminal ---------- */
+  .z3 .terminal {
+    background: var(--panel-dark);
+    border-radius: 22px;
+    box-shadow: 0 16px 36px rgba(26, 22, 15, .16);
+    overflow: hidden;
+  }
+  .terminal-bar {
+    display: flex; gap: 11px;
+    padding: 17px 22px;
+    border-bottom: 1px solid #262626;
+  }
+  .dot { width: 14px; height: 14px; border-radius: 50%; }
+  .dot.r { background: #ff5f57; } .dot.y { background: #febc2e; } .dot.g { background: #28c840; }
+  .terminal-body { padding: 28px 36px 32px; font-family: "Cascadia Mono", Consolas, monospace; }
+  .cmd { font-size: 31px; color: #E8E6E1; font-weight: 400; }
+  .cmd .prompt { color: var(--orange); }
+  .cmd .verb { color: #7CE38B; }
+  .cmd .caret { display: inline-block; width: 16px; height: 34px; background: #7CE38B; vertical-align: -5px; margin-left: 9px; }
+  .faint { margin-top: 24px; display: flex; flex-direction: column; gap: 13px; }
+  .faint span { height: 11px; border-radius: 6px; background: #2B2B29; display: block; }
+
+  /* ---------- Z4: takeaway bar ---------- */
+  .z4 {
+    background: var(--panel-light);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 26px 36px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 30px;
+    font-weight: 500;
+  }
+  .z4 .accent { color: var(--orange); font-weight: 700; }
+
+  svg.icon { display: block; }
+</style>
+</head>
+<body>
+
+  <!-- Z1 -->
+  <div class="z1">
+    <div class="badge">STEP 01</div>
+    <div class="sep"></div>
+    <div class="tagline">THE SETUP</div>
+  </div>
+
+  <!-- Z2 -->
+  <div class="z2">
+    <div class="left">
+      <h1>Give it a<br><span class="accent">folder</span>.</h1>
+      <p class="lede"><b>One folder. Markdown files.</b><br>That's the whole database.</p>
+
+      <div class="fact-rows">
+        <div class="fact">
+          <div class="chip orange">
+            <svg class="icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#E8622C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg>
+          </div>
+          <div class="txt">Create it <span class="hl-o">once</span> — it lives with your project.</div>
+        </div>
+        <div class="fact">
+          <div class="chip violet">
+            <svg class="icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7C5CE0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M15 2v5h5"/><path d="M9 13h6"/><path d="M9 17h3"/></svg>
+          </div>
+          <div class="txt">Plain <span class="hl-v">markdown</span> — readable by you and Claude.</div>
+        </div>
+        <div class="fact">
+          <div class="chip green">
+            <svg class="icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#4C9A45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.8 10A10 10 0 1 1 17 3.34"/><path d="m9 11 3 3L22 4"/></svg>
+          </div>
+          <div class="txt">No database. No plugins. <span class="hl-o">Done.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="character">
+      <div class="shadow"></div>
+      <!-- pixel crab, larger, cleaner: cup + laptop separated -->
+      <svg width="380" height="300" viewBox="0 0 30 24" shape-rendering="crispEdges">
+        <rect x="3" y="2" width="1" height="1" fill="#CFC8BB"/>
+        <rect x="4" y="1" width="1" height="1" fill="#DDD6C9"/>
+        <rect x="3" y="4" width="1" height="1" fill="#DDD6C9"/>
+        <rect x="2" y="6" width="5" height="1" fill="#6B4A2F"/>
+        <rect x="2" y="7" width="5" height="3" fill="#F5E9D6"/>
+        <rect x="7" y="7" width="1" height="2" fill="#F5E9D6"/>
+        <rect x="3" y="10" width="3" height="1" fill="#E8622C"/>
+        <rect x="4" y="11" width="2" height="2" fill="#E8622C"/>
+        <rect x="8" y="7" width="14" height="1" fill="#E8622C"/>
+        <rect x="7" y="8" width="16" height="10" fill="#E8622C"/>
+        <rect x="8" y="18" width="14" height="1" fill="#E8622C"/>
+        <rect x="10" y="11" width="1" height="1" fill="#1A1A1A"/>
+        <rect x="11" y="12" width="1" height="1" fill="#1A1A1A"/>
+        <rect x="12" y="11" width="1" height="1" fill="#1A1A1A"/>
+        <rect x="17" y="11" width="1" height="1" fill="#1A1A1A"/>
+        <rect x="18" y="12" width="1" height="1" fill="#1A1A1A"/>
+        <rect x="19" y="11" width="1" height="1" fill="#1A1A1A"/>
+        <rect x="9" y="14" width="2" height="1" fill="#F0956B"/>
+        <rect x="19" y="14" width="2" height="1" fill="#F0956B"/>
+        <rect x="9" y="19" width="2" height="3" fill="#E8622C"/>
+        <rect x="14" y="19" width="2" height="3" fill="#E8622C"/>
+        <rect x="19" y="19" width="2" height="3" fill="#E8622C"/>
+        <rect x="24" y="12" width="6" height="5" fill="#161616"/>
+        <rect x="25" y="13" width="4" height="2" fill="#2A2A2A"/>
+        <rect x="25" y="13" width="1" height="1" fill="#7CE38B"/>
+        <rect x="27" y="14" width="1" height="1" fill="#7CE38B"/>
+        <rect x="23" y="17" width="7" height="2" fill="#161616"/>
+        <rect x="22" y="15" width="2" height="2" fill="#E8622C"/>
+        <rect x="27" y="6" width="1" height="1" fill="#F2B234"/>
+        <rect x="29" y="8" width="1" height="1" fill="#F2B234"/>
+        <rect x="28" y="9" width="1" height="1" fill="#E8622C"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Z3 -->
+  <div class="z3">
+    <div class="terminal">
+      <div class="terminal-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></div>
+      <div class="terminal-body">
+        <div class="cmd"><span class="prompt">$</span> <span class="verb">mkdir</span> memory<span class="caret"></span></div>
+        <div class="faint">
+          <span style="width:58%"></span>
+          <span style="width:41%"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Z4 -->
+  <div class="z4">
+    <svg class="icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E8622C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2"/><path d="M12 19v2"/><path d="M3 12h2"/><path d="M19 12h2"/><path d="M12 8l1.2 2.8L16 12l-2.8 1.2L12 16l-1.2-2.8L8 12l2.8-1.2Z"/></svg>
+    <div>One command. <span class="accent">Permanent</span> memory.</div>
+  </div>
+
+</body>
+</html>

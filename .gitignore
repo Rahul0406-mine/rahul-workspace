@@ -1,0 +1,21 @@
+# Secrets: never staged, never pushed
+.env
+.env.*
+!.env.example
+.mcp.json
+*.pem
+*.key
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json
+.claude/worktrees/
+
+# Off-limits per standing rules: local archive, never staged, never pushed
+Old/
+
+# Build and cache output
+node_modules/
+dist/
+.wrangler/
+.DS_Store
+Thumbs.db

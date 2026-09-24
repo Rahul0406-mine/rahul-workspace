@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Handwritten note demo</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --paper: #FBF8F0;
+    --rule: #BFD3E6;      /* blue ruled lines */
+    --margin: #E8A0A0;    /* red margin line */
+    --ink: #2B3A55;       /* ballpoint blue-black */
+    --pencil: #6A6459;
+    --redpen: #C4402F;
+    --line: 58px;         /* rule spacing; text baselines snap to this */
+  }
+
+  html, body { width: 1080px; height: 1350px; }
+
+  body {
+    background: var(--paper);
+    position: relative;
+    overflow: hidden;
+    font-family: "Ink Free", "Segoe Print", "Comic Sans MS", cursive;
+    color: var(--ink);
+  }
+
+  /* ruled lines drawn as exact SVG lines (see .rules) so text
+     baselines can be phase-locked to them */
+  .rules { position: absolute; inset: 0; }
+
+  /* red margin line */
+  .margin-line {
+    position: absolute;
+    top: 0; bottom: 0;
+    left: 120px;
+    width: 2px;
+    background: var(--margin);
+  }
+
+  /* hole punches */
+  .hole {
+    position: absolute;
+    left: 44px;
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    background: #EEEAE0;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,.18), inset 0 -1px 2px rgba(255,255,255,.8);
+  }
+
+  /* paper grain */
+  .grain {
+    position: absolute;
+    inset: 0;
+    opacity: .5;
+    pointer-events: none;
+  }
+
+  .content {
+    position: absolute;
+    left: 160px;
+    right: 80px;
+    top: 116px;
+    line-height: var(--line);
+  }
+
+  .title {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: calc(var(--line) * 2);
+    transform: rotate(-.6deg);
+  }
+
+  .note { font-size: 34px; }
+  .note b { font-weight: 700; }
+
+  .num { color: var(--redpen); font-weight: 700; }
+
+  .highlight {
+    background: linear-gradient(104deg,
+      rgba(255, 225, 90, 0) 2%,
+      rgba(255, 225, 90, .65) 6%,
+      rgba(255, 225, 90, .6) 94%,
+      rgba(255, 225, 90, 0) 98%);
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+
+  .pencil { color: var(--pencil); font-size: 30px; }
+
+  .circled { position: relative; white-space: nowrap; }
+  .circled svg {
+    position: absolute;
+    left: -14px; top: -12px;
+    width: calc(100% + 28px);
+    height: calc(100% + 22px);
+    overflow: visible;
+  }
+
+  /* margin scribble */
+  .margin-note {
+    position: absolute;
+    left: 14px;
+    top: 700px;
+    width: 130px;
+    font-size: 26px;
+    line-height: 1.2;
+    color: var(--redpen);
+    transform: rotate(-7deg);
+  }
+
+  .sketch { margin-top: 6px; }
+
+  .footer-doodle {
+    position: absolute;
+    right: 90px;
+    bottom: 60px;
+    transform: rotate(3deg);
+  }
+
+  /* coffee stain */
+  .stain {
+    position: absolute;
+    right: 120px;
+    top: 150px;
+    width: 150px; height: 140px;
+    border-radius: 50% 46% 52% 48%;
+    border: 10px solid rgba(150, 106, 54, .12);
+    filter: blur(1px);
+    transform: rotate(14deg);
+  }
+  .stain::after {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border-radius: 50%;
+    border: 3px solid rgba(150, 106, 54, .08);
+  }
+</style>
+</head>
+<body>
+
+  <svg class="rules" width="1080" height="1350">
+    <defs>
+      <pattern id="ruleLines" width="1080" height="58" patternUnits="userSpaceOnUse"
+               patternTransform="translate(0,100)">
+        <line x1="0" y1="57.5" x2="1080" y2="57.5" stroke="#BFD3E6" stroke-width="1.6"/>
+      </pattern>
+    </defs>
+    <!-- rules start below the header area, phase-locked to text baselines -->
+    <rect x="0" y="120" width="1080" height="1230" fill="url(#ruleLines)"/>
+  </svg>
+
+  <svg class="grain" width="1080" height="1350">
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/>
+      <feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.52  0 0 0 0 0.46  0 0 0 0.045 0"/>
+    </filter>
+    <rect width="1080" height="1350" filter="url(#paper)"/>
+  </svg>
+
+  <div class="margin-line"></div>
+  <div class="hole" style="top: 160px"></div>
+  <div class="hole" style="top: 645px"></div>
+  <div class="hole" style="top: 1130px"></div>
+  <div class="stain"></div>
+
+  <div class="content">
+    <div class="title">Claude Code memory — setup notes
+      <svg width="560" height="16" viewBox="0 0 560 16" style="display:block; margin-top:-40px" >
+        <path d="M6 10 Q 120 2 260 9 T 554 7" fill="none" stroke="#2B3A55" stroke-width="3.5" stroke-linecap="round" opacity=".85"/>
+      </svg>
+    </div>
+
+    <p class="note"><span class="num">1.</span> make ONE folder &nbsp;→&nbsp; <span class="highlight">mkdir memory</span> &nbsp; that's it??  yes!!</p>
+    <p class="note"><span class="num">2.</span> plain <b>markdown files</b> only — no database, no plugins</p>
+    <p class="note"><span class="num">3.</span> one rule in config: <span class="circled">"save what I correct"
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none">
+          <path d="M8 22 Q 4 6 50 4 Q 96 2 95 20 Q 94 36 48 37 Q 10 38 8 24"
+                fill="none" stroke="#C4402F" stroke-width="2.4" stroke-linecap="round"
+                vector-effect="non-scaling-stroke"/>
+        </svg></span></p>
+    <p class="note" style="padding-left:56px">↳ every correction becomes a rule it keeps <b>forever</b></p>
+    <p class="pencil" style="line-height:var(--line)">(week 1: assistant → week 4: knows my stack, my voice…)</p>
+
+    <p class="note" style="margin-top:58px"><span class="num">☆</span> don't overthink folders — flat files win
+    </p>
+
+    <!-- little box diagram, hand-drawn style -->
+    <svg class="sketch" width="640" height="240" viewBox="0 0 640 240">
+      <g fill="none" stroke="#2B3A55" stroke-width="3" stroke-linecap="round">
+        <!-- box 1 -->
+        <path d="M12 34 Q 10 12 32 13 L 168 10 Q 186 11 184 32 L 186 86 Q 187 106 166 105 L 30 108 Q 12 108 13 88 Z"/>
+        <!-- box 2 -->
+        <path d="M452 130 Q 450 108 472 109 L 608 106 Q 626 107 624 128 L 626 182 Q 627 202 606 201 L 470 204 Q 452 204 453 184 Z"/>
+        <!-- arrow between -->
+        <path d="M196 60 Q 320 60 440 150" stroke-dasharray="1 0"/>
+        <path d="M418 138 L 442 152 L 414 160"/>
+      </g>
+      <text x="46" y="70" font-size="30" fill="#2B3A55" font-family="'Ink Free','Segoe Print',cursive">correction</text>
+      <text x="482" y="166" font-size="30" fill="#2B3A55" font-family="'Ink Free','Segoe Print',cursive">rule file</text>
+      <text x="250" y="40" font-size="26" fill="#C4402F" font-family="'Ink Free','Segoe Print',cursive" transform="rotate(4 290 34)">automatic!</text>
+    </svg>
+  </div>
+
+  <div class="margin-note">
+    check<br>this<br>daily!
+    <svg width="90" height="60" viewBox="0 0 90 60">
+      <path d="M70 6 Q 88 26 60 44" fill="none" stroke="#C4402F" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M66 34 L 58 46 L 74 46" fill="none" stroke="#C4402F" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <div class="footer-doodle">
+    <svg width="120" height="60" viewBox="0 0 120 60">
+      <g fill="none" stroke="#6A6459" stroke-width="2.5" stroke-linecap="round">
+        <path d="M20 40 Q 30 14 40 40 Q 50 60 60 36 Q 68 18 80 34"/>
+        <path d="M92 26 l6 -14 l6 14 l14 2 l-10 10 l3 15 l-13 -7 l-13 7 l3 -15 l-10 -10 z" stroke="#C4402F"/>
+      </g>
+    </svg>
+  </div>
+
+</body>
+</html>

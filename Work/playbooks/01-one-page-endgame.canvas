@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","x":0,"y":-180,"width":1840,"height":140,"color":"6","text":"# BENCH — One-Page Endgame (Adapted, Inferred)\nSource: repo `gtm-foundations` Task 1 + `11-ope-canvas-adapted.md`. Every field is inferred from public signals, not a founder interview — confidence flagged per card, not hidden."},
+		{"id":"endgame","type":"text","x":0,"y":0,"width":420,"height":280,"color":"1","text":"## 1. Your Endgame\n**Confidence: LOW — unknown**\nNo funding/ARR/headcount target disclosed anywhere public.\n\n**Hypothesis:** own the pre-deployment quality-gate entry point — the \"evaluate before you ship\" position — the way Langfuse owns \"trace after you ship.\"\n\nBiggest open question. Worth asking Maveen directly."},
+		{"id":"why","type":"text","x":460,"y":0,"width":420,"height":280,"color":"1","text":"## 2. Why This Matters\n**Confidence: LOW — inferred**\nMaveen's own line: \"choosing models, improving prompts or reducing cost is mostly guesswork.\"\n\nReads as first-person operator frustration, not abstract market analysis. Hypothesis: he hit this exact problem before founding BENCH. Unconfirmed."},
+		{"id":"strengths","type":"text","x":920,"y":0,"width":420,"height":280,"color":"4","text":"## 3. Your Strengths\n**Confidence: HIGH — evidence-backed**\n- Codebase-native entry point — no researched competitor works this way\n- Real warm DACH founder network (AWS Startups Padel event, 20+ founders/CTOs)\n- Already publicly launched at 4 days old — ships in public, doesn't wait for perfect"},
+		{"id":"constraints","type":"text","x":1380,"y":0,"width":420,"height":280,"color":"4","text":"## 4. Your Constraints\n**Confidence: HIGH — public signal**\n- 2-10 employees, founded 2026, 4 days old\n- No public funding announcement — likely bootstrapped/pre-seed\n- Zero security/data-access docs, zero integration docs, zero pricing page"},
+		{"id":"milestones","type":"text","x":0,"y":320,"width":420,"height":280,"color":"3","text":"## 5. Success Milestones\n**Confidence: LOW — hypothesis, needs founder confirmation**\n- **30d:** 2-3 real design partners active\n- **90d:** security policy public, monitoring mechanism resolved, first paying customer\n- **180d:** SOC2 path started, repeatable outbound playbook in place"},
+		{"id":"willing","type":"text","x":460,"y":320,"width":420,"height":280,"color":"4","text":"## 6. What They're Willing to Do\n**Confidence: MEDIUM — inferred from behavior**\n- Fast public launch (4 days old, already visible)\n- Founder-led content/posting (Maveen, Gabriel both post publicly)\n- In-person founder-network selling (Padel event attendance)\n\nReads as founder-led-sales-first, not paid-acquisition-first."},
+		{"id":"notwilling","type":"text","x":920,"y":320,"width":420,"height":280,"color":"1","text":"## 7. What They're NOT Willing to Do\n**Confidence: NONE — flagged, not guessed**\nNo public signal either way.\n\nThe one OPE field that should never be filled by inference — ask directly rather than presenting a guess as fact."},
+		{"id":"keyinsight","type":"text","x":0,"y":640,"width":1340,"height":220,"color":"6","text":"## Key Insight\nEvery strategic decision should assume BENCH is optimizing for **speed of first real customer + a defensible outbound story** — not category-wide brand-building. A 4-day-old, 2-10 person team can't out-market Langfuse/Arize/Braintrust (all now well-funded, see Phase 2 funding intel), but it can out-execute on a narrow, warm, founder-network-driven beachhead. The low-confidence fields (1, 2, 7) are exactly what's worth asking Maveen directly — naming them beats guessing them."},
+		{"id":"legend","type":"text","x":1380,"y":640,"width":460,"height":220,"color":"5","text":"### Legend\n🔴 Red = unconfirmed / needs founder input\n🟢 Green = evidence-backed, high confidence\n🟡 Yellow = hypothesis, needs validation\n🟣 Purple = synthesis / key takeaway\n\nSource docs: `Phase 1/11-ope-canvas-adapted.md`"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"endgame","fromSide":"bottom","toNode":"keyinsight","toSide":"top"},
+		{"id":"e2","fromNode":"strengths","fromSide":"bottom","toNode":"keyinsight","toSide":"top"},
+		{"id":"e3","fromNode":"willing","fromSide":"bottom","toNode":"keyinsight","toSide":"top"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

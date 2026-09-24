@@ -1,0 +1,14 @@
+A 4:5 portrait social media carousel slide, flat graphic design on a warm cream background (#F2EFE9).
+Design system: heavy black grotesque sans-serif headline in the upper third, sentence case ending with a period, with exactly one or two words in burnt orange (#E8622C); small orange "SLIDE 1" badge with a short underline at top-left; generous whitespace; one single visual concept in the middle of the slide; rounded light panels with 1px soft borders for cards; a light rounded takeaway bar at the bottom with one short sentence, key word in orange.
+Illustration style: cute pixel-art mascot character (match the attached reference images exactly — same character, same proportions, same colors), flat rounded icons in pastel rounded-square chips, dark rounded UI panels (#161616) for any screenshot or terminal, subtle drop shadows, one small hand-drawn scribble accent maximum.
+All text must be large and minimal — under 30 words total on the slide. Clean, premium, editorial tech-infographic aesthetic. No watermark, no border around the canvas.
+
+The mascot: (placeholder — finalize in mascot/MASCOT.md). Pose for this slide: working on a laptop with a coffee cup.
+
+Layout: hero cover slide. A large stacked headline fills the top half. Below left: three icon chips with tool names and two-word descriptions. Bottom right: the mascot in a playful scene. Bottom left: a small dark terminal card with a few short green command lines.
+
+Slide 1 of 6.
+Headline: "Claude Code now remembers me." — the word "remembers" in burnt orange.
+Support copy: "Every correction I make, it keeps. Forever."
+Visual concept: the mascot working at a laptop while a softly glowing folder icon floats above it, thin dotted lines connecting the folder to the laptop.
+Icon rows: 1) brain icon — "Learns you" 2) folder icon — "One folder" 3) sparkle icon — "Zero repeats"
