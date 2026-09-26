@@ -33,7 +33,7 @@ Queued after these, one step at a time: video content (Rahul talking to camera),
 - Test for where a file lives: does it produce an output someone else sees? Yes = Execution. No = Knowledge.
 - Shareable layer: Notion "Automations Pal - Published" (page name is a holdover, rename pending). A note graduates there only when finished, Rahul says it is shareable, and it is rewritten clean for an outside reader. Notion is the only publishing destination. The GitHub repo is private working storage for phone/web access, never a publishing layer.
 - Also: `handovers/` (per-job session records), `HANDOFF.md` (current state), `.claude/HARNESS.md` (self-check), `.claude/plans/` (live plans only), `Old/` (archive).
-- External repo clones live outside the workspace at `E:\Reference\gtm-repos\`.
+- `repos/`: source snapshots of the 6 GTM repos worth studying, verdicts in `repos/README.md`. Reference material for Knowledge: study it, never edit it. Full clones of all 14 live outside the workspace at `E:\Reference\gtm-repos\`.
 
 ## Standing rules
 
@@ -80,11 +80,11 @@ Branch per task, named for the task, merged to `main` only when Rahul approves. 
 
 ## Running from GitHub (phone or web session)
 
-A session started from the repo (Claude Code on the web or mobile) sees only committed files. It does NOT have: `E:\` paths, `.env`, `.mcp.json` (no MCP servers, no API keys), `Old/`, `E:\Reference\gtm-repos\`, `Video Editor` node_modules, or the global `E:\.claude\` files. Rules for those sessions:
+A session started from the repo (Claude Code on the web or mobile) sees only committed files. It does NOT have: `E:\` paths, `.env`, `.mcp.json` (no MCP servers, no API keys), `Old/`, `E:\Reference\gtm-repos\` (the full clones; the 6 snapshots in `repos/` ARE available), `Video Editor` node_modules, or the global `E:\.claude\` files. Rules for those sessions:
 
 - Skip the global-file reads and any Windows-path step. Work with relative paths from the repo root.
 - Good phone work: `study` on a pasted source or a URL WebFetch can read, `draft-post`, `/week-check`, editing notes, reviewing drafts, planning.
-- Not possible from there: anything needing an API key or MCP tool (job APIs, TinyFish, Composio, Miro), the Remotion editor, the Carousel pipeline, the repo clones.
+- Not possible from there: anything needing an API key or MCP tool (job APIs, TinyFish, Composio, Miro), the Remotion editor, the Carousel pipeline, the full repo clones (the `repos/` snapshots work).
 - End the session by committing to a branch and pushing. Rahul merges. Never leave changes only inside a cloud session.
 
 ## Content: build in public

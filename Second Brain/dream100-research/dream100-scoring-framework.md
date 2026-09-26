@@ -100,4 +100,4 @@ Per `niche-signal-discovery`'s own process (its Step 0/0.5): signals aren't univ
 - \[\[gtm-repo-landscape]] — where the three source scoring models were found and ranked.
 - \[\[stage-zero-findings]] — the anti-fabrication and comment-bait findings this framework's gates are built to respect.
 - \[\[jordan-crowford]] — the tension-heuristic method Tension Richness scores against.
-- Source skills (repos live outside the workspace now): `E:\Reference\gtm-repos\getaero-io\gtm-eng-skills\skills\niche-signal-discovery\`, `E:\Reference\gtm-repos\swan-gtm\gtm-skills\skills\amos-bar-joseph\account-tier-scoring\`, `E:\Reference\gtm-repos\getaero-io\gtm-signal-scoring\config\deepline\icp-definitions.yaml`.
+- Source skills (snapshots in `repos/`): `repos/getaero-io/gtm-eng-skills/skills/niche-signal-discovery/`, `repos/swan-gtm/gtm-skills/skills/amos-bar-joseph/account-tier-scoring/`, `repos/getaero-io/gtm-signal-scoring/config/deepline/icp-definitions.yaml`.

@@ -9,7 +9,7 @@ Objective 1 of the year-end goals: study GTM engineering in depth and turn the l
 
 ## Input
 
-- A source: URL, YouTube link, local repo path (repos live at `E:\Reference\gtm-repos\`), file, or pasted text.
+- A source: URL, YouTube link, local repo path (worth-studying repos are in `repos/`, verdicts in `repos/README.md`), file, or pasted text.
 - Optional lane: B2B cold-email/ops, or SaaS GTM. If not stated, infer it and print the guess.
 
 ## Steps

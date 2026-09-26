@@ -1,5 +1,5 @@
 ---
-source: 14 repos indexed in E:\Reference\gtm-repos\README.md
+source: 14 repos (6 worth studying in repos/, all 14 cloned at E:\Reference\gtm-repos\)
 type: repo
 lane: B2B cold-email/ops
 studied: 2026-08-27
@@ -8,7 +8,7 @@ last-verified: 2026-09-23
 
 # GTM Repo Landscape
 
-Full study of all 14 repos indexed in `E:\Reference\gtm-repos\README.md`, evaluated against one fixed lens: Rahul's B2B GTM prospecting chain (DATA sourcing, then PERSONALIZATION from real research, then COPYWRITING specific to one individual, not their niche/industry/company). General marketing content (blog, newsletter, SEO, ads) tracked separately as a lower priority.
+Full study of all 14 repos (the 6 worth studying are snapshotted in `repos/`, verdicts in `repos/README.md`, which overrides this page's rank for `gtm-strategist-skills` by Rahul's call; all 14 are cloned at `E:\Reference\gtm-repos\`), evaluated against one fixed lens: Rahul's B2B GTM prospecting chain (DATA sourcing, then PERSONALIZATION from real research, then COPYWRITING specific to one individual, not their niche/industry/company). General marketing content (blog, newsletter, SEO, ads) tracked separately as a lower priority.
 
 Studied 2026-08-27. Three repos were deep-read first: `growthenginenowoslawski/coldoutboundskills`, `gtm-skills/gtm` (Prospeda), `swan-gtm/gtm-skills`. The remaining 11 were deep-read via three parallel Explore agents in the same session. All 14 indexed repos are now covered.
 
@@ -65,14 +65,14 @@ Extends the critique already run against Eric's `campaign-strategy.md` earlier t
 - **Output grading on copy substance, not just craft** — partially filled. `gtmagents/cold-email-personalization`'s rubric (Situation Recognition 25pts, Value Clarity 25, Personalization Quality 20, CTA Effort 15, Punchiness 10, Subject Line 5, ship gate ≥80) and Swan's "what good looks like / what mediocre looks like" pattern both grade craft rigorously. None of the 14 repos grade the deeper Jordan Crawford test: "is this the message only I can send," i.e. genuine asymmetric information versus a commoditized signal every competitor is also scraping. That gap survives the full study, not just Eric's repo.
 - **Architecture / how information flows point A to B to outcome** — answered concretely by `getaero-io/gtm-signal-scoring`'s real pipeline: Deepline enrichment writes to Postgres, the Atlas algorithm scores it, qualified leads route to reps, a Trigger.dev job polls for replies every 15 minutes, an LLM drafts a response from assembled persona/objection/proof-point context, a human approves in Slack, a 60-second QStash delayed queue allows an undo, then it sends and syncs back to CRM. This is the one place in the entire set that shows real production wiring, not just prompts.
 
-## Corrections to `E:\Reference\gtm-repos\README.md`'s prior verdicts
+## Corrections to the old `E:\Reference\gtm-repos\README.md` verdicts
 
 That file's verdicts were written from README-level skims, by its own admission ("not yet analyzed further"). Two were materially wrong once actually read in full:
 
 - `swan-gtm/gtm-skills` was marked "no concrete scoring model visible in README." It has `account-tier-scoring`, the most rigorous rule-based judgment gate found in the study, just not described in the README itself.
 - `getaero-io/gtm-eng-skills` and `getaero-io/deepline-gtm-agent` were marked as adjacent/wrapper repos ("not scoring itself"). They contain the deepest statistical scoring and evidence-integrity content in the entire set.
 
-`E:\Reference\gtm-repos\README.md` itself was left untouched when this page was first written — fixed 2026-09-23, nearly a month later, after a harness pass caught that the "source of truth" file still disagreed with this corrected read. Both files now agree.
+That README itself was left untouched when this page was first written — fixed 2026-09-23, nearly a month later, after a harness pass caught that the "source of truth" file still disagreed with this corrected read. Both files now agree.
 
 ## Open problem this study did not close
 

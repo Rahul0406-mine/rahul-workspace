@@ -9,7 +9,7 @@ KNOWLEDGE section. Things read, studied, or researched. Nothing here ships. Anyt
 - Every note states its source and the date it was last verified. Unverified claims are labeled as such.
 - `log.md` is append-only, one line per operation: `## [YYYY-MM-DD] ingest|query|lint | what happened`.
 - A note graduates to Notion "Published" only when it is finished, Rahul has said it is shareable, and it has been rewritten clean for an outside reader (never a copy-paste of the working note).
-- External repo clones live outside the workspace at `E:\Reference\gtm-repos\` (index: `E:\Reference\gtm-repos\README.md`). Scraped web pages and old inbox items are archived in `Old/Old (24th September 2026)/`.
+- Repos worth studying are snapshotted in `repos/` at the workspace root (index and verdicts: `repos/README.md`). Full clones of all 14 live outside the workspace at `E:\Reference\gtm-repos\`. Scraped web pages and old inbox items are archived in `Old/Old (24th September 2026)/`.
 
 ## study/ (objective 1: study GTM engineering, turn it into content)
 

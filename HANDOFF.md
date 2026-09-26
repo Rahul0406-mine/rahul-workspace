@@ -12,7 +12,8 @@ Judged the workspace against the 6 HARNESS pillars (before: 5 FAIL, 1 UNKNOWN), 
 
 - Knowledge: `Second Brain/` is `study/`, `dream100-research/`, `reference/` plus `index.md` and `log.md`.
 - Execution: `Work/` (`posts/`, `playbooks/`), skills `study` and `draft-post`, project command `/week-check`. `anti-ai` and `de-slop` both show in the skill list now.
-- Weight: repo clones moved to `E:\Reference\gtm-repos\`. Scraped pages, retired-company files, old plans, templates archived to `Old/Old (24th September 2026)/` (local only, gitignored).
+- Repos: the 6 worth studying are snapshotted in `repos/` (verdicts in `repos/README.md`, 14 MB, no `.git`, lead-list zips excluded; GTM Strategist added by Rahul's call). All 14 full clones stay at `E:\Reference\gtm-repos\`.
+- Weight: repo clones moved out of the workspace first, then the 5 worthwhile ones came back as snapshots. Scraped pages, retired-company files, old plans, templates archived to `Old/Old (24th September 2026)/` (local only, gitignored).
 - Context: `CLAUDE.md` is the rulebook, tool setup is in `.claude/TOOLS-REGISTRY.md`. Posting cadence set: LinkedIn 3/week, X 5/week.
 - Loop test: 3 post angles written from `study/gtm-repo-landscape.md`. Angle A1 has a spine waiting for Rahul's rough draft: `Work/posts/drafts/2026-09-24-readme-skim-vs-full-read.md`.
 - GitHub: private repo `Rahul0406-mine/rahul-workspace`. `CLAUDE.md` has a "Running from GitHub" section for phone and web sessions.
