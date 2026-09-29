@@ -10,6 +10,7 @@ Objective 1 of the year-end goals: study GTM engineering in depth and turn the l
 ## Input
 
 - A source: URL, YouTube link, local repo path (worth-studying repos are in `repos/`, verdicts in `repos/README.md`), file, or pasted text.
+- A raw capture already sitting in `Second Brain/study/` (frontmatter `status: resource, studied when a task uses it`) counts as a source too. These are verbatim text pulled in for later use, not finished study notes. A resource sits in that state indefinitely until a task actually runs this skill against it; being unread is not a problem to flag or a backlog to clear. When this skill processes one, turn its `status` to `studied` and add `studied` (date) to the frontmatter, then continue at step 3.
 - Optional lane: B2B cold-email/ops, or SaaS GTM. If not stated, infer it and print the guess.
 
 ## Steps

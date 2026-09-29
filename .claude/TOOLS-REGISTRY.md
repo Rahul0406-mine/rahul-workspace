@@ -4,6 +4,22 @@ Moved 1:1 out of the root `CLAUDE.md` on 2026-09-24 so the rulebook stays small.
 
 Registry requirement: every new MCP server, Claude Code plugin, claude.ai Connector, CLI, or repo added to this workspace gets documented here. What it is for, exactly how to invoke it (`ToolSearch` query, CLI command, or install path), auth requirements, known quirks (restart-required, OAuth-gated, IP-whitelisted, etc.). An undocumented tool is functionally invisible next session even if it is connected. A restart only re-establishes the connection, it does not make anyone (Claude included) remember to look for it.
 
+## Tool discovery protocol
+
+1. Restate the outcome wanted before reaching for a tool.
+2. Run `ToolSearch` for a dedicated tool (MCP, plugin, CLI) before falling back to Browser, computer-use, or guessing.
+3. If `ToolSearch` comes up empty for a tool that should exist, read this file for the exact name and invocation, then retry. Not appearing does not mean not installed (naming mismatch, auth gap, restart needed).
+4. If no tool exists, stop and ask. State that plainly and offer options. Never substitute silently.
+5. Every new MCP server, plugin, connector, CLI or repo gets documented here (see Registry requirement above).
+
+Web research specifically: use configured tools first (`exa`, `tavily`, `sgai`, TinyFish, plain `WebSearch`/`WebFetch`), not the Browser pane. If an MCP tool is not loaded, call the provider's REST API via curl (setup below). Browser pane only for things that need a live rendered page.
+
+## Exa MCP setup
+
+Canonical reference: https://docs.exa.ai/reference/exa-mcp. If anything below looks outdated or contradicts real MCP behavior, fetch that URL, it is the source of truth.
+
+Add: `claude mcp add --transport http exa https://mcp.exa.ai/mcp`. Tool enablement via a `tools=` query param on the URL, e.g. `?tools=web_search_exa,web_fetch_exa,web_search_advanced_exa` for all non-deprecated tools. Auth is OAuth, no API key: first connection opens a browser to sign in, manage at dashboard.exa.ai. If tools don't appear, restart the MCP client after updating the config.
+
 Note: this environment has two separate Notion integrations - the connected one used day to day, and a second, differently-named one still sitting unauthenticated. Do not assume an auth failure on one means Notion generally is unavailable.
 
 ## External integrations (MCP servers & APIs)
@@ -45,3 +61,16 @@ Two kinds of external integration live in this project, kept in separate files o
    - Only Instagram connected so far. Others added on demand as work needs them.
 
 **OpenCLI + Browser Bridge**: installed locally (not an MCP server, not in `.mcp.json`/`.env`; a standalone CLI + Chrome extension). Gives agentic browsing of the internet through Rahul's logged-in Chrome session: read/search sites via `opencli <site> <command>` (e.g. `opencli reddit search`, `opencli linkedin search`). Verify it is live with `opencli doctor` before relying on it in a session.
+
+## Job-hunt Python tools (local, isolated venv)
+
+Added 2026-09-29 for the job-hunt engine (`.claude/docs/job-hunt.md`). Both installed in a dedicated virtual environment at `.venv-jobtools/` (gitignored), not the machine's global Python. The global Python 3.10 install already carries `tensorflow-cpu` and `opencv-python`, which need `numpy>=2`; installing these two packages globally the first time downgraded `numpy` to 1.26.3 and broke that compatibility. Fixed by uninstalling globally, restoring `numpy>=2`, and reinstalling both inside the venv instead. **Always install or run job-hunt Python tools through the venv, never `pip install` them into the machine's global Python.**
+
+Activate: `.venv-jobtools\Scripts\activate` (PowerShell: `.venv-jobtools\Scripts\Activate.ps1`), or call the interpreter directly: `.venv-jobtools\Scripts\python.exe script.py`.
+
+| Name | Repo | Purpose | Auth | Risk / pacing rule |
+|---|---|---|---|---|
+| `python-jobspy` | `speedyapply/JobSpy` (the original `cullenwatson/JobSpy` now redirects here) | Scrapes job postings from LinkedIn, Indeed, Glassdoor, Google, ZipRecruiter in one call, returns a table (title, company, location, pay range, URL, description). Primary tool for finding open GTM Engineer postings. | None, no login | Low risk: no account used, public listings only. May get IP rate-limited on heavy use; the tool has built-in proxy support if that happens. |
+| `staffspy` | `cullenwatson/StaffSpy` | Logs into a real LinkedIn account (browser login or saved session cookie) and scrapes a company's staff: names, titles, past companies, skills, guessed email. Used to find the actual hiring manager or GTM lead at a target company. | Rahul's LinkedIn credentials, browser or session-cookie login | **Real risk to the account used.** Rahul's call (2026-09-29): keep it, but go slow, one account at a time, not run against many accounts or companies back to back. The tool itself will not run once LinkedIn starts blocking it. Do not run unattended or in a loop; treat each scrape as a deliberate, spaced-out action. |
+
+Both are unmaintained-ish but working: JobSpy last commit 2026-02-18 (4,363 stars), StaffSpy last commit 2025-06-17 (339 stars). Neither is cloned into `repos/`, they are installed tools, not GTM methodology to study.

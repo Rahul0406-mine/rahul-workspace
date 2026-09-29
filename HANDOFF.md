@@ -1,54 +1,59 @@
 ---
 created: 2026-08-02T17:11
-updated: 2026-09-24T00:00
+updated: 2026-09-29T00:00
 ---
 # HANDOFF
 
 Local, project-scoped handoff doc. Read this at the start of a session. Current state only, overwritten each time. Session detail lives in `handovers/`.
 
-## What Was Just Done (2026-09-24, workspace reset and GitHub)
+## What Was Just Done (2026-09-29, harness redesign + job-hunt tooling)
 
-Judged the workspace against the 6 HARNESS pillars (before: 5 FAIL, 1 UNKNOWN), reset it into two sections, closed the loose ends, and put it on a private GitHub repo so it is reachable from the phone. Plan: `.claude/plans/workspace-reset-two-section-layout.md`.
+Two jobs this session. Full detail: `handovers/2026-09-29-harness-redesign.md` and `handovers/2026-09-29-job-hunt-tools-setup.md`.
 
-- Knowledge: `Second Brain/` is `study/`, `dream100-research/`, `reference/` plus `index.md` and `log.md`.
-- Execution: `Work/` (`posts/`, `playbooks/`), skills `study` and `draft-post`, project command `/week-check`. `anti-ai` and `de-slop` both show in the skill list now.
-- Repos: the 6 worth studying are snapshotted in `repos/` (verdicts in `repos/README.md`, 14 MB, no `.git`, lead-list zips excluded; GTM Strategist added by Rahul's call). All 14 full clones stay at `E:\Reference\gtm-repos\`.
-- Weight: repo clones moved out of the workspace first, then the 5 worthwhile ones came back as snapshots. Scraped pages, retired-company files, old plans, templates archived to `Old/Old (24th September 2026)/` (local only, gitignored).
-- Context: `CLAUDE.md` is the rulebook, tool setup is in `.claude/TOOLS-REGISTRY.md`. Posting cadence set: LinkedIn 3/week, X 5/week.
-- Loop test: 3 post angles written from `study/gtm-repo-landscape.md`. Angle A1 has a spine waiting for Rahul's rough draft: `Work/posts/drafts/2026-09-24-readme-skim-vs-full-read.md`.
-- GitHub: private repo `Rahul0406-mine/rahul-workspace`. `CLAUDE.md` has a "Running from GitHub" section for phone and web sessions.
+**Harness redesign:**
+- Root `CLAUDE.md` cut from 11.5 KB to 3.8 KB, points out to `.claude/docs/` (`git.md`, `handoff.md`, `layout.md`, `human-truth.md`, `session-pipeline.md`, `job-hunt.md`, `cloud-sessions.md`).
+- Mission reframed around getting hired: remote GTM Engineer, full-time, by 2026-12-31. Study and posting now serve that, not the other way round.
+- `human-truth.md`: evidence tiers (T1 real quote to T4 my inference), two-seat rule, agent-panel roles named but not yet scripted.
+- `.claude/HARNESS.md` v2: pillar 7 (reality contact), a PASS must cite evidence or scores UNKNOWN, stop rule (same failure twice, stop and ask). `/week-check` updated to match.
+- Git gate simplified to two zones: autonomous workspace writes, Rahul-only git actions and deletes.
+- BENCH closed, kept as reference, no further work. Next company picked fresh from an actual open GTM Engineer posting.
+- Pulled 2 missing repos (`LeadMagic/gtm-skills`, `marketinguys/awesome-gtm-engineering`) into `repos/`, verdicts pending.
+- Global `E:\.claude\IDENTITY.md` and `USER.md` fixed (stale "building a business" framing removed), affects all of Rahul's projects.
+- Leak test confirmed: subagents inherit nothing unless it's put in the prompt.
 
-**Goal contribution:** infrastructure for objectives 1 and 2, plus first study-to-post output (angles and one spine). No post shipped yet.
+**Job-hunt tooling:**
+- Evaluated and kept `JobSpy` (job-posting scraper, no login, low risk) and `StaffSpy` (LinkedIn staff scraper, needs Rahul's login, real account-ban risk, his call to keep it and go slow).
+- Installed both in an isolated venv (`.venv-jobtools/`, gitignored) after a global-Python install accidentally downgraded `numpy` and broke `tensorflow-cpu`/`opencv-python` compatibility; caught and fixed within the same session.
+- Documented both, with the pacing rule, in `.claude/TOOLS-REGISTRY.md`.
+
+**Goal contribution:** built the operating system the job-hunt goal runs on, and the tooling for its first step (find postings, find who to write the playbook for). No posting pulled, no company research or application produced yet.
 
 ## Key Decisions
 
-- Layout: Second Brain = knowledge only, `Work/` = things that ship. Test: does it produce an output someone else sees.
-- Live threads: BENCH playbook, Carousel Creator, Video Editor. Apify sourcing pipeline archived as an active thread (output stays in `dream100-research/posting-machine-ai-2026-08-28/`).
-- `draft-post` is two passes because `anti-ai` only passes a human-authored base draft. Claude writes the fact spine, Rahul writes the rough sentences, Claude interleaves. A fully AI-written post scores as AI on detectors.
-- Command renamed `/week-check` so it never collides with the global `/weekly`.
-- Old files are archived, never deleted. `Old/`, `.env`, `.mcp.json` never go to GitHub.
-- Global `E:\.claude\` untouched.
+- Approval model: ask what's needed up front, then run the task to a finished output without checking back mid-task. Rahul reviews the output, not the steps. Why: matches how Rahul actually wants to work, confirmed explicitly after an early conflict with the global `USER.md` default of "ask before every step."
+- Don't build structure for a deliverable we haven't produced once yet. Why: caught myself pre-designing a playbook skeleton and a detailed pipeline before ever running one; Rahul corrected it directly. `job-hunt.md`, `session-pipeline.md`, `human-truth.md`'s panel roles all stay deliberately thin.
+- Job hunt is the top objective, GTM Engineer roles only, no adjacent titles. Why: Rahul is entering the field new, with no resume in it; a custom company playbook substitutes for a resume, so the target has to be narrow and real, not a wide net.
+- $50k pay floor is a flag, not a filter. Why: Rahul is new to the field, so a technically-below-market offer isn't an automatic no.
+- StaffSpy stays installed despite real ban risk. Why: the hiring-side research it enables (real names, real titles) is genuine evidence for the two-seat rule, not a guess; Rahul accepted the risk on the condition of going slow, one account at a time.
+- Job-hunt Python tools go in an isolated venv, never the machine's global Python. Why: the first install proved the risk immediately by downgrading `numpy` and breaking unrelated tools already on the machine.
 
 ## Learnings
 
-- `Move-Item` into an existing empty directory replaces it with the source's contents instead of nesting. Use explicit full target paths.
-- In PowerShell, `@(@('a','b'))` flattens to one array. A single-pair replace list silently corrupted two files (repaired by hand).
-- The audit claim "index says 14 repos, 7 exist" was wrong: 7 owner folders hold 12 clones, 14 listed.
-- `gh` was not logged in on this machine, but the stored git credential (gho_ token, repo scope) worked for repo creation and push.
+- A subagent's isolation is real, confirmed by test, but only holds if I never paste project context into a "cold" agent's prompt by habit.
+- A `.claude/rules/*.md` file loads as project instructions every session regardless of the root `CLAUDE.md`; the exa setup guide had been doing this unnoticed. Anything meant as reference, not standing instruction, belongs in `.claude/docs/` or `TOOLS-REGISTRY.md`, not `rules/`.
+- Global `IDENTITY.md`/`USER.md` edits apply to every project of Rahul's, not just this one; worth flagging explicitly before editing them, which is what happened here.
+- Installing a Python package with a bare `pip install` on this machine hits the global environment and can silently break unrelated tooling (numpy/tensorflow/opencv here); always check for an isolated environment first, or make one.
+- Global session-end hooks and skills (the session-end-signal hook, `save-session`) assume a setup this project explicitly opts out of (global `HANDOFF.md`, Obsidian). This project's own `.claude/docs/handoff.md` is the rule that applies here; the global versions get skipped, not blindly followed, on a "stop here" trigger.
 
-## Open Items (Issues Ledger per `HARNESS.md`)
+## Open Items
 
-- **Rahul's rough draft for A1** is the blocker for the first real post. Write 2 minutes from the spine, then run `draft-post` pass 2.
-- **Global layer conflicts (Rahul to decide):** `E:\.claude\CLAUDE.md` read-order (7 files) vs this project's 3-file rule; `E:\.claude\MEMORY.md` still describes Carousel and Agency-vertical work; `E:\.claude\context-inject.md` is 55 KB; global `/weekly`, `/daily`, `/status` assume revenue and pipeline; global session-start hooks still inject the global handoff.
-- **Provenance (pillar 5 UNKNOWN):** only `study/gtm-repo-landscape.md` carries `source` and `last-verified`. `dream100-research/` notes do not. `gtm-job-source-stack.md` was reconstructed from an unsaved session.
-- **Not audited:** the 30 BENCH Phase docs and `handovers/` (Miro/Notion/repo comparison docs 07, 07b, 07c may be deliberate duplicates).
-- **Phone sessions have no MCP tools or API keys** (by design, secrets stay off GitHub). Anything needing them waits for the laptop.
-- **Failing MCP servers unrelated to this work:** `penpot`, `magic` (API key reset), `google-workspace`.
+- Playbook format, submission ownership, and whether a target company must currently be hiring: all TBD, decided per company.
+- `repos/README.md`'s two new snapshots (`LeadMagic/gtm-skills`, `marketinguys/awesome-gtm-engineering`) have no verdict yet (pending, by instruction).
+- StaffSpy: which LinkedIn account to run it on (primary vs secondary) not yet settled, only "go slow" confirmed.
+- Nothing this session was git-staged or committed; that's Rahul's action per `.claude/docs/git.md`. `.gitignore` has uncommitted changes (`.venv-jobtools/`, `*.pkl`).
 
 ## Next
 
-- Rahul writes the A1 rough draft, then `draft-post` pass 2 (interleave, anti-ai, de-slop, save).
-- Run `study` on a new source to feed angles A4 onward.
-- BENCH outreach artifact (Phase 3 completion) into `Work/playbooks/`.
-- Run `/week-check` at the end of the first full week and record the after-scores.
-- Resume video editor or carousel work only after one post has shipped through the loop.
+- Pick the first post-BENCH company from an actual open GTM Engineer posting (JobSpy can pull the list) and run it through the new pipeline for real. This is the test of whether `session-pipeline.md` and `human-truth.md` hold up in practice.
+- Rahul reviews the harness redesign and tooling; git add/commit/push is his call, not automatic.
+- Read `handovers/2026-09-29-harness-redesign.md` and `handovers/2026-09-29-job-hunt-tools-setup.md` for full detail before continuing this thread.

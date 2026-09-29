@@ -1,0 +1,273 @@
+{
+  "main": {
+    "id": "8903152554352f05",
+    "type": "split",
+    "children": [
+      {
+        "id": "2f9827a25477605a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "64a73dc4bafd47ce",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "989338a6a3f63f6e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8393156e17ee7bf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5ecaf67729f85f1e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2818416a22e11388",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#admin",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ea559af556c44fe1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "e85d610ba5fc8dd7",
+    "type": "split",
+    "children": [
+      {
+        "id": "a21c5fb383140d5c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2723d58a4f9125ae",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "928582cfc2e20a76",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c33741be36ed2ba0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a52bd03982712f6c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "424ebcef6a20a296",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Claude Outputs/chain-research-diagram-v5-flow.excalidraw",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "2ad661c4d778e8d0",
+            "type": "leaf",
+            "state": {
+              "type": "chronology-calendar-view",
+              "state": {},
+              "icon": "clock",
+              "title": "Chronology"
+            }
+          },
+          {
+            "id": "9ac0da53058f29b7",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {},
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "iconic:Open rulebook": false,
+      "obsidian-advanced-slides:Show Slide Preview": false,
+      "tasknotes:Open mini calendar view": false,
+      "tasknotes:Open calendar view": false,
+      "tasknotes:Open tasks view": false,
+      "tasknotes:Open agenda view": false,
+      "tasknotes:Open Kanban board": false,
+      "tasknotes:Open Pomodoro timer": false,
+      "tasknotes:Open Pomodoro statistics": false,
+      "tasknotes:Create new task": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "custom-sort:Toggle custom sorting": false,
+      "sheet-plus:Create excel file": false,
+      "obsidian-focus-mode:Toggle Focus Mode (Shift + Click to show active pane only)": false,
+      "chronology:Open Chronology": false,
+      "obsidian-kanban:Create new board": false,
+      "workspaces:Manage workspace layouts": false
+    }
+  },
+  "active": "5ecaf67729f85f1e",
+  "lastOpenFiles": [
+    "Untitled.md",
+    "Boards/BENCH/01-one-page-endgame.canvas",
+    "Boards/BENCH/01-one-page-endgame.canvas.tmp.24956.003dd97f3db3",
+    "Boards/BENCH",
+    "Boards",
+    "TaskNotes/Views/relationships.base",
+    "TaskNotes/Views/pomodoro-stats.base",
+    "TaskNotes/Views/agenda-default.base",
+    "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Views/tasks-default.base",
+    "TaskNotes/Views/kanban-default.base",
+    "TaskNotes/Views/mini-calendar-default.base",
+    "GTM/FireShot Capture 021 - ClayBM_ ABM in Clay [Signals & ABM] - Clay University - https___uni_ - [university.clay.com].png",
+    "GTM/FireShot Capture 020 - Advanced Strategies with Signals [Signals & ABM] - Clay University _ - [university.clay.com].png",
+    "GTM/FireShot Capture 019 - Building Custom Signals in Clay [Signals & ABM] - Clay University -_ - [university.clay.com].png",
+    "GTM/FireShot Capture 018 - Types of Signals in Clay [Signals & ABM] - Clay University - https__ - [university.clay.com].png",
+    "GTM/FireShot Capture 017 - Intro to Signals in Clay [Signals & ABM] - Clay University - https__ - [university.clay.com].png",
+    "TaskNotes/Tasks/Learn Clay University.md",
+    "TaskNotes/Tasks/Clay Course Learning.md",
+    "trail.csv.md",
+    "New folder/chain-research-diagram-v5-flow.png",
+    "TaskNotes/Start Here.md",
+    "HANDOFF.md",
+    "IDENTITY/ICP/Linkedin ICP Matches.md",
+    "IDENTITY/ICP/ICP.md",
+    "Obsidian Templates/Base Template.md",
+    "IDENTITY/ICP/Untitled 1.md",
+    "File name.md",
+    "Old/Marketing Agency/02 - Your Team/01 - Team Roles and Ownership/01 - Introduction/01 - why-explicit-ai-roles-matter.md",
+    "CONTENT/References/Carousel-Production-Tools.md",
+    "Old/Marketing Agency/04 - AI By Department/09 - Media and Performance/09 - Phase 3 Agents/01 - 1-programmatic-trading-desk-management.md",
+    "CLAUDE.md",
+    "Claude Outputs/chain-research-post-FINAL-variant-c.png",
+    "New folder/chain-research-diagram-v4.png",
+    "Sources/People/binnyagarwal2411.md",
+    "images.jpg",
+    "Sources/People/b2bmarketing-contributors.md",
+    "Sources/reddit-need-help-askmarketing.md",
+    "Sources/reddit-b2bmarketing-4questions.md",
+    "Sources/People/_index-new-communities-found.md",
+    "Sources/People/commissiondry8792-and-flintavenueamy.md",
+    "Sources/People/nick-profound.md",
+    "Sources/People/kaancata.md",
+    "Sources/reddit-marketing-challenges-2026.md",
+    "Sources/reddit-chatgpt-citation-geo.md",
+    "New folder/Screenshot 2026-08-01 204129.png"
+  ]
+}

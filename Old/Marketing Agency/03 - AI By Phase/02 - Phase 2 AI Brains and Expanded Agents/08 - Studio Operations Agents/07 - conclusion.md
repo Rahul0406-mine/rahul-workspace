@@ -1,0 +1,9 @@
+﻿## Phase 2 Studio Operations Department Outcomes
+
+With all 5 agents running, the operational shifts:
+
+- **Timesheets stop being a Friday reconstruction job.** Pre-populated drafts let staff confirm what they actually did against the right job code in a few clicks, instead of guessing back across the week from memory. Job burn, retainer consumption, and over-servicing surface as the work happens, not after the project has closed.
+- **The Monday metrics review starts from a draft, not a blank slate.** Cross-system data - utilization, project margin, retainer burn, campaign pace, pitch pipeline - arrives narrated and with anomalies already flagged. The operator adds judgment and distributes rather than stitching the story together from a dozen dashboards and Slack DMs.
+- **Briefs land structured, not chased.** Incoming work is parsed against a completeness checklist, mapped to the signed SOW and rate card, and turned into a draft job bag with deliverable matrix before Studio Ops touches it. The first action becomes validate-and-press-go, which strips a meaningful chunk of scope creep at the source.
+- **The DAM becomes a working asset, not a graveyard.** Finished work is auto-ingested, tagged, and rights-stamped the moment it is approved, and natural-language retrieval replaces "where is that file" requests across Slack. Studio ops curates instead of typing metadata into forms - and rights-expiry risk gets caught before an asset is reused past its license.
+- **The software stack becomes visible and governed.** A live inventory across identity, expense, and finance surfaces every renewal well ahead of charge with real usage data attached, and shadow-IT tools stop slipping through on personal cards. Renewals turn into informed decisions instead of auto-charges nobody flagged.

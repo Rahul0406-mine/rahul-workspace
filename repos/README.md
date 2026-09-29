@@ -24,6 +24,17 @@ Source snapshots of the 6 GTM engineering repos that are worth studying (5 by th
 
 Note on #4: its `Common Outbound Lists/` folder (about 500 MB of lead-list zips) is left out. It is data, not methodology.
 
+## Pulled 2026-09-28, verdict pending (from Suprva02's Step 7 links)
+
+Source: `Second Brain/study/x-suprva02-complete-modern-gtm-playbook.md`. Snapshots only, not yet studied: no verdict, no ranking. Same rules as above (no `.git`, `.github` and `.githooks` left out, instruction files renamed to `*.upstream.md`). Full clones are at `E:\Reference\gtm-repos\`.
+
+| Repo | Upstream | Pinned commit | Facts checked on disk | Start here |
+|---|---|---|---|---|
+| `LeadMagic/gtm-skills` | https://github.com/LeadMagic/gtm-skills | 48a4de8 (2026-09-26) | 211 `SKILL.md` across 25 categories, 14 MB. Published by LeadMagic, a B2B enrichment vendor, and the README links to their paid product. Its "1360 files, 121 experts" counts are the repo's own claim, unchecked. Its `CLAUDE.md` and `AGENTS.md` are renamed to `*.upstream.md`, and `.claude-plugin` to `dot-claude-plugin.upstream`. | `skills/outbound/`, `skills/foundation/` |
+| `marketinguys/awesome-gtm-engineering` | https://github.com/marketinguys/awesome-gtm-engineering | cc2aad5 (2025-06-08) | Two files (README, LICENSE), 100 lines. A link list about tag and attribution engineering, not outbound. Last commit is over 3 months old. Different repo from `eliasstravik/awesome-gtm-engineering`. | `README.md` |
+
+`getaero-io/gtm-eng-skills`, the third link in Step 7 ("GTM Engineering Skills"), is already here as row 1 above.
+
 ## Not worth a slot (stay in `E:\Reference\gtm-repos\`)
 
 | Repo | Verdict | Why |
