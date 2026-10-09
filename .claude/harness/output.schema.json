@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Task output",
+  "description": "Written at task end (gate G5). validate_run.py checks it against this schema and gates.yaml.",
+  "type": "object",
+  "required": ["id", "finished", "summary", "gates", "files_changed", "handoff_updated", "open_items"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "description": "Same id as the contract" },
+    "finished": { "type": "string", "format": "date-time" },
+    "summary": { "type": "string", "minLength": 10, "description": "The text Rahul sees" },
+    "gates": {
+      "type": "object",
+      "description": "One entry per gate id in gates.yaml",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["score"],
+        "additionalProperties": false,
+        "properties": {
+          "score": { "enum": ["PASS", "FAIL", "UNKNOWN", "NA"] },
+          "evidence": { "type": "string", "description": "Required for PASS: file path, command output, or quote with tier" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "files_changed": { "type": "array", "items": { "type": "string" } },
+    "handoff_updated": { "type": "boolean" },
+    "open_items": { "type": "array", "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "2026-10-08-harness-gates-v1",
+  "created": "2026-10-08T19:20:00+05:30",
+  "prompt": "by diagrams i just need with lines and blocks like the image i gave as reference, thats it. now lets start and dont write anything about the phone control, rest you can update",
+  "goal": "Make the harness gates checkable instead of prose",
+  "output": "gates.yaml, 2 JSON schemas, validate_run.py, flow.md block diagram in .claude/harness/, HANDOFF.md updated without phone control",
+  "done_when": "validate_run.py passes on this run and Rahul can review files before hooks are wired",
+  "task_type": "workspace / harness",
+  "context_read": ["HANDOFF.md", "CLAUDE.md", ".claude/HARNESS.md", ".claude/docs/session-pipeline.md", ".claude/docs/layout.md", "handovers/2026-09-29-harness-redesign.md"],
+  "goal_fit": "Harness is the operating system the job-hunt engine runs on; Rahul asked for it",
+  "out_of_scope": ["wiring hooks", "phone control notes", "converting other files to YAML"]
+}

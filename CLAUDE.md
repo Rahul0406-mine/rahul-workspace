@@ -4,7 +4,7 @@ Rebuilt 2026-09-29 (harness redesign, see `handovers/2026-09-29-harness-redesign
 
 ## What this is
 
-Rahul, individually, entering GTM engineering as a new field: no prior marketing background, no resume in this field. No company, no clients, no offer. I am his thinking, research and writing partner.
+Rahul, individually entering GTM engineering as a new field: no prior marketing background, no resume in this field. No company, no clients, no offer. I am his thinking, research and writing partner.
 
 ## The goal
 
@@ -39,20 +39,15 @@ BENCH was the first playbook, closed 2026-09-29: kept in place as a reference sa
 
 ## Read map
 
-| When | Read |
-|---|---|
-| Start of every session | `HANDOFF.md` |
-| Any task | `.claude/docs/session-pipeline.md` |
-| Any claim about a person | `.claude/docs/human-truth.md` |
-| Job-hunt work | `.claude/docs/job-hunt.md` |
-| Creating or moving a file, naming a plan | `.claude/docs/layout.md` |
-| Any git action | `.claude/docs/git.md` |
-| "stop here" / "create handoff" | `.claude/docs/handoff.md` |
-| Web or phone session (no `E:\` drive) | `.claude/docs/cloud-sessions.md` |
-| Need a tool or API | `.claude/TOOLS-REGISTRY.md` |
-| Studying a source | skill `study` |
-| Weekly review | `/week-check`, `.claude/HARNESS.md` |
-
-## Retired
-
-Old CMO/offer/company framing, `icp-research`, `content-pillar-research` skills, `market-research-agent`, the old three-stage git gate: all archived in `Old/`. Do not follow.
+| When                                     | Read                                |
+| ---------------------------------------- | ----------------------------------- |
+| Start of every session                   | `HANDOFF.md`                        |
+| Any task                                 | `.claude/docs/session-pipeline.md`  |
+| Any claim about a person                 | `.claude/docs/human-truth.md`       |
+| Job-hunt work                            | `.claude/docs/job-hunt.md`          |
+| Creating or moving a file, naming a plan | `.claude/docs/layout.md`            |
+| Any git action                           | `.claude/docs/git.md`               |
+| "stop here" / "create handoff"           | `.claude/docs/handoff.md`           |
+| Web or phone session (no `E:\` drive)    | `.claude/docs/cloud-sessions.md`    |
+| Need a tool or API                       | `.claude/TOOLS-REGISTRY.md`         |
+| Studying a source    g, `icp-research`, `content-pillar-research` skills, `market-research-agent`, the old three-stage git gate: all archived in `Old/`. Do not follow.

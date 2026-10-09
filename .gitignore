@@ -23,3 +23,20 @@ Thumbs.db
 # Nested git repos inside the archive: would push as broken empty links
 Old/Ishan Sharma/Website/
 Old/Old (27th August 2026)/Claude Outputs/Website/
+
+# job radar local state
+Work/job-radar/ledger.json
+Work/job-radar/seen.json
+Work/job-radar/watchlist.json
+Work/job-radar/.radar.lock
+Work/job-radar/*.tmp
+Work/job-radar/__pycache__/
+
+# Nested git repos in repos/: would push as broken links
+repos/ColdIQ-s-GTM-Skills/
+repos/gtm-flywheel/
+repos/gtm-skills/
+repos/gtm-starter-kit/
+
+# Editor settings
+.vscode/

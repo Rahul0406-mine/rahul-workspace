@@ -14,6 +14,7 @@ KNOWLEDGE section. Things read, studied, or researched. Nothing here ships. Anyt
 ## study/ (objective 1: study GTM engineering, turn it into content)
 
 - [gtm-repo-landscape.md](study/gtm-repo-landscape.md): all 14 cloned repos ranked on the B2B GTM chain (data, personalization, copywriting) and on general marketing usefulness, plus the cross-repo gap synthesis.
+- [article--exa-gtm-toolkit.md](study/article--exa-gtm-toolkit.md): Exa's GTM demos studied and tested live; led to the job radar in `Work/job-radar/`.
 
 New notes from the `study` skill land here, one per source, each with 3 post angles pushed to `Work/posts/angles.md`. First angles (A1 to A3) already come from this note.
 

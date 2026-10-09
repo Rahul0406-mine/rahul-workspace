@@ -24,3 +24,7 @@ Each application is a custom GTM playbook built for that specific company, used 
 ## Technical vs non-technical
 
 Both, not one or the other. Whether a specific tool (Clay, a CRM, scripting) gets learned is decided by what real postings actually ask for, not assumed in advance.
+
+## Daily job search
+
+Runbook, sources and hard gates for logged-in accounts: `Work/job-radar/README.md`. Run `python -I Work/job-radar/radar.py` once a day.

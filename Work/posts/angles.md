@@ -16,3 +16,17 @@ Written by the `study` skill, read by `draft-post`. One block per angle. Status 
 - source note: [[gtm-repo-landscape]] (section "Open problem this study did not close")
 - format: text
 - status: idea
+### A4: I spent $0.20 a day on an AI search API to find GTM jobs, then found the free job-board APIs knew more than it did
+- source note: [[article--exa-gtm-toolkit]] (section "The 1% better")
+- format: text
+- status: idea
+
+### A5: A startup announced a $20M round the same week it posted a GTM Engineer role. Here is the 3-step check that catches that pairing every morning
+- source note: [[article--exa-gtm-toolkit]] (section "What to copy", Vocca)
+- format: carousel
+- status: idea
+
+### A6: "Remote" on a job board is not always remote: the API said remote, the job description said 3 to 4 days in a Paris office
+- source note: [[article--exa-gtm-toolkit]] and `Work/job-radar/README.md` (remote tagging)
+- format: text
+- status: idea

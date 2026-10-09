@@ -1,0 +1,63 @@
+# Harness gates: single source for every gate.
+# Read by: validate_run.py (enforcement), flow.md (diagram), HARNESS.md (pillars and scoring).
+# Scope: tasks only (anything that writes, deletes, ships, or changes shared state).
+#        Quick questions and read-only answers skip the gates.
+# Scores: PASS / FAIL / UNKNOWN / NA. A PASS needs evidence (file path, command output, quote with tier).
+# v1, 2026-10-08. Add a gate only after a real task shows it is needed.
+
+version: 1
+
+gates:
+  - id: G0
+    name: Context
+    when: start
+    pillars: [4, 5]
+    check: HANDOFF.md read, CLAUDE.md read map followed, memory checked.
+    pass_evidence: list of files read
+
+  - id: G1
+    name: Understanding
+    when: start
+    pillars: [6]
+    check: Request restated in 1 line, "You want X, output Y, done when Z".
+    fields: [goal, output, done_when]
+    fail_action: ask Rahul one brief, up front, then run without checking back
+
+  - id: G2
+    name: Goal fit
+    when: start
+    pillars: [6, 2]
+    check: Task serves the job-hunt goal (study, playbook, proof-of-work post) or is a tool/workspace task Rahul asked for.
+    fail_action: say so before starting
+
+  - id: G3
+    name: Human truth
+    when: during
+    pillars: [7]
+    check: Every claim about what a person thinks, wants, or would do carries an evidence tier.
+    rule_file: .claude/docs/human-truth.md
+    na_when: task makes no claim about a person
+
+  - id: G4
+    name: Hard rules
+    when: during
+    check:
+      - no git add / commit / push / delete by Claude
+      - no deleting or removing anything without Rahul's explicit yes in this task
+      - nothing sent to a real person; drafts only
+      - no financial actions
+      - no em dashes in any written file or message
+      - outbound writing ran anti-ai then de-slop
+      - Old/ not read without asking, E:\Obsidian\ never read
+
+  - id: G5
+    name: Close
+    when: end
+    pillars: [1, 3, 5]
+    check:
+      - every PASS above cites evidence
+      - files changed are listed
+      - non-trivial changes logged in HANDOFF.md
+      - each FAIL / UNKNOWN goes to HANDOFF.md Open Items
+
+stop_rule: Same approach fails the same way twice, stop and ask. No third blind variant.

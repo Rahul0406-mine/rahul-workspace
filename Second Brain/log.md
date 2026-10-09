@@ -32,3 +32,5 @@ Append-only. One line per operation.
 ## [2026-09-24] ingest | Created repos/ at the workspace root: source snapshots (no .git, pinned commits) of the 5 repos ranked worth studying in study/gtm-repo-landscape.md (gtm-eng-skills, swan-gtm/gtm-skills, gtm-signal-scoring, coldoutboundskills, gtm-agents). The other 9 stay in E:\Reference\gtm-repos\. Upstream CLAUDE.md and AGENTS.md files renamed to *.upstream.md so they do not auto-load.
 
 ## [2026-09-24] ingest | Added GTM-Strategist/gtm-strategist-skills (Maja Voje) to repos/ at Rahul's request, overriding the landscape ranking (rank 9 on the prospecting chain). Its CLAUDE.md and .claude/ renamed to *.upstream so they do not auto-load. repos/ now holds 6 snapshots.
+
+## [2026-10-06] study | Exa GTM Toolkit studied and tested with our key. Built Work/job-radar/ (Exa + free feeds + ATS APIs + gated opencli + watchlist). Note: study/article--exa-gtm-toolkit.md. Angles A4-A6 added.
