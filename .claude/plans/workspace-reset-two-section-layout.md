@@ -6,7 +6,7 @@ Rahul asked for a judgment of the workspace against HARNESS.md. Audit result: 0 
 
 ## Decisions confirmed by Rahul
 - Layout: **Second Brain (knowledge only, 3 folders) + new top-level `Work/` (execution outputs)**. Skills/agents stay in `.claude/`.
-- Live threads: **Carousel Creator, Video Editor (Remotion), BENCH playbook**. Apify sourcing pipeline is archived.
+- Live threads: **Carousel Creator, Video Editor (Remotion)**. Apify sourcing pipeline is archived.
 - Bulk: repos move outside the workspace (re-clonable), web-articles archived.
 - Scope: **workspace only**. Global `E:\.claude\` untouched; conflicts are listed at the end for Rahul.
 - Dead files go to `Old/` (never deleted, never read).
@@ -32,11 +32,11 @@ E:\Rahul Workspace\
   Second Brain\              KNOWLEDGE (read, learn, reference; nothing ships from here)
     index.md                 one catalog for all 3 folders (replaces wiki/index.md + log.md + wiki/CLAUDE.md)
     study\                   objective 1: one note per source/concept studied
-    dream100-research\       objective 3 inputs: BENCH Phase 1 research, Posting Machine AI, scoring framework, job-source stack, stage-zero findings
+    dream100-research\       objective 3 inputs: Posting Machine AI, scoring framework, job-source stack, stage-zero findings
     reference\               external/static: ask-ai-what-do-you-think, repo landscape index, saved technique notes
   Work\                      EXECUTION (things that ship)
     posts\                   objective 2: angles.md, drafts\, shipped\
-    playbooks\               objective 3 outputs: BENCH playbook, outreach artifact, Boards\BENCH canvas
+    playbooks\               objective 3 outputs: outreach artifact
   Carousel Creator\          execution tool, stays in place (own CLAUDE.md/TASTE.md)
   Video Editor\              execution tool, stays in place (path is a standing rule)
   .claude\
@@ -64,7 +64,6 @@ Branch first: `refactor-workspace-two-section-layout`. Per project git rules: fi
 - `wiki\concepts\gtm-repo-landscape.md` -> `study\` (fix its "14 repos" claim to match the 7 kept externally). `raw\research\ask-ai-what-do-you-think.md`, `raw\thoughts\jordan-crowford.md` -> `reference\`.
 - `wiki\index.md`, `wiki\log.md` merged into one `Second Brain\index.md`. Drop `wiki\CLAUDE.md` rulebook (ingest/lint overhead with no loop).
 - Empty folders (`raw\content`, `raw\learning`, `wiki\content-pipeline`, `wiki\sources`) removed.
-- `Boards\BENCH\01-one-page-endgame.canvas` -> `Work\playbooks\`.
 
 **3. Build the missing execution layer (2 skills + 1 command, nothing more)**
 - `study` skill: source in (URL/repo/video) -> one note in `study\` (what it is, who did it before us, what to copy, the 1% improvement) -> appends 3 post angles to `Work\posts\angles.md`. Enforces the standing rules "study who already did it" and "never invent from thin air".

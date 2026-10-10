@@ -1,0 +1,690 @@
+# workspace.yaml
+# Map of the whole Rahul Workspace: what is where, what each item is for,
+# which skill, command, hook or task uses it, and which file format it
+# must use.
+# Each entry shows "format_now" (what exists today) and "format_target"
+# (what it must become under format_policy). Nothing has been converted yet.
+# Rahul reviews this file before any conversion starts.
+
+meta:
+  version: 2
+  created: 2026-10-09
+  updated: 2026-10-09
+  root: "E:\\Rahul Workspace"
+  owner: Rahul
+  rule: >
+    One entry per folder or key file. When a file or folder is created,
+    moved, renamed, converted or retired, update its entry in the same task.
+  legend:
+    status:
+      active: in use now
+      built: exists and runs, not wired into the harness yet
+      draft: exists, not approved or not in use
+      reference: kept to read and copy from, no further work
+      closed: finished work, kept as a record
+      parked: kept, not current work
+      archive: old material, ask Rahul before reading
+      empty: folder exists, nothing in it yet
+    git:
+      tracked: committed by Rahul
+      ignored: in .gitignore, local only
+    reader:
+      rahul: a person reads it
+      claude: Claude reads it to remember, decide or execute
+      script: code parses it
+    change:
+      keep: format_now already matches format_target
+      convert: rewrite in format_target, then retire the old file
+      thin: platform forces Markdown; keep a short stub that points to structured files
+      generate: built by a script from structured files; never edited by hand
+      decide: Rahul decides first
+
+# ---------------------------------------------------------------
+# 0. Format policy (decided by Rahul 2026-10-09)
+# ---------------------------------------------------------------
+format_policy:
+  principle: >
+    Markdown is for Rahul to read and study. It is never Claude's memory,
+    never Claude's instructions, never Claude's state. Anything Claude must
+    remember, follow or execute is structured data or code.
+  by_reader:
+    rahul_reads:
+      formats: [md, html, pdf, docx, xlsx, png]
+      use_for: study notes, research write-ups, reviews, playbooks, drafts, human views of state
+    claude_follows:
+      formats: [yaml]
+      use_for: rules, read map, process steps, pipelines, gates, tool routing, skill steps, plans
+    claude_remembers:
+      formats: [yaml, json, jsonl]
+      use_for: current state, task state, handovers, decisions, memory facts, logs
+    script_parses:
+      formats: [json, jsonl, csv, yaml]
+      use_for: schemas, run records, trackers, ledgers, datasets
+    logic:
+      formats: [py, ps1, js, ts]
+      use_for: hooks, validators, wrappers, pipelines, generators
+  format_rules:
+    yaml: config and instructions that Rahul may also edit by hand
+    json: one record a script writes or checks; JSON Schema for inputs and outputs
+    jsonl: append-only lists (logs, trackers, angles, leads)
+    csv: flat tables for spreadsheets; must have a source column
+    md: human reading only; if Claude needs a fact from it, that fact also lives in yaml or json
+  human_views:
+    rule: >
+      When Rahul needs to read structured state (for example HANDOFF), a script
+      generates an md or html view from the yaml or json. The view is never
+      edited and never read by Claude as a source.
+  platform_forced_md:
+    note: >
+      Claude Code only loads these as Markdown. They stay md, but thin:
+      frontmatter plus a pointer to the structured file that holds the content.
+    files:
+      - CLAUDE.md (auto-loaded every session)
+      - .claude/skills/<name>/SKILL.md
+      - .claude/commands/<name>.md
+      - .claude/agents/<name>.md
+      - memory/<name>.md and MEMORY.md (outside the workspace)
+  md_stays:
+    decided: 2026-10-09
+    files: [CLAUDE.md, HANDOFF.md, agents/*.md, commands/*.md, workflow md (one per task, explains the pipeline for Rahul), skills/*/SKILL.md]
+    model: >
+      MD files are the top layer: blocks that give context. Code and
+      structured files (pipelines, gates, rules, schemas) connect the blocks.
+      When a pipeline fires, it names exactly which file or agent to read,
+      which rules to follow and what to compare the output against.
+  bad_output:
+    decided: 2026-10-09
+    definition: >
+      Contradicting an earlier agreed decision, agreeing with everything
+      Rahul says, or losing an agreed approach and returning to square one.
+    good_output: >
+      Remembers what was proposed, what was agreed, what was opted out of,
+      and what Rahul likes, and builds on it.
+    planned_fix: per-chat task folder that holds that chat's context (Doc 2 section 8, D16, D20); built later in this restructure
+  retry_limit:
+    decided: 2026-10-09
+    rule: try two times; on the second failure stop and show Rahul both attempts
+  reviewer_agent:
+    status: on hold until discussed during the restructure
+  gates:
+    decided: 2026-10-09
+    rule: >
+      Gates are per task, not global. Each gate carries the context and the
+      judging rules for one task, for example research-for-content differs
+      from research-for-a-company or research-for-a-lead. Gates are written
+      one task at a time as each task is restructured, not all at once.
+  session_start:
+    decided: 2026-10-09
+    rule: >
+      Every session starts with three things in context: CLAUDE.md (loaded
+      by Claude Code), the HANDOFF state, and a compact overview of this
+      file. Nothing else is read until a task needs it; the overview says
+      where to look.
+    mechanism:
+      CLAUDE.md: loaded automatically by Claude Code
+      handoff: injected by a SessionStart hook
+      workspace_overview: generated from workspace.yaml by a script (about 40 lines), injected by the same hook
+      after_compaction: the same hook fires again (source = compact)
+    full_map: workspace.yaml is read in full only when a task creates, moves or converts a file
+    status: decided, not built
+
+# ---------------------------------------------------------------
+# 1. Root files
+# ---------------------------------------------------------------
+root_files:
+  CLAUDE.md:
+    purpose: Project rules and read map. Loaded automatically every session.
+    reader: [claude]
+    format_now: md
+    format_target: md (thin) + rules.yaml
+    change: thin
+    target_note: Hard rules, how-to-work rules and read map move to rules.yaml. CLAUDE.md keeps a short header and loads rules.yaml.
+    status: active
+    git: tracked
+  HANDOFF.md:
+    purpose: Current state. What was done, decisions, learnings, next, open items.
+    reader: [claude, rahul]
+    format_now: md+frontmatter
+    format_target: md+frontmatter
+    change: keep (Rahul decision 2026-10-09; injected at session start by hook)
+    used_by: [session start, /wrap-up command, week-check command]
+    status: active
+    git: tracked
+  decisions.jsonl:
+    purpose: Single log of agreed decisions. One line each (id, date, topic, decision, why, supersedes, source). Checked before every proposal.
+    reader: [claude, script]
+    format_now: jsonl
+    change: keep
+    update_rule: append only; a changed decision gets a new line with supersedes set
+    status: active
+    git: tracked
+  parked.jsonl:
+    purpose: Ideas raised mid-task that matter but not now. One line each (id, date, idea, why_important, when, how, status). Claude reminds Rahul when the "when" arrives.
+    reader: [claude]
+    format_now: jsonl
+    change: keep
+    update_rule: append; set status to done or dropped by adding a new line with the same id
+    status: active
+    git: tracked
+  workspace.yaml:
+    purpose: This file. Map of every folder and key file with its format.
+    reader: [claude, rahul]
+    format_now: yaml
+    format_target: yaml
+    change: keep
+    status: draft
+    git: tracked
+  .gitignore:
+    purpose: Keeps secrets, local state, transcripts, venvs and nested repos out of git.
+    format_now: text
+    change: keep
+    status: active
+    git: tracked
+  .env:
+    purpose: API keys for scripts. Key names only are ever written elsewhere.
+    reader: [script]
+    format_now: text (NAME=value)
+    change: keep
+    status: active
+    git: ignored
+  .mcp.json:
+    purpose: Workspace MCP servers (sequential-thinking, context7, exa, sgai, tavily, composio).
+    reader: [script]
+    format_now: json
+    change: keep
+    status: active
+    git: ignored
+
+# ---------------------------------------------------------------
+# 2. .claude/  (instructions, harness, config)
+# ---------------------------------------------------------------
+claude_dir:
+  .claude/settings.json:
+    purpose: Project hooks and enabled plugins.
+    format_now: json
+    change: keep
+    status: active
+    git: tracked
+  .claude/settings.local.json:
+    purpose: Local overrides.
+    format_now: json
+    change: keep
+    status: active
+    git: ignored
+  .claude/tools/tools.yaml:
+    purpose: Every tool and API - rules, how to invoke, auth, known issues, status (DEC-008, DEC-044).
+    reader: [claude]
+    format_now: yaml
+    status: active
+    git: tracked
+  .claude/HARNESS.md:
+    purpose: 7 pillars, task loop, scoring, stop rule.
+    reader: [claude]
+    format_now: md
+    format_target: .claude/harness/gates.yaml (pillars, scoring, stop rule added)
+    change: convert
+    target_note: Removes the second home for gates (Doc 1 gap 8).
+    status: active (text only, nothing checks it)
+    git: tracked
+  .claude/launch.json:
+    purpose: Launch config for the Video Editor dev server.
+    format_now: json
+    change: keep
+    status: parked
+    git: tracked
+  .claude/statusline:
+    purpose: Old learning-stages note. Not wired to the status line.
+    format_now: md (no extension)
+    change: decide
+    target_note: Predates the job-hunt goal. Suggest move to Old/.
+    status: parked
+    git: tracked
+  .claude/docs/:
+    purpose: Process detail, one topic per file.
+    reader: [claude]
+    format_now: md
+    format_target: yaml (see each file)
+    change: convert
+    status: active
+    git: tracked
+    files:
+      session-pipeline.md:
+        purpose: how every task runs (brief, execute, report)
+        format_target: .claude/pipelines/session.yaml
+      human-truth.md:
+        purpose: evidence tiers T1 to T4 for claims about people
+        format_target: rules.yaml section evidence_tiers
+      job-hunt.md:
+        purpose: project 1 detail (Job Hunt)
+        format_target: state/goal.yaml
+      content-creation.md:
+        purpose: project 2 detail (Content Creation); placeholder created 2026-10-09
+        format_target: to decide when the project is restructured
+      layout.md:
+        purpose: where files live
+        format_target: retired; this file (workspace.yaml) replaces it
+      git.md:
+        purpose: git workflow, Rahul runs git
+        format_target: rules.yaml section git
+      handoff.md:
+        purpose: how to write HANDOFF and handovers
+        format_target: .claude/pipelines/handoff.yaml
+      cloud-sessions.md:
+        purpose: how to work without the E drive
+        format_target: rules.yaml section cloud_sessions
+  .claude/skills/:
+    purpose: Workspace skills. See section 6.
+    reader: [claude]
+    format_now: md+frontmatter (SKILL.md) + references/ (md) + scripts/
+    format_target: SKILL.md (thin) + steps.yaml + references as yaml where Claude follows them
+    change: thin
+    target_note: >
+      SKILL.md keeps frontmatter (name, description, triggers) and one line
+      that loads steps.yaml. Steps, gates, inputs and outputs live in
+      steps.yaml. Word banks and check lists become yaml lists.
+    status: active
+    git: tracked
+  .claude/commands/:
+    purpose: Slash commands.
+    reader: [claude]
+    format_now: md
+    format_target: md (thin) + yaml steps
+    change: thin
+    files:
+      wrap-up.md:
+        purpose: save state, plans, decisions, HANDOFF and the conversation before /clear or /compact (DEC-034)
+      week-check.md:
+        purpose: weekly review against the job-hunt goal
+        format_target: week-check.md (thin) + .claude/pipelines/week-check.yaml
+    status: active
+    git: tracked
+  .claude/hooks/:
+    purpose: Project hook scripts.
+    format_now: ps1
+    change: keep
+    files:
+      caveman-activate.ps1:
+        purpose: turns on caveman reply mode at session start
+        wired_in: .claude/settings.json SessionStart
+    status: active
+    git: untracked (new 2026-10-09)
+  Building/:
+    purpose: Staging area (DEC-043). One subfolder per task with placement.yaml. Files move live only on Rahul's "place them"; staged copy deleted after with his yes.
+    status: active (2026-10-09)
+    git: untracked (new 2026-10-09)
+  .claude/templates/:
+    purpose: One template per file type a section needs (DEC-039). Copy, fill every field.
+    status: active (S0, 2026-10-09)
+    git: untracked (new 2026-10-09)
+    files:
+      section.template.yaml: { purpose: "six parts of a section; filled copies go to .claude/sections/<id>.yaml" }
+      agent.template.md: { purpose: "agent file for .claude/agents/" }
+      workflow.template.md: { purpose: "pipeline explained for Rahul" }
+      pipeline.template.yaml: { purpose: "step file with per-step gates; filled copies go to .claude/pipelines/<id>.yaml" }
+      tools.entry.template.yaml: { purpose: "one entry in .claude/tools/tools.yaml (DEC-008)" }
+      script.template.py: { purpose: "python script skeleton; exit 0 pass, 1 error, 2 gate blocked" }
+  .claude/harness/:
+    purpose: Harness. gates.yaml v2 (2026-10-09, DEC-040), schemas, validator, run records.
+    status: gates.yaml v2 live; validate_run.py and flow.md STALE (still read v1 gates), rewrite when the J1 runner is built
+    git: tracked
+    files:
+      gates.yaml:
+        format_now: yaml
+        change: keep
+      contract.schema.json:
+        format_now: json
+        change: keep
+      output.schema.json:
+        format_now: json
+        change: keep
+      validate_run.py:
+        format_now: py
+        change: keep
+      flow.md:
+        purpose: block diagrams of the gate flow
+        reader: [rahul]
+        format_now: md
+        change: keep (human view only)
+      runs/:
+        purpose: one folder per task run (contract.json, output.json)
+        format_now: json
+        change: keep
+  .claude/plans/:
+    purpose: Live plans, named for the task.
+    reader: [claude]
+    format_now: md
+    format_target: yaml (goal, done_when, steps with gates, risks, status)
+    change: convert
+    status: active (3 plans, status not checked)
+    git: tracked
+    files: [carousel-visual-tooling-discovery.md, gtm-repo-landscape-study.md, workspace-reset-two-section-layout.md]
+  .claude/agents/:
+    status: empty
+  .claude/output-styles/:
+    status: empty
+  .claude/plugins/:
+    status: empty
+  .claude/worktrees/:
+    status: empty
+    git: ignored
+
+# ---------------------------------------------------------------
+# 3. Second Brain/  (KNOWLEDGE for Rahul to study; nothing ships)
+# ---------------------------------------------------------------
+second_brain:
+  target:
+    decided: 2026-10-09
+    status: agreed, not built; may change as we work
+    top_level: [.claude/, brain/, Work/, archive/, plus repos/ and scripts/]
+    rename: Second Brain/ becomes brain/
+    rule: >
+      Topic first. brain/ holds only finished, extracted knowledge. Nothing
+      raw, nothing waiting to be processed; raw captures stay in the task
+      folder of the chat working on them.
+    layout:
+      brain/index.yaml: script-built list of all topics (Claude)
+      brain/log.jsonl: one line per write (date, topic, file, change)
+      brain/<topic>/topic.yaml: Claude's card (what, why for goal, subtopics, related, files, last_verified)
+      brain/<topic>/overview.md: Rahul's page (plain words, what we know, open questions)
+      brain/<topic>/knowledge/: our understanding, one concept per file, every claim linked to a resource
+      brain/<topic>/resources/: one note per thing studied (source link, what it says, what to copy)
+      brain/<topic>/references/: reusable methods, frameworks, templates, named operators
+    cross_topic: a source lives in one topic; other topics list it under related in topic.yaml; no copies
+    first_topics:
+      gtm-engineering: [x-devanshar05, x-eshaankansal, x-suprva02, gtm-repo-landscape, article--exa-gtm-toolkit]
+      agent-harness: [x-0xjmori harness, x-0xwhrrari harness, x-hanakoxbt loops-and-graphs]
+      company-research: [dream100-pipeline, dream100-scoring-framework, stage-zero-findings, Competitor-Research-Methodology, jordan-crowford]
+      job-search: [gtm-job-source-stack]
+    leaves_brain:
+      posting-machine csv and json: Work/data/
+      posting-machine-ai company thread: Work/ (company work, not topic knowledge)
+      ask-ai-what-do-you-think.md: simulate-perspectives skill folder
+  Second Brain/index.md:
+    purpose: Folder rules plus an index of notes.
+    reader: [claude, rahul]
+    format_now: md
+    format_target: Second Brain/index.yaml (source, built from note frontmatter) + index.md (generated view)
+    change: generate
+    target_note: The folder rules inside it move to rules.yaml.
+    used_by: [study skill, week-check command]
+    status: active
+    git: tracked
+  Second Brain/log.md:
+    purpose: Append-only log, one line per operation.
+    reader: [claude]
+    format_now: md
+    format_target: Second Brain/log.jsonl
+    change: convert
+    used_by: [study skill]
+    status: active
+    git: tracked
+  Second Brain/study/:
+    purpose: One note per source studied. Rahul's study material.
+    reader: [rahul]
+    format_now: md (most files lack frontmatter)
+    format_target: md+frontmatter
+    change: keep (add frontmatter)
+    target_note: >
+      Stays md because Rahul studies it. Frontmatter holds the facts a script
+      needs (type, source, studied, last_verified, tags). Facts a skill reuses
+      (fact spine for draft-post) are pulled from frontmatter, not from prose.
+    used_by: [study skill (writes), draft-post skill (reads), week-check command]
+    status: active (8 notes)
+    git: tracked
+  Second Brain/reference/:
+    purpose: Static external material and methods.
+    reader: [rahul]
+    format_now: md
+    change: keep (add frontmatter)
+    used_by: [simulate-perspectives skill]
+    status: reference (3 files)
+    git: tracked
+  Second Brain/dream100-research/:
+    purpose: Company research method and company threads.
+    reader: [rahul]
+    format_now: mixed (md, csv, json)
+    change: keep md; move csv and json out
+    status: reference
+    git: tracked
+    contents:
+      dream100-pipeline.md:
+        purpose: 5-stage method (pick, research, angle, copy, post)
+        target_note: the method steps also become a pipeline yaml when the playbook pipeline is built
+      dream100-scoring-framework.md:
+        purpose: pick gates and weighted score
+        target_note: the score weights become yaml when a script scores companies
+      stage-zero-findings.md:
+        purpose: validated findings
+      gtm-job-source-stack.md:
+        purpose: where GTM roles surface; provenance partial
+      posting-machine-ai.md:
+        purpose: pointer page for one candidate
+      posting-machine-ai-2026-08-28/:
+        purpose: full research for one candidate
+        issue: csv and json data sit inside knowledge; move to Work/data/
+      stage-zero-research/:
+        purpose: plan, pilot, stage-1, stage-2, processed findings
+
+# ---------------------------------------------------------------
+# 4. Work/  (EXECUTION: outputs and live data)
+# ---------------------------------------------------------------
+work:
+  Work/job-radar/:
+    purpose: Daily digest of GTM Engineer roles and freshly funded startups.
+    run: "python -I Work/job-radar/radar.py (09:00 to 22:00)"
+    status: active
+    git: tracked (state files ignored)
+    files:
+      radar.py:          { format_now: py, change: keep, purpose: main run }
+      gates.py:          { format_now: py, change: keep, purpose: caps and lockouts for browser calls }
+      sweep.py:          { format_now: py, change: keep, purpose: gated browser search }
+      newsfeed.py:       { format_now: py, change: keep, purpose: funding news from RSS and gated pages }
+      watchlist.py:      { format_now: py, change: keep, purpose: polls funded companies for new GTM roles }
+      gtmpulse.py:       { format_now: py, change: keep, purpose: GTM Pulse job board feed }
+      README.md:         { format_now: md, change: keep, reader: [rahul], purpose: runbook for Rahul }
+      digests/:          { format_now: md, change: keep, reader: [rahul], purpose: one digest per run }
+      leads.jsonl:       { format_now: missing, format_target: jsonl, change: convert, purpose: machine copy of each digest's leads (Doc 1 file H) }
+      ledger.json:       { format_now: json, change: keep, git: ignored }
+      seen.json:         { format_now: json, change: keep, git: ignored }
+      watchlist.json:    { format_now: json, change: keep, git: ignored }
+      watch-ignore.json: { format_now: json, change: keep }
+  Work/playbooks/:
+    purpose: Company GTM playbooks (double as job applications).
+    reader: [rahul]
+    status: active
+    git: tracked
+    contents:
+      assivo/:
+        purpose: Assivo pilot (approach-notes.html, assivo-cost-model.xlsx)
+        format_now: html, xlsx
+        change: keep
+        issue: project or playbook undecided (Doc 1 D7)
+  Work/posts/:
+    purpose: Proof-of-work posts for LinkedIn and X.
+    status: active
+    git: tracked
+    contents:
+      angles.md:
+        purpose: post angle list
+        reader: [claude, rahul]
+        format_now: md
+        format_target: angles.jsonl (source) + angles.md (generated view)
+        change: convert
+        used_by: [study skill (appends), draft-post, week-check]
+      drafts/:
+        purpose: post drafts for Rahul to edit and post
+        reader: [rahul]
+        format_now: md
+        change: keep
+      shipped/:
+        status: empty
+        format_target: replaced by published.jsonl (date, platform, url, angle_id)
+        change: convert
+    issues: [de-slop skill points to Work/posts/de-slop-log.md, which does not exist]
+  Work/reviews/:
+    purpose: Review documents for Rahul to mark.
+    reader: [rahul]
+    format_now: docx, pdf
+    change: keep
+    status: active
+    git: tracked
+    files:
+      2026-10-08-workspace-harness-review.docx: { purpose: "Doc 1, decisions D1 to D15" }
+      2026-10-09-templates-and-toolkit.docx:    { purpose: "Doc 2, decisions D16 to D31" }
+
+# ---------------------------------------------------------------
+# 5. Other root folders
+# ---------------------------------------------------------------
+other_folders:
+  handovers/:
+    purpose: One record per finished job. Never edited after.
+    reader: [claude]
+    format_now: md
+    format_target: yaml (what was done, ruled out, open, decisions, goal_contribution)
+    change: convert (new files only; old md handovers stay as they are)
+    used_by: [HANDOFF pointer]
+    status: active (9 files)
+    git: tracked
+  chats/:
+    purpose: One folder per chat (DEC-031, DEC-032, DEC-033). chats/<YYYY-MM-DD>-<chat title>/ (starts as <date>-<short id> until the title is set)
+    contents:
+      session.yaml: id, started, title, projects, tasks, status, tokens (hook creates, Claude fills, scripts/save-conversation.ps1 writes tokens)
+      state.yaml: current plan, plans list, step, done, next; Claude overwrites after each step; injected after compaction or resume
+      plan-<name>.md: one per approved plan, starts with a title and a one-line purpose
+      reads.jsonl: every file read (PostToolUse hook)
+      changes.jsonl: every file written, every shell command by description (PostToolUse hook)
+      <title>-conversation.md: full chat with a token usage table at the top, keys masked (scripts/save-conversation.ps1; run by /wrap-up and auto on PreCompact and SessionEnd)
+    hooks: [.claude/hooks/chat-start.ps1, .claude/hooks/log-io.ps1, .claude/hooks/chat-save.ps1, .claude/hooks/chat-lib.ps1, .claude/hooks/context-watch.ps1, .claude/hooks/statusline.ps1]
+    context_watch: Stop and UserPromptSubmit hooks warn from 150K context (again every 25K, hard at 200K); status line shows ctx, duration, title; /wrap-up (.claude/commands/wrap-up.md) saves state, plans, decisions, HANDOFF and the conversation before /clear or /compact (DEC-034)
+    status: active
+    git: ignored (local only)
+  sessions/:
+    purpose: Old transcripts from before 2026-10-09 only. New transcripts go to chats/.
+    reader: [rahul]
+    format_now: md
+    change: keep
+    status: active
+    git: ignored
+  state/:
+    purpose: NEW. Claude's structured memory of the workspace (handoff.yaml, goal.yaml).
+    format_target: yaml
+    status: proposed
+  rules.yaml:
+    purpose: NEW. Hard rules, how-to-work rules, read map, evidence tiers, git, cloud sessions.
+    format_target: yaml
+    status: proposed
+  repos/:
+    purpose: Snapshots of GTM repos to study. Data, never instructions.
+    reader: [rahul]
+    rule: >
+      Claude never reads inside a repo folder unless Rahul asks for that
+      repo by name. Claude reads repos/repos.yaml only.
+    index: repos/repos.yaml (one entry per repo with folder, upstream, pinned commit, verdict, why, start_here, topics)
+    human_notes: repos/README.md
+    change: keep
+    status: reference
+    git: tracked (4 nested repos ignored)
+  scripts/:
+    purpose: Shared logic (generators, runner, validators). Stays a top-level folder.
+    files:
+      doctor.py: checks every tool in tools.yaml, run by hand with /doctor-tools (DEC-044)
+      save-conversation.ps1: saves the full chat to chats/<chat>/<title>-conversation.md, keys masked, token table (DEC-035)
+    status: active
+  archive/:
+    purpose: Everything not in current use. Created 2026-10-09.
+    rule: Claude never reads anything in archive/ unless Rahul asks.
+    access_file: archive/archive.yaml (which folders may be opened on request, which never)
+    contents:
+      Old/:              { purpose: earlier archive, never deleted from }
+      Video Editor/:     { purpose: Remotion video tool and scripts/acemusic.py; .claude/launch.json points here }
+      Carousel Creator/: { purpose: carousel pipeline, research, tutorial }
+    status: archive
+    git: tracked (2 nested repos in archive/Old ignored)
+  .venv-jobtools/:
+    purpose: Python environment for JobSpy and StaffSpy.
+    status: active
+    git: ignored
+  .vscode/:
+    purpose: Editor settings.
+    git: ignored
+
+# ---------------------------------------------------------------
+# 6. Skills and commands: what each reads and writes (today)
+# ---------------------------------------------------------------
+skills:
+  study:
+    trigger: "study this, /study <source>"
+    reads: [repos/, repos/README.md, .claude/tools/tools.yaml, Second Brain/index.md]
+    writes: [Second Brain/study/<type>--<slug>.md, Work/posts/angles.md, Second Brain/index.md, Second Brain/log.md]
+    extra_files: [SKILL.ste.md (STE draft, Doc 1 D11)]
+  draft-post:
+    trigger: "draft this angle, /draft-post"
+    reads: [Work/posts/angles.md, Second Brain/study/]
+    calls: []  # anti-ai, de-slop, humanizer run only when Rahul names them
+    writes: [Work/posts/drafts/YYYY-MM-DD-<slug>.md]
+  anti-ai:
+    trigger: "only when named: /anti-ai"
+    reads: [references/tells.md, references/wordbank.md]
+    writes: []
+  de-slop:
+    trigger: "de-slop, slop check, is this good to send"
+    reads: [references/checks/, references/contexts/, references/output-format.md]
+    writes: [Work/posts/de-slop-log.md (missing)]
+  humanizer:
+    trigger: "only when Rahul says: humanize this"
+    source: github.com/blader/humanizer (git clone)
+    role: main writing gate; writing only, never thinking or other tasks
+    writes: []
+  diagram-design:
+    trigger: "Rahul asks for a diagram"
+    source: github.com/cathrynlavery/diagram-design (skills/diagram-design copied in; also installed as a user-scope plugin)
+    writes: [one self-contained .html file per diagram]
+  sharp-analysis:
+    trigger: "extract insights, strategic read"
+    writes: []
+  simulate-perspectives:
+    trigger: "what do you think, /simulate"
+    reads: [Second Brain/reference/ask-ai-what-do-you-think.md]
+    writes: []
+  board-of-advisers:
+    trigger: "board of advisers, what would X say"
+    runs: scripts/build_report.py
+    writes: [HTML report]
+  caveman:
+    trigger: "caveman mode, /caveman; auto-on by hook"
+    writes: []
+  caveman-commit:
+    trigger: /caveman-commit
+    reads: [.claude/docs/git.md]
+  caveman-review:
+    trigger: /caveman-review
+  caveman-help:
+    trigger: /caveman-help
+
+commands:
+  week-check:
+    reads: [HANDOFF.md, Second Brain/index.md, Second Brain/study/, Work/playbooks/, Work/posts/angles.md, Work/posts/drafts/, Work/posts/shipped/, .claude/docs/human-truth.md]
+    writes: []
+
+hooks:
+  project:
+    SessionStart: [.claude/hooks/caveman-activate.ps1]
+  global:
+    location: C:\Users\DELL\.claude\settings.json
+    note: active config dir; E:\.claude\settings.json does not load
+    Stop: [play-sound.ps1 (reply sound)]
+
+# ---------------------------------------------------------------
+# 7. Outside the workspace (referenced, not owned)
+# ---------------------------------------------------------------
+external:
+  "C:\\Users\\DELL\\.claude\\":
+    purpose: active global Claude Code config, settings.json, credentials
+  "C:\\Users\\DELL\\.claude\\projects\\E--Rahul-Workspace\\memory\\":
+    purpose: persistent memory (platform-forced md, kept thin)
+  "E:\\.claude\\SOUL.md, IDENTITY.md, USER.md":
+    purpose: global identity files; the only global files read here
+  "E:\\Reference\\gtm-repos\\":
+    purpose: full clones of studied repos
+  "E:\\Obsidian\\":
+    rule: never read, no exceptions

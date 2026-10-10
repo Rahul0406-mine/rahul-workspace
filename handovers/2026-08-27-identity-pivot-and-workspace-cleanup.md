@@ -16,7 +16,6 @@ _Backfilled from `HANDOFF.md` during the 2026-09-23 handoff-system cleanup — t
 
 _(these came from later sessions, not this one — moved here only because they lived under the same "Key Decisions Made" section in the old append-only HANDOFF.md and are duplicated in more detail in their own session's handover file; listed for completeness, not because this session made them)_
 
-- (2026-08-31, BENCH research) Whenever Notion/repo/Miro give different structures for the same task, build all versions and compare — never silently pick one. See `handovers/2026-08-31-bench-job-application-research.md`.
 - (2026-08-31) Competitor Analysis built via the repo's own Task 6 structure, not `swan-gtm`'s `competitor-intel` skill (wrong tool — a sales brief, not market research).
 - Sourcing pivoted to company-first, not person-first (LinkedIn identity-resolution risk). See `handovers/2026-08-28-apify-sourcing-pipeline.md`.
 - Keyword-only company search tested, not assumed better — real result was mixed, not a clean win.

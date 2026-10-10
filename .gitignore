@@ -21,8 +21,8 @@ Thumbs.db
 .venv-jobtools/
 *.pkl
 # Nested git repos inside the archive: would push as broken empty links
-Old/Ishan Sharma/Website/
-Old/Old (27th August 2026)/Claude Outputs/Website/
+archive/Old/Ishan Sharma/Website/
+archive/Old/Old (27th August 2026)/Claude Outputs/Website/
 
 # job radar local state
 Work/job-radar/ledger.json
@@ -38,5 +38,14 @@ repos/gtm-flywheel/
 repos/gtm-skills/
 repos/gtm-starter-kit/
 
+# Session transcripts (save-session skill): can carry keys and private text
+sessions/
+
 # Editor settings
 .vscode/
+
+# Per-chat folders (state, logs, full transcripts): local only, never pushed
+chats/
+
+# Backups of MCP config may hold keys
+.mcp.json.bak*

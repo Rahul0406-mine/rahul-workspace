@@ -7,7 +7,7 @@ Two sections. Test for where a file lives: does it produce an output someone els
 Things read, studied, researched. Nothing ships from here.
 
 - `study/`: one note per source. Rules and format in `Second Brain/index.md`. Frontmatter carries `source`, `last-verified`. A raw capture sits as `status: resource, studied when a task uses it` until a task actually studies it, see the `study` skill.
-- `dream100-research/`: company research, one thread per company. BENCH is closed (2026-09-29), kept in place as a reference sample, no further work on it.
+- `dream100-research/`: company research, one thread per company.
 - `reference/`: static external material.
 
 ## Execution: `Work/`, `.claude/`, tools
@@ -22,6 +22,7 @@ Things that produce an output.
 ## Other folders
 
 - `handovers/`: per-job session records.
+- `sessions/`: full session transcripts from the `save-session` skill. Gitignored, local only.
 - `HANDOFF.md`: current state, overwritten each time, never a history log.
 - `.claude/HARNESS.md`: the self-check.
 - `.claude/plans/`: live plans only. Named for the task, never the harness's random default name. Relocate and rename here the moment a plan is approved.

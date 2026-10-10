@@ -1,0 +1,83 @@
+{
+    "hooks":  {
+                  "SessionStart":  [
+                                       {
+                                           "hooks":  [
+                                                         {
+                                                             "type":  "command",
+                                                             "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Rahul Workspace/.claude/hooks/caveman-activate.ps1\"",
+                                                             "timeout":  10
+                                                         },
+                                                         {
+                                                             "type":  "command",
+                                                             "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Rahul Workspace/.claude/hooks/chat-start.ps1\"",
+                                                             "timeout":  15
+                                                         }
+                                                     ]
+                                       }
+                                   ],
+                  "PostToolUse":  [
+                                      {
+                                          "matcher":  "Read|Grep|Glob|Write|Edit|NotebookEdit|Bash|PowerShell",
+                                          "hooks":  [
+                                                        {
+                                                            "type":  "command",
+                                                            "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Rahul Workspace/.claude/hooks/log-io.ps1\"",
+                                                            "timeout":  10
+                                                        }
+                                                    ]
+                                      }
+                                  ],
+                  "PreCompact":  [
+                                     {
+                                         "hooks":  [
+                                                       {
+                                                           "type":  "command",
+                                                           "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Rahul Workspace/.claude/hooks/chat-save.ps1\"",
+                                                           "timeout":  120
+                                                       }
+                                                   ]
+                                     }
+                                 ],
+                  "SessionEnd":  [
+                                     {
+                                         "hooks":  [
+                                                       {
+                                                           "type":  "command",
+                                                           "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Rahul Workspace/.claude/hooks/chat-save.ps1\"",
+                                                           "timeout":  120
+                                                       }
+                                                   ]
+                                     }
+                                 ],
+                  "Stop":  [
+                               {
+                                   "hooks":  [
+                                                 {
+                                                     "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Rahul Workspace/.claude/hooks/context-watch.ps1\"",
+                                                     "timeout":  15,
+                                                     "type":  "command"
+                                                 }
+                                             ]
+                               }
+                           ],
+                  "UserPromptSubmit":  [
+                                           {
+                                               "hooks":  [
+                                                             {
+                                                                 "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Rahul Workspace/.claude/hooks/context-watch.ps1\"",
+                                                                 "timeout":  15,
+                                                                 "type":  "command"
+                                                             }
+                                                         ]
+                                           }
+                                       ]
+              },
+    "enabledPlugins":  {
+                           "i-have-adhd@i-have-adhd":  true
+                       },
+    "statusLine":  {
+                       "command":  "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Rahul Workspace/.claude/hooks/statusline.ps1\"",
+                       "type":  "command"
+                   }
+}

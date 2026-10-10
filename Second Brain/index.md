@@ -28,7 +28,6 @@ Method
 
 Companies
 - [posting-machine-ai.md](dream100-research/posting-machine-ai.md): first candidate, pointer page. Full research in `posting-machine-ai-2026-08-28/`.
-- `bench-job-application/`: **closed 2026-09-29.** BENCH GTM playbook research, Phase 1 (23 docs), Phase 2 (7 docs), Phase 3 (3 docs). First full run of the playbook method, kept in place as a finished reference sample, not archived. No further work on BENCH. Next company-playbook work starts fresh, picked from an actual open GTM Engineer posting (the playbook doubles as the application), format (write-up, deck, video, Notion page) undecided until we're building one.
 
 ## reference/ (static, external material)
 

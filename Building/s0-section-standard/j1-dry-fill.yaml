@@ -1,0 +1,54 @@
+# S0 test: section.template.yaml filled for J1. Dry fill, not live. Gaps found are listed at the end.
+id: J1
+name: Job discovery, radar to qualified leads
+project: job-hunt
+status: proposed
+owner_decisions: [DEC-006, DEC-009, DEC-022, DEC-023, DEC-030, DEC-038]
+depends_on: [S0]
+goal: every day, turn the radar's raw finds into a short list of qualified GTM Engineer leads ready for J2
+done_when: one real radar run produces leads.jsonl lines that each pass the qualify gate, and J2 can read them
+
+info_map:
+  reads:
+    - {path: Work/job-radar/digests/<date>.md, what: daily radar digest, why: raw finds}
+    - {path: Work/job-radar/seen.json, what: links already seen, why: dedup}
+    - {path: .claude/docs/job-hunt.md, what: target role rules, why: qualify rules (needs rewrite, HANDOFF future task 1)}
+  writes:
+    - {path: Work/job-radar/leads.jsonl, format: jsonl, what: one line per qualified lead}
+  trackers: [Work/job-radar/leads.jsonl, Work/pipeline.jsonl]
+  never_reads: [archive/, repos/ content, E:\Obsidian]
+
+agent:
+  file: "none: main thread. A job-finder agent is added only if the qualify step proves too long for the main thread"
+  role: qualify radar finds against the GTM Engineer target
+  model: inherit
+  tools_allowed: [Read, Bash, WebFetch]
+
+pipeline:
+  workflow_md: Work/job-radar/workflow.md (replaces the run notes in README.md)
+  step_file: .claude/pipelines/J1.yaml
+  trigger: Rahul runs the radar daily 09:00 to 22:00, then says "qualify"
+  runner: manual until the shared runner is built in J1
+
+tools:
+  - {name: exa, used_in_step: R2 fetch, cap: 5 calls per run, cost: about $0.05 per run, fallback: ATS APIs only}
+  - {name: ATS public APIs (Ashby, Greenhouse, Lever), used_in_step: R3 verify, cap: UNKNOWN, cost: free, fallback: none}
+  - {name: opencli browser sweep, used_in_step: R2 fetch, cap: gates.py per site, cost: free, fallback: skip with --no-browser}
+
+gates:
+  step_gates: [R1 time and caps (gates.py, built), R3 verify date and workplace, R4 dedup, P1 qualify]
+  session_gates: [A1, A2, A3, A4]
+  judgement_by: main-thread checklist (DEC-007)
+
+test:
+  item: next real radar run
+  expected: leads.jsonl with at least one line passing P1, each with ATS-verified date and workplaceType
+  result: not run
+  evidence: none yet
+  date: none yet
+
+# Gaps found by this fill (template held; these are J1 facts to settle, not template defects):
+# 1. Qualify rules are not written; job-hunt.md must be rewritten first (HANDOFF future task 1).
+# 2. ATS API rate caps are UNKNOWN.
+# 3. Work/pipeline.jsonl does not exist yet; owned by J2 or J1? Proposed: J1 creates it at stage "qualified".
+# Template change made: none needed. Every field had a home.

@@ -18,7 +18,6 @@ Each application is a custom GTM playbook built for that specific company, used 
 
 - Format: undecided. Could be a write-up, a deck, a video, a Notion page. Decided per playbook, when building it, not in advance (correction logged 2026-09-29: do not pre-build a template for a deliverable we haven't built once yet).
 - Whether the target company must have an open posting right now, or can be picked aspirationally: decided per company, not a blanket rule.
-- BENCH: the first attempt, closed 2026-09-29. Kept in place as a reference sample. No structure or template carried forward from it automatically.
 - Submission: draft only until Rahul confirms who submits (still open).
 
 ## Technical vs non-technical

@@ -16,7 +16,7 @@ Objective 1 of the year-end goals: study GTM engineering in depth and turn the l
 ## Steps
 
 1. **Extract with configured tools first, not the Browser pane.**
-   - Web page: WebFetch, or exa / tavily / sgai (see `.claude/TOOLS-REGISTRY.md` if a tool is not loaded).
+   - Web page: WebFetch, or exa / tavily / sgai (see `.claude/tools/tools.yaml` if a tool is not loaded).
    - YouTube: `yt-dlp --write-auto-sub --skip-download` for the transcript. If no captions exist, ask Rahul for notes. Never guess at the content.
    - Repo or file: Read it directly. Read the parts that answer the note's questions, not the whole repo.
 2. **Check for an existing note.** Read `Second Brain/index.md`, grep `Second Brain/study/` for the source or concept. If a note exists, update it and say what changed. Never write a second note for the same thing.

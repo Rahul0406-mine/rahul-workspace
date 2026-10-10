@@ -1,0 +1,8 @@
+task: tool-reach
+files:
+  - {file: scripts/doctor.py, live: scripts/doctor.py, status: placed}
+  - {file: .claude/commands/doctor-tools.md, live: .claude/commands/doctor-tools.md, status: placed}
+  - {file: .claude/tools/tools.yaml, live: .claude/tools/tools.yaml, status: placed, note: replaces .claude/TOOLS-REGISTRY.md (DEC-008)}
+retire: [.claude/TOOLS-REGISTRY.md]
+on_place_also: [update references in CLAUDE.md read map, workspace.yaml, .claude/skills/study/SKILL.md, scripts/doctor.py hint]
+on_place: add scripts/doctor.py and commands/doctor-tools.md to workspace.yaml
