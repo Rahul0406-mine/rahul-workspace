@@ -1,6 +1,7 @@
 """Hard gates for every opencli call made by the job radar. Nothing touches a logged-in
 site except through run_opencli() below. Limits set 2026-10-06, deliberately far under
-public guidance (sources in README.md). Change a number here only with Rahul's say-so.
+public guidance (sources in README.md). Limits and waits raised 2026-10-10 (human pace, runs
+every few days at random times). Change a number here only with Rahul's say-so.
 
 Enforced in code, not by convention:
   - read-only whitelist of commands; anything else raises before opencli is called
@@ -8,7 +9,8 @@ Enforced in code, not by convention:
   - random wait between calls, per site
   - one process at a time (lock file), one call at a time, tab released after every call
   - active hours only (local time)
-  - any block signal (captcha, login wall, 429, restricted) locks that site for 24h, no retry
+  - a real block signal (captcha, auth wall, 429, restricted) locks that site for 24h, no retry
+  - a setup error (not logged in, navigation rejected) stops that site for the run, no lockout
 """
 import datetime as dt, json, os, random, re, subprocess, sys, time
 from pathlib import Path
@@ -22,9 +24,10 @@ LOCKOUT_HOURS = 24
 
 # site: allowed read-only commands, max runs/day, max calls/day, wait range (s) between calls
 GATES = {
-    "linkedin": dict(commands={"search", "job-detail"}, runs=1, calls=6, wait=(25, 60),
-                     per_command={"search": 2, "job-detail": 4}),
-    "twitter":  dict(commands={"search"}, runs=1, calls=5, wait=(15, 40)),
+    "linkedin": dict(commands={"search", "job-detail"}, runs=100, calls=18, wait=(45, 180),
+                     per_command={"search": 8, "job-detail": 10}),
+    "twitter":  dict(commands={"search", "thread", "profile"}, runs=100, calls=25, wait=(45, 180),
+                     per_command={"search": 10, "thread": 10, "profile": 5}),
     "google":   dict(commands={"search", "news"}, runs=2, calls=5, wait=(60, 120)),
     "reddit":   dict(commands={"search"}, runs=1, calls=2, wait=(20, 40)),
 }
@@ -42,7 +45,10 @@ MAX_LIMIT = {"linkedin": 50, "twitter": 30, "google": 20, "reddit": 25}  # items
 
 BLOCK_SIGNS = re.compile(r"captcha|unusual traffic|too many requests|\b429\b|rate.?limit|"
                          r"restricted|suspended|verify (it'?s|you are) (you|human)|security.?(check|block)|"
-                         r"checkpoint|authwall|sign in to|log ?in required|not logged in|login", re.I)
+                         r"checkpoint|authwall", re.I)
+# Setup problems on our side, not the site pushing back: report and stop the site for this run.
+SETUP_SIGNS = re.compile(r"AUTH_REQUIRED|navigation rejected|not logged in|log ?in required|"
+                         r"extension (is )?not connected|daemon", re.I)
 
 
 class GateClosed(Exception):
@@ -140,7 +146,7 @@ def run_opencli(site, command, args, limit):
     _save(d)
 
     cmd = ["opencli", site, command, *args, "--limit", str(limit), "-f", "json", "--keep-tab", "false"]
-    if site == "linkedin" and command == "job-detail":
+    if command in ("job-detail", "profile"):
         cmd.remove("--limit"); cmd.remove(str(limit))
     try:
         p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=180, shell=(os.name == "nt"))
@@ -153,6 +159,9 @@ def run_opencli(site, command, args, limit):
     except Exception:
         data = None
     if p.returncode != 0 or data is None:
+        if SETUP_SIGNS.search(out + err):
+            d = _load(); _event(d, site, f"setup error, no lockout: {(err or out).strip()[:200]}"); _save(d)
+            raise GateClosed(f"{site} {command}: setup error, fix and rerun (no lockout). {(err or out).strip()[:200]}")
         if BLOCK_SIGNS.search(out + err):
             _lockout(site, (err or out).strip())
         d = _load(); _event(d, site, f"call failed rc={p.returncode}: {(err or out).strip()[:200]}"); _save(d)

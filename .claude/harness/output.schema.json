@@ -1,17 +1,20 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Task output",
-  "description": "Written at task end (gate G5). validate_run.py checks it against this schema and gates.yaml.",
+  "description": "Written at task end. validate_run.py checks it against this schema, gates.yaml and the contract, and recounts tokens from the session record.",
   "type": "object",
-  "required": ["id", "finished", "summary", "gates", "files_changed", "handoff_updated", "open_items"],
+  "required": ["id", "finished", "summary", "overall_score", "reason", "output_location", "gates", "tools_used", "tokens", "files_changed", "handoff_updated", "open_items"],
   "additionalProperties": false,
   "properties": {
     "id": { "type": "string", "description": "Same id as the contract" },
-    "finished": { "type": "string", "format": "date-time" },
+    "finished": { "type": "string", "format": "date-time", "description": "With time zone offset. Token counting ends here." },
     "summary": { "type": "string", "minLength": 10, "description": "The text Rahul sees" },
+    "overall_score": { "enum": ["PASS", "FAIL", "PARTIAL"], "description": "PASS only when every gate is PASS or NA" },
+    "reason": { "type": "string", "minLength": 10, "description": "Why this overall score, measured against done_when in the contract" },
+    "output_location": { "type": "array", "minItems": 1, "items": { "type": "string" }, "description": "Where the output was saved (paths or links)" },
     "gates": {
       "type": "object",
-      "description": "One entry per gate id in gates.yaml",
+      "description": "One entry per session gate id in gates.yaml and per step gate name in the contract",
       "additionalProperties": {
         "type": "object",
         "required": ["score"],
@@ -21,6 +24,43 @@
           "evidence": { "type": "string", "description": "Required for PASS: file path, command output, or quote with tier" },
           "note": { "type": "string" }
         }
+      }
+    },
+    "tools_used": {
+      "type": "object",
+      "description": "What was actually used. Every name in the contract appears here, or in not_used with a reason.",
+      "required": ["agents", "tools", "connected_servers"],
+      "additionalProperties": false,
+      "properties": {
+        "agents": { "type": "array", "items": { "type": "string" } },
+        "tools": { "type": "array", "items": { "type": "string" } },
+        "connected_servers": { "type": "array", "items": { "type": "string" } },
+        "not_used": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "reason"],
+            "additionalProperties": false,
+            "properties": {
+              "name": { "type": "string" },
+              "reason": { "type": "string", "minLength": 5 }
+            }
+          }
+        }
+      }
+    },
+    "tokens": {
+      "type": "object",
+      "description": "Tokens for this contract only, counted by count_tokens.py from created in the contract to finished here. Never estimated.",
+      "required": ["input", "output", "cache_write", "cache_read", "total", "messages"],
+      "additionalProperties": false,
+      "properties": {
+        "input": { "type": "integer", "minimum": 0 },
+        "output": { "type": "integer", "minimum": 0 },
+        "cache_write": { "type": "integer", "minimum": 0 },
+        "cache_read": { "type": "integer", "minimum": 0 },
+        "total": { "type": "integer", "minimum": 0 },
+        "messages": { "type": "integer", "minimum": 0, "description": "Assistant messages counted, each once" }
       }
     },
     "files_changed": { "type": "array", "items": { "type": "string" } },
