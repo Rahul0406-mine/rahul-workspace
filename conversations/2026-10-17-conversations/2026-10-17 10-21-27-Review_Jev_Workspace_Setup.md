@@ -1524,6 +1524,8 @@ The first important finding is that Jev-for-all is not one giant decision pipeli
 
 ## 1. The horizontal hierarchy
 
+![Diagram 1](diagrams/review-jev-01.png)
+
 ```mermaid
 flowchart TD
  U["User prompt / ongoing agent session"]
@@ -1643,6 +1645,8 @@ One correction to keep in mind: the horizontal map is **not** a claim that all f
 ## 2. The main runtime path, from prompt to action
 
 This is the more operational view: what happens, in what order, and what happens when a decision cannot safely be applied.
+
+![Diagram 2](diagrams/review-jev-02.png)
 
 ```mermaid
 flowchart TD
@@ -1777,6 +1781,8 @@ There is **no universal missing-context retrieval loop** in these selectors. The
 
 These are **three kinds of information work**, not three existing Jev-for-all subsystems. The labels help us understand what the code does and what our own Workspace architecture might eventually need.
 
+![Diagram 3](diagrams/review-jev-03.png)
+
 ```mermaid
 flowchart LR
  subgraph OBS["OBSERVE — collect current signals"]
@@ -1836,6 +1842,8 @@ The distinction between *observing* and *retrieving* is especially important for
 **Architectural implication for Workspace:** if we eventually want Jev to help decide which files or SOPs to load, we should explicitly build and test the retrieval mechanism that produces those candidate files and evidence. Jev-for-all provides useful patterns for deciding among known candidates, but its routing decisions are not a substitute for discovering the right candidates in the first place.
 
 ## 5. Shared decision transport: the common spine
+
+![Diagram 4](diagrams/review-jev-04.png)
 
 ```mermaid
 flowchart TD
@@ -2024,6 +2032,8 @@ These are data inputs for evaluation and conformance. They should not be drawn a
 
 ### F. Build and distribution relationship
 
+![Diagram 5](diagrams/review-jev-05.png)
+
 ```mermaid
 flowchart TD
  CORE["Core source<br/>index.ts + src/* + spec/decisions.json"]
@@ -2050,6 +2060,8 @@ This is the **repository's packaging relationship**, not proof that every listed
 ## 7. Evaluation and feedback: the other major branch
 
 Evaluation is a separate loop around the runtime. It is not simply the bottom layer of every prompt execution.
+
+![Diagram 6](diagrams/review-jev-06.png)
 
 ```mermaid
 flowchart TD
@@ -2310,6 +2322,8 @@ The key to the vertical map is that these responsibilities do **not** correspond
 
 This is the cross-cutting flowchart. Unlike the horizontal flowchart, it puts capabilities in separate lanes and shows where they share infrastructure.
 
+![Diagram 7](diagrams/review-jev-07.png)
+
 ```mermaid
 flowchart TB
  subgraph HOST["V1 · Host integration"]
@@ -2431,6 +2445,8 @@ A capability may be implemented but not connected to a particular host event. Th
 
 **Question:** Which available skill, if any, is relevant to the user's request?
 
+![Diagram 8](diagrams/review-jev-08.png)
+
 ```mermaid
 flowchart TD
  A["Prompt received"] --> B["Discover skill files"]
@@ -2498,6 +2514,8 @@ That means the final prompt may contain a combination of decisions rather than o
 
 **Question:** Does the current task need a tool, and which tools should be available?
 
+![Diagram 9](diagrams/review-jev-09.png)
+
 ```mermaid
 flowchart TD
  A["Host provides messages + tool catalog"] --> B["Render bounded conversation state"]
@@ -2558,6 +2576,8 @@ This is a useful example of why the vertical map must separate **decision logic*
 ### V6. Completion verification
 
 **Question:** Has the assistant made a claim that should trigger a reminder to check the actual result?
+
+![Diagram 10](diagrams/review-jev-10.png)
 
 ```mermaid
 flowchart TD
@@ -2792,6 +2812,8 @@ Suppose the user asks Jev to modify a particular function, but the function's im
 
 The existing responsibilities do not, by themselves, establish this loop:
 
+![Diagram 11](diagrams/review-jev-11.png)
+
 ```mermaid
 flowchart TD
  A["Request arrives"] --> B["Observe available prompt and state"]
@@ -2816,6 +2838,8 @@ The vertical map therefore reveals a distinction between:
 ## 7. Shared infrastructure and overlapping responsibilities
 
 Some files participate in many verticals. These are the main intersections to keep in mind.
+
+![Diagram 12](diagrams/review-jev-12.png)
 
 ```mermaid
 flowchart LR

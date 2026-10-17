@@ -1285,6 +1285,8 @@ The following responsibilities are based on that goal and the current documentat
 
 ### Job Hunt — responsibility flow
 
+![Diagram 1](diagrams/design-metadata-01.png)
+
 ```mermaid
 flowchart TD
  A["J1. Career positioning"] --> B["J2. Opportunity discovery"]
@@ -1417,6 +1419,8 @@ I would organize the functions around the lifecycle of an insight becoming a pub
 
 ### Content Creation — responsibility flow
 
+![Diagram 2](diagrams/design-metadata-02.png)
+
 ```mermaid
 flowchart TD
  A["C1. Topic and source discovery"] --> B["C2. Study and insight extraction"]
@@ -1453,6 +1457,8 @@ A critical distinction: S6 should not own the business logic of job searching or
 ## 5. The connection between Job Hunt and Content Creation
 
 This is the cross-workflow relationship I would preserve in the architecture.
+
+![Diagram 3](diagrams/design-metadata-03.png)
 
 ```mermaid
 flowchart TD
@@ -2200,6 +2206,8 @@ The responsibility map should therefore be:
 
 The primary flow is:
 
+![Diagram 4](diagrams/design-metadata-04.png)
+
 ```mermaid
 flowchart TD
  J1["J1: Positioning and requirements"] --> J2["J2: Opportunity discovery"]
@@ -2277,6 +2285,8 @@ Content Creation should be connected to Job Hunt without being subordinate to it
 </box>
 
 ## Content Creation: workflow and boundaries
+
+![Diagram 5](diagrams/design-metadata-05.png)
 
 ```mermaid
 flowchart TD
@@ -2642,6 +2652,8 @@ That does not mean logging every keystroke or building a large monitoring platfo
 ### 3. A controlled change process
 
 A structural change should have a clear path:
+
+![Diagram 6](diagrams/design-metadata-06.png)
 
 ```mermaid
 flowchart TD
@@ -3033,6 +3045,8 @@ I recommend including these within J7 rather than introducing J9. That keeps the
 
 ## 3. Revised Job Hunt flow
 
+![Diagram 7](diagrams/design-metadata-07.png)
+
 ```mermaid
 flowchart TD
  J1["J1: Positioning and requirements"]
@@ -3190,6 +3204,8 @@ The third point matters. Publishing is not always the end of the content lifecyc
 I would also keep content correction and withdrawal within C6. If a published post is later found to be inaccurate or disclose something sensitive, the workflow needs to record and manage the correction—not merely learn from it during the next review.
 
 ## 3. Revised Content Creation flow
+
+![Diagram 8](diagrams/design-metadata-08.png)
 
 ```mermaid
 flowchart TD
@@ -3602,6 +3618,8 @@ The safeguards should be:
 We should not build a universal orchestration system simply because multiple agents are available. Its value must be demonstrated by the workflows that need it.
 
 ## 5. Revised Workspace Engineering flow
+
+![Diagram 9](diagrams/design-metadata-09.png)
 
 ```mermaid
 flowchart TD
