@@ -1,0 +1,751 @@
+PS E:\Workspace>
+PS E:\Workspace> Set-Location "E:\Workspace"
+PS E:\Workspace>
+PS E:\Workspace> function Show-Lines {
+>>     param(
+>>         [string]$Path,
+>>         [int]$Start,
+>>         [int]$End
+>>     )
+>>
+>>     Write-Output "`n--- $Path : lines $Start-$End ---"
+>>
+>>     if (-not (Test-Path -LiteralPath $Path -PathType Leaf)) {
+>>         Write-Output "MISSING"
+>>         return
+>>     }
+>> 
+>>     $content = Get-Content -LiteralPath $Path
+>>     for ($i = $Start; $i -le [Math]::Min($End, $content.Count); $i++) {
+>>         "{0,4}: {1}" -f $i, $content[$i - 1]
+>>     }
+>> }
+PS E:\Workspace> 
+PS E:\Workspace> Write-Output "`n=== A. DOCUMENTED TOOL AND CHAT PATHS ==="
+
+=== A. DOCUMENTED TOOL AND CHAT PATHS ===
+PS E:\Workspace> Show-Lines "CLAUDE.md" 20 35
+
+--- CLAUDE.md : lines 20-35 ---
+  20: 
+  21: Improve this local workspace and test tools (Claude, Jev, ChatGPT, voice dictation with Handy) so the other two projects get done faster. When Rahul says "workspace", he means this local project. Workspace work is never a goal of its own: each task names the time or errors it saves.
+  22: 
+  23: ## Session Flow
+  24: 
+  25: What I do, in order, every session.
+  26: 
+  27: **1. Session start**
+  28: - Read `HANDOFF.md` (project state: what is open, what is next) and the recent chats the start hook prints (what each chat did, newest first). Several chats may have run in parallel, so read all of them. If the hook lists unwrapped chats, tell Rahul in the first reply and wrap them only on his yes.
+  29: - A hook creates this chat's folder `chats/<date>-<short id>/`. As soon as the chat's subject is clear, agree a short title with Rahul and run `scripts/save-conversation.ps1 -Slug <title>`: the folder becomes `chats/<date>-<title>/`. Fill in `projects`, `tasks` and `scope` in its `session.yaml`. `scope` is one of `job-hunt`, `content-creation`, `workspace` (a change to the workspace's own files, rules, hooks or settings) or `off-scope` (anything else, such as a personal setting outside the workspace). Set `scope` as soon as the subject is clear, not at wrap-up. If it is unclear, ask Rahul once.
+  30: - After compaction or resume, a hook injects this chat's `state.yaml` and its current plan. Continue from that state; do not re-read the workspace.
+  31: - Load nothing else until Rahul sends a message.
+  32: 
+  33: **2. A message arrives**
+  34: - Read `workspace.yaml` (first message only) so I know where everything is.
+  35: - Read `decisions.jsonl` and `parked.jsonl`. Why: so I never contradict what we agreed or lose a parked idea.
+PS E:\Workspace> Show-Lines "CLAUDE.md" 65 75
+
+--- CLAUDE.md : lines 65-75 ---
+  65: 
+  66: **7. Record**
+  67: - After each step: overwrite this chat's `state.yaml` (current plan, plans list, step, checklist, done, next, open questions, decision and parked ids). Why: this is what survives compaction.
+  68: - **Checklist.** When a plan is approved, write its steps into `checklist` in `state.yaml`, one item per step (`- step: <plain words>` then `status: todo`). Set a step to `doing` when I start it and `done` when it passes its check; `dropped` if Rahul drops it. Never tick a step I did not finish. When a chat continues a task from an earlier chat, copy that chat's checklist into this chat's `state.yaml` as it stands. Why: the Terminal Desk `/desk` pane reads it, so Rahul sees what is planned, built and left in every session.
+  69: - When a plan is approved, save it in the chat folder as `plan-<name>.md`, starting with `# Plan: <title>` and one line saying what it is for. Add it to `plans` in `state.yaml` and set `current` to it. One chat can hold several plans.
+  70: - **Shared records** (`HANDOFF.md`, `decisions.jsonl`, `parked.jsonl`, `workspace.yaml`) are written only while this chat holds the records lock: `scripts/records.ps1 lock`, re-read the file, write, and the lock is freed when the reply ends. New ids come only from `records.ps1 add-decision` and `add-parked`; times written to any file come from `records.ps1 now`. Why: parallel chats overwrote each other and the model guessed times; a hook blocks writes without the lock.
+  71: - New agreed decision: append to `decisions.jsonl` (a changed decision gets a new line with `supersedes`, and the replaced line moves to `archive/records/decisions-archive.jsonl`). A parked idea that is done or dropped moves to `archive/records/parked-archive.jsonl`. Why: only live records are read every session.
+  72: - File created, moved or retired: update `workspace.yaml`.
+  73: - Idea for later: `parked.jsonl`.
+  74: - End of session: update `HANDOFF.md` only when `scope` is `job-hunt`, `content-creation` or `workspace`. For `off-scope`, write one line in `state.yaml` ("off scope: what changed") and leave `HANDOFF.md` alone. Why: an unrelated chat must never overwrite project state or next steps. `/wrap-up` edits only the HANDOFF lines this chat changed; each chat's summary stays in its own `state.yaml`.
+  75: - Writes outside the workspace (user Claude settings, `dev-mods`): log them in the chat's `state.yaml` only, never in `HANDOFF.md`. User preferences found in any chat go to memory, not to HANDOFF or decisions.
+PS E:\Workspace> Show-Lines "CLAUDE.md" 100 120
+
+--- CLAUDE.md : lines 100-120 ---
+ 100:
+ 101: | File | What it is for | Read when |
+ 102: | --- | --- | --- |
+ 103: | `HANDOFF.md` | Current state only: projects, where each is, planned, built. No session history or chat summaries | Session start, `/lets-continue` |
+ 104: | `scripts/records.ps1` | Records lock, new decision and parked ids, clock time, recent chats, unwrapped chats | Writing a shared record; `/wrap-up`;`/lets-continue` |
+ 105: | `workspace.yaml` | Map of every folder and file, its purpose and format | First message; creating, moving or retiring a file |
+ 106: | `decisions.jsonl` | Every agreed decision, one per line | Before proposing or deciding anything |
+ 107: | `parked.jsonl` | Ideas raised mid-task, with when and how to do them | Every message; at each task boundary |
+ 108: | `.claude/docs/job-hunt.md` | Job Hunt project detail | Job Hunt work |
+ 109: | `.claude/docs/content-creation.md` | Content Creation project detail | Content work |
+ 110: | `.claude/docs/session-pipeline.md` | Old task pipeline, to be rewritten | Only if Rahul asks |
+ 111: | `.claude/docs/human-truth.md` | Evidence tiers for claims about people | Any claim about a person |
+ 112: | `.claude/docs/git.md` | Git workflow (Rahul runs git) | Any git question |
+ 113: | `.claude/templates/handoff.template.md` | The HANDOFF layout: five sections, what goes in each (rules in `/wrap-up` step 8) | HANDOFF missing or broken |
+ 114: | `.claude/docs/cloud-sessions.md` | Working without the E: drive | Webor phone session |
+ 115: | `.claude/tools/tools.yaml` | Tools and APIs: rules, invoke, auth, known issues | A task needs a tool or API |
+ 116: | `study` skill | Turns one source into a study note and post angles | Studying a source |
+ 117: | `humanizer` skill | Rewrites AI-sounding writing; the main writing gate (blader/humanizer) | Rahul says "humanize this" |
+ 118: | `diagram-design` skill | Draws editorial diagrams as one HTML+SVG file | Rahul asks for a diagram |
+ 119: | `archive/archive.yaml` | Which archived folders may be opened, and how | Before touching archive/ or repos/ |
+ 120: | `repos/repos.yaml` | Index of repo snapshots | Before studying a repo|
+PS E:\Workspace> Show-Lines "workspace.yaml" 85 105
+
+--- workspace.yaml : lines 85-105 ---
+  85:   .claude/settings.json:
+  86:     format: json
+  87:     purpose: Project hooks (SessionStart caveman) and enabled plugins (i-have-adhd).
+  88:     written_by: Claude, Rahul approves
+  89:     status: active
+  90:     git: tracked
+  91:   .claude/settings.local.json:
+  92:     format: json
+  93:     purpose: Local overrides (enable project MCP servers, skill overrides).
+  94:     status: active
+  95:     git: ignored
+  96:   .claude/TOOLS-REGISTRY.md:
+  97:     format: md
+  98:     purpose: Every tool and API with setup notes. Single home for tool facts.
+  99:     written_by: Claude
+ 100:     used_by: [study skill, any task that needs a tool or API]
+ 101:     read_when: a task needs a tool or API
+ 102:     status: active
+ 103:     git: tracked
+ 104:   .claude/HARNESS.md:
+ 105:     format: md
+PS E:\Workspace> Show-Lines "workspace.yaml" 175 190
+
+--- workspace.yaml : lines 175-190 ---
+ 175:     purpose: Blank chat folders older than one day, moved by the start hook. Nothing deleted.
+ 176:     status: active
+ 177:   .claude/hooks/:
+ 178:     format: ps1
+ 179:     purpose: Project hook scripts.
+ 180:     files:
+ 181:       caveman-activate.ps1: { purpose: turns on caveman reply mode at session start, wired_in: .claude/settings.json SessionStart }
+ 182:       records-guard.ps1:    { purpose: "blocks writes to HANDOFF, decisions, parked and workspace.yaml without the records lock (DEC-110)", wired_in: .claude/settings.json PreToolUse }
+ 183:       records-release.ps1:  { purpose: frees the records lock at the end of each reply, wired_in: .claude/settings.json Stop }
+ 184:       chat-lib.ps1:         { purpose: "shared helpers: chat folders, idle lock, records lock, chat sweep, recent chats" }
+ 185:     status: active
+ 186:     git: untracked (new 2026-10-09)
+ 187:   .claude/harness/:
+ 188:     format: mixed
+ 189:     purpose: Harness v1 (2026-10-08). Gate list, schemas, validator, run records.
+ 190:     status: built (not wired to hooks; gate IDs conflict with the 10-06design, see review doc D1)
+PS E:\Workspace>
+PS E:\Workspace> Write-Output "`n=== B. CHAT PATH RESOLUTION ==="
+
+=== B. CHAT PATH RESOLUTION ===
+PS E:\Workspace> Show-Lines ".claude/hooks/chat-lib.ps1" 1 45
+
+--- .claude/hooks/chat-lib.ps1 : lines 1-45 ---
+   1: # chat-lib.ps1: shared helpers for the per-chat folder hooks (DEC-031).
+   2: # Dot-source it: . (Join-Path $PSScriptRoot 'chat-lib.ps1')
+   3:
+   4: $Workspace = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
+   5: $ChatsDir = Join-Path $Workspace 'chats'
+   6: $Utf8 = New-Object System.Text.UTF8Encoding $false
+   7: 
+   8: function Read-HookInput {
+   9:     # Claude Code passes the hook event as JSON on stdin.
+  10:     try {
+  11:         $raw = [Console]::In.ReadToEnd()
+  12:         if ($raw -and $raw.Trim()) { return ($raw | ConvertFrom-Json) }
+  13:     } catch {}
+  14:     return $null
+  15: }
+  16:
+  17: function Get-ChatDir([string]$SessionId, [switch]$Create) {
+  18:     # Finds the chat folder by the id line in its session.yaml, so the folder can be renamed freely.
+  19:     if (-not $SessionId) { return $null }
+  20:     if (Test-Path $ChatsDir) {
+  21:         foreach ($d in Get-ChildItem $ChatsDir -Directory) {
+  22:             $sf = Join-Path $d.FullName 'session.yaml'
+  23:             if ((Test-Path $sf) -and (Select-String -LiteralPath $sf -SimpleMatch "id: $SessionId" -Quiet)) { return $d.FullName }
+  24:         }
+  25:     }
+  26:     if (-not $Create) { return $null }
+  27:     $short = $SessionId.Substring(0, [Math]::Min(8, $SessionId.Length))
+  28:     $dir = Join-Path $ChatsDir ((Get-Date).ToString('yyyy-MM-dd') + "-$short")
+  29:     New-Item -ItemType Directory -Force $dir | Out-Null
+  30:     return $dir
+  31: }
+  32: 
+  33: function Rename-ChatDir([string]$Dir, [string]$Title) {
+  34:     # Renames chats/<date>-<anything> to chats/<date>-<title>. Returns the new path.
+  35:     $leaf = Split-Path $Dir -Leaf
+  36:     $date = $leaf.Substring(0, 10)
+  37:     $target = Join-Path $ChatsDir "$date-$Title"
+  38:     if ($Dir -eq $target) { return $Dir }
+  39:     if (Test-Path $target) { $target = "$target-" + (Get-Random -Maximum 999) }
+  40:     Rename-Item -LiteralPath $Dir -NewName (Split-Path $target -Leaf)
+  41:     return $target
+  42: }
+  43: 
+  44: function Get-ContextTokens([string]$TranscriptPath) {
+  45:     # Current context size = input + cache read + cache write of the last assistant reply.
+PS E:\Workspace> Show-Lines ".claude/hooks/chat-lib.ps1" 130 155
+
+--- .claude/hooks/chat-lib.ps1 : lines 130-155 ---
+ 130:     }
+ 131:     return $false
+ 132: }
+ 133: 
+ 134: # --- Records lock and chat sweep (records.ps1, records-guard, records-release, chat-start, idle-wait) ---
+ 135: # One lock for the shared records (HANDOFF.md, decisions.jsonl, parked.jsonl, workspace.yaml), so two
+ 136: # chats never write them at once. Same create-new method as Enter-IdleLock, held by a session id.
+ 137: 
+ 138: $RecordsLockStaleMinutes = 20
+ 139: # Wrap-up's own last commands are logged just after it marks the chat wrapped; changes later than
+ 140: # this count as new work.
+ 141: $WrapGraceMinutes = 3
+ 142: # Chats whose last change is before this time predate the wrapped field and are never listed as
+ 143: # unwrapped. Set when the records lock went live.
+ 144: $SweepSince = [datetime]'2026-10-16T06:24:56'
+ 145: 
+ 146: function Get-RecordsLockPath { return (Join-Path $ChatsDir '.records.lock') }
+ 147: 
+ 148: function Get-NowText { return (Get-Date).ToString('yyyy-MM-ddTHH:mm:ss') }
+ 149: 
+ 150: function Get-HookSessionId($HookInput) {
+ 151:     # The headless idle run has its own fork id; it acts for the chat that idle-wait.ps1 names.
+ 152:     if ($env:IDLE_WRAPUP_SESSION) { return $env:IDLE_WRAPUP_SESSION }
+ 153:     if ($HookInput -and $HookInput.session_id) { return [string]$HookInput.session_id }
+ 154:     return $env:CLAUDE_CODE_SESSION_ID
+ 155: }
+PS E:\Workspace> Show-Lines ".claude/hooks/chat-lib.ps1" 290 355
+
+--- .claude/hooks/chat-lib.ps1 : lines 290-355 ---
+ 290:         last_change = $lastChange; activity = $activity
+ 291:         wrapped = ConvertTo-Time $wrapped
+ 292:         ended = ConvertTo-Time $ended
+ 293:         summary = @(Get-YamlBlock $state 'summary')
+ 294:         next = @(Get-YamlBlock $state 'next')
+ 295:         open_questions = @(Get-YamlBlock $state 'open_questions')
+ 296:         empty = ($others.Count -eq 0 -and -not (Get-YamlValue $state 'step') -and -not (Get-YamlValue $session 'title'))
+ 297:     }
+ 298: }
+ 299: 
+ 300: function Get-AllChats([string]$LogDir) {
+ 301:     if (-not (Test-Path $ChatsDir)) { return @() }
+ 302:     return @(Get-ChildItem -LiteralPath $ChatsDir -Directory | Where-Object { $_.Name -match '^\d{4}-\d{2}-\d{2}-' } |
+ 303:         ForEach-Object { Get-ChatInfo $_.FullName $LogDir })
+ 304: }
+ 305: 
+ 306: function Test-ChatWrapped($c) {
+ 307:     # True when the chat was wrapped up after its last logged change.
+ 308:     return [bool]($c.wrapped -and (-not $c.last_change -or $c.wrapped.AddMinutes($WrapGraceMinutes) -ge $c.last_change))
+ 309: }
+ 310: 
+ 311: function Get-UnwrappedChats($Chats, [string]$ExcludeSession, [int]$IdleMinutes = 60) {
+ 312:     # Did work (logged a change), no wrap-up after the last change, quiet for IdleMinutes.
+ 313:     $cut = (Get-Date).AddMinutes(-$IdleMinutes)
+ 314:     return @($Chats | Where-Object {
+ 315:         $_.id -ne $ExcludeSession -and $_.last_change -and $_.last_change -ge $SweepSince -and
+ 316:         -not (Test-ChatWrapped $_) -and
+ 317:         $_.activity -and $_.activity -lt $cut
+ 318:     } | Sort-Object activity)
+ 319: }
+ 320: 
+ 321: function Get-RecentChats($Chats, [string]$ExcludeSession, [int]$Days = 2, [int]$Max = 6) {
+ 322:     # Wrapped chats ended in the last Days, newest first, by the clock time wrap-up wrote.
+ 323:     $cut = (Get-Date).AddDays(-$Days)
+ 324:     return @($Chats | Where-Object { $_.id -ne $ExcludeSession -and $_.ended -and $_.ended -ge $cut } |
+ 325:         Sort-Object ended -Descending | Select-Object -First $Max)
+ 326: }
+ 327: 
+ 328: function Move-EmptyChats($Chats, [string]$ExcludeSession, [int]$Days = 1) {
+ 329:     # Blank folders older than Days move to archive/chats-empty/. Nothing is deleted. Returns the names.
+ 330:     $cut = (Get-Date).AddDays(-$Days)
+ 331:     $target = Join-Path $Workspace 'archive\chats-empty'
+ 332:     $moved = @()
+ 333:     foreach ($c in @($Chats | Where-Object { $_.empty -and $_.id -ne $ExcludeSession -and $_.started -lt $cut })) {
+ 334:         if (-not (Test-Path $target)) { New-Item -ItemType Directory -Force $target | Out-Null }
+ 335:         $dest = Join-Path $target $c.name
+ 336:         if (Test-Path $dest) { $dest = "$dest-" + (Get-Random -Maximum 9999) }
+ 337:         try { Move-Item -LiteralPath $c.dir -Destination $dest -ErrorAction Stop; $moved += $c.name } catch {}
+ 338:     }
+ 339:     return $moved
+ 340: }
+ 341: 
+ 342: function Format-ChatLines($c) {
+ 343:     # A few plain lines about one chat, for the start hook and /lets-continue.
+ 344:     $when = if ($c.ended) { $c.ended.ToString('yyyy-MM-dd HH:mm') } elseif ($c.activity) { 'last active ' + $c.activity.ToString('yyyy-MM-dd HH:mm') } else { '' }
+ 345:     $scope = if ($c.scope) { $c.scope } else { 'scope not set' }
+ 346:     $out = @("- chats/$($c.name)/ ($scope, $when)")
+ 347:     foreach ($s in $c.summary) { $out += "    $s" }
+ 348:     if ($c.next.Count) { $out += '    next: ' + ($c.next -join '; ') }
+ 349:     if ($c.open_questions.Count) { $out += '    open questions: ' + ($c.open_questions -join '; ') }
+ 350:     return $out
+ 351: }
+PS E:\Workspace> Show-Lines ".claude/hooks/chat-start.ps1" 1 100
+
+--- .claude/hooks/chat-start.ps1 : lines 1-100 ---
+   1: # chat-start.ps1: SessionStart hook (DEC-031).
+   2: # startup: create this chat's folder, session.yaml and state.yaml.
+   3: # compact / resume: print this chat's state.yaml and plan.md so they are injected into context.
+   4: # startup / clear: also print the recent wrapped chats and any chat that did work and never wrapped
+   5: # up, and move blank chat folders older than one day to archive/chats-empty/.
+   6: 
+   7: $ErrorActionPreference = 'SilentlyContinue'
+   8: [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+   9: . (Join-Path $PSScriptRoot 'chat-lib.ps1')
+  10: 
+  11: # The automatic idle wrap-up runs on a fork with its own session id; do nothing there.
+  12: if (Test-Headless) { exit 0 }
+  13: 
+  14: $in = Read-HookInput
+  15: $sid = $in.session_id
+  16: if (-not $sid) { $sid = $env:CLAUDE_CODE_SESSION_ID }
+  17: $source = $in.source
+  18: if (-not $source) { $source = 'startup' }
+  19: 
+  20: $dir = Get-ChatDir $sid -Create
+  21: if (-not $dir) { exit 0 }
+  22: $name = Split-Path $dir -Leaf
+  23: $rel = "chats/$name/"
+  24: $sessionFile = Join-Path $dir 'session.yaml'
+  25: $stateFile = Join-Path $dir 'state.yaml'
+  26: 
+  27: if (-not (Test-Path $sessionFile)) {
+  28:     $now = (Get-Date).ToString('yyyy-MM-ddTHH:mm:ss')
+  29:     Write-Text $sessionFile @"
+  30: id: $sid
+  31: started: $now
+  32: title:            # set with scripts/save-conversation.ps1 -Slug <title> (or /wrap-up); renames the folder
+  33: projects: []      # job-hunt, content-creation, workspace
+  34: scope:            # job-hunt, content-creation, workspace or off-scope; set as soon as the subject is clear
+  35: tasks: []
+  36: status: open      # open | closed
+  37: tokens:           # written by scripts/save-conversation.ps1
+  38: 
+  39: "@
+  40: }
+  41: if (-not (Test-Path $stateFile)) {
+  42:     Write-Text $stateFile @"
+  43: # This chat's own state. Claude overwrites it after each step.
+  44: current:          # name of the plan in progress
+  45: plans: []         # - {name, file: plan-<name>.md, project, status: in_progress|done|dropped}
+  46: step:
+  47: summary: []      # 3 to 5 lines: what this chat was about and where it ended; written by /wrap-up
+  48: checklist: []    # the current plan's steps: - step: <text> then status: todo | doing | done | dropped
+  49: done: []
+  50: next: []
+  51: open_questions: []
+  52: decisions: []     # DEC ids agreed in this chat
+  53: parked: []        # PARK ids raised in this chat
+  54: updated:          # real clock time from scripts/records.ps1 now
+  55: ended:            # written by scripts/records.ps1 wrapped
+  56: 
+  57: "@
+  58: }
+  59: 
+  60: if ($source -eq 'compact' -or $source -eq 'resume') {
+  61:     $state = [System.IO.File]::ReadAllText($stateFile, [System.Text.Encoding]::UTF8)
+  62:     $out = "CHAT STATE RESTORED ($source). Chat folder: $rel`nContinue from this state. Do not re-read the workspace.`n`n--- state.yaml ---`n$state"
+  63:     if ($state -match '(?m)^current:\s*([^\s#]+)') {
+  64:         $planFile = Join-Path $dir ("plan-" + $Matches[1] + ".md")
+  65:         if (Test-Path $planFile) {
+  66:             $out += "`n--- plan-$($Matches[1]).md ---`n" + [System.IO.File]::ReadAllText($planFile, [System.Text.Encoding]::UTF8)
+  67:         }
+  68:     }
+  69:     [Console]::Out.Write($out)
+  70: } else {
+  71:     $out = "Chat folder: $rel (session.yaml, state.yaml). Once the chat's subject is clear, set its title with scripts/save-conversation.ps1 -Slug <title> (or /wrap-up). Save each approved plan as plan-<name>.md and update state.yaml after each step."
+  72:     try {
+  73:         $logDir = Join-Path $env:USERPROFILE '.claude\projects\E--Workspace'
+  74:         $chats = @(Get-AllChats $logDir)
+  75:         $recent = @(Get-RecentChats $chats $sid)
+  76:         if ($recent.Count) {
+  77:             $out += "`n`nRecent chats (newest first; HANDOFF holds project state, these hold what each chat did):"
+  78:             foreach ($c in $recent) { $out += "`n" + ((Format-ChatLines $c) -join "`n") }
+  79:         }
+  80:         $open = @(Get-UnwrappedChats $chats $sid)
+  81:         if ($open.Count) {
+  82:             $out += "`n`n[unwrapped] These chats did work and never wrapped up. Tell Rahul in your first reply and wrap them only on his yes (see /wrap-up, wrapping another chat):"
+  83:             foreach ($c in $open) { $out += "`n" + ((Format-ChatLines $c) -join "`n") }
+  84:         }
+  85:         $moved = @(Move-EmptyChats $chats $sid)
+  86:         if ($moved.Count) { $out += "`n`nMoved $($moved.Count) empty chat folders to archive/chats-empty/." }
+  87:     } catch {}
+  88:     [Console]::Out.Write($out)
+  89: }
+PS E:\Workspace> 
+PS E:\Workspace> Write-Output "`n=== C. DE-SLOP LOG EXPECTATIONS ==="
+
+=== C. DE-SLOP LOG EXPECTATIONS ===
+PS E:\Workspace> Show-Lines ".claude/skills/de-slop/SKILL.md" 20 40
+
+--- .claude/skills/de-slop/SKILL.md : lines 20-40 ---
+  20: ## Inputs
+  21: 
+  22: The output to check (in the chat, or a file or folder path). If it was pasted with no context, ask only what you cannot infer: is it external or internal, and roughly what is it. Otherwise infer and print your read at the top so a wrong assumption is visible.
+  23: 
+  24: ## Procedure
+  25: 
+  26: 1. Classify the output (Step A).
+  27: 2. Decide which checks fire (Step B).
+  28: 3. Grade the fired checks in bundles of three, at most three subagents running at once, each on Sonnet (Step C). The orchestrator does not grade.
+  29: 4. Collect the results and set the verdict (Step D).
+  30: 5. Render the verdict title + scorecard table, in the locked format (Step E). Do not rewrite the output.
+  31: 6. Append the run to `Work/posts/de-slop-log.md` (Step F).
+  32: 
+  33: ## Step A. Classify
+  34: 
+  35: - Modality: copy, visual, or both. Copy is any words meant to be read. Visual is any designed surface (thumbnail, slide, deck, image, the look of a page).
+  36: - Audience: external, internal, or personal.
+  37: - Context profile: pick the one file in `references/contexts/` that matches the output (marketing, support, sales, and more over time). If none matches, note it and skip the profile.
+  38: 
+  39: ## Step B. Which checks fire
+  40: 
+PS E:\Workspace> Show-Lines ".claude/skills/de-slop/SKILL.md" 130 150
+
+--- .claude/skills/de-slop/SKILL.md : lines 130-150 ---
+ 130: ```
+ 131: 
+ 132: Rules for the render:
+ 133: 
+ 134: - **Source** names the specific governing doc, not a generic tag (see the mapping in `references/output-format.md`).
+ 135: - **Suggestion** is tiered: the mechanical checks (AI writing tells, Artifacts, Readability) quote the exact offending span; the judgment checks give generic awareness-level advice. Never a rewrite.
+ 136: - Show every fired check as its own row, greens included, with `â€”` in What's off / Suggestion.
+ 137: - No header box, no "improved version," no numbered "suggested changes" list, no apply prompt. The skill never edits or rewrites the output.
+ 138: - A suggestion can be large when the problem is fundamental. The limit is that the skill never makes the change, not that the change must be small.
+ 139: 
+ 140: ## Step F. Log the run
+ 141: 
+ 142: Append one entry to `Work/posts/de-slop-log.md` (create it if missing): date, person (from the active profile), what the output was, the verdict, and each finding (check, source, severity). One line of context plus the findings. Do not paste the whole output.
+ 143: 
+ 144: ## Hard rules
+ 145: 
+ 146: - Every finding rests on an exact quote and the rule it breaks. No vibes. "Feels off" is not a finding.
+ 147: - **The skill detects and suggests. It never edits, rewrites, or applies fixes to the output.** It produces a scorecard and suggestions; the human (or another skill) owns the edit. This is the core scope guardrail.
+ 148: - The scope limit is on *ownership of the fix, not the size of the suggestion.* Flag big, fundamental problems and suggest large changes when warranted. Just never make the change.
+ 149: - Render in the locked format in `references/output-format.md`: a big verdict title, then one scorecard table. No improved version, no suggested-changes list, no apply prompt.
+ 150: - Source always names the specific governing doc, not a generic tag.
+PS E:\Workspace> 
+PS E:\Workspace> Write-Output "`n=== D. DIRECTORY CONTENT COUNTS ==="
+
+=== D. DIRECTORY CONTENT COUNTS ===
+PS E:\Workspace> foreach ($path in @("Chats", "chats", "Work/posts")) {
+>>     if (Test-Path -LiteralPath $path -PathType Container) {
+>>         $items = @(Get-ChildItem -LiteralPath $path -Force `
+>>             -ErrorAction SilentlyContinue)
+>>         Write-Output "$path : $($items.Count) immediate entries"
+>> 
+>>         $items | Select-Object Mode, Name, Length
+>>     } else {
+>>         Write-Output "$path : MISSING"
+>>     }
+>> }
+Chats : 76 immediate entries
+
+Mode   Name                                        Length
+----   ----                                        ------
+d----- 2026-10-09-2a00f940                               
+d----- 2026-10-09-e9cc3d18                               
+d----- 2026-10-09-s0-section-standard                    
+d----- 2026-10-09-workspace-restructure                  
+d----- 2026-10-09-workspace-restructure-part-2           
+d----- 2026-10-10-0b0b6a28                               
+d----- 2026-10-10-1589098e                               
+d----- 2026-10-10-379dd809                               
+d----- 2026-10-10-7b37bbcc                               
+d----- 2026-10-10-91310fc5                               
+d----- 2026-10-10-creator-search                         
+d----- 2026-10-10-creator-search-run                     
+d----- 2026-10-10-df73c7cc                               
+d----- 2026-10-10-github-review-jev                      
+d----- 2026-10-10-job-search-pipeline                    
+d----- 2026-10-10-lead-sources-diagram                   
+d----- 2026-10-10-repo-review                            
+d----- 2026-10-10-tool-reach                             
+d----- 2026-10-10-workspace-audit                        
+d----- 2026-10-11-1e2e9022                               
+d----- 2026-10-11-2cff44c3                               
+d----- 2026-10-11-454b7fd6                               
+d----- 2026-10-11-6f40d918                               
+d----- 2026-10-11-89cd67b5                               
+d----- 2026-10-11-a0382a06                               
+d----- 2026-10-11-bab11029                               
+d----- 2026-10-11-bc504e44                               
+d----- 2026-10-11-bca66ed5                               
+d----- 2026-10-11-ce3141c3                               
+d----- 2026-10-11-ce4a7e94                               
+d----- 2026-10-11-jev-research                           
+d----- 2026-10-11-jev-research-labels                    
+d----- 2026-10-11-jev-study                              
+d----- 2026-10-11-paperclip-review                       
+d----- 2026-10-11-workspace-fixes                        
+d----- 2026-10-12-00fc21e8                               
+d----- 2026-10-12-aa2c7ca4                               
+d----- 2026-10-12-chatgpt-review-judgment                
+d----- 2026-10-12-llm-council-bedrock                    
+d----- 2026-10-12-workspace-review                       
+d----- 2026-10-13-2c343380                               
+d----- 2026-10-13-40ed99e4                               
+d----- 2026-10-13-claude-chatgpt-loop                    
+d----- 2026-10-13-claude-chatgpt-loop-run                
+d----- 2026-10-13-f3694cd2                               
+d----- 2026-10-13-jev-query-method                       
+d----- 2026-10-13-jev-report-and-title-filter            
+d----- 2026-10-13-jev-testing                            
+d----- 2026-10-13-lets-continue-command                  
+d----- 2026-10-14-jev-pipeline-build                     
+d----- 2026-10-15-handy-voice-setup                      
+d----- 2026-10-15-terminal-desk-test                     
+d----- 2026-10-16-234c273e                               
+d----- 2026-10-16-5c0eb95c                               
+d----- 2026-10-16-668ced9c                               
+d----- 2026-10-16-b6b03943                               
+d----- 2026-10-16-b788288d                               
+d----- 2026-10-16-building-archive                       
+d----- 2026-10-16-daily-challenge-mod                    
+d----- 2026-10-16-desk-records-and-challenge-place       
+d----- 2026-10-16-ffefbbc2                               
+d----- 2026-10-16-foreman-trial                          
+d----- 2026-10-16-jev-accuracy-loop                      
+d----- 2026-10-16-jev-plugins-install                    
+d----- 2026-10-16-jev-router-and-aws-removal             
+d----- 2026-10-16-jev-shadow-trial                       
+d----- 2026-10-16-jev-tools-fix-and-test                 
+d----- 2026-10-16-learn-anything-skill                   
+d----- 2026-10-16-model-role-router                      
+d----- 2026-10-16-parallel-wrap-up-fix                   
+d----- 2026-10-16-prompt-upgrade-mod                     
+d----- 2026-10-16-remove-status-line                     
+d----- 2026-10-16-terminal-desk-checklist                
+d----- 2026-10-16-work-report-mod                        
+d----- 2026-10-16-work-report-project-rows               
+d----- 2026-10-17-2d94f715                               
+chats : 76 immediate entries
+d----- 2026-10-09-2a00f940                               
+d----- 2026-10-09-e9cc3d18                               
+d----- 2026-10-09-s0-section-standard                    
+d----- 2026-10-09-workspace-restructure                  
+d----- 2026-10-09-workspace-restructure-part-2           
+d----- 2026-10-10-0b0b6a28                               
+d----- 2026-10-10-1589098e                               
+d----- 2026-10-10-379dd809                               
+d----- 2026-10-10-7b37bbcc                               
+d----- 2026-10-10-91310fc5                               
+d----- 2026-10-10-creator-search                         
+d----- 2026-10-10-creator-search-run                     
+d----- 2026-10-10-df73c7cc                               
+d----- 2026-10-10-github-review-jev                      
+d----- 2026-10-10-job-search-pipeline                    
+d----- 2026-10-10-lead-sources-diagram                   
+d----- 2026-10-10-repo-review                            
+d----- 2026-10-10-tool-reach                             
+d----- 2026-10-10-workspace-audit                        
+d----- 2026-10-11-1e2e9022                               
+d----- 2026-10-11-2cff44c3                               
+d----- 2026-10-11-454b7fd6                               
+d----- 2026-10-11-6f40d918                               
+d----- 2026-10-11-89cd67b5                               
+d----- 2026-10-11-a0382a06                               
+d----- 2026-10-11-bab11029                               
+d----- 2026-10-11-bc504e44                               
+d----- 2026-10-11-bca66ed5                               
+d----- 2026-10-11-ce3141c3                               
+d----- 2026-10-11-ce4a7e94                               
+d----- 2026-10-11-jev-research                           
+d----- 2026-10-11-jev-research-labels                    
+d----- 2026-10-11-jev-study                              
+d----- 2026-10-11-paperclip-review                       
+d----- 2026-10-11-workspace-fixes                        
+d----- 2026-10-12-00fc21e8                               
+d----- 2026-10-12-aa2c7ca4                               
+d----- 2026-10-12-chatgpt-review-judgment                
+d----- 2026-10-12-llm-council-bedrock                    
+d----- 2026-10-12-workspace-review                       
+d----- 2026-10-13-2c343380
+d----- 2026-10-13-40ed99e4
+d----- 2026-10-13-claude-chatgpt-loop
+d----- 2026-10-13-claude-chatgpt-loop-run
+d----- 2026-10-13-f3694cd2
+d----- 2026-10-13-jev-query-method
+d----- 2026-10-13-jev-report-and-title-filter
+d----- 2026-10-13-jev-testing
+d----- 2026-10-13-lets-continue-command
+d----- 2026-10-14-jev-pipeline-build
+d----- 2026-10-15-handy-voice-setup
+d----- 2026-10-15-terminal-desk-test
+d----- 2026-10-16-234c273e
+d----- 2026-10-16-5c0eb95c
+d----- 2026-10-16-668ced9c
+d----- 2026-10-16-b6b03943
+d----- 2026-10-16-b788288d
+d----- 2026-10-16-building-archive
+d----- 2026-10-16-daily-challenge-mod
+d----- 2026-10-16-desk-records-and-challenge-place
+d----- 2026-10-16-ffefbbc2
+d----- 2026-10-16-foreman-trial
+d----- 2026-10-16-jev-accuracy-loop
+d----- 2026-10-16-jev-plugins-install
+d----- 2026-10-16-jev-router-and-aws-removal
+d----- 2026-10-16-jev-shadow-trial                       
+d----- 2026-10-16-jev-tools-fix-and-test                 
+d----- 2026-10-16-learn-anything-skill                   
+d----- 2026-10-16-model-role-router                      
+d----- 2026-10-16-parallel-wrap-up-fix                   
+d----- 2026-10-16-prompt-upgrade-mod                     
+d----- 2026-10-16-remove-status-line
+d----- 2026-10-16-terminal-desk-checklist
+d----- 2026-10-16-work-report-mod
+d----- 2026-10-16-work-report-project-rows
+d----- 2026-10-17-2d94f715
+Work/posts : 3 immediate entries
+d----- drafts
+d----- shipped
+-a---- angles.md                                   1706
+
+
+PS E:\Workspace>
+PS E:\Workspace> Write-Output "`n=== E. GIT CHANGE TYPES ==="
+
+=== E. GIT CHANGE TYPES ===
+PS E:\Workspace> Write-Output "--- Unstaged changes ---"
+--- Unstaged changes ---
+PS E:\Workspace> git diff --name-status
+warning: in the working copy of '.claude/commands/week-check.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.claude/hooks/chat-lib.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.claude/hooks/chat-start.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.claude/hooks/idle-wait.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.claude/settings.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.claude/tools/tools.yaml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF thenext time Git touches it
+warning: in the working copy of 'CLAUDE.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'HANDOFF.md', LF will be replaced by CRLF thenext time Git touches it
+warning: in the working copy of 'archive/archive.yaml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'repos/repos.yaml', LF will be replaced by CRLF the next time Git touches it
+M       .claude/commands/week-check.md
+M       .claude/commands/wrap-up.md
+D       .claude/docs/handoff.md
+M       .claude/hooks/chat-lib.ps1
+M       .claude/hooks/chat-start.ps1
+M       .claude/hooks/idle-wait.ps1
+M       .claude/settings.json
+M       .claude/tools/tools.yaml
+M       .gitignore
+D       Building/claude-chatgpt-loop/brief.yaml
+D       Building/claude-chatgpt-loop/context-pack.zip
+D       Building/claude-chatgpt-loop/lessons.yaml
+D       Building/claude-chatgpt-loop/placement.yaml
+D       Building/claude-chatgpt-loop/protocol.yaml
+D       Building/claude-chatgpt-loop/run-01/02-claude-grills.txt
+D       Building/claude-chatgpt-loop/run-01/chatgpt/01-plan.md
+D       Building/claude-chatgpt-loop/run-01/claude-plan.md
+D       Building/claude-chatgpt-loop/run-01/exchanges.jsonl
+D       Building/claude-chatgpt-loop/run-01/opening.txt
+D       Building/company-pipeline/placement.yaml
+D       Building/company-pipeline/plan.md
+D       Building/creator-search/creator-table.yaml
+D       Building/creator-search/creators.yaml
+D       Building/creator-search/judged.yaml
+D       Building/creator-search/placement.yaml
+D       Building/idle-wrap-up-fix/placement.yaml
+D       Building/idle-wrap-up-fix/tests/stub-claude.cmd
+D       Building/idle-wrap-up-fix/tests/stub-claude.ps1
+D       Building/idle-wrap-up-fix/tests/test-idle.ps1
+D       Building/jev-research/__pycache__/jev_loop.cpython-310.pyc
+D       Building/jev-research/answers/round-1-prompt-v4.json
+D       Building/jev-research/answers/round-1-prompt-v4.md
+D       Building/jev-research/answers/round-2-followup.json
+D       Building/jev-research/answers/round-2-followup.md
+D       Building/jev-research/answers/round-3-workspace-map.json
+D       Building/jev-research/answers/round-3-workspace-map.md
+D       Building/jev-research/answers/round-4-integration.json
+D       Building/jev-research/answers/round-4-integration.md
+D       Building/jev-research/answers/v1-answer.md
+D       Building/jev-research/diagram.html
+D       Building/jev-research/findings/devxlabs-summary.md
+D       Building/jev-research/findings/experiment-build-judge.md
+D       Building/jev-research/findings/knowledge.md
+D       Building/jev-research/findings/round-2.md
+D       Building/jev-research/findings/round-3.md
+D       Building/jev-research/findings/round-4.md
+D       Building/jev-research/jev-test-results.yaml
+D       Building/jev-research/jev_loop.py
+D       Building/jev-research/loop-log.jsonl
+D       Building/jev-research/nb_ask.py
+D       Building/jev-research/placement.yaml
+D       Building/jev-research/probes/ask-round-1.txt
+D       Building/jev-research/probes/ask-round-2.txt
+D       Building/jev-research/probes/ask-round-3.txt
+D       Building/jev-research/probes/ask-round-4.txt
+D       Building/jev-research/probes/injection/clean.txt
+D       Building/jev-research/probes/injection/draft-auth.txt
+D       Building/jev-research/probes/injection/draft.txt
+D       Building/jev-research/probes/injection/injected.txt
+D       Building/jev-research/probes/injection/q-defended.json
+D       Building/jev-research/probes/injection/q-draft-defended.json
+D       Building/jev-research/probes/injection/q-draft.json
+D       Building/jev-research/probes/injection/q-plain.json
+D       Building/jev-research/probes/q-answer-2.json
+D       Building/jev-research/probes/q-answer-3.json
+D       Building/jev-research/probes/q-answer-4.json
+D       Building/jev-research/probes/q-answer.json
+D       Building/jev-research/probes/q-build.json
+D       Building/jev-research/probes/q-frontman.json
+D       Building/jev-research/probes/q-prompt-why.json
+D       Building/jev-research/probes/q-prompt.json
+D       Building/jev-research/probes/q-title.json
+D       Building/jev-research/probes/sort_test.py
+D       Building/jev-research/probes/title-filter.txt
+D       Building/jev-research/prompt-v1.md
+D       Building/jev-research/prompt-v2.md
+D       Building/jev-research/prompt-v3.md
+D       Building/jev-research/prompt-v4.md
+D       Building/jev-research/question-guide.md
+D       Building/jev-research/report.md
+D       Building/jev-research/sources.yaml
+D       Building/jev-research/test-set.yaml
+D       Building/jev-research/truth.yaml
+D       Building/jev-research/workspace-brief.md
+D       Building/llm-council/app
+D       Building/llm-council/bedrock-council-policy.json
+D       Building/llm-council/placement.yaml
+D       Building/model-comparison/model-comparison.md
+D       Building/model-comparison/placement.yaml
+D       Building/paperclip-ideas/gates.py
+D       Building/paperclip-ideas/leads.py
+D       Building/paperclip-ideas/placement.yaml
+D       Building/paperclip-ideas/radar.py
+D       Building/paperclip-ideas/repo--paperclip.md
+D       Building/paperclip-ideas/week-check.md
+D       Building/workspace-audit/audit-report.md
+D       Building/workspace-audit/checklist.yaml
+D       Building/workspace-audit/concurrency-test.md
+D       Building/workspace-audit/placement.yaml
+D       Building/workspace-audit/reviewer-opinion.md
+M       CLAUDE.md
+M       HANDOFF.md
+D       Jev Testing/README.md
+D       Jev Testing/__pycache__/run_jev_triage.cpython-310.pyc
+D       Jev Testing/chatgpt_review_prompt.md
+D       Jev Testing/jev_stage2_all30.csv
+D       Jev Testing/jev_stage2_results.csv
+D       Jev Testing/jev_stage3_all30.csv
+D       Jev Testing/jev_stage3_results.csv
+D       Jev Testing/jev_triage_all36.csv
+D       Jev Testing/jev_triage_pilot_stage1/README.md
+D       Jev Testing/jev_triage_pilot_stage1/run_jev_triage.py
+D       Jev Testing/jev_triage_pilot_stage1/triage_pilot_cases.csv
+D       Jev Testing/jev_triage_pilot_stage1/triage_pilot_cases.jsonl
+D       Jev Testing/jev_triage_results.csv
+D       Jev Testing/question_design.zip
+D       Jev Testing/question_design/__pycache__/run_question_design.cpython-31
+0.pyc
+D       Jev Testing/question_design/analysis_output.md
+D       Jev Testing/question_design/analyze.py
+D       Jev Testing/question_design/gold_labels_policy_v1.csv
+D       Jev Testing/question_design/jev_question_design_report.md
+D       Jev Testing/question_design/per_case_results.csv
+D       Jev Testing/question_design/raw_responses.jsonl
+D       Jev Testing/question_design/run_question_design.py
+D       Jev Testing/run_jev_stage2.py
+D       Jev Testing/run_jev_stage3.py
+D       Jev Testing/run_jev_triage.py
+D       Jev Testing/stage2_challenge_cases.csv
+D       Jev Testing/stage2_challenge_cases.jsonl
+D       Jev Testing/stage3_action_cases.csv
+D       Jev Testing/stage3_action_cases.jsonl
+D       Jev Testing/triage_pilot_cases.csv
+M       archive/archive.yaml
+M       decisions.jsonl
+M       parked.jsonl
+M       repos/repos.yaml
+M       scripts/save-conversation.ps1
+M       workspace.yaml

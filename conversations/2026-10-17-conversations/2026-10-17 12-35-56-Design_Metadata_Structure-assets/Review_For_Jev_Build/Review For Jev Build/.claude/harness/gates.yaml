@@ -1,0 +1,81 @@
+# Harness gates, v2, 2026-10-09 (S0). Replaces v1 (global G0 to G5) and the proposed
+# merged set G0 to G7 plus W1 (Doc 1, D1). Backup of v1: chats/2026-10-09-s0-section-standard/gates.v1.backup.yaml
+#
+# Two layers:
+#   Layer A: session gates. The same four for every task (anything that writes, moves,
+#            deletes, sends or changes something). Queries skip them. They match CLAUDE.md Session Flow.
+#   Layer B: step gates. Per task (DEC-006). They live inside each pipeline step file
+#            (.claude/pipelines/<id>.yaml). This file holds only their schema, never their content.
+#
+# Scores: PASS / FAIL / NA. A PASS needs evidence (path, command output, quote with tier).
+# Judgement gates are a checklist Claude grades in the main thread until the reviewer agent
+# is agreed (DEC-007). Pipelines stop only at a failed gate or a judgement call (DEC-038).
+# Method: stage-gate (fixed Layer A) plus CI required checks (Layer B).
+
+version: 2
+
+layer_a:
+  - id: A1
+    name: Plan approved
+    when: before any change
+    check:
+      - goal, output and done are stated
+      - no fact left as an assumption
+      - nothing contradicts decisions.jsonl
+      - Rahul approved the plan (DEC-024)
+    pass_evidence: plan-<name>.md in the chat folder plus Rahul's approval
+    fail_action: ask Rahul; change nothing
+
+  - id: A2
+    name: Hard rules
+    when: during, before each action
+    check:
+      - no git add, commit, push or delete unless Rahul asked (DEC-027)
+      - nothing deleted or overwritten without looking at it and Rahul's yes
+      - nothing sent to a real person; drafts only
+      - no financial actions
+      - no em dashes in any file or message
+      - archive/ and repos/ content not read without Rahul's yes; E:\Obsidian never read
+    pass_evidence: actions list in the report
+    fail_action: stop before the action; ask Rahul
+    enforced_by: Claude now; hooks in section H1 later
+
+  - id: A3
+    name: Ship
+    when: before output leaves the workspace or is shown as final
+    check:
+      - output meets the plan's done line
+      - claims about people carry an evidence tier (.claude/docs/human-truth.md)
+      - writing that leaves the workspace passed anti-ai, then de-slop
+      - anything for a real person is a draft Rahul sends
+    pass_evidence: grade notes (good, wrong) in the report
+    fail_action: fix and grade again; second failure, stop and show both attempts (DEC-005)
+    na_when: output stays internal and has no claims about people
+
+  - id: A4
+    name: State recorded
+    when: after each step and at the end
+    check:
+      - state.yaml overwritten
+      - decisions.jsonl, parked.jsonl, workspace.yaml updated when touched
+      - HANDOFF.md updated at session end
+      - report lists files changed, what is open, what is next
+    pass_evidence: paths of updated files
+    fail_action: record before replying
+
+layer_b_schema:
+  # Every step gate in a pipeline file uses these fields (see .claude/templates/pipeline.template.yaml).
+  type: script | checklist | none
+  check: "script: command that exits 0 on pass, 2 on blocked. checklist: list of yes/no items"
+  pass_evidence: what proves the pass
+  fail_action: fix and retry | skip item | stop for Rahul
+  na_when: when the gate does not apply, or "never"
+  stop_for_rahul: never | on_fail | always
+
+weekly:
+  - id: W1
+    name: Outcome
+    check: did the week move the funnel (applications drafted, posts published)
+    enforced_by: /week-check
+
+stop_rule: Same approach fails the same way twice, stop and ask. No third blind variant (DEC-005).

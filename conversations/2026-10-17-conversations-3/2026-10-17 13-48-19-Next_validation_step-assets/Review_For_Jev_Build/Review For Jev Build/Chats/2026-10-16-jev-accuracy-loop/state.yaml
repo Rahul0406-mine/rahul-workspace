@@ -1,0 +1,45 @@
+# This chat's own state. Claude overwrites it after each step.
+current: jev-accuracy-loop
+plans:
+  - {name: jev-accuracy-loop, file: plan-jev-accuracy-loop.md, project: workspace, status: in_progress}
+step: 3
+summary:
+  - Placed the sharper jev-rules pointer files in .claude/jev-map/ (model id patch still waits for Rahul's yes).
+  - Planned and built the Jev accuracy loop in Building/jev-accuracy-loop/ (harvest.py, run-router.mjs, run-docs.mjs, score.py); 42 tuning and 40 held-out real prompts.
+  - Tuning: model picker 14 of 42 as-is, 33 to 34 with a task-kind question, workspace context and Sonnet below 0.4 confidence; doc picker already 41 of 42, variants within noise.
+  - Held-out runs saved, not scored; ended waiting on Rahul to check labels-to-check.md.
+checklist:
+  - step: Place the sharper pointer files from Building/jev-tools-fix/jev-map
+    status: done
+  - step: Write harvest.py, pull candidate prompts, label 58, split 18 to tuning (42 with the old 24) and 40 held-out
+    status: done
+  - step: Rahul checks the held-out labels and the 24 old labels
+    status: todo
+  - step: Baselines for router and doc picker on tuning and held-out
+    status: done
+  - step: Router variants one to three on tuning
+    status: done
+  - step: Doc picker variants (cut-off 0.5 and 0.55, example prompts) on tuning
+    status: done
+  - step: Best variants scored once on held-out
+    status: doing
+  - step: Write report.md and loop.yaml, grade against done
+    status: todo
+  - step: Stage winners (doc picker for place them, router proposal for the 2026-10-23 review)
+    status: todo
+done:
+  - Pointer files placed in .claude/jev-map/ (git, tools, job-hunt changed); placement.yaml and workspace.yaml updated
+  - Plan approved and saved as plan-jev-accuracy-loop.md
+  - Harvested 314 prompts; labelled 58; tuning 42 (24 old plus 18), held-out 40, rejected 256
+  - Tuning, router: as-is 14 of 42 (always Sonnet would get 27); task kinds question 28; plus workspace context 30 (twice); plus fallback to Sonnet below 0.4 confidence 33 to 34
+  - Tuning, doc picker: as-is 40 to 42 of 42 at 0.6; 0.55 gives 41 every run (one extra); example pointers 41 to 42; all inside run noise
+  - Held-out runs saved for as-is and best variants, not scored yet
+next:
+  - Rahul checks Building/jev-accuracy-loop/labels-to-check.md (reply with id and right label)
+  - Then score held-out (runs already saved), write report.md and loop.yaml, stage winners
+open_questions:
+  - jev-router model id patch still waits for Rahul's yes
+decisions: []
+parked: [PARK-042]
+updated: 2026-10-16T19:09:13
+ended: 2026-10-16T19:09:13

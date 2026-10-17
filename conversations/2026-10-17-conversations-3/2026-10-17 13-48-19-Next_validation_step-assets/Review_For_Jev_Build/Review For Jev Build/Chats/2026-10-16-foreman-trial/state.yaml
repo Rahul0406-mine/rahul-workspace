@@ -1,0 +1,58 @@
+current: jev-shadow-trial
+plans:
+  - {name: foreman-trial, file: plan-foreman-trial.md, project: workspace, status: merged into jev-shadow-trial}
+  - {name: jev-shadow-trial, file: plan-jev-shadow-trial.md, project: workspace, status: approved, not started}
+summary:
+  - Rahul asked why there is no Jev request template and why Foreman was not installed; the "do not reproduce Foreman" advice came from a ChatGPT chat and was never tested.
+  - Installed thruwire/foreman at repos/foreman (Python 3.12 venv), demo runs; reviewed its code (TOML question files, Jev adapter, policy) and listed its flaws.
+  - Decided Foreman is the only Jev tool for a one-week trial; other Jev tools parked; two replaced decisions archived.
+  - Rahul then chose a shadow trial of Foreman plus jev-for-all on every chat, one shared log with a tool field and Claude's verdict in the same line; plan saved, not started.
+step: plan jev-shadow-trial approved, step 1 not started
+checklist:
+  - step: Install Foreman and check it with the demo and tests
+    status: done
+  - step: Records - decision, parked lines, archive replaced decisions, workspace.yaml, HANDOFF
+    status: done
+  - step: Finish parking - switch off jev-rules and claude-jev, move jev-router-patch and jev-accuracy-loop to the archive
+    status: todo
+  - step: Read jev-for-all in full, confirm overlap with Foreman and its observe-only switch
+    status: todo
+  - step: Shared logger jev_log.py (plus Node version if needed) with tool field and Claude verdict fields
+    status: todo
+  - step: Foreman logging wrapper foreman_logged.py, no Foreman source edits
+    status: todo
+  - step: jev-for-all logging at its Jev call point
+    status: todo
+  - step: Claude Code adapter for Foreman, observe-only
+    status: todo
+  - step: Claude verdict in the same log line through a Stop hook
+    status: todo
+  - step: Register hooks in user settings for every chat
+    status: todo
+  - step: Test on one real chat
+    status: todo
+  - step: Grade, report, update records
+    status: todo
+done:
+  - Foreman c3142ef at repos/foreman, venv repos/foreman/.venv (Python 3.12.10 per user by winget); foreman demo ran to FINISH
+  - Test suite hung on Windows at tests/test_hermes.py::test_timeout_terminates_process; two failures before it (test_deepagents_hooks setup merge, test_evidence command evidence)
+  - repos/repos.yaml, workspace.yaml, HANDOFF updated; DEC-113 and DEC-115 moved to archive/records/decisions-archive.jsonl
+  - Node already installed (v24.20.0, npm 11.19.0), no install needed
+  - Memory saved install-proven-repos-first
+findings:
+  - Foreman has no Claude Code worker (integrations/claude is a placeholder); its Codex hook event names match Claude Code's
+  - Foreman logs only token counts and byte sizes of Jev calls; events.jsonl keeps scores, not the state sent
+  - Question templates are TOML (src/foreman/responsibilities/definitions/), sent as Noul with no criteria; Rahul agreed to keep TOML
+  - Flaws - finish needs tests_sufficient 0.75 so no-test jobs loop to escalation; meaningful_progress asked but unused; thresholds uncalibrated; tests judged from worker output unless a command is configured; secret filter is name-based on untracked files only; Codex runs approval never with workspace-write sandbox
+next:
+  - New chat - continue plan-jev-shadow-trial.md from step 1
+open_questions:
+  - repos/foreman/ in .gitignore or not
+  - Rotate the TypeSafe key (plain text in user settings.json, printed once in this session's transcript)
+writes_outside_workspace:
+  - Python 3.12.10 per user; py launcher default now 3.12
+  - Memory file install-proven-repos-first.md
+decision_ids: [DEC-118]
+parked_ids: [PARK-043, PARK-044, PARK-045, PARK-046]
+updated: 2026-10-16T22:26:58
+ended: 2026-10-16T22:26:58

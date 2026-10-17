@@ -1,0 +1,23 @@
+{
+  "_note": "Merged into C:/Users/DELL/.claude/settings.json under hooks on placing (DEC-120). Each event keeps its existing entries; these are added.",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "node \"C:/Users/DELL/.foreman/shadow/enqueue.mjs\"", "async": true, "timeout": 10 } ] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "command": "node \"C:/Users/DELL/.foreman/shadow/enqueue.mjs\"", "async": true, "timeout": 10 } ] }
+    ],
+    "PreToolUse": [
+      { "matcher": "*", "hooks": [ { "type": "command", "command": "node \"C:/Users/DELL/.foreman/shadow/enqueue.mjs\"", "async": true, "timeout": 10 } ] }
+    ],
+    "PostToolUse": [
+      { "matcher": "*", "hooks": [ { "type": "command", "command": "node \"C:/Users/DELL/.foreman/shadow/enqueue.mjs\"", "async": true, "timeout": 10 } ] }
+    ],
+    "Stop": [
+      { "hooks": [
+        { "type": "command", "command": "node \"C:/Users/DELL/.foreman/shadow/enqueue.mjs\"", "async": true, "timeout": 10 },
+        { "type": "command", "command": "node \"C:/Users/DELL/.foreman/shadow/verdict.mjs\"", "timeout": 10 }
+      ] }
+    ]
+  }
+}

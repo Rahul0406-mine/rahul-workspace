@@ -1,0 +1,15 @@
+keyring<27,>=25
+pydantic<3,>=2.7
+python-dotenv<2,>=1.0
+rich<15,>=13.7
+typer<1,>=0.12
+typesafe-sdk<1,>=0.2.0
+
+[dev]
+openai<3,>=2
+pytest<10,>=8.2
+pytest-asyncio<2,>=0.23
+ruff<1,>=0.6
+
+[openai]
+openai<3,>=2

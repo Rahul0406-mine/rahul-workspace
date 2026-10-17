@@ -1,0 +1,53 @@
+# Secrets: never staged, never pushed
+.env
+.env.*
+!.env.example
+.mcp.json
+*.pem
+*.key
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json
+.claude/worktrees/
+
+# Build and cache output
+node_modules/
+dist/
+.wrangler/
+.DS_Store
+Thumbs.db
+
+# Python virtual environments (machine-specific, never pushed)
+.venv-jobtools/
+*.pkl
+# Nested git repos inside the archive: would push as broken empty links
+archive/Old/Ishan Sharma/Website/
+archive/Old/Old (27th August 2026)/Claude Outputs/Website/
+
+# job radar local state
+Work/job-radar/ledger.json
+Work/job-radar/seen.json
+Work/job-radar/watchlist.json
+Work/job-radar/.radar.lock
+Work/job-radar/*.tmp
+Work/job-radar/__pycache__/
+
+# Nested git repos in repos/: would push as broken links
+repos/ColdIQ-s-GTM-Skills/
+repos/gtm-flywheel/
+repos/gtm-skills/
+repos/gtm-starter-kit/
+repos/foreman/
+repos/jev-for-all/
+
+# Session transcripts (save-session skill): can carry keys and private text
+sessions/
+
+# Editor settings
+.vscode/
+
+# Per-chat folders (state, logs, full transcripts): local only, never pushed
+chats/
+
+# Backups of MCP config may hold keys
+.mcp.json.bak*

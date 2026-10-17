@@ -1,0 +1,814 @@
+PS E:\Workspace>
+PS E:\Workspace> Set-Location "E:\Workspace"
+PS E:\Workspace>
+PS E:\Workspace> Write-Output "`n=== A. COMPARE DIRECTORY FILE IDS ==="
+
+=== A. COMPARE DIRECTORY FILE IDS ===
+PS E:\Workspace> foreach ($path in @("Chats", "chats")) {
+>>     Write-Output "`n--- $path ---"
+>>     fsutil.exe file queryFileID "E:\Workspace\$path"
+>> }
+
+--- Chats ---
+File ID is 0x0000000000000000001000000002be6c
+
+--- chats ---
+File ID is 0x0000000000000000001000000002be6c
+PS E:\Workspace> 
+PS E:\Workspace> Write-Output "`n=== B. GIT TRACKED CHAT PATHS ==="
+
+=== B. GIT TRACKED CHAT PATHS ===
+PS E:\Workspace> git --no-pager ls-files |
+>>     Select-String -Pattern '^(Chats|chats)/'
+PS E:\Workspace> 
+PS E:\Workspace> Write-Output "`n=== C. COMPLETE STAGED CHANGE SUMMARY ==="
+
+=== C. COMPLETE STAGED CHANGE SUMMARY ===
+PS E:\Workspace> git --no-pager diff --cached --stat
+ .claude/commands/github-review.md                  |   25 +
+ .claude/commands/wrap-up.md                        |   11 +-
+ .claude/docs/job-hunt.md                           |   12 +-
+ .../__pycache__/count_tokens.cpython-310.pyc       |  Bin 0 -> 2020 bytes
+ .claude/hooks/chat-lib.ps1                         |   60 +
+ .claude/hooks/chat-save.ps1                        |    3 +
+ .claude/hooks/chat-start.ps1                       |    3 +
+ .claude/hooks/idle-arm.ps1                         |   37 +
+ .claude/hooks/idle-cancel.ps1                      |   33 +
+ .claude/hooks/idle-wait.ps1                        |   96 +
+ .claude/hooks/log-io.ps1                           |    3 +
+ .claude/launch.json                                |    4 +-
+ .claude/settings.json                              |  191 +-
+ .jev/README.md                                     |   22 +
+ .jev/docs/concepts/how-to-build-with-system-one.md | 1033 +++++++++
+ .jev/docs/concepts/state.md                        |   66 +
+ .jev/docs/concepts/system-one.md                   |   58 +
+ .jev/docs/concepts/use-case-map.md                 |  194 ++
+ .jev/docs/cookbooks/autoformat.md                  |  652 ++++++
+ .../cookbooks/autoresearch_feature_discovery.md    | 1479 ++++++++++++
+ .jev/docs/cookbooks/basic_memory.md                |  589 +++++
+ .jev/docs/cookbooks/citation_check.md              |  351 +++
+ .../cookbooks/classification_using_confidence.md   |  424 ++++
+ .jev/docs/cookbooks/classifying_rag_passages.md    |  736 ++++++
+ .jev/docs/cookbooks/consistency_choice_cookbook.md | 1079 +++++++++
+ .jev/docs/cookbooks/consistency_noul_cookbook.md   |  706 ++++++
+ .jev/docs/cookbooks/date_extraction_cookbook.md    |  419 ++++
+ .jev/docs/cookbooks/entity_alignment.md            |  376 ++++
+ .jev/docs/cookbooks/function_calling.md            |  378 ++++
+ .jev/docs/cookbooks/hierarchical_classification.md |  879 ++++++++
+ .jev/docs/cookbooks/llm_guardrails.md              |  466 ++++
+ .jev/docs/cookbooks/parallel_questions.md          |  351 +++
+ .../pre_parsed_value_extraction_cookbook.md        |  317 +++
+ .jev/docs/cookbooks/rerank_typesafe.md             |  571 +++++
+ .jev/docs/cookbooks/sde_cascade.md                 |  661 ++++++
+ .jev/docs/cookbooks/semantic_find.md               |  310 +++
+ .jev/docs/cookbooks/skill_suggestion.md            |  926 ++++++++
+ .jev/docs/introduction/coding-agents.md            |   51 +
+ .jev/docs/introduction/introduction.md             |   56 +
+ .jev/docs/introduction/machine-learning-primer.md  |   94 +
+ .jev/docs/introduction/quickstart.md               |  234 ++
+ .jev/docs/patterns/composite-scoring.md            |  346 +++
+ .jev/docs/patterns/confidence-routing.md           |  311 +++
+ .jev/docs/patterns/fan-out.md                      |  354 +++
+ .jev/docs/patterns/intent-routing.md               |  334 +++
+ .jev/docs/patterns/patterns.md                     |   27 +
+ .jev/docs/primitives/advanced.md                   |  510 +++++
+ .jev/docs/primitives/choice.md                     |  666 ++++++
+ .jev/docs/primitives/confidence.md                 |  452 ++++
+ .jev/docs/primitives/noul.md                       |  571 +++++
+ .jev/docs/primitives/primitives.md                 |  481 ++++
+ .jev/docs/primitives/score.md                      | 1028 +++++++++
+ .jev/docs/reference/agent-skill.md                 |  113 +
+ .jev/docs/reference/api.md                         |  341 +++
+ .jev/docs/reference/demos.md                       |   18 +
+ .jev/docs/reference/demos_smart-home.md            |   64 +
+ .jev/docs/reference/model-jaggedness_jev-1.13.md   |  142 ++
+ .jev/docs/reference/models.md                      |  108 +
+ .jev/docs/reference/sdk.md                         |   24 +
+ .jev/docs/sdk-javascript/api.md                    |   73 +
+ .jev/docs/sdk-javascript/index.md                  |   45 +
+ .jev/docs/sdk-python/api.md                        |   19 +
+ .jev/docs/sdk-python/api_clients_async.md          |  355 +++
+ .jev/docs/sdk-python/api_clients_sync.md           |  337 +++
+ .jev/docs/sdk-python/api_constants.md              |  102 +
+ .jev/docs/sdk-python/api_exceptions.md             |  291 +++
+ .jev/docs/sdk-python/api_retries.md                |  433 ++++
+ .jev/docs/sdk-python/api_types_common.md           |   63 +
+ .jev/docs/sdk-python/api_types_questions.md        | 1529 +++++++++++++
+ .jev/docs/sdk-python/api_types_responses.md        | 1641 ++++++++++++++
+ .jev/docs/sdk-python/sdk_python.md                 |  106 +
+ .jev/docs/sdk-python/usage.md                      |  801 +++++++
+ .jev/index.yaml                                    |   63 +
+ Building/claude-chatgpt-loop/brief.yaml            |   47 +
+ Building/claude-chatgpt-loop/context-pack.zip      |  Bin 0 -> 524302 bytes
+ Building/claude-chatgpt-loop/lessons.yaml          |   29 +
+ Building/claude-chatgpt-loop/placement.yaml        |   28 +
+ Building/claude-chatgpt-loop/protocol.yaml         |  152 ++
+ .../run-01/02-claude-grills.txt                    |   20 +
+ .../claude-chatgpt-loop/run-01/chatgpt/01-plan.md  |   70 +
+ Building/claude-chatgpt-loop/run-01/claude-plan.md |   45 +
+ .../claude-chatgpt-loop/run-01/exchanges.jsonl     |    3 +
+ Building/claude-chatgpt-loop/run-01/opening.txt    |   20 +
+ Building/company-pipeline/placement.yaml           |    4 +
+ Building/company-pipeline/plan.md                  |  126 ++
+ Building/creator-search/creator-table.yaml         |   55 +
+ Building/creator-search/creators.yaml              |  244 ++
+ Building/creator-search/judged.yaml                |   88 +
+ Building/creator-search/placement.yaml             |    7 +
+ Building/idle-wrap-up-fix/placement.yaml           |   49 +
+ Building/idle-wrap-up-fix/tests/stub-claude.cmd    |    1 +
+ Building/idle-wrap-up-fix/tests/stub-claude.ps1    |   25 +
+ Building/idle-wrap-up-fix/tests/test-idle.ps1      |  185 ++
+ .../__pycache__/jev_loop.cpython-310.pyc           |  Bin 0 -> 7514 bytes
+ .../jev-research/answers/round-1-prompt-v4.json    | 2343 ++++++++++++++++++++
+ Building/jev-research/answers/round-1-prompt-v4.md |  143 ++
+ .../jev-research/answers/round-2-followup.json     |  983 ++++++++
+ Building/jev-research/answers/round-2-followup.md  |   90 +
+ .../answers/round-3-workspace-map.json             | 1131 ++++++++++
+ .../jev-research/answers/round-3-workspace-map.md  |   73 +
+ .../jev-research/answers/round-4-integration.json  |  971 ++++++++
+ .../jev-research/answers/round-4-integration.md    |   74 +
+ Building/jev-research/answers/v1-answer.md         |  176 ++
+ Building/jev-research/diagram.html                 |  325 +++
+ Building/jev-research/findings/devxlabs-summary.md |   10 +
+ .../findings/experiment-build-judge.md             |   16 +
+ Building/jev-research/findings/knowledge.md        |   69 +
+ Building/jev-research/findings/round-2.md          |   46 +
+ Building/jev-research/findings/round-3.md          |   53 +
+ Building/jev-research/findings/round-4.md          |   46 +
+ Building/jev-research/jev-test-results.yaml        |   85 +
+ Building/jev-research/jev_loop.py                  |  154 ++
+ Building/jev-research/loop-log.jsonl               |  185 ++
+ Building/jev-research/nb_ask.py                    |   53 +
+ Building/jev-research/placement.yaml               |   25 +
+ Building/jev-research/probes/ask-round-1.txt       |   17 +
+ Building/jev-research/probes/ask-round-2.txt       |    6 +
+ Building/jev-research/probes/ask-round-3.txt       |    6 +
+ Building/jev-research/probes/ask-round-4.txt       |    5 +
+ Building/jev-research/probes/injection/clean.txt   |    6 +
+ .../jev-research/probes/injection/draft-auth.txt   |    3 +
+ Building/jev-research/probes/injection/draft.txt   |    2 +
+ .../jev-research/probes/injection/injected.txt     |    7 +
+ .../jev-research/probes/injection/q-defended.json  |    7 +
+ .../probes/injection/q-draft-defended.json         |    5 +
+ .../jev-research/probes/injection/q-draft.json     |    5 +
+ .../jev-research/probes/injection/q-plain.json     |    7 +
+ Building/jev-research/probes/q-answer-2.json       |   11 +
+ Building/jev-research/probes/q-answer-3.json       |    8 +
+ Building/jev-research/probes/q-answer-4.json       |    8 +
+ Building/jev-research/probes/q-answer.json         |   13 +
+ Building/jev-research/probes/q-build.json          |    6 +
+ Building/jev-research/probes/q-frontman.json       |    8 +
+ Building/jev-research/probes/q-prompt-why.json     |   10 +
+ Building/jev-research/probes/q-prompt.json         |   12 +
+ Building/jev-research/probes/q-title.json          |    2 +
+ Building/jev-research/probes/sort_test.py          |   55 +
+ Building/jev-research/probes/title-filter.txt      |    3 +
+ Building/jev-research/prompt-v1.md                 |   14 +
+ Building/jev-research/prompt-v2.md                 |   23 +
+ Building/jev-research/prompt-v3.md                 |   24 +
+ Building/jev-research/prompt-v4.md                 |   25 +
+ Building/jev-research/question-guide.md            |   37 +
+ Building/jev-research/report.md                    |   54 +
+ Building/jev-research/sources.yaml                 |   58 +
+ Building/jev-research/test-set.yaml                |  136 ++
+ Building/jev-research/truth.yaml                   |   19 +
+ Building/jev-research/workspace-brief.md           |   25 +
+ Building/llm-council/app                           |    1 +
+ Building/llm-council/bedrock-council-policy.json   |   39 +
+ Building/llm-council/placement.yaml                |   16 +
+ Building/model-comparison/model-comparison.md      |  144 ++
+ Building/model-comparison/placement.yaml           |    4 +
+ Building/paperclip-ideas/gates.py                  |  265 +++
+ Building/paperclip-ideas/leads.py                  |  436 ++++
+ Building/paperclip-ideas/placement.yaml            |   25 +
+ Building/paperclip-ideas/radar.py                  |  288 +++
+ Building/paperclip-ideas/repo--paperclip.md        |   56 +
+ Building/paperclip-ideas/week-check.md             |   36 +
+ Building/workspace-audit/audit-report.md           |  148 ++
+ Building/workspace-audit/checklist.yaml            |  547 +++++
+ Building/workspace-audit/concurrency-test.md       |   51 +
+ Building/workspace-audit/placement.yaml            |   13 +
+ Building/workspace-audit/reviewer-opinion.md       |  154 ++
+ CLAUDE.md                                          |    5 +-
+ HANDOFF.md                                         |  175 +-
+ Jev Testing/README.md                              |   44 +
+ .../__pycache__/run_jev_triage.cpython-310.pyc     |  Bin 0 -> 4590 bytes
+ Jev Testing/chatgpt_review_prompt.md               |  108 +
+ Jev Testing/jev_stage2_all30.csv                   |   31 +
+ Jev Testing/jev_stage2_results.csv                 |    6 +
+ Jev Testing/jev_stage3_all30.csv                   |   31 +
+ Jev Testing/jev_stage3_results.csv                 |    6 +
+ Jev Testing/jev_triage_all36.csv                   |   37 +
+ Jev Testing/jev_triage_pilot_stage1/README.md      |   39 +
+ .../jev_triage_pilot_stage1/run_jev_triage.py      |  136 ++
+ .../jev_triage_pilot_stage1/triage_pilot_cases.csv |   37 +
+ .../triage_pilot_cases.jsonl                       |   36 +
+ Jev Testing/jev_triage_results.csv                 |    7 +
+ Jev Testing/question_design.zip                    |  Bin 0 -> 63584 bytes
+ .../run_question_design.cpython-310.pyc            |  Bin 0 -> 9649 bytes
+ Jev Testing/question_design/analysis_output.md     |  164 ++
+ Jev Testing/question_design/analyze.py             |  175 ++
+ .../question_design/gold_labels_policy_v1.csv      |   97 +
+ .../question_design/jev_question_design_report.md  |  297 +++
+ Jev Testing/question_design/per_case_results.csv   |   97 +
+ Jev Testing/question_design/raw_responses.jsonl    |  268 +++
+ Jev Testing/question_design/run_question_design.py |  249 +++
+ Jev Testing/run_jev_stage2.py                      |  147 ++
+ Jev Testing/run_jev_stage3.py                      |   78 +
+ Jev Testing/run_jev_triage.py                      |  136 ++
+ Jev Testing/stage2_challenge_cases.csv             |   31 +
+ Jev Testing/stage2_challenge_cases.jsonl           |   30 +
+ Jev Testing/stage3_action_cases.csv                |   31 +
+ Jev Testing/stage3_action_cases.jsonl              |   30 +
+ Jev Testing/triage_pilot_cases.csv                 |   37 +
+ Work/github-review/graded.json                     |  718 ++++++
+ Work/job-radar/README.md                           |   41 +-
+ Work/job-radar/pipeline-diagram.html               |  269 +++
+ decisions.jsonl                                    |   47 +
+ parked.jsonl                                       |   18 +
+ scripts/github-review.py                           |  120 +
+ scripts/save-conversation.ps1                      |    2 +-
+ workspace.yaml                                     |  749 +++----
+ 204 files changed, 40720 insertions(+), 612 deletions(-)
+PS E:\Workspace> 
+PS E:\Workspace> Write-Output "`n=== D. UNSTAGED CHANGES IN BUILDING AND JEV TESTING ==="
+
+=== D. UNSTAGED CHANGES IN BUILDING AND JEV TESTING ===
+PS E:\Workspace> git --no-pager diff --name-status --find-renames -- `
+>>     "Building" "Jev Testing" "archive"
+warning: in the working copy of 'archive/archive.yaml', LF will be replaced by CRLF the next time Git touches it
+D       Building/claude-chatgpt-loop/brief.yaml
+D       Building/claude-chatgpt-loop/context-pack.zip
+D       Building/claude-chatgpt-loop/lessons.yaml
+D       Building/claude-chatgpt-loop/placement.yaml
+D       Building/claude-chatgpt-loop/protocol.yaml
+D       Building/claude-chatgpt-loop/run-01/02-claude-grills.txt
+D       Building/claude-chatgpt-loop/run-01/chatgpt/01-plan.md
+D       Building/claude-chatgpt-loop/run-01/claude-plan.md
+D       Building/claude-chatgpt-loop/run-01/exchanges.jsonl
+D       Building/claude-chatgpt-loop/run-01/opening.txt
+D       Building/company-pipeline/placement.yaml
+D       Building/company-pipeline/plan.md
+D       Building/creator-search/creator-table.yaml
+D       Building/creator-search/creators.yaml
+D       Building/creator-search/judged.yaml
+D       Building/creator-search/placement.yaml
+D       Building/idle-wrap-up-fix/placement.yaml
+D       Building/idle-wrap-up-fix/tests/stub-claude.cmd
+D       Building/idle-wrap-up-fix/tests/stub-claude.ps1
+D       Building/idle-wrap-up-fix/tests/test-idle.ps1
+D       Building/jev-research/__pycache__/jev_loop.cpython-310.pyc
+D       Building/jev-research/answers/round-1-prompt-v4.json
+D       Building/jev-research/answers/round-1-prompt-v4.md
+D       Building/jev-research/answers/round-2-followup.json
+D       Building/jev-research/answers/round-2-followup.md
+D       Building/jev-research/answers/round-3-workspace-map.json
+D       Building/jev-research/answers/round-3-workspace-map.md
+D       Building/jev-research/answers/round-4-integration.json
+D       Building/jev-research/answers/round-4-integration.md
+D       Building/jev-research/answers/v1-answer.md
+D       Building/jev-research/diagram.html
+D       Building/jev-research/findings/devxlabs-summary.md
+D       Building/jev-research/findings/experiment-build-judge.md
+D       Building/jev-research/findings/knowledge.md
+D       Building/jev-research/findings/round-2.md
+D       Building/jev-research/findings/round-3.md
+D       Building/jev-research/findings/round-4.md
+D       Building/jev-research/jev-test-results.yaml
+D       Building/jev-research/jev_loop.py
+D       Building/jev-research/loop-log.jsonl
+D       Building/jev-research/nb_ask.py
+D       Building/jev-research/placement.yaml
+D       Building/jev-research/probes/ask-round-1.txt
+D       Building/jev-research/probes/ask-round-2.txt
+D       Building/jev-research/probes/ask-round-3.txt
+D       Building/jev-research/probes/ask-round-4.txt
+D       Building/jev-research/probes/injection/clean.txt
+D       Building/jev-research/probes/injection/draft-auth.txt
+D       Building/jev-research/probes/injection/draft.txt
+D       Building/jev-research/probes/injection/injected.txt
+D       Building/jev-research/probes/injection/q-defended.json
+D       Building/jev-research/probes/injection/q-draft-defended.json
+D       Building/jev-research/probes/injection/q-draft.json
+D       Building/jev-research/probes/injection/q-plain.json
+D       Building/jev-research/probes/q-answer-2.json
+D       Building/jev-research/probes/q-answer-3.json
+D       Building/jev-research/probes/q-answer-4.json
+D       Building/jev-research/probes/q-answer.json
+D       Building/jev-research/probes/q-build.json
+D       Building/jev-research/probes/q-frontman.json
+D       Building/jev-research/probes/q-prompt-why.json
+D       Building/jev-research/probes/q-prompt.json
+D       Building/jev-research/probes/q-title.json
+D       Building/jev-research/probes/sort_test.py
+D       Building/jev-research/probes/title-filter.txt
+D       Building/jev-research/prompt-v1.md
+D       Building/jev-research/prompt-v2.md
+D       Building/jev-research/prompt-v3.md
+D       Building/jev-research/prompt-v4.md
+D       Building/jev-research/question-guide.md
+D       Building/jev-research/report.md
+D       Building/jev-research/sources.yaml
+D       Building/jev-research/test-set.yaml
+D       Building/jev-research/truth.yaml
+D       Building/jev-research/workspace-brief.md
+D       Building/llm-council/app
+D       Building/llm-council/bedrock-council-policy.json
+D       Building/llm-council/placement.yaml
+D       Building/model-comparison/model-comparison.md
+D       Building/model-comparison/placement.yaml
+D       Building/paperclip-ideas/gates.py
+D       Building/paperclip-ideas/leads.py
+D       Building/paperclip-ideas/placement.yaml
+D       Building/paperclip-ideas/radar.py
+D       Building/paperclip-ideas/repo--paperclip.md
+D       Building/paperclip-ideas/week-check.md
+D       Building/workspace-audit/audit-report.md
+D       Building/workspace-audit/checklist.yaml
+D       Building/workspace-audit/concurrency-test.md
+D       Building/workspace-audit/placement.yaml
+D       Building/workspace-audit/reviewer-opinion.md
+D       Jev Testing/README.md
+D       Jev Testing/__pycache__/run_jev_triage.cpython-310.pyc
+D       Jev Testing/chatgpt_review_prompt.md
+D       Jev Testing/jev_stage2_all30.csv
+D       Jev Testing/jev_stage2_results.csv
+D       Jev Testing/jev_stage3_all30.csv
+D       Jev Testing/jev_stage3_results.csv
+D       Jev Testing/jev_triage_all36.csv
+D       Jev Testing/jev_triage_pilot_stage1/README.md
+D       Jev Testing/jev_triage_pilot_stage1/run_jev_triage.py
+D       Jev Testing/jev_triage_pilot_stage1/triage_pilot_cases.csv
+D       Jev Testing/jev_triage_pilot_stage1/triage_pilot_cases.jsonl
+D       Jev Testing/jev_triage_results.csv
+D       Jev Testing/question_design.zip
+D       Jev Testing/question_design/__pycache__/run_question_design.cpython-310.pyc
+D       Jev Testing/question_design/analysis_output.md
+D       Jev Testing/question_design/analyze.py
+D       Jev Testing/question_design/gold_labels_policy_v1.csv
+D       Jev Testing/question_design/jev_question_design_report.md
+D       Jev Testing/question_design/per_case_results.csv
+D       Jev Testing/question_design/raw_responses.jsonl
+D       Jev Testing/question_design/run_question_design.py
+D       Jev Testing/run_jev_stage2.py
+D       Jev Testing/run_jev_stage3.py
+D       Jev Testing/run_jev_triage.py
+D       Jev Testing/stage2_challenge_cases.csv
+D       Jev Testing/stage2_challenge_cases.jsonl
+D       Jev Testing/stage3_action_cases.csv
+D       Jev Testing/stage3_action_cases.jsonl
+D       Jev Testing/triage_pilot_cases.csv
+M       archive/archive.yaml
+PS E:\Workspace> 
+PS E:\Workspace> Write-Output "`n=== E. CURRENT UNTRACKED FILES ==="
+
+=== E. CURRENT UNTRACKED FILES ===
+PS E:\Workspace> git --no-pager status --short --untracked-files=all -- `
+>>     "Building" "Jev Testing" "archive" ".claude/jev-map"
+AD Building/claude-chatgpt-loop/brief.yaml
+AD Building/claude-chatgpt-loop/context-pack.zip
+AD Building/claude-chatgpt-loop/lessons.yaml
+AD Building/claude-chatgpt-loop/placement.yaml
+AD Building/claude-chatgpt-loop/protocol.yaml
+AD Building/claude-chatgpt-loop/run-01/02-claude-grills.txt
+AD Building/claude-chatgpt-loop/run-01/chatgpt/01-plan.md
+AD Building/claude-chatgpt-loop/run-01/claude-plan.md
+AD Building/claude-chatgpt-loop/run-01/exchanges.jsonl
+AD Building/claude-chatgpt-loop/run-01/opening.txt
+AD Building/company-pipeline/placement.yaml
+AD Building/company-pipeline/plan.md
+AD Building/creator-search/creator-table.yaml
+AD Building/creator-search/creators.yaml
+AD Building/creator-search/judged.yaml
+AD Building/creator-search/placement.yaml
+AD Building/idle-wrap-up-fix/placement.yaml
+AD Building/idle-wrap-up-fix/tests/stub-claude.cmd
+AD Building/idle-wrap-up-fix/tests/stub-claude.ps1
+AD Building/idle-wrap-up-fix/tests/test-idle.ps1
+AD Building/jev-research/__pycache__/jev_loop.cpython-310.pyc
+AD Building/jev-research/answers/round-1-prompt-v4.json
+AD Building/jev-research/answers/round-1-prompt-v4.md
+AD Building/jev-research/answers/round-2-followup.json
+AD Building/jev-research/answers/round-2-followup.md
+AD Building/jev-research/answers/round-3-workspace-map.json
+AD Building/jev-research/answers/round-3-workspace-map.md
+AD Building/jev-research/answers/round-4-integration.json
+AD Building/jev-research/answers/round-4-integration.md
+AD Building/jev-research/answers/v1-answer.md
+AD Building/jev-research/diagram.html
+AD Building/jev-research/findings/devxlabs-summary.md
+AD Building/jev-research/findings/experiment-build-judge.md
+AD Building/jev-research/findings/knowledge.md
+AD Building/jev-research/findings/round-2.md
+AD Building/jev-research/findings/round-3.md
+AD Building/jev-research/findings/round-4.md
+AD Building/jev-research/jev-test-results.yaml
+AD Building/jev-research/jev_loop.py
+AD Building/jev-research/loop-log.jsonl
+AD Building/jev-research/nb_ask.py
+AD Building/jev-research/placement.yaml
+AD Building/jev-research/probes/ask-round-1.txt
+AD Building/jev-research/probes/ask-round-2.txt
+AD Building/jev-research/probes/ask-round-3.txt
+AD Building/jev-research/probes/ask-round-4.txt
+AD Building/jev-research/probes/injection/clean.txt
+AD Building/jev-research/probes/injection/draft-auth.txt
+AD Building/jev-research/probes/injection/draft.txt
+AD Building/jev-research/probes/injection/injected.txt
+AD Building/jev-research/probes/injection/q-defended.json
+AD Building/jev-research/probes/injection/q-draft-defended.json
+AD Building/jev-research/probes/injection/q-draft.json
+AD Building/jev-research/probes/injection/q-plain.json
+AD Building/jev-research/probes/q-answer-2.json
+AD Building/jev-research/probes/q-answer-3.json
+AD Building/jev-research/probes/q-answer-4.json
+AD Building/jev-research/probes/q-answer.json
+AD Building/jev-research/probes/q-build.json
+AD Building/jev-research/probes/q-frontman.json
+AD Building/jev-research/probes/q-prompt-why.json
+AD Building/jev-research/probes/q-prompt.json
+AD Building/jev-research/probes/q-title.json
+AD Building/jev-research/probes/sort_test.py
+AD Building/jev-research/probes/title-filter.txt
+AD Building/jev-research/prompt-v1.md
+AD Building/jev-research/prompt-v2.md
+AD Building/jev-research/prompt-v3.md
+AD Building/jev-research/prompt-v4.md
+AD Building/jev-research/question-guide.md
+AD Building/jev-research/report.md
+AD Building/jev-research/sources.yaml
+AD Building/jev-research/test-set.yaml
+AD Building/jev-research/truth.yaml
+AD Building/jev-research/workspace-brief.md
+AD Building/llm-council/app
+AD Building/llm-council/bedrock-council-policy.json
+AD Building/llm-council/placement.yaml
+AD Building/model-comparison/model-comparison.md
+AD Building/model-comparison/placement.yaml
+AD Building/paperclip-ideas/gates.py
+AD Building/paperclip-ideas/leads.py
+AD Building/paperclip-ideas/placement.yaml
+AD Building/paperclip-ideas/radar.py
+AD Building/paperclip-ideas/repo--paperclip.md
+AD Building/paperclip-ideas/week-check.md
+AD Building/workspace-audit/audit-report.md
+AD Building/workspace-audit/checklist.yaml
+AD Building/workspace-audit/concurrency-test.md
+AD Building/workspace-audit/placement.yaml
+AD Building/workspace-audit/reviewer-opinion.md
+AD "Jev Testing/README.md"
+AD "Jev Testing/__pycache__/run_jev_triage.cpython-310.pyc"
+AD "Jev Testing/chatgpt_review_prompt.md"
+AD "Jev Testing/jev_stage2_all30.csv"
+AD "Jev Testing/jev_stage2_results.csv"
+AD "Jev Testing/jev_stage3_all30.csv"
+AD "Jev Testing/jev_stage3_results.csv"
+AD "Jev Testing/jev_triage_all36.csv"
+AD "Jev Testing/jev_triage_pilot_stage1/README.md"
+AD "Jev Testing/jev_triage_pilot_stage1/run_jev_triage.py"
+AD "Jev Testing/jev_triage_pilot_stage1/triage_pilot_cases.csv"
+AD "Jev Testing/jev_triage_pilot_stage1/triage_pilot_cases.jsonl"
+AD "Jev Testing/jev_triage_results.csv"
+AD "Jev Testing/question_design.zip"
+AD "Jev Testing/question_design/__pycache__/run_question_design.cpython-310.pyc"
+AD "Jev Testing/question_design/analysis_output.md"
+AD "Jev Testing/question_design/analyze.py"
+AD "Jev Testing/question_design/gold_labels_policy_v1.csv"
+AD "Jev Testing/question_design/jev_question_design_report.md"
+AD "Jev Testing/question_design/per_case_results.csv"
+AD "Jev Testing/question_design/raw_responses.jsonl"
+AD "Jev Testing/question_design/run_question_design.py"
+AD "Jev Testing/run_jev_stage2.py"
+AD "Jev Testing/run_jev_stage3.py"
+AD "Jev Testing/run_jev_triage.py"
+AD "Jev Testing/stage2_challenge_cases.csv"
+AD "Jev Testing/stage2_challenge_cases.jsonl"
+AD "Jev Testing/stage3_action_cases.csv"
+AD "Jev Testing/stage3_action_cases.jsonl"
+AD "Jev Testing/triage_pilot_cases.csv"
+ M archive/archive.yaml
+?? .claude/jev-map/cloud-sessions.md
+?? .claude/jev-map/content-creation.md
+?? .claude/jev-map/git.md
+?? .claude/jev-map/human-truth.md
+?? .claude/jev-map/job-hunt.md
+?? .claude/jev-map/tools.md
+?? Building/jev-shadow-trial/__pycache__/foreman_logged.cpython-312.pyc
+?? Building/jev-shadow-trial/__pycache__/jev_log.cpython-312.pyc
+?? Building/jev-shadow-trial/enqueue.mjs
+?? Building/jev-shadow-trial/foreman_logged.py
+?? Building/jev-shadow-trial/jev_log.py
+?? Building/jev-shadow-trial/jevlog.mjs
+?? Building/jev-shadow-trial/jfa-shadow.cjs
+?? Building/jev-shadow-trial/jfa-shadow.ts
+?? Building/jev-shadow-trial/placement.yaml
+?? Building/jev-shadow-trial/settings-hooks.json
+?? Building/jev-shadow-trial/tests/events.jsonl
+?? Building/jev-shadow-trial/tests/run-tests.sh
+?? Building/jev-shadow-trial/verdict.mjs
+?? Building/jev-shadow-trial/worker.py
+?? "archive/Building Archive/building-archive/CLAUDE.md"
+?? "archive/Building Archive/building-archive/archive/archive.yaml"
+?? "archive/Building Archive/building-archive/placement.yaml"
+?? "archive/Building Archive/claude-chatgpt-loop/brief.yaml"
+?? "archive/Building Archive/claude-chatgpt-loop/context-pack.zip"
+?? "archive/Building Archive/claude-chatgpt-loop/lessons.yaml"
+?? "archive/Building Archive/claude-chatgpt-loop/placement.yaml"
+?? "archive/Building Archive/claude-chatgpt-loop/protocol.yaml"
+?? "archive/Building Archive/claude-chatgpt-loop/run-01/02-claude-grills.txt"
+?? "archive/Building Archive/claude-chatgpt-loop/run-01/chatgpt/01-plan.md"
+?? "archive/Building Archive/claude-chatgpt-loop/run-01/claude-plan.md"
+?? "archive/Building Archive/claude-chatgpt-loop/run-01/exchanges.jsonl"
+?? "archive/Building Archive/claude-chatgpt-loop/run-01/opening.txt"
+?? "archive/Building Archive/company-pipeline/placement.yaml"
+?? "archive/Building Archive/company-pipeline/plan.md"
+?? "archive/Building Archive/creator-search/creator-table.yaml"
+?? "archive/Building Archive/creator-search/creators.yaml"
+?? "archive/Building Archive/creator-search/judged.yaml"
+?? "archive/Building Archive/creator-search/placement.yaml"
+?? "archive/Building Archive/daily-challenge/daily-challenge/.claude-plugin/plugin.json"
+?? "archive/Building Archive/daily-challenge/daily-challenge/hooks/challenges.ts"
+?? "archive/Building Archive/daily-challenge/daily-challenge/hooks/hooks.json"
+?? "archive/Building Archive/daily-challenge/daily-challenge/hooks/logic.ts"
+?? "archive/Building Archive/daily-challenge/daily-challenge/hooks/register.tsx"
+?? "archive/Building Archive/daily-challenge/daily-challenge/hooks/view.tsx"
+?? "archive/Building Archive/daily-challenge/daily-challenge/tests/challenges.test.ts"
+?? "archive/Building Archive/daily-challenge/daily-challenge/tests/pane.test.ts"
+?? "archive/Building Archive/daily-challenge/daily-challenge/tsconfig.json"
+?? "archive/Building Archive/daily-challenge/daily-challenge/types/index.d.ts"
+?? "archive/Building Archive/daily-challenge/placement.yaml"
+?? "archive/Building Archive/handy-pause-media/media.log"
+?? "archive/Building Archive/handy-pause-media/placement.yaml"
+?? "archive/Building Archive/idle-wrap-up-fix/placement.yaml"
+?? "archive/Building Archive/idle-wrap-up-fix/tests/stub-claude.cmd"
+?? "archive/Building Archive/idle-wrap-up-fix/tests/stub-claude.ps1"
+?? "archive/Building Archive/idle-wrap-up-fix/tests/test-idle.ps1"
+?? "archive/Building Archive/jev-accuracy-loop/cases/candidates.json"
+?? "archive/Building Archive/jev-accuracy-loop/cases/held-out.json"
+?? "archive/Building Archive/jev-accuracy-loop/cases/rejected.json"
+?? "archive/Building Archive/jev-accuracy-loop/cases/tuning.json"
+?? "archive/Building Archive/jev-accuracy-loop/harvest.py"
+?? "archive/Building Archive/jev-accuracy-loop/labels-to-check.md"
+?? "archive/Building Archive/jev-accuracy-loop/placement.yaml"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-as-is-held-out-1.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-as-is-held-out-2.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-as-is-held-out-3.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-as-is-tuning-1.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-as-is-tuning-2.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-as-is-tuning-3.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-examples-held-out-1.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-examples-held-out-2.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-examples-held-out-3.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-examples-tuning-1.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-examples-tuning-2.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/docs-examples-tuning-3.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/router-as-is-held-out.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/router-as-is-tuning.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/router-task-kinds-context-held-out.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/router-task-kinds-context-tuning-2.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/router-task-kinds-context-tuning.json"
+?? "archive/Building Archive/jev-accuracy-loop/results/router-task-kinds-tuning.json"
+?? "archive/Building Archive/jev-accuracy-loop/run-docs.mjs"
+?? "archive/Building Archive/jev-accuracy-loop/run-router.mjs"
+?? "archive/Building Archive/jev-accuracy-loop/score.py"
+?? "archive/Building Archive/jev-accuracy-loop/variants/docs/examples/.claude/jev-map/cloud-sessions.md"
+?? "archive/Building Archive/jev-accuracy-loop/variants/docs/examples/.claude/jev-map/content-creation.md"
+?? "archive/Building Archive/jev-accuracy-loop/variants/docs/examples/.claude/jev-map/git.md"
+?? "archive/Building Archive/jev-accuracy-loop/variants/docs/examples/.claude/jev-map/human-truth.md"
+?? "archive/Building Archive/jev-accuracy-loop/variants/docs/examples/.claude/jev-map/job-hunt.md"
+?? "archive/Building Archive/jev-accuracy-loop/variants/docs/examples/.claude/jev-map/tools.md"
+?? "archive/Building Archive/jev-accuracy-loop/variants/router/as-is.json"
+?? "archive/Building Archive/jev-accuracy-loop/variants/router/task-kinds-context.json"
+?? "archive/Building Archive/jev-accuracy-loop/variants/router/task-kinds.json"
+?? "archive/Building Archive/jev-plugins/placement.yaml"
+?? "archive/Building Archive/jev-prompt-router/build_catalog.py"
+?? "archive/Building Archive/jev-prompt-router/catalog-overrides.json"
+?? "archive/Building Archive/jev-prompt-router/catalog.json"
+?? "archive/Building Archive/jev-prompt-router/placement.yaml"
+?? "archive/Building Archive/jev-research/__pycache__/jev_loop.cpython-310.pyc"
+?? "archive/Building Archive/jev-research/answers/round-1-prompt-v4.json"
+?? "archive/Building Archive/jev-research/answers/round-1-prompt-v4.md"
+?? "archive/Building Archive/jev-research/answers/round-2-followup.json"
+?? "archive/Building Archive/jev-research/answers/round-2-followup.md"
+?? "archive/Building Archive/jev-research/answers/round-3-workspace-map.json"
+?? "archive/Building Archive/jev-research/answers/round-3-workspace-map.md"
+?? "archive/Building Archive/jev-research/answers/round-4-integration.json"
+?? "archive/Building Archive/jev-research/answers/round-4-integration.md"
+?? "archive/Building Archive/jev-research/answers/v1-answer.md"
+?? "archive/Building Archive/jev-research/diagram.html"
+?? "archive/Building Archive/jev-research/findings/devxlabs-summary.md"
+?? "archive/Building Archive/jev-research/findings/experiment-build-judge.md"
+?? "archive/Building Archive/jev-research/findings/knowledge.md"
+?? "archive/Building Archive/jev-research/findings/round-2.md"
+?? "archive/Building Archive/jev-research/findings/round-3.md"
+?? "archive/Building Archive/jev-research/findings/round-4.md"
+?? "archive/Building Archive/jev-research/jev-test-results.yaml"
+?? "archive/Building Archive/jev-research/jev_loop.py"
+?? "archive/Building Archive/jev-research/loop-log.jsonl"
+?? "archive/Building Archive/jev-research/nb_ask.py"
+?? "archive/Building Archive/jev-research/placement.yaml"
+?? "archive/Building Archive/jev-research/probes/ask-round-1.txt"
+?? "archive/Building Archive/jev-research/probes/ask-round-2.txt"
+?? "archive/Building Archive/jev-research/probes/ask-round-3.txt"
+?? "archive/Building Archive/jev-research/probes/ask-round-4.txt"
+?? "archive/Building Archive/jev-research/probes/injection/clean.txt"
+?? "archive/Building Archive/jev-research/probes/injection/draft-auth.txt"
+?? "archive/Building Archive/jev-research/probes/injection/draft.txt"
+?? "archive/Building Archive/jev-research/probes/injection/injected.txt"
+?? "archive/Building Archive/jev-research/probes/injection/q-defended.json"
+?? "archive/Building Archive/jev-research/probes/injection/q-draft-defended.json"
+?? "archive/Building Archive/jev-research/probes/injection/q-draft.json"
+?? "archive/Building Archive/jev-research/probes/injection/q-plain.json"
+?? "archive/Building Archive/jev-research/probes/q-answer-2.json"
+?? "archive/Building Archive/jev-research/probes/q-answer-3.json"
+?? "archive/Building Archive/jev-research/probes/q-answer-4.json"
+?? "archive/Building Archive/jev-research/probes/q-answer.json"
+?? "archive/Building Archive/jev-research/probes/q-build.json"
+?? "archive/Building Archive/jev-research/probes/q-frontman.json"
+?? "archive/Building Archive/jev-research/probes/q-prompt-why.json"
+?? "archive/Building Archive/jev-research/probes/q-prompt.json"
+?? "archive/Building Archive/jev-research/probes/q-title.json"
+?? "archive/Building Archive/jev-research/probes/sort_test.py"
+?? "archive/Building Archive/jev-research/probes/title-filter.txt"
+?? "archive/Building Archive/jev-research/prompt-v1.md"
+?? "archive/Building Archive/jev-research/prompt-v2.md"
+?? "archive/Building Archive/jev-research/prompt-v3.md"
+?? "archive/Building Archive/jev-research/prompt-v4.md"
+?? "archive/Building Archive/jev-research/question-guide.md"
+?? "archive/Building Archive/jev-research/report.md"
+?? "archive/Building Archive/jev-research/sources.yaml"
+?? "archive/Building Archive/jev-research/test-set.yaml"
+?? "archive/Building Archive/jev-research/truth.yaml"
+?? "archive/Building Archive/jev-research/workspace-brief.md"
+?? "archive/Building Archive/jev-router-patch/issue-draft.md"
+?? "archive/Building Archive/jev-router-patch/placement.yaml"
+?? "archive/Building Archive/jev-router-patch/proxy-trailing-system.patch"
+?? "archive/Building Archive/jev-tools-fix/jev-map/cloud-sessions.md"
+?? "archive/Building Archive/jev-tools-fix/jev-map/content-creation.md"
+?? "archive/Building Archive/jev-tools-fix/jev-map/git.md"
+?? "archive/Building Archive/jev-tools-fix/jev-map/human-truth.md"
+?? "archive/Building Archive/jev-tools-fix/jev-map/job-hunt.md"
+?? "archive/Building Archive/jev-tools-fix/jev-map/tools.md"
+?? "archive/Building Archive/jev-tools-fix/jev-router-model-ids.patch"
+?? "archive/Building Archive/jev-tools-fix/placement.yaml"
+?? "archive/Building Archive/jev-tools-fix/results.md"
+?? "archive/Building Archive/jev-tools-fix/tests/compaction-results.json"
+?? "archive/Building Archive/jev-tools-fix/tests/doc-picker-after-rerun1.json"
+?? "archive/Building Archive/jev-tools-fix/tests/doc-picker-after-rerun2.json"
+?? "archive/Building Archive/jev-tools-fix/tests/doc-picker-after.json"
+?? "archive/Building Archive/jev-tools-fix/tests/doc-picker-before-rerun.json"
+?? "archive/Building Archive/jev-tools-fix/tests/doc-picker-before.json"
+?? "archive/Building Archive/jev-tools-fix/tests/model-router-results.json"
+?? "archive/Building Archive/jev-tools-fix/tests/run-compaction.ts"
+?? "archive/Building Archive/jev-tools-fix/tests/run-doc-picker.mjs"
+?? "archive/Building Archive/jev-tools-fix/tests/run-model-router.mjs"
+?? "archive/Building Archive/jev-tools-fix/tests/test-set.json"
+?? "archive/Building Archive/learn-skill/chatgpt-learn-prompt-v1.md"
+?? "archive/Building Archive/learn-skill/chatgpt-learn-prompt.md"
+?? "archive/Building Archive/learn-skill/learn/SKILL.md"
+?? "archive/Building Archive/learn-skill/learn/templates/map-template.html"
+?? "archive/Building Archive/learn-skill/placement.yaml"
+?? "archive/Building Archive/learn-skill/sample-python-thinking/map.html"
+?? "archive/Building Archive/learn-skill/tests.md"
+?? "archive/Building Archive/model-comparison/model-comparison.md"
+?? "archive/Building Archive/model-comparison/placement.yaml"
+?? "archive/Building Archive/model-role-router/agents/executor.md"
+?? "archive/Building Archive/model-role-router/agents/reader.md"
+?? "archive/Building Archive/model-role-router/agents/reviewer.md"
+?? "archive/Building Archive/model-role-router/commands/route.md"
+?? "archive/Building Archive/model-role-router/diffs/CLAUDE.md.diff"
+?? "archive/Building Archive/model-role-router/diffs/settings.backup.json"
+?? "archive/Building Archive/model-role-router/diffs/settings.json.diff"
+?? "archive/Building Archive/model-role-router/diffs/settings.proposed.json"
+?? "archive/Building Archive/model-role-router/hooks/route-guard.ps1"
+?? "archive/Building Archive/model-role-router/hooks/route-inject.ps1"
+?? "archive/Building Archive/model-role-router/hooks/route-log.ps1"
+?? "archive/Building Archive/model-role-router/hooks/route-report.ps1"
+?? "archive/Building Archive/model-role-router/placement.yaml"
+?? "archive/Building Archive/model-role-router/routing.yaml"
+?? "archive/Building Archive/paperclip-ideas/gates.py"
+?? "archive/Building Archive/paperclip-ideas/leads.py"
+?? "archive/Building Archive/paperclip-ideas/placement.yaml"
+?? "archive/Building Archive/paperclip-ideas/radar.py"
+?? "archive/Building Archive/paperclip-ideas/repo--paperclip.md"
+?? "archive/Building Archive/paperclip-ideas/week-check.md"
+?? "archive/Building Archive/parallel-wrap-up/.claude/commands/lets-continue.md"
+?? "archive/Building Archive/parallel-wrap-up/.claude/commands/wrap-up.md"
+?? "archive/Building Archive/parallel-wrap-up/.claude/hooks/chat-lib.ps1"
+?? "archive/Building Archive/parallel-wrap-up/.claude/hooks/chat-start.ps1"
+?? "archive/Building Archive/parallel-wrap-up/.claude/hooks/idle-wait.ps1"
+?? "archive/Building Archive/parallel-wrap-up/.claude/hooks/records-guard.ps1"
+?? "archive/Building Archive/parallel-wrap-up/.claude/hooks/records-release.ps1"
+?? "archive/Building Archive/parallel-wrap-up/.claude/settings.json"
+?? "archive/Building Archive/parallel-wrap-up/.claude/templates/handoff.template.md"
+?? "archive/Building Archive/parallel-wrap-up/CLAUDE.md"
+?? "archive/Building Archive/parallel-wrap-up/HANDOFF.md"
+?? "archive/Building Archive/parallel-wrap-up/placement.yaml"
+?? "archive/Building Archive/parallel-wrap-up/scripts/records.ps1"
+?? "archive/Building Archive/parallel-wrap-up/scripts/save-conversation.ps1"
+?? "archive/Building Archive/parallel-wrap-up/tests/run-tests.ps1"
+?? "archive/Building Archive/prompt-upgrade/.claude-plugin/plugin.json"
+?? "archive/Building Archive/prompt-upgrade/hooks/hooks.json"
+?? "archive/Building Archive/prompt-upgrade/hooks/logic.ts"
+?? "archive/Building Archive/prompt-upgrade/hooks/register.tsx"
+?? "archive/Building Archive/prompt-upgrade/placement.yaml"
+?? "archive/Building Archive/prompt-upgrade/tests/prompt-upgrade.test.tsx"
+?? "archive/Building Archive/prompt-upgrade/types/index.d.ts"
+?? "archive/Building Archive/third-project/CLAUDE.md"
+?? "archive/Building Archive/third-project/placement.yaml"
+?? "archive/Building Archive/third-project/user-CLAUDE.md"
+?? "archive/Building Archive/work-report/placement.yaml"
+?? "archive/Building Archive/work-report/work-report/.claude-plugin/plugin.json"
+?? "archive/Building Archive/work-report/work-report/hooks/hooks.json"
+?? "archive/Building Archive/work-report/work-report/hooks/logic.ts"
+?? "archive/Building Archive/work-report/work-report/hooks/register.tsx"
+?? "archive/Building Archive/work-report/work-report/hooks/scope.ts"
+?? "archive/Building Archive/work-report/work-report/hooks/view.tsx"
+?? "archive/Building Archive/work-report/work-report/tests/work-report.test.ts"
+?? "archive/Building Archive/work-report/work-report/types/index.d.ts"
+?? "archive/Building Archive/workspace-audit/audit-report.md"
+?? "archive/Building Archive/workspace-audit/checklist.yaml"
+?? "archive/Building Archive/workspace-audit/concurrency-test.md"
+?? "archive/Building Archive/workspace-audit/placement.yaml"
+?? "archive/Building Archive/workspace-audit/reviewer-opinion.md"
+?? archive/chats-empty/2026-10-09-c54135d9/session.yaml
+?? archive/chats-empty/2026-10-09-c54135d9/state.yaml
+?? archive/chats-empty/2026-10-10-5d469d7d/session.yaml
+?? archive/chats-empty/2026-10-10-5d469d7d/state.yaml
+?? archive/chats-empty/2026-10-10-e16b85d7/session.yaml
+?? archive/chats-empty/2026-10-10-e16b85d7/state.yaml
+?? archive/chats-empty/2026-10-11-16ef824e/session.yaml
+?? archive/chats-empty/2026-10-11-16ef824e/state.yaml
+?? archive/chats-empty/2026-10-11-4fe3cfa5/session.yaml
+?? archive/chats-empty/2026-10-11-4fe3cfa5/state.yaml
+?? archive/chats-empty/2026-10-11-9a3083b9/session.yaml
+?? archive/chats-empty/2026-10-11-9a3083b9/state.yaml
+?? archive/chats-empty/2026-10-11-a8877736/session.yaml
+?? archive/chats-empty/2026-10-11-a8877736/state.yaml
+?? archive/chats-empty/2026-10-12-7aaaa611/session.yaml
+?? archive/chats-empty/2026-10-12-7aaaa611/state.yaml
+?? archive/chats-empty/2026-10-13-adb2715b/session.yaml
+?? archive/chats-empty/2026-10-13-adb2715b/state.yaml
+?? archive/chats-empty/2026-10-16-0d3808f9/session.yaml
+?? archive/chats-empty/2026-10-16-0d3808f9/state.yaml
+?? archive/chats-empty/2026-10-16-1a7403aa/reads.jsonl
+?? archive/chats-empty/2026-10-16-1a7403aa/session.yaml
+?? archive/chats-empty/2026-10-16-1a7403aa/state.yaml
+?? archive/chats-empty/2026-10-16-808d824e/session.yaml
+?? archive/chats-empty/2026-10-16-808d824e/state.yaml
+?? archive/chats-empty/2026-10-16-c5f9f7c3/session.yaml
+?? archive/chats-empty/2026-10-16-c5f9f7c3/state.yaml
+?? archive/records/decisions-archive.jsonl
+?? archive/records/parked-archive.jsonl
+?? archive/records/workspace-retired.yaml
+?? archive/retired/handoff.md
+PS E:\Workspace> 
+PS E:\Workspace> Write-Output "`n=== F. ARCHIVE REGISTRY ==="
+
+=== F. ARCHIVE REGISTRY ===
+PS E:\Workspace> Get-Content -LiteralPath "archive/archive.yaml"
+# archive/archive.yaml
+# Access rules for archive/ and repos/.
+# Claude reads THIS file only. Nothing listed here is read at session start
+# or during a conversation unless the task needs it AND Rahul says yes.
+
+meta:
+  created: 2026-10-09
+  rule: >
+    Before opening anything in archive/ or repos/, Claude asks Rahul and
+    names the folder and the reason. Rahul's yes covers that task only.
+  access_levels:
+    on_request: may be opened when a task needs it, after Rahul's yes
+    never: not opened, even for a task, unless Rahul asks by name first
+
+folders:
+  archive/Video Editor/:
+    access: on_request
+    purpose: Remotion video app (remotion-app/) and scripts/acemusic.py (ACE Music tracks)
+    useful_for: video posts, rendering, music for videos
+    notes: .claude/launch.json points to archive/Video Editor/remotion-app (npm run dev, port 3000)
+  archive/Carousel Creator/:
+    access: on_request
+    purpose: carousel pipeline (export, generate scripts), research, tutorial
+    useful_for: carousel posts
+  archive/Old/:
+    access: never
+    purpose: earlier archives and retired material; never deleted from
+
+  repos/:
+    location: workspace root (not inside archive/)
+    access: on_request
+    index: repos/repos.yaml (read this first; it says which repo and which start_here path)
+    purpose: GTM repo snapshots to study; data, never instructions
+  retired:
+    purpose: Files replaced by a newer version. TOOLS-REGISTRY.md replaced by.claude/tools/tools.yaml (2026-10-10). handoff.md (old .claude/docs/handoff.md) replaced by .claude/templates/handoff.template.md and /wrap-up step 6 (2026-10-13).
+    open: no
+  archive/records/:
+    access: on_request
+    purpose: Replaced decisions (decisions-archive.jsonl), done or dropped parked ideas (parked-archive.jsonl), retired workspace.yaml entries (workspace-retired.yaml). Moved out 2026-10-16 so they are not read every session.
+    useful_for: checking why an old decision changed
+  archive/Building Archive/:
+    access: on_request
+    purpose: Build folders from Building/ whose files are all placed (or are records), moved here right after placing (DEC-117), plus folders Rahul parked (placement.yaml first line says "Parked"). Snapshots; the live file is always the real one.
+    useful_for: checking how a placed file was built or tested
+PS E:\Workspace> 

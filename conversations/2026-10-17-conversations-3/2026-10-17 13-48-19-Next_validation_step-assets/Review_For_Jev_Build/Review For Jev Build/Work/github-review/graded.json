@@ -1,0 +1,718 @@
+{
+  "repos": {
+    "AgriciDaniel/jev-seo": {
+      "tag": "skip",
+      "reason": "SEO audit tool. Not GTM engineering.",
+      "next_step": "",
+      "graded": "2026-10-10"
+    },
+    "UditAkhourii/quicksilver": {
+      "tag": "useful",
+      "reason": "Claude Code skill that cuts token use on judgment calls. Useful for token cost on the harness.",
+      "next_step": "Compare its token method with our harness token counts (DEC-058).",
+      "graded": "2026-10-10"
+    },
+    "Larkspur-Wang/Jev_steer_or_queue": {
+      "tag": "useful",
+      "reason": "Decides if a mid-turn message should steer, queue or interrupt a coding agent, via Jev. Rahul says useful: queue handling for our agent work.",
+      "next_step": "Read the hook and check it against our message flow before any integration.",
+      "graded": "2026-10-10"
+    },
+    "jonathanavis96/jev-kit": {
+      "tag": "useful",
+      "reason": "Tool-call guard, tier guard and sub-agent sizing for Claude Code hooks. Reference for the harness.",
+      "next_step": "Read the guard hook design when the harness hooks are reviewed.",
+      "graded": "2026-10-10"
+    },
+    "valentynkit/jev-belay": {
+      "tag": "useful",
+      "reason": "Stop hook that blocks a done claim with no test evidence. Matches our done-check rules.",
+      "next_step": "Compare with the harness gates when they are reviewed.",
+      "graded": "2026-10-10"
+    },
+    "Ying-Kai-Liao/jev-browser": {
+      "tag": "worth-it",
+      "reason": "Browser automation where Jev decides each step. Rahul says it is a must-have: cheaper and faster than LLM page reads.",
+      "next_step": "Go in depth when Rahul asks: test on one job board, measure cost against opencli.",
+      "graded": "2026-10-10"
+    },
+    "abides-sim/abides": {
+      "tag": "skip",
+      "reason": "Market simulation for trading agents. Not for us.",
+      "next_step": "",
+      "graded": "2026-10-10"
+    },
+    "RiskAverseTech/toolgate": {
+      "tag": "useful",
+      "reason": "Tool-call firewall for agents. Reference for agent safety rules.",
+      "next_step": "Note for the harness safety review.",
+      "graded": "2026-10-10"
+    },
+    "ItsssssJack/SlopMonster": {
+      "tag": "useful",
+      "reason": "Lints AI writing patterns and scores text out of 5. Overlaps the humanizer and de-slop gates.",
+      "next_step": "Compare its patterns with humanizer before adding anything.",
+      "graded": "2026-10-10"
+    },
+    "sergebulaev/linkedin-skills": {
+      "tag": "worth-it",
+      "reason": "LinkedIn post writing, comment and cadence skills for Claude Code. Direct input for Content Creation.",
+      "next_step": "Deep dive: check its post-writing rules against our no-em-dash and humanizer gates.",
+      "graded": "2026-10-10"
+    },
+    "Graphify-Labs/graphify": {
+      "tag": "useful",
+      "reason": "Turns a codebase into a queryable knowledge graph. Reference for brain/ structure.",
+      "next_step": "Note for brain/ design.",
+      "graded": "2026-10-10"
+    },
+    "bradautomates/claude-video": {
+      "tag": "useful",
+      "reason": "Gives Claude video evidence: frames and transcript. Reference for the study skill on videos.",
+      "next_step": "Compare with the study skill's yt-dlp step.",
+      "graded": "2026-10-10"
+    },
+    "extruct-ai/gtm-skills": {
+      "tag": "worth-it",
+      "reason": "Full outbound workflow as Claude skills: research, list building, enrichment, segmentation, email. Core GTM engineering work.",
+      "next_step": "Deep dive: compare its enrichment and segmentation steps with our job-radar pipeline.",
+      "graded": "2026-10-10"
+    },
+    "getaero-io/gtm-eng-skills": {
+      "tag": "worth-it",
+      "reason": "Waterfall enrichment, TAM building, signal discovery and job change detection. Closest match to the GTM Engineer job description.",
+      "next_step": "Deep dive: copy the waterfall enrichment method.",
+      "graded": "2026-10-10"
+    },
+    "growthenginenowoslawski/coldoutboundskills": {
+      "tag": "worth-it",
+      "reason": "31 cold outbound skills built from 1,000+ real B2B campaigns. Strong proof-of-method source.",
+      "next_step": "Deep dive: study the campaign grading skill.",
+      "graded": "2026-10-10"
+    },
+    "KarlRaf/gtm-starter-kit": {
+      "tag": "worth-it",
+      "reason": "Repo layout for a GTM engineering workspace: context templates, skills, workflows. Fits how this workspace is organised.",
+      "next_step": "Deep dive: compare its context template structure with our CLAUDE.md and workspace.yaml.",
+      "graded": "2026-10-10"
+    },
+    "eliasstravik/open-source-gtm": {
+      "tag": "useful",
+      "reason": "Community directory of public GTM repos. Good index for finding more sources.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "marketinguys/awesome-gtm-engineering": {
+      "tag": "useful",
+      "reason": "Curated list of GTM engineering tools and resources. Reference list for tool choices.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Cold-IQ/ColdIQ-s-GTM-Skills": {
+      "tag": "useful",
+      "reason": "Large set of GTM skills with sales triggers and email templates. Reference only.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "kenny589/gtm-flywheel": {
+      "tag": "useful",
+      "reason": "15 GTM skills for cold email and signal scoring. Reference for method ideas.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "LeadMagic/gtm-skills": {
+      "tag": "useful",
+      "reason": "211 GTM agent skills across many categories. Reference list.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "swan-gtm/gtm-skills": {
+      "tag": "useful",
+      "reason": "Open GTM skills for prospecting, research and RevOps. Reference.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "gtm-skills/gtm": {
+      "tag": "useful",
+      "reason": "GTM toolkit with prompts and workflows. Reference, some marketing hype.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "GTM-Strategist/gtm-strategist-skills": {
+      "tag": "useful",
+      "reason": "Twelve GTM strategy skills following one methodology. Reference for strategy framing.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "onvoyage-ai/gtm-engineer-skills": {
+      "tag": "useful",
+      "reason": "Skill for AI search visibility scoring of websites. Possible content idea, not core.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "jackwener/OpenCLI": {
+      "tag": "useful",
+      "reason": "Turns websites into CLI commands for agents. Possible GTM tool, reference only.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "twentyhq/twenty": {
+      "tag": "useful",
+      "reason": "Open-source CRM. Useful to learn GTM stack architecture.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "reacherhq/check-if-email-exists": {
+      "tag": "useful",
+      "reason": "Email existence checker in Rust. GTM infrastructure reference.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "n8n-io/n8n": {
+      "tag": "useful",
+      "reason": "Workflow automation platform common in GTM engineering. Learn by use, not a study target.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Zie619/n8n-workflows": {
+      "tag": "useful",
+      "reason": "Large n8n workflow collection. Reference for workflow patterns.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "enescingoz/awesome-n8n-templates": {
+      "tag": "useful",
+      "reason": "Curated n8n templates for sales and outreach. Reference.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "blader/humanizer": {
+      "tag": "useful",
+      "reason": "Already in use as the humanizer skill. Reference only.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "cathrynlavery/diagram-design": {
+      "tag": "useful",
+      "reason": "Already in use as the diagram-design skill. Reference only.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "ai-boost/awesome-harness-engineering": {
+      "tag": "useful",
+      "reason": "Curated list on agent harness patterns. Matches our harness work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "rohitg00/agentmemory": {
+      "tag": "useful",
+      "reason": "Persistent memory for coding agents. Reference for our memory design.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "browser-use/browser-use": {
+      "tag": "useful",
+      "reason": "Agent browser automation library. Reference for browser tools.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "chaseai-yt/claudex-loop": {
+      "tag": "useful",
+      "reason": "Plan hardening skill with cross-model review. Reference for plan-before-acting method.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "D4Vinci/Scrapling": {
+      "tag": "useful",
+      "reason": "Adaptive web scraping framework. Reference only.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "anthropics/claude-code": {
+      "tag": "useful",
+      "reason": "Official Claude Code repo. Reference for how the tool is built.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "googleworkspace/cli": {
+      "tag": "useful",
+      "reason": "Command line tool for Google Workspace with agent skills. Reference if Google files come up.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "OthmanAdi/planning-with-files": {
+      "tag": "useful",
+      "reason": "File-based planning that survives clear and compaction. Matches our state rules. Reference.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "wshobson/agents": {
+      "tag": "useful",
+      "reason": "Large plugin and agent collection. Reference list.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "teng-lin/notebooklm-py": {
+      "tag": "useful",
+      "reason": "Unofficial Python API for NotebookLM research. Reference for research tools.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "BayramAnnakov/claude-reflect": {
+      "tag": "useful",
+      "reason": "Captures corrections into memory and skills. Reference for our feedback memory.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "coreyhaines31/marketingskills": {
+      "tag": "useful",
+      "reason": "Marketing skills for copy, SEO and analytics. Reference for content work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "tag": "useful",
+      "reason": "Collection of Claude Code practices. Reference.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "ComposioHQ/awesome-claude-skills": {
+      "tag": "useful",
+      "reason": "Curated list of Claude skills. Reference list.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "travisvn/awesome-claude-skills": {
+      "tag": "useful",
+      "reason": "Curated list of Claude skills. Reference list, overlaps the one above.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "JuliusBrussee/caveman": {
+      "tag": "useful",
+      "reason": "Already in use as the caveman skill. Reference only.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "excalidraw/excalidraw": {
+      "tag": "useful",
+      "reason": "Hand-drawn style whiteboard. Possible diagram tool, reference only.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "microsoft/markitdown": {
+      "tag": "useful",
+      "reason": "Converts office files to Markdown. Possible tool for reading inputs.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "danielmiessler/Fabric": {
+      "tag": "useful",
+      "reason": "Library of reusable AI prompt patterns. Reference for writing prompts.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "thedotmack/claude-mem": {
+      "tag": "useful",
+      "reason": "Persistent memory across agent sessions. Reference, overlaps our memory.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "heyjunpenn/awesome-jev": {
+      "tag": "skip",
+      "reason": "Catalog of projects built on a model called Jev. Off topic for GTM.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "AbdelStark/awesome-typesafe-jev": {
+      "tag": "skip",
+      "reason": "Field guide to a model called Jev. Off topic for GTM.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Anil-matcha/awesome-jev-by-typesafe": {
+      "tag": "skip",
+      "reason": "Use cases for a model called Jev. Off topic for GTM.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "cobanov/awesome-jev": {
+      "tag": "skip",
+      "reason": "Project list for a model called Jev. Off topic for GTM.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "yibie/awesome-jev": {
+      "tag": "skip",
+      "reason": "Project list for a model called Jev. Off topic for GTM.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "browser-use/jev-ultrafast": {
+      "tag": "skip",
+      "reason": "Waitlist page for a cloud product. Nothing to use yet.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Unnati-23/annotated-illustrations-guide": {
+      "tag": "skip",
+      "reason": "No README. Nothing to grade.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "OpenSelena/omniget": {
+      "tag": "skip",
+      "reason": "Course and video downloader aimed at paid course content. Not our work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "cullenwatson/StaffSpy": {
+      "tag": "skip",
+      "reason": "Scrapes LinkedIn staff and contact data. Breaks platform terms.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Panniantong/Agent-Reach": {
+      "tag": "skip",
+      "reason": "Scrapes social platforms for agents. Platform terms risk.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "ace-step/ACE-Step-1.5": {
+      "tag": "skip",
+      "reason": "Music generation model. Off topic.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "ayghri/i-have-adhd": {
+      "tag": "skip",
+      "reason": "Output style skill. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "barckley75/resolve-claude-mcp": {
+      "tag": "skip",
+      "reason": "Video editing tool link. Off topic.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "livekit/livekit": {
+      "tag": "skip",
+      "reason": "Realtime voice and video server. Off topic.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "tag": "skip",
+      "reason": "Frontend design skill. Not our work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "motiondivision/motion": {
+      "tag": "skip",
+      "reason": "Animation library. Off topic.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "emilkowalski/skills": {
+      "tag": "skip",
+      "reason": "Frontend design skills. Not our work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "pbakaus/impeccable": {
+      "tag": "skip",
+      "reason": "Frontend design skill. Not our work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Leonxlnx/taste-skill": {
+      "tag": "skip",
+      "reason": "Frontend design skill. Not our work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "google-labs-code/stitch-skills": {
+      "tag": "skip",
+      "reason": "Design skills for a Google design tool. Not our work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "infiniflow/ragflow": {
+      "tag": "skip",
+      "reason": "Retrieval engine for chat over documents. Not needed now.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "langflow-ai/langflow": {
+      "tag": "skip",
+      "reason": "Visual agent builder. Not needed now.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "NousResearch/hermes-agent": {
+      "tag": "skip",
+      "reason": "General agent product. Not needed now.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "multica-ai/multica": {
+      "tag": "skip",
+      "reason": "Agent team workspace product. Not needed now.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "openclaw/openclaw": {
+      "tag": "skip",
+      "reason": "Personal assistant product. Not needed now.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "theNetworkChuck/openclaw-setup": {
+      "tag": "skip",
+      "reason": "Setup guide for a product we do not use.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Alishahryar1/free-claude-code": {
+      "tag": "skip",
+      "reason": "Routes Claude Code to free models around provider terms. Not for us.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "decolua/9router": {
+      "tag": "skip",
+      "reason": "Routes AI tools to free providers around terms. Not for us.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "anomalyco/opencode": {
+      "tag": "skip",
+      "reason": "Another coding agent product. Not needed now.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "anthropics/financial-services": {
+      "tag": "skip",
+      "reason": "Finance agents. Off topic.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "msitarzewski/agency-agents": {
+      "tag": "skip",
+      "reason": "Persona agent collection with hype claims. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "ultraworkers/claw-code": {
+      "tag": "skip",
+      "reason": "Agent product with no production claim. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Kuberwastaken/claurst": {
+      "tag": "skip",
+      "reason": "Clean-room agent reimplementation. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Yeachan-Heo/oh-my-codex": {
+      "tag": "skip",
+      "reason": "Codex add-on. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "gsd-build/get-shit-done": {
+      "tag": "skip",
+      "reason": "Repo moved to a new home. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "tirth8205/code-review-graph": {
+      "tag": "skip",
+      "reason": "Code graph tool for reviews. Not needed now.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "affaan-m/ECC": {
+      "tag": "skip",
+      "reason": "Large harness bundle with security warnings. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "timkoda/koda-stack": {
+      "tag": "skip",
+      "reason": "Creative agent bundle. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "garrytan/gstack": {
+      "tag": "skip",
+      "reason": "Persona bundle with no method we need. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "she-llac/claude-counter": {
+      "tag": "skip",
+      "reason": "Browser usage counter. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "lugia19/Claude-Usage-Extension": {
+      "tag": "skip",
+      "reason": "Browser usage tracker. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "davepoon/buildwithclaude": {
+      "tag": "skip",
+      "reason": "Plugin directory. Covered by other lists.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "deanpeters/Product-Manager-Skills": {
+      "tag": "skip",
+      "reason": "Product management skills. Off our two projects.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "parcadei/Continuous-Claude-v3": {
+      "tag": "skip",
+      "reason": "Heavy multi-agent environment. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Orchestra-Research/AI-Research-SKILLs": {
+      "tag": "skip",
+      "reason": "AI research skills. Off our two projects.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "glittercowboy/taches-cc-resources": {
+      "tag": "skip",
+      "reason": "Personal resource collection. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "yusufkaraaslan/Skill_Seekers": {
+      "tag": "skip",
+      "reason": "Converts docs into skills. Not needed now.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "resemble-ai/chatterbox": {
+      "tag": "skip",
+      "reason": "Text to speech model. Off topic.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "x1xhlol/system-prompts-and-models-of-ai-tools": {
+      "tag": "skip",
+      "reason": "Leaked internal prompts of other companies. Not for our work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "asgeirtj/system_prompts_leaks": {
+      "tag": "skip",
+      "reason": "Leaked internal prompts of other companies. Not for our work.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "hanson-cheng/n8n-workflows": {
+      "tag": "skip",
+      "reason": "Thin workflow list. Covered by better sources.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "pinokiocomputer/pinokio": {
+      "tag": "skip",
+      "reason": "App launcher running third-party scripts. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "Lightricks/LTX-Video": {
+      "tag": "skip",
+      "reason": "Video generation model. Off topic.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "avinash201199/founders-kit": {
+      "tag": "skip",
+      "reason": "Generic founder resource list. Off topic.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "sanbuphy/learn-coding-agent": {
+      "tag": "skip",
+      "reason": "Study notes on agent architecture. Not needed now.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "rohitg00/ai-engineering-from-scratch": {
+      "tag": "skip",
+      "reason": "Broad AI engineering course. Off our two projects.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "gtmagents/gtm-agents": {
+      "tag": "skip",
+      "reason": "Marketing hype with unproven hour savings claims. Not needed.",
+      "next_step": "Nothing now.",
+      "graded": "2026-10-10"
+    },
+    "emirbartu/jev-for-all": {
+      "tag": "worth-it",
+      "reason": "Jev wired into Claude Code for model, skill and tool choice, with a written record of where Jev wins and loses.",
+      "next_step": "Read WHERE-JEV-WINS.md for the Jev versus LLM split.",
+      "graded": "2026-10-11"
+    },
+    "malevrigns/agent-jev": {
+      "tag": "useful",
+      "reason": "Open small model copying Jev's three question types. Clear statement of Jev as the reflex under the agent turn.",
+      "next_step": "Use as a principle reference only.",
+      "graded": "2026-10-11"
+    },
+    "gargpratyush/jev-router": {
+      "tag": "useful",
+      "reason": "Jev picks Haiku, Sonnet or Opus per turn in Claude Code from four scored factors.",
+      "next_step": "Read the routing questions when we look at cutting Claude usage.",
+      "graded": "2026-10-11"
+    },
+    "superagents-lab/jev-search": {
+      "tag": "worth-it",
+      "reason": "Jev reads the search request, picks sources and time range, then ranks results. Same shape as the job radar search and filter.",
+      "next_step": "Read the intent and ranking questions; compare with the job radar gates.",
+      "graded": "2026-10-11"
+    },
+    "thruwire/foreman": {
+      "tag": "worth-it",
+      "reason": "Jev supervises a coding agent: done, requirements met, tests sufficient, stuck, needs a human. Same job as our harness gates.",
+      "next_step": "Read docs/why-jev.md and docs/routing.md; map its checks onto our gates.",
+      "graded": "2026-10-11"
+    },
+    "devagrawal09/jev-review": {
+      "tag": "useful",
+      "reason": "Staged review: cheap yes or no screen first, then choice and score, thresholds in code.",
+      "next_step": "Copy the staged cascade shape for gates.",
+      "graded": "2026-10-11"
+    },
+    "jarrodwatts/jev-trader": {
+      "tag": "skip",
+      "reason": "Crypto trading bot. Not GTM, and a financial action.",
+      "next_step": "",
+      "graded": "2026-10-11"
+    },
+    "tamaratran/fast-jev-compaction": {
+      "tag": "useful",
+      "reason": "Jev decides which old tool calls to keep or drop instead of an LLM summary. Relevant to our context limit.",
+      "next_step": "Read when we revisit compaction and the context watch.",
+      "graded": "2026-10-11"
+    },
+    "paperclipai/paperclip": {
+      "tag": "skip",
+      "reason": "Agent orchestrator for many agents and people; too heavy for us. Copied two ideas instead: Exa daily cap and run records (Building/paperclip-ideas).",
+      "next_step": "",
+      "graded": "2026-10-11"
+    }
+  }
+}

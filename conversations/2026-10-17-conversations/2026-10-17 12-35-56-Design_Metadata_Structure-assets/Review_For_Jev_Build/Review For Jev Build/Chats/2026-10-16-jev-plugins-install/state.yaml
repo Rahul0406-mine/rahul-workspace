@@ -1,0 +1,48 @@
+# This chat's own state. Claude overwrites it after each step.
+current: jev-plugins-install
+plans:
+  - {name: jev-plugins-install, file: plan-jev-plugins-install.md, project: workspace, status: built, last check waits for restart}
+step: 9
+summary:
+  - Ran /lets-continue (first test in a fresh chat) and wrapped the unwrapped chat 2026-10-16-jev-router-and-aws-removal.
+  - Reviewed four Jev repos (jev-rules, claude-jev, claude-mods, jev-auto-mode) on their value.
+  - Installed jev-rules 0.5.0 and claude-jev 0.29.2 (compaction only, routing off for the jev-router week); function hooks flag on in user settings (DEC-115).
+  - Built and placed six pointer files in .claude/jev-map/; Jev test picked the right doc on 7 of 7 prompts.
+  - Ended waiting on Rahul to restart Claude Code with jev-claude and check the picks.
+checklist:
+  - step: Set chat title and scope, save plan and checklist
+    status: done
+  - step: Install jev-rules with decision logging
+    status: done
+  - step: Install claude-jev
+    status: done
+  - step: Set claude-jev to compaction only and turn on the function hooks flag in user settings
+    status: done
+  - step: Build six pointer files for the jev-rules map in Building/jev-plugins
+    status: done
+  - step: Stage the CLAUDE.md and workspace map lines for the map folder
+    status: done
+  - step: Record the decision and update HANDOFF and the workspace map
+    status: done
+  - step: Place the pointer files when Rahul says place them
+    status: done
+  - step: Restart and run the checks
+    status: todo
+done:
+  - Wrapped chats/2026-10-16-jev-router-and-aws-removal (summary, corrected AWS checklist, HANDOFF AWS line, closed)
+  - Reviewed four Jev repos; Rahul picked the safe set (jev-rules, claude-jev compaction only) and pointer files
+  - Installed jev-rules 0.5.0 and claude-jev 0.29.2 at user scope; ~/.jev-rules.env holds JEV_DEBUG=1 (key from TYPESAFE_API_KEY)
+  - claude-jev options set with claude plugin configure (promptRouter, subagentRouter, rules false; compaction true; provider typesafe)
+  - "Outside the workspace: added CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1 to env in C:/Users/DELL/.claude/settings.json; created ~/.jev-rules.env"
+  - Jev test on 7 prompts picked the right doc every time at threshold 0.6, one extra borderline pick (tools 0.61 on a git push prompt)
+  - Placed pointer files in .claude/jev-map/, CLAUDE.md Markdown exceptions line, workspace map entry; DEC-115 and PARK-040 recorded
+next:
+  - Rahul fully restarts Claude Code with jev-claude, sends a job hunt prompt and looks for the jev-rules pick line
+  - Check a /compact with -d shows "hooked by claude-jev" and the state.yaml restore still works
+  - Check ~/.jev-claude.log exists and still shows jev-router choosing the model
+  - Review jev-router, jev-rules and Jev compaction together on 2026-10-23 (PARK-040)
+open_questions: []
+decisions: [DEC-115]
+parked: [PARK-040]
+updated: 2026-10-16T18:17:52
+ended: 2026-10-16T18:17:52

@@ -1,0 +1,41 @@
+# This chat's own state. Claude overwrites it after each step.
+current: building-archive
+plans:
+  - {name: building-archive, file: plan-building-archive.md, project: workspace, status: done}
+step: done; wrapped
+summary:
+  - Asked why placed folders stayed in Building/; agreed a new rule (DEC-117, supersedes DEC-043) that placed folders move to archive/Building Archive/ right after placing.
+  - Placed the rule in CLAUDE.md and archive/archive.yaml; moved seven placed folders (six plus building-archive) and third-project (given a placement.yaml, both files already live).
+  - On Rahul's word parked the 12 unfinished folders in the archive too, marked parked in placement.yaml and workspace.yaml; paths updated in HANDOFF, parked.jsonl, decisions.jsonl.
+  - Building/ now holds only jev-accuracy-loop and jev-router-patch. Also fixed the invalid JSON in the DEC-083 line.
+checklist:
+  - step: Records lock and new decision replacing the Building workflow decision
+    status: done
+  - step: Stage CLAUDE.md Execute bullet and archive.yaml entry in Building/building-archive/
+    status: done
+  - step: Rahul reviews and says place them; copy the two files live
+    status: done
+  - step: Move the six placed folders to archive/Building Archive/
+    status: done
+  - step: Update workspace.yaml keys to the archive paths and add the archive folder
+    status: done
+  - step: Move Building/building-archive/ to the archive too
+    status: done
+  - step: Record state, run the checks
+    status: done
+done:
+  - DEC-117 added (supersedes DEC-043); DEC-043 moved to archive/records/decisions-archive.jsonl
+  - CLAUDE.md Execute bullet and archive/archive.yaml entry placed
+  - Eight placed folders and 12 parked folders in archive/Building Archive/; workspace.yaml, HANDOFF, parked.jsonl, decisions.jsonl paths updated
+  - Fixed DEC-083 line in decisions.jsonl (unescaped backslashes made it invalid JSON)
+  - HANDOFF one Built line for the Building Archive
+next:
+  - Next time a folder is placed, move it to archive/Building Archive/ in the same step
+  - To pick up a parked task, ask Rahul once to open its folder in archive/Building Archive/ (archive rule, on request)
+open_questions:
+  - HANDOFF is 82 lines, over the 80 line limit; this chat added no net lines, other sections need a trim
+  - Should parked folders move back to Building/ when their task restarts, or be worked on in place
+decisions: [DEC-117]
+parked: []
+updated: 2026-10-16T21:43:50
+ended: 2026-10-16T21:43:50

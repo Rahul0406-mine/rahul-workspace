@@ -1,0 +1,48 @@
+# This chat's own state. Claude overwrites it after each step.
+current: jev-tools-fix-and-test
+plans:
+  - {name: jev-tools-fix-and-test, file: plan-jev-tools-fix-and-test.md, project: workspace, status: in_progress}
+step: 10
+summary:
+  - Reviewed the Jev tools (jev-router, jev-rules, claude-jev, our paused prompt router) for features, overlaps and flaws.
+  - Tested them on 24 labelled prompts plus real jev-claude runs; results in Building/jev-tools-fix/results.md.
+  - jev-router picks the right model on 8 of 24 (mostly too cheap) and falls back to old model ids; jev-rules 20 of 24, 23 to 24 with sharper pointers; compaction and off switches work.
+  - Staged sharper pointer files and a jev-router model id patch; parked the Jev accuracy loop (PARK-041) as the next chat's task.
+checklist:
+  - step: Set title and scope, save plan, write checklist
+    status: done
+  - step: Build labelled test set of 24 prompts (model tier and docs)
+    status: done
+  - step: Test model router jev-router offline and one real run
+    status: done
+  - step: Test doc picker jev-rules on the test set and one edit check
+    status: done
+  - step: Fix pointer descriptions and rerun doc picker test
+    status: done
+  - step: Check claude-jev off switches in a real run, fix if needed
+    status: done
+  - step: Test claude-jev compaction offline
+    status: done
+  - step: Fix old built-in model ids in jev-router if used
+    status: doing
+  - step: Optional Jev request log per chat (Rahul may drop)
+    status: todo
+  - step: Write results report and grade it
+    status: done
+done:
+  - Tests run, report Building/jev-tools-fix/results.md; pointer fixes and jev-router model id patch staged in Building/jev-tools-fix/
+  - Outside the workspace: real ~/.jev-rules.log now exists from the test run; no settings changed
+  - Review of Jev tools (report in chat); continues chats/2026-10-16-jev-plugins-install/
+next:
+  - Plan the Jev accuracy loop (PARK-041) in a new chat
+  - Rahul says place them for the pointer files
+  - Rahul says yes or no to the jev-router model id patch
+  - Rahul decides whether to build the per-chat Jev request log (needs its own plan)
+  - First interactive jev-claude session, read ctx~ in ~/.jev-claude.log
+open_questions:
+  - Apply jev-router-model-ids.patch to the npm install (code change outside the workspace)
+  - Build the per-chat Jev request log or drop it
+decisions: []
+parked: [PARK-041]
+updated: 2026-10-16T18:44:25
+ended: 2026-10-16T18:44:25

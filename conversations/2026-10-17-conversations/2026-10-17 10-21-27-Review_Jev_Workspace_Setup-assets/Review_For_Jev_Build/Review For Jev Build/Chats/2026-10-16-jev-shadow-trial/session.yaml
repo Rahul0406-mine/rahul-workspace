@@ -1,0 +1,10 @@
+id: a1f9167a-0d48-43da-b68a-bf1c28fb4ce7
+started: 2026-10-16T22:28:06
+title: jev-shadow-trial
+continues: chats/2026-10-16-foreman-trial/
+projects: [workspace]      # job-hunt, content-creation, workspace
+scope: workspace
+tasks: [jev-shadow-trial]
+status: closed
+wrapped: 2026-10-16T23:10:48
+tokens: {input: 218, output: 98399, cache_read: 16760837, cache_write: 206879, total: 17066333}

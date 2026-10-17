@@ -1,0 +1,10 @@
+id: a5fff71d-f149-4cc6-850c-412005f2d36a
+started: 2026-10-16T18:46:36
+title: jev-accuracy-loop
+continues: chats/2026-10-16-jev-tools-fix-and-test/
+projects: [workspace]
+scope: workspace
+tasks: [place jev pointer files, jev accuracy loop]
+status: open      # open | closed
+wrapped: 2026-10-16T19:09:13
+tokens: {input: 102, output: 39061, cache_read: 5701594, cache_write: 130729, total: 5871486}

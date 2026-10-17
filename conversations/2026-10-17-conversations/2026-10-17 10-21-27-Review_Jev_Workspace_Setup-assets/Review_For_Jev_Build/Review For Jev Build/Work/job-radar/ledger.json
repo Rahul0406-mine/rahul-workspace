@@ -1,0 +1,151 @@
+{
+ "days": {
+  "2026-10-06": {
+   "web": {
+    "runs": 1,
+    "calls": 3,
+    "per_command": {
+     "open-extract": 3
+    },
+    "last_call": 1791290428.0918448
+   },
+   "twitter": {
+    "runs": 1,
+    "calls": 1,
+    "per_command": {
+     "search": 1
+    },
+    "last_call": 1791292065.9112804
+   },
+   "google": {
+    "runs": 1,
+    "calls": 2,
+    "per_command": {
+     "search": 2
+    },
+    "last_call": 1791292195.94439
+   },
+   "reddit": {
+    "runs": 1,
+    "calls": 1,
+    "per_command": {
+     "search": 1
+    },
+    "last_call": 1791292217.4240077
+   }
+  },
+  "2026-10-10": {
+   "twitter": {
+    "runs": 1,
+    "calls": 5,
+    "per_command": {
+     "search": 5
+    },
+    "last_call": 1791644477.0147808
+   },
+   "linkedin": {
+    "runs": 1,
+    "calls": 2,
+    "per_command": {
+     "search": 2
+    },
+    "last_call": 1791640995.777825
+   }
+  }
+ },
+ "lockouts": {
+  "twitter": "2026-10-11T20:31:20"
+ },
+ "events": [
+  {
+   "at": "2026-10-06T18:09:17",
+   "site": "web",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-06T18:37:45",
+   "site": "twitter",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-06T18:38:32",
+   "site": "google",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-06T18:40:17",
+   "site": "google",
+   "msg": "call failed rc=1: ok: false\nerror:\n  code: UNKNOWN\n  message: Navigation rejected.\n  exitCode: 1\n# AutoFix: re-run with --trace=retain-on-failure for trace artifact\n# opencli google search --trace retain-on-failure"
+  },
+  {
+   "at": "2026-10-06T18:40:17",
+   "site": "reddit",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-10T19:08:11",
+   "site": "twitter",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-10T19:08:56",
+   "site": "twitter",
+   "msg": "LOCKOUT until 2026-10-11T19:08:56: ok: false\nerror:\n  code: AUTH_REQUIRED\n  message: Not logged into x.com (no ct0 cookie)\n  help: Please open Chrome or Chromium and log in to https://x.com\n  exitCode: 77"
+  },
+  {
+   "at": "2026-10-10T19:08:56",
+   "site": "linkedin",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-10T19:08:57",
+   "site": "linkedin",
+   "msg": "call failed rc=1: ok: false\nerror:\n  code: COMMAND_EXEC\n  message: 'Pre-navigation to https://www.linkedin.com failed: Navigation rejected.'\n  help: Check that the site is reachable and the browser extension is running"
+  },
+  {
+   "at": "2026-10-10T19:27:25",
+   "site": "twitter",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-10T19:32:39",
+   "site": "linkedin",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-10T20:17:54",
+   "site": "twitter",
+   "msg": "run count reset to 0 for today by Rahul for query tests"
+  },
+  {
+   "at": "2026-10-10T20:18:03",
+   "site": "twitter",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-10T20:18:28",
+   "site": "twitter",
+   "msg": "call failed rc=1: ok: false\nerror:\n  code: UNKNOWN\n  message: Detached while handling command.\n  exitCode: 1\n# AutoFix: re-run with --trace=retain-on-failure for trace artifact\n# opencli twitter search --trace retain-o"
+  },
+  {
+   "at": "2026-10-10T20:30:02",
+   "site": "twitter",
+   "msg": "run count reset to 0 again by Rahul for X query retest"
+  },
+  {
+   "at": "2026-10-10T20:30:02",
+   "site": "twitter",
+   "msg": "run started"
+  },
+  {
+   "at": "2026-10-10T20:30:42",
+   "site": "twitter",
+   "msg": "search returned 0 items"
+  },
+  {
+   "at": "2026-10-10T20:31:20",
+   "site": "twitter",
+   "msg": "LOCKOUT until 2026-10-11T20:31:20: ok: false\nerror:\n  code: COMMAND_EXEC\n  message: >-\n    HTTP 429: SearchTimeline fetch failed \u2014 rate-limited by Twitter (session quota); retry after cooldown (typically\n    15-30 min)\n  exitCode: 1"
+  }
+ ]
+}
