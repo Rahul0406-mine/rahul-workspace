@@ -1524,7 +1524,7 @@ The first important finding is that Jev-for-all is not one giant decision pipeli
 
 ## 1. The horizontal hierarchy
 
-<CodeBlock language="mermaid">
+```mermaid
 flowchart TD
  U["User prompt / ongoing agent session"]
 
@@ -1623,7 +1623,7 @@ flowchart TD
  ENTRY -. "optional usage events" .-> OBS
  GUARD -. "blocks calls at cap" .-> SPEND
  JEV -. "reports returned usage metadata" .-> OBS
-</CodeBlock>
+```
 
 **How to read this:** the layers represent responsibility, not a rigid call stack. For example, the model-tier selector and subagent selector are implemented in shared modules, but their actual invocation depends on the harness integration. They should not be drawn as though every OpenCode prompt necessarily runs every selector.
 
@@ -1644,7 +1644,7 @@ One correction to keep in mind: the horizontal map is **not** a claim that all f
 
 This is the more operational view: what happens, in what order, and what happens when a decision cannot safely be applied.
 
-<CodeBlock language="mermaid">
+```mermaid
 flowchart TD
  A["OpenCode session event"] --> B{"Which hook?"}
 
@@ -1698,7 +1698,7 @@ flowchart TD
  style C2 fill:#f5f5f5,stroke:#777
  style D2 fill:#f5f5f5,stroke:#777
  style E2 fill:#f5f5f5,stroke:#777
-</CodeBlock>
+```
 
 ### The three primary OpenCode hooks
 
@@ -1777,7 +1777,7 @@ There is **no universal missing-context retrieval loop** in these selectors. The
 
 These are **three kinds of information work**, not three existing Jev-for-all subsystems. The labels help us understand what the code does and what our own Workspace architecture might eventually need.
 
-<CodeBlock language="mermaid">
+```mermaid
 flowchart LR
  subgraph OBS["OBSERVE — collect current signals"]
  O1["Host events"]
@@ -1814,7 +1814,7 @@ flowchart LR
  A1 --> A3
  A2 --> A3
  O4 --> A5
-</CodeBlock>
+```
 
 | Category | What this repo actually does | What it does not establish |
 |---|---|---|
@@ -1837,7 +1837,7 @@ The distinction between *observing* and *retrieving* is especially important for
 
 ## 5. Shared decision transport: the common spine
 
-<CodeBlock language="mermaid">
+```mermaid
 flowchart TD
  A["Selector builds state + typed questions"] --> B["Ask interface"]
  B --> C["Per-session wrapper in index.ts"]
@@ -1859,7 +1859,7 @@ flowchart TD
  F -. "error or timeout" .-> R["JevError / thrown error"]
  R --> S["Caller catches error; avoid caching transport failure"]
  S --> Q
-</CodeBlock>
+```
 
 The relevant files:
 
@@ -2024,7 +2024,7 @@ These are data inputs for evaluation and conformance. They should not be drawn a
 
 ### F. Build and distribution relationship
 
-<CodeBlock language="mermaid">
+```mermaid
 flowchart TD
  CORE["Core source<br/>index.ts + src/* + spec/decisions.json"]
  BUILD["scripts/build-claude-plugin.ts"]
@@ -2043,7 +2043,7 @@ flowchart TD
  PKG --> PUB
  CLAUDE --> PUB
  CORE --> PUB
-</CodeBlock>
+```
 
 This is the **repository's packaging relationship**, not proof that every listed artifact is rebuilt on every install. The scripts and publish workflow define the actual build/release steps; the checked-in adapter files are part of the repository and may already contain generated or synchronized output.
 
@@ -2051,7 +2051,7 @@ This is the **repository's packaging relationship**, not proof that every listed
 
 Evaluation is a separate loop around the runtime. It is not simply the bottom layer of every prompt execution.
 
-<CodeBlock language="mermaid">
+```mermaid
 flowchart TD
  CASES["Fixture cases or measured task set"]
  TEST["L1: test the decision itself"]
@@ -2073,7 +2073,7 @@ flowchart TD
  DECIDE -->|"Yes, with adequate evidence"| SHIP
  DECIDE -->|"No, or evidence too weak"| KILL
  KILL -. "new hypothesis and corpus" .-> CASES
-</CodeBlock>
+```
 
 The repo's own [evidence report](https://github.com/emirbartu/jev-for-all/blob/main/WHERE-JEV-WINS.md) is especially useful for reading this layer correctly. It documents both successful measurements and approaches that were killed. For example, the reported skill-routing results are stronger than some real-session behavior; the verification gate passed its L1 tests but not L2 and remains off by default; and the OpenCode tool-filtering path is not supported by a sufficiently strong measured result.
 
@@ -2310,7 +2310,7 @@ The key to the vertical map is that these responsibilities do **not** correspond
 
 This is the cross-cutting flowchart. Unlike the horizontal flowchart, it puts capabilities in separate lanes and shows where they share infrastructure.
 
-<CodeBlock language="mermaid" editable>
+```mermaid
 flowchart TB
  subgraph HOST["V1 · Host integration"]
  P["Prompt event"]
@@ -2396,7 +2396,7 @@ flowchart TB
  HOST --> USE
  LOG --> EVAL
  USE --> EVAL
-</CodeBlock>
+```
 
 **How to interpret the arrows:**
 
@@ -2431,7 +2431,7 @@ A capability may be implemented but not connected to a particular host event. Th
 
 **Question:** Which available skill, if any, is relevant to the user's request?
 
-<CodeBlock language="mermaid" editable>
+```mermaid
 flowchart TD
  A["Prompt received"] --> B["Discover skill files"]
  B --> C{"Roster available and request usable?"}
@@ -2454,7 +2454,7 @@ flowchart TD
  O -- No --> N
  O -- Yes --> K
  K --> P["Host injects skill context"]
-</CodeBlock>
+```
 
 | File | Responsibility | Input and output |
 |---|---|---|
@@ -2498,7 +2498,7 @@ That means the final prompt may contain a combination of decisions rather than o
 
 **Question:** Does the current task need a tool, and which tools should be available?
 
-<CodeBlock language="mermaid" editable>
+```mermaid
 flowchart TD
  A["Host provides messages + tool catalog"] --> B["Render bounded conversation state"]
  B --> C["Choice: rank candidate tools"]
@@ -2513,7 +2513,7 @@ flowchart TD
  K --> L{"Nonempty result?"}
  L -- No --> F
  L -- Yes --> M["Apply filtered catalog + routing hint"]
-</CodeBlock>
+```
 
 | File | Responsibility | Input and output |
 |---|---|---|
@@ -2559,7 +2559,7 @@ This is a useful example of why the vertical map must separate **decision logic*
 
 **Question:** Has the assistant made a claim that should trigger a reminder to check the actual result?
 
-<CodeBlock language="mermaid" editable>
+```mermaid
 flowchart TD
  A["Stop or context event"] --> B{"Verification enabled?"}
  B -- No --> Z["No verification call"]
@@ -2571,7 +2571,7 @@ flowchart TD
  F -- Yes --> H["Inject reminder or block completion"]
  H --> I["Assistant must perform the check"]
  I -. external host action .-> J["Actual tests / checks"]
-</CodeBlock>
+```
 
 | File | Responsibility | Input and output |
 |---|---|---|
@@ -2792,7 +2792,7 @@ Suppose the user asks Jev to modify a particular function, but the function's im
 
 The existing responsibilities do not, by themselves, establish this loop:
 
-<CodeBlock language="mermaid" editable>
+```mermaid
 flowchart TD
  A["Request arrives"] --> B["Observe available prompt and state"]
  B --> C["Retrieve known roster, policy, and bounded context"]
@@ -2803,7 +2803,7 @@ flowchart TD
  G --> H["Host or assistant continues through its normal workflow"]
  H -. may use its own tools or ask for context .-> I["Additional information, if obtained"]
  I -. future decision can see new context .-> B
-</CodeBlock>
+```
 
 The dotted return path is an important qualification. The host or assistant may use its normal tools to gather more information, and a later decision may receive that information. **That is not the same as Jev automatically detecting a context gap, launching retrieval, checking whether the gap was resolved, and retrying until it is.**
 
@@ -2817,7 +2817,7 @@ The vertical map therefore reveals a distinction between:
 
 Some files participate in many verticals. These are the main intersections to keep in mind.
 
-<CodeBlock language="mermaid" editable>
+```mermaid
 flowchart LR
  subgraph CAP["Decision capabilities"]
  SK["Skills"]
@@ -2868,7 +2868,7 @@ flowchart LR
  HI --> TL
  HI --> MD
  HI --> VF
-</CodeBlock>
+```
 
 This is the conceptual ownership map. It is not a promise that every adapter uses one common validator or configuration path identically.
 

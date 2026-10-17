@@ -1285,7 +1285,7 @@ The following responsibilities are based on that goal and the current documentat
 
 ### Job Hunt — responsibility flow
 
-<CodeBlock language="mermaid" editable={false}>
+```mermaid
 flowchart TD
  A["J1. Career positioning"] --> B["J2. Opportunity discovery"]
  B --> C["J3. Qualification and prioritization"]
@@ -1298,7 +1298,7 @@ flowchart TD
  H --> B
  H --> A
  E --> I["Content Creation"]
-</CodeBlock>
+```
 
 This is a proposed dependency flow, not a mandatory linear pipeline. For example, you might already possess sufficient proof of work, or a particular company might be worth researching before its role is fully qualified. The responsibilities should remain distinct even when the workflow skips or revisits one.
 
@@ -1417,7 +1417,7 @@ I would organize the functions around the lifecycle of an insight becoming a pub
 
 ### Content Creation — responsibility flow
 
-<CodeBlock language="mermaid" editable={false}>
+```mermaid
 flowchart TD
  A["C1. Topic and source discovery"] --> B["C2. Study and insight extraction"]
  B --> C["C3. Angle selection"]
@@ -1428,7 +1428,7 @@ flowchart TD
  F --> G["C7. Performance review"]
  G --> C
  G --> A
-</CodeBlock>
+```
 
 The important distinction here is that *studying a source*, *selecting an angle*, and *writing a post* are separate responsibilities. They may use related knowledge, but each has a different output and quality standard.
 
@@ -1454,7 +1454,7 @@ A critical distinction: S6 should not own the business logic of job searching or
 
 This is the cross-workflow relationship I would preserve in the architecture.
 
-<CodeBlock language="mermaid" editable={false}>
+```mermaid
 flowchart TD
  J["Job Hunt: company research and practical work"]
  P["Demonstrable GTM proof of work"]
@@ -1468,7 +1468,7 @@ flowchart TD
  L --> J
  L --> C
  C -->|"Relevant insights"| J
-</CodeBlock>
+```
 
 There are several possible flows here:
 
@@ -2200,7 +2200,7 @@ The responsibility map should therefore be:
 
 The primary flow is:
 
-<CodeBlock language="mermaid" model_previewable>
+```mermaid
 flowchart TD
  J1["J1: Positioning and requirements"] --> J2["J2: Opportunity discovery"]
  J2 --> J3["J3: Qualification and prioritization"]
@@ -2213,7 +2213,7 @@ flowchart TD
  J8 --> J1
  J8 --> J2
  J8 --> J5
-</CodeBlock>
+```
 
 This is not a rigid linear chain. A role might require more research before qualification, or existing proof may be sufficient without new capability development.
 
@@ -2278,7 +2278,7 @@ Content Creation should be connected to Job Hunt without being subordinate to it
 
 ## Content Creation: workflow and boundaries
 
-<CodeBlock language="mermaid" model_previewable>
+```mermaid
 flowchart TD
  C1["C1: Topic and source discovery"] --> C2["C2: Study and insight extraction"]
  C2 --> C3["C3: Strategy, audience and angle"]
@@ -2288,7 +2288,7 @@ flowchart TD
  C6 --> C7["C7: Outcome review"]
  C7 --> C3
  C7 --> C1
-</CodeBlock>
+```
 
 Important boundaries:
 
@@ -2643,7 +2643,7 @@ That does not mean logging every keystroke or building a large monitoring platfo
 
 A structural change should have a clear path:
 
-<CodeBlock language="mermaid" model_previewable>
+```mermaid
 flowchart TD
  A["Identify a concrete problem"] --> B["Propose a change"]
  B --> C["Assess affected workflows and artifacts"]
@@ -2655,7 +2655,7 @@ flowchart TD
  G --> H["Apply the change"]
  H --> I["Validate and update records"]
  I --> J["Retain recovery information"]
-</CodeBlock>
+```
 
 This should be proportional. A typo fix does not need a full architectural review. A registry redesign, pipeline migration, or change to a consequential-action gate does.
 
@@ -3033,7 +3033,7 @@ I recommend including these within J7 rather than introducing J9. That keeps the
 
 ## 3. Revised Job Hunt flow
 
-<CodeBlock language="mermaid" model_previewable>
+```mermaid
 flowchart TD
  J1["J1: Positioning and requirements"]
  J2["J2: Discover opportunities"]
@@ -3052,7 +3052,7 @@ flowchart TD
  J8 --> J1
  J8 --> J2
  J8 --> J5
-</CodeBlock>
+```
 
 This flow is intentionally flexible. Not every role requires new capability development, and not every opportunity that passes the initial screen deserves a full playbook.
 
@@ -3191,7 +3191,7 @@ I would also keep content correction and withdrawal within C6. If a published po
 
 ## 3. Revised Content Creation flow
 
-<CodeBlock language="mermaid" model_previewable>
+```mermaid
 flowchart TD
  C1["C1: Discover topics and sources"] --> C2["C2: Study and extract insights"]
  C2 --> C3["C3: Strategy, audience and angle"]
@@ -3201,7 +3201,7 @@ flowchart TD
  C6 --> C7["C7: Review outcomes and adapt"]
  C7 --> C1
  C7 --> C3
-</CodeBlock>
+```
 
 This is a default flow, not a rigid production line. A post based on your own documented experiment may need less external research than a post making claims about a company or industry.
 
@@ -3603,7 +3603,7 @@ We should not build a universal orchestration system simply because multiple age
 
 ## 5. Revised Workspace Engineering flow
 
-<CodeBlock language="mermaid" model_previewable>
+```mermaid
 flowchart TD
  W1["W1: Architecture and change planning"]
  W2["W2: Inventory and registry"]
@@ -3619,7 +3619,7 @@ flowchart TD
  W4 --> W6
  W5 --> W4
  W6 --> W1
-</CodeBlock>
+```
 
 This is a feedback model rather than a mandatory sequence. Inventory work can reveal an architectural problem; operational failures can trigger tests and fixes; evaluation can show that an existing tool should be simplified rather than enhanced.
 

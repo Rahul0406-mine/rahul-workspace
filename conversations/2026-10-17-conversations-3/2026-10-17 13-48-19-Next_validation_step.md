@@ -70,7 +70,7 @@ There is also a broader lesson from your earlier Jev review: **don't let detaile
 
 Run this read-only PowerShell inventory from your actual workspace. It checks the known discrepancies without moving, creating, or modifying files.
 
-<CodeBlock language="powershell" editable>
+```powershell
 Set-Location "E:\Workspace"
 
 Write-Output "`n=== WORKSPACE ROOT ==="
@@ -127,7 +127,7 @@ Write-Output "`n=== JEV INDEX ==="
 if (Test-Path ".\.jev\index.yaml") {
  Get-Content ".\.jev\index.yaml"
 }
-</CodeBlock>
+```
 
 This checks paths and reads two configuration files; it does not execute the workflows or prove that hooks work. It also does not inspect `archive/` or `repos/`.
 
@@ -221,7 +221,7 @@ The `AD` and `MM` entries deserve special care: Git uses these combinations to d
 
 Let's repair only the failed inventory command. Run this in the same PowerShell session:
 
-<CodeBlock language="powershell" editable>
+```powershell
 Set-Location "E:\Workspace"
 
 $paths = @(
@@ -263,7 +263,7 @@ $results = foreach ($path in $paths) {
 }
 
 $results | Format-Table -AutoSize
-</CodeBlock>
+```
 
 This version collects the results before formatting the table, avoiding the earlier parser error. It only reads filesystem metadata.
 
@@ -395,7 +395,7 @@ We should inspect the references and the surrounding skill instructions before d
 
 Please run this **read-only PowerShell batch** from `E:\Workspace`. It checks Git tracking, searches for references to the missing registry and log, and compares the immediate contents of `Chats` and `chats`. It does not modify files.
 
-<CodeBlock language="powershell" editable>
+```powershell
 Set-Location "E:\Workspace"
 
 Write-Output "`n=== 1. GIT STATUS OF KEY PATHS ==="
@@ -473,7 +473,7 @@ foreach ($path in @("Chats", "chats")) {
 Write-Output "`n=== 5. CHANGE SUMMARY — NO FILE CONTENTS ==="
 git diff --stat
 git diff --cached --stat
-</CodeBlock>
+```
 
 ### What this will let us establish
 
@@ -554,7 +554,7 @@ Before we map files into folders, we need to answer four questions:
 
 Please run this smaller, targeted batch. It is read-only and should produce more useful output than the previous broad search.
 
-<CodeBlock language="powershell" editable>
+```powershell
 Set-Location "E:\Workspace"
 
 function Show-Lines {
@@ -616,7 +616,7 @@ git diff --cached --name-status
 
 Write-Output "`n--- Staged change summary ---"
 git diff --cached --stat
-</CodeBlock>
+```
 
 ### What happens after this
 
@@ -680,7 +680,7 @@ We should resolve this before any structural changes. In particular, the Jev res
 
 Run this batch. It focuses on the two highest-risk uncertainties: the directory alias and the staged-versus-unstaged file changes.
 
-<CodeBlock language="powershell" editable>
+```powershell
 Set-Location "E:\Workspace"
 
 Write-Output "`n=== A. RESOLVE CHAT DIRECTORY PATHS ==="
@@ -708,7 +708,7 @@ Write-Output "`n=== D. IGNORE RULES FOR CHAT DIRECTORIES ==="
 git check-ignore -v "Chats" "chats" `
  "Chats/2026-10-17-2d94f715" `
  "chats/2026-10-17-2d94f715"
-</CodeBlock>
+```
 
 `fsutil` may require permissions or report that case-sensitivity information is unavailable; if so, paste the message rather than changing permissions.
 
@@ -898,7 +898,7 @@ The output ends at `(END)`, which indicates Git opened a pager. We therefore **d
 
 If your terminal is still showing `(END)`, press `q` to return to the PowerShell prompt. Then run this batch. It will not modify your files or Git index.
 
-<CodeBlock language="powershell" editable>
+```powershell
 Set-Location "E:\Workspace"
 
 Write-Output "`n=== A. COMPARE DIRECTORY FILE IDS ==="
@@ -924,7 +924,7 @@ git --no-pager status --short --untracked-files=all -- `
 
 Write-Output "`n=== F. ARCHIVE REGISTRY ==="
 Get-Content -LiteralPath "archive/archive.yaml"
-</CodeBlock>
+```
 
 ### Why these checks matter
 
