@@ -1524,7 +1524,9 @@ The first important finding is that Jev-for-all is not one giant decision pipeli
 
 ## 1. The horizontal hierarchy
 
-![Diagram 1](diagrams/review-jev-01.png)
+**Diagram: Jev for all: horizontal hierarchy of layers**
+
+![Jev for all: horizontal hierarchy of layers](diagrams/review-jev-01-horizontal-hierarchy.png)
 
 ```mermaid
 flowchart TD
@@ -1646,7 +1648,9 @@ One correction to keep in mind: the horizontal map is **not** a claim that all f
 
 This is the more operational view: what happens, in what order, and what happens when a decision cannot safely be applied.
 
-![Diagram 2](diagrams/review-jev-02.png)
+**Diagram: Jev for all: runtime path from prompt to action**
+
+![Jev for all: runtime path from prompt to action](diagrams/review-jev-02-runtime-path-prompt-to-action.png)
 
 ```mermaid
 flowchart TD
@@ -1781,7 +1785,9 @@ There is **no universal missing-context retrieval loop** in these selectors. The
 
 These are **three kinds of information work**, not three existing Jev-for-all subsystems. The labels help us understand what the code does and what our own Workspace architecture might eventually need.
 
-![Diagram 3](diagrams/review-jev-03.png)
+**Diagram: Jev for all: observe, retrieve, analyze overlay**
+
+![Jev for all: observe, retrieve, analyze overlay](diagrams/review-jev-03-observe-retrieve-analyze-overlay.png)
 
 ```mermaid
 flowchart LR
@@ -1843,7 +1849,9 @@ The distinction between *observing* and *retrieving* is especially important for
 
 ## 5. Shared decision transport: the common spine
 
-![Diagram 4](diagrams/review-jev-04.png)
+**Diagram: Jev for all: shared decision transport**
+
+![Jev for all: shared decision transport](diagrams/review-jev-04-shared-decision-transport.png)
 
 ```mermaid
 flowchart TD
@@ -2032,7 +2040,9 @@ These are data inputs for evaluation and conformance. They should not be drawn a
 
 ### F. Build and distribution relationship
 
-![Diagram 5](diagrams/review-jev-05.png)
+**Diagram: Jev for all: build and distribution**
+
+![Jev for all: build and distribution](diagrams/review-jev-05-build-and-distribution.png)
 
 ```mermaid
 flowchart TD
@@ -2061,7 +2071,9 @@ This is the **repository's packaging relationship**, not proof that every listed
 
 Evaluation is a separate loop around the runtime. It is not simply the bottom layer of every prompt execution.
 
-![Diagram 6](diagrams/review-jev-06.png)
+**Diagram: Jev for all: evaluation and feedback**
+
+![Jev for all: evaluation and feedback](diagrams/review-jev-06-evaluation-and-feedback.png)
 
 ```mermaid
 flowchart TD
@@ -2322,7 +2334,9 @@ The key to the vertical map is that these responsibilities do **not** correspond
 
 This is the cross-cutting flowchart. Unlike the horizontal flowchart, it puts capabilities in separate lanes and shows where they share infrastructure.
 
-![Diagram 7](diagrams/review-jev-07.png)
+**Diagram: Jev for all: vertical map of responsibilities**
+
+![Jev for all: vertical map of responsibilities](diagrams/review-jev-07-vertical-map-of-responsibilities.png)
 
 ```mermaid
 flowchart TB
@@ -2445,7 +2459,9 @@ A capability may be implemented but not connected to a particular host event. Th
 
 **Question:** Which available skill, if any, is relevant to the user's request?
 
-![Diagram 8](diagrams/review-jev-08.png)
+**Diagram: Jev for all: skill discovery and selection**
+
+![Jev for all: skill discovery and selection](diagrams/review-jev-08-skill-discovery-and-selection.png)
 
 ```mermaid
 flowchart TD
@@ -2514,7 +2530,9 @@ That means the final prompt may contain a combination of decisions rather than o
 
 **Question:** Does the current task need a tool, and which tools should be available?
 
-![Diagram 9](diagrams/review-jev-09.png)
+**Diagram: Jev for all: tool selection and routing**
+
+![Jev for all: tool selection and routing](diagrams/review-jev-09-tool-selection-and-routing.png)
 
 ```mermaid
 flowchart TD
@@ -2577,7 +2595,9 @@ This is a useful example of why the vertical map must separate **decision logic*
 
 **Question:** Has the assistant made a claim that should trigger a reminder to check the actual result?
 
-![Diagram 10](diagrams/review-jev-10.png)
+**Diagram: Jev for all: completion verification**
+
+![Jev for all: completion verification](diagrams/review-jev-10-completion-verification.png)
 
 ```mermaid
 flowchart TD
@@ -2812,7 +2832,9 @@ Suppose the user asks Jev to modify a particular function, but the function's im
 
 The existing responsibilities do not, by themselves, establish this loop:
 
-![Diagram 11](diagrams/review-jev-11.png)
+**Diagram: Jev for all: the missing context question**
+
+![Jev for all: the missing context question](diagrams/review-jev-11-missing-context-question.png)
 
 ```mermaid
 flowchart TD
@@ -2839,7 +2861,9 @@ The vertical map therefore reveals a distinction between:
 
 Some files participate in many verticals. These are the main intersections to keep in mind.
 
-![Diagram 12](diagrams/review-jev-12.png)
+**Diagram: Jev for all: shared infrastructure and overlaps**
+
+![Jev for all: shared infrastructure and overlaps](diagrams/review-jev-12-shared-infrastructure-overlaps.png)
 
 ```mermaid
 flowchart LR

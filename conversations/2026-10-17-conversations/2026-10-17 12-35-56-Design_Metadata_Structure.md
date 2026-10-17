@@ -1285,7 +1285,9 @@ The following responsibilities are based on that goal and the current documentat
 
 ### Job Hunt — responsibility flow
 
-![Diagram 1](diagrams/design-metadata-01.png)
+**Diagram: Job Hunt responsibility flow**
+
+![Job Hunt responsibility flow](diagrams/design-metadata-01-job-hunt-responsibility-flow.png)
 
 ```mermaid
 flowchart TD
@@ -1419,7 +1421,9 @@ I would organize the functions around the lifecycle of an insight becoming a pub
 
 ### Content Creation — responsibility flow
 
-![Diagram 2](diagrams/design-metadata-02.png)
+**Diagram: Content Creation responsibility flow**
+
+![Content Creation responsibility flow](diagrams/design-metadata-02-content-creation-responsibility-flow.png)
 
 ```mermaid
 flowchart TD
@@ -1458,7 +1462,9 @@ A critical distinction: S6 should not own the business logic of job searching or
 
 This is the cross-workflow relationship I would preserve in the architecture.
 
-![Diagram 3](diagrams/design-metadata-03.png)
+**Diagram: How Job Hunt connects to Content Creation**
+
+![How Job Hunt connects to Content Creation](diagrams/design-metadata-03-job-hunt-to-content-creation-link.png)
 
 ```mermaid
 flowchart TD
@@ -2206,7 +2212,9 @@ The responsibility map should therefore be:
 
 The primary flow is:
 
-![Diagram 4](diagrams/design-metadata-04.png)
+**Diagram: Job Hunt workflow and boundaries**
+
+![Job Hunt workflow and boundaries](diagrams/design-metadata-04-job-hunt-workflow-and-boundaries.png)
 
 ```mermaid
 flowchart TD
@@ -2286,7 +2294,9 @@ Content Creation should be connected to Job Hunt without being subordinate to it
 
 ## Content Creation: workflow and boundaries
 
-![Diagram 5](diagrams/design-metadata-05.png)
+**Diagram: Content Creation workflow and boundaries**
+
+![Content Creation workflow and boundaries](diagrams/design-metadata-05-content-creation-workflow-and-boundaries.png)
 
 ```mermaid
 flowchart TD
@@ -2653,7 +2663,9 @@ That does not mean logging every keystroke or building a large monitoring platfo
 
 A structural change should have a clear path:
 
-![Diagram 6](diagrams/design-metadata-06.png)
+**Diagram: Controlled change process**
+
+![Controlled change process](diagrams/design-metadata-06-controlled-change-process.png)
 
 ```mermaid
 flowchart TD
@@ -3045,7 +3057,9 @@ I recommend including these within J7 rather than introducing J9. That keeps the
 
 ## 3. Revised Job Hunt flow
 
-![Diagram 7](diagrams/design-metadata-07.png)
+**Diagram: Revised Job Hunt flow**
+
+![Revised Job Hunt flow](diagrams/design-metadata-07-revised-job-hunt-flow.png)
 
 ```mermaid
 flowchart TD
@@ -3205,7 +3219,9 @@ I would also keep content correction and withdrawal within C6. If a published po
 
 ## 3. Revised Content Creation flow
 
-![Diagram 8](diagrams/design-metadata-08.png)
+**Diagram: Revised Content Creation flow**
+
+![Revised Content Creation flow](diagrams/design-metadata-08-revised-content-creation-flow.png)
 
 ```mermaid
 flowchart TD
@@ -3619,7 +3635,9 @@ We should not build a universal orchestration system simply because multiple age
 
 ## 5. Revised Workspace Engineering flow
 
-![Diagram 9](diagrams/design-metadata-09.png)
+**Diagram: Revised Workspace Engineering flow**
+
+![Revised Workspace Engineering flow](diagrams/design-metadata-09-revised-workspace-engineering-flow.png)
 
 ```mermaid
 flowchart TD
