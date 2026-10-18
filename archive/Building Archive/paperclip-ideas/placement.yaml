@@ -1,0 +1,26 @@
+# Parked 2026-10-16 on Rahul's word: work not finished, kept here out of the way. Statuses below are as they stood; nothing here is live unless it says placed.
+# placement.yaml: staged files from the Paperclip review and where each goes live.
+# Plan: chats/2026-10-11-paperclip-review/plan-paperclip-ideas.md
+# Status: staged = built here, not live. Move only when Rahul says "place them".
+files:
+  - file: gates.py
+    live: Work/job-radar/gates.py
+    change: adds EXA_CALLS_PER_DAY (30), use_exa() daily cap on paid Exa calls, record_run() writing runs.jsonl (time with zone, errors and limits apart), Exa line in status(); a damaged ledger.json now closes every gate instead of resetting all caps
+    status: staged
+  - file: leads.py
+    live: Work/job-radar/leads.py
+    change: exa_search() goes through use_exa() and records Exa cost; one runs.jsonl line per real run, also when the run stops early (not dry runs); daily cap notes listed as limits, not errors
+    status: staged
+  - file: radar.py
+    live: Work/job-radar/radar.py
+    change: reserves its 5 Exa calls with use_exa() before the thread pool; skips Exa with a reason in the digest if refused; writes one runs.jsonl line per run, also when the run crashes or is refused by the lock
+    status: staged
+  - file: week-check.md
+    live: .claude/commands/week-check.md
+    change: reads runs.jsonl for runs, new leads, fails and Exa cost
+    status: staged
+  - file: repo--paperclip.md
+    live: Second Brain/study/repo--paperclip.md
+    change: new study note for the Paperclip review
+    status: staged
+note: When placed, Work/job-radar/runs.jsonl is created on the first run; add it to workspace.yaml then. Check that the live files did not change since the copy (2026-10-11 20:05) before placing.

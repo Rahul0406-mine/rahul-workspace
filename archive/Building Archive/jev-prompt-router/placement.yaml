@@ -1,0 +1,30 @@
+# Parked 2026-10-16 on Rahul's word: work not finished, kept here out of the way. Statuses below are as they stood; nothing here is live unless it says placed.
+# placement.yaml: Jev prompt router build files and where each goes live.
+# Plan: chats/2026-10-14-jev-pipeline-build/plan-jev-prompt-router.md
+# Status: staged = built here, not live. Move only when Rahul says "place them".
+files:
+  - file: build_catalog.py
+    live: .claude/jev/build_catalog.py
+    change: new; builds catalog.json from workspace.yaml, git file list, skill and command frontmatter, and catalog-overrides.json
+    status: staged
+  - file: catalog-overrides.json
+    live: .claude/jev/catalog-overrides.json
+    change: new; purpose lines and skill lines written for Jev, kept across rebuilds
+    status: staged, waiting on Rahul's review
+  - file: catalog.json
+    live: .claude/jev/catalog.json
+    change: new; generated, the one file sent to Jev with each prompt (11 skills plus none, 98 files, model tiers)
+    status: staged, waiting on Rahul's review
+  - file: router.py
+    live: .claude/jev/router.py
+    status: not built yet (plan step 3)
+  - file: config.json
+    live: .claude/jev/config.json
+    status: not built yet (plan step 3)
+  - file: jev.ps1
+    live: scripts/jev.ps1
+    status: not built yet (plan step 4)
+  - file: test-set.json
+    live: stays in this folder as the test record
+    status: not built yet (plan step 5)
+note: When placed, add a UserPromptSubmit hook in .claude/settings.json, and entries in workspace.yaml and tools.yaml. The workspace.yaml entry .claude/TOOLS-REGISTRY.md is dead (file gone).

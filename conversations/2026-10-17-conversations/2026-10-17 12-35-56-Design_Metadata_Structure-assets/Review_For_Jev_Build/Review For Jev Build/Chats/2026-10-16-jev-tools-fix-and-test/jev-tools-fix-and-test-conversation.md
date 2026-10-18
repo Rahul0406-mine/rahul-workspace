@@ -99,7 +99,6 @@ Rahul's workspace for getting hired as a GTM Engineer by the end of 2026. Claude
 - jev-router review on 2026-10-23: read `~/.jev-claude.log`, count picks per model, Rahul flags wrong picks; then decide our router's scope (skill and file choice) and whether to keep jev-router.
 - Jev title filter plan (after the router): review and place `Building/paperclip-ideas/`, drop "gtm lead" from the `leads.py` role regex, labelled title set split into tuning and held-out, one Jev Choice question, shadow code in `Building/jev-title-filter/`, two weeks shadow. Steps in `chats/2026-10-13-jev-report-and-title-filter/state.yaml`.
 - First live run of the job search pipeline.
-- Assivo pilot (`Work/playbooks/assivo/`), after the workspace fixes.
 - Company pipeline (`Building/company-pipeline/plan.md`): waits on three answers (scorecard rubric source, video recording tool, Rahul's third case).
 - Grade the remaining 92 starred repos with `/github-review` when Rahul says.
 

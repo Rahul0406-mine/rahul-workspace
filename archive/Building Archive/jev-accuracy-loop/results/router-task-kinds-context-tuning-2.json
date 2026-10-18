@@ -1,0 +1,4922 @@
+{
+ "tool": "router",
+ "variant": "task-kinds-context",
+ "cases": "cases/tuning.json",
+ "run_at": "2026-10-16T13:30:54.415Z",
+ "rows": [
+  {
+   "id": "p01",
+   "pick": "haiku",
+   "confidence": 1,
+   "probabilities": {
+    "claude-haiku-5-5": 1,
+    "claude-sonnet-5-5": 0,
+    "claude-opus-5-5": 0
+   },
+   "ms": 376,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.1,
+      "confidence": 0.96,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.9,
+       "1": 0.1,
+       "2": 0,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 0.23,
+      "confidence": 0.91,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.77,
+       "1": 0.23,
+       "2": 0,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.01,
+      "confidence": 1,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.99,
+       "1": 0.01,
+       "2": 0,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-haiku-5-5",
+      "confidence": 1,
+      "probabilities": {
+       "claude-haiku-5-5": 1,
+       "claude-sonnet-5-5": 0,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1430,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p02",
+   "pick": "haiku",
+   "confidence": 0.85,
+   "probabilities": {
+    "claude-haiku-5-5": 0.9,
+    "claude-sonnet-5-5": 0.09,
+    "claude-opus-5-5": 0.01
+   },
+   "ms": 304,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.9,
+      "confidence": 0.63,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.69,
+       "1": 0.08,
+       "2": 0.04,
+       "3": 0.09,
+       "4": 0.04,
+       "5": 0.04,
+       "6": 0.01,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 2.56,
+      "confidence": 0.23,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.18,
+       "1": 0.25,
+       "2": 0.11,
+       "3": 0.16,
+       "4": 0.07,
+       "5": 0.11,
+       "6": 0.08,
+       "7": 0.02,
+       "8": 0.01,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.74,
+      "confidence": 0.68,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.73,
+       "1": 0.08,
+       "2": 0.03,
+       "3": 0.06,
+       "4": 0.04,
+       "5": 0.05,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-haiku-5-5",
+      "confidence": 0.85,
+      "probabilities": {
+       "claude-haiku-5-5": 0.9,
+       "claude-sonnet-5-5": 0.09,
+       "claude-opus-5-5": 0.01
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1424,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p03",
+   "pick": "haiku",
+   "confidence": 0.49,
+   "probabilities": {
+    "claude-haiku-5-5": 0.66,
+    "claude-sonnet-5-5": 0.34,
+    "claude-opus-5-5": 0
+   },
+   "ms": 293,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.5,
+      "confidence": 0.81,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.53,
+       "1": 0.46,
+       "2": 0.01,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 1.3,
+      "confidence": 0.76,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.18,
+       "1": 0.53,
+       "2": 0.19,
+       "3": 0.07,
+       "4": 0.02,
+       "5": 0.01,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 1.17,
+      "confidence": 0.86,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.11,
+       "1": 0.7,
+       "2": 0.15,
+       "3": 0.03,
+       "4": 0.01,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-haiku-5-5",
+      "confidence": 0.49,
+      "probabilities": {
+       "claude-haiku-5-5": 0.66,
+       "claude-sonnet-5-5": 0.34,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1430,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p04",
+   "pick": "sonnet",
+   "confidence": 0.69,
+   "probabilities": {
+    "claude-haiku-5-5": 0.21,
+    "claude-sonnet-5-5": 0.79,
+    "claude-opus-5-5": 0
+   },
+   "ms": 306,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.91,
+      "confidence": 0.66,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.5,
+       "1": 0.32,
+       "2": 0.07,
+       "3": 0.08,
+       "4": 0.01,
+       "5": 0.01,
+       "6": 0,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 2.57,
+      "confidence": 0.28,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.13,
+       "1": 0.31,
+       "2": 0.13,
+       "3": 0.16,
+       "4": 0.07,
+       "5": 0.09,
+       "6": 0.06,
+       "7": 0.02,
+       "8": 0.02,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.12,
+      "confidence": 0.52,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.05,
+       "1": 0.33,
+       "2": 0.31,
+       "3": 0.17,
+       "4": 0.08,
+       "5": 0.05,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.69,
+      "probabilities": {
+       "claude-haiku-5-5": 0.21,
+       "claude-sonnet-5-5": 0.79,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1425,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p05",
+   "pick": "sonnet",
+   "confidence": 0.97,
+   "probabilities": {
+    "claude-haiku-5-5": 0.02,
+    "claude-sonnet-5-5": 0.98,
+    "claude-opus-5-5": 0
+   },
+   "ms": 279,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 2.05,
+      "confidence": 0.59,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.04,
+       "1": 0.41000000000000003,
+       "2": 0.26,
+       "3": 0.2,
+       "4": 0.04,
+       "5": 0.04,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.62,
+      "confidence": 0.4,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.12,
+       "2": 0.16,
+       "3": 0.24,
+       "4": 0.13,
+       "5": 0.17,
+       "6": 0.11,
+       "7": 0.03,
+       "8": 0.02,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.22,
+      "confidence": 0.69,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.26,
+       "2": 0.44,
+       "3": 0.16,
+       "4": 0.07,
+       "5": 0.05,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.97,
+      "probabilities": {
+       "claude-haiku-5-5": 0.02,
+       "claude-sonnet-5-5": 0.98,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1433,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p06",
+   "pick": "sonnet",
+   "confidence": 0.74,
+   "probabilities": {
+    "claude-haiku-5-5": 0.08,
+    "claude-sonnet-5-5": 0.83,
+    "claude-opus-5-5": 0.09
+   },
+   "ms": 298,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.68,
+      "confidence": 0.38,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.56,
+       "1": 0.06,
+       "2": 0.05,
+       "3": 0.13,
+       "4": 0.05,
+       "5": 0.06,
+       "6": 0.05,
+       "7": 0.03,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.92,
+      "confidence": 0.32,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.06,
+       "2": 0.07,
+       "3": 0.11,
+       "4": 0.09,
+       "5": 0.22,
+       "6": 0.24000000000000002,
+       "7": 0.11,
+       "8": 0.06,
+       "9": 0.03
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 1.58,
+      "confidence": 0.37,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.5,
+       "1": 0.09,
+       "2": 0.09,
+       "3": 0.12,
+       "4": 0.08,
+       "5": 0.1,
+       "6": 0.02,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.74,
+      "probabilities": {
+       "claude-haiku-5-5": 0.08,
+       "claude-sonnet-5-5": 0.83,
+       "claude-opus-5-5": 0.09
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1436,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p07",
+   "pick": "haiku",
+   "confidence": 0.3,
+   "probabilities": {
+    "claude-haiku-5-5": 0.53,
+    "claude-sonnet-5-5": 0.28,
+    "claude-opus-5-5": 0.19
+   },
+   "ms": 297,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.59,
+      "confidence": 0.76,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.78,
+       "1": 0.06,
+       "2": 0.04,
+       "3": 0.06,
+       "4": 0.03,
+       "5": 0.02,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 2.46,
+      "confidence": 0.35,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.11,
+       "1": 0.32,
+       "2": 0.16,
+       "3": 0.13,
+       "4": 0.1,
+       "5": 0.11,
+       "6": 0.06,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 1.26,
+      "confidence": 0.51,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.58,
+       "1": 0.1,
+       "2": 0.07,
+       "3": 0.1,
+       "4": 0.08,
+       "5": 0.06,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-haiku-5-5",
+      "confidence": 0.3,
+      "probabilities": {
+       "claude-haiku-5-5": 0.53,
+       "claude-sonnet-5-5": 0.28,
+       "claude-opus-5-5": 0.19
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1429,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p08",
+   "pick": "sonnet",
+   "confidence": 0.95,
+   "probabilities": {
+    "claude-haiku-5-5": 0.03,
+    "claude-sonnet-5-5": 0.97,
+    "claude-opus-5-5": 0
+   },
+   "ms": 304,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.74,
+      "confidence": 0.88,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.28,
+       "1": 0.7,
+       "2": 0.02,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 0.86,
+      "confidence": 0.78,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.35,
+       "1": 0.51,
+       "2": 0.09,
+       "3": 0.04,
+       "4": 0.01,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 1.84,
+      "confidence": 0.66,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.43,
+       "2": 0.38,
+       "3": 0.11,
+       "4": 0.04,
+       "5": 0.03,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.95,
+      "probabilities": {
+       "claude-haiku-5-5": 0.03,
+       "claude-sonnet-5-5": 0.97,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1446,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p09",
+   "pick": "sonnet",
+   "confidence": 0.88,
+   "probabilities": {
+    "claude-haiku-5-5": 0.08,
+    "claude-sonnet-5-5": 0.92,
+    "claude-opus-5-5": 0
+   },
+   "ms": 282,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.06,
+      "confidence": 0.6,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.42,
+       "1": 0.32,
+       "2": 0.15,
+       "3": 0.08,
+       "4": 0.02,
+       "5": 0.01,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.01,
+      "confidence": 0.34,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.02,
+       "1": 0.08,
+       "2": 0.12,
+       "3": 0.19,
+       "4": 0.16,
+       "5": 0.22,
+       "6": 0.13,
+       "7": 0.05,
+       "8": 0.02,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 3.16,
+      "confidence": 0.4,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.09,
+       "1": 0.12,
+       "2": 0.17,
+       "3": 0.21000000000000002,
+       "4": 0.13,
+       "5": 0.18,
+       "6": 0.08,
+       "7": 0.02,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.88,
+      "probabilities": {
+       "claude-haiku-5-5": 0.08,
+       "claude-sonnet-5-5": 0.92,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1442,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p10",
+   "pick": "sonnet",
+   "confidence": 0.88,
+   "probabilities": {
+    "claude-haiku-5-5": 0.08,
+    "claude-sonnet-5-5": 0.92,
+    "claude-opus-5-5": 0
+   },
+   "ms": 315,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.5,
+      "confidence": 0.6,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.24,
+       "1": 0.32,
+       "2": 0.24,
+       "3": 0.13,
+       "4": 0.03,
+       "5": 0.03,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.69,
+      "confidence": 0.5,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.06,
+       "2": 0.16,
+       "3": 0.26,
+       "4": 0.2,
+       "5": 0.22,
+       "6": 0.08,
+       "7": 0.01,
+       "8": 0.01,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.38,
+      "confidence": 0.45,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.15,
+       "1": 0.2,
+       "2": 0.23,
+       "3": 0.17,
+       "4": 0.09,
+       "5": 0.12,
+       "6": 0.03,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.88,
+      "probabilities": {
+       "claude-haiku-5-5": 0.08,
+       "claude-sonnet-5-5": 0.92,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1444,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p11",
+   "pick": "sonnet",
+   "confidence": 1,
+   "probabilities": {
+    "claude-haiku-5-5": 0,
+    "claude-sonnet-5-5": 1,
+    "claude-opus-5-5": 0
+   },
+   "ms": 316,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.89,
+      "confidence": 0.5,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.22,
+       "1": 0.32,
+       "2": 0.15,
+       "3": 0.13,
+       "4": 0.1,
+       "5": 0.07,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.84,
+      "confidence": 0.67,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.01,
+       "2": 0.03,
+       "3": 0.09,
+       "4": 0.17,
+       "5": 0.42,
+       "6": 0.23,
+       "7": 0.04,
+       "8": 0.01,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.46,
+      "confidence": 0.42,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.16,
+       "1": 0.15,
+       "2": 0.21,
+       "3": 0.19,
+       "4": 0.13,
+       "5": 0.12,
+       "6": 0.03,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 1,
+      "probabilities": {
+       "claude-haiku-5-5": 0,
+       "claude-sonnet-5-5": 1,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1441,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p12",
+   "pick": "opus",
+   "confidence": 0.38,
+   "probabilities": {
+    "claude-haiku-5-5": 0,
+    "claude-sonnet-5-5": 0.41,
+    "claude-opus-5-5": 0.59
+   },
+   "ms": 295,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.3,
+      "confidence": 0.5,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.52,
+       "1": 0.15,
+       "2": 0.09,
+       "3": 0.11,
+       "4": 0.07,
+       "5": 0.05,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 5.07,
+      "confidence": 0.58,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.02,
+       "2": 0.04,
+       "3": 0.08,
+       "4": 0.14,
+       "5": 0.32,
+       "6": 0.28,
+       "7": 0.09,
+       "8": 0.02,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 3.54,
+      "confidence": 0.32,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.07,
+       "1": 0.07,
+       "2": 0.12,
+       "3": 0.2,
+       "4": 0.21,
+       "5": 0.24,
+       "6": 0.08,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-opus-5-5",
+      "confidence": 0.38,
+      "probabilities": {
+       "claude-haiku-5-5": 0,
+       "claude-sonnet-5-5": 0.41,
+       "claude-opus-5-5": 0.59
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1434,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p13",
+   "pick": "sonnet",
+   "confidence": 0.77,
+   "probabilities": {
+    "claude-haiku-5-5": 0.03,
+    "claude-sonnet-5-5": 0.85,
+    "claude-opus-5-5": 0.12
+   },
+   "ms": 298,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 3.29,
+      "confidence": 0.51,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.04,
+       "1": 0.1,
+       "2": 0.17,
+       "3": 0.26,
+       "4": 0.19,
+       "5": 0.18,
+       "6": 0.05,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.79,
+      "confidence": 0.49,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.04,
+       "2": 0.06,
+       "3": 0.11,
+       "4": 0.15,
+       "5": 0.27999999999999997,
+       "6": 0.22999999999999998,
+       "7": 0.08,
+       "8": 0.03,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 3.5,
+      "confidence": 0.33,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.02,
+       "1": 0.08,
+       "2": 0.18,
+       "3": 0.21,
+       "4": 0.2,
+       "5": 0.23,
+       "6": 0.07,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.77,
+      "probabilities": {
+       "claude-haiku-5-5": 0.03,
+       "claude-sonnet-5-5": 0.85,
+       "claude-opus-5-5": 0.12
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1436,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p14",
+   "pick": "sonnet",
+   "confidence": 0.76,
+   "probabilities": {
+    "claude-haiku-5-5": 0.03,
+    "claude-sonnet-5-5": 0.84,
+    "claude-opus-5-5": 0.13
+   },
+   "ms": 291,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.65,
+      "confidence": 0.75,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.68,
+       "1": 0.16,
+       "2": 0.06,
+       "3": 0.06,
+       "4": 0.03,
+       "5": 0.01,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.43,
+      "confidence": 0.32,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.11,
+       "2": 0.2,
+       "3": 0.2,
+       "4": 0.2,
+       "5": 0.18,
+       "6": 0.07,
+       "7": 0.02,
+       "8": 0.01,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.64,
+      "confidence": 0.75,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.68,
+       "1": 0.14,
+       "2": 0.08,
+       "3": 0.05,
+       "4": 0.03,
+       "5": 0.01,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.76,
+      "probabilities": {
+       "claude-haiku-5-5": 0.03,
+       "claude-sonnet-5-5": 0.84,
+       "claude-opus-5-5": 0.13
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1450,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p15",
+   "pick": "opus",
+   "confidence": 0.58,
+   "probabilities": {
+    "claude-haiku-5-5": 0.02,
+    "claude-sonnet-5-5": 0.26,
+    "claude-opus-5-5": 0.72
+   },
+   "ms": 284,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 3.5,
+      "confidence": 0.19,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.19,
+       "1": 0.05,
+       "2": 0.05,
+       "3": 0.17,
+       "4": 0.13,
+       "5": 0.23,
+       "6": 0.13,
+       "7": 0.04,
+       "8": 0,
+       "9": 0.01
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 5.33,
+      "confidence": 0.58,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.02,
+       "2": 0.02,
+       "3": 0.06,
+       "4": 0.1,
+       "5": 0.29,
+       "6": 0.34,
+       "7": 0.15,
+       "8": 0.01,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 3.64,
+      "confidence": 0.38,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.03,
+       "1": 0.05,
+       "2": 0.15,
+       "3": 0.22,
+       "4": 0.23,
+       "5": 0.25,
+       "6": 0.06,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-opus-5-5",
+      "confidence": 0.58,
+      "probabilities": {
+       "claude-haiku-5-5": 0.02,
+       "claude-sonnet-5-5": 0.26,
+       "claude-opus-5-5": 0.72
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1443,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p16",
+   "pick": "sonnet",
+   "confidence": 0.76,
+   "probabilities": {
+    "claude-haiku-5-5": 0.01,
+    "claude-sonnet-5-5": 0.84,
+    "claude-opus-5-5": 0.15
+   },
+   "ms": 303,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 3.43,
+      "confidence": 0.65,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.03,
+       "2": 0.18,
+       "3": 0.34,
+       "4": 0.28,
+       "5": 0.16,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.11,
+      "confidence": 0.54,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.03,
+       "2": 0.08,
+       "3": 0.2,
+       "4": 0.27,
+       "5": 0.3,
+       "6": 0.11,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 4.06,
+      "confidence": 0.49,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.02,
+       "1": 0.04,
+       "2": 0.09,
+       "3": 0.18,
+       "4": 0.22,
+       "5": 0.31,
+       "6": 0.12,
+       "7": 0.02,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.76,
+      "probabilities": {
+       "claude-haiku-5-5": 0.01,
+       "claude-sonnet-5-5": 0.84,
+       "claude-opus-5-5": 0.15
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1480,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p17",
+   "pick": "sonnet",
+   "confidence": 0.77,
+   "probabilities": {
+    "claude-haiku-5-5": 0.01,
+    "claude-sonnet-5-5": 0.85,
+    "claude-opus-5-5": 0.14
+   },
+   "ms": 306,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 2.89,
+      "confidence": 0.73,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.04,
+       "2": 0.32,
+       "3": 0.4,
+       "4": 0.2,
+       "5": 0.04,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.07,
+      "confidence": 0.65,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.02,
+       "2": 0.06,
+       "3": 0.23,
+       "4": 0.31,
+       "5": 0.31,
+       "6": 0.06,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.44,
+      "confidence": 0.52,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.13,
+       "1": 0.13,
+       "2": 0.27,
+       "3": 0.23,
+       "4": 0.14,
+       "5": 0.09,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.77,
+      "probabilities": {
+       "claude-haiku-5-5": 0.01,
+       "claude-sonnet-5-5": 0.85,
+       "claude-opus-5-5": 0.14
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1478,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p18",
+   "pick": "sonnet",
+   "confidence": 0.77,
+   "probabilities": {
+    "claude-haiku-5-5": 0.01,
+    "claude-sonnet-5-5": 0.85,
+    "claude-opus-5-5": 0.14
+   },
+   "ms": 287,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.59,
+      "confidence": 0.77,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.73,
+       "1": 0.12,
+       "2": 0.06,
+       "3": 0.04,
+       "4": 0.03,
+       "5": 0.02,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.47,
+      "confidence": 0.5,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.03,
+       "2": 0.07,
+       "3": 0.15,
+       "4": 0.21,
+       "5": 0.28,
+       "6": 0.17,
+       "7": 0.05,
+       "8": 0.02,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.76,
+      "confidence": 0.71,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.68,
+       "1": 0.1,
+       "2": 0.07,
+       "3": 0.1,
+       "4": 0.02,
+       "5": 0.02,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.77,
+      "probabilities": {
+       "claude-haiku-5-5": 0.01,
+       "claude-sonnet-5-5": 0.85,
+       "claude-opus-5-5": 0.14
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1476,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p19",
+   "pick": "sonnet",
+   "confidence": 0.61,
+   "probabilities": {
+    "claude-haiku-5-5": 0.03,
+    "claude-sonnet-5-5": 0.74,
+    "claude-opus-5-5": 0.23
+   },
+   "ms": 316,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.53,
+      "confidence": 0.78,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.71,
+       "1": 0.15,
+       "2": 0.06,
+       "3": 0.05,
+       "4": 0.02,
+       "5": 0.01,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 5.17,
+      "confidence": 0.41,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.03,
+       "2": 0.05,
+       "3": 0.09,
+       "4": 0.16,
+       "5": 0.22999999999999998,
+       "6": 0.19999999999999998,
+       "7": 0.11,
+       "8": 0.09,
+       "9": 0.03
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 1.45,
+      "confidence": 0.45,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.44,
+       "1": 0.18000000000000002,
+       "2": 0.13,
+       "3": 0.13,
+       "4": 0.06,
+       "5": 0.05,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.61,
+      "probabilities": {
+       "claude-haiku-5-5": 0.03,
+       "claude-sonnet-5-5": 0.74,
+       "claude-opus-5-5": 0.23
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1464,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p20",
+   "pick": "sonnet",
+   "confidence": 0.67,
+   "probabilities": {
+    "claude-haiku-5-5": 0.22,
+    "claude-sonnet-5-5": 0.78,
+    "claude-opus-5-5": 0
+   },
+   "ms": 310,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.43,
+      "confidence": 0.78,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.08,
+       "1": 0.63,
+       "2": 0.17,
+       "3": 0.08,
+       "4": 0.02,
+       "5": 0.02,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 2.07,
+      "confidence": 0.54,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.05,
+       "1": 0.36,
+       "2": 0.29,
+       "3": 0.15,
+       "4": 0.09,
+       "5": 0.05,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 3.2,
+      "confidence": 0.44,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.1,
+       "2": 0.27,
+       "3": 0.2,
+       "4": 0.22,
+       "5": 0.18,
+       "6": 0.03,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.67,
+      "probabilities": {
+       "claude-haiku-5-5": 0.22,
+       "claude-sonnet-5-5": 0.78,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1428,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p21",
+   "pick": "sonnet",
+   "confidence": 0.7,
+   "probabilities": {
+    "claude-haiku-5-5": 0.01,
+    "claude-sonnet-5-5": 0.8,
+    "claude-opus-5-5": 0.19
+   },
+   "ms": 309,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.35,
+      "confidence": 0.87,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.82,
+       "1": 0.1,
+       "2": 0.04,
+       "3": 0.02,
+       "4": 0.02,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.55,
+      "confidence": 0.58,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.04,
+       "2": 0.17,
+       "3": 0.27,
+       "4": 0.27,
+       "5": 0.2,
+       "6": 0.04,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.41,
+      "confidence": 0.84,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.76,
+       "1": 0.14,
+       "2": 0.05,
+       "3": 0.04,
+       "4": 0.01,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.7,
+      "probabilities": {
+       "claude-haiku-5-5": 0.01,
+       "claude-sonnet-5-5": 0.8,
+       "claude-opus-5-5": 0.19
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1431,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p22",
+   "pick": "sonnet",
+   "confidence": 0.38,
+   "probabilities": {
+    "claude-haiku-5-5": 0.01,
+    "claude-sonnet-5-5": 0.59,
+    "claude-opus-5-5": 0.4
+   },
+   "ms": 305,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.74,
+      "confidence": 0.69,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.7,
+       "1": 0.1,
+       "2": 0.06,
+       "3": 0.05,
+       "4": 0.05,
+       "5": 0.03,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.41,
+      "confidence": 0.68,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0,
+       "2": 0.03,
+       "3": 0.14,
+       "4": 0.32,
+       "5": 0.41,
+       "6": 0.1,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.5,
+      "confidence": 0.82,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.8,
+       "1": 0.08,
+       "2": 0.05,
+       "3": 0.03,
+       "4": 0.03,
+       "5": 0.01,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.38,
+      "probabilities": {
+       "claude-haiku-5-5": 0.01,
+       "claude-sonnet-5-5": 0.59,
+       "claude-opus-5-5": 0.4
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1437,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p23",
+   "pick": "sonnet",
+   "confidence": 0.67,
+   "probabilities": {
+    "claude-haiku-5-5": 0.18,
+    "claude-sonnet-5-5": 0.78,
+    "claude-opus-5-5": 0.04
+   },
+   "ms": 296,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.24,
+      "confidence": 0.51,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.59,
+       "1": 0.09,
+       "2": 0.06,
+       "3": 0.12,
+       "4": 0.06,
+       "5": 0.06,
+       "6": 0.02,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.98,
+      "confidence": 0.24,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.05,
+       "1": 0.12,
+       "2": 0.11,
+       "3": 0.14,
+       "4": 0.12,
+       "5": 0.21000000000000002,
+       "6": 0.13,
+       "7": 0.06,
+       "8": 0.04,
+       "9": 0.02
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.29,
+      "confidence": 0.12,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.29000000000000004,
+       "1": 0.16,
+       "2": 0.13,
+       "3": 0.13,
+       "4": 0.13,
+       "5": 0.11,
+       "6": 0.04,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.67,
+      "probabilities": {
+       "claude-haiku-5-5": 0.18,
+       "claude-sonnet-5-5": 0.78,
+       "claude-opus-5-5": 0.04
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1439,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "p24",
+   "pick": "sonnet",
+   "confidence": 0.79,
+   "probabilities": {
+    "claude-haiku-5-5": 0.01,
+    "claude-sonnet-5-5": 0.86,
+    "claude-opus-5-5": 0.13
+   },
+   "ms": 290,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.14,
+      "confidence": 0.94,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.91,
+       "1": 0.06,
+       "2": 0.01,
+       "3": 0.01,
+       "4": 0.01,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.52,
+      "confidence": 0.62,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.03,
+       "2": 0.16,
+       "3": 0.3,
+       "4": 0.3,
+       "5": 0.19,
+       "6": 0.02,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.28,
+      "confidence": 0.88,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.83,
+       "1": 0.1,
+       "2": 0.03,
+       "3": 0.03,
+       "4": 0.01,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.79,
+      "probabilities": {
+       "claude-haiku-5-5": 0.01,
+       "claude-sonnet-5-5": 0.86,
+       "claude-opus-5-5": 0.13
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1433,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h003",
+   "pick": "haiku",
+   "confidence": 1,
+   "probabilities": {
+    "claude-haiku-5-5": 1,
+    "claude-sonnet-5-5": 0,
+    "claude-opus-5-5": 0
+   },
+   "ms": 281,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.12,
+      "confidence": 0.96,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.89,
+       "1": 0.11,
+       "2": 0,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 0.08,
+      "confidence": 0.98,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.9400000000000001,
+       "1": 0.06,
+       "2": 0,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.02,
+      "confidence": 0.99,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.98,
+       "1": 0.02,
+       "2": 0,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-haiku-5-5",
+      "confidence": 1,
+      "probabilities": {
+       "claude-haiku-5-5": 1,
+       "claude-sonnet-5-5": 0,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1421,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h012",
+   "pick": "opus",
+   "confidence": 0.79,
+   "probabilities": {
+    "claude-haiku-5-5": 0.01,
+    "claude-sonnet-5-5": 0.13,
+    "claude-opus-5-5": 0.86
+   },
+   "ms": 326,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 6.23,
+      "confidence": 0.74,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0,
+       "2": 0,
+       "3": 0.01,
+       "4": 0.02,
+       "5": 0.12,
+       "6": 0.45,
+       "7": 0.36,
+       "8": 0.03,
+       "9": 0.01
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 5.84,
+      "confidence": 0.76,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0,
+       "2": 0,
+       "3": 0.01,
+       "4": 0.04,
+       "5": 0.26,
+       "6": 0.49,
+       "7": 0.18,
+       "8": 0.02,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.79,
+      "confidence": 0.69,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.81,
+       "1": 0.03,
+       "2": 0.02,
+       "3": 0.02,
+       "4": 0.02,
+       "5": 0.05,
+       "6": 0.04,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-opus-5-5",
+      "confidence": 0.79,
+      "probabilities": {
+       "claude-haiku-5-5": 0.01,
+       "claude-sonnet-5-5": 0.13,
+       "claude-opus-5-5": 0.86
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1446,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h014",
+   "pick": "opus",
+   "confidence": 0.43,
+   "probabilities": {
+    "claude-haiku-5-5": 0.04,
+    "claude-sonnet-5-5": 0.34,
+    "claude-opus-5-5": 0.62
+   },
+   "ms": 290,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.01,
+      "confidence": 0.62,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.66,
+       "1": 0.09,
+       "2": 0.05,
+       "3": 0.1,
+       "4": 0.05,
+       "5": 0.04,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.85,
+      "confidence": 0.24,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.05,
+       "1": 0.13,
+       "2": 0.11,
+       "3": 0.15,
+       "4": 0.12,
+       "5": 0.2,
+       "6": 0.15,
+       "7": 0.06,
+       "8": 0.02,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.32,
+      "confidence": 0.08,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.26,
+       "1": 0.18,
+       "2": 0.13,
+       "3": 0.14,
+       "4": 0.09,
+       "5": 0.14,
+       "6": 0.05,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-opus-5-5",
+      "confidence": 0.43,
+      "probabilities": {
+       "claude-haiku-5-5": 0.04,
+       "claude-sonnet-5-5": 0.34,
+       "claude-opus-5-5": 0.62
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1465,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h020",
+   "pick": "opus",
+   "confidence": 0.94,
+   "probabilities": {
+    "claude-haiku-5-5": 0,
+    "claude-sonnet-5-5": 0.04,
+    "claude-opus-5-5": 0.96
+   },
+   "ms": 303,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.73,
+      "confidence": 0.32,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.57,
+       "1": 0.07,
+       "2": 0.05,
+       "3": 0.07,
+       "4": 0.05,
+       "5": 0.08,
+       "6": 0.07,
+       "7": 0.03,
+       "8": 0,
+       "9": 0.01
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 6.27,
+      "confidence": 0.76,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 0.01,
+       "5": 0.13,
+       "6": 0.46,
+       "7": 0.36,
+       "8": 0.03,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.11,
+      "confidence": 0.18,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.37,
+       "1": 0.11,
+       "2": 0.12,
+       "3": 0.13,
+       "4": 0.1,
+       "5": 0.11,
+       "6": 0.05,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-opus-5-5",
+      "confidence": 0.94,
+      "probabilities": {
+       "claude-haiku-5-5": 0,
+       "claude-sonnet-5-5": 0.04,
+       "claude-opus-5-5": 0.96
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1726,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h029",
+   "pick": "sonnet",
+   "confidence": 0.43,
+   "probabilities": {
+    "claude-haiku-5-5": 0.37,
+    "claude-sonnet-5-5": 0.62,
+    "claude-opus-5-5": 0.01
+   },
+   "ms": 289,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.68,
+      "confidence": 0.69,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.06,
+       "1": 0.49,
+       "2": 0.23,
+       "3": 0.19,
+       "4": 0.02,
+       "5": 0.01,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 2.64,
+      "confidence": 0.28,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.08,
+       "1": 0.27,
+       "2": 0.16,
+       "3": 0.23,
+       "4": 0.08,
+       "5": 0.1,
+       "6": 0.05,
+       "7": 0.01,
+       "8": 0.01,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 1.93,
+      "confidence": 0.55,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.09,
+       "1": 0.32,
+       "2": 0.31,
+       "3": 0.17,
+       "4": 0.06,
+       "5": 0.04,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.43,
+      "probabilities": {
+       "claude-haiku-5-5": 0.37,
+       "claude-sonnet-5-5": 0.62,
+       "claude-opus-5-5": 0.01
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1428,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h036",
+   "pick": "opus",
+   "confidence": 0.56,
+   "probabilities": {
+    "claude-haiku-5-5": 0,
+    "claude-sonnet-5-5": 0.29,
+    "claude-opus-5-5": 0.71
+   },
+   "ms": 299,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 3.85,
+      "confidence": 0.6,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.02,
+       "1": 0.03,
+       "2": 0.1,
+       "3": 0.2,
+       "4": 0.29,
+       "5": 0.29,
+       "6": 0.06,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 5.86,
+      "confidence": 0.76,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0,
+       "2": 0,
+       "3": 0.01,
+       "4": 0.03,
+       "5": 0.28,
+       "6": 0.48,
+       "7": 0.18,
+       "8": 0.02,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 4.43,
+      "confidence": 0.57,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.03,
+       "2": 0.07,
+       "3": 0.13,
+       "4": 0.18,
+       "5": 0.36,
+       "6": 0.19,
+       "7": 0.03,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-opus-5-5",
+      "confidence": 0.56,
+      "probabilities": {
+       "claude-haiku-5-5": 0,
+       "claude-sonnet-5-5": 0.29,
+       "claude-opus-5-5": 0.71
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1481,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h047",
+   "pick": "sonnet",
+   "confidence": 0.79,
+   "probabilities": {
+    "claude-haiku-5-5": 0.11,
+    "claude-sonnet-5-5": 0.86,
+    "claude-opus-5-5": 0.03
+   },
+   "ms": 289,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 2.28,
+      "confidence": 0.41,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.19,
+       "1": 0.18,
+       "2": 0.17,
+       "3": 0.22,
+       "4": 0.12,
+       "5": 0.1,
+       "6": 0.02,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.09,
+      "confidence": 0.5,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.03,
+       "1": 0.15,
+       "2": 0.2,
+       "3": 0.25,
+       "4": 0.16,
+       "5": 0.15,
+       "6": 0.05,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 1.97,
+      "confidence": 0.22,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.29,
+       "1": 0.19,
+       "2": 0.16,
+       "3": 0.15,
+       "4": 0.09,
+       "5": 0.09,
+       "6": 0.03,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.79,
+      "probabilities": {
+       "claude-haiku-5-5": 0.11,
+       "claude-sonnet-5-5": 0.86,
+       "claude-opus-5-5": 0.03
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1452,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h057",
+   "pick": "opus",
+   "confidence": 0.64,
+   "probabilities": {
+    "claude-haiku-5-5": 0,
+    "claude-sonnet-5-5": 0.24,
+    "claude-opus-5-5": 0.76
+   },
+   "ms": 345,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 4.2,
+      "confidence": 0.37,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.1,
+       "1": 0.04,
+       "2": 0.05,
+       "3": 0.13,
+       "4": 0.11,
+       "5": 0.27,
+       "6": 0.22,
+       "7": 0.07,
+       "8": 0.01,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 6.18,
+      "confidence": 0.77,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 0.02,
+       "5": 0.15,
+       "6": 0.5,
+       "7": 0.29,
+       "8": 0.03,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 4.2,
+      "confidence": 0.42,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.06,
+       "1": 0.05,
+       "2": 0.07,
+       "3": 0.13,
+       "4": 0.15,
+       "5": 0.28,
+       "6": 0.2,
+       "7": 0.05,
+       "8": 0.01,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-opus-5-5",
+      "confidence": 0.64,
+      "probabilities": {
+       "claude-haiku-5-5": 0,
+       "claude-sonnet-5-5": 0.24,
+       "claude-opus-5-5": 0.76
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1887,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h063",
+   "pick": "sonnet",
+   "confidence": 0.95,
+   "probabilities": {
+    "claude-haiku-5-5": 0.02,
+    "claude-sonnet-5-5": 0.97,
+    "claude-opus-5-5": 0.01
+   },
+   "ms": 330,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.09,
+      "confidence": 0.76,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.27,
+       "1": 0.48,
+       "2": 0.18,
+       "3": 0.05,
+       "4": 0.02,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.94,
+      "confidence": 0.33,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.08,
+       "2": 0.17,
+       "3": 0.15,
+       "4": 0.16,
+       "5": 0.21,
+       "6": 0.15,
+       "7": 0.04,
+       "8": 0.02,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.35,
+      "confidence": 0.68,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.02,
+       "1": 0.2,
+       "2": 0.42,
+       "3": 0.21,
+       "4": 0.1,
+       "5": 0.05,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.95,
+      "probabilities": {
+       "claude-haiku-5-5": 0.02,
+       "claude-sonnet-5-5": 0.97,
+       "claude-opus-5-5": 0.01
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1450,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h084",
+   "pick": "sonnet",
+   "confidence": 0.76,
+   "probabilities": {
+    "claude-haiku-5-5": 0.15,
+    "claude-sonnet-5-5": 0.84,
+    "claude-opus-5-5": 0.01
+   },
+   "ms": 312,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.07,
+      "confidence": 0.75,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.28,
+       "1": 0.47,
+       "2": 0.18,
+       "3": 0.05,
+       "4": 0.02,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 2.92,
+      "confidence": 0.46,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.03,
+       "1": 0.19,
+       "2": 0.24000000000000002,
+       "3": 0.22,
+       "4": 0.14,
+       "5": 0.13,
+       "6": 0.04,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.5,
+      "confidence": 0.54,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.05,
+       "1": 0.22,
+       "2": 0.28,
+       "3": 0.21,
+       "4": 0.12,
+       "5": 0.1,
+       "6": 0.02,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.76,
+      "probabilities": {
+       "claude-haiku-5-5": 0.15,
+       "claude-sonnet-5-5": 0.84,
+       "claude-opus-5-5": 0.01
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1460,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h089",
+   "pick": "sonnet",
+   "confidence": 0.86,
+   "probabilities": {
+    "claude-haiku-5-5": 0.06,
+    "claude-sonnet-5-5": 0.91,
+    "claude-opus-5-5": 0.03
+   },
+   "ms": 310,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.52,
+      "confidence": 0.41,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.53,
+       "1": 0.11,
+       "2": 0.06,
+       "3": 0.13,
+       "4": 0.06,
+       "5": 0.06,
+       "6": 0.04,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.39,
+      "confidence": 0.07,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.07,
+       "1": 0.11,
+       "2": 0.08,
+       "3": 0.11,
+       "4": 0.09,
+       "5": 0.16,
+       "6": 0.18,
+       "7": 0.09,
+       "8": 0.06,
+       "9": 0.05
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.6,
+      "confidence": 0,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.28,
+       "1": 0.09,
+       "2": 0.1,
+       "3": 0.17,
+       "4": 0.11,
+       "5": 0.16,
+       "6": 0.07,
+       "7": 0.02,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.86,
+      "probabilities": {
+       "claude-haiku-5-5": 0.06,
+       "claude-sonnet-5-5": 0.91,
+       "claude-opus-5-5": 0.03
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1440,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h090",
+   "pick": "opus",
+   "confidence": 0.41,
+   "probabilities": {
+    "claude-haiku-5-5": 0.01,
+    "claude-sonnet-5-5": 0.38,
+    "claude-opus-5-5": 0.61
+   },
+   "ms": 292,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.39,
+      "confidence": 0.44,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.5,
+       "1": 0.16,
+       "2": 0.09,
+       "3": 0.08,
+       "4": 0.07,
+       "5": 0.07,
+       "6": 0.02,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 4.95,
+      "confidence": 0.52,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0,
+       "1": 0.03,
+       "2": 0.06,
+       "3": 0.09,
+       "4": 0.13,
+       "5": 0.27999999999999997,
+       "6": 0.27,
+       "7": 0.11,
+       "8": 0.02,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.91,
+      "confidence": 0.64,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.65,
+       "1": 0.12,
+       "2": 0.07,
+       "3": 0.05,
+       "4": 0.06,
+       "5": 0.04,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-opus-5-5",
+      "confidence": 0.41,
+      "probabilities": {
+       "claude-haiku-5-5": 0.01,
+       "claude-sonnet-5-5": 0.38,
+       "claude-opus-5-5": 0.61
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1482,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h101",
+   "pick": "haiku",
+   "confidence": 0.34,
+   "probabilities": {
+    "claude-haiku-5-5": 0.56,
+    "claude-sonnet-5-5": 0.41,
+    "claude-opus-5-5": 0.03
+   },
+   "ms": 337,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 2.31,
+      "confidence": 0.07,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.39,
+       "1": 0.16,
+       "2": 0.06,
+       "3": 0.08,
+       "4": 0.05,
+       "5": 0.09,
+       "6": 0.09,
+       "7": 0.05,
+       "8": 0.01,
+       "9": 0.02
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.18,
+      "confidence": 0.08,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.05,
+       "1": 0.22999999999999998,
+       "2": 0.18,
+       "3": 0.15,
+       "4": 0.1,
+       "5": 0.13,
+       "6": 0.08,
+       "7": 0.03,
+       "8": 0.03,
+       "9": 0.02
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 5.06,
+      "confidence": 0.25,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.06,
+       "1": 0.06,
+       "2": 0.06,
+       "3": 0.07,
+       "4": 0.07,
+       "5": 0.16999999999999998,
+       "6": 0.22999999999999998,
+       "7": 0.16,
+       "8": 0.07,
+       "9": 0.05
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-haiku-5-5",
+      "confidence": 0.34,
+      "probabilities": {
+       "claude-haiku-5-5": 0.56,
+       "claude-sonnet-5-5": 0.41,
+       "claude-opus-5-5": 0.03
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1444,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h107",
+   "pick": "haiku",
+   "confidence": 0.67,
+   "probabilities": {
+    "claude-haiku-5-5": 0.78,
+    "claude-sonnet-5-5": 0.21,
+    "claude-opus-5-5": 0.01
+   },
+   "ms": 296,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.2,
+      "confidence": 0.92,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.87,
+       "1": 0.09,
+       "2": 0.02,
+       "3": 0.01,
+       "4": 0.01,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 2.03,
+      "confidence": 0.47,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.16,
+       "1": 0.31,
+       "2": 0.18,
+       "3": 0.18,
+       "4": 0.08,
+       "5": 0.07,
+       "6": 0.02,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.42,
+      "confidence": 0.83,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.69,
+       "1": 0.23,
+       "2": 0.05,
+       "3": 0.02,
+       "4": 0.01,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-haiku-5-5",
+      "confidence": 0.67,
+      "probabilities": {
+       "claude-haiku-5-5": 0.78,
+       "claude-sonnet-5-5": 0.21,
+       "claude-opus-5-5": 0.01
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1427,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h145",
+   "pick": "haiku",
+   "confidence": 0.38,
+   "probabilities": {
+    "claude-haiku-5-5": 0.59,
+    "claude-sonnet-5-5": 0.39,
+    "claude-opus-5-5": 0.02
+   },
+   "ms": 280,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.18,
+      "confidence": 0.52,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.5,
+       "1": 0.24,
+       "2": 0.06,
+       "3": 0.1,
+       "4": 0.03,
+       "5": 0.03,
+       "6": 0.02,
+       "7": 0.01,
+       "8": 0,
+       "9": 0.01
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.02,
+      "confidence": 0,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.21,
+       "1": 0.2,
+       "2": 0.08,
+       "3": 0.13,
+       "4": 0.06,
+       "5": 0.1,
+       "6": 0.1,
+       "7": 0.03,
+       "8": 0.06,
+       "9": 0.03
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 2.04,
+      "confidence": 0.44,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.18,
+       "1": 0.31,
+       "2": 0.18,
+       "3": 0.12,
+       "4": 0.08,
+       "5": 0.09,
+       "6": 0.03,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-haiku-5-5",
+      "confidence": 0.38,
+      "probabilities": {
+       "claude-haiku-5-5": 0.59,
+       "claude-sonnet-5-5": 0.39,
+       "claude-opus-5-5": 0.02
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1421,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h175",
+   "pick": "sonnet",
+   "confidence": 0.09,
+   "probabilities": {
+    "claude-haiku-5-5": 0.3,
+    "claude-sonnet-5-5": 0.39,
+    "claude-opus-5-5": 0.31
+   },
+   "ms": 346,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.42,
+      "confidence": 0.46,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.59,
+       "1": 0.08,
+       "2": 0.05,
+       "3": 0.11,
+       "4": 0.05,
+       "5": 0.08,
+       "6": 0.03,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.25,
+      "confidence": 0.06,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.07,
+       "1": 0.21,
+       "2": 0.14,
+       "3": 0.16,
+       "4": 0.11,
+       "5": 0.15,
+       "6": 0.1,
+       "7": 0.04,
+       "8": 0.01,
+       "9": 0.01
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 1.55,
+      "confidence": 0.36,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.5,
+       "1": 0.1,
+       "2": 0.09,
+       "3": 0.09,
+       "4": 0.09,
+       "5": 0.09,
+       "6": 0.03,
+       "7": 0.01,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.09,
+      "probabilities": {
+       "claude-haiku-5-5": 0.3,
+       "claude-sonnet-5-5": 0.39,
+       "claude-opus-5-5": 0.31
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1449,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h183",
+   "pick": "sonnet",
+   "confidence": 0.94,
+   "probabilities": {
+    "claude-haiku-5-5": 0.04,
+    "claude-sonnet-5-5": 0.96,
+    "claude-opus-5-5": 0
+   },
+   "ms": 290,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 1.81,
+      "confidence": 0.62,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.08,
+       "1": 0.38,
+       "2": 0.29,
+       "3": 0.18,
+       "4": 0.05,
+       "5": 0.02,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 3.55,
+      "confidence": 0.45,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.01,
+       "1": 0.11,
+       "2": 0.17,
+       "3": 0.24000000000000002,
+       "4": 0.15,
+       "5": 0.2,
+       "6": 0.09,
+       "7": 0.02,
+       "8": 0.01,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 1.59,
+      "confidence": 0.39,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.34,
+       "1": 0.23,
+       "2": 0.16,
+       "3": 0.13,
+       "4": 0.07,
+       "5": 0.05,
+       "6": 0.01,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-sonnet-5-5",
+      "confidence": 0.94,
+      "probabilities": {
+       "claude-haiku-5-5": 0.04,
+       "claude-sonnet-5-5": 0.96,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1464,
+     "output_tokens": 114
+    }
+   }
+  },
+  {
+   "id": "h212",
+   "pick": "haiku",
+   "confidence": 1,
+   "probabilities": {
+    "claude-haiku-5-5": 1,
+    "claude-sonnet-5-5": 0,
+    "claude-opus-5-5": 0
+   },
+   "ms": 284,
+   "raw": {
+    "model": "jev-1.13.0",
+    "answers": {
+     "task_complexity": {
+      "type": "score",
+      "score": 0.08,
+      "confidence": 0.97,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.93,
+       "1": 0.07,
+       "2": 0,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "reasoning_required": {
+      "type": "score",
+      "score": 0.24,
+      "confidence": 0.91,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.81,
+       "1": 0.17,
+       "2": 0.01,
+       "3": 0.01,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "tool_complexity": {
+      "type": "score",
+      "score": 0.01,
+      "confidence": 1,
+      "legend": {
+       "0": "None",
+       "1": "Very low",
+       "2": "Low",
+       "3": "Some",
+       "4": "Moderate",
+       "5": "Moderate to high",
+       "6": "High",
+       "7": "Very high",
+       "8": "Severe",
+       "9": "Extreme"
+      },
+      "probabilities": {
+       "0": 0.99,
+       "1": 0.01,
+       "2": 0,
+       "3": 0,
+       "4": 0,
+       "5": 0,
+       "6": 0,
+       "7": 0,
+       "8": 0,
+       "9": 0
+      }
+     },
+     "model": {
+      "type": "choice",
+      "choice": "claude-haiku-5-5",
+      "confidence": 1,
+      "probabilities": {
+       "claude-haiku-5-5": 1,
+       "claude-sonnet-5-5": 0,
+       "claude-opus-5-5": 0
+      }
+     }
+    },
+    "usage": {
+     "input_tokens": 1432,
+     "output_tokens": 114
+    }
+   }
+  }
+ ]
+}

@@ -31,4 +31,4 @@ Weekly review for this workspace. Named `/week-check` on purpose so it never col
 
 **Next**: top 3 actions, ranked by goal-alignment x urgency x dependency.
 
-Any FAIL or UNKNOWN goes into the Open Items section of `HANDOFF.md`.
+Any FAIL or UNKNOWN goes into `HANDOFF.md` under "Where each project is", as a blocker of the project it belongs to (or under Workspace).

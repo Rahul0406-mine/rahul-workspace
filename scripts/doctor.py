@@ -26,6 +26,7 @@ def find_root() -> Path:
 ROOT = find_root()
 VENV_PY = ROOT / ".venv-jobtools" / "Scripts" / "python.exe"
 GH_FALLBACK = Path(r"C:\Program Files\GitHub CLI\gh.exe")
+ES_PACKAGES = Path(os.environ.get("LOCALAPPDATA", "")) / "Microsoft" / "WinGet" / "Packages"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 
 
@@ -64,6 +65,16 @@ def check_gh():
     if code == 0:
         return "ok", f"{version}, logged in", ""
     return "warn", f"{version}, not logged in (public repos still work)", "Rahul runs: ! gh auth login"
+
+
+def check_everything():
+    exe = shutil.which("es") or next((str(p) for p in ES_PACKAGES.glob("voidtools.Everything.Cli_*/es.exe")), None)
+    if not exe:
+        return "off", "es not installed", "winget install --id voidtools.Everything -e; winget install --id voidtools.Everything.Cli -e"
+    code, out = run([exe, "-get-everything-version"], timeout=15)
+    if code != 0:
+        return "warn", first_line(out) or "Everything not answering", r'Start Everything: "C:\Program Files\Everything\Everything.exe" -startup'
+    return "ok", f"Everything {out}", ""
 
 
 def check_ytdlp():
@@ -134,7 +145,7 @@ def check_mcps():
 
 def main():
     rows = []
-    for name, fn in [("opencli", check_opencli), ("gh", check_gh), ("yt-dlp", check_ytdlp),
+    for name, fn in [("opencli", check_opencli), ("gh", check_gh), ("everything", check_everything), ("yt-dlp", check_ytdlp),
                      ("feedparser", check_feedparser), ("jina", check_jina), ("venv", check_venv)]:
         rows.append((name, *fn()))
     rows.extend(check_mcps())

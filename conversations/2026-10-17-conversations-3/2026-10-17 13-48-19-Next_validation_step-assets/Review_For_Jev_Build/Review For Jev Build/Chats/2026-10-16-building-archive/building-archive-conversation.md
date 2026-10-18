@@ -1404,7 +1404,6 @@ Records lock taken by this chat at 2026-10-16T21:37:20. Re-read HANDOFF.md and a
 43	- jev-router review on 2026-10-23: read `~/.jev-claude.log`, count picks per model, Rahul flags wrong picks; then decide our router's scope (skill and file choice) and whether to keep jev-router.
 44	- Jev title filter plan (after the router): review and place `Building/paperclip-ideas/`, drop "gtm lead" from the `leads.py` role regex, labelled title set split into tuning and held-out, one Jev Choice question, shadow code in `Building/jev-title-filter/`, two weeks shadow. Steps in `chats/2026-10-13-jev-report-and-title-filter/state.yaml`.
 45	- First live run of the job search pipeline.
-46	- Assivo pilot (`Work/playbooks/assivo/`), after the workspace fixes.
 47	- Company pipeline (`Building/company-pipeline/plan.md`): waits on three answers (scorecard rubric source, video recording tool, Rahul's third case).
 48	- Grade the remaining 92 starred repos with `/github-review` when Rahul says.
 49	

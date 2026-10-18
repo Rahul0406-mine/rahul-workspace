@@ -91,7 +91,6 @@ $paths = @(
  "Chats",
  "chats",
  "Work\posts\de-slop-log.md",
- "Work\playbooks\assivo",
  "Building\jev-shadow-trial",
  "Building\jev-shadow-trial\foreman_logged.py",
  "scripts\doctor.py"
@@ -240,7 +239,6 @@ $paths = @(
  "Chats",
  "chats",
  "Work\posts\de-slop-log.md",
- "Work\playbooks\assivo",
  "Building\jev-shadow-trial",
  "Building\jev-shadow-trial\foreman_logged.py",
  "scripts\records.ps1",
@@ -291,7 +289,6 @@ PS E:\Workspace> $paths = @(
 >> "Chats",
 >> "chats",
 >> "Work\posts\de-slop-log.md",
->> "Work\playbooks\assivo",
 >> "Building\jev-shadow-trial",
 >> "Building\jev-shadow-trial\foreman_logged.py",
 >> "scripts\records.ps1",
@@ -332,7 +329,6 @@ brain Missing
 Chats Directory
 chats Directory
 Work\posts\de-slop-log.md Missing
-Work\playbooks\assivo Directory
 Building\jev-shadow-trial Directory
 Building\jev-shadow-trial\foreman_logged.py File
 scripts\records.ps1 File
@@ -359,7 +355,6 @@ This confirms several important discrepancies between the workspace registry and
 | `brain` | **Missing** | No directory at this exact path |
 | `Chats` and `chats` | Both directories | Both names exist on the current filesystem; their roles and contents must be distinguished |
 | `Work/posts/de-slop-log.md` | **Missing** | The expected log file is absent at this exact path |
-| `Work/playbooks/assivo` | Directory | Present |
 | `Building/jev-shadow-trial` | Directory | Trial files exist |
 | `Building/jev-shadow-trial/foreman_logged.py` | File | The named trial component exists |
 | `scripts/records.ps1` | File | The records script exists |

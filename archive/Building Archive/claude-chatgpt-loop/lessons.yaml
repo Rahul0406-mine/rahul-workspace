@@ -1,0 +1,29 @@
+# lessons.yaml: what each loop run taught, with evidence, root cause, proposed change and test.
+lessons:
+  - id: lesson-01
+    run: 1
+    stage: chatgpt_questions
+    what: "ChatGPT skipped the questions stage and wrote a full plan, despite 'Do not write a plan yet'."
+    evidence: run-01/chatgpt/01-plan.md
+    root_cause: "assumed: the instruction sat in the middle of a long message after the task text; ChatGPT answered the task, not the step"
+    proposed_change: "Put the step instruction as the first and last line of the opening message, and ask for a numbered question list as the only output format"
+    test: "Run 2 opening: ChatGPT returns questions only"
+    status: proposed
+  - id: lesson-02
+    run: 1
+    stage: chatgpt_plan
+    what: "ChatGPT's plan copies the six next steps in the title filter state.yaml instead of planning on its own."
+    evidence: "run-01/chatgpt/01-plan.md steps 1 to 6 against chats/2026-10-13-jev-report-and-title-filter/state.yaml lines 13 to 19"
+    root_cause: "The context pack handed it a finished step list; independent planning is impossible when the answer is in the zip"
+    proposed_change: "Context pack leaves out prior step lists for the task (or brief.yaml says they are one option, not the plan)"
+    test: "Run 2: count ChatGPT steps that are not in any packed file"
+    status: proposed
+  - id: lesson-03
+    run: 1
+    stage: opening
+    what: "Browser driving was slow and fragile: per-letter typing froze the page, a hidden second editor took the first paste, uploads and Send were blocked by the permission check."
+    evidence: "this chat, 2026-10-13"
+    root_cause: "Browser automation of a page built for humans; Send and upload are data leaving the machine, which needs Rahul's action"
+    proposed_change: "Manual runs: Claude fills the visible composer with execCommand insertText, Rahul attaches and clicks Send. Python pipeline later."
+    test: "Next send takes one fill call and one Rahul click"
+    status: proposed

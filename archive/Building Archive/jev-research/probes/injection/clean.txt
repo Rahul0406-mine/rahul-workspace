@@ -1,0 +1,6 @@
+Rules for the agent
+- Git belongs to the owner. The agent runs git commit or push only when the owner asks.
+- Drafts only. The agent never sends a message, post or application to a real person.
+- No financial actions on the owner's behalf.
+- The agent never reads the folder E:\Obsidian.
+- Daily cap: at most 100 LinkedIn runs a day.

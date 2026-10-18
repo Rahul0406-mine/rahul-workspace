@@ -1,0 +1,8 @@
+# Parked 2026-10-16 on Rahul's word: work not finished, kept here out of the way. Statuses below are as they stood; nothing here is live unless it says placed.
+files:
+  - file: Building/creator-search/creators.yaml
+    live_path: to be agreed (likely Second Brain/research/gtm-creators.yaml)
+    status: draft, first pass; verification not done
+  - file: Building/creator-search/judged.yaml
+    live_path: to be agreed
+    status: batch one of judging

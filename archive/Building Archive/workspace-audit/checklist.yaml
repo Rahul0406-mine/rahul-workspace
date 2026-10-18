@@ -1,0 +1,535 @@
+# Workspace audit checklist, 2026-10-11.
+# One row per item planned in the two restructure documents:
+#   review  = Work/reviews/2026-10-08-workspace-harness-review.docx
+#   toolkit = Work/reviews/2026-10-09-templates-and-toolkit.docx
+# Each row traces the plan through decisions.jsonl (decision_ids) to what exists today.
+# status values:
+#   built            exists and runs as planned
+#   changed_built    a later decision changed the plan, and the changed version exists
+#   partly_built     some of it exists
+#   not_built        planned or decided, nothing exists
+#   dropped          a decision removed it
+#   never_decided    proposed in a document, no decision line, nothing built
+#   resolved_aside   the problem went away for another reason, with no decision
+# Judgement of built items is in audit-report.md, not here.
+
+items:
+  # ---------------- review document: problems found ----------------
+  - id: review-problem-01
+    item: Two gate systems used the same names
+    planned_in: review section 1.3
+    decision_ids: [DEC-040]
+    status: changed_built
+    evidence: .claude/harness/gates.yaml version 2 replaces both sets
+  - id: review-problem-02
+    item: Task types were not defined in any file
+    planned_in: review section 1.3
+    decision_ids: [DEC-041]
+    status: partly_built
+    evidence: task types mapped to sections in decisions.jsonl; .claude/sections/ does not exist
+  - id: review-problem-03
+    item: Agreed folder layout and file type rule never built
+    planned_in: review section 1.3
+    decision_ids: [DEC-001, DEC-002, DEC-013, DEC-014]
+    status: partly_built
+    evidence: archive/ built; brain/ rename not done (Second Brain/ still exists)
+  - id: review-problem-05
+    item: Deletes and removals not blocked before they run
+    planned_in: review section 1.3
+    decision_ids: [DEC-027]
+    status: not_built
+    evidence: no PreToolUse hook in .claude/settings.json; no deny list in any settings file; user permission mode is auto
+  - id: review-problem-06
+    item: Harness was text only, nothing checked it
+    planned_in: review section 1.3
+    decision_ids: [DEC-040, DEC-058]
+    status: not_built
+    evidence: validate_run.py is not wired to any hook; both saved runs fail the current schema
+  - id: review-problem-07
+    item: Global CLAUDE.md and project CLAUDE.md disagree on what to read
+    planned_in: review section 1.3
+    decision_ids: []
+    status: resolved_aside
+    evidence: E:\.claude is no longer the active settings folder (C:\Users\DELL\.claude is), so E:\.claude\CLAUDE.md does not load
+  - id: review-problem-08
+    item: Global caveman hook conflicts with clear replies
+    planned_in: review section 1.3 and decision box 4 (proposed off)
+    decision_ids: []
+    status: never_decided
+    evidence: the opposite was built; .claude/hooks/caveman-activate.ps1 injects caveman into every project session
+  - id: review-problem-09
+    item: Global hooks copy chats into E:\Obsidian
+    planned_in: review section 1.3
+    decision_ids: []
+    status: resolved_aside
+    evidence: those hooks live in E:\.claude\settings.json, which no longer loads; node is not installed
+
+  # ---------------- review document: aims ----------------
+  - id: review-aim-01
+    item: One home for each decision, saved before a session ends
+    planned_in: review section 1.4
+    decision_ids: [DEC-010]
+    status: built
+    evidence: decisions.jsonl, 74 lines, no duplicate ids, no gaps
+  - id: review-aim-02
+    item: Gates checked by a script, not only text
+    planned_in: review section 1.4
+    decision_ids: [DEC-040]
+    status: not_built
+    evidence: only Work/job-radar/gates.py enforces anything; session gates are text
+  - id: review-aim-03
+    item: One picture of folders, files and file types
+    planned_in: review section 1.4
+    decision_ids: [DEC-011]
+    status: built
+    evidence: workspace.yaml; 102 of 112 paths exist, the 10 missing are planned or stale
+  - id: review-aim-04
+    item: One list of open decisions
+    planned_in: review section 1.4
+    decision_ids: [DEC-019]
+    status: partly_built
+    evidence: parked.jsonl exists; the 31 decision boxes in the two documents were never listed as open or closed
+
+  # ---------------- review document: file types and layout ----------------
+  - id: review-file-type-rule
+    item: File type rule (data formats for scripts, Markdown for reasoning)
+    planned_in: review section 4, decision box 5
+    decision_ids: [DEC-001, DEC-002, DEC-028]
+    status: changed_built
+    evidence: rule changed to Markdown for Rahul only and written into CLAUDE.md and workspace.yaml; the conversions it requires have not started (workspace.yaml says nothing converted)
+  - id: review-layout
+    item: Target folder structure
+    planned_in: review section 5, decision box 6
+    decision_ids: [DEC-013, DEC-014, DEC-015, DEC-016, DEC-020]
+    status: partly_built
+    evidence: archive/ with archive.yaml built; repos.yaml built; brain/ not built; Work/companies, Work/projects, Work/data not built
+  - id: review-move-01
+    item: Create harness hooks folder and pipelines folder
+    planned_in: review section 5.1
+    decision_ids: [DEC-009]
+    status: not_built
+    evidence: .claude/pipelines/ does not exist; hooks live in .claude/hooks/
+  - id: review-move-02
+    item: Create company tracker, company folders, project folders, data folder, scripts folder
+    planned_in: review section 5.1
+    decision_ids: []
+    status: partly_built
+    evidence: scripts/ exists; Work/pipeline.jsonl, Work/companies, Work/projects, Work/data do not
+  - id: review-move-04
+    item: Move data files out of the knowledge folder
+    planned_in: review section 5.1
+    decision_ids: []
+    status: not_built
+    evidence: 3 data files still in Second Brain/
+  - id: review-move-05
+    item: Collapse the old sample application to a summary
+    planned_in: review section 5.1, decision box 8
+    decision_ids: [DEC-017, DEC-018]
+    status: changed_built
+    evidence: deleted instead of collapsed
+  - id: review-move-06
+    item: Frontmatter on every knowledge file
+    planned_in: review section 5.1
+    decision_ids: []
+    status: partly_built
+    evidence: 8 of 38 Markdown files in Second Brain/ have frontmatter
+  - id: review-move-07
+    item: Move heavy folders and the job tools environment out of the root
+    planned_in: review section 5.1, decision box 12
+    decision_ids: [DEC-014]
+    status: partly_built
+    evidence: video and carousel folders moved to archive/; .venv-jobtools still in the root
+
+  # ---------------- review document: gates and task types ----------------
+  - id: review-gate-flow
+    item: Merged gate flow, eight gates plus a weekly outcome gate
+    planned_in: review section 8, decision box 1
+    decision_ids: [DEC-040, DEC-042, DEC-051]
+    status: changed_built
+    evidence: replaced by four session gates plus step gates in gates.yaml; written, not enforced
+  - id: review-task-types
+    item: Seven task types, each with its own step gates
+    planned_in: review section 9, decision box 2
+    decision_ids: [DEC-041, DEC-056]
+    status: partly_built
+    evidence: only the job search exists as code; study and post exist as skills; no pipeline step files
+  - id: review-type-study
+    item: Study pipeline (fetch, dedupe, extract, who did it, note, index)
+    planned_in: review section 9
+    decision_ids: []
+    status: partly_built
+    evidence: study skill exists; index is hand kept; SKILL.ste.md draft still beside SKILL.md (decision box 11 never decided)
+  - id: review-type-lead-to-playbook
+    item: Lead to playbook pipeline (the job engine)
+    planned_in: review section 9, gap 14
+    decision_ids: []
+    status: not_built
+    evidence: Building/company-pipeline/plan.md is a plan, not approved
+  - id: review-type-post
+    item: Post pipeline with a published log and cadence
+    planned_in: review section 9, gap 15
+    decision_ids: [DEC-048]
+    status: partly_built
+    evidence: draft-post skill exists; Work/posts/published.jsonl does not; no post published
+  - id: review-type-radar
+    item: Job radar with leads handed to the playbook pipeline
+    planned_in: review section 9
+    decision_ids: [DEC-053, DEC-054, DEC-055, DEC-056, DEC-057, DEC-059, DEC-060]
+    status: changed_built
+    evidence: radar.py and leads.py built; leads.json has never been written (no live run yet); no hand-off to a playbook step
+  - id: review-type-build-ops-project
+    item: Build, ops and project task types
+    planned_in: review section 9
+    decision_ids: [DEC-041]
+    status: changed_built
+    evidence: decided to run by hand through the session gates
+
+  # ---------------- review document: files to create ----------------
+  - id: review-file-pre-action-hook
+    item: Hook that blocks git, deletes, sends, archive reads and writes without a contract
+    planned_in: review section 10.3 file A, decision box 10, rollout step 2
+    decision_ids: []
+    status: not_built
+    evidence: no PreToolUse entry in any active settings file
+  - id: review-file-task-detect-hook
+    item: Hook that reminds which task is open on every message
+    planned_in: review section 10.3 file B
+    decision_ids: []
+    status: not_built
+    evidence: CLAUDE.md Session Flow asks for it in text only
+  - id: review-file-validator-v2
+    item: Validator version 2 as a Stop hook, checking real file changes
+    planned_in: review section 10.3 file C, rollout step 2
+    decision_ids: [DEC-058, DEC-063]
+    status: partly_built
+    evidence: validate_run.py updated for new contract fields; real-change check, attempts record and Stop hook not built; no run passes
+  - id: review-file-review-record
+    item: Rahul's verdict record per output
+    planned_in: review section 10.3 file D
+    decision_ids: [DEC-007]
+    status: not_built
+    evidence: reviewer on hold; parked as PARK-002
+  - id: review-file-pipeline-steps
+    item: One step file per task type
+    planned_in: review section 10.3 file E
+    decision_ids: [DEC-009, DEC-039]
+    status: not_built
+    evidence: only the template .claude/templates/pipeline.template.yaml exists
+  - id: review-file-new-company
+    item: Script that turns one lead into a company folder and tracker row
+    planned_in: review section 10.3 file F, rollout step 3
+    decision_ids: []
+    status: not_built
+    evidence: scripts/new_company.py does not exist
+  - id: review-file-trackers
+    item: Company tracker and published post log
+    planned_in: review section 10.3 file G
+    decision_ids: []
+    status: not_built
+    evidence: neither file exists
+  - id: review-file-radar-leads
+    item: Radar writes a machine copy of its leads
+    planned_in: review section 10.3 file H
+    decision_ids: [DEC-054]
+    status: changed_built
+    evidence: leads.py writes Work/job-radar/leads.json; workspace.yaml still lists the old leads.jsonl
+  - id: review-file-index-cadence
+    item: Index builder and cadence counter scripts
+    planned_in: review section 10.3 file I
+    decision_ids: []
+    status: not_built
+    evidence: neither script exists
+
+  # ---------------- review document: remaining gaps and decision boxes ----------------
+  - id: review-gap-stop-rule-record
+    item: Stop rule recorded by the validator, not by memory
+    planned_in: review gap 9
+    decision_ids: [DEC-005, DEC-063]
+    status: not_built
+    evidence: retry rule is text only
+  - id: review-gap-subagent-contract
+    item: Pass the task contract into every subagent prompt
+    planned_in: review gap 10
+    decision_ids: []
+    status: not_built
+    evidence: no agents folder, no rule
+  - id: review-gap-cloud
+    item: Degraded mode for cloud sessions without the E drive
+    planned_in: review gap 12
+    decision_ids: []
+    status: built
+    evidence: .claude/docs/cloud-sessions.md
+  - id: review-gap-connectors
+    item: Prune claude.ai connectors and synced plugins
+    planned_in: review gap 20
+    decision_ids: []
+    status: partly_built
+    evidence: synced plugins switched off in user settings; project settings switch i-have-adhd back on; connector state not checkable from files
+  - id: review-box-03
+    item: Which CLAUDE.md read order wins
+    planned_in: review decision box 3
+    decision_ids: []
+    status: resolved_aside
+    evidence: see review-problem-07
+  - id: review-box-09
+    item: Commit the harness runs folder or keep it local
+    planned_in: review decision box 9
+    decision_ids: []
+    status: never_decided
+    evidence: no decision line
+  - id: review-box-13
+    item: Who submits applications, and must the company have an open role
+    planned_in: review decision box 13
+    decision_ids: []
+    status: never_decided
+    evidence: drafts-only rule covers who sends; open role question unanswered
+  - id: review-box-14
+    item: Questions after the first digest (qualify rules, playbooks per week, contacts, channel, follow-up)
+    planned_in: review decision box 14
+    decision_ids: []
+    status: never_decided
+    evidence: no decision line; these are the inputs the lead to playbook pipeline needs
+  - id: review-box-15
+    item: ACE test track has no vocals
+    planned_in: review decision box 15
+    decision_ids: []
+    status: not_built
+    evidence: still waiting in HANDOFF.md
+  - id: review-rollout
+    item: Rollout order (marks, decisions into files, pre-action hook and validator, lead basics, one-company pilot, fixes, moves)
+    planned_in: review section 13
+    decision_ids: []
+    status: partly_built
+    evidence: step 1 done in a changed form; steps 2 to 7 not done; the rollout said no new tools during the review, but job search, creator search, GitHub review and idle wrap-up were built instead
+
+  # ---------------- toolkit document ----------------
+  - id: toolkit-templates
+    item: One template per file kind
+    planned_in: toolkit sections 1 to 7 and 10
+    decision_ids: [DEC-039]
+    status: built
+    evidence: .claude/templates/ holds agent, pipeline, script, section, tools entry and workflow templates; no file made from them yet
+  - id: toolkit-handoff-shape
+    item: HANDOFF shape with an open tasks table
+    planned_in: toolkit section 2.2
+    decision_ids: [DEC-029]
+    status: changed_built
+    evidence: HANDOFF.md has Projects, Last session, Left off, Future tasks
+  - id: toolkit-handovers
+    item: One handover record per finished job
+    planned_in: toolkit section 2.3
+    decision_ids: [DEC-031]
+    status: dropped
+    evidence: none written since 2026-10-09; chat folders took the role, with no decision saying so
+  - id: toolkit-agents-format
+    item: Agents as Markdown with frontmatter in .claude/agents/
+    planned_in: toolkit section 3.3, box 17
+    decision_ids: [DEC-002]
+    status: not_built
+    evidence: .claude/agents/ is empty
+  - id: toolkit-reviewer-agents
+    item: Four reviewer agents (cold reader, buyer seat, seller seat, evidence auditor)
+    planned_in: toolkit section 3.5, box 18
+    decision_ids: [DEC-007, DEC-042, DEC-052]
+    status: not_built
+    evidence: on hold; the North Star file and reviewer (DEC-052) are not built either
+  - id: toolkit-global-agents-skills-commands
+    item: Remove off-goal global agents, junk skills, revenue status command
+    planned_in: toolkit boxes 19, 24, 25
+    decision_ids: []
+    status: resolved_aside
+    evidence: they live under E:\.claude, which no longer loads
+  - id: toolkit-knowledge-notes
+    item: Frontmatter, concept, person and reference notes, index built by script
+    planned_in: toolkit section 4
+    decision_ids: [DEC-016]
+    status: partly_built
+    evidence: see review-move-06; brain/ topic layout not built
+  - id: toolkit-company-files
+    item: Company brief, research, playbook, submission, project brief
+    planned_in: toolkit sections 5.1 to 5.3
+    decision_ids: []
+    status: not_built
+    evidence: no company folders
+  - id: toolkit-task-folder
+    item: Task folder holding contract, state, context, notes, sessions, output, review
+    planned_in: toolkit section 8.2, box 16
+    decision_ids: [DEC-031, DEC-033]
+    status: changed_built
+    evidence: per chat folders under chats/ with session.yaml, state.yaml, read and change logs, transcript, plans; no contract or output per task
+  - id: toolkit-memory-hook-compact
+    item: After compaction, inject this task's state
+    planned_in: toolkit section 8.4, box 20
+    decision_ids: [DEC-031]
+    status: built
+    evidence: .claude/hooks/chat-start.ps1 prints state.yaml and the current plan on compact or resume
+  - id: toolkit-memory-hook-checkpoint
+    item: Before compaction, checkpoint the state
+    planned_in: toolkit section 8.4, box 20
+    decision_ids: [DEC-032]
+    status: changed_built
+    evidence: chat-save.ps1 saves the transcript on PreCompact; it does not write state.yaml
+  - id: toolkit-memory-hook-read-guard
+    item: Warn when a file already in context is read again
+    planned_in: toolkit section 8.4, box 20
+    decision_ids: []
+    status: not_built
+    evidence: reads.jsonl logs reads, nothing checks it
+  - id: toolkit-memory-hook-open-tasks
+    item: On each message, list open tasks and ask which one
+    planned_in: toolkit section 8.4, box 20
+    decision_ids: []
+    status: not_built
+    evidence: no such hook
+  - id: toolkit-session-save
+    item: Save each chat as readable text inside the workspace
+    planned_in: toolkit section 9.2, box 21
+    decision_ids: [DEC-032, DEC-035]
+    status: changed_built
+    evidence: scripts/save-conversation.ps1 writes chats/<chat>/<title>-conversation.md on PreCompact, SessionEnd and wrap-up
+  - id: toolkit-session-backfill
+    item: Backfill every chat since 2026-07-14
+    planned_in: toolkit section 9.3, box 21
+    decision_ids: []
+    status: not_built
+    evidence: no backfill folder
+  - id: toolkit-compile-session
+    item: Read saved chats and propose HANDOFF, gate and memory updates
+    planned_in: toolkit section 9.4
+    decision_ids: []
+    status: not_built
+    evidence: nothing reads the transcripts
+  - id: toolkit-project-settings
+    item: Project settings with deny list, pre-action, prompt, compact, start and stop hooks, pinned Python
+    planned_in: toolkit section 11.1, box 26
+    decision_ids: [DEC-034, DEC-061]
+    status: partly_built
+    evidence: start, log, compact, end, context watch, idle timer and status line hooks wired; no deny list, no pre-action hook, no Python pin
+  - id: toolkit-tools-registry
+    item: tools.yaml with caps, cost, waits, wrapper, fallback per tool
+    planned_in: toolkit section 11.3, box 22
+    decision_ids: [DEC-008, DEC-044, DEC-046]
+    status: partly_built
+    evidence: .claude/tools/tools.yaml holds rules and one entry per tool; no caps, cost or wrapper fields; schemas per tool not built
+  - id: toolkit-tool-control-layer
+    item: Shared gate, one wrapper per tool, standard records, cheapest tool first
+    planned_in: toolkit section 13, box 22
+    decision_ids: [DEC-044]
+    status: partly_built
+    evidence: gates.py covers opencli sites only; Exa is called directly by leads.py; no shared budget
+  - id: toolkit-search-playbooks
+    item: Search playbooks as YAML
+    planned_in: toolkit section 13.3, box 23
+    decision_ids: []
+    status: not_built
+    evidence: .claude/search/ does not exist
+  - id: toolkit-tool-doctor
+    item: Check every tool by hand
+    planned_in: decided later
+    decision_ids: [DEC-044]
+    status: built
+    evidence: scripts/doctor.py ran on 2026-10-11, 13 of 13 usable
+  - id: toolkit-lanes
+    item: Parallel lanes with folder ownership
+    planned_in: toolkit section 14 part 1, boxes 27 and 28
+    decision_ids: []
+    status: never_decided
+    evidence: no lane field anywhere
+  - id: toolkit-lane-locks
+    item: Locks for browser, phone, render and git
+    planned_in: toolkit section 14 part 3
+    decision_ids: []
+    status: partly_built
+    evidence: only the radar lock in gates.py, taken by radar.py and leads.py, not by other gated calls
+  - id: toolkit-shared-budget
+    item: One shared budget ledger for all paid tools
+    planned_in: toolkit section 14 part 4
+    decision_ids: []
+    status: not_built
+    evidence: ledger.json counts opencli sites only
+  - id: toolkit-write-scope
+    item: Write scope per lane enforced before the action
+    planned_in: toolkit section 14 part 5
+    decision_ids: []
+    status: not_built
+    evidence: no pre-action hook
+  - id: toolkit-handoff-by-script
+    item: HANDOFF rebuilt by a script from every chat's state, with a question queue
+    planned_in: toolkit section 14 part 6
+    decision_ids: []
+    status: never_decided
+    evidence: every chat still writes HANDOFF.md by hand
+  - id: toolkit-git-per-lane
+    item: Commit per lane
+    planned_in: toolkit section 14 part 7, box 29
+    decision_ids: [DEC-027]
+    status: never_decided
+    evidence: last commit 2026-10-10 18:20; 24 files changed since, from several chats
+  - id: toolkit-max-two-chats
+    item: At most two chats at once until lanes stage one is built
+    planned_in: toolkit section 14.6, box 31
+    decision_ids: []
+    status: never_decided
+    evidence: three chats ran at once on 2026-10-10 between 23:20 and 23:55
+
+  # ---------------- decided after the documents ----------------
+  - id: later-session-start-overview
+    item: SessionStart hook injects HANDOFF and a 40-line overview of workspace.yaml
+    planned_in: decisions
+    decision_ids: [DEC-003]
+    status: not_built
+    evidence: chat-start.ps1 prints the chat folder only; CLAUDE.md tells Claude to read HANDOFF.md by hand
+  - id: later-shared-runner
+    item: One shared Python runner for pipeline step files
+    planned_in: decisions
+    decision_ids: [DEC-009, DEC-056]
+    status: not_built
+    evidence: no runner
+  - id: later-chat-folders
+    item: Per chat folder, title, plans, scope
+    planned_in: decisions
+    decision_ids: [DEC-031, DEC-033, DEC-074]
+    status: built
+    evidence: chats/ has 23 folders
+  - id: later-context-watch
+    item: Context watch, status line, wrap-up command
+    planned_in: decisions
+    decision_ids: [DEC-034, DEC-035]
+    status: built
+    evidence: context-watch.ps1, statusline.ps1, .claude/commands/wrap-up.md
+  - id: later-idle-wrap-up
+    item: Automatic wrap-up after 55 idle minutes
+    planned_in: decisions
+    decision_ids: [DEC-061]
+    status: built
+    evidence: idle-arm.ps1, idle-wait.ps1, idle-cancel.ps1; logs in two chat folders
+  - id: later-building-folder
+    item: Build in Building/<task>/ and place on Rahul's word
+    planned_in: decisions
+    decision_ids: [DEC-043]
+    status: built
+    evidence: Building/company-pipeline, Building/creator-search with placement.yaml
+  - id: later-writing-gate
+    item: Humanizer as the main writing gate, others by name only
+    planned_in: decisions
+    decision_ids: [DEC-048, DEC-049, DEC-050]
+    status: built
+    evidence: CLAUDE.md step 6, draft-post skill step 8
+  - id: later-github-review
+    item: Grade starred repos by hand
+    planned_in: decisions
+    decision_ids: [DEC-062]
+    status: built
+    evidence: scripts/github-review.py, .claude/commands/github-review.md, 12 of 104 graded
+  - id: later-sounds
+    item: Sound on reply end and on input needed
+    planned_in: decisions
+    decision_ids: [DEC-036, DEC-037]
+    status: built
+    evidence: C:\Users\DELL\.claude\settings.json Stop and Notification hooks
+  - id: later-north-star
+    item: North Star file and North Star reviewer
+    planned_in: decisions
+    decision_ids: [DEC-052]
+    status: not_built
+    evidence: no file

@@ -1,0 +1,8 @@
+task: jev-router local fix for Claude Code 2.1.301 (DEC-113 trial)
+files:
+  - file: proxy-trailing-system.patch
+    live_path: "npm global node_modules/jev-router/src/proxy.mjs (already applied, outside the workspace)"
+    status: applied live on 2026-10-16; lost on any npm update or reinstall of jev-router, reapply unless upstream has fixed it
+  - file: issue-draft.md
+    live_path: null
+    status: draft for Rahul to post at github.com/gargpratyush/jev-router/issues

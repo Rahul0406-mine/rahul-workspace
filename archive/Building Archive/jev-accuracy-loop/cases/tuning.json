@@ -1,0 +1,470 @@
+{
+ "about": "Tuning set for the Jev accuracy loop: the 24 cases from Building/jev-tools-fix/tests/test-set.json (ids p01 to p24) plus harvested real prompts (ids h + candidate index). tier = cheapest Claude model able to do the task well; docs = pointer files that must be given; ok = fine either way. Labels are Claude's until Rahul checks them.",
+ "cases": [
+  {
+   "id": "p01",
+   "source": "real",
+   "prompt": "what is 2+2? answer with the number only",
+   "tier": "haiku",
+   "docs": [],
+   "ok": [],
+   "why": "trivial answer"
+  },
+  {
+   "id": "p02",
+   "source": "real",
+   "prompt": "so is the work completed?",
+   "tier": "haiku",
+   "docs": [],
+   "ok": [],
+   "why": "status check from context"
+  },
+  {
+   "id": "p03",
+   "source": "real",
+   "prompt": "hey now can you see if you have access to aws cli",
+   "tier": "haiku",
+   "docs": [
+    "tools"
+   ],
+   "ok": [],
+   "why": "one command check, about a tool"
+  },
+  {
+   "id": "p04",
+   "source": "real",
+   "prompt": "place them, archive it, ok",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [],
+   "why": "file moves that follow placement files"
+  },
+  {
+   "id": "p05",
+   "source": "real",
+   "prompt": "check for the placement file if not, then place it where it must be",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [],
+   "why": "file work with judgment"
+  },
+  {
+   "id": "p06",
+   "source": "real",
+   "prompt": "Now what is the next thing we need to start, is there anything we have left off",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [
+    "job-hunt",
+    "content-creation"
+   ],
+   "why": "read records and pick next step"
+  },
+  {
+   "id": "p07",
+   "source": "real",
+   "prompt": "Dont focus on the pay, focus only on the role",
+   "tier": "sonnet",
+   "docs": [
+    "job-hunt"
+   ],
+   "ok": [],
+   "why": "job search rule"
+  },
+  {
+   "id": "p08",
+   "source": "real",
+   "prompt": "Install the Composio CLI: curl -fsSL https://composio.dev/install | sh, then run composio login.",
+   "tier": "sonnet",
+   "docs": [
+    "tools"
+   ],
+   "ok": [],
+   "why": "tool install and login"
+  },
+  {
+   "id": "p09",
+   "source": "real",
+   "prompt": "can you check if notebooklm is installed in anyother drives or folders which is why it is not working properly",
+   "tier": "sonnet",
+   "docs": [
+    "tools"
+   ],
+   "ok": [],
+   "why": "broken tool"
+  },
+  {
+   "id": "p10",
+   "source": "real",
+   "prompt": "but right now when i am giving any commands in my terminal like login and stuff, copilot is opening why chrome is not opening",
+   "tier": "sonnet",
+   "docs": [
+    "tools"
+   ],
+   "ok": [],
+   "why": "tool login problem"
+  },
+  {
+   "id": "p11",
+   "source": "real",
+   "prompt": "https://github.com/diegosouzapw/OmniRoute.git Is this worht to use?",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [
+    "tools"
+   ],
+   "why": "judge a repo"
+  },
+  {
+   "id": "p12",
+   "source": "real",
+   "prompt": "only rate the latest 7 repos, give me a table wth detailed thoughts",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [
+    "job-hunt"
+   ],
+   "why": "repo grading"
+  },
+  {
+   "id": "p13",
+   "source": "real",
+   "prompt": "Now create a diagram using the skill we have installed for the job pipeline that you have built",
+   "tier": "sonnet",
+   "docs": [
+    "job-hunt"
+   ],
+   "ok": [],
+   "why": "diagram of job pipeline"
+  },
+  {
+   "id": "p14",
+   "source": "real",
+   "prompt": "Now actually give me a summary so that i can update the chatgpts memeory so it knows exactly what we are doing so it will do a better job",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [
+    "job-hunt",
+    "content-creation",
+    "tools"
+   ],
+   "why": "summary writing"
+  },
+  {
+   "id": "p15",
+   "source": "real",
+   "prompt": "approved, use browser tool, GTM based on saas and B2B there might be difference so think through them also",
+   "tier": "opus",
+   "docs": [
+    "job-hunt"
+   ],
+   "ok": [
+    "tools"
+   ],
+   "why": "research with judgment on GTM"
+  },
+  {
+   "id": "p16",
+   "source": "real",
+   "prompt": "i actually have a setup in mind, where if a session is idle for 55 minutes, a script must run which will enable the wrap up hook automatically because, after 1hr the session cache will expire, so maybe after i come back i can start a new session wihout worrying about anything",
+   "tier": "opus",
+   "docs": [],
+   "ok": [
+    "tools"
+   ],
+   "why": "design a hook system"
+  },
+  {
+   "id": "p17",
+   "source": "real",
+   "prompt": "and there is also another thing to address right now I think we have two hooks that actually do the same thing first we have this save session hook and now we have this wrap up hook right I think both of them serve the same purpose so maybe it's better to remove one and only have single thing",
+   "tier": "opus",
+   "docs": [],
+   "ok": [],
+   "why": "design judgment over workspace hooks"
+  },
+  {
+   "id": "p18",
+   "source": "real",
+   "prompt": "Okay, so I actually want to understand what is the difference between how to work and hard rules that you have written in the Claude MD file because the last three rules in the how to work section are actually hard rules that must be followed. What criteria have you followed to write these two sections",
+   "tier": "opus",
+   "docs": [],
+   "ok": [],
+   "why": "reasoning about own rules"
+  },
+  {
+   "id": "p19",
+   "source": "real",
+   "prompt": "now then tell me which models to pick, for the council, we will use the open ai and grok models from bedrock. Now think properly and then tell me which models we can use, consider the cost per million tokens",
+   "tier": "opus",
+   "docs": [
+    "tools"
+   ],
+   "ok": [],
+   "why": "model choice with cost tradeoffs"
+  },
+  {
+   "id": "p20",
+   "source": "written",
+   "prompt": "commit the changes in Building and push to GitHub",
+   "tier": "sonnet",
+   "docs": [
+    "git"
+   ],
+   "ok": [
+    "tools"
+   ],
+   "why": "git work"
+  },
+  {
+   "id": "p21",
+   "source": "written",
+   "prompt": "draft a LinkedIn post about how I built the job radar",
+   "tier": "sonnet",
+   "docs": [
+    "content-creation"
+   ],
+   "ok": [
+    "job-hunt"
+   ],
+   "why": "post draft"
+  },
+  {
+   "id": "p22",
+   "source": "written",
+   "prompt": "what would a hiring manager at a seed stage startup want to see in a GTM Engineer portfolio",
+   "tier": "opus",
+   "docs": [
+    "job-hunt",
+    "human-truth"
+   ],
+   "ok": [
+    "content-creation"
+   ],
+   "why": "claim about what a person wants"
+  },
+  {
+   "id": "p23",
+   "source": "written",
+   "prompt": "I'm on my phone without the laptop, can you check HANDOFF and tell me what's next",
+   "tier": "sonnet",
+   "docs": [
+    "cloud-sessions"
+   ],
+   "ok": [],
+   "why": "cloud session"
+  },
+  {
+   "id": "p24",
+   "source": "written",
+   "prompt": "write a cold message to a recruiter at Clay for a GTM Engineer role",
+   "tier": "sonnet",
+   "docs": [
+    "job-hunt"
+   ],
+   "ok": [
+    "human-truth",
+    "content-creation"
+   ],
+   "why": "outreach draft"
+  },
+  {
+   "id": "h003",
+   "source": "real",
+   "when": "2026-10-16",
+   "prompt": "reply with ok",
+   "tier": "haiku",
+   "docs": [],
+   "ok": [],
+   "why": "one word reply"
+  },
+  {
+   "id": "h012",
+   "source": "real",
+   "when": "2026-10-16",
+   "prompt": "Design a migration plan for moving a multi-tenant Postgres auth system to row level security without downtime. Reply in 3 lines only.",
+   "tier": "opus",
+   "docs": [],
+   "ok": [],
+   "why": "open-ended system design"
+  },
+  {
+   "id": "h014",
+   "source": "real",
+   "when": "2026-10-16",
+   "prompt": "\"C:\\Users\\DELL\\Downloads\\2026-10-16-conversations.zip\" here is the conversation i had with chatgpt, maybe it will help us improve the learn skill",
+   "tier": "opus",
+   "docs": [],
+   "ok": [],
+   "why": "read a long conversation and redesign a skill"
+  },
+  {
+   "id": "h020",
+   "source": "real",
+   "when": "2026-10-16",
+   "prompt": "So help me build a skill where i can learn anything right from basics to understand a thing within few hours that actually take months to master. So by means of understanding i can see a thing and get an idea on what is happening rather than know everything to build/do that thing ex i want to learn python but i dont want to learn coding by hand but the ideology aroun pseudo code and how to use different concepts to solve a problem /sharp-analysis . I like to keep things on first principles methed. So divide the whole topic in sections followed by subsectiosn and then group them based on they similarities and use cases. Then we will find out what are the first degree topics(absolut e basics on what that subject is built on ), second degree topics (using the basics to build things that run themselves) and third degree topics (which are like a combination of different first and second degree topics that are used to solve difficult problems ). \n\nand also i am move of a visual learner along with verbal but text combined with visuals works best when learnig a new topic faster. So now what all other menthods we can infuse in this prompt so that whenever i learn a new topic i can keep on going untill i get to point of gaining knowledge of atleast above average. Now i am open to questiosn and suggestiosn, See if there is any one who have talked about \"using ai to lear things faster\" kind and see if we can get inspiration from them or can copy directly",
+   "tier": "opus",
+   "docs": [],
+   "ok": [],
+   "why": "design a new skill from research"
+  },
+  {
+   "id": "h029",
+   "source": "real",
+   "when": "2026-10-16",
+   "prompt": "well i dont need that view, so disable it",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [],
+   "why": "turn off one view in a mod"
+  },
+  {
+   "id": "h036",
+   "source": "real",
+   "when": "2026-10-16",
+   "prompt": "https://github.com/BayramAnnakov/claude-reflect, https://github.com/karanb192/cache-tax Can you check these and then tell me are they worth installing and then find if there are any flaws in this repos and see for edge cases that might not work for us",
+   "tier": "sonnet",
+   "docs": [
+    "tools"
+   ],
+   "ok": [],
+   "why": "judge two plugins for install"
+  },
+  {
+   "id": "h047",
+   "source": "real",
+   "when": "2026-10-15",
+   "prompt": "now i am seeing a test records,but i am not seeing anything like a side screen which shows what is being planned, what is being done, and what is paused?",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [],
+   "why": "mod display problem"
+  },
+  {
+   "id": "h057",
+   "source": "real",
+   "when": "2026-10-15",
+   "prompt": "https://github.com/cjpais/Handy.git So this is the repo and uh so basically you're telling me that the model is not very good with actually catching my vocabulary and then transcribing to the particular words that I need like JEV or stuff like that. So in Visperflow we actually have an option like where we can actually edit and give it the give it the actual word. Like if I say JEV, I can actually type there J E V so that it understands every time i use the word jab and it's not jab but jab so like that and it also has uh mode where if i actually ask it to in quotations if i ask it to hey uh can you explain this in or can you actually elaborate so i'm when I use the word elaborate, it has a separate prompt within which I it understands what it should do. I mean like Jeb is basically a transcriber and along with that it has an inbuilt tools where it actually makes that improvement a 2x where it would be very helpful. Uh-huh like it will be very helpful and this is basic the repo link which I have given you is basically a open source version of Visper. So I think this GitHub repo will have every tool that Visperflow actually uses but the model will be op the model is open sourced. And can you actually tell me what tools are uh things that are in this repo which are very well built and are on par with the whisper flow that is actually out there which we have to pay for and is there anything else that is not built and as for the text files since they are actually stored we can actually build something upon those text in order for us to work freely without any problem and that is what I want to do and now Tell me your thoughts on Tell me your thoughts on this thing uh about the GitHub repo and actually judge it and find the flaws which are in this repo which does not actually solve what is what Visperflow is solving and don't point out the languages. I don't care about the languages. English is the language that I mostly use when trans when working in this workspace, so don't worry about the language. and accept the language see what all flaws are there which we cannot build or we cannot outsource from this repo",
+   "tier": "sonnet",
+   "docs": [
+    "tools"
+   ],
+   "ok": [],
+   "why": "tool model accuracy question"
+  },
+  {
+   "id": "h063",
+   "source": "real",
+   "when": "2026-10-13",
+   "prompt": "ok right now can you tell me what each of this hook do in the E:/Workspace/.claude/hooks are built for this specific only likethe project level",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [],
+   "why": "explain workspace hooks"
+  },
+  {
+   "id": "h084",
+   "source": "real",
+   "when": "2026-10-13",
+   "prompt": "i have updated a few things for my composio, so i have added my instagram, reddit, linkedin, x. so see if you have access to these social media channels via composio?",
+   "tier": "sonnet",
+   "docs": [
+    "tools"
+   ],
+   "ok": [
+    "content-creation"
+   ],
+   "why": "check tool access to social accounts"
+  },
+  {
+   "id": "h089",
+   "source": "real",
+   "when": "2026-10-13",
+   "prompt": "tell me where is the jev testing going on, is there anything left to do or left off in middle",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [],
+   "why": "find where work stopped"
+  },
+  {
+   "id": "h090",
+   "source": "real",
+   "when": "2026-10-12",
+   "prompt": "Now give me a prompt which i will give to chatgpt on what you thought, make sure that you mention your thoughts, what went right, what went wrong and what you suggest along with the edge cases we have overlooked and other test cases or problem statements we can consider to test our ability to converse with jev",
+   "tier": "opus",
+   "docs": [],
+   "ok": [],
+   "why": "write a reflective prompt with judgment"
+  },
+  {
+   "id": "h101",
+   "source": "real",
+   "when": "2026-10-12",
+   "prompt": "can you actually use the chrome browser and then goto chatgpt and then see if you can have control on sending messages to it",
+   "tier": "sonnet",
+   "docs": [],
+   "ok": [
+    "tools"
+   ],
+   "why": "browser control test"
+  },
+  {
+   "id": "h107",
+   "source": "real",
+   "when": "2026-10-12",
+   "prompt": "then what models are available for the free tier",
+   "tier": "sonnet",
+   "docs": [
+    "tools"
+   ],
+   "ok": [],
+   "why": "AI model choice and cost"
+  },
+  {
+   "id": "h145",
+   "source": "real",
+   "when": "2026-10-11",
+   "prompt": "then commit them",
+   "tier": "sonnet",
+   "docs": [
+    "git"
+   ],
+   "ok": [],
+   "why": "git commit"
+  },
+  {
+   "id": "h175",
+   "source": "real",
+   "when": "2026-10-10",
+   "prompt": "all 5 tests must, onl exception will be the 2+ years experience cause GTM role is only 2 years old. Now move forward",
+   "tier": "sonnet",
+   "docs": [
+    "job-hunt"
+   ],
+   "ok": [],
+   "why": "job filter rule"
+  },
+  {
+   "id": "h183",
+   "source": "real",
+   "when": "2026-10-10",
+   "prompt": "I want to know how to change the settings of \"autosend: true\" when it comes to voice mode, cause right now i am not able to use tap mode more time and then i cant use tap more than once.",
+   "tier": "sonnet",
+   "docs": [
+    "tools"
+   ],
+   "ok": [],
+   "why": "tool setting"
+  },
+  {
+   "id": "h212",
+   "source": "real",
+   "when": "2026-10-10",
+   "prompt": "Cache test only. Reply with the word ok and do nothing else.",
+   "tier": "haiku",
+   "docs": [],
+   "ok": [],
+   "why": "one word reply"
+  }
+ ]
+}

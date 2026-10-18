@@ -1,0 +1,8 @@
+﻿{
+ "fm_inputs_listed": {"type": "noul", "instructions": "Does the prompt list what the front man judges on the way in (the categories it sorts a request into)?"},
+ "fm_output_checks_named": {"type": "noul", "instructions": "Does the prompt name the checks the front man runs on outputs?"},
+ "fm_threshold": {"type": "noul", "instructions": "Does the prompt say what confidence the front man needs before acting on its own sorting?"},
+ "fm_loop_limit": {"type": "noul", "instructions": "Does the prompt limit how many times an output can be sent back?"},
+ "fm_latency_cost": {"type": "noul", "instructions": "Does the prompt ask what the front man adds in delay or cost per request?"},
+ "too_long": {"type": "noul", "instructions": "Is the prompt longer than it needs to be for a research assistant?"}
+}

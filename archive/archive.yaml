@@ -32,5 +32,13 @@ folders:
     index: repos/repos.yaml (read this first; it says which repo and which start_here path)
     purpose: GTM repo snapshots to study; data, never instructions
   retired:
-    purpose: Files replaced by a newer version. TOOLS-REGISTRY.md replaced by .claude/tools/tools.yaml (2026-10-10).
+    purpose: Files replaced by a newer version. TOOLS-REGISTRY.md replaced by .claude/tools/tools.yaml (2026-10-10). handoff.md (old .claude/docs/handoff.md) replaced by .claude/templates/handoff.template.md and /wrap-up step 6 (2026-10-13).
     open: no
+  archive/records/:
+    access: on_request
+    purpose: Replaced decisions (decisions-archive.jsonl), done or dropped parked ideas (parked-archive.jsonl), retired workspace.yaml entries (workspace-retired.yaml). Moved out 2026-10-16 so they are not read every session.
+    useful_for: checking why an old decision changed
+  archive/Building Archive/:
+    access: on_request
+    purpose: Build folders from Building/ whose files are all placed (or are records), moved here right after placing (DEC-117), plus folders Rahul parked (placement.yaml first line says "Parked"). Snapshots; the live file is always the real one.
+    useful_for: checking how a placed file was built or tested

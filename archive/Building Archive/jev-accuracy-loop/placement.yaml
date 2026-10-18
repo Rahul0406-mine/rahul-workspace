@@ -1,0 +1,15 @@
+# placement.yaml: Jev accuracy loop. Plan: chats/2026-10-16-jev-accuracy-loop/plan-jev-accuracy-loop.md
+# Status: staged = built here, not live. Move only when Rahul says "place them".
+files:
+  - file: harvest.py, run-router.mjs, run-docs.mjs, score.py, cases/, variants/, results/
+    live_path: stays here (the loop's working folder)
+    status: record
+  - file: labels-to-check.md
+    live_path: stays here
+    status: waiting on Rahul's label check
+  - file: report.md
+    live_path: stays here
+    status: not written yet (needs held-out scores)
+  - file: loop.yaml
+    live_path: stays here
+    status: not written yet

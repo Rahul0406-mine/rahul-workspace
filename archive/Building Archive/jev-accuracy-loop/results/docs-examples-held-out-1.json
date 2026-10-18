@@ -1,0 +1,574 @@
+{
+ "tool": "docs",
+ "variant": "examples",
+ "threshold": 0.6,
+ "projectDir": "E:/Workspace/Building/jev-accuracy-loop/variants/docs/examples",
+ "cases": "cases/held-out.json",
+ "run_at": "2026-10-16T13:32:27.052Z",
+ "rows": [
+  {
+   "id": "h016",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.33,
+    "content-creation": 0.08,
+    "git": 0.06,
+    "human-truth": 0.18,
+    "job-hunt": 0.07,
+    "tools": 0.43
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h019",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.25,
+    "content-creation": 0.12,
+    "git": 0.07,
+    "human-truth": 0.26,
+    "job-hunt": 0.17,
+    "tools": 0.43
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h024",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.26,
+    "content-creation": 0.38,
+    "git": 0.24,
+    "human-truth": 0.21,
+    "job-hunt": 0.1,
+    "tools": 0.64
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h030",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.24,
+    "content-creation": 0.18,
+    "git": 0.07,
+    "human-truth": 0.12,
+    "job-hunt": 0.2,
+    "tools": 0.35
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h031",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.32,
+    "content-creation": 0.11,
+    "git": 0.12,
+    "human-truth": 0.13,
+    "job-hunt": 0.06,
+    "tools": 0.58
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h033",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.42,
+    "content-creation": 0.07,
+    "git": 0.26,
+    "human-truth": 0.14,
+    "job-hunt": 0.06,
+    "tools": 0.52
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h038",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.21,
+    "content-creation": 0.05,
+    "git": 0.17,
+    "human-truth": 0.1,
+    "job-hunt": 0.04,
+    "tools": 0.34
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h041",
+   "picked": [
+    "tools",
+    "cloud-sessions"
+   ],
+   "p": {
+    "cloud-sessions": 0.6,
+    "content-creation": 0.08,
+    "git": 0.1,
+    "human-truth": 0.13,
+    "job-hunt": 0.06,
+    "tools": 0.83
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h042",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.45,
+    "content-creation": 0.13,
+    "git": 0.04,
+    "human-truth": 0.11,
+    "job-hunt": 0.02,
+    "tools": 0.69
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h044",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.36,
+    "content-creation": 0.06,
+    "git": 0.58,
+    "human-truth": 0.07,
+    "job-hunt": 0.03,
+    "tools": 0.46
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h053",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.41,
+    "content-creation": 0.06,
+    "git": 0.09,
+    "human-truth": 0.21,
+    "job-hunt": 0.03,
+    "tools": 0.78
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h059",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.38,
+    "content-creation": 0.05,
+    "git": 0.37,
+    "human-truth": 0.14,
+    "job-hunt": 0.02,
+    "tools": 0.51
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h064",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.34,
+    "content-creation": 0.06,
+    "git": 0.18,
+    "human-truth": 0.15,
+    "job-hunt": 0.03,
+    "tools": 0.14
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h065",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.22,
+    "content-creation": 0.11,
+    "git": 0.11,
+    "human-truth": 0.17,
+    "job-hunt": 0.09,
+    "tools": 0.2
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h068",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.46,
+    "content-creation": 0.41,
+    "git": 0.22,
+    "human-truth": 0.34,
+    "job-hunt": 0.43,
+    "tools": 0.36
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h070",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.29,
+    "content-creation": 0.2,
+    "git": 0.2,
+    "human-truth": 0.32,
+    "job-hunt": 0.23,
+    "tools": 0.24
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h081",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.26,
+    "content-creation": 0.04,
+    "git": 0.04,
+    "human-truth": 0.05,
+    "job-hunt": 0.03,
+    "tools": 0.77
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h083",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.19,
+    "content-creation": 0.05,
+    "git": 0.04,
+    "human-truth": 0.08,
+    "job-hunt": 0.02,
+    "tools": 0.75
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h085",
+   "picked": [
+    "job-hunt"
+   ],
+   "p": {
+    "cloud-sessions": 0.25,
+    "content-creation": 0.35,
+    "git": 0.06,
+    "human-truth": 0.56,
+    "job-hunt": 0.7,
+    "tools": 0.14
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h097",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.41,
+    "content-creation": 0.17,
+    "git": 0.4,
+    "human-truth": 0.12,
+    "job-hunt": 0.1,
+    "tools": 0.22
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h104",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.21,
+    "content-creation": 0.14,
+    "git": 0.22,
+    "human-truth": 0.24,
+    "job-hunt": 0.06,
+    "tools": 0.25
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h113",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.18,
+    "content-creation": 0.08,
+    "git": 0.02,
+    "human-truth": 0.36,
+    "job-hunt": 0.03,
+    "tools": 0.86
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h118",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.35,
+    "content-creation": 0.04,
+    "git": 0.02,
+    "human-truth": 0.13,
+    "job-hunt": 0.02,
+    "tools": 0.9
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h130",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.41,
+    "content-creation": 0.12,
+    "git": 0.19,
+    "human-truth": 0.19,
+    "job-hunt": 0.05,
+    "tools": 0.74
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h139",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.45,
+    "content-creation": 0.13,
+    "git": 0.52,
+    "human-truth": 0.2,
+    "job-hunt": 0.04,
+    "tools": 0.78
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h146",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.18,
+    "content-creation": 0.23,
+    "git": 0.27,
+    "human-truth": 0.23,
+    "job-hunt": 0.06,
+    "tools": 0.2
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h154",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.27,
+    "content-creation": 0.27,
+    "git": 0.08,
+    "human-truth": 0.43,
+    "job-hunt": 0.18,
+    "tools": 0.15
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h157",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.44,
+    "content-creation": 0.38,
+    "git": 0.04,
+    "human-truth": 0.32,
+    "job-hunt": 0.54,
+    "tools": 0.32
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h158",
+   "picked": [
+    "job-hunt"
+   ],
+   "p": {
+    "cloud-sessions": 0.43,
+    "content-creation": 0.09,
+    "git": 0.11,
+    "human-truth": 0.23,
+    "job-hunt": 0.84,
+    "tools": 0.48
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h164",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.34,
+    "content-creation": 0.05,
+    "git": 0.17,
+    "human-truth": 0.12,
+    "job-hunt": 0.05,
+    "tools": 0.73
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h177",
+   "picked": [
+    "content-creation"
+   ],
+   "p": {
+    "cloud-sessions": 0.32,
+    "content-creation": 0.77,
+    "git": 0.03,
+    "human-truth": 0.5,
+    "job-hunt": 0.32,
+    "tools": 0.26
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h191",
+   "picked": [
+    "content-creation",
+    "job-hunt"
+   ],
+   "p": {
+    "cloud-sessions": 0.4,
+    "content-creation": 0.83,
+    "git": 0.22,
+    "human-truth": 0.39,
+    "job-hunt": 0.6,
+    "tools": 0.31
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h192",
+   "picked": [
+    "job-hunt",
+    "content-creation"
+   ],
+   "p": {
+    "cloud-sessions": 0.37,
+    "content-creation": 0.76,
+    "git": 0.1,
+    "human-truth": 0.52,
+    "job-hunt": 0.8,
+    "tools": 0.14
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h194",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.41,
+    "content-creation": 0.07,
+    "git": 0.46,
+    "human-truth": 0.1,
+    "job-hunt": 0.04,
+    "tools": 0.51
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h207",
+   "picked": [
+    "tools",
+    "content-creation"
+   ],
+   "p": {
+    "cloud-sessions": 0.29,
+    "content-creation": 0.61,
+    "git": 0.05,
+    "human-truth": 0.2,
+    "job-hunt": 0.28,
+    "tools": 0.63
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h236",
+   "picked": [
+    "git"
+   ],
+   "p": {
+    "cloud-sessions": 0.37,
+    "content-creation": 0.06,
+    "git": 0.79,
+    "human-truth": 0.1,
+    "job-hunt": 0.06,
+    "tools": 0.45
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h253",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.36,
+    "content-creation": 0.03,
+    "git": 0.02,
+    "human-truth": 0.08,
+    "job-hunt": 0.02,
+    "tools": 0.87
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h283",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.13,
+    "content-creation": 0.07,
+    "git": 0.02,
+    "human-truth": 0.08,
+    "job-hunt": 0.02,
+    "tools": 0.44
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h312",
+   "picked": [],
+   "p": {
+    "cloud-sessions": 0.25,
+    "content-creation": 0.08,
+    "git": 0.1,
+    "human-truth": 0.12,
+    "job-hunt": 0.13,
+    "tools": 0.13
+   },
+   "outcome": "jev"
+  },
+  {
+   "id": "h313",
+   "picked": [
+    "tools"
+   ],
+   "p": {
+    "cloud-sessions": 0.28,
+    "content-creation": 0.04,
+    "git": 0.03,
+    "human-truth": 0.08,
+    "job-hunt": 0.02,
+    "tools": 0.72
+   },
+   "outcome": "jev"
+  }
+ ]
+}

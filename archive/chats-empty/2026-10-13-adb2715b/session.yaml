@@ -1,0 +1,7 @@
+id: adb2715b-a281-4bb4-920d-8359f4176030
+started: 2026-10-13T19:39:32
+title:            # set with scripts/save-conversation.ps1 -Slug <title> (or /wrap-up); renames the folder
+projects: []      # job-hunt, content-creation, none
+tasks: []
+status: open      # open | closed
+tokens:           # written by scripts/save-conversation.ps1

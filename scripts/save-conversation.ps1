@@ -19,7 +19,7 @@ $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 . (Join-Path $PSScriptRoot '..\.claude\hooks\chat-lib.ps1')
 
-$LogDir = Join-Path $env:USERPROFILE '.claude\projects\E--Rahul-Workspace'
+$LogDir = Join-Path $env:USERPROFILE '.claude\projects\E--Workspace'
 if (-not $SessionId) { $SessionId = $env:CLAUDE_CODE_SESSION_ID }
 
 # ---- Find the session log ----
@@ -283,6 +283,7 @@ if ($DryRun) {
         if ($title) { $st = [regex]::Replace($st, '(?m)^title:.*$', "title: $title") }
         $tokLine = ('tokens: {{input: {0}, output: {1}, cache_read: {2}, cache_write: {3}, total: {4}}}' -f $tok.input, $tok.output, $tok.cache_read, $tok.cache_write, $total)
         if ($st -match '(?m)^tokens:') { $st = [regex]::Replace($st, '(?m)^tokens:.*$', $tokLine) } else { $st = $st.TrimEnd() + "`n$tokLine`n" }
+        if (-not $st.EndsWith("`n")) { $st += "`n" }
         Write-Text $sf $st
     }
 }

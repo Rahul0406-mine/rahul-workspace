@@ -1,0 +1,22 @@
+# Entries removed from workspace.yaml on 2026-10-16: staging folders already placed.
+retired:
+  Building/handy-pause-media/:
+    format: mixed (ps1, ahk, yaml)
+    purpose: "Pause media while Handy records, resume after (DEC-104). Method copied from Handy pull request 1028."
+    written_by: Claude
+    status: placed 2026-10-15 to Work/handy/ (only media.log and placement.yaml remain here)
+    git: untracked
+    files:
+      media.ps1:              { purpose: pauses the playing Windows media session, resumes only that one }
+      handy-pause-media.ahk:  { purpose: AutoHotkey version 2 script on Ctrl+Space and Escape, calls media.ps1 }
+      media.log:              { purpose: one line per pause or resume, for testing }
+      placement.yaml:         { purpose: file, live path, status (also covers Building/third-project) }
+  Building/third-project/:
+    format: md
+    purpose: "Staged CLAUDE.md with the third project Workspace (DEC-102) and the user-level voice input rule (DEC-104)."
+    written_by: Claude
+    status: placed 2026-10-15 (CLAUDE.md and C:/Users/DELL/.claude/CLAUDE.md)
+    git: untracked
+    files:
+      CLAUDE.md:       { purpose: workspace CLAUDE.md with three projects }
+      user-CLAUDE.md:  { purpose: goes live as C:/Users/DELL/.claude/CLAUDE.md }

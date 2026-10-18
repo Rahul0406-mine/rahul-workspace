@@ -1,0 +1,30 @@
+# Parked 2026-10-16 on Rahul's word: work not finished, kept here out of the way. Statuses below are as they stood; nothing here is live unless it says placed.
+# placement.yaml: the Prompt Upgrade mod and where it goes live.
+# Plan: chats/2026-10-16-prompt-upgrade-mod/plan-prompt-upgrade.md
+# Status: staged = built here (and loaded from this session's dev-mods folder), not installed.
+# Move only when Rahul says "place them". Uninstall: delete the live folder.
+files:
+  - file: .claude-plugin/plugin.json
+    live: C:/Users/DELL/.claude/skills/prompt-upgrade/.claude-plugin/plugin.json
+    change: mod manifest (name, version 0.1.0, state contract)
+    status: staged
+  - file: hooks/hooks.json
+    live: C:/Users/DELL/.claude/skills/prompt-upgrade/hooks/hooks.json
+    change: names the hooks module
+    status: staged
+  - file: hooks/register.tsx
+    live: C:/Users/DELL/.claude/skills/prompt-upgrade/hooks/register.tsx
+    change: commands, automatic mode, pane, model calls, history, reload pick-up
+    status: staged
+  - file: hooks/logic.ts
+    live: C:/Users/DELL/.claude/skills/prompt-upgrade/hooks/logic.ts
+    change: which prompts are taken, the two model requests, reading replies, big digits
+    status: staged
+  - file: types/index.d.ts
+    live: C:/Users/DELL/.claude/skills/prompt-upgrade/types/index.d.ts
+    change: state contract (flow, auto, history, view)
+    status: staged
+  - file: tests/prompt-upgrade.test.tsx
+    live: C:/Users/DELL/.claude/skills/prompt-upgrade/tests/prompt-upgrade.test.tsx
+    change: 14 tests (claude plugin test)
+    status: staged

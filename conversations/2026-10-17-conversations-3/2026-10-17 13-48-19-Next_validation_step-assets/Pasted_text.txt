@@ -29,7 +29,6 @@ PS E:\Workspace> $paths = @(
 >>     "Chats",
 >>     "chats",
 >>     "Work\posts\de-slop-log.md",
->>     "Work\playbooks\assivo",
 >>     "Building\jev-shadow-trial",
 >>     "Building\jev-shadow-trial\foreman_logged.py",
 >>     "scripts\doctor.py"
@@ -592,7 +591,6 @@ work:
     status: active
     git: tracked
     contents:
-      assivo/:                      { purpose: "Assivo pilot (approach-notes.html, assivo-cost-model.xlsx)", issue: project or playbook undecided (review D7) }
       01-one-page-endgame.canvas:   { format: canvas, purpose: one-page endgame canvas }
   Work/posts/:
     format: md

@@ -1,0 +1,55 @@
+# Creator table for Rahul: who to follow and study (draft, 2026-10-11)
+# Source: judged.yaml (batch one and borderline). Handles and profile slugs NOT yet verified; blank means not found.
+# LinkedIn activity link format: https://www.linkedin.com/in/<slug>/recent-activity/all/
+# X link format: https://x.com/<handle>
+# Status: draft. Web search hit its limit this turn, so the handle search is incomplete.
+
+creators:
+  - name: Eric Nowoslawski
+    company: Growth Engine X (cold outbound agency)
+    why_follow_or_study: Study first. Published his whole outbound system as 30 Claude Code skills; the most complete public outbound stack found.
+    linkedin_activity_url: ""
+    x_url: ""
+    site: https://growthengine-x.com
+  - name: Alex Lindahl
+    company: Clay (GTM Engineering Architect)
+    why_follow_or_study: One of the first GTM Engineers at Clay; weekly GTM Engineering newsletter. Deepest public Clay source.
+    linkedin_activity_url: ""
+    x_url: ""
+    site: https://gtmengineering.ai/
+  - name: Guillaume Cabane
+    company: HyperGrowth Partners (investor and advisor); runs GTM Engineer School podcast
+    why_follow_or_study: Operator voice on GTM Engineering as a practice; podcast notes call him a recognized figure in the field.
+    linkedin_activity_url: ""
+    x_url: ""
+    site: https://gtmengineerschool.substack.com/
+  - name: Michel Lieben
+    company: ColdIQ (founder and CEO)
+    why_follow_or_study: Publishes tech-stack teardowns and full funnel blueprints with numbers; ColdIQ runs an employee advocacy system.
+    linkedin_activity_url: ""
+    x_url: ""
+    site: ""
+  - name: Alex Vacca
+    company: ColdIQ (co-founder and COO)
+    why_follow_or_study: Writes AI systems and contrarian takes on outbound; a third-party analysis puts his LinkedIn audience near 58,800.
+    linkedin_activity_url: ""
+    x_url: ""
+    site: ""
+  - name: Jai Toor (borderline)
+    company: Deepline (company link not confirmed in search)
+    why_follow_or_study: Borderline in judging. Study only after the five-piece read.
+    linkedin_activity_url: ""
+    x_url: ""
+    site: ""
+  - name: Jesse Ouellette (borderline)
+    company: LeadMagic
+    why_follow_or_study: Borderline in judging. Study only after the five-piece read.
+    linkedin_activity_url: ""
+    x_url: ""
+    site: https://leadmagic.io/
+  - name: Ivan Falco (borderline)
+    company: ColdIQ / Frontal
+    why_follow_or_study: Borderline in judging. Builds Claude Code GTM frameworks and cost-light lead routers.
+    linkedin_activity_url: ""
+    x_url: ""
+    site: ""

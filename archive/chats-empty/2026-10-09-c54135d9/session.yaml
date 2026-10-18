@@ -1,0 +1,7 @@
+id: c54135d9-c038-4457-bcd6-dfd5a15ff664
+started: 2026-10-09T22:14:54
+title:            # set with save-session.ps1 -Slug <title>; renames the folder
+projects: []      # job-hunt, content-creation, none
+tasks: []
+status: open      # open | closed
+tokens:           # written by save-session

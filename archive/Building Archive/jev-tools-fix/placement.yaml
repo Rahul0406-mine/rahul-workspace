@@ -1,0 +1,39 @@
+# Parked 2026-10-16 on Rahul's word: work not finished, kept here out of the way. Statuses below are as they stood; nothing here is live unless it says placed.
+# placement.yaml: Jev tools fix and test. Plan: chats/2026-10-16-jev-tools-fix-and-test/plan-jev-tools-fix-and-test.md
+# Status: staged = built here, not live. Move only when Rahul says "place them".
+files:
+  - file: jev-map/git.md
+    live_path: .claude/jev-map/git.md
+    change: description narrowed; stops git being sent for "is the work done" and "what is next" prompts
+    status: placed 2026-10-16
+  - file: jev-map/tools.md
+    live_path: .claude/jev-map/tools.md
+    change: description narrowed to installing, login, setup, comparing, fixing, keys and cost of tools and AI models; not skills, diagrams or workspace scripts
+    status: placed 2026-10-16
+  - file: jev-map/job-hunt.md
+    live_path: .claude/jev-map/job-hunt.md
+    change: adds GTM research (SaaS, B2B)
+    status: placed 2026-10-16
+  - file: jev-map/cloud-sessions.md
+    live_path: .claude/jev-map/cloud-sessions.md
+    change: none (copied so the folder is a complete set)
+    status: placed 2026-10-16
+  - file: jev-map/content-creation.md
+    live_path: .claude/jev-map/content-creation.md
+    change: none
+    status: placed 2026-10-16
+  - file: jev-map/human-truth.md
+    live_path: .claude/jev-map/human-truth.md
+    change: none
+    status: placed 2026-10-16
+  - file: jev-router-model-ids.patch
+    live_path: "npm global node_modules/jev-router/src/config.mjs (outside the workspace)"
+    change: built-in model ids from Haiku 4.5, Sonnet 5, Opus 5 to Haiku 5.5, Sonnet 5.5, Opus 5.5; used whenever the account model list is not fetched
+    status: staged, needs Rahul's yes (changes jev-router code, like the earlier local fix; lost on npm update)
+  - file: tests/
+    live_path: stays here as the test record
+    change: test-set.json, three runner scripts, results files
+    status: record
+  - file: results.md
+    live_path: stays here
+    status: report for Rahul

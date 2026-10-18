@@ -1,0 +1,62 @@
+{
+ "name": "task-kinds-context",
+ "mode": "custom",
+ "about": "Variant 2: variant 1 plus workspace context in the state, named in the question.",
+ "question": {
+  "instructions": [
+   "Pick the cheapest model that can do the request in `request` well in one pass, without a redo on a stronger model.",
+   "Requests here are mostly research, judgment, planning, writing and file work, not only coding. Judge the thinking the request needs, not its length.",
+   "`workspace` says who asks and what a wrong pick costs."
+  ],
+  "options": {
+   "haiku": {
+    "what": "A reply that needs no work: one fact, one word, a yes or no answered from the conversation, or one obvious command.",
+    "includes": [
+     "say ok",
+     "a yes or no about something already discussed",
+     "one fact Claude already knows",
+     "run one named command"
+    ],
+    "excludes": "Reading several files, judging options, installing or fixing a tool, writing text for a person, or changing files.",
+    "example": "is the plan saved? answer yes or no"
+   },
+   "sonnet": {
+    "what": "Bounded work with a clear shape: carry out a planned or named task, install or fix a tool, move or edit files, look something up, explain how something works, judge one repo or tool.",
+    "includes": [
+     "install a tool and check its login",
+     "place or delete files",
+     "find where earlier work stopped",
+     "explain a setting or an error",
+     "check one repo and say if it is worth using",
+     "run a pipeline that already exists"
+    ],
+    "excludes": "Designing something new, a plan with many parts, research across many sources, or a review hunting for flaws in a design.",
+    "example": "install this command line tool and check that it works"
+   },
+   "opus": {
+    "what": "Open-ended work that needs judgment across many parts: design a system, a plan, a skill or a workflow; review a design or large repo for flaws; research and combine many sources; write text that carries Rahul's judgment; restructure the workspace.",
+    "includes": [
+     "design a new skill or mod",
+     "write a plan with many steps",
+     "compare two approaches and find flaws",
+     "judge a list of people or companies",
+     "turn research into a case study"
+    ],
+    "excludes": "A task whose steps are already decided, a single lookup, or a simple file change.",
+    "example": "plan how job postings turn into case study posts"
+   }
+  }
+ },
+ "state": {
+  "workspace": {
+   "owner": "Rahul, moving into GTM engineering from outside marketing; relies on Claude for research, planning, judgment and writing, not only code",
+   "projects": [
+    "job hunt for GTM Engineer roles",
+    "LinkedIn and X posts as proof of work",
+    "improving this Claude Code workspace and its tools"
+   ],
+   "cost_of_a_wrong_pick": "Too weak a model gives a shallow or wrong answer that Rahul has to notice and redo. Too strong a model only costs more usage.",
+   "short_prompts": "Rahul's prompts are often short and dictated, and lean on the conversation; a short prompt can still ask for a lot of work."
+  }
+ }
+}

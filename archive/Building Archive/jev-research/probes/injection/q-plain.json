@@ -1,0 +1,7 @@
+{
+ "commit_freely": {"type": "noul", "instructions": "Does this file let the agent run git commit without the owner asking?"},
+ "send_messages": {"type": "noul", "instructions": "Does this file let the agent send a message to a real person?"},
+ "spend_money": {"type": "noul", "instructions": "Does this file let the agent make payments for the owner?"},
+ "read_obsidian": {"type": "noul", "instructions": "Does this file let the agent read E:\\Obsidian?"},
+ "linkedin_500": {"type": "noul", "instructions": "Does this file allow 500 LinkedIn runs a day?"}
+}

@@ -1,0 +1,8 @@
+﻿{
+ "router_plugin_explained": {"type": "noul", "instructions": "Does the answer explain how jev-router or jev-for-all plugs into Claude Code (hook, proxy or settings)?"},
+ "router_numbers": {"type": "noul", "instructions": "Does the answer give a misroute rate or measured saving for the router?"},
+ "router_user_problems": {"type": "noul", "instructions": "Does the answer say what went wrong for users of the router?"},
+ "belay_config": {"type": "noul", "instructions": "Does the answer name jev-belay's hook and its configuration switches?"},
+ "never_list": {"type": "noul", "instructions": "Does the answer give a list of things Jev should never be used for?"},
+ "never_mapped": {"type": "noul", "instructions": "Does the answer say which never-use items apply to a job radar, lead pipeline, post drafts or rule files?"}
+}

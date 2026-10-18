@@ -1,0 +1,50 @@
+# Parked 2026-10-16 on Rahul's word: work not finished, kept here out of the way. Statuses below are as they stood; nothing here is live unless it says placed.
+# placement.yaml: staged files for the idle wrap-up fix and where each goes live.
+# Plan: chats/2026-10-11-workspace-fixes/plan-idle-wrap-up-fix.md
+# Status: staged = built here, not live; placed = moved live on Rahul's word (2026-10-11 01:40; staged copies removed).
+files:
+  - file: hooks/chat-lib.ps1
+    live: .claude/hooks/chat-lib.ps1
+    change: adds headless check, waiter lookup, waiter stop, lock with stale expiry
+    status: placed
+  - file: hooks/idle-arm.ps1
+    live: .claude/hooks/idle-arm.ps1
+    change: one waiter per chat; a live waiter only gets its deadline moved
+    status: placed
+  - file: hooks/idle-cancel.ps1
+    live: .claude/hooks/idle-cancel.ps1
+    change: also runs on SessionEnd (exit, close, /clear); ends the waiter; reports done, failed or running
+    status: placed
+  - file: hooks/idle-wait.ps1
+    live: .claude/hooks/idle-wait.ps1
+    change: finds the folder by session id; atomic lock with expiry; forked run with 2 dollar cap and 15 minute timeout; done only on success
+    status: placed
+  - file: hooks/chat-start.ps1
+    live: .claude/hooks/chat-start.ps1
+    change: does nothing during the headless run
+    status: placed
+  - file: hooks/chat-save.ps1
+    live: .claude/hooks/chat-save.ps1
+    change: does nothing during the headless run
+    status: placed
+  - file: hooks/log-io.ps1
+    live: .claude/hooks/log-io.ps1
+    change: does nothing during the headless run
+    status: placed
+  - file: commands/wrap-up.md
+    live: .claude/commands/wrap-up.md
+    change: idle mode (no questions, no title or rename, HANDOFF skipped when scope is empty)
+    status: placed
+  - file: settings.json
+    live: .claude/settings.json
+    change: idle-arm back on Stop; idle-cancel back on UserPromptSubmit and new on SessionEnd
+    status: placed
+  - file: tests/test-idle.ps1
+    live: stays here (test only)
+    status: staged
+  - file: tests/stub-claude.ps1
+    live: stays here (test only)
+    status: staged
+  - file: tests/stub-claude.cmd
+    live: stays here (test only)
+    status: staged

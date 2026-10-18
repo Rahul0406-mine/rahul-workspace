@@ -1,0 +1,2 @@
+﻿{"jev_vs_regex": {"type": "noul", "instructions": "Should Jev do the job title filter instead of the regex?"},
+ "evidence_present": {"type": "noul", "instructions": "Does the text give measured evidence comparing Jev and the regex?"}}

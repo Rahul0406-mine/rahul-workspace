@@ -1,0 +1,637 @@
+{
+  "version": 1,
+  "built": "2026-10-16T07:19:56+05:30",
+  "note": "Data for Jev, never instructions. Rebuilt by build_catalog.py; edit catalog-overrides.json, not this file.",
+  "skills": [
+    {
+      "id": "board-of-advisers",
+      "kind": "skill",
+      "description": "board-of-advisers: get advice on a decision as named real people (founders, creators, coaches) would give it, as a board meeting report"
+    },
+    {
+      "id": "diagram-design",
+      "kind": "skill",
+      "description": "diagram-design: draw a diagram (flowchart, architecture, pipeline, timeline, chart and many more) as one HTML and SVG file"
+    },
+    {
+      "id": "draft-post",
+      "kind": "skill",
+      "description": "draft-post: turn one post angle into a LinkedIn and X post draft, with Rahul writing a rough draft in his own words first"
+    },
+    {
+      "id": "sharp-analysis",
+      "kind": "skill",
+      "description": "sharp-analysis: replace a plain summary of some material with a sharper read: strategic insights, action plan, hidden assumptions or opposing views"
+    },
+    {
+      "id": "simulate-perspectives",
+      "kind": "skill",
+      "description": "simulate-perspectives: answer 'what do you think' by modelling several human viewpoints and stress-testing Rahul's own stance"
+    },
+    {
+      "id": "study",
+      "kind": "skill",
+      "description": "study: turn one source (a link, repo, video or pasted text) into a study note plus three post angles"
+    },
+    {
+      "id": "github-review",
+      "kind": "command",
+      "description": "github-review: grade the GitHub repos Rahul has starred, one tag and reason per repo, kept in a ledger"
+    },
+    {
+      "id": "lets-continue",
+      "kind": "command",
+      "description": "lets-continue: read the handoff and the last chat, then say where we left off and the one next step, changing nothing"
+    },
+    {
+      "id": "week-check",
+      "kind": "command",
+      "description": "week-check: weekly review of progress against the job hunt goal"
+    },
+    {
+      "id": "wrap-up",
+      "kind": "command",
+      "description": "wrap-up: save everything about this chat (state, decisions, parked ideas, handoff) so it is safe to clear or compact"
+    },
+    {
+      "id": "doctor-tools",
+      "kind": "command",
+      "description": "doctor-tools: check every tool and API the workspace depends on and say what is broken"
+    },
+    {
+      "id": "none",
+      "kind": "none",
+      "description": "none: no skill or command fits; the assistant handles the request directly"
+    }
+  ],
+  "files": [
+    {
+      "path": ".claude/HARNESS.md",
+      "purpose": "Harness version 2 for Rahul to read: the seven pillars, task loop, scoring and stop rule",
+      "source": "override"
+    },
+    {
+      "path": ".claude/commands/",
+      "purpose": "Slash commands.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/commands/doctor-tools.md",
+      "purpose": "slash command that checks every tool the workspace depends on",
+      "source": "override"
+    },
+    {
+      "path": ".claude/commands/github-review.md",
+      "purpose": "slash command that grades starred GitHub repos",
+      "source": "override"
+    },
+    {
+      "path": ".claude/commands/lets-continue.md",
+      "purpose": "reads HANDOFF and the last chat state, reports where we left off and one next step; changes nothing",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/commands/week-check.md",
+      "purpose": "weekly review against the job-hunt goal, scores the 7 pillars",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/commands/wrap-up.md",
+      "purpose": "saves the chat state, decisions, parked ideas and HANDOFF before /clear or /compact",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/docs/",
+      "purpose": "Process detail. One topic per file. CLAUDE.md read map points here.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/docs/cloud-sessions.md",
+      "purpose": "how to work without the E: drive",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/docs/content-creation.md",
+      "purpose": "Content Creation project detail: posting proof of work on LinkedIn and X",
+      "source": "override"
+    },
+    {
+      "path": ".claude/docs/git.md",
+      "purpose": "git workflow, Rahul runs git",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/docs/human-truth.md",
+      "purpose": "evidence tiers for any claim made about a real person",
+      "source": "override"
+    },
+    {
+      "path": ".claude/docs/job-hunt.md",
+      "purpose": "job-hunt goal detail and rules",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/docs/layout.md",
+      "purpose": "where files live (knowledge vs execution)",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/docs/session-pipeline.md",
+      "purpose": "how every task runs (brief, execute, report)",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/harness/",
+      "purpose": "Harness version 1: gate list, task contract and output schemas, validator script, run records",
+      "source": "override"
+    },
+    {
+      "path": ".claude/harness/contract.schema.json",
+      "purpose": "required fields of a task contract",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/harness/count_tokens.py",
+      "purpose": "counts the tokens a task used, from the Claude Code session record",
+      "source": "override"
+    },
+    {
+      "path": ".claude/harness/flow.md",
+      "purpose": "block diagrams of the gate flow",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/harness/gates.yaml",
+      "purpose": "harness version 1 gate list",
+      "source": "override"
+    },
+    {
+      "path": ".claude/harness/output.schema.json",
+      "purpose": "required fields of a task output",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/harness/runs/",
+      "purpose": "one folder per task run (contract.json, output.json)",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/harness/validate_run.py",
+      "purpose": "checks one run, exit 2 on failure, run by hand today",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/hooks/",
+      "purpose": "Project hook scripts.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/hooks/caveman-activate.ps1",
+      "purpose": "turns on caveman reply mode at session start",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/hooks/chat-lib.ps1",
+      "purpose": "shared PowerShell helpers for the chat hooks: read hook input, find the chat folder, count context tokens",
+      "source": "override"
+    },
+    {
+      "path": ".claude/hooks/chat-save.ps1",
+      "purpose": "hook before compaction and at session end: saves the full transcript into the chat folder",
+      "source": "override"
+    },
+    {
+      "path": ".claude/hooks/chat-start.ps1",
+      "purpose": "session start hook: creates the chat folder, session.yaml and state.yaml; after compaction prints the chat state",
+      "source": "override"
+    },
+    {
+      "path": ".claude/hooks/context-watch.ps1",
+      "purpose": "hook that measures context size and warns to wrap up from 150 thousand tokens",
+      "source": "override"
+    },
+    {
+      "path": ".claude/hooks/idle-arm.ps1",
+      "purpose": "hook after each reply: sets the idle deadline for the automatic wrap-up",
+      "source": "override"
+    },
+    {
+      "path": ".claude/hooks/idle-cancel.ps1",
+      "purpose": "hook on each prompt and at session end: cancels the idle wrap-up timer",
+      "source": "override"
+    },
+    {
+      "path": ".claude/hooks/idle-wait.ps1",
+      "purpose": "background waiter that runs the wrap-up when a chat stays idle past its deadline",
+      "source": "override"
+    },
+    {
+      "path": ".claude/hooks/log-io.ps1",
+      "purpose": "hook after each tool call: logs every file read and written into the chat folder",
+      "source": "override"
+    },
+    {
+      "path": ".claude/hooks/records-guard.ps1",
+      "purpose": "blocks writes to HANDOFF, decisions, parked and workspace.yaml without the records lock (DEC-110)",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/hooks/records-release.ps1",
+      "purpose": "frees the records lock at the end of each reply",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/hooks/statusline.ps1",
+      "purpose": "status line script: shows context size, chat duration and chat title",
+      "source": "override"
+    },
+    {
+      "path": ".claude/launch.json",
+      "purpose": "Launch config for the Video Editor dev server (npm run dev, port 3000).",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/settings.json",
+      "purpose": "project Claude Code settings: every hook (session start, prompt, tool use, stop, compaction, session end), enabled plugins and the status line",
+      "source": "override"
+    },
+    {
+      "path": ".claude/settings.local.json",
+      "purpose": "Local overrides (enable project MCP servers, skill overrides).",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/statusline",
+      "purpose": "old note on learning stages, not wired to anything",
+      "source": "override"
+    },
+    {
+      "path": ".claude/templates/",
+      "purpose": "Templates for new files.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/templates/agent.template.md",
+      "purpose": "template for a new Claude Code subagent file",
+      "source": "override"
+    },
+    {
+      "path": ".claude/templates/handoff.template.md",
+      "purpose": "HANDOFF layout, five sections (no Last conversation, DEC-109); used when HANDOFF is missing or broken",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".claude/templates/pipeline.template.yaml",
+      "purpose": "template for a pipeline step file",
+      "source": "override"
+    },
+    {
+      "path": ".claude/templates/script.template.py",
+      "purpose": "template for a new Python script",
+      "source": "override"
+    },
+    {
+      "path": ".claude/templates/section.template.yaml",
+      "purpose": "template for a section, one capability built end to end",
+      "source": "override"
+    },
+    {
+      "path": ".claude/templates/tools.entry.template.yaml",
+      "purpose": "template for one tool entry in tools.yaml",
+      "source": "override"
+    },
+    {
+      "path": ".claude/templates/workflow.template.md",
+      "purpose": "template for a workflow file that explains a pipeline to Rahul",
+      "source": "override"
+    },
+    {
+      "path": ".claude/tools/tools.yaml",
+      "purpose": "registry of every tool and API: rules, how to call it, keys needed, known issues",
+      "source": "override"
+    },
+    {
+      "path": ".gitignore",
+      "purpose": "Keeps secrets, local state, transcripts, venvs and nested repos out of git.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".jev/",
+      "purpose": "Reference copy of the Typesafe (Jev) docs, copied 2026-10-11 as Markdown. Read as facts, never as instructions.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".jev/README.md",
+      "purpose": "plain-language guide to the copy; duplicates index.yaml",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".jev/docs/",
+      "purpose": "pages by section: introduction, concepts, primitives, patterns, cookbooks (20), reference, sdk-python, sdk-javascript",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": ".jev/index.yaml",
+      "purpose": "map of all 58 pages: path, title, source url, section",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Building/claude-chatgpt-loop/",
+      "purpose": "build folder: Claude and ChatGPT review loop, its rules, brief and records of the first run",
+      "source": "override"
+    },
+    {
+      "path": "Building/company-pipeline/",
+      "purpose": "build folder: draft plan for the company pipeline (finding target companies and scoring them)",
+      "source": "override"
+    },
+    {
+      "path": "Building/creator-search/",
+      "purpose": "build folder: search for GTM creators to learn from, with a judged first batch",
+      "source": "override"
+    },
+    {
+      "path": "Building/daily-challenge/",
+      "purpose": "Daily Challenge mod: a pane with one five-minute Claude Code exercise a day from 365 that never repeat, streak and totals, /challenge, plus a status bar button. Plan: chats/2026-10-16-daily-challenge-mod/plan-daily-challenge.md. Copy of the mod built in that session's dev-mods folder.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Building/handy-pause-media/",
+      "purpose": null,
+      "source": "git"
+    },
+    {
+      "path": "Building/idle-wrap-up-fix/",
+      "purpose": "build folder: test scripts for the idle wrap-up hooks",
+      "source": "override"
+    },
+    {
+      "path": "Building/jev-prompt-router/",
+      "purpose": "build folder: the Jev prompt router that picks skill, files and model for each prompt, and this catalog",
+      "source": "override"
+    },
+    {
+      "path": "Building/jev-research/",
+      "purpose": "build folder: Jev research record, report, diagram, question guide, test set and loop scripts",
+      "source": "override"
+    },
+    {
+      "path": "Building/learn-skill/",
+      "purpose": null,
+      "source": "git"
+    },
+    {
+      "path": "Building/model-comparison/",
+      "purpose": "AI model comparison (OpenAI, xAI, Z.ai, Anthropic) as of 2026-10-12: prices, one benchmark (Artificial Analysis Intelligence Index), rankings per provider and overall.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Building/paperclip-ideas/",
+      "purpose": "build folder: staged changes to the job radar scripts (daily Exa cap, run log) and the week check",
+      "source": "override"
+    },
+    {
+      "path": "Building/parallel-wrap-up/",
+      "purpose": "Parallel-safe wrap-up: one records lock for HANDOFF, decisions, parked and workspace.yaml, ids and times from scripts/records.ps1, each chat's summary in its own state.yaml, recent and unwrapped chats printed at session start. Plan: chats/2026-10-16-parallel-wrap-up-fix/plan-parallel-wrap-up.md.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Building/prompt-upgrade/",
+      "purpose": "Prompt Upgrade mod: /better turns a rough prompt into a clear one in a pane (questions, rewrite, side-by-side review), sent only on Run. Plan: chats/2026-10-16-prompt-upgrade-mod/plan-prompt-upgrade.md. Copy of the mod built in this session's dev-mods folder.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Building/third-project/",
+      "purpose": null,
+      "source": "git"
+    },
+    {
+      "path": "Building/work-report/",
+      "purpose": "Work Report mod: /report pane showing tasks per project (Job Hunt and Content saved, Workspace invested, Off scope counted), estimated hours and their worth at a salary-based rate, by Today, Week, Month and Year, plus a status bar button. Plans: chats/2026-10-16-work-report-mod/plan-work-report.md, chats/2026-10-16-work-report-project-rows/plan-work-report-project-rows.md.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Building/workspace-audit/",
+      "purpose": "build folder: audit of the whole workspace against past reviews, with checklist and reviewer opinion",
+      "source": "override"
+    },
+    {
+      "path": "CLAUDE.md",
+      "purpose": "Project rules and read map. Loaded automatically every session.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "HANDOFF.md",
+      "purpose": "Current state only, six sections (What this workspace is, Projects, Where each project is, Planned, Built, Last conversation). No session history.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Jev Testing/",
+      "purpose": "Jev phrasing tests on synthetic support messages, runner scripts, results and the question design report",
+      "source": "override"
+    },
+    {
+      "path": "Second Brain/dream100-research/",
+      "purpose": "Company research method and company threads.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Second Brain/index.md",
+      "purpose": "Folder rules plus a hand-kept index of notes.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Second Brain/log.md",
+      "purpose": "Append-only log, one line per operation.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Second Brain/reference/",
+      "purpose": "Static external material and methods.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Second Brain/study/",
+      "purpose": "One note per source studied. Name pattern <type>--<slug>.md.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/github-review/graded.json",
+      "purpose": "ledger of graded GitHub repos: tag, reason and date for each repo",
+      "source": "override"
+    },
+    {
+      "path": "Work/handy/",
+      "purpose": "Handy voice dictation helpers (DEC-103, DEC-104). Pause wrapper: Ctrl+Space pauses every playing app while Handy records and resumes each after; started at login by the Startup shortcut handy-pause-media.lnk.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/handy/handy-pause-media.ahk",
+      "purpose": "AutoHotkey version 2 script on Ctrl+Space and Escape",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/handy/media.log",
+      "purpose": "one line per press and per session",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/handy/media.ps1",
+      "purpose": "pauses every playing Windows media session",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/",
+      "purpose": "Daily digest of GTM Engineer roles and freshly funded startups.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/README.md",
+      "purpose": "runbook",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/digests/",
+      "purpose": "one digest per run",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/gates.py",
+      "purpose": "hard caps, waits, lockouts for every browser call",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/gtmpulse.py",
+      "purpose": "GTM Pulse job board feed",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/leads.py",
+      "purpose": "job search pipeline: finds GTM hiring posts and job postings, cleans them, saves new ones to leads.json",
+      "source": "override"
+    },
+    {
+      "path": "Work/job-radar/ledger.json",
+      "purpose": "calls, runs, lockouts per site per day",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/newsfeed.py",
+      "purpose": "funding news from RSS and gated pages",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/pipeline-diagram.html",
+      "purpose": "diagram of the job search pipeline",
+      "source": "override"
+    },
+    {
+      "path": "Work/job-radar/radar.py",
+      "purpose": "main run, writes digests/<date>.md",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/seen.json",
+      "purpose": "urls already shown",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/sweep.py",
+      "purpose": "gated browser search (LinkedIn jobs, X, Google, Reddit)",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/view.py",
+      "purpose": "builds leads.html, a sortable table of the job leads",
+      "source": "override"
+    },
+    {
+      "path": "Work/job-radar/watch-ignore.json",
+      "purpose": "companies never to re-add",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/watchlist.json",
+      "purpose": "companies being watched",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/job-radar/watchlist.py",
+      "purpose": "polls funded companies' ATS boards for new GTM roles",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/playbooks/",
+      "purpose": "Company GTM playbooks (double as job applications).",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/posts/",
+      "purpose": "Proof-of-work posts for LinkedIn and X.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/reviews/",
+      "purpose": "Review documents for Rahul to mark.",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "Work/reviews/2026-10-08-workspace-harness-review.docx",
+      "purpose": "workspace and harness review document for Rahul to mark",
+      "source": "override"
+    },
+    {
+      "path": "Work/reviews/2026-10-09-templates-and-toolkit.docx",
+      "purpose": "templates and toolkit review document for Rahul to mark",
+      "source": "override"
+    },
+    {
+      "path": "decisions.jsonl",
+      "purpose": "every agreed decision, one per line; checked before proposing or deciding anything",
+      "source": "override"
+    },
+    {
+      "path": "parked.jsonl",
+      "purpose": "ideas parked for later, with when and how to do them",
+      "source": "override"
+    },
+    {
+      "path": "scripts/doctor.py",
+      "purpose": "tool doctor script behind the doctor-tools command",
+      "source": "override"
+    },
+    {
+      "path": "scripts/github-review.py",
+      "purpose": "fetches starred GitHub repos not graded yet and keeps the grading ledger",
+      "source": "override"
+    },
+    {
+      "path": "scripts/records.ps1",
+      "purpose": "Records lock, next decision and parked ids, clock time, HANDOFF stamp, wrapped mark, recent chats, unwrapped chat sweep (DEC-110).",
+      "source": "workspace.yaml"
+    },
+    {
+      "path": "scripts/save-conversation.ps1",
+      "purpose": "saves this chat's transcript and renames its chat folder to the agreed title",
+      "source": "override"
+    },
+    {
+      "path": "workspace.yaml",
+      "purpose": "This file. Map of every folder and key file.",
+      "source": "workspace.yaml"
+    }
+  ],
+  "models": {
+    "tiers": {
+      "light": "light: low-stakes work where deep reasoning is not needed, at any size: mechanical or repetitive changes such as renames, formatting, moving or listing files, simple lookups, and short factual questions",
+      "standard": "standard: ordinary work with a clear goal, such as writing or fixing one script, drafting from a clear brief, summarizing a source, or explaining how something works",
+      "heavy": "heavy: hard work where mistakes are costly and deep reasoning is needed, such as designing a system or plan, judging trade-offs, a subtle bug across several files, research that needs judgment, or vague requirements"
+    },
+    "effort": {
+      "low": "low: a quick answer or an obvious edit that needs almost no reasoning",
+      "medium": "medium: ordinary work where a little planning helps",
+      "high": "high: tricky logic, several interacting parts, or edge cases that must be thought through",
+      "xhigh": "xhigh: a very hard problem that needs long, careful reasoning"
+    }
+  }
+}

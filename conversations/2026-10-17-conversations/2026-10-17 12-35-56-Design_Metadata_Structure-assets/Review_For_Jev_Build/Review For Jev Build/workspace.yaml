@@ -289,7 +289,6 @@ work:
     status: active
     git: tracked
     contents:
-      assivo/:                      { purpose: "Assivo pilot (approach-notes.html, assivo-cost-model.xlsx)", issue: project or playbook undecided (review D7) }
       01-one-page-endgame.canvas:   { format: canvas, purpose: one-page endgame canvas }
   Work/posts/:
     format: md

@@ -1,0 +1,34 @@
+﻿# placement.yaml: Jev shadow trial (DEC-120). Plan: chats/2026-10-16-jev-shadow-trial/plan-jev-shadow-trial-v2.md
+# Status: placed 2026-10-18 on Rahul's "place the jev shadow trial". User settings backup: C:/Users/DELL/.claude/settings.backup-before-jev-shadow-2026-10-18T154421.json
+files:
+  - file: enqueue.mjs
+    live_path: C:/Users/DELL/.foreman/shadow/enqueue.mjs
+    status: placed 2026-10-18
+  - file: worker.py
+    live_path: C:/Users/DELL/.foreman/shadow/worker.py
+    status: placed 2026-10-18
+  - file: foreman_logged.py
+    live_path: C:/Users/DELL/.foreman/shadow/foreman_logged.py
+    status: placed 2026-10-18
+  - file: jfa-shadow.cjs
+    live_path: C:/Users/DELL/.foreman/shadow/jfa-shadow.cjs
+    status: placed 2026-10-18 (built from jfa-shadow.ts against repos/jev-for-all at 4dbd6f9)
+  - file: jev_log.py
+    live_path: C:/Users/DELL/.foreman/shadow/jev_log.py
+    status: placed 2026-10-18
+  - file: jevlog.mjs
+    live_path: C:/Users/DELL/.foreman/shadow/jevlog.mjs
+    status: placed 2026-10-18
+  - file: verdict.mjs
+    live_path: C:/Users/DELL/.foreman/shadow/verdict.mjs
+    status: placed 2026-10-18
+  - file: settings-hooks.json
+    live_path: merged into C:/Users/DELL/.claude/settings.json under hooks (backup first)
+    status: placed 2026-10-18
+  - file: jfa-shadow.ts
+    live_path: stays here (source of jfa-shadow.cjs)
+    status: record
+  - file: tests/
+    live_path: stays here (run-tests.sh, events.jsonl)
+    status: record, 12 of 12 offline tests pass
+

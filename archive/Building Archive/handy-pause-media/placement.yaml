@@ -1,0 +1,24 @@
+# placement.yaml: files built for the Handy pause wrapper and the third project, and where each goes live.
+# Chat: chats/2026-10-15-handy-voice-setup (DEC-102, DEC-103, DEC-104)
+# Status: all placed 2026-10-15 on "place them". media.log here is the test log from before placement.
+files:
+  - file: media.ps1
+    live: Work/handy/media.ps1
+    change: pauses every playing Windows media session and resumes each one it paused (method from Handy pull request 1028, widened to all sessions); logs every session's state at each press; tested on Chrome, about 0.5 seconds; nothing playing means nothing resumes
+    status: placed 2026-10-15
+  - file: handy-pause-media.ahk
+    live: Work/handy/handy-pause-media.ahk
+    change: AutoHotkey version 2 script; Ctrl+Space still reaches Handy, the script adds pause on start and resume on stop; Escape resumes too
+    status: placed 2026-10-15
+  - file: startup shortcut (created at placement)
+    live: C:/Users/DELL/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup/handy-pause-media.lnk
+    change: starts the AutoHotkey script at login
+    status: placed 2026-10-15
+  - file: ../third-project/CLAUDE.md
+    live: CLAUDE.md
+    change: three projects instead of two; new section 3 Workspace; "if none" instead of "if neither"
+    status: placed 2026-10-15
+  - file: ../third-project/user-CLAUDE.md
+    live: C:/Users/DELL/.claude/CLAUDE.md (new file, outside the workspace)
+    change: voice input rule for every project; act on meaning, do not list misheard words
+    status: placed 2026-10-15

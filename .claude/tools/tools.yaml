@@ -3,11 +3,13 @@
 # Check all tools: /doctor-tools (scripts/doctor.py).
 
 rules:
+  windows_default_browser: Windows opens links in Edge despite the Chrome setting; Rahul sets Chrome in Settings, Default apps.
   discovery:
     - State the outcome wanted before picking a tool.
     - Run ToolSearch for a dedicated tool (MCP, plugin, CLI) before browser or computer use.
     - If ToolSearch finds nothing for a tool listed here, use the exact name below and retry; not loaded does not mean not installed.
     - If no tool fits, stop and ask Rahul. Never substitute silently.
+    - Everything (voidtools) is installed and indexes every drive. To find a file, folder or program by name or path anywhere on the computer, run es first (see everything below); it answers in under a second where Get-ChildItem -Recurse or find takes minutes.
     - Web research order - exa, tavily, sgai, TinyFish, then WebSearch/WebFetch. Browser only when a live rendered page is required.
   setup:
     - MCP servers go in .mcp.json; plain REST API keys go in .env. Both gitignored.
@@ -97,8 +99,35 @@ tools:
     when: search and read GitHub repos, issues and READMEs
     invoke: gh search repos "<query>" --sort stars; gh repo view owner/repo
     install: winget install --id GitHub.cli -e (C:\Program Files\GitHub CLI\gh.exe)
-    auth: none for public repos; Rahul runs gh auth login for the rest
+    auth: logged in as Rahul0406-mine (gh auth login, done)
     rules: [read only unless Rahul asks]
+    status: active
+
+  everything:
+    kind: cli
+    when: find files, folders or installed program files by name or path on any drive (C:, E:); first choice for whole-drive searches
+    invoke: es -n 50 <terms>   (es.exe, voidtools Everything command line)
+    examples:
+      - es -n 20 wfn:chrome.exe                  # exact file name anywhere (plain chrome.exe also matches chrome.exe.sig, prefetch files)
+      - es -n 20 folder:jev-for-all              # folders only (works in Git Bash and PowerShell)
+      - es -n 20 -path "C:\Program Files" *.exe  # inside one folder
+      - es -n 50 *.zip dm:today                  # changed today
+      - es -n 20 -size -dm -sort size-descending *.mp4   # with size and date columns
+    install: winget install --id voidtools.Everything -e; winget install --id voidtools.Everything.Cli -e
+    path: es.exe in %LOCALAPPDATA%\Microsoft\WinGet\Packages\voidtools.Everything.Cli_Microsoft.Winget.Source_8wekyb3d8bbwe\ (on the user PATH; shells started before the install need that full path); Everything in C:\Program Files\Everything\
+    settings: '%APPDATA%\Everything\Everything.ini (edit only while Everything is closed: Everything.exe -exit)'
+    excluded_from_index: [E:\Obsidian, E:\Workspace\archive, E:\Workspace\repos]
+    rules:
+      - es first for any name or path search outside E:\Workspace; Grep and Glob stay for text inside files and for searches within the workspace.
+      - Always cap results with -n.
+      - es matches names and paths only, never file contents.
+      - Never open a result inside an excluded folder; the archive and repos rules still apply.
+      - For the list of installed programs use winget list; es finds where their files are.
+    known_issues:
+      - "In Git Bash, switches that start with a slash (/ad, /a-d) are turned into Windows paths and silently match nothing; use the folder: and file: search functions instead."
+      - Right after a restart, es returns error 8 until Everything finishes loading its database (a few seconds; minutes on the very first index).
+      - es answers only while Everything is running (tray icon, starts with Windows). Error 8 "Everything IPC not found" means start it - "C:\Program Files\Everything\Everything.exe" -startup
+    check: /doctor-tools (everything row)
     status: active
 
   jina-reader:
@@ -117,6 +146,7 @@ tools:
     repo: speedyapply/JobSpy
     auth: none
     caps: may be IP rate limited on heavy use; built-in proxy support
+    known_issues: [Google results blocked by a captcha; Google search is not used]
     status: active
 
   staffspy:

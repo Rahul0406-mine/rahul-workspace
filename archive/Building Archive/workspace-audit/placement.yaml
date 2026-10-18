@@ -1,0 +1,14 @@
+# Parked 2026-10-16 on Rahul's word: work not finished, kept here out of the way. Statuses below are as they stood; nothing here is live unless it says placed.
+files:
+  - file: Building/workspace-audit/audit-report.md
+    live_path: Work/reviews/2026-10-11-workspace-audit.md
+    status: staged
+  - file: Building/workspace-audit/checklist.yaml
+    live_path: Work/reviews/2026-10-11-workspace-audit-checklist.yaml
+    status: staged
+  - file: Building/workspace-audit/concurrency-test.md
+    live_path: Work/reviews/2026-10-11-workspace-audit-concurrency.md
+    status: staged
+  - file: Building/workspace-audit/reviewer-opinion.md
+    live_path: Work/reviews/2026-10-11-workspace-audit-reviewer.md
+    status: staged

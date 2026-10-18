@@ -4,6 +4,9 @@
 $ErrorActionPreference = 'SilentlyContinue'
 . (Join-Path $PSScriptRoot 'chat-lib.ps1')
 
+# The automatic idle wrap-up runs on a fork with its own session id; do nothing there.
+if (Test-Headless) { exit 0 }
+
 $in = Read-HookInput
 $sid = $in.session_id
 if (-not $sid) { exit 0 }

@@ -4497,7 +4497,6 @@ The following examples test whether real resources fit the architecture. They id
 |---|---|---|---|
 | `.claude/docs/job-hunt.md` | Career positioning and job-hunt policy | Discovery, qualification, application preparation | Clear policy source, but must remain distinct from operational lead state |
 | `Work/job-radar/README.md` and scripts | Opportunity discovery and supporting tooling | Qualification, shared tools, quality gates | Multiple real workflows are present; preserve their individual behavior |
-| `Work/playbooks/assivo/` | Company-specific research and playbook preparation | Capability proof and application preparation | The registry itself records uncertainty over whether this is a project or a playbook. Keep that unresolved until inspected in context |
 | `Work/posts/angles.md` and the draft | Content selection and creation | Study, evidence review, job-hunt proof of work | Fits the content pipeline; publishing remains unproven |
 | Study and draft-writing skills | Reusable tooling used by content workflows | Knowledge management, insight extraction, quality review | Shared implementation can support pipeline-specific responsibilities |
 | `.claude/docs/human-truth.md` | Evidence standards and claim verification | Company research, playbooks, editorial review | Strong existing governance asset that should be preserved and referenced |
@@ -4599,7 +4598,6 @@ The Job Hunt pipeline owns the outcome of finding and securing suitable employme
 | `Work/job-radar/newsfeed.py` and `gtmpulse.py` | Funding signals and supporting company discovery | **Implemented components.** They provide signals for prioritizing research, not proof that a company is a suitable target. |
 | `Work/job-radar/leads.py` and `view.py` | Separate lead-search and review workflow | **Partially operational.** The runbook distinguishes this from the daily radar. The handoff reports that the first live lead-search run had not yet been completed. |
 | `Work/job-radar/digests/` | Review of discovery results | **Output record exists.** At least one dated digest is present. The process still requires a person to review results and decide what deserves action. |
-| `Work/playbooks/assivo/` | Company-specific research and playbook preparation | **Resource exists, ownership unresolved.** The directory contains an approach document and cost model. Its status as an active company playbook versus a broader project resource still needs confirmation. |
 
 ### Job Hunt findings
 
@@ -4722,7 +4720,6 @@ This is where the inventory has identified concrete work to do before any folder
 | Main knowledge directory differs across records | The registry and layout documentation refer to `Second Brain/`, while an earlier decision records a rename to `brain/`. Neither directory appears in this snapshot. | Treat as a live-state verification issue, not proof that the directory is missing from the actual workspace. |
 | Conversation-directory capitalization differs | `Chats/` appears in the snapshot, while some instructions refer to `chats/`. | Determine the canonical live path and reconcile references. |
 | Registry lists an absent post-review file | `Work/posts/de-slop-log.md` is noted as missing in the registry. | Confirm whether the file is expected, retired, or simply absent from the snapshot. |
-| The company playbook's classification is unsettled | `Work/playbooks/assivo/` contains project-specific materials, but its broader ownership is unresolved. | Decide its responsibility and lifecycle before deciding whether it belongs elsewhere. |
 | Registry status may lag behind actual work | The registry was last updated on 2026-10-14, while the handoff describes later staged work. | Reconcile status and paths against the latest live state. |
 | Workflow maturity is described inconsistently | General instructions describe a shared workflow model, but implemented workflows use different mechanisms. | Record implementation maturity per workflow rather than infer it from the architecture document. |
 
@@ -4857,7 +4854,6 @@ This is a **logical dependency map**, not a claim that every stage is automated 
 |---|---|---|---|
 | Job and funding radar | Search configuration, source access, company watchlist | Daily digests and discovery signals | Scheduling, source coverage, and successful recurring runs |
 | Lead search | Search sources, role criteria, gates | Lead records and review table | First live run, local state, and matching accuracy |
-| Company playbook | Company evidence, hiring context, role requirements | Company-specific playbook | Ownership of the Assivo materials and evidence acceptance criteria |
 | Study | Source material, study instructions, tool references | Study records, possible content angles | Canonical knowledge path and index updates |
 | Draft post | Selected angle, study records | Draft post | Whether the current paths and skill references resolve correctly |
 | Editorial review | Draft, review references, quality criteria | Review findings and any required corrections | Missing review log and whether the prescribed review sequence is followed |
@@ -4927,7 +4923,6 @@ These are the issues I would investigate before making any changes. They are ord
  <box flex="1" gap={1}>
  **Priority 5: Unresolved ownership**
 
- Clarify the purpose and owner of the Assivo materials, the lifecycle of unused or staged tooling, and which records are canonical versus derived references.
  </box>
  </row>
 </box>

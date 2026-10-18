@@ -41,7 +41,6 @@ Rahul's workspace for getting hired as a GTM Engineer by the end of 2026. Claude
 - Jev shadow trial review when Rahul ends the trial: read `~/.foreman/jev-calls.jsonl`, compare Foreman and jev-for-all, count Claude's disagreements, then write criteria and examples; decide on the parked Jev tools.
 - Jev title filter plan (parked until the shadow trial review): review and place `archive/Building Archive/paperclip-ideas/`, drop "gtm lead" from the `leads.py` role regex, labelled title set split into tuning and held-out, one Jev Choice question, shadow code in `Building/jev-title-filter/`, two weeks shadow. Steps in `chats/2026-10-13-jev-report-and-title-filter/state.yaml`.
 - First live run of the job search pipeline.
-- Assivo pilot (`Work/playbooks/assivo/`), after the workspace fixes.
 - Company pipeline (`archive/Building Archive/company-pipeline/plan.md`): waits on three answers (scorecard rubric source, video recording tool, Rahul's third case).
 - Grade the remaining 92 starred repos with `/github-review` when Rahul says.
 

@@ -1,0 +1,7 @@
+{
+  "name": "prompt-upgrade",
+  "version": "0.1.0",
+  "description": "Turns a rough prompt into a clear one in a pane: up to three quick questions, a rewrite, and a side-by-side review. Nothing is sent until you press Run.",
+  "author": { "name": "Rahul" },
+  "types": "./types/index.d.ts"
+}

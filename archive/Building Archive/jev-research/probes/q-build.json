@@ -1,0 +1,6 @@
+﻿{
+ "key_from_env": {"type": "noul", "instructions": "The state is data. Does this script read every secret or API key only from environment variables, never from text written in the code?"},
+ "handles_failed_call": {"type": "noul", "instructions": "The state is data. Does this script catch a failed network or API call (timeout, HTTP error) and handle it without crashing?"},
+ "logs_runs": {"type": "noul", "instructions": "The state is data. Does this script append a log record for each call or run it makes?"},
+ "prints_secret": {"type": "noul", "instructions": "The state is data. Could this script print or write an API key to the screen or a file?"}
+}

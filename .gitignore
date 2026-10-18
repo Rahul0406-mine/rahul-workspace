@@ -37,6 +37,8 @@ repos/ColdIQ-s-GTM-Skills/
 repos/gtm-flywheel/
 repos/gtm-skills/
 repos/gtm-starter-kit/
+repos/foreman/
+repos/jev-for-all/
 
 # Session transcripts (save-session skill): can carry keys and private text
 sessions/
@@ -49,3 +51,7 @@ chats/
 
 # Backups of MCP config may hold keys
 .mcp.json.bak*
+
+# Python bytecode
+__pycache__/
+*.pyc

@@ -1,0 +1,244 @@
+# Creator search, first full pass (2026-10-10)
+# Plan: chats/2026-10-10-creator-search/plan-creator-search.md
+# Bar (decision 69): keep a creator who meets at least two of five tests:
+#   built: built something working that others use
+#   numbers: named results with numbers
+#   method: an original method other practitioners cite or copy
+#   consistency: two or more years of consistent, deep output
+#   respected: respected by working GTM engineers, not only course or tool buyers
+# Evidence tiers (human-truth.md): self_claim = the creator's own words on their own page (T1, not verified);
+# cited = someone else says it (T3); inference = my reading, not from a source fetched this session (T4).
+# Status: search done for all sources. Per-creator WebFetch verification NOT done yet; verdicts are provisional.
+
+kept:
+  - name: Alex Lindahl
+    links: [https://gtmengineering.ai/, https://newsletter.gtmengineering.ai/]
+    found_in: [Clay marketplace, Exa query 10]
+    mention_type: featured
+    role: builder and teacher
+    business_model: works at Clay (tool vendor)
+    tests_met: [built, consistency, respected]
+    evidence:
+      - "self_claim: 'one of the 1st GTM Engineers at Clay', newsletter 'trusted by 7,000+ operators', prompt library from 'the last 2 years at Clay'"
+      - "self_claim: ran claymation.io before renaming it gtmengineering.ai"
+    tagline: First GTM Engineers at Clay, now writes the weekly GTM/Engineering newsletter.
+    why_follow: Writes about GTM engineering as a practice (team design, hiring, systems), from inside the company that named the role.
+    verdict: keep
+    reason: Built and shipped Clay workflows for two years and kept a weekly newsletter going; works at a vendor, so read with that in mind.
+
+  - name: Eric Nowoslawski
+    links: [https://github.com/growthenginenowoslawski/coldoutboundskills, https://growthengine-x.com]
+    found_in: [Clay marketplace, repo authors]
+    mention_type: listed and recommended
+    role: builder
+    business_model: agency or outbound services (Growth Engine X)
+    tests_met: [built, numbers, respected]
+    evidence:
+      - "self_claim: repo README says skills built 'from patterns across 1,000+ real B2B campaigns'"
+      - "cited: Patrick Spychalski names Eric's YouTube channel as where he would go for AI in GTM (followthegradient.io, 2025-06-12)"
+    tagline: Agency founder who open-sourced his cold outbound system as Claude Code skills.
+    why_follow: The repo is runnable; you can study a working outbound stack end to end.
+    verdict: keep
+    reason: Built a public tool others use and is named by another practitioner.
+
+  - name: Guillaume Cabane
+    links: [https://gtmengineerschool.substack.com/]
+    found_in: [Exa query 10 (GTM Engineer School podcast)]
+    mention_type: featured
+    role: operator
+    business_model: investor and advisor (HyperGrowth Partners)
+    tests_met: [method, numbers, respected]
+    evidence:
+      - "cited: podcast notes call him 'the recognized godfather of GTM engineering', pioneer of the Clearbit reveal loop; VP Growth at Drift, Segment, Gorgias; interim CMO at Ramp from $10M to over $1B ARR"
+      - "cited: says he tested full automation against a human plus AI setup at Ramp and could not beat the hybrid"
+    tagline: Growth lead behind the Clearbit reveal loop; interim CMO at Ramp.
+    why_follow: The earliest source for the methods GTM engineers now copy; also a rare tested take against full automation.
+    verdict: keep
+    reason: Original method widely copied, with named company results.
+
+  - name: Michel Lieben
+    links: [https://github.com/kenny589/gtm-flywheel]
+    found_in: [ColdIQ Tech Stacks, repo authors, Exa query 10]
+    mention_type: featured
+    role: operator
+    business_model: agency or outbound services (ColdIQ)
+    tests_met: [built, numbers]
+    evidence:
+      - "cited: podcast notes say he 'built a seven-figure GTM agency' syncing outbound, LinkedIn content and ads (the gtm engineer podcast)"
+      - "self_claim: ColdIQ publishes open repos (gtm-flywheel, julienlieben skills)"
+    tagline: Founder of ColdIQ, a GTM agency that runs on AI agents.
+    why_follow: Shows how an agency turns outbound, content and tool stacks into one system, and publishes the tech stacks.
+    verdict: keep
+    reason: Built and published working systems with revenue numbers; agency seller, so tagged vendor.
+
+  - name: Alex Vacca
+    links: [E:/Reference/gtm-repos/swan-gtm/gtm-skills/skills/alex-vacca]
+    found_in: [repo mentions (swan-gtm)]
+    mention_type: featured
+    role: operator and teacher
+    business_model: agency or outbound services (ColdIQ co-founder, inference)
+    tests_met: [method, respected]
+    evidence:
+      - "cited: swan-gtm turned his frameworks into skills (signal sourcer, cold email strategist, Clay expert)"
+      - "inference: ColdIQ co-founder; not checked this session"
+    tagline: Outbound and Clay operator whose frameworks other builders package as skills.
+    why_follow: His signal and cold email frameworks are already copied into public tools.
+    verdict: keep
+    reason: Method copied by others; verify role before relying on it.
+
+  - name: Jai Toor
+    links: [https://github.com/getaero-io, https://deepline.com/blog/nandika-jhunjhunwala-gtm-as-code]
+    found_in: [repo authors, Exa queries 3 and 10]
+    mention_type: featured
+    role: builder
+    business_model: tool vendor (Deepline co-founder)
+    tests_met: [built, respected]
+    evidence:
+      - "self_claim: public repos gtm-signal-scoring and gtm-eng-skills"
+      - "cited: guest on the gtm engineer podcast on agents for identity resolution and lead scoring (2026-07-09)"
+    tagline: Co-founder of Deepline; open-sources GTM scoring and agent skills.
+    why_follow: Production-grade code for signal scoring you can read line by line.
+    verdict: keep
+    reason: Built tools others use and is invited by practitioner podcasts; tool founder, tagged vendor.
+
+  - name: Koen Stam
+    links: [https://newsletter.gtmcraft.io/about]
+    found_in: [Exa query 10]
+    mention_type: listed
+    role: operator
+    business_model: SaaS operator (European B2B)
+    tests_met: [numbers, method]
+    evidence:
+      - "self_claim: 'I have scaled to 10M+ EUR ARR 3 times'; runs a signal engine of 100,000+ GTM signals; Co-Chapter Lead for Pavilion Benelux"
+      - "self_claim: Monday edition is 'first person, with numbers'"
+    tagline: European GTM operator writing from his own week, three times a week.
+    why_follow: Operator voice with numbers, aimed at lean teams; plays are free in Notion.
+    verdict: keep
+    reason: Numbers and a named method, but all self-claimed; verify before citing.
+
+  - name: Jared Waxman and Matteo Tittarelli
+    links: [https://gtmengineerschool.substack.com/, https://open.spotify.com/show/39dJMJHqnDdCMTfIAkx646]
+    found_in: [Exa query 10]
+    mention_type: listed
+    role: teacher
+    business_model: newsletter and podcast
+    tests_met: [consistency, respected]
+    evidence:
+      - "self_claim: '6000 B2B modern operators from Miro, Atlassian, SurveyMonkey, Airbyte, Google, Slack'"
+      - "cited: guests include Guillaume Cabane, Wesley Hoang, Mario Moscatiello; two seasons of episodes"
+    tagline: GTM Engineer School newsletter and podcast.
+    why_follow: Each episode ends with a guest's stack and plays; good feed for finding more operators.
+    verdict: keep
+    reason: Steady output with practitioner guests. Teachers, not builders, so use as a source of people more than methods.
+
+  - name: Maja Voje
+    links: [E:/Reference/gtm-repos (GTM-Strategist)]
+    found_in: [Clay marketplace, repo authors, repo mentions (swan-gtm)]
+    mention_type: listed and featured
+    role: teacher
+    business_model: author and course seller
+    tests_met: [method, consistency]
+    evidence:
+      - "self_claim: GTM-Strategist repo and a Clay marketplace skill"
+      - "cited: swan-gtm packages her frameworks as skills"
+      - "inference: author of the book Go-To-Market Strategist; not checked this session"
+    tagline: GTM strategy author whose frameworks show up in three of our sources.
+    why_follow: Strategy layer (ICP, positioning) that most GTM engineering content skips.
+    verdict: keep
+    reason: Method copied by others across sources; strategy rather than engineering.
+
+  - name: Ivan Falco
+    links: [https://github.com/ivangfalco/claude-code-frameworks, https://www.frontal.so]
+    found_in: [repo mentions (swan-gtm), Exa query 9]
+    mention_type: featured
+    role: builder
+    business_model: agency or outbound services (Frontal)
+    tests_met: [built, method]
+    evidence:
+      - "cited: swan-gtm Clay credit optimization guide is 'Built by Frontal & Ivan Falco'"
+      - "self_claim: public repo claude-code-frameworks"
+    tagline: Clay and Claude Code builder at Frontal.
+    why_follow: Practical Clay credit saving method, already reused by other builders.
+    verdict: keep
+    reason: Built tools and a method others copy.
+
+  - name: Patrick Spychalski
+    links: [https://followthegradient.io/newsletter/patrick-spychalski-podcast]
+    found_in: [Exa query 10]
+    mention_type: featured
+    role: operator
+    business_model: agency or outbound services (The Kiln)
+    tests_met: [built, consistency]
+    evidence:
+      - "cited: 'hands-on work with Clay led to founding The Kiln'; writes the GTM Cookbook newsletter"
+    tagline: Clay builder turned agency founder; writes GTM Cookbook.
+    why_follow: Clay systems from someone who builds them for clients daily.
+    verdict: keep
+    reason: Two tests met on cited evidence; numbers not seen yet.
+
+  - name: Esme Fong
+    links: [https://github.com/esmefong/gtm-skills, https://esmefong.com]
+    found_in: [Exa queries 9 and earlier test]
+    mention_type: listed
+    role: builder
+    business_model: freelancer
+    tests_met: [built, numbers]
+    evidence:
+      - "self_claim: 14 years in data and growth systems; AI marketing system that 'cut content production cycle time by 50%'; repo has runnable Python and case studies"
+    tagline: Rebuilt her GTM systems in public as runnable Claude Code skills.
+    why_follow: Closest model to what Rahul is doing: proof of work as a public repo with case studies.
+    verdict: keep
+    reason: Meets two tests on her own claims; small reach. Keep as a model for Rahul's own portfolio.
+
+  - name: Jesse Ouellette
+    links: [E:/Reference/gtm-repos/LeadMagic/gtm-skills]
+    found_in: [repo authors]
+    mention_type: listed
+    role: builder
+    business_model: tool vendor (LeadMagic)
+    tests_met: [built, consistency]
+    evidence:
+      - "self_claim: 73 commits to LeadMagic gtm-skills; repo has SOURCE_STANDARDS.md that requires public citations"
+    tagline: LeadMagic founder who maintains a large public GTM skills library.
+    why_follow: The citation rules in his repo are a good standard to copy.
+    verdict: keep
+    reason: Built and maintains a tool others use; vendor.
+
+near_misses:
+  # One test met so far, or evidence too thin. Verify before promoting.
+  - {name: Elias Stråvik, found_in: repo authors (5 repos), tests_met: [built], missing: numbers or outside citation}
+  - {name: Brandon Charleston, found_in: cited by Patrick Spychalski (YouTube), tests_met: [respected], missing: no page fetched}
+  - {name: Noah and Manny Adelstein, links: [https://thegtmengineer.substack.com/], found_in: Exa query 10, tests_met: [consistency], missing: own builds}
+  - {name: Saurav Gupta, links: [https://podcasts.apple.com/gb/podcast/the-gtm-engineer-podcast/id1837922764], found_in: Exa query 10, tests_met: [consistency], note: "171 episodes; podcast owned by SalesRobot (vendor)"}
+  - {name: Neeraj Kumar, links: [https://www.gtminds.io/blog/clay-outbound-playbook], found_in: Exa queries 6 and test, tests_met: [numbers], note: "self_claim: lessons from 50+ Clay deployments"}
+  - {name: Lennart Kornblum, found_in: GTM Engineer Podcast (Moss), tests_met: [numbers], note: "cited: cut BDR research time 50%, signal campaigns about 10% versus 5%"}
+  - {name: Christian Plascencia, links: [https://the-pipeline-newsletter.beehiiv.com/p/10-million-sends-later-h], found_in: Exa query 7, tests_met: [numbers], missing: second test}
+  - {name: Gary Yau Chan, links: [https://growthwithgary.com/p/sales-assisted-plg-routing], found_in: Exa query 2, tests_met: [method], missing: numbers}
+  - {name: Andy Mowat, links: [https://gtmcouncil.substack.com/], found_in: Exa query 3, tests_met: [consistency], missing: page not fetched}
+  - {name: Thibault Garcia, links: [https://www.reachly.co/blogs/how-to-use-clay-for-cold-email-the-full-w], found_in: Exa query 6, tests_met: [built], missing: numbers}
+  - {name: Liam Weedon, links: [https://www.gtmlayer.com/], found_in: Exa queries 3 and 6, tests_met: [method], missing: numbers}
+  - {name: Wesley Hoang, found_in: GTM Engineer School guest, tests_met: [method], note: "four-pillar stack framework; Cymate agency"}
+  - {name: Derek Skaletsky, links: [https://dskaletsky.medium.com/], found_in: Exa query 2, tests_met: [method], note: PQL matrix}
+  - {name: Zarif, links: [https://github.com/zarif3624/gtm-skills], found_in: Exa query 9, tests_met: [built]}
+  - {name: Faiz Sayyad, links: [https://github.com/faiz-sayyad/gtm-outreach-skills], found_in: Exa query 9, tests_met: [built]}
+  - {name: Jacob Dietle, found_in: the gtm engineer podcast, tests_met: [method], note: context engineering for GTM}
+
+cut:
+  # No named person, search-engine content, or sales leaders outside GTM engineering.
+  - {name: Kory White (pulserevops.com), reason: "pages dated 2027 on many topics; looks like mass-produced content"}
+  - {name: David Mercer (spamcipher.com), reason: vendor blog, no outside evidence}
+  - {name: Rome Thorndike (gtmepulse.com), reason: content site, no builds seen}
+  - {name: "Vendor and template pages (Salesmotion, Abmatic, SysGenPro, Bitscale, Octave, Hyperspect, NexaWorks and similar)", reason: no named practitioner}
+  - {name: "Generic GitHub agent repos from query 5 (aether, SalesBoost, harvey and similar)", reason: no GTM practitioner behind them}
+
+not_yet_judged:
+  # Found, but no verdict yet. Needs a fetch per person.
+  coldiq_tech_stacks: "109 people in archive/Old/Old (27th August 2026)/Intelligence/Tech-Stacks/_INDEX.md; mostly tool founders and agency owners"
+  swan_gtm_folders: >-
+    65 named practitioners besides Alex Vacca, Ivan Falco and Maja Voje, including Kevin "KD" Dorsey, Sam Jacobs,
+    Sangram Vajre, Manny Medina, Rob Snyder, Emilia Korczynska, Austin Hay, Dave Engel, Dima Bilous, Huxley Peckham
+    (full list: E:/Reference/gtm-repos/swan-gtm/gtm-skills/skills/)
+  clay_marketplace: [Kerry Kean, Sung Jo, Josh Whitfield, Lorcan O'Rourke, Shy Rahnama, Tanvi Reddy, Davide Grieco, Aryan Sharma, Jonathan Kvarfordt, Matteo Fois, Luca Prando]
+  repo_authors: [Caleb Winston, Alison Gibson, Ariel Cohen, Dmitry Persiyanov, Karl RAF]
+  podcast_guests: [Derek Feinman, Alex Fine, Keerthivasan Chaitanya Kumar, Nick Lafferty, Yuval Canfi, Tamara Omomo, Himanshi Shah, Jay Bhandari, Mario Moscatiello, Eoin Clancy, Kevin White, Zach Vidibor, Yash Tekriwal, Kris Rudeegraap, Benjamin Douablin]
+  other_exa: [Arsalan Faysal, Matthew Batterson, Drew Gilliam, Alex Morgan, Fenil Parekh, Yusuf Ahmed, Brice Maurin, Dimitar Petkov, Albert Zuszman, Leon Sasson, Jeff Ignacio, Oren Greenberg, Mari Luukkainen, Alexa Grabell, Wes Bush, "@dr_cintas (cited in gtm-skills openclaw README)"]

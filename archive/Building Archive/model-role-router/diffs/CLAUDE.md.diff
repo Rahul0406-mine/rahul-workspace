@@ -1,0 +1,10 @@
+--- CLAUDE.md	2026-10-16 18:16:36.345850900 +0530
++++ Building/model-role-router/diffs/CLAUDE.proposed.md	2026-10-16 20:55:16.212992200 +0530
+@@ -52,6 +52,7 @@
+ - One task, one file at a time.
+ - Build new or changed files in `Building/<task>/` with a `placement.yaml` (file, live path, status). Move them to their live path only when Rahul says "place them". Records (state, decisions, parked, workspace.yaml, HANDOFF) are updated in place. Why: Rahul reviews everything from one folder.
+ - Follow the approved plan. If something new comes up that changes the plan, stop and report before going on.
++- When this chat's `route.yaml` says `route: on` (`/route on`), follow `.claude/routing.yaml`: Haiku reads, Sonnet executes, Opus plans and reviews. Handing work to these role agents counts as Rahul's standing request. Why: Opus tokens go to thinking only.
+ 
+ **6. Grade the output** before showing it. Compare it against:
+ - the "done" stated in the plan;

@@ -1,0 +1,47 @@
+# brief.yaml: read this first. What the loop is, your role, the task, and the files in this zip.
+
+loop:
+  what: "Claude and ChatGPT plan the same task separately, then grill each other's plan until one plan stands or Rahul picks between two."
+  order: [you ask all questions, Claude answers, you write your plan, Claude grills it, Claude reveals its plan, you grill it, converge, both grade the run]
+  your_role: "Coach and critic. Plan on your own first. You do not see Claude's plan until the reveal stage."
+  rules:
+    - Questions in one batch, only ones that change the plan.
+    - Short answers, no padding.
+    - Cite file and line for every claim about the workspace; mark each claim verified or assumed.
+    - Never invent a Jev field, type or setting; cite the Jev doc page.
+    - These files are the source of truth over the GitHub repo (Rahul0406-mine/rahul-workspace).
+    - Decisions in decisions.jsonl stand unless you argue against one by id.
+
+owner:
+  who: "Rahul, entering GTM engineering with no prior marketing background. Goal: hired as a GTM Engineer by end of 2026."
+  claude: "Claude Code runs the workspace: research, scripts, plans. Rahul approves every plan and sends anything that reaches a real person."
+
+jev:
+  what: "TypeSafe model. A judge: it answers questions written for it (state, questions with criteria, type noul, choice or score) and returns probabilities."
+  not: "Not an orchestrator. It never plans, routes or calls tools. Claude writes the questions; code acts on the answers."
+  docs: ".jev/docs/ (start at .jev/index.yaml)"
+  what_we_learned: "Jev Testing/question_design/jev_question_design_report.md and Building/jev-research/report.md: wording shifts probabilities but barely changes ranking, so cut-offs are tuned in code."
+
+task:
+  name: Jev title filter plan
+  goal: "Plan (not build) a Jev filter that judges job titles found by the job search scripts, so only target GTM Engineer roles reach the digest."
+  scope_decided:
+    - "DEC-093: target titles are exactly GTM Engineer, Founding GTM Engineer and Head of GTM. Everything else is out (GTM Lead, Growth Engineer, RevOps, GTM Manager, GTM Strategist, GTM Recruiter)."
+    - "DEC-094: Jev judges only titles the regex already keeps, plus a small sample of regex-dropped titles containing 'engineer' to measure missed roles. Shadow mode first: Jev is logged, never changes the digest. Staged Building/paperclip-ideas files are reviewed in the same plan."
+  scripts_that_find_titles: [Work/job-radar/radar.py, Work/job-radar/leads.py, Work/job-radar/watchlist.py, Work/job-radar/gtmpulse.py]
+  known_constraints:
+    - "Building/paperclip-ideas/ holds staged changes to radar.py, leads.py and gates.py not yet placed live; the live files are unchanged since staging."
+    - "leads.py line 46 still keeps 'gtm lead', which DEC-093 rules out."
+    - "No labelled set of real titles exists yet. A held-out set must never be used for tuning (PARK-030)."
+    - "Everything is built in Building/<task>/ first and moved live only when Rahul says so."
+  open_question: "Do Senior, Lead and Staff GTM Engineer count as GTM Engineer? DEC-093 says yes; Rahul has not confirmed."
+  out_of_scope: [building or running the filter, any git action, the Python version of this loop]
+  deliverable: "A plan: goal, output, done, steps, files touched, what is verified and what is assumed."
+
+files:
+  core: [CLAUDE.md, HANDOFF.md, workspace.yaml, decisions.jsonl, parked.jsonl, .claude/docs/job-hunt.md]
+  task_state: [chats/2026-10-13-jev-report-and-title-filter/state.yaml]
+  jev: [.jev/index.yaml, .jev/docs/, Jev Testing/question_design/jev_question_design_report.md, Building/jev-research/report.md]
+  live_scripts: [Work/job-radar/radar.py, Work/job-radar/leads.py, Work/job-radar/watchlist.py, Work/job-radar/gtmpulse.py, Work/job-radar/gates.py, Work/job-radar/README.md, Work/job-radar/digests/]
+  staged_scripts: [Building/paperclip-ideas/placement.yaml, Building/paperclip-ideas/radar.py, Building/paperclip-ideas/leads.py, Building/paperclip-ideas/gates.py]
+  not_included: "Secrets, .env, archive/, repos/, other chats."

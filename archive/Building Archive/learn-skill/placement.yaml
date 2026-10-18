@@ -1,0 +1,23 @@
+# Parked 2026-10-16 on Rahul's word: work not finished, kept here out of the way. Statuses below are as they stood; nothing here is live unless it says placed.
+# placement.yaml: the learning prompt and where it goes.
+# Chat: chats/2026-10-16-learn-anything-skill
+files:
+  - file: chatgpt-learn-prompt.md
+    live: ChatGPT, pasted by Rahul as the instructions of a ChatGPT Project (one chat per subject); version 3, 7266 characters, under the 8000 limit
+    change: version 3 after two ChatGPT reviews (scope boundary, map change rule, cumulative counts, card schedule, eligibility not readiness, source roles, richer state); adds a diagnostic start, a versioned map, evidence based statuses (taught, explained, recognized, applied), predict first for every concept, a new example in every check, dated review cards, a pass rule for the final test, state import checks
+    status: built, waiting on Rahul review and the tests
+  - file: tests.md
+    live: none; Rahul runs these in ChatGPT
+    status: built
+  - file: chatgpt-learn-prompt-v1.md
+    live: none; version 1 kept for comparison
+    status: reference
+  - file: learn/SKILL.md
+    live: none; Claude version, not placed because learning runs in ChatGPT
+    status: dropped, kept for reference
+  - file: learn/templates/map-template.html
+    live: none
+    status: dropped, kept for reference
+  - file: sample-python-thinking/map.html
+    live: none
+    status: dropped, kept for reference

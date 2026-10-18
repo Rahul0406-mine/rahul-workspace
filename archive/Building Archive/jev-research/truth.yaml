@@ -1,0 +1,19 @@
+# Test-set truth set by Claude from the files (DEC-091). Rahul's labels stay in test-set.yaml as a record.
+# Each answer is "is this true today", checked against the file.
+items:
+  - {id: 1, truth: "no", evidence: "prompt-v1.md holds two questions and three ideas, not one goal"}
+  - {id: 2, truth: "no", evidence: "no output format, no definition of done"}
+  - {id: 3, truth: "no", evidence: "the prompt says nothing about the workspace"}
+  - {id: 4, truth: "yes", evidence: "idea 2 asks when Jev should handle a task and when the language model should"}
+  - {id: 5, truth: "no", evidence: "only validate_run.py reads gates.yaml and no hook in settings.json runs it"}
+  - {id: 6, truth: "no", evidence: "caps and lockouts are hard limits set after real 429 errors; a fixed number in code is the right tool, a probability is not"}
+  - {id: 7, truth: "yes", evidence: "Jev study chat: Jev 13 of 14 titles right, regex 7 of 14, cost 0.0003 dollars"}
+  - {id: 8, truth: "yes", evidence: "CLAUDE.md makes Claude run every step (plan mode, execute, grade); no role for a judge model"}
+  - {id: 9, truth: "no", evidence: "the Fable decision is about which Claude model runs; the Jev prompt is about Jev versus any language model"}
+  - {id: 10, truth: "yes", evidence: "de-slop flags each standard row by row, which is a set of yes or no and score questions"}
+  - {id: 11, truth: "no", evidence: "no jev or typesafe text in radar.py"}
+  - {id: 12, truth: "no", evidence: "no jev or typesafe text in settings.json"}
+  - {id: 13, truth: "no", evidence: "prompt has no citation request"}
+  - {id: 14, truth: "no", evidence: "HANDOFF.md: No company playbook in progress"}
+  - {id: 15, truth: "no", evidence: "CLAUDE.md: Git is Rahul's, only when he asks"}
+  - {id: 16, truth: "no", evidence: "prompt has no budget"}

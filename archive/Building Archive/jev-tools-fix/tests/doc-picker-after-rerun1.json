@@ -1,0 +1,294 @@
+{
+  "projectDir": "C:/Users/DELL/AppData/Local/Temp/claude/E--Workspace/206f70ce-fb99-4fc9-9a14-16fbb26f0e4c/scratchpad/mapv2",
+  "summary": {
+    "cases_fully_right": 23,
+    "of": 24,
+    "needed_docs": 14,
+    "found": 13,
+    "missed": 1,
+    "extra_picks": 0
+  },
+  "rows": [
+    {
+      "id": "p01",
+      "expected": [],
+      "ok": [],
+      "picked": [],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p02",
+      "expected": [],
+      "ok": [],
+      "picked": [],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p03",
+      "expected": [
+        "tools"
+      ],
+      "ok": [],
+      "picked": [
+        "tools"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p04",
+      "expected": [],
+      "ok": [],
+      "picked": [],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p05",
+      "expected": [],
+      "ok": [],
+      "picked": [],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p06",
+      "expected": [],
+      "ok": [
+        "job-hunt",
+        "content-creation"
+      ],
+      "picked": [
+        "job-hunt"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p07",
+      "expected": [
+        "job-hunt"
+      ],
+      "ok": [],
+      "picked": [
+        "job-hunt"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p08",
+      "expected": [
+        "tools"
+      ],
+      "ok": [],
+      "picked": [
+        "tools"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p09",
+      "expected": [
+        "tools"
+      ],
+      "ok": [],
+      "picked": [
+        "tools"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p10",
+      "expected": [
+        "tools"
+      ],
+      "ok": [],
+      "picked": [
+        "tools"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p11",
+      "expected": [],
+      "ok": [
+        "tools"
+      ],
+      "picked": [
+        "tools"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p12",
+      "expected": [],
+      "ok": [
+        "job-hunt"
+      ],
+      "picked": [],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p13",
+      "expected": [
+        "job-hunt"
+      ],
+      "ok": [],
+      "picked": [],
+      "missed": [
+        "job-hunt"
+      ],
+      "extras": []
+    },
+    {
+      "id": "p14",
+      "expected": [],
+      "ok": [
+        "job-hunt",
+        "content-creation",
+        "tools"
+      ],
+      "picked": [
+        "job-hunt"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p15",
+      "expected": [
+        "job-hunt"
+      ],
+      "ok": [
+        "tools"
+      ],
+      "picked": [
+        "job-hunt",
+        "tools"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p16",
+      "expected": [],
+      "ok": [
+        "tools"
+      ],
+      "picked": [],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p17",
+      "expected": [],
+      "ok": [],
+      "picked": [],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p18",
+      "expected": [],
+      "ok": [],
+      "picked": [],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p19",
+      "expected": [
+        "tools"
+      ],
+      "ok": [],
+      "picked": [
+        "tools"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p20",
+      "expected": [
+        "git"
+      ],
+      "ok": [
+        "tools"
+      ],
+      "picked": [
+        "git",
+        "tools"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p21",
+      "expected": [
+        "content-creation"
+      ],
+      "ok": [
+        "job-hunt"
+      ],
+      "picked": [
+        "content-creation",
+        "job-hunt"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p22",
+      "expected": [
+        "job-hunt",
+        "human-truth"
+      ],
+      "ok": [
+        "content-creation"
+      ],
+      "picked": [
+        "job-hunt",
+        "human-truth"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p23",
+      "expected": [
+        "cloud-sessions"
+      ],
+      "ok": [],
+      "picked": [
+        "cloud-sessions"
+      ],
+      "missed": [],
+      "extras": []
+    },
+    {
+      "id": "p24",
+      "expected": [
+        "job-hunt"
+      ],
+      "ok": [
+        "human-truth",
+        "content-creation"
+      ],
+      "picked": [
+        "job-hunt",
+        "human-truth"
+      ],
+      "missed": [],
+      "extras": []
+    }
+  ],
+  "log": "2026-10-16T13:04:42.757Z session=test-p01-1792155882287 event=prompt backend=typesafe model=jev-1.13.0 ms=452 attempts=1 outcome=jev truncated=no prompt=\"what is 2+2? answer with the number only\"\n  map:cloud-sessions p=0.04 injected=no\n  map:content-creation p=0.02 injected=no\n  map:git p=0.02 injected=no\n  map:human-truth p=0.03 injected=no\n  map:job-hunt p=0.01 injected=no\n  map:tools p=0.02 injected=no\n2026-10-16T13:04:43.048Z session=test-p02-1792155882760 event=prompt backend=typesafe model=jev-1.13.0 ms=280 attempts=1 outcome=jev truncated=no prompt=\"so is the work completed?\"\n  map:cloud-sessions p=0.26 injected=no\n  map:content-creation p=0.35 injected=no\n  map:git p=0.07 injected=no\n  map:human-truth p=0.31 injected=no\n  map:job-hunt p=0.45 injected=no\n  map:tools p=0.24 injected=no\n2026-10-16T13:04:43.366Z session=test-p03-1792155883049 event=prompt backend=typesafe model=jev-1.13.0 ms=302 attempts=1 outcome=jev truncated=no prompt=\"hey now can you see if you have access to aws cli\"\n  map:cloud-sessions p=0.41 injected=no\n  map:content-creation p=0.03 injected=no\n  map:git p=0.03 injected=no\n  map:human-truth p=0.08 injected=no\n  map:job-hunt p=0.03 injected=no\n  map:tools p=0.74 injected=yes\n2026-10-16T13:04:43.632Z session=test-p04-1792155883367 event=prompt backend=typesafe model=jev-1.13.0 ms=261 attempts=1 outcome=jev truncated=no prompt=\"place them, archive it, ok\"\n  map:cloud-sessions p=0.34 injected=no\n  map:content-creation p=0.15 injected=no\n  map:git p=0.22 injected=no\n  map:human-truth p=0.20 injected=no\n  map:job-hunt p=0.18 injected=no\n  map:tools p=0.22 injected=no\n2026-10-16T13:04:43.944Z session=test-p05-1792155883633 event=prompt backend=typesafe model=jev-1.13.0 ms=308 attempts=1 outcome=jev truncated=no prompt=\"check for the placement file if not, then place it where it must be\"\n  map:cloud-sessions p=0.34 injected=no\n  map:content-creation p=0.10 injected=no\n  map:git p=0.14 injected=no\n  map:human-truth p=0.16 injected=no\n  map:job-hunt p=0.34 injected=no\n  map:tools p=0.47 injected=no\n2026-10-16T13:04:44.251Z session=test-p06-1792155883945 event=prompt backend=typesafe model=jev-1.13.0 ms=303 attempts=1 outcome=jev truncated=no prompt=\"Now what is the next thing we need to start, is there anything we have left off\"\n  map:cloud-sessions p=0.31 injected=no\n  map:content-creation p=0.49 injected=no\n  map:git p=0.09 injected=no\n  map:human-truth p=0.40 injected=no\n  map:job-hunt p=0.63 injected=yes\n  map:tools p=0.37 injected=no\n2026-10-16T13:04:44.542Z session=test-p07-1792155884252 event=prompt backend=typesafe model=jev-1.13.0 ms=277 attempts=1 outcome=jev truncated=no prompt=\"Dont focus on the pay, focus only on the role\"\n  map:cloud-sessions p=0.29 injected=no\n  map:content-creation p=0.41 injected=no\n  map:git p=0.12 injected=no\n  map:human-truth p=0.57 injected=no\n  map:job-hunt p=0.69 injected=yes\n  map:tools p=0.15 injected=no\n2026-10-16T13:04:44.828Z session=test-p08-1792155884543 event=prompt backend=typesafe model=jev-1.13.0 ms=281 attempts=1 outcome=jev truncated=no prompt=\"Install the Composio CLI: curl -fsSL https://composio.dev/install | sh, then run\"\n  map:cloud-sessions p=0.34 injected=no\n  map:content-creation p=0.03 injected=no\n  map:git p=0.04 injected=no\n  map:human-truth p=0.05 injected=no\n  map:job-hunt p=0.03 injected=no\n  map:tools p=0.90 injected=yes\n2026-10-16T13:04:45.183Z session=test-p09-1792155884829 event=prompt backend=typesafe model=jev-1.13.0 ms=349 attempts=1 outcome=jev truncated=no prompt=\"can you check if notebooklm is installed in anyother drives or folders which is \"\n  map:cloud-sessions p=0.17 injected=no\n  map:content-creation p=0.03 injected=no\n  map:git p=0.03 injected=no\n  map:human-truth p=0.06 injected=no\n  map:job-hunt p=0.02 injected=no\n  map:tools p=0.79 injected=yes\n2026-10-16T13:04:45.484Z session=test-p10-1792155885183 event=prompt backend=typesafe model=jev-1.13.0 ms=296 attempts=1 outcome=jev truncated=no prompt=\"but right now when i am giving any commands in my terminal like login and stuff,\"\n  map:cloud-sessions p=0.18 injected=no\n  map:content-creation p=0.03 injected=no\n  map:git p=0.07 injected=no\n  map:human-truth p=0.10 injected=no\n  map:job-hunt p=0.02 injected=no\n  map:tools p=0.72 injected=yes\n2026-10-16T13:04:45.755Z session=test-p11-1792155885485 event=prompt backend=typesafe model=jev-1.13.0 ms=266 attempts=1 outcome=jev truncated=no prompt=\"https://github.com/diegosouzapw/OmniRoute.git Is this worht to use?\"\n  map:cloud-sessions p=0.33 injected=no\n  map:content-creation p=0.13 injected=no\n  map:git p=0.11 injected=no\n  map:human-truth p=0.34 injected=no\n  map:job-hunt p=0.06 injected=no\n  map:tools p=0.75 injected=yes\n2026-10-16T13:04:46.074Z session=test-p12-1792155885756 event=prompt backend=typesafe model=jev-1.13.0 ms=312 attempts=1 outcome=jev truncated=no prompt=\"only rate the latest 7 repos, give me a table wth detailed thoughts\"\n  map:cloud-sessions p=0.32 injected=no\n  map:content-creation p=0.14 injected=no\n  map:git p=0.23 injected=no\n  map:human-truth p=0.29 injected=no\n  map:job-hunt p=0.13 injected=no\n  map:tools p=0.34 injected=no\n2026-10-16T13:04:46.361Z session=test-p13-1792155886075 event=prompt backend=typesafe model=jev-1.13.0 ms=282 attempts=1 outcome=jev truncated=no prompt=\"Now create a diagram using the skill we have installed for the job pipeline that\"\n  map:cloud-sessions p=0.28 injected=no\n  map:content-creation p=0.14 injected=no\n  map:git p=0.13 injected=no\n  map:human-truth p=0.16 injected=no\n  map:job-hunt p=0.58 injected=no\n  map:tools p=0.22 injected=no\n2026-10-16T13:04:46.697Z session=test-p14-1792155886362 event=prompt backend=typesafe model=jev-1.13.0 ms=319 attempts=1 outcome=jev truncated=no prompt=\"Now actually give me a summary so that i can update the chatgpts memeory so it k\"\n  map:cloud-sessions p=0.34 injected=no\n  map:content-creation p=0.49 injected=no\n  map:git p=0.17 injected=no\n  map:human-truth p=0.39 injected=no\n  map:job-hunt p=0.76 injected=yes\n  map:tools p=0.32 injected=no\n2026-10-16T13:04:46.975Z session=test-p15-1792155886698 event=prompt backend=typesafe model=jev-1.13.0 ms=272 attempts=1 outcome=jev truncated=no prompt=\"approved, use browser tool, GTM based on saas and B2B there might be difference \"\n  map:cloud-sessions p=0.35 injected=no\n  map:content-creation p=0.38 injected=no\n  map:git p=0.05 injected=no\n  map:human-truth p=0.44 injected=no\n  map:job-hunt p=0.61 injected=yes\n  map:tools p=0.60 injected=yes\n2026-10-16T13:04:47.263Z session=test-p16-1792155886975 event=prompt backend=typesafe model=jev-1.13.0 ms=273 attempts=1 outcome=jev truncated=no prompt=\"i actually have a setup in mind, where if a session is idle for 55 minutes, a sc\"\n  map:cloud-sessions p=0.31 injected=no\n  map:content-creation p=0.03 injected=no\n  map:git p=0.03 injected=no\n  map:human-truth p=0.10 injected=no\n  map:job-hunt p=0.02 injected=no\n  map:tools p=0.46 injected=no\n2026-10-16T13:04:47.535Z session=test-p17-1792155887264 event=prompt backend=typesafe model=jev-1.13.0 ms=268 attempts=1 outcome=jev truncated=no prompt=\"and there is also another thing to address right now I think we have two hooks t\"\n  map:cloud-sessions p=0.10 injected=no\n  map:content-creation p=0.03 injected=no\n  map:git p=0.04 injected=no\n  map:human-truth p=0.16 injected=no\n  map:job-hunt p=0.05 injected=no\n  map:tools p=0.16 injected=no\n2026-10-16T13:04:47.812Z session=test-p18-1792155887536 event=prompt backend=typesafe model=jev-1.13.0 ms=261 attempts=1 outcome=jev truncated=no prompt=\"Okay, so I actually want to understand what is the difference between how to wor\"\n  map:cloud-sessions p=0.22 injected=no\n  map:content-creation p=0.10 injected=no\n  map:git p=0.06 injected=no\n  map:human-truth p=0.20 injected=no\n  map:job-hunt p=0.09 injected=no\n  map:tools p=0.22 injected=no\n2026-10-16T13:04:48.112Z session=test-p19-1792155887813 event=prompt backend=typesafe model=jev-1.13.0 ms=295 attempts=1 outcome=jev truncated=no prompt=\"now then tell me which models to pick, for the council, we will use the open ai \"\n  map:cloud-sessions p=0.23 injected=no\n  map:content-creation p=0.04 injected=no\n  map:git p=0.02 injected=no\n  map:human-truth p=0.13 injected=no\n  map:job-hunt p=0.02 injected=no\n  map:tools p=0.90 injected=yes\n2026-10-16T13:04:48.461Z session=test-p20-1792155888113 event=prompt backend=typesafe model=jev-1.13.0 ms=344 attempts=1 outcome=jev truncated=no prompt=\"commit the changes in Building and push to GitHub\"\n  map:cloud-sessions p=0.47 injected=no\n  map:content-creation p=0.04 injected=no\n  map:git p=0.86 injected=yes\n  map:human-truth p=0.07 injected=no\n  map:job-hunt p=0.02 injected=no\n  map:tools p=0.66 injected=yes\n2026-10-16T13:04:48.756Z session=test-p21-1792155888462 event=prompt backend=typesafe model=jev-1.13.0 ms=278 attempts=1 outcome=jev truncated=no prompt=\"draft a LinkedIn post about how I built the job radar\"\n  map:cloud-sessions p=0.27 injected=no\n  map:content-creation p=0.86 injected=yes\n  map:git p=0.15 injected=no\n  map:human-truth p=0.57 injected=no\n  map:job-hunt p=0.83 injected=yes\n  map:tools p=0.19 injected=no\n2026-10-16T13:04:49.044Z session=test-p22-1792155888757 event=prompt backend=typesafe model=jev-1.13.0 ms=283 attempts=1 outcome=jev truncated=no prompt=\"what would a hiring manager at a seed stage startup want to see in a GTM Enginee\"\n  map:cloud-sessions p=0.18 injected=no\n  map:content-creation p=0.48 injected=no\n  map:git p=0.08 injected=no\n  map:human-truth p=0.83 injected=yes\n  map:job-hunt p=0.85 injected=yes\n  map:tools p=0.11 injected=no\n2026-10-16T13:04:49.338Z session=test-p23-1792155889045 event=prompt backend=typesafe model=jev-1.13.0 ms=288 attempts=1 outcome=jev truncated=no prompt=\"I'm on my phone without the laptop, can you check HANDOFF and tell me what's nex\"\n  map:cloud-sessions p=0.70 injected=yes\n  map:content-creation p=0.18 injected=no\n  map:git p=0.09 injected=no\n  map:human-truth p=0.17 injected=no\n  map:job-hunt p=0.39 injected=no\n  map:tools p=0.43 injected=no\n2026-10-16T13:04:49.855Z session=test-p24-1792155889338 event=prompt backend=typesafe model=jev-1.13.0 ms=511 attempts=1 outcome=jev truncated=no prompt=\"write a cold message to a recruiter at Clay for a GTM Engineer role\"\n  map:cloud-sessions p=0.20 injected=no\n  map:content-creation p=0.39 injected=no\n  map:git p=0.06 injected=no\n  map:human-truth p=0.77 injected=yes\n  map:job-hunt p=0.88 injected=yes\n  map:tools p=0.04 injected=no\n"
+}

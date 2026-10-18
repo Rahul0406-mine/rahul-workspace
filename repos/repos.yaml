@@ -96,3 +96,23 @@ repos:
   - id: gtm-starter-kit
     folder: gtm-starter-kit
     verdict: unknown (not in README; nested git repo, gitignored)
+  - id: foreman
+    folder: foreman
+    upstream: https://github.com/thruwire/foreman
+    pinned: c3142ef (2026-10-15)
+    verdict: installed for the Jev shadow trial from 2026-10-16, no end date (DEC-120)
+    why: Jev supervises a coding worker (Codex here; Claude Code support is a placeholder upstream). Adapter, validator, policy and responsibility definitions in code.
+    install: own venv at repos/foreman/.venv (Python 3.12), command repos/foreman/.venv/Scripts/foreman.exe
+    start_here: [README.md, src/foreman/foreman/jev.py, src/foreman/policy.py, src/foreman/responsibilities/definitions/, docs/]
+    topics: [jev, supervision, coding-agents]
+    git: nested git repo, in .gitignore
+  - id: jev-for-all
+    folder: jev-for-all
+    upstream: https://github.com/emirbartu/jev-for-all
+    pinned: 4dbd6f9 (2026-10-16)
+    verdict: installed for the Jev shadow trial from 2026-10-16, no end date (DEC-120)
+    why: Jev picks skill, subagent and model tier per prompt inside Claude Code, OpenCode and Hermes. Reached through its Laya setting on the TypeSafe endpoint, run on Node (no Bun).
+    install: npm install --omit=dev in repos/jev-for-all (node_modules local)
+    start_here: [README.md, WHERE-JEV-WINS.md, adapters/claude-code/README.md, adapters/claude-code/hooks/system-one.ts, src/jev.ts, spec/decisions.json]
+    topics: [jev, routing, skills, claude-code]
+    git: nested git repo, in .gitignore

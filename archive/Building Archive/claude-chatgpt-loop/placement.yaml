@@ -1,0 +1,29 @@
+# Parked 2026-10-16 on Rahul's word: work not finished, kept here out of the way. Statuses below are as they stood; nothing here is live unless it says placed.
+# placement.yaml: files built for the Claude and ChatGPT loop and where each goes live.
+# Plan: chats/2026-10-13-claude-chatgpt-loop/plan-claude-chatgpt-loop.md
+# Status: staged = built here, not live. Move only when Rahul says "place them".
+files:
+  - file: protocol.yaml
+    live: Work/claude-chatgpt-loop/protocol.yaml
+    change: loop rules, stop rule and prompt text for each of the ten stages
+    status: staged
+  - file: brief.yaml
+    live: Work/claude-chatgpt-loop/brief.yaml
+    change: run 1 brief for ChatGPT (loop, roles, Jev, task, file list); also packed inside context-pack.zip
+    status: staged
+  - file: context-pack.zip
+    live: none (upload only)
+    change: 80 files for run 1, secret scan clean
+    status: staged
+  - file: run-01/claude-plan.md
+    live: Work/claude-chatgpt-loop/run-01/claude-plan.md
+    change: Claude's sealed Jev title filter plan, revealed at the reveal stage
+    status: staged
+  - file: run-01/ (opening.txt, exchanges.jsonl, chatgpt/01-plan.md, 02-claude-grills.txt)
+    live: Work/claude-chatgpt-loop/run-01/
+    change: run 1 records
+    status: staged
+  - file: lessons.yaml
+    live: Work/claude-chatgpt-loop/lessons.yaml
+    change: lessons from each run
+    status: staged

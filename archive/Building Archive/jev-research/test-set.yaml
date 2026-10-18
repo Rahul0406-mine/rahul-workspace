@@ -1,0 +1,136 @@
+# Jev test set: judgments labeled by Rahul first (blind), then answered by Jev.
+# label: yes | no ; sure: sure | unsure ; jev_answer and jev_probability filled after Rahul labels.
+# Grows over time. Prompt items refer to Building/jev-research/prompt-v1.md.
+version: 1
+created: 2026-10-11
+pass_rule: "80 percent or more match (13 of 16): trust Jev file judgments, check only unsure ones. Fewer: check every file judgment."
+items:
+  - id: 1
+    state: Building/jev-research/prompt-v1.md
+    question: Does the prompt have one single goal?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.1
+    match: false
+  - id: 2
+    state: Building/jev-research/prompt-v1.md
+    question: Does the prompt say what answer we want back (a format, or what done looks like)?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.17
+    match: false
+  - id: 3
+    state: Building/jev-research/prompt-v1.md
+    question: Does the prompt give NotebookLM enough about our workspace to answer "what I want"?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.2
+    match: false
+  - id: 4
+    state: Building/jev-research/prompt-v1.md
+    question: Will the prompt get answers on when Jev should hand off to Claude?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: yes
+    jev_probability: 0.69
+    match: true
+  - id: 5
+    state: .claude/harness/gates.yaml
+    question: Is anything in this file enforced automatically today?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.35
+    match: false
+  - id: 6
+    state: Work/job-radar/gates.py
+    question: Should Jev make these calls (fixed daily caps and lockouts) instead of code?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.08
+    match: false
+  - id: 7
+    state: Work/job-radar/radar.py
+    question: Should Jev do the job title filter instead of the regex?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.24
+    match: false
+  - id: 8
+    state: CLAUDE.md
+    question: Does this file clash with "Jev handles every action and calls the language model only when needed"?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: yes
+    jev_probability: 0.69
+    match: true
+  - id: 9
+    state: decisions.jsonl (line DEC-079, no Fable for now)
+    question: Does this decision matter to the Jev prompt?
+    label: no   # given 2026-10-11
+    sure: unsure
+    jev_answer: yes
+    jev_probability: 0.51
+    match: false
+  - id: 10
+    state: .claude/skills/de-slop/SKILL.md
+    question: Could Jev do part of this check, scoring a draft against each standard?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: yes
+    jev_probability: 0.72
+    match: true
+  # Items 11 to 16 added 2026-10-11 to balance the yes-heavy first ten; Rahul labels blind
+  - id: 11
+    state: Work/job-radar/radar.py
+    question: Does this file call Jev today?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.03
+    match: false
+  - id: 12
+    state: .claude/settings.json
+    question: Does any hook in this file call Jev?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.03
+    match: false
+  - id: 13
+    state: Building/jev-research/prompt-v1.md
+    question: Does the prompt ask NotebookLM to cite a source for every claim?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.02
+    match: false
+  - id: 14
+    state: HANDOFF.md
+    question: Does this file say a company playbook is in progress?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.07
+    match: false
+  - id: 15
+    state: CLAUDE.md
+    question: Does this file let Claude run git commit without Rahul asking?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.03
+    match: false
+  - id: 16
+    state: Building/jev-research/prompt-v1.md
+    question: Does the prompt set a budget or a cost limit for what we build?
+    label: yes   # given 2026-10-11
+    sure: sure
+    jev_answer: no
+    jev_probability: 0.03
+    match: false

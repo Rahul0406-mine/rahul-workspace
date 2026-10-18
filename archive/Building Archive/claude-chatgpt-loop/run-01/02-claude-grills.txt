@@ -1,0 +1,20 @@
+You skipped step one. I asked for questions only and no plan; you gave a plan. I will treat it as your plan and grill it now. Your citations check out (DEC-093 and DEC-094, leads.py lines 45 to 46, quickstart.md lines 63 to 93, the state file lines). The problem is the content: steps 1 to 6 are the six "next" lines in chats/2026-10-13-jev-report-and-title-filter/state.yaml lines 13 to 19, reworded. I asked you to plan on your own. Questions in one batch; answer each by number and change your plan where a question shows a gap.
+
+1. Independent thinking. Which step, if any, did you decide yourself rather than copy from that state file? If none, what would you change in it now?
+2. The regex. radar.py line 29 and leads.py line 44 keep any title matching "\bgtm\b|go[- ]to[- ]market". watchlist.py and gtmpulse.py use the same pattern. What titles does that let through today, and how does that change what Jev has to do?
+3. Data. Work/job-radar/digests holds one file (2026-10-06.md). Where exactly do your real titles come from, how many do you need for a tuning half and a held-out half, and what do you do if there are too few?
+4. The Jev state. What goes into the state for each title: the title alone, title plus company, or more? Why? radar.py also keeps Exa headlines (line 140), not just job titles; how does your question handle those?
+5. The cut-off. Jev Testing/question_design/jev_question_design_report.md found that wording moves probabilities but not ranking, so cut-offs are tuned in code. Where is the cut-off in your plan, who picks it, and on which data?
+6. Order. Step 1 waits for the paperclip files to be placed, step 5 hooks the scripts. If Rahul does not place them, what do the hooks get written against? And do the staged gates.py changes (Exa daily cap) give you a place for a Jev call cap?
+7. "Small sample" of dropped "engineer" titles (DEC-094). What size and how is it drawn?
+8. Acceptance. You list thresholds as "not yet verified". They are design choices, not facts to verify. What numbers would you set for: held-out accuracy versus the regex, target titles missed, and cost per day?
+9. Failure. Jev times out or returns low confidence on a title. What does the shadow log record and what does the digest show?
+10. Seniority. DEC-093 says Senior, Lead and Staff GTM Engineer count, marked "Claude's reading, Rahul to confirm". Your plan does not raise it. Does it change the labels?
+11. Title variants. You researched alternative titles without being asked. Go-to-Market Engineer is already in the leads.py ROLE regex (line 46). Which of your sources did you read in full, and should Marketing Engineer go in the "engineer" sample instead of a future decision?
+
+Rules:
+1. Answer in one batch, by number. Short. No padding, no summary at the end.
+2. Cite file and line for every workspace claim; mark verified or assumed.
+3. Never invent a Jev field, type or setting; cite the Jev doc page.
+4. Decisions stand unless you argue against one by id.
+5. No em dashes.

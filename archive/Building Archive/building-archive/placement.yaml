@@ -1,0 +1,8 @@
+﻿# Building Archive (DEC-117). Plan: chats/2026-10-16-building-archive/plan-building-archive.md
+# Status: placed 2026-10-16 on "place them"; folder moved to the archive.
+files:
+  - {file: CLAUDE.md, live: CLAUDE.md, change: "Execute bullet: placed folders move to archive/Building Archive/", status: placed 2026-10-16}
+  - {file: archive/archive.yaml, live: archive/archive.yaml, change: "new folder entry archive/Building Archive/, access on request", status: placed 2026-10-16}
+on_place:
+  move_to_archive: [daily-challenge, handy-pause-media, jev-plugins, model-role-router, parallel-wrap-up, work-report, building-archive]
+  then: workspace.yaml keys change from Building/<task>/ to archive/Building Archive/<task>/
