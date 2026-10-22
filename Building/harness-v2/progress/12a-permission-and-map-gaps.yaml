@@ -1,0 +1,15 @@
+step_id: 12a-permission-and-map-gaps
+status: done
+gaps:
+  - gap: 1 stray double quote in Remove-QuotedText (permission-words.ps1)
+    status: done
+    note: quotes handled per line; two or more removes first to last, odd count also removes to end of line; one quote removes from it to end of line
+  - gap: 2 workspace map check (close-check.ps1)
+    status: done
+    note: full path matched as whole path; nested form needs the file inside the folder block by indentation
+tests:
+  test-permission-words.ps1: passed 37, failed 0
+  test-close-check.ps1: passed 47, failed 0
+  test-plan-approval.ps1: passed 16, failed 0
+doubts:
+  - a single stray quote (inch mark alone on a line) removes the rest of that line, which is the safe direction

@@ -1,0 +1,63 @@
+# Brief for phase 2 step 4: the plan approval carrier.
+step_id: 04-plan-approval
+task: harness-v2
+role: executor
+goal: Build plan-approval.ps1, the hook that writes chats/<chat>/plan-approved when Rahul approves a plan, plus its chat-lib helpers, its settings registration and its tests, so the guard can later tell an approved build from an unapproved one.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing you build is live; everything goes in Building/harness-v2/. The design is approved. Facts from the step 4 spike (Building/harness-v2/design/plan-approval-spike.yaml):
+  - Claude Code fires PostToolUse for ExitPlanMode only after Rahul approves the plan; a rejection ends the call as an error (PostToolUseFailure), so PostToolUse does not fire.
+  - The approved result carries plan (the plan text), isAgent and filePath (the saved plan file). In hook input it is expected under tool_response, as for every other tool; accept tool_response.plan and, as a fallback, a top level plan field. Never treat a string result or a result with is_error or an error field as approval.
+  - Only the main session uses plan mode. A call carrying agent_id is a worker: write nothing.
+  - Rule data in this design is JSON (Rahul's decision 2026-10-20), so plan-approved is a small JSON file.
+
+  Build these four files:
+  1. Building/harness-v2/build/.claude/hooks/chat-lib.ps1: a copy of the live E:/Workspace/.claude/hooks/chat-lib.ps1, unchanged, plus a new section at the end "Plan approval helpers" with four functions:
+     - Get-PlanApprovedPath([string]$Dir): Join-Path $Dir 'plan-approved'.
+     - Get-PlanApproved([string]$Dir): returns the parsed JSON object, or $null when the file is missing or does not parse.
+     - Write-PlanApproved([string]$Dir, $Info): writes $Info as one line of JSON with Write-Text (UTF-8, no byte order mark).
+     - Remove-PlanApproved([string]$Dir): deletes the file if present, never throws.
+     Keep the existing style (short comment per function saying why). No file reads on load.
+  2. Building/harness-v2/build/.claude/hooks/plan-approval.ps1: dot-source chat-lib.ps1 from $PSScriptRoot, Read-HookInput, then write plan-approved only when all hold: hook_event_name is PostToolUse; tool_name is ExitPlanMode; no agent_id; the plan text (tool_response.plan, or top level plan) is a non-empty string; Get-HookSessionId gives a session id; Get-ChatDir finds the chat folder (do not create one). The file holds: time (Get-NowText), session_id, plan_file (tool_response.filePath or empty), plan_sha256 (hash of the plan text), source "ExitPlanMode PostToolUse". Then add one line to <chat>/changes.jsonl with Add-JsonLine, same shape as existing rows: {"time": ..., "tool": "ExitPlanMode", "description": "plan approved, plan-approved written"}. Wrap everything in try and catch; print nothing; always exit 0. Header comment: what it does, which event, that it never blocks.
+  3. Building/harness-v2/settings-change.yaml: a new file listing the hook registrations to add at placement. First entry: event PostToolUse, matcher ExitPlanMode, command exactly in the form the live settings use for other hooks (read E:/Workspace/.claude/settings.json, copy the form of the log-io.ps1 entry: powershell -NoProfile -ExecutionPolicy Bypass -File "E:/Workspace/.claude/hooks/plan-approval.ps1"), timeout 10. Comment header: steps 5 adds permission-words.ps1 and close-check.ps1 here; applied by hand at placement; never write settings.json.
+  4. Building/harness-v2/tests/test-plan-approval.ps1: a self contained PowerShell test. It builds a sandbox workspace in a new temporary folder ($env:TEMP\plan-approval-test-<random>) with .claude/hooks/ (copy the two built scripts there, so chat-lib resolves the sandbox as the workspace) and chats/2026-10-20-test/session.yaml containing "id: test-session-1". For each case it pipes a fixture JSON into powershell -NoProfile -ExecutionPolicy Bypass -File <sandbox>/.claude/hooks/plan-approval.ps1 and checks the result. Cases (each prints PASS or FAIL with its name; the script ends with a count and exits 1 if any failed):
+     - approved-exit-plan-mode-writes-file: PostToolUse, ExitPlanMode, tool_response {plan: "# Plan: x", isAgent: false, filePath: "C:/plans/x.md"} writes plan-approved with plan_file C:/plans/x.md and a 64 character plan_sha256, and adds one changes.jsonl row.
+     - rejected-exit-plan-mode-writes-nothing: event PostToolUseFailure with an error writes nothing.
+     - error-result-writes-nothing: PostToolUse with tool_response as the rejection string writes nothing.
+     - empty-plan-writes-nothing.
+     - other-tool-writes-nothing: PostToolUse for Write writes nothing.
+     - worker-call-writes-nothing: same approved input plus agent_id writes nothing.
+     - unknown-session-writes-nothing: session id with no chat folder writes nothing and creates no folder.
+     - malformed-input-exits-zero: input "not json" exits 0 and writes nothing.
+     - second-approval-replaces-first: a second approved input with a different plan replaces the file (new hash).
+     - helpers-remove-and-read: dot-source the sandbox chat-lib.ps1, Remove-PlanApproved then Get-PlanApproved returns $null.
+     - runs-under-one-second: the approved case finishes in under 1000 ms (measure; report the time).
+     Delete the sandbox at the end. Never touch the real chats/ folder.
+  Then run the test yourself (powershell -NoProfile -ExecutionPolicy Bypass -File Building/harness-v2/tests/test-plan-approval.ps1, as its own call) and fix until every case passes.
+read_first:
+  - Building/harness-v2/design/plan-approval-spike.yaml
+  - .claude/hooks/chat-lib.ps1 lines 1 to 90 and 150 to 160 (style, Read-HookInput, Get-ChatDir, Write-Text, Add-JsonLine, Get-NowText, Get-HookSessionId)
+  - .claude/hooks/worker-registry.ps1 (style of a small hook that dot-sources chat-lib)
+  - .claude/settings.json (the form of hook commands only)
+match_style_of:
+  - .claude/hooks/worker-registry.ps1
+  - .claude/hooks/chat-lib.ps1
+write_to:
+  - Building/harness-v2/build/.claude/hooks/chat-lib.ps1
+  - Building/harness-v2/build/.claude/hooks/plan-approval.ps1
+  - Building/harness-v2/settings-change.yaml
+  - Building/harness-v2/tests/test-plan-approval.ps1
+done: |
+  The four files exist; the built chat-lib.ps1 differs from the live one only by the appended helper section; the test runs and every case passes; plan-approval.ps1 prints nothing and exits 0 in every case; settings-change.yaml parses as YAML; no em dashes; no abbreviations in comments.
+progress_file: Building/harness-v2/progress/04-plan-approval.yaml
+resume_from:
+limits:
+  - Write only the four files above and your progress file (the test's sandbox lives in $env:TEMP and is deleted at the end)
+  - Never write records, anything in chats/, .claude/ or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Run each test or check as its own call with nothing else in it (the guard can falsely block a call that mixes a write with a program path)
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+  - Keep your context under about 80K; write your progress file after each file
+return: |
+  Files written; the test output summary (pass count, fail count, the timing); a diff summary of chat-lib.ps1 against the live copy; anything not done and why; doubts.

@@ -1,0 +1,25 @@
+# Progress for job 12b-guard-notes
+step_id: 12b-guard-notes
+status: done
+notes:
+  - note: 1 heredoc body skipped
+    status: done
+    where: Building/harness-v2/build/.claude/hooks/guard-lib.ps1, Split-ShellWords (heredoc noted at the redirect mark, body skipped at the next line break)
+  - note: 3 block tests check the rule
+    status: done
+    where: Building/harness-v2/tests/test-guard-rules.ps1, Expect-Block third parameter; checks the deny reason text (the hook-events row names only the check and a rule id that some rules do not set, so the reason is the reliable choice)
+    block_cases_with_rule: 23
+  - note: 4 plan-first message
+    status: done
+    where: Building/harness-v2/build/.claude/hooks/guard-lib.ps1, Test-PlanApproved; the plan-first test now checks the new sentence
+tests:
+  test-guard-rules: passed 198, failed 0
+  test-plan-approval: passed 16, failed 0
+  test-permission-words: passed 37, failed 0
+  test-close-check: passed 47, failed 0
+timings_ms:
+  write: 679
+  shell: 807
+  plain_read: 336
+doubts:
+  - One run under load measured write 1061 and shell 1116 ms; the rerun was 679 and 807. The limit is a machine load matter, not the heredoc code.

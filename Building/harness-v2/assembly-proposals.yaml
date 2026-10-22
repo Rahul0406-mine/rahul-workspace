@@ -1,0 +1,26 @@
+﻿# Changes to shared root files that the harness closeout chat needs, for the Job Hunt foundation chat (the one assembly writer, DEC-146).
+# Written by the harness closeout chat (chats/2026-10-21-ff5a7839/). Each item names the file, the change and why.
+written: "2026-10-21T19:55:15"
+from_chat: chats/2026-10-21-ff5a7839/
+
+proposals:
+  - file: decisions.jsonl
+    change: "New decision, supersedes 'DEC-140 (plan approval sentence part only)'. Text: plan-approval.ps1 (PostToolUse on ExitPlanMode) writes chats/<chat>/plan-pending, not plan-approved, and logs a 'plan-approval ran' row on every run inside a known chat; permission-words.ps1 turns plan-pending into plan-approved only when Rahul types plan approved (DEC-141); when the plan approval hook was cancelled and no plan-pending exists, the typed words approve the last ExitPlanMode call in the transcript, only if that call was approved and is newer than the current approval."
+    why: "DEC-140 still says plan-approval.ps1 writes plan-approved; since DEC-141 and step 17 round 2 it writes plan-pending. Carried from fix-round-1.yaml placement and the round 2 review point 11."
+    note: "Partial supersede: the DEC-140 line stays live, so no line moves to the decisions archive (the round 2 close check skips a supersedes value that says part)."
+
+  - file: workspace.yaml
+    change: "Under .claude/hooks: plan-approval.ps1 purpose adds 'logs a plan-approval ran row with its outcome on every run inside a known chat'; permission-words.ps1 purpose adds 'falls back to the last approved ExitPlanMode in the transcript when the hook was cancelled'; chat-lib.ps1 purpose adds 'transcript plan lookup'."
+    why: "Round 2 changed what these three hooks do; the map should name it. plan-pending itself is already named in the plan-approval.ps1 entry (line 192 today)."
+
+  - file: HANDOFF.md
+    change: "Workspace project line for the harness: phase 2 closed out 2026-10-21 - round 2 placed 20:08, place script (scripts/place-harness.ps1) and worker folder and registry fixes placed 23:06, live suite 735 pass with 34 explained fails (32 paused rule cases, 1 timing, 1 context watch case from another chat); report Building/harness-v2/acceptance-report.md. Open - step 13 hook load cut (Rahul), restore the two paused guard rules after the first real Job Hunt run"
+    why: "This chat may not write HANDOFF.md (the Job Hunt foundation chat is the only writer)."
+
+  - file: workspace.yaml
+    change: "When the small jobs are placed: map scripts/place-harness.ps1 (places harness files libraries first, renames a locked file, hash check) and tests/test-worker-registry.ps1, tests/test-place-harness.ps1"
+    why: "New live files after the fix pass."
+
+  - file: none (note for the chat that changed .claude/hooks/context-watch-lib.ps1 at 21:50)
+    change: "tests/old-guard/test-worker-context-watch.ps1 case 'estimates: Bash 2000, WebFetch 6000, Write 1000, other 1000, Read with limit 100 lines = 2500' now fails live (pending is not 12500); it passed 50 of 50 before that change. Either the estimate changed on purpose (update the test) or the change broke it."
+    why: "Not part of the harness closeout build; found by its live suite run."

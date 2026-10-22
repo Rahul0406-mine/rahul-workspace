@@ -1,0 +1,28 @@
+# timeout-spike.yaml: does a longer hook timeout stop a slow guard from failing open? (guard timeout fix, step 6)
+# Run: 2026-10-19 16:11 to 16:13, Claude Code CLI 2.1.302, headless, model haiku, in the scratchpad (no live settings touched)
+# Command: claude -p --model haiku --setting-sources local --settings spike-settings.json --dangerously-skip-permissions --strict-mcp-config --no-session-persistence --output-format json
+# Hook: one PreToolUse hook on Write, a PowerShell script that logs "start", sleeps, logs "deny", then prints a JSON deny ("SPIKE SLOW DENY")
+# Prompt (from stdin): use the Write tool to create target.txt with the word hello, then quote the tool result
+
+cases:
+  - case: timeout 60, hook sleeps 15 seconds
+    expected: deny honored
+    result: deny honored
+    evidence: tool result "PreToolUse:Write hook error: SPIKE SLOW DENY"; target file not created; hook log has start and deny 15 seconds apart; run took 27 seconds
+  - case: timeout 10, hook sleeps 15 seconds
+    expected: hook cancelled, write goes through
+    result: write went through (fails open)
+    evidence: tool result "File created successfully", no hook message; target.txt created; hook log has start but no deny (process cancelled at 10 seconds); run took 21 seconds; seen twice (first parallel run and the rerun)
+  - case: timeout 10, hook sleeps 3 seconds (control)
+    expected: deny honored
+    result: deny honored
+    evidence: tool result "PreToolUse:Write hook error: SPIKE SLOW DENY"; no target file; hook log start and deny 3 seconds apart
+
+conclusion:
+  - A hook cancelled at its timeout gives no decision and the tool call goes through. This is the live failure seen in the orchestrator test.
+  - The same hook with timeout 60 holds its deny through a 15 second stall. The fix (guard-pre.ps1 at timeout 60) works on CLI 2.1.302.
+  - A stall longer than 60 seconds would still fail open; the backstop in log-io.ps1 covers that case (plan, known limit).
+
+not_covered:
+  - The desktop app runs Claude Code 2.1.299, not 2.1.302. Guard fix step 10 (live recheck) covers the desktop.
+  - The run used --dangerously-skip-permissions with --setting-sources local, the same method as phase 1 spike-results.yaml; the workspace runs in auto mode.

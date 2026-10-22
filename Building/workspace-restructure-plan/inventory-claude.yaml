@@ -1,0 +1,118 @@
+# inventory-claude.yaml: every .claude/ file with purpose, entry point, reads, writes (phase 1, step 2).
+# Built 2026-10-18 from three reader agents (Haiku); merged by the main session. Skills counted per folder.
+# All three parts merged: hooks and harness, skills, and commands, agents, docs, templates, tools, jev-map, plans.
+
+hooks:
+  - {path: .claude/hooks/caveman-activate.ps1, event: SessionStart, purpose: prints the caveman skill as session context, reads: [.claude/skills/caveman/SKILL.md], writes: [], can_block: false, fails: open}
+  - {path: .claude/hooks/chat-start.ps1, event: SessionStart, purpose: creates the chat folder; prints saved state on resume or compact, recent and unwrapped chats on start or clear, reads: [chats/*/session.yaml, state.yaml, plan-<name>.md, Claude Code session logs], writes: [chats/<date>-<id>/, moves blank chat folders to archive/chats-empty/], can_block: false, fails: open, notes: header says plan.md but code reads plan-<name>.md; writes into archive/ by itself}
+  - {path: .claude/hooks/context-watch.ps1, event: [UserPromptSubmit, Stop], purpose: warns above 150K context, reads: [transcript tail], writes: [chat folder context-warned.txt], can_block: false, fails: open, notes: thresholds hard-coded here and in statusline.ps1; prompt variant repeats every prompt above 150K}
+  - {path: .claude/hooks/idle-cancel.ps1, event: [UserPromptSubmit, SessionEnd], purpose: stops the idle timer and reports the automatic wrap-up result, writes: [deletes idle-timer.json, idle-wrap-up.done or failed], can_block: false, fails: open, notes: fallback path to chat-lib.ps1 hard-coded to E:/Workspace}
+  - {path: .claude/hooks/idle-arm.ps1, event: Stop, purpose: sets a 55 minute idle deadline and starts one background waiter, writes: [idle-timer.json, starts idle-wait.ps1], can_block: false, fails: open}
+  - {path: .claude/hooks/idle-wait.ps1, event: none (started by idle-arm), purpose: at the deadline runs a headless wrap-up on a fork of the chat, writes: [idle-wrap-up.log, done or failed marker, chats/.records.lock], can_block: false, notes: 2 US dollar cap and 15 minute limit hard-coded; runs claude with acceptEdits and a fixed allowed tool list}
+  - {path: .claude/hooks/records-guard.ps1, event: PreToolUse, purpose: blocks writes to HANDOFF.md, decisions.jsonl, parked.jsonl, workspace.yaml without the records lock, can_block: true, exit_codes: [0, 2], fails: open on missing input, notes: shell check is a word match; paths under Building, archive, chats, scratchpad or Temp are skipped}
+  - {path: .claude/hooks/records-release.ps1, event: Stop, purpose: frees the records lock this session holds, writes: [deletes chats/.records.lock], can_block: false}
+  - {path: .claude/hooks/route-inject.ps1, event: UserPromptSubmit, purpose: adds routing.yaml rules to the prompt when route.yaml says on; warns when the main model is not Opus, reads: [chat folder route.yaml, .claude/routing.yaml, transcript tail], can_block: false}
+  - {path: .claude/hooks/route-guard.ps1, event: PreToolUse, purpose: reader and reviewer may not write; executor writes only inside Building and runs no git, can_block: true (JSON deny), fails: open, notes: executor shell commands are checked only for the word git, so a shell write outside Building passes}
+  - {path: .claude/hooks/route-log.ps1, event: PostToolUse Agent, purpose: one line per agent run in models.jsonl, writes: [chat folder models.jsonl], can_block: false}
+  - {path: .claude/hooks/route-report.ps1, event: Stop, purpose: one system line naming models used this turn, writes: [models.reported], can_block: false, notes: prints a one-line message, not the Models used table routing.yaml asks for}
+  - {path: .claude/hooks/log-io.ps1, event: PostToolUse, purpose: logs reads to reads.jsonl and writes and shell commands to changes.jsonl, can_block: false, notes: shell commands logged by description only; creates a chat folder on any tool call}
+  - {path: .claude/hooks/chat-save.ps1, event: [PreCompact, SessionEnd], purpose: saves the transcript into the chat folder and marks the chat closed at session end, runs: scripts/save-conversation.ps1, can_block: false, notes: save failure is discarded and the chat is still marked closed}
+  - {path: .claude/hooks/chat-lib.ps1, event: none (library), purpose: shared functions for chat folders, records lock, idle wait, context size, notes: reads stdin with [Console]::In (breaks non-ASCII, see spike-results.yaml); hard-coded sweep date 2026-10-16T06:24:56; Get-NowText and Rename-ChatDir have no caller}
+  - {path: .claude/hooks/statusline.ps1, event: status line, purpose: context size, duration and chat title, can_block: false}
+
+harness:
+  - {path: .claude/HARNESS.md, purpose: seven pillar self-check and task loop, entry_point: nothing calls it, notes: every enforcement claim in it is unenforced (see enforcement-matrix.yaml)}
+  - {path: .claude/harness/gates.yaml, purpose: four session gates A1 to A4 plus step gate schema and weekly gate W1, entry_point: read by validate_run.py, notes: refers to .claude/pipelines/ and a section H1, neither exists}
+  - {path: .claude/harness/flow.md, purpose: diagram of gates G0 to G5, entry_point: nothing, notes: names gates that gates.yaml does not have}
+  - {path: .claude/harness/contract.schema.json, purpose: schema for a task contract, entry_point: validate_run.py}
+  - {path: .claude/harness/output.schema.json, purpose: schema for a task output record, entry_point: validate_run.py}
+  - {path: .claude/harness/validate_run.py, purpose: checks one run folder against schemas, gate scores, tools, tokens, em dashes, entry_point: nothing calls it (docstring claims a Stop hook), writes: none, exit_codes: [0, 1, 2]}
+  - {path: .claude/harness/count_tokens.py, purpose: sums tokens from a session record for a time window, entry_point: imported by validate_run.py}
+  - {path: .claude/harness/runs/2026-10-08-harness-gates-v1/, purpose: contract and output of the harness build task, notes: missing six required contract fields and five output fields; scored G0 to G5}
+  - {path: .claude/harness/runs/2026-10-08-review-document/, purpose: contract and output of the review document task, notes: same gaps}
+  - {path: .claude/harness/__pycache__/count_tokens.cpython-310.pyc, purpose: Python bytecode cache, notes: leftover; Python 3.10, machine now runs 3.12}
+
+root_files:
+  - {path: .claude/routing.yaml, purpose: model role router rules, entry_point: route-inject.ps1}
+  - {path: .claude/launch.json, purpose: dev server config for video-editor, entry_point: nothing, notes: points into archive/Video Editor/; dead}
+  - {path: .claude/statusline, purpose: notes file with four learning stages (not a status line script), entry_point: nothing, notes: holds em dashes; stray file}
+  - {path: .claude/settings.json, purpose: project hooks, see hook-registrations.yaml}
+  - {path: .claude/settings.local.json, purpose: MCP, output style, skill overrides}
+
+skills:
+  - {path: .claude/skills/anti-ai/, files: 4, trigger: explicit name only, reads_outside: none, writes_outside: none, notes: em dashes and codes in the text; evals.json unused}
+  - {path: .claude/skills/board-of-advisers/, files: 2, trigger: broad (advice as named people), writes_outside: [session.json, board-report.html (relative)], notes: says no external tools but tells Claude to web search}
+  - {path: .claude/skills/caveman/, files: 1, trigger: phrases plus SessionStart hook, source: github.com/JuliusBrussee/caveman, notes: says saved files run anti-ai then de-slop, which CLAUDE.md contradicts; ultra level abbreviates, which CLAUDE.md forbids}
+  - {path: .claude/skills/caveman-commit/, files: 1, trigger: commit message phrases, notes: never runs git}
+  - {path: .claude/skills/caveman-help/, files: 1, trigger: caveman help phrases, notes: names a wenyan level the caveman skill does not have}
+  - {path: .claude/skills/caveman-review/, files: 1, trigger: review phrases, notes: uses short codes such as L42}
+  - {path: .claude/skills/de-slop/, files: 14, trigger: de-slop phrases, writes_outside: [Work/posts/de-slop-log.md], notes: cites missing brand.md, organization.md, strategy.md, icp.md, company-fit.md and Old/Old (24th September 2026)/; audience.md unused}
+  - {path: .claude/skills/diagram-design/, files: 279, trigger: diagram requests, scripts: 5 Python, notes: names two scripts not installed (verify-geometry.py, verify-motion.py); many em dashes and codes}
+  - {path: .claude/skills/draft-post/, files: 1, trigger: draft this angle, reads_outside: [Work/posts/angles.md, Second Brain/study/, de-slop voice and marketing files], writes_outside: [Work/posts/drafts/, Work/posts/shipped/], notes: cites year-end goals document that is not in the read map}
+  - {path: .claude/skills/humanizer/, files: 14, trigger: explicit only (model invocation off), source: blader/humanizer, notes: 13 package files unused by SKILL.md}
+  - {path: .claude/skills/sharp-analysis/, files: 1, trigger: insight phrases, source: Notion AI Vault}
+  - {path: .claude/skills/simulate-perspectives/, files: 1, trigger: broad ("what do you think")}
+  - {path: .claude/skills/study/, files: 2, trigger: study this, reads_outside: [Second Brain/index.md, Second Brain/study/, repos/, repos/README.md, .claude/tools/tools.yaml], writes_outside: [Second Brain/study/, Second Brain/index.md, Second Brain/log.md, Work/posts/angles.md], notes: tells Claude to read repos/README.md, beyond the CLAUDE.md rule (repos.yaml only); SKILL.ste.md is a stray copy that still names .claude/TOOLS-REGISTRY.md}
+
+commands:
+  - {path: .claude/commands/doctor-tools.md, entry_point: /doctor-tools, purpose: runs scripts/doctor.py and shows fixes, writes: none}
+  - {path: .claude/commands/github-review.md, entry_point: /github-review, purpose: grades starred repos from README via scripts/github-review.py, notes: runs bare python while tools.yaml says research tools run in .venv-jobtools}
+  - {path: .claude/commands/week-check.md, entry_point: /week-check, purpose: weekly review and seven pillar score, writes: [the handoff record], notes: expects a Posting cadence target line in CLAUDE.md that does not exist; reads Second Brain/}
+  - {path: .claude/commands/wrap-up.md, entry_point: "/wrap-up, and idle-wait.ps1 with idle arguments", purpose: saves the chat and edits records under the lock, notes: uses code DEC-034; says Building/<name>/ where CLAUDE.md says Building/<task>/}
+  - {path: .claude/commands/lets-continue.md, entry_point: /lets-continue, purpose: report where work left off, notes: line 21 says the continues link is the only write, line 34 also writes the checklist}
+  - {path: .claude/commands/route.md, entry_point: /route, purpose: writes route.yaml on or off}
+
+agents:
+  - {path: .claude/agents/reader.md, model: haiku, tools: [Read, Grep, Glob, WebFetch, WebSearch], notes: read bans (archive, repos, Obsidian) are text only; no hook enforces them}
+  - {path: .claude/agents/executor.md, model: sonnet, tools: [Read, Write, Edit, Grep, Glob, PowerShell], notes: route-guard checks its shell commands only for git}
+  - {path: .claude/agents/reviewer.md, model: opus, tools: [Read, Grep, Glob], notes: states the Markdown rule without the CLAUDE.md exceptions}
+
+docs:
+  - {path: .claude/docs/git.md, read_by: [CLAUDE.md, jev-map/git.md], notes: names Old/ not archive/; says workspace writes need no pre-approval}
+  - {path: .claude/docs/human-truth.md, read_by: [CLAUDE.md, week-check, jev-map], notes: tier labels T1 to T4 are codes}
+  - {path: .claude/docs/session-pipeline.md, read_by: only on request, notes: names missing .claude/docs/handoff.md; no mid-task check-ins; no pre-approval}
+  - {path: .claude/docs/cloud-sessions.md, read_by: [CLAUDE.md, git.md, jev-map], notes: tells the session to commit and push; says repos/ snapshots are usable}
+  - {path: .claude/docs/layout.md, read_by: nothing, notes: old layout (Old/, sessions/, .claude/plans/ for live plans); misses job-radar, reviews, github-review, handy, hooks, harness, tools, jev-map, templates, scripts, Building}
+  - {path: .claude/docs/content-creation.md, read_by: [CLAUDE.md, jev-map], notes: says Project 2 of 2; still a placeholder; cites PARK-005}
+  - {path: .claude/docs/job-hunt.md, read_by: [CLAUDE.md, jev-map], notes: covers Head of GTM against decision 122; drops India on-site roles; names leads.json and leads.html that do not exist}
+
+templates:
+  - {path: .claude/templates/agent.template.md, read_by: section.template.yaml, notes: codes and old citations}
+  - {path: .claude/templates/section.template.yaml, read_by: nothing, notes: target .claude/sections/ does not exist; many codes}
+  - {path: .claude/templates/workflow.template.md, read_by: section.template.yaml, notes: points to missing .claude/pipelines/}
+  - {path: .claude/templates/pipeline.template.yaml, read_by: section.template.yaml, notes: target .claude/pipelines/ does not exist}
+  - {path: .claude/templates/script.template.py, read_by: nothing}
+  - {path: .claude/templates/tools.entry.template.yaml, read_by: section.template.yaml, notes: field names do not match tools.yaml; names missing .claude/tools/schemas/}
+  - {path: .claude/templates/handoff.template.md, read_by: [CLAUDE.md, wrap-up, lets-continue], notes: Projects section lists two projects, CLAUDE.md has three}
+
+tools_and_maps:
+  - {path: .claude/tools/tools.yaml, read_by: [CLAUDE.md, jev-map/tools.md, doctor.py], notes: line 212 runs a script inside archive/; line 63 holds a full Composio user id}
+  - {path: .claude/jev-map/, files: 6, purpose: pointer files for the jev-rules plugin (plugin off in user settings), notes: all six targets exist}
+
+plans_folder:
+  - {path: .claude/plans/carousel-visual-tooling-discovery.md, state: abandoned, notes: output folder CONTENT/ does not exist; em dashes}
+  - {path: .claude/plans/gtm-repo-landscape-study.md, state: looks finished, notes: writes to Second Brain/wiki/, later merged away; em dashes}
+  - {path: .claude/plans/workspace-reset-two-section-layout.md, state: partly done and superseded, notes: old root E:/Rahul Workspace; names .claude/TOOLS-REGISTRY.md}
+
+contradictions_between_files:
+  - CLAUDE.md GTM Engineer only, against job-hunt.md searching Head of GTM
+  - CLAUDE.md anywhere in the world, against job-hunt.md dropping India on-site roles
+  - CLAUDE.md three projects, against content-creation.md (2 of 2) and handoff.template.md (two projects)
+  - CLAUDE.md no codes, against codes in human-truth.md, content-creation.md, wrap-up.md, section.template.yaml, gates.yaml
+  - CLAUDE.md plans in the chat folder, against layout.md (.claude/plans/)
+  - CLAUDE.md archive/, against layout.md, git.md, cloud-sessions.md (Old/)
+  - CLAUDE.md chats/, against layout.md (sessions/)
+  - week-check.md seven pillars, against the workspace-reset plan (six pillars)
+  - week-check.md Posting cadence target line, missing from CLAUDE.md
+  - CLAUDE.md stop when the plan changes, against session-pipeline.md and flow.md (no mid-task check-ins)
+  - CLAUDE.md plan approval before a task, against git.md and session-pipeline.md (no pre-approval for workspace writes)
+  - CLAUDE.md git is Rahul's, against cloud-sessions.md (commit and push at session end)
+  - CLAUDE.md archive and repos closed, against cloud-sessions.md, tools.yaml line 212, the study skill (repos/README.md) and chat-start.ps1 (moves folders into archive/)
+  - CLAUDE.md anti-ai and de-slop only on request, against gates.yaml A3, the caveman skill and the workspace-reset plan
+  - CLAUDE.md handoff record only for in-scope chats, against gates.yaml A4 and flow.md G5 (every session)
+  - tools.yaml .venv-jobtools only, against github-review.md (bare python)
+  - lets-continue.md line 21 against its own line 34
+  - workflow.template.md (Claude runs the step file) against CLAUDE.md (workflow files are Markdown Claude follows)
+
+guard_false_positive_seen_live:
+  - records-guard blocked a Bash heredoc that only appended text to Building/workspace-restructure-plan/inventory-claude.yaml, because the text mentioned the handoff record by file name (2026-10-18, this chat); the word match cannot tell a mention from a write

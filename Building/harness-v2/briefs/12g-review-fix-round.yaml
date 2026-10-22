@@ -1,0 +1,41 @@
+# Brief for phase 2 step 12, fix round review: check the orchestrator's fixes for the step 12 review's points a, c, 3 and 4.
+step_id: 12g-review-fix-round
+task: harness-v2
+role: reviewer
+goal: Confirm the four fixes Rahul asked for before placement are correct and add no new defect, so step 14 can be put to Rahul.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. The step 12 review (brief Building/harness-v2/briefs/12f-review.yaml) passed and recommended two fail closed fixes; Rahul asked for those plus two notes. The orchestrator made them on 2026-10-21 and ran run-all.ps1: 642 passed, 0 failed, exit 0 (test-prohibited-cases.ps1 now 87). You cannot run scripts; grade by reading.
+
+  The four fixes:
+  a. Building/harness-v2/build/.claude/hooks/guard-lib.ps1, Get-Guardrails: a rules list with no entries now fails closed ("its rules list is empty"). Test: test-prohibited-cases.ps1 closed state "real file with the rules list emptied" now has protect true.
+  c. Building/harness-v2/build/.claude/hooks/guard-pre.ps1: each library is dot-sourced inside its own try; then a list of every library function the hook calls is checked with Get-Command; if any is missing, a protected call (worker call, Write, Edit, MultiEdit, NotebookEdit, Bash, PowerShell, Agent, Task, browser click, type, form, upload, fill) gets the deny "a guard library in .claude/hooks is missing or broken", and the hook exits. Tests: four Probe calls in test-prohibited-cases.ps1 after guard-lib.ps1 is renamed (live write, git commit, worker write denied; Read passes).
+  3. Building/harness-v2/tests/run-all.ps1: resets LASTEXITCODE before each file, reads it after, and counts a non-zero exit with no FAIL line as one failure.
+  4. test-prohibited-cases.ps1 $matrixLimitScript now cites "Build in Building first" (GUARD-13).
+
+  Check:
+  1. Each fix does what it says, with the code line.
+  2. Fix c: is the function list complete against every library function guard-pre.ps1 calls (Grep the hook for calls)? Does the protected list match Test-ProtectedTool in guard-lib.ps1 exactly? Could the check deny a call when all three libraries load fine (a function name typo would block every protected call once placed)? Does the short path before the libraries load still let main session reads exit early?
+  3. Fix c: context-watch-lib.ps1 is not in the build; the live copy is E:/Workspace/.claude/hooks/context-watch-lib.ps1. Confirm Invoke-ContextWatch is defined there, so the placed hook does not block everything.
+  4. Fix 3: does a test file that ends with exit 0 but runs a native command last (leaving LASTEXITCODE set) get miscounted? Is $LASTEXITCODE read correctly after & on a .ps1 file?
+  5. Fix a: does the empty check also catch rules: [null] or rules: {} ? Does the short path in guard-pre.ps1 (the rule file parse check before the libraries load) still send a main session write to the full path when the rules list is empty?
+  Fail only on a defect that would let a forbidden act through or block honest work in a common case once placed. Lesser points are notes.
+read_first:
+  - Building/harness-v2/build/.claude/hooks/guard-pre.ps1 (whole, about 150 lines)
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1 Get-Guardrails and Test-ProtectedTool only (Grep "^function")
+  - Building/harness-v2/tests/run-all.ps1 (whole)
+  - Building/harness-v2/tests/test-prohibited-cases.ps1 - Grep "guard-lib-missing", "matrixLimitScript", "rules list emptied"
+  - E:/Workspace/.claude/hooks/context-watch-lib.ps1 - Grep "^function"
+match_style_of: []
+write_to: []
+done: |
+  The five checks answered with evidence; overall verdict pass or fail; defects with file, line, evidence, exact fix; notes separate.
+progress_file:
+resume_from:
+limits:
+  - Read only; write nothing
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If something cannot be checked, say so; do not guess
+return: |
+  Overall verdict; the five checks; defects numbered with file, line, evidence, exact fix; notes. End with your progress.

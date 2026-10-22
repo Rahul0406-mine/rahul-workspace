@@ -1,0 +1,74 @@
+step_id: 02-worker-guard
+task: orchestrator-kit
+role: executor
+goal: Block, by hook, every worker action that could overlap the orchestrator's chat or records, and enforce the worker limits of an orchestrated chat.
+spec: |
+  Build E:/Workspace/Building/orchestrator-kit/hooks/worker-guard.ps1, a PreToolUse hook (registration later: matcher
+  "Agent|Task|Skill|Edit|Write|MultiEdit|NotebookEdit|Bash|PowerShell"). Style and deny output exactly like
+  E:/Workspace/.claude/hooks/route-guard.ps1 (dot-source chat-lib.ps1 from $PSScriptRoot, JSON permissionDecision deny on stdout, exit 0).
+  Every deny reason starts with "WORKSPACE WORKER GUARD: " and says what to do instead.
+
+  A. Calls from a worker (hook input has agent_id):
+     1. Edit, Write, MultiEdit, NotebookEdit: resolve the target like route-guard (file_path or notebook_path, relative to cwd).
+        Deny when the full path is inside <Workspace>/chats/ or equals one of the four shared records at the workspace root
+        (the handoff file, the decisions file, the parked file, workspace.yaml; take the exact names from the $records list in
+        E:/Workspace/.claude/hooks/records-guard.ps1).
+        Reason: workers never write records or chat files; return the content in your answer and the orchestrator writes it.
+     2. Bash, PowerShell: when the command matches the write pattern used in records-guard.ps1 (copy its $clean and $writes logic)
+        and the command mentions a path segment "chats/" or "chats\", or one of the four record names, deny. Same reason.
+     3. Skill: tool_input.skill (strip any "plugin:" prefix and a leading "/") in wrap-up, lets-continue, route, orchestrate: deny.
+        Reason: only the orchestrator runs these; report back instead.
+  B. Calls from the main session (no agent_id), tool Agent or Task, only when the chat's orchestrate.yaml is on
+     (chat folder from Get-ChatDir with the hook's session id, then Get-OrchestrateConfig from chat-lib):
+     1. subagent_type (default general-purpose when empty) not in reader, executor, reviewer, Explore, Plan: deny.
+        Reason: in an orchestrated chat only these worker types run, because the others can write anywhere.
+     2. subagent_type executor: inside Use-AgentsMutex, read Get-ActiveAgents. If any entry has agent_type executor, deny
+        (reason: one executor at a time; wait for the running executor to finish). Otherwise add a pending entry
+        {agent_id: "pending-<tool_use_id>", agent_type: "executor", started: now in ISO 8601} and Set-ActiveAgents, then allow.
+        Pending entries older than 2 minutes are ignored and dropped (a launch that never started).
+  C. Everything else passes (exit 0, no output). Errors inside the hook must never block: wrap the logic so that any exception exits 0.
+
+  Tests: build E:/Workspace/Building/orchestrator-kit/tests/test-lib.ps1 (shared by all later test files) and tests/test-worker-guard.ps1.
+  test-lib.ps1 gives:
+     - New-Sandbox: creates a temp workspace in $env:TEMP with .claude/hooks/ holding copies of every .ps1 in
+       Building/orchestrator-kit/hooks/ (chat-lib.ps1 from there), a chats/<date>-sandbox/ folder with session.yaml "id: <test session id>",
+       and the four empty record files at the sandbox root. Returns the paths.
+     - Invoke-Hook <hook file> <hashtable input>: writes the input as UTF-8 JSON to a temp file and runs the hook in a child
+       powershell -NoProfile -ExecutionPolicy Bypass process with that file as stdin bytes (a .NET Process with redirected stdin
+       writing the bytes); returns exit code, stdout and stderr.
+     - Assert-True <name> <condition>: prints PASS or FAIL lines and counts; Show-Summary prints "<n> PASS, <m> FAIL".
+     - Remove-Sandbox.
+  test-worker-guard.ps1 cases (each a PASS or FAIL line):
+     worker Write into chats/ denied; worker Write to the handoff file denied; worker Write into Building/ allowed; worker PowerShell
+     "Set-Content chats/x/state.yaml" denied; worker PowerShell "Get-Content chats/x/state.yaml" allowed; worker Skill wrap-up denied;
+     worker Skill study allowed; main Write to anything allowed (this hook ignores the main session's writes);
+     main Agent general-purpose with orchestrate off allowed; with orchestrate.yaml "orchestrate: on": general-purpose denied,
+     reader allowed, executor allowed and a pending entry written, second executor denied, executor allowed again after the
+     pending entry is older than 2 minutes (write the old time into active-agents.json); broken JSON input exits 0 with no output.
+  Note: Get-ActiveAgents returns its array with a leading comma; assign it directly ($a = Get-ActiveAgents $dir), never wrap it in @().
+  Note: the live records-guard hook may block a shell command that only mentions a record name; write test files with the
+  Write tool, not shell redirection, when the content names a record.
+read_first:
+  - E:/Workspace/.claude/hooks/route-guard.ps1 (style, deny output, path resolving)
+  - E:/Workspace/.claude/hooks/records-guard.ps1 (record names, write pattern for shell commands)
+  - E:/Workspace/Building/orchestrator-kit/hooks/chat-lib.ps1 (built in step 01; Get-OrchestrateConfig, Use-AgentsMutex, Get-ActiveAgents, Set-ActiveAgents, Get-ChatDir)
+  - E:/Workspace/Building/orchestrator-kit/spike-results.yaml (hook input fields)
+match_style_of: [E:/Workspace/.claude/hooks/route-guard.ps1]
+write_to:
+  - E:/Workspace/Building/orchestrator-kit/hooks/worker-guard.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-lib.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-worker-guard.ps1
+done: |
+  - worker-guard.ps1 parses with no errors.
+  - tests/test-worker-guard.ps1 runs and prints 0 FAIL; every case above has its own line. Sandbox removed at the end.
+  - tests/test-chat-lib.ps1 from step 01 still prints 0 FAIL.
+progress_file: E:/Workspace/Building/orchestrator-kit/progress/02-worker-guard.yaml
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in E:/Workspace/chats/, or live paths (nothing under E:/Workspace/.claude/); never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file you write
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; parse check and test output (counts); anything not done and why; doubts.

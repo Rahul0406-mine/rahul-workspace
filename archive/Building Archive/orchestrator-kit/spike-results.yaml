@@ -1,0 +1,52 @@
+# spike-results.yaml: what Claude Code really sends to hooks when a worker agent runs (orchestrator kit, step 1).
+# Run 2026-10-18 20:00 to 20:10 in the scratchpad, outside the workspace. No live settings changed.
+# Method copied from Building/workspace-restructure-plan/spike-results.yaml:
+#   claude -p --model haiku --setting-sources local --settings spike-settings.json --dangerously-skip-permissions --strict-mcp-config --output-format json < prompt.txt
+# claude 2.1.302. Spike hooks read stdin as bytes and decode UTF-8, one log file per call (no shared appends).
+# Spike 1: one background worker reads a file, runs Glob; hooks log every event; two hooks send the worker a message.
+# Spike 2: a PreToolUse hook blocks every worker tool after its first Read, except Write to progress.yaml.
+
+confirmed_fields:
+  PreToolUse_Agent (main session launches a worker):
+    tool_name: Agent
+    has_agent_id: no (main session call)
+    tool_input: description, prompt, subagent_type
+  PostToolUse_Agent:
+    fires: right after launch for a background worker, not when it finishes
+    tool_response: isAsync true, status async_launched, agentId, resolvedModel, description
+    meaning: route-log.ps1 rows for background workers carry no tokens; finish data must come from SubagentStop
+  SubagentStart:
+    fields: session_id (parent), agent_id, agent_type, transcript_path (parent), cwd
+    no_agent_transcript_path: true
+  worker PreToolUse and PostToolUse:
+    fields: session_id (parent), agent_id, agent_type, tool_name, tool_input, transcript_path (parent, not the worker's)
+  SubagentStop:
+    fields: agent_id, agent_type, agent_transcript_path, last_assistant_message, stop_hook_active
+  worker_transcript_path:
+    rule: <projects dir>/<cwd key>/<session id>/subagents/agent-<agent id>.jsonl, plus .meta.json and .prefix.json
+    confirmed: path from SubagentStop equals the path built from session_id and agent_id
+  main_Stop_while_worker_runs:
+    seen: yes; the main session's Stop fired while the background worker was still working
+    meaning: idle-arm.ps1 arms and records-release.ps1 frees the lock while workers run; the idle guard is needed
+
+messages_to_workers:
+  - case: PostToolUse additionalContext (JSON) to a worker
+    result: delivered; the worker quoted it word for word
+  - case: PostToolUse exit 2 with stderr to a worker
+    result: delivered as a "blocking error"; the worker quoted it word for word
+  - case: worker asked by those messages to do something its brief did not mention
+    result: ignored; the worker called them untrusted tool output
+    meaning: a warning alone does not make a worker stop; the brief must name the hook, and a hard block is needed
+  - case: PreToolUse exit 2 blocks every worker tool except Write to progress.yaml (spike 2), brief names the hook
+    result: worker wrote progress.yaml (done, next, open doubts), returned a clear incomplete report, made no other call
+    meaning: the forced stop works; a new worker can resume from progress.yaml
+
+design_decisions_from_spike:
+  - Worker context watch has two levels; warning at 120K (PostToolUse additionalContext), hard block at 135K (PreToolUse exit 2, only the progress file write passes)
+  - Every worker brief and agent file names the workspace hooks so a worker treats their messages as Rahul's rules
+  - Worker finish data (tokens, transcript) is logged from SubagentStop, not from PostToolUse on Agent
+  - Running workers are tracked from SubagentStart and SubagentStop; idle-arm and the executor limit read that list
+
+leftovers:
+  - Spike folders in the scratchpad (spike, spike2), temporary
+  - Two spike session transcripts in C:/Users/DELL/.claude/projects/C--Users-DELL-AppData-Local-Temp-claude-E--Workspace-b3f719fb-*-spike*/ ; safe to delete

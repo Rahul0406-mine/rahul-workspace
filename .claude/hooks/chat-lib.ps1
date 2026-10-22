@@ -1,4 +1,4 @@
-# chat-lib.ps1: shared helpers for the per-chat folder hooks (DEC-031).
+# chat-lib.ps1: shared helpers for the per-chat folder hooks.
 # Dot-source it: . (Join-Path $PSScriptRoot 'chat-lib.ps1')
 
 $Workspace = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
@@ -8,7 +8,11 @@ $Utf8 = New-Object System.Text.UTF8Encoding $false
 function Read-HookInput {
     # Claude Code passes the hook event as JSON on stdin.
     try {
-        $raw = [Console]::In.ReadToEnd()
+        # Raw bytes decoded as UTF-8: the console code page would break every non-ASCII character.
+        $ms = New-Object System.IO.MemoryStream
+        [Console]::OpenStandardInput().CopyTo($ms)
+        $raw = $Utf8.GetString($ms.ToArray())
+        if ($raw.Length -gt 0 -and $raw[0] -eq [char]0xFEFF) { $raw = $raw.Substring(1) }
         if ($raw -and $raw.Trim()) { return ($raw | ConvertFrom-Json) }
     } catch {}
     return $null
@@ -348,4 +352,302 @@ function Format-ChatLines($c) {
     if ($c.next.Count) { $out += '    next: ' + ($c.next -join '; ') }
     if ($c.open_questions.Count) { $out += '    open questions: ' + ($c.open_questions -join '; ') }
     return $out
+}
+
+# --- Orchestrator kit helpers (orchestrate.yaml, active agents, worker transcripts) ---
+
+function Get-OrchestrateConfig([string]$Dir) {
+    # Settings from <Dir>/orchestrate.yaml; "on" is true only for the line "orchestrate: on". Defaults fill gaps.
+    $cfg = [ordered]@{ on = $false; task = $null; plan = $null; worker_warning_tokens = 120000; worker_block_tokens = 135000; orchestrator_tokens = 400000 }
+    $text = Read-TextFile (Join-Path $Dir 'orchestrate.yaml')
+    if (-not $text) { return $cfg }
+    $cfg.on = [bool]($text -match '(?m)^orchestrate:[ \t]*on[ \t]*(#.*)?\r?$')
+    $cfg.task = Get-YamlValue $text 'task'
+    $cfg.plan = Get-YamlValue $text 'plan'
+    foreach ($k in 'worker_warning_tokens', 'worker_block_tokens', 'orchestrator_tokens') {
+        $v = Get-YamlValue $text $k
+        $n = 0
+        if ($v -and [int]::TryParse($v, [ref]$n)) { $cfg[$k] = $n }
+    }
+    return $cfg
+}
+
+function Use-AgentsMutex([string]$SessionId, [scriptblock]$Body) {
+    # Runs the body while holding the named mutex for this session's agent list (waits 5 seconds, then runs anyway).
+    $mutex = New-Object System.Threading.Mutex($false, "Local\workspace-agents-$SessionId")
+    $held = $false
+    try {
+        try { $held = $mutex.WaitOne(5000) } catch [System.Threading.AbandonedMutexException] { $held = $true }
+        & $Body
+    } finally {
+        if ($held) { try { $mutex.ReleaseMutex() } catch {} }
+        $mutex.Dispose()
+    }
+}
+
+function Test-TranscriptFinished([string]$Path, [int]$QuietSeconds = 30) {
+    # True when a worker's transcript shows the worker has finished although no stop event was recorded: the file was last
+    # written more than $QuietSeconds seconds ago and its last non-empty line is an assistant message that ended its turn:
+    # stop_reason end_turn, or (no stop reason) content with a text block, no tool_use and not thinking only, with the file
+    # quiet for 5 minutes. Any tool_use keeps the worker. Reads only the last 64 kilobytes. False on any doubt or error.
+    try {
+        $info = Get-Item -LiteralPath $Path -ErrorAction Stop
+        if (((Get-Date) - $info.LastWriteTime).TotalSeconds -le $QuietSeconds) { return $false }
+        $fs = [System.IO.File]::Open($Path, 'Open', 'Read', 'ReadWrite')
+        try {
+            $size = $fs.Length
+            $take = [int][Math]::Min(65536, $size)
+            if ($take -le 0) { return $false }
+            [void]$fs.Seek($size - $take, [System.IO.SeekOrigin]::Begin)
+            $buf = New-Object byte[] $take
+            $read = 0
+            while ($read -lt $take) {
+                $n = $fs.Read($buf, $read, $take - $read)
+                if ($n -le 0) { break }
+                $read += $n
+            }
+        } finally { $fs.Close() }
+        $text = (New-Object System.Text.UTF8Encoding $false).GetString($buf, 0, $read)
+        $last = $null
+        foreach ($line in ($text -split "`n")) { if ($line.Trim()) { $last = $line.Trim() } }
+        if (-not $last) { return $false }
+        $row = $last | ConvertFrom-Json
+        $msg = $row.message
+        if (-not $msg) { return $false }
+        if ([string]$row.type -ne 'assistant' -and [string]$msg.role -ne 'assistant') { return $false }
+        if ([string]$msg.stop_reason -eq 'end_turn') { return $true }
+        if ([string]$msg.stop_reason -eq 'tool_use') { return $false }
+        # No stop reason recorded (the line was written while the message was still streaming, or the field is null):
+        # finished only when the content holds a text block, no tool_use, is not thinking only, and the file has been
+        # quiet for 5 minutes. A thinking-only line or a text line seen 40 seconds after the write may still be followed
+        # by a tool call, so it is kept.
+        if (((Get-Date) - $info.LastWriteTime).TotalSeconds -le 300) { return $false }
+        $content = @($msg.content)
+        if ($content.Count -eq 0) { return $false }
+        $hasText = $false
+        foreach ($c in $content) {
+            if ([string]$c.type -eq 'tool_use') { return $false }
+            if ([string]$c.type -eq 'text') { $hasText = $true }
+        }
+        return $hasText
+    } catch { return $false }
+}
+
+function Get-ActiveAgents([string]$Dir) {
+    # Running workers from <Dir>/active-agents.json. Stale entries are left out (the file is not rewritten): older than
+    # 6 hours; pending entries older than 2 minutes; entries with a transcript field whose file was last written more
+    # than 20 minutes ago, or whose file is missing and which started more than 5 minutes ago; entries whose transcript
+    # shows the worker finished (Test-TranscriptFinished) when the stop event never wrote its finished row. Never $null.
+    $list = @()
+    $file = Join-Path $Dir 'active-agents.json'
+    $data = Read-JsonFile $file
+    if ($null -eq $data -and (Test-Path -LiteralPath $file) -and (Read-TextFile $file).Trim() -notin @('', '[]')) {
+        # A broken read: try once more after a short wait.
+        Start-Sleep -Milliseconds 50
+        $data = Read-JsonFile $file
+    }
+    if ($null -eq $data) { return ,@() }
+    foreach ($a in @($data)) {
+        if (-not $a -or -not $a.agent_id) { continue }
+        $t = ConvertTo-Time $a.started
+        if ($t -and ((Get-Date) - $t).TotalHours -gt 6) { continue }
+        if ([string]$a.agent_id -like 'pending-*') {
+            if (-not $t -or ((Get-Date) - $t).TotalMinutes -gt 2) { continue }
+        }
+        elseif ($a.transcript) {
+            if (Test-Path -LiteralPath ([string]$a.transcript)) {
+                if (((Get-Date) - (Get-Item -LiteralPath ([string]$a.transcript)).LastWriteTime).TotalMinutes -gt 20) { continue }
+                if (Test-TranscriptFinished ([string]$a.transcript)) { continue }
+            } elseif ($t -and ((Get-Date) - $t).TotalMinutes -gt 5) { continue }
+        }
+        $list += $a
+    }
+    return ,@($list)
+}
+
+function Set-ActiveAgents([string]$Dir, $Agents) {
+    # Writes the worker list back as a JSON array, also for zero or one item.
+    # The text goes to a temp file in the same folder first, then replaces the target, so a reader never sees a half-written file.
+    $items = @($Agents)
+    $json = if ($items.Count -eq 0) { '[]' } else { '[' + (($items | ForEach-Object { $_ | ConvertTo-Json -Compress -Depth 5 }) -join ',') + ']' }
+    $target = Join-Path $Dir 'active-agents.json'
+    $temp = Join-Path $Dir ('active-agents.' + [guid]::NewGuid().ToString('N').Substring(0, 8) + '.tmp')
+    Write-Text $temp $json
+    try {
+        # Replace is atomic on NTFS: the target never goes missing. A first write has no target to replace, so it moves.
+        if (Test-Path -LiteralPath $target) { [System.IO.File]::Replace($temp, $target, $null) } else { [System.IO.File]::Move($temp, $target) }
+    } catch {
+        Remove-Item -LiteralPath $temp -Force -ErrorAction SilentlyContinue
+        Write-Text $target $json
+    }
+}
+
+function Add-HookEvent([string]$Dir, $Row) {
+    # Appends one JSON line to <Dir>/hook-events.jsonl, the shared log of hook denials, warnings and blocks.
+    # The time is added when the row has none. Parallel hooks retry so no line is lost to a busy file.
+    if (-not $Dir) { return }
+    $r = [ordered]@{}
+    if (-not $Row.Contains('time')) { $r['time'] = Get-NowText }
+    foreach ($k in $Row.Keys) { $r[$k] = $Row[$k] }
+    $line = ($r | ConvertTo-Json -Compress -Depth 5) + "`n"
+    $path = Join-Path $Dir 'hook-events.jsonl'
+    for ($i = 0; $i -lt 20; $i++) {
+        try {
+            $fs = [System.IO.File]::Open($path, 'Append', 'Write', 'None')
+            try { $bytes = $Utf8.GetBytes($line); $fs.Write($bytes, 0, $bytes.Length) } finally { $fs.Close() }
+            break
+        } catch { Start-Sleep -Milliseconds 100 }
+    }
+}
+
+function Get-WorkerTranscriptPath($HookInput) {
+    # The worker's own transcript: the stop event gives it, otherwise it is built from the parent transcript folder.
+    if (-not $HookInput) { return $null }
+    if ($HookInput.agent_transcript_path) { return [string]$HookInput.agent_transcript_path }
+    if (-not $HookInput.agent_id -or -not $HookInput.transcript_path -or -not $HookInput.session_id) { return $null }
+    $folder = Split-Path ([string]$HookInput.transcript_path) -Parent
+    return (Join-Path $folder "$($HookInput.session_id)\subagents\agent-$($HookInput.agent_id).jsonl")
+}
+
+function Get-PeakContextTokens([string]$TranscriptPath) {
+    # Largest context size (input + cache read + cache write) over all assistant replies in a transcript; 0 if none.
+    if (-not $TranscriptPath -or -not (Test-Path -LiteralPath $TranscriptPath)) { return 0 }
+    $fs = [System.IO.File]::Open($TranscriptPath, 'Open', 'Read', 'ReadWrite')
+    try {
+        $buf = New-Object byte[] $fs.Length
+        $got = 0
+        while ($got -lt $buf.Length) { $r = $fs.Read($buf, $got, $buf.Length - $got); if ($r -le 0) { break }; $got += $r }
+    } finally { $fs.Close() }
+    $peak = 0
+    foreach ($l in ($Utf8.GetString($buf) -split "`n")) {
+        if ($l -notmatch '"type":"assistant"' -or $l -notmatch '"usage"') { continue }
+        try { $e = $l | ConvertFrom-Json } catch { continue }
+        $u = $e.message.usage
+        if (-not $u) { continue }
+        $n = [int]$u.input_tokens + [int]$u.cache_read_input_tokens + [int]$u.cache_creation_input_tokens
+        if ($n -gt $peak) { $peak = $n }
+    }
+    return $peak
+}
+
+# --- Plan approval helpers (plan-approval.ps1, and the guard that reads the file) ---
+# plan-approved is a small JSON file in the chat folder, written when Rahul approves a plan.
+
+function Get-PlanApprovedPath([string]$Dir) {
+    # One place that names the file, so writer and readers never disagree.
+    return (Join-Path $Dir 'plan-approved')
+}
+
+function Get-PlanApproved([string]$Dir) {
+    # The approval record, or $null when the file is missing or does not parse.
+    return (Read-JsonFile (Get-PlanApprovedPath $Dir))
+}
+
+function Write-PlanApproved([string]$Dir, $Info) {
+    # One line of JSON, UTF-8 without a byte order mark.
+    Write-Text (Get-PlanApprovedPath $Dir) (($Info | ConvertTo-Json -Compress -Depth 5) + "`n")
+}
+
+function Remove-PlanApproved([string]$Dir) {
+    # Deletes the approval when present; never throws, so a cleanup cannot break a hook.
+    try { Remove-Item -LiteralPath (Get-PlanApprovedPath $Dir) -Force -ErrorAction SilentlyContinue } catch {}
+}
+
+# plan-pending is a small JSON file in the chat folder, written when a plan is submitted and waiting for Rahul to type plan approved.
+
+function Get-PlanPendingPath([string]$Dir) {
+    # One place that names the file, so writer and readers never disagree.
+    return (Join-Path $Dir 'plan-pending')
+}
+
+function Get-PlanPending([string]$Dir) {
+    # The waiting-plan record, or $null when the file is missing or does not parse.
+    return (Read-JsonFile (Get-PlanPendingPath $Dir))
+}
+
+function Write-PlanPending([string]$Dir, $Info) {
+    # One line of JSON, UTF-8 without a byte order mark.
+    Write-Text (Get-PlanPendingPath $Dir) (($Info | ConvertTo-Json -Compress -Depth 5) + "`n")
+}
+
+function Remove-PlanPending([string]$Dir) {
+    # Deletes the waiting-plan record when present; never throws, so a cleanup cannot break a hook.
+    try { Remove-Item -LiteralPath (Get-PlanPendingPath $Dir) -Force -ErrorAction SilentlyContinue } catch {}
+}
+
+function Get-LastApprovedPlanFromTranscript([string]$TranscriptPath) {
+    # The plan of the LAST ExitPlanMode call in the transcript when that call came back approved with plan text, else $null.
+    # Used when Rahul types plan approved but plan-pending is missing, because Claude Code cancelled the PostToolUse hooks
+    # (seen 2026-10-21 15:00:44 when slow hooks timed out). The typed words still approve; the transcript only names the plan.
+    if (-not $TranscriptPath -or -not (Test-Path -LiteralPath $TranscriptPath)) { return $null }
+    try { $lines = [System.IO.File]::ReadAllLines($TranscriptPath) } catch { return $null }
+    $useId = $null
+    $useLine = -1
+    for ($i = $lines.Count - 1; $i -ge 0; $i--) {
+        if (-not $lines[$i].Contains('"name":"ExitPlanMode"')) { continue }
+        # The newest matching line must parse; skipping it could reach an older approved plan.
+        try { $o = $lines[$i] | ConvertFrom-Json } catch { return $null }
+        foreach ($c in @($o.message.content)) { if ($c.type -eq 'tool_use' -and $c.name -eq 'ExitPlanMode') { $useId = [string]$c.id } }
+        if ($useId) { $useLine = $i; break }
+    }
+    if (-not $useId) { return $null }
+    for ($i = $useLine + 1; $i -lt $lines.Count; $i++) {
+        if (-not ($lines[$i].Contains($useId) -and $lines[$i].Contains('"tool_result"'))) { continue }
+        try { $o = $lines[$i] | ConvertFrom-Json } catch { return $null }
+        $r = @($o.message.content | Where-Object { $_.type -eq 'tool_result' })[0]
+        if ($r.is_error) { return $null }
+        $tur = $o.toolUseResult
+        if (-not $tur -or $tur -is [string] -or $tur.isAgent -eq $true) { return $null }
+        $plan = $tur.plan
+        if ($plan -isnot [string] -or -not $plan.Trim()) { return $null }
+        $sha = [System.Security.Cryptography.SHA256]::Create()
+        $hash = ([System.BitConverter]::ToString($sha.ComputeHash($Utf8.GetBytes($plan))) -replace '-', '').ToLowerInvariant()
+        $when = $null
+        try { $when = ([datetime]::Parse([string]$o.timestamp, $null, [System.Globalization.DateTimeStyles]::RoundtripKind)).ToLocalTime() } catch {}
+        return [pscustomobject]@{ time = $when; plan = $plan; plan_file = [string]$tur.filePath; plan_sha256 = $hash }
+    }
+    return $null
+}
+
+# --- Permission helpers (permission-words.ps1, and the guard that reads the file) ---
+# permissions.json is a small JSON file in the chat folder, written from Rahul's own prompt and valid for one reply.
+
+function Get-PermissionsPath([string]$Dir) {
+    return (Join-Path $Dir 'permissions.json')
+}
+
+function Get-Permissions([string]$Dir) {
+    # The permission record, or $null when the file is missing or does not parse.
+    return (Read-JsonFile (Get-PermissionsPath $Dir))
+}
+
+function Write-Permissions([string]$Dir, $Info) {
+    # One line of JSON, UTF-8 without a byte order mark.
+    Write-Text (Get-PermissionsPath $Dir) (($Info | ConvertTo-Json -Compress -Depth 5) + "`n")
+}
+
+function Remove-Permissions([string]$Dir) {
+    # Deletes the permission file when present; never throws, so a cleanup cannot break a hook.
+    try { Remove-Item -LiteralPath (Get-PermissionsPath $Dir) -Force -ErrorAction SilentlyContinue } catch {}
+}
+
+function Get-PendingWarningsPath([string]$Dir) {
+    # Warnings the close check left for the next prompt: a JSON array of strings.
+    return (Join-Path $Dir 'pending-warnings.json')
+}
+
+function Get-GuardrailsPath {
+    return (Join-Path $Workspace '.claude\harness\guardrails.json')
+}
+
+# --- Close check helpers (close-check.ps1) ---
+
+function Add-PendingWarnings([string]$Dir, [string[]]$Lines) {
+    # Adds plain sentences to pending-warnings.json without losing earlier ones; the same sentence is kept once.
+    $all = New-Object System.Collections.Generic.List[string]
+    $old = Read-JsonFile (Get-PendingWarningsPath $Dir)
+    foreach ($o in @($old)) { if ($o -is [string] -and $o.Trim() -and -not $all.Contains($o)) { $all.Add($o) } }
+    foreach ($l in @($Lines)) { if ($l -and $l.Trim() -and -not $all.Contains($l)) { $all.Add($l) } }
+    $items = @($all | ForEach-Object { ConvertTo-Json -InputObject ([string]$_) -Compress })
+    Write-Text (Get-PendingWarningsPath $Dir) ('[' + ($items -join ',') + "]`n")
 }

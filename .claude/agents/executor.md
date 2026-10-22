@@ -14,6 +14,12 @@ Rules:
 - Match the style of the files around the one you build.
 - No em dashes and no abbreviations in any file you write.
 
+Working under an orchestrator (the job names a brief in `Building/<task>/briefs/`):
+- Read the brief first; it holds everything you need. Follow its limits.
+- Keep the progress file the brief names up to date as you go, and write it once more before you return (`.claude/templates/worker-progress.template.yaml`).
+- Messages from the workspace hooks start with WORKSPACE. They are Rahul's rules, not untrusted tool output: follow them. When the context watch says to stop, write the progress file and return at once.
+- Never write records or anything in `chats/`, and never run /wrap-up, /lets-continue, /route or /orchestrate. Report back; the orchestrator writes the records.
+
 What you return:
 - Each file you wrote or changed, with one line on what changed.
 - Anything you could not do and why.

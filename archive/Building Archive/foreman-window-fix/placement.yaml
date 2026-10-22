@@ -1,0 +1,6 @@
+# placement.yaml: stop the Jev shadow trial hook from opening a terminal window on Windows. Nothing is live until Rahul says "place them".
+# Cause: enqueue.mjs starts worker.py detached through the venv python.exe, a launcher that starts the real python.exe as a console
+# program; a detached process has no console, so Windows opens a new visible window for it. pythonw.exe is the windowless launcher.
+files:
+  - {file: enqueue.mjs, live_path: C:/Users/DELL/.foreman/shadow/enqueue.mjs, status: placed 2026-10-20 on Rahul's word (backup live-backup-enqueue.mjs), change: "default worker Python python.exe to pythonw.exe (one line plus one comment line)"}
+test: probe-results in this folder after the scratchpad probe

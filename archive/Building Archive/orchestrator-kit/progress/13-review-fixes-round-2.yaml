@@ -1,0 +1,14 @@
+step_id: 13-review-fixes-round-2
+agent_type: executor
+status: done
+done_so_far: All four fixes made; every test file prints 0 FAIL; changed files parse.
+files_written:
+  - scripts/save-conversation.ps1
+  - hooks/chat-lib.ps1
+  - hooks/worker-guard.ps1
+  - tests/dry-run/check-dry-run.template.ps1
+  - tests/test-chat-lib.ps1
+  - tests/test-worker-guard.ps1
+next: none
+open_doubts: none
+updated: 2026-10-18

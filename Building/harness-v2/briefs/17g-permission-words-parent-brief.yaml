@@ -1,0 +1,38 @@
+# Brief for step 17 round 2, job 17g: permission words ignore a brief from another session (parked idea 58).
+step_id: 17g-permission-words-parent-brief
+task: harness-v2
+role: executor
+goal: Stop text that Rahul did not type from granting permission words, because a brief sent by another session granted commit live on 2026-10-21 at 16:29:45.
+spec: |
+  Work only in Building/harness-v2/build/.claude/hooks/permission-words.ps1, Building/harness-v2/build/.claude/harness/guardrails.json and Building/harness-v2/tests/test-permission-words.ps1.
+  1. Remove-Notices (around line 75): a prompt whose trimmed text starts with "Background (from the session that started this one):" (case-insensitive) also scans as empty, the same way as a prompt that opens with "Another Claude session sent a message". Update the comment on the function and the header safeguard (1) to name it.
+  2. guardrails.json, permission_words.noun_markers: add the mention markers naming, named, mentions, mentioned, mentioning, about, word. Keep the list's existing style and order (append). The file must still parse with ConvertFrom-Json.
+  3. Tests, add to test-permission-words.ps1 in its existing style:
+     - the real prompt in Building/harness-v2/tests/fixtures/parent-session-brief-prompt.txt (read with UTF-8) grants nothing and writes no permissions.json;
+     - the same prompt with the first line removed still grants nothing for "a worker report naming commit grants nothing" (mention marker); assert no commit word;
+     - "commit it now" still grants commit (no false refusal);
+     - "Background (from the session that started this one): plan approved" with a plan waiting does not approve it (plan-pending kept);
+     - "please commit, the commit word is fine" grants commit (first commit is a request).
+  4. Run from E:\Workspace: powershell -NoProfile -ExecutionPolicy Bypass -File Building/harness-v2/tests/test-permission-words.ps1 ; report the counts. All earlier cases must still pass (54 before this job).
+read_first:
+  - "Building/harness-v2/build/.claude/hooks/permission-words.ps1 (whole file, 198 lines)"
+  - "Building/harness-v2/build/.claude/harness/guardrails.json (the permission_words section only)"
+  - "Building/harness-v2/tests/test-permission-words.ps1 (helpers at the top and the last ten cases)"
+match_style_of: ["Building/harness-v2/build/.claude/hooks/permission-words.ps1", "Building/harness-v2/tests/test-permission-words.ps1"]
+write_to:
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1
+  - Building/harness-v2/build/.claude/harness/guardrails.json
+  - Building/harness-v2/tests/test-permission-words.ps1
+done: |
+  All old and new cases in test-permission-words.ps1 pass; guardrails.json parses; plain ASCII in the script, no em dashes anywhere.
+progress_file: Building/harness-v2/progress/17g-permission-words-parent-brief.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in chats/, or live paths (nothing under E:/Workspace/.claude/); never run /wrap-up, /lets-continue, /route or /orchestrate; never run git
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written; test counts; doubts.

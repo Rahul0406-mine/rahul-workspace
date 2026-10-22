@@ -1,0 +1,51 @@
+# Brief for phase 2 step 3, part b: the guardrail matrix.
+step_id: 03b-guardrail-matrix
+task: harness-v2
+role: executor
+goal: Write design/guardrail-matrix.yaml, the one authoritative list of every rule phase 2 enforces (and every high harm rule it leaves as instruction), so the build in stage B has a single definition per rule and Rahul can review what will be held and how.
+spec: |
+  Context you need (you start with no memory):
+  - Phase 1 found 187 of 243 workspace rules held only by instruction. Phase 2 turns the ones a hook can hold into checks.
+  - Today one blocking hook exists: .claude/hooks/guard-pre.ps1 (PreToolUse, matcher "*", timeout 60, JSON deny) with its library .claude/hooks/guard-lib.ps1. It holds: the records lock check (shared records HANDOFF.md, decisions.jsonl, parked.jsonl, workspace.yaml need the lock), the executor writes only in Building/ check (routing on), the worker checks (no records, no chats/, no blocked skills), the worker launch checks (one executor at a time, allowed worker types), and the worker context cap. A backstop in .claude/hooks/log-io.ps1 (PostToolUse, timeout 60) records a worker write that slipped past a stalled guard.
+  - Phase 2 design choice (already approved): there is no new guard.ps1. guard-pre.ps1 becomes the engine and reads every rule from guardrails.yaml (live path .claude/harness/guardrails.yaml), with policies in .claude/harness/policies/. New hooks: plan-approval.ps1 (PostToolUse on ExitPlanMode writes chats/<chat>/plan-approved), permission-words.ps1 (UserPromptSubmit; writes chats/<chat>/permissions.yaml for this reply only), close-check.ps1 (Stop; deletes permissions, warns at the next prompt). Hook scripts live in .claude/hooks/. Where Part 4 of the parent plan says guard.ps1, read guard-pre.ps1.
+  - Permission words (Part 4): "place them", "commit", "push", "open the archive", "use the browser", with voice dictation spellings; /place and /commit as exact fallbacks. Plan approval carrier: plan-approved file. Records lock: unchanged.
+  - Rahul runs chats in both auto and bypass permission modes (design/permission-mode.yaml), so no rule may rely on the auto mode soft deny.
+  - Decisions to honor: worker checks run before the records check for any call with an agent id (decision 136); the records check matches only the written target, not a record name mentioned anywhere in a shell command (validation report finding 14); a worker writes only inside the Building/<task>/ folder its brief names, not any Building/ folder (finding 12); approval is not on disk today (finding 3).
+
+  Steps:
+  1. Read the inputs in read_first.
+  2. Build the matrix rows. Start from the Part 4 table "The rules the guard engine enforces" (lines 292 to 308 of the parent plan) and the rule list in step 6, 7 and 8 of plan-phase-2-harness.md. Then go through every entry in candidates_for_hooks in design/harm-ranking.yaml (79 entries): fold each into an existing row when the same check holds it, or add a row when it is holdable in phase 2, or list it under not_taken with a one line reason (for example needs judgement, belongs to a later phase, needs a carrier that does not exist). Every candidate id must appear exactly once, either in a row's source_rules or in not_taken.
+  3. Add the existing checks guard-pre.ps1 already holds (records lock, executor in Building, worker checks, worker launch, worker context cap, backstop) as rows with status existing or moved, so the matrix is the one complete list.
+  4. Each row has these fields (the nine enforcement matrix fields from design/master-brief-design-fields.yaml plus five more):
+     id (short data id such as GUARD-01; allowed only in this id field), name (plain words), description (the rule in one sentence), source_rules (rule ids from the enforcement matrix or harm ranking), task_types (which tasks it applies to: all, or Job Hunt, X, LinkedIn, Workspace), mechanism (which script, which hook event, which tools), when (before the call, after the call, end of reply, next prompt), on_failure (block with reason, warn at next prompt, breach row), carrier (permission word, plan-approved, records lock, or none; which word lifts it, or "nothing lifts it"), evidence (what proves it fired: hook-events.jsonl row, changes.jsonl line), test (fixture names for allowed and blocked cases), limits (what it cannot see), status (existing, moved, changed or new), build_step (phase 2 plan step number 4 to 11 that builds it).
+  5. Add a section instruction_only_high_harm: every rule rated harm high in design/harm-ranking.yaml that gets no row, each with the reason it stays an instruction. Check the part files only for the high harm rule texts (search by "harm: high").
+  6. Add a section fail_closed: from Part 4 (script conventions paragraph): a missing or broken guardrails.yaml or a malformed hook input blocks protected actions only and never reads; say which rows are protected actions.
+  7. Add a summary at the top: row count by status, by mechanism, candidate count taken and not taken, high harm rules held and not held.
+  8. Write Building/harness-v2/design/guardrail-matrix.yaml. Comments at the top say what the file is and that it is the single definition the build follows. Plain words, no em dashes, no abbreviations or codes outside the id and source_rules fields.
+read_first:
+  - Building/workspace-restructure-plan/plan-workspace-restructure-v2.md lines 263 to 323 only (Part 4)
+  - chats/2026-10-19-guard-fix-and-restructure-orchestrator/plan-phase-2-harness.md (whole, the phase 2 plan)
+  - Building/harness-v2/design/master-brief-design-fields.yaml (matrix_fields, design_rules)
+  - Building/harness-v2/design/harm-ranking.yaml (whole)
+  - Building/harness-v2/design/permission-mode.yaml
+  - .claude/hooks/guard-pre.ps1 and .claude/hooks/guard-lib.ps1 (what each check does today; read, do not change)
+  - Building/harness-v2/design/harm-ranking-part-one.yaml and harm-ranking-part-two.yaml only by search, for rule text and the high harm rules
+match_style_of:
+  - Building/harness-v2/design/harm-ranking.yaml
+write_to:
+  - Building/harness-v2/design/guardrail-matrix.yaml
+done: |
+  guardrail-matrix.yaml parses as YAML; every row has all fourteen fields; every one of the 79 harm ranking candidates appears exactly once (in a row's source_rules or in not_taken); the Part 4 guard table rules and the existing guard-pre.ps1 checks each have a row; every high harm rule is either in a row or in instruction_only_high_harm with a reason; fail_closed section present; summary counts match the rows; no em dashes; no codes outside id and source_rules.
+progress_file: Building/harness-v2/progress/03b-guardrail-matrix.yaml
+resume_from:
+limits:
+  - Write only guardrail-matrix.yaml and your progress file
+  - Never write records, anything in chats/, or live paths; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Do not read enforcement-matrix.yaml whole (86 KB); search it by rule id only if a candidate's text is unclear
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+  - Keep your context under about 90K; if you near it, write your progress file and stop
+return: |
+  File written; row count by status; candidates taken and not taken; high harm held and not held; a YAML parse check result (run E:/Workspace/.venv-jobtools/Scripts/python.exe -c "import yaml,sys; yaml.safe_load(open(sys.argv[1],encoding='utf-8'))" on the file); anything not done and why; doubts.

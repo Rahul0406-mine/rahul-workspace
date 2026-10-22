@@ -1,0 +1,64 @@
+# review.yaml: the Content pipeline that checks a draft before Rahul signs it off.
+# Last pipeline at level zero. Rahul posts; Claude never posts.
+# Follows .claude/templates/pipeline.template.yaml version 2.
+
+name: review
+project: content-creation
+version: 1
+updated: 2026-10-22
+purpose: Check each platform draft for true facts, kept sentences and platform fit, so Rahul signs off on something he can stand behind.
+trigger: draft ends with platform drafts saved, or Rahul asks for a review of a draft.
+upstream_pipelines:
+  - draft
+inputs:
+  - {name: Platform drafts, path: Work/posts/drafts/<date>-<slug>-linkedin.md or Work/posts/drafts/<date>-<slug>-x.md, required: true, made_by: draft}
+  - {name: Spine file with Rahul's rough draft, path: Work/posts/drafts/<date>-<slug>.md, required: true, made_by: draft}
+  - {name: Angle source, path: Second Brain/study/<type>--<slug>.md or a record path named in the angle, required: true, made_by: research or Rahul's work}
+  - {name: Evidence tiers, path: .claude/docs/human-truth.md, required: true, made_by: Rahul}
+responsible: main session
+skills: []   # de-slop, anti-ai and humanizer run only when Rahul names them; this pipeline never starts them
+tools: []
+templates: []
+steps:
+  - name: Check facts and claims
+    done_by: main session
+    reads:
+      - the platform drafts
+      - the angle's study note or record
+      - .claude/docs/human-truth.md
+    does: Trace every fact, number and outcome to the source. Any claim about a person carries an evidence tier. A claim with no source is marked for removal.
+    writes: []
+    check: Every fact in the draft points to a line in the source, or is listed as a finding.
+  - name: Check Rahul's sentences and the rules
+    done_by: main session
+    reads:
+      - the platform drafts
+      - Work/posts/drafts/<date>-<slug>.md
+    does: Check that every sentence labelled Rahul's matches the Rough draft section of the spine file word for word, that no two Claude sentences sit next to each other, that Claude's share is under about 40 percent, and that there are no em dashes and no clients or results that do not exist.
+    writes: []
+    check: Each of these points is listed as passed or as a finding.
+  - name: Write the review section
+    done_by: main session
+    reads:
+      - the findings
+    does: Write the findings into the Review section at the end of each platform draft, each with the line it concerns and a suggested fix, and set its status to reviewed. Fix nothing in the post itself without Rahul's word.
+    writes:
+      - Work/posts/drafts/<date>-<slug>-linkedin.md
+      - Work/posts/drafts/<date>-<slug>-x.md
+    check: Each platform draft has a filled Review section, status reviewed, and its post text is unchanged.
+  - name: Rahul signs off
+    done_by: Rahul
+    reads:
+      - the platform drafts
+    does: Rahul reads the findings, asks for fixes or runs de-slop, anti-ai or humanizer by name, then signs off. Claude then sets the draft status to approved. Rahul posts. After posting, draft-post step 11 moves each posted file to Work/posts/shipped/.
+    writes:
+      - Work/posts/drafts/<date>-<slug>-linkedin.md
+      - Work/posts/drafts/<date>-<slug>-x.md
+    check: Rahul's sign-off is in the chat and the signed-off draft shows status approved.
+output:
+  - {path: Work/posts/drafts/<date>-<slug>-linkedin.md, format: markdown, versioned: true}
+  - {path: Work/posts/drafts/<date>-<slug>-x.md, format: markdown, versioned: true}
+approval: Rahul signs off on each draft and posts it himself; Claude never posts.
+failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed.
+done_when: Each platform draft has a Review section and Rahul has signed off.
+evidence: The Review section in each draft, the draft status approved and Rahul's sign-off in the chat.

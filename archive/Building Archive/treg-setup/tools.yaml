@@ -1,0 +1,247 @@
+# Tools registry. Current rules and facts only; history lives in git and decisions.jsonl.
+# Every tool added to the workspace gets an entry here, or it is invisible next session.
+# Check all tools: /doctor-tools (scripts/doctor.py).
+
+rules:
+  windows_default_browser: Windows opens links in Edge despite the Chrome setting; Rahul sets Chrome in Settings, Default apps.
+  discovery:
+    - State the outcome wanted before picking a tool.
+    - Run ToolSearch for a dedicated tool (MCP, plugin, CLI) before browser or computer use.
+    - If ToolSearch finds nothing for a tool listed here, use the exact name below and retry; not loaded does not mean not installed.
+    - If no tool fits, stop and ask Rahul. Never substitute silently.
+    - Everything (voidtools) is installed and indexes every drive. To find a file, folder or program by name or path anywhere on the computer, run es first (see everything below); it answers in under a second where Get-ChildItem -Recurse or find takes minutes.
+    - Web research order - exa, tavily, sgai, TinyFish, then WebSearch/WebFetch. Browser only when a live rendered page is required.
+  setup:
+    - MCP servers go in .mcp.json; plain REST API keys go in .env. Both gitignored. Exception - treg is registered at Claude Code user scope (see treg below).
+    - A new MCP server works only after Claude Code restarts. Before a restart, verify the key by calling the provider's REST API with curl.
+    - After a restart, confirm with ToolSearch "select:mcp__<server>__<tool>" before relying on it.
+    - A 403 with a specific message means one more auth layer is missing (header, IP, referrer); read the message, do not retry blindly.
+    - Never run a curl | sh or remote install script.
+  python:
+    - Install and run job and research Python tools only in .venv-jobtools (.venv-jobtools\Scripts\python.exe -I). Never pip install into global Python. Exception - the treg CLI lives in the user Python 3.12 install (see treg below).
+  social_accounts:
+    - Any call that reaches LinkedIn, X, Google or Reddit through opencli goes through Work/job-radar/gates.py (read-only whitelist, daily caps, random waits, 24h lockout on a block signal). Limits - Work/job-radar/README.md.
+    - No tool may reach LinkedIn or X with Rahul's account outside gates.py, except staffspy under its own rules below.
+  secrets:
+    - Key names only outside .env and .mcp.json. Never print a key or a full MCP URL.
+    - Never send Rahul's email in a request header, URL or payload.
+
+tools:
+
+  # MCP servers (.mcp.json, loaded deferred: load the schema with ToolSearch first)
+
+  exa:
+    kind: mcp
+    when: web search and page fetch for market, company and content research; first choice
+    invoke: ToolSearch "select:mcp__exa__web_search_exa,mcp__exa__web_fetch_exa"
+    auth: x-api-key header in .mcp.json
+    docs: https://docs.exa.ai/reference/exa-mcp
+    known_issues: [only finds companies; free ATS APIs are used to watch their jobs]
+    status: active
+
+  tavily:
+    kind: mcp
+    when: web search, second choice after exa
+    invoke: ToolSearch "+tavily"
+    auth: Authorization Bearer header in .mcp.json
+    status: active
+
+  sgai:
+    kind: mcp
+    when: structured scraping or extraction when a plain fetch is not enough
+    invoke: ToolSearch "+sgai"
+    auth: X-API-Key header in .mcp.json
+    status: active
+
+  composio:
+    kind: mcp
+    when: app integrations (Gmail, Slack, GitHub, Instagram); toolkits added on demand
+    invoke: ToolSearch "+composio"
+    auth: session URL plus x-api-key in .mcp.json
+    rules:
+      - The .mcp.json URL is a tool-router session minted for one user_id, not a fixed endpoint.
+      - Mint sessions and request toolkit auth links only for user_id 83rVpnNZLx7MY84C5KdzFKdPnR8AXnM4.
+      - To see which user_id a connection belongs to - GET https://backend.composio.dev/api/v3/connected_accounts with the x-api-key header.
+    connected: [instagram]
+    status: active
+
+  context7:
+    kind: mcp
+    when: current docs for any library, SDK, API or CLI
+    invoke: ToolSearch "+context7"
+    auth: none
+    status: active
+
+  sequential-thinking:
+    kind: mcp
+    when: step-by-step reasoning on a hard problem
+    invoke: ToolSearch "+sequential-thinking"
+    auth: none
+    status: active
+
+  treg:
+    kind: mcp and cli
+    when: paid external or live data through one gateway (SEO and SERP, keyword volume, backlinks, social profiles, people and company enrichment, ad libraries, scraping, image, video and voice); search the catalog by task, read the price, then call
+    invoke: ToolSearch "+treg" (catalog_search, catalog_get, call, balance); CLI treg catalog search "<task>", treg balance
+    install: py -3.12 -m pip install --user --upgrade "tools-registry[proxy]"; scripts folder C:\Users\DELL\AppData\Roaming\Python\Python312\Scripts is on the user PATH
+    auth: team rahul-workspace token; CLI signed in with treg login --token (stored in the user .treg folder); MCP at Claude Code user scope with an Authorization Bearer header in the user .claude.json
+    skill: treg, in the user .claude skills folder (from https://treg.to/skill.md)
+    docs: https://treg.to/llms.txt
+    rules:
+      - Exception to the setup and python rules above, by Rahul's choice - global install and user-scope MCP so treg works in every project.
+      - Calls are billed against the team's prepaid balance. Catalog search, catalog get and balance are free; ask Rahul before any paid call and state its price.
+      - Run treg balance before a batch of paid calls.
+      - Every hit bills, repeats included; never repeat a paid call to check a result.
+    known_issues:
+      - claude mcp get treg hangs on its health check; check with ToolSearch "+treg" instead.
+    status: active
+
+  # Browser and CLI tools
+
+  opencli:
+    kind: cli
+    when: read or search sites through Rahul's logged-in Chrome (opencli <site> <command>)
+    invoke: opencli <site> <command> -f json
+    install: npm install -g --allow-scripts=@jackwener/opencli @jackwener/opencli, plus the OpenCLI Chrome extension (Web Store id ildkmabpimmkaediidaifkhjpohdnifk)
+    auth: Rahul's Chrome session
+    rules:
+      - Run opencli doctor before relying on it in a session.
+      - LinkedIn, X, Google, Reddit only through Work/job-radar/gates.py.
+    known_issues:
+      - Google search through opencli fails with "Navigation rejected"; open.
+    status: active
+
+  gh:
+    kind: cli
+    when: search and read GitHub repos, issues and READMEs
+    invoke: gh search repos "<query>" --sort stars; gh repo view owner/repo
+    install: winget install --id GitHub.cli -e (C:\Program Files\GitHub CLI\gh.exe)
+    auth: logged in as Rahul0406-mine (gh auth login, done)
+    rules: [read only unless Rahul asks]
+    status: active
+
+  everything:
+    kind: cli
+    when: find files, folders or installed program files by name or path on any drive (C:, E:); first choice for whole-drive searches
+    invoke: es -n 50 <terms>   (es.exe, voidtools Everything command line)
+    examples:
+      - es -n 20 wfn:chrome.exe                  # exact file name anywhere (plain chrome.exe also matches chrome.exe.sig, prefetch files)
+      - es -n 20 folder:jev-for-all              # folders only (works in Git Bash and PowerShell)
+      - es -n 20 -path "C:\Program Files" *.exe  # inside one folder
+      - es -n 50 *.zip dm:today                  # changed today
+      - es -n 20 -size -dm -sort size-descending *.mp4   # with size and date columns
+    install: winget install --id voidtools.Everything -e; winget install --id voidtools.Everything.Cli -e
+    path: es.exe in %LOCALAPPDATA%\Microsoft\WinGet\Packages\voidtools.Everything.Cli_Microsoft.Winget.Source_8wekyb3d8bbwe\ (on the user PATH; shells started before the install need that full path); Everything in C:\Program Files\Everything\
+    settings: '%APPDATA%\Everything\Everything.ini (edit only while Everything is closed: Everything.exe -exit)'
+    excluded_from_index: [E:\Obsidian, E:\Workspace\archive, E:\Workspace\repos]
+    rules:
+      - es first for any name or path search outside E:\Workspace; Grep and Glob stay for text inside files and for searches within the workspace.
+      - Always cap results with -n.
+      - es matches names and paths only, never file contents.
+      - Never open a result inside an excluded folder; the archive and repos rules still apply.
+      - For the list of installed programs use winget list; es finds where their files are.
+    known_issues:
+      - "In Git Bash, switches that start with a slash (/ad, /a-d) are turned into Windows paths and silently match nothing; use the folder: and file: search functions instead."
+      - Right after a restart, es returns error 8 until Everything finishes loading its database (a few seconds; minutes on the very first index).
+      - es answers only while Everything is running (tray icon, starts with Windows). Error 8 "Everything IPC not found" means start it - "C:\Program Files\Everything\Everything.exe" -startup
+    check: /doctor-tools (everything row)
+    status: active
+
+  jina-reader:
+    kind: http
+    when: any public URL as clean Markdown; fallback for public LinkedIn and career pages
+    invoke: curl -s https://r.jina.ai/<url>
+    auth: none (free tier, rate limited)
+    known_issues: [returns a challenge page on some sites]
+    status: active
+
+  # Python tools (.venv-jobtools)
+
+  python-jobspy:
+    kind: python
+    when: find open GTM Engineer postings on LinkedIn, Indeed, Glassdoor, Google, ZipRecruiter in one call
+    repo: speedyapply/JobSpy
+    auth: none
+    caps: may be IP rate limited on heavy use; built-in proxy support
+    known_issues: [Google results blocked by a captcha; Google search is not used]
+    status: active
+
+  staffspy:
+    kind: python
+    when: find the hiring manager or GTM lead at one target company
+    repo: cullenwatson/StaffSpy
+    auth: Rahul's LinkedIn session
+    rules:
+      - One company at a time, spaced out. Never unattended, never in a loop.
+      - Stop at the first sign LinkedIn is blocking.
+    status: active
+
+  yt-dlp:
+    kind: python
+    when: transcripts and metadata from YouTube and other video sites, for study notes
+    invoke: .venv-jobtools\Scripts\python.exe -I -m yt_dlp --write-auto-subs --skip-download <url>
+    known_issues: [YouTube needs Node or deno on PATH]
+    status: active
+
+  feedparser:
+    kind: python
+    when: read RSS and Atom feeds (GTM blogs, newsletters)
+    status: active
+
+  # REST APIs (.env)
+
+  ashby:
+    kind: rest
+    when: job postings from companies on Ashby (job radar)
+    auth: none
+    known_issues:
+      - Returns 403 to the default Python User-Agent; send a browser-like one.
+      - isRemote is true for hybrid roles; use workplaceType.
+    status: active
+
+  jobspipe:
+    kind: rest
+    when: job radar source
+    known_issues: [key needs rotating]
+    status: active
+
+  openwebninja:
+    kind: rest
+    when: company research - JSearch (job postings) and Glassdoor (overview, reviews)
+    base: https://api.openwebninja.com/
+    invoke:
+      - GET /jsearch/search-v2?query=<text>
+      - GET /realtime-glassdoor-data/company-search?query=<company> to get company_id, then the reviews or overview endpoints
+    auth: X-API-Key header, key OPENWEBNINJA_API_KEY (one key covers both)
+    status: active
+
+  tinyfish:
+    kind: rest
+    when: scraping a JS-heavy page with a plain-English goal
+    invoke: POST https://agent.tinyfish.ai/v1/automation/run-sse with X-API-Key and body {url, goal, output_schema?}; read with curl -N, result in the last event's result field
+    auth: X-API-Key header, key TINYFISH_API_KEY
+    status: active
+
+  acemusic:
+    kind: rest
+    when: royalty-free background music for videos
+    base: https://api.acemusic.ai
+    invoke: python -I "archive/Video Editor/scripts/acemusic.py" "<style prompt>" --duration 60 --out <file.mp3>
+    auth: Authorization Bearer, keys ACEMUSIC_API_KEY and ACEMUSIC_API_URL
+    rules:
+      - Only POST /v1/chat/completions with model acemusic/acestep-v1.5-turbo works.
+      - For instrumental put "instrumental, no vocals" in the prompt and lyrics [Instrumental]; audio_config.instrumental is ignored.
+    caps: 60s track takes 65 to 260s; no documented quota
+    status: active
+
+  notion:
+    kind: rest
+    when: read or write Rahul's Notion pages through the REST API
+    auth: Bearer token, key NOTION_API_KEY
+    status: kept
+
+  apify:
+    kind: rest
+    when: run Apify actors (ready-made scrapers)
+    auth: key APIFY_API_TOKEN
+    status: kept

@@ -1,0 +1,61 @@
+# company-playbook.yaml: the Job Hunt pipeline that turns research into a custom GTM playbook for one company.
+# Run after company-research. Rahul reviews the playbook; it is the core of the application.
+# Follows .claude/templates/pipeline.template.yaml version 2.
+
+name: company-playbook
+project: job-hunt
+version: 1
+updated: 2026-10-21
+purpose: Build a playbook for one company from the research, the qualified lead and Rahul's positioning, showing what Rahul would build for them.
+trigger: The research file for a company exists and Rahul asks for its playbook.
+upstream_pipelines:
+  - company-research
+  - positioning
+inputs:
+  - {name: Research, path: Work/playbooks/companies/<company>/research.md, required: true, made_by: company-research}
+  - {name: Qualified lead, path: Work/applications/opportunities/<company>.yaml, required: true, made_by: qualify-lead}
+  - {name: Positioning section, path: .claude/docs/job-hunt.md, required: true, made_by: positioning}
+responsible: main session
+skills: []
+tools: []
+templates:
+  - .claude/templates/company-playbook.template.md
+steps:
+  - name: Read the inputs
+    done_by: main session
+    reads:
+      - Work/playbooks/companies/<company>/research.md
+      - Work/applications/opportunities/<company>.yaml
+      - .claude/docs/job-hunt.md
+    does: Read the research, the qualified lead and the Positioning section, and list the gaps in the company's go-to-market that Rahul can fill.
+    writes: []
+    check: The Positioning section exists and each gap listed points to a finding in the research file.
+  - name: Draft the playbook
+    done_by: main session
+    reads:
+      - .claude/templates/company-playbook.template.md
+    does: Fill every heading of the template. Plan three to five plays for the first 90 days, each with the problem, the build, the tools and how to measure it. Link only proof that exists in Rahul's work.
+    writes:
+      - Work/playbooks/companies/<company>/playbook.md
+    check: Every template heading is filled, the plays number three to five, and every claim traces to the research file.
+  - name: Rahul reviews the playbook
+    done_by: Rahul
+    reads:
+      - Work/playbooks/companies/<company>/playbook.md
+    does: Rahul reads the playbook and approves it or asks for changes. A changed playbook is saved as a new version, never over the old one.
+    writes: []
+    check: Rahul has approved the latest version in the chat.
+  - name: Update the tracker row
+    done_by: main session
+    reads:
+      - Work/applications/tracker.yaml
+    does: Set the tracker row for this company to status playbook and add the playbook path.
+    writes:
+      - Work/applications/tracker.yaml
+    check: The tracker row for this company shows status playbook and the playbook path.
+output:
+  - {path: Work/playbooks/companies/<company>/playbook.md, format: markdown, versioned: true}
+approval: Rahul reviews the playbook before it is used in an application.
+failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed.
+done_when: Rahul has approved the latest version of the playbook and the tracker row shows status playbook.
+evidence: Work/playbooks/companies/<company>/playbook.md, Rahul's approval in the chat, and the tracker row.

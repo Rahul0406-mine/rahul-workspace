@@ -1,0 +1,11 @@
+step_id: 01-chat-lib
+agent_type: executor
+status: done
+done_so_far: Copied chat-lib.ps1, fixed Read-HookInput, added six helper functions, wrote the test script. Parse check prints 0 errors. Test run: 20 PASS, 0 FAIL.
+files_written:
+  - E:/Workspace/Building/orchestrator-kit/hooks/chat-lib.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-chat-lib.ps1
+next: nothing
+open_doubts:
+  - Get-ActiveAgents returns the array with a leading comma so an empty result is never null. Callers must assign it directly (not wrap it in @()) when they need the empty case to stay an empty array.
+updated: 2026-10-18

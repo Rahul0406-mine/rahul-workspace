@@ -1,0 +1,9 @@
+# Progress for step 02-pipeline-set.
+step_id: 02-pipeline-set
+status: done
+done:
+  - all fourteen files built under Building/job-hunt-foundation/build/
+  - placement.yaml written
+  - checked for tabs and em dashes: none
+next: none
+notes: YAML not parsed by a library (none installed); checked by eye.

@@ -1,0 +1,49 @@
+# Brief for phase 2 step 6, job 3 of 3: the records, route, worker and launch checks move to rule data and lose their false blocks.
+step_id: 06c-records-worker-launch
+task: harness-v2
+role: executor
+goal: Change the four existing checks as the design says (records check on the written target only, route and launch limits as data, worker limited to its brief's folder) and remove the false blocks seen live, so the guard stops blocking honest work and still blocks what it must.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. Jobs 1 and 2 of step 6 built the rule engine in Building/harness-v2/build/.claude/hooks/guard-pre.ps1 and guard-lib.ps1 reading Building/harness-v2/build/.claude/harness/guardrails.json (rule fields id, name, tools, action, reason, optional path_patterns, text_patterns, exceptions, permission_word, applies_to, check). Read the progress files first (Building/harness-v2/progress/06a-engine-core.yaml, 06b2-shared-helpers-and-four-rules.yaml and 06b3-plan-staged-handoff-rules.yaml; job 2 was finished in two parts after its first worker stopped). Reuse the shell helpers in the Rule checks section (Get-ShellTargets, Get-WriteTargets and the rest) for the records and worker checks; do not write new shell parsing and build on what was actually made.
+
+  Rows to implement (Building/harness-v2/design/guardrail-matrix.yaml; read each by Grep; take description, carrier, tests and limits from it): GUARD-01 Shared records need the records lock (changed); GUARD-02 Executor writes only in Building (moved); GUARD-03 Worker limits in an orchestrated chat (changed); GUARD-05 Worker launch limits (moved). The checks today are Get-RecordsGuardReason, Get-RouteGuardReason, Test-WorkerPathBreach, Get-WorkerGuardReason, Get-WorkerBreachReason and Get-LaunchGuardReason in guard-lib.ps1.
+
+  Changes:
+  1. Records check (GUARD-01): block only when a shared record (HANDOFF.md, decisions.jsonl, parked.jsonl, workspace.yaml) is the write target: the file_path of Write, Edit, MultiEdit or NotebookEdit; in shell text, the target of > or >>, the path given to Set-Content, Add-Content, Out-File, New-Item, Remove-Item, Clear-Content, and the destination of Move-Item, Copy-Item, mv, cp. A command that only names a record (reading it, grepping it, a record name in a string next to a >) is allowed. The record list stays equal to the short path list in guard-pre.ps1.
+  2. Route check (GUARD-02) and launch limits (GUARD-05): move their data (allowed folders, blocked commands, which agent types, one executor at a time, readers in parallel) into guardrails.json rules or a small data section; the functions read it. Per the row: no routing condition; applies to every reader, executor or reviewer call; the executor git block is not lifted by the commit or push words.
+  3. Worker limits (GUARD-03): a worker writes only inside the Building/<task>/ folder of its own task (finding 12, row text says how the task is known); a write into another Building folder blocks.
+  4. Shell scan false blocks: an interpreter or program path (for example E:/Workspace/.venv-jobtools/Scripts/python.exe, powershell.exe, node) and the source of a copy are never write targets, for the worker check, the records check and the GUARD-12 archive copy pattern (today a Copy-Item whose -Destination names archive/Building Archive/ is falsely blocked; a copy whose source is in archive/ or repos/ still blocks).
+  5. Launch registry: the launch check writes a pending executor row to chats/<chat>/active-agents.json before the call is allowed. When a later permission check refuses the launch, the row stays and blocks every next launch for 20 minutes (seen three times on 2026-10-20). Fix: when a launch is checked and a pending row exists whose tool use id never produced a started agent and is older than 60 seconds, drop it before counting. Do not change the registry hooks outside guard-lib.ps1; if the fix needs them, stop and write the doubt.
+  6. Keep Get-WorkerBreachReason callable with the same parameters, because the live log-io.ps1 backstop calls it.
+  7. Tests, appended to Building/harness-v2/tests/test-guard-rules.ps1 (keep every earlier case and the windowless Invoke-Hook): every test name in the four rows, plus records-lock-held-allows-write, records-lock-missing-blocks-write, record-name-only-mentioned-in-shell-text-allows, record-name-as-shell-write-target-blocks, record-name-next-to-a-redirect-in-a-string-allows, python-interpreter-path-in-worker-shell-call-allows, worker-write-in-brief-folder-allows, worker-write-in-another-building-folder-blocks, second-executor-launch-blocks, stale-pending-launch-row-is-dropped, executor-git-with-commit-word-blocks, main-session-write-allows, worker-write-record-names-worker-check, main-session-write-record-names-records-check, copy-into-building-archive-with-destination-allows, copy-from-archive-blocks.
+  Run test-guard-rules.ps1, test-plan-approval.ps1, test-permission-words.ps1 and test-close-check.ps1, each inside your own shell with & (never start powershell.exe as a child; it opens a window on Rahul's screen), and fix until every case passes.
+read_first:
+  - Building/harness-v2/progress/06a-engine-core.yaml, 06b2-shared-helpers-and-four-rules.yaml, 06b3-plan-staged-handoff-rules.yaml
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1 lines 1 to 240 (the existing checks), then Grep "^function" for the rest
+  - Building/harness-v2/build/.claude/hooks/guard-pre.ps1 (whole)
+  - Building/harness-v2/build/.claude/harness/guardrails.json
+  - Building/harness-v2/design/guardrail-matrix.yaml rows GUARD-01, 02, 03, 05 (Grep for each)
+  - .claude/hooks/worker-registry.ps1 (how rows are written; read only)
+  - Building/harness-v2/tests/test-guard-rules.ps1 (structure and two cases)
+match_style_of:
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1
+write_to:
+  - Building/harness-v2/build/.claude/hooks/guard-pre.ps1
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1
+  - Building/harness-v2/build/.claude/harness/guardrails.json
+  - Building/harness-v2/tests/test-guard-rules.ps1
+done: |
+  All seven changes made; every test case passes in all four test files; the write and shell timings from job 2 still under one second; guard-pre.ps1 always exits 0 and blocks only with the JSON deny; Get-WorkerBreachReason keeps its parameters; every file plain ASCII; no em dashes; no abbreviations in comments.
+progress_file: Building/harness-v2/progress/06c-records-worker-launch.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and your progress file (the test sandbox lives in $env:TEMP and is deleted at the end)
+  - Never write records, anything in chats/, .claude/ or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Never open a visible window - run scripts with & inside your shell; start any child process through System.Diagnostics.Process with CreateNoWindow
+  - No em dashes and no abbreviations in files or your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Keep your context small - guard-lib.ps1 is now large, so read it by section (Grep "^function" and read only the functions you change) and write your progress file after each numbered change
+  - If the spec is unclear or conflicts with the design or with the earlier jobs' code, stop, write the doubt in the progress file and return
+return: |
+  Each change done or not, with file and line; test totals per file; timings; open doubts. End with your progress.

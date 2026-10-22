@@ -1,0 +1,26 @@
+# Qualified lead, written by the qualify-lead pipeline on 2026-10-21 (template .claude/templates/qualified-lead.template.yaml).
+
+company: BuildWright (buildwright.ai, BuildWright, Inc.)
+role_title: founding GTM engineer
+link: https://www.linkedin.com/posts/sgaddam_buildwright-is-hiring-a-founding-gtm-engineer-activity-7516091561580044288-CukU
+found_date: 2026-10-21
+source: "leads file, Work/job-radar/leads.json lead id c47c4157e2 (Exa LinkedIn post search), posted 2026-10-14"
+location_and_remote: "Remote, or with us in Hyderabad (post); listing shows Hyderabad, Telangana, India"
+title_check: "pass: founding GTM engineer is an accepted form (decision 122)"
+fit_notes:
+  - "Owns the outbound engine end to end: lists, buying signals, messaging, sequences across email and LinkedIn (post)."
+  - "Works directly with the two founders, Srikanth Gaddam and Pochadri Ariga, and sees enterprise deals from first message to signed contract (post)."
+  - "Remote allowed; India based company, so no work authorization question."
+  - "Product is clear and technical: investigates escalated support tickets before an engineer opens them, diagnosis only; sells to B2B software and fintech companies (buildwright.ai)."
+  - "Application is a form with a 30 minute writing exercise, read by the founder himself: a playbook style answer would stand out."
+red_flags:
+  - "Applications closed Sunday, October 18, 2026 (post); shortlist due Wednesday, October 21. No edit extending the deadline, no careers page, no live form link found on 2026-10-21."
+  - "Pay not stated; no requirements list."
+  - "Outbound engine and LinkedIn sequences lean toward sales work; no quota, closing, commission or cold calling wording found, so not sales in disguise on the evidence."
+pay: not stated
+contacts:
+  - {name: Srikanth Gaddam, role: "co-founder (post); CTO background claimed in his own post, not confirmed", link: "https://in.linkedin.com/in/sgaddam", evidence_tier: "T1 for his post wording; T3 for the CTO background"}
+  - {name: Pochadri Ariga, role: co-founder (named in the post), link: "https://in.linkedin.com/in/pochadri", evidence_tier: T3}
+verdict: no-go
+verdict_reason: "Title, remote and fit all pass, but the stated application deadline (October 18) passed three days ago and no open form was found. A standard application cannot be made; a late note to the founder is Rahul's call."
+tracker_row: buildwright

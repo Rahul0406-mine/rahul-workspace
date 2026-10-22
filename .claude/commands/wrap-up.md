@@ -2,11 +2,12 @@
 description: Save everything about this chat so it is safe to /clear or /compact
 ---
 
-Wrap up this chat so nothing is lost when Rahul runs /clear or /compact (DEC-034).
+Wrap up this chat so nothing is lost when Rahul runs /clear or /compact.
 
 Other chats may be wrapping up at the same time. Shared records (`HANDOFF.md`, `decisions.jsonl`, `parked.jsonl`, `workspace.yaml`) are written only under the records lock; the records guard hook blocks any other write. Every time written to a file comes from the clock (`records.ps1 now`), never from memory. Below, `records.ps1` means `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/records.ps1`.
 
 1. Finish or stop at the end of the current step. Do not start new work.
+   - Orchestrated chat (`orchestrate.yaml` in the chat folder says `orchestrate: on`): launch no new worker. Wait for running workers to return (`active-agents.json`); if one must be stopped, its progress file in `Building/<task>/progress/` holds its place. Name every unfinished step and its progress file in `next` in step 2.
 2. Overwrite this chat's `state.yaml` in `chats/<date>-<title>/`: current plan, plans list with status, step, checklist (each step's true status), done, next, open questions, decision ids, parked ids, and `summary`: 3 to 5 lines on what this chat was about and where it ended. Set `updated` from `records.ps1 now`.
 3. Make sure every approved plan in this chat is saved as `plan-<name>.md` with its title and one-line purpose, and listed in `state.yaml`.
 4. If this session built anything in `C:/Users/DELL/.claude/dev-mods/<this session id>/`, copy each folder to `Building/<name>/` with a `placement.yaml` (file, live path, status). The dev-mods folder belongs to this session only.
@@ -22,8 +23,10 @@ Other chats may be wrapping up at the same time. Shared records (`HANDOFF.md`, `
    - If HANDOFF passes 80 lines, shorten the lines this chat touched before saving. Then run `records.ps1 stamp-handoff` to set `updated`.
 9. If the chat has no title yet, agree one with Rahul. Then run:
    `powershell -NoProfile -ExecutionPolicy Bypass -File "scripts/save-conversation.ps1" -Slug <title>`
+   The script also copies every worker log of this session into `chats/<chat>/agents/` with an `index.yaml`.
 10. Last command, in one shell call: `records.ps1 wrapped` then `records.ps1 unlock`. `wrapped` writes the clock time to `wrapped` in `session.yaml` and to `ended` and `updated` in `state.yaml`; the sweep counts any change logged more than 3 minutes later as unwrapped work.
 11. Report in 3 lines: what was saved, the chat folder path, and "Safe to /clear (new task) or /compact (same task)."
+12. Orchestrated chat whose work is not finished, in a normal wrap-up only (never in Idle mode and never when wrapping another chat) (Rahul's rule: the work continues until it is complete): start the successor orchestrator with `start_session` (fresh context, this workspace) and the brief under `successor` in `.claude/orchestration.yaml`, filled with this chat folder, the task and the plan file. Say in the report that the successor started and link it. Never start one for a chat that is not orchestrated.
 
 ## Wrapping another chat
 

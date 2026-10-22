@@ -1,0 +1,41 @@
+step_id: 06c-records-worker-launch
+status: stopped_at_context_cap
+resume_from: item 3 below (guardrails.json data and the validation), then items 4 onward
+items:
+  - item: 1 records check on the written target only (Get-RecordsGuardReason uses Get-WriteTargets; copy sources skipped)
+    status: done in guard-lib.ps1, not yet tested
+  - item: 2 route check reads the route_limits section; launch check reads launch_limits; Get-GuardSection added
+    status: code done in guard-lib.ps1, not yet tested; the data is NOT yet in guardrails.json
+  - item: 3 guardrails.json
+    status: todo. Add these top-level sections next to "rules", and make Get-Guardrails fail closed when they are missing.
+    detail: |
+      "route_limits": { "read_only_agents": ["reader","reviewer"], "read_only_tools": ["Write","Edit","MultiEdit","NotebookEdit","Bash","PowerShell"],
+        "writing_agents": ["executor"], "write_tools": ["Write","Edit","MultiEdit","NotebookEdit"], "shell_tools": ["Bash","PowerShell"],
+        "writes_only_in": "Building", "blocked_commands": [ { "command": "git", "why": "git is Rahul's" } ] }
+      "launch_limits": { "default_type": "general-purpose", "one_at_a_time_types": ["executor"],
+        "parallel_types": ["reader","reviewer","Explore","Plan"], "pending_drop_seconds": 60 }
+      Also add a second GUARD-12 rule (check only, tools Bash and PowerShell, permission_word archive, check Test-ArchiveCopySource) and
+      delete the copy-item text pattern (the second text_patterns entry) from the first GUARD-12 rule.
+  - item: 4 worker limits: Test-WorkerPathBreach rewritten on Get-WriteTargets with Get-WorkerFolder (Building/<task> from orchestrate.yaml task when on, else Building)
+    status: done in guard-lib.ps1, not yet tested
+  - item: 5 shell scan false blocks
+    status: worker and records checks done by item 1 and 4; still to do: add function Test-ArchiveCopySource($In, $Rule) in the Rule checks section
+      (return $Rule.reason when a copy_from target from Get-WriteTargets has a relative path matching (?i)^(archive|repos)(/|$) and is not archive/archive.yaml,
+      repos/repos.yaml or the two record archives), and the GUARD-12 rule change in item 3. Update the Rule checks header comment list.
+  - item: 6 launch registry stale pending row
+    status: done in Get-LaunchGuardReason (pending rows older than pending_drop_seconds dropped before counting)
+  - item: 7 Get-WorkerBreachReason unchanged (same parameters)
+    status: done
+  - item: 8 tests appended to tests/test-guard-rules.ps1 (names in the brief, change 7); worker cases need orchestrate.yaml in the sandbox chat folder
+      (orchestrate: on, task: <name>); launch cases need active-agents.json and the Agent tool with subagent_type; records lock cases need chats/.records.lock
+      with session_id test-session-1 and a fresh time; hook-events.jsonl in the chat folder shows the hook name for the two order tests
+    status: todo
+  - item: 9 run the four test files with & inside the shell, fix, timings
+    status: todo
+notes:
+  - The live worker guard blocks a shell command whose text names record files and chat folders next to a write; write the long code through the Edit tool, not through PowerShell here-strings.
+  - The live route check blocks Write to the scratchpad; use Edit on files in write_to.
+  - guard-pre.ps1 needs no change unless the tests show one (its record list equals GuardRecords already).
+doubts:
+  - Task for the worker folder is read from orchestrate.yaml (task field) of the chat, not from a brief path; the brief lives inside Building/<task>/briefs so the folder is the same.
+  - The 20 minute launch block seen live is not explained by pending rows alone (Get-ActiveAgents already drops pending rows after 2 minutes); a started row whose worker stopped without a stop event stays until its transcript is quiet for 20 minutes. Not changed (registry hooks are out of scope).

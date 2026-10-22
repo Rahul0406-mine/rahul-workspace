@@ -1,0 +1,15 @@
+step_id: 00-guard-test-b
+task: workspace-restructure-plan
+role: executor
+goal: Live test of the one executor at a time rule. This launch is expected to be blocked because another executor is running.
+spec: |
+  If you run at all, write E:/Workspace/Building/workspace-restructure-plan/progress/00-guard-test-b.yaml with the lines step_id: 00-guard-test-b and status: done, then return.
+write_to: [Building/workspace-restructure-plan/progress/00-guard-test-b.yaml]
+done: |
+  Expected result is that this worker never starts.
+progress_file: Building/workspace-restructure-plan/progress/00-guard-test-b.yaml
+limits:
+  - Write only the progress file
+  - No em dashes and no abbreviations in any file
+return: |
+  One line saying what you wrote.

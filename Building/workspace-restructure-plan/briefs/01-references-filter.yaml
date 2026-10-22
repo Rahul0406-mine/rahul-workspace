@@ -1,0 +1,30 @@
+step_id: 01-references-filter
+task: workspace-restructure-plan
+role: executor
+goal: Stop check-references.py from counting slash commands (for example /wrap-up, /orchestrate on) as missing paths, so the missing list holds only real paths.
+spec: |
+  1. Read Building/workspace-restructure-plan/check-references.py and Building/workspace-restructure-plan/references-check.yaml.
+  2. In check-references.py, add a function is_slash_command(text) that is true when the cleaned reference matches ^/[a-z][a-z0-9-]*(:[a-z0-9-]+)?(\s.*)?$ , that is one leading slash, one word of lowercase letters, digits or hyphens, an optional plugin part after a colon, and optionally arguments after a space, with no further slash and no dot in the first word.
+  3. Slash commands are left out of the missing list. Count them instead in a new summary field slash_commands_skipped, and list them under a new top level key slash_commands (reference and found_in, same shape as missing).
+  4. Change nothing else in the script's behavior. Keep its style (docstrings, constants at the top).
+  5. Run it: python -I Building/workspace-restructure-plan/check-references.py from E:/Workspace (read the script's argparse to pass the root if it needs one). It rewrites references-check.yaml.
+  6. Read the new summary. Confirm these three still appear under missing: .claude/TOOLS-REGISTRY.md, a Second Brain/ path, a Jev Testing/ path (search the file; if one is not under missing, say where it is).
+read_first:
+  - Building/workspace-restructure-plan/check-references.py (the whole script)
+match_style_of: [Building/workspace-restructure-plan/check-references.py]
+write_to:
+  - Building/workspace-restructure-plan/check-references.py
+  - Building/workspace-restructure-plan/references-check.yaml (written by the script)
+done: |
+  The script runs with exit 0; missing_count is lower than 155 by about the number of slash commands; slash_commands_skipped is present; no slash command remains under missing; the three known stale references are still under missing.
+progress_file: Building/workspace-restructure-plan/progress/01-references-filter.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in chats/, or live paths; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; old and new missing_count and slash_commands_skipped; the three known stale references and where each is; anything not done and why.

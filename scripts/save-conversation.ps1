@@ -1,16 +1,17 @@
-# save-conversation.ps1: save the full chat transcript into this chat's folder (DEC-031, DEC-032).
-# Rewritten 2026-10-09 from the earlier port. Changes: output goes to chats/<chat>/transcript.md
-# (not sessions/); every tool call with full input and every tool output are kept; known keys and
-# key-like strings are masked; overwrites one transcript per chat; callable from hooks.
+# save-conversation.ps1: save the full chat transcript into this chat's folder.
+# Saves the full chat transcript as <title>-conversation.md in the chat folder, with keys masked, and copies the
+# chat's worker logs into agents/ with an index.yaml. Hooks call it with -SessionId, -TranscriptPath and -Quiet.
 #
 # Usage:
-#   powershell -NoProfile -ExecutionPolicy Bypass -File scripts/save-conversation.ps1 [-Slug <title>] [-DryRun]
+#   powershell -NoProfile -ExecutionPolicy Bypass -File scripts/save-conversation.ps1 [-Slug <title>] [-LogDir <projects folder>] [-DryRun]
+#   -LogDir replaces the computed Claude Code projects folder of this workspace.
 #   Hooks pass -SessionId and -TranscriptPath, plus -Quiet.
 
 param(
     [string]$Slug,
     [string]$SessionId,
     [string]$TranscriptPath,
+    [string]$LogDir,
     [switch]$DryRun,
     [switch]$Quiet
 )
@@ -19,7 +20,7 @@ $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 . (Join-Path $PSScriptRoot '..\.claude\hooks\chat-lib.ps1')
 
-$LogDir = Join-Path $env:USERPROFILE '.claude\projects\E--Workspace'
+if (-not $LogDir) { $LogDir = Join-Path $env:USERPROFILE '.claude\projects\E--Workspace' }
 if (-not $SessionId) { $SessionId = $env:CLAUDE_CODE_SESSION_ID }
 
 # ---- Find the session log ----
@@ -288,6 +289,47 @@ if ($DryRun) {
     }
 }
 
+# ---- Worker logs: copy the workers' transcripts into the chat folder ----
+$workerCopied = 0
+try {
+    $subDir = Join-Path $LogDir (Join-Path $SessionId 'subagents')
+    if (Test-Path -LiteralPath $subDir) {
+        $agentsDir = Join-Path $dir 'agents'
+        if (-not $DryRun -and -not (Test-Path -LiteralPath $agentsDir)) { New-Item -ItemType Directory -Force $agentsDir | Out-Null }
+        $sources = @(Get-ChildItem -LiteralPath $subDir -File | Where-Object { $_.Name -like 'agent-*.jsonl' -or $_.Name -like 'agent-*.meta.json' })
+        foreach ($f in $sources) {
+            $target = Join-Path $agentsDir $f.Name
+            if ((Test-Path -LiteralPath $target) -and ((Get-Item -LiteralPath $target).LastWriteTime -ge $f.LastWriteTime)) { continue }
+            if ($DryRun) {
+                if (-not $Quiet) { Write-Output "[DRY RUN] Would copy: $($f.FullName) -> $target" }
+            } else {
+                if ($f.Name -like '*.jsonl') {
+                    # Worker transcripts get the same masking as the conversation file, line by line.
+                    $maskedLines = New-Object System.Text.StringBuilder
+                    foreach ($wl in [System.IO.File]::ReadLines($f.FullName, [System.Text.Encoding]::UTF8)) { [void]$maskedLines.Append((Mask $wl)).Append("`n") }
+                    Write-Text $target $maskedLines.ToString()
+                    $workerCopied++
+                } else {
+                    Copy-Item -LiteralPath $f.FullName -Destination $target -Force
+                }
+            }
+        }
+        if (-not $DryRun) {
+            $rows = @()
+            foreach ($w in @(Get-ChildItem -LiteralPath $agentsDir -File -Filter 'agent-*.jsonl' | Sort-Object LastWriteTime)) {
+                $agentId = $w.BaseName -replace '^agent-', ''
+                $meta = Read-JsonFile (Join-Path $agentsDir ($w.BaseName + '.meta.json'))
+                $wType = [string](Get-Prop $meta 'agentType')
+                $wDesc = [string](Get-Prop $meta 'description')
+                $wDone = Get-Prop $meta 'finished'
+                $wDoneText = if ($null -eq $wDone) { 'unknown' } else { ([bool]$wDone).ToString().ToLower() }
+                $rows += ('- agent_id: {0}{1}  type: "{2}"{1}  description: "{3}"{1}  finished: {4}{1}  peak_context: {5}{1}  file: {6}' -f $agentId, "`n", $wType.Replace('\', '\\').Replace('"', '\"'), $wDesc.Replace('\', '\\').Replace('"', '\"'), $wDoneText, (Get-PeakContextTokens $w.FullName), $w.Name)
+            }
+            Write-Text (Join-Path $agentsDir 'index.yaml') ("# Workers of this chat, oldest first by last write; saved by save-conversation.ps1.`n" + ($rows -join "`n") + $(if ($rows.Count) { "`n" } else { '' }))
+        }
+        if (-not $Quiet) { Write-Output "Worker logs: $workerCopied copied to $agentsDir" }
+    }
+} catch {}
 if (-not $Quiet) {
     Write-Output ('=' * 52)
     Write-Output "  Saved:         $outPath"

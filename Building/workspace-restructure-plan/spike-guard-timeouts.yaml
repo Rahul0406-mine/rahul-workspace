@@ -1,0 +1,31 @@
+# spike-guard-timeouts.yaml: why the worker guard let an executor write into chats/ in the live test (2026-10-18).
+# Spike project: scratchpad guard-spike/ (throwaway .claude/settings.json with one PreToolUse hook that logs its raw input and denies a Write to protected/).
+question: Does PreToolUse fire for worker tool calls in the desktop app in auto mode, and is a deny honored?
+answer: |
+  Yes, it fires, and the worker hook input carries agent_id and agent_type. A deny is honored whenever the hook finishes in time.
+  The guards failed because the hooks did not finish in time: Claude Code cancelled them at the 10 second timeout and let the call through.
+root_cause:
+  - Every hook in settings.json has timeout 10. A cancelled PreToolUse hook gives no decision, so the tool call runs (fails open).
+  - In this session, whole groups of hooks stall together for 11 to 45 seconds every few minutes, in the main session and in workers alike, PowerShell, node and the Orca exe all at once. Standalone the same hooks take 0.5 to 1.1 seconds.
+  - The worker Write into chats/ (guard test C) had records-guard, route-guard, worker-guard and subagent-context-watch all cancelled at about 15 seconds. Guard test A was the same at about 26 seconds.
+  - The live denies that worked (general-purpose launch, second executor) happened on calls that did not stall.
+evidence:
+  - Worker transcript agent-a861f7bd8d71dd807.jsonl in the Claude Code projects folder - attachments of type hook_cancelled, timedOut true, timeoutMs 10000, durationMs 15032 to 15063 on PreToolUse:Write
+  - 16 stalled hook groups in this session between 16:57 and 17:08 UTC, durations 10.7 to 44.8 seconds (main and workers)
+  - Replay of the same worker input by hand - worker-guard 0.45 seconds and returns the deny
+  - Each worker context state file is created before its PostToolUse row, so PreToolUse runs with agent_id when it is not stalled
+headless_comparison:
+  - run: claude -p 2.1.302, permission mode auto, project settings only
+    result: hook fired for the main Agent call and the worker Write, agent_id present, deny honored, no file written
+  - run: claude -p 2.1.302, permission mode auto, user and project settings (Foreman shadow and Orca hooks also running)
+    result: same, deny honored, no file written
+  - run: claude -p 2.1.302, permission mode bypassPermissions, project settings only
+    result: the hook never fired at all (no log line, not even for the main Agent call) and the worker wrote the file
+desktop_session: Claude Code 2.1.299, entry point claude-desktop, permission mode auto (from hook payloads)
+likely_cause_of_the_stalls:
+  - Memory pressure - 3.5 GB of 15.7 GB RAM free and 1.8 GB commit free; 14 claude processes using 3.7 GB
+  - Up to 8 hook processes start on every tool call (4 project PowerShell hooks, Foreman node, Orca exe on PreToolUse alone), with real time antivirus scanning on
+  - Not proven which one dominates; the stall hits every hook type at the same moment, so it is process start up, not the guard code
+conflicts_with_earlier_evidence:
+  - spike-results.yaml says hooks block in bypass mode; that run used --dangerously-skip-permissions. Today's bypassPermissions run fired no hook at all. Unverified behavior; this workspace runs in auto mode, so it does not affect the fix
+cleanup: agent-context/spike-replay-1.json deleted; hook-events.jsonl row 2026-10-18T22:35:09 is the hand replay, not a real call

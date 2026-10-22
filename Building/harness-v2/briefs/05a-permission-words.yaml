@@ -1,0 +1,54 @@
+# Brief for phase 2 step 5, part a: the permission words hook.
+step_id: 05a-permission-words
+task: harness-v2
+role: executor
+goal: Build permission-words.ps1, which turns Rahul's own words into a permission file for one reply and hands the next prompt any warnings the close check left, so the guard can tell an approved action from an unapproved one.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing you build is live; everything goes in Building/harness-v2/. Rahul approved the design on 2026-10-20. Relevant choices: rule data is JSON (PowerShell 5.1 reads JSON with ConvertFrom-Json and cannot read YAML); the per reply permission file is chats/<chat>/permissions.json; a separate word "delete it" exists; the plan approval word fallback is NOT built (the step 4 spike made it unnecessary).
+  Rows you implement (Building/harness-v2/design/guardrail-matrix.yaml): GUARD-33 "Permission words" and the hand over half of the end of reply warnings. File entry: .claude/hooks/permission-words.ps1 in Building/harness-v2/design/file-spec.yaml (Grep for it; read only that entry).
+
+  Build these files:
+  1. Building/harness-v2/build/.claude/harness/guardrails.json: start the rule file with only a "permission_words" section (step 6 adds the rules later; keep the top level an object so sections can be added). Each word entry: id (short data id, for example "place"), phrases (exact phrases, lower case), voice_spellings (lower case sound-alikes Rahul's dictation tool may produce), slash (the exact fallback command or null), lifts (plain words). Entries:
+     - place: phrases ["place them"], voice ["place them all", "places them", "plays them", "place em"], slash "/place", lifts "writes and moves in live paths, including replacing a file as part of a placement".
+     - delete: phrases ["delete it"], voice ["deleted it", "delete them"], slash "/delete", lifts "deleting live files".
+     - commit: phrases ["commit"], voice ["comit", "kommit", "commit it"], slash "/commit", lifts "git writes, git clone and GitHub writes".
+     - push: phrases ["push"], voice ["push it"], slash null, lifts "git push, git clone and GitHub writes".
+     - archive: phrases ["open the archive"], voice ["open archive", "open the archives"], slash null, lifts "reads under archive/ and repos/".
+     - browser: phrases ["use the browser"], voice ["use browser", "use the browse"], slash null, lifts "click, type, form and upload on X, LinkedIn and mail pages, and shell calls to X or LinkedIn hosts".
+     Also a "negation_words" list: ["don't", "dont", "do not", "never", "not", "no"]; a phrase counts as negated when one of these appears within the three words before it.
+  2. Building/harness-v2/build/.claude/hooks/chat-lib.ps1: this file already exists (live copy plus plan approval helpers). Append a section "Permission helpers": Get-PermissionsPath($Dir) (permissions.json), Get-Permissions($Dir) (parsed object or $null), Write-Permissions($Dir, $Info), Remove-Permissions($Dir) (never throws), Get-PendingWarningsPath($Dir) (pending-warnings.json), Get-GuardrailsPath (Join-Path $Workspace '.claude\harness\guardrails.json'). Do not change anything above the new section.
+  3. Building/harness-v2/build/.claude/hooks/permission-words.ps1 (UserPromptSubmit): dot-source chat-lib.ps1; Read-HookInput; find the chat folder with Get-ChatDir (never create one); read the prompt text from the input field prompt. Normalise: lower case, curly quotes to straight, collapse spaces, strip punctuation except the slash at a word start. Match each word entry: a phrase or voice spelling as whole words, or the slash command as the first token of a line. Skip a match that is negated. If one or more words match, write permissions.json: {"time": Get-NowText, "session_id", "prompt_sha256", "words": [ids], "source": "UserPromptSubmit"} and add one changes.jsonl row {"time","tool":"UserPromptSubmit","description":"permission words: <ids>"}. If guardrails.json is missing or does not parse, write nothing (permissions stay closed). Then the hand over: if <chat>/pending-warnings.json exists and parses (a JSON array of strings), output them once as additional context in the same form route-inject.ps1 uses ({"hookSpecificOutput":{"hookEventName":"UserPromptSubmit","additionalContext": "..."}}, starting the text with "WORKSPACE CLOSE CHECK: "), then delete the file. Print nothing else. Always exit 0, inside try and catch. Header comment: what it does, that it never blocks, that Claude cannot create the permission because it comes from Rahul's prompt.
+     It must also skip a call from the headless idle wrap-up ($env:IDLE_WRAPUP_SESSION set): write nothing.
+  4. Building/harness-v2/settings-change.yaml: append an entry (keep the existing one): event UserPromptSubmit, no matcher, command powershell -NoProfile -ExecutionPolicy Bypass -File "E:/Workspace/.claude/hooks/permission-words.ps1", timeout 10, why line.
+  5. Building/harness-v2/tests/test-permission-words.ps1: same sandbox method as Building/harness-v2/tests/test-plan-approval.ps1 (read it and copy its structure): sandbox in $env:TEMP with .claude/hooks/ (both built scripts), .claude/harness/guardrails.json (the built file) and chats/2026-10-20-test/session.yaml "id: test-session-1"; pipe fixture JSON into the hook. Cases, each PASS or FAIL, count at the end, exit 1 on any failure:
+     exact-words-match ("ok place them" gives words [place]); voice-spellings-match ("plays them now" gives [place]); slash-fallbacks-match ("/commit" on its own line gives [commit]); delete-word-matches ("delete it please" gives [delete]); two-words-match ("commit and push" gives [commit, push]); word-inside-a-longer-negation-writes-nothing ("do not commit yet" writes nothing); unrelated-prompt-writes-nothing ("what is the status" writes nothing and adds no changes row); place-does-not-match-replace ("replace them" writes nothing); slash-in-mid-sentence-does-not-match ("I typed /commit by mistake earlier" with the slash not first on its line writes nothing); missing-word-list-writes-nothing (delete guardrails.json in the sandbox for this case, restore after); unknown-session-writes-nothing; idle-run-writes-nothing; pending-warning-is-handed-over-once (write pending-warnings.json with ["state.yaml not updated"]; first prompt outputs JSON whose additionalContext contains it; file gone; second prompt outputs nothing); malformed-input-exits-zero; runs-under-one-second.
+  Run the test yourself (as its own call) and fix until every case passes.
+read_first:
+  - Building/harness-v2/tests/test-plan-approval.ps1 (method and style to copy)
+  - Building/harness-v2/build/.claude/hooks/plan-approval.ps1 (hook style)
+  - Building/harness-v2/build/.claude/hooks/chat-lib.ps1 lines 1 to 90, 150 to 160 and the plan approval helper section at the end
+  - .claude/hooks/route-inject.ps1 last 15 lines (additional context output form)
+  - Building/harness-v2/settings-change.yaml
+match_style_of:
+  - Building/harness-v2/build/.claude/hooks/plan-approval.ps1
+write_to:
+  - Building/harness-v2/build/.claude/harness/guardrails.json
+  - Building/harness-v2/build/.claude/hooks/chat-lib.ps1
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1
+  - Building/harness-v2/settings-change.yaml
+  - Building/harness-v2/tests/test-permission-words.ps1
+done: |
+  The five files exist; guardrails.json parses with ConvertFrom-Json; chat-lib.ps1 keeps everything above the new section unchanged; every test case passes; the hook prints nothing except the one hand over and always exits 0; settings-change.yaml has both entries; no em dashes; no abbreviations in comments.
+progress_file: Building/harness-v2/progress/05a-permission-words.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and your progress file (the test sandbox lives in $env:TEMP and is deleted at the end)
+  - Never write records, anything in chats/, .claude/ or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Run each test or check as its own call with nothing else in it
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+  - Keep your context under about 80K; write your progress file after each file
+return: |
+  Files written; test summary (pass, fail, timing); anything not done and why; doubts.

@@ -1,0 +1,7 @@
+step_id: 04-enforcement-matrix
+status: done
+done:
+  - COMMAND-01 to COMMAND-77 appended to enforcement-matrix.yaml
+  - summary_part_two and summary_total appended with the three lists
+left: []
+notes: Counts computed with python -I. No item has held_by unknown.

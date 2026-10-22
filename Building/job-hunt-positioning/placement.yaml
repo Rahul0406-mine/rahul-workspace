@@ -1,0 +1,5 @@
+files:
+  - file: positioning.md
+    live_path: .claude/docs/job-hunt.md
+    where: new "## Positioning" section between "## Target" and "## The application"
+    status: staged

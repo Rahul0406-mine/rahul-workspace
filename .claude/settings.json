@@ -5,12 +5,12 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/caveman-activate.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/caveman-activate.ps1\"",
             "timeout": 10
           },
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/chat-start.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/chat-start.ps1\"",
             "timeout": 15
           }
         ]
@@ -20,7 +20,16 @@
       {
         "hooks": [
           {
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/context-watch.ps1\"",
+            "type": "command",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/permission-words.ps1\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/context-watch.ps1\"",
             "timeout": 15,
             "type": "command"
           }
@@ -29,7 +38,7 @@
       {
         "hooks": [
           {
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/idle-cancel.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/idle-cancel.ps1\"",
             "timeout": 15,
             "type": "command"
           }
@@ -39,7 +48,16 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-inject.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-inject.ps1\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/orchestrate-inject.ps1\"",
             "timeout": 10
           }
         ]
@@ -47,34 +65,34 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "Edit|Write|MultiEdit|NotebookEdit|Bash|PowerShell",
+        "matcher": "*",
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/records-guard.ps1\"",
-            "timeout": 10
-          }
-        ]
-      },
-      {
-        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-guard.ps1\"",
-            "timeout": 10
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/guard-pre.ps1\"",
+            "timeout": 60
           }
         ]
       }
     ],
     "PostToolUse": [
       {
-        "matcher": "Read|Grep|Glob|Write|Edit|NotebookEdit|Bash|PowerShell",
+        "matcher": "ExitPlanMode",
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/log-io.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/plan-approval.ps1\"",
             "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Read|Grep|Glob|Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/log-io.ps1\"",
+            "timeout": 60
           }
         ]
       },
@@ -83,7 +101,17 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-log.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-log.ps1\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/subagent-context-watch.ps1\"",
             "timeout": 10
           }
         ]
@@ -94,7 +122,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/chat-save.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/chat-save.ps1\"",
             "timeout": 120
           }
         ]
@@ -104,7 +132,16 @@
       {
         "hooks": [
           {
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/context-watch.ps1\"",
+            "type": "command",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/close-check.ps1\"",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/context-watch.ps1\"",
             "timeout": 15,
             "type": "command"
           }
@@ -113,7 +150,7 @@
       {
         "hooks": [
           {
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/idle-arm.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/idle-arm.ps1\"",
             "timeout": 15,
             "type": "command"
           }
@@ -123,7 +160,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/records-release.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/records-release.ps1\"",
             "timeout": 10
           }
         ]
@@ -132,7 +169,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-report.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-report.ps1\"",
             "timeout": 10
           }
         ]
@@ -143,7 +180,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/chat-save.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/chat-save.ps1\"",
             "timeout": 120
           }
         ]
@@ -151,9 +188,31 @@
       {
         "hooks": [
           {
-            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/idle-cancel.ps1\"",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/idle-cancel.ps1\"",
             "timeout": 15,
             "type": "command"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/worker-registry.ps1\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/worker-registry.ps1\"",
+            "timeout": 30
           }
         ]
       }
@@ -163,7 +222,7 @@
     "i-have-adhd@i-have-adhd": true
   },
   "statusLine": {
-    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/statusline.ps1\"",
+    "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/statusline.ps1\"",
     "type": "command"
   }
 }

@@ -1,0 +1,27 @@
+step_id: 02-rules-reader-b
+task: workspace-restructure-plan
+role: reader
+goal: List every rule stated in the harness gate files, the agent files and the command files, so the enforcement matrix covers all of them.
+spec: |
+  Read in full: E:/Workspace/.claude/harness/gates.yaml, E:/Workspace/.claude/harness/flow.md, every file in E:/Workspace/.claude/agents/, every file in E:/Workspace/.claude/commands/.
+  A rule is anything that says always, never, only, must, or a fixed gate or check that has to pass.
+  Skip rules that only repeat a CLAUDE.md rule word for word; name them in one line at the end instead.
+  For each rule return one YAML item:
+    - id: GATES-01, FLOW-01, AGENT-01, COMMAND-01 and on
+      rule: the rule in plain words, one line
+      source: file and line number
+      claims_enforced_by: what the text says holds the rule (a hook name, a script, nothing), quoted in under 15 words, or none
+  Do not judge whether it is really enforced; only report what the text says.
+read_first: [.claude/harness/gates.yaml, .claude/harness/flow.md, .claude/agents/, .claude/commands/]
+write_to: []
+done: |
+  Every rule sentence in those files has an item with a line number.
+progress_file:
+limits:
+  - Read only; write nothing
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in your answer, except the ids
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - End your answer with a progress line: done, or what is left
+return: |
+  The YAML list, then the count per file, then the progress line.

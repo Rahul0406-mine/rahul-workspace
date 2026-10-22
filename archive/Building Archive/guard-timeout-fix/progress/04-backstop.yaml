@@ -1,0 +1,16 @@
+step_id: 04-backstop
+agent_type: executor
+status: done
+done_so_far:
+  - guard-lib.ps1 gained Get-WorkerBreachReason, Get-UnreportedBreaches and Format-BreachMessage
+  - log-io.ps1 gained the worker backstop, the main session report, MultiEdit and the header comment
+  - route-log.ps1 reports unreported breaches once after its own work
+  - All existing tests pass on both targets; manual check passed
+files_written:
+  - Building/guard-timeout-fix/hooks/guard-lib.ps1
+  - Building/guard-timeout-fix/hooks/log-io.ps1
+  - Building/guard-timeout-fix/hooks/route-log.ps1
+next: []
+open_doubts:
+  - Format-BreachMessage is a third function the spec did not list; it keeps the main session text identical in log-io and route-log
+updated: 2026-10-19

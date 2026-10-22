@@ -1,0 +1,116 @@
+[
+    {
+        "from":  "build/.claude/hooks/chat-lib.ps1",
+        "to":  ".claude/hooks/chat-lib.ps1",
+        "status":  "placed",
+        "hash":  "BBB078B8D4AAB5E4C0FE88221315EFB06475DFFDBAF708B2EABD7CA1398547EC"
+    },
+    {
+        "from":  "build/.claude/hooks/guard-lib.ps1",
+        "to":  ".claude/hooks/guard-lib.ps1",
+        "status":  "placed",
+        "hash":  "AF5A68981B0B6A6D589B2678EC5DCA35BBBDDAF667DEF7C4C26C306F883CD00B"
+    },
+    {
+        "from":  "build/.claude/hooks/close-check.ps1",
+        "to":  ".claude/hooks/close-check.ps1",
+        "status":  "placed",
+        "hash":  "FA0A07139F620D4F08E6981C1F6060EB47F33C23ABC195FCCB22FDB1D16BB689"
+    },
+    {
+        "from":  "build/.claude/hooks/permission-words.ps1",
+        "to":  ".claude/hooks/permission-words.ps1",
+        "status":  "placed",
+        "hash":  "2A4C3486BAA9C86667B2A8BE12B07CCFDD931BD7C716F42D69F6DE8BCDBD7D1F"
+    },
+    {
+        "from":  "build/.claude/hooks/plan-approval.ps1",
+        "to":  ".claude/hooks/plan-approval.ps1",
+        "status":  "placed",
+        "hash":  "2B23E40C87F0DF758C39CA28B18F567C8F0913DA9CEC8F6BFF31166867DA48AD"
+    },
+    {
+        "from":  "build/scripts/place-harness.ps1",
+        "to":  "scripts/place-harness.ps1",
+        "status":  "placed",
+        "hash":  "F1168FB3D1CE91EC8557BB91D76595EC873CF6985EB63F68C1A168481FD145C4"
+    },
+    {
+        "from":  "tests/run-all.ps1",
+        "to":  "tests/run-all.ps1",
+        "status":  "placed",
+        "hash":  "B3F3993E9F2C6C9FF7E5E989AA62641CD59CFE5897FCD95DD586A928B5843AC5"
+    },
+    {
+        "from":  "tests/test-close-check.ps1",
+        "to":  "tests/test-close-check.ps1",
+        "status":  "placed",
+        "hash":  "802804F13DBD9412C2EDF99AD522D4489E50A3F0ED64D15ADD49992929610A01"
+    },
+    {
+        "from":  "tests/test-guard-rules.ps1",
+        "to":  "tests/test-guard-rules.ps1",
+        "status":  "placed",
+        "hash":  "77E5ABB5B7CA7469DAD5E6C83447B8137E8853387D9A30ED422AAEE7F16C8258"
+    },
+    {
+        "from":  "tests/test-paths.ps1",
+        "to":  "tests/test-paths.ps1",
+        "status":  "placed",
+        "hash":  "39AA3E01DB42F076DA8494A7E6EE83DF2484A6223CFF7F71C0D2045107664B47"
+    },
+    {
+        "from":  "tests/test-permission-words.ps1",
+        "to":  "tests/test-permission-words.ps1",
+        "status":  "placed",
+        "hash":  "15969CCF7C8E270C2EBFB0AFA3788402363F8E3B707E644442BAC728AF0D0BD1"
+    },
+    {
+        "from":  "tests/test-place-harness.ps1",
+        "to":  "tests/test-place-harness.ps1",
+        "status":  "placed",
+        "hash":  "8B413ED438F9C8E8E421C134D155787957F13361AE2BFD39FDD33C045EDDB300"
+    },
+    {
+        "from":  "tests/test-plan-approval.ps1",
+        "to":  "tests/test-plan-approval.ps1",
+        "status":  "placed",
+        "hash":  "AD766E80CECFF39166F96F3F046E27F21450A0AD94EC30CF17CD748FAD8A8C95"
+    },
+    {
+        "from":  "tests/test-prohibited-cases.ps1",
+        "to":  "tests/test-prohibited-cases.ps1",
+        "status":  "placed",
+        "hash":  "EEDDFE90FC57E0B3C82977A3685EAE7C2C19651E986BD1404B656E34B33611D7"
+    },
+    {
+        "from":  "tests/old-guard/test-guard-pre.ps1",
+        "to":  "tests/old-guard/test-guard-pre.ps1",
+        "status":  "placed",
+        "hash":  "D404CE88D4BD912E8AF8EB8887002B4276BF472D8BFF410ECDEA27CB13697405"
+    },
+    {
+        "from":  "tests/old-guard/test-worker-guard.ps1",
+        "to":  "tests/old-guard/test-worker-guard.ps1",
+        "status":  "placed",
+        "hash":  "BC651B37349761953705CEFB6CE914528F0384C7E79CD3EFE9AF18E40ADAF289"
+    },
+    {
+        "from":  "tests/fixtures/parent-session-brief-prompt.txt",
+        "to":  "tests/fixtures/parent-session-brief-prompt.txt",
+        "status":  "placed",
+        "hash":  "6BA9EE22E42AD59B2048A6B869D2E49F81A6E9E6A9D01E98ED723EFC0E3A4150"
+    },
+    {
+        "from":  "tests/test-worker-registry.ps1",
+        "to":  "tests/test-worker-registry.ps1",
+        "status":  "placed",
+        "hash":  "7EACE086513ECEA373439BAFF3DDA7CC7C9A222B90CFECAB0268FEE5617FA7D2"
+    },
+    {
+        "from":  "build/.claude/hooks/guard-pre.ps1",
+        "to":  ".claude/hooks/guard-pre.ps1",
+        "status":  "placed",
+        "hash":  "BD9358A06387D92E7AA700C4F860612FF40CB92ECBD656B785DC9CDC9558795A"
+    }
+]

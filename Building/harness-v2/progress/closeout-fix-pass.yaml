@@ -1,0 +1,15 @@
+step_id: closeout-fix-pass
+agent_type: executor
+status: done
+done_so_far:
+  - Points 1 to 8 built; place tests 19 passed, registry tests 19 passed, guard rules 237 passed and 1 timing case failed
+files_written:
+  - Building/harness-v2/place-round-2.json (guardrails entry removed, registry test added)
+  - Building/harness-v2/build/scripts/place-harness.ps1 (points 2 to 6)
+  - Building/harness-v2/tests/test-place-harness.ps1 (point 7)
+  - Building/harness-v2/build/.claude/hooks/chat-lib.ps1 (Test-TranscriptFinished, point 8)
+  - Building/harness-v2/tests/test-worker-registry.ps1 (point 8 tests)
+next: []
+open_doubts:
+  - Hash mismatch without a rename leaves no file at the target (bad copy moved to the failed-new name, backup holds the old file)
+updated: 2026-10-21

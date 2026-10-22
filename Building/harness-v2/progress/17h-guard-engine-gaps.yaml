@@ -1,0 +1,13 @@
+step_id: 17h-guard-engine-gaps
+status: done
+step: all four fixes built and tested
+done:
+  - browser short path also takes the full path when the rules list is empty or missing
+  - ExitPlanMode handled before the missing library check, with a session.yaml scan fallback
+  - input with no readable tool name is denied
+  - blocked command pattern catches quoted or pathed git
+  - tests added in both suites
+next: none
+counts:
+  before: "rules suite 213, prohibited cases 87"
+  after: "rules suite 226, prohibited cases 97, no failures"

@@ -1,0 +1,59 @@
+# placement.yaml: workspace restructure phase 2, harness and guardrails.
+# Plan: chats/2026-10-19-guard-fix-and-restructure-orchestrator/plan-phase-2-harness.md
+placed: 2026-10-21T13-40-11 on Rahul's word (step 14); backups in Building/harness-v2/backup/2026-10-21T13-40-11/
+files:
+  - {file: build/.claude/hooks/guard-pre.ps1, live_path: .claude/hooks/guard-pre.ps1, status: placed}
+  - {file: build/.claude/hooks/guard-lib.ps1, live_path: .claude/hooks/guard-lib.ps1, status: placed}
+  - {file: build/.claude/hooks/chat-lib.ps1, live_path: .claude/hooks/chat-lib.ps1, status: placed}
+  - {file: build/.claude/hooks/plan-approval.ps1, live_path: .claude/hooks/plan-approval.ps1, status: placed}
+  - {file: build/.claude/hooks/permission-words.ps1, live_path: .claude/hooks/permission-words.ps1, status: placed}
+  - {file: build/.claude/hooks/close-check.ps1, live_path: .claude/hooks/close-check.ps1, status: placed}
+  - {file: build/.claude/harness/guardrails.json, live_path: .claude/harness/guardrails.json, status: placed}
+  - {file: tests/run-all.ps1, live_path: tests/run-all.ps1, status: placed}
+  - {file: tests/test-close-check.ps1, live_path: tests/test-close-check.ps1, status: placed}
+  - {file: tests/test-guard-rules.ps1, live_path: tests/test-guard-rules.ps1, status: placed}
+  - {file: tests/test-paths.ps1, live_path: tests/test-paths.ps1, status: placed}
+  - {file: tests/test-permission-words.ps1, live_path: tests/test-permission-words.ps1, status: placed}
+  - {file: tests/test-plan-approval.ps1, live_path: tests/test-plan-approval.ps1, status: placed}
+  - {file: tests/test-prohibited-cases.ps1, live_path: tests/test-prohibited-cases.ps1, status: placed}
+  - {file: tests/old-guard/test-backstop.ps1, live_path: tests/old-guard/test-backstop.ps1, status: placed}
+  - {file: tests/old-guard/test-guard-pre.ps1, live_path: tests/old-guard/test-guard-pre.ps1, status: placed}
+  - {file: tests/old-guard/test-lib.ps1, live_path: tests/old-guard/test-lib.ps1, status: placed}
+  - {file: tests/old-guard/test-main-hooks.ps1, live_path: tests/old-guard/test-main-hooks.ps1, status: placed}
+  - {file: tests/old-guard/test-records-route.ps1, live_path: tests/old-guard/test-records-route.ps1, status: placed}
+  - {file: tests/old-guard/test-worker-context-watch.ps1, live_path: tests/old-guard/test-worker-context-watch.ps1, status: placed}
+  - {file: tests/old-guard/test-worker-guard.ps1, live_path: tests/old-guard/test-worker-guard.ps1, status: placed}
+  - {file: tests/old-records/run-tests.ps1, live_path: tests/old-records/run-tests.ps1, status: placed}
+  - {file: settings-change.yaml, live_path: .claude/settings.json (three hook registrations), status: placed}
+  - {file: design/, live_path: none (design records), status: record}
+  - {file: tests/test-report.yaml and tests/prohibited-cases-results.yaml, live_path: none (step 12 records; a placed run writes its own results file in tests/), status: record}
+round_2:
+  placed: "2026-10-21T20-08-51 by the harness closeout chat (decision 145, placed as built); backups in Building/harness-v2/backup/2026-10-21T20-08-51/; libraries first, guard-pre.ps1 last, every hash matched, no locked file"
+  files:
+    - {file: build/.claude/hooks/chat-lib.ps1, live_path: .claude/hooks/chat-lib.ps1, status: placed}
+    - {file: build/.claude/hooks/guard-lib.ps1, live_path: .claude/hooks/guard-lib.ps1, status: placed}
+    - {file: build/.claude/hooks/close-check.ps1, live_path: .claude/hooks/close-check.ps1, status: placed}
+    - {file: build/.claude/hooks/permission-words.ps1, live_path: .claude/hooks/permission-words.ps1, status: placed}
+    - {file: build/.claude/hooks/plan-approval.ps1, live_path: .claude/hooks/plan-approval.ps1, status: placed}
+    - {file: build/.claude/hooks/guard-pre.ps1, live_path: .claude/hooks/guard-pre.ps1, status: placed}
+    - {file: build/.claude/harness/guardrails.json, live_path: .claude/harness/guardrails.json, status: placed, note: "merged, not copied - only the seven new noun_markers were added, so the live pause of Build in Building first and Plan approved before building (decision 145) stays; the build copy keeps both rules active for the tests"}
+    - {file: tests/test-close-check.ps1, live_path: tests/test-close-check.ps1, status: placed}
+    - {file: tests/test-guard-rules.ps1, live_path: tests/test-guard-rules.ps1, status: placed}
+    - {file: tests/test-permission-words.ps1, live_path: tests/test-permission-words.ps1, status: placed}
+    - {file: tests/test-plan-approval.ps1, live_path: tests/test-plan-approval.ps1, status: placed}
+    - {file: tests/test-prohibited-cases.ps1, live_path: tests/test-prohibited-cases.ps1, status: placed}
+    - {file: tests/old-guard/test-guard-pre.ps1, live_path: tests/old-guard/test-guard-pre.ps1, status: placed}
+    - {file: tests/old-guard/test-worker-guard.ps1, live_path: tests/old-guard/test-worker-guard.ps1, status: placed}
+    - {file: tests/fixtures/parent-session-brief-prompt.txt, live_path: tests/fixtures/parent-session-brief-prompt.txt, status: placed}
+closeout_jobs:
+  placed: "2026-10-21T23-06-19 by the harness closeout chat with scripts/place-harness.ps1 and place-round-2.json (first real run of the script); backups in Building/harness-v2/backup/2026-10-21T23-06-19/; libraries first, guard-pre.ps1 last, 19 of 19 placed, hashes matched, no locked file"
+  files:
+    - {file: build/.claude/hooks/chat-lib.ps1, live_path: .claude/hooks/chat-lib.ps1, status: placed, note: finished worker rule}
+    - {file: build/.claude/hooks/guard-lib.ps1, live_path: .claude/hooks/guard-lib.ps1, status: placed, note: worker folder with no task, waiting launch message}
+    - {file: build/scripts/place-harness.ps1, live_path: scripts/place-harness.ps1, status: placed}
+    - {file: tests/run-all.ps1, live_path: tests/run-all.ps1, status: placed}
+    - {file: tests/test-guard-rules.ps1, live_path: tests/test-guard-rules.ps1, status: placed}
+    - {file: tests/test-place-harness.ps1, live_path: tests/test-place-harness.ps1, status: placed}
+    - {file: tests/test-worker-registry.ps1, live_path: tests/test-worker-registry.ps1, status: placed}
+    - {file: build/.claude/harness/guardrails.json, live_path: .claude/harness/guardrails.json, status: placed, note: "merged, not copied - only launch_limits.pending_drop_seconds 60 to 20, so the decision 145 pause stays"}
+    - {file: "the other 12 manifest entries", live_path: "hooks and tests already placed in round 2", status: placed, note: unchanged content, hashes match}

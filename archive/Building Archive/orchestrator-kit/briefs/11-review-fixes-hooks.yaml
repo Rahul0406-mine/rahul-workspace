@@ -1,0 +1,70 @@
+step_id: 11-review-fixes-hooks
+task: orchestrator-kit
+role: executor
+goal: Fix the hook defects the reviewer found, so placing the kit breaks nothing and the worker limits hold in every case.
+spec: |
+  All files under E:/Workspace/Building/orchestrator-kit/. Keep every existing test passing; add the new cases named below.
+  1. Shared log. Add to hooks/chat-lib.ps1: Add-HookEvent([string]$Dir, $Row): appends one JSON line to <Dir>/hook-events.jsonl
+     using the retrying append from hooks/route-log.ps1 (time added when missing). worker-guard.ps1 writes a row for every deny
+     {hook: worker-guard, agent_id or empty, agent_type, tool, reason}; subagent-context-watch.ps1 writes a row for every warning and
+     every block {hook: subagent-context-watch, agent_id, agent_type, event: warning or block, size, limit}.
+  2. Model report. Copy E:/Workspace/.claude/hooks/route-report.ps1 to hooks/route-report.ps1 and change it so it ignores rows whose
+     event is finished (they carry no model and duplicate the launch row). Rows without an event field are read as today. Read the
+     live file first to see how it groups rows and how it decides a background worker is still running; when a finished row exists
+     for a launched agent_id, that worker is no longer counted as running. Test file tests/test-route-report.ps1 with a fake models.jsonl.
+  3. Read estimate in subagent-context-watch.ps1. Images (png, jpg, jpeg, gif, webp, bmp): 2000 tokens. PDF: 3000 tokens per page in
+     tool_input.pages when given (count a range), else 20000. Other files: read at most the lines the Read tool would return (offset
+     and limit when given, else the first 2000 lines), each line counted up to 2000 characters, through a StreamReader that stops
+     early; tokens = characters / 4. Missing file 1500.
+  4. Which chats are capped. When the chat's orchestrate.yaml is on: the configured warning and block. Otherwise (no folder or off):
+     warning at 120000 and block at 150000. Never block below these numbers in a chat that is not orchestrated.
+  5. Block message by worker type. Types that cannot write files (reader, reviewer, Explore, Plan, and any agent_type whose name
+     contains Explore): block every tool, message "WORKSPACE CONTEXT WATCH: this worker is over its context limit (<k>K of <b>K).
+     Stop now and return your final answer; end it with your progress (done so far, next, open doubts) because you cannot write files."
+     Other types keep the progress file rule and message.
+  6. worker-guard.ps1, shell writes by workers. For any worker Bash or PowerShell call that matches the write pattern:
+     a. agent_type reader, reviewer, Explore or Plan: deny every shell write (these types are read only).
+     b. any other worker: deny when the command names a path under the workspace that is not under Building/: an absolute path
+        starting with the workspace root (both slash styles, any case) not followed by Building, or a relative path starting with
+        .claude/, scripts/, Work/, CLAUDE.md, or the four record names. Reason text: workers write only inside Building/.
+     Add cases to tests/test-worker-guard.ps1: executor PowerShell Set-Content to .claude/hooks/x.ps1 denied, to E:/Workspace/scripts/x
+     denied, to Building/x/y.txt allowed; Explore Bash "echo x > notes.txt" denied; reader PowerShell Get-ChildItem allowed.
+  7. hooks/context-watch.ps1: when orchestrate is on, keep the warned level in context-warned-orchestrator.txt instead of
+     context-warned.txt, so a level saved before orchestration does not hide the 400K warning. Test in tests/test-main-hooks.ps1:
+     context-warned.txt holding a high level from before, orchestrate on, 410K: warns.
+  8. chat-lib.ps1 Set-ActiveAgents: write to a temp file in the same folder, then replace the target (Move-Item -Force or
+     [System.IO.File]::Replace), so a reader never sees a half-written file. Get-ActiveAgents: on a broken file retry once after 50 ms.
+  9. Remove decision codes in parentheses (for example "(DEC-031)" or "(DEC-031, DEC-032)") from the header comments of the kit copies
+     hooks/chat-lib.ps1, hooks/log-io.ps1, hooks/context-watch.ps1, scripts/save-conversation.ps1; change nothing else in those lines.
+  Tests: add each new case named above, plus for the context watch: an image Read estimates 2000; a 10 MB text file with long lines
+  estimates at most 2000 lines of 2000 characters; a reader at 140K in an orchestrated chat with block 135K gets the answer-only
+  message for a Read; a reader at 140K in a chat without orchestrate.yaml passes (block 150K); at 151K it is blocked; hook-events.jsonl
+  gets a row for a block and a warning; worker-guard deny writes a hook-events.jsonl row.
+read_first:
+  - the files named above in Building/orchestrator-kit/hooks/ and tests/
+  - E:/Workspace/.claude/hooks/route-report.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-lib.ps1
+match_style_of: [the file being changed]
+write_to:
+  - E:/Workspace/Building/orchestrator-kit/hooks/chat-lib.ps1
+  - E:/Workspace/Building/orchestrator-kit/hooks/worker-guard.ps1
+  - E:/Workspace/Building/orchestrator-kit/hooks/subagent-context-watch.ps1
+  - E:/Workspace/Building/orchestrator-kit/hooks/route-report.ps1
+  - E:/Workspace/Building/orchestrator-kit/hooks/context-watch.ps1
+  - E:/Workspace/Building/orchestrator-kit/hooks/log-io.ps1
+  - E:/Workspace/Building/orchestrator-kit/scripts/save-conversation.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/ (any test file)
+done: |
+  - Every changed file parses. Every test file in tests/ prints 0 FAIL, including tests/test-route-report.ps1 and the new cases.
+  - The timing line for main session calls in the context watch test stays under 400 ms.
+progress_file: E:/Workspace/Building/orchestrator-kit/progress/11-review-fixes-hooks.yaml
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in E:/Workspace/chats/, or live paths (nothing under E:/Workspace/.claude/ or E:/Workspace/scripts/); never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file you write
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+  - This step is large. Update the progress file after each numbered item, so a fresh worker can resume if you are stopped.
+return: |
+  Files written, one line each; test output per file (counts, timing); anything not done and why; doubts.

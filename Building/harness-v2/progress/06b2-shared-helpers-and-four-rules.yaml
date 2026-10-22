@@ -1,0 +1,14 @@
+step_id: 06b2-shared-helpers-and-four-rules
+status: done
+items:
+  - item: 1 guard-lib.ps1 Rule checks section (after the Engine section, from the line "# --- Rule checks")
+    status: done
+  - item: 2 guardrails.json live_paths and GUARD-08, 09, 13, 14
+    status: done
+  - item: 3 guard-pre.ps1 short path sends every main session write and shell call to the engine
+    status: done
+  - item: 4 tests appended to test-guard-rules.ps1
+    status: done
+tests: guard-rules 78 passed 0 failed; plan-approval 16/0; permission-words 34/0; close-check 43/0
+timings: write median 615 ms; shell call median 691 ms; plain read median 320 ms
+notes: Test-LiveDelete treats a move away from a live path as a delete (delete or place word lifts it). Helper functions beyond the brief list: Get-ShellCommandName, Add-ShellTarget, Get-SourceAndDestination, Get-ShellTargetsFromText, Find-GitWrite.

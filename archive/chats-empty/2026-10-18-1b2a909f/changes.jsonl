@@ -1,0 +1,11 @@
+{"time":"2026-10-18T23:00:34","tool":"Bash","description":"Check Python installers and workspace records for related decisions"}
+{"time":"2026-10-18T23:08:32","tool":"PowerShell","description":"Install treg CLI with pip and find its scripts folder"}
+{"time":"2026-10-18T23:08:52","tool":"PowerShell","description":"Add treg to PATH, set base URL, sign in with team token"}
+{"time":"2026-10-18T23:09:01","tool":"PowerShell","description":"Show options for skill bootstrap and MCP install"}
+{"time":"2026-10-18T23:09:47","tool":"Bash","description":"Download treg skill into Claude user skills and check claude CLI"}
+{"time":"2026-10-18T23:09:55","tool":"Bash","description":"Scan treg skill for behavior-steering instructions"}
+{"time":"2026-10-18T23:14:24","tool":"PowerShell","description":"Register treg MCP server in Claude Code user scope and check it"}
+{"time":"2026-10-18T23:17:18","tool":"Bash","description":"Test treg MCP handshake and locate chat folder and tools.yaml layout"}
+{"time":"2026-10-18T23:18:06","tool":"Bash","description":"Find this chat folder and read tools.yaml format"}
+{"time":"2026-10-18T23:19:23","tool":"Bash","description":"Read this chat\u0027s session and state files and check venv"}
+{"time":"2026-10-18T23:20:31","tool":"Write","path":"E:\\Workspace\\chats\\2026-10-18-1b2a909f\\state.yaml"}

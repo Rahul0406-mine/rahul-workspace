@@ -1,0 +1,78 @@
+[
+    {
+        "from":  "build/.claude/hooks/chat-lib.ps1",
+        "to":  ".claude/hooks/chat-lib.ps1"
+    },
+    {
+        "from":  "build/.claude/hooks/close-check.ps1",
+        "to":  ".claude/hooks/close-check.ps1"
+    },
+    {
+        "from":  "build/.claude/hooks/guard-lib.ps1",
+        "to":  ".claude/hooks/guard-lib.ps1"
+    },
+    {
+        "from":  "build/.claude/hooks/guard-pre.ps1",
+        "to":  ".claude/hooks/guard-pre.ps1"
+    },
+    {
+        "from":  "build/.claude/hooks/permission-words.ps1",
+        "to":  ".claude/hooks/permission-words.ps1"
+    },
+    {
+        "from":  "build/.claude/hooks/plan-approval.ps1",
+        "to":  ".claude/hooks/plan-approval.ps1"
+    },
+    {
+        "from":  "build/scripts/place-harness.ps1",
+        "to":  "scripts/place-harness.ps1"
+    },
+    {
+        "from":  "tests/run-all.ps1",
+        "to":  "tests/run-all.ps1"
+    },
+    {
+        "from":  "tests/test-close-check.ps1",
+        "to":  "tests/test-close-check.ps1"
+    },
+    {
+        "from":  "tests/test-guard-rules.ps1",
+        "to":  "tests/test-guard-rules.ps1"
+    },
+    {
+        "from":  "tests/test-paths.ps1",
+        "to":  "tests/test-paths.ps1"
+    },
+    {
+        "from":  "tests/test-permission-words.ps1",
+        "to":  "tests/test-permission-words.ps1"
+    },
+    {
+        "from":  "tests/test-place-harness.ps1",
+        "to":  "tests/test-place-harness.ps1"
+    },
+    {
+        "from":  "tests/test-plan-approval.ps1",
+        "to":  "tests/test-plan-approval.ps1"
+    },
+    {
+        "from":  "tests/test-prohibited-cases.ps1",
+        "to":  "tests/test-prohibited-cases.ps1"
+    },
+    {
+        "from":  "tests/old-guard/test-guard-pre.ps1",
+        "to":  "tests/old-guard/test-guard-pre.ps1"
+    },
+    {
+        "from":  "tests/old-guard/test-worker-guard.ps1",
+        "to":  "tests/old-guard/test-worker-guard.ps1"
+    },
+    {
+        "from":  "tests/fixtures/parent-session-brief-prompt.txt",
+        "to":  "tests/fixtures/parent-session-brief-prompt.txt"
+    },
+    {
+        "from":  "tests/test-worker-registry.ps1",
+        "to":  "tests/test-worker-registry.ps1"
+    }
+]

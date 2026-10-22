@@ -1,0 +1,57 @@
+# Brief for phase 2 step 5, fix round 1: executor closes the three review defects and four notes.
+step_id: 05d-fix-round-1
+task: harness-v2
+role: executor
+goal: Close the three defects review 1 of step 5 found (each could grant a permission Rahul did not give) and four small notes, so step 5 passes review 2 and step 6 builds on it.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. Step 5 built two hooks: permission-words.ps1 (UserPromptSubmit; turns Rahul's own words into chats/<chat>/permissions.json for one reply) and close-check.ps1 (Stop; deletes the permission and leaves warnings in pending-warnings.json). Review 1 failed on three defects. Edits only; do not rewrite files.
+
+  Defect 1. Ordinary English voice spellings grant permissions.
+  In Building/harness-v2/build/.claude/harness/guardrails.json remove "deleted it" (delete entry) and "places them" (place entry) from voice_spellings. Keep every other spelling.
+  Tests to add in test-permission-words.ps1: past-tense-deleted-it-writes-nothing ("I deleted it yesterday" writes nothing); places-them-in-a-description-writes-nothing ("the script places them in Building" writes nothing).
+
+  Defect 2. Words inside pasted or quoted text grant permissions.
+  In permission-words.ps1, before the prompt is turned into words (around line 68), build a cleaned text: remove fenced code blocks (from a line of three backticks to the next such line, both included; an unclosed fence removes to the end), remove every line whose first non-space character is ">", and remove text inside straight or curly double quotes (quotes included). Build both the word list and the first token of each line (the slash fallbacks) from the cleaned text only. Non-ASCII characters only as [char] codes (the file must stay plain ASCII).
+  Tests to add: word-inside-a-code-block-writes-nothing (a fence holding "git push origin main"); word-in-a-quoted-line-writes-nothing ("> commit 3a710c0" on its own line); slash-command-inside-a-code-block-writes-nothing ("/commit" alone on a line inside a fence); word-in-double-quotes-writes-nothing (the log said "commit failed"); word-outside-a-code-block-still-matches (a fence with any text, then "place them" on a line after it gives [place]).
+
+  Defect 3. A negation more than three words earlier does not count.
+  The approved design says only "a word inside a negation writes nothing". Replace the three word window in Test-Negated: a match is negated when a negation word appears anywhere earlier in the same sentence. Split sentences on . ? ! ; line breaks and the whole word "but", before punctuation is stripped. Keep the negation word list as it is. In guardrails.json replace any description of the three word window with the sentence rule (if the file holds no description, change nothing there).
+  Tests to add: sentence-level-negation-writes-nothing (two prompts, "I don't think we should push this yet" and "do not under any circumstances commit", each writes nothing); negation-in-an-earlier-sentence-does-not-block ("no, not that one. place them" gives [place]); negation-before-but-does-not-block ("I did not like the old one but commit" gives [commit]).
+
+  Note 3 (close-check.ps1, workspace map check). The live workspace.yaml is nested: a folder key such as ".claude/hooks/:" and below it file names alone such as "chat-lib.ps1:". Accept a path as named when either its full relative path appears as text, or its parent folder key (relative path ending in "/", followed by ":") and its file name followed by ":" both appear. Test to add in test-close-check.ps1: nested-map-entry-counts-as-named (a fixture workspace.yaml with ".claude/hooks/:" then an indented "chat-lib.ps1:" line; a write to .claude/hooks/chat-lib.ps1 leaves no map warning).
+
+  Note 4 (close-check.ps1, transcript tail). The transcript is read from its last 400 lines (around line 39). Raise it to the last 3000 lines. Test to add: long-reply-still-finds-the-prompt (fixture transcript with the prompt line followed by 1000 tool lines and an em dash in the final reply text; the em dash warning is written).
+
+  Note 8 (close-check.ps1 around lines 175 and 176). The warning text says "no line starting" but the check matches "off scope" anywhere. Make the text match the check: change the words to say the state file has no "off scope" line. Do not change the check.
+
+  Note 9 (test-close-check.ps1). Replace row id comments such as "# GUARD-21" with plain names of what the cases check (for example "# Permission ends at the end of the reply"). Do not touch the warning at close-check.ps1 line 163.
+
+  Run test-plan-approval.ps1, test-permission-words.ps1 and test-close-check.ps1 (each as its own call) and fix until every case passes. Expected totals: permission words 20 plus 10 new, close check 41 plus 2 new, plan approval 16.
+read_first:
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1 (whole)
+  - Building/harness-v2/build/.claude/harness/guardrails.json (whole)
+  - Building/harness-v2/build/.claude/hooks/close-check.ps1 lines 30 to 60 and 150 to 200
+  - Building/harness-v2/tests/test-permission-words.ps1 (structure and one case, then the case list)
+  - Building/harness-v2/tests/test-close-check.ps1 lines 60 to 130 (fixtures) and the comment lines found with Grep "# GUARD"
+match_style_of:
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1
+write_to:
+  - Building/harness-v2/build/.claude/harness/guardrails.json
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1
+  - Building/harness-v2/build/.claude/hooks/close-check.ps1
+  - Building/harness-v2/tests/test-permission-words.ps1
+  - Building/harness-v2/tests/test-close-check.ps1
+done: |
+  All three defects and notes 3, 4, 8 and 9 applied; the 12 new tests exist and every case in the three test files passes; guardrails.json parses with ConvertFrom-Json; every script plain ASCII; both hooks still never block and always exit 0; no em dashes; no abbreviations or row ids in comments.
+progress_file: Building/harness-v2/progress/05d-fix-round-1.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and your progress file (the test sandbox lives in $env:TEMP and is deleted at the end)
+  - Never write records, anything in chats/, .claude/ or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in files or your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Keep your context under about 100K; read large files by section; write your progress file after each defect
+  - If a fix conflicts with another test or the spec is unclear, stop, write the doubt in the progress file and return
+return: |
+  Each defect and note applied or not, with file and line; the three test totals; open doubts. End with your progress.

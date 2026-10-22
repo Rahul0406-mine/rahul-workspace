@@ -1,0 +1,17 @@
+# placement.yaml: every file built for the Content skeleton, where it goes live, and its status.
+# Plan: chats/2026-10-22-content-skeleton/plan-content-skeleton.md
+# Status: staged | placed
+
+task: content-skeleton
+files:
+  - {file: .claude/pipelines/content-creation/discover.yaml, live: .claude/pipelines/content-creation/discover.yaml, status: placed}
+  - {file: .claude/pipelines/content-creation/research.yaml, live: .claude/pipelines/content-creation/research.yaml, status: placed}
+  - {file: .claude/pipelines/content-creation/plan-content.yaml, live: .claude/pipelines/content-creation/plan-content.yaml, status: placed}
+  - {file: .claude/pipelines/content-creation/draft.yaml, live: .claude/pipelines/content-creation/draft.yaml, status: placed}
+  - {file: .claude/pipelines/content-creation/review.yaml, live: .claude/pipelines/content-creation/review.yaml, status: placed}
+  - {file: .claude/templates/content-brief.template.md, live: .claude/templates/content-brief.template.md, status: placed}
+  - {file: .claude/templates/linkedin-post.template.md, live: .claude/templates/linkedin-post.template.md, status: placed}
+  - {file: .claude/templates/x-post.template.md, live: .claude/templates/x-post.template.md, status: placed}
+  - {file: Work/posts/voice-and-audience.md, live: Work/posts/voice-and-audience.md, status: placed}
+  - {file: Work/posts/proof-of-work.md, live: Work/posts/proof-of-work.md, status: placed}
+  - {file: .claude/skills/draft-post/SKILL.md, live: .claude/skills/draft-post/SKILL.md, status: placed}

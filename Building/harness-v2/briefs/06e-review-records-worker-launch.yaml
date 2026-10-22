@@ -1,0 +1,41 @@
+# Brief for phase 2 step 6, review part 2 of 2: the records, route, worker and launch checks.
+step_id: 06e-review-records-worker-launch
+task: harness-v2
+role: reviewer
+goal: Grade the four changed checks that guard shared records and worker agents before step 6 is ticked, so workers are held without blocking the orchestrator's honest work.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. guard-pre.ps1 is the one blocking PreToolUse hook. A second reviewer grades the rule engine and the write rules in parallel; do not grade those.
+  Job 3 of step 6 (brief Building/harness-v2/briefs/06c-records-worker-launch.yaml, progress Building/harness-v2/progress/06c-records-worker-launch.yaml) changed Get-RecordsGuardReason (write targets only), Get-RouteGuardReason and Get-LaunchGuardReason (data from route_limits and launch_limits in guardrails.json), Test-WorkerPathBreach (a worker writes only in Building/<task>/, task from the chat's orchestrate.yaml) and the launch check (pending rows older than 60 seconds dropped). Its worker stopped early; the orchestrator added route_limits and launch_limits to guardrails.json and made the rule file broken without them. Tests by brief 06c2-records-worker-launch-tests.yaml. The orchestrator ran the tests on 2026-10-20: test-guard-rules.ps1 169 of 169 and the three other files pass. You cannot run scripts; grade by reading.
+
+  Live false blocks seen on 2026-10-19 and 2026-10-20 that this job must fix (check each is fixed): a Copy-Item from .claude/ into Building/ was blocked because the source path was read as a write target; a worker shell call naming E:/Workspace/.venv-jobtools/Scripts/python.exe was blocked as a write; a shell command that only named a record next to a > was blocked; a PowerShell here-string naming record files and chat folders next to a write was blocked; a worker Write into the scratchpad was blocked by the route check; a failed launch left a pending executor row that blocked the next launches.
+
+  Grade:
+  1. Each check against its matrix row (Grep rows GUARD-01, 02, 03, 05 in Building/harness-v2/design/guardrail-matrix.yaml): description, carrier, limits; executor git blocked even with the commit or push word; one executor at a time, readers and reviewers in parallel.
+  2. The six live false blocks above: fixed or not, with the code line that decides it.
+  3. Holes: a worker writing a record, a chat file or another task's Building folder through any shell form (Set-Content, Out-File, Copy-Item destination, Move-Item, New-Item, [IO.File]::WriteAllText, > and >>); a second executor launch; a reader or reviewer writing anything.
+  4. Get-WorkerBreachReason keeps the parameters the live .claude/hooks/log-io.ps1 calls it with (read log-io.ps1).
+  5. Tests: every row's test names and the named cases in brief 06c2 exist in Building/harness-v2/tests/test-guard-rules.ps1 with allow and block cases.
+  6. Style: no em dashes, no abbreviations or row ids in comments or sentences.
+  Fail only on defects that would block honest work in a common case or let a forbidden act through in a common case. Lesser points are notes. For each defect: file, line, evidence, exact fix.
+read_first:
+  - Building/harness-v2/progress/06c-records-worker-launch.yaml and 06c2-records-worker-launch-tests.yaml
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1 lines 1 to 260 (the changed checks); Grep "^function" for helper locations
+  - Building/harness-v2/build/.claude/harness/guardrails.json lines 150 to the end (route_limits, launch_limits)
+  - Building/harness-v2/design/guardrail-matrix.yaml rows GUARD-01, 02, 03, 05 (Grep each)
+  - .claude/hooks/log-io.ps1 (whole, 84 lines)
+  - Building/harness-v2/tests/test-guard-rules.ps1 case names only (Grep)
+match_style_of: []
+write_to: []
+done: |
+  A verdict on each of the six checks with evidence; defects numbered with file, line, evidence and exact fix; notes separate; checks not run listed.
+progress_file:
+resume_from:
+limits:
+  - Read only; write nothing
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Keep your context small - read guard-lib.ps1 by function, never whole
+  - If something cannot be checked, say so; do not guess
+return: |
+  Overall verdict; the six checks each pass or fail with evidence; defects numbered with file, line, evidence, exact fix; notes; checks not run. End with your progress.

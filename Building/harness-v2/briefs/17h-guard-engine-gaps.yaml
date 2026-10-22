@@ -1,0 +1,39 @@
+# Brief for step 17 round 2, job 17h: four guard engine gaps from parked idea 55 (items 1, 2, 4 and 6).
+step_id: 17h-guard-engine-gaps
+task: harness-v2
+role: executor
+goal: Close four places where the placed guard differs from its design, so a broken rule file, a missing library, unreadable input or a quoted git path cannot let a protected action through.
+spec: |
+  Work only in Building/harness-v2/build/.claude/hooks/guard-pre.ps1, Building/harness-v2/build/.claude/hooks/guard-lib.ps1, Building/harness-v2/tests/test-guard-rules.ps1 and Building/harness-v2/tests/test-prohibited-cases.ps1.
+  1. Browser short path (guard-pre.ps1 lines 43 to 48): for a main session browser click, type, form, upload or fill call, the short path checks the rule file exists and parses, but not that its rules list is non-empty, so an empty list lets the call exit 0. Make the check also take the full path when the parsed file has no rules or an empty rules list. Keep it cheap (one ReadAllText and one ConvertFrom-Json, as now).
+  2. ExitPlanMode while a library is missing (guard-pre.ps1 lines 62 to 72 run before line 85): when tool_name is ExitPlanMode, the chat's plan-approved and plan-pending must be deleted even when guard-lib.ps1 or another library is missing. Move the ExitPlanMode handling before the missing library check. If Get-ChatDir (chat-lib.ps1) is missing too, find the chat folder by scanning E:/Workspace/chats/*/session.yaml for the line "id: <session_id>" (the session id comes from the raw input by regex, as $rawTool does). Never block ExitPlanMode.
+  3. Unreadable input (guard-pre.ps1 lines 76 to 81): when the input does not parse and no tool name can be read ($rawTool empty), the call is treated as protected and denied with the existing "hook input could not be read" message. Input with a readable protected tool name keeps today's deny; a readable read tool name keeps passing.
+  4. Quoted git path (guard-lib.ps1 Get-RouteGuardReason, line 94): the blocked command pattern misses a quoted or pathed command, for example "C:\Program Files\Git\cmd\git.exe" commit, & 'git' status, "git" push, /usr/bin/git log. Change the pattern so the command name may be preceded by a quote, slash or backslash and followed by an optional .exe and an optional closing quote before the whitespace. A word that only contains the command (digit, legit, gitignore) must not match.
+  5. Tests, in each file's existing style: browser fill with an empty rules list is denied; browser fill with a valid rules file still exits fast and allowed; ExitPlanMode with guard-lib.ps1 missing deletes both files and is not denied; ExitPlanMode with chat-lib.ps1 and guard-lib.ps1 missing deletes both files; plain text input "hello" with no tool name is denied; malformed input with tool_name Read passes; executor shell call with each of the four quoted git forms above is denied; executor shell call "echo legit" and "cat .gitignore" pass.
+  6. Run from E:\Workspace and report counts:
+     powershell -NoProfile -ExecutionPolicy Bypass -File Building/harness-v2/tests/test-guard-rules.ps1
+     powershell -NoProfile -ExecutionPolicy Bypass -File Building/harness-v2/tests/test-prohibited-cases.ps1
+     Before this job they passed 213 and 87 (or near; report the before counts you see first).
+read_first:
+  - "Building/harness-v2/build/.claude/hooks/guard-pre.ps1 (whole file, 145 lines)"
+  - "Building/harness-v2/build/.claude/hooks/guard-lib.ps1 (lines 1 to 110, and Test-ProtectedTool)"
+  - "Building/harness-v2/tests/test-guard-rules.ps1 and test-prohibited-cases.ps1 (helpers at the top, how they run guard-pre.ps1 against a sandbox, and how a library is removed for the missing library cases)"
+match_style_of: ["Building/harness-v2/build/.claude/hooks/guard-pre.ps1", "Building/harness-v2/tests/test-guard-rules.ps1"]
+write_to:
+  - Building/harness-v2/build/.claude/hooks/guard-pre.ps1
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1
+  - Building/harness-v2/tests/test-guard-rules.ps1
+  - Building/harness-v2/tests/test-prohibited-cases.ps1
+done: |
+  Both suites pass, old and new cases; the header comments of guard-pre.ps1 match the new order; plain ASCII, no em dashes.
+progress_file: Building/harness-v2/progress/17h-guard-engine-gaps.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in chats/, or live paths (nothing under E:/Workspace/.claude/); never run /wrap-up, /lets-continue, /route or /orchestrate; never run git
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written; before and after test counts; doubts.

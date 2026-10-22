@@ -1,0 +1,48 @@
+step_id: 04-worker-context-watch
+task: orchestrator-kit
+role: executor
+goal: Stop any worker from running past its context limit: warn it at 120K, and at 135K block every tool except writing its progress file.
+spec: |
+  Build E:/Workspace/Building/orchestrator-kit/hooks/subagent-context-watch.ps1, registered later on PreToolUse and PostToolUse,
+  matcher "*". Dot-source chat-lib.ps1 from $PSScriptRoot. Exit 0 on any exception. Calls with no agent_id exit 0 at once
+  (keep this path as short as possible: read input, check agent_id, exit; it runs on every main session tool call too).
+  Thresholds: Get-OrchestrateConfig of the chat folder (Get-ChatDir with the session id); when no chat folder is found, the defaults
+  120000 and 135000 apply. Tokens: Get-ContextTokens of Get-WorkerTranscriptPath (the latest reply's context, not the peak).
+  1. PostToolUse, tokens at or above worker_warning_tokens and below worker_block_tokens: print on stdout
+     {"hookSpecificOutput":{"hookEventName":"PostToolUse","additionalContext":"WORKSPACE CONTEXT WATCH: this worker is at <k>K of its <b>K limit. Finish the part you are on, write your progress file now, and return soon. At <b>K every tool except the progress file write is blocked."}}
+  2. PreToolUse, tokens at or above worker_block_tokens: allow only Write or Edit whose file_path, with slashes normalised, contains
+     "/progress/" and ends with ".yaml", or ends with "progress.yaml". Everything else: exit 2 with stderr
+     "WORKSPACE CONTEXT WATCH: this worker is over its context limit (<k>K of <b>K). Every tool is now blocked except writing your progress file. Write it now (done so far, files written, next, open doubts), then return your final answer saying the step is incomplete."
+     Exit 2 with stderr is the form confirmed in the spike (spike-results.yaml, spike 2).
+  3. Below the warning level: exit 0, no output.
+  Tests: E:/Workspace/Building/orchestrator-kit/tests/test-worker-context-watch.ps1 with tests/test-lib.ps1. Build fake worker
+  transcripts in the sandbox at the path Get-WorkerTranscriptPath builds from a fake parent transcript_path, session_id and agent_id,
+  with one assistant line whose usage sums to the wanted size. Cases: main session call passes; worker at 50K passes both events;
+  worker at 125K PostToolUse gets the warning JSON, PreToolUse passes; worker at 140K PreToolUse Read blocked with exit 2 and the
+  message; worker at 140K Write to Building/x/progress/04.yaml allowed; Write to Building/x/progress.yaml allowed; Write to
+  Building/x/other.yaml blocked; with orchestrate.yaml in the chat folder setting worker_warning_tokens 1000 and worker_block_tokens
+  2000, a worker at 1500 is warned and at 2500 blocked; missing transcript passes. Also measure and print the average time of 10
+  main session calls (no agent_id) as an information line, not a pass or fail.
+read_first:
+  - E:/Workspace/Building/orchestrator-kit/hooks/chat-lib.ps1 (Get-OrchestrateConfig, Get-WorkerTranscriptPath, Get-ContextTokens, Get-ChatDir)
+  - E:/Workspace/Building/orchestrator-kit/tests/test-lib.ps1
+  - E:/Workspace/Building/orchestrator-kit/spike-results.yaml
+  - E:/Workspace/.claude/hooks/context-watch.ps1 (style)
+match_style_of: [E:/Workspace/.claude/hooks/context-watch.ps1]
+write_to:
+  - E:/Workspace/Building/orchestrator-kit/hooks/subagent-context-watch.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-worker-context-watch.ps1
+done: |
+  - The hook parses with no errors.
+  - tests/test-worker-context-watch.ps1 prints 0 FAIL with every case on its own line and the timing line; sandbox removed.
+  - The other test files in tests/ still print 0 FAIL.
+progress_file: E:/Workspace/Building/orchestrator-kit/progress/04-worker-context-watch.yaml
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in E:/Workspace/chats/, or live paths (nothing under E:/Workspace/.claude/); never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file you write
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; parse check and test output (counts, timing); anything not done and why; doubts.

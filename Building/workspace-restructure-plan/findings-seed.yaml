@@ -1,0 +1,48 @@
+# findings-seed.yaml: findings gathered by the orchestrator during phase 1 (2026-10-18 and 2026-10-19), for the validation report writer.
+# Each still needs its class, severity and correction confirmed in the report. Evidence paths are relative to E:/Workspace.
+
+findings:
+  - finding: Worker guards failed open in the live orchestrator test; hook groups stalled 11 to 45 seconds (once 123) and Claude Code cancels a hook at its timeout and lets the call through
+    evidence: Building/workspace-restructure-plan/spike-guard-timeouts.yaml; live-test-orchestrator.yaml
+    status_now: fixed and placed 2026-10-19 (guard-pre.ps1 at timeout 60 plus log-io backstop; decisions 133, 134); live recheck passed (live-test-orchestrator.yaml recheck_after_guard_fix); timeout spike proved timeout 60 holds a 15 second stall and timeout 10 fails open (archive/Building Archive/guard-timeout-fix/timeout-spike.yaml)
+    suggested_class: confirmed defect (fixed)
+  - finding: A stall longer than 60 seconds still fails open; the backstop only reports, it does not undo
+    evidence: archive/Building Archive/guard-timeout-fix/settings-change.yaml; plan-guard-timeout-fix.md known limits
+    suggested_class: design concern
+  - finding: The machine runs low on memory (2.5 to 2.8 GB free of 15.7, 13 to 15 Claude processes, 8 Orca processes) and each tool call starts several hook processes; the main suspect for the stalls, not proven
+    evidence: this chat's machine check 2026-10-19 16:10; parked idea 48 (hook load cuts)
+    suggested_class: unverified behavior
+  - finding: The harness validator cannot run; jsonschema is missing in the global Python and in .venv-jobtools; nothing calls it
+    evidence: Building/workspace-restructure-plan/validators-check.yaml; baseline-audit.yaml
+    suggested_class: confirmed defect
+  - finding: The records guard blocks a shell command that only mentions a record name next to a write pattern (seen four times on 2026-10-19, for example a python heredoc that edits state.yaml and mentions workspace.yaml in text)
+    evidence: this chat's transcript; hook-events.jsonl rows hook records-guard 2026-10-19
+    suggested_class: design concern (false positive; workaround is to keep record names out of such commands)
+  - finding: A worker that writes a record gets the records lock message first ("Take it with records.ps1 lock"), because the records check runs before the worker check; a worker could take the shared lock
+    evidence: archive/Building Archive/guard-timeout-fix/hooks/guard-pre.ps1 check order; review 1 notes
+    suggested_class: design concern
+  - finding: guard-lib.ps1 says the worker check is for orchestrated chats, but the code blocks any call carrying an agent id in every chat; and the role check holds the executor, reader and reviewer limits whether routing is on or off, while baseline-audit.yaml said routing on only
+    evidence: .claude/hooks/guard-lib.ps1; enforcement matrix part one doubts
+    suggested_class: confirmed defect (documentation out of date with code)
+  - finding: Executors cannot write helper scripts to the scratchpad (outside Building/), so they hand write large YAML files
+    evidence: enforcement matrix part one report
+    suggested_class: improvement opportunity
+  - finding: 75 of 96 rules in CLAUDE.md and HARNESS.md are held by instruction only; reads of archive/, repos/, E:/Obsidian/ and E:/.claude/ are only logged after the fact
+    evidence: Building/workspace-restructure-plan/enforcement-matrix.yaml summary_part_one
+    suggested_class: missing requirement (input for phase 2 guard design)
+  - finding: The parent plan's phase 1 checkboxes were out of date (inventory, references and spike marked not done after they were done)
+    evidence: Building/workspace-restructure-plan/plan-workspace-restructure-v2.md Part 9 phase 1
+    suggested_class: improvement opportunity (fixed in phase 1 records step)
+  - finding: Broken references - 133 real missing paths after slash commands were filtered (155 before), including .claude/TOOLS-REGISTRY.md, Second Brain/ paths and Jev Testing/ paths
+    evidence: Building/workspace-restructure-plan/references-check.yaml
+    suggested_class: confirmed defect
+  - finding: The worker write check allows any path under Building/, not only the task folder the brief names (AGENT-01 held only in part); the tools line in each agent file is a second real limit (reader and reviewer have no write or shell tool, executor has no Bash or Skill)
+    evidence: Building/workspace-restructure-plan/enforcement-matrix.yaml AGENT-01, AGENT-12, AGENT-08; .claude/agents/*.md tools lines
+    suggested_class: design concern
+  - finding: FLOW-01 and FLOW-13 name validate_run.py as the enforcer of the gates; nothing calls it and it cannot run (overstated claim)
+    evidence: Building/workspace-restructure-plan/enforcement-matrix.yaml FLOW-01, FLOW-13; validators-check.yaml
+    suggested_class: confirmed defect
+open_questions_for_rahul:
+  - Install jsonschema into .venv-jobtools so the harness validator can run (a download)
+  - Open archive/Building Archive/parallel-wrap-up/tests/ to rerun the 45 records sandbox tests
+  - Run the worker checks before the records check for calls with an agent id (changes the order in the approved guard plan)

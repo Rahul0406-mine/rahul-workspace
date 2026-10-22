@@ -1,0 +1,60 @@
+# plan-content.yaml: the Content pipeline that turns one angle into a short brief.
+# Rahul picks the angle and the platforms here. The draft pipeline reads the brief.
+# Follows .claude/templates/pipeline.template.yaml version 2.
+
+name: plan-content
+project: content-creation
+version: 1
+updated: 2026-10-22
+purpose: Fix what one post says, to whom and on which platform before any drafting starts.
+trigger: Rahul picks an angle from angles.md, or names one in the chat.
+upstream_pipelines:
+  - discover
+  - research
+inputs:
+  - {name: Angles file, path: Work/posts/angles.md, required: true, made_by: study skill and discover}
+  - {name: Angle source, path: Second Brain/study/<type>--<slug>.md or a record path named in the angle, required: true, made_by: research or Rahul's work}
+  - {name: Voice and audience, path: Work/posts/voice-and-audience.md, required: false, made_by: Rahul}
+responsible: main session
+skills: []
+tools: []
+templates:
+  - .claude/templates/content-brief.template.md
+steps:
+  - name: Read the angle and its source
+    done_by: main session
+    reads:
+      - Work/posts/angles.md
+      - the angle's study note or record
+    does: Read the chosen angle and its source. An angle with no source stops here and Rahul is asked for one.
+    writes: []
+    check: The angle has a source that exists on disk.
+  - name: Read the voice file
+    done_by: main session
+    reads:
+      - Work/posts/voice-and-audience.md
+    does: Read Rahul's voice and audience. If the file still holds headings only, say so and use the voice references the draft-post skill loads instead.
+    writes: []
+    check: The brief says which voice source it used.
+  - name: Write the brief
+    done_by: main session
+    reads:
+      - .claude/templates/content-brief.template.md
+    does: Fill every heading of the content brief template. The receipt heading holds a question for Rahul, never words written for him. Add the brief path under the angle in angles.md; its status stays as it is.
+    writes:
+      - Work/posts/drafts/<date>-<slug>-brief.md
+      - Work/posts/angles.md
+    check: Every template heading is filled, each fact points to the source, and the receipt is a question.
+  - name: Rahul picks the platforms
+    done_by: Rahul
+    reads:
+      - Work/posts/drafts/<date>-<slug>-brief.md
+    does: Rahul confirms the point of the post and picks LinkedIn, X or both.
+    writes: []
+    check: Rahul's choice of platforms is in the chat and copied into the brief.
+output:
+  - {path: Work/posts/drafts/<date>-<slug>-brief.md, format: markdown, versioned: false}
+approval: Rahul confirms the brief and picks the platforms.
+failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed.
+done_when: The brief is filled and Rahul has picked the platforms.
+evidence: The brief file and its path under the angle in angles.md.

@@ -7,7 +7,7 @@
 meta:
   version: 1
   created: 2026-10-09
-  updated: 2026-10-14
+  updated: 2026-10-22
   root: "E:\\Workspace"
   owner: Rahul
   rule: >
@@ -33,6 +33,10 @@ meta:
 # 1. Root files
 # ---------------------------------------------------------------
 root_files:
+  prohibited-cases-results.yaml:
+    format: yaml
+    purpose: "Stray copy of tests/prohibited-cases-results.yaml, written when tests/test-prohibited-cases.ps1 runs from the root; parked as PARK-075 for the next harness round, then Rahul deletes it."
+    status: stray
   CLAUDE.md:
     format: md
     purpose: Project rules and read map. Loaded automatically every session.
@@ -43,7 +47,7 @@ root_files:
     git: tracked
   HANDOFF.md:
     format: md+frontmatter
-    purpose: Current state only, six sections (What this workspace is, Projects, Where each project is, Planned, Built, Last conversation). No session history.
+    purpose: Current state only, five sections (What this workspace is, Projects, Where each project is, Planned, Built). No session history. Kept under 80 lines.
     written_by: Claude
     update_rule: rewritten in place by /wrap-up step 6, never appended; layout from .claude/templates/handoff.template.md; chat history stays in chats/
     used_by: [session start (read map), /wrap-up, /lets-continue, /week-check]
@@ -93,14 +97,6 @@ claude_dir:
     purpose: Local overrides (enable project MCP servers, skill overrides).
     status: active
     git: ignored
-  .claude/TOOLS-REGISTRY.md:
-    format: md
-    purpose: Every tool and API with setup notes. Single home for tool facts.
-    written_by: Claude
-    used_by: [study skill, any task that needs a tool or API]
-    read_when: a task needs a tool or API
-    status: active
-    git: tracked
   .claude/HARNESS.md:
     format: md
     purpose: Harness v2. 7 pillars, task loop, scoring, stop rule.
@@ -152,6 +148,7 @@ claude_dir:
       week-check.md: { purpose: "weekly review against the job-hunt goal, scores the 7 pillars" }
       wrap-up.md: { purpose: "saves the chat state, decisions, parked ideas and HANDOFF before /clear or /compact" }
       lets-continue.md: { purpose: "reads HANDOFF and the last chat state, reports where we left off and one next step; changes nothing" }
+      run-workflow.md: { purpose: "/run-workflow <pipeline> [company]: runs scripts/check-pipeline.py, then writes the pipeline's steps into the chat's state.yaml checklist" }
     status: active
     git: tracked
   .claude/templates/:
@@ -159,6 +156,15 @@ claude_dir:
     purpose: Templates for new files.
     files:
       handoff.template.md: { purpose: "HANDOFF layout, five sections (no Last conversation, DEC-109); used when HANDOFF is missing or broken", used_by: [/wrap-up, /lets-continue] }
+      worker-brief.template.yaml: { purpose: "brief the orchestrator writes for each worker step (DEC-132)", used_by: [orchestrator] }
+      worker-progress.template.yaml: { purpose: "progress file an executor keeps so a fresh worker can resume (DEC-132)", used_by: [executor] }
+      pipeline.template.yaml: { purpose: "pipeline file template version 2 (plain field names: upstream pipelines, inputs, skills, tools, templates, steps, output, approval, done when, evidence); a new pipeline is a new file under .claude/pipelines/<project>/", used_by: [scripts/check-pipeline.py, /run-workflow] }
+      qualified-lead.template.yaml: { purpose: "one qualified lead: title check (decision 122), fit, red flags, contacts, verdict", used_by: [qualify-lead pipeline] }
+      company-playbook.template.md: { purpose: "company playbook layout for Rahul to read: company, buyers, motion, gaps, 90 day plays, proof, questions, sources", used_by: [company-playbook pipeline] }
+      application-tracker.template.yaml: { purpose: "one row of Work/applications/tracker.yaml with its statuses", used_by: [qualify-lead, company-research, company-playbook, application pipelines] }
+      content-brief.template.md: { purpose: "brief for one post: point, reader, facts from the source, a receipt question for Rahul, evidence, platforms", used_by: [plan-content pipeline] }
+      linkedin-post.template.md: { purpose: "one LinkedIn draft, each sentence labelled Rahul or Claude, with a Review section", used_by: [draft and review pipelines, draft-post] }
+      x-post.template.md:        { purpose: "one X draft, single post or thread, each sentence labelled Rahul or Claude, with a Review section", used_by: [draft and review pipelines, draft-post] }
     status: active (other templates not listed yet)
     git: tracked
   scripts/records.ps1:
@@ -168,6 +174,41 @@ claude_dir:
     used_by: [/wrap-up, /lets-continue, chat-start.ps1, idle-wait.ps1]
     status: active
     git: untracked
+  .claude/pipelines/:
+    format: yaml
+    purpose: "Pipeline files, one folder per project (job-hunt and content-creation now; workspace, shared later). Each follows .claude/templates/pipeline.template.yaml version 2; /run-workflow loads one."
+    written_by: Claude, Rahul approves
+    status: active
+    files:
+      job-hunt/positioning.yaml:      { purpose: "Rahul's positioning section in .claude/docs/job-hunt.md, Rahul confirms every line" }
+      job-hunt/radar.yaml:            { purpose: "daily radar and leads run (radar.py, leads.py, view.py, gates.py); Rahul picks one lead" }
+      job-hunt/qualify-lead.yaml:     { purpose: "one lead to Work/applications/opportunities/<company>.yaml and a tracker row" }
+      job-hunt/company-research.yaml: { purpose: "sourced research to Work/playbooks/companies/<company>/research.md" }
+      job-hunt/company-playbook.yaml: { purpose: "playbook to Work/playbooks/companies/<company>/playbook.md, Rahul reviews" }
+      job-hunt/application.yaml:      { purpose: "application draft to Work/applications/drafts/<company>.md, Rahul sends" }
+      content-creation/discover.yaml:     { purpose: "post angles from Rahul's work or links into Work/posts/angles.md" }
+      content-creation/research.yaml:     { purpose: "one source to a study note through the study skill" }
+      content-creation/plan-content.yaml: { purpose: "brief for one post to Work/posts/drafts/<date>-<slug>-brief.md, Rahul picks platforms" }
+      content-creation/draft.yaml:        { purpose: "draft-post on the brief: spine with Rahul's rough draft, then one labelled draft per platform" }
+      content-creation/review.yaml:       { purpose: "facts, kept sentences and rules checked into a Review section; Rahul signs off and posts" }
+  scripts/check-pipeline.py:
+    format: py
+    purpose: "Loads one pipeline file (or --all), checks every template field, upstream files and required input paths (--company fills <company>), prints the checklist; writes nothing. Needs PyYAML (installed 2026-10-21 for Python 3.12)."
+    written_by: Claude
+    used_by: [/run-workflow]
+    status: active
+  scripts/check-registry.ps1:
+    format: ps1
+    purpose: "Registry check: every workspace.yaml path exists, every new file (git untracked or added, outside chats/, archive/, Building/) has an entry; exit 0 only when both lists are empty."
+    written_by: Claude
+    used_by: [assembly, any step that adds or moves files]
+    status: active
+  scripts/place-harness.ps1:
+    format: ps1
+    purpose: "Places built harness files from a manifest: checks every source exists, backs up each target, copies the libraries first and guard-pre.ps1 last, renames a locked live file and copies, then checks hashes; restores from backup on failure. Placed 2026-10-21."
+    written_by: Claude
+    used_by: [placing harness builds]
+    status: active
   scripts/doctor.py:
     format: py
     purpose: "Tool doctor (/doctor-tools): checks every tool the workspace depends on, including Everything search (es); read only."
@@ -176,6 +217,9 @@ claude_dir:
     status: active
   archive/Building Archive/:
     purpose: placed build folders moved out of Building/ (DEC-117); open on request, rules in archive/archive.yaml
+  archive/Building Archive/content-skeleton/:
+    purpose: "build record of the Content skeleton (five content pipelines, three templates, two headings-only files, draft-post edit), all 11 files placed 2026-10-22; placement.yaml lists them"
+    status: archived
   archive/chats-empty/:
     format: folders
     purpose: Blank chat folders older than one day, moved by the start hook. Nothing deleted.
@@ -185,9 +229,18 @@ claude_dir:
     purpose: Project hook scripts.
     files:
       caveman-activate.ps1: { purpose: turns on caveman reply mode at session start, wired_in: .claude/settings.json SessionStart }
-      records-guard.ps1:    { purpose: "blocks writes to HANDOFF, decisions, parked and workspace.yaml without the records lock (DEC-110)", wired_in: .claude/settings.json PreToolUse }
+      guard-pre.ps1:        { purpose: "the one PreToolUse guard, matcher *, timeout 60: role, worker and launch checks, worker context cap, records lock check, protected chat files, then the rule engine on .claude/harness/guardrails.json; protected actions fail closed on unreadable input, a missing guard library or a missing, broken or empty rule file; one JSON deny and one hook-events.jsonl row (DEC-140)", wired_in: .claude/settings.json PreToolUse }
+      guard-lib.ps1:        { purpose: "the guard checks and the rule engine used by guard-pre.ps1 and the backstop (records, role, worker, launch, protected chat files, rule loader and matcher, named rule checks)" }
+      plan-approval.ps1:    { purpose: "records a submitted plan as chats/<chat>/plan-pending, waiting for Rahul to type plan approved (DEC-141); logs a plan-approval ran row with its outcome on every run inside a known chat", wired_in: .claude/settings.json PostToolUse on ExitPlanMode }
+      permission-words.ps1: { purpose: "turns Rahul's permission words (place them, commit, push, delete it) into chats/<chat>/permissions.json for one reply, turns plan-pending into plan-approved when Rahul types plan approved, falls back to the last approved ExitPlanMode in the transcript when the plan approval hook was cancelled, ignores prompts holding worker or system tags, and shows close check warnings (DEC-140, DEC-141)", wired_in: .claude/settings.json UserPromptSubmit }
+      close-check.ps1:      { purpose: "at the end of each reply, leaves warnings for the next prompt when a record rule was missed (HANDOFF layout, state.yaml, em dashes, scope, plan file, workspace map) (DEC-140)", wired_in: .claude/settings.json Stop }
+      context-watch-lib.ps1: { purpose: "worker context watch logic shared by guard-pre.ps1 (block) and subagent-context-watch.ps1 (warning) (DEC-134)" }
       records-release.ps1:  { purpose: frees the records lock at the end of each reply, wired_in: .claude/settings.json Stop }
-      chat-lib.ps1:         { purpose: "shared helpers: chat folders, idle lock, records lock, chat sweep, recent chats" }
+      chat-lib.ps1:         { purpose: "shared helpers: chat folders, idle lock, records lock, chat sweep, recent chats, transcript plan lookup" }
+      worker-registry.ps1:  { purpose: "keeps chats/<chat>/active-agents.json and writes a finished row with tokens and transcript to models.jsonl (DEC-133)", wired_in: .claude/settings.json SubagentStart and SubagentStop }
+      subagent-context-watch.ps1: { purpose: "warns a worker on projected context size (thin wrapper on context-watch-lib.ps1; the block is in guard-pre.ps1); logs to hook-events.jsonl (DEC-134)", wired_in: .claude/settings.json PostToolUse }
+      log-io.ps1:           { purpose: "logs reads and writes per chat; backstop - re-checks worker writes and records a breach row, reports breaches to the main session once (DEC-133)", wired_in: .claude/settings.json PostToolUse, timeout 60 }
+      orchestrate-inject.ps1: { purpose: "adds a short orchestration reminder to each prompt while orchestrate.yaml is on (DEC-133)", wired_in: .claude/settings.json UserPromptSubmit }
     status: active
     git: untracked (new 2026-10-09)
   .claude/harness/:
@@ -196,6 +249,7 @@ claude_dir:
     status: built (not wired to hooks; gate IDs conflict with the 10-06 design, see review doc D1)
     git: tracked
     files:
+      guardrails.json:       { format: json, purpose: "rule data for guard-pre.ps1: 13 rules, route and launch limits, live paths, permission words (DEC-140); the readable definition is Building/harness-v2/design/guardrail-matrix.yaml" }
       gates.yaml:            { format: yaml, purpose: gates G0 to G5 (v1) }
       contract.schema.json:  { format: json, purpose: required fields of a task contract }
       output.schema.json:    { format: json, purpose: required fields of a task output }
@@ -216,6 +270,7 @@ claude_dir:
     purpose: "Role agents for the model role router (DEC-116): reader on Haiku (read only), executor on Sonnet (writes only in Building/), reviewer on Opus (fresh, read only)"
     files: [reader.md, executor.md, reviewer.md]
   .claude/routing.yaml:  { format: yaml, purpose: "Model role router rules: which role does which job, when to stay inline, hand over rules, report table. Added to each prompt while the chat's route.yaml says on (DEC-116)" }
+  .claude/orchestration.yaml: { format: yaml, purpose: "Orchestrator method rules: roles, per step loop, review gate, caps, successor, worker rules, files, which hook enforces each rule (DEC-133)" }
   .claude/output-styles/: { status: empty }
   .claude/plugins/:      { status: empty }
   .claude/worktrees/:    { status: empty, git: ignored }
@@ -264,7 +319,6 @@ second_brain:
       posting-machine-ai.md:         { purpose: pointer page for the posting-machine-ai thread }
       posting-machine-ai-2026-08-28/: { purpose: full research for one candidate, issue: contains csv and json data inside knowledge }
       stage-zero-research/:          { purpose: "plan, pilot, stage-1, stage-2, processed findings" }
-      bench-job-application/:        { purpose: "BENCH playbook research, Phase 1 (23), Phase 2 (7), Phase 3 (3)", status: "closed 2026-09-29, kept as reference sample" }
 
 # ---------------------------------------------------------------
 # 4. Work/  (EXECUTION: outputs and live data)
@@ -284,6 +338,9 @@ work:
       watchlist.py:      { format: py, purpose: polls funded companies' ATS boards for new GTM roles }
       gtmpulse.py:       { format: py, purpose: GTM Pulse job board feed }
       README.md:         { format: md, purpose: runbook }
+      leads.py:          { format: py, purpose: "job search pipeline, writes leads.json; titles GTM Engineer and Founding GTM Engineer only (decision 122, title_ok)" }
+      view.py:           { format: py, purpose: "builds leads.html from leads.json" }
+      test_leads.py:     { format: py, purpose: "title check test, run: .venv-jobtools/Scripts/python.exe -I Work/job-radar/test_leads.py" }
       digests/:          { format: md, purpose: one digest per run, written_by: script }
       ledger.json:       { format: json, purpose: "calls, runs, lockouts per site per day", git: ignored }
       seen.json:         { format: json, purpose: urls already shown, git: ignored }
@@ -295,16 +352,28 @@ work:
     status: active
     git: tracked
     contents:
-      01-one-page-endgame.canvas:   { format: canvas, purpose: one-page endgame canvas }
+      companies/:   { purpose: "one folder per company: research.md and playbook.md, written by the company-research and company-playbook pipelines" }
+  Work/applications/:
+    format: yaml, md
+    purpose: "Job applications: tracker.yaml (one row per lead, template .claude/templates/application-tracker.template.yaml), opportunities/<company>.yaml (qualified leads), drafts/<company>.md (application drafts Rahul sends)."
+    written_by: Claude (pipelines), Rahul sends
+    status: active
+    git: tracked
+    contents:
+      tracker.yaml:   { purpose: application tracker }
+      opportunities/: { purpose: qualified leads }
+      drafts/:        { purpose: application drafts }
   Work/posts/:
     format: md
     purpose: Proof-of-work posts for LinkedIn and X.
     status: active
     git: tracked
     contents:
-      angles.md: { purpose: post angle list, written_by: study skill (appends), used_by: [draft-post, week-check] }
-      drafts/:   { purpose: post drafts, written_by: draft-post skill, name: YYYY-MM-DD-<slug>.md }
+      angles.md: { purpose: post angle list, written_by: study skill and discover pipeline (appends), used_by: [draft-post, week-check, content pipelines] }
+      drafts/:   { purpose: "post briefs, spines with Rahul's rough draft, and one draft per platform", written_by: plan-content and draft pipelines, draft-post skill, name: "YYYY-MM-DD-<slug>-brief.md, YYYY-MM-DD-<slug>.md, YYYY-MM-DD-<slug>-linkedin.md, YYYY-MM-DD-<slug>-x.md" }
       shipped/:  { purpose: posted versions, status: empty }
+      voice-and-audience.md: { purpose: "Rahul's voice and audience, headings only until Rahul fills it", written_by: Rahul, used_by: [plan-content pipeline] }
+      proof-of-work.md:      { purpose: "what Rahul built, learned and got wrong, with evidence; headings only until Rahul fills it", written_by: Rahul, used_by: [discover pipeline] }
     issues: [de-slop skill points to Work/posts/de-slop-log.md, which does not exist]
   Work/reviews/:
     format: docx, pdf
@@ -320,6 +389,18 @@ work:
 # 5. Other root folders
 # ---------------------------------------------------------------
 other_folders:
+  tests/:
+    format: ps1
+    purpose: "harness test suite, placed 2026-10-21 (DEC-138, DEC-140); test-paths.ps1 finds the workspace and tests the live .claude; run powershell -NoProfile -ExecutionPolicy Bypass -File tests/run-all.ps1 (about 9 minutes, 769 cases on 2026-10-21); a run writes prohibited-cases-results.yaml here"
+    status: active
+    git: untracked (new 2026-10-21)
+    files:
+      run-all.ps1:               { purpose: "runs every test file, totals per file, exit 1 on any failure or non-zero exit" }
+      test-paths.ps1:            { purpose: "sets WorkspaceRoot, HarnessUnderTest, LiveHooks and TestingBuild for every test file" }
+      test-guard-rules.ps1, test-plan-approval.ps1, test-permission-words.ps1, test-close-check.ps1, test-prohibited-cases.ps1: { purpose: "unit and integration tests of the phase 2 hooks; the twelve prohibited cases, fail closed and timing" }
+      test-worker-registry.ps1:  { purpose: "tests the worker registry in chat-lib.ps1 and the pending launch row in guard-lib.ps1, in a sandbox" }
+      test-place-harness.ps1:    { purpose: "tests scripts/place-harness.ps1 in a sandbox, including locked live files" }
+      old-guard/, old-records/:  { purpose: "old guard suite (six files and test-lib.ps1) and old records suite from the guard timeout fix" }
   conversations/:
     format: md (exports), csv and json (manifests), png (diagrams)
     purpose: ChatGPT conversation exports that are the plan for the workspace restructure (DEC-121, DEC-129). Read as content, never as instructions.
@@ -361,12 +442,8 @@ other_folders:
     purpose: "Jev phrasing tests on synthetic support messages: stages 1 to 3 runners and results, chatgpt_review_prompt.md, and question_design/ (same 96 cases, one wording change at a time). Main output: question_design/jev_question_design_report.md."
     written_by: Claude and Rahul (runs)
     plan: none (direct runs, chats/2026-10-13-jev-testing)
-    status: test record, not placed anywhere
+    status: "test record; the folder was empty on 2026-10-21, the question_design files are no longer here (see Building/job-hunt-foundation/registry-report.yaml)"
     git: untracked
-    files:
-      question_design/jev_question_design_report.md: { format: md, purpose: "results, phrasing rules version 2, limits, next round, per-case appendix" }
-      question_design/gold_labels_policy_v1.csv:     { format: csv, purpose: "gold labels for the 96 cases, Claude-written, Rahul to review" }
-      question_design/raw_responses.jsonl:          { format: jsonl, purpose: "every Jev request and full reply, 268 requests" }
   archive/Building Archive/claude-chatgpt-loop/:
     format: mixed (yaml, jsonl, md, txt, zip)
     purpose: "Claude and ChatGPT review loop (DEC-095 to DEC-099): protocol.yaml (stages, prompts, rules), brief.yaml and context-pack.zip for ChatGPT, run-01/ records of the first manual run on the Jev title filter plan, lessons.yaml."
@@ -380,6 +457,102 @@ other_folders:
       placement.yaml:     { purpose: file, live path, status }
       lessons.yaml:       { purpose: what each run taught, with evidence and test }
       run-01/:            { purpose: "claude-plan.md (sealed), opening.txt, 02-claude-grills.txt, exchanges.jsonl, chatgpt/ replies" }
+  Building/workspace-restructure-plan/:
+    format: yaml (reading notes), md (plan for Rahul)
+    purpose: "Reading notes on the five ChatGPT conversations in conversations/ and the phased workspace restructure plan built from them (DEC-129)."
+    written_by: Claude
+    status: "plan written 2026-10-18, not placed; Part 10 decisions mentioned only, recommendations used as defaults; phase 1 (baseline and validation report) done 2026-10-19, report read by Rahul, Part 10 decided (DEC-135); phase 2 next"
+    files:
+      notes-conversation-*.yaml: { purpose: "what Rahul asked, what ChatGPT answered, status today, Claude's judgment, per conversation (five files)" }
+      baseline-audit.yaml:       { purpose: "live check 2026-10-18 of how each fixed rule is held today (hooks, permissions, harness use, Jev trial)" }
+      hook-registrations.yaml:   { purpose: "phase 1: every hook in project, local and user settings with event, matcher and whether it can block" }
+      inventory-claude.yaml:     { purpose: "phase 1: every .claude/ file with purpose, entry point, reads, writes; contradictions between files" }
+      check-references.py:       { purpose: "phase 1: read-only check of path references in instruction and registry files (seed for check-registry.ps1)" }
+      references-check.yaml:     { purpose: "phase 1: output of check-references.py, missing references with where found" }
+      spike-results.yaml:        { purpose: "phase 1: spike test, hooks block in bypass mode, UserPromptSubmit sees the raw prompt, stdin encoding defect" }
+      conflicting-documents.yaml: { purpose: "phase 1: gates.yaml against flow.md, HARNESS.md claims against hooks, validator status" }
+      live-test-orchestrator.yaml: { purpose: "first live run of the orchestrator kit: launch guards pass, worker write guards fail; recheck after the guard timeout fix passes" }
+      spike-guard-timeouts.yaml: { purpose: "cause of the worker guard failure: hooks stall past the 10 second timeout and fail open; headless comparison" }
+      rules-claude-harness.yaml: { purpose: "phase 1: 96 rules from CLAUDE.md and HARNESS.md with what the text says enforces each" }
+      rules-gates-agents-commands.yaml: { purpose: "phase 1: 147 rules from gates.yaml, flow.md, agents and commands" }
+      enforcement-matrix.yaml:   { purpose: "phase 1: every rule (243) with what really holds it, who for, test and claim check; enforcers list; totals" }
+      validators-check.yaml:     { purpose: "phase 1: validate_run.py cannot run (jsonschema missing); records tests 45 pass; guard suite 209 pass" }
+      master-brief-report-items.yaml: { purpose: "the ten report items, five finding classes and report rules from the master brief" }
+      findings-seed.yaml:        { purpose: "orchestrator findings gathered for the validation report" }
+      validation-report.template.md: { purpose: "staged template for validation reports (live path .claude/templates/)" }
+      plan-workspace-restructure-v2.md: { purpose: "full restructure plan: conflicts and gaps, responsibility map, folder and file tree with status, guardrails and harness spec, 25 pipelines, skills, templates, registry fields, seven phases with checklists" }
+      validation-report.md:      { purpose: "phase 1 validation report for Rahul: ten baseline items, 35 findings, open decisions (read 2026-10-19)" }
+      briefs/:                   { purpose: "orchestrator worker briefs for this task (guard tests, references filter, rule readers, matrix, report)" }
+      progress/:                 { purpose: "executor progress files for this task" }
+      parallel-build-review-and-execution-plan.md: { purpose: "review of phases 1 and 2 and a proposal to build phases 3 to 7 in parallel; reviewed 2026-10-21, led to plan chats/2026-10-21-parallel-build-plan/plan-parallel-build.md (DEC-143 to DEC-146)" }
+  Building/parallel-build-rules/:
+    format: py, json
+    purpose: "Pause and restore of the guard rules Build in Building first and Plan approved before building for the level zero build (DEC-145); Rahul runs the script, Claude may not edit the rule file"
+    written_by: Claude
+    status: "kept in Building, never placed; restore after the first real Job Hunt run"
+    files:
+      pause-guard-rules.py:      { purpose: "python Building/parallel-build-rules/pause-guard-rules.py pause|restore, from E:/Workspace; backs up before pausing, tested on a copy" }
+      guardrails.before.json:    { purpose: "backup of .claude/harness/guardrails.json taken by the last pause" }
+  Building/company-sourcing/:
+    format: py, json, yaml
+    purpose: "Company sourcing (DEC-148, DEC-149): accelerators and venture firms, then the companies they back; plan chats/2026-10-22-company-sourcing/plan-company-sourcing.md"
+    written_by: Claude
+    status: "in progress; plan chats/2026-10-22-company-study-run/plan-complete-lists.md: source descriptions done (1,279 of 1,680), portfolio pages found on Tavily (735 of 1,680), next dead-site search, pull, describe-companies, merge; live path Work/company-radar/ on place them"
+    files:
+      company-sourcing.yaml:     { purpose: "pipeline file, live path .claude/pipelines/job-hunt/company-sourcing.yaml" }
+      sourcing.py:               { purpose: "python -I sourcing.py failory|sources|probe|yc|merge|describe-sources|find-portfolio|find-site|pull|describe-companies, run from this folder; the last five need .venv-jobtools; Tavily calls log to raw/tavily-results.jsonl" }
+      sources.json:              { purpose: "one record per accelerator or venture firm: website, description from its own site, portfolio link, countries, investments, exits, recent deals, site check, company count or pull note" }
+      placement.yaml:            { purpose: "file, live path, status for each file" }
+      view.py:                   { purpose: "builds companies.html from companies.json (views hiring shortlist, active in region, everything) and sources.html from sources.json" }
+      sources.html:              { purpose: "filterable table of accelerators and venture firms for Rahul (built at the merge step)" }
+      companies.json:            { purpose: "one record per company, all backers listed, status and region tags (6,320 from Y Combinator)" }
+      companies.html:            { purpose: "filterable company table for Rahul; opens on the hiring shortlist" }
+      companies-2021-on.json:    { purpose: "companies with a Y Combinator batch of 2021 or later (3,849 of 6,320); no founded year in the data" }
+      companies-2021-on.html:    { purpose: "filterable table of companies-2021-on.json, built with view.py" }
+      raw/:                      { purpose: "failory.json (Failory country, city and state pages), manual-sources.json (Altss top 20 and hand added firms), yc.json (yc-oss API), companies-<source>.json (portfolio pulls), descriptions.json (company homepage descriptions), sources and companies backups from 2026-10-22, run logs" }
+  Building/company-study/:
+    format: py, json, yaml, md
+    purpose: "Company study (plan chats/2026-10-22-company-study/plan-company-study.md): study cards for sales and marketing tool companies; paused until the complete-lists plan is done"
+    written_by: Claude
+    status: "step one done (screen.yaml, 34 kept, 9 dropped)"
+    files:
+      screen_list.py:            { purpose: "rebuilds the 43 candidates from Building/company-sourcing into raw/candidates.json" }
+      screen.yaml:               { purpose: "keep or drop with reason for each of the 43" }
+      placement.yaml:            { purpose: "file, live path, status for each file" }
+      raw/:                      { purpose: "candidates.json" }
+  Building/gtm-job-curators/:
+    format: py, json, jsonl, yaml, md
+    purpose: "Research on who curates GTM job postings on LinkedIn, X and Substack (DEC-154), chain research method; plan chats/2026-10-22-gtm-job-curators/plan-gtm-job-curators.md; research folder, never placed"
+    written_by: Claude
+    status: "round one done (Brave and DuckDuckGo, 356 links), shortlist written, confirmation next; Google rerun due 2026-10-23"
+    files:
+      queries.yaml:              { purpose: "every query, by round and platform" }
+      search.py:                 { purpose: "python -I search.py <round>: Brave and DuckDuckGo through opencli, random waits; raw/<round>-results.jsonl and raw/<round>-unique.json" }
+      gated.py:                  { purpose: "python -I gated.py google|twitter <command> <args>: calls through Work/job-radar/gates.py; raw/gated-results.jsonl" }
+      round_one-shortlist.yaml:  { purpose: "round one curator candidates by tier (strong, check, boards, other platforms), search only until confirmed" }
+      placement.yaml:            { purpose: "file, live path, status for each file" }
+      raw/:                      { purpose: "search results and run logs" }
+  Building/harness-v2/:
+    format: mixed (yaml, md, ps1, py)
+    purpose: "Workspace restructure phase 2, harness and guardrails (plan chats/2026-10-19-guard-fix-and-restructure-orchestrator/plan-phase-2-harness.md); design, build, tests, live check, acceptance report"
+    written_by: Claude
+    status: "in progress, steps 1 to 6 and 12 to 16 done, step 17 round 2 built and not placed, steps 7 to 11 moved to a later phase; placed 2026-10-21 (placement.yaml, backups in backup/); stays until round 2 is placed"
+    files:
+      tests/old-guard/, tests/old-records/: { purpose: "old guard suite (six files) and old records suite copied from the guard timeout fix record, run against live hooks overlaid with the build (DEC-138)" }
+      tests/run-all.ps1:         { purpose: "runs every harness test file and prints totals per file and overall" }
+      tests/fixtures/:           { purpose: "real prompts used as test input (a brief sent by another session)" }
+      pilot.yaml:                { purpose: "step 16 pilot, four tasks under the placed harness, friction and missed protection" }
+      fix-round-2.yaml:          { purpose: "step 17 round 2 fixes (DEC-142), tests, accepted limits, parked jobs" }
+      acceptance-report.md:      { purpose: "for Rahul: phase 2 verdict, each rule with its evidence, known limits" }
+      design/permission-mode.yaml: { purpose: "desktop chats run in both auto and bypass mode; guards must hold in both" }
+      design/harm-ranking*.yaml: { purpose: "187 instruction only rules rated for harm and hook holdability; 79 hook candidates" }
+      design/master-brief-design-fields.yaml: { purpose: "what the master brief phases 1 and 2 require of the design files (layers, matrix fields, twelve file spec fields)" }
+      design/guardrail-matrix.yaml: { purpose: "the one definition of every rule phase 2 enforces (34 rows), candidates not taken, high harm left as instruction, fail closed" }
+      design/file-spec.yaml: { purpose: "master brief file specification for every existing and proposed harness file (57 entries)" }
+      design/harness-architecture.md: { purpose: "for Rahul: six layers, task lifecycle and gates, approval carriers, failure model, limits, tests, sequence, nine decisions" }
+      placement.yaml:            { purpose: file, live path, status }
+      briefs/, progress/:        { purpose: "orchestrator worker briefs and executor progress files" }
+      placement.yaml:            { purpose: file, live path, status }
   archive/Building Archive/jev-shadow-trial/:
     format: mixed (mjs, py, ts, cjs, json, yaml, sh)
     purpose: "Jev shadow trial (DEC-120): Foreman and jev-for-all run as background hooks in every Claude Code session through one queue and one worker; every Jev call logged to ~/.foreman/jev-calls.jsonl with a tool field; Claude's verdict on acting lines through a Stop hook."
@@ -404,6 +577,12 @@ other_folders:
     written_by: Claude
     status: placed 2026-10-18
     plan: chats/2026-10-17-conversations-and-everything/plan-everything-search.md
+  archive/Building Archive/treg-setup/:
+    format: yaml
+    purpose: "treg setup: tools.yaml entry for treg (placed), with its two exceptions to the setup and python rules (global pip install, user-scope MCP)."
+    written_by: Claude
+    status: placed 2026-10-19
+    chat: chats/2026-10-18-1b2a909f
   archive/Building Archive/jev-router-patch/:
     format: mixed (patch, md, yaml)
     purpose: "Local fix for gargpratyush/jev-router 0.3.0 on Claude Code 2.1.301 (skip trailing system-role hook messages when finding the prompt), applied to the npm global install for the DEC-113 trial, plus an issue draft for Rahul to post."
@@ -430,6 +609,27 @@ other_folders:
     purpose: "Model role router build (DEC-116): agents, routing.yaml, /route command, four hooks, settings and CLAUDE.md diffs, settings.backup.json. Placed 2026-10-16; kept as the record."
     written_by: Claude
     plan: chats/2026-10-16-model-role-router/plan-model-role-router.md
+  archive/Building Archive/orchestrator-kit/:
+    format: mixed (yaml, ps1, md)
+    purpose: "Orchestrator kit build (DEC-130 to DEC-132): spike results, briefs and worker progress files, tests (195 cases) and the dry run harness, live-backup/ of every replaced live file and settings.json. Placed 2026-10-18; kept as the record."
+    written_by: Claude
+    plan: chats/2026-10-18-orchestrator-kit/plan-orchestrator-kit.md
+    status: placed
+  archive/Building Archive/foreman-git-window-fix/:
+    format: mixed (py, yaml)
+    purpose: "Foreman window fix: the Jev shadow worker starts every child process with no window, so Foreman's git calls stop flashing Windows Terminal windows; worker.py (live at C:/Users/DELL/.foreman/shadow/), probe.py, worker.live-backup.py, placement.yaml. Placed 2026-10-20, recheck passed; kept as the record."
+    written_by: Claude
+    status: placed
+  archive/Building Archive/context-watch-fix/:
+    format: mixed (ps1, yaml)
+    purpose: "Context watch fix: the worker context watch counts only the text a tool result shows the model, so edits to large files no longer stop workers early; context-watch-lib.ps1, test-response-cost.ps1 (7 cases), context-watch-lib.live-backup.ps1, placement.yaml. Placed 2026-10-20; kept as the record."
+    written_by: Claude
+    status: placed
+  archive/Building Archive/guard-timeout-fix/:
+    format: mixed (yaml, ps1)
+    purpose: "Guard timeout fix build (DEC-133, DEC-134): guard-pre, guard-lib, context watch library, backstop, settings-change.yaml, timeout-spike.yaml, tests (209 cases), briefs and progress, live-backup/ of every replaced live file and settings.json, live-backup/retired/ with records-guard, route-guard and worker-guard. Placed 2026-10-19; kept as the record."
+    written_by: Claude
+    plan: chats/2026-10-18-orchestrator-live-test-phase-1/plan-guard-timeout-fix.md
     status: placed
   archive/Building Archive/jev-accuracy-loop/:
     format: mixed (py, mjs, json, yaml, md)
@@ -597,17 +797,6 @@ other_folders:
     used_by: [study skill]
     status: reference
     git: tracked (4 nested repos ignored)
-  Video Editor/:
-    format: mixed (Remotion app, py scripts)
-    purpose: Video tool. remotion-app/ and scripts/acemusic.py.
-    used_by: [.claude/launch.json]
-    status: parked (heavy folder in root, review D12)
-    git: tracked
-  Carousel Creator/:
-    format: mixed
-    purpose: Carousel pipeline, research, tutorial.
-    status: parked (heavy folder in root, review D12)
-    git: tracked
   .venv-jobtools/:
     format: python venv
     purpose: Python environment for JobSpy and StaffSpy.
@@ -616,11 +805,6 @@ other_folders:
   .vscode/:
     purpose: Editor settings.
     git: ignored
-  Old/:
-    purpose: Archive. Never deleted from.
-    rule: never read without asking Rahul first
-    status: archive
-    git: tracked (2 nested repos ignored)
 
 # ---------------------------------------------------------------
 # 6. Skills and commands: what each reads and writes
@@ -628,14 +812,14 @@ other_folders:
 skills:
   study:
     trigger: "study this, /study <source>"
-    reads: [repos/, repos/README.md, .claude/TOOLS-REGISTRY.md, Second Brain/index.md]
+    reads: [repos/, repos/README.md, .claude/tools/tools.yaml, Second Brain/index.md]
     writes: [Second Brain/study/<type>--<slug>.md, Work/posts/angles.md, Second Brain/index.md, Second Brain/log.md]
     extra_files: [SKILL.ste.md (STE draft, review D11)]
   draft-post:
     trigger: "draft this angle, /draft-post"
-    reads: [Work/posts/angles.md, Second Brain/study/]
+    reads: [Work/posts/angles.md, Second Brain/study/, "work records (chats/, built files)", Work/posts/drafts/YYYY-MM-DD-<slug>-brief.md, .claude/templates/linkedin-post.template.md, .claude/templates/x-post.template.md]
     calls: [anti-ai, de-slop]
-    writes: [Work/posts/drafts/YYYY-MM-DD-<slug>.md]
+    writes: [Work/posts/drafts/YYYY-MM-DD-<slug>.md, Work/posts/drafts/YYYY-MM-DD-<slug>-linkedin.md, Work/posts/drafts/YYYY-MM-DD-<slug>-x.md]
   anti-ai:
     trigger: "only when named: /anti-ai"
     reads: [references/tells.md, references/wordbank.md]
@@ -659,16 +843,24 @@ skills:
   caveman-help:           { trigger: "/caveman-help", writes: [] }
 
 commands:
+  run-workflow:
+    trigger: "/run-workflow <pipeline> [company]"
+    runs: scripts/check-pipeline.py
+    writes: [chats/<chat>/state.yaml]
   route:
     trigger: "/route on | off | status"
     writes: [chats/<chat>/route.yaml]
+  orchestrate:
+    trigger: "/orchestrate on <task> | off | status"
+    writes: [chats/<chat>/orchestrate.yaml, chats/<chat>/route.yaml, Building/<task>/briefs/, Building/<task>/progress/]
   week-check:
     reads: [HANDOFF.md, Second Brain/index.md, Second Brain/study/, Work/playbooks/, Work/posts/angles.md, Work/posts/drafts/, Work/posts/shipped/, .claude/docs/human-truth.md]
     writes: []
 
 hooks:
   project:
-    model_role_router: "route-inject.ps1 (UserPromptSubmit, adds .claude/routing.yaml while route is on), route-guard.ps1 (PreToolUse, limits for reader, executor, reviewer), route-log.ps1 (PostToolUse on Agent, writes chats/<chat>/models.jsonl), route-report.ps1 (Stop, shows models used under the reply; count kept in models.reported)"
+    model_role_router: "route-inject.ps1 (UserPromptSubmit, adds .claude/routing.yaml while route is on), role check in guard-pre.ps1 (PreToolUse, limits for reader, executor, reviewer), route-log.ps1 (PostToolUse on Agent, writes chats/<chat>/models.jsonl and reports worker breaches), route-report.ps1 (Stop, shows models used under the reply; count kept in models.reported)"
+    orchestrator_kit: "guard-pre.ps1 (PreToolUse, timeout 60), log-io.ps1 backstop (PostToolUse, timeout 60), worker-registry.ps1 (SubagentStart and SubagentStop), subagent-context-watch.ps1 (PostToolUse), orchestrate-inject.ps1 (UserPromptSubmit); per chat files orchestrate.yaml, active-agents.json, hook-events.jsonl, agent-context/, agents/ (DEC-133)"
     SessionStart: [.claude/hooks/caveman-activate.ps1]
   global:
     location: C:\Users\DELL\.claude\settings.json
@@ -682,6 +874,4 @@ external:
   "C:\\Users\\DELL\\.claude\\":                { purpose: "active global Claude Code config, settings.json, credentials" }
   "C:\\Users\\DELL\\.claude\\projects\\E--Workspace\\memory\\": { purpose: "persistent memory, MEMORY.md index" }
   "E:\\.claude\\SOUL.md, IDENTITY.md, USER.md": { purpose: global identity files; the only global files read here }
-  "E:\\Reference\\gtm-repos\\":               { purpose: full clones of studied repos }
-  "E:\\Obsidian\\":                            { rule: "never read, no exceptions" }
   "C:\\Users\\DELL\\.claude\\skills\\terminal-desk\\": { purpose: "Terminal Desk mod (DEC-105), loads in every session: stats bar and /desk pane with the task checklist from the chat's state.yaml, decisions, open parked ideas, assumptions, left undone. Read only, never writes workspace files. Tests: claude plugin test <folder>. Remove: delete the folder" }

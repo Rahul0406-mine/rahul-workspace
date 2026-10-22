@@ -22,14 +22,14 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 LEADS = HERE / "leads.json"
 
-TITLES = ["GTM Engineer", "Founding GTM Engineer", "Head of GTM"]
+TITLES = ["GTM Engineer", "Founding GTM Engineer"]
 LI_LOCATIONS = ["United States", "European Union", "United Kingdom", "Canada", "Worldwide"]
 JOBSPY_LOCATIONS = [("United States", "usa"), ("United Kingdom", "uk"), ("Canada", "canada")]
 X_QUERIES = [  # GTM Engineer phrasing first, Founding GTM last (lower tier)
     '("GTM engineer" OR "go-to-market engineer") (hiring OR "we\'re hiring" OR "now hiring" OR "join us")',
     '"founding GTM engineer"',
     '("looking for a GTM engineer" OR "looking for a GTM" OR "need a GTM engineer")',
-    '("founding GTM" OR "head of GTM") (hiring OR "we\'re hiring" OR "now hiring")',
+    '"founding GTM" (hiring OR "we\'re hiring" OR "now hiring")',
     '"GTM engineer" (url:ashbyhq.com OR url:greenhouse.io OR url:lever.co)',  # posts that link a hiring page
     '"GTM engineer" ("DM me" OR "DMs open" OR "send me" OR "comment") -filter:replies',
     '("first GTM hire" OR "first GTM engineer" OR "founding GTM engineer") lang:en -filter:replies',
@@ -42,8 +42,10 @@ LI_POST_QUERIES = [  # Exa, every run: LinkedIn hiring posts, which opencli cann
 MIN_RELEVANT = 5  # fewer relevant items than this from an opencli site triggers the Exa fallback
 
 GTM = re.compile(r"\bgtm\b|go[- ]to[- ]market", re.I)
-ROLE = re.compile(r"(forward[- ]deployed gtm engineer|founding gtm engineer|founding gtm|head of gtm|"
-                  r"lead gtm engineer|senior gtm engineer|gtm engineer(ing)?|go[- ]to[- ]market engineer|gtm lead)", re.I)
+# Decision 122: only GTM Engineer and Founding GTM Engineer titles; senior, lead, manager and the like are out.
+ROLE = re.compile(r"(founding\s+)?(gtm engineer(ing)?|go[- ]to[- ]market engineer(ing)?)", re.I)
+BAD_BEFORE = re.compile(r"\b(senior|sr\.?|lead|staff|principal|head of|forward[- ]deployed|manager|director|intern|vp)[\s,:/(-]*$", re.I)
+BAD_AFTER = re.compile(r"[\s,:/)-]*(senior|sr\b|lead|staff|principal|head of|forward[- ]deployed|manager|director|intern|vp)\b", re.I)
 # First-person hiring language only; commentary like "founders are hiring GTM engineers" must not match.
 HIRING = re.compile(r"we'?re hiring|we are hiring|now hiring|i'?m hiring|is hiring|#hiring|hiring:|"
                     r"\bhiring (our|for)\b|priority hire|first hire|join (us|our team)|open role|"
@@ -221,15 +223,24 @@ def requirements(text):
     return chunk[:400] + ("..." if len(chunk) > 400 else "") if chunk else NM
 
 
+def title_ok(text):
+    """The accepted title found in text, or None when none is there or each one carries a rejected word."""
+    for m in ROLE.finditer(text or ""):
+        if not BAD_BEFORE.search(text[:m.start()]) and not BAD_AFTER.match(text, m.end()):
+            return m.group(0)
+    return None
+
+
 def classify(row):
     """Return a lead dict, or None to drop."""
     text = row.get("text", "").replace("’", "'").replace("‘", "'")  # curly apostrophes break "we're hiring"
     if row["kind"] == "job":
         if not GTM.search(row.get("title", "")): return None
+        if title_ok(row.get("title", "")) is None: return None
         lead_type, role = "job posting", row["title"]
     else:
         if not GTM.search(text): return None
-        m = ROLE.search(text)
+        m = title_ok(text)
         if text.lstrip().startswith("@"):
             return None  # a reply in someone else's thread, not a post
         if HIRING.search(text) and m:
@@ -238,7 +249,7 @@ def classify(row):
             lead_type = "warm signal (not hiring)"
         else:
             return None  # opinion or commentary about GTM, no role
-        role = m.group(0) if m else NM
+        role = m or NM
     tag = remote_tag(row)
     loc = row.get("location") or NM
     india = bool(INDIA.search(loc)) or (row["kind"] != "job" and bool(INDIA.search(text)) and tag != "remote")

@@ -1,0 +1,41 @@
+# Brief for phase 2 step 12, job 12a: close the two step 5 gaps parked as PARK-052 before the full test suite.
+step_id: 12a-permission-and-map-gaps
+task: harness-v2
+role: executor
+goal: Close the two gaps left in permission-words.ps1 and close-check.ps1 (a stray double quote can let a quoted permission word through; the workspace map check accepts a file name found under another folder), each with tests, so step 12 starts from a clean base.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. permission-words.ps1 (UserPromptSubmit) grants a permission for one reply when Rahul's prompt holds a permission word such as "place them"; text in code blocks, quoted lines and double quotes must never grant. close-check.ps1 (Stop) warns at the next prompt when files written this reply are not named in workspace.yaml.
+
+  Gap 1, Remove-QuotedText in Building/harness-v2/build/.claude/hooks/permission-words.ps1 (lines 41 to 54). The regex removes text between any two double quotes across the whole prompt, so a stray quote (an inch mark, 5") pairs with a quote on a later line and the real quoted words after it survive: 'screen is 15" wide' then a later line 'he said "place them" yesterday' leaves place them in the text. Fix: work per line. On each kept line, count the double quotes (straight and curly). When the count is two or more, remove everything from the first quote to the last quote on that line. When the count is odd, also remove from the last quote to the end of the line. Removing more is the safe direction (grants less). Tests in Building/harness-v2/tests/test-permission-words.ps1: stray-inch-mark-then-quoted-word-does-not-grant (the example above); quoted-word-with-odd-quote-count-does-not-grant ('he wrote "place them and left'); plain-place-them-after-quoted-text-on-another-line-grants ('the "draft" is fine' then a next line 'place them'); keep every existing case passing.
+
+  Gap 2, the workspace map check in Building/harness-v2/build/.claude/hooks/close-check.ps1 (lines 197 to 218). The nested fallback accepts a file when the folder key and the file key both appear anywhere in workspace.yaml, so scripts/new.ps1 counts as mapped when scripts/: and some other folder's new.ps1: exist, and chat-lib.ps1: also matches lib.ps1:. Fix: accept the nested form only when a line, after trimming leading spaces, starts with the folder key (folder path, a slash, a colon), and inside that folder's block (the following lines indented deeper than the folder key line, up to the first line indented the same or less) a line, after trimming leading spaces, starts with the exact file name followed by a colon. Keep the full path match first, but match it as a whole path (not as part of a longer name, for example scripts/a.ps1 must not match scripts/a.ps1.bak). Tests in Building/harness-v2/tests/test-close-check.ps1: file-name-under-another-folder-warns; file-name-as-part-of-a-longer-name-warns (lib.ps1 against chat-lib.ps1:); file-in-its-own-folder-block-is-mapped; full-path-as-part-of-a-longer-path-warns; keep every existing case passing.
+
+  Run both test files and test-plan-approval.ps1 inside your own shell with & and fix until every case passes.
+read_first:
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1 lines 1 to 62
+  - Building/harness-v2/build/.claude/hooks/close-check.ps1 lines 1 to 30 and 190 to 220
+  - Building/harness-v2/tests/test-permission-words.ps1 lines 1 to 60 (helpers) and Grep "Remove-QuotedText\|double quote" for the quote cases
+  - Building/harness-v2/tests/test-close-check.ps1 lines 1 to 80 (helpers) and Grep "workspace.yaml" for the map cases
+match_style_of:
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1
+write_to:
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1
+  - Building/harness-v2/build/.claude/hooks/close-check.ps1
+  - Building/harness-v2/tests/test-permission-words.ps1
+  - Building/harness-v2/tests/test-close-check.ps1
+done: |
+  Both gaps fixed with the seven named tests; test-permission-words.ps1, test-close-check.ps1 and test-plan-approval.ps1 all pass; files plain ASCII; no em dashes; no abbreviations in new comments.
+progress_file: Building/harness-v2/progress/12a-permission-and-map-gaps.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and your progress file (test sandboxes live in $env:TEMP and are deleted at the end)
+  - Never write records, anything in chats/, .claude/ or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Never open a visible window - run scripts with & inside your shell; start any child process through System.Diagnostics.Process with CreateNoWindow
+  - Edit files with the Edit tool only
+  - No em dashes and no abbreviations in files or your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Write the progress file after each gap
+  - If a fix conflicts with another test or the design, stop, write the doubt in the progress file and return
+return: |
+  Each gap fixed or not, with file and line; test totals per file; open doubts. End with your progress.

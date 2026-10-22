@@ -1,0 +1,41 @@
+step_id: 04-backstop
+task: guard-timeout-fix
+role: executor
+goal: Catch a worker write that slipped past the guard because the guard hook stalled past its timeout, record it, tell the worker, and make sure the orchestrator hears about it.
+spec: |
+  1. Building/guard-timeout-fix/hooks/guard-lib.ps1, add two functions (guard-lib stays print free and stdin free):
+     - Get-WorkerBreachReason -In <parsed PostToolUse input>: for a call with agent_id, return the first reason from Get-WorkerGuardReason, then Get-RouteGuardReason, for the same tool_name and tool_input; else $null. It must not call Get-LaunchGuardReason or anything that writes state.
+     - Get-UnreportedBreaches -ChatDir <dir> -MarkReported: return the hook-events.jsonl rows with event breach that are not yet reported, and with -MarkReported record them as reported in <chat>/breaches.reported (store the count of breach rows already reported; one line). Two callers may race; use Use-AgentsMutex from chat-lib.ps1 around read and mark.
+  2. Building/guard-timeout-fix/hooks/log-io.ps1 (PostToolUse). Keep everything it does today. Then:
+     - Worker call (agent_id) with tool Write, Edit, MultiEdit, NotebookEdit, Bash or PowerShell: dot-source guard-lib.ps1, call Get-WorkerBreachReason. On a reason: add a hook-events.jsonl row via Add-HookEvent with hook log-io, event breach, agent_id, agent_type, tool, path (file tools) or description (shell; never the full command, it can carry secrets), reason. Print a PostToolUse hookSpecificOutput with additionalContext: "WORKSPACE BACKSTOP: this call broke a workspace rule and the guard did not stop it in time. <reason> Do not repeat it or try another way. Name this path in your final answer so the orchestrator can undo it."
+     - Main session call (no agent_id): if the chat folder has unreported breaches (Get-UnreportedBreaches -MarkReported), print a PostToolUse hookSpecificOutput with additionalContext: "WORKSPACE BACKSTOP: a worker broke a workspace rule and the guard did not stop it in time. Check and undo: " followed by one line per breach (agent_type, agent_id, tool, path or description, reason). Keep the main path cheap: when hook-events.jsonl does not exist or holds no breach row, exit without loading guard-lib.ps1.
+     - Add MultiEdit to the tools it logs as a change (same as Write and Edit).
+     - Update the header comment for the backstop and its 60 second timeout.
+  3. Building/guard-timeout-fix/hooks/route-log.ps1 (PostToolUse on Agent and Task, main session). Keep what it does today. Then, if the chat folder has unreported breaches, print the same main session backstop message as above (Get-UnreportedBreaches -MarkReported, so a breach is reported once, by whichever hook sees it first). If route-log already prints output today, combine into one JSON object; read it first.
+  4. Run tests/test-main-hooks.ps1 (log-io is covered there) and every guard test on both targets; all must still pass. Do a quick manual check with Invoke-Hook from tests/test-lib.ps1 in a sandbox: an executor Write into chats/ through log-io gives a breach row and the worker message; a following main session Read through log-io gives the main message once, and a second main Read gives nothing. Report what you saw. The full tests come in the next step.
+read_first:
+  - Building/guard-timeout-fix/hooks/log-io.ps1
+  - Building/guard-timeout-fix/hooks/route-log.ps1
+  - Building/guard-timeout-fix/hooks/guard-lib.ps1
+  - Building/guard-timeout-fix/hooks/chat-lib.ps1 (Add-HookEvent, Use-AgentsMutex, Get-ChatDir, Add-JsonLine, Test-Headless)
+  - Building/guard-timeout-fix/tests/test-lib.ps1 and test-main-hooks.ps1
+match_style_of: [Building/guard-timeout-fix/hooks/log-io.ps1, Building/guard-timeout-fix/hooks/guard-lib.ps1]
+write_to:
+  - Building/guard-timeout-fix/hooks/guard-lib.ps1
+  - Building/guard-timeout-fix/hooks/log-io.ps1
+  - Building/guard-timeout-fix/hooks/route-log.ps1
+done: |
+  All existing tests pass on both targets; the manual check shows a breach row, the worker message, the main message once and then nothing; log-io on a main session call with no breach rows does not load guard-lib.ps1.
+progress_file: Building/guard-timeout-fix/progress/04-backstop.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in chats/, or live paths; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If a shell command you write names a record file and a workspace hook blocks it, write the content with the Write tool instead
+  - Write your progress file after each numbered spec item, so a fresh worker can resume
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; test summary lines; what the manual check showed; anything not done and why; doubts.

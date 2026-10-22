@@ -1,0 +1,14 @@
+step_id: 17b-permission-words
+agent_type: executor
+status: done
+done_so_far:
+  - added the plan word and noun_markers to guardrails.json
+  - permission-words.ps1 ignores worker reports and notices, ignores noun use, and turns plan-pending into plan-approved on typed plan approved
+  - added eleven regression cases; ran all three test files
+files_written:
+  - Building/harness-v2/build/.claude/harness/guardrails.json (plan word, noun_markers)
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1 (notice stripping, noun check, typed plan approval, header)
+  - Building/harness-v2/tests/test-permission-words.ps1 (eleven new cases)
+next: []
+open_doubts: []
+updated: 2026-10-21

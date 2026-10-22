@@ -1,0 +1,33 @@
+# Brief for phase 2 step 3, part a: extract the design fields the master brief asks for.
+step_id: 03a-master-brief-design-fields
+task: harness-v2
+role: reader
+goal: Give the executors who write the three phase 2 design files the exact fields, sections and rules the master brief requires, so nothing in the design is invented.
+spec: |
+  1. Read E:/Workspace/conversations/2026-10-17-conversations-4/2026-10-17 23-34-26-Workspace_Restructure_Overview.md lines 2448 to 2662 only (use offset 2448, limit 215). This is the master brief, phases 1 and 2.
+  2. Extract, quoting the brief's own words where short, and citing the line number for each item:
+     a. Phase 2 deliverables: every output the brief asks phase 2 to produce, by name.
+     b. Architecture document: every section or topic the brief says the harness architecture must cover (for example layers, task lifecycle, gate transitions, failure model, limits). List each with its line.
+     c. Guardrail or enforcement matrix: every column or field the brief requires per rule.
+     d. File specification: every field the brief requires per file (the plan says twelve; list them all, count them, and say if the count is not twelve), and the allowed dispositions (retain, revise, merge, retire, create, or whatever the brief names).
+     e. Design rules the brief sets for phase 2: for example one authoritative definition per rule, fail closed behavior, what must be tested, what must be reviewed before build, what counts as evidence.
+     f. Any phase 1 field that phase 2 must carry forward (only if the brief says so).
+     g. Anything the brief says phase 2 must NOT do.
+  3. Do not summarize the rest of the conversation. Do not read other lines.
+read_first:
+  - E:/Workspace/conversations/2026-10-17-conversations-4/2026-10-17 23-34-26-Workspace_Restructure_Overview.md (lines 2448 to 2662)
+match_style_of:
+  - Building/workspace-restructure-plan/master-brief-report-items.yaml
+write_to: []
+done: |
+  One YAML block with keys deliverables, architecture_sections, matrix_fields, file_spec_fields (with count), dispositions, design_rules, carry_forward, must_not; every item has a line number; nothing included that is not in those lines.
+progress_file:
+resume_from:
+limits:
+  - Read only; write nothing
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the lines do not contain a phase 2 section, say so and stop; do not guess
+return: |
+  The YAML block inside one fenced yaml code block, then one line naming anything asked for that the lines do not contain. End with your progress (done or where you stopped).

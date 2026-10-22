@@ -1,0 +1,58 @@
+# Reading notes: ChatGPT conversation "Review Jev Workspace Setup" (2026-10-17 10:21)
+# Source: conversations/2026-10-17-conversations/2026-10-17 10-21-27-Review_Jev_Workspace_Setup.md (3078 lines)
+# Read 2026-10-18: every Rahul turn in full; ChatGPT turns by heading, with the design, decision and recommendation sections in full
+# (lines 336 to 825, 2106 to 2121, 3045 to 3078). The repository maps (lines 830 to 3044) were read by heading only: they describe
+# jev-for-all, which is already installed and running in the shadow trial.
+# Earlier critique of this same conversation: chats/2026-10-17-2d94f715/ (query, no files changed).
+
+rahul_asked:
+  - Review the Jev build in the workspace and whether the workspace knows the two repositories (jev-for-all, Foreman) and their roles
+  - Claude was hesitant to judge the two repositories as worth installing and testing; Rahul felt that understated them
+  - Claude writes Python on the fly to query Jev; Rahul wants fixed query templates and one JSON or TOML registry of every tool, file and use case, edited in one place when files change
+  - Ask questions first, no verdicts, then give thoughts
+  - Later - study each repository in a horizontal hierarchy (top observing layer, middle tools and files, bottom picking) and a vertical division (one responsibility per section, files per section, overlaps), with complex block diagrams
+  - Later - classify files by how information is used - observe (templates), retrieve (SOPs and docs), analyze (outputs made from the first two)
+
+rahul_intended_workflow:
+  - First message - Jev receives it, picks the start files (CLAUDE.md, HANDOFF.md) and rules
+  - Jev searches the workspace for files, folders or pointers that match the task and hands them to Claude with the task, so Claude spends no tokens searching
+  - Harder task (Eric's cold email methods for one company) - Jev pulls every file mentioning Eric, the methods inside them, the company research skill, ICP files and a copywriting agent, then Claude analyzes and comes back with questions
+  - Goal stated by Rahul - keep it simple; the only reason Jev is in the workspace is so Claude does not spend tokens on what does not need an LLM
+  - When a plan is set it goes to Jev and a checklist tracks built and not built
+  - Jev returns a bundle with file name, path and a "when to use" line taken from the registry
+  - New files are registered with Jev when Rahul places them from Building/
+
+answers_rahul_gave:
+  - Candidate pool - Jev picks directly from the whole registry, no search filter first
+  - Primitives - test several Choice, Noul and Score combinations per case; no single default during testing
+  - No "none" option until results show it works; "100% confidence" before using none
+  - Misses - log every retrieval miss and improve descriptions after review; Rahul calls this SEO for Jev
+  - Foreman - judge only on its current capabilities, never against features it does not share
+  - Registry scope - undecided; test both the full workspace registry and a curated resource registry
+  - Jev observes for a few days first; only then decide if it takes over the decision layer that needs no LLM tokens
+  - Next step chosen - study both repositories first (phase 1), then build real job hunt and content resources
+
+chatgpt_main_points:
+  - Jev cannot read a folder and know every file; a surrounding program must hand it the candidates. Candidate discovery and candidate judgment are separate steps
+  - Selection confidence, retrieval completeness and task sufficiency are three different measures; a confident answer does not prove the other two
+  - Jev-for-all's own evaluation shows Choice falls to chance-level top three at 31 to 60 options, so selecting from a whole registry is unlikely to work at workspace size
+  - Foreman says itself it does not choose files or tools for the worker; it supervises evidence and progress
+  - Metrics for any Jev context test - recall of needed files, bundle precision, context sufficiency, misses, unneeded files, latency and cost; labelled tasks needed first
+  - Four phases - understand both repositories, build real workspace resources, design pipelines, build the Jev evaluation
+  - Rule - build real capabilities first; add an agent, tool or skill only when the work needs it
+  - Lessons carried forward - explicit input state per decision; separate missing evidence, uncertain answer and transport failure; explicit fallbacks; abstention has its own meaning; a module existing is not proof it is wired; logs are not proof a choice was right
+
+status_today:
+  - Both repositories installed and running in shadow mode since 2026-10-18 (DEC-120, DEC-125); questions about installation and roles are settled
+  - Jev only observes (DEC-121); the takeover of the decision layer waits on the trial review
+  - The registry and query templates do not exist. Closest pieces - workspace.yaml (map of every file), .claude/jev-map/ pointer files (jev-rules, switched off), archive/Building Archive/jev-prompt-router/catalog.json (catalog only, parked)
+  - Job hunt and content resources for Jev to pick from are still missing; this is the blocker ChatGPT and the 2026-10-17 critique both named
+  - Repository study (horizontal and vertical maps) was done in this conversation; nothing in it needs redoing
+
+claude_judgment:
+  - Rahul's real need is one registry that every router reads, edited in one place. That matches DEC-123 (workspace.yaml carries the responsibility map). The registry should be workspace.yaml plus a "when to use" line per entry, not a new file, so there is one source
+  - Whole-registry selection contradicts the evidence in jev-for-all's own tests. Keep Rahul's rule (no hidden filter) as a logged baseline, but plan a code-made shortlist as the second variant, and let the trial numbers decide
+  - The Eric example needs text search (code), not Jev. Code finds files that mention a name; Jev scores or picks among them. This is the cheapest win and needs no model
+  - Fixed query templates belong in a data file next to the registry; Claude never writes Jev queries by hand. That is a harness item, not a Jev research item
+  - Do not build the Jev evaluation until real job hunt and content resources exist; the restructure should create them early
+  - The horizontal and vertical method Rahul asked for is useful for our own workspace map too (layers of the harness, responsibilities across them); reuse it in the baseline audit instead of inventing a format

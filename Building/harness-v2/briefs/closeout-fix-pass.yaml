@@ -1,0 +1,40 @@
+# Brief for the harness closeout fix pass: the one fix pass after the joint review of the place script job and the worker folder and registry job (decision 143).
+step_id: closeout-fix-pass
+task: harness-v2
+role: executor
+goal: Close the review defects before placing, because the place script exists to prevent a guard lockout and the registry must never drop a running worker (decision 146, one executor per chat).
+spec: |
+  Place script (Building/harness-v2/build/scripts/place-harness.ps1, tests/test-place-harness.ps1, place-round-2.json):
+  1. place-round-2.json: remove the guardrails.json entry (it would undo the live pause of decision 145; the orchestrator merges launch_limits.pending_drop_seconds by hand); add {from: tests/test-worker-registry.ps1, to: tests/test-worker-registry.ps1}.
+  2. Rename only on an in-use error on the target (IOException on the target), not on any error. After a failed second copy or a hash mismatch, rename any bad new copy to .failed-new and move .locked-old back to the target name; never delete anything.
+  3. Backups never overwritten: when backup/<stamp> exists add a number; no -Force on backup copies; name the results file the same way.
+  4. Build the backup path from the cleaned target relative to the root, and check it stays under the backup folder.
+  5. Wrap the hash step in try; a throw gives status failed, not a stopped run.
+  6. Stop at the first library failure (do not place the other libraries after one fails).
+  7. Test: read the newest place-results file, not the first by name. Add tests for points 2, 3, 5 and 6.
+  Registry (Building/harness-v2/build/.claude/hooks/chat-lib.ps1 Test-TranscriptFinished, tests/test-worker-registry.ps1):
+  8. stop_reason end_turn: finished after 30 seconds quiet, as now. tool_use anywhere in the content: kept. stop_reason null: finished only when the content holds a text block, no tool_use, is not thinking only, and the file has been quiet for 5 minutes. Add tests: a thinking-only line 40 seconds old is kept; a null text line 40 seconds old is kept; the same line 6 minutes old is left out.
+  Run from E:\Workspace: test-place-harness.ps1, test-worker-registry.ps1, test-guard-rules.ps1; report function cases and timing cases apart.
+read_first:
+  - Building/harness-v2/briefs/17l-place-script.yaml
+  - Building/harness-v2/briefs/17i-worker-folder-and-registry.yaml
+  - "Building/harness-v2/build/scripts/place-harness.ps1 (lines 38, 64, 69, 106 to 165)"
+  - "Building/harness-v2/build/.claude/hooks/chat-lib.ps1 (lines 390 to 425)"
+write_to:
+  - Building/harness-v2/build/scripts/place-harness.ps1
+  - Building/harness-v2/tests/test-place-harness.ps1
+  - Building/harness-v2/place-round-2.json
+  - Building/harness-v2/build/.claude/hooks/chat-lib.ps1
+  - Building/harness-v2/tests/test-worker-registry.ps1
+done: |
+  All named suites pass; the orchestrator rechecks only points 1 to 8; plain ASCII, no em dashes, no job codes in prose.
+progress_file: Building/harness-v2/progress/closeout-fix-pass.yaml
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in chats/, or live paths; never run git; never run the place script against E:\Workspace
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+parked_from_review:
+  - "With the 20 second pending drop age, a launch whose permission prompt waits more than 20 seconds could let a second executor through in the same message; narrow, park"
+after_fix: "Orchestrator places guard-lib.ps1, chat-lib.ps1, scripts/place-harness.ps1, tests (test-guard-rules, test-worker-registry, test-place-harness, run-all), merges pending_drop_seconds 20 into the live guardrails.json, then runs the live suite once alone from tests/"

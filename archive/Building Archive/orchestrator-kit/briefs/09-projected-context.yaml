@@ -1,0 +1,51 @@
+step_id: 09-projected-context
+task: orchestrator-kit
+role: executor
+goal: Make the worker context cap hold when a worker runs several reads at once, by blocking on projected context (last known size plus what pending tool calls will add), not only on the last reply's size.
+spec: |
+  Defect found in dry run 1: a reader issued six Read calls in one reply. Every PreToolUse check saw the small context of the
+  previous reply, so all six passed; the reader reached 95K against a 40K block. Hooks only act on tool calls, so the hook must
+  estimate what each call will add before it runs.
+  Change E:/Workspace/Building/orchestrator-kit/hooks/subagent-context-watch.ps1 (keep the fast exit for calls with no agent_id):
+  1. Per worker state file <chat folder>/agent-context/<agent_id>.json: {base, pending, calls: {tool_use_id: estimate}}.
+     Read and write it inside Use-AgentsMutex (chat-lib). With no chat folder, use a folder agent-context under $env:TEMP.
+  2. On every worker call: actual = Get-ContextTokens of the worker transcript. If actual > base: base = actual, pending = 0,
+     calls = {} (the new reply already contains earlier results).
+  3. PreToolUse: estimate this call in tokens:
+     Read: file size in bytes / 4 when the file exists (when tool_input has limit, use min(size, limit * 120 bytes)); 1500 when missing.
+     Grep, Glob: 1500. Bash, PowerShell: 2000. WebFetch, WebSearch: 6000. Write, Edit, MultiEdit: length of the content or
+     new_string / 4. Anything else: 1000.
+     projected = base + pending + estimate.
+     If projected >= worker_block_tokens and the call is not the allowed progress file write: exit 2 with the existing block message,
+     using projected in place of the current size and adding "This call would add about <e>K."
+     Otherwise: pending += estimate, calls[tool_use_id] = estimate, save, allow.
+  4. PostToolUse: actual_cost = length of the tool_response text (ConvertTo-Json -Compress of tool_response) / 4.
+     pending += actual_cost - calls[tool_use_id] (when known), remove that id, save. Warning: when base + pending >= warning and
+     below block, print the existing warning JSON with base + pending as the size.
+  5. Keep the old rule as well: if actual alone is at or above block, block (same as today).
+  Tests: update tests/test-worker-context-watch.ps1. Keep every existing case passing. Add: with block 40000 and a fake transcript at
+  10000, six PreToolUse Read calls in a row on six 40000-byte files (each about 10000 tokens), all before any PostToolUse:
+  the first three pass and the fourth is blocked (10000 + 3 * 10000 = 40000 reaches the block); a new assistant line in the transcript with
+  a larger usage resets pending; PostToolUse corrects pending by the real response size; the state file is written under
+  agent-context/ in the chat folder; two parallel PreToolUse calls launched at the same time both count (mutex).
+read_first:
+  - E:/Workspace/Building/orchestrator-kit/hooks/subagent-context-watch.ps1
+  - E:/Workspace/Building/orchestrator-kit/hooks/chat-lib.ps1 (Use-AgentsMutex, Get-ContextTokens, Get-WorkerTranscriptPath, Get-OrchestrateConfig)
+  - E:/Workspace/Building/orchestrator-kit/tests/test-worker-context-watch.ps1 and tests/test-lib.ps1
+match_style_of: [E:/Workspace/Building/orchestrator-kit/hooks/subagent-context-watch.ps1]
+write_to:
+  - E:/Workspace/Building/orchestrator-kit/hooks/subagent-context-watch.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-worker-context-watch.ps1
+done: |
+  - The hook parses; tests/test-worker-context-watch.ps1 prints 0 FAIL with the new cases; every other test file in tests/ prints 0 FAIL.
+  - The timing line for main session calls stays about where it was (fast exit kept).
+progress_file: E:/Workspace/Building/orchestrator-kit/progress/09-projected-context.yaml
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in E:/Workspace/chats/, or live paths (nothing under E:/Workspace/.claude/); never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file you write
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; test output (counts, timing); anything not done and why; doubts.

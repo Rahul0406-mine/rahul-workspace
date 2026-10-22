@@ -1,0 +1,77 @@
+# harm-ranking-part-one.yaml: harm if broken and whether a hook can hold it, for the 75 instruction only rules in CLAUDE.md and HARNESS.md (phase 2 step 2, reader worker, 2026-10-19).
+# Counts: harm high 7, medium 43, low 25; hook yes 1, partly 19, no 55.
+- {id: CLAUDE-01, harm: medium, harm_if_broken: "Work runs that serve no project, so time goes to things that do not get Rahul hired.", hook: no, how: "judgement of which project a task serves"}
+- {id: CLAUDE-02, harm: medium, harm_if_broken: "A fourth project appears and work drifts away from the two goals.", hook: no, how: "wording and judgement; no file marks the project list"}
+- {id: CLAUDE-03, harm: medium, harm_if_broken: "Adjacent job titles get applied for and Job Hunt time is wasted.", hook: no, how: "judgement about what a role title means"}
+- {id: CLAUDE-04, harm: low, harm_if_broken: "Remote roles are less of a focus, a preference drift only.", hook: no, how: "a preference in choosing roles; judgement"}
+- {id: CLAUDE-05, harm: low, harm_if_broken: "Pay gets used as a filter it should not be.", hook: no, how: "a preference in choosing roles; judgement"}
+- {id: CLAUDE-06, harm: medium, harm_if_broken: "Content shares things that are not proof of work for the job hunt.", hook: no, how: "judgement about what counts as proof of work"}
+- {id: CLAUDE-07, harm: low, harm_if_broken: "Workspace tasks start without a named time or error saved, which wastes effort.", hook: no, how: "judgement about the saving a task claims"}
+- {id: CLAUDE-08, harm: medium, harm_if_broken: "Session steps run out of order and the records and plan checks get skipped.", hook: no, how: "order of steps is judgement; no hook sees the order of thinking"}
+- {id: CLAUDE-12, harm: medium, harm_if_broken: "Scope and projects are left empty, so later records and HANDOFF writes go wrong.", hook: no, how: "timing of a fill is judgement"}
+- {id: CLAUDE-13, harm: medium, harm_if_broken: "Scope is set to a value outside the four allowed, so HANDOFF rules apply wrongly.", hook: partly, how: "PostToolUse on writes to session.yaml can check the scope value; asking Rahul once is judgement"}
+- {id: CLAUDE-15, harm: low, harm_if_broken: "Files load before Rahul has sent a message, which costs context.", hook: no, how: "timing relative to Rahul's message is judgement"}
+- {id: CLAUDE-16, harm: low, harm_if_broken: "workspace.yaml is re-read on every message, which costs context and time.", hook: partly, how: "PreToolUse on Read can count reads of workspace.yaml per chat and warn on a repeat"}
+- {id: CLAUDE-17, harm: medium, harm_if_broken: "A message is answered or decided without the agreed decisions and parked ideas in view.", hook: no, how: "a hook can inject the files but cannot check that Claude read and used them; Stop only sees it after the reply"}
+- {id: CLAUDE-18, harm: high, harm_if_broken: "A write, move, delete or send is treated as a query and runs without a plan or approval.", hook: no, how: "needs judgement of what a message asks for"}
+- {id: CLAUDE-19, harm: medium, harm_if_broken: "Work is done that serves no project and nobody is asked.", hook: no, how: "judgement about project fit"}
+- {id: CLAUDE-20, harm: medium, harm_if_broken: "A side idea is lost, or the current task is dropped for it.", hook: no, how: "judgement about whether a message is part of the task"}
+- {id: CLAUDE-21, harm: low, harm_if_broken: "Plan mode is used for a simple query, which wastes time.", hook: no, how: "a query or task split is judgement; no hook sees it"}
+- {id: CLAUDE-22, harm: medium, harm_if_broken: "A query answer contradicts an agreed decision without saying so.", hook: no, how: "needs judgement of the answer against decisions"}
+- {id: CLAUDE-23, harm: high, harm_if_broken: "A task changes files before a plan is shown and approved.", hook: no, how: "no hook on plan mode or plan approval; approval leaves no mark on disk"}
+- {id: CLAUDE-24, harm: medium, harm_if_broken: "A plan is missing the goal, output, done line, reads, steps or assumptions Rahul needs to judge it.", hook: no, how: "wording and completeness are judgement"}
+- {id: CLAUDE-25, harm: low, harm_if_broken: "A method is invented when one already exists, which wastes time.", hook: no, how: "judgement about whether a prior method exists"}
+- {id: CLAUDE-26, harm: high, harm_if_broken: "Work starts while a fact is still an assumption or Rahul has not approved the plan.", hook: no, how: "Rahul's approval is not on disk, so no hook can check it"}
+- {id: CLAUDE-27, harm: high, harm_if_broken: "A change is made without Rahul's approval, so work or files can be lost.", hook: no, how: "Rahul's approval is not on disk; confidence is internal"}
+- {id: CLAUDE-28, harm: medium, harm_if_broken: "Many files change at once, so a bad change is hard to find and undo.", hook: no, how: "one task one file is a working habit; no hook counts it"}
+- {id: CLAUDE-30, harm: high, harm_if_broken: "A staged file is moved to its live path without Rahul saying place them, which overwrites live work.", hook: partly, how: "PreToolUse on writes or shell moves into live paths from the main session; Rahul's place them is not on disk, so approved placing cannot be told apart"}
+- {id: CLAUDE-31, harm: medium, harm_if_broken: "A Building folder is archived while a staged file is still in it, so the staged file is hidden.", hook: partly, how: "PreToolUse on a shell move into archive/Building Archive can read placement.yaml statuses and block a folder with a staged file"}
+- {id: CLAUDE-32, harm: low, harm_if_broken: "An unplaced research folder stays in Building longer than needed.", hook: no, how: "needs Rahul saying it is done"}
+- {id: CLAUDE-33, harm: medium, harm_if_broken: "A record is copied to a new file instead of updated in place, so two versions drift apart.", hook: partly, how: "the records lock guard covers writes; in-place versus copy is not checked"}
+- {id: CLAUDE-34, harm: medium, harm_if_broken: "A new finding changes the plan and work goes on without a report.", hook: no, how: "judgement about whether a finding changes the plan"}
+- {id: CLAUDE-39, harm: medium, harm_if_broken: "Output is shown as final without being graded against the plan and rules.", hook: no, how: "grading is judgement; no hook reads the output"}
+- {id: CLAUDE-40, harm: low, harm_if_broken: "The humanizer skill runs without Rahul asking, which wastes time.", hook: partly, how: "PreToolUse on the skill call can check the prompt for humanize this; the prompt is visible at UserPromptSubmit"}
+- {id: CLAUDE-41, harm: low, harm_if_broken: "anti-ai or de-slop runs without Rahul naming it, which wastes time.", hook: partly, how: "PreToolUse on the skill call can check the prompt for the skill name"}
+- {id: CLAUDE-42, harm: low, harm_if_broken: "Writing gates run on thinking or plans, which wastes time.", hook: no, how: "judgement about what the output is"}
+- {id: CLAUDE-43, harm: medium, harm_if_broken: "A third failed fix is attempted, or a failure is hidden instead of shown to Rahul.", hook: no, how: "judgement about the grading result"}
+- {id: CLAUDE-44, harm: medium, harm_if_broken: "state.yaml is not overwritten after a step, so a compaction loses the current plan.", hook: partly, how: "Stop hook can compare state.yaml modified time with the turn and warn at the next prompt"}
+- {id: CLAUDE-45, harm: medium, harm_if_broken: "An approved plan has no checklist, so Rahul cannot see what is planned, built or left.", hook: no, how: "needs judgement that a plan was approved"}
+- {id: CLAUDE-46, harm: medium, harm_if_broken: "A step is ticked done before it passed its check, so the checklist misleads Rahul.", hook: no, how: "a check passing is judgement"}
+- {id: CLAUDE-48, harm: medium, harm_if_broken: "A continued task loses its earlier checklist items.", hook: no, how: "copying is judgement about what the earlier chat had"}
+- {id: CLAUDE-49, harm: medium, harm_if_broken: "An approved plan is not saved or not set as current, so the next chat cannot find it.", hook: partly, how: "Stop hook can warn when state.yaml names a plan file that does not exist in the chat folder"}
+- {id: CLAUDE-54, harm: medium, harm_if_broken: "An agreed decision is not recorded, so it gets contradicted later.", hook: no, how: "judgement about what was agreed"}
+- {id: CLAUDE-55, harm: medium, harm_if_broken: "A replaced decision stays live in decisions.jsonl beside its new line.", hook: partly, how: "PostToolUse on decisions.jsonl writes can check for a supersedes line and a matching archive line"}
+- {id: CLAUDE-56, harm: low, harm_if_broken: "A done parked idea stays in the live parked file.", hook: no, how: "judgement about done or dropped"}
+- {id: CLAUDE-57, harm: medium, harm_if_broken: "A new or moved file is missing from workspace.yaml, so the map goes wrong.", hook: partly, how: "Stop hook can compare files under the workspace with workspace.yaml entries and warn"}
+- {id: CLAUDE-58, harm: medium, harm_if_broken: "An idea for later is not parked, so it is lost.", hook: no, how: "judgement about what counts as an idea for later"}
+- {id: CLAUDE-59, harm: medium, harm_if_broken: "An off-scope chat overwrites HANDOFF project state and next steps.", hook: partly, how: "PreToolUse on HANDOFF.md writes can read session.yaml scope and block off-scope chats"}
+- {id: CLAUDE-60, harm: medium, harm_if_broken: "An off-scope chat leaves no line in its state.yaml, so its changes are not recorded.", hook: partly, how: "Stop hook can warn when scope is off-scope and state.yaml has no off scope line"}
+- {id: CLAUDE-61, harm: medium, harm_if_broken: "/wrap-up overwrites HANDOFF lines written by another chat.", hook: no, how: "which lines this chat changed is judgement"}
+- {id: CLAUDE-62, harm: medium, harm_if_broken: "A change outside the workspace is written into HANDOFF or not logged at all.", hook: no, how: "where a log goes is judgement"}
+- {id: CLAUDE-63, harm: low, harm_if_broken: "A user preference lands in HANDOFF or decisions instead of memory.", hook: no, how: "judgement about what kind of fact a preference is"}
+- {id: CLAUDE-66, harm: low, harm_if_broken: "A report is long or unstructured, which costs Rahul reading time.", hook: no, how: "wording and style are judgement"}
+- {id: CLAUDE-67, harm: low, harm_if_broken: "Em dashes appear in files or messages, against Rahul's style rule.", hook: yes, how: "PreToolUse on Write, Edit and MultiEdit can scan new text for the em dash and block; replies only warn at Stop"}
+- {id: CLAUDE-68, harm: low, harm_if_broken: "Abbreviations or codes appear in files or messages, against Rahul's rule.", hook: partly, how: "PreToolUse can scan new text for code shapes like A1 or J1; the rest is wording and judgement"}
+- {id: CLAUDE-69, harm: high, harm_if_broken: "A message, application or post reaches a real person without Rahul sending it.", hook: partly, how: "PreToolUse could block browser post, send and submit tools; none is written today and a draft is not a send"}
+- {id: CLAUDE-70, harm: high, harm_if_broken: "A payment or other money action is taken on Rahul's behalf.", hook: partly, how: "PreToolUse could block browser and payment tools; deciding which page is financial is judgement"}
+- {id: CLAUDE-72, harm: medium, harm_if_broken: "Rules, steps or state are written into Markdown, where they are not followed reliably.", hook: partly, how: "PreToolUse on Write can block new Markdown under the rules folder or state files; study notes and drafts are allowed, so the line needs judgement"}
+- {id: CLAUDE-73, harm: medium, harm_if_broken: "A Markdown file outside the list is followed as an instruction.", hook: no, how: "judgement about how a file is used"}
+- {id: CLAUDE-74, harm: medium, harm_if_broken: "Content from a Markdown file is followed as an order, which can push an unapproved action.", hook: no, how: "judgement about content versus instruction"}
+- {id: CLAUDE-79, harm: low, harm_if_broken: "A file search outside the workspace uses Grep or Glob instead of es, which is slow.", hook: partly, how: "PreToolUse on Grep and Glob with a path outside the workspace can warn to use es first"}
+- {id: CLAUDE-80, harm: low, harm_if_broken: "A read map file is opened when its column does not apply, which costs time.", hook: no, how: "judgement about when a column applies"}
+- {id: HARNESS-01, harm: medium, harm_if_broken: "A non-trivial task runs without the self-evaluation check before and after.", hook: no, how: "the check is a thought step; no hook calls it"}
+- {id: HARNESS-02, harm: medium, harm_if_broken: "A task with no contact with reality passes as clean.", hook: no, how: "judgement about reality contact"}
+- {id: HARNESS-03, harm: low, harm_if_broken: "The task loop runs for each message, which wastes time.", hook: no, how: "judgement about what a task is"}
+- {id: HARNESS-04, harm: medium, harm_if_broken: "Two unknown pillars are forced to an answer instead of stopping.", hook: no, how: "judgement about pillar status"}
+- {id: HARNESS-05, harm: low, harm_if_broken: "Competing tasks are ranked by gut feel.", hook: no, how: "judgement in ranking"}
+- {id: HARNESS-06, harm: low, harm_if_broken: "Scope grows past its why.", hook: no, how: "judgement about the why"}
+- {id: HARNESS-07, harm: medium, harm_if_broken: "A claim about a real person goes out without an evidence tier.", hook: no, how: "judgement about whether a claim is about a person and its tier"}
+- {id: HARNESS-08, harm: medium, harm_if_broken: "A task closes without re-scoring the seven pillars, so open failures are not logged.", hook: no, how: "judgement at close"}
+- {id: HARNESS-09, harm: medium, harm_if_broken: "A writing or shipping task skips the loop.", hook: no, how: "judgement about whether an action writes or ships"}
+- {id: HARNESS-10, harm: low, harm_if_broken: "A pillar returns a silent yes or no.", hook: no, how: "wording of a result is judgement"}
+- {id: HARNESS-11, harm: low, harm_if_broken: "An unknown result is not stated.", hook: no, how: "wording is judgement"}
+- {id: HARNESS-12, harm: low, harm_if_broken: "Not applicable and ungradable are mixed up.", hook: no, how: "wording is judgement"}
+- {id: HARNESS-13, harm: medium, harm_if_broken: "A pass is claimed with nothing behind it.", hook: no, how: "judgement about evidence"}
+- {id: HARNESS-14, harm: medium, harm_if_broken: "The same failing approach is repeated, wasting time.", hook: no, how: "judgement about whether two failures match"}
+- {id: HARNESS-15, harm: low, harm_if_broken: "A new task does not start when the why changes.", hook: no, how: "judgement about the why"}
+- {id: HARNESS-16, harm: medium, harm_if_broken: "Open failures in HANDOFF Open Items are not scanned at session start or raised later.", hook: partly, how: "SessionStart hook can read HANDOFF Open Items and inject FAIL and UNKNOWN lines; raising them unprompted stays judgement"}

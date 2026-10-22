@@ -1,0 +1,19 @@
+step_id: 05a-permission-words
+agent_type: executor
+status: done
+done_so_far:
+  - guardrails.json permission word section written
+  - chat-lib.ps1 permission helper section appended
+  - permission-words.ps1 written
+  - settings-change.yaml entry appended
+  - test-permission-words.ps1 written; 19 passed, 0 failed
+files_written:
+  - Building/harness-v2/build/.claude/harness/guardrails.json: permission_words section (six words, negation words)
+  - Building/harness-v2/build/.claude/hooks/chat-lib.ps1: appended Permission helpers section
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1: the UserPromptSubmit hook
+  - Building/harness-v2/settings-change.yaml: second entry for the hook
+  - Building/harness-v2/tests/test-permission-words.ps1: sandbox test
+next: []
+open_doubts:
+  - The hook removes a permission file left from an earlier reply at the start of each prompt (not in the spec).
+updated: 2026-10-20

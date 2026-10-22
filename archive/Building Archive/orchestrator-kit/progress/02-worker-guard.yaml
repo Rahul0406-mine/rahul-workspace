@@ -1,0 +1,14 @@
+step_id: 02-worker-guard
+agent_type: executor
+status: done
+done_so_far: Fix round done. worker-guard.ps1 now drops a real executor entry as stale when its worker transcript was not written for more than 20 minutes, or is missing and the entry started more than 2 minutes ago. Three test cases added. worker-guard test 20 PASS, 0 FAIL. test-chat-lib 20 PASS, 0 FAIL. Sandbox removed.
+files_written:
+  - E:/Workspace/Building/orchestrator-kit/hooks/worker-guard.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-lib.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-worker-guard.ps1
+next: nothing
+open_doubts:
+  - For a shell command that writes a record name, I copied the records-guard exemption for paths under Building, archive, scratchpad or Temp. Paths under chats/ are always denied.
+  - The pending entry id uses tool_use_id from the hook input; if absent a random id is used.
+  - The stale check needs transcript_path in the launch hook input (the main session's PreToolUse for Agent). If it is absent, real executor entries are kept and only the 6 hour limit applies.
+updated: 2026-10-18

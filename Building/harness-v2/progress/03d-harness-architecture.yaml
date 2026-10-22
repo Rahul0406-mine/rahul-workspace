@@ -1,0 +1,14 @@
+step_id: 03d-harness-architecture
+agent_type: executor
+status: done
+done_so_far:
+  - Read the brief, master brief fields, plan, matrix, file spec header and doubts, permission mode, gate files
+  - Wrote the eleven section document
+files_written:
+  - path: Building/harness-v2/design/harness-architecture.md
+    note: architecture document for Rahul, eleven sections, nine decisions
+next: []
+open_doubts:
+  - The matrix and file spec name guardrails.yaml; decision b would rename it to json
+  - Voice spelling list not given in design files, so none quoted
+updated: 2026-10-19

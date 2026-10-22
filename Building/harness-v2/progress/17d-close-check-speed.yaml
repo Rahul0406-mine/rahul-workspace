@@ -1,0 +1,13 @@
+step_id: 17d-close-check-speed
+agent_type: executor
+status: done
+done_so_far:
+  - added Read-TranscriptTail to close-check.ps1 and used it instead of Get-Content -Tail
+  - added four test cases (two timing, over the byte limit, missing transcript path); ran the test file, 51 passed, 0 failed
+  - timing: 9.8 megabyte transcript 836 ms, 3.5 megabyte transcript 765 ms
+files_written:
+  - Building/harness-v2/build/.claude/hooks/close-check.ps1 (Read-TranscriptTail added, line 39 uses it)
+  - Building/harness-v2/tests/test-close-check.ps1 (four new cases)
+next: []
+open_doubts: []
+updated: 2026-10-21

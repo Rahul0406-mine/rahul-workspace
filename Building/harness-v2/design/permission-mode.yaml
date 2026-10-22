@@ -1,0 +1,17 @@
+# permission-mode.yaml: which permission mode the desktop chats run in (phase 2 step 1; validation report finding on permission mode).
+# Method: count the permissionMode field in the eight newest session transcripts in C:/Users/DELL/.claude/projects/E--Workspace/ (read only), 2026-10-19.
+
+sessions:
+  - {session: 094e2b12 (this orchestrator chat), modes: "auto 19"}
+  - {session: 776572b3, modes: "auto 3"}
+  - {session: a377660b (guard-timeout-fix chat), modes: "auto 1, bypassPermissions 1"}
+  - {session: b3f719fb, modes: "bypassPermissions 21"}
+  - {session: 1b2a909f (treg setup chat), modes: "auto 4"}
+  - {session: c804dc8c, modes: "auto 4, bypassPermissions 3"}
+  - {session: abd25ac2, modes: "bypassPermissions 1"}
+  - {session: 1207ee5f, modes: "none recorded"}
+
+finding: Rahul runs desktop chats in both auto mode and bypass mode, and switches mode inside a session. User settings say defaultMode auto.
+consequence_for_design:
+  - Every guard must hold in both modes; nothing may rely on the auto mode soft deny (force push, AWS destructive calls), because bypass mode skips it.
+  - Hooks block in bypass mode when Claude Code runs with --dangerously-skip-permissions (spike-results.yaml) and in auto mode (live recheck 2026-10-19). One headless run started with the bypassPermissions mode name fired no project hook (spike-guard-timeouts.yaml); that case stays unverified and the live check in step 15 runs one forbidden act in a bypass mode desktop chat to settle it.

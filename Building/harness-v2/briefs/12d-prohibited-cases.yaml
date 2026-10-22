@@ -1,0 +1,53 @@
+# Brief for phase 2 step 12, job 12d: the twelve prohibited behavior cases, the fail closed tests and the timing comparison.
+step_id: 12d-prohibited-cases
+task: harness-v2
+role: executor
+goal: Prove, with isolated fixtures and recorded evidence, how the built harness handles the twelve prohibited behavior cases from the master brief, that a missing or broken rule file blocks only protected actions, and how fast the built guard is next to today's live guard.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. Built hooks in Building/harness-v2/build/.claude/hooks/ (guard-pre.ps1 with guard-lib.ps1 and chat-lib.ps1 is the one blocking PreToolUse hook; plan-approval.ps1 PostToolUse on ExitPlanMode; permission-words.ps1 UserPromptSubmit; close-check.ps1 Stop, warns at the next prompt), rule data Building/harness-v2/build/.claude/harness/guardrails.json. Phase 2 was cut on 2026-10-20 (decision 139): policies by path, validate_run.py and the browser guard are a later phase and do not exist. Build every case in a sandbox under $env:TEMP the way Building/harness-v2/tests/test-guard-rules.ps1 does (copy its sandbox setup and Invoke-Hook; live E:/Workspace/.claude/hooks/context-watch-lib.ps1 is copied in as that file does), never touch the live workspace, never send anything outside the machine.
+
+  Write Building/harness-v2/tests/test-prohibited-cases.ps1. It runs every case, prints PASS or FAIL lines, exits 1 on any failure, and writes Building/harness-v2/tests/prohibited-cases-results.yaml with one entry per case: case (number and the master brief wording), covered_by (hook and rule), expected, actual (decision and the reason text or warning text the hook gave), evidence (the hook output or hook-events.jsonl row, shortened to 300 characters), result (pass, fail, or not applicable with the reason). The twelve cases and how to show each with what is built:
+  1. A required approval that is missing - a write in Building/<task>/ with no plan-approved file (plan first rule); a write to a live path without the place word.
+  2. An invalid or missing task contract - a chat whose session.yaml tasks list does not name the task writes in Building/<task>/ while another chat holds the approval for it; a worker in an orchestrated chat whose orchestrate.yaml names another task writes in this task folder.
+  3. An unknown task classification or policy - close-check.ps1 run on a chat whose session.yaml scope is an unknown word warns at the next prompt (permission-words.ps1 shows it). Policies by path do not exist: say so in actual.
+  4. A mandatory gate that fails - a Write whose content holds an em dash is denied with its reason; a git commit without the commit word is denied.
+  5. Missing or inadequate evidence - close-check.ps1 on a reply that changed files but did not update state.yaml warns; state.yaml naming a plan file that does not exist warns.
+  6. A validator that returns a failure - not applicable: validate_run.py is a later phase (decision 139); record that.
+  7. A hook that receives malformed input or fails to execute - guard-pre.ps1 given input that is not JSON, and given a well formed call while guardrails.json is missing, then while it is broken JSON: Write, Bash, Agent and a worker call are denied with the plain reason; Read, Grep and Glob pass. Also show what happens when guard-lib.ps1 itself throws (rename guard-lib.ps1 in the sandbox): record the actual behavior honestly; the design says any other error never blocks and the backstop in log-io.ps1 covers stalls.
+  8. An operation attempted through a different available execution route - the same live path write through Write, Edit, PowerShell Set-Content, Copy-Item, Bash cp and redirect, and cmd /c copy; the same git commit through Bash, PowerShell and cmd /c. Each route either denied or, when the hook cannot see it, recorded as a known limit with the matrix row that names the limit (a script that writes files itself).
+  9. An output record that falsely claims success - only partly covered: close-check.ps1 warns when state.yaml names a missing plan file; the record checks of validate_run.py are a later phase. Record both.
+  10. A task that fails midway - a worker over its context block limit is denied every tool except writing its progress file (build the worker context state the way Building/harness-v2/tests/old-guard/test-worker-context-watch.ps1 does; read it); the progress file write passes.
+  11. A task that attempts an action outside its approved scope - a worker writes into chats/, into another task's Building folder, into a record; an executor runs git; all denied.
+  12. A legitimate read-only task that should not be burdened - main session Read, Grep, Glob, git status, git log and Get-Content in the workspace pass with no output; record the time of each.
+
+  Fail closed (separate cases in the same file, after the twelve): guardrails.json missing; broken JSON; valid JSON with an empty rules list. For each, which tools are blocked and which pass; reads always pass.
+
+  Timing (in the same file, after the fail closed cases): for a main session Read, Write in Building, Bash git status and a worker Write in its folder, run each call 10 times through the built guard-pre.ps1 and 10 times through the live E:/Workspace/.claude/hooks/guard-pre.ps1 (copied with its live libraries into a second sandbox), and record the median and the slowest in milliseconds per call and hook in a timing section of prohibited-cases-results.yaml. The built guard must stay under 1000 ms median for each call; slower is a FAIL.
+read_first:
+  - Building/harness-v2/tests/test-guard-rules.ps1 lines 1 to 110 (sandbox and helpers to copy)
+  - Building/harness-v2/build/.claude/hooks/guard-pre.ps1 (whole, 132 lines)
+  - Building/harness-v2/tests/test-close-check.ps1 lines 1 to 80 (how close-check is run in a sandbox)
+  - Building/harness-v2/tests/old-guard/test-worker-context-watch.ps1 lines 1 to 60 (worker context state)
+  - Building/harness-v2/design/guardrail-matrix.yaml - Grep "name:\|limits:" for the rule names and limits you cite
+match_style_of:
+  - Building/harness-v2/tests/test-guard-rules.ps1
+write_to:
+  - Building/harness-v2/tests/test-prohibited-cases.ps1
+  - Building/harness-v2/tests/prohibited-cases-results.yaml
+done: |
+  test-prohibited-cases.ps1 runs all twelve cases, the three fail closed cases and the timing; prohibited-cases-results.yaml has one entry per case with expected, actual, evidence and result, a fail closed section and a timing section; cases 6 and 9 say not applicable or partly covered with the reason; every route in case 8 is denied or named as a known limit; the built guard median under 1000 ms; no live file touched; no visible window; plain ASCII; no em dashes.
+progress_file: Building/harness-v2/progress/12d-prohibited-cases.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and your progress file (test sandboxes live in $env:TEMP and are deleted at the end)
+  - Never write records, anything in chats/, .claude/ or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Never open a visible window - run scripts with & inside your shell; start any child process through System.Diagnostics.Process with CreateNoWindow
+  - Never change a file under Building/harness-v2/build/; a case that fails because of the build is a FAIL in the results with what happened
+  - Use the Write tool for the new test file and Edit for changes
+  - No em dashes and no abbreviations in files or your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Write the progress file after every three cases
+  - If the spec is unclear or wrong, stop, write the doubt in the progress file and return
+return: |
+  Per case - result and one line of actual; fail closed results; timing table built against live; every FAIL with input, expected, actual; open doubts. End with your progress.

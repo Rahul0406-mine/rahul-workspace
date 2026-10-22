@@ -1,0 +1,9 @@
+﻿step_id: 17i-worker-folder-and-registry
+status: done
+done_so_far:
+  - Worker folder rule, missed stop event check, refused launch message and drop age built
+  - New registry test file and new worker folder cases written; run-all lists the registry test
+  - Suites run: registry test 16 pass, guard rules 238 pass, prohibited cases 97 pass, no failures
+next: orchestrator review and placement
+open_doubts:
+  - A text-only assistant line with no stop_reason counts as finished after 30 quiet seconds, as the spec says

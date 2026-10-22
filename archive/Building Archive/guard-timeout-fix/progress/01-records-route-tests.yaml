@@ -1,0 +1,12 @@
+step_id: 01-records-route-tests
+agent_type: executor
+status: done
+done_so_far:
+  - Wrote the test script with records cases and route cases
+  - Ran it with the old target: 41 PASS, 0 FAIL
+  - Ran it with the combined target: prints the missing file line and exits 1
+files_written:
+  - Building/guard-timeout-fix/tests/test-records-route.ps1 (records and route guard tests, -Target old or combined)
+next: []
+open_doubts: []
+updated: 2026-10-19

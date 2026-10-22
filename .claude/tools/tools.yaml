@@ -12,13 +12,13 @@ rules:
     - Everything (voidtools) is installed and indexes every drive. To find a file, folder or program by name or path anywhere on the computer, run es first (see everything below); it answers in under a second where Get-ChildItem -Recurse or find takes minutes.
     - Web research order - exa, tavily, sgai, TinyFish, then WebSearch/WebFetch. Browser only when a live rendered page is required.
   setup:
-    - MCP servers go in .mcp.json; plain REST API keys go in .env. Both gitignored.
+    - MCP servers go in .mcp.json; plain REST API keys go in .env. Both gitignored. Exception - treg is registered at Claude Code user scope (see treg below).
     - A new MCP server works only after Claude Code restarts. Before a restart, verify the key by calling the provider's REST API with curl.
     - After a restart, confirm with ToolSearch "select:mcp__<server>__<tool>" before relying on it.
     - A 403 with a specific message means one more auth layer is missing (header, IP, referrer); read the message, do not retry blindly.
     - Never run a curl | sh or remote install script.
   python:
-    - Install and run job and research Python tools only in .venv-jobtools (.venv-jobtools\Scripts\python.exe -I). Never pip install into global Python.
+    - Install and run job and research Python tools only in .venv-jobtools (.venv-jobtools\Scripts\python.exe -I). Never pip install into global Python. Exception - the treg CLI lives in the user Python 3.12 install (see treg below).
   social_accounts:
     - Any call that reaches LinkedIn, X, Google or Reddit through opencli goes through Work/job-radar/gates.py (read-only whitelist, daily caps, random waits, 24h lockout on a block signal). Limits - Work/job-radar/README.md.
     - No tool may reach LinkedIn or X with Rahul's account outside gates.py, except staffspy under its own rules below.
@@ -77,6 +77,23 @@ tools:
     when: step-by-step reasoning on a hard problem
     invoke: ToolSearch "+sequential-thinking"
     auth: none
+    status: active
+
+  treg:
+    kind: mcp and cli
+    when: paid external or live data through one gateway (SEO and SERP, keyword volume, backlinks, social profiles, people and company enrichment, ad libraries, scraping, image, video and voice); search the catalog by task, read the price, then call
+    invoke: ToolSearch "+treg" (catalog_search, catalog_get, call, balance); CLI treg catalog search "<task>", treg balance
+    install: py -3.12 -m pip install --user --upgrade "tools-registry[proxy]"; scripts folder C:\Users\DELL\AppData\Roaming\Python\Python312\Scripts is on the user PATH
+    auth: team rahul-workspace token; CLI signed in with treg login --token (stored in the user .treg folder); MCP at Claude Code user scope with an Authorization Bearer header in the user .claude.json
+    skill: treg, in the user .claude skills folder (from https://treg.to/skill.md)
+    docs: https://treg.to/llms.txt
+    rules:
+      - Exception to the setup and python rules above, by Rahul's choice - global install and user-scope MCP so treg works in every project.
+      - Calls are billed against the team's prepaid balance. Catalog search, catalog get and balance are free; ask Rahul before any paid call and state its price.
+      - Run treg balance before a batch of paid calls.
+      - Every hit bills, repeats included; never repeat a paid call to check a result.
+    known_issues:
+      - claude mcp get treg hangs on its health check; check with ToolSearch "+treg" instead.
     status: active
 
   # Browser and CLI tools

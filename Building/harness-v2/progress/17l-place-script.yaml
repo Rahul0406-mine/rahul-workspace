@@ -1,0 +1,18 @@
+step_id: 17l-place-script
+agent_type: executor
+status: done
+done_so_far:
+  - Placement script built
+  - Test built and run, 10 passed, 0 failed
+  - Test added to run-all.ps1
+  - place-round-2.json written with 19 entries
+files_written:
+  - Building/harness-v2/build/scripts/place-harness.ps1 (the placement script)
+  - Building/harness-v2/tests/test-place-harness.ps1 (10 cases)
+  - Building/harness-v2/tests/run-all.ps1 (one name added to the file list)
+  - Building/harness-v2/place-round-2.json (manifest for this round)
+next: []
+open_doubts:
+  - A file held with no sharing cannot be backed up; the script warns and carries on.
+  - context-watch-lib.ps1 is not in build/.claude/hooks, so it is not in the manifest.
+updated: 2026-10-21

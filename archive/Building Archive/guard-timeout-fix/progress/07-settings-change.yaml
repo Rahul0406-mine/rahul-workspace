@@ -1,0 +1,13 @@
+step_id: 07-settings-change
+agent_type: executor
+status: done
+done_so_far:
+  - Read the live settings.json (read only) and the headers of guard-pre.ps1 and subagent-context-watch.ps1
+  - Wrote settings-change.yaml with remove, add, change, unchanged, both result arrays, dot-source check, files to place and retire, before_placing
+  - Both result JSON blocks parse (PreToolUse 1 group, PostToolUse 3 groups); live PreToolUse had 4 groups
+files_written:
+  - Building/guard-timeout-fix/settings-change.yaml
+next: []
+open_doubts:
+  - chat-lib.ps1 is dot-sourced by all four scripts and is modified in the working tree; the note says to compare the build copy with the live one before placing
+updated: 2026-10-19

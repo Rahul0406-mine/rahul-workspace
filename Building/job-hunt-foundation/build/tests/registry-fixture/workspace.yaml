@@ -1,0 +1,16 @@
+# Fixture for check-registry.ps1: one existing file, one missing file, one folder with contents.
+meta:
+  version: 1
+
+root_files:
+  README.md:
+    purpose: exists
+  missing-file.md:
+    purpose: does not exist
+
+other_folders:
+  docs/:
+    purpose: folder with contents
+    contents:
+      guide.md: { purpose: exists }
+      "*.pdf":  { purpose: glob, skipped }

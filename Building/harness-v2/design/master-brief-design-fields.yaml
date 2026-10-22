@@ -1,0 +1,114 @@
+# master-brief-design-fields.yaml: what the master brief (phases 1 and 2) requires of the phase 2 design files. Extracted by a reader (brief 03a) from
+# conversations/2026-10-17-conversations-4/2026-10-17 23-34-26-Workspace_Restructure_Overview.md lines 2448 to 2662; saved by the orchestrator.
+# Finding: phase 2 of the brief asks only for the file specification. The architecture document, the task lifecycle and gate transitions,
+# the enforcement matrix, the failure model, the test strategy, the implementation sequence and the unresolved decisions are phase 1 deliverables
+# (lines 2561 to 2571). The phase 2 plan carries them into its three design files.
+
+phase_2_section: "Phase 2: Specify the purpose of every relevant file, line 2587"
+
+deliverables_phase_2:
+  - {item: "Create a file responsibility and implementation specification before writing new code", line: 2589}
+  - {item: "Inventory existing files as well as proposed files", line: 2591}
+  - {item: "For each file, record the twelve fields (file_spec_fields)", line: 2593}
+  - {item: "Extra specification for Python scripts, PowerShell hooks, configuration files and Markdown files (file_spec_extras)", lines: "2610 to 2660"}
+
+phase_1_deliverables: # lines 2563 to 2571; the architecture document carries these
+  - architecture document
+  - file responsibility matrix
+  - task lifecycle and gate transition description
+  - policy selection rules
+  - enforcement matrix
+  - failure handling model
+  - test strategy
+  - implementation sequence
+  - list of unresolved decisions
+
+architecture_layers:
+  - {layer: "Universal instructions: stable rules for every task, which file they belong in, no copied rule sets", line: 2454}
+  - {layer: "Task classification and routing: six task types; policy selection for Workspace Engineering, Job Hunt, X, LinkedIn; ambiguous, mixed, missing and conflicting policies", lines: "2470 to 2483"}
+  - {layer: "Task contract: minimum fields before execution; review contract.schema.json first", lines: "2485 to 2504"}
+  - {layer: "Execution controls: checks before sensitive actions; hooks versus wrapper scripts versus what cannot be guaranteed", lines: "2506 to 2522"}
+  - {layer: "Output validation and closure: review output.schema.json and validate_run.py first", lines: "2524 to 2538"}
+  - {layer: "Evidence and audit records: planned, attempted, completed, verified, failed, exceptions, approvals, unresolved uncertainty", lines: "2540 to 2557"}
+
+matrix_fields: # enforcement matrix, phase 1, for every important rule (lines 2573 to 2583)
+  - rule identifier
+  - rule description
+  - applicable task types
+  - enforcement mechanism
+  - when the check runs
+  - expected behavior on failure
+  - required evidence
+  - test that demonstrates the behavior
+  - known limitations
+
+file_spec_fields: # twelve, lines 2595 to 2606
+  - canonical responsibility
+  - why it exists
+  - inputs
+  - outputs and side effects
+  - dependencies
+  - when it executes
+  - who or what invokes it
+  - rules it enforces
+  - rules it merely documents
+  - failure behavior
+  - tests required
+  - disposition: retained, revised, merged, retired or newly created
+
+file_spec_extras:
+  python_scripts: # lines 2612 to 2626
+    - single primary responsibility
+    - public functions and entry point
+    - command line arguments
+    - input and output formats
+    - exit code conventions
+    - validation behavior
+    - error handling
+    - logging behavior
+    - dependencies
+    - unit and integration tests
+    - whether it changes workspace state
+  powershell_hooks: # lines 2630 to 2638
+    - exact event or action that invokes it
+    - required input and output protocol
+    - expected environment and working directory
+    - whether it blocks, allows or modifies an operation
+    - how it handles missing inputs and execution errors
+    - timeout and performance considerations
+    - how to test it without risking real workspace data
+  configuration_files: # lines 2640 to 2650
+    - authoritative schema or structure
+    - required and optional fields
+    - defaults and validation rules
+    - how configuration is loaded
+    - how invalid values are handled
+    - whether duplicate or contradictory definitions are possible
+    - how changes are tested
+  markdown_files: # lines 2652 to 2660
+    - intended audience
+    - canonical subject
+    - which files depend on it
+    - normative policy, operational procedure, reference or historical material
+    - how it is kept consistent with executable enforcement
+
+design_rules:
+  - {rule: "Create the specification before writing new code", line: 2589}
+  - {rule: "Inventory existing and proposed files", line: 2591}
+  - {rule: "Pay special attention to executable files", line: 2608}
+  - {rule: "Python: first determine whether an existing script can own the responsibility", line: 2626}
+  - {rule: "Hooks: specify how to test without risking real workspace data", line: 2638}
+  - {rule: "Configuration: specify how duplicate or contradictory definitions are handled and how changes are tested", lines: "2649, 2650"}
+  - {rule: "Reference canonical policies instead of copying rule sets into several files", line: 2468}
+  - {rule: "Determine which controls use hooks, wrapper scripts or dedicated commands, and which cannot be guaranteed", line: 2520}
+  - {rule: "Do not assume hooks intercept every execution path", line: 2522}
+  - {rule: "A task never gets a successful status only because a record was generated", line: 2538}
+  - {rule: "Avoid redundant logs that say the same thing in different formats", line: 2546}
+  - {rule: "Present the architecture and unresolved decisions for review before broad implementation", line: 2585}
+
+must_not:
+  - {rule: "Create a Python script only because the architecture has a conceptual component", line: 2626}
+  - {rule: "Create new files just to make the folder structure look complete", line: 2662}
+  - {rule: "Require excessive fields for trivial read only tasks when a lighter path is safe", line: 2504}
+
+not_in_the_brief: fail closed behavior and a phase 2 evidence definition; fail closed comes from Part 4 of the parent plan (script conventions paragraph).

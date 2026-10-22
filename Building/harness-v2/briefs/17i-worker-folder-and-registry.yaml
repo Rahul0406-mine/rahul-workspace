@@ -1,0 +1,39 @@
+# Brief for step 17 round 2, job 17i: worker folder without a task, and the worker registry (parked idea 55 items 3 and 5).
+step_id: 17i-worker-folder-and-registry
+task: harness-v2
+role: executor
+goal: Keep workers inside their task folder even when orchestrate.yaml names no task, and keep the worker registry true when a stop event is missed or a launch is refused, because a stale row blocks the next launch and misleads the orchestrator.
+spec: |
+  Work only in Building/harness-v2/build/.claude/hooks/guard-lib.ps1, Building/harness-v2/build/.claude/hooks/chat-lib.ps1, Building/harness-v2/build/.claude/harness/guardrails.json and the tests named below.
+  1. Worker folder (guard-lib.ps1 Get-WorkerFolder, lines 101 to 111): today a worker in an orchestrated chat whose orchestrate.yaml has no valid task may write anywhere in Building. New rule: when the chat is orchestrated (cfg.on) and the task is missing or invalid, Test-WorkerPathBreach blocks every worker write in the workspace with the reason "Workers write only inside Building/<task>/, and this chat's orchestrate.yaml names no task; the orchestrator sets the task first." A chat that is not orchestrated keeps Building as today.
+  2. Missed stop event (chat-lib.ps1 Get-ActiveAgents, near lines 400 to 412 of the live copy; the build copy is the same file): live evidence, 2026-10-21, a background reader launched 17:41:15 finished at about 17:42 but SubagentStop never wrote its finished row, so it stayed in active-agents.json until the 20 minute quiet rule dropped it. Add: a started row counts as finished, and is left out, when the last non-empty line of its transcript is an assistant message whose stop_reason is end_turn (or whose content holds no tool_use) and the transcript was last written more than 30 seconds ago. Read only the file tail (last 64 kilobytes with a FileStream seek), never the whole transcript. Keep the 20 minute rule as the fallback.
+  3. Refused launch (guard-lib.ps1 Get-LaunchGuardReason, lines 209 to 260): a pending row from a launch the permission check refused blocks a retry for pending_drop_seconds (60). Lower launch_limits.pending_drop_seconds in guardrails.json to 20, and when the only busy row is a pending one, the message says "a launch at <time> has not started yet; if it was refused, retry after <seconds left> seconds" instead of naming a running worker.
+  4. Tests, in the existing style of each file: add to Building/harness-v2/tests/test-guard-rules.ps1 - worker Write in Building/x with orchestrate.yaml on and no task is denied with the new reason; same with task harness-v2 into Building/harness-v2/x passes; not orchestrated, Building/x passes. Add to the plan approval or a new Building/harness-v2/tests/test-worker-registry.ps1 (add it to tests/run-all.ps1 if new) - a row whose transcript tail ends with an end_turn assistant line and is 40 seconds old is left out; one whose tail ends with a tool_use is kept; one written 5 seconds ago is kept; a pending row 25 seconds old is dropped and the retry is allowed; a pending row 5 seconds old blocks with the new message.
+  5. Run from E:\Workspace and report counts: test-guard-rules.ps1, the registry tests, and test-prohibited-cases.ps1.
+read_first:
+  - "Building/harness-v2/build/.claude/hooks/guard-lib.ps1 (lines 1 to 60 for helpers, 101 to 133, 209 to 270)"
+  - "Building/harness-v2/build/.claude/hooks/chat-lib.ps1 (Get-ActiveAgents and its helpers)"
+  - "Building/harness-v2/build/.claude/harness/guardrails.json (launch_limits)"
+  - "E:/Workspace/.claude/hooks/worker-registry.ps1 (read only; it writes and removes the rows)"
+  - "Building/harness-v2/tests/test-guard-rules.ps1 (helpers, worker cases)"
+match_style_of: ["Building/harness-v2/build/.claude/hooks/guard-lib.ps1", "Building/harness-v2/tests/test-guard-rules.ps1"]
+write_to:
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1
+  - Building/harness-v2/build/.claude/hooks/chat-lib.ps1
+  - Building/harness-v2/build/.claude/harness/guardrails.json
+  - Building/harness-v2/tests/test-guard-rules.ps1
+  - Building/harness-v2/tests/test-worker-registry.ps1
+  - Building/harness-v2/tests/run-all.ps1
+done: |
+  All named suites pass, old and new cases; guardrails.json parses; plain ASCII, no em dashes.
+progress_file: Building/harness-v2/progress/17i-worker-folder-and-registry.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in chats/, or live paths (nothing under E:/Workspace/.claude/); never run /wrap-up, /lets-continue, /route or /orchestrate; never run git
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written; before and after test counts; doubts.

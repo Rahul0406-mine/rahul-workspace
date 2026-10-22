@@ -1,0 +1,79 @@
+{
+ "_note": "Company and role pairs from each confirmed curator's latest roles post, read by hand on 2026-10-22. Used to count overlap between curators. Customer Success Jobs (customer success only) and Noemie Jacquemin (last roles edition 2026-09-02, not reachable on the public page) are not collected.",
+ "sources": {
+  "The Shortlist": {"post": "Edition 024, 2026-10-21", "link": "https://shortlistgtm.substack.com/p/edition-024-gtm-engineer-jobs", "pay_shown": "12 of 25", "links_to_job_description": true, "picked_by_hand": true},
+  "GTM Jobs": {"post": "Issue 17, 2026-10-19", "link": "https://gtmjobs.substack.com/p/fd-engineers-are-hot-17", "pay_shown": "13 of 21", "links_to_job_description": true, "picked_by_hand": true},
+  "GTMJobs.xyz": {"post": "Weekly roundup, 2026-10-16", "link": "https://gtmjobs.beehiiv.com/p/gtm-engineer-jobs-27-roles-at-clay-labs-sunday-alloy", "pay_shown": "0 of 24", "links_to_job_description": true, "picked_by_hand": false},
+  "GTM Engineer Pulse": {"post": "Issue 46, 2026-10-21", "link": "https://gtmengineerschool.substack.com", "pay_shown": "4 of 6", "links_to_job_description": true, "picked_by_hand": true},
+  "GTME Roundup": {"post": "Roundup 68, 2026-10-19", "link": "https://thegtmengineer.substack.com", "pay_shown": "0 of 4", "links_to_job_description": true, "picked_by_hand": true},
+  "GTM Daily": {"post": "Issue of 2026-10-13", "link": "https://gtmdaily.beehiiv.com/p/welcome-to-gtm-daily-newsletter-5de3b8e6370674ef", "pay_shown": "0 of 9", "links_to_job_description": true, "picked_by_hand": true},
+  "Jai Toor": {"post": "Top 4 GTM + AI roles, 2026-10-19", "link": "https://x.com/jai__toor", "pay_shown": "unknown", "links_to_job_description": "unknown", "picked_by_hand": true},
+  "RevOps Roles": {"post": "four weekly posts, 2026-10-08 to 2026-10-20", "link": "https://www.linkedin.com/company/revops-roles", "pay_shown": "13 of 17", "links_to_job_description": false, "picked_by_hand": true},
+  "Role Trackr": {"post": "daily post, 2026-10-22", "link": "https://www.linkedin.com/company/roletrackr", "pay_shown": "0 of 18", "links_to_job_description": false, "picked_by_hand": true},
+  "RevOps Careers": {"post": "8 single role posts, about 2026-10-01", "link": "https://www.linkedin.com/company/revopscareers", "pay_shown": "0 of 8", "links_to_job_description": true, "picked_by_hand": false}
+ },
+ "pairs": {
+  "The Shortlist": [
+   ["Kiteworks", "GTM Engineer, AI-Native Web"], ["Cloudflare", "Senior GTM Analytics Manager"], ["Punt", "GTM Engineer, Growth and Marketing Operations"],
+   ["Neo Security", "GTM Engineer"], ["GoKwik", "Manager, AI GTM and Market Intelligence"], ["Riverside Insights", "GTM Engineer"],
+   ["Cosuno", "GTM and Growth Engineer"], ["Tremendous", "GTM Engineer, Marketing"], ["1Password", "Staff GTM Engineer"],
+   ["Flywheel", "GTM Engineer"], ["compri", "GTM Engineer"], ["Sent", "GTM Engineer"], ["Pump.Co", "GTM Engineer"], ["Cygrid", "GTM Engineer"],
+   ["apex fractional", "GTM Engineer"], ["Wayflyer", "GTM Engineer"], ["Forte Group", "GTM Engineer"], ["The Revenue Architects", "AI GTM Engineer"],
+   ["Telavox", "GTM Engineer"], ["Datadog", "GTM Strategy and Operations Senior Associate"], ["Henry Schein One", "Principal Architect, GTM Systems"],
+   ["Dandy", "GTM Systems Lead (Spain)"], ["Dandy", "GTM Systems Lead (Portugal)"], ["Venn", "Revenue Operations Engineer"],
+   ["Adyen", "GTM Systems Manager"], ["SageOx", "GTM Engineer"], ["Xe.com", "GTM Engineer"]
+  ],
+  "GTM Jobs": [
+   ["GitLab", "AI Transformation Owner, CRO"], ["Artisan AI", "Forward Deployed GTM Architect"], ["1mind", "GTM Enablement Program Manager"],
+   ["Profound", "GTM Engineer, Pre-Sales"], ["AirOps", "Senior AEO Strategy Lead"], ["Reevo", "Product Marketing Lead"], ["Endgame", "Founding Product Marketer"],
+   ["Mutiny", "Head of GTM"], ["Stripe", "AEO and GEO Marketing Manager"], ["Intercom", "Senior Director, GTM Enablement"], ["Carta", "Lead Product Marketing Manager"],
+   ["Monzo", "Senior Product Marketing Manager"], ["Celonis", "AI Product Manager (Demo)"], ["Datadog", "Forward Deployed Engineering Lead"],
+   ["Asana", "Forward Deployed Engineer, Command"], ["Asana", "AI GTM Specialist"], ["GitLab", "Staff Forward Deployed Engineer"],
+   ["Adyen", "Head of Forward Deployed Engineering"], ["Salesforce", "Senior Product Marketing Manager, GTM"], ["Intercom", "Staff AI Product Manager"],
+   ["Monzo", "Senior Product Marketing Manager, Business Banking"]
+  ],
+  "GTMJobs.xyz": [
+   ["GE HealthCare", "Sales Enablement GTM Engineer"], ["Alloy.ai", "GTM Engineer (Sales)"], ["HSO Group", "Marketing GTM Engineer"], ["Clay Labs", "GTM Engineer, Marketing"],
+   ["Modal", "GTM Engineer, Data Platform"], ["Virio", "Founding GTM Engineer"], ["Peec AI", "Associate GTM Engineer (United States)"], ["Peec AI", "Associate GTM Engineer (Germany)"],
+   ["Softdocs", "GTM Engineer"], ["sunday", "GTM Engineer EU"], ["Skeepers", "GTM Engineer (Spain)"], ["Bitsight", "GTM Engineer"], ["Forus", "GTM Engineer"],
+   ["Parameter ai", "GTM Engineer"], ["Way Security", "GTM Engineer"], ["Voucherify", "GTM Engineer"], ["Skeepers", "GTM Engineer (France)"], ["REMATIQ", "GTM Engineer"],
+   ["Ciridae", "GTM Engineer"], ["Banco Covalto", "GTM Engineer"], ["Vega", "GTM Engineer"], ["SPS Commerce", "GTM Engineer"], ["emnify", "GTM Engineer"], ["Searchable", "GTM Engineer"]
+  ],
+  "GTM Engineer Pulse": [
+   ["Vercel", "GTM Engineer"], ["CodeRabbit", "Staff GTM Systems Engineer"], ["Virio", "Founding GTM Engineer"], ["Incode", "Growth Engineer"],
+   ["Alloy.ai", "GTM Engineer (Sales)"], ["Ciridae", "GTM Engineer"]
+  ],
+  "GTME Roundup": [
+   ["Virio", "Founding GTM Engineer"], ["Runway", "GTM Engineer"], ["Alloy.io", "GTM Engineer, Sales"], ["Grow Therapy", "GTM Engineering Manager"]
+  ],
+  "GTM Daily": [
+   ["Procore Technologies", "Staff GTM AI Engineer"], ["Vebholic", "Founding GTM Engineer"], ["unnamed outbound agency", "Clay Outbound Specialist"],
+   ["Inboxkit", "GTM Engineer"], ["Plexe AI", "GTM Engineer"], ["unnamed company", "GTM and Clay Specialist"], ["Ambra", "Founding GTM"],
+   ["Swvl", "GTM Engineer"], ["Grow Surely", "GTM Strategist"]
+  ],
+  "Jai Toor": [
+   ["Antithesis", "GTM or AI role"], ["depthfirst", "GTM or AI role"], ["Toast", "GTM or AI role"], ["Anthropic", "GTM or AI role"]
+  ],
+  "RevOps Roles": [
+   ["1Kosmos", "GTM Enablement Manager"], ["Broccoli AI", "Head of Revenue Operations"], ["Verkada", "Senior Associate, Pricing and Commercial Operations"],
+   ["Rippling", "Revenue Strategy and Operations Manager"], ["talentpluto", "GTM Engineer"], ["Kick", "Strategy and Operations Lead"],
+   ["Autodesk", "Analytics Engineer, Forecasting and Revenue Intelligence"], ["Temporal", "Senior Manager, Global Deal Desk"],
+   ["Obsidian Security", "Customer Success Operations Analyst"], ["Vibe", "Salesforce Administrator"], ["Cohesity", "Senior Manager, Sales Compensation"],
+   ["XNRGY Climate Systems", "Manager, CPQ Tools"], ["Cisco", "Director, GTM Sales, AI Operations"], ["Morning Consult", "Director of Marketing Operations"],
+   ["Rejoni", "Manager, Sales Operations and Analytics"], ["Sierra", "Order Management Analyst"], ["Mews", "Lead GTM Systems Builder"]
+  ],
+  "Role Trackr": [
+   ["Airbnb", "Product Manager, Trips"], ["Coinbase", "Senior Manager, Infrastructure Sales"], ["Box", "Senior Team Manager, Mid-Market Sales"],
+   ["OpenTable", "Director, B2B Growth Marketing"], ["Klaviyo", "Senior Product Marketing Manager"], ["Samsara", "Digital Customer Success Manager"],
+   ["Ashby", "Senior Product Manager"], ["Cohere", "Revenue Enablement Program Manager"], ["Chainguard", "Customer Success Manager"],
+   ["Roo", "Senior Growth Marketing Manager"], ["SOCi", "Sales Development Representative"], ["Camunda", "Senior Manager, Revenue Operations"],
+   ["Cribl", "Staff GTM AI Product Manager"], ["Pindrop", "Senior Product Manager"], ["Bolder Apps", "Head of GTM (AI Agents)"],
+   ["Clay", "GTM Engineer, Marketing"], ["CyberNut", "Community and Brand Manager"], ["1mind", "GTM Enablement Program Manager"]
+  ],
+  "RevOps Careers": [
+   ["unnamed finance firm", "Associate Director, Business Development"], ["Gong", "Senior Revenue Ops and AI Adoption Consultant"],
+   ["Chen Da Construction", "HR and Admin Specialist"], ["insightsoftware", "Director of Commercial Operations"], ["unnamed fintech", "Chief Marketing Officer"],
+   ["Gabriel and Co", "Head of Sales Operations"], ["Crown Worldwide", "Revenue Operations Team Lead"], ["Plutus Health", "Chief Revenue Officer"]
+  ]
+ }
+}

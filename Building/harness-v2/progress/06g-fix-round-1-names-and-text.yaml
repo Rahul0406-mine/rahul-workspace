@@ -1,0 +1,16 @@
+step_id: 06g-fix-round-1-names-and-text
+agent_type: executor
+status: incomplete
+reason: worker context limit reached
+done_so_far:
+  - Item 1 partly done in Building/harness-v2/build/.claude/hooks/guard-lib.ps1, these comments now use plain rule names: shared records need the records lock, executor writes only in Building, worker launch limits, plan approval record and permission words (two places), the list comment above the Test functions, no em dashes in written files (inside the em dash check)
+files_written:
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1 - 7 comment edits
+next:
+  - guard-lib.ps1 comments still holding a row id: "Row GUARD-09" (git is Rahul's), "Row GUARD-13" (build in Building first), "Row GUARD-14" (deleting live files needs the delete word), "Row GUARD-15" (plan approved before building), "Row GUARD-16" (a folder with a staged file stays in Building), "Row GUARD-20" (HANDOFF is written only by scoped chats). Find them with Grep "#.*GUARD-".
+  - Item 1 in tests/test-guard-rules.ps1: 17 comment lines hold row ids (lines 148 to 426); replace with plain names.
+  - Item 2: add or rename test cases for Never read Obsidian, Global config limited to three files, Archive and repos stay closed (names in the matrix test fields).
+  - Item 3: four text changes in design/guardrail-matrix.yaml.
+  - Run the four test files and check the matrix parses as YAML.
+open_doubts: []
+updated: 2026-10-20

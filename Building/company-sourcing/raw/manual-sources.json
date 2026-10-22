@@ -1,0 +1,1315 @@
+[
+ {
+  "name": "Y Combinator",
+  "website": "https://www.ycombinator.com",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 153
+ },
+ {
+  "name": "Andreessen Horowitz",
+  "website": "https://a16z.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 82
+ },
+ {
+  "name": "General Catalyst",
+  "website": "https://www.generalcatalyst.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 75
+ },
+ {
+  "name": "Accel",
+  "website": "https://www.accel.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 59
+ },
+ {
+  "name": "Khosla Ventures",
+  "website": "https://www.khoslaventures.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 53
+ },
+ {
+  "name": "Lightspeed Venture Partners",
+  "website": "https://lsvp.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 52
+ },
+ {
+  "name": "Balderton Capital",
+  "website": "https://www.balderton.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 50
+ },
+ {
+  "name": "Alumni Ventures",
+  "website": "https://www.av.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 41
+ },
+ {
+  "name": "Bessemer Venture Partners",
+  "website": "https://www.bvp.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 39
+ },
+ {
+  "name": "Index Ventures",
+  "website": "https://www.indexventures.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 34
+ },
+ {
+  "name": "Sequoia Capital",
+  "website": "https://www.sequoiacap.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 34
+ },
+ {
+  "name": "Menlo Ventures",
+  "website": "https://menlovc.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 30
+ },
+ {
+  "name": "SV Angel",
+  "website": "https://svangel.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 26
+ },
+ {
+  "name": "Insight Partners",
+  "website": "https://www.insightpartners.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 25
+ },
+ {
+  "name": "Seedcamp",
+  "website": "https://seedcamp.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 23
+ },
+ {
+  "name": "Draper Associates",
+  "website": "https://draper.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "",
+  "recent_deals": 22
+ },
+ {
+  "name": "Antler",
+  "website": "https://www.antler.co",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "https://altss.com/rankings/most-active-seed-investors",
+  "notes": "Headquarters Singapore; runs programs in the United States and Europe",
+  "recent_deals": 27
+ },
+ {
+  "name": "First Round Capital",
+  "website": "https://firstround.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Benchmark",
+  "website": "https://www.benchmark.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Kleiner Perkins",
+  "website": "https://www.kleinerperkins.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Greylock",
+  "website": "https://greylock.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Founders Fund",
+  "website": "https://foundersfund.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Lux Capital",
+  "website": "https://www.luxcapital.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Felicis",
+  "website": "https://www.felicis.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Initialized Capital",
+  "website": "https://initialized.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Craft Ventures",
+  "website": "https://www.craftventures.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Bain Capital Ventures",
+  "website": "https://baincapitalventures.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Redpoint Ventures",
+  "website": "https://www.redpoint.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "CRV",
+  "website": "https://www.crv.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Emergence Capital",
+  "website": "https://www.emcap.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Unusual Ventures",
+  "website": "https://www.unusual.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Amplify Partners",
+  "website": "https://www.amplifypartners.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Boldstart Ventures",
+  "website": "https://boldstart.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Uncork Capital",
+  "website": "https://uncorkcapital.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Precursor Ventures",
+  "website": "https://precursorvc.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Hustle Fund",
+  "website": "https://www.hustlefund.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Soma Capital",
+  "website": "https://somacap.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Pear VC",
+  "website": "https://pear.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Afore Capital",
+  "website": "https://www.afore.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Conviction",
+  "website": "https://www.conviction.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Kindred Ventures",
+  "website": "https://kindredventures.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Floodgate",
+  "website": "https://www.floodgate.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Susa Ventures",
+  "website": "https://www.susaventures.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "NextView Ventures",
+  "website": "https://nextview.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Work-Bench",
+  "website": "https://www.work-bench.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Haystack",
+  "website": "https://haystack.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "BoxGroup",
+  "website": "https://www.boxgroup.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Abstract Ventures",
+  "website": "https://www.abstractvc.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Long Journey Ventures",
+  "website": "https://www.longjourney.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Village Global",
+  "website": "https://www.villageglobal.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Coatue",
+  "website": "https://www.coatue.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Ribbit Capital",
+  "website": "https://ribbitcap.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "QED Investors",
+  "website": "https://www.qedinvestors.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Foundation Capital",
+  "website": "https://foundationcap.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Mayfield",
+  "website": "https://www.mayfield.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Norwest Venture Partners",
+  "website": "https://www.nvp.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "IVP",
+  "website": "https://www.ivp.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Battery Ventures",
+  "website": "https://www.battery.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Spark Capital",
+  "website": "https://www.sparkcapital.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Union Square Ventures",
+  "website": "https://www.usv.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Lerer Hippeau",
+  "website": "https://www.lererhippeau.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Primary Venture Partners",
+  "website": "https://www.primary.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Contrary",
+  "website": "https://contrary.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "8VC",
+  "website": "https://8vc.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Correlation Ventures",
+  "website": "https://correlationvc.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Gradient Ventures",
+  "website": "https://www.gradient.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "GV",
+  "website": "https://www.gv.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Salesforce Ventures",
+  "website": "https://salesforceventures.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Mucker Capital",
+  "website": "https://mucker.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Matrix",
+  "website": "https://www.matrix.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Thrive Capital",
+  "website": "https://thrivecap.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Greenoaks",
+  "website": "https://greenoaks.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Tiger Global",
+  "website": "https://www.tigerglobal.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Point72 Ventures",
+  "website": "https://p72.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Scale Venture Partners",
+  "website": "https://www.scalevp.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Costanoa Ventures",
+  "website": "https://www.costanoa.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Wing Venture Capital",
+  "website": "https://www.wing.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Decibel",
+  "website": "https://www.decibel.vc",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Neo",
+  "website": "https://neo.com",
+  "country": "United States",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Atomico",
+  "website": "https://atomico.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Northzone",
+  "website": "https://northzone.com",
+  "country": "Sweden",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "LocalGlobe",
+  "website": "https://localglobe.vc",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Creandum",
+  "website": "https://www.creandum.com",
+  "country": "Sweden",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "EQT Ventures",
+  "website": "https://eqtgroup.com/ventures",
+  "country": "Sweden",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Earlybird",
+  "website": "https://earlybird.com",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Cherry Ventures",
+  "website": "https://www.cherry.vc",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Project A",
+  "website": "https://www.project-a.com",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "HV Capital",
+  "website": "https://www.hvcapital.com",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Speedinvest",
+  "website": "https://www.speedinvest.com",
+  "country": "Austria",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Notion Capital",
+  "website": "https://www.notion.vc",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Hoxton Ventures",
+  "website": "https://hoxtonventures.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Kima Ventures",
+  "website": "https://www.kimaventures.com",
+  "country": "France",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Partech",
+  "website": "https://partechpartners.com",
+  "country": "France",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Frst",
+  "website": "https://frst.vc",
+  "country": "France",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Elaia",
+  "website": "https://www.elaia.com",
+  "country": "France",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Kibo Ventures",
+  "website": "https://kiboventures.com",
+  "country": "Spain",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Seaya",
+  "website": "https://seaya.vc",
+  "country": "Spain",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Lakestar",
+  "website": "https://www.lakestar.com",
+  "country": "Switzerland",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Picus Capital",
+  "website": "https://www.picuscap.com",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Plural",
+  "website": "https://plural.vc",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Firstminute Capital",
+  "website": "https://www.firstminute.capital",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Episode 1",
+  "website": "https://www.episode1.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Concept Ventures",
+  "website": "https://www.conceptventures.vc",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Fly Ventures",
+  "website": "https://www.fly.vc",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Heartcore Capital",
+  "website": "https://www.heartcore.com",
+  "country": "Denmark",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Inventure",
+  "website": "https://www.inventure.vc",
+  "country": "Finland",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Maki.vc",
+  "website": "https://www.maki.vc",
+  "country": "Finland",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "byFounders",
+  "website": "https://byfounders.vc",
+  "country": "Denmark",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Visionaries Club",
+  "website": "https://www.visionariesclub.com",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "20VC",
+  "website": "https://www.20vc.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Dawn Capital",
+  "website": "https://dawncapital.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Mosaic Ventures",
+  "website": "https://www.mosaicventures.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Stride VC",
+  "website": "https://www.stride.vc",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Kindred Capital",
+  "website": "https://kindredcapital.vc",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Passion Capital",
+  "website": "https://www.passion.vc",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Ada Ventures",
+  "website": "https://www.adaventures.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Octopus Ventures",
+  "website": "https://octopusventures.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "MMC Ventures",
+  "website": "https://mmc.vc",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Backed VC",
+  "website": "https://backed.vc",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Blossom Capital",
+  "website": "https://www.blossomcap.com",
+  "country": "United Kingdom",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Redalpine",
+  "website": "https://www.redalpine.com",
+  "country": "Switzerland",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "btov Partners",
+  "website": "https://www.btov.vc",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "468 Capital",
+  "website": "https://www.468cap.com",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Daphni",
+  "website": "https://www.daphni.com",
+  "country": "France",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Serena",
+  "website": "https://www.serena.vc",
+  "country": "France",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Alven",
+  "website": "https://www.alven.co",
+  "country": "France",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Breega",
+  "website": "https://www.breega.com",
+  "country": "France",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Samaipata",
+  "website": "https://samaipata.vc",
+  "country": "Spain",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Nauta Capital",
+  "website": "https://www.nauta.vc",
+  "country": "Spain",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "United Ventures",
+  "website": "https://www.unitedventures.it",
+  "country": "Italy",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "P101",
+  "website": "https://www.p101.it",
+  "country": "Italy",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Point Nine",
+  "website": "https://www.pointnine.com",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Eurazeo",
+  "website": "https://www.eurazeo.com",
+  "country": "France",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "La Famiglia",
+  "website": "https://www.lafamiglia.vc",
+  "country": "Germany",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Kaszek",
+  "website": "https://www.kaszek.com",
+  "country": "Argentina",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "monashees",
+  "website": "https://www.monashees.com.br",
+  "country": "Brazil",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Canary",
+  "website": "https://canary.com.br",
+  "country": "Brazil",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Valor Capital Group",
+  "website": "https://valorcapitalgroup.com",
+  "country": "Brazil",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Astella",
+  "website": "https://astella.vc",
+  "country": "Brazil",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "NXTP Ventures",
+  "website": "https://nxtp.vc",
+  "country": "Argentina",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "ALLVP",
+  "website": "https://www.allvp.vc",
+  "country": "Mexico",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Latitud",
+  "website": "https://www.latitud.com",
+  "country": "Brazil",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Magma Partners",
+  "website": "https://magmapartners.com",
+  "country": "Chile",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Mountain Nazca",
+  "website": "https://www.mountainnazca.com",
+  "country": "Mexico",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Bossa Invest",
+  "website": "https://bossainvest.com",
+  "country": "Brazil",
+  "type": "venture firm",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Entrepreneur First",
+  "website": "https://www.joinef.com",
+  "country": "United Kingdom",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "MassChallenge",
+  "website": "https://masschallenge.org",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Founder Institute",
+  "website": "https://fi.co",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Rockstart",
+  "website": "https://rockstart.com",
+  "country": "Netherlands",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Creative Destruction Lab",
+  "website": "https://creativedestructionlab.com",
+  "country": "Canada",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "HF0",
+  "website": "https://www.hf0.com",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "a16z speedrun",
+  "website": "https://speedrun.a16z.com",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Founders Inc",
+  "website": "https://f.inc",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Techstars",
+  "website": "https://www.techstars.com",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Wayra",
+  "website": "https://www.wayra.com",
+  "country": "Spain",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Kickstart Innovation",
+  "website": "https://kickstart-innovation.com",
+  "country": "Switzerland",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "APX",
+  "website": "https://www.apx.vc",
+  "country": "Germany",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Expa",
+  "website": "https://www.expa.com",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "AI Grant",
+  "website": "https://aigrant.com",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Z Fellows",
+  "website": "https://www.zfellows.com",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "gener8tor",
+  "website": "https://www.gener8tor.com",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ },
+ {
+  "name": "Pioneer",
+  "website": "https://pioneer.app",
+  "country": "United States",
+  "type": "accelerator or incubator",
+  "found_in": "known early stage firm, added by Claude; website checked by probe",
+  "notes": ""
+ }
+]

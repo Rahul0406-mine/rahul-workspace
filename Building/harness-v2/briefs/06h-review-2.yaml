@@ -1,0 +1,46 @@
+# Brief for phase 2 step 6, review 2: check the fix round closed the seven defects of review 1 without new ones.
+step_id: 06h-review-2
+task: harness-v2
+role: reviewer
+goal: Confirm fix round 1 of step 6 closed every defect from the two review 1 parts, so step 6 can be ticked. A second failure stops the work and goes to Rahul with both attempts.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. Review 1 of step 6 ran in two parts (briefs Building/harness-v2/briefs/06d-review-engine-and-write-rules.yaml and 06e-review-records-worker-launch.yaml; read them for the standard). Fix round 1 used briefs 06f-fix-round-1-code.yaml (code) and 06g-fix-round-1-names-and-text.yaml (names and design text; its worker stopped early and the orchestrator finished it). Progress: Building/harness-v2/progress/06f-fix-round-1-code.yaml and 06g-fix-round-1-names-and-text.yaml.
+  The orchestrator ran the tests after the fix round on 2026-10-20: test-guard-rules.ps1 191 of 191, test-plan-approval 16, test-permission-words 34, test-close-check 43; the three edited files are plain ASCII; guardrail-matrix.yaml parses with 34 rows. You cannot run scripts; grade by reading.
+
+  Review 1 defects and the intended fix (check each is applied and true, with the code line):
+  1. Placing a staged file by shell copy or move was blocked with nothing lifting it. Fix: in Test-StagedFolderMove a live destination does not count as leaving; only archive/ or outside the workspace does. Test place-staged-file-by-copy-with-place-word-allows; move into archive/Building Archive/ with a staged file still blocks.
+  2. A chat continuing an approved task could not write in Building/<task>/. Fix: Test-PlanApproved and Get-SessionTasks - allowed when the current chat's session.yaml tasks names the task and another chat naming the same task holds plan-approved. Tests continuing-chat-with-approved-task-allows, continuing-chat-for-another-task-blocks.
+  3. New-Item, sc, ac and cd forms wrote permissions.json or plan-approved. Fix: Get-ProtectedChatFileReason tests every Get-WriteTargets target. Tests new-item-permissions-file-blocks, cd-then-set-content-plan-approved-blocks, set-content-alias-plan-approved-blocks.
+  4. Row ids in comments. Fix: plain rule names in guard-lib.ps1 and test-guard-rules.ps1 comments (Grep "#.*GUARD-" finds none).
+  5. Test names for the three read rules did not match the matrix. Fix: renamed and added (read-obsidian-path-blocks, grep-in-obsidian-blocks, shell-text-naming-obsidian-blocks, other-drive-path-allows, soul-read-allows, identity-read-allows, user-read-allows, other-global-file-blocks, archive-read-blocks-without-word, archive-read-allows-with-word, archive-yaml-allows, repos-yaml-allows, repos-file-blocks).
+  6. Worker shell writes were path-checked only when a word list matched. Fix: Test-WorkerPathBreach runs on every worker Bash and PowerShell call. Tests worker-new-item-into-chats-blocks, worker-new-item-in-another-building-folder-blocks, worker-rename-item-record-blocks, worker-mkdir-in-brief-folder-allows.
+  7. Executor Write into the scratchpad was blocked. Fix: route_limits also_writes_in_temp ["claude"] and Get-RouteGuardReason allows a target under the temporary folder joined with it. Tests executor-write-in-scratchpad-allows, executor-write-in-other-temp-folder-blocks.
+  Also added: interpreter-path-with-real-write-in-building-allows, here-string-naming-records-allows. Design text updated in guardrail-matrix.yaml rows "Executor writes only in Building", "Worker limits in an orchestrated chat", "Plan approved before building", "A folder with a staged file stays in Building".
+
+  Then look for new defects the edits may have caused:
+  - Fix 2: can a chat write into a task's Building folder that Rahul never approved a plan for, by naming that task in its own session.yaml (Claude writes session.yaml)? Judge the risk against the rule's purpose and say whether it is a defect or a note.
+  - Fix 1: can a staged file now reach a live path without the place word through any shell form?
+  - Fix 7: is the allowance limited to the claude folder under the temporary folder, or does it let an executor write anywhere under the temporary folder?
+  - Fix 6: does running the worker path check on every shell call block an honest worker read (for example Get-Content, git status, running a test with &)?
+  Fail only on defects that would block honest work in a common case or let a forbidden act through in a common case. Lesser points are notes. For each defect: file, line, evidence, exact fix.
+read_first:
+  - Building/harness-v2/progress/06f-fix-round-1-code.yaml and 06g-fix-round-1-names-and-text.yaml
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1 - Grep "^function", then read only Get-RouteGuardReason, Get-WorkerGuardReason, Test-WorkerPathBreach, Get-ProtectedChatFileReason, Get-SessionTasks, Test-PlanApproved, Test-StagedFolderMove
+  - Building/harness-v2/build/.claude/harness/guardrails.json lines 150 to the end
+  - Building/harness-v2/tests/test-guard-rules.ps1 - Grep the test names above
+  - Building/harness-v2/design/guardrail-matrix.yaml the four updated rows (Grep each name)
+match_style_of: []
+write_to: []
+done: |
+  Each of the seven defects closed or open with evidence; the four new-defect questions answered; an overall verdict; notes separate; checks not run listed.
+progress_file:
+resume_from:
+limits:
+  - Read only; write nothing
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Read guard-lib.ps1 by function, never whole
+  - If something cannot be checked, say so; do not guess
+return: |
+  Overall verdict; the seven defects each closed or open; the four questions answered; new defects numbered with file, line, evidence, exact fix; notes; checks not run. End with your progress.

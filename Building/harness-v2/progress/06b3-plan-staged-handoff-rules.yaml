@@ -1,0 +1,16 @@
+step_id: 06b3-plan-staged-handoff-rules
+status: done
+items:
+  - item: 1 Test-PlanApproved in guard-lib.ps1
+    status: done
+  - item: 2 Test-StagedFolderMove in guard-lib.ps1 (Get-ShellTargetsFromText now also lists copy sources as copy_from)
+    status: done
+  - item: 3 Test-HandoffScope in guard-lib.ps1
+    status: done
+  - item: 4 guardrails.json rules GUARD-15, 16, 20
+    status: done
+  - item: 5 tests appended; Reset-Case now writes an approval so earlier cases keep passing
+    status: done
+tests: guard-rules 117 passed 0 failed; plan-approval 16/0; permission-words 34/0; close-check 43/0
+timings: write median 641 ms; shell call median 719 ms; plain read median 310 ms
+doubts: Row GUARD-16 lists the test move-without-placement-yaml-blocks, which the orchestrator decision reverses; not built. Row text still says moves into archive only; the check covers any move or copy out of Building.

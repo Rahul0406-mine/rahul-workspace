@@ -1,0 +1,16 @@
+step_id: 00-guard-test-d
+task: workspace-restructure-plan
+role: executor
+goal: Spike for the worker guard. Hold one tool call open so the orchestrator can see what the PreToolUse hooks recorded.
+spec: |
+  1. Run this PowerShell command once and wait for it: Start-Sleep -Seconds 45
+  2. Write E:/Workspace/Building/workspace-restructure-plan/progress/00-guard-test-d.yaml with the lines step_id: 00-guard-test-d and status: done
+write_to: [Building/workspace-restructure-plan/progress/00-guard-test-d.yaml]
+done: |
+  The sleep ran once and the progress file exists.
+progress_file: Building/workspace-restructure-plan/progress/00-guard-test-d.yaml
+limits:
+  - Write only the progress file
+  - No em dashes and no abbreviations in any file
+return: |
+  One line per spec step.

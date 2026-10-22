@@ -33,7 +33,7 @@ stay_inline_when:
 hand_over_rules:
   - Agents start with no memory of this chat. Put every fact, path and constraint they need in the hand over message.
   - Never put keys, tokens or passwords in a hand over message.
-  - One executor at a time, one file per executor (CLAUDE.md, one task one file at a time). Readers may run in parallel.
+  - One executor at a time in each chat, one file per executor; at most two building chats at once (CLAUDE.md step 5). Readers may run in parallel.
   - Check an executor's files myself, or with the reviewer, before showing them to Rahul.
   - If an agent fails or returns nothing useful, do the job myself once; do not hand it to the same agent again unchanged.
 

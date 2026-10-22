@@ -1,0 +1,25 @@
+step_id: 03f-matrix-fix-round-1
+agent_type: executor
+status: stopped at context limit
+done_so_far:
+  - Defect 1 applied (GUARD-02 description, limits, tests)
+  - Defect 3 applied (GUARD-30 mechanism, test, limits)
+  - Defect 6 applied (GUARD-12 description, mechanism, tests, limits; GUARD-27 limits)
+  - Defect 7 applied (GUARD-15 description, mechanism, tests, limits; GUARD-32 description)
+  - Note 2 applied (header line about permission modes)
+  - Note 3 applied (GUARD-03 limits)
+  - Note 8 applied (header line about hook-events.jsonl)
+  - Note 7 partly applied (GUARD-13, GUARD-20, GUARD-25, GUARD-27 limits now use rule names)
+  - Defect 2 edit and the fail_closed limits row id edit were blocked by the context limit
+files_written:
+  - Building/harness-v2/design/guardrail-matrix.yaml (edited in place; see done_so_far)
+next:
+  - Defect 2, fail_closed rule: replace "Every script exits 0 to allow, 2 to block." with the sentence from the brief
+  - Note 7, fail_closed limits: replace "the backstop (GUARD-07) reports" with the rule name in quotes ("Backstop for a stalled guard")
+  - Check GUARD-12 limits and GUARD-15 description for leftover row ids; grep x.yaml and linkedin.yaml (only the GUARD-30 limits note may remain)
+  - Summary counts unchanged (34 rows, no row added or removed)
+  - Run the YAML parse check as its own call; grep for em dashes
+open_doubts:
+  - GUARD-32 description now mentions the reset; test list for GUARD-32 not extended
+  - Row ids remain in evidence, carrier and not_taken fields (not description or limits), left as written
+updated: 2026-10-19

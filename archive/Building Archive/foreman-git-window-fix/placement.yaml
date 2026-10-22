@@ -1,0 +1,15 @@
+task: foreman-git-window-fix
+why: The Jev shadow worker runs under pythonw.exe (no console); Foreman inside it runs git status and git diff on E:/Workspace every few seconds, and each git without CREATE_NO_WINDOW opens a Windows Terminal window that flashes on Rahul's screen.
+files:
+  - file: Building/foreman-git-window-fix/worker.py
+    live_path: C:/Users/DELL/.foreman/shadow/worker.py
+    status: placed 2026-10-20 (backup worker.live-backup.py; recheck passed - worker restarted 22:39:55, 9 git calls in 30 seconds, 0 new terminal processes)
+    change: every subprocess.Popen started by the worker or by Foreman gets CREATE_NO_WINDOW (patch after the sys.path line)
+    backup: take a copy of the live worker.py into this folder as worker.live-backup.py before placing
+  - file: Building/foreman-git-window-fix/probe.py
+    live_path: none (test record)
+    status: record
+evidence: |
+  2026-10-20 20:47 process trace - git -C E:\Workspace status and diff started by pythonw.exe worker.py (Foreman shadow) every 2 to 3 seconds, each followed by OpenConsole and WindowsTerminal starting.
+  Probe - pythonw.exe running git 10 times with the patch: 0 new terminal processes in 8 seconds; the same 8 seconds without the probe: 3 (from the live worker).
+after_placing: the running worker keeps the old code until it exits (120 seconds idle) and enqueue.mjs starts a new one; recheck with a short process trace.

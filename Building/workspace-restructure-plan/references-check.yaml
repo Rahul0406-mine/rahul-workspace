@@ -1,0 +1,678 @@
+# Path reference check for the workspace restructure plan. Scanned 2026-10-19 16:50:48.
+summary:
+  files_scanned: 93
+  references_found: 636
+  unique_references: 357
+  missing_count: 133
+  slash_commands_skipped: 28
+missing:
+  - reference: "%APPDATA%\\com.pais.handy\\history.db"
+    found_in:
+      - "HANDOFF.md:52"
+  - reference: ".claude.json"
+    found_in:
+      - "HANDOFF.md:36"
+  - reference: ".claude/TOOLS-REGISTRY.md"
+    found_in:
+      - ".claude/skills/study/SKILL.ste.md:29"
+  - reference: ".claude/docs/handoff.md"
+    found_in:
+      - ".claude/docs/session-pipeline.md:9"
+  - reference: ".claude/hooks/records-guard.ps1"
+    found_in:
+      - "HANDOFF.md:78"
+  - reference: ".claude\\TOOLS-REGISTRY.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:75"
+  - reference: ".claude\\WORKFLOW-LOG.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:59"
+  - reference: ".html"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:370"
+  - reference: ".obsidian\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:60"
+  - reference: ".wrangler\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:60"
+  - reference: "Building/guard-timeout-fix/"
+    found_in:
+      - "HANDOFF.md:51"
+  - reference: "Building/jev-title-filter/"
+    found_in:
+      - "HANDOFF.md:42"
+  - reference: "CONTENT/"
+    found_in:
+      - ".claude/plans/carousel-visual-tooling-discovery.md:4"
+  - reference: "CONTENT/Visual-Content-Tooling-Research.md"
+    found_in:
+      - ".claude/plans/carousel-visual-tooling-discovery.md:24"
+  - reference: "Carousel Creator/"
+    found_in:
+      - ".claude/docs/layout.md:20"
+  - reference: "E:\\Obsidian\\"
+    found_in:
+      - ".claude/agents/reader.md:12"
+      - ".claude/templates/agent.template.md:34"
+      - "CLAUDE.md:95"
+  - reference: "E:\\Rahul Workspace\\.claude\\plans\\workspace-reset-two-section-layout.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:54"
+  - reference: "E:\\Rahul Workspace\\.claude\\skills\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:84"
+  - reference: "E:\\Rahul Workspace\\CLAUDE.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:82"
+  - reference: "E:\\Rahul Workspace\\Second Brain\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:83"
+  - reference: "E:\\Reference\\gtm-repos\\"
+    found_in:
+      - ".claude/docs/cloud-sessions.md:3"
+      - ".claude/docs/layout.md:30"
+      - ".claude/plans/workspace-reset-two-section-layout.md:57"
+  - reference: "IDENTITY.md"
+    found_in:
+      - "CLAUDE.md:96"
+  - reference: "IDENTITY/"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:89"
+  - reference: "Jev Logs/"
+    found_in:
+      - "HANDOFF.md:29"
+  - reference: "Jev Testing/question_design/jev_question_design_report.md"
+    found_in:
+      - "HANDOFF.md:66"
+  - reference: "L88-140: 🔵 nit: 50-line fn does 4 things. Extract validate/normalize/persist"
+    found_in:
+      - ".claude/skills/caveman-review/SKILL.md:45"
+  - reference: "Old/"
+    found_in:
+      - ".claude/docs/cloud-sessions.md:3"
+      - ".claude/docs/git.md:3"
+      - ".claude/docs/git.md:12"
+      - ".claude/docs/layout.md:29"
+      - ".claude/plans/carousel-visual-tooling-discovery.md:21"
+      - ".claude/plans/workspace-reset-two-section-layout.md:12"
+  - reference: "Old/Old (24th September 2026)/"
+    found_in:
+      - ".claude/skills/de-slop/SKILL.md:59"
+  - reference: "Old/carousel-pipeline"
+    found_in:
+      - ".claude/plans/carousel-visual-tooling-discovery.md:8"
+      - ".claude/plans/carousel-visual-tooling-discovery.md:15"
+  - reference: "Old\\Old (2026-09-24)\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:58"
+      - ".claude/plans/workspace-reset-two-section-layout.md:59"
+      - ".claude/plans/workspace-reset-two-section-layout.md:60"
+  - reference: "Rahul0406-mine/rahul-workspace"
+    found_in:
+      - ".claude/docs/git.md:3"
+  - reference: "SOUL.md"
+    found_in:
+      - "CLAUDE.md:96"
+  - reference: "Second Brain/repos/"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:5"
+      - ".claude/plans/workspace-reset-two-section-layout.md:57"
+  - reference: "Second Brain/repos/README.md"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:9"
+      - ".claude/plans/gtm-repo-landscape-study.md:45"
+      - ".claude/plans/gtm-repo-landscape-study.md:49"
+  - reference: "Second Brain/wiki/CLAUDE.md"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:40"
+  - reference: "Second Brain/wiki/concepts/gtm-repo-landscape.md"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:42"
+  - reference: "Second Brain/wiki/index.md"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:43"
+  - reference: "Second Brain/wiki/log.md"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:44"
+  - reference: "Second Brain\\repos\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:57"
+  - reference: "Second Brain\\web-articles\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:58"
+  - reference: "Session Handoff/"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:76"
+      - ".claude/plans/workspace-reset-two-section-layout.md:89"
+  - reference: "TaskNotes\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:60"
+  - reference: "USER.md"
+    found_in:
+      - "CLAUDE.md:96"
+  - reference: "Video Editor/"
+    found_in:
+      - ".claude/docs/layout.md:20"
+  - reference: "Work/job-radar/leads.json"
+    found_in:
+      - ".claude/docs/job-hunt.md:30"
+  - reference: "Work/posts/de-slop-log.md"
+    found_in:
+      - ".claude/skills/de-slop/SKILL.md:31"
+      - ".claude/skills/de-slop/SKILL.md:142"
+  - reference: "active-agents.json"
+    found_in:
+      - ".claude/commands/orchestrate.md:19"
+      - ".claude/commands/wrap-up.md:10"
+  - reference: "agents\\market-research-agent.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:59"
+  - reference: "angles.md"
+    found_in:
+      - ".claude/skills/draft-post/SKILL.md:29"
+  - reference: "animation.md"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:138"
+      - ".claude/skills/diagram-design/SKILL.md:335"
+  - reference: "brand.md"
+    found_in:
+      - ".claude/skills/de-slop/references/output-format.md:35"
+  - reference: "campaign-strategy.md"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:30"
+  - reference: "changes.jsonl"
+    found_in:
+      - ".claude/commands/wrap-up.md:34"
+  - reference: "company-fit.md"
+    found_in:
+      - ".claude/skills/de-slop/SKILL.md:157"
+  - reference: "contexts/"
+    found_in:
+      - ".claude/skills/de-slop/SKILL.md:57"
+      - ".claude/skills/de-slop/SKILL.md:157"
+  - reference: "diagram.html"
+    found_in:
+      - "HANDOFF.md:65"
+  - reference: "dream100-research/"
+    found_in:
+      - ".claude/docs/layout.md:10"
+  - reference: "dream100-research\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:63"
+  - reference: "es.exe in %LOCALAPPDATA%\\Microsoft\\WinGet\\Packages\\voidtools.Everything.Cli_Microsoft.Winget.Source_8wekyb3d8bbwe\\ (on the user PATH; shells started before the install need that full path); Everything in C:\\Program Files\\Everything\\"
+    found_in:
+      - ".claude/tools/tools.yaml:134"
+  - reference: "example-quadrant-consultant.html"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:322"
+  - reference: "export.md"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:393"
+  - reference: "gates.py"
+    found_in:
+      - "HANDOFF.md:55"
+      - "HANDOFF.md:63"
+  - reference: "getaero-io/gtm-eng-skills"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:9"
+      - ".claude/plans/gtm-repo-landscape-study.md:24"
+      - ".claude/plans/gtm-repo-landscape-study.md:32"
+  - reference: "getaero-io/gtm-signal-scoring"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:34"
+  - reference: "getaero-io/niche-signal-discovery"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:31"
+  - reference: "gtmagents/cold-email-personalization"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:33"
+  - reference: "hook-events.jsonl"
+    found_in:
+      - ".claude/commands/lets-continue.md:21"
+  - reference: "humanizer/SKILL.md"
+    found_in:
+      - ".claude/skills/humanizer/CHANGELOG.md:28"
+  - reference: "icp.md"
+    found_in:
+      - ".claude/skills/de-slop/references/output-format.md:36"
+  - reference: "idle-wait.ps1"
+    found_in:
+      - ".claude/commands/wrap-up.md:43"
+  - reference: "index.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:88"
+  - reference: "index.yaml"
+    found_in:
+      - ".claude/commands/wrap-up.md:26"
+  - reference: "leads.html"
+    found_in:
+      - ".claude/docs/job-hunt.md:30"
+  - reference: "leads.json"
+    found_in:
+      - "HANDOFF.md:20"
+  - reference: "leads.py"
+    found_in:
+      - ".claude/docs/job-hunt.md:30"
+      - "HANDOFF.md:20"
+      - "HANDOFF.md:42"
+  - reference: "models.jsonl"
+    found_in:
+      - ".claude/commands/orchestrate.md:19"
+      - ".claude/commands/route.md:13"
+  - reference: "orchestrate.yaml"
+    found_in:
+      - ".claude/commands/lets-continue.md:21"
+      - ".claude/commands/orchestrate.md:9"
+      - ".claude/commands/orchestrate.md:11"
+      - ".claude/commands/orchestrate.md:18"
+      - ".claude/commands/wrap-up.md:10"
+  - reference: "organization.md"
+    found_in:
+      - ".claude/skills/de-slop/references/output-format.md:36"
+  - reference: "output.json"
+    found_in:
+      - ".claude/harness/flow.md:3"
+  - reference: "placement.yaml"
+    found_in:
+      - ".claude/commands/wrap-up.md:13"
+      - "CLAUDE.md:53"
+  - reference: "python3 scripts/validate-package.py"
+    found_in:
+      - ".claude/skills/humanizer/AGENTS.md:32"
+  - reference: "radar.py"
+    found_in:
+      - ".claude/docs/job-hunt.md:31"
+  - reference: "raw/"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:89"
+  - reference: "raw\\content"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:66"
+  - reference: "raw\\dream100\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:63"
+  - reference: "raw\\inbox\\processed\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:58"
+  - reference: "raw\\learning"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:66"
+  - reference: "raw\\research\\2026-08-28-stage-zero-research\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:63"
+  - reference: "raw\\research\\IDENTITY\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:58"
+  - reference: "raw\\research\\ask-ai-what-do-you-think.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:64"
+  - reference: "raw\\thoughts\\jordan-crowford.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:64"
+  - reference: "records-release.ps1"
+    found_in:
+      - "HANDOFF.md:78"
+  - reference: "records.ps1"
+    found_in:
+      - ".claude/commands/wrap-up.md:7"
+      - ".claude/commands/wrap-up.md:44"
+  - reference: "reference/"
+    found_in:
+      - ".claude/docs/layout.md:11"
+  - reference: "reference\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:64"
+  - reference: "references/contexts/"
+    found_in:
+      - ".claude/skills/de-slop/references/checks/audience.md:11"
+      - ".claude/skills/de-slop/references/checks/audience.md:21"
+  - reference: "references/contexts/marketing.md"
+    found_in:
+      - ".claude/skills/de-slop/references/checks/voice.md:12"
+  - reference: "route.yaml"
+    found_in:
+      - ".claude/commands/orchestrate.md:17"
+      - ".claude/commands/orchestrate.md:18"
+      - ".claude/commands/route.md:9"
+      - ".claude/commands/route.md:11"
+      - ".claude/commands/route.md:12"
+      - "CLAUDE.md:55"
+  - reference: "scripts/records.ps1 lock"
+    found_in:
+      - "CLAUDE.md:71"
+  - reference: "scripts/records.ps1 recent"
+    found_in:
+      - "HANDOFF.md:33"
+  - reference: "semantic-patterns.md"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:138"
+      - ".claude/skills/diagram-design/SKILL.md:260"
+  - reference: "session.json"
+    found_in:
+      - ".claude/skills/board-of-advisers/SKILL.md:162"
+  - reference: "session.yaml"
+    found_in:
+      - ".claude/commands/lets-continue.md:22"
+      - ".claude/commands/orchestrate.md:8"
+      - ".claude/commands/route.md:8"
+      - ".claude/commands/wrap-up.md:17"
+      - ".claude/commands/wrap-up.md:27"
+      - ".claude/commands/wrap-up.md:34"
+      - ".claude/commands/wrap-up.md:37"
+      - "CLAUDE.md:29"
+  - reference: "skills\\Research\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:59"
+  - reference: "skills\\content-pillar-research\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:59"
+  - reference: "skills\\de-slop\\references\\checks\\company-fit.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:59"
+  - reference: "skills\\icp-research\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:59"
+  - reference: "slide-03-v2.html"
+    found_in:
+      - ".claude/plans/carousel-visual-tooling-discovery.md:8"
+  - reference: "sources\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:58"
+  - reference: "state.yaml"
+    found_in:
+      - ".claude/commands/lets-continue.md:12"
+      - ".claude/commands/lets-continue.md:21"
+      - ".claude/commands/lets-continue.md:36"
+      - ".claude/commands/wrap-up.md:11"
+      - ".claude/commands/wrap-up.md:12"
+      - ".claude/commands/wrap-up.md:15"
+      - ".claude/commands/wrap-up.md:22"
+      - ".claude/commands/wrap-up.md:27"
+      - ".claude/commands/wrap-up.md:34"
+      - ".claude/commands/wrap-up.md:45"
+      - "CLAUDE.md:30"
+      - "CLAUDE.md:68"
+      - "CLAUDE.md:69"
+      - "CLAUDE.md:70"
+      - "CLAUDE.md:75"
+      - "CLAUDE.md:76"
+      - "HANDOFF.md:75"
+  - reference: "strategy.md"
+    found_in:
+      - ".claude/skills/de-slop/references/output-format.md:36"
+  - reference: "study/"
+    found_in:
+      - ".claude/docs/layout.md:9"
+      - ".claude/skills/study/SKILL.md:30"
+      - ".claude/skills/study/SKILL.ste.md:51"
+  - reference: "study\\"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:64"
+      - ".claude/plans/workspace-reset-two-section-layout.md:69"
+      - ".claude/plans/workspace-reset-two-section-layout.md:71"
+  - reference: "style-guide.md"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:171"
+      - ".claude/skills/diagram-design/SKILL.md:173"
+      - ".claude/skills/diagram-design/SKILL.md:175"
+  - reference: "swan-gtm/account-tier-scoring"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:31"
+  - reference: "swan-gtm/gtm-skills"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:5"
+      - ".claude/plans/gtm-repo-landscape-study.md:9"
+  - reference: "template-dark.html"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:210"
+  - reference: "template-full.html"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:210"
+  - reference: "template-motion.html"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:210"
+  - reference: "template.html"
+    found_in:
+      - ".claude/skills/diagram-design/SKILL.md:210"
+  - reference: "url"
+    found_in:
+      - ".claude/skills/anti-ai/references/tells.md:34"
+  - reference: "view.py"
+    found_in:
+      - "HANDOFF.md:20"
+      - "HANDOFF.md:63"
+  - reference: "visual.md"
+    found_in:
+      - ".claude/skills/de-slop/SKILL.md:157"
+      - ".claude/skills/de-slop/references/output-format.md:38"
+  - reference: "voice.md"
+    found_in:
+      - ".claude/skills/de-slop/SKILL.md:157"
+      - ".claude/skills/de-slop/references/output-format.md:35"
+  - reference: "wiki/"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:89"
+  - reference: "wiki/concepts/gtm-repo-landscape.md"
+    found_in:
+      - ".claude/plans/gtm-repo-landscape-study.md:53"
+  - reference: "wiki\\CLAUDE.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:65"
+  - reference: "wiki\\companies\\posting-machine-ai.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:63"
+  - reference: "wiki\\concepts\\gtm-repo-landscape.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:64"
+  - reference: "wiki\\content-pipeline"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:66"
+  - reference: "wiki\\index.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:65"
+  - reference: "wiki\\log.md"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:65"
+  - reference: "wiki\\sources"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:66"
+slash_commands:
+  - reference: "/better"
+    found_in:
+      - "HANDOFF.md:31"
+      - "HANDOFF.md:76"
+  - reference: "/caveman"
+    found_in:
+      - ".claude/skills/caveman-help/SKILL.md:20"
+      - ".claude/skills/caveman-help/SKILL.md:38"
+  - reference: "/caveman lite"
+    found_in:
+      - ".claude/skills/caveman-help/SKILL.md:19"
+  - reference: "/caveman lite|full|ultra"
+    found_in:
+      - ".claude/skills/caveman/SKILL.md:19"
+  - reference: "/caveman ultra"
+    found_in:
+      - ".claude/skills/caveman-help/SKILL.md:21"
+  - reference: "/caveman wenyan"
+    found_in:
+      - ".claude/skills/caveman-help/SKILL.md:23"
+  - reference: "/caveman wenyan-lite"
+    found_in:
+      - ".claude/skills/caveman-help/SKILL.md:22"
+  - reference: "/caveman wenyan-ultra"
+    found_in:
+      - ".claude/skills/caveman-help/SKILL.md:24"
+  - reference: "/caveman-commit"
+    found_in:
+      - ".claude/skills/caveman-help/SKILL.md:32"
+  - reference: "/caveman-help"
+    found_in:
+      - ".claude/skills/caveman-help/SKILL.md:34"
+  - reference: "/caveman-review"
+    found_in:
+      - ".claude/skills/caveman-help/SKILL.md:33"
+  - reference: "/challenge"
+    found_in:
+      - "HANDOFF.md:32"
+      - "HANDOFF.md:77"
+  - reference: "/clear"
+    found_in:
+      - "CLAUDE.md:77"
+  - reference: "/compact"
+    found_in:
+      - "CLAUDE.md:77"
+  - reference: "/daily"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:71"
+      - ".claude/plans/workspace-reset-two-section-layout.md:99"
+  - reference: "/desk"
+    found_in:
+      - "CLAUDE.md:69"
+      - "HANDOFF.md:35"
+      - "HANDOFF.md:75"
+  - reference: "/doctor-tools"
+    found_in:
+      - "HANDOFF.md:71"
+  - reference: "/github-review"
+    found_in:
+      - "HANDOFF.md:45"
+      - "HANDOFF.md:64"
+  - reference: "/humanizer"
+    found_in:
+      - ".claude/skills/humanizer/README.md:31"
+  - reference: "/humanizer:humanizer"
+    found_in:
+      - ".claude/skills/humanizer/README.md:40"
+  - reference: "/lets-continue"
+    found_in:
+      - ".claude/commands/wrap-up.md:22"
+      - ".claude/commands/wrap-up.md:33"
+      - "CLAUDE.md:105"
+      - "CLAUDE.md:106"
+      - "HANDOFF.md:73"
+  - reference: "/report"
+    found_in:
+      - "HANDOFF.md:30"
+  - reference: "/route on"
+    found_in:
+      - "CLAUDE.md:55"
+      - "HANDOFF.md:81"
+  - reference: "/route on|off"
+    found_in:
+      - "HANDOFF.md:81"
+  - reference: "/status"
+    found_in:
+      - ".claude/plans/workspace-reset-two-section-layout.md:71"
+      - ".claude/plans/workspace-reset-two-section-layout.md:99"
+  - reference: "/week-check"
+    found_in:
+      - ".claude/commands/week-check.md:5"
+  - reference: "/weekly"
+    found_in:
+      - ".claude/commands/week-check.md:5"
+  - reference: "/wrap-up"
+    found_in:
+      - ".claude/commands/lets-continue.md:10"
+      - ".claude/commands/lets-continue.md:12"
+      - ".claude/commands/lets-continue.md:36"
+      - "CLAUDE.md:75"
+      - "CLAUDE.md:77"
+      - "CLAUDE.md:106"
+      - "CLAUDE.md:115"
+      - "HANDOFF.md:73"
+found_count_by_file:
+  ".claude/HARNESS.md": 4
+  ".claude/agents/executor.md": 8
+  ".claude/agents/reader.md": 4
+  ".claude/agents/reviewer.md": 3
+  ".claude/commands/doctor-tools.md": 0
+  ".claude/commands/github-review.md": 0
+  ".claude/commands/lets-continue.md": 3
+  ".claude/commands/orchestrate.md": 3
+  ".claude/commands/route.md": 2
+  ".claude/commands/week-check.md": 9
+  ".claude/commands/wrap-up.md": 12
+  ".claude/docs/cloud-sessions.md": 5
+  ".claude/docs/content-creation.md": 0
+  ".claude/docs/git.md": 3
+  ".claude/docs/human-truth.md": 0
+  ".claude/docs/job-hunt.md": 1
+  ".claude/docs/layout.md": 15
+  ".claude/docs/session-pipeline.md": 5
+  ".claude/harness/contract.schema.json": 0
+  ".claude/harness/flow.md": 2
+  ".claude/harness/gates.yaml": 0
+  ".claude/harness/output.schema.json": 0
+  ".claude/harness/runs/2026-10-08-harness-gates-v1/contract.json": 0
+  ".claude/harness/runs/2026-10-08-harness-gates-v1/output.json": 0
+  ".claude/harness/runs/2026-10-08-review-document/contract.json": 0
+  ".claude/harness/runs/2026-10-08-review-document/output.json": 0
+  ".claude/jev-map/cloud-sessions.md": 1
+  ".claude/jev-map/content-creation.md": 1
+  ".claude/jev-map/git.md": 1
+  ".claude/jev-map/human-truth.md": 1
+  ".claude/jev-map/job-hunt.md": 1
+  ".claude/jev-map/tools.md": 1
+  ".claude/launch.json": 0
+  ".claude/orchestration.yaml": 0
+  ".claude/plans/carousel-visual-tooling-discovery.md": 0
+  ".claude/plans/gtm-repo-landscape-study.md": 1
+  ".claude/plans/workspace-reset-two-section-layout.md": 32
+  ".claude/routing.yaml": 0
+  ".claude/settings.json": 0
+  ".claude/settings.local.json": 0
+  ".claude/skills/anti-ai/SKILL.md": 5
+  ".claude/skills/anti-ai/evals/evals.json": 0
+  ".claude/skills/anti-ai/references/tells.md": 0
+  ".claude/skills/anti-ai/references/wordbank.md": 0
+  ".claude/skills/board-of-advisers/SKILL.md": 0
+  ".claude/skills/caveman-commit/SKILL.md": 0
+  ".claude/skills/caveman-help/SKILL.md": 3
+  ".claude/skills/caveman-review/SKILL.md": 0
+  ".claude/skills/caveman/SKILL.md": 0
+  ".claude/skills/de-slop/SKILL.md": 11
+  ".claude/skills/de-slop/references/checks/ai-writing.md": 0
+  ".claude/skills/de-slop/references/checks/artifacts.md": 0
+  ".claude/skills/de-slop/references/checks/audience.md": 0
+  ".claude/skills/de-slop/references/checks/consistency.md": 0
+  ".claude/skills/de-slop/references/checks/factual-accuracy.md": 0
+  ".claude/skills/de-slop/references/checks/readability.md": 0
+  ".claude/skills/de-slop/references/checks/visual.md": 0
+  ".claude/skills/de-slop/references/checks/voice.md": 0
+  ".claude/skills/de-slop/references/contexts/_template.md": 0
+  ".claude/skills/de-slop/references/contexts/marketing.md": 2
+  ".claude/skills/de-slop/references/contexts/sales.md": 0
+  ".claude/skills/de-slop/references/contexts/support.md": 0
+  ".claude/skills/de-slop/references/output-format.md": 0
+  ".claude/skills/diagram-design/SKILL.md": 95
+  ".claude/skills/draft-post/SKILL.md": 6
+  ".claude/skills/humanizer/.claude-plugin/marketplace.json": 0
+  ".claude/skills/humanizer/.claude-plugin/plugin.json": 0
+  ".claude/skills/humanizer/.cursor-plugin/plugin.json": 0
+  ".claude/skills/humanizer/.github/ISSUE_TEMPLATE/config.yml": 0
+  ".claude/skills/humanizer/.github/ISSUE_TEMPLATE/new-pattern.yml": 0
+  ".claude/skills/humanizer/.github/ISSUE_TEMPLATE/rewrite-problem.yml": 0
+  ".claude/skills/humanizer/.github/workflows/validate.yml": 0
+  ".claude/skills/humanizer/AGENTS.md": 20
+  ".claude/skills/humanizer/CHANGELOG.md": 2
+  ".claude/skills/humanizer/README.md": 2
+  ".claude/skills/humanizer/SKILL.md": 0
+  ".claude/skills/humanizer/agents/openai.yaml": 0
+  ".claude/skills/sharp-analysis/SKILL.md": 0
+  ".claude/skills/simulate-perspectives/SKILL.md": 0
+  ".claude/skills/study/SKILL.md": 9
+  ".claude/skills/study/SKILL.ste.md": 8
+  ".claude/templates/agent.template.md": 3
+  ".claude/templates/handoff.template.md": 0
+  ".claude/templates/pipeline.template.yaml": 0
+  ".claude/templates/section.template.yaml": 0
+  ".claude/templates/tools.entry.template.yaml": 0
+  ".claude/templates/worker-brief.template.yaml": 0
+  ".claude/templates/worker-progress.template.yaml": 0
+  ".claude/templates/workflow.template.md": 0
+  ".claude/tools/tools.yaml": 0
+  "CLAUDE.md": 47
+  "HANDOFF.md": 51
+  "workspace.yaml": 1

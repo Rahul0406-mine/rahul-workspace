@@ -1,0 +1,46 @@
+# Brief for phase 2 step 12, job 12c: run the old guard and records tests against the built hooks (decision 138, choice 1).
+step_id: 12c-old-tests
+task: harness-v2
+role: executor
+goal: Make the old guard suite (seven files) and the old records suite (one file) run against the built hooks, so the protection that is live today is proven not to be lost when the build is placed.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. The built hooks are in Building/harness-v2/build/.claude/hooks/ (chat-lib.ps1, close-check.ps1, guard-lib.ps1, guard-pre.ps1, permission-words.ps1, plan-approval.ps1) and the rule data in Building/harness-v2/build/.claude/harness/guardrails.json, which guard-lib.ps1 reads from <workspace>/.claude/harness/guardrails.json. All other hooks stay as they are live in E:/Workspace/.claude/hooks/. The orchestrator copied two old suites, unchanged, into the build:
+  - Building/harness-v2/tests/old-guard/ - seven files from the guard timeout fix (test-lib.ps1 helpers; test-guard-pre.ps1, test-records-route.ps1, test-worker-guard.ps1, test-worker-context-watch.ps1, test-main-hooks.ps1, test-backstop.ps1). New-Sandbox in test-lib.ps1 copies hooks from '..\hooks' (a folder that does not exist here) and several files dot-source '..\hooks\chat-lib.ps1'. Suites with a -Target parameter ran against the retired standalone hooks (old) or guard-pre.ps1 (combined).
+  - Building/harness-v2/tests/old-records/run-tests.ps1 - the records suite (lock, release, sweep, recent, transcript newline; 43 checks). It copies its hooks and scripts from its own parent folder, and its guard cases run the retired records-guard.ps1.
+
+  Part 1, old-guard. Change only the sandbox source: New-Sandbox copies every *.ps1 from E:/Workspace/.claude/hooks/ (resolve from $PSScriptRoot, four levels up, never a fixed drive path), then every *.ps1 from Building/harness-v2/build/.claude/hooks/ over them, and copies the built guardrails.json to <sandbox>/.claude/harness/guardrails.json. Every dot-source of '..\hooks\chat-lib.ps1' uses the built chat-lib.ps1. Make combined the default Target where the parameter exists (the standalone guards are retired; the old target is gone). Then run each file with & inside your shell.
+  Part 2, old-records. Same sandbox source (live hooks with built hooks over them, built guardrails.json; scripts from E:/Workspace/scripts/). Its guard cases run guard-pre.ps1 instead of records-guard.ps1; a deny is exit code 2 or exit code 0 with a JSON deny (copy Test-Denied from old-guard/test-lib.ps1). Any child process it starts runs with no window: replace & powershell calls with System.Diagnostics.Process and CreateNoWindow (copy Invoke-Hook from old-guard/test-lib.ps1). It must still never touch the live workspace.
+
+  For every failing case decide, and write in the progress file, one of:
+  (a) expected change - the built design changed this behavior on purpose. Name the source: a row name in Building/harness-v2/design/guardrail-matrix.yaml or a line in Building/harness-v2/design/harness-architecture.md (for example the guard now answers with a JSON deny instead of exit code 2, or the context watch fix counts edits at most 100 tokens). Update the expectation and add a one line comment naming that source.
+  (b) defect in the build - the old protection is lost or a false block appears. Do not change the test and do not fix the hook; list it with the case name, input, expected, actual.
+  (c) test depends on something that no longer exists (a retired hook file, a removed helper). Remove the case only when a case in Building/harness-v2/tests/test-guard-rules.ps1 covers the same behavior (name that case); otherwise mark it (b).
+  Never weaken a block case to make it pass.
+read_first:
+  - Building/harness-v2/tests/old-guard/test-lib.ps1 (whole, 84 lines)
+  - the head (first 40 lines) of each other old test file, then the failing cases only
+  - Building/harness-v2/tests/old-records/run-tests.ps1 lines 1 to 60, then the failing cases only
+  - Building/harness-v2/design/guardrail-matrix.yaml - Grep "name:" for the row list; read a row only when you cite it
+  - Building/harness-v2/build/.claude/hooks/guard-pre.ps1 lines 1 to 40 (what it runs and the deny shape)
+match_style_of:
+  - Building/harness-v2/tests/old-guard/test-lib.ps1
+write_to:
+  - Building/harness-v2/tests/old-guard/ (any of its files)
+  - Building/harness-v2/tests/old-records/run-tests.ps1
+done: |
+  Every old-guard file and run-tests.ps1 runs against live hooks overlaid with the built hooks and the built guardrails.json; no fixed drive paths; no visible window; every case passes, or is an expected change with a named source, or is listed as a defect, or was removed with the covering case named; totals per file before and after.
+progress_file: Building/harness-v2/progress/12c-old-tests.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and your progress file (test sandboxes live in $env:TEMP and are deleted at the end)
+  - Never write records, anything in chats/, .claude/, scripts/ or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Never open a visible window - run scripts with & inside your shell; start any child process through System.Diagnostics.Process with CreateNoWindow
+  - Edit files with the Edit tool only
+  - Never change a file under Building/harness-v2/build/; defects go to the progress file
+  - No em dashes and no abbreviations in files or your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Write the progress file after each test file
+  - If the spec is unclear or wrong, stop, write the doubt in the progress file and return
+return: |
+  Per test file - total, pass, fail before and after; every expected change with its source; every defect with input, expected, actual; every removed case with its covering case; open doubts. End with your progress.

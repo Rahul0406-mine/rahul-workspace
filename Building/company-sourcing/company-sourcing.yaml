@@ -1,0 +1,84 @@
+﻿# company-sourcing.yaml: the Job Hunt pipeline that lists accelerators, venture firms and the companies they back.
+# First step of the company first Job Hunt (DEC-148). Its company list feeds company study and company research.
+# Follows .claude/templates/pipeline.template.yaml version 2.
+
+name: company-sourcing
+project: job-hunt
+version: 1
+updated: 2026-10-22
+purpose: Build one list of accelerators and venture firms and one list of the companies they back, so companies are studied before any job posting.
+trigger: Rahul asks to source companies, or to add sources or refresh the company list.
+upstream_pipelines: []
+inputs:
+  - {name: Scope rules, path: decisions.jsonl, required: true, made_by: Rahul}
+  - {name: Source list, path: Work/company-radar/sources.json, required: false, made_by: company-sourcing}
+responsible: main session
+skills: []
+tools:
+  - opencli brave search and duckduckgo search (free, DEC-151)
+  - WebFetch
+  - exa (paid, at most five calls at a time, DEC-150)
+  - yc-oss public API (https://yc-oss.github.io/api/companies/all.json)
+  - sgai ScrapeGraph (paid, at most five calls at a time): fallback only when WebFetch, the Python script and opencli all fail on a page
+  - Selenium headless Chrome in .venv-jobtools (free, no window) for portfolio pages that load with JavaScript
+  - Jina reader (free, rate limited) after headless Chrome
+fetch_order: plain request with detail pages followed, then headless Chrome, then Jina reader, then ScrapeGraph only on Rahul's yes
+descriptions: every source and every company without a Y Combinator one-liner gets its own homepage meta description, Open Graph description or title (sourcing.py describe-sources, describe-companies); none is written by Claude, a miss is "not found" with the reason
+templates: []
+steps:
+  - name: Build the accelerator list
+    done_by: main session
+    reads:
+      - decisions.jsonl
+    does: Search free sources for accelerator lists in the agreed regions (DEC-149), then find each accelerator's website and portfolio page. Exa only for gaps, five calls at a time.
+    writes:
+      - Work/company-radar/sources.json
+    check: Every accelerator has a website, a portfolio link or a stated reason, a country and a checked date.
+  - name: Build the venture firm list
+    done_by: main session
+    reads:
+      - decisions.jsonl
+    does: Find public lists of the most active early stage and seed investors in the agreed regions and add each firm with its portfolio page.
+    writes:
+      - Work/company-radar/sources.json
+    check: Every venture firm has a website, a portfolio link or a stated reason, a country and a checked date.
+  - name: Show the source list to Rahul
+    done_by: main session
+    reads:
+      - Work/company-radar/sources.json
+    does: Show the source count by type and country and which portfolio pages look fetchable. Company pulling starts only after Rahul says go.
+    writes: []
+    check: Rahul said go in chat.
+  - name: Pull companies
+    done_by: main session
+    reads:
+      - Work/company-radar/sources.json
+    does: Pull Y Combinator from the yc-oss API first, then each source largest first, by script when the page or an open data file allows it, otherwise WebFetch or a read only browser read. Record how each source was fetched and its count; a failure records its reason and the run moves on.
+    writes:
+      - Work/company-radar/raw/<source>.json
+      - Work/company-radar/sources.json
+    check: Every source has a company count or a failure reason.
+  - name: Merge and tag
+    done_by: script
+    reads:
+      - Work/company-radar/raw/<source>.json
+    does: Run sourcing.py merge to join records by website domain, list every backer, and set status and region tags.
+    writes:
+      - Work/company-radar/companies.json
+    check: companies.json parses and no two records share a website domain.
+  - name: Build the view
+    done_by: script
+    reads:
+      - Work/company-radar/companies.json
+    does: Run view.py to build the table. The default view hides public, acquired, shut down and out of region companies.
+    writes:
+      - Work/company-radar/companies.html
+    check: companies.html opens and the default view shows only active companies in the agreed regions or with unknown location.
+output:
+  - {path: Work/company-radar/sources.json, format: json, versioned: false}
+  - {path: Work/company-radar/companies.json, format: json, versioned: false}
+  - {path: Work/company-radar/companies.html, format: html, versioned: false}
+approval: Rahul says go after the source list and before company pulling.
+failure_and_retry: A source that blocks or fails is logged with its reason and skipped. Same failure twice on one source, stop and show Rahul. A field with no source is left empty, not guessed.
+done_when: Every source has a company count or a failure reason, companies.json holds one record per company, and the view opens.
+evidence: Work/company-radar/sources.json, Work/company-radar/companies.json and Work/company-radar/companies.html.

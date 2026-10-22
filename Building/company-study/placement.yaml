@@ -1,0 +1,8 @@
+# Files built for plan chats/2026-10-22-company-study/plan-company-study.md. Nothing moves until Rahul says "place them".
+files:
+  - {file: screen_list.py, live_path: none (record kept for reference), status: built, note: rebuilds the 43 candidates from Building/company-sourcing into raw/candidates.json}
+  - {file: raw/candidates.json, live_path: none (record kept for reference), status: built}
+  - {file: screen.yaml, live_path: none (record kept for reference), status: built, note: step one result, 34 kept, 9 dropped}
+  - {file: study.py, live_path: to be decided, status: todo}
+  - {file: raw/yc-pages.json, live_path: to be decided, status: todo}
+  - {file: study.md, live_path: to be decided, status: todo}

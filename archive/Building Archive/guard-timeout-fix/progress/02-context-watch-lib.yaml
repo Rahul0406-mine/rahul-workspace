@@ -1,0 +1,13 @@
+step_id: 02-context-watch-lib
+agent_type: executor
+status: done
+done_so_far:
+  - Wrote context-watch-lib.ps1 with Get-CallEstimate and Invoke-ContextWatch
+  - Rewrote subagent-context-watch.ps1 as a thin wrapper
+  - Ran both tests: 50 PASS 0 FAIL and 14 PASS 0 FAIL
+files_written:
+  - Building/guard-timeout-fix/hooks/context-watch-lib.ps1 (shared context watch logic, prints nothing, reads no input)
+  - Building/guard-timeout-fix/hooks/subagent-context-watch.ps1 (wrapper that reads stdin, calls the library, prints)
+next: []
+open_doubts: []
+updated: 2026-10-19

@@ -1,0 +1,24 @@
+step_id: 11-review-fixes-hooks
+agent_type: executor
+status: done
+done_so_far:
+  - items 1 to 9 written and tested
+  - every hook, test and script parses; all nine test files print 0 FAIL
+files_written:
+  - hooks/chat-lib.ps1
+  - hooks/worker-guard.ps1
+  - hooks/subagent-context-watch.ps1
+  - hooks/route-report.ps1
+  - hooks/context-watch.ps1
+  - hooks/log-io.ps1
+  - scripts/save-conversation.ps1
+  - tests/test-route-report.ps1
+  - tests/test-worker-guard.ps1
+  - tests/test-worker-context-watch.ps1
+  - tests/test-main-hooks.ps1
+  - tests/test-chat-lib.ps1
+next: none
+open_doubts:
+  - a text line is counted as its length (up to 2000) plus one for the line break
+  - existing context watch tests were changed where the new rules change the answer (155K instead of 140K without orchestrate, multi-line big files, limit 100 lines estimate 2500)
+updated: 2026-10-18

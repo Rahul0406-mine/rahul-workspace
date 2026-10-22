@@ -1,0 +1,59 @@
+# Brief for phase 2 step 14, job 14a: make the harness tests run both from Building/harness-v2/tests/ (against the build) and from E:/Workspace/tests/ (against the live hooks) once placed.
+step_id: 14a-test-rewire
+task: harness-v2
+role: executor
+goal: Rahul approved placing the tests in E:/Workspace/tests/ (decision 138); today every test file finds the hooks through fixed relative paths into Building/harness-v2/build/, so moved as they are they would point at nothing. Make the paths found, not fixed, so the same files work in both places.
+spec: |
+  Context (you start with no memory): E:/Workspace is placing a hook harness. The built hooks are in Building/harness-v2/build/.claude/ (hooks/ and harness/guardrails.json). The tests are in Building/harness-v2/tests/ (five top level test files, run-all.ps1, old-guard/ with six test files and test-lib.ps1, old-records/run-tests.ps1). After placement the build files are copied to E:/Workspace/.claude/ and the tests folder is copied as it is to E:/Workspace/tests/ (same inner layout: tests/old-guard/, tests/old-records/). The build folder stays in Building until it is archived later, so after placement both places exist for a while; a placed test must use the live .claude, never the build.
+
+  1. Write Building/harness-v2/tests/test-paths.ps1, dot-sourced by every test file that needs a path. It sets, from the folder of the file that dot-sources it (pass $PSScriptRoot in, or use $PSScriptRoot of test-paths.ps1 itself and the known depth; pick one and say which):
+     - $WorkspaceRoot: the nearest folder above the tests folder that holds CLAUDE.md and a .claude folder (walk up; stop at the drive root and throw a plain error if none).
+     - $HarnessUnderTest: the .claude folder whose hooks are tested. When the tests folder is Building/harness-v2/tests (its parent folder holds build/.claude/hooks/guard-pre.ps1), it is that build/.claude. Otherwise it is $WorkspaceRoot/.claude.
+     - $LiveHooks: $WorkspaceRoot/.claude/hooks.
+     - $TestingBuild: true when $HarnessUnderTest is the build, false when it is the live .claude.
+     Plain ASCII, no em dashes, comment header in the style of the other test files.
+  2. Change every fixed path in the test files to use these variables. Known places (Grep "PSScriptRoot" in Building/harness-v2/tests to find all): test-guard-rules.ps1 lines 7 and 8; test-plan-approval.ps1 line 6; test-permission-words.ps1 line 7; test-close-check.ps1 line 6; test-prohibited-cases.ps1 lines 8, 9 and the live guard timing sandbox around line 474; old-guard/test-lib.ps1 lines 14 to 22 (workspace root, live hooks, built hooks overlay, guardrails.json copy); old-guard/test-records-route.ps1 line 10; old-guard/test-worker-context-watch.ps1 line 9; old-guard/test-worker-guard.ps1 line 10; old-records/run-tests.ps1 lines 11 and 12 and wherever $built is used.
+  3. Behavior when $TestingBuild is false (placed):
+     - old-guard/test-lib.ps1 and old-records/run-tests.ps1: copy the live hooks only (no overlay), and the live .claude/harness/guardrails.json.
+     - test-prohibited-cases.ps1 timing: built and live are the same files, so time the live guard only and record the live rows with a note "placed, no comparison"; the 1000 millisecond median limit still applies to the guard under test.
+     - test-records-route.ps1 line 10 check: look for guard-pre.ps1 under $HarnessUnderTest.
+     - Every "Run:" comment line names both run forms (Building/harness-v2/tests/... and tests/...).
+  4. run-all.ps1 needs no path change (it uses $PSScriptRoot); check it still passes -Sandbox to old-records/run-tests.ps1.
+  5. Run run-all.ps1 from Building/harness-v2/tests/ (it must still test the build): every file passes, totals equal the last run (test-guard-rules 200, test-plan-approval 16, test-permission-words 37, test-close-check 47, test-prohibited-cases 87, old guard 210, old records 45; total 642). It takes about 9 minutes; run it in your shell with &, no visible window.
+  6. Prove the placed form without touching the live workspace: make a sandbox copy under $env:TEMP of a minimal workspace (CLAUDE.md, .claude/hooks/ holding the build hooks plus the live context-watch-lib.ps1 and the live hooks the old suites need, .claude/harness/guardrails.json from the build, scripts/ copied from E:/Workspace/scripts/, and the tests folder copied to <sandbox>/tests/). Run <sandbox>/tests/test-plan-approval.ps1 and <sandbox>/tests/old-guard/test-main-hooks.ps1 there and confirm they test the sandbox .claude (print $HarnessUnderTest once at the start of each test file run so the path is visible). Delete the sandbox after.
+read_first:
+  - Building/harness-v2/tests/test-guard-rules.ps1 lines 1 to 40 (the sandbox setup every file copies)
+  - Building/harness-v2/tests/old-guard/test-lib.ps1 lines 1 to 40
+  - Building/harness-v2/tests/old-records/run-tests.ps1 lines 1 to 60
+  - Building/harness-v2/tests/test-prohibited-cases.ps1 lines 1 to 30 and 465 to 500
+  - Building/harness-v2/tests/run-all.ps1 (whole)
+match_style_of:
+  - Building/harness-v2/tests/test-guard-rules.ps1
+write_to:
+  - Building/harness-v2/tests/test-paths.ps1
+  - Building/harness-v2/tests/test-guard-rules.ps1
+  - Building/harness-v2/tests/test-plan-approval.ps1
+  - Building/harness-v2/tests/test-permission-words.ps1
+  - Building/harness-v2/tests/test-close-check.ps1
+  - Building/harness-v2/tests/test-prohibited-cases.ps1
+  - Building/harness-v2/tests/run-all.ps1 (only if step 4 finds a change is needed)
+  - Building/harness-v2/tests/old-guard/test-lib.ps1, test-records-route.ps1, test-worker-context-watch.ps1, test-worker-guard.ps1 and any other old-guard file Grep shows a fixed path in
+  - Building/harness-v2/tests/old-records/run-tests.ps1
+done: |
+  No test file holds a fixed path into build/ or a fixed count of parent folders to the workspace; all paths come from test-paths.ps1. run-all.ps1 from Building/harness-v2/tests/ passes with the same totals (642). The sandbox placed run of two files tests the sandbox .claude and passes. No live file touched; no visible window; plain ASCII; no em dashes.
+progress_file: Building/harness-v2/progress/14a-test-rewire.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and your progress file (sandboxes live in $env:TEMP and are deleted at the end)
+  - Never write records, anything in chats/, .claude/, tests/ at the workspace root, or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never change a file under Building/harness-v2/build/
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Never open a visible window - run scripts with & inside your shell; start any child process through System.Diagnostics.Process with CreateNoWindow
+  - Do not change what any test asserts; only how it finds files. If a case fails after the change, find the path cause; never edit the expectation
+  - Use Write for the new file and Edit for changes
+  - No em dashes and no abbreviations in files or your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Write the progress file after every three files changed
+  - If the spec is unclear or wrong, stop, write the doubt in the progress file and return
+return: |
+  Files changed, one line each with what changed; the run-all totals per file; the sandbox placed run result with the printed path; anything not done and why; doubts. End with your progress.

@@ -1,0 +1,42 @@
+# Brief for phase 2 step 3, review 2: reviewer grades the design after fix round 1.
+step_id: 03h-design-review-2
+task: harness-v2
+role: reviewer
+goal: Confirm that fix round 1 closed every defect from review 1 without new ones, so Rahul reviews a design that passed. A second failure stops the work and goes to Rahul.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Stage A is design only. Review 1 (brief Building/harness-v2/briefs/03e-design-review.yaml) passed harm-ranking.yaml and harness-architecture.md and failed guardrail-matrix.yaml and file-spec.yaml. All four files are in Building/harness-v2/design/.
+
+  Review 1 defects and the intended fix (check each is applied and true):
+  1. Matrix row GUARD-02 claimed a routing condition guard-lib.ps1 never reads. Fix: no routing condition; applies to every reader, executor or reviewer call; test main-session-write-allows; executor git block named, not lifted by the commit or push words; test executor-git-with-commit-word-blocks. Evidence: .claude/hooks/guard-lib.ps1 lines 51 to 72.
+  2. Matrix fail_closed said every script exits 2 to block. Fix: guard-pre.ps1 blocks with a JSON deny and exits 0; other hooks never block; validate_run.py and chat-save.ps1 exit non-zero on a failed check. Evidence: .claude/hooks/guard-pre.ps1.
+  3. Matrix GUARD-30 named x.yaml and linkedin.yaml. Fix: job-hunt.yaml, posts.yaml or workspace.yaml; test posts-path-selects-posts-policy; replacement note.
+  4. File spec existing test entries had no build path. Fix: build paths under Building/harness-v2/tests/, disposition retained (copied from the archive build record on Rahul's yes to architecture decision 1), first doubt rewritten.
+  5. File spec had no wrap-up.md entry and validate_run.py facts were wrong. Fix: new .claude/commands/wrap-up.md entry (revised, build step 9, GUARD-28 runner); validate_run.py invoked_by step 9; users_found says nothing calls it today; jsonschema install note; summary 57 entries, revised 20, markdown 11; architecture says 57 and lists /wrap-up in step 9.
+  6. Matrix GUARD-12 would block archive writes CLAUDE.md requires. Fix: shell scan treats archive paths as targets only for read commands; reading the two record archives always allowed; tests move-building-folder-into-archive-allows, decisions-archive-append-allows, archive-read-by-shell-cat-blocks.
+  7. Plan approval lasted the whole chat. Fix: guard-pre.ps1 deletes plan-approved on PreToolUse for ExitPlanMode; limits say a task without plan mode reuses the last approval; test second-plan-without-approval-blocks; GUARD-32 test new-exit-plan-mode-call-deletes-old-approval; architecture carrier table says "until the next plan".
+  Review 1 notes also applied: matrix header says designed to hold in both permission modes, step 15 confirms bypass; GUARD-03 limit corrected; row ids out of sentences; blocks stay in hook-events.jsonl noted against Part 4; architecture line on gates.yaml and flow.md corrected; 320 milliseconds sourced to the guard fix record.
+
+  Then check for new defects the edits may have caused: the matrix and file spec parse as YAML (use Grep and Read; if you cannot run Python, say so); summary counts still match (matrix 34 rows, statuses 2, 2, 3, 27; file spec 57 entries); every one of the 79 harm ranking candidates still appears exactly once in the matrix (row source_rules or not_taken); every matrix row is still owned by a file spec entry (coverage); the three files agree on file names, carrier words and counts; no em dashes; no rule, decision or gate codes in sentences.
+
+  Grade pass or fail per file and overall. Fail only on defects that would mislead Rahul or the stage B build. Lesser points are notes. For each defect: file, location, evidence, exact fix.
+read_first:
+  - Building/harness-v2/briefs/03e-design-review.yaml (the first review's brief, for the standard)
+  - Building/harness-v2/design/guardrail-matrix.yaml (summary, rows GUARD-02, 03, 12, 15, 27, 30, 32, fail_closed, header)
+  - Building/harness-v2/design/file-spec.yaml (lines 1 to 70, then the validate_run.py, wrap-up.md, guard-pre.ps1, gates.yaml, flow.md and test entries, and the doubts; Grep for the rest; do not read it whole)
+  - Building/harness-v2/design/harness-architecture.md (whole, about 290 lines)
+  - .claude/hooks/guard-lib.ps1 lines 40 to 130 and .claude/hooks/guard-pre.ps1
+match_style_of: []
+write_to: []
+done: |
+  A verdict per defect (closed or open, with evidence), per file and overall; any new defect with file, location, evidence and exact fix; notes separate; checks run listed.
+progress_file:
+resume_from:
+limits:
+  - Read only; write nothing
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Keep your context under about 100K; read large files by section
+  - If something cannot be checked, say so; do not guess
+return: |
+  Overall verdict; the seven defects each closed or open; per file verdict; new defects numbered with file, location, evidence, exact fix; notes; checks run. End with your progress.

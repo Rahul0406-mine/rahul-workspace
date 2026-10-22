@@ -1,0 +1,12 @@
+# worker-progress.template.yaml: the file a worker keeps while it works, and writes before it returns.
+# Lives at Building/<task>/progress/<step id>.yaml. A fresh worker on the same step starts from it.
+# Written by workers that can write files (executor). Read-only workers end their answer with the same fields instead.
+
+step_id:
+agent_type:         # executor, or another type that can write files
+status:             # working, done, stopped at context limit, stopped on unclear spec
+done_so_far: []     # each finished part, one line
+files_written: []   # path and one line on what is in it
+next: []            # what is left, in order, specific enough for a fresh worker
+open_doubts: []     # anything unclear in the spec or found while working
+updated:            # time of the last write

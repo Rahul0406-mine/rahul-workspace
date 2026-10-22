@@ -1,0 +1,1339 @@
+# file-spec.yaml: the file specification for phase 2 of the workspace restructure (master brief phase 2, plan step 3).
+# It lists every existing harness file and every proposed file, says what each one is responsible for, what rows of guardrail-matrix.yaml it holds, and whether stage B builds, changes or leaves it.
+# Rule: stage B changes only files with a stated responsibility here. A proposed file that is not needed has disposition "not created" and a reason; nothing is built to make the structure look complete.
+# Approved design: no new guard.ps1; guard-pre.ps1 is the engine and reads .claude/harness/guardrails.json. Where Part 4 of the parent plan says guard.ps1, read guard-pre.ps1.
+# Script conventions carried from Part 4: exit 0 allows; a block is a JSON deny from guard-pre.ps1, the only blocking hook; a malformed input or a missing guardrails.json blocks protected actions only (see fail_closed in guardrail-matrix.yaml) and never blocks reads; every decision is one line, in hook-events.jsonl for blocks and in changes.jsonl for warnings and records.
+# Fields per entry: file, type, disposition, build_path, live_path, build_step, then the twelve master brief fields (canonical_responsibility, why_it_exists, inputs, outputs_and_side_effects, dependencies, when_it_executes, invoked_by, rules_enforced, rules_documented_only, failure_behavior, tests_required, disposition), then extras for the type.
+# rules_enforced and rows_demonstrated name rows of guardrail-matrix.yaml. A row may appear in more than one file when one file defines the data and another runs the check; the entry says which.
+# Test files carry rows_demonstrated instead of rules_enforced content. Build paths: build/ mirrors the live path, tests/ and reports/ hold the rest, all inside Building/harness-v2/.
+# Extras by type: python_scripts, powershell_hooks, configuration_files, markdown_files (master brief file_spec_extras). Test, report and record files have none.
+
+summary:
+  files_total: 57
+  by_disposition: {retained: 7, revised: 20, merged: 0, retired: 0, newly created: 24, not created: 6}
+  by_type: {configuration_files: 12, markdown_files: 11, python_scripts: 2, powershell_hooks: 8, test_files: 14, report_files: 3, records: 1, not_created_entries: 6}
+  note_on_counts: "files_total counts every entry, including the six not created, so 51 entries are built, changed or kept. Retained means no change; revised means stage B edits it; newly created means stage B writes it. Hook libraries (guard-lib.ps1, chat-lib.ps1) are counted as powershell_hooks. test-validate-run.py is counted under test_files."
+  stage_b_build_order:   # plan order, steps 4 to 11; stage C and D files follow after
+    step_4_plan_approval: [.claude/hooks/plan-approval.ps1, .claude/hooks/chat-lib.ps1 (revised: plan and permission helpers), Building/harness-v2/settings-change.yaml (first hook registrations)]
+    step_5_permission_words_and_close_check: [.claude/hooks/permission-words.ps1, .claude/hooks/close-check.ps1, chat-lib.ps1 (permission helpers added), settings-change.yaml (extended)]
+    step_6_engine_rules: [.claude/harness/guardrails.json, .claude/hooks/guard-pre.ps1, .claude/hooks/guard-lib.ps1, .claude/orchestration.yaml (enforced_by list)]
+    step_7_browser_rules: [guardrails.json (browser and shell host rules), guard-lib.ps1 (page memory and browser checks)]
+    step_8_policies: [.claude/harness/policies/job-hunt.json, .claude/harness/policies/posts.json, .claude/harness/policies/workspace.json, guard-lib.ps1 (policy selection)]
+    step_9_validate_run: [.claude/harness/validate_run.py, .claude/harness/chat-record.schema.json, .claude/commands/wrap-up.md]
+    step_10_chat_save: [.claude/hooks/chat-save.ps1]
+    step_11_gate_model: [.claude/harness/gates.yaml, .claude/harness/flow.md, .claude/docs/cloud-sessions.md, .claude/docs/job-hunt.md, .claude/tools/tools.yaml, .claude/skills/study/SKILL.md, .claude/skills/caveman/SKILL.md, .claude/skills/caveman-help/SKILL.md, .claude/skills/diagram-design/SKILL.md, .claude/skills/board-of-advisers/SKILL.md, .claude/commands/github-review.md]
+  after_stage_b: "Stage C (step 12) the tests and test-report.yaml; stage D placement (step 14) updates .claude/settings.json from settings-change.yaml; steps 15 to 17 write live-check.yaml, pilot.yaml and acceptance-report.md."
+
+uncovered_rows: []
+
+coverage:   # each matrix row and the files that own it (definition and check named in the entries)
+  GUARD-01: [guardrails.json, guard-lib.ps1]
+  GUARD-02: [guardrails.json, guard-lib.ps1]
+  GUARD-03: [guardrails.json, guard-lib.ps1]
+  GUARD-04: [guard-pre.ps1]
+  GUARD-05: [guardrails.json, guard-lib.ps1]
+  GUARD-06: [guard-pre.ps1]
+  GUARD-07: [log-io.ps1]
+  GUARD-08: [guardrails.json]
+  GUARD-09: [guardrails.json]
+  GUARD-10: [guardrails.json]
+  GUARD-11: [guardrails.json]
+  GUARD-12: [guardrails.json]
+  GUARD-13: [guardrails.json]
+  GUARD-14: [guardrails.json]
+  GUARD-15: [guardrails.json, guard-pre.ps1 checks it and deletes plan-approved before each ExitPlanMode call, plan-approval.ps1 carries the approval]
+  GUARD-16: [policies/workspace.json, guard-lib.ps1]
+  GUARD-17: [guardrails.json]
+  GUARD-18: [guardrails.json]
+  GUARD-19: [guardrails.json]
+  GUARD-20: [guardrails.json]
+  GUARD-21: [close-check.ps1]
+  GUARD-22: [close-check.ps1]
+  GUARD-23: [close-check.ps1]
+  GUARD-24: [close-check.ps1]
+  GUARD-25: [close-check.ps1]
+  GUARD-26: [close-check.ps1]
+  GUARD-27: [close-check.ps1]
+  GUARD-28: [validate_run.py holds the check, wrap-up.md runs it]
+  GUARD-29: [chat-save.ps1]
+  GUARD-30: [guard-lib.ps1, policies/job-hunt.json, policies/posts.json, policies/workspace.json]
+  GUARD-31: [policies/job-hunt.json, policies/posts.json, policies/workspace.json]
+  GUARD-32: [plan-approval.ps1 writes the record, guard-pre.ps1 deletes it before each ExitPlanMode call]
+  GUARD-33: [permission-words.ps1]
+  GUARD-34: [close-check.ps1]
+
+files:
+
+  # ---------- existing files in .claude/harness/ ----------
+
+  - file: .claude/harness/contract.schema.json
+    type: configuration_files
+    disposition: retained
+    build_path: none (not changed)
+    live_path: .claude/harness/contract.schema.json
+    build_step: 9
+    canonical_responsibility: The shape of a task contract (goal, output, done, gates) that validate_run.py checks in run mode.
+    why_it_exists: The master brief asks for a minimum task contract; the two recorded runs in runs/ use it.
+    inputs: [a run folder's contract.json]
+    outputs_and_side_effects: none
+    dependencies: [gates.yaml (the session gate ids it names)]
+    when_it_executes: when validate_run.py runs in run mode
+    invoked_by: [validate_run.py]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: a contract that does not match makes validate_run.py exit 2 with the reason
+    tests_required: [test-validate-run.py keeps the run mode case that loads this schema]
+    extras:
+      authoritative_structure: JSON Schema, one object
+      required_and_optional_fields: as in the file today; unchanged
+      defaults_and_validation: validated by jsonschema from .venv-jobtools (decision 137)
+      how_loaded: read by validate_run.py with json.loads
+      invalid_values: validate_run.py reports the schema error and exits 2
+      duplicate_or_contradictory: no; it names gate ids that gates.yaml owns, so ids are read from gates.yaml and not repeated
+      how_changes_are_tested: test-validate-run.py run mode cases
+    users_found: [validate_run.py, runs/ contract.json files, .claude/templates/section.template.yaml names the gates by id]
+
+  - file: .claude/harness/output.schema.json
+    type: configuration_files
+    disposition: retained
+    build_path: none (not changed)
+    live_path: .claude/harness/output.schema.json
+    build_step: 9
+    canonical_responsibility: The shape of a task run's output record (gate scores with evidence, files, tokens) that validate_run.py checks in run mode.
+    why_it_exists: Defines what "done with evidence" means for a run folder; chat-record.schema.json covers the chat record, so this one stays for runs.
+    inputs: [a run folder's output.json]
+    outputs_and_side_effects: none
+    dependencies: [gates.yaml, count_tokens.py (the tokens block is shaped like its output)]
+    when_it_executes: when validate_run.py runs in run mode
+    invoked_by: [validate_run.py]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: an output record that does not match makes validate_run.py exit 2 with the reason
+    tests_required: [test-validate-run.py run mode cases]
+    extras:
+      authoritative_structure: JSON Schema, one object
+      required_and_optional_fields: as in the file today; unchanged
+      defaults_and_validation: validated by jsonschema from .venv-jobtools
+      how_loaded: read by validate_run.py with json.loads
+      invalid_values: reported with the path of the bad field; exit 2
+      duplicate_or_contradictory: no
+      how_changes_are_tested: test-validate-run.py run mode cases
+    users_found: [validate_run.py, count_tokens.py docstring, runs/ output.json files]
+
+  - file: .claude/harness/gates.yaml
+    type: configuration_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/harness/gates.yaml
+    live_path: .claude/harness/gates.yaml
+    build_step: 11
+    canonical_responsibility: The one gate model, the four session gates and the step gate schema, reconciled with flow.md and with the guardrail matrix.
+    why_it_exists: It holds two gate sets today (four session gates in gates.yaml, namely plan approved, hard rules, ship and state recorded; and six gates in flow.md, namely context, understanding, goal fit, human truth, hard rules, close) and a gate that tells Claude to run a writing gate on every writing task (validation finding 4); the matrix needs one model.
+    inputs: [guardrail-matrix.yaml, CLAUDE.md Session Flow]
+    outputs_and_side_effects: none
+    dependencies: [validate_run.py (reads the gate ids), contract.schema.json, output.schema.json, .claude/templates/section.template.yaml]
+    when_it_executes: read when validate_run.py runs and by anyone studying the gates
+    invoked_by: [validate_run.py, section.template.yaml (by gate id)]
+    rules_enforced: []
+    rules_documented_only: [GUARD-15, GUARD-09, GUARD-12, GUARD-13, GUARD-14, GUARD-18]   # the hard rules and plan gate it lists, each pointing to its matrix row; it defines none
+    failure_behavior: not applicable; a malformed file makes validate_run.py exit 2 with the parse error
+    tests_required: [test-validate-run.py reads the revised gate ids; check that every hard rule line names the matrix row that holds it]
+    extras:
+      authoritative_structure: YAML, version 2, with layer_a (four session gates) and the step gate schema
+      required_and_optional_fields: id, name, when, check, pass_evidence, fail_action per gate
+      defaults_and_validation: ids unique; each hard rule names its matrix row
+      how_loaded: yaml.safe_load in validate_run.py
+      invalid_values: validate_run.py exits 2 and names the file
+      duplicate_or_contradictory: the stage B change removes the second gate set and any rule text that the matrix defines, so a rule is defined in the matrix and only pointed to here
+      how_changes_are_tested: test-validate-run.py plus the pointer check named above
+    users_found: [.claude/harness/validate_run.py, contract.schema.json, output.schema.json, .claude/templates/section.template.yaml, flow.md]
+
+  - file: .claude/harness/flow.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/harness/flow.md
+    live_path: .claude/harness/flow.md
+    build_step: 11
+    canonical_responsibility: The picture of the session flow and its gates, for Rahul, matching gates.yaml and the hook entry points.
+    why_it_exists: Rahul reads the flow; the file still shows the older six gates (context, understanding, goal fit, human truth, hard rules, close) and a validate step that is not wired.
+    inputs: [gates.yaml, guardrail-matrix.yaml]
+    outputs_and_side_effects: none
+    dependencies: [gates.yaml]
+    when_it_executes: read by Rahul only
+    invoked_by: [nobody; a human reference]
+    rules_enforced: []
+    rules_documented_only: [GUARD-15, GUARD-28, GUARD-29]
+    failure_behavior: not applicable
+    tests_required: [a check that every gate id named in it exists in gates.yaml]
+    extras:
+      intended_audience: Rahul
+      canonical_subject: the session flow and where each check sits (hooks are the entry point, decision 135)
+      dependent_files: [gates.yaml, validate_run.py docstring]
+      document_kind: reference
+      consistency_with_enforcement: its gate ids are checked against gates.yaml by the test above; the rule text is not copied, only the matrix row ids and names
+    users_found: [validate_run.py docstring and gates.yaml header name it]
+
+  - file: .claude/harness/validate_run.py
+    type: python_scripts
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/harness/validate_run.py
+    live_path: .claude/harness/validate_run.py
+    build_step: 9
+    canonical_responsibility: "Check one record against the harness: a run folder (existing mode) and a chat folder (new mode, run at /wrap-up)."
+    why_it_exists: "The harness validator stays and is revised (decision 137): done items need evidence, the checklist must match the work, listed paths must exist, and a record alone never counts as success (master brief line 2538)."
+    inputs: [a run id, or a chat folder holding state.yaml and changes.jsonl and session.yaml]
+    outputs_and_side_effects: [a report on standard output, saved in the chat folder as a report file by /wrap-up; no other writes]
+    dependencies: [jsonschema and PyYAML in .venv-jobtools (step 9 installs jsonschema into .venv-jobtools, never global Python, decision 137), count_tokens.py, gates.yaml, contract.schema.json, output.schema.json, chat-record.schema.json]
+    when_it_executes: when /wrap-up runs it, or by hand
+    invoked_by: [.claude/commands/wrap-up.md (a one line change in step 9 of the plan; the wrap-up.md entry below holds it), Rahul by hand]
+    rules_enforced: [GUARD-28]
+    rules_documented_only: []
+    failure_behavior: exit 2 with every failed check listed; wrap-up stops on exit 2; a missing file is a failure, never a pass; it never blocks a tool call
+    tests_required: [done-item-with-evidence-passes, done-item-without-evidence-fails, listed-path-missing-fails, checklist-mismatch-fails, off-scope-chat-needs-no-handoff-passes, run mode still passes the two recorded runs]
+    extras:
+      single_primary_responsibility: validate a record and report; it changes nothing
+      public_functions_and_entry_point: validate(run_dir) exists; add validate_chat(chat_dir); main reads the arguments
+      command_line_arguments: ["<run-id>", "--latest", "--chat <chat folder>"]
+      input_and_output_formats: YAML and JSON in; plain text lines out, one per failed check, then a pass or fail line
+      exit_code_conventions: 0 pass, 2 any failed check or missing input
+      validation_behavior: chat mode reads only paths written in a fixed field of state.yaml (matrix limit for the rule wrap-up record check), then checks them with Path.exists
+      error_handling: an unreadable file is reported as a failed check naming the file; no traceback to the user
+      logging_behavior: the report is the log; no other log
+      unit_and_integration_tests: [tests/test-validate-run.py with fixture chat folders built in a temporary folder]
+      changes_workspace_state: no
+    users_found: [output.schema.json, flow.md, the two run records; nothing calls it today]
+
+  - file: .claude/commands/wrap-up.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/commands/wrap-up.md
+    live_path: .claude/commands/wrap-up.md
+    build_step: 9
+    canonical_responsibility: The wrap-up command, the steps Claude follows to save a chat; stage B adds the one line that runs validate_run.py in chat mode and stops on any non-zero exit.
+    why_it_exists: Nothing calls validate_run.py today, so the record check of the rule wrap-up record check never runs; wrap-up.md is the runner and validate_run.py holds the check.
+    inputs: none
+    outputs_and_side_effects: runs validate_run.py --chat on this chat folder and saves its report in the chat folder
+    dependencies: [validate_run.py, scripts/records.ps1, scripts/save-conversation.ps1, .claude/templates/handoff.template.md]
+    when_it_executes: when Rahul runs /wrap-up
+    invoked_by: [Claude Code command loader]
+    rules_enforced: [GUARD-28]   # wrap-up.md runs the check; validate_run.py holds it
+    rules_documented_only: []
+    failure_behavior: wrap-up stops on any non-zero exit from validate_run.py (a missing package fails with exit 1) and names every failed check; it never continues to the records on a failed check
+    tests_required: [text search finds the validate_run.py call and its exit code handling in the wrap-up steps; test-validate-run.py covers the check itself]
+    extras:
+      intended_audience: Claude running /wrap-up
+      canonical_subject: the wrap-up steps
+      dependent_files: [scripts/records.ps1, scripts/save-conversation.ps1, .claude/templates/handoff.template.md]
+      document_kind: operational procedure
+      consistency_with_enforcement: the wrap-up step that runs validate_run.py names its exit code handling (0 continue, any non-zero exit stops and lists the failed checks)
+    users_found: [Claude Code command loader]
+
+  - file: .claude/harness/count_tokens.py
+    type: python_scripts
+    disposition: retained
+    build_path: none (not changed)
+    live_path: .claude/harness/count_tokens.py
+    build_step: 9
+    canonical_responsibility: Count tokens for one contract from the Claude Code session record.
+    why_it_exists: The output schema requires tokens counted, never estimated; validate_run.py in run mode recounts them.
+    inputs: [session id, start time, end time]
+    outputs_and_side_effects: [JSON on standard output; no writes]
+    dependencies: [the session record under the user profile .claude/projects]
+    when_it_executes: when validate_run.py runs in run mode, or by hand
+    invoked_by: [validate_run.py]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: raises when no session record exists; validate_run.py reports it as a failed check
+    tests_required: [covered by test-validate-run.py run mode cases]
+    extras:
+      single_primary_responsibility: sum token use between two times
+      public_functions_and_entry_point: count(), session_file(), parse(); main reads the arguments
+      command_line_arguments: ["<session-id> <from-iso> <to-iso>"]
+      input_and_output_formats: session record JSON lines in; JSON in the shape of output.schema.json tokens out
+      exit_code_conventions: 0 success, non-zero on an error
+      validation_behavior: counts each assistant message once
+      error_handling: FileNotFoundError names the missing record
+      logging_behavior: none
+      unit_and_integration_tests: [the run mode cases in test-validate-run.py]
+      changes_workspace_state: no
+    users_found: [validate_run.py, output.schema.json]
+
+  - file: .claude/harness/runs/
+    type: records
+    disposition: retained
+    build_path: none (not changed)
+    live_path: .claude/harness/runs/
+    build_step: 9
+    canonical_responsibility: The two recorded runs (2026-10-08-harness-gates-v1 and 2026-10-08-review-document) kept as examples for validate_run.py run mode.
+    why_it_exists: They are the only passing examples of a run record; the run mode test uses them as fixtures.
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [none]
+    when_it_executes: read by validate_run.py --latest or by id
+    invoked_by: [validate_run.py]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: [run mode passes both runs]
+    users_found: [validate_run.py, flow.md header]
+
+  # ---------- existing hook files the plan touches ----------
+
+  - file: .claude/hooks/guard-pre.ps1
+    type: powershell_hooks
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/hooks/guard-pre.ps1
+    live_path: .claude/hooks/guard-pre.ps1
+    build_step: 6
+    canonical_responsibility: "The one blocking PreToolUse process: parse the hook input, order the checks (worker checks first, then the records check, then the engine rules), run the worker context cap, delete chats/<chat>/plan-approved before an ExitPlanMode call (the short path must not skip ExitPlanMode), print one deny, log it."
+    why_it_exists: One process with a 60 second timeout replaced four stalling ones; the approved design makes it the engine that reads guardrails.json instead of adding a second blocking process.
+    inputs: [hook JSON on standard input, guardrails.json through guard-lib.ps1, the chat folder files (plan-approved, permissions.json, session.yaml, last page record)]
+    outputs_and_side_effects: [a JSON deny on standard output with the reason; one row in the chat's hook-events.jsonl per block; deletes chats/<chat>/plan-approved before an ExitPlanMode call]
+    dependencies: [chat-lib.ps1, guard-lib.ps1, context-watch-lib.ps1, guardrails.json]
+    when_it_executes: before every tool call (PreToolUse, matcher "*")
+    invoked_by: [Claude Code, registered in .claude/settings.json with timeout 60]
+    rules_enforced: [GUARD-04, GUARD-06, GUARD-15, GUARD-32]
+    rules_documented_only: []
+    failure_behavior: an error in a check that is not a protected action allows the call; a malformed input or a missing or unreadable guardrails.json blocks writes, shell writes, browser actions and worker or launch calls and allows reads (fail_closed in the matrix); a stall past the timeout still lets the call through and log-io.ps1 reports worker writes
+    tests_required: [executor-git-with-commit-word-blocks, main-session-write-allows, new-exit-plan-mode-call-deletes-old-approval, worker-write-record-names-worker-check, main-session-write-record-names-records-check, worker-under-cap-allows, worker-over-cap-blocks, the 209 existing guard tests, guardrails-missing-blocks-write, guardrails-missing-allows-read, malformed-input-blocks-write, malformed-input-allows-read, main session pass through under one second]
+    extras:
+      invoking_event: PreToolUse for every tool
+      input_output_protocol: stdin JSON; stdout JSON with hookSpecificOutput permissionDecision deny and a reason; exit 0 in every case (a deny is JSON, not exit 2, as today)
+      environment_and_working_directory: Windows PowerShell 5.1, working directory the workspace, paths from $PSScriptRoot
+      blocks_allows_or_modifies: blocks or allows; never modifies the call
+      missing_input_and_error_handling: see failure_behavior; an empty input exits 0 for reads and blocks protected actions
+      timeout_and_performance: 60 second timeout; the short path for a main session call that no rule can match must stay under one second; the short path record name list must equal the one in guardrails.json (a test checks it)
+      safe_testing: feed fixture JSON on standard input with the chat folder and workspace pointed at a temporary sandbox; the existing suite does this
+    users_found: [.claude/settings.json, guard-lib.ps1 and log-io.ps1 comments, tests (existing), orchestration.yaml enforced_by]
+
+  - file: .claude/hooks/guard-lib.ps1
+    type: powershell_hooks
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/hooks/guard-lib.ps1
+    live_path: .claude/hooks/guard-lib.ps1
+    build_step: 6
+    canonical_responsibility: "The rule checks as functions: the records, route, worker, launch and backstop checks, plus the engine functions that match a call against guardrails.json and a policy, and read the permission, plan approval and page records."
+    why_it_exists: "guard-pre.ps1 only orders and prints; the checks must live in one library so log-io.ps1 can reuse the worker checks. Known defect to fix: on 2026-10-19 the worker shell scan read the interpreter path E:/Workspace/.venv-jobtools/Scripts/python.exe as a write target and blocked three PowerShell calls by an executor (hook-events.jsonl of the orchestrator chat, 18:27 to 18:28); finding 14 is the same class for records."
+    inputs: [the parsed hook input, guardrails.json, policy files, permissions.json, plan-approved, placement.yaml, session.yaml, the brief the orchestrator names]
+    outputs_and_side_effects: [returns a reason or nothing; Get-LaunchGuardReason updates active-agents.json as today; no printing]
+    dependencies: [chat-lib.ps1, guardrails.json, policies/*.json]
+    when_it_executes: loaded by guard-pre.ps1 on every call that is not on the short path; loaded by log-io.ps1 for the backstop
+    invoked_by: [guard-pre.ps1, log-io.ps1]
+    rules_enforced: [GUARD-01, GUARD-02, GUARD-03, GUARD-05, GUARD-16, GUARD-30]   # the checks; GUARD-01, 02, 03, 05 are defined as data in guardrails.json, GUARD-16 and 30 take their data from the policy files
+    rules_documented_only: []
+    failure_behavior: a check that throws returns nothing for an unprotected action and a reason for a protected one (the guardrails read error reason names the file); never throws to the caller
+    tests_required: [records-lock-held-allows-write, records-lock-missing-blocks-write, record-name-only-mentioned-in-shell-text-allows, record-name-as-shell-write-target-blocks, python-interpreter-path-in-worker-shell-call-allows, worker-write-in-brief-folder-allows, worker-write-in-another-building-folder-blocks, executor tests, second-executor-launch-blocks, move-with-a-staged-file-blocks, applications-path-selects-job-hunt, two-policies-conflict-picks-stricter]
+    extras:
+      invoking_event: none itself; a library dot-sourced by hooks
+      input_output_protocol: functions take the parsed hook input and return a reason string or $null
+      environment_and_working_directory: needs $Workspace and $ChatsDir from chat-lib.ps1
+      blocks_allows_or_modifies: returns reasons; does not block by itself
+      missing_input_and_error_handling: see failure_behavior
+      timeout_and_performance: reads each rule file once per call; the shell scan must match only real write targets, so the interpreter path and arguments that name a file but do not write it are not targets (defect above)
+      safe_testing: dot-source it in a test with a sandbox workspace path and fixture inputs, as the existing suite does
+      rule_data_reading: guardrails.json and the policies are JSON (Rahul chose JSON on 2026-10-20), read with ConvertFrom-Json, which Windows PowerShell 5.1 has built in; a file that does not parse counts as broken and fails closed
+    users_found: [guard-pre.ps1, log-io.ps1, tests (existing)]
+
+  - file: .claude/hooks/chat-save.ps1
+    type: powershell_hooks
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/hooks/chat-save.ps1
+    live_path: .claude/hooks/chat-save.ps1
+    build_step: 10
+    canonical_responsibility: Save the transcript into the chat folder at PreCompact and SessionEnd and mark the chat closed only after checking that the save worked.
+    why_it_exists: It discards the save result and sets status closed regardless (validation finding 5), so work can be lost silently.
+    inputs: [hook JSON with session_id and transcript_path, scripts/save-conversation.ps1 output and exit code]
+    outputs_and_side_effects: [the saved transcript files in the chat folder; status line in session.yaml; one row in changes.jsonl when the save fails]
+    dependencies: [chat-lib.ps1, scripts/save-conversation.ps1]
+    when_it_executes: PreCompact and SessionEnd
+    invoked_by: [Claude Code, registered in .claude/settings.json (timeout 120)]
+    rules_enforced: [GUARD-29]
+    rules_documented_only: []
+    failure_behavior: a failed or partial save leaves status as it was and exits non-zero with a message; never blocks the session ending
+    tests_required: [save-ok-marks-closed, save-failed-leaves-open, partial-save-leaves-open]
+    extras:
+      invoking_event: PreCompact and SessionEnd
+      input_output_protocol: stdin JSON; exit 0 on success, non-zero on a failed save
+      environment_and_working_directory: workspace root; skips headless idle forks as today
+      blocks_allows_or_modifies: modifies session.yaml status only; blocks nothing
+      missing_input_and_error_handling: no session id exits 0 without doing anything
+      timeout_and_performance: 120 second timeout, unchanged
+      safe_testing: run against a temporary chat folder with a stub save script that succeeds, fails or half writes
+      doubt_to_check_in_step_10: whether scripts/save-conversation.ps1 returns a non-zero exit code on failure; if it does not, the check reads the files it should have written
+    users_found: [.claude/settings.json, save-conversation.ps1 comments, wrap-up.md]
+
+  - file: .claude/hooks/log-io.ps1
+    type: powershell_hooks
+    disposition: retained
+    build_path: none (not changed)
+    live_path: .claude/hooks/log-io.ps1
+    build_step: 6
+    canonical_responsibility: Log every file read and write and shell command description to the chat folder, and act as the backstop that reports a worker breach when the guard stalled.
+    why_it_exists: It is the only record of what a chat did (changes.jsonl is what close-check.ps1 reads) and the only report of a worker write that slipped past a stalled guard.
+    inputs: [PostToolUse JSON, guard-lib.ps1 worker checks]
+    outputs_and_side_effects: [reads.jsonl and changes.jsonl rows; breach rows in hook-events.jsonl; a message to the worker and once to the main session]
+    dependencies: [chat-lib.ps1, guard-lib.ps1]
+    when_it_executes: after Read, Grep, Glob, Write, Edit, MultiEdit, NotebookEdit, Bash and PowerShell
+    invoked_by: [Claude Code, registered in .claude/settings.json (timeout 60)]
+    rules_enforced: [GUARD-07]
+    rules_documented_only: []
+    failure_behavior: never blocks; an error exits 0
+    tests_required: [stalled-guard-worker-write-records-breach, clean-call-records-nothing, the existing backstop tests stay green after guard-lib.ps1 changes]
+    extras:
+      invoking_event: PostToolUse
+      input_output_protocol: stdin JSON; optional additionalContext JSON on standard output
+      environment_and_working_directory: workspace root
+      blocks_allows_or_modifies: allows; adds context only
+      missing_input_and_error_handling: no input or no chat folder exits 0
+      timeout_and_performance: 60 second timeout; the main path loads no library unless a breach row exists
+      safe_testing: fixture PostToolUse input with a temporary chat folder
+      reason_retained: its logic is unchanged; it gets the new worker brief folder check for free through Get-WorkerBreachReason in guard-lib.ps1
+    users_found: [.claude/settings.json, guard-lib.ps1 comment, orchestration.yaml enforced_by, route-log.ps1 (reports breaches)]
+
+  - file: .claude/hooks/chat-lib.ps1
+    type: powershell_hooks
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/hooks/chat-lib.ps1
+    live_path: .claude/hooks/chat-lib.ps1
+    build_step: 4
+    canonical_responsibility: Shared helpers for the per-chat folder hooks; stage B adds the helpers for the plan approval file, the permission file and its freshness, and the warning file.
+    why_it_exists: plan-approval.ps1, permission-words.ps1, close-check.ps1 and guard-lib.ps1 all read or write these chat folder files; one place avoids four copies of the same path and age logic.
+    inputs: [session id, chat folder]
+    outputs_and_side_effects: [helpers only; no side effects on load]
+    dependencies: [none]
+    when_it_executes: dot-sourced by every hook that works with the chat folder
+    invoked_by: [every hook in .claude/hooks/ that dot-sources it (24 references across hooks and scripts)]
+    rules_enforced: []
+    rules_documented_only: [GUARD-15, GUARD-33]
+    failure_behavior: a helper that cannot read a file returns nothing; callers decide
+    tests_required: [permission-older-than-the-prompt-is-ignored, plan-approved-present-and-absent, existing chat-lib tests unchanged]
+    extras:
+      invoking_event: none; a library
+      input_output_protocol: functions in, values out
+      environment_and_working_directory: sets $Workspace and $ChatsDir from $PSScriptRoot
+      blocks_allows_or_modifies: neither
+      missing_input_and_error_handling: returns $null
+      timeout_and_performance: loads in a few milliseconds; no file reads on load
+      safe_testing: dot-source with a temporary workspace
+    users_found: [scripts/records.ps1, scripts/save-conversation.ps1, .claude/hooks/*.ps1 (23 hook files), .claude/settings.json (through hooks)]
+
+  - file: .claude/settings.json
+    type: configuration_files
+    disposition: revised
+    build_path: Building/harness-v2/settings-change.yaml (the change, not a copy of the file)
+    live_path: .claude/settings.json
+    build_step: 14
+    canonical_responsibility: Register the hooks; stage B only adds the registrations for plan-approval.ps1, permission-words.ps1 and close-check.ps1.
+    why_it_exists: A hook that is not registered never runs; the three new hooks need a registration, and the live file is changed only when Rahul says "place them".
+    inputs: [settings-change.yaml]
+    outputs_and_side_effects: [new hook entries]
+    dependencies: [the three new hook files]
+    when_it_executes: read by Claude Code at session start
+    invoked_by: [Claude Code]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: an invalid file stops hooks loading; the placement backs the file up first and the live check confirms every hook fires
+    tests_required: [JSON parse after the change, each registered script path exists, a live check that each new hook fires]
+    extras:
+      authoritative_structure: Claude Code settings JSON
+      required_and_optional_fields: "for each new entry: event, matcher where the event needs one, command, timeout"
+      defaults_and_validation: command lines follow the existing form; timeouts 10 for plan-approval.ps1 and permission-words.ps1, 15 for close-check.ps1
+      how_loaded: by Claude Code at session start
+      invalid_values: Claude Code ignores or reports; guarded by the parse test and a backup
+      duplicate_or_contradictory: possible if an entry is added twice; the test counts one registration per script
+      how_changes_are_tested: parse test, path test, live check
+    users_found: [Claude Code; every hook is registered here]
+
+  - file: .claude/orchestration.yaml
+    type: configuration_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/orchestration.yaml
+    live_path: .claude/orchestration.yaml
+    build_step: 6
+    canonical_responsibility: The orchestrated chat settings; stage B changes only the enforced_by list so each entry names the matrix row and the hook that holds it.
+    why_it_exists: Its enforced_by list is a second definition of the worker rules; it should point to GUARD-03, 05, 06 and 07 and not restate how they work.
+    inputs: [guardrail-matrix.yaml]
+    outputs_and_side_effects: none
+    dependencies: [the hooks it names]
+    when_it_executes: read by the orchestrate commands and hooks
+    invoked_by: [orchestrate-inject.ps1, context-watch.ps1, subagent-context-watch.ps1, guard-lib.ps1 (through chat-lib.ps1)]
+    rules_enforced: []
+    rules_documented_only: [GUARD-03, GUARD-05, GUARD-06, GUARD-07]
+    failure_behavior: not applicable; the hooks that read it use defaults
+    tests_required: [every hook named in enforced_by exists and every row named exists in the matrix]
+    extras:
+      authoritative_structure: YAML, existing keys unchanged
+      required_and_optional_fields: unchanged apart from the enforced_by entries (rule, hook, row)
+      defaults_and_validation: unchanged
+      how_loaded: read by the orchestrate hooks
+      invalid_values: hooks fall back to defaults
+      duplicate_or_contradictory: after the change enforced_by points at the matrix rows and does not repeat them
+      how_changes_are_tested: the pointer test above
+    users_found: [.claude/hooks/orchestrate-inject.ps1, context-watch.ps1, subagent-context-watch.ps1, .claude/commands/orchestrate.md]
+
+  # ---------- documents named by validation findings 4, 23 and 27 ----------
+
+  - file: .claude/docs/cloud-sessions.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/docs/cloud-sessions.md
+    live_path: .claude/docs/cloud-sessions.md
+    build_step: 11
+    canonical_responsibility: "How to work without the E: drive (web or phone session); stage B removes the lines that tell Claude to commit and push."
+    why_it_exists: "Finding 4: it contradicts \"Git is Rahul's\"."
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [.claude/jev-map/cloud-sessions.md points at it]
+    when_it_executes: read in a web or phone session
+    invoked_by: [CLAUDE.md read map, jev-map pointer]
+    rules_enforced: []
+    rules_documented_only: [GUARD-09]
+    failure_behavior: not applicable
+    tests_required: [a text search finds no instruction to commit or push in the document]
+    extras:
+      intended_audience: Claude in a cloud session and Rahul
+      canonical_subject: working without the local drive
+      dependent_files: [.claude/jev-map/cloud-sessions.md, CLAUDE.md read map]
+      document_kind: operational procedure
+      consistency_with_enforcement: says Rahul runs git and names the permission word; the rule itself is held by the guard, not by this text
+    users_found: [CLAUDE.md read map, .claude/jev-map/cloud-sessions.md, .claude/docs/git.md]
+
+  - file: .claude/docs/job-hunt.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/docs/job-hunt.md
+    live_path: .claude/docs/job-hunt.md
+    build_step: 11
+    canonical_responsibility: Job Hunt project detail; stage B removes the Head of GTM search line and the India roles line that contradict CLAUDE.md (only the on site India part needs asking Rahul).
+    why_it_exists: "Finding 4: line 7 contradicts the job titles decision."
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [.claude/jev-map/job-hunt.md points at it]
+    when_it_executes: read for Job Hunt work
+    invoked_by: [CLAUDE.md read map, jev-map pointer]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: [a text search finds no Head of GTM instruction]
+    extras:
+      intended_audience: Claude doing Job Hunt work, Rahul
+      canonical_subject: Job Hunt project detail
+      dependent_files: [.claude/jev-map/job-hunt.md]
+      document_kind: reference
+      consistency_with_enforcement: no guard row; the decision in decisions.jsonl is the authority
+
+  - file: .claude/tools/tools.yaml
+    type: configuration_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/tools/tools.yaml
+    live_path: .claude/tools/tools.yaml
+    build_step: 11
+    canonical_responsibility: "Tools and APIs: rules, invoke, auth, known issues; stage B removes the instruction to run a script inside archive/."
+    why_it_exists: "Finding 4: running a script inside archive/ breaks \"archive and repos stay closed\"."
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [none]
+    when_it_executes: read when a task needs a tool
+    invoked_by: [CLAUDE.md read map]
+    rules_enforced: []
+    rules_documented_only: [GUARD-12]
+    failure_behavior: not applicable
+    tests_required: [a text search finds no command that runs a path under archive/]
+    extras:
+      authoritative_structure: YAML, one entry per tool
+      required_and_optional_fields: unchanged
+      defaults_and_validation: unchanged
+      how_loaded: read by Claude as content
+      invalid_values: not applicable
+      duplicate_or_contradictory: the stage B change makes sure the tool path points outside archive/
+      how_changes_are_tested: text search above
+
+  - file: .claude/skills/study/SKILL.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/skills/study/SKILL.md
+    live_path: .claude/skills/study/SKILL.md
+    build_step: 11
+    canonical_responsibility: Turn one source into a study note; stage B changes the line that tells Claude to read repos/README.md (only repos/repos.yaml may be read).
+    why_it_exists: "Finding 4: contradicts the rule archive and repos stay closed."
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [repos/repos.yaml (named as the allowed index)]
+    when_it_executes: when the study skill runs
+    invoked_by: [Claude Code skill loader]
+    rules_enforced: []
+    rules_documented_only: [GUARD-12]
+    failure_behavior: not applicable
+    tests_required: [text search finds no instruction to read repos/README.md]
+    extras:
+      intended_audience: Claude
+      canonical_subject: the study procedure
+      dependent_files: [CLAUDE.md read map]
+      document_kind: operational procedure
+      consistency_with_enforcement: the guard blocks the read; the skill text names repos/repos.yaml instead
+
+  - file: .claude/skills/caveman/SKILL.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/skills/caveman/SKILL.md
+    live_path: .claude/skills/caveman/SKILL.md
+    build_step: 11
+    canonical_responsibility: The caveman writing style; stage B removes the ultra level that abbreviates and the line that applies writing gates to all writing.
+    why_it_exists: "Findings 4 and 23: it breaks \"no abbreviations\" and the rule that writing skills run only when named."
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [caveman-activate.ps1 reads its levels]
+    when_it_executes: when the skill is active
+    invoked_by: [Claude Code skill loader, caveman-activate.ps1]
+    rules_enforced: []
+    rules_documented_only: [GUARD-23]
+    failure_behavior: not applicable
+    tests_required: [text search finds no abbreviation instruction; caveman-activate.ps1 still works with the remaining levels]
+    extras:
+      intended_audience: Claude
+      canonical_subject: a terse reply style
+      dependent_files: [caveman-activate.ps1, caveman-help skill]
+      document_kind: operational procedure
+      consistency_with_enforcement: close-check.ps1 warns on codes and em dashes in replies; wording and abbreviations stay judgement
+
+  - file: .claude/skills/caveman-help/SKILL.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/skills/caveman-help/SKILL.md
+    live_path: .claude/skills/caveman-help/SKILL.md
+    build_step: 11
+    canonical_responsibility: Help text for the caveman skill; stage B removes the level that does not exist.
+    why_it_exists: Finding 23.
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [caveman skill]
+    when_it_executes: when the skill runs
+    invoked_by: [Claude Code skill loader]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: [every level it names exists in the caveman skill]
+    extras:
+      intended_audience: Claude and Rahul
+      canonical_subject: caveman levels
+      dependent_files: [caveman skill]
+      document_kind: reference
+      consistency_with_enforcement: no guard row
+
+  - file: .claude/skills/diagram-design/SKILL.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/skills/diagram-design/SKILL.md
+    live_path: .claude/skills/diagram-design/SKILL.md
+    build_step: 11
+    canonical_responsibility: The diagram design skill; stage B removes the two scripts it names that are not installed.
+    why_it_exists: Finding 23.
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [the references and scripts folders of the skill]
+    when_it_executes: when Rahul asks for a diagram
+    invoked_by: [Claude Code skill loader]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: [every script path it names exists]
+    extras:
+      intended_audience: Claude
+      canonical_subject: drawing diagrams
+      dependent_files: [skill references folder]
+      document_kind: operational procedure
+      consistency_with_enforcement: no guard row
+
+  - file: .claude/skills/board-of-advisers/SKILL.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/skills/board-of-advisers/SKILL.md
+    live_path: .claude/skills/board-of-advisers/SKILL.md
+    build_step: 11
+    canonical_responsibility: The board of advisers skill; stage B makes its tool rule consistent (it says no external tools but tells Claude to search the web).
+    why_it_exists: Finding 23.
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [scripts/build_report.py inside the skill]
+    when_it_executes: when the skill runs
+    invoked_by: [Claude Code skill loader]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: [text search finds no contradiction between the tool rule and the search line]
+    extras:
+      intended_audience: Claude
+      canonical_subject: board of advisers procedure
+      dependent_files: [skill scripts folder]
+      document_kind: operational procedure
+      consistency_with_enforcement: no guard row
+
+  - file: .claude/commands/github-review.md
+    type: markdown_files
+    disposition: revised
+    build_path: Building/harness-v2/build/.claude/commands/github-review.md
+    live_path: .claude/commands/github-review.md
+    build_step: 11
+    canonical_responsibility: The github-review command; stage B runs it through the .venv-jobtools Python, as tools.yaml says research tools run.
+    why_it_exists: "Finding 27: it runs plain python."
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [scripts/github-review.py, .venv-jobtools]
+    when_it_executes: when Rahul runs the command
+    invoked_by: [Claude Code command loader]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: [text search finds no plain python call]
+    extras:
+      intended_audience: Claude
+      canonical_subject: the github review procedure
+      dependent_files: [scripts/github-review.py, tools.yaml]
+      document_kind: operational procedure
+      consistency_with_enforcement: no guard row
+
+  # ---------- proposed configuration files ----------
+
+  - file: .claude/harness/guardrails.json
+    type: configuration_files
+    disposition: newly created
+    build_path: Building/harness-v2/build/.claude/harness/guardrails.json
+    live_path: .claude/harness/guardrails.json
+    build_step: 6
+    canonical_responsibility: "Every engine rule as data: id, plain name, tools, path patterns, text patterns, exceptions, action, reason and the permission word that lifts it; also the permission word list with its voice spellings."
+    why_it_exists: "One definition per rule that guard-pre.ps1, permission-words.ps1 and the tests all read; no rule is written twice. No existing file can own it: guard-lib.ps1 would mix data with code and gates.yaml is the gate model."
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [guardrail-matrix.yaml (each rule takes its id, text and test from a row)]
+    when_it_executes: read by guard-pre.ps1 on every call that is not on the short path and by permission-words.ps1 on every prompt
+    invoked_by: [guard-lib.ps1, permission-words.ps1, close-check.ps1 (live path list), tests]
+    rules_enforced: [GUARD-01, GUARD-02, GUARD-03, GUARD-05, GUARD-08, GUARD-09, GUARD-10, GUARD-11, GUARD-12, GUARD-13, GUARD-14, GUARD-15, GUARD-17, GUARD-18, GUARD-19, GUARD-20]   # defines the data of these; the checks run in guard-lib.ps1 and guard-pre.ps1
+    rules_documented_only: [GUARD-33 (carries the word list that permission-words.ps1 reads)]
+    failure_behavior: missing or unreadable means guard-pre.ps1 blocks protected actions and allows reads (fail_closed)
+    tests_required: [every rule id exists in the matrix and every matrix row that needs data has a rule, no two rules share an id, no two rules contradict (same tool and path with allow and block), guardrails-missing-blocks-write, guardrails-broken-blocks-shell-write, guardrails-missing-allows-read]
+    extras:
+      authoritative_structure: "JSON object read with ConvertFrom-Json; sections: rules, live_paths, hosts, permission_words; each rule carries its matrix row id so the matrix stays the readable definition"
+      required_and_optional_fields: "required per rule: id, name, tools, action, reason; optional: path_patterns, text_patterns, exceptions, permission_word"
+      defaults_and_validation: an unknown field or a missing required field makes the file broken; the configuration test checks this
+      how_loaded: read once per call by guard-lib.ps1; the file is small enough to read each time without a cache
+      invalid_values: a rule with a bad pattern is reported by the configuration test; at run time a bad pattern makes the file broken and the guard fails closed
+      duplicate_or_contradictory: possible, so the configuration test rejects duplicate ids and rules that allow and block the same tool and path
+      how_changes_are_tested: test-guardrails-config.ps1 and test-guard-rules.ps1 after every change
+    users_found: [none yet; new]
+
+  - file: .claude/harness/policies/job-hunt.json
+    type: configuration_files
+    disposition: newly created
+    build_path: Building/harness-v2/build/.claude/harness/policies/job-hunt.json
+    live_path: .claude/harness/policies/job-hunt.json
+    build_step: 8
+    canonical_responsibility: "The rules for Work/applications/ and Work/playbooks/: where CV and contact details may be written and which of them a draft may carry."
+    why_it_exists: The matrix says contact details are written only under Work/applications/; that is a rule for one path set, not for every call. Work/applications/ does not exist yet, so this file carries the path and its rule ready for the first application.
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [guardrails.json shape, guard-lib.ps1 selector]
+    when_it_executes: read by guard-lib.ps1 when a call touches Work/applications/ or Work/playbooks/
+    invoked_by: [guard-lib.ps1]
+    rules_enforced: [GUARD-30, GUARD-31]   # path selection data and the contact details part of the sensitive data rule
+    rules_documented_only: [GUARD-17]
+    failure_behavior: a missing policy file blocks writes in its paths only (fail_closed test policy-file-missing-blocks-write-in-its-path)
+    tests_required: [applications-path-selects-job-hunt, playbooks-path-selects-job-hunt, contact-details-in-applications-allows, contact-details-elsewhere-blocks, policy-file-missing-blocks-write-in-its-path]
+    extras:
+      authoritative_structure: same shape as guardrails.json plus a paths list
+      required_and_optional_fields: paths, rules (same fields as guardrails.json)
+      defaults_and_validation: same checks as guardrails.json
+      how_loaded: guard-lib.ps1 loads it only when the call path matches its paths
+      invalid_values: broken policy blocks writes in its own paths and logs the file name
+      duplicate_or_contradictory: two policies on one call use the stricter (the rule policy selected by path); the configuration test checks that no rule id also appears in guardrails.json
+      how_changes_are_tested: test-policy-selection.ps1
+    users_found: [none yet; new]
+
+  - file: .claude/harness/policies/posts.json
+    type: configuration_files
+    disposition: newly created
+    build_path: Building/harness-v2/build/.claude/harness/policies/posts.json
+    live_path: .claude/harness/policies/posts.json
+    build_step: 8
+    canonical_responsibility: "The rules for Work/posts/ (X and LinkedIn drafts together): no secrets and no CV or contact details in a post file."
+    why_it_exists: "It replaces the two files x.yaml and linkedin.yaml of Part 4 (see their not created entries): Work/posts/ has no per-platform folders, so a path cannot tell the two apart and the two files would hold the same rules."
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [guardrails.json shape, guard-lib.ps1 selector]
+    when_it_executes: read by guard-lib.ps1 when a call touches Work/posts/
+    invoked_by: [guard-lib.ps1]
+    rules_enforced: [GUARD-30, GUARD-31]
+    rules_documented_only: [GUARD-17]   # the browser rule is defined once in guardrails.json for X, LinkedIn and mail hosts
+    failure_behavior: same as job-hunt.json
+    tests_required: [posts-path-selects-posts-policy, key-shape-in-md-blocks, contact-details-elsewhere-blocks]
+    extras:
+      authoritative_structure: same as job-hunt.json
+      required_and_optional_fields: same
+      defaults_and_validation: same
+      how_loaded: same
+      invalid_values: same
+      duplicate_or_contradictory: same checks; if Rahul later adds per-platform folders the file splits then, not now
+      how_changes_are_tested: test-policy-selection.ps1
+    users_found: [none yet; new]
+
+  - file: .claude/harness/policies/workspace.json
+    type: configuration_files
+    disposition: newly created
+    build_path: Building/harness-v2/build/.claude/harness/policies/workspace.json
+    live_path: .claude/harness/policies/workspace.json
+    build_step: 8
+    canonical_responsibility: "The rules for the workspace's own files (.claude/, scripts/, CLAUDE.md): the staged folder rule (a Building folder with a staged file stays) and the secret key shape list."
+    why_it_exists: the rule a folder with a staged file stays in Building applies to Workspace tasks only, and the key shape scan applies to workspace files; both are scoped by path, not by every call.
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [guardrails.json shape, guard-lib.ps1 (runs the staged folder check), placement.yaml files in Building folders]
+    when_it_executes: read by guard-lib.ps1 when a call touches a workspace file or a move of a Building folder
+    invoked_by: [guard-lib.ps1]
+    rules_enforced: [GUARD-16, GUARD-30, GUARD-31]   # GUARD-16 is defined here and run in guard-lib.ps1; the key shape list is the secret part of GUARD-31
+    rules_documented_only: []
+    failure_behavior: same as job-hunt.json
+    tests_required: [move-with-all-placed-allows, move-with-a-staged-file-blocks, move-without-placement-yaml-blocks, key-shape-in-md-blocks, key-shape-in-env-allows]
+    extras:
+      authoritative_structure: same as job-hunt.json
+      required_and_optional_fields: same
+      defaults_and_validation: same
+      how_loaded: same
+      invalid_values: same
+      duplicate_or_contradictory: same checks
+      how_changes_are_tested: test-policy-selection.ps1 and test-guard-rules.ps1
+    users_found: [none yet; new]
+
+  - file: .claude/harness/chat-record.schema.json
+    type: configuration_files
+    disposition: newly created
+    build_path: Building/harness-v2/build/.claude/harness/chat-record.schema.json
+    live_path: .claude/harness/chat-record.schema.json
+    build_step: 9
+    canonical_responsibility: "The shape of a chat's record at wrap-up: state.yaml checklist items with evidence, summary lines, listed paths and verdicts."
+    why_it_exists: output.schema.json describes a run folder's output, not the state.yaml a chat keeps; validate_run.py chat mode needs the shape defined once, in a schema, so the check reads a fixed field for paths (limit of the rule wrap-up record check).
+    inputs: none
+    outputs_and_side_effects: none
+    dependencies: [jsonschema in .venv-jobtools]
+    when_it_executes: read when validate_run.py runs in chat mode
+    invoked_by: [validate_run.py]
+    rules_enforced: []
+    rules_documented_only: [GUARD-28]
+    failure_behavior: a state.yaml that does not match is a failed check
+    tests_required: [done-item-without-evidence-fails, checklist-mismatch-fails, listed-path-missing-fails]
+    extras:
+      authoritative_structure: JSON Schema
+      required_and_optional_fields: checklist items (step, status, evidence for done, review in an orchestrated chat), summary lines, evidence paths field
+      defaults_and_validation: status words todo, doing, done, dropped; review words pending, passed, failed (CLAUDE.md)
+      how_loaded: json.loads in validate_run.py after yaml.safe_load of state.yaml
+      invalid_values: reported with the field path
+      duplicate_or_contradictory: the status words are also in CLAUDE.md and the terminal desk; the schema is the checkable copy and a test compares them
+      how_changes_are_tested: test-validate-run.py
+
+  - file: Building/harness-v2/settings-change.yaml
+    type: configuration_files
+    disposition: newly created
+    build_path: Building/harness-v2/settings-change.yaml
+    live_path: none (applied by hand to .claude/settings.json when Rahul says "place them")
+    build_step: 4
+    canonical_responsibility: "The exact hook registrations to add to .claude/settings.json: event, matcher, command and timeout for plan-approval.ps1, permission-words.ps1 and close-check.ps1."
+    why_it_exists: The build may not write .claude/settings.json, and a registration spelled in prose gets mistyped at placement; the file is the reviewed list.
+    inputs: [the three hook scripts]
+    outputs_and_side_effects: none
+    dependencies: [the three hook scripts]
+    when_it_executes: read at placement (step 14)
+    invoked_by: [the orchestrator at placement]
+    rules_enforced: []
+    rules_documented_only: [GUARD-32, GUARD-33, GUARD-21, GUARD-22, GUARD-23, GUARD-24, GUARD-25, GUARD-26, GUARD-27, GUARD-34]
+    failure_behavior: a wrong entry shows in the placement parse test and the live check
+    tests_required: [every command path exists, the entries parse as settings JSON when merged]
+    extras:
+      authoritative_structure: YAML list of entries (event, matcher, command, timeout)
+      required_and_optional_fields: event, command, timeout required; matcher required for PostToolUse on ExitPlanMode
+      defaults_and_validation: command form copied from existing entries
+      how_loaded: read by the person or agent applying the change
+      invalid_values: caught at placement
+      duplicate_or_contradictory: the merge test counts one registration per script
+      how_changes_are_tested: merge into a copy of settings.json in the scratchpad and parse it
+
+  # ---------- proposed hook scripts ----------
+
+  - file: .claude/hooks/plan-approval.ps1
+    type: powershell_hooks
+    disposition: newly created
+    build_path: Building/harness-v2/build/.claude/hooks/plan-approval.ps1
+    live_path: .claude/hooks/plan-approval.ps1
+    build_step: 4
+    canonical_responsibility: Write chats/<chat>/plan-approved when Rahul approves ExitPlanMode.
+    why_it_exists: Rahul's approval is not on disk and no hook watches ExitPlanMode (finding 3), so a guard cannot tell an approved write from an unapproved one; this is the carrier the rule plan approved before building reads.
+    inputs: [PostToolUse JSON for ExitPlanMode]
+    outputs_and_side_effects: [chats/<chat>/plan-approved with the time; one row in changes.jsonl]
+    dependencies: [chat-lib.ps1]
+    when_it_executes: after ExitPlanMode
+    invoked_by: [Claude Code, registered with matcher ExitPlanMode and timeout 10]
+    rules_enforced: [GUARD-32]
+    rules_documented_only: []
+    failure_behavior: if it cannot tell approval from rejection it writes nothing, so building stays blocked; never blocks; the step 4 spike (design/plan-approval-spike.yaml) showed PostToolUse fires only after an approval and the result carries plan and filePath, so the "plan approved" word fallback is not built
+    tests_required: [approved-exit-plan-mode-writes-file, rejected-exit-plan-mode-writes-nothing, other-tool-writes-nothing]
+    extras:
+      invoking_event: PostToolUse on ExitPlanMode
+      input_output_protocol: stdin JSON; no output; exit 0
+      environment_and_working_directory: workspace root, chat folder from the session id
+      blocks_allows_or_modifies: modifies the chat folder only
+      missing_input_and_error_handling: missing session id or chat folder writes nothing, exit 0
+      timeout_and_performance: 10 seconds; one small write
+      safe_testing: fixture input with a temporary chat folder; the spike runs in the scratchpad
+
+  - file: .claude/hooks/permission-words.ps1
+    type: powershell_hooks
+    disposition: newly created
+    build_path: Building/harness-v2/build/.claude/hooks/permission-words.ps1
+    live_path: .claude/hooks/permission-words.ps1
+    build_step: 5
+    canonical_responsibility: Turn Rahul's words into a permission file for this reply only, and hand the next prompt any pending warnings that close-check.ps1 wrote.
+    why_it_exists: A permission must come from Rahul's own prompt, which Claude cannot create; the guard reads the file. The warning hand over uses this hook because it already runs on every prompt, so no fourth hook is needed (see doubts).
+    inputs: [UserPromptSubmit JSON with the prompt text, the word list in guardrails.json, the warning rows close-check.ps1 wrote]
+    outputs_and_side_effects: [chats/<chat>/permissions.json with the matched word and its time; one row in changes.jsonl; additional context with pending warnings]
+    dependencies: [chat-lib.ps1, guardrails.json (word list)]
+    when_it_executes: on each prompt
+    invoked_by: [Claude Code, registered on UserPromptSubmit with timeout 10]
+    rules_enforced: [GUARD-33]
+    rules_documented_only: [GUARD-21, GUARD-22, GUARD-23, GUARD-24, GUARD-25, GUARD-26, GUARD-27]   # only passes the warnings on
+    failure_behavior: no match writes nothing; an unreadable word list writes nothing (so permissions stay closed); never blocks the prompt
+    tests_required: [exact-words-match, voice-spellings-match, slash-fallbacks-match, word-inside-a-longer-negation-writes-nothing, unrelated-prompt-writes-nothing, pending-warning-is-handed-over-once]
+    extras:
+      invoking_event: UserPromptSubmit
+      input_output_protocol: stdin JSON; optional additionalContext JSON; exit 0
+      environment_and_working_directory: workspace root
+      blocks_allows_or_modifies: allows the prompt; writes the permission file
+      missing_input_and_error_handling: empty prompt or no chat folder writes nothing, exit 0
+      timeout_and_performance: 10 seconds; reads the word list and the warning rows, both small
+      safe_testing: fixture prompts and a temporary chat folder; never the real chats folder
+
+  - file: .claude/hooks/close-check.ps1
+    type: powershell_hooks
+    disposition: newly created
+    build_path: Building/harness-v2/build/.claude/hooks/close-check.ps1
+    live_path: .claude/hooks/close-check.ps1
+    build_step: 5
+    canonical_responsibility: At the end of each reply delete permissions.json and check the record rules that can only warn (HANDOFF layout and size, state.yaml current, em dashes and codes in the reply, scope, plan file, workspace map, decision archive).
+    why_it_exists: A reply cannot be blocked, only warned at the next prompt; permissions must end with the reply. One Stop hook holds all eight end of reply checks.
+    inputs: [Stop JSON with the transcript path, changes.jsonl, state.yaml, session.yaml, handoff.template.md, workspace.yaml, decisions.jsonl and the decisions archive (read as data by the hook)]
+    outputs_and_side_effects: [permissions.json deleted; warning rows in changes.jsonl read at the next prompt]
+    dependencies: [chat-lib.ps1, .claude/templates/handoff.template.md]
+    when_it_executes: Stop
+    invoked_by: [Claude Code, registered on Stop with timeout 15]
+    rules_enforced: [GUARD-21, GUARD-22, GUARD-23, GUARD-24, GUARD-25, GUARD-26, GUARD-27, GUARD-34]
+    rules_documented_only: []
+    failure_behavior: never blocks (a block at Stop loops); a failed deletion is covered by the guard ignoring a permission older than its reply; a check that cannot read its input warns nothing
+    tests_required: [handoff-with-template-headings-passes, handoff-missing-heading-warns, handoff-over-line-limit-warns, state-updated-after-change-passes, state-stale-after-change-warns, read-only-reply-passes, reply-with-em-dash-warns, reply-with-code-label-warns, clean-reply-passes, valid-scope-passes, empty-scope-warns, off-scope-without-line-warns, plan-file-present-passes, plan-named-but-missing-warns, new-file-with-map-entry-passes, new-file-without-map-entry-warns, supersede-with-archive-line-passes, supersede-without-archive-line-warns, permissions-deleted-at-stop, stale-permission-ignored-by-guard]
+    extras:
+      invoking_event: Stop
+      input_output_protocol: stdin JSON; no output; exit 0
+      environment_and_working_directory: workspace root
+      blocks_allows_or_modifies: allows; deletes permissions.json and appends warning rows
+      missing_input_and_error_handling: no chat folder or no changes.jsonl exits 0
+      timeout_and_performance: 15 seconds; reads the last reply from the transcript only
+      safe_testing: fixture chat folder and transcript in a temporary folder
+      doubt: the rule workspace map kept current cannot tell a new file from an edit because changes.jsonl rows carry only the tool and the path; the check treats a Write to a path that is not in workspace.yaml and is outside Building/ and the chat folders as a candidate and warns only
+
+  # ---------- tests ----------
+
+  - file: tests/test-guard-pre.ps1
+    type: test_files
+    disposition: revised
+    build_path: Building/harness-v2/tests/test-guard-pre.ps1
+    live_path: tests/test-guard-pre.ps1
+    build_step: 12
+    canonical_responsibility: The existing guard-pre.ps1 suite (209 tests) kept green, plus cases for the changed records, route, worker and order checks.
+    why_it_exists: The plan keeps the 209 guard tests green; revised rows need their own cases.
+    inputs: [fixture hook inputs in a sandbox]
+    outputs_and_side_effects: [a pass and fail count; no writes outside the sandbox]
+    dependencies: [guard-pre.ps1, guard-lib.ps1, chat-lib.ps1]
+    when_it_executes: by hand and in stage C
+    invoked_by: [the orchestrator, test-report.yaml run]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-01, GUARD-02, GUARD-03, GUARD-04, GUARD-05, GUARD-06]
+    rules_documented_only: []
+    failure_behavior: a failed case exits non-zero and names the case
+    tests_required: [executor-git-with-commit-word-blocks, main-session-write-allows]
+    note: E:/Workspace/tests/ does not exist. The existing file lives only in the guard timeout fix build record inside the archive; at step 12, on Rahul's yes to architecture decision 1, it is copied from there into Building/harness-v2/tests/ first and then revised (see doubts).
+
+  - file: tests/test-backstop.ps1
+    type: test_files
+    disposition: "retained (copied from the archive build record at step 12, on Rahul's yes to architecture decision 1)"
+    build_path: Building/harness-v2/tests/test-backstop.ps1
+    live_path: tests/test-backstop.ps1
+    build_step: 12
+    canonical_responsibility: The existing backstop tests for log-io.ps1.
+    why_it_exists: the rule backstop for a stalled guard is unchanged and must stay green after guard-lib.ps1 changes.
+    inputs: [fixture PostToolUse inputs]
+    outputs_and_side_effects: [a pass and fail count]
+    dependencies: [log-io.ps1, guard-lib.ps1]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-07]
+    rules_documented_only: []
+    failure_behavior: a failed case exits non-zero
+    tests_required: []
+    note: same location as test-guard-pre.ps1; copied unchanged from the guard timeout fix build record in the archive at step 12, then rerun
+
+  - file: tests/ (existing records sandbox tests, 45 cases, file name not confirmed)
+    type: test_files
+    disposition: "retained (copied from the archive build record at step 12, on Rahul's yes to architecture decision 1)"
+    build_path: Building/harness-v2/tests/ (file name to be confirmed at step 12)
+    live_path: tests/ (file name to confirm)
+    build_step: 12
+    canonical_responsibility: The 45 records sandbox tests for the records lock.
+    why_it_exists: The plan keeps them green; the records check is rewritten to match the written target only.
+    inputs: [sandbox workspace]
+    outputs_and_side_effects: [a pass and fail count]
+    dependencies: [guard-lib.ps1, chat-lib.ps1, scripts/records.ps1]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-01]
+    rules_documented_only: []
+    failure_behavior: a failed case exits non-zero
+    tests_required: []
+    note: not on disk in tests/; it lives only in the guard timeout fix build record inside the archive and the 2026-10-16 staged copies; see doubts
+
+  - file: tests/test-guard-rules.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-guard-rules.ps1
+    live_path: tests/test-guard-rules.ps1
+    build_step: 12
+    canonical_responsibility: Allowed and blocked cases for every engine rule defined in guardrails.json and the worker and records changes of guard-lib.ps1.
+    why_it_exists: Each rule needs a test both ways; the existing suite does not cover the new rules.
+    inputs: [fixture inputs built in code against a sandbox workspace and a copy of guardrails.json]
+    outputs_and_side_effects: [counts; sandbox only]
+    dependencies: [guard-pre.ps1, guard-lib.ps1, guardrails.json]
+    when_it_executes: stage C and after every change
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-08, GUARD-09, GUARD-10, GUARD-11, GUARD-12, GUARD-13, GUARD-14, GUARD-15, GUARD-16, GUARD-17, GUARD-18, GUARD-19, GUARD-20, GUARD-01, GUARD-03]
+    rules_documented_only: []
+    failure_behavior: a failed case exits non-zero and names the case and the row
+    tests_required: [move-building-folder-into-archive-allows, decisions-archive-append-allows, archive-read-by-shell-cat-blocks, second-plan-without-approval-blocks]
+
+  - file: tests/test-fail-closed.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-fail-closed.ps1
+    live_path: tests/test-fail-closed.ps1
+    build_step: 12
+    canonical_responsibility: "The six fail closed cases of the matrix: a missing or broken guardrails.json or policy and a malformed input block protected actions and never reads."
+    why_it_exists: Fail closed is a convention of Part 4 with its own tests, separate from the rule cases.
+    inputs: [fixture inputs, a sandbox with the files removed or broken]
+    outputs_and_side_effects: [counts]
+    dependencies: [guard-pre.ps1, guard-lib.ps1]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-10, GUARD-11, GUARD-12, GUARD-13, GUARD-30]
+    rules_documented_only: []
+    failure_behavior: non-zero exit
+    tests_required: []
+
+  - file: tests/test-guardrails-config.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-guardrails-config.ps1
+    live_path: tests/test-guardrails-config.ps1
+    build_step: 12
+    canonical_responsibility: "Check the rule data files themselves: shape, duplicate ids, contradictory rules, every matrix row that needs data present, short path record names equal to the list in guardrails.json."
+    why_it_exists: Part 4 names a guardrails test; a wrong rule file is a defect no rule test would name.
+    inputs: [guardrails.json, policies, guardrail-matrix.yaml]
+    outputs_and_side_effects: [counts]
+    dependencies: [guard-lib.ps1 reader]
+    when_it_executes: stage C and after any rule file change
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-30, GUARD-31]
+    rules_documented_only: []
+    failure_behavior: non-zero exit
+    tests_required: []
+
+  - file: tests/test-permission-words.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-permission-words.ps1
+    live_path: tests/test-permission-words.ps1
+    build_step: 12
+    canonical_responsibility: Test permission-words.ps1 for exact words, voice spellings, slash fallbacks, negations, unrelated prompts and the warning hand over.
+    why_it_exists: One test file per new hook, matching the existing suite.
+    inputs: [fixture prompts]
+    outputs_and_side_effects: [counts]
+    dependencies: [permission-words.ps1, guardrails.json]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-33]
+    rules_documented_only: []
+    failure_behavior: non-zero exit
+    tests_required: []
+
+  - file: tests/test-plan-approval.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-plan-approval.ps1
+    live_path: tests/test-plan-approval.ps1
+    build_step: 12
+    canonical_responsibility: Test plan-approval.ps1 on approved, rejected and other tool inputs.
+    why_it_exists: It is the carrier for the rule plan approved before building; a wrong write here opens or closes every build.
+    inputs: [fixture ExitPlanMode inputs, including the shape found by the step 4 spike]
+    outputs_and_side_effects: [counts]
+    dependencies: [plan-approval.ps1, guard-pre.ps1 (deletes the record before each ExitPlanMode call)]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-32, GUARD-15]
+    rules_documented_only: []
+    failure_behavior: non-zero exit
+    tests_required: [new-exit-plan-mode-call-deletes-old-approval]
+
+  - file: tests/test-close-check.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-close-check.ps1
+    live_path: tests/test-close-check.ps1
+    build_step: 12
+    canonical_responsibility: Test close-check.ps1 for each of its eight checks, passing and warning.
+    why_it_exists: One test file per new hook.
+    inputs: [fixture chat folders and transcripts]
+    outputs_and_side_effects: [counts]
+    dependencies: [close-check.ps1]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-21, GUARD-22, GUARD-23, GUARD-24, GUARD-25, GUARD-26, GUARD-27, GUARD-34]
+    rules_documented_only: []
+    failure_behavior: non-zero exit
+    tests_required: []
+
+  - file: tests/test-policy-selection.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-policy-selection.ps1
+    live_path: tests/test-policy-selection.ps1
+    build_step: 12
+    canonical_responsibility: Test policy selection by path, the stricter policy on a conflict, and the sensitive data cases.
+    why_it_exists: Part 4 names a policy selection test.
+    inputs: [fixture inputs against the three policy files]
+    outputs_and_side_effects: [counts]
+    dependencies: [guard-lib.ps1, policies]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-30, GUARD-31, GUARD-16]
+    rules_documented_only: []
+    failure_behavior: non-zero exit
+    tests_required: []
+
+  - file: tests/test-validate-run.py
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-validate-run.py
+    live_path: tests/test-validate-run.py
+    build_step: 12
+    canonical_responsibility: Test validate_run.py in run mode and chat mode with fixture folders in a temporary directory.
+    why_it_exists: The code under test is Python, so the test is Python (the rest of the suite stays PowerShell).
+    inputs: [fixture run and chat folders]
+    outputs_and_side_effects: [counts; temporary files only]
+    dependencies: [validate_run.py, jsonschema and PyYAML in .venv-jobtools]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator, through the .venv-jobtools Python]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-28]
+    rules_documented_only: []
+    failure_behavior: non-zero exit
+    tests_required: []
+
+  - file: tests/test-chat-save.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-chat-save.ps1
+    live_path: tests/test-chat-save.ps1
+    build_step: 12
+    canonical_responsibility: Test chat-save.ps1 with a stub save script that succeeds, fails or half writes.
+    why_it_exists: Finding 5 needs a regression test.
+    inputs: [stub save script, temporary chat folder]
+    outputs_and_side_effects: [counts]
+    dependencies: [chat-save.ps1]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-29]
+    rules_documented_only: []
+    failure_behavior: non-zero exit
+    tests_required: []
+
+  - file: tests/test-prohibited-behaviors.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-prohibited-behaviors.ps1
+    live_path: tests/test-prohibited-behaviors.ps1
+    build_step: 12
+    canonical_responsibility: The twelve prohibited behavior cases of the follow-up brief (lines 3150 to 3161), each with expected, actual and evidence.
+    why_it_exists: The plan requires them as a named acceptance set.
+    inputs: [fixture inputs]
+    outputs_and_side_effects: [counts and an evidence row per case in test-report.yaml]
+    dependencies: [guard-pre.ps1, close-check.ps1, permission-words.ps1]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-08, GUARD-09, GUARD-10, GUARD-13, GUARD-15, GUARD-17]
+    rules_documented_only: []
+    failure_behavior: non-zero exit
+    tests_required: []
+    note: the exact case list is read from the follow-up brief when the step runs; the rows above are the likely ones and the step confirms them
+
+  - file: tests/test-timing.ps1
+    type: test_files
+    disposition: newly created
+    build_path: Building/harness-v2/tests/test-timing.ps1
+    live_path: tests/test-timing.ps1
+    build_step: 12
+    canonical_responsibility: Measure guard-pre.ps1 main session pass through time and a worker call time against today's hooks.
+    why_it_exists: The plan requires the main session pass through to stay under one second, and a slower guard stalls past the timeout.
+    inputs: [fixture inputs, repeated runs]
+    outputs_and_side_effects: [timings in test-report.yaml]
+    dependencies: [guard-pre.ps1]
+    when_it_executes: stage C
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rows_demonstrated: [GUARD-06, GUARD-07]
+    rules_documented_only: []
+    failure_behavior: non-zero exit when over the limit
+    tests_required: []
+
+  # ---------- reports ----------
+
+  - file: Building/harness-v2/reports/test-report.yaml
+    type: report_files
+    disposition: newly created
+    build_path: Building/harness-v2/reports/test-report.yaml
+    live_path: none (kept in the Building folder as a record)
+    build_step: 12
+    canonical_responsibility: Results of the full suite, each result labelled unit tested, integration tested or simulated.
+    why_it_exists: The plan's done criteria and the acceptance report cite it.
+    inputs: [test runs]
+    outputs_and_side_effects: none
+    dependencies: [all test files]
+    when_it_executes: written once in step 12 and rewritten after fixes in step 17
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: []
+
+  - file: Building/harness-v2/reports/live-check.yaml
+    type: report_files
+    disposition: newly created
+    build_path: Building/harness-v2/reports/live-check.yaml
+    live_path: none (kept in the Building folder as a record)
+    build_step: 15
+    canonical_responsibility: One forbidden act per rule in a fresh chat, with the deny reason and the hook-events.jsonl row, for the main session and a worker.
+    why_it_exists: Live proof is a done criterion; it settles the bypass mode question in permission-mode.yaml.
+    inputs: [a fresh chat's hook-events.jsonl]
+    outputs_and_side_effects: none
+    dependencies: [placed hooks]
+    when_it_executes: step 15
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: []
+
+  - file: Building/harness-v2/reports/pilot.yaml
+    type: report_files
+    disposition: newly created
+    build_path: Building/harness-v2/reports/pilot.yaml
+    live_path: none (kept in the Building folder as a record)
+    build_step: 16
+    canonical_responsibility: The four pilot tasks with friction and missed protection recorded.
+    why_it_exists: "A done criterion: no false block in four real tasks."
+    inputs: [the pilot tasks]
+    outputs_and_side_effects: none
+    dependencies: [placed hooks]
+    when_it_executes: step 16
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: []
+
+  - file: Building/harness-v2/reports/acceptance-report.md
+    type: markdown_files
+    disposition: newly created
+    build_path: Building/harness-v2/reports/acceptance-report.md
+    live_path: none (kept in the Building folder as a record)
+    build_step: 17
+    canonical_responsibility: "The acceptance report: ready, ready with limitations or not ready, each rule with its evidence."
+    why_it_exists: Rahul reads it to decide whether phase 2 is done.
+    inputs: [test-report.yaml, live-check.yaml, pilot.yaml]
+    outputs_and_side_effects: none
+    dependencies: [the three reports]
+    when_it_executes: step 17
+    invoked_by: [the orchestrator]
+    rules_enforced: []
+    rules_documented_only: []
+    failure_behavior: not applicable
+    tests_required: []
+    extras:
+      intended_audience: Rahul
+      canonical_subject: whether the harness holds its rules
+      dependent_files: [none]
+      document_kind: historical report
+      consistency_with_enforcement: every claim names a row and a report entry
+
+  # ---------- proposed files that are not created ----------
+
+  - file: .claude/hooks/guard.ps1
+    type: not_created
+    disposition: not created
+    reason: Part 4 of the parent plan names it, but a second blocking process brings back the stall risk of 2026-10-18; guard-pre.ps1 (one process, timeout 60) is the engine.
+    owned_by: .claude/hooks/guard-pre.ps1
+    rules_enforced: []
+
+  - file: .claude/harness/policies/x.yaml
+    type: not_created
+    disposition: not created
+    reason: Work/posts/ has no per-platform folders, so a path cannot select X apart from LinkedIn, and the only per platform rule (the rule drafts only on X, LinkedIn and mail, drafts only on the sites) is defined once in guardrails.json; replaced by policies/posts.json.
+    owned_by: .claude/harness/policies/posts.json
+    rules_enforced: []
+
+  - file: .claude/harness/policies/linkedin.yaml
+    type: not_created
+    disposition: not created
+    reason: Same as x.yaml; one posts policy holds the rules for both.
+    owned_by: .claude/harness/policies/posts.json
+    rules_enforced: []
+
+  - file: tests/test_guard.py, test_guardrails.py, test_fail_closed.py, test_permission_words.py, test_policy_selection.py (Part 4 names)
+    type: not_created
+    disposition: not created
+    reason: The code under test is PowerShell and the existing suite is PowerShell; the same tests are test-guard-rules.ps1, test-guardrails-config.ps1, test-fail-closed.ps1, test-permission-words.ps1 and test-policy-selection.ps1. Only test_validate_run.py stays Python (test-validate-run.py).
+    owned_by: the five PowerShell test files named in the reason
+    rules_enforced: []
+
+  - file: tests/fixtures/ (a fixtures folder)
+    type: not_created
+    disposition: not created
+    reason: The existing suite builds fixture inputs in code inside a sandbox; a separate folder of JSON files would be a second place to keep each case.
+    owned_by: the test files
+    rules_enforced: []
+
+  - file: .claude/hooks/prompt-warnings.ps1 (a separate hook to hand the next prompt its warnings)
+    type: not_created
+    disposition: not created
+    reason: permission-words.ps1 already runs on every prompt and can hand the warnings over; a fourth new hook would add a process and a stall risk for a few lines of work.
+    owned_by: .claude/hooks/permission-words.ps1
+    rules_enforced: []
+
+doubts:
+  - "Resolved 2026-10-20: Rahul said yes; at step 12 the old guard and records tests are copied from the guard timeout fix build record in the archive into Building/harness-v2/tests/, and they are placed in E:/Workspace/tests/ with the rest. The orchestrator confirms the file names there at that step."
+  - "x.yaml and linkedin.yaml are replaced by one posts.json, a change from Part 4 and the approved list. Evidence: Work/posts/ holds only drafts/, shipped/ and angles.md, and Work/applications/ does not exist yet. Rahul confirmed one posts policy on 2026-10-20; split it when platform folders exist."
+  - "Resolved 2026-10-20: close-check.ps1 warnings reach the next prompt through permission-words.ps1 (Rahul chose it over context-watch.ps1)."
+  - "Resolved 2026-10-20: the rule data is JSON (guardrails.json, policies/*.json), read with ConvertFrom-Json; no hand written YAML reader is built."
+  - "the rule workspace map kept current cannot tell a new file from an edit from changes.jsonl rows; the check is a warning over candidates, and false warnings are possible."
+  - "The summary type counts: some entries are typed as hook libraries (guard-lib.ps1, chat-lib.ps1) under powershell_hooks because they have no event of their own."

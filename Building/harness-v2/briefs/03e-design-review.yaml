@@ -1,0 +1,37 @@
+# Brief for phase 2 step 3, part e: reviewer grades the stage A design (steps 2 and 3).
+step_id: 03e-design-review
+task: harness-v2
+role: reviewer
+goal: Independent grade of the phase 2 design before Rahul reviews it, so he reads a design whose facts, counts and coverage have been checked.
+spec: |
+  Context (you start with no memory): Rahul's workspace E:/Workspace is building a hook harness (phase 2 of a restructure). Stage A is design only; nothing is built. Approved choices: guard-pre.ps1 (one PreToolUse hook, timeout 60) becomes the engine reading a rules file; no new guard.ps1; new hooks plan-approval.ps1, permission-words.ps1, close-check.ps1. Rahul reviews the design after your grade.
+
+  Grade these files in Building/harness-v2/design/:
+  1. harm-ranking.yaml (plan step 2; its part files harm-ranking-part-one.yaml and part-two.yaml are its evidence): 187 instruction only rules rated, totals in its header match its lists, the hook candidates are plausible (spot check at least ten against the part files).
+  2. guardrail-matrix.yaml: every row has the fourteen fields; every one of the 79 candidates in harm-ranking.yaml appears exactly once (row source_rules or not_taken); every rule in the Part 4 guard table and every existing guard-pre.ps1 check has a row; each mechanism is something a hook can actually do (spot check against .claude/hooks/guard-pre.ps1 and guard-lib.ps1 for existing rows); carriers and limits are honest; fail_closed matches Part 4's script conventions; summary counts match.
+  3. file-spec.yaml (82 KB; read the header, summary, coverage and doubts whole, then at least twelve entries including guard-pre.ps1, guard-lib.ps1, plan-approval.ps1, permission-words.ps1, close-check.ps1, validate_run.py, chat-save.ps1, gates.yaml, and every entry with disposition not created): twelve master brief fields per entry plus type extras (master-brief-design-fields.yaml); dispositions valid; must_not rules respected (no file only to fill structure, no Python script only for a component); every matrix row owned by a file.
+  4. harness-architecture.md (for Rahul): covers the master brief phase 1 architecture items (master-brief-design-fields.yaml phase_1_deliverables and architecture_layers); counts quoted match the matrix and file spec; every claim about today's system is true (check at least: gates.yaml and flow.md disagree and nothing calls them; guard-pre.ps1 main session path about 320 ms is from the guard fix record, accept if stated as such; the tests location claim in decision 1 is consistent with E:/Workspace/tests/ not existing, check with Glob); the nine decisions are real choices with recommendations; plain words for a non engineer.
+  Across all four: consistency between files (same row counts, same file names, same carrier words); nothing contradicts decisions.jsonl (read decisions 133 to 137 at least) or the plan (chats/2026-10-19-guard-fix-and-restructure-orchestrator/plan-phase-2-harness.md); CLAUDE.md rules: no em dashes anywhere, no abbreviations or codes in sentences (ids only in id or source_rules or rules_enforced fields, or rare table pointers), nothing invented beyond the sources.
+
+  Grade: pass or fail. Fail only on defects that would mislead Rahul or the stage B build (a wrong count, a missing candidate, a false claim, a rule a hook cannot hold presented as held, a contradiction with a decision). List lesser points as notes. For each defect: file, line or entry, what is wrong, evidence, exact fix.
+read_first:
+  - chats/2026-10-19-guard-fix-and-restructure-orchestrator/plan-phase-2-harness.md
+  - Building/harness-v2/design/master-brief-design-fields.yaml
+  - Building/workspace-restructure-plan/plan-workspace-restructure-v2.md lines 263 to 323 only (Part 4)
+  - decisions.jsonl (search DEC-13 for decisions 130 to 137)
+  - the four design files above, then the evidence named per file
+match_style_of: []
+write_to: []
+done: |
+  A verdict (pass or fail) per file and overall; every defect with file, location, evidence and exact fix; notes separate from defects; the spot checks you ran listed.
+progress_file:
+resume_from:
+limits:
+  - Read only; write nothing
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Keep your context under about 110K; read the large files by section, not whole, where the spec allows
+  - If something cannot be checked, say so; do not guess
+return: |
+  Overall verdict; per file verdict; defects (numbered, file, location, evidence, exact fix); notes; spot checks run. End with your progress (done or where you stopped).

@@ -1,0 +1,21 @@
+# qualified-lead.template.yaml: one qualified lead, written by the qualify-lead pipeline.
+# Copy to Work/applications/opportunities/<company>.yaml and fill every field. Empty is not allowed; write none plus a reason.
+# Later pipelines (company-research, company-playbook, application) read this file.
+
+company:              # company name
+role_title:           # the title exactly as the posting states it
+link:                 # link to the real posting
+found_date:           # date the lead was found
+source:               # where it came from: radar digest, leads file, or a link Rahul gave
+location_and_remote:  # location and remote type as the posting states them
+title_check:          # pass or fail with the reason (decision 122: GTM Engineer or Founding GTM Engineer only)
+fit_notes:            # list of short plain notes on why the role fits Rahul's target
+  -
+red_flags:            # list of concerns found in the posting or the company; none plus a reason if there are none
+  -
+pay:                  # the pay as stated, or "not stated"; recorded only, never used to filter or rank
+contacts:             # list of people, each with a source link and an evidence tier from .claude/docs/human-truth.md
+  - {name: , role: , link: , evidence_tier: }
+verdict:              # go | no-go
+verdict_reason:       # one or two plain sentences
+tracker_row:          # the id used for this company in Work/applications/tracker.yaml

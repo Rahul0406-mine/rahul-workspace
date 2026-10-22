@@ -1,0 +1,55 @@
+step_id: 01-chat-lib
+task: orchestrator-kit
+role: executor
+goal: Give every workspace hook correct UTF-8 input and the shared helpers the orchestrator kit hooks need.
+spec: |
+  1. Copy E:/Workspace/.claude/hooks/chat-lib.ps1 to E:/Workspace/Building/orchestrator-kit/hooks/chat-lib.ps1 and edit only the copy.
+  2. Fix Read-HookInput: read stdin as raw bytes and decode UTF-8, exactly this way:
+       $ms = New-Object System.IO.MemoryStream
+       [Console]::OpenStandardInput().CopyTo($ms)
+       $raw = $Utf8.GetString($ms.ToArray())
+     Keep the try/catch and the return of $null on empty input. Remove a UTF-8 byte order mark at the start if present.
+     Why: [Console]::In.ReadToEnd() decodes with the console code page and breaks every non-ASCII character (Building/orchestrator-kit/spike-results.yaml and Building/workspace-restructure-plan/spike-results.yaml).
+  3. Add these functions at the end of the file, each with a one-line comment in the file's style:
+     a. Get-OrchestrateConfig([string]$Dir): reads <Dir>/orchestrate.yaml if present and returns an ordered hashtable with
+        on (true only when the line "orchestrate: on" is present), task, plan, worker_warning_tokens, worker_block_tokens, orchestrator_tokens.
+        Use the existing Get-YamlValue helper. Defaults when the file or a key is missing: on false, worker_warning_tokens 120000,
+        worker_block_tokens 135000, orchestrator_tokens 400000. Numbers are returned as [int].
+     b. Use-AgentsMutex([string]$SessionId, [scriptblock]$Body): runs $Body while holding a named mutex
+        "Local\workspace-agents-<SessionId>" (wait up to 5000 ms; if not acquired, run anyway). Always release in finally.
+        Handle AbandonedMutexException as acquired.
+     c. Get-ActiveAgents([string]$Dir): reads <Dir>/active-agents.json (a JSON array of objects with agent_id, agent_type, started).
+        Returns an array (possibly empty, never $null). Drops entries whose started time is older than 6 hours (stale after a crash).
+        Missing or broken file returns an empty array.
+     d. Set-ActiveAgents([string]$Dir, $Agents): writes the array back as JSON (always an array, also for 0 or 1 items) with Write-Text.
+     e. Get-WorkerTranscriptPath($HookInput): returns $HookInput.agent_transcript_path when present; otherwise builds
+        <folder of transcript_path>/<session_id>/subagents/agent-<agent_id>.jsonl from the parent transcript_path, session_id and agent_id.
+        Returns $null when agent_id is missing.
+     f. Get-PeakContextTokens([string]$TranscriptPath): reads the whole file (shared read, like Get-ContextTokens) and returns the
+        largest input_tokens + cache_read_input_tokens + cache_creation_input_tokens over all assistant lines with usage. 0 if none.
+  4. Change nothing else in the file.
+read_first:
+  - E:/Workspace/.claude/hooks/chat-lib.ps1 (whole file; style, Write-Text, Read-JsonFile, Get-YamlValue, Get-ContextTokens)
+  - E:/Workspace/Building/orchestrator-kit/spike-results.yaml (confirmed hook fields and the worker transcript path rule)
+match_style_of: [E:/Workspace/.claude/hooks/chat-lib.ps1]
+write_to:
+  - E:/Workspace/Building/orchestrator-kit/hooks/chat-lib.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-chat-lib.ps1
+done: |
+  - The copy parses: powershell -NoProfile -Command "$e=$null; [void][System.Management.Automation.Language.Parser]::ParseFile('<copy>', [ref]$null, [ref]$e); $e.Count" prints 0.
+  - tests/test-chat-lib.ps1 exists, dot-sources the Building copy, and checks with PASS or FAIL lines and a final count:
+    Read-HookInput returns a hook input with "Héllo ✓ über" intact when that JSON is piped as UTF-8 bytes (run the read in a child
+    powershell process fed by a UTF-8 file, the way Claude Code pipes it); Get-OrchestrateConfig on a temp folder with and without
+    orchestrate.yaml; Get-ActiveAgents drops a 7 hour old entry and keeps a new one; Set-ActiveAgents writes an array for one item;
+    Get-WorkerTranscriptPath for both input shapes; Get-PeakContextTokens on a small temp transcript with two usage lines returns the larger.
+  - The test script prints 0 FAIL when run. Temp files go in $env:TEMP and are removed at the end.
+progress_file: E:/Workspace/Building/orchestrator-kit/progress/01-chat-lib.yaml
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in chats/, or live paths (nothing under E:/Workspace/.claude/); never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file you write
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; the parse check and test output (counts); anything not done and why; doubts.

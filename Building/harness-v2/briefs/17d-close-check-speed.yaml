@@ -1,0 +1,42 @@
+# Brief for step 17 fix round 1, fix 2: the close check must finish well inside its 15 second Stop timeout.
+step_id: 17d-close-check-speed
+task: harness-v2
+role: executor
+goal: Make close-check.ps1 read the transcript fast, because the live check measured 23.2 seconds on a 2.4 megabyte transcript against the 15 second Stop timeout, so every end of reply check went silent; the timing run found the cause.
+spec: |
+  Cause, measured by the orchestrator on a 3.5 megabyte transcript with 1702 lines: Get-ReplyFromTranscript took 16.7 of 17.4 seconds, and all of it was line 39, Get-Content -LiteralPath $Path -Tail 3000 -Encoding UTF8 (15.6 seconds). Asking -Tail for more lines than the file has makes it crawl the whole file backwards. [System.IO.File]::ReadAllLines on the same file took 0.04 seconds. Everything else in the hook took under half a second.
+
+  Work only in Building/harness-v2/build/.claude/hooks/close-check.ps1 and Building/harness-v2/tests/test-close-check.ps1.
+  1. close-check.ps1: add a function Read-TranscriptTail([string]$Path, [int]$MaxLines = 3000, [long]$MaxBytes = 8388608) and use it at line 39 instead of Get-Content -Tail. It:
+     - opens the file with a FileStream that shares read, write and delete (Claude Code keeps the transcript open while it writes);
+     - when the file is longer than MaxBytes, seeks to length minus MaxBytes and drops the first partial line;
+     - decodes UTF-8, splits on line breaks, drops empty lines, and returns the last MaxLines lines as an array;
+     - returns an empty array when the file is missing or cannot be read.
+     Keep the rest of Get-ReplyFromTranscript and the hook unchanged. Add one comment line saying why Get-Content -Tail is not used.
+  2. test-close-check.ps1: keep every existing case passing and add:
+     - a timing case: build a synthetic transcript in a temporary folder (not in the workspace) of about 10 megabytes with fewer than 3000 lines (long assistant lines), ending with a real user prompt line and an assistant reply that holds an em dash; run close-check.ps1 as a hook process the way the existing cases do; assert it finishes in under 5 seconds and that the em dash warning is written;
+     - a second timing case with a transcript of about 3.5 megabytes and about 1700 lines (the shape that was slow);
+     - a case where the transcript holds more than MaxBytes and the latest user prompt sits in the kept part: the reply is still found;
+     - a case with a missing transcript path: the hook exits 0 and falls back to the last ten minutes as now.
+     Delete the temporary files at the end of each case.
+     Run from E:\Workspace: powershell -NoProfile -ExecutionPolicy Bypass -File Building/harness-v2/tests/test-close-check.ps1 , report the counts and the measured seconds of both timing cases.
+read_first:
+  - "Building/harness-v2/build/.claude/hooks/close-check.ps1 lines 1 to 120"
+  - "Building/harness-v2/tests/test-close-check.ps1 (case style, how it runs the hook and builds a transcript)"
+match_style_of: ["Building/harness-v2/build/.claude/hooks/close-check.ps1", "Building/harness-v2/tests/test-close-check.ps1"]
+write_to:
+  - Building/harness-v2/build/.claude/hooks/close-check.ps1
+  - Building/harness-v2/tests/test-close-check.ps1
+done: |
+  close-check.ps1 no longer uses Get-Content -Tail; the four new cases and all old cases pass; both timing cases finish in under 5 seconds; plain ASCII, no em dashes in any file (build the em dash in the test with [char]0x2014, never type it).
+progress_file: Building/harness-v2/progress/17d-close-check-speed.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and the progress file; temporary transcripts go in the system temp folder and are deleted
+  - Never write records, anything in chats/, or live paths (nothing under E:/Workspace/.claude/); never run /wrap-up, /lets-continue, /route or /orchestrate; never run git
+  - Never read archive/, repos/ or E:/Obsidian/; never read real transcripts under C:/Users/DELL/.claude/projects/
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; test counts; seconds for both timing cases; anything not done and why; doubts.

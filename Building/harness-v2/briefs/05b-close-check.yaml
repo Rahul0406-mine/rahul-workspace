@@ -1,0 +1,52 @@
+# Brief for phase 2 step 5, part b: the close check hook.
+step_id: 05b-close-check
+task: harness-v2
+role: executor
+goal: Build close-check.ps1, the Stop hook that ends each reply's permission and leaves warnings for the next prompt when a record rule was missed, so rules that cannot block are still caught every reply.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing you build is live; everything goes in Building/harness-v2/. Approved design facts:
+  - A hook at Stop can never block (blocking at Stop makes Claude loop). It only writes warnings. permission-words.ps1 (already built, Building/harness-v2/build/.claude/hooks/permission-words.ps1) reads chats/<chat>/pending-warnings.json at the next prompt, a JSON array of plain sentences, hands them over once and deletes the file.
+  - The per reply permission file is chats/<chat>/permissions.json. The close check deletes it (permission-words.ps1 also removes a stale one at the next prompt).
+  - Rows (Building/harness-v2/design/guardrail-matrix.yaml): GUARD-21 to GUARD-27 and GUARD-34. Read those rows for description, tests and limits. File entry: .claude/hooks/close-check.ps1 in Building/harness-v2/design/file-spec.yaml (Grep; read only that entry).
+
+  Build:
+  1. Building/harness-v2/build/.claude/hooks/chat-lib.ps1 already exists (live copy plus plan approval and permission helpers). Append a section "Close check helpers" only if you need shared helpers (for example Add-PendingWarnings($Dir, [string[]]$Lines) that merges into pending-warnings.json without losing earlier lines). Change nothing above it.
+  2. Building/harness-v2/build/.claude/hooks/close-check.ps1 (Stop). Dot-source chat-lib.ps1; Read-HookInput; skip when $env:IDLE_WRAPUP_SESSION is set or the call carries agent_id; find the chat folder (never create one). Always: Remove-Permissions. Then run the checks below; each one that fails adds one plain sentence (no codes, no em dashes) to the warnings. "This reply" means rows in <chat>/changes.jsonl whose time is at or after the time of the latest user prompt in the transcript (transcript_path in the input, a JSONL file; read only its last 400 lines; the latest line with type "user" whose message content is the user's text, not a tool result). If no prompt time can be found, use the last 10 minutes.
+     a. HANDOFF layout and size (GUARD-21): only when this reply wrote HANDOFF.md (a changes row whose path or description names it, or HANDOFF.md modified at or after the prompt time). Its "## " headings must equal, in order, the "## " headings of .claude/templates/handoff.template.md; its line count must be 80 or less.
+     b. state.yaml kept current (GUARD-22): when this reply has changes rows for files other than the chat folder's own files, <chat>/state.yaml must be modified at or after the prompt time.
+     c. Em dashes and codes in the reply (GUARD-23): the last assistant text in the transcript (assistant lines after the latest user prompt, text parts only, not tool calls) must have no em dash (U+2014, written as [char]0x2014 in code) and no bare label of one capital letter and one or two digits as a word (pattern \b[A-Z][0-9]{1,2}\b), ignoring text inside backticks.
+     d. Scope (GUARD-24): <chat>/session.yaml scope must be job-hunt, content-creation, workspace or off-scope; if off-scope, state.yaml must contain a line with "off scope". Empty scope warns only after the chat has changes rows (a brand new chat has none).
+     e. Plan file exists (GUARD-25): every file named in state.yaml under plans (the file field) must exist (paths are relative to the workspace root).
+     f. Workspace map (GUARD-26): for each Write row this reply whose path is inside the workspace, outside Building/, chats/, archive/, conversations/ and repos/, and not already named anywhere in workspace.yaml, warn once naming the paths (this is a candidate check; the matrix says false warnings are possible).
+     g. Superseded decision (GUARD-27): when decisions.jsonl was modified this reply, every line with a non-null supersedes value must have the replaced id present in archive/records/decisions-archive.jsonl (read as data; this file is in the archive folder but reading this one record file is allowed by the design).
+     Write the warnings with Add-PendingWarnings and one changes.jsonl row per warning {"time","tool":"Stop","description":"close check: <sentence>"}. Print nothing; always exit 0; everything inside try and catch; each check in its own try so one failure skips only that check.
+  3. Building/harness-v2/settings-change.yaml: append (keep existing entries) event Stop, no matcher, command powershell -NoProfile -ExecutionPolicy Bypass -File "E:/Workspace/.claude/hooks/close-check.ps1", timeout 15.
+  4. Building/harness-v2/tests/test-close-check.ps1: same sandbox method as Building/harness-v2/tests/test-permission-words.ps1 (copy its structure, including setting $OutputEncoding to UTF-8 before piping). The sandbox has .claude/hooks/ (built scripts), .claude/templates/handoff.template.md (a small fixture template with three "## " headings), a fixture HANDOFF.md, workspace.yaml, decisions.jsonl, archive/records/decisions-archive.jsonl, chats/2026-10-20-test/ with session.yaml, state.yaml, changes.jsonl, and a fixture transcript JSONL with one user prompt line and assistant text lines (copy the line shape from a real transcript: read 5 lines of any C:/Users/DELL/.claude/projects/E--Workspace/*.jsonl to see the type, message and timestamp fields; do not copy content). Cases from the matrix tests of GUARD-21 to 27 and 34 (each passing and warning case), plus: never-prints-anything, worker-call-does-nothing, missing-chat-folder-exits-zero, one-failing-check-does-not-stop-the-others, warnings-merge-with-earlier-pending, runs-under-two-seconds. Each case PASS or FAIL; count at the end; exit 1 on any failure.
+  Run the test yourself (as its own call) and fix until every case passes. Also rerun Building/harness-v2/tests/test-permission-words.ps1 and test-plan-approval.ps1 (each as its own call) to prove the chat-lib changes broke nothing.
+read_first:
+  - Building/harness-v2/tests/test-permission-words.ps1 (method to copy)
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1 (style, and how pending-warnings.json is read)
+  - Building/harness-v2/build/.claude/hooks/chat-lib.ps1 helper sections at the end, and lines 60 to 90 and 150 to 160
+  - .claude/templates/handoff.template.md (its heading shape only)
+match_style_of:
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1
+write_to:
+  - Building/harness-v2/build/.claude/hooks/chat-lib.ps1
+  - Building/harness-v2/build/.claude/hooks/close-check.ps1
+  - Building/harness-v2/settings-change.yaml
+  - Building/harness-v2/tests/test-close-check.ps1
+done: |
+  The files exist; every close check test passes and the two earlier test files still pass; the hook never prints and always exits 0; chat-lib.ps1 keeps everything above any new section unchanged; settings-change.yaml has three entries; every script is plain ASCII (non-ASCII characters only as [char] codes, because Windows PowerShell 5.1 reads a file without a byte order mark as the old code page); no em dashes; no abbreviations in comments.
+progress_file: Building/harness-v2/progress/05b-close-check.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and your progress file (the test sandbox lives in $env:TEMP and is deleted at the end)
+  - Never write records, anything in chats/, .claude/ or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/ (the hook reads the archive record file only inside the sandbox), repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Run each test or check as its own call with nothing else in it
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+  - Keep your context under about 80K; write your progress file after each file
+return: |
+  Files written; test summaries for all three test files (pass, fail, timing); anything not done and why; doubts.

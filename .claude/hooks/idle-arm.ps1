@@ -3,6 +3,7 @@
 # runs /wrap-up. One waiting process per chat: a live waiter only gets its deadline moved.
 # idle-cancel.ps1 ends the waiter when Rahul sends a prompt or the session ends.
 # Why: the prompt cache lasts one hour; wrapping up before it expires is cheap.
+# No idle wrap-up while workers run; the next reply after they finish arms it again.
 
 $ErrorActionPreference = 'SilentlyContinue'
 $lib = Join-Path $PSScriptRoot 'chat-lib.ps1'
@@ -16,6 +17,9 @@ $in = Read-HookInput
 if (-not $in -or -not $in.session_id) { exit 0 }
 $dir = Get-ChatDir $in.session_id
 if (-not $dir) { exit 0 }
+
+$running = Get-ActiveAgents $dir
+if ($running.Count -gt 0) { Stop-IdleWaiter $dir; exit 0 }
 
 $minutes = if ($env:IDLE_WRAPUP_MINUTES) { [double]$env:IDLE_WRAPUP_MINUTES } else { 55 }
 $deadline = (Get-Date).AddMinutes($minutes).ToString('o')

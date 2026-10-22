@@ -1,0 +1,4 @@
+﻿# placement.yaml: treg setup. Adds the treg entry to the tools registry and records its two exceptions (global pip install, user-scope MCP).
+# Chat: chats/2026-10-18-1b2a909f
+files:
+  - {file: tools.yaml, live_path: .claude/tools/tools.yaml, status: placed}

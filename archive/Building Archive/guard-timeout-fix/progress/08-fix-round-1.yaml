@@ -1,0 +1,19 @@
+step_id: 08-fix-round-1
+agent_type: executor
+status: done
+done_so_far:
+  - guard-pre.ps1 quick exit narrowed; record names held in one array, header comment updated
+  - test-guard-pre.ps1 timed cases for Write, Edit, Bash, PowerShell under 1 second, two records deny cases, list check, plain section labels
+  - test-backstop.ps1 four new breach cases and one allowed MultiEdit case, plain section labels
+  - guard-lib.ps1 and context-watch-lib.ps1 comment fixes, no code change
+  - full suite run with -Target combined: 41, 34, 50, 14, 29, 37 passes, 0 failures
+files_written:
+  - Building/guard-timeout-fix/hooks/guard-pre.ps1
+  - Building/guard-timeout-fix/tests/test-guard-pre.ps1
+  - Building/guard-timeout-fix/tests/test-backstop.ps1
+  - Building/guard-timeout-fix/hooks/guard-lib.ps1
+  - Building/guard-timeout-fix/hooks/context-watch-lib.ps1
+next: []
+open_doubts:
+  - the warning default in context-watch-lib.ps1 is 120K in both modes, so only the block default comment changed
+updated: 2026-10-19

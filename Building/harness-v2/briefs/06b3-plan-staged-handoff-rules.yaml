@@ -1,0 +1,42 @@
+# Brief for phase 2 step 6, job 2 resumed, part 2 of 2: the plan approval, staged folder and HANDOFF scope rules.
+step_id: 06b3-plan-staged-handoff-rules
+task: harness-v2
+role: executor
+goal: Add the last three write rules (GUARD-15, 16, 20) on top of part 1's helpers, so job 2 of step 6 is complete.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. The full job is Building/harness-v2/briefs/06b-write-and-shell-rules.yaml (background only). Part 1 (Building/harness-v2/briefs/06b2-shared-helpers-and-four-rules.yaml, progress Building/harness-v2/progress/06b2-shared-helpers-and-four-rules.yaml) built the Rule checks section in Building/harness-v2/build/.claude/hooks/guard-lib.ps1 with the shell helpers (Get-ShellTargets, Get-WriteTargets, Test-LivePath and others) and rules GUARD-08, 09, 13, 14 in guardrails.json. Reuse those helpers; do not write new shell parsing.
+
+  Add, writing your progress file after each:
+  1. Test-PlanApproved (GUARD-15): a write into Building/<task>/ from the main session needs chats/<chat>/plan-approved (Get-PlanApproved in chat-lib.ps1); take the rest from the row, including that a task without plan mode reuses the last approval and the test second-plan-without-approval-blocks.
+  2. Test-StagedFolderMove (GUARD-16): a shell move or copy of a Building/<task>/ folder (or a file in it) out of Building/ blocks when that folder's placement.yaml lists any file with status staged. A folder with no placement.yaml has no staged file, so its move is allowed (decided by the orchestrator; this replaces the documentation-files idea in the first worker's progress file).
+  3. Test-HandoffScope (GUARD-20): a write whose target is HANDOFF.md blocks when the chat's session.yaml scope is empty or off-scope; scopes job-hunt, content-creation and workspace pass. The records lock rule still applies on its own.
+  4. guardrails.json: one rule per row with "check" naming the function, matrix id, name, tools, action, reason.
+  5. Tests appended to Building/harness-v2/tests/test-guard-rules.ps1: every test name in rows GUARD-15, 16, 20 (Grep each row), plus second-plan-without-approval-blocks, decisions-archive-append-allows, move-folder-without-placement-allows, move-folder-with-staged-file-blocks, move-folder-all-placed-allows. Each row needs at least one allow and one block case. Make sure the earlier case move-building-folder-into-archive-allows still passes.
+  Run test-guard-rules.ps1, test-plan-approval.ps1, test-permission-words.ps1 and test-close-check.ps1 inside your own shell with & and fix until every case passes. Report the write and shell timings again.
+read_first:
+  - Building/harness-v2/progress/06b2-shared-helpers-and-four-rules.yaml
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1 Rule checks section only (Grep "Rule checks" for the line) and Grep "^function"
+  - Building/harness-v2/build/.claude/harness/guardrails.json the rules array
+  - Building/harness-v2/design/guardrail-matrix.yaml rows GUARD-15, 16, 20 only (Grep with about 15 lines after)
+  - Building/harness-v2/tests/test-guard-rules.ps1 lines 1 to 120 and the case list (Grep "Test-")
+match_style_of:
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1
+write_to:
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1
+  - Building/harness-v2/build/.claude/harness/guardrails.json
+  - Building/harness-v2/tests/test-guard-rules.ps1
+done: |
+  The three checks and rules exist; every case passes in all four test files; timings under one second; every file plain ASCII; no em dashes; no abbreviations in comments.
+progress_file: Building/harness-v2/progress/06b3-plan-staged-handoff-rules.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and your progress file (the test sandbox lives in $env:TEMP and is deleted at the end)
+  - Never write records, anything in chats/, .claude/ or any live path; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Never open a visible window - run scripts with & inside your shell; start any child process through System.Diagnostics.Process with CreateNoWindow
+  - No em dashes and no abbreviations in files or your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Keep your context small - read only the sections named above and write the progress file after each numbered item
+  - If the spec is unclear or conflicts with the design or the earlier code, stop, write the doubt in the progress file and return
+return: |
+  Each numbered item done or not, with file and line; test totals per file; the timings; open doubts. End with your progress.

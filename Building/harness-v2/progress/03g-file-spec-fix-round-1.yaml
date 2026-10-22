@@ -1,0 +1,19 @@
+step_id: 03g-file-spec-fix-round-1
+agent_type: executor
+status: stopped at context limit
+done_so_far:
+  - Note 7 applied: gates.yaml entry and flow.md entry gate codes replaced with plain words
+  - Defect 5 applied: validate_run.py entry (invoked_by step 9, users_found, jsonschema install note in dependencies); new .claude/commands/wrap-up.md entry added after it; summary files_total 57, revised 20, markdown_files 11, note_on_counts 51 built; step 9 build order list and GUARD-28 coverage line updated
+  - Defect 4 partly: test-guard-pre.ps1 note rewritten (copied from archive build record first); test-backstop.ps1 disposition, build_path and note changed; records sandbox entry disposition, build_path and note changed
+  - Matrix alignment partly: guard-pre.ps1 rules_enforced adds GUARD-15 and GUARD-32; extras blocks_allows_or_modifies adds the ExitPlanMode deletion and the executor git block and read only rule text
+next:
+  - guard-pre.ps1 tests_required: add executor-git-with-commit-word-blocks, main-session-write-allows, new-exit-plan-mode-call-deletes-old-approval (the Edit failed; not applied; guard-pre.ps1 tests_required line starts with "tests_required: [worker-write-record-names-worker-check")
+  - test-guard-pre.ps1 entry: add executor-git-with-commit-word-blocks and main-session-write-allows to its description or note (GUARD-02 row)
+  - tests/test-guard-rules.ps1 entry (holds GUARD-12 and GUARD-15): add move-building-folder-into-archive-allows, decisions-archive-append-allows, archive-read-by-shell-cat-blocks, second-plan-without-approval-blocks
+  - tests/test-plan-approval.ps1 entry (GUARD-32): add new-exit-plan-mode-call-deletes-old-approval
+  - Rewrite the first item under doubts at the end of the file (existing tests live only in the guard timeout fix build record in the archive; copying needs Rahul's yes to architecture decision 1; orchestrator confirms file names there at step 12)
+  - Grep file for other bare codes (A1, G0, DEC-): the first grep showed none beyond the two fixed; x.yaml and linkedin.yaml appear only in not created entries, the posts.yaml why_it_exists and doubts, which is allowed
+  - Run the YAML parse check as its own call; confirm entry count equals 57; grep for em dashes
+open_doubts:
+  - The GUARD-28 entry of the wrap-up.md users_found lists only the command loader; no other file calls it today
+updated: 2026-10-20

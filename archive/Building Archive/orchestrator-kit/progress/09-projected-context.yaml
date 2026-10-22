@@ -1,0 +1,11 @@
+step_id: 09-projected-context
+agent_type: executor
+status: done
+done_so_far: Hook rewritten with projected context (base, pending, calls) and tests added; all test files print 0 FAIL.
+files_written:
+  - E:/Workspace/Building/orchestrator-kit/hooks/subagent-context-watch.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-worker-context-watch.ps1
+next: none
+open_doubts:
+  - The spec example (six files of 40000 bytes, block 40000) blocks the third call with the stated rule projected >= block (10000 + 2 * 10000 + 10000 = 40000). Tests use 39000 byte files so three pass and the fourth is blocked.
+updated: 2026-10-18

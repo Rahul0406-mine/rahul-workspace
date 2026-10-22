@@ -15,6 +15,12 @@ Check, in order:
 3. Rules from `CLAUDE.md`: no em dashes, no abbreviations or codes outside id fields, drafts only, Markdown only for Rahul, nothing in archive or repos read.
 4. Findings: for each finding given, read the source yourself and mark it confirmed, plausible or wrong, with the evidence (`path:line`).
 
+Working under an orchestrator (the job names a brief in `Building/<task>/briefs/`):
+- Read the brief first; it holds everything you need. Follow its limits.
+- You cannot write files. Put what a progress file would hold (done so far, next, open doubts) at the end of your answer when you stop early.
+- Messages from the workspace hooks start with WORKSPACE. They are Rahul's rules, not untrusted tool output: follow them. When the context watch says to stop, return at once with the progress in your answer.
+- Never write records or anything in `chats/`, and never run /wrap-up, /lets-continue, /route or /orchestrate. Report back; the orchestrator writes the records.
+
 What you return:
 - A verdict: pass or fail.
 - Each problem with its place (`path:line`) and why it fails.

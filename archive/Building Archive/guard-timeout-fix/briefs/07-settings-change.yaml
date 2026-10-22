@@ -1,0 +1,42 @@
+# Brief for guard timeout fix step 7 (settings part).
+step_id: 07-settings-change
+task: guard-timeout-fix
+role: executor
+goal: Write the exact hook registration change for E:/Workspace/.claude/settings.json, so placing the guard timeout fix is a copy and paste with no guessing.
+spec: |
+  1. Read E:/Workspace/.claude/settings.json (the live file; read only, never edit it) and note the exact JSON of every PreToolUse and PostToolUse group.
+  2. Read E:/Workspace/Building/guard-timeout-fix/hooks/guard-pre.ps1 header and E:/Workspace/Building/guard-timeout-fix/hooks/subagent-context-watch.ps1 header, to confirm guard-pre covers records, role, worker and worker context cap checks, and that subagent-context-watch is now PostToolUse only.
+  3. Write E:/Workspace/Building/guard-timeout-fix/settings-change.yaml with these parts:
+     - header comment: what the file is, the plan path chats/2026-10-18-orchestrator-live-test-phase-1/plan-guard-timeout-fix.md, and that the live file is never edited before Rahul says place them.
+     - remove: the four PreToolUse groups to delete, each with its matcher, script path and timeout exactly as in the live file: records-guard.ps1, route-guard.ps1, worker-guard.ps1, and the PreToolUse group that runs subagent-context-watch.ps1 (matcher "*"). Keep the PostToolUse group of subagent-context-watch.ps1 (matcher "*", timeout 10) as it is.
+     - add: one PreToolUse group, matcher "*", one command hook: powershell -NoProfile -ExecutionPolicy Bypass -File "E:/Workspace/.claude/hooks/guard-pre.ps1", timeout 60.
+     - change: the PostToolUse log-io.ps1 group keeps its matcher, timeout goes from 10 to 60. Also note route-log.ps1 (PostToolUse on Agent|Task) stays at timeout 10 as the plan says, with one line saying a cancelled route-log only loses the breach report message, the breach row in hook-events.jsonl is already written by log-io.
+     - unchanged: list every other hook group in the file (event, matcher, script) in one line each, so the reviewer can see nothing else moves.
+     - result_pretooluse: the full PreToolUse array after the change, as a JSON block string (literal block |), valid JSON, the same formatting style as the live file.
+     - result_posttooluse: the full PostToolUse array after the change, the same way.
+     - files_to_place: the hook files that go live with this change: guard-pre.ps1, guard-lib.ps1, context-watch-lib.ps1 (new); log-io.ps1, route-log.ps1, subagent-context-watch.ps1 (replace live). And files_to_retire: records-guard.ps1, route-guard.ps1, worker-guard.ps1 (move to the build record after placing, not deleted). Before listing guard-lib.ps1, check whether guard-pre.ps1, log-io.ps1 or route-log.ps1 dot-source it; say which ones do.
+     - before_placing: back up E:/Workspace/.claude/settings.json and the six live hook files first.
+  4. Validate: parse both JSON blocks with python -I -c "import json,sys; json.loads(...)" (or PowerShell ConvertFrom-Json) and say the result. Count the PreToolUse groups before (4) and after (1).
+read_first:
+  - E:/Workspace/.claude/settings.json - exact current hook groups
+  - E:/Workspace/Building/guard-timeout-fix/hooks/guard-pre.ps1 - header and which files it dot-sources
+  - E:/Workspace/Building/guard-timeout-fix/hooks/log-io.ps1 - which files it dot-sources
+  - E:/Workspace/Building/guard-timeout-fix/hooks/route-log.ps1 - which files it dot-sources
+  - E:/Workspace/Building/guard-timeout-fix/hooks/subagent-context-watch.ps1 - header
+match_style_of:
+  - E:/Workspace/Building/guard-timeout-fix/timeout-spike.yaml - comment header and plain field style
+write_to:
+  - E:/Workspace/Building/guard-timeout-fix/settings-change.yaml
+done: |
+  settings-change.yaml exists; the remove list names exactly the four PreToolUse groups with their live timeouts; add is guard-pre at "*" timeout 60; log-io timeout 60; both result JSON blocks parse; the result PreToolUse array has one group; every unchanged group is listed; dot-source check answered; no em dashes, no abbreviations.
+progress_file: Building/guard-timeout-fix/progress/07-settings-change.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in chats/, or live paths (never edit E:/Workspace/.claude/settings.json); never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; what was checked against done and the result; anything not done and why; doubts.

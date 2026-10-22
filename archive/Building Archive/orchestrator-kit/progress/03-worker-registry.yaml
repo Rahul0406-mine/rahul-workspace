@@ -1,0 +1,11 @@
+step_id: 03-worker-registry
+agent_type: executor
+status: done
+done_so_far: Built worker-registry.ps1, route-log.ps1 copy and test-worker-registry.ps1; all parse; registry test 12 PASS 0 FAIL; chat-lib and worker-guard tests 20 PASS 0 FAIL each
+files_written:
+  - E:/Workspace/Building/orchestrator-kit/hooks/worker-registry.ps1
+  - E:/Workspace/Building/orchestrator-kit/hooks/route-log.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-worker-registry.ps1
+next: Register worker-registry.ps1 on SubagentStart and SubagentStop (later step)
+open_doubts: []
+updated: 2026-10-18

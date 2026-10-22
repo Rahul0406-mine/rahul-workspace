@@ -1,0 +1,51 @@
+# Brief for phase 2 step 3, fix round 1, part two: the file specification.
+step_id: 03g-file-spec-fix-round-1
+task: harness-v2
+role: executor
+goal: Fix the reviewer's two file spec defects and two notes, and align the file spec with the matrix fixes already made, so every file entry is true and every matrix rule has a file that builds it.
+spec: |
+  Edit Building/harness-v2/design/file-spec.yaml in place with the Edit tool. Never rewrite the whole file (it is 82 KB). Read only the line ranges named below; use Grep to find anything else. Line numbers are from 2026-10-19 and may shift after your own edits; find each spot by its text.
+
+  Defect 4, existing tests (entries tests/test-guard-pre.ps1 near line 914, tests/test-backstop.ps1 near line 934, the records sandbox entry near line 954, and the first item under doubts at the end of the file).
+  - Fact: E:/Workspace/tests/ does not exist. The existing guard tests (209 cases, including test-guard-pre.ps1 and test-backstop.ps1) and the 45 records sandbox tests exist only in the archive, in the guard timeout fix build record (archive/Building Archive/guard-timeout-fix/tests/) and the 2026-10-16 staged copies. Do not open the archive.
+  - For test-backstop.ps1 and the records sandbox entry: set build_path to Building/harness-v2/tests/<file name> (records entry: Building/harness-v2/tests/ with the file name to be confirmed at step 12), and set disposition to "retained (copied from the archive build record at step 12, on Rahul's yes to architecture decision 1)". test-guard-pre.ps1 stays revised; make sure its build_path is under Building/harness-v2/tests/ and its text says it is copied from the archive build record first.
+  - Rewrite the first doubt to: the existing tests live only in the guard timeout fix build record inside the archive; copying them needs Rahul's yes to architecture decision 1; the orchestrator confirms the file names there with that permission at step 12.
+
+  Defect 5, the wrap-up record check has no runner entry, and the validate_run.py entry is wrong.
+  - In the validate_run.py entry (near line 175): change "a one line change in step 11 of the plan" in invoked_by to "a one line change in step 9 of the plan". Change users_found (near line 203) to [output.schema.json, flow.md, the two run records; nothing calls it today]. Check: Grep validate_run across .claude/ and confirm before writing.
+  - Add jsonschema install to the validate_run.py entry (note 5): in its dependencies or a build note, "step 9 installs jsonschema into .venv-jobtools, never global Python (decision 137)".
+  - Add a new entry for .claude/commands/wrap-up.md, placed right after the validate_run.py entry, in the same shape as the other Markdown entries (look at the .claude/commands/github-review.md entry near line 645 for the shape): type markdown_files, disposition revised, build_path Building/harness-v2/build/.claude/commands/wrap-up.md, live_path .claude/commands/wrap-up.md, build_step 9, rules_enforced [GUARD-28] with a note that wrap-up.md runs the check and validate_run.py holds it, the twelve fields, and the markdown extras (intended audience: Claude running /wrap-up; canonical subject: the wrap-up steps; dependent files: scripts/records.ps1, save-conversation.ps1, HANDOFF template; kind: operational procedure; consistency: the wrap-up step that runs validate_run.py names its exit code handling). Read the first 30 lines of .claude/commands/wrap-up.md to describe it truly.
+  - Update the summary: files_total, by_disposition revised, by_type markdown_files, the step 9 build order list (add .claude/commands/wrap-up.md), and the coverage line for GUARD-28 (add wrap-up.md as runner).
+
+  Align with the matrix fixes already made in design/guardrail-matrix.yaml (read only rows GUARD-02, GUARD-12, GUARD-15, GUARD-32 there, by Grep for "id: GUARD-02" and so on):
+  - guard-pre.ps1 entry (near line 256): add that it also runs on PreToolUse for ExitPlanMode and deletes chats/<chat>/plan-approved there (so each plan needs its own approval), and that the executor git block and the reader and reviewer read only rule apply whatever the routing switch says.
+  - tests: add the new matrix test names to the test files that hold those rows: executor-git-with-commit-word-blocks and main-session-write-allows (worker or guard tests, whichever entry lists GUARD-02), move-building-folder-into-archive-allows, decisions-archive-append-allows and archive-read-by-shell-cat-blocks (the entry that lists GUARD-12), second-plan-without-approval-blocks (GUARD-15) and new-exit-plan-mode-call-deletes-old-approval (GUARD-32, test-plan-approval.ps1).
+  - Grep the file for x.yaml and linkedin.yaml: they may appear only in the not created entries and in a note that one posts policy replaces them.
+
+  Note 7: the gates.yaml entry (near line 130) and the flow.md entry (near line 157) quote the gate codes A1 to A4 and G0 to G5. Replace them with plain words: "four session gates in gates.yaml (plan approved, hard rules, ship, state recorded)" and "six gates in flow.md (context, understanding, goal fit, human truth, hard rules, close)". Grep for other bare codes in sentences (patterns like A1, G0, DEC-) and replace them with words; ids stay only in id, rules_enforced and rows_demonstrated fields.
+
+  After the edits: parse the file (E:/Workspace/.venv-jobtools/Scripts/python.exe -c "import yaml,sys; d=yaml.safe_load(open(sys.argv[1],encoding='utf-8')); print(len(d['files']))" Building/harness-v2/design/file-spec.yaml, as its own call, nothing else in it); confirm the entry count matches summary files_total; grep for em dashes (none allowed).
+read_first:
+  - Building/harness-v2/design/file-spec.yaml lines 1 to 66 (header, summary, coverage), then only the entries named above
+  - Building/harness-v2/design/guardrail-matrix.yaml rows GUARD-02, GUARD-12, GUARD-15, GUARD-32 only
+  - .claude/commands/wrap-up.md first 30 lines
+match_style_of:
+  - Building/harness-v2/design/file-spec.yaml
+write_to:
+  - Building/harness-v2/design/file-spec.yaml
+done: |
+  Defects 4 and 5, notes 5 and 7 and the matrix alignment are applied as written; the wrap-up.md entry exists with all fields; summary counts match the entries; the file parses; no em dashes; no gate or decision codes in sentences.
+progress_file: Building/harness-v2/progress/03g-file-spec-fix-round-1.yaml
+resume_from:
+limits:
+  - Write only file-spec.yaml and your progress file
+  - Never write records, anything in chats/, or live paths; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Do not read file-spec.yaml whole; Read with offset and limit, Grep for the rest
+  - Run the parse check as its own call with nothing else in it
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+  - Keep your context under about 80K; write your progress file after each defect so a fresh worker can resume
+return: |
+  For each item: applied or not, with the entries changed; summary counts after; parse result and entry count; anything not done and why; doubts.

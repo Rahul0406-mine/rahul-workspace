@@ -2,6 +2,8 @@
 # Appends one line per agent run to models.jsonl in this chat's folder: time, agent, model, where
 # the model came from, the job, the tokens used and whether it runs in the background.
 # Logs whether routing is on or off, so every agent run is reported.
+# The finish line with tokens and transcript comes from worker-registry.ps1.
+# Also the backstop report: unreported worker breaches (see log-io.ps1) are printed to the main session once.
 
 $ErrorActionPreference = 'SilentlyContinue'
 . (Join-Path $PSScriptRoot 'chat-lib.ps1')
@@ -34,11 +36,13 @@ if (-not $model -or $model -eq 'inherit') { $model = 'main'; $source = 'inherits
 
 $row = [ordered]@{
     time   = (Get-Date).ToString('yyyy-MM-ddTHH:mm:ss')
+    event  = 'launched'
     agent  = $agent
     model  = $model
     source = $source
     job    = "$($inp.description)"
 }
+if ($resp.agentId) { $row.agent_id = [string]$resp.agentId }
 if ($resp.totalTokens) { $row.tokens = [int]$resp.totalTokens }
 if ($resp.status -eq 'async_launched' -or $inp.run_in_background) { $row.background = $true }
 
@@ -51,5 +55,16 @@ for ($i = 0; $i -lt 20; $i++) {
         $bytes = $Utf8.GetBytes($line)
         $fs.Write($bytes, 0, $bytes.Length); $fs.Close(); break
     } catch { Start-Sleep -Milliseconds 100 }
+}
+
+# Backstop: tell the main session once about breaches the guard missed (log-io.ps1 does the same on any main session call).
+$events = Join-Path $dir 'hook-events.jsonl'
+if ((Test-Path -LiteralPath $events) -and (Select-String -LiteralPath $events -Pattern '"event":"breach"' -SimpleMatch -Quiet)) {
+    . (Join-Path $PSScriptRoot 'guard-lib.ps1')
+    $rows = Get-UnreportedBreaches -ChatDir $dir -MarkReported
+    if ($rows.Count -gt 0) {
+        $out = @{ hookSpecificOutput = @{ hookEventName = 'PostToolUse'; additionalContext = (Format-BreachMessage $rows) } }
+        [Console]::Out.Write(($out | ConvertTo-Json -Compress -Depth 4))
+    }
 }
 exit 0

@@ -1,0 +1,47 @@
+step_id: 01-records-route-tests
+task: guard-timeout-fix
+role: executor
+goal: Saved tests for records-guard and route-guard, which have none, so the combined guard can be proven to give the same verdicts.
+spec: |
+  Write Building/guard-timeout-fix/tests/test-records-route.ps1 in the style of tests/test-worker-guard.ps1, using tests/test-lib.ps1 (New-Sandbox, Invoke-Hook, Assert-True, Show-Summary, Remove-Sandbox).
+  The script takes a parameter -Target with values old (default) and combined.
+    old: records cases run hooks/records-guard.ps1, route cases run hooks/route-guard.ps1.
+    combined: every case runs hooks/guard-pre.ps1 (it does not exist yet; with -Target combined and the file missing, print one line saying so and exit 1).
+  A case counts as denied when the exit code is 2 or stdout holds a JSON hookSpecificOutput with permissionDecision deny. Add a helper Test-Denied for this.
+  Records cases (records-guard: Write, Edit, NotebookEdit, MultiEdit, Bash and PowerShell on the four records at the sandbox root; read the hook header and code in hooks/records-guard.ps1 and the lock functions it calls in hooks/chat-lib.ps1):
+    - Write to each of the four records at the root, lock not held: denied
+    - Same with the lock held by this sandbox session (create the lock the way chat-lib's Test-RecordsLockHeld expects): allowed
+    - Lock held by another session: denied, and the reason names that chat
+    - Write to a copy under Building/, archive/ and chats/: allowed
+    - Bash command writing with > into decisions.jsonl: denied; a command that only reads it (cat): allowed; output to /dev/null or $null: allowed
+    - PowerShell Set-Content to the HANDOFF record: denied
+    - Read tool on the HANDOFF record: allowed
+  Route cases (route-guard: calls with agent_id and agent_type):
+    - executor Write inside Building/: allowed; executor Write outside Building/ (for example .claude/x.md and chats/<chat>/x.txt): denied
+    - executor Bash or PowerShell running git status: denied; running python: allowed
+    - reader and reviewer Write, Edit, Bash, PowerShell: denied; reader Read: allowed
+    - main session (no agent_id) Write outside Building/: allowed
+    - other agent types (for example Explore with agent_id): allowed by route-guard
+  Every case must pass with -Target old against today's hooks. Run it and fix the tests (never the hooks) until it does.
+read_first:
+  - Building/guard-timeout-fix/tests/test-lib.ps1
+  - Building/guard-timeout-fix/tests/test-worker-guard.ps1 (style and case layout)
+  - Building/guard-timeout-fix/hooks/records-guard.ps1
+  - Building/guard-timeout-fix/hooks/route-guard.ps1
+  - Building/guard-timeout-fix/hooks/chat-lib.ps1 (records lock functions only)
+match_style_of: [Building/guard-timeout-fix/tests/test-worker-guard.ps1]
+write_to: [Building/guard-timeout-fix/tests/test-records-route.ps1]
+done: |
+  powershell -NoProfile -ExecutionPolicy Bypass -File Building/guard-timeout-fix/tests/test-records-route.ps1 prints N PASS, 0 FAIL with every case above present; -Target combined exits 1 with the missing file line.
+progress_file: Building/guard-timeout-fix/progress/01-records-route-tests.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and the progress file; never change anything in hooks/
+  - Never write records, anything in chats/, or live paths; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If a shell command you write names a record file and a workspace hook blocks it, write the content with the Write tool instead
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; the test summary line; any case you could not make pass on today's hooks and why; doubts.

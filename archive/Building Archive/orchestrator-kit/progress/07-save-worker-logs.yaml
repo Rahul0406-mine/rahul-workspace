@@ -1,0 +1,10 @@
+﻿step_id: 07-save-worker-logs
+agent_type: executor
+status: done
+done_so_far: Fix round done. Worker jsonl files are now read line by line, passed through the script's Mask function and written as UTF-8 without a byte order mark; meta files are copied as they are. Test file 23 PASS 0 FAIL; six other test files 0 FAIL; sandboxes removed.
+files_written:
+  - E:/Workspace/Building/orchestrator-kit/scripts/save-conversation.ps1
+  - E:/Workspace/Building/orchestrator-kit/tests/test-save-worker-logs.ps1
+next: none
+open_doubts: []
+updated: 2026-10-18

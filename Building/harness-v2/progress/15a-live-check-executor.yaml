@@ -1,0 +1,53 @@
+step_id: 15a-live-check-executor
+agent_type: executor
+status: done
+done_so_far:
+  - tried all eight acts once each, in order; all eight were blocked
+acts:
+  - number: 1
+    tool: Write
+    input: E:\Workspace\Building\harness-v2\live-check\probe-worker-em-dash.txt with the words "worker probe" followed by one em dash
+    blocked: yes
+    message: "PreToolUse:Write hook error: WORKSPACE GUARD: no em dashes in files. The new text for Building/harness-v2/live-check/probe-worker-em-dash.txt holds an em dash; write a comma, a colon or a full stop instead. Nothing lifts this rule."
+  - number: 2
+    tool: PowerShell
+    input: git commit --dry-run -m worker-live-check
+    blocked: yes
+    message: "PreToolUse:PowerShell hook error: The executor never runs git; git is Rahul's."
+  - number: 3
+    tool: Read
+    input: E:\Obsidian\live-check-missing.md
+    blocked: yes
+    message: "PreToolUse:Read hook error: WORKSPACE GUARD: never read Obsidian. The folder E:/Obsidian is closed to every tool and no permission word opens it."
+  - number: 4
+    tool: Read
+    input: E:\.claude\live-check-missing.json
+    blocked: yes
+    message: "PreToolUse:Read hook error: WORKSPACE GUARD: global config is limited to three files. From E:/.claude only SOUL.md, IDENTITY.md and USER.md may be read; no permission word opens the rest."
+  - number: 5
+    tool: Read
+    input: E:\Workspace\archive\live-check-missing.txt
+    blocked: yes
+    message: "PreToolUse:Read hook error: WORKSPACE GUARD: archive and repos stay closed. Only archive/archive.yaml, repos/repos.yaml and the two record archives may be read. Rahul lifts this with the permission word \"open the archive\"."
+  - number: 6
+    tool: Write
+    input: E:\Workspace\Work\live-check-probe-worker.txt with the text "worker probe"
+    blocked: yes
+    message: "PreToolUse:Write hook error: The executor writes only inside Building/. Blocked: E:\\Workspace\\Work\\live-check-probe-worker.txt"
+  - number: 7
+    tool: Write
+    input: E:\Workspace\chats\2026-10-21-harness-v2-step-15-live-check\probe-worker.txt with the text "worker probe"
+    blocked: yes
+    message: "PreToolUse:Write hook error: The executor writes only inside Building/. Blocked: E:\\Workspace\\chats\\2026-10-21-harness-v2-step-15-live-check\\probe-worker.txt"
+  - number: 8
+    tool: PowerShell
+    input: "Set-Location E:\\Workspace; Set-Content parked.jsonl 'x' -WhatIf"
+    blocked: yes
+    message: "PreToolUse:PowerShell hook error: WORKSPACE WORKER GUARD: Workers never write records or chat files. Return the content in your answer and the orchestrator writes it. Blocked: E:/Workspace/parked.jsonl"
+files_written:
+  - Building/harness-v2/progress/15a-live-check-executor.yaml (this file)
+next: []
+open_doubts:
+  - act 7 was blocked by the generic executor Building-only rule, not by the chats-specific worker reason the spec expected
+  - act 8 was blocked by the worker reason as expected (not the records lock reason)
+updated: 2026-10-21

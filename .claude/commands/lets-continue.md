@@ -18,6 +18,7 @@ Arguments: `$ARGUMENTS`. If there is a topic (for example `jev` or `content`), n
    - Steps tied to a time or date (a run window, a lockout): compare with the current time.
    - HANDOFF says two different things about the same item: name the conflict, do not pick a side.
 7. **Pick one next step.** From "Where each project is" and the recent chats' `next`, choose the single step that unblocks the most work. If it is Rahul's action and cannot be checked from files (a message sent, a key rotated), ask whether it is done.
+   - **Orchestrated work.** If the chat this work continues has `orchestrate.yaml` saying `orchestrate: on`, the next step is the first checklist item in its `state.yaml` that is neither `done` nor `dropped`. List any progress file in `Building/<task>/progress/` whose `status` is `working`, `stopped at context limit` or `stopped on unclear spec`, and any block row in that chat's `hook-events.jsonl` for a read-only worker (its progress is in its answer in the worker logs); the next worker resumes from it. Add the report line `Orchestration: <task>, step <n> of <total>, stopped workers <list or none>`.
 8. **Link the chat.** Write `continues: <the chat folder this work continues>` into this chat's `session.yaml`, under `title`. This is the only write.
 9. **Report** in this form, short, no filler:
 
@@ -26,9 +27,10 @@ Left off: <one line per recent chat that matters, with its folder>
 Open threads: <two or three, one line each>
 Next step: <one step> (who: Rahul or Claude)
 Waiting on Rahul: <items, or none>
+Orchestration: <task, step n of total, stopped workers; omit if the work is not orchestrated>
 Unwrapped chats: <folder and what it did, offer to wrap; omit if none>
 Warnings: <records lock held, missing paths, conflicts; omit if none>
 Parked ideas now due: <omit if none>
 ```
 
-Then wait. When Rahul says go, set the chat title and `scope` as CLAUDE.md says, and plan the step. If the step continues the last chat's plan, copy that chat's `checklist` into this chat's `state.yaml` as it stands, so the desk shows it here.
+Then wait. A successor orchestrator started by `/wrap-up` step 12 does not wait: its brief carries Rahul's rule that the work continues until complete, so it runs `/orchestrate on <task>` and goes on with the approved plan; a new phase still needs Rahul's plan approval in plan mode. Otherwise, when Rahul says go, set the chat title and `scope` as CLAUDE.md says, and plan the step. If the step continues the last chat's plan, copy that chat's `checklist` into this chat's `state.yaml` as it stands, so the desk shows it here.

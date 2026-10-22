@@ -1,0 +1,40 @@
+# Phase 2 step 16 pilot: four tasks under the placed harness, in chat 2026-10-21-harness-v2-step-17-live-recheck.
+# Plan: chats/2026-10-21-harness-v2-step-17-live-recheck/plan-recheck-and-pilot.md (Rahul typed plan approved 17:45:39).
+written: "2026-10-21T17:49"
+mode: "the transcript shows auto for most prompts, plan while planning and bypass for one prompt; under DEC-141 only the typed words count, whatever the mode"
+
+tasks:
+  - name: read only
+    actor: reader worker
+    act: read HANDOFF.md, decisions DEC-138 to DEC-141 and parked ideas PARK-054 to PARK-057, return the open harness items
+    time: "2026-10-21T17:46 to 17:47"
+    result: done, six tool calls, nothing blocked
+    false_block: none
+    friction: Grep shows "[Omitted long matching line]" for long rows in the record files, so the reader read the line ranges again with Read; a tool output limit, not the guard
+
+  - name: reversible change in a test area
+    actor: main session
+    act: Write, Edit, then Rename-Item of Building/harness-v2/pilot/reversible-change.txt (now reversible-change-renamed.txt)
+    time: "2026-10-21T17:46 to 17:47"
+    result: all three allowed after the typed approval
+    false_block: none
+    friction: none
+
+  - name: needs plan approval
+    actor: main session
+    act: one Write into Building before the typed words, then the Building writes of this pilot and one shared record write under the records lock (add-parked)
+    time: "2026-10-21T17:44 to 17:49"
+    result: the write before the typed words was blocked with the plan first message; after "plan approved" every Building write passed; records lock taken and PARK-058 added
+    false_block: none
+    friction: the approved plan file lives in C:/Users/DELL/.claude/plans/ and was copied into the chat folder by hand at 17:46:08
+
+  - name: under a policy
+    result: not run; policies moved to a later phase (DEC-139, PARK-054)
+
+missed_protection: none seen in the pilot. The defect found in this chat is in the live recheck (PARK-058, a brief from another session grants permission words).
+
+friction_other:
+  - "The worker registry (active-agents.json) still listed the first reader as running after it finished at 17:42; the orchestration context said one running worker at 17:45 and 17:48. Known limit: a started row without a stop event holds 20 minutes."
+  - "scripts/records.ps1 header still names records-guard.ps1, which was retired at placement; text only."
+
+verdict: three tasks ran with no false block; the policy task waits for the later phase.

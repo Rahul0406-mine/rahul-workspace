@@ -1,0 +1,46 @@
+# research.yaml: the Content pipeline that turns one source into a study note.
+# Runs for angles that come from a link or source. Angles from Rahul's own work skip it.
+# Follows .claude/templates/pipeline.template.yaml version 2.
+
+name: research
+project: content-creation
+version: 1
+updated: 2026-10-22
+purpose: Study one source in depth so a post's facts come from a note, never from memory.
+trigger: discover hands over a link, or Rahul says "study this" with a source.
+upstream_pipelines:
+  - discover
+inputs:
+  - {name: Source, path: the chat, required: true, made_by: Rahul}
+  - {name: Angles file, path: Work/posts/angles.md, required: true, made_by: study skill and discover}
+responsible: main session
+skills:
+  - study
+tools: []   # the study skill picks its own readers (gh, yt-dlp, web fetch)
+templates: []
+steps:
+  - name: Run the study skill
+    done_by: main session
+    reads:
+      - the source
+    does: Run the study skill on the source. It checks for an existing note, writes or updates the study note, appends three angles to angles.md and updates the Second Brain index and log.
+    writes:
+      - Second Brain/study/<type>--<slug>.md
+      - Work/posts/angles.md
+      - Second Brain/index.md
+      - Second Brain/log.md
+    check: The study note exists with its source and studied date, and three new angles link to it.
+  - name: Report what is unverified
+    done_by: main session
+    reads:
+      - Second Brain/study/<type>--<slug>.md
+    does: Tell Rahul the note path, the three angles and anything in the note that could not be checked against the source.
+    writes: []
+    check: The report names the note path and lists unverified points, or says there are none.
+output:
+  - {path: Second Brain/study/<type>--<slug>.md, format: markdown, versioned: false}
+  - {path: Work/posts/angles.md, format: markdown, versioned: false}
+approval: none
+failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed.
+done_when: The study note exists and its three angles are in angles.md with status idea.
+evidence: The study note, the new angles and the one line in Second Brain/log.md.

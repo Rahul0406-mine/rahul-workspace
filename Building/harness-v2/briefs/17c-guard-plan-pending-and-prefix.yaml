@@ -1,0 +1,51 @@
+# Brief for step 17 fix round 1, fixes 1 (part three) and 5 in guard-pre.ps1 and guard-lib.ps1.
+step_id: 17c-guard-plan-pending-and-prefix
+task: harness-v2
+role: executor
+goal: Make the guard treat the new plan-pending file like plan-approved (deleted on every plan submit, never written by Claude) and give every guard block message the WORKSPACE GUARD prefix, because fix 1 adds plan-pending and the live check showed three messages without the prefix.
+spec: |
+  Work only in Building/harness-v2/build/.claude/hooks/ and Building/harness-v2/tests/. Job 17a added Remove-PlanPending to the build chat-lib.ps1; do not change chat-lib.ps1.
+  1. guard-pre.ps1:
+     - In the ExitPlanMode block (around line 85 to 87) also call Remove-PlanPending on the same chat folder, right after Remove-PlanApproved.
+     - Add 'Remove-PlanPending' to the list of required library functions ($libFunctions, line 64), so a missing helper fails closed like the others.
+     - Update the header comment lines 7 and 8 to name plan-pending.
+  2. guard-lib.ps1:
+     - Protected chat files (around line 446 to 451): add plan-pending to the files the main session may not write, delete or move, with the same pattern style as plan-approved (plan-pending(?![\w-])). Update the comment above it.
+     - Message prefix: these block messages must start with "WORKSPACE GUARD: " and keep the rest of their text:
+       a. the records lock message at line 56, which now starts "[records-guard] Blocked:"; the new start is "WORKSPACE GUARD: shared records need the records lock. Blocked:" followed by the rest as now;
+       b. the route check message at line 89 ("The $agent writes only inside $folder/. Blocked: ...");
+       c. the worker message at line 131 ("Workers write only inside $folder/. Blocked path: ...");
+       d. the route check message for blocked commands, built from route_limits.blocked_commands in guardrails.json ("The executor never runs git; git is Rahul's."); find where guard-lib.ps1 builds it.
+       Search guard-lib.ps1 for any other returned block message that does not start with "WORKSPACE" and list it in your return; change only a to d.
+  3. Tests. Update every test that matches the old text of a to d so it matches the new text, and add regression cases:
+     - Building/harness-v2/tests/test-guard-rules.ps1: ExitPlanMode removes both plan-approved and plan-pending; a main session Write to chats/<chat>/plan-pending is denied; a shell command that writes chats/<chat>/plan-pending is denied; each of messages a to d starts with "WORKSPACE GUARD: ".
+     - The old suites in Building/harness-v2/tests/old-guard/ (test-guard-pre.ps1, test-worker-guard.ps1, test-backstop.ps1) and Building/harness-v2/tests/prohibited-cases-results.yaml hold the old "[records-guard]" or "The executor" text; update them to the new text.
+     - Building/harness-v2/tests/test-prohibited-cases.ps1 if it matches the old text.
+     Run from E:\Workspace: powershell -NoProfile -ExecutionPolicy Bypass -File Building/harness-v2/tests/test-guard-rules.ps1 , then each file in Building/harness-v2/tests/old-guard/ , then Building/harness-v2/tests/test-prohibited-cases.ps1 ; report the counts of each.
+read_first:
+  - "Building/harness-v2/build/.claude/hooks/guard-pre.ps1 (the whole file)"
+  - "Building/harness-v2/build/.claude/hooks/guard-lib.ps1 lines 40 to 140 and 440 to 460, plus the route command message"
+  - "Building/harness-v2/tests/test-guard-rules.ps1 (case style, Expect-Block)"
+match_style_of: ["Building/harness-v2/build/.claude/hooks/guard-lib.ps1", "Building/harness-v2/tests/test-guard-rules.ps1"]
+write_to:
+  - Building/harness-v2/build/.claude/hooks/guard-pre.ps1
+  - Building/harness-v2/build/.claude/hooks/guard-lib.ps1
+  - Building/harness-v2/tests/test-guard-rules.ps1
+  - Building/harness-v2/tests/test-prohibited-cases.ps1
+  - Building/harness-v2/tests/prohibited-cases-results.yaml
+  - Building/harness-v2/tests/old-guard/test-guard-pre.ps1
+  - Building/harness-v2/tests/old-guard/test-worker-guard.ps1
+  - Building/harness-v2/tests/old-guard/test-backstop.ps1
+done: |
+  ExitPlanMode removes both files; plan-pending is protected from main session writes; messages a to d start with "WORKSPACE GUARD: "; every named test file runs with zero failures; plain ASCII, no em dashes.
+progress_file: Building/harness-v2/progress/17c-guard-plan-pending-and-prefix.yaml
+resume_from:
+limits:
+  - Write only the files in write_to and the progress file
+  - Never write records, anything in chats/, or live paths (nothing under E:/Workspace/.claude/); never run /wrap-up, /lets-continue, /route or /orchestrate; never run git
+  - Never read archive/, repos/ or E:/Obsidian/
+  - No em dashes and no abbreviations in any file
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - If the spec is unclear or wrong, stop and say what is unclear; do not guess
+return: |
+  Files written, one line each; test counts per file; other block messages without the prefix; anything not done and why; doubts.

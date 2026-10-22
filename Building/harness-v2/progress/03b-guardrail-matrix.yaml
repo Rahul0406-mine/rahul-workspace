@@ -1,0 +1,16 @@
+step_id: 03b-guardrail-matrix
+agent_type: executor
+status: done
+done_so_far:
+  - Read the brief, Part 4, the phase 2 plan, the design fields, harm ranking, permission mode, guard-pre.ps1 and guard-lib.ps1
+  - Wrote the matrix with 34 rows, 47 not taken entries, instruction only high harm, fail closed section and summary
+  - Checked by script: 79 candidates each appear exactly once, all rows have fourteen fields, no em dash, file parses
+files_written:
+  - Building/harness-v2/design/guardrail-matrix.yaml: the guardrail matrix
+next: []
+open_doubts:
+  - Delete of live files has no permission word of its own; the matrix uses the place permission
+  - git clone has no permission word; the matrix uses commit or push
+  - CLAUDE-23, CLAUDE-26 and CLAUDE-27 were rated no hook but are held in part by the plan-approved file
+  - Subagent stop checks (six rules) not taken because no such hook is in the approved design
+updated: 2026-10-19

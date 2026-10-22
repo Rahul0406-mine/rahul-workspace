@@ -1,0 +1,19 @@
+step_id: 03-loader-and-command
+agent_type: executor
+status: done
+done_so_far:
+  - Built check-pipeline.py and run-workflow.md, added both to placement.yaml
+  - "--all on the build mirror: ok for all six files, total 6 ok 0 failed, exit 0"
+  - "radar: exit 1, two fails, Work/job-radar/ and Work/job-radar/README.md not in the build mirror (expected)"
+  - "company-research without --company: exit 1, 'needs --company' for the qualified lead (expected); with --company acme it fails on the missing opportunities file, as expected in the mirror"
+  - "nothing-here: exit 1, fail: no pipeline named, lists the six available (expected)"
+  - "Pass path tested on a temporary copy holding .claude/docs: positioning and job-hunt/qualify-lead print the pipeline line, inputs line and checklist, exit 0"
+files_written:
+  - Building/job-hunt-foundation/build/scripts/check-pipeline.py: the loader
+  - Building/job-hunt-foundation/build/.claude/commands/run-workflow.md: the command, six steps
+  - Building/job-hunt-foundation/placement.yaml: two rows added, existing rows kept
+next: []
+open_doubts:
+  - "Choice input (qualify-lead lead source: a file path or a digest line or a link): if the file path does not exist the checker counts it as not checked, because the other options are not files. Spec did not say; flag if Rahul wants a fail instead."
+  - "Checklist lines hold the first sentence of does, so they can be long and contain a colon after the step name, as the spec format shows."
+updated: 2026-10-21

@@ -1,0 +1,9 @@
+step_id: 04-enforcement-matrix-part-one
+status: done
+done:
+  - read the brief, rules-claude-harness.yaml, settings.json, guard-pre.ps1, guard-lib.ps1, hook headers, records.ps1 header, hook-registrations.yaml, baseline-audit.yaml
+  - wrote enforcement-matrix.yaml (header, enforcers, permissions, 96 items, summary_part_one)
+  - checked with a regex: 96 items, all six fields on each, no em dash
+left:
+  - part two (second executor): 147 items, summary_part_two, summary_total
+notes: held_by counts - instruction 75, hook blocks 6, hook reminds 8, hook logs 4, script 3, unknown 0. claim_check - matches 7, understated 7, overstated 0, not claimed 82.

@@ -1,0 +1,47 @@
+# Brief for phase 2 step 5, review 2: reviewer grades the step 5 build after fix round 1.
+step_id: 05e-review-2
+task: harness-v2
+role: reviewer
+goal: Confirm fix round 1 closed the three defects from review 1 without new ones. A second failure stops the work and goes to Rahul with both attempts.
+spec: |
+  Context (you start with no memory): E:/Workspace is building a hook harness (restructure phase 2). Nothing in Building/harness-v2/ is live. Review 1 of step 5 used brief Building/harness-v2/briefs/05c-review.yaml (read it for the standard and the eight checks) and failed. Fix round 1 used brief Building/harness-v2/briefs/05d-fix-round-1.yaml (read it for the intended fixes). The executor's report is in Building/harness-v2/progress/05d-fix-round-1.yaml.
+
+  The orchestrator reran the tests after the fix: plan approval 16 of 16, permission words 31 of 31, close check 43 of 43; every hook, test and guardrails.json is plain ASCII; no "# GUARD" comments remain. You cannot run scripts; grade by reading.
+
+  Review 1 defects and the intended fix (check each is applied and true):
+  1. Voice spellings "deleted it" and "places them" granted permissions in ordinary sentences. Fix: both removed from guardrails.json; tests past-tense-deleted-it-writes-nothing and places-them-in-a-description-writes-nothing.
+  2. Words inside fenced code blocks, lines starting with ">" and double quoted text granted permissions. Fix: permission-words.ps1 builds the words and the first token of each line from cleaned text only (Remove-QuotedText); five tests.
+  3. A negation more than three words before the word did not count. Fix: negation anywhere earlier in the same sentence (Split-Sentences on . ? ! ; line breaks and "but"; Test-Negated); three tests.
+  Notes applied: nested workspace map entries count as named (close-check.ps1 around line 209, test nested-map-entry-counts-as-named); transcript tail 3000 lines (test long-reply-still-finds-the-prompt); off scope warning text matches its check; row id comments replaced.
+
+  Then check for new defects the edits may have caused:
+  - Can Remove-QuotedText remove Rahul's real permission words in a normal prompt (for example an unmatched double quote earlier in the prompt swallowing the rest, or a single backtick pair treated as a fence)? Judge whether the failure direction is closed (grants less) or open (grants more).
+  - Can Split-Sentences make a negated word count as granted (for example a decimal or a file name such as state.yaml splitting a sentence between the negation and the word)? Name any case that grants more.
+  - Does the nested map check accept a path that is not in the map (a file name that exists under a different folder)?
+  - Both hooks still never block, print nothing beyond the one hand over, and exit 0 on every path.
+  - No em dashes, no abbreviations or row ids in comments or sentences.
+
+  Fail only on defects that would make a hook block, grant a permission Rahul did not give, keep a permission past its reply, lose a warning, or mislead the step 6 build. Lesser points are notes. For each defect: file, line, evidence, exact fix.
+read_first:
+  - Building/harness-v2/briefs/05c-review.yaml
+  - Building/harness-v2/briefs/05d-fix-round-1.yaml
+  - Building/harness-v2/progress/05d-fix-round-1.yaml
+  - Building/harness-v2/build/.claude/hooks/permission-words.ps1 (whole)
+  - Building/harness-v2/build/.claude/harness/guardrails.json (whole)
+  - Building/harness-v2/build/.claude/hooks/close-check.ps1 lines 30 to 60 and 150 to 240
+  - Building/harness-v2/tests/test-permission-words.ps1 and test-close-check.ps1 (the new cases; Grep for their names)
+match_style_of: []
+write_to: []
+done: |
+  Each of the three defects closed or open with evidence; the notes checked; any new defect with file, line, evidence and exact fix; an overall verdict; notes separate; checks not run listed.
+progress_file:
+resume_from:
+limits:
+  - Read only; write nothing
+  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - No em dashes and no abbreviations in your answer
+  - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
+  - Keep your context under about 100K; read large files by section
+  - If something cannot be checked, say so; do not guess
+return: |
+  Overall verdict; the three defects each closed or open; notes checked; new defects numbered with file, line, evidence, exact fix; notes; checks not run. End with your progress.
