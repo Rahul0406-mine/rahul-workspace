@@ -1,0 +1,11 @@
+checked: '2026-11-19'
+note: Page fetches in this run returned model summaries of pages, not raw HTML, so no raw page files are stored. The saved posting description lives in Work/job-hunt/job-postings/current-postings.jsonl (company_key mormedi).
+fetched:
+  - https://www.mormedi.com (home) 2026-11-19, summary
+  - https://www.mormedi.com/about-us 2026-11-19, summary
+  - https://www.mormedi.com/thinking-articles/angel-barbero-joins-mormedi-as-senior-advisor-for-digital-ai-transformation 2026-11-19, summary
+  - https://www.mormedi.com/thinking-articles/when-retail-becomes-a-conversation-what-elevenlabs-madrid-pop-up-reveals-about-ai-and-customer-experience 2026-11-19, summary
+  - https://www.careers-page.com/mormedi/job/3W7393X8 2026-11-19, summary
+  - https://en.wikipedia.org/wiki/Mormedi 2026-11-19, summary
+failed:
+  - https://www.crunchbase.com/organization/mormedi HTTP 403

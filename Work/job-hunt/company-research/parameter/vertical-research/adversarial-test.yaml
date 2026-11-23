@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+note: Skeptical investor case against each top problem, two rounds, with evidence for and against. No independent reviewer ran this.
+tests:
+  - problem: pp-01 outspent in a crowded category
+    round_one:
+      case_against: Big rounds for rivals prove the category is attractive and growing, and buyers often buy two vendors. Being outspent is not a problem for a company that wins on a niche and sells by direct outreach.
+      for: Rivals raised 40 to 250 million dollars in 2026 (claimed); Parameter's own funding is unknown.
+      against: Parameter covers cloud, code and dependencies; one rival page frames XBOW as web only (Parameter claim, interested).
+    round_two:
+      case_against: Funding is not revenue and Parameter's size is a choice. Absence of funding news is not a risk.
+      for: Rivals' rounds are real signals of sales capacity and brand reach.
+      against: We have no revenue data for any of them.
+    result: survives, narrowed. Worded as "may be outspent". Not a build target; the evidence that would settle it is Parameter's funding and win reasons.
+    changed: Title uses "may"; no claim of financial risk from missing announcements.
+  - problem: pp-02 findings led channel
+    round_one:
+      case_against: A real vulnerability sent to the prospect is the best possible opener; the channel being founder led is normal at seed stage and the first hire exists to scale it. Calling it a risk is speculation.
+      for: Posting says findings bring in most customers.
+      against: Nothing in the sources says unsolicited testing happens; the Sales Development Representative posting says "find something real in a prospect's environment", which could be public information.
+    round_two:
+      case_against: Authorisation risk is a guess; no source reports a complaint.
+      for: The words quoted are the employer's; legal exposure depends on how the finding is found, which is unknown.
+      against: No complaint found in two searches (not found in the sources searched).
+    result: survives, narrowed to the scale limit and a conditional authorisation question. The build is about measurement and a permission record, not an accusation.
+    changed: Removed any claim that prospects are tested without consent.
+  - problem: pp-03 trust evidence thin
+    round_one:
+      case_against: Young security vendors often keep customers private; buyers judge by a trial and the founders. A sample report may already answer buyers.
+      for: Two prevented damage figures differ tenfold; Top 3 on HackerOne is unsourced; no named customers in three pages.
+      against: Sample report and solution briefs not opened; a method may exist there.
+    round_two:
+      case_against: The conflict could be a typing difference that is already fixed elsewhere.
+      for: Both pages were read on 2026-11-14 and still differ.
+      against: Only two pages compared; a third could explain.
+    result: survives, narrowed to "may be too thin for buyers who check claims". Next step is reading the sample report.
+    changed: Title uses "may"; build limited to a claims checker, not a rewrite of the product proof.
+specificity_test:
+  question: Could another security startup be swapped in with the same evidence, users, rule and integration?
+  result: Partly. pp-01 is generic to the category. pp-02 and pp-03 depend on Parameter's own statements (findings as front door, the two conflicting numbers, the first hire claim), so they stay specific. pp-01 is kept as context and not a build.

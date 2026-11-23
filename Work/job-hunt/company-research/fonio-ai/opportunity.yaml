@@ -1,0 +1,37 @@
+company: fonio.ai
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  title_class: core title (GTM Engineer)
+  posting_id: f1b58a35-d9c9-43bb-958a-c1496329b991
+  apply_url: https://jobs.ashbyhq.com/fonio/f1b58a35-d9c9-43bb-958a-c1496329b991
+  application_form_url: https://jobs.ashbyhq.com/fonio/f1b58a35-d9c9-43bb-958a-c1496329b991/application
+  hiring_process: 15 minute intro call; 30 minute deep dive with chief executive Daniel; 45 minute case study discussion; 15 minute culture fit with chief technology officer Matthias
+status_now:
+  open: true
+  evidence: Ashby public board interface queried 2026-11-19 11:14 UTC lists the posting, isListed true, published 2026-08-18T10:16Z (about three months old)
+  label: observed
+  apply_page: the apply page renders by script; a page fetch returned only the title, so form fields were not read
+workplace:
+  board_location_label: Remote
+  board_workplace_type: OnSite (secondary location Vienna; address Vienna, Austria)
+  posting_text: "The posting says: You will be fonio GTM Engineer, based in Vienna. The offer list includes Relocation, and lunch and dinner at the office"
+  verdict: Conflict. The location label says Remote but the workplace type and the text say Vienna onsite with relocation. Treat as onsite in Vienna unless the company says otherwise. Remote is not established.
+  label: observed, fields conflict; inferred resolution
+pay:
+  header: 65,000 to 95,000 euros plus equity (board compensation field)
+  description_text: 80,000 to 100,000 euros per year plus equity
+  conflict: the two figures differ; the description range is higher. Either is inside the accepted band.
+  label: observed
+requirements:
+  hard: native level German and fluent English (stated as a must-have); deep deliverability expertise (domains, inboxes, warmup, SPF, DKIM, DMARC, bounce hygiene); personally managed dozens or hundreds of secondary domains and mailboxes on Smartlead or Instantly; list building and enrichment; conversion copywriting; analytical mindset
+  nice: Clay, Make, n8n, Apollo; HubSpot or Salesforce; high growth B2B software outbound; Python and APIs for scraping
+  years_asked: not stated
+  tools_named: Smartlead, Instantly, Clay, Make, n8n, Apollo, HubSpot, Salesforce
+responsibilities: own outbound end to end; scale sending to six to seven figures of emails a month; 99 percent or higher deliverability; human sounding copy; continuous A/B tests; manage the marketing technology and customer relationship management stack
+eligibility:
+  india_remote: unknown, nothing in the posting says
+  german_requirement: native German is a stated must-have; Rahul's German level is not recorded here, so this is a likely blocker to check, not an automatic rejection
+  visa_relocation: relocation is offered; work authorization for Austria is not addressed in the posting
+  location_rule: location does not reject the role (decision 207)
+next: Applications stay deferred (decision 221). No outreach drafted.

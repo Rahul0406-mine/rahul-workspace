@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: Top three ranked problems; round one strongest case against, round two a different source route. First pass; no independent reviewer.
+tests:
+- problem: 1. Coding agents and in-house builds may substitute for a workflow product
+  round1: 'Against: Clay has 17,000 customers, 80 percent of the Forbes AI 50, a 7.1 billion valuation and a data marketplace that a script does not replace; non-engineers (operators, marketers) are its main users.'
+  round2: 'Route: rival and review pages. The substitution claim comes from a data seller with its own interest (cv-05). Clay itself ships a coding agent plugin and skills marketplace, so it is moving to meet the substitute. No measured loss either way. Survives narrowed: risk sits with technical teams who already use coding agents.'
+  result: survives, narrowed; inferred
+- problem: 2. Two meter pricing may hurt agencies, small teams and experimentation
+  round1: 'Against: data costs were cut 50 to 90 percent, empty results are free, own API keys cost one action; many reviewers praise value.'
+  round2: 'Route: company memo and reviews. Clay itself names conversion and experimentation as risks (cv-02); 9 reviewers call it expensive; HTTP calls became actions. No churn figure public. Survives; effect unknown.'
+  result: survives; unknown effect
+- problem: 3. Data largely resold from providers, so margin and defensibility depend on others
+  round1: 'Against: Clay adds workflow, agents and signals, and its data marketplace has 150+ sources so no single supplier locks it; the switching cost is the built tables.'
+  round2: 'Route: rival articles. The point is made by data sellers who benefit (cv-05, cv-07) and Clay says it cut data cost deliberately. No margin figure public. Survives as a claimed risk only.'
+  result: survives; claimed, not demonstrated

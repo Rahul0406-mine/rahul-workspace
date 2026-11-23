@@ -1,0 +1,42 @@
+checked: '2026-11-19'
+note: 'All rival entries are search excerpts, directory pages or rival marketing (interested sources); no rival site was read in full. Pricing and ratings are not verified.'
+segments:
+- segment: Employment background screening
+  competitors:
+  - name: HireRight
+    position: 'enterprise screening provider; G2 3.9 (178 reviews), Gartner 4.0 (42), Capterra 3.8 (21) per excerpts; reportedly rated higher than Checkr on overall satisfaction on G2'
+  - name: Sterling
+    position: 'enterprise focused; Gartner 4.2, Capterra 4.0 per excerpts; one blog claims a merger with First Advantage (unverified)'
+  - name: First Advantage
+    position: 'large incumbent; G2 3.4 (111 reviews); reviewers call it slower to value and costlier than GoodHire'
+  - name: GoodHire
+    position: 'described as a Checkr company on G2, so Checkr owns a small and mid sized business brand; G2 4.6 (280 reviews)'
+  - name: Cisive
+    position: 'G2 4.7 (116 reviews); publishes a Top 5 Checkr alternatives post (search capture against Checkr)'
+  - name: Certn
+    position: 'international hiring focus; Capterra 4.6 (81 reviews)'
+  - name: Verified First
+    position: 'mid market screening, appears in Capterra lists'
+  - name: Accurate Background
+    position: 'screening provider, appears in CB Insights set'
+  - name: Hireology, Good Egg, Emerge, AccusourceHR, Vitay
+    position: 'smaller alternatives named on Gartner lists'
+- segment: Income and employment verification (mortgage and government)
+  competitors:
+  - name: Equifax The Work Number
+    position: 'database model with employer contributed payroll data; instant when data exists; Checkr own article frames itself as API first'
+  - name: Experian Verify
+    position: 'credit bureau verification service'
+  - name: Argyle
+    position: 'consent based verification sold to state agencies for Medicaid and SNAP; publishes benefits focused content (direct rival for the government motion)'
+  - name: Truework
+    position: 'income verification rollup; CB Insights lists Argyle, Checkr and Sterling as its rivals'
+  - name: Pinwheel
+    position: 'payroll connectivity; listed as a Truv rival'
+  - name: Plaid
+    position: 'bank connectivity and income products; searched as a Plaid for government benefits analogy by one blog'
+- segment: Tenant and identity verification
+  competitors:
+  - name: not mapped
+    position: 'tenant screening and identity verification rivals were not searched in this pass'
+Checkr_edge_claimed: 'Vendor claims: more criminal records found, 97 percent faster turnaround than previous vendor, reports in about 4 minutes for tenants. Not independently verified.'

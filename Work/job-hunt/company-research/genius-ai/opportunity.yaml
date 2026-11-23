@@ -1,0 +1,37 @@
+company: Genius AI
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  department: Marketing
+  reports_to: Director, Growth Operations (posting, name not given)
+  posting_id: c730cbe4-b8d1-4f51-b5fc-cee684075ca5
+  apply_url: https://jobs.ashbyhq.com/geniusai/c730cbe4-b8d1-4f51-b5fc-cee684075ca5
+  application_url: https://jobs.ashbyhq.com/geniusai/c730cbe4-b8d1-4f51-b5fc-cee684075ca5/application
+  title_class: core title (GTM Engineer)
+status_now:
+  open: true
+  evidence: Ashby board programming interface queried 2026-11-19, posting listed (isListed true), published 2026-11-16T21:07:07Z; the saved record shows first seen 2026-11-18 from The Shortlist
+  label: observed
+  apply_page: not read. The page renders by script and a fetch returned only the title. Applicant count unknown.
+workplace:
+  board_workplace_type: Hybrid
+  board_is_remote_flag: true (conflicts)
+  posting_text: in person, must be commutable to New York headquarters, in office 3 to 4 days a week, Tuesdays and Thursdays required
+  verdict: hybrid in New York City, not remote. The remote flag on the board is not supported by the text.
+  label: observed
+  note: Location does not reject the role (rule). It is a hard on site requirement for a person living in or moving to New York, so the practical cost for Rahul is relocation and United States work authorization, both unknown.
+pay:
+  base: 150,000 to 170,000 US dollars a year
+  equity: not stated in the posting
+  inside_accepted_band: yes (accepted band is about 60k to 150k; this sits at the top edge and above it)
+  label: observed
+india_eligibility: unknown. No source says whether the company sponsors visas or hires from India. The posting requires commuting to New York.
+fit_requirements_read:
+  years: 4+ years in growth engineering, outbound or marketing operations with hands on ownership (a hard stated bar)
+  stack: Clay, Smartlead, Python or JavaScript, SQL, version control, deliverability, suppression
+  proof_asked: shipped scrapers, enrichment pipelines or automated sequencing that ran unattended, plus a code walk through and why built not bought
+  anti_signal: "if your toolkit is Clay templates and good prompts, it won't be a fit"
+  honest_read: The years bar and the proof bar are both high for Rahul, who has no field history. A working public build of an enrichment and suppression pipeline in code is the only credible answer to the proof ask. Application priority is not assigned here.
+related_openings_same_company:
+  observed_on_board: 17 postings on 2026-11-19, including Senior Analytics Engineer (NYC), Senior Product Manager Core AI, Senior Engineering Manager Applied AI, Customer Support Expert (USA remote), Design Systems Designer (Toronto remote), engineering internships
+  claimed_by_search_excerpts: an Outbound Marketing Associate role (85k to 110k, Clay, Unify GTM, HubSpot, 6sense stack) and a Senior Manager Growth Operations role (180k to 215k) appeared on older job pages; whether they are filled is unknown

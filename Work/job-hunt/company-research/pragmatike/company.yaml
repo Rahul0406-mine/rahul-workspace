@@ -1,0 +1,54 @@
+company: Pragmatike
+domain: pragmatike.com
+checked: '2026-11-19'
+identity_finding: 'Pragmatike is a remote tech talent recruiting agency (Paris based per job boards, founded 2022), not the employer. The GTM Engineer posting is a client search: the real employer is an
+  unnamed AI training data marketplace backed by Y Combinator.'
+review_status: first pass, no independent review
+vertical: 'Two layers: (1) the poster, Pragmatike, is remote tech recruitment and talent placement; (2) the unnamed client is an AI training data marketplace (data providers on one side, AI labs on the
+  other).'
+name_collisions:
+- Pragmatiko (growth advisory directory entry), Pragmatech and PragmatiQa (directory entries) are different names and were not mixed in
+- jobgether.com says Pragmatike was founded in 2022 and finds talent for IT projects (matches the recruiter)
+facts:
+- id: pg-01
+  fact: Pragmatike home page says "the largest remote tech job platform", hire the top 1 percent of remote tech talent, hiring process in 48 hours, 10K+ vetted specialists, 15+ support managers, 50+ brands,
+    60+ countries.
+  label: claimed, company page read in full 2026-11-19
+  source: s-01
+- id: pg-02
+  fact: Business page shows Pragmatike cost of 31 to 59 euros per hour against 60 to 170 per hour for freelancers, zero recruitment cost, 48 hour time to hire, guaranteed trial, and international contract
+    and payroll management. Contract model (contractor or employer of record) is not named.
+  label: claimed, page read 2026-11-19
+  source: s-02
+- id: pg-03
+  fact: Home page FAQ says it mainly serves software as a service and financial technology companies and avoids defence, medical and weapons. Testimonials from Hivenet, Digital Virgo, HQ, Cosai Studio,
+    Screenshot Labs. Footer says 2024.
+  label: claimed
+  source: s-01
+- id: pg-04
+  fact: Job boards list Pragmatike as Paris based, founded 2022, about 9 to 11 employees. Founders not found.
+  label: third party claim, weak, possibly stale
+  source: s-03
+- id: pg-05
+  fact: 'The company board on Ashby (jobs.ashbyhq.com/pragmatike) lists 52 postings on 2026-11-19, mostly for unnamed clients: infrastructure and site reliability engineers in Armenia, Ukraine and Estonia,
+    French speaking engineers, Hong Kong and China hardware roles, a Japan launch team, and (since 2026-11-11) a Pacific Time and Singapore Time set for the AI data marketplace client: GTM Engineer, SDR,
+    Outbound Account Executive, Research Engineer Synthetic Data, Research Engineer Privacy and Anonymization.'
+  label: observed, Ashby posting api 2026-11-19
+  source: s-04
+- id: pg-06
+  fact: The GTM posting says Pragmatike hires "on behalf of a fast-growing AI company building reliable, fair and open infrastructure for AI training data", a two sided marketplace connecting data providers
+    with AI labs, startups and Fortune 500 companies, backed by leading venture investors including Y Combinator, with offices in San Francisco and Singapore. Client name is not given.
+  label: observed, posting text
+  source: s-04
+- id: pg-07
+  fact: 'Hypothesis only: the client could be HUD (San Francisco, Y Combinator Winter 2025) whose DataVendor marketplace opened a public beta 2026-10-22, where companies list private data, code and reinforcement
+    learning environments for AI labs. Fits: marketplace, Y Combinator, San Francisco, and the posting nice to have of "RL environments, evaluations and benchmarks". Not confirmed: no source links Pragmatike
+    to HUD; Luel, Datacurve and others also match loosely. HUD funding figures conflict (16 million dollar round reported two ways, unverified).'
+  label: inferred, unconfirmed
+  source: s-06
+- id: pg-08
+  fact: 'The GTM role: own the GTM tooling stack, build scrapers and enrichment pipelines to find data providers, build a source of truth joining CRM, marketplace and product data, internal tools for provider
+    research, listing quality checks, pipeline management and forecasting, automate sourcing, qualification, routing and reporting, explore AI agents, make build versus buy decisions. Requires 2+ years
+    of software engineering, Python or TypeScript, fluent SQL.'
+  label: observed
+  source: s-04

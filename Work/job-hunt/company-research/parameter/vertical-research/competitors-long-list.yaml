@@ -1,0 +1,127 @@
+checked: '2026-11-14'
+method: Buyer job is "prove our applications and cloud are safe, evidence for customers and auditors, without a long consulting engagement". Routes used - the company own comparison pages (sitemap /alternative), a directory comparison page set (cybersectools), two searches for rivals (s-17, s-18). All rival facts are from rival blogs, directories or secondary press, snippet only, and no company is confirmed as a stage peer. Stage is stated only where a source gave it.
+detailed_set:
+  - XBOW
+  - Horizon3.ai (NodeZero)
+  - RunSybil
+  - Manual and consultant penetration testing, once or twice a year
+  - Doing nothing or relying on scanners
+long_list:
+  - name: XBOW
+    group: autonomous penetration testing
+    route: company comparison page, search
+    facts: Series C 120 million (March 2026) plus 35 million (May 2026); list prices withdrawn July 2026; 50,000 dollars a year via cloud marketplace per Parameter
+    state: snippet only; own pages not opened
+    stage: much larger than Parameter, claimed
+  - name: Horizon3.ai (NodeZero)
+    group: autonomous penetration testing
+    route: company comparison page, search
+    facts: 250 million Series E at 2 billion dollar valuation, 2026-08-03; custom pricing
+    state: snippet only
+    stage: far larger, claimed
+  - name: RunSybil
+    group: autonomous penetration testing
+    route: directory comparison, search
+    facts: 40 million announced 2026-03-18; self serve from about 4,000 dollars per test per a rival blog
+    state: snippet only
+    stage: larger, claimed
+  - name: Tenzai
+    group: autonomous penetration testing
+    route: search
+    facts: 75 million seed reported, valuation reported near 330 million dollars in one secondary source
+    state: snippet only
+    stage: seed stage, far better funded
+  - name: Terra Security
+    group: autonomous penetration testing
+    route: search
+    facts: 8 million seed then 30 million Series A, 38 million total
+    state: snippet only
+    stage: later than Parameter
+  - name: MindFort
+    group: autonomous penetration testing
+    route: search (own blog ranks itself first)
+    facts: Y Combinator X25; 3 million plus seed April 2026; entry price 199 or 1,000 dollars a month on two of its own pages
+    state: snippet only
+    stage: closest in stage, same accelerator, claimed
+  - name: Hadrian
+    group: offensive security platform
+    route: search
+    facts: Series B reported with conflicting totals across sources, 65 million in one
+    state: snippet only
+    stage: later, unreliable figure
+  - name: Pentera
+    group: automated security validation
+    route: company comparison page
+    state: own page not opened
+    stage: unknown here
+  - name: Cobalt
+    group: penetration testing as a service
+    route: company comparison page
+    state: not opened
+  - name: HackerOne
+    group: bug bounty and testing marketplace
+    route: company comparison page
+    state: not opened
+  - name: Bugcrowd
+    group: bug bounty and testing marketplace
+    route: company comparison page
+    state: not opened
+  - name: Aikido (Attack)
+    group: application security platform with an attack module
+    route: company comparison page, directory comparison
+    state: not opened
+  - name: Synack
+    group: crowdsourced testing
+    route: search (publishes an XBOW alternatives page)
+    state: snippet only
+  - name: Invicti
+    group: dynamic scanning
+    route: search (publishes best agentic pentesting tools page)
+    state: snippet only
+  - name: Pentest-Tools
+    group: scanning and testing tools
+    route: search (conference post about artificial intelligence pentests)
+    state: snippet only
+  - name: ZeroThreat
+    group: artificial intelligence scanning
+    route: directory comparison, search
+    state: snippet only
+  - name: Stingrai
+    group: artificial intelligence pentesting
+    route: search
+    state: snippet only
+  - name: Strike
+    group: penetration testing as a service
+    route: directory comparison
+    state: title only
+  - name: Novee
+    group: artificial intelligence pentesting
+    route: directory comparison
+    state: title only
+  - name: Penligent
+    group: artificial intelligence pentesting
+    route: search
+    state: snippet only
+  - name: Penetrify
+    group: pricing guide site
+    route: search
+    state: snippet only
+  - name: CodeAnt
+    group: code review and security
+    route: search
+    state: snippet only
+  - name: Scanners and code analysis already in the pipeline
+    group: substitute
+    route: buyer job
+    note: Parameter posts say scanners miss access control bugs; buyers may rely on them anyway
+  - name: In house security engineers or red team
+    group: substitute
+    route: buyer job
+  - name: Annual human penetration test for audit evidence
+    group: substitute and the thing being replaced
+    route: buyer job; Parameter positions against it
+  - name: Bug bounty programs
+    group: substitute
+    route: buyer job
+duplicates_and_aliases: NodeZero is the Horizon3.ai product; Hex Security is the former name of Parameter and appears in older directories.
+not_included: Pentera, Cobalt and similar establishment details are listed from the company's own comparison list, not from independent reading.

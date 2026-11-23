@@ -1,9 +1,0 @@
-﻿## Phase 3 PR & Influencer Agents
-
-5 agents ship in this phase:
-
-1. **Statement Drafter** - ingests a journalist inquiry, competitor announcement, or live issue; drafts a holding line and a fuller statement from the client's approved messaging framework, lines-to-take, and prior cleared statements; routes through the approval chain with version control and a deadline countdown.
-2. **Influencer Discovery Agent** - searches creator databases and platforms against the campaign brief, normalises metrics and audience-authenticity signals across platforms, scans each creator's full public content history for brand-safety risks, and cross-references the longlist against the agency's own client roster for conflicts. Produces a per-creator vetting brief with fit rationale, flags, conflict status, and indicative rate.
-3. **Influencer ROI Agent** - ingests campaign performance from the influencer platform, affiliate networks, promo-code systems, brand-side social APIs, and creator-submitted screenshots; verifies deliverables against the brief; reconciles metrics on a consistent house methodology; ranks the roster and drafts the client narrative plus a renew / drop / scale recommendation.
-4. **Issue Triage Agent** - monitors continuously across social, news, review sites, influencer feeds, and the client's own channels; detects anomalies against a normal baseline; triages each candidate on reach, velocity, sentiment, and client-specific sensitivities; classifies the issue type and routes it to the right comms lead with a brief and suggested holding posture.
-5. **Recovery Tracker Agent** - tracks reputation recovery against a documented pre-crisis baseline and the crisis peak across news, social, broadcast, search results, and review sites; measures sentiment trajectory, narrative share, conversation volume, and share of voice; maintains a board-ready dashboard and alerts the team when the crisis narrative re-flares.

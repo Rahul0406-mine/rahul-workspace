@@ -1,0 +1,65 @@
+company: UNKAPPED
+legal_name: UNKAPPED Inc.
+domain: unkapped.ai
+checked: '2026-11-19'
+review_status: first pass, no independent review
+identity: 'Identity confirmed from its own site: unkapped.ai is the company in the posting (posting text
+  says UNKAPPED.ai). Other similarly named companies exist (Uncapped, a London revenue financing firm;
+  Unkapt, a financial services firm; Untapped Capital) and are unrelated.'
+vertical: GTM engineering and applied AI consulting agency (forward-deployed engineers) for B2B technology
+  companies, deepest in cybersecurity and developer tools and cloud
+facts:
+- id: uk-01
+  fact: 'Site headline summary: find what is capping revenue, then build and run the system that removes
+    it. Serves companies from pre-seed to private equity backed. Services: GTM engineering, demand generation,
+    automated outbound, account based marketing, RevOps and lifecycle, product marketing, LinkedIn personal
+    branding, applied AI and forward-deployed engineers.'
+  label: claimed
+  source: s-01
+- id: uk-02
+  fact: Entry product is a three week readiness audit at a fixed fee; findings are kept by the client
+    whether or not they buy the build. No prices are published.
+  label: claimed
+  source: s-01, s-02
+- id: uk-03
+  fact: 'Co-founders: Sachin Jha (chief executive), Neeraj Kumar (chief technology and product officer),
+    Lakshmi Sindhuri (chief operating officer on the site, head of enterprise transformation in press
+    releases).'
+  label: claimed
+  source: s-01, s-03
+- id: uk-04
+  fact: Headquarters San Francisco (mailing address 2021 Fillmore St PMB 2382, which looks like a private
+    mailbox). Press release says built by Indian founders; datelined Bangalore for the India launch. No
+    Indian office address on the site.
+  label: observed (site footer); inference on mailbox
+  source: s-01, s-03
+- id: uk-05
+  fact: Launched publicly October 12, 2026 per paid press releases; described as bootstrapped. No funding
+    amount, no team size, no named clients, no testimonials found.
+  label: claimed
+  source: s-03, s-04, s-05
+- id: uk-06
+  fact: 'India launch goals: 100 Indian enterprises through the readiness audit by March 2027; at least
+    25 in production with a measured result by December 2027; 100 India based forward-deployed engineers
+    by end of 2028.'
+  label: claimed, paid press release
+  source: s-03
+- id: uk-07
+  fact: 'GTM engineering stack named on site: HubSpot or Salesforce, Clay, AI Ark, n8n; sequencing with
+    Instantly, Smartlead, OutboundSync, HeyReach; also Gong, Snowflake, Databricks, Supabase. Claims top
+    1 percent of Clay experts, 10 certifications and partner tiers.'
+  label: claimed
+  source: s-02
+- id: uk-08
+  fact: Site says "No bench, no juniors". The posting asks for 2 or more years of experience.
+  label: observed
+  source: s-01, s-06
+- id: uk-09
+  fact: The numbers on the home page (2,248 hours returned, minus 61 percent cost per task, 2.1 times
+    win rate) sit in dashboards marked "Sample data shown". They are examples, not client results.
+  label: observed
+  source: s-01
+unknowns:
+- Funding, revenue, headcount, client names, outcomes
+- Whether the Bangalore team exists beyond launch copy
+- Employment entity and contract terms for the India remote role

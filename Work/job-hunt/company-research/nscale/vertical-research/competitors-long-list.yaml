@@ -1,0 +1,17 @@
+checked: '2026-11-14'
+note: All from search excerpts or rival-written pages; none opened in full. Stage peers are marked only where a source says so.
+competitors:
+- {name: CoreWeave, class: direct neocloud, edge: larger scale and longer track record, label: 'excerpt, s-11'}
+- {name: Nebius, class: direct neocloud, edge: closest to Nscale European pitch, fastest percentage growth per one source, label: 'excerpt, s-11'}
+- {name: Lambda, class: direct neocloud, edge: practitioner identity, broad graphics processor range, 480 million dollar Series D early 2025 per ABI Research, label: 'excerpt, s-11'}
+- {name: Crusoe, class: direct private data center startup, edge: energy cost, Stargate connection, called fastest growing private one, label: 'excerpt, s-11'}
+- {name: Fluidstack, class: private data center startup, named in a 2026 ranking beside Nscale, label: 'excerpt, s-11'}
+- {name: Microsoft Azure, class: hyperscaler and also Nscale's largest customer, tension: customer and competitor at once, label: 'inferred from s-08'}
+- {name: Amazon Web Services, class: hyperscaler, label: 'general knowledge, not sourced here, unverified'}
+- {name: Google Cloud, class: hyperscaler, label: 'general knowledge, not sourced here, unverified'}
+- {name: Oracle Cloud Infrastructure, class: hyperscaler with large graphics processor builds, label: 'general knowledge, unverified'}
+- {name: Together AI, class: inference platform, relevant to Nscale inference endpoints, label: 'general knowledge, unverified'}
+- {name: Vultr, class: graphics processor cloud, label: 'general knowledge, unverified'}
+- {name: Aker Nscale and other sovereign European builders, class: regional, label: 'inferred'}
+- {name: Anyscale rivals such as Databricks and Modal for Ray style compute, class: software layer, label: 'general knowledge, unverified'}
+gtm_engineer_hiring_signal: no source compared rivals' revenue operations hiring; unknown

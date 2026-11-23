@@ -1,0 +1,11 @@
+checked: '2026-11-14'
+sources:
+- {id: fs-01, url: 'https://in.linkedin.com/jobs/view/gtm-engineer-intern-%E2%80%93-growth-automation-at-firstops-4487517239', read: page via fetch tool, type: observed}
+- {id: fs-02, url: 'https://firstops.dev', read: page via fetch tool, type: claimed}
+- {id: fs-03, url: 'https://firstops.dev/pricing', read: page, type: claimed}
+- {id: fs-04, url: 'https://firstops.dev/compare', read: page, type: claimed}
+- {id: fs-05, url: 'https://firstops.dev/dental', read: page, type: claimed}
+- {id: fs-06, url: 'web search x2 on the company name', read: result lists only, type: observed absence}
+- {id: fs-07, url: 'https://firstops.dev/research', read: HTTP 404, type: not reachable}
+note: Fetch tool summarises pages, so wording is as returned by it; not full raw text.
+not_opened: [competitor pricing pages, dental forums, Reddit, review sites, Crunchbase, founder profiles]

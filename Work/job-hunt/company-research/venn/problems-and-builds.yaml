@@ -1,0 +1,38 @@
+note: "Ranked by size and impact on the company only (decision 237). Conditional proposals, not claims about Venn internal systems. Any demonstration would use public or synthetic data and be labelled hypothetical."
+problems:
+  - rank: 1
+    problem: "Customer data lives in separate tools (CRM, calls, usage, billing) so sellers lack prioritised actions and risk alerts"
+    size: 5
+    impact: 5
+    evidence: "observed: the employer posting says this is the build"
+    build: "Hypothetical context layer on synthetic data: joined account table, daily action list, risk alert rules"
+  - rank: 2
+    problem: "Customer base grew about fourfold in contracted revenue while onboarding and renewal depend on people"
+    size: 4
+    impact: 5
+    evidence: "claimed growth (vn-08); people heavy inferred"
+    build: "Renewal and invoice risk score from usage and billing signals, synthetic data"
+  - rank: 3
+    problem: "Zuma acquisition may leave two customer and lead systems to reconcile"
+    size: 4
+    impact: 4
+    evidence: "inferred (adversarial test)"
+    build: "Account matching and duplicate resolution demo on synthetic records"
+  - rank: 4
+    problem: "Positioning tension: leasing agents called a commodity while a leasing agent firm was bought"
+    size: 3
+    impact: 4
+    evidence: "observed titles, claimed price"
+    build: "Message map comparing agent, brain and data ownership claims"
+  - rank: 5
+    problem: "Content has no named authors or dates and no pricing or return tool"
+    size: 3
+    impact: 3
+    evidence: "observed"
+    build: "Return calculator concept for a case study, hypothetical"
+  - rank: 6
+    problem: "No public pricing"
+    size: 2
+    impact: 2
+    evidence: "observed absence; benefit possible"
+    build: "none proposed"

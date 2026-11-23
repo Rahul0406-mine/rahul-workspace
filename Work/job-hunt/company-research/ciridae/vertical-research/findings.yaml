@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+findings:
+- id: ci-f01
+  finding: Ciridae is not a software seller in the usual sense. It sells an embedded transformation service (bootcamp, first workflow, full operating system) backed by a platform. Revenue per customer is therefore project and engagement shaped. (claimed, inferred)
+  source: s-01, s-04
+- id: ci-f02
+  finding: "The buyers are a narrow group: private equity firms, their operating partners, and chief executives and chief financial officers of mid-market services companies. The posting names exactly these buyers. (observed)"
+  source: s-02
+- id: ci-f03
+  finding: Business to business outbound to executives is the stated motion, not inbound. The company has an unusually strong direct network (founder from a venture firm, investors Accel, Andreessen Horowitz, General Catalyst) which makes warm introductions likely the main channel today. (inferred)
+  source: s-02, s-05
+- id: ci-f04
+  finding: The posting asks for one person to run outbound infrastructure, list building, agents, customer relationship management, measurement, content and events. That is a whole go-to-market function, not one specialty. (observed, inferred)
+  source: s-02
+- id: ci-f05
+  finding: "The company uses its own tools stack as a statement: Monaco as the agentic customer relationship management system since September 2026, Claude Code and agent frameworks. The role is a builder role with agents. (observed)"
+  source: s-02
+- id: ci-f06
+  finding: Engineering is the bulk of hiring (six of seven roles). Go-to-market is the thinnest side of the company today. (observed)
+  source: s-02
+- id: ci-f07
+  finding: "Public voice is thin: the site blog link shows no posts. The company is early and stealthy on content. (observed)"
+  source: s-01

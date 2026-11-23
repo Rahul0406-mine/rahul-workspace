@@ -1,0 +1,59 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower
+  a rank or build (decision 237). Conditional risks, not proven failures. Builds are hypothetical on public
+  or synthetic data and prove nothing about Reach's systems.
+problems:
+- rank: 1
+  problem: Scaling repeatable outbound beyond founder-led sales is a conditional risk; the current system and
+    its results are not established.
+  size: 5
+  impact: 5
+  label: posting request plus inferred risk; current capability unknown
+  build: 'A hypothetical outbound engine for an AI search services seller on public data: ideal customer list
+    of B2B firms near 5M revenue, signal detection (job postings, funding, pages with weak AI citation), Clay
+    style enrichment, a three step sequence, and a meeting conversion dashboard.'
+  proposal_status: conditional proposal
+- rank: 2
+  problem: Weak signal on who is ready to buy; the dinner programme underperformed and the company is moving
+    to intent targeting.
+  size: 4
+  impact: 4
+  label: claimed (founder) and inferred
+  build: A small public data scorer that flags companies whose category AI answers cite rivals but not them,
+    giving a reason per account. Hypothetical, a few dozen accounts.
+  proposal_status: conditional proposal
+- rank: 3
+  problem: The posting asks to connect sales systems and reporting; existing integration coverage and operational
+    performance are unknown.
+  size: 4
+  impact: 4
+  label: posting request plus inferred risk; no verified system failure
+  build: A synthetic customer relationship pipeline model with stages, conversion by source and a forecast
+    sheet, plus a wiring diagram of outbound tool to CRM to report.
+  proposal_status: conditional proposal
+- rank: 4
+  problem: Free tools and audits are asked for but only a form audit is visible; a working free tool could
+    create linkable assets and inbound signal.
+  size: 3
+  impact: 3
+  label: inferred
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A free AI citation checker prototype that tests a handful of public prompts and shows which sites
+      are cited for a category. Public data only.
+- rank: 5
+  problem: Partner and referral channel with Clay agencies and complementary tools is not yet built; the customer
+    ColdIQ shows the channel has paid.
+  size: 3
+  impact: 3
+  label: inferred
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A referral partner map of Clay ecosystem agencies with a one page offer and tracking plan. Public
+      data.
+evidence_decision: The strongest proof for this role is a working outbound plus pipeline reporting demo with
+  stated assumptions. Label hypothetical; no claim about Reach internals.
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

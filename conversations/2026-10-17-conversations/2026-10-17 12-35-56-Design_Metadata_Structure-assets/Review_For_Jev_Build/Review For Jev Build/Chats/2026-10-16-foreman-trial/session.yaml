@@ -1,9 +1,0 @@
-id: 9d0d3d6e-30c4-4068-920d-41a1955b2f6c
-started: 2026-10-16T21:22:52
-title: foreman-trial
-projects: [workspace]
-scope: workspace
-tasks: [install foreman, park other jev tools, jev call log, foreman repo review]
-status: closed
-wrapped: 2026-10-16T22:26:58
-tokens: {input: 150, output: 43987, cache_read: 9724238, cache_write: 173526, total: 9941901}

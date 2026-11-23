@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Top three ranked problems; round one strongest case against, round two a different route. Evidence is thin; no independent review.'
+tests:
+- problem: 1. Managed service growth may be capped by manual delivery cost while rivals sell self serve
+  round1: 'Against: 14 years, 1,500 enterprise clients claimed, high ratings and a managed model that buyers pay for; aggregators estimate growth without outside funding.'
+  round2: 'Route: product list. Grepsr itself launched a self serve interface, which suggests it sees the pressure, and rivals publish alternative pages aimed at its buyers. No margin or growth data is public. Survives as a conditional mechanism.'
+  result: survives, narrowed; inferred
+- problem: 2. Language model agents and ready made scraping interfaces may lower demand for custom scraper building
+  round1: 'Against: managed buyers want accuracy contracts, compliance and maintenance, which agents do not provide; Grepsr already sells AI extraction.'
+  round2: 'Route: blog and product launches. Grepsr emphasises language model ready output, so it treats this as a market shift. Effect on revenue is unknown.'
+  result: survives, narrowed to a mix shift question; inferred
+- problem: 3. Outbound and demand generation may depend on search comparison content that rivals copy and that is self ranked
+  round1: 'Against: a ten day posting cadence and a Tech Times ranking banner show working content; no evidence the content fails.'
+  round2: 'Route: rival pages. PromptCloud, Actowiz and SOAX all publish Grepsr alternative pages, so the same search terms are contested. Conversion data is private.'
+  result: survives, weakened; inferred

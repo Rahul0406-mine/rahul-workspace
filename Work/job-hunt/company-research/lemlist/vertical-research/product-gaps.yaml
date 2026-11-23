@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+label_rule: observed means read on a page; inferred means reasoned from evidence
+gaps:
+- {id: pg-01, gap: 'Deliverability: reviewers report spam placement despite warm-up and rivals claim stronger tooling at high volume', evidence: 'lc-12 lc-13', label: 'reported, excerpts only', unknown: 'No independent inbox placement test found'}
+- {id: pg-02, gap: 'Credits and add-ons make cost hard to predict: data enrichment 2,000 credits, 5 credits per verified email, 20 per phone, intent signals separate', evidence: 'lc-10 lc-12', label: 'observed meters, reported effect'}
+- {id: pg-03, gap: 'Pricing page inconsistent: SMS in table versus add-on in FAQ; trial 14 versus 30 days; one checkmark rows unclear', evidence: lc-10, label: observed}
+- {id: pg-04, gap: 'LinkedIn automation safety controls limited per reviewers', evidence: lc-12, label: reported}
+- {id: pg-05, gap: 'No visible way to measure outbound influence on other channels; the posting itself asks the hire to build a control group measure', evidence: rs-02, label: inferred}
+- {id: pg-06, gap: 'Reach-out rules so no lead is contacted too often are being set up manually by the hire', evidence: rs-02, label: inferred}
+- {id: pg-07, gap: 'Tool count of the MCP server differs between pages (40+ versus about 100)', evidence: lc-14, label: observed}

@@ -1,0 +1,47 @@
+checked: '2026-11-15T15:50:04'
+coverage: Owning-source rival offer pass plus explicit blocked or recalled candidates; current pricing, funding
+  and stage details incomplete.
+alternatives:
+- name: Billtrust
+  offer: Invoice portal submission and status tracking
+  source: https://www.billtrust.com/products/automated-invoicing-software/ap-portal-delivery
+  label: excerpt
+  similarity: Product or buyer-budget overlap; stage similarity unverified; owning-page content returned by search,
+    not separately reopened
+  funding: not checked
+- name: Invoice Butler
+  offer: Receivables assistance including supplier portals and collections
+  source: https://www.invoicebutler.com/
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: Finero
+  offer: Collections, payment and ledger reconciliation
+  source: https://getfinero.com/
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: HighRadius
+  offer: Broader receivables and finance suite
+  source: https://www.highradius.com/
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: Esker
+  offer: Source-to-pay and invoice-to-cash suite
+  source: https://www.esker.com/
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: In-house scripts
+  offer: Supplier-operated portal workflows
+  source: null
+  label: inferred
+  similarity: Substitute; reliability and maintenance burden unknown
+  funding: not checked
+- name: Manual portal work
+  offer: Finance staff handles portals
+  source: null
+  label: inferred
+  similarity: Status quo; no outside funding comparison
+  funding: not checked

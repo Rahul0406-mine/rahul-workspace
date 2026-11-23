@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+sample: 'Blog index (nine dated posts, 2026-07-22 to 2026-10-21, titles and categories read), homepage, careers page. No post body, social feed, video or newsletter was reached.'
+channels:
+- {channel: Company blog, owner: company, grade: adequate for the sample, why: 'About one post every ten days, uneven (four posts between October 10 and 21); mix of how to, product launch and vendor comparison pieces that name Grepsr best. Search aimed. Substance not read.', confidence: low to medium}
+- {channel: Third party ranking, owner: Tech Times (banner), grade: unknown, why: 'Banner claims number one web scraping provider; the ranking page was not opened and may be paid placement.', confidence: low}
+- {channel: Review sites (Capterra, G2), owner: third party, grade: good rating, thin volume, why: 'Capterra 4.8 from 85; G2 4.5 from 23, some incentivised.', confidence: low, excerpt only}
+- {channel: LinkedIn and X, owner: company and founder, grade: not reached, why: 'No feed was opened.', confidence: none}
+what_works: 'Specific buyer questions in titles (accuracy at scale, fast time to first data, Google Maps listings, price monitoring).'
+gaps: 'No customer numbers in public stories seen; comparison posts are self ranked; social presence not assessed.'

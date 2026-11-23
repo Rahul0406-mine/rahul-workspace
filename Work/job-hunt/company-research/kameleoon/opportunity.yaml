@@ -1,0 +1,22 @@
+company: Kameleoon
+role_title: Junior GTM Engineer, Growth and Artificial Intelligence (Remote)
+link: https://career.kameleoon.com/en/jobs/8660833-junior-gtm-engineer-growth-ai-remote
+found_date: '2026-11-03'
+source: The Shortlist; gtmjobs.xyz; apply page on the company domain
+open_now: 'Apparently open on 2026-11-14 (observed: apply button and form load, no closing notice). Not cross-checked on a second board; employer publication date not shown.'
+location_and_remote: 'Fully remote, Canada only, Eastern Time zone preferred (Ontario, Greater Toronto Area or Ottawa). Must be legally entitled to work in Canada. India eligibility unknown: no source says an exception exists. Location does not reject the role (decision 207); it is a hard condition that needs work rights.'
+title_check: 'Junior GTM Engineer: GTM Engineer family, in scope by responsibilities (decision 210)'
+pay: '75,000 to 90,000 Canadian dollars total cash, base plus bonus tied to key performance indicators; the 60 thousand floor is not checked against a currency conversion'
+sponsorship: not stated
+reports_to: Head of Marketing, North America
+fit_notes:
+- 'Work is marketing operations with engineering flavor: Apollo lists, HubSpot properties and workflows, lead scoring, database cleaning, account based marketing, Claude agents connected through tools, pipeline reporting. Matches the tools Rahul has been studying (Clay, n8n, Claude, Apify).'
+- 'Asks two to three years in growth, demand generation or revenue operations and advanced HubSpot: a clear gap for Rahul, who has no field history. Proof of agent building this year is the stated gate.'
+- 'Nice to have mentions familiarity with experimentation and A/B testing: the vertical is the product, so a worked example would be relevant.'
+red_flags:
+- 'Canadian work authorization required; sponsorship not stated; Eastern Time zone preference'
+- 'Junior title but two to three years experience asked'
+- 'Bonus tied to key performance indicators; share of total unknown'
+- 'The opening line filters hard: built an agent this year, HubSpot workflows, reads Growth Unhinged'
+verdict: 'Retain, low priority. Open now, in scope by responsibilities, strong match on tooling, blocked by Canadian work rights unless an exception exists. Next action: ask the company or a recruiter whether non-resident candidates are considered (Rahul sends; draft only).'
+candidate_readiness: unassessed

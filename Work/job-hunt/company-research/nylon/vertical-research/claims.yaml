@@ -1,0 +1,81 @@
+claims:
+  - id: ny-01
+    claim: "Nylon is the renamed Law Cyborg; only the name changes, team and login stay."
+    source: "ny-s04"
+    date: "2026-11-12"
+    evidence: "observed"
+  - id: ny-02
+    claim: "The company sells AI tax and law research tools to accountants, solicitors, barristers and tax consultants in New Zealand, Australia and the United Kingdom."
+    source: "ny-s03"
+    date: "2026-11-19"
+    evidence: "claimed"
+  - id: ny-03
+    claim: "More than 2,000 firms trust it (home page); 1,800 paying customers (newsroom, August 2026); the search summary of an earlier Law Cyborg page said 1,500 and 1,800 appears on others."
+    source: "ny-s03, ny-s08"
+    date: "2026-11-19"
+    evidence: "claimed"
+  - id: ny-04
+    claim: "Staff: 22 in New Zealand and 5 in the United Kingdom (newsroom); 25 (trade press)."
+    source: "ny-s08, ny-s09"
+    date: "2026-08-06"
+    evidence: "claimed"
+  - id: ny-05
+    claim: "Raised 2.5 million in total from angels and Blackbird; opened a 20 million seed round targeting United Kingdom and United States expansion; revenue exceeds money raised (no figures)."
+    source: "ny-s08, ny-s09"
+    date: "2026-08-06"
+    evidence: "claimed"
+  - id: ny-06
+    claim: "Self-run benchmark: 4.7 out of 5 on 91 questions from the CPA Program Australia taxation module versus 4.32 for Claude and 4.28 for ChatGPT, graded by an independent AI model."
+    source: "ny-s10"
+    date: "2026-10-30"
+    evidence: "claimed (company-run, grader is a model)"
+  - id: ny-07
+    claim: "Plans are 39, 99 and 199 New Zealand dollars per user per month, plus enterprise; deep research credits cost about 0.50 and 0.20 each on the middle and top plans."
+    source: "ny-s05"
+    date: "2026-11-19"
+    evidence: "observed"
+  - id: ny-08
+    claim: "The home page says new plans are coming and will be explained before any change."
+    source: "ny-s04"
+    date: "2026-11-12"
+    evidence: "observed"
+  - id: ny-09
+    claim: "SOC 2 Type 2 announced July 23, 2026; ISO 27001 and 42001 claimed on the home page; ICAEW accreditation for United Kingdom use announced July 12, 2026."
+    source: "ny-s03, ny-s07"
+    date: "2026-11-19"
+    evidence: "claimed"
+  - id: ny-10
+    claim: "Named customers: UHY, William Buck, RSM; two of the Big Four."
+    source: "ny-s08"
+    date: "2026-08-06"
+    evidence: "claimed"
+  - id: ny-11
+    claim: "Role open: board lists GTM Engineer Auckland, onsite, published September 2, 2026; second GTM Engineer in Brighton published September 6."
+    source: "ny-s02"
+    date: "2026-11-19"
+    evidence: "observed"
+  - id: ny-12
+    claim: "Product access from within Claude, ChatGPT and Gemini through an AI Connector; meeting notetaker flags tax and compliance risks."
+    source: "ny-s03, ny-s10"
+    date: "2026-10-30"
+    evidence: "claimed"
+  - id: ny-13
+    claim: "The stack the role names: Attio, JustCall, Calendly, Stripe, Metabase, Meta Ads, Clay, Apollo, Sales Navigator."
+    source: "ny-s01"
+    date: "2026-11-19"
+    evidence: "observed (posting text)"
+  - id: ny-14
+    claim: "Blog cadence: five posts July 12 to October 8, 2026, none since, as of November 12."
+    source: "ny-s07"
+    date: "2026-11-12"
+    evidence: "observed"
+  - id: ny-15
+    claim: "The product is bought mostly by professionals in firms that are replacing traditional research subscriptions."
+    source: "ny-s10"
+    date: "2026-10-30"
+    evidence: "claimed (journalist reporting company)"
+  - id: ny-16
+    claim: "Why now: a funded push into the United Kingdom and the United States with a very small go-to-market team requires lists, enrichment and a clean CRM; this explains two GTM Engineer postings."
+    source: "inferred from ny-05, ny-11"
+    date: "2026-11-19"
+    evidence: "inferred"

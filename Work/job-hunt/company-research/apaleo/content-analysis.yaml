@@ -1,0 +1,25 @@
+checked: '2026-11-14'
+limit: Only the company blog first page (six dated posts) and press releases were read. LinkedIn, X, YouTube, newsletters, podcasts and events were not reached, so channel grading is incomplete.
+blog:
+  source: https://apaleo.com/blog
+  window: 2026-06-15 to 2026-10-28 (136 days, six dated posts, one undated)
+  rate: about one to two posts a month, a two month gap in July to September
+  mix: three company news, three industry trends
+  themes:
+  - Artificial intelligence agents and autonomy (Model Context Protocol usage, agentic hotel, autonomous hotels)
+  - Partnerships and integrations (IDeaS revenue controls, EHL Hospitality Business School)
+  - Regional growth (UK and Ireland lead appointed 2026-07-12)
+  - Research (h2c Global Study takeaways 2026-09-30)
+press_and_pr:
+  observation: Company releases are republished by Hospitality Net, Hotel Tech Report, Hotelspeak, Tageskarte and Altexsoft within days, so trade distribution works. The Model Context Protocol server launch (2025-09) was reported as an industry first by PhocusWire, Short Term Rentalz and others (search listing, not opened).
+proof_style:
+  observation: Customer examples carry numbers (2,000 reservations in one action, 50 hours; 2 hours a week; 7,500 rooms in 8 weeks; 80 percent of processes automated per Numa). Percentage growth claims lack absolute bases.
+what_the_content_says_about_the_role:
+- The company sells artificial intelligence agents to hotels and wants to prove it with agents in its own marketing.
+- Blog cadence is low relative to a company with a 20 million euro round and a new marketing function; a measured content engine is plausible work for this hire. Inferred.
+channels_not_graded:
+- LinkedIn
+- X
+- YouTube
+- Newsletter
+- Events and trade shows

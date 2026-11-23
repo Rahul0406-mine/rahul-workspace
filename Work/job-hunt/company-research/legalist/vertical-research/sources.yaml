@@ -1,0 +1,54 @@
+sources:
+  - id: ls-01
+    url: "https://www.legalist.com"
+    date: "2026-11-19"
+    read: "fetched, summary by small model"
+    note: "homepage, strategies, assets under management, leadership"
+  - id: ls-02
+    url: "https://www.legalist.com/about"
+    date: "2026-11-19"
+    read: "fetched, summary"
+    note: "scale history, scanning technology, investor types"
+  - id: ls-03
+    url: "https://www.legalist.com/careers/"
+    date: "2026-11-19"
+    read: "fetched, summary; listings did not render"
+    note: "apply buttons all point to contact form"
+  - id: ls-04
+    url: "https://www.legalist.com/news"
+    date: "2026-11-19"
+    read: "fetched, summary"
+    note: "press and podcast list, cadence"
+  - id: ls-05
+    url: "https://gtmjobs.xyz/jobs/gtm-engineer-legalist-recrzia9r47yhirrk"
+    date: "2026-11-19"
+    read: "fetched, summary, plus saved description in current-postings.jsonl"
+  - id: ls-06
+    url: "https://news.bloomberglaw.com/litigation/legalist-closes-415-million-legal-fund-stays-true-to-mission"
+    date: "2026-11-19"
+    read: "paywalled, excerpt only"
+  - id: ls-07
+    url: "https://www.abajournal.com/news/article/legalist-continues-to-back-lawsuits-with-415m-fund/"
+    date: "2026-11-19"
+    read: "search excerpt only, not opened"
+  - id: ls-08
+    url: "https://news.bgov.com/litigation-finance/big-litfi-report-is-a-bit-skinnier-this-year-litigation-finance"
+    date: "2026-11-19"
+    read: "search excerpt only"
+    note: "Westfleet market data: 16.1 billion dollars assets under management mid-2024; 2025 new commitments up about 23 percent"
+  - id: ls-09
+    url: "https://www.cbinsights.com/company/legalist"
+    date: "2026-11-19"
+    read: "search excerpt only"
+    note: "describes sourcing technology Truffle Sniffer"
+  - id: ls-10
+    url: "https://www.builtinnyc.com/job/gtm-engineer/11279756"
+    date: "2026-11-19"
+    read: "403, not reached"
+not_reached:
+  - "Greenhouse live application form"
+  - "LinkedIn company page and Eva Shang posts"
+  - "X accounts"
+  - "Reddit, Hacker News, Glassdoor"
+  - "Full Bloomberg Law, Financial Times and Business Insider articles"
+  - "Rival company sites (competitor facts are inferred from general knowledge, not fetched)"

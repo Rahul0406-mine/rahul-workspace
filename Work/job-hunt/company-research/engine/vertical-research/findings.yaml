@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+review_status: first pass, no independent review
+findings:
+- id: f-01
+  finding: The company is Engine (engine.com), a Denver business travel platform formerly Hotel Engine, not Engine.is or Engine Labs.
+  evidence: observed
+- id: f-02
+  finding: The role is gone from the board. The apply link redirects to an error page and the board API returns 404.
+  evidence: observed
+- id: f-03
+  finding: 'A Growth Engineering function is being built now: a Senior Growth Engineer (5+ years, Remote US, 135 to 187 thousand dollars) and a Sr. Business Systems Engineer are still open. The closed role
+    was probably an earlier or parallel hire in the same function.'
+  evidence: observed for the open roles, inferred for the link to the closed role
+- id: f-04
+  finding: 'Engine is in a strategic shift from hotel marketplace to travel infrastructure: Engine X card (March 2026), Options Travel acquisition and a new online booking tool (July 2026), Navan partnership
+    (September 2026), agent connector.'
+  evidence: claimed, company news
+- id: f-05
+  finding: Engine already runs a large content and search operation (statistics roundups, comparison pages, glossary, data lab, an agent readable markdown file), so Growth Engineering has content and signal
+    work to automate.
+  evidence: observed on engine.com/company-news
+- id: f-06
+  finding: The company is large (about 1,000 people) and well funded, so the entry bar is higher than a startup role. Sibling roles ask for 5+ years.
+  evidence: claimed for size, observed for the bar

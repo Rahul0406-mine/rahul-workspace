@@ -1,0 +1,29 @@
+company: SriAI (SriAI Revenue Engine, brand "Revenue Engine")
+domain: getsriai.com
+checked: '2026-11-19'
+identity_check: 'The posting company name matches the live site getsriai.com, which uses the brand SriAI and product Revenue Engine, headquarters Gurugram, on-site office Bengaluru (Marathahalli). The posting text (respond to inbound leads within seconds, Meta ad enquiries, travel and hospitality) matches the site product exactly. No other company with this name was found in searches; the LinkedIn company page slug is sri-ai-consulting (403, not read), so the legal or earlier name may include consulting. Distinct from TripLeads.ai, Arahi AI, TravelAI.'
+vertical: 'Speed-to-lead and inbound lead qualification software, currently for travel agencies (Travel Revenue Engine) with Meta ad lead forms as the second entry point; real estate and hospitality on the waitlist'
+review_status: first pass, no independent review
+facts:
+- id: sr-01
+  fact: 'Product: replies to a website or Meta lead-form enquiry within about 60 seconds (personalised itinerary for travel), keeps the visitor engaged, scores intent hot, warm or cold, gives sales a ranked call list, optional automated voice calls.'
+  label: claimed, getsriai.com home and product page read 2026-11-19
+- id: sr-02
+  fact: 'Pricing page shows one plan: Meta Qualification and Optimization, 99 US dollars a month festive price versus 149 regular, 7 day refund, cancel anytime. Home page FAQ says price depends on enquiry volume and setup, quote by walkthrough. The two pages differ in framing.'
+  label: observed, pricing page read 2026-11-19
+- id: sr-03
+  fact: 'Stack named in the privacy policy: Make.com, Bolna (voice), Meta and WhatsApp, Hostinger. Suggests a low-code build on third-party services, not a proprietary platform.'
+  label: observed (names), inferred (architecture)
+- id: sr-04
+  fact: 'Size 2 to 10 employees, tier founding, funding not found (saved posting record, unverified here). No founders, team or history on the site. Participation in SheInnovates Programme Cohort 4 at Plaksha University suggests a woman-led founding team or programme eligibility; not stated, do not assume.'
+  label: claimed (programme), unverified (team)
+- id: sr-05
+  fact: 'Three testimonials from owners of a travel business, a boutique hotel and a travel agency; no company names, no figures, client logos unreadable.'
+  label: claimed
+- id: sr-06
+  fact: 'Headline claim of 30 percent conversion increase and 21 times / 100 times response-time figures have no supporting data on the site. The 21 times figure matches the widely quoted Lead Response Management study (MIT/InsideSales origin), cited on site without a link.'
+  label: claimed, unsupported
+- id: sr-07
+  fact: 'Roadmap item, not live: feed qualified-lead data back to Meta (conversions application programming interface) so ads optimise on qualified leads.'
+  label: claimed, about page
+limits: 'Search found no press, directory listing, product page, funding record or founder name for SriAI. LinkedIn company page returned 403.'

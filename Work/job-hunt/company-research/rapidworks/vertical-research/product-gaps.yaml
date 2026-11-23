@@ -1,0 +1,43 @@
+checked: '2026-11-14'
+note: "Gaps are from public pages only. Each is a hypothesis. No customer review was read, no changelog or documentation was checked, so no gap is called open."
+gaps:
+- id: rw-g01
+  gap: "Public pricing is absent, so a buyer cannot compare cost before a demo. Rivals' pricing is also mostly custom quote."
+  actor: buyer, owner of a small fleet
+  step: evaluation
+  claims: [rw-c12]
+  speaker: company page, observed
+  evidence_strength: observed that no price is shown; effect on conversion unknown
+  competing_explanation: Custom quote is normal in this category and may filter for serious buyers.
+  verification: pricing page read 2026-11-14
+  next_test: Check three rival pricing pages for published prices.
+- id: rw-g02
+  gap: "Public customer proof is thin. Home page lists customer names and a few quotes; review sites show zero reviews per search extract."
+  actor: buyer
+  step: evaluation and trust
+  claims: [rw-c09, rw-c11]
+  speaker: company and search extract
+  evidence_strength: weak, review pages not opened
+  competing_explanation: Customers in this trade may not use review sites.
+  verification: not opened
+  next_test: Open the Capterra and Software Advice pages and customer story pages.
+- id: rw-g03
+  gap: "Acquired products (Visual Dispatch, CRO Software, Rapid Fleet) are separate product pages with separate support routes (Rapid ERP support and Visual Dispatch support are listed separately in the menu). Cross sell data may not be joined."
+  actor: customer success and sales
+  step: expansion
+  claims: [rw-c13, rw-c16]
+  speaker: company menu observed; joining is inferred
+  evidence_strength: inferred
+  competing_explanation: Joining may already exist inside the revenue stack; the posting may just add capacity.
+  verification: not verified
+  next_test: Ask in the interview what join exists today.
+- id: rw-g04
+  gap: "Content volume looks low. One blog post visible, dated July 2025."
+  actor: marketing
+  step: acquisition
+  claims: [rw-c14]
+  speaker: observed, partial
+  evidence_strength: partial; a Show more control hid other posts
+  competing_explanation: Content may live on resource, webinar and eBook pages not read.
+  verification: partial
+  next_test: Read the resource library and news pages in full.

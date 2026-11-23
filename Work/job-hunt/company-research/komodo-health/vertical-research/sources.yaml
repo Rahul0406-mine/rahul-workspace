@@ -1,0 +1,22 @@
+checked: '2026-11-14'
+read_how_key: opened = page read through a fetch tool; excerpt = search result summary only; failed = not reachable
+sources:
+- {id: s-01, url: 'https://job-boards.greenhouse.io/komodohealth/jobs/8933245002', read: opened, note: 'apply page text and pay'}
+- {id: s-02, url: 'https://boards-api.greenhouse.io/v1/boards/komodohealth/jobs/8933245002?pay_transparency=true', read: opened, note: 'full record saved in raw/'}
+- {id: s-03, url: 'https://boards-api.greenhouse.io/v1/boards/komodohealth/jobs', read: opened, note: 'sixteen open roles listed'}
+- {id: s-04, url: 'https://www.komodohealth.com', read: opened, note: 'identity, products, customers, offices'}
+- {id: s-05, url: 'https://www.komodohealth.com/news', read: opened, note: 'headlines only, third party coverage'}
+- {id: s-06, url: 'https://www.businesswire.com/news/home/20210322005574/en/Komodo-Health-Secures-220M-in-Funding-Led-by-Tiger-Global', read: excerpt, note: 'Series E 2021, search excerpt'}
+- {id: s-07, url: 'https://www.businesswire.com/news/home/20250820466732/en/Komodo-Health-Introduces-Marmot-the-AI-Built-to-Accelerate-Healthcare-Innovation', read: failed, note: 'HTTP 403; known from search excerpts only'}
+- {id: s-08, url: 'https://intuitionlabs.ai/articles/pharma-real-world-data-platforms-comparison', read: excerpt, note: 'vendor comparison'}
+- {id: s-09, url: 'https://rxalmanac.com/articles/pharma-commercial-data-platforms-comparison/', read: excerpt, note: 'IQVIA versus Komodo comparison, interested aggregator'}
+- {id: s-10, url: 'https://www.glassdoor.com/Reviews/Employee-Review-Company-RVW104109281.htm', read: excerpt, note: 'Glassdoor review excerpts, several, 2024 to 2026'}
+- {id: s-11, url: 'https://gtmjobs.xyz/jobs/senior-web-gtm-engineer-komodo-health-recd6xsxtzbfinhlm', read: not opened this session, note: 'aggregator source in our posting record'}
+- {id: s-12, url: 'https://thehealthcaretechnologyreport.com/top-companies/komodo-health/', read: excerpt, note: 'profile'}
+not_reached:
+- LinkedIn and X posts of the company, chief executive and marketing team
+- Glassdoor aggregate score and Blind
+- Marmot press release body (403)
+- Any primary source for current headcount or revenue
+- Application form questions about work authorization
+- Competitor pricing (private, quote based)

@@ -1,0 +1,219 @@
+company: Runware
+written: 2026-11-12
+status: second pass, assistant written, review fixes applied 2026-11-12, not re-reviewed
+warning: Most speakers sell a rival or router; customer words are rare and mostly snippets. Gaps from Runware's
+  own docs are admissions.
+gaps:
+- id: no-pre-run-price
+  gap: Price shown after a run through the API; a Playground estimate exists on the web; no bulk programmatic
+    lookup seen.
+  speakers: VideoRouter (claim), Runware pricing page (partial correction)
+  speaker_type: competitor and vendor
+  sells_rival: true
+  claims:
+  - vr-rw-05
+  - vr-rw-31
+  strength: weakened by the pricing page
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: closed-model-no-saving
+  gap: Rival estimates make Runware cheaper at low quality and costlier at maximum quality for one closed-model
+    configuration. No universal price conclusion follows.
+  speakers: TokLab
+  speaker_type: competitor
+  sells_rival: true
+  claims:
+  - vr-rw-04
+  - vr-rw-30
+  strength: configuration-dependent rival estimate
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: capacity-under-load
+  gap: Shared queues, 429 and 503 under load, provider throttling passes through as Runware errors.
+  speakers: Runware docs
+  speaker_type: vendor
+  sells_rival: false
+  claims:
+  - vr-rw-07
+  strength: vendor admission, opened and read
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: serverless-missing-features
+  gap: Serverless guide confirms absent fal run equivalent, generated playground, marketplace, streaming, realtime,
+    shutdown hook and shared/public authentication. Scope is Serverless only.
+  speakers: Runware docs
+  speaker_type: vendor
+  sells_rival: false
+  claims:
+  - serverless-migration-reopened
+  strength: current vendor documentation; no execution test
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: seven-day-urls
+  gap: Output URLs expire after seven days; own storage needed.
+  speakers: Subconscious
+  speaker_type: observer
+  sells_rival: unknown
+  claims:
+  - vr-rw-06
+  strength: one source, opened
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: lock-in
+  gap: Own request format and decorators make leaving costly; low maturity score.
+  speakers: Faun
+  speaker_type: observer
+  sells_rival: false
+  claims:
+  - vr-rw-10
+  strength: one review, not reopened (inaccessible)
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: image-focus
+  gap: Seen as image focused; rivals offer one key for text, image and video. Runware's own pages claim all
+    modalities, so this is a framing gap.
+  speakers: Atlas Cloud
+  speaker_type: competitor
+  sells_rival: true
+  claims:
+  - vr-rw-11
+  - vr-rw-31
+  strength: contradicted by Runware's catalogue
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: new-model-parameters
+  gap: Unified schemas hide new provider parameters.
+  speakers: Hacker News builder
+  speaker_type: customer
+  sells_rival: no (builds own tool)
+  claims:
+  - vr-rw-13
+  strength: one practitioner, category wide
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: model-specific-dimensions
+  gap: Per model size rules cause API errors for non square ratios; integrators must keep their own maps.
+  speakers: imgly changelog
+  speaker_type: customer (integrator)
+  sells_rival: false
+  claims:
+  - vr-rw-27
+  strength: one record, snippet only
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: trust-of-unknown-brand
+  gap: A user asked if Runware was a scam after downvotes.
+  speakers: Hacker News commenter
+  speaker_type: customer
+  sells_rival: false
+  claims:
+  - vr-rw-02
+  strength: one anonymous, opened
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: thin-public-review-trail
+  gap: Five G2 entries now readable, but include mixed image-interface and developer usage. Other review routes
+    remain limited.
+  speakers: assistant observation
+  speaker_type: observer
+  sells_rival: false
+  claims:
+  - vr-rw-18
+  - vr-rw-37
+  - review-sample-reopened
+  strength: limited sample; product attribution unresolved
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: provider-routing-quality
+  gap: Rival Atlas accused of routing a model to a worse one; a buyer expects the named model. Runware not
+    accused here, but shows trust in 'same model' is a buying criterion.
+  speakers: Trustpilot reviewer
+  speaker_type: customer
+  sells_rival: false
+  claims:
+  - vr-rw-17
+  strength: one anonymous review
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: privacy-of-outputs
+  gap: Users ask for hosts that do not keep or train on outputs (said of fal); Runware's page claims no training.
+  speakers: r/StableDiffusion users
+  speaker_type: customer
+  sells_rival: false
+  claims:
+  - vr-rw-28
+  - vr-rw-09
+  strength: snippet only
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+not_read:
+- G2 review text
+- Discord
+- YouTube comments
+- Product Hunt
+closure_status: Corrected against available public evidence and explicit limits; independent review pending.

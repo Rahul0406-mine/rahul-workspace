@@ -1,0 +1,28 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. No independent reviewer ran; the same researcher attempted to disprove each point.
+tests:
+- conclusion: The role is live
+  attack: Board may list a stale posting
+  result: Live api on 2026-11-19 lists it, published 2026-11-11. Apply form not opened, so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: Pragmatike is a recruiter and not the employer
+  attack: The company could be a startup that also recruits
+  result: Postings cover Armenian infrastructure, Hong Kong hardware, Japan launch and French engineering roles, and say "We recruit on behalf of our clients". The home page sells talent placement.
+  status: holds
+- conclusion: The client is HUD
+  attack: Many YC data marketplaces fit the text (Luel, Datacurve, others)
+  result: No source ties the posting to HUD. Only the RL environments phrase, San Francisco and Y Combinator overlap. Cannot be upheld.
+  status: fails, kept as a hypothesis only
+- conclusion: The role is GTM engineering
+  attack: It may be a software engineer role relabelled
+  result: Duties are sourcing, CRM, routing and forecasting, which is GTM engineering, yet 2+ years of software engineering is required and build versus buy is owned. Holds as GTM, with a high engineering
+    bar.
+  status: holds, caveat
+- conclusion: India eligibility is unknown
+  attack: Remote might imply worldwide
+  result: The role states Pacific time zones and its locations are North and Central America. No India statement. Stay unknown, ask.
+  status: holds
+- conclusion: Contract form is unclear
+  attack: Full-time may mean employee
+  result: Sister roles say Independent Contractor and the recruiter sells contract and payroll management.
+  status: holds

@@ -1,0 +1,30 @@
+checked: '2026-11-13'
+sample: Homepage, pricing, careers and AI pages (read), two company releases (read and excerpt), blog titles and dates from an aggregator listing (titles only), chief executive LinkedIn post on the acquisition (excerpt), YouTube launch video description (excerpt). No feed was read in full, no video watched.
+channels:
+- channel: Blog and guides
+  owner: company
+  grade: mixed
+  why: High volume of search oriented guides and templates (maintenance checklists, logs, conference lists); titles suggest practical, topic specific content aimed at people searching; substance not read
+  confidence: low
+- channel: Newsroom releases
+  owner: company
+  grade: strong for the sample
+  why: Specific numbers per release (41.6 million dollars rejected, 80 million repair orders, a customer limit moving from 250 to 2,000 dollars) and named customers; all company measured
+  confidence: medium
+- channel: Customer case studies and quotes
+  owner: company
+  grade: strong to mixed
+  why: Named customers with dollar and time savings (15,000 to 20,000 dollars a year, 33 percent, 90 plus minutes a day); baselines differ and are company published
+  confidence: medium
+- channel: YouTube
+  owner: company
+  grade: not assessed
+  why: About 8,690 subscribers; one launch video with 423 views; not watched
+  confidence: low
+- channel: Chief executive LinkedIn
+  owner: person
+  grade: mixed
+  why: One acquisition post with 650 reactions and 52 comments, mostly congratulations; feed not read
+  confidence: low
+not_established: Traffic, leads, which channel brings trials, outbound results.
+could_change: Reading blog posts, the podcast and the LinkedIn feed.

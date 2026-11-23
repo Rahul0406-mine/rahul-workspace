@@ -1,0 +1,34 @@
+checked: '2026-11-19'
+findings:
+- id: gg-f01
+  finding: The name Genius AI hides a clash. geniusai.com is a one person drone and IT service in the Bay Area. The employer is the rebranded GlossGenius, a New York company near 200 million dollars run rate. Any search by the new name mixes the two.
+  claims: gg-c02
+  label: observed
+- id: gg-f02
+  finding: This is a mature, well funded company (1.15 billion valuation, 125,000 plus customers, claimed) and the role is not a first outbound hire. A prior Outbound Marketing Associate role and a Growth Operations leader exist, and the posting says an ABM team already runs on Clay and Smartlead. The hire builds the shared layer under an existing team.
+  claims: gg-c05, gg-c06, gg-c12, gg-c17
+  label: observed and claimed
+- id: gg-f03
+  finding: The target of outbound is self-serve signups of independent owners (solo operators), not enterprise deals. Success is signups and activations. That makes cheap acquisition per signup the number that matters and puts deliverability and suppression at the centre.
+  claims: gg-c12, gg-c13
+  label: observed
+- id: gg-f04
+  finding: The company is widening beyond beauty into health adjacent verticals and AI agents. New verticals need new prospect lists and messages, which is why the data layer (sourcing, enrichment, scoring) is the first thing the posting asks for.
+  claims: gg-c10, gg-c11
+  label: claimed and observed
+- id: gg-f05
+  finding: Company numbers drift between pages (customers 120,000 to 130,000, employees 300 to 400, hours saved 106 to 112 million). Treat all as marketing counters. The role itself prints the older figure.
+  claims: gg-c07, gg-c08, gg-c09
+  label: observed conflict
+- id: gg-f06
+  finding: Review sites are strongly positive overall but complain about support access and some payment holds. A payments business that cannot be reached by phone is a retention and reputation risk that cold outreach cannot fix, and a cold sender who lands in a complaint thread inherits it.
+  claims: gg-c14
+  label: claimed, excerpts
+- id: gg-f07
+  finding: The role is hybrid in New York with required Tuesdays and Thursdays. For Rahul this means relocation or a United States right to work; India eligibility is unknown and the text points against remote.
+  claims: gg-c03, gg-c18
+  label: observed
+- id: gg-f08
+  finding: The bar is 4 plus years of hands on ownership and shipped unattended pipelines, with a statement that Clay templates and prompts alone fail. Pay is above the top of Rahul's accepted band. The opening is real but Rahul's present fit is low.
+  claims: gg-c04, gg-c12
+  label: observed, fit read is inferred

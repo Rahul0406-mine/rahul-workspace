@@ -1,0 +1,17 @@
+checked: '2026-11-15T15:50:04'
+status: No product absence established.
+conditional_gaps:
+- problem: Outbound event or exclusion errors may damage acquisition reliability
+  test: Replay duplicate, unsubscribe and excluded-contact events across campaign and customer relationship records.
+  alternative: These duties may maintain an already reliable system.
+- problem: Accepted-opportunity definitions may distort channel decisions
+  test: Sample accepted and rejected handoffs against documented criteria and timestamps.
+  alternative: Sales and marketing may already share reliable definitions.
+- problem: Different published hiring fees may confuse employer expectations
+  test: Map each page to contract and offer version before calling this a pricing error.
+  alternative: They may describe different products or older campaigns.
+research_gaps:
+- Primary customer evidence
+- Current competitor pricing and changelogs
+- Current role availability and application fields
+- Internal baseline and tool ownership

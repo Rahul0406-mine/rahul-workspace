@@ -1,0 +1,29 @@
+company: Poka
+domain: poka.io
+checked: '2026-11-14'
+vertical: Connected worker software for manufacturing and industrial frontline teams (digital work instructions, training, forms and checklists, issues, daily management, skills), now with industrial AI agents
+facts:
+- id: pk-01
+  fact: 'Sells a Connected Worker Platform: Daily Management, Learning and Development, Digital Work Instructions, Forms and Checklists, Issues Management, Huddle Boards, Skills Management, Communications, Dashboard and Analytics, Integrations. Pricing page exists but the homepage shows no prices.'
+  label: observed, homepage 2026-11-14, source pks-02
+- id: pk-02
+  fact: 'Scale claims: 3,000+ sites, 1 million+ users, 70+ countries; customers named include Nestle, Bosch, Mars, Danone, Coca-Cola, Tyson, Tetra Pak, L Oreal, Soprema, Leclerc, Trivium Packaging. Customer-claimed gains on the homepage: +24% productivity, 58% quality improvement, 90% safer operations (no method shown); L Oreal 11% higher overall equipment effectiveness; Bosch 8% productivity gain.'
+  label: claimed, source pks-02
+- id: pk-03
+  fact: 'Ownership: IFS announced a definitive agreement to acquire Poka on 2023-06-20 (price undisclosed; Verdantix reports the IFS chief executive put it "not far off" 200 million dollars). Poka was founded in 2014 in Quebec. IFS rationale: connect factory and field workers to its enterprise resource planning, asset management and field service software.'
+  label: claimed, third party reports, sources pks-04
+- id: pk-04
+  fact: 'Funding 42 million dollars and 211 employees come from the retained posting record only; no primary source was opened for either number. Poka is now owned by IFS, so the funding figure describes the period before the acquisition.'
+  label: unverified, posting record
+- id: pk-05
+  fact: 'Industrial AI launch: June 2026 announcement of an Industrial AI roadmap with a no-code AI Studio (operations teams build governed agents) and a Model Context Protocol server with read and write actions, permission scoping and human approval. Invitation-only early access, general availability planned October 2026. Early testers named: Mars and Nestle (results confidential). Current general availability status not confirmed.'
+  label: claimed, trade press and company pages, sources pks-05 pks-06
+- id: pk-06
+  fact: 'Poka says agents act only with operator approval, every action is logged, under SOC 2 Type II and GDPR controls.'
+  label: claimed, source pks-06
+- id: pk-07
+  fact: 'Reviews: G2 about 4.6 to 4.7 stars from about 209 to 222 reviews across snapshots; category score 7.7 to 7.8 out of 10; pros ease of use and efficiency; one third party overview says advanced analytics are not best in class, customization takes effort, value falls when adoption is weak.'
+  label: independent but excerpt only, source pks-07
+- id: pk-08
+  fact: 'Careers board lists 3 open jobs on 2026-11-14: GTM Engineer (Canada East), Customer Success Manager (Atlanta), Implementation Delivery Consultant (Atlanta). The Atlanta roles suggest a United States presence.'
+  label: observed, source pks-01

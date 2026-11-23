@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+claims:
+- {id: md-c01, claim: The Growth Marketer role is open now, evidence: 'observed, board lists it isListed true 2026-11-14, published 2026-10-28', source: s-01}
+- {id: md-c02, claim: The role is hybrid in San Francisco, not onsite, evidence: 'observed, board workplace type Hybrid; posting text silent on office days', source: s-01}
+- {id: md-c03, claim: Number of required office days, evidence: 'unknown, no source', source: s-01}
+- {id: md-c04, claim: Board field isRemote is true on every posting, evidence: 'observed; meaning unclear, not treated as remote permission', source: s-01}
+- {id: md-c05, claim: Pay 130K to 180K US dollars plus equity, evidence: 'observed, compensation field', source: s-01}
+- {id: md-c06, claim: Series B, 52.5 million dollars in 2023, total about 100 million, evidence: 'claimed, search excerpts of TechCrunch and The Register', source: s-08}
+- {id: md-c07, claim: Further 33 million dollar extension in May 2025, evidence: 'claimed, private market data, not announced', source: s-08}
+- {id: md-c08, claim: Headcount between 127 and 164, evidence: 'claimed, third party estimates, conflicting', source: s-10}
+- {id: md-c09, claim: Annual recurring revenue figure, evidence: 'unknown, no disclosure found; modeled estimates 40 million and 50 to 100 million are unreliable', source: s-10}
+- {id: md-c10, claim: MotherDuck acquired Tower on 2026-08-25, evidence: 'claimed, secondary coverage, original not opened', source: s-09}
+- {id: md-c11, claim: Amazon agreed to acquire DuckLabs on 2026-08-26 and DuckLabs owns equity in MotherDuck, evidence: 'claimed, secondary summaries; effect on MotherDuck not agreed', source: s-09}
+- {id: md-c12, claim: Business plan price rose from 100 to 250 dollars a month without announcement, evidence: 'claimed, one blog; current 250 observed', source: s-04}
+- {id: md-c13, claim: The growth team is three people, evidence: 'claimed, posting text', source: s-01}
+- {id: md-c14, claim: India remote eligibility, evidence: 'unknown', source: s-01}
+- {id: md-c15, claim: Company positioning moved to agent era data work (Dives, Flights, Agent Chat, context Guides), evidence: 'observed on home page and blog', source: s-03}
+- {id: md-c16, claim: SQL language model function classifies 100,000 complaints in 82 seconds at about one percent of a frontier model cost, evidence: 'claimed, company blog summary, not tested', source: s-05}

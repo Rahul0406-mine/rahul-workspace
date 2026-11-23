@@ -1,0 +1,33 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures.
+problems:
+- rank: 1
+  problem: Moving upmarket into enterprise against Sierra, Decagon and Fin with almost no outbound system, while hiring about doubles. Many new sellers could start with no enrichment, scoring or routing.
+  size: 5
+  impact: 5
+  label: claimed (posting) and inferred
+  build: "A first outbound system on Clay: enrich accounts from the existing inbound and customer list, score by fit and product usage, route to sellers, sequence with approval, report in the customer relationship management system. A one page design and a working small version on a sample list."
+- rank: 2
+  problem: Self-serve revenue may lose customers to credit billing surprises and slow support, which also feeds complaint pages that rivals use against the brand.
+  size: 4
+  impact: 5
+  label: claimed by reviewers, weak sources
+  build: "A usage and billing signal feed: accounts that hit credit limits, auto-recharge or downgrade become routed alerts to customer success or sales (an upgrade or save play). Design only; needs product data access."
+- rank: 3
+  problem: Credit based pricing against outcome pricing by rivals makes comparisons hard in enterprise deals.
+  size: 4
+  impact: 4
+  label: inferred
+  build: A competitor price and resolution comparison sheet kept current for sellers, plus objection notes sourced from public pages.
+- rank: 4
+  problem: Product usage and sales systems may not be joined, so the shift from self-serve signup to a sales conversation is manual.
+  size: 4
+  impact: 4
+  label: inferred
+  build: Product qualified lead scoring on signup, usage and company size with a routed task per qualified account.
+- rank: 5
+  problem: Inconsistent public company facts (funding, headcount, headquarters) may reach buyers and candidates and weaken trust.
+  size: 2
+  impact: 3
+  label: observed conflict
+  build: A single company fact sheet checked against sources, used in outreach templates.

@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+limit: Only the blog index (titles and dates) and press release headlines were read. No post bodies, LinkedIn, X or video channels were opened.
+channels_seen:
+- channel: company blog newrelic.com/blog
+  observed: about 12 posts in the two weeks to 2026-11-09; topics are product how-tos (NRQL macros, VMware monitoring), customer story (Turo, 2026-10-29), events (KubeCon, GitHub Universe), search driven guides (log management, DevOps), India Edition of the Observability Forecast (2026-11-02), and two Datadog pricing comparisons (2026-11-04)
+  label: observed
+- channel: press releases
+  observed: Agentic Platform 2026-02-24, Knowledge 2026-05-05, Autopilot and Ground Truth 2026-06-23
+  label: claimed, excerpts
+patterns:
+- Search driven comparison content (Datadog pricing) aimed at buyers evaluating vendors; inferred as a push to win switching deals
+- AI code volume is the new message: observability for AI generated code (Turo, GitHub Universe); inferred
+- A post asks "Do You Need Forward Deployed Engineers?", showing technical customer facing roles are on the company's mind; body not read
+gaps_for_rahul:
+- No visible content from the GTM engineering team; a public build showing a revenue workflow (for example a lead routing and enrichment flow using Clay and a CRM) would be new in this account's content space; hypothesis
+not_reached: LinkedIn, X, YouTube, podcasts, Reddit, Hacker News

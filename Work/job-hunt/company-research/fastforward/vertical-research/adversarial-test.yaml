@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+note: 'Top three ranked problems; round one strongest case against, round two a different route. Evidence is thin: the firm is private and seven months old.'
+tests:
+- problem: 1. The Clay agency category is crowded and the platform vendor can substitute the service
+  round1: 'Against: FastForward sells assessment, strategy, Claude agents and executive content, not only Clay builds; Clay lists it as a partner; demand for GTM engineering is growing and clients lack time.'
+  round2: 'Route: rival lists and Clay pages. A dozen agencies compare in one article with published prices as low as 2,500 dollars a month, and Clay publishes its own GTM engineering guidance and certifications. FastForward was absent from the comparison read. Differentiation exists on paper but is not shown by results.'
+  result: survives narrowed to a conditional competitive risk; inferred
+- problem: 2. Public proof is thin for a services firm that sells on trust
+  round1: 'Against: the Blue Zones post shows real tools and numbers with honest caveats; a new firm may hold private references; the chief executive publishes weekly.'
+  round2: 'Route: the Clay listing and services page. Both show zero case studies and zero reviews; one case with a 484 contact sample, baselines from other campaigns, and a paused programme. The strongest counter is that confidential clients explain it, which is not evidence.'
+  result: survives; observed absence, inferred effect
+- problem: 3. Delivery capacity may not keep up with scoped fixed price pilots
+  round1: 'Against: contract roles and a head of services are being hired exactly to address this; engagement managers and daily updates are described.'
+  round2: 'Route: careers and Clay community post. Hiring shows intent, not capacity; fixed price pilots put scope risk on the firm, and the single full time engineer role must cover Clay, copy, deliverability and dashboards. No headcount known.'
+  result: survives weakened; inferred
+specificity_test: 'Swap in a product company (Roboflow, Nango): problem 1 needs a platform vendor who is also the channel, and problem 3 needs hours sold at fixed price, so neither fits a product company. Problem 2 would partly fit any new firm.'

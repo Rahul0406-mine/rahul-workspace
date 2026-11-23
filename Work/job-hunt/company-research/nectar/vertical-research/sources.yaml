@@ -1,0 +1,87 @@
+checked: '2026-11-14'
+sources:
+- id: n-s01
+  what: Ashby board API nectar-social, 26 jobs
+  locator: https://api.ashbyhq.com/posting-api/job-board/nectar-social?includeCompensation=true
+  retrieval_state: opened and read (saved raw/ashby-board.json)
+- id: n-s02
+  what: Posting page on Ashby
+  locator: https://jobs.ashbyhq.com/nectar-social/e1f14da6-3db4-40fe-b518-b7da26049d16
+  retrieval_state: 'partial: fetch returned title only; text taken from board API'
+- id: n-s03
+  what: nectar.social redirect
+  locator: https://nectar.social
+  retrieval_state: opened, 301 to my.brandhives.com, a different company (BrandHives)
+- id: n-s04
+  what: Company home page
+  locator: https://www.nectarsocial.com
+  retrieval_state: opened and read via fetch summary
+- id: n-s05
+  what: Seed announcement, June 5, 2025
+  locator: https://www.nectarsocial.com/blog/nectar-raises-10-6m
+  retrieval_state: opened and read via fetch summary
+- id: n-s06
+  what: Series A announcement, May 13, 2026
+  locator: https://www.nectarsocial.com/blog/nectar-social-raises-30m-series-a
+  retrieval_state: opened and read via fetch summary
+- id: n-s07
+  what: Customers page
+  locator: https://www.nectarsocial.com/customers
+  retrieval_state: opened and read via fetch summary
+- id: n-s08
+  what: Careers page
+  locator: https://www.nectarsocial.com/careers
+  retrieval_state: opened and read via fetch summary
+- id: n-s09
+  what: Blog front page
+  locator: https://www.nectarsocial.com/blog
+  retrieval_state: opened and read via fetch summary
+- id: n-s10
+  what: GV investment note, June 5, 2025
+  locator: https://gv.com/news/nectar-social
+  retrieval_state: opened and read via fetch summary
+- id: n-s11
+  what: llms.txt
+  locator: https://www.nectarsocial.com/llms.txt
+  retrieval_state: opened, first 2500 characters
+- id: n-s12
+  what: 'Web search: funding and product'
+  locator: 'query: Nectar AI-native social operating system ... funding'
+  retrieval_state: search excerpts only (Menlo, Business Wire, Demand Gen Report, Pulse 2.0 titles seen)
+- id: n-s13
+  what: 'Web search: competitors'
+  locator: 'query: Nectar Social alternatives competitors Sprout Khoros ...'
+  retrieval_state: search excerpts only; Emplifi 2026 page, G2, softwarereviews, agilebrandguide seen, not opened
+- id: n-s14
+  what: 'Web search: reviews'
+  locator: 'query: Nectar Social reviews G2 reddit trustpilot'
+  retrieval_state: search excerpts; results mostly unrelated Nectar products; FeaturedCustomers has 3 locked reviews
+- id: n-s15
+  what: 'Web search: founders and sales hiring'
+  locator: 'query: Misbah Uraizee Farah Uraizee ... hiring'
+  retrieval_state: search excerpts; VP of Sales posting 400k to 500k seen in excerpt only
+- id: n-s16
+  what: 'Web search: founder LinkedIn posts'
+  locator: 'query: Nectar Social LinkedIn Misbah Uraizee post Ren'
+  retrieval_state: search excerpts; no LinkedIn post found
+- id: n-s17
+  what: Crunchbase organization page
+  locator: https://crunchbase.com/organization/nectar-social
+  retrieval_state: inaccessible, 403
+- id: n-s18
+  what: Business Wire Series A release
+  locator: https://www.businesswire.com/news/home/20260513604281/en/
+  retrieval_state: inaccessible, 403
+- id: n-s19
+  what: Data Desk page
+  locator: https://www.nectarsocial.com/data-desk
+  retrieval_state: inaccessible, 404
+- id: n-s20
+  what: Khoros alternatives blog post (guessed URL)
+  locator: https://www.nectarsocial.com/blog/8-khoros-alternatives-for-ai-community-management-in-2027
+  retrieval_state: inaccessible, 404; the title is real per the blog index
+not_attempted:
+- Reddit, Hacker News, X, LinkedIn feeds
+- full G2 or Capterra pages for Nectar Social (G2 has none found)
+- Gartner Magic Quadrant 2026 page
+- TechCrunch, Fortune and Menlo articles in full

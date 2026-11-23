@@ -1,0 +1,56 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://job-boards.greenhouse.io/checkr/jobs/8246108
+  read: 'full response from the Greenhouse job interface, saved raw/greenhouse-job-8246108.json'
+  type: primary, company hiring board
+- id: s-02
+  url: https://boards-api.greenhouse.io/v1/boards/checkr/jobs
+  read: 'full board listing, saved raw/greenhouse-board.json'
+  type: primary
+- id: s-03
+  url: https://checkr.com
+  read: 'full page via fetch tool summary'
+  type: company
+- id: s-04
+  url: https://checkr.com/pricing
+  read: 'full page via fetch tool summary'
+  type: company
+- id: s-05
+  url: https://checkr.com/company/careers
+  read: 'full page via fetch tool summary'
+  type: company
+- id: s-06
+  url: https://checkr.com/blog
+  read: 'one dated post visible; page summary'
+  type: company
+- id: s-07
+  url: https://checkr.com/resources/articles/checkr-acquires-truv
+  read: 'full article via fetch tool summary'
+  type: company press
+- id: s-08
+  url: 'search excerpts: housingwire, biometricupdate, idtechwire, pulse2, pymnts on the Truv acquisition'
+  read: excerpts only
+  type: trade press
+- id: s-09
+  url: 'search excerpts: sacra.com, caplight, trueup, salestools, builtin, prnewswire on funding and valuation'
+  read: excerpts only
+  type: aggregators and press release; conflicting
+- id: s-10
+  url: 'search excerpts: g2.com compare, gartner.com, capterra, cisive.com blog, vetty on rivals'
+  read: excerpts only
+  type: review sites and rival marketing (interested sources)
+- id: s-11
+  url: 'search excerpts: topclassactions.com (2026-01-26), staffingindustry.com, bbb.org, plaintiff firm blogs'
+  read: excerpts only
+  type: legal and complaint material; plaintiff marketing is an interested source
+- id: s-12
+  url: 'search excerpts: argyle.com blog, trustradius, cbinsights on government and income verification rivals'
+  read: excerpts only
+  type: rival blog and directories
+not_reached:
+- LinkedIn and X company pages, YouTube, podcasts
+- Reddit, Hacker News, full G2 and Trustpilot reviews, Glassdoor
+- Apply form fields and questions
+- Court dockets, CFPB complaint database
+- Checkr press page, engineering blog, any marketing technology stack evidence

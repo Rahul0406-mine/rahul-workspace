@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+findings:
+- {id: td-f01, finding: 'The role is closed. The official page, the workspace 404 on 2026-11-11 and both aggregator copies agree. Treat as dead unless a live repost appears.', label: observed}
+- {id: td-f02, finding: 'The vertical is software services plus a small product portfolio, not marketing technology. The company sells engineering capacity and venture building; its marketing seems driven by engineering authored articles, a newsletter and freelancing platform profiles.', label: observed and inferred}
+- {id: td-f03, finding: 'The duties are paid media buying and tracking. The only workflow engineering hints are nice to have items (go to market automation, Mixpanel, SQL). Rahul has no performance marketing history, and 2.5 or more years is asked.', label: observed, inferred fit}
+- {id: td-f04, finding: 'The company lists no growth or marketing role now and posted this one twice in September 2026. Either it was filled, paused or reposted under another name. A function this size may be a one person team.', label: inferred}
+- {id: td-f05, finding: 'Pay and work mode are absent everywhere. Techdome pays in rupees and posts a monthly salary only for an accountant; roles in India at a services company will likely fall below 60,000 US dollars a year, which would be tagged, not rejected. Unknown.', label: inferred, unknown}
+- {id: td-f06, finding: 'A plausible reason for the hire: Techdome has seven own products and wants customer demand for a venture studio and staff augmentation. Its own marketing assets (Geolytics search visibility, n8n automation, Aether Voice) are products a go to market engineer could use as proof of work.', label: inferred}

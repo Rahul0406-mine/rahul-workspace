@@ -1,0 +1,62 @@
+checked: '2026-11-14'
+note: first pass; stage fields unconfirmed unless stated; only entries with a source are listed
+buyer_job: run finance and operations workflows inside a large company's SAP or other ERP system with less manual work
+long_list:
+  - name: SAP Autonomous Suite with Joule agents
+    type: platform owner
+    route: category search
+    source: s-11
+    retrieval_state: snippet only
+    note: 200 plus agents and a partner fund of 100 million euros (claimed by trade coverage)
+    interest: trade press
+  - name: Nova Intelligence
+    type: funded startup, agents for SAP teams
+    route: category search
+    source: s-10
+    retrieval_state: opened and read
+    note: 40 million dollars seed and Series A, May 2026; investors Accel, Conviction, Chemistry, SAP.iO; customers Festo and KION claimed; aimed at development, testing and modernisation more than finance execution
+  - name: Agent F
+    type: Berlin startup, finance admin automation
+    route: category search
+    source: search summary
+    retrieval_state: snippet only
+    note: 4 million dollars raised, not opened
+  - name: Esker
+    type: finance process automation vendor that works alongside SAP
+    route: category search
+    source: search summary
+    retrieval_state: snippet only
+  - name: Hyperbots
+    type: autonomous finance vendor
+    route: category search
+    source: search summary
+    retrieval_state: snippet only
+  - name: Pactum AI
+    type: procurement agent vendor, has a Veritiv case study
+    route: Veritiv search
+    source: casestudies.com result
+    retrieval_state: snippet only
+    note: shows Veritiv buys agentic procurement from another vendor
+  - name: Oracle NetSuite Next and Oracle agent teams
+    type: platform owner for another ERP
+    route: category search
+    source: search summary
+    retrieval_state: snippet only
+  - name: Systems integrators and SAP consultancies
+    type: substitute (people and projects)
+    route: company's own pitch ("no workshops, no consultants")
+    source: s-03
+    retrieval_state: opened and read
+    interest: the company is positioning against them
+  - name: Internal automation teams with scripts and robotic process automation
+    type: substitute, do nothing or build in house
+    route: inferred from the buyer job
+    source: none
+    retrieval_state: not attempted
+    note: unconfirmed
+detailed_subset:
+  - Nova Intelligence
+  - SAP Autonomous Suite with Joule agents
+  - systems integrators
+  - manual work
+not_found: no competitor named by FlowGen itself; no customer stated alternative; no review site comparison found

@@ -1,0 +1,38 @@
+company: Parameter
+company_key: parameter
+role: GTM Engineer
+posting_id: 'jobs.ashbyhq.com:2a8315d6-4ec3-4868-ac1c-a3c72c6c9caa'
+apply_url: https://jobs.ashbyhq.com/parameter/2a8315d6-4ec3-4868-ac1c-a3c72c6c9caa
+checked: '2026-11-14'
+role_open_now:
+  answer: yes, listed
+  evidence: Ashby public posting api returned this posting with isListed true, published 2026-10-13T07:49:36Z, on 2026-11-14.
+  limit: The rendered apply page is built by JavaScript and returned only its title, so the application form fields, questions and any contact rule were not seen.
+title_class: GTM Engineer (core title)
+department: Growth
+location: San Francisco, onsite five days (workplace type OnSite, text says onsite in San Francisco)
+remote: no
+pay:
+  base: 120,000 to 200,000 dollars a year
+  equity: offered, size not stated
+  band_check: pay overlaps the accepted band of about 60,000 to 150,000 dollars and runs above it; accepted.
+  other_benefits: relocation assistance to San Francisco, medical, dental, vision, team meals
+work_authorization:
+  quote: Candidates must be authorized to work in the US. We are not able to sponsor visas at this time.
+  india_eligibility: unknown. The posting names no India route; onsite and United States work authorization are stated. Not a rejection (location never rejects a role), but readiness is low until Rahul decides about relocation and authorization.
+interview_process_quote: Intro call with a founder (45 minutes); paid work trial (about one day); team conversations and reference checks.
+first_hire_claim: Posting says this is the first go-to-market hire. The About page (undated) lists two account executives and two sales development representatives, and a Sales Development Representative role is also open. These disagree or the About page is older or newer; unresolved.
+tools_named: Clay, Apollo, HubSpot, Attio
+requirements_quoted:
+  - 2+ years in growth, sales, or marketing at a startup, or experience founding or growing your own company
+  - A track record you can point to, such as pipeline, revenue, or customers you brought in
+  - Experience running paid ads and measuring their return
+  - Comfortable with scripting, automation, or building small tools (AI coding tools count)
+  - Clear, concise writing
+  - Comfortable talking with technical buyers such as CISOs, security engineers, and CTOs
+red_flags:
+  - Onsite only with no sponsorship, so a person outside the United States needs relocation rights first.
+  - Asks for a provable pipeline or revenue track record and paid advertising experience; Rahul has none recorded.
+  - A one day paid work trial is part of the process, which is a chance to show work.
+contact_rule: not stated in the text seen
+what_was_not_seen: application form, applicant count, any contact instruction

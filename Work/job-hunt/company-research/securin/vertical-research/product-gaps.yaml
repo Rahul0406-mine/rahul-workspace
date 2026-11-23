@@ -1,0 +1,18 @@
+checked: '2026-11-19'
+note: Public pages only; each gap is a hypothesis, not a proven failure.
+gaps:
+- id: sc-g01
+  gap: 'No public pricing, no named customers in the platform launch, no numbers cited: a buyer cannot
+    judge the product from public pages. Hypothesis: this slows self education and outbound relevance.'
+  label: observed absence
+- id: sc-g02
+  gap: 'No G2 or peer review presence found in search; vendors such as Tenable and Rapid7 have large review
+    bases. Hypothesis: low third party proof for a new platform.'
+  label: inferred, search excerpt
+- id: sc-g03
+  gap: Platform launched 2026-09-08 combining several earlier products (Surface, Signals, Exposure, Validate,
+    Assure); naming and packaging are new, so positioning may be unsettled.
+  label: observed
+- id: sc-g04
+  gap: Customer proof is two public sector education logos; buyer variety is unclear.
+  label: observed

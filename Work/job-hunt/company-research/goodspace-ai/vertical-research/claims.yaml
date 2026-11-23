@@ -1,0 +1,108 @@
+claims:
+- id: claim-1
+  statement: Recruitment services and candidate tools, including matching, screening and interview products.
+  entity: GoodSpace AI
+  source: https://www.linkedin.com/jobs/view/4485061487
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-2
+  statement: Current employer pricing describes Hire360 at 8.33 percent of annual compensation plus tax, invoiced
+    on joining, with replacement support conditions. A separate landing page says 7 percent, so published fee context
+    differs. Candidate tools and memberships are distinct from employer recruitment fees. Funding and revenue were
+    not verified.
+  entity: GoodSpace AI
+  source: https://goodspace.ai/careers
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-3
+  statement: Retained and publicly readable LinkedIn role is Senior GTM Engineer for outbound and email deliverability,
+    onsite Noida, full-time. It asks typically three to six years and personally owned campaign outcomes, Smartlead,
+    sending infrastructure, integration work and a case study. Current company careers instead lists a Lead Generation
+    Marketer and other openings. The exact senior role availability remains unresolved; general India remote wording
+    does not override onsite role text.
+  entity: GoodSpace AI
+  source: https://www.linkedin.com/jobs/view/4485061487
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-4
+  statement: Do not transfer general remote policy to this onsite role. Do not equate the currently listed marketer
+    role with the senior engineer posting. The published seven-percent and 8.33-percent fee contexts need clarification.
+  entity: GoodSpace AI
+  source: https://www.linkedin.com/jobs/view/4485061487
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: rival-1
+  statement: 'LinkedIn Recruiter: Candidate sourcing with Hiring Assistant'
+  source: https://business.linkedin.com/hire/recruiter
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: rival-2
+  statement: 'Apna: India job marketplace with employer hiring route'
+  source: https://apna.co/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: rival-3
+  statement: 'WorkIndia: Hiring marketplace emphasizing staff and blue-collar roles'
+  source: https://www.workindia.in/
+  evidence_type: claimed
+  retrieval_state: opened and read via web tool
+  checked: '2026-11-15T15:50:04'
+  limitation: Only a partial segment overlap with technology recruiting; stage similarity unknown
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/goodspace-ai/company-research/goodspace-ai/raw/web-read-2768181665.json
+- id: rival-4
+  statement: 'Naukri: India recruitment marketplace candidate'
+  source: https://www.naukri.com/
+  evidence_type: recalled
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Owning-page access restricted; current detailed offer not read
+- id: rival-5
+  statement: 'Instahyre: Technology hiring candidate'
+  source: https://www.instahyre.com/
+  evidence_type: unknown
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Owning-page fetch failed; current offer not certified
+- id: rival-6
+  statement: 'Traditional recruitment agency: Human recruiter service paid on hiring'
+  source: null
+  evidence_type: inferred
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Service-budget alternative to Hire360
+- id: rival-7
+  statement: 'Internal recruiter: Employer-owned candidate sourcing and screening'
+  source: null
+  evidence_type: inferred
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Substitute; platform tools can complement internal staff
+- id: customer-evidence
+  statement: Trustpilot retrieval failed. Candidate testimonials on GoodSpace homepage are company-published, not
+    independent employer evidence. Targeted employer testimonial search did not yield a read customer case. Employer
+    hiring outcomes and replacement rates therefore remain unknown.
+  source: https://www.trustpilot.com/review/goodspace.ai
+  evidence_type: customer-source result or explicit limitation
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: see source map
+  limitation: No general outcome prevalence established.

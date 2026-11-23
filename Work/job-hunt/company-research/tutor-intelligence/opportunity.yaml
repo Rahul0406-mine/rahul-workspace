@@ -1,0 +1,42 @@
+company: Tutor Intelligence
+checked: "2026-11-19"
+role:
+  title: "GTM Builder / Engineer"
+  department: "Go To Market, sits inside the internal systems team"
+  posting_id: "3f819be3-461c-4081-a2f1-52f21adaae47"
+  apply_url: "https://jobs.lever.co/tutorintelligence/3f819be3-461c-4081-a2f1-52f21adaae47"
+  title_class: "core family (GTM Engineer in substance; title is GTM Builder / Engineer, first dedicated GTM builder)"
+status_now:
+  open: true
+  evidence: "Posting page shows Apply for this job; apply form loads with Submit application and no closed notice; role listed on the Lever board 2026-11-19; first seen in workspace record 2026-11-17"
+  label: observed
+  not_reached: "Posted date on the employer page not shown; Lever application programming interface not queried by this run (the workspace record notes a prior HTTP 200 check)."
+apply_page:
+  fields: "Resume upload (required), full name, email, phone (optional), current location (required), current company (optional), LinkedIn URL (required). No custom questions, no portfolio field."
+  label: observed
+workplace:
+  posting: "On-site, Watertown, MA"
+  verdict: "on-site in Watertown; no remote or hybrid language found. Board shows remote only for some sales and field service roles."
+  location_rule: "Location is not a rejection reason. India eligibility and any relocation or visa support: unknown, no source says."
+pay:
+  base: "130,000 to 250,000 dollars a year per the posting page fetch"
+  note: "The workspace record had pay blank; the live page shows the range. Equity not stated in the text read."
+  inside_accepted_band: "yes, the range sits at or above the 60,000 to 150,000 band, top end above it"
+  label: "observed, page fetch summary; confirm on the page"
+requirements_quoted:
+- "Architected and shipped a real system end to end, product, internal tooling or infrastructure, and can explain the design choices."
+- "Write working software (Python or TypeScript), SQL and APIs; use LLMs and AI coding tools daily."
+- "Technical background with a spike in another area such as product, strategy, operations, sales or founding."
+- "Not product engineering or research; embedded in a business function."
+tools_named: "Python, TypeScript, SQL, APIs, LLMs, CRM built from scratch where off the shelf tools fall short, agent platform, data warehouses and BI tools (nice to have). No named CRM."
+owns:
+- "Build the systems the GTM motion runs on, including CRM features and data models from scratch."
+- "AI agents for account research, outbound, call prep, follow ups and deal qualification."
+- "Market and penetration mapping across the physical economy."
+- "Connect GTM to robot performance and deployment data, demo center, internal docs and agent platform."
+- "Take over and extend existing GTM tools; measure by pipeline, conversion and seller time."
+years_asked: "none stated as a number in the text read"
+proof_of_work_asked: "A shipped end to end system with explainable design choices."
+sibling_roles: "Applied AI Engineer Go-to-Market, Finance Builder / Engineer and Applied AI Engineer Finance are separate open roles; this one is the first builder dedicated to GTM."
+fit_note: "Strong match with the build and agent focus; the explicit ask for a shipped real system means public proof of work is needed. Readiness for Rahul not assessed here beyond that."
+hiring_process: "not stated"

@@ -1,0 +1,59 @@
+checked: '2026-11-15T15:50:04'
+coverage: Owning-source rival offer pass plus explicit blocked or recalled candidates; current pricing, funding
+  and stage details incomplete.
+alternatives:
+- name: SoftwareOne
+  offer: Software procurement, subscription optimization and cloud services in Malaysia
+  source: https://www.softwareone.com/en-my
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: Crayon Malaysia
+  offer: IBM software licensing and services, listed in IBM partner directory
+  source: https://www.ibm.com/partnerplus/directory/company/8077
+  label: claimed
+  similarity: Partner-sourced offer overlap; ownership relationship with SoftwareOne needs current verification,
+    so not counted as an independent competitor
+  funding: not checked
+- name: SRKK
+  offer: Microsoft services, automation, data services and enterprise hardware
+  source: https://www.srkk.com/
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: Ingram Micro Malaysia
+  offer: Technology distribution and reseller support
+  source: https://my-corp.ingrammicro.com/about-us/become-a-reseller
+  label: claimed
+  similarity: May be upstream channel partner rather than direct end-customer rival; relationship to Anchor unknown
+  funding: not checked
+- name: Century Software
+  offer: Microsoft cloud, productivity and security reseller in Malaysia
+  source: https://mobapp-bak.klsescreener.com/v2/announcements/view/11662953
+  label: excerpt
+  similarity: Exchange-announcement copy found; original company announcement not opened
+  funding: not checked
+- name: Maxis
+  offer: Cloud-solution channel candidate from Microsoft partner announcement
+  source: https://news.microsoft.com/en-my/2015/09/22/microsoft-malaysias-cloud-solution-provider-program-mints-seven-new-partners/
+  label: excerpt
+  similarity: Historical 2015 partner source only; current offer not certified
+  funding: not checked
+- name: Shinjiru
+  offer: Cloud channel candidate from Microsoft partner announcement
+  source: https://www.shinjiru.com.my/
+  label: unknown
+  similarity: Current owning-page access forbidden; retain as research lead
+  funding: not checked
+- name: Direct vendor purchase
+  offer: Customer contracts directly with software or hardware vendor
+  source: null
+  label: inferred
+  similarity: Substitute; reseller service and pricing economics differ
+  funding: not checked
+- name: Internal procurement
+  offer: Customer handles sourcing, licences and renewals
+  source: null
+  label: inferred
+  similarity: Substitute, not stage peer
+  funding: not checked

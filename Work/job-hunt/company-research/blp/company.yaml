@@ -1,0 +1,44 @@
+company: BLP Digital AG (called BLP on its hiring board and in the posting)
+domain: blp.digital
+checked: '2026-11-14'
+vertical: Agentic artificial intelligence for core finance and operations processes on top of enterprise resource planning systems; entry product is accounts payable (invoice) automation, extending to procurement, logistics and sales order intake
+review_status: first pass, no independent review
+identity_check:
+  question: Is this the same company as the earlier record of about 5 people and a 2.8 million dollar seed?
+  answer: No. The posting text, the board name (blp-digital), the domain (blp.digital) and the press all describe BLP Digital AG, Zurich, about 150 employees, 50 million dollar Goldman Sachs secondary purchase in April 2026. The about 5 people and 2.8 million dollar seed figures belong to a different company called BLP and must not be used. The employer-side record is therefore not a founding-stage startup.
+  label: observed (board, own site, press); inference for the conclusion that the earlier figures are another company
+facts:
+- id: blp-01
+  fact: 'Own homepage: "Business processes that run themselves." Platform described as "The System of Action" for core business processes; agents work alongside the customer enterprise resource planning system, which stays the system of record. Function solutions: finance (accounts payable), procurement (purchase to pay), logistics (delivery documents), sales (order intake). Industry pages: manufacturing, automotive, consumer goods, life sciences, retail. Services: deployment teams and a training programme called BLP Academy. More than 30 enterprise resource planning connections including SAP S/4HANA, Microsoft Dynamics and Abacus.'
+  label: claimed, blp.digital homepage read in full 2026-11-14 (fetch summary, page text not saved)
+- id: blp-02
+  fact: 'Homepage numbers (company claims): 550 plus enterprise customers in 40 plus countries; about 70 percent zero-touch automation from day one; setup in as little as 3 days; 5 to 10 times productivity gains; a customer case where 4,000 paper invoices were taken fully digital (FREITAG). Named customers on the page: FREITAG, Witzig Alteco, Hägele, Pfeiffer.'
+  label: claimed, blp.digital 2026-11-14
+- id: blp-03
+  fact: 'Headquarters: Schützengasse 16, 8001 Zürich. The posting says the headquarters is on Bahnhofstrasse. Both are Zürich; the street differs between the homepage and the posting.'
+  label: observed, homepage and posting; street conflict recorded as blp-conflict-hq
+- id: blp-04
+  fact: 'Funding: Growth Equity at Goldman Sachs Alternatives invested 50 million dollars, announced 22 to 23 April 2026. A secondary purchase: "Goldman Sachs Alternatives is buying the stake from existing shareholders" (co-founder Tim Beck). No valuation disclosed. The company "has largely funded itself rather than raising external capital".'
+  label: claimed, swissinfo article read in full 2026-11-14; fintech.global article read in full (does not say primary or secondary)
+- id: blp-05
+  fact: 'Size and growth: the company aims to grow from about 150 employees to 260 by the end of 2026 and to around 500 in 2027; "growing at over 100% annually" (Tim Beck, swissinfo, April 2026). Revenue not disclosed in any source read.'
+  label: claimed by the founder, swissinfo read in full 2026-11-14
+- id: blp-06
+  fact: 'History: founded September 2019 in Zürich, on the market since September 2021; technology from ETH research (a 2022 Bilanz article calls it an HSG spin-off at market entry; other sources say ETH spin-off); founders Tim Beck (chief executive), Sven Beck (chief technology officer), Sabrina Schenardi, Thore Harmuth; named after BLP Software, a company of the founders family. 2022: 13 employees, more than 100 customers, profitable since January 2022, paid per processed document with no licence or maintenance fee, fully self-financed, founding team held all shares.'
+  label: claimed, Bilanz article dated 2022-10-24 read in full (history only, four years old)
+- id: blp-07
+  fact: 'Posting says "BLP remains majority employee-owned, with Goldman Sachs holding a minority stake as a growth investor" and "over 550 enterprise customers use BLP across 1,300+ deployed projects", productivity improvements of 5 to 10 times.'
+  label: claimed, hiring board posting 2026-11-14
+- id: blp-08
+  fact: 'Third party headcount figures disagree: BuiltIn 74 employees, other listings 11 to 50 or 21 to 100, the founder says about 150 (April 2026). Revenue estimates disagree: Dealroom 1 to 10 million dollars range for the latest reported year, a data vendor models about 15 million dollars. No audited figure found.'
+  label: third party claim, search result summaries only (snippet only)
+- id: blp-09
+  fact: 'Customer count conflict: 550 plus (own site, posting), 450 plus in 40 plus countries (press coverage of the Goldman deal), more than 500 (one German report), more than 100 (2022).'
+  label: claimed, compared in claims.yaml as blp-conflict-customers
+- id: blp-10
+  fact: 'Glassdoor: listing page shows 4.1 overall, 75 percent recommend, 11 reviews on one page and 23 on another. A January 2026 software engineer review rates 2.0 and says product market fit exists alongside technical debt and downward feedback. Other reviews praise team and self-funded model; one lists limited remote work as a drawback. Full pages not opened (one returned forbidden).'
+  label: independent employee statements, anonymous (weak), snippet only
+product_surface:
+  entry_product: accounts payable and invoice automation, with agents coordinated by a Digital Twin that decides when a person must step in, with an audit trail (fintech.global, claimed)
+  integrations: 30 plus standard enterprise resource planning integrations and more than 300 ready-to-use agents (Pulse 2 coverage of the Goldman deal, claimed)
+  pricing_page: not found; blp.digital/pricing returned not found on 2026-11-14. Pay per processed document was the 2022 model (Bilanz).

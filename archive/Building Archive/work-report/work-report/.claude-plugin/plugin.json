@@ -1,7 +1,0 @@
-{
-  "name": "work-report",
-  "version": "0.1.0",
-  "author": { "name": "Rahul" },
-  "description": "Counts the tasks Claude finishes for you and shows estimated hours saved and their worth, by day, week, month and year.",
-  "types": "./types/index.d.ts"
-}

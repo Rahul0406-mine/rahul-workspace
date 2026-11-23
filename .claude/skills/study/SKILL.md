@@ -1,6 +1,6 @@
 ---
 name: study
-description: Turn one source (URL, repo, video, paste) into one study note plus 3 post angles. Use when Rahul says "study this", "/study <source>", or hands over a link or repo to learn from. Writes to Second Brain/study/ and Work/posts/angles.md. Enforces "find who already did it, copy it, do it 1% better".
+description: Turn one source (URL, repo, video, paste) into one study note plus 3 post angles. Use when Rahul says "study this", "/study <source>", or hands over a link or repo to learn from. Writes to Brain/MACHINE/knowledge/study/ and Work/content-creation/angles.md. Enforces "find who already did it, copy it, do it 1% better".
 ---
 
 # Study
@@ -10,7 +10,7 @@ Objective 1 of the year-end goals: study GTM engineering in depth and turn the l
 ## Input
 
 - A source: URL, YouTube link, local repo path (worth-studying repos are in `repos/`, verdicts in `repos/README.md`), file, or pasted text.
-- A raw capture already sitting in `Second Brain/study/` (frontmatter `status: resource, studied when a task uses it`) counts as a source too. These are verbatim text pulled in for later use, not finished study notes. A resource sits in that state indefinitely until a task actually runs this skill against it; being unread is not a problem to flag or a backlog to clear. When this skill processes one, turn its `status` to `studied` and add `studied` (date) to the frontmatter, then continue at step 3.
+- A raw capture already sitting in `Brain/MACHINE/knowledge/study/` (frontmatter `status: resource, studied when a task uses it`) counts as a source too. These are verbatim text pulled in for later use, not finished study notes. A resource sits in that state indefinitely until a task actually runs this skill against it; being unread is not a problem to flag or a backlog to clear. When this skill processes one, turn its `status` to `studied` and add `studied` (date) to the frontmatter, then continue at step 3.
 - Optional lane: B2B cold-email/ops, or SaaS GTM. If not stated, infer it and print the guess.
 
 ## Steps
@@ -19,15 +19,15 @@ Objective 1 of the year-end goals: study GTM engineering in depth and turn the l
    - Web page: WebFetch, or exa / tavily / sgai (see `.claude/tools/tools.yaml` if a tool is not loaded).
    - YouTube: `yt-dlp --write-auto-sub --skip-download` for the transcript. If no captions exist, ask Rahul for notes. Never guess at the content.
    - Repo or file: Read it directly. Read the parts that answer the note's questions, not the whole repo.
-2. **Check for an existing note.** Read `Second Brain/index.md`, grep `Second Brain/study/` for the source or concept. If a note exists, update it and say what changed. Never write a second note for the same thing.
-3. **Write the note** to `Second Brain/study/<type>--<kebab-slug>.md` (types: `repo`, `video`, `article`, `person`, `concept`). Frontmatter: `source`, `type`, `lane`, `studied` (date), `last-verified` (date). Body sections, in this order:
+2. **Check for an existing note.** Read `Brain/MACHINE/knowledge/index.md`, grep `Brain/MACHINE/knowledge/study/` for the source or concept. If a note exists, update it and say what changed. Never write a second note for the same thing.
+3. **Write the note** to `Brain/MACHINE/knowledge/study/<type>--<kebab-slug>.md` (types: `repo`, `video`, `article`, `person`, `concept`). Frontmatter: `source`, `type`, `lane`, `studied` (date), `last-verified` (date). Body sections, in this order:
    - **What it is**: 2 to 3 lines.
    - **Who already did it**: the person or team, what they actually did, the evidence (quote or file path with location).
    - **What to copy**: the specific moves worth taking as-is.
    - **The 1% better**: where Rahul can improve on it, one concrete change.
    - **Unsure / unverified**: claims not checked, labeled plainly.
-4. **Write 3 post angles** by appending to `Work/posts/angles.md`. Each angle: one sentence, a link to the study note, a format guess (text, carousel, or video), status `idea`. Each angle must trace to something Rahul studied, learned, or got wrong. No manufactured content.
-5. **Update the catalog.** One line under `study/` in `Second Brain/index.md`. Append one line to `Second Brain/log.md`.
+4. **Write 3 post angles** by appending to `Work/content-creation/angles.md`. Each angle: one sentence, a link to the study note, a format guess (text, carousel, or video), status `idea`. Each angle must trace to something Rahul studied, learned, or got wrong. No manufactured content.
+5. **Update the catalog.** One line under `study/` in `Brain/MACHINE/knowledge/index.md`. Append one line to `Brain/MACHINE/knowledge/log.md`.
 6. **Report short**: note path, the 3 angles, anything unverified.
 
 ## Rules

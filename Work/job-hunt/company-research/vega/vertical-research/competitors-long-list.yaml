@@ -1,0 +1,16 @@
+checked: '2026-11-19'
+note: Competitors are other third party administrators for property and casualty claims. Only the first two sections have any source read this pass; others are named from general knowledge and marked inferred. No market share figures found.
+ai_native_tpas:
+- {name: Reserv, what: AI-native TPA, 125 million dollar Series C led by KKR May 2026, claimed 100 million annual recurring revenue and 200 clients, evidence: claimed press summary, source: v-10}
+- {name: Corgi Claims, what: AI-native TPA launched June 2026 by Corgi Insurance, evidence: claimed press release title, source: v-12}
+- {name: ClaimSorted, what: insurtech settling claims, 13.3 million dollar seed October 2025, evidence: claimed search summary, source: search 2026-11-19}
+- {name: Venbrook with Cognizant, what: agentic AI TPA development, evidence: claimed search title only}
+incumbent_tpas:
+- {name: Sedgwick, what: largest incumbent; Sidekick agent, evidence: claimed search summary}
+- {name: Crawford, what: incumbent; Cover AI platform, evidence: claimed search summary}
+- {name: Gallagher Bassett, what: incumbent; Luminos Claim Summarizer, evidence: claimed search summary}
+other_incumbents_inferred: [CorVel, Broadspire, Frontline Claims, Cunningham Lindsey (now Sedgwick)]
+adjacent_substitutes_inferred:
+- {name: Carrier in house claims teams, what: the default alternative for carriers}
+- {name: Claims software vendors (Guidewire, Duck Creek, Snapsheet, Shift Technology), what: sell software, not outsourced handling, evidence: inferred}
+go_to_market_note: The buyer universe is nameable (the posting calls it a finite universe of carriers, managing general agents, self-insured entities and brokers), so an account map is a real build, not a generic one.

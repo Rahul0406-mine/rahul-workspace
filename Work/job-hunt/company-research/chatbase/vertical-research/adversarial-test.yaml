@@ -1,0 +1,31 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is live
+  attack: The board might list a closed posting, or the data might be cached
+  result: Board queried live on 2026-11-14, published date 2026-10-27, isListed true. Holds for the board; the apply form was not opened, so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: The role is onsite, not hybrid
+  attack: Posting text may be copied across roles while real practice is flexible
+  result: Two fields agree (workplace type OnSite, text five days a week). Practice could still differ, no source shows it. Cairo role is labelled Hybrid and Berlin roles Remote, so the board does use distinct labels; this supports that Toronto is deliberately onsite.
+  status: holds
+- conclusion: The 46 million dollar Series A is unverified
+  attack: A round may have closed after the June 2026 press release; search coverage of recent news is weak
+  result: The press release and every directory say no round; the headcount doubling plan and the chief executive remark make a later round plausible. Cannot exclude it. A search for the exact figure found only an unrelated company (Light).
+  status: unresolved, leave marked unverified
+- conclusion: Chatbase is hiring to build outbound because it lacks one
+  attack: Maybe the company already has outbound through the Head of GTM and business development hires
+  result: Posting says almost no outbound machine; but Head of GTM, business development roles and an enterprise seller cluster are also open, so a team is forming. A GTM Engineer is plausibly the system builder for that team. Holds as inferred.
+  status: holds, inferred
+- conclusion: Credit billing complaints are a real company problem
+  attack: Review sources are vendor and affiliate blogs that favour rivals; Trustpilot counts range from 12 to 47 reviews and scores from 2.1 to 3.9
+  result: The pricing page itself shows credit metering and recharge add-ons, which matches the complaint. Severity is unknown; sample is small and biased. Rated size four, impact four but label stays claimed.
+  status: partly holds
+- conclusion: The company is attractive as a place to work
+  attack: Profitable and growing is company claimed; the Intercom to Fin and Salesforce item is unverified; onsite Toronto hiring fast with doubling headcount may mean churn
+  result: No employee review source was reached. Cannot support or reject. Left unknown.
+  status: unknown
+- conclusion: This is a fit worth pursuing for Rahul
+  attack: Three plus years of experience asked, in person in Canada, no work authorization stated
+  result: Three real obstacles. Location alone does not reject (decision 207) but experience and authorization could block progress. Verdict stays research case, needs clarification.
+  status: holds

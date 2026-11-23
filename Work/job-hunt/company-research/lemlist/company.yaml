@@ -1,0 +1,17 @@
+company: lemlist
+legal_group: lempire (parent group; lemlist, Taplio, TweetHunter, Claap, lemcal under one group per search excerpts)
+domain: lemlist.com
+checked: '2026-11-14'
+review_status: first pass, no independent review
+vertical: Cold outreach and multichannel sales engagement software (email, LinkedIn, calls, SMS, WhatsApp), adjacent to Clay (data and enrichment) and Instantly, Smartlead, Apollo
+facts:
+- {id: lm-01, fact: 'Headquarters Paris, France; posting says Paris HQ or remote in Europe', label: 'claimed, posting'}
+- {id: lm-02, fact: 'Posting says bootstrapped from day one, 0 to 50M+ ARR in 8 years without raising money, 40,000+ sales teams. Homepage says 20,000+ sales teams and G2 4.6 from 2,240+ reviews. Counts conflict (40,000 versus 20,000)', label: 'claimed, conflict'}
+- {id: lm-03, fact: 'Funding: the board record says 30M dollars. Search excerpts (Latka) say outside funding none and the 30M is a secondary share sale in 2021 at a 150M valuation, not new capital. Posting says no money raised. Treat 30M as a secondary sale, not a raise', label: 'claimed, third party, resolved by inference'}
+- {id: lm-04, fact: 'Revenue: CEO Charles Tenot quoted in ColdIQ (2026-03-17, updated 2026-10-15) saying recently crossed 40M ARR; Latka says 53M in May 2026; posting says 50M+. Range 35M to 53M', label: 'claimed, conflict'}
+- {id: lm-05, fact: 'Headcount: Latka 160 employees in May 2026 (excerpt)', label: 'claimed, third party'}
+- {id: lm-06, fact: 'Founder and former CEO Guillaume Moubeche; CEO named in posting is Charles; ColdIQ names Charles Tenot as CEO. Role change date not found', label: 'claimed, inferred'}
+- {id: lm-07, fact: 'Products: lemlist (email and multichannel), lemAgent, lemlist MCP and CLI, Deliverability Hub, lemwarm, lead database 600M to 650M contacts, in-app calling, unified inbox, Claap (meeting recording, second product), Taplio and TweetHunter hiring for fullstack', label: 'observed, homepage and Ashby board 2026-11-14'}
+- {id: lm-08, fact: 'Pricing page 2026-11-14: Email 69 dollars monthly or 55 yearly per month, unlimited users, 50,000 emails; Multichannel 109 monthly or 87 yearly per user; Enterprise custom; data enrichment add-on 20 dollars (2,000 credits); intent signals add-on 29 dollars (100 signals)', label: observed}
+- {id: lm-09, fact: 'Eighteen jobs open on the Ashby board 2026-11-14: tech (Paris hybrid and remote), business, marketing, finance, product; one Creator in Residence in the USA', label: observed}
+india_eligibility: unknown (no source states it; posting limits to Paris or remote in Europe)

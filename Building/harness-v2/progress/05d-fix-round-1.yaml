@@ -1,9 +1,0 @@
-﻿step_id: 05d-fix-round-1
-status: done
-done:
-  - defect 1 voice spellings removed from guardrails.json
-  - defect 2 quoted and pasted text ignored in permission-words.ps1
-  - defect 3 sentence level negation in permission-words.ps1
-  - notes 3, 4, 8, 9 applied in close-check.ps1 and test-close-check.ps1
-results: permission words 31 passed, close check 43 passed, plan approval 16 passed
-open_doubts: test file for permission words now sets the pipe encoding at script level, because a question mark in place of the curly apostrophe acted as a sentence end

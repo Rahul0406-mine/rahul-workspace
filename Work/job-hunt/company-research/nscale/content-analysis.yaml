@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+scope: Company blog index read (about 84 posts February 2024 to 2026-11-11). Individual posts, LinkedIn and X were not opened.
+blog:
+  mix: Industry about 36, Product about 20, Company about 15, Engineering about 13
+  cadence: uneven; ten posts in three weeks in late September to October 2026; none from 2025-12-19 to 2026-03-10
+  recent_titles: [AI in action the infrastructure behind agentic AI (2026-11-11), What 500 leaders from AI-native companies told us about infrastructure (2026-10-28), Nscale Dedicated Inference on reserved GPUs (2026-10-15), Running production AI with Nscale Kubernetes Service (2026-10-02)]
+  label: observed
+readings:
+- point: Content is leader-voice and category-defining (sovereignty, full stack, agentic infrastructure), aimed at buyers of very large capacity
+  label: inferred from titles
+- point: A survey of 500 leaders (2026-10-28) suggests the company is building an evidence asset for AI-native buyers; its link to the sales process is unknown
+  label: inferred
+- point: Developer-facing engineering posts exist but are a small share, so the Ray and open source community signal named in the posting may mostly arrive through Anyscale
+  label: inferred
+gaps_for_a_builder:
+  - No visible account-signal or competitive comparison content found in titles
+  - Product pages and engineering guides could carry tracked calls to action; tracking not checked
+not_checked: LinkedIn, X, newsletters, conference activity, executive posts

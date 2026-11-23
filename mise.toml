@@ -1,0 +1,4 @@
+# Loads .env into the shell whenever you are in this folder, so Claude Code sees the keys
+# that .mcp.json refers to as ${NAME}. .env is gitignored and stays on this machine.
+[env]
+_.file = ".env"

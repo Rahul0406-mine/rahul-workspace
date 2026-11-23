@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+limit: Only the company news page (first ten items) and two articles were read. LinkedIn, X and YouTube were not reached, so social cadence is not assessed.
+news_page:
+  source: https://news.imago-images.com/en
+  window: 2025-07-16 to 2026-07-17 (about twelve months, first ten items)
+  rate: roughly one item a month, uneven
+  mix: sponsorships and awards (Panenka photograph award, Broadcast Sport Awards, Berlinale DocSalon, DOK Leipzig archive award), leadership news, one data article, one obituary of a long standing contributor
+  label: observed
+data_article:
+  title: Follow The Pictures And You Will Understand The World Cup (2026-07-17)
+  read: first 3000 characters
+  observation: uses the company own upload and download data to say four of five mega events peak in downloads early to mid competition; a data led content piece
+  label: observed; whether it produces leads is unknown
+sponsored_article:
+  source: Screen Daily, 2026-09-16, sponsored by IMAGO
+  observation: targets film and television producers outside German speaking countries with a free research service and a first package discount
+  label: observed, company paid
+grade: mixed, for the inspected sample only. Specific and audience fit for film, sport and press buyers, but low cadence and no evidence of content that feeds outbound.
+could_change_judgment: social channel reads; analytics of download data content; any report of leads from the article

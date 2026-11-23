@@ -1,0 +1,33 @@
+company: Leadpoet Labs
+checked: '2026-11-19'
+role:
+  title: Founding GTM Engineer
+  department: Go-to-Market
+  title_class: core title (Founding GTM Engineer, decision 210)
+  apply_url: https://www.notion.so/Founding-GTM-Engineer-2dad44922a3880b99884d739b5aa64f2?source=copy_link
+  careers_page: https://leadpoet.com/careers
+  description: "Work directly with the founders to generate qualified pipeline and grow Leadpoet through sales and marketing experiments. Own campaign execution and the systems behind it, from identifying target customers and developing messaging to launching campaigns and improving conversion."
+status_now:
+  open: true
+  label: observed
+  evidence: careers page fetched twice on 2026-11-19 lists the role with an Apply link; saved record verdict "verified (apply page live)"
+  apply_page: a Notion page link; the Notion page itself was not opened, so form fields, requirements and any work authorization question were not read
+workplace:
+  text: "San Francisco, in person, full time. Page: Open roles are in person in San Francisco, and the wider team works across the US."
+  label: observed
+  note: Remote preference is not an automatic rejection and location never rejects a role. This is on site, stated plainly; relocation cost and visa for a candidate outside the United States are unknown.
+pay:
+  salary: not listed
+  equity: "Early-stage equity mentioned company wide, no amount"
+  label: observed
+  band_check: unknown
+years_and_skills_asked:
+  years: not stated
+  tools: none named in the description
+  proof_asked: not stated
+  label: observed (description is two sentences; requirements not listed)
+eligibility:
+  india: unknown, no source says
+  work_authorization: not stated; United States on site
+other_roles: Senior Full-Stack Engineer, San Francisco, in person (observed)
+first_seen: 2026-11-15 (The Shortlist; employer publication date not established)

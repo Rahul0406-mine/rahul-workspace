@@ -1,0 +1,34 @@
+checked: '2026-11-19'
+purpose: Try to break conclusions. No independent reviewer ran this; the same researcher attacked each
+  point.
+tests:
+- conclusion: The role is open
+  attack: A LinkedIn guest page can stay up after the form closes
+  result: No closed label and 200 plus applicants a week after posting. Form not opened and no company
+    page confirms. Holds as probably open.
+  status: holds, caveat
+- conclusion: The company is real and is the unkapped.ai agency
+  attack: Several similar names exist and the site could be a thin shell
+  result: Site, press releases, posting text (UNKAPPED.ai) and founder profile links agree. Similar names
+    (Uncapped, Unkapt, Untapped Capital) are unrelated financial or food firms. Existence of paying clients
+    is not shown.
+  status: holds for identity, open for substance
+- conclusion: The company is very young with no proof
+  attack: Absence of evidence in our fetches may reflect incomplete reading, and the founders may have
+    run earlier firms
+  result: Press releases date the launch to 2026-10-12 and the blog starts in November, but founders may
+    bring earlier client work unseen. No evidence either way.
+  status: holds as inferred
+- conclusion: Role is a fit candidate despite the experience bar
+  attack: Posting says 2 or more years and the site says no juniors, so Rahul may be rejected on sight
+  result: 'True risk. Counter: large applicant count means high competition too. Needs a proof of work
+    on Clay and n8n before applying. Not rejected by location.'
+  status: partly holds, needs clarification
+- conclusion: The India target of 100 audits signals strong hiring demand
+  attack: It is a press release target from a paid release, with no capacity evidence
+  result: Cannot be separated from marketing. Treat as claimed intent only.
+  status: unresolved
+- conclusion: Pay may be under sixty thousand
+  attack: Pay not shown and India remote pay may be low
+  result: Unknown. If under 60k it is tagged, not rejected.
+  status: unknown

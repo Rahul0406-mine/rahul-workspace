@@ -1,0 +1,34 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures.
+problems:
+- rank: 1
+  problem: Demand generation for a services business with anonymous proof may depend on a few channels (Upwork, referrals, paid ads) with no visible attribution from first touch to signed project. The paid growth role has been posted twice and is now gone.
+  size: 4
+  impact: 5
+  label: inferred
+  build: A first touch to signed project attribution map and tracker (Google Tag Manager, Google Analytics 4, customer relationship system), mocked on public Techdome pages, with a dashboard design and a sample on dummy data.
+- rank: 2
+  problem: Buyer trust is limited by unnamed clients and conflicting size claims; long, high value project sales need verifiable proof.
+  size: 4
+  impact: 4
+  label: observed gaps, inferred impact
+  build: "A proof asset kit design: outcome summaries cleared for publication, a verified case study template and a claim checklist."
+- rank: 3
+  problem: Seven products and four services compete for limited marketing attention; nothing shows which product or service earns revenue.
+  size: 3
+  impact: 4
+  label: inferred
+  build: A segment and offer scoring sheet using public signals, and a one page focus recommendation.
+- rank: 4
+  problem: Content is generic engineering team authored and centred on telehealth, so it may not reach buyers of venture building or staff augmentation.
+  size: 3
+  impact: 3
+  label: observed, inferred impact
+  build: A topic map from buyer questions to article drafts for the two missing offers (drafts only).
+- rank: 5
+  problem: The marketing role description mixes buying ads, tracking, funnel design and automation in one position; a single hire may leave tracking and customer data weak.
+  size: 2
+  impact: 3
+  label: inferred from the posting
+  build: A tracking audit checklist for a services site (tag, events, form to customer record).
+conditional_build_decision: Build only if the role reopens or Techdome appears again; the evidence is too thin to justify work on a closed role.

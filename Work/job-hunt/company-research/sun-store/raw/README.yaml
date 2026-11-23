@@ -1,0 +1,7 @@
+checked: "2026-11-19"
+files:
+  - file: "sun-store-about-us-2026-11-19.txt"
+    what: "Text of https://sun.store/en/about-us fetched by plain request, tags stripped"
+  - file: "linkedin-guest-page-text-2026-11-19.txt"
+    what: "Text of the LinkedIn guest job page, tags stripped"
+not_saved: "Tech.eu funding article and search results were read through the page reader and search tool, quoted in sources.yaml, not saved as files."

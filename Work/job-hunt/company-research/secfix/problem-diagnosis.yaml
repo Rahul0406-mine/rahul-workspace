@@ -1,0 +1,1072 @@
+company: secfix
+checked_at: '2026-11-13T21:29:25'
+status: Bounded diagnosis completed; independent correction review failed twice because
+  BetterContact evidence links select the wrong ledger for six active candidates.
+  No whole-study pass.
+ranking_rule: Active problems sorted by size plus impact; ties by impact then size
+  then original order. Confidence and difficulty do not discount scores. Research
+  gaps and category context are reclassified, not downscored. Retained scores describe
+  conditional stakes, not measured or calibrated losses.
+original_candidate_count: 14
+active_problem_count: 11
+reclassified_count: 3
+summary:
+  primary: 2
+  judgment: The separate-setup problem is directly stated by the employer. The useful
+    diagnosis is trusted account identity, source precedence and ownership across
+    existing workflows. Predictive intent scoring, a competitor tracker and expansion
+    automation are different hypotheses, not necessary extensions of this problem.
+  workflow: A representative or source contributes an account fact, the central record
+    resolves account and subsidiary identity, a declared owner reviews a source-backed
+    request, and delivery records the handoff once. Actual source systems, field precedence,
+    territory rules and operator effort are unknown. The retained demonstration tests
+    identity and delivery semantics, not whether Secfix loses pipeline.
+  example: 'Existing synthetic fixture: an explicit security request becomes review
+    now; funding alone stays watch. The request-first policy and freshness window
+    were chosen for the demonstration, not learned from Secfix sales outcomes.'
+  next: Complete Rahul’s execution and explanation of the existing demonstration.
+    Keep commercial validation unresolved because role-related contact is forbidden.
+    Do not add signals or a predictive score until a permitted operating case identifies
+    the decision they improve.
+public_source_checks:
+- id: diagnosis-secfix-posting-retry
+  url: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf?locationId=6f1e8814-c081-4cb0-a55b-27e87a47a654
+  retrieval: search excerpt; direct open returned script shell
+  finding: Indexed text repeats separate setups and central-system ownership. The
+    full direct page was not readable; use the saved employer text with its original
+    date.
+  locator: About the Role
+- id: diagnosis-secfix-customer-index
+  url: https://www.secfix.com/customers
+  retrieval: opened index only
+  finding: Named outcome stories are offered. This is not an absence of proof, nor
+    an independent verification of outcomes.
+  locator: Customer stories index
+- id: diagnosis-secfix-questionnaires
+  url: https://www.secfix.com/product/security-questionnaires
+  retrieval: opened and read relevant section
+  finding: The product offers questionnaire drafting with human review. It is an existing
+    customer product, separate from internal commercial account routing.
+  locator: How it works and review before sending
+candidates:
+- original_rank: 1
+  original_problem: Platform plus experts is not unique; defensibility needs testing
+  size: 5
+  impact: 5
+  prior_evidence_label: observed rivals, inferred effect
+  size_reason: Core product positioning
+  impact_reason: Could change durable growth if differentiation is weak
+  disposition: strategic hypothesis
+  statement: A similar platform-plus-experts offer requires demonstrable buyer-valued
+    differentiation
+  evidence_basis: Kertos and heyData offer overlapping capabilities; similarity does
+    not prove absent defensibility.
+  current_workflow: Secfix offers guided compliance and customer proof; deal-level
+    reasons are unknown.
+  causal_mechanism: Differentiation matters if comparable rivals repeatedly defeat
+    Secfix on criteria it can improve.
+  rival_explanation: Expert quality, segment fit, integrations and delivery already
+    distinguish the offer.
+  discriminating_evidence: Matched won and lost deals with buyer criteria, scope and
+    outcome; coexistence alone does not diagnose a competitive weakness.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Expert quality, segment fit, integrations and delivery already distinguish
+      the offer.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Kertos and heyData offer overlapping capabilities; similarity
+      does not prove absent defensibility.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Secfix offers guided compliance and customer
+      proof; deal-level reasons are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 1
+  evidence_references:
+  - id: vr-sf-25
+  - id: vr-sf-28
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+- original_rank: 2
+  original_problem: Fragmented go-to-market data, outreach and routing
+  size: 4
+  impact: 5
+  prior_evidence_label: claimed (posting)
+  size_reason: Several sales data and outreach workflows
+  impact_reason: Could change the sales engine’s growth trajectory
+  disposition: employer-described problem
+  statement: Separate account, outreach and communication setups need one reliable
+    operating system
+  evidence_basis: Saved employer text explicitly states separate setups and central-system
+    remit.
+  current_workflow: Existing local setups exist; the actual customer relationship
+    tool, identifiers, territories and permissions are unknown.
+  causal_mechanism: Trusted account identity and explicit ownership can reduce duplicate
+    work and missed handoffs; scoring is not required to establish this mechanism.
+  rival_explanation: Territory policy or adoption, rather than data integration, causes
+    the friction.
+  discriminating_evidence: A permitted example tracing one account across two current
+    setups, conflicting facts, owner decision and repeated operator work; no contact
+    is authorized.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Territory policy or adoption, rather than data integration, causes
+      the friction.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Saved employer text explicitly states separate setups and central-system
+      remit.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Existing local setups exist; the actual
+      customer relationship tool, identifiers, territories and permissions are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 2
+  evidence_references:
+  - id: research.md
+  - id: problem-brief.md
+  - id: employer posting
+  reading_source_links:
+  - '[Saved company research](../company-research/secfix/research.md)'
+  - '[Saved employer problem evidence](../company-research/secfix/problem-brief.md)'
+  - '[Saved employer wording](../company-research/secfix/problem-brief.md)'
+- original_rank: 3
+  original_problem: 'Expansion after the first certificate: public measurement unavailable'
+  size: 4
+  impact: 5
+  prior_evidence_label: claimed, hypothesis
+  size_reason: Recurring customer lifecycle
+  impact_reason: Could change expansion-led growth if leakage exists
+  disposition: conditional problem
+  statement: Post-certificate support may create an expansion opportunity if an unmet
+    need exists
+  evidence_basis: Company describes continuing support and land-and-expand intent.
+  current_workflow: An expert service is already offered; renewal and expansion workflow
+    is private.
+  causal_mechanism: A real new framework or continuing support need could justify
+    an appropriate service offer and retained contribution.
+  rival_explanation: Experts already manage expansion, or the customer’s original
+    need is fully satisfied.
+  discriminating_evidence: Current service entitlement, dates, expressed customer
+    need, renewal and expansion outcomes; missing public numbers are not evidence
+    of missed expansion.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Experts already manage expansion, or the customer’s original need
+      is fully satisfied.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Company describes continuing support and land-and-expand intent.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. An expert service is already offered;
+      renewal and expansion workflow is private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 3
+  evidence_references:
+  - id: vr-sf-18
+  - id: research.md
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+  - '[Saved company research](../company-research/secfix/research.md)'
+- original_rank: 4
+  original_problem: Opaque pricing against price-published rivals and renewal fears
+  size: 4
+  impact: 4
+  prior_evidence_label: observed rival pages, claimed buyer complaints
+  size_reason: Acquisition and renewal decisions
+  impact_reason: Could move conversion or retention
+  disposition: conditional problem
+  statement: Unclear scope and renewal cost may delay price-sensitive evaluation
+  evidence_basis: Secfix has no inspected list quote; category complaints and rival
+    prices differ in scope.
+  current_workflow: Consultation and marketplace purchase routes exist; actual quotes
+    and scoping are unknown.
+  causal_mechanism: Explaining comparable total scope can reduce avoidable sales effort
+    if cost uncertainty is a recorded objection.
+  rival_explanation: Negotiated scoping is appropriate and buyers do not require public
+    pricing.
+  discriminating_evidence: Permitted quote and objection examples with audit, framework,
+    expert and renewal scope; compare a manual scoping sheet before software.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Negotiated scoping is appropriate and buyers do not require public
+      pricing.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Secfix has no inspected list quote; category complaints and
+      rival prices differ in scope.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Consultation and marketplace purchase
+      routes exist; actual quotes and scoping are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 4
+  evidence_references:
+  - id: vr-sf-13
+  - id: vr-sf-14
+  - id: vr-sf-17
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+- original_rank: 5
+  original_problem: Proof that the platform delivers is company-made
+  size: 4
+  impact: 4
+  prior_evidence_label: claimed, inferred
+  size_reason: Acquisition and delivery proof
+  impact_reason: Could move trust and conversion
+  disposition: conditional problem
+  statement: Buyers may need more comparable proof of effort and outcomes
+  evidence_basis: Vendor stories contain outcomes; a selected category study does
+    not establish Secfix’s effectiveness.
+  current_workflow: Customer stories, reviews and trust assets already exist.
+  causal_mechanism: Structured before-and-after definitions could resolve an observed
+    proof objection; publication alone does not cause conversion.
+  rival_explanation: Existing references satisfy buyers; delivery quality is the real
+    constraint.
+  discriminating_evidence: A specific unresolved buyer objection and existing reference
+    pack, then authorized outcome definitions and permission to publish; do not call
+    existing proof absent.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Existing references satisfy buyers; delivery quality is the real
+      constraint.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Vendor stories contain outcomes; a selected category study does
+      not establish Secfix’s effectiveness.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Customer stories, reviews and trust assets
+      already exist.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 5
+  evidence_references:
+  - id: customer-review-sample-reopened
+  - id: vr-sf-15
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+- original_rank: 6
+  original_problem: Enterprise-deal triggers may surface late; Secfix visibility unknown
+  size: 4
+  impact: 4
+  prior_evidence_label: inferred, hypothesis
+  size_reason: Several account acquisition stages
+  impact_reason: Could improve timely access to qualified demand
+  disposition: conditional problem
+  statement: Deal-linked security requirements may create time-sensitive account opportunities
+  evidence_basis: One company-published case links certification to enterprise sales.
+  current_workflow: Public triggers and outbound are offered ideas; current signal
+    policy is unknown.
+  causal_mechanism: A source-backed explicit requirement might justify representative
+    review, but funding or a generic trust-page visit does not establish urgency.
+  rival_explanation: The requirement is private, the account already has a vendor,
+    or the deal is unqualified.
+  discriminating_evidence: Authorized won-deal timelines and known negative examples;
+    freeze eligibility and value of a review before selecting or scoring signals.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The requirement is private, the account already has a vendor, or
+      the deal is unqualified.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: One company-published case links certification to enterprise
+      sales.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Public triggers and outbound are offered
+      ideas; current signal policy is unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 6
+  evidence_references:
+  - id: problem-brief.md
+  - id: customers page
+  reading_source_links:
+  - '[Saved employer problem evidence](../company-research/secfix/problem-brief.md)'
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+- original_rank: 7
+  original_problem: Staying ahead of rule changes (NIS2, DORA, EU AI Act, ISO 42001)
+  size: 3
+  impact: 4
+  prior_evidence_label: claimed plan
+  size_reason: One framework-expansion motion
+  impact_reason: Could improve a strategic acquisition or expansion metric
+  disposition: strategic hypothesis
+  statement: New framework demand could outpace effective delivery or market positioning
+  evidence_basis: The company states plans for additional framework coverage.
+  current_workflow: Framework pages and expert support exist; applicability and customer
+    demand were not validated.
+  causal_mechanism: An actual coverage shortfall matters only for eligible buyers
+    who require it.
+  rival_explanation: Current capability suffices and generic regulatory interest does
+    not lead to purchases.
+  discriminating_evidence: A dated, qualified customer requirement and current delivery
+    evidence; any applicability determination needs appropriate expert validation.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Current capability suffices and generic regulatory interest does
+      not lead to purchases.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: The company states plans for additional framework coverage.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Framework pages and expert support exist;
+      applicability and customer demand were not validated.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 7
+  evidence_references:
+  - id: vr-sf-24
+  - id: research.md
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+  - '[Saved company research](../company-research/secfix/research.md)'
+- original_rank: 8
+  original_problem: Response to ready buyers in a split sales team
+  size: 3
+  impact: 4
+  prior_evidence_label: claimed (category), nothing on Secfix
+  size_reason: One ready-buyer handoff stage
+  impact_reason: Could improve qualified response and conversion
+  disposition: category hypothesis
+  statement: Ready-buying account handoffs could be delayed, but no Secfix example
+    establishes this
+  evidence_basis: A complaint about another vendor and Secfix’s segmented hiring do
+    not establish response failure.
+  current_workflow: Secfix’s current assignment and response process is unknown.
+  causal_mechanism: Timely ownership helps only if valuable requests are currently
+    missed or delayed.
+  rival_explanation: Responses are already prompt; acquisition quality is the bottleneck.
+  discriminating_evidence: Permitted response-time distribution for eligible requests
+    with current owner and outcome; a rival anecdote cannot validate Secfix loss.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Responses are already prompt; acquisition quality is the bottleneck.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: A complaint about another vendor and Secfix’s segmented hiring
+      do not establish response failure.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Secfix’s current assignment and response
+      process is unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 8
+  evidence_references:
+  - id: vr-sf-14
+  - id: research.md
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+  - '[Saved company research](../company-research/secfix/research.md)'
+- original_rank: 9
+  original_problem: 'Credibility gap for a small team: review count, track record,
+    customer count'
+  size: 3
+  impact: 3
+  prior_evidence_label: observed (OMR, heyData), low-reliability directory
+  size_reason: One buyer evaluation stage
+  impact_reason: Could improve a measurable trust or conversion outcome
+  disposition: conditional problem
+  statement: Some buyers may need references beyond a small public review footprint
+  evidence_basis: A low-reliability directory and differences in review sites are
+    weak proxies for credibility.
+  current_workflow: Named customer stories and many G2 reviews already exist.
+  causal_mechanism: Reference coverage helps if it resolves a specific segment’s trust
+    objection.
+  rival_explanation: Private references are strong, and count differences reflect
+    platform choice.
+  discriminating_evidence: Segment-specific objection and reference requests; do not
+    infer buyer distrust from a smaller review count.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Private references are strong, and count differences reflect platform
+      choice.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: A low-reliability directory and differences in review sites
+      are weak proxies for credibility.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Named customer stories and many G2 reviews
+      already exist.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 9
+  evidence_references:
+  - id: vr-sf-04
+  - id: vr-sf-25
+  - id: customer-review-sample-reopened
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+- original_rank: 10
+  original_problem: 'Customer product limits: filters, customization, reporting, workarounds'
+  size: 3
+  impact: 3
+  prior_evidence_label: confirmed on G2 (small sample)
+  size_reason: One delivery workflow
+  impact_reason: Could improve customer effort or satisfaction
+  disposition: reported customer friction
+  statement: Some compliance operators report filtering, reporting and customization
+    effort
+  evidence_basis: A small saved G2 sample names these requests.
+  current_workflow: Current feature availability and account configuration were not
+    exercised.
+  causal_mechanism: Repeated avoidable work can justify a product or onboarding change;
+    lead routing does not fix it.
+  rival_explanation: Requests are old, already solved, or reflect configuration and
+    training.
+  discriminating_evidence: Current permitted reproduction with time spent and affected
+    workflow, plus release history; route to the product or delivery owner.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Requests are old, already solved, or reflect configuration and training.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: A small saved G2 sample names these requests.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current feature availability and account
+      configuration were not exercised.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 10
+  evidence_references:
+  - id: customer-workflow-requests
+  - id: customer-review-sample-reopened
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+- original_rank: 11
+  original_problem: Pipeline contribution from content, events and reviews is not
+    public
+  size: 3
+  impact: 3
+  prior_evidence_label: observed assets, unknown effect
+  size_reason: One attribution and investment stage
+  impact_reason: Could improve channel spending decisions
+  disposition: research gap
+  statement: Pipeline contribution of public assets is unavailable
+  evidence_basis: Content, events and reviews exist; private attribution was not inspected.
+  current_workflow: Current reporting is unknown.
+  causal_mechanism: Public silence does not establish misallocated channel investment.
+  rival_explanation: The company already measures channels or uses a different success
+    objective.
+  discriminating_evidence: Current channel objectives and attribution evidence before
+    proposing new tracking.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The company already measures channels or uses a different success
+      objective.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Content, events and reviews exist; private attribution was not
+      inspected.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current reporting is unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: content-analysis.yaml
+  reading_source_links:
+  - '[Saved channel evidence](../company-research/secfix/content-analysis.yaml)'
+- original_rank: 12
+  original_problem: Heavy guided onboarding and internal customer effort
+  size: 3
+  impact: 3
+  prior_evidence_label: claimed (rival, G2 sample)
+  size_reason: One customer onboarding stage
+  impact_reason: Could reduce effort to reach value
+  disposition: reported customer friction
+  statement: Guided onboarding can require substantial customer effort
+  evidence_basis: Customer sample mentions onboarding effort; competitor descriptions
+    are interested.
+  current_workflow: Expert-led onboarding is part of the value proposition, not automatically
+    a defect.
+  causal_mechanism: Removing repeat nonessential steps could reduce effort to accepted
+    evidence without weakening controls.
+  rival_explanation: Necessary compliance work is irreducible and guided support saves
+    more time overall.
+  discriminating_evidence: Current onboarding steps, required control work, customer
+    hours and expert hours; compare completion quality as well as speed.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Necessary compliance work is irreducible and guided support saves
+      more time overall.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Customer sample mentions onboarding effort; competitor descriptions
+      are interested.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Expert-led onboarding is part of the
+      value proposition, not automatically a defect.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 11
+  evidence_references:
+  - id: customer-review-sample-reopened
+  - id: vr-sf-03
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/secfix/vertical-research/claims.yaml)'
+- original_rank: 13
+  original_problem: 'Secondary channels: current activity unverified'
+  size: 2
+  impact: 2
+  prior_evidence_label: retrieval-limited sample
+  size_reason: Secondary public channels
+  impact_reason: Could improve a limited acquisition contribution
+  disposition: research gap
+  statement: Current activity on secondary channels is unverified
+  evidence_basis: Search yielded old snippets and limited rendering.
+  current_workflow: Current feeds and channel objectives were not read.
+  causal_mechanism: A failed retrieval is not a dormant-channel diagnosis.
+  rival_explanation: Activity is current or those channels are intentionally irrelevant.
+  discriminating_evidence: A current feed and intended audience are prerequisites
+    to any channel recommendation.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Activity is current or those channels are intentionally irrelevant.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Search yielded old snippets and limited rendering.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current feeds and channel objectives
+      were not read.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: content-analysis.yaml
+  reading_source_links:
+  - '[Saved channel evidence](../company-research/secfix/content-analysis.yaml)'
+- original_rank: 14
+  original_problem: Conflicting public facts about the company
+  size: 2
+  impact: 2
+  prior_evidence_label: observed
+  size_reason: Public fact presentation
+  impact_reason: Could reduce confusion
+  disposition: research gap
+  statement: Third-party company facts need reconciliation
+  evidence_basis: Founding, team and funding records differ, but owning sources already
+    resolve several.
+  current_workflow: Most remaining discrepancies are in external records or changing
+    dates.
+  causal_mechanism: A research inconsistency is not necessarily an employer-controlled
+    operating problem.
+  rival_explanation: Different dates, entities and unofficial estimates explain the
+    numbers.
+  discriminating_evidence: Reconcile owning definitions and dates; update the evidence
+    record, not an unsolicited company data platform.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Different dates, entities and unofficial estimates explain the numbers.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Founding, team and funding records differ, but owning sources
+      already resolve several.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Most remaining discrepancies are in external
+      records or changing dates.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: research.md
+  - id: review-resolution.md
+  reading_source_links:
+  - '[Saved company research](../company-research/secfix/research.md)'
+  - '[Earlier evidence corrections](../company-research/secfix/review-resolution.md)'
+proposals:
+- original_problem_rank: 1
+  current_problem_rank: 1
+  name: Buyer-criterion win and loss learning system
+  owner: Proposed commercial leader with product and expert-service owners
+  operator_decision: Choose a differentiated product, delivery or positioning response
+    to a repeated buyer criterion
+  full_system: Tie matched deal scope, actual buyer objection, rival and outcome to
+    a reviewable evidence record; evaluate one response at a time with comparable
+    deals and track whether it changes the criterion, not just battlecard production.
+  manual_and_native_baseline: Current deal review and manual notes
+  inputs_and_access: Private matched won and lost deals and buyer statements; comparable
+    public offers
+  outcome: Improvement in relevant qualified deal outcomes after delivery or sales
+    cost; no claim that tracking creates a moat
+  stop_condition: No repeated consequential criterion or existing reviews already
+    support the decision
+  failure_mode: Seller explanations substitute for buyer reasons and incomparable
+    contract scope is treated as price competition
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Matched won and lost deals with buyer criteria, scope and outcome; coexistence
+      alone does not diagnose a competitive weakness.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Current deal review and manual notes
+    expected: Improvement in relevant qualified deal outcomes after delivery or sales
+      cost; no claim that tracking creates a moat
+    failure: No repeated consequential criterion or existing reviews already support
+      the decision
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Expert quality, segment fit, integrations and delivery already distinguish
+      the offer.
+    response: The design stays conditional. Matched won and lost deals with buyer
+      criteria, scope and outcome; coexistence alone does not diagnose a competitive
+      weakness.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Current deal review
+      and manual notes'
+    response: Compare incremental outcomes after operating cost before integration.
+      No repeated consequential criterion or existing reviews already support the
+      decision
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 2
+  current_problem_rank: 2
+  name: Trusted account state and ownership infrastructure
+  owner: Proposed commercial systems owner with the Head of go-to-market approving
+    policy
+  operator_decision: Resolve the authoritative account facts and eligible next owner
+    before a representative acts
+  full_system: Integrate declared sources into versioned account, contact and subsidiary
+    identities; keep source precedence, corrections, permissions, event identity and
+    one-time delivery; enforce explicit ownership and suppression; expose conflicts
+    for review and measure adoption and operator effort. Extend scope only from verified
+    workflows.
+  manual_and_native_baseline: Existing separate setups plus an explicit manual source-precedence
+    and ownership table
+  inputs_and_access: Private account sources, customer relationship fields, territory
+    and permissions; current stack unknown
+  outcome: Fewer repeat reconciliation minutes and incorrect handoffs, plus improved
+    eligible pipeline only if measured; existing synthetic tests establish execution
+    only
+  stop_condition: Conflicts are rare, policy or adoption is the true bottleneck, or
+    native rules solve it with lower cost
+  failure_mode: False account merges, stale overwrite, dual ownership or repeated
+    assignment after retry
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: A permitted example tracing one account across two current setups, conflicting
+      facts, owner decision and repeated operator work; no contact is authorized.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Existing separate setups plus an explicit manual source-precedence
+      and ownership table
+    expected: Fewer repeat reconciliation minutes and incorrect handoffs, plus improved
+      eligible pipeline only if measured; existing synthetic tests establish execution
+      only
+    failure: Conflicts are rare, policy or adoption is the true bottleneck, or native
+      rules solve it with lower cost
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Territory policy or adoption, rather than data integration, causes
+      the friction.
+    response: The design stays conditional. A permitted example tracing one account
+      across two current setups, conflicting facts, owner decision and repeated operator
+      work; no contact is authorized.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Existing separate
+      setups plus an explicit manual source-precedence and ownership table'
+    response: Compare incremental outcomes after operating cost before integration.
+      Conflicts are rare, policy or adoption is the true bottleneck, or native rules
+      solve it with lower cost
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 3
+  current_problem_rank: 3
+  name: Post-certificate service-need and entitlement workflow
+  owner: Proposed account or expert-service owner; current assignment unknown
+  operator_decision: Decide whether a customer needs a new permitted service rather
+    than routine contracted delivery
+  full_system: Reconcile certificate milestones, entitled services, expressed framework
+    needs and expert observations, then route an approved service conversation with
+    review and controlled measurement. Do not generate an offer merely from a regulation
+    mention.
+  manual_and_native_baseline: Existing expert check-in and renewal calendar
+  inputs_and_access: Private entitlement, milestone and service-need records; qualified
+    expert review
+  outcome: Incremental retained contribution and resolved customer need after expert
+    effort; avoid merely relabelling renewals as expansion
+  stop_condition: Current service reviews already cover the need or the intervention
+    has no incremental benefit
+  failure_mode: A customer receives an unnecessary offer or a regulatory trigger is
+    misapplied
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Current service entitlement, dates, expressed customer need, renewal
+      and expansion outcomes; missing public numbers are not evidence of missed expansion.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Existing expert check-in and renewal calendar
+    expected: Incremental retained contribution and resolved customer need after expert
+      effort; avoid merely relabelling renewals as expansion
+    failure: Current service reviews already cover the need or the intervention has
+      no incremental benefit
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Experts already manage expansion, or the customer’s original need
+      is fully satisfied.
+    response: The design stays conditional. Current service entitlement, dates, expressed
+      customer need, renewal and expansion outcomes; missing public numbers are not
+      evidence of missed expansion.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Existing expert check-in
+      and renewal calendar'
+    response: Compare incremental outcomes after operating cost before integration.
+      Current service reviews already cover the need or the intervention has no incremental
+      benefit
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 4
+  current_problem_rank: 4
+  name: Comparable scope and renewal explanation tool
+  owner: Proposed sales and delivery owners
+  operator_decision: Explain an eligible quote’s scope and renewal terms consistently
+    when buyers need clarification
+  full_system: Represent included frameworks, audit responsibilities, expert work,
+    internal effort and term definitions in a governed scoping model; generate a reviewable
+    explanation and compare with existing quote discussions.
+  manual_and_native_baseline: A manual quote checklist and trained representative
+  inputs_and_access: Actual permitted quote scope and terms; public alternatives only
+    as scoped context
+  outcome: Reduced avoidable evaluation time or clarification work at unchanged delivery
+    quality and contribution
+  stop_condition: Buyers do not have this objection or a manual checklist suffices
+  failure_mode: A certification-cost estimate is presented as a vendor quote or unlike
+    audit scopes are compared
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Permitted quote and objection examples with audit, framework, expert
+      and renewal scope; compare a manual scoping sheet before software.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: A manual quote checklist and trained representative
+    expected: Reduced avoidable evaluation time or clarification work at unchanged
+      delivery quality and contribution
+    failure: Buyers do not have this objection or a manual checklist suffices
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Negotiated scoping is appropriate and buyers do not require public
+      pricing.
+    response: The design stays conditional. Permitted quote and objection examples
+      with audit, framework, expert and renewal scope; compare a manual scoping sheet
+      before software.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: A manual quote checklist
+      and trained representative'
+    response: Compare incremental outcomes after operating cost before integration.
+      Buyers do not have this objection or a manual checklist suffices
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 5
+  current_problem_rank: 5
+  name: Comparable customer-outcome evidence workflow
+  owner: Proposed customer-success and expert-delivery owners
+  operator_decision: Select a relevant, authorized reference that answers a specific
+    buyer objection
+  full_system: Version start and completion definitions, internal customer effort,
+    expert effort and audit outcomes, secure publication permission and connect the
+    chosen proof to a declared buyer decision. Capture uncertainty and selection rather
+    than certify all performance.
+  manual_and_native_baseline: Existing stories, trust assets and private references
+  inputs_and_access: Consented customer records and qualified definitions; no customer
+    data available today
+  outcome: Resolved proof objections and incremental qualified progression after collection
+    and reference effort
+  stop_condition: Existing proof already suffices or customers cannot authorize the
+    required use
+  failure_mode: Selected success stories are generalized to every buyer or internal
+    effort is excluded from claimed savings
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: A specific unresolved buyer objection and existing reference pack, then
+      authorized outcome definitions and permission to publish; do not call existing
+      proof absent.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Existing stories, trust assets and private references
+    expected: Resolved proof objections and incremental qualified progression after
+      collection and reference effort
+    failure: Existing proof already suffices or customers cannot authorize the required
+      use
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Existing references satisfy buyers; delivery quality is the real
+      constraint.
+    response: The design stays conditional. A specific unresolved buyer objection
+      and existing reference pack, then authorized outcome definitions and permission
+      to publish; do not call existing proof absent.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Existing stories,
+      trust assets and private references'
+    response: Compare incremental outcomes after operating cost before integration.
+      Existing proof already suffices or customers cannot authorize the required use
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+remaining_limits:
+- No private operating baseline, customer interview, causal experiment or current
+  internal architecture was inspected.
+- This diagnosis does not repair the missing full-study gates or certify current hiring.
+- No new implementation or external contact occurred.
+scoped_review:
+  result: failed
+  rounds: 2
+  remaining_finding: BetterContact vertical claims link to the study claim ledger
+    instead of the vertical claim ledger in six active candidate explanations. The
+    underlying claim references remain recorded.
+  limitation: This status applies to the bounded correction set, not a new factual
+    rejection of every company diagnosis.

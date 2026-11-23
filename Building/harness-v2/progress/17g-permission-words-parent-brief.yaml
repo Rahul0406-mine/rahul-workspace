@@ -1,9 +1,0 @@
-step_id: 17g-permission-words-parent-brief
-status: done
-step: all edits made and tests run
-done:
-  - permission-words.ps1 Remove-Notices and header updated
-  - guardrails.json noun_markers extended
-  - five new cases added to test-permission-words.ps1
-  - suite run: 59 passed, 0 failed
-next: none

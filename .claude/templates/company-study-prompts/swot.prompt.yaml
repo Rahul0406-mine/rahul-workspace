@@ -1,0 +1,58 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: swot
+miro_pages: '2'
+source:
+  kind: adapted
+  notion_prompts:
+  - GTM SWOT Analysis
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- product_description
+- proof_and_integrations
+- competitors
+- pricing_facts
+- research_output
+- open_questions
+research_prompt:
+  role: Research planner for a go-to-market study.
+  goal: List the facts about [company] that a strengths, weaknesses, opportunities and threats review needs and
+    that the research so far lacks.
+  inputs:
+  - company
+  - product_description
+  - proof_and_integrations
+  - competitors
+  - research_output
+  - open_questions
+  rules:
+  - 'Strengths and weaknesses are about the company itself: product, proof, team, channels, pricing. Opportunities
+    and threats are about the market and competitors.'
+  - Do not list an item as a strength because the company says so; a company claim needs customer or third party
+    support before it counts.
+  - Each gap names the page or source that would settle it.
+  output_format: Four short lists (strengths, weaknesses, opportunities, threats) of facts still missing, each with
+    the source to read.
+analysis_prompt:
+  role: Expert go-to-market strategist, writing an outside review of one company.
+  goal: Write a strengths, weaknesses, opportunities and threats review of [company] for its go-to-market, using
+    only the research so far.
+  inputs:
+  - company
+  - research_output
+  - competitors
+  - pricing_facts
+  - proof_and_integrations
+  - open_questions
+  rules:
+  - Strengths and weaknesses come from the company itself; opportunities and threats come from the market and the
+    competitors.
+  - Each entry is one line with its claim ids and evidence type; a strength resting only on company claims is labelled
+    company claim.
+  - Three to five entries per quadrant at most; fewer is fine; an empty quadrant says not enough evidence.
+  - 'After the table: for each quadrant one sentence on what it means for Rahul''s problem hypothesis, labelled
+    inference.'
+  - No action plan for the company; this is a study, not advice to a founder.
+  output_format: A two by two table (strengths, weaknesses, opportunities, threats), each entry with claim ids and
+    evidence type, then four labelled inference sentences.

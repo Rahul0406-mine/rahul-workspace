@@ -1,0 +1,260 @@
+checked: 2026-11-13
+claims:
+  - id: hv-01
+    statement: 'On 2026-10-30 Chainalysis published a security incident notice (updated November 4, 7 and 10 per the blog index) saying an attacker used ''offensive agentic techniques'' to access systems and internal tools; initial notice said names, emails, user IDs and role labels were accessed and found no evidence of exposed investigation data or login secrets'
+    source: hs-02 hs-04 hs-06
+    type: company statement as reported
+    state: excerpt
+  - id: hv-02
+    statement: 'Later reporting says Chainalysis confirmed an on-path attack exposed usernames, password hashes and live session tokens for all customers; several products (login portal, Reactor, Data Solutions, KYT interface, address screening interface) were taken offline as a precaution; no confirmed access to investigation graph data; number affected and mechanics not published'
+    source: hs-05 hs-07 hs-08
+    type: media and security vendor (interested) reports
+    state: excerpt
+  - id: hv-03
+    statement: 'Reporting conflict: the first notice found no evidence of exposed credentials; later notices said a subset of passwords and live tokens were exposed; some outlets say ''stole'', the company wording is ''exposed'''
+    source: hs-04 hs-05 hs-08
+    type: conflict
+    state: excerpt
+  - id: hv-04
+    statement: 'Funding: Series F 170M dollars at 8.6B (May 2022); about 538M total; headcount 994 (March 2026), about 150 cut in October 2023'
+    source: hs-09
+    type: third party
+    state: excerpt
+  - id: hv-05
+    statement: 'Chief executive Jonathan Levin (since December 2024) told Fortune the company has 1,450 customers in 100 countries, 250+ paying over 100,000 dollars a year, mid-20 percent growth, no public offering planned and more acquisitions (Transpose)'
+    source: hs-10
+    type: founder statement
+    state: excerpt
+  - id: hv-06
+    statement: 'Customer count claims differ by company page: over 1,000 in 70+ countries (careers page), over 1,500 (why-Chainalysis page), 1,450 in 100 countries (Fortune)'
+    source: hs-03 hs-17 hs-10
+    type: conflict
+    state: mixed
+  - id: hv-07
+    statement: 'Rival TRM Labs: Series C 70M at 1B valuation (2026-02-04), expansion at 2B valuation (2026-09-09); ARR quadrupled in three years; customers include Coinbase, PayPal, Stripe, Visa and agencies in 50+ countries; holds FedRAMP High per Allium'
+    source: hs-14 hs-15
+    type: company claim and rival
+    state: excerpt
+  - id: hv-08
+    statement: 'Comparison sources: Chainalysis is highest priced of three (120K to 250K euros a year for a mid-sized crypto asset service provider, one source); Elliptic 30 to 40 percent below at mid tier with narrower long-tail chain coverage; Chainalysis covers 27+ chains against 77+ for TRM and 50+ for Elliptic (a data vendor''s table)'
+    source: hs-12 hs-15
+    type: third party and rival
+    state: excerpt
+  - id: hv-09
+    statement: 'Gartner Peer Insights: 4.7 stars from 141 reviews, 92 percent willing to recommend; likes ease of use and support; one dislike says smart contracts and NFTs are hard to understand in Chainalysis and other tools are needed'
+    source: hs-16
+    type: independent customer statements
+    state: excerpt
+  - id: hv-10
+    statement: 'Company proof page: 97 percent customer satisfaction from surveys; nine of the top ten crypto exchanges; a government special agent says Reactor is ''easy to use and more intuitive than the competitors'''
+    source: hs-17
+    type: company claim
+    state: excerpt
+  - id: hv-11
+    statement: 'Blog index shows about 21 dated posts between 2026-09-16 and 2026-11-10: sanctions and enforcement analysis, hack tracing (a 6.4 billion dollar Binance hack linked to North Korea), regional adoption reports, token support notes, a court ruling on Reactor evidence (Daubert) and a post on how AI helped investigators'
+    source: hs-02
+    type: observed
+    state: read
+  - id: hv-12
+    statement: 'Government contracts form the majority of sales and 2023 saw two layoff rounds; page is generated from language model answers and says it has not been reviewed by the company'
+    source: hs-11
+    type: weak aggregator
+    state: excerpt
+  - id: hv-13
+    statement: 'Posting states ''AI fluency is tied directly to how we measure performance'' and employees own output quality'
+    source: hs-01
+    type: observed
+    state: read
+  - id: hv-14
+    statement: Company incident page lists dated updates Oct 30, Nov 2, Nov 4 (9:50 A.M., 10:30 A.M., 11:00 P.M.), Nov 6, Nov 7, Nov 10 with the full customer emails.
+    source: hs-19
+    speaker: Chainalysis
+    interest: protect trust and legal position
+    type: observed company statement
+    state: read
+    limitation: edits to earlier text not visible
+  - id: hv-15
+    statement: 'Oct 30: offensive agentic techniques; user IDs, names, emails, role labels accessed and called non-sensitive; no indication of access to investigation content, query results, clear-text passwords, MFA secrets or session tokens; unrelated to Binance theft; two-factor advised.'
+    source: hs-19
+    speaker: Chainalysis
+    interest: reassure
+    type: company statement
+    state: read
+    limitation: no indication to date is not proof of no access
+  - id: hv-16
+    statement: 'Nov 4 night: on Monday found names, usernames, password hashes and live tokens for all users exposed; KYT, address screening and login offline; some KYT accounts appear accessed without authorization; no evidence investigations data accessed. Same morning: on-path attack exposed a subset of passwords.'
+    source: hs-19
+    speaker: Chainalysis
+    interest: meet disclosure duty and limit liability
+    type: company statement
+    state: read
+    limitation: Monday is Nov 2, the day of an update silent on credentials (inferred)
+  - id: hv-17
+    statement: 'Nov 2: Reactor and Data Solutions offline as a precaution; compliance monitoring deliberately kept running; two days later KYT taken offline.'
+    source: hs-19
+    speaker: Chainalysis
+    interest: justify decisions
+    type: company statement
+    state: read
+    limitation: reasoning is the company own
+  - id: hv-18
+    statement: 'Restoration: Nov 6 phased KYT and Address Screening with allowlist; Nov 7 Reactor, KYT, Address Screening; Nov 10 Data Solutions; mandatory password reset and API key rotation; Chain (Beta) not mentioned after Nov 4. Outage approx Reactor 5 days, Data Solutions 8, KYT 2 to 3 (our arithmetic).'
+    source: hs-19
+    speaker: Chainalysis
+    interest: show recovery
+    type: company statement plus arithmetic
+    state: read
+    limitation: from post times, not measured uptime
+  - id: hv-19
+    statement: 'Ars Technica Nov 6: on-path location and encryption unknown, no reason for two day delay, no agent details, company declined comment; lists FBI, ICE, US Air Force, Microsoft, Coinbase, Barclays as customers (not stated as victims).'
+    source: hs-20
+    speaker: security press
+    interest: news value
+    type: third party report
+    state: read
+    limitation: listed customers are not confirmed victims
+  - id: hv-20
+    statement: 'The Record Nov 5: no hashing method, token meaning, user count, same-attacker answer, or account of how customers screened while KYT was offline; company did not explicitly say an AI agent caused its own breach.'
+    source: hs-21
+    speaker: security press
+    interest: news value
+    type: third party report
+    state: read
+    limitation: consistent with the notice text
+  - id: hv-21
+    statement: 'Customer or practitioner reaction to the incident not found: Hacker News 4 points no comments; Reddit posts are automated press summaries; X replies are promotion. Five searches, 0 customer voices.'
+    source: hs-22 hs-23 hs-24
+    speaker: research run
+    interest: none
+    type: absence claim
+    state: read and excerpt
+    limitation: not found in sources searched; Reddit comments and LinkedIn unreachable
+  - id: hv-22
+    statement: 'Ask HN March 2024 by a crypto AML startup founder: Chainalysis serves about 70 percent of governments that care; only three vendors trusted; buying is minimum cover not quality contest. A commenter: buyers already meet compliance so no problem to solve.'
+    source: hs-25
+    speaker: would-be rival and a commenter
+    interest: founder seeks sympathy
+    figure unsourced: null
+    type: anonymous third party claim (weak)
+    state: excerpt
+    limitation: dated 2024, before the incident
+  - id: hv-23
+    statement: 'Practitioner (head of on-chain analytics, certified on Chainalysis and TRM, uses Elliptic), July 2026: the three fundamentally sell the same thing; the expensive Rolls Royces; differ in coverage and feel. August 2026: teams choose wrong because the tool never matched business model, obligations or volume.'
+    source: hs-26 hs-27
+    speaker: independent practitioner who trains and consults
+    interest: sells advice
+    type: independent practitioner statement
+    state: excerpt
+    limitation: highlights of a long transcript
+  - id: hv-24
+    statement: 'Exchange software vendor: Chainalysis is premium, recognized by regulators and banks, and many large regulated exchanges run two providers in parallel; another comparison says the same.'
+    source: hs-28 hs-29
+    speaker: vendor and comparison authors
+    interest: vendor sells integrations
+    type: third party claim
+    state: excerpt
+    limitation: may repeat one folk view; no counts
+  - id: hv-25-conflict
+    statement: Joins hv-08, hv-24, hs-31. Chain coverage 27+ (data vendor), 100+ (comparison matrix), 40M+ tokens (company); price gap 30 to 40 percent (Elliptic) or 15 to 30 percent (TRM). Units and dates differ, not yet a contradiction.
+    source: hs-12 hs-15 hs-29 hs-31
+    speaker: mixed
+    interest: mixed
+    type: conflict
+    state: excerpt
+    limitation: chains, assets, tokens differ
+  - id: hv-26
+    statement: 'Company pages: SaaS, on-premises or FedRAMP Full Authorization; Rapid, Wallet Scan, Signals; 36,300+ certified professionals; 50+ regulators; 0.01 percent false positive rate (academic study) and 98 percent of known hacks detected before occurring.'
+    source: hs-31 hs-32
+    speaker: Chainalysis
+    interest: sales
+    type: company claim
+    state: excerpt
+    limitation: study not opened
+  - id: hv-27
+    statement: 'Gartner compare page: Chainalysis 4.7 from 141 ratings, TRM Labs 4.5 from 2.'
+    source: hs-30
+    speaker: Gartner reviewers
+    interest: independent
+    type: independent customer statements
+    state: excerpt
+    limitation: 2 cannot be compared with 141
+  - id: hv-28
+    statement: Nov 2 company post on helping freeze nearly 10M of a 49M dollar Brazilian exchange theft, published the day Reactor went offline.
+    source: hs-33
+    speaker: Chainalysis
+    interest: show value
+    type: company claim
+    state: excerpt
+    limitation: does not show customers used Reactor that day
+  - id: hv-29
+    statement: Security press says exposed live tokens may outlast a password reset, Chainalysis had not confirmed token capability or session revocation, and logins were unavailable so customers could not reset on Nov 4. Advises customers to review transfers screened or missed while products were offline.
+    speaker: eSecurity Planet (trade press)
+    interest: audience attention
+    url: https://www.esecurityplanet.com/threats/news-chainalysis-breach-password-hashes-live-tokens
+    retrieval: full-read
+    limitation: press commentary, no customer named
+  - id: hv-30
+    statement: Brandefense reads the exposed fields (name, work email, role label) as a targeting list for phishing and recovery scams, and says it is its own assumption that no customer has described such a case.
+    speaker: Brandefense (security vendor)
+    interest: sells threat intelligence
+    url: https://brandefense.io/security-news/chainalysis-security-incident-customer-data
+    retrieval: full-read
+    limitation: explicitly hypothetical
+  - id: hv-31
+    statement: The Hacker News (Nov 6) repeats the company notice, says attacker unknown and the attack resembles other platforms in recent weeks; no customer quotes.
+    speaker: Ravie Lakshmanan
+    The Hacker News: null
+    interest: audience attention
+    url: https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html
+    retrieval: full-read
+    limitation: relays company text
+  - id: hv-32
+    statement: 'Chainalysis own notice read in full (updated Nov 6): Nov 6 entry says KYT and Address Screening restore in phases with validated security controls; the Nov 4 reset email could not be acted on because the login page was offline. The extract shows no entries after Nov 6, so the Nov 7 and Nov 10 returns in the incident notice file rest on the earlier read.'
+    speaker: Chainalysis
+    interest: protect reputation
+    url: https://www.chainalysis.com/blog/security-incident-october-30
+    retrieval: full-read
+    limitation: extract may be a cached version
+  - id: hv-33
+    statement: 'Reactor page: 27+ blockchains, 40 million+ assets, 325M+ swaps, 300+ bridges and DEXs, 1,500+ organizations, cloud, on-premises or FedRAMP-certified, 120+ services specialists, Gartner Peer Insights 4.7 with 139 ratings (compare page said 141).'
+    speaker: Chainalysis
+    interest: sales
+    url: https://www.chainalysis.com/product/reactor/
+    retrieval: full-read
+    limitation: marketing page; rating count differs by 2 between pages
+  - id: hv-34
+    statement: 'KYT page: alerts within seconds, indirect exposure traced back until an identified service is hit, custom groups, custom address lists, behavioral alerts, bulk alert handling with case management, Reactor handoff for enhanced due diligence. A gap about missing alert or case tooling is closed.'
+    speaker: Chainalysis
+    interest: sales
+    url: https://www.chainalysis.com/product/kyt/
+    retrieval: full-read
+    limitation: lists features, not quality
+  - id: hv-35
+    statement: Elliptic product page now names Lens (wallet screening, transaction monitoring, one case queue, logged risk factors for examiners) and claims tracing across all tradable blockchains; the old Navigator address leads here.
+    speaker: Elliptic
+    interest: sales
+    url: https://www.elliptic.co/platform/navigator
+    retrieval: full-read
+    limitation: no chain count, no price
+  - id: hv-36
+    statement: 'Crystal Intelligence home page: 330+ blockchains, 210M+ verified transfers, 118,000+ attributed entities, labels show provenance, claims evidence stands up in court; pricing mapped to workflow, no price published; one national cyber unit case study says 100 percent of exports accepted in court.'
+    speaker: Crystal Intelligence
+    interest: sales
+    url: https://crystalintelligence.com/
+    retrieval: full-read
+    limitation: on-premise claim not seen on this page; court figure is one unit case study
+  - id: hv-37
+    statement: 'Fortune: in United States v. Sterlingov the judge held Chainalysis methods admissible, but some logic was circular, analytics was one piece of evidence among others, a case resting only on analytics could go differently, and another judge could be more skeptical of error rates. The CipherTrace defense expert had her testimony pulled by Mastercard as unverifiable.'
+    speaker: Leo Schwartz
+    Fortune via Yahoo: null
+    interest: independent journalism
+    url: https://finance.yahoo.com/news/crypto-tracing-revolutionizing-crime-fighting-124050120.html
+    retrieval: full-read
+    limitation: dated 2024
+  - id: hv-38
+    statement: Chainalysis claims it is the only analytics provider whose methodology survived a Daubert challenge in US federal court (Judge Moss, 2024) and that others have no public courtroom validation.
+    speaker: Chainalysis
+    interest: sales
+    url: https://www.chainalysis.com/blockchain-data-quality
+    retrieval: search excerpt only
+    limitation: not read in full; Crystal also makes a court claim, so exclusivity is unproven

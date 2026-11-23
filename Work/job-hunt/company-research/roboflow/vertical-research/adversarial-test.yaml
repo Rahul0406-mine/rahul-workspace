@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Top three ranked problems; round one strongest case against, round two a different route. Evidence is thin because company data is private.'
+tests:
+- problem: 1. Developer and community usage may not reach Salesforce as account level pipeline
+  round1: 'Against: the company reaches 80,000 organizations claimed and already runs a sales team with enterprise logos; product analytics and a sales tool probably exist and the new hire scales them.'
+  round2: 'Route: posting and board. Posting asks to own data quality, deduplication, handoffs and attribution, and a RevOps Analyst and Sales Operations Analyst were added in 2026. Roles prove requested work, not failure. No evidence either way on whether usage data is joined.'
+  result: survives narrowed to a conditional mechanism; inferred
+- problem: 2. General models and coding agents may reduce demand for custom training and labeling
+  round1: 'Against: Roboflow runs those models itself (SAM 3, Qwen3-VL, OpenRouter models), sells hosted inference and an agent interface, and says the core business is exploding.'
+  round2: 'Route: company pages. Roboflow adapts, so the risk is to training and labeling revenue specifically, which is unknown as a share. Survives as a mix shift question, not a threat to survival.'
+  result: survives narrowed; inferred
+- problem: 3. Credit pricing may be hard to predict and costly at scale
+  round1: 'Against: published per image rates, a free tier, free self hosted inference and volume discounts; G2 rating 4.7.'
+  round2: 'Route: customer words. Two reviewer excerpts and a count of 24 mentions of expensive on a comparison page; not independently read. Pricing figures also conflict across sources.'
+  result: survives, weakened; observed meters, inferred effect

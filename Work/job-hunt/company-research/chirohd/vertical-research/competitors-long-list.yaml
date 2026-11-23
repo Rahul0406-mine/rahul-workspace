@@ -1,0 +1,17 @@
+checked: '2026-11-19'
+note: All entries are search excerpts from aggregator lists and vendor comparison pages (interested sources). No rival page was read in full. Prices conflict and are not verified.
+competitors:
+- {name: ChiroTouch, offer: 'Chiropractic specific EHR and billing; AI assistant Rheo claims up to 92 percent documentation time saved; from about 159 a month on Software Advice', position: 'most named rival; incumbent', label: excerpt}
+- {name: Jane, offer: 'Cloud all in one practice software for many clinic types; Capterra 4.8, from about 54 a month', position: 'cheaper, horizontal across health professions', label: excerpt}
+- {name: ChiroSpring, offer: 'Cloud chiropractic software, direct Capterra comparison page exists', position: 'direct cloud rival', label: excerpt}
+- {name: Genesis Chiropractic Software, offer: 'Chiropractic EHR', position: 'listed in alternatives', label: excerpt}
+- {name: Platinum System, offer: 'Chiropractic and therapy practice software', position: 'listed in alternatives', label: excerpt}
+- {name: ChiroFusion, offer: 'Chiropractic EHR and billing', position: 'listed in alternatives', label: excerpt}
+- {name: RevolutionEHR, offer: 'Eye care focused electronic health record that appears in lists', position: 'adjacent, ranks high on one list', label: excerpt}
+- {name: Practice Fusion, offer: 'General electronic health record', position: 'adjacent', label: excerpt}
+- {name: DrChrono, offer: 'General cloud electronic health record', position: 'horizontal', label: excerpt}
+- {name: NextGen, offer: 'Large ambulatory electronic health record', position: 'horizontal, enterprise', label: excerpt}
+- {name: Kareo (Tebra), offer: 'General billing and practice software', position: 'horizontal; one excerpt only', label: excerpt}
+- {name: OmniMD, offer: 'Electronic health record with AI receptionist marketing', position: 'general with AI messaging', label: excerpt}
+engagement_layer_rivals: 'Not searched by name. SKED and Spark compete with patient messaging and reactivation tools; those rivals were not researched in this pass.'
+adjacent_threat: General artificial intelligence scribe vendors can sell charting without replacing the whole record. Not searched; inferred.

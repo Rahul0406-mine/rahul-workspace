@@ -1,0 +1,14 @@
+company: True Talent Solutions Partners
+checked: '2026-11-15T15:50:04'
+offer: A recruiting board lists client roles; the underlying employer for this commercial-services role is unnamed.
+buyers: For the advertised work, client founders and growth leaders buying go-to-market services. The ultimate hiring
+  company and its product buyers are not identified.
+facts_and_limits: The Ashby listing places the job under Client Roles. A current public board endpoint returned
+  many roles but no matching title or target identifier in this check. The cached listing remains readable through
+  search. This is not proof of active hiring, and no company product, customers, funding or headcount can be safely
+  attributed to the recruiter.
+funding: unknown in this pass
+revenue: unknown
+identity_limits: Do not research or rank the recruiter as though it were the data and infrastructure employer. Do
+  not infer the client identity from tool names or adjacent jobs. Current board absence is a changed availability
+  signal, not definitive closure proof.

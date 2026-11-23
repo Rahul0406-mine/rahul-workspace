@@ -1,7 +1,7 @@
 <!--
 HANDOFF template, 2026-10-16: five sections.
-Used only when HANDOFF.md is missing or broken: copy to the workspace root as HANDOFF.md, replace every <...>, delete this comment.
-Rules for keeping it current: .claude/commands/wrap-up.md, step 8. Never add a section; never keep session history or chat summaries here (each chat's summary is in its own state.yaml, listed by scripts/records.ps1 recent).
+Used only when .machine/HANDOFF.md is missing or broken: copy to the workspace root as .machine/HANDOFF.md, replace every <...>, delete this comment.
+Rules for keeping it current: .claude/commands/wrap-up.md, step 8. Never add a section; never keep session history or chat summaries here (each chat's summary is in its own state.yaml, listed by .machine/scripts/records.ps1 recent).
 -->
 ---
 created: <date>

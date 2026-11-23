@@ -1,0 +1,55 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: decision-making-unit
+miro_pages: '105'
+source:
+  kind: adapted
+  notion_prompts:
+  - Understanding the Decision Making Unit (DMU) in B2B Sales
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- buyer_and_user_roles
+- customer_stories
+- posting_text
+- product_description
+- pricing_facts
+- channels_and_activity
+- frame_research_output
+- research_output
+research_prompt:
+  role: Sales process researcher studying how [company] customers buy.
+  goal: Find who initiates, uses, approves and pays for [company], and who influences or blocks the purchase, from
+    the company's pages, stories and job posting.
+  inputs:
+  - company
+  - buyer_and_user_roles
+  - customer_stories
+  - posting_text
+  - product_description
+  rules:
+  - 'Roles: decision maker, economic buyer, initiator, end user, influencer, gatekeeper. A role with no source is
+    written as unknown, not filled with a typical title.'
+  - Take roles from customer stories, the company's buyer pages and the wording of its posting; mark which.
+  - If the price needs a sales call, a procurement step or a security review, record the page that says so.
+  - Never name a real person as a buyer; use the role.
+  output_format: 'One row per role: who (role title), what they do in the purchase, source link, claim id, evidence
+    type, or unknown.'
+analysis_prompt:
+  role: B2B sales consultant reading a decision-making unit for one company.
+  goal: From the researched roles, explain how a purchase of [company] probably moves and what each role cares about,
+    labelled inference where no source says it.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - pricing_facts
+  rules:
+  - 'For each known role: priority, pain, likely objection, success measure; each labelled inference unless a source
+    says it.'
+  - Say which role the company's messaging addresses and which it ignores, from [channels_and_activity] and the
+    researched pages.
+  - Flag roles that would be needed for a deal but are unknown.
+  - No outreach advice.
+  output_format: 'A table by role (priority, pain, objection, success measure, evidence type), then two sentences:
+    whom the messaging speaks to, whom it ignores.'

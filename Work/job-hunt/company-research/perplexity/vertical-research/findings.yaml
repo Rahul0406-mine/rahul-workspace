@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+findings:
+- id: pp-f01
+  finding: The role is live, published six days before the check, listed on the company's own board.
+  label: observed
+- id: pp-f02
+  finding: The posting describes a mature software-as-a-service revenue stack (Salesforce, Snowflake, Clay, reverse extract-transform-load, routing tools) being built around a product-led user base. The marketing automation platform is described as "our first", so lifecycle marketing infrastructure is new.
+  label: observed (text), inferred (newness)
+- id: pp-f03
+  finding: A company with very large self-serve adoption and a six person enterprise team in March is now hiring enterprise sellers, enablement and revenue operations in volume. The GTM Engineer is part of that buildout.
+  label: inferred from board and article
+- id: pp-f04
+  finding: Perplexity sells Computer, an agent that connects to Salesforce and Snowflake, and the posting names Computer in the stack. The hire is expected to use the company's own product as a tool, which makes dogfooding proof of work relevant.
+  label: observed (posting), inferred (meaning)
+- id: pp-f05
+  finding: The company is in several legal disputes (Amazon over Comet, publishers over content use). They do not touch this role directly, but they matter for enterprise trust conversations.
+  label: claimed, weak sources
+- id: pp-f06
+  finding: The requirement of 4+ years and 2+ years building enrichment, routing or integration systems is a real gap for Rahul; the posting also says language depth matters less than GTM judgment and that building is done mostly with AI.
+  label: observed
+- id: pp-f07
+  finding: Pay of 175K to 235K is above the accepted band, which signals a senior bar.
+  label: inferred

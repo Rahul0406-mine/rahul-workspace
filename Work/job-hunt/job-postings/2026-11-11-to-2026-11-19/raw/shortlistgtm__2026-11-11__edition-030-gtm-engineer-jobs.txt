@@ -1,0 +1,53 @@
+TITLE: Edition 030: GTM Engineer Jobs
+DATE: 2026-11-11
+URL: https://shortlistgtm.substack.com/p/edition-030-gtm-engineer-jobs
+AUDIENCE: everyone
+
+23 new roles · 2 back on the market · 8 disclose compensation · 9 are remote
+Every net-new GTM engineering role since our  [https://shortlistgtm.substack.com/p/edition-029-gtm-engineer-jobs] last edition  went out on Sunday, curated by hand: four worth a closer look up top, then the complete roundup organized by the work they own.
+Hiring a GTM engineer? The Shortlist is run by  [https://gtmengineersearch.com] GTM Engineer Search . We help companies define the role they actually need and meet a vetted shortlist within 14 days — technical assessments and a 90-day retention guarantee included.
+Every new GTM engineering role, every Wednesday and Sunday — curated by hand. Subscribe free to get the next edition in your inbox.
+GTM engineers now come in pairs
+
+Three companies in this edition run GTM engineering as two roles, and each draws the line in a different place. lemlist splits by the outbound motion each engineer runs, Secfix separates the work in the CRM from the database underneath it, and Orbital splits by level, giving the senior role the build-or-buy call.
+I think this is one of the first signs that GTM engineering is becoming a function. Until recently, most of what we saw was a founding GTM engineer, or a company hiring one GTM engineer with no function around them. Hiring a second, or two at once, takes conviction, either from a GTM engineer already in the role or from having seen the job work elsewhere, and it means deciding what each one specializes in. Add the GTM engineering managers and directors we've started to see, like the two highlighted in  [https://shortlistgtm.substack.com/p/edition-028-gtm-engineer-jobs] Edition 028 , and companies look like they're buying into GTM engineering as a function.
+On to this edition's four highlighted roles, two of them from the pairs above.
+Highlighted roles
+ [https://job-boards.greenhouse.io/intercom/jobs/7749323] GTM Engineer (Applied AI)  @  [https://fin.ai] Fin  · Dublin, Ireland or London, UK · Applied AI agents and GTM systems builder
+Fin's GTM engineers work from data most GTM tools never see, including how Fin performs for each customer, and this engineer keeps owning an agent after it launches. That means tracing the edits reps make to its output, grading it with human and model graders, testing each fix "on replays of past traffic before it ships," and deciding where a rep reviews the agent's work before it acts.
+ [https://jobs.ashbyhq.com/Braintrust/65e834aa-ef60-45de-aed6-bc0fe9066f09] GTM Engineer  @  [https://braintrust.dev] Braintrust  ($80M Series B / Investors: basecase capital, Gallery Ventures) · San Francisco, CA · Agentic GTM systems and data infrastructure builder
+Braintrust sells agent observability, and its GTM engineering team uses that product while building the agents, warehouse models and internal tools that Sales, Marketing and RevOps run on. The posting asks for dbt modeling, agents "that have had real users" and systems built on "shared primitives that can be reused across projects," and the engineer shares what the team learns on X.
+ [https://jobs.ashbyhq.com/lemlist/4780f8ba-41be-42c7-9981-35938d12cc76] GTM engineer, Growth & PLG  @  [https://lemlist.com] lemlist  · Paris, France or Remote — European Union · AI-native outbound and PLG growth operator
+lemlist's existing GTM engineer keeps sales-led outbound and the shared engine of TAM, signals and scoring, and this second hire runs growth and PLG outbound "like a paid channel," pricing every test before launch and aiming for 10+ trials a day. Outbound already went from 11% to 40% of the MRR lemlist signs each month, per the posting, and the role publishes a weekly "how lemlist uses lemlist" breakdown of its own campaigns.
+ [https://jobs.ashbyhq.com/orbital/97cbdfb1-02d7-4e0d-adaf-7ba47287e6fe] AI Ops Engineer (GTM) - Mid Level  @  [https://orbital.tech] Orbital  · $150K–$180K base (New York) · New York, NY · AI-driven GTM systems and workflow builder
+Orbital describes this engineer as "essentially an internal forward deployed engineer" who sits with Sales, Marketing, Customer Success, Product and Finance and reports to the VP of RevOps. At this level the role also makes the build, buy or leave-as-is call with an expected return and sets the standards for evaluating AI outputs, while a sibling early-career posting in New roles carries the core mandate at $100K–$120K.
+New roles
+Pipeline & growth systems
+ [https://www.linkedin.com/jobs/view/4489135566] GTM Engineer  @  [https://roameris.com] Roameris  · $150K–$175K · San Francisco Bay Area · AI-driven outbound and pipeline systems builder
+ [https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf] GTM Engineer (Fresh grad, India)  @  [https://secfix.com] Secfix  ($12M Series A / Investors: Neosfer, Bayern Kapital) · $20K–$32K salary · Remote — India · Junior · GTM data and automation engineer for AI workflows
+ [https://www.linkedin.com/jobs/view/4486654279] GTM Engineer  @  [https://vetnio.com] Vetnio (YC W25)  ($500K Pre-seed / Investors: Y Combinator) · Stockholm, Sweden · Founding outbound automation and AI agents builder
+ [https://www.linkedin.com/jobs/view/4488485149] GTM Engineer  @  [https://canonry.ai] Canonry  · Location not listed · GTM automation and outbound systems builder
+ [https://influentials.homerun.co/ai-gtm-growth-engineer/apply] AI GTM & Growth Engineer Intern  @  [https://influentials.com] Influentials  · Marseille, France · Intern · AI-driven GTM automation and growth engineering intern
+ [https://jobs.ashbyhq.com/reachai/9062a5a8-2d46-4fa8-8739-ed9ed8498d99] Founding GTM Engineer  @  [https://usereach.ai] Reach AI  · Lisbon, Portugal · Founding outbound automation and RevOps builder
+ [https://www.linkedin.com/jobs/view/4487178789] GTM Engineer  @  [https://solvoglobal.com] Solvo Global  · Location not listed · AI-driven GTM automation and revenue systems builder
+ [https://www.linkedin.com/jobs/view/4486205542] GTM Engineer  @  [https://unkapped.ai] UNKAPPED  · Remote — India or US · AI-powered outbound automation and GTM systems builder
+ [https://techdome.keka.com/careers/jobdetails/169450] Growth & GTM Engineer  @  [https://techdome.io] Techdome  · Hyderabad or Indore, India · Paid growth and GTM systems builder
+AI automation & internal tools
+ [https://job-boards.greenhouse.io/komodohealth/jobs/8933245002] Senior Web & GTM Engineer  @  [https://komodohealth.com] Komodo Health  ($200M Venture round / Investors: Dragoneer Investment Group, Coatue) · $166K–$210K base (San Francisco Bay Area and New York City) / $145K–$180K base (All Other US Locations) · Remote — US · Senior · WordPress and AI marketing automation engineer
+ [https://grnh.se/1cvhfcfy3us] Software Engineer - GTM Engineering  @  [https://engine.com] Engine  ($140M Series C / Investors: Permira) · $106K–$125K base · Remote — US · Junior · Early-career AI and GTM automation builder
+ [https://jobs.ashbyhq.com/orbital/c611ac8a-86f8-4962-b4dd-0832bc352c4f] AI Ops Engineer (GTM)  @  [https://orbital.tech] Orbital  · $100K–$120K base (New York) · New York, NY · Junior · AI-driven revenue operations and automation builder
+ [https://jobs.ashbyhq.com/uforce/aaeb3d97-0c99-48ec-b1b5-ef3cdbf63e8f] GTM AI Builder  @  [https://uforce.com] UFORCE  ($50M Seed) · Remote — UK, US or Europe · AI-native GTM workflow and automation builder
+ [https://www.linkedin.com/jobs/view/4486336441] GTM Engineer (6 Month Contract)  @  [https://elmosoftware.com.au] ELMO Software  · Location not listed · Revenue operations automation and AI-agent builder
+ [https://gigarev.com/careers/gtm-engineer/india] GTM Engineer  @  [https://gigarev.com] gigarev  · Bengaluru, India or Dubai, UAE · Marketing operations and AI workflow automation builder
+ [https://job-boards.greenhouse.io/dept/jobs/8356886] GTM Engineer for Future Customer Journey  @  [https://dept.global] DEPT  · London, UK · Agentic AI prototyping engineer for client growth teams
+Revenue architecture, data & leadership
+ [https://jobs.ashbyhq.com/livekit/cbf7c302-9e6a-4f8d-8896-5be61ae908c1] Staff GTM Systems Engineer  @  [https://livekit.com] LiveKit  ($100M Series C / Investors: Index Ventures, Salesforce Ventures) · $216K–$292K base · Remote — US · Staff · Staff GTM systems architect and automation engineer
+ [https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5] Backend Engineer – GTM Engineering (Fresh grad, India)  @  [https://secfix.com] Secfix  ($12M Series A / Investors: Neosfer, Bayern Kapital) · $20K–$32K salary · Remote — India · Junior · Backend GTM systems and AI workflow builder
+ [https://jobs.lever.co/firemon/d894b758-ee93-47f0-bb91-942cf7a3928d] Director, GTM Operations  @  [https://firemon.com] FireMon  (Private equity / Investors: Insight Venture Management) · Remote — US · Director · Strategic GTM systems and funnel optimization leader
+Back on the market
+ [https://jobs.ashbyhq.com/heidihealth.com.au/bdb8d524-9f21-4035-bbf9-79186a31c58b] Head of GTM Operations  @  [https://heidihealth.com] Heidi  ($16.6M Series A / Investors: Blackbird Ventures, Headline) · $250K–$300K base · San Francisco, CA or New York, NY · Global GTM systems and revenue operations leader
+ [https://jobs.ashbyhq.com/heidihealth.com.au/710c20da-c65a-40e3-93b6-4d67ce0f6a9c] GTM Engineer  @  [https://heidihealth.com] Heidi  ($16.6M Series A / Investors: Blackbird Ventures, Headline) · $160K–$180K base · New York, NY · AI-powered outbound and GTM automation builder
+Hiring a GTM engineer? The Shortlist is run by  [https://gtmengineersearch.com] GTM Engineer Search . We help companies define the role they actually need and meet a vetted shortlist within 14 days — technical assessments and a 90-day retention guarantee included.
+Want your open role featured in a future edition? Email joe@gtmengineersearch.com.
+And if this edition was useful, forward it to someone hiring or job-hunting in GTM.
+ [https://shortlistgtm.substack.com/?gtme=gtme-issue:6ff93633-8f60-48e9-9beb-bf6cf047faf5] ​ 

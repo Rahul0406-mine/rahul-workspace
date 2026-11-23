@@ -1,0 +1,28 @@
+company: Perplexity
+company_key: perplexity
+checked: '2026-11-19'
+identity:
+  domain: perplexity.ai
+  vertical: AI answer engine and search, now also an agent platform (Computer) and developer interfaces
+  identity_check: Company blog (perplexity.ai/hub/blog) read live 2026-11-19 and the pricing page read; the Ashby board lists the role under company Perplexity with the same product names (Computer). The home page itself returned only a title through the fetch tool (script rendered). Label observed for blog and pricing, not reached for home page.
+  hq: San Francisco (board address, observed)
+scale:
+- fact: Annualised revenue reported above 750 million dollars by August 2026 (The Information via a trade magazine); Sacra estimates about 1 billion in November 2026
+  label: claimed, press and third party estimates; dates unclear
+  source: s-04, s-05
+- fact: Last closed round confirmed 200 million dollars at 20 billion dollars valuation, September 2025; a round above 30 billion with Nvidia was reported in talks in August 2026, no close found
+  label: claimed, third party; unverified
+  source: s-04, s-05
+- fact: More than 100 million monthly users (Sacra); tens of thousands of enterprise customers (executive quote, March 2026)
+  label: claimed
+  source: s-05, s-06
+- fact: Headcount not found. The Ashby board lists 147 open roles on 2026-11-19
+  label: observed (open roles), unknown (headcount)
+  source: s-01
+enterprise_go_to_market:
+- fact: In March 2026 an executive said the enterprise go-to-market team was six people
+  label: claimed, one article excerpt read in full by fetch summary
+  source: s-06
+- fact: "The board in November 2026 lists many enterprise and revenue roles: enterprise account executives (including Legal and Financial Services verticals, 2026-11-17), enterprise account manager, commercial sales managers, sales enablement operations manager, sales onboarding manager, business development representative, strategic finance lead for go-to-market"
+  label: observed
+  source: s-01

@@ -1,0 +1,20 @@
+company: Amplified People Group
+role_title: Growth / GTM Engineer
+link: https://www.linkedin.com/jobs/view/4484472367
+found_date: '2026-11-01'
+source: The Shortlist (earlier pull)
+location_and_remote: 'London, UK or Remote (from the earlier pull; not re-read). India eligibility unknown.'
+pay: '60,000 to 80,000 pounds salary (from the earlier pull; not re-read)'
+title_check: 'pass under decision 210 if the duties are growth and go-to-market systems building; duties not read'
+posting_status: 'NOT VERIFIED. The LinkedIn link, fetched 2026-11-14, returned a signed-out United States search results page for Product Marketing Engineer, not this posting. No careers page exists on amplifiedgroup.com. The Foundation Partners board (Teamtailor) lists a filter for Foundation Partners GTM Roles and JBM Marketing Roles but no open job under them. Three copies of related listings on jobijoba.co.uk returned HTTP 410 (gone).'
+fit_notes:
+- 'The earlier pull recorded tools Segment and Stripe, which do not fit a people services group; likely noise from a different page. Treat as unreliable.'
+- 'Plausible duties, inferred only: build lead and client data systems for search and people services brands, outbound and automation, because the group says it wants manual work removed'
+red_flags:
+- Posting text could not be read; duties, years asked and requirements unknown
+- Group is small and young (founded 2023), mostly services; engineering has little precedent
+- Pay and remote status come from an unreliable earlier pull
+verdict: needs clarification
+verdict_reason: 'Company is real and growing, in an interesting vertical (recruitment services with an AI and engineering search push). The specific role cannot be confirmed open or described. Do not apply until the posting is read from a working link.'
+tracker_row: amplified-people-group
+checked: '2026-11-14'

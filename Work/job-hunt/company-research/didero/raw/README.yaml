@@ -1,0 +1,6 @@
+checked: "2026-11-14"
+files:
+  ashby-board.json: "Full response of the company's public Ashby posting interface, 22 listed jobs, fetched 2026-11-14 with a plain request. Contains the three GTM Engineer postings with full text."
+not_saved:
+  - "didero.ai home, careers, blog and case-studies pages were read through the fetch tool as summaries; no raw copy kept."
+  - "didero.ai/careers raw page was downloaded to the scratchpad (about 300 thousand characters, an embedded Ashby widget with no job text) and not kept."

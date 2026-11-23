@@ -1,0 +1,19 @@
+checked: '2026-11-19'
+role_title: GTM Engineer - Planning & Intelligence
+team: GTM Planning and BI (observed, board)
+department: Commercial Strategy, Operations & Marketing (observed)
+role_tier: core title (record)
+location: Auckland, New Zealand, 66 Sale Street (observed)
+workplace_type: OnSite, isRemote false, no secondary locations (observed, board 2026-11-19). The posting also says "office first, not office only" and "we flex when needed" (observed).
+open_now: yes (observed). Board flag isListed true on 2026-11-19; published 2026-11-10 per the board (the curated record first saw it 2026-11-15).
+apply_url: https://jobs.ashbyhq.com/halter/400d2518-86ff-4f68-b40e-7bb30cc9da84/application (observed in board data). The application form itself was not reached; the job page is rendered by script and the fetch returned the title only. The posting asks for a cover letter and a CV (observed).
+pay: "not stated; the board hides compensation (shouldDisplayCompensationOnJobPostings false). Benefits listed: salary, employee stock ownership plan, health insurance partner, 1000 dollar development budget, parental leave, unlimited paid annual leave (observed)."
+years_asked: none stated (observed; the posting lists skills, not years)
+required_skills: commercial grounding (recurring revenue, pricing, margins, quotas, incentives, forecasting); strong SQL; experience building with AI (apps, agents, automations shipped to real users); product mindset; stakeholder skills; precision
+bonus: sales commissions, revenue planning, territory design, headcount and capacity modelling; Python or JavaScript; Salesforce, NetSuite, Linear; GitHub and deployment pipelines; agri-tech or selling to farmers
+duties: revenue planning tools; run and analyse sales commissions; pricing tools, return-on-investment calculators, deal workflows with the Revenue Operations Enablement team; AI tools giving commercial leaders answers from trusted data; documentation and training
+reports_to: not stated
+visa_or_relocation: "The careers page mentions sponsoring work visas and relocation assistance in general (observed, s-09); nothing role specific. India eligibility: unknown."
+nature_of_role: Internal commercial planning and finance tooling, not lead generation or outbound. Closer to Revenue Operations, sales finance and business intelligence than to classic outbound GTM engineering (inferred).
+location_note: On site Auckland does not reject the role; it is a fact to weigh.
+applications: deferred; nothing drafted.

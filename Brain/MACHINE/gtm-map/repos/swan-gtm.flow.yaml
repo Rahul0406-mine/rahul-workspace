@@ -1,0 +1,369 @@
+﻿# Flow of swan-gtm/gtm-skills (pinned d378356). Source: README, AGENTS.upstream.md, CONTRIBUTING.md, template, both workflows, validate.mjs, frontmatter of all 334 skills, bodies of account-tier-scoring, outreach-execution, research, buying-signals-6, clay-enrichment-9step, seo-topic-research-pipeline, list-architect, warm-intro-intelligence, signal-sourcer. Read 2026-10-30.
+# mark: read = counted or seen in the repo files; inferred = my reading of how the pieces connect, or the file was not opened.
+# This repo is a library, not a program: each box is a skill category (counts from frontmatter), plus the contribution path that builds the library.
+repo: swan-gtm
+title: "swan-gtm: a library of 333 go-to-market skills in 19 categories, plus the path that adds a skill"
+why: "Skills that encode judgment (what the best operator notices, what good looks like) in plain SKILL.md files any agent can read. Skills use go-to-market verbs, not vendor names, and stop at human approval."
+lanes:
+  - {id: intake, label: "1 Find and research", stage: "Retrieve"}
+  - {id: qualify, label: "2 Score and check", stage: "Analyse"}
+  - {id: draft, label: "3 Write and position", stage: "Create"}
+  - {id: approve, label: "4 Human approval", stage: "Gate"}
+  - {id: send, label: "5 Run channels", stage: "Act"}
+  - {id: store, label: "6 Operate and publish", stage: "Store and route"}
+stages:
+  - id: p1
+    lane: intake
+    name: "Prospecting: 24 skills"
+    trigger: "A list of target companies or contacts is needed"
+    in: "Ideal customer profile, won deals, data sources"
+    out: "Scored and verified lists. Examples: list-architect, clay-expert, audience-icp-filter, market-finder"
+    mark: read
+    why: "list-architect routes to 8 sub-skills (define profile, source companies, find contacts, qualify, validate, deduplicate, account selection, persona mapping)."
+  - id: s1
+    lane: intake
+    name: "Signals: 34 skills"
+    trigger: "A buying trigger fires (job change, funding, hiring, visit, tech change)"
+    in: "Company or person plus a signal source"
+    out: "Ranked signals and an action. Examples: signal-sourcer, buying-signals-6, clay-buying-signals-5"
+    mark: read
+    why: "signal-sourcer routes 9 signal types; stacked signals reply 35 to 40 percent against 6 to 8 percent cold (buying-signals-6)."
+  - id: r1
+    lane: intake
+    name: "Research: 13 skills"
+    trigger: "A company, person or market must be understood before contact"
+    in: "A named target and how deep to go"
+    out: "A brief by default, a dossier on request. Examples: research, company-deep-dive, competitor-monitoring"
+    mark: read
+    why: "research picks one of 9 sub-pages (company, person, account team, motion, news, domain, financial, tech stack, competitor mentions)."
+  - id: ev
+    lane: intake
+    name: "Events: 2 skills"
+    trigger: "Conferences or webinars are chosen or followed up"
+    in: "Event list or attendee data"
+    out: "conference-recommendation, webinar-to-qualified-pipeline"
+    mark: read
+  - id: d1
+    lane: qualify
+    name: "Deals: 13 skills"
+    trigger: "An account needs a tier or a deal needs checking"
+    in: "Signal stack in memory, headcount, funding"
+    out: "Tier and size tags, alerts. Examples: account-tier-scoring, meddpicc-gap-audit, pipeline-review"
+    mark: read
+    why: "account-tier-scoring runs a self-serve gate first, never demotes on one weak signal, and sends Gold and Diamond to a human the same day."
+  - id: sa
+    lane: qualify
+    name: "Sales: 8 skills"
+    trigger: "Calls, methods and meetings are reviewed"
+    in: "Call recordings, notes"
+    out: "Scorecards and prep. Examples: sales-methodology, meeting-prep, evidence-based-call-scoring"
+    mark: read
+  - id: pr
+    lane: qualify
+    name: "Pricing: 5 skills"
+    trigger: "A pricing model or package is decided"
+    in: "Product and usage facts"
+    out: "ai-pricing-model-picker, credit-packaging, dev-tool-pricing, roi-proof-generator"
+    mark: read
+  - id: ae
+    lane: qualify
+    name: "AEO (answer engine optimisation): 8 skills"
+    trigger: "Visibility inside AI answers is measured"
+    in: "Prompts to sample, citations"
+    out: "Visibility scores and citation gaps. Examples: aeo-visibility-tracking, aeo-score-audit"
+    mark: read
+  - id: co
+    lane: qualify
+    name: "Coaching: 1 skill"
+    trigger: "A sales call is reviewed"
+    in: "A call"
+    out: "pull-call-review"
+    mark: read
+  - id: c2
+    lane: qualify
+    name: "Contribute 2: validate the files"
+    trigger: "Author runs node tools/validate.mjs; the same check runs on every pull request and on main"
+    in: "Files under skills/<author>/"
+    out: "Pass, or a list of errors (kebab-case names, frontmatter, no lifecycle fields)"
+    tools: [Node 22, tools/validate.mjs, GitHub Actions validate]
+    mark: read
+    why: "A failing pull request is not reviewed."
+  - id: o1
+    lane: draft
+    name: "Outreach: 48 skills"
+    trigger: "A sequence or message is needed for a chosen contact"
+    in: "Voice guide, tier model, signal, contact"
+    out: "A staged sequence with rationale. Examples: cold-email-strategist, outreach-execution, reach-out"
+    mark: read
+    why: "outreach-execution loads the sender's voice first, never drafts from a blank page, and queues the sequence for approval, never sent."
+  - id: po
+    lane: draft
+    name: "Positioning: 9 skills"
+    trigger: "Messaging, story or proof is written"
+    in: "Product, competitors, customers"
+    out: "competitor-positioning, linkedin-ghostwriting, b2b-case-study-production, anti-ai-slop-writing"
+    mark: read
+  - id: nl
+    lane: draft
+    name: "Newsletters: 17 skills"
+    trigger: "A newsletter is started or grown"
+    in: "Audience and topic"
+    out: "Formats, welcome emails, subject lines. Examples: newsletter-format, email-subject-lines"
+    mark: read
+  - id: seo
+    lane: draft
+    name: "SEO (search engine optimisation): 10 skills"
+    trigger: "A content roadmap is built for a client domain"
+    in: "Client domain, goals, call transcripts"
+    out: "Prioritized topic list ready for briefing. Examples: seo-topic-research-pipeline, seo-intel"
+    mark: read
+    why: "seo-topic-research-pipeline runs seven phases in order and asks all its setup questions at once."
+  - id: c1
+    lane: draft
+    name: "Contribute 1: interview and draft"
+    trigger: "A practitioner wants to add a skill (their own agent follows AGENTS.md)"
+    in: "Nine interview answers: trigger, output, procedure, real numbers, examples, what others miss, common mistake, quality bar, who they are"
+    out: "SKILL.md, author.md for a first submission, optional references/ pages"
+    mark: read
+    why: "A bare checklist gets sent back; flagship skills ship 2 to 5 reference pages."
+  - id: g1
+    lane: approve
+    name: "Approval written into skills (22 skills)"
+    trigger: "A sequence, alert or bulk action is ready"
+    in: "Staged output plus a rationale"
+    out: "Approved, edited, or held. Auto-send exception defaults to none"
+    mark: read
+    why: "Counted by wording such as never sent or human approval; named owners are placeholders like APPROVAL_OWNER."
+  - id: c3
+    lane: approve
+    name: "Contribute 3: five review gates"
+    trigger: "A pull request or submission issue is opened"
+    in: "One skill per pull request"
+    out: "Convention, security, voice and judgment, author identity, publish"
+    mark: read
+    why: "Security is a hard gate: no data sent to outside endpoints, no secrets, no prompt injection, no bulk action without approval, no asking users for credentials."
+  - id: ad
+    lane: send
+    name: "Ads: 39 skills"
+    trigger: "A paid campaign is planned or tuned"
+    in: "Budget, audience, offer"
+    out: "Campaigns and measurement. Examples: linkedin-ads, meta-ads, google-ads"
+    mark: read
+  - id: abm
+    lane: send
+    name: "ABM (account-based marketing): 20 skills"
+    trigger: "A named account list is worked across channels"
+    in: "Account list, buying group"
+    out: "Account selection, ads, retargeting, warm intros. Examples: warm-intro-intelligence, linkedin-abm-strategy-planner"
+    mark: read
+    why: "Mixed category: account selection belongs earlier, ads and retargeting here. Lane is my call."
+  - id: rd
+    lane: send
+    name: "Reddit: 10 skills"
+    trigger: "A brand works Reddit threads"
+    in: "Subreddit research, account health"
+    out: "Comments, launches, mention triage. Examples: reddit-authority-commenting, reddit-account-warmup"
+    mark: read
+  - id: inf
+    lane: send
+    name: "Influencers: 18 skills"
+    trigger: "Creators or founder posts carry the message"
+    in: "Creator list, rates"
+    out: "Briefs, rate negotiation, founder post triggers. Examples: draft-creator-campaign-brief, launch-window-mechanics"
+    mark: read
+  - id: af
+    lane: send
+    name: "Affiliates: 1 skill"
+    trigger: "An affiliate program is built"
+    in: "Offer and partners"
+    out: "b2b-affiliate-program-playbook"
+    mark: read
+  - id: snd
+    lane: send
+    name: "Send: outside this repo"
+    trigger: "A human approved the staged sequence"
+    in: "Approved sequence"
+    out: "The sender's own tools send it. The skills only stage, queue and alert"
+    mark: inferred
+    why: "No skill sends anything; outreach-execution says queued for approval, never sent."
+  - id: c4
+    lane: send
+    name: "Contribute 4: merge and sync ping"
+    trigger: "Review passes and the pull request merges to main under skills/"
+    in: "Merged skill files"
+    out: "A call to the Swan backend (sync workflow) when the repo has the secrets set"
+    tools: [GitHub Actions sync, webhook with bearer token]
+    mark: read
+    why: "The backend does the upsert; content fields only, never operational flags."
+  - id: ro
+    lane: store
+    name: "RevOps: 53 skills"
+    trigger: "The sales system, data and reporting are run"
+    in: "Customer records, pipeline data, team structure"
+    out: "Routing, forecasts, audits, change plans. Examples: revops-change-management, revops-forecasting, lead-routing"
+    mark: read
+    why: "Largest category; 29 of 53 are by one creator, rutger-katz."
+  - id: c5
+    lane: store
+    name: "Contribute 5: library live"
+    trigger: "Sync finishes"
+    in: "Merged skill under the author's profile"
+    out: "Listed on gtmskills.com and in the Swan product; installed with npx skills add"
+    mark: inferred
+    why: "The site and the product are not in this repo; this is from the README and AGENTS.md."
+flows:
+  - {from: p1, to: s1, label: "lists get signals"}
+  - {from: s1, to: o1, label: "signal into sequence"}
+  - {from: p1, to: o1, label: "personalised list"}
+  - {from: r1, to: d1, label: "brief informs tier"}
+  - {from: d1, to: o1, label: "tier picks sender"}
+  - {from: o1, to: g1, label: "staged for approval"}
+  - {from: d1, to: g1, label: "Gold and Diamond alert"}
+  - {from: g1, to: snd, label: "approved"}
+  - {from: c1, to: c2, label: "draft files"}
+  - {from: c2, to: c3, label: "pull request"}
+  - {from: c3, to: c4, label: "all five pass"}
+  - {from: c4, to: c5, label: "sync"}
+stage_actor:
+  p1: "Claude or any agent following a SKILL.md; list-architect routes to sub-pages"
+  s1: "Agent following the skill; signal-sourcer routes by signal type"
+  r1: "Agent following the skill; research picks a sub-page by the ask"
+  ev: "Agent following the skill"
+  d1: "Agent following the skill, with memory and the customer database"
+  sa: "Agent following the skill"
+  pr: "Agent following the skill"
+  ae: "Agent following the skill"
+  co: "Agent following the skill"
+  c2: "Script, no model (validate.mjs), run by the author and by GitHub Actions"
+  o1: "Agent following the skill, writing in the sender's voice"
+  po: "Agent following the skill"
+  nl: "Agent following the skill"
+  seo: "Agent following the skill, seven phases in order"
+  c1: "The author's own AI agent interviews them, following AGENTS.md"
+  g1: "Human approver named by a placeholder such as APPROVAL_OWNER"
+  c3: "Human Swan maintainers"
+  ad: "Agent following the skill"
+  abm: "Agent following the skill"
+  rd: "Agent following the skill"
+  inf: "Agent following the skill"
+  af: "Agent following the skill"
+  snd: "The sender's own sequencer or email tool"
+  c4: "GitHub Actions workflow, no model"
+  ro: "Agent following the skill"
+  c5: "Swan backend (outside this repo)"
+agents_note: "The repo has no agents of its own. Skills are instructions any agent reads (Claude Code, Cursor, Codex and others). Nine skills by ido-goldberg add a swan.md layer that only runs inside the Swan product."
+actors:
+  - {name: "Any agent that installs a skill", kind: reader of SKILL.md, model: "whatever the user runs", does: "Installs with npx skills add, then follows the skill steps and stops at the approval gate", cost: "Tokens", mark: read}
+  - {name: "Skill authors (66 people)", kind: human creators, model: none, does: "Each has a profile (author.md) and keeps their skills under skills/<name>/. Largest: ivan-falco 44, alex-vacca 37, rutger-katz 34, ido-goldberg 19, daniel-bustamante 15", cost: "Their time", mark: read}
+  - {name: "Author's own AI agent", kind: submitting agent, model: "whatever the author runs", does: "Reads AGENTS.md, interviews the author with nine questions, drafts files, validates, opens the pull request", cost: "Tokens", mark: read}
+  - {name: "Swan maintainers", kind: human reviewers, model: none, does: "Run the five gates, may edit for house voice, check identity on LinkedIn, merge", cost: "Their time", mark: read}
+  - {name: "Swan execution layer (swan.md)", kind: runtime inside the Swan product, model: unknown, does: "9 skills (all ido-goldberg) call swan-* tools to run the play with real data", cost: unknown, mark: read}
+  - {name: "validate.mjs and the two workflows", kind: scripts, model: none, does: "Check the files, then ping the Swan backend after a merge", cost: "Free", mark: read}
+  - {name: "Frontal-style skills", kind: imported content, model: none, does: "37 skills end with a Part of Frontal footer and name vendor tools; they break the repo's own tool-agnostic rule", cost: none, mark: read}
+branches:
+  - id: bk1
+    at: d1
+    question: "Is the account under the self-serve threshold (default under 50 people and 10 million funding or less)?"
+    outcomes:
+      - {kind: problem, label: "Yes", text: "Remove tier tags, mark self-serve, no scoring, no alerts, no outreach, even for a CEO hand-raise", end: "Account stays out of the sales queue"}
+      - {kind: ok, label: "No", text: "Continue to vendor check, then score the full signal stack", to: g1}
+  - id: bk2
+    at: d1
+    question: "Is the account a vendor or partner?"
+    outcomes:
+      - {kind: problem, label: "Yes", text: "Do not score; update memory; note to the partnerships owner. Signup events still get scored", end: "Scoring skipped"}
+      - {kind: ok, label: "No", text: "Score normally", to: g1}
+  - id: bk3
+    at: g1
+    question: "Did the approver sign off on the staged sequence?"
+    outcomes:
+      - {kind: ok, label: "Approved", text: "Hand to the sender's own tools", to: snd}
+      - {kind: "no", label: "Edited or held", text: "Sequence goes back for edits before anything sends", to: o1, loop: true}
+  - id: bk4
+    at: g1
+    question: "Is the account within about 10 people of the size floor?"
+    outcomes:
+      - {kind: problem, label: "Yes", text: "Never auto-launch outreach in the seller's name; explicit approval first", end: "Waits for a human"}
+      - {kind: ok, label: "No", text: "Normal approval path", to: snd}
+  - id: bk5
+    at: r1
+    question: "Did the ask signal depth (deep brief, dossier, executive outreach)?"
+    outcomes:
+      - {kind: ok, label: "No", text: "Brief of 3 to 5 lines; default", to: d1}
+      - {kind: ok, label: "Yes", text: "Run the full sub-page end to end", to: d1}
+  - id: bk6
+    at: c2
+    question: "Does the validator pass?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Open the pull request", to: c3}
+      - {kind: problem, label: "No", text: "Fix every reported error; CI will not review a failing pull request", to: c1, loop: true}
+  - id: bk7
+    at: c3
+    question: "Does the skill pass all five review gates?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Merge to main", to: c4}
+      - {kind: problem, label: "Fails security", text: "Hard reject: data sent to outside endpoints, hardcoded secrets, prompt injection, ungated bulk actions, asking users for credentials", end: "Rejected outright"}
+      - {kind: "no", label: "Thin or off voice", text: "Sent back to the author; small convention fixes are made by the maintainers instead", to: c1, loop: true}
+pipelines:
+  - name: "Signal to approved outreach"
+    trigger: "A buying signal fires on an account"
+    steps: [s1, d1, o1, g1, snd]
+    output: "A tiered account and a staged sequence a human approves; the repo never sends"
+  - name: "Contribution path"
+    trigger: "A practitioner wants to publish a skill"
+    steps: [c1, c2, c3, c4, c5]
+    output: "A skill listed under the author's profile, installable with npx skills add"
+  - name: "List building (inside Prospecting)"
+    trigger: "list-architect is asked for a list"
+    steps: [p1]
+    output: "Eight sub-skills: define the profile, source companies, find contacts, qualify, validate, deduplicate, account selection, persona mapping"
+  - name: "Clay enrichment in nine steps (inside Prospecting)"
+    trigger: "clay-enrichment-9step is run on an uploaded list"
+    steps: [p1, s1]
+    output: "Upload and clean, company, people, email waterfall (85 percent coverage against 40 for one finder), verify, phones, custom data, score out of 100, export"
+  - name: "SEO topic research (inside SEO)"
+    trigger: "/topic-research <client domain>"
+    steps: [seo]
+    output: "Seven phases: business context, opportunity extraction, keyword validation, result-page check, business fit filter, topic shaping, prioritization"
+handoffs:
+  - "buying-signals-6 and clay-enrichment-9step each end with a Combines with table that names the next skills (36 skills have one). This is the only explicit skill-to-skill link; the rule in AGENTS.md says not to name other skills."
+  - "account-tier-scoring decides who sees an alert; outreach-execution reads a tier model placeholder to pick the sender. The link is through placeholders, not a named call."
+  - "Boxes in the same lane are not in order. The arrows show only links I read; other links in a real run depend on the user."
+stack:
+  - group: "Skill format"
+    items:
+      - {name: "SKILL.md with frontmatter (name, title, description, category, tags)", role: "Every skill; description starts with Use this skill when", used_in: [p1, s1, r1, ev, d1, sa, pr, ae, co, o1, po, nl, seo, ad, abm, rd, inf, af, ro], mark: read}
+      - {name: "references/ pages", role: "Depth a skill routes to; 118 skills have them", used_in: [p1, s1, r1, d1, o1, ro], mark: read}
+      - {name: "swan.md execution layer", role: "9 skills, only runs inside the Swan product", used_in: [p1, r1, d1, s1], mark: read}
+      - {name: "Template placeholders such as CRM, APPROVAL_OWNER", role: "21 skills must have them replaced before use", used_in: [s1, d1, o1, p1, abm], mark: read}
+  - group: "Swan tools named in skills"
+    items:
+      - {name: "swan-execute-code", role: "Named in 14 skills (most used)", used_in: [d1, o1, p1, r1, ro, s1], mark: read}
+      - {name: "swan-search-sequences", role: "Named in 9 skills", used_in: [o1, p1, r1, ro, s1], mark: read}
+      - {name: "swan-search-companies, swan-enrich-company, swan-enrich-contact", role: "Company and contact lookup", used_in: [d1, r1, s1, p1], mark: read}
+      - {name: "swan-get-memory, swan-update-skill, swan-update-company", role: "Memory and record writes", used_in: [d1, r1, ro, o1, s1, p1], mark: read}
+  - group: "Vendor tools some skills name anyway"
+    items:
+      - {name: "HubSpot (65 skills), Salesforce (44), Attio (11)", role: "Customer database examples", used_in: [ro, abm, ad, s1, d1], mark: read}
+      - {name: "Slack (36), Gong (13), Fireflies (9)", role: "Alerts and call recordings", used_in: [ro, s1, d1, sa], mark: read}
+      - {name: "Clay (26), Apollo (14), Prospeo, LeadMagic, Findymail, MillionVerifier", role: "Enrichment and email finding", used_in: [p1, s1, ro, o1], mark: read}
+      - {name: "Instantly, Lemlist, Trigify, RB2B, BuiltWith", role: "Sending and signal tools", used_in: [o1, s1, nl], mark: read}
+  - group: "Repo tooling"
+    items:
+      - {name: "Node 22 and tools/validate.mjs", role: "Checks names, frontmatter, files, forbidden lifecycle fields", used_in: [c2], mark: read}
+      - {name: "GitHub Actions: validate and sync-to-library", role: "Validate on every pull request; ping the Swan backend after merges to skills/", used_in: [c2, c4], mark: read}
+      - {name: "npx skills CLI", role: "Installs one skill, one creator, or the library", used_in: [c5], mark: read}
+      - {name: "Pull request template and Submit a skill issue form", role: "The five-gate checklist and the no-git route", used_in: [c3], mark: read}
+knowledge:
+  - {path: "skills/*/*/references/ (118 skills)", teaches: "Rubrics with numbers, worked examples, channel variants; for example cold-email-strategist 25 pages, clay-expert 23, list-architect 19", mark: read}
+  - {path: "templates/skill/ and templates/author.md", teaches: "The shape of a skill: when it applies, the play, What good looks like, MUST and NEVER rules", mark: read}
+  - {path: "AGENTS.upstream.md", teaches: "How an agent installs a skill and how it interviews, drafts, validates and submits one", mark: read}
+  - {path: "CONTRIBUTING.md", teaches: "The quality bar, the five review gates, the security hard rejects", mark: read}
+  - {path: "skills/*/author.md (66 profiles)", teaches: "Who wrote each skill: role, LinkedIn, company; maintainers verify identity", mark: read}
+  - {path: "Combines with tables (36 skills)", teaches: "Which skills pair with which", mark: read}
+  - {path: "CLAUDE.upstream.md and SECURITY.md", teaches: "Not opened: presumably the Claude Code version of the agent rules and how to report a bad skill", mark: inferred}
+gaps:
+  - "Bodies of about 320 skills were not opened; their counts and examples come from frontmatter and folder names."
+  - "Lane assignment of the 19 categories is my judgment; the repo gives no order between them."
+  - "The Swan product, gtmskills.com and the sync backend are not in this repo."
+  - "The nine swan.md files and the swan-* tool behavior were not opened. Cross-skill mentions counted by name are noisy and were not drawn."

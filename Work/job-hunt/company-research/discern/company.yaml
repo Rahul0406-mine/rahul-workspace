@@ -1,0 +1,35 @@
+company: Discern
+domain: discern.com
+checked: '2026-11-14'
+vertical: Registered agent services, state filing automation and legal entity management software for companies with many legal entities (compliance technology, legal technology)
+facts:
+- id: dc-01
+  fact: 'Sells registered agent service with digital service of process, automated annual reports and Secretary of State filings, formations, foreign registrations, Delaware franchise tax filing, payments and invoicing, and an entity management system of record included at no extra cost. Tagline: Modern Registered Agent.'
+  label: observed, homepage and what-is page 2026-11-14
+- id: dc-02
+  fact: 'Targets financial services, healthcare, fund of funds, private equity and portfolio companies, technology companies and venture capital; named customers: Renofi, IA Ventures, Ironclad, Bluestone, Moxie, Accolade Partners, White Wolf, Vestwell'
+  label: claimed, homepage and press release
+- id: dc-03
+  fact: 'Funding: Series A of 10 million dollars announced 2026-07-29 (another source says July 30), led by Walkabout Ventures and Bungalow Capital; the press release copy says total funding is 17.5 million dollars. The 18 million dollars in the posting record is therefore total funding rounded, not the round size.'
+  label: claimed, press release copy; conflict with the posting record
+- id: dc-04
+  fact: 'Founder conflict: the press release copy names Raj Patel as co-founder and chief executive; another funding site names Helen Lin as founder and chief executive and Simon Moschou as co-founder. Not resolved.'
+  label: conflict
+- id: dc-05
+  fact: 'Scale claims: more than 800 clients (press release, 2026-07-29); 250 or more entities in one dashboard (comparison page); filing time reduced 96 percent (homepage) or more than 90 percent (press release); Accolade case study titled 80 percent less filing time. No method given.'
+  label: claimed
+- id: dc-06
+  fact: 'Pricing page: 350 dollars per state registration per year covering registered agent, annual report filing, status monitoring, franchise tax alerting, Delaware franchise tax filing, unlimited users, automated payments; formations and foreign registrations 99 dollars plus state fees; good standing certificates 50; other filings 149; professional entity formations 249; Enterprise custom for 50 or more entities'
+  label: observed
+- id: dc-07
+  fact: 'Security: reports SOC 2 Type 2, role based controls, single sign on and audit logging'
+  label: claimed, press release copy
+- id: dc-08
+  fact: 'Headquarters: New York per the posting record; a funding article says Dover based; the board lists a Sacramento corporate specialist. Headcount 39 in the posting record, not verified.'
+  label: conflict, unverified
+- id: dc-09
+  fact: 'Open roles on 2026-11-14: four: Software Engineer (Full Stack, remote, 2026-07-08), Corporate Specialist (Sacramento, 2026-08-07), Director of Event Marketing (Growth, remote, 2026-10-02), GTM Engineer (Growth, remote, 2026-11-04)'
+  label: observed, Ashby feed
+- id: dc-10
+  fact: 'Founded 2022 per one database; pre-seed from Walkabout Ventures in 2024 per an investor listing; one database dates the Series A August 2025. Dates unreliable.'
+  label: conflict

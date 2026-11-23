@@ -1,0 +1,30 @@
+checked: '2026-11-19'
+review_status: first pass, no independent review
+channels:
+- channel: Company blog
+  finding: 26 articles claimed, 9 listed, dated 2026-11-02 to 2026-11-18, categories AI transformation,
+    GTM engineering, demand gen, RevOps. Several are rival list articles ("5 Firms Worth Shortlisting",
+    "Best Account Based Marketing Agencies") built for search and answer engines.
+  label: observed
+  grade: high volume, evidence light
+- channel: Resources
+  finding: Pages exist for originals, workflows, tools and skills; anonymised workflow maps instead of
+    case studies.
+  label: observed
+  grade: useful lead magnets, not proof
+- channel: Press
+  finding: Paid wire releases syndicated to Indian and wire sites on 2026-10-12; site shows Indian press
+    logos.
+  label: observed
+  grade: reach, no independent coverage
+- channel: LinkedIn, X, YouTube
+  finding: Profiles exist (linkedin company unkapped-ai, x getUnkapped, youtube getUnkapped); content
+    not read.
+  label: not reached
+  grade: unknown
+content_gaps:
+- No client case studies or named results
+- No posts by named engineers showing builds
+- No pricing content
+opportunity_for_rahul: A public Clay and n8n build with documented workflow and honest limits, in the
+  same language as their workflow maps, would speak to this audience. Hypothetical, drafts only.

@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+findings:
+- {id: rf-01, finding: 'The vertical in the brief is wrong: this is wealth technology, a regulated financial software market where buyers are registered investment advisers. GTM here sells to a narrow, trust driven buyer.', claims: 'rc-01', label: observed}
+- {id: rf-02, finding: 'The company is in a reset: standalone since the Carlyle deal, new Atlanta headquarters, a Chief Revenue Officer in public view, and an entry level GTM Engineer reporting into a RevOps Manager. This reads as a go-to-market function being built or rebuilt in Atlanta.', claims: 'rc-03 rc-05 rc-07', label: inferred}
+- {id: rf-03, finding: 'The market is consolidating toward bundles. An independent analysis doubts standalone rebalancers will last and says advisers resist asset manager owned tools. RedBlack pushes managed services and portfolio accounting, which looks like a move to widen beyond rebalancing.', claims: 'rc-06 rc-11 rc-12', label: inferred}
+- {id: rf-04, finding: 'The role is a true automation role by tools and duties (workflows, enrichment, routing, CRM hygiene) at junior level; it lacks proof of work asks and pay.', claims: 'rc-07', label: observed}
+- {id: rf-05, finding: 'Public trust signals are thin: two customer quotes, award finalist status, assets figures that differ by source.', claims: 'rc-04 rc-10', label: observed}
+- {id: rf-06, finding: 'The curated record carried a wrong domain; any automatic enrichment keyed on redblack.com would mis-describe the company.', claims: 'rc-02', label: observed}

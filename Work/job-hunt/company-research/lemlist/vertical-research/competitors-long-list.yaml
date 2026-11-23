@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+note: 'Positioning from vendor pages and search excerpts; none independently tested. Pricing figures conflict by source and date.'
+competitors:
+- {name: Instantly, type: cold email at volume, note: 'rival claims stronger deliverability and agency scale; from about 30 dollars a month per one vendor table', evidence: rival claim}
+- {name: Smartlead, type: cold email at volume, note: 'same positioning as Instantly for high volume sending', evidence: rival claim}
+- {name: Apollo.io, type: data plus sequences, note: 'G2 lists as best overall lemlist alternative; also a lemlist data source', evidence: observed in excerpt}
+- {name: Outreach, type: enterprise sales engagement, note: 'strong CRM integration; target 50 to 2,000 reps; one comparison flags poor fit for cold outreach', evidence: rival claim}
+- {name: Salesloft, type: enterprise sales engagement, note: 'enterprise tier', evidence: excerpt}
+- {name: Reply.io, type: multichannel sequences, note: 'per user pricing adds up; LinkedIn needs setup', evidence: rival claim}
+- {name: Woodpecker, type: cold email, note: 'writes lemlist review pages', evidence: excerpt}
+- {name: La Growth Machine, type: LinkedIn plus email, note: 'Paris based, writes lemlist review', evidence: excerpt}
+- {name: Salesforge, type: AI cold email, note: 'writes lemlist alternatives and review pages', evidence: excerpt}
+- {name: Saleshandy, type: cold email, note: 'tested lemlist 14 days and published review', evidence: excerpt}
+- {name: Snov.io, type: data plus outreach, note: 'lemlist review author', evidence: excerpt}
+- {name: Emelia, type: cold email and LinkedIn, note: 'lemlist review author', evidence: excerpt}
+- {name: Enginy, type: AI prospecting, note: 'markets itself as a lemlist MCP alternative', evidence: rival claim}
+- {name: Gojiberry, type: signal based outbound, note: 'lemlist alternatives page', evidence: excerpt}
+- {name: Clay, type: data enrichment and list building, note: 'neighbour not rival; the posting names Clay as a required skill; lemlist builds its own enrichment and agents, so partly competes', evidence: observed in posting}
+- {name: HubSpot sequences, type: CRM bundled, note: 'free alternative inside CRM for small teams', evidence: inferred}

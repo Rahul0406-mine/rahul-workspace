@@ -1,0 +1,21 @@
+checked: '2026-11-14'
+ranking_rule: size plus impact; ties to impact then size; evidence label never changes rank (decision 237). Scores are stakes if material, not demonstrated loss.
+problems:
+- {rank: '1', problem: 'A standalone rebalancing and trading vendor may lose share to bundled all in one adviser platforms', size: '5', impact: '5', label: 'third party opinion, inferred effect', claims: 'rc-06 rc-11 rc-12', disproof: 'Wins and retention data show growth; managed services and accounting already offset the bundling pressure'}
+- {rank: '2', problem: 'A rebuilt United States go to market team may lack reliable lead routing, enrichment and CRM data foundations', size: '4', impact: '4', label: inferred from posting, claims: 'rc-03 rc-07', disproof: 'Existing RevOps Manager already runs clean systems; role is just added capacity'}
+- {rank: '3', problem: 'Adviser buyers decide on trust and peer proof, but public proof is two quotes and one case study', size: '3', impact: '4', label: observed, claims: 'rc-10', disproof: 'Proof is gated behind sales conversations'}
+- {rank: '4', problem: 'Managed services plus software is a two part offer that may be hard to explain and route in sales', size: '3', impact: '3', label: inferred, claims: 'rc-01', disproof: 'Sales team already segments the two'}
+- {rank: '5', problem: 'Assets and scale figures differ across sources (825 billion, 900 billion, 1 trillion) and the posting record domain was wrong', size: '2', impact: '3', label: observed conflicts, claims: 'rc-02 rc-04', disproof: 'Dated updates only'}
+- {rank: '6', problem: 'Independence concern from asset manager ownership history', size: '3', impact: '2', label: third party, mostly historical, claims: 'rc-05 rc-06', disproof: 'Standalone since the Carlyle deal'}
+builds:
+- problem_rank: '2'
+  name: Lead routing and enrichment workflow on synthetic adviser data
+  what_it_is: 'A public demonstration of inbound lead intake, enrichment from public firm registries, scoring and routing into a HubSpot sandbox, with documentation of logic.'
+  decision: 'Which firms to route to which owner and why'
+  access: 'Public registries plus synthetic data; no company access needed'
+  hard: 'Matching firm records to public registration data; scoring without wins to learn from'
+  stop_condition: 'Company stack unknown; do not claim it fits their tools'
+- problem_rank: '3'
+  name: Adviser firm proof map from public sources
+  what_it_is: 'A sourced list of public adviser firm references to RedBlack, for outreach planning only. Draft only.'
+  stop_condition: 'Too few public references'

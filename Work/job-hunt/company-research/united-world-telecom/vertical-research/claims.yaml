@@ -1,0 +1,50 @@
+checked: "2026-11-19"
+claims:
+  - id: uwt-c01
+    claim: "A GTM role is open at the company careers page now"
+    evidence: "observed, careers page 2026-11-19, title Go-To-Market (GTM) Specialist"
+    source: s-02
+  - id: uwt-c02
+    claim: "The record title GTM Engineer (RevOps & Automation) is the same role"
+    evidence: "inferred, content and location match; LinkedIn page not read"
+    source: "s-01, s-08"
+  - id: uwt-c03
+    claim: "The role is in-office in Sao Paulo, full-time contractor, no pay shown"
+    evidence: "observed"
+    source: s-01
+  - id: uwt-c04
+    claim: "Company was founded in 1996 and is headquartered in Delray Beach, Florida"
+    evidence: "claimed, company"
+    source: "s-03, s-04"
+  - id: uwt-c05
+    claim: "6,000+ business customers in 160+ countries"
+    evidence: "claimed, company"
+    source: s-03
+  - id: uwt-c06
+    claim: "Headcount about 30"
+    evidence: "claimed, posting record; GoodFirms says 2 to 9; unresolved"
+    source: "s-07, s-09"
+  - id: uwt-c07
+    claim: "The company has no outside funding"
+    evidence: "inferred from no source found; not stated"
+    source: s-10
+  - id: uwt-c08
+    claim: "Stack is Zoho CRM centred, with Clay, Make.com, n8n, Leadfeeder"
+    evidence: "observed in posting"
+    source: s-01
+  - id: uwt-c09
+    claim: "Trustpilot 4.8 of 5 on 58 reviews"
+    evidence: "observed, unaudited"
+    source: s-06
+  - id: uwt-c10
+    claim: "Sao Paulo office is an engineering and IT hub opened June 2025"
+    evidence: "claimed, company"
+    source: s-04
+  - id: uwt-c11
+    claim: "Saved record fields years_asked 5, tools Python and AWS apply to this role"
+    evidence: "observed false; they come from an unrelated LinkedIn search page"
+    source: s-09
+  - id: uwt-c12
+    claim: "India candidates are eligible"
+    evidence: "unknown, no source"
+    source: s-01

@@ -1,0 +1,14 @@
+checked: '2026-11-19'
+sources:
+- {id: s-01, url: 'https://chirohd.breezy.hr/p/1c8fe50f9815-gtm-engineer', read: 'full page via fetch summary and saved description', type: primary, company hiring page}
+- {id: s-02, url: 'https://www.chirohd.com/', read: 'full page via fetch summary', type: company}
+- {id: s-03, url: 'https://mainsailpartners.com/chirohd-raises-26m-of-growth-capital-from-mainsail-partners/', read: 'full via fetch summary', type: investor release, dated 2025-04-29}
+- {id: s-04, url: 'https://www.prweb.com/releases/chirohd-names-jon-belmonte-ceo-as-founder-gabriel-doty-transitions-into-strategic-leadership-role-302682230.html', read: 'full via fetch summary', type: company release, 2026-02-09}
+- {id: s-05, url: 'https://www.chirohd.com/web/landing-pages/chirohd-expands', read: 'full via fetch summary', type: company page}
+- {id: s-06, url: 'https://content.chirohd.com/newsletter-may-2026', read: 'full via fetch summary', type: company newsletter, May 2026}
+- {id: s-07, url: search excerpt on ChiroHD funding, type: search excerpt, note: 'CB Insights 34 million total, Ridgepeak; ZoomInfo legal name ADIO Software LLC; not opened'}
+- {id: s-08, url: search excerpt on Capterra, G2 and Software Finder reviews, type: search excerpt, note: 'Capterra and ehrsource pages returned 403 or an expired certificate'}
+- {id: s-09, url: search excerpt on rival lists (Capterra, Software Advice, Toolradar), type: search excerpt, note: 'aggregators with commercial interest'}
+- {id: s-10, url: 'https://www.chirohd.com/pricing and /blog', read: 'both returned 404', type: not reachable}
+not_reached:
+- ChiroHD pricing page, blog, LinkedIn, X, YouTube, G2 full reviews, Reddit, Glassdoor, the apply form, rival sites in full.

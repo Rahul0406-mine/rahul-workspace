@@ -1,0 +1,38 @@
+checked: '2026-11-14'
+sample: 'Narrow. Read in full: homepage, pricing page, First Round Review interview, Series D article and community post, March 2026 pricing memo. Search excerpts only: Sculpt recaps. NOT reached: X and LinkedIn feeds, YouTube, newsletter, blog index, Clay University, podcast. Grades apply only to this sample.'
+channels:
+- channel: Clay as a category builder (GTM engineer role, scholarship, community)
+  grade: strong
+  evidence: Clay says it introduced the GTM engineer role in 2023, funds a 1 million dollar scholarship, runs 30,000 Slack members, 125+ agencies and about 100 Clay Clubs (claimed, counts conflict with 50+ clubs)
+  source: cs-06 cs-08
+  label: claimed
+- channel: Sculpt conference (2026-10-08, San Francisco)
+  grade: mixed
+  evidence: Product launches (global agent, Workflows beta, sales development agent preview) tied to an event; seen through recaps only
+  source: cs-15
+  label: claimed, excerpt
+- channel: Pricing memo (March 2026)
+  grade: strong
+  evidence: Candid, names its own risks; unusual for a vendor. Still, price pages disagree with the FAQ
+  source: cs-09 cs-04
+  label: observed
+- channel: Founder interview (First Round Review)
+  grade: strong
+  evidence: Specific history, numbers on customer growth and a named failed attempt
+  source: cs-07
+  label: claimed
+- channel: Homepage and customer logos
+  grade: mixed
+  evidence: Big logos and "more than 500,000 GTM teams" against 17,000 customers elsewhere; the figures use different definitions without saying so
+  source: cs-05
+  label: observed
+- channel: Rival comparison pages about Clay
+  grade: mixed, interested
+  evidence: Bitscale, Bloomberry, LeadGenius publish Clay alternatives and bear cases; their positions in search were not measured
+  source: cs-10 cs-11 cs-12
+  label: observed pages
+not_established:
+- traffic, leads, which channel brings paying accounts
+- social feed quality and cadence
+- how Clay answers criticism in public
+use_for_rahul: Clay's own marketing is proof that public work by practitioners is the main growth path in this category; public builds with synthetic data and a free plan are the same pattern at small scale. Drafts only.

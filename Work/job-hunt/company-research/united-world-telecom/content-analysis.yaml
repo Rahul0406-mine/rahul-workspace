@@ -1,0 +1,19 @@
+checked: "2026-11-19"
+limit: "Only the blog list and press list were read, not post bodies. LinkedIn, X and YouTube not reached."
+blog:
+  source: "https://unitedworldtelecom.com/blog"
+  window: "2025-09-30 to 2026-09-10, seven posts visible on page one"
+  rate: "about 0.6 a month (7 posts from 2025-09-30 to 2026-09-10), irregular, bursts in September 2026"
+  themes:
+    - "How-to guides (international call forwarding, service desk hotline)"
+    - "Integrations (Microsoft Teams session border controller, Amazon Connect)"
+    - "Press (Estonia entity, single sign-on, 30 years, Sao Paulo office)"
+  label: observed
+patterns:
+  - "Search content for buyers of forwarding and number services. Inferred."
+  - "Enterprise signals: Microsoft Teams, managed service provider and single sign-on topics. Inferred."
+gaps_for_a_gtm_engineer:
+  - "No visible outbound, case study or usage triggered content."
+  - "Intent and trial data have no stated path into sales."
+post_angle_ideas:
+  - "A hypothetical intent to meeting workflow built in Make.com or n8n on public data for a telephony vendor, labelled hypothetical."

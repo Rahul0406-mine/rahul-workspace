@@ -1,0 +1,45 @@
+# Sources read for Freed, 2026-11-13. retrieval: opened = read in full or in a long excerpt; snippet = search excerpt only; blocked = could not open.
+sources:
+- {id: s01, url: "https://jobs.ashbyhq.com/freed/98bebab7-e2a7-4fe1-ba34-191c04164793", what: GTM Engineer posting, retrieval: opened}
+- {id: s02, url: "https://jobs.ashbyhq.com/freed", what: company board with five open roles, retrieval: opened}
+- {id: s03, url: "https://www.getfreed.ai", what: homepage, retrieval: opened}
+- {id: s04, url: "https://www.getfreed.ai/pricing", what: pricing page (monthly and annual toggle both captured), retrieval: opened}
+- {id: s05, url: "https://help.getfreed.ai/en/articles/9242518-freed-pricing-discounts", what: help centre pricing and billing, retrieval: snippet}
+- {id: s06, url: "https://help.getfreed.ai/en/articles/12988673-managing-your-freed-subscription", what: trial and cancellation, retrieval: snippet}
+- {id: s07, url: "https://help.getfreed.ai/en/articles/11870714-frequently-asked-questions", what: FAQ on app store billing, retrieval: snippet}
+- {id: s08, url: "https://www.getfreed.ai/blog/the-freed-story", what: founding story, retrieval: snippet}
+- {id: s09, url: "https://www.getfreed.ai/blog/freed-raises-series-a", what: Series A post, retrieval: snippet}
+- {id: s10, url: "https://www.cnbc.com/2025/03/05/freed-raises-30-million-led-by-sequoia-to-tackle-clinician-burnout.html", what: CNBC funding story, retrieval: snippet}
+- {id: s11, url: "https://sacra.com/c/freed/", what: Sacra company page, retrieval: opened}
+- {id: s12, url: "https://sacra.com/research/freed-vs-heidi-health", what: Sacra comparison with Heidi, retrieval: snippet}
+- {id: s13, url: "https://sacra.com/research/freed-at-19m-arr/", what: Sacra earlier report, retrieval: snippet}
+- {id: s14, url: "https://aragonresearch.com/freed-commoditization-of-ai-medical-scribes", what: analyst view on free scribes, retrieval: opened}
+- {id: s15, url: "https://www.scalevp.com/blog/announcing-our-investment-in-freed", what: investor post, retrieval: snippet}
+- {id: s16, url: "https://sequoiacap.com/article/partnering-with-freed-an-ai-powered-clinicians-assistant", what: investor post, retrieval: snippet}
+- {id: s17, url: "https://www.capterra.com/p/10024016/Freed/", what: Capterra listing and reviews, retrieval: snippet}
+- {id: s18, url: "https://apps.apple.com/us/app/freed-ai-medical-scribe/id6449428266", what: App Store listing, retrieval: snippet}
+- {id: s19, url: "https://play.google.com/store/apps/details?hl=en&id=ai.getfreed.freed", what: Google Play listing, retrieval: snippet}
+- {id: s20, url: "https://toolradar.com/tools/freed", what: aggregator with G2 count and price table, retrieval: snippet}
+- {id: s21, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13472498/", what: academic analysis of clinician Reddit threads, retrieval: snippet}
+- {id: s22, url: "https://www.getfreed.ai/front-desk", what: Front Desk product page, retrieval: opened}
+- {id: s23, url: "https://www.getfreed.ai/press/freed-launches-front-desk-an-ai-receptionist-that-answers-clinic-calls-24-7", what: Front Desk press release, retrieval: snippet}
+- {id: s24, url: "https://www.getfreed.ai/blog", what: blog index, retrieval: opened}
+- {id: s25, url: "https://www.getfreed.ai/release-notes/ai-scribe", what: release note dates, retrieval: opened}
+- {id: s26, url: "https://alion.io/job/freed-group-account-manager-2", what: Group Account Manager posting copy, retrieval: snippet}
+- {id: s27, url: "https://jobs.ashbyhq.com/freed/6e34f6d3-374c-4486-b4d5-1d0d4fcbe6bf", what: New Business Sales Manager posting, retrieval: snippet}
+- {id: s28, url: "https://linkedin.com/in/drukerez", what: founder LinkedIn summary, retrieval: snippet}
+- {id: s29, url: "https://www.linkedin.com/company/freed-ai", what: company LinkedIn summary, retrieval: snippet}
+- {id: s30, url: "https://tavily.com/knowledge/company/kXjGSqnbDpXN", what: company data record with headcount, retrieval: snippet}
+- {id: s31, url: "https://nirmitee.io/blog/ai-medical-scribe-comparison", what: price comparison including free tools, retrieval: snippet}
+- {id: s32, url: "https://blog.kakao.vc/us-healthcare-ai-market-clinical-workflow", what: investor blog on Doximity, OpenEvidence, Epic, retrieval: snippet}
+- {id: s33, url: "https://www.trytwofold.com/pricing", what: Twofold pricing page, retrieval: opened}
+- {id: s34, url: "https://www.heidihealth.com/pricing", what: Heidi pricing page, retrieval: partial (table only)}
+- {id: s35, url: "https://www.doximity.com/scribe", what: Doximity Scribe page, retrieval: blocked (sign-in wall)}
+- {id: s36, url: "https://naumanriaz.com/research/ambient-scribe-ai-visibility/", what: study of answer-engine visibility of scribes, retrieval: snippet}
+- {id: s37, url: "https://www.trytwofold.com/blog/reddit-family-medicine-scribe-review", what: rival blog summarising Reddit threads, retrieval: snippet}
+- {id: s38, url: "https://www.deepcura.com/resources/freed-ai-review", what: rival review page, retrieval: snippet}
+not_reached:
+- Reddit threads themselves (the tool refuses reddit.com; only third party summaries read)
+- G2 page itself (count taken from an aggregator)
+- Trustpilot, X posts, YouTube, Business Wire release date, Freed Front Desk help centre, Freed customer-love page
+- Doximity Scribe page (sign-in wall); Abridge, Nabla, Suki own pages

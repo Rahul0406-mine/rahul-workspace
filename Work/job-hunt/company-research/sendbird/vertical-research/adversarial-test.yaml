@@ -1,0 +1,35 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher attacked each point.
+tests:
+- conclusion: The role is open
+  attack: The board might be cached or the job closed before the apply form
+  result: Board returned the job live on 2026-11-14 with the form questions; the apply form was not submitted or opened in a browser. Holds for the board; hidden closure not excluded.
+  status: holds, caveat
+- conclusion: The role is really sales operations, not engineering
+  attack: The title may reflect the true scope and the text may be copied from an old sales operations job
+  result: The text says "As the Sales Operations Manager" and requires Salesforce Administration certification; it also mentions Claude, Vercel and Clay, so a technical side exists. Title mismatch is likely a rename; real scope is mostly operations administration.
+  status: holds, partial
+- conclusion: Rahul cannot apply because of eligibility
+  attack: The no sponsorship line may apply only to those needing sponsorship, so someone with authorization is fine
+  result: Correct; it blocks only without United States authorization, which is unknown. Not a rejection.
+  status: conditional
+- conclusion: The funding figure is right
+  attack: A newer round may exist after 2022
+  result: Directory sums stop at 2022 and a later round was not found; search coverage of recent news is weak, so a newer round cannot be excluded.
+  status: holds, caveat
+- conclusion: Headcount is unknown
+  attack: One source may be right
+  result: Seven figures from 127 to 300 differ by date and definition; none from a primary source.
+  status: holds
+- conclusion: Brand split is a problem
+  attack: A planned two brand strategy may be deliberate and harmless
+  result: Delight.ai says "A Sendbird product" which supports a deliberate structure. The risk is customer confusion, not proven harm.
+  status: weakened, kept as conditional
+- conclusion: Capital and layoff worry
+  attack: The sources are weak and the company may be profitable
+  result: Only a single Korean analysis and a layoff tracker with no detail; no profit data found either way. Do not state as fact.
+  status: weak
+- conclusion: Review complaints show cost problems
+  attack: Review sites over represent unhappy users and excerpts are partial
+  result: Reviews were not read in full; keep as signal only.
+  status: weak

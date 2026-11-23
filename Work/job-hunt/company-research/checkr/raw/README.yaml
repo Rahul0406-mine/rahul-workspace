@@ -1,0 +1,7 @@
+checked: '2026-11-19'
+files:
+- greenhouse-job-8246108.json: full Greenhouse job response for the posting, fetched 2026-11-19, HTTP 200
+- greenhouse-board.json: full Checkr Greenhouse board listing, 38 open postings
+- homepage-pricing-careers-notes.md: summaries of pages read through the fetch tool
+not_saved:
+- Pages read through the fetch tool were summarised by the tool, not stored verbatim. Search results were excerpts only.

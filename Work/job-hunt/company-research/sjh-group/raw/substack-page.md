@@ -1,0 +1,1 @@
+Source: https://sjhgroup.substack.com/ fetched 2026-11-19. Free illustrated books on history, culture and leadership, readable online or as PDF. "Launched 1 month ago". No post list, cadence or subscriber count visible.

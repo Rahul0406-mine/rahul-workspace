@@ -1,0 +1,46 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or a build (decision 237). All are conditional risks, not proven failures. Sizes and impacts are one to five, judged from public evidence.
+problems:
+- rank: 1
+  problem: A wide, fast changing product (warehouse, agents, apps, pipelines, three clouds soon) reaches many new audiences through a free tier, but the growth team is three people. Without per audience segments, enrichment and usage based nurture, free signups may not turn into Business accounts.
+  size: 5
+  impact: 5
+  label: inferred from posting, home page and pricing page
+  build: A product usage to audience system. Join signup, usage (instance type, Flights, Dives, AI units) and enrichment from Clay into named segments (data engineer, software engineer, founder, operator), with a lifecycle map per segment and a weekly report of what moved activation. Design plus a working small version on a sample export.
+- rank: 2
+  problem: Ecosystem and ownership uncertainty around DuckDB (Amazon agreed to acquire its maker) while MotherDuck competes with Amazon Redshift. Buyers and partners may ask what it means.
+  size: 5
+  impact: 4
+  label: claimed, secondary coverage; effect disputed
+  build: "An audience question tracker and message kit: collect what prospects, community members and partners ask about the acquisition, enrich with account data, and route by account type to sales or community with approved answers. Needs company input for the answers."
+- rank: 3
+  problem: Event heavy demand generation (Data Outpost, workshops, webinars) produces leads that must be enriched, routed and handed to sales; the posting lists this as a known workload.
+  size: 4
+  impact: 4
+  label: observed (posting) and inferred
+  build: "Event lead pipeline in Clay and HubSpot: registration form, enrichment, score, route, handoff with context, follow up sequence per session attended."
+- rank: 4
+  problem: Multi meter pricing and a reported paid plan rise make bills hard to predict and give rivals a comparison angle.
+  size: 4
+  impact: 3
+  label: observed pricing page; price history claimed
+  build: A usage to bill forecast email for free tier accounts nearing limits, personalised from their own usage.
+- rank: 5
+  problem: Free tier capped at three users and ten compute hours; no public rule for who is ready to upgrade.
+  size: 3
+  impact: 4
+  label: observed
+  build: A product qualified account score using usage thresholds and firmographics, feeding lifecycle upgrade programs.
+- rank: 6
+  problem: Cloud coverage (Amazon Web Services now, Azure waitlist) limits buyers on other clouds, and nothing visible captures their demand.
+  size: 3
+  impact: 3
+  label: observed on blog
+  build: Waitlist capture and segment by cloud and region, with a nurture that reports demand by region to product.
+- rank: 7
+  problem: No public customer count or numeric case study results, so proof relies on quotes.
+  size: 2
+  impact: 3
+  label: observed gap
+  build: "A case study mining workflow: extract measurable claims from customer quotes and interviews into a proof library for lifecycle emails."
+build_decision: No build is proposed as ready; all are conditional on company data access. The first pass did not test any build.

@@ -1,0 +1,15 @@
+checked: '2026-11-13'
+note: Top three ranked problems; round one strongest case against, round two a different source route.
+tests:
+- problem: 1. Telematics first platforms bundling maintenance and AI may squeeze a maintenance only product
+  round1: 'Against: Fleetio''s maintenance depth, its 80 million repair order network and a price far below Samsara win mid-market fleets; reviewers rank maintenance depth as its win; 8,500 fleets and a 1.5 billion dollar valuation show momentum.'
+  round2: 'Route: rival and review pages. Rivals sell bundles (Samsara with hardware and contract), and the integrations make Fleetio a complement for many buyers (fv-13). No evidence of lost deals either way. Survives narrowed: the risk is at the large fleets that already own a telematics suite.'
+  result: survives, narrowed; inferred
+- problem: 2. Trial and self serve conversion and onboarding effort in a complex product
+  round1: 'Against: the trial has no card, free onboarding videos and paid onboarding exist, and reviewers praise setup speed in one independent review (TechRadar).'
+  round2: 'Route: customer words. Some reviewers say setup is overwhelming and deep controls need training (fv-16); a rival summarises; the homepage counts trials but no conversion is public. Risk stands, label unknown.'
+  result: survives; unknown
+- problem: 3. AI approval trust and proof
+  round1: 'Against: customers are raising limits, 57 percent of enterprise fleets use AI, and humans stay in control through limits.'
+  round2: 'Route: help and release pages. All numbers are company measured; a wrong auto approval at 2,000 dollars is a real cost; no independent test or false approval rate is public (fv-10, nf-04). Survives.'
+  result: survives; inferred

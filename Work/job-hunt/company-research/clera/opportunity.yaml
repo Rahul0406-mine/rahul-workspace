@@ -1,0 +1,42 @@
+company: Clera
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  department: Engineering (board label)
+  posting_id: b7b3ce84-3611-40d9-bafb-e972d8591700
+  apply_url: https://jobs.ashbyhq.com/Clera/b7b3ce84-3611-40d9-bafb-e972d8591700/application
+  title_class: core title (GTM Engineer); not marked founding on the board
+  seniority: mid (aggregator label); asks at least 2 years
+status_now:
+  open: true
+  evidence: "Ashby board programming interface queried 2026-11-19 lists the posting, isListed true, published 2026-11-17T17:35:19Z. The apply page renders by script and showed only the title, so form fields were not read."
+  label: observed
+workplace:
+  ashby_workplace_type: OnSite
+  ashby_is_remote: false
+  posting_text: "On-site in Singapore, Singapore."
+  verdict: truly onsite in Singapore; visa sponsorship stated as available
+  label: observed
+  india_eligibility: unknown (sponsorship is stated, nationality rules not stated)
+pay:
+  base: "100,000 to 170,000 US dollars a year"
+  equity: not stated
+  inside_accepted_band: yes at the lower and middle of the range, the top is above the stated band
+  label: observed
+hiring_entity:
+  named_on_posting: "Clera (board name)"
+  described_as: "an early-stage AI infrastructure company focused on reinforcement learning and model evaluation"
+  conflict: "The description does not match Clera the recruiting product. Either Clera is publishing a client's role under its own board name, or the text is a client template. The real employer is not named in the saved text."
+  label: observed text, inferred reading
+requirements_quoted:
+- "At least 2 years of relevant go-to-market or commercial experience, including measurable results and a track record of closing deals."
+- "A computer science or engineering background, or substantial hands-on coding and technical project experience."
+- "Experience selling developer tools, infrastructure, or AI and machine learning products, ideally in an early-stage startup."
+- "Familiarity with reinforcement learning concepts, including environments, evaluations, and benchmarks."
+responsibilities_quoted:
+- "Own the outbound pipeline from prospect targeting and enrichment through outreach, follow-up, and meeting booking."
+- "Build and maintain outbound sequences, CRM automations, lead scoring, and custom go-to-market tooling."
+- "Use AI tools, scraping, and workflow automation to increase pipeline generation and team productivity."
+- "Develop and refine messaging for machine learning engineers, AI researchers, and engineering leaders."
+tools_named: "Clay or Apollo (or equivalent); the aggregator also lists Outreach"
+rahul_gaps_for_judging_not_for_rejecting: "No closed deals track record, no sales history, no reinforcement learning background. These are evidence gaps to address in a proof of work, not reasons to drop the role."

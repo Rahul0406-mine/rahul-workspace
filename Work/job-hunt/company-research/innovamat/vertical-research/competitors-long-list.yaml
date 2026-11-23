@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+note: Rivals for the product (math curriculum) and for the buyer's alternative. All from search excerpts and the California adopted list; no rival page was read in full; no prices verified.
+competitors:
+- {name: Great Minds Eureka Math Squared California, offer: Core K to 8 curriculum, adopted in California 2025, position: well known US incumbent, source: s-09}
+- {name: Illustrative Mathematics (Kiddom IM v.360 California), offer: Open curriculum with a vendor platform, position: widely used US standard, source: s-09}
+- {name: McGraw Hill California Reveal Math, offer: Large publisher core curriculum, position: incumbent publisher, source: s-09}
+- {name: Savvas Experience Math California, offer: Large publisher core curriculum, position: incumbent publisher, source: s-09}
+- {name: Bridges in Mathematics (Math Learning Center), offer: Core K to 5, position: adopted California list, source: s-09}
+- {name: Big Ideas Math (California Math and YOU), offer: Core curriculum, position: adopted list, source: s-09}
+- {name: Carnegie Learning California ClearMath, offer: Curriculum with adaptive software, position: adopted list, source: s-09}
+- {name: IXL Takeoff, offer: Curriculum built from a large practice product, position: adopted list, bundle risk, source: s-09}
+- {name: Amplify, offer: Core curriculum and assessment, position: not on the excerpt list, not verified}
+- {name: Zearn, offer: Free and paid core curriculum with teacher training, position: not verified here}
+- {name: HMH Into Math and Math Expressions, offer: Large publisher, position: adopted list for Math Expressions, source: s-09}
+- {name: Singapore math style programs (Math in Focus), offer: Concept based curriculum, position: closest in pedagogy, not verified}
+- {name: Local Spanish publishers (Santillana, SM, Edebe, Anaya), offer: Textbooks plus digital, position: home market incumbents, not verified}
+- {name: Free open materials built by districts, offer: In house curricula, position: no cost alternative}
+- {name: Doing nothing or keeping current six year old materials, offer: 71 percent of California districts use materials six years old or older, position: inertia, source: s-14 excerpt}

@@ -1,0 +1,16 @@
+checked: "2026-11-19"
+claims:
+  - {id: gb-c01, claim: "GTM Base is an AI-first RevOps and GTM engineering agency", evidence: "claimed, company text on JOIN and Clay directory", source: "gb-s01, gb-s02"}
+  - {id: gb-c02, claim: "Team size is 1 to 10 people", evidence: "claimed, JOIN and Remote Rocketship", source: "gb-s01, gb-s03"}
+  - {id: gb-c03, claim: "Founded in 2024", evidence: "claimed, one aggregator", source: "gb-s03"}
+  - {id: gb-c04, claim: "Based in Berlin", evidence: "claimed, Clay directory and Built In; aggregator says worldwide", source: "gb-s02, gb-s04"}
+  - {id: gb-c05, claim: "Clients include Groupon, Blinkist and Superb", evidence: "claimed, no case study; no reviews on Clay directory", source: "gb-s02"}
+  - {id: gb-c06, claim: "Engagements cost $5k plus a month with a three month minimum", evidence: "claimed", source: "gb-s02"}
+  - {id: gb-c07, claim: "The Senior GTM Engineer apply page is live now", evidence: "observed, Apply now active, updated 3 hours ago, 2026-11-19", source: "gb-s01"}
+  - {id: gb-c08, claim: "The posting has been republished many times under different job ids", evidence: "observed, nine ids in search results; inferred meaning: standing pipeline posting rather than one urgent vacancy", source: "gb-s07"}
+  - {id: gb-c09, claim: "The role is worldwide remote", evidence: "claimed in text; structured data lists Germany, so conflicting", source: "gb-s01"}
+  - {id: gb-c10, claim: "The role is contract or part-time with a path to full-time", evidence: "claimed", source: "gb-s01"}
+  - {id: gb-c11, claim: "Pay is not published", evidence: "observed", source: "gb-s01, gb-s04"}
+  - {id: gb-c12, claim: "Likely ghost job, score 69 percent", evidence: "claimed by an aggregator algorithm, method unknown", source: "gb-s03"}
+  - {id: gb-c13, claim: "No funding is recorded", evidence: "unknown: none found in sources read; not searched in funding databases", source: "gb-s03"}
+  - {id: gb-c14, claim: "Founder has 12 years of RevOps experience", evidence: "claimed, self listing; not independently verified", source: "gb-s02"}

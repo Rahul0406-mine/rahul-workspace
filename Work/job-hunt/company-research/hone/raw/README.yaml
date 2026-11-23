@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+- file: ../posting-snapshot.md
+  what: posting text as held in Work/job-hunt/job-postings/current-postings.jsonl (Ashby API extraction, first seen 2026-11-09)
+  state: read
+not_saved: Pages read through the free page reader (hone.com, the launch blog post, the Index Ventures post, the careers page) were summarised into the claims file; full text was not saved to disk. The Bloomberg article and the Ashby board page were not readable.

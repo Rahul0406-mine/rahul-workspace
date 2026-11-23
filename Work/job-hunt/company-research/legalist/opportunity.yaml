@@ -1,0 +1,24 @@
+company: Legalist
+role: GTM Engineer
+checked: "2026-11-19"
+location_stated: "New York, New York, United States"
+remote: "unknown; conflicting aggregator excerpts, employer text silent"
+pay: "not disclosed"
+india_eligibility: unknown
+apply_page: "https://gtmjobs.xyz/jobs/gtm-engineer-legalist-recrzia9r47yhirrk"
+apply_page_status: "observed: gtmjobs.xyz page fetched 2026-11-19, shows apply link and Posted 2d ago"
+employer_apply: "https://www.legalist.com/careers?gh_jid=6254045004"
+employer_apply_status: "partly observed: the Greenhouse job address redirects (302) to the employer careers page with the job number, which suggests the job exists; the careers page text as fetched lists no roles (probably a dynamic embed), so open status on the employer page is not directly seen"
+open_now: "probably open, medium confidence"
+other_listings:
+  - "Built In ids 11279756 and 12161500 (one page returned 403 on fetch)"
+  - "Jobgether, two offers"
+  - "startup.jobs 10143024"
+  - "Talentify, dated 23 Sep 2026"
+interpretation: "Several listings with different dates suggest a repost or two openings. Unresolved."
+years_asked: "2 to 4"
+hard_requirement: "hands-on Clay workflows (required)"
+fit_notes:
+  - "Rahul has no prior GTM role; the posting asks 2 to 4 years and proven Clay work. A built Clay proof of work is the gap to close before applying."
+  - "Location never rejects; remote unknown, ask at the application stage."
+verdict: "Real, current-looking role at a real firm, core title. Readiness gap is Clay experience. Recheck open status before any work; build a Clay proof of work first."

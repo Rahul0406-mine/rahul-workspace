@@ -1,0 +1,98 @@
+{
+ "Roameris": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4489135566",
+  "code": 200,
+  "len": 22941,
+  "closed_hint": true
+ },
+ "UNKAPPED": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4486205542",
+  "code": 200,
+  "len": 23368,
+  "closed_hint": false
+ },
+ "Engine": {
+  "url": "https://grnh.se/1cvhfcfy3us",
+  "code": 200,
+  "len": 69565,
+  "closed_hint": false
+ },
+ "Visia": {
+  "url": "https://visia.ai/jobs/gtm-engineer",
+  "code": "HTTP Error 404: Not Found",
+  "len": 0,
+  "closed_hint": false
+ },
+ "First Media US": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4489297903",
+  "code": 200,
+  "len": 20886,
+  "closed_hint": false
+ },
+ "SJH Group": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4489943091",
+  "code": "HTTP Error 429: Too Many Requests",
+  "len": 0,
+  "closed_hint": false
+ },
+ "Brite": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4488255383",
+  "code": 200,
+  "len": 53473,
+  "closed_hint": true
+ },
+ "Jazz": {
+  "url": "https://www.comeet.com/jobs/jazz/6A.009/ai-gtm-engineer/70.578",
+  "code": 200,
+  "len": 130293,
+  "closed_hint": false
+ },
+ "Securin Inc": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4490005485",
+  "code": 200,
+  "len": 35692,
+  "closed_hint": false
+ },
+ "HowNow": {
+  "url": "https://careers.gethownow.com/jobs/8258068-gtm-engineer-hybrid-uk",
+  "code": "HTTP Error 410: Gone",
+  "len": 0,
+  "closed_hint": false
+ },
+ "sun.store": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4490746176",
+  "code": "HTTP Error 429: Too Many Requests",
+  "len": 0,
+  "closed_hint": false
+ },
+ "Belle.ai": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4490673945",
+  "code": 200,
+  "len": 25054,
+  "closed_hint": true
+ },
+ "MVP1 Ventures": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4489552640",
+  "code": 200,
+  "len": 29605,
+  "closed_hint": false
+ },
+ "Olive AI": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4490204525",
+  "code": 200,
+  "len": 73822,
+  "closed_hint": false
+ },
+ "Sellent": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4490736496",
+  "code": "HTTP Error 429: Too Many Requests",
+  "len": 0,
+  "closed_hint": false
+ },
+ "InEight": {
+  "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4490766384",
+  "code": 200,
+  "len": 44620,
+  "closed_hint": false
+ }
+}

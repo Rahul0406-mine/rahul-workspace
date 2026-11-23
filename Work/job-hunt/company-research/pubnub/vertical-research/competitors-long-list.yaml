@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+note: 'Evidence column says how each rival was verified. Only Ably, Pusher and Firebase were described in a page read (written by the Ably co-founder, so biased). Others are named by search results or listed from general knowledge and marked not read. No rival site was opened directly.'
+competitors:
+- {name: Ably, group: direct, why: 'Closest rival; consumption pricing, protocol level ordering, exactly once delivery claim, AI Transport product', evidence: 'rival claim, ps-10; G2 4.8 (ps-11)', state: 'summary of biased page'}
+- {name: Pusher Channels, group: direct, why: 'Simple publish and subscribe with fixed tiers; described as in maintenance mode after acquisition by Bird', evidence: 'rival claim, ps-10', state: 'summary of biased page'}
+- {name: Firebase Realtime Database and Firestore, group: adjacent, why: 'Realtime sync as a database; largest community; cost escalation and lock in', evidence: 'ps-10', state: 'summary of biased page'}
+- {name: Stream, group: direct (chat and feeds), why: 'Chat and activity feed APIs; competes for chat use cases', evidence: 'named in search result, G2 comparison page exists', state: 'named only'}
+- {name: Sendbird, group: direct (chat), why: 'In app chat API; G2 comparison with PubNub exists', evidence: 'ps-12 search result', state: 'named only'}
+- {name: Twilio, group: adjacent, why: 'Communications APIs; G2 comparison exists', evidence: 'ps-12', state: 'named only'}
+- {name: TalkJS, group: direct (chat), why: 'Publishes Ably alternatives and says Ably costs escalate', evidence: 'ps-11', state: 'named only'}
+- {name: Velt, group: adjacent, why: 'Collaboration features SDK; publishes Ably alternatives', evidence: 'ps-11', state: 'named only'}
+- {name: Liveblocks, group: adjacent, why: 'Collaboration infrastructure', evidence: 'ps-11 free tier list', state: 'named only'}
+- {name: Scaledrone, group: direct, why: 'Small managed real time messaging service', evidence: 'ps-11 free tier list', state: 'named only'}
+- {name: Google Cloud Pub/Sub, group: adjacent, why: 'Cloud native messaging that appears alongside PubNub in review listings', evidence: 'ps-12', state: 'named only'}
+- {name: Agora, group: adjacent, why: 'Real time voice, video and messaging; not searched', evidence: none, state: 'from general knowledge, not read'}
+- {name: Supabase Realtime, group: adjacent, why: 'Realtime on top of Postgres, strong with AI coding tools', evidence: none, state: 'from general knowledge, not read'}
+- {name: Cloudflare Durable Objects and Workers, group: adjacent, why: 'Build your own real time layer on the edge', evidence: none, state: 'from general knowledge, not read'}
+- {name: Socket.IO and Centrifugo (self hosted open source), group: substitute, why: 'Teams build their own; PubNub itself uses a build cost comparison of 2.7 million dollars over two years against this option (ps-04)', evidence: 'ps-04 for the comparison only', state: 'from general knowledge, not read'}
+- {name: AWS AppSync, AWS IoT Core and Azure Web PubSub, group: adjacent, why: 'Hyperscaler messaging services', evidence: none, state: 'from general knowledge, not read'}
+- {name: 'Agent networking layers (agent to agent protocols, MCP gateways, agent registries)', group: Blocks.ai competitors, why: 'Blocks.ai competes for the agent connection layer; no specific rival checked', evidence: 'none; the launch post cites no rivals', state: 'not searched'}

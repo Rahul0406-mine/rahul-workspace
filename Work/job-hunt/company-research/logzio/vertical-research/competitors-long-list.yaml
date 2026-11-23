@@ -1,0 +1,157 @@
+checked: '2026-11-14'
+note: 'Buyer job: find and fix production problems across logs, metrics and traces at an affordable bill.
+  All rival entries come from interested comparison pages or search snippets; no rival own page was opened.
+  Pricing units differ (per gigabyte per day, per host, per seat, per credit) and are not compared as
+  totals. No rival is invented.'
+competitors:
+- name: Datadog
+  type: direct, category leader
+  offer_or_price: Per host and per event rates as quoted by Logz.io (15 dollars per host per month infrastructure,
+    31 for application performance, 0.10 per gigabyte log indexing); not verified
+  position_vs_logzio: Broad platform, many separately metered products; the leading rival named by Logz.io
+    itself
+  stage: public, scale not read
+  retrieval_state: snippet and Logz.io page (s11)
+  route: Logz.io own comparison page
+- name: Grafana Cloud
+  type: direct, open source based
+  offer_or_price: not read
+  position_vs_logzio: Managed Grafana, Mimir, Loki, Tempo; rival to the open source foundation Logz.io
+    also uses
+  stage: not read
+  retrieval_state: Dash0 page (s13)
+  route: alternatives page
+- name: Elastic Cloud
+  type: direct, same foundation
+  offer_or_price: not read
+  position_vs_logzio: Elasticsearch based hosted or serverless; the ELK foundation Logz.io builds on
+  stage: public, not read
+  retrieval_state: Dash0 page (s13)
+  route: alternatives page
+- name: Coralogix
+  type: direct, most similar
+  offer_or_price: as stated by Better Stack
+  position_vs_logzio: Per gigabyte tiers from 0.60 (monitoring), 1.80 (frequently searched) and 0.22 (compliance)
+    dollars per Better Stack
+  stage: not read
+  retrieval_state: Better Stack page (s12); top Similarweb overlap in January 2026 per search summary
+    (s16)
+  route: alternatives page and traffic overlap
+- name: New Relic
+  type: direct, sibling in this workspace
+  offer_or_price: from workspace study (s19)
+  position_vs_logzio: Single datastore and NRQL; 0.40 dollars per gigabyte pay as you go with 100 free
+    per month; owned by private equity
+  stage: private equity owned, about 2,999 people per undated field
+  retrieval_state: s19, s12, s13
+  route: workspace study and alternatives pages
+- name: Dynatrace
+  type: direct, large
+  offer_or_price: not read
+  position_vs_logzio: Full stack platform; no prices on Better Stack page
+  stage: public, not read
+  retrieval_state: Better Stack (s12)
+  route: alternatives page
+- name: Sumo Logic
+  type: direct
+  offer_or_price: not stated
+  position_vs_logzio: Credit based model plus first class security analytics, relevant to Logz.io Cloud
+    SIEM customers
+  stage: not read
+  retrieval_state: Dash0 and Better Stack pages
+  route: alternatives page
+- name: Dash0
+  type: emerging, OpenTelemetry native
+  offer_or_price: not read
+  position_vs_logzio: Queried with PromQL and SQL; says "the gap in Logz.io migrations is the query surface"
+  stage: not read; page headline mentions acquiring Polar Signals
+  retrieval_state: Dash0 page (s13)
+  route: alternatives page
+- name: Better Stack
+  type: emerging, adjacent
+  offer_or_price: as stated by itself
+  position_vs_logzio: Logs, traces, uptime and on-call in one product; free tier 3 gigabytes, paid from
+    29 dollars a month
+  stage: not read
+  retrieval_state: Better Stack page (s12)
+  route: alternatives page
+- name: Sematext Logs
+  type: adjacent
+  offer_or_price: not stated
+  position_vs_logzio: Log tool; no pricing on source
+  stage: not read
+  retrieval_state: Better Stack (s12)
+  route: alternatives page
+- name: LogicMonitor
+  type: adjacent, quote only
+  offer_or_price: not stated
+  position_vs_logzio: Custom quote
+  stage: not read
+  retrieval_state: Better Stack (s12)
+  route: alternatives page
+- name: Graylog
+  type: adjacent, open source
+  offer_or_price: not stated
+  position_vs_logzio: Open source, small business, enterprise and cloud options
+  stage: not read
+  retrieval_state: Better Stack (s12)
+  route: alternatives page
+- name: SolarWinds Papertrail
+  type: adjacent
+  offer_or_price: as stated by Better Stack
+  position_vs_logzio: Custom plans; 16 gigabytes free once then 50 megabytes a month
+  stage: not read
+  retrieval_state: Better Stack (s12)
+  route: alternatives page
+- name: Logstash self hosted
+  type: substitute, do it yourself
+  offer_or_price: free software, labour cost unknown
+  position_vs_logzio: Free open source, self hosted; the main manual alternative to buying hosted ELK
+  stage: n/a
+  retrieval_state: Better Stack (s12)
+  route: substitute
+- name: Logit.io
+  type: direct, hosted ELK
+  offer_or_price: not read
+  position_vs_logzio: Appears second in Similarweb traffic overlap per search summary
+  stage: not read
+  retrieval_state: search summary (s16)
+  route: traffic overlap
+- name: Chronosphere
+  type: adjacent, cost control
+  offer_or_price: not read
+  position_vs_logzio: Listed by CostBench among top alternatives as of November 2026 per search summary
+  stage: not read
+  retrieval_state: search summary (s16)
+  route: alternatives directory
+- name: Atatus
+  type: emerging
+  offer_or_price: not read
+  position_vs_logzio: Competitor page argues per gigabyte ingest and retention pricing makes bills spike
+  stage: not read
+  retrieval_state: search summary (s18)
+  route: alternatives page
+- name: Site24x7 and ManageEngine EventLog Analyzer
+  type: adjacent, lower cost
+  offer_or_price: not read
+  position_vs_logzio: Listed on Capterra alternatives per search summary
+  stage: not read
+  retrieval_state: search summary (s16)
+  route: directory
+- name: Doing nothing or cloud vendor tools (AWS CloudWatch, Google Cloud Logging)
+  type: substitute
+  offer_or_price: cloud bills, not read
+  position_vs_logzio: G2 comparison pages exist against Google Cloud Logging and Google Cloud Monitoring
+    per search results
+  stage: n/a
+  retrieval_state: search results (s15)
+  route: directory
+subset_for_detailed_comparison:
+- Datadog
+- Coralogix
+- New Relic
+- Grafana Cloud
+- 'manual substitute: self hosted Logstash'
+not_reached:
+- Any rival own pricing or product page
+- Capterra and G2 alternatives pages

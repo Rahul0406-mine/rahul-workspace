@@ -1,0 +1,44 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  what: Ashby public job board API, board cybercare (saved in raw/ashby-board.json), posting description and fields
+  url: https://api.ashbyhq.com/posting-api/job-board/cybercare
+  reached: fully
+- id: s-02
+  what: Apply page (posting page and application page)
+  url: https://jobs.ashbyhq.com/cybercare/9ba24227-bfcb-4bce-b7c9-08480b217ee7
+  reached: partly, the page rendered only its title through the fetch tool; apply form fields not seen
+- id: s-03
+  what: CyberCare homepage
+  url: https://cybercare.cc/
+  reached: fully
+- id: s-04
+  what: US namesake homepage, used for identity check only
+  url: https://cybercare.com
+  reached: fully
+- id: s-05
+  what: Blog, How We Built a GenAI Chatbot in 6 Weeks, 2025-09-04
+  url: https://cybercare.cc/?p=515
+  reached: fully
+- id: s-06
+  what: Blog, How AI Is Redefining Customer Care, 2025-09-16
+  url: https://cybercare.cc/newshub/how-ai-is-redefining-customer-care-and-how-companies-should-adapt/
+  reached: fully
+- id: s-07
+  what: nexos.ai customer story, Nord Security and CyberCare
+  url: https://nexos.ai/customer-stories/cybercare-nordsecurity/
+  reached: no, HTTP 403; only a search summary
+- id: s-08
+  what: Wikipedia Tesonet, Village.ai profile, job board listings (search summaries)
+  url: https://en.wikipedia.org/wiki/Tesonet
+  reached: search summaries only
+- id: s-09
+  what: Competitor pricing and funding comparison pages (fin.ai, getmacha, dragapp, sacra, ai2.work)
+  url: https://fin.ai/learn/decagon-ai-pricing
+  reached: search summaries only; several are written by competitors, so figures are indicative
+- id: s-10
+  what: cybercare.cc/about
+  url: https://cybercare.cc/about
+  reached: no, 404
+not_reached:
+- LinkedIn company page and posts (not fetched), customer reviews of CyberCare, any pricing, any standalone product page or launch announcement, Head of Go-to-Market identity, funding or revenue.

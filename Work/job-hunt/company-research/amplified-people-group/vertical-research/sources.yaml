@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Free WebSearch and WebFetch only; no Tavily. state: read = page opened and summarised by the fetcher; excerpt = search summary only; blocked = not reachable. NOT reached: the posting itself, LinkedIn company page, Companies House filings, jobijoba copies (HTTP 410), staffingindustry.com article (excerpt only), Welcome to the Jungle listings (titles only), Glassdoor, any customer review of Foundation Partners, the Foundation Partners job descriptions.'
+sources:
+- {id: rs-01, url: 'https://www.linkedin.com/jobs/view/4484472367', what: posting link, state: read, result: wrong page (United States search listing)}
+- {id: rs-02, url: 'https://www.amplifiedgroup.com', what: group homepage, state: read}
+- {id: rs-03, url: 'https://www.amplifiedgroup.com/say-hello', what: contact form, state: read}
+- {id: rs-04, url: 'https://jbmc.co.uk/', what: JBM executive search site, state: read}
+- {id: rs-05, url: 'https://www.foundationpartners.global/', what: Foundation Partners site (redirect from .co.uk), state: read}
+- {id: rs-06, url: 'https://www.unleashed.company/', what: Unleashed site, state: read}
+- {id: rs-07, url: 'https://foundationpartners.teamtailor.com/jobs', what: Foundation Partners job board, 13 jobs, state: read}
+- {id: rs-08, url: 'https://pulse2.com/amplified-people-group-acquires-higher/', what: acquisition report dated 2026-10-07, state: read}
+- {id: rs-09, url: 'https://www.staffingindustry.com/news/global-daily-news/amplified-people-group-boosts-ai-search-power-with-higher-acquisition', what: acquisition coverage, state: excerpt}
+- {id: rs-10, url: 'https://jobijoba.co.uk/detail/92/1416ae7276bdd8151518cf5d1a3f5bb1', what: Product Engineer listing copy, state: blocked, result: HTTP 410; content known only from a search summary}
+- {id: rs-11, url: 'https://www.onrec.com/node/129317', what: acquisition coverage, state: excerpt (title only)}
+queries_run: ['company name with growth GTM engineer London', 'group brands with growth engineer hiring', 'company name with Companies House or LinkedIn', 'group with GTM engineer and pay range']

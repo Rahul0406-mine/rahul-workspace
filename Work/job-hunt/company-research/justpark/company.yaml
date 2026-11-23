@@ -1,0 +1,35 @@
+company: JustPark
+domain: justpark.com
+checked: '2026-11-14'
+vertical: Parking marketplace and parking operations software (consumer app, event and venue parking, business parking, valet and permits, electric vehicle charging)
+facts:
+- id: jp-01
+  fact: 'Formed by the merger of ParkHub (Dallas, United States, event and venue parking software and payments) and JustPark (London, United Kingdom, consumer parking marketplace). Agreed 2024-03-21; ParkHub then took the JustPark name. The posting calls the result "two trailblazing companies become one".'
+  label: observed (press release read) and claimed
+- id: jp-02
+  fact: 'Offer: consumers find, book and pay for parking on streets, private lots, venues, airports, driveways and monthly spaces; businesses get Passes (pre sold event parking), Prime (mobile point of sale and validation), Insights, On-Demand (contactless pay by QR code), Reservations, Valet, car park management, business accounts and electric vehicle charging (JustCharge community charging, FleetCharge with Octopus Energy).'
+  label: observed (justpark.com and business about page read); EV items from search excerpts
+- id: jp-03
+  fact: 'Scale claims differ by page: 13 million plus drivers (consumer homepage); 14 million UK app users (August 2025 and September 2026 releases); 20 million plus drivers and 500 plus business customers combined (March 2024); 550 plus United States customers (August 2025); 900 plus clients (September 2026); 450 plus locations and 70 plus integrations (business about page); over 1 billion dollars annual booking volume and 40 million cars a year (several pages); 100 thousand, 150 thousand and 45 thousand reservable space or location counts on different pages.'
+  label: claimed, conflicting definitions and dates
+- id: jp-04
+  fact: 'Ownership and funding: ParkHub took a growth investment led by FTV Capital with existing investor LLR Partners at the 2024 merger, amount not disclosed. Older JustPark funding was mostly crowdfunding (Crowdcube 2015 about 3.5 million pounds from 2,700 plus investors; 2019 at least 7.2 million pounds at an 80 million pound pre money valuation). Totals by database: 14.7, 15.5, 24.9 and 25 million dollars. The tracked 10.6 million dollar figure was not found in any source.'
+  label: claimed, third party, conflicting; tracked figure unconfirmed
+- id: jp-05
+  fact: 'Acquisitions after the merger: Oobeo (valet, permit and contactless payment software, 6 million plus users, announced 2025-08-04) and BigParking (United Kingdom football and event parking operator, 120 plus locations, 100 plus community organisations, 2026-03-02). Event Support Team stays as the operator of event day work.'
+  label: observed (both releases read)
+- id: jp-06
+  fact: 'Leadership named in releases: Jeff Shanahan, chief executive (2026 BigParking release; he led ParkHub in 2024); Anthony Eskinazi, JustPark founder, named in 2024 as leading the United Kingdom business (no 2026 confirmation); Charley DeBow, managing director North America (2025); Junaid Baldick, chief technology officer (September 2026).'
+  label: claimed, company releases
+- id: jp-07
+  fact: 'Location: registered office London (2 Pancras Square); offices London, Dallas, New York and Philadelphia per the careers page; the United States commercial hub is Dallas to Fort Worth. Hybrid three days in office per the careers page. Headcount 229 in the posting record, not confirmed by any page read.'
+  label: claimed; headcount unknown
+- id: jp-08
+  fact: 'Product direction in AI: ChatGPT parking search through the Model Context Protocol launched 2026-09-03 (7 September dateline), described as first among United Kingdom parking apps; AI search volume up 86 percent and estimated AI traffic to the site up 97 percent between July 2025 and July 2026 (company figures); a Senior Product Manager, Applied AI and Machine Learning role for Operator Suite (live pricing, routing, planning) opened 2026-08-26; Plate Validator launched 2026-06-15 for venue entry speed.'
+  label: observed (ChatGPT release read); others from excerpts
+- id: jp-09
+  fact: 'Open roles: 8 on the Workable board on 2026-11-14: GTM Engineer, Revenue Enablement Manager, Sales Development Manager and Sales Development Representative (all published 2026-11-03, Dallas, on site flag), Senior Software Engineer Reporting, Lead Software Engineer, Senior Product Manager Applied AI (Dallas, hybrid) and Senior Fullstack Developer (London, hybrid). Four commercial roles opened the same day.'
+  label: observed
+- id: jp-10
+  fact: 'Reviews: Trustpilot about 4.4 to 4.5 from about 195,500 reviews (United Kingdom, search excerpts); app store aggregator 3.57 from 22.5 thousand (low authority); G2 4.3 from 10 reviews; reviews.io 1.0 from 13 (undated). Fine and refund complaints mostly concern third party operators.'
+  label: independent, excerpts only

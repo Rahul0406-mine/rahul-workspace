@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+findings:
+- id: jz-f01
+  finding: "The Jazz in the workspace record is jazz.security (AI data loss prevention, Tel Aviv and Boston), not JazzHR or others. The role is live but titled Business AI Engineer, not AI GTM Engineer."
+  label: observed
+- id: jz-f02
+  finding: "The earlier not readable result was a page rendering issue, not a closed role. The hiring system lists the role, updated 2026-11-18."
+  label: observed
+- id: jz-f03
+  finding: "The role is an internal AI automation job (find where work slows, build agents and workflows, ship on containers, train the teams), starting between Field, Customer Success and Product. It touches go to market through the Head of AI GTM and sales and marketing teams but is not a pipeline or outbound role as described."
+  label: observed (posting), classification inferred
+- id: jz-f04
+  finding: "Hard gates: excellent Hebrew, 5 or more years of Python and TypeScript production development, on site Tel Aviv. Location alone does not reject; the Hebrew and years requirements are the real obstacles."
+  label: observed
+- id: jz-f05
+  finding: "Go to market is being built fast: a new vice president of sales, revenue operations and marketing since July 2026, a Boston sales team hiring (account executives, sales development, director of revenue operations, solutions engineers), and a Head of AI GTM. Funding of 61 million dollars states go to market expansion as a use of funds."
+  label: observed and claimed
+- id: jz-f06
+  finding: "The Boston Director of RevOps role (and the remote United States field and channel marketing role) are nearer to Rahul's target work than this engineering role, but they ask for senior experience (not read in detail) and the Boston role is on site."
+  label: inferred; those postings were listed, not read
+- id: jz-f07
+  finding: "The company runs a loud content program: dlp.sucks campaign, live show, pain report, Gartner and accelerator announcements, about 18 posts in eight months. A GTM engineer here would sit beside a marketing team already producing steady content."
+  label: observed

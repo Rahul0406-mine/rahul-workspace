@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+limit: 'Excerpts from interested comparison sites and one search summary; no pricing pages read. Competitors here are for Komodo Health the company; the role competes for marketing attention, not a product.'
+note: 'Fifteen entries. Marked unverified where only one excerpt supports.'
+competitors:
+- {name: IQVIA, type: incumbent real world data and commercial analytics, edge: 'global footprint, prescriber databases, services', evidence: 'claimed, excerpt s-09'}
+- {name: Veeva (Crossix and commercial cloud), type: life sciences software and data, edge: 'customer relationship management lock in with pharma', evidence: 'claimed, excerpt s-08'}
+- {name: Symphony Health (now reported with HealthVerity), type: claims and prescription data, edge: 'commercial data supply', evidence: 'unverified, dates conflict'}
+- {name: HealthVerity, type: data marketplace and identity, edge: 'privacy preserving linking', evidence: 'claimed, excerpt'}
+- {name: Definitive Healthcare, type: provider and facility sales intelligence, edge: 'narrow sales targeting, shrinking subscriptions reported', evidence: 'claimed, excerpt'}
+- {name: Flatiron Health, type: oncology real world data, edge: 'clinical depth in cancer', evidence: 'claimed, excerpt'}
+- {name: Tempus, type: genomics and clinical data with AI, edge: 'sequencing data', evidence: 'claimed, excerpt'}
+- {name: ConcertAI, type: oncology real world evidence, edge: 'research partnerships', evidence: 'claimed, excerpt s-09'}
+- {name: Optum (UnitedHealth), type: payer owned data and analytics, edge: 'claims scale', evidence: 'unverified, inferred'}
+- {name: Truveta, type: health system data collective, edge: 'electronic record data', evidence: 'unverified, inferred'}
+- {name: Datavant, type: data connectivity, edge: 'neutral linking network', evidence: 'unverified, inferred'}
+- {name: PurpleLab, type: claims data and analytics, edge: 'smaller commercial data', evidence: 'unverified, inferred'}
+- {name: Palantir Foundry in life sciences, type: data platform, edge: 'build your own analytics', evidence: 'unverified, inferred'}
+- {name: In house data science teams at pharma, type: build option, edge: 'full control, existing licenses', evidence: 'inferred'}
+- {name: Web marketing peers to benchmark the site against (IQVIA, Veeva, Definitive Healthcare sites), type: reference set for the role, edge: 'competing for the same search terms', evidence: 'inferred'}

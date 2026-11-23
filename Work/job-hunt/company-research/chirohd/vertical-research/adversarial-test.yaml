@@ -1,0 +1,39 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open now
+  attack: A Breezy page can stay up after a role is filled, and the form was not opened
+  result: Apply buttons present, no closed notice, posting record verified earlier the same week. Hidden closure not excluded; no posted date was found.
+  status: holds, caveat
+- conclusion: This is the chiropractic software company in Georgia
+  attack: Another company may share the name
+  result: The posting text, the site, the Mainsail release and the press releases all describe the same business. No other ChiroHD found in search, which does not prove none exists.
+  status: holds
+- conclusion: The company is private equity backed
+  attack: The posting says private equity but the release says growth equity
+  result: Mainsail describes itself as growth equity; the labels differ. Practical meaning is outside capital with growth targets.
+  status: holds, wording differs
+- conclusion: The 26 million dollar round is the total funding
+  attack: CB Insights lists 34 million dollars
+  result: Total conflicts; earlier money is plausible (Ridgepeak). Use 26 million for the round, 34 million as an unverified total.
+  status: conflict stated
+- conclusion: Gabriel Doty is chief executive
+  attack: Many pages still say so
+  result: A February 2026 release replaces him with Jon Belmonte. Older pages are stale. Use Belmonte.
+  status: corrected
+- conclusion: ChiroBilling was acquired
+  attack: Only one line on the company site, no press or investor source
+  result: Unconfirmed. Treated as claimed only.
+  status: weak
+- conclusion: Rahul cannot compete for this role because of the years asked
+  attack: Postings often list ranges that are negotiable and the three code parts match the workspace work
+  result: Not decidable from public data. The years and HubSpot depth are explicit gates; no reason to reject, but no claim of fit either. Applications are Rahul's call.
+  status: open
+- conclusion: Remote United States only
+  attack: The text says remote any, location United States
+  result: The board field says remote. Whether applicants outside the United States qualify is unknown; ask the company, never assume.
+  status: unknown
+- conclusion: Reviews show a healthy product
+  attack: Review sites reward vendors that solicit reviews; only excerpts read
+  result: Support praise consistent, billing complaints recurring. Sample small on G2 (9). Treat as weak independent evidence.
+  status: holds, weak

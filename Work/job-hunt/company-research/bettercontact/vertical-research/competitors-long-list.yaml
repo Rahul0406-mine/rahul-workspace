@@ -1,0 +1,783 @@
+company: BetterContact
+written: 2026-11-12
+status: first pass, assistant written; stage facts checked against company pages by the assistant on 2026-11-12,
+  not independently reviewed
+purpose: Long list of competitors, alternatives and neighbours, with the market leaders kept as the reference point
+  and similar-stage companies tagged separately.
+verification_summary:
+  checked_on: 2026-11-12
+  checked_by: assistant, from each company's own pages (about, pricing); not independently reviewed
+  entries: 45
+  verified_with_own_page: 36
+  corrected: 19
+  unverified: 9
+  retagged: 7
+  retagged_entries:
+  - Anymail Finder (similar_stage removed, founded 2015)
+  - TitanX (similar_stage removed, 27 million dollar Series A)
+  - 'FullEnrich (review fix pass: leader, no stage facts)'
+  - 'Prospeo (review fix pass: tracker says founded 2015)'
+  - 'Persana (review fix pass: joining Rox)'
+  - 'Reverse Contact (review fix pass: no stage facts, 249 dollars a month and up)'
+  - 'Bitscale (review fix pass: no stage facts, 349 dollars a month)'
+  note: verified means the own page confirmed or corrected at least one field; fields the page did not show are
+    flagged in verification_note and stay unconfirmed. Founded year, team size and funding were rarely on the pages;
+    most stage figures remain unverified.
+  stage_classification_correction: All 23 remaining similar_stage labels changed to similar_stage_unconfirmed; entry-level
+    page checks and their historical counts are preserved.
+stage_profile_of_bettercontact:
+  note: Used to decide who counts as similar stage. All figures are third-party estimates, not company statements.
+  founded: 2022 (founders Frederic Bonnand and Roman Hipp)
+  headquarters: Lyon or Paris, France (sources disagree)
+  funding: none found, described as bootstrapped
+  team: about 4 people in most sources; one source says 1 to 10
+  revenue: about 1 million dollars by June 2024 (Latka, self reported tracker)
+  price_unit: credits; Starter 15 dollars a month for 200 credits, Pro 49 dollars for 1,000, Enterprise from 799
+    dollars
+  segment: agencies and small sales teams
+  sources:
+  - https://getlatka.com/companies/bettercontact.rocks
+  - https://yespress.io/bettercontact
+  - https://syncgtm.com/blog/bettercontact-alternatives
+  - https://www.enginy.ai/it/blog/best-waterfall-enrichment-tools
+tags:
+  leader: Market leader or large incumbent; the reference point for the vertical (north star).
+  similar_stage: Confirmed match to the stated founding period, team size, funding and commercial model criteria;
+    no entry currently establishes all criteria.
+  direct_waterfall: Runs several data providers in sequence.
+  single_source: One data source, no waterfall.
+  platform: Enrichment sits inside a bigger workflow or outreach platform.
+  adjacent: Neighbouring category; kept, tagged, not dropped.
+  similar_stage_unconfirmed: Candidate for stage comparison; at least one required stage fact is missing or unverified.
+    Not a confirmed stage match.
+discovery_routes_used:
+- G2 and aggregator alternatives pages (G2 page returned 403 to the first pass fetch, so only snippets were read
+  then; the retry read the first 10 of 43 reviews in Chrome (vr-bc-24))
+- Vendor and affiliate roundups for BetterContact and FullEnrich alternatives (syncgtm, enginy, cleanlist, prospeo,
+  knowlee, hackceleration, leadsforge, tomba)
+- Clay's own provider pages
+- Funding and revenue trackers for stage matching (Latka, CB Insights snippets, directories)
+routes_run_in_retry:
+- X search for bettercontact read in Chrome (about 40 posts, 2023 to 2026; claims vr-bc-26 to vr-bc-28)
+- GTM Ranked summaries of Reddit threads (claims vr-bc-01 to vr-bc-06; the Chrome tool refuses reddit.com, so the
+  Reddit text is secondhand but quotes carry subreddit and date)
+- A practitioner LinkedIn post on waterfall order (claim vr-bc-32)
+routes_still_not_run:
+- Product Hunt and Y Combinator lists
+- Crunchbase and Tracxn similar company lists
+- Capterra (blocked by a bot check, not bypassed), Trustpilot (no company page exists)
+- G2 category page (the product page was read, but only the first 10 of 43 reviews show without a sign in; vr-bc-24)
+competitors:
+- name: Clay
+  tags:
+  - leader
+  - platform
+  - direct_waterfall
+  category: Spreadsheet style workflow tool with a waterfall builder over 75 to 200 plus providers (counts differ
+    by source)
+  pricing: Free; Launch from 185 dollars a month; Growth 446 annual to 495 monthly; Enterprise custom
+  stage_signal: Founded 2017 in Brooklyn; raised 115 million dollars at a 7.1 billion dollar valuation (own about
+    page); large, venture backed
+  source: https://www.clay.com/waterfall-enrichment?id=44
+  evidence: company page plus vendor roundups
+  verified_from: https://www.clay.com/about
+  verified_from_also: https://www.clay.com/pricing
+  verified_at: 2026-11-12
+  corrected:
+  - 'pricing: Launch 167 to 185 -> Launch from 185 a month (167 not on the page)'
+- name: Apollo.io
+  tags:
+  - leader
+  - platform
+  category: Contact database with sequences, dialer and a waterfall add on
+  pricing: Free; Basic 49 dollars per user per month up to Organization 119 to 149
+  stage_signal: 275 million plus contacts claimed; large, venture backed
+  source: https://syncgtm.com/blog/bettercontact-alternatives
+  evidence: vendor roundup; Apollo is also a BetterContact data source per a secondhand account
+  verified: unverified
+  unverified_reason: Own pricing page names Free, Basic, Professional and Custom plans and credits but shows no
+    prices in the readable text; about page returned 404
+  attempted_url: https://www.apollo.io/pricing
+  verified_at: 2026-11-12
+- name: ZoomInfo
+  tags:
+  - leader
+  - adjacent
+  category: Proprietary global B2B database
+  pricing: Free to start (ZoomInfo Lite, no credit card) with consumption credits; larger contracts custom
+  stage_signal: Founded 2007 as DiscoverOrg; public company on Nasdaq (ticker GTM); 500 million contacts claimed
+  source: https://www.enginy.ai/it/blog/best-waterfall-enrichment-tools
+  evidence: vendor roundup
+  verified_from: https://www.zoominfo.com/about
+  verified_at: 2026-11-12
+  corrected:
+  - 'pricing: Custom, from about 15,000 dollars a year -> Free to start with consumption credits, custom above that'
+- name: Cognism
+  tags:
+  - leader
+  category: Enterprise phone and contact data for Europe and the United Kingdom, human verified mobiles
+  pricing: Custom annual contract, about 15,000 to 50,000 dollars a year
+  stage_signal: Founded 2015 (own about page); raised a Series C; acquired Kaspr in 2022. Price not shown on the
+    about page
+  source: https://syncgtm.com/blog/bettercontact-alternatives
+  evidence: vendor roundup
+  verified_from: https://www.cognism.com/about-us
+  verified_at: 2026-11-12
+- name: FullEnrich
+  tags:
+  - leader
+  - direct_waterfall
+  category: Managed waterfall, pay only for verified results, 15 to 25 plus providers (counts differ)
+  pricing: Free trial 50 credits; Pro 55 dollars a month for 1,000 credits (0.055 per credit); larger tiers up to
+    100,000 plus credits
+  stage_signal: Closest direct rival; stage facts not yet gathered
+  source: https://fullenrich.com/content/waterfall-enrichment-tools
+  evidence: company page; G2 lists it as best overall alternative
+  verified_from: https://fullenrich.com/pricing
+  verified_at: 2026-11-12
+  verification_note: Own pages state no founding year, funding or team size, so stage is not confirmed; similar_stage
+    tag removed in the review fix pass.
+  corrected:
+  - 'pricing: 29 dollars for 500 credits, Growth 99, Scale 249 -> Pro 55 for 1,000 credits shown; the 29 dollar
+    tier is not shown'
+  retagged_in_review: 'similar_stage removed: it is tagged leader and its own pages state no founding year, funding
+    or team size, so no stage fact supports similar stage.'
+- name: Lusha
+  tags:
+  - leader
+  - single_source
+  category: EU strong single provider with a fallback mode
+  pricing: Free 40 credits a month; Starter 49.90, Pro 69.90, Premium 399.90 dollars a month (monthly billing, annual
+    about 25 percent less); Scale custom
+  source: https://www.knowlee.ai/blog/tools/fullenrich-alternatives
+  evidence: vendor roundup; also a BetterContact data source per roundups
+  verified_from: https://www.lusha.com/pricing/
+  verified_at: 2026-11-12
+  corrected:
+  - 'pricing: Pro 29 to 49, Premium 69 to 79 per user -> Starter 49.90, Pro 69.90, Premium 399.90 per month'
+- name: RocketReach
+  tags:
+  - leader
+  - single_source
+  category: Contact database
+  pricing: Essentials 99, Pro 199, Ultimate 399 dollars a month
+  source: https://prospeo.io/s/bettercontact-alternatives
+  evidence: vendor roundup; also a BetterContact data source per a secondhand account
+  verified: unverified
+  unverified_reason: Own pricing page shows only that team plans start at 6 thousand dollars a year; individual
+    plan prices and company facts are not in the readable text; about page returned 404
+  attempted_url: https://rocketreach.co/pricing
+  verified_at: 2026-11-12
+- name: Hunter.io
+  tags:
+  - leader
+  - single_source
+  category: Entry level email finder
+  pricing: Free 50 credits; Starter 49 dollars a month monthly or 34 annual for 2,000 credits; Growth 149 or 104;
+    Scale 299 or 209
+  stage_signal: Small remote team of about 30 people listed on its about page; cofounders Antoine Finkelstein and
+    Francois Grante
+  source: https://www.knowlee.ai/blog/tools/fullenrich-alternatives
+  evidence: vendor roundup
+  verified_from: https://hunter.io/pricing
+  verified_from_also: https://hunter.io/about
+  verified_at: 2026-11-12
+  corrected:
+  - 'pricing: From 34 a month for 500 searches -> 49 monthly (34 annual billing) for 2,000 credits'
+- name: Snov.io
+  tags:
+  - leader
+  - single_source
+  - platform
+  category: Email finder plus outreach
+  stage_signal: Founded 2017 or 2018; about 200 employees on one directory; funding figures conflict (40 thousand
+    versus 2.1 million dollars)
+  source: https://www.cbinsights.com/company/snovio
+  evidence: aggregator, conflicting
+  verified: unverified
+  unverified_reason: Own about page shows a 2022 milestone of 100 people and a five year anniversary in 2022 (so
+    about 2017), but the founded year and team figures render blank; funding not stated; price unit confirmed as
+    credits, recipients and enrichment tokens, entry price not read
+  attempted_url: https://snov.io/about
+  verified_at: 2026-11-12
+- name: Kaspr
+  tags:
+  - leader
+  - single_source
+  category: LinkedIn phone and email lookup, Chrome extension
+  pricing: Free 15 email credits; Starter 49 per user per month annual or 65 monthly; Business 79 annual or 99 monthly
+  stage_signal: 35 plus employees; part of Cognism since 2022 (own page)
+  source: https://syncgtm.com/blog/bettercontact-alternatives
+  evidence: vendor roundup
+  verified_from: https://www.kaspr.io/pricing
+  verified_from_also: https://www.kaspr.io/about-us
+  verified_at: 2026-11-12
+  verification_note: Owned by Cognism, so it is a subsidiary, not an independent leader; tag kept.
+  corrected:
+  - 'pricing: Starter 49, Business 79 -> those are annual billing prices; monthly billing is 65 and 99'
+- name: ContactOut
+  tags:
+  - leader
+  - single_source
+  category: LinkedIn based cascade for personal and mobile data
+  pricing: From 29 to 49 dollars per user per month
+  source: https://www.knowlee.ai/blog/tools/fullenrich-alternatives
+  evidence: vendor roundup; named as a BetterContact phone provider in a secondhand account
+  verified: unverified
+  unverified_reason: Own pricing page renders "Talk to us" with no amounts; about page returned 404
+  attempted_url: https://contactout.com/pricing
+  verified_at: 2026-11-12
+- name: Wiza
+  tags:
+  - single_source
+  category: LinkedIn Sales Navigator export and email finder
+  stage_signal: Founded 2014 per one comparison; own page does not say (about page returned 404)
+  pricing: Free 20 emails and 5 phones; Email plan 83 dollars a month per user billed 990 a year; Email plus Phone
+    166 billed 1,990 a year; 199 a month plan with 500 emails and 500 phones
+  source: https://fullenrich.com/tools/Wiza-vs-Datagma
+  evidence: competitor comparison page
+  verified_from: https://wiza.co/pricing
+  verified_at: 2026-11-12
+  verification_note: Pricing was missing before; added. Founding year still unconfirmed.
+- name: Surfe
+  tags:
+  - single_source
+  - platform
+  category: LinkedIn Chrome extension with cascade; not built for lists over 500
+  pricing: Free; Essential 49 dollars per user per month monthly or 39 annual (150 email and 50 mobile credits a
+    month)
+  source: https://www.knowlee.ai/blog/tools/fullenrich-alternatives
+  evidence: vendor roundup
+  verified_from: https://www.surfe.com/pricing/
+  verified_at: 2026-11-12
+  verification_note: Founders David Chevalier and Romain Ginestou listed; team size number did not render.
+- name: Explorium
+  tags:
+  - leader
+  - adjacent
+  category: B2B data platform for AI agents, contact, company and signal data, API and server for agents; not a
+    waterfall
+  pricing: Free trial 100 credits; Lite 29.99 for 500 credits; Starter 149.99 for 5,000; Growth 749.99 for 30,000;
+    Scale 7,499.99 for 500,000
+  stage_signal: Own about page banner says the AgentSource product will be discontinued on 2 December 2026; Tel
+    Aviv, New York, San Francisco; founders Omer Har and Or Tamir
+  source: https://syncgtm.com/blog/bettercontact-alternatives
+  evidence: vendor roundup
+  verified_from: https://www.explorium.ai/pricing/
+  verified_from_also: https://www.explorium.ai/about-us/
+  verified_at: 2026-11-12
+  verification_note: 'Price list confirmed. Notable: product shutdown notice on its own site.'
+- name: Findymail
+  tags:
+  - similar_stage_unconfirmed
+  - single_source
+  category: Email finder built around Sales Navigator and Apollo users
+  pricing: Basic 49 dollars a month for 1,000 finder and 1,000 verifier credits (email 1 credit, phone 10); Individual
+    plan 99 a month; CRM enrichment from 500 a month annual
+  stage_signal: Founded 2022, about 9 employees, about 1.4 million dollars revenue in 2024 (Latka), bootstrapped
+    per Latka; one investor, TinySeed, per CB Insights (unverified)
+  source: https://getlatka.com/companies/findymail.com
+  evidence: self reported tracker
+  verified_from: https://www.findymail.com/pricing
+  verified_at: 2026-11-12
+  verification_note: Page says nothing on founding year, team or funding, so the stage figures from Latka stay unverified.
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: LeadMagic
+  tags:
+  - similar_stage_unconfirmed
+  - direct_waterfall
+  category: API first waterfall enrichment with job change alerts
+  pricing: Essential 99 dollars a month (5,000 credits) or 990 a year; Growth 249; Professional 499; Ultimate 849
+  stage_signal: Founded 2022 (one source says 2018), about 8 employees, about 1.2 million dollars revenue 2024,
+    no funding (Latka)
+  source: https://getlatka.com/companies/leadmagic.io
+  evidence: self reported tracker, sources disagree
+  verified_from: https://leadmagic.io/pricing
+  verified_at: 2026-11-12
+  verification_note: Own pages state no founding year, team or funding; stage unconfirmed.
+  corrected:
+  - 'pricing: From 41 dollars a month, annual billing only -> from 99 a month monthly or 990 a year (about 82.50
+    a month)'
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Icypeas
+  tags:
+  - similar_stage_unconfirmed
+  - single_source
+  category: Email finder and enrichment, French
+  stage_signal: 'Founded 2022 and four teammates (own about page): two cofounders, a sales representative and a
+    customer success manager'
+  pricing: 1,000 credit entry tier; Premium 39 a month for 4,000 credits; Advanced 89 for 10,000; Hypergrowth 499
+    for 100,000 (plus VAT)
+  source: https://www.icypeas.com/about
+  evidence: company page
+  verified_from: https://www.icypeas.com/about
+  verified_from_also: https://www.icypeas.com/pricing
+  verified_at: 2026-11-12
+  corrected:
+  - 'stage_signal: founding year not found -> founded 2022'
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Enrow
+  tags:
+  - similar_stage_unconfirmed
+  - direct_waterfall
+  category: Simple cascade interface, pay as you go, Chrome extension
+  pricing: Start 17 dollars a month for 1,000 credits; Pro 87 for 10,000; Scale 397 for 50,000
+  stage_signal: Two co-founders listed; funding not available
+  source: https://startup-seeker.com/company/enrow~io
+  evidence: directory
+  verified_from: https://enrow.io/pricing
+  verified_at: 2026-11-12
+  verification_note: About page returned 404; cofounder and funding facts stay on the directory only.
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Datagma
+  tags:
+  - similar_stage_unconfirmed
+  - single_source
+  category: EU based enrichment with a strong direct mobile focus, Chrome extension
+  pricing: Free 100 credits a month (100 emails or 3 phones); Regular 49 monthly or 39 annual for 3,000 credits;
+    99 or 79 for 7,500; 249 or 209 for 22,500
+  stage_signal: Tracker lists 2024 founding, 3 people, about 450 thousand dollars revenue; looks unreliable
+  source: https://getlatka.com/companies/datagma.com/competitors
+  evidence: self reported tracker, low trust; also a BetterContact phone provider per secondhand account
+  verified_from: https://www.datagma.com/pricing
+  verified_at: 2026-11-12
+  verification_note: Founding year and team not on its pages (about page returned 404); tracker stage figures stay
+    doubtful.
+  corrected:
+  - 'pricing: Free 90 emails and 3 phones -> Free 100 credits (100 emails or 3 phones)'
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Anymail Finder
+  tags:
+  - single_source
+  category: Email finder
+  stage_signal: Founded 2015 (own about page), described as a small focused team, no headcount; so not a 2022 stage
+    company
+  pricing: From 29 dollars a month for 400 credits; 49 for 1,000; 89 for 2,000
+  source: https://www.dropcontact.com/the-best-email-finder
+  evidence: competitor page
+  verified_from: https://anymailfinder.com/about
+  verified_from_also: https://anymailfinder.com/pricing
+  verified_at: 2026-11-12
+  corrected:
+  - 'tags: [similar_stage, single_source] -> [single_source]'
+  retag_reason: 'Removed similar_stage: founded 2015 per its own page, outside the around 2022 definition.'
+- name: Prospeo
+  tags:
+  - single_source
+  category: Email first enrichment with its own infrastructure and Sales Navigator export
+  pricing: Free 100 credits a month; paid plans with 2,000, 5,000 and 15,000 monthly credits; yearly 888 (74 a month)
+    and 2,241 (187 a month) shown for the larger two
+  stage_signal: Tracker says founded 2015, about 29 employees, about 3.2 million dollars revenue 2025, no funding;
+    the tracker entity may be a Polish company and not the same one
+  source: https://getlatka.com/companies/prospeo.com.pl
+  evidence: self reported tracker, entity unconfirmed; publisher of a BetterContact alternatives page
+  verified_from: https://prospeo.io/pricing
+  verified_at: 2026-11-12
+  verification_note: Starter 39, Growth 99, Pro 199 monthly prices not readable in the page text; about page has
+    no company facts, so stage stays tracker only.
+  corrected:
+  - 'pricing: Free 75 credits -> Free 100 credits a month'
+  retagged_in_review: 'similar_stage removed: a tracker says founded 2015, outside the around 2022 definition (entity
+    unconfirmed).'
+- name: Dropcontact
+  tags:
+  - similar_stage_unconfirmed
+  - single_source
+  category: General Data Protection Regulation focused enrichment, data hosted in Europe, duplicate cleaning
+  pricing: Starter 79 euros a month; Growth 120 euros; Enterprise from 200,000 credits a month; 50 free credits
+  stage_signal: not found
+  source: https://www.enginy.ai/it/blog/best-waterfall-enrichment-tools
+  evidence: vendor roundup
+  verified_from: https://www.dropcontact.com/pricing
+  verified_at: 2026-11-12
+  verification_note: Credit count of the 79 euro tier not shown; about page returned 404, no stage facts.
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Cleanlist
+  tags:
+  - similar_stage_unconfirmed
+  - direct_waterfall
+  category: Managed waterfall over 25 plus providers, billed per verified result, plus agents and sequences
+  pricing: Free 50 credits per workspace; Starter 49 per seat monthly or 37 annual (750 credits); Pro 89 or 67 (1,500
+    credits)
+  stage_signal: Founded in Toronto in 2024 (own about page); 10,000 plus users claimed; founders include a cofounder
+    and chief marketing officer
+  source: https://www.cleanlist.ai/blog/2026-02-14-best-waterfall-enrichment-tools-2026
+  evidence: vendor page about itself
+  verified_from: https://www.cleanlist.ai/pricing
+  verified_from_also: https://www.cleanlist.ai/about
+  verified_at: 2026-11-12
+  corrected:
+  - 'stage_signal: not found -> founded 2024 in Toronto'
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: SyncGTM
+  tags:
+  - similar_stage_unconfirmed
+  - direct_waterfall
+  - platform
+  category: Waterfall plus buying signals and customer relationship management sync, 50 plus providers
+  pricing: Solo 49 dollars a month (1,000 credits); Starter 99 (3,000); Pro 249 (10,000); Business 649 (40,000);
+    work email 1 credit, mobile 12; waterfall over 20 plus vendors
+  stage_signal: not found
+  source: https://syncgtm.com/blog/bettercontact-alternatives
+  evidence: vendor page about itself
+  verified_from: https://syncgtm.com/pricing
+  verified_at: 2026-11-12
+  verification_note: About page returned 404; stage not on its pages.
+  corrected:
+  - 'pricing: Starter 99, Growth 249, Scale 499 -> Starter 99, Pro 249, Business 649 plus a Solo 49 tier; waterfall
+    20 plus vendors, not 50 plus'
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Waterfall.io
+  tags:
+  - similar_stage_unconfirmed
+  - direct_waterfall
+  category: Outcome based waterfall over 30 plus sources, job change endpoints
+  pricing: Not published; pay for what you use, no monthly commitment; talk to the team, likely a founder
+  stage_signal: not found
+  source: https://www.cleanlist.ai/blog/2026-02-14-best-waterfall-enrichment-tools-2026
+  evidence: competitor roundup
+  verified_from: https://waterfall.io
+  verified_at: 2026-11-12
+  verification_note: Operated by Waterfall Data, a limited liability company; aggregates 30 plus vendors. No stage
+    facts on page.
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Persana
+  tags:
+  - platform
+  category: AI prospecting workspace, 100 plus sources, research agents
+  pricing: Free 50 credits; Starter 85 dollars a month for 2,000 credits; Growth 151 a month annual; Pro 400 annual
+    for 216,000 credits a year
+  stage_signal: not found
+  source: https://www.cleanlist.ai/blog/2026-02-14-best-waterfall-enrichment-tools-2026
+  evidence: competitor roundup
+  verified_from: https://www.persana.ai/pricing
+  verified_at: 2026-11-12
+  verification_note: 'Own page banner: "We are joining forces with Rox", so it may no longer be an independent small
+    company (vr-bc-30).'
+  corrected:
+  - 'stage_signal: not found -> own page banner says it is joining forces with Rox; independent status uncertain;
+    similar_stage tag removed'
+  retagged_in_review: 'similar_stage removed: its own page banner says it is joining forces with Rox, so it may
+    no longer be an independent small company.'
+- name: Enginy
+  tags:
+  - similar_stage_unconfirmed
+  - platform
+  category: End to end platform combining enrichment, list building and outreach, over 30 providers
+  pricing: Custom credit tiers
+  stage_signal: not found
+  source: https://www.enginy.ai/it/blog/best-waterfall-enrichment-tools
+  evidence: vendor page about itself
+  verified: unverified
+  unverified_reason: Own pricing page text is unreadable SVG data; homepage shows no company facts; pricing page
+    title says formerly Genesy
+  attempted_url: https://www.enginy.ai/pricing
+  verified_at: 2026-11-12
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Leadsforge
+  tags:
+  - similar_stage_unconfirmed
+  - platform
+  category: Lead finding and enrichment; publishes a BetterContact comparison
+  stage_signal: Launched April 2025 as part of the Salesforge product group; founders met in early 2023 via Y Combinator
+    matching; 100 free credits
+  source: https://www.leadsforge.ai/comparison/bettercontact-vs-leadsforge
+  evidence: vendor page about itself
+  verified_from: https://www.leadsforge.ai/about
+  verified_from_also: https://www.leadsforge.ai/pricing
+  verified_at: 2026-11-12
+  verification_note: Plan amounts not readable; price unit is credits.
+  corrected:
+  - 'stage_signal: not found -> product launched April 2025 inside the Salesforge group'
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Tomba
+  tags:
+  - similar_stage_unconfirmed
+  - single_source
+  category: Email finder and verifier with credit tiers and rate limits; publishes a BetterContact review
+  stage_signal: Founded 2021, Delaware company, 150,000 plus users claimed; no headcount
+  pricing: Free 25 credits; Basic 49 a month (37 annual) for 2,500; Growth 89 for 5,000; Pro 199 for 20,000
+  source: https://tomba.io/blog/bettercontact-pricing-reviews-pros-and-cons
+  evidence: vendor page about itself
+  verified_from: https://tomba.io/about
+  verified_from_also: https://tomba.io/pricing
+  verified_at: 2026-11-12
+  corrected:
+  - 'category: flat rate pricing -> credit tiers with rate limits'
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Reverse Contact
+  tags:
+  - adjacent
+  category: People and company data API, 800 million plus profiles; appears in its own alternatives lists
+  stage_signal: not found
+  pricing: Credit packs from 100 dollars; unlimited plans Go 249, Plus 449, Max 699 a month
+  source: https://prospeo.io/s/reverse-contact-alternatives
+  evidence: competitor page, only the title was seen
+  verified_from: https://reversecontact.com/pricing
+  verified_at: 2026-11-12
+  verification_note: Stage facts not on page; at 249 a month and up it is not a cheap credit seller.
+  corrected:
+  - 'category: contact enrichment -> data API with unlimited monthly plans from 249 a month'
+  retagged_in_review: 'similar_stage removed: no stage facts found, and unlimited plans from 249 dollars a month
+    put it outside the cheap credit seller definition.'
+- name: Knowlee 4Sales
+  tags:
+  - adjacent
+  category: Agent based operator doing enrichment, discovery and outbound
+  pricing: From 499 euros a month
+  stage_signal: Own pages now sell a company brain platform deployed in 3 to 4 weeks, led by Matteo Mirabelli, Milan
+    and San Francisco; no price shown
+  source: https://www.knowlee.ai/blog/tools/fullenrich-alternatives
+  evidence: vendor page about itself
+  verified_from: https://www.knowlee.ai/about
+  verified_at: 2026-11-12
+  corrected:
+  - 'category: agent based operator doing enrichment -> company brain platform; 499 euro price not on its about
+    page (vr-bc-31); it comes from a Knowlee blog roundup'
+- name: Veerview
+  tags:
+  - similar_stage_unconfirmed
+  - direct_waterfall
+  category: Waterfall enrichment across 15 plus providers and 500 million plus contacts with mobile confidence scoring;
+    veerview.com is a sister agency site
+  stage_signal: not found; claim made by a person promoting it on X, so a vendor claim
+  pricing: Pay per valid result, unlimited credit rollover; amounts not shown
+  source: https://x.com/search?q=bettercontact&f=live
+  evidence: promotional post on X
+  verified_from: https://veerview.ai
+  verified_at: 2026-11-12
+  verification_note: Stage facts not on page; a founder named TJ appears in testimonials on the agency site.
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: BetterEnrich
+  tags:
+  - similar_stage_unconfirmed
+  - direct_waterfall
+  category: Waterfall over 20 plus providers inside a workspace with customer relationship management sync
+  stage_signal: not found
+  pricing: 100 free credits, verified hits only; credit rates such as work email waterfall 1.25 credits, mobile
+    16; one bill
+  source: https://syncgtm.com/blog/betterenrich-alternatives
+  evidence: competitor page and X post
+  verified_from: https://betterenrich.com
+  verified_at: 2026-11-12
+  verification_note: The www host has a certificate for catchallverifier.com, so the company may be tied to that
+    domain. No team or funding facts.
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Ocean.io
+  tags:
+  - adjacent
+  category: Company lookalike and market mapping, used before enrichment in agency stacks
+  pricing: Growth from 250 dollars a month billed annually (3,000 a year) with 60,000 credits a year; free trial;
+    85 million company index
+  source: https://x.com/search?q=bettercontact&f=live
+  evidence: several practitioner posts name it as the step before BetterContact
+  verified_from: https://ocean.io/pricing
+  verified_at: 2026-11-12
+  verification_note: No stage facts on page (about page returned 404).
+- name: AI Ark
+  tags:
+  - similar_stage_unconfirmed
+  - adjacent
+  category: Lead lists and LinkedIn URL to verified email, lookalike company search
+  source: https://www.linkedin.com/posts/cantimagur_a-bad-enrichment-decision-is-building-your-activity-7526239222568022017-Epqc
+  evidence: practitioner LinkedIn post
+  verified: unverified
+  unverified_reason: Own pricing page describes credit plans (Starter up to 30 thousand credits, Builder, Scale)
+    with no amounts for the entry plan; about page returned 404; homepage says loved by 5,000 plus teams
+  attempted_url: https://ai-ark.com/pricing
+  verified_at: 2026-11-12
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: LeadOcean
+  tags:
+  - similar_stage_unconfirmed
+  - adjacent
+  category: Flat fee, large coverage contact data, placed first in one practitioner waterfall
+  pricing: Free 1,000 records; Solo from 97 a month; Agency 497 a month; no credits, billed by pace (speed limit)
+  source: https://www.linkedin.com/posts/cantimagur_a-bad-enrichment-decision-is-building-your-activity-7526239222568022017-Epqc
+  evidence: practitioner LinkedIn post
+  verified_from: https://leadocean.io
+  verified_at: 2026-11-12
+  verification_note: Stage facts not stated; 693 million profiles claimed.
+  corrected:
+  - 'pricing: flat fee -> confirmed flat monthly plans, no credits (97 and 497 a month)'
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: GetProspect
+  tags:
+  - similar_stage_unconfirmed
+  - single_source
+  category: Email finder; named by a Reddit commenter as a newer alternative
+  pricing: Email finder from 49 dollars a month for 1,000 emails and 2,000 verifications, 34 annual
+  stage_signal: Own page says bootstrapped by a small team; founder and chief executive Dmytro Shulha
+  source: https://gtmranked.com/tools/bettercontact/
+  evidence: aggregator summary of a Reddit thread
+  verified_from: https://getprospect.com
+  verified_at: 2026-11-12
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Connectrate
+  tags:
+  - similar_stage_unconfirmed
+  - single_source
+  category: Contact data tool named in a reply to a request for a BetterContact companion
+  source: https://x.com/search?q=bettercontact&f=live
+  evidence: one X reply
+  verified: unverified
+  unverified_reason: Own site did not load for the extract tool on two hostnames
+  attempted_url: https://connectrate.com
+  verified_at: 2026-11-12
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: TitanX
+  tags:
+  - adjacent
+  category: Precision dialer for sales teams with phone intent scoring; not an enrichment credit tool
+  pricing: 375 dollars per seat per month paid annually, three seat minimum
+  stage_signal: Raised 27 million dollars Series A from Updata Partners (own page); remote company
+  source: https://gtmranked.com/tools/bettercontact/
+  evidence: aggregator summary of a Reddit thread
+  verified_from: https://www.titanx.io
+  verified_from_also: https://www.titanx.io/pricing
+  verified_at: 2026-11-12
+  corrected:
+  - 'tags: [similar_stage, platform] -> [adjacent]'
+  - 'category: lead data and outreach -> precision dialer'
+  retag_reason: 'Removed similar_stage: 27 million dollar Series A and a per seat dialer product.'
+- name: GetLeads
+  tags:
+  - similar_stage_unconfirmed
+  - single_source
+  category: Lead data provider placed first in a do it yourself provider chain
+  source: https://x.com/search?q=bettercontact&f=live
+  evidence: X post with 14 thousand views
+  verified: unverified
+  unverified_reason: Own homepage shows a lead database for AI agents with 542 million plus contacts and 1,000 free
+    credits; no price or company facts shown
+  attempted_url: https://getleads.io
+  verified_at: 2026-11-12
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Bitscale
+  tags:
+  - platform
+  category: Clay alternative with enrichment workflows
+  pricing: Free; Growth 349 dollars a month; Booster 799; Enterprise from 15 thousand a year; 10 percent off annual
+  source: https://gtmranked.com/compare/bettercontact-vs-clay/
+  evidence: aggregator, named as promoted in Reddit threads
+  verified_from: https://www.bitscale.ai/pricing
+  verified_at: 2026-11-12
+  verification_note: No stage facts on page; Growth at 349 is above the cheap credit seller range.
+  retagged_in_review: 'similar_stage removed: no stage facts found, and Growth at 349 dollars a month is above the
+    cheap credit seller range.'
+- name: Floqer
+  tags:
+  - similar_stage_unconfirmed
+  - platform
+  category: Clay alternative with enrichment workflows
+  pricing: Free 100 credits; self serve 49 to 999 dollars a month (49 buys 3,630 credits); unlimited seats
+  source: https://gtmranked.com/compare/bettercontact-vs-clay/
+  evidence: aggregator, named as promoted in Reddit threads
+  verified_from: https://www.floqer.com/pricing
+  verified_at: 2026-11-12
+  verification_note: Page claims 1,500 plus teams; no founding or headcount.
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Airscale
+  tags:
+  - similar_stage_unconfirmed
+  - platform
+  category: Clay alternative with enrichment workflows
+  pricing: Paid plans from 49 dollars a month, 14 day free trial; credits never expire; 50 plus data sources
+  source: https://gtmranked.com/compare/bettercontact-vs-clay/
+  evidence: aggregator, named as promoted in Reddit threads
+  verified_from: https://airscale.io
+  verified_at: 2026-11-12
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: pipe0
+  tags:
+  - similar_stage_unconfirmed
+  - platform
+  category: Clay alternative with enrichment workflows
+  pricing: Pay as you go 0.035 dollars per credit; plans 49 (1,600 credits), 149 (5,000), 349 (12,000)
+  stage_signal: Founder Florian Martens, Berlin and San Francisco; no headcount
+  source: https://gtmranked.com/compare/bettercontact-vs-clay/
+  evidence: aggregator, named as promoted in Reddit threads
+  verified_from: https://pipe0.com/pricing
+  verified_from_also: https://pipe0.com
+  verified_at: 2026-11-12
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+- name: Freckle
+  tags:
+  - similar_stage_unconfirmed
+  - adjacent
+  category: CRM enrichment, listed beside Findymail and BetterContact in one practitioner stack
+  source: https://x.com/search?q=bettercontact&f=live
+  evidence: X post
+  verified: unverified
+  unverified_reason: Own homepage shows 250 free credits and a terminal first positioning for coding agents; pricing
+    and company facts not readable (FAQ placeholders)
+  attempted_url: https://www.freckle.io
+  verified_at: 2026-11-12
+  stage_classification_note: Candidate only. The existing record does not establish all of founding period, team
+    size and funding criteria; product similarity alone does not establish company stage.
+other_ways_to_solve_it:
+- Several provider subscriptions, run by hand (already in competitors-1.yaml)
+- Build own waterfall in Clay (listed above under Clay)
+supply_side_not_competitors:
+  note: Possible suppliers, based on secondhand evidence. Supplier and competitor relationships can coexist; overlapping
+    names also remain in the competitor list. Do not add this supplier list to competitor totals.
+  names:
+  - People Data Labs
+  - ContactOut
+  - Selligence
+  - Apollo
+  - RocketReach
+  - Datagma
+  - Lusha
+  source: https://www.breakcold.com/it/blog/bettercontact-rocks-review
+counts:
+  total_entries: 45
+  leaders_or_incumbents: 12
+  similar_stage: 0
+  similar_stage_before_verification: 30
+  similar_stage_note: The previous 23 similar_stage tags are now similar_stage_unconfirmed. None establishes every
+    stated stage criterion in the existing evidence.
+  note: Some entries carry two tags, so the tag counts do not add up to the total.
+  similar_stage_unconfirmed: 23
+unverified_stage_facts: All 23 stage candidates remain unconfirmed. Own-page confirmation of price or product is
+  not stage verification. The BetterContact baseline is itself uncertain, so no precise stage ranking is established.
+verification_and_validation_tools_seen:
+  note: Not competitors but part of the same stack, so they matter to the problem. Seen in the same practitioner
+    posts.
+  names:
+  - BounceBan
+  - Bouncer
+  - ZeroBounce
+  - NeverBounce
+  - MillionVerifier
+  - Scrubby
+  source: https://x.com/search?q=bettercontact&f=live
+diy_threat:
+  note: A practitioner post with about 14 thousand views tells readers to stop paying a markup for waterfall tools
+    and chain the providers on their own server in the order GetLeads, Icypeas, Prospeo, LeadMagic, FullEnrich,
+    Findymail, BetterContact, Datagma, Apollo. BetterContact appears as one link in a chain, which is a different
+    threat from a rival waterfall.
+  source: https://x.com/search?q=bettercontact&f=live
+  claim_id: vr-bc-28

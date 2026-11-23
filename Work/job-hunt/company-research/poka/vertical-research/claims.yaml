@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+claims:
+- {id: pkv-01, statement: 'The role is open on 2026-11-14: apply button and form present; listed on the board feed, updated 2026-11-03', source: 'pks-01 pks-03', type: observed, state: read}
+- {id: pkv-02, statement: 'The posting calls the hire Poka first GTM engineer and says the stack is already built (Salesforce, HubSpot, Gong, Clay, 6sense, Conversica, Claude Enterprise)', source: pks-03, type: observed, state: read}
+- {id: pkv-03, statement: 'One duty is to close the gap between tools bought and tools used', source: pks-03, type: observed, state: read}
+- {id: pkv-04, statement: 'The application form requires US or Canada residence and no sponsorship need now or later', source: pks-03, type: observed, state: read}
+- {id: pkv-05, statement: 'Poka is owned by IFS (agreement announced 2023-06-20)', source: pks-04, type: claimed, state: excerpt}
+- {id: pkv-06, statement: 'AI Studio (no-code agent builder for operations teams) and an MCP server were announced June 2026 with general availability planned October 2026', source: 'pks-05 pks-06', type: claimed, state: excerpt}
+- {id: pkv-07, statement: 'AI Studio targets plant managers and continuous improvement teams, not software developers', source: pks-06, type: claimed, state: excerpt}
+- {id: pkv-08, statement: 'G2 shows Poka about 4.6 to 4.7 from 209 to 222 reviews, versus Augmentir 4.4 from 24 and Tulip 4.5 from 36', source: pks-07, type: claimed, state: excerpt}
+- {id: pkv-09, statement: 'Pricing is quote based and rollout services can raise total cost', source: pks-09, type: claimed, state: excerpt}
+- {id: pkv-10, statement: 'Poka partnership with AVEVA may be affected by IFS ownership', source: pks-04, type: inferred, state: excerpt}
+- {id: pkv-11, statement: 'IFS runs forward deployed engineers (Nexus Black) for industrial AI use cases; no link to Poka shown', source: pks-10, type: claimed, state: excerpt}
+- {id: pkv-12, statement: 'Third party overview: advanced analytics not best in class; customization takes effort; value falls when adoption is weak', source: pks-07, type: claimed, state: excerpt}
+- {id: pkv-13, statement: 'Board shows only 3 jobs (one GTM, one customer success, one implementation); the posting is the only revenue technology role', source: pks-01, type: observed, state: read}

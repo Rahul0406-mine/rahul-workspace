@@ -1,0 +1,30 @@
+company: Salesloft (now operating as Clari + Salesloft)
+domain: salesloft.com
+checked: '2026-11-19'
+review_status: first pass, no independent review
+facts:
+- id: sl-01
+  fact: 'Clari and Salesloft completed a merger announced 2025-12-03 and operate as Clari + Salesloft under chief executive Steve Cox (formerly chief executive of Employ). The August 2025 agreement had named Andy Byrne (Clari) to lead, so the leader changed at close. The company newsroom release does not say who acquired whom and gives no deal terms. A search summary says Silver Lake backed Clari was the acquirer; not confirmed by a read page.'
+  label: claimed, company newsroom release read 2026-11-19; acquirer detail from search summary only
+- id: sl-02
+  fact: 'The website is still branded Salesloft (footer: 2026 Salesloft, Inc.); Clari Forecast, Conversations, Drift and Groove appear in the login menu. The hiring board is still the Salesloft Greenhouse board, so the legal employer for this role is the Salesloft entity as shown on the board.'
+  label: observed, salesloft.com homepage 2026-11-19
+- id: sl-03
+  fact: 'Positioning: a Predictive Revenue System, Create, Convert, Grow; a data and artificial intelligence engine that turns revenue signals into next steps; agents including Account Research, Person Research, Ask Salesloft, deal-health monitors; claims 10 billion revenue interactions and 1 trillion data signals; plans to double research and development spend.'
+  label: claimed, newsroom release and homepage 2026-11-19
+- id: sl-04
+  fact: 'Scale: thousands of customers (release); more than 4,000 organisations including Adobe, 3M, IBM, Zoom (boilerplate); search summaries cite over 5,000 customers and about 450 million dollars combined annual recurring revenue (one aggregator, unverified).'
+  label: claimed and unverified
+- id: sl-05
+  fact: 'Homepage stats: 97 percent forecast accuracy, 60 percent less time to close a deal, 30 percent higher sales efficiency. No pricing published; calls to action are Talk to Sales and Book 15 Minutes.'
+  label: claimed, observed on page
+- id: sl-06
+  fact: 'Layoff notices: Clari filed Worker Adjustment and Retraining Notification notices in Sunnyvale, California for 96 workers effective 2026-01-05 and 76 workers effective 2026-04-11; some trackers list a further February 2026 event (possible double count). One aggregator claims recurring layoffs at Salesloft since the merger, citing employee reviews; no primary source found.'
+  label: claimed, tracker sites read as search summaries only
+- id: sl-07
+  fact: 'Open roles: 24 on the Greenhouse board on 2026-11-19, mostly United States remote, Guadalajara Mexico, one Atlanta, one Bangalore India (Staff Application Security Engineer), two London or United States placeholder pages. Several systems roles open (two Salesforce Business Systems Administrators, Senior Data and Artificial Intelligence Governance Analyst, Principal Software Engineer Artificial Intelligence).'
+  label: observed, Greenhouse board 2026-11-19
+- id: sl-08
+  fact: 'Chief financial officer Rick Hasselman named (April 2026 item, search title only). Headcount: unknown; no source read.'
+  label: claimed, search title
+not_reached: [Salesloft About Us page (404), Leadership page, review sites (G2, Glassdoor, Blind), merger press from BusinessWire (listed, not opened), funding details, headcount]

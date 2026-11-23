@@ -1,0 +1,12 @@
+checked: '2026-11-14'
+sources:
+- {id: s-01, url: 'https://api.ashbyhq.com/posting-api/job-board/wordsmith', read: 'full board data, 24 listings', note: 'observed 2026-11-14 16:19 UTC'}
+- {id: s-02, url: 'https://www.wordsmith.ai', read: 'home page read via fetch tool summary', note: 'identity confirmed; pricing, security, funding not on page'}
+- {id: s-03, url: 'https://jobs.ashbyhq.com/wordsmith/aa12e108-7c0f-4fb4-bdba-9dc600d7d8b0', read: 'title only, page renders by script', note: 'full text from workspace record'}
+- {id: s-04, url: 'https://legaltechnology.com/the-front-door-that-does-the-work-wordsmith-ai-raises-70m-series-b/', read: 'full via fetch tool', note: 'trade press, Series B, 130 to 300 headcount'}
+- {id: s-05, url: 'https://sacra.com/c/wordsmith/', read: 'full via fetch tool', note: 'research firm, no revenue disclosed, security claims, competitors'}
+- {id: s-06, url: 'https://www.wordsmith.ai/blog', read: 'index page, five posts', note: 'Oct 28 to Nov 12 2026'}
+- {id: s-07, url: 'https://www.wordsmith.ai/vs', read: 'full via fetch tool', note: 'company authored comparisons, interested'}
+- {id: s-08, url: search results (several), read: excerpts only, note: 'extension 14M Intact Private Capital (Global Legal Post, pulse2, multiples.vc); Tim Dorris chief revenue officer (Business Wire); competitor mentions (Spellbook, GC AI, cbinsights)'}
+not_reached:
+- application form; LinkedIn and X posts; Glassdoor or employee reviews; customer reviews on G2; independent revenue figures; pricing page; trust centre; Reddit and Hacker News; the chief marketing officer's identity

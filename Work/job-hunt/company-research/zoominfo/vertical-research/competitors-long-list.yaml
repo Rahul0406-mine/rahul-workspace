@@ -1,0 +1,41 @@
+checked: '2026-11-14'
+note: Found by the buyer's job (find and reach business buyers) not by the company's own list. Only the annual report competition passage (first 100,000 characters) was read; every other entry is a search excerpt, a vendor comparison blog (interested) or a ZoomInfo page. No rival pricing page was read. Figures conflict and are not verified.
+named_by_company:
+- name: LinkedIn Sales Navigator
+  source: annual report competition passage (observed)
+- name: Dun and Bradstreet Hoovers
+  source: annual report (observed)
+- name: TechTarget
+  source: annual report (observed)
+- name: Large language model providers and generative AI companies
+  source: annual report risk factor, "may in the future face competition" (observed)
+workflow and orchestration rivals:
+- name: Clay
+  offer: spreadsheet-style workflow canvas that queries many data providers in sequence; native ZoomInfo integration; public tiers quoted by ZoomInfo's own page as 0, 185 and 495 dollars a month (interested source, table inconsistent)
+  position: ZoomInfo's blog frames it as the tool that created the GTM engineer job category
+- name: n8n, Common Room, Lemlist, Attio, HubSpot (compared on ZoomInfo's own Pipeline blog)
+  offer: automation, signal and customer relationship alternatives
+  position: ZoomInfo publishes versus pages for each, so they are rivals in search
+data providers:
+- name: Apollo.io
+  offer: free tier then about 49 to 199 dollars a month (vendor excerpt); also builds GTM engineer content
+  position: lowest price rival; accuracy claim of 80 versus 85 percent is from a vendor report
+- name: Cognism
+  offer: European and mobile strength; price said to rival ZoomInfo
+- name: Lusha
+- name: Seamless.AI
+- name: SalesIntel
+- name: UpLead
+- name: People Data Labs and other data application programming interface sellers
+  position: substitute for the database alone
+- name: Dun and Bradstreet (data licensing)
+account and intent platforms:
+- name: 6sense
+- name: Demandbase
+- name: Bombora, TechTarget (intent data)
+substitutes:
+- name: Build your own enrichment on a data provider plus an automation tool
+- name: Doing nothing or keeping the contract on minimum seats at renewal
+- name: Agencies and consultancies that implement customer relationship systems (compete with ZI Labs); G2 lists third party GTM Studio implementers
+- name: Large language model assistants that research accounts directly
+limits: names only from excerpts and one filing passage; no market share data; no independent buyer survey read.

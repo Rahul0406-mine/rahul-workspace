@@ -1,0 +1,17 @@
+checked: "2026-11-19"
+findings:
+- id: cr-f01
+  finding: "Crunchr is a long-running (2014) enterprise people analytics vendor repositioning toward an easy, fast, AI-assisted product (go live in weeks, no demo call needed) against heavy suites."
+  evidence: "observed and claimed"
+- id: cr-f02
+  finding: "The role is built around Claude and Claude Code, which signals the team already values AI-first builders and tolerates no formal coding."
+  evidence: observed
+- id: cr-f03
+  finding: "The company expanded to the United States (Boston, London) after 2022 money; new market means the outbound engine has to be rebuilt for US HR buyers."
+  evidence: "claimed and inferred"
+- id: cr-f04
+  finding: "Buyers are HR leaders at large enterprises with long cycles; compliance triggers (pay transparency, corporate sustainability reporting) are natural timed outreach reasons."
+  evidence: "observed on site (compliance module), triggers inferred"
+- id: cr-f05
+  finding: "Public information on traction after 2022 is thin: no funding, headcount or revenue figures. Judging company health is not possible from what was reached."
+  evidence: unknown

@@ -1,0 +1,27 @@
+checked: '2026-11-15T15:50:04'
+status: Two written reasoning rounds; no independent or empirical test
+tests:
+- problem: Outbound event or exclusion errors may damage acquisition reliability
+  round_one:
+    strongest_countercase: These duties may maintain an already reliable system.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Replay duplicate, unsubscribe and excluded-contact events across campaign and customer relationship records.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Accepted-opportunity definitions may distort channel decisions
+  round_one:
+    strongest_countercase: Sales and marketing may already share reliable definitions.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Sample accepted and rejected handoffs against documented criteria and timestamps.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Different published hiring fees may confuse employer expectations
+  round_one:
+    strongest_countercase: They may describe different products or older campaigns.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Map each page to contract and offer version before calling this a pricing error.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.

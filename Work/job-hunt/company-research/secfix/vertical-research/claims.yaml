@@ -1,0 +1,555 @@
+company: Secfix
+written: '2026-11-12'
+status: Bounded local corrections after recorded second review; no new external retrieval or overall study
+  pass; validation pending.
+status_labels: 'Vocabulary where supplied: observed, claimed, inferred, unknown. Per-claim labels are incomplete;
+  evidence_type and retrieval_status retain their limits.'
+note: Claims from public pages. Speaker and interest recorded. Nothing tested by the assistant. Source ids
+  refer to sources.yaml.
+claims:
+- id: vr-sf-01
+  claim: Initial search found no Reddit customer discussion and only one positive G2 snippet. This retrieval-limited
+    result is superseded by customer-review-sample-reopened; current customer evidence is no longer described
+    as absent.
+  entity: Secfix
+  source: V14
+  evidence_type: absence plus one customer statement
+  retrieval_status: snippet only (the G2 page extract failed; see V14 in sources.yaml)
+  status_label: unknown
+  speaker: G2 reviewer
+  interest: none known
+  limitation: Unverified. Absence of evidence in a search; G2 page not read; the single positive review is
+    known only from a search snippet.
+  source_url_or_path: https://www.g2.com/products/secfix/reviews
+  excerpt_or_locator: V14
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+  superseded_by: customer-review-sample-reopened
+- id: vr-sf-02
+  claim: OMR Reviews, a German review site, shows zero reviews for Secfix while a rival (heyData) shows 167.
+  entity: Secfix
+  source: V15
+  evidence_type: observed count
+  retrieval_status: partial
+  speaker: review site
+  interest: none
+  limitation: Excerpt only; may be a listing gap.
+  source_url_or_path: https://omr.com/en/reviews/product/secfix
+  excerpt_or_locator: V15
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-03
+  claim: A competitor (CisScan, Denmark) says Secfix gets evidence through connected tools, offers penetration
+    testing through a partner, and uses guided onboarding instead of self service signup; CisScan costs from
+    100 euros a month with public prices.
+  entity: Secfix
+  source: V03
+  evidence_type: competitor claim
+  retrieval_status: opened and read
+  speaker: competitor
+  interest: sells a rival
+  source_url_or_path: https://www.cisscan.com/articles/secfix-alternative
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V03
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-04
+  claim: A directory review (low reliability, details conflict with company records) says Secfix suits companies
+    of 20 to 500 staff, targets ISO 27001 and SOC 2, and a small team and short track record are risks for
+    procurement.
+  entity: Secfix
+  source: V01
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  speaker: directory
+  interest: unknown
+  limitation: Says Berlin and Y Combinator, which conflict with research.md.
+  source_url_or_path: https://sectorpunk.com/en/reviews/secfix
+  excerpt_or_locator: V01
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-05
+  claim: 'Secfix funding news repeats one company announcement and is counted as one origin. The 12 million
+    dollar Series A led by Alstin Capital, with Bayern Kapital and neosfer, is confirmed by the tech.eu article
+    (re-read 2026-11-12). The tech.eu article does NOT state 15 plus countries or hundreds of customers; those
+    two figures appear in the Tech Funding News article (V45: hundreds of customers across more than 15 European
+    countries), as company claims.'
+  entity: Secfix
+  source: V13 for amount and investors; V45 for countries and customers
+  status_label: claimed
+  evidence_type: company claim repeated by press
+  retrieval_status: V13 opened and read in full on re-read; V45 opened and read
+  correction: first pass cited the countries and customers figures to V13 in error
+  speaker: company via press
+  interest: the company
+  source_url_or_path: https://tech.eu/2026/02/25/secfix-raises-12m-series-a-to-build-end-to-end-security-compliance-platform;
+    https://techfundingnews.com/secfix-raises-12m-to-cut-compliance-work-90-for-european-smbs/
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V13 for amount and investors; V45 for countries and customers
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-06
+  claim: 'Buyers report platform prices for the leaders: Vanta median 20,000 dollars a year (377 purchases,
+    Vendr), Drata 24,934, Secureframe 20,000, Sprinto 15,000, Thoropass 28,464; a small startup on one framework
+    7,000 to 14,000. The audit is extra.'
+  entity: category
+  source: V02
+  evidence_type: independent compilation
+  retrieval_status: opened and read
+  speaker: observer
+  interest: author sells advice
+  limitation: Procurement firms sell negotiation; samples vary.
+  source_url_or_path: https://www.astrovion.com/blog/is-vanta-or-drata-worth-it-in-2026-what-compliance-automation-costs-and-what-it-saves
+  excerpt_or_locator: V02
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-07
+  claim: 'A 17 person company reported paying 33 thousand dollars a year all in: 15 thousand for the SOC 2
+    audit and 18 thousand for Vanta.'
+  entity: Vanta
+  source: V16
+  evidence_type: independent customer statement
+  retrieval_status: partial
+  speaker: Reddit user
+  interest: none known
+  limitation: Anonymous, snippet only.
+  source_url_or_path: https://www.reddit.com/r/sysadmin/comments/1n5npcm/suggestion_saas_that_helps_with_audit
+  excerpt_or_locator: V16
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-08
+  claim: A Reddit user who used Vanta, Drata and Secureframe says Vanta is too expensive for what it is and
+    does not cross map controls as claimed, which makes extra frameworks very costly.
+  entity: Vanta
+  source: V04
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  speaker: Reddit user
+  interest: none known
+  limitation: Anonymous.
+  source_url_or_path: https://www.reddit.com/r/soc2/comments/1krz49z/interested_in_feedback_on_vanta
+  excerpt_or_locator: V04
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-09
+  claim: Another Reddit user cancelled Vanta because you still do the work yourself and said a tool plus implementation
+    service in one would be better; a reply warns the all in one model is a grey area with the accounting body
+    that sets audit rules.
+  entity: category
+  source: V04
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  speaker: Reddit users
+  interest: none known
+  source_url_or_path: https://www.reddit.com/r/soc2/comments/1krz49z/interested_in_feedback_on_vanta
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V04
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-10
+  claim: A 25 person Reddit user is satisfied with Vanta after two years and says the tool does not solve everything;
+    effort is still needed, and a security leader partner helped them finish.
+  entity: Vanta
+  source: V04
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  speaker: Reddit user
+  interest: none known
+  source_url_or_path: https://www.reddit.com/r/soc2/comments/1krz49z/interested_in_feedback_on_vanta
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V04
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-11
+  claim: In a cost thread, a practitioner says evidence collection never stops, vendor tracking was sneakier
+    than expected, and a Notion tracker was enough before buying a platform at 10 to 15 thousand dollars; another
+    says a platform needs 5 to 10 hours a week of staff time.
+  entity: category
+  source: V05
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  speaker: Reddit users (one a reseller)
+  interest: mixed
+  limitation: One speaker sells platform services.
+  source_url_or_path: https://www.reddit.com/r/SaaS/comments/1r8053p/how_much_did_soc_2_actually_cost_your_startup
+  excerpt_or_locator: V05
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-12
+  claim: 'A consultant says he stopped referring clients to Vanta, Drata and Secureframe: a monitor showed
+    green on access reviews nobody had done, and the platform is the deepest access vendor yet missing from
+    the buyer''s own risk register.'
+  entity: category
+  source: V07
+  evidence_type: practitioner claim
+  retrieval_status: partial
+  speaker: consultant
+  interest: builds own tooling and sells services
+  source_url_or_path: https://www.linkedin.com/posts/peterhallen_i-stopped-referring-clients-to-vanta-drata-activity-7491507294527135745-Ja4T
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V07
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-13
+  claim: A consultant says these platforms mostly track controls, pull configuration data and flag gaps, that
+    customers care about the certificate not the tool, and that cheap first years become expensive renewals.
+  entity: category
+  source: V08
+  evidence_type: practitioner claim
+  retrieval_status: partial
+  speaker: consultant
+  interest: offers free spreadsheet and services
+  source_url_or_path: https://www.linkedin.com/posts/iammartinboyd_heres-my-honest-take-on-vanta-vs-drata-activity-7422076108029841408-SqQJ
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V08
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-14
+  claim: A buyer under 30 people reports Vanta quote at the top and an aloof sales posture, no reply at all
+    from Drata after several attempts, Sprinto nearly chosen but with a three year contract whose price rises,
+    and chose ComplyJet.
+  entity: category
+  source: V06
+  evidence_type: independent customer statement
+  retrieval_status: partial
+  speaker: buyer
+  interest: sells integration software
+  limitation: One company, no sample.
+  source_url_or_path: https://syncezy.com/vanta-vs-drata-vs-sprinto-vs-complyjet-what-we-learned-buying-a-grc-platform-and-who-we-chose/
+  excerpt_or_locator: V06
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-15
+  claim: Vendor paid studies say audit time falls 82 percent, but the same customers ran 4.0 audits a year
+    instead of 1.7 and total yearly cost fell only 11 percent; savings claims grow the closer the source is
+    to the seller.
+  entity: category
+  source: V02
+  evidence_type: independent compilation of vendor studies
+  retrieval_status: opened and read
+  speaker: observer
+  interest: author sells advice
+  source_url_or_path: https://www.astrovion.com/blog/is-vanta-or-drata-worth-it-in-2026-what-compliance-automation-costs-and-what-it-saves
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V02
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-16
+  claim: Comparison pages place Sprinto and Scrut as cheaper than Vanta and Drata (6 to 12 thousand against
+    8 to 18 thousand dollars under 25 staff) and advise companies under about 20 staff with no customer demand
+    to skip a platform.
+  entity: category
+  source: V11
+  evidence_type: consultancy claim
+  retrieval_status: partial
+  speaker: consultancy
+  interest: sells readiness
+  source_url_or_path: https://getsoc2.ca/compliance-automation-software
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V11
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-17
+  claim: Aggregator tables put Secfix under Mid-market and pricing is a concern and EU headquartered; no source
+    states a Secfix list price. A directory guesses a budget of 10,000 dollars minimum.
+  entity: Secfix
+  source: V12
+  evidence_type: aggregator claim
+  retrieval_status: snippet
+  speaker: reseller
+  interest: sells Vanta and Drata discounts
+  source_url_or_path: https://www.secureleap.tech/blog/vanta-alternatives
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V12
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-18
+  claim: Secfix's own news says customers certified once then needed ongoing expert support, which is why it
+    added chief information security officer as a service; the tech.eu text says many customers met growing
+    security and compliance demands after first certification, which created demand for ongoing expert support.
+    The earlier wording that clients stayed as long term partners was not found on re-read of V13 and is withdrawn.
+  entity: Secfix
+  source: V13
+  status_label: claimed
+  evidence_type: company claim
+  retrieval_status: opened and read on re-read
+  speaker: company
+  interest: the company
+  source_url_or_path: https://tech.eu/2026/02/25/secfix-raises-12m-series-a-to-build-end-to-end-security-compliance-platform
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V13
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-19
+  claim: A practitioner post from 2021 already argued good compliance programs do not need a platform; the
+    belief predates the AI wave.
+  entity: category
+  source: V18
+  evidence_type: practitioner claim
+  retrieval_status: partial
+  speaker: practitioner at a software company
+  interest: none known
+  source_url_or_path: https://temporal.io/blog/good-compliance-programs-do-not-require-a-fancy-platform
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V18
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-20
+  claim: A vendor blog argues seed stage startups pay 10 to 50 thousand for integration suites when evidence
+    collection is not the hard part of the audit (business impact assessment, recovery plans, documented processes).
+  entity: category
+  source: V09
+  evidence_type: vendor claim
+  retrieval_status: partial
+  speaker: rival vendor
+  interest: sells a cheaper rival
+  source_url_or_path: https://simpleaudit.io/blog/enterprise-grc-overkill-startups
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V09
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-21
+  claim: 'Secfix was founded in 2021: its own About page says since 2021 and cofounded in September 2021 by
+    Fabiola Munguia, Grigory Emelianov and Branko Dzakula; a university news item dated 2021-09-22 reports
+    its pre-seed round; CB Insights agrees. Other trackers say 2020 (Preqin, Tracxn) and one tracker record
+    says 2025; those are the outliers. The Tavily company profile record says founded 2025 and lists a July
+    2021 pre-seed.'
+  entity: Secfix
+  source: V19
+  evidence_type: company page plus dated news
+  retrieval_status: opened and read
+  speaker: company and university
+  interest: the company for its own page
+  limitation: The 2020 value may be the earlier project Requestee. Conflict resolved to 2021 with company and
+    dated sources.
+  source_url_or_path: https://www.secfix.com/about-us
+  excerpt_or_locator: V19
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-22
+  claim: Secfix GmbH is registered in Munich (commercial register HRB 280059, court Munich) and its own About
+    page names teams in Munich, Berlin and London. Berlin is an office, not the registered seat. One tracker
+    (Preqin) says Berlin based.
+  entity: Secfix
+  source: V20
+  evidence_type: company legal notice
+  retrieval_status: partial
+  speaker: company
+  interest: none for a legal notice
+  source_url_or_path: https://www.secfix.com/legal/imprint
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V20
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-23
+  claim: No source reached links Secfix to Y Combinator. Named investors are Alstin Capital (Series A lead),
+    Bayern Kapital, neosfer, Octopus Ventures (seed round led by Octopus, dated 1 March 2023 by the tech.eu
+    seed article V43; Secfix own seed press release V44 confirms Octopus led, with neosfer and the founders
+    of Signavio and Blair, which is a Y Combinator summer 2019 company) and angels. The seed press release
+    names Blair founders as angel investors, which is a Y Combinator alumni link, not Y Combinator as an investor.
+    The SectorPunk page saying Y Combinator and Berlin is unsupported. Vanta's own About page lists Y Combinator
+    among its backers, so the directory may have mixed up two companies (inference).
+  entity: Secfix
+  source: V23, V13, V43, V44
+  status_label: observed for investors and the seed year, unknown for the absence of Y Combinator
+  evidence_type: absence plus named investors
+  retrieval_status: V23 read as search text; V13, V43 and V44 sourced in the review fix pass (V43 and V44 from
+    search result text, V13 opened and read)
+  speaker: founder post, press and company pages
+  interest: the company
+  limitation: Absence in a limited search; the directory author gave no explanation.
+  source_url_or_path: https://www.linkedin.com/posts/fabiola-munguia_we-just-raised-12m-in-an-oversubscribed-activity-7432318440419454976-9frT;
+    https://tech.eu/2026/02/25/secfix-raises-12m-series-a-to-build-end-to-end-security-compliance-platform;
+    https://tech.eu/2023/03/01/octopus-ventures-is-leading-german-cybersecurity-outfit-secfixs-eur36-million-seed-fundraise;
+    https://www.secfix.com/press/press-release-seed-round
+  excerpt_or_locator: V23, V13, V43, V44
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-24
+  claim: 'Secfix own About page claims 17 million dollars in venture funding, 100 percent audit success rate,
+    90 percent automation for most frameworks and 100 percent customer satisfaction score. All are company
+    claims with no method shown. Separate item, UNSOURCED: employee count about 38 to 41 (LinkedIn 38) and
+    estimated revenue 1.1 million dollars were attributed to trackers in the first and second pass, but no
+    tracker source was logged and the company page (V19) contains neither figure. Treat both as unknown until
+    a tracker page is read.'
+  entity: Secfix
+  source: V19 for the company claims; no source for the employee count and revenue figures
+  status_label: claimed for the About page figures, unknown for headcount and revenue
+  evidence_type: company claim; tracker figures unsourced
+  retrieval_status: V19 opened and read; tracker figures not retrievable from logs
+  speaker: company and trackers
+  interest: the company
+  source_url_or_path: https://www.secfix.com/about-us
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V19 for the company claims; no source for the employee count and revenue figures
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-25
+  claim: heyData, a Berlin company founded in 2020, says on its own page it has over 70 employees, more than
+    2,500 customers in Europe and closed a Series A in 2026; in 2024 it moved from data protection into ISO
+    27001, NIS2 and the EU AI Act. It is the closest similar stage rival by stage and geography, and states
+    a larger customer count than Secfix's own hundreds.
+  entity: heyData
+  source: V24
+  evidence_type: competitor own claim
+  retrieval_status: opened and read
+  speaker: competitor
+  interest: sells a rival
+  source_url_or_path: https://heydata.eu/en/about-us
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V24
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-26
+  claim: 'Valiido publishes a flat price from 149 euros a month (124 on a yearly plan) for up to 50 employees,
+    with a Pro tier at 299 euros, free migration of an existing ISMS and a pre audit review by a founder who
+    is a certified ISO 27001 auditor. Frameworks: ISO 27001 and TISAX; the page is inconsistent on NIS2 (navigation
+    and pricing list it, the frequently asked questions list only two frameworks), so NIS2 coverage is unconfirmed.'
+  entity: Valiido
+  source: V25
+  evidence_type: competitor own page
+  retrieval_status: opened and read
+  speaker: competitor
+  interest: sells a rival
+  source_url_or_path: https://valiido.com
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V25
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-27
+  claim: 'Some rivals publish entry prices, but unlike billing units and service scope prevent a direct price
+    ranking: ComplyJet from 7,999 dollars a year with one external audit included (its blogs also say under
+    4,999 and 8,000, so its own pages disagree), Comp AI pricing unverified: the second review found that the
+    cited page shows talk to us and zero setup fees, and that the 3,000 to 10,000 dollar figure belongs to
+    Vanta setup fees, SimpleAudit 480 dollars one time or 299.99 a month, CisScan about 100 euros a month,
+    Hicomply pricing unverified (the cited news page does not show a price). Secfix publishes none. SimpleAudit
+    detail from a full re-read: Prepare 480 dollars one time; Prove is shown as 249.99 a month (billed 2,999.88
+    a year, which equals 249.99 times twelve) in the plan card but as 299.99 a month in the frequently asked
+    questions, so the page conflicts and the monthly figure is 249.99 or 299.99; Sell 41.66 a month on the
+    card against 49.99 in the questions; the 199 dollars a month figure appears only in the video text.'
+  entity: category
+  source: V26 ComplyJet; V30 Comp AI; V31 SimpleAudit; V35 CisScan; V32 Hicomply
+  status_label: claimed
+  evidence_type: competitor own pages
+  retrieval_status: V31 opened and read in full on re-read; others read as search text or opened (see sources.yaml)
+  speaker: competitors
+  interest: every one sells a rival
+  source_url_or_path: https://www.complyjet.com/pricing; https://www.trycomp.ai/soc-2-cost; https://simpleaudit.io/pricing;
+    https://www.cisscan.com/eu-hosted-compliance-platform; https://www.hicomply.com/news/hicomply-set-to-scale-isms-software
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V26 ComplyJet; V30 Comp AI; V31 SimpleAudit; V35 CisScan; V32 Hicomply
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-28
+  claim: 'Kertos, a Munich and Berlin company, raised a 14 million euro Series A in September 2025 (Portage
+    lead) and sells the same combined model as Secfix: a compliance platform with an AI agent plus certified
+    experts, for ISO 27001, NIS2, DORA, TISAX. Pricing is quote only according to a review site (review site
+    page not logged in sources.yaml; the pricing statement is unverified).'
+  entity: Kertos
+  source: V29 for the funding; review site not logged
+  status_label: claimed
+  evidence_type: news and review site
+  retrieval_status: V29 read as search text; pricing statement unsourced
+  speaker: press and observer
+  interest: none known
+  source_url_or_path: https://fintech.global/2025/09/18/compliance-tech-firm-kertos-raises-e14m-series-a
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V29 for the funding; review site not logged
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-29
+  claim: 'Vanta says on its own pages it was founded in 2018 with offices in San Francisco, New York, Sydney,
+    Dublin and London, lists Y Combinator among backers, and shows no price: plans Essentials, Plus, Professional
+    and Enterprise with personalised quotes. Secureframe says on its own page it was founded in 2020, has 200
+    plus employees and 79 million dollars in funding. Drata says it launched in 2020 on its company page (V34).'
+  entity: category
+  source: V27 Vanta; V28 Secureframe; V34 Drata
+  status_label: claimed
+  evidence_type: company own pages
+  retrieval_status: V27 and V28 opened and read; V34 read in the second pass and confirmed by the independent
+    review spot check
+  speaker: companies
+  interest: the companies
+  source_url_or_path: https://www.vanta.com/about; https://secureframe.com/about; https://drata.com/company
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V27 Vanta; V28 Secureframe; V34 Drata
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-30
+  claim: 'Open source and service rivals attack the platform model: Probo (self hostable open source with hands
+    on service packages) says it spoke to over 100 founders who feel extorted and locked in; Comp AI sells
+    platform, audit and pen test bundled and compares itself to Vanta and Drata. Both are young rivals writing
+    marketing.'
+  entity: category
+  source: V30 Comp AI; V41 Probo
+  evidence_type: competitor claim
+  retrieval_status: partial
+  speaker: competitors
+  interest: sell rivals
+  source_url_or_path: https://www.trycomp.ai/soc-2-cost; https://github.com/getprobo/probo
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V30 Comp AI; V41 Probo
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: vr-sf-31
+  claim: Kosli, founded 2019, raised 10 million dollars in March 2025 from Deutsche Bank's venture arm and
+    others, and sells software delivery governance to large financial institutions. It is a neighbour in regulated
+    financial buyers, not a small business rival.
+  entity: Kosli
+  source: V33
+  evidence_type: company news
+  retrieval_status: partial
+  speaker: company
+  interest: the company
+  source_url_or_path: https://www.kosli.com/blog/kosli-raises-10-million-series-a-from-deutsche-bank-and-heavybit-to-transform-software-delivery-governance
+  limitation: Historical source statement; current feature behavior and outcomes not independently tested.
+    Source and retrieval fields retain original scope.
+  excerpt_or_locator: V33
+  source_date: Not established in the historical row
+  checked_at: Historical pass on 2026-11-12; source links normalized in closure without reopening
+- id: customer-review-sample-reopened
+  claim: G2 displays 117 reviews and 4.8 out of five. Six substantially readable entries describe guided certification
+    and expert support. Requests include fewer steps, customization, reporting, an opportunity register and
+    filters. One customer describes temporary workarounds while features are released.
+  entity: See claim text
+  source_url_or_path: https://www.g2.com/products/secfix/reviews
+  excerpt_or_locator: Amir, Miguel, Bekjana and three further visible entries
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: Only visible extracted sample read; outcomes not audited, identities not independently verified;
+    seventh entry truncated.
+  evidence_tier: secondhand claim
+- id: marketplace-purchase-route
+  claim: Secfix says buyers can purchase through an existing Amazon Web Services billing account or book a
+    call. The company article describes ISO 27001 as the starting framework for most customers.
+  entity: See claim text
+  source_url_or_path: https://www.secfix.com/post/secfix-is-now-live-on-aws-marketplace
+  excerpt_or_locator: Article dated April 22, 2026, purchase and framework sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Company claim; marketplace listing and actual procurement not independently inspected.
+  evidence_tier: secondhand claim

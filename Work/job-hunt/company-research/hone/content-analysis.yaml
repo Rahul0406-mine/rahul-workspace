@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+sample: 'Launch post, Index post, homepage and careers page read. No blog archive, video, X or LinkedIn feed was reached.'
+channels:
+- {channel: Company blog, grade: 'unknown, one post seen', why: 'launch post is thesis led with no customer metrics', confidence: low}
+- {channel: Press and investor posts, grade: strong, why: 'Bloomberg and Index Ventures amplify the thesis; both are third party reach', confidence: medium}
+- {channel: Customer testimonials on homepage, grade: thin, why: 'three named people, no numbers', confidence: medium}
+- {channel: Founder voices, grade: unknown, why: 'founders write the blog; social feeds not reached', confidence: low}
+gaps: 'No public technical content on how Engines work; the GTM Engineer will likely produce this. Not read: social channels.'

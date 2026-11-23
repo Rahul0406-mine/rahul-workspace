@@ -1,0 +1,92 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company (decision 237). Difficulty
+  and Rahul's experience never lower a rank or shrink the build. All are conditional
+  hypotheses from public evidence; none is a proven failure.
+fit_gate: The posted role requires 6 years of sales operations, a Salesforce Administration
+  certification and likely United States work authorization. Until Rahul decides to
+  pursue it, builds are conditional and no application work is justified.
+problems:
+- rank: 1
+  problem: Brand and customer path split. Developer chat customers sit under Sendbird,
+    new buyers meet Delight.ai, sites redirect and the rebrand post names no migration
+    path.
+  size: 5
+  impact: 5
+  label: observed absence plus inferred
+  competing_explanation: Account teams handle migration privately and the two brand
+    structure is deliberate
+  next_test: Read the full rebrand post, developer documentation and pricing pages
+    for chat versus agent customers
+  build: A single account health and migration signal feed joining product usage from
+    the chat and agent products to Salesforce accounts and Gainsight, routing expansion
+    and churn signals to owners. Needs company data; cannot be tested on public data.
+- rank: 2
+  problem: Crowded artificial intelligence customer agent market and no published
+    agent price while rivals publish per resolution prices.
+  size: 5
+  impact: 4
+  label: observed absence
+  competing_explanation: Enterprise custom quoting is normal for this segment
+  next_test: Compare rival pricing pages and ask whether Delight has quoted prices
+  build: Public price and positioning tracker across ten rivals with change alerts
+    feeding a sales battle card. Buildable on public pages.
+- rank: 3
+  problem: Capital and headcount are public research gaps. The last funding announcement
+    found, weak layoff reports and a small hiring board do not establish current financial
+    distress; cash, profitability and financing needs are unknown.
+  size: 4
+  impact: 5
+  label: claimed weak sources
+  competing_explanation: Efficient operation and profitability, unknown
+  next_test: Find a primary statement on funding or revenue after 2022
+  build: None justified; collect evidence first.
+- rank: 4
+  problem: Outcome claims without method (10 times as likely to buy, 20 percent higher
+    average order value).
+  size: 4
+  impact: 4
+  label: observed
+  competing_explanation: Methods exist in case studies not yet read
+  next_test: Read the BJ's, Mixpanel and Norse case studies for baselines
+  build: A claim audit sheet comparing each published number to its baseline and method.
+- rank: 5
+  problem: Revenue operations load on one manager for three systems, compensation
+    plans and artificial intelligence workflows.
+  size: 3
+  impact: 4
+  label: inferred from posting
+  competing_explanation: A team behind the manager exists (Marketing, Customer Success
+    operations, Data Insights are named)
+  next_test: Count revenue operations roles on LinkedIn once reachable
+  build: Lead routing and territory rule documentation and testing harness for LeanData
+    style rules (hypothetical, needs access).
+- rank: 6
+  problem: Chat product cost at scale complaints on review sites.
+  size: 3
+  impact: 3
+  label: claimed excerpt
+  competing_explanation: Normal for usage priced infrastructure
+  next_test: Read G2 reviews in full
+  build: A cost forecast calculator from published tiers; low value.
+- rank: 7
+  problem: Content split across two domains with undated posts.
+  size: 2
+  impact: 3
+  label: observed
+  competing_explanation: Redirects are in progress
+  next_test: Check publication dates inside posts
+  build: Content inventory and search position check.
+evidence_decision: No build selected while application execution remains deferred.
+  Financial research gaps and candidate eligibility do not prove a company problem
+  or lower its impact rank.
+bounded_review_corrections:
+  scope: Conditional wording and selection only; not a full study pass
+  superseded_wording:
+  - earlier_wording: Capital and headcount uncertainty. Last priced round April 2021,
+      reported staff cut 2023, employee reported layoffs 2025, only four open roles.
+    current_wording: Capital and headcount are public research gaps. The last funding
+      announcement found, weak layoff reports and a small hiring board do not establish
+      current financial distress; cash, profitability and financing needs are unknown.
+  commercial_need: unverified
+  ranking: Size and impact scores retained as conditional stakes; no evidence confidence
+    discount

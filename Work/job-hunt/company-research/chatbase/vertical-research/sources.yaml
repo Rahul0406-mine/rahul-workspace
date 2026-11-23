@@ -1,0 +1,53 @@
+checked: '2026-11-14'
+sources:
+- id: s-01
+  url: https://api.ashbyhq.com/posting-api/job-board/chatbase?includeCompensation=true
+  read: full response, saved raw/ashby-board.json
+  type: primary, company hiring board
+- id: s-02
+  url: https://www.chatbase.co/llm-info
+  read: full page text via fetch tool summary
+  type: company
+- id: s-03
+  url: https://www.chatbase.co/pricing
+  read: full page via fetch tool summary; frequently asked question answers not in text
+  type: company
+- id: s-04
+  url: https://www.chatbase.co/customers
+  read: full page via fetch tool summary
+  type: company
+- id: s-05
+  url: https://www.chatbase.co/blog
+  read: first ten posts only (load more not expanded)
+  type: company
+- id: s-06
+  url: https://www.wboc.com/online_features/press_releases/chatbase-reaches-10m-arr-as-a-profitable-challenger-to-sierra-decagon-and-fin/article_ea903107-b04c-55a9-a12d-810797b1f35b.html
+  read: full text via Tavily extract; a company issued paid press release on a news site
+  type: company issued
+- id: s-07
+  url: https://www.saasrise.com/news/chatbase-founder-yasser-elsaid-to-double-headcount-as-ai-customerservice-platform-scales-2b127af1-347f-4562-b303-b7e9338dc367
+  read: full via fetch summary; analysis style post, hypothetical benchmarks
+  type: third party, weak
+- id: s-08
+  url: https://www.themodelwire.com/article/competing-with-chatgpt-and-sierra-building-a-10m-arr-company-yasser-elsaid-found-01KQKCWAFFSSSAVTPFRQHNF2FJ
+  read: header only; interview video (Latent Space, 2026-05-02) not watched
+  type: third party
+- id: s-09
+  url: "search excerpts: Trustpilot (trustpilot.com/review/chatbase.co), Product Hunt, G2, Capterra, vendor review blogs (eesel, lindy, myaskai, bigsur)"
+  read: excerpts only, not opened
+  type: reviews, many vendor or affiliate
+- id: s-10
+  url: "search excerpts: dragapp, algomo, featurebase, fin.ai comparison pages, getmacha, twig"
+  read: excerpts only
+  type: rival and vendor comparisons, interested
+- id: s-11
+  url: "search excerpts: getlatka, startuphub, everydev, caplight, crunchbase, tracxn, Built In, Prospeo"
+  read: excerpts only
+  type: funding and headcount directories, conflicting
+not_reached:
+- Application form fields (page renders by script)
+- LinkedIn and X posts of the company, chief executive and Head of GTM
+- Reddit and Hacker News threads, full Trustpilot and G2 pages
+- Latent Space interview content
+- Any primary source for the 46 million dollar Series A
+- Rival pricing pages (excerpts only)

@@ -1,0 +1,22 @@
+note: "Gaps are about the service as presented on its page. All are inferred from absence; none is proven. Ordered by size and impact only (decision 237)."
+gaps:
+  - rank: 1
+    gap: "No independent proof of results: client names are four logos and one named client, no case study pages, no quotes, no named stage for two of three clients."
+    impact: "Buyers cannot tell results from claims; the same text appears on OutboundOps."
+    evidence_type: "observed absence"
+  - rank: 2
+    gap: "No pricing or fee model shown on the home page despite saying priced on outcomes."
+    impact: "Slows qualification; a scoping call is the only path."
+    evidence_type: "observed absence"
+  - rank: 3
+    gap: "Deliverability and compliance risk of sending at volume from many domains, shown as a feature but with no stated safeguards on the page."
+    impact: "A blocklisted client domain or a complaint is the main way the service fails."
+    evidence_type: "inferred"
+  - rank: 4
+    gap: "No public team, founder story or content; brand is thin and shares a legal parent with an unrelated calling product."
+    impact: "Weak trust for buyers and for a candidate judging stability."
+    evidence_type: "observed absence"
+  - rank: 5
+    gap: "Dependence on Clay, HeyReach and Instantly, all third party tools whose limits and prices can change."
+    impact: "Margin and reliability depend on vendors."
+    evidence_type: "inferred"

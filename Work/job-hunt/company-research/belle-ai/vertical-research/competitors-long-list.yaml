@@ -1,0 +1,44 @@
+checked: '2026-11-19'
+note: Every entry comes from search excerpts or aggregator listings (interested sources); no rival page
+  was read in full. Funding and clearance claims are not verified.
+competitors:
+- name: Skin Analytics
+  offer: 'AI skin cancer detection, regulated in the United Kingdom (excerpt: overall leader)'
+  position: Skin cancer focus, regulated device route; Belle is reference and tracking, not diagnosis
+- name: SkinVision
+  offer: Consumer skin cancer risk app
+  position: Strongest direct to consumer reach (excerpt)
+- name: DermaSensor
+  offer: Device for primary care skin cancer detection
+  position: Hardware plus AI, primary care target overlaps Belle
+- name: Skinive
+  offer: AI detection and triage of skin conditions
+  position: Wide condition range, aggregator listing
+- name: Miiskin
+  offer: Skin tracking app built around dermatologists
+  position: Closest on tracking and clinician positioning
+- name: Aysa
+  offer: Symptom checker with possible matches
+  position: Consumer, patient facing
+- name: MetaOptima (DermEngine)
+  offer: Imaging and long term monitoring platform
+  position: Indirect, imaging workflow; named in search summary
+- name: SkinIO
+  offer: Total body photography and monitoring
+  position: Indirect
+- name: FotoFinder
+  offer: Dermoscopy hardware and software
+  position: Incumbent device maker; Belle dermoscopy lesion work overlaps
+- name: VisualDx
+  offer: Clinical decision support with image library
+  position: Closest on reference text and images for clinicians; listed as a rival to Skinive
+- name: AI Medical Technology
+  offer: Skin cancer detection
+  position: Named in the core race (excerpt)
+- name: Google (dermatology foundation model)
+  offer: General research models
+  position: Not found in the search; mention as a possible platform risk, unverified
+- name: Frontier multimodal models
+  offer: General assistants reading skin photos
+  position: Belle published its own benchmark of three frontier models on vitiligo area (2026), which
+    implies it treats them as a rival

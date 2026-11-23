@@ -1,0 +1,48 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures. Rahul builds nothing and sends nothing from this file.
+problems:
+- rank: 1
+  problem: "A much better funded rival (Mews, excerpt: 300 million dollars in 2026) can outspend Apaleo on marketing in the same buyer pool, while Apaleo is positioned as the open choice."
+  size: 5
+  impact: 5
+  label: inferred from excerpts
+  build: "A competitive share-of-voice and demand monitor for hospitality property management: weekly tracking of search results, review volume, comparison pages (RoomMaster style) and trade press for Apaleo versus Mews and Cloudbeds, with a ranked weekly brief for channel owners. Needs read access to search and analytics data. Test: reproduce the brief for the last eight weeks from public data and compare against Apaleo's own blog output."
+- rank: 2
+  problem: Marketing activity may not be tied to pipeline end to end across HubSpot, Google Analytics and LinkedIn, so channel owners cannot see which signals predict demand.
+  size: 4
+  impact: 5
+  label: inferred from the posting ("audit where marketing data lives", "make demand and pipeline measurable end to end")
+  build: "A campaign-to-pipeline data layer: map the three sources into one model, assign each contact and company a campaign lifecycle stage, compute pipeline contribution per channel, and publish a weekly summary agent with a human approval step. Needs HubSpot and analytics access; start on a synthetic copy of the data model. Test: reconcile contribution totals to the customer relationship management totals within a stated tolerance."
+- rank: 3
+  problem: "Thin independent proof: 30 verified reviews versus about 971 for Mews and none in six months, while buyers compare on review sites and rivals publish alternatives pages."
+  size: 4
+  impact: 4
+  label: observed counts, inferred effect
+  build: "A review and customer proof engine: identify happy customers from usage and customer success signals, trigger review requests, and track review sites and rival comparison pages for changes. Needs customer success data. Test: count of requests to verified reviews on a pilot list."
+- rank: 4
+  problem: Artificial intelligence agent claims rely on percentage growth without absolute numbers, and a company cited survey shows 52 percent of chains with no plan for a standard data access layer; the Agent Hub needs supply and demand.
+  size: 4
+  impact: 4
+  label: claimed, inferred
+  build: "An Agent Hub demand finder: score accounts and app developers by Model Context Protocol use and integration needs, and route to partner and sales owners. Needs usage data. Test: precision of the score on past adopters."
+- rank: 5
+  problem: Open platform complexity, with integration a barrier for 38 percent of surveyed chains (company cited), may slow buyer decisions.
+  size: 3
+  impact: 4
+  label: inferred
+  build: "A buyer education path: an interactive stack planner that recommends a starter set of Apaleo Store apps by property type, feeding the sales team lead context. Test: demo requests that start from the planner versus the main form."
+- rank: 6
+  problem: Pricing page is unclear (8 euros per room versus "starting at 400 euros"; third party 900 dollars).
+  size: 3
+  impact: 3
+  label: observed
+  build: "A pricing clarity test with a room-count calculator and a measured effect on demo requests. Test: conversion of calculator users."
+- rank: 7
+  problem: Expansion into new segments (student housing, short-term rentals, camping, senior living) multiplies buyer types without proof pages for each.
+  size: 3
+  impact: 4
+  label: claimed by company release, inferred effect
+  build: "Segment landing and proof generator with agent drafted, human approved pages and data per segment. Test: pages live and measured per segment."
+what_rahul_would_need:
+- Access: HubSpot, Google Analytics, LinkedIn data (none available; synthetic data only)
+- Learning: HubSpot data model, Google Analytics export, hospitality buyer language, German or French (unknown)

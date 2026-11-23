@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+ranking_rule: size plus impact; evidence label shown, never changes rank (decision 237). Stakes, not demonstrated loss.
+problems:
+- {rank: 1, problem: 'Buyers cannot see numbers proving an Engine delivers an outcome', size: 5, impact: 5, label: observed absence, claims: hv-08}
+- {rank: 2, problem: 'Account selection for a new category: who has the budget and the pain, and when to reach out', size: 5, impact: 4, label: inferred, claims: hv-01 hv-07}
+- {rank: 3, problem: 'Pipeline signal from pilots to expansion is not visible from outside', size: 4, impact: 4, label: inferred, claims: hv-06}
+builds:
+- {for_problem: 1, build: 'Conditional: a public template of an outcome scorecard for the inbound conversion Engine example, using a public dataset', state: 'proposal only, needs evidence decision'}
+- {for_problem: 2, build: 'Conditional: an account signal map using public hiring and funding data for AI-forward firms', state: 'proposal only'}
+note: 'No build is started. Evidence from outside is thin because the company is private and weeks old.'

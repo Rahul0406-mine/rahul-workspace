@@ -1,0 +1,30 @@
+checked: '2026-11-14'
+limit: LinkedIn, X, YouTube and Instagram pages were not reached. The only content read in full was the careers page, the home page, the Australian comparison page, the United Kingdom about page and the Pulse 2.0 interview. The Series 4 press release and blog posts were seen as search excerpts only. No cadence or channel grade is possible.
+owned_channels_seen:
+- channel: Per country Shopify shops (pergolux.de, .co.uk, .au, .fr, .at, pergoluxshop.com)
+  state: read for pergolux.de and the Australian and United Kingdom pages
+  observed: Product pages with prices, a comparison page that names no rival, blog posts on the Series 4 launch (United Kingdom post dated 2026-05-07), help centre with install videos on Zendesk
+  grade: not assessed, sample too small
+- channel: Press releases (Business Wire, ABNewswire)
+  state: excerpts only
+  observed: United States expansion, showroom launches, Series 4 launch (April 2026), a business to business programme for retailers
+  grade: not assessed
+- channel: Founder or leadership posts
+  state: not reached
+  grade: not assessed
+- channel: Trade interview
+  state: read in full, Pulse 2.0, 2025-10-15, North America country director
+  observed: Product and service claims, no numbers other than a 40 percent seating use claim for one restaurant
+  grade: not assessed; one item
+- channel: Customer reviews as a channel
+  state: Trustpilot Germany first page read
+  observed: 830 reviews in 12 months; the company replies to negative reviews
+  grade: not assessed for content quality; volume is high
+patterns:
+- Awards and certifications (Red Dot, iF, TUV) are used as proof. Claimed.
+- Comparison page uses anonymous rivals, which makes claims unverifiable. Observed.
+- Install videos and help centre are used to support self installation. Observed in search results.
+gaps_for_a_go_to_market_engineer:
+- No evidence read of lead capture from content, quote follow up content or sales sequence content
+- No evidence read of how reviews feed sales scripts
+evidence_that_would_change_the_judgment: LinkedIn and YouTube channel reads and a sample of eight to ten recent posts

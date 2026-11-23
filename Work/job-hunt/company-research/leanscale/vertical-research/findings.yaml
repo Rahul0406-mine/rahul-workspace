@@ -1,0 +1,30 @@
+checked: "2026-11-19"
+findings:
+  - id: "ls-f01"
+    finding: "The title says GTM Engineer but the body is a Salesforce or HubSpot administrator job with a required certification. The hard requirements, not the title, decide fit."
+    evidence: "observed"
+    claims: ["ls-c03"]
+  - id: "ls-f02"
+    finding: "LeanScale sells people time (embedded pods on a rolling subscription), so every hire is billable capacity. The GTM Engineer is the unit of revenue, which explains a long open or repeated seat if utilisation or hiring bar is tight."
+    evidence: "inferred from the company model and the March 2026 publication date"
+    claims: ["ls-c07", "ls-c01"]
+  - id: "ls-f03"
+    finding: "The company pitches itself as AI-native with agents, Claude, Clay and an MCP connector, yet the posting asks mainly for manual CRM administration. The AI claim is in the marketing, the posting does not require building agents."
+    evidence: "observed (both texts), inferred gap"
+    claims: ["ls-c07", "ls-c15"]
+  - id: "ls-f04"
+    finding: "Name collision is a live data problem: Built In mixes this company with the Dubai venture studio, giving wrong founding year and size. Anyone researching from aggregators gets false facts."
+    evidence: "observed"
+    claims: ["ls-c04"]
+  - id: "ls-f05"
+    finding: "Company evidence is almost entirely self published. Independent proof is a small positive G2 sample and a vendor story. Headcount and funding are unknown."
+    evidence: "observed"
+    claims: ["ls-c10", "ls-c11", "ls-c12"]
+  - id: "ls-f06"
+    finding: "Careers and site drift: navigation links to pages that 404, careers describes roles not on the board, two different navigation sets appear across pages. The site is mid rebuild, which fits an AI era repositioning (inferred)."
+    evidence: "observed, inferred cause"
+    claims: ["ls-c14", "ls-c16"]
+  - id: "ls-f07"
+    finding: "The employer says experience can come from in-house RevOps, Marketing Operations or sales operations and agency experience is not needed, so Rahul's lack of agency history is not the gap; the missing administrator experience and certification is."
+    evidence: "observed, careers FAQ"
+    claims: ["ls-c03"]

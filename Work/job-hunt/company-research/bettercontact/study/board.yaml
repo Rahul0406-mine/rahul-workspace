@@ -1,0 +1,240 @@
+company: BetterContact
+review_label: Corrected source board; independent review pending. No rendered presentation approval.
+checked: 2026-11-11
+source_note: Study ledger plus vertical-research ledger; source claims remain dated. No build or commercial
+  validation.
+frames:
+- id: strategy-one-pager
+  name: Strategy one pager
+  cards:
+  - text: 'Market: contact data for outbound teams and agencies, sold by credits and billed only for valid
+      results.'
+    kind: claimed
+    ref: product-core, pricing-plans
+  - text: 'Customer: agencies are 42 percent of users; also sales teams and software makers embedding the programming
+      interface.'
+    kind: claimed
+    ref: agency-share
+  - text: 'Product: one request asks 20 or more providers in turn and returns a verified email or mobile.'
+    kind: claimed
+    ref: product-core
+  - text: 'Focus found: trial activation and inbound routing are the two problems worth working on; both need
+      private data to test.'
+    kind: inferred
+    ref: problem-inventory.yaml, analysis.md
+  - text: 'Verdict: bounded research case, no build recommended.'
+    kind: inferred
+    ref: analysis.yaml
+- id: swot
+  name: Strengths, weaknesses, opportunities and threats
+  cards:
+  - text: 'Strength: pay-for-valid billing and a published price ladder; a Clay column and 28 integrations.'
+    kind: claimed
+    ref: pricing-plans, integrations
+  - text: 'Weakness: batches take minutes, no cancel mid run, mobiles cost 10 credits (third party reviews).'
+    kind: claimed
+    ref: independent-g2, independent-syncgtm
+  - text: 'Opportunity: nobody owns trial activation today, says the posting.'
+    kind: claimed
+    ref: posting-product-led-half
+  - text: 'Threat: Clay sells a competing waterfall and FullEnrich uses nearly the same model.'
+    kind: inferred
+    ref: competitor-clay-waterfall-risk, competitor-fullenrich
+- id: market-problem-map
+  name: Market and problem map
+  cards:
+  - text: 'Agencies x trial activation: hypothesis, evidence is a company statement only.'
+    kind: inferred
+    ref: agency-share, posting-product-led-half
+  - text: 'Sales teams x inbound routing: the founder says inbound outruns routing; size unknown.'
+    kind: claimed
+    ref: founder-hiring-post
+  - text: 'Software makers x programming interface only users: not enough evidence.'
+    kind: unknown
+    ref: customer-stories (index only)
+  - text: Pain, ease of sell and ease of build ratings stay unrated; they would rest on company claims alone.
+    kind: unknown
+    ref: contract rule
+- id: customer-profile
+  name: Customer profile
+  cards:
+  - text: 'Outbound agency: needs verified emails and mobiles at volume; wants one bill instead of several
+      subscriptions.'
+    kind: inferred
+    ref: agency-share, pricing-savings-claim
+  - text: 'Revenue team with a customer relationship system: wants contact data inside Clay or HubSpot.'
+    kind: inferred
+    ref: integrations
+  - text: Eight written vendor-published stories now read; customer selection and numerical outcomes remain
+      unverified.
+    kind: claimed
+    ref: customer-stories
+- id: decision-making-unit
+  name: Decision making unit
+  cards:
+  - text: 'Buyer and user: likely the same person on self-serve plans.'
+    kind: inferred
+    ref: pricing-plans (self serve)
+  - text: Founder describes broad growth responsibility; customer-side initiator and purchasing authority remain
+      unknown.
+    kind: unknown
+    ref: founder-solo-gtm
+  - text: 'Decision maker, economic buyer and blocker in customer companies: unknown.'
+    kind: unknown
+    ref: none read
+- id: customer-journey
+  name: Customer journey
+  flow: true
+  cards:
+  - text: Clay, founder posts, events, affiliates and comparison pages are visible assets; actual customer
+      arrival shares unknown.
+    kind: observed
+    ref: observed-growth-assets, events-world-tour, founder-content
+  - text: Signs up and gets 50 free credits with no card.
+    kind: claimed
+    ref: pricing-plans
+  - text: Runs a list by upload, interface call or a Clay column; the claims do not record a time to first
+      result
+    kind: claimed
+    ref: integrations
+  - text: 'Picks a plan: $15, $49 or from $799; agencies ask for a rate.'
+    kind: observed
+    ref: pricing-plans
+  - text: 'Renews or expands: credit rollover and Connect Intelligence on Pro; churn data is private.'
+    kind: claimed
+    ref: pricing-plans, product-connect-intelligence
+- id: gtm-motions
+  name: Go to market motions
+  cards:
+  - text: 'Self-serve free trial with agency discounts and an affiliate menu: assets exist, results not public.'
+    kind: observed
+    ref: observed-growth-assets, affiliate
+  - text: 'Founder led LinkedIn content and the GTM World Tour with partners: active, effect on signups unknown.'
+    kind: observed
+    ref: founder-content, events-world-tour
+  - text: Inbound routed by the founder by hand; a hire is being sought to own it.
+    kind: claimed
+    ref: founder-hiring-post
+- id: funnel-actions
+  name: Funnel actions
+  flow: true
+  cards:
+  - text: 'Acquisition: content, tour, affiliates, Clay column. Observed assets only.'
+    kind: observed
+    ref: observed-growth-assets
+  - text: 'Activation: first valid result. The posting says nobody owns this half of the job; no figures.'
+    kind: claimed
+    ref: posting-product-led-half, funnel-data-not-public
+  - text: Existing retention and win-back workflow unknown; posting requests nurture work.
+    kind: unknown
+    ref: pricing-plans, posting-five-projects
+  - text: 'Referral: affiliate pays 20 percent for life.'
+    kind: claimed
+    ref: affiliate
+  - text: 'Revenue: plans from $15 to $799; some buyers embed the programming interface in their own products.'
+    kind: observed
+    ref: pricing-plans, customer-stories
+- id: growth-loop
+  name: Growth loop
+  empty_reason: No repeating input, action, output loop is evidenced; events, affiliates and content are assets,
+    not loops.
+- id: competitor-table
+  name: Competitor table
+  cards:
+  - text: 'BetterContact: managed waterfall, $49 for 1,000 credits on Pro, 50 free credits, billed on valid
+      results.'
+    kind: claimed
+    ref: pricing-plans
+  - text: 'FullEnrich: managed waterfall, $55 for 1,000 credits, credits roll over, 50 free credits.'
+    kind: claimed
+    ref: competitor-fullenrich
+  - text: 'Clay: build your own waterfall over 150 plus providers, from $185 a month; also a channel.'
+    kind: claimed
+    ref: competitor-clay, clay-channel-inference
+  - text: 'Apollo: own database plus waterfall inside a seat based platform; plan prices not read.'
+    kind: claimed
+    ref: competitor-apollo
+  - text: 'Lusha, Dropcontact, Prospeo: own pages not opened, snippet only.'
+    kind: unknown
+    ref: competitor-third-party-set
+  - text: 'Status quo: several provider subscriptions run by hand.'
+    kind: claimed
+    ref: pricing-savings-claim
+- id: competitor-positioning
+  name: Competitor positioning
+  cards:
+  - text: 'Axis one, control against managed: Clay is control, BetterContact and FullEnrich are managed.'
+    kind: inferred
+    ref: competitor-clay, competitor-fullenrich
+  - text: 'Axis two, price per valid mobile: BetterContact $0.49 on Pro, FullEnrich $0.55 (plan sizes differ).'
+    kind: inferred
+    ref: pricing-unit-math
+  - text: A cheapest claim holds only at some volumes because units differ.
+    kind: inferred
+    ref: pricing-unit-math
+- id: pricing-and-value-metric
+  name: Pricing and value metric
+  cards:
+  - text: 'BetterContact: Starter $15 for 200 credits, Pro from $49 for 1,000, Enterprise from $799. One credit
+      per email, 10 per mobile.'
+    kind: observed
+    ref: pricing-plans
+  - text: 'Value metric: valid results returned, not lookups tried.'
+    kind: claimed
+    ref: product-core
+  - text: 'FullEnrich: $55 for 1,000 credits; Clay: credits and actions billed separately.'
+    kind: observed
+    ref: competitor-fullenrich, competitor-clay
+- id: value-proposition
+  name: Value proposition
+  cards:
+  - text: 'Job: find a verified email or mobile for each person on a list.'
+    kind: claimed
+    ref: product-core
+  - text: 'Pain relievers: pay only for valid results; one bill for 20 or more providers.'
+    kind: claimed
+    ref: product-core, pricing-savings-claim
+  - text: 'Gain: vendor-selected basket costs $1,044 versus $49; implied difference $995 against separate subscriptions
+      (company claim, interested).'
+    kind: claimed
+    ref: pricing-savings-claim
+- id: problem-space
+  name: Problem space
+  cards:
+  - text: 'Founder: inbound arrives faster than it is routed; systems built at 11pm as a quick fix.'
+    kind: claimed
+    ref: founder-hiring-post
+  - text: 'Signup: 50 credits buy only five mobiles, and a list that finds little leaves credits unspent.'
+    kind: inferred
+    ref: pricing-plans, pricing-unit-math
+  - text: 'Rival explanation: a Founding GTM Lead (start date disputed) and a GTM Partnership Lead (start date
+      disputed) may already absorb routing.'
+    kind: inferred
+    ref: person-ben, person-shahin
+- id: sticky-stack
+  name: Sticky stack
+  empty_reason: No evidence read on switching cost, data lock in or workflow dependence beyond integrations.
+- id: assumption-map
+  name: Assumption map
+  cards:
+  - text: 'Riskiest: silent trial drop-off is large. Evidence needed: funnel counts. Private.'
+    kind: unknown
+    ref: questions-2.yaml activation-funnel
+  - text: 'Inbound routing is a bottleneck. Evidence needed: inbound volume and reply times. Private.'
+    kind: unknown
+    ref: questions-2.yaml inbound-volume-and-routing
+  - text: 'The posted role does not overlap the Founding GTM Lead. Evidence needed: what each lead owns.'
+    kind: unknown
+    ref: person-ben, open-roles-conflict
+- id: validation-and-first-test
+  name: Validation and first test
+  cards:
+  - text: 'Commercial test: do silent drop-offs cost enough to matter? Needs company funnel counts.'
+    kind: proposed
+    ref: solutions.yaml
+  - text: 'Policy test: does the routing rule beat touching every company domain signup? Needs past signups.'
+    kind: proposed
+    ref: solutions.yaml
+  - text: Technical test on synthetic events can run, but proves neither need nor value.
+    kind: proposed
+    ref: solutions.yaml

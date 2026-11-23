@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+note: 'Gaps are stakes if material, inferred from public pages; none demonstrated. Ranked by size and impact only (decision 237).'
+gaps:
+- {rank: 1, gap: 'Free and startup product usage may not reach the customer relationship system as account level paid pipeline signals', size: 5, impact: 5, label: inferred, claims: 'bc-05 bc-03', disproof: 'Usage already joins to accounts in the warehouse and sales sees thresholds; the posting itself asks to connect product usage data to the CRM, which proves the request, not a failure'}
+- {rank: 2, gap: 'Independent platform must win enterprise deals against rivals now owned by larger vendors with existing distribution', size: 5, impact: 4, label: inferred, claims: 'bc-08 bc-06', disproof: 'Rival acquisitions may be slow to integrate; customer logos at Notion, Stripe, OpenAI show wins against the field'}
+- {rank: 3, gap: 'A fast sales hire wave needs territory, routing, forecasting and account data that sales trusts from day one', size: 4, impact: 4, label: inferred, claims: 'bc-07 bc-03', disproof: 'Head of GTM Ops and existing RevOps already have systems; a role posting shows planned work'}
+- {rank: 4, gap: 'Metered pricing (data, scores, retention) is hard for a buyer to forecast, which can slow purchase and expansion', size: 3, impact: 4, label: inferred, claims: bc-05, disproof: 'Many infrastructure vendors meter successfully; sales may quote with a calculator not seen here'}
+- {rank: 5, gap: 'Public proof is thin in the blog: no customer story in the latest 15 posts', size: 3, impact: 3, label: observed (absence in index), claims: bc-09, disproof: 'Customer stories may live on a separate page; individual posts and the customers page were not opened'}

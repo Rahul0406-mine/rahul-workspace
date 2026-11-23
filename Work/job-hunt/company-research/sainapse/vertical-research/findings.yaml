@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+labels: observed, claimed, inferred, unknown
+findings:
+- id: sn-f01
+  finding: The company is an enterprise vendor in customer operations, not a self-serve product. Its named wins are large (Ford, Freshworks, Avery Dennison) and its deployment pattern is heavy (dedicated machines, own cloud), yet the public price starts at 500 dollars a month. Two sales motions sit on one site.
+  label: inferred from observed pricing and customer pages
+- id: sn-f02
+  finding: The company sells three different buyers on one engine (support leaders, order operations, customer success). The posting's first task is to build an ideal customer profile from outcomes, which suggests the target is not yet settled.
+  label: inferred
+- id: sn-f03
+  finding: The public presence is brand new. The site was refreshed in August 2026, the blog has no posts, all five non-engineering roles went live on 2026-09-10, and no independent coverage was found. Proof exists only in vendor stories.
+  label: observed absence, inferred timing
+- id: sn-f04
+  finding: Sainapse positions itself as a layer that runs beside or under front door agents (Fin, Decagon, Sierra) and inside service desks, and publishes rival price comparisons for search traffic. Only one rival (Fin) has a public rate; Sainapse is among the few with published starting prices.
+  label: claimed, from its own compare pages
+- id: sn-f05
+  finding: The role asks for a builder who can show pipeline or revenue evidence, with a success target of 2 to 4 qualified demos a week by day 60. That target is calibrated to founder time, since founders own the calls.
+  label: observed in posting, inferred reason
+- id: sn-f06
+  finding: Company facts conflict across sources (founding year, headquarters, funding stage, chief executive). A researcher or applicant cannot rely on directories; the company's own pages omit the people and funding.
+  label: observed conflict
+- id: sn-f07
+  finding: A visa sponsorship statement is in the posting, which is unusual and relevant to a candidate abroad, but the role is on site and the statement does not say whether it applies to a new hire from outside the United States.
+  label: observed, applicability unknown

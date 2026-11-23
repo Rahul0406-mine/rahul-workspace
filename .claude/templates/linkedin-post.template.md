@@ -1,11 +1,11 @@
 ---
 # linkedin-post.template.md: one LinkedIn draft, written by the draft pipeline (draft-post pass 2).
-# Copy to Work/posts/drafts/<date>-<slug>-linkedin.md. A changed draft is saved as a new version, never over the old one.
+# Copy to Work/content-creation/drafts/<date>-<slug>-linkedin.md. A changed draft is saved as a new version, never over the old one.
 # Every sentence carries a label: "Rahul:" for his own words, kept exactly as he wrote them, "Claude:" for Claude's.
 status: draft          # draft | reviewed | approved | shipped
-angle:                 # the angle id from Work/posts/angles.md
+angle:                 # the angle id from Work/content-creation/angles.md
 source:                # the study note path, or the record path of Rahul's work
-brief:                 # Work/posts/drafts/<date>-<slug>-brief.md
+brief:                 # Work/content-creation/drafts/<date>-<slug>-brief.md
 platform: linkedin
 claude_word_share:     # percent of words that are Claude's; under about 40
 version: 1

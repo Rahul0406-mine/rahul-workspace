@@ -1,0 +1,22 @@
+company: RapidWorks
+checked: '2026-11-14'
+role:
+  title: GTM Engineer
+  title_class: core title
+  location: Boston, MA (workplace type not stated on the LinkedIn page; Built In says hybrid with remote employees)
+  years_asked: 3
+  pay: not listed
+  posting_url: https://www.linkedin.com/jobs/view/4484470891
+  poster_named_on_linkedin: Kate LaGarde (direct message the job poster link; role of this person not verified)
+status_now:
+  open_on_linkedin: 'yes, the page loads with an Apply button, shows about 52 applicants and "2 weeks ago" on 2026-11-14; earlier read in the record showed 48 applicants and "1 week ago"'
+  open_on_company_board: unknown, no company careers page or board found
+  careers_page_check: rapidworks.com/jobs returns a permanent redirect to a marketing page (go.rapidworks.com heavy equipment management software) with no careers or jobs link. The About page path was a 404. The MassMutual Ventures job board lists RapidWorks as a company, but the open jobs list did not render in the text read.
+  earlier_closed_version: A different GTM Engineer posting dated 2026-05-24 on the MassMutual Ventures board says "This job is no longer accepting applications". Its text is about building internal AI tools and owning a shared AI platform for Sales, Customer Success and Marketing, with a request for one concrete first month tool idea. It differs from the LinkedIn text.
+  apply_page: LinkedIn Apply only. The external destination behind the Apply button was not reachable without sign in.
+red_flags:
+- Two different GTM Engineer texts exist (May 2026 AI tools version, closed; LinkedIn version, revenue operations style). Which is current is not established by the company.
+- LinkedIn page header says GTM Engineer in Vijayawada East, which is a search location setting, not the role location.
+- Asks 3 plus years in GTM engineering or technical revenue operations in B2B software, plus Salesforce and HubSpot, data warehouse and reverse extract transform load tools. Broad stack for one person.
+- India eligibility unknown. Location never rejects the role.
+contact_rule: No outreach sent. Drafts only; Rahul sends.

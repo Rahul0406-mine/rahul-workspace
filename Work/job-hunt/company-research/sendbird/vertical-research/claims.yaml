@@ -1,0 +1,17 @@
+checked: '2026-11-14'
+claims:
+- {id: sb-c01, claim: The GTM Engineer role is open now, evidence: observed Greenhouse board 2026-11-14 first published 2026-11-05, source: s-01}
+- {id: sb-c02, claim: The role is hybrid with 3 or more days a week in San Mateo, evidence: observed, source: s-01}
+- {id: sb-c03, claim: Pay 150000 to 170000 dollars, evidence: observed, source: s-01}
+- {id: sb-c04, claim: The job is a Sales Operations Manager role in Revenue Operations, evidence: observed posting sentence, source: s-01}
+- {id: sb-c05, claim: Salesforce Administration certification, 6 years sales operations and a bachelor's degree are required, evidence: observed, source: s-01}
+- {id: sb-c06, claim: No visa sponsorship and the form asks about United States work authorization, evidence: observed, source: s-01}
+- {id: sb-c07, claim: Total funding about 221 million dollars, evidence: third party claim consistent across Y Combinator and Clay, source: s-08 s-09}
+- {id: sb-c08, claim: Headcount 257, evidence: unverified, sources range 127 to 300, source: s-08 s-09 s-11}
+- {id: sb-c09, claim: 4,000 plus apps and 7 billion conversations a month, evidence: claimed by company posting, source: s-01}
+- {id: sb-c10, claim: Delight.ai launched November 2025 as a branded concierge, evidence: claimed company and trade press; blog text date conflicts, source: s-06 s-10}
+- {id: sb-c11, claim: 10 times as likely to buy with Delight, evidence: claimed no method, source: s-04}
+- {id: sb-c12, claim: Cost at scale is the top reviewer complaint, evidence: claimed reviewers, excerpt only, source: s-12}
+- {id: sb-c13, claim: Staff cut about 20 percent in 2023, evidence: claimed weak single Korean source, source: s-11}
+- {id: sb-c14, claim: Last priced round April 2021 at 1.05 billion dollars, evidence: third party claim, source: s-09}
+- {id: sb-c15, claim: Agent pricing is not published, evidence: observed absence on pricing page and home page, source: s-04 s-05}

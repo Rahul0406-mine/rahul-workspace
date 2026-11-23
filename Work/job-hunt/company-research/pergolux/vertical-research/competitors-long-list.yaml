@@ -1,0 +1,87 @@
+checked: '2026-11-14'
+note: Every entry is a search excerpt or a vendor or forum mention. No rival page was read in full. Stage (founding, funding, size) was not confirmed for any entry, so none is a confirmed peer. Prices are not compared because units and markets differ.
+buyer_job: A homeowner buying a roofed, weather protected outdoor living area, mostly an aluminium louvered pergola, at a high ticket price, with delivery and self or partner installation
+discovery_routes_used: buyer job search, a market report in a search result, forum threads, the company's own comparison page (rivals anonymous), Trustpilot results
+competitors:
+- name: Renson
+  type: premium dealer sold manufacturer
+  evidence: forum calls it very expensive; a United Kingdom comparison page calls it UK market leader in motorised pergolas
+  state: snippet only
+- name: Weinor
+  type: premium German dealer sold manufacturer
+  evidence: United Kingdom comparison page calls it the German premium option
+  state: snippet only
+- name: Warema
+  type: premium German dealer sold manufacturer
+  evidence: own pergola page says five year manufacturer warranty and refers buyers to dealers
+  state: manufacturer page seen in a result, not read in full
+- name: Markilux
+  type: premium German awning and pergola maker
+  evidence: appears in a trade article result
+  state: snippet only
+- name: Brustor
+  type: Italian louvered roof maker
+  evidence: forum threads compare it with Renson and Warema
+  state: snippet only
+- name: Gibus
+  type: Italian pergola maker
+  evidence: forum calls it too expensive
+  state: snippet only
+- name: BT Group
+  type: Italian maker
+  evidence: named in one forum thread
+  state: snippet only
+- name: Artosi
+  type: online lamella pergola seller
+  evidence: forum poster compared a 3 by 5 metre roof between Artosi and Pergolux
+  state: snippet only
+- name: Osoltus
+  type: online seller
+  evidence: listed on a German review site selling aluminium lamella pergolas
+  state: snippet only
+- name: Hanso Home
+  type: direct to consumer louvered pergola brand
+  evidence: named in a 2026 market report as a competitor in the aluminium louvered segment
+  state: snippet only, report unverified
+- name: Purple Leaf
+  type: direct to consumer louvered pergola brand
+  evidence: same market report
+  state: snippet only
+- name: BON Pergola
+  type: mid range brand
+  evidence: same market report pairs it with Pergolux
+  state: snippet only
+- name: StruXure
+  type: premium system seller in the United States
+  evidence: market report and a comparison article
+  state: snippet only
+- name: Azenco
+  type: premium group in the same report
+  evidence: market report
+  state: snippet only
+- name: Pergolife
+  type: online pergola brand
+  evidence: Trustpilot listing in the search result
+  state: snippet only
+- name: Pergola Nordic AB
+  type: Swedish company with a similar name
+  evidence: appears in an entity search; relation to Pergolux unknown
+  state: unconfirmed, possibly unrelated
+- name: Czech and other eastern European online makers
+  type: low price sellers
+  evidence: a forum poster says lamella pergolas can be bought through Czech firms
+  state: anecdotal
+- name: Amazon and Alibaba marketplace pergola kits
+  type: high volume marketplace sellers
+  evidence: named as a segment in the market report
+  state: snippet only
+- name: Local carpenter or builder timber or aluminium pergola
+  type: manual alternative
+  evidence: not sourced, standard substitute for the buyer job
+  state: inferred
+- name: Fixed awning or parasol, or doing nothing
+  type: substitute
+  evidence: Pergolux sells awnings from 689 euro itself, showing a cheaper substitute tier exists
+  state: inferred
+detailed_subset:
+  note: Detailed comparison not possible; no rival page was read. The next step is to open Renson, Warema and Artosi pricing and warranty pages and compare units.

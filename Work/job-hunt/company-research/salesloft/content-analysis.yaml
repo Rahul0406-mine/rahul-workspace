@@ -1,0 +1,16 @@
+checked: '2026-11-19'
+status: thin first pass
+read:
+- Newsroom merger release (full), homepage (full, text only)
+not_reached: [company blog, LinkedIn and X posts, community pages, podcasts, Clari Labs research beyond a search summary, customer stories pages]
+observations:
+- id: sl-ct01
+  observation: Content themes are the Predictive Revenue System, signals to next steps, agents, and research (Clari Labs claim that 87 percent of enterprises missed 2025 revenue targets despite heavy artificial intelligence spending)
+  label: observed on release and claimed via search summary of s-13
+- id: sl-ct02
+  observation: Homepage offers no pricing and few named customers in text; testimonials name people but not employers
+  label: observed
+- id: sl-ct03
+  observation: Comparison pages by rivals and vendor blogs dominate search results for Clari alternatives, so the merged brand does not own its category comparison
+  label: inferred from search results, interested sources
+opportunity: A hypothetical, labelled demonstration on public or synthetic data of turning buying and deal-health signals into routed plays with a named owner and logging, matching the posting duties. It does not prove anything about Salesloft's own data.

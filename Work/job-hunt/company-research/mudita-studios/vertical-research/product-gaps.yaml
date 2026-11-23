@@ -1,0 +1,149 @@
+company: Mudita Studios
+written: 2026-11-12
+status: Bounded local corrections after recorded second review; no new external retrieval or overall study
+  pass; validation pending.
+purpose: Gaps named about Mudita Studios and the studio model, with the speaker and whether they sell a rival.
+warning: No independent source names Mudita. Most gaps are about the category and come from anonymous users
+  or from Mudita's own research, which is interested.
+gaps:
+- id: equity-terms
+  gap: Founders say studio equity and control terms are heavy and unclear, and hurt later fundraising.
+  speakers:
+  - Hacker News commenters
+  - Reddit users
+  speaker_type: anonymous observers and prospective founders; some may run studios
+  claims:
+  - vr-ms-16
+  - vr-ms-17
+  - vr-ms-19
+  - vr-ms-20
+  sells_rival: unknown
+  strength: repeated, anonymous
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: realised-stake
+  gap: Studios advertise about a third but realised median is 17 percent; terms are rarely published.
+  speakers:
+  - Mudita research
+  speaker_type: studio publisher
+  claims:
+  - vr-ms-07
+  sells_rival: it is a studio, so yes, it competes with other studios
+  strength: claimed, interested
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: post-launch-support
+  gap: Unclear how much support there is after launch; fear of paying to become a founder.
+  speakers:
+  - r/Entrepreneurs poster
+  speaker_type: prospective customer
+  claims:
+  - vr-ms-18
+  sells_rival: false
+  strength: single question
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: no-published-results
+  gap: Studios publish few outcomes; Mudita's kill log is empty.
+  speakers:
+  - Mudita research
+  - assistant observation
+  speaker_type: studio publisher; observer
+  claims:
+  - vr-ms-11
+  - vr-ms-25
+  sells_rival: Mudita is itself in the category
+  strength: observed for Mudita
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: thin-public-reach
+  gap: Named X handle failed and searches did not establish an owned studio video or review page. Directory
+    traffic estimate is unverified; reach and conversion remain unknown.
+  speakers:
+  - assistant
+  speaker_type: observer
+  claims:
+  - vr-ms-15
+  - vr-ms-27
+  sells_rival: false
+  strength: limited searches and unverified directory estimate
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: pure-play-risk
+  gap: Mudita reports different closure rates for pure and hybrid studios, but survivor classification and
+    selection prevent a causal conclusion that hybrid status reduces risk.
+  speakers:
+  - Mudita research
+  speaker_type: studio publisher
+  claims:
+  - vr-ms-03
+  - vr-ms-05
+  sells_rival: no for this claim
+  strength: interested descriptive study; causality unknown
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: ai-savings-small
+  gap: AI tooling saves only 6 to 24 percent of minimum viable product cost on the studio's own model, so the
+    AI native pitch is less decisive than marketed.
+  speakers:
+  - Mudita research
+  speaker_type: studio publisher
+  claims:
+  - vr-ms-10
+  sells_rival: no; it is a model of the category including itself
+  strength: model, assumptions disclosed
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: equity-free-model
+  gap: A rival advertises zero equity with fees. This establishes an offered alternative, not buyer demand,
+    adoption or better economics.
+  speakers:
+  - r/ausbusiness poster
+  speaker_type: rival vendor
+  claims:
+  - vr-ms-22
+  sells_rival: true
+  strength: unverified rival promotion; not demand evidence
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+closure_status: Corrected against available public evidence and explicit limits; independent review pending.

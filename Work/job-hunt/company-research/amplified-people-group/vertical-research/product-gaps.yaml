@@ -1,0 +1,7 @@
+checked: '2026-11-14'
+note: 'The company sells services, not software; these are service and growth system gaps seen from the public sites.'
+gaps:
+- {id: pg-01, gap: 'No careers or jobs page on the group site, only a contact form', source: rs-03, type: observed}
+- {id: pg-02, gap: 'Group site lists no clients, case studies or team size; each brand holds its own proof', source: rs-02, type: observed}
+- {id: pg-03, gap: 'Four brand sites with separate domains (jbmc.co.uk, foundationpartners.global, unleashed.company) and no shared pathway between brands', source: rs-04, type: observed}
+- {id: pg-04, gap: 'Group homepage footer reads 2024; the contact form is the only entry point', source: rs-03, type: observed}

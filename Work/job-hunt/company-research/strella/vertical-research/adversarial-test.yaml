@@ -1,0 +1,35 @@
+checked: '2026-11-14'
+purpose: try to break the main conclusions before relying on them
+tests:
+- id: st-a01
+  conclusion: The role is open now
+  attack: Ashby listing may be stale or a pipeline posting kept up for candidates
+  result: survives, listed, published 19 days ago, and the board is actively adding roles (two added in November). Cannot rule out an internal hire. Status confirmed only by the board, not by the company.
+- id: st-a02
+  conclusion: The role is hybrid onsite in New York City
+  attack: the API flag isRemote is true
+  result: survives, the workplace type field and the text both say hybrid and office; the flag is the outlier. One other board role (Founding Recruiter) is typed Remote, so remote is possible in some roles, but not stated for this one.
+- id: st-a03
+  conclusion: Series A was 14 million, total 18 million, contradicting the record
+  attack: a later round could have raised the Series A to 18 million
+  result: survives with a caveat, four sources dated October 2025 agree on 14 million and the posting (October 2026) mentions Bessemer only. A later round would have appeared in search; none found, but search coverage after October 2025 is thin.
+- id: st-a04
+  conclusion: Team of about 10 per record
+  attack: ten open roles plus customers like Amazon suggest a bigger team
+  result: weakened, headcount unverified; treat as at least 10, likely larger. Needs a LinkedIn count.
+- id: st-a05
+  conclusion: Strella is a good place to build a GTM engineer track record
+  attack: 5 plus years required; Rahul has none in the field; Strella may reject at screening
+  result: weakened, the requirement is explicit, so application odds are low unless proof of work is strong. This is a fit risk, not a company risk.
+- id: st-a06
+  conclusion: The market is crowded and rivals are better funded
+  attack: Strella may differentiate through human plus artificial intelligence moderation and mobile screen sharing
+  result: survives in part, the differentiators are claimed and rivals also have screen sharing (Listen Labs), so no clear moat is evidenced.
+- id: st-a07
+  conclusion: Strella is growing fast
+  attack: all growth numbers are company claims; no base revenue
+  result: weakened, rated claimed only. Hiring pace is the only observed signal.
+- id: st-a08
+  conclusion: Content volume is a go-to-market engine opening
+  attack: volume could be automated filler with no demand effect
+  result: unresolved, outside signals cannot show conversion.

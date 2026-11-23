@@ -1,0 +1,21 @@
+checked: '2026-11-19'
+note: "Gaps are hypotheses from public pages only. No independent customer review or rival comparison was read, so none is a proven failure."
+gaps:
+- id: jz-g01
+  gap: "Almost no quantified proof on the homepage (no percentages or time figures); the only numbers (2 million signals, 80 incidents) appear in the posting. Buyers in security want evidence."
+  label: observed (absence on the page read), interpretation inferred
+- id: jz-g02
+  gap: "Customer testimonials are by chief information security officers at mid size and logo brands; enterprise scale proof against Microsoft, Forcepoint and Cyberhaven installations is not shown."
+  label: inferred
+- id: jz-g03
+  gap: "Agentic investigation of every event raises questions on accuracy, auditability and cost of model calls; the privacy by default pillar suggests the company knows buyers ask. The pages do not explain how."
+  label: inferred
+- id: jz-g04
+  gap: "No public pricing; demo only. Common in the category, so it is not a gap against rivals but it hides deal size from outside readers."
+  label: observed
+- id: jz-g05
+  gap: "Endpoint agent deployment may collide with existing endpoint tools; the CrowdStrike Falcon listing is a response, effect unknown."
+  label: inferred
+- id: jz-g06
+  gap: "Two employer sources disagree on open roles and the careers page lists one role against 14 in the hiring system, so hiring information is hard to see from outside."
+  label: observed

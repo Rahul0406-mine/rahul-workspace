@@ -1,0 +1,36 @@
+checked: '2026-11-14'
+owner_and_channels:
+  - channel: Company blog parameter.ai/blog (20 posts, 2026-04-30 to 2026-09-17)
+    owner: company
+    retrieval: index read in full; two posts read in full (what-ai-pentests-find, we-are-now-parameter); other post bodies not read
+  - channel: Labs parameter.ai/labs (4 entries, 2026-10-07 to 2026-10-28)
+    owner: company
+    retrieval: index read; entries not opened
+  - channel: Y Combinator launch post
+    owner: company
+    retrieval: read in full; date shown only as "9 months ago"
+  - channel: X account x.com/parameter_ai and LinkedIn company page linkedin.com/company/param-ai
+    owner: company
+    retrieval: addresses only; feeds not reachable
+  - channel: YouTube launch video
+    owner: company
+    retrieval: not reached
+  - channel: Founder personal accounts
+    owner: founders
+    retrieval: not reached
+sample:
+  size: 20 blog post titles with dates, 4 Labs summaries, 2 full posts, 1 launch post
+  limit: Sample is the company's own site only; no social feed was read, so cadence outside the blog is unknown.
+observations:
+  - Cadence on the blog is uneven. April 30 and then July 18 to August 7 (five posts), then 13 posts from September 7 to 17. Cadence over Labs is four entries in 22 days in October.
+  - Two kinds of content. Research posts and Labs entries are about specific findings and numbers (2,300 tests, a 1,200 finding sample, an account takeover write up). Guides are search targeted listicles ("57 Best Penetration Testing Companies to Hire in 2026", "15 Best AI Penetration Testing Tools for 2026").
+  - The 2,300 test post is specific and shows its limits (severity split, category method) but does not say what was tested, so the claim of work on real targets cannot be checked from the page.
+  - The company ranks itself inside its own list posts (not read in full; inferred from titles and the comparison pages).
+  - The site has 168 addresses including a Knowledge Center of glossary pages and eight comparison pages. This is a large search engine footprint for a team of about 14 and suggests generated or templated pages (inferred from volume).
+grade:
+  research_posts_and_labs: strong, inside the inspected sample (specific, dated, with numbers); confidence moderate because four entries were not opened
+  guides_and_glossary: generic, inside the inspected sample, from titles only, substance not assessed
+  social_channels: not assessed
+measures_not_known: traffic, followers, reactions, views, qualified leads, revenue, attribution. Commercial effect of content is unknown.
+what_could_change_the_grade: Reading the guide bodies; reading the X and LinkedIn feeds; any traffic or conversion data.
+role_link: A separate Technical Content Creator (Security) role is open (120,000 to 170,000 dollars, onsite, YouTube plus LinkedIn plus X). The GTM Engineer role also lists content, landing pages and free tools. The site already has a free tools section with one tool (Common Vulnerability Scoring System calculator) in the sitemap.

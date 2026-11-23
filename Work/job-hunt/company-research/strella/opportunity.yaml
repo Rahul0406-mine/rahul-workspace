@@ -1,0 +1,16 @@
+company: Strella
+role: GTM Engineer
+checked: '2026-11-14'
+open_now: yes, observed (Ashby API isListed true, published 2026-10-26, 19 days before check)
+apply_page: https://jobs.ashbyhq.com/strella/4e85b569-463c-461f-b318-45ff31f79e4e
+workplace: hybrid, New York City office, observed (Ashby workplace type Hybrid; text "Based in NYC and excited to work from our office"). The isRemote flag is true on the API but contradicts both, treated as unreliable.
+location_policy_note: location never rejects a role; this one is tagged as needing relocation or a New York City base, eligibility for India unknown
+pay: not stated (compensation block empty); first pass cannot place it against the 60 thousand to 150 thousand range, New York market for this role is likely inside or above it, inferred only
+employment_type: full time
+experience_asked: 5 plus years of work, 3 plus years in GTM engineering, revenue operations, growth engineering or solutions engineering. Rahul has no prior field experience, so this is a gap to weigh, not a rejection. Role is judged by responsibilities, stack and tools.
+stack_named: HubSpot, Clay, Lemlist; LLMs, agents, APIs
+responsibilities_match: signals to pipeline, enrichment and outreach automation, AI workflows for research and meeting prep, expansion and health signals, integrations and data flows. This matches the Job Hunt stack list (Clay, HubSpot, outbound, agents).
+team_signal: one of about 10 open go-to-market roles on the same board, GTM Engineer is described as "among the earliest hires" for the full-service offering
+india_remote_eligibility: unknown, no source says
+candidate_readiness: unassessed
+review_status: first pass, no independent review

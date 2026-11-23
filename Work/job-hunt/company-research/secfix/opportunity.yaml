@@ -1,0 +1,78 @@
+company: Secfix (secfix.com)
+role_title: GTM Engineer (Fresh grad, India)
+link: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+found_date: '2026-11-06'
+source: GTMJobs.xyz source dated November 6; primary employer board rechecked November
+  11. Earlier November 1 found_date was unsupported.
+location_and_remote: Remote - India, full time, Location Type Remote. '100% Remote
+  from India, min. 4h overlap with CET (e.g. 9:00-13:00 CET). Fluent English, spoken
+  and written. German is not required.' (posting link above)
+title_check: 'pass: GTM Engineer is the title, with the qualifier ''Fresh grad, India''
+  that the title filter accepts as a location note (decision 210). Department GTM;
+  reports to the Head of GTM; first GTM Engineer at the company (posting).'
+fit_notes:
+- 'Hands-on engineering: Python and SQL daily, APIs, webhooks, data pipelines, AI
+  workflows; not RevOps tool configuration (posting).'
+- 'Scope matches the target positioning: CRM as single source of truth, signal-based
+  outbound, inbound scoring and routing, AI agents for AEs, central data layer (posting).'
+- 'Claude (including Claude Code or the API) is a stated must-have; nice to have:
+  SQL, a CRM, Clay, a data warehouse or cloud platform (posting).'
+- Asks for things built and shipped that you can show (an automation, scraper, data
+  pipeline or internal tool); fits the proof-of-work plan (posting).
+- 'Remote from India is accepted outright: the role is for India-based hires and German
+  is not required (posting).'
+- 'Process: 30 min intro call, take-home challenge of 8 to 10 hours with 7 days to
+  submit, 90 min interview with live coding with the Head of GTM, final interview
+  with the co-founder (posting).'
+- 'Funded: $12M Series A in February 2026 led by Alstin Capital, $17M total (Tech
+  Funding News).'
+red_flags:
+- 'Pay 20k to 32k USD a year is under the 60k floor: tagged under_60k, not rejected
+  (decision 209 pay band). Plus shares and benefits (posting).'
+- Asks for a recent graduate with 0 to 2 years of experience and 1+ years in a startup
+  environment; Rahul has no prior GTM role and must show shipped projects (posting).
+- Four hours of overlap with CET each day (9:00 to 13:00 CET is 13:30 to 17:30 India
+  time); the company says it cannot support fully asynchronous work (posting).
+- Take-home of 8 to 10 hours; a time cost to Rahul if the project is not ready first
+  (posting).
+- The board also lists a second role, 'Backend Engineer - GTM Engineering (Fresh grad,
+  India)'; not a title in scope, noted only (Secfix Ashby board).
+- First dedicated GTM engineer does not establish absence of mentors or engineering
+  support.
+pay: '20k to 32k USD per year depending on location, plus shares and benefits (posting).
+  Under 60k: tagged.'
+contacts:
+- name: Fabiola Munguia
+  role: Co-Founder and CEO
+  leads strategy: null
+  fundraising and sales: null
+  link: https://techfundingnews.com/secfix-raises-12m-to-cut-compliance-work-90-for-european-smbs
+  evidence_tier: 'T3: role and background are from a funding news article quoting
+    the company; no words of hers to Rahul'
+- name: Grigory Emelianov
+  role: Co-Founder and CTO
+  link: https://techfundingnews.com/secfix-raises-12m-to-cut-compliance-work-90-for-european-smbs
+  evidence_tier: 'T3: same article'
+- name: Head of GTM
+  role: the hiring manager the posting names; probably Lilian Xalter, Head of GTM Strategy and Operations since August 2026 (inference from her LinkedIn profile)
+  link: https://de.linkedin.com/in/lilian-xalter-824b46173
+  evidence_tier: "T3 for the name and title (profile snippet); the posting itself gives only the title. Do not contact her about this role: the posting forbids contact outside the careers form"
+verdict: go
+verdict_reason: Selected for company-problem research and a local demonstration. India
+  remote is confirmed; this is not an applicant-readiness pass. Rahul chose to continue
+  despite low pay and now defers applications.
+tracker_row: secfix
+india_remote_eligibility: confirmed by employer posting
+candidate_readiness:
+  employment_or_internships: none, confirmed by Rahul in this chat
+  coding: basics; mostly AI-assisted, confirmed by Rahul
+  degree_and_graduation: unknown
+  engineering_requirement_gap: one year startup employment or internship experience
+    is not met; independent Python readiness is not established
+  current_sequence: company problem, tested solution, shareable proof; applications
+    deferred
+application_requirements:
+  channel: careers form only; no email, phone or LinkedIn contact
+  repeat_limit: page metadata says once per 60 days
+  full_form_inspection: deferred with applications
+  take_home_assistance_and_reuse: unknown; read actual instructions later

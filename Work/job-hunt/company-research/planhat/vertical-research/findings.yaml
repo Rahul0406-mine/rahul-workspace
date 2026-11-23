@@ -1,0 +1,25 @@
+checked: '2026-11-19'
+note: Problems ranked only by size and impact on the company (decision 237). All are conditional risks inferred from public evidence, not proven failures. Size and impact scored 1 to 5.
+vertical_summary: Customer success and commercial customer platforms for B2B software. Crowded between legacy customer success tools (Gainsight, Totango, ChurnZero, Vitally), CRM suites adding agents (Salesforce, HubSpot), and revenue intelligence tools. Planhat is trying to move from customer success tool to a whole CRM plus agent, which widens its market and its competitor set.
+problems:
+- rank: 1
+  problem: Selling a full CRM replacement and a new agent to buyers who treat Salesforce as the system of record, while the sales team is expanding fast across many cities
+  size: 5
+  impact: 5
+  evidence: inferred from ph-c02, ph-c09, ph-c12; posting itself requires deep Salesforce skills
+- rank: 2
+  problem: Turning product usage, conversation and renewal signals into routed, prioritised work for its own reps and customer success managers (the posting's signals and data duty), so the product story can be demonstrated on itself
+  size: 4
+  impact: 5
+  evidence: inferred from ph-c08 and the posting trajectory
+- rank: 3
+  problem: Pi launched with a waitlist and limited rollout; proving results to the whole base while a build versus buy sprawl of AI tools grows inside the company
+  size: 4
+  impact: 4
+  evidence: inferred from ph-c03, ph-c06
+- rank: 4
+  problem: Data quality across several systems (Salesforce, Planhat, enrichment, warehouse) feeding agents
+  size: 3
+  impact: 4
+  evidence: inferred from posting must-haves
+limits: no company internals seen; first pass; no independent review.

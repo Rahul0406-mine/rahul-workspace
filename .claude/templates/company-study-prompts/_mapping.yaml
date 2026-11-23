@@ -1,0 +1,27 @@
+# Which Notion GTM AI Prompt each board frame is built from. Pulled 2026-11-11 (84 prompts, Brain/MACHINE/knowledge/notion-gtm-prompts/prompts.json).
+# source_kind: adapted = Notion method turned around (the company is the subject, Rahul is the outsider); from_scratch = no Notion prompt covers it.
+frames:
+- {id: strategy-one-pager, miro_pages: '18-21', source_kind: adapted, notion: ['Discover the Best Growth Opportunities and get A Strategic Framework', 'Crafting a Strategic Narrative'], note: analysis only; reads every other frame's analysis}
+- {id: swot, miro_pages: '2', source_kind: adapted, notion: ['GTM SWOT Analysis']}
+- {id: market-problem-map, miro_pages: '8-9', source_kind: adapted, notion: ['Conducting a Market-Problem Map Analysis to Identify the Best Go-to-Market Segment', 'Creating a List of Problem Statements for the ICP and Validation Process']}
+- {id: customer-profile, miro_pages: '22, 107', source_kind: adapted, notion: ['Identifying Your Early Customer Profile', 'Create Customer Archetype From Customer Discovery and Validation Findings', 'Selecting Candidates for Your Beachhead Segment']}
+- {id: decision-making-unit, miro_pages: '105', source_kind: adapted, notion: ['Understanding the Decision Making Unit (DMU) in B2B Sales']}
+- {id: customer-journey, miro_pages: '108-109', source_kind: from_scratch, notion: [], note: no Notion prompt for a journey map; written from the board frame content line}
+- {id: gtm-motions, miro_pages: '4', source_kind: adapted, notion: ['Defining Your Ideal GTM Motion', 'Selecting GTM Motions', 'Selecting Channels for your GTM Motions']}
+- {id: funnel-actions, miro_pages: '24-28, 145', source_kind: adapted, notion: ['Building the First Funnel', 'Selecting Key Metrics to Track for a B2B SaaS Product']}
+- {id: growth-loop, miro_pages: '57', source_kind: adapted, notion: ['Growth Loops for Your GTM']}
+- {id: competitor-table, miro_pages: '67', source_kind: adapted, notion: ['Competitor Analysis', 'Competitors’ Marketing and Sales Activities']}
+- {id: competitor-positioning, miro_pages: '135-137', source_kind: adapted, notion: ['Discovering Competitor USPs and UVPs from Websites and LinkedIn Profiles', 'Positioning Statement', 'Competitor Analysis']}
+- {id: pricing-and-value-metric, miro_pages: '111-113', source_kind: adapted, notion: ['Comprehensive Competitor Pricing Analysis', 'Identifying Pricing Metrics and Value Metrics for B2B SaaS']}
+- {id: value-proposition, miro_pages: '30', source_kind: adapted, notion: ['Creating a Value Proposition Canvas']}
+- {id: problem-space, miro_pages: '31', source_kind: adapted, notion: ['Creating a List of Problem Statements for the ICP and Validation Process']}
+- {id: sticky-stack, miro_pages: '29', source_kind: from_scratch, notion: [], note: no Notion prompt for switching cost; written from the board frame content line}
+- {id: assumption-map, miro_pages: '68', source_kind: adapted, notion: ['Assumption Mapping for ICP-Centric Go-to-Market Strategies']}
+- {id: validation-and-first-test, miro_pages: '3, 69', source_kind: adapted, notion: ['Selecting the Right Customer Discovery Method for Your Validation Goal', 'Steps to Develop and Test Your Minimum Viable Idea', 'Testing Positioning and Messaging']}
+unused_notion_prompts:
+  reason: founder or team work that a study of an existing company cannot do, or needs a live interview or survey, or writes an asset for the founder.
+  groups:
+  - customer interviews and surveys: Customer Discovery Interview Questions, Designing an Effective Customer Discovery Survey, Analyzing Survey Responses for Actionable Insights, Analyzing Customer Interviews for Strategic Insights, Exit Survey/Interview, Crafting a Survey to Test Pricing and Willingness to Pay
+  - written assets and campaigns: all LinkedIn, email, press, media, deck, landing page, video, newsletter, launch and sales script prompts
+  - founder decisions: Budget for a GTM Strategy, 90-Day Go-To-Market Plan, product roadmap, product name, visual identity, financial model, MVP, usability, bug hunting, tracking plan, legal terms, NDA, pricing workshop and experiments
+  - kept for later use, not frames: Lookalike company builder

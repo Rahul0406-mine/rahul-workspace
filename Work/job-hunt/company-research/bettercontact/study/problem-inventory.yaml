@@ -1,0 +1,155 @@
+company: BetterContact
+problems:
+- id: trial-activation
+  problem_statement: 'Hypothesis: some trial users stop before useful results; frequency, cause and existing
+    follow-up are unknown.'
+  affected_actor: new signups
+  workflow_step: first value
+  company_specific_facts:
+  - 50 free credits equal 50 emails or only 5 mobiles (10 credits each)
+  - Credits are charged only for valid results, so a user whose list finds little keeps credits unspent and
+    looks inactive in credit terms
+  - Connect Intelligence, the newest headline feature, is listed on Pro and above; trial contents unstated
+  - Third-party reviews report batch runs of minutes and no cancel mid-run
+  - 'Posting: nobody owns activation; clearest line to revenue'
+  supporting_claim_ids:
+  - posting-product-led-half
+  - pricing-unit-math
+  - product-connect-intelligence
+  - independent-g2
+  observed_or_hypothesized: hypothesised (company statement, no figures)
+  consequence: Lost paid conversions from free signups; size unknown.
+  competing_explanations:
+  - Mobile pricing or slow batches, not missing follow-up, cause the drop
+  - Wrong-fit or low-intent signups (list scrapers, students)
+  - Users succeed by programming interface or Clay and never need a message
+  disconfirming_evidence: A funnel showing most signups reach a first valid result and pay, or a long tail
+    of programming interface-only success.
+  selection: selected
+  selection_reason: Strongest company-specific facts, a named gap no one owns, and the posting calls it the
+    clearest line to revenue.
+- id: inbound-routing
+  problem_statement: Inbound and captured signals arrive faster than they are routed; the current capture fires
+    everything at everyone.
+  affected_actor: founders, then the GTM engineer
+  workflow_step: qualification
+  company_specific_facts:
+  - 'Founder post: inbound comes faster than we can route it'
+  - 'Backlog project: signal machine rebuilt so it routes properly instead of firing everything at everyone'
+  - Routing today lives in founder-built Clay, n8n and HubSpot systems
+  - 'Profiles (self reported, search extracts): GTM Partnership Lead start date disputed and Founding GTM Lead
+    start date disputed already exist, remit unstated, so routing may already be improving or the role may
+    overlap (person-shahin, person-ben)'
+  supporting_claim_ids:
+  - founder-hiring-post
+  - posting-five-projects
+  - founder-solo-gtm
+  - person-shahin
+  - person-ben
+  - person-frederic
+  - open-roles-conflict
+  observed_or_hypothesized: observed statement by the company, size unknown
+  consequence: Slow replies to buyers; wasted outbound sends.
+  competing_explanations:
+  - 'Staffing, not logic: the Founding GTM Lead (start date disputed) and the GTM Partnership Lead (start date
+    disputed) may already absorb the load'
+  - Inbound quality is low so routing rules would add little
+  disconfirming_evidence: Permitted records show prompt appropriate replies, or the current team already owns
+    effective routing; profile dates remain disputed.
+  selection: selected
+  selection_reason: Stated directly by the founder with a cost ("every single week"); first project in the
+    backlog.
+- id: churn-win-back
+  problem_statement: 'Hypothesis: dormant or churned users could benefit from nurture; existing workflow and
+    lost revenue unknown.'
+  affected_actor: churned customers, dormant signups
+  workflow_step: retention
+  company_specific_facts:
+  - Backlog lists nurture for churned and dormant
+  - Credits roll over up to twice the plan, so a quiet month is not always churn
+  - Agencies are 42 percent of users and may run in campaign bursts
+  supporting_claim_ids:
+  - posting-five-projects
+  - pricing-plans
+  - agency-share
+  observed_or_hypothesized: hypothesised
+  consequence: Revenue lost after the first purchase; size unknown.
+  competing_explanations:
+  - Usage is campaign-driven, so dormancy is normal
+  - Churn is low
+  disconfirming_evidence: Retention curve by segment.
+  selection: deferred
+  selection_reason: Needs retention data that is private; any rule would be a guess.
+- id: clay-dependence
+  problem_statement: Distribution and a core use run through Clay, which also sells a competing waterfall.
+  affected_actor: company
+  workflow_step: arrival
+  company_specific_facts:
+  - Native Clay column; Clay hosted events; Clay publishes its own multi-provider waterfall and buys data at
+    partner rates
+  supporting_claim_ids:
+  - integrations
+  - competitor-clay-waterfall-risk
+  - clay-event-2025
+  observed_or_hypothesized: hypothesised (stage pattern)
+  consequence: Channel dependence; size unknown.
+  competing_explanations:
+  - Clay is a stable partner and the competing waterfall serves a different buyer
+  disconfirming_evidence: Share of revenue from Clay users.
+  selection: not selected
+  selection_reason: Strategic, not a GTM engineering system, and untestable from public facts.
+- id: number-consistency
+  problem_statement: The company site shows different counts for providers (14, 15+, 20+), data points (545
+    million and 50 million) and headquarters.
+  affected_actor: prospects and buyers
+  workflow_step: arrival
+  company_specific_facts:
+  - Home hero shows 14 providers, pricing says 20+, artificial intelligence Lab says 50 million plus outcomes
+    while home says 545 million plus
+  supporting_claim_ids:
+  - product-provider-count-varies
+  - product-ai-routing
+  - hq-conflict
+  observed_or_hypothesized: observed
+  consequence: Small trust cost for a vendor selling accuracy.
+  competing_explanations:
+  - Different products or timing of copy updates
+  disconfirming_evidence: A changelog explaining the counts.
+  selection: not selected
+  selection_reason: Small effect and a copy fix, not a system the role would own.
+- id: business-dashboard
+  problem_statement: Business health is spread across six tabs and a founder memory.
+  affected_actor: founders
+  workflow_step: reporting
+  company_specific_facts:
+  - 'Backlog: one dashboard for every important area'
+  supporting_claim_ids:
+  - posting-five-projects
+  observed_or_hypothesized: observed statement
+  consequence: Slower decisions.
+  competing_explanations:
+  - Few metrics exist yet to put on it
+  disconfirming_evidence: Existing metrics hub.
+  selection: not selected
+  selection_reason: A dashboard needs the activation and routing definitions first; it follows the two selected
+    problems.
+- id: events-attribution
+  problem_statement: Ten city tour with partners has no public link to signups or revenue.
+  affected_actor: founders
+  workflow_step: arrival
+  company_specific_facts:
+  - Tour of 10 cities, 60 seats each, partners host; talks not recorded
+  supporting_claim_ids:
+  - events-world-tour
+  - posting-events
+  observed_or_hypothesized: hypothesised
+  consequence: Unmeasured spend of founder time.
+  competing_explanations:
+  - Events build brand rather than signups, by design
+  disconfirming_evidence: Signup lift by city.
+  selection: deferred
+  selection_reason: No data; and the posting treats events as optional for the role.
+selected_problem_ids:
+- trial-activation
+- inbound-routing
+comparison: Seven candidates compared; two selected, two deferred, three not selected with reasons.

@@ -1,0 +1,35 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open now
+  attack: The board may be cached, the posting may be a stale or evergreen listing, or intake may be paused
+  result: Board queried live 2026-11-14 and the job record returned with first published 2026-11-05, nine days earlier. A young posting on a 17 job board makes staleness unlikely. The apply form was not opened.
+  status: holds, caveat
+- conclusion: The role is hybrid in Los Angeles, not remote
+  attack: 'The posting benefits list says home-office reimbursement for remote employees, which could mean remote is allowed'
+  result: That line looks like shared benefits text across roles. The location field, office field, pay range for Playa Vista and the sentence 'join our team hybrid in Los Angeles' all point to Los Angeles hybrid. Other board roles say United States only, so the board does mark national roles differently. Office days are not stated.
+  status: holds, days unknown
+- conclusion: The company is a commercial real estate marketplace
+  attack: The assumed vertical might be wrong or too narrow (the name could belong to another business)
+  result: Home page, about page and posting all describe a commercial real estate exchange with listings, data and auctions. Verified from the company's own pages.
+  status: holds
+- conclusion: Crexi is a healthy growth company
+  attack: Company numbers are self reported; headcount aggregator shows minus 6 percent yearly; last round April 2024 amount unknown; heavy litigation costs; trial counsel disqualified in July 2026 per a third party
+  result: Cannot support growth. Product launches are real (press release). Financial health is unknown; no revenue figure found.
+  status: unknown
+- conclusion: Sales process problems exist (territory overlap, renewals, cancellation complaints)
+  attack: Review sites over represent angry users; one Glassdoor review may be a disgruntled employee; TrustRadius reviews are incentivized; rivals publish comparison blogs
+  result: "The pattern repeats across four independent excerpts over two years (SoftwareFinder, TrustRadius, Capterra, Glassdoor), and G2 shows 4.7 from 103 reviews, which contradicts a general failure. So: plausible issue at the contract and cancellation step for small brokers, not proven at scale."
+  status: partly holds
+- conclusion: The CoStar litigation is a risk for the company
+  attack: Court denied summary judgment to both sides; Crexi antitrust claims were revived; Supreme Court declined CoStar's appeal; CoStar's press release is an interested source
+  result: Both sides can claim wins. Outcome unknown. Treat as unresolved exposure with possible upside to Crexi.
+  status: unresolved
+- conclusion: Rahul is a plausible candidate
+  attack: Posting asks 3+ years of field experience and production language model apps; Rahul has no field role history; Playa Vista hybrid means relocation or an exception; work authorization unstated
+  result: Three real obstacles. The posting says equivalent practical experience counts, internal tools count, and a repo or demo is invited, which is the best door seen for a proof of work profile. Location does not reject (rule). Verdict stays a research case needing clarification.
+  status: partly holds
+- conclusion: Crexi is attractive as a place to work
+  attack: Glassdoor overall 3.9 but Playa Vista 3.1 from 14 reviews, high turnover claims in sales, one 2.0 review in October 2026; engineering reviews are very few (one five-star)
+  result: Mixed and thin. The technical team culture is unmeasured.
+  status: unknown

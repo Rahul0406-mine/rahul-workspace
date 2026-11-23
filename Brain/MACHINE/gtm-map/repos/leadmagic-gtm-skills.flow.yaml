@@ -1,0 +1,242 @@
+# Flow of LeadMagic/gtm-skills (pinned 48a4de8). Source: README, taxonomy.csv, ARCHITECTURE.md, file and folder counts on disk, and the bodies of icp-scoring (whole), signal-scoring (phases 1 to 4), waterfall-enrichment (phases 1 to 4) and clay-loops-toolkit (first half), plus the check-output.py of icp-scoring. Read 2026-10-30.
+# mark: read = counted on disk or body opened; inferred = skill names from the README and taxonomy only. Counts verified on disk: 211 skills, 25 categories, 1,360 files under skills/, 1,470 files in the repo, all matching the README.
+# The repo is a catalog, not a pipeline: 211 skills in 25 folders, each with the same four parts (SKILL.md, references, templates, one check script). Boxes are groups of categories placed on the lead chain; the lane assignment is my judgment. Four skills carry real rubrics and are drawn in detail.
+repo: leadmagic-gtm-skills
+title: "LeadMagic gtm-skills: 211 skills in 25 categories, with real scoring rubrics in four of them"
+why: "A vendor catalog. Read it for the ICP score, the signal score, the credit-capped waterfall and the Clay loop. 41 founder-led skills sit off the chain."
+lanes:
+  - {id: intake, label: "1 Define and find", stage: "Retrieve"}
+  - {id: qualify, label: "2 Enrich and score", stage: "Analyse"}
+  - {id: draft, label: "3 Write", stage: "Create"}
+  - {id: approve, label: "4 Check the file", stage: "Gate"}
+  - {id: send, label: "5 Send and run channels", stage: "Act"}
+  - {id: store, label: "6 Operate and keep", stage: "Store and route"}
+stages:
+  - id: route
+    lane: intake
+    name: "Router and context: foundation, 9 skills"
+    trigger: "A user asks any GTM task"
+    in: "The task in words"
+    out: "The right skill, and a reusable GTM context document"
+    mark: inferred
+    why: "using-gtm-skills routes any task; gtm-context and gtm-context-bootstrap build the document that icp-scoring needs. Names and README only."
+  - id: icp
+    lane: intake
+    name: "ICP scoring: 4 dimensions, 40 30 20 10"
+    trigger: "Score these leads, build an ICP scorecard"
+    in: "Industries, size bands, must-have and disqualifying tech, hiring and growth behaviors, 5 to 10 won and lost examples, minimum ACV"
+    out: "A weighted scoring model, a negative persona catalog, a buying committee map and language banks"
+    mark: read
+    why: "Firmographic 40, technographic 30, behavioral 20, intent 10. Tiers A 80 to 100, B 60 to 79, C 40 to 59, D under 40. Calibrates weights from win and loss data as coverage times win rate lift. A negative persona sets the score to zero."
+  - id: find
+    lane: intake
+    name: "Prospecting: 8 skills"
+    trigger: "A scored profile and a list is needed"
+    in: "The ICP model"
+    out: "A list of companies and contacts"
+    mark: inferred
+    why: "lead-finding, list-building, email-finding, lead-enrichment, contact-verification, data-enrichment-strategy, signal-scoring, social-intent-monitoring. Names only, except signal-scoring."
+  - id: wf
+    lane: qualify
+    name: "Waterfall enrichment: cost per hit, cap 5 to 6"
+    trigger: "An enrichment run on a list"
+    in: "A row with a domain or a name"
+    out: "Company, email and phone data from the cheapest provider that hits"
+    tools: [LeadMagic, Apollo, Hunter, People Data Labs, Cognism, ContactOut, ZoomInfo, Claygent]
+    mark: read
+    why: "Separate waterfalls for company, email and phone. Order by price divided by hit rate. Each fallback fires only on empty. Credit cap per row. Always verify the email afterwards. Drop providers under 5 percent incremental coverage. Re-test the order each quarter."
+  - id: sig
+    lane: qualify
+    name: "Signal scoring: four categories out of 100"
+    trigger: "A target account list to score for timing"
+    in: "Accounts and signal sources"
+    out: "A scored list with the leading signal and an action by tier"
+    tools: [Crunchbase, BuiltWith, Bombora, G2, LeadMagic Jobs Finder]
+    mark: read
+    why: "Hiring 0 to 25, funding 0 to 20, tech stack 0 to 25, intent 0 to 30. Score only the single most relevant signal per account; the newest and most specific leads. Tier A 80 to 100 within 24 hours, B 60 to 79 within 3 days, C 40 to 59 nurture, under 40 discard."
+  - id: loops
+    lane: qualify
+    name: "Clay loops: 4 tables, one signal per loop"
+    trigger: "A recurring signal such as funding, job change, hiring or a stale opportunity"
+    in: "A CRM export or a watchlist"
+    out: "Scored, routed rows in the CRM, the sequencer or Slack"
+    tools: [Clay, LeadMagic, HubSpot, Smartlead]
+    mark: read
+    why: "Source, monitor with cheap columns only, enrich only when signal_detected is true, then action. Cap 5 credits per row. Every routed row needs why_now, source_url, signal_type and signal_date. Seven loop types listed."
+  - id: lm
+    lane: qualify
+    name: "LeadMagic vendor skills: 6"
+    trigger: "A user wants the vendor's enrichment API"
+    in: "Contacts or companies"
+    out: "Found and verified emails, job changes, bulk enrichment"
+    mark: inferred
+    why: "leadmagic-bulk-enrichment, cli, integrations, job-change, mcp, waterfall. The skills I opened name LeadMagic first in their email waterfall."
+  - id: plays
+    lane: draft
+    name: "Sales plays: 5 signal plays"
+    trigger: "A signal fires"
+    in: "A scored account and its signal"
+    out: "One play and one template per signal"
+    mark: inferred
+    why: "funding, hiring, job-change, earnings and product-launch plays. The Clay loops skill ties each loop to one play."
+  - id: ob
+    lane: draft
+    name: "Outbound copy: 10 skills, plus creative 12"
+    trigger: "A play or a sequence is needed"
+    in: "The signal, the persona and the offer"
+    out: "Cold email copy, a sequence, a call script"
+    mark: inferred
+    why: "cold-email-strategy, cold-email-copywriting, cold-calling, domain-infrastructure and others. Creative and design (19 skills) cover ads, video, one-pagers and decks."
+  - id: check
+    lane: approve
+    name: "Check script: length and keywords"
+    trigger: "A skill's deliverable is saved to a file"
+    in: "The deliverable file"
+    out: "PASS or FAIL"
+    mark: read
+    why: "In icp-scoring the script fails a file under 200 characters or missing a few title words, and checks nothing else. Each of the 211 skills ships one, per the README."
+  - id: seq
+    lane: send
+    name: "Sequencer toolkits"
+    trigger: "A sequence is ready to load"
+    in: "Sequence copy and a list"
+    out: "A live sequence in the sender's tool"
+    tools: [Smartlead, Instantly, Outreach, Salesloft, HubSpot, lemlist]
+    mark: inferred
+    why: "smartlead-workflows, instantly-sequences, outreach-sequences, salesloft-cadences, hubspot-sequences, lemlist-setup, n8n-toolkit."
+  - id: chan
+    lane: send
+    name: "Other channels: abm 7, inbound 8, demand-gen 4, events 3, partnerships 3, plg 3"
+    trigger: "A non-outbound motion is chosen"
+    in: "Target accounts"
+    out: "Plans for ABM, LinkedIn, webinars, events, partners and product-led growth"
+    mark: inferred
+    why: "Category names and counts from the README table."
+  - id: ops
+    lane: store
+    name: "Operate: sales-revops 9, gtm-ops 5, analytics 13, tools and automation"
+    trigger: "A team runs the motion"
+    in: "Pipeline and campaign data"
+    out: "Dashboards, governance, CRM and automation setup"
+    tools: [HubSpot, Salesforce, Attio, n8n]
+    mark: inferred
+    why: "Includes attio-setup, hubspot-setup, salesforce-setup, crm-integration, deliverability-monitoring, attribution."
+  - id: keep
+    lane: store
+    name: "Retain: customer-success 7, lifecycle 5, growth 5"
+    trigger: "A customer exists"
+    in: "Customer data"
+    out: "Onboarding, nurture, churn and expansion plays"
+    mark: inferred
+    why: "Names only."
+  - id: off
+    lane: store
+    name: "Off the chain: founder-led 41, management 5, content-seo 7, product-marketing 2"
+    trigger: "A founder or a leader asks"
+    in: "A founder question"
+    out: "Board prep, insurance, advisors, SEO pages, win-loss analysis"
+    mark: inferred
+    why: "41 of 211 skills are founder-led and do not touch the lead chain."
+flows:
+  - {from: route, to: icp, label: context document}
+  - {from: icp, to: find, label: scoring model}
+  - {from: find, to: wf, label: list}
+  - {from: wf, to: sig, label: filled data}
+  - {from: icp, to: sig, label: run alongside}
+  - {from: sig, to: loops, label: recurring}
+  - {from: loops, to: wf, label: enrich on signal}
+  - {from: lm, to: wf, label: default first provider}
+  - {from: sig, to: plays, label: one signal}
+  - {from: plays, to: ob, label: template}
+  - {from: ob, to: check, label: file}
+  - {from: check, to: seq, label: pass}
+  - {from: seq, to: chan, label: other motions}
+  - {from: seq, to: ops, label: results}
+  - {from: ops, to: keep, label: customers}
+  - {from: ops, to: icp, label: win and loss data, kind: loop}
+  - {from: check, to: ob, label: fail, kind: loop}
+stage_actor:
+  route: "Claude following the skill"
+  icp: "Claude following the skill"
+  find: "Claude following the skill"
+  wf: "Claude designs it; the user's tool runs it"
+  sig: "Claude following the skill"
+  loops: "Claude designs it; Clay runs it"
+  lm: "Claude following the skill, LeadMagic API"
+  plays: "Claude following the skill"
+  ob: "Claude following the skill"
+  check: "Script, no model"
+  seq: "The user's sender tool"
+  chan: "Claude following the skill"
+  ops: "Claude following the skill"
+  keep: "Claude following the skill"
+  off: "Claude following the skill"
+agents_note: "No agents and no hooks. Every skill is a Markdown file Claude follows; the only code is one check script per skill and the repo's own validators. The skills describe what tools to run; none runs them."
+actors:
+  - {name: Claude following a skill, kind: main model, model: whatever runs the session, does: "Asks an intake block of questions, researches, drafts the model or plan in a fixed output shape", cost: Tokens, mark: read}
+  - {name: Check script, kind: python, model: none, does: "Fails a deliverable under 200 characters or missing a few title words", cost: None, mark: read}
+  - {name: LeadMagic API, kind: vendor service, model: none, does: "Finds and verifies emails, job changes and company data, named first in the waterfalls", cost: "Paid credits per call", mark: read}
+branches:
+  - id: bk1
+    at: icp
+    question: "Does the account match a negative persona?"
+    outcomes:
+      - {kind: ok, label: "No", text: "Compute the weighted score and tier", to: find}
+      - {kind: "no", label: "Yes", text: "Excluded industry, below minimum ACV, locked-in competitor or unserved region", end: "Score is zero"}
+  - id: bk2
+    at: wf
+    question: "Did the provider return a result?"
+    outcomes:
+      - {kind: ok, label: "Found", text: "Stop and verify the email", to: sig}
+      - {kind: problem, label: "Empty", text: "Fall to the next provider until the credit cap of 5 to 6 per row", to: wf, loop: true}
+      - {kind: "no", label: "Cap reached", text: "Leave the row unfilled", end: "No more credits spent on it"}
+  - id: bk3
+    at: sig
+    question: "How many signals and what total?"
+    outcomes:
+      - {kind: ok, label: "80 or more", text: "Lead with the newest and most specific signal only; reach out within 24 hours", to: plays}
+      - {kind: ok, label: "60 to 79", text: "Enroll in a sequence within 3 days", to: plays}
+      - {kind: "no", label: "Under 40", text: "Discard and re-evaluate each quarter", end: "No action"}
+  - id: bk4
+    at: loops
+    question: "Is signal_detected true?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Run the enrichment waterfall on the row", to: wf}
+      - {kind: "no", label: "No", text: "Stay on cheap monitor columns", end: "No credits spent"}
+  - id: bk5
+    at: check
+    question: "Does the file pass the script?"
+    outcomes:
+      - {kind: ok, label: "PASS", text: "Load into the sender's tool", to: seq}
+      - {kind: problem, label: "FAIL", text: "Too short or missing words; rewrite", to: ob, loop: true}
+pipelines:
+  - name: Lead chain
+    trigger: "A user needs qualified leads and a first message"
+    steps: [route, icp, find, wf, sig, plays, ob, check, seq]
+    output: "A scored list and a loaded sequence"
+  - name: Recurring signal loop
+    trigger: "A signal source is on a schedule"
+    steps: [loops, wf, sig, plays, seq]
+    output: "Routed rows in the CRM or the sequencer"
+handoffs:
+  - "icp-scoring and signal-scoring are meant to run together: structural fit from one, timing from the other."
+  - "Each skill names its upstream and downstream skills in a Related Skills list, so the chain is explicit."
+  - "Every skill ends with the same shape: Overview, When to Use, Authoritative Foundations, Prerequisites, Step-by-Step Process, Output Format, Quality Check, Common Pitfalls."
+stack:
+  - group: Files
+    items:
+      - {name: "skills/<category>/<skill>/ with SKILL.md, references/, templates/, scripts/", role: "One skill: 1,360 files across 211 skills", used_in: [icp, sig, wf, loops], mark: read}
+      - {name: "taxonomy.csv and skills.lock", role: "Generated catalog of 211 rows and a SHA-256 manifest of every packaged file", used_in: [route], mark: read}
+      - {name: "install.sh and .claude-plugin", role: "Installer for Claude Code, Codex, Copilot and others", used_in: [], mark: read}
+  - group: Tools the skills recommend
+    items:
+      - {name: "Clay, Claygent", role: "Tables, loops and waterfalls", used_in: [wf, loops], mark: read}
+      - {name: "LeadMagic, Apollo, Hunter, People Data Labs, Cognism, ContactOut, ZoomInfo", role: "Email, phone and company providers", used_in: [wf, lm], mark: read}
+      - {name: "Crunchbase, BuiltWith, Bombora, G2", role: "Funding, tech stack and intent signals", used_in: [sig], mark: read}
+      - {name: "Smartlead, Instantly, Outreach, Salesloft, HubSpot, n8n", role: "Sending and automation", used_in: [seq, ops], mark: inferred}
+knowledge:
+  - {path: "skills/*/references/ (630 files)", teaches: "Framework notes per skill; named frameworks such as SPICED, MEDDICC, Gartner buying committee research and David Skok metrics", mark: read}
+  - {path: "references/ and docs/ (shared catalogs)", teaches: "A 121-entry expert index, glossary, benchmark reconciliation and playbooks on cold calling, deliverability and lifecycle", mark: inferred}
+  - {path: "docs/ARCHITECTURE.md", teaches: "The folder contract, progressive disclosure in three stages and which files are generated", mark: read}
+gaps:
+  - "Opened 4 of 211 skill bodies (two whole, two in part) and the first half of the Clay loops skill. Counts verified on disk and match the README. The lane assignment is my judgment: the repo is a catalog with no run order. Vendor bias: every skill I opened names LeadMagic first, but I did not count all 211. Check scripts: only icp-scoring's was opened; the other 210 are assumed similar from the README. No filled-in example output ships."

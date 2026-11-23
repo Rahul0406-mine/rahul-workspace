@@ -1,0 +1,17 @@
+checked: '2026-11-19'
+note: Competitors of Fin the product. All rival detail comes from search excerpts and vendor comparison pages, which have an interest. No rival site read in full. Pricing figures conflict and are not verified. The company hiring this role is a Salesforce company, so the list also includes the parent's own product.
+competitors:
+- {name: Sierra, offer: Enterprise customer agents; quote only; one competitor blog says 200,000 to 350,000 dollars a year (uncorroborated), position: enterprise, heavily funded}
+- {name: Decagon, offer: Enterprise agentic support; valued 4.5 billion dollars in January 2026 per one source, position: strongest in mid-market chat per one blog}
+- {name: Ada, offer: Conversation priced agents, quote, position: older, enterprise}
+- {name: Zendesk AI agents, offer: Incumbent helpdesk with AI; changed AI pricing May 2026 (dynamic plan), position: incumbent}
+- {name: Salesforce Agentforce, offer: 2.00 dollars per conversation in Fin's own comparison; quote elsewhere, position: parent company product; Salesforce says Fin is for smaller customers and Agentforce for larger}
+- {name: Freshworks Freddy, offer: Helpdesk with agent, position: incumbent}
+- {name: HubSpot Customer Agent, offer: Agent inside HubSpot, position: bundle}
+- {name: Giga, offer: Enterprise voice and chat agents; publishes Fin vs Decagon vs Sierra comparison, position: challenger}
+- {name: Chatbase, offer: Self serve agent builder, position: low end, builder}
+- {name: Botpress, offer: Developer agent builder, position: builder}
+- name: Lindy, eesel, myaskai, Big Sur, SiteGPT, YourGPT
+  offer: Smaller agent vendors that publish Fin alternatives pages
+  position: search competitors, inferred from results
+- {name: Anthropic and OpenAI direct build, offer: Customers can build their own agents on frontier models; Fin lists Anthropic as a customer, position: substitute}

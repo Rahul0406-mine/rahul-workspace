@@ -1,0 +1,27 @@
+checked: '2026-11-14'
+limit: Only the blog index first page (ten posts), one post page, the homepage, the launch post and the careers page were read. LinkedIn, X, YouTube and founder profiles were not reached. Search found no founder post.
+blog:
+  source: https://runtrellis.com/blog
+  window: 2025-02-27 to 2025-07-28 by index dates, one undated Eylea post
+  rate: nine dated posts across five months, with six on one day (July 28, 2025); no dated post in 2026 on page one
+  mix: Buyer education for infusion billing and coding, payer policy, drug pricing rules, biosimilars; one product thinking post
+  themes:
+  - Prior authorization policy by payer (Eylea)
+  - Billing and denial prevention for buy-and-bill drugs
+  - Medicare Part B and 340B rule changes
+  - Audit readiness
+  - Human-agent execution model, a founder essay
+voice:
+  founder_essay: The November 4, 2026 post argues that agents should attempt the full task, a harness should check it, and humans should handle only failures. It cites outside benchmarks and calls a judge model a signal, not a verdict. This is a claim of design, not evidence of results.
+  date_conflict: Index shows February 27, 2025; the post page shows November 4, 2026.
+channels_seen:
+  linkedin: link in footer, not opened
+  x: not found
+  youtube: not found
+  newsletter: not found
+jobs_signal: No content role is open. The GTM Engineer is asked to write outbound copy and ship sales tools, not publish content.
+gaps_for_proof_of_work:
+- No customer stories, so a public proof page is absent
+- Payer policy content stopped on the visible page while the work is time sensitive
+- No public explanation of the claimed numbers
+evidence_type: observed, partial

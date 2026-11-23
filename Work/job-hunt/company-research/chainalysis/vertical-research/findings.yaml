@@ -1,0 +1,70 @@
+checked: 2026-11-13
+findings:
+  - id: hf-01
+    finding: 'A security incident touching customer credentials for a vendor whose buyers are law enforcement and compliance teams is the largest dated event in the evidence, and its public account changed between notices'
+    claims: [hv-01, hv-02, hv-03]
+    label: observed and reported
+  - id: hf-02
+    finding: 'The competitor set is not static: TRM Labs doubled its valuation in seven months and claims faster growth; Elliptic is priced lower; Chainalysis stays the investigations benchmark by reputation and court record'
+    claims: [hv-07, hv-08, hv-09]
+    label: claimed and inferred
+  - id: hf-03
+    finding: 'Chainalysis''s own research output (sanctions, hacks, adoption reports) is dense, dated and reaches buyers directly; it is the company''s strongest visible content asset and could power seller context, but no source shows it does'
+    claims: [hv-11]
+    label: observed and unknown
+  - id: hf-04
+    finding: 'Category beliefs: attribution data depth equals trust (the incident shows trust also depends on the vendor''s own security); the biggest exchanges are all customers so growth must come from other segments; AI will change investigations (all vendors say so)'
+    claims: [hv-01, hv-10, hv-07]
+    label: inferred
+  - id: hf-05
+    finding: 'Blind spots: no public data on retention, private-sector churn, pipeline by segment, win rate against TRM or Elliptic, or how many sellers use Clay today'
+    claims: [hv-12]
+    label: unknown
+  - id: hf-06
+    finding: Three positions on credential exposure in five days (Oct 30 none; Nov 4 morning subset of passwords; Nov 4 night all users hashes and live tokens, found Monday Nov 2). The Nov 2 update was silent on it. No count, hashing method, token type, entry point or duration is given.
+    claims:
+    - hv-14
+    - hv-15
+    - hv-16
+    - hv-17
+    - hv-20
+    label: observed; Monday equals Nov 2 inferred
+    forcing_question: What was known on Nov 2 and who decided what to say?
+  - id: hf-07
+    finding: Winners know buying is regulatory cover more than a feature contest, so a breach is survivable; yet many exchanges already run a second vendor, so switching cost is lower than the incumbent story.
+    claims:
+    - hv-22
+    - hv-24
+    label: claimed, inferred
+  - id: hf-08
+    finding: 'Category belief to test: that the three vendors sell different things. A practitioner using all three says they sell the same and differ in feel and coverage. No independent accuracy comparison found; the 0.01 percent figure is the company own.'
+    claims:
+    - hv-23
+    - hv-26
+    label: claimed
+  - id: hf-09
+    finding: 'Everyone is blind on customer reaction to the incident: no Hacker News comments, Reddit only bot summaries, X replies promotional.'
+    claims:
+    - hv-21
+    label: unknown
+  - id: hf-10
+    finding: 'Unbuilt pain candidate: proving what a customer did to meet screening duties during a vendor outage. KYT was offline about 2 to 3 days; press asked how customers screened meanwhile, no answer.'
+    claims:
+    - hv-17
+    - hv-18
+    - hv-20
+    label: inferred, not customer evidenced
+  - id: hf-11
+    finding: 'For the open role: facts moved eight times in 11 days, so any message about the incident must cite the latest dated update; Oct 30 wording was withdrawn by the company itself.'
+    claims:
+    - hv-14
+    - hv-15
+    - hv-16
+    label: observed change, inferred consequence
+  - id: hf-12
+    finding: 'Reliability: the court ruling helps Chainalysis, but Fortune notes it leaned on other evidence and could differ for a case resting on analytics alone; exclusivity is the company own claim and Crystal also pitches court readiness. Customer reaction (hf-09) still unknown after three more full reads (hv-29 to hv-31).'
+    claims:
+    - hv-36
+    - hv-37
+    - hv-38
+    label: claimed, observed

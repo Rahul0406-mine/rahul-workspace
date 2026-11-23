@@ -1,0 +1,58 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://unkapped.ai
+  what: company home page
+  evidence: observed (summarised fetch)
+  read: read in part through a summarising fetch
+- id: s-02
+  url: https://unkapped.ai/gtm-engineering
+  what: GTM engineering service page
+  evidence: observed
+  read: read in part through a summarising fetch
+- id: s-03
+  url: https://www.outlookbusiness.com/spotlight/pr-wire/unkapped-bets-big-on-india-targets-100-ai-ready-enterprises-by-march-2027
+  what: India launch press release, 2026-10-12
+  evidence: claimed, unverified
+  read: read in part through a summarising fetch
+- id: s-04
+  url: https://www.webdisclosure.com/press-release/unkapped-launches-to-solve-enterprise-ais-biggest-problem-execution-Vx6wQA0gjv1
+  what: Paid press release, 2026-10-12
+  evidence: claimed, paid
+  read: read in part through a summarising fetch
+- id: s-05
+  url: https://briefglance.com/articles/unkapped-launches-to-fix-enterprise-ais-billion-dollar-execution-gap
+  what: Syndicated article
+  evidence: claimed
+  read: search excerpt only
+- id: s-06
+  url: https://www.linkedin.com/jobs/view/4486205542
+  what: LinkedIn posting
+  evidence: observed, 2026-11-19
+  read: read in part through a summarising fetch
+- id: s-07
+  url: https://unkapped.ai/blogs
+  what: Blog index
+  evidence: observed
+  read: read in part through a summarising fetch
+- id: s-08
+  url: https://mailshake.com/?p=18328
+  what: Top GTM engineering agencies roundup (partly sponsored)
+  evidence: claimed, search excerpt
+  read: search excerpt only
+- id: s-09
+  url: https://www.clay.com/blog/gtm-engineering
+  what: Clay on forward-deployed GTM engineering
+  evidence: claimed, search excerpt
+  read: search excerpt only
+- id: s-10
+  url: https://unkapped.ai/careers
+  what: 'Careers page: HTTP 404'
+  evidence: observed
+  read: read in part through a summarising fetch
+not_reached:
+- Application Google Form
+- Company and founder LinkedIn posts, X and YouTube
+- Independent reviews, funding databases, client references
+- Individual blog post bodies
+- Reddit and Hacker News

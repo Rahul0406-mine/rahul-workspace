@@ -1,0 +1,21 @@
+company: InEight
+role: Senior GTM Engineer
+checked: '2026-11-19'
+posting_id: "linkedin:4490766384"
+status: "Open on LinkedIn on 2026-11-19, observed: Apply button active, posted about 5 days ago, 74 applicants. The company careers page lists no roles and links to a SuccessFactors portal that was not opened, so the company side apply page is unchecked."
+apply_page: "https://www.linkedin.com/jobs/view/senior-gtm-engineer-at-ineight-4490766384 (LinkedIn sign in needed)"
+location: "United States on LinkedIn; text says you will work fully remotely"
+india_eligibility: "unknown. Posting does not name India; company lists remote staff in the United States, Canada, Australia, Sri Lanka and Europe. Ask before applying."
+pay: "not shown"
+seniority: "Senior, five or more years asked"
+asks:
+  - "5+ years in GTM engineering, business systems, solutions engineering or revenue operations systems"
+  - "1+ years building production LLM agents with evaluation, monitoring and rollback"
+  - "Hands-on Clay expertise, Salesforce, Apollo, Momentum, Sales Navigator, Qualified"
+  - "APIs, webhooks, n8n or Make, agent frameworks, MCP; Python, TypeScript or SQL preferred"
+role_does:
+  - "Speed-to-lead automations, sales research agents, sequencing workflows, account scoring and tiering, data hygiene into Salesforce, evaluations and rollback, playbooks for team adoption"
+reports_to: "partners with Demand Generation and Sales Operations; manager not named"
+fit_for_rahul: "Stretch. The tool list matches target skills (Clay, n8n, MCP, Claude) but the five year requirement and the production agent year are hard gaps with no resume in the field. Apply only with proof of work showing evaluation and rollback on public or synthetic data, labelled hypothetical."
+priority_note: "Priority is Rahul's call. Drafts only, no outreach made."
+review_status: "first pass, no independent review"

@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+stage_note: 'Product similarity only. All entries come from rival pages, comparison lists or search excerpts (interested sources); none opened for pricing. Zyte, Apify, Oxylabs, Firecrawl and Diffbot are added from general knowledge and were not confirmed by the searches; marked unconfirmed.'
+detailed_set: [PromptCloud, ScrapeHero, Bright Data, Datamam, Actowiz]
+competitors:
+- {name: PromptCloud, offer: 'managed web data pipelines with continuous dataset delivery, positions against Grepsr', serves: enterprises, kind: product direct, evidence: 'gs-10 gs-11', state: excerpt}
+- {name: ScrapeHero, offer: 'managed scraping service; G2 reviewers call it pricier than Grepsr', serves: businesses, kind: product direct, evidence: gs-09, state: excerpt}
+- {name: Bright Data, offer: 'proxy network, scraping tools and datasets', serves: developers and enterprises, kind: product partial and larger, evidence: 'gs-11 gs-12', state: excerpt}
+- {name: Datamam, offer: 'custom priced managed extraction, listed top Grepsr alternative on G2 per a third party', serves: businesses, kind: product direct, evidence: gs-09, state: excerpt}
+- {name: CrawlNow, offer: 'managed extraction, listed on G2 as similar', serves: businesses, kind: product direct, evidence: gs-09, state: excerpt}
+- {name: Actowiz Solutions, offer: 'managed scraping, publishes a Grepsr alternative page', serves: businesses, kind: product direct, evidence: gs-14, state: 'name and page title'}
+- {name: SOAX, offer: 'proxies, publishes a Grepsr comparison page', serves: developers, kind: adjacent, evidence: gs-14, state: 'title only'}
+- {name: APISCRAPY, offer: 'scraping interfaces and data', serves: unknown, kind: product partial, evidence: gs-11, state: 'name only'}
+- {name: Zyte, offer: 'scraping interface and managed extraction', serves: developers and enterprises, kind: product direct, evidence: none, state: unconfirmed, from general knowledge}
+- {name: Apify, offer: 'scraper marketplace and platform', serves: developers, kind: substitute, evidence: none, state: unconfirmed}
+- {name: Oxylabs, offer: 'proxies and scraping interface', serves: enterprises, kind: product partial, evidence: none, state: unconfirmed}
+- {name: Firecrawl, offer: 'scraping to language model ready output', serves: artificial intelligence developers, kind: product partial and rival to pline API, evidence: none, state: unconfirmed}
+- {name: Diffbot, offer: 'automatic extraction and knowledge graph', serves: enterprises, kind: product partial, evidence: none, state: unconfirmed}
+- {name: In-house scraping teams, offer: 'build with open source frameworks', serves: technical buyers, kind: substitute, evidence: gs-10, state: excerpt}

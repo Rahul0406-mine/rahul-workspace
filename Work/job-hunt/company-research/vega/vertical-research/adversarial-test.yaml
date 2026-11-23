@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The company is the claims TPA at vegaclaims.com, not vegatech.ai
+  attack: The board slug is vegatech and the domain vegatech.ai exists, so maybe the employer really is the Gibraltar company
+  result: The posting text on the board describes the claims TPA and names claims, carriers and insurance. The Clay post names Vega Claims and links the same board. vegatech.ai text is about broker risk and has no hiring links reached. Holds. Residual risk is low; the board has Atlanta claims adjuster roles that fit only the TPA.
+  status: holds
+- conclusion: The role is open now
+  attack: The board might list a role that is paused, or be cached
+  result: Board queried live 2026-11-19, isListed true; Ashby page returns 200. The apply form was not opened, and a posting dated 2026-08-12 may be a standing requisition. Holds for the board only.
+  status: holds, caveat
+- conclusion: The role is hybrid onsite, no remote
+  attack: Ashby workplace type is None, so remote may be allowed
+  result: The posting text says four days a week in office, and the Clay post agrees. Holds.
+  status: holds
+- conclusion: Funding is unverified
+  attack: Three directories name the same investors, so maybe they are right
+  result: They probably copy the employer posting, which is itself the claim. The 185 million figure equals Vega Security. A Series D in December 2025 appeared in one snippet only. A round could exist that search coverage misses (the coverager tag page was blocked). Left unresolved.
+  status: unresolved
+- conclusion: The market is crowding, so differentiation is the first problem
+  attack: Maybe the market is huge and underserved, so crowding does not matter
+  result: "The posting itself calls it a 250 billion dollar industry on fax machines. Both can be true: big and crowded at the AI-native end. The ranking of problems depends on rival size, which came from press summaries not read in full. Holds as inferred."
+  status: holds, inferred
+- conclusion: The role needs experience Rahul lacks
+  attack: The posting says apply even if you miss 100 percent of requirements
+  result: Two years of RevOps or GTM engineering and live CRM ownership are stated requirements. The inclusive line is a standard sentence. A demonstration can address tools but not tenure. Holds, treated as a gap not a rejection.
+  status: holds
+- conclusion: Outcome claims on the site (70 percent faster) are marketing
+  attack: They may be true and measured
+  result: The site itself says benchmarks are from internal data and industry research and results vary. Nothing independent found. Stays claimed.
+  status: holds, claimed

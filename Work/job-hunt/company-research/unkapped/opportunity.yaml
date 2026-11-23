@@ -1,0 +1,37 @@
+checked: '2026-11-19'
+role: GTM Engineer
+company: UNKAPPED (UNKAPPED.ai)
+posting_id: linkedin:4486205542
+source_url: https://www.linkedin.com/jobs/view/4486205542
+apply_url: https://forms.gle/XNitYCqxChJxmBYH9
+apply_page_status: A Google Form named in the posting text. Not opened (form pages need a browser); existence
+  of the link is observed in the posting, whether the form still accepts responses is unknown.
+open_now: probably open, not certain
+open_evidence: LinkedIn page read 2026-11-19 shows over 200 applicants, posted about one week ago, and
+  no "No longer accepting applications" label. The company site has no careers page (404 on /careers)
+  and lists no roles, so the company side cannot confirm.
+location: Remote (India and US) per posting text; LinkedIn header shows India
+pay: not shown
+employment_type: Full-time
+experience_asked: 2 or more years in GTM engineering, marketing or sales automation, growth engineering,
+  sales operations or a related technical role
+tools_named:
+- Clay
+- n8n
+- Salesforce
+- HubSpot
+- Apollo
+- Smartlead
+- Instantly
+- Sales Navigator
+- OpenAI
+- Anthropic
+- LangChain
+nature: 'Client delivery role inside an agency: builds outbound, enrichment, signal and CRM systems for
+  client companies. Not an in-house role at a product company.'
+india_eligibility: 'Posting says remote from India, so eligibility is likely but the contracting entity
+  and pay currency are unknown. Label: inferred.'
+fit_for_rahul: Title is core. Required 2 or more years and hands-on Clay and n8n is a gap. Pay not shown,
+  so the sixty thousand floor tag cannot be applied. Location does not reject (remote India stated). Needs
+  clarification, not rejected.
+applications: deferred, drafts only, nothing sent

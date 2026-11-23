@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+findings:
+- {id: f-01, finding: 'The vertical is confirmed from the company own site: apparel and footwear environmental data, not generic carbon accounting.', claims: cf-01}
+- {id: f-02, finding: 'The role is closed. The curated feed saw it live on November 3; by November 14 the page says filled or expired.', claims: cf-02}
+- {id: f-03, finding: 'The role is part time freelance (16 to 20 hours a week), no pay stated, so it cannot meet the salary band or give full time income. It still shows the exact stack: HubSpot, Clay, n8n, deliverability, signal based prospecting.', claims: 'cf-03, cf-05'}
+- {id: f-04, finding: 'Hiring a freelancer for marketing operations suggests a small marketing team (a marketing director, a business development representative hire open) with a data heavy product to sell to regulated buyers. Inferred.', claims: cf-11}
+- {id: f-05, finding: 'Demand is driven by regulation: the blog covers California climate disclosure laws, French Eco-Score, UK energy and carbon reporting, EU digital product passport. Signal based prospecting on regulatory news is named in the posting itself.', claims: cf-11}
+- {id: f-06, finding: 'Company brief said 17 million raised from Alven, Headline and Y Combinator; this matches company and press sources (15 million Series A plus earlier rounds). No 2025 or 2026 round was found.', claims: 'cf-06, cf-07'}

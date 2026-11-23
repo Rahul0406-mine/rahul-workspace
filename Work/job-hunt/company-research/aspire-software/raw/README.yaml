@@ -1,0 +1,5 @@
+checked: '2026-11-14'
+files:
+- workable-job.json: full Workable API record for the role (observed)
+- workable-board-query-aspire.json: board search for the word Aspire, first page of results (54 total reported)
+not_saved: aspiresoftware.com pages were read via Tavily extract and are summarised in company.yaml; direct fetch was blocked by Cloudflare.

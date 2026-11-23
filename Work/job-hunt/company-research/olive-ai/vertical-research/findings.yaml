@@ -1,0 +1,25 @@
+findings:
+  - id: "ol-f01"
+    finding: "Identity resolved: the poster is a small agency under the trade name Olive AI, legal entity SkipDial AI LLC. Link from posting to website is inferred, strong."
+    claims: ["ol-01", "ol-02"]
+    evidence_type: "observed and inferred"
+  - id: "ol-f02"
+    finding: "The agency model means the engineer works on client accounts, not on one product. Proof of work value is high; career value depends on whether the employer is stable."
+    claims: ["ol-07"]
+    evidence_type: "inferred"
+  - id: "ol-f03"
+    finding: "The website content duplicates OutboundOps, where the founder is an advisor. Either they are connected, or one copied the other. Results and client logos cannot be treated as Olive's own until confirmed."
+    claims: ["ol-05", "ol-06"]
+    evidence_type: "observed (duplication), inferred (meaning)"
+  - id: "ol-f04"
+    finding: "Company is very small and hard to size: no team page, no funding, no employee count found; the parent SkipDial is an AI calling product."
+    claims: ["ol-02", "ol-06"]
+    evidence_type: "observed absence"
+  - id: "ol-f05"
+    finding: "Entry level, 1+ years bar, and a stack Rahul can learn and demonstrate publicly make the role reachable on requirements. Pay, workplace and contract type are the open questions."
+    claims: ["ol-07", "ol-09"]
+    evidence_type: "observed and inferred"
+  - id: "ol-f06"
+    finding: "Market context: signal based outbound with Clay is crowded with agencies and software; differentiation is thin."
+    claims: ["ol-05"]
+    evidence_type: "inferred from competitor pages"

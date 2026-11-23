@@ -1,0 +1,21 @@
+checked: "2026-11-19"
+note: "Gaps are hypotheses from public pages and news, not proven company failures."
+gaps:
+- id: ti-g01
+  gap: "Almost no public proof of outcomes: no named customers, no case study numbers, no published robot count or utilisation, while claims of 10 to 50 percent cost per pick savings are stated."
+  label: "observed on company pages and news"
+- id: ti-g02
+  gap: "Hourly pricing is advertised as from 14 dollars an hour, but buyers cannot see what is the effective cost per pick or how much human tutor time sits behind it."
+  label: "inferred"
+- id: ti-g03
+  gap: "Sonny status is inconsistent between sources (in development versus product page), which a sales team has to explain to buyers."
+  label: "observed, conflicting sources"
+- id: ti-g04
+  gap: "The sales team is being built fast (account executives, sales development, strategic accounts, enterprise director open at once) and the posting says tools exist but need taking over and extending; internal GTM tooling has been built by others and has no named owner."
+  label: "claimed in posting, observed on board"
+- id: ti-g05
+  gap: "Content is irregular and company centered (milestones, research, one guide on palletizing return on investment); few buyer facing comparison or integration guides found."
+  label: "observed, blog index only"
+- id: ti-g06
+  gap: "Robots generate fleet and deployment data, but the posting says sellers cannot yet show customers real outcomes from it; connecting that data to sales is a stated goal."
+  label: "claimed in posting"

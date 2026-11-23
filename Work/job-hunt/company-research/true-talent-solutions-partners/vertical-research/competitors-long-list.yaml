@@ -1,0 +1,34 @@
+checked: '2026-11-15T15:50:04'
+coverage: Owning-source rival offer pass plus explicit blocked or recalled candidates; current pricing, funding
+  and stage details incomplete.
+alternatives:
+- name: ColdIQ
+  offer: Data workflows plus managed commercial systems services
+  source: https://coldiq.com/
+  label: claimed
+  similarity: Workflow alternative for hypothetical client buyers, not a confirmed rival of unnamed employer
+  funding: not checked
+- name: Growth Engine X
+  offer: Managed business-to-business lead generation
+  source: https://coldoutbound.com/
+  label: claimed
+  similarity: Campaign service alternative; employer identity and actual overlap unknown
+  funding: not checked
+- name: Clay Enterprise co-building
+  offer: Product vendor support for customer workflows
+  source: https://agent-docs.clay.com/faq/prospecting-platform-hands-on-onboarding-certified-experts
+  label: claimed
+  similarity: Adjacent vendor service; self-service versus managed scope differs
+  funding: not checked
+- name: Clay partner agencies
+  offer: Directory of implementation providers
+  source: https://www.clay.com/en/experts
+  label: claimed
+  similarity: Route to alternatives, not one competitor or proof of equivalent service
+  funding: not checked
+- name: Internal growth team
+  offer: Client-owned systems and campaign operation
+  source: null
+  label: inferred
+  similarity: Substitute for service clients; underlying company unknown
+  funding: not checked

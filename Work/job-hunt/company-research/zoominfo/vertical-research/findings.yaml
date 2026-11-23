@@ -1,0 +1,26 @@
+checked: '2026-11-14'
+findings:
+- id: zi-f01
+  finding: The role is open, hybrid with three office days a week, and the application form asks about lawful United States work authorization and sponsorship. India remote eligibility is unknown, but nothing in the posting suggests remote work from abroad.
+  label: observed
+- id: zi-f02
+  finding: The company is shrinking and repricing. Revenue is down 3 percent, net revenue retention is 88 percent, about 20 percent of staff were cut in May 2026, and pricing is moving off seats. This is a role inside a company in transition, not a growth-stage hire.
+  label: observed and claimed
+- id: zi-f03
+  finding: The Professional Services group is a services arm that sells implementation of ZoomInfo's own product (GTM Studio) to enterprise customers. The GTM Engineer works for ZoomInfo customers on engagements, with hour estimates and time tracking, not on ZoomInfo's own sales machine.
+  label: observed
+- id: zi-f04
+  finding: Four sibling roles on the board (Manager GTM Engineering, Manager GTM Consulting, Senior GTM Consultant, Senior GTM Engineer) were all published between 2026-10-26 and 2026-11-09, so a Professional Services team is being staffed in one wave, and the Manager posting says the manager owns utilization and staffing.
+  label: observed, intent inferred
+- id: zi-f05
+  finding: The posting title and the text disagree in two places. The board title omits the level (text says GTM Engineer III). The Senior posting carries a Senior GTM Consultant description. The record's title and the 2 year figure were taken from partial data.
+  label: observed
+- id: zi-f06
+  finding: ZoomInfo publishes content treating Clay as a rival and defines a GTM engineer as a person who builds pipelines and plays. It employs a "GTM Engineer in Residence" for its blog. The company uses the title itself, so the role is not a copy of a startup title.
+  label: observed
+- id: zi-f07
+  finding: Record checks. Funding "public" correct. Headcount "3000 or more" correct at 2025-12-31 (3,180) but probably stale. Pay correct but rounded. Years asked incomplete (2 to 4).
+  label: observed
+- id: zi-f08
+  finding: Fit is weak on requirements. 2 to 4 years of delivery experience, a degree and CRM implementation are gaps or unknowns for Rahul; there is no proof-of-work route stated.
+  label: observed requirements, inferred fit

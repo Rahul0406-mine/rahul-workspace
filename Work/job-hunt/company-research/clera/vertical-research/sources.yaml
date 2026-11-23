@@ -1,0 +1,40 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  title: Ashby board programming interface, Clera board (286 postings, target posting full text)
+  url: https://api.ashbyhq.com/posting-api/job-board/Clera
+  read: in full (structured data), 2026-11-19
+- id: s-02
+  title: Clera home page
+  url: https://www.getclera.com
+  read: page fetched and summarised, 2026-11-19
+- id: s-03
+  title: Clera 3 million dollar pre-seed announcement
+  url: https://www.getclera.com/blog/announcing-our-3m-pre-seed-building-your-ai-career-agent
+  read: page fetched and summarised, 2026-11-19
+- id: s-04
+  title: Apply page for the posting
+  url: https://jobs.ashbyhq.com/Clera/b7b3ce84-3611-40d9-bafb-e972d8591700
+  read: only the title rendered (script page)
+- id: s-05
+  title: Hiring board aggregator listing
+  url: https://gtm-engineer-jobs.com/jobs/clera-gtm-engineer-b7b3ce84
+  read: fetched 2026-11-19; shows 100K to 170K, mid seniority, stack Apollo, Clay, Outreach, source Ashby
+- id: s-06
+  title: Search excerpts on funding, founders, traction (Munich Startup, VCBacked, Pulse, Preqin, Tech.eu)
+  url: https://www.munich-startup.de/en/news/with-spezi-grit-and-ai-clera-raises-3-million-dollars
+  read: search excerpt only, not opened
+- id: s-07
+  title: Comparison excerpts, Clera vs Jack and Jill, Wellfound, Paraform (toolradar, Paraform blog, Qureos)
+  url: https://toolradar.com/compare/clera-1-vs-jack-and-jill
+  read: search excerpt only; vendor comparison pages are interested sources
+- id: s-08
+  title: Aggregator copies of the Clera GTM Engineer postings (startup.jobs, visasponsor.jobs, jobgether, maukerja, theladders)
+  url: https://startup.jobs/gtm-engineer-clera-10688598
+  read: excerpts only; startup.jobs returned 403 to a fetch; one copy marked no longer available
+not_reached:
+- LinkedIn and X posts by the company or founders
+- Product Hunt page for Clera (excerpt of the alternatives list only)
+- Reviews from candidates or hiring companies (Trustpilot, Reddit)
+- The identity of the client company behind the Singapore posting
+- Application form fields

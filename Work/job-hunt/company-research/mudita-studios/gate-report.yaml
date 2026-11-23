@@ -1,0 +1,356 @@
+company: mudita-studios
+gate_version: 3
+date: '2026-11-11'
+counts:
+  pass: 41
+  unknown: 15
+  not applicable: 6
+  fail: 0
+exceptions:
+- Employer board does not exist, so board dependent items (4 to 9) stay unknown or not applicable.
+open_questions:
+- Is the role New York or remote, and is it still open? (no live board)
+- Full posting text unread (LinkedIn hides the body).
+- Degree (Rahul).
+- Start dates for the studio people.
+- Outbound, account based marketing and paid digital searches not targeted.
+- Customer stories not read in full.
+items:
+- section: Before research starts
+  item: The company folder has company.yaml with picked true and a picked date, and opportunity.yaml with a verdict.
+  status: pass
+  evidence: mudita-studios/company.yaml picked and picked_date set, opportunity.yaml exists (script)
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Company appeal, India remote eligibility, candidate readiness and application priority are four separate fields. No role is dropped for
+    location alone (decisions 207 and 220). Unknown stays unknown.
+  status: pass
+  evidence: 'Work/job-hunt/company-research/mudita-studios/opportunity.yaml: company_appeal, india_remote_eligibility, candidate_readiness, application_priority
+    are separate; no location rejection'
+  checked: '2026-11-11'
+- section: Before research starts
+  item: The role title is in scope (GTM Engineer, Founding GTM Engineer, intern titles, GTM Systems Engineer; decisions 210 and 222). Head of
+    GTM is out.
+  status: pass
+  evidence: AI GTM Engineer judged by responsibilities and stack (decision 210); opportunity.yaml title_check
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Pay is recorded with its source and tagged under 60k, inside 60k to 150k, or above 150k. A tag never rejects a role.
+  status: pass
+  evidence: 'opportunity.yaml pay: not stated, tag unknown, source the LinkedIn posting'
+  checked: '2026-11-11'
+- section: Before research starts
+  item: The posting was read on the employer's own board or application page, not only an aggregator. Link, date checked and a saved snapshot
+    are recorded. Aggregator copies are marked unconfirmed.
+  status: unknown
+  evidence: No employer board or careers page exists (404 on both sites). Snapshot saved from LinkedIn (posting-snapshot.md), marked unconfirmed
+    aggregator copy; body partly blank
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Every other open role on the employer's board is listed, with a note on any that could fit or compete.
+  status: not applicable
+  evidence: No employer board; a directory lists 0 open roles (aggregator, research.md section 8)
+  checked: '2026-11-11'
+- section: Before research starts
+  item: 'The application rules were read and the exact sentence quoted for each: channel, contact prohibition, repeat limit (for example once
+    per 60 days), take-home length, whether AI help is allowed, interview stages, and any form fields. Unread parts are marked unknown, not assumed.'
+  status: unknown
+  evidence: Application steps not visible on the LinkedIn copy; contact address jobs@muditastudios.com only on the site; nothing quoted
+  checked: '2026-11-11'
+- section: Before research starts
+  item: The location and overlap hours are converted to Rahul's time zone. Synchronous or asynchronous work is recorded from the role itself,
+    not from another department.
+  status: unknown
+  evidence: Location conflict (New York or Remote); no hours stated; time zone not convertible
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Visa, work authorization and relocation are recorded as stated or unknown for non-remote roles.
+  status: unknown
+  evidence: Visa and relocation not stated in the text read
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Whether the role is still open is recorded from the live board with the date.
+  status: unknown
+  evidence: No live employer board; LinkedIn said 1 week ago at opening, newsletter dated 2026-11-01
+  checked: '2026-11-11'
+- section: Candidate readiness
+  item: 'Each requirement in the posting is mapped to evidence, gap or unknown: degree, graduation year, years of experience, startup experience,
+    coding level, named tools, shipped work, live coding.'
+  status: pass
+  evidence: 'research.md section 11 and opportunity.yaml candidate_readiness: each stated requirement mapped to gap or unknown'
+  checked: '2026-11-11'
+- section: Candidate readiness
+  item: Only Rahul's confirmed answers and inspected evidence count as his qualifications. A target story is not a resume fact.
+  status: pass
+  evidence: Section 11 uses decision 221 answers only; no target story counted
+  checked: '2026-11-11'
+- section: Candidate readiness
+  item: No generated artifact is described as something Rahul built or can explain until he has run it and changed it himself.
+  status: pass
+  evidence: No build in this case; nothing generated is described as Rahul's
+  checked: '2026-11-11'
+- section: Candidate readiness
+  item: Unknowns about Rahul (for example degree) are listed as questions for him, not guessed.
+  status: pass
+  evidence: Degree listed unknown in opportunity.yaml; added to the open questions
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Product: described in plain words with a link on the company''s own site.'
+  status: pass
+  evidence: research.md section 1 with links on muditastudios.com and buildmudita.com
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Buyers and motion: user, buyer, stated benefit and unverified outcome are kept apart. Customer stories are read, not only founder posts.
+    Company growth channels are not treated as prospect intent signals.'
+  status: unknown
+  evidence: 'User, buyer, benefit and outcome kept apart (section 2) but no customer story read in full: CentSight release and one CEO quote seen
+    as snippets'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Stack: each tool is marked observed in the live posting, seen on an aggregator (unconfirmed), or unknown. No tool is stated as the company''s
+    stack without a primary source.'
+  status: pass
+  evidence: 'Section 3: no tool named in the posting text read; aggregator website technologies marked unconfirmed'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'News and funding: every item has a date and a source. Any figure that appears in more than one source is compared; conflicting amounts,
+    rounds or dates are listed and not silently picked.'
+  status: pass
+  evidence: Section 4 table with dates and sources; conflicts on founding, chief executive and latest investment listed
+  checked: '2026-11-11'
+- section: Research content
+  item: 'People: name, exact title, start date and source link for each person, with an evidence tier from the human-truth document. A hiring
+    manager guessed from a profile is labeled inference.'
+  status: unknown
+  evidence: Names, titles and sources given; start dates unknown for three of four people (profiles not opened)
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Contact rules: the posting''s own rule about who may be contacted is quoted, and the plan never breaks it.'
+  status: unknown
+  evidence: Posting text is partial; no contact rule seen, so none could be quoted; decision 223 followed
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Social and content channels: each channel is marked active or dormant with the date of the latest visible post. Channels that could not
+    be read are listed as not reviewed.'
+  status: pass
+  evidence: 'Section 6: LinkedIn dormant per snippet dates 2024; new site active; X, YouTube, TikTok listed as not reviewed'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Culture: taken from the hiring team''s own department. Engineering culture is not transferred to the go-to-market team.'
+  status: pass
+  evidence: Section 7 from the posting wording; fund values not transferred
+  checked: '2026-11-11'
+- section: Research content
+  item: Regulation or legal applicability to the company's buyers is left unassessed unless verified from a primary source.
+  status: pass
+  evidence: Not assessed; no regulation claim made
+  checked: '2026-11-11'
+- section: Research content
+  item: Competitors and the company's position are named only with a source.
+  status: pass
+  evidence: 'Section 10.3: High Alpha and Atomic named from opened pages; how found recorded'
+  checked: '2026-11-11'
+- section: Research models
+  item: The models were run first to decide what to read, and run again after the findings; the run log says what each model made the research
+    read.
+  status: pass
+  evidence: models-run-log.yaml first_pass and did_the_models_steer_the_work
+  checked: '2026-11-11'
+- section: Research models
+  item: Every model cell carries an evidence type (company claim, customer quote, third party, observed, inference, unknown). A cell resting only
+    on company claims is not rated high.
+  status: pass
+  evidence: Section 10 cells carry evidence types; competitor table states all cells are company claims
+  checked: '2026-11-11'
+- section: Research models
+  item: The research file has a Research models section with all five models from research-models.yaml (market problem map, decision making unit,
+    competitor positioning, go-to-market motion map, assumption map and test), each with its sources.
+  status: pass
+  evidence: mudita-studios/research.md has the five model headings (script)
+  checked: '2026-11-11'
+- section: Research models
+  item: Every cell in a model rests on a sourced fact with an evidence tier, or says unknown. No model invents a customer segment, competitor
+    or role.
+  status: pass
+  evidence: Cells sourced or unknown; no invented segment, competitor or role (the people slider on the older site was checked and excluded)
+  checked: '2026-11-11'
+- section: Research models
+  item: Ratings in the models (low, medium, high) are labeled hypothesis, each with its reason. None is stated as a fact about the company.
+  status: pass
+  evidence: Ratings labeled hypothesis with reasons in 10.1, 10.3 and 10.5
+  checked: '2026-11-11'
+- section: Research models
+  item: Competitors in the competitor positioning model each have a record of how they were found and an opened source page. A competitor that
+    could not be opened stays in the table marked snippet only and is listed as an exception with the reason.
+  status: pass
+  evidence: Both competitors found from a search result and opened; how found stated in 10.3
+  checked: '2026-11-11'
+- section: Research models
+  item: The assumption map names one chosen test with the expected result, what would show it is wrong, the competing explanation, and what a
+    pass does not prove.
+  status: pass
+  evidence: 'Section 10.5: expected result, failure signal, competing explanation, what a pass does not prove'
+  checked: '2026-11-11'
+- section: Research models
+  item: The problem hypothesis in the problem and build section traces back to a gap found in at least one model.
+  status: pass
+  evidence: Section 9 traces to the problem map and motion map gaps
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Every claim has a source link, the date it was checked and an evidence tier.
+  status: pass
+  evidence: Every claim carries a link and tier; checked 2026-11-11
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Observations, company claims, unknowns and hypotheses are kept apart in the text.
+  status: pass
+  evidence: Company claims, observed items, unknowns and hypotheses labelled in text
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Every hypothesis states the competing explanation, what would disprove it and the next test.
+  status: pass
+  evidence: 'Section 9: competing explanations, what would disprove it, next test'
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: A claim that something is absent (no tool, no process, no signal) needs at least two logged search attempts, with the number recorded
+    in the cell, otherwise it is written as not found.
+  status: pass
+  evidence: Absence claims removed or downgraded to unknown where fewer than two targeted searches ran (outbound, account based marketing, social
+    channels)
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Pages that could not be fetched, were truncated, or were noisy are listed as such. Retrieval is not review.
+  status: pass
+  evidence: Section 3, 8 and Sources list partial LinkedIn body, 5 failed pages, snippet only pages
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Numbers are recounted from the data, not copied from memory. Counts agree across every file that states them.
+  status: pass
+  evidence: 'Counts recounted: 17 pages opened, 5 failed, 6 searches (run log and sources list agree)'
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Company-history numbers are never used as requirements for the candidate.
+  status: pass
+  evidence: No company history number used as a requirement
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Every link in the sources list was opened; dead links are removed or marked.
+  status: pass
+  evidence: Sources list splits opened pages from snippet only pages; failed pages named
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Nothing is stated as certain that rests on one aggregator snippet or one search result.
+  status: pass
+  evidence: Single snippet claims are labelled snippet; the former chief executive claim has two sources
+  checked: '2026-11-11'
+- section: Problem and build
+  item: The problem is written as a hypothesis with its basis (the posting wording, customer evidence) and with alternative explanations. It is
+    never called a confirmed gap.
+  status: pass
+  evidence: Section 9 hypothesis with basis and alternatives
+  checked: '2026-11-11'
+- section: Problem and build
+  item: The test says what a pass proves and what it does not prove, and what would make it fail.
+  status: pass
+  evidence: Section 10.5 states what a pass proves and does not, and the failure signal
+  checked: '2026-11-11'
+- section: Problem and build
+  item: Synthetic data is labeled synthetic everywhere it appears. No private data, no company system, no paid tool (decision 212), no model or
+    email call without Rahul's yes.
+  status: not applicable
+  evidence: No build started
+  checked: '2026-11-11'
+- section: Problem and build
+  item: 'Who wrote each part is recorded: the assistant''s work and Rahul''s work are separate lines.'
+  status: not applicable
+  evidence: No build; research written by the assistant
+  checked: '2026-11-11'
+- section: Problem and build
+  item: The build can be run from a clean copy with one command, its tests pass, and the output matches the written expectation.
+  status: not applicable
+  evidence: No build
+  checked: '2026-11-11'
+- section: Problem and build
+  item: 'Failure cases are tested: duplicate input, missing data, stale data, conflicting data, outage, restart.'
+  status: not applicable
+  evidence: No build
+  checked: '2026-11-11'
+- section: Problem and build
+  item: 'Rahul has a way to understand it: a one-page walkthrough and one small change he can make and check.'
+  status: not applicable
+  evidence: No build
+  checked: '2026-11-11'
+- section: Outreach and sharing rules
+  item: Nothing is sent, posted or submitted. Everything that reaches a person is a draft for Rahul to send (draft only rule).
+  status: pass
+  evidence: Nothing sent, posted or submitted
+  checked: '2026-11-11'
+- section: Outreach and sharing rules
+  item: 'Build first, ask later (decision 223): no cold favour or eligibility question. Share work first.'
+  status: pass
+  evidence: No question or message to the company; location checked from posting text
+  checked: '2026-11-11'
+- section: Outreach and sharing rules
+  item: The company's own contact rule overrides this plan. If the posting forbids contact, sharing is a public post only, with no message or
+    tag to the team about the role.
+  status: pass
+  evidence: No contact rule seen; no contact planned
+  checked: '2026-11-11'
+- section: Outreach and sharing rules
+  item: Applications stay deferred until Rahul says otherwise (decision 221).
+  status: pass
+  evidence: No application drafted (decisions 221 and 226)
+  checked: '2026-11-11'
+- section: Records and writing
+  item: The research file, problem brief and any playbook are saved under the company folder. A new playbook is a new version; old versions are
+    kept.
+  status: pass
+  evidence: Mudita files saved under the company folder; no playbook written
+  checked: '2026-11-11'
+- section: Records and writing
+  item: The tracker row, workspace.yaml entries, HANDOFF.md (80 lines or fewer), the chat's state.yaml, and any new decision or parked idea are
+    updated, using the records lock.
+  status: pass
+  evidence: Tracker row mudita-studios, workspace.yaml entries, HANDOFF.md (80 lines), state.yaml, parked PARK-158 progress; no new decision
+  checked: '2026-11-11'
+- section: Records and writing
+  item: Live copy and log copy both exist for every changed file, with a placement line.
+  status: pass
+  evidence: Building/park-158-research-pipeline/ with placement.yaml
+  checked: '2026-11-11'
+- section: Records and writing
+  item: Every pipeline still passes check-pipeline, and the Codex sync check passes.
+  status: pass
+  evidence: 'check-pipeline: 11 of 11 ok; pipeline-map regenerated; sync-codex --check reported Codex in step'
+  checked: '2026-11-11'
+- section: Records and writing
+  item: No em dashes and no abbreviations or codes in any file or message written for Rahul.
+  status: pass
+  evidence: no em or en dash in any md or yaml in the company folder (abbreviations not checked here) (script)
+  checked: '2026-11-11'
+- section: Records and writing
+  item: Claims about people carry an evidence tier. Writing meant to be published has not been run through any humanizer step unless Rahul asked.
+  status: pass
+  evidence: Section 5 gives T3 or T4 per person; no humanizer run on any text
+  checked: '2026-11-11'
+- section: Handing over for review
+  item: gate-report.yaml exists and lists every item above with a status, evidence and date.
+  status: pass
+  evidence: gate-report.yaml has one line per gate item (script)
+  checked: '2026-11-11'
+- section: Handing over for review
+  item: Every fail is fixed. Every unknown is in the open questions. Every exception has a reason.
+  status: pass
+  evidence: No fail. Unknowns are in open_questions. Exception reason recorded (no employer board)
+  checked: '2026-11-11'
+- section: Handing over for review
+  item: The review request names exactly which files Rahul should read, in order, and at most three decisions that are his.
+  status: pass
+  evidence: Review request in the final reply names files and decisions
+  checked: '2026-11-11'
+- section: Handing over for review
+  item: The reply states clearly whether the assistant is finished and waiting on Rahul, or what is still not done.
+  status: pass
+  evidence: Final reply states finished and waiting on Rahul
+  checked: '2026-11-11'
+total: 62

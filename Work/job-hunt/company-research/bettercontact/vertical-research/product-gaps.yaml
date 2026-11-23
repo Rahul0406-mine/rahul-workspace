@@ -1,0 +1,381 @@
+company: BetterContact
+written: 2026-11-12
+status: first pass, assistant written, not reviewed
+purpose: Gaps, missing features and wanted features named about BetterContact, with the speaker and whether
+  that speaker sells a rival product.
+warning: Almost every source below sells a competing product or earns affiliate fees. Many repeat each other,
+  so a gap named four times is often one claim copied. Real customer words are rare; three Reddit threads and
+  33 of 43 G2 reviews were not read. Claim ids, G2 reading vr-bc-24 and vr-bc-25, X posts vr-bc-26 to vr-bc-28,
+  Reddit quotes vr-bc-01 to vr-bc-06.
+gaps:
+- id: phone-credit-cost
+  gap: Phone numbers cost 10 credits against 1 for an email, so cheap plans cover few phones.
+  detail: Starter plan covers about 20 phones a month and Pro about 100 (SyncGTM arithmetic).
+  speakers: SyncGTM, Leadsforge, Tomba
+  speaker_type: competitors
+  better_elsewhere: SyncGTM says no per phone surcharge; FullEnrich has the same 10 credit cost, so not a differentiator
+    against it
+  links:
+  - https://syncgtm.com/blog/bettercontact-alternatives
+  - https://www.leadsforge.ai/blog/bettercontact-review
+  strength: repeated, but one chain
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: slow-batches
+  gap: Batches take minutes; programming interface speed is the top complaint in one review.
+  speakers: Prospeo review, a September 2025 reviewer, G2 reviewers per Prospeo
+  speaker_type: competitor plus one reviewer
+  links:
+  - https://prospeo.io/s/bettercontact-alternatives
+  strength: one reviewer plus competitor
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: cannot-cancel-run
+  gap: A started run cannot be cancelled.
+  quote: There are bugs, you can not cancel the process when it beginns and the support is like shit.
+  quote_source: anonymous G2 reviewer, quoted by Leadsforge
+  speaker_type: customer, secondhand through a competitor
+  links:
+  - https://www.leadsforge.ai/blog/bettercontact-review
+  strength: single customer quote, not verified on G2
+  verified_on_g2_2026-11-12: Yes. A second, separate G2 reviewer (5 of 5 stars) wrote that when you process
+    a lead list you cannot cancel the processing, and that they made a mistake because of human error. Two
+    customers, read directly on G2.
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: support-quality
+  gap: Support described as slow or poor, especially on lower tiers.
+  speakers: anonymous G2 reviewer, Tomba, Prospeo
+  speaker_type: customer and competitors
+  links:
+  - https://tomba.io/blog/bettercontact-pricing-reviews-pros-and-cons
+  - https://prospeo.io/s/bettercontact-alternatives
+  strength: weak
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: missing-contacts
+  gap: Contacts missing from results; match rate drops in niche markets and outside the United States, United
+    Kingdom and Western Europe.
+  speakers: Prospeo, Leadsforge
+  speaker_type: competitors
+  links:
+  - https://prospeo.io/s/bettercontact-alternatives
+  strength: weak, no measured test
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: personal-email-domains
+  gap: Gmail and Yahoo style personal addresses are excluded.
+  speaker: Leadsforge
+  speaker_type: competitor
+  links:
+  - https://www.leadsforge.ai/blog/bettercontact-review
+  strength: single source
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: country-filter-for-phones
+  gap: Users want to screen phone numbers by country before enrichment so irrelevant numbers waste no credits.
+  speaker: Leadsforge, as a user want
+  speaker_type: competitor
+  strength: single source; a wanted feature
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: unpredictable-credit-spend
+  gap: Credit model makes monthly spend hard to forecast; unused credits mostly do not roll over (conflicts
+    with one roundup that lists rollover up to twice the monthly amount).
+  quote: I couldn't forecast my monthly spend
+  quote_source: only direct quote in the Tomba article
+  speaker_type: competitor article
+  links:
+  - https://tomba.io/blog/bettercontact-pricing-reviews-pros-and-cons
+  - https://www.cleanlist.ai/blog/2026-02-14-best-waterfall-enrichment-tools-2026
+  strength: conflicting
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: no-signals-or-triggers
+  gap: Finds contacts but not who is in market; no way to trigger enrichment from inbound signals.
+  speaker: SyncGTM
+  speaker_type: competitor
+  better_elsewhere: SyncGTM, Explorium, Enginy
+  links:
+  - https://syncgtm.com/blog/bettercontact-alternatives
+  strength: single source; links to the inbound routing problem in problem-inventory.yaml
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: no-outreach-or-sequencing
+  gap: No built in outreach, sequences or agent layer.
+  speakers: SyncGTM, Leadsforge, Enginy
+  speaker_type: competitors
+  better_elsewhere: Apollo, Enginy, Cleanlist, Persana, Knowlee 4Sales
+  strength: weak; may be intended scope, not a gap
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: narrow-crm-sync
+  gap: A rival alleges limited synchronization, but existing integration evidence lists Salesforce. Exact field
+    coverage, direction and synchronization behavior remain unverified.
+  speakers: SyncGTM, Leadsforge
+  speaker_type: competitors
+  better_elsewhere: SyncGTM and Kaspr list Salesforce, HubSpot, Pipedrive
+  strength: conflicting interested claim; not established absence
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: no-reporting-or-dashboards
+  gap: Leadsforge alleges no dashboards or analytics and CSV-only exports; current BetterContact capabilities
+    were not established from its own documentation.
+  speaker: Leadsforge
+  speaker_type: competitor
+  strength: single source
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: no-cascade-transparency-and-source-attribution
+  gap: 'Open question: the sources read do not establish whether BetterContact exposes provider attribution
+    for each result; a statement about Apollo does not establish a BetterContact limitation.'
+  speaker: Knowlee, vertical research finding
+  speaker_type: competitor, assistant observation
+  strength: open question, tie to the source attribution question in the master document
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: no-nontechnical-interface-and-team-management
+  gap: Basic team management and no native interface for non technical users (one roundup) versus a roundup
+    that says non technical users can run it.
+  speakers: Knowlee versus Enginy
+  speaker_type: competitors, conflicting
+  strength: conflicting; do not use
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: large-jump-to-enterprise
+  gap: Cost jumps from Pro at 49 dollars to Enterprise from 799 dollars.
+  speaker: Enginy
+  speaker_type: competitor
+  strength: single source, checkable on the pricing page
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: small-review-footprint
+  gap: Newest and leanest; smallest public review base; lowest support (3.6 of 5) and features (3.7 of 5) scores
+    in one editorial comparison.
+  speaker: Hackceleration (editorial scores, no tests)
+  speaker_type: affiliate style comparison
+  links:
+  - https://hackceleration.com/labs/compare/fullenrich-vs-bettercontact
+  strength: low
+  validation_status: Unvalidated as a build opportunity; retain the stated source strength and contrary evidence
+    below.
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+not_gaps_but_context:
+- G2 rating is 4.8 of 5 from 43 reviews, the same score as FullEnrich with 166 reviews (search summary in the
+  first pass; the retry read the first 10 reviews in Chrome, vr-bc-24; a direct fetch in the review fix pass
+  returned 403).
+- Prospeo says BetterContact is nearly invisible on Reddit. Reddit complaints do exist second hand: GTM Ranked
+    quotes accuracy slipping and speed behind newer tools (see reddit_secondhand below, vr-bc-05); the underlying
+    comments were not opened.
+- No independent test of BetterContact find rate exists in what was read. The only usable benchmark found (a
+  Reddit side by side) did not include BetterContact.
+still_unread:
+- G2 reviews 11 to 43 (sign in required)
+- Capterra (bot check, not bypassed) and Product Hunt reviews; Trustpilot has no company page
+- The three Reddit threads themselves (the browser tool refuses reddit.com)
+- LinkedIn practitioner posts beyond one
+- BetterContact's own changelog and roadmap, to check which gaps are already fixed
+g2_direct_reading_2026-11-12:
+  claim_ids:
+  - vr-bc-11
+  - vr-bc-24
+  - vr-bc-25
+  note: Read in Chrome on the G2 reviews page. Without signing in, only the first 10 of 43 reviews load; page
+    two redirects to page one. Rating 4.8 of 5. Nine of the ten dated reviews are 4.5 or 5 stars. Every quote
+    below is first hand from the customer, not through a competitor.
+  link: https://www.g2.com/products/bettercontact/reviews
+  confirmed_gaps_in_customer_words:
+  - gap: slow lookups and programming interface
+    quote: '"Well, the API is definitely slower compared to others." (Founder and chief executive, 4 of 5 stars,
+      2026-02-16)'
+  - gap: slow lookups
+    quote: '"Sometimes it takes several minutes to find the email" (small business reviewer)'
+  - gap: personal emails excluded
+    quote: '"I''d have preferred that it provided Gmail and Yahoo etc emails as well" (small business reviewer);
+      the Founder and chief executive also says personal emails would be a great add on'
+  - gap: country filter for phone numbers
+    quote: '"it would be great if I could define the country code of the numbers I''m interested in and the
+      platform can skip past any that does not matches that (and don''t charge any credit for those)" (reviewer)'
+  - gap: cannot cancel a run
+    quote: '"when you process a lead list you can''t cancel the processing" (reviewer)'
+  - gap: bugs and glitches during updates
+    quote: '"Some bugs sometime on the platform but the team is reactive." and "sometimes as theyir making
+      updates it can glitch - but the team is super responsive" (two reviewers)'
+  - gap: interface polish
+    quote: '"the UX could be a little better but it''s a fairly new platform" (reviewer); another says not
+      all interface elements are visible on a 13 inch laptop and they have to zoom out'
+  - gap: more integrations wanted
+    quote: '"more integrations please" (reviewer)'
+  not_confirmed_by_customers_on_g2:
+  - Ten credit phone cost: no reviewer complains about it in the ten read. The complaint comes only from competitor
+      blogs.
+  - Poor support: the ten reviews praise support, including "Roman and his team's awesome support" and "the
+      team is reactive". The poor support claim comes from one anonymous quote repeated by competitors, which
+      was not among the ten read. Treat as unconfirmed.
+  - Missing contacts or poor coverage: the ten reviews call coverage a strength ("insane", "finds emails truly
+      no one else can").
+  positive_themes: coverage of emails and mobile numbers, support responsiveness, an interface redesign that
+    made it much easier to use, verification, value for price
+reddit_secondhand_2026-11-12:
+  claim_ids:
+  - vr-bc-01
+  - vr-bc-02
+  - vr-bc-03
+  - vr-bc-04
+  - vr-bc-05
+  - vr-bc-06
+  note: The browser tool refuses reddit.com. These come from the GTM Ranked aggregator, which quotes Reddit
+    comments with subreddit and date. It counted about 12 non promotional comments and judged about a third
+    of all mentions promotional. Its own sentiment score for BetterContact is 29 of 100, ranked ninth of eleven;
+    Clay scores 25 and Apollo 26, so everything in this category scores low.
+  link: https://gtmranked.com/tools/bettercontact/
+  complaints_reported:
+  - Accuracy slipped behind newer tools and speed feels behind, from a cluster of late 2025 comments (the aggregator's
+    summary; the individual comments were not shown)
+  - Priced above single source finders, so some teams use it only as a last resort
+  - Coverage gaps by region and industry; mixed results without a LinkedIn URL
+  praise_reported:
+  - '"Used it for extracting emails and Mobile numbers for a list of CPAs ... it was excellent" (r/coldemail,
+    2025-11-18); the same comment notes mobile numbers dropped after a cleanup under the Telephone Consumer
+    Protection Act'
+  - '"good - I''ve used it for mobile number finding primarily with email second" (r/LeadGeneration, 2026-03-11)'
+  - Named among the most cost effective waterfall options (r/recruiting, 2025-06-24)
+  - Recommended as the multi provider step after website scraping in a switch away from Apollo (r/b2bmarketing,
+    2026-04-14)
+  the_titled_thread: The thread "Anyone still using Bettercontact?" could not be opened; the aggregator's summary
+    of a November 2025 discussion is the only trace.
+x_findings_2026-11-12:
+  claim_ids:
+  - vr-bc-26
+  - vr-bc-27
+  - vr-bc-28
+  note: About 40 posts from 2023 to 2026 read in Chrome. All are practitioner posts, mostly praise and stack
+    lists. No post complains about a specific defect.
+  link: https://x.com/search?q=bettercontact&f=live
+  how_people_position_it:
+  - As a phone number tool: a market map of 35 European GTM companies lists "BetterContact - Phone Number Data"
+      (the post has 20 thousand views), and others say "find cell numbers (bettercontact)"
+  - As one step in a stack next to Clay, Findymail, Prospeo and LeadMagic
+  - As the "most affordable" platform in one list
+  - Several posters are affiliate partners, one says so openly
+  signal_for_the_role: BetterContact is bought for phones and as a chain step, not named as the main data source.
+    That fits the first phone cost gap and the DIY chain threat in the competitor file.
+interpretation_limits:
+- This is a mixed inventory of reported complaints, rival allegations, requested features and open questions,
+  not sixteen established product defects.
+- Missing sequencing, signals or personal email support may reflect intended product scope. Validate a target
+  customer, blocked workflow, current workaround and meaningful outcome before selecting a build.
+- No current changelog or roadmap was read; historical complaints may describe resolved behavior.
+- Ten visible G2 reviews are a convenience sample, not a representative estimate of complaint rates.
+closure_status: Corrected against available public evidence and explicit limits; independent review pending.

@@ -1,0 +1,56 @@
+checked: '2026-11-19'
+note: Competitors of the unnamed client (AI training data marketplaces and data vendors), found from a vendor directory and search excerpts. No rival page read in full. Funding figures are directory claims.
+  A second list covers who Pragmatike competes with as a recruiter.
+client_competitors:
+- name: Protege
+  offer: Ethically sourced AI training data with rights brokerage
+  position: funding listed 70 million dollars (directory)
+- name: Luel
+  offer: Marketplace for voice and video training data, Y Combinator listed
+  position: funding listed 31 million dollars
+- name: David AI
+  offer: Sources, generates and labels audio datasets
+  position: 25 million dollars
+- name: Datacurve
+  offer: High quality coding data for AI labs
+  position: raised 15 million dollars (press); Y Combinator alumni
+- name: Human Native
+  offer: Rights brokered data ecosystem paying rights holders
+  position: 3.8 million pounds
+- name: Sapien
+  offer: Decentralised data foundry
+  position: 10.5 million dollars
+- name: Kled AI
+  offer: Rights brokered data from studios and creators
+  position: undisclosed
+- name: Troveo AI
+  offer: Creator network supplying video data
+  position: 4.5 million dollars
+- name: Sieve
+  offer: Video data for AI
+  position: 15.5 million dollars
+- name: Human Archive
+  offer: Human intelligence data for embodied AI
+  position: 8.7 million dollars
+- name: Scale AI, Surge AI, Mercor
+  offer: Large managed data labeling and expert data vendors that AI labs already buy from
+  position: incumbents by distribution; named from general knowledge, not read this run
+- name: HUD DataVendor
+  offer: Marketplace for private data, code and reinforcement learning environments sold to labs; public beta 2026-10-22
+  position: possible identity of the client, also a rival if not
+- name: Zebrid, Hub.xyz, Liva AI, versos ai, BeatpulseLabs, Cortex AI
+  offer: Smaller marketplaces and data suppliers by modality
+  position: directory entries only
+recruiter_competitors:
+- name: Toptal
+  offer: Vetted freelance talent network
+  position: category leader, general knowledge
+- name: Turing
+  offer: Remote developer matching
+  position: general knowledge
+- name: Deel and Remote
+  offer: Hire and pay global contractors
+  position: payroll rivals, general knowledge
+- name: Jobgether and remote job boards
+  offer: Re-list Pragmatike roles
+  position: observed in search results

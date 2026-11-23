@@ -1,0 +1,46 @@
+checked: '2026-11-14'
+sources:
+- id: s-01
+  what: Ashby public posting API, board strella
+  url: https://api.ashbyhq.com/posting-api/job-board/strella?includeCompensation=true
+  read: full, saved as raw/ashby-board.json
+- id: s-02
+  what: Strella homepage
+  url: https://strella.io
+  read: full page via fetch summary
+- id: s-03
+  what: Strella blog index
+  url: https://www.strella.io/blog
+  read: index page via fetch summary, about 50 posts listed; not a full archive guarantee
+- id: s-04
+  what: VentureBeat, Amazon and Chobani adopt Strella (Series A coverage, 2025-10-16)
+  url: https://venturebeat.com/ai/amazon-and-chobani-adopt-strellas-ai-interviews-for-customer-research-as
+  read: article via fetch summary
+- id: s-05
+  what: Strella blog, Why We Are Bringing Human Moderation to Strella (2026-11-10)
+  url: https://www.strella.io/blog/why-were-bringing-human-moderation-to-strella
+  read: post via fetch summary
+- id: s-06
+  what: Versive comparison of Conveo, Listen Labs and Strella (vendor page, dated 2026-09-03)
+  url: https://getversive.com/help/conveo-vs-listen-labs-vs-strella
+  read: page via fetch summary; competitor authored, marketing
+- id: s-07
+  what: Search results on funding (Pulse 2, Built In, Research Live, CB Insights, ZoomInfo, Bessemer)
+  url: https://pulse2.com/strella-14-million-series-a-closed-for-ai-based-customer-research-platform
+  read: search result summaries only, pages not opened
+- id: s-08
+  what: Search results on Listen Labs funding (Series B 69 million dollars, January 2026)
+  url: https://www.vcaonline.com/news/2026011404/listen-labs-raises-69-million-series-b-to-bring-customer-voices-into-every-decision/
+  read: search summaries only
+- id: s-09
+  what: Search results on reviews (G2, Capterra, Product Hunt)
+  url: https://www.g2.com/products/strella
+  read: search summary only, pages not opened
+- id: s-10
+  what: Competitor comparison pages (Outset, Conveo, Koji, Usercall alternatives pages)
+  url: https://outset.ai/almanac/best-strella-alternatives-in-2026-(reviewed-and-compared)
+  read: titles and search summary only; each ranks itself first, so marketing
+- id: s-11
+  what: Workspace posting record
+  url: Work/job-hunt/job-postings/current-postings.jsonl (company_key strella)
+  read: full line

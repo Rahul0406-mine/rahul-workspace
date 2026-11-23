@@ -1,0 +1,45 @@
+company: MotherDuck
+checked: '2026-11-14'
+role:
+  title: Growth Marketer (Ashby title); posting record title Growth Marketer / GTM Engineer. Text says "Some folks call this kind of work go-to-market engineering."
+  title_class: judged by responsibilities, not title (GTM Engineer in all but name; core role tier in the posting record)
+  department: not stated in the fields read
+  team: three person growth team plus performance marketer (posting text, "a three-person team")
+  posting_id: 20df87d4-bcb0-42d3-b302-7266fe0830da
+  apply_url: https://jobs.ashbyhq.com/MotherDuck/20df87d4-bcb0-42d3-b302-7266fe0830da
+status_now:
+  open: true
+  evidence: Ashby public job board interface queried 2026-11-14 lists the posting, isListed true, published 2026-10-28T22:56:58Z
+  label: observed
+  apply_page: renders by script; a page fetch returned only the title, so application form fields were not read; a hidden closure is not excluded
+workplace:
+  ashby_workplace_type: Hybrid
+  ashby_is_remote: true (flag set on all six board postings including ones labelled Hybrid; meaning unclear, possibly a board default)
+  ashby_location: San Francisco, address region CA
+  posting_text: no wording about office days, hybrid or remote anywhere in the description (searched for office, hybrid, onsite, remote, days)
+  verdict: hybrid per the board field, not onsite; number of office days unknown; the remote flag is ambiguous and not read as permission to work remotely
+  label: observed (board fields); days in office unknown
+pay:
+  base: 130,000 to 180,000 US dollars a year plus equity (amount not stated)
+  label: observed (board compensation field matches the posting record)
+  inside_accepted_band: yes
+requirements_quoted:
+- 'You want to hack and build growth agents. This is the heart of the role. You have used Claude Code, agents or similar tooling to automate real growth work.'
+- 'Lifecycle experience with numbers attached. You have owned segments, nurtures or re-engagement programs and can tell us what they did to activation, pipeline or revenue.'
+- 'Clay experience, ideally a workflow you built and can walk us through. HubSpot experience at the workflow and data level. Comfortable pulling and analyzing your own data, SQL included.'
+- 'Webinar or event ops experience tied to pipeline. High-growth company background, ideally with a technical or developer audience.'
+owns:
+- Lifecycle marketing: segments, lists, audiences, programs across signup, activation, re-engagement, expansion.
+- Growth agents and Clay: own Clay end to end, enrichment, scoring, signals, feed audiences to Google, Meta, LinkedIn and email.
+- Marketing operations: webinars, forms, event registration, routing, handoff to sales, data hygiene.
+tools_named: Clay, HubSpot, SQL, Claude Code, Google, Meta and LinkedIn ads
+hiring_process: recruiter call; growth lead (systems built, audiences, growth agents); growth team (lifecycle strategy, test design, walkthrough of a workflow or agent you built); chief executive on values and vision
+proof_of_work_asked: yes (walkthrough of a workflow or agent built)
+years_asked: no number stated; lifecycle experience with numbers expected
+eligibility:
+  india_remote_eligibility: unknown (not addressed by any source)
+  united_states_work_authorization_or_sponsorship: unknown, not stated in the text read
+  note: the posting contains an equal opportunity statement only; no visa statement found
+fit_notes:
+- Strong on tool match with Rahul's agent building direction (Claude Code, Clay, SQL), weak on lifecycle experience with numbers and HubSpot depth; no field history. Fit and readiness not assessed in this first pass.
+- Location never rejects: San Francisco hybrid is recorded as a constraint to clarify, not a rejection.

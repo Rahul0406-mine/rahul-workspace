@@ -1,0 +1,63 @@
+checked: '2026-11-14'
+company_key: nectar
+name: 'Nectar Social (product agent: Ren, Nectar Agent)'
+website: https://www.nectarsocial.com
+identity_check:
+  result: confirmed by the company own pages, the hiring board and press releases
+  warning: 'Several unrelated companies are called Nectar: Nectar HR (employee recognition), a Nectar rewards app,
+    and others on review sites. The domain nectar.social redirects (301) to my.brandhives.com, a LinkedIn posting
+    tool called BrandHives, which is NOT this company. This company is nectarsocial.com; its hiring board slug is
+    nectar-social and the job link also resolves under slug nectar.'
+  evidence: 'observed: curl of nectar.social 2026-11-14; Ashby board API; nectarsocial.com pages'
+what_it_is: 'AI-native operating system for social marketing at consumer brands: an agent (Ren) that replies to
+  comments and messages in the brand voice, a Creator Agent for finding and managing creators, social listening
+  and insights, and revenue tracing from conversations to orders.'
+vertical: Social commerce and social marketing software for consumer brands (beauty, food and drink, retail, also
+  software and telecom listed). Internal tooling and agents appear in the role, not in the product vertical. The
+  earlier guess "internal tooling and agents focus" came from role tags, not the company product.
+founders: Misbah Uraizee (chief executive) and Farah Uraizee, sisters, both previously product and engineering leaders
+  at Meta (claimed, company and press).
+founded: 2023 per a cross check record (unconfirmed); stealth exit June 5, 2025 (observed on company blog)
+headquarters: Palo Alto, California (board address 120 Hawthorne, 94301). Careers text and llms file also name New
+  York and Lahore offices.
+funding:
+  seed: 10.6 million dollars, June 5, 2025, co-led by True Ventures and GV (company blog, claimed)
+  series_a: 30 million dollars, May 13, 2026, led by Menlo Ventures and its Anthology Fund; also True Ventures,
+    GV, Kinship Ventures (company blog, claimed)
+  sum_of_named_rounds: 40.6 million dollars
+  conflict: The posting record says 60 million dollars and six rounds; a cross check says 42.4 million; the posting
+    text says over 30 million. Only 40.6 million in two rounds is supported by company sources. The 60 million and
+    six rounds figure is NOT supported. Crunchbase returned 403 and was not read.
+traction_claims:
+- 10 million plus conversations a week
+- 50 million plus consumers engaged
+- 100 million dollars revenue attributed to social
+- usage up five times in three months
+- powers more than 80 percent of customer brand social interactions
+- 25 plus brands (Menlo, search excerpt)
+headcount: unknown; June 2025 report cited 12 people at a Seattle engineering facility plus a New York sales team
+  (search excerpt, stale)
+revenue: unknown, not public
+customers_named:
+- e.l.f. Beauty
+- OLIPOP
+- Jones Road Beauty
+- Solawave
+- Portland Leather Goods
+- Glamnetic
+- Jel Sert
+- Fishwife
+- David Protein
+- Kosas
+- Caraway
+- Liquid Death
+- Figma
+- Babylist
+- Graza
+pricing: not published; every call to action is Book a demo (observed)
+partnerships: official data partnerships claimed with Meta, TikTok, LinkedIn, Reddit (April 2026 announcement),
+  X
+unreached:
+- Crunchbase and Business Wire (403)
+- LinkedIn and X posts
+- Data Desk page (404 at /data-desk)

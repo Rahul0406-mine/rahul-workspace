@@ -1,0 +1,101 @@
+checked: '2026-11-14'
+note: 'First pass long list of 18 entries. No rival site was opened; all rows are search excerpts, Nectar own blog
+  titles or category knowledge and are labeled. The detailed subset to compare next: Sprout Social, Khoros, Emplifi,
+  and manual or agency work.'
+stage_note: Founding year, funding, headcount for rivals not collected, so none is a confirmed stage peer.
+competitors:
+- name: Sprout Social
+  offer: social management suite, public company
+  position: incumbent
+  route: buyer job and rival shortlists
+  retrieval_state: snippet only
+- name: Sprinklr
+  offer: enterprise customer experience and social
+  position: incumbent
+  route: shortlists, G2
+  retrieval_state: snippet only
+- name: Khoros
+  offer: community and social care, owned by Vista Equity
+  position: incumbent
+  route: Nectar own alternatives post title, shortlists
+  retrieval_state: snippet only
+- name: Emplifi
+  offer: social marketing cloud, Gartner 2026 comparison page names Nectar
+  position: incumbent, interested source
+  route: search
+  retrieval_state: snippet only
+- name: Hootsuite
+  offer: social scheduling and listening
+  position: incumbent
+  route: shortlists
+  retrieval_state: snippet only
+- name: Brandwatch
+  offer: listening and consumer intelligence
+  position: adjacent
+  route: shortlists
+  retrieval_state: snippet only
+- name: Meltwater
+  offer: media and social intelligence
+  position: adjacent
+  route: shortlists
+  retrieval_state: snippet only
+- name: Agorapulse
+  offer: social inbox and scheduling
+  position: mid market
+  route: Nectar blog title
+  retrieval_state: snippet only
+- name: NapoleonCat
+  offer: social inbox and automation
+  position: mid market
+  route: Nectar blog title
+  retrieval_state: snippet only
+- name: Dash Social
+  offer: social and creator analytics for brands
+  position: adjacent
+  route: shortlists
+  retrieval_state: snippet only
+- name: YouScan
+  offer: visual social listening
+  position: adjacent
+  route: shortlists
+  retrieval_state: snippet only
+- name: 'Sprout Social aggregator ranking list: agilebrandguide Nectar alternatives'
+  offer: directory listing the top 10 alternatives to Nectar Social
+  position: directory, not a rival
+  route: search
+  retrieval_state: snippet only
+- name: Creator platforms (for the Creator Agent), for example Aspire, Grin, Upfluence
+  offer: influencer marketing tools
+  position: adjacent, named from category knowledge not from a read page
+  route: 'buyer job: creator discovery'
+  retrieval_state: not searched; unconfirmed candidate
+- name: Conversational commerce and DM automation tools, for example ManyChat
+  offer: Instagram and WhatsApp DM automation
+  position: adjacent, named from category knowledge
+  route: 'buyer job: DM conversion'
+  retrieval_state: not searched; unconfirmed candidate
+- name: Customer support AI agents (Fin, Gorgias AI) for brand comment and DM replies
+  offer: support AI also reaching social channels
+  position: adjacent, category knowledge
+  route: 'buyer job: replies at scale'
+  retrieval_state: not searched; unconfirmed candidate
+- name: Brand community managers doing it by hand with native inboxes (Meta, TikTok)
+  offer: manual alternative
+  position: substitute
+  route: 'GV note: screenshots and spreadsheets'
+  retrieval_state: observed in GV claim
+- name: Doing nothing or an agency
+  offer: substitute
+  position: substitute
+  route: buyer job
+  retrieval_state: inferred
+- name: Building in house with a language model and platform application programming interfaces
+  offer: substitute
+  position: substitute
+  route: buyer job
+  retrieval_state: inferred
+detailed_subset:
+- Sprout Social
+- Khoros
+- Emplifi
+- Manual or agency

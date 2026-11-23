@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+note: 'Services firm, so gaps are in the service offer and its proof, not product features. Each gap is a question to test, not a fact.'
+gaps:
+- gap: 'No named clients and no results beyond one directional case'
+  actor: buyer evaluating the firm (revenue leader)
+  step: choosing an agency
+  claims: 'fv-05 fv-06'
+  speaker_and_interest: 'observed absence on company pages; the company is the only speaker'
+  evidence_strength: strong that it is absent publicly, unknown whether private references exist
+  competing_explanation: 'New firm; clients under confidentiality; sales uses private references'
+  current_feature_check: 'services page, Clay listing and blog read; no case study page'
+  next_test: 'ask during any conversation how many clients and which sectors; Rahul step'
+- gap: 'Pricing hidden while rivals publish prices'
+  actor: small buyer comparing agencies
+  step: shortlisting
+  claims: 'fv-03 fv-15 fv-08'
+  speaker_and_interest: 'rival lists (interested) and the Clay listing "any budget"'
+  evidence_strength: weak to medium
+  competing_explanation: 'enterprise style sales, scope driven fixed prices'
+  current_feature_check: 'Assess fixed fee exists but no number'
+  next_test: 'compare with the Clay directory prices of three rivals'
+- gap: 'No third party reviews'
+  actor: buyer
+  step: due diligence
+  claims: 'fv-05'
+  speaker_and_interest: 'Clay directory shows zero reviews'
+  evidence_strength: strong for zero on the listing, unknown elsewhere
+  competing_explanation: 'seven months old'
+  current_feature_check: 'no Clutch, G2 or Glassdoor entry found in search'
+  next_test: 'search again in two months; check LinkedIn recommendations (not reachable now)'
+- gap: 'Handover to client teams after Deploy is claimed but not shown'
+  actor: client operations staff
+  step: Deploy and exit
+  claims: 'fv-03'
+  speaker_and_interest: 'company claim "make your team independent"'
+  evidence_strength: weak
+  competing_explanation: 'a retainer business earns more if the client stays'
+  current_feature_check: 'frontBrick publishes standard operating procedures and training in handover (rival claim)'
+  next_test: 'ask what the client receives at exit'

@@ -1,0 +1,56 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: "https://www.comeet.co/careers-api/2.0/company/6A.009/positions/70.578?token=A6948DF29A45DB129A4340D3E7605DB129A4&details=true"
+  read: full response, saved raw/comeet-position-70.578.json
+  type: primary, employer hiring system (token is the public token embedded in the careers page)
+- id: s-02
+  url: "https://www.comeet.com/jobs/jazz/6A.009/ai-gtm-engineer/70.578"
+  read: fetched; the page renders by script and shows an unfilled template, so it was not readable through a plain fetch
+  type: primary, original posting link
+- id: s-03
+  url: "https://www.comeet.co/careers-api/2.0/company/6A.009/positions"
+  read: full list of 14 positions, saved raw/comeet-all-positions.json
+  type: primary
+- id: s-04
+  url: https://jazz.security/
+  read: homepage text via fetch tool summary
+  type: company
+- id: s-05
+  url: https://jazz.security/careers
+  read: summary; shows only one role (Senior Low Level Engineer) while the hiring system lists 14, so the page lags the system
+  type: company
+- id: s-06
+  url: https://jazz.security/blog/
+  read: listing of 18 posts via fetch summary
+  type: company
+- id: s-07
+  url: https://jazz.security/blog/news/jazz-appoints-six-senior-leaders-to-power-its-next-stage-of-growth/
+  read: summary of names, titles and prior employers
+  type: company
+- id: s-08
+  url: https://jazz.security/blog/dlp-sucks/the-dlp-pain-report/
+  read: summary; statistics are third party and mostly unsourced in the post
+  type: company
+- id: s-09
+  url: https://www.dlp.sucks/
+  read: summary
+  type: company campaign site
+- id: s-10
+  url: https://www.securityweek.com/jazz-emerges-from-stealth-with-61m-in-funding-for-ai-powered-dlp/
+  read: article summary via fetch tool, dated 2026-03-10
+  type: trade press
+- id: s-11
+  url: https://www.ynetnews.com/business/article/rkafhkttbx
+  read: search result title only
+  type: press, not read
+- id: s-12
+  url: https://www.securityweek.com/cyberhaven-banks-100-million-in-series-d-valuation-hits-1-billion/amp/
+  read: search summary only, Cyberhaven 100 million dollar Series D at 1 billion, April 2025
+  type: trade press
+not_reached:
+- Individual blog posts other than the leaders post and the pain report, the Gartner and CrowdStrike posts, the Cloud Security Alliance survey page
+- LinkedIn, X, YouTube and Vimeo videos
+- Rival websites and pricing (none fetched)
+- Review sites such as G2 and Gartner Peer Insights
+- The application form

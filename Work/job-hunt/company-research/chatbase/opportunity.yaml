@@ -1,0 +1,42 @@
+company: Chatbase
+checked: '2026-11-14'
+role:
+  title: GTM Engineer
+  department: GTM
+  reports_to: Humphrey Su, Head of GTM (posting)
+  posting_id: 85b3cce4-a14a-4c97-8d29-66e34a67f37a
+  apply_url: https://jobs.ashbyhq.com/chatbase/85b3cce4-a14a-4c97-8d29-66e34a67f37a
+  title_class: core title (GTM Engineer); not marked founding or intern
+status_now:
+  open: true
+  evidence: Ashby board application programming interface queried 2026-11-14 (14:07 UTC) lists the posting with isListed true; published 2026-10-27T06:43:36Z
+  label: observed
+  apply_page: the apply page renders by script; a page fetch returned only the title, so the application form fields were not read
+workplace:
+  ashby_workplace_type: OnSite
+  ashby_is_remote: false
+  posting_text: "We work in person, five days a week, in downtown Toronto' and 'Downtown Toronto, in person five days a week"
+  verdict: truly onsite, not hybrid; no remote or hybrid language anywhere in posting or board data
+  label: observed, two independent fields agree
+pay:
+  base: CA$110,000 to CA$160,000 a year
+  equity: offered, amount not stated
+  inside_accepted_band: yes (about 80,000 to 117,000 US dollars at current exchange rates is an assumption, exchange rate not checked)
+  label: observed
+requirements_quoted:
+- '3+ years in GTM engineering, RevOps or growth engineering.'
+- 'You write code, or you are comfortable working with APIs and scripts.'
+- 'You have built systems that sales teams actually use.'
+tools_named: Clay, plus CRM, APIs and AI agents (no named CRM)
+owns:
+- 'Outbound infrastructure: enrichment, scoring, routing and sequencing, built with Clay, APIs and AI.'
+- 'The GTM stack: CRM, automation and reporting.'
+- 'Putting AI agents to work inside our own GTM motion.'
+hiring_process: thirty minute call with Head of GTM, short take-home on real work, thirty minutes with the chief executive
+eligibility:
+  india_remote_eligibility: unknown (no remote option at all)
+  canada_work_authorization_or_sponsorship: unknown, not stated in posting
+fit_notes:
+- 3+ years experience requirement is a clear gap for Rahul (no field experience); the code bar is lower than Nango (APIs and scripts are enough).
+- Location does not reject (decision 207); it is a cost that needs a relocation and permit question answered.
+decision_state: research case, needs clarification; applications deferred (decision 221)

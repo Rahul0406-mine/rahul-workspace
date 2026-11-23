@@ -1,0 +1,11 @@
+checked: '2026-11-19'
+files:
+  linkedin.html: LinkedIn guest page, full html, 2026-11-19 (shows closed state)
+  linkedin-description.txt: Extracted full job description
+  homepage.json: content.belle.ai homepage, english, full
+  products.json: content.belle.ai products, all locales
+  offices.json: offices
+  site.json: site settings, navigation, summary
+  activities.json: 4 activity posts
+  publications.json: 34 publications
+not_saved: Press release text and search summaries are in the sources file only

@@ -1,0 +1,34 @@
+checked: '2026-11-19'
+note: Problems are conditional (inferred from the posting, the board and press); none is proven. Ranked by size and impact only (decision 237). Size and impact are scored 1 to 5 by judgement.
+findings:
+- rank: 1
+  problem: A very large field sales organisation (122 sales roles, territory managers across many United States states and Australian regions, plus new countries) needs revenue plans, quotas, territories and capacity models that keep up with expansion.
+  size: 5
+  impact: 5
+  evidence: observed (board counts, regional titles), inferred (planning is hard to keep consistent)
+  sources: s-02, s-03
+- rank: 2
+  problem: Commission schemes across countries and sales roles pay people and set targets; errors or slow redesign affect pay, trust and behaviour. The posting itself says the tools help pay people and set targets.
+  size: 4
+  impact: 5
+  evidence: observed (posting sentence), inferred (risk)
+  sources: s-03
+- rank: 3
+  problem: Deal economics for a hardware plus subscription product sold to farms of very different size, in different currencies and herd types. Without shared pricing and return-on-investment tools, discounts and lease terms may vary by seller.
+  size: 4
+  impact: 4
+  evidence: observed (pricing tools named as duty), claimed (pricing hidden, via a local representative), inferred
+  sources: s-01, s-03, s-08
+- rank: 4
+  problem: Commercial leaders need fast answers from trusted data (Salesforce, NetSuite, Linear and the data platform named). Fragmented systems across countries slow forecasting and board reporting.
+  size: 3
+  impact: 4
+  evidence: observed (duty text), inferred
+  sources: s-03, s-02
+- rank: 5
+  problem: Revenue forecasting depends on renewals, herd size growth and device reliability, which sit in product and field data rather than in the customer relationship system.
+  size: 3
+  impact: 4
+  evidence: inferred; reliability risk claimed by the chief executive
+  sources: s-06
+what_was_not_found: Any statement that these problems currently hurt Halter. No customer, seller or employee evidence was read.

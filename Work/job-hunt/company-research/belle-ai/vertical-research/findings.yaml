@@ -1,0 +1,33 @@
+checked: '2026-11-19'
+findings:
+- id: bl-f01
+  finding: The company is a regulated-adjacent health technology firm; its buyers are clinicians, public
+    health agencies, hospitals and research groups, so the sales motion is relationship and evidence led,
+    not self-serve outbound.
+  evidence: inferred from customer list, disclaimer, conference focus
+  source: bs-02
+- id: bl-f02
+  finding: 'Go-to-market is research led: 34 papers, congress attendance (EADV, Dubai Derma, MICCAI),
+    hospital visits. Content on LinkedIn is the main public channel, 4 activity posts in 2026 in the interface.'
+  evidence: observed
+  source: bs-02
+- id: bl-f03
+  finding: Go-to-market is spread over five regional Instagram accounts in five languages and eight site
+    languages for a small company, so message consistency and measurement are probably weak.
+  evidence: inferred
+  source: bs-01
+- id: bl-f04
+  finding: The role reports to the Head of Product, not a revenue leader, which says go-to-market is early
+    and product led.
+  evidence: inferred from posting
+  source: bs-03
+- id: bl-f05
+  finding: The posting is a growth marketer with automation duties; the engineering share is small (no
+    code tools named as required).
+  evidence: observed
+  source: bs-03
+- id: bl-f06
+  finding: Applications run by email to a shared address, so a closed LinkedIn state may not mean the
+    hire is made.
+  evidence: inferred
+  source: bs-03

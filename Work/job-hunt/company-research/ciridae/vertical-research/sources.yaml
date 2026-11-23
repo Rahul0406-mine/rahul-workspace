@@ -1,0 +1,17 @@
+checked: '2026-11-14'
+sources:
+- {id: s-01, url: 'https://ciridae.com', how: 'fetched, summarized by the fetch tool, full page not seen raw', what: 'Company home page: vertical, product, customers, engagement model, investors, location'}
+- {id: s-02, url: 'https://api.ashbyhq.com/posting-api/job-board/ciridae', how: 'fetched in full, saved as raw/ashby-board.json', what: 'Seven listed roles with workplace type, publish dates, apply addresses; GTM Engineer description'}
+- {id: s-03, url: 'https://www.thesaasnews.com/news/ciridae-raises-20m-seed-round/', how: 'fetched', what: 'Seed round summary: 20 million, Accel lead, investors, founders, 1.3 trillion assets under management claim'}
+- {id: s-04, url: 'https://www.accel.com/news/our-investment-in-ciridae-serving-the-99-of-businesses-ai-has-left-behind', how: 'fetched', what: 'Lead investor essay: thesis, model, no amount stated'}
+- {id: s-05, url: 'https://fortune.com/2026/05/11/a16z-apple-alums-20m-ai-real-businesses/', how: 'fetched', what: 'Press: high seven figure 2025 revenue, over 20 partners, Dallas construction case, quotes'}
+- {id: s-06, url: 'search excerpts: pulse2.com, seedtable.com, parsers.vc, simplify.jobs', how: 'search excerpts only', what: 'Round confirmation and the private equity first focus'}
+- {id: s-07, url: 'search excerpts about the private equity and frontier lab AI deployment market', how: 'search excerpts only', what: 'Rival landscape: embedded engineer ventures, consultancies'}
+- {id: s-08, url: 'https://jobs.ashbyhq.com/ciridae/7d44aeaa-f41d-4060-8769-7622c3fdc1e8', how: 'fetched, only the title rendered', what: 'Apply page; form not reachable'}
+not_reached:
+- Application form fields and work authorization question
+- Ciridae blog posts (site shows a blog link with no posts)
+- Founder and company posts on LinkedIn and X
+- Employee reviews, headcount, any customer review from a customer
+- Primary press release text (only secondary coverage)
+- Named rivals' own sites (Long Lake, other embedded AI deployment firms were not fetched)

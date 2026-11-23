@@ -1,0 +1,27 @@
+checked: 2026-11-13
+sample: "Product homepage and frequently asked questions (read), blog index titles (about 12), customer stories list and quotes (excerpts), company news page and seed coverage, Head of Growth launch thread on X (excerpts), a founder feature post by a newsletter on LinkedIn. No video, newsletter issue or post body was read in full."
+channels:
+  - channel: Loyalist blog
+    owner: company
+    grade: mixed
+    basis: 'operator-facing how-to titles (private event bookings, reviews to repeat guests, pricing a buyout, whether a restaurant needs a CRM) aimed at the buyer''s questions; frequency and substance not read'
+    confidence: low
+  - channel: Customer stories and logos
+    owner: company
+    grade: strong for logos, mixed for substance
+    basis: 'sixteen named groups listed and short quotes; quotes carry no figures except one ''within two weeks'' return claim'
+    confidence: low
+  - channel: Founder and Head of Growth on X and LinkedIn
+    owner: people
+    grade: not assessed
+    basis: 'one launch thread read; follower counts small (Loyalist page about 2,900)'
+  - channel: Press and investor posts
+    owner: third parties
+    grade: strong for naming facts
+    basis: 'Fortune, Forbes, Lerer Hippeau and trade press repeat the same company figures (one origin)'
+    confidence: medium
+  - channel: In-person dinners and events
+    owner: company
+    grade: not assessed
+    basis: 'the posting says the team hosts dinners and attends industry events; no event list or results read'
+not_established: "traffic, leads, share of pipeline by channel, event return, outbound reply rates, deliverability, number of venues paying"

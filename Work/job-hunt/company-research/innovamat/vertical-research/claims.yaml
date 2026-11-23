@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+claims:
+- {id: in-c01, claim: The GTM Operations Engineer role is open now, evidence: 'observed, live page with apply button, listed among 20 jobs on 2026-11-14, posted 2026-11-05', source: "s-01, s-02"}
+- {id: in-c02, claim: The role is hybrid in Sant Cugat del Valles, Spain, not remote, evidence: 'observed, page label Hybrid and Remote status field Hybrid; office days not stated', source: s-01}
+- {id: in-c03, claim: Salary is not published, evidence: observed, source: s-01}
+- {id: in-c04, claim: The company is the Barcelona founded mathematics education company at careers.innovamat.com, evidence: 'observed, structured data and press agree', source: "s-01, s-05"}
+- {id: in-c05, claim: 3,300+ schools, 31,000+ teachers, 720,000+ students, 9 countries, evidence: 'claimed, company posting; Ara 2025-12 gives 2,600 schools and 500,000 students, so figures are growing or inconsistent', source: "s-01, s-05"}
+- {id: in-c06, claim: Series A of 20 million euros in March 2023 led by Reach Capital, evidence: 'claimed, several outlets agree, press release reposts and TechCrunch headline', source: "s-06, s-07"}
+- {id: in-c07, claim: Thinking Math! for kindergarten to grade 5 adopted by California State Board 2025-11-06, evidence: 'observed in government excerpts and newspaper', source: "s-05, s-08, s-09"}
+- {id: in-c08, claim: Two year effect size 0.24 in two New Jersey districts, grades 2 and 3, evidence: 'observed in full study text; authors say moderate evidence with reservations', source: s-04}
+- {id: in-c09, claim: 58 United States schools on the about-us page, evidence: 'claimed, search excerpt, undated', source: s-12}
+- {id: in-c10, claim: The operations systems are run by hybrid business and builder profiles and the company wants engineering discipline, evidence: 'claimed, posting text', source: s-01}
+- {id: in-c11, claim: Headcount 387, evidence: 'unverified, carried from the posting record only', source: posting record}
+- {id: in-c12, claim: No evidence of a 2025 or 2026 funding round, evidence: 'inferred from absence in search, coverage weak', source: s-10}
+- {id: in-c13, claim: Open roles show a United States push (US relocation strategy role, Growth Manager District Partnerships, Math Instructional Coaches in English) and Brazil and Mexico sales roles, evidence: 'observed on jobs list', source: s-02}
+- {id: in-c14, claim: Evidence for ESSA rates the program promising on one study of 910 students, evidence: 'claimed, excerpt', source: s-13}

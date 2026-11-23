@@ -1,0 +1,51 @@
+checked: '2026-11-14'
+findings:
+- id: n-f01
+  finding: 'Identity is clear but trap-prone: this is Nectar Social at nectarsocial.com; nectar.social is a different
+    company'
+  label: observed
+  claims: n-c10
+- id: n-f02
+  finding: The product vertical is social marketing and social commerce software for consumer brands, not internal
+    tooling; the internal tooling focus belongs to the role only
+  label: observed
+  claims: n-c03, n-c04, n-c05
+- id: n-f03
+  finding: Funding in the lead record (60 million, six rounds) is not supported; company sources show 40.6 million
+    in two rounds. Use 40.6 million
+  label: inferred
+  claims: n-c06, n-c06-conflict
+- id: n-f04
+  finding: 'The company is in a hiring surge after the May 2026 Series A: 26 roles, with a full revenue team (executives,
+    enablement, revenue operations, demand generation, recruiter) being built; the GTM Engineer is the first of
+    its kind there'
+  label: observed and inferred
+  claims: n-c12, n-c18, n-c03
+- id: n-f05
+  finding: Nectar sells to brands that need social replies and revenue attribution; its own outbound is to the same
+    consumer brands. The role is to build outbound on conversation data only Nectar sees, which is a real structural
+    edge and a privacy and consent question
+  label: inferred
+  claims: n-c03, n-c07
+- id: n-f06
+  finding: 'Category belief: AI replies at scale are good because speed and response rate lift revenue. Unclear
+    whether response rate converts to revenue beyond the attribution each vendor defines for itself; all traction
+    numbers are self-reported'
+  label: inferred
+  claims: n-c07, n-c08, n-c14
+- id: n-f07
+  finding: 'Blind spot: no independent customer reviews exist publicly, so sales proof rests on vendor-published
+    case studies; a skeptical enterprise buyer will want references'
+  label: inferred
+  claims: n-c08, n-c17
+- id: n-f08
+  finding: Content marketing is SEO heavy (alternatives and statistics pages) and bulk dated; original Data Desk
+    reports are the differentiated asset but the page was not reachable
+  label: observed
+  claims: n-c13, n-c19
+- id: n-f09
+  finding: 'Crowded category: social management incumbents (Sprout, Sprinklr, Khoros, Emplifi, Hootsuite) plus listening
+    tools (Brandwatch, Meltwater) plus creator tools; Nectar differentiates on agent autonomy plus revenue tracing
+    plus MCP'
+  label: inferred
+  claims: n-c20, n-c15

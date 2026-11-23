@@ -1,0 +1,21 @@
+checked: '2026-11-19'
+limit: Only the blog first page (ten post titles) read; post bodies, LinkedIn, X, YouTube not reached. The learn pages (fin.ai/learn) appeared in search and are search capture content.
+blog:
+  source: https://fin.ai/blog
+  window: 2026-09-10 to 2026-11-12 (about nine weeks, ten posts)
+  rate: about one post a week
+  mix: News and Updates dominant, Building Fin, Customer Service
+  themes:
+  - Product launches (Fin 4, Apex 2.0, Operator)
+  - Integration launches (Snowflake 2026-11-12, Pendo 2026-11-05)
+  - Event (Pioneer 2026, 2026-10-08)
+  - Acquisition (2026-09-10)
+  - Thought pieces (agents do the work, skills versus agents)
+  - Research (2026 AI Sentiment Report)
+  label: observed titles only
+patterns:
+- Search capture through comparison pages on fin.ai/learn (Fin vs Sierra, Fin vs Decagon, pricing comparison), seen in search results. Observed.
+- Rivals write Fin alternatives pages (eesel, yourgpt, myaskai, sitegpt). Inferred competition for brand search.
+- Fin states outcome pricing as a belief ("only pay when it delivers value"). Claimed.
+gaps_for_a_gtm_engineer:
+- No evidence read of GTM engineering or sales AI content from Fin; this role's output is internal, so content opportunity is a public study of how an AI agent vendor sells.

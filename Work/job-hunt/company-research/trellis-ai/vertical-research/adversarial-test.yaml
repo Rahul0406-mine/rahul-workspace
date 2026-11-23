@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+purpose: Try to break each conclusion. No independent reviewer ran this; the same researcher attacked each point.
+tests:
+- conclusion: The role is open
+  attack: Board could be cached or the posting closed
+  result: Queried live 2026-11-14, published 2026-10-27, listed true; Y Combinator page lists it too. Application form not opened.
+  status: holds, caveat
+- conclusion: The role is onsite
+  attack: Secondary location says Remote (United States)
+  result: Workplace type OnSite, location San Francisco, text mentions daily meals in the office, careers page says most work in person. The secondary remote entry could mean a flexible option. Cannot resolve from public data.
+  status: holds, with an open conflict
+- conclusion: Pay 100 to 175 thousand dollars
+  attack: On-target earnings may be mostly variable
+  result: Posting says the range is on-target earnings and the role owns a pipeline target. Base is unknown. A low base is plausible.
+  status: holds as stated; base unknown
+- conclusion: The vertical is healthcare prior authorization
+  attack: Name Trellis is common; other companies share it
+  result: Company site, posting, Y Combinator profile and board slug match.
+  status: holds
+- conclusion: Funding is about 17 million dollars
+  attack: Round may exist and be newer than the databases read
+  result: No source read states it; databases show 500 thousand dollars plus a masked January 2026 Series A led by Boutique Venture Partners. A different company reported 17 million in 2024. The Series A amount could be 17 million; this is possible and unproven.
+  status: unverified, kept open
+- conclusion: The company has no customers named
+  attack: Names may appear on pages not read
+  result: Five company pages and a directory read, plus one search; none names a customer. Specialties pages and the case study pages were not read.
+  status: holds for pages read
+- conclusion: Pipeline supply may lag the seller hiring
+  attack: The company may already have strong inbound from claimed growth
+  result: The posting says a founder led motion is being replaced by a built engine and says build from zero; 10 times revenue growth could mean inbound is strong. Unknown which.
+  status: holds as inference only
+- conclusion: Ranking of problems by size and impact
+  attack: Ranking may be skewed by what was reachable
+  result: Reachable evidence is company authored. Rank 1 depends on a rival naming customers (search excerpt only). Ranks are labelled conditional.
+  status: holds as conditional
+- conclusion: Competitor crowding
+  attack: Funding figures may be for other companies
+  result: SamaCare 17 million and Foundation Health 20 million are distinct companies; amounts were checked by name in excerpts. Cohere totals conflict.
+  status: holds, totals uncertain

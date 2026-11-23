@@ -1,0 +1,44 @@
+company: runware
+reviewed_on: '2026-11-12'
+role: Supporting evidence and gap record; current reading document is ../../master_docs/runware.md
+source_notes: Building/company-master-docs/content/runware-content.md
+source_note_status: Preserved collection notes; judgments corrected by this review where they overclaim.
+review_findings:
+- Only one full blog article and one full case study read in this pass; titles cannot support whole-channel content
+  quality.
+- Repository dates and stars do not prove working software, maintenance quality or adoption.
+- Views, posting counts and tagged offers do not establish commercial effect.
+commercial_results: Unknown; no traffic, signup, customer acquisition or revenue attribution supplied.
+source_notes_preserved: true
+channels:
+- channel: Blog
+  sample: Ten listing teasers and one full article
+  finding_and_limit: Model Router contains concrete request, pricing and error-handling detail. That article is
+    specific and developer-oriented; one full read cannot establish the quality of the remaining archive
+- channel: Case studies
+  sample: Four index summaries and one full Higgsfield story
+  finding_and_limit: The full story gives a same-evening launch timeline. Other stories were read in earlier research,
+    but this pass cannot support a blanket claim that numerical customer evidence is missing
+- channel: X
+  sample: Three visible posts; some counters unlabelled
+  finding_and_limit: Product launches and a partner contest appear in the sample. Cadence, organic reach and conversion
+    are unknown
+- channel: YouTube
+  sample: Eight complete video listings and one partial listing; videos not watched
+  finding_and_limit: Product promotion, infrastructure clips and tutorials are visible formats. Subscriber and view
+    counts do not establish acquisition contribution
+- channel: GitHub
+  sample: Ten repository listings
+  finding_and_limit: Packages and recent updates fit developer distribution. Listing dates and stars do not prove
+    the code works, receives support or drives adoption
+- channel: Creator program
+  sample: One offer page
+  finding_and_limit: Credits and engagement-linked incentives are published. Actual participation, incremental customers
+    and profitability remain unknown
+- channel: Company and founder LinkedIn; Discord
+  sample: No feed content opened
+  finding_and_limit: Not graded. A sign-in wall or invite card cannot establish inactivity
+missing_evidence:
+- Source-attributed visits, signups, qualified demand and commercial results
+- Complete current feeds where access or sampling was limited
+- Current ownership and internal workflow before any system-gap claim

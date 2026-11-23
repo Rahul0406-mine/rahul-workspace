@@ -1,0 +1,24 @@
+checked: '2026-11-14'
+stage_note: 'Product similarity only. All entries come from G2 comparison page excerpts and trade coverage (interested or aggregated). Rival sites, pricing and changelogs not opened. Rival ownership and size not checked.'
+detailed_set: [Augmentir, Tulip, Dozuki, MaintainX, L2L]
+competitors:
+- {name: Augmentir, offer: 'connected worker platform with AI; G2 4.4 from 24 reviews', serves: manufacturers, kind: direct, evidence: pks-07, state: excerpt}
+- {name: Tulip, offer: 'frontline operations platform with no-code apps; G2 4.5 from 36 reviews; scores higher than Poka on safety checks and planning per G2', serves: manufacturers, kind: direct, evidence: pks-07, state: excerpt}
+- {name: Dozuki, offer: 'digital work instructions; G2 4.4 from 210 reviews; G2 names Poka as best alternative', serves: manufacturers, kind: direct on work instructions, evidence: pks-07, state: excerpt}
+- {name: MaintainX, offer: 'maintenance and work management; G2 4.8 from 1,534 reviews', serves: maintenance teams, kind: adjacent, evidence: pks-07, state: excerpt}
+- {name: L2L (connected workforce platform), offer: 'production and connected workforce software', serves: manufacturers, kind: direct, evidence: pks-07, state: excerpt}
+- {name: Redzone (QAD), offer: 'production visibility; G2 4.8 from 604 reviews', serves: plant floor, kind: adjacent, evidence: pks-07, state: excerpt}
+- {name: VKS, offer: 'visual management; G2 4.7 from 19 reviews', serves: plant floor, kind: direct on huddle boards, evidence: pks-07, state: excerpt}
+- {name: Parsable, offer: 'connected worker platform; G2 4.7 from 3 reviews', serves: manufacturers, kind: direct, evidence: pks-07, state: excerpt}
+- {name: ABB Electronic Work Instructions, offer: 'electronic work instructions', serves: manufacturers, kind: partial, evidence: pks-07, state: excerpt}
+- {name: Gembadocs, offer: 'lean daily management', serves: manufacturers, kind: partial, evidence: pks-07, state: excerpt}
+- {name: Andonix, offer: 'andon and plant floor alerts', serves: manufacturers, kind: partial, evidence: pks-07, state: excerpt}
+- {name: Epsilon3, offer: 'procedure and operations software', serves: regulated operations, kind: partial, evidence: pks-07, state: excerpt}
+- {name: Fracttal One, offer: 'maintenance software', serves: maintenance teams, kind: adjacent, evidence: pks-07, state: excerpt}
+- {name: Limble, offer: 'maintenance software; compared by a third party', serves: maintenance teams, kind: adjacent, evidence: pks-09, state: excerpt}
+- {name: Scribe, offer: 'automatic step by step guides', serves: general knowledge work, kind: adjacent on instructions, evidence: pks-07, state: excerpt}
+- {name: ScreenSteps, offer: 'knowledge and guidance software', serves: support and operations, kind: adjacent, evidence: pks-07, state: excerpt}
+- {name: Coassemble, offer: 'training course authoring', serves: training, kind: adjacent on learning, evidence: pks-07, state: excerpt}
+- {name: Workclout, offer: 'workforce software', serves: frontline, kind: partial, evidence: pks-07, state: excerpt}
+- {name: Rever, offer: 'listed as a comparison in G2', serves: not checked, kind: unknown, evidence: pks-07, state: excerpt}
+note_on_ownership: 'IFS owns Poka, so the parent competes with enterprise resource planning vendors rather than only these startups (inferred). AVEVA partnership status unknown.'

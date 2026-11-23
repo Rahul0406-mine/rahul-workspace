@@ -1,0 +1,29 @@
+checked: '2026-11-19'
+limit: "Only the company home page and the April 2026 pre-seed announcement were read, plus search excerpts of press coverage (Munich Startup, Pulse, a syndicated press story). The Clera blog index, LinkedIn, X, founder posts, Product Hunt and video were not reached. This is a thin analysis, not a content audit."
+observed_content:
+- item: "Pre-seed announcement, 2026-04-29"
+  type: founder and company announcement
+  message: "You never fill out an application. You never send a cold email."
+  proof_used: "candidate and startup counts, named investors, named employer examples"
+  label: observed
+- item: "Home page"
+  type: product page
+  message: "Skip the application. Introductions to hiring managers at 900+ startups; free for candidates."
+  proof_used: "counts of startups, candidates, median 8 days to first interview, free tools (salary calculator, ELO score, resume review)"
+  label: observed
+- item: "Free tools"
+  type: lead generation
+  message: "Salary calculator, an ELO score and AI resume review pull candidates in before signup."
+  label: observed (listed on home page)
+- item: "Press placements (Munich Startup and a syndicated release)"
+  type: earned media
+  message: "AI talent agent that represents candidates; challenges the recruiting industry"
+  label: claimed, excerpts only
+patterns:
+- "Candidate acquisition through free tools and a consumer style promise, plus startup side supply through a public network claim."
+- "Numbers are the main proof and they change between pages; no named customer quotes seen."
+- "The company also posts many job postings under its own board, which works as a content and supply channel."
+for_rahul:
+- "A GTM proof of work that fits this role is outbound for a technical buyer; Clera's own content shows a candidate side motion, so there is no visible content on the startup side buyer (founders paying on hire)."
+gaps_in_this_analysis:
+- "No engagement data, no posting cadence, no founder voice, no sample of the client company's own content (unknown company)."

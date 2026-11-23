@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+claims:
+- {id: kc-01, statement: 'Employer apply page says expired and the board lists zero jobs', source: 'ks-01 ks-02', type: observed, state: read}
+- {id: kc-02, statement: 'Mirror still shows the role with an apply button; says reports to Head of Marketing, remote, 40 hours', source: ks-04, type: observed, state: 'read, summarised'}
+- {id: kc-03, statement: 'Role duties and must haves as listed in posting-snapshot.md', source: ks-04, type: observed, state: 'read, summarised'}
+- {id: kc-04, statement: 'Founded 2016 as Loodse, renamed 2020, Hamburg, founders Scheele and Hansert', source: ks-05, type: claimed, state: read}
+- {id: kc-05, statement: 'Seed total 8.3 million dollars, Nauta Capital lead, btov Partners follow on, announced November 2021', source: 'ks-05 ks-06 ks-09', type: claimed, state: read}
+- {id: kc-06, statement: 'Date conflict: seed post shows May 2026 page date but text is the 2021 round; treat as page metadata', source: ks-06, type: conflict, state: read}
+- {id: kc-07, statement: 'Headcount conflict: 65 (posting record), more than 80 (2021 post), none on about page', source: 'ks-04 ks-06', type: conflict, state: read}
+- {id: kc-08, statement: 'Open source Kubermatic Kubernetes Platform and KubeOne; products KubeLB, Virtualization, Developer Platform, SecureGuard, AI', source: 'ks-05 ks-07', type: claimed, state: read}
+- {id: kc-09, statement: 'Kubermatic AI sells a governed self service AI platform on graphics processor infrastructure for neoclouds, sovereign and air gapped buyers; no pricing, no named customers, launch date not stated', source: ks-07, type: claimed, state: read}
+- {id: kc-10, statement: 'Careers page names Lufthansa, Bosch, Siemens, T-Systems as trusting customers', source: ks-03, type: claimed, state: read}
+- {id: kc-11, statement: 'KubeCon Europe 2026: sovereignty and AI themes; Swisscom reference architecture; SNCF and BWI cited; Kubermatic says it is Kubernetes AI conformant', source: ks-11, type: 'claimed and third party', state: excerpt}
+- {id: kc-12, statement: 'Gartner, Forrester and SPARK recognition claimed by Kubermatic; Gartner document not found by search', source: 'ks-03 ks-05 ks-10', type: claimed, state: 'page read, document not verified'}
+- {id: kc-13, statement: 'Competitors named by review sites: Rancher (SUSE), Red Hat OpenShift, VMware Tanzu, Spectro Cloud, Platform9, Rafay, Mirantis, Portainer, Loft Labs, Northflank, DigitalOcean, Akamai', source: ks-10, type: third party, state: excerpt}
+- {id: kc-14, statement: 'G2 rating 4.6 from 19 reviews (small sample)', source: ks-10, type: third party, state: excerpt}
+- {id: kc-15, statement: 'Earlier Marketing Manager posting (partner and customer focus) was removed 2025-08-22; it names no HubSpot', source: ks-08, type: observed, state: read}
+- {id: kc-16, statement: 'Kubermatic publishes a comparison page against SUSE Rancher Prime', source: ks-10, type: observed, state: 'URL seen in search, not read'}

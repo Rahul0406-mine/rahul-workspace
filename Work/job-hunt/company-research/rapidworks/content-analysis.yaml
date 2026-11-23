@@ -1,0 +1,25 @@
+checked: '2026-11-14'
+limit: "Only the company blog first page and news page titles were seen. No LinkedIn, X, YouTube, webinar, eBook or customer story page was opened. No founder or chief executive feed was read. Cadence and quality of content are not assessed."
+channels:
+- channel: company blog
+  owner: company
+  url: https://rapidworks.com/blog
+  read: partial, one post visible with a Show more control
+  sample: "One post, 2025-07-09, 'Heavy Equipment Maintenance Tracking Spreadsheet (Free Template)', category Concrete Pumping"
+  grade: not assessed
+  observation: "The one visible post is a lead magnet style template for operators; nothing on AI. A sample of one cannot show cadence."
+- channel: company news page
+  owner: company
+  read: titles from search results; two pages read in full
+  sample: "Financing 2023-08-02; new executive team 2023; rename announced January 2024; president appointed; board member added; FleetCommand acquisition January 2025; CRO Software acquisition 2025-10-01; Brundage Bone online service requests 2024-05-30; Rapid Payments January 2026"
+  grade: mixed, inferred only from titles; topics are corporate announcements and acquisitions
+- channel: resource library, webinars, eBooks, customer stories
+  read: not opened
+  grade: not assessed
+- channel: LinkedIn company page and leaders
+  read: not attempted
+  grade: not assessed
+- channel: review sites
+  read: search extract only; zero reviews shown
+  grade: not assessed
+conclusion: "Public content is dominated by corporate and acquisition news and product pages. Whether the company has a content engine is unknown. A content gap is not claimed."

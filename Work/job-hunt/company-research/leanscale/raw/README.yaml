@@ -1,0 +1,18 @@
+purpose: "Saved page text and board data for the LeanScale first pass study, fetched 2026-11-19."
+files:
+  - file: "ashby-board-2026-11-19.json"
+    what: "Full Ashby public job board response for leanscale, one listed job, includes description."
+  - file: "leanscale-team-home-2026-11-19.txt"
+    what: "Text of www.leanscale.team home page, read in full."
+  - file: "leanscale-team-services-2026-11-19.txt"
+    what: "Text of the services page, read in part by search for practices, pricing term and tools."
+  - file: "leanscale-team-case-studies-2026-11-19.txt"
+    what: "Text of the case studies index page, read in full."
+  - file: "leanscale-team-careers-2026-11-19.txt"
+    what: "Text of the careers page, read in full."
+  - file: "leanscale-team-partners-2026-11-19.txt"
+    what: "Text of the partner network page."
+  - file: "leanscale-team-investors-2026-11-19.txt"
+    what: "Text of the investor network page."
+not_saved:
+  - "Search excerpts from Built In, G2, directories and the Substack podcast page: summarised in sources.yaml only."

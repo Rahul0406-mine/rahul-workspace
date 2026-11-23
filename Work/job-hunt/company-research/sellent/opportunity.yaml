@@ -1,0 +1,16 @@
+checked: "2026-11-19"
+role: "Outbound Project Lead & GTM Engineer"
+posting_record: "linkedin:4490736496"
+open_now: "Likely open: the saved record shows LinkedIn guest page open on 2026-11-19. My own fetch got HTTP 429, and the careers page returned no listings, so not independently re-confirmed."
+apply_page: "https://www.linkedin.com/jobs/view/4490736496 ; application is by email to dries@sellent.be with CV, short motivation and optionally a campaign or workflow"
+location: "Antwerp, Belgium; team in the heart of Antwerp. Remote not mentioned."
+pay: "Not shown. Benefits: permanent contract, company car with fuel card, hospitalisation insurance, meal vouchers, 20 days leave plus 12 extra days."
+contract: "Permanent"
+language_requirement: "Fluent Dutch and English required; category B driving licence"
+india_remote_eligibility: "unknown; the posting implies on site in Antwerp, work authorisation not addressed"
+tools_named: ["Clay", "n8n", "LinkedIn", "email"]
+responsibilities: "Own client outbound projects end to end, client point of contact, technical contact for sales consultants, buying signal research, lead lists and enrichment, personalised multichannel campaigns, build workflows and AI agents."
+years_asked: "not stated in the saved text"
+classification: "Core GTM engineer by responsibilities and stack, with heavy client project management"
+blockers_for_rahul: ["Dutch fluency required", "on site Antwerp with driving licence", "pay unknown"]
+evidence: "observed (posting text); open status inferred from saved record"

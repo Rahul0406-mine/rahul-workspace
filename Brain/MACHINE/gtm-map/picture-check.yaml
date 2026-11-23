@@ -1,0 +1,21 @@
+# Picture check for a built repo drawing, run by Claude in the built-in browser pane. No installs.
+# Source of the defect list: coleam00/excalidraw-diagram-skill (render, look, fix, repeat; two to four rounds).
+steps:
+  - Run structure_test.py and overlap_test.py on the drawing; fix what they report first.
+  - Run `python make_preview.py <drawing.excalidraw.md> <out.html>` (writes a page that draws the scene with Excalidraw's own renderer, loaded from unpkg.com).
+  - Open the page with the browser navigate tool using a file:// address.
+  - Fit the whole drawing to the pane with one javascript call that sets the svg viewBox from its width and height, then screenshot.
+  - Zoom into each lane and each extra view with the zoom action; look at the picture, do not trust the numbers alone.
+  - List defects, fix the flow file or the builder, rebuild, render again. Stop when a round finds nothing new.
+defects_to_look_for:
+  - text clipped by or overflowing its box
+  - shapes overlapping other shapes or text
+  - arrows crossing boxes instead of routing around them
+  - arrows landing on the wrong box or pointing at empty space
+  - labels floating away from what they describe
+  - uneven spacing between things that should be evenly spaced
+  - text too small to read at the zoom Rahul uses
+  - lopsided composition, large empty areas next to cramped ones
+two_tests:
+  - With the text removed, does the structure still say the idea (lanes, loops, gates)?
+  - Can a viewer learn one concrete fact (a real file, event or tool name)?

@@ -1,0 +1,1130 @@
+company: runware
+checked_at: '2026-11-13T21:29:25'
+status: Bounded diagnosis completed; independent correction review failed twice because
+  BetterContact evidence links select the wrong ledger for six active candidates.
+  No whole-study pass.
+ranking_rule: Active problems sorted by size plus impact; ties by impact then size
+  then original order. Confidence and difficulty do not discount scores. Research
+  gaps and category context are reclassified, not downscored. Retained scores describe
+  conditional stakes, not measured or calibrated losses.
+original_candidate_count: 15
+active_problem_count: 11
+reclassified_count: 4
+summary:
+  primary: 2
+  judgment: Activation and handoff are employer-requested capabilities, not verified
+    loss mechanisms. Public telemetry already covers important usage and cost questions.
+    A justified system would connect existing evidence to an appropriate account decision;
+    a second telemetry platform is not the default.
+  workflow: A model evaluation produces a request outcome and cost, existing usage
+    aggregates describe the account, a declared policy distinguishes technical blockage
+    from low-fit abandonment or sustained production, and an eligible owner chooses
+    technical support, capacity discussion, sales assistance or no intervention. Internal
+    linkage, current policy and incremental effect remain unknown.
+  example: 'Proposed synthetic counterexample: an organization-level size-limit refusal
+    and provider overload both return errors. The first needs a request change and
+    the second a documented retry policy; neither automatically means a sales-ready
+    stalled account.'
+  next: Audit existing event coverage, account identity and current commercial handoff
+    on permitted examples before any new ledger. Keep Runware research only. A schema-based
+    migration diagnostic is a distinct conditional option, not proof of an internal
+    activation defect.
+public_source_checks:
+- id: diagnosis-runware-pricing
+  url: https://runware.ai/docs/models-api/pricing
+  retrieval: opened and read relevant sections; legacy platform route redirects here
+  finding: Machine-readable rates, measured examples and returned request costs are
+    documented. Withdraw the prior absent-price-interface claim; exact pre-run pricing
+    remains model-dependent.
+  locator: Pricing data as JSON; The cost of a request you send
+- id: diagnosis-runware-usage
+  url: https://runware.ai/docs/models-api/account-management
+  retrieval: opened and read usage and performance sections
+  finding: Usage, spend and performance breakdowns are offered. Public documentation
+    neither exposes private accounts nor proves internal commercial linkage.
+  locator: usage breakdown and performance response schemas
+- id: diagnosis-runware-limits
+  url: https://runware.ai/docs/models-api/rate-limits
+  retrieval: opened and read relevant sections
+  finding: Different refusal causes and retry guidance are documented. They establish
+    requirements, not incident frequency or idle hardware.
+  locator: Overload rejections; organization and upstream-provider limits
+candidates:
+- original_rank: 1
+  original_problem: Durability of configuration-specific cost advantage is unproven
+  size: 5
+  impact: 5
+  prior_evidence_label: observed prices, inferred durability
+  size_reason: Core cost-led value proposition
+  impact_reason: Could change sustainable growth and margins
+  disposition: strategic hypothesis
+  statement: A cost-led proposition needs workload-specific economics that remain
+    attractive under competition
+  evidence_basis: Published compute and model units differ; lowest quoted rates have
+    different terms.
+  current_workflow: Pricing, cost responses and measured examples exist; actual margin
+    and customer mix are private.
+  causal_mechanism: Buyer choice depends on total cost per acceptable output, including
+    failures, latency and engineering effort.
+  rival_explanation: Runware has durable optimisation or service advantages that hourly
+    comparisons miss.
+  discriminating_evidence: Matched model, quality, volume, purchase commitment, reliability
+    and contribution; a price monitor cannot substitute for these economics.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Runware has durable optimisation or service advantages that hourly
+      comparisons miss.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Published compute and model units differ; lowest quoted rates
+      have different terms.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Pricing, cost responses and measured
+      examples exist; actual margin and customer mix are private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 1
+  evidence_references:
+  - id: vr-rw-03
+  - id: vr-rw-30
+  - id: vr-rw-32
+  - id: diagnosis-runware-pricing
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+  - '[Pricing data as JSON](https://runware.ai/docs/models-api/pricing)'
+- original_rank: 2
+  original_problem: Evaluations may stall before production, cause unknown
+  size: 4
+  impact: 5
+  prior_evidence_label: claimed (posting), hypothesis
+  size_reason: Evaluation-to-production path
+  impact_reason: Could change paid production growth
+  disposition: employer-requested capability
+  statement: Identify which evaluations need intervention before sustained production
+  evidence_basis: Employer explicitly requests first-call, stalled-evaluation and
+    production tracking.
+  current_workflow: Account usage and performance reporting exist; internal linkage
+    to commercial ownership is unknown.
+  causal_mechanism: Joining observed technical outcomes to account context may identify
+    remediable blocks and appropriate action.
+  rival_explanation: Evaluations complete normally, are low fit, or already receive
+    effective support.
+  discriminating_evidence: Permitted cohorts with complete events, account identity,
+    support actions and sustained paid usage; distinguish abstaining from a technical
+    failure.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Evaluations complete normally, are low fit, or already receive effective
+      support.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Employer explicitly requests first-call, stalled-evaluation
+      and production tracking.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Account usage and performance reporting
+      exist; internal linkage to commercial ownership is unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 2
+  evidence_references:
+  - id: posting-snapshot.md
+  - id: diagnosis-runware-usage
+  reading_source_links:
+  - '[Saved employer wording](../company-research/runware/posting-snapshot.md)'
+  - '[usage breakdown and performance response schemas](https://runware.ai/docs/models-api/account-management)'
+- original_rank: 3
+  original_problem: Owned hardware utilisation is material but not public
+  size: 4
+  impact: 5
+  prior_evidence_label: inferred, unknown
+  size_reason: Owned capacity and revenue delivery
+  impact_reason: Could change capital economics and viability
+  disposition: strategic hypothesis
+  statement: Owned-capacity commitments could be uneconomic if eligible demand or
+    utilisation is inadequate
+  evidence_basis: Sonic Pod ownership and capacity offers support the economic question,
+    not idle-capacity claims.
+  current_workflow: Capacity scheduling, commitments, depreciation and margins are
+    private.
+  causal_mechanism: Only matching profitable demand to available compatible capacity
+    changes the economics.
+  rival_explanation: Capacity is full or profitably contracted; owned hardware is
+    an advantage.
+  discriminating_evidence: Permitted compatible-capacity, commitment and contribution
+    records across time; no public utilisation figure cannot diagnose underuse.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Capacity is full or profitably contracted; owned hardware is an
+      advantage.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Sonic Pod ownership and capacity offers support the economic
+      question, not idle-capacity claims.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Capacity scheduling, commitments, depreciation
+      and margins are private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 3
+  evidence_references:
+  - id: vr-rw-32
+  - id: vr-rw-12
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+- original_rank: 4
+  original_problem: Capacity under load and a young Serverless product
+  size: 4
+  impact: 4
+  prior_evidence_label: observed in own documentation
+  size_reason: Production and migration workflows
+  impact_reason: Could improve reliability and retained usage
+  disposition: documented constraint
+  statement: Documented queue limits and migration incompatibilities can block particular
+    workloads
+  evidence_basis: Owning docs distinguish queue pressure, organization limits and
+    provider errors.
+  current_workflow: Retry hints and client guidance exist; current failure frequency
+    is unmeasured.
+  causal_mechanism: Classifying the actual refusal avoids futile retries or inappropriate
+    sales escalation; some issues require product or capacity fixes.
+  rival_explanation: Clients already handle normal transients, and missing features
+    are outside intended workloads.
+  discriminating_evidence: Permitted error traces and required feature usage, classified
+    by endpoint and cause; no assumed outage rate.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Clients already handle normal transients, and missing features are
+      outside intended workloads.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Owning docs distinguish queue pressure, organization limits
+      and provider errors.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Retry hints and client guidance exist;
+      current failure frequency is unmeasured.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 4
+  evidence_references:
+  - id: vr-rw-07
+  - id: serverless-migration-reopened
+  - id: diagnosis-runware-limits
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+  - '[Overload rejections](https://runware.ai/docs/models-api/rate-limits)'
+- original_rank: 5
+  original_problem: Promising usage may miss the right sales owner
+  size: 4
+  impact: 4
+  prior_evidence_label: claimed (posting)
+  size_reason: Several usage-to-commercial handoffs
+  impact_reason: Could improve expansion and conversion
+  disposition: employer-requested capability
+  statement: Useful account activity needs an explicit commercial owner and appropriate
+    action
+  evidence_basis: The posting requests scoring and sales handoffs but does not say
+    all handoffs are broken.
+  current_workflow: Usage telemetry exists; eligibility, current commercial rules
+    and capacity are unknown.
+  causal_mechanism: A named, eligible owner with a reason can reduce missed opportunities
+    if handoff gaps exist.
+  rival_explanation: Existing routing is sound; extra signals only increase noise.
+  discriminating_evidence: Current rules, eligible account examples, owner response
+    and incremental outcome; compare a simple explicit-request queue before predictive
+    scoring.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Existing routing is sound; extra signals only increase noise.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: The posting requests scoring and sales handoffs but does not
+      say all handoffs are broken.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Usage telemetry exists; eligibility,
+      current commercial rules and capacity are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 5
+  evidence_references:
+  - id: posting-snapshot.md
+  reading_source_links:
+  - '[Saved employer wording](../company-research/runware/posting-snapshot.md)'
+- original_rank: 6
+  original_problem: Public proof for enterprise and platform segments is incomplete
+  size: 4
+  impact: 4
+  prior_evidence_label: observed absence of stories
+  size_reason: Enterprise and platform buyer segments
+  impact_reason: Could improve trust and procurement conversion
+  disposition: research gap
+  statement: Public enterprise proof coverage was incomplete in the inspected sample
+  evidence_basis: Named customers and certifications exist; some story pages were
+    not read.
+  current_workflow: Private references and procurement packs are unknown.
+  causal_mechanism: Missing inspected stories do not establish a neglected enterprise
+    segment.
+  rival_explanation: Proof is provided privately and enterprise adoption is strong.
+  discriminating_evidence: A concrete procurement objection plus current evidence
+    pack; no proof-pack build from a failed page fetch.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Proof is provided privately and enterprise adoption is strong.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Named customers and certifications exist; some story pages were
+      not read.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Private references and procurement packs
+      are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: research.md
+  - id: customer-stories
+  reading_source_links:
+  - '[Saved company research](../company-research/runware/research.md)'
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+- original_rank: 7
+  original_problem: The switching offer and its saving are unproven; lock-in is claimed
+  size: 3
+  impact: 4
+  prior_evidence_label: claimed, one rival-style source
+  size_reason: Migration stage
+  impact_reason: Could improve switching conversion
+  disposition: conditional problem
+  statement: Some migrations may fail to realise the savings or compatibility that
+    motivated switching
+  evidence_basis: Savings are company-claimed; migration docs name product-specific
+    differences.
+  current_workflow: Guides and migration tools exist; realised migration cohorts are
+    unknown.
+  causal_mechanism: Checking feature and workload equivalence can avoid a failed evaluation;
+    the relevant intervention is compatibility work, not a generic offer.
+  rival_explanation: The claimed savings hold for the target mix and existing guides
+    suffice.
+  discriminating_evidence: An equivalent workload with migration effort, feature requirements
+    and successful-output economics; a publicity claim alone does not establish failure.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The claimed savings hold for the target mix and existing guides
+      suffice.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Savings are company-claimed; migration docs name product-specific
+      differences.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Guides and migration tools exist; realised
+      migration cohorts are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 6
+  evidence_references:
+  - id: vr-rw-09
+  - id: serverless-migration-reopened
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+- original_rank: 8
+  original_problem: Cost-led customers can leave as quickly as they came
+  size: 3
+  impact: 4
+  prior_evidence_label: inferred
+  size_reason: Price-sensitive customer segment
+  impact_reason: Could improve retained usage
+  disposition: strategic hypothesis
+  statement: Price-sensitive workload retention may weaken when alternatives improve
+  evidence_basis: Customer stories claim cost and speed as switching reasons.
+  current_workflow: Actual churn reasons and multivendor usage are private.
+  causal_mechanism: A retained workload must continue to meet quality, cost and reliability
+    needs; more outreach cannot fix an inferior workload fit.
+  rival_explanation: Integrations, service quality and costs already retain customers.
+  discriminating_evidence: Declining-use cohorts with stated reasons and matched alternatives;
+    do not classify all falling traffic as churn.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Integrations, service quality and costs already retain customers.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Customer stories claim cost and speed as switching reasons.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Actual churn reasons and multivendor
+      usage are private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 7
+  evidence_references:
+  - id: research.md
+  - id: vr-rw-09
+  reading_source_links:
+  - '[Saved company research](../company-research/runware/research.md)'
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+- original_rank: 9
+  original_problem: A young brand with a thin independent review trail
+  size: 3
+  impact: 3
+  prior_evidence_label: observed
+  size_reason: One buyer evaluation stage
+  impact_reason: Could improve a measurable trust outcome
+  disposition: research gap
+  statement: Independent review coverage is thin and mixed
+  evidence_basis: Five G2 entries mix audiences and versions; an anonymous concern
+    is one voice.
+  current_workflow: Buyer reference use and trust objections are unknown.
+  causal_mechanism: A small public sample is an evidence limitation, not a verified
+    trust bottleneck.
+  rival_explanation: Buyers use private references and direct evaluation.
+  discriminating_evidence: An actual buyer trust objection and current response before
+    proposing reputation software.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Buyers use private references and direct evaluation.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Five G2 entries mix audiences and versions; an anonymous concern
+      is one voice.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Buyer reference use and trust objections
+      are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: review-sample-reopened
+  - id: vr-rw-02
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+- original_rank: 10
+  original_problem: Unverifiable growth and conflicting public numbers
+  size: 3
+  impact: 3
+  prior_evidence_label: observed
+  size_reason: One public evidence layer
+  impact_reason: Could reduce confusion in commercial evaluation
+  disposition: research gap
+  statement: Scale and growth figures use unresolved definitions or dates
+  evidence_basis: Public developer, request and team figures differ.
+  current_workflow: Owning definitions and historical snapshots are incomplete.
+  causal_mechanism: Unresolved outside estimates are not evidence of a bad internal
+    metric system.
+  rival_explanation: Measures refer to cumulative activity, active users or different
+    periods.
+  discriminating_evidence: Reconcile numerator, date and entity; no growth or integrity
+    accusation follows from the discrepancy.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Measures refer to cumulative activity, active users or different
+      periods.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Public developer, request and team figures differ.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Owning definitions and historical snapshots
+      are incomplete.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: research.md
+  - id: vr-rw-12
+  - id: vr-rw-16
+  reading_source_links:
+  - '[Saved company research](../company-research/runware/research.md)'
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+- original_rank: 11
+  original_problem: Price and parameter friction across a huge catalogue
+  size: 3
+  impact: 3
+  prior_evidence_label: claimed, integrator evidence
+  size_reason: One developer integration stage
+  impact_reason: Could reduce integration failure or wasted spend
+  disposition: reported integration friction
+  statement: Model-specific parameter and cost interpretation can complicate integration
+  evidence_basis: An integrator reports parameter issues; current docs expose pricing
+    data and costs.
+  current_workflow: Published model schemas and pricing already exist; complete task
+    coverage was not executed.
+  causal_mechanism: Use the published interfaces to detect a configuration mismatch
+    before a failed request or wrong comparison.
+  rival_explanation: Current schemas already solve the earlier issue; only client
+    implementation is wrong.
+  discriminating_evidence: A current required model and request with documented schema,
+    cost interpretation and reproducible mismatch; withdraw the claim of absent machine-readable
+    prices.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Current schemas already solve the earlier issue; only client implementation
+      is wrong.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: An integrator reports parameter issues; current docs expose
+      pricing data and costs.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Published model schemas and pricing already
+      exist; complete task coverage was not executed.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 8
+  evidence_references:
+  - id: vr-rw-13
+  - id: vr-rw-27
+  - id: diagnosis-runware-pricing
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+  - '[Pricing data as JSON](https://runware.ai/docs/models-api/pricing)'
+- original_rank: 12
+  original_problem: Creator and startup incentives may buy attention, not customers
+  size: 3
+  impact: 3
+  prior_evidence_label: unknown
+  size_reason: One subsidised acquisition route
+  impact_reason: Could improve customers acquired per incentive cost
+  disposition: conditional problem
+  statement: Subsidised acquisition may cost more than its incremental retained contribution
+  evidence_basis: Creator and startup incentive offers are published; outcomes are
+    private.
+  current_workflow: Current measurement and selection rules are unknown.
+  causal_mechanism: Incrementality and retained contribution determine whether a paid
+    incentive is useful.
+  rival_explanation: The programme generates profitable accounts or a deliberate strategic
+    benefit.
+  discriminating_evidence: Eligible exposed and comparable unexposed accounts, retained
+    spend and incentive plus servicing cost; engagement thresholds are not customer
+    outcomes.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The programme generates profitable accounts or a deliberate strategic
+      benefit.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Creator and startup incentive offers are published; outcomes
+      are private.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current measurement and selection rules
+      are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 9
+  evidence_references:
+  - id: vr-rw-15
+  - id: research.md
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+  - '[Saved company research](../company-research/runware/research.md)'
+- original_rank: 13
+  original_problem: Workflows that fail silently or cost more than they return
+  size: 3
+  impact: 3
+  prior_evidence_label: claimed (posting)
+  size_reason: One commercial automation layer
+  impact_reason: Could improve reliability or saved operator time
+  disposition: employer-requested capability
+  statement: Commercial automations need reliability and operating-cost discipline
+  evidence_basis: Employer explicitly requests monitoring, adoption and retirement
+    of uneconomic workflows.
+  current_workflow: Existing failure and cost logs are unknown; public telemetry is
+    not the internal workflow inventory.
+  causal_mechanism: An adopted workflow that removes recurring effort or improves
+    a decision must exceed maintenance and error costs.
+  rival_explanation: Current workflows are already reliable; the request describes
+    future expansion.
+  discriminating_evidence: One actual repeat task, failures, operator minutes, execution
+    cost and adoption; compare native automation and a manual baseline.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Current workflows are already reliable; the request describes future
+      expansion.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Employer explicitly requests monitoring, adoption and retirement
+      of uneconomic workflows.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Existing failure and cost logs are unknown;
+      public telemetry is not the internal workflow inventory.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 10
+  evidence_references:
+  - id: posting-snapshot.md
+  reading_source_links:
+  - '[Saved employer wording](../company-research/runware/posting-snapshot.md)'
+- original_rank: 14
+  original_problem: Output links expire after seven days
+  size: 2
+  impact: 3
+  prior_evidence_label: observed
+  size_reason: One output-storage case
+  impact_reason: Could reduce lost outputs for affected users
+  disposition: documented constraint
+  statement: Expiring output links require a suitable storage decision
+  evidence_basis: Saved docs describe a default expiry; applicability and current
+    options need checking.
+  current_workflow: Existing download, customer storage and retention settings were
+    not exercised.
+  causal_mechanism: Persisting outputs appropriately avoids lost work for buyers who
+    need longer retention.
+  rival_explanation: Consumers already store outputs and expiry is intentional.
+  discriminating_evidence: A permitted workload’s retention requirement and current
+    storage behaviour; no extra archival system if existing storage suffices.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Consumers already store outputs and expiry is intentional.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Saved docs describe a default expiry; applicability and current
+      options need checking.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Existing download, customer storage and
+      retention settings were not exercised.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 11
+  evidence_references:
+  - id: vr-rw-06
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/runware/vertical-research/claims.yaml)'
+- original_rank: 15
+  original_problem: Publishing sample has gaps; channel contribution unknown
+  size: 2
+  impact: 2
+  prior_evidence_label: limited observed sample; inferred concern
+  size_reason: One sampled publication route
+  impact_reason: Could improve a limited acquisition contribution
+  disposition: research gap
+  statement: Publishing cadence and commercial channel contribution are incompletely
+    observed
+  evidence_basis: Selected content dates and inaccessible feeds do not establish poor
+    distribution.
+  current_workflow: Channel goals and private contribution are unknown.
+  causal_mechanism: A sparse retrieved sample is not a commercial failure.
+  rival_explanation: Developer distribution works through releases, communities or
+    private relationships.
+  discriminating_evidence: Current intended channel, full relevant sample and commercial
+    objective before a channel intervention.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Developer distribution works through releases, communities or private
+      relationships.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Selected content dates and inaccessible feeds do not establish
+      poor distribution.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Channel goals and private contribution
+      are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: content-analysis.yaml
+  reading_source_links:
+  - '[Saved channel evidence](../company-research/runware/content-analysis.yaml)'
+proposals:
+- original_problem_rank: 1
+  current_problem_rank: 1
+  name: Workload-matched economic decision support
+  owner: Proposed product and commercial owners
+  operator_decision: Choose an appropriate offer or product improvement for a matched
+    workload
+  full_system: Consume published rates, measured examples and actual request costs,
+    normalize required model and quality settings, add failure, latency and integration
+    effort, then compare eligible purchase terms and measure a chosen response. Do
+    not rebuild machine-readable pricing.
+  manual_and_native_baseline: Published model schemas, current estimator and a manual
+    workload comparison
+  inputs_and_access: Public rate schemas and model requirements; private actual workload
+    costs, margins and purchase terms
+  outcome: Net retained workload contribution and acceptable output cost, not the
+    number of price changes detected
+  stop_condition: Comparable output or terms cannot be established or price is not
+    the decision constraint
+  failure_mode: Comparing reserved with on-demand rates or inferring total economics
+    from one processor-hour rate
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Matched model, quality, volume, purchase commitment, reliability and
+      contribution; a price monitor cannot substitute for these economics.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Published model schemas, current estimator and a manual workload comparison
+    expected: Net retained workload contribution and acceptable output cost, not the
+      number of price changes detected
+    failure: Comparable output or terms cannot be established or price is not the
+      decision constraint
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Runware has durable optimisation or service advantages that hourly
+      comparisons miss.
+    response: The design stays conditional. Matched model, quality, volume, purchase
+      commitment, reliability and contribution; a price monitor cannot substitute
+      for these economics.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Published model schemas,
+      current estimator and a manual workload comparison'
+    response: Compare incremental outcomes after operating cost before integration.
+      Comparable output or terms cannot be established or price is not the decision
+      constraint
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 2
+  current_problem_rank: 2
+  name: Existing-telemetry evaluation diagnosis and action bridge
+  owner: Proposed commercial systems owner with technical support and sales policy
+    owners
+  operator_decision: Separate remediable technical blocks, qualified commercial requests,
+    sustained production and no-action cases
+  full_system: Join existing usage, error and cost evidence to account identity and
+    declared milestones; maintain incomplete-data states, route a justified action
+    to an authorized owner, record outcome and evaluate incremental sustained usage.
+    Avoid automatic predictive scores before policy and labels exist.
+  manual_and_native_baseline: Current usage tools plus a manually reviewed explicit-request
+    and repeated-error queue
+  inputs_and_access: Private account-to-commercial mapping, complete evaluation cohorts
+    and actual actions; public usage documentation is not permission to read accounts
+  outcome: Incremental sustained paid contribution per support and sales hour, with
+    wrongful-contact and capacity guardrails
+  stop_condition: Events or linkage are incomplete, existing tools suffice, or no
+    intervention changes the eligible cohort’s outcome
+  failure_mode: A budget stop or normal test is labelled a stalled high-potential
+    account
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Permitted cohorts with complete events, account identity, support actions
+      and sustained paid usage; distinguish abstaining from a technical failure.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Current usage tools plus a manually reviewed explicit-request and
+      repeated-error queue
+    expected: Incremental sustained paid contribution per support and sales hour,
+      with wrongful-contact and capacity guardrails
+    failure: Events or linkage are incomplete, existing tools suffice, or no intervention
+      changes the eligible cohort’s outcome
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Evaluations complete normally, are low fit, or already receive effective
+      support.
+    response: The design stays conditional. Permitted cohorts with complete events,
+      account identity, support actions and sustained paid usage; distinguish abstaining
+      from a technical failure.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Current usage tools
+      plus a manually reviewed explicit-request and repeated-error queue'
+    response: Compare incremental outcomes after operating cost before integration.
+      Events or linkage are incomplete, existing tools suffice, or no intervention
+      changes the eligible cohort’s outcome
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 3
+  current_problem_rank: 3
+  name: Compatible capacity and profitable-demand planning
+  owner: Proposed finance, infrastructure and commercial owners
+  operator_decision: Offer capacity only where compatible demand and contribution
+    justify the commitment
+  full_system: Model available compatible capacity, reservations, workload requirements,
+    forecast uncertainty and commercial commitments; use backtesting and decision
+    review before sales action. Public launches cannot stand in for actual demand.
+  manual_and_native_baseline: Current infrastructure planning and a manual commitment
+    review
+  inputs_and_access: Private compatible-capacity, costs, contracts and realized demand
+  outcome: Contribution after capacity and servicing costs, with service guarantees
+    preserved
+  stop_condition: Capacity is already efficiently sold or forecast errors make the
+    offer unsafe or uneconomic
+  failure_mode: Aggregating incompatible processor types or treating utilization as
+    profit
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Permitted compatible-capacity, commitment and contribution records across
+      time; no public utilisation figure cannot diagnose underuse.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Current infrastructure planning and a manual commitment review
+    expected: Contribution after capacity and servicing costs, with service guarantees
+      preserved
+    failure: Capacity is already efficiently sold or forecast errors make the offer
+      unsafe or uneconomic
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Capacity is full or profitably contracted; owned hardware is an
+      advantage.
+    response: The design stays conditional. Permitted compatible-capacity, commitment
+      and contribution records across time; no public utilisation figure cannot diagnose
+      underuse.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Current infrastructure
+      planning and a manual commitment review'
+    response: Compare incremental outcomes after operating cost before integration.
+      Capacity is already efficiently sold or forecast errors make the offer unsafe
+      or uneconomic
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 4
+  current_problem_rank: 4
+  name: Feature compatibility and error-specific recovery diagnostic
+  owner: Proposed developer-support and product owners
+  operator_decision: Choose request correction, bounded retry, storage change, capacity
+    discussion or an incompatible-workload verdict
+  full_system: Check a declared application’s feature use against the correct product
+    schema and documented migration constraints, classify refusals using typed causes,
+    preserve request identity and uncertain states, and produce a reproducible diagnosis
+    with the appropriate owner.
+  manual_and_native_baseline: Official migration guides, current libraries and manual
+    support triage
+  inputs_and_access: Public schemas and guides for a static check; private reproduction
+    and support traces for operating value
+  outcome: Faster successful eligible integration or lower support effort at acceptable
+    reliability
+  stop_condition: Current libraries already cover the case or no reproducible requirement
+    mismatch exists
+  failure_mode: Retrying a permanent validation error or applying Serverless limits
+    to the separate models interface
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Permitted error traces and required feature usage, classified by endpoint
+      and cause; no assumed outage rate.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Official migration guides, current libraries and manual support triage
+    expected: Faster successful eligible integration or lower support effort at acceptable
+      reliability
+    failure: Current libraries already cover the case or no reproducible requirement
+      mismatch exists
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Clients already handle normal transients, and missing features are
+      outside intended workloads.
+    response: The design stays conditional. Permitted error traces and required feature
+      usage, classified by endpoint and cause; no assumed outage rate.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Official migration
+      guides, current libraries and manual support triage'
+    response: Compare incremental outcomes after operating cost before integration.
+      Current libraries already cover the case or no reproducible requirement mismatch
+      exists
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 5
+  current_problem_rank: 5
+  name: Policy-defined account-to-owner handoff
+  owner: Proposed sales, customer-success and support policy owners
+  operator_decision: Assign an eligible account to one appropriate next owner with
+    an explicit objective
+  full_system: Use existing account activity to apply declared eligibility, territory,
+    capacity and response rules; record reason, escalation and outcomes with reliable
+    delivery. Compare simple policies before introducing a learned score.
+  manual_and_native_baseline: Current owner table and an explicit qualified-request
+    queue
+  inputs_and_access: Private account ownership, eligibility and action history; no
+    confirmed customer relationship stack
+  outcome: Incremental accepted qualified actions or retained contribution per operator
+    hour, less duplicate work
+  stop_condition: No current handoff loss or the added queue only transfers work without
+    improving an outcome
+  failure_mode: Treating growing production as less urgent than every abandoned trial
+    or creating multiple owners
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Current rules, eligible account examples, owner response and incremental
+      outcome; compare a simple explicit-request queue before predictive scoring.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Current owner table and an explicit qualified-request queue
+    expected: Incremental accepted qualified actions or retained contribution per
+      operator hour, less duplicate work
+    failure: No current handoff loss or the added queue only transfers work without
+      improving an outcome
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Existing routing is sound; extra signals only increase noise.
+    response: The design stays conditional. Current rules, eligible account examples,
+      owner response and incremental outcome; compare a simple explicit-request queue
+      before predictive scoring.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Current owner table
+      and an explicit qualified-request queue'
+    response: Compare incremental outcomes after operating cost before integration.
+      No current handoff loss or the added queue only transfers work without improving
+      an outcome
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+remaining_limits:
+- No private operating baseline, customer interview, causal experiment or current
+  internal architecture was inspected.
+- This diagnosis does not repair the missing full-study gates or certify current hiring.
+- No new implementation or external contact occurred.
+scoped_review:
+  result: failed
+  rounds: 2
+  remaining_finding: BetterContact vertical claims link to the study claim ledger
+    instead of the vertical claim ledger in six active candidate explanations. The
+    underlying claim references remain recorded.
+  limitation: This status applies to the bounded correction set, not a new factual
+    rejection of every company diagnosis.

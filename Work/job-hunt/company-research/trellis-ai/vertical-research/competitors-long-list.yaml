@@ -1,0 +1,68 @@
+checked: '2026-11-14'
+note: All entries come from search excerpts or titles. No rival page was opened, no list was confirmed as a stage peer, funding figures conflict or are unconfirmed.
+competitors:
+- name: Mandolin
+  offer: Provider side artificial intelligence agents for specialty drug paperwork; raised 40 million dollars led by Greylock; claims 700 clinic locations and 250,000 patients a year; names Vivo, FlexCare, OI Infusion, TwelveStone as customers
+  serves: Infusion centers and specialty practices
+  position: Direct rival, names customers where Trellis names none
+  evidence: search excerpt, vendor coverage (s-13)
+- name: Forus
+  offer: Medication access platform; 150 million dollar Series C at about 3 billion dollar valuation reported
+  serves: Medication access, manufacturer and provider workflows
+  position: Far better funded; exact product overlap unchecked
+  evidence: search excerpt, press (s-13)
+- name: Silna Health
+  offer: Prior authorization, benefit check, eligibility; 27 million dollars total reported April 2025
+  serves: Provider practices
+  position: Direct on prior authorization
+  evidence: search excerpt (s-13)
+- name: SamaCare
+  offer: Cloud workflow for specialty drug prior authorization, enrollment and benefit verification; 17 million dollars reported May 2024
+  serves: Specialty providers and manufacturers
+  position: Direct rival; also the likely source of the 17 million figure mix up (inference)
+  evidence: search excerpt (s-13)
+- name: Cohere Health
+  offer: Digital prior authorization between payers and providers; totals conflict across excerpts
+  serves: Payers and providers
+  position: Payer side network, different buyer
+  evidence: search excerpt, conflicting totals (s-13)
+- name: Infinitus
+  offer: Voice artificial intelligence for benefit verification and status calls; a case study claims 314 percent more benefit investigations at a payer owned specialty pharmacy
+  serves: Specialty pharmacies, payers
+  position: Competes on the call work Trellis Execute also does
+  evidence: search excerpt, vendor case study (s-13)
+- name: CoverMyMeds
+  offer: Incumbent electronic prior authorization network
+  serves: Pharmacies, providers, payers
+  position: Incumbent default; comparison page exists on a low authority site
+  evidence: search excerpt, weak (s-13)
+- name: Develop Health
+  offer: Prior authorization automation; funding not found
+  serves: Providers
+  position: Listed beside Trellis on CB Insights comparison
+  evidence: search result title (s-15)
+- name: Lamar Health
+  offer: Specialty and infusion workflows; seed of roughly 0.9 to 1.25 million dollars reported
+  serves: Specialty and infusion providers
+  position: Small, same segment
+  evidence: search excerpt (s-13)
+- name: PriorAuthNow and Humata Health
+  offer: Prior authorization platforms; 25 million dollar rounds each reported (2022 and later)
+  serves: Providers and payers
+  position: Older generation of tools
+  evidence: search excerpt (s-13)
+- name: Foundation Health
+  offer: AI pharmacist product PAIGE, 20 million Series A reported; a different company often confused in search
+  serves: Pharmacy
+  position: Adjacent; confusion risk
+  evidence: search excerpt (s-13)
+- name: Thoughtful AI
+  offer: Healthcare revenue cycle automation, shown in a CB Insights comparison
+  serves: Provider revenue cycle
+  position: Broader revenue cycle automation
+  evidence: search result title (s-15)
+- name: Outsourced hubs and in house operations staff
+  offer: Staff do prior authorizations by hand or through offshore teams
+  serves: Specialty pharmacies, health systems
+  position: The status quo Trellis replaces; no figure found
+  evidence: inference, unknown

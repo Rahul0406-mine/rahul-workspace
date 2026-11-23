@@ -1,0 +1,17 @@
+checked: '2026-11-19'
+claims:
+- {id: rc-c01, claim: "Reach AI is an AI-native SEO and AI search services firm with a platform (ReachOS), legal name Reach AI Labs Inc.", evidence: observed, source: rc-s01}
+- {id: rc-c02, claim: "Founding GTM Engineer is open and listed, published 2026-10-29, Lisbon OnSite", evidence: observed, source: rc-s02}
+- {id: rc-c03, claim: "Pricing 8000 and 15000 dollars a month, three month minimum, outcome based option after month three", evidence: observed (company list prices), source: rc-s01}
+- {id: rc-c04, claim: "1.4 million dollars annual recurring revenue in 13 to 14 months, bootstrapped; goal 10 million by end of 2027", evidence: claimed, source: "rc-s05, posting"}
+- {id: rc-c05, claim: "Customer results: ColdIQ 506K influenced, Indie Campers 14x AI search revenue, Carro 34.58 percent citation rate, Fraudio 10x inbound", evidence: claimed (own site, case studies not opened), source: rc-s01}
+- {id: rc-c06, claim: "A 10K dollar founder dinner programme closed 3 customers at about 72K average contract value but underperformed other channels; company now targets intent signals via website visitor identification plus search data", evidence: claimed, source: rc-s05}
+- {id: rc-c07, claim: "Founder says SEO and AI search pay off after product-market fit, around 5M dollars revenue and above", evidence: claimed, source: rc-s05}
+- {id: rc-c08, claim: "Ideal customer is above 5M annual revenue; self-serve for budgets under 8000 a month", evidence: claimed, source: rc-s01}
+- {id: rc-c09, claim: "Role does not own content strategy, brand or inbound; a Growth Marketer does", evidence: observed in posting text, source: rc-s03}
+- {id: rc-c10, claim: "Fully remote not default; relocation and visa sponsorship where possible for exceptional candidates", evidence: observed in posting text, source: rc-s03}
+- {id: rc-c11, claim: "Nine of ten open roles are in person; one content role remote", evidence: observed, source: rc-s02}
+- {id: rc-c12, claim: "Profound raised 96M dollars at 1B in February 2026 and reportedly 180M at 1.8B in September 2026; Peec AI raised 21M Series A", evidence: claimed, third party excerpts, source: rc-s08}
+- {id: rc-c13, claim: "No funding or headcount found for Reach AI", evidence: unknown, source: rc-s09}
+- {id: rc-c14, claim: "Pay for the role is not stated", evidence: observed absence, source: "rc-s02, rc-s03"}
+- {id: rc-c15, claim: "Webinar recap (2026-05-22) says AI search is a GTM channel and converts via visit, retargeting and signal based outbound; cites AI about 56 percent the size of search", evidence: claimed, source: rc-s06}

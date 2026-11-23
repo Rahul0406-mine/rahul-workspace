@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+purpose: "Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher attacked each point."
+tests:
+- conclusion: The role is live
+  attack: "The board may list a stale or duplicated posting; one aggregator copy of a similar Clera GTM role is marked no longer available."
+  result: "Board queried live 2026-11-19, published 2026-11-17, isListed true. Other copies (startup.jobs ids 9926887) may be older roles. Apply form not opened, so a hidden closure is not excluded."
+  status: holds, caveat
+- conclusion: The role is on-site Singapore
+  attack: "The text may be copied across cities."
+  result: "Workplace type OnSite, isRemote false and text 'On-site in Singapore' agree; the board also lists Singapore as one of six Singapore postings. Practice may differ; no source shows it."
+  status: holds
+- conclusion: The hiring company is not Clera the recruiting product
+  attack: "Clera could be pivoting into reinforcement learning infrastructure, and the posting could be its own role. The board also includes a Founding Engineer series labelled with Clera's own pre-seed, so its own roles do exist."
+  result: "The company home page and blog describe only recruiting; no source links Clera to reinforcement learning. Still, a search result summary calls the hiring firm 'Clera' directly. Cannot be fully excluded; treated as unresolved, with the stronger reading being a client template."
+  status: unresolved, leans client
+- conclusion: Pay is 100K to 170K
+  attack: "Aggregators quote 100K to 150K and 100K to 170K for similar postings."
+  result: "The target posting itself states 100K to 170K in structured data. Other copies are other roles."
+  status: holds for this posting
+- conclusion: The role asks a closed deals track record, so Rahul does not fit
+  attack: "The listing says 'measurable results and a track record of closing deals', which may be soft for a GTM Engineer focused on systems."
+  result: "Wording is explicit. Treat as a gap to answer with a proof of work, not as rejection (job hunt rules: requirements do not reject a role)."
+  status: holds as a gap
+- conclusion: Clera the company is real and funded
+  attack: "A Berlin directory lists 2.6 million euros, conflicting with 3 million dollars."
+  result: "Company blog states 3 million dollars; the Berlin entry may reflect a currency or round mix; not resolved."
+  status: holds, caveat
+- conclusion: India eligibility
+  attack: "Visa sponsorship could imply open nationality."
+  result: "Sponsorship is stated; nothing about nationality or location of residence. Eligibility stays unknown."
+  status: unknown

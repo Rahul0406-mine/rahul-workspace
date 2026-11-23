@@ -1,0 +1,30 @@
+checked: '2026-11-14'
+company: Trellis AI
+domain: runtrellis.com
+identity_check:
+  result: confirmed
+  basis: The employer site runtrellis.com says it sells artificial intelligence agents for healthcare administrative work (document intake, prior authorization, appeals). The Ashby board slug runtrellis, the posting text and the Y Combinator profile all describe the same company. Not the Trellis that sells data tools, and not a Trellis in another vertical.
+  sources: [s-01, s-02, s-03]
+vertical: Artificial intelligence agents for healthcare prior authorization, benefits investigation, referral intake and appeals, aimed at specialty pharmacies, infusion centers, provider groups and health systems
+product:
+  - Trellis Copy: maps existing workflows into training environments (claimed, s-02)
+  - Trellis Capture: turns a customer's data into workflows and analytics (claimed, s-02)
+  - Trellis Execute: runs workflow steps with a tool library including payer portal submission and outbound calls (claimed, s-02)
+founders:
+  - Mac Klinkachorn, co-chief executive (s-03)
+  - Jacky Lin, president and co-chief executive (s-03)
+founded: conflict, 2023 (Rx Almanac, CB Insights via search) versus 2024 (Y Combinator profile, letsdatascience); Y Combinator Winter 2024 batch (s-03, s-08)
+headquarters: San Francisco, California (s-01, s-03)
+headcount:
+  value: conflict
+  rows: [34 (job record and Rx Almanac July 2026), 55 (Y Combinator page read 2026-11-14), 51 to 200 band (LinkedIn per Rx Almanac), about 3 (one aggregator, stale)]
+funding:
+  value: not verified
+  stated_in_brief: about 17 million dollars
+  found: 'No source read states 17 million dollars for Trellis. CB Insights lists 500 thousand dollars total raised with a Series A dated January 16, 2026 led by Boutique Venture Partners and the amount masked. Aggregators repeat 500 thousand dollars from 2024. Investors named differ by source: Y Combinator, General Catalyst, Telesoft Partners, Altos Ventures, Carya Venture Partners, Boutique Venture Partners.'
+  possible_mixup: A different company, SamaCare, reported a 17 million dollar round in May 2024 for specialty drug prior authorization (s-13). This is inference only; the 17 million figure for Trellis may have come from that confusion or from a round not found.
+  sources: [s-09, s-10, s-13, s-07]
+customers: None named on the homepage, solution page, careers page or launch page. Claims of Fortune 500 customers and multiple seven figure contracts are company claims (s-06, s-07, search excerpt).
+claimed_scale: Billions of dollars of therapies processed a year; 10 billion dollars or more (careers page); all fifty states; revenue up 10x in about six months (careers page, posting). Company claims, no method given.
+security_claims: SOC 2 Type 2, annual penetration testing, encryption, personal data redaction, no model training on customer data, Health Insurance Portability and Accountability Act compliant environment (company claim, s-06)
+open_roles: 17 listed on the Ashby board on 2026-11-14 (s-01). Six sales roles including four account executive postings at 250K to 300K dollars on-target earnings, a sales development representative, one strategic sales director pair, a deployment team, engineering, security.

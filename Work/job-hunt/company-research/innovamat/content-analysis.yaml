@@ -1,0 +1,17 @@
+checked: '2026-11-14'
+reached:
+- Company blog existence and two posts seen as search excerpts: the California curriculum review rubric guide, and the First Independent Study on Innovamat's Impact in the United States (July 2026 per excerpt). Not read in full.
+- The WestEd study PDF hosted by the company (read in full).
+- Ara newspaper article 2025-12-09 (read in full).
+not_reached: company and founder posts on LinkedIn and X, YouTube, podcasts, newsletter, Reddit, conference talks, any engineering blog
+what_the_company_publishes:
+- Evidence and efficacy studies, positioned as independent validation (observed)
+- A California math curriculum evaluation guide and rubric, a buyer's tool that frames the adoption criteria (observed in excerpt)
+- Region sites in six languages, with separate United States and other market content (observed in the site script)
+themes_not_covered: how its Operations and data systems work, integrations, reliability, revenue operations in education. No such public writing was found.
+gaps_for_rahul_content:
+- Design notes on keeping a CRM, marketing automation and billing in sync with retries, idempotency and drift checks, framed as general designs and not as claims about Innovamat internals
+- A walkthrough of replacing no-code flows with tested code
+- A buyer's side view: what data a district sales process produces (adoption calendars, renewals, coaching requests)
+label: inferred from the gap between public themes and the posting
+rule: nothing here claims knowledge of the company's internal systems

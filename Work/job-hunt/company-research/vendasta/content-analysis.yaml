@@ -1,0 +1,34 @@
+checked: '2026-11-14'
+limit: Only the company newsroom list (ten titles with dates) and the home page were read. Bodies of releases,
+  the blog, LinkedIn, X and YouTube were not reached. Titles support a topic inventory, not a quality
+  grade.
+owner: company
+channel: https://www.vendasta.com/newsroom/
+sample:
+  window: 2026-05-06 to 2026-10-29
+  items: 10
+  rate: ten items in about six months, a little under two a month (selected sample, cadence is not established)
+items:
+- 2026-10-29 Blueprints, ready-made AI Workforce setups partners roll out
+- 2026-09-22 Easy AI Onboarding for channel partners
+- 2026-08-14 SOC 2 Type 2 and Trust Center
+- 2026-07-29 Autonomous AI Employees for organic search and social
+- 2026-07-23 Lattice People Success Award (culture adopting AI)
+- 2026-07-16 TikTok Channel Sales Partner badge
+- 2026-07-13 internal leaders to C-suite
+- 2026-07-06 SIINDA awards
+- 2026-06-03 Vibe in Beta AI app builder
+- 2026-05-06 Canada funding the AI workforce
+themes:
+- Partner enablement and deployment speed (Blueprints, Easy AI Onboarding)
+- Trust and security (SOC 2)
+- Product launches of AI Employees
+- Awards and leadership
+audience_fit: 'mixed in the sample: most items address partners, which matches the reseller buyer; award
+  and leadership items address a general audience. Confidence low, titles only.'
+grade: not assessed (titles only)
+what_would_change: Reading the bodies and the partner facing blog, plus partner community and LinkedIn
+  posts
+commercial_effectiveness: unknown, no traffic, lead or revenue data
+inference: Two recent launches aim at getting partners live faster, consistent with P1 (inferred, not
+  proven).

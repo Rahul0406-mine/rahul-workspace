@@ -1,0 +1,27 @@
+company: "Brite Systems Inc."
+checked: "2026-11-19"
+identity:
+  decision: "Brite Systems Inc. of Indianapolis (britesys.com), a Salesforce partner for government and nonprofit buyers"
+  basis: "The posting text names Brite Systems Inc., Indianapolis headquarters, Global Delivery Hub in Chennai, britesys.com, Salesforce, Enlite (observed, raw/linkedin-posting.txt). The company site and its Zoho board match."
+  not_this: "brite.com and the Brite Growth Marketing Manager role on arc.dev were not shown to be this company; an aggregator listing that tags Brite with a trucking software client could not be tied to this posting (not verified)"
+  confidence: "high that the posting is by Brite Systems Inc."
+vertical: "IT consulting and software: Salesforce, AWS and MuleSoft implementation and AI for state and local government, health and human services, nonprofits and some private sector"
+founded: "2006 (claimed by company)"
+headquarters: "101 West Ohio Street, Suite 2000, Indianapolis, Indiana (search result, not opened); delivery hub in Chennai, India (claimed in posting)"
+size:
+  headcount: "unknown now; 55 people in an older press article (date not read); an aggregator profile said 81 (weak)"
+  label: "claimed, weak"
+funding: "Privately held, no outside funding found; named in Inc. 5000 lists (claimed by company, counts conflict on its site)"
+leaders: "Jay Fernando, chief executive and co-founder; Leena Victoria, president (prweb, 2025-03-04, observed)"
+products:
+  - "Enlite: no-code and low-code care and case management platform for health and human services agencies (claimed, company site)"
+  - "Lumo (named in navigation, not read)"
+claims_on_site:
+  - "Salesforce Summit Partner, top 1 percent of partners (press release 2025-03-04)"
+  - "20+ years, 200+ projects, 300+ certifications, 4.9 of 5 satisfaction (company claim)"
+  - "Named a Best Place to Work in Indiana seven times since 2018"
+sources:
+  - "britesys.com home, about, careers, enlite pages"
+  - "LinkedIn posting"
+  - "prweb 2025-03-04"
+  - "techpoint article, undated"

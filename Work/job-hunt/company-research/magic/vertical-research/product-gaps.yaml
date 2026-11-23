@@ -1,0 +1,94 @@
+checked: 2026-11-13
+gaps:
+  - gap: 'Guest data depends on partner system access'
+    actor: operator and Loyalist
+    step: integrate
+    claims: [mv-01, mv-09]
+    strength: inferred from the architecture
+    competing: 'partners publish integration programmes and operators own their data'
+    verify: 'partner terms (not read)'
+    next_test: 'read partner integration terms'
+  - gap: 'Agentic claim against shown features (emails, tags, review replies)'
+    actor: operator
+    step: operate
+    claims: [mv-01, mv-12]
+    strength: observed features only
+    competing: 'journeys and further agents may be newer than the pages read'
+    verify: 'product blog and demos'
+    next_test: 'read the Journeys post'
+  - gap: 'Public proof for price and results'
+    actor: buyer
+    step: evaluate
+    claims: [mv-04, mv-03]
+    strength: company quotes only
+    competing: 'enterprise-style quote sales'
+    verify: 'none without account'
+    next_test: 'search for independent operator discussions'
+  - gap: Guest data depends on partner system access (replaces the first recorded gap; narrowed)
+    actor: operator and Loyalist engineering
+    step: integrate
+    claims:
+    - mv-09
+    - mv-22
+    - mv-23
+    - mv-24
+    - mv-25
+    - mv-26
+    - mv-37
+    - mv-38
+    speaker_and_interest: Resy owner (mv-22, mv-37) and Toast (mv-25) speak well of Loyalist as a partner; a rival co-founder and a platform-owner-wary executive (mv-26, mv-27) speak about OpenTable and DoorDash terms; an API profile site (mv-24) says access is by approval
+    strength: observed partner plans; no terms read
+    competing: Access is being formalised and Loyalist is named by the reservation owner, so risk is lower than first inferred; real exposure is OpenTable terms and approval
+    verify: Resy release names Loyalist and a CRM API for 2026 but states no terms (mv-38); Toast partner listing December 2025 (mv-25); OpenTable terms not read. No Loyalist changelog exists to show shipped integrations
+    next_test: Read the OpenTable integration terms; ask an operator on OpenTable how Loyalist data flows
+  - gap: Agentic claim against shown features (replaces the second recorded gap; closed as stated)
+    actor: operator
+    step: operate
+    claims:
+    - mv-01
+    - mv-12
+    - mv-16
+    - mv-32
+    - mv-19
+    speaker_and_interest: Founder essays and a founder post (mv-16, mv-19, mv-32), all selling the product
+    strength: company claim; features named but not shown working
+    competing: Guestbook Studio and Journeys may be thin wrappers over deduplication and email flows; no demo or customer measure of them was found
+    verify: Product blog and founder posts name Guestbook Studio and Journeys. No changelog, no public demo, no review site, so launch dates and depth cannot be checked
+    next_test: Ask for a Journeys demo; compare duplicate merge accuracy on a sample guest book
+  - gap: Cleanup cost hidden from buyers (new)
+    actor: operator general manager and Loyalist staff
+    step: onboard
+    claims:
+    - mv-16
+    - mv-17
+    - mv-25
+    - mv-33-conflict
+    - mv-32
+    speaker_and_interest: Founder, selling the category and also the setup claim
+    strength: founder statements that disagree with the integration post
+    competing: Cleanup may be done by Loyalist staff and agents so the operator feels none of it
+    verify: Founder posts dated 2026-09-02 and 2026-10-26; no changelog or onboarding page
+    next_test: Ask an operator how many weeks until the first campaign and who cleaned the guests
+  - gap: Resy and Toast plan to put guest notes on the point of sale during service (new)
+    actor: server, host and operator
+    step: service floor recognition
+    claims:
+    - mv-36
+    - mv-18
+    - mv-35
+    speaker_and_interest: Resy and Toast, announcing their own joint plan
+    strength: plan only; later in 2026, unshipped
+    competing: Loyalist writes notes and tags back only to supported reservation platforms and keeps point of sale data read-only (mv-18), so a Resy to Toast route would serve Resy users without Loyalist
+    verify: Resy release; Loyalist FAQ read; no Loyalist point of sale surface found
+    next_test: Check whether Loyalist notes reach Toast handhelds today; check the shipped date of the Resy and Toast feature
+  - gap: Unidentified guest capture and marketplace attribution (new candidate)
+    actor: operator
+    step: capture and attribute
+    claims:
+    - mv-28
+    - mv-29
+    speaker_and_interest: Anonymous vendor founder (MyPlace) in a thread; a commenter on a LinkedIn post
+    strength: unknown; two interested comments
+    competing: Operators may not care about walk-ins; DoorDash exposes contacts anyway (mv-28)
+    verify: No source shows anyone shipping this; no Loyalist feature page covers it
+    next_test: Ask a bar-heavy operator what share of guests have a phone or email in the guest book

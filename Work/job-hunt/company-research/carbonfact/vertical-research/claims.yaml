@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+claims:
+- {id: cf-01, claim: 'Carbonfact is a carbon accounting and life cycle assessment platform for apparel and footwear', evidence: observed on own homepage, source: s-03}
+- {id: cf-02, claim: 'The GTM Engineer freelance role is not open now', evidence: observed, two pages agree, source: 's-01, s-02'}
+- {id: cf-03, claim: 'No pay or day rate is stated', evidence: observed absence in stored text and closed page, source: 's-01, s-06'}
+- {id: cf-04, claim: 'Remote, hybrid or onsite is not stated for this role', evidence: observed absence; async wording is inferred only, source: s-06}
+- {id: cf-05, claim: 'Engagement is 16 to 20 hours a week, 3-month freelance with extension', evidence: observed in stored text, source: s-06}
+- {id: cf-06, claim: 'Series A 15 million dollars April 2024, Alven lead, Headline, Y Combinator', evidence: claimed by company, matches trade press excerpts, source: 's-04, s-07'}
+- {id: cf-07, claim: 'Total funding is about 17 million', evidence: claimed, directories conflict (17.1, 17.9, 19.13), source: s-07}
+- {id: cf-08, claim: 'Chosen by 300+ brands and suppliers; 2 million assessments daily', evidence: claimed on homepage, source: s-03}
+- {id: cf-09, claim: 'About 40 coworkers', evidence: claimed on careers page, source: s-01}
+- {id: cf-10, claim: 'Methodology peer reviewed by PwC', evidence: claimed on homepage, not verified, source: s-03}
+- {id: cf-11, claim: 'Five roles open on 2026-11-14: business development representative, fullstack engineer, enterprise account executive, data scientist, decarbonization analyst; Paris roles Hybrid', evidence: observed, source: s-02}
+- {id: cf-12, claim: 'India remote eligibility', evidence: unknown, no source}
+- {id: cf-13, claim: 'Chief executive in 2026 is Marc Laurent', evidence: claimed in 2024 only, not rechecked, source: s-04}

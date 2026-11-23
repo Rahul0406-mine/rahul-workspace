@@ -1,0 +1,27 @@
+role: "GTM Engineer"
+company: "Nylon"
+checked_on: "2026-11-19"
+is_open_now:
+  answer: "yes (observed)"
+  evidence: "Ashby public posting interface for board nylon lists id 680fc0f6-d81b-4f39-b62e-117583def599 with isListed true, published 2026-09-02T06:20:54Z. Fetched 2026-11-19."
+  caveat: "The apply page itself renders by script; the page fetch returned only the title. Open status comes from the board data, not from the rendered form."
+apply_url: "https://jobs.ashbyhq.com/nylon/680fc0f6-d81b-4f39-b62e-117583def599"
+apply_page_reached: "Partly. Title only. Form fields not seen."
+location: "Auckland, New Zealand"
+workplace: "OnSite (observed, board workplaceType OnSite). No remote or hybrid wording."
+pay: "Not stated on the board or posting (observed). Tagged unknown, not rejected."
+employment_type: "Full time"
+reports_to: "Head of Go-to-Market (observed)"
+second_posting: "A second GTM Engineer posting exists in Brighton, United Kingdom, onsite, published 2026-09-06, same text, right to work in the United Kingdom (id 778eb9a2-79b9-43ae-a874-2886a748d38f). Both roles are open; this means the company wants two engineers or is testing two markets (inferred)."
+years_asked: "3 to 5 years in revenue operations, sales operations, growth engineering, data or similar, ideally B2B software (observed)"
+required_skills_named: ["Clay or similar scraping and enrichment", "CRM administration (Attio, HubSpot, Salesforce)", "SQL and Metabase", "Python or JavaScript", "REST application interfaces, webhooks, Zapier, Make, n8n", "LLM and agentic tooling in real workflows"]
+stack_named: ["Attio (CRM)", "JustCall (dialler)", "Calendly", "Stripe", "Metabase", "Meta Ads", "Clay", "Apollo", "LinkedIn Sales Navigator"]
+advantages_listed: ["Experience with accounting or legal firms or professional body datasets", "Marketing attribution and multi-touch analysis"]
+work_authorization: "The right to work in New Zealand is required (observed)."
+india_eligibility: "unknown. Right to work in New Zealand is required; no sponsorship statement found."
+proof_of_work_asked: "Yes. Apply with a CV plus a short note about one data or automation problem solved for a sales team, and links to anything built (repos, Clay tables, dashboards, write-ups) (observed)."
+fit_read:
+  matches: "Core title; named stack (Clay, n8n, Attio, Metabase) is exactly what a public proof of work could demonstrate; the company explicitly welcomes built links instead of only a CV."
+  gaps: "Asks 3 to 5 years; Rahul has none in the field. Onsite Auckland plus right to work in New Zealand is a hard work authorization question, not a reason to drop the role (location never rejects)."
+verdict: "Research case, needs clarification: work authorization and visa path, and whether proof of work can offset the years."
+applications: "Deferred. Draft only; nothing sent."

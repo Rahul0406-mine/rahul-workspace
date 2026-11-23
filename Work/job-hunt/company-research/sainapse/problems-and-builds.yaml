@@ -1,0 +1,63 @@
+checked: '2026-11-19'
+ranking_rule: size and impact only (decision 237); difficulty and Rahul's experience never lower rank. A score is the stakes if the problem is material, not demonstrated loss. All conditional.
+problems:
+- rank: 1
+  problem: Pipeline for an enterprise product with a long, heavy sale starts from almost nothing, with the first GTM hire and a demo target of 5 to 7 a week by day 90
+  size: 5
+  impact: 5
+  label: inferred from posting
+  support: first GTM engineering hire; founders own all major calls; north star is qualified enterprise demos; pricing page shows Enterprise needs deployment scoping
+  strongest_alternative: founders already have a warm network and named customers, and the hire scales an existing motion
+  evidence_that_changes: how the first customers were found; current demo count
+- rank: 2
+  problem: Three workflows and three buyer types on one engine, so the best first customer is unclear
+  size: 5
+  impact: 5
+  label: inferred
+  support: homepage, posting asks for an outcome based ideal customer profile
+  strongest_alternative: one dominant workflow, support, already carries most revenue
+  evidence_that_changes: revenue by workflow; win and loss notes
+- rank: 3
+  problem: "Credibility gap in a crowded market: only vendor written proof, no independent reviews, empty blog, rivals with larger brands"
+  size: 4
+  impact: 5
+  label: observed absence, inferred effect
+  support: s-11, s-15, s-08
+  strongest_alternative: enterprise buyers use references and security review, not public reviews
+  evidence_that_changes: how buyers verify before demos
+- rank: 4
+  problem: Self-serve entry (500 dollar Starter, interactive demos) may not connect to the enterprise sales path
+  size: 4
+  impact: 4
+  label: inferred
+  support: pricing page, posting lists self-serve experiences
+  strongest_alternative: Starter is intended for mid-market support teams and works
+  evidence_that_changes: Starter customer count
+- rank: 5
+  problem: Facts about the company conflict across public sources, which may confuse buyers and investors who search for it
+  size: 3
+  impact: 3
+  label: observed
+  support: sn-05, sn-06, sn-07
+  strongest_alternative: Few buyers look at directories
+  evidence_that_changes: search results for the company name
+- rank: 6
+  problem: Open role has been listed about ten weeks; slow hiring may delay pipeline work
+  size: 2
+  impact: 4
+  label: observed date, inferred effect
+  support: publishedAt 2026-09-10
+  strongest_alternative: the role is kept open while other hires close
+  evidence_that_changes: whether the posting was refreshed
+builds:
+  label: Conditional proposals only. Hypothetical, built on public data, no Sainapse internal data, not shown to the company. They illustrate method, not results.
+  proposals:
+  - for_problem: 1 and 2
+    build: An outcome-scored ideal customer profile model on public company lists (companies with large support or order operations running ServiceNow or SAP), with a documented scoring method and a measure of how a qualified demo would be defined
+    does_not_prove: that those accounts buy, or that the scores predict anything for Sainapse
+  - for_problem: 3 and 5
+    build: A source-linked price and positioning comparison of Fin, Decagon, Sierra, ServiceNow and Sainapse from public pages, dated and refreshable
+    does_not_prove: actual deal prices or win rates
+  - for_problem: 4
+    build: A mock interactive qualification flow that asks four questions and recommends Starter, Growth or Enterprise from Sainapse's published tiers
+    does_not_prove: conversion, or that the tiers fit real demand

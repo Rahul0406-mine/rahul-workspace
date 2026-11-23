@@ -1,0 +1,58 @@
+TITLE: The Modern RevOps <> GTME Skillset with Petra Hajal, Co-Founder & CEO of RevenueHoop 
+DATE: 2026-11-06
+URL: https://thegtmengineer.substack.com/p/the-modern-revops-gtme-skillset-with-6dd
+AUDIENCE: everyone
+
+
+ [https://substackcdn.com/image/fetch/$s_!d0hV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3cfab75f-8a5c-4f9f-9ad6-a9cc478ca95b_1880x1880.png] 
+ [https://open.spotify.com/episode/1xvaZhXGU7VHBXjk0wIrhd?si=mgVoXZ0xSSm6c2Oqd_baag] Listen on Spotify
+Petra Hajal
+ is the Co-Founder and CEO of RevenueHoop, a RevOps and GTM engineering agency that designs, builds, and runs revenue systems for B2B businesses. Petra started her career in digital marketing and growth, then moved into demand generation and customer acquisition. Next, Petra took a partner operations role at Superside, a creative agency, before joining Oyster, where she focused on marketing and GTM operations. During her stint at Oyster, Petra began using Clay as part of a project to improve their outbound process. She quickly became a power user, and joined Clay’s expert program as one of its first members. Companies began reaching out, asking her to implement Clay for them, so Petra left Oyster to freelance. The freelance work led Petra to co-found RevenueHoop in 2024 alongside her former manager at Oyster.
+In this podcast, we discuss:
+How Petra helps global employment platforms find high-intent companies
+How RevenueHoop used Codex to find what was causing duplicate records to show up in a client’s CRM
+Why Petra and her co-founder are working on putting their RevOps experience into an agent clients can query
+How RevenueHoop uses AI in its own GTM motion
+Why GTM engineers need an engineering mindset as execution increasingly moves towards working with coding agents
+Why RevOps operators are well positioned to build with AI
+Episode highlights:
+Petra walks through how she helped global employment platforms like Oyster find high-intent companies by using data enrichment and AI research to find where a company has legal entities, then comparing those locations against where its employees live. If a business has employees in a country where they don’t have an entity, it signals they’re either using a competitor or have not invested in a global employment platform yet.
+Petra shares how one of RevenueHoop’s GTM engineers used Codex to solve duplicate records showing up in a client’s CRM from an unknown source. The GTME connected Codex to the client’s Slack history, Notion docs, and CRM, then had it trace the root cause. Codex was able to trace the root cause by uncovering a Slack thread where someone described a hacky workflow they had built, then proposed a fix.
+Petra explains why she and her co-founder are working on putting their combined RevOps experience into an agent clients can query. While clients trust RevenueHoop’s whole team, they still want to hear how the founders would approach a problem, so an agent lets them access that experience at scale. To build it, Petra and her co-founder have been translating their experience into structured context, which is being handed off to engineers working on building the right infrastructure for the agent. Once done, it’ll be used by RevenueHoop’s GTM Engineers for questions they bring to Petra today.
+Petra explains how RevenueHoop uses AI in its own GTM motion, starting with the same signal-based prospecting it builds for clients. They scan job postings that signal a pain point RevenueHoop solves, then judge whether the company is a good fit by comparing them to current customers. RevenueHoop also uses AI workflows as a part of their sales flow. After a first call, an LLM analyzes the transcript to scope the project and help price it, since the ranges in scope of work can lead to widely different quotes.
+Petra explains why it’s increasingly important for GTM engineers to think like engineers. As more GTM engineering work runs through agents, a GTM engineer needs to be able to judge if the way an agent wants to build a workflow is right. Engineers are good at this because they know what sound infrastructure and logic looks like, so they can push back when an agent’s logic falls short and iterate until their builds reach a good outcome. Petra advises GTM engineers to learn engineering frameworks so they can successfully build with agents.
+Petra explains why experienced RevOps operators are well positioned to build with AI. They already know how to orchestrate systems, ask the right questions, and do QA, which are all valuable when working with agents. Yet, Petra has met RevOps operators with ten years of experience who have not built anything with Claude Code because they are nervous about testing new tools. She encourages them to jump in and get comfortable being beginners again, since they already have the soft skills the work requires.
+Where to find Petra:
+ [https://www.linkedin.com/in/petra-hajal/] LinkedIn
+ [http://revenuehoop.com] RevenueHoop
+Transcript details:
+(00:00) Intro
+(02:57) Founding RevenueHoop
+(06:53) Sourcing leads for global employment platforms
+(09:48) Solving CRM duplicates with Codex
+(12:03) Building a RevOps brain
+(15:44) AI for prospecting and scoping
+(20:29) Where GTM engineers should sit
+(27:48) Building an inbound reply agent
+(29:41) Engineering mindset for GTM engineers
+(39:09) Upskilling RevOps operators
+(41:36) Building a modern outbound org
+(43:32) Shared context layer
+(49:02) Hiring GTM engineers
+(54:06) When to build in-house vs. work with an agency
+(58:12) Where the name RevenueHoop came from
+(58:46) Favorite underrated tool, growth hack, and wrap-up
+This podcast is brought to you by Firmable
+Firmable was founded to build the best B2B database across Australia + New Zealand. We personally went with them at Rippling for all of our APAC coverage because they won out.
+Firmable has since expanded to 12 markets across Asia, plus the US and Canada. Six months after entering the US, its internal benchmarks show 86% more US mobile numbers than the market leader.
+On top of company and contact data, Firmable tracks intent signals like new hires, open job listings, and its new  [https://firmable.ai/tech-intelligence/] Tech Intelligence
+ maps each company’s tech stack in a more comprehensive way than I have seen before.
+Tech Intelligence uses typical technographic detection methods (scanning job postings & website code), and also reads companies’ domain settings + servers to find traces left by tools. It runs weekly internet scans across 10 billion endpoints to identify 75K+ technologies and builds a confidence score for each detection.
+Firmable was built with direct CRM integrations, a web app for search + list building, and an  [https://connect.firmable.ai/mcp/] MCP
+ that works inside Claude, ChatGPT, and Copilot. You can  [https://thegtmengineer.substack.com/p/how-unique-data-and-the-right-prioritization] see exactly how Firmable used their own product to build account prioritization, battle cards, and increase SDR dials by 40% here.
+They are offering subscribers to 
+the GTM Engineer
+ a free 14-day trial (no credit card needed) and 20% off an annual subscription. You can  [https://firmable.ai/?utm_source=gtme&utm_medium=referral&utm_campaign=scoring] set up your trial in minutes here and mention 
+ [https://firmable.ai/?utm_source=gtme&utm_medium=referral&utm_campaign=scoring] the GTM Engineer
+ when Firmable support reaches out.
+For inquiries about sponsoring the podcast and to recommend any guests, email noah@thegtmengineer.ai

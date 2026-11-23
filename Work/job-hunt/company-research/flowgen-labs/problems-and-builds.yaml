@@ -1,0 +1,90 @@
+checked: '2026-11-14'
+status: first pass, hypotheses only, no company data, no independent review
+ranking_rule: size plus impact; ties go to higher impact, then higher size, then order found; difficulty and Rahul's experience never lower a rank (decision 237)
+problems:
+  - id: P2
+    title: Public proof may be thin for buyers who must approve agents that act in financial systems
+    lens: trust and proof
+    size: 4
+    size_reason: touches every enterprise deal at the approval stage
+    impact: 5
+    impact_reason: if proof gates approval, it decides conversion of the core revenue path; unknown whether it does
+    label: claimed
+    claims: fg-c06, fg-c20, pg-01
+    rival_explanations: private references and pilots do the work; customers may bar public cases
+    disproved_by: pipeline evidence showing deals close without public proof
+    adversarial_result: survives only as a research gap
+  - id: P1
+    title: Account discovery and prioritization for large SAP users may be done by hand, with the ECC to S/4HANA move as an unused trigger
+    lens: stated by the company, hiring signals
+    size: 5
+    size_reason: all new pipeline starts at account discovery
+    impact: 4
+    impact_reason: better targeting could raise meetings per founder hour; baseline unknown
+    label: inferred
+    claims: fg-c01, fg-c19
+    rival_explanations: founders already know the list; the role may mostly maintain tools
+    disproved_by: founder statement of current process or a hand list that already covers the market
+    adversarial_result: survives narrowed to the migration trigger
+  - id: P3
+    title: SAP's own suite and funded startups may compress the window for outside agent vendors
+    lens: competitors and substitutes
+    size: 5
+    size_reason: the whole market
+    impact: 4
+    impact_reason: could change positioning and win rate; no win or loss data
+    label: claimed
+    claims: fg-c14, fg-c15
+    rival_explanations: heavy customisation needs outside help; SAP may stay a partner
+    disproved_by: wins where SAP agents were also on the table
+    adversarial_result: survives narrowed to the overlap
+  - id: P4
+    title: The company may be hard to find and easy to confuse, with unrelated FlowGen and FlowLabs companies and preview hosts shown by search engines
+    lens: trust and proof
+    size: 3
+    size_reason: affects search and recruiting discovery, not enterprise outbound
+    impact: 3
+    impact_reason: small effect on inbound and candidate trust
+    label: observed for the collisions, inferred for the effect
+    claims: fg-c17
+    disproved_by: search console data showing normal discovery
+  - id: P5
+    title: Content output may be too thin to support inbound or event follow up
+    lens: missing growth loop
+    size: 3
+    size_reason: one channel
+    impact: 3
+    impact_reason: depends on how much pipeline comes from content, unknown
+    label: observed for one blog post, unknown for channels not opened
+    claims: fg-c13
+    disproved_by: active feeds on LinkedIn and X
+  - id: P6
+    title: Onsite San Francisco only hiring may narrow the candidate pool for a role that is mostly software and data work
+    lens: hiring signals
+    size: 2
+    size_reason: one role
+    impact: 3
+    impact_reason: slower fill
+    label: observed
+    claims: fg-c04
+    disproved_by: role filled quickly
+builds:
+  selected: P1 first, a departure from the order because P2 depends on private proof the assistant cannot see; P1 can be tested on public data
+  proposal:
+    what_it_is: a public data account signal tracker that lists large companies still on ECC, with announced S/4HANA migration plans, ERP job postings and SAP partner ecosystem mentions, scores them against the industries the company names, and drafts a one page account brief for a human to review
+    current_workflow: unknown
+    inputs_and_access: public job postings, press, SAP and partner announcements; no company data
+    what_is_hard: telling "on ECC and unmigrated" from public text; identity resolution between subsidiaries and parents
+    outputs: ranked account list and brief drafts in a spreadsheet or CRM import file
+    why_over_manual: a founder cannot read hundreds of postings weekly
+    decision_rule: score by industry match, size, ECC signal and recent migration or ERP hiring; thresholds set from data
+    failure_modes: stale signals, wrong company matches; caught by sampling twenty accounts by hand
+    success_measure: share of top fifty accounts judged correct by a human reviewer; baseline unknown
+    stop_condition: reviewer rejects most of the top fifty after tuning
+    learning_needed: SAP landscape basics, enrichment and entity matching, CRM import formats
+    access_levels: public proxies only; synthetic events labelled synthetic if used
+    tests:
+      commercial: needs company pipeline data, not available
+      policy: compare against a simple industry plus size rule on public accounts
+      technical: run, replay and log without errors
+    not_proved_by_a_pass: that the company needs it

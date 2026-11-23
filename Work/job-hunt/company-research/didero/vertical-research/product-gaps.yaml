@@ -1,0 +1,43 @@
+checked: "2026-11-14"
+note: "Gaps are candidate gaps only. No documentation, changelog or customer complaints were read, so none is verified as current."
+gaps:
+  - id: di-g01
+    gap: "No public price or packaging page"
+    actor: "Buyer comparing vendors, procurement lead"
+    workflow_step: "Evaluation and budgeting"
+    claims: [di-c12]
+    speaker: "Observation of company pages; range from Sacra (third party)"
+    evidence_strength: "moderate for the absence (two pages), weak for the range"
+    competing_explanation: "Sales led custom pricing is normal in this category; Tacto and Arkestro also show none"
+    current_feature_check: "Pricing page not found; not a feature gap against rivals"
+    next_test: "Search for pricing page and ask on demo (Rahul step)"
+  - id: di-g02
+    gap: "No independent customer proof or reviews found"
+    actor: "Buyer doing diligence"
+    workflow_step: "Trust and reference checking"
+    claims: [di-c11, di-c19]
+    speaker: "Company authored proof; absence from two searches"
+    evidence_strength: weak
+    competing_explanation: "Enterprise buyers rarely post reviews; young company"
+    current_feature_check: "Not applicable"
+    next_test: "Search G2 and Capterra category pages directly"
+  - id: di-g03
+    gap: "Source data quality may cause agent errors when writing back into systems"
+    actor: "Procurement operator, finance reviewer"
+    workflow_step: "Write back to enterprise resource planning system"
+    claims: [di-c18]
+    speaker: "Sacra, third party observer"
+    evidence_strength: "weak, risk statement not a measured failure"
+    competing_explanation: "Human review on complex steps and sandbox period are claimed"
+    current_feature_check: "Sandbox and human review claimed by sources, not verified in documentation"
+    next_test: "Read security and agentic systems pages and any documentation"
+  - id: di-g04
+    gap: "Inconsistent customer scale numbers"
+    actor: "Buyer, investor"
+    workflow_step: "Trust"
+    claims: [di-c10-conflict]
+    speaker: "Press and interview"
+    evidence_strength: "moderate, observed conflict in units"
+    competing_explanation: "Customers versus deployments"
+    current_feature_check: "Not applicable"
+    next_test: "Ask for definitions at interview"

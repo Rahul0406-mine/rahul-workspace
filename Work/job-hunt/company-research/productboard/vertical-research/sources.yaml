@@ -1,0 +1,74 @@
+checked: '2026-11-14'
+note: Read means the page text was fetched and read through a summarising reader; excerpt means only a search result summary was seen. Nothing here was independently reviewed.
+sources:
+- id: s-01
+  what: Gem hiring board application programming interface for productboard (22 listed jobs), saved in raw/gem-board-api-2026-11-14.json
+  url: https://api.gem.com/job_board/v0/productboard/job_posts/
+  access: read in full, queried 2026-11-14
+- id: s-02
+  what: Apply page for the GTM Engineer role
+  url: https://jobs.gem.com/productboard/am9icG9zdDrFg9_6wgyO86zOcY8VFSvy
+  access: page fetch returned only the title (renders by script); form questions come from the retained posting extraction in current-postings.jsonl dated 2026-11-03, not re-read live
+- id: s-03
+  what: Productboard home page
+  url: https://www.productboard.com
+  access: read 2026-11-14
+- id: s-04
+  what: Productboard pricing page
+  url: https://www.productboard.com/pricing/
+  access: read 2026-11-14
+- id: s-05
+  what: Productboard blog post "Introducing Spark, the agentic product system" dated 2026-06-22
+  url: https://www.productboard.com/blog/introducing-spark-agentic-product-system/
+  access: read 2026-11-14
+- id: s-06
+  what: Productboard blog front page (ten latest titles, no dates shown)
+  url: https://www.productboard.com/blog/
+  access: read 2026-11-14
+- id: s-07
+  what: Lupa.cz report on layoffs, 2026-04-16 (Czech, read through translation)
+  url: https://www.lupa.cz/aktuality/productboard-propousti-tretinu-zamestnancu-radeji-rez-nez-pomale-krvaceni-rika-palan-o-ai-modelu-firmy/
+  access: read 2026-11-14
+- id: s-08
+  what: Productboard Series D announcement (2022)
+  url: https://www.productboard.com/blog/series-d-announcement/
+  access: excerpt only (search result summary); figures 125 million dollars, valuation 1.725 billion, total 262 million
+- id: s-09
+  what: Czech news site cc.cz report of about 100 people laid off
+  url: https://cc.cz/cesky-startup-productboard-propousti-100-lidi-je-to-nejtezsi-rozhodnuti-kariery-rika-hubert-palan/
+  access: excerpt only
+- id: s-10
+  what: Glassdoor and Blind reviews, TrueUp page (April 2026 and earlier)
+  url: https://www.glassdoor.com/Reviews/Employee-Review-Company-RVW103736880.htm
+  access: excerpt only; anonymous, small sample
+- id: s-11
+  what: G2, Capterra, GetApp, Toolradar review and pricing summaries
+  url: https://www.g2.com/products/productboard/reviews
+  access: excerpt only
+- id: s-12
+  what: Rival comparison blogs (airfocus, cleverx, ones, figr, userjot)
+  url: https://airfocus.com/blog/productboard-alternatives
+  access: excerpt only; interested parties
+- id: s-13
+  what: Atlassian Team 26 announcements on Jira Product Discovery and agents (third party summaries)
+  url: https://diginomica.com/atlassian-team-26-new-tooling-product-teams-same-structural-pressures
+  access: excerpt only
+- id: s-14
+  what: Aha! and Linear release pages (Q2 2026 roundup, Product Intelligence changelog)
+  url: https://www.aha.io/blog/most-popular-new-aha-features-launched-in-q2-2026
+  access: excerpt only
+- id: s-15
+  what: Retained posting record for company key productboard
+  url: Work/job-hunt/job-postings/current-postings.jsonl
+  access: read in full, first seen 2026-11-03
+- id: s-16
+  what: Productboard careers page
+  url: https://www.productboard.com/careers/
+  access: returns status 200; content not read (loads by script)
+not_reached:
+- Application form live (script rendered)
+- Company and chief executive posts on LinkedIn and X
+- Full G2, Capterra, Glassdoor and Blind pages
+- Primary source for 2026 headcount and layoff size
+- Rival pricing pages
+- Any recorded customer count for Spark

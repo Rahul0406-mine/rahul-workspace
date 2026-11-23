@@ -1,0 +1,42 @@
+checked: '2026-11-13'
+gaps:
+- gap: Pricing is not public
+  actor: host evaluating vendors
+  step: evaluation
+  claims: bv-11 bv-12
+  evidence_strength: observed absence on pages read, one third party
+  competing_explanation: The company may share price in sales calls by design for a channel model
+  next_test: Read the live partner page and ask only if Rahul decides
+  current_feature_check: not checked against live documentation; no public documentation found
+- gap: No independent benchmark of detection or false positives
+  actor: host and its customers
+  step: trust
+  claims: bv-11
+  evidence_strength: third party, weak
+  competing_explanation: Benchmarks may exist behind sales or be ignored by hosts
+  next_test: Search for lab tests (two more routes)
+  current_feature_check: not checked against live documentation; no public documentation found
+- gap: Agent traffic management is announced, not shown
+  actor: host
+  step: new revenue
+  claims: bv-04 bv-09
+  evidence_strength: company claim
+  competing_explanation: Features may be in the partner dashboard, which is not public
+  next_test: Read partner login page description; not reachable
+  current_feature_check: not checked against live documentation; no public documentation found
+- gap: No named partner or customer proof
+  actor: buyer and job seeker
+  step: trust
+  claims: bv-22
+  evidence_strength: observed
+  competing_explanation: Hosts may not allow public naming
+  next_test: Search press for named hosts using GateKeeper
+  current_feature_check: not checked against live documentation; no public documentation found
+- gap: Blocking legitimate agents by mistake
+  actor: host's customers
+  step: classification
+  claims: bv-21 bv-10
+  evidence_strength: third party view
+  competing_explanation: Models and allow lists may already handle it
+  next_test: Needs partner data; unreachable
+  current_feature_check: not checked against live documentation; no public documentation found

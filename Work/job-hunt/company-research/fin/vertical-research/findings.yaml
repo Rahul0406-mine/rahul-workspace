@@ -1,0 +1,22 @@
+checked: '2026-11-19'
+findings:
+- id: fn-f01
+  finding: Identity resolved. Fin is Intercom renamed (May 2026) and now owned by Salesforce (completed 2026-09-10, price about 3.6 billion dollars per press). It is not a separate startup and not independent; it sits in Salesforce AI Labs under co-founder Eoghan McCabe. The job is posted on the old intercom Greenhouse board. Employing legal entity unknown.
+  label: observed for ownership, unknown for entity
+- id: fn-f01b
+  finding: The job description mixes Fin text with Salesforce brand text, so Salesforce hiring and compensation processes may apply later.
+- id: fn-f02
+  finding: The role builds internal sales and customer success AI tools (account research, call prep, renewal risk). It is a software and evaluation role in a Python, Snowflake, React stack, with a four year production bar. It is not a marketing automation job.
+  label: observed
+- id: fn-f03
+  finding: The posting is eight months old (first published 2026-03-26) and refreshed 2026-11-05, and there are neighbouring GTM roles in San Francisco. Open is confirmed, but how live the Dublin and London search is cannot be seen.
+  label: observed, inferred
+- id: fn-f04
+  finding: After the acquisition the company's own story is Fin as packaged agent for small and mid-market versus Salesforce Agentforce for enterprise. The GTM engineering team joins Fin product data, call data and CRM, so it probably also has to work with the Salesforce customer relationship system and data.
+  label: inferred
+- id: fn-f05
+  finding: Outcome pricing (0.99 dollars) is both the differentiator and the most repeated complaint in competitor blogs. Resolution counts are vendor defined.
+  label: claimed
+- id: fn-f06
+  finding: No pay, no visa terms, no remote. Hybrid three days. Fit for Rahul depends on relocation, a visa and the four year production software bar; none confirmed. Verdict for now is strong role content with uncertain access. Keep and research further only if relocation is possible.
+  label: inferred

@@ -1,0 +1,20 @@
+checked: '2026-11-19'
+claims:
+- {id: pb-c01, claim: The role is open and listed on the company board, published 2026-11-11, Remote-United States, full time, no pay shown, source: pb-s02, date: 2026-11-19, evidence: observed}
+- {id: pb-c02, claim: Partsbase is an aviation and aerospace parts marketplace and community, source: pb-s01, date: 2026-11-19, evidence: observed}
+- {id: pb-c03, claim: Partsbase says it serves 6k+ customers in 140+ countries (6,500 in the posting), source: pb-s01 and pb-s03, date: 2026-11-19, evidence: claimed}
+- {id: pb-c04, claim: Large airline and defense names appear as logos on the home page; how each uses Partsbase is not stated, source: pb-s01, date: 2026-11-19, evidence: observed for the logos, unknown for the use}
+- {id: pb-c05, claim: The company sells a 300 dollar one time aircraft on ground sourcing offer with 60 days of access, source: pb-s01, date: 2026-11-19, evidence: observed}
+- {id: pb-c06, claim: Partsbase and ILS are called the two largest listing services, at a premium price and with a commitment, source: pb-s05, date: 2026-11-19, evidence: claimed by a vendor blog}
+- {id: pb-c07, claim: Partsbase launched the transactional PartStore marketplace on the Oro platform in March 2023, source: pb-s04, date: 2023-03-10, evidence: claimed}
+- {id: pb-c08, claim: The posting names Clay, HubSpot, n8n, Claude, OpenAI, and asks for custom objects, scoring, attribution, integrations, and quality controls for artificial intelligence output, source: pb-s03, date: 2026-11-19, evidence: observed}
+- {id: pb-c09, claim: The posting states no years of experience and calls aviation background a plus, not a requirement, source: pb-s03, date: 2026-11-19, evidence: observed}
+- {id: pb-c10, claim: The posting says artificial intelligence fluency is tied to how performance is measured, source: pb-s03, date: 2026-11-19, evidence: observed}
+- {id: pb-c11, claim: The company publishes a weekly government procurement intelligence report from its own government data, ending in a book a demo form, with no named author and no newsletter option, source: pb-s07, date: 2026-11-19, evidence: observed}
+- {id: pb-c12, claim: Buyers need faster precise search, more part detail, and less request for quote back and forth; Partsbase says it now shows 18 data points per part, source: pb-s06, date: unknown, evidence: claimed}
+- {id: pb-c13, claim: The board has 16 open roles, including five account executive postings, a manager of customer acquisition, a customer success manager, a forward deployed engineer, an artificial intelligence design engineer and Malaysia based sales roles, source: pb-s02, date: 2026-11-19, evidence: observed}
+- {id: pb-c14, claim: A sales hiring push in September to November 2026 suggests the company is investing in new subscriber acquisition, source: pb-c13, date: 2026-11-19, evidence: inferred}
+- {id: pb-c15, claim: Headquarters Boca Raton, founded 1996, about 181 employees, source: pb-s08, date: undated, evidence: claimed, weak}
+- {id: pb-c16, claim: Ownership, funding and revenue are unknown, source: none found, date: 2026-11-19, evidence: unknown}
+- {id: pb-c17, claim: India eligibility and work authorization requirements are not stated; the company hires in Malaysia, source: pb-s02, date: 2026-11-19, evidence: unknown}
+- {id: pb-c18, claim: The company runs a trade show, PBExpo, with a 2027 edition promoted, source: pb-s01, date: 2026-11-19, evidence: observed}

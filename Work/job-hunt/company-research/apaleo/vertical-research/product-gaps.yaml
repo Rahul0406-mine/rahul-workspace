@@ -1,0 +1,28 @@
+checked: '2026-11-14'
+note: Gaps are hypotheses from public pages and one aggregator, not proven failures. Each lists a competing explanation and a next test.
+gaps:
+- id: ap-g01
+  gap: Reporting and group booking functions are reviewers' weakest areas (50 and 43 percent negative on one aggregator).
+  label: claimed by reviewers, 30 reviews, none in six months
+  competing_explanation: Reviews are old and the product may have improved; Mews has similar reporting complaints (64 percent negative).
+  next_test: Read the changelog and a second review site; compare date of the negative reviews.
+- id: ap-g02
+  gap: Small review base (30 verified versus about 971) and none in the last six months, while buyers shortlist from review sites.
+  label: observed on aggregator
+  competing_explanation: Larger hotel groups buy through demos and do not use review sites.
+  next_test: Check Capterra and Software Advice counts; ask how buyers find vendors.
+- id: ap-g03
+  gap: "Pricing is unclear: 8 euros per room per month and \"starting at 400 euros\" with no stated link; an aggregator lists 900 dollars."
+  label: observed
+  competing_explanation: Deliberate quote funnel to demos.
+  next_test: Ask a demo request what the real minimum is; read pricing page FAQ.
+- id: ap-g04
+  gap: Model Context Protocol growth is stated as a percentage only; hotel chains report 15 percent with a standard data access layer and 52 percent with no plan (company cited survey).
+  label: claimed
+  competing_explanation: Adoption is early and the percentage is true but small; this is normal for a new category.
+  next_test: Find absolute counts of active servers, or count Agent Hub listings.
+- id: ap-g05
+  gap: The open platform asks buyers to assemble a stack; the 2026 survey says integration is a barrier for 38 percent of respondents, so a message of openness may meet a perceived complexity cost.
+  label: inferred from company cited survey
+  competing_explanation: Apaleo's target buyer is the technical group that values openness.
+  next_test: Read customer stories for implementation time and partner dependence.

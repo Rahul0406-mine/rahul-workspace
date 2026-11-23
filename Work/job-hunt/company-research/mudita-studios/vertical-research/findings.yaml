@@ -1,0 +1,208 @@
+company: Mudita Studios
+written: '2026-11-12'
+status: Bounded local corrections after recorded second review; no new external retrieval or overall study
+  pass; validation pending.
+method_note: Forcing questions asked of the claims ledger. Every finding cites claim ids and states observed,
+  claimed, inferred or unknown. Most category evidence is the studio's own research, so counted as one origin.
+where_sources_agree:
+- finding: Founders and observers worry about equity and cap table damage from studios; the worry appears on
+    Hacker News, several Reddit threads and in GeekWire's own line. Mudita's research agrees the headline stake
+    claims are inflated.
+  claims:
+  - vr-ms-07
+  - vr-ms-12
+  - vr-ms-16
+  - vr-ms-17
+  - vr-ms-19
+  - vr-ms-20
+  note: vr-ms-07 is Mudita's own research, counted as one interested origin
+  status: partial; the Hacker News comments were read in full (observed, handles anonymous, interest unknown);
+    the Reddit posts (vr-ms-17, 19, 20) are search snippets only and all three are unverified; vr-ms-17 and
+    20 after a failed retry, vr-ms-19 from a snippet with no retry logged; the GeekWire line (vr-ms-12) was
+    read. Repeated, not tested; Reddit and Hacker News posters are anonymous and their interest is unknown
+- finding: The category is contracting and consolidating. Source is Mudita's own report, so this is one origin.
+  claims:
+  - vr-ms-02
+  - vr-ms-03
+  - vr-ms-04
+  - vr-ms-05
+  status: claimed by an interested publisher
+- finding: Studios publish few outcomes. Mudita's table says so for other AI native studios, and Mudita's own
+    kill log is empty.
+  claims:
+  - vr-ms-11
+  - vr-ms-25
+  status: observed (kill log), claimed (table)
+where_everyone_is_blind:
+- blind_spot: Nobody independent names Mudita Studios, so there is no outside view of whether its companies
+    got customers.
+  claims:
+  - vr-ms-01
+  - vr-ms-27
+  status: unknown
+- blind_spot: First customer distribution is not discussed as the pain; the talk is about equity, control and
+    real support after launch.
+  claims:
+  - vr-ms-16
+  - vr-ms-17
+  - vr-ms-18
+  - vr-ms-20
+  status: inferred from absence
+- blind_spot: Mudita's studio count (four listed, up to ten a year planned in 2023) and GeekWire's earlier
+    names (Official AI, Stellis AI) do not reconcile.
+  claims:
+  - vr-ms-12
+  - vr-ms-13
+  status: unknown
+- blind_spot: GeekWire (2024) says Stephen Konig runs the studio and that Mudita axes 95 percent of ideas;
+    the team page lists only Kayan Mishra and the home page says 99 percent. Nobody explains either difference.
+  claims:
+  - vr-ms-28
+  - vr-ms-12
+  - vr-ms-25
+  - vr-ms-26
+  status: unknown (possible change of leadership or of rule between 2024 and now; not established)
+industry_beliefs:
+- belief: Studios outperform other startup routes.
+  falsifier: Independent deal level data shows studio companies exit no more often than seed venture capital
+    companies.
+  evidence_against:
+  - vr-ms-06
+  evidence_against_part: vr-ms-08, the pre seed venture capital comparison (24 versus 38 percent exits)
+  evidence_for: []
+  evidence_for_part: vr-ms-08, only the studios versus accelerators comparison (24 versus 14 percent)
+  status: contested; studios beat accelerators (24 versus 14 percent) but trail pre seed venture capital (38
+    percent); small sample
+- belief: The studio takes about a third of equity.
+  falsifier: Realised deals show a lower median.
+  evidence_against:
+  - vr-ms-07
+  evidence_for: []
+  note: The comment in vr-ms-16 concerns rebranded agencies demanding upwards of 40 percent; it supports concern
+    about equity, not a one-third category norm.
+  status: contested; median 17 percent in one dataset
+- belief: Hybrid (studio plus fund) is safer than pure play.
+  falsifier: Survivor bias explains the gap, since a studio that adds a fund is relabelled hybrid.
+  evidence_against:
+  - vr-ms-05
+  evidence_against_part: vr-ms-05, hybrids rise through attrition and added revenue lines, not choice, so the
+    gap may be survivor bias
+  evidence_for:
+  - vr-ms-03
+  evidence_for_part: vr-ms-03, the closure rates only (17.3 percent pure play against 8.4 percent hybrid)
+  status: cause unknown; the publisher itself flags it
+- belief: AI tooling lets a studio launch many more companies.
+  falsifier: Cost per minimum viable product barely moves and the limit is founder recruiting and partner attention.
+  evidence_against:
+  - vr-ms-10
+  evidence_for: []
+  note: 'vr-ms-11 removed from evidence_for: it says other AI native studios publish few outcomes, which says
+    nothing about launching more companies'
+  status: contested; the studio's own model says 6 to 24 percent savings
+unbuilt_or_weakly_served_pains:
+- pain: Post launch support per company (real hands, not a playbook) and clear terms before signing.
+  claims:
+  - vr-ms-18
+  - vr-ms-17
+  - vr-ms-21
+  status: claimed by anonymous prospective founders
+- pain: Proof of results, such as a published kill log, outcome data and equity terms.
+  claims:
+  - vr-ms-07
+  - vr-ms-11
+  - vr-ms-25
+  status: observed gap in published material
+what_winners_know_that_customers_dont_say:
+- hypothesis: Surviving studios gain from the fund and corporate services, not from building companies; Mudita
+    sits in that hybrid shape and writes research that favours its own shape.
+  claims:
+  - vr-ms-03
+  - vr-ms-05
+  - vr-ms-14
+  status: inferred, hypothesis only
+adversarial_test:
+  method: Skeptical investor argues against the thesis and against one candidate solution. Three rounds, assistant
+    alone, no reviewer yet. No problem has been selected from a problem inventory; the thesis below is the
+    earlier study's shared first customer system idea, and the candidate solution is a stand in so the solution
+    round can be run.
+  problem_selected: none yet (a problem needs one named company, its buyer and funnel data)
+  rounds:
+  - round: 1
+    target: problem thesis (a shared first customer system across the studio's ventures)
+    case_against: A studio with four companies in a market where studios are closing has an equity, support
+      and funding problem, not a distribution problem. A go to market system across unrelated legal, finance,
+      health and accessibility companies has no shared buyer.
+    evidence_against:
+    - vr-ms-02
+    - vr-ms-03
+    - vr-ms-13
+    - vr-ms-17
+    evidence_for:
+    - vr-ms-14
+    - vr-ms-26
+    evidence_for_note: 'The studio offers idea submission, corporate innovation and part time entrepreneurs
+      in one funnel (vr-ms-14), and has one named studio employee (vr-ms-26), so a shared small team could
+      plausibly serve several ventures. Weak: neither shows shared buyers.'
+    result: Holds. Category pain is not distribution. The studio wide thesis is not supported; narrow it to
+      one named company.
+    changed: thesis narrowed from the studio to one company
+  - round: 2
+    target: problem thesis narrowed to one company
+    case_against: Even for one company, the studio publishes no results, its kill log is empty, public reach
+      is tiny and there is one named studio employee. The company may lack demand evidence rather than a system.
+    evidence_against:
+    - vr-ms-25
+    - vr-ms-26
+    - vr-ms-27
+    - vr-ms-01
+    evidence_for:
+    - vr-ms-15
+    - vr-ms-27
+    evidence_for_note: Thin public reach (about 3 thousand monthly visits, 24 YouTube subscribers) is consistent
+      with a distribution gap, but the studio may simply not prioritise public channels. Interested or estimated
+      sources.
+    result: Holds in part. Tiny reach could mean a distribution gap, or that the studio does not prioritise
+      public channels. Needs a named company and its real funnel.
+    changed: nothing dropped; named company and funnel data made a precondition
+  - round: 3
+    target: candidate solution (a single company funnel and proof page, built after one company and its buyer
+      are named)
+    case_against: Do nothing is cheaper because there is no demand evidence for the company (vr-ms-25, vr-ms-27
+      and the empty kill log show no published results to build a proof page from). A manual fix (the existing
+      team posting results and terms on the current site and LinkedIn) does the same job with no build. A proof
+      page for a studio with nothing published has nothing to prove, and the category complaint is equity and
+      post launch support, not a missing funnel.
+    evidence_against:
+    - vr-ms-25
+    - vr-ms-26
+    - vr-ms-17
+    - vr-ms-18
+    evidence_for:
+    - vr-ms-21
+    - vr-ms-07
+    - vr-ms-11
+    evidence_for_note: Anonymous posts and Mudita's own research say founders want proof, terms and outcomes
+      before signing (vr-ms-21 red flags, vr-ms-07 terms rarely published, vr-ms-11 few outcomes published),
+      so a proof page answers a real worry. Anonymous and interested sources; no buyer test.
+    result: Holds in part. Do nothing and the manual fix both beat a build today; a proof page is only worth
+      testing after the studio publishes real outcomes and the named company has paying or waitlisted demand.
+      It stays a proposal, not a recommendation.
+    changed: solution stays proposed and unselected; smallest useful scope is a manual proof page draft for
+      one company, after it is named
+  outcome: Narrow, do not drop. No problem is selected. Work only on one portfolio company with a named buyer
+    and funnel data; shared cross venture scoring is unsupported. Nothing here tests the role's actual duties.
+limits:
+- Reports 01, 03, 05, 06, 07 and 09 unread; Reddit threads 1apmnrj and 1sus83n fetch failed this pass; threads
+  1t4u5wh, 16otl55 and 1tpscsi also fetch failed on retry, so vr-ms-17, 18, 20 and 22 stay unverified; vr-ms-19
+  is also unverified from a snippet with no retry logged; Crain's and other predecessor pages not reopened.
+- X shows live search only; no video watched; Glassdoor has no page.
+- Almost all category statistics come from the studio's own research.
+next:
+- Ask Rahul whether to read reports 01, 03, 06 and 07 and reopen the two Reddit threads in Chrome.
+closure_update:
+  checked_at: '2026-11-12'
+  summary: Report 03 unpublished. Validation report is an assumption-based model, not Miles validation. Additional
+    partial reports expose selection and disclosure limits.
+  reading_copy: Work/job-hunt/master_docs/mudita-studios.md
+  limits: Public retrieval and bounded analysis only; no buyer interviews, private operating data, production
+    test or whole-study approval.

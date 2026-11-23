@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+purpose: "Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point."
+tests:
+- conclusion: "The company is jazz.security"
+  attack: "Several companies are named Jazz and the Comeet slug could belong to another one"
+  result: "The Comeet record lists website jazz.security and the posting text is about an endpoint DLP product with Melody; both match the homepage. No contradicting evidence."
+  status: holds
+- conclusion: "The role is open"
+  attack: "The hiring system may keep stale records, and the public page showed no open positions"
+  result: "The blank page is an unrendered template (placeholders visible). The API returned the position with an update time of 2026-11-18. The application form was not opened, so a hidden closure is not excluded."
+  status: holds, caveat
+- conclusion: "The role is not really an AI GTM Engineer role"
+  attack: "The aggregator may have the true title and the employer page may have been rewritten; the role works with the Head of AI GTM and Sales, Marketing and Customer Success"
+  result: "Description is internal AI automation across every department, measured by business impact such as shortening service level processes. No outbound, enrichment, pipeline or sales tool is named. But it starts in Field, Customer Success and Product and reports into AI GTM, so a go to market reading is defensible. Left as a judgment: adjacent, not a core GTM Engineer role."
+  status: partly holds, judgment
+- conclusion: "Hebrew is a hard requirement"
+  attack: "Requirements lists often include soft preferences"
+  result: "The line says excellent Hebrew and English, written and spoken, with no preferred or plus wording, while the founder experience line says strong plus. So Hebrew is written as required."
+  status: holds
+- conclusion: "Go to market is being built rapidly"
+  attack: "Seven open sales and field roles may be ordinary replacement hiring, not expansion"
+  result: "All VP level sales, revenue operations and marketing leaders were appointed July 2026 and the funding use statement lists go to market expansion; replacement hiring does not explain that. Headcount is unknown."
+  status: holds
+- conclusion: "Funding is 61 million dollars"
+  attack: "Press can repeat the company release"
+  result: "Several outlets report 61 million with the same investors; all likely derive from one release. The seed and Series A split varies between sources."
+  status: holds for total, split unverified
+- conclusion: "This is a good place to work"
+  attack: "Company supplied claims (Gartner, accelerator, customers) and a 'unlimited tokens' perk are marketing"
+  result: "Nothing independent was read on culture or pay. Not concluded."
+  status: unresolved

@@ -1,0 +1,26 @@
+checked: '2026-11-19'
+findings:
+- id: f-01
+  finding: "Marqeta's revenue base is heavily tied to one customer, and that customer is moving some card issuance elsewhere, so growth is slowing and new customer wins must fill the gap."
+  support: "mq-c05, mq-c07, mq-c08"
+  label: "observed concentration; the shift is third party reported; the effect on hiring is inferred"
+- id: f-02
+  finding: "The company is steering toward enterprise buyers, credit and Europe, which needs account-by-account targeting rather than broad lead capture."
+  support: "mq-c12, mq-c04, annual report acquisitions"
+  label: "claimed by management; inferred need"
+- id: f-03
+  finding: "The posting is a systems build role: Clay as an orchestration layer across seven or more tools, signals, ABM and ad platforms, inside Marketing Operations. It is a defined Clay-centred job, not a first outbound hire."
+  support: "mq-c14, posting-snapshot"
+  label: "observed request"
+- id: f-04
+  finding: "Public content is product and industry news, with no visible demand generation or sales-enablement voice on the blog front page."
+  support: "mq-c13"
+  label: "observed, thin sample"
+- id: f-05
+  finding: "Other open roles (Director, GTM Operations; Senior Director, Sales) suggest the go-to-market team is being rebuilt or extended."
+  support: "mq-c15"
+  label: "inferred from a partly read board"
+- id: f-06
+  finding: "Pay inside the accepted band; 4+ years required; remote only in the United States."
+  support: "mq-c02, mq-c03"
+  label: observed

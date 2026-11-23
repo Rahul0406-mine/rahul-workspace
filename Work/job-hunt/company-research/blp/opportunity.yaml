@@ -1,0 +1,51 @@
+company: BLP Digital AG
+checked: '2026-11-14'
+role:
+  title: GTM Engineer
+  department: Operations
+  team: Operations (revenue operations)
+  reports_to: Revenue Operations Lead (the posting also says Head of Revenue Operations); partners with the Vice President Business Development and the Vice President Sales
+  posting_id: fa2ab058-e9b1-436e-ad2f-1d9b46a7b5ef
+  apply_url: https://jobs.ashbyhq.com/blp-digital/fa2ab058-e9b1-436e-ad2f-1d9b46a7b5ef/application
+  posting_url: https://jobs.ashbyhq.com/blp-digital/fa2ab058-e9b1-436e-ad2f-1d9b46a7b5ef
+  title_class: core title (GTM Engineer); not marked founding or intern
+  employment_type: FullTime
+status_now:
+  open: true
+  evidence: Ashby board application programming interface for board blp-digital queried 2026-11-14 22:31; lists the posting with isListed true, published 2026-11-04T12:00:30Z. The board lists 50 open roles in total.
+  label: observed
+  apply_page: the application page renders by script; a page fetch returned only the title "GTM Engineer @ BLP", so the form fields were not read. The raw board data is saved in raw/ashby-board.json.
+workplace:
+  ashby_workplace_type: Hybrid
+  ashby_is_remote_field: true (conflicts with Hybrid; the field is true on most hybrid roles on this board, so it is probably a board default; treat as unresolved)
+  primary_location: Munich, Bavaria, Germany
+  secondary_location: Cologne
+  posting_text: no remote policy sentence found in the posting text; the earlier record tags it hybrid from the board
+  verdict: hybrid in Munich or Cologne per the board; days in office per week unknown
+  label: observed for the board fields; unknown for remote eligibility from India
+pay:
+  base: not stated; the board compensation fields are empty
+  equity: not stated
+  label: observed (absence in one source, the board; not searched elsewhere)
+requirements_quoted:
+- '1+ year as a GTM Engineer or in RevOps at a B2B SaaS company, building workflows reps use every day.'
+- 'Hands-on tool experience with any of HubSpot, Clay or ZoomInfo, and a good understanding of how a GTM tech stack fits together.'
+- 'Hands-on coding experience (e.g., Python, JavaScript, SQL) and working with Git.'
+- 'Comfort with APIs and webhooks, and daily use of LLMs.'
+- 'Fluent German and English, spoken and written.'
+nice_to_have_quoted:
+- 'Strong admin-level CRM experience, ideally in HubSpot.'
+- 'Exposure to ERP, purchase-to-pay or finance processes.'
+responsibilities_quoted:
+- 'You grow into the owner of HubSpot and the tools connected to it: Clay, ZoomInfo, Lemlist, Claude and n8n.'
+- 'You sit with SDRs and AEs, see where time goes and where deals stall, and identify the next automation or AI initiative.'
+- 'You own the quality of our revenue data end-to-end.'
+- 'You turn the operational data in our GTM stack (pipeline, signals, activity) into commercial insights.'
+tools_named: HubSpot, Clay, ZoomInfo, Lemlist, Claude, n8n, Python, JavaScript, SQL, Git
+fit_flags:
+  german_language: fluent German is a stated requirement; Rahul's German level is not recorded here (unknown to this study); a hard gate to check with Rahul
+  experience: 1 plus year asked; Rahul has no prior GTM role; a gap to state, not a rejection
+  location: Germany hybrid; location never rejects a role; visa sponsorship and India eligibility not stated in the posting (unknown)
+  seniority_signal: the posting says "you help build the RevOps team", which suggests an early hire in a new team, but the board shows a hiring wave, so this is not a founding role (inferred)
+  founding_role_claim: the earlier note calling this the closest thing to a founding role rested on the wrong company; BLP Digital has about 150 employees (blp-05)
+other_open_roles_of_interest: AI Automation Specialist (Munich, Cologne; published 2026-11-10), GTM Talent Acquisition Partner, Enterprise sales development representatives in Cologne, Boston and London, Field Marketing Managers (DACH, US). Source is raw/ashby-board.json.

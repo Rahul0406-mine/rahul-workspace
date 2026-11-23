@@ -1,0 +1,2 @@
+Source: https://sellent.be/over-ons fetched 2026-11-19 (fetch tool summary).
+Mission: make sales organisations future-proof through structured lead management, smart campaigns, consistent follow-up. Founded 2022. Part of the Cronos group (described as Belgium's largest IT group, over 7,000 employees). Lists 11 sales experts (adds Hatim Dahrouch and Arseny Avetisov to the home page names). Founder not named.

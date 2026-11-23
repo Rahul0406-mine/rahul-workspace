@@ -1,0 +1,25 @@
+company: Carbonfact
+checked: '2026-11-14'
+identity:
+  verified_from_own_site: true
+  site: https://www.carbonfact.com
+  self_description: 'Environmental intelligence platform, built for apparel and footwear brands, and their suppliers (homepage, observed 2026-11-14)'
+  vertical: carbon accounting and product life cycle assessment for fashion, apparel and footwear (confirmed, not assumed)
+  footer_entity: 'Kanso, Inc. (homepage footer, observed; relation to the Carbonfact name not explained)'
+  founded: 2021 (careers page and funding announcement, claimed)
+  headquarters: Paris, France (job board record and funding announcement dateline, observed)
+  accelerator: Y Combinator 2021 batch (funding announcement, claimed)
+  ceo_named_2024: Marc Laurent (funding announcement April 2024; not rechecked for 2026)
+  head_of_marketing: Lidia Luttin (blog author and posting screening contact named Lidia, Marketing Director; title differs between sources)
+  head_of_people: Cheng Li (closed posting page, observed)
+size:
+  coworkers: about 40 (careers page, claimed)
+  customers: '300+ brands and suppliers (homepage claim); 150+ in April 2024 (funding announcement)'
+  scale_claims: '2 million life cycle assessments run daily; 150,000+ emission factors; primary data from 7,000+ factories; 50+ integrations (homepage, claimed)'
+funding:
+  series_a: 15 million US dollars, 2024-04-30, led by Alven, Headline joined, Y Combinator follow-on (company announcement, observed)
+  total: 'about 17.1 million over four rounds (Dealroom via search), other directories 17.9 and 19.13 million; totals conflict'
+products: carbon accounting, product life cycle assessment, reporting (10+ frameworks), data management with AI ingestion, decarbonization, digital product passport, French Eco-Score, science-based targets, hard goods life cycle assessments
+named_customers: On, La Sportiva, A.P.C., The North Face (VF), Burton, Allbirds, Happy Socks, GANNI, Marc O'Polo, Carhartt, Petit Bateau, Armedangels
+pricing: not stated on homepage; pricing page not read
+location_of_work: Paris roles listed as Hybrid on the careers board

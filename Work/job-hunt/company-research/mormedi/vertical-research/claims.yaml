@@ -1,0 +1,66 @@
+checked: '2026-11-19'
+claims:
+- id: mm-c01
+  claim: Mormedi is a Madrid based strategic design and innovation consultancy
+  evidence: observed
+  source: s-02, s-03
+- id: mm-c02
+  claim: The GTM Engineer role is a three month paid internship in Madrid
+  evidence: observed, "What we offer" in the posting
+  source: s-01, s-09
+- id: mm-c03
+  claim: The role is open now
+  evidence: observed that the page shows an apply button and no closed notice on 2026-11-19; closure not excluded
+  source: s-01
+- id: mm-c04
+  claim: Applicants need a convenio de practicas and a valid work permit for Spain or Europe
+  evidence: observed
+  source: s-01
+- id: mm-c05
+  claim: No salary is stated
+  evidence: observed
+  source: s-01
+- id: mm-c06
+  claim: Founded 1997 or 1998 by Jaime Moreno
+  evidence: conflict between about page (1997) and Wikipedia (1998)
+  source: s-03, s-06
+- id: mm-c07
+  claim: 200 projects, 20+ countries, 28 awards
+  evidence: claimed, company
+  source: s-02
+- id: mm-c08
+  claim: Headcount is about 25
+  evidence: claimed by an older, undated Wikipedia article; current size unknown
+  source: s-06
+- id: mm-c09
+  claim: The company has a small commercial team (the role helps it operate "at the scale of a much larger one")
+  evidence: claimed, posting; about page lists several people in business roles
+  source: s-01, s-03
+- id: mm-c10
+  claim: Mormedi added AI and digital advisers in 2026 (Angel Barbero, 2026-09-24; Joaquin Marquez named in an article sidebar)
+  evidence: observed
+  source: s-04, s-05
+- id: mm-c11
+  claim: The company already uses a CRM (Copper or similar), Apollo and LinkedIn Sales Navigator
+  evidence: inferred from the posting asking to connect and maintain them; "or similar" wording means the actual CRM is not confirmed
+  source: s-01
+- id: mm-c12
+  claim: Mormedi publishes AI thought leadership about customer experience
+  evidence: observed
+  source: s-04, s-05
+- id: mm-c13
+  claim: The company holds or targets ISO 9001 and ISO 14001 certification
+  evidence: inferred from the posting duty to document processes under those standards; no certificate page read
+  source: s-01
+- id: mm-c14
+  claim: Mormedi receives public export support (ICEX Next, EU FEDER co financing)
+  evidence: claimed, company home page
+  source: s-02
+- id: mm-c15
+  claim: Mormedi has a tender or public bidding workload (a director of bidding and planning exists; the role automates tender monitoring)
+  evidence: inferred from the about page title and the posting
+  source: s-01, s-03
+- id: mm-c16
+  claim: India eligibility is unknown
+  evidence: unknown, no source
+  source: s-01

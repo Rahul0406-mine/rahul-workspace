@@ -1,0 +1,37 @@
+findings:
+  - id: ie-f01
+    finding: "The company is not a software or sales tool vendor. It sells enterprise project controls to builders and asset owners, so GTM engineering here means account based, long cycle enterprise selling with a small named market."
+    evidence: "observed and inferred"
+    source: "s-02, s-01"
+  - id: ie-f02
+    finding: "The posting describes inherited work: maintain systems behind speed-to-lead, grow existing agents, evolve existing account intelligence models. A function exists in part; the posting also says InEight is building the function."
+    evidence: "claimed, posting"
+    source: s-01
+  - id: ie-f03
+    finding: "The requirements are heavy: five years plus one year of production agents plus hands-on Clay. 74 applicants in about five days."
+    evidence: "observed"
+    source: s-01
+  - id: ie-f04
+    finding: "The stack is Salesforce centred with Apollo, Momentum, Sales Navigator, Clay, Qualified. Data consistency into Salesforce is an explicit duty."
+    evidence: "claimed, posting"
+    source: s-01
+  - id: ie-f05
+    finding: "The posting asks for evaluations, human review, logging and rollback for rep and customer facing agents. This is a stated, specific need, rare in other postings."
+    evidence: "claimed, posting"
+    source: s-01
+  - id: ie-f06
+    finding: "Public content is press releases only: customer wins and awards, no blog, no dates on the news page. Thought leadership on the news page is absent."
+    evidence: "observed"
+    source: s-05
+  - id: ie-f07
+    finding: "The AI product story (InEight Intelligence) is announced as phased plans; the company needs trust in its own AI claims, which the same posting mirrors with evaluation and rollback."
+    evidence: "claimed and inferred"
+    source: "s-04, s-01"
+  - id: ie-f08
+    finding: "Competitors are large and well known (Procore, Autodesk, Oracle, Trimble). InEight owns a captive anchor customer through Kiewit."
+    evidence: "observed and claimed"
+    source: "s-06, s-07"
+  - id: ie-f09
+    finding: "India eligibility is not stated; the remote list names Sri Lanka but not India. Contractor or employer of record handling is unknown."
+    evidence: "unknown"
+    source: s-01

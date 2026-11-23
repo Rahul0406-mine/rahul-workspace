@@ -1,0 +1,40 @@
+company: Shade Inc (brand Shade, domain shade.inc)
+checked: '2026-11-14'
+identity_check:
+  result: confirmed from the company's own site and board
+  evidence:
+    - The posting's apply board is jobs.ashbyhq.com/shade-inc and the board lists a Shade site link; the company site shade.inc footer reads "SHADE INC. 734 BROADWAY, FLOOR 4, NEW YORK, NEW YORK 10003" (observed, 2026-11-14).
+    - The posting text describes a company that "built out the combined tech of FrameIO and LucidLink", which matches the shade.inc product (cloud network attached storage with streaming, artificial intelligence search, review and approval).
+    - Funding press (TechCrunch 2026-04-22, Shade blog 2026-04-21) names Shade, New York, with the same investors the posting lists (Khosla Ventures, General Catalyst, SignalFire, Contrary, Bling Capital).
+  other_companies_with_the_name: not searched in depth; the search results seen were all about this company. Other firms called Shade exist (for example a design tool and a shade-sail maker) but none matches the apply board, address or investors.
+  confidence: high
+what_it_does: Cloud storage that video and creative teams edit from directly (mounts like a local drive, streams files into editing software), with artificial intelligence search and tagging, review and approval, and client delivery in one product.
+vertical: 'Software for media and creative production (video post-production, agencies, sports teams, brands). Category names used by sources: media asset management, cloud network attached storage, intelligent file system.'
+founders:
+  - Brandon Fan, chief executive and co-founder (TechCrunch, AlleyWatch)
+  - Emerson Dove, chief technology officer and co-founder (TechCrunch, AlleyWatch)
+founded:
+  value: 2024 per the founders (AlleyWatch quote "we started Shade in 2024", TechCrunch states 2024)
+  conflict: TechCrunch also says "nearly four-year-old"; CMSWire says 2022; Slashdot listing says 2022. Recorded as a conflict, not resolved.
+headquarters: New York City, East Village office at 734 Broadway (observed site footer; AlleyWatch)
+funding:
+  total_claimed: about 20 million dollars (company blog, TechCrunch)
+  latest_round: 14 million dollars announced 2026-04-21 to 2026-04-22, closed in March 2026, led by Khosla Ventures, Construct Capital and Bling Capital; existing investors General Catalyst, SignalFire, Contrary; Keith Rabois joins the board
+  round_label: Series A in some aggregators only; the company blog and TechCrunch do not name the round. Unconfirmed.
+  earlier: about 1.8 million dollars angel and 4.2 million dollar seed in January 2024 per one search summary (snippet only); an October 2025 repost says 5 million dollars raised from General Catalyst and SignalFire.
+headcount: not found. Not disclosed in press. Seven open roles on the Ashby board on 2026-11-14.
+revenue:
+  public_figure: none found. The posting claims 150 percent quarter over quarter growth and 120 percent net revenue retention (company claim, undated).
+  one_secondary_claim: October 2025 repost says 94 customers and a projected 10 million dollars revenue next year (snippet only, weak).
+customers_claimed:
+  - 'Posting: Meta, The New York Times, Gruns, HelloFresh, Clay'
+  - 'CMSWire summary (snippet): Webflow, Salesforce, HelloFresh'
+  - 'Case studies page: Giard and Co, The James Agency, FieldWrk, Forager, Columbia University, Spellman Performance, Sky Elements'
+  - Lennar (search summary of a Shade case study)
+customers_claimed_label: company claims; logos are not paying customers confirmed
+pricing:
+  growth_plan: 29.75 dollars per seat per month billed annually (35 monthly on the comparison page), up to 15 seats, 150 guests, 500 GB active storage per seat
+  enterprise: custom, unlimited seats, 1 TB per seat, single sign-on, audit logging, account manager
+  conflict: TechCrunch April 2026 said 20 dollars per seat per month; site in November 2026 says 29.75. Different dates, not necessarily a contradiction.
+sales_motion: self-serve free trial for small teams plus sales-led enterprise (AlleyWatch, pricing page)
+contact_rule: not stated in the posting; no outreach drafted

@@ -1,0 +1,30 @@
+checked: "2026-11-19"
+note: "All entries come from search summaries or aggregator pages, none read in full; funding figures conflict between aggregators and are not verified."
+competitors:
+- name: Dexterity
+  offer: "Mech robot for truck loading, unloading, palletizing and depalletizing"
+  position: "well funded; 95 million raise reported March 2025, valuation 1.65 billion per The Robot Report summary"
+- name: Pickle Robot
+  offer: "Truck unloading robots"
+  position: "50 million Series B November 2024; totals 103 to 155 million depending on aggregator"
+- name: Mujin
+  offer: "Palletizing, depalletizing, bin picking, truck unloading software and robots"
+  position: "85 million Series C; another item says 104 million recently; not verified"
+- name: "Boston Dynamics (Stretch)"
+  offer: "Mobile case handling robot for truck unloading and palletizing"
+  position: "backed by a large parent; funding not applicable; no data returned"
+- name: "Plus One Robotics"
+  offer: "Vision and human in the loop supervision for picking robots"
+  position: "no data returned in the search"
+- name: Symbotic
+  offer: "Warehouse automation systems at large retailers"
+  position: "public company; infrastructure heavy; no data returned"
+- name: "Traditional robotic palletizer vendors (fixed cell cobot palletizers)"
+  offer: "Cobot palletizing cells sold as capital equipment"
+  position: "the incumbent alternative for factories; named generically, no vendor read"
+- name: "Other hourly or service model robot firms (for example Formic)"
+  offer: "Robots as a service for factories"
+  position: "Formic named as 50 million funding news in The Next Web article; model similarity inferred, not read"
+- name: "Humanoid and general purpose robot firms"
+  offer: "General robots targeting warehouse tasks"
+  position: "adjacent threat to Sonny; no vendor read"

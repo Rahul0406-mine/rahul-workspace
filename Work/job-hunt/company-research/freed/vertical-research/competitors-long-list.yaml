@@ -1,0 +1,36 @@
+# Long list of alternatives to Freed. route: buyer_job | rival_page | review_site | free_bundle | practitioner. state: opened = own page read; snippet = third party text only.
+scribes:
+- {name: Heidi Health, kind: self-serve scribe, price: "free plan; Clinician 150 monthly or 110 yearly (third party)", route: review_site, state: "partial: own pricing table", claims: fr-16}
+- {name: Twofold Health, kind: self-serve scribe, price: "49 yearly Personal, 7 days free", route: rival_page, state: opened, claims: fr-17}
+- {name: Doximity Scribe, kind: free bundled, price: free to verified clinicians, route: free_bundle, state: "snippet only (sign-in wall)", claims: fr-13}
+- {name: OpenEvidence Visits, kind: free bundled, price: free, advertising funded, route: free_bundle, state: snippet only, claims: fr-14}
+- {name: athenaAmbient, kind: record-system bundled, price: "no extra subscription (athenahealth, third party)", route: free_bundle, state: snippet only, claims: fr-14}
+- {name: Epic AI Charting, kind: record-system bundled, price: on Epic terms, route: free_bundle, state: snippet only}
+- {name: Oracle Health Clinical AI Agent, kind: record-system bundled, price: on Oracle terms, route: free_bundle, state: snippet only}
+- {name: Abridge, kind: enterprise scribe, price: enterprise contract, route: buyer_job, state: snippet only}
+- {name: Microsoft Dragon Copilot, kind: enterprise scribe, price: "1,512 a month per user quoted by one blog", route: buyer_job, state: snippet only}
+- {name: Suki, kind: voice plus scribe, price: "299 to 399 a month (third party)", route: buyer_job, state: snippet only}
+- {name: DeepScribe, kind: specialty scribe with human review, price: "from 300 a month (third party)", route: review_site, state: snippet only}
+- {name: Ambience Healthcare, kind: enterprise scribe and coding, price: custom, route: buyer_job, state: snippet only}
+- {name: Nabla, kind: scribe, price: "moved to demo and enterprise sales in 2026 (rival page)", route: review_site, state: snippet only}
+- {name: Sunoh.ai, kind: scribe for one record system, price: "from 149 per user a month (promo)", route: review_site, state: snippet only}
+- {name: Tandem Health, kind: scribe, price: "free; Pro 125 euros yearly", route: review_site, state: snippet only}
+- {name: DeepCura, kind: scribe plus receptionist plus billing agents, price: "129 a month", route: rival_page, state: snippet only}
+- {name: Mentalyc, kind: therapy scribe, price: "19.99 to 119.99 a month", route: practitioner, state: snippet only}
+- {name: Upheal, kind: therapy scribe, price: "1 per session capped at 69 a month", route: practitioner, state: snippet only}
+- {name: Autonotes, kind: low-cost scribe, price: "14 a month economy tier", route: review_site, state: snippet only}
+- {name: S10.ai, kind: scribe, price: contact sales, route: review_site, state: snippet only}
+- {name: Augmedix (Commure), kind: scribe plus human, price: custom, route: review_site, state: snippet only}
+- {name: Doing nothing or typing notes by hand, kind: manual, price: "clinician time (about 19 hours a week on paperwork, company cited)", route: buyer_job, state: n/a}
+front_desk:
+- {name: Smith.ai, price: "free 25 calls then 3 each; Pro 150", note: "not HIPAA compliant per its own medical page (third party)", state: snippet only}
+- {name: Dialzara, price: "from 29 a month", state: snippet only}
+- {name: Goodcall, price: "79 for 100 callers", state: snippet only}
+- {name: Hello Patient, price: contact sales, state: snippet only}
+- {name: Assort Health, price: contact sales, state: snippet only}
+- {name: Sully.ai, price: unknown, state: snippet only}
+- {name: Klinic, price: unknown, state: snippet only}
+- {name: Weave, price: unknown, note: "phone and text platform, not autonomous", state: snippet only}
+- {name: Luma Health, price: unknown, state: snippet only}
+- {name: Human virtual reception (Portiva, Ruby), price: higher per hour, state: snippet only}
+stage_note: "Product similarity is separate from company stage. Stage comparison (founded, funding, headcount) was not run for these; none is a confirmed peer. Heidi (50 million estimated annual recurring revenue) is the only one with a stage figure, and it is an estimate."

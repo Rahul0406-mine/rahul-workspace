@@ -1,0 +1,7 @@
+purpose: Raw captures for the Justworks first pass, 2026-11-19
+files:
+- greenhouse-job-8383270.json: greenhouse board API record for the role (HTTP 200)
+- greenhouse-board-list-2026-11-19.json: all 108 open Justworks roles on the board
+not_saved:
+- justworks.com pages returned HTTP 403 (Cloudflare challenge) to curl and WebFetch; nothing from the company's own site was readable except through search result snippets
+- sacra, builtin, thrivecap and review pages were read through WebFetch or search summaries and not saved

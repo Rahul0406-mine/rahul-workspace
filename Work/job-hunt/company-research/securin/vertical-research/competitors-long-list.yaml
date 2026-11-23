@@ -1,0 +1,49 @@
+checked: '2026-11-19'
+note: Mostly search excerpts and vendor comparison blogs (interested sources). No rival page was read
+  in full. Entries marked unknown come from category knowledge and need verification.
+competitors:
+- name: Tenable (Tenable One, Nessus)
+  offer: Largest vulnerability and exposure management vendor; Tenable One quoted 80,000 to 500,000+ dollars
+    a year by a third party guide; cites 26.6 percent share of 2025 exposure management per IDC
+  position: market leader on distribution and scanner brand
+  label: excerpt, s-10
+- name: Qualys (VMDR, Enterprise TruRisk)
+  offer: Cloud native risk management; VMDR quoted 25,000 to 300,000+ a year by a third party guide
+  position: large installed base
+  label: excerpt, s-10
+- name: Rapid7 (InsightVM, Exposure Command)
+  offer: Per asset pricing described as transparent
+  position: mid market and service strength
+  label: excerpt, s-10
+- name: CrowdStrike Falcon Exposure Management
+  offer: Bundled with endpoint platform
+  position: bundling advantage
+  label: excerpt, s-10
+- name: Wiz
+  offer: Cloud security leader expanding to exposure management
+  position: cloud first buyers
+  label: excerpt, s-10
+- name: Check Point Exposure Management
+  offer: Listed on AWS Marketplace
+  position: security suite bundle
+  label: excerpt, search result
+- name: Nucleus Security
+  offer: Vulnerability and exposure aggregation across scanners
+  position: direct competitor to the Exposure product; not researched
+  label: unknown, name from category knowledge not read
+- name: Vulcan Cyber (now part of Tenable)
+  offer: Risk based prioritization and remediation orchestration
+  position: acquired by Tenable per category knowledge
+  label: unknown, not verified in this pass
+- name: Ivanti (RiskSense lineage)
+  offer: Ivanti acquired RiskSense, the earlier company of the current chief executive
+  position: competes on risk based vulnerability management
+  label: claimed, HostingAdvice excerpt
+- name: Pentesting as a service vendors (Cobalt, Pentera, Horizon3.ai, XM Cyber)
+  offer: Adversarial or automated validation
+  position: direct competitors to Securin Validate
+  label: unknown, names from category knowledge, not read
+- name: Managed security service providers and reseller firms
+  offer: Securin partner program targets the same firms as channel
+  position: channel conflict and channel reach
+  label: inferred

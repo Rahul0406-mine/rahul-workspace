@@ -1,0 +1,36 @@
+checked: '2026-11-14'
+note: Assistant-written, not independently reviewed. Grades apply only inside the sample. Traffic, leads and revenue effect are unknown.
+channels:
+  - channel: Shade blog (company)
+    url: https://shade.inc/blog
+    retrieval: listing opened and read through the fetch tool; only titles seen, no post body read except via the comparison page
+    sample: ten most recent titles, all dated 2026-11-09 or 2026-11-10 (for example MediaSilo pricing, Wipster pricing, Blackmagic Cloud pricing, Frame.io versus Vimeo, Avid NEXIS alternatives, EditShare alternatives, LucidLink versus Egnyte, Synology C2 versus LucidLink, LucidLink versus Dropbox, cloud network attached storage for editing teams)
+    cadence: bursty; about 39 posts on 2026-11-05, 13 posts on 2026-11-09 and 2026-11-10, two in mid October, about ten in September 2026, about seven in all of 2025 (model summary, approximate)
+    format_and_topic: search driven comparison, alternatives and pricing pages aimed at buyers comparing storage and review tools; no authors named
+    grade: mixed (specific to buyer search terms, but bulk published and the substance of the posts was not read)
+    confidence: low to medium; titles only
+    could_change_the_grade: reading five full posts for original data, named authors and customer evidence
+  - channel: Case studies page (company)
+    url: https://shade.inc/case-studies
+    retrieval: index opened and read; case study pages not opened
+    sample: seven studies (Giard and Co, The James Agency, FieldWrk, Forager, Columbia University, Spellman Performance, Sky Elements)
+    format_and_topic: percentage claims (for example 75 percent efficiency, 20 plus hours saved) with no baselines; no date on any study; the headline customers in the posting (Meta, The New York Times, HelloFresh, Clay) are not among them
+    grade: mixed (specific numbers but uncontrolled and undated; customers differ from the claimed logos)
+    confidence: low
+  - channel: Press and launches (company and trade press)
+    sample: funding blog 2026-04-21, TechCrunch 2026-04-22, AlleyWatch April 2026, SVG funding article 2026-04-27 (snippet), Custom Objects and Automations 2026-07-01
+    grade: strong for dated facts (funding, product direction); no revenue figures
+    confidence: medium
+  - channel: Company LinkedIn page and X account (tryshadeinc), founder posts
+    retrieval: not opened; two searches for founder and company posts found nothing
+    grade: not assessed
+    reason: blocked or not reached; absence of search hits is not absence of posts
+  - channel: Academy and developer docs
+    url: https://academy.shade.inc/developers
+    retrieval: opened and read
+    format_and_topic: product documentation including REST interface, webhooks and a Model Context Protocol server
+    grade: not assessed for content quality; relevant fact is that integration surface exists (sh-c15)
+inferences_for_the_role:
+  - The company runs a high volume search content engine and publishes pricing comparisons of rivals; a GTM engineer who can tie those pages to demos would work on a visible lever. Hypothesis, not evidence of a gap.
+  - The posting's own words ("shipping code happens in person", "simplicity of readFile always wins") are a voice sample showing an engineering led culture.
+what_is_not_known: engagement, leads, demos or revenue from any channel

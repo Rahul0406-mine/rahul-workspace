@@ -1,0 +1,13 @@
+note: 'Two rounds on the top three ranked problems; public evidence only.'
+problem_1_trust_after_incident:
+  round_1: 'Strongest case against: regulator recognition makes the vendor hard to drop (hv-22, hv-24); no investigation data accessed per company; every product restored by Nov 10 (hv-18); many customers hold a second vendor; no churn evidenced.'
+  round_2: 'Second route: Hacker News, Reddit, X and press for customer reaction (hv-21): none found, churn untestable publicly.'
+  result: 'Survives narrowed: trust after staged disclosure and 2 to 8 day outages is at stake; churn untested. Scores stay conditional 5 and 5. Label observed event, inferred effect, untested churn.'
+problem_2_rivals:
+  round_1: 'All three credible, buyers may add rather than switch (hv-24); price gaps conflict (hv-25-conflict).'
+  round_2: 'Gartner has 141 ratings against 2 (hv-27); no win and loss data public.'
+  result: 'Survives narrowed to price and coverage pressure claimed by comparison sources; displacement unquantified.'
+problem_3_automation_trust:
+  round_1: 'Outbound volume and review process unknown (hf-05).'
+  round_2: 'Notice changed eight times in 11 days (hv-14): stale-message risk exists regardless of volume.'
+  result: 'Survives narrowed: mechanism observed, stakes conditional on volume.'

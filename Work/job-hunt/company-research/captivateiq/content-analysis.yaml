@@ -1,0 +1,28 @@
+checked: 2026-11-13
+sample: "Homepage, pricing page, blog and event page titles and excerpts (State of Incentive Compensation 2026 post, Series C post, G2 milestone post, comparison page against Performio, Captivate 2026 keynote page, webinar titles), press release list. No video watched, no LinkedIn feed read, no newsletter read."
+channels:
+  - channel: Company blog and reports
+    owner: company
+    grade: strong for the sample
+    basis: 'an annual survey of 200 leaders turned into a press release, blog, webinar and report (April 2026) with specific percentages; monthly ''What''s New'' posts; comparison posts against Xactly, Everstage and Performio; all company-published and the survey is interested'
+    confidence: medium
+  - channel: Comparison pages
+    owner: company and rivals
+    grade: mixed
+    basis: 'company pages quote unnamed customers; rivals publish alternatives pages with their own claims'
+    confidence: medium
+  - channel: Events and webinars
+    owner: company
+    grade: mixed
+    basis: 'annual Captivate event with co-founder keynote, plus webinars on agents and build versus buy; attendance unknown'
+    confidence: low
+  - channel: Press releases
+    owner: company
+    grade: strong for naming facts
+    basis: 'dated releases on agents (May 2026), the survey (April 2026) and analyst recognition (2026)'
+    confidence: medium
+  - channel: Analyst and review badges
+    owner: third parties
+    grade: not assessed beyond counts
+    basis: 'Gartner and Forrester leader claims and G2 rank are company-reported on the site'
+not_established: "traffic, leads, share of pipeline from content, outbound reply or meeting rates, which channel feeds enterprise deals, the number of business development representatives and their quota"

@@ -1,0 +1,446 @@
+# Flow of getaero-io/gtm-eng-skills (pinned f142c60). Source: README, niche-signal-discovery SKILL.md and the three office-hours example READMEs, read 2026-10-30.
+# mark: read = seen in the skill or example README; inferred = repo README table only, file not opened.
+repo: gtm-eng-skills
+title: "gtm-eng-skills: two real pipelines (signal discovery, warm intro) plus a skill library"
+why: "Statistical signal scoring (lift of won over lost accounts) and an evidence-gated warm-intro workflow where a score never approves a message."
+lanes:
+  - {id: intake, label: "1 Intake and research", stage: "Retrieve"}
+  - {id: qualify, label: "2 Qualify and score", stage: "Analyse"}
+  - {id: draft, label: "3 Draft and report", stage: "Create"}
+  - {id: approve, label: "4 Human approval", stage: "Gate"}
+  - {id: send, label: "5 Send", stage: "Act"}
+  - {id: store, label: "6 Queue and store", stage: "Store and route"}
+stages:
+  - id: a0
+    lane: intake
+    name: "Step 0 and 0.5: Discover company and ecosystem"
+    trigger: User gives won and lost domain lists
+    in: "Target company domain; at least 20 won and 10 lost"
+    out: "What it sells, buyer persona, competitors, tech stack, job titles"
+    tools: [deeplineagent]
+    mark: read
+    why: Everything after adapts to this; skipping it gives generic signals.
+  - id: a1
+    lane: intake
+    name: "Step 1: Prepare input CSV"
+    trigger: After discovery
+    in: Won and lost lists
+    out: domain,status CSV with cross-group duplicates removed
+    mark: read
+    why: A domain in both groups silently undercounts jobs.
+  - id: a105
+    lane: intake
+    name: "Step 1.0.5: Do not re-contact index"
+    trigger: Before any prospects ship
+    in: User's customers or CRM export
+    out: Net-new, account-only, re-engage, active-open, current-customer
+    tools: [dedupe_utils.py apex domain match]
+    mark: read
+    why: Raw-string match missed 24 of 50 prospects that were parent domains in one real run.
+  - id: a15
+    lane: qualify
+    name: "Step 1.5: Generate vertical configs"
+    trigger: After discovery
+    in: Step 0 and 0.5 findings
+    out: keywords.json, tools.json, job-roles.json
+    mark: read
+  - id: a2
+    lane: intake
+    name: "Step 2: Extract website pages and job listings"
+    trigger: User approves the paid step
+    in: Input CSV
+    out: One row per domain with scraped pages and job listings
+    tools: [Serper (find pages), Firecrawl (scrape top 5), Crustdata job search]
+    mark: read
+    why: Never scrape just the homepage; pricing, security and careers hold the signal.
+  - id: a3
+    lane: qualify
+    name: "Step 3: Quality gate"
+    trigger: After extraction
+    in: Enriched CSV
+    out: Pass if row counts match and website coverage is over 80 percent
+    mark: read
+    why: The enrich command returns before the file is fully written, which gives false zeros.
+  - id: a35
+    lane: qualify
+    name: "Step 3.5: Review configs against data"
+    trigger: After the gate
+    in: Enriched CSV and configs
+    out: Keep, or regenerate configs
+    mark: read
+    why: A keyword in under 10 percent is too niche, over 90 percent too generic.
+  - id: a4
+    lane: qualify
+    name: "Step 4: Differential analysis"
+    trigger: Configs pass review
+    in: Enriched CSV and configs
+    out: "analysis.json with Laplace-smoothed lift and evidence quotes"
+    tools: [analyze_signals.py, Python stdlib only]
+    mark: read
+  - id: a5
+    lane: qualify
+    name: "Step 5 and 6: Report and interpretation"
+    trigger: After analysis
+    in: analysis.json
+    out: Report with 3 to 5 cited quotes per top signal; buyer or competitor tagged
+    mark: read
+    why: Signals with fewer than 3 citations are demoted; jobs are the highest-intent signal.
+  - id: a7
+    lane: draft
+    name: "Step 7: Top 10 net-new prospects"
+    trigger: Required on every run
+    in: Actionable prospects
+    out: 10 companies; contacts and emails only if the user approves credits
+    tools: [find_contacts.py, company-to-contact, Exa people search, email waterfall]
+    mark: read
+    why: A report without 10 actionable companies makes the reader prospect by hand.
+  - id: b0
+    lane: qualify
+    name: "1. Rank accounts"
+    trigger: Fixture run, no network
+    in: accounts.csv and config
+    out: "Every account include, review or exclude; score = ICP fit + engineering led + technical GTM + growth + similarity + engagement"
+    tools: [pipeline.py, score_accounts.py]
+    mark: read
+    why: Exclusions override score.
+  - id: b1
+    lane: qualify
+    name: "2 to 4. Dedupe contacts, gap-fill preview, buying committees"
+    trigger: After ranking
+    in: contacts.csv
+    out: "Merged canonical contacts, PDL request previews (not executed), committee roles"
+    tools: [PDL preview only]
+    mark: read
+    why: LinkedIn URL or work email merges; name alone never merges.
+  - id: b2
+    lane: qualify
+    name: "5 and 6. Audit org edges and interactions"
+    trigger: After committees
+    in: org_edges.csv, interactions.csv
+    out: Confirmed versus inferred edges; interactions in UTC with evidence IDs
+    mark: read
+    why: Inferred proximity never counts as a reporting line.
+  - id: b3
+    lane: qualify
+    name: "7. Score warm paths"
+    trigger: After audits
+    in: connector_edges.csv, evidence.csv
+    out: "warm_paths.csv; P = direct intro 60 + work overlap 30 + relationship 0 to 3 + community 15 + role 7 + investor 0 to 3"
+    mark: read
+    why: Strong needs relationship over 0 plus a direct intro or dated overlap; invalid evidence earns no points.
+  - id: b4
+    lane: store
+    name: "8. Direct outreach queue"
+    trigger: Best path is absent or not strong
+    in: Targets without a strong path
+    out: direct_outreach.csv, every row approved=false
+    mark: read
+  - id: c0
+    lane: intake
+    name: "Warm-intro scoring (SQLite)"
+    trigger: User has a LinkedIn connections export
+    in: Connections.csv
+    out: "Contact store; scorer CSV with target title and score parts (direct intro 160, overlap 80, relationship 0 to 15)"
+    tools: [ingest.py, enrich.py via Apify, lookup.py --csv]
+    mark: read
+    why: Owns connector discovery and target scoring, not activation.
+  - id: c1
+    lane: draft
+    name: "Draft asks"
+    trigger: Scorer CSV or warm_paths.csv
+    in: Path rows; strong paths only by default
+    out: "Draft under 80 words, approved=false, message_version 1"
+    tools: [draft_asks.py, LLM via Deepline]
+    mark: read
+    why: A model draft never approves itself.
+  - id: c2
+    lane: approve
+    name: "Human review and approval"
+    trigger: Draft CSV
+    in: Draft rows and cited evidence
+    out: "approved=true on chosen rows; message_version +1 after any edit"
+    mark: read
+  - id: c3
+    lane: send
+    name: "Dry run, then send via LinkedIn"
+    trigger: Approved rows
+    in: Approved CSV
+    out: "Sent with run ID, or needs_reconciliation"
+    tools: [send_via_linkedin.py, Apify actor, SQLite outbox]
+    mark: read
+    why: Commit intent before the call; 60 second delay; 10 per rolling 24 hours; idempotency key by campaign, path, version.
+  - id: c4
+    lane: approve
+    name: "Reconcile by hand"
+    trigger: Any ambiguous send outcome
+    in: needs_reconciliation intent
+    out: Operator checks the provider run, then a new message version
+    mark: read
+    why: No automatic retry, because the actor has no atomic idempotency key.
+  - id: d0
+    lane: intake
+    name: "deepline-gtm router"
+    trigger: Any provider-driven GTM task
+    in: User request
+    out: "Picks a phase document or recipe, then hands to the list-builder or execution-plan-creator helper"
+    tools: [Deepline CLI, 100+ provider playbooks]
+    mark: read
+  - id: d1
+    lane: intake
+    name: "build-tam, portfolio-prospecting"
+    trigger: ICP filters or an investor name
+    in: Filters
+    out: Account and contact lists
+    mark: read
+  - id: d2
+    lane: intake
+    name: "linkedin-url-lookup, clay-to-deepline"
+    trigger: CSV or Clay table
+    in: Names or Clay config
+    out: Validated LinkedIn URLs, or local scripts
+    mark: read
+  - id: d3
+    lane: draft
+    name: "Inbound qualification workflows"
+    trigger: CPG or SaaS signup webhook
+    in: Signup
+    out: Routed lists plus rep brief
+    tools: [HubSpot, Slack]
+    mark: read
+  - id: d4
+    lane: approve
+    name: "Slack button listener"
+    trigger: Approve, Edit or Skip click
+    in: Slack brief
+    out: In-thread acknowledgement
+    mark: read
+flows:
+  - {from: a0, to: a1, label: findings}
+  - {from: a1, to: a105, label: clean CSV}
+  - {from: a105, to: a15, label: actionable list}
+  - {from: a15, to: a2, label: configs}
+  - {from: a2, to: a3, label: enriched CSV}
+  - {from: a3, to: a35, label: gate passed}
+  - {from: a35, to: a4, label: configs ok}
+  - {from: a4, to: a5, label: analysis}
+  - {from: a5, to: a7, label: signals}
+  - {from: a3, to: a2, label: rerun if short, kind: loop}
+  - {from: a35, to: a15, label: regenerate, kind: loop}
+  - {from: b0, to: b1, label: include and review}
+  - {from: b1, to: b2, label: canonical contacts}
+  - {from: b2, to: b3, label: audited evidence}
+  - {from: b3, to: b4, label: no strong path}
+  - {from: b3, to: c1, label: warm_paths.csv}
+  - {from: c0, to: c1, label: scorer CSV}
+  - {from: c1, to: c2, label: drafts}
+  - {from: c2, to: c3, label: approved}
+  - {from: c3, to: c4, label: ambiguous, kind: loop}
+  - {from: d0, to: d1, label: routes}
+  - {from: d3, to: d4, label: brief}
+stage_actor:
+  a0: "deeplineagent (a Deepline research call), asked three questions in parallel"
+  a1: "Claude follows the skill, small Python snippet for the duplicate check"
+  a105: "Script, no model"
+  a15: "Claude writes three JSON files"
+  a2: "Deepline enrich, no model"
+  a3: "Claude runs shell checks"
+  a35: "Claude reads the sample rows"
+  a4: "Script, no model"
+  a5: "Claude, using the report template"
+  a7: "Script, then Exa people search as fallback"
+  b0: "Script, offline fixture run"
+  b1: "Script, offline fixture run"
+  b2: "Script, offline fixture run"
+  b3: "Script, offline fixture run"
+  b4: "Script, offline fixture run"
+  c0: "Script and an Apify actor"
+  c1: "Language model through Deepline, one call per path"
+  c2: "Human"
+  c3: "Script and an Apify actor"
+  c4: "Human"
+  d0: "Skill router, with two Haiku helper agents"
+  d1: "Recipe followed by Claude and the list-builder helper"
+  d2: "Recipe followed by Claude"
+  d3: "Deepline cloud workflow, Sonnet 4.6 inside"
+  d4: "Deepline cloud workflow"
+agents_note: "Two real agents exist: execution-plan-creator and list-builder, both Haiku helpers inside the deepline-gtm skill. Everything else is a skill (instructions Claude follows), a script, or a Deepline cloud workflow."
+actors:
+  - {name: execution-plan-creator, kind: helper agent, model: haiku, does: "Reads the phase documents and recipes, then writes a short plan with an approval gate before any paid step (8 turns at most)", cost: "Tokens", mark: read}
+  - {name: list-builder, kind: helper agent, model: haiku, does: "Builds seed company or contact lists: shortlist a provider, inspect its schema, validate, execute; stops at enrichment (12 turns at most)", cost: "Tokens plus provider credits", mark: read}
+  - {name: Claude following a skill, kind: main model, model: whatever runs the session, does: "Does the judgment steps: configs, quality gate review, report, interpretation", cost: "Tokens", mark: read}
+  - {name: Deepline CLI and plays, kind: runtime, model: none, does: "Runs enrich, plays, tools and the shared customer database; reruns reuse filled cells", cost: "Deepline credits", mark: read}
+  - {name: "Sonnet 4.6 inside cloud workflows", kind: language model, model: "Sonnet 4.6", does: "Classifies inbound signups and drafts rep briefs with structured output", cost: "About 0.20 to 0.50 per inbound", mark: read}
+  - {name: "Deepline engine and plays-review agent files", kind: agent config, model: unknown, does: "openai.yaml files for the engine and plays-review skills", cost: unknown, mark: inferred}
+  - {name: Person reviewing, kind: human, model: none, does: "Approves paid steps, reviews evidence and identities, sets approved=true on messages, reconciles sends", cost: "Time", mark: read}
+branches:
+  - id: bk1
+    at: a1
+    question: "Is any domain in both won and lost?"
+    outcomes:
+      - {kind: ok, label: "No", text: "Input stays as is", to: a105}
+      - {kind: problem, label: "Yes", text: "Every row for that domain is dropped, not just one copy, or job counts are silently low", to: a105}
+  - id: bk2
+    at: a2
+    question: "Did the person approve the paid step?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Serper, Firecrawl and Crustdata run on the full list", to: a3}
+      - {kind: "no", label: "No", text: "Run a small sample or check pricing first", end: "Nothing is spent"}
+  - id: bk3
+    at: a3
+    question: "Quality gate: do row counts match and website coverage exceed 80 percent?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Go on to config review", to: a35}
+      - {kind: "no", label: "Coverage under 80 percent", text: "Check domain spelling and rerun only the failed rows", to: a2, loop: true}
+      - {kind: problem, label: "Won rows with jobs is 0", text: "File may not be fully written. Wait 5 to 10 seconds and recheck, then check the column names", to: a3, loop: true}
+      - {kind: problem, label: "Domains look wrong (up to 53 percent false in one source)", text: "Competitors, blog subdomains or generic names: fix the input list first", to: a1, loop: true}
+  - id: bk4
+    at: a35
+    question: "Do the keywords fit the data?"
+    outcomes:
+      - {kind: ok, label: "In between 10 and 90 percent of companies", text: "Keep the configs", to: a4}
+      - {kind: problem, label: "Under 10 or over 90 percent, or competitors in Won", text: "Too niche, too generic or wrong product category. Regenerate the configs", to: a15, loop: true}
+  - id: bk5
+    at: a5
+    question: "Does each top signal have 3 or more cited quotes and 3 or more companies?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Rendered with quotes and a clear buyer tick", to: a7}
+      - {kind: "no", label: "Fewer than 3 quotes", text: "Demoted and flagged insufficient evidence", to: a7}
+      - {kind: problem, label: "Only one company", text: "Flagged as statistically meaningless", to: a7}
+  - id: bk6
+    at: a7
+    question: "Contacts: does the free company-to-contact step find people?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Go to email waterfall", end: "Contacts found"}
+      - {kind: "no", label: "No (small or non-US companies)", text: "Mandatory Exa people search fallback", end: "Contacts or none"}
+      - {kind: problem, label: "Email domain does not match the company", text: "Shown as email not found; raw value kept for audit", end: "No email"}
+      - {kind: "no", label: "Person declines the credits", text: "Companies only, no contacts", end: "10 companies delivered"}
+  - id: bk7
+    at: b0
+    question: "Is the account excluded?"
+    outcomes:
+      - {kind: ok, label: "No, score at or above include line", text: "include", to: b1}
+      - {kind: "no", label: "Score between review and include", text: "review", to: b1}
+      - {kind: problem, label: "Customer, vendor, partner, do-not-contact or not B2B", text: "exclude, whatever the score", end: "Kept in the file with a reason"}
+  - id: bk8
+    at: b1
+    question: "Do two contact records share a LinkedIn URL or work email?"
+    outcomes:
+      - {kind: ok, label: "Yes and names, accounts and titles agree", text: "Merged, every alias kept in the audit", to: b2}
+      - {kind: problem, label: "Name only matches, or details conflict", text: "Kept separate and written to a review row", to: b2}
+  - id: bk9
+    at: b3
+    question: "Is the warm path strong?"
+    outcomes:
+      - {kind: ok, label: "Strong score, owner relationship above 0, and a direct intro or dated overlap", text: "strong_warm_intro", to: c1}
+      - {kind: "no", label: "Some factual signal but the full gate fails", text: "review_warm_intro", to: c1}
+      - {kind: problem, label: "No strong path (investor-only counts here)", text: "Goes to direct outreach, never to a model", to: b4}
+      - {kind: problem, label: "Evidence ids invalid or owner wrong", text: "No points, validation errors written, cannot be strong", to: b4}
+  - id: bk10
+    at: c1
+    question: "Which path segment is it?"
+    outcomes:
+      - {kind: ok, label: strong_warm_intro, text: "Drafted, approved still false", to: c2}
+      - {kind: "no", label: "review_warm_intro", text: "Drafted only with the allow flag and reviewed_override true on that row", to: c2}
+      - {kind: problem, label: "no_strong_path", text: "No model call", to: b4}
+      - {kind: problem, label: "Model or API fails", text: "Error row with an empty body; later rows go on; rerun only that path", end: "Not sent"}
+  - id: bk11
+    at: c2
+    question: "Did a person approve this exact copy?"
+    outcomes:
+      - {kind: ok, label: "Yes, approved true", text: "Eligible for a dry run", to: c3}
+      - {kind: "no", label: "Edited after approval", text: "message_version plus one and approve again", to: c2, loop: true}
+      - {kind: problem, label: "Not approved or empty body", text: "Never live-sendable", end: "Stays a draft"}
+  - id: bk12
+    at: c3
+    question: "Did the send work?"
+    outcomes:
+      - {kind: ok, label: "Run succeeded with a run id", text: "Recorded as sent", end: "Sent"}
+      - {kind: "no", label: "Failed before the process started", text: "Back to ready, retry makes attempt 2", to: c3, loop: true}
+      - {kind: problem, label: "Anything else after dispatch began", text: "needs_reconciliation, no automatic retry", to: c4}
+      - {kind: problem, label: "Already 10 sends in 24 hours", text: "Capacity is reduced; unresolved intents also use up slots", end: "Waits"}
+  - id: bk13
+    at: d0
+    question: "Is the work paid or does it cost an unknown amount?"
+    outcomes:
+      - {kind: ok, label: "No", text: "Run it, send the file path and play link", end: "Delivered"}
+      - {kind: "no", label: "Yes", text: "Pilot on a small slice, show cost and a table preview, ask for approval, then run in full", end: "Waits for a yes"}
+      - {kind: problem, label: "Pilot shows low coverage or wrong matches", text: "Change the provider order before buying the same failure at scale", end: "Fix then rerun"}
+      - {kind: problem, label: "No credits left", text: "Stop paid work and offer the top-up command", end: "Waits for the person"}
+  - id: bk14
+    at: d3
+    question: "Cloud workflow: where does the signup go?"
+    outcomes:
+      - {kind: ok, label: "Score 8 or more (CPG)", text: "Create a deal, brief, email and LinkedIn message", to: d4}
+      - {kind: "no", label: "Score 5 to 7", text: "Manual review, brief without drafts", to: d4}
+      - {kind: problem, label: "Under 500 thousand revenue, not CPG or junk", text: "Partner referral, polite decline, or silent drop", end: "No rep time spent"}
+pipelines:
+  - name: Niche signal discovery
+    trigger: "Person gives won and lost domain lists"
+    steps: [a0, a1, a105, a15, a2, a3, a35, a4, a5, a7]
+    output: "Signal report with cited quotes and 10 net-new companies"
+  - name: Warm-intro campaign review
+    trigger: "Local CSV inputs and a config file"
+    steps: [b0, b1, b2, b3, b4]
+    output: "Eight review files and a ledger with file hashes"
+  - name: Warm-intro scoring
+    trigger: "A LinkedIn connections export"
+    steps: [c0]
+    output: "Scorer CSV with target and score parts"
+  - name: Warm-intro ask threads
+    trigger: "warm_paths.csv or the scorer CSV"
+    steps: [c1, c2, c3, c4]
+    output: "Approved LinkedIn messages sent with an audit log"
+  - name: Deepline GTM general run
+    trigger: "Any provider-driven GTM task"
+    steps: [d0, d1, d2]
+    output: "A finished CSV and a play link"
+  - name: Cloud workflows
+    trigger: "A form or HubSpot signup webhook"
+    steps: [d3, d4]
+    output: "Routed lists, a Slack brief, and a button acknowledgement"
+handoffs:
+  - "The campaign review's warm_paths.csv and the scorer's CSV both feed Draft asks with the same column contract."
+  - "The campaign review's direct_outreach.csv takes the targets without a strong path."
+  - "Niche signal discovery stops at a report; the person builds the scoring model in their own tool."
+  - "Deepline GTM general run is the layer under the other pipelines: it supplies the CLI, plays and provider playbooks they call."
+stack:
+  - group: Runtime
+    items:
+      - {name: Deepline CLI (npm), role: "enrich, tools, plays, runs, billing, csv show; the thing every paid step goes through", used_in: [a0, a2, a7, d0], mark: read}
+      - {name: "Deepline plays (TypeScript .play.ts)", role: "Row-by-row work, forked from prebuilt plays; results live in a customer database table", used_in: [d0, d1, d2], mark: read}
+      - {name: Python 3 standard library, role: "analyze_signals.py, dedupe_utils.py, find_contacts.py and the warm-intro scripts; no packages", used_in: [a105, a4, a7, b0, c1], mark: read}
+      - {name: SQLite, role: "Warm-intro contact store and the send outbox with immutable audit tables", used_in: [c0, c3], mark: read}
+  - group: Data providers
+    items:
+      - {name: Serper, role: "Find the pages on a site (0.02 credits per company)", used_in: [a2], mark: read}
+      - {name: Firecrawl, role: "Scrape the top 5 pages (0.05 per company)", used_in: [a2, d3], mark: read}
+      - {name: Crustdata, role: "Job listings per domain", used_in: [a2], mark: read}
+      - {name: Exa, role: "People search fallback for contacts", used_in: [a7], mark: read}
+      - {name: People Data Labs, role: "Gap-fill people search, preview only in the fixture run", used_in: [b1], mark: read}
+      - {name: Apify, role: "LinkedIn profile enrichment and the LinkedIn send actor", used_in: [c0, c3], mark: read}
+      - {name: "About 100 other providers", role: "One playbook file each in provider-playbooks", used_in: [d0], mark: read}
+  - group: Language models
+    items:
+      - {name: "Model through Deepline", role: "Ask drafts under 80 words, as strict JSON", used_in: [c1], mark: read}
+      - {name: Sonnet 4.6, role: "Classification and brief drafts in the cloud workflows", used_in: [d3], mark: read}
+  - group: Customer systems and chat
+    items:
+      - {name: HubSpot, role: "Lists that fire sequences; contact enrolment from the Slack button", used_in: [d3, d4], mark: read}
+      - {name: Slack, role: "Brief with Approve, Edit, Skip buttons and an acknowledgement listener", used_in: [d3, d4], mark: read}
+      - {name: "LinkedIn export and Google Sheets", role: "Connections.csv in, event organiser export out", used_in: [c0], mark: read}
+  - group: Packaging
+    items:
+      - {name: "Claude plugin marketplace file, llms.txt, skill-metadata.json", role: "How the skills are listed and installed", used_in: [], mark: inferred}
+      - {name: Python unittest, role: "Acceptance tests for the warm-intro examples", used_in: [b0, c1, c3], mark: read}
+knowledge:
+  - {path: "skills/niche-signal-discovery/references/ (9 files)", teaches: "Dedupe, quality gate, keyword catalog, pitfalls, proven lift ranges, report template, signal interpretation, step 7 prospects, scoring pitfalls", mark: read}
+  - {path: "skills/deepline-gtm/ phase documents and prompts.json", teaches: "How to search, enrich and write; prompt templates; scoring rubrics", mark: read}
+  - {path: "skills/deepline-gtm/recipes/ (9 files)", teaches: "Build a market list, find qualified titles, portfolio prospecting, org chart, LinkedIn lookup, small business, monitors, plays", mark: read}
+  - {path: "skills/deepline-gtm/provider-playbooks/ (about 100 files)", teaches: "Per provider quirks, cost, quality and fallback behaviour", mark: read}
+  - {path: "skills/deepline-plays/jobs/ (4 files)", teaches: "One page each for finding, enriching, researching and automating", mark: read}
+  - {path: "skills/deepline-engine/references/state-machine-contract.md", teaches: "How to build a replay-safe engine with one input and one output table per state", mark: read}
+  - {path: "examples/office-hours/target-account-warm-intro-campaign/README.md", teaches: "Score equations, identity merge rules, provider policy, failure table, review checklist", mark: read}
+  - {path: "examples/office-hours/warm-intro-ask-threads/README.md", teaches: "Draft contract, approval gate, idempotent send log", mark: read}
+  - {path: "docs/superpowers/specs and plans", teaches: "Design and plan for the warm-intro campaign", mark: inferred}
+gaps:
+  - "Not opened: the Python source of the pipelines, most recipe and playbook bodies, the plays and monitors skills beyond their first page, the CPG workflow JSON, and the docs folder. Nothing here is verified by running the code."

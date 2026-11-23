@@ -1,0 +1,9 @@
+company: BetterContact
+domain: bettercontact.rocks
+picked: true
+picked_date: '2026-11-11'
+status: studied with the final company study pipeline (fresh test run); research case only; no application, no build
+files:
+- company.yaml
+- opportunity.yaml
+- study/

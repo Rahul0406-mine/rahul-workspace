@@ -1,0 +1,22 @@
+company: Reach AI
+company_key: reachai
+checked: '2026-11-19'
+identity:
+  domain: usereach.ai
+  legal_name: REACH AI LABS INC.
+  vertical: AI-native SEO and AI search (answer engine optimisation) services plus a software platform called ReachOS; self-serve version at app.usereach.ai
+  identity_check: Home page usereach.ai read in full through the fetch tool 2026-11-19 (observed). The Ashby posting title says Reach AI Labs Inc. and the description links usereach.ai/customer-results, so the board and the site are the same company. Other companies share the name (Reach Capital, Reach Security, Reach Industries); they are different and were excluded.
+  hq: Lisbon (roles on board), New York office growing (board and posting). Exact headquarters not stated; unknown.
+scale:
+- fact: 1.4 million dollars annual recurring revenue in 13 to 14 months, essentially bootstrapped; target 10 million by end of 2027
+  label: claimed (posting; founder write-up on arr.club dated 2026-10-22)
+- fact: Funding, investors and headcount not found; no funding record in search
+  label: unknown
+- fact: More than 20 customers listed (ColdIQ, Indie Campers, Carro, Fraudio, VNTANA, Noxus, FIXO, LegalFly, Praktika, kencko)
+  label: claimed
+pricing:
+- Core Engine 8000 dollars a month, Hardcore Mode 15000 dollars a month, three month minimum, optional outcome based fee per accepted sales-qualified lead after month three. Observed on usereach.ai 2026-11-19.
+team:
+- Jose Velez, founder and chief executive (previously solo founder of Rely.io, per posting), claimed
+- Alex Muresan, Founding Head of Growth, observed on site
+hiring: ten open roles on the board, nine in person (Lisbon or New York City) and one remote content role (observed 2026-11-19)

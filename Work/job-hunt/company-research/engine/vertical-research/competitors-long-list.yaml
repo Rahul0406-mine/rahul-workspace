@@ -1,0 +1,47 @@
+checked: '2026-11-19'
+note: All entries are search excerpts or rival blogs, interested sources. No rival page was read in full. Pricing and share are not compared.
+competitors:
+- name: Navan
+  offer: Corporate travel and expense platform; also an Engine partner since 2026-09-08
+  position: Partner and rival at once; listed as top alternative in rival comparison blogs
+  evidence: claimed, search excerpts
+- name: Perk (formerly TravelPerk)
+  offer: Business travel, events and spend management platform; publishes "best Engine alternatives"
+  position: Direct rival for small and mid sized business travel
+  evidence: claimed, vendor blog excerpt
+- name: Amex Global Business Travel and Egencia
+  offer: Large managed travel companies
+  position: Incumbent managed travel; Engine now sells to travel management companies through its online booking tool
+  evidence: claimed, excerpts
+- name: BCD Travel
+  offer: Traditional travel management company
+  position: Incumbent
+  evidence: claimed, excerpts
+- name: SAP Concur
+  offer: Travel and expense software
+  position: Incumbent for enterprise expense
+  evidence: claimed, comparison list
+- name: Booking.com for Business
+  offer: Hotel inventory for business
+  position: Closest hotel rival
+  evidence: claimed, comparison list
+- name: HotelPlanner
+  offer: Group and corporate hotel booking
+  position: Rival in group hotel travel
+  evidence: claimed, comparison list
+- name: CWT
+  offer: Corporate travel management company
+  position: Incumbent
+  evidence: claimed, comparison list
+- name: ITILITE
+  offer: Business travel and expense platform
+  position: Rival, mostly outside the United States
+  evidence: claimed, comparison list
+- name: Spotnana
+  offer: Travel infrastructure platform
+  position: Likely rival for the infrastructure and booking tool position; not covered in the search
+  evidence: unknown, not verified
+- name: Ramp and Brex
+  offer: Corporate cards with travel features
+  position: Rivals for Engine X card and spend
+  evidence: unknown, not verified in this search

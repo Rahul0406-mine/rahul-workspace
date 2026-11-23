@@ -1,0 +1,38 @@
+checked: '2026-11-15T15:50:04'
+questions:
+- area: business
+  question: Which offer and buyer actually belong to this entity?
+  decision: Defines company scope
+  status: partial
+- area: founders
+  question: Who owns commercial and product decisions?
+  decision: Determines ownership; no inferred persona
+  status: open
+- area: product
+  question: What exists today and where are its boundaries?
+  decision: Tests whether a proposed gap exists
+  status: partial
+- area: audiences
+  question: Which buyer and purchasing trigger fit the role?
+  decision: Sets target segment
+  status: partial
+- area: commercial system
+  question: What are stage baselines, owners and tools?
+  decision: Determines need and build design
+  status: open
+- area: competitors
+  question: Which named rivals and substitutes win this budget?
+  decision: Tests differentiation
+  status: partial
+- area: role
+  question: Is this exact opening active and what are application constraints?
+  decision: Controls application availability
+  status: partial
+- area: customer evidence
+  question: What do independent customers actually report?
+  decision: Tests company claims
+  status: open
+- area: review
+  question: Do research and analysis gates pass independent review?
+  decision: Controls certification
+  status: open

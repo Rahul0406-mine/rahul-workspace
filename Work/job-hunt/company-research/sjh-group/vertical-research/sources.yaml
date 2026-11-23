@@ -1,0 +1,52 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://www.sjhgroup.com (and /about, /employee-ownership)
+  read: read in full via reader summary
+  date: '2026-11-19'
+  raw: raw/sjhgroup-home.md, raw/about-and-employee-ownership.md
+- id: s-02
+  url: https://find-and-update.company-information.service.gov.uk/company/10660656
+  read: read
+  date: '2026-11-19'
+  raw: raw/companies-house-10660656.md
+- id: s-03
+  url: https://www.sjhgroup.com/companies/st-jamess-house
+  read: read
+  date: '2026-11-19'
+  raw: raw/st-jamess-house-page.md
+- id: s-04
+  url: ZoomInfo sjh-group/475868069, Prospeo sjh-group-revenue, theorg.com/org/sjh-group
+  read: search excerpts only, not opened
+  date: '2026-11-19'
+- id: s-05
+  url: https://sjhgroup.substack.com/
+  read: read
+  date: '2026-11-19'
+  raw: raw/substack-page.md
+- id: s-06
+  url: https://www.linkedin.com/jobs/view/4489943091
+  read: not reachable, HTTP 429
+  date: '2026-11-19'
+  raw: raw/linkedin-posting-attempt.md
+- id: s-07
+  url: https://www.linkedin.com/company/sjh-group/
+  read: not reachable, HTTP 403
+  date: '2026-11-19'
+- id: s-08
+  url: 'web search: bespoke corporate commemorative publishing UK'
+  read: search excerpts only
+  date: '2026-11-19'
+- id: s-09
+  url: workspace Work/job-hunt/job-postings/current-postings.jsonl and The Shortlist 2026-11-15 raw
+  read: read
+  date: '2026-11-19'
+not_reached:
+- posting description text
+- LinkedIn company page
+- stjamess.org, SJH Studios and SJH Events pages
+- people page
+- X, Instagram, YouTube content
+- Companies House accounts and filings
+- Reddit, Glassdoor, any reviews
+- competitor sites beyond search excerpts

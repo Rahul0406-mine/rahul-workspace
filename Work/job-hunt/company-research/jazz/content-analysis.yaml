@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+limit: "Only the blog listing, the leaders post and the pain report were read. LinkedIn, X, YouTube, the live show and the Cloud Security Alliance survey page were not reached."
+blog:
+  source: https://jazz.security/blog/
+  window: 2026-03-03 to 2026-10-14 (about 7.5 months, 18 posts)
+  rate: about 2.4 posts a month, 8 posts in the first 8 days of launch week then slower
+  mix: "Product 6, Learn 4, News 5, Customer stories 1, DLP Sucks 1 (approximate, from category labels)"
+  label: observed
+campaign:
+  name: dlp.sucks
+  what: "A protest themed campaign site collecting DLP horror stories, a swag store, a live show series (episode 2 recapped 2026-06-26) and events"
+  label: observed
+patterns:
+- "Category creation by attacking the incumbent model (DLP is broken, DLP sucks), a loud brand for a security product."
+- "Statistics in the pain report come from third party studies with no sample size and some with no source; used as framing, not proof."
+- "Authority content: Gartner Cool Vendor, accelerator win, CrowdStrike Falcon listing, and a Luna Moth threat analysis by the chief executive."
+- "A single named marketing leader, Danielle Guetta, authors most posts."
+gaps_for_a_gtm_engineer:
+- "No evidence read of how campaign stories, report downloads or live show sign ups are captured, enriched and routed to sellers."
+- "A Boston sales team and a revenue operations director are being hired against a brand that generates attention; the link from attention to scored accounts is not visible."
+content_angles_for_rahul:
+- "Design a teardown of how a campaign site like dlp.sucks could feed a scored account list; label it a design, not a claim about Jazz internal systems."
+- "Do not claim knowledge of Jazz internal systems; only public pages were read."

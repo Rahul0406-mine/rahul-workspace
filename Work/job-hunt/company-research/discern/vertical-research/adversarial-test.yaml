@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Top three problems; round one strongest case against, round two a different route. Company data is private.'
+tests:
+- problem: 1. Outbound email volume and deliverability may be the bottleneck to pipeline in a small niche buyer pool
+  round1: 'Against: the posting says organic traffic should become pipeline, the company publishes many search pages, and a niche pool is small so volume may not be the limit.'
+  round2: 'Route: the posting itself. Two of five duties name deliverability or organic follow up, and one names events. No data on the share of pipeline by channel.'
+  result: survives as conditional; inferred
+- problem: 2. Upmarket trust against CSC and Cogency may slow deals
+  round1: 'Against: Discern claims SOC 2 Type 2, 800 plus clients and enterprise logos, and the incumbents have poor reviews per Discern own pages.'
+  round2: 'Route: rival pages and press release. Incumbent complaints come from Discern; no independent review read. Cannot confirm or refute.'
+  result: survives narrowed; inferred, interested sources
+- problem: 3. Fragile sales systems built fast may break as volume rises
+  round1: 'Against: the company is small and growing; fast built systems are normal and the new hire is the planned fix.'
+  round2: 'Route: posting text "built fast" and "harden", "document". Admission of fragility is direct but size is unknown.'
+  result: survives; observed admission, inferred size

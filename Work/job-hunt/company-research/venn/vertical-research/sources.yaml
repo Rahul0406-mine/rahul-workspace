@@ -1,0 +1,63 @@
+sources:
+  - id: vn-s01
+    url: "https://job-boards.greenhouse.io/venncity/jobs/4755173005"
+    what: "Employer posting"
+    date: "2026-11-19"
+    read: "page via fetch summary"
+  - id: vn-s02
+    url: "https://job-boards.greenhouse.io/venncity"
+    what: "Employer job board"
+    date: "2026-11-19"
+    read: "page via fetch summary"
+  - id: vn-s03
+    url: "https://venn.city"
+    what: "Company homepage"
+    date: "2026-11-19"
+    read: "page via fetch summary"
+  - id: vn-s04
+    url: "https://venn.city/resources"
+    what: "Company resources index"
+    date: "2026-11-19"
+    read: "page via fetch summary, titles only"
+  - id: vn-s05
+    url: "https://commercialobserver.com/2026/09/venn-zuma-proptech/"
+    what: "Trade press on the Zuma acquisition and funding"
+    date: "2026-09"
+    read: "page via fetch summary"
+  - id: vn-s06
+    url: "https://job-boards.greenhouse.io/venncity/jobs/4716429005"
+    what: "Forward Deployed Engineer posting"
+    date: "2026-11-19"
+    read: "page via fetch summary"
+  - id: vn-s07
+    url: "https://gtm-engineer-jobs.com/jobs/venn-gtm-engineer-47551730"
+    what: "Board listing"
+    date: "2026-11-19"
+    read: "page via fetch summary"
+  - id: vn-s08
+    url: "https://funnelleasing.com/best-eliseai-alternatives"
+    what: "Competitor vendor comparison content"
+    date: "2026"
+    read: "search excerpt only; vendor content, not neutral"
+  - id: vn-s09
+    url: "https://www.cbinsights.com/company/venn/alternatives-competitors"
+    what: "Competitor directory"
+    date: "2026"
+    read: "search excerpt only"
+  - id: vn-s10
+    url: "https://sacra.com/chat/h/0ebe33e5-4902-4ce1-82cb-66e2fddbc4b0/"
+    what: "Market commentary on the operating layer fight"
+    date: "2026"
+    read: "search excerpt only"
+  - id: vn-s11
+    url: "https://pulse2.com/venn-acquires-zuma/"
+    what: "Press on the acquisition"
+    date: "2026-09"
+    read: "search excerpt only"
+not_reached:
+  - "application form (not opened)"
+  - "company careers page linked from venn.city (address not opened)"
+  - "LinkedIn company page, founder and employee posts, X"
+  - "full text of every blog post (titles only)"
+  - "customer reviews, employee reviews, pricing (no pricing page exists)"
+  - "primary source for the Series B date and amount"

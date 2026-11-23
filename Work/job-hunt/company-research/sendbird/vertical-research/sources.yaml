@@ -1,0 +1,22 @@
+checked: '2026-11-14'
+sources:
+- {id: s-01, url: 'https://boards-api.greenhouse.io/v1/boards/sendbird/jobs/8895609002?questions=true', read: full JSON saved raw/job.json, type: primary, company hiring board}
+- {id: s-02, url: 'https://boards-api.greenhouse.io/v1/boards/sendbird/jobs', read: full JSON saved raw/board.json, type: primary}
+- {id: s-03, url: 'https://delight.ai/careers?gh_jid=8895609002', read: page fetched, job list empty by script, type: company}
+- {id: s-04, url: 'https://delight.ai', read: summary of home page via fetch tool, type: company}
+- {id: s-05, url: 'https://sendbird.com/pricing', read: summary via fetch tool, type: company}
+- {id: s-06, url: 'https://delight.ai/blog/product/delight-ai-the-next-chapter-of-sendbird', read: summary via fetch tool, type: company}
+- {id: s-07, url: 'https://delight.ai/blog', read: index summary, no post dates, type: company}
+- {id: s-08, url: 'https://www.ycombinator.com/companies/sendbird', read: summary via fetch tool, type: third party directory}
+- {id: s-09, url: 'https://www.clay.com/dossier/sendbird-funding', read: summary via fetch tool, type: third party}
+- {id: s-10, url: 'https://www.destinationcrm.com/Articles/CRM-News/CRM-Across-the-Wire/Sendbird-Launches-Delight.ai-172459.aspx', read: search excerpt only, type: trade press}
+- {id: s-11, url: 'https://demoday.co.kr/bm-analysis/101', read: search excerpt only, type: third party, weak}
+- {id: s-12, url: 'https://www.g2.com/compare/sendbird-vs-stream-chat', read: search excerpt only, type: review site}
+- {id: s-13, url: 'https://www.capterra.com/p/150851/SendBird/', read: search excerpt only, type: review site}
+unreachable:
+- crunchbase.com/organization/sendbird (403)
+- linkedin.com/company/sendbird (403)
+- trueup.io/co/sendbird (403, only search excerpt)
+- sendbird.com/about-us (404)
+- TechCrunch 2021 Series C url guessed (404)
+- Reddit, X, YouTube, podcasts, chief executive posts: not tried

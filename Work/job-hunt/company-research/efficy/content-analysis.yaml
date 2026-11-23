@@ -1,0 +1,13 @@
+checked: '2026-11-14'
+limit: 'Only the group blog index (eight posts, March to July 2026) and three posts were read. LinkedIn, X, YouTube and the product blog at efficy.com/blog-efficy were not reached.'
+blog:
+  source: https://www.efficy.com/group/blog/
+  window: 2026-03 to 2026-07
+  rate: about two posts a month
+  themes: ['agents need governed customer data', 'acquisition without absorbing brands', 'adoption over deployment', 'European practice not geography', 'sustainability']
+  label: observed
+patterns:
+- 'Positioning content for executives and investors, not buyer guides or comparisons; no search capture content seen.'
+- 'The adoption argument (deployed is not adopted) is also the buyer problem a go-to-market engineer would measure.'
+gaps_for_a_go_to_market_engineer:
+- 'No evidence read of outbound content, product usage triggered messaging or case study to sequence flows.'

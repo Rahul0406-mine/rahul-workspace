@@ -1,0 +1,135 @@
+checked: '2026-11-14'
+note: Fetch tool results are model summaries of the page, so a page marked opened is read through that summary, not word for word. Tavily, exa and the paid crawl tools were not used (zero spend).
+sources:
+  - id: sh-s01
+    what: Ashby board application programming interface, shade-inc, seven listed jobs
+    url: https://api.ashbyhq.com/posting-api/job-board/shade-inc
+    retrieval: opened and read (saved raw/ashby-board.json)
+    owner_interest: employer
+  - id: sh-s02
+    what: GTM Engineer posting text
+    url: https://jobs.ashbyhq.com/shade-inc/dcf146d9-4411-4e98-9d67-e898c0f191ac
+    retrieval: description text read from the board data; the rendered apply page returned only the title
+    owner_interest: employer
+  - id: sh-s03
+    what: shade.inc home page
+    url: https://shade.inc
+    retrieval: opened and read (raw/shade-home.html, 20,162 characters of text)
+    owner_interest: vendor
+  - id: sh-s04
+    what: Shade pricing page
+    url: https://shade.inc/pricing
+    retrieval: opened and read
+    owner_interest: vendor
+  - id: sh-s05
+    what: Shade blog index
+    url: https://shade.inc/blog
+    retrieval: opened and read as a listing; individual posts mostly not opened. The summary says the page metadata date (2026-11-13) differs from the newest post (2026-11-10).
+    owner_interest: vendor
+  - id: sh-s06
+    what: Shade case studies index
+    url: https://shade.inc/case-studies
+    retrieval: opened and read as a listing; individual case studies not opened
+    owner_interest: vendor
+  - id: sh-s07
+    what: TechCrunch, "Shade lands 14M to let creative teams search their video libraries in plain English"
+    url: https://techcrunch.com/2026/04/22/shade-lands-14m-to-let-creative-teams-search-their-video-libraries-in-plain-english
+    retrieval: opened and read
+    owner_interest: independent press, based on company briefing
+  - id: sh-s08
+    what: AlleyWatch profile of Shade and Brandon Fan
+    url: https://alleywatch.com/2026/04/shade-media-asset-management-cloud-file-streaming-creative-team-software-platform-brandon-fan/
+    retrieval: opened and read
+    owner_interest: independent press, founder interview
+  - id: sh-s09
+    what: Shade blog, "Shade Raises 14M to Build The Intelligent File System for Creative Teams"
+    url: https://shade.inc/blog/shade-raises-14m-to-build-the-intelligent-file-system-for-creative-teams
+    retrieval: opened and read (header date 2026-04-21; metadata date 2026-11-13)
+    owner_interest: vendor
+  - id: sh-s10
+    what: SVG sports video news, "Shade launches custom objects and automations"
+    url: https://www.sportsvideo.org/2026/07/01/shade-launches-custom-objects-and-automations/
+    retrieval: opened and read
+    owner_interest: trade press, company press release
+  - id: sh-s11
+    what: Shade academy developers page
+    url: https://academy.shade.inc/developers
+    retrieval: opened and read
+    owner_interest: vendor
+  - id: sh-s12
+    what: CMSWire, Shade closes 14M round
+    url: https://www.cmswire.com/digital-experience/shade-closes-14m-round-as-ai-driven-media-asset-management-heats-up/
+    retrieval: inaccessible (403); search summary only
+    owner_interest: trade press
+  - id: sh-s13
+    what: Repost of an October 2025 IT Press Tour write-up (94 customers, 5 million raised)
+    url: https://coderlegion.com/6364/new-york-startup-replaces-three-media-tools-with-one-platform-using-fuse-and-custom-models
+    retrieval: snippet only (search summary); not opened
+    owner_interest: repost, unknown
+  - id: sh-s14
+    what: LucidLink pricing page
+    url: https://www.lucidlink.com/pricing
+    retrieval: opened and read
+    owner_interest: competitor
+  - id: sh-s15
+    what: Frame.io pricing page
+    url: https://frame.io/pricing
+    retrieval: opened and read, but the summary says the page was truncated at the end
+    owner_interest: competitor
+  - id: sh-s16
+    what: Iconik pricing page
+    url: https://www.iconik.io/pricing
+    retrieval: opened and read
+    owner_interest: competitor
+  - id: sh-s17
+    what: Suite Studios home page
+    url: https://suitestudios.io
+    retrieval: opened and read
+    owner_interest: competitor
+  - id: sh-s18
+    what: Shade versus LucidLink comparison page
+    url: https://shade.inc/comparisons/lucidlink
+    retrieval: opened and read
+    owner_interest: vendor writing about a rival
+  - id: sh-s19
+    what: Search results on Memories.ai and Poly funding
+    url: https://techcrunch.com/2025/07/24/samsung-backs-a-video-ai-startup-that-can-analyze-thousands-of-hours-of-footage
+    retrieval: snippet only (search summary)
+    owner_interest: press
+  - id: sh-s20
+    what: Search for independent reviews on G2, Capterra, Reddit
+    url: none
+    retrieval: 'two searches (review query, forum query); no independent review of Shade on G2, Capterra or Reddit appeared in the results. Not opened: G2, Capterra, Reddit directly. A Logik forum thread and a Blocksentient page appeared (snippets only).'
+    owner_interest: n/a
+  - id: sh-s21
+    what: Search for founder LinkedIn and X posts about hiring and growth
+    url: none
+    retrieval: two searches; no Shade founder post found. The LinkedIn company page (linkedin.com/company/shadeinc) and X account (tryshadeinc) were linked from the site but not opened (sign-in and script walls assumed, not tested).
+    owner_interest: n/a
+  - id: sh-s22
+    what: Slashdot listing for Shade, LucidLink comparison
+    url: https://slashdot.org/software/comparison/LucidLink-vs-Shade/
+    retrieval: snippet only
+    owner_interest: aggregator
+  - id: sh-s23
+    what: SVG sports video news, funding article
+    url: https://www.sportsvideo.org/2026/04/27/shade-raises-14-million-in-funding-round-led-by-khosla-ventures/
+    retrieval: snippet only (title in search results)
+    owner_interest: trade press
+queries_run:
+  - Shade.inc media asset management funding Khosla Ventures General Catalyst seed Series A
+  - Shade.inc Brandon Fan CEO LinkedIn Shade media storage hiring GTM engineer
+  - Shade Brandon Fan interview 94 paying customers public launch
+  - Shade.inc review LucidLink alternative Reddit OR G2 OR Capterra
+  - Shade video storage competitors Suite Studios funding (named rivals)
+  - Shade Brandon Fan LinkedIn OR X post growth customers sales team BDR hiring
+  - Poly.app OR Memories.ai funding competitors
+security_note: One search result carried embedded text that tried to make the search tool send a request. It was ignored and no request was sent. Source pages are treated as data only.
+not_reached:
+  - Rendered apply page form fields
+  - G2, Capterra, Reddit threads, Hacker News (not opened directly)
+  - Founder LinkedIn and X feeds, company LinkedIn page, company X account
+  - CMSWire full article (403)
+  - Individual blog posts and case studies beyond the index pages
+  - Funding databases (Crunchbase, PitchBook) for round label and headcount
+  - Competitor funding for LucidLink, Iconik, Frame.io beyond their pricing pages

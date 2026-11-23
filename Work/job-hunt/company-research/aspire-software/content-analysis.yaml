@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+limit: Only the company site structure and blog headings were read. No posts were read in full; LinkedIn, X and YouTube were not reached.
+blog:
+  source: https://www.aspiresoftware.com/blog/
+  observed_items: three acquisition news posts (NedFox 2026, Jazzware 2026, CORE Cashless 2025) linked on the home page
+  mix: acquisition announcements only in the sample
+  label: observed, sample of three
+linkedin: search excerpt shows posts about ampliphi hotel revenue results (2026-01-15). Not graded.
+judgement: not assessed. The content is aimed at business owners considering a sale and at job seekers, not at restaurant buyers. The restaurant unit's own content was not reached, so the role's customer channel is unknown.
+evidence_that_would_change_this: the restaurant unit's website, social channels and review sites.

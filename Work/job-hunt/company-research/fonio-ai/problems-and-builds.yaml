@@ -1,0 +1,27 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures. Builds are hypothetical, on public or synthetic data, and prove nothing about fonio internals.
+problems:
+- rank: 1
+  problem: Outbound email at 6 to 7 figures a month depends on deliverability; a prior large domain setup reportedly failed and was measured with untrusted dashboards, so a failure repeats cost and sender reputation damage across ten markets.
+  size: 5
+  impact: 5
+  label: claimed and inferred
+  build: "A deliverability monitoring design and small working version on synthetic sending data (no real sending): per-domain inbox placement test plan, bounce and complaint thresholds, auto-pause rules, one dashboard that cross-checks provider numbers against seed inbox tests. Labelled hypothetical."
+- rank: 2
+  problem: Net revenue retention below 100 percent with no trial means growth needs continuous new customer acquisition; sales hiring (about 40 sellers) will need lead scoring, routing and consistent data from day one.
+  size: 5
+  impact: 4
+  label: claimed and inferred
+  build: "A lead scoring and routing sketch on a public list of small businesses (dentists, property managers) in two markets: enrichment, fit score, who gets a sales call versus the self-serve path, as one page design and a small spreadsheet version."
+- rank: 3
+  problem: Ten markets, each with its own language, sender reputation, data sources and copy; the Brazil campaign already hurt European revenue once.
+  size: 4
+  impact: 4
+  label: claimed and inferred
+  build: A per-market list building and copy variant template (German first, then one more) with A/B test log, using public directories; shows the structure of the loop the posting asks for.
+- rank: 4
+  problem: Many tools (352 per the chief executive) and a customer relationship system planned late; stack sprawl risks inconsistent data between outbound, product usage and billing.
+  size: 3
+  impact: 3
+  label: claimed
+  build: A stack map and data contract between sending tool, enrichment, customer relationship system and product signals.

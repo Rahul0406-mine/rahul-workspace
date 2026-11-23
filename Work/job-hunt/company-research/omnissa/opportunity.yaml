@@ -1,0 +1,50 @@
+company: Omnissa
+checked: '2026-11-14'
+role:
+  title: Founding GTM Engineer
+  title_class: core title (Founding GTM Engineer, decision 210)
+  requisition: R-102402
+  reports_to: 'not stated in the posting; hypothesis only, the revenue operations or revenue strategy organisation, see vertical-research/findings.yaml'
+  posting_url: https://omnissa.wd501.myworkdayjobs.com/en-US/Omnissa_External_Career_Site/job/Remote---Georgia/Founding-GTM-Engineer_R-102402-1
+  apply_url: https://omnissa.wd501.myworkdayjobs.com/en-US/Omnissa_External_Career_Site/job/Remote---Georgia/Founding-GTM-Engineer_R-102402-1?source=LinkedIn
+status_now:
+  open: true
+  evidence: Workday public jobs interface (cxs) returned the full posting on 2026-11-14 with canApply true, posted true, startDate 2026-10-28, "Posted 17 Days Ago"; the same role appears in the board search list.
+  label: observed
+  caveat: Page presence and a live apply flag are not verified hiring intent. The apply form fields were not opened (the form needs an account and script). Applicant count not available.
+  record_correction: The posting record says "role not checkable". It is checkable through the Workday interface and is open.
+workplace:
+  posting_text: 'Location: Anywhere US/Remote. Hybrid if located near Atlanta or Mountain View offices'
+  workday_primary_location: Remote - Georgia
+  workday_additional_locations: Remote - New York, Remote - North Carolina, Remote - Washington DC, Remote - Washington, Remote - California
+  requisition_office: USA-GA-Office-Atlanta
+  verdict: Remote inside the United States (six listed remote locations), hybrid only if living near the Atlanta or Mountain View offices. The record field "Atlanta, GA" is only the requisition office; it is not an onsite requirement.
+  label: observed, posting text and Workday fields agree
+  record_correction: The posting record says remote "unknown"; the text states remote within the United States.
+eligibility:
+  india: unknown. The posting says "Anywhere US/Remote", country United States, and "This job requisition is not eligible for employment-based immigration sponsorship by Omnissa." No source says an applicant based in India is considered. Per the workspace rule this stays unknown, and location never rejects the role.
+  work_authorization: United States work authorization appears required (inferred from the sponsorship sentence); not verified with the employer.
+pay:
+  base: 160,000 to 200,000 dollars a year plus possible corporate bonus, employee ownership, benefits
+  inside_accepted_band: above the 60k to 150k band at the top; accepted, no automatic advantage for disclosed salary
+  label: observed
+requirements_quoted:
+- '5+ years building GTM systems in B2B software, as a GTM engineer, growth or business systems engineer, data or analytics engineer, or software engineer.'
+- 'Hands-on Clay experience in a production environment (workflow design, enrichment, scoring, credit management); Strong Salesforce skills (HubSpot or Marketo is a plus).'
+- "Bachelor's degree in computer science, data science, or engineering, or a related degree and equivalent experience (5+ years)"
+- 'Experience using large language models in production workflows, including prompt design and output validation, and daily use of current artificial intelligence tools and Model Context Protocol servers (quoted, spelled out).'
+- 'A builder''s track record: you''ve scoped, shipped, and driven adoption of something new.'
+tools_named: Clay, Salesforce, HubSpot, Marketo, JavaScript, Python, structured query language, JSON, enrichment providers, Model Context Protocol tools
+mandate_quoted:
+- 'We’re hiring our first GTM Engineer! As the founding hire, you will define what GTM Engineering looks like at Omnissa: the vision, the roadmap, the stack, and how the function grows from here.'
+- 'You will write the roadmap and you will also ship it.'
+- 'Own Clay end to end, and build connected workflows across Salesforce, our enrichment providers and the rest of the GTM stack.'
+- 'Assess and strengthen our Clay foundation. Ramp on what’s already built, find the gaps'
+rahul_fit_map:
+  five_years_experience: gap (no prior job; posting offers no lower bar except the degree equivalence)
+  degree: unknown (degree and graduation year unknown)
+  clay_production: gap or unknown, to be settled by Rahul's confirmed answers
+  salesforce: gap or unknown
+  coding_apis_json_sql: partial, basic coding with mostly artificial intelligence assistance (confirmed scope)
+  large_language_model_workflows: local demonstrations only, no production use
+  verdict: 'a senior, leader level role. Honest read: very high bar on experience. Research it as a company case; do not draft an application until Rahul decides (applications deferred, decision 221).'

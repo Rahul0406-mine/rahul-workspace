@@ -1,0 +1,70 @@
+checked: '2026-11-14'
+claims:
+- id: om-c01
+  claim: The Founding GTM Engineer role is open now
+  evidence: observed, Workday interface returned the posting with canApply true, 2026-11-14, startDate 2026-10-28
+  source: s-01
+- id: om-c02
+  claim: The role is remote within the United States, hybrid only near Atlanta or Mountain View
+  evidence: observed, posting text and six remote locations on the requisition agree
+  source: s-01
+- id: om-c03
+  claim: Base pay 160,000 to 200,000 dollars
+  evidence: observed
+  source: s-01
+- id: om-c04
+  claim: It is the company's first GTM engineer
+  evidence: claimed, posting text "our first GTM Engineer"
+  source: s-01
+- id: om-c05
+  claim: The company is the former VMware End User Computing business, owned by KKR after a roughly 4 billion dollar purchase from Broadcom (2024-07-01)
+  evidence: observed, company launch release and about page
+  source: s-04, s-05
+- id: om-c06
+  claim: Annual recurring revenue above 1.5 billion dollars and 26,000 customers
+  evidence: claimed, company, dated July 2024 and repeated on the careers page 2026-11-14; the about page says over 1 billion
+  source: s-04, s-05, s-09
+- id: om-c07
+  claim: About 4,000 employees
+  evidence: claimed, company, July 2024 and careers page
+  source: s-05, s-09
+- id: om-c08
+  claim: The posting record headcount of 3,352 is correct
+  evidence: unverified, no primary source; conflicts with the company figure
+  source: none
+- id: om-c09
+  claim: The record funding "not found" means no funding exists
+  evidence: wrong framing; the company is a carve out acquired for about 4 billion dollars, no rounds
+  source: s-05
+- id: om-c10
+  claim: Amit Singh became chief executive officer on 2026-09-28, replacing Shankar Iyer
+  evidence: observed in trade press carrying the company release
+  source: s-06
+- id: om-c11
+  claim: A Vice President of Revenue Strategy and Operations was posted 2026-10-21, one week before the founding role
+  evidence: observed
+  source: s-03
+- id: om-c12
+  claim: Horizon bundle prices were adjusted on 2026-05-04
+  evidence: claimed by a reseller, excerpt only
+  source: s-11
+- id: om-c13
+  claim: Customers or partners are leaving because of Horizon price increases
+  evidence: unverified, only competitor marketing says so
+  source: s-13
+- id: om-c14
+  claim: Omnissa is a Leader in the 2026 Gartner Magic Quadrant for Endpoint Management Tools
+  evidence: claimed, company; Gartner page not opened
+  source: s-06, s-14
+- id: om-c15
+  claim: Elara pricing and packaging are not yet announced
+  evidence: observed in analyst article, September to November 2026
+  source: s-07
+- id: om-c16
+  claim: The company blog shows no customer stories in the front page listing
+  evidence: observed, nine posts only, customers page not opened
+  source: s-10
+- id: om-c17
+  claim: India based applicants are eligible
+  evidence: unknown, no source says so; posting says Anywhere US/Remote and offers no sponsorship
+  source: s-01

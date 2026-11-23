@@ -1,0 +1,73 @@
+checked: '2026-11-14'
+note: A gap here is a public information or product gap, not proof of an internal failure. None was checked against a changelog because no changelog was found on the site (sitemap lists no changelog or documentation section).
+gaps:
+  - id: pg-01
+    gap: No named paying customer or case study published
+    actor: Buyer security lead doing vendor due diligence
+    workflow_step: Evaluation and approval
+    claims: pm-c13
+    speaker_and_interest: Observation by us from company pages
+    strength: moderate (three company pages read)
+    competing_explanation: A young company may be under confidentiality terms with security buyers, or customers may not allow naming
+    current_check: Three pages read 2026-11-14; blog posts and Labs not fully searched
+    next_test: Search every blog and Labs entry for a named customer
+  - id: pg-02
+    gap: False positive claim of under 1 percent has no published method or sample
+    actor: Security engineer reading findings
+    workflow_step: Triage of reported findings
+    claims: pm-c11, pm-c15, pm-c22
+    speaker_and_interest: Company claim; the rival survey is interested
+    strength: weak to moderate
+    competing_explanation: A method may be in the sample report which was not opened
+    current_check: Sample report not opened
+    next_test: Read the sample report and the solution briefs
+  - id: pg-03
+    gap: Headline prevented damage numbers differ by ten times between the homepage and the launch post
+    actor: Buyer and any journalist
+    workflow_step: Trust
+    claims: pm-c08, pm-c09, pm-c10
+    speaker_and_interest: Company
+    strength: observed conflict
+    competing_explanation: Different counting period or a typing difference
+    current_check: Both pages read; not asked of the company
+    next_test: Check whether either page has changed
+  - id: pg-04
+    gap: No dollar prices
+    actor: Small company buyer comparing rivals
+    workflow_step: Shortlisting
+    claims: pm-c14, pm-c20
+    speaker_and_interest: Company; rival pages also hide prices (XBOW withdrew list prices)
+    strength: observed
+    competing_explanation: Category norm is quoted pricing; scoped pricing is hard to publish
+    current_check: Pricing page read
+    next_test: Compare how many of the long list publish a price
+  - id: pg-05
+    gap: SOC 2 Type I only listed, not Type II
+    actor: Enterprise procurement
+    workflow_step: Security review
+    claims: pm-c17
+    speaker_and_interest: Company
+    strength: observed
+    competing_explanation: Type II needs an observation window; a company founded in 2025 or 2026 may not yet have one
+    current_check: Page read
+    next_test: Look for a trust centre page
+  - id: pg-06
+    gap: Sign in still on the old hex.co domain after the July 2026 rename
+    actor: Customer and new visitor
+    workflow_step: Sign in and trust
+    claims: pm-c07
+    speaker_and_interest: Company blog
+    strength: observed; small
+    competing_explanation: Deliberate transition
+    current_check: Rename post read
+    next_test: Open the sign in link
+  - id: pg-07
+    gap: No public independent review or community discussion
+    actor: Buyer checking references
+    workflow_step: Evaluation
+    claims: pm-c23
+    speaker_and_interest: Our search
+    strength: weak (two searches, search tool coverage limited)
+    competing_explanation: Company is about a year old and sells by direct outreach
+    current_check: Not found in the sources searched
+    next_test: Search review sites and Reddit with tools that can read them

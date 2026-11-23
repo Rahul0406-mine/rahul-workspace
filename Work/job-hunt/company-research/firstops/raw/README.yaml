@@ -1,0 +1,4 @@
+note: No raw page dumps saved. Pages were read through the free fetch tool, which returns a model-written answer to a question, not the full page text. The stored LinkedIn text is in Work/job-hunt/job-postings/current-postings.jsonl (company_key firstops).
+checked: '2026-11-14'
+pages_read: [firstops.dev home, /pricing, /compare, /dental, LinkedIn posting (two fetches)]
+not_reachable: [firstops.dev/research (404), any careers page (none linked), any founder or team page (none found), the application form (listing closed)]

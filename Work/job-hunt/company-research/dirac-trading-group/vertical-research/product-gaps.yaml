@@ -1,0 +1,17 @@
+checked: '2026-11-15T15:50:04'
+status: No product absence established.
+conditional_gaps:
+- problem: Poor lot-to-buyer matching may trap inventory capital
+  test: Replay stock lots and outcomes against ranked buyer candidates, retaining channel constraints.
+  alternative: Current traders may already match effectively; software adds capacity.
+- problem: Channel restrictions may conflict with broad buyer reach
+  test: First establish legal linkage, then audit permitted-channel rules against actual sale destinations.
+  alternative: Identity may differ or existing controls may be strong.
+- problem: Slow response routing may waste perishable buying intent
+  test: Measure inbound arrival, assignment and first substantive response times.
+  alternative: Existing routing may already meet that target.
+research_gaps:
+- Primary customer evidence
+- Current competitor pricing and changelogs
+- Current role availability and application fields
+- Internal baseline and tool ownership

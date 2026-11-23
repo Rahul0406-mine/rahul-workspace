@@ -1,0 +1,27 @@
+checked: '2026-11-15T15:50:04'
+status: Two written reasoning rounds; no independent or empirical test
+tests:
+- problem: Poor lot-to-buyer matching may trap inventory capital
+  round_one:
+    strongest_countercase: Current traders may already match effectively; software adds capacity.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Replay stock lots and outcomes against ranked buyer candidates, retaining channel constraints.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Channel restrictions may conflict with broad buyer reach
+  round_one:
+    strongest_countercase: Identity may differ or existing controls may be strong.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: First establish legal linkage, then audit permitted-channel rules against actual sale destinations.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Slow response routing may waste perishable buying intent
+  round_one:
+    strongest_countercase: Existing routing may already meet that target.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Measure inbound arrival, assignment and first substantive response times.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.

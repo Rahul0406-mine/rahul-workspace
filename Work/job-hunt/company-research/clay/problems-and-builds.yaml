@@ -1,0 +1,123 @@
+checked: '2026-11-14'
+status: first pass, no independent review. Ranked by size and impact only (decision 237). Difficulty and Rahul's experience never lower a rank or a build. A score describes the stakes if the problem is material, not demonstrated loss.
+problems:
+- rank: 1
+  problem: Coding agents and in-house builds may substitute for a workflow product
+  size: 5
+  impact: 5
+  label: inferred
+  size_reason: Every Clay buyer with engineers could build instead
+  impact_reason: Could cap growth at the technical end of the market
+  supports: cv-05 cf-02
+  strongest_alternative: Operators and marketers are the main users and Clay already ships a coding agent plugin
+  evidence_that_changes_it: Win and loss reasons; share of customers who also use coding agents for enrichment
+- rank: 2
+  problem: Two meter credit pricing (actions plus data credits) may hurt agencies, small teams and experimentation
+  size: 5
+  impact: 4
+  label: observed meters, inferred effect
+  size_reason: Every paid account meets both meters
+  impact_reason: Clay itself names lower conversion and reduced experimentation as risks
+  supports: cv-01 cv-02 cv-03 cf-03
+  strongest_alternative: Data costs fell 50 to 90 percent and empty results are free
+  evidence_that_changes_it: Churn and conversion by plan; support tickets about bills
+- rank: 3
+  problem: Data is largely resold from providers, so margin and defensibility depend on suppliers
+  size: 4
+  impact: 5
+  label: claimed by rival, inferred
+  size_reason: Data credits are a main revenue line
+  impact_reason: Enterprise economics and supplier terms could move margin
+  supports: cv-05 cv-07
+  strongest_alternative: Workflow, agents and built tables create the switching cost, not the data
+  evidence_that_changes_it: Gross margin; supplier concentration
+- rank: 4
+  problem: Learning curve and wasted credits slow first value
+  size: 4
+  impact: 4
+  label: observed, excerpt only
+  size_reason: Affects every new account
+  impact_reason: Could move activation and word of mouth
+  supports: cv-03 cv-04 cf-04
+  strongest_alternative: Templates, community and support score 9.1 may offset
+  evidence_that_changes_it: Time to first working table; activation rate
+- rank: 5
+  problem: A usage priced product needs churn and expansion signals joined to billing and product use
+  size: 4
+  impact: 4
+  label: inferred from the customer experience role
+  size_reason: All paid accounts, especially enterprise
+  impact_reason: Renewal and expansion are a large share of revenue at this stage
+  supports: cv-10 cf-05
+  strongest_alternative: Clay may already use Gainsight style tools plus its own Signals
+  evidence_that_changes_it: The current customer success stack
+- rank: 6
+  problem: The self learning revenue engine claim is graded by the company itself
+  size: 4
+  impact: 4
+  label: claimed; one critic
+  size_reason: A headline of the agent strategy
+  impact_reason: Trust of enterprise buyers
+  supports: cv-11 cv-06
+  strongest_alternative: Early customer results may exist but are unpublished
+  evidence_that_changes_it: Independent customer outcomes
+- rank: 7
+  problem: The move to enterprise may strain the agency community that built Clay
+  size: 3
+  impact: 4
+  label: inferred
+  size_reason: One large segment and the community
+  impact_reason: Agencies spread the product and the GTM engineer role
+  supports: cv-06 cv-02
+  strongest_alternative: Agencies grew with Clay; enterprise adds, not replaces
+  evidence_that_changes_it: Agency share of revenue
+- rank: 8
+  problem: Public numbers conflict (prices, customer counts, staff)
+  size: 3
+  impact: 3
+  label: observed
+  size_reason: One trust signal across pages
+  impact_reason: Weakens headline claims and buyer confidence at the margin
+  supports: cv-12 cf-06
+  strongest_alternative: Definitions differ and are explained elsewhere
+  evidence_that_changes_it: Clay clarifies on the page
+builds:
+- id: cb-01
+  for_problem: 2
+  name: Credit cost forecaster and waste detector
+  decision: Whether a planned table fits a budget and which steps waste credits
+  full_system_and_boundary: Replay synthetic tables through the published two meters and rival unit prices; flag empty-result and repeated-input waste; state units differ
+  inputs_and_access: Level two published rates; level three synthetic tables labelled synthetic; no real customer data
+  existing_alternative: The pricing page and in-product estimates (not checked)
+  what_is_hard: Realistic workloads; unlike units across rivals; price page conflicts (167 vs 185)
+  outcome_and_baseline: Fewer bill surprises; baseline unknown
+  main_failure: Calculator on a stale price shape
+  stop_condition: Clay already shows accurate estimates
+  learning_needed: Spreadsheet or script modelling
+- id: cb-02
+  for_problem: 5
+  name: Customer health score on synthetic usage
+  role_link: GTM Engineer, customer experience
+  decision: Which account needs a human before renewal, expansion or nothing
+  full_system_and_boundary: Synthetic usage and billing events scored for health, churn signal and expansion, routed to an action list, built on the free Clay plan with the limits stated (no CRM sync, no HTTP on free)
+  inputs_and_access: Level three synthetic data only; Clay free plan
+  existing_alternative: Manual review and Gainsight style tools
+  what_is_hard: Scoring from sparse events; no real outcomes to validate
+  outcome_and_baseline: A transparent scoring rule; no real result claimed
+  main_failure: Treating a synthetic score as evidence
+  stop_condition: Free plan blocks the core steps
+  learning_needed: Clay tables, SQL or Python (a gap, not a reason to cut scope)
+- id: cb-03
+  for_problem: none (role evidence)
+  name: Inbound speed-to-lead and funnel instrumentation on synthetic leads
+  role_link: GTM Engineer, Marketing
+  decision: Which leads deserve fast follow-up and whether qualification criteria still hold
+  full_system_and_boundary: Synthetic inbound leads enriched, scored, routed, with a funnel view and a check of the marketing qualified lead rule against later outcomes
+  inputs_and_access: Level three synthetic leads; free plan
+  existing_alternative: Manual routing
+  what_is_hard: Outcome labels are invented; free plan limits
+  outcome_and_baseline: A working demonstration; no business result claimed
+  main_failure: Fitting the rule to invented outcomes
+  stop_condition: Free plan too limited
+  learning_needed: Funnel metrics, Clay tables
+three_tests: 'Commercial: inspect the burden with company data (not available). Policy: compare against the manual alternative. Technical: freeze the rule and test on labelled fixtures. None executed. Synthetic execution proves neither need nor value.'

@@ -1,0 +1,53 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: competitor-positioning
+miro_pages: 135-137
+source:
+  kind: adapted
+  notion_prompts:
+  - Discovering Competitor USPs and UVPs from Websites and LinkedIn Profiles
+  - Positioning Statement
+  - Competitor Analysis
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- company_site
+- competitors
+- customer_stories
+- customer_problems
+- frame_research_output
+- research_output
+research_prompt:
+  role: Positioning researcher reading how competitors describe themselves.
+  goal: Collect how [company] and each competitor state their unique selling point and value promise on their own
+    websites and public profiles, and what the customers use as the reason to choose.
+  inputs:
+  - company
+  - company_site
+  - competitors
+  - customer_stories
+  - customer_problems
+  rules:
+  - Take the exact headline and sub headline from each home page and the main comparison or product page, with link
+    and date.
+  - Add what customers say they chose it for, from stories or reviews, kept apart from the company's wording.
+  - No axes are chosen here; collect words only.
+  output_format: 'A table: company or competitor, exact headline, claimed unique selling point, customer stated
+    reason to choose, links, claim ids.'
+analysis_prompt:
+  role: Positioning analyst placing [company] against its competitors.
+  goal: Derive two axes from what buyers say they choose on, place [company] and the top competitors on them, and
+    name the open space.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - competitors
+  - customer_problems
+  rules:
+  - Axes come from buyer evidence (stories, reviews, buyer jobs), never from axes chosen to make the company win.
+  - If the evidence cannot support two axes, say so and show one.
+  - Placement is a hypothesis with the reason per position; mark any position resting on the company's own claim.
+  - Name any open space and label it hypothesis; say what evidence would show a buyer wants it.
+  output_format: The two axes with the buyer evidence for each, a placement table (name, x, y, reason, claim ids),
+    and one paragraph on the open space labelled hypothesis.

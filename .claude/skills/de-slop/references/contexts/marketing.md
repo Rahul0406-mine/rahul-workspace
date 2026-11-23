@@ -25,7 +25,7 @@ Blunt, fact-first, personal-story-as-receipt. Leads with a real stance or a real
 - Do not apply growth-playbook hook/image engineering (e.g. Founder OS's value-dense-image or curiosity-gap tactics) to a personal/reflective post. Those tactics are for posts that are themselves about tactics — using them on a reflective post directly contradicts his own stated stance (see voice.md section 6).
 
 ## What "done" looks like
-No fixed ask for most LinkedIn posts, so grade voice and factual accuracy. If a post claims a result or metric, it must trace to a study note in `Second Brain/study/` (nothing else counts as evidence).
+No fixed ask for most LinkedIn posts, so grade voice and factual accuracy. If a post claims a result or metric, it must trace to a study note in `brain/MACHINE/knowledge/study/` (nothing else counts as evidence).
 
 ## On-profile example
 The first post (drafted 2026-07-21, "I am officially unemployed as of July 4th, 2026..."). Provisional: real content Rahul actually wrote, not yet confirmed published. Why it's on-profile: factual specific opener, no hype, admits laziness/frustration/consumption-without-output directly, closes on a real mechanism (sorted his knowledge, will read and share as he goes) and a stance, not a motivational platitude. Update this note once it actually ships, and swap in the published version if the final differs.

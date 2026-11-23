@@ -1,0 +1,250 @@
+# Flow of GTM-Strategist/gtm-strategist-skills (pinned a5ead26). Source: README, CLAUDE.upstream.md, my-gtm-context.md, the Before You Start sections of gtm-foundations and crafting-positioning, the task headings of all 12 skills, and the bodies of executing-sales Tasks 4 and 6 and validating-customers Task 6. Read 2026-10-30.
+# mark: read = body or heading opened; inferred = task description not opened. The 12 skill files total 4,974 lines; I opened about 500.
+# The repo is a methodology, not a program: no code, 12 SKILL.md in dot-claude.upstream/skills/, one context file the user fills, and an outputs/ folder where every deliverable is saved as outputs/NN-task-name.md.
+# Tasks per phase counted from headings: 11, 9, 7, 9, 7, 5, 6, 9, 7, 9, 11, 10 = 100, which matches the README.
+repo: gtm-strategist-skills
+title: "gtm-strategist-skills: Maja Voje's 12-phase, 100-task go-to-market method, one phase feeding the next"
+why: "A staged path from the founder's endgame to a running sales system; only about 7 of 100 tasks touch prospecting."
+lanes:
+  - {id: intake, label: "1 Understand the market", stage: "Retrieve"}
+  - {id: qualify, label: "2 Shape the offer", stage: "Analyse"}
+  - {id: draft, label: "3 Prepare to launch", stage: "Create"}
+  - {id: approve, label: "4 Launch", stage: "Gate"}
+  - {id: send, label: "5 Build the system", stage: "Act"}
+  - {id: store, label: "6 Run marketing and sales", stage: "Store and route"}
+stages:
+  - id: p1
+    lane: intake
+    name: "Phase 1 Foundations: 11 tasks"
+    trigger: "A user starts a GTM strategy"
+    in: "my-gtm-context.md (product and target market at minimum)"
+    out: "One-page endgame canvas, GTM power hour, SWOT, problem space, value proposition canvas, LinkedIn profile, email collection, domain and profiles, 90-day plan, analytics, mindset"
+    mark: read
+    why: "Stops and asks if the product or target market is empty. Asks the user direct questions and does not fill answers from assumptions."
+  - id: p2
+    lane: intake
+    name: "Phase 2 Collecting intelligence: 9 tasks"
+    trigger: "Foundations done"
+    in: "Phase 1 outputs"
+    out: "Beachhead segments, market-problem map, validation methods, 20 or more interviews, survey, competitor analysis, mood boards, competitor ads and emails, buying from competitors"
+    mark: read
+    why: "Headings read."
+  - id: p3
+    lane: intake
+    name: "Phase 3 Validating customers: 7 tasks"
+    trigger: "Intelligence collected"
+    in: "Beachhead segments and interviews"
+    out: "Assumption map and experiments, minimum viable idea, alpha test with 10 or more prospects, community launch in 5 to 10 communities, reverse-engineered archetype, customer archetype, decision making unit"
+    mark: read
+    why: "Headings read."
+  - id: icp
+    lane: intake
+    name: "Customer archetype (task 6 of phase 3): early customer, ideal customer, persona"
+    trigger: "Interviews, alpha tests and community results exist"
+    in: "Evidence counts and a Sean Ellis score"
+    out: "outputs/03-customer-archetype.md with a confidence level of low, medium or high from sample size, then jobs to be done"
+    mark: read
+    why: "The prospecting-relevant output: the later outbound list must match this validated profile."
+  - id: p4
+    lane: qualify
+    name: "Phase 4 Building product: 9 tasks"
+    trigger: "Archetype validated"
+    in: "Archetype and value proposition"
+    out: "Jobs to be done value proposition, roadmap, ownership and tools, MVP, metrics, tracking plan, bug hunting, usability tests with 5 to 10 testers, pre-mortem and FAQ"
+    mark: read
+    why: "Headings read."
+  - id: p5
+    lane: qualify
+    name: "Phase 5 Setting pricing: 7 tasks"
+    trigger: "Product defined"
+    in: "Competitor analysis, archetype"
+    out: "Competitor pricing mood board, hypothesis and value metrics, willingness to pay research, business model, offers, pricing workshop, review schedule"
+    mark: read
+    why: "Headings read."
+  - id: p6
+    lane: qualify
+    name: "Phase 6 Crafting positioning: 5 tasks"
+    trigger: "Pricing and archetype exist"
+    in: "Competitor analysis (phase 2), validated archetype (phase 3), value proposition, pricing (phase 5)"
+    out: "Positioning statement, differentiated value propositions, messaging template, minimum visual identity, messaging test"
+    mark: read
+    why: "If a required input is missing it names the phase to finish first, but lets the user continue with the assumptions flagged."
+  - id: p7
+    lane: draft
+    name: "Phase 7 Preparing launch assets: 6 tasks"
+    trigger: "Positioning done"
+    in: "Positioning and messaging"
+    out: "Website 1.0, demo, media kit, pitch deck, press release, legal pages"
+    mark: read
+    why: "Headings read."
+  - id: p8
+    lane: draft
+    name: "Phase 8 Building the communication engine: 9 tasks"
+    trigger: "Launch assets ready"
+    in: "Messaging"
+    out: "GTM motions, channels, funnel projection, 5 or more social posts, newsletter, 5 or more social proof statements, marketplace strategy, budget, launch plan to the team"
+    mark: read
+    why: "Headings read."
+  - id: p9
+    lane: approve
+    name: "Phase 9 Executing launch: 7 tasks"
+    trigger: "Launch plan presented"
+    in: "Launch plan"
+    out: "Support network of 50 or more colleagues, tracking links, launch email, war room, launch event, response optimisation, screenshots of everything"
+    mark: read
+    why: "Headings read. Lane is my judgment: it is the moment of launch rather than an approval step."
+  - id: p10
+    lane: send
+    name: "Phase 10 Building the GTM system: 9 tasks"
+    trigger: "After launch"
+    in: "Launch results"
+    out: "Retrospective, CRM setup, redefined motions, roadmap, growth sprints, experiment backlog, growth loops, standard operating procedures, new markets"
+    mark: read
+    why: "Headings read; the first task has a retrospective step."
+  - id: p11
+    lane: store
+    name: "Phase 11 Running marketing: 11 tasks"
+    trigger: "System in place"
+    in: "Messaging and funnel"
+    out: "Strategic narrative, content strategy, social publishing, an AI content tool trained on the voice, lead magnets, social selling, influencer amplification, PR, email sequences, paid media, community"
+    mark: read
+    why: "Headings read."
+  - id: p12
+    lane: store
+    name: "Phase 12 Executing sales: 10 tasks"
+    trigger: "System in place"
+    in: "Validated archetype and positioning"
+    out: "Sales deck, one-pager, 3 to 5 case studies, outbound campaign, partnership program, dream client list, video selling, account based marketing, call script, customer exit interviews"
+    mark: read
+    why: "Headings read; tasks 4 and 6 opened."
+  - id: dcl
+    lane: store
+    name: "Dream client list (task 6 of phase 12)"
+    trigger: "Archetype validated"
+    in: "Archetype outputs"
+    out: "Top 25 to 50 companies ranked A, B or C with 2 to 3 contacts, a pain signal and a warm path; criteria are fit, pain signal, reachability, strategic value; then lookalike expansion"
+    tools: [LinkedIn Sales Navigator, Apollo, Clay]
+    mark: read
+    why: "The list must match the validated profile, not aspirational logos."
+  - id: ob
+    lane: store
+    name: "Outbound campaign (task 4 of phase 12)"
+    trigger: "A target list exists"
+    in: "50 to 200 target accounts, 2 to 3 contacts each"
+    out: "An 8 to 12 touch sequence over 3 to 4 weeks across email, LinkedIn, phone and video, with copy under 150 words an email, and a metrics template"
+    tools: [Sales Navigator, Apollo, Clay, ZoomInfo]
+    mark: read
+    why: "Personalization tiers: top 20 fully custom, next 50 semi-custom, the rest one personalized line. Targets: open rate 40 to 60 percent, reply 5 to 15, positive reply 2 to 5, with meetings per 100 contacts."
+  - id: abm
+    lane: store
+    name: "Account based marketing (task 8 of phase 12)"
+    trigger: "Priority accounts"
+    in: "Dream client list"
+    out: "An account based plan"
+    mark: inferred
+    why: "Heading only."
+  - id: soc
+    lane: store
+    name: "Social selling on LinkedIn (task 6 of phase 11)"
+    trigger: "Target buyers are on LinkedIn"
+    in: "Profile and archetype"
+    out: "A social selling routine"
+    mark: inferred
+    why: "Heading only."
+  - id: em
+    lane: store
+    name: "Email sequences (task 9 of phase 11)"
+    trigger: "A funnel exists"
+    in: "Messaging"
+    out: "Email sequences"
+    mark: inferred
+    why: "Heading only."
+flows:
+  - {from: p1, to: p2, label: strategy base}
+  - {from: p2, to: p3, label: segments and rivals}
+  - {from: p3, to: icp, label: evidence}
+  - {from: icp, to: p4, label: validated customer}
+  - {from: p4, to: p5, label: product}
+  - {from: p5, to: p6, label: pricing}
+  - {from: icp, to: p6, label: validated profile}
+  - {from: p6, to: p7, label: messaging}
+  - {from: p7, to: p8, label: assets}
+  - {from: p8, to: p9, label: launch plan}
+  - {from: p9, to: p10, label: results}
+  - {from: p10, to: p11, label: system}
+  - {from: p10, to: p12, label: system}
+  - {from: icp, to: dcl, label: must match}
+  - {from: dcl, to: ob, label: Tier 1 targets}
+  - {from: dcl, to: abm, label: priority accounts}
+  - {from: p11, to: soc, label: tasks}
+  - {from: p11, to: em, label: tasks}
+  - {from: p10, to: p3, label: new markets, kind: loop}
+stage_actor:
+  p1: "Claude following the skill, asking the user direct questions"
+  p2: "Claude following the skill, the user does interviews and surveys"
+  p3: "Claude following the skill, the user runs experiments"
+  icp: "Claude following the skill"
+  p4: "Claude following the skill"
+  p5: "Claude following the skill"
+  p6: "Claude following the skill"
+  p7: "Claude following the skill"
+  p8: "Claude following the skill"
+  p9: "The user, with Claude drafting"
+  p10: "Claude following the skill"
+  p11: "Claude following the skill"
+  p12: "Claude following the skill"
+  dcl: "Claude following the skill, the user builds the list in a tool"
+  ob: "Claude writes the copy, the user sends"
+  abm: "Claude following the skill"
+  soc: "Claude following the skill"
+  em: "Claude following the skill"
+agents_note: "No agents and no code. Twelve skill files, one context file and a rules file; all work is Claude following a skill and the user answering."
+actors:
+  - {name: Claude following a skill, kind: main model, model: whatever runs the session, does: "Asks questions, drafts each deliverable, saves it to outputs/", cost: Tokens, mark: read}
+  - {name: The founder or marketer, kind: human, model: none, does: "Fills my-gtm-context.md, runs interviews and experiments, gives feedback after each task", cost: Time, mark: read}
+branches:
+  - id: bk1
+    at: p1
+    question: "Are the product and target market in the context file?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Work through the tasks one at a time", to: p2}
+      - {kind: "no", label: "Empty", text: "Stop and ask the user to fill them in first", end: "Nothing is drafted"}
+  - id: bk2
+    at: p6
+    question: "Are the earlier outputs present?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Build on competitor analysis, archetype, value proposition and pricing", to: p7}
+      - {kind: problem, label: "Critical input missing", text: "Name the phase to finish first; the user may continue with flagged assumptions", to: p3, loop: true}
+  - id: bk3
+    at: icp
+    question: "How strong is the evidence?"
+    outcomes:
+      - {kind: ok, label: "Large, consistent sample", text: "Confidence high; archetype is used downstream", to: p4}
+      - {kind: "no", label: "Thin", text: "Confidence low or medium, stated in the file", to: p4}
+pipelines:
+  - name: The twelve phase path
+    trigger: "A user says start my GTM strategy"
+    steps: [p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12]
+    output: "A complete GTM playbook in outputs/"
+  - name: Prospecting thread (about 7 tasks)
+    trigger: "The validated archetype is ready"
+    steps: [icp, dcl, ob, abm, soc, em]
+    output: "A ranked dream list and a multi-channel outbound sequence"
+handoffs:
+  - "Every phase reads my-gtm-context.md and the earlier files in outputs/, named by phase number."
+  - "The validated archetype from phase 3 is a required input to positioning, the dream client list and the outbound campaign."
+stack:
+  - group: Files
+    items:
+      - {name: "my-gtm-context.md", role: "Ten sections the user fills: product, market, ideal customer, problem and value, model, competition, team, goals, voice", used_in: [p1, p6], mark: read}
+      - {name: "outputs/NN-task-name.md", role: "Every deliverable", used_in: [p1, icp, dcl, ob], mark: read}
+      - {name: "CLAUDE.upstream.md (renamed)", role: "The author's rules, nine core rules", used_in: [], mark: read}
+  - group: Tools the skills recommend
+    items:
+      - {name: "LinkedIn Sales Navigator, Apollo, Clay, ZoomInfo", role: "Build target lists and enrich contacts", used_in: [dcl, ob], mark: read}
+      - {name: "Loom", role: "Personalized video touch", used_in: [ob], mark: read}
+knowledge:
+  - {path: "dot-claude.upstream/skills/ (12 files, 4,974 lines)", teaches: "Frameworks named in the skills: one page endgame, GTM power hour, market-problem map, jobs to be done, willingness to pay, decision making unit", mark: read}
+  - {path: "README.md", teaches: "The 12 phases, task counts and how to use the skills", mark: read}
+gaps:
+  - "Opened about 500 of 4,974 lines. Phases 2, 4, 5, 7, 8, 9, 10 and 11 are known by heading only. The lane assignment is a judgment: the method is a sequence, not a pipeline. The 'about 7' prospecting tasks is my count from headings. The repo ships no worked examples or sample outputs (outputs/ is empty)."

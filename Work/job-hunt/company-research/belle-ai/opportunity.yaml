@@ -1,0 +1,52 @@
+company: Belle.ai
+checked: '2026-11-19'
+role:
+  title: GTM Engineer / Growth Marketer (Junior+)
+  title_class: core title by name; responsibilities are mostly growth marketing, partnerships and launch
+    coordination
+  reports_to: Head of Product
+  employer: Belle Europe SAS
+  employment_type: Full-time, permanent contract (CDI)
+  posting_id: linkedin:4490673945
+  apply_url: https://www.linkedin.com/jobs/view/4490673945
+  apply_method_in_posting: send a CV by email to productteam@belle.ai
+status_now:
+  open: false
+  evidence: LinkedIn guest page fetched 2026-11-19 shows "Les candidatures ne sont plus acceptées" (no
+    longer accepting applications) while the same page says posted about 2 days ago
+  label: observed
+  note: Closed on LinkedIn does not prove closed by email; the posting itself says to apply by email.
+    No employer careers page exists on belle.ai (the paths tried returned 404 and the home page has no
+    careers link).
+workplace:
+  text: Toulouse, France, onsite only; right to work in France required
+  verdict: truly onsite, fully
+  label: observed
+pay:
+  stated: Competitive salary plus stock options (ESOP); no figure
+  inside_accepted_band: unknown
+  label: observed
+requirements_quoted:
+- Junior+ profile with 1-3 years of experience in growth marketing, GTM, sales operations or a similar
+  role. Strong hands-on projects can offset a shorter track record.
+- Able to work fully onsite in Toulouse, France, with the right to work in France.
+- Excellent verbal and written English.
+tools_named:
+- Claude
+- ChatGPT
+- n8n
+- Make
+- Zapier
+- HubSpot (nice to have)
+- Python, JavaScript, APIs (nice to have)
+eligibility:
+  india_remote_eligibility: unknown, role is onsite France only
+  france_work_authorization: required, not offered in the posting
+  label: observed
+fit_notes:
+- Real GTM Engineer content is one of four duties (AI workflows with no code tools); the rest is positioning,
+  content, field events and partnerships.
+- Experience bar is low (strong projects can offset), the best match to Rahul so far on experience.
+- Onsite France with right to work required is the blocker, a cost not a rejection (location never rejects).
+- Healthcare background is a nice to have, not required.
+decision_state: research case, role currently closed on LinkedIn, email route unverified

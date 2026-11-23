@@ -1,0 +1,7 @@
+checked: '2026-11-14'
+status: 'first pass, thin'
+observed:
+- 'Company blog and resources exist (KubeCon recap, The Control Plane newsletter issue 2, AI conformance post, Swisscom reference architecture)'
+- 'Weglot translation and Google Tag Manager on the site'
+not_reached: 'LinkedIn and X cadence, GitHub activity, event calendar, newsletter archive, content performance'
+opportunity_inferred: 'Content proof for this audience would be a build about event to pipeline attribution or a Kubernetes community signal enrichment workflow, shown publicly; this is a suggestion, not evidence the company wants it'

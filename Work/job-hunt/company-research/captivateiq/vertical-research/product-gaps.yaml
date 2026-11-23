@@ -1,0 +1,68 @@
+checked: 2026-11-13
+gaps:
+- gap: Plan changes depend on services or deep admin skill
+  actor: finance and revenue operations admin
+  step: operate
+  claims:
+  - cv-11
+  - cv-12
+  strength: rival claim plus one independent user
+  competing: company says no-code and no services billed for routine changes; agents
+    may reduce it
+  verify: Current product controls in cv-36 and cv-44; operating effectiveness remains
+    untested
+  next_test: read current plan-change documentation
+- gap: Slow dashboards during peak calculation and heavy formula dependencies
+  actor: admin
+  step: calculate and audit
+  claims:
+  - cv-11
+  strength: rival claim
+  competing: company states real-time calculation and published benchmarks
+  verify: release notes
+  next_test: check whether performance fixes are in 2026 release notes
+- gap: Support quality and outsourcing
+  actor: admin
+  step: support
+  claims:
+  - cv-12
+  strength: one independent review plus one rival
+  competing: company lists dedicated customer success and three managed services tiers
+  verify: none possible without account
+  next_test: sample more independent reviews
+- gap: 'Reporting and export: yearly payout needs twelve exports; reports need heavy
+    setup'
+  actor: admin
+  claims:
+  - cv-18
+  - cv-19
+  - cv-22
+  competing: Quotient admin redesign (December 2024) and analytics may have fixed
+    it
+  status: 'reframed: reporting and CSV export exist (cv-38); gap is ease and setup,
+    yearly export unverified'
+  next_test: knowledge base export page
+- gap: No mobile app or tax estimate for reps
+  actor: payee
+  claims:
+  - cv-18
+  competing: roadmap unknown
+  status: mobile CLOSED (cv-33, February 2026); tax estimate unverified
+  next_test: search knowledge base for tax estimate
+- gap: Slow at month end and on big syncs
+  actor: admin and payee
+  claims:
+  - cv-18
+  - cv-21
+  competing: company claims real-time SmartGrid
+  status: candidate
+  next_test: look for performance notes
+- gap: No native revenue forecasting; ASC 606 reporting only
+  actor: finance
+  claims:
+  - cv-28
+  competing: company ships planning and ASC 606 reporting
+  status: 'Partly addressed: Rev Planning Agent generally available by October (cv-44);
+    this does not establish every forecasting or accounting capability. ASC 606 page
+    remains unread.'
+  next_test: read the ASC 606 page

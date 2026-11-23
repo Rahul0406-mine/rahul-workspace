@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+limit: "The blog listing returned no dated posts. Only the resources page (one featured white paper, three events), press release pages and search excerpts were read. LinkedIn, X, YouTube, webinars and the Composition Point full text were not reached."
+sources_read:
+- https://www.automox.com/resources
+- https://www.automox.com/resources/news/automox-announces-new-ceo
+- search excerpts for the Model Context Protocol server pages (versions 2.2 and 3.0)
+observed_content:
+- item: "The Composition Point, a white paper by the chief technology officer arguing the question in artificial intelligence is which agent starts the work and whether it can be trusted to act"
+  label: observed (title and summary), full text not read
+- item: "Press releases: new chief executive 2025-05-15; Model Context Protocol server 2.2 on 2026-07-07; hosted 3.0 on 2026-08-19; Zendesk app March 2026; analytics and custom roles in early 2025"
+  label: "claimed, company; dates from search excerpts and release page"
+- item: "Events listed: SpiceWorld 2026 (2026-11-12), Microsoft Ignite (2026-11-17), Jacksonville Cybersecurity Summit (2026-12-02)"
+  label: observed
+- item: "Comparison blog written by Automox: automated patching solutions compared 2026"
+  label: "observed (title and use of case grouping in excerpt)"
+patterns:
+- "Content is trade press and product release led, aimed at IT administrators and security leaders."
+- "Heavy emphasis on the Model Context Protocol server and agent trust since mid 2026."
+- "Customer stories and community proof were not found in what was read."
+gaps_for_a_gtm_engineer:
+- "No evidence read of how releases reach Sales as talk tracks, demos or enablement; the role names training as part of the job."
+- "A public open source repository exists for the server (automoxcommunity); developer community usage numbers not read."
+- "No evidence of AI search visibility work, which the posting lists as nice to have (llms.txt, schema markup); not checked on the site."
+proof_of_work_angle: "Hypothetical only: a public build against Automox's published Model Context Protocol server documentation, clearly labelled as not using Automox internal data. Applications deferred."

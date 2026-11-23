@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+note: For a publishing and events group, gaps are in go-to-market operations, observed from the site or
+  inferred.
+gaps:
+- id: sj-g01
+  gap: No way to find or contact the business through a careers or enquiry page beyond a general contact
+    link; client names are not shown anywhere on the group site.
+  evidence: observed, s-01
+  size: medium
+- id: sj-g02
+  gap: 'No visible pipeline signals: nothing shows how organisations are won or how a book commission
+    starts (page says nothing on how clients are won).'
+  evidence: observed absence, s-03
+  size: large
+- id: sj-g03
+  gap: Five businesses under one group with separate sites (for example stjamess.org), so audiences and
+    contacts are likely split across systems.
+  evidence: inferred from s-03
+  size: medium
+- id: sj-g04
+  gap: Owned content exists (free illustrated books on Substack) but no sign of how readers become enquiries.
+  evidence: inferred from s-05
+  size: medium
+ranking_rule: size only, decision 237

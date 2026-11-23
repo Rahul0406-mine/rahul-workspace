@@ -11,8 +11,8 @@ trigger: Rahul gives a link or names something he did and asks for post ideas, o
 upstream_pipelines: []
 inputs:
   - {name: Rahul's links or the work he names, path: the chat, required: true, made_by: Rahul}
-  - {name: Proof of work list, path: Work/posts/proof-of-work.md, required: false, made_by: Rahul}
-  - {name: Angles file, path: Work/posts/angles.md, required: true, made_by: study skill and discover}
+  - {name: Proof of work list, path: Work/content-creation/proof-of-work.md, required: false, made_by: Rahul}
+  - {name: Angles file, path: Work/content-creation/angles.md, required: true, made_by: study skill and discover}
 responsible: main session
 skills:
   - study   # for a link or source; it writes the study note and three angles itself
@@ -23,15 +23,15 @@ steps:
     done_by: main session
     reads:
       - the chat
-      - Work/posts/proof-of-work.md
-    does: List each link Rahul gave and each piece of work he named. For work, find its record (a chat folder under chats/ or a built file) and note the path. Work with no record is asked about, never guessed.
+      - Work/content-creation/proof-of-work.md
+    does: List each link Rahul gave and each piece of work he named. For work, find its record (a chat folder under .machine/chats/ or a built file) and note the path. Work with no record is asked about, never guessed.
     writes: []
     check: Every candidate has a link or a record path.
   - name: Check for repeats
     done_by: main session
     reads:
-      - Work/posts/angles.md
-      - Work/posts/shipped/
+      - Work/content-creation/angles.md
+      - Work/content-creation/shipped/
     does: Drop any candidate that already has an angle or a shipped post on the same point, and say which ones were dropped.
     writes: []
     check: No remaining candidate repeats an angle in angles.md or a shipped post.
@@ -41,11 +41,11 @@ steps:
       - the remaining candidates
     does: For a link, hand it to the research pipeline, where the study skill writes the angles. For a piece of work, append one angle block to angles.md with the record path as its source, a format guess and status idea.
     writes:
-      - Work/posts/angles.md
+      - Work/content-creation/angles.md
     check: Each new angle in angles.md has one sentence, a source (study note or record path), a format and status idea.
 output:
-  - {path: Work/posts/angles.md, format: markdown, versioned: false}
+  - {path: Work/content-creation/angles.md, format: markdown, versioned: false}
 approval: none; Rahul picks an angle later in plan-content.
 failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed.
 done_when: Every candidate is either an angle in angles.md, handed to research, or dropped with a reason.
-evidence: The new angle blocks in Work/posts/angles.md and the list of dropped candidates in the chat.
+evidence: The new angle blocks in Work/content-creation/angles.md and the list of dropped candidates in the chat.

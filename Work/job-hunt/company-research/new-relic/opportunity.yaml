@@ -1,0 +1,34 @@
+company: New Relic
+checked: '2026-11-14'
+role:
+  title: GTM AI Engineer (Automation and AI)
+  title_class: core title family (GTM Engineer), junior level label on one board; not founding, not intern
+  reports_to: not stated
+  posting_id: 5436245008
+  apply_url: https://job-boards.greenhouse.io/newrelic/jobs/5436245008
+  sibling_role: Manager, GTM Engineering (Automation and AI), 136K to 170K dollars, posted 2026-06-25 per search excerpt; the manager layer of this team
+status_now:
+  open: false (most likely)
+  evidence:
+    - Built In Chicago copy of this posting says removed on 2026-11-04 14:21 Central time (read, observed on a third party board)
+    - The Greenhouse board index (44 jobs) fetched 2026-11-14 did not show this role in the summary; the earlier posting record also says it was not matched on the board list
+    - The direct Greenhouse job page fetch returned the board index, not the posting; the Greenhouse application programming interface returned 404
+  label: observed (third party removal notice) plus inferred (absent from board)
+  caveat: the employer page itself was not read as a posting; a re-post or a sibling requisition is possible
+workplace:
+  statement: Built In lists "In-Office or Remote", hiring remotely in Chicago; a search excerpt of another board says remote; the posting record says US multiple cities and remote unknown
+  verdict: remote or flexible within the United States per third party boards; not confirmed on the employer page, so unconfirmed
+  location_rule: location never rejects the role
+pay: 95K to 119K dollars estimated base plus corporate bonus plan eligibility (Built In, observed)
+eligibility:
+  visa_sponsorship: not available (Built In, observed; search excerpt agrees)
+  india_eligibility: unknown; no source says a worker in India may be hired; New Relic lists India roles (Hyderabad) on its own board, which is not evidence for this role
+requirements_observed:
+  - 2 or more years in GTM systems, revenue operations or sales architecture
+  - basic automations with webhooks, application programming interfaces or low-code platforms
+  - SQL, analytics, database integrity, deduplication, list hygiene
+  - marketing campaigns and lead nurturing experience
+  - interest in applying AI to sales and customer workflows
+tools_named: Clay, Boomi, Claude, Gemini, Salesforce, HubSpot, Salesloft, Marketo; bonus Workato, Zapier, Celigo, n8n, Gong, observability or developer infrastructure experience
+team: part of a "Revenue Velocity" engine supporting sales led growth, expansion and product led growth teams
+readiness_note: Rahul has no revenue operations years; the 2 years requirement is a gap; not assessed further

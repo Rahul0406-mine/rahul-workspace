@@ -1,0 +1,144 @@
+TITLE: AI GTM Jobs at Databricks, Stripe, Perplexity and Harvey — Issue #20
+DATE: 2026-11-09
+URL: https://gtmjobs.substack.com/p/ai-gtm-jobs-by-stefanos
+AUDIENCE: everyone
+
+
+This week’s newsletter is powered by 
+ [https://toqan.ai/] Toqan
+, your AI workspace by 
+ [https://www.prosus.com/] Prosus
+. Toqan connects your tools and data so AI agents can help you research, analyze information, build apps and dashboards, and automate repetitive tasks—all from one workspace, without writing code. 
+ [https://www.prosus.com/product] Discover Toqan →
+Indeed counted 643 forward-deployed engineer postings in April 2025 and 5,330 a year later, up 729%. GTM engineer postings follow the same curve, and almost none of them are entry-level: under 3% of the 1,350 job descriptions Cargo reviewed were junior. Meanwhile, overall GTM postings fell 15% in Q1 2026 and SDR postings fell 21%. 
+If you sit in RevOps, enablement or PMM, the shortest route up is shipping one automation a manager can put a number on. If you are junior, aim at mid-level postings.
+🌟 Featured role
+ [https://www.samsara.com/company/careers/roles/8261007] Director, GTM AI Engineering @ Samsara →
+🏷️ Cloud + Tech Infrastructure | 📍 Remote (US) | Level: Director | 💰 $182K–$325K
+Leads the engineering team building AI systems for Samsara’s go-to-market organisation.
+7 days • Market cap $22B (as of Aug) • 11 yrs old • 4K employees • IPO 2021
+🎯  [https://github.com/stefanoskarakasis/Product-Marketing-Skills/blob/main/pmm-toolkit/skills/pmm-resume/SKILL.md] Apply using our Resume Review Skill →
+ If it helps you, ⭐ the repo.
+Also hiring this week
+🌱 Early-stage startup
+ [https://jobs.ashbyhq.com/socket/6b43fbbf-a826-4e11-9e05-0d2cb6e51714] Revenue Operations Manager @ Socket →
+🏷️ Security | 📍 Remote (US) | Level: Senior | 💰 $140K–$170K
+Runs revenue operations inside Socket’s Go-to-Market team.
+10 days • Total funding $125M • Last raised 5mo ago ($60M Series C) • Backed by Thrive Capital, a16z • Valuation $1B • 6 yrs old • ~51-200 employees 
+ [https://jobs.ashbyhq.com/warp/47706ef6-2b88-4953-af98-65f3663e46fd] Product Marketing Manager @ Warp →
+🏷️ Cloud + Tech Infrastructure | 📍 New York | Level: PMM | 💰 $110K–$170K
+Owns product marketing for Warp’s developer terminal and agent products.
+3 days • Total funding $73M • Last raised 41mo ago ($50M Series B) • Backed by Sequoia, GV • 6 yrs old • 51-200 employees
+ [https://jobs.ashbyhq.com/gigs/ac4c954c-18c1-4670-921f-ba419cd9e188] Technical Product Marketing Manager @ Gigs →
+🏷️ Telecom | 📍 New York | Level: PMM 
+Takes Gigs’ technical product capabilities to market for the developers and companies that embed connectivity.
+1 day • Total funding $97M • Last raised 23mo ago ($73M Series B) • Backed by Ribbit Capital, Gradient Ventures • 6 yrs old • 51-200 employees
+ [https://jobs.ashbyhq.com/langdock/e27922a1-5484-410e-ada9-1d4f744b4ad6] Forward Deployed Engineer @ Langdock 🇩🇪 →
+🏷️ AI | 📍 Berlin | Level: Entry & mid-level | 💰 €100K–€150K
+Works with Langdock’s enterprise customers to get its AI platform running in their environments.
+21 days • Total funding $3M • Backed by General Catalyst, La Famiglia • 3 yrs old • 11-50 employees
+ [https://jobs.ashbyhq.com/coder/dff29a0e-f713-485a-88ca-2a0875729e87] Sales Enablement Manager @ Coder 🇬🇧 →
+🏷️ Cloud + Tech Infrastructure | 📍 London | Level: Mid-level | 💰 £65K–£87K
+Builds the enablement programs that get Coder’s sales team selling its developer-environment platform.
+14 days • Total funding $173M • Last raised 7mo ago ($90M Series C) • Backed by Qube Research & Technologies, Georgian • 9 yrs old • ~501-1,000 employees 
+🪴 Unicorn
+ [https://jobs.ashbyhq.com/harvey/dd56ec18-3c16-42e0-89c1-2348b25c1a98] GTM Strategy & Operations @ Harvey →
+🏷️ AI | 📍 New York | Level: Senior | 💰 $136K–$204K
+Works on strategy and operations for Harvey’s go-to-market team.
+2 days • Last raised 3mo ago ($550M) • Backed by Sequoia, GIC • Valuation $15.5B • 4 yrs old • ~1,001-5,000 employees 
+ [https://jobs.ashbyhq.com/sierra/6bed3d2f-5340-48d2-81dc-11f16d2cb1dc] Revenue Operations @ Sierra 🇬🇧 →
+🏷️ AI | 📍 London | Level: Senior | 💰 £135K–£185K
+Runs revenue operations for Sierra’s London team.
+7 days • Total funding $1.6B • Last raised 6mo ago ($950M Series E) • Backed by Tiger Global, GV • Valuation $16B • 3 yrs old • ~501-1,000 employees
+ [https://jobs.ashbyhq.com/n8n/c9fc97fa-a473-4133-b3cb-502785649ecd] Forward Deployed Engineer, EMEA @ n8n 🇩🇪 →
+🏷️ AI | 📍 Berlin | Level: Senior
+Deploys n8n’s workflow automation platform with customers across EMEA.
+7 days • Total funding $254M • Last raised 13mo ago ($180M Series C) • Backed by Accel, Sequoia • Valuation $5B • 7 yrs old • ~51-200 employees
+ [https://jobs.ashbyhq.com/writer/9d175c27-ff49-45e4-98f6-832bbb3fe8fb] Product Marketing Lead @ WRITER →
+🏷️ Generative AI | 📍 San Francisco | Level: PMM Lead | 💰 $170K–$240K
+Leads product marketing for WRITER’s enterprise AI platform.
+3 days • Total funding $326M • Last raised 24mo ago ($200M Series C) • Backed by Premji Invest, ICONIQ • Valuation $2B • 6 yrs old • ~51-200 employees
+ [https://jobs.ashbyhq.com/perplexity/3b523d3a-23bd-4887-8e3c-239d14d66b06] Member of Technical Staff (GTM Engineer, Growth) @ Perplexity →
+🏷️ AI | 📍 San Francisco | Level: Senior | 💰 $180K–$270K
+Builds the engineering systems behind Perplexity’s growth and go-to-market work.
+2 days • Total funding $1.5B • Last raised 10mo ago • Backed by IVP, NEA • Valuation $20B • 4 yrs old • 1,413 employees
+GTM Jobs
+ is 
+an authentic, hand-crafted, human-written weekly newsletter that is free, but not cheap.
+ [https://gtmjobs.substack.com/subscribe] Please consider supporting our work with a paid option
+. Paid subs enable us to keep making it free for others.
+ [https://gtmjobs.substack.com/subscribe] 
+Pledge your support
+🌳 Public tech
+ [https://job-boards.greenhouse.io/zscaler/jobs/5282344007] Senior Revenue Enablement Specialist @ Zscaler 🇩🇪 →
+🏷️ Security | 📍 Remote (Germany) | Level: Senior | 💰 €63K–€90K
+Builds enablement for Zscaler’s revenue teams from its German remote hub.
+2 days • Market cap $39B • 19 yrs old • 9K employees • IPO 2018
+ [https://www.pinterestcareers.com/jobs/8282903/manager-i-revenue-operations/?gh_jid=8282903] Manager I, Revenue Operations @ Pinterest 🇮🇪 →
+🏷️ Consumer Social | 📍 Dublin | Level: Senior | 💰 €69.1K–€120.9K
+Manages revenue operations for Pinterest from its Dublin office.
+16 days • Market cap $12B • 16 yrs old • 5K employees • IPO 2019
+ [https://www.coinbase.com/careers/positions/8350767] Product Marketing Manager, EMEA @ Coinbase 🇬🇧 →
+🏷️ FinTech | 📍 Remote (UK) | Level: PMM | 💰 £78.8K–£87.6K
+Owns product marketing for Coinbase across EMEA.
+3 days • Market cap $43B (as of Jun) • 14 yrs old • 5K employees • IPO 2021
+ [https://www.okta.com/company/careers/rd/senior-product-manager-ai-products-auth0-8351434/] Senior Product Manager, AI Products (Auth0) @ Okta →
+🏷️ Security | 📍 US (multiple cities) | Level: Senior | 💰 $169K–$259.6K (location-based)
+Owns product strategy for AI products on the Auth0 platform.
+2 days • Market cap $25B (as of Aug) • 17 yrs old • 6K employees • IPO 2017
+ [https://www.klaviyo.com/careers/jobs/8044943003] Lead Technical Project Manager, GTM Systems @ Klaviyo →
+🏷️ B2B SaaS | 📍 Boston | Level: Senior | 💰 $132K–$198K
+Leads delivery of the systems projects behind Klaviyo’s go-to-market teams.
+2 days • Market cap $6B • 14 yrs old • 2K employees • IPO 2023
+🌲 FAANG+
+ [https://www.databricks.com/company/careers/professional-services-operations/ai-forward-deployed-engineer-8927179002?gh_jid=8927179002] AI Forward Deployed Engineer @ Databricks 🇬🇧 →
+🏷️ AI | 📍 London | Level: Entry & mid-level | 💰 ⚠️ Not listed
+Puts Databricks’ data and AI platform to work inside customer environments.
+2 days • Total funding $24B • Last raised 3mo ago ($5B) • Backed by a16z, NEA • Valuation $190B • 13 yrs old • 10K+ employees
+ [https://jobs.lever.co/palantir/491a0133-b580-45c3-9fd4-2314faf82fb9] Forward Deployed Software Engineer, Germany @ Palantir 🇩🇪 →
+🏷️ AI | 📍 Wiesbaden (supports US Government work) | Level: Entry & mid-level
+Embeds with US Government customers to build on Palantir’s platform, based in Wiesbaden.
+9 days • Market cap $420B (undated) • 23 yrs old • ~4K employees • IPO 2020
+ [https://stripe.com/jobs/listing/regional-field-marketing-manager-emea-platforms/8284589] Regional Field Marketing Manager, EMEA Platforms @ Stripe 🇬🇧 →
+🏷️ FinTech | 📍 London | Level: Senior | 💰 ⚠️ Not listed
+Runs field marketing for Stripe’s Platforms business across EMEA.
+1 day • Total funding $8.7B • Last raised: $159B tender offer, Feb 2026 • Backed by Thrive Capital, a16z • Valuation $159B • 16 yrs old • ~5,001-10,000 employees 
+🧩 Other
+ [https://job-boards.greenhouse.io/pingidentity/jobs/8922555002] Senior Director, GTM Solutions @ Ping Identity →
+🏷️ Security | 📍 Remote (US) | Level: Director | 💰 ⚠️ Not listed
+Leads GTM solutions at Ping Identity.
+4 days • Taken private 2022 ($3B) • Backed by Thoma Bravo • 24 yrs old • ~1,001-5,000 employees
+ [https://www.kaseya.com/careers/jobs/id/6231104004/?gh_jid=6231104004] Senior Director, Market & Competitive Intelligence @ Kaseya →
+🏷️ B2B SaaS | 📍 Remote (US) | Level: Director
+Leads market and competitive intelligence at Kaseya.
+16 days • Total funding $547M • Backed by Insight Partners, TPG • Valuation $2B • 26 yrs old • ~1,001-5,000 employees 
+ [https://job-boards.greenhouse.io/connectwise/jobs/4744466005] Director, Marketing Operations @ ConnectWise →
+🏷️ B2B SaaS | 📍 Remote (US) | Level: Director | 💰 ⚠️ Not listed
+Runs marketing operations at ConnectWise.
+21 days • Taken private 2019 (~$1.5B) • Backed by Thoma Bravo • 40+ yrs old • ~1,001-5,000 employees
+ [https://jobs.ashbyhq.com/sitecore/0ae443d4-9f7c-4128-8ca5-ff7533ea081d] Field Marketing Manager, Net New EMEA (DAM) @ Sitecore 🇬🇧 →
+🏷️ B2B SaaS | 📍 London (On-site) | Level: Senior | 💰 ⚠️ Not listed
+Leads net-new demand generation for Sitecore’s Digital Asset Management product across EMEA.
+11 days • Majority owned by EQT since 2016 • Valuation $1.1B • 25 yrs old • ~1,001-5,000 employees
+Thanks for reading. I’ll see you next week.
+— Stefanos Karakasis
+This Issue’s Sponsor is 
+PMM Positioning in Claude
+Stop rebuilding your positioning from a blank page. 
+PMM Positioning
+ gives your AI agent April Dunford’s framework as five commands — build a positioning statement, audit existing messaging, generate a 6-slide deck, write sales persona cards, or draft homepage copy.  [https://claude.ai/customize/plugins/id/ad9b1e28-23a8-41e8-b2ad-1b590e3d0c05%40anthropic-plugin-directory] Install the plugin →
+UNCLASSIFIED ADS
+Stay ahead of 
+what’s changing in FinTech
+. The Spread cuts through the noise to explain what happened, why it matters, and what happens next.  [https://thespreadnewsletter.substack.com/?utm_source=chatgpt.com] Read The Spread →
+Stop building your GTM processes from scratch.
+ Battle-tested Notion frameworks for Product Marketing and GTM operators, ready to use from day one.  [https://heystefanos.gumroad.com/?utm_source=chatgpt.com] Get the frameworks and become a member →
+GTM Job Search.
+ Stop scrolling job boards and rewriting your resume for every posting: this free, open-source Claude plugin finds AI GTM roles straight from company job sites, checks they’re live, researches the company, and tailors your resume.  [https://github.com/stefanoskarakasis/GTM-Job-Search] Install it and run your first search →
+GTM Jobs is an authentic, hand-crafted, human-written weekly newsletter that is free, but not cheap. 
+Please consider supporting our work with a paid 
+option 
+now
+ at a low price of €50 per year. Paid subs enable us to keep making it free for others.
+ [https://gtmjobs.substack.com/subscribe?] 
+Upgrade to paid

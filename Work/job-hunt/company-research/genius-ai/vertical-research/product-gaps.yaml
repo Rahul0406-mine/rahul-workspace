@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+note: Gaps come from public pages, reviewer excerpts and the posting. Each is a hypothesis to test, not a proven company failure.
+gaps:
+- id: gg-g01
+  gap: "Support access. Reviewers report AI only support, a phone line that says it is closed in hours, and slow tickets, for a product that holds owners' payment money. Counter: other reviewers praise human support, and ratings are about 4.8."
+  label: claimed by reviewers, excerpts
+- id: gg-g02
+  gap: Payment holds. One January 2026 review describes about 11,000 dollars frozen with support cut off. One anecdote, no company response seen. Payment holds are a normal risk control in processing, so this may be handled well in most cases.
+  label: claimed, one anecdote
+- id: gg-g03
+  gap: Pricing complexity for the new med spa and agent lines. Plans, add ons, instant payout fees, card and invoice rates and the new agents make the true monthly cost hard to compare with Vagaro or Square free tiers. Not tested.
+  label: inferred from the pricing page
+- id: gg-g04
+  gap: Self-serve activation. The company judges outbound by signups and activations, which means the product must convert a trial owner who lacks time. Data transfer is free, which hints that migration from a rival is the main friction.
+  label: inferred from the posting and the pricing page
+- id: gg-g05
+  gap: Agent proof. The agents are described by their authors; the only measured claim seen is "over 5 million dollars in potential revenue opportunities identified" by the first proactive agent (careers page). Potential revenue is not revenue earned.
+  label: claimed, observed on the careers page
+- id: gg-g06
+  gap: Name and search confusion after the rebrand. The company name, the GlossGenius product name, the Reception product name (shared with Reception.ai) and the unrelated geniusai.com all compete for the same search results.
+  label: observed, inferred impact
+- id: gg-g07
+  gap: Outbound dependence on third party senders. Cold email to independent owners (many on consumer mailboxes) faces deliverability and complaint risk, and one rival wave can poison inbox placement.
+  label: inferred

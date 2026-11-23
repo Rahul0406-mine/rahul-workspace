@@ -1,0 +1,38 @@
+checked: "2026-11-14"
+forcing_questions_and_findings:
+  - id: di-f01
+    finding: "The role is live and the record location is right, but the record funding label is wrong (30 million Series A, about 37 million total)."
+    cites: [di-c01, di-c07-conflict]
+    label: observed
+  - id: di-f02
+    finding: "Didero's hire is one of three identical GTM Engineer postings across three cities, next to account executive postings in the same three cities and a remote demand generation post. Evidence points to an outbound build timed with the Series A expansion; whether outbound exists today is unknown."
+    cites: [di-c01, di-c15]
+    label: inferred
+  - id: di-f03
+    finding: "Every public proof point is company or investor authored: nine case studies, one named quote without a speaker, an investor post. No independent customer voice was found in two searches."
+    cites: [di-c11, di-c19, di-c10-conflict]
+    label: observed (absence, count 2)
+  - id: di-f04
+    finding: "Customer scale is stated in three incompatible units (dozens of customers, 30 plus, 100 plus deployments). A buyer comparing vendors cannot tell which is true."
+    cites: [di-c10-conflict]
+    label: observed conflict
+  - id: di-f05
+    finding: "Category belief everyone repeats: agents layered over the existing enterprise resource planning system are enough, and humans stay in the loop. What would break it: bad source data or failed write back causes visible errors (Sacra names this risk), or incumbents ship the same layer."
+    cites: [di-c04, di-c18]
+    label: claimed, belief tested only by adversarial test
+  - id: di-f06
+    finding: "Well funded rivals sell to overlapping buyers: Levelpath (100 million total), ORO Labs (100 million Series C), Tacto (400 plus customers claimed, European industrial), Arkestro, Keelvar. Most compete on sourcing or indirect spend; the closest on direct materials follow-up and purchase order work is not verified."
+    cites: [di-c17, di-c18, di-c23, di-c24, di-c25]
+    label: claimed
+  - id: di-f07
+    finding: "Pricing is opaque publicly. A third party figure implies a workflow-based price from 250 to 5,000 dollars per workflow per month; the company shows a return on investment calculator but no price."
+    cites: [di-c12]
+    label: claimed
+  - id: di-f08
+    finding: "Blind spot candidate: the buyer is a manufacturer or distributor whose buyers use email and spreadsheets; public content is written for procurement leaders. Whether supply chain operators read it is unknown."
+    cites: [di-c20, di-c11]
+    label: inferred
+  - id: di-f09
+    finding: "Where everyone agrees: direct spend is less automated than indirect and AI makes it workable now. Where sources are blind: practitioner experience with agents acting on purchase orders."
+    cites: [di-c04, di-c19]
+    label: claimed and unknown

@@ -1,0 +1,48 @@
+checked: '2026-11-15T15:50:04'
+problems:
+- id: problem-1
+  rank: 1
+  problem: Agent research errors may misdirect finance outreach
+  size: 5
+  impact: 4
+  score: 9
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The posting asks for agent evaluation and source refinement. If research contaminates account selection,
+    every outbound segment can be affected; improved precision could change qualified pipeline.
+  competing_explanation: Evaluation may already be strong and this is routine expansion.
+  disproving_test: Replay historical account decisions against adjudicated finance-buyer labels.
+  baseline: unknown
+  source: https://montopay.com/career-in-monto/
+- id: problem-2
+  rank: 2
+  problem: Portal-specific proof may not transfer across buyer segments
+  size: 4
+  impact: 4
+  score: 8
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: A broad portal offer meets different supplier environments. A proof mismatch could affect several
+    acquisition and expansion stages, changing conversion and time to value.
+  competing_explanation: Sales may already segment by portal mix and quantify proof privately.
+  disproving_test: Compare wins and losses by portal mix and proof shown.
+  baseline: unknown
+  source: https://montopay.com/career-in-monto/
+- id: problem-3
+  rank: 3
+  problem: Signal-to-deal attribution may misread channel contribution
+  size: 4
+  impact: 4
+  score: 8
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The role requests stage measurement. Multiple agent and human touches create a conditional attribution
+    problem across the funnel.
+  competing_explanation: Existing reporting may already reconcile these events.
+  disproving_test: Reconcile a sample of opportunity histories to source events.
+  baseline: unknown
+  source: https://montopay.com/career-in-monto/
+selection: 'A finance-account evidence and agent evaluation system: join portal exposure, supplier profile and named
+  finance roles to dated sources; test agent judgments against a human-reviewed set; route uncertain records for
+  review; connect decisions to HubSpot stage history. Compare precision and accepted opportunities by segment, without
+  assuming more messages create more value.'
+permission: Conditional proposals only; no implementation authorized.
+fit: Rahul has no employment or internship record and basic assisted coding. Assistant-generated demonstration is
+  not evidence of his own commercial results.

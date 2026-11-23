@@ -1,0 +1,32 @@
+company: Innovamat
+checked: '2026-11-14'
+role:
+  title: GTM Operations Engineer
+  team: Operations
+  posting_id: careers.innovamat.com/jobs/8676244-gtm-operations-engineer (identifier 8676244)
+  apply_url: https://careers.innovamat.com/jobs/8676244-gtm-operations-engineer
+  title_class: GTM title but the work is software engineering for revenue systems; closest to GTM Systems Engineer class (decision 222 includes that class). Not founding, not intern.
+status_now:
+  open: probably yes
+  evidence: the posting page is live on 2026-11-14 with an apply button and no closure notice; it is one of 20 entries on the company jobs list the same day; structured data says posted 2026-11-05
+  label: observed
+  not_reached: the application form itself (button opens a script driven flow; not opened)
+workplace:
+  label_on_page: Hybrid
+  place: Sant Cugat del Valles, Spain (Barcelona metropolitan area)
+  verdict: hybrid, with the number of office days not stated. Not remote. Other roles on the same board are also labelled Hybrid; some listings are in Sao Paulo and Mexico City.
+  label: observed
+pay: not shown on the page
+experience_asked: 5+ years professional software developer; fluent English, conversational Spanish
+tools_named: Salesforce (Apex, Lightning Web Components), Iterable, Make, Zapier, n8n, Databricks, dbt, Metabase, Jira, AWS, Python, TypeScript, SQL
+eligibility:
+  india: unknown, nothing stated
+  spain_work_authorization: not addressed in the posting; unknown
+  location_rule: location never rejects a role
+rahul_fit:
+  gaps: 5 years of software development (clear gap); Salesforce Apex; conversational Spanish unknown; on site hybrid in Spain
+  note: this is a stretch role on experience, a build the proof of work case rather than an application candidate right now
+nearby_roles_on_same_board:
+- AI Builder Engineer, Marketing OS (8676248), second Operations style engineering role, worth a separate look
+- Growth Manager, District Partnerships (8693490)
+- GTM Strategy, B2C (US Relocation) (8694734)

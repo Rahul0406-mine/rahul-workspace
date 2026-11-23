@@ -1,0 +1,21 @@
+checked: '2026-11-19'
+limit: "Read by summary, the newsroom list and one blog post (2026-07-15, \"Agentic Engineering: From Coding Agents to Product Engineering\"). LinkedIn, X, YouTube, events, papers, founder posts and the rest of the knowledge hub were not reached."
+newsroom:
+  source: https://www.spread.ai/resources/news
+  items: 2023 six, 2024 six, 2025 five, 2026 two so far (Handelsblatt feature 2026-04-29 on the raise, INGENIEUR.de 2026-03-16)
+  mix: mostly press coverage, a few announcements, one video interview, two LinkedIn items
+  label: observed by summary
+blog:
+  source: https://www.spread.ai/resources/stories/agentic-engineering
+  message: Agents work only inside governed systems of context, tools, checks and human accountability; connected product data comes first; data stays in source systems
+  proof: two anonymous customer examples (a European automotive group, a global Tier 1 supplier with six manufacturer customers); free Engineering Intelligence Index 2025 report offered
+  products_named: Engineering Platform, Requirements Manager, Product Explorer, Error Inspector, SPREAD Studio
+  label: observed by summary
+patterns:
+- Long explanatory category-building content (what Engineering Intelligence is, agentic engineering) aimed at engineers and managers.
+- Credibility is borrowed from press and certifications (ISO 27001, SOC 2, TISAX) rather than named customer stories.
+- Product language is consistent between content, posting and about page (product twins, agents, Engineering Intelligence).
+gaps_for_a_gtm_engineer:
+- No evidence read of play-level content: first-touch messages, German-language outreach, event follow-up or signal-triggered posts.
+- Customer proof is anonymous, so reps cannot send a named, checkable reference.
+- Social content was not reached, so nothing is claimed about the founders' voice or posting rhythm.

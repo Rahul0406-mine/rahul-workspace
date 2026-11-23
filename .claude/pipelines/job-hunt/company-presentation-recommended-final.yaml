@@ -1,0 +1,101 @@
+name: company-presentation-recommended-final
+project: job-hunt
+version: 1
+updated: '2026-11-11'
+tags:
+- recommended final pipeline and workaround
+status: Recommended additive version; original pipelines remain available.
+purpose: Prepare a reference-depth company board or page only from sufficiently qualified research and analysis.
+trigger: Rahul requests a presentation using an explicit completed analysis manifest path. Continue in that SAME
+  run; rendering remains separately authorized.
+upstream_pipelines:
+- company-analysis-recommended-final
+inputs:
+- name: Study contract
+  path: .claude/checklists/company-study-recommended-final.yaml
+  required: true
+  made_by: recommended final study
+- name: Run manifest
+  path: Work/job-hunt/company-research/<company>/recommended-final/<run>/run-manifest.yaml
+  required: true
+  made_by: recommended final study
+- name: Analysis
+  path: Work/job-hunt/company-research/<company>/recommended-final/<run>/analysis.yaml
+  required: true
+  made_by: recommended final study
+responsible: main session
+skills: []
+tools:
+- .machine/scripts/check-company-study-recommended.py
+templates:
+- .claude/templates/company-study-recommended-final.template.yaml
+steps:
+- name: Verify depth and presentation authorization
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Use current manifest, dossier, analysis, original gate audit and presentation contract. Confirm Excalidraw
+    or Notion for this company. Do not create a remote page without explicit authorization.
+  writes: []
+  check: Missing format or access yields a local presentation brief, not a claimed published board.
+- name: Map evidence into reference-depth sections
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Prepare company and founder context, segments, buyer roles, competitor criteria, commercial journey, system
+    map, all problems and selected priorities, conditional solution, assumptions and tests. Map each section to
+    exact claims.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/presentation-brief.yaml
+  check: Every contract reference-depth section covered or explicitly not applicable. Missing evidence remains visible.
+- name: Check current and proposed views separately
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Plan connected views with source index, dated evidence and clear observed, claimed, inferred or proposed
+    labels. Preserve portfolio and studio levels; do not depict unknown internal systems as existing.
+  writes: []
+  check: A reader can distinguish facts, uncertainties, chosen problems and proposed interventions without narration.
+- name: Render only the authorized format
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: When company presentation is explicitly requested, load current Excalidraw skill and its dependencies for
+    a vault drawing, or use an authorized Notion capability. Preserve old versions. If unavailable, save a local
+    outline and exact workaround.
+  writes: []
+  check: Actual destination, authorization, format, file or page link and unfinished limits recorded. No remote
+    creation is implied by a local outline.
+- name: Review readability and evidence then record delivery
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Inspect actual board or page, if created, for legibility, navigable sources, grounded arrows, missing steps
+    and false certainty. If outline only, review outline and mark actual rendering deferred. Save independent review
+    and new manifest revision.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/presentation-review.yaml
+  check: Ready rendered artifact requires visual review; outline delivery cannot claim completed board.
+output:
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/presentation-brief.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/presentation-review.yaml
+  format: yaml
+  versioned: true
+approval: Internal study only. No external write, build, application or contact follows automatically. Per-company
+  presentation format and access must be authorized at execution.
+failure_and_retry: Follow contract gap loop. Preserve attempts and revisions. Repeated route failures retain unknowns;
+  material reviewer findings require new revisions and re-review. Never fabricate missing facts.
+done_when: Local presentation brief and review exist. Actual board or page is completed only when explicitly authorized,
+  rendered and inspected; otherwise rendering is explicitly deferred.
+evidence: Work/job-hunt/company-research/<company>/recommended-final/<run>/run-manifest.yaml and its latest explicitly
+  recorded revision; no rewrite or latest-file guessing.
+entry_arguments:
+- company
+- new run name for initial research only
+- explicit active manifest path for every later stage or research return
+- explicit research-requests path for research return only
+input_resolution: The explicit active manifest argument is authoritative. Input paths below illustrate initial artifacts
+  only. Resolve and check actual artifact paths from supplied manifest, including revised paths. Generic check-pipeline
+  cannot validate this argument or run placeholder; execute semantic handoff checks before work.

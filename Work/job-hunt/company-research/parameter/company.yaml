@@ -1,0 +1,47 @@
+company: Parameter (legal entity Anytool, Inc.; formerly Hex Security)
+domain: parameter.ai
+old_domain: hex.co
+checked: '2026-11-14'
+vertical: Offensive security software. Autonomous artificial intelligence agents that run penetration tests on web applications, programming interfaces, cloud environments and code, sold to security and engineering teams at software companies.
+review_status: first pass, no independent review
+identity_check:
+  why: Many companies are called Parameter. The record's cross check also names a different company, 41st Parameter.
+  confirmed_by:
+    - Y Combinator company page ycombinator.com/companies/parameter, read 2026-11-14, lists website parameter.ai, San Francisco, Winter 2026 batch, founders Ahmad Khan, Huzaifa Ahmad, Prama Yudhistira.
+    - Company site parameter.ai, read 2026-11-14, describes the same product and names Anytool, Inc. in the copyright line.
+    - Ashby job board slug parameter (api.ashbyhq.com), read 2026-11-14, text says "Parameter builds AI agents that run penetration tests", same words as the site.
+  result: The posting company is the Y Combinator Winter 2026 offensive security company at parameter.ai. Not 41st Parameter and not any other company with the name.
+facts:
+  - id: pm-01
+    fact: Sells an autonomous penetration testing and continuous security platform. Modules named on the homepage are Pentesting agent, Sentinel (pull request reviewer), Cloud security, Secrets detection, Dependency management and Watchtower (asset mapping). Setup needs a web address and credentials, nothing to install.
+    label: claimed, parameter.ai homepage read 2026-11-14
+  - id: pm-02
+    fact: 'Three published plan shapes, no dollar prices: Single App (fixed scope, time boxed), Rightsized (scoped from repositories, endpoints and roles), Continuous (custom, tests every deploy, service level agreement). Page says no seats and price tracks size and complexity. A competitor page by Parameter claims annual pricing per environment.'
+    label: observed, parameter.ai/pentesting read 2026-11-14
+  - id: pm-03
+    fact: Y Combinator Winter 2026 batch, San Francisco, team size 14 on the Y Combinator page, founded 2026 per Y Combinator and 2025 per LinkedIn listing (conflict). LinkedIn lists 11 to 50 employees.
+    label: claimed, third party; conflict on founding year
+  - id: pm-04
+    fact: Founders Ahmad Khan (chief executive, Waterloo math), Huzaifa Ahmad (chief technology officer, ex PlayAI, Amazon Web Services, Capital One) and Prama Yudhistira (chief product officer, ex Codegen, AMD). The About page lists three security staff, one technical staff and four sales staff (two account executives, two sales development representatives).
+    label: claimed, Y Combinator page and parameter.ai/about read 2026-11-14; About page undated
+  - id: pm-05
+    fact: 'Funding unknown from primary sources. Third party snippets conflict: vcbacked says 500,000 dollars pre-seed in March 2026 (Y Combinator, Pioneer Fund); neuronfeed says 500,000 dollars seed in January 2026; Preqin says undisclosed seed in January 2026. The posting says seed stage Y Combinator company. A 500,000 dollar figure matches the usual Y Combinator investment but no source here proves it.'
+    label: claimed by third parties, snippet only, conflict
+  - id: pm-06
+    fact: 'Customers: none named. Logos for Apple, Google, Microsoft, the United States Department of Defense, T-Mobile, Henkel, Epic Games, AT&T and Yahoo sit under the heading "Built by the team that secured", which describes the team past work. Posting says findings reported to well known technology companies bring in most customers.'
+    label: observed (logos and heading); customer count unknown
+  - id: pm-07
+    fact: Compliance listed on site is SOC 2 Type I report, HIPAA with a business associate agreement, GDPR with a data processing agreement. Type II not claimed.
+    label: claimed, parameter.ai read 2026-11-14
+  - id: pm-08
+    fact: Rename from Hex Security to Parameter published 2026-07-30 (blog). Legal entity unchanged. Sign in still listed as app.hex.co. Black Hat USA 2026 booth 5701 announced.
+    label: observed, parameter.ai/blog/we-are-now-parameter read 2026-11-14
+  - id: pm-09
+    fact: 'Open roles on Ashby 2026-11-14 are seven listed, all under Parameter HQ San Francisco. Member of Technical Staff Infrastructure, Offensive Security Engineer (hybrid), Sales Development Representative (80,000 to 90,000 base, 130,000 to 160,000 on target earnings), Member of Technical Staff AI Engineer, Member of Technical Staff Generalist, GTM Engineer (120,000 to 200,000 plus equity), Technical Content Creator Security (120,000 to 170,000 plus equity).    label: observed, Ashby posting api 2026-11-14'
+  - id: pm-10
+    fact: Y Combinator page lists two other open jobs (Member of Security Staff, Member of Technical Staff) that differ from the Ashby board titles, so the two lists are out of step.
+    label: observed
+not_found:
+  - Revenue, customer count, retention, sales cycle, win rate.
+  - Primary source for any funding round or investors beyond Y Combinator.
+  - Founder X and LinkedIn post feeds (not reachable by the free tools used).

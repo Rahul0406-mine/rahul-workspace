@@ -1,0 +1,126 @@
+checked: '2026-11-14'
+claims:
+- id: v-c01
+  claim: The GTM Engineer role is open now
+  evidence: observed
+  source: s-01
+  source_date: '2026-11-14'
+  note: datePosted 2026-11-06, status Open
+- id: v-c02
+  claim: The role is in office in Boca Raton, department Sales, no remote option stated
+  evidence: observed
+  source: s-01
+  source_date: '2026-11-14'
+  note: ''
+- id: v-c03
+  claim: Pay is not listed
+  evidence: observed
+  source: s-01
+  source_date: '2026-11-14'
+  note: compensation field empty
+- id: v-c04
+  claim: The role owns lead routing, scoring and enrichment, CRM and billing sync, renewal and churn triggers,
+    funnel tracking and AI workflows for reps
+  evidence: observed
+  source: s-01
+  source_date: '2026-11-14'
+  note: posting proves requested work, not that current process fails
+- id: v-c05
+  claim: Vendasta sells AI Employees to local businesses through 60,000 to 66,000 plus channel partners
+  evidence: claimed
+  source: s-03, s-06
+  source_date: '2026-11-14'
+  note: company statement
+- id: v-c06-conflict
+  claim: 'Partner and reach figures conflict: 66,000+ partners and 8.2 million businesses (home page)
+    against 60,000+ and 8 million (May 2026 release); different dates or rounding could explain it'
+  evidence: claimed
+  source: s-03, s-06
+  source_date: '2026-11-14'
+  note: joins v-c05
+- id: v-c07
+  claim: Pricing is a monthly minimum of 99, 499 or 999 dollars spent on qualifying products, with no
+    rollover
+  evidence: observed
+  source: s-04
+  source_date: '2026-11-14'
+  note: published offer, not adoption
+- id: v-c08
+  claim: Third party marketplace products do not count toward the minimum
+  evidence: observed
+  source: s-04
+  source_date: '2026-11-14'
+  note: 'inference for partners: spend that does not count may add to cost while the minimum still binds'
+- id: v-c09
+  claim: Series D was 119.5 million Canadian dollars in May 2021
+  evidence: claimed
+  source: s-07
+  source_date: '2021-05-27'
+  note: third party news
+- id: v-c10-conflict
+  claim: The posting record says 143 million dollars Series D and 1,021 people; sources read give 119.5
+    million Canadian dollars (about 99 million US) Series D, plus 20 million Canadian dollars Series E,
+    and 600 employees in August 2026. The 143 million and 1,021 are unverified; 143 might be a cumulative
+    total but no source seen says so
+  evidence: claimed
+  source: s-07, s-08, s-13
+  source_date: '2026-11-14'
+  note: joins v-c09 and v-c11
+- id: v-c11
+  claim: Headcount is 600 across three offices
+  evidence: claimed
+  source: s-08
+  source_date: '2026-08-13'
+  note: third party article quoting the company
+- id: v-c12
+  claim: May 2026 grant of 1,416,100 dollars from a Canadian government artificial intelligence programme
+  evidence: claimed
+  source: s-06
+  source_date: '2026-05-07'
+  note: company press release
+- id: v-c13
+  claim: Vendasta launched Blueprints (2026-10-29) and Easy AI Onboarding (2026-09-22) for partners
+  evidence: claimed
+  source: s-12
+  source_date: '2026-11-14'
+  note: titles only, bodies not read
+- id: v-c14
+  claim: Two open roles are titled AI Activation Strategist (Saskatoon and Chennai) and one AI Onboarding
+    Specialist
+  evidence: observed
+  source: s-02
+  source_date: '2026-11-14'
+  note: hiring signal that getting partners to live use is staffed work
+- id: v-c15
+  claim: Reviewers on G2 and Capterra rate about 4.4 to 4.5 and complain of complexity, cost and integrations
+  evidence: claimed
+  source: s-11
+  source_date: '2026-11-14'
+  note: search summary only, review text not read; weak
+- id: v-c16
+  claim: HighLevel affiliates describe Vendasta as expensive, hard to learn and dependent on third party
+    marketplace vendors
+  evidence: claimed
+  source: s-09
+  source_date: '2026-11-14'
+  note: speaker is a HighLevel affiliate with a payment interest; weak
+- id: v-c17
+  claim: Vendasta says its AI usage is included in the core plan and its model is built for resale, unlike
+    HighLevel usage charges
+  evidence: claimed
+  source: s-05
+  source_date: 2026-05
+  note: Vendasta own page, interested
+- id: v-c18
+  claim: The company says it uses AI internally in sales, billing, fulfillment and support
+  evidence: claimed
+  source: s-14
+  source_date: '2026-11-14'
+  note: search snippet of an interview
+- id: v-c19
+  claim: 'Boca Raton is one of three listed offices; Boca Raton openings: GTM Engineer, Sales Development
+    Representative, Sales Enablement Lead'
+  evidence: observed
+  source: s-03, s-02
+  source_date: '2026-11-14'
+  note: suggests a sales team being built or expanded there; inferred

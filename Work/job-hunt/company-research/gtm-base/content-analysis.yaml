@@ -1,0 +1,12 @@
+checked: "2026-11-19"
+reached:
+  - "JOIN posting copy (read in full)"
+  - "Clay directory listing (read in full)"
+  - "Founder LinkedIn: search excerpts only; posts not read"
+not_reached: ["gtmbase.io blog or pages", "company LinkedIn posts", "X or YouTube", "podcasts"]
+observations:
+  - {id: gb-ct01, observation: "Positioning lines used repeatedly: AI-first RevOps and GTM agency, limited number of clients, go deep not wide.", evidence: observed, source: "gb-s01, gb-s02"}
+  - {id: gb-ct02, observation: "Founder posts reportedly name Blinkist as the first client and push a hiring call for a Forward-Deployed CRM Architect.", evidence: "claimed, search excerpt only", source: "gb-s05"}
+  - {id: gb-ct03, observation: "The hiring page asks for a Loom walkthrough of Clay tables, which tells candidates that visible proof of work is the screening method.", evidence: observed, source: "gb-s01"}
+  - {id: gb-ct04, observation: "No published method content, case study or newsletter was found in the sources read.", evidence: "observed absence, partial coverage", source: "gb-s02, gb-s07"}
+content_ideas_for_rahul_proof_of_work: "A public Clay walkthrough of a synthetic enrichment and scoring table labelled hypothetical, recorded as the application asks. It must not claim any GTM Base data."

@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+stage_note: Product similarity only. Company stage not checked per rival. Rival pages were not opened for pricing except where noted; all entries come from rival vendor pages or comparison guides (interested). None confirmed as a stage peer.
+detailed_set: [Encord, Labelbox, V7 Darwin, Ultralytics Platform, CVAT and Label Studio, Picsellia]
+competitors:
+- {name: Encord, offer: 'managed annotation for complex image, video, medical and sensor data; pricing on request', serves: large teams, kind: product partial, evidence: 'rs-12 rs-13 rs-14', state: excerpt}
+- {name: Labelbox, offer: 'enterprise annotation, data curation and services; strong labeling quality and review workflow', serves: enterprise and frontier labs, kind: product partial, evidence: 'rs-12 rs-13', state: excerpt}
+- {name: V7 Darwin, offer: 'annotation with automation, medical and scientific imaging; Ultralytics says its focus shifted to document AI', serves: medical and scientific, kind: product partial, evidence: 'rs-12 rs-13', state: excerpt}
+- {name: SuperAnnotate, offer: 'annotation software plus managed labeling, workflow and quality control', serves: high volume labeling teams, kind: product partial, evidence: 'rs-13 rs-14', state: excerpt}
+- {name: Scale AI, offer: 'outsourced human labeling and evaluation', serves: large programs and frontier labs, kind: adjacent and overlaps Roboflow Labs, evidence: 'rs-12 rs-13', state: excerpt}
+- {name: Ultralytics Platform, offer: 'open source YOLO models plus a platform launched March 2026 (self described); AGPL with enterprise license', serves: developers, kind: product direct and also a model supplier to Roboflow, evidence: 'rs-13 rs-08', state: read}
+- {name: CVAT, offer: 'open source annotation, self hosted or hosted', serves: teams wanting control, kind: substitute, evidence: 'rs-12 rs-13', state: excerpt}
+- {name: Label Studio, offer: 'open source and enterprise multimodal labeling', serves: multimodal teams, kind: substitute, evidence: rs-13, state: excerpt}
+- {name: Voxel51 FiftyOne, offer: 'dataset and model evaluation tooling, compared on G2', serves: machine learning engineers, kind: product partial, evidence: rs-11, state: excerpt}
+- {name: Picsellia, offer: 'full lifecycle platform, cloud, on premise or hybrid, ISO 27001 (self described)', serves: enterprise computer vision teams, kind: product direct, evidence: rs-12, state: read}
+- {name: Supervisely, offer: 'computer vision platform', serves: unknown, kind: product direct, evidence: rs-14, state: 'name only'}
+- {name: Dataloop, offer: 'data and annotation platform, compared on G2', serves: unknown, kind: product partial, evidence: rs-11, state: 'name only'}
+- {name: Datature, offer: 'lighter end to end train to deploy workflow', serves: teams without machine learning operations staff, kind: product direct, evidence: rs-12, state: excerpt}
+- {name: Lightly, offer: 'data selection tooling', serves: machine learning teams, kind: adjacent, evidence: rs-14, state: 'name only'}
+- {name: 'Cloud vision services and general vision language models', offer: 'hosted general models that may reduce need for custom training', serves: developers, kind: substitute (inferred, not sourced to a page here), evidence: none, state: 'hypothesis; not researched'}
+- {name: 'In house pipeline on open source models', offer: 'free models plus own labeling and deployment', serves: capable engineering teams, kind: substitute, evidence: 'rs-13 rv-16', state: excerpt}

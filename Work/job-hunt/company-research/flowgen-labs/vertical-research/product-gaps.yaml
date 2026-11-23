@@ -1,0 +1,31 @@
+checked: '2026-11-14'
+gaps:
+  - id: pg-01
+    gap: No outside confirmation of the Veritiv result
+    affected_actor: buyers doing due diligence
+    workflow_step: proof before purchase
+    claims: fg-c06
+    speaker_interest: the company wrote it; the quote speaker is a customer but published by the company
+    evidence_strength: weak to moderate as a gap
+    competing_explanation: the customer may not permit a public case study, or one may exist in a place not searched
+    current_verification: searched twice; not found
+    next_test: look for a Veritiv published or conference source; ask nobody yet
+  - id: pg-02
+    gap: Safety evidence for agents that post and pay is argued in one essay, not shown with customer data or audit samples
+    affected_actor: finance and compliance reviewers
+    workflow_step: security and risk review
+    claims: fg-c11, fg-c18
+    speaker_interest: company
+    evidence_strength: inferred
+    competing_explanation: the trust center under access request may hold the material
+    current_verification: trust center lists reports behind a Request Access button
+    next_test: none public
+  - id: pg-03
+    gap: Only two customers visible on the public site
+    affected_actor: prospects looking for peers in their industry
+    workflow_step: reference checks
+    claims: fg-c05, fg-c06
+    speaker_interest: company
+    evidence_strength: observed that two are listed; the page for the second was not read
+    competing_explanation: customers may be under confidentiality
+    next_test: read the PDCL page

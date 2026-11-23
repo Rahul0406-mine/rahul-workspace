@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+rule: ranked only by size and impact on the company (decision 237). Conditional risks, inferred.
+problems:
+- {rank: 1, problem: 'Regulation deadlines create buyer demand that a small marketing and sales team must find and reach quickly (California, France, UK, EU digital product passport)', size: 5, impact: 5, build: 'Regulatory signal prospecting: list of brands by market exposure, enrichment, routing in HubSpot, outreach drafts with approval'}
+- {rank: 2, problem: 'Expansion into new buyer groups (hard goods, more suppliers) with no clean target data', size: 4, impact: 5, build: 'Segmented target account database with Clay enrichment and scoring'}
+- {rank: 3, problem: 'Many customers claimed against few sellers; expansion and renewal signals are not visibly tracked', size: 4, impact: 4, build: 'Customer signal feed (product usage, new collections, regulatory news) routed to account owners'}
+- {rank: 4, problem: 'Pricing hidden, so every lead needs a demo', size: 3, impact: 4, build: 'Lead qualification form with scoring and routing before the demo'}
+- {rank: 5, problem: 'Email deliverability and outreach setup for a new outbound motion', size: 3, impact: 3, build: 'Domain health checklist and monitoring'}

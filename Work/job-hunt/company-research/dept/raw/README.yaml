@@ -1,0 +1,15 @@
+checked: "2026-11-14"
+files:
+- file: job.json
+  what: "Greenhouse public board API record for job 8356886, with the questions parameter left out"
+  source: "https://boards-api.greenhouse.io/v1/boards/dept/jobs/8356886"
+  retrieval: "opened and read in full"
+- file: board.json
+  what: "Greenhouse public list of all open DEPT jobs, 186 at retrieval"
+  source: "https://boards-api.greenhouse.io/v1/boards/dept/jobs"
+  retrieval: "opened and read in full"
+- file: board-full.json
+  what: "Same list with job content included"
+  source: "https://boards-api.greenhouse.io/v1/boards/dept/jobs?content=true"
+  retrieval: "opened and read in full"
+note: "The public API shows no applicant count. The posting description in the workspace record matches the API content."

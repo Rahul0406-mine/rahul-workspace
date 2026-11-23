@@ -1,5 +1,0 @@
-# Third project (Workspace, DEC-102) and the voice input rule (DEC-103). Both live; folder kept as the record.
-# Status: placed 2026-10-15 (HANDOFF: both live; user-CLAUDE.md matches the live file exactly).
-files:
-  - {file: CLAUDE.md, live: CLAUDE.md, change: "third project Workspace added", status: placed 2026-10-15}
-  - {file: user-CLAUDE.md, live: C:/Users/DELL/.claude/CLAUDE.md, change: "voice input rule", status: placed 2026-10-15}

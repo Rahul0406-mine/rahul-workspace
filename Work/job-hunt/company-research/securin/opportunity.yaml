@@ -1,0 +1,66 @@
+company: Securin Inc
+checked: '2026-11-19'
+role:
+  title: 'Lead GTM Engineer (posting body: GTM Engineer (Lead/Manager), individual contributor)'
+  reports_to: GM of GTM and Growth (posting)
+  title_class: core title (GTM Engineer); Lead level, not founding, not intern
+  posting_id: linkedin:4490005485
+  apply_url: https://www.linkedin.com/jobs/view/4490005485
+  apply_page_note: Redirects to in.linkedin.com; live refetch on 2026-11-19 returned HTTP 429, so the
+    apply button and form were not read. The same text is mirrored on a Weekday aggregator page (external
+    board sourced).
+status_now:
+  open: likely open, unconfirmed on the employer board
+  evidence: Saved record from an earlier pass on 2026-11-19 says the LinkedIn guest page was open with
+    62 applicants and Chennai. This pass could not reload LinkedIn (HTTP 429). The employer own Zoho careers
+    board (careers.securin.io, HTTP 200) lists seven roles and no GTM Engineer; so the role is posted
+    on LinkedIn only, or unlisted on the board.
+  label: observed for the board and the saved record; conflict between the two, unresolved
+workplace:
+  text: 'Location: India (Chennai, Hybrid); Based in Chennai or willing to relocate, working from the
+    Chennai office on a hybrid schedule with some overlap with US time zones for leadership reviews'
+  verdict: hybrid in Chennai, not remote
+  label: observed, posting text
+  india_remote_eligibility: not remote; relocation to Chennai required. Visa or right to work for non-India
+    residents unknown.
+pay:
+  stated: none
+  label: observed, no pay in posting or saved record
+  band_check: unknown; cannot place inside the accepted band, tag as pay not shown
+requirements_quoted:
+- 6+ years in revenue operations, sales operations, business systems or software engineering, with at
+  least 2 of them hands-on building GTM systems.
+- A track record of getting sales teams to use the systems you build, without formal authority over them.
+- CRM workflows, reporting and API integrations you have built in HubSpot (preferred), Salesforce or Zoho,
+  plus enough SQL or scripting to move and clean data between systems.
+- Enrichment and signal-based prospecting you have run in Clay, Apollo or similar, and automations you
+  have built in n8n, Make or Zapier.
+- Recent, practical experience building with AI tools and agents (Claude, ChatGPT, Gemini or similar)
+  inside a GTM workflow.
+- A solid grasp of B2B SaaS metrics, including pipeline coverage, win rate, forecast categories, ARR,
+  churn and NRR.
+tools_named:
+- HubSpot
+- Zoho
+- Clay
+- Apollo
+- n8n
+- Make
+- Zapier
+- Salesforce
+- SQL
+- Claude
+- ChatGPT
+- Gemini
+proof_of_work_asked: Practical assignment of two to three hours with a review call; the posting asks applicants
+  to send a CV with a short note on one system they built and how they knew it was working.
+hiring_process: Recruiter screen, hiring manager interviews, practical assignment with review call, human
+  resources cultural fit discussion, final conversation with the chief executive.
+fit_for_rahul:
+  strength: Tool list (Clay, Apollo, n8n, HubSpot, AI agents with human approval) matches the workspace
+    direction; the practical assignment lets proof of work count; hybrid Chennai may suit if Rahul is
+    in India (his location is not recorded here).
+  gaps: Six or more years of experience asked with two in GTM systems; Rahul has no field resume. Lead
+    level and pay not shown. Reporting line is a GM, in a security vendor.
+  label: inferred
+verdict: research case, needs clarification; first-pass only; application deferred per decision 221

@@ -1,0 +1,45 @@
+checked: '2026-11-19'
+note: Pages were read through a fetch tool that summarises, so each was read as a summary of the whole page, not verbatim. Search excerpts are marked.
+sources:
+- id: s-01
+  url: https://boards-api.greenhouse.io/v1/boards/intercom/jobs/7749323
+  type: primary, hiring board
+  read: full JSON response, saved raw/greenhouse-7749323.json
+- id: s-02
+  url: https://boards-api.greenhouse.io/v1/boards/intercom/jobs
+  type: primary
+  read: full list, 117 jobs, saved raw/intercom-board.json
+- id: s-03
+  url: https://fin.ai/
+  type: company
+  read: page summary; footer and legal entity not present in the extracted text
+- id: s-04
+  url: https://fin.ai/pricing
+  type: company
+  read: page summary
+- id: s-05
+  url: https://fin.ai/careers
+  type: company
+  read: page summary; no policy, visa or role titles
+- id: s-06
+  url: https://fin.ai/blog
+  type: company
+  read: first page list of ten posts only; post bodies (Fin 4, Salesforce completes acquisition) not read, titles only
+- id: s-07
+  url: https://www.salesforce.com/news/?p=95171
+  type: primary, acquirer press release dated 2026-09-10
+  read: page summary; no price, no headcount
+- id: s-08
+  url: https://thenextweb.com/news/salesforce-acquires-fin-intercom-3-6-billion
+  type: secondary press
+  read: page summary; rename in May 2026, 3.6 billion dollars, expected close fourth quarter fiscal 2027
+- id: s-09
+  url: web search results, query "Salesforce acquires Fin Intercom AI agent" (martech.org, salesforceben, techradar, techstrong, quartz, itdaily)
+  type: search excerpts only, not opened individually
+- id: s-10
+  url: web search, comparison pages (fin.ai/learn, dragapp, myaskai, getmacha, giga.ai, rework, yourgpt, aiagentrank)
+  type: search excerpts; mostly vendor or affiliate pages with interest
+- id: s-11
+  url: web search, Fin pricing complaints (eesel, velaro, kommunicate, hiver, sitegpt, bigsur, costbench)
+  type: search excerpts; authors mostly competitors
+not_reached: LinkedIn, X, YouTube, G2 and Trustpilot pages, Salesforce investor filings, Fin 4 and acquisition post bodies, apply form, any Irish company register entry for the legal entity, Glassdoor.

@@ -1,0 +1,34 @@
+checked: '2026-11-19'
+ranking_rule: "Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures. Any build on public or synthetic data is hypothetical and does not prove company results."
+problems:
+- rank: 1
+  problem: "Growing revenue to the 20 million dollar target with a services heavy delivery model and a long enterprise sales cycle, so each new account needs many hours from deployment staff and sellers."
+  size: 5
+  impact: 5
+  label: inferred
+  build: "A target account list and scoring workflow for medical device manufacturers: public sources (regulatory approval databases, company filings, job postings for regulatory roles) combined into account fit and signal scores, routed to the right seller with a one page research brief. Hypothetical on public data."
+- rank: 2
+  problem: "Security questionnaires and requests for proposal consume expert time in a regulated sale; the posting itself asks for a validated answer knowledge base and automatic response drafting."
+  size: 4
+  impact: 5
+  label: claimed (posting)
+  build: "A small retrieval based answer drafter over a synthetic questionnaire set with source citation and human review, and a log of which answers were reviewed. Labelled demonstration, no company data."
+- rank: 3
+  problem: "Long-tail accounts get no coverage while the sellers focus on large device makers; the posting asks for an AI outbound motion with guardrails and compliant outreach under German and European rules."
+  size: 4
+  impact: 4
+  label: claimed (posting)
+  build: "A design for a guarded outbound sequence: eligibility rules, consent and opt-out handling for European contacts, quality checks and approval, with a sample on public data. Drafts only."
+- rank: 4
+  problem: "Customer relationship data in HubSpot is probably thin or manual since entries and enrichment are named as work to do."
+  size: 3
+  impact: 4
+  label: "claimed (posting)"
+  build: "An enrichment and automatic update workflow plan for HubSpot with duplicate and field rules, shown on a sample dataset."
+- rank: 5
+  problem: "Buyers cannot see pricing, third party reviews or several case studies, which may slow trust building with later stage buyers and procurement."
+  size: 3
+  impact: 3
+  label: "observed (absence on pages read)"
+  build: "A one page evidence pack template mapping each efficiency claim to its method and customer, for the sellers to use. Needs company input; cannot be built from public data alone."
+limits: "No company data, no revenue or pipeline figures, no sales team interviews. The posting is the main source for problems."

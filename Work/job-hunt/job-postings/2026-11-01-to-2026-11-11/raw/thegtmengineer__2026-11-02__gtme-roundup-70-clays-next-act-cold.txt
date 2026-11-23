@@ -1,0 +1,39 @@
+TITLE: GTME Roundup #70: Clay’s Next Act, Cold Email Is Getting Harder & GTME @ Nectar
+DATE: 2026-11-02
+URL: https://thegtmengineer.substack.com/p/gtme-roundup-70-clays-next-act-cold
+AUDIENCE: everyone
+
+
+ [https://substackcdn.com/image/fetch/$s_!zM6F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbb7e43b-273a-453d-b784-be1a9cda74c3_2968x2968.png] 
+Favorite resources from the week:
+ [https://www.linkedin.com/feed/update/urn:li:activity:7521904181318930432/] Content without distribution is just more content
+Madhav Mistry’s point is pretty simple: publishing more doesn’t help if the strategy, differentiation, and distribution aren’t there. You need all three if you want content to compound. He breaks down exactly how to think about each of the three legs to drive content success.
+ [https://www.linkedin.com/posts/taylorharen_googleoutlook-ai-spam-filters-are-here-share-7522318976564105216-TUE6/] The old cold email playbook is getting cooked
+Taylor Haren says Google and Outlook’s AI spam filters are making the usual playbook much harder to sustain. After losing 31,000 inboxes in one day, he moved to human-written copy and now sends cold emails just one day a week. He breaks down the entire playbook.
+ [https://www.linkedin.com/feed/update/urn:li:activity:7521208465583943680/] Clay barely looks like the same product anymore
+Patrick Spychalski breaks down how much Clay has changed in six months: Workflows, stronger Claygents, CLI, Audiences, and a Knowledge Hub.
+ [https://www.linkedin.com/posts/charlestenot_i-dont-want-to-build-a-company-with-3-employees-ugcPost-7521881744409554944-K6RG] 300 great people > 3 people +1,000 agents
+Charles Tenot doesn’t buy the idea that the best AI company is the one with the fewest humans. His bet is on high talent density: let AI do the heavy lifting and keep great people around for the judgment and taste. He shared how he’s building the team at Lemlist.
+ [https://www.linkedin.com/posts/curtishowland_i-spend-5mmo-on-meta-i-use-2-graphs-share-7521932304047325184-Ur_E] $5M/month on Meta with two graphs to decide what lives or dies
+Curtis Howland uses two charts to decide which ads to scale, keep testing, or kill. Nice example of making a messy paid-media decision surprisingly simple.
+ [https://www.linkedin.com/feed/update/urn:li:activity:7521239416342970368/] AI companies need a different margin story
+Konstantine Buhler argues that 80%-90% SaaS margins aren’t the right benchmark for AI companies anymore. More important is whether margins improve over time as implementation gets easier and pricing gets better.
+Top roles:
+ [https://jobs.ashbyhq.com/nectar-social/e1f14da6-3db4-40fe-b518-b7da26049d16] Nectar (AI-native OS for consumer brands w/ $40M raised) - GTM Engineer (Palo Alto)
+ [https://job-boards.eu.greenhouse.io/nscaleoperationsukltd/jobs/4972408101] Nscale (full-stack AI infra w/ $7B raised) - GTM Engineer (Houston/NY/SF/Seattle)
+ [https://jobs.ashbyhq.com/roboflow/687549b2-b4b3-49ee-9e05-f0393e669db4] Roboflow (computer vision & vision AI platform w/ $145M raised) - GTM Systems Engineer (NY/SF/remote)
+ [https://jobs.ashbyhq.com/MotherDuck/20df87d4-bcb0-42d3-b302-7266fe0830da] Mother Duck (serverless cloud data warehouse w/ $133M raised) - Growth Marketer / GTM Engineer (SF/NY/Seattle)
+This GTM Engineer roundup is brought to you by Sumble
+Most GTM data was built for a person filtering a list. Sumble is built for an agent to query. It links companies, teams, job posts, and people into one data graph. That means a single query can go from an account to its job posts, to the teams those posts mention, to the people on those teams and their work history with the key insights extracted out into distinct data fields.
+Sumble refreshes the whole graph every night, so it keeps up with new job posts and people changing roles. It also holds 4+ years of job post history, so you can see when a team started hiring or when a new tool showed up.
+What really sets Sumble apart is the way it breaks companies down into their actual teams. Using a company’s job posts and professional profiles, Sumble identifies each team and rolls everything it knows into one place, including who’s on the team, what they work on + own, who they’re hiring, and the tools they use. Customers then use that intel for things like targeting an entire team at once, or mapping out every business unit to see which ones they still need to sell into.
+Sumble’s natural language search lets you search across their whole data graph in plain English. You describe what you’re looking for, like what a person owns, what they do, or the tools and products they work with, and it returns the people who best match, even when their titles vary from company to company.
+If you’re interested in checking out  [https://sumble.com/?utm_source=gtmengineer&utm_medium=newsletter] Sumble
+, email  [mailto:jordan@sumble.com] jordan@sumble.com
+ and mention The GTM Engineer, for an extra month of free Pro-level access added to your plan.
+Get involved:
+Email  [mailto:hi@thegtmengineer.ai] hi@thegtmengineer.ai
+ with any ideas/feedback/suggestions/important content I’ve left out.
+ [https://tally.so/r/GxLp4Z] You can apply to join the GTM Engineer Lab here
+ [https://docs.google.com/forms/d/e/1FAIpQLSd5mGK4H3O2zzMDJPiz8FZ-JyD6W1GGQUJDSAAVx2RzmDMM9Q/viewform] You can take advantage of our talent agency resource here
+ if you’re actively/passively looking for new roles

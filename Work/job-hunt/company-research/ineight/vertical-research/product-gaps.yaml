@@ -1,0 +1,32 @@
+note: "Gaps are hypotheses from public pages and the posting, ranked by size and impact only (decision 237). Not company internal data. Not verified by the company."
+gaps:
+  - rank: 1
+    gap: "Rep and customer facing artificial intelligence output has no stated quality control yet"
+    why_it_matters: "The posting asks for evaluations, human review, logging and rollback to be established, so none is assumed to exist. Bad personalised outreach to a small list of construction buyers burns the account."
+    evidence: "claimed, posting; inferred"
+    size_basis: "Applies to every automated message and call summary across the whole sales team"
+  - rank: 2
+    gap: "Lead and account data may drift between Salesforce, Apollo, Clay, Momentum and Qualified"
+    why_it_matters: "The posting lists keeping status and attribution consistent as a duty. Six tools passing data raises mismatch risk."
+    evidence: "inferred from posting"
+    size_basis: "Affects scoring, routing and reporting everywhere"
+  - rank: 3
+    gap: "Account scoring and tiering is not yet in production"
+    why_it_matters: "Posting says bring scoring and tiering work into production. In a market of mining, nuclear, water, power, transport buyers, tiering decides where limited sales time goes."
+    evidence: "claimed, posting"
+    size_basis: "Decides where effort goes for the whole account list"
+  - rank: 4
+    gap: "Inbound speed-to-lead response"
+    why_it_matters: "Posting says systems exist and need refining so leads are answered in minutes, not days; current speed is unknown."
+    evidence: "claimed, posting; current performance unknown"
+    size_basis: "Affects each inbound lead, volume unknown"
+  - rank: 5
+    gap: "Sales and marketing teams need help adopting AI and reusable playbooks"
+    why_it_matters: "Posting asks for adoption without positional authority and a template library."
+    evidence: "claimed, posting"
+    size_basis: "Affects team productivity, harder to size"
+  - rank: 6
+    gap: "Public content is press releases only, with no teaching content for a complex product that reviewers call hard to learn"
+    why_it_matters: "G2 reviewers cite complexity and learning curve; the site shows no educational blog."
+    evidence: "observed news page; claimed reviews, small sample; inferred link"
+    size_basis: "Affects awareness and education for all buyers, impact unmeasured"

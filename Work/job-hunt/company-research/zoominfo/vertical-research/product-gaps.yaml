@@ -1,0 +1,22 @@
+checked: '2026-11-14'
+note: Hypotheses from public pages and rival excerpts, not proven company failures. A requested improvement does not prove a capability is absent.
+gaps:
+- id: zi-g01
+  gap: Seat based packages were the core price unit and the annual report names AI-driven seat compression; the shift to credits changes what customers can forecast. Exact terms are not public.
+  label: observed risk factor, claimed pricing change
+  rival_explanation: the change may be a deliberate, well planned reset that reduces churn
+- id: zi-g02
+  gap: Quote-only pricing and auto-renewal notice windows are the recurring complaint in rival vendor posts; ZoomInfo's own page contrasts Clay's public pricing with its own "not publicly tiered".
+  label: claimed by interested rivals, observed on the company page
+- id: zi-g03
+  gap: Data accuracy. ZoomInfo claims up to 95 percent on first party data and 300 plus human researchers; a vendor report claims 85 percent for ZoomInfo and 80 for Apollo. Independent accuracy testing was not found.
+  label: claimed, interested
+- id: zi-g04
+  gap: ZI Labs publishes quotes but no quantified outcome, price or process, while the company's own blog uses specific case numbers (Momentive speed to lead, Snowflake conversion) for the software.
+  label: 'observed absence on one page, two searches (labs page, search for case studies)'
+- id: zi-g05
+  gap: A waterfall of 25 or more vendors inside GTM Studio overlaps with Clay's core feature, while Clay stays the more flexible builder per third party comparisons.
+  label: claimed, partisan sources on both sides
+- id: zi-g06
+  gap: Services capacity, a 20 percent staff cut and the hiring of a new Professional Services wave at the same time.
+  label: observed facts, inferred relationship

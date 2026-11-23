@@ -1,0 +1,14 @@
+checked: "2026-11-19"
+reached: ["sellent.be home page", "sellent.be about page", "lemlist listing"]
+not_reached: ["Sellent LinkedIn page and posts", "Managing Partner LinkedIn", "any video or newsletter"]
+findings:
+  - finding: "Own site has no blog, no case studies and no named client logos."
+    evidence: "observed"
+  - finding: "Channels visible are the website, a lemlist expert listing and Sortlist directory profiles; all are directory or brochure style."
+    evidence: "observed"
+  - finding: "Claims such as x10 closed deals are given without baseline or time frame."
+    evidence: "observed"
+  - finding: "The posting invites a campaign or workflow the candidate is proud of, so a public proof of work (a Clay and n8n workflow on public data) would fit how they judge candidates."
+    evidence: "observed, inferred use"
+content_grade: "thin; not graded on engagement because social channels were not reached"
+opportunity: "A public worked example of a signal based outbound workflow, labelled hypothetical, would stand out against their own absence of public cases."

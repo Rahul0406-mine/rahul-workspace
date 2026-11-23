@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+note: hypotheses from public pages, not proof. Pricing page and customer reviews not read.
+gaps:
+- {id: g-01, gap: 'Pricing not shown on homepage; buyers may need a demo to learn cost', label: inferred, source: s-03}
+- {id: g-02, gap: 'Sales team seems small (business development representative and one enterprise account executive open) against 300+ claimed customers', label: inferred, source: s-02}
+- {id: g-03, gap: 'Hard goods and non fashion expansion (hard goods life cycle assessment listed) means new buyer lists with no existing data', label: inferred, source: s-03}
+- {id: g-04, gap: 'Methodology credibility rests on a claimed PwC peer review; no independent check', label: claimed, source: s-03}
+- {id: g-05, gap: 'Lead data for regulatory buyers (brands that must report) is not an owned asset; signal prospecting is only now being built', label: inferred, source: s-06}

@@ -1,0 +1,43 @@
+company: Apaleo
+domain: apaleo.com
+checked: '2026-11-14'
+vertical: Hospitality property management software (cloud, open application programming interface platform for hotels, serviced apartments and short-term rental operators)
+review_status: first pass, no independent review
+identity_check: Posting record company_key apaleo, domain apaleo.com, Munich. The careers page (apaleo.com/careers) links to the Greenhouse board named apaleo, and the Greenhouse board lists the role. Company name, domain, Munich location and the product description in the posting all match the homepage. Identity confirmed from primary sources (s-01, s-02, s-04).
+facts:
+- id: ap-01
+  fact: "Sells a cloud, application programming interface first, artificial intelligence enabled property management system and platform for hotels and apartment brands. Products named on the homepage: Apaleo Open property management system, Apaleo application programming interfaces, Apaleo Pay, Apaleo Store (marketplace of apps). Segments named: chains and groups, independent hotels, serviced apartments."
+  label: claimed, apaleo.com read 2026-11-14
+- id: ap-02
+  fact: 'Pricing page: core platform 8 euros per room per month with the text "Starting at 400 euros per month"; no setup, license, maintenance or integration fees; application programming interfaces included; Apaleo Pay from 0.6 percent; Apaleo Store 200+ apps; "Try for free" button, terms not stated. The page does not say how the per-room rate and the 400 euro start relate. A review site lists "from 900 dollars a month".'
+  label: observed, apaleo.com/pricing 2026-11-14; review site figure is third party and conflicts
+- id: ap-03
+  fact: 'Funding: the company release of 2024-11-20 announces a 20 million euro growth equity investment led by PSG Equity, with Redalpine, FOMCAP IV and Rockaway Ventures (existing investors). The release does not use the label Series B. Data sites label it Series B at about 21.1 million dollars. Earlier: 4.5 million euro Series A (2021-03-31, Force Over Mass lead), extended to 9 million euros per Redalpine.'
+  label: claimed by company, read via two trade outlets 2026-11-14; Series B label from CB Insights (third party)
+- id: ap-04
+  fact: 'The 31 million dollar figure in the posting record is the CB Insights total raised across all rounds (31.24 million dollars), not the 2024 round. The 2024 round is about 21.1 million dollars (20 million euros). Another site gives 25.9 million dollars total across two rounds.'
+  label: observed on CB Insights page 2026-11-14; totals differ by source
+- id: ap-05
+  fact: 'Headcount: the posting record says 124. Third party figures found: 115 (Revelio Labs, March 2026), about 85 (LeadIQ, February 2026), about 49 (Fundz, undated), 72 (a Munich job posting, undated), 52 on LinkedIn in October 2024 (GetLatka). The company pages (about us, careers) state no headcount. 124 was not found in any source, so it is unverified and probably too high.'
+  label: conflict, third party only, none company stated
+- id: ap-06
+  fact: 'Scale: over 1,700 properties and more than 85,000 units in more than 30 countries with over 250 specialised apps (November 2024 release); over 2,200 properties in more than 30 countries (October 2026 boilerplate). Review site page cites 24 countries and 122 integrations.'
+  label: claimed, company releases; review figures third party
+- id: ap-07
+  fact: 'Founders: Ulrich Pillau (chief executive), Philip von Ditfurth, Stephan Wiesener (chief technology officer). Other leaders named: Andre Klan (chief financial officer), Florian Montag (senior vice president revenue). Founded 2017 (CB Insights).'
+  label: claimed, apaleo.com/about-us; founding year third party
+- id: ap-08
+  fact: 'Artificial intelligence position: launched the first Model Context Protocol server in the hotel property management category in September 2025; reported 70 percent growth in its use between July and September 2026 (23 percent then 38 percent month on month), with no absolute usage number. Operates an Agent Hub, described as an artificial intelligence agent marketplace for hospitality. Customer examples: Smartments amended about 2,000 reservations in one action (about 50 hours saved); Appenzeller Hotels saves about 2 hours a week.'
+  label: claimed, company release of 2026-10-28 via Hospitality Net
+- id: ap-09
+  fact: 'Reviews: Hotel Tech Report shows Apaleo 4.8 of 5 from 30 verified reviews, with no review in the last six months; Mews 4.6 from about 971. Reviewer weaknesses for Apaleo: reporting (50 percent negative), group and booking management (43 percent negative). Strength: open application programming interface (100 percent positive).'
+  label: independent but small sample and aggregator, read 2026-11-14
+- id: ap-10
+  fact: 'Competitors: Mews raised a 300 million dollar Series D in January 2026 at a 2.5 billion dollar valuation (excerpt), 110 million in March 2024 at 1.2 billion; Cloudbeds raised 150 million dollars in 2021; no recent Cloudbeds figure found.'
+  label: excerpt, search result summaries, not opened in full
+- id: ap-11
+  fact: 'Compliance and architecture claims: GDPR, PCI, PSD2, SOC 2; MACH (microservices, application programming interface first, cloud, headless). Phocuswright 2025 EMEA Travel Innovation Award.'
+  label: claimed, company
+- id: ap-12
+  fact: Careers page states hybrid or fully remote "depending on team and business needs", Munich and Berlin named, 25+ nationalities, 30 vacation days, Deutschland Ticket, EGYM Wellpass. Hiring process described on an external Notion page that was not read.
+  label: claimed, apaleo.com/careers 2026-11-14

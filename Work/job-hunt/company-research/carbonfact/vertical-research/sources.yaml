@@ -1,0 +1,13 @@
+checked: '2026-11-14'
+sources:
+- {id: s-01, url: 'https://careers.carbonfact.com/jobs/8656511-gtm-engineer-freelance', read: 'fetched in full, returned closed notice only', label: observed}
+- {id: s-02, url: 'https://careers.carbonfact.com/jobs', read: 'fetched, five open roles listed, no GTM Engineer', label: observed}
+- {id: s-03, url: 'https://www.carbonfact.com', read: 'homepage fetched', label: observed and claimed}
+- {id: s-04, url: 'https://www.carbonfact.com/blog/platform/funding-announcement', read: 'fetched in full, April 30 2024', label: claimed by company}
+- {id: s-05, url: 'https://www.carbonfact.com/blog', read: 'blog index fetched, six posts, no dates shown', label: observed}
+- {id: s-06, url: 'Work/job-hunt/job-postings/current-postings.jsonl', read: 'stored posting record with full text', label: observed, stored}
+- {id: s-07, url: 'search excerpt: tech.eu, just-style, alven.co, dealroom, cbinsights, persana', read: 'excerpts only', label: claimed}
+- {id: s-08, url: 'search excerpt: carbonfact.com/compare pages (Sweep, Greenly, Watershed, Plan A, Normative), capterra, getapp, cbinsights', read: 'excerpts only', label: claimed, interested party}
+- {id: s-09, url: 'search excerpt: worldly.io, sgieurope, onestopesg', read: 'excerpts only', label: claimed}
+not_reached:
+- application form, pricing page, about page, customer review sites (G2, Capterra pages), LinkedIn and X posts, Reddit, Hacker News, employee reviews, any 2026 funding or revenue source, the Kanso entity explanation

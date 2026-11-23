@@ -1,0 +1,17 @@
+checked: '2026-11-19'
+reached:
+- Halter home page and careers page (fetch summaries)
+- Founder interview coverage in TechCrunch (fetch summary), Fortune and Blackbird (titles only)
+not_reached: blog and stories pages (404 at tried paths), LinkedIn, X, Instagram (the posting links LinkedIn and Instagram), YouTube, podcast (a podcast titled with Halter's two billion dollar question exists; not read)
+what_halter_publishes:
+- Farmer stories with named farms and numbers (observed, home page: farm size, labour saved, in-calf rate) (s-01)
+- Press about funding, with return-on-investment-led messaging (claimed, s-04, s-06)
+- Careers content about culture: office first, high performance, operating principles (observed, s-09)
+- A "no sale of data" pledge and a carbon zero badge (observed, s-01)
+patterns:
+- Social proof is concrete and farmer specific; numbers are farmer reported, not audited.
+- Message is financial return (up to 20 percent land productivity), not gadget features.
+- Employer brand is demanding ("this isn't easy, and we love that it's hard").
+content_gaps_for_proof_of_work (inferred):
+- Nothing public on how Halter plans territories, prices leases or pays commissions; a hypothetical, labelled public-data demonstration would be possible, for example a deal economics calculator for a lease plus subscription model on synthetic farms. It would prove tool building, not Halter facts.
+limits: No post engagement data read.

@@ -1,0 +1,49 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://api.ashbyhq.com/posting-api/job-board/Perplexity?includeCompensation=true
+  read: full response (147 jobs), saved slim
+  type: primary, company hiring board
+- id: s-02
+  url: https://jobs.ashbyhq.com/Perplexity/e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda/application
+  read: HTTP 200, only title returned by fetch; form not read
+  type: primary, apply page
+- id: s-03
+  url: https://www.perplexity.ai/hub/blog
+  read: first page of recent posts (ten posts, 2026-11-16 to 2026-11-18)
+  type: company
+- id: s-04
+  url: web search excerpts (Financial Times estimate, The Information via aimagazine.com, DefiLlama, quashbugs)
+  read: excerpts only
+  type: third party, weak
+- id: s-05
+  url: https://sacra.com/c/perplexity
+  read: fetch summary of the page
+  type: third party research, estimates
+- id: s-06
+  url: https://venturebeat.com/technology/perplexity-takes-its-computer-ai-agent-into-the-enterprise-taking-aim-at
+  read: fetch summary; article dated 2026-03-10
+  type: press
+- id: s-07
+  url: https://www.perplexity.ai/enterprise/pricing
+  read: fetch summary; individual tab only, enterprise prices not shown
+  type: company
+- id: s-08
+  url: web search excerpts (keywordseverywhere.com, mediapost, implicator, sacra) on Amazon and publisher cases
+  read: excerpts only; sources disagree on whether the appeal ruling is final
+  type: third party, weak
+- id: s-09
+  url: web search excerpts (growthtalent.org, community.clay.com, startup.jobs, greenhouse Head of Enterprise Ops and Systems, commonroom.io hiring trends)
+  read: excerpts only
+  type: aggregators
+- id: s-10
+  url: web search excerpts comparing AI search tools (searchatlas, dupple, digitalocean, metavert)
+  read: excerpts only; affiliate and vendor content
+  type: third party, weak
+not_reached:
+- perplexity.ai home page (script rendered, title only), about page (404 at /hub/about)
+- the application form
+- LinkedIn and X posts by the company and chief executive, Reddit, Hacker News, G2 and Trustpilot pages
+- any primary funding or revenue statement
+- enterprise price list
+- employee reviews

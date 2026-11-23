@@ -1,0 +1,51 @@
+company: FastForward
+domain: ff.tech
+checked: '2026-11-14'
+vertical: "Agencies and services built on the Clay tool (go-to-market engineering consultancy: outbound, data enrichment, customer relationship cleanup, artificial intelligence agents)"
+identity:
+  conclusion: 'FastForward at ff.tech is a go-to-market consulting and engineering services firm (agency type), not a product company. It sells fixed-fee assessments, fixed-price pilots and retainers to business-to-business revenue teams, built around Clay as the data layer and Claude as the judgment layer.'
+  label: observed (company pages), consistent across three independent page types
+  not_this_company: 'fastforward.ai is a different company. The retained feed record says its cross check found an "e-commerce development agency"; other search results show a social media automation startup that raised 8 million dollars seed in March 2020 (Mountain View). Neither is the ff.tech firm. Do not merge records.'
+  claims_source_conflict: 'The feed record named fastforward.ai as the company domain; that is wrong. The posting page and every ff.tech page identify ff.tech.'
+facts:
+- id: ff-01
+  fact: 'Self description: "the harness for your go-to-market tech stack"; "a strategic GTM engineering company"; designs, builds and runs modern go-to-market systems. Clay is the data layer, Claude the judgment layer, the customer relationship system and sequencers where work happens.'
+  label: observed, ff.tech homepage and about page 2026-11-14
+- id: ff-02
+  fact: 'Launched 2026-04-01 per the first blog post "Introducing FastForward" by Alex Jones. Company is about seven months old.'
+  label: claimed (company blog); no registry or press check
+- id: ff-03
+  fact: 'Leaders named on the about page: Alex Jones, chief executive (says he led revenue from 10 million to 150 million dollars through a private equity exit in five years); Chaz Gerads, chief revenue officer (says 8 to 48 million dollars and a private equity exit in three years); Meagan Millage, head of marketing. No technical founder named.'
+  label: claimed, company page; no outside confirmation found
+- id: ff-04
+  fact: 'Location: Clay partner directory lists Minneapolis, Minnesota. The company site states no headquarters. The about page mentions the chief revenue officer lives in the Twin Cities.'
+  label: claimed (partner listing), low to medium confidence
+- id: ff-05
+  fact: 'Funding: the company calls itself "venture-backed" in the posting and in a Clay community hiring post dated 2026-10-12. No round, amount or investor found anywhere. A search hit for a "Fast Forward" with 1.5 million dollars seed could not be tied to this firm.'
+  label: claimed, amount unknown
+- id: ff-06
+  fact: 'Partners claimed in the Clay community post: Clay, Salesforce, Anthropic and Lovable. Clay directory lists the firm as a solutions partner with tier not stated, minimum engagement three months, pricing "any budget", zero reviews, no case studies. The homepage shows four Clay University certifications (artificial intelligence skills, customer relationship enrichment, automated inbound, automated outbound).'
+  label: claimed; partner tier not verified
+- id: ff-07
+  fact: 'Service model: Assess (fixed fee, half day to six weeks), Build (scoped fixed price pilot of one use case, four to eight weeks), Deploy (retainer, six to eighteen months and ongoing). Client can stop at any gate. No prices published.'
+  label: observed, ff.tech services page
+- id: ff-08
+  fact: 'Five service lines: go-to-market strategy; revenue infrastructure; go-to-market engineering (Clay); artificial intelligence transformation (custom agents, Claude skills); demand generation (executive LinkedIn content, account-based marketing, paid media, managed outbound).'
+  label: observed
+- id: ff-09
+  fact: 'Clients: none named on any page. Target buyers described as business-to-business growth companies, often private equity backed, and founder-led companies. One case result with a named client (Blue Zones) in a blog post.'
+  label: observed absence; one claimed result
+- id: ff-10
+  fact: 'Team size not stated anywhere. Open roles on careers page 2026-11-14: GTM Engineer (full time), plus content writer, executive ghostwriter and advertising and account-based marketing engineer (all freelance or contract). A vice president of services role was advertised 2026-10-12 through Clay community and LinkedIn.'
+  label: observed
+- id: ff-11
+  fact: 'Security page claims alignment with SOC 2 principles, not an audit or certification; encryption "where appropriate"; no subprocessors or retention listed.'
+  label: observed
+- id: ff-12
+  fact: 'Culture claims: values Momentum over Motion, Candor and Kindness, Intensity with Balance, Boardroom and Build Credibility. Each engagement has a named GTM engineer and an engagement manager, daily written updates, weekly status calls.'
+  label: claimed, careers page
+unknown:
+- headquarters confirmed, legal entity, incorporation date
+- funding round, investors, revenue, client count, headcount
+- Clay partner tier (the directory lists none)
+- pay for this role and whether India based hiring is possible

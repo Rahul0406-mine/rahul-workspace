@@ -1,0 +1,13 @@
+checked: '2026-11-19'
+limit: "Company blog, press page, LinkedIn, X and YouTube were not reached. Only the home page, about page, a Philips case study link in navigation, and press coverage of the seed round were seen. This section is therefore thin and mostly inferred."
+observed:
+- "Site navigation shows Platform, Solutions by function (research and development, regulatory affairs, quality management) and by industry (medical device, pharma), Why REMATIQ, About, Careers, Press, one customer story, book a demo."
+- "Messaging: certainty over speed; compliance as traceability; software plus expertise; efficiency numbers per workflow; regulation volume up about 300 percent since 2015."
+- "Investor and press voice: regulations tripled since 2015, 1,500 to 3,000 regulations per company, over 300 yearly updates, engineers spend about 40 percent of time on regulatory paperwork (50 percent on the site)."
+inferred:
+- "Content serves enterprise trust: customer quote, case study, compliance badges, no pricing. Likely channels are LinkedIn, trade events and regulatory conferences, but this was not checked."
+- "The 40 percent and 50 percent figures differ between the investor post and the site; a small inconsistency a buyer or a content reader could notice."
+gaps_for_a_gtm_engineer_to_check:
+- "Whether regulatory change alerts or a regulation tracker could be a signal source for outbound (a hypothesis, nothing verified)."
+- "Press page, blog and LinkedIn cadence were not read."
+label: "observed (navigation, messaging) and inferred"

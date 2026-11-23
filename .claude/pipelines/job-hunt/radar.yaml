@@ -1,5 +1,5 @@
 # radar.yaml: the Job Hunt pipeline that finds GTM Engineer roles and newly funded startups.
-# Run the daily digest once a day between 09:00 and 22:00, and the lead search every few days. Run commands come from Work/job-radar/README.md.
+# Run the daily digest once a day between 09:00 and 22:00, and the lead search every few days. Run commands come from .machine/scripts/job-radar/README.md.
 # Follows .claude/templates/pipeline.template.yaml version 2.
 
 name: radar
@@ -7,64 +7,64 @@ project: job-hunt
 version: 1
 updated: 2026-10-21
 purpose: Collect fresh GTM Engineer roles and funded startups into a daily digest and a leads file, then let Rahul pick one lead to qualify.
-trigger: Rahul asks for the radar, or the daily run time arrives (between 09:00 and 22:00).
+trigger: A run requires Rahul to explicitly unblock the radar and authorize the sources and budget. The existing blocker controls execution.
 upstream_pipelines: []
 inputs:
-  - {name: Radar settings and watchlist, path: Work/job-radar/, required: true, made_by: Rahul}
-  - {name: Radar runbook, path: Work/job-radar/README.md, required: true, made_by: Rahul}
+  - {name: Radar settings and watchlist, path: .machine/scripts/job-radar/, required: true, made_by: Rahul}
+  - {name: Radar runbook, path: .machine/scripts/job-radar/README.md, required: true, made_by: Rahul}
 responsible: script
 skills: []
 tools:
-  - Work/job-radar/radar.py    # daily digest of GTM Engineer roles and funded startups, run between 09:00 and 22:00
-  - Work/job-radar/leads.py    # collects leads into Work/job-radar/leads.json
-  - Work/job-radar/view.py     # builds leads.html from leads.json
-  - Work/job-radar/gates.py    # hard gates for every browser call
+  - .machine/scripts/job-radar/radar.py    # daily digest of GTM Engineer roles and funded startups, run between 09:00 and 22:00
+  - .machine/scripts/job-radar/leads.py    # collects leads into Work/job-hunt/job-radar/leads.json
+  - .machine/scripts/job-radar/view.py     # builds leads.html from leads.json
+  - .machine/scripts/job-radar/gates.py    # hard gates for every browser call
 templates: []
 steps:
   - name: Check the gates
-    done_by: script:Work/job-radar/gates.py
+    done_by: script:.machine/scripts/job-radar/gates.py
     reads:
-      - Work/job-radar/ledger.json
-    does: From the folder Work/job-radar run "python gates.py" to show today's caps and lockouts before any browser call.
+      - Work/job-hunt/job-radar/ledger.json
+    does: From the workspace root run "python3 -I .machine/scripts/job-radar/gates.py" to show today's caps and lockouts before any browser call.
     writes: []
     check: The command prints today's caps and lockouts and no site needed is locked out.
   - name: Run the daily digest
-    done_by: script:Work/job-radar/radar.py
+    done_by: script:.machine/scripts/job-radar/radar.py
     reads:
-      - Work/job-radar/gates.py
-      - Work/job-radar/watchlist.json
-    does: Run "python -I radar.py" for the full run, or "python -I radar.py --no-browser" when no browser should be touched. Run only between 09:00 and 22:00 local time.
+      - .machine/scripts/job-radar/gates.py
+      - Work/job-hunt/job-radar/watchlist.json
+    does: After explicit authorization, run "python3 -I .machine/scripts/job-radar/radar.py" for the full run, or "python3 -I .machine/scripts/job-radar/radar.py --no-browser" when no browser should be touched. Run only between 09:00 and 22:00 local time.
     writes:
-      - Work/job-radar/digests/<date>.md
-    check: The file Work/job-radar/digests/<date>.md exists for today and has the digest sections.
+      - Work/job-hunt/job-radar/digests/<date>.md
+    check: The file Work/job-hunt/job-radar/digests/<date>.md exists for today and has the digest sections.
   - name: Collect leads
-    done_by: script:Work/job-radar/leads.py
+    done_by: script:.machine/scripts/job-radar/leads.py
     reads:
-      - Work/job-radar/leads.json
-    does: From the folder Work/job-radar run "..\..\.venv-jobtools\Scripts\python.exe -I leads.py", or add "--no-browser" to use JobSpy only with no account touched. Run every few days at a random time.
+      - Work/job-hunt/job-radar/leads.json
+    does: After explicit authorization, run "python3 -I .machine/scripts/job-radar/leads.py" from the workspace root. The blocker remains controlling.
     writes:
-      - Work/job-radar/leads.json
-    check: Work/job-radar/leads.json was updated today and holds leads with company, role, link and found date.
+      - Work/job-hunt/job-radar/leads.json
+    check: Work/job-hunt/job-radar/leads.json was updated today and holds leads with company, role, link and found date.
   - name: Build the leads view
-    done_by: script:Work/job-radar/view.py
+    done_by: script:.machine/scripts/job-radar/view.py
     reads:
-      - Work/job-radar/leads.json
-    does: From the folder Work/job-radar run "..\..\.venv-jobtools\Scripts\python.exe -I view.py" to rebuild leads.html.
+      - Work/job-hunt/job-radar/leads.json
+    does: From the workspace root run "python3 -I .machine/scripts/job-radar/view.py" to rebuild the local leads view.
     writes:
-      - Work/job-radar/leads.html
-    check: Work/job-radar/leads.html has a modified time later than leads.json.
+      - Work/job-hunt/job-radar/leads.html
+    check: Work/job-hunt/job-radar/leads.html has a modified time later than leads.json.
   - name: Rahul picks one lead
     done_by: Rahul
     reads:
-      - Work/job-radar/digests/<date>.md
-      - Work/job-radar/leads.html
+      - Work/job-hunt/job-radar/digests/<date>.md
+      - Work/job-hunt/job-radar/leads.html
     does: Rahul reads the digest in the README order (watchlist, hot, verified, leads, funded) and names one lead to qualify.
     writes: []
     check: Rahul has named exactly one lead, by company and link, for the qualify-lead pipeline.
 output:
-  - {path: Work/job-radar/digests/<date>.md, format: markdown, versioned: false}
-  - {path: Work/job-radar/leads.json, format: json, versioned: false}
-approval: none, because the radar only reads public sources through the hard gates and sends nothing to a person.
+  - {path: Work/job-hunt/job-radar/digests/<date>.md, format: markdown, versioned: false}
+  - {path: Work/job-hunt/job-radar/leads.json, format: json, versioned: false}
+approval: Blocked by Rahul. No collection, paid call or account access is authorized by this file or the relocation.
 failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed. A site blocked by the gates stays locked for 24 hours; do not retry it.
 done_when: Today's digest exists, leads.json is updated, and Rahul has picked one lead to qualify.
-evidence: Work/job-radar/digests/<date>.md, Work/job-radar/leads.json and Rahul's pick in the chat.
+evidence: Work/job-hunt/job-radar/digests/<date>.md, Work/job-hunt/job-radar/leads.json and Rahul's pick in the chat.

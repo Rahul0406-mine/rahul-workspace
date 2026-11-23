@@ -1,0 +1,43 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. The same researcher tried to disprove each point; no independent reviewer ran.
+tests:
+- conclusion: The role is open
+  attack: The board might list a role that the company stopped taking applications for
+  result: Greenhouse API and the apply page both returned HTTP 200 on 2026-11-19, last updated 2026-11-12, no deadline. The form was not opened, so a closed state hidden in the form cannot be excluded.
+  status: holds, caveat
+- conclusion: This Justworks is the payroll and human resources company
+  attack: Other companies share the name
+  result: The board is titled Justworks, the posting names the New York office at 55 Water Street and mentions solving human resources issues, and every third party profile found agrees. The company's own site was blocked, so no own-site confirmation.
+  status: holds, caveat
+- conclusion: The role is hybrid in New York and not remote
+  attack: The wording may be a template that varies by candidate
+  result: Posting text says required hybrid two days a week at the office, and the hashtag says Hybrid. One line says salaries elsewhere may differ, which suggests other locations exist, but no remote version of this role was found.
+  status: holds
+- conclusion: The company is large and mature, not a startup
+  attack: Sacra data is old
+  result: Headcount from two profiles (1,000 plus) and 108 open roles agree with a large company. Revenue is from 2021. Current revenue unknown.
+  status: holds for size, revenue unverified
+- conclusion: Growth depends on software attach, not on pass through
+  attack: The 90 percent split is from 2021 and the mix may have shifted
+  result: No newer split found. A payroll general manager role and a pricing lead role are consistent with a shift, but do not prove it.
+  status: unresolved
+- conclusion: The marketing stack is fragile and being rebuilt
+  attack: The posting language may only be a recruiter pitch ("You know where the fragile parts are")
+  result: The fragility sentence describes the ideal candidate, not Justworks. The rebuild is better supported by seven hires in one department and the stated first year builds, but it is inferred.
+  status: weakened, kept as inference
+- conclusion: Support complaints are a real problem
+  attack: Reviewers are a small share and G2 rates it 4.6 out of 5
+  result: Complaints are a minority, but they recur across sites. Kept as a conditional risk of low to medium size.
+  status: holds, low weight
+- conclusion: A Justworks MCP exists
+  attack: Single search summary
+  result: Summary names the date and the audience, but the page was not opened.
+  status: unresolved, marked claimed
+- conclusion: Chief executive is Mike Seckler
+  attack: Sacra says Isaac Oates
+  result: Cannot resolve; neither is relied on in the master document.
+  status: unresolved
+- conclusion: India or remote eligibility
+  attack: Assuming impossible because hybrid New York
+  result: Location never rejects a role. Authorization and sponsorship are unstated; treated as unknown.
+  status: unknown, not rejected

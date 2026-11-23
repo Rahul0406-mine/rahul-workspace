@@ -1,0 +1,41 @@
+checked: '2026-11-19'
+note: Fetch tool returns a summary from a small model, so every page is "read by summary", not raw text.
+sources:
+- id: s-01
+  url: https://spread.ai
+  read: fetch summary of home page
+  type: primary, company
+- id: s-02
+  url: https://www.spread.ai/about and https://www.spread.ai/careers
+  read: fetch summary of both pages
+  type: primary, company
+- id: s-03
+  url: https://www.trendingtopics.eu/spread-ai-berliner-startup-holt-30-mio-dollar-fuer-industrial-ai-plattform/
+  read: fetch summary, article dated 2026-04-29
+  type: third party press
+- id: s-04
+  url: "search excerpts: tech.eu 2023-05-03 (Series A), startbase, vestbee, seedtable, Hogan Lovells notice, invest-in.berlin"
+  read: search result summary only, no page read in full
+  type: third party, excerpts
+- id: s-05
+  url: https://spread-gmbh.jobs.personio.de/job/2884561
+  read: fetch summary of the live page plus the saved description text in current-postings.jsonl
+  type: primary, apply page
+- id: s-06
+  url: https://www.spread.ai/resources/news
+  read: fetch summary of newsroom list
+  type: primary, company
+- id: s-07
+  url: https://www.spread.ai/resources/stories/agentic-engineering
+  read: fetch summary, blog post dated 2026-07-15
+  type: primary, company content
+- id: s-08
+  url: "search result lists: startuphub.ai alternatives, technologycounter alternatives, cbinsights comparison with CoLab"
+  read: titles only, not opened
+  type: third party, weak
+- id: s-09
+  url: general industry knowledge of incumbent vendors
+  read: not read in this pass
+  type: inferred, from model knowledge
+not_reached:
+- LinkedIn company page and founder posts, X, YouTube, event pages, documentation, Handelsblatt original, press release of the Series B on spread.ai, any customer reference page in full, employee reviews, vendor pricing.

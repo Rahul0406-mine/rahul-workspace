@@ -1,0 +1,11 @@
+checked: '2026-11-14'
+note: 'Long list from search excerpts and general knowledge, not verified against each vendor. Grouped by how they overlap with Engines.'
+competitors:
+- {name: Sierra, overlap: 'enterprise customer service agents; outcome pricing claims', label: 'claimed, hs-10'}
+- {name: Decagon, overlap: 'customer experience agents; Hone hires from Decagon', label: 'claimed, hs-10'}
+- {name: Lindy, overlap: 'plain language configured general agent teammate', label: 'claimed, hs-10'}
+- {name: Relevance AI, overlap: 'horizontal multi-agent platform with sales and GTM agents', label: 'claimed, hs-10'}
+- {name: Cognition (Devin), overlap: 'autonomous work agent in coding; also a Hone customer', label: 'claimed'}
+- {name: Large model vendors with agent platforms, overlap: 'could ship persistent outcome agents inside their own enterprise products', label: 'inferred'}
+- {name: Workflow automation and robotic process automation vendors, overlap: 'existing budget for automating procurement, finance and operations', label: 'inferred'}
+- {name: In house builds on agent frameworks, overlap: 'AI-forward customers building themselves', label: 'inferred'}

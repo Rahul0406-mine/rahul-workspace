@@ -1,0 +1,37 @@
+checked: '2026-11-19'
+claims:
+- id: cl-01
+  claim: The company that posted the role is engine.com, formerly Hotel Engine
+  source: src-01, src-02, src-04
+  evidence: observed
+  strength: 'strong: redirect chain plus matching company text'
+- id: cl-02
+  claim: The target role is closed or removed
+  source: src-01
+  evidence: observed
+  strength: strong for the public board; an unlisted or internal posting cannot be excluded
+- id: cl-03
+  claim: Engine is valued at 2.1 billion dollars after a Permira led Series C in September 2024
+  source: src-08
+  evidence: claimed
+  strength: 'medium: several outlets agree, excerpts only'
+- id: cl-04
+  claim: Engine is building a Growth Engineering function
+  source: src-02
+  evidence: observed, employer wording "Engine is building a Growth Engineering function"
+  strength: strong
+- id: cl-05
+  claim: Engine builds infrastructure that AI agents and other travel companies use (MCP server, Omni API, Navan partnership)
+  source: src-06, src-05
+  evidence: claimed
+  strength: 'medium: company page, no independent usage figures'
+- id: cl-06
+  claim: The target role matched the Senior Growth Engineer scope
+  source: inference from title and sibling role
+  evidence: inferred
+  strength: 'weak: exact text is unavailable'
+- id: cl-07
+  claim: India based candidates are eligible for Engine roles
+  source: none
+  evidence: unknown
+  strength: none; sibling roles say Remote US

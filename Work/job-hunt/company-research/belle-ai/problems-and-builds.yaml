@@ -1,0 +1,41 @@
+checked: '2026-11-19'
+ranking_rule: Ranked by size and impact only (decision 237). All builds are hypothetical, use public or
+  synthetic data and prove nothing about Belle internal results. Nothing here has been sent to anyone.
+problems:
+- rank: 1
+  problem: Buyers are clinics, hospitals and public health bodies that must contact the company by email;
+    there is no pricing and no self-serve path, so demand depends on conference contacts and relationships.
+  size: Affects every sale; the whole revenue line
+  impact: 'High: slow cycle, lost leads between events'
+  evidence: inferred, absence on home page; posting says build demand where none exists
+  label: inferred
+  build: Hypothetical target account list of community health centres built from a public federal directory,
+    enriched and scored by size and dermatology access, with a short outreach sequence draft. Public data
+    only.
+  does_not_prove: Does not show Belle conversion, pricing or real buyers.
+- rank: 2
+  problem: Proof is papers and logos; clinic managers get no plain language outcome stories.
+  size: Affects trust in every segment
+  impact: Medium to high
+  evidence: observed, customer list has no descriptions
+  label: observed
+  build: A one page evidence summary per provider type built from the 34 public paper titles, labelled
+    as an outside reading.
+  does_not_prove: Does not validate clinical claims.
+- rank: 3
+  problem: Five regional social accounts and eight site languages with a tiny team; no way to see which
+    region or channel produces leads.
+  size: Affects growth spending in four regions
+  impact: Medium
+  evidence: inferred from handles and languages
+  label: inferred
+  build: Synthetic lead source to meeting tracker in a low code tool, with n8n flow draft.
+  does_not_prove: Synthetic data, no real attribution.
+- rank: 4
+  problem: Hiring runs through LinkedIn plus an email inbox and the posting closes quickly.
+  size: One hire
+  impact: Low
+  evidence: observed
+  label: observed
+  build: None worth building.
+  does_not_prove: n/a

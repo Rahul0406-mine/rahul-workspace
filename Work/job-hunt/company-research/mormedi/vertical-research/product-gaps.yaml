@@ -1,0 +1,21 @@
+checked: '2026-11-19'
+note: Mormedi sells services, not a product. These are gaps in its commercial machine that the role suggests, all hypotheses. None proven; no internal data seen.
+gaps:
+- id: mm-g01
+  gap: Proposal and tender work is repetitive and manual (the posting lists tender monitoring, content retrieval, compliance checklists as things to automate)
+  label: claimed in posting, inferred as a gap
+- id: mm-g02
+  gap: A small commercial team handles client relationships, campaigns and proposals by hand; account research and meeting briefings are not automated
+  label: claimed in posting
+- id: mm-g03
+  gap: CRM data quality is a stated success measure, which hints it is a problem today
+  label: inferred
+- id: mm-g04
+  gap: No weekly pipeline dashboard exists, or the existing one is not good enough (the posting asks to build it)
+  label: inferred
+- id: mm-g05
+  gap: AI claims and expertise in public writing are not matched by visible product or tooling evidence on the site; AI governance requirements (GDPR, EU AI Act, confidentiality) must constrain any workflow
+  label: inferred
+- id: mm-g06
+  gap: The site lists no named client case studies on the home page and no employee count; lead generation messages cannot lean on public proof beyond awards
+  label: observed (absence), inferred (effect)

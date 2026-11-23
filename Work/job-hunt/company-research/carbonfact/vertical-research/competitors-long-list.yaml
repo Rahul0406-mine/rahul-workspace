@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+note: all entries from search excerpts or Carbonfact own comparison pages (interested party). None verified on rival sites.
+competitors:
+- {name: 'Worldly (Higg Index platform)', type: fashion supply chain sustainability data, edge: 'Higg Index standard, claimed 45,000 factories on platform, Gartner 2026 representative vendor mention', limit: 'more assessment and supplier data than product level carbon accounting (inferred)', source: s-09}
+- {name: Plan A, type: carbon accounting, listed by CB Insights as top competitor, source: s-08}
+- {name: Watershed, type: broad enterprise carbon accounting, limit: 'Carbonfact page claims lacking fashion specific reporting such as BCI Cotton', source: s-08}
+- {name: Carbon Trail, type: sustainability software for fashion and retail, listed as main competitor, source: s-08}
+- {name: Sweep, type: all in one climate platform, many sectors, source: s-08}
+- {name: Greenly, type: automated carbon accounting, overlaps on data collection, source: s-08}
+- {name: Normative, type: carbon accounting, source: s-08}
+- {name: Seedling, type: carbon accounting for fashion brands, source: s-08}
+- {name: Gaia Carbon Accounting, type: Capterra alternative from 165 dollars per user per month, source: s-08}
+- {name: Fairly Made, type: fashion focused, listed as Worldly competitor, source: s-09}
+- {name: Worldfavor, type: supply chain sustainability data, source: s-09}
+- {name: Spreadsheets and consultants, type: in house alternative, inferred}
+- {name: Not found, gap: 'Higg Index tools alone and Sustainly were not confirmed as rivals by any source'}

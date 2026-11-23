@@ -1,0 +1,12 @@
+Structured fields read from the embedded record on the employer's Zoho Recruit posting page, 2026-11-14 (values contain escaped hyphens in the source):
+City: Kathmandu
+State: Bagmati
+Country: Nepal
+Currency: NPR
+Zip code: 44600
+Job opening status: In-progress
+Industry: IT Services
+Work experience: 4 - 5 years
+Job type: Full time
+Salary: field exists, no value read
+No remote or workplace field found in the record. A page-layout flag "remote":true on the careers portal is a display setting for the job list block, not a statement about this role.

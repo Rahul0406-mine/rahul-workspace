@@ -1,0 +1,50 @@
+company: Productboard
+checked: '2026-11-14'
+role:
+  title: GTM Engineer
+  department: GTM Ops
+  requisition: R12345734
+  posting_id: am9icG9zdDrFg9_6wgyO86zOcY8VFSvy
+  apply_url: https://jobs.gem.com/productboard/am9icG9zdDrFg9_6wgyO86zOcY8VFSvy
+  title_class: core title (GTM Engineer); not founding, not intern
+status_now:
+  open: true
+  evidence: Gem board application programming interface queried 2026-11-14 lists the posting; created 2026-11-03T19:47Z, first published 2026-11-03T20:01Z, last updated the same minute
+  label: observed
+  caveat: the apply page itself renders by script, so the live form was not opened; the board list is the proof of openness
+workplace:
+  board_location_type: hybrid
+  board_location: San Francisco, United States
+  posting_text: "Hybrid Schedule Mon/Tues/Thurs In Office' and the form asks 'Are you able to commute to the downtown San Francisco office 3 times a week (Mon, Tues, Thurs)?"
+  verdict: hybrid, three fixed office days a week in San Francisco; not remote
+  label: observed, board field and posting text agree (the form question comes from the 2026-11-03 retained extraction)
+  contrast: the same board lists remote roles in the United Kingdom, Poland and Slovakia, so remote exists for other roles; this one is deliberately San Francisco hybrid
+pay:
+  base: 150,000 to 180,000 dollars a year (San Francisco area)
+  equity: eligible, amount not stated; stock options and a 401k plan listed
+  inside_accepted_band: top of the 60K to 150K band or above it; not a reason to reject
+  label: observed
+requirements:
+  experience: 3+ years within a GTM team (hard wording), but the opening says the ideal candidate is not necessarily someone with many years of experience
+  proof_of_work_asked: yes, 'You have vibe coded something interesting. Show us what you have made!'
+  evidence_of_results: built automations and agents that quantifiably drove pipeline, revenue, data quality or efficiency
+  degree: Bachelor's degree in a science, technology, engineering or mathematics field
+  tools_named: Clay, Piper and Qualified, Gong, Salesforce Agentforce, Zapier, Workato, n8n, Marketo, HubSpot, Salesforce, Python, SQL, REST, AWS
+responsibilities:
+- Build or buy go to market technology for marketing, sales and post-sales
+- Conceive and deploy agents and automations for outbound, inbound, lifecycle marketing, customer engagement, surveys, account based experience
+- Educate and enable the go to market team
+- Own system integrations and data hygiene for clean model inputs
+- Support campaign execution: list uploads, segmentation, assets, email builds, A/B testing, evals, deployment
+eligibility:
+  location: onsite three days in San Francisco is required by the form question
+  work_authorization: the form asks 'Are you currently authorized to work in the US?' and, if yes, about future visa sponsorship; whether Productboard sponsors is not stated
+  india_remote_eligibility: unknown; this role is not remote, so it needs United States authorization or relocation with sponsorship that no source confirms
+  decision_reference: location never rejects a role; the status stays needs clarification
+fit_notes:
+- The proof of work ask and the agent and automation focus match what Rahul builds in this workspace (claimed fit, needs his evidence).
+- The 3+ years in a GTM team and the STEM degree are gaps; the degree status of Rahul is not recorded here.
+- Hybrid in San Francisco with a work authorization question is the main blocker.
+sibling_roles_same_board:
+- Marketing Systems Strategy and Ops Lead, San Francisco, published 2026-09-17
+- AI Customer Success Engineer, San Francisco, published 2026-09-23

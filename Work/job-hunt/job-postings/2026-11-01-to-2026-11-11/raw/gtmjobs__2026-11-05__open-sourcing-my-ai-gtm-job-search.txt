@@ -1,0 +1,32 @@
+TITLE: Open-sourcing my AI GTM Job Search Skills Pack
+DATE: 2026-11-05
+URL: https://gtmjobs.substack.com/p/open-sourcing-my-ai-gtm-job-search
+AUDIENCE: everyone
+
+
+Hi everyone,
+Today I’m open-sourcing my 
+AI GTM Job Search Skills Pack
+: Claude Skills that search company job sites,  [https://gtmjobs.substack.com/about] score AI GTM roles
+ against your profile, research each company, and tailor your resume.
+Tell Claude which AI GTM role you want: 
+Forward-Deployed Engineer (FDE)
+, 
+Product Marketing Manager
+, 
+GTM Engineer, RevOps
+ or 
+AI Product Manager
+. It finds the open roles, confirms they’re still live, researches the company, and tailors your resume to the one you pick.
+ [https://github.com/stefanoskarakasis/GTM-Job-Search] 
+Get the Skills for free on GitHub
+If this project helps you,  [https://github.com/stefanoskarakasis/GTM-Job-Search] ⭐ the repo on GitHub
+ so others can discover it more easily. It’s MIT licensed so you can fork it and make it yours.
+Read the full write-up
+ [https://stefanoskarakasis.substack.com/p/find-live-ai-gtm-jobs-claude-skill] The full post covers install steps
+ for Claude Code, the Claude app and Cowork, the four checks every role passes before you apply, and why AI GTM titles can’t be trusted.
+ [https://stefanoskarakasis.substack.com/p/find-live-ai-gtm-jobs-claude-skill] 
+Read the Full Post
+or 
+ [https://github.com/stefanoskarakasis/GTM-Job-Search] get my free /gtm-job-search Skills on GitHub
+ and ⭐ the repo on GitHub.

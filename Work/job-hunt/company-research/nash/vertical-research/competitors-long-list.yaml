@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+stage_note: 'Product similarity only. Company stage not checked per rival. Rival pages were not opened for pricing except where an excerpt shows it; all entries come from rival vendor pages, comparison guides or press releases (interested parties). None confirmed as a stage peer.'
+detailed_set: [Onfleet, Bringg, DispatchTrack, Locus, OneRail, Tookan]
+competitors:
+- {name: Onfleet, offer: 'last mile dispatch, routing, driver app and tracking; published price from 500 dollars a month; G2 4.6 from 140 reviews (excerpt)', serves: 'small and mid size delivery operators', kind: product partial, evidence: 'ns-14 ns-15', state: excerpt}
+- {name: Bringg, offer: 'enterprise delivery management with custom pricing, aimed at 50 to 500 plus drivers; a rival says it suits complex multi channel logistics', serves: 'enterprise retail and logistics', kind: product direct, evidence: ns-15, state: excerpt}
+- {name: DispatchTrack, offer: 'delivery management and route planning for retail and furniture; Gartner status not verified', serves: 'mid and large retailers and carriers', kind: product direct, evidence: ns-15, state: excerpt}
+- {name: Locus, offer: 'route optimization and dispatch with a Gartner representative vendor mention for several years (press release)', serves: 'enterprise logistics', kind: product direct, evidence: 'ns-14 ns-15', state: excerpt}
+- {name: OneRail, offer: 'last mile orchestration across a network of carriers; Gartner representative vendor three years running (March 2026 press)', serves: 'retail and enterprise', kind: product direct, evidence: ns-14, state: excerpt}
+- {name: Tookan, offer: 'delivery management for on demand businesses; a rival says route planning is a paid add on', serves: 'small on demand businesses', kind: product partial, evidence: ns-15, state: excerpt}
+- {name: Shipday, offer: 'dispatch for restaurants and local delivery; free tier of 300 orders a month with unlimited drivers (own ranking page)', serves: 'restaurants and small merchants', kind: product partial, evidence: ns-15, state: excerpt}
+- {name: Routific, offer: 'route planning and dispatch', serves: 'small fleets', kind: product partial, evidence: ns-15, state: excerpt}
+- {name: Spoke Dispatch, offer: 'route planning and dispatch', serves: 'small fleets', kind: product partial, evidence: ns-15, state: excerpt}
+- {name: FarEye, offer: 'enterprise delivery orchestration; Gartner mention 2022, 2024, 2025', serves: 'enterprise', kind: product direct, evidence: ns-14, state: excerpt}
+- {name: nuVizz, offer: 'retail last mile and returns; Gartner mention 2024 and 2025', serves: 'retail', kind: product direct, evidence: ns-14, state: excerpt}
+- {name: Shipsy, offer: 'last mile and logistics software; Gartner 2022 mention', serves: 'enterprise, Asia and Middle East', kind: product direct, evidence: ns-14, state: excerpt}
+- {name: LogiNext, offer: 'delivery and fleet management', serves: 'enterprise', kind: product direct, evidence: ns-14, state: excerpt}
+- {name: Describe, offer: 'named in a comparison list only; product not checked', serves: unknown, kind: unknown, evidence: ns-14, state: 'name only'}
+- {name: Uber Direct and DoorDash Drive, offer: 'courier networks sold as an API; Nash lists Uber as a connected provider; not opened as rivals', serves: 'merchants', kind: 'adjacent, supplier and rival', evidence: ns-04, state: 'inferred'}
+- {name: In house builds by retailers, offer: 'dispatch built on own fleets and several courier contracts', serves: 'large retailers', kind: 'inferred alternative', evidence: none, state: 'inferred'}

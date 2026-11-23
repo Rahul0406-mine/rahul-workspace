@@ -1,0 +1,1242 @@
+company: bettercontact
+checked_at: '2026-11-13T21:29:25'
+status: Six citation ownership corrections independently reviewed and passed in the
+  renewed process-fixes completion. Earlier two-round diagnosis correction failures
+  remain historical. No whole-diagnosis or whole-study pass.
+ranking_rule: Active problems sorted by size plus impact; ties by impact then size
+  then original order. Confidence and difficulty do not discount scores. Research
+  gaps and category context are reclassified, not downscored. Retained scores describe
+  conditional stakes, not measured or calibrated losses.
+original_candidate_count: 17
+active_problem_count: 15
+reclassified_count: 2
+summary:
+  primary: 2
+  judgment: The routing and founder-ownership problems are employer-described. Trial
+    diagnosis is a high-impact conditional candidate, not a demonstrated blind spot.
+    Keep its potential rank, but withdraw the automatic activation-engine commitment.
+  workflow: A captured signal enters Clay or a form, is reconciled to one account
+    and existing owner, then receives a permitted next action. No customer record,
+    territory rule or current response-time example was available. The exact failure
+    to test is duplicated contact, unowned eligible inbound or repeat founder triage,
+    not a low invented fit score.
+  example: 'Proposed synthetic counterexample: two signals refer to the same embedding
+    partner with an existing owner. Expected policy is one owner and one context update,
+    not two outreach actions. This demonstrates a declared policy only; it is not
+    a BetterContact incident.'
+  next: Inspect the current assignment rule and one permitted handoff before choosing
+    a router. For trial work, use completion outcomes as well as credit consumption;
+    do not infer attempt invisibility from billing.
+public_source_checks:
+- id: diagnosis-bettercontact-completion
+  url: https://doc.bettercontact.rocks/quickstart
+  retrieval: opened and read relevant sections
+  finding: Public request completion, polling and callback mechanisms exist. Billing
+    alone does not determine observability. This does not reveal internal lifecycle
+    instrumentation.
+  locator: Your first call; asynchronous completion and fetching results
+- id: diagnosis-bettercontact-billing
+  url: https://bettercontact.rocks/faq/
+  retrieval: opened and read
+  finding: The trial allowance, mobile unit and no-result billing rule are published.
+    They establish pricing arithmetic, not trial abandonment.
+  locator: Getting Started and Credits
+candidates:
+- original_rank: 1
+  original_problem: Possible blind spot in trial failure diagnosis; current measurement
+    unknown
+  size: 5
+  impact: 5
+  prior_evidence_label: claimed, hypothesis
+  size_reason: Core signup-to-paid path
+  impact_reason: Could recover otherwise lost paid activation
+  disposition: conditional problem
+  statement: Some trials may stop before useful enrichment; cause and recoverable
+    loss are unknown
+  evidence_basis: The posting requests lifecycle ownership; 50 trial credits and valid-result
+    billing are offers, not failure rates.
+  current_workflow: Public completion states and result delivery exist; internal trial
+    analytics and current follow-up are unknown.
+  causal_mechanism: Separate unsuccessful attempts, slow completion and successful
+    integration use; only recoverable friction can affect incremental paid activation.
+  rival_explanation: Users finish successfully through an integration, or stop because
+    their list is unsuitable; messaging changes neither.
+  discriminating_evidence: A permitted trial cohort with requests, terminal outcomes,
+    successful use, follow-up and paid outcome; compare actionable failure with normal
+    completion.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Users finish successfully through an integration, or stop because
+      their list is unsuitable; messaging changes neither.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: The posting requests lifecycle ownership; 50 trial credits and
+      valid-result billing are offers, not failure rates.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Public completion states and result delivery
+      exist; internal trial analytics and current follow-up are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 1
+  evidence_references:
+  - id: posting-product-led-half
+  - id: pricing-unit-math
+  - id: diagnosis-bettercontact-completion
+  reading_source_links:
+  - '[Saved employer and founder evidence](../company-research/bettercontact/study/claims-2.yaml)'
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+  - '[Your first call](https://doc.bettercontact.rocks/quickstart)'
+- original_rank: 2
+  original_problem: Inbound and signals broadcast, not routed
+  size: 4
+  impact: 5
+  prior_evidence_label: claimed (founder statement)
+  size_reason: Several inbound sources and buyer shapes
+  impact_reason: Could change qualified response and conversion
+  disposition: employer-described problem
+  statement: Captured signals and inbound need appropriate ownership instead of indiscriminate
+    distribution
+  evidence_basis: Founder and backlog explicitly describe routing overload and broadcast.
+  current_workflow: Apify, Clay and HubSpot are named in the backlog; actual mappings
+    and growth hires’ responsibilities are unknown.
+  causal_mechanism: One eligible owner and appropriate next action can reduce duplicate
+    contacts, missed replies and founder triage.
+  rival_explanation: Recent hires already solve triage, or poor signal quality makes
+    faster assignment immaterial.
+  discriminating_evidence: 'A permitted signal-to-owner audit: eligible volume, duplicates,
+    response delay, downstream qualification and current assignment rules.'
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Recent hires already solve triage, or poor signal quality makes
+      faster assignment immaterial.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Founder and backlog explicitly describe routing overload and
+      broadcast.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Apify, Clay and HubSpot are named in
+      the backlog; actual mappings and growth hires’ responsibilities are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 2
+  evidence_references:
+  - id: founder-hiring-post
+  - id: posting-five-projects
+  reading_source_links:
+  - '[Saved employer and founder evidence](../company-research/bettercontact/study/claims-2.yaml)'
+- original_rank: 3
+  original_problem: 'Concentration risk on Clay: channel and rival at once'
+  size: 4
+  impact: 5
+  prior_evidence_label: observed facts, inferred risk
+  size_reason: Potentially a major distribution channel
+  impact_reason: Could threaten growth if dependence is large
+  disposition: strategic hypothesis
+  statement: Clay exposure could weaken distribution or margins if a material share
+    depends on the partner
+  evidence_basis: Clay integration and competing waterfall are visible; revenue dependence
+    is not.
+  current_workflow: Partner integration is offered; channel attribution and commercial
+    terms are private.
+  causal_mechanism: If the partner can substitute or reprice a meaningful revenue
+    stream, alternative demand or contractual value matters.
+  rival_explanation: Clay creates incremental reach, has different buyers, and is
+    not a concentrated source.
+  discriminating_evidence: Revenue and contribution by origin plus matched customer
+    alternatives; low exposure or complementary use defeats the concentration thesis.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Clay creates incremental reach, has different buyers, and is not
+      a concentrated source.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Clay integration and competing waterfall are visible; revenue
+      dependence is not.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Partner integration is offered; channel
+      attribution and commercial terms are private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 3
+  evidence_references:
+  - id: integrations
+  - id: competitor-clay-waterfall-risk
+  - id: clay-event-2025
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+- original_rank: 4
+  original_problem: Unmeasured waterfall value and a contaminated review landscape
+  size: 5
+  impact: 4
+  prior_evidence_label: observed absence, inferred
+  size_reason: Core delivered data value
+  impact_reason: Could improve buyer trust and comparable economics
+  disposition: research gap
+  statement: Independent delivered-value and provider-contribution evidence is incomplete
+  evidence_basis: The inspected benchmark concerns rivals, not BetterContact.
+  current_workflow: Internal benchmarking and procurement evidence are unknown.
+  causal_mechanism: A missing public benchmark does not establish lost deals or a
+    missing internal capability.
+  rival_explanation: Buyers already validate their lists and receive enough proof
+    privately.
+  discriminating_evidence: A dated buyer objection showing inadequate proof changes
+    a purchase, plus existing test method; until then this is evidence work, not a
+    diagnosed business problem.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Buyers already validate their lists and receive enough proof privately.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: The inspected benchmark concerns rivals, not BetterContact.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Internal benchmarking and procurement
+      evidence are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: vr-bc-14
+  - id: vr-bc-16
+  - id: vr-bc-19
+  - id: vr-bc-23
+  reading_source_links:
+  - '[Saved market and customer evidence](../company-research/bettercontact/vertical-research/claims.yaml)'
+- original_rank: 5
+  original_problem: Mobile data compliance and provenance exposure
+  size: 3
+  impact: 5
+  prior_evidence_label: inferred, thin
+  size_reason: Mobile-data workflow
+  impact_reason: Could create severe exposure if a defect exists
+  disposition: strategic hypothesis
+  statement: Mobile-data provenance and suppression failures could have serious consequences
+    if present
+  evidence_basis: Personal contact data is sold; one category cleanup anecdote is
+    not a BetterContact defect.
+  current_workflow: Public compliance links exist; record-level lineage and suppression
+    operations were not audited.
+  causal_mechanism: A real defect could require correction or suppression and damage
+    trust; no violation or actual exposure is established.
+  rival_explanation: Existing provider controls, contracts and suppression processes
+    already cover the relevant cases.
+  discriminating_evidence: A permitted lineage and suppression walkthrough with an
+    authorized specialist; do not infer a defect from jurisdiction or product category.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Existing provider controls, contracts and suppression processes
+      already cover the relevant cases.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Personal contact data is sold; one category cleanup anecdote
+      is not a BetterContact defect.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Public compliance links exist; record-level
+      lineage and suppression operations were not audited.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 4
+  evidence_references:
+  - id: vr-bc-04
+  - id: product-core
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+  - '[Saved market and customer evidence](../company-research/bettercontact/vertical-research/claims.yaml)'
+- original_rank: 6
+  original_problem: 'Commoditisation: buyers build their own chain'
+  size: 4
+  impact: 4
+  prior_evidence_label: observed, small sample
+  size_reason: Several sophisticated buyer segments
+  impact_reason: Could weaken differentiation and retention
+  disposition: strategic hypothesis
+  statement: Sophisticated buyers may replace a managed waterfall when self-maintenance
+    offers better economics
+  evidence_basis: A practitioner describes a self-built chain; customer stories also
+    value outsourced maintenance.
+  current_workflow: Self-built and managed alternatives coexist; actual switching
+    reasons and maintenance costs are unknown.
+  causal_mechanism: Replacement happens only if comparable coverage, reliability and
+    operator cost favour self-building.
+  rival_explanation: Managing providers, validation and billing costs more than the
+    vendor premium.
+  discriminating_evidence: Matched total cost and switching reasons for the same workload,
+    including staff hours, contracts, failures and usable results.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Managing providers, validation and billing costs more than the vendor
+      premium.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: A practitioner describes a self-built chain; customer stories
+      also value outsourced maintenance.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Self-built and managed alternatives coexist;
+      actual switching reasons and maintenance costs are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 5
+  evidence_references:
+  - id: vr-bc-26
+  - id: customer-stories
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+  - '[Saved market and customer evidence](../company-research/bettercontact/vertical-research/claims.yaml)'
+- original_rank: 7
+  original_problem: Founder-built, undocumented go-to-market machinery
+  size: 4
+  impact: 4
+  prior_evidence_label: claimed (posting, culture lines)
+  size_reason: Several founder-operated workflows
+  impact_reason: Could improve continuity and reduce manual burden
+  disposition: employer-described problem
+  statement: Founder-owned commercial systems need maintainable ownership and recovery
+  evidence_basis: Posting describes systems built by a founder and a backlog awaiting
+    an owner.
+  current_workflow: Systems exist; undocumented does not mean broken, and no incident
+    history is public.
+  causal_mechanism: Documented dependencies, alerts and recovery can reduce interruption
+    and founder intervention if those burdens recur.
+  rival_explanation: Existing systems are stable and the hire primarily adds new coverage.
+  discriminating_evidence: Workflow inventory, operator intervention time, incident
+    and recovery examples; stop expansion if recurring burden is immaterial.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Existing systems are stable and the hire primarily adds new coverage.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Posting describes systems built by a founder and a backlog awaiting
+      an owner.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Systems exist; undocumented does not
+      mean broken, and no incident history is public.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 6
+  evidence_references:
+  - id: founder-solo-gtm
+  - id: posting-five-projects
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+  - '[Saved employer and founder evidence](../company-research/bettercontact/study/claims-2.yaml)'
+- original_rank: 8
+  original_problem: Agency segment retention and expansion
+  size: 4
+  impact: 4
+  prior_evidence_label: claimed, hypothesis
+  size_reason: Large reported user segment; revenue share unknown
+  impact_reason: Could improve retention and expansion
+  disposition: conditional problem
+  statement: Agency dormancy may require different retention decisions from genuine
+    churn
+  evidence_basis: Agencies are a company-claimed 42 percent of users; rollover and
+    win-back backlog are documented.
+  current_workflow: Credit rollover exists; retention owner and segment cohorts are
+    unknown.
+  causal_mechanism: Distinguishing campaign pauses from abandonment can avoid wasted
+    outreach and recover appropriately timed use.
+  rival_explanation: Campaign dormancy is normal and customers return without assistance.
+  discriminating_evidence: Segment-specific renewal and return curves, opt-outs and
+    incremental contribution after any intervention; quiet usage alone is not churn.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Campaign dormancy is normal and customers return without assistance.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Agencies are a company-claimed 42 percent of users; rollover
+      and win-back backlog are documented.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Credit rollover exists; retention owner
+      and segment cohorts are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 7
+  evidence_references:
+  - id: agency-share
+  - id: pricing-plans
+  - id: posting-five-projects
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+  - '[Saved employer and founder evidence](../company-research/bettercontact/study/claims-2.yaml)'
+- original_rank: 9
+  original_problem: Packaging gap between 49 and 799 dollars and Connect Intelligence
+    reach
+  size: 3
+  impact: 4
+  prior_evidence_label: observed price gap
+  size_reason: Plan selection and expansion stage
+  impact_reason: Could improve upgrade conversion
+  disposition: conditional problem
+  statement: Plan eligibility or packaging may block an otherwise useful next purchase
+  evidence_basis: Published price steps and feature eligibility exist; abandoned upgrades
+    are not observed.
+  current_workflow: Several plans and a sales contact route exist; actual quotes and
+    negotiated tiers are unknown.
+  causal_mechanism: Clarifying an unmet buying path could improve conversion without
+    a discount that destroys contribution.
+  rival_explanation: Volume discounts and sales quotes already bridge the apparent
+    public price step.
+  discriminating_evidence: Actual eligible upgrade attempts, quotes, lost reasons
+    and contribution by tier; no lost or constrained purchase defeats the packaging-gap
+    claim.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Volume discounts and sales quotes already bridge the apparent public
+      price step.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Published price steps and feature eligibility exist; abandoned
+      upgrades are not observed.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Several plans and a sales contact route
+      exist; actual quotes and negotiated tiers are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 8
+  evidence_references:
+  - id: pricing-plans
+  - id: product-connect-intelligence
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+- original_rank: 10
+  original_problem: Embedding customers may need a distinct motion; current ownership
+    unknown
+  size: 3
+  impact: 4
+  prior_evidence_label: claimed
+  size_reason: Embedding-product segment
+  impact_reason: Could change adoption and retained usage
+  disposition: conditional problem
+  statement: Embedded-product buyers may need integration support distinct from list
+    operators
+  evidence_basis: Genesy, Throxy and Kwanzoo stories describe integration and maintenance
+    work.
+  current_workflow: Integration routes already exist; their owner and service levels
+    are unknown.
+  causal_mechanism: Reducing repeat integration friction could accelerate sustained
+    paid requests, not merely create more keys.
+  rival_explanation: Existing support handles it well, and quality or procurement
+    dominates timing.
+  discriminating_evidence: Permitted integration milestones, repeated blockers, support
+    effort and sustained use; compare with current support before creating another
+    motion.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Existing support handles it well, and quality or procurement dominates
+      timing.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Genesy, Throxy and Kwanzoo stories describe integration and
+      maintenance work.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Integration routes already exist; their
+      owner and service levels are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 9
+  evidence_references:
+  - id: customer-stories
+  - id: integrations
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+- original_rank: 11
+  original_problem: Phone credit economics (ten credits per mobile)
+  size: 4
+  impact: 3
+  prior_evidence_label: claimed by rivals, not by customers
+  size_reason: Mobile use across buyer groups
+  impact_reason: Could improve usable contacts per unit of spend
+  disposition: conditional problem
+  statement: The ten-credit mobile unit may constrain some trial or plan evaluations
+  evidence_basis: The unit and trial allowance support arithmetic; complaints about
+    cost are largely interested.
+  current_workflow: Mobile enrichment is priced; trial contents and buyer evaluation
+    targets are partly unknown.
+  causal_mechanism: If a buyer cannot evaluate useful coverage within the allowance,
+    a better evaluation design may change paid adoption.
+  rival_explanation: Five valid mobiles suffice, and usable conversations justify
+    the price.
+  discriminating_evidence: Buyer evaluation tasks, mobile attempts and valid results,
+    continuation and contribution; no evidence that the allowance blocks evaluation
+    means no price change is justified.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Five valid mobiles suffice, and usable conversations justify the
+      price.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: The unit and trial allowance support arithmetic; complaints
+      about cost are largely interested.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Mobile enrichment is priced; trial contents
+      and buyer evaluation targets are partly unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 10
+  evidence_references:
+  - id: pricing-unit-math
+  - id: vr-bc-10
+  - id: vr-bc-24
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+  - '[Saved market and customer evidence](../company-research/bettercontact/vertical-research/claims.yaml)'
+- original_rank: 12
+  original_problem: Buyer decisions shaped by rival and affiliate content
+  size: 4
+  impact: 3
+  prior_evidence_label: inferred, partly observed
+  size_reason: Buyer evaluation across channels
+  impact_reason: Could improve qualified acquisition
+  disposition: strategic hypothesis
+  statement: Interested comparison content may distort buyer understanding of delivered
+    value
+  evidence_basis: Rival and affiliate pages exist and may repeat one origin.
+  current_workflow: Comparison content exists on both sides; its contribution to acquisition
+    is unknown.
+  causal_mechanism: Source-specific objections could justify checkable comparison
+    evidence if they affect decisions.
+  rival_explanation: These pages reach few buyers or accurately describe trade-offs.
+  discriminating_evidence: Buyer-reported alternatives and objections linked to qualified
+    deals; page counts and views cannot establish influence.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: These pages reach few buyers or accurately describe trade-offs.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Rival and affiliate pages exist and may repeat one origin.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Comparison content exists on both sides;
+      its contribution to acquisition is unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 11
+  evidence_references:
+  - id: vr-bc-02
+  - id: vr-bc-10
+  reading_source_links:
+  - '[Saved market and customer evidence](../company-research/bettercontact/vertical-research/claims.yaml)'
+- original_rank: 13
+  original_problem: No single business metrics layer
+  size: 3
+  impact: 3
+  prior_evidence_label: claimed (posting)
+  size_reason: Business reporting stage
+  impact_reason: Could improve one recurring operating decision
+  disposition: employer-requested capability
+  statement: Business reporting needs shared definitions and an actionable operating
+    view
+  evidence_basis: One business dashboard is an explicit backlog item, not proof all
+    reporting is absent.
+  current_workflow: Existing reports, metric definitions and decision cadence are
+    unknown.
+  causal_mechanism: Reliable definitions and reconciled data help only when an owner
+    makes a different repeat decision.
+  rival_explanation: Current tabs suffice and a new dashboard adds maintenance without
+    a decision change.
+  discriminating_evidence: A named recurring decision, current evidence collection
+    time and reconciliation errors; compare a manual weekly review first.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Current tabs suffice and a new dashboard adds maintenance without
+      a decision change.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: One business dashboard is an explicit backlog item, not proof
+      all reporting is absent.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Existing reports, metric definitions
+      and decision cadence are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 12
+  evidence_references:
+  - id: posting-five-projects
+  reading_source_links:
+  - '[Saved employer and founder evidence](../company-research/bettercontact/study/claims-2.yaml)'
+- original_rank: 14
+  original_problem: Event contribution to signups or revenue is not public
+  size: 3
+  impact: 3
+  prior_evidence_label: hypothesis
+  size_reason: Event acquisition stage
+  impact_reason: Could improve event-to-qualified-demand conversion
+  disposition: research gap
+  statement: Event revenue contribution is not public
+  evidence_basis: Tour and partners are visible; the ledger has no attribution data.
+  current_workflow: Internal attribution and event objective are unknown.
+  causal_mechanism: No public revenue link does not establish an attribution failure.
+  rival_explanation: Events serve partnerships or existing-customer relationships
+    rather than immediate signups.
+  discriminating_evidence: Event objective and current measurement, then matched qualified
+    outcomes; no event attribution build follows from public silence.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Events serve partnerships or existing-customer relationships rather
+      than immediate signups.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Tour and partners are visible; the ledger has no attribution
+      data.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Internal attribution and event objective
+      are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: events-world-tour
+  - id: posting-events
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+  - '[Saved employer and founder evidence](../company-research/bettercontact/study/claims-2.yaml)'
+- original_rank: 15
+  original_problem: Coverage outside core regions and personal emails
+  size: 3
+  impact: 3
+  prior_evidence_label: partly confirmed on G2
+  size_reason: Particular regions and contact types
+  impact_reason: Could improve usable coverage for affected buyers
+  disposition: reported customer friction
+  statement: Certain lists or contact types may have unsuitable coverage
+  evidence_basis: Limited customer reviews mention personal-email exclusion; regional
+    weakness is rival claimed.
+  current_workflow: Work-email targeting is deliberate; current region-specific coverage
+    is unmeasured here.
+  causal_mechanism: Setting eligibility before a run may avoid futile work; improving
+    actual coverage is a product/provider decision.
+  rival_explanation: The excluded records are outside the intended product, and appropriate
+    lists perform well.
+  discriminating_evidence: Representative permitted lists with target eligibility,
+    geography, returned quality and downstream usability; preserve intended exclusions.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The excluded records are outside the intended product, and appropriate
+      lists perform well.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Limited customer reviews mention personal-email exclusion; regional
+      weakness is rival claimed.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Work-email targeting is deliberate; current
+      region-specific coverage is unmeasured here.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 13
+  evidence_references:
+  - id: vr-bc-24
+  - id: vr-bc-25
+  - id: vr-bc-10
+  reading_source_links:
+  - '[Saved market and customer evidence](../company-research/bettercontact/vertical-research/claims.yaml)'
+- original_rank: 16
+  original_problem: 'Run controls: historical cancel complaints; preview and forecast
+    unverified'
+  size: 3
+  impact: 2
+  prior_evidence_label: cancel complaint on G2; other controls unknown
+  size_reason: Run-management stage
+  impact_reason: Could save avoidable work and spend
+  disposition: reported customer friction
+  statement: Long-running jobs may need clearer completion and user control
+  evidence_basis: Historical G2 complaints mention slowness and cancellation; public
+    status and callback mechanisms exist.
+  current_workflow: Completion handling is documented; current cancellation and preview
+    behaviour were not exercised.
+  causal_mechanism: Accurate progress and appropriate control can reduce wasted operator
+    time; a callback alone does not improve provider speed.
+  rival_explanation: Old complaints are resolved, or provider execution cannot safely
+    be canceled.
+  discriminating_evidence: Current permitted task lifecycle and time-to-resolution
+    examples; use existing completion mechanisms before claiming new visibility is
+    missing.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Old complaints are resolved, or provider execution cannot safely
+      be canceled.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Historical G2 complaints mention slowness and cancellation;
+      public status and callback mechanisms exist.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Completion handling is documented; current
+      cancellation and preview behaviour were not exercised.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 14
+  evidence_references:
+  - id: vr-bc-24
+  - id: diagnosis-bettercontact-completion
+  reading_source_links:
+  - '[Saved market and customer evidence](../company-research/bettercontact/vertical-research/claims.yaml)'
+  - '[Your first call](https://doc.bettercontact.rocks/quickstart)'
+- original_rank: 17
+  original_problem: Inconsistent public numbers (providers, data points, headquarters)
+  size: 2
+  impact: 2
+  prior_evidence_label: observed
+  size_reason: Public fact presentation
+  impact_reason: Could reduce buyer confusion
+  disposition: observed public inconsistency
+  statement: Different public provider and scale claims may confuse evaluation
+  evidence_basis: Saved public pages use different provider and data counts.
+  current_workflow: Definitions, update dates and product scopes may differ.
+  causal_mechanism: Reconcile definitions first; a public copy fix is sufficient unless
+    inconsistency recurs through a shared publishing system.
+  rival_explanation: Counts describe different products or dates correctly.
+  discriminating_evidence: Owning definitions and page dates; if reconciled, withdraw
+    the contradiction rather than build a monitoring platform.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Counts describe different products or dates correctly.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Saved public pages use different provider and data counts.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Definitions, update dates and product
+      scopes may differ.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 15
+  evidence_references:
+  - id: product-provider-count-varies
+  - id: ai-data-figure-conflict
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/bettercontact/study/claims-2.yaml)'
+proposals:
+- original_problem_rank: 1
+  current_problem_rank: 1
+  name: Trial outcome diagnosis and targeted recovery
+  owner: Proposed commercial lifecycle owner with product support; current owner unknown
+  operator_decision: Decide whether a stopped evaluation needs technical help, an
+    offer, or no contact
+  full_system: Join attempted requests, terminal outcomes, entry surface and billing
+    into a consent-aware state model, with explicit unresolved states, support handoff,
+    experiment assignment and delivery recovery. Use existing completion interfaces;
+    do not infer intent or failure from unspent credits.
+  manual_and_native_baseline: A founder reviews existing completed-job and signup
+    reports and resolves exceptions manually
+  inputs_and_access: Private product, signup and billing records; existing completion
+    events; authorized communication policy
+  outcome: Incremental retained paid contribution after support time and messaging
+    cost, with wrong-contact and opt-out guardrails
+  stop_condition: No material remediable cohort, existing workflow already handles
+    it, or a held-out comparison shows no net benefit
+  failure_mode: A successful integration user is misclassified as inactive; a user
+    needs product improvement rather than a message
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: A permitted trial cohort with requests, terminal outcomes, successful
+      use, follow-up and paid outcome; compare actionable failure with normal completion.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: A founder reviews existing completed-job and signup reports and resolves
+      exceptions manually
+    expected: Incremental retained paid contribution after support time and messaging
+      cost, with wrong-contact and opt-out guardrails
+    failure: No material remediable cohort, existing workflow already handles it,
+      or a held-out comparison shows no net benefit
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Users finish successfully through an integration, or stop because
+      their list is unsuitable; messaging changes neither.
+    response: The design stays conditional. A permitted trial cohort with requests,
+      terminal outcomes, successful use, follow-up and paid outcome; compare actionable
+      failure with normal completion.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: A founder reviews
+      existing completed-job and signup reports and resolves exceptions manually'
+    response: Compare incremental outcomes after operating cost before integration.
+      No material remediable cohort, existing workflow already handles it, or a held-out
+      comparison shows no net benefit
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 2
+  current_problem_rank: 2
+  name: Account-aware signal ownership and handoff
+  owner: Proposed commercial systems owner; founder confirms ownership policy
+  operator_decision: Choose one eligible owner and next action for each reconciled
+    signal
+  full_system: Ingest declared sources, reconcile account and existing owner, apply
+    exclusions and capacity rules, record a reason, deliver once with recovery, escalate
+    overdue eligible decisions and report repeated exceptions. Keep qualification
+    policy separate from technical delivery.
+  manual_and_native_baseline: Current founder triage plus a simple exact-match account
+    and owner table
+  inputs_and_access: Private source events, account records, ownership and eligibility
+    policy; actual stack permissions
+  outcome: Useful accepted handoffs and qualified outcomes per operator hour, less
+    duplicate contact and unowned delay
+  stop_condition: Current triage is prompt and reliable or additional rules create
+    more review burden than benefit
+  failure_mode: Two signals create two owners, or a subsidiary is incorrectly merged
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: 'A permitted signal-to-owner audit: eligible volume, duplicates, response
+      delay, downstream qualification and current assignment rules.'
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Current founder triage plus a simple exact-match account and owner
+      table
+    expected: Useful accepted handoffs and qualified outcomes per operator hour, less
+      duplicate contact and unowned delay
+    failure: Current triage is prompt and reliable or additional rules create more
+      review burden than benefit
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Recent hires already solve triage, or poor signal quality makes
+      faster assignment immaterial.
+    response: 'The design stays conditional. A permitted signal-to-owner audit: eligible
+      volume, duplicates, response delay, downstream qualification and current assignment
+      rules.'
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Current founder triage
+      plus a simple exact-match account and owner table'
+    response: Compare incremental outcomes after operating cost before integration.
+      Current triage is prompt and reliable or additional rules create more review
+      burden than benefit
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 3
+  current_problem_rank: 3
+  name: Channel exposure and alternative-demand decision system
+  owner: Proposed founder or commercial leader, not an invented partnership hire
+  operator_decision: Decide whether a concentrated partner exposure warrants a concrete
+    alternative-demand test
+  full_system: Reconcile integration origin, acquisition source, retained contribution
+    and contract dependencies, then model substitution scenarios and evaluate an explicitly
+    selected countermeasure with a control comparison. Attribution uncertainty remains
+    visible.
+  manual_and_native_baseline: Monthly finance and partner review using current exports
+  inputs_and_access: Private billing and origin data, relevant commercial terms; public
+    comparable offers
+  outcome: Retained contribution and qualified demand from the countermeasure after
+    operating cost; exposure reporting alone is not success
+  stop_condition: Exposure is immaterial, the partner is complementary, or the countermeasure
+    has worse economics
+  failure_mode: Last-touch attribution mistakes integration use for acquisition dependence
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Revenue and contribution by origin plus matched customer alternatives;
+      low exposure or complementary use defeats the concentration thesis.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Monthly finance and partner review using current exports
+    expected: Retained contribution and qualified demand from the countermeasure after
+      operating cost; exposure reporting alone is not success
+    failure: Exposure is immaterial, the partner is complementary, or the countermeasure
+      has worse economics
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Clay creates incremental reach, has different buyers, and is not
+      a concentrated source.
+    response: The design stays conditional. Revenue and contribution by origin plus
+      matched customer alternatives; low exposure or complementary use defeats the
+      concentration thesis.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Monthly finance and
+      partner review using current exports'
+    response: Compare incremental outcomes after operating cost before integration.
+      Exposure is immaterial, the partner is complementary, or the countermeasure
+      has worse economics
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 5
+  current_problem_rank: 4
+  name: Provider lineage and suppression assurance workflow
+  owner: Proposed authorized data-governance owner and qualified specialist
+  operator_decision: Decide whether a permitted record needs correction, suppression,
+    provider escalation or no action
+  full_system: Trace returned data to authorized provenance evidence, supplier obligations,
+    documented suppression decisions and correction delivery; retain access controls
+    and evidence of downstream updates. A specialist defines applicable rules before
+    implementation.
+  manual_and_native_baseline: Existing provider review, opt-out process and manual
+    correction register
+  inputs_and_access: Permitted provider lineage, contracts and suppression examples;
+    qualified rule ownership
+  outcome: Correctly resolved exceptions and lower recurring correction effort without
+    unapproved disclosure; no legal-compliance certification is claimed
+  stop_condition: No defect or repeat burden exists, necessary provenance is inaccessible,
+    or no qualified owner can approve policy
+  failure_mode: An apparent source match is treated as proof of permitted use or deletion
+    propagates incorrectly
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: A permitted lineage and suppression walkthrough with an authorized specialist;
+      do not infer a defect from jurisdiction or product category.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Existing provider review, opt-out process and manual correction register
+    expected: Correctly resolved exceptions and lower recurring correction effort
+      without unapproved disclosure; no legal-compliance certification is claimed
+    failure: No defect or repeat burden exists, necessary provenance is inaccessible,
+      or no qualified owner can approve policy
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Existing provider controls, contracts and suppression processes
+      already cover the relevant cases.
+    response: The design stays conditional. A permitted lineage and suppression walkthrough
+      with an authorized specialist; do not infer a defect from jurisdiction or product
+      category.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Existing provider
+      review, opt-out process and manual correction register'
+    response: Compare incremental outcomes after operating cost before integration.
+      No defect or repeat burden exists, necessary provenance is inaccessible, or
+      no qualified owner can approve policy
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 6
+  current_problem_rank: 5
+  name: Managed-versus-self-built workload economics and reliability evaluation
+  owner: Proposed product and commercial owners
+  operator_decision: Choose a workload-specific improvement or positioning response
+    when self-building is a credible substitute
+  full_system: Version comparable workload and ground-truth definitions, account for
+    provider contracts, validation, maintenance and incident cost, then test a specific
+    product or service intervention rather than publish a generic provider-count claim.
+  manual_and_native_baseline: A documented manual evaluation with an experienced operator
+  inputs_and_access: Permitted representative lists, delivered outcomes and operator
+    cost; paid provider access remains unavailable under current budget
+  outcome: Customer-retained contribution and total cost per usable result at equivalent
+    quality
+  stop_condition: The substitute is not commercially material or equivalent tests
+    are unavailable
+  failure_mode: Comparing fill rates or headline credits despite different verification
+    and maintenance work
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Matched total cost and switching reasons for the same workload, including
+      staff hours, contracts, failures and usable results.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: A documented manual evaluation with an experienced operator
+    expected: Customer-retained contribution and total cost per usable result at equivalent
+      quality
+    failure: The substitute is not commercially material or equivalent tests are unavailable
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Managing providers, validation and billing costs more than the vendor
+      premium.
+    response: The design stays conditional. Matched total cost and switching reasons
+      for the same workload, including staff hours, contracts, failures and usable
+      results.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: A documented manual
+      evaluation with an experienced operator'
+    response: Compare incremental outcomes after operating cost before integration.
+      The substitute is not commercially material or equivalent tests are unavailable
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+remaining_limits:
+- No private operating baseline, customer interview, causal experiment or current
+  internal architecture was inspected.
+- This diagnosis does not repair the missing full-study gates or certify current hiring.
+- No new implementation or external contact occurred.
+historical_scoped_review:
+  result: failed
+  rounds: 2
+  remaining_finding: BetterContact vertical claims link to the study claim ledger
+    instead of the vertical claim ledger in six active candidate explanations. The
+    underlying claim references remain recorded.
+  limitation: This status applies to the bounded correction set, not a new factual
+    rejection of every company diagnosis.
+scoped_review:
+  result: pass
+  scope: Six citation ownership corrections only
+  evidence: .machine/archive/Building Archive/process-fixes-completion/review.yaml
+  limitation: The earlier two failed rounds remain historical. Whole-study gates,
+    diagnosis efficacy and unrelated company findings are not certified.
+  checked_at: '2026-11-13T23:05:32'

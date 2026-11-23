@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+claims:
+- {id: lu-c01, claim: The role is open and its page is live, source: ls-01 ls-02, date: 2026-11-14, evidence: observed}
+- {id: lu-c02, claim: 'Workplace is hybrid, two days in the office and three remote, near Lyon', source: ls-01, date: 2026-11-14, evidence: observed}
+- {id: lu-c03, claim: 'Employer published date is 2026-10-30', source: ls-01 structured data, date: 2026-10-30, evidence: observed}
+- {id: lu-c04, claim: 'No pay stated; no application form read', source: ls-01, date: 2026-11-14, evidence: observed absence}
+- {id: lu-c05, claim: 'Series C was 70 million dollars on 2020-01-22; total raised about 100 million; the record 102M Series C mixes total and round', source: ls-06, date: 2020-01-22, evidence: claimed by company, read}
+- {id: lu-c06, claim: 'Bridgepoint majority investment at 650 million dollars valuation, announced 2024-05-27', source: ls-05, date: 2024-05-27, evidence: claimed by company, read}
+- {id: lu-c07, claim: 'Combination with Beekeeper valued over 1 billion dollars, about 150 million recurring revenue, over 600 people', source: ls-07, date: 2025-07-02, evidence: claimed, news report; revenue not company confirmed}
+- {id: lu-c08, claim: 'Headcount 706 in the record is not supported; sources say 600 or over 600; board widget says 400', source: ls-01 ls-04 ls-07 ls-02, date: 2026-11-14, evidence: conflict}
+- {id: lu-c09, claim: 'Agent Hub launched 2025-11-06 with general availability planned June 2026; LumApps AI launched June 2026', source: ls-08 ls-12, date: 2026-06-25, evidence: claimed by company}
+- {id: lu-c10, claim: 'Forrester Wave Intranet Platforms Q2 2026 names LumApps a Leader with top scores in ten criteria', source: ls-13, date: 2026-04-11, evidence: claimed by company, report not read}
+- {id: lu-c11, claim: 'Simpplr says it scored 5 and LumApps 3 on several Forrester criteria and LumApps was a Contender on the G2 Grid Fall 2026', source: ls-15, date: 2026-11-14, evidence: claimed by rival, interested, conflicts with ls-13}
+- {id: lu-c12, claim: 'Simpplr claims many LumApps integrations are read-only and reporting needs IT help', source: ls-15, date: 2026-11-14, evidence: claimed by rival, interested}
+- {id: lu-c13, claim: 'G2 about 4.4 from about 164 reviews; Gartner Peer Insights 4.3 from about 72; complaints on customisation limits and missing features', source: ls-17, date: 2026-11-14, evidence: independent customer statements, snippet only}
+- {id: lu-c14, claim: 'LumApps acquires Comeen (workplace experience), agreement 2026-04, closing expected 2026-05, closing unconfirmed', source: ls-11, date: 2026-04-23, evidence: claimed}
+- {id: lu-c15, claim: 'The revenue operations team is hiring two builders at once (this role and GTM Marketing Engineer in Austin)', source: ls-02 ls-03, date: 2026-11-14, evidence: observed}
+- {id: lu-c16, claim: 'LumApps publishes comparison posts ranking itself first (15 Best Simpplr Alternatives, 2026-02-05) and has about 644 English blog addresses', source: ls-14 ls-18, date: 2026-11-14, evidence: observed}
+- {id: lu-c17, claim: 'The June 2026 release says custom agents are supported by a forward-deployment engineering team; the board lists Forward Deployed Engineer roles', source: ls-12 ls-02, date: 2026-06-25, evidence: claimed and observed}

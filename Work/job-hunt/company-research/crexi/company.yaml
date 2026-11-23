@@ -1,0 +1,40 @@
+company: Crexi (legal name Commercial Real Estate Exchange, Inc.; stylized CREXi in older sources)
+domain: crexi.com
+checked: '2026-11-14'
+vertical: Commercial real estate marketplace, data and software platform (listings for sale and lease, online auctions, property data and comparable sales, broker marketing tools, AI document tools)
+vertical_identity_check: Home page (crexi.com) shows sale, lease and auction property search for commercial real estate; about page and posting both say commercial real estate exchange. The assumed vertical is confirmed from the company's own pages (s-03, s-04, s-01).
+review_status: first pass, no independent review
+facts:
+- id: cx-01
+  fact: Crexi runs an online marketplace for commercial properties (sale, lease, auction) with three paid product lines. Crexi PRO is for brokers to market listings, get lead data and manage deals. Crexi Intelligence is a data subscription (property records, sales comparables, ownership). Crexi Auction is time bound, non-contingent online sales with a 30 day close claim.
+  label: claimed, company home page and about page, read 2026-11-14 (s-03, s-04)
+- id: cx-02
+  fact: 'Company stated scale: over 1 trillion dollars in transactions facilitated, 8.6 billion square feet leased, more than 2 million monthly active users, over 3 million listings added, over 100 million leads for brokers (about page and chief executive article, October 2025). The LinkedIn page says over 2.74 trillion dollars in property value and 23 million yearly users; the numbers conflict and measure different things.'
+  label: claimed, company, conflicting numbers (s-04, s-10, s-12)
+- id: cx-03
+  fact: Founded 2015 by Mike DeGiorgio, founder and chief executive (formerly at Auction.com, now Ten-X), with co-founder Luke Morris. Started in a rental house in Venice, California with four listings. Headquarters Los Angeles, office in Playa Vista.
+  label: claimed, company authored (s-05, s-10, s-11)
+- id: cx-04
+  fact: 'Headcount: nearly 500 (leadership page), more than 500 (October 2025 interview), over 420 (October 2025 chief executive article), 423 (LinkedIn aggregated, yearly growth minus 6 percent), 424 (PitchBook). About 45 percent of the 423 are in sales; 38 technical; 10 in marketing.'
+  label: conflict, claimed (s-05, s-11, s-12, s-13)
+- id: cx-05
+  fact: 'Funding: Series A 11 million dollars (2018), Series B 30 million dollars (January 2020, led by Mitsubishi Estate Company, total raised 55 million then), a further Series B extension in 2022 (directory amounts 57.5 million at a 491 million valuation, unverified), a growth round in April 2024 (amount not shown). PitchBook shows 110 million raised in total. The posting record lists 110 million funding. No 2026 round found.'
+  label: claimed, directories conflict; only the 2020 round has a company press release (s-13, s-14, s-15)
+- id: cx-06
+  fact: 'May 13, 2026: Crexi announced Crexi AI, five embedded tools (Vault document extraction, Bulk Data Enrichment, Market Analytics, Create for offering memoranda, Build and Edit for listings). Claims: Vault cuts underwriting and comparable work from about 30 minutes to about 2 minutes per document; outputs rest on proprietary transaction data. Research AI (beta) appears in an October 14, 2026 post, with every fact linked to its source.'
+  label: claimed, company press release and blog (s-06, s-07, s-09)
+- id: cx-07
+  fact: 'Crexi site states 153 million property records and 2.2 million closed transactions behind its AI tools (search excerpt of crexi.com/ai).'
+  label: claimed, excerpt only (s-08)
+- id: cx-08
+  fact: Pricing is partly public. Crexi Intelligence is 249 dollars per user per month or 2,388 per user per year (review site listing). Crexi PRO and Enterprise PRO are quote only. A free tier exists for listing and searching. Marketplace listing and search are free.
+  label: claimed, third party listing (s-23), company says pricing on request (s-26 review text)
+- id: cx-09
+  fact: 'Litigation: CoStar sued Crexi in September 2020 for copyright infringement; Crexi counterclaimed for antitrust. In June 2025 the court denied summary judgment to both sides; CoStar says the court found Crexi copied and cropped thousands of images through offshore agents in India. The Ninth Circuit revived Crexi antitrust claims in September 2025; the Supreme Court declined CoStar appeal on March 23, 2026. As of October 20, 2026 no trial date; a third party report says the court disqualified Crexi trial counsel in July 2026.'
+  label: observed in court opinion excerpt and Reuters; characterisation of facts is CoStar's claim (s-16, s-17, s-18, s-19)
+- id: cx-10
+  fact: 'Reviews: G2 Crexi 4.7 from 103 reviews; Glassdoor employer 3.9 from 178 reviews (68 percent recommend, 76 percent approve of chief executive); Playa Vista office 3.1 from 14 reviews. One current account executive review dated October 26, 2026 calls culture toxic with high turnover and heavy territory overlap. Customer complaints cluster on quoted pricing, auto-renewing contracts, cancellation and collections.'
+  label: claimed, anonymous and excerpts (s-20, s-21, s-24, s-25, s-26)
+- id: cx-11
+  fact: The Greenhouse board lists 17 jobs on 2026-11-14. Four are account executive roles and four are sales development representative roles (Los Angeles and Miami, Pro and Intelligence products); engineering, product, design and security roles make up most of the rest. The GTM Automation Engineer was first published 2026-11-05 and sits in the Operations department.
+  label: observed (s-02)

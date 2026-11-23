@@ -1,0 +1,248 @@
+# Flow of KarlRaf/gtm-starter-kit (The Revenue Architects). Source: README, CLAUDE.md, the setup, account-research, icp-scoring, signal-to-sequence and weekly-update skills in full, the signal-routing workflow in full, the heading lists of the other two workflows, both playbooks and six context files, and the sync README and the first 40 lines of one sync script. Read 2026-10-30.
+# mark: read = body opened; inferred = headings only or not opened. The repo has no pinned commit in repos.yaml (nested git repo, gitignored).
+# The repo is a template, not a program: one summary file Claude loads every session, six context files the user fills, five skills, three workflow and two playbook documents for humans, and two optional sync scripts. The example company (Relay) is fictional.
+repo: gtm-starter-kit
+title: "gtm-starter-kit: a context repo (ICP, signals, personas) that five skills read to research, score and campaign, kept fresh by a weekly loop"
+why: "The one pattern worth copying is a persistent context layer plus a score out of 100 with signal decay and a re-score cadence. Everything else is a template with no data retrieval step."
+lanes:
+  - {id: intake, label: "1 Fill the context", stage: "Retrieve"}
+  - {id: qualify, label: "2 Route and score", stage: "Analyse"}
+  - {id: draft, label: "3 Research and write", stage: "Create"}
+  - {id: approve, label: "4 Human review", stage: "Gate"}
+  - {id: send, label: "5 Send", stage: "Act"}
+  - {id: store, label: "6 Measure and refresh", stage: "Store and route"}
+stages:
+  - id: setup
+    lane: intake
+    name: "Setup skill: domain in, repo filled"
+    trigger: "Read skills/setup/SKILL.md and set up this repo for [domain]"
+    in: "One domain"
+    out: "CLAUDE.md, profile, ICP, signal library, positioning, competitor radar and 2 or 3 personas, written at once from public data"
+    tools: [Crunchbase, LinkedIn, G2, BuiltWith, job postings]
+    mark: read
+    why: "No questions upfront. Fields it cannot confirm are tagged [inferred]. Fixed order of seven files. Quality checklist before the summary: no placeholder text, every signal has a detection method, anti-ICP has at least 3 exclusions."
+  - id: refine
+    lane: intake
+    name: "Refinement pass: 5 questions"
+    trigger: "The user types refine after the setup summary"
+    in: "ACV range, anti-ICP, top 3 signals, this week, competitive nuance"
+    out: "Inferred fields replaced by the user's answers; remaining [inferred] fields listed"
+    mark: read
+    why: "Optional. The repo works without it."
+  - id: ctx
+    lane: intake
+    name: "Context layer: CLAUDE.md plus context/"
+    trigger: "Claude Code opens the repo; CLAUDE.md loads on its own"
+    in: "Company, ICP tiers, personas, positioning, signals, stack, team, this week"
+    out: "Summary layer Claude reads every session; deeper files in context/ read on demand"
+    mark: read
+    why: "A freshness table in CLAUDE.md tells Claude to flag stale files before any task: CLAUDE.md 7 days, signal log 14, competitor radar 60, ICP and profile 90, personas 180."
+  - id: detect
+    lane: intake
+    name: "Signal detection: real time, daily, weekly"
+    trigger: "A funding round, a hire, a tech change or an intent spike"
+    in: "Webhooks and batch jobs from the user's tools"
+    out: "A signal on an account"
+    tools: [Clay, Trigify, Common Room, 6sense, G2, BuiltWith, Clearbit]
+    mark: read
+    why: "Described as a table of methods and tools. The repo ships no detector; the user wires the tools."
+  - id: route
+    lane: qualify
+    name: "Signal routing decision tree"
+    trigger: "A signal fires on account X"
+    in: "The signal and the account's status"
+    out: "A route: CSM, AE note, log only, or a tier action"
+    mark: read
+    why: "Customer goes to the CSM and stops. Active pipeline adds a note and alerts the AE. Suppressed accounts only log. Otherwise compute the score and branch by tier."
+  - id: score
+    lane: qualify
+    name: "ICP scoring skill: 70 fit plus 30 signal"
+    trigger: "Read skills/icp-scoring/SKILL.md and score [company or list]"
+    in: "Firmographic, technographic and organizational data; signals with their ages"
+    out: "A score out of 100, a tier and a re-score trigger, saved to outputs/scoring/"
+    mark: read
+    why: "Firmographic 30, technographic 20, organizational 20, signals 30. Tiers: 80 and up Tier 1, 60 to 79 Tier 2, 40 to 59 Tier 3, 20 to 39 monitor, under 20 exclude. A quarterly calibration compares tier to meeting and win rate."
+  - id: decay
+    lane: qualify
+    name: "Signal decay and weekly re-score"
+    trigger: "Every Monday, or a signal ages past 30, 60, 90 or 180 days"
+    in: "Scored accounts and signal dates"
+    out: "A list of accounts whose tier changes"
+    mark: read
+    why: "Multiplier 100, 75, 50, 25 percent, then 0 after 180 days. A tier drop mid-conversation is flagged, never applied silently."
+  - id: research
+    lane: draft
+    name: "Account research skill: 5 steps, 20 to 40 minutes"
+    trigger: "Tier 1 before any outreach, or a discovery call"
+    in: "Domain, ICP file, signal library, competitor radar, personas"
+    out: "outputs/[date]-[account]-research.md with a signal score and a recommended action"
+    tools: [LinkedIn, Crunchbase, BuiltWith]
+    mark: read
+    why: "Snapshot, stakeholder map, signal check, competitive context, then the angle: why now, why us, the hook, who leads. If why now has no datable answer, do not reach out yet."
+  - id: seq
+    lane: draft
+    name: "Signal to sequence skill: 6 steps, 2 to 4 hours"
+    trigger: "A batch of accounts shares a signal"
+    in: "Signal, ICP tier, persona, competitor context, profile"
+    out: "outputs/campaigns/[date]-[name]/ with brief, sequences by tier, metrics and results"
+    mark: read
+    why: "Trigger logic with suppression rules, segments, a six-touch design, copy, a measurement plan with targets, and variant tracking. Touch 1 must pass the permissionless value test: remove the call to action and the message still has value."
+  - id: plays
+    lane: draft
+    name: "Playbooks and the campaign build workflow"
+    trigger: "A new signal, a competitor in play, or a full campaign"
+    in: "A signal or a competitive situation"
+    out: "Steps for validating, scoring, researching and sending; four competitor scenarios"
+    mark: inferred
+    why: "Headings only. New signal response splits at score 80. Competitor switch has four scenarios and a loss analysis."
+  - id: ae
+    lane: approve
+    name: "AE approves Tier 1 within 48 hours"
+    trigger: "A Tier 1 alert with the research brief"
+    in: "Research brief, score, recommended contact"
+    out: "Approved or held outreach"
+    mark: read
+    why: "A named human check before any Tier 1 send."
+  - id: sdr
+    lane: approve
+    name: "SDR reviews touch 1 of Tier 2"
+    trigger: "A Tier 2 sequence is queued"
+    in: "Queued sequence"
+    out: "Touch 1 approved"
+    mark: read
+    why: "Tier 3 needs no manual review."
+  - id: send
+    lane: send
+    name: "Sequence loaded and sent in the user's outbound tool"
+    trigger: "Approval"
+    in: "Sequence copy per tier"
+    out: "Live touches on email, LinkedIn and phone"
+    tools: [Outreach, Smartlead, Apollo, Instantly]
+    mark: inferred
+    why: "The repo stops at copy ready to load. It names no sender."
+  - id: sync
+    lane: store
+    name: "Sync scripts pull results"
+    trigger: "Run by hand or on a schedule before the weekly update"
+    in: "Outbound tool and CRM API keys"
+    out: "results-sync.json per campaign and signal-performance-sync.json"
+    tools: [Apollo, Instantly, Outreach]
+    mark: read
+    why: "Two python scripts. The README names an .env.example and a requirements file; neither is on disk."
+  - id: weekly
+    lane: store
+    name: "Weekly update skill"
+    trigger: "Monday morning"
+    in: "CLAUDE.md, signal log, ICP log, competitor radar, campaign results, scored accounts"
+    out: "Proposed edits to stale files and a one-line entry in outputs/weekly-log.md"
+    mark: read
+    why: "Staleness check, drafted updates with CURRENT and PROPOSED side by side, nothing applied until the user confirms, and no invented numbers."
+flows:
+  - {from: setup, to: refine, label: optional}
+  - {from: setup, to: ctx, label: files written}
+  - {from: refine, to: ctx, label: answers replace inferred}
+  - {from: ctx, to: detect, label: signal library}
+  - {from: detect, to: route, label: signal fires}
+  - {from: route, to: score, label: not suppressed}
+  - {from: score, to: research, label: Tier 1}
+  - {from: score, to: seq, label: Tier 2 and 3}
+  - {from: research, to: ae, label: brief}
+  - {from: seq, to: sdr, label: Tier 2 touch 1}
+  - {from: plays, to: seq, label: procedure}
+  - {from: ae, to: send, label: approved}
+  - {from: sdr, to: send, label: approved}
+  - {from: send, to: sync, label: results}
+  - {from: sync, to: weekly, label: fresh numbers}
+  - {from: weekly, to: decay, label: re-score}
+  - {from: decay, to: score, label: tier changes, kind: loop}
+  - {from: weekly, to: ctx, label: edits applied, kind: loop}
+stage_actor:
+  setup: "Claude following the skill"
+  refine: "Claude asks, the user answers"
+  ctx: "Claude reads; the user keeps it current"
+  detect: "The user's tools, wired by the user"
+  route: "Claude or automation following a decision tree"
+  score: "Claude following the skill"
+  decay: "Claude following the skill"
+  research: "Claude following the skill"
+  seq: "Claude following the skill"
+  plays: "Humans following a document"
+  ae: "Human, the account executive"
+  sdr: "Human, the sales development rep"
+  send: "The user's outbound tool"
+  sync: "Script, no model"
+  weekly: "Claude drafts, the user confirms"
+agents_note: "No agents and no hooks. Five skills run by Claude Code on a one-line prompt; three workflow and two playbook documents are for humans. The only code is two optional sync scripts."
+actors:
+  - {name: Claude following a skill, kind: main model, model: whatever runs the session, does: "Researches the company, fills context files, scores accounts, writes research briefs and sequences, drafts weekly edits", cost: Tokens, mark: read}
+  - {name: The GTM owner, kind: human, model: none, does: "Answers the refinement questions, confirms every weekly change, runs the sync scripts", cost: Time, mark: read}
+  - {name: Account executive and SDR, kind: human, model: none, does: "Approve Tier 1 outreach within 48 hours; review touch 1 of Tier 2", cost: Time, mark: read}
+  - {name: Sync scripts, kind: python, model: none, does: "Pull reply and meeting rates by campaign and by signal", cost: "Outbound tool API calls", mark: read}
+branches:
+  - id: bk1
+    at: setup
+    question: "Is there enough public data on the company?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Fill every field from public data, tag the rest [inferred]", to: ctx}
+      - {kind: problem, label: "Stealth or bootstrapped", text: "Mark more fields [inferred]; the refinement pass fills the gap", to: refine}
+  - id: bk2
+    at: route
+    question: "Is the account already a customer, in pipeline or suppressed?"
+    outcomes:
+      - {kind: ok, label: "No", text: "Score it and branch by tier", to: score}
+      - {kind: "no", label: "Customer, pipeline or suppressed", text: "Hand to the CSM, note the AE, or just log the signal", end: "No outreach is triggered"}
+  - id: bk3
+    at: score
+    question: "What is the total score?"
+    outcomes:
+      - {kind: ok, label: "80 or more", text: "Run account research and alert the AE", to: research}
+      - {kind: ok, label: "60 to 79", text: "Tier 2 sequence, SDR reviews touch 1", to: seq}
+      - {kind: "no", label: "Under 40", text: "Log the signal and update the score", end: "No outreach"}
+  - id: bk4
+    at: research
+    question: "Is there a datable why-now?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Write the hook and send to the AE", to: ae}
+      - {kind: "no", label: "No", text: "Do not reach out yet", end: "Account waits for the next signal"}
+  - id: bk5
+    at: sync
+    question: "Did the scripts run and are the keys valid?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Weekly update reads fresh numbers", to: weekly}
+      - {kind: problem, label: "Key missing or HTTP 401", text: "The weekly update notes which numbers are stale instead of guessing", to: weekly}
+pipelines:
+  - name: Setup once
+    trigger: "A new clone and a domain"
+    steps: [setup, refine, ctx]
+    output: "A populated context repo"
+  - name: Signal to send
+    trigger: "A signal fires on an account"
+    steps: [detect, route, score, research, seq, ae, send]
+    output: "An approved campaign touch"
+  - name: Monday loop
+    trigger: "Monday morning"
+    steps: [sync, weekly, decay, score]
+    output: "Updated context files and a weekly log line"
+handoffs:
+  - "Every skill reads the same context files; nothing is pasted in each session."
+  - "The signal library's point values and decay table feed both the scoring skill and the routing workflow, so a change there moves both."
+  - "Outputs are named YYYY-MM-DD-type-name.md in outputs/; the weekly update reads outputs/campaigns/ and outputs/scoring/ back."
+stack:
+  - group: Files
+    items:
+      - {name: "CLAUDE.md", role: "Summary layer loaded every session", used_in: [ctx], mark: read}
+      - {name: "context/ (profile, icp-definition, signal-library, positioning, competitor-radar, personas/)", role: "Deep context read on demand", used_in: [ctx, score, research, seq], mark: read}
+      - {name: "outputs/ (scoring, campaigns, weekly-log.md)", role: "Every result lands here", used_in: [score, research, seq, weekly], mark: read}
+      - {name: "examples/sample-company (Relay)", role: "A fully filled fictional example", used_in: [], mark: read}
+  - group: Tools the documents recommend
+    items:
+      - {name: "Clay, Trigify, Common Room, 6sense, G2, Bombora", role: "Signal detection and intent", used_in: [detect], mark: read}
+      - {name: "Outreach, Smartlead, Apollo, Instantly", role: "Sending and result sync", used_in: [send, sync], mark: read}
+      - {name: "OpenClaw", role: "Optional scheduler for the weekly loop", used_in: [weekly], mark: read}
+knowledge:
+  - {path: "skills/ (5 files, about 42 KB)", teaches: "Scoring model with tiers and calibration, the six-step campaign build, the five-step account research and the weekly staleness check", mark: read}
+  - {path: "workflows/signal-routing.md", teaches: "Detection cadence, the routing tree, suppression, cooldowns by tier and the decay table", mark: read}
+  - {path: "workflows/enrichment.md and campaign-build.md", teaches: "Enrichment waterfall and a six-phase campaign build", mark: inferred}
+  - {path: "examples/sample-company/", teaches: "What a filled repo, a research brief and a live campaign look like", mark: inferred}
+gaps:
+  - "The examples are invented (a fictional company and prospect) and there is no data retrieval step: the repo scores what the user already has. The research and scoring skills have no rule against invented facts; only the weekly update bans invented performance numbers. The README names .env.example and sync/requirements.txt; neither is on disk. Workflows enrichment and campaign-build, both playbooks, the sync scripts' bodies and the whole examples folder were opened by heading or not at all."

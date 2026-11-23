@@ -1,0 +1,175 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size plus impact; ties go to the higher impact, then the higher size, then
+  the order found. Difficulty and Rahul experience never lower a rank (decision 237). All are conditional,
+  not proven failures. Evidence labels sit beside, not inside, the rank.
+problems:
+- rank: 1
+  id: lz-p01
+  problem: Logz.io may be at risk of losing ground to larger rivals (Datadog above all) while it repositions
+    from log management to agentic observability with unproven public results
+  size: 5
+  impact: 5
+  size_reason: 'Touches the whole business: every deal and renewal'
+  impact_reason: Changes growth trajectory if the bet works or fails
+  label: inferred
+  hurts: The company and its sellers
+  sequence_position: Product, positioning and every stage
+  evidence: lz-c07 lz-c14 lz-c15 lz-c22
+  why_overlooked: Companies rarely state this about themselves
+  rival_explanations: The agentic bet may be already winning (a trillion dollar customer signed); rivals
+    face the same shift
+  would_disprove: Revenue and win rate data; renewal rates
+- rank: 2
+  id: lz-p02
+  problem: Four price meters, a monthly premium and an overage surcharge may make bills hard for buyers
+    to forecast, which rivals may use in comparisons
+  size: 4
+  impact: 4
+  size_reason: Touches evaluation, renewal and every comparison
+  impact_reason: Could move conversion and expansion if cost drives churn; cost is the most cited complaint
+    in the weak sources
+  label: claimed
+  hurts: Buyers and the sales team
+  sequence_position: Evaluation and renewal
+  evidence: lz-c08 lz-c09 lz-c10 lz-c11 lz-c13
+  why_overlooked: Consumption pricing is normal; a fixed cost option is claimed
+  rival_explanations: Normal industry pricing; complaints may be small
+  would_disprove: Real customer words, a forecast tool, churn reasons
+- rank: 3
+  id: lz-p03
+  problem: The 2027 account-based engine and the line between marketing and revenue operations may be
+    undefined, so target accounts may not turn into qualified conversations
+  size: 4
+  impact: 4
+  size_reason: 'Several funnel stages: lists, scoring, handoff, reporting'
+  impact_reason: Moves pipeline if new business depends on target accounts
+  label: claimed
+  hurts: Marketing, revenue operations and sellers
+  sequence_position: Targeting to handoff
+  evidence: lz-c04 lz-c05 lz-c06
+  why_overlooked: Posting proves requested work, not a missing process
+  rival_explanations: A rebuild of something that works; or the role replaces a departing person
+  would_disprove: Current routing and reporting, who the predecessor was
+- rank: 4
+  id: lz-p04
+  problem: 'Public proof for automated root cause claims may be thin: unnamed largest customer, hypothetical
+    numbers, few named customers'
+  size: 3
+  impact: 4
+  size_reason: 'One stage: vendor selection'
+  impact_reason: Enterprise deals may need named proof
+  label: observed (what is shown); unknown (what exists)
+  hurts: Enterprise evaluators
+  sequence_position: Selection
+  evidence: lz-c12 lz-c15 lz-c16
+  why_overlooked: Large buyers often forbid naming; case studies not read
+  rival_explanations: Proof may sit behind a demo
+  would_disprove: Case study page, named customer count
+- rank: 5
+  id: lz-p05
+  problem: Website and engagement signals from target accounts may reach sellers late or without context
+    in a developer led buying motion
+  size: 4
+  impact: 3
+  size_reason: Several stages of the account funnel
+  impact_reason: A clear metric (meetings booked) improves
+  label: inferred
+  hurts: Marketing and sellers
+  sequence_position: Signal to owner
+  evidence: lz-c04
+  why_overlooked: Posting asks for it; a signal path may exist
+  rival_explanations: Signals may already route through HubSpot or product tools
+  would_disprove: Signal volume, routing times
+- rank: 6
+  id: lz-p06
+  problem: Event follow up (pre event invites, meeting booking, post event) may be manual and may under
+    use the AWS partnership events
+  size: 3
+  impact: 3
+  size_reason: One recurring workflow
+  impact_reason: A measurable metric (event meetings)
+  label: inferred
+  hurts: Marketing and field sellers
+  sequence_position: Events
+  evidence: lz-c04 lz-c19
+  why_overlooked: Posting proves the work is wanted; the AWS re:Invent preview shows an event exists
+  rival_explanations: May already be handled by an agency or events team
+  would_disprove: Event volume and meetings booked
+- rank: 7
+  id: lz-p07
+  problem: Rival alternatives pages (Better Stack, Dash0, Atatus) may hold search results for Logz.io
+    comparisons, while Logz.io own comparison page claims unverified Datadog numbers
+  size: 3
+  impact: 3
+  size_reason: One acquisition channel
+  impact_reason: Search position affects inbound
+  label: claimed
+  hurts: Inbound pipeline
+  sequence_position: Discovery
+  evidence: lz-c13 lz-c14
+  why_overlooked: Search positions not measured
+  rival_explanations: Search results not read; page presence is not rank
+  would_disprove: Search position tracking
+builds:
+  selection: 'Problems 1, 2 and 4 are not selected for a build: problem 1 is a product and capital issue
+    no go to market hire can fix; problem 2 needs customer words and billing access; problem 4 needs customer
+    permission. This departs from the rank order, and the reason is mechanism concreteness. Build one
+    follows problem 3, which is the posting itself; build two follows problem 5.'
+  proposals:
+  - for_problem: lz-p03
+    name: 'Target account engine for an observability buyer: enrichment, tiering, scoring and a defined
+      handoff'
+    what_it_is: A working small system on Clay and n8n or Make that takes a public list of observability
+      buyers, enriches firmographic and technographic fields, scores on fit and intent, maps a buying
+      committee, writes the result to HubSpot objects, and records a handoff rule document written as
+      if agreed with revenue operations.
+    current_workflow: unknown
+    inputs_and_access:
+      real_company_data: target account list, HubSpot access, scoring history; requested only if invited
+      public_proxies: public company lists, job postings as technographic proxy, the company own site
+      synthetic: a labelled sample dataset of 200 accounts, proves only that the rules run
+    what_is_hard: Account matching and deduplication across sources; defining a score that reflects intent
+      rather than company size (the posting says "not size or badge scans"); a handoff rule that revenue
+      operations accepts.
+    outputs: Tiered account list, scored records, a one page handoff rule, a dashboard mock of target
+      account engagement.
+    why_over_nothing: The posting names these six steps as the job; a working sample shows the method
+      without claiming results.
+    decision_rule: Score = fit (observability stack signals) plus intent (website engagement), thresholds
+      set from real data when available; the first version uses labelled synthetic thresholds.
+    failure_modes: Poor enrichment match rate; scoring that mirrors company size; handoff that revenue
+      operations rejects.
+    success_measure: 'Posting measures: lists tiered and worked, signals reaching owners, programs tied
+      to meetings. Baselines unknown.'
+    stop_condition: If the company says the engine already exists and is working, stop and turn the study
+      into questions.
+    learning_needed: HubSpot custom objects and workflows, Clay, deduplication, Salesforce sync concepts.
+    tests:
+      commercial: Needs company data; a pass on synthetic data does not prove need or lift.
+      policy: Compare score rule to a simple size rule on labelled data; cannot be done without company
+        outcomes.
+      technical: Replay the same inputs and check identical outputs and recoveries from failures.
+    who_did_what: Assistant designed; no work is Rahul until he builds, changes and explains it.
+  - for_problem: lz-p05
+    name: Signal to owner router for website and engagement signals
+    what_it_is: A rules and agent flow that takes website and engagement events for target accounts, attaches
+      account context (tier, last touch, event history), picks an owner and posts it to HubSpot and a
+      chat channel within a minute.
+    current_workflow: unknown
+    inputs_and_access:
+      real_company_data: event stream and owner map, only if invited
+      public_proxies: none that show internal signals
+      synthetic: labelled event replay
+    what_is_hard: Identity resolution from anonymous visits to accounts; avoiding alert fatigue; capacity
+      aware owner assignment.
+    outputs: Routed alert with context, a record of time to action.
+    why_over_nothing: Posting measure "signals reach the right owner fast".
+    decision_rule: Thresholds set from time to meeting data; start with a conservative rule.
+    failure_modes: Wrong account matched, duplicates, alert spam.
+    success_measure: Time from signal to owner action, unknown baseline.
+    stop_condition: If signals are already routed in under an hour with context, stop.
+    learning_needed: Webhooks, HubSpot workflows, identity resolution basics.
+    tests:
+      commercial: Needs real signals and outcomes.
+      policy: Compare to routing to all owners.
+      technical: Replay and failure recovery on synthetic events.

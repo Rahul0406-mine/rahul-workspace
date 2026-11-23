@@ -1,0 +1,56 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower
+  a rank or a build (decision 237). All are conditional risks, not proven failures. Builds are hypothetical,
+  on public or synthetic data, and prove nothing about Partsbase's internal systems or results.
+problems:
+- rank: 1
+  problem: Converting suppliers and buyers into paying subscribers when top listing services are priced at
+    a premium with a commitment and free rivals exist.
+  size: 5
+  impact: 5
+  label: claimed and inferred
+  build: A hypothetical subscriber acquisition play on public data. Build a list of repair stations and distributors
+    from public certification records, enrich in Clay, score with stated reasons, and write the play (audience,
+    buyer problem, offer, seller action, success measure). Page design plus a small working table on public
+    data.
+  proposal_status: conditional proposal
+- rank: 2
+  problem: Account triggers (fleet changes, new repair station certifications, aircraft on ground demand) are
+    not systematically turned into seller actions.
+  size: 4
+  impact: 5
+  label: inferred from the posting
+  build: A hypothetical signal feed that detects a trigger in public sources and writes a one paragraph seller
+    brief with source links and a confidence label, with a quality check that every statement cites a source.
+  proposal_status: conditional proposal
+- rank: 3
+  problem: Weekly government intelligence reports end in a heavy demo form and have no follow up path.
+  size: 3
+  impact: 4
+  label: observed and inferred
+  build: 'A hypothetical report to lead path: a tracked link, a short form, and a sequence that matches the
+    report''s top part demand signals to likely suppliers.'
+  proposal_status: conditional proposal
+- rank: 4
+  problem: Output from artificial intelligence research may be wrong in a safety critical parts market, where
+    the posting itself asks for source references and quality controls.
+  size: 3
+  impact: 4
+  label: observed (posting) and inferred
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A hypothetical evidence checklist and test set for account research outputs, with a pass and fail
+      log.
+- rank: 5
+  problem: Tracking, lifecycle and renewal links between outbound, paid media and onboarding may not be governed
+    (posting asks for campaign tracking, attribution and workflow governance).
+  size: 3
+  impact: 3
+  label: inferred
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A hypothetical campaign tracking and lifecycle stage specification with a test table.
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

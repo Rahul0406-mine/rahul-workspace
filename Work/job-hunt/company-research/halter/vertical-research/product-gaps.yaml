@@ -1,0 +1,13 @@
+checked: '2026-11-19'
+note: Gaps are of the go-to-market operation visible from public data, not product defects. All inferred.
+gaps:
+- gap: Pricing is not public; farmers contact a local representative. A planning and pricing tool must hold the real rules, which cannot be seen from outside.
+  evidence: observed (s-01), inferred
+- gap: Revenue and headcount are not disclosed, so the scale of the planning problem cannot be sized from outside.
+  evidence: observed (s-07)
+- gap: Reliability at herd scale ("many nines") is a stated challenge and feeds renewals and forecasting.
+  evidence: claimed (s-06)
+- gap: Product expansion (animal health, pasture, reproduction beta) means new price lines to plan, price and compensate.
+  evidence: claimed (s-04, s-06)
+- gap: Many roles are multi country (Argentina, Uruguay, Australia, United States, soon Ireland and United Kingdom) so plans, currencies and commission rules multiply.
+  evidence: observed (s-02), claimed (s-04)

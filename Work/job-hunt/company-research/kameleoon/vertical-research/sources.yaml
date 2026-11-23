@@ -1,0 +1,11 @@
+checked: '2026-11-14'
+sources:
+- {id: ks-01, url: 'https://career.kameleoon.com/en/jobs/8660833-junior-gtm-engineer-growth-ai-remote', what: posting and apply page, state: read}
+- {id: ks-02, url: 'Work/job-hunt/job-postings/current-postings.jsonl (company_key kameleoon)', what: retained posting record with full description, state: read}
+- {id: ks-03, url: 'https://www.kameleoon.com', what: homepage, state: read}
+- {id: ks-04, url: 'https://www.kameleoon.com/blog', what: blog index, 12 newest posts, state: read}
+- {id: ks-05, url: 'https://www.kameleoon.com/enkameleoon-raises-five-million-euros-strengthen-its-european-leadership-ai-driven', what: 2019 funding announcement, state: read}
+- {id: ks-06, url: 'search: funding, employees, revenue (GetLatka, ZoomInfo, Caplight, LeadIQ)', what: third party estimates, state: result list only, pages not opened}
+- {id: ks-07, url: 'search: alternatives (Statsig, Amplitude, Ringly, CB Insights, SpotSaaS, G2, TrustRadius)', what: rival and comparison pages written mostly by competitors, state: result list only, pages not opened}
+- {id: ks-08, url: 'search: Toronto and North America roles (career.kameleoon.com, welcometothejungle, builtinlondon)', what: other Kameleoon roles, state: result list only}
+not_reached: [LinkedIn, X, Glassdoor, Crunchbase, CB Insights page body, G2 and TrustRadius review text, webinar and podcast pages, Unite Paris recap body, any Gartner or Forrester report]

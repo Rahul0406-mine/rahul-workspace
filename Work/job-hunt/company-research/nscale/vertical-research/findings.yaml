@@ -1,0 +1,22 @@
+checked: '2026-11-14'
+findings:
+- id: ns-f01
+  finding: Nscale is a real, very large artificial intelligence infrastructure company; funding, the pending initial public offering and the contract book make employer viability plausible, but revenue is tiny against the book (140.6 million dollars in half a year against 103.4 billion contracted)
+  evidence: claimed, multiple outlets
+  sources: 's-05, s-07, s-08'
+- id: ns-f02
+  finding: The GTM function is being built from zero in the middle of a company about to list, so a new revenue systems hire inherits no process, and a reporting layer must be ready for public company scrutiny
+  evidence: inferred from posting plus filing reports
+- id: ns-f03
+  finding: The company has two buyers that make up about 85 percent of contracted value, so the commercial data model the role must build (account, tranche of capacity, sold-forward capacity) is unlike a normal software seat funnel
+  evidence: inferred from posting text ("every tranche of capacity") and s-08
+- id: ns-f04
+  finding: The Anyscale acquisition gives the role a unique asset (Ray community and telemetry data) that the posting names directly, but the deal close and data rights are not confirmed
+  evidence: claimed, s-01 and s-10
+- id: ns-f05
+  finding: The role is open and well paid but asks 4 to 8 years of field experience and states no workplace type; for Rahul this is a stretch research case, not an immediate application
+  evidence: observed posting; judgement inferred
+- id: ns-f06
+  finding: Delivery delay and unfunded contract risk, if true, can affect hiring pace and priority of internal tooling
+  evidence: claimed single lower tier outlet; unresolved
+  sources: s-07

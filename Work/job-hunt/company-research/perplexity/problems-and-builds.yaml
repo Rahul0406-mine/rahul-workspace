@@ -1,0 +1,54 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower
+  a rank or the build (decision 237). All are conditional risks, not proven failures. Builds are hypothetical,
+  on public or synthetic data, and prove nothing about Perplexity's internal systems.
+problems:
+- rank: 1
+  problem: 'Turning huge self-serve and product usage into enterprise pipeline: matching individual users to
+    company accounts, scoring and routing within minutes.'
+  size: 5
+  impact: 5
+  label: observed (posting) and inferred
+  build: 'A hypothetical lead-to-account engine on synthetic signups: waterfall enrichment in Clay, user-to-account
+    match and deduplication, a score with stated reasons, routing rules by segment and capacity, and a speed-to-lead
+    dashboard. One page design plus a small working version.'
+  proposal_status: conditional proposal
+- rank: 2
+  problem: New enterprise sellers and a first marketing automation platform arrive together, so lifecycle stages,
+    handoff service levels and attribution may be inconsistent.
+  size: 4
+  impact: 5
+  label: observed and inferred
+  build: A lifecycle and handoff rules specification with recycle rules and service levels for marketing-qualified
+    and product-qualified leads on the same lifecycle, written as a reviewable document plus a tested routing
+    logic table.
+  proposal_status: conditional proposal
+- rank: 3
+  problem: Rapid product launches (several a day) produce signals the sales team may not see.
+  size: 4
+  impact: 4
+  label: inferred
+  build: 'A launch-to-signal alert prototype: public company-domain visitors or developer sign-ups mapped to
+    accounts, with a pre-call research brief generated from public pages.'
+  proposal_status: conditional proposal
+- rank: 4
+  problem: Enterprise buyers ask about governance and legal exposure (Amazon, publisher cases) and sellers
+    need consistent answers.
+  size: 4
+  impact: 4
+  label: claimed, weak sources
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: An objection and proof sheet sourced from public statements, kept current by a monitor.
+- rank: 5
+  problem: Credit and seat mixed enterprise pricing is hard to forecast and compare.
+  size: 3
+  impact: 4
+  label: observed and claimed
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A rival price and packaging comparison sheet for sellers, from public pages, with explicit gaps.
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

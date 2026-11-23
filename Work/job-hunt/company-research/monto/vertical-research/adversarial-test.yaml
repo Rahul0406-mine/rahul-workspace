@@ -1,0 +1,27 @@
+checked: '2026-11-15T15:50:04'
+status: Two written reasoning rounds; no independent or empirical test
+tests:
+- problem: Agent research errors may misdirect finance outreach
+  round_one:
+    strongest_countercase: Evaluation may already be strong and this is routine expansion.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Replay historical account decisions against adjudicated finance-buyer labels.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Portal-specific proof may not transfer across buyer segments
+  round_one:
+    strongest_countercase: Sales may already segment by portal mix and quantify proof privately.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Compare wins and losses by portal mix and proof shown.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Signal-to-deal attribution may misread channel contribution
+  round_one:
+    strongest_countercase: Existing reporting may already reconcile these events.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Reconcile a sample of opportunity histories to source events.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.

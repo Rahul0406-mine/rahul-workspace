@@ -1,0 +1,16 @@
+checked: "2026-11-19"
+claims:
+- {id: cr-c01, claim: "Crunchr is an Amsterdam people analytics software company", evidence: observed, source: cr-s02, date: "2026-11-19"}
+- {id: cr-c02, claim: "The GTM Engineer role is likely open now", evidence: "observed: apply button present, no closing date", source: cr-s01, date: "2026-11-19"}
+- {id: cr-c03, claim: "The role is in Amsterdam, remote not mentioned", evidence: observed, source: cr-s01, date: "2026-11-19"}
+- {id: cr-c04, claim: "No pay is listed", evidence: observed, source: cr-s01, date: "2026-11-19"}
+- {id: cr-c05, claim: "Round led by Oxx announced 2022-02-01, amount undisclosed", evidence: claimed, source: cr-s03, date: "2022-02-01"}
+- {id: cr-c06, claim: "40 employees in 2022, plan to triple the team and open a US office", evidence: claimed, source: cr-s03, date: "2022-02-01"}
+- {id: cr-c07, claim: "Customers include MetLife, AkzoNobel, Rabobank, Randstad", evidence: claimed, source: cr-s03, date: "2022-02-01"}
+- {id: cr-c08, claim: "Customers quoted today include Dura Vermeer, Booking, Cosun Beet Company, Solvay", evidence: claimed, source: cr-s02, date: "2026-11-19"}
+- {id: cr-c09, claim: "Pricing is not published and there is no free trial", evidence: "observed on site (no price); no free trial is from an aggregator excerpt, inferred", source: "cr-s02, cr-s08", date: "2026-11-19"}
+- {id: cr-c10, claim: "Visier is the most direct rival in comparison pages", evidence: "claimed by aggregators", source: "cr-s06, cr-s08", date: "2026-11-19"}
+- {id: cr-c11, claim: "Crunchr trails larger US players on brand recognition and review volume", evidence: "claimed by one aggregator, weak", source: cr-s08, date: "2026-11-19"}
+- {id: cr-c12, claim: "SOC 2 Type II, ISO 27001, 4.8 out of 5 on G2", evidence: "claimed by company; Gartner shows 4.0 from 10 ratings per excerpt", source: "cr-s02, cr-s06", date: "2026-11-19"}
+- {id: cr-c13, claim: "No integrations are named on the home page", evidence: observed, source: cr-s02, date: "2026-11-19"}
+- {id: cr-c14, claim: "Funding after 2022 is unknown", evidence: "unknown: none found", source: cr-s04, date: "2026-11-19"}

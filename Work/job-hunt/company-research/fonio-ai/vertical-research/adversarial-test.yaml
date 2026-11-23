@@ -1,0 +1,35 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is live
+  attack: The board might list a stale posting
+  result: Board queried live 2026-11-19; isListed true; published 2026-08-18. Form not opened, so a hidden closure is not excluded. A three month old posting may also be a standing pipeline.
+  status: holds, caveat
+- conclusion: The role is onsite Vienna, not remote
+  attack: The board location label says Remote and the job feed said Remote
+  result: Label says Remote but workplace type OnSite, secondary location Vienna, text says based in Vienna and offers relocation. Other roles on the same board are labelled Remote (Forward Deployed Engineer in Vienna and European Union), so the board does use the label for remote roles; this role is probably mislabelled. Not proven.
+  status: holds with conflict; ask the company
+- conclusion: Pay is within accepted band
+  attack: Two ranges conflict
+  result: 65K to 95K (header) and 80K to 100K (text); both above 60K.
+  status: holds
+- conclusion: The company is real and growing fast
+  attack: Numbers are self-reported and inconsistent
+  result: The seed round and 20VC are confirmed by independent outlets; the ARR claim is repeated by The Next Web but flagged unaudited. Customer counts conflict. The posting's 8 week doubling has no second source. Growth is probably real; the exact magnitude is not established.
+  status: holds for existence and direction, unresolved for magnitude
+- conclusion: The role is a rebuild of a failed outbound attempt
+  attack: The founder story may be from 2025 and already fixed; the posting says nothing about past failure
+  result: The link is inferred. The 2,000 domain story has no date; the posting asks for the same skills. Maybe an earlier outsourced setup failed and this is routine hiring.
+  status: plausible, inferred, not proven
+- conclusion: Outbound is a young channel at fonio
+  attack: Sacra may be wrong; the chief executive talks of cold calling and email
+  result: OMR says outbound email and cold calling were tried; Sacra calls outbound a future opportunity. The two disagree on current weight. The posting says own the outbound engine end to end, suggesting it is not yet mature.
+  status: unresolved
+- conclusion: Rahul is blocked by German and hands-on volume
+  attack: Rahul's German level and any mailbox experience are not recorded here
+  result: This is a requirement match, not a fact about Rahul. Needs his input. Nothing here rejects on location.
+  status: needs Rahul
+- conclusion: There is no other company called fonio in this vertical
+  attack: Several companies may share the name
+  result: Domain, careers board and press agree with one company. No separate search for namesakes was run.
+  status: holds for the sources read

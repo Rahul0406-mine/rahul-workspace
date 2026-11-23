@@ -1,0 +1,28 @@
+checked: "2026-11-14"
+claims:
+  - {id: di-c01, claim: "The GTM Engineer role is open now on the company's own board in San Francisco, London and Toronto", evidence: observed, source: s01, date: "2026-11-14"}
+  - {id: di-c02, claim: "San Francisco posting published 2026-10-28, workplace Hybrid, no pay field", evidence: observed, source: s01}
+  - {id: di-c03, claim: "Role asks 1 to 3 plus years; posting record says 3", evidence: observed, source: s01, note: "record rounds to the upper bound"}
+  - {id: di-c04, claim: "The company sells agents for direct spend work to manufacturers and distributors, built on top of existing enterprise resource planning systems", evidence: claimed, source: "s02, s06", speaker: company and press}
+  - {id: di-c05, claim: "Series A was 30 million dollars on 2026-02-12, co-led by Chemistry and Headline, M12 participating", evidence: claimed, source: "s06, s07, s04", note: "three sources, one origin (company announcement)"}
+  - {id: di-c06, claim: "Total raised is about 37 million dollars (seed 7 million plus Series A 30 million)", evidence: claimed, source: "s08, s11"}
+  - {id: di-c07-conflict, claim: "Posting record says 37 million dollars Series A; sources say 30 million dollars Series A, 37 million total", evidence: "conflict, joins di-c05 and di-c06 and the record", source: "s18, s06, s08", resolution: "Record entry treated as wrong; likely mixed total with round"}
+  - {id: di-c08, claim: "Founders: Tim Spencer, Lorenz Pallhuber, Tom Petit; company based in New York", evidence: claimed, source: "s06, s07"}
+  - {id: di-c09, claim: "Customer count is dozens", evidence: claimed, source: s06, speaker: press from company}
+  - {id: di-c10-conflict, claim: "Customer count reported as dozens, 30 plus, and 100 plus production deployments", evidence: "conflict, joins di-c09 and s11 and s12 summaries", resolution: "units differ (customers versus deployments); unresolved"}
+  - {id: di-c11, claim: "Nine customer case studies with claimed results, for example Fabco freed 50 percent of procurement and accounts payable capacity (6 full time equivalents), Lyka over 700 thousand dollars annual savings, AGC Chemicals up to 89 percent savings on sourcing projects Didero led", evidence: claimed, source: s05, speaker: company, interest: seller}
+  - {id: di-c12, claim: "No public pricing page; Sacra states 250 to 5,000 dollars per workflow per month", evidence: "observed absence on home page and blog navigation (two pages); third party claim for the range", source: "s02, s04, s08"}
+  - {id: di-c13, claim: "Implementation takes about two weeks and the home page promises go live in under 3 weeks", evidence: claimed, source: "s02, s08"}
+  - {id: di-c14, claim: "Certified SOC 2 Type II and ISO 27001", evidence: claimed, source: s02}
+  - {id: di-c15, claim: "The Series A money is for product, engineering and go-to-market expansion; company is hiring in enterprise sales, customer success and technical roles", evidence: claimed, source: "s07, s11"}
+  - {id: di-c16, claim: "Acquired Covalent AI in July 2025", evidence: "claimed, blog listing title only", source: s04}
+  - {id: di-c17, claim: "Rivals named by TechCrunch: Levelpath, Zip, Oro Labs (corporate purchasing) and Cavela, Pietra (small company)", evidence: claimed, source: s06, speaker: Tim Spencer, interest: positions rivals as not full process}
+  - {id: di-c18, claim: "Sacra names AI overlays Levelpath, Zip, ORO Labs; direct materials specialists SourceDay, Arkestro, Keelvar; incumbents SAP Ariba, Coupa, Oracle; key question is whether overlays keep a speed advantage before incumbents reach feature parity", evidence: "claimed, third party", source: s08}
+  - {id: di-c19, claim: "No Reddit, G2 or Hacker News discussion of Didero found in two searches", evidence: "observed absence, count 2 searches", source: s13, note: "not found in the sources searched; not proof none exists"}
+  - {id: di-c20, claim: "Blog shows 11 posts from 2026-01-14 to 2026-07-20 and none after in the fetched list", evidence: "observed, titles only; list freshness uncertain", source: s04}
+  - {id: di-c21, claim: "Board lists isRemote true on hybrid San Francisco posting", evidence: "observed, fields conflict in meaning", source: s01}
+  - {id: di-c22, claim: "India eligibility", evidence: unknown, source: "s01 states no visa or country rule", note: "location never rejects the role"}
+  - {id: di-c23, claim: "Tacto sells to production firms, claims 400 plus customers, sales led, no pricing", evidence: claimed, source: s09, interest: seller}
+  - {id: di-c24, claim: "Arkestro claims 18.8 percent average savings, no pricing, book a demo only", evidence: claimed, source: s10, interest: seller}
+  - {id: di-c25, claim: "Levelpath raised 55 million dollars Series B mid 2025 (total 100 million); ORO Labs 100 million dollar Series C March 2026", evidence: "claimed, aggregator snippets, figures conflict across sources for Arkestro", source: s14}
+  - {id: di-c26, claim: "The posting text names Salesforce and HubSpot as bonus tools; Vercel in the record is not in the board text", evidence: observed, source: "s01, s18"}

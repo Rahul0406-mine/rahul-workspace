@@ -1,0 +1,133 @@
+# Rules for drawing in Excalidraw. Single source of truth (decision DEC-169).
+# Merged from eight pulled skill repos, our builder, and Rahul's calls of 2026-10-30.
+# Each rule says where it comes from. "rahul" = a call Rahul made. Source notes: references/<repo>.yaml
+# Builder files live in brain/MACHINE/gtm-map/ (build_repo.py, views.py, structure_test.py, overlap_test.py, make_preview.py, picture-check.yaml).
+# Status words: applied = the builder already does it; to_build = the builder does not do it yet, build it before relying on it.
+
+rahul_calls:
+  - topic: text size floor
+    rule: No text under 16 pixels. Detail that does not fit moves to an extra view or a note, it is not shrunk.
+    status: "to_build   # structure_test.py checks 14 and the existing drawings have 60 to 76 percent of text under 14"
+    source: "rahul   # assumption: \"keep it like that\" read as the 16 default"
+  - topic: where text lives
+    rule: Step representations, flows and mind maps put their text inside blocks. Every other subject (timelines, fact lists, comparisons) uses lines with dots and a few small words above each dot, never a paragraph. Details in drawing-kinds.yaml.
+    status: applied for blocks; dot-and-line form to_build
+    source: rahul
+  - topic: diamonds
+    rule: Keep diamonds as small gate markers (human decision points). Attach no arrows to a diamond.
+    status: applied
+    source: rahul
+  - topic: colors
+    rule: Keep the six lane fill colors. Each color means one lane or stage. Do not add colors outside the lane set, the three branch colors (green continues, amber other path, red problem), blue for notes and grey for tools.
+    status: applied
+    source: rahul
+
+must_do:
+  - id: attach-arrows
+    rule: Every arrow carries startBinding and endBinding with the point on the box edge, and the arrow is listed in each box's boundElements. Then dragging a box in Obsidian keeps arrows attached.
+    status: "applied   # pilot only; the nine placed drawings are not rebuilt yet; drag test decides"
+    risk: Excalidraw re-routes attached arrows when a box moves, so hand-made multi-point routes may be replaced by its own.
+    source: ooiyeefei-ccc, yctimlin-mcp_excalidraw
+  - id: picture-check
+    rule: After every build, render the drawing and look at it. List defects, fix, rebuild, two to four rounds. Numbers alone miss arrows crossing text by sight and unreadable text. Procedure in brain/MACHINE/gtm-map/picture-check.yaml, run in the built-in browser pane, no installs.
+    status: applied
+    source: coleam00-excalidraw-diagram-skill, yctimlin-mcp_excalidraw, robonuggets-excalidraw-skill
+  - id: structure-checks
+    rule: "structure_test.py must pass: no duplicate identifiers, no arrow with fewer than two points or zero length, no zero-size shape, arrow ends within 15 pixels of a box edge, every boundElements entry and containerId points to a real element, no text under the floor."
+    status: "applied   # text floor still 14 in the script; raise to 16"
+    source: fabricioartur-codex-excalidraw-skill, ooiyeefei-ccc
+  - id: overlap-checks
+    rule: overlap_test.py must report zero overlaps between texts, boxes and groups.
+    status: applied
+    source: our builder
+  - id: stable-identifiers
+    rule: Element identifiers are named by stage and role and stay the same between rebuilds, so Rahul's manual moves and block references from other notes survive.
+    status: applied
+    source: yctimlin-mcp_excalidraw, fabricioartur-codex-excalidraw-skill
+  - id: obsidian-format
+    rule: Inside the vault write .excalidraw.md, never a raw .excalidraw. A raw file opens only in compatibility mode and Obsidian Sync skips it.
+    status: applied
+    source: yctimlin-mcp_excalidraw
+  - id: close-before-place
+    rule: Close a drawing in Obsidian before placing a new file over it. Obsidian re-saves an open drawing and overwrites the new file.
+    status: applied
+    source: chat 2026-10-30 eng-skills-lanes (found in use)
+  - id: no-hand-edits
+    rule: Rahul does not hand-edit drawings. Every change goes through the flow file and a rebuild.
+    status: applied
+    source: rahul (2026-10-30)
+
+should_do:
+  - id: two-tests
+    rule: Before shipping, ask two things. With the text removed, does the structure still say the idea (lanes, loops, gates)? Does a viewer learn a concrete fact such as a real file, event or tool name?
+    status: "applied   # a step in the procedure, no code"
+    source: coleam00-excalidraw-diagram-skill
+  - id: layout-fits-subject
+    rule: "Choose the layout from the subject: process as lanes or columns, architecture as layered zones, comparison as panels or a matrix, tree as a category tree. Do not force everything into a row of boxes."
+    status: applied
+    source: fabricioartur-codex-excalidraw-skill, github-awesome-copilot
+  - id: arrow-labels-short
+    rule: Arrow labels at most 12 characters, only where they carry meaning.
+    status: "to_build   # loop labels in build_repo.py run up to 26 characters"
+    source: robonuggets-excalidraw-skill, yctimlin-mcp_excalidraw
+  - id: spread-arrows
+    rule: Several arrows leaving one box edge start at 20, 35, 50, 65 and 80 percent along it.
+    status: "to_build   # check the current offset gives the same spread"
+    source: ooiyeefei-ccc
+  - id: count-limit
+    rule: Past 15 steps in one view, split into a summary view plus detail views. Our five views per repo drawing already do this.
+    status: applied
+    source: github-awesome-copilot
+  - id: only-important-flows
+    rule: Draw the important flows, not every dependency. Arrows between distant zones run along the outside edge, never through another zone.
+    status: applied
+    source: fabricioartur-codex-excalidraw-skill, yctimlin-mcp_excalidraw
+  - id: zone-labels-separate
+    rule: A zone or lane label is separate text at its top corner, never text set on the big rectangle (it lands in the middle and covers the children).
+    status: applied
+    source: ooiyeefei-ccc, robonuggets-excalidraw-skill, yctimlin-mcp_excalidraw
+  - id: line-style-meaning
+    rule: Solid means data or main flow, dashed means loop, secondary or inferred. In repo drawings a solid box border is read, a dashed border is inferred.
+    status: applied
+    source: robonuggets-excalidraw-skill, our grammar
+  - id: sizes
+    rule: Same-role shapes are the same size. At least 40 pixels between shapes, 80 between connected shapes, 50 padding inside a zone. A box fits its text with at least 20 pixels of padding.
+    status: "applied   # verify by the picture check"
+    source: yctimlin-mcp_excalidraw, robonuggets-excalidraw-skill
+  - id: elbow-settings
+    rule: Elbow arrows need roughness 0, roundness null and elbowed true together, or they curve. Loop-back arrows get 40 to 60 pixels of clearance before turning.
+    status: applied
+    source: ooiyeefei-ccc
+  - id: look-settings
+    rule: Solid fill, roughness 0, opacity 100, one font family for the whole drawing.
+    status: "applied   # builder uses font family 2 (FONT in build_map_v2.py); keep it for all drawings"
+    source: coleam00-excalidraw-diagram-skill, yctimlin-mcp_excalidraw
+  - id: build-in-sections
+    rule: Build a big drawing in sections (zones, shapes, arrows, notes) and look after each section.
+    status: "applied   # the builder draws in that order"
+    source: coleam00-excalidraw-diagram-skill, yctimlin-mcp_excalidraw, robonuggets-excalidraw-skill
+  - id: mark-read-or-inferred
+    rule: Every step in a flow file is marked read (seen in code or docs) or inferred (from names or readme). The mark shows in the drawing.
+    status: applied
+    source: our grammar
+
+keep_as_is:
+  - Python generator from a flow file. The source repo coleam00 advises against it, but repeat drawings need it. Hand-written JSON stays an option for a one-off conceptual drawing.
+  - "Rule note on the generator conflict: fabricioartur builds one too, so the sources disagree and we side with building."
+
+source_disagreements_and_how_resolved:
+  - topic: bound text in boxes versus free text first
+    resolved: By drawing kind (Rahul). Blocks hold text for steps, flows and mind maps; dot-and-line form for the rest.
+  - topic: font family 3, 5 or mixed
+    resolved: One family per drawing; confirm which one the builder uses and keep it.
+  - topic: transparent boxes only versus pastel fills
+    resolved: Pastel lane fills (Rahul kept the six lane colors).
+  - topic: diamonds banned versus used
+    resolved: Kept as small gate markers with no arrow attached (Rahul).
+  - topic: text floor 14, 16 or 18
+    resolved: 16 (Rahul).
+
+not_built_yet:
+  - "Raise TEXT_FLOOR in structure_test.py from 14 to 16 and rebuild the nine drawings (parked work: pilot drag test and rebuild)."
+  - Shorten loop labels to 12 characters in build_repo.py.
+  - The dot-and-line drawing form has no builder yet.

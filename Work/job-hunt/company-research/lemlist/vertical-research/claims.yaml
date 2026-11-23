@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+claims:
+- {id: lc-01, statement: 'The posting is live: listed, published 2026-11-09, workplace type Remote, location European Union', source: rs-01, type: observed}
+- {id: lc-02, statement: 'Posting text restricts to Paris HQ or remote in Europe with US hours overlap; whether non Europe candidates are considered is not stated', source: rs-02, type: observed, state: read}
+- {id: lc-03, statement: 'An aggregator lists the role as hybrid Paris, conflicting with the board value Remote European Union', source: rs-10, type: conflict, state: excerpt}
+- {id: lc-04, statement: 'Outbound grew from 11 to 40 percent of monthly signed MRR in a year, run by one GTM engineer (claim by employer, no baseline MRR given)', source: rs-02, type: claimed}
+- {id: lc-05, statement: 'Posting says no money raised; Latka excerpt records a 30M dollar secondary round in 2021 at 150M valuation; so the board funding value 30M is a secondary share sale, not company funding', source: 'rs-02 rs-06', type: claimed and inferred, state: excerpt}
+- {id: lc-06, statement: 'Revenue claims range from 35M to 53M dollars across CEO quote (40M), posting (50M+), Latka (53M, May 2026)', source: 'rs-02 rs-05 rs-06', type: conflict}
+- {id: lc-07, statement: 'Customer counts conflict: posting 40,000+ sales teams, homepage 20,000+, Latka excerpt 20,000 customers', source: 'rs-02 rs-04 rs-06', type: conflict}
+- {id: lc-08, statement: 'Funnel: 200,000+ monthly website visitors, about 7 to 8 percent signup rate, 15,000+ signups a month (ColdIQ summary, company sourced, date of figures not stated)', source: rs-05, type: claimed}
+- {id: lc-09, statement: 'Outbound stack run on lemlist itself with data from People Data Labs, Apollo and own database; intent from LoneScale, Snitcher, G2; tools Mixpanel, Hightouch, Customer.io, HubSpot, n8n', source: rs-05, type: third party}
+- {id: lc-10, statement: 'Pricing: Email 55 per month yearly, Multichannel 87 per user yearly, add-ons 16 to 29; FAQ and table disagree on whether SMS is included; trial 14 days or 30 days on a banner', source: rs-03, type: observed, state: read}
+- {id: lc-11, statement: 'Ratings: G2 4.6 from 1,596 to 2,240+ reviews depending on page and date', source: 'rs-04 rs-07', type: conflict}
+- {id: lc-12, statement: 'Recurring review complaints: credits consumed quickly, add-ons billed on top, support inconsistent, spam placement despite warm-up, steep learning curve, LinkedIn safety controls limited', source: rs-07, type: vendor affiliated third party, state: excerpts only}
+- {id: lc-13, statement: 'Rivals say lemlist deliverability tooling trails Instantly and Smartlead at very high volume', source: rs-08, type: rival claim}
+- {id: lc-14, statement: 'MCP and CLI ship on plans; tool count 40+ on product page versus about 100 in a later lemlist post; setup guide dated 2026-03-12', source: rs-09, type: conflict}
+- {id: lc-15, statement: 'Board holds 18 jobs on 2026-11-14 including Senior Revenue Operations Manager (2026-11-13), BDR intern, AI Growth Manager Ads, Creator in Residence (USA), Product Manager billing and monetisation, plus six tech and Taplio and TweetHunter roles', source: rs-01, type: observed}
+- {id: lc-16, statement: 'Second GTM engineer role exists inside the company (Hugo, sales-led and BDR) so the team is two people and a duo', source: rs-02, type: claimed}

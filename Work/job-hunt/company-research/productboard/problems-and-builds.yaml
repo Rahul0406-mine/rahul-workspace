@@ -1,0 +1,45 @@
+checked: '2026-11-14'
+ranking_rule: Ranked by size and impact on the company only (decision 237). Difficulty and Rahul's experience never lower a problem or its build. All are conditional risks, not proven failures. Scores run 1 to 5.
+problems:
+- rank: 1
+  problem: The core category is being reshaped by AI, and the company bet its structure on Spark while proof of adoption is thin (beta features, no customer counts) and larger vendors announce rival agents.
+  size: 5
+  impact: 5
+  label: claimed and inferred
+  basis: pb-f01, pb-f07, pb-g01, pb-g05
+  proposed_build: Spark adoption signal system. Join workspace usage and credit consumption to the customer relationship management records, score accounts by Spark activation, route activated and stalled accounts to the AI customer success engineer and sellers with a reason, report weekly adoption by segment.
+- rank: 2
+  problem: A go to market team cut by more than a third must still serve marketing, sales and post-sales, so manual campaign and list work does not scale.
+  size: 4
+  impact: 5
+  label: claimed and inferred
+  basis: pb-f02, pb-f05
+  proposed_build: "Agent assisted campaign and lead operations: list upload checks, segmentation, email build and test queue with human approval, evaluation checks on agent output, run log."
+- rank: 3
+  problem: Credits are a new metered axis and reviewers already complain about surprise cost; expansion and overage are not visible in sales systems if usage is not connected.
+  size: 4
+  impact: 4
+  label: inferred
+  basis: pb-f06, pb-g03
+  proposed_build: Credit usage alerts that open expansion or renewal tasks before the limit is hit, with plain customer facing wording drafted for approval.
+- rank: 4
+  problem: Data hygiene across Salesforce, Marketo, HubSpot, Gong and Clay gives agents poor inputs; the posting says clean model inputs are a core duty.
+  size: 4
+  impact: 4
+  label: observed in posting, inferred impact
+  basis: pb-f05
+  proposed_build: Single account and contact record rules, duplicate and stale field checks, a nightly data quality report.
+- rank: 5
+  problem: Business plan limits push growing customers toward a sales led Enterprise path with no visible self serve upgrade signal.
+  size: 3
+  impact: 4
+  label: observed limits, inferred impact
+  basis: pb-g04
+  proposed_build: Upgrade signal routing when integration caps, missing governance features or contributor limits are hit.
+- rank: 6
+  problem: Customers and staff may lose trust after the layoff and review sites show complaints about reporting and cost.
+  size: 3
+  impact: 3
+  label: claimed, weak
+  basis: pb-g06, pb-g02
+  proposed_build: Customer sentiment and risk feed from support and call transcripts into account health, drafted outreach for success managers to send.

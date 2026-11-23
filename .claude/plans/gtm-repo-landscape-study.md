@@ -2,11 +2,11 @@
 
 ## Context
 
-Rahul is studying every cloned repo under `Second Brain/repos/` to build a personal foundation in GTM engineering before running Automations Pal's own B2B outbound campaign (Objective #1 for 2026). Three repos were already deep-studied in prior turns this session (Eric's `coldoutboundskills`, Prospeda's `gtm-skills`, `swan-gtm/gtm-skills`). This turn, Rahul asked for the same depth on the remaining repos, plus two explicit rankings and a full cross-repo synthesis — and told me not to execute the deliverable until we've agreed on the approach.
+Rahul is studying every cloned repo under `brain/repos/` to build a personal foundation in GTM engineering before running Automations Pal's own B2B outbound campaign (Objective #1 for 2026). Three repos were already deep-studied in prior turns this session (Eric's `coldoutboundskills`, Prospeda's `gtm-skills`, `swan-gtm/gtm-skills`). This turn, Rahul asked for the same depth on the remaining repos, plus two explicit rankings and a full cross-repo synthesis — and told me not to execute the deliverable until we've agreed on the approach.
 
 Rahul's evaluation lens is explicit and specific: he defines B2B GTM prospecting as a three-step chain — **DATA** (sourcing) → **PERSONALIZATION** (real research on the industry/company/individual) → **COPYWRITING** (an email specific to that one person, not their niche/industry/company). Every repo gets judged primarily against that chain. General marketing content (blog, newsletter, SEO, ads) is explicitly secondary — still worth ranking, just not the priority.
 
-To scope this properly I read `Second Brain/repos/README.md` (Rahul's own prior curation index, 14 "Use/Learn" repos with his own shallow verdicts, explicitly marked "not yet analyzed further") and ran 3 parallel Explore agents that read every substantive file (not just READMEs) in the 11 remaining repos. All 14 indexed repos are now covered at deep-read level. Two of Rahul's own prior verdicts turned out to be wrong or incomplete once actually read in full (`swan-gtm/gtm-skills` was dismissed as "no concrete scoring model visible in README" — it actually has the most rigorous judgment-density of any repo in this set; `getaero-io/gtm-eng-skills` and `deepline-gtm-agent` turned out to contain the single most rigorous data-integrity/quantification content found anywhere in the study).
+To scope this properly I read `brain/repos/README.md` (Rahul's own prior curation index, 14 "Use/Learn" repos with his own shallow verdicts, explicitly marked "not yet analyzed further") and ran 3 parallel Explore agents that read every substantive file (not just READMEs) in the 11 remaining repos. All 14 indexed repos are now covered at deep-read level. Two of Rahul's own prior verdicts turned out to be wrong or incomplete once actually read in full (`swan-gtm/gtm-skills` was dismissed as "no concrete scoring model visible in README" — it actually has the most rigorous judgment-density of any repo in this set; `getaero-io/gtm-eng-skills` and `deepline-gtm-agent` turned out to contain the single most rigorous data-integrity/quantification content found anywhere in the study).
 
 ## What execution will produce
 
@@ -37,16 +37,16 @@ Not a repeat of the individual overviews — this section explicitly cross-refer
 
 Answered in the chat response (not deferred), covering: whether the repo set is sufficient to begin a campaign conceptually, what's right about the study approach so far, what's missing or should change, and how the tool-stack/data-access gap he named relates to what was actually found (specifically: `gtm-signal-scoring`'s codebase is the closest thing to a real architecture reference he asked for, even though he can't run it).
 
-### 5. Persist synthesis to the wiki (per `Second Brain/wiki/CLAUDE.md`'s own ingest workflow)
+### 5. Persist synthesis to the wiki (per `brain/wiki/CLAUDE.md`'s own ingest workflow)
 
-- Write **one consolidated page**: `Second Brain/wiki/concepts/gtm-repo-landscape.md` — covers all 14 repos, both ranking tables, and the gap-filling synthesis. One page, not 14 fragments, since this is a single evaluation event, not 14 independent extractions.
-- Update `Second Brain/wiki/index.md` with the new page.
-- Append one line to `Second Brain/wiki/log.md` per the append-only convention.
-- **Will NOT touch `Second Brain/repos/README.md`** — that file lives inside the protected `repos/` tree Rahul explicitly ruled off-limits to edits two turns ago. The wiki page will note where it refines or corrects that file's verdicts (e.g. `swan-gtm`), but the index itself stays untouched. Flagged as an open question below in case Rahul wants it refreshed too.
+- Write **one consolidated page**: `brain/wiki/concepts/gtm-repo-landscape.md` — covers all 14 repos, both ranking tables, and the gap-filling synthesis. One page, not 14 fragments, since this is a single evaluation event, not 14 independent extractions.
+- Update `brain/wiki/index.md` with the new page.
+- Append one line to `brain/wiki/log.md` per the append-only convention.
+- **Will NOT touch `brain/repos/README.md`** — that file lives inside the protected `repos/` tree Rahul explicitly ruled off-limits to edits two turns ago. The wiki page will note where it refines or corrects that file's verdicts (e.g. `swan-gtm`), but the index itself stays untouched. Flagged as an open question below in case Rahul wants it refreshed too.
 
 ## Open question for Rahul (not blocking, will proceed with the default if no response)
 
-`Second Brain/repos/README.md`'s verdict column is now stale in at least two places (swan-gtm undersold, getaero-io's real depth undersold). Default plan: leave it untouched, let the new wiki page be the corrected source of truth. If Rahul would rather the index itself get refreshed, that's a one-line ask for next time — not doing it unprompted since it sits inside the protected repos/ tree.
+`brain/repos/README.md`'s verdict column is now stale in at least two places (swan-gtm undersold, getaero-io's real depth undersold). Default plan: leave it untouched, let the new wiki page be the corrected source of truth. If Rahul would rather the index itself get refreshed, that's a one-line ask for next time — not doing it unprompted since it sits inside the protected repos/ tree.
 
 ## Verification
 

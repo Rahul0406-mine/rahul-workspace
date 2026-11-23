@@ -1,0 +1,46 @@
+checked: '2026-11-14'
+note: Two layers. Layer one, rivals for the role's product (restaurant point of sale) come only from one market report excerpt (s-06) and were not opened. Layer two, other buyers of vertical software companies are from general knowledge and not searched; they are labelled unverified. Product of the unnamed unit is unknown, so this list is provisional.
+competitors:
+- name: Toast
+  layer: restaurant point of sale
+  offer: restaurant point of sale and payments
+  retrieval: snippet only, name in report vendor list
+- name: Square
+  layer: restaurant point of sale
+  retrieval: snippet only
+- name: Clover
+  layer: restaurant point of sale
+  retrieval: snippet only
+- name: Revel Systems
+  layer: restaurant point of sale
+  retrieval: snippet only
+- name: TouchBistro
+  layer: restaurant point of sale
+  retrieval: snippet only
+- name: NCR Aloha
+  layer: restaurant point of sale
+  retrieval: snippet only
+- name: Oracle Hospitality
+  layer: restaurant and hotel software
+  retrieval: snippet only
+- name: PAR (Brink POS)
+  layer: restaurant point of sale
+  retrieval: snippet only
+- name: Shift4
+  layer: payments and point of sale
+  retrieval: snippet only
+- name: Heartland
+  layer: payments and point of sale
+  retrieval: snippet only
+- name: Action Systems Restaurant Manager
+  layer: restaurant point of sale
+  retrieval: snippet only (LinkedIn description)
+- name: Constellation Software and its operating groups
+  layer: acquirer of vertical software, same model
+  retrieval: unverified, not searched
+- name: Valsoft sibling operating groups (Manos Software Group, Edelweiss Software Group and others on the same Workable board)
+  layer: same parent
+  retrieval: observed on board listing, not read in detail
+- name: Doing nothing or hiring SDRs with spreadsheets
+  layer: manual alternative
+  retrieval: inferred

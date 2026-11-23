@@ -28,7 +28,7 @@ The output to check (in the chat, or a file or folder path). If it was pasted wi
 3. Grade the fired checks in bundles of three, at most three subagents running at once, each on Sonnet (Step C). The orchestrator does not grade.
 4. Collect the results and set the verdict (Step D).
 5. Render the verdict title + scorecard table, in the locked format (Step E). Do not rewrite the output.
-6. Append the run to `Work/posts/de-slop-log.md` (Step F).
+6. Append the run to `Work/content-creation/de-slop-log.md` (Step F).
 
 ## Step A. Classify
 
@@ -139,7 +139,7 @@ Rules for the render:
 
 ## Step F. Log the run
 
-Append one entry to `Work/posts/de-slop-log.md` (create it if missing): date, person (from the active profile), what the output was, the verdict, and each finding (check, source, severity). One line of context plus the findings. Do not paste the whole output.
+Append one entry to `Work/content-creation/de-slop-log.md` (create it if missing): date, person (from the active profile), what the output was, the verdict, and each finding (check, source, severity). One line of context plus the findings. Do not paste the whole output.
 
 ## Hard rules
 

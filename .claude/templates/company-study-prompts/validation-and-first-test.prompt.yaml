@@ -1,0 +1,50 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: validation-and-first-test
+miro_pages: 3, 69
+source:
+  kind: adapted
+  notion_prompts:
+  - Selecting the Right Customer Discovery Method for Your Validation Goal
+  - Steps to Develop and Test Your Minimum Viable Idea
+  - Testing Positioning and Messaging
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- research_output
+- open_questions
+- competitors
+- funnel_observations
+- frame_research_output
+research_prompt:
+  role: Research planner choosing how to check the riskiest assumptions about [company] without contacting anyone.
+  goal: 'List the public and desk based ways to validate each risky assumption about [company]: what to read, count
+    or compare, and what each method can and cannot prove.'
+  inputs:
+  - company
+  - research_output
+  - open_questions
+  - competitors
+  - funnel_observations
+  rules:
+  - 'Only methods that need no contact with a real person: reading more pages, counting posts or roles over time,
+    comparing archived pages, reading customer reviews, checking public repositories.'
+  - Say what each method cannot prove.
+  - Every method names the assumption it tests.
+  output_format: 'A table: assumption, method, source to read, what it can prove, what it cannot prove.'
+analysis_prompt:
+  role: Analyst designing the first test for the study.
+  goal: 'From the assumption map and the methods, choose the first test: a hypothesis, a pass, a fail, and what
+    a pass does not prove.'
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - open_questions
+  rules:
+  - One test only; pick the one that unblocks most of the study.
+  - The hypothesis is stated so it can fail; pass and fail are observable and written before running.
+  - State what a pass still does not prove, and what the next test would be, labelled proposed.
+  - Nothing in the test contacts a real person or posts anything.
+  output_format: Hypothesis, method, pass, fail, what a pass does not prove, cost in time, and the next test labelled
+    proposed.

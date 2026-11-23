@@ -1,0 +1,69 @@
+checked: '2026-11-14'
+sources:
+- id: s-01
+  url: https://omnissa.wd501.myworkdayjobs.com/wday/cxs/omnissa/Omnissa_External_Career_Site/job/Remote---Georgia/Founding-GTM-Engineer_R-102402-1
+  read: full response saved raw/workday-cxs-job.json
+  type: primary, employer hiring board
+- id: s-02
+  url: https://omnissa.wd501.myworkdayjobs.com/wday/cxs/omnissa/Omnissa_External_Career_Site/jobs
+  read: three result pages saved (search GTM, all pages one and two); total 123 open requisitions
+  type: primary, employer hiring board
+- id: s-03
+  url: https://omnissa.wd501.myworkdayjobs.com/wday/cxs/omnissa/Omnissa_External_Career_Site/job/Mountain-View-California-Office/Vice-President-of-Revenue-Operations-and-Strategy_R-102375-2
+  read: full response, description read to the work list
+  type: primary, employer hiring board
+- id: s-04
+  url: https://www.omnissa.com/about-us/
+  read: page via fetch tool summary with quoted lines
+  type: company
+- id: s-05
+  url: https://omnissa.com/official-launch-pr
+  read: page via fetch tool summary with quoted lines
+  type: company issued press release, 2024-07-01
+- id: s-06
+  url: https://itbrief.co.uk/story/omnissa-appoints-amit-singh-as-chief-executive-officer
+  read: page via fetch tool summary, published 2026-09-28; reproduces the company release
+  type: trade press carrying a company release
+- id: s-07
+  url: https://www.techtarget.com/enterprise-software/opinion/Omnissa-One-2026-What-stood-out-for-the-agentic-end-user-era
+  read: page via fetch tool summary
+  type: independent analyst opinion
+- id: s-08
+  url: https://www.theregister.com/2024/08/28/gartner_omnissa_vmware_euc_strategy/
+  read: page via fetch tool summary
+  type: trade press quoting Gartner, August 2024 (more than two years old)
+- id: s-09
+  url: https://www.omnissa.com/careers/
+  read: page via fetch tool summary
+  type: company
+- id: s-10
+  url: https://www.omnissa.com/insights/blog/
+  read: front page via fetch tool summary, nine dated posts 2026-10-26 to 2026-11-13
+  type: company
+- id: s-11
+  url: https://www.schneider.im/omnissa-horizon-price-adjustments-new-omnissa-licenses/
+  read: search excerpt only
+  type: reseller, interested
+- id: s-12
+  url: https://www.peerspot.com/products/comparisons/microsoft-intune_vs_vmware-workspace-one
+  read: search excerpts only, several PeerSpot pages
+  type: review site mindshare, weak
+- id: s-13
+  url: https://www.sangfor.com/blog/cloud-and-infrastructure/sangfor-adesk-vdi-vs-vmware-omnissa-horizon
+  read: search excerpt only
+  type: competitor marketing, interested
+- id: s-14
+  url: https://www.omnissa.com/insights/blog/named-leader-in-four-idc-marketscape-assessments-for-uem/
+  read: search excerpt only
+  type: company claim
+- id: s-15
+  url: https://vmblog.com/news/omnissa-appoints-amit-singh-as-ceo/
+  read: not reached, HTTP 403
+  type: trade press
+not_reached:
+- LinkedIn (company page, executive and employee posts, employee counts)
+- X accounts
+- Reddit, G2, Glassdoor, TrustRadius full pages
+- Omnissa customer stories page
+- Horizon market share versus Citrix and Azure Virtual Desktop (no independent data found)
+- Apply form fields (account and script needed)

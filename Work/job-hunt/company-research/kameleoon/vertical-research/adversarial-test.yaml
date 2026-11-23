@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Top three ranked problems; round one strongest case against, round two a different route. Evidence is thin; company is private and few pages were read.'
+tests:
+- problem: '1. North America pipeline may be too thin for a Paris headquartered company, so one junior hire carries the whole build'
+  round1: 'Against: the company has Toronto staff in customer success, technical account management and marketing, so a team exists; one junior hire may be a supplement.'
+  round2: 'Route: other listings. Those titles show support and marketing roles but not a sales development team; the posting says the hire builds outbound and nurture from two sources. No evidence either way on sales headcount.'
+  result: survives narrowed to a conditional mechanism; inferred
+- problem: '2. Prompt-based experimentation and agent features may be hard to prove to marketers who do not trust AI testing'
+  round1: 'Against: Samsung story, over 1,000 claimed experiences and a free trial exist, which is the usual proof.'
+  round2: 'Route: homepage claims only. No outcome numbers or independent results seen; the agency study is claimed. Not tested.'
+  result: weakened; evidence mostly company claims
+- problem: '3. Rival comparison pages written by Statsig, Amplitude and others shape how buyers see Kameleoon'
+  round1: 'Against: comparison pages are normal across software and may not reach the actual enterprise buying committee.'
+  round2: 'Route: search results. Competitors own most of the first page for Kameleoon alternatives. Impact on enterprise deals unknown.'
+  result: survives as a size inference only; impact unknown

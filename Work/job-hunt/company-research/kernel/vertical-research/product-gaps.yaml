@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+note: Gaps come from public pages and the posting. Each is a hypothesis to test, not a proven company failure.
+gaps:
+- {id: kn-g01, gap: 'Accuracy claims (14 to 90 percent, 4 times, guaranteed) have no published method, benchmark or independent test; buyers compare against ZoomInfo and Dun and Bradstreet on coverage and trust.', label: observed}
+- {id: kn-g02, gap: 'No public pricing; every route goes to a demo. Self serve and a free entity lookup are absent, which slows search driven and agent driven discovery.', label: observed}
+- {id: kn-g03, gap: 'The registry for agents vision has no public interface description found (no application programming interface page or developer docs were read, docs.kernel.ai not opened).', label: observed gap in reading, inferred}
+- {id: kn-g04, gap: 'Customer proof is self reported with named logos and large rep counts, but results are given as account counts, not revenue or meeting outcomes.', label: observed}
+- {id: kn-g05, gap: 'Revenue operations is being staffed from near zero (GTM Engineer, Revenue Operations Lead, forecasting, incentive plans, routing rules all new) while sales headcount grows.', label: inferred from posting and board}
+- {id: kn-g06, gap: 'Name clash: another well funded Kernel owns the browser infrastructure story and much of the search results for the name; a Kernel brand search for agents returns the other company.', label: observed in search results}
+- {id: kn-g07, gap: 'Public coverage of the company is thin: no blog, a knowledge hub, a podcast and a series A page; no independent review sites read.', label: observed}

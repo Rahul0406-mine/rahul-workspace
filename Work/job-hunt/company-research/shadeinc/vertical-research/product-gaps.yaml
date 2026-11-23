@@ -1,0 +1,43 @@
+checked: '2026-11-14'
+note: No customer complaint about Shade was found (no independent reviews reached), so every entry below comes from rival-versus-vendor claims or Shade's own comparison. None is independent customer evidence. Current feature verification was done only against Shade's docs index and pricing page.
+gaps:
+  - id: sh-g01
+    gap: Shade's comparison page lists no bring-your-own storage for Shade, while a search summary of the founder interview says buckets from Wasabi, AWS or Google can be used.
+    affected_actor: enterprise storage buyer
+    workflow_step: storage procurement
+    claims: sh-c22
+    speaker_interest: vendor (Shade) in one source, secondary repost in the other
+    evidence_strength: weak, conflicting
+    competing_explanation: The comparison page may be older than the feature, or the feature is enterprise only.
+    current_verification: academy mentions an S3 interface in the developers guide list (sh-c15) but does not settle bring-your-own bucket support
+    next_test: read the academy page on storage options
+  - id: sh-g02
+    gap: Shade has no editing software panel other than Premiere Pro per its own comparison page; other editors work through the mounted drive.
+    affected_actor: editors using other editing software
+    workflow_step: review comments inside the editor
+    claims: sh-c06
+    speaker_interest: vendor
+    evidence_strength: weak
+    competing_explanation: Drive access may be enough for most editors.
+    current_verification: not checked against the docs or changelog
+    next_test: read the academy list of integrations
+  - id: sh-g03
+    gap: The pricing page shows no limits or units for artificial intelligence indexing and transcription. TechCrunch says unlimited drives and unlimited indexing. The home page text itself carries two versions of the transcription line (one says credit based transcription, one says transcription included), so the unit is unclear.
+    affected_actor: finance buyer comparing cost
+    workflow_step: budget approval
+    claims: sh-c07, sh-c08
+    speaker_interest: vendor and press
+    evidence_strength: weak
+    competing_explanation: Unlimited indexing may be a genuine feature with fair use limits not shown.
+    current_verification: pricing page read 2026-11-14 shows no quota
+    next_test: ask in a demo what limits apply
+  - id: sh-g04
+    gap: The Growth plan cap of 15 seats and 150 guests forces mid sized teams into a sales conversation.
+    affected_actor: teams of 16 or more
+    workflow_step: upgrade from self-serve to enterprise
+    claims: sh-c07, sh-c16
+    speaker_interest: vendor page (observed)
+    evidence_strength: observed cap; whether it blocks sales is inferred
+    competing_explanation: The cap may be a deliberate way to route larger accounts to sales.
+    current_verification: observed on pricing page
+    next_test: none public; requires company funnel data

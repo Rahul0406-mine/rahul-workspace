@@ -1,0 +1,98 @@
+checked: '2026-11-14'
+tools: Free web search and free page reader only. No paid tool spend. Page reader returns a model summary of the page, so quotes are from that summary unless noted.
+sources:
+  - id: s-01
+    url: https://api.ashbyhq.com/posting-api/job-board/parameter?includeCompensation=true
+    what: Ashby job board, full text of the GTM Engineer posting and six other roles
+    state: opened and read (json saved in raw/)
+  - id: s-02
+    url: https://jobs.ashbyhq.com/parameter/2a8315d6-4ec3-4868-ac1c-a3c72c6c9caa
+    what: Rendered apply page
+    state: partial, title only (JavaScript page); form not seen
+  - id: s-03
+    url: https://www.ycombinator.com/companies/parameter
+    what: Y Combinator company profile
+    state: opened and read
+  - id: s-04
+    url: https://www.ycombinator.com/launches/POq-parameter-ai-that-hacks-before-attackers-do
+    what: Y Combinator launch post
+    state: opened and read; date shown only as "9 months ago"
+  - id: s-05
+    url: https://parameter.ai
+    what: Company homepage
+    state: opened and read
+  - id: s-06
+    url: https://parameter.ai/about
+    what: About and team
+    state: opened and read, undated
+  - id: s-07
+    url: https://parameter.ai/pentesting
+    what: Product and plan shapes
+    state: opened and read
+  - id: s-08
+    url: https://www.parameter.ai/blog
+    what: Blog index, 20 posts
+    state: opened and read (index); raw html saved
+  - id: s-09
+    url: https://www.parameter.ai/blog/what-ai-pentests-find
+    what: Research post by Huzaifa Ahmad, 2026-08-06
+    state: opened and read
+  - id: s-10
+    url: https://www.parameter.ai/blog/we-are-now-parameter
+    what: Rename post, 2026-07-30
+    state: opened and read
+  - id: s-11
+    url: https://www.parameter.ai/labs
+    what: Labs index, four October 2026 entries
+    state: index read; entries not opened
+  - id: s-12
+    url: https://www.parameter.ai/alternative/xbow
+    what: Parameter comparison page about XBOW
+    state: opened and read; interested source
+  - id: s-13
+    url: https://parameter.ai/compare
+    what: Compare index
+    state: not reachable (404); comparison pages found in sitemap under /alternative
+  - id: s-14
+    url: https://parameter.security
+    what: Guess at a domain
+    state: not reachable (no such host); discarded
+  - id: s-15
+    query: Parameter AI penetration testing agents YC seed funding
+    state: search results read as snippets
+    gave: YC page, directories, Anytool Inc entity, rival seed rounds
+  - id: s-16
+    query: "Parameter parameter.ai pentesting Hex Security raises seed OR funding OR investors"
+    state: snippets only
+    gave: Preqin, vcbacked, neuronfeed funding snippets that conflict
+  - id: s-17
+    query: AI pentesting startups competitors XBOW RunSybil Horizon3 Tenzai MindFort pricing comparison 2026
+    state: snippets only
+    gave: rival funding and pricing from rival blogs and directories
+  - id: s-18
+    query: AI pentesting startups compared 2026 Tenzai Terra Security MindFort Hadrian Pentera Horizon3 funding stage
+    state: snippets only
+    gave: Tenzai, Terra, Hadrian, MindFort rounds from secondary press
+  - id: s-19
+    query: Hex Security OR Parameter Huzaifa Ahmad Ahmad Khan pentesting YC W26 hacker news OR linkedin OR x.com
+    state: snippets only
+    gave: rename, W26 batch, fastest growing Y Combinator security team claim (+220 percent over six months, one dataset)
+  - id: s-20
+    query: Parameter.ai pentesting review OR reddit OR hacker news parameter.ai
+    state: snippets only
+    gave: no independent reviews, no community threads about Parameter found in two searches
+  - id: s-21
+    url: https://www.employbl.com/companies/hex-security
+    what: Company profile with funding
+    state: not reachable (429)
+  - id: s-22
+    url: https://www.parameter.ai/blog/hex-security-is-now-parameter
+    what: Guessed post address
+    state: 404; correct address found in blog html (s-10)
+not_reached:
+  - Founder and company X and LinkedIn feeds
+  - Launch video (YouTube)
+  - G2, Trustpilot, Reddit, Hacker News content about Parameter (none surfaced by two searches)
+  - Individual Labs entries, solution briefs, the sample pentest report
+  - Application form and applicant count
+  - Primary source for funding

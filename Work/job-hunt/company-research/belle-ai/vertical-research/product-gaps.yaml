@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+note: Gaps are inferred from public pages only; no product was used.
+gaps:
+- id: bl-g01
+  gap: No public pricing or self-serve path for clinics; every buyer must email
+  evidence: inferred, absence on home page
+  source: bs-02
+- id: bl-g02
+  gap: Customer proof is a logo list with no named outcome or case study on the home page
+  evidence: observed
+  source: bs-02
+- id: bl-g03
+  gap: Two flagship lesion products are marked coming soon or in development
+  evidence: observed
+  source: bs-02
+- id: bl-g04
+  gap: Disclaimer says not for diagnosis, which limits the claim a salesperson can make against regulated
+    rivals
+  evidence: observed
+  source: bs-02
+- id: bl-g05
+  gap: No careers page, so recruiting depends on LinkedIn and email
+  evidence: observed
+  source: bs-01

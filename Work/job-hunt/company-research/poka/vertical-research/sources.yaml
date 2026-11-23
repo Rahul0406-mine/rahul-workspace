@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+note: 'Free WebFetch and WebSearch only; no Tavily. read = page opened by the page reader; excerpt = search result summary only; blocked = not reachable. NOT reached: G2 review pages (HTTP 403, only search summaries), Capterra review tab, Reddit (no results), Hacker News, LinkedIn and X feeds, YouTube, Poka pricing page, Poka blog post bodies, Poka customer story pages, the IFS acquisition press release body, the funding source for the 42 million dollar figure, employee review sites, Poka AI Studio page bodies. Queries run: IFS acquisition; G2 reviews and alternatives; AI Studio and Industrial AI launch; complaints and pricing.'
+sources:
+- {id: pks-01, url: 'https://boards-api.greenhouse.io/v1/boards/poka/jobs', what: Greenhouse job board feed (3 jobs), state: read}
+- {id: pks-02, url: 'https://poka.io', what: homepage, state: read}
+- {id: pks-03, url: 'https://job-boards.greenhouse.io/poka/jobs/6242198004', what: posting and application form, state: read}
+- {id: pks-04, url: 'https://www.ifs.com/news/corporate/ifs-acquires-poka', what: IFS acquisition news (2023-06-20); also erp.today, Verdantix blog; state: excerpt}
+- {id: pks-05, url: 'https://sdtimes.com/ai-agents/poka-launches-no-code-ai-studio-builder-to-bring-industrial-ai-agents-to-factory-floors/', what: AI Studio launch coverage; also automation.com and manufacturing-today.com, state: excerpt}
+- {id: pks-06, url: 'https://www.poka.io/en/industrial-ai/', what: Poka industrial AI and AI Studio pages, state: excerpt}
+- {id: pks-07, url: 'https://www.g2.com/compare/augmentir-vs-tulip-interfaces-tulip-vs-poka-io', what: G2 comparison pages and Poka reviews page (403 on direct fetch), state: excerpt}
+- {id: pks-08, url: 'https://www.capterra.com/p/159654/Poka/', what: Capterra listing, state: excerpt}
+- {id: pks-09, url: 'https://www.rfp.wiki/specialty-industries/manufacturing/poka-connected-worker/limble', what: third party comparison, quote based pricing and rollout cost, state: excerpt}
+- {id: pks-10, url: 'https://www.verdantix.com/vantage/blog/ifs-expertly-blends-innovation-and-practicality-to-unleash-agentic-ai-for-industrial-sectors', what: IFS agentic AI strategy including forward deployed engineer group Nexus Black, state: excerpt}
+- {id: pks-11, url: 'Work/job-hunt/job-postings/current-postings.jsonl', what: retained posting record (company_key poka), state: read}

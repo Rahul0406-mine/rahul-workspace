@@ -1,0 +1,6 @@
+purpose: Raw material saved for checking sources. Not for reading as a conclusion.
+files:
+  ashby-board.json: Ashby public job board response for the sainapse board, fetched 2026-11-19, six listed roles
+  gtm-engineer-posting-api.json: the one GTM Engineer record taken out of that response
+not_saved: homepage, about, pricing, compare, customer story and sitemap pages were read through the page reader on 2026-11-19 and summarised in company.yaml and sources.yaml; page text was not saved as files
+note: em dashes in the saved board data were replaced by a spaced hyphen to follow the workspace style rule; no other change

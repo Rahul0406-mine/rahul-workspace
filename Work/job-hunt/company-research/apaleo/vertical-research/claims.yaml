@@ -1,0 +1,46 @@
+checked: '2026-11-14'
+claims:
+- id: ap-c01
+  claim: The GTM Engineer, marketing role is open now
+  evidence: observed, listed on Greenhouse board interface and live apply page 2026-11-14; first published 2026-11-03
+  source: s-01
+- id: ap-c02
+  claim: Remote is "no" and the role is hybrid only
+  evidence: partly supported; board location is Munich only, but the posting text says work from home, office or hybrid. Not a clean "no"
+  source: s-01
+- id: ap-c03
+  claim: Series B of 31 million dollars in 2024
+  evidence: wrong as written. The 2024 round was 20 million euros (about 21.1 million dollars), labelled Series B only by data sites; 31.24 million dollars is a total across all rounds
+  source: s-06, s-08
+- id: ap-c04
+  claim: 124 employees
+  evidence: unverified; third party range 49 to 115, none company stated
+  source: s-12
+- id: ap-c05
+  claim: Headquarters is Munich, Germany
+  evidence: observed in company release dateline and posting
+  source: s-06, s-01
+- id: ap-c06
+  claim: Over 2,200 properties in more than 30 countries
+  evidence: claimed, company boilerplate 2026-10-28; review site says 24 countries
+  source: s-09, s-11
+- id: ap-c07
+  claim: Model Context Protocol server usage grew 70 percent between July and September 2026
+  evidence: claimed, company release; no absolute base
+  source: s-09
+- id: ap-c08
+  claim: Pricing starts at 8 euros per room per month, at least 400 euros a month
+  evidence: observed on pricing page; relation between the two figures not explained
+  source: s-03
+- id: ap-c09
+  claim: Mews raised 300 million dollars at a 2.5 billion dollar valuation in January 2026
+  evidence: excerpt from search summary, not opened
+  source: s-13
+- id: ap-c10
+  claim: India based candidates are eligible
+  evidence: unknown, no source
+  source: none
+- id: ap-c11
+  claim: Pay for the role
+  evidence: unknown, not posted
+  source: s-01

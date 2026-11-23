@@ -1,0 +1,28 @@
+checked: '2026-11-14'
+note: Gaps come from public pages and analyst excerpts. Each is a hypothesis with a competing explanation and a next test, not a proven failure. A requested improvement does not prove a capability is absent.
+gaps:
+- id: om-g01
+  gap: No visible go to market engineering function, so account sourcing, scoring, routing and renewal signals are likely done by hand or inside separate tools across regions.
+  evidence: claimed, posting ("first GTM Engineer", "build the signal, enrichment and routing systems behind every stage of the funnel")
+  competing_explanation: sales operations and marketing operations teams already run these processes and the role is to coordinate and scale them
+  next_test: read the vice president revenue operations posting rest and ask in an interview what exists today
+- id: om-g02
+  gap: Four product lines plus new agent products, with Elara pricing and packaging unknown, make cross sell and expansion targeting hard to define across 26,000 customers.
+  evidence: observed (analyst on Elara pricing), observed (products)
+  competing_explanation: beta products are not yet sold; pricing will be set at general availability
+  next_test: watch general availability pricing announcement and the Elara waitlist conversion
+- id: om-g03
+  gap: The public blog front page shows no customer stories (nine posts, mix of product, event and partner pieces).
+  evidence: observed, front page only
+  competing_explanation: stories may live on a separate customers page not opened
+  next_test: open omnissa.com customers page
+- id: om-g04
+  gap: The Gartner analysis (August 2024) said roadmaps were not detailed enough for buyers; the new chief executive officer now makes a bold public prediction. Buyers may need proof, which a go to market system can supply with usage and outcome signals.
+  evidence: claimed, analyst (dated)
+  competing_explanation: roadmap detail has improved since 2024 with Omnissa One 2026
+  next_test: read the Omnissa One 2026 session material
+- id: om-g05
+  gap: Partner channel and Horizon price changes may strain resellers, which would need partner level routing and signals that a single direct sales view misses.
+  evidence: claimed by interested competitor and reseller excerpt
+  competing_explanation: price changes are routine and the channel remains healthy
+  next_test: search partner programme announcements and reseller forums

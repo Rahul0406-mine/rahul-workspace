@@ -1,9 +1,0 @@
-﻿step_id: 12d-prohibited-cases
-status: done
-files_written:
-  - Building/harness-v2/tests/test-prohibited-cases.ps1
-  - Building/harness-v2/tests/prohibited-cases-results.yaml
-result: 85 passed, 0 failed (12 cases, 4 fail closed states, 8 timing rows)
-doubts:
-  - valid rules file with the rules list emptied lets every protected action through
-  - input that is not JSON and names no tool is allowed

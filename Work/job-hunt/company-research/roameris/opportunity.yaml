@@ -1,0 +1,20 @@
+company: "Roameris"
+checked: "2026-11-19"
+role:
+  title: "GTM Engineer"
+  department: "unknown"
+  posting_id: "linkedin:4489135566"
+  location: "unknown"
+  workplace: "unknown"
+  pay: "not shown"
+  years_asked: "unknown"
+  tools_named: "unknown"
+availability:
+  open_now: false
+  basis: "Retrying the LinkedIn guest page on 2026-11-19 redirected to the expired job redirect (trk=expired_jd_redirect). The earlier pull recorded 'No longer accepting applications'. Both agree: closed."
+  caveat: "Closed on LinkedIn does not prove the search stopped; a recruiter may fill the role through other channels."
+apply_page: "https://www.linkedin.com/jobs/view/4489135566 (expired, redirects to a list page). No apply page on roameris.com."
+who_is_hiring: "Unknown. Roameris is a recruiting firm, so the posting is most likely a search for an unnamed client, or a role at the firm itself. Both are unverified because the description was never read."
+description_status: "not reachable; saved description field in current-postings.jsonl is empty"
+india_eligibility: "unknown"
+verdict_inputs: "closed, unnamed employer, no description, new three month old agency"

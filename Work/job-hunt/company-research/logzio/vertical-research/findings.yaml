@@ -1,0 +1,79 @@
+checked: '2026-11-14'
+findings:
+- id: lz-f01
+  finding: The role is open now, hybrid in Tel Aviv, with no pay stated and no applicant count. The company
+    identity is confirmed from its own site.
+  label: observed
+  claims:
+  - lz-c01
+  - lz-c02
+  - lz-c03
+- id: lz-f02
+  finding: The hire builds a marketing system that stops at the handoff to a separate revenue operations
+    team that owns Salesforce, so the single hardest design question is where the handoff line sits and
+    who owns routing. The posting says the hire defines it with revenue operations.
+  label: claimed (posting), inferred reading
+  claims:
+  - lz-c04
+  - lz-c05
+- id: lz-f03
+  finding: Logz.io is moving from log management on open source foundations to agentic observability (OrionIQ,
+    April 2026), and prices the new product on a fourth meter (tokens or agent invocations) next to three
+    older ones. Rivals and reviewers frame the old product as expensive at scale.
+  label: claimed
+  claims:
+  - lz-c07
+  - lz-c08
+  - lz-c11
+  - lz-c13
+- id: lz-f04
+  finding: 'Category belief: observability buyers choose on cost per gigabyte. Logz.io, New Relic, Coralogix
+    and Better Stack all market on price. What would make it false: if buyers pick on trust in automated
+    root cause results, price comparisons matter less, which is the bet behind OrionIQ. Untested.'
+  label: inferred
+  claims:
+  - lz-c13
+  - lz-c14
+  - lz-c21
+- id: lz-f05
+  finding: 'Proof in public is thin for a company selling automated root cause analysis: the headline
+    numbers are company claims, one is for a hypothetical 500 user team, the largest customer is unnamed,
+    and no customer count, revenue or headcount is public in the pages read.'
+  label: observed (what is shown), unknown (what exists)
+  claims:
+  - lz-c15
+  - lz-c16
+- id: lz-f06
+  finding: Open roles are few (three), two in Tel Aviv. A Head of Business Operations is hiring alongside
+    this role, which suggests operations are being built in parallel; this is inferred from titles only.
+  label: inferred
+  claims:
+  - lz-c06
+- id: lz-f07
+  finding: Compared with New Relic, Logz.io is far smaller, privately venture funded rather than private
+    equity owned, and its role is marketing side and HubSpot centred. New Relic role is probably closed,
+    this one is open. The two companies compete directly, and Logz.io comparison and rival pages name
+    New Relic.
+  label: inferred and claimed
+  claims:
+  - lz-c21
+  - lz-c13
+- id: lz-f08
+  finding: 'Sources agree that cost and onboarding are the recurring complaints, but all but one of those
+    sources are competitors or auto summaries. Agreement is thin: two rival pages plus a review summary.'
+  label: claimed
+  claims:
+  - lz-c11
+  - lz-c13
+- id: lz-f09
+  finding: 'Where everyone is blind: nobody in the sources discusses how developer buyers move from the
+    14 day trial to a sales conversation, which is the signal the posting asks the hire to route.'
+  label: unknown
+  claims:
+  - lz-c04
+forcing_questions:
+- 'What do winners know that customers do not say: unanswered.'
+- 'Which belief is taken for granted: that cost per gigabyte decides.'
+- 'Where do sources agree: cost and onboarding.'
+- 'Where is everyone blind: trial to sales path.'
+- 'Which customer pain is nobody building for: not established.'

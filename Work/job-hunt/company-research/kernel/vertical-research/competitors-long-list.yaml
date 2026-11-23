@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+note: No rival page was read. Every entry is from background knowledge and is labelled inferred, not observed. Rival pricing and funding were not checked and are not stated. A first pass; verify before use.
+competitors:
+- {name: Dun and Bradstreet, category: incumbent firmographic and hierarchy data, position: the named target; Kernel says it is not associated, label: claimed by Kernel}
+- {name: ZoomInfo, category: contact and company data with sales intelligence, position: incumbent in sales data, label: inferred}
+- {name: HubSpot Breeze Intelligence (formerly Clearbit), category: enrichment inside the HubSpot customer relationship manager, position: bundled enrichment, label: inferred}
+- {name: Apollo, category: prospecting data and sequencing, position: cheaper broad coverage, label: inferred}
+- {name: Cognism, category: European contact data, position: strong in the United Kingdom and Europe, label: inferred}
+- {name: Moody's Orbis (Bureau van Dijk), category: company and ownership hierarchy data, position: deep corporate hierarchy, label: inferred}
+- {name: LSEG and other legal entity identifier sources (GLEIF), category: public entity identifiers, position: free identifiers with partial coverage, label: inferred}
+- {name: Creditsafe, category: credit risk and company data, position: risk view, label: inferred}
+- {name: Crunchbase, category: startup and funding data, position: narrow, label: inferred}
+- {name: People Data Labs and Coresignal, category: raw company and person data sold by interface, position: data suppliers, label: inferred}
+- {name: Explorium, category: data enrichment platform for agents and models, position: closest on agent data supply, label: inferred}
+- {name: Clay, category: enrichment orchestration, position: both a Kernel integration and a substitute that waterfalls many providers, label: claimed (integration), inferred (substitute)}
+- {name: Demandbase and 6sense, category: account intelligence and intent, position: account based marketing platforms with their own account identity, label: inferred}
+- {name: Senzing, Reltio, Tamr, Quantexa, category: entity resolution and master data management, position: enterprise software that resolves entities inside customer data, label: inferred}
+- {name: Salesforce Data Cloud and Snowflake or Databricks native data, category: platform native data matching, position: the system of record vendors can build this in, label: inferred}
+- {name: Companies House and OpenCorporates, category: public registers, position: raw source data, not a service, label: inferred}
+- {name: Same name company onkernel.com, category: browser infrastructure for agents, position: unrelated competitor for the name and search results only, label: claimed (excerpts)}

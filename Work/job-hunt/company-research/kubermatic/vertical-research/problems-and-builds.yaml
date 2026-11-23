@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+rule: 'Ranked by size and impact only (decision 237). All four are inferred hypotheses; none is confirmed with the company. Builds are conditional proposals, not commitments.'
+problems:
+- rank: 1
+  problem: 'Event and community activity may not be tied to pipeline: KubeCon, community events and open source use feed leads through Luma, Pretix and forms, but a long enterprise cycle makes attribution hard'
+  size_and_impact: 'Events and community are the main demand source for this product type; weak attribution misdirects the largest marketing spend'
+  evidence: 'kc-03 (tools named), kc-11, kc-08; type inferred'
+  build: 'Event to pipeline attribution in HubSpot: attendee records from Luma and Pretix joined to deals with consent status; public write up using fake data'
+- rank: 2
+  problem: 'Open source adoption of Kubermatic Kubernetes Platform and KubeOne may not reach sales as a signal (who runs it, who stars or downloads)'
+  size_and_impact: 'The seed use of funds was open source adoption; if usage is invisible to sales, the free funnel does not convert'
+  evidence: 'kc-06, kc-08; type inferred; GitHub signals not reached'
+  build: 'Open source signal enrichment: public repository and community activity mapped to accounts and scored in HubSpot'
+- rank: 3
+  problem: 'New AI and sovereignty story needs target account lists and intent signals in defence, public sector, telecom and neoclouds, but proof is thin'
+  size_and_impact: 'A new category with no named AI customers needs sharp targeting to avoid wasted outreach'
+  evidence: 'kc-09, pg-01; type inferred'
+  build: 'Account list and intent enrichment workflow with large language model research notes per account (Clay style, built with free tools)'
+- rank: 4
+  problem: 'Consent and data quality in a General Data Protection Regulation market: duplicates and consent status across tools'
+  size_and_impact: 'Smaller than 1 to 3 but legally material in Germany; the posting names it as a duty'
+  evidence: 'kc-03; type observed duty, problem inferred'
+  build: 'Deduplication and consent audit workflow for HubSpot'

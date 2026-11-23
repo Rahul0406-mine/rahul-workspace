@@ -1,0 +1,605 @@
+company: Runware
+written: '2026-11-12'
+status: second pass, assistant written, review defects fixed 2026-11-12, not yet re-reviewed
+note: '38 claims. Ids vr-rw-01 to 16 kept from the first pass with retrieval re-based where the page was opened;
+  vr-rw-17 onward are new. Nothing tested. Roundups copying Runware''s own prices count as one origin. Reddit
+  text is snippet only because reddit pages cannot be opened by the tools. Fix pass 2026-11-12: fields added,
+  evidence types and retrieval states mapped to the allowed lists, inferences marked, vr-rw-30, 31, 33, 34,
+  35, 36, 37 rewritten after page rechecks.'
+claims:
+- id: vr-rw-01
+  claim: 'Independent talk about Runware is thin: found one Hacker News thread with a direct recommendation,
+    a few Reddit snippets recommending it, one partner post, one promotional Reddit post. Search by name returns
+    mostly the company, partners and rivals.'
+  entity: Runware
+  source_url_or_path: https://news.ycombinator.com/item?id=46175331
+  excerpt_or_locator: Hacker News item 46175331 through its search API; Reddit result snippets
+  source_date: '2025-12-06'
+  checked_at: '2026-11-12'
+  evidence_type: inference
+  retrieval_status: partial
+  limitation: Absence of talk is inferred from searches logged in sources.yaml; Reddit text is snippet only
+  speaker: observer
+  interest: none
+  rebased: first pass said one Hacker News comment; second pass found about five more Hacker News mentions,
+    mostly passing
+- id: vr-rw-02
+  claim: Hacker News user Bombthecat wrote that Runware is super cheap and super fast for images, supports
+    LoRAs and own model uploads, works with credits. When the comment was downvoted the same user asked 'Why
+    the down vote? Are they scam?'. The same user posted the identical recommendation on a second thread; the
+    search listing shows the same user mentioning Runware twice more in 2026 (not opened).
+  entity: Runware (Hacker News user Bombthecat)
+  source_url_or_path: https://news.ycombinator.com/item?id=46175331
+  excerpt_or_locator: Two comments dated 2025-12-07 on item 46175331
+  source_date: '2025-12-07'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: One anonymous voice; two further 2026 mentions by the same user were seen in a search listing
+    and not opened
+  speaker: customer
+  interest: none known; repeats the same text on several threads, so counts as one voice
+- id: vr-rw-03
+  claim: Runware's co-founder names fal and Replicate as rivals; says they sell GPU time, Runware sells cost
+    per image. fal raised 140 million at 4.5 billion.
+  entity: Runware and fal
+  source_url_or_path: https://finance.yahoo.com/news/runware-raises-50m-series-help-110000208.html
+  excerpt_or_locator: Yahoo Finance copy of the Series A report; co-founder quote
+  source_date: '2025-12-11'
+  checked_at: first pass, date not recorded
+  evidence_type: company claim
+  retrieval_status: partial
+  limitation: Press copy read in part only; fal funding is a press figure, not read on fal pages
+  speaker: vendor
+  interest: sells product
+- id: vr-rw-04
+  claim: 'TokLab: Runware is cheapest on open weight models (FLUX.2 klein 4B 0.0006 dollars an image, FLUX.1
+    dev 0.0038, FLUX.1 schnell 0.0013) and on GPU time (H100 3.95 an hour against fal 4.50 and Replicate 5.49),
+    but charges list price on closed models (Nano Banana Pro 0.138 at 1K). TokLab says the figures come from
+    Runware''s own comparison page and it did not check the rivals'' prices; it sells flat rate routes that
+    undercut Runware on closed models.'
+  entity: Runware (as priced by TokLab)
+  source_url_or_path: https://toklab.ai/blog/runware-alternatives
+  excerpt_or_locator: TokLab blog, price tables and H100 table
+  source_date: '2026-11-04'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: TokLab repeats Runware comparison page; rival prices not checked by TokLab; TokLab sells rival
+    routes
+  speaker: competitor
+  interest: sells rival flat rate routes
+- id: vr-rw-05
+  claim: 'VideoRouter said Runware has no bulk price lookup and returns price only after a run. CORRECTED in
+    part: Runware''s pricing page says a request''s cost can be estimated in the Playground from chosen parameters,
+    and the table shows common tiers but not every combination; the API returns cost after a run (includeCost).
+    So a pre-run estimate exists in the web tool; a programmatic bulk lookup was not seen.'
+  entity: Runware
+  source_url_or_path: https://runware.ai/pricing
+  excerpt_or_locator: Pricing page FAQ "How do I get the exact cost for my request?"; VideoRouter post
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: partial
+  limitation: VideoRouter page partial; no programmatic bulk lookup seen, which is an absence in this pass
+    only
+  speaker: vendor and competitor
+  interest: sells product / sells a router
+  corrected: price known only after a run -> Playground estimate exists, API bulk lookup not seen
+- id: vr-rw-06
+  claim: 'Subconscious: output URLs expire after seven days by default so apps need their own storage; language
+    models are a side line to media.'
+  entity: Runware (as described by Subconscious)
+  source_url_or_path: https://www.subconscious.dev/providers/runware
+  excerpt_or_locator: Subconscious provider page
+  source_date: '2026-11-01'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: Subconscious lists itself among alternatives
+  speaker: observer
+  interest: lists itself among alternatives
+- id: vr-rw-07
+  claim: 'Runware docs: 429 when a model''s queue is over capacity or the organisation passes its rate limit,
+    503 for temporary capacity limits, 504 on timeout; provider throttling appears as Runware errors; overloaded
+    requests are rejected with serviceOverloaded before entering the queue, so a retry cannot run twice; the
+    docs tell clients to retry with backoff and honour Retry-After. Realtime capacity metrics are listed on
+    the same page under "What is coming" (confirmed in the reviewer spot check).'
+  entity: Runware
+  source_url_or_path: https://runware.ai/docs/models-api/rate-limits
+  excerpt_or_locator: Rate limits docs page; realtime capacity metrics listed under "What is coming" (reviewer
+    spot check)
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Docs read in relevant chunks only
+  speaker: vendor
+  interest: admission against interest
+- id: vr-rw-08
+  claim: Runware's fal migration guide maps fal.App concepts to Runware and states fal run has no equivalent;
+    the first pass also recorded missing playground, marketplace, streaming, realtime and public auth.
+  entity: Runware Serverless
+  source_url_or_path: https://runware.ai/docs/serverless/migrating-from-fal.md
+  excerpt_or_locator: Migration from fal guide, mapping table; no-equivalent line for fal run
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: partial
+  limitation: Longer missing feature list is from the first pass and was not reopened
+  speaker: vendor
+  interest: admission against interest; Serverless only
+- id: vr-rw-09
+  claim: Runware says customers switching from fal saved 43 percent on average across 63 popular models. The
+    same page lists SOC 2, ISO 27001, GDPR, SSO and SAML, no training on customer data, round the clock engineering
+    support (the page wording is 24/7 engineering support), and a free migration skill.
+  entity: Runware
+  source_url_or_path: https://runware.ai/migrate-to-runware
+  excerpt_or_locator: Migrate to Runware page
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Saving figure is for fal switchers only and is Runware self reported; support wording on the
+    page is 24/7
+  speaker: vendor
+  interest: sells product
+- id: vr-rw-10
+  claim: 'A scored review site rates Runware low on maturity and portability: its own request format and decorators
+    mean leaving needs rewrites.'
+  entity: Runware (as scored by Faun)
+  source_url_or_path: https://faun.dev/toolbox/replicate-vs-runware/
+  excerpt_or_locator: Faun toolbox comparison page, first pass extract
+  source_date: '2026-10-01'
+  checked_at: first pass, date not recorded
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Page not reachable on 2026-11-12 (fetch failed twice); unconfirmed
+  speaker: observer
+  interest: none known
+- id: vr-rw-11
+  claim: Roundups call Runware the budget image host, fal fastest, Replicate broadest; rivals frame Runware
+    as image focused against their full modal keys. Repeated price figures are one chain.
+  entity: Runware, fal, Replicate (as framed by Atlas Cloud)
+  source_url_or_path: https://www.atlascloud.ai/blog/guides/low-cost-image-generation-api-runware-segmind
+  excerpt_or_locator: Atlas Cloud blog guide
+  source_date: '2026-10-01'
+  checked_at: first pass, date not recorded
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Rival framing; read in part only
+  speaker: competitor
+  interest: sells rival or routing
+  note: Runware's own pages and the Subconscious page describe image, video, audio, text and 3D, so 'image
+    focused' is a rival framing
+- id: vr-rw-12
+  claim: An investor says revenue grew 10x in a quarter and founders pivoted from an image canvas app; Google
+    Cloud case study says 40x in a year. No revenue figure. The Google Cloud case study figure is from the
+    first pass; its page URL was not recorded and was not reopened.
+  entity: Runware
+  source_url_or_path: https://x.com/Tocelot/status/1999508049535631587
+  excerpt_or_locator: X post by an investor; Google Cloud case study (URL not recorded in the first pass)
+  source_date: '2025-12-11'
+  checked_at: first pass, date not recorded
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Interest is the investor holding equity per the first pass; not confirmed from the post in this
+    pass; person claim tier is secondhand claim; 40x figure not traceable to a logged page
+  speaker: investor
+  interest: investor; equity holding was stated in the first pass and is not confirmed from the post in this
+    pass
+- id: vr-rw-13
+  claim: Hacker News user tcbrah (builds a video generation script, integrating Runware, ElevenLabs, Cartesia,
+    Kling, Runway) says the category problem is platforms hiding new model parameters when a model provider
+    ships an update; asks how fast new features are exposed. The Runware mention is in a reply on a different
+    launch thread.
+  entity: Runware (as used by a Hacker News builder)
+  source_url_or_path: https://news.ycombinator.com/item?id=47338699
+  excerpt_or_locator: Hacker News item 47338699 reply
+  source_date: '2026-03-11'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: The builder note about his own script was written in the first pass and not confirmed from the
+    page in this pass; person claim tier is secondhand claim
+  speaker: customer
+  interest: builds on these APIs; first pass note that he promotes his own open source script is not confirmed
+    from the page in this pass
+- id: vr-rw-14
+  claim: fal draws complaints about slow content delivery network downloads and markup, praise for breadth
+    and day one releases; Replicate's own about page now points to Cloudflare careers (opened and read). The
+    acquisition and 1 December 2025 closing date are unconfirmed in this evidence; a careers link does not
+    establish either.
+  entity: fal and Replicate (as aggregated by Hacker Approved)
+  source_url_or_path: https://hackerapproved.com/p/fal-ai/
+  excerpt_or_locator: Hacker Approved fal page; Replicate about page
+  source_date: '2026-10-31'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Aggregator partial; Replicate part read on its own about page, which is an observation that the
+    page points to Cloudflare careers, not an acquisition announcement
+  speaker: customer
+  interest: none known
+- id: vr-rw-15
+  claim: Runware's X account (7,754 followers) posts mainly day zero model launches, several a week. A November
+    2026 X search shows third parties listing Runware beside fal as a host for new models (MiniMax H3 Image).
+  entity: Runware
+  source_url_or_path: https://x.com/runware
+  excerpt_or_locator: X account page; X search card 2026-11-11 and 2026-11-12
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: observed public artifact
+  retrieval_status: partial
+  limitation: Account page partial; search card read
+  speaker: vendor and observer
+  interest: sells product / none
+- id: vr-rw-16
+  claim: Headcount reported 25, 61 or 72 depending on source; web traffic about 316 thousand visits a month
+    (tracker).
+  entity: Runware
+  source_url_or_path: https://tavily.com/knowledge/company/0yo0TFFsAg7P
+  excerpt_or_locator: Tavily company profile, tracker figures
+  source_date: '2026-11-01'
+  checked_at: first pass, date not recorded
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Tracker estimates disagree with each other
+  speaker: observer
+  interest: none
+- id: vr-rw-17
+  claim: A Trustpilot reviewer of Atlas Cloud (a rival) said Atlas routes Wan 3.0 to a much worse model and
+    that the same prompt on Runware gave the desired result.
+  entity: Atlas Cloud (rival), mentioning Runware
+  source_url_or_path: https://www.trustpilot.com/review/atlascloud.ai
+  excerpt_or_locator: Trustpilot Atlas Cloud review dated 2026-10-01
+  source_date: '2026-10-01'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: Single anonymous one star review
+  speaker: customer
+  interest: none known; single anonymous review, 1 star
+- id: vr-rw-18
+  claim: G2 lists 'runware ai' as a claimed seller page with 5 reviews averaging 4.5; the search snippet of
+    the pros page says users praise speed and a unified system for many models. Review text is behind login
+    and was not read.
+  entity: Runware
+  source_url_or_path: https://www.g2.com/products/runware-ai/reviews
+  excerpt_or_locator: G2 product page for runware-ai
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Review text is behind login; only the page summary and search snippet were seen
+  speaker: customer
+  interest: claimed vendor page, reviews may be solicited
+- id: vr-rw-19
+  claim: A 2024 Hacker News comment called fastflux.ai a technical show off of Runware's inference engine and
+    said Segmind, a rival host, was very slow.
+  entity: Runware (fastflux.ai) and Segmind
+  source_url_or_path: https://hn.algolia.com/api/v1/items/41313986
+  excerpt_or_locator: Hacker News item 41313986, 2024 comment
+  source_date: '2024-08-21'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: Single comment from 2024
+  speaker: customer
+  interest: none known
+- id: vr-rw-20
+  claim: 'A 2024 Hacker News poster building an erotica site said it used Runware for image generation and
+    RunPod for text; a user had already pointed out a frustration (text cut off). Inferred, not stated: at
+    least one customer used Runware for adult content, which does not show Runware policy.'
+  entity: Runware
+  source_url_or_path: https://hn.algolia.com/api/v1/items/42371704
+  excerpt_or_locator: Hacker News item 42371704 (search snippet)
+  source_date: '2024-12-09'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: snippet only
+  limitation: 'Snippet only: the post was flagged dead and the 2026-11-12 retry of the item failed with not
+    found'
+  speaker: customer
+  interest: promotes own site
+- id: vr-rw-21
+  claim: 'A 2026 Hacker News comment used a Runware model page as the reference for comparing language model
+    prices (Gemini against Qwen). Inferred from one comment: Runware pages can be cited as a price source.'
+  entity: Runware
+  source_url_or_path: https://news.ycombinator.com/item?id=49749728
+  excerpt_or_locator: Hacker News item 49749728 (search API output)
+  source_date: '2026-09-18'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: snippet only
+  limitation: Retry of the item page on 2026-11-12 failed; read from search API output only
+  speaker: observer
+  interest: none known
+- id: vr-rw-22
+  claim: 'A Hacker News submission ''Runware Squeezes A 1MW AI Data Center Into A 20-Foot Shipping Container''
+    (Forbes) drew 4 points and 2 comments; a user also asked if another company would do ''something like runware
+    with their containers''. Inferred from those counts: the hardware story drew little discussion there.'
+  entity: Runware
+  source_url_or_path: https://www.forbes.com/sites/gabrielalinzainescu/2026/08/08/runware-squeezes-a-1mw-ai-data-center-into-a-20-foot-shipping-container/
+  excerpt_or_locator: Hacker News story metadata; Forbes article title
+  source_date: '2026-08-09'
+  checked_at: '2026-11-12'
+  evidence_type: observed public artifact
+  retrieval_status: partial
+  limitation: Forbes page retried once on 2026-11-12 with tavily extract and failed to fetch; points and comment
+    counts from metadata only
+  speaker: observer
+  interest: none
+- id: vr-rw-23
+  claim: 'Reddit r/StableDiffusion comment: ''Consider runware.ai'' for best price to image quality among image
+    APIs.'
+  entity: Runware
+  source_url_or_path: https://www.reddit.com/r/StableDiffusion/comments/1kvpwff/best_price_to_image_quality_image_gen_apis_right
+  excerpt_or_locator: Reddit r/StableDiffusion comment
+  source_date: 2025-05
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: snippet only
+  limitation: Snippet only; commenter not seen
+  speaker: customer
+  interest: none known; commenter not seen
+- id: vr-rw-24
+  claim: 'Reddit r/AIAssisted comment answering a request for mask based inpainting APIs: any ComfyUI workflow
+    can become an API; ''give runware a try, they give you some free credit and it''s a quick plug and play''.'
+  entity: Runware
+  source_url_or_path: https://www.reddit.com/r/AIAssisted/comments/1nms66i/looking_for_ai_apis_that_do_strict_maskbased
+  excerpt_or_locator: Reddit r/AIAssisted comment
+  source_date: 2025-09
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: snippet only
+  limitation: Snippet only
+  speaker: customer
+  interest: none known
+- id: vr-rw-25
+  claim: 'Reddit r/StableDiffusion (2024): a builder made near real time FLUX image generation ''running with
+    their runware API'', calling it awesome but not yet having img2img working.'
+  entity: Runware
+  source_url_or_path: https://www.reddit.com/r/StableDiffusion/comments/1esxa5y/generating_flux_images_in_near_realtime
+  excerpt_or_locator: Reddit r/StableDiffusion post, 2024
+  source_date: 2024-08
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: snippet only
+  limitation: Snippet only
+  speaker: customer
+  interest: none known
+- id: vr-rw-26
+  claim: 'Reddit r/comfyui: Comfy Router launched with Runware, WaveSpeed, fal and Higgsfield as providers;
+    Runware is wired in as one backend among several.'
+  entity: Runware (in Comfy Router)
+  source_url_or_path: https://www.reddit.com/r/comfyui/comments/1woag7j/comfy_router_is_live_one_api_for_frontier_image
+  excerpt_or_locator: Reddit r/comfyui post
+  source_date: 2026-09
+  checked_at: '2026-11-12'
+  evidence_type: observed public artifact
+  retrieval_status: snippet only
+  limitation: Snippet only; the post is by the router vendor
+  speaker: vendor (Comfy post)
+  interest: sells router
+- id: vr-rw-27
+  claim: 'imgly''s changelog records Runware integration fixes: API errors for non square aspect ratios on
+    Nano Banana 2 Pro and Seedream 4.0 because each model needs specific dimension combinations, so a generic
+    aspect ratio map failed.'
+  entity: Runware (in imgly plugins)
+  source_url_or_path: https://github.com/imgly/plugins/blob/main/CHANGELOG-AI.md
+  excerpt_or_locator: imgly CHANGELOG-AI.md search snippet
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: observed public artifact
+  retrieval_status: snippet only
+  limitation: Snippet only; the file was not opened
+  speaker: customer (integrator)
+  interest: partner integration
+- id: vr-rw-28
+  claim: 'Reddit r/StableDiffusion thread: a user says fal keeps generated outputs and asks for privacy friendly
+    alternatives; another reports fal moderation blocking a Wan video; another says fal faults because it tries
+    to provide everything. These are fal complaints, not Runware, but define demand Runware pages answer (no
+    training on data).'
+  entity: fal (rival) and demand Runware pages answer
+  source_url_or_path: https://www.reddit.com/r/StableDiffusion/comments/1mh93vr/any_more_privacy_friendly_alternative_to_falai
+  excerpt_or_locator: Reddit r/StableDiffusion thread
+  source_date: 2025-08
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: snippet only
+  limitation: Snippet only; the statements are about fal, not Runware
+  speaker: customer
+  interest: none known
+- id: vr-rw-29
+  claim: 'Reddit r/generativeAI (2026): a commenter advised Replicate as a cheap option then a direct supplier
+    contract at scale, and ''Don''t use FAL''; direct provider APIs are named as the alternative to platforms.'
+  entity: Replicate, fal and direct provider contracts
+  source_url_or_path: https://www.reddit.com/r/generativeAI/comments/1sz0gyl/reducing_video_generation_costs_direct_provider
+  excerpt_or_locator: Reddit r/generativeAI comment
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: snippet only
+  limitation: Snippet only
+  speaker: customer
+  interest: none known
+- id: vr-rw-30
+  claim: 'TokLab estimated, from OpenAI token rates and its own test token counts, what GPT Image 2.5 Flare
+    would cost through Runware: 0.0061 dollars at low quality, 0.0529 high, 0.2110 max per 1024 image, against
+    0.021 to 0.0225 on its own flat route. These are TokLab estimates, not Runware list prices. On TokLab''s
+    numbers Runware is cheaper at low quality and about nine times costlier at max.'
+  entity: Runware (as estimated by TokLab)
+  source_url_or_path: https://toklab.ai/blog/runware-alternatives
+  excerpt_or_locator: TokLab blog, GPT Image 2.5 Flare table
+  source_date: '2026-11-04'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: Estimates from OpenAI token rates and TokLab test token counts, not Runware list prices; TokLab
+    sells flat rate routes
+  speaker: competitor
+  interest: sells flat rate routes
+- id: vr-rw-31
+  claim: 'Runware''s pricing page opened: 403 priced models at 2026-11-12 in this fix pass (201 image, 106
+    video, 21 audio, 62 text, 7 3D); the reviewer read 417 later the same day (206 image, 113 video, 64 text,
+    21 audio, 7 3D, which sum to 411, so the 417 header and the category counts do not agree). The page FAQ
+    says 300 plus. Billing is per image, per second or per million tokens, a sale label appears only when a
+    price is struck through, and cost depends on parameters. Atlas Cloud''s page separately shows pre run reservation
+    ceilings that settle to actual token use.'
+  entity: Runware
+  source_url_or_path: https://runware.ai/pricing
+  excerpt_or_locator: Pricing page header counts and FAQ
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: 'The count moves: 403 read by extract at 2026-11-12 (this fix pass) and 417 read by the reviewer
+    later the same day; the FAQ text says 300 plus'
+  speaker: vendor
+  interest: sells product
+- id: vr-rw-32
+  claim: Subconscious (summarising Runware) says Runware Serverless launched October 2026 billing GPUs by the
+    second from 1.60 dollars a GPU hour, H100 at 3.95, bare metal pods from 72 GPUs, and that its Sonic pods
+    go from order to live in about three weeks; these are Runware's own claims as relayed. Runware pricing
+    page, read 2026-11-12, lists an 80 GB HBM3 profile at 3.95 an hour, which matches.
+  entity: Runware Serverless (as relayed by Subconscious)
+  source_url_or_path: https://www.subconscious.dev/providers/runware
+  excerpt_or_locator: Subconscious provider page
+  source_date: '2026-11-01'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: Company claims relayed by a third party; GPU price list on the pricing page also shows 3.95 for
+    the 80 GB profile
+  speaker: observer relaying vendor
+  interest: unknown
+- id: vr-rw-33
+  claim: 'fal''s own pages. About page: founded 2021 by Burkay Gur and Gorkem Yurtseven, headquartered in San
+    Francisco. Pricing page: per megapixel, image or video second (Z Image Turbo 0.005 per megapixel, FLUX.1
+    schnell 0.003 per megapixel, Nano Banana Pro 0.15 an image); H100 list 4.50 an hour (as low as 2.49), RTX
+    PRO 6000 list 4.00 (as low as 1.99). The first pass figure of 4.00 for dedicated GPUs was the RTX PRO 6000
+    row, not the H100. The 1,500 plus model figure was not on either page and is dropped. Runware FLUX.1 schnell
+    0.0013 per image is quoted by TokLab (vr-rw-04); the units differ (fal per megapixel, Runware per image),
+    so the 0.003 against 0.0013 comparison is approximate.'
+  entity: fal
+  source_url_or_path: https://fal.ai/pricing and https://fal.ai/about
+  excerpt_or_locator: fal about page (founding); fal pricing page (prices, GPU rates)
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Per megapixel prices are not like for like with Runware per image prices; model count not seen
+    on either page
+  speaker: rival vendor
+  interest: sells product
+- id: vr-rw-34
+  claim: 'WaveSpeedAI''s own about page: founded 2025 by chief executive Zeyi Cheng, headquartered in Singapore,
+    1,000 plus models. Pricing page (reviewer read): about 28 models listed, Z-Image Turbo 0.005 an image,
+    one dollar free credit; Nano Banana Pro 0.14, close to Runware''s 0.138 (TokLab).'
+  entity: WaveSpeedAI
+  source_url_or_path: https://wavespeed.ai/about and https://wavespeed.ai/pricing
+  excerpt_or_locator: WaveSpeedAI about page (founding, model count); pricing page (prices, read by the reviewer)
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Pricing page lists a selection of about 28 models; 1,000 plus is the about page claim
+  speaker: rival vendor
+  interest: sells product
+- id: vr-rw-35
+  claim: Runware's own ComfyUI repository (140 stars, 551 commits) offers one node per Runware model for image,
+    video, audio, 3D and text, and its readme names a Runware command line tool. The MCP server repository
+    exists but was archived by Runware on 9 July 2026. imgly's changelog snippet and search snippets also name
+    a Vercel provider and Python and TypeScript software development kits; those pages were not opened. So
+    the integration surface is wide on the two repositories read; the rest is unconfirmed.
+  entity: Runware
+  source_url_or_path: https://github.com/Runware/ComfyUI-Runware and https://github.com/Runware/MCP-Runware
+  excerpt_or_locator: Runware ComfyUI-Runware repository page (opened 2026-11-12); MCP-Runware repository page
+    (opened)
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: observed public artifact
+  retrieval_status: partial
+  limitation: Vercel provider, Python and TypeScript SDKs not opened; command line tool is named in the ComfyUI
+    readme only
+  speaker: vendor
+  interest: sells product
+- id: vr-rw-36
+  claim: Runware's MCP repository has 9 stars and was archived on 9 July 2026; the ComfyUI repository has 140
+    stars, so Runware repositories are not uniformly small. The first pass recorded the software development
+    kit repository at 13 stars (not reopened). The search found no customer issue threads about reliability
+    or support.
+  entity: Runware
+  source_url_or_path: https://github.com/Runware/MCP-Runware
+  excerpt_or_locator: MCP-Runware repository page (opened 2026-11-12); ComfyUI-Runware page
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: observed public artifact
+  retrieval_status: partial
+  limitation: SDK repository star count (13 in the first pass) not reopened; no issue threads seen in the search;
+    search for absence not exhaustive
+  speaker: observer
+  interest: none
+- id: vr-rw-37
+  claim: 'Two logged searches (sources.yaml, searches 7 and 8) were run for review pages. Search A restricted
+    to producthunt.com returned 10 results: Runware has a Product Hunt page, and the snippet says the community
+    submitted 4 reviews, quoting two (SmythOS names cost, speed and support quality; Perium AI Image Editor
+    says fast and stable, 5.0); the same page also says no reviews yet, so the review count is unclear. Search
+    B restricted to capterra.com and trustpilot.com returned 10 results, none about Runware. The first pass
+    search found no Runware Trustpilot page. The only complaint style about the category is about Runway (a
+    different company, Trustpilot rating about 1.2) which can be confused with Runware.'
+  entity: Runware
+  source_url_or_path: https://www.producthunt.com/products/runware/reviews
+  excerpt_or_locator: 'Search A: producthunt.com only; search B: capterra.com and trustpilot.com; first pass
+    multi site search; Trustpilot Runway page'
+  source_date: '2026-10-12'
+  checked_at: '2026-11-12'
+  evidence_type: inference
+  retrieval_status: partial
+  limitation: Absence from search results is not proof of absence; keyword noise from Runway and RunPod
+  speaker: observer
+  interest: none
+  note: name collision with Runway and RunPod means keyword searches mix in noise
+- id: vr-rw-38
+  claim: Atlas Cloud's own pricing page shows 20 percent below official on OpenAI models with pre run reservation
+    ceilings, and its about page names Jerry Tang as founder and chief executive; it frames itself as affordable,
+    fast and first with new models, the same three claims Runware makes.
+  entity: Atlas Cloud (rival)
+  source_url_or_path: https://www.atlascloud.ai/about
+  excerpt_or_locator: Atlas Cloud about page (opened again 2026-11-12) and pricing page
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: No founding year on the page; page also shows SOC 2 and HIPAA marks and a financial services
+    focus line
+  speaker: rival vendor
+  interest: sells product
+- id: serverless-migration-reopened
+  claim: Serverless guide states no fal run equivalent, generated playground, marketplace, streaming, realtime
+    endpoints, shutdown hook or public/shared authentication modes. Each worker serves one task at a time;
+    output annotations are not enforced. These statements concern Serverless, not every Runware product.
+  entity: See claim text
+  source_url_or_path: https://runware.ai/docs/serverless/migrating-from-fal.md
+  excerpt_or_locator: Mapping, concurrency, output-model and missing-feature sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Documentation claim; no deployment or comparative test.
+  evidence_tier: secondhand claim
+- id: review-sample-reopened
+  claim: G2 exposes five review entries under runware ai. Two recent entries describe unified developer access,
+    infrastructure relief, learning and documentation friction. Other entries concern image interfaces; one
+    explicitly names Picfinder.
+  entity: See claim text
+  source_url_or_path: https://www.g2.com/products/runware-ai/reviews
+  excerpt_or_locator: Five visible review entries
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: Mixed product and date scope; one entry marked incentivized. Do not attribute all complaints
+    to current enterprise inference or infer buyer frequency.
+  evidence_tier: secondhand claim

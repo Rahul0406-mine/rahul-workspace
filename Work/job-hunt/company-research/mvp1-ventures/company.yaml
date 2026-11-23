@@ -1,0 +1,22 @@
+checked: "2026-11-19"
+company:
+  name: "MVP1 Ventures (legal name MVP Ventures Pty Ltd, ABN 37 622 309 540)"
+  website: "https://mvp1.com.au"
+  identity_check: "Confirmed from its own site that the posting company is the Brisbane agency, not the US venture capital firm MVP Ventures (Menlo Park) which search results return for the name. The posting says Australian technology and AI innovation company and remote from India, which matches the Brisbane site."
+  identity_evidence: "observed, mvp1.com.au home page and posting text, 2026-11-19"
+  what_it_is: "An Australian product engineering, AI agents and go-to-market services agency (a software and AI consultancy). Not a software product company and not an investor despite the name."
+  vertical: "Agency services: custom software and AI automation for startups, scale-ups and small businesses (aged care, NDIS, transport, logistics, insurance broking, hospitality, mining, fintech), plus a go-to-market outsourcing offer for SaaS founders."
+  hq: "241 Adelaide St, Brisbane QLD 4000, Australia (observed)"
+  other_offices: "Sydney, Wilmington Delaware, Ahmedabad India (observed, about page)"
+  founded: "Not stated on the site. A Dealroom snippet says launched 2017 and a Village profile says founder role from September 2017 (claimed, third party, unverified)."
+  founder: "Jay Pandya (claimed, company about page)"
+  headcount: "Not stated on the site. A Dealroom snippet says 11 to 50 (claimed, third party, page returned 403)."
+  funding: "None found. Appears to be a self funded services business (inferred from absence)."
+  credentials:
+    - "ISO/IEC 27001:2022 certificate (claimed, PDF not opened)"
+    - "AWS Partner (claimed)"
+    - "Local Buy pre-qualified supplier LB308, attached to the BlackVault venture (claimed)"
+  related_entities:
+    - "BlackVault, private sovereign AI infrastructure venture (blackvault.au, not opened)"
+    - "Zingify, named only in an image caption (relationship unknown)"
+  pricing: "No published prices; scoped first, priced second (observed)"

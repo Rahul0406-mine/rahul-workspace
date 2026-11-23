@@ -1,0 +1,66 @@
+claims:
+  - id: ll-01
+    claim: "Legalist is an investment firm in legal assets, not a software company"
+    source: ls-01
+    date: "2026-11-19"
+    evidence: observed
+  - id: ll-02
+    claim: "Assets under management about 2.0 billion dollars, up from 1.7 billion in 2025"
+    source: ls-02
+    date: "2026-11-19"
+    evidence: claimed
+  - id: ll-03
+    claim: "Fund IV closed at 415 million dollars in April 2026, prior fund 300 million"
+    source: "ls-04, ls-06, ls-07"
+    date: "2026-04-28"
+    evidence: claimed
+  - id: ll-04
+    claim: "Three strategies: litigation finance, government receivables, special situations"
+    source: ls-01
+    date: "2026-11-19"
+    evidence: observed
+  - id: ll-05
+    claim: "Capital comes from endowments, foundations and family offices (institutional investors)"
+    source: ls-02
+    date: "2026-11-19"
+    evidence: claimed
+  - id: ll-06
+    claim: "Proprietary algorithms scan court dockets, public filings and government records to find opportunities"
+    source: "ls-02, ls-09"
+    date: "2026-11-19"
+    evidence: claimed
+  - id: ll-07
+    claim: "About 40 full-time employees"
+    source: ls-07
+    date: "2026-11-19"
+    evidence: claimed
+  - id: ll-08
+    claim: "Role asks 2 to 4 years and required hands-on Clay experience"
+    source: ls-05
+    date: "2026-11-19"
+    evidence: observed
+  - id: ll-09
+    claim: "Role is probably open: gtmjobs shows apply link, employer Greenhouse number redirects to employer careers page; careers page lists no roles in fetched text"
+    source: "ls-03, ls-05"
+    date: "2026-11-19"
+    evidence: observed
+  - id: ll-10
+    claim: "Legalist expanded to lending against government contractor payments in 2025, more than 100 million dollars to dozens of contractors"
+    source: "ls-04 headlines, search excerpt"
+    date: "2025"
+    evidence: claimed
+  - id: ll-11
+    claim: "Company public content is press coverage and founder podcasts, irregular, no social links on site"
+    source: ls-04
+    date: "2026-11-19"
+    evidence: observed
+  - id: ll-12
+    claim: "Litigation finance market: 16.1 billion dollars assets under management mid-2024, new commitments up about 23 percent in 2025; market research firm totals disagree widely"
+    source: ls-08
+    date: "2026-11-19"
+    evidence: claimed
+  - id: ll-13
+    claim: "Posting text carries both 1.7 billion and 2.0 billion dollar intros, so the page merges two versions"
+    source: ls-05
+    date: "2026-11-19"
+    evidence: observed

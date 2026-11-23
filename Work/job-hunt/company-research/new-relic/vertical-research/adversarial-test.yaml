@@ -1,0 +1,27 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is closed
+  attack: One third party board may be stale, and the employer page may still be live; the posting record earlier marked "verified (apply page live)"
+  result: The removal notice is dated 2026-11-04 and the earlier record also says it was not on the 42 job board list. The employer page was not read as a posting, so closure is not proven. Holds with a caveat; recheck the apply page in a browser.
+  status: holds, caveat
+- conclusion: The role is remote or flexible
+  attack: Built In label may be generic; posting record says remote unknown
+  result: Two boards say remote or in office or remote, but the employer text was not read. Remains unconfirmed.
+  status: unconfirmed
+- conclusion: New Relic is private equity owned
+  attack: Two profiles say Vista Equity Partners in 2024
+  result: Multiple outlets reported Francisco Partners and TPG in 2023; the Vista claim appears only in two low quality profiles. Holds; own site does not state ownership.
+  status: holds
+- conclusion: New Relic is behind Datadog in growth
+  attack: Figures are from 2023 for New Relic and 2026 for Datadog; New Relic is private so there is no current revenue
+  result: The comparison is dated; only Datadog's current growth is established. Weakened to an inference.
+  status: weakened
+- conclusion: Tool sprawl is a big internal problem
+  attack: A long tool list may simply be normal for a large company
+  result: True; it is an inference from the posting, not evidence of failure. Kept as a conditional problem.
+  status: conditional
+- conclusion: Rahul cannot reach this role because of visa and experience
+  attack: Location never rejects a role; India remote eligibility is unknown
+  result: Sponsorship being unavailable matters only if hiring is outside the United States; the 2 year revenue operations requirement is a real gap. Neither is a rejection; both stay open questions.
+  status: holds as open question

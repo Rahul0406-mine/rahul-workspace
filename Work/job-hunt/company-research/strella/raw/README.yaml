@@ -1,0 +1,6 @@
+note: raw evidence for Strella, fetched 2026-11-14
+files:
+  - ashby-board.json: Ashby public posting API for board strella, includeCompensation=true, fetched 2026-11-14, 10 listed jobs
+not_saved_as_raw:
+  - Web pages read through fetch summaries (strella.io, strella.io/blog, VentureBeat, blog human moderation post, Versive comparison): summaries only, no full page copy kept
+  - The Ashby posting page itself is rendered by script and returned only its title to the fetch tool, so the Ashby API was used instead

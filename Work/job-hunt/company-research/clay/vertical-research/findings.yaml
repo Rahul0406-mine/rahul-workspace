@@ -1,0 +1,30 @@
+checked: '2026-11-14'
+findings:
+- id: cf-01
+  finding: Clay is the category leader in a market it helped create (the GTM engineer role). It sells spreadsheet style workflows over many data sources and now agents. Its own team uses it, so the employer is a heavy practitioner, not a novice buyer.
+  claims: cv-06 cv-09
+  label: claimed and observed
+- id: cf-02
+  finding: The strongest threat is substitution. Coding agents and scripts lower the cost of building enrichment in house, and rivals say so openly. All evidence is from interested sources; no measured loss of Clay customers is public.
+  claims: cv-05
+  label: inferred
+- id: cf-03
+  finding: Pricing moved to two meters in March 2026 and Clay itself says it accepts near-term revenue loss and lower conversion risk. Complaints about cost and wasted credits exist, yet the effect on churn is unknown.
+  claims: cv-01 cv-02 cv-03 cv-04
+  label: observed meters, inferred effect
+- id: cf-04
+  finding: Reviewers praise Clay's power and support and complain about the learning curve and credits. A product that grows more features and agents raises the effort to reach first value.
+  claims: cv-03
+  label: observed, excerpt only
+- id: cf-05
+  finding: Two open roles sit in the same team and ask for the same bar. One covers pre-sale demand and qualification; one covers post-sale health, churn and expansion for a usage priced product. Together they show Clay joins usage, revenue and customer data inside its own platform.
+  claims: cv-09 cv-10
+  label: observed, inferred reading
+- id: cf-06
+  finding: Clay's public numbers disagree with each other (price, customer count, staff). Any claim built on them needs the source named.
+  claims: cv-12
+  label: observed
+- id: cf-07
+  finding: No source reached shows conversion from free to paid, churn by plan, or the share of agency revenue. All are company data.
+  claims: none
+  label: unknown

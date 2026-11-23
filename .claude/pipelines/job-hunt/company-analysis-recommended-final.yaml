@@ -1,0 +1,156 @@
+name: company-analysis-recommended-final
+project: job-hunt
+version: 1
+updated: '2026-11-11'
+tags:
+- recommended final pipeline and workaround
+status: Recommended additive version; original pipelines remain available.
+purpose: Explain the business, compare consequential company-specific problems and design conditional solutions
+  or defer.
+trigger: Rahul requests analysis using an explicit completed research manifest path. Continue in that SAME run;
+  do not initialize a new one.
+upstream_pipelines:
+- company-research-recommended-final
+inputs:
+- name: Study contract
+  path: .claude/checklists/company-study-recommended-final.yaml
+  required: true
+  made_by: recommended final study
+- name: Run manifest
+  path: Work/job-hunt/company-research/<company>/recommended-final/<run>/run-manifest.yaml
+  required: true
+  made_by: recommended final study
+- name: Research dossier
+  path: Work/job-hunt/company-research/<company>/recommended-final/<run>/research.yaml
+  required: true
+  made_by: recommended final study
+responsible: main session
+skills: []
+tools:
+- .machine/scripts/check-company-study-recommended.py
+templates:
+- .claude/templates/company-study-recommended-final.template.yaml
+steps:
+- name: Read the manifest and assess evidence sufficiency
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Resolve exact dossier, claims, competitor and gap ledger paths from the active manifest. Recheck current
+    consequential facts if fresh claims are needed. Preserve research-case limits.
+  writes: []
+  check: All inputs exist and their scope and uncertainty support only the verdict being considered.
+- name: Reconstruct company and buyer systems
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Build distinct commercial sequences for each relevant entity and product. For every connection record actor,
+    input, action, owner, rule, tool, output and evidence or unknown. Describe founder strategy as stated context,
+    not assumed execution.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/commercial-system.yaml
+  check: Arrival through retention and expansion addressed; channel assets are not called operating motions or loops
+    without evidence.
+- name: Build the complete problem inventory
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Identify supported frictions and explicitly hypothesized stage-based risks. Keep all relevant problems,
+    including those not selected. Compare at least three plausible problems where evidence permits; state why fewer
+    if not.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/problem-inventory.yaml
+  check: Each has affected actor, company-specific facts, consequences, competing explanations and disconfirming
+    evidence.
+- name: Challenge assumptions and return for evidence
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Test rival explanations and seek evidence against favorite problem. Write targeted research requests when
+    missing facts can change selection. Return to new research pipeline; consume returned manifest revision and
+    rerun affected analysis. Before return, save an analysis checkpoint with pending selection and a manifest revision
+    naming it. Resume the checkpoint using the returned explicit manifest; do not reset the study.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/research-requests.yaml
+  - new analysis-checkpoint revision
+  - new manifest revision with research request and checkpoint paths
+  check: A circular return has a concrete unanswered question and termination condition; private evidence gaps lead
+    to bounded or defer verdict.
+- name: Select consequential problems and justify exclusions
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Choose one to three problems or none using evidence, consequence, timing, operator relevance and available
+    access. Do not force a demonstration or favor an existing build. Retain reasons for every deferred candidate.
+    Write the revised inventory with selection and exclusion reasons and a new manifest revision immediately.
+  writes:
+  - new problem-inventory revision in existing run
+  - new manifest revision with exact inventory path
+  check: Priority reasoning grounded in this company; unsupported stage patterns never promoted to confirmed need.
+- name: Design conditional solutions and test specificity
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: For each selected candidate compare no change, manual remedy and alternatives before proposing the smallest
+    useful intervention. Apply company substitution test and record company facts that change priority, workflow,
+    policy and integration design.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/solutions.yaml
+  check: Problem and intervention cannot survive unchanged by swapping company name; reusable components allowed
+    but never sufficient justification.
+- name: Separate commercial, policy and technical validation
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: For each proposed intervention define three distinct tests, evidence access, expected observations, failure
+    or stopping criteria and what passing cannot establish. A technical synthetic pass cannot settle need or policy
+    value. Persist all three test protocols into a new solutions revision, then issue its new manifest revision.
+  writes:
+  - new solutions revision in existing run
+  - new manifest revision with exact solutions path
+  check: Unexecuted tests remain proposals. No metric baseline, operator agreement or commercial improvement invented.
+- name: Review the analysis and record verdict
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Run an independent reviewer on evidence, counterarguments, company-specificity and this approach. Fix material
+    findings in new revisions and re-review. Save analysis report with selected or deferred verdict and active manifest
+    revision.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/analysis.yaml
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/analysis-review.yaml
+  check: No material findings unresolved; bounded cases and no-build decisions remain visible.
+output:
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/commercial-system.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/problem-inventory.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/research-requests.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/solutions.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/analysis.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/analysis-review.yaml
+  format: yaml
+  versioned: true
+approval: Internal study only. No external write, build, application or contact follows automatically. Per-company
+  presentation format and access must be authorized at execution.
+failure_and_retry: Follow contract gap loop. Preserve attempts and revisions. Repeated route failures retain unknowns;
+  material reviewer findings require new revisions and re-review. Never fabricate missing facts.
+done_when: All selected problems and interventions pass specificity and evidence checks, or selection is explicitly
+  deferred. Independent review has no unresolved material findings.
+evidence: Work/job-hunt/company-research/<company>/recommended-final/<run>/run-manifest.yaml and its latest explicitly
+  recorded revision; no rewrite or latest-file guessing.
+entry_arguments:
+- company
+- new run name for initial research only
+- explicit active manifest path for every later stage or research return
+- explicit research-requests path for research return only
+input_resolution: The explicit active manifest argument is authoritative. Input paths below illustrate initial artifacts
+  only. Resolve and check actual artifact paths from supplied manifest, including revised paths. Generic check-pipeline
+  cannot validate this argument or run placeholder; execute semantic handoff checks before work.

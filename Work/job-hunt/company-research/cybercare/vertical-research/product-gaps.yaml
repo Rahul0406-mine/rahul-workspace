@@ -1,0 +1,15 @@
+checked: '2026-11-19'
+note: All points are what could not be found publicly, not what the product lacks.
+gaps:
+- id: cy-g01
+  gap: No product name, page, pricing or documentation for the standalone AI agent; homepage describes an Agentic support platform with Book a demo only.
+- id: cy-g02
+  gap: No independent customer reference outside Nord and Tesonet group brands; a prospect cannot verify results.
+- id: cy-g03
+  gap: Headline numbers conflict across sources (4, 4.7, 11, 15 million cases; 370 to 450 staff), which a careful buyer would notice.
+- id: cy-g04
+  gap: No published results from the six week chatbot build, so no benchmark against Fin, Decagon or Sierra resolution rates.
+- id: cy-g05
+  gap: Public voice is two blog posts in September 2025; no product marketing found for the launch (a Product Marketing Manager role is open).
+- id: cy-g06
+  gap: Team label for the role is Brand Marketing and Events; unclear whether outbound belongs to marketing or sales and who the Head of Go-to-Market reports to.

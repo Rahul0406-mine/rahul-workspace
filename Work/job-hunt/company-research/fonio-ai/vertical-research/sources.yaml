@@ -1,0 +1,25 @@
+checked: '2026-11-19'
+note: Read means the fetch tool opened the page and summarised it (not a human reading); excerpt means a search result summary only. Not reached are listed last.
+sources:
+- {id: s-01, url: 'https://api.ashbyhq.com/posting-api/job-board/fonio?includeCompensation=true', what: Ashby board interface, live status of all postings, read in full as data, saved in raw/}
+- {id: s-02, url: 'https://jobs.ashbyhq.com/fonio/f1b58a35-d9c9-43bb-958a-c1496329b991', what: apply page; renders by script, only the title came back}
+- {id: s-03, url: 'https://www.fonio.ai', what: home page, read}
+- {id: s-04, url: 'https://www.fonio.ai/pricing', what: pricing page, read}
+- {id: s-05, url: 'https://www.fonio.ai/en/news-cool-stuff/pr-14mio-seed-funding-20vc/', what: seed round press release 2026-06-09, read}
+- {id: s-06, url: 'https://www.fonio.ai/en/news-cool-stuff/fonio-ai-surpasses-10-million-arr-in-under-12-months-and-grows-to-more-than-80-employees', what: 10 million dollar release 2026-08-11, read}
+- {id: s-07, url: 'https://thenextweb.com/news/fonio-ai-10-million-arr-vienna-voice-ai', what: independent press, exclusive, read}
+- {id: s-08, url: 'https://sacra.com/c/fonio-ai/', what: analyst estimates, read}
+- {id: s-09, url: 'https://omr.com/de/daily/tech-check-staffel-2-fonio', what: founder interview write-up with growth channels, read}
+- {id: s-10, url: 'https://www.ringly.io/blog/fonio-ai-alternatives', what: rival authored comparison, read; interested source}
+- {id: s-11, url: 'https://www.famulor.io/blog/the-best-fonioai-alternative-2026-a-detailed-comparison-of-ai-phone-assistants', what: rival authored comparison, excerpt only}
+- {id: s-12, url: 'https://www.capterra.com/p/10025797/fonio-ai/reviews/ and https://omr.com/de/reviews/product/fonio-ai/all', what: review platforms, excerpts only}
+- {id: s-13, url: 'https://www.startbase.com/mediathek/future-weekly/522-daniel-keinrath-ueber-voice-ai-reko-35f403c014/ and the Jungunternehmer podcast episode', what: interviews, excerpts only}
+- {id: s-14, url: 'https://www.vestbee.com/insights/articles/fonio-ai-secures-3-m', what: angel round, excerpt only}
+not_reached:
+- Application form fields
+- Deutsche Startups interview 2026-07-13 (blocked, HTTP 403)
+- Company and founder LinkedIn and X posts, YouTube (only seen through search excerpts)
+- Fonio blog index (HTTP 404 at /en/blog), changelog, help center, partner program page
+- Trustpilot, G2 and full review pages; any churn or gross margin data
+- Rival pricing pages for Parloa, Retell, Synthflow, Vapi, HappyRobot, Aaron.ai (not opened)
+- Employee reviews (Glassdoor, Kununu)

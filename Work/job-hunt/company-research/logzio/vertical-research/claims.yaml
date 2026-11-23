@@ -1,0 +1,135 @@
+checked: '2026-11-14'
+claims:
+- id: lz-c01
+  claim: The GTM Engineer - Marketing role is open now
+  evidence: 'observed: Lever page shows Apply button; board api lists it; created 2026-11-04'
+  source: s01, s03
+  speaker: employer
+- id: lz-c02
+  claim: Workplace is hybrid in Tel Aviv, days in office not stated
+  evidence: 'observed: Lever workplace type hybrid; no days given'
+  source: s01, s04
+  speaker: employer
+- id: lz-c03
+  claim: No pay is stated
+  evidence: observed absence in the posting page and the Lever record (two places)
+  source: s01, s04
+  speaker: employer
+- id: lz-c04
+  claim: The company is building an account-based go-to-market engine for 2027 and the hire owns the marketing
+    side up to the handoff to sales
+  evidence: 'claimed: posting'
+  source: s01
+  speaker: employer
+  limitation: a posting proves requested work, not a failing current process
+- id: lz-c05
+  claim: Revenue operations owns Salesforce, sales process, pipeline reporting and forecasting
+  evidence: 'claimed: posting'
+  source: s01
+  speaker: employer
+- id: lz-c06
+  claim: 'Only three roles are open: this one, Head of Business Operations (Tel Aviv, created about 2026-10-18)
+    and Solution Engineer (Boston, about 2026-10-25)'
+  evidence: 'observed: board api, dates computed from createdAt'
+  source: s03
+  speaker: employer
+- id: lz-c07
+  claim: OrionIQ, the agentic observability platform, launched 2026-04-09 after six months in beta with
+    dozens of customers
+  evidence: 'claimed: company release via search summary'
+  source: s17, s08
+  speaker: company
+- id: lz-c08
+  claim: Agentic observability is priced at 10 dollars per million tokens or per agent workflow invocation,
+    on top of per gigabyte, per series and per span meters
+  evidence: 'observed: pricing page'
+  source: s06
+  speaker: company
+- id: lz-c09
+  claim: The pricing page lists distributed tracing at 0.16 dollars per million spans and also a promotional
+    0.30 dollars per ingested gigabyte per day for tracing, in different units
+  evidence: 'observed: pricing page summary; the inconsistency may be a summary artefact'
+  source: s06
+  speaker: company
+  limitation: not re-read in raw html
+- id: lz-c10
+  claim: Monthly billing costs 1.2 times annual billing; usage above plan is billed on demand at 1.4 times
+    the subscription cost
+  evidence: 'observed: pricing page'
+  source: s06
+  speaker: company
+- id: lz-c11
+  claim: Cost is the most cited complaint in review summaries; one reviewer moved to another platform
+    because of price; dashboards and integrations flagged as top cons by an automatic summary
+  evidence: claimed by reviewers via a search summary; auto-generated pros and cons from a small sample
+  source: s15
+  speaker: independent customers (weak)
+  limitation: G2 pages not opened
+- id: lz-c12
+  claim: G2 average rating is 4.5 out of 5 from 171 reviews
+  evidence: claimed via search summary
+  source: s15
+  speaker: third party
+  limitation: not verified on the G2 page
+- id: lz-c13
+  claim: Rival pages call Logz.io expensive and operationally heavy at scale because it is built on the
+    ELK stack, and cite difficult onboarding
+  evidence: claimed by Better Stack (updated 2026-03-16) and Dash0 (2026-08-26)
+  source: s12, s13
+  speaker: competitors, interested
+  limitation: both vendors sell a rival product
+- id: lz-c14
+  claim: Logz.io claims Datadog users can trim 40 to 90 percent of their bill and that Datadog agents
+    only talk to Datadog while Logz.io is built on OpenTelemetry, Prometheus and an ELK compatible foundation
+  evidence: 'claimed: Logz.io page 2026-10-12; Datadog statements not verified'
+  source: s11
+  speaker: company, interested
+- id: lz-c15
+  claim: First customer above 1 trillion dollars market capitalisation announced 2026-02-18; customer
+    unnamed; no revenue, headcount or growth numbers given
+  evidence: claimed
+  source: s10
+  speaker: company
+- id: lz-c16
+  claim: Founded 2014 in Tel Aviv; United States headquarters in Boston since 2018; four funding rounds
+    on the about page totalling 99 million dollars
+  evidence: claimed
+  source: s07
+  speaker: company
+- id: lz-c17
+  claim: Aggregators give total funding between 115 and 143 million dollars including a 2020 Series E
+    of 23 million; no 2025 or 2026 round found
+  evidence: claimed by aggregators via snippets
+  source: s14, s17
+  speaker: third party
+  limitation: see lz-conflict-funding in company.yaml
+- id: lz-c18
+  claim: Tomer Levy is chief executive and co-founder (named in the 2026-02-18 release)
+  evidence: observed in a company release read in full
+  source: s10
+  speaker: company
+- id: lz-c19
+  claim: Blog index shows posts on artificial intelligence observability, telemetry cost management, security
+    incidents and an AWS re:Invent preview; the 600 plus platforms OrionIQ connection post is dated 2026-08-13
+    per a search result
+  evidence: observed titles; dates not shown on the index
+  source: s09, s17
+  speaker: company
+- id: lz-c20
+  claim: Nothing from Reddit or Hacker News was found for the company
+  evidence: not found in the sources searched (one targeted search; absence not established)
+  source: s18
+  speaker: n/a
+- id: lz-c21
+  claim: New Relic prices ingest at 0.40 dollars per gigabyte pay as you go with 100 gigabytes free a
+    month; its go to market role is likely closed (removed 2026-11-04 per a third party)
+  evidence: claimed in the workspace study of New Relic
+  source: s19
+  speaker: workspace first pass
+  limitation: unreviewed
+- id: lz-c22
+  claim: Datadog reportedly unveiled over 100 features at its June 2026 conference, mostly under the Bits
+    agent suite
+  evidence: claimed by Logz.io about Datadog, not verified
+  source: s11
+  speaker: company, interested

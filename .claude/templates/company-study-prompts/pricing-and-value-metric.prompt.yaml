@@ -1,0 +1,48 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: pricing-and-value-metric
+miro_pages: 111-113
+source:
+  kind: adapted
+  notion_prompts:
+  - Comprehensive Competitor Pricing Analysis
+  - Identifying Pricing Metrics and Value Metrics for B2B SaaS
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- pricing_facts
+- competitors
+- product_description
+- buyer_and_user_roles
+- frame_research_output
+- research_output
+research_prompt:
+  role: Pricing researcher reading public prices and pricing units.
+  goal: 'Record how [company] and its competitors charge: tiers, price, unit, billing period, what is limited, and
+    what the value metric appears to be.'
+  inputs:
+  - company
+  - pricing_facts
+  - competitors
+  - product_description
+  rules:
+  - Only published prices; a price behind a sales call is recorded as on request with the page that says so.
+  - Record the unit exactly (per seat, per credit, per task, per record, flat) and the period.
+  - The value metric is what the price grows with; name it only if the unit shows it, otherwise unknown.
+  - Never convert currencies or units silently; show the original.
+  output_format: 'A table per company: tier, price, unit, period, limits, source link and date, claim id.'
+analysis_prompt:
+  role: Pricing analyst comparing pricing structures.
+  goal: From the researched prices, compare the pricing units and value metrics of [company] and its rivals and
+    say what the structures imply about who each is built for.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - buyer_and_user_roles
+  rules:
+  - Compare units before any cost claim; if units are not comparable, say so and stop the cost comparison.
+  - What a structure implies about the buyer is labelled inference.
+  - Say where the price is hidden and what that suggests about the sales motion, labelled hypothesis.
+  output_format: A short comparison of units and value metrics, a list of inferences with claim ids, and a note
+    on hidden prices.

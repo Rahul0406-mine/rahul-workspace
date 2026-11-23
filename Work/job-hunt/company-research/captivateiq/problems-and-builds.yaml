@@ -1,0 +1,123 @@
+checked: 2026-11-13
+ranking_rule: size plus impact; ties to impact then size; evidence label shown, never
+  changes rank (decision 237)
+problems:
+- rank: '1'
+  problem: The commission and sales planning category is crowded and may be commoditising,
+    with rivals claiming faster setup or lower cost and buyers asking whether to build
+    it themselves with coding agents
+  size: '5'
+  impact: '5'
+  label: inferred
+  claims: cv-11 cv-15 cv-16 cf-01
+- rank: '2'
+  problem: Real implementation time and cost may run longer than the company's 'weeks'
+    claim, delaying value and slowing sales cycles
+  size: '4'
+  impact: '5'
+  label: observed conflict (sources disagree)
+  claims: cv-06 cf-02
+- rank: '3'
+  problem: Compensation agents may not reduce errors and key-person risk enough to
+    justify reliance; Comp Builder and Rev Planning are generally available according
+    to the October release, while independent outcome evidence remains unavailable
+  size: '4'
+  impact: '5'
+  label: inferred
+  claims: cv-10 cv-23 cv-36 cv-44 cf-03
+- rank: '4'
+  problem: Rivals publish 'CaptivateIQ alternatives' pages with faster-setup and lower-cost
+    claims; the narrative is contested, search position unmeasured
+  size: '4'
+  impact: '4'
+  label: observed pages, inferred effect
+  claims: cv-11 cv-12 cf-01
+- rank: '5'
+  problem: Expansion from commissions into planning (capacity, quota, territory) may
+    lag commission adoption
+  size: '4'
+  impact: '4'
+  label: inferred
+  claims: cv-01
+- rank: '6'
+  problem: Agentic outbound and a shared context layer for the company's own pipeline
+    may not yet exist, so pipeline depends on human development teams
+  size: '4'
+  impact: '4'
+  label: inferred from posting
+  claims: posting cv-14
+- rank: '7'
+  problem: Support or managed services reliance may frustrate admins
+  size: '3'
+  impact: '4'
+  label: reported by one user and rivals
+  claims: cv-12 cv-11
+- rank: '8'
+  problem: Dashboard speed and formula complexity may limit large customers
+  size: '3'
+  impact: '4'
+  label: claimed by rivals
+  claims: cv-11
+- rank: '9'
+  problem: Custom-only pricing and an unpublished setup fee may slow evaluation while
+    rivals publish rates
+  size: '3'
+  impact: '4'
+  label: observed
+  claims: cv-04 cv-05
+- rank: '10'
+  problem: Public counts and titles differ (teams, reviews, chief executive roles)
+  size: '3'
+  impact: '3'
+  label: observed
+  claims: cv-03 cv-17
+  historical_rank: '11'
+builds:
+- for_problem: '6'
+  name: Agent output quality and source-reference system for GTM agents
+  summary: A shared context layer plus a regression suite that checks every agent
+    output against cited sources before it reaches a seller or prospect; the posting
+    asks for both the knowledge layer and quality controls
+  scope_note: Addresses internal sales and marketing agents, not compensation calculation
+    accuracy in problem 3.
+  selection: conditional proposal for investigation
+- for_problem: '1'
+  name: Switching and evaluation signal system
+  summary: Detect accounts likely evaluating or replacing a commission tool from public
+    signals (job posts naming rivals, review activity, funding, headcount) and route
+    to outbound with evidence; hard part is signal to account mapping and false positives
+  selection: conditional proposal for investigation
+- for_problem: '2'
+  name: Implementation complexity scoring before the sale
+  summary: Estimate expected implementation length from public proxies of a prospect's
+    plan complexity so the offer and message match reality; validated against real
+    project logs only with company data
+  selection: conditional proposal for investigation
+- for_problem: '4'
+  name: Alternatives page claim diff and answer-engine tracker
+  summary: Track rival pages about CaptivateIQ, diff their claims against current
+    product facts, and measure which version search and answer engines repeat
+  selection: retained unselected outline
+- for_problem: '5'
+  name: Planning expansion signal graph
+  summary: Find commission customers showing planning needs (hiring sales planning
+    or territory roles, new regions) as expansion triggers; needs product usage for
+    real validation
+  selection: retained unselected outline
+proposal_selection_reason: 'Three conditional proposals retained for investigation:
+  role-grounded internal agent quality (problem 6), competitive evaluation signals
+  (problem 1), and implementation scoping (problem 2). The lower-ranked role workflow
+  comes first because its owner and requested intervention are explicit in the posting;
+  deployment value and existing review coverage remain untested. Highest-impact company
+  risks remain ranked separately. No build or application is authorized.'
+research_gaps:
+- problem: Current financing and investment capacity are not established by the sources
+    read; absence of a later funding announcement does not establish financial constraint
+  size: '3'
+  impact: '4'
+  label: unknown
+  claims: cv-07 cv-08
+  historical_rank: '10'
+  disposition: research gap, not an evidenced company constraint
+  historical_score_note: Prior size and impact retained only as history, not as an
+    active problem rank.

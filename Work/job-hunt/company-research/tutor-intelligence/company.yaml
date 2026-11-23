@@ -1,0 +1,34 @@
+company: Tutor Intelligence
+domain: tutorintelligence.com
+checked: "2026-11-19"
+vertical: "Robotics as a service for factories and warehouses: mobile arm robots for palletizing, case picking and e-commerce item picking, sold by the hour or by the pick, with remote human operators and a fleet learning loop"
+review_status: "first pass, no independent review"
+identity_check: "Confirmed from the company's own site (tutorintelligence.com, read 2026-11-19) and the Lever board. Robotics research and deployment company, founded at MIT, headquartered in Watertown, Massachusetts. Not an education tutoring company despite the name."
+facts:
+- id: ti-01
+  fact: "Products: Cassie (single arm mobile robot for palletizing, depalletizing, case picking) and Sonny (two arm mobile robot for e-commerce each picking). Data factory called DF1."
+  label: "claimed, company home page read 2026-11-19"
+- id: ti-02
+  fact: "Pricing: from 14 dollars an hour, usage based by the hour or by the pick, no upfront cost; or buy outright with an annual service plan; month to month terms. Search summary reports 14 to 18 dollars an hour."
+  label: "claimed, company page; 14 to 18 range from a search summary of a trade article, not read in full"
+- id: ti-03
+  fact: "Funding: 75 million dollar Series B led by Andreessen Horowitz announced 2026-11-02; total raised 117 million; Series A 34 million led by Union Square Ventures (2025-12-01); Neo led seed."
+  label: "claimed, company banner and several news sites; one directory lists a conflicting 40.5 million Series B in 2025 which looks unreliable"
+- id: ti-04
+  fact: "Scale: robots in almost four times as many facilities as a year ago; nearly a third of new deployments went to existing customers; target more than 1,000 robots under contract by end of 2027. Current robot count, revenue and valuation not disclosed."
+  label: "claimed, The Next Web article read 2026-11-19"
+- id: ti-05
+  fact: "Headcount: the posting says team of 160+. The Lever board lists about 80 open roles."
+  label: "claimed, posting and board"
+- id: ti-06
+  fact: "Customers: no named customers on the site. Claims range from family owned manufacturers to Fortune 50 third party logistics firms; goods handled include cereals, snacks, cosmetics, toys."
+  label: "claimed"
+- id: ti-07
+  fact: "Operating model: remote human operators called tutors guide robots when needed; completed tasks become training data for the company's own models. Operators may be overseas per a trade article summary."
+  label: "claimed, trade coverage via search summary"
+- id: ti-08
+  fact: "Founders: Josh Gruenstein (chief executive) and Alon Kosowsky-Sachs; started at MIT CSAIL."
+  label: "claimed, news article"
+not_reached:
+- "Company about page, newsroom, customer case pages, LinkedIn, X, YouTube, G2 or Glassdoor were not read."
+- "Trade articles from The Robot Report, Manufacturing Dive and Automate were seen only as search summaries."

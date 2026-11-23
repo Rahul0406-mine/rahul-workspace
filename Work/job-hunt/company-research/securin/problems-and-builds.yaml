@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul experience never lower
+  a rank or the build (decision 237). Conditional risks, not proven failures.
+problems:
+- rank: 1
+  problem: 'Research and intelligence content may not be turned into tracked pipeline: zero day pages,
+    glossary and database draw security visitors but source to revenue tracing is a stated hire goal.'
+  size: 5
+  impact: 5
+  label: inferred from posting and homepage
+  build: 'A hypothetical signal map on public data: map public vulnerability pages and article topics
+    to account and persona signals, score them, route to an owner with a draft for approval. Labelled
+    hypothetical; no Securin data used.'
+- rank: 2
+  problem: The go-to-market system stack is unsettled (HubSpot and Zoho both named, headless plan) so
+    customer data may be split, hurting forecasting and churn visibility.
+  size: 4
+  impact: 5
+  label: inferred from posting
+  build: A one page data model proposal for a single customer record with clean handoffs between marketing,
+    sales and customer success, with a small working example in HubSpot sandbox or a spreadsheet.
+- rank: 3
+  problem: A new multi-product platform launched in September 2026 without public pricing or customer
+    proof, in a market of far larger vendors, may need clearer outbound relevance.
+  size: 4
+  impact: 4
+  label: inferred
+  build: A hypothetical outbound brief for the public sector and managed service segment using public
+    data, with enrichment and approval steps.
+evidence_note: All builds would use public or synthetic data and be labelled hypothetical; none claims
+  access to Securin systems.

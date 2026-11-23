@@ -1,0 +1,63 @@
+checked: '2026-11-15T15:50:04'
+sources:
+- id: source-1
+  url: https://montopay.com/career-in-monto/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Employer role section and separate engineering section
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-2
+  url: https://montopay.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Product positioning, customer claims and demo route
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-3
+  url: https://www.billtrust.com/products/automated-invoicing-software/ap-portal-delivery
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: search-page content; not separately reopened
+  locator: Direct alternative for invoice portal delivery
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification. Owning-page content came through search output; label not a separate page open.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/monto/company-research/monto/raw/web-read-4102892297.json
+  failed_shell_snapshot:
+    company: monto
+    url: https://www.billtrust.com/products/automated-invoicing-software/ap-portal-delivery
+    status: 403
+    saved: .machine/archive/Building Archive/sixth-ten-research/monto/company-research/monto/raw/additional-4102892297.html
+- id: source-4
+  url: https://www.invoicebutler.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Invoice Butler offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: source-5
+  url: https://getfinero.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Finero offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: source-6
+  url: https://www.highradius.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: HighRadius offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: source-7
+  url: https://www.esker.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Esker offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: source-8
+  url: https://montopay.com/miro-customer-story/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Customer evidence attempt
+  limitation: 'Company-published customer story, November 4, 2026: Miro reports more than 630 hours saved and almost
+    ten days lower days sales outstanding over four years. This is attributed customer testimony selected by Monto,
+    without an independent counterfactual. It supports a portal-friction buying situation; it does not prove the
+    outreach system is deficient.'
+retrieval_log: .machine/archive/Building Archive/sixth-ten-research/recovery/monto-retrieval.json

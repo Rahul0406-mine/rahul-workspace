@@ -1,0 +1,20 @@
+company: Marqeta
+checked: '2026-11-19'
+identity:
+  legal_name: "Marqeta, Inc."
+  website: https://www.marqeta.com/
+  listing: "NASDAQ: MQ, listed since 2021 (company home page, observed)"
+  sec_central_index_key: "1522540 (from SEC filing URLs, observed)"
+  status: listed
+  identity_verified: "yes: home page, careers board name marqeta-inc and SEC filings all describe a card issuing platform"
+  headquarters: "unknown from sources read; the board lists New York and Oakland offices for some roles"
+what_it_does: "Enterprise card issuing and payment processing platform plus program management, sold to companies launching or growing card programs (expense management, commercial banking, supplier payments, credit, digital banking). Observed, home page."
+scale:
+  employees: "938 as of December 31, 2025 (annual report, observed)"
+  total_processing_volume_2025: "about 383 billion dollars, up 31 percent (earnings release excerpt)"
+  net_revenue_2025: "625 million dollars, up 23 percent (earnings release excerpt)"
+  net_income_2025: "GAAP net loss of 14 million; adjusted EBITDA 110 million (earnings release excerpt)"
+  q3_2026: "net revenue 176 million, up 8 percent; gross profit up 7 percent (news summary of the 8-K)"
+concentration: "Block was 45 percent of 2025 net revenue, 47 percent of 2024 and 68 percent of 2023 (annual report, observed)"
+leadership: "Chief executive Mike Milotich per news coverage (search excerpt, not verified on company site)"
+funding: "public company; funding rounds not relevant"

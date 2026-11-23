@@ -1,0 +1,39 @@
+company: FlowGen Labs
+company_key: flowgenlabs
+checked: '2026-11-14'
+status: first pass, no independent review
+identity:
+  legal_name_on_site: FlowGen Labs, Inc.
+  legal_name_source: footer of flowgenlabs.com, copyright 2026
+  website: https://flowgenlabs.com
+  website_check: canonical tag on the marketing pages names flowgenlabs.com; the Ashby board footer link and the DBOS case study both point to flowgenlabs.com; the careers link on the site points to the same Ashby board that holds the role (observed, 2026-11-14)
+  other_hosts_seen: fgl-landing.pages.dev and flowgenlabs-landing.pages.dev (preview hosts of the same site, surfaced by search engines)
+  not_the_same_company:
+    - FlowGen in Berlin, 1.4 million dollar seed in 2024 (search summary, not opened)
+    - FlowLabs in Palo Alto, healthtech, 5 million dollar seed October 2025 (search summary, not opened)
+    - flowgent.ai, white glove agent service (search result, not opened)
+  confidence_identity: high that the Ashby board, flowgenlabs.com and the SAP partner listing are one company
+vertical: Enterprise software, agentic AI for ERP (SAP first; also NetSuite, Dynamics 365, QuickBooks), finance and operations workflows at large enterprises
+what_it_sells: Autonomous agents that run inside a customer's ERP, built from a process graph reconstructed from transaction history, executed as natural-language Agent Operating Procedures (claimed, site)
+customers_named:
+  - Veritiv (quote from Sandy Iyer, Senior Director Digital and Enterprise Applications; 9 million dollars plus annual process savings; four weeks to deploy; all company published)
+  - PDCL (listed in footer and an anchor named customers-pacific; page not read)
+funding:
+  statement: unknown from a primary source
+  third_party_claim: Wellfound shows 8 million dollars in one seed round dated June 2026 (search summary; page itself returned HTTP 410)
+  posting_record: says unfunded (the record was not based on a source found in this pass)
+  hint: an older Founding Engineer posting was published through the Pear VC job board and says "well-funded SF Bay Area startup backed by tier-1 investors" (Built In page read, repost about three months old)
+  conclusion: the record value unfunded is contradicted by company wording and a third party figure; amount and investors unconfirmed
+size:
+  statement: 11 to 50 employees (Wellfound listing summary, third party claim); 11 open roles on the Ashby board on 2026-11-14 (observed)
+  headcount_exact: unknown
+founders:
+  - name: Hemang Rajvanshy
+    title: Cofounder and CTO
+    source: flowgenlabs.com blog post of 2026-07-15 and DBOS case study (observed)
+  - name: other cofounders and chief executive
+    title: not found
+headquarters: San Francisco, California (Ashby address and SAP partner profile snippet)
+compliance_claimed: SOC 1 and SOC 2 Type I and II, SOX ready (trust center, claimed)
+subprocessors_listed: Amazon Web Services, Anthropic, GitHub, Google, OpenAI (trust center, observed)
+partners: SAP partner directory listing (snippet only; profile returned HTTP 403); DBOS (infrastructure vendor, case study)

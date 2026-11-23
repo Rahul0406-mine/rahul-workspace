@@ -1,0 +1,20 @@
+checked: '2026-11-19'
+findings:
+- id: vg-f01
+  finding: Vega here is vegaclaims.com, an AI-native claims TPA in New York. The Ashby board slug vegatech and the domain vegatech.ai belong to a different company (Gibraltar). Any research or outreach keyed on vegatech.ai would target the wrong company.
+  evidence: observed
+- id: vg-f02
+  finding: The role is open (board lists it, apply page responds) but has been listed since 2026-08-12, about three months. The employer is hiring a whole go to market team at the same time.
+  evidence: observed
+- id: vg-f03
+  finding: Funding is unverified. Investors General Catalyst, Lightspeed and Valor are company claims only. The 185 million figure on directories matches a different Vega.
+  evidence: observed conflict, inferred cause
+- id: vg-f04
+  finding: The market is a nameable list of carriers, managing general agents, self-insured entities and captives, so the role is account mapping and signal building, not volume lead generation. The signals named are insurance specific (claims leadership change, loss ratio, renewal window, RFP, state expansion).
+  evidence: observed in posting
+- id: vg-f05
+  finding: The competitor field is crowding and heavily funded. Reserv raised 125 million in May 2026 and Corgi launched a TPA in June 2026, so differentiation and proof are the commercial problem the first hire serves.
+  evidence: claimed by press summaries
+- id: vg-f06
+  finding: The role is four days a week onsite in New York at 140K to 180K plus equity. Remote preference does not reject it; it is a poor match for remote focus and India eligibility is unknown.
+  evidence: observed

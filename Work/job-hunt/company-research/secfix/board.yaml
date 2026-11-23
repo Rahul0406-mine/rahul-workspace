@@ -1,0 +1,113 @@
+company: Secfix
+review_label: "Old format study: not independently reviewed in the new format. Built from research.md and its corrections only."
+checked: 2026-11-11
+source_note: "Built from research.md, research-corrections.md, commercial-sequence.md, problem-brief.md and review-resolution.md in this folder."
+frames:
+- id: strategy-one-pager
+  name: Strategy one pager
+  cards:
+  - {text: "Market: security compliance for small and mid-sized European companies that need a certificate to sell to larger customers.", kind: claimed, ref: "research.md section 1 and 2"}
+  - {text: "Customer: European small and mid-sized firms, today mostly regulated sectors such as banking, finance and energy.", kind: claimed, ref: "research.md section 7"}
+  - {text: "Product: compliance software with security experts as a service; certification in weeks instead of months.", kind: claimed, ref: "research.md section 1"}
+  - {text: "Stated goal of the chief executive: become the leading end to end security and compliance provider in Europe, land then expand.", kind: claimed, ref: "research.md section 7"}
+  - {text: "Focus found: central account data, scoring and routing for the first go to market engineer; severity unknown.", kind: inferred, ref: "problem-brief.md, research-corrections.md"}
+- id: swot
+  name: SWOT
+  cards:
+  - {text: "Strength: $17 million raised in total, a Series A in February 2026, offices in Berlin and Munich.", kind: claimed, ref: "research.md section 4"}
+  - {text: "Weakness: public list prices not found; the pricing page returned an error on 2026-11-11.", kind: observed, ref: "research.md section 10.3"}
+  - {text: "Opportunity: new rules to cover (NIS2, DORA, EU AI Act, ISO 42001) named in the chief executive's plan.", kind: claimed, ref: "research.md section 4"}
+  - {text: "Threat: Vanta and Drata lead with autonomous agents and enterprise scale.", kind: observed, ref: "research.md section 10.3"}
+- id: market-problem-map
+  name: Market and problem map
+  cards:
+  - {text: "Small companies x slow certification: pain high by the company's own claim; willingness to buy unknown.", kind: inferred, ref: "research.md section 10.1"}
+  - {text: "Mid-sized companies x deals stalling on security reviews: pain high by the company's own claim.", kind: inferred, ref: "research.md section 10.1"}
+  - {text: "Regulated firms x new rules: pain medium, hypothesis; no source says they buy for this reason.", kind: inferred, ref: "research.md section 10.1"}
+  - {text: "Existing customers x the program after the first certification: a question to check, not a neglected segment.", kind: unknown, ref: "research-corrections.md"}
+- id: customer-profile
+  name: Customer profile
+  cards:
+  - {text: "Small European firm needing a certificate to win an enterprise deal; company says certification used to take 12 to 18 months.", kind: claimed, ref: "research.md section 2"}
+  - {text: "Mid-sized firm wanting enterprise trust without stalled security reviews.", kind: claimed, ref: "research.md section 7, mid-market page"}
+  - {text: "Needs, pains and goals in the customers' own words: only vendor published stories were read.", kind: unknown, ref: "research-corrections.md"}
+- id: decision-making-unit
+  name: Decision making unit
+  cards:
+  - {text: "Initiator: a founder or sales leader whose enterprise deal is blocked by a missing certificate.", kind: inferred, ref: "research.md section 10.2"}
+  - {text: "User: the person who gathers evidence and runs the checklist; title unknown.", kind: inferred, ref: "research.md section 10.2"}
+  - {text: "Decision maker: probably the founder in a small company; Secfix sells through free founder consultations.", kind: inferred, ref: "research.md section 10.2"}
+  - {text: "Buyer and gatekeeper: unknown.", kind: unknown, ref: "research.md section 10.2"}
+- id: customer-journey
+  name: Customer journey
+  flow: true
+  cards:
+  - {text: "Arrival: blog, customer stories, founder posts, events. Link to acquired prospects unknown.", kind: unknown, ref: "commercial-sequence.md step 1"}
+  - {text: "Trigger: customer stories tie certification to enterprise sales or a partnership requirement.", kind: claimed, ref: "commercial-sequence.md step 2"}
+  - {text: "Value: compliance and certification support; experience for a new prospect unknown.", kind: claimed, ref: "commercial-sequence.md step 3"}
+  - {text: "Approval and payment: who signs and the conversion are unknown; a blog gives 10,000 to 30,000 euros.", kind: unknown, ref: "commercial-sequence.md steps 4 and 5"}
+  - {text: "Retention and expansion: a land and expand statement only; renewals unknown.", kind: unknown, ref: "commercial-sequence.md step 6"}
+- id: gtm-motions
+  name: Go to market motions
+  cards:
+  - {text: "Outbound: business development roles and a hiring day in Munich; the posting wants it signal based.", kind: observed, ref: "research.md section 10.4"}
+  - {text: "Community and events: security leaders dinner with a cloud partner on 2026-05-07.", kind: observed, ref: "research.md section 4"}
+  - {text: "Inbound: blog articles and a free founder consultation; date of the latest post unknown.", kind: observed, ref: "research.md section 10.4"}
+  - {text: "Paid digital, account based marketing, product led growth: not searched.", kind: unknown, ref: "research.md section 10.4"}
+- id: funnel-actions
+  name: Funnel actions
+  flow: true
+  cards:
+  - {text: "Acquisition: content and customer stories are assets; outbound work is signalled in the posting.", kind: observed, ref: "research-corrections.md"}
+  - {text: "Activation: not found; no free trial seen on the pages read.", kind: unknown, ref: "research.md section 10.4"}
+  - {text: "Retention: not found.", kind: unknown, ref: "research-corrections.md"}
+  - {text: "Referral: not found.", kind: unknown, ref: "research.md section 10.4"}
+  - {text: "Revenue: annual subscription by company size and framework; no public price list.", kind: claimed, ref: "research.md section 2"}
+- id: growth-loop
+  name: Growth loop
+  empty_reason: A growth loop is not established by recorded evidence. Review badges and trust pages are possible assets, not shown to bring in buyers.
+- id: competitor-table
+  name: Competitor table
+  cards:
+  - {text: "Secfix: certification in weeks with security experts; European rules; price not published.", kind: claimed, ref: "research.md section 10.3"}
+  - {text: "Vanta: an artificial intelligence agent as a governance engineer; startups to enterprise.", kind: observed, ref: "research.md section 10.3"}
+  - {text: "Drata: agentic trust management; 8,500 plus customers and 4.8 on G2 (company claim).", kind: claimed, ref: "research.md section 10.3"}
+  - {text: "Sprinto: page could not be fetched; only a competitor written page describes it.", kind: unknown, ref: "research.md section 10.3"}
+- id: competitor-positioning
+  name: Competitor positioning
+  cards:
+  - {text: "Vanta and Drata lead with autonomous agents and enterprise scale; Secfix leads with speed and human experts for European rules.", kind: inferred, ref: "research.md section 10.3"}
+  - {text: "Whether buyers care about that difference is unknown; messaging clarity was not scored.", kind: unknown, ref: "research.md section 10.3"}
+- id: pricing-and-value-metric
+  name: Pricing and value metric
+  cards:
+  - {text: "Annual subscription by company size and framework; automation led certification at 10,000 to 30,000 euros in a company blog.", kind: claimed, ref: "research.md section 2"}
+  - {text: "Public list prices of Secfix, Vanta and Drata: not found on the pages read.", kind: unknown, ref: "research.md section 10.3"}
+- id: value-proposition
+  name: Value proposition
+  cards:
+  - {text: "Job: be certified in weeks so an enterprise deal can close.", kind: inferred, ref: "research.md section 10.1"}
+  - {text: "Pain relievers: a checklist of 250 plus checks, vendor, risk and policy management, experts who run the program.", kind: claimed, ref: "research.md section 1"}
+  - {text: "Gains stated by the company and not checked: 90 percent less compliance work, sales cycles 3 times faster.", kind: claimed, ref: "research.md section 7"}
+- id: problem-space
+  name: Problem space
+  cards:
+  - {text: "Employer's words: team members keep separate data and outreach setups; central account data, scoring, routing and reliability are wanted.", kind: claimed, ref: "problem-brief.md"}
+  - {text: "Candidate problem: duplicate account records make ownership unreliable. Strongest role fit, severity unknown.", kind: inferred, ref: "research-corrections.md"}
+  - {text: "Rival explanations: existing tools may already work, or coverage and territory policy matter more.", kind: inferred, ref: "research-corrections.md"}
+- id: sticky-stack
+  name: Sticky stack
+  empty_reason: No evidence read on switching cost or lock in beyond integrations being listed.
+- id: assumption-map
+  name: Assumption map
+  cards:
+  - {text: "Clay and a customer relationship system are already in use. High risk; only an unconfirmed older listing says so.", kind: unknown, ref: "research.md section 10.5"}
+  - {text: "Representatives lack a reliable reason for choosing the next account. High risk; no measurement.", kind: unknown, ref: "research.md section 10.5"}
+  - {text: "An explicit security request is the strongest buying signal. High risk; one company story.", kind: unknown, ref: "research.md section 10.5"}
+  - {text: "The Head of GTM decides the hire. Medium risk; inference from a profile snippet.", kind: unknown, ref: "research.md sections 9 and 10.5"}
+- id: validation-and-first-test
+  name: Validation and first test
+  cards:
+  - {text: "Technical test: synthetic fixtures check identity, ownership, replay and retries. Nine tests pass; proves fixture behavior only.", kind: proposed, ref: "problem-brief.md, review-resolution.md"}
+  - {text: "Policy test: an operator ranks anonymized examples blind; needs an authorized channel that does not exist.", kind: proposed, ref: "review-resolution.md"}
+  - {text: "Commercial need test: does the output remove a repeat task? No operating evidence collected; contact with Secfix is prohibited.", kind: proposed, ref: "review-resolution.md"}

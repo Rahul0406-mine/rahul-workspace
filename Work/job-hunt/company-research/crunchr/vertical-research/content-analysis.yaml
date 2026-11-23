@@ -1,0 +1,9 @@
+checked: "2026-11-19"
+reach: "Only search excerpts and one home page read. LinkedIn, X, YouTube and webinar pages not opened. Blog index returned 404."
+channels:
+- {channel: "Company site and resources blog", observed: "Educational posts: what is people analytics, five beliefs, five steps to start, latest trends (some about COVID, so dated); a guide and a whitepaper on choosing a platform", grade: "informative but partly dated, evidence weak", evidence: "claimed from excerpts"}
+- {channel: "On-demand webinar", observed: "From HR Metrics to EBITDA: The Rise of Business HR", grade: "targets CHRO business-value framing", evidence: observed}
+- {channel: "LinkedIn newsletter The HR Crunch", observed: "named on the G2 profile; not read", grade: "unknown", evidence: claimed}
+- {channel: "Founder podcast appearances", observed: "Digital HR Leaders episodes 33 and 193 with Dirk Jonker", grade: "founder thought leadership in the HR audience", evidence: "claimed from excerpts"}
+patterns: "Content is aimed at HR leaders and analysts with education first, product second. No GTM engineering or build in public content seen."
+opportunity: "Shareable proof of work for this audience: a hypothetical trigger-based account research workflow for HR buyers, clearly labelled as built on public data."

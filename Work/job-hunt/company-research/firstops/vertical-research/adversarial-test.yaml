@@ -1,0 +1,7 @@
+checked: '2026-11-14'
+tests:
+- {claim: 'FirstOps is a real company', against: 'No independent coverage found; two logos unlabelled', result: 'Site is live with pricing and a legal entity name; real but unproven and tiny', type: inferred}
+- {claim: 'The role is a GTM engineering job', against: 'Half the duties are Meta Ads and social posting, and pay is 20K rupees part time', result: 'Mixed: automation builder plus growth operator; judged by duties it is partly in scope', type: inferred}
+- {claim: 'The role can be applied to', against: 'LinkedIn says no longer accepting applications', result: 'Closed; cannot apply', type: observed}
+- {claim: 'Headquarters is San Francisco', against: 'Phone area code 201, no address', result: 'Unresolved', type: unknown}
+review: none independent

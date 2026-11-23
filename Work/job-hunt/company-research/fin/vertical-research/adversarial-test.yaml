@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+purpose: Try to break conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: Fin is the former Intercom, now owned by Salesforce
+  attack: One search summary said the deal had not closed; the rename could be marketing only
+  result: Salesforce release dated 2026-09-10 and fin.ai blog title confirm completion; careers page says founded as Intercom. The stale search summary was an older article. Holds. Employing legal entity and Intercom helpdesk fate not resolved.
+  status: holds, caveat
+- conclusion: The role is open
+  attack: Greenhouse might return stale entries; the posting is eight months old
+  result: Board API and page both 200 on 2026-11-19, updated 2026-11-05. Apply form not opened. Could be an evergreen requisition.
+  status: holds, caveat
+- conclusion: The job is mainly internal sales tooling with a software bar, not marketing work
+  attack: Title says GTM Engineer; the content may be loose
+  result: Responsibilities list Python, Snowflake, evaluations, rep enablement. Strong agreement within the posting. Marketing automation is absent.
+  status: holds
+- conclusion: Outcome pricing is a real weakness
+  attack: Complaint sources are competitors; some G2 reviewers praise it
+  result: Pricing page shows the metric and the minimum; complaints are consistent but biased. Severity unknown. Keep as claimed, size four, impact five.
+  status: partly holds
+- conclusion: Fin conflicts with Agentforce
+  attack: Salesforce may simply segment cleanly
+  result: Salesforce itself says Fin is for smaller customers and Agentforce larger; Fin lists enterprise logos. Plausible but inferred.
+  status: unresolved, inferred
+- conclusion: Rahul cannot take the role for location reasons
+  attack: Rule says location never rejects
+  result: Not rejected. Hybrid in Dublin or London with unknown visa; recorded as an open question and a hard cost. Eligibility is unknown, not no.
+  status: holds as unknown
+- conclusion: The company is an attractive place to work
+  attack: Acquisition may bring integration churn; 117 open roles suggests fast growth or attrition
+  result: No headcount, funding, review or employee sources were reached. Cannot judge.
+  status: unknown

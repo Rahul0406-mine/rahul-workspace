@@ -1,0 +1,54 @@
+checked: '2026-11-19'
+note: "Entries come from one search page, one company page read (Ketryx) and search excerpts. No rival pricing was read. Rival claims are interested sources."
+competitors:
+- name: Ketryx
+  type: direct
+  offer: "AI-native compliance platform connecting Jira and GitHub to traceability, risk management, documentation and quality workflows; agents with human oversight"
+  position: "Best funded: seed, 14 million dollar Series A (2023), 39 million dollar Series B (2025), more than 55 million dollars raised; claims four of the top five Fortune 500 MedTech companies; Cambridge Massachusetts and Vienna"
+  label: "claimed, company page read 2026-11-19"
+- name: Greenlight Guru
+  type: "quality management incumbent"
+  offer: "Quality management software purpose-built for medical devices; publishes comparison pages against Ketryx"
+  position: "Established, sells on being device specific"
+  label: "claimed, search excerpt"
+- name: Qualio
+  type: "quality management incumbent"
+  offer: "Cloud quality management for life sciences"
+  label: "excerpt"
+- name: Veeva
+  type: "incumbent and integration partner"
+  offer: "Life sciences cloud suite; REMATIQ names Veeva as an integration, so it is a partner and a possible bundle rival"
+  label: "claimed, site"
+- name: MasterControl and ETQ
+  type: "quality management incumbents"
+  offer: "Quality management suites named in a trade article as the divided incumbent field"
+  label: "excerpt"
+- name: Klaris
+  type: "small direct"
+  offer: "Regulatory compliance software for medical device makers; 1 million dollar pre-seed, February 2026, London"
+  label: "claimed, press excerpt"
+- name: Guideways.ai
+  type: "small direct"
+  offer: "Platform to speed United States Food and Drug Administration approval; more than 1 million euro pre-seed, Utrecht"
+  label: "claimed, press excerpt"
+- name: QualiVerse (Quality Means Business)
+  type: "small direct"
+  offer: "Regulatory intelligence engine; 2 million dollar seed"
+  label: "claimed, press excerpt"
+- name: FormlyAI
+  type: "small direct"
+  offer: "Artificial intelligence for medical device certification; about 2 million dollars"
+  label: "claimed, press excerpt"
+- name: OpenRegulatory
+  type: "adjacent"
+  offer: "Digital health regulatory templates and software; named with Complear and Coauthor as a rival set"
+  label: "excerpt"
+- name: Cognidox, Nyquist AI
+  type: adjacent
+  offer: "Named by Greenlight Guru comparison lists"
+  label: "excerpt"
+- name: "Large language model tools used in house (ChatGPT, Claude) and consultants"
+  type: "do it yourself"
+  offer: "Regulatory teams drafting with general tools plus consultancies"
+  label: "inferred, not sourced"
+not_found: "Flaim and Formwork returned no results; not claimed as competitors."

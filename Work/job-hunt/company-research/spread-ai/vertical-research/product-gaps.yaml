@@ -1,0 +1,33 @@
+checked: '2026-11-19'
+note: Gaps are conditional risks from what was read, not proven failures. Ranked only by size and impact (decision 237). Sizes are researcher judgements from 1 to 5.
+gaps:
+- rank: 1
+  gap: First meetings with engineering directors at a few hundred large manufacturers decide the whole funnel; the posting calls this the hardest step. Account selection, signal timing and the right twenty people per play are not yet a repeatable system.
+  label: observed (posting) and inferred
+  size: 5
+  impact: 5
+- rank: 2
+  gap: A small go-to-market team is still being assembled (open sales development, enterprise account executive and product marketing roles), so plays, handoffs and Salesforce data rules may be unwritten.
+  label: observed and inferred
+  size: 4
+  impact: 5
+- rank: 3
+  gap: Proof for a skeptical buyer. Customer examples are anonymous ("a European automotive group") and key figures (ten times faster, a thousand times cheaper fixes) carry no named study. Engineering buyers want evidence they can check.
+  label: observed (content) and inferred
+  size: 4
+  impact: 4
+- rank: 4
+  gap: Market category is new ("Agentic Engineering Intelligence"); buyers may file it under product lifecycle management or data platform, and message wording must carry two languages (German and English).
+  label: inferred
+  size: 4
+  impact: 4
+- rank: 5
+  gap: Content is mostly press mentions and long explainers; little visible demand creation aimed at engineering directors on social channels (not reached, so unproven).
+  label: observed by summary, social not reached
+  size: 3
+  impact: 3
+- rank: 6
+  gap: Sales team agent use is built by hand and adoption is a stated problem ("fixing whatever made people stop using one").
+  label: observed (posting)
+  size: 3
+  impact: 3

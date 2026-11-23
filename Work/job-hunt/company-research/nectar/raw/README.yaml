@@ -1,0 +1,8 @@
+files:
+- 'ashby-board.json: full Ashby board response for nectar-social, fetched 2026-11-14
+  with compensation, 26 jobs'
+- 'gtm-engineer-description.txt: plain text of the posting extracted from the board'
+not_saved:
+- Fetch tool summaries of nectarsocial.com pages (home, customers, careers, blog,
+  two funding posts), GV note and llms.txt were not saved raw; search results were
+  excerpts only

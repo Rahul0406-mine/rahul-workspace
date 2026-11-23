@@ -1,0 +1,123 @@
+checked: '2026-11-13'
+stage_note: Product similarity only. Company stage (funding, headcount, geography) was not checked per rival, so none is a confirmed stage peer. Direct competitors for the same buyer are Imunify360, BitNinja and the Cloudflare partner route.
+competitors:
+- name: Cloudflare (including AI Crawl Control, pay per crawl, partner route with GoDaddy)
+  offer: edge network, bot management, web application firewall
+  serves: sells direct and through partners; hosts can bundle it
+  kind: product direct, strongest substitute
+  evidence: bs-18 bs-09 bs-04
+  state: excerpt
+- name: Akamai
+  offer: edge delivered web application and programming interface protection with bot defense
+  serves: large enterprise
+  kind: product, adjacent segment
+  evidence: bs-23 bs-04
+  state: excerpt
+- name: Imperva
+  offer: web application and bot protection, enterprise
+  serves: enterprise
+  kind: product, adjacent segment
+  evidence: bs-23 bs-04
+  state: excerpt
+- name: Imunify360 (CloudLinux)
+  offer: server security suite for Linux hosts, per server price from 12 dollars, partner program, AI Bot Management
+  serves: hosting providers
+  kind: product direct, same buyer
+  evidence: bs-16
+  state: excerpt
+- name: BitNinja
+  offer: server security with reseller program, bot and scanner blocking
+  serves: shared and VPS hosts
+  kind: product direct, same buyer
+  evidence: bs-17
+  state: excerpt
+- name: CrowdSec web application firewall
+  offer: open source firewall with community threat lists
+  serves: technical hosts and teams
+  kind: product partial, free alternative
+  evidence: wafplanet compare page
+  state: excerpt
+- name: Tempesta FW
+  offer: open source kernel level firewall with bot mitigation
+  serves: technical operators
+  kind: product partial, free alternative
+  evidence: wafplanet compare page
+  state: excerpt
+- name: DataDome
+  offer: bot and fraud protection by request volume
+  serves: websites and applications
+  kind: product, different buyer
+  evidence: wafplanet compare page
+  state: excerpt
+- name: HUMAN Security
+  offer: bot management and fraud
+  serves: enterprise
+  kind: product, different buyer
+  evidence: wafplanet compare page
+  state: excerpt
+- name: Fastly
+  offer: edge and bot management
+  serves: developer led companies
+  kind: product, different buyer
+  evidence: bs-23
+  state: excerpt
+- name: F5 Distributed Cloud Bot Defense
+  offer: hybrid enterprise protection
+  serves: enterprise
+  kind: product, different buyer
+  evidence: bs-23
+  state: excerpt
+- name: Radware Bot Manager
+  offer: bot management
+  serves: enterprise
+  kind: product, different buyer
+  evidence: bs-23
+  state: excerpt
+- name: Kasada
+  offer: bot defense
+  serves: enterprise
+  kind: product, different buyer
+  evidence: bs-23
+  state: excerpt
+- name: AWS WAF
+  offer: firewall native to Amazon
+  serves: Amazon customers
+  kind: product, different buyer
+  evidence: bs-23
+  state: excerpt
+- name: Monarx
+  offer: security for hosts (exhibitor at hosting events)
+  serves: hosting providers
+  kind: adjacent, not confirmed as a rival
+  evidence: bs-15
+  state: excerpt
+- name: Patchstack (virtual patching, bundled by Kinsta)
+  offer: WordPress vulnerability protection sold to hosts
+  serves: hosting providers
+  kind: adjacent
+  evidence: bs-15 bs-09
+  state: excerpt
+- name: In house build by a large host
+  offer: engineering time
+  serves: large hosts
+  kind: substitute
+  evidence: bs-10
+  state: claim
+- name: Rate limiting with no product (IONOS style)
+  offer: server rules
+  serves: shared hosts
+  kind: substitute
+  evidence: bs-09
+  state: partial
+- name: Doing nothing and absorbing the bandwidth (Kinsta style)
+  offer: none
+  serves: hosts with spare capacity
+  kind: substitute
+  evidence: bs-09
+  state: partial
+- name: Hosts that bundle Cloudflare on every plan (Levamo style)
+  offer: bundled edge protection
+  serves: small hosts
+  kind: substitute
+  evidence: bs-22
+  state: excerpt

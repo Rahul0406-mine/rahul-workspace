@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+note: 'Sources: rs-07, rs-08, rs-11. Entries marked memory are from my general knowledge, not read this session; verify before use.'
+competitors:
+- {name: Orion, type: all in one platform with rebalancing, source: rs-07, label: third party}
+- {name: Black Diamond (SS&C Advent), type: all in one platform, source: 'rs-07 rs-11', label: third party}
+- {name: Advyzon, type: all in one platform, source: rs-07, label: third party}
+- {name: Morningstar Office, type: all in one platform, source: rs-07, label: third party}
+- {name: Envestnet (Tamarac), type: platform and rebalancer, source: 'rs-08 rs-11', label: third party excerpt}
+- {name: Flyer Financial Technologies, type: standalone rebalancer, source: rs-07, label: third party}
+- {name: SoftPak, type: standalone rebalancer, source: rs-07, label: third party}
+- {name: iRebal, type: rebalancer no longer standalone, source: 'rs-07 rs-11', label: third party}
+- {name: Smartleaf, type: direct indexing focus, source: rs-07, label: third party}
+- {name: Alphathena, type: direct indexing focus, source: rs-07, label: third party}
+- {name: SEI LifeYield, type: householding focus, source: rs-07, label: third party}
+- {name: Blaze Portfolio, type: winding down, source: rs-07, label: third party}
+- {name: Osyte, type: named competitor, source: rs-08, label: excerpt}
+- {name: FundGuard, type: named competitor, source: rs-08, label: excerpt}
+- {name: Altruist, type: custodian with built in rebalancing, source: memory, label: unverified}
+- {name: Schwab Advisor Services, type: custodian tooling, source: memory, label: unverified}
+- {name: Fidelity, type: custodian tooling, source: memory, label: unverified}
+- {name: Addepar, type: reporting and portfolio platform, source: memory, label: unverified}
+- {name: Envestnet Tamarac plus managed account providers as outsourced alternative (turnkey asset management platforms), type: managed services rivals, source: memory, label: unverified}
+mapped_rivals_for_managed_services: 'Outsourced trade operations and model strategist access compete with turnkey asset management providers; not read this session.'

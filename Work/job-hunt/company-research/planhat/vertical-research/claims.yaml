@@ -1,0 +1,15 @@
+checked: '2026-11-19'
+claims:
+- {id: ph-c01, claim: The GTM Engineer role is open now, published 2026-11-11, London, on site, department Ops, no pay shown, evidence: observed, source: s-01}
+- {id: ph-c02, claim: Planhat sells Planhat OS, a CRM plus customer success, renewals and professional services platform with an AI agent Pi, evidence: claimed (own site, summary read), source: s-02}
+- {id: ph-c03, claim: Pi was announced around 2026-10-23 to 2026-10-26 alongside the Gartner recognition, rolling out to limited users with a waitlist button on the Pi page, evidence: claimed (press and own page summaries; dates differ by source), source: s-04, s-05}
+- {id: ph-c04, claim: Planhat was a Gartner Magic Quadrant Leader for customer success management platforms in 2024, 2025, 2026, evidence: claimed (press), source: s-05}
+- {id: ph-c05, claim: Only disclosed funding is a 50 million dollar Series A in April 2022, evidence: claimed (press release via excerpt), source: s-03}
+- {id: ph-c06, claim: Planhat offers an MCP server so Claude can connect through OAuth, and MCP plugins so Pi connects outward to Slack and Google Drive, evidence: claimed (search excerpts of own help pages, one dated 2026-07-01), source: s-06}
+- {id: ph-c07, claim: The job description asks for Salesforce code depth (Apex, Lightning Web Components, SFDX) although Planhat itself positions as a CRM that can replace or run beside Salesforce, evidence: observed (posting) plus claimed (site), source: s-01, s-02}
+- {id: ph-c08, claim: The posting says Planhat on Planhat, the engineer runs the company's own go-to-market on its own platform and feeds learning to Product, evidence: observed, source: s-01}
+- {id: ph-c09, claim: Board shows 42 listed roles, all on site, concentrated in sales and deployment, with nine posted 2026-11-05 or 06, evidence: observed, source: s-01}
+- {id: ph-c10, claim: Headquarters, headcount, valuation and CEO name are reported inconsistently across sources, evidence: claimed, conflicting, source: s-03, s-05, s-06}
+- {id: ph-c11, claim: Planhat names customer results of 34 percent more customers per headcount (Firstup), 95 percent less meeting preparation time (Fluxx), 1,000 hours saved (DrFirst), evidence: claimed (vendor, unverified), source: s-02}
+- {id: ph-c12, claim: Reviewers report about two months average implementation and enterprises needing Salesforce as system of record may find Planhat a friction point, evidence: claimed (third party excerpt, weak), source: s-08}
+- {id: ph-c13, claim: The board has an Account Executive role for Planhat Service Automation (published 2026-06-15) and Engagement Manager AI Deployment roles, suggesting new service and AI deployment lines, evidence: inferred from observed titles, source: s-01}

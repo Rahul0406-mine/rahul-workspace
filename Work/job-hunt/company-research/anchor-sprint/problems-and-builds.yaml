@@ -1,0 +1,48 @@
+checked: '2026-11-15T15:50:04'
+problems:
+- id: problem-1
+  rank: 1
+  problem: Quote or provisioning errors may erode deal economics
+  size: 5
+  impact: 5
+  score: 10
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The hire owns request through fulfilment. Errors could affect the core revenue path and supplier
+    commitments; preventing them could protect margin and customer trust.
+  competing_explanation: Existing checks may already prevent material errors.
+  disproving_test: Audit a representative quote-to-order sample for corrections, delays and gross margin leakage.
+  baseline: unknown
+  source: https://www.anchorsprint.com/careers/gtm-engineer/
+- id: problem-2
+  rank: 2
+  problem: Supplier response delays may limit quote speed
+  size: 4
+  impact: 4
+  score: 8
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The role emphasizes fast sourcing. Dependencies across supplier and customer stages could delay
+    deals, although delay rates are unknown.
+  competing_explanation: Speed may already be competitive and the hire adds capacity.
+  disproving_test: Measure elapsed time and waiting owner at each transition.
+  baseline: unknown
+  source: https://www.anchorsprint.com/careers/gtm-engineer/
+- id: problem-3
+  rank: 3
+  problem: Renewal signals may arrive too late for expansion
+  size: 3
+  impact: 4
+  score: 7
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The posting asks the hire to anticipate licences and renewals. If late, an important recurring
+    revenue segment could be exposed.
+  competing_explanation: A renewal calendar may already exist.
+  disproving_test: Compare upcoming expiries to documented owner and next action.
+  baseline: unknown
+  source: https://www.anchorsprint.com/careers/gtm-engineer/
+selection: 'A request-to-provisioning control system: normalize client requests, maintain supplier quote versions
+  and validity dates, reconcile licence quantities and currencies, require approval for substitutions, and track
+  order, provisioning, payment and renewal states. The hardest part is combining changing supplier terms with deterministic
+  checks and a complete audit history. Agent drafts remain reviewable before any customer commitment.'
+permission: Conditional proposals only; no implementation authorized.
+fit: Rahul has no employment or internship record and basic assisted coding. Assistant-generated demonstration is
+  not evidence of his own commercial results.

@@ -1,0 +1,34 @@
+company: Marqeta
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  department: "Marketing Operations (posting text)"
+  posting_id: 54266b1f-83c0-45d5-9e7e-088a969586c1
+  apply_url: https://jobs.ashbyhq.com/marqeta-inc/54266b1f-83c0-45d5-9e7e-088a969586c1
+  title_class: "core title (GTM Engineer); not founding or intern"
+status_now:
+  open: true
+  evidence: "Ashby board application programming interface lists the posting, isListed true, published 2026-09-09, checked 2026-11-19"
+  label: observed
+  apply_page: "script rendered; fetch returned only the title; form fields not read"
+  age_note: "Published about ten weeks before the check. The tracker first_seen date of 2026-11-18 is when our pull saw it, not publication."
+workplace:
+  board_workplace_type: Remote
+  location_field: "Remote - USA"
+  posting_text: "performed remotely only in one of our National locations"
+  verdict: "remote inside the United States, in the National pay tier locations; Premium and Premium Plus areas are paid on other tiers"
+  india_eligibility: unknown
+  note: "No source states whether non-US residents may apply. Location does not reject the role."
+pay:
+  national_base: "108,200 to 135,200 dollars (posting, observed)"
+  inside_accepted_band: true
+  extras: "annual bonus, equity in a publicly traded company, stock purchase plan"
+requirements_read:
+  years: "4+ years in GTM Engineer, RevOps, Marketing Ops or Growth Engineering (posting). Rahul has none in this field: a blocker to flag, not a rejection."
+  tools: "Clay, Apollo, Marketo, Salesforce, Demandbase, Gong, Chilipiper, Looker, Tableau"
+  code_bar: "APIs, webhooks, basic JavaScript, Python or JSON"
+  proof_of_work_asked: "no portfolio asked; track record of shipped AI workflows expected"
+red_flags:
+  - "Four years requirement against no prior field experience"
+  - "United States only remote, no stated route for other countries"
+  - "Role sits under Marketing Operations and is described as maintaining existing workflows, so it may be narrower than a founding role"

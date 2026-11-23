@@ -1,0 +1,6 @@
+captured: '2026-11-14'
+files:
+- {file: widget.json, source: 'https://apply.workable.com/api/v1/widget/accounts/justpark', what: 'company description and the 8 open jobs'}
+- {file: board.json, source: 'https://apply.workable.com/api/v3/accounts/justpark/jobs (POST, empty filters)', what: 'job list with workplace flags'}
+- {file: job-detail.json, source: 'https://apply.workable.com/api/v2/accounts/justpark/jobs/94F2E2502D', what: 'full posting, same job as the tracked link 2914336E28'}
+note: 'Page reads of justpark.com, press releases and the competitor page went through the page reader and are not saved here; their findings are in vertical-research/sources.yaml.'

@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'First pass, no independent reviewer. Strongest case against each of the top three gaps.'
+tests:
+- gap: 1. No public numbers
+  round1: 'Against: the product launched weeks ago; early customers are under confidentiality; proof will come with time.'
+  round2: 'Route: the customer pages and case studies will show whether numbers appear within months; check the blog.'
+  survives: 'weakly, it is timing, not necessarily a problem'
+- gap: 2. Trust and control
+  round1: 'Against: SOC 2 and audit logs are claimed; enterprise buyers in AI companies are tolerant.'
+  round2: 'Route: security page and customer virtual private cloud option; ask in the first interview.'
+  survives: 'partly, claims unverified'
+- gap: 3. Pricing opacity
+  round1: 'Against: early enterprise products often sell by custom quote with a co-founder in the room.'
+  round2: 'Route: the inbound qualification Engine example suggests a sales led motion that does not need a public price.'
+  survives: 'weakly'

@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+- file: ashby-board.json
+  what: Ashby posting API response for the roboflow board, 39 jobs, retrieved with curl 2026-11-14; the GTM Systems Engineer record shows publishedAt 2026-10-31 and no compensation
+  state: read (metadata parsed with a script)
+not_saved: Pages read through the free page reader (pricing, homepage, customers, blog index, licensing, Labs launch post) were summarised into the claims file; their full text was not saved to disk.

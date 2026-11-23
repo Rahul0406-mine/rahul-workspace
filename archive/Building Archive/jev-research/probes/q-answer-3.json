@@ -1,8 +1,0 @@
-﻿{
- "maps_all_eight": {"type": "noul", "instructions": "Does the answer give a Jev, code or Claude call for each of the eight judgment points (a) to (h)?"},
- "small_data_number": {"type": "noul", "instructions": "Does the answer give a number for the smallest labeled set that works?"},
- "shadow_duration": {"type": "noul", "instructions": "Does the answer say how long to run shadow mode?"},
- "many_items_numbers": {"type": "noul", "instructions": "Does the answer give cost or accuracy numbers for picking from hundreds of items?"},
- "fail_open_rule": {"type": "noul", "instructions": "Does the answer give a clear rule for when to fail open versus fail closed?"},
- "says_not_in_sources": {"type": "noul", "instructions": "Does the answer say 'not in sources' for anything?"}
-}

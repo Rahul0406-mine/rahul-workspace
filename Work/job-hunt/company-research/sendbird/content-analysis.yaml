@@ -1,0 +1,17 @@
+checked: '2026-11-14'
+limit: Only the Delight blog index (no per post dates) and the rebrand post were read. LinkedIn, X, YouTube, newsletters, podcasts and the chief executive's own posts were not reached (LinkedIn blocked, others not tried).
+blog:
+  source: https://delight.ai/blog
+  dates: index published 2025-10-20, modified 2026-09-24; posts undated in the read
+  themes:
+  - Home services and phone agents (after hours answering, replacing interactive voice menus, tested seven services)
+  - Artificial intelligence agent fundamentals (how to build an agent, agents versus chatbots, Model Context Protocol use cases)
+  - Product (single agent for customers and growth, Zendesk to Delight Desk migration)
+  - Customer stories (BJ's, Mixpanel, Norse Atlantic Airways, Dr. Cool Services)
+  label: observed
+patterns:
+- Search capture through best-of and versus posts aimed at helpdesk switchers, as the rivals do (inferred from titles)
+- Strong thought leadership claims ("the first branded autonomous concierge"), unverified
+- Authors are content marketers and product leaders; the chief executive writes the product post
+grading: content breadth is good; channel proof not measured; no traffic data
+gap: No evidence on audience size, share of voice or which posts bring leads

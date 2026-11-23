@@ -1,0 +1,29 @@
+company: Cledara
+domain: cledara.com
+checked: '2026-11-14'
+vertical: Financial technology, software spend management and subscription control (virtual cards per subscription plus subscription management, approvals, invoice capture, renewals, onboarding and offboarding, artificial intelligence spend tracking)
+facts:
+- id: cl-01
+  fact: 'Software subscription management platform for finance teams: tracks each tool with owner, users, cost, renewal date and card; virtual cards per subscription; approvals and purchasing; invoice capture; renewal reminders with peer price benchmarks; onboarding and offboarding; application directory that finds unapproved tools; Cledara Spend business and travel cards; Cledara Agent for administrative jobs with approval; Cledara application programming interface'
+  label: observed, homepage and pricing page 2026-11-14
+- id: cl-02
+  fact: 'Claims over 1,000 customers in 32 countries, over 8,000 software vendors, 23 percent average savings, 30 plus hours a month saved (modelled for about 70 tools), 27 percent of spend on the platform now goes to artificial intelligence native tools, up from about 3 percent two years earlier'
+  label: claimed, company homepage and about page; the 27 percent is company platform data, unaudited
+- id: cl-03
+  fact: 'Funding: Series A 20 million dollars (about 17 million pounds) announced 2022-09-12, CommerzVentures named as lead by one source, Nauta Capital participating; about 24 million dollars total including a 3.4 million dollar seed in 2020. The listing figure of 24 million dollars is total funding, not one round. No 2025 or 2026 round found. Posting names Notion Capital, Nauta Capital, Anthemis and CommerzVentures'
+  label: claimed, third party search excerpts and company posting
+- id: cl-04
+  fact: 'Founded 2018 by Cristina Vila (Founder and Chief Executive Officer) and Brad van Leeuwen (Co-Founder and Chief Operating Officer). Offices in New York, London and Barcelona. Footer address Paul Street, London; legal entities Cledara Inc. (Delaware) and Cledara Limited (United Kingdom). The listing says headquarters Barcelona (medium confidence); no source found that supports Barcelona as headquarters; one news aggregator says New York'
+  label: observed on about page for offices; headquarters conflicting
+- id: cl-05
+  fact: 'Headcount unknown: job feed says 11 to 50; a news aggregator says 50 to 200; about page gives none'
+  label: conflict
+- id: cl-06
+  fact: 'Compliance: SOC 2 Type II, General Data Protection Regulation compliance; payments through Modulr entities authorised by the United Kingdom Financial Conduct Authority and Dutch central bank'
+  label: claimed, company homepage
+- id: cl-07
+  fact: 'Brand spending: Cledara Abbey Stadium naming rights (five year deal with Cambridge United), technology partner of the UTMB ultra trail race for four years as of 2024'
+  label: claimed, about page
+- id: cl-08
+  fact: 'G2 rating 4.6 of 5 with several Fall 2026 badges (homepage); the posting says February 2026 named one of the Best United Kingdom Software Companies and 16 badges in the Winter 2025 report'
+  label: claimed, company

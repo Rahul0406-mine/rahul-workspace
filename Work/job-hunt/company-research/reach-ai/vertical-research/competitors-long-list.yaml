@@ -1,0 +1,16 @@
+checked: '2026-11-19'
+note: Search excerpts and Reach's own comparison page only (interested source). No rival page read in full. Reach competes with software tools and with services, so rivals are grouped. Funding figures third party and unverified.
+competitors:
+- {name: Profound, kind: software, position: "enterprise AI visibility leader; reported 96M dollar round at 1B in February 2026 and 180M at 1.8B in September 2026; agents draft content the client ships", source: "rc-s04, rc-s08"}
+- {name: Peec AI, kind: software, position: "Berlin, 21M dollar Series A; tracking tool", source: "rc-s04, rc-s08"}
+- {name: AthenaHQ, kind: software, position: "Y Combinator backed, enterprise focus; funding not found", source: "rc-s04, rc-s08"}
+- {name: Otterly, kind: software, position: "low cost tracking tool named by Reach", source: rc-s04}
+- {name: Goodie, kind: software, position: "named by Reach", source: rc-s04}
+- {name: Scrunch, kind: software, position: "named in market guide", source: rc-s08}
+- {name: Bluefish, kind: software, position: "named in market guide", source: rc-s08}
+- {name: Semrush AI Visibility Toolkit, kind: incumbent software, position: "existing search tool suite adding AI tracking", source: rc-s04}
+- {name: Ahrefs Brand Radar, kind: incumbent software, position: "existing search tool suite adding AI tracking", source: rc-s04}
+- {name: Traditional SEO agencies, kind: services, position: "Reach's own comparison page names them; cost varies", source: rc-s01}
+- {name: SEO freelancers, kind: services, position: "about 2000 to 3000 dollars a month per Reach", source: rc-s01}
+- {name: In-house SEO hire, kind: alternative, position: "salary plus about 500 a month tools per Reach", source: rc-s01}
+- {name: Self-serve AI visibility tools (about 100 dollars a month), kind: alternative, position: "cheap path Reach itself offers via app.usereach.ai", source: rc-s01}

@@ -1,9 +1,0 @@
-id: 13fa2fe2-4ad2-4c18-9fb9-042efc57d0e5
-started: 2026-10-16T20:40:46
-title: model-role-router
-projects: [workspace]     # job-hunt, content-creation, workspace
-scope: workspace           # job-hunt, content-creation, workspace or off-scope; set as soon as the subject is clear
-tasks: [model-role-router]
-status: closed
-wrapped: 2026-10-16T21:10:19
-tokens: {input: 102, output: 52321, cache_read: 5559663, cache_write: 149699, total: 5761785}

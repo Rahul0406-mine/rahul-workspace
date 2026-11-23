@@ -1,0 +1,15 @@
+{
+  "source_url": "https://bstock.com/",
+  "successful_route": "web tool open",
+  "tool_reference": "turn5view3",
+  "displayed_total_lines": 497,
+  "retained_short_excerpt": "Buy returned, excess, and trade-in inventory directly from top retailers and brands",
+  "read_summary": "Successful web read of auction site. Inventory model overlap only; no stage or price superiority established.",
+  "separate_shell_attempt": {
+    "company": "dirac-trading-group",
+    "url": "https://bstock.com/",
+    "status": 403,
+    "saved": "Building/sixth-ten-research/dirac-trading-group/company-research/dirac-trading-group/raw/additional-605050597.html"
+  },
+  "limitation": "This receipt retains the exact short excerpt and source locator from successful tool output, not a successful shell HTML download."
+}

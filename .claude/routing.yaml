@@ -7,7 +7,7 @@ standing_request: Handing work to the role agents below counts as Rahul's standi
 roles:
   - role: thinker
     model: Opus (main session)
-    jobs: plan, decide, talk with Rahul, small reads, small edits, records (state, decisions, parked, handoff, workspace.yaml)
+    jobs: plan, decide, talk with Rahul, small reads, small edits, records (state, decisions, parked, handoff, .machine/workspace.yaml)
   - role: reader
     agent: reader
     model: Haiku
@@ -17,7 +17,7 @@ roles:
     agent: executor
     model: Sonnet
     use_when: a plan step is fully written and mechanical (build a file from a spec, apply a set of edits)
-    hand_over: the step, the spec, the Building/<task>/ folder to write in, the files to match in style
+    hand_over: the step, the spec, the .machine/Building/<task>/ folder to write in, the files to match in style
   - role: reviewer
     agent: reviewer
     model: Opus, fresh

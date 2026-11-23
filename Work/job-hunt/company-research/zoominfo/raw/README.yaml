@@ -1,0 +1,12 @@
+files:
+- gh-zoominfo-8893345002.json: full Greenhouse board application programming interface record for the GTM Engineer (Professional Services) posting, with pay transparency, fetched 2026-11-14
+- gh-zoominfo-8893345002.txt: the posting body converted to plain text from that record
+- gh-zoominfo-8893345002-questions.json: the same posting with the application form questions, fetched 2026-11-14
+- gh-zoominfo-8903581002.json and .txt: the Senior GTM Engineer (Professional Services) posting
+- gh-zoominfo-8880471002.json and .txt: Manager, GTM Engineering (Professional Services) posting (pay not exposed by the interface, the text shows 140,000 to 200,000 dollars)
+- gh-zoominfo-board.json: the full ZoomInfo board listing, 92 open postings on 2026-11-14
+- careers-page.html: the zoominfo.com careers page for the GTM Engineer posting, fetched 2026-11-14 (page shell, 241 thousand characters, contains the structured job data with datePosted 2026-11-02)
+not_saved:
+- Pages read through the fetch tool were summarised by the tool and not saved raw: the third quarter 2026 results release on sec.gov, the fiscal 2025 annual report (only the first 100,000 of 322,632 characters were read), zoominfo.com/labs, the ZoomInfo repositioning page, the two ZoomInfo Pipeline blog pages, the Panabee and The Next Web articles.
+- Search results were excerpts only.
+board_token_note: board token zoominfo works; zoominfotechnologies returns 404.

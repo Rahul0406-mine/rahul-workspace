@@ -1,0 +1,50 @@
+checked: "2026-11-19"
+claims:
+  - id: sl-c01
+    claim: "The Outbound Project Lead and GTM Engineer role is open now"
+    evidence: "inferred, saved LinkedIn record 2026-11-19 says open; my fetch blocked"
+    source: s-05
+  - id: sl-c02
+    claim: "The role is on site in Antwerp, Dutch fluency required"
+    evidence: "observed, posting text"
+    source: s-05
+  - id: sl-c03
+    claim: "Pay is not published"
+    evidence: "observed"
+    source: s-05
+  - id: sl-c04
+    claim: "Sellent is a B2B sales consultancy in Antwerp founded 2022"
+    evidence: "observed, site and filing record agree"
+    source: "s-01, s-04"
+  - id: sl-c05
+    claim: "Sellent is part of the Cronos group"
+    evidence: "claimed by the company site; two directors represent Cronos Groep and Bonanza Group (third party); no press source found"
+    source: "s-02, s-04"
+  - id: sl-c06
+    claim: "Revenue 584,934 euro in 2025, net loss 72,873 euro, negative equity"
+    evidence: "claimed by third party aggregator of filings; not checked against the register"
+    source: s-04
+  - id: sl-c07
+    claim: "Headcount is 7 full-time equivalents"
+    evidence: "claimed, aggregator; site lists 11 names"
+    source: "s-04, s-02"
+  - id: sl-c08
+    claim: "Results of x10 closed deals, over 20 percent response, over 60 percent efficiency gain"
+    evidence: "claimed, no cases, no baseline"
+    source: s-01
+  - id: sl-c09
+    claim: "Pricing starts at 3,500 dollars a month for outbound"
+    evidence: "claimed on a vendor listing, may differ from current prices"
+    source: s-03
+  - id: sl-c10
+    claim: "Only one named client, Flexso"
+    evidence: "observed on the site"
+    source: s-01
+  - id: sl-c11
+    claim: "Headquarters is in Diest"
+    evidence: "contradicted by site and filings (Antwerp); one directory excerpt only"
+    source: s-06
+  - id: sl-c12
+    claim: "India remote eligibility"
+    evidence: "unknown, no source says"
+    source: s-05

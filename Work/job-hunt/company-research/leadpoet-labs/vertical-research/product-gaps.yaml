@@ -1,0 +1,8 @@
+checked: '2026-11-19'
+note: Ranked by size and impact only (decision 237). All gaps inferred from public pages; none verified inside the company.
+gaps:
+- {rank: 1, gap: Public proof of lead quality against established data vendors is missing, basis: 'Claims evidence behind each lead, but the only comparison named is a running Apollo test with no result; testimonials are two quotes', evidence: 'inferred, s-01, s-06'}
+- {rank: 2, gap: Unclear which customer segment pays, given price changes and the shift toward larger contracts, basis: '$100 and $500 public plans versus a stated $1,000 minimum and annual contracts', evidence: 'claimed plus observed, s-06, s-08'}
+- {rank: 3, gap: Crypto network origin may confuse ordinary B2B buyers and the site hides it, basis: Site silent on Bittensor; media loud, evidence: 'inferred, s-01, s-05'}
+- {rank: 4, gap: No public case studies with measured meetings or revenue, basis: Logos and testimonials only on pages read, evidence: 'inferred, s-01'}
+- {rank: 5, gap: Outreach from customers' own accounts carries deliverability and platform account risk, basis: Email and LinkedIn sent from own accounts, evidence: 'inferred, s-01'}

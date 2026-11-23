@@ -1,0 +1,15 @@
+checked: '2026-11-19'
+limit: Only the May 2026 newsletter and the SKED and Spark landing page were read. The blog and pricing paths returned 404. LinkedIn, X, YouTube, podcasts (Chiro Hustle and Align Your Practice appearances by Gabriel Doty exist per search) and webinars were not read.
+observed_content:
+- {source: content.chirohd.com newsletter May 2026 (Beyond the Adjustment), mix: 'product updates, AI features, a SKED feature, a case study, a quiz with a gift card entry, a webinar on scheduling conversions, an account executive contact', label: observed}
+- {source: chirohd-expands landing page, mix: 'acquisition announcement plus webinar signup (October 2025)', label: observed}
+- {source: press releases on PRWeb, mix: 'funding, chief executive change, coaching partnerships', label: observed excerpts}
+patterns:
+- Content is product and webinar led, aimed at practice owners and front desk staff, with scarcity prompts ("Only 5 Beta Spots Left").
+- Partnerships with chiropractic coaching brands act as distribution into practice owners.
+- Case study and quiz are lead capture tools; the quiz offers a 100 dollar gift card entry.
+- No content aimed at buyers comparing record systems (alternatives, switching guides) was found in the pages reached.
+gaps_for_rahul_content:
+- A transparent, hypothetical teardown of how a vertical software company could join billing, product usage and sales activity into one account view, labelled synthetic.
+- A post on production grade monitoring so syncs never fail silently, using public tools, tied to the posting wording.
+claims_to_avoid: Any statement about ChiroHD internal data, conversion, rep behaviour or hiring intent.

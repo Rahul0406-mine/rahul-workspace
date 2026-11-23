@@ -1,0 +1,62 @@
+checked: '2026-11-19'
+note: "Only Cyberhaven was supported by a source this pass (search summary). Every other entry is background knowledge of the category, not fetched or verified, and no rival page was read. Treat as a candidate list to verify, not as evidence."
+competitors:
+- name: Cyberhaven
+  offer: "Data lineage based data security and DLP; the Jazz vice president of revenue operations came from here"
+  position: "100 million dollar Series D at 1 billion valuation April 2025, about 250 million total raised; triple digit revenue growth reported for fiscal year ending 2026-01-31"
+  label: claimed, trade press search summary (s-12)
+- name: Microsoft Purview
+  offer: "Bundled DLP inside Microsoft 365"
+  position: "Incumbent, bundled; one commentary page says Purview extended third party connectors in 2026"
+  label: "inferred, third party commentary and background knowledge, not read"
+- name: Forcepoint
+  offer: "Long standing enterprise DLP"
+  position: legacy rule based DLP incumbent
+  label: "inferred, background knowledge, not fetched"
+- name: Broadcom Symantec DLP
+  offer: "Legacy enterprise DLP"
+  position: legacy incumbent
+  label: "inferred, background knowledge, not fetched"
+- name: Proofpoint
+  offer: "Email security and human centric DLP"
+  position: large security vendor
+  label: "inferred, background knowledge, not fetched"
+- name: Netskope
+  offer: "Secure access service edge platform with cloud DLP"
+  position: platform vendor
+  label: "inferred, background knowledge, not fetched"
+- name: Zscaler
+  offer: "Cloud security platform including DLP"
+  position: platform vendor
+  label: "inferred, background knowledge, not fetched"
+- name: Nightfall
+  offer: "Cloud native data security and DLP for software as a service and GenAI"
+  position: venture backed startup
+  label: "inferred, background knowledge; search did not return it"
+- name: Concentric AI
+  offer: "Data security posture and classification"
+  position: startup
+  label: "inferred, background knowledge; search did not return it"
+- name: Island
+  offer: "Enterprise browser with built in data controls"
+  position: venture backed, different delivery (browser) than Jazz endpoint agent
+  label: "inferred, background knowledge; search did not return it"
+- name: Teramind
+  offer: "Employee monitoring and insider threat"
+  position: adjacent
+  label: "inferred, background knowledge, not fetched"
+- name: Varonis
+  offer: "Data security and data access governance"
+  position: public company, adjacent
+  label: "inferred, background knowledge, not fetched"
+- name: Cyera
+  offer: "Data security posture management"
+  position: heavily funded, adjacent
+  label: "inferred, background knowledge, not fetched"
+- name: Prompt Security and other GenAI data guard startups
+  offer: "Controls on prompts and GenAI use"
+  position: narrow GenAI focus
+  label: "inferred, background knowledge, not fetched"
+jazz_own_framing:
+  claim: "Replaces rules with agentic investigation, no rule writing, no integrations, no browser extension"
+  label: claimed, homepage

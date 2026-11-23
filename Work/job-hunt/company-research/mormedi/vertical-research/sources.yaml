@@ -1,0 +1,52 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://www.careers-page.com/mormedi/job/3W7393X8
+  what: Apply page and posting
+  read: page read through fetch summary, plus saved full description in current-postings.jsonl
+  date: 2026-11-19
+- id: s-02
+  url: https://www.mormedi.com
+  what: Home page, services, sectors, offices, key figures, news list
+  read: page read (summary)
+  date: 2026-11-19
+- id: s-03
+  url: https://www.mormedi.com/about-us
+  what: Leadership, offices, clients in bios, awards
+  read: page read (summary)
+  date: 2026-11-19
+- id: s-04
+  url: https://www.mormedi.com/thinking-articles/angel-barbero-joins-mormedi-as-senior-advisor-for-digital-ai-transformation
+  what: Senior advisor announcement, 2026-09-24
+  read: page read (summary)
+  date: 2026-11-19
+- id: s-05
+  url: https://www.mormedi.com/thinking-articles/when-retail-becomes-a-conversation-what-elevenlabs-madrid-pop-up-reveals-about-ai-and-customer-experience
+  what: Thought article, 2026-09-15
+  read: page read (summary)
+  date: 2026-11-19
+- id: s-06
+  url: https://en.wikipedia.org/wiki/Mormedi
+  what: Founding 1998, 25 employees (undated), projects
+  read: page read (summary); third party, possibly outdated
+  date: 2026-11-19
+- id: s-07
+  url: web search results (Mormedi design consultancy; Mormedi GTM Engineer internship)
+  what: Identity cross check, other Mormedi internships, press mentions (Merca2, Motor16, Que.es)
+  read: search excerpts only
+  date: 2026-11-19
+- id: s-08
+  url: https://www.crunchbase.com/organization/mormedi
+  what: Company profile
+  read: not reached, HTTP 403
+  date: 2026-11-19
+- id: s-09
+  url: Work/job-hunt/job-postings/current-postings.jsonl
+  what: Posting record, first seen 2026-11-15 via The Shortlist and gtmjobs.xyz
+  read: read in full
+  date: 2026-11-19
+- id: s-10
+  url: knowledge of the design consultancy market (no page read)
+  what: Rival names in competitors-long-list
+  read: not read; inferred from general knowledge, unverified
+  date: 2026-11-19

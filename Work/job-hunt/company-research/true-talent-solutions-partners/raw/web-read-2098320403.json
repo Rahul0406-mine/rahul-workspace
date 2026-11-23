@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.clay.com/en/experts",
+  "successful_route": "web tool open",
+  "tool_reference": "turn19view0",
+  "displayed_total_lines": 254,
+  "retained_short_excerpt": "Clay Solutions Partner Directory",
+  "read_summary": "Read directory page establishes an implementation-provider discovery route. No named partner roster or quality ranking was read from the shell snapshot.",
+  "separate_shell_attempt": {
+    "company": "true-talent-solutions-partners",
+    "url": "https://www.clay.com/en/experts",
+    "status": 403,
+    "saved": "Building/sixth-ten-research/true-talent-solutions-partners/company-research/true-talent-solutions-partners/raw/additional-2098320403.html"
+  },
+  "limitation": "This receipt retains the exact short excerpt and source locator from successful tool output, not a successful shell HTML download."
+}

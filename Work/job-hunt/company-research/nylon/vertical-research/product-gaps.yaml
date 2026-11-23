@@ -1,0 +1,32 @@
+note: "Hypotheses from public pages, not proven failures. Ranked only by size and impact on the company (decision 237)."
+gaps:
+  - id: ny-g01
+    rank: 1
+    gap: "Go-to-market data and process are young for a three-market, soon four-market push: outbound lists, consent rules for three privacy regimes, and a CRM (Attio) that must serve rep teams in New Zealand and the United Kingdom."
+    size: 5
+    impact: 5
+    evidence: "observed (posting asks for it), inferred (that it is not yet built)"
+  - id: ny-g02
+    rank: 2
+    gap: "Accuracy claims rest on a self-run benchmark graded by a model; no independent review of Nylon found. Trust is the product for professionals, so a public error is costly."
+    size: 4
+    impact: 5
+    evidence: "claimed (ny-06), inferred"
+  - id: ny-g03
+    rank: 3
+    gap: "Big incumbents (Thomson Reuters, LexisNexis) are moving into the same markets with AI and own the content."
+    size: 5
+    impact: 4
+    evidence: "claimed, search excerpts"
+  - id: ny-g04
+    rank: 4
+    gap: "Pricing is changing (home page says new plans coming) and credit pricing for deep research adds confusion to a per-seat model."
+    size: 3
+    impact: 4
+    evidence: "observed"
+  - id: ny-g05
+    rank: 5
+    gap: "Public content is thin: five blog posts in three months, none since October 8; the audience is practitioners who search for tax answers."
+    size: 3
+    impact: 3
+    evidence: "observed"

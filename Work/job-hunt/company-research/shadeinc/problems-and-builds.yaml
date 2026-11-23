@@ -1,0 +1,99 @@
+checked: '2026-11-14'
+note: Ranked by size plus impact only (decision 237). Difficulty and Rahul's experience are not inputs. Scores describe conditional stakes, not demonstrated loss. Missing public information is a research gap, not a company failure. Assistant-written, not independently reviewed.
+problems:
+  - id: sh-p3
+    rank: 1
+    title: Leadership may lack one connected view from marketing source to demo, revenue and renewal
+    lens: stated by the company; hiring signals; measurement blind spots
+    size: 5
+    size_reason: touches the whole revenue path across marketing, sales and customer success
+    impact: 4
+    impact_reason: moves a headline metric view (pipeline and retention explanation) if it exists as a gap
+    label: inferred (posting says patchwork of tools, sh-c18)
+    hurts: chief executive, sales leads
+    disproving_evidence: leadership already has a trusted single report
+    adversarial_result: narrowed, stays first by size (see adversarial-test)
+  - id: sh-p1
+    rank: 2
+    title: If self-serve accounts are numerous, teams nearing the 15 seat or 150 guest cap may not be ranked for business development outreach
+    lens: pricing and packaging; hiring signals
+    size: 4
+    size_reason: one important stage (self-serve to enterprise) and the largest segment if self-serve is large
+    impact: 4
+    impact_reason: could move enterprise pipeline
+    label: inferred (cap observed, sh-c07; use unknown)
+    disproving_evidence: self-serve volume is small or reps already work every account
+  - id: sh-p2
+    rank: 3
+    title: Call recordings may not yet feed competitive insight into positioning and rival comparison pages
+    lens: competitors; stated by the company
+    size: 3
+    impact: 4
+    label: inferred (sh-c20, sh-c30)
+    disproving_evidence: calls are already summarized and shared
+  - id: sh-p4
+    rank: 4
+    title: Account managers may lack expansion and renewal signals tied to seat and storage use
+    lens: measurement blind spots; stated by the company (account manager role open, 120 percent net revenue retention claimed)
+    size: 3
+    impact: 4
+    label: inferred (sh-c17, sh-c27)
+    disproving_evidence: renewals are tracked by usage already
+  - id: sh-p5
+    rank: 5
+    title: Inconsistent public numbers (customer scale, founding year, price, bring-your-own storage) may weaken trust with enterprise buyers
+    lens: trust and proof
+    size: 3
+    impact: 3
+    label: observed (conflicts), inferred (effect)
+    disproving_evidence: buyers do not read these pages
+  - id: sh-p6
+    rank: 6
+    title: Bulk comparison pages may not be tied to demos, so the value of the content engine is unknown
+    lens: missing growth loop; measurement blind spots
+    size: 3
+    impact: 3
+    label: unknown (effect), observed (volume)
+  - id: sh-p7
+    rank: 7
+    title: All go-to-market tooling resting on one hire working with the chief executive may create a single point of failure
+    lens: operational fragility
+    size: 3
+    impact: 3
+    label: inferred (sh-c18 owns list)
+  - id: sh-p8
+    rank: 8
+    title: One product page serves self-serve creative teams and enterprise sports and brand buyers
+    lens: segment mismatch
+    size: 2
+    impact: 3
+    label: inferred
+builds:
+  selection_reason: 'Proposals for sh-p1 first (most concrete mechanism and specific to Shade''s seat cap), then sh-p3. This departs from impact rank by taking sh-p1 before sh-p3 because sh-p3 has no public input to build on. Observation that would justify the departure: any public or shared data about funnel stages.'
+  proposals:
+    - problem: sh-p1
+      what_it_is: A ranking service that scores accounts from product usage events (assets ingested, search queries, review activity, seats and guests against the cap) plus enrichment, and writes a ranked list with the reason to the business development team.
+      current_workflow: unknown
+      inputs_and_access: real company data (usage events, customer relationship management) not available; public proxy is the free trial and public pages; synthetic events can exercise the rules.
+      what_is_hard: identity resolution between a product workspace and a company account; defining the target outcome (became enterprise) with few examples; avoiding rankings that only reflect size.
+      outputs: ranked account list with signals and reasons in the sales tool
+      why_over_alternatives: a manual rule on seat count is the baseline; the build must beat it on a stated aim
+      decision_rule: thresholds set from data after collection; until then rules are labelled assumptions
+      failure_modes: stale usage data, duplicate accounts, reps ignoring the list
+      baseline_status: unknown
+      stop_condition: company confirms self-serve volume is too small to rank
+      learning_needed: TypeScript and React, a warehouse (BigQuery), language model enrichment, entity resolution
+      tests:
+        commercial: needs company data; passes nothing public
+        policy: compare against a seat-count rule on company data
+        technical: synthetic events replay identically (proves only that rules run)
+    - problem: sh-p3
+      what_it_is: A warehouse model joining marketing source, call, deal and usage events into one revenue path view.
+      current_workflow: unknown
+      inputs_and_access: company tools and warehouse; none public; synthetic only.
+      what_is_hard: attribution across a bulk content engine and sales calls; consistent account identity.
+      baseline_status: unknown
+      stop_condition: leadership already has a trusted view
+      learning_needed: SQL modelling, BigQuery, attribution methods
+    - no_build_for: sh-p2 and below; no consequential unmet need established without call data
+three_access_levels_note: Real company data is the only level that can prove need; the public free trial and pages are proxies; synthetic events prove only that rules run.

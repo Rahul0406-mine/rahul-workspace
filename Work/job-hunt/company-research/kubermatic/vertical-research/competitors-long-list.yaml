@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Competitors of Kubermatic as a vendor; sources are review sites and vendor blogs, not market share data'
+competitors:
+- {name: 'SUSE Rancher Prime', angle: 'closest open source plus enterprise support rival; Kubermatic publishes a comparison page', source: ks-10}
+- {name: 'Red Hat OpenShift', angle: 'enterprise default, bundled with Red Hat estate', source: ks-10}
+- {name: 'VMware Tanzu (Broadcom)', angle: 'incumbent in virtual machine heavy estates; Kubermatic targets move beyond VMware', source: ks-10}
+- {name: 'Spectro Cloud', angle: 'Kubernetes management, edge and AI; named by CB Insights', source: ks-10}
+- {name: 'Platform9', angle: 'managed Kubernetes and virtualization alternative', source: ks-10}
+- {name: 'Rafay', angle: 'Kubernetes operations and GPU cloud platform', source: ks-10}
+- {name: 'Mirantis', angle: 'Kubernetes engine, publishes Rancher alternatives', source: ks-10}
+- {name: 'Portainer', angle: 'lightweight container management; G2 similar product', source: ks-10}
+- {name: 'Loft Labs', angle: 'virtual clusters, platform engineering; CB Insights', source: ks-10}
+- {name: 'Northflank', angle: 'developer platform; CB Insights', source: ks-10}
+- {name: 'DigitalOcean and Akamai managed Kubernetes', angle: 'simple managed offers; G2 similar products', source: ks-10}
+not_reached: 'Pricing, market share and head to head win rates'

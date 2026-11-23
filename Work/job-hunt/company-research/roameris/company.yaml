@@ -1,0 +1,25 @@
+company: "Roameris"
+domain: "roameris.com"
+checked: "2026-11-19"
+review_status: "first pass, no independent review"
+vertical: "Recruiting and talent search firm for startups and growing companies (technical, AI and machine learning, data, product, healthcare technology, executive search). Not a software product company."
+identity_note: "Several unrelated products share similar names (for example Roamer, a roaming app). The company that matches the posting company name and the recruiting domain is the recruiting firm at roameris.com. That the LinkedIn posting belongs to this firm is inferred, because the posting page could not be read."
+facts:
+  - id: rm-01
+    fact: "Describes itself as a modern recruiting partner for startups and growing companies. Services: niche recruiting, candidate screening, startup talent acquisition, focused search, executive search, a recruiting partner network of independent recruiters and sourcers."
+    label: "claimed, roameris.com home and services pages read in full 2026-11-19"
+  - id: rm-02
+    fact: "Founder and chief executive officer named as Saad Ali Khan. Claims 2000+ requisitions worked, 200+ roles filled, 8+ years of experience, 95 percent successful placements. No client list; three short testimonials (a medical director, a founder of Infilla Corp, a chief technology officer of OurFirm.ai)."
+    label: "claimed, roameris.com/about read in full 2026-11-19; numbers unverified"
+  - id: rm-03
+    fact: "Domain roameris.com was registered 2026-08-12 (registrar Spaceship) and the site runs on Wix. The only blog post is dated 2026-08-15. The site footer says 2026."
+    label: "observed, whois lookup and blog feed 2026-11-19"
+  - id: rm-04
+    fact: "Site lists a LinkedIn company page and an X account (roameris) in its page code. The LinkedIn company page returned HTTP 403 and was not read. No headcount, address, country or funding found."
+    label: "observed for links, unknown for content"
+  - id: rm-05
+    fact: "No careers page, no job board and no open roles on the site. Contact is two email addresses and a form."
+    label: "observed, site pages read 2026-11-19"
+  - id: rm-06
+    fact: "Two to three year old track record claim (8+ years of experience) conflicts with a three month old domain; it may refer to the founder's prior career rather than this firm."
+    label: "inferred"

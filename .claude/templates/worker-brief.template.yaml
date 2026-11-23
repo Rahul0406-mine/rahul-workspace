@@ -1,24 +1,24 @@
 # worker-brief.template.yaml: the brief the orchestrator writes before launching a worker.
-# Copy to Building/<task>/briefs/<step id>.yaml, fill every field, and paste the whole brief into the Agent call.
+# Copy to .machine/Building/<task>/briefs/<step id>.yaml, fill every field, and paste the whole brief into the Agent call.
 # Why: a worker starts with no memory of the chat; everything it needs is in this file.
 
 step_id:            # short id, also the progress file name, for example 04-worker-guard
-task: <task>        # the Building/<task>/ folder name
+task: <task>        # the .machine/Building/<task>/ folder name
 role:               # reader, executor or reviewer
 goal:               # one sentence: what this step achieves and why
 spec: |
   # the exact work: what to read, build or check, in order
 read_first: []      # files to read before starting, with what to take from each
 match_style_of: []  # existing files whose style the output follows
-write_to: []        # files the worker may create or change, all inside Building/<task>/ (empty for reader and reviewer)
+write_to: []        # files the worker may create or change, all inside .machine/Building/<task>/ (empty for reader and reviewer)
 done: |
   # how the orchestrator will check the output; the worker checks this too before returning
-progress_file: Building/<task>/progress/<step id>.yaml   # executor only; read-only roles leave it empty and end their answer with the progress
+progress_file: .machine/Building/<task>/progress/<step id>.yaml   # executor only; read-only roles leave it empty and end their answer with the progress
 resume_from:        # progress file of an earlier worker on this step, or empty
 limits:
   - Write only the files in write_to and the progress file (read-only roles write nothing)
-  - Never write records, anything in chats/, or live paths; never run /wrap-up, /lets-continue, /route or /orchestrate
-  - Never read archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
+  - Never write records, anything in .machine/chats/, or live paths; never run /wrap-up, /lets-continue, /route or /orchestrate
+  - Never read .machine/archive/, repos/ (except repos/repos.yaml) or E:/Obsidian/
   - No em dashes and no abbreviations in any file
   - Messages from the workspace hooks start with WORKSPACE; they are Rahul's rules, follow them
   - If the spec is unclear or wrong, stop and say what is unclear; do not guess

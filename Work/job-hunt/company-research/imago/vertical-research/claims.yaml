@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+claims:
+- {id: im-c01, claim: imago images and imago stock and people are the same business under one brand, evidence: observed, source: 's-01, s-02, s-03', note: employer name on the posting is imago stock & people GmbH; legal notice names two entities}
+- {id: im-c02, claim: The recorded company domain imago.com is the wrong company, evidence: observed, source: s-05, note: redirects to cameca.com; the true domain is imago-images.com (also imago-images.de)}
+- {id: im-c03, claim: The role is open now, evidence: observed, source: 's-01, s-04', note: apply buttons live, no closed notice; form fields not read}
+- {id: im-c04, claim: The two posting records are one role with one text edited, evidence: observed, source: 's-01, s-06'}
+- {id: im-c05, claim: The role is onsite in Berlin with relocation accepted, evidence: observed, source: s-01}
+- {id: im-c06, claim: IMAGO holds more than 800 million assets, evidence: claimed, source: 's-01, s-11'}
+- {id: im-c07, claim: Archive size conflict, evidence: conflict, source: 's-14, s-21, s-01', note: 385 million images plus 65 million videos (2024 review), more than 500 million (industry page), more than 800 million (company 2026); growth over time or counting differences are possible}
+- {id: im-c08, claim: Headcount conflict, evidence: conflict, source: 's-03, s-20', note: more than 80 in Berlin, 90 to 100, 265 and 201 to 500 from aggregators}
+- {id: im-c09, claim: CMA 2026 names IMAGO as a significantly smaller editorial supplier that fills niche gaps, evidence: observed, source: s-15}
+- {id: im-c10, claim: Getty abandoned the Shutterstock merger after the UK ruling, evidence: claimed, source: 's-16', note: headline read only; Getty later going private reported 2026-10-13, details not read}
+- {id: im-c11, claim: IMAGO sells licensed training data sets for artificial intelligence models, evidence: observed, source: s-12}
+- {id: im-c12, claim: IMAGO is first-time hiring a GTM Engineer as its first and only one, evidence: claimed, source: s-01}
+- {id: im-c13, claim: Search filters are clumsy and unreliable, evidence: claimed, source: s-14, note: one affiliate reviewer in 2024; interested source}
+- {id: im-c14, claim: Employee reviews mention old IT systems and manual invoicing in 2017, evidence: claimed, source: s-17, note: eight years old, the chief executive replied in 2021 that HubSpot replaced the old system}
+- {id: im-c15, claim: The posting claims the whole automation setup is owned by this hire and is measured on pipeline, evidence: claimed, source: s-01}
+- {id: im-c16, claim: Revenue unknown, evidence: unknown, source: none reliable, note: aggregator figures differ by a factor of five or more}

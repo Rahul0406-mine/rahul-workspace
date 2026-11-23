@@ -1,0 +1,24 @@
+checked: '2026-11-14'
+sample: 'Homepage, pricing, what-is page, one comparison page read; resource page titles seen in search results. LinkedIn, X and blog bodies were not reached.'
+channels:
+- channel: Search oriented comparison and best-of pages on discern.com/resources
+  owner: company
+  grade: strong in volume (at least ten seen)
+  why: 'Targets buyers who search for a registered agent by segment (venture capital, SaaS, portfolio companies) and rival alternatives. Written by Discern, so rival claims are interested.'
+  confidence: medium
+- channel: Press release and funding coverage
+  owner: company
+  grade: medium
+  why: 'One release copied across at least six sites; no founder interview or independent coverage found.'
+  confidence: medium
+- channel: Events
+  owner: company
+  grade: unknown
+  why: 'A Director of Event Marketing is open and the role names event targeting; no event content seen.'
+  confidence: low
+- channel: LinkedIn and X
+  owner: company and founders
+  grade: not reached
+  why: 'Not read.'
+  confidence: none
+content_gaps: 'No public teardown of the outbound stack, no data stories from public filings, no explanation of state data sourcing. Proof of work idea: a public analysis of franchise tax and filing data patterns. Not a claim that Discern lacks one.'

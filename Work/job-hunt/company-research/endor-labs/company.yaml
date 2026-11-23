@@ -1,0 +1,32 @@
+company: Endor Labs
+domain: endorlabs.com
+checked: '2026-11-19'
+vertical: Application security and software supply chain security, now marketed as agentic application security (securing AI coding agents and the code they write)
+review_status: first pass, no independent review
+identity_check: The posting text names AURI, founder and chief executive Varun Badhwar and the investors Lightspeed, Coatue, DFJ Growth, Salesforce Ventures and Dell Technologies Capital. The company site (endorlabs.com, read 2026-11-19) shows the same product AURI and the same leadership, and the Greenhouse board slug is endorlabs. Other companies named Endor may exist; none was searched, because the posting, board and site agree with each other (observed).
+facts:
+- id: el-01
+  fact: Founded 2021 in Palo Alto by Varun Badhwar (chief executive) and Dimitri Stiliadis. Offices in Palo Alto, Delft in the Netherlands and Bengaluru in India. Headcount not stated on any page read.
+  label: claimed, endorlabs.com/about-us read 2026-11-19
+- id: el-02
+  fact: Funding is a 70 million dollar Series A (2023) and a 93 million dollar Series B (April 2025, led by DFJ Growth with Salesforce Ventures). The posting says 163 million dollars raised in total, which is the sum of rounds, not a 2026 round. Other databases list higher totals (188 and 208 million), so sources disagree.
+  label: claimed, company blog and press; totals conflict across sources
+- id: el-03
+  fact: Product AURI is a harness for coding agents (Cursor, Claude Code, Codex, VS Code with Copilot) delivered through hooks, skills and a Model Context Protocol server. Modules are Coding Agents governance, AI static analysis, Secrets, Dependencies, Package Firewall, Container Images. Underneath is a code context graph used for reachability analysis.
+  label: claimed, endorlabs.com read 2026-11-19
+- id: el-04
+  fact: Pricing page lists Developer (free, no account), Core and Pro (paid, no prices shown) and separate products (Code, Open Source, AI Coding Agent Governance, Package Firewall, Patches, SBOM Hub). Seat means a contributing developer with a commit in the last 90 days, plus annual scan quotas that are not hard enforced, plus add-on scan credits. Sold through AWS, Azure and Google Cloud marketplaces.
+  label: observed, endorlabs.com/pricing read 2026-11-19
+- id: el-05
+  fact: 'Company reported claims, unverified here: 30 times annual recurring revenue growth in 18 months, 166 percent net revenue retention, more than 5 million applications protected (blog updated 2026-06-10); 70 percent faster remediation, 97 percent noise reduction, 2.6 times more true positives than frontier models (home page).'
+  label: claimed
+- id: el-06
+  fact: Named customers on the site include Egnyte, AppLovin, Mysten Labs, Peloton, Edelman Financial Engines, Five9, Netskope, ABC Fitness, MileIQ, Rubrik, Astronomer, Atlassian and Glean. The posting adds OpenAI, SpaceX, DoorDash, Dropbox, MongoDB, Snowflake and Robinhood. Logos on a vendor page prove a relationship, not spend.
+  label: claimed
+- id: el-07
+  fact: Analyst recognition claimed by the company is Leader in the Forrester Wave for Agentic Development Security (2026-11-04, 12 providers, 29 criteria) and Visionary in the 2026 Gartner Magic Quadrant for Software Supply Chain Security. Reports were not read.
+  label: claimed
+- id: el-08
+  fact: Public reviews are few and positive. G2 4.8 from 9 reviews, Gartner Peer Insights 4.7 from 4 reviews (one aggregator says 4.4 from 3). Complaints seen were minor (setup, error messages, static analysis maturity).
+  label: observed in search summaries, pages not opened in full
+leadership_go_to_market: Zack Sikora (chief revenue officer), Tina Lei (vice president marketing), Casey Moore (vice president revenue operations), Andrew Davidson (vice president business development), Kedar Chaware (vice president customer success). Source endorlabs.com/about-us. The GTM Engineer sits in the Revenue Operations department (Greenhouse board).

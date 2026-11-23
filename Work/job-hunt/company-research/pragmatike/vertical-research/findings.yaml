@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+findings:
+- id: pg-f01
+  finding: 'Identity trap: Pragmatike is a recruiter, so there is no company to study for product, customers or funding. The true employer is hidden. A company reading cannot be finished until the client
+    is named; any application would first need that answer.'
+  label: observed
+- id: pg-f02
+  finding: 'The GTM problem described is concrete for a marketplace: find supply (data providers), check listing quality, keep one source of truth across CRM, marketplace and product data, route leads.
+    This is a supply side GTM job, not a classic outbound-to-buyers job.'
+  label: observed role text, inferred meaning
+- id: pg-f03
+  finding: The role is engineering first (2+ years software, pipelines, scrapers). It suits a builder, but fit against the years requirement needs Rahul own check.
+  label: inferred
+- id: pg-f04
+  finding: 'Contract form is unclear: SDR and Account Executive roles say Independent Contractor, GTM says Full-time. Pay is hidden. Both matter for the 60k to 150k acceptance test and cannot be judged
+    now.'
+  label: observed
+- id: pg-f05
+  finding: Ten postings for the same client appeared 2026-11-11 to 2026-11-12, which suggests a hiring burst, so the decision window is probably short.
+  label: inferred
+- id: pg-f06
+  finding: India eligibility is unknown; the Ashby locations for this role are United States, Colombia, Canada, Costa Rica and Mexico, a signal against, not proof.
+  label: inferred

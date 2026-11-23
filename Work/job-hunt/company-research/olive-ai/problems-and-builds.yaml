@@ -1,0 +1,31 @@
+note: "Ranked by size and impact on the company only (decision 237). Builds are conditional and hypothetical, built on public or synthetic data, never on Olive's internal data."
+problems:
+  - rank: 1
+    problem: "Unverified, duplicated proof of results"
+    why_ranked: "Trust is the whole sales motion for a services firm."
+    evidence: "claims ol-03, ol-05"
+    evidence_type: "observed"
+  - rank: 2
+    problem: "Deliverability risk across many client sending domains"
+    why_ranked: "One failure damages client results and reputation."
+    evidence: "posting asks for SPF, DKIM, DMARC, warm-up work"
+    evidence_type: "inferred"
+  - rank: 3
+    problem: "Repeatability across 2 to 4 accounts per engineer"
+    why_ranked: "Posting says documented workflows are reused across accounts."
+    evidence_type: "inferred"
+  - rank: 4
+    problem: "Pricing and offer unclear"
+    why_ranked: "Slows lead qualification."
+    evidence_type: "observed absence"
+builds_conditional:
+  - for_problem: 2
+    build: "Public deliverability checker walkthrough: a worked example reading SPF, DKIM, DMARC for public sample domains."
+    label: "hypothetical, public data, does not prove ability to run client infrastructure"
+  - for_problem: 3
+    build: "Reusable Clay table template for an imagined ideal customer profile with signal columns, documented in plain steps."
+    label: "hypothetical, synthetic ideal customer profile, does not prove results"
+  - for_problem: 1
+    build: "Written case study format showing what independent proof of a demo booking claim should contain."
+    label: "hypothetical, no Olive data used"
+evidence_decision: "No build should start before the role's pay, contract type and workplace are known."

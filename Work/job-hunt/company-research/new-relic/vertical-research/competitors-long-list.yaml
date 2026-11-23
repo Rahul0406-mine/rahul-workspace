@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+note: Search excerpts and general knowledge; none of these companies was opened in full. Labels per row.
+competitors:
+- name: Datadog
+  type: direct, all in one observability
+  evidence: claimed; third quarter 2026 revenue about 1.20 billion dollars, up 35 percent (s-10); New Relic itself publishes pricing comparison posts against it (observed)
+  threat: highest
+- name: Dynatrace
+  type: direct, enterprise application performance
+  evidence: claimed; named with Datadog in 2023 deal coverage (s-07); no current figures read
+  threat: high
+- name: Grafana Labs
+  type: direct, open source centred observability suite
+  evidence: claimed in profile excerpts; no figures read
+  threat: high
+- name: Splunk (Cisco)
+  type: logs and security centred observability
+  evidence: inferred from general knowledge; not sourced this session
+  threat: medium
+- name: Elastic
+  type: logs, search based observability
+  evidence: inferred from general knowledge
+  threat: medium
+- name: Sumo Logic
+  type: logs and security; TechTarget headline links it to New Relic as an acquirer target pattern
+  evidence: claimed, headline only
+  threat: low to medium
+- name: Honeycomb, Chronosphere (Palo Alto Networks), Coralogix, SigNoz, Better Stack
+  type: newer or open source alternatives on price and OpenTelemetry
+  evidence: inferred; not sourced this session
+  threat: medium
+- name: Cloud vendor tools (Amazon CloudWatch, Microsoft Azure Monitor, Google Cloud Operations)
+  type: bundled with the cloud
+  evidence: inferred
+  threat: medium
+- name: Agent observability specialists (LangSmith, Arize, Langfuse)
+  type: AI application tracing, adjacent to the agentic push
+  evidence: inferred
+  threat: medium

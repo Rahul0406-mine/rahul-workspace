@@ -1,0 +1,69 @@
+sources:
+  - id: ny-s01
+    url: "https://jobs.ashbyhq.com/nylon/680fc0f6-d81b-4f39-b62e-117583def599"
+    what: "Apply page"
+    date: "2026-11-19"
+    reach: "Page fetch returned title only (renders by script); text and board data read through the Ashby posting interface instead"
+  - id: ny-s02
+    url: "https://api.ashbyhq.com/posting-api/job-board/nylon?includeCompensation=true"
+    what: "Hiring board data, 8 listed roles"
+    date: "2026-11-19"
+    reach: "Read in full; saved as raw/ashby-board.json"
+  - id: ny-s03
+    url: "https://www.usenylon.com/"
+    what: "Company home page"
+    date: "2026-11-19"
+    reach: "Read as page summary; survey percentages rendered as zero and could not be read"
+  - id: ny-s04
+    url: "https://www.usenylon.com/rebrand?from=lawcyborg"
+    what: "Rebrand notice, published November 12, 2026"
+    date: "2026-11-19"
+    reach: "Read as page summary"
+  - id: ny-s05
+    url: "https://www.usenylon.com/pricing"
+    what: "Pricing page"
+    date: "2026-11-19"
+    reach: "Read as page summary"
+  - id: ny-s06
+    url: "https://www.usenylon.com/careers"
+    what: "Careers page"
+    date: "2026-11-19"
+    reach: "Read as page summary"
+  - id: ny-s07
+    url: "https://www.usenylon.com/blog"
+    what: "Blog index"
+    date: "2026-11-19"
+    reach: "Index read; individual posts not opened (the benchmark post address returned not found)"
+  - id: ny-s08
+    url: "https://www.usenylon.com/newsroom/tax-law-ai-start-up-nylon-raises-millions-from-industry-veterans-targets-20m-for-uk-and-us-push"
+    what: "Company newsroom item on funding, byline date August 6, 2026"
+    date: "2026-11-19"
+    reach: "Read as page summary; company-authored"
+  - id: ny-s09
+    url: "https://itbrief.co.uk/story/nylon-opens-20m-seed-round-after-law-cyborg-rebrand"
+    what: "Trade press on the 20 million seed round, August 6, 2026"
+    date: "2026-11-19"
+    reach: "Read as page summary"
+  - id: ny-s10
+    url: "https://www.accountantsdaily.com.au/technology/23049-how-a-former-tax-lawyer-is-taking-on-accounting-s-global-giants"
+    what: "Founder profile and benchmark claim, October 30, 2026"
+    date: "2026-11-19"
+    reach: "Read as page summary"
+  - id: ny-s11
+    url: "https://www.icaew.com/-/media/corporate/files/members/offers-and-discounts/accreditation-reports/icaew-questionnaire-nylon-may-2026.ashx"
+    what: "Institute accreditation questionnaire, May 2026"
+    date: "2026-11-19"
+    reach: "NOT readable: binary PDF; saved by the fetch tool but not decoded"
+  - id: ny-s12
+    url: "search excerpts: Thomson Reuters Australia launch, LexisNexis New Zealand, Harvey tax, Blue J evaluation guide"
+    what: "Rival context"
+    date: "2026-11-19"
+    reach: "Search excerpts only; no rival page opened in full"
+not_reached:
+  - "Apply form fields"
+  - "LinkedIn pages of the company, chief executive and Head of Go-to-Market"
+  - "X, Reddit, Hacker News, independent customer reviews (search found none)"
+  - "The benchmark report itself and its method"
+  - "Rival pricing pages"
+  - "Employee reviews and funding databases"
+  - "ICAEW questionnaire contents"

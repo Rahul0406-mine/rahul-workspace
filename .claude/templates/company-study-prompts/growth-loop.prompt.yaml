@@ -1,0 +1,49 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: growth-loop
+miro_pages: '57'
+source:
+  kind: adapted
+  notion_prompts:
+  - Growth Loops for Your GTM
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- company_site
+- funnel_observations
+- channels_and_activity
+- proof_and_integrations
+- customer_stories
+- frame_research_output
+- research_output
+research_prompt:
+  role: Growth researcher looking for repeat loops in how [company] grows.
+  goal: 'Collect public evidence that something [company] customers or users do feeds back into new customers: shared
+    output, referrals, integrations, community, content made by users, data that improves the product.'
+  inputs:
+  - company
+  - company_site
+  - funnel_observations
+  - channels_and_activity
+  - proof_and_integrations
+  - customer_stories
+  rules:
+  - Look for a repeat chain of input, action and output that returns to the start.
+  - Count only observed artifacts (a share link, a public template library, an integration listing, a referral page).
+  - If nothing repeats, record the pages checked and the number of searches.
+  output_format: 'A list of candidate loop elements: input, action, output, artifact link, claim id, evidence type;
+    or: no loop observed, with pages checked and searches.'
+analysis_prompt:
+  role: Analyst deciding whether [company] has a real growth loop.
+  goal: From the collected elements, draw one loop only if evidence shows a full repeat of input, action and output;
+    otherwise say no loop observed.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  rules:
+  - A loop needs all three parts observed; two of three is a candidate, labelled hypothesis.
+  - State what would make it a full loop and which page or number would show that.
+  - One loop at most; do not stretch evidence to fit the loop shape.
+  output_format: 'Either: a loop in four lines (input, action, output, returns to) each with claim id; or: no loop
+    observed, with the reason and the research task that could change it.'

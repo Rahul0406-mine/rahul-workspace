@@ -1,77 +1,157 @@
-# company-research.yaml: the Job Hunt pipeline that researches one qualified company.
-# Run after qualify-lead gives a go verdict. Its research file feeds the company playbook.
-# Follows .claude/templates/pipeline.template.yaml version 2.
-
 name: company-research
 project: job-hunt
-version: 1
-updated: 2026-10-21
-purpose: Collect sourced facts about a company, its buyers, its go-to-market motion and its people, so the playbook rests on evidence.
-trigger: A qualified lead has a go verdict and Rahul asks to research it.
+version: 4
+updated: '2026-11-16'
+tags:
+- recommended final pipeline and workaround
+purpose: Find the right information about a company, its founders, product, buyers, systems and competitors;
+  find the gaps and retry them.
+trigger: Rahul names a company to study. Also runs again, in the same study folder, when analysis sends research
+  requests.
 upstream_pipelines:
-  - qualify-lead
+- qualify-lead
 inputs:
-  - {name: Qualified lead, path: Work/applications/opportunities/<company>.yaml, required: true, made_by: qualify-lead}
-  - {name: Evidence tiers, path: .claude/docs/human-truth.md, required: true, made_by: Rahul}
+- name: Study contract
+  path: .claude/checklists/company-study.yaml
+  required: true
+  made_by: Rahul and Claude
+- name: Qualified lead
+  path: Work/job-hunt/company-research/<company>/opportunity.yaml
+  required: true
+  made_by: qualify-lead
+- name: Evidence tiers
+  path: .claude/docs/human-truth.md
+  required: true
+  made_by: Rahul
 responsible: main session
 skills: []
-tools: []
-templates: []
+tools:
+- .machine/scripts/check-company-study.py
+templates:
+- .claude/templates/company-study.template.yaml
 steps:
-  - name: Read the company site and product
-    done_by: main session
-    reads:
-      - Work/applications/opportunities/<company>.yaml
-    does: Read the company site and describe the product and what it does in plain words.
-    writes: []
-    check: The product description cites a link on the company's own site.
-  - name: Find the buyers and the go-to-market motion
-    done_by: main session
-    reads:
-      - Work/applications/opportunities/<company>.yaml
-    does: Work out who buys the product and how the company sells today (sales led, product led, outbound, partners, content).
-    writes: []
-    check: Each statement about buyers or motion carries a source link.
-  - name: Read the stack signals in the posting
-    done_by: main session
-    reads:
-      - Work/applications/opportunities/<company>.yaml
-    does: List the tools and skills the posting names, and what they say about how the team works.
-    writes: []
-    check: Every tool listed appears in the posting, and the posting link is cited.
-  - name: Find recent news and funding
-    done_by: main session
-    reads:
-      - Work/applications/opportunities/<company>.yaml
-    does: Find recent news and funding rounds for the company, with dates.
-    writes: []
-    check: Each news or funding item has a date and a source link.
-  - name: Find the people on the GTM team
-    done_by: main session
-    reads:
-      - .claude/docs/human-truth.md
-    does: Find the people on the GTM team and the hiring contact, and assign each claim about a person an evidence tier from the human-truth document.
-    writes: []
-    check: Every claim about a person has a source link and an evidence tier.
-  - name: Write the research file
-    done_by: main session
-    reads:
-      - the findings of the earlier steps
-    does: Write all findings into one research file, grouped by the steps above, with a sources list at the end.
-    writes:
-      - Work/playbooks/companies/<company>/research.md
-    check: The file exists, every claim carries its source link, and claims about people carry an evidence tier.
-  - name: Move the tracker row to researched
-    done_by: main session
-    reads:
-      - Work/applications/tracker.yaml
-    does: Set this company's tracker row status to researched and fill its research file path.
-    writes:
-      - Work/applications/tracker.yaml
-    check: The tracker row for the company shows status researched and the research file path.
+- name: Start the study or resume it
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  - Work/job-hunt/company-research/<company>/opportunity.yaml
+  does: 'First run: create the study folder from the template and write manifest.yaml. Research return: read
+    the manifest and research-requests file; do not create a new folder.'
+  writes:
+  - Work/job-hunt/company-research/<company>/study/manifest.yaml
+  check: One study folder per company; a return reuses it and overwrites nothing.
+- name: Plan the questions
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: 'Use the coverage areas to write questions before reading: what, why it matters, decision it could
+    change, likely source.'
+  writes:
+  - Work/job-hunt/company-research/<company>/study/questions.yaml
+  check: Every question names a decision it could change.
+- name: Read the owning sources
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: Employer board and application page, product pages, pricing, docs, founder posts, customer stories,
+    funding news, team pages. Save the posting snapshot. Log each claim with source, date and evidence type.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/claims.yaml
+  - Work/job-hunt/company-research/<company>/study/posting-snapshot.md
+  check: Every claim has source, date, evidence type and retrieval state.
+- name: Check public filings
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  - Brain/MACHINE/knowledge/public-filings-study-guide.md
+  does: 'First establish the legal entity, country and status: listed, private or subsidiary of a group. Then
+    follow the filings protocol in the study contract: listed companies, pull the annual report, interim
+    report, offering document and earnings material for the country; private companies, check the country
+    register and any exempt offering filings. Log each figure as a dated, sourced claim with entity, metric,
+    definition, period end, filing date, currency and whether it is consolidated with a parent. Scripted
+    countries are fetched by script; manual countries are listed for Rahul to download by hand.'
+  writes:
+  - Work/job-hunt/company-research/<company>/study/filings.yaml
+  - Work/job-hunt/company-research/<company>/study/claims.yaml
+  check: 'Entity and status recorded. Every figure has source, filing date and period. If nothing usable
+    exists, the line reads "not publicly available from the sources checked", never "no financials".'
+- name: Discover and read competitors
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: 'Follow the competitor protocol: find by buyer job, open each competitor own pages, compare offer,
+    buyer, pricing, proof and channel. Maintain the broad long list and product-gap inventory using the contract
+    discovery routes. Separate product similarity from unconfirmed company-stage parity; record customer, vendor
+    and rival interests.'
+  writes:
+  - Work/job-hunt/company-research/<company>/study/competitors.yaml
+  - Work/job-hunt/company-research/<company>/vertical-research/sources.yaml
+  - Work/job-hunt/company-research/<company>/vertical-research/claims.yaml
+  - Work/job-hunt/company-research/<company>/vertical-research/findings.yaml
+  - Work/job-hunt/company-research/<company>/vertical-research/competitors-long-list.yaml
+  - Work/job-hunt/company-research/<company>/vertical-research/product-gaps.yaml
+  check: Every cell has a source and a retrieval state; unopened competitors are marked snippet only.
+- name: Audit gaps and retry
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: Rank unknowns by the decision they could change. Retry each with a different route, at most two rounds.
+    Write stop reasons.
+  writes: []
+  check: No absence claim without two logged searches.
+- name: Write the dossier and run the gate
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: Write dossier.md as a supporting section and research.yaml. Consolidate the findings into Work/job-hunt/master_docs/<company>.md
+    with sources, gaps and current review status. Fill the research gate items in gate.yaml.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/dossier.md
+  - Work/job-hunt/master_docs/<company>.md
+  - Work/job-hunt/company-research/<company>/study/research.yaml
+  - Work/job-hunt/company-research/<company>/study/gate.yaml
+  check: No fail and no untouched item in the research gate.
+- name: Independent review and handoff
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: A fresh reviewer agent checks the dossier against the contract. Fix findings in new files, re-review.
+    Set the research verdict in the manifest, update the master document review status and run the checker.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/review-research.yaml
+  - Work/job-hunt/company-research/<company>/study/manifest.yaml
+  check: python3 .machine/scripts/check-company-study.py <manifest> --stage analysis passes.
 output:
-  - {path: Work/playbooks/companies/<company>/research.md, format: markdown, versioned: false}
-approval: none, because the research stays in the workspace.
-failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed. A fact with no source is left out, not guessed.
-done_when: The research file exists and every claim in it carries a source link.
-evidence: Work/playbooks/companies/<company>/research.md and the tracker row moved to status researched.
+- path: Work/job-hunt/master_docs/<company>.md
+  format: md
+- path: Work/job-hunt/company-research/<company>/study/filings.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/study/manifest.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/study/claims.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/study/competitors.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/study/dossier.md
+  format: md
+- path: Work/job-hunt/company-research/<company>/study/research.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/study/gate.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/vertical-research/sources.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/vertical-research/claims.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/vertical-research/findings.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/vertical-research/competitors-long-list.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/vertical-research/product-gaps.yaml
+  format: yaml
+approval: Internal study only. Nothing is sent, posted, applied or contacted; Rahul sends anything that reaches
+  a person.
+failure_and_retry: 'Contract gap loop: two retry rounds per question, two failed review rounds then stop and
+  show Rahul both. Never invent missing facts.'
+done_when: Dossier, claims, competitors and gate exist, the reviewer passed, and the research verdict is ready
+  for next stage or bounded research case.
+evidence: Work/job-hunt/company-research/<company>/study/manifest.yaml

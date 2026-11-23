@@ -1,0 +1,265 @@
+company: Strella
+checked: '2026-11-14'
+ranking_rule: size and impact only (decision 237); no ranking by ease or fit
+review_status: first pass, hypotheses from public evidence, not confirmed by the company
+note: no outreach drafted, no builds started in this first pass
+bounded_review_corrections:
+  scope: Conditional wording and selection only; not a full study pass
+  superseded_wording:
+  - earlier_wording: Search content volume jumped but conversion to demos is not measurable
+      from outside
+    current_wording: The inspected blog index lists more dated content; true cadence
+      and content-to-demo conversion are research gaps, not established internal failures
+  commercial_need: unverified
+  ranking: Size and impact scores retained as conditional stakes; no evidence confidence
+    discount
+historical_first_pass:
+- rank: 1
+  problem: Crowded category with faster funded rivals; rivals publish alternatives
+    pages and one raised about four times Strella's total funding
+  size: category wide, affects every deal
+  impact: high, decides win rate and pricing
+  evidence: claimed
+  source: s-08, s-10
+- rank: 2
+  problem: A revenue team of about nine sellers and marketers is being hired while
+    the stack is HubSpot, Clay and Lemlist; signal routing, account scoring and handoff
+    may not exist yet
+  size: whole go-to-market team
+  impact: high, wasted seller time and slow pipeline
+  evidence: inferred
+  source: s-01
+- rank: 3
+  problem: The inspected blog index lists more dated content; true cadence and content-to-demo
+    conversion are research gaps, not established internal failures
+  size: one channel, large volume
+  impact: medium to high
+  evidence: inferred
+  source: s-03
+- rank: 4
+  problem: No public pricing in a market where self serve rivals show per interview
+    prices
+  size: top of funnel
+  impact: medium
+  evidence: observed
+  source: s-02, s-10
+- rank: 5
+  problem: Proof claims without method and a panel size shown two ways (8 million
+    and 100 million plus)
+  size: trust in enterprise buying
+  impact: medium
+  evidence: observed
+  source: s-02
+- rank: 6
+  problem: Reviewer requests for reporting and integrations, and no documented public
+    application interface
+  size: product retention
+  impact: low to medium
+  evidence: claimed
+  source: s-09, s-06
+problems:
+- rank: 1
+  problem: Close category substitutes may reduce differentiation and win rate
+  size: 5
+  impact: 5
+  size_reason: Core qualitative research job across accounts
+  impact_reason: Material substitution would affect revenue and pricing
+  evidence: Company and competitor claims; economic effect inferred
+  current_status: conditional risk or research gap; not proven failure
+  next_test: See current master section 7 for competing explanation and decision-changing
+    test
+- rank: 2
+  problem: Signal collection, scoring and customer handoffs may not scale with the
+    expanded research offer
+  size: 5
+  impact: 4
+  size_reason: Posting spans prospecting, expansion and customer health
+  impact_reason: Could change seller effort and pipeline; magnitude unknown
+  evidence: Requested work observed; current burden inferred
+  current_status: conditional risk or research gap; not proven failure
+  next_test: See current master section 7 for competing explanation and decision-changing
+    test
+- rank: 3
+  problem: Content investment may not be traceable to qualified research opportunities
+  size: 4
+  impact: 4
+  size_reason: Many indexed assets in one channel
+  impact_reason: Potential pipeline effect conditional on channel contribution
+  evidence: Index observed; attribution unknown
+  current_status: conditional risk or research gap; not proven failure
+  next_test: See current master section 7 for competing explanation and decision-changing
+    test
+- rank: 4
+  problem: Unexplained proof and panel-scope claims may complicate enterprise evaluation
+  size: 3
+  impact: 4
+  size_reason: Evaluation collateral
+  impact_reason: Could affect enterprise procurement if scope matters
+  evidence: Wording observed; distinct panel scopes may explain figures
+  current_status: conditional risk or research gap; not proven failure
+  next_test: See current master section 7 for competing explanation and decision-changing
+    test
+- rank: 5
+  problem: Quote-only pricing may slow qualification for some buyers
+  size: 3
+  impact: 3
+  size_reason: An unmeasured early-evaluation subset
+  impact_reason: Custom quoting may be appropriate
+  evidence: Inspected public offer; effect inferred
+  current_status: conditional risk or research gap; not proven failure
+  next_test: See current master section 7 for competing explanation and decision-changing
+    test
+- rank: 6
+  problem: Reporting or integration needs may remain unmet for some users
+  size: 3
+  impact: 3
+  size_reason: Potential recurring workflow
+  impact_reason: Current affected use and resolution unknown
+  evidence: Historical review excerpts only
+  current_status: conditional risk or research gap; not proven failure
+  next_test: See current master section 7 for competing explanation and decision-changing
+    test
+selected_problems:
+- 1
+- 2
+selection_reason: Highest conditional stakes with a named operating decision; designs
+  await verification of current workflow and owner.
+proposals:
+- for_problem: 1
+  name: Competitive evidence and experiment system
+  full_design: 'Selected for conditional design: problems 1 and 2. They have the largest
+    conditional stakes and a concrete operating decision. Selection does not authorize
+    implementation or outreach. Problems 3 to 6 remain in the inventory; each requires
+    a distinct evidence check before another build is justified.
+
+
+    ### Competitive evidence and experiment system
+
+
+    **Problem and mechanism.** For problem 1, connect buyer jobs and evaluation evidence
+    to segment and message decisions. A search monitor alone cannot improve differentiation.
+    The system would ingest approved discovery notes, evaluation transcripts, win
+    and loss reasons, rival versions and claim sources; classify the buyer''s research
+    job, study format, required recruiting scope, human-service needs and decision
+    criteria; identify which differences predict shortlist and purchase in each segment;
+    and produce a cited seller brief and experiment queue. It must distinguish customer
+    evidence from vendor claims and unknowns.
+
+
+    **Owner and current workflow.** Proposed owner is the commercial leader responsible
+    for segmentation, working with research delivery and sales. The actual owner,
+    current competitive process and existing tooling are unknown. Before a build,
+    that owner must name a decision the present process cannot support. The hardest
+    credible version links research requirements, delivery economics and commercial
+    outcomes, so an apparent message win cannot be bought with unprofitable custom
+    work.
+
+
+    **Inputs, access and outputs.** Real company data requires permission to use opportunity
+    histories, approved transcripts, segment and study metadata, delivery effort and
+    pricing. Public rival pages and Strella pages form a limited proxy for offer comparison
+    only. Synthetic evaluation records can test lineage and rules, never buyer preference.
+    Outputs are evidence-linked segment hypotheses, account briefs with freshness
+    and uncertainty, an experiment assignment record and a review queue for unsupported
+    claims. Human approval precedes any externally used message.
+
+
+    **Decision rule and baseline.** Start by reproducing the existing segmentation
+    and manual comparison on historical cases. Estimate associations only where coverage
+    permits; preserve unknown outcomes and confounders. The owner sets the minimum
+    economic change worth testing after baseline deal volume, win rate, study margin
+    and sales effort are measured. No arbitrary score or threshold is represented
+    as validated. A prospective comparison needs comparable eligible accounts, declared
+    assignment and observation windows, and safeguards against changes in segment
+    mix, seller or price. Historical association is not causal proof.
+
+
+    **Failures and stop condition.** Biased loss notes, missing competitor names,
+    stale rival prices, small samples and leakage from the eventual outcome can create
+    false differences. Use provenance, versioned taxonomies, blinded case coding where
+    feasible, missingness reports and human review. Stop if current tools already
+    support the decision, the owner will not act on the output, or a sound prospective
+    test fails to improve the agreed economic measure after operating cost.
+
+
+    **Three separate tests.** Commercial: real buyer and deal evidence must show a
+    consequential decision gap, then a prospective intervention must change a meaningful
+    outcome. Policy: compare suggested segment and evidence decisions with the existing
+    manual rule on held-out cases and uncertainty-aware reviewer judgments. Technical:
+    test source lineage, redaction, versioning, deterministic joins, retry recovery
+    and prevention of unsupported assertions. A technical pass proves none of the
+    commercial case.'
+- for_problem: 2
+  name: Signal-to-account and customer-action platform
+  full_design: 'and customer-action platform
+
+
+    **Problem and mechanism.** For problem 2, build a governed event and account layer
+    across the posting''s HubSpot, Clay and Lemlist stack, with website, consented
+    intent, events and market changes entering one history. Resolve a signal to an
+    account and permitted contact; compute explicit fit and readiness features; route
+    an approved next action to the correct sales or customer-success owner; record
+    acceptance, suppression, follow-up and outcomes. Expansion and customer-health
+    policies remain distinct from prospecting. The hardest version handles account
+    hierarchies, ownership changes, time-varying intent, capacity and late-arriving
+    corrections without duplicate or unauthorized outreach.
+
+
+    **Owner and workflow.** A revenue operations owner would own data and assignment
+    rules with sales, marketing and customer success; the real reporting line and
+    current workflow are unknown. First map today''s rules, alert volume and response
+    times. This proposal is justified only if a measurable burden survives that check.
+    The manual baseline is existing account research, queue assignment and follow-up,
+    not an invented absence of systems.
+
+
+    **Access and outputs.** Real HubSpot histories, existing Clay workflows, Lemlist
+    suppression and delivery records, approved event sources and account-owner rules
+    are required for commercial validation. Public company signals can demonstrate
+    a proxy on named sample accounts, without sending anything. Labelled synthetic
+    events exercise deduplication, ownership, suppression, replay and recovery only.
+    Outputs are a cited account brief, explainable priority, owner queue with deadlines,
+    rejected-signal reasons and an audited path from event to action and outcome.
+    No live contact or message is sent by this research.
+
+
+    **Decision rule and success.** Compare a simple fit-and-recency rule with existing
+    practice before adding a learned model. Set thresholds from representative history
+    and available owner capacity; leave unavailable or unconsented features out. Baseline
+    qualified meetings or opportunities per worked account, seller time, time to accepted
+    action and false-alert rate are unknown. Revenue lift needs a prospective comparison
+    that controls assignment and observes downstream quality, not a count of notifications
+    or meetings alone. Include operating and data cost when judging value.
+
+
+    **Failure modes and stop condition.** Wrong identity merges, stale intent, duplicate
+    events, changed contact permission, suppressed addresses, silent connector failures
+    and alert fatigue can all harm outcomes. Add idempotent events, schema checks,
+    quarantine queues, source age, human approval, access controls, reconciliation,
+    monitoring and replay from a retained event log. Stop if the existing process
+    already meets the agreed target, permission is missing, or an adequately observed
+    comparison shows no gain after cost.
+
+
+    **Three separate tests.** Commercial: confirm costly missed or mistimed action
+    with real histories and an owner, then test the intervention prospectively. Policy:
+    replay held-out signals against a simpler rule, inspect account relevance and
+    capacity, and measure false positives separately from technical errors. Technical:
+    use synthetic failure fixtures to verify matching, suppressions, duplicate handling,
+    late events, retries and exact replay. No synthetic result proves company need
+    or commercial benefit.
+
+
+    **Rahul fit and learning.** The posting''s five-plus-year and production-system
+    requirements remain unmet or unverified. Learning needs include HubSpot event
+    and object models, Clay and Lemlist integration, entity resolution, data permissions,
+    experimentation, reliable workflows and research-market vocabulary. They never
+    lower impact rank or cap the credible design. Both proposals are assistant-written
+    designs. Rahul has not implemented, operated, explained or changed them. Current
+    Secfix sequence and deferred applications remain controlling.'
+review_scope: Bounded analysis reconstruction; no formal gate pass or validated commercial
+  need
+current_source_rechecks:
+- https://api.ashbyhq.com/posting-api/job-board/strella?includeCompensation=true
+- https://www.strella.io
+- https://www.strella.io/blog

@@ -1,0 +1,24 @@
+- id: gr-f01
+  finding: Identity confirmed from own site. GigaRev is a B2B-led growth agency with an engineering arm, selling done-with-you growth systems and a configured platform. The hire would build client workflows, not an internal revenue stack.
+  evidence: observed, s-02, s-03
+- id: gr-f02
+  finding: The role is open and the apply path is an email with two workflow examples. This rewards proof of work over a resume.
+  evidence: observed, s-01
+- id: gr-f03
+  finding: Public proof is thin. Clients are named but no result, date or metric appears; several visuals are labelled illustrative. Company standing cannot be judged from public pages.
+  evidence: observed, s-03, s-04
+- id: gr-f04
+  finding: The platform story (seven layers, eight agents, approvals, audit trail) is governance-heavy; the content library repeats the same line (human review, controlled pilots). Consistent positioning, no evidence of outcomes.
+  evidence: observed, s-03, s-06, s-07
+- id: gr-f05
+  finding: The posting names a pilot for local customer acquisition across locations (booking, attendance, paid outcome reconciliation). This points to an appointment-driven multi-location client, unnamed.
+  evidence: inferred, s-01
+- id: gr-f06
+  finding: Posting asks for 3+ years, but allows equivalent evidence and says the contribution account matters as much as the title.
+  evidence: observed, s-01
+- id: gr-f07
+  finding: US-hours collaboration (calls to 2:00 PM US Eastern, about 11:30 PM India) is a real working-pattern cost for India-based candidates.
+  evidence: observed plus arithmetic, s-01
+- id: gr-f08
+  finding: Agency segment is crowded (Clay-centred GTM engineering agencies); GigaRev differs by combining creative, websites and software with workflow automation.
+  evidence: inferred, s-09, s-02

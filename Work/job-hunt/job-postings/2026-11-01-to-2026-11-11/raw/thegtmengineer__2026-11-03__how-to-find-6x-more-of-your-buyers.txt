@@ -1,0 +1,96 @@
+TITLE: How to find 6x more of your buyers when they don’t share a job title 
+DATE: 2026-11-03
+URL: https://thegtmengineer.substack.com/p/how-to-find-6x-more-of-your-buyers
+AUDIENCE: everyone
+
+
+ [https://substackcdn.com/image/fetch/$s_!KfzJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39716791-3d41-4949-8bbf-63a175ede26a_3600x2400.png] 
+Today, I’m sharing how  [https://www.linkedin.com/in/colegottdank/] Cole Gottdank
+, GTM Engineer at  [https://www.mintlify.com/] Mintlify
+, a docs platform used by more than 20,000 companies including Anthropic and Coinbase, built an internal tool that finds their target buyers. These are the people who own a company’s docs, the public guides that explain how to use the product. I’ll dive into what was so impressive about what Cole built, and how it is powered by  [https://sumble.com/?utm_source=gtmengineer&utm_medium=newsletter] Sumble
+.
+Mintlify’s target buyer is whoever owns a company’s docs. For example, at  [https://zapier.com/] Zapier
+ that’s whoever is responsible for  [http://docs.zapier.com] docs.zapier.com
+. Mintlify sells to massive enterprises. These companies often run up to five external docs sites, which are typically owned + maintained by ~10 people. In order to break into these huge accounts, Mintlify’s reps need to identify these 10 people out of the thousands of employees at a company.
+To add to the challenge, there isn’t a universal title for people who own a company’s docs. It could be: “technical writer,” “content engineer,” “knowledge engineer,” “innovation manager,” or even a “product manager” or “SWE.”
+Back-tested against the buyer titles in Mintlify’s past closed-won deals, there was only a 10% hit rate to match buying committees.
+This made it borderline impossible for reps to find docs owners with research. Instead, they had to guess and manually reach out to leads until they got a positive response or were pointed in the right direction. When Cole joined Mintlify, it was clear how valuable it would be to solve this challenge.
+Then, Sumble released  [https://docs.sumble.com/web-app/search-discovery/natural-language-search] natural language search
+, which lets users describe the people they’re looking for in plain English. Using it, Cole built a workflow that identified 60% of past closed-won buyers, 6x more effective than the title-based search.
+With this, Cole built an internal app that lets reps enter a company and within two minutes receive a ranked list of the contacts most likely to own their docs. I have yet to see a system handle this level of nuance and sophistication to map buyers until now.
+Since Cole launched the tool in early October, reps have used it every day, spending their time reaching the right contacts instead of figuring out who they are.
+In this essay, I’ll walk through precisely how Cole took advantage of the ability to search for people by what they own, and how you can do the same thing at your company. This works regardless of whether you’re finding buyers who don’t share a title, or trying to figure out who within a department actually owns a workflow or tool.
+I’ve known the Sumble team for a while and know they’re doing cutting edge work, so I was excited to dig into this experiment. I had a sense that Sumble has built deeper insight into companies by mapping who sits on which team and what each team works on/owns. This experiment deepened my understanding of that capability and emphasized how useful it really can be.
+Mintlify used that insight to find the people who own a company’s docs, but having a full picture of an account from a connected data graph would help anyone running outbound know who to reach out to, and what to say. That is why I was excited to partner with Sumble on this experiment. Thanks to Sumble for supporting and sponsoring the GTM Engineer community!
+So what is Sumble?
+Most GTM data was built for a person filtering a list. Sumble is built for an agent to query. It links companies, teams, job posts, and people into one data graph. That means a single query can go from an account to its job posts, to the teams those posts mention, to the people on those teams and their work history with the key insights extracted out into distinct data fields.
+Sumble refreshes the whole graph every night, so it keeps up with new job posts and people changing roles. It also holds 4+ years of job post history, so you can see when a team started hiring or when a new tool showed up.
+What really sets Sumble apart is the way it breaks companies down into their actual teams. Using a company’s job posts and professional profiles, Sumble identifies each team and rolls everything it knows into one place, including who’s on the team, what they work on + own, who they’re hiring, and the tools they use. Customers then use that intel for things like targeting an entire team at once, or mapping out every business unit to see which ones they still need to sell into.
+Sumble’s natural language search, which this experiment is all about, lets you search across their whole data graph in plain English. You describe what you’re looking for, like what a person owns, what they do, or the tools and products they work with, and it returns the people who best match, even when their titles vary from company to company.
+If you're interested in checking out  [https://sumble.com/?utm_source=gtmengineer&utm_medium=newsletter] Sumble
+, email  [mailto:jordan@sumble.com] jordan@sumble.com
+ and mention The GTM Engineer, for an extra month of free Pro-level access added to your plan.
+Why Cole decided to use Sumble
+Mintlify was already a Sumble customer before Cole’s project started. The team used it for enrichment after largely switching off its other data providers, and AEs were already researching accounts in Sumble’s platform.
+When Sumble launched natural language search, Cole was excited to try it for buyer mapping. His first search with Sumble got a far better result than anything his title-based attempts had produced. This gave Cole enough signal to commit, and he spent the next 3 weeks tuning the search workflow, then building the app on top of it.
+Exactly how Cole built this
+Once Cole realized he could use Sumble’s natural language search to build Mintlify’s buyer maps, here’s exactly what he did, in detail:
+Defined Mintlify’s buyer by job function instead of title
+Cole defined the target as whoever owns and works on a company’s external docs, plus the people directly around them.
+Even if you typically sell to one title, some of your TAM will have different titles that own the work, so defining the job function is universally worthwhile.
+Pulled the buying committees from Mintlify’s past closed-won deals to test against
+Cole made a list of the contacts who influenced 30 past closed-won enterprise deals, so he could use them to judge his build’s effectiveness.
+He used 20 of the companies to tune his search, then measured the accuracy of its results against the other 10, which the workflow had never seen.
+Searched for buyers with Sumble’s natural language search
+When Cole saw that a single docs search returned mostly technical writers and missed the leaders, he realized one search wasn’t enough. Each search returns at most 100 people, so at a large company, a single search will almost certainly miss someone.
+So, Cole set up the workflow to run five Sumble natural language searches per company in parallel, returning up to 500 people.
+One search looks for the people who own the company’s documentation, and the others look for the leaders over them, people in developer relations, and product managers who work on docs.
+Per the Sumble team’s advice, he also added the name of the company’s current docs platform to each search, since job posts that mention it are a strong signal.
+Supplemented the data with Exa
+Cole used Exa to search the web and GitHub for the company’s external docs sites and any public repos behind them. Exa then looks at who committed to those repos and works out who each person is.
+Cole also tried finding developers at the company and searching the web for mentions of them working on docs, but he dropped it when it ultimately just added noise without improving results.
+Everyone from Exa and Sumble then got de-duped and merged into one list.
+Set up Jev to review every contact and build the final list
+Jev is a model from TypeSafe AI designed to make fast and probabilistic decisions. Cole used it to answer two questions about each person on the merged list.
+The first was whether the person is related to docs at all. The second was how high a priority they are, based on whether they own the docs, lead them, or would make a buying decision. A software engineer who touched the docs once would rank low. The workflow then sorts the list by Jev’s rankings.
+Cole picked Jev over a general LLM because it’s fast, costs pennies, and returns a confidence score. An LLM could do the job, but would be slower, and reps wanted to have buyer maps generated immediately.
+Iterated on the prompts for Sumble and Exa until the results found the majority of buyers from the past closed-won deals list
+Cole had Claude Opus run in a loop on the 20 tuning companies, rewording the searches over and over and keeping the changes that raised the score.
+By the end of the loop, Sumble searches found 60% of the contacts on the 10 closed-won deals’ buying committees, missing only people that nothing could have flagged, like someone from procurement.
+Wrapped the workflow in an internal app for SDRs and AEs
+Once Cole was happy with the workflow, he used Claude Code to create an app that runs in Mintlify’s internal AWS sandbox on Postgres.
+Reps log in and enter a company, then the app runs the full workflow. After 2 minutes, it returns the ranked buyer list.
+Next to each person, the list shows why they were included, which docs site they most likely own or work on (along with a confidence score from Jev), and basic person-level data like title and contact info.
+The app also presents other helpful intel, like how the company’s docs sites are built, and whether anyone at the company already uses Mintlify.
+Once the list is generated, a rep can push the list to Salesforce, which creates and enriches each contact. They can also click a download button to get a CSV they can pop into Nooks for sequencing.
+By default, the contacts Jev ranked highest on the list are selected for a rep to action. But everyone else Sumble and Exa found is listed below them, so a rep can scan for anyone else worth sequencing.
+Rolled it out to the field
+Cole launched the app at the start of October to Mintlify’s 5 SDRs and roughly 14 AEs. In the first two weeks, it was used by nearly every rep, and ran 100+ times across hundreds of companies.
+To get buy-in, Cole demo’d it by asking reps to name a company they’ve already sold to, then he’d run it live. Once a rep saw that their champions were showing up in the top 10, they were sold.
+The team also checked the workflow against meetings that were booked without mapping a company’s buyers to see if it would have found that person. So far, it has worked every time. At one 3,000-person company, nearly all 12 people Mintlify met with were in the returned list.
+Why Sumble is uniquely suited to support this experiment
+1). 
+It finds people by the work they do:
+ Like any enrichment provider, Sumble has the professional profile data to search by things like title, and Mintlify has mostly switched off its other providers in favor of it. But Sumble also ties each person to their team and the job posts connected to them. This let Cole search by what someone worked on, which was key to finding the right buyers within large enterprises. This doesn’t exist to this level of fidelity in any other tool I’ve seen.
+2). 
+It connects everything into one graph:
+ Sumble builds its graph from job posts and professional profiles, then links every team, person, and job post back to their company. That’s why each person in Cole’s searches came back with context on what they do and what they’re responsible for. That gave Jev what it needed to review them. To get the same results without Sumble, Cole would have had to build that data architecture and the platform around it himself.
+If your buyers don’t map to one title, or you need to know who owns a specific tool or workflow, this experiment applies to you too. Mintlify needed to search across several teams to find docs owners, but the same approach works if you’re trying to narrow down a responsibility to one person within a single team. 
+If a data team has 10 people, you can use Sumble to find which VP, director, or IC actually owns the pipelines. A company selling call center software could do the same thing to find the person who actually runs a call center, which a title like VP of Operations won’t tell you.
+Finding the right buyers, selling into specific teams, and expanding across business units all feel like obvious tactics to deploy. But getting data good enough to run them well has historically been borderline impossible until now.
+Final thoughts
+If your company sells to enterprise accounts or it’s hard to identify your buyer by title, you’ve probably seen some version of this challenge. Reps try to identify the right people, but inevitably reach out to some who can’t buy, or SDRs are forced to click through LinkedIn, trying to find the right contacts to DM.
+What I like about Cole’s build is his level of granularity and creativity to figure this out, even though it seemed nearly impossible on the surface.
+If you want to build something similar at your company, here’s what matters most from Cole’s experience:
+Change your framing from list-based data to graph-based data
+The winning GTM Engineering teams of the future are moving more and more towards a graph-based view of an account. They want to understand buying committees, which person is responsible for what, and they want the context from each individual data point (person title, company growth rate, open JD, funding round, etc) to compound.
+This is alpha right now, because so few teams are thinking about prioritization and segmentation through this lens.
+Think of out-of-the-box ways to solve problems
+Some of the best parts of this build came from ideas you won’t find in a playbook. Cole used Sumble’s brand new feature, mined GitHub commits for docs contributors, and used a classification model instead of an LLM. When there’s not an obvious solution to a problem you’re facing, don’t let that stop you. Get creative and take advantage of the constant stream of new tech to find a solution.
+Create a way to test what you’re building
+Cole held 10 closed-won deals out of training his model so he could validate his workflow’s results. It’s important to set up clear benchmarks so you have a way of knowing if your build’s results are meeting your bar.
+Use products that work well together
+Cole knew that Sumble would do the heavy lifting in his build, but he found complementary products in Exa and Jev to fill in gaps. Exa catches docs contributors who show up on GitHub, and Jev sorts up to 500 candidates quickly and inexpensively. Don’t hesitate to add on tools if it helps take your build from good to great.
+Validate all of your data before building the UI
+When Cole’s workflows were only finding 10% of past closed-won contacts, he knew it wasn’t valuable enough for the sales team. Only once the data was good enough that it would make a meaningful impact in the hands of reps did he build the internal tool.
+Thanks for reading! Let me know if you try this out and reply to this email if you have a GTM Engineering Experiment you’d like featured :)

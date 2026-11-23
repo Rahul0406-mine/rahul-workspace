@@ -1,0 +1,28 @@
+checked: '2026-11-19'
+note: "Gaps are conditional risks from what was read, not proven failures. Ranked by size and impact only."
+gaps:
+- rank: 1
+  gap: "Selling an artificial intelligence story into skeptical IT buyers: the company claims autonomous operations and a hosted Model Context Protocol server, yet buyers must trust agents to change endpoints. Sales and services need proof, demos and trust material, which is what this role is asked to build."
+  label: "claimed (company vision), inferred"
+  size: 5
+  impact: 5
+- rank: 2
+  gap: "Crowded category with strong bundled rivals (Microsoft Intune included in Microsoft licenses, full suites from NinjaOne and ManageEngine). Differentiation has to be shown to Sales every day."
+  label: "claimed (vendor lists), inferred"
+  size: 5
+  impact: 4
+- rank: 3
+  gap: "Customer proof: no customer count, no dated customer stories found on the pages read. Return figures come from a single study."
+  label: observed (absence on pages read), unknown beyond
+  size: 4
+  impact: 4
+- rank: 4
+  gap: "Sales, Services, Alliances and Marketing data sit in at least five systems (Salesforce, HubSpot, Gong, Outreach, Google Analytics 4); no single account view is described."
+  label: "observed (posting), inferred"
+  size: 4
+  impact: 4
+- rank: 5
+  gap: "Security and governance of internal agents connected to customer relationship data; the posting itself asks for AI governance review."
+  label: observed (posting)
+  size: 3
+  impact: 4

@@ -1,0 +1,65 @@
+checked: '2026-11-19'
+note: Evidence types are observed (read on the page), claimed (a company or third party statement), inferred (our reasoning). Pages were read through the free fetch tool, which returns a model summary of the page, so quotes are as reported by that summary. Search results were read as excerpts only and are marked.
+sources:
+- id: pb-s01
+  title: Partsbase home page
+  url: https://www.partsbase.com
+  date_read: 2026-11-19
+  how_read: fetch tool, page summary
+  gave: identity, products, 300 dollar aircraft on ground offer, 6k+ customers in 140 countries, logos, one testimonial, two blog links dated 2026-11-09
+  limit: statistic counters showed zero in the fetched copy; no leadership named
+- id: pb-s02
+  title: Ashby posting page and public board listing
+  url: https://jobs.ashbyhq.com/partsbase/f6791ddf-d736-4ae3-9c2c-5481f01e65e1
+  date_read: 2026-11-19
+  how_read: posting page fetch returned title only (script rendered); board listing read through the public Ashby interface at https://api.ashbyhq.com/posting-api/job-board/partsbase
+  gave: role open and listed, published 2026-11-11, Remote-United States, full time, no pay, apply address, 16 open roles on the board
+- id: pb-s03
+  title: Saved posting description in the workspace posting record
+  url: Work/job-hunt/job-postings/current-postings.jsonl
+  date_read: 2026-11-19
+  how_read: read in full
+  gave: company overview, role duties, requirements, tools, artificial intelligence expectations
+- id: pb-s04
+  title: PartsStore launch press release (PR Newswire)
+  url: https://prnewswire.com/news-releases/partsbase-launches-state-of-the-art-ecommerce-marketplace-powered-by-oro-inc-301768100.html
+  date_read: 2026-11-19
+  date_published: 2023-03-10
+  how_read: fetch tool, page summary
+  gave: Oro partnership, usage claims, executive names, PartStore features, planned aircraft on ground shipping
+  limit: three and a half years old
+- id: pb-s05
+  title: Rotabull, which aircraft parts marketplaces should I list on
+  url: https://rotabull.com/blog/which-aircraft-parts-marketplaces-should-i-list-on
+  date_read: 2026-11-19
+  date_published: unknown
+  how_read: fetch tool, page summary
+  gave: competitor list with pricing and weaknesses; calls ILS and Partsbase the two largest listing services and says they come at a premium with a commitment
+  limit: Rotabull is itself a vendor in this space
+- id: pb-s06
+  title: Aviation Week, how are aircraft parts platforms becoming more user friendly
+  url: https://aviationweek.com/mro/how-are-aircraft-parts-platforms-becoming-more-user-friendly
+  date_read: 2026-11-19
+  date_published: unknown
+  how_read: fetch tool, page summary
+  gave: buyer problems of search, listing detail and request for quote back and forth; Partsbase claims of 25,000 users, 51,000 searches a day, 18 data points per part
+- id: pb-s07
+  title: Partsbase weekly government procurement intelligence report (example dated 2026-07-27)
+  url: https://www.partsbase.com/blog/2026-07-27/us-government-aerospace-procurement-intelligence
+  date_read: 2026-11-19
+  how_read: fetch tool, page summary
+  gave: content format, call to action (book a demo), form fields, no newsletter option; search excerpts showed the series running weekly from March 2026
+- id: pb-s08
+  title: Search excerpts on ownership, history, competitors, leadership
+  url: various (cbinsights.com, ainonline.com, zoominfo.com, builtin.com, globenewswire.com, aviationpros.com)
+  date_read: 2026-11-19
+  how_read: search result summaries only, pages not opened
+  gave: 1996 founding, Aviation Labs origin, 2010 purchase of PMA Parts Finder, Boca Raton headquarters, 181 employees (undated), 7,400 member community (2023)
+  limit: weak, undated, aggregators; treat as claimed
+not_reached:
+- blog.partsbase.com index (HTTP 403)
+- Partsbase LinkedIn, X, YouTube, review sites, employee reviews
+- PBExpo 2027 page
+- the application form and its questions
+- any primary statement of ownership, revenue, funding or pricing for subscriptions
+- Aviation Week and Rotabull article dates

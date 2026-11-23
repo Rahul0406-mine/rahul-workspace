@@ -1,0 +1,551 @@
+Senior GTM Engineer - B2B Outbound & Email Deliverability at GoodSpace AI — Noida, Uttar Pradesh, India | LinkedIn Jobs
+Skip to main content
+LinkedIn
+Senior GTM Engineer - B2B Outbound & Email Deliverability in Vijayawada East
+Expand search
+This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection.
+Jobs
+People
+Learning
+Clear text
+Clear text
+Clear text
+Clear text
+Clear text
+Sign in
+Join now
+Senior GTM Engineer - B2B Outbound & Email Deliverability
+GoodSpace AI
+Noida, Uttar Pradesh, India
+Apply
+Senior GTM Engineer - B2B Outbound & Email Deliverability
+GoodSpace AI
+Noida, Uttar Pradesh, India
+1 week ago
+50 applicants
+See who GoodSpace AI has hired for this role
+Apply
+Save
+Join or sign in to save this job
+Join to save
+Senior GTM Engineer - B2B Outbound & Email Deliverability
+at
+GoodSpace AI
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
+Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Report this job
+Use AI to assess how you fit
+Get AI-powered advice on this job and more exclusive features.
+Am I a good fit for this job?
+Tailor my resume
+Sign in to access AI-powered advices
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
+Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Sign in to evaluate your skills
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
+Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Sign in to tailor your resume
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
+Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Direct message the job poster from GoodSpace AI
+Saksham Sandhu
+Saksham Sandhu
+Co-Founder & CEO at GoodSpace AI | Reimagining Recruitment with AI
+Senior GTM Engineer — B2B Outbound & Email Deliverability
+GoodSpace AI | Noida, on-site | Full-time
+About the role
+GoodSpace is hiring a hands-on GTM Engineer to build and operate a reliable B2B outbound acquisition system. You will own prospect data quality, email infrastructure, campaign execution, integrations and the handoff of qualified opportunities to Sales.
+Success means consistently generating relevant, Sales-accepted opportunities while maintaining reliable sending and accurate reporting. You should be comfortable investigating a deliverability problem, making a technical fix, designing a campaign experiment and explaining the resulting business impact.
+What you will own
+Outbound campaigns: Define target segments with Sales, prepare relevant sequences, personalize where useful, test messaging and improve positive replies and qualified handoffs.
+Prospect data: Manage sourcing and enrichment workflows, validation, deduplication and exclusions using approved sources and tools.
+Email infrastructure: Operate domains and mailboxes, authentication, connections, reputation monitoring, sending schedules and capacity controls. Coordinate DNS, access and procurement dependencies with the responsible owners.
+Campaign operations: Run Smartlead or an equivalent platform, maintain campaign-to-mailbox mappings, diagnose failures and increase volume within agreed operating limits.
+Verification and suppression: Keep bounce, unsubscribe and exclusion handling reliable across source lists, campaign systems and the CRM. Validate that excluded contacts do not re-enter active campaigns.
+Technical integrations: Build or maintain APIs, webhooks, scripts and scheduled jobs for event ingestion, reconciliation, lead routing and reporting, with Engineering support for shared production systems.
+Sales handoffs: Deliver complete, traceable lead records with context and a named Sales owner. Collect acceptance/rejection feedback and improve targeting.
+Measurement: Maintain a reconciled view of sends, reported deliveries, bounces, replies, positive replies, handoffs, Sales acceptance and downstream conversions. Document cohort and attribution definitions.
+Operating reliability: Set up monitoring, incident procedures, runbooks and health reviews. Raise infrastructure constraints before they affect campaign commitments.
+What we are looking for
+Typically 3–6 years of relevant experience, with demonstrated technical ownership and results.
+Personally owned B2B outbound email campaigns and can show Sales-accepted opportunity outcomes, including their definitions and attribution.
+Hands-on Smartlead, Instantly or comparable campaign-platform experience; ability to operate our existing Smartlead setup.
+Practical experience with domains, mailboxes, SPF, DKIM, DMARC, sending reputation and deliverability diagnosis.
+Ability to use APIs and webhooks and write or debug Python or JavaScript scripts; comfortable inspecting logs and reconciling data.
+Experience integrating email verification, bounce/unsubscribe suppression and CRM lead routing.
+Strong segmentation, copy-testing, funnel analysis and documentation skills.
+Preference for graduates of a recognized college or university. Relevant experience, technical work and demonstrated outcomes will carry substantial weight in our assessment.
+Useful additional experience
+Recruitment technology, marketplaces or B2B SaaS acquisition.
+CRM integrations, SQL, enrichment platforms and workflow automation tools.
+Operating several domains and mailbox groups with documented controls.
+Your first 30 days
+By day 7: Complete an inventory of domains, mailboxes, campaigns, integrations and owners. Establish a reconciled baseline and prioritized improvement plan. Agree qualification definitions and weekly outcome targets with the hiring manager and Sales.
+By day 14: Validate suppression and event reconciliation across active sending accounts. Demonstrate controlled tests for bounces, unsubscribes, duplicate events and re-uploaded excluded contacts. Document remaining dependencies with owners and dates.
+By day 21: Launch two agreed segment/message experiments within available capacity, with traceable handoffs and Sales feedback.
+By day 30: Deliver a reconciled campaign-to-Sales dashboard, reviewed experiment results, operating runbooks and an evidence-based plan for the next month.
+Implementation timing assumes required access and agreed Engineering support. Numerical opportunity targets will be agreed after the baseline and available capacity are established.
+How success will be assessed
+Sales-accepted opportunities, qualification rate and cost per accepted opportunity.
+Positive-reply and handoff conversion rates with explicit definitions and reporting windows.
+Infrastructure reliability, event completeness and adherence to agreed sending controls.
+Successful experiments and documented improvements in targeting or conversion.
+Contribution to pipeline and customer acquisition, reviewed jointly with Sales.
+What to share when applying
+Please provide your resume and a campaign case study showing your personal ownership, audience, infrastructure, delivered volume, positive replies, Sales-accepted opportunities and lessons learned. Also describe one deliverability incident and one automation or integration you implemented. Redacted or reconstructed examples are welcome.
+Show more
+Show less
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Technology, Information and Internet
+Referrals increase your chances of interviewing at GoodSpace AI by 2x
+See who you know
+Get notified about new
+Senior Engineer
+jobs in
+Noida, Uttar Pradesh, India
+.
+Sign in to create job alert
+Jobs
+Senior Instrument Engineer jobs
+Senior GTM Engineer - B2B Outbound & Email Deliverability
+Similar jobs
+GTM Engineer
+GTM Engineer
+Dextra Labs
+Noida, Uttar Pradesh, India
+5 months ago
+GTM Engineer, Growth Marketing
+GTM Engineer, Growth Marketing
+Ocrolus
+Gurugram, Haryana, India
+2 months ago
+International B2B Email Outreach Specialist
+International B2B Email Outreach Specialist
+Infoble Technologies
+Gurugram, Haryana, India
+1 month ago
+AI Email Marketing Specialist
+AI Email Marketing Specialist
+DroomMedia
+Bawana, Delhi, India
+5 days ago
+Staff Cloud Services Engineer
+Staff Cloud Services Engineer
+Pearson
+Noida, Uttar Pradesh, India
+3 days ago
+B2B Email Marketing & CRM Specialist
+B2B Email Marketing & CRM Specialist
+Infoble Technologies
+Gurugram, Haryana, India
+1 month ago
+Digital Marketing Specialist
+Digital Marketing Specialist
+Gartner
+Gurgaon, Haryana, India
+2 weeks ago
+Software Engineer
+Software Engineer
+HCLTech
+Noida, Uttar Pradesh, India
+1 week ago
+Email Marketing Specialist
+Email Marketing Specialist
+Aftershoot
+Delhi, Delhi, India
+1 month ago
+Sr Lifecycle Marketing Manager
+Sr Lifecycle Marketing Manager
+Aftershoot
+Delhi, Delhi, India
+1 week ago
+Messaging Services Senior Specialist
+Messaging Services Senior Specialist
+NTT DATA North America
+Noida, Uttar Pradesh, India
+3 days ago
+Associate / Sr. Associate – Email Marketing
+Associate / Sr. Associate – Email Marketing
+Moonpreneur Inc
+Gurgaon, Haryana, India
+23 hours ago
+Senior Strategist - Email Marketing and MAP Optimization
+Senior Strategist - Email Marketing and MAP Optimization
+M+C Saatchi Performance
+Gurugram, Haryana, India
+2 weeks ago
+Lead Generation / Email Marketing Specialist
+Lead Generation / Email Marketing Specialist
+Benthon Labs Pvt Ltd
+Noida, Uttar Pradesh, India
+4 months ago
+Program Management Senior Specialist - Growth Lab - Email
+Program Management Senior Specialist - Growth Lab - Email
+Google Operations Center
+Gurgaon, Haryana, India
+1 week ago
+Lead Manager – Marketing Automation and Lifecycle Marketing
+Lead Manager – Marketing Automation and Lifecycle Marketing
+Epiq
+New Delhi, Delhi, India
+2 weeks ago
+Email Marketing
+Manager/Assistant Manager
+Email Marketing
+Manager/Assistant Manager
+GrowthJockey
+Gurgaon, Haryana, India
+1 year ago
+Email Marketing Expert
+Email Marketing Expert
+M+C Saatchi Performance
+Gurugram, Haryana, India
+2 weeks ago
+Field Engineer – ACC/AJO
+Field Engineer – ACC/AJO
+WPP Enterprise Solutions
+Noida, Uttar Pradesh, India
+2 months ago
+Email Marketing
+Associate/Executive
+Email Marketing
+Associate/Executive
+GrowthJockey
+Gurgaon, Haryana, India
+1 year ago
+Tech Process Specialist (Marketing Operations) - Growth Lab - Email
+Tech Process Specialist (Marketing Operations) - Growth Lab - Email
+Google Operations Center
+Gurgaon, Haryana, India
+6 days ago
+Field Engineer – ACC/AJO
+Field Engineer – ACC/AJO
+VML
+Noida, Uttar Pradesh, India
+2 months ago
+Field Engineer – ACC/AJO
+Field Engineer – ACC/AJO
+VML Enterprise Solutions
+Noida, Uttar Pradesh, India
+2 weeks ago
+Group Manager-Analytics
+Group Manager-Analytics
+WNS
+Gurgaon, Haryana, India
+1 week ago
+Email Marketing Specialist
+Email Marketing Specialist
+Rempact
+Sadar, Uttar Pradesh, India
+1 month ago
+Assistant Team Lead
+Assistant Team Lead
+EXL
+Noida, Uttar Pradesh, India
+2 weeks ago
+Senior I O Engineering Consultant
+Senior I O Engineering Consultant
+Optum India
+Noida, Uttar Pradesh, India
+4 weeks ago
+Show more jobs like this
+Show fewer jobs like this
+People also viewed
+Marketing Team Lead - Wytlabs
+Marketing Team Lead - Wytlabs
+WYTLABS
+Gurugram, Haryana, India
+6 months ago
+Lead Generation  Manager
+Lead Generation  Manager
+Khashsoft
+Noida, Uttar Pradesh, India
+1 hour ago
+Engineer 3 - Business Systems
+Engineer 3 - Business Systems
+MongoDB
+Gurugram, Haryana, India
+16 hours ago
+Lead Generation Executive
+Lead Generation Executive
+Benthon Labs Pvt Ltd
+Noida, Uttar Pradesh, India
+4 months ago
+Campaign Developer or Analyst - Marketing
+Campaign Developer or Analyst - Marketing
+Optum India
+Gurgaon, Haryana, India
+2 weeks ago
+MarTech Consultant (MTC)
+MarTech Consultant (MTC)
+RightWave
+Noida, Uttar Pradesh, India
+6 months ago
+Specialist - Salesforce Marketing Cloud
+Specialist - Salesforce Marketing Cloud
+Birlasoft
+Noida, Uttar Pradesh, India
+2 weeks ago
+Lead Generation Specialist
+Lead Generation Specialist
+Infozion Technologies
+Noida, Uttar Pradesh, India
+1 year ago
+Custom Software Engineer
+Custom Software Engineer
+Accenture in India
+Gurugram, Haryana, India
+2 weeks ago
+Email Marketing Executive
+Email Marketing Executive
+Ecliptic Insight Ventures
+Sadar, Uttar Pradesh, India
+10 months ago
+Similar Searches
+Senior Instrument Engineer jobs
+23 open jobs
+Senior Voip Engineer jobs
+228 open jobs
+Faculty Coordinator jobs
+1,571 open jobs
+Data Mining Consultant jobs
+19 open jobs
+Senior Chemical Engineer jobs
+398 open jobs
+Unix Support Engineer jobs
+264 open jobs
+Senior Device Engineer jobs
+289 open jobs
+Staff Engineer jobs
+17,362 open jobs
+Section Engineer jobs
+1,499 open jobs
+Messaging Engineer jobs
+1,037 open jobs
+Middleware Engineer jobs
+2,698 open jobs
+Voice Network Engineer jobs
+720 open jobs
+Analytical Engineer jobs
+1,129 open jobs
+Technology Development Engineer jobs
+1,334 open jobs
+Senior Transportation Engineer jobs
+303 open jobs
+Interface Developer jobs
+3,213 open jobs
+Senior Server Engineer jobs
+1,337 open jobs
+Stock Plan Administrator jobs
+2,409 open jobs
+Senior Infrastructure Engineer jobs
+2,434 open jobs
+Senior Control Engineer jobs
+2,779 open jobs
+Lead Engineer jobs
+22,854 open jobs
+Principal Infrastructure Engineer jobs
+736 open jobs
+Senior Transmission Engineer jobs
+94 open jobs
+Senior Software Engineer jobs
+18,207 open jobs
+Senior PHP Developer jobs
+12,332 open jobs
+Show more
+Show less
+More searches
+More searches
+Senior Instrument Engineer jobs
+Senior Voip Engineer jobs
+Faculty Coordinator jobs
+Data Mining Consultant jobs
+Senior Chemical Engineer jobs
+Unix Support Engineer jobs
+Senior Device Engineer jobs
+Staff Engineer jobs
+Section Engineer jobs
+Messaging Engineer jobs
+Middleware Engineer jobs
+Voice Network Engineer jobs
+Analytical Engineer jobs
+Technology Development Engineer jobs
+Senior Transportation Engineer jobs
+Interface Developer jobs
+Senior Server Engineer jobs
+Stock Plan Administrator jobs
+Senior Infrastructure Engineer jobs
+Senior Control Engineer jobs
+Lead Engineer jobs
+Principal Infrastructure Engineer jobs
+Senior Transmission Engineer jobs
+Senior Software Engineer jobs
+Senior PHP Developer jobs
+Senior Development Engineer jobs
+Senior Simulation Engineer jobs
+Senior Mechanical Design Engineer jobs
+Senior SAP Basis Consultant jobs
+Senior Site Engineer jobs
+Senior Stress Engineer jobs
+Financial Sales Consultant jobs
+Software Configuration Engineer jobs
+Senior Sourcing Specialist jobs
+Senior Production Engineer jobs
+Senior Developer jobs
+Senior Mining Engineer jobs
+Senior Operations Engineer jobs
+Graphic Engineer jobs
+Spine Specialist jobs
+Localization Engineer jobs
+Senior Manufacturing Engineer jobs
+Senior Pipeline Engineer jobs
+Network Security Analyst jobs
+Senior Materials Engineer jobs
+Senior Voice Engineer jobs
+Citrix Administrator jobs
+Contract Test Engineer jobs
+Senior Structural Engineer jobs
+Senior Data Engineer jobs
+Deputy Engineer jobs
+Senior Software Consultant jobs
+Senior Software Quality Engineer jobs
+Principal Electrical Engineer jobs
+Windows Server Engineer jobs
+Embedded System Developer jobs
+Senior Integration Engineer jobs
+Senior Services Engineer jobs
+Senior Mechanical Engineer jobs
+iOS Developer jobs
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+العربية (Arabic)
+বাংলা (Bangla)
+Čeština (Czech)
+Dansk (Danish)
+Deutsch (German)
+Ελληνικά (Greek)
+English (English)
+Español (Spanish)
+فارسی (Persian)
+Suomi (Finnish)
+Français (French)
+हिंदी (Hindi)
+Magyar (Hungarian)
+Bahasa Indonesia (Indonesian)
+Italiano (Italian)
+עברית (Hebrew)
+日本語 (Japanese)
+한국어 (Korean)
+मराठी (Marathi)
+Bahasa Malaysia (Malay)
+Nederlands (Dutch)
+Norsk (Norwegian)
+ਪੰਜਾਬੀ (Punjabi)
+Polski (Polish)
+Português (Portuguese)
+Română (Romanian)
+Русский (Russian)
+Svenska (Swedish)
+తెలుగు (Telugu)
+ภาษาไทย (Thai)
+Tagalog (Tagalog)
+Türkçe (Turkish)
+Українська (Ukrainian)
+Tiếng Việt (Vietnamese)
+简体中文 (Chinese (Simplified))
+正體中文 (Chinese (Traditional))
+Language
+Agree & Join LinkedIn
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.
+Sign in to see who you already know at GoodSpace AI
+Email or phone
+Password
+Show
+Forgot password?
+Sign in
+Sign in with Email
+or
+New to LinkedIn?
+Join now
+By clicking Continue to join or sign in, you agree to LinkedIn’s
+User Agreement
+,
+Privacy Policy
+, and
+Cookie Policy
+.

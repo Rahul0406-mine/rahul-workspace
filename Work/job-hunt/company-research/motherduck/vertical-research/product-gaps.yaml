@@ -1,0 +1,21 @@
+checked: '2026-11-14'
+note: Each gap is a hypothesis from public pages, not a proven company failure.
+gaps:
+- id: md-g01
+  gap: Usage based pricing with several meters (plan fee, compute units, instance hours, storage, AI units, Flights hours) is hard to forecast; paid tier reportedly rose from 100 to 250 dollars a month.
+  label: observed on pricing page; price rise claimed by one blog
+- id: md-g02
+  gap: The free tier is capped at three internal users and ten hours of compute, so team sized evaluations hit limits early; the path from free to Business needs a signal for who is ready.
+  label: observed
+- id: md-g03
+  gap: The company supports Azure only on a waitlist and Amazon Web Services only; buyers on Google Cloud or Azure may be unserved.
+  label: observed on blog, 2026-10-15
+- id: md-g04
+  gap: Dependency on DuckLabs and the open source engine whose maker is being acquired by Amazon; hosted DuckLake supports only MotherDuck hosted lakes per October release notes.
+  label: claimed, secondary coverage
+- id: md-g05
+  gap: No public customer count, numeric case study results or revenue; proof of scale rests on quotes.
+  label: observed gap
+- id: md-g06
+  gap: Positioning moved fast from warehouse to agent platform; audiences for Dives, Flights and Agent Chat (operators, founders) differ from the original data engineer audience and need separate messages.
+  label: inferred

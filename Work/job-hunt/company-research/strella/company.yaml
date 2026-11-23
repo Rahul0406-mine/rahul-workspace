@@ -1,0 +1,36 @@
+company: Strella
+domain: strella.io
+checked: '2026-11-14'
+vertical: artificial intelligence customer research (AI-moderated and human-moderated interviews, recruiting, synthesis)
+review_status: first pass, no independent review
+identity_check: strella.io is the company's own site, calls itself an AI-powered customer research platform, lists Careers, Trust Center, Book a demo. The Ashby board strella is linked from the careers path and the posting text matches the site (J.Crew, Chobani, DraftKings, Bessemer). Not to be confused with unrelated companies named Strella; this record concerns the New York customer research company only.
+facts:
+- id: st-01
+  fact: Sells a platform that runs AI-moderated voice interviews (follow-up probing, flags evasive or fraudulent participants), human-moderated live interviews (added 2026-11-10), participant recruiting (site says up to 8 million panel in one place and 100 million plus in another, not reconciled), 46 plus languages, theme synthesis, highlight reels and a repository. Official connector in Claude and ChatGPT (site; blog post 2026-03-28).
+  label: claimed, strella.io homepage and blog read 2026-11-14
+- id: st-02
+  fact: Founders Lydia Hylton (chief executive) and Priya Krishnan (chief operating officer), former consultants and product managers. Emerged from stealth about October 2024. Company page of Bessemer carries a founders piece.
+  label: claimed, VentureBeat 2025-10-16, search results for the Bessemer page (page not opened)
+- id: st-03
+  fact: "Funding is 18 million dollars total, which is a 4 million dollar seed (led by Decibel Partners, 2024) plus a 14 million dollar Series A (led by Bessemer Venture Partners, announced 2025-10-16; Decibel Partners, Bain Future Back Ventures, MVP Ventures, 645 Ventures). The posting record's \"18M Series A\" is wrong in framing: the Series A was 14 million."
+  label: claimed, VentureBeat, Built In, Pulse 2, Research Live results; consistent across sources
+- id: st-04
+  fact: "Growth claims at Series A time (October 2025): revenue up tenfold, paying enterprise customers quadrupled to over 40, contract value tripled, zero churn, contracts typically five figures with several six figure deals, 100 percent pilot to paid conversion. The company declined to give revenue. The job posting (2026-10) says annual recurring revenue more than quadrupled over the past year."
+  label: claimed, company reported via VentureBeat 2025-10-16 and posting
+- id: st-05
+  fact: Headcount about 10 in the posting record. Not stated by the company in any source read. Ashby board lists 10 open roles on 2026-11-14, 8 or 9 of them in or near go-to-market (business development, account executives, insights, events, account manager, product marketing). That is large against a team of about 10, so either headcount is higher than 10 or the company is hiring about one for one.
+  label: inferred
+- id: st-06
+  fact: "Customers shown on the homepage: Amazon, Nubank, DraftKings, Chobani, Duolingo, Graza, J.Crew, Mindbody, Babylist, Daily Harvest, Good Culture, Apollo GraphQL, Hatch, L Catterton, HackerRank, Lindy, MeUndies, PGA, Ritual and others. Case studies for Daily Harvest, solidcore, Hatch."
+  label: claimed, logos on strella.io 2026-11-14
+- id: st-07
+  fact: Pricing is not public (Try an interview, Book a demo). A sponsored third party page lists a 400 dollar a month Pro plan, unverified.
+  label: claimed, homepage; third party sponsored page unverified
+- id: st-08
+  fact: Hybrid work culture, New York City headquarters named "Strella HQ (New York City)" on Ashby. A second engineering role and a designer role are in San Francisco.
+  label: observed, Ashby API 2026-11-14
+unreached:
+  - Bessemer founders page and Atlas page (seen in search results only)
+  - LinkedIn, X, TikTok, Instagram posts (linked in footer, not read)
+  - G2, Capterra, Product Hunt review pages (seen in search summary only, four reviews, 5.0 on G2)
+  - Strella careers page and changelog entries

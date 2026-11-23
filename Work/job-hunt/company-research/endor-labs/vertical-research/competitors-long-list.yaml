@@ -1,0 +1,16 @@
+checked: '2026-11-19'
+note: All entries come from search excerpts, comparison blogs (many written by interested vendors) and Endor Labs own pages. No rival site was read in full. Pricing figures are from excerpts and unverified.
+competitors:
+- {name: Snyk, offer: 'Developer security platform (open source, code, container, infrastructure); reachability reported only for Java and JavaScript by one review site', position: 'Incumbent by installed base; Endor Labs publishes a Snyk alternatives page aimed at its customers'}
+- {name: Semgrep, offer: 'Static analysis and supply chain scanning; function level reachability, about 30 dollars per developer per month in one comparison', position: 'Common replacement for Snyk static analysis; named on Endor Labs navigation'}
+- {name: Socket, offer: 'Supply chain threat detection including malicious packages without a published vulnerability', position: 'Narrower, strong on zero day malicious packages; overlaps Package Firewall'}
+- {name: Aikido, offer: 'All in one security platform with a free tier', position: 'Competes on consolidation and budget'}
+- {name: Checkmarx, offer: 'Enterprise static analysis and supply chain', position: 'Legacy enterprise vendor'}
+- {name: Veracode, offer: 'Enterprise application security testing', position: 'Legacy enterprise vendor'}
+- {name: Mend, offer: 'Software composition analysis and static analysis', position: 'Older software composition vendor; listed in alternatives blogs'}
+- {name: Arnica, offer: 'Developer security platform', position: 'Listed in alternatives blogs'}
+- {name: GitHub (Advanced Security, Dependabot, Copilot Autofix), offer: 'Security built into the code host', position: 'Bundled incumbent; Copilot is one of the agents AURI wraps (inferred)'}
+- {name: GitLab, offer: 'Security inside its platform', position: 'Bundled incumbent (inferred, not searched)'}
+- {name: Anthropic and OpenAI built in security review, offer: 'Security checks inside coding agents', position: 'Platform risk; also customers or partners per the posting and a 2026-11-12 blog (inferred)'}
+- {name: Wiz and Palo Alto Networks (Prisma Cloud), offer: 'Cloud and code security platforms', position: 'Adjacent; the chief executive built Prisma Cloud (posting), so large platform bundles are a known risk (inferred)'}
+- {name: ReversingLabs, offer: 'Software supply chain security; has a Forrester agentic development security webinar', position: 'Appeared in the same Forrester search result (inferred)'}

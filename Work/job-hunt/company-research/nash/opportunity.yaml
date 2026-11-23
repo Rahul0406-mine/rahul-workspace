@@ -1,0 +1,21 @@
+company: Nash
+role_title: GTM Engineer
+link: https://jobs.ashbyhq.com/Nash/9d8d5ebb-f2f4-483c-b1a6-0ffe0e3e9805
+found_date: '2026-11-04'
+source: The Shortlist; confirmed open on the company Ashby board and public posting feed 2026-11-14 (published 2026-10-30, department Marketing & Growth, full time)
+location_and_remote: 'Remote, US. Address country United States. Posting lists health, dental and vision "for US employees". No sentence about other countries, visas or sponsorship. India eligibility unknown; exception unknown. Location is not a rejection.'
+title_check: 'pass under decision 210: GTM Engineer is a main title; judged by responsibilities it is a go-to-market systems and agents builder'
+pay: not shown (compensation display off in the feed, tiers empty). Competitive compensation and equity only.
+reports_to: not stated in the posting (Growth team owns the systems)
+fit_notes:
+- 'Work matches Rahul target stack: Claude, LLM agents, MCP style integrations, Python or TypeScript, Cursor or Claude Code, evals, CRM data model, enrichment, sending infrastructure'
+- 'Asks a go-to-market record with pipeline produced, software shipped and kept running, paid media budgets, Salesforce developer skill ("or the track record to pick it up fast"); no years stated (gaps for Rahul, not rejections)'
+- 'Application invites a Loom or a Replit prototype of a GTM agent for Nash instead of a cover letter, a path that suits proof of work'
+red_flags:
+- 'Asks proof of outbound reply rates, pipeline produced and paid budgets run (clear gap for Rahul)'
+- 'Pay not stated; country eligibility not stated (unknown, not a rejection)'
+- 'Posting says GTM OS is in production and the agents run: the job is to harden and run a built system, not to start it'
+- 'Application form not read; may carry a work authorization question'
+verdict: needs clarification
+verdict_reason: 'In scope by title and responsibilities, remote, open now, and the stack and format (agents, Claude, MCP, a prototype accepted) fit Rahul well. Barriers: no stated pay, unknown country eligibility, and a request for real outbound, paid and shipped-in-production proof. Research case only; no application drafted here.'
+tracker_row: nash

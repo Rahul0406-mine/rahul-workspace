@@ -1,0 +1,27 @@
+checked: "2026-11-19"
+note: "Gaps are hypotheses about the firm's own go-to-market, ranked by size and impact only (decision 237). Each states evidence, competing explanation and next test. A gap here is not proof of a missing capability."
+gaps:
+  - rank: 1
+    gap: "No verifiable proof of results: placement numbers with no named clients, three short testimonials."
+    evidence: "observed on about page; numbers claimed"
+    competing_explanation: "Client confidentiality is normal in recruiting."
+    next_test: "Ask for two referenceable placements, or look for client announcements on LinkedIn."
+    impact: "Decides whether a startup trusts a new firm with a paid search."
+  - rank: 2
+    gap: "Almost no distribution: one blog post, newly registered domain, no visible LinkedIn content read."
+    evidence: "observed, site only"
+    competing_explanation: "Most outreach happens by direct message and is invisible."
+    next_test: "Read the LinkedIn company page and founder posts when reachable."
+    impact: "New agencies live on outbound reach."
+  - rank: 3
+    gap: "Generic positioning across technology, healthcare, manufacturing and product against specialist rivals that publish GTM engineer specific content."
+    evidence: "observed vs rival excerpts"
+    competing_explanation: "Breadth may be deliberate while the firm is small."
+    next_test: "Count placements by niche if data is shared."
+    impact: "A broad pitch is hard to win against a named specialist."
+  - rank: 4
+    gap: "No careers or candidate side: no job board, no candidate sign up beyond a newsletter form."
+    evidence: "observed"
+    competing_explanation: "Candidates are sourced by outreach, not inbound."
+    next_test: "Check whether the LinkedIn page lists open searches."
+    impact: "Smaller than the above."

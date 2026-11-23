@@ -1,0 +1,25 @@
+checked: '2026-11-19'
+purpose: Try to break the study's own conclusions. First pass, no independent reviewer.
+tests:
+- claim: The role is open now
+  attack: Board data could be stale or the role filled
+  result: Board fetched live 2026-11-19 shows isListed true, published 2026-11-11. Apply page form not rendered, so submission not tested. Holds with that limit.
+- claim: Planhat is a customer success and CRM platform
+  attack: Fetch summaries can misstate; maybe the home page is marketing only
+  result: Board teams (deployment, service automation), help center excerpts and trade press agree. Holds, medium confidence.
+- claim: Problem one (Salesforce record friction) is the largest
+  attack: It rests on one weak third party excerpt and the job description's Salesforce emphasis, which may just mean internal sales uses Salesforce
+  result: Weakened. The posting wording "Salesforce or equivalent" and Planhat on Planhat suggest internal stack may not be fully Salesforce. Problem one stays top by size, but its evidence is weak; mark conditional.
+- claim: Planhat is mid-size and growing
+  attack: Headcount ranges from 171 to 500, one funding round in 2022, no later primary data
+  result: Growth is only supported by 42 open roles and nine posted on two days. Funding and headcount unresolved. Do not state a size.
+- claim: Pi is live and used
+  attack: The Pi page offers a waitlist and press says limited rollout
+  result: Holds as limited. Customer names on the Pi page do not prove Pi usage.
+- claim: Rahul's fit
+  attack: The posting demands Apex and Lightning Web Components plus shipped daily-use systems
+  result: Fit is uncertain on Salesforce code depth. The posting says shipped work matters more than study history, but shipped proof is what Rahul lacks. No years figure is stated, which removes one barrier seen elsewhere.
+- claim: Conflicts are noise
+  attack: Headquarters and CEO name conflict
+  result: Left unresolved and flagged. Not used in conclusions.
+verdict_after_test: Identity, open status and role requirements are solid. Competitive and problem claims are inferred and medium to low confidence.

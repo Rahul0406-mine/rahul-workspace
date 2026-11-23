@@ -1,0 +1,46 @@
+checked: '2026-11-19'
+claims:
+- id: sr-c01
+  claim: The company behind the posting is SriAI at getsriai.com, a speed-to-lead vendor for travel agencies
+  evidence: observed, posting text and site product match
+  source: s-01, s-07, s-13
+- id: sr-c02
+  claim: The GTM Engineer role is open now
+  evidence: inferred, no closed notice on 2026-11-19, no confirmation; careers page lists nothing
+  source: s-07, s-06
+- id: sr-c03
+  claim: The role is on site in Bengaluru, full time, entry level
+  evidence: observed
+  source: s-07
+- id: sr-c04
+  claim: Pay is not published
+  evidence: observed
+  source: s-07
+- id: sr-c05
+  claim: Replies reach a lead in under 60 seconds
+  evidence: claimed, and the terms say this is intended workflow, not guaranteed
+  source: s-01, s-04
+- id: sr-c06
+  claim: Conversions rise 30 percent
+  evidence: claimed, no data or method
+  source: s-01, s-02
+- id: sr-c07
+  claim: Single plan 99 US dollars a month festive (149 regular)
+  evidence: observed
+  source: s-02
+- id: sr-c08
+  claim: Built on Make.com, Bolna, Meta and WhatsApp, Hostinger
+  evidence: observed, privacy policy vendor list; architecture inferred
+  source: s-01, s-04
+- id: sr-c09
+  claim: Company has 2 to 10 employees
+  evidence: claimed, saved posting record, source not re-checked
+  source: s-13
+- id: sr-c10
+  claim: Feedback of qualified leads to Meta is planned
+  evidence: claimed, roadmap
+  source: s-03
+- id: sr-c11
+  claim: Posting date is 2 weeks ago (re-read) versus 6 days ago (first seen 2026-11-08), applicants 31 both times
+  evidence: observed; applicant count frozen suggests the page is cached
+  source: s-07, s-13

@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+note: Ranked only by size then impact. Hypothetical, built from public pages. No company data used.
+problems:
+- rank: 1
+  problem: Finding and prioritizing accounts in new verticals
+  size: large
+  impact: high
+  evidence_label: inferred from the Senior Growth Engineer posting
+  build: Public signal account scorer for travel heavy industries (logistics, installation crews, schools), labelled hypothetical
+  does_not_prove: That Engine lacks this, or its real data
+- rank: 2
+  problem: Routing leads across three products with different buyers
+  size: large
+  impact: high
+  evidence_label: inferred
+  build: A sample routing rule set and sheet for hotel, card and online booking tool leads, hypothetical
+  does_not_prove: Engine own tools or volumes
+- rank: 3
+  problem: Partner and developer lead tracking for the booking API
+  size: medium
+  impact: medium
+  evidence_label: inferred
+  build: A partner qualification checklist and enrichment flow from public developer signals
+  does_not_prove: That partners are untracked
+- rank: 4
+  problem: Linking content and data pages to account signals
+  size: medium
+  impact: medium
+  evidence_label: inferred
+  build: Map per diem and statistics page topics to buyer segments
+  does_not_prove: That Engine does not already do this

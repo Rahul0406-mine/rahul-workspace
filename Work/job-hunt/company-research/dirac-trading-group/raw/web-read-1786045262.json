@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.johnpye.co.uk/",
+  "successful_route": "web tool open",
+  "tool_reference": "turn22view0",
+  "displayed_total_lines": 1170,
+  "retained_short_excerpt": "Retail Auctions",
+  "read_summary": "Successful web read shows retail, vehicle and insolvency auction categories. Shell request later redirected to an unreachable host.",
+  "separate_shell_attempt": {
+    "company": "dirac-trading-group",
+    "url": "https://www.johnpye.co.uk/",
+    "error": "HTTPSConnectionPool(host='jpub4.johnpye.co.uk', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='jpub4.johnpye.co.uk', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+  },
+  "limitation": "This receipt retains the exact short excerpt and source locator from successful tool output, not a successful shell HTML download."
+}

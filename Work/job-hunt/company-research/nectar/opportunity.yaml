@@ -1,0 +1,54 @@
+checked: '2026-11-14'
+company_key: nectar
+posting_id: jobs.ashbyhq.com:e1f14da6-3db4-40fe-b518-b7da26049d16
+role: GTM Engineer
+team: Marketing
+employment_type: FullTime
+open_now:
+  answer: 'yes'
+  evidence: 'observed: Ashby posting API queried 2026-11-14 lists the job with isListed true; publishedAt 2026-10-27;
+    26 jobs on the board'
+apply_page: https://jobs.ashbyhq.com/nectar/e1f14da6-3db4-40fe-b518-b7da26049d16/application (from the board field
+  applyUrl). The form is script rendered and was not opened, so questions and any contact rule are unknown. The
+  WebFetch of the posting page returned only its title.
+location: Palo Alto, California; board workplaceType Hybrid; board flag isRemote true (meaning unclear, Ashby sets
+  it from the location setting; the text names no remote option). Remote preference is never an automatic rejection,
+  so retained.
+pay: 150,000 to 200,000 US dollars per year plus equity and bonus (observed). Above the 60k to 150k band, accepted.
+visa_and_india: The posting does not mention visa sponsorship; other Nectar roles (engineering, product) show Visa
+  sponsorship available on the board, this one does not. India eligibility unknown, no source says.
+first_gtm_engineer: 'yes: posting says "We''re hiring our first GTM Engineer" (observed)'
+requirements_quoted:
+- You've shipped internal tools people rely on every day, not just demos. You have proof of work.
+- 'AI-native: Claude Code or Cursor is how you work, not a novelty'
+- You've run outbound or growth experiments and can show what moved the number
+- Strong opinions on good outreach.
+- High ownership, low ego.
+nice_to_have:
+- Clay, n8n, Gong, Salesforce
+- martech, social data, or selling to consumer brands
+- prior founding-team or first-GTM-engineer experience
+years_asked: none stated (observed)
+owns:
+- 'Internal tools for sales, marketing and leadership, shipped in days: front end, data, integrations, LLM pipelines;
+  build-versus-buy; adoption and reliability'
+- 'Outbound averse to slop: plays, signals, what never to send'
+- Outbound built on Nectar data (consumer conversations)
+- Measurable growth experiments and a trusted scoreboard
+posting_staleness: 'The posting says raised over 30 million dollars and names GV and True Ventures, but not Menlo;
+  it may predate or ignore the May 2026 Series A. Customer list in posting includes Oura Health; Oura was NOT found
+  in any company page or press release read (inferred: posting or search gap).'
+red_flags:
+- No years or readiness bar stated, good for Rahul; but "proof of work" of internal tools in daily use is a real
+  bar
+- Hybrid in Palo Alto, relocation or visa unknown
+- 'Brand-new function: no existing GTM engineering team to learn from (also an opportunity)'
+other_gtm_roles_open:
+- Sales Enablement Manager
+- Revenue Strategy & Operations Manager
+- Senior Growth / Demand Generation Manager
+- Senior Sales & GTM Recruiter
+- Account Executives (three)
+- Research & Insights Manager
+- Senior Product Marketing Manager
+- Senior AI Strategist

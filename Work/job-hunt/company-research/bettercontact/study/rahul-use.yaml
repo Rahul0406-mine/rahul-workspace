@@ -1,0 +1,38 @@
+company: BetterContact
+requirements:
+- requirement: Production go-to-market systems that run, for own company, agency or employer
+  status: gap
+  evidence: Rahul confirms no employment or internship (decision 221). The Secfix local demonstration is synthetic
+    and assistant-implemented, not his production system.
+- requirement: Clay in depth (web request programming interface columns, webhook tables, conditional runs, cost control)
+  status: unknown
+  evidence: Rahul Clay skill not confirmed; ask him.
+- requirement: n8n or Make, a CRM, ideally HubSpot
+  status: unknown
+  evidence: Not confirmed; ask him.
+- requirement: Python or SQL (bonus)
+  status: partial
+  evidence: Basic, mostly artificial intelligence-assisted coding (decision 221).
+- requirement: Excellent written English
+  status: unknown
+  evidence: Not assessed here; workspace writing exists but is not evidence for this requirement.
+- requirement: On-site in Berlin; permanent or contractor
+  status: unknown
+  evidence: Visa and relocation not stated; India eligibility unknown; no location-only rejection (decision 220).
+- requirement: Junior to mid level, entry level on LinkedIn
+  status: partial
+  evidence: Level fits; the evidence asked for does not exist yet.
+questions_for_rahul:
+- Do you have any Clay table you built yourself, even for a personal project?
+- Would you consider Berlin on-site, or is remote the only option for this one?
+proof_of_work_to_share_first: No new build for this company. If anything is shared first, reuse the Secfix account-evidence
+  idea (events and routing rules over synthetic data), because decision 223 prefers one reusable build over one
+  per company and decision 221 puts Secfix first. A public note about BetterContact is optional and only after the
+  Secfix post is out.
+contact_rule: The posting text states no contact prohibition and asks applicants to send two things; the channel
+  is not stated. Applications are deferred (decision 221). Never open with a favour or an eligibility question (decision
+  223). Nothing was sent or drafted for a person.
+applicant_readiness_claim: None. This study does not claim Rahul is ready to apply.
+who_wrote_what:
+  assistant: All research, analysis and files in this study folder
+  rahul: Nothing yet; he has not reviewed or run anything

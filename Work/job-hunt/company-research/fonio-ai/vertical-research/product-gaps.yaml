@@ -1,0 +1,10 @@
+checked: '2026-11-19'
+note: Gaps are hypotheses from pages, reviews and rival blogs (interested). None is a proven company failure.
+gaps:
+- {id: fo-g01, gap: 'Outbound email deliverability: past infrastructure failure (2,000 domains), and the posting still demands 99 percent. Deliverability metrics from tool dashboards were not trusted.', label: claimed}
+- {id: fo-g02, gap: 'Net revenue retention below 100 percent and no trial; churn undisclosed. Customer usage per account flat near 200 calls a month (Sacra), so growth is new customers.', label: claimed}
+- {id: fo-g03, gap: 'Limits on complex requests and handover to humans; wish for deeper third party integrations (review excerpts).', label: claimed by reviewers, excerpts}
+- {id: fo-g04, gap: 'Custom pricing for larger plans and per-minute overage; rivals publish per-resolution or flat pricing (rival blogs, interested).', label: inferred}
+- {id: fo-g05, gap: 'Language and market spread: German origin product now in ten markets (Brazil campaign hurt Europe for three weeks). Each market needs local data, copy and sender reputation.', label: claimed, inferred}
+- {id: fo-g06, gap: 'Sales organisation scaling from founder calls to 20 account executives and 20 sales development representatives in eight countries with a tool stack of 352 tools and a customer relationship system planned late.', label: claimed (founder posts via excerpt)}
+- {id: fo-g07, gap: 'Margin pressure from carrier, speech and model costs plus partner commissions up to 35 percent (Sacra).', label: inferred by analyst}

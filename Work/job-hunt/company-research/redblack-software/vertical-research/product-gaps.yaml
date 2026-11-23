@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+note: 'Gaps are about public evidence, not proven product failures. Labels show what the evidence is.'
+gaps:
+- {id: pg-01, gap: 'No public pricing', evidence: 'Homepage lists none', label: observed, rank_basis: 'size 3 impact 3'}
+- {id: pg-02, gap: 'No partner or integration list on the homepage summary despite portfolio accounting that aggregates data', evidence: rs-03, label: 'observed, summary may have missed it', rank_basis: 'size 3 impact 3'}
+- {id: pg-03, gap: 'Customer proof is two quotes and one linked case study not read', evidence: rs-03, label: observed, rank_basis: 'size 3 impact 3'}
+- {id: pg-04, gap: 'Independent standalone rebalancer in a bundling market', evidence: rs-07, label: 'third party opinion', rank_basis: 'size 5 impact 5'}
+- {id: pg-05, gap: 'No visible independent reviews read (G2, TrustRadius not reached)', evidence: 'not reached', label: unknown, rank_basis: unknown}

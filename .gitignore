@@ -21,16 +21,16 @@ Thumbs.db
 .venv-jobtools/
 *.pkl
 # Nested git repos inside the archive: would push as broken empty links
-archive/Old/Ishan Sharma/Website/
-archive/Old/Old (27th August 2026)/Claude Outputs/Website/
+.machine/archive/Old/Ishan Sharma/Website/
+.machine/archive/Old/Old (27th August 2026)/Claude Outputs/Website/
 
 # job radar local state
-Work/job-radar/ledger.json
-Work/job-radar/seen.json
-Work/job-radar/watchlist.json
-Work/job-radar/.radar.lock
-Work/job-radar/*.tmp
-Work/job-radar/__pycache__/
+Work/job-hunt/job-radar/ledger.json
+Work/job-hunt/job-radar/seen.json
+Work/job-hunt/job-radar/watchlist.json
+Work/job-hunt/job-radar/.radar.lock
+Work/job-hunt/job-radar/*.tmp
+Work/job-hunt/job-radar/__pycache__/
 
 # Nested git repos in repos/: would push as broken links
 repos/ColdIQ-s-GTM-Skills/
@@ -47,7 +47,7 @@ sessions/
 .vscode/
 
 # Per-chat folders (state, logs, full transcripts): local only, never pushed
-chats/
+.machine/chats/
 
 # Backups of MCP config may hold keys
 .mcp.json.bak*
@@ -55,3 +55,5 @@ chats/
 # Python bytecode
 __pycache__/
 *.pyc
+
+.machine/scripts/job-radar/__pycache__/

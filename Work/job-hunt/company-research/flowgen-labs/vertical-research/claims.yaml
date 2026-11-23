@@ -1,0 +1,100 @@
+checked: '2026-11-14'
+claims:
+  - id: fg-c01
+    claim: The GTM Engineer role is open now
+    evidence_type: observed
+    source: s-01
+    date: '2026-11-14'
+    note: isListed true, published 2026-11-09
+  - id: fg-c02
+    claim: 'The posting says "Visa support and sponsorship available" and nothing more specific'
+    evidence_type: observed
+    source: s-01
+  - id: fg-c03
+    claim: Total compensation is 150,000 to 250,000 dollars including base salary and equity
+    evidence_type: observed
+    source: s-01
+  - id: fg-c04
+    claim: The role is in person in the San Francisco Bay Area
+    evidence_type: observed
+    source: s-01
+  - id: fg-c05
+    claim: The company sells autonomous agents that run inside ERP systems, SAP first, also NetSuite, Dynamics 365 and QuickBooks
+    evidence_type: claimed
+    speaker: company
+    source: s-03, s-04
+  - id: fg-c06
+    claim: Veritiv saves more than 9 million dollars a year and went live in four weeks
+    evidence_type: claimed
+    speaker: company, quoting a Veritiv senior director
+    source: s-03, s-16
+    note: no independent confirmation found (s-12)
+  - id: fg-c07
+    claim: Wellfound lists one seed round of 8 million dollars dated June 2026
+    evidence_type: claimed
+    speaker: third party listing
+    source: s-07
+    retrieval_state: snippet only
+  - id: fg-c08
+    claim: An older posting calls the company well funded and backed by tier-1 investors, published through the Pear VC job board
+    evidence_type: claimed
+    speaker: company job posting
+    source: s-09
+  - id: fg-c09
+    claim: The record value unfunded is contradicted by fg-c07 and fg-c08
+    evidence_type: inferred
+    source: s-07, s-09
+    note: this is a conflict between sources; funding stays unconfirmed (fg-c07-c08-conflict)
+  - id: fg-c10
+    claim: Size is 11 to 50 employees
+    evidence_type: claimed
+    speaker: third party listing
+    source: s-07
+  - id: fg-c11
+    claim: Hemang Rajvanshy is cofounder and chief technology officer
+    evidence_type: observed
+    source: s-05, s-06
+  - id: fg-c12
+    claim: FlowGen chose DBOS over Temporal for durable workflows in bring-your-own-cloud and air-gapped customer environments, with a lean technical team
+    evidence_type: claimed
+    speaker: DBOS (interested vendor) quoting the CTO
+    source: s-06
+  - id: fg-c13
+    claim: Only one blog post is listed, dated 2026-07-15
+    evidence_type: observed
+    source: s-05
+    note: the news page and other pages returned empty shells (s-13), so the news section is unknown
+  - id: fg-c14
+    claim: SAP launched an Autonomous Suite at Sapphire 2026 with more than 200 agents and a partner fund of 100 million euros
+    evidence_type: claimed
+    speaker: SAP, through trade coverage
+    source: s-11
+    retrieval_state: snippet only
+  - id: fg-c15
+    claim: Nova Intelligence raised 40 million dollars (seed and Series A) in May 2026 to build agents for SAP teams
+    evidence_type: claimed
+    speaker: press release article
+    source: s-10
+  - id: fg-c16
+    claim: The company sells by demo request; the site offers outcome based pricing and says production in under ten weeks
+    evidence_type: claimed
+    speaker: company
+    source: s-03 (page metadata)
+  - id: fg-c17
+    claim: Several unrelated companies share the name FlowGen or FlowLabs
+    evidence_type: observed
+    source: s-17
+    retrieval_state: snippet only
+  - id: fg-c18
+    claim: The site publishes a SOC 1 and SOC 2 trust center and lists Anthropic and OpenAI as subprocessors
+    evidence_type: observed
+    source: s-04
+  - id: fg-c19
+    claim: The site has an S/4HANA migration page that targets customers still on ECC
+    evidence_type: observed
+    source: s-16
+  - id: fg-c20
+    claim: No public customer reviews, forum threads or founder posts were found for FlowGen Labs
+    evidence_type: inferred
+    source: s-07, s-12
+    note: not found in the sources searched (two searches); LinkedIn and X were not opened, so this is not an absence proof

@@ -1,0 +1,12 @@
+company: Runware
+domain: runware.ai
+picked: true
+picked_date: '2026-11-11'
+status: researched with the five research models; applications deferred; no build started; gate report written
+files:
+- company.yaml
+- opportunity.yaml
+- research.md
+- posting-snapshot.md
+- models-run-log.yaml
+- gate-report.yaml

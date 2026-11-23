@@ -5,12 +5,12 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/caveman-activate.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/caveman-activate.py\"",
             "timeout": 10
           },
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/chat-start.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/chat-start.py\"",
             "timeout": 15
           }
         ]
@@ -21,7 +21,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/permission-words.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/permission-words.py\"",
             "timeout": 10
           }
         ]
@@ -29,7 +29,7 @@
       {
         "hooks": [
           {
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/context-watch.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/context-watch.py\"",
             "timeout": 15,
             "type": "command"
           }
@@ -38,7 +38,7 @@
       {
         "hooks": [
           {
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/idle-cancel.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/idle-cancel.py\"",
             "timeout": 15,
             "type": "command"
           }
@@ -48,7 +48,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-inject.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/route-inject.py\"",
             "timeout": 10
           }
         ]
@@ -57,7 +57,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/orchestrate-inject.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/orchestrate-inject.py\"",
             "timeout": 10
           }
         ]
@@ -69,7 +69,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/guard-pre.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard-pre.py\"",
             "timeout": 60
           }
         ]
@@ -81,7 +81,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/plan-approval.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/plan-approval.py\"",
             "timeout": 10
           }
         ]
@@ -91,7 +91,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/log-io.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/log-io.py\"",
             "timeout": 60
           }
         ]
@@ -101,7 +101,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-log.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/route-log.py\"",
             "timeout": 10
           }
         ]
@@ -111,7 +111,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/subagent-context-watch.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/subagent-context-watch.py\"",
             "timeout": 10
           }
         ]
@@ -122,7 +122,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/chat-save.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/chat-save.py\"",
             "timeout": 120
           }
         ]
@@ -133,7 +133,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/close-check.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/close-check.py\"",
             "timeout": 15
           }
         ]
@@ -141,7 +141,7 @@
       {
         "hooks": [
           {
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/context-watch.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/context-watch.py\"",
             "timeout": 15,
             "type": "command"
           }
@@ -150,7 +150,7 @@
       {
         "hooks": [
           {
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/idle-arm.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/idle-arm.py\"",
             "timeout": 15,
             "type": "command"
           }
@@ -160,7 +160,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/records-release.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/records-release.py\"",
             "timeout": 10
           }
         ]
@@ -169,7 +169,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/route-report.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/route-report.py\"",
             "timeout": 10
           }
         ]
@@ -180,7 +180,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/chat-save.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/chat-save.py\"",
             "timeout": 120
           }
         ]
@@ -188,7 +188,7 @@
       {
         "hooks": [
           {
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/idle-cancel.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/idle-cancel.py\"",
             "timeout": 15,
             "type": "command"
           }
@@ -200,7 +200,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/worker-registry.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/worker-registry.py\"",
             "timeout": 10
           }
         ]
@@ -211,7 +211,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/worker-registry.ps1\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/worker-registry.py\"",
             "timeout": 30
           }
         ]
@@ -222,7 +222,7 @@
     "i-have-adhd@i-have-adhd": true
   },
   "statusLine": {
-    "command": "powershell -WindowStyle Hidden -NoProfile -ExecutionPolicy Bypass -File \"E:/Workspace/.claude/hooks/statusline.ps1\"",
+    "command": "python3 \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/statusline.py\"",
     "type": "command"
   }
 }

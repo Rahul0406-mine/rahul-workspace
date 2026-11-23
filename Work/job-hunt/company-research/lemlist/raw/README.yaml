@@ -1,0 +1,4 @@
+checked: '2026-11-14'
+files:
+- {file: ashby-board.json, source: 'https://api.ashbyhq.com/posting-api/job-board/lemlist?includeCompensation=true', note: 'Eighteen jobs, full descriptions, fetched 2026-11-14 over free public API, HTTP 200'}
+not_saved: 'Web search excerpts and fetch summaries are cited in sources.yaml; page bodies were not saved'

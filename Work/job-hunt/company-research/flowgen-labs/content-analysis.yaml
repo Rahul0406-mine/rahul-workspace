@@ -1,0 +1,36 @@
+checked: '2026-11-14'
+sample_note: tiny public sample; judgments apply only to it
+channels:
+  - channel: company blog, flowgenlabs.com/blog
+    owner: company, written by the cofounder and CTO
+    retrieval: opened and read (index and the one post, first 9,757 characters)
+    items:
+      - title: Making wrong actions unrepresentable in a system that writes itself
+        date: '2026-07-15'
+        author: Hemang Rajvanshy, Cofounder and CTO
+        topic: how formal verification of the action space makes agents in SAP safe; opens with the buyer question "how do we know this won't do the wrong thing"
+        audience: technical buyers and enterprise risk reviewers
+        specificity: high within one item
+    sample_size: 1
+    grade: not assessed beyond one item; the post is specific and aimed at the central buyer objection (claimed by its text, effect unknown)
+  - channel: company page on LinkedIn (linkedin.com/company/flowgenlabs)
+    owner: company
+    retrieval: link found on the site, not opened
+    grade: not assessed
+  - channel: company account on X (x.com/flowgenlabs)
+    owner: company
+    retrieval: link found, not opened
+    grade: not assessed
+  - channel: founder posts
+    owner: founders
+    retrieval: not found by search; names other than the CTO unknown
+    grade: not assessed
+  - channel: DBOS case study
+    owner: DBOS, a vendor, quoting the CTO
+    retrieval: opened and read
+    note: third party hosted proof of engineering choices; interested speaker
+  - channel: news section and customer pages
+    retrieval: inaccessible (empty shells)
+    grade: not assessed
+measures_not_available: traffic, views, reactions, leads, revenue
+what_could_change_the_judgment: reading the LinkedIn and X feeds and the news page

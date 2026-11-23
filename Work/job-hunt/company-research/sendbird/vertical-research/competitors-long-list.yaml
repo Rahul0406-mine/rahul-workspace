@@ -1,0 +1,25 @@
+checked: '2026-11-14'
+note: Rival entries come from general knowledge and search excerpts, not rival pages read in full. Pricing not verified. Classed by buyer job.
+chat_infrastructure:
+- {name: Stream, offer: Chat and activity feed software development kits and hosted service, position: closest developer chat rival, G2 compares directly (excerpt)}
+- {name: CometChat, offer: Chat and calling for apps, position: listed as top alternative on G2 (excerpt)}
+- {name: Twilio, offer: Conversations, messaging and voice interfaces, position: incumbent platform, G2 4.1 from 530 reviews (excerpt)}
+- {name: Sinch, offer: Messaging and voice, position: compared on G2}
+- {name: Bird (MessageBird), offer: Omnichannel messaging, position: compared on G2}
+- {name: Infobip, offer: Omnichannel messaging, position: compared on G2}
+- {name: PubNub, offer: Real time messaging infrastructure, position: inferred}
+- {name: Ably, offer: Real time messaging infrastructure, position: inferred}
+agent_platforms:
+- {name: Intercom Fin, offer: Agent plus helpdesk, position: category leader by distribution (inferred)}
+- {name: Sierra, offer: Enterprise customer agents, position: heavily funded}
+- {name: Decagon, offer: Enterprise customer agents, position: heavily funded}
+- {name: Zendesk, offer: Helpdesk with agents; Delight offers a migration tool from Zendesk, position: incumbent target}
+- {name: Salesforce Agentforce, offer: Agents inside Salesforce, position: bundle incumbent; also integration partner}
+- {name: Ada, offer: Customer service agent, position: older enterprise}
+- {name: Chatbase, offer: Self serve agent builder, position: lower end rival}
+- {name: Botpress, offer: Agent builder, position: developer rival}
+- {name: Freshworks, offer: Helpdesk with agents, position: incumbent and listed integration}
+- {name: Sprinklr, offer: Customer experience suite, position: incumbent and listed integration}
+substitutes:
+- {name: Building chat in house on open source tools, position: inferred substitute for the infrastructure business}
+- {name: Voice agent startups for home services, position: inferred, Delight targets home services content}

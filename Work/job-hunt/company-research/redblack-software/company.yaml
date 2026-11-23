@@ -1,0 +1,33 @@
+company: RedBlack Software (also written RedBlack)
+domain: redblacksoftware.com
+checked: '2026-11-14'
+vertical: 'Wealth technology (portfolio rebalancing, trading, portfolio accounting) and outsourced managed services for financial advisers. The brief said software consulting and custom development; sources do not support that, it is wealth technology software plus managed services.'
+domain_warning: 'The posting record lists redblack.com as the company domain. WebFetch of redblack.com on 2026-11-14 returned a lottery page (Lottoland RedBlack), a different business. Correct domain is redblacksoftware.com (press release and Wealth Mosaic).'
+facts:
+- id: rbs-01
+  fact: 'Describes itself as a leading provider of wealth technology and managed services for financial advisers; over 15 years in the industry; platform supports more than 1 trillion dollars in customer managed assets (press release 2026-09-02); posting says more than 1 trillion, Wealth Mosaic says 825 billion (older), a search summary mentions a posting citing 900 billion'
+  label: claimed, figures differ by source and date
+- id: rbs-02
+  fact: 'Products: Rebalancing and Trading (monitoring, pre and post trade compliance, cash and tax management, order management), Portfolio Accounting (aggregation, reconciliation, performance reporting, billing, business intelligence, client portal), Outsourced Services (rebalancing, trade operations, model strategist access, tax management, billing administration, back office)'
+  label: observed, redblacksoftware.com 2026-11-14
+- id: rbs-03
+  fact: 'Customers: registered investment advisers, wealth managers, asset managers, family offices; firms from 2,500 to 250,000 accounts; named quotes from Eton Advisors and Balentine; press releases name Vicus Capital (migrated to RedBlack Cloud, 2026-04-23) and Focus Financial Partners (partnership, 2025-05)'
+  label: claimed, company and press release
+- id: rbs-04
+  fact: 'History: founded 2006 in Bedford, New Hampshire (CB Insights); acquired by Invesco in late 2019 and joined intelliflo; Carlyle announced buying intelliflo from Invesco, with US rebalancing business returning to the RedBlack name as a standalone company (InvestmentNews, published 2026-01-12 per the page; another source says August 2025)'
+  label: third party, dates differ
+- id: rbs-05
+  fact: 'New United States headquarters at 190 Ottley Drive NE, Studio K, Atlanta announced 2026-09-02; Chief Revenue Officer Jennifer Valdez quoted; other sites: technology development center in Kochi, India, and RedBlack Advisers office in New Jersey (affiliate providing outsourced investment management)'
+  label: observed press release
+- id: rbs-06
+  fact: 'Chief executive Bryan Perryman per a search summary of a third party source; not verified on a page I read'
+  label: unverified
+- id: rbs-07
+  fact: 'Awards: 2026 WealthManagement.com Industry Awards finalist for Rebalancing Technology (2026-06-08), ThinkAdvisor Luminaries finalist 2025 and 2026 (company site)'
+  label: claimed
+- id: rbs-08
+  fact: 'Headcount, funding and valuation not found. Funding: not applicable as a venture round; owned through Carlyle, deal reported up to 200 million dollars for a wealth adviser software business (headline only, not read, may refer to the intelliflo deal)'
+  label: not found
+- id: rbs-09
+  fact: 'Investment News: Kitces Research found intelliflo had under 0.5 percent adoption among advisers; advisers largely reject asset manager owned adviser tech; unclear whether standalone rebalancers survive because advisers prefer bundles'
+  label: third party, read

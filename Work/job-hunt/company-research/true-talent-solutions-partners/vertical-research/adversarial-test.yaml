@@ -1,0 +1,27 @@
+checked: '2026-11-15T15:50:04'
+status: Two written reasoning rounds; no independent or empirical test
+tests:
+- problem: Client delivery may fail to become a repeatable service
+  round_one:
+    strongest_countercase: Repeatable systems may already exist; the hire increases delivery capacity.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Identify the employer and compare delivery hours and outcomes across similar projects.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Client targeting may not connect to won-deal evidence
+  round_one:
+    strongest_countercase: The company may already have sound targeting methods.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Audit a sample of target choices against customer wins and rejection reasons.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Handoff between strategy and campaign delivery may lose context
+  round_one:
+    strongest_countercase: Existing account owners may already retain context.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Trace a client brief to campaign configuration and outcome review.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.

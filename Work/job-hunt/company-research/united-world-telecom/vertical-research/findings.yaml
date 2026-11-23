@@ -1,0 +1,21 @@
+checked: "2026-11-19"
+ranking_rule: "Problems ranked only by size and impact (decision 237)."
+findings:
+  - id: uwt-f01
+    finding: "The company is real and long lived: a 1996 cloud telephony and international number provider in Delray Beach. Small private firm, selling to global support, sales and service desk teams."
+    label: "claimed and observed"
+  - id: uwt-f02
+    finding: "The role is open on the company site under the title Go-To-Market Specialist, in-office in Sao Paulo, contractor, pay not shown. The record title differs and the saved record text is wrong."
+    label: observed
+  - id: uwt-f03
+    finding: "The job is genuine GTM engineering: intent signals, enrichment, human-in-the-loop outbound, CRM automation, usage alerts. The long list of builds asked suggests the company is building its first automated outbound and lead system."
+    label: "observed text, inferred reading"
+  - id: uwt-f04
+    finding: "The CRM is Zoho, not Salesforce or HubSpot, even though the product integrates with those. A narrower tool market for later moves."
+    label: observed
+  - id: uwt-f05
+    finding: "Public marketing is thin: roughly 0.6 blog posts a month (7 posts from 2025-09-30 to 2026-09-10), mostly how-to and forwarding topics, plus press releases."
+    label: "observed list, bodies not read"
+  - id: uwt-f06
+    finding: "Biggest practical blocker is in-office work in Sao Paulo with English C1 and likely Brazil work authorization. Not a rejection; recorded as a blocker."
+    label: inferred

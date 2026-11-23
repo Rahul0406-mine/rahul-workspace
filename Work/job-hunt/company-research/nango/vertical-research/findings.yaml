@@ -1,0 +1,75 @@
+checked: 2026-11-13
+findings:
+  - id: nf-01
+    finding: 'The category is being redefined as agent tool runtime; rivals include Composio (larger developer base), Merge Agent Handler, Pipedream (inside Workday), Paragon, Arcade, Scalekit, Unified.to. Nango''s own CEO calls unified APIs a dead category, so it has repositioned from product integrations to agents'
+    claims: [nv-15, nv-17, nv-21]
+    label: observed and claimed
+  - id: nf-02
+    finding: 'Beliefs the category takes for granted: more connectors is better (counts differ 400 to 1,200 and are not audited); code-first beats config (investor and Nango claim, rivals say normalization suits some cases); open source builds trust (but licence is source available and its boundary is contested)'
+    claims: [nv-02, nv-09, nv-21]
+    label: inferred
+  - id: nf-03
+    finding: 'Blind spots: no public data on conversion from free to paid, from self-hosted to cloud, or on usage by logo; case studies are quotes not numbers; all comparison pages are interested'
+    claims: [nv-03, nv-13]
+    label: unknown
+  - id: nf-04
+    finding: 'Pricing has three stacked meters with rounding rules; a customer cannot easily predict a bill, and rivals publish per-linked-account prices that are simpler to model'
+    claims: [nv-06, nv-07, nv-11]
+    label: observed and inferred
+  - id: nf-05
+    finding: 'Rivals publish ''Nango alternatives'' pages; search position was not measured; Nango answers with its own comparison posts'
+    claims: [nv-13]
+    label: observed
+  - id: nf-06
+    finding: 'A window exists: Pipedream Workflows is shutting down and Nango already published a migration guide; no evidence yet that it converts'
+    claims: [nv-16]
+    label: observed and unknown
+  - id: nf-07
+    finding: 'The self-hosting question is a long-running trust leak, not a new one: licence and self-host limits were questioned at launch in 2024 (Hacker News), in 2025 (issue 900) and in 2026 (issue 5536, open eight months, stale bot four times, commenters keep it alive). The feature table is now in docs, but the README points to a dead page and the Elastic licence boundary for embedding is still unanswered.'
+    claims:
+    - nv-23
+    - nv-24
+    - nv-32
+    - nv-37
+    - nv-38
+    label: observed
+  - id: nf-08
+    finding: What buyers praise is auth and support; what they question is price at scale and licence clarity. Positive independent remarks in read threads concern token refresh and a responsive team; negative ones concern unified API cost and ops burden.
+    claims:
+    - nv-27
+    - nv-30
+    - nv-33
+    - nv-34
+    label: observed
+  - id: nf-09
+    finding: 'Most advice about Nango''s weaknesses comes from rivals (Cyclr, Stacksync, Merge, Knit). Independent evidence of pain is thin: one pricing comment, one issue thread.'
+    claims:
+    - nv-27
+    - nv-12
+    - nv-11
+    - nv-34
+    label: observed
+  - id: nf-10
+    finding: 'Pricing units are not comparable: Nango charges connection plus compute plus data; Arcade and Composio per tool call; Merge per linked account; Paragon per connected user with no price shown. The buyer who called Merge and Paragon too expensive found Nango because its price is public.'
+    claims:
+    - nv-06
+    - nv-26
+    - nv-42
+    - nv-43
+    - nv-44
+    - nv-45
+    label: observed
+  - id: nf-11
+    finding: 'Forcing questions. What winners know customers do not say: auth is the entry wedge and many users only want auth (nv-28, nv-33), so growth may sit in auth-only accounts that never need syncs. Category beliefs: code beats config is argued by Nango, its investor and an engineer thread (nv-29), while a rival says config suits some cases; unified APIs are dead is the chief executive''s claim (nv-15) while buyers still compare Merge. Where everyone is blind: no source gives conversion from auth-only or free self-host to paid, nor why people leave. Unbuilt pain: a plain licence answer for embedders, and a forecast of cost across mixed meters.'
+    claims:
+    - nv-15
+    - nv-24
+    - nv-28
+    - nv-29
+    - nv-33
+    label: inferred, with unknown for conversion data
+  - id: nf-12
+    finding: 'Hiring signals: Hacker News posts show Nango hiring across engineering, field deployment, marketing and developer relations in November 2026, which is growth in go-to-market roles, not proof of a gap.'
+    claims:
+    - nv-19
+    label: observed (excerpt)

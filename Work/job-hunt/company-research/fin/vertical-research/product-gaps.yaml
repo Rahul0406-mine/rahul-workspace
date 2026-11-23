@@ -1,0 +1,9 @@
+checked: '2026-11-19'
+note: Hypotheses from public pages and rival blogs, not proven failures.
+gaps:
+- {id: fn-g01, gap: 'Outcome pricing is hard to forecast; definition of resolution is set by the vendor and counts conversations with no human, including abandoned ones (competitor claim).', label: claimed}
+- {id: fn-g02, gap: 'Two products under one brand: the agent that works on any helpdesk and the bundled Intercom helpdesk. Seat prices on the page (19 dollars) differ from older pages (29 to 132), which may confuse buyers.', label: observed, inferred}
+- {id: fn-g03, gap: 'Overlap with the parent Agentforce: Salesforce says Fin is for smaller customers while Fin shows enterprise logos (Anthropic, Personio), so who sells to whom may be unclear.', label: inferred}
+- {id: fn-g04, gap: 'Proof of the headline 76 percent comes from the vendor; no independent audit was found.', label: observed absence}
+- {id: fn-g05, gap: 'Customer numbers differ between sources (12,000 versus 30,000).', label: observed}
+- {id: fn-g06, gap: 'Sales and customer success tooling must join product usage, call content and CRM; the posting describes building this from scratch, which signals it is not yet in place.', label: claimed by posting}

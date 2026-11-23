@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.billtrust.com/products/automated-invoicing-software/ap-portal-delivery",
+  "successful_route": "web tool search owning-page content",
+  "tool_reference": "turn11search2",
+  "displayed_total_lines": null,
+  "retained_short_excerpt": "Get real-time status updates across all buyer portals.",
+  "read_summary": "Search tool returned substantial owning-page content including service description. Correct retrieval label is search-page content, not independently reopened page; details limited to invoice submission and status tracking.",
+  "separate_shell_attempt": {
+    "company": "monto",
+    "url": "https://www.billtrust.com/products/automated-invoicing-software/ap-portal-delivery",
+    "status": 403,
+    "saved": "Building/sixth-ten-research/monto/company-research/monto/raw/additional-4102892297.html"
+  },
+  "limitation": "This receipt retains the exact short excerpt and source locator from successful tool output, not a successful shell HTML download."
+}

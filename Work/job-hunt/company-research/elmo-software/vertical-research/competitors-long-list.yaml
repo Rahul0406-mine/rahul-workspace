@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+note: Long list built from directory snippets (interested aggregators) and the buyer job (mid-sized organisation choosing HR and payroll in Australia and New Zealand). No rival page was opened; every entry is snippet level. Entries marked general knowledge were not searched and are unconfirmed candidates. Stage criteria (funding, team size) are unconfirmed except Employment Hero.
+routes: [directory alternatives pages, buyer job, general knowledge]
+competitors:
+- {name: Employment Hero, route: directories, source: s-08, offer: HR, payroll, recruiting and benefits for small and mid-sized firms; private; Series F 263 million dollars, valuation just under 2 billion (claimed, s-10), state: snippet only, detailed: yes}
+- {name: Workday HCM, route: directories, source: s-08, offer: enterprise human capital management, state: snippet only, detailed: yes}
+- {name: Dayforce, route: directories, source: s-08, offer: HR, payroll and workforce platform (Software Advice comparison exists), state: snippet only, detailed: yes}
+- {name: Humanforce, route: Craft listing, source: s-08, offer: workforce scheduling and HR, state: snippet only}
+- {name: HiBob, route: directories, source: s-08, offer: mid-market HR platform, state: snippet only}
+- {name: Rippling, route: directories, source: s-08, offer: HR, IT and payroll platform, state: snippet only}
+- {name: BambooHR, route: directories, source: s-08, offer: small business HR, state: snippet only}
+- {name: Deputy, route: directories, source: s-08, offer: scheduling and timesheets, weaker fit for core HR, state: snippet only}
+- {name: PageUp People, route: Craft listing, source: s-08, offer: recruiting and talent, state: snippet only}
+- {name: Culture Amp, route: Craft listing, source: s-08, offer: engagement and performance, overlaps ELMO Survey and Develop, state: snippet only}
+- {name: Enboarder, route: Craft listing, source: s-08, offer: onboarding experience, state: snippet only}
+- {name: PeopleQlik, route: Craft listing, source: s-08, offer: unknown, state: snippet only}
+- {name: Givver, route: search, source: s-08, offer: rewards, state: snippet only}
+- {name: Xero payroll and MYOB, route: general knowledge, source: none, offer: accounting package payroll as a substitute for small firms, state: not searched, unconfirmed}
+- {name: SAP SuccessFactors and Oracle HCM, route: general knowledge, source: none, offer: enterprise suites at the upper edge of mid-market, state: not searched, unconfirmed}
+- {name: Spreadsheets plus separate payroll bureau, route: buyer job, source: none, offer: manual alternative, state: inferred}
+- {name: Doing nothing or keeping current system, route: buyer job, source: none, offer: status quo, state: inferred}
+detailed_subset: [Employment Hero, Workday HCM, Dayforce, manual and status quo]
+detailed_comparison_state: not completed, rival pages were not opened; do not treat the subset as verified positioning

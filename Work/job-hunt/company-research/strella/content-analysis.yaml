@@ -1,0 +1,22 @@
+company: Strella
+checked: '2026-11-14'
+review_status: first pass, no independent review
+channels:
+  - channel: company blog (strella.io/blog)
+    evidence: observed, index read 2026-11-14, about 50 posts since 2024-09-06
+    pattern: sparse (about 1 to 2 a month) until August 2026; from September 2026 about 3 a week, about 20 in October 2026, several days with 3 to 5 posts
+    themes: what is an AI-moderated interview, human versus AI moderation, synthetic versus real respondents, segmentation and research method definitions, buyer guides, participant perspective, hallucination prevention, product announcements (connector 2026-03-28, human moderation 2026-11-10), World Cup 2026 study findings, a podcast series called How to AI UXR
+    read: a mix of search oriented definition posts and thought leadership; the founders' point of view is in the participant and methodology posts
+  - channel: Education Hub, changelog, case studies, newsletter
+    evidence: linked on the site; individual items not seen
+  - channel: LinkedIn, X, TikTok, Instagram
+    evidence: footer links only; posts not read, so cadence and engagement are unknown
+  - channel: podcast
+    evidence: referenced in two blog posts, no episode list seen
+go_to_market_signals:
+  - The search content push started about six weeks before the GTM Engineer posting (2026-10-26), likely connected to the go-to-market hiring (inferred)
+  - Positioning is moving from AI moderator only toward a combined human and AI research partner and full service insights (observed)
+what_is_missing:
+  - engagement and ranking data, and whether posts bring demos
+  - founders' and sales team LinkedIn presence
+opportunity_for_a_proof_of_work_post: a public teardown of how buying signals could drive pipeline for a research software company, built only from public data, drafted for Rahul to review; no outreach

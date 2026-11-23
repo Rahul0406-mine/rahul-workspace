@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+ranking_rule: size plus impact; ties to impact then size; evidence label shown, never changes rank (decision 237). Scores describe stakes if the problem is material, not demonstrated loss.
+problems:
+- {rank: '1', problem: 'Deliverability at scale for a company sending outbound for itself while selling deliverability tooling', size: '5', impact: '5', label: inferred, claims: 'lc-12 lc-13 rs-02', size_reason: 'Every campaign depends on inbox placement', impact_reason: 'Reputation of the product and the 10+ trials a day goal', disproof: 'Weekly inbox placement tests show healthy placement'}
+- {rank: '2', problem: 'Outbound influence on pipeline through other channels is not measured', size: '4', impact: '5', label: observed need, inferred gap, claims: 'lc-04 pg-05', size_reason: 'Applies to the whole outbound program', impact_reason: 'Budget and headcount decisions', disproof: 'An internal holdout study already exists'}
+- {rank: '3', problem: 'Cooldown rules so leads are not contacted by sales, outbound and product emails too often', size: '4', impact: '4', label: inferred, claims: 'pg-06 rs-02', size_reason: 'All channels and the TAM', impact_reason: 'Reply rates and brand', disproof: 'Rules already live in HubSpot and lemlist'}
+- {rank: '4', problem: 'Credit and add-on pricing may be hard to predict', size: '4', impact: '4', label: observed meters, inferred effect, claims: 'lc-10 lc-12', size_reason: 'Every paid account', impact_reason: 'Conversion and trust', disproof: 'Support data shows few billing questions'}
+- {rank: '5', problem: 'Crowded category with cheaper tools and comparison pages that name lemlist', size: '4', impact: '3', label: inferred, claims: 'lc-13 rs-08', size_reason: 'Top of funnel', impact_reason: 'Price pressure', disproof: 'Revenue still growing at stated rate'}
+- {rank: '6', problem: 'Public numbers disagree across revenue, customers, ratings and funding', size: '2', impact: '3', label: observed, claims: 'lc-06 lc-07 lc-11', size_reason: 'Trust signal', impact_reason: 'Weakens headline claims', disproof: 'Different dates explain it'}
+builds:
+- problem_rank: '1'
+  name: Public inbox placement test kit (proof of work)
+  what_it_is: 'Open checklist and small script set to set up separate sending domains, run weekly seed placement tests and chart results, using only own test domains and free tooling.'
+  access: 'Own domains and a free mailbox set; no lemlist data needed'
+  status: proposal only; no build started
+- problem_rank: '2'
+  name: Holdout design for outbound influence
+  what_it_is: 'A written experiment design (touched versus untouched accounts, attribution window) shown as a public template.'
+  access: 'Synthetic data, labelled synthetic'
+  status: proposal only

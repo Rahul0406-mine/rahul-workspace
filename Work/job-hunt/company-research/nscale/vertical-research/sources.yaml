@@ -1,0 +1,21 @@
+checked: '2026-11-14'
+sources:
+- {id: s-01, url: 'https://job-boards.eu.greenhouse.io/nscaleoperationsukltd/jobs/4972408101', read: full text via board interface, saved raw/greenhouse-job.json, type: primary company hiring board}
+- {id: s-02, url: 'https://boards-api.greenhouse.io/v1/boards/nscaleoperationsukltd/jobs', read: full listing of 278 jobs saved, type: primary}
+- {id: s-03, url: 'https://grnh.se/b0nw5bo2teu', read: redirect confirmed 301 to s-01, type: primary}
+- {id: s-04, url: 'https://www.nscale.com', read: homepage through fetch summary; no funding on page, type: company}
+- {id: s-05, url: 'https://tools.prnewswire.com/en-us/live/20823/release/20260309EN05011', read: full release via fetch summary, type: company issued}
+- {id: s-06, url: 'https://www.verdict.co.uk/newsletters/nscale-secures-3-36bn-pre-ipo', read: article via fetch summary, type: trade press}
+- {id: s-07, url: 'https://cryptobriefing.com/nscale-103-billion-data-center-contracts-ipo/', read: article via fetch summary; a lower tier outlet, type: secondary press}
+- {id: s-08, url: 'search results for the September 2026 registration: runtimewire, computing.co.uk, techstrong, fourweekmba, pulse2', read: search excerpt summary only, filing itself not opened, type: secondary press}
+- {id: s-09, url: 'https://www.nscale.com/blog', read: index through fetch summary (about 84 posts), type: company}
+- {id: s-10, url: 'search results for the Anyscale acquisition: siliconangle, thenextweb, futurumgroup, letsdatascience', read: search excerpt summary only, type: secondary press}
+- {id: s-11, url: 'search results for neocloud comparison: spheron blog (a rival vendor), ABI Research, distillintelligence', read: search excerpt summary only, type: interested and analyst}
+- {id: s-12, url: 'search results for headcount and culture: Revelio Labs, TipRanks, TrueUp, Dealroom, one Glassdoor review', read: search excerpt summary only, type: third party}
+- {id: s-13, url: 'search results for Series C: techloy, tech.eu, builtin, w.media', read: excerpts only, type: trade press}
+not_reached:
+- the registration statement itself and its risk factors
+- nscale.com careers page and the apply form fields
+- LinkedIn and X posts, Glassdoor pages beyond one search excerpt, Reddit, Hacker News
+- customer reviews of the cloud product
+- any source on remote work or India eligibility

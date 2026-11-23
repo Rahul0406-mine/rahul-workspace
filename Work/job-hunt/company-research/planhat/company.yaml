@@ -1,0 +1,31 @@
+company: Planhat
+company_key: planhat
+checked: '2026-11-19'
+identity:
+  domain: planhat.com
+  vertical: Commercial customer platform software for business-to-business software companies (customer success, renewals, professional services, sales, account management), now branded Planhat OS, a "next generation CRM" with an AI agent called Pi
+  identity_check: Home page planhat.com read through the fetch tool 2026-11-19 (summary). It says Planhat OS combines a CRM with Pi; focus industries SaaS, IT services, security. Ashby board slug planhat lists the role. Observed. Home page text itself not read raw, only the fetch summary.
+  hq: Conflicting. Stockholm (databases), Los Angeles (2026 press release summary), 2022 release datelined Stockholm and Los Angeles. Hubs Stockholm, London, New York (opened November 2025). Unresolved.
+scale:
+- fact: Only disclosed round is 50 million dollars Series A, April 2022, led by Sprints Capital, ending about seven years of bootstrapping
+  label: claimed (press release plus trade coverage via search excerpts)
+  source: s-03
+- fact: Valuation unclear. Dealroom lists 200 million dollars, a press report says 490 million euros, others say undisclosed
+  label: claimed, conflicting, unverified
+  source: s-03
+- fact: Headcount estimates 171, 237 and 251 to 500 across databases; the 2022 release said over 100
+  label: claimed, conflicting
+  source: s-03
+- fact: Named Leader in Gartner Magic Quadrant for Customer Success Management Platforms 2024, 2025 and 2026 (report dated 2026-10-19, third year)
+  label: claimed (trade press, home page)
+  source: s-02, s-05
+- fact: "Named customers on site and press: Intelerad, Firstup, Fluxx, DrFirst, Wiz, Nasdaq, Dropbox, Virgin, Nutanix, Otter.ai, S&P Global; customer count not given"
+  label: claimed
+  source: s-02, s-04, s-05
+- fact: Public board lists 42 open jobs on 2026-11-19, mostly sales, deployment and growth, in London, Los Angeles, Boston, New York, Stockholm, Amsterdam, Atlanta, Indianapolis, Toronto. All on site. Nine published 2026-11-05 or 2026-11-06 (account executives, deployment managers)
+  label: observed
+  source: s-01
+leadership:
+- fact: Trade press quotes CEO and co-founder Kaveh Rostampor; a search excerpt of a Planhat editorial names Daniel Sternegard as CEO. Conflict not resolved.
+  label: claimed, conflicting
+  source: s-04, s-06

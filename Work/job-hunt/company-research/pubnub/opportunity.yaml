@@ -1,0 +1,22 @@
+company: PubNub
+role_title: Senior GTM Engineer
+link: https://www.pubnub.com/company/careers?gh_jid=8349130
+found_date: '2026-11-04'
+source: 'The Shortlist and gtmjobs.xyz (curator record); confirmed on the Greenhouse board API 2026-11-14 (first published 2026-11-04, updated 2026-11-09)'
+location_and_remote: 'Poland, remote. Employment is B2B contract (self employed invoicing), full time. India is not mentioned; eligibility unknown. Remote is not an automatic rejection and location is not a reason to reject (decision 207).'
+title_check: 'pass: GTM Engineer is a main title (decision 210); judged by responsibilities, the role is a real GTM engineering build role'
+pay: 'PLN 12,000 to 22,000 net plus VAT per month on B2B (posting). Yearly equivalent and conversion to dollars not checked.'
+reports_to: not stated
+fit_notes:
+- 'Responsibilities match the target: AI agents, workflow automations, lead enrichment, account research, CRM and marketing automation integrations, measuring adoption (observed)'
+- 'Stack asked: JavaScript or TypeScript, React or Next.js, LLM APIs, prototype to production; nice to have Claude Code or Cursor, agent skills, Salesforce (observed)'
+- 'Asks strong professional software engineering experience and a senior level; Rahul reports mostly assisted coding (gap, not a rejection)'
+- 'Sits in the Growth department; sister roles hire for the new Blocks.ai agent network'
+red_flags:
+- 'B2B contract in Poland: work authorization, invoicing as a contractor from India and any country restriction unknown'
+- 'Senior title with no years stated: bar unclear'
+- 'Careers page showed no openings to a text reader, board API shows open: confirm in a browser before applying'
+- 'Pay band is wide (nearly double between bottom and top)'
+verdict: needs clarification
+verdict_reason: 'In scope and the closest match to the work Rahul wants, open on the evidence, pay shown. Open questions are India eligibility for a Poland B2B contract and the senior engineering bar. Research case only; applications stay deferred (decision 221).'
+tracker_row: pubnub

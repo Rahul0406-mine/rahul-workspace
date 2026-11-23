@@ -1,0 +1,3 @@
+files:
+- posting-record.json: full saved posting record for the role, copied from Work/job-hunt/job-postings/current-postings.jsonl on 2026-11-19
+note: Web pages were read through the fetch tool, which returns a summary by a small model, not raw page text. No raw page copies were saved. Treat each page label as "read by summary".

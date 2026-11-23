@@ -1,0 +1,120 @@
+checked: '2026-11-14'
+ranking_rule: size plus impact, each 1 to 5; ties to higher impact, then higher size, then order found. Difficulty and Rahul experience are not inputs (decision 237). Evidence label never moves the rank. Missing public information is a research gap, not a company failure.
+problems:
+- id: p1
+  title: A new category of agent products may blur the line between BLP and the enterprise resource planning vendors' own agents, so the buying story may need to move beyond invoice automation
+  lens: category beliefs, competitors and substitutes
+  size: 5
+  size_reason: touches the whole revenue path and every region the company is entering
+  impact: 4
+  impact_reason: if buyers see the product as one more invoice tool the sales cycle and price are exposed; if the System of Action story holds it supports the expansion plan
+  rank: 1
+  evidence: inferred
+  evidence_note: BLP itself says it replaces optical character recognition, robotic process automation and scripts (blp-c03); Forrester lists 15 invoice vendors without BLP (blp-c11). No source shows buyers confusing the two.
+  disproving_test: win and loss reasons from the customer relationship system, or buyer interviews
+  outside_gtm_engineer_scope: partly; this is a company strategy problem, a GTM Engineer can only supply the evidence (win and loss data)
+- id: p2
+  title: Enterprise deals may stall or slip without early warning in a revenue stack that is being rebuilt while the team doubles
+  lens: stated by the company, measurement blind spots
+  size: 5
+  size_reason: enterprise pipeline is the core revenue path and the posting names it
+  impact: 4
+  impact_reason: slippage visibility moves forecast accuracy and reaction time on the largest deals
+  rank: 2
+  evidence: claimed
+  evidence_note: the posting asks the hire to "see where time goes and where deals stall" and to report "which deals are slipping" (blp-c16). That proves requested work; the current slippage rate is not public.
+  disproving_test: pipeline stage history from HubSpot showing stable stage durations
+- id: p3
+  title: New sales development representatives and account executives in Germany, the United Kingdom and the United States may not be productive from week 1 if the stack is undocumented
+  lens: hiring signals, operational fragility
+  size: 4
+  size_reason: the board shows at least 12 sales and marketing roles in three regions (blp-c10)
+  impact: 4
+  impact_reason: ramp time per new representative multiplied by a headcount that the founder says doubles (blp-c06)
+  rank: 3
+  evidence: claimed
+  evidence_note: the posting states the goal of week 1 productivity; current ramp time unknown
+  disproving_test: ramp time of representatives hired in 2026 against a 90 day target
+- id: p4
+  title: Account and contact records may be duplicated or badly matched across parent companies and subsidiaries, which matters for enterprise customers with many group entities
+  lens: stated by the company, measurement blind spots
+  size: 4
+  size_reason: affects all accounts, but the harm is concentrated on enterprise group accounts
+  impact: 3
+  impact_reason: clean hierarchies improve coverage and reporting; the effect is on efficiency more than on win rate
+  rank: 4
+  evidence: claimed
+  evidence_note: the posting asks for "dedup, matching, account hierarchies" and data quality ownership end to end (opportunity.yaml). Duplicate rate unknown.
+  disproving_test: duplicate and orphan rates in HubSpot
+- id: p5
+  title: Coverage of the United Kingdom and United States markets may be thin because the first enterprise customers and the founding network are in Switzerland and the German speaking region
+  lens: segment mismatch, history
+  size: 4
+  size_reason: the stated ambition is a strong foothold in the United States (Tim Beck, blp-c06 source) and sales development representatives were posted in Boston and London
+  impact: 3
+  impact_reason: measures how fast new regions can build pipeline
+  rank: 5
+  evidence: inferred
+  evidence_note: hiring in Boston and London proves intent; coverage gaps are not public (the posting itself says "where coverage is thin" as a task)
+  disproving_test: account coverage by region against the target account list
+- id: p6
+  title: Public proof may be harder to find than the company's scale suggests (customer count differs between sources, no own case study or blog found)
+  lens: trust and proof
+  size: 3
+  size_reason: affects the evaluation stage and new market entry where the Swiss brand is unknown
+  impact: 3
+  impact_reason: clear proof shortens trust building for buyers who have not heard of the company
+  rank: 6
+  evidence: observed (the count conflict and four missing page paths); the effect on buyers is unknown
+  evidence_note: blp-conflict-customers and blp-c14; the paths may exist elsewhere
+  disproving_test: a full crawl of the sitemap and the company page on LinkedIn
+- id: p7
+  title: Engineering technical debt and downward feedback reported by one employee may slow the platform work that sales promises
+  lens: operational fragility
+  size: 2
+  size_reason: one review of engineering
+  impact: 3
+  impact_reason: could delay integrations needed for the 30 plus enterprise resource planning connections
+  rank: 7
+  evidence: claimed (one anonymous review, snippet only)
+  evidence_note: blp-c13; unrelated to the GTM Engineer scope
+  disproving_test: delivery times for new integrations from customers
+- id: p8
+  title: Pricing may be hard to anchor in new markets because the public pricing is not found and the earlier model was paid per processed document
+  lens: pricing and packaging
+  size: 3
+  size_reason: affects the quote stage everywhere
+  impact: 2
+  impact_reason: affects deal speed rather than whether deals close
+  rank: 8
+  evidence: unknown
+  evidence_note: pricing page not found (blp-c14); 2022 model from Bilanz (blp-c08)
+  disproving_test: the current price list and quote template
+lens_walk_nothing_found: [channel and partner dependence (partners copebit and one resource appear in snippets only, not assessed), legal and data provenance (not researched; European invoice and personal data rules would apply, no source read), missing growth loop (no evidence either way)]
+builds:
+  selected: [p2, p4]
+  departure_from_rank: the first proposal is the data quality and account signal work behind p4 and p5 combined, ahead of p1 and p2, because p1 is a strategy problem a GTM Engineer cannot solve and p2 needs real pipeline data that Rahul does not have. This departure is stated in the master document.
+  proposal_1:
+    name: Enterprise resource planning footprint signal list for German speaking mid market and enterprise accounts
+    problem_link: p5 and p4
+    what_it_is: A public data pipeline that builds a target account list from public signals that BLP specifically sells against, meaning a company running SAP or another of the 30 plus supported systems (from public job advertisements, partner and consultancy references, and annual report mentions), plus accounts payable or shared service headcount signals; deduplicated to parent company level using public registers (Swiss and German commercial registers); scored; delivered as a Clay table and a HubSpot import file.
+    current_workflow: unknown. The posting names Clay, ZoomInfo and HubSpot, so a list building process exists; its method is not public.
+    inputs_and_access:
+      real_company_data: none; would need the HubSpot account list and closed won history to test
+      public_proxies: public job boards, commercial registers, company pages, the board of BLP itself
+      synthetic: only for testing the deduplication rules; labelled synthetic
+    what_is_hard: parent and subsidiary resolution across Swiss and German registers and name variants; telling a company that runs SAP from one that only mentions it; no ground truth on which accounts BLP wins.
+    outputs: a ranked account table with a reason column naming the public evidence, a duplicate group file, and a method note.
+    why_over_doing_nothing: not established; ZoomInfo and Clay may already provide technology data. The test would be whether the list finds accounts they miss.
+    decision_rule: score by count and recency of enterprise resource planning signals and by group size; thresholds set later from closed won accounts if access is given.
+    failure_modes: false positives from job advertisements that mention SAP loosely; stale data; wrong parent.
+    success_measure: unknown baseline. Measured on real data by reply and meeting rate of the list against the existing list.
+    stop_condition: if BLP's existing data vendors already return the same accounts with the same signals, stop.
+    tests:
+      commercial: needs real data; a public run cannot show lift
+      policy: compare the scoring against a plain employee count filter on a public sample
+      technical: replay identical on the same input, deduplication group stable
+    learning_needed: Clay tables and enrichment, HubSpot import and association rules, commercial register access, job board scraping within terms, entity resolution.
+    specificity_test: the signal (supported enterprise resource planning systems, DACH registers) is specific to BLP; another invoice vendor with different integrations would use a different signal set. Passes in the signal, shared in the tooling.
+  proposal_2_not_started: a stage duration and slippage monitor for p2; cannot start without pipeline history. Listed as conditional.
+no_build_justified_yet_for: [p1, p3, p6, p7, p8]

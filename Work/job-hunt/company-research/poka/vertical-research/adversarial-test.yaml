@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Top three ranked problems; round one strongest case against, round two a different route. Public evidence is thin; company data is private.'
+tests:
+- problem: 1. The new industrial AI products (AI Studio, MCP server, agents) may not yet have a repeatable way to be sold to operations buyers
+  round1: 'Against: Poka has 3,000+ sites, named early access customers (Mars, Nestle) and an experienced enterprise sales motion; the launch may already be well supported.'
+  round2: 'Route: posting. A first-ever GTM engineer is being hired to make AI central to go to market, which suggests the function does not exist yet; but a hire proves a request, not a failure. Nothing public shows launch conversion.'
+  result: survives as a conditional risk; inferred
+- problem: 2. Bought sales and marketing tools may be underused and not joined into one picture
+  round1: 'Against: the posting says the stack is one most companies would envy; many companies have a revenue operations team doing this already.'
+  round2: 'Route: posting. Duties include drive adoption and close the gap between bought and used, plus handing builds to Sales Enablement and RevOps, so a team exists but adoption is a named gap. Wording is a posting claim.'
+  result: survives, narrowed; inferred
+- problem: 3. AI-native rivals and the parent company bundle may compress Poka in the connected worker category
+  round1: 'Against: Poka has the most G2 reviews and is named best alternative by a rival page; IFS backing adds distribution.'
+  round2: 'Route: competitors. Rivals Augmentir and Tulip market AI-first; IFS ownership may change partner relations such as AVEVA (inferred from one source). No loss data.'
+  result: survives weakly; inferred, may be only a normal market condition

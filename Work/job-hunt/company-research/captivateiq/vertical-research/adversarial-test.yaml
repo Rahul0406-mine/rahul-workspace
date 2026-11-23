@@ -1,0 +1,35 @@
+checked: 2026-11-13
+note: Rank 3 rerun with full page reads (page-reads.yaml adversarial_rank_3). Documentation
+  still unread.
+tests:
+- problem: Rank 1 crowded and commoditising
+  round_one: Leader on G2 (about 3,500 reviews at 4.7), Gartner and Forrester leader;
+    rivals smaller (cv-26, cv-30)
+  round_two: Reddit snippets and a consultancy still treat it as the default buy and
+    say leaving costs more than it returns (cv-25, cv-23)
+  result: 'Survives narrowed: mid-market and simple-plan buyers may go to faster rivals;
+    at the complex end it is the default. Label inferred'
+- problem: Rank 2 implementation longer than weeks
+  round_one: Company stories say one month; long projects come from complex plans
+    and bad data (cv-30, cv-20)
+  round_two: Consultancy, Software Advice and G2 averages say months (cv-23, cv-20,
+    cv-06)
+  result: 'Survives narrowed: months for complex plans, weeks for simple. Observed
+    conflict'
+- problem: Rank 3 compensation agents may not reduce errors and key-person risk
+  round_one: Company describes confirmation before changes and general availability
+    for Comp Builder and Rev Planning (cv-36, cv-44). Earlier May and June beta descriptions
+    are history.
+  round_two: No independent outcome evidence found. Category payout-error survey is
+    not an agent error rate. An interested rival statement that agents only interpret
+    cannot override the October execution features.
+  result: Conditional efficacy hypothesis remains untested. Existing explanation,
+    debugging and confirmation controls weaken an absence-of-controls thesis; product
+    accuracy needs formula and planning tests, not sales-copy evaluation.
+- problem: Rank 4 rivals publish alternatives pages; narrative contested
+  round_one: Rival pages are interested and share one origin; G2 favours the company
+    (cv-11, cv-26)
+  round_two: Rivals quote real dated G2 reviews (cv-22); an independent consultancy
+    also ranks alternatives (cv-23)
+  result: 'Survives narrowed: narrative is contested, not owned. Label observed pages,
+    inferred effect'

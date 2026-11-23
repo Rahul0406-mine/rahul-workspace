@@ -1,0 +1,7 @@
+note: "Fetched on 2026-11-19 with WebFetch. WebFetch returns a model summary of each page, not raw HTML, so these files hold the fetched answers, not verbatim page text. Pages that rendered by script were not read in full."
+files:
+  - "greenhouse-posting.md: the employer posting on Greenhouse"
+  - "greenhouse-board.md: the list of open jobs"
+  - "homepage-and-resources.md: venn.city homepage and resources index"
+  - "funding-and-acquisition.md: Commercial Observer and search results on Zuma and funding"
+  - "board-aggregator.md: gtm-engineer-jobs.com page"

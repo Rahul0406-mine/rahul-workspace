@@ -1,3 +1,0 @@
-﻿Job radar title filter today: a regex in radar.py keeps a job when the title matches GTM-related words.
-Measured on 2026-10-11 on 14 real titles: the regex judged 7 of 14 right (it keeps every GTM title, including GTM Manager and GTM Strategist). Jev judged 13 of 14 right (it keeps GTM Engineer only). Jev cost 0.0003 dollars for the 14.
-Rahul wants GTM Engineer roles only, no adjacent titles.

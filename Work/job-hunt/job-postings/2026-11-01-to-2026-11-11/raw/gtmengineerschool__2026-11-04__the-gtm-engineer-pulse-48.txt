@@ -1,0 +1,128 @@
+TITLE: The GTM Engineer Pulse | #48
+DATE: 2026-11-04
+URL: https://gtmengineerschool.substack.com/p/the-gtm-engineer-pulse-48
+AUDIENCE: everyone
+
+
+ [https://substackcdn.com/image/fetch/$s_!wOQ_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F152cc28f-8ae2-44df-a73a-c72aa53273e1_1260x1260.png] 
+In memory: Adam Robinson
+Adam Robinson, the founder of RB2B, Retention.com and MoltSets, died on 1 November. The jet carrying him, his wife Helen Sharp and their children Emma and Charlie crashed in Palm Beach County, Florida.  [https://cbsaustin.com/news/local/austin-tech-entrepreneur-and-family-among-victims-on-deadly-flight] Nine people were aboard and none survived
+. The NTSB is investigating and has not named a cause.
+He left a credit-trading career at Lehman Brothers and Barclays for startups, bootstrapped Retention.com and RB2B, and spent the last few years explaining how to more than 160,000 LinkedIn followers. On the day he died he  [https://www.foxnews.com/us/austin-tech-founder-killed-wife-children-florida-jet-crash-reached-10m-business-milestone] posted that RB2B had reached $10 million in ARR
+ with one full-time employee.
+Jesse Ouellette, founder of LeadMagic, in his  [https://www.linkedin.com/feed/update/urn:li:activity:7523119564876865536/] LinkedIn tribute
+:
+“He could disagree with you about almost anything, and somehow you’d walk away liking him even more.”
+Neeraj Kumar,  [https://www.linkedin.com/feed/update/urn:li:activity:7523275289423044608/] on LinkedIn
+:
+“Adam shared the numbers, the mistakes and the pivots while he was still in the middle of them.”
+Larry Kim, CEO of Customers.ai, who competed with him,  [https://www.businessinsider.com/adam-robinson-florida-learjet-crash-tech-community-2026-11] told Business Insider
+:
+“Competing with him was a privilege.”
+Our thoughts are with Helen’s and Adam’s families, and with the teams at Retention.com, RB2B and MoltSets.
+Kim Cram had budget for another rep. She put it into accelerators for the team she already had, and for three months running everyone hit at least 1.5x quota. Ray Green’s version is cheaper still: before you hire an SDR to get more leads, ask who calls the form fills within minutes. Often the answer is nobody.
+Most of this issue asks the same question of different things. A Belkins survey finds 52% of B2B teams don’t calculate pipeline coverage, a RevOps benchmark finds 47% can’t change a pricing rule without IT, and Salesforce says it will meter the calls registered agents make at a price it hasn’t published. Before you add capacity, find out what the capacity you have is doing.
+Overheard in Cohort 5
+In the last two weeks the cohort has had a Week 5 lecture on Claude Code and company brains, a masterclass on LinkedIn ads signal loops, capstone coaching and a live help session. Here is one line from four of the people teaching.
+ [https://pr.linkedin.com/in/jorge-b-macias] Jorge B. Macías
+ of The GTM Engineering Company, on spending on signals (23 October capstone coaching):
+“You want that list of accounts to be as narrow and as short as possible, and then you can go and check signals against that.”
+ [https://www.linkedin.com/in/jwaxman] Jared Waxman
+, on delegating to an agent (27 October lecture):
+“It’s always worthwhile to ask yourself: Can the agent do this? Probably. I may just not know how to ask it to do it yet.”
+ [https://linkedin.com/in/bgdn] Bogdan Liutic
+ of CR8, on where buying signals live ( [https://www.youtube.com/watch?v=PxADz-zag5g] 29 October masterclass
+):
+“The best signals aren’t on LinkedIn. Build the list outside, then match it in.”
+ [https://www.linkedin.com/in/sabrina-carver-28928624b] Sabrina Carver
+ of demandDrive, on sizing the market (2 November live help):
+“You need to take your TAM and you need to give yourself a reality check.”
+Recent news
+ [https://help.salesforce.com/s/articleView?id=005360285&type=1] Salesforce will meter every call a registered agent makes
+, and the price is still blank.
+ Each successful call, over MCP or direct API, will use Flex Credits. Registration and billing are targeted for November, but the multiplier is listed as TBA, nothing is metered yet, and Salesforce promises 30 days’ notice. Sandboxes aren’t metered and traditional integrations keep today’s pricing. Count your agents’ production calls now, because that is the volume you will be billed on.
+Only 30% of B2B teams  [https://belkins.io/blog/sales-pipeline-statistics] track all 12 core pipeline metrics
+, and half skip coverage.
+ Belkins surveyed 164 B2B professionals from 31 July to 6 October. Ten percent track none of the 12, 52% don’t calculate pipeline coverage, and 38% of teams that measure forecast accuracy usually miss by more than 25%. Belkins sells outbound, its sample includes its clients, and it says the sample isn’t representative.
+Nearly half of RevOps teams  [https://dealhub.io/resource-center/reports/revops-ai-authority-benchmark/] cannot change a pricing rule without IT
+, whatever AI they run.
+ RevOps Co-op and DealHub surveyed 102 practitioners from 18 August to 10 September. Forty-seven percent can’t fully change quoting or pricing rules without IT, including 22 of the 50 who run AI in production, and 75% won’t let agents negotiate for them within 12 months. DealHub sells quoting software, 73% of respondents are on Salesforce, and the report calls its results descriptive.
+ [https://support.google.com/mail/answer/17101213] Gmail ends third-party Send as in January
+, so anything sent through it needs a new route.
+ From January 2027 Gmail on the web and mobile can’t send as third-party addresses such as Yahoo or Outlook, and Gmailify and POP fetching on the web also end. Workspace Send as and Gmail-to-Gmail aliases are unaffected, and IMAP and POP clients and the Gmail API keep working. Google may restrict new setups before January. The page says nothing about cold email, so check which of your own setups depend on it.
+Favorite MCP of the week
+ [https://docs.cognism.com/docs/mcp-server] Cognism MCP
+: 15 tools, and 13 of them are free. Cognism’s changelog has the server going fully live in September for Standard and Pro customers. Only 
+company_search
+ and 
+people_search
+ cost anything, at one search token per record returned, plus a credit for each contact revealed. The rest are free counts, lookups for exact filter names (the docs warn that filters need “United Kingdom”, not “UK”) and your account’s settings, including do-not-call masking. So an agent can size an audience for nothing before it spends a token. You sign in with OAuth 2.0 as yourself and the assistant can only do what you can do in Cognism, and Cognism’s launch posts call the server read-only. The docs also tell you to keep confirm-before-reveal on, because an assistant acting on instructions hidden in a page it reads could spend your credits. If you build your own MCP over metered data, copy the free count tool. All of this is from Cognism’s docs, changelog and launch posts.
+LinkedIn hot takes
+ [https://www.linkedin.com/feed/update/urn:li:activity:7521590739898744833/] “Lots of GTM tech vendors won’t survive.”
+Adam Schoenfeld, founder of AdamGTM.com, sees two ways out of the death zone: sell agents, or sell infrastructure and tools for agents. For buyers it is a new build-versus-buy. Buy the vendor’s agent, or own the agent and buy the context and plumbing, which he says usually means API-, CLI- or MCP-first tools that are self-serve and usage-priced, like Apify, Exa, Resend, OpenRouter and Supabase. A commenter, Alex Bauer, replies that the labs’ generic harnesses will eat the vendor side of the split. Schoenfeld says the framework is still subjective and he is working on a scoring system.  [https://www.linkedin.com/feed/update/urn:li:activity:7521590739898744833/] Read the thread →
+ [https://www.linkedin.com/feed/update/urn:li:activity:7523340491036246016/] “Claude Code went from 13% of posts (May to Jul) to 24% (Aug to Oct)”
+Marielle Camba of Growth Engine X counted what the 420 posts in her free GitHub feed of GTM engineer jobs ask for, posted 21 May to 26 October. Clay is named in 245 of them (58%), HubSpot in 46% and Salesforce in 44%, rising to 74% at companies over 200 people. In 60% of posts “AI” means building with it, 44% require a coding language with SQL leading at 41%, and 65% of the jobs are at companies of 200 people or fewer. Typical US base pay is $130K to $180K. It is one feed’s sample.  [https://www.linkedin.com/feed/update/urn:li:activity:7523340491036246016/] Read the thread →
+ [https://www.linkedin.com/feed/update/urn:li:activity:7521242200916283392/] “The spreadsheet said hire another rep. I paid my team MORE instead.”
+Kim Cram, a CRO turned GTM recruiter, took the budget for a new hire and put accelerators on 1.5x and 2x of quota, for individuals and for the team. Everyone hit at least 1.5x and the team goal three months running, then quota went up and nobody fought it. She says a team in the same industry selling to the same ICP, with quotas set too high, did 25% of what hers did. It is one anecdote with no pipeline or margin figures, and a commenter asks whether discounting stayed disciplined or next month’s deals were pulled forward.  [https://www.linkedin.com/feed/update/urn:li:activity:7521242200916283392/] Read the thread →
+ [https://www.linkedin.com/feed/update/urn:li:activity:7523369536423919616/] “That’s demand you already paid for, sitting right in front of you.”
+Ray Green, who sells managed outbound SDR teams, says to ask three things before you hire an SDR to “get more leads”: who calls form fills within minutes, who follows up on email clickers and site visits, and who works event attendees. He says the answer is often nobody, and cites running 65 SDRs himself. He gives no data, and his audience is managed-service providers, so translate the point to your own funnel.  [https://www.linkedin.com/feed/update/urn:li:activity:7523369536423919616/] Read the thread →
+GTME jobs
+ [https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Belmont/Go-to-Market-Engineer_R078561] Go-to-Market Engineer @ RingCentral
+ · 
+Star pick
+ | $175,000 to $230,000 if hired in Colorado or California, plus variable pay and equity | Belmont, CA or Denver, four days a week in the office The first-year targets are in the posting: lift the meeting-set rate from 1.48% to 2% or better and generate $10M in incremental pipeline, working across 55 XDRs. The stack it names is Pocus or Apollo, Clay, n8n and Claude Code, with MCP servers and Salesforce architecture on the must-have list. Applications close 30 November.
+ [https://gtm-engineer-jobs.com/jobs/ashby-a2f1c002-5615-4d9b-a992-693f5152ce31?utm_source=substack&utm_medium=newsletter&utm_campaign=pulse-48&utm_content=job] Growth Engineer @ Vantage
+ | $150,000 to $200,000 | USA, remote Vantage sells cloud cost management software. The role builds marketing and growth systems with LLM-powered automation, on Clay, HubSpot, Outreach, Salesforce, Python and SQL.
+ [https://gtm-engineer-jobs.com/jobs/ashby-6d096880-f331-4bb5-a647-5ec09099fd62?utm_source=substack&utm_medium=newsletter&utm_campaign=pulse-48&utm_content=job] GTM Engineer @ Kernel
+ | £70,000 to £90,000 | London, onsite Kernel is building a business registry for agents: a permanent ID for every company, plus the context an agent needs to act on it. The role owns the GTM infrastructure and revenue engine, with Clay and Salesforce in the stack.
+ [https://gtm-engineer-jobs.com/jobs/greenhouse-5266962007?utm_source=substack&utm_medium=newsletter&utm_campaign=pulse-48&utm_content=job] GTM Engineering, ShareGate @ Workleap
+ | $110,000 to $140,000, taken from the posting | Canada, remote Builds renewal and cross-sell agents for the ShareGate product line, with Claude, MCP, HubSpot, Outreach, Python, TypeScript, Zapier and n8n named in the stack.
+ [https://job-boards.greenhouse.io/poka/jobs/6242198004] GTM Engineer @ Poka
+ | comp not listed | Canada (East), hybrid Poka sells a connected worker platform to manufacturers, covering knowledge, skills, digital forms and issue tracking for frontline teams. The stack is Claude, Clay, HubSpot, Salesforce, Python, SQL, Zapier and n8n.
+ [https://gtm-engineer-jobs.com/jobs/lever-7953e8ff-75df-4766-ad65-fbb4968b4a4c?utm_source=substack&utm_medium=newsletter&utm_campaign=pulse-48&utm_content=job] Senior Manager, GTM Engineering @ Iru (formerly Kandji)
+ | comp not listed | Miami Iru rebranded from Kandji in October 2025 and sells an IT and security platform covering devices, identity and compliance. The leader seat builds quote-to-subscription systems for its GTM engine, with Apollo in the stack.
+Four of these six name Clay, three name Claude and two name MCP.
+Hiring? Come see what the cohort is building.
+ Cohort 5 students demo their capstone projects to invited recruiters and hiring managers on 17, 18 and 19 November. Here is a sample of the plans they locked in this week, with the company names left out:
+An SDR covering two large territories
+ is building a signal-based outbound engine for their own accounts, so they stop researching each one by hand.
+A talent acquisition manager moving into GTM engineering
+ is building a client pipeline whose first email already shows ready engineer profiles matched to the founder’s open role.
+Someone at an investment advisory firm
+ is building a partner finder that ranks strategic partners by market signals and explains why now.
+A first outbound channel for an AI sales-coaching startup
+ leads with a simulation the prospect can try, not a request for a meeting.
+Weekly cross-sell briefs for a compliance-software account team
+ are built from filings, regulator notices and hiring data on 50 public companies, each with a source to check.
+A scored target-market list for a fast-growing software company
+ tells a small enterprise sales team which 200 or so accounts to work first.
+ [https://tally.so/r/OQDXKM?utm_source=substack&utm_medium=newsletter&utm_campaign=pulse-48&utm_content=demo-day] Request a seat at Demo Day
+ if you hire, or know someone who does. The hiring managers behind the roles above are exactly who should be in the room.
+Top GTMEs to follow
+ [https://www.linkedin.com/in/chadblickenstaff] Chad Blickenstaff
+: co-founder and COO at Booked, working on GTM systems, data and AI. On 15 October he described Booky, an outreach system that finds local businesses through Google Maps, enriches them in Clay and drafts outreach with Claude, using Claude to read business websites where B2B data covers nobody. Follow him for what to do when the databases have never heard of your buyer.
+ [https://www.linkedin.com/in/jonmiller2] Jon Miller
+: founder and CEO of Phave and a co-founder of Marketo. On 27 October he argued that rules should decide what must be true, like consent, frequency caps and suppression, and reasoning should decide the close calls, with an account scoring 69 against a 70-point threshold as the example. Follow him for lifecycle and scoring design from someone who built the category. Phave is his product.
+ [https://www.linkedin.com/in/supriyaagrahari] Supriya Agrahari
+: senior GTM engineer at RevenueHoop. On 9 October she described having Claude Code build most of a Clay workflow through the Clay CLI, then listed her guardrails: a daily webhook cap, a credit gate before every paid step, a suppression check before any sequencer and a 100-company test before a live list. Follow her for what makes an agent safe to run.
+ [https://www.linkedin.com/in/uday-singh-kang] Uday Singh Kang
+ of Yada Media: on 26 October he described an outbound system built on Claude Code with 28 skills and a loop that opens a pull request against the playbooks when a winner emerges. The loop is read-only against Smartlead, needs 200 sends and 10 replies before it ranks anything, and calls a winner only at 90% probability. Follow him for why “no winner yet” is the right output of a learning loop.
+Recommended resources
+ [https://www.realgoodgtm.com/blog/first-gtm-hire] Your first GTM hire: engineer or SDR?
+ (Kshitij Maheshwari, Real Good GTM, 17 August): keep two lists for five working days, a build queue of repeated manual work and a reply queue of replies owed, and the one you can’t clear names the hire. If neither is full, the constraint is the offer. It puts a GTM engineer at a $127,500 median advertised and an SDR at about $80,000 on-target earnings. It is one author’s framework, not a survey.
+ [https://saleswise.beehiiv.com/p/state-of-sales-development-2026] The State of Sales Development 2026
+ (Dave Wilkins, 24 October, on a report from SDR Leaders): 574 SDR leaders. SDR attainment averages 82% against 76.5% for AEs, and average SDR tenure is 19.8 months against 20.9 months to promotion, so most leave at the promotion point. A dedicated enablement function goes with 4.6 more attainment points. memoryBlue sponsored the report and its CMO wrote the foreword, and the findings are associations.
+ [https://choice.marketing/research/email-open-rates-too-good-to-be-true/] When Email Open Rates Are Too Good to Be True
+ (Peter Jaffray, Choice OMG, 2 November): of 14,274 click events, 12,866 (90.1%) came from security-scanner ranges, and 83 addresses were unsubscribed without anyone asking. A quick check is to compare your Gmail click rate (0.27% here) with everyone else’s (7.74%). It is one sender’s own email, 169,502 sends to Canadian businesses from February to August 2026, and the author’s agency sells SEO and ads.
+ [https://github.com/kkrlstrm/ai-native-gtm-architecture] ai-native-gtm-architecture
+ (Kai Karlstrom, a Cohort 1 graduate, on GitHub): a ten-layer reference architecture for agent reliability, built on about 238,000 tool calls over 150 days. Two of its rules cut a failure class by 19.1 and 15.4 points against a control, and a third made failures 26.4 points worse and was rewritten. It is a README with no code, one team on one platform, and the figures can’t be checked because the data is private.
+ [https://www.everstage.com/revenue-execution-week-2026] Revenue Execution Week ’26
+ (Everstage, 17 to 19 November, 12pm ET, free and virtual): three sessions, with the Alexander Group on commissions and Go Nimbly on CPQ. Everstage sells comp software, and two of the three sessions come from vendor or consultancy speakers.
+ [https://www.operatorssaid.com/episodes/2-how-vercel-is-rethinking-go-to-market-with-ai-coo-jeanne-grosser] How Vercel is rethinking go-to-market with AI
+ (Operators Said, Jeanne DeWitt Grosser of Vercel with Joubin Mirzadegan of Kleiner Perkins, 5 October, over an hour): she says agents resolve 91% of Vercel’s support volume (at 57:48). The figure is self-reported and “resolved” isn’t defined.
+One last thing. Kim Cram skipped a hire, Ray Green asks who calls the form fills, and Salesforce plans to put a meter on every call a registered agent makes. All three ask the same thing before you add capacity: what is the capacity you have already doing?
+Cohort 6 of GTM Engineer School starts Monday 1 February, and  [https://gtm-engineer-school.com/?utm_source=substack&utm_medium=newsletter&utm_campaign=pulse-48&utm_content=signoff] enrollment closes 18 January
+.
+Who was your first outbound hire, and would you make the same call today? Hit reply and tell me.
+If this was useful, forward it to someone who is deciding their next hire.
+Jared

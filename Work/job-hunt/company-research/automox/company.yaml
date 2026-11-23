@@ -1,0 +1,29 @@
+company: Automox
+company_key: automox
+checked: '2026-11-19'
+identity:
+  domain: automox.com
+  vertical: "IT operations and cybersecurity software: cloud-native endpoint management (patching, configuration, security baselines for Windows, macOS and Linux), branded Autonomous Endpoint Management"
+  identity_check: "Home page read live 2026-11-19 through the fetch tool: hero says patch what is patchable, mitigate what is not, and govern Windows, macOS and Linux endpoints autonomously. The company page calls it the IT automation platform for modern organizations. The Greenhouse posting intro matches (cloud-native endpoint management, IT admins into IT heroes). Label observed."
+  hq: "Austin, Texas (May 2025 press release, observed). Posting says fully distributed company of remote employees."
+scale:
+- fact: "Headcount listed at 201 to 500 on directories; no primary figure found"
+  label: claimed, third party
+  source: s-05
+- fact: "Total funding about 152.6 million dollars, latest round Series C led by Insight Partners with 110 million dollars (older round); May 2025 insider led capital extension, amount not stated"
+  label: claimed, third party and press release
+  source: s-05, s-06
+- fact: "Customer count not stated on the home page; about 16 logos shown (NetApp, Instacart, Tenable, Canada Goose and others)"
+  label: observed
+  source: s-02
+- fact: "Open roles on the Greenhouse board on 2026-11-19: 2 (Go-To-Market Engineer and Software Engineer, Agent Team)"
+  label: observed
+  source: s-01
+leadership:
+- fact: "Justin Talerico became chief executive officer on 2025-05-15 after four years as chief marketing officer; earlier at A Cloud Guru and Linux Academy. Chief technology officer Jason Kikta authors the Composition Point white paper."
+  label: claimed, company press release and resources page
+  source: s-06, s-04
+ai_direction:
+- fact: "Hosted Model Context Protocol server 3.0 announced 2026-08-19; version 2.2 on 2026-07-07; vendor says 80 tools, 6 workflow prompts and 18 modules; open source repository under automoxcommunity"
+  label: claimed, company, little independent coverage
+  source: s-07

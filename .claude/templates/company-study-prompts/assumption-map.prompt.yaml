@@ -1,0 +1,45 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: assumption-map
+miro_pages: '68'
+source:
+  kind: adapted
+  notion_prompts:
+  - Assumption Mapping for ICP-Centric Go-to-Market Strategies
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- research_output
+- open_questions
+- customer_segments
+- customer_problems
+- frame_research_output
+research_prompt:
+  role: Research planner listing what the study assumes about [company] and what evidence exists for each assumption.
+  goal: Collect the assumptions the study so far makes about customers, problems, pricing, motion and competitors,
+    and what the research says for or against each.
+  inputs:
+  - company
+  - research_output
+  - open_questions
+  - customer_segments
+  - customer_problems
+  rules:
+  - 'One assumption per line in the form: we assume that [statement].'
+  - Take them from the study's own inferences and hypotheses, not from imagination.
+  - For each, list evidence for, evidence against, and what is untested.
+  output_format: 'A table: assumption, importance (high, medium, low, with reason), evidence for with claim ids,
+    evidence against with claim ids, untested.'
+analysis_prompt:
+  role: Analyst mapping assumptions by importance and evidence.
+  goal: Place each assumption on importance against evidence, mark the riskiest, and propose what to test first.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  rules:
+  - The riskiest assumptions are high importance with low evidence; mark them.
+  - Importance is a judgement labelled hypothesis with the reason.
+  - For each risky assumption name the test that could disprove it, using only public evidence.
+  output_format: A grid of importance against evidence with assumption ids; the riskiest marked; for each risky
+    one the disproving test.

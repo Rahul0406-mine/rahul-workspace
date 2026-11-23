@@ -1,0 +1,42 @@
+checked: '2026-11-14'
+sample: 'Blog index (54 posts visible, 15 newest titles read, no dates on the index), and six posts read in full: autonomic era (2026-05-03), everyone ships (2026-06-18), last mile cost (2026-06-10), AI outbound agent (2025-09-24), MCP (2025-08-14), Series A (2022-07-25). Homepage read. No video, X or LinkedIn feed was reached; no newsletter, podcast or event content read.'
+channels:
+- channel: Company blog
+  owner: company
+  grade: strong in output, mixed in proof
+  why: 'Thirteen months of product, thought leadership and engineering posts across 54 items. Posts argue a view (plan versus reality, autonomic versus agentic) and offer calculators. None of the six read carries customer results; three post targets as illustrative.'
+  confidence: medium
+- channel: Interactive tools (Gap Cost Calculator, Plan-Reality Gap Score)
+  owner: company
+  grade: promising, not tested
+  why: 'Lead capture aimed at operators with multi platform gig fleets; page names the tools but they were not opened, so the output and what happens to the data is unknown.'
+  confidence: low
+- channel: Engineering culture post (Carl)
+  owner: company
+  grade: strong for hiring and credibility
+  why: 'Specific numbers (1,300+ pull requests, a little over half merged, 97 percent human co-authored) and an admitted limit read as honest; it speaks to engineers and AI builders, which is the GTM Engineer audience.'
+  confidence: medium
+- channel: Analyst and award listings (Gartner representative vendor, G2 leader)
+  owner: third party
+  grade: used as proof
+  why: 'Gartner says representative vendors are not endorsed and the market is fragmented; G2 review counts are small (15 to 19).'
+  confidence: medium
+- channel: Events (Groceryshop, NRF, DELIVER, Manifest)
+  owner: company and third party
+  grade: seen by title only
+  why: 'Sponsor and exhibitor listings and an event page in search results; no content read.'
+  confidence: low
+- channel: Recruiting video page (testimonials.nash.ai)
+  owner: company
+  grade: unusual
+  why: 'The posting invites candidates to record a video with code JOIN-NASH and says each application notifies the team in Slack, framed as testing coverage on its latest Claude build. Page not opened.'
+  confidence: low
+what_works_in_their_content:
+- 'A clear thesis with a coined term (autonomic) repeated across posts'
+- 'Engineering transparency with numbers and limits'
+- 'Posts that explain buyer cost mechanics with cited statistics'
+gaps_in_their_content:
+- 'No customer outcome numbers in any post read'
+- 'No dates on the blog index'
+- 'Scale numbers on the homepage and in older posts disagree'
+content_for_rahul_to_study: 'The Carl post and the plan versus reality post as models of a technical story and a buyer story; useful for a GTM Engineer portfolio that shows an agent with measured limits.'

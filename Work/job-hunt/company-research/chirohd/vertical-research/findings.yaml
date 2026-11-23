@@ -1,0 +1,8 @@
+checked: '2026-11-19'
+findings:
+- {id: ch-f01, finding: 'The role is probably open, remote, United States, full time, no pay figure. Apply form not opened.', label: observed}
+- {id: ch-f02, finding: 'The company is a vertical software as a service business for chiropractors that is growing by acquisition (SKED, Spark, possibly ChiroBilling) after a 26 million dollar growth round and a chief executive change in February 2026. A fresh chief executive with an operations first stated goal plus a first GTM Engineer hire fits a company consolidating data after acquisitions.', label: inferred}
+- {id: ch-f03, finding: 'The posting is closer to a Revenue Operations engineer than a classic GTM Engineer: HubSpot custom objects, Stripe and Maxio billing models, warehouse and dbt, plus Claude skills for reps. It asks for 3 to 6+ years. This is the main fit risk for Rahul and is the stated gate, not hidden.', label: observed}
+- {id: ch-f04, finding: 'The posting says use cases are already proven and in daily use; the hire takes them to production grade. So the demonstration should be about hardening and monitoring, not inventing a first prototype.', label: claimed}
+- {id: ch-f05, finding: 'The customer base is small business chiropractors; the sales motion is outbound with account executives and business development reps, per the posting. Practice owners are dispersed and many offices are single doctor, which makes enrichment and routing quality central.', label: inferred}
+- {id: ch-f06, finding: 'Public data cannot show conversion, churn, sales cycle or pipeline. Any build on this company uses synthetic data.', label: observed limit}

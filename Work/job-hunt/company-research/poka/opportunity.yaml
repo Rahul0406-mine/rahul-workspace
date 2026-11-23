@@ -1,0 +1,22 @@
+company: Poka
+role_title: GTM Engineer
+link: https://job-boards.greenhouse.io/poka/jobs/6242198004
+found_date: '2026-11-03'
+source: GTM Engineer Pulse, The Shortlist, gtmjobs.xyz; confirmed open on the Greenhouse board and application page 2026-11-14 (board updated_at 2026-11-03)
+status_2026-11-14: open (apply button and full form present; job listed on board feed)
+location_and_remote: 'Listed Canada (East); Quebec City or Montreal. Employees within 40 km of Quebec City or 15 km of Montreal office work in office two days a week; everyone else 100 percent remote. Some benefits only for employees in Canada.'
+pay: not listed; form asks salary expectations
+title_check: 'pass: GTM Engineer is a main title (decision 210); posting says first GTM engineer, sets what good looks like'
+reports_to: not stated
+application_gates_observed:
+  - 'Required question: currently reside in the US or Canada?'
+  - 'Required question: authorized to work in the US or Canada without visa sponsorship, now or in the future?'
+  - 'Required: over 2 years of GTM Engineer or similar experience (posting body says 3+ years)'
+  - 'Required: salary expectations, level of English, work status, gender identity dropdown, resume, privacy consent; LinkedIn and cover letter optional'
+  - 'India eligibility: no source says India is welcome; the form screens for United States or Canada residence and no future sponsorship need. Treat as unknown leaning blocked; Rahul decides whether to ask for an exception. Location alone is not a rejection (decision 207).'
+fit_notes:
+  - 'Duties are close to the target: AI agents and workflows across the sales lifecycle, Salesforce, HubSpot, Gong, Clay, 6sense, Conversica, Claude Enterprise, reporting, experiments, vendor evaluation.'
+  - "Hard asks: 3+ years in GTM engineering, revenue operations or similar; strong Salesforce knowledge; production LLM agent experience. Rahul has no prior field experience, so these are real gaps; the posting also says \"If you don't tick every box but you've shipped AI that people use, we'd love to hear from you.\""
+  - 'French is an asset, not required. Bonus: manufacturing experience.'
+  - 'Proof that would matter: a shipped agent or workflow on Salesforce or HubSpot data with measured hours saved.'
+next_action: 'Rahul decides: (1) whether to ask about a residence exception before spending effort; (2) if pursued, draft only, built around one working agent demo. No outreach has been made.'

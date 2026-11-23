@@ -1,0 +1,35 @@
+checked: '2026-11-19'
+rule: Ranked by size and impact only (decision 237). Builds are hypothetical demonstrations on synthetic or
+  public data, not claims about Planhat internals. Not a recommendation to apply.
+items:
+- rank: 1
+  problem: Customers who keep Salesforce as system of record need Planhat to run beside it cleanly
+  build: Synthetic two-way sync demo between a mock Salesforce account object and a mock Planhat company record,
+    with deduplication and conflict rules
+  proves: integration craft in TypeScript with webhooks and rate limits
+  does_not_prove: anything about Planhat's real sync or customers
+  proposal_status: conditional proposal
+- rank: 2
+  problem: Turning usage, conversation and renewal signals into a routed work queue
+  build: Synthetic signal scoring and routing workflow (n8n or code) that ends in a renewal brief written by
+    an LLM with evals
+  proves: signals to triggers pattern with evaluation and logging
+  does_not_prove: real score accuracy
+  proposal_status: conditional proposal
+- rank: 3
+  problem: Showing Pi value before general availability
+  build: Public-documentation demo connecting Claude to a mock server shaped like Planhat's published MCP interface
+    to answer account questions
+  proves: understanding of MCP integration
+  does_not_prove: access to Planhat's product
+  proposal_status: conditional proposal
+- rank: 4
+  problem: Data quality feeding agents
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: Synthetic enrichment waterfall with duplicate detection and data quality report
+    proves: data hygiene method
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

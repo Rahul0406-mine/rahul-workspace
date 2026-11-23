@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+note: 'First pass self test. No independent review claimed.'
+tests:
+- {claim: 'The role is closed', counter: 'The mirror still lists it and BambooHR may expire a posting without filling it', verdict: 'hold: expired on the employer page is observed; whether filled is unknown. Ask, do not assume'}
+- {claim: 'Funding is old so the company is risky', counter: 'Revenue may fund it; services revenue and Gartner level customers suggest a real business; 2026 reports of BWI and Swisscom work', verdict: 'weaken: say funding is old, not that cash is short'}
+- {claim: 'Pay is below 60 thousand', counter: 'The figure is a mirror estimate, not Kubermatic', verdict: 'weaken: tag as unknown, estimate only'}
+- {claim: 'Role is marketing operations not GTM engineering', counter: 'Posting itself says builder role with application programming interfaces, scripts and large language models', verdict: 'hold with a caution: in scope by decision 210, judged by responsibilities'}
+- {claim: 'Problems 1 to 4 exist at Kubermatic', counter: 'None is observed from inside; all inferred from the posting and public pages', verdict: 'keep as hypotheses, labelled inferred, to confirm in a conversation'}

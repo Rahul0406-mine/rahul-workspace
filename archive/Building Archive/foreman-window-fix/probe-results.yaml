@@ -1,6 +1,0 @@
-﻿# probe-results.yaml: scratchpad probe 2026-10-20. A node script started each Python the way enqueue.mjs does (detached, stdio ignore, windowsHide);
-# the child Python asked Windows whether it had a console window and whether that window was visible.
-before_python_exe: "exe=E:\Workspace\repos\foreman\.venv\Scripts\python.exe console_window=460134 visible=True"
-after_pythonw_exe: "exe=E:\Workspace\repos\foreman\.venv\Scripts\pythonw.exe console_window=0 visible=False"
-result: python.exe opens a visible console window; pythonw.exe opens none
-not_tested: a live worker run (it would call Jev and write the trial log); worker.py has no print or console reads, and its node child already uses the no window flag

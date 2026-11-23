@@ -1,0 +1,37 @@
+checked: "2026-11-14"
+role: GTM Engineer
+posting_record:
+  company_key: didero
+  linkedin_url: https://www.linkedin.com/jobs/view/4484405775
+  first_seen: "2026-11-01"
+  location_in_record: "San Francisco, CA"
+  years_asked_in_record: "3"
+  years_asked_in_posting_text: "1 to 3 plus years in growth, GTM engineering, sales operations, business development or a related role (observed, Ashby posting text)"
+  record_pay: ""
+role_recheck:
+  result: "OPEN. The company's own applicant tracking board lists three separate GTM Engineer postings, all with isListed true on 2026-11-14: San Francisco (Hybrid), London (workplace type null), Toronto (Hybrid). The San Francisco posting matches the record location."
+  board: "https://jobs.ashbyhq.com/didero (the page itself returned 404 to a plain request; the public posting interface https://api.ashbyhq.com/posting-api/job-board/didero returned 200 with 22 listed jobs)"
+  san_francisco_posting: "https://jobs.ashbyhq.com/didero/e2a8abca-2153-4651-ab59-83f510aedf77"
+  apply_page: "https://jobs.ashbyhq.com/didero/e2a8abca-2153-4651-ab59-83f510aedf77/application (taken from the board data; the form was not opened)"
+  published_on_board: "2026-10-28"
+  evidence_type: observed
+  limits:
+    - "isListed true does not prove the posting accepts applications; the form was not opened."
+    - "didero.ai/careers loads an embedded Ashby widget; its static text shows no roles, so the script-loaded list was not read from the page itself."
+    - "LinkedIn page not read in this pass; the earlier record shows 74 applicants on its own date, the current count is unknown."
+workplace:
+  san_francisco: "Hybrid per board field; the board flag isRemote is true on the same posting. The two fields conflict in meaning; remote is unconfirmed."
+  record_text_read: "onsite (earlier extraction); board says Hybrid. Conflict kept, not resolved."
+pay: "No compensation field on the board posting; text says competitive compensation and equity. Pay unknown."
+india_remote_eligibility: unknown
+location_rule: "Location never rejects the role. London and Toronto postings of the same role also exist."
+other_open_roles_of_interest:
+  - "Demand Gen or Growth Marketer, Remote, published 2026-11-10"
+  - "Content Lead (Contract), Remote, published 2026-10-09"
+  - "Account Executive in San Francisco, Toronto and London"
+  - "Forward Deployed Engineer and AI Deployment Strategist in several cities"
+red_flags:
+  - "Three duplicated GTM Engineer postings: may be one hiring plan across offices or a hiring pool; unknown."
+  - "The posting says it is not a traditional business development role but also asks for hands-on outreach."
+  - "No pay stated."
+contact_rule: "Apply through the Ashby form only. No outreach to people was drafted or sent."

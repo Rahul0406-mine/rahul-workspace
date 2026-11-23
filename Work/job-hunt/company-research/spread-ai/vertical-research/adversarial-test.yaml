@@ -1,0 +1,35 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open now
+  attack: The page could be cached or the apply side closed
+  result: Page fetched live 2026-11-19 with apply links, and the careers page lists it. The apply form was not opened and no posting date is shown.
+  status: holds, caveat
+- conclusion: SPREAD is an engineering software company, not a different Spread
+  attack: Several companies share the name
+  result: Own site, posting address and product language all match; legal entity SPREAD GmbH in Berlin.
+  status: holds
+- conclusion: The company is well funded and growing
+  attack: Funding facts come from press and the company; leads conflict; the Handelsblatt headline says it raised less than it could
+  result: Series B size and date agree across sources. Valuation and revenue are unknown, so growth is not proven. The headline suggests deliberate restraint.
+  status: holds for funding, weak for growth
+- conclusion: The seat is a real, specified build role
+  attack: Postings can be aspirational wish lists, and the stack claims cannot be checked
+  result: The posting names the stack, feed, dashboard and work sample consistently, and the careers page lists the same role. The internal tools (Account News, dashboard) cannot be verified from outside.
+  status: holds, internal claims unverified
+- conclusion: Named customers are paying customers
+  attack: Logos on a home page may be pilots, partners or investors (Salesforce is listed among logos and investors)
+  result: The page does not say which logos are paying. Only the posting and one press item support Volkswagen, BMW, Mercedes and Rheinmetall.
+  status: weak
+- conclusion: Rahul could fit the role
+  attack: Required fluent German and sales development experience
+  result: Neither is shown in the evidence read here. This pass cannot support a fit claim either way. Eligibility from India is unknown.
+  status: unresolved, fit claim not made
+- conclusion: Gaps are ranked by size and impact
+  attack: The ranking could be bent by what is easy to build
+  result: Ranks use size and impact only; builds are chosen after ranking.
+  status: holds
+- conclusion: Content is thin
+  attack: Only the newsroom list and one blog post were read, social channels not reached
+  result: A thin newsroom does not prove thin content; the nav lists Blog, Papers, Videos and Events not opened.
+  status: weak

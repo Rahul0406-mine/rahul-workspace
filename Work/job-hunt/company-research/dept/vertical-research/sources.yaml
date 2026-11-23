@@ -1,0 +1,66 @@
+checked: "2026-11-14"
+sources:
+- id: dept-s01
+  url: "https://job-boards.greenhouse.io/dept/jobs/8356886"
+  read: "opened and read in full (apply page, form fields)"
+  type: "primary, employer posting"
+- id: dept-s02
+  url: "https://boards-api.greenhouse.io/v1/boards/dept/jobs/8356886 and /jobs?content=true"
+  read: "full JSON saved in raw/"
+  type: "primary, employer board"
+- id: dept-s03
+  url: "https://www.dept.global/"
+  read: "page text via fetch tool summary (deptagency.com redirects here)"
+  type: "company"
+- id: dept-s04
+  url: "https://www.dept.global/ai-transformation"
+  read: "page text via fetch tool summary; buyers and partners per offer not stated"
+  type: "company"
+- id: dept-s05
+  url: "https://www.decisionmarketing.co.uk/news/rise-of-agentic-web-demands-major-marketing-rethink"
+  read: "full article via fetch tool summary, dated 2 June 2026"
+  type: "trade press about a company report, interested only through the quoted DEPT speaker"
+- id: dept-s06
+  url: "https://www.thedrum.com/news/2024/03/26/ai-related-services-now-account-over-third-dept-s-revenue"
+  read: "page returned empty; headline and search summary only"
+  type: "trade press"
+- id: dept-s07
+  url: "https://lbbonline.com/news/the-carlyle-group-closes-investment-in-digital-agency-dept"
+  read: "search summary only"
+  type: "trade press"
+- id: dept-s08
+  url: "https://community.ionanalytics.com/dept-owner-carlyle-taps-morgan-stanley-and-jefferies-to-explore-2023-sale-sources"
+  read: "search summary only"
+  type: "trade press, sources based"
+- id: dept-s09
+  url: "https://www.glassdoor.co.uk/Reviews/DEPT-Reviews-E1534592.htm and review pages"
+  read: "inaccessible (403); search excerpts only"
+  type: "anonymous employee reviews, weak"
+- id: dept-s10
+  url: "https://www.dept.global/insights"
+  read: "page text had navigation only, no article list"
+  type: "company"
+- id: dept-s11
+  url: "https://www.theatdb.com/companies/dept"
+  read: "search summary only"
+  type: "third party database"
+- id: dept-s12
+  url: "GEO platform comparison pages (alexbirkett.com, seranking, peec.ai, scrunch.com, g2)"
+  read: "search summary only; mostly vendor written"
+  type: "interested vendors"
+- id: dept-s13
+  url: "skai.io, jasper.ai, growthmethod.com forward deployed articles"
+  read: "search summary only"
+  type: "vendors and a consultancy blog"
+queries:
+- "DEPT agency Carlyle owner headcount revenue 2025 Growth Invention: found ownership, 2023 revenue, one database headcount range"
+- "DEPT Future of the Customer Journey AI agents GEO: found company agentic web report coverage, no offer page detail"
+- "DEPT agency Glassdoor reviews employees layoffs 2026: found anonymous reviews mentioning layoff rounds"
+- "DEPT agency Carlyle sale OR layoffs OR acquisition 2026 news: nothing dated 2026, results 2020 to 2024"
+- "Profound Scrunch Peec AI GEO platforms: found software rivals, no agency rivals"
+- "forward deployed engineer agency marketing: found vendor and consultancy usage of the title"
+not_reached:
+- "LinkedIn and X posts of DEPT or the Future of the Customer Journey team"
+- "Glassdoor pages (403), Reddit, Trustpilot"
+- "Annual results, headcount source for 4,770, any 2026 news on layoffs or ownership"
+- "Agency rivals GEO offers (Media.Monks, Jellyfish, Brainlabs, Accenture Song) were not searched successfully"

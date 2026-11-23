@@ -1,0 +1,30 @@
+checked: "2026-11-19"
+findings:
+- id: ti-f01
+  finding: "Tutor Intelligence is a robotics as a service company for factories and warehouses, not an education business."
+  evidence: observed
+  source: "s-03, s-05"
+- id: ti-f02
+  finding: "The company just raised 75 million dollars (2026-11-02) and is hiring widely, with about 80 open roles and several sales roles, so the GTM builder is hired during a growth push with fresh capital."
+  evidence: "claimed by company and news, role list observed"
+  source: "s-05, s-06"
+- id: ti-f03
+  finding: "The role is the first dedicated GTM builder, with scope that matches GTM engineering in substance: CRM data models, sales agents, market mapping, linking robot data to sellers."
+  evidence: observed
+  source: s-01
+- id: ti-f04
+  finding: "Pay on the live page is 130,000 to 250,000 dollars, higher than the workspace record (blank). On-site only in Watertown."
+  evidence: observed
+  source: s-01
+- id: ti-f05
+  finding: "Buyers are industrial operators; sale is long cycle with deployment and trade shows (Pack Expo), so GTM data needs account research of factories and 3PL sites rather than software buyers."
+  evidence: inferred
+  source: "s-01, s-04"
+- id: ti-f06
+  finding: "The competitor field is well funded (Dexterity, Pickle, Mujin) and the lasting advantage claimed is the fleet data loop and hourly model; no independent proof of cost claims."
+  evidence: "claimed and inferred"
+  source: "s-06, s-09"
+- id: ti-f07
+  finding: "The application asks for a LinkedIn URL and a resume only; no portfolio field, so proof of work has to be reachable from the LinkedIn profile or resume."
+  evidence: observed
+  source: s-02

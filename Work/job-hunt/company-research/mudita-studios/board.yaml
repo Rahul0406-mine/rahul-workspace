@@ -1,0 +1,108 @@
+company: Mudita Studios
+review_label: "Old format study: not independently reviewed in the new format. Built from research.md and its corrections only."
+checked: 2026-11-11
+source_note: "Built from research.md, research-corrections.md, commercial-sequence.md and review-resolution.md in this folder. External pages were not reopened. Mudita stays a research case: no application, no build."
+frames:
+- id: strategy-one-pager
+  name: Strategy one pager
+  cards:
+  - {text: "Market: a venture studio that invents, validates, builds and launches software companies with its sister fund and corporate clients.", kind: claimed, ref: "research.md section 1"}
+  - {text: "Two levels: studio customers (funds, corporates, idea submitters) and each studio company's own customers. They need separate maps.", kind: inferred, ref: "research-corrections.md"}
+  - {text: "Product: four studio companies listed (CentSight, Predict.law, Sign AI, Zoe Diagnostics) plus free tools behind an account.", kind: claimed, ref: "research.md section 1"}
+  - {text: "Focus found: a question, not a solution. Which venture and which buyer matter is unknown; the full role text was not read.", kind: inferred, ref: "research-corrections.md selection"}
+- id: swot
+  name: SWOT
+  cards:
+  - {text: "Strength: sister fund closed $85 million toward a $125 million target in June 2025 (the fund, not the studio).", kind: claimed, ref: "research.md section 4"}
+  - {text: "Weakness: no go to market person at the studio found; two sites; the role is listed on neither.", kind: observed, ref: "research.md sections 1 and 5"}
+  - {text: "Opportunity: Demo Day for four studio companies planned 14 December 2026.", kind: claimed, ref: "research.md section 4"}
+  - {text: "Threat: High Alpha Studio and Atomic make the same go to market promises.", kind: claimed, ref: "research.md section 10.3"}
+- id: market-problem-map
+  name: Market and problem map
+  cards:
+  - {text: "Studio company founders x turning financial data into action (CentSight): company claim, one story.", kind: claimed, ref: "research.md section 10.1"}
+  - {text: "Law firms x confident case decisions (Predict.law): one line blurb only.", kind: unknown, ref: "research.md section 10.1"}
+  - {text: "Funds and corporate innovation teams x internal innovation: no customer story.", kind: unknown, ref: "research.md section 10.1"}
+  - {text: "Ratings stay unrated; a combined table cannot support one shared strategy.", kind: unknown, ref: "research-corrections.md"}
+- id: customer-profile
+  name: Customer profile
+  cards:
+  - {text: "CentSight user and buyer: small business owners and fractional finance leads. Stated benefit is clarity, not a verified outcome.", kind: claimed, ref: "research.md section 2"}
+  - {text: "Studio side: venture funds, corporate innovation teams, idea submitters paid with up to 5.0 percent of founder stock if built.", kind: claimed, ref: "research.md section 2"}
+- id: decision-making-unit
+  name: Decision making unit
+  cards:
+  - {text: "Initiator: studio operators and founders in residence.", kind: inferred, ref: "research.md section 10.2"}
+  - {text: "User: portfolio company founders and teams.", kind: claimed, ref: "research.md section 10.2"}
+  - {text: "Buyer for studio work: Mudita Venture Partners invested $1.5 million in CentSight.", kind: claimed, ref: "research.md section 10.2"}
+  - {text: "Decision maker for the role and gatekeeper: unknown. Chief Innovation Officer is a guess.", kind: unknown, ref: "research.md sections 5 and 10.2"}
+- id: customer-journey
+  name: Customer journey
+  flow: true
+  cards:
+  - {text: "Arrival: free tools, idea forms, event invitations. Link to qualified prospects unknown.", kind: observed, ref: "commercial-sequence.md studio sequence 1"}
+  - {text: "Experience: account unlocks tools and content. Use and usefulness unknown.", kind: observed, ref: "commercial-sequence.md studio sequence 2"}
+  - {text: "Engagement: services for funds, corporates and founders are company propositions. Path to engagement unknown.", kind: claimed, ref: "commercial-sequence.md studio sequence 3"}
+  - {text: "Approval and payment: who pays, price and terms unknown.", kind: unknown, ref: "commercial-sequence.md studio sequence 4"}
+  - {text: "Retention and expansion: unknown.", kind: unknown, ref: "commercial-sequence.md studio sequence 5"}
+- id: gtm-motions
+  name: Go to market motions
+  cards:
+  - {text: "Free tools behind an account wall: lead capture asset; usage and value unknown.", kind: observed, ref: "research-corrections.md table"}
+  - {text: "Demo Day and Entrepreneurs in Orbit: planned event and program offer; outcomes unknown.", kind: claimed, ref: "research-corrections.md table"}
+  - {text: "Portfolio acquisition across channels is requested in the posting excerpt; which venture and channel matter is unknown.", kind: claimed, ref: "research-corrections.md table"}
+- id: funnel-actions
+  name: Funnel actions
+  flow: true
+  cards:
+  - {text: "Acquisition: free tools, research series, idea and contact forms, press releases.", kind: observed, ref: "research.md section 10.4"}
+  - {text: "Activation: free account unlocks content. Activation rate unknown.", kind: observed, ref: "research.md section 10.4"}
+  - {text: "Retention: not found.", kind: unknown, ref: "research.md section 10.4"}
+  - {text: "Referral: not found. Founders' launch posts are possible assets.", kind: unknown, ref: "research.md section 10.4"}
+  - {text: "Revenue: studio economics unknown; the fund is the investor.", kind: unknown, ref: "research.md section 4"}
+- id: growth-loop
+  name: Growth loop
+  empty_reason: A growth loop is not established. A free tool account wall and launch press releases are assets, not shown to repeat.
+- id: competitor-table
+  name: Competitor table
+  cards:
+  - {text: "High Alpha Studio: promise 'From idea to exit, together'; lists go to market guidance with ideal customer profile.", kind: observed, ref: "research.md section 10.3"}
+  - {text: "Atomic: promise 'Come build the next great company'; lists marketing, people operations and accounting; press channel.", kind: observed, ref: "research.md section 10.3"}
+  - {text: "Mudita does not name a competitor on any page; these two are named by me from opened pages, so the table is an inference about the category.", kind: inferred, ref: "research.md section 10.3"}
+- id: competitor-positioning
+  name: Competitor positioning
+  cards:
+  - {text: "Message clarity for Mudita is medium: two sites, role listed on neither, studio and fund overlap.", kind: inferred, ref: "research.md section 10.3"}
+  - {text: "High Alpha lists go to market as an embedded service; Mudita lists the same words but names no go to market person.", kind: inferred, ref: "research.md section 10.3"}
+  - {text: "Buyer derived axes are not yet chosen or plotted.", kind: proposed, ref: "frame rule: axes come from buyer evidence"}
+- id: pricing-and-value-metric
+  name: Pricing and value metric
+  empty_reason: Prices are not published by Mudita, High Alpha or Atomic. The only terms seen are up to 5.0 percent of founder stock for submitted ideas that get built.
+- id: value-proposition
+  name: Value proposition
+  cards:
+  - {text: "Job: have first paying customers within weeks of a validated idea, so the company reaches Demo Day with real numbers.", kind: inferred, ref: "research.md section 10.1"}
+  - {text: "Pain reliever: studio product, engineering, finance and go to market support (CentSight release).", kind: claimed, ref: "research.md section 4"}
+  - {text: "Gain: 'CFO grade clarity' is the company's stated benefit, not a verified outcome.", kind: claimed, ref: "research.md section 2"}
+- id: problem-space
+  name: Problem space
+  cards:
+  - {text: "A named venture needs acquisition experiments: best fit to the posting wording, still broad.", kind: inferred, ref: "research-corrections.md problem table"}
+  - {text: "A venture must turn waitlist and interview interest into paid validation: plausible only for one named venture; a waitlist is not payment.", kind: inferred, ref: "research-corrections.md problem table"}
+  - {text: "Shared scoring and routing across ventures: weakest support, deferred.", kind: inferred, ref: "research-corrections.md problem table"}
+- id: sticky-stack
+  empty_reason: No evidence read on switching cost or lock in. Tools named on the site (OpenAI, Vercel, ClickUp, Mixpanel) describe the website, not a go to market stack.
+  name: Sticky stack
+- id: assumption-map
+  name: Assumption map
+  cards:
+  - {text: "High risk, unknown: the role is systems and automation work, not mainly ads and content.", kind: unknown, ref: "research.md section 10.5"}
+  - {text: "High risk, unknown: studio companies each run their own tools; a shared routing does not exist today.", kind: unknown, ref: "research.md section 10.5"}
+  - {text: "High risk, unknown: the role is remote (LinkedIn says New York, a newsletter says Remote).", kind: unknown, ref: "research.md sections 8 and 10.5"}
+  - {text: "Medium risk, unknown: the role is still open. Low risk, unknown: new hire, not a replacement after the chief executive change.", kind: unknown, ref: "research.md section 10.5"}
+- id: validation-and-first-test
+  name: Validation and first test
+  cards:
+  - {text: "Next research task: get the complete role text from a permitted public source, then pick one venture and inspect its buyer, offer, route and evidence of paid demand.", kind: proposed, ref: "research-corrections.md"}
+  - {text: "A synthetic waitlist ranking was proposed earlier; it would only prove its own programmed order and is withdrawn as the default.", kind: proposed, ref: "research-corrections.md selection"}
+  - {text: "Commercial need test: separate interest, willingness to pay claims and actual payments. None reviewed.", kind: unknown, ref: "research-corrections.md"}

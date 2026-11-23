@@ -1,0 +1,23 @@
+company: "GTM Base"
+company_key: gtmbase
+checked: "2026-11-19"
+identity:
+  what_it_is: "An AI-first RevOps and GTM engineering agency (services business, not a software product) that builds Clay based data enrichment, lead scoring, routing, CRM architecture and AI agent workflows for B2B clients."
+  vertical: "Revenue operations and go-to-market engineering services, sold to B2B companies (SaaS, e-commerce, real estate and construction named)"
+  website: "gtmbase.io"
+  join_company_slug: gtmbaseio
+  linkedin: "linkedin.com/company/gtmbase"
+  founder: "Taimoor Tariq (claimed 12 years in RevOps; also the posting contact)"
+  hq: "Berlin, Germany (claimed, Clay directory and Built In; Remote Rocketship says worldwide)"
+  founded: "2024 (claimed, Remote Rocketship)"
+  size: "1 to 10 employees (claimed, JOIN page and Remote Rocketship)"
+  funding: "none found; unknown"
+  pricing: "$5k plus a month, three month minimum (claimed, Clay directory)"
+  named_clients: ["Groupon", "Blinkist", "Superb"]
+  clients_evidence: "claimed, listed on Clay directory with no case study; Blinkist as first client from founder LinkedIn excerpt"
+name_collisions:
+  - "The GTM Engineering Company (separate Clay directory listing)"
+  - "GTM Ops Agency (HubSpot marketplace listing)"
+  - "TripleDart (separate agency)"
+  - "Landbase, Cleverly (other firms writing about GTM engineering)"
+identity_confidence: "medium: JOIN slug, Clay directory, Remote Rocketship and Built In agree on name, description and the gtmbase.io domain. Homepage body not read."

@@ -1,0 +1,39 @@
+company: Mudita Studios
+role_title: AI GTM Engineer
+link: https://www.linkedin.com/jobs/view/4484757540
+found_date: '2026-11-01'
+source: Work/job-hunt/job-postings/2026-11-01-to-2026-11-11/core.jsonl (The Shortlist edition 027, 2026-11-01); re-opened on LinkedIn 2026-11-11. Picked by Claude on Rahul's instruction (PARK-158) in chat 2026-11-11-park-158-research-pipeline.
+location_and_remote: 'Conflict: LinkedIn header says New York, NY; the newsletter said Remote. No country rule in the text read. Studio headquarters Detroit, Michigan (LinkedIn company page, aggregator). Remote status unknown.'
+title_check: 'pass: AI GTM Engineer is a GTM Engineer form judged by responsibilities and stack (decision 210; builds systems and funnels per the posting).'
+fit_notes:
+- Builds tooling, automation and acquisition funnels across several early-stage AI companies (posting snippet).
+- Wording "up-and-coming go-to-market engineers" leaves room for a junior (posting snippet).
+- Shipping many small growth experiments fits the account evidence method built for Secfix (inference).
+red_flags:
+- No employer board; LinkedIn copy only, body partly blank, over 200 applicants.
+- Location conflict (New York or remote); pay not stated.
+- The text leans on digital marketing (ads, SEO, social); Rahul has no marketing background.
+- Studio chief executive left in April 2026 (profile snippet); direction of the studio may be changing.
+- Over 200 applicants at opening.
+pay: not stated; tag unknown (decision 209 bands cannot be applied)
+contacts:
+- name: Kayan Mishra
+  role: Chief Innovation Officer, Mudita Studios (not shown as hiring manager)
+  link: https://buildmudita.com/studio/team
+  evidence_tier: T3 (company page)
+contact_rule: 'None stated in the text read (partial). The sites list jobs@muditastudios.com for joining; decision 223 applies: no message, work first.'
+company_appeal: 'medium: a funded venture studio with a fund behind it, four companies, a new site and a Demo Day; small (11 employees on LinkedIn) and the studio side is changing'
+india_remote_eligibility: 'unknown: two sources disagree on remote, no country rule seen'
+candidate_readiness:
+  degree: unknown
+  years_of_experience: not stated in the text read; fields blank
+  startup_experience: favours founders and growth heads; Rahul none (gap)
+  coding: 'build and code systems asked; Rahul basic, mostly assistant-written (decision 221): partial'
+  named_tools: none named in the text read
+  shipped_work: none (gap)
+  live_coding_or_take_home: not stated
+application_priority: 'low now: applications deferred (decisions 221 and 226); first read the full posting if a live board turns up'
+application_requirements: 'unknown: LinkedIn listing only; the application steps were not visible'
+verdict: needs clarification
+verdict_reason: Real company and plausible role, but the posting has no employer board, a location conflict, no pay, and a partly blank text, so nothing moves past research.
+tracker_row: mudita-studios

@@ -1,0 +1,18 @@
+checked: '2026-11-19'
+note: No product documentation or review page was opened, so no gap is confirmed open. These are hypotheses with competing explanations.
+gaps:
+- id: sl-g01
+  hypothesis: The two data models and logins are not yet one product experience
+  evidence: observed that login menu lists Clari Forecast, Conversations, Drift, Groove separately; release promises one dataset
+  competing_explanation: a shared data layer may already exist behind separate interfaces
+  status: unverified
+- id: sl-g02
+  hypothesis: No public pricing hampers self serve evaluation versus Apollo or HubSpot
+  evidence: observed, no price on homepage
+  competing_explanation: enterprise sales led motion is deliberate
+  status: observed, impact unknown
+- id: sl-g03
+  hypothesis: Forecast accuracy claim has no published method
+  evidence: observed
+  competing_explanation: method may be on a customer or resource page not opened
+  status: unverified

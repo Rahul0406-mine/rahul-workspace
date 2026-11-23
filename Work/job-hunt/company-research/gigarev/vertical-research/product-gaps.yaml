@@ -1,0 +1,26 @@
+# Gaps in what GigaRev sells and shows. Ranked by size and impact only (decision 237). Conditional, not proven failures.
+- rank: 1
+  gap: No public evidence of outcomes. Case studies carry no metrics or dates; platform page has no numbers.
+  size: 4
+  impact: 5
+  type: observed (absence)
+- rank: 2
+  gap: Delivery depends on custom builds per client; the platform and eight agents may not be reusable across clients, so each new client adds bespoke work. Posting itself asks for turning pilots into reusable components.
+  size: 4
+  impact: 4
+  type: inferred
+- rank: 3
+  gap: Cross-system data reconciliation (leads, bookings, attendance, paid outcomes) across locations is named as the pilot work and is hard to prove with attribution.
+  size: 3
+  impact: 4
+  type: inferred
+- rank: 4
+  gap: Governance claims (approvals, audit trail) are asserted, not demonstrated; no security or compliance certification stated.
+  size: 3
+  impact: 3
+  type: observed (absence)
+- rank: 5
+  gap: Scattered offer (websites, video, coaching, software, campaigns) may dilute the GTM engineering message.
+  size: 2
+  impact: 3
+  type: inferred

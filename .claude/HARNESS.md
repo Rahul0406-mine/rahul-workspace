@@ -45,7 +45,7 @@ HOW (pillars 3,5,7): does the method introduce a contradiction, is it
 
 CLOSE: re-score all 7. Sets WHEN-recheck (a revalidation trigger, so nothing
 goes stale silently). FAIL/UNKNOWN that isn't resolved logs to the Open Items
-section of `HANDOFF.md`: not archived-and-forgotten.
+section of `.machine/HANDOFF.md`: not archived-and-forgotten.
 
 Skip the loop for trivial/read-only actions. Required for anything that
 writes, deletes, ships externally, or changes shared state.
@@ -74,6 +74,6 @@ Task type only helps recognize the shift, it doesn't get its own rule.
 
 ## Closure
 
-FAIL/UNKNOWN outcomes go in `HANDOFF.md` under an Open Items section, scanned
+FAIL/UNKNOWN outcomes go in `.machine/HANDOFF.md` under an Open Items section, scanned
 at session start, raised unprompted once stale: not rediscovered by accident
 later.

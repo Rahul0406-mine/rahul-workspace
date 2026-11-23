@@ -1,0 +1,42 @@
+checked: "2026-11-19"
+sources:
+  - id: gb-s01
+    name: "JOIN apply page, job 16958057"
+    url: "https://join.com/companies/gtmbaseio/jobs/16902792-senior-gtm-engineer"
+    read: "full page via page reader, plus saved description in current-postings.jsonl"
+    type: "employer page"
+  - id: gb-s02
+    name: "Clay Solutions Partner Directory, GTM Base"
+    url: "https://www.clay.com/experts/partner/gtm-base"
+    read: "full page via page reader"
+    type: "company self listing on a third party directory"
+  - id: gb-s03
+    name: "Remote Rocketship company page"
+    url: "https://www.remoterocketship.com/company/gtm-base-io/"
+    read: "full page via page reader"
+    type: "job aggregator, includes algorithmic ghost job score"
+  - id: gb-s04
+    name: "Built In job page"
+    url: "https://builtin.com/job/senior-gtm-engineer/9418702"
+    read: "full page via page reader"
+    type: "job aggregator"
+  - id: gb-s05
+    name: "Founder LinkedIn profile (search excerpt only)"
+    url: "https://de.linkedin.com/in/taimoortariqx"
+    read: "search excerpt only, page not opened"
+    type: "founder social"
+  - id: gb-s06
+    name: "gtmbase.io homepage"
+    url: "https://gtmbase.io"
+    read: "title only; body not rendered to either reader"
+    type: "company site"
+  - id: gb-s07
+    name: "Web search for name collisions"
+    url: "search 2026-11-19"
+    read: "search excerpts only"
+    type: "search"
+not_reached:
+  - "gtmbase.io body copy, services and case study pages, blog"
+  - "Founder LinkedIn posts and company LinkedIn page"
+  - "Reviews, Reddit, Hacker News, funding databases, G2"
+  - "The apply form itself"

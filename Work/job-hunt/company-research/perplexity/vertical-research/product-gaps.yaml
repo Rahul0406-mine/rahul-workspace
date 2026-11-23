@@ -1,0 +1,28 @@
+checked: '2026-11-19'
+note: Gaps are conditional risks from what was read, not proven failures. Ranked by size and impact only.
+gaps:
+- rank: 1
+  gap: Enterprise pipeline from a huge self-serve base. Product usage by people at companies is plentiful, but turning individual users into company accounts needs user-to-account matching, scoring and routing. The posting itself says leads must be enriched, scored and routed within minutes.
+  label: observed (posting) and inferred
+  size: 5
+  impact: 5
+- rank: 2
+  gap: Enterprise sales team still small in March, growing now; new sellers and a first marketing automation platform arrive together, so lifecycle, attribution and handoff rules may be ad hoc.
+  label: claimed and observed
+  size: 4
+  impact: 5
+- rank: 3
+  gap: Trust and legal overhang (Amazon and publisher cases) makes enterprise buyers ask for governance proof; sellers need ready answers.
+  label: claimed, weak sources
+  size: 4
+  impact: 4
+- rank: 4
+  gap: Enterprise pricing is credit and seat mixed (usage based pool with admin limits), which is hard for buyers to forecast; the pricing page does not show enterprise prices.
+  label: observed (page gap) and claimed
+  size: 3
+  impact: 4
+- rank: 5
+  gap: Rivals with distribution (Microsoft, Google) sell the same assistant inside existing contracts, so Perplexity must win on cited research and Computer capabilities.
+  label: inferred
+  size: 5
+  impact: 4

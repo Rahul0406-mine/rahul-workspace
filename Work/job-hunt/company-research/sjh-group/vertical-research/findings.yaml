@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+ranking_rule: size and impact only (decision 237)
+findings:
+- id: sj-f01
+  rank: 1
+  finding: The role is closed and its text is unreadable, so there is nothing to apply to or study. Even
+    the title cannot be tied to the employer by the posting itself.
+  evidence: observed (record) plus inferred
+  impact: The company cannot move to an application until it reopens.
+- id: sj-f02
+  rank: 2
+  finding: The vertical is bespoke commemorative and institutional publishing sold through relationships
+    to organisations marking anniversaries. There is no product, no signup, no usage data, so most standard
+    GTM engineering work (product led growth, usage scoring) does not apply. The workable GTM work would
+    be outbound to organisations with upcoming anniversaries, enquiry tracking and event based triggers.
+  evidence: inferred from sj-06 and sj-01
+  impact: Defines what a GTM Engineer could build here, and why the fit is narrow.
+- id: sj-f03
+  rank: 3
+  finding: 'Signals of a digital push: the Substack free book channel launched about a month ago, the
+    "increasingly digital way of working" line, and a new GTM Engineer posting all fall in the 2026 period
+    after the January 2024 ownership change. Together they suggest an early, probably single person, data
+    and outreach function, but no source says so.'
+  evidence: inferred
+  impact: The only reason to revisit the company.
+- id: sj-f04
+  rank: 4
+  finding: Employee ownership means no venture funding and probably slower, lower pay decisions; pay is
+    not shown and cannot be assumed to be in the 60k to 150k range.
+  evidence: inferred
+  impact: Pay risk, tag if under 60k when known.

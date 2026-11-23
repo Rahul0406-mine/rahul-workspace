@@ -1,0 +1,35 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures.
+problems:
+- rank: 1
+  problem: Crowded and funded quoting field, plus enterprise resource planning vendors adding their own artificial intelligence quoting, could compress price and win rate.
+  size: 5
+  impact: 5
+  label: inferred from rival excerpts (Paperless Parts, Uptool, others)
+  build: A rival and category watch (public pages, funding, features) that feeds weekly battlecards into the sales team. One page design plus a small working version on the public sources listed in competitors-long-list.yaml. Hypothetical, not company data.
+- rank: 2
+  problem: Pipeline depends on founder-led sales across ten or more fragmented manufacturing verticals with different systems; without outbound infrastructure new sellers (Account Executive open) start blind.
+  size: 5
+  impact: 4
+  label: inferred from posting and open roles
+  build: "Outbound system by vertical: account sourcing from public directories, enrichment through Clay or Apollo style tools, fit scoring by enterprise resource planning system and shop size, routing and approved sequencing, reporting in the customer relationship management system. Demonstrated on a synthetic or public list of foundries or fabricators, labelled hypothetical."
+- rank: 3
+  problem: "Trust proof is thin: one named quote, company-only metrics (91 percent versus over 55 percent), no independent reviews, while buyers ask a trust question first."
+  size: 4
+  impact: 4
+  label: observed (claims, insights post) and inferred
+  build: "A proof library workflow: capture each customer's before and after numbers with method, publish a consistent metric definition, build vertical case study templates. Design only until real customer data exists."
+- rank: 4
+  problem: Long and heavy implementation (60 plus integrations, under 30 day go live) may slow the sales cycle and strain deployment staff.
+  size: 3
+  impact: 4
+  label: inferred
+  build: "An integration readiness qualifier: score each prospect by their enterprise resource planning system and data state before the demo so deployment effort is known early."
+- rank: 5
+  problem: Content runs in bursts with no visible attribution from content to demo requests.
+  size: 3
+  impact: 3
+  label: observed and inferred
+  build: A content to demo tracking sheet and routing of inbound requests for quote interest into the customer relationship management system.
+secondary_not_ranked:
+  - 'Pricing is not published; buyers cannot self qualify (observed).'

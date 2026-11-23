@@ -1,0 +1,13 @@
+checked: '2026-11-14'
+note: Hypotheses from the posting; none is a proven company failure. The product of the unit is unknown, so product gaps are not assessable.
+gaps:
+- id: as-g01
+  gap: The role asks one person to do cold calling, run tests, build dashboards and automate. That may mean no outbound measurement system exists for this unit, or it may exist elsewhere in the group.
+  evidence: claimed by posting; rival explanation, a data system exists and the hire only operates it
+  next_test: ask what tool stack and baselines exist
+- id: as-g02
+  gap: Restaurant owner cold calling response by time of day is listed as something to test, which suggests no known best time.
+  evidence: claimed by posting
+- id: as-g03
+  gap: Product, pricing and proof for the restaurant unit were not read (not reached).
+  evidence: unknown

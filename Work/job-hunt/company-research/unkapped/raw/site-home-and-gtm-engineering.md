@@ -1,0 +1,7 @@
+# unkapped.ai home and /gtm-engineering (fetched 2026-11-19, summarised by fetch tool)
+Summary line: "We find what is capping revenue, then build and run the system that removes it." Serves pre-seed to PE-backed. Deepest focus: cybersecurity GTM, DevTools and cloud GTM.
+Audit: "Three weeks on evidence. Where the ceiling is, and what to build first." Findings are yours whether or not you work together. Sample ceiling audit build order: sync fix, data layer, research agent.
+Founders: Sachin Jha (CEO), Lakshmi Sindhuri (COO), Neeraj Kumar (CTPO). "No bench, no juniors." Top 1 percent of Clay experts, 10 certifications.
+Footer: UNKAPPED, INC 2021 FILLMORE ST PMB 2382, SAN FRANCISCO, CA 94115. hello@unkapped.ai. Social: x.com/getUnkapped, youtube @getUnkapped, linkedin company unkapped-ai.
+Dashboards carry the label "Sample data shown". No case studies, no testimonials, no careers page (404). Nav: growth-systems, gtm-engineering, applied-ai, industries/cybersecurity, built-on/clay, resources (originals, workflows, tools, skills), blogs.
+GTM engineering page: account universe, enrichment waterfall, signal capture, scoring model, routing rules, sequencer handoff, evidence trail; "a weekly queue and a reason to act on every account". Five phases: diagnose (three week fixed fee audit), build, run, operate and maintain, outcome. Systems run in client accounts; runbook delivered. First meetings "usually arrive in weeks"; predictable motion takes two to three quarters.

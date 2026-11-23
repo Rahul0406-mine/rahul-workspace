@@ -1,0 +1,27 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. Same researcher; no independent review.
+tests:
+- conclusion: The role is open now
+  attack: The board may list a role already closed or filled, and the apply page shows no role text
+  result: Board listing live on 2026-11-19, updated 2026-11-16. The branded apply page returned only a landing page, so closure behind the form is not excluded.
+  status: holds, caveat
+- conclusion: Location is United States only
+  attack: Remote text may be loosened for strong candidates; one Bangalore role exists
+  result: Board text says anywhere in the United States. The Bangalore role is a security engineering role, not this one. India eligibility stays unknown.
+  status: holds, unknown for India
+- conclusion: The company is Clari + Salesloft, not Salesloft alone
+  attack: Website and hiring board still say Salesloft, so ownership might differ
+  result: Newsroom release says merger completed 2025-12-03 and uses Clari + Salesloft; footer still Salesloft, Inc. Brand migration incomplete. Acquirer identity not confirmed.
+  status: holds, acquirer unverified
+- conclusion: Post-merger instability is a real risk
+  attack: Layoff evidence is Clari only, from trackers, with possible double counting; aggregator claim lacks a primary source
+  result: Two California notices plausible, but they predate nothing about Salesloft staff. Severity unknown.
+  status: partly holds, claimed only
+- conclusion: The role exists because there was no go-to-market engineering owner
+  attack: Marketing operations and Business Systems teams exist and two Salesforce administrator roles are open, so a team may already do this work
+  result: The posting says first dedicated GTM Engineer and reports to a Director of Marketing Operations and GTM Engineering, so a function exists; this hire adds code and agent work. Holds as inferred.
+  status: holds, inferred
+- conclusion: This role is a good target for Rahul
+  attack: It may actually be a good learning fit because the stack is mainstream
+  result: Five or more years of production systems experience, hands-on Salesforce, Structured Query Language and Snowflake are asked; Rahul reports basic mostly assisted coding. A strong gap. Not rejected on location; deferred.
+  status: holds, research case only

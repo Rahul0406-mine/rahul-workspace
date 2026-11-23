@@ -1,0 +1,78 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size plus impact, ties to higher impact then size. Difficulty and Rahul's experience never lower a rank (decision 237). All entries are conditional stakes, not proven failures.
+problems:
+- id: p-01
+  rank: 1
+  problem: ELMO may face heavy pressure in winning new business from better funded rivals, above all Employment Hero, in the same Australian and New Zealand mid-sized market
+  size: 5
+  impact: 5
+  size_reason: new business is the core growth path and the rival targets the same buyer
+  impact_reason: if pressure is real, win rate and cost of sales move the headline growth metric
+  label: inferred from claimed funding and directory overlap
+  unknown_exposure: ELMO win rates, churn and market share not public
+  rival_explanations: ELMO may serve a different segment, such as regulated mid-sized firms and payroll complexity, and win there
+  disproving_evidence: stable or rising customer count and win rates once known
+  lens: competitors and substitutes
+- id: p-02
+  rank: 2
+  problem: Buying and engagement signals may reach sales reps late or as noise because they sit in separate tools, wasting rep time and slowing speed to lead
+  size: 4
+  impact: 4
+  size_reason: touches the whole new business sales team across several funnel stages
+  impact_reason: moves meetings and pipeline per rep, the posting's own success measure
+  label: claimed by the company in the posting
+  unknown_exposure: current rep time split and speed to lead are not public
+  rival_explanations: the work may be a planned upgrade, not a failure
+  disproving_evidence: a baseline in the first 90 days showing reps already act fast
+  lens: stated by the company, hiring signals
+- id: p-03
+  rank: 3
+  problem: Growth may be limited if the addressable market is only Australia and New Zealand and expansion routes are unclear
+  size: 4
+  impact: 4
+  label: inferred, weak (the United Kingdom compliance line is the only hint)
+  untested: market size not read
+  lens: segment mismatch, history
+- id: p-04
+  rank: 4
+  problem: Go-to-market engineering decisions are split across five teams, which may slow shipping or leave gaps
+  size: 3
+  impact: 4
+  label: observed (decision rights text), consequence inferred
+  rival_explanations: clear boundaries may protect data quality and speed
+  lens: operational fragility
+- id: p-05
+  rank: 5
+  problem: Rep productivity improvement cannot be shown until a baseline is built, so early wins may be hard to prove
+  size: 3
+  impact: 3
+  label: observed (first 90 days baseline)
+  lens: measurement blind spots
+- id: p-06
+  rank: 6
+  problem: Public reviews mention HR to payroll data not carrying over, a proof risk for a pitch built on one connected data foundation
+  size: 3
+  impact: 3
+  label: claimed by a few reviewers, snippet only
+  lens: customer words, trust and proof
+- id: p-07
+  rank: 7
+  problem: Outbound and enrichment across Australia, New Zealand and the United Kingdom carry privacy and anti-spam compliance burden
+  size: 2
+  impact: 3
+  label: observed requirement
+  lens: legal and data provenance
+builds:
+  selected: "p-02 (the posting states it and it names the data, tools and owners). Departure from rank: p-01 has no concrete build mechanism"
+  proposal:
+    what_it_is: A signal scoring and routing system for new business reps, ranking accounts by fit (industry, size, technology) plus intent and engagement, routing by territory and capacity, with speed to lead measured
+    current_workflow: unknown, described as disconnected tools
+    inputs_and_access: "ELMO real data (Salesforce, Gong, Marketo, Demandbase) is not available; public proxies (company pages, job postings, public firm lists); synthetic events labelled synthetic"
+    what_is_hard: ground truth for which signals predict meetings; identity matching across tools; capacity aware assignment
+    decision_rule: thresholds set from replayed history once real data exists; until then rules only
+    failure_modes: reps ignore scores; noisy signals; data privacy breaches
+    success_measure: baseline unknown, set in first 90 days
+    stop_condition: scored accounts do not convert better than unscored over a cadence
+    learning_needed: Salesforce data model and flows, Clay, workflow tools, evaluation of scoring models
+    three_tests: "commercial needs real data; policy needs replay of real history; technical can run on synthetic events (proves only that rules run)"
+  note: A portfolio demo using public data proves nothing about ELMO's need; share only with the posting's contact rule, nothing drafted.

@@ -1,0 +1,26 @@
+company: Clay
+roles:
+- title: 'GTM Engineer, Marketing'
+  link: https://jobs.ashbyhq.com/claylabs/9f8067d1-61cf-42cd-aad7-0ac54de8b345
+  found_date: '2026-11-02'
+  published: '2026-10-12 (feed)'
+  location_and_remote: New York hybrid
+  pay: '150K to 220K dollars plus equity'
+- title: 'GTM Engineer, customer experience'
+  link: https://jobs.ashbyhq.com/claylabs/7d362dfe-02b5-48a6-bce3-67f9de9724d0
+  found_date: '2026-11-08'
+  published: '2026-11-03 (feed)'
+  location_and_remote: New York hybrid, secondary San Francisco
+  pay: '140K to 200K dollars plus equity (feed)'
+title_check: pass under decision 210
+fit_notes:
+- Both ask 6 to 10 years and 3 years in the core discipline (clear gap)
+- Python, JavaScript, SQL or TypeScript asked; Rahul's confirmed level is basic, assisted
+- Clay highly preferred not required; the free plan allows public proof at zero spend
+red_flags:
+- Experience bar (gap, not a rejection)
+- Hybrid New York; sponsorship, India and remote exception unknown (not a rejection)
+- Application form and applicant count not read
+verdict: research case, needs clarification
+verdict_reason: 'Category leader, pay in or above the band; experience bar and New York hybrid are the barriers. Applications deferred (decision 221). No outreach.'
+tracker_row: clay (main session adds)

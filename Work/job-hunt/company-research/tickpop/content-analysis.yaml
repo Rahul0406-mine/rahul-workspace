@@ -1,0 +1,19 @@
+checked: "2026-11-19"
+limit: "Only the blog front page read; posts, LinkedIn and X not reached."
+blog:
+  source: "https://tickpop.com/blog"
+  window: "2026-06-12 to 2026-08-27"
+  posts: 18
+  mix: "Sri Lanka local guides (PDPA, WhatsApp, email, Instagram, tourism, ecommerce, Poya calendar), agentic AI explainers, pricing comparison"
+  pace: "Burst in July 2026 (about 12 posts), then one post in August; none after 27 August found"
+  label: observed
+patterns:
+  - "Search capture for Sri Lankan small business marketing questions, a low-competition niche"
+  - "Compliance angle (PDPA) positions Tickpop as local and safe"
+  - "Posts compare agency, freelancer and AI cost, supporting the 5,000 dollar retainer claim"
+  - "Posting asks for LinkedIn and Instagram acquisition, but no company posts were reachable"
+gaps:
+  - "No case study posts; testimonial is one line"
+  - "Publishing stalled after August"
+post_angles_for_rahul:
+  - "What a first outbound and attribution setup looks like for a three person AI startup, labelled hypothetical"

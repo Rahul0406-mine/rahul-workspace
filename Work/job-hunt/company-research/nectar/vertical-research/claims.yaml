@@ -1,0 +1,101 @@
+checked: '2026-11-14'
+claims:
+- id: n-c01
+  statement: The GTM Engineer role is open now
+  evidence_type: observed
+  source: n-s01, 2026-11-14
+- id: n-c02
+  statement: Role workplace type is Hybrid, Palo Alto; pay 150K to 200K US dollars plus equity and bonus
+  evidence_type: observed
+  source: n-s01
+- id: n-c03
+  statement: The posting calls it the first GTM Engineer and asks to build internal tools and a slop-averse outbound
+    motion on Nectar data
+  evidence_type: observed
+  source: n-s01
+- id: n-c04
+  statement: Seed round 10.6 million dollars, June 5, 2025, co-led by True Ventures and GV
+  evidence_type: claimed (company)
+  source: n-s05
+- id: n-c05
+  statement: Series A 30 million dollars, May 13, 2026, led by Menlo and its Anthology Fund, with True Ventures,
+    GV, Kinship
+  evidence_type: claimed (company)
+  source: n-s06
+- id: n-c06
+  statement: Funding totals 40.6 million dollars in two rounds; the record claim of 60 million and six rounds is
+    unsupported
+  evidence_type: inferred (sum of c04 and c05); conflict
+  source: n-s05, n-s06, record
+- id: n-c06-conflict
+  statement: 'Funding conflict: 60 million and six rounds (posting record) versus 42.4 million (cross check record)
+    versus 40.6 million (company) versus over 30 million (posting text). Dates and definitions may differ; unresolved'
+  evidence_type: conflict
+  source: joins n-c04, n-c05, n-c06
+- id: n-c07
+  statement: 'Traction: 10 million plus conversations a week, 50 million plus consumers, 100 million dollars revenue
+    attributed to social, usage up five times in three months'
+  evidence_type: claimed (company)
+  source: n-s04, n-s06
+- id: n-c08
+  statement: 'Customers: Portland Leather response rate 40 to over 90 percent and 10.2 million dollars attributed
+    in under a year; e.l.f. 60 percent higher response rate; Jones Road engagement up 150 percent; Glamnetic about
+    80 percent DM automation'
+  evidence_type: claimed (company, vendor chosen; quotes are customer quotes published by the company)
+  source: n-s07
+- id: n-c09
+  statement: Founders Misbah and Farah Uraizee, sisters, ex Meta product and engineering leaders
+  evidence_type: claimed (company, GV)
+  source: n-s05, n-s10
+- id: n-c10
+  statement: nectar.social redirects to BrandHives, an unrelated LinkedIn posting tool; the company is nectarsocial.com
+  evidence_type: observed
+  source: n-s03
+- id: n-c11
+  statement: Pricing not published; all calls to action are Book a demo
+  evidence_type: observed
+  source: n-s04
+- id: n-c12
+  statement: 26 open roles including three account executives, sales enablement, revenue strategy, growth marketing,
+    GTM recruiter and a founding data scientist; offices Palo Alto, New York, Lahore
+  evidence_type: observed (board) and claimed (careers text)
+  source: n-s01, n-s08, n-s11
+- id: n-c13
+  statement: Blog is dominated by Alternatives pages and best-tools lists for rivals (Agorapulse, Khoros, NapoleonCat)
+    and statistics roundups, all dated Nov 8, 2026 (a bulk date, likely a refresh); original research sits under
+    Data Desk
+  evidence_type: observed (titles); inferred (bulk refresh)
+  source: n-s09
+- id: n-c14
+  statement: GV frames the problem as brands managing social reactively with screenshots and spreadsheets while
+    Gen Z shops through DMs and comments; market claims have no cited statistics
+  evidence_type: claimed (investor, interested)
+  source: n-s10
+- id: n-c15
+  statement: Menlo Anthology Fund is created in partnership with Anthropic; Nectar ships MCP access for Claude,
+    ChatGPT, Gemini and Copilot
+  evidence_type: claimed (company)
+  source: n-s04, n-s06, n-s11
+- id: n-c16
+  statement: Oura Health, named in the posting, was not found as a customer on any company page or press release
+    read
+  evidence_type: inferred (absence in 5 pages read and 3 searches; not proof)
+  source: n-s04, n-s06, n-s07
+- id: n-c17
+  statement: No G2, Reddit or Trustpilot reviews of Nectar Social were found; review sites hold other Nectar products
+  evidence_type: not found in the sources searched (2 searches)
+  source: n-s14
+- id: n-c18
+  statement: Press mentions a founding VP of Sales posting at 400K to 500K and a build of the sales organization
+    after the Series A
+  evidence_type: claimed (job listing excerpt, not opened)
+  source: n-s15
+- id: n-c19
+  statement: Ren dashboards on the home page are labeled Sample data; figures like 1,284 creators scanned are illustrative
+  evidence_type: observed
+  source: n-s04
+- id: n-c20
+  statement: Rivals name Nectar Social on 2026 enterprise shortlists with Emplifi, Sprinklr, Sprout, Khoros, Brandwatch,
+    Meltwater, Hootsuite (competitor page, interested)
+  evidence_type: claimed (competitor)
+  source: n-s13

@@ -1,0 +1,37 @@
+sources:
+  - id: s-01
+    url: "https://www.linkedin.com/jobs/view/4490766384"
+    what: "Posting page, open, 74 applicants"
+    read: "read 2026-11-19; full description from the saved posting record"
+  - id: s-02
+    url: "https://ineight.com"
+    what: "Company home page"
+    read: "read 2026-11-19"
+  - id: s-03
+    url: "https://ineight.com/careers/"
+    what: "Careers page"
+    read: "read 2026-11-19; no roles listed, links to SuccessFactors"
+  - id: s-04
+    url: "https://ineight.com/news/ineight-launches-ineight-intelligence/"
+    what: "InEight Intelligence press release 2025-10-13"
+    read: "read 2026-11-19"
+  - id: s-05
+    url: "https://ineight.com/news/"
+    what: "News page, six recent press releases"
+    read: "read 2026-11-19; dates inferred, not shown"
+  - id: s-06
+    url: "https://www.bryanboyer.com/chaindrain/research/dossier/ineight/"
+    what: "Third party dossier"
+    read: "read 2026-11-19"
+  - id: s-07
+    url: "https://www.g2.com/products/ineight/reviews"
+    what: "G2 reviews and comparison pages"
+    read: "search summary only; direct page not fetched (403 on alternatives page)"
+  - id: s-08
+    url: "https://softwarereviews.com/categories/construction-management/products/ineight/alternatives"
+    what: "Competitor lists (SoftwareReviews, TrustRadius, CB Insights, toolradar)"
+    read: "search result summaries only"
+  - id: s-09
+    url: "https://www.kiewit.com/about-us/technology-at-kiewit/ineight/"
+    what: "Kiewit InEight history and AI tools"
+    read: "search summary only; page returned 403"

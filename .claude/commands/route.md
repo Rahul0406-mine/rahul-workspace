@@ -5,7 +5,7 @@ argument-hint: on | off | status
 
 Argument: $ARGUMENTS
 
-1. Find this chat's folder: the folder in `chats/` whose `session.yaml` has this session's id.
+1. Find this chat's folder: the folder in `.machine/chats/` whose `session.yaml` has this session's id.
 2. The switch lives in that folder's `route.yaml`, one line: `route: on` or `route: off`. A missing file means off.
 3. Act on the argument:
    - `on`: write `route: on` to `route.yaml`. Reply in one line: routing is on; Opus plans and reviews, Haiku reads, Sonnet executes; the rules are in `.claude/routing.yaml`. The rules reach me from the next message on.

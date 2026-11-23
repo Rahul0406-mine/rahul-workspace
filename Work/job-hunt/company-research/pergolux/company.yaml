@@ -1,0 +1,34 @@
+company_key: pergolux
+checked: '2026-11-14'
+name: PERGOLUX (legal name on the site, Pergolux GmbH)
+identity_check:
+  method: Opened pergolux.de through the fetch tool and the employer's own job board through the Ashby public application programming interface
+  result: The company is the pergola and outdoor living brand, not another entity of the same name. The same name is also used by a Polish production entity (Pergolux Custom Design) and a separate Swedish firm (Pergola Nordic AB); only the first appears linked, the second is unconfirmed.
+vertical: Premium direct to consumer outdoor living products, mainly aluminium louvered pergolas, plus awnings, glass roof winter gardens and accessories
+product_site_facts:
+  tagline: Outdoor-Luxus. Jeden Tag.
+  german_prices_from_euro:
+    pergola_4: 2459
+    pergola_4_pro: 3239
+    pergola_4_pro_max: 4619
+    custom_made: 8162
+    awnings: 689
+    winter_garden: 8999
+  claims: Over 100,000 customers worldwide; TUV certification; Red Dot and iF design awards; frame warranty up to 11 years (German site) versus 10 years (Australian site)
+  source: https://pergolux.de read 2026-11-14 (fetch tool summary)
+headquarters:
+  value: unconfirmed, three answers
+  berlin: Job postings name Berlin as the office (Schlesische Strasse 27 C, 10997) and the careers page calls Berlin a central office
+  fulda: CB Insights and the Red Dot entry give Pergolux GmbH, Fulda, Germany (founded 2021 per CB Insights)
+  norway: The brand started in Norway; the iF entry names Pergolux International AS, Bergen; shop footers say Designed in Norway
+headcount:
+  employer_posting_text: around 300 employees, 9 figure revenue, eight markets (three postings; the first role says 11 plus markets in its own text)
+  posting_record: 224 (curated record, basis unknown)
+  third_party: 50 to 100 (Vaia), 169 (Built In), about 101 to 200 (Prospeo), 201 to 500 (Simplify)
+  status: conflict, none independently confirmed
+revenue: Not published. The postings say 9 figure revenue (company claim). The careers page says on track toward one billion euro yearly revenue (company claim). A Prospeo estimate of 12.8 million dollars is a third party estimate that conflicts with the 9 figure claim.
+funding: Not found. Prospeo says never raised; Simplify lists not available. Unknown.
+founders: Johannes Lauchenauer is listed as co-founder and chief executive by one third party database (Prospeo, snippet only). Not confirmed on the company site.
+markets_observed: Country shops or listings for Germany, Austria, Switzerland, United Kingdom, Norway, Denmark, Italy, France, Australia; job locations in the United States (Waterbury, Los Angeles), Canada (Vancouver), Poland (Wroclaw area) and Germany (Fulda, Frankfurt, Leipzig showroom, Berlin). One press release says 14 countries (snippet).
+sales_model_from_postings: Direct to consumer through Shopify shops per market; sales by phone and messaging (Aircall, WhatsApp, Rasayel, Superchat) with a Tier 1 outsourced partner, Tier 2 own representatives, showrooms and a Customer Service fallback; HubSpot as single source of truth; Snowflake and Looker data warehouse; Klaviyo for email; Zendesk for support.
+independent_reputation: Trustpilot Germany 4.4 from 2,558 reviews, 830 in the last 12 months (read 2026-11-14); United Kingdom 4.5 to 4.6 from about 315 to 360 (search snippet); Switzerland 3.5 from 19 (snippet).

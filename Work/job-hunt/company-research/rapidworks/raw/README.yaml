@@ -1,0 +1,2 @@
+checked: '2026-11-14'
+note: Pages were read through the free fetch tool, which returns a summary of the page, not raw HTML, so no raw page files are stored. Fetched pages are listed in vertical-research/sources.yaml with retrieval state. The retained posting text lives in Work/job-hunt/job-postings/current-postings.jsonl.

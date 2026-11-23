@@ -1,0 +1,50 @@
+checked: '2026-11-14'
+rule: A reviewer or rival claim does not prove a gap is open now; no changelog or docs were read.
+gaps:
+- gap: Platform is complex with a steep learning curve
+  actor: partner or small business admin
+  step: onboarding and setup
+  claims:
+  - v-c15
+  - v-c16
+  speaker: G2 and Capterra reviewers (search summary); HighLevel affiliate
+  interest: affiliate paid by rival
+  strength: weak
+  competing_explanation: Wide product breadth naturally needs setup; Easy AI Onboarding and Blueprints
+    launched September and October 2026 may address it
+  verification: not checked, release bodies and docs not read
+  next_test: Read the 2026-09-22 and 2026-10-29 releases; read recent reviews dated after them
+- gap: Spend that does not count toward the minimum (third party marketplace products)
+  actor: partner
+  step: billing
+  claims:
+  - v-c07
+  - v-c08
+  speaker: Vendasta own pricing page
+  interest: vendor
+  strength: observed page, impact inferred
+  competing_explanation: Deliberate margin policy
+  verification: page read 2026-11-14
+  next_test: Ask partners how often they fall under the minimum
+- gap: No native course builder or calendar for bookings, fewer channels
+  actor: agency
+  step: delivery
+  claims:
+  - v-c16
+  speaker: affiliate blog
+  interest: paid by rival
+  strength: weak
+  competing_explanation: Vendasta has an AI Receptionist that books appointments
+  verification: not checked
+  next_test: Check product docs
+- gap: Payments only through Stripe, currency issues
+  actor: partner
+  step: billing
+  claims:
+  - v-c15
+  speaker: one G2 reviewer in a summary
+  interest: none known
+  strength: weak, single reviewer
+  competing_explanation: Resolved or regional
+  verification: not checked
+  next_test: Read billing docs

@@ -1,0 +1,40 @@
+checked: "2026-11-19"
+sources:
+  - id: s-01
+    url: "https://sellent.be"
+    note: "Company home page, fetched in full by tool summary"
+    type: "company"
+  - id: s-02
+    url: "https://sellent.be/over-ons"
+    note: "About page: mission, Cronos membership, team"
+    type: "company"
+  - id: s-03
+    url: "https://www.lemlist.com/experts/sellent"
+    note: "Vendor partner listing with prices"
+    type: "third party, vendor directory"
+  - id: s-04
+    url: "https://busibee.be/fr/0792973416-sellent.md"
+    note: "Belgian filing aggregator: legal form, directors, financials"
+    type: "third party aggregator"
+  - id: s-05
+    url: "Work/job-hunt/job-postings/current-postings.jsonl (linkedin:4490736496)"
+    note: "Saved posting text, fetched 2026-11-19"
+    type: "posting"
+  - id: s-06
+    url: "https://www.sortlist.be/nl/agency/sellent"
+    note: "Directory profile; only search excerpts seen, page returned HTTP 403"
+    type: "third party directory"
+  - id: s-07
+    url: "https://syncgtm.com/blog/best-gtm-agencies-in-belgium"
+    note: "Vendor listicle on Belgian GTM agencies, search excerpt only; treat rankings with caution"
+    type: "third party, interested vendor"
+  - id: s-08
+    url: "https://www.clay.com/experts/partner/leadix"
+    note: "Clay partner directory entries for Leadix and Brandsome, search excerpts"
+    type: "third party directory"
+not_reached:
+  - "LinkedIn job page (HTTP 429)"
+  - "Careers page sellent.zohorecruit.eu (no listings returned)"
+  - "Sortlist page (HTTP 403)"
+  - "Sellent LinkedIn company page and posts (not fetched)"
+  - "Belgian national register and annual accounts directly"

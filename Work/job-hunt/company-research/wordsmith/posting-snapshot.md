@@ -1,0 +1,11 @@
+# Posting snapshot: Senior GTM Engineer, Wordsmith
+
+Source: https://jobs.ashbyhq.com/wordsmith/aa12e108-7c0f-4fb4-bdba-9dc600d7d8b0 . Board listing observed 2026-11-14 (isListed true, workplace type OnSite, location New York, department GTM, team RevOps, published 2026-10-21T16:15:23Z). The apply page itself renders by script and a page fetch returned only its title, so the form was not read. Full text below is the workspace posting record (description source: Ashby interface), not re-read from the live page.
+
+Summary of text: Wordsmith builds the legal operations platform for in-house teams (not law firms); more than 500 companies including Financial Times, Safelite, Trip.com, Canva, Starling, Sage; backed by 100 million dollars. A new GTM engineering function; the hire is its first; senior, hands on, reports to the chief marketing officer.
+
+Duties: own the GTM stack and roadmap and tooling budget; own the data model so the CRM is the source of truth; connect the stack with APIs, webhooks and reverse ETL; own website systems (forms, routing, tracking, personalization, experimentation); build signal based pipeline systems (scoring, enrichment, intent, product usage, routing); build AI agents for account research, outreach prep, inbound qualification, meeting follow up, renewal signals, run in shadow mode first; make systems trustworthy (test, monitor, document, permissions, data governance); run the function like a product with intake and a shared backlog.
+
+Asks: 5+ years building GTM systems at a B2B software company; production Python or JavaScript and SQL; APIs and webhooks; AI coding tools; deep CRM, marketing automation and sales tool data models; AI agents in production; commercial judgment; clear communication with non technical teams. Nice to have: front end, warehouse and reverse ETL, usage data triggers, multiple motions, SOC 2 and GDPR.
+
+Success measures: website conversion, speed to lead, pipeline, expansion; manual work removed; trusted CRM data; workflow reliability and tool spend against value. Offer: ownership, partnership with the chief marketing officer, a real tooling budget, competitive salary and equity. Pay on the posting record: 170K to 230K dollars. Remote status: not stated; sponsorship not stated.

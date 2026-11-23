@@ -1,0 +1,43 @@
+checked: '2026-11-19'
+note: Search excerpts and vendor comparison blogs only (interested sources); no rival page read in full. Pricing from third parties, unverified. Perplexity competes on several fronts, so rivals are grouped by front.
+competitors:
+- name: OpenAI ChatGPT (with search and agent mode)
+  front: consumer answers and agents
+  offer: ChatGPT Search, Business and Enterprise tiers
+  position: largest consumer base; reportedly building its own search index
+- name: Google AI Mode and Gemini
+  front: search and workspace
+  offer: Answers inside Search, Gemini inside Workspace
+  position: default distribution; named by Perplexity executive as an enterprise rival
+- name: Microsoft Copilot and Bing
+  front: enterprise assistant
+  offer: Copilot, Copilot Studio, SharePoint grounding; also a Perplexity partner (reported three year deal)
+  position: strong in Microsoft 365 companies; named as rival
+- name: Anthropic Claude (Cowork and consumer)
+  front: enterprise agents and consumer
+  offer: Claude Cowork named in the March article; Claude also appears as a model Perplexity offers
+  position: rival and supplier at once
+- name: Salesforce Einstein and Agentforce
+  front: enterprise agent platform
+  offer: Agent platform inside Salesforce; named by the executive
+  position: incumbent; Perplexity Computer also connects to Salesforce
+- name: You.com
+  front: enterprise search with private retrieval
+  offer: custom enterprise pricing (excerpt)
+  position: smaller, enterprise leaning
+- name: Exa
+  front: search application programming interface for agents
+  offer: semantic search for developers
+  position: competes with Perplexity's search and Context interfaces
+- name: Brave Search
+  front: privacy search with answers
+  offer: search and answer interface
+  position: small
+- name: OpenClaw
+  front: open source agent framework
+  offer: self-hosted agent
+  position: criticised by Perplexity executive as a security risk
+- name: Glean and other enterprise search vendors
+  front: workplace search
+  offer: internal knowledge search
+  position: not found in sources read; listed from general knowledge, label inferred

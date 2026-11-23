@@ -1,0 +1,95 @@
+claims:
+- id: claim-1
+  statement: A recruiting board lists client roles; the underlying employer for this commercial-services role is
+    unnamed.
+  entity: True Talent Solutions Partners
+  source: https://jobs.ashbyhq.com/true-talent-solutions-partners/84531c74-9b76-4a61-9d84-eb36a94d3b29
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-2
+  statement: The Ashby listing places the job under Client Roles. A current public board endpoint returned many
+    roles but no matching title or target identifier in this check. The cached listing remains readable through
+    search. This is not proof of active hiring, and no company product, customers, funding or headcount can be safely
+    attributed to the recruiter.
+  entity: True Talent Solutions Partners
+  source: https://api.ashbyhq.com/posting-api/job-board/true-talent-solutions-partners
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-3
+  statement: Retained and indexed listing describes a full-time onsite role in San Francisco or New York, base 140,000
+    to 180,000 dollars, with no visa sponsorship. It asks for two to six years of client-facing work, personally
+    acquired paying customers, Clay, Instantly, n8n and Claude Code. The named employer remains undisclosed; exact
+    availability is unresolved.
+  entity: True Talent Solutions Partners
+  source: https://jobs.ashbyhq.com/true-talent-solutions-partners/84531c74-9b76-4a61-9d84-eb36a94d3b29
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-4
+  statement: Do not research or rank the recruiter as though it were the data and infrastructure employer. Do not
+    infer the client identity from tool names or adjacent jobs. Current board absence is a changed availability
+    signal, not definitive closure proof.
+  entity: True Talent Solutions Partners
+  source: https://jobs.ashbyhq.com/true-talent-solutions-partners/84531c74-9b76-4a61-9d84-eb36a94d3b29
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: rival-1
+  statement: 'ColdIQ: Data workflows plus managed commercial systems services'
+  source: https://coldiq.com/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Workflow alternative for hypothetical client buyers, not a confirmed rival of unnamed employer
+- id: rival-2
+  statement: 'Growth Engine X: Managed business-to-business lead generation'
+  source: https://coldoutbound.com/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Campaign service alternative; employer identity and actual overlap unknown
+- id: rival-3
+  statement: 'Clay Enterprise co-building: Product vendor support for customer workflows'
+  source: https://agent-docs.clay.com/faq/prospecting-platform-hands-on-onboarding-certified-experts
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Adjacent vendor service; self-service versus managed scope differs
+- id: rival-4
+  statement: 'Clay partner agencies: Directory of implementation providers'
+  source: https://www.clay.com/en/experts
+  evidence_type: claimed
+  retrieval_state: opened and read via web tool
+  checked: '2026-11-15T15:50:04'
+  limitation: Route to alternatives, not one competitor or proof of equivalent service
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/true-talent-solutions-partners/company-research/true-talent-solutions-partners/raw/web-read-2098320403.json
+- id: rival-5
+  statement: 'Internal growth team: Client-owned systems and campaign operation'
+  source: null
+  evidence_type: inferred
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Substitute for service clients; underlying company unknown
+- id: customer-evidence
+  statement: Search for recruiter reviews returned job aggregators rather than a customer narrative; this directory
+    explicitly says it provides no reviews. No customer evidence can be attributed to the unnamed client. Named
+    workflow alternatives below are category context only and cannot cure the employer-identity gap.
+  source: https://www.hirednowai.com/companies/true-talent-solutions-partners
+  evidence_type: customer-source result or explicit limitation
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: see source map
+  limitation: No general outcome prevalence established.

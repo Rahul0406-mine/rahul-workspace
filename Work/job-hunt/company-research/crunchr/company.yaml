@@ -1,0 +1,25 @@
+company: Crunchr
+checked: "2026-11-19"
+identity:
+  what_it_is: "Amsterdam-headquartered people analytics software company: connects HR system data, adds organisational context and AI so HR teams answer workforce questions."
+  vertical: "Human resources technology, people analytics (software as a service for HR and people teams)"
+  site: "https://www.crunchr.com"
+  older_domain: "crunchrapps.com (also serves Crunchr pages; the careers apply page is on Personio under crunchr.jobs.personio.com)"
+  name_collision_check: "Name searched alone and with people analytics; results all pointed to the same Amsterdam company. Not a restaurant, crypto or finance product. Other companies named Crunchr, if any, were not found in the searches run."
+  evidence: "observed (company site fetch 2026-11-19) plus claimed (press release)"
+hq: "Amsterdam, James Wattstraat 77K (observed on site); offices in London and Boston (claimed in the posting)"
+founder_ceo: "Dirk Jonker (claimed, Oxx announcement 2022 and 2026 speaker listing)"
+founded: "2014 bootstrapped (claimed by the founder in press coverage)"
+funding:
+  known: "Seed from Randstad Innovation Fund, Series A 2019 with Randstad Innovation Fund and Nationale-Nederlanden, round led by Oxx announced 2022-02-01, amount undisclosed. Some sources call the 2022 round Series B."
+  after_2022: "none found; unknown"
+  evidence: claimed
+employees:
+  value: "40 in February 2022 (claimed); a later listing says 51 to 100 (weak, third party). Current number unknown."
+customers:
+  named_on_site: ["Dura Vermeer", "Booking", "Cosun Beet Company", "Solvay"]
+  named_2022: ["MetLife", "AkzoNobel", "Rabobank", "Randstad", "Jacobs Douwe Egberts"]
+  evidence: "claimed (testimonials and press release, not independently verified)"
+product_modules: ["Talent acquisition", "Engagement and performance", "Turnover and retention", "Workforce structure and cost", "Compliance and reporting", "Crunchr Assistant (generative AI co-pilot)"]
+pricing: "not published (observed); free interactive product tour, no demo call required (claimed)"
+claims_by_company: ["4.8 out of 5 on G2", "SOC 2 Type II and ISO 27001", "go live in weeks, one customer four week sprint", "130 percent net revenue retention in 2021"]

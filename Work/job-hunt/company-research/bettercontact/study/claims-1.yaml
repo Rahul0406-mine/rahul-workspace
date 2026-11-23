@@ -1,0 +1,515 @@
+company: BetterContact
+checked_at: '2026-11-11T17:20:00'
+claims:
+- id: posting-onsite-berlin
+  claim: The role text says on-site in Berlin, at an office in a WeWork; full-time permanent contract, contractor
+    basis also possible.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: 'Setup & Compensation: On-site in Berlin, at our office in a WeWork.'
+  source_date: posted about 2026-11-06
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: LinkedIn copy of the posting; employer own board not found. Aggregators label the same role Remote.
+- id: posting-no-pay
+  claim: The posting text read on LinkedIn states no salary. The radar figure of $2.5K to $3.5K a month has no source
+    in the posting text.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: Setup & Compensation section has no figure.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Pay unconfirmed; the radar figure came from an aggregator row, not opened.
+- id: posting-five-people
+  claim: 'Posting says: We are five people, we hit multi 7-figure ARR in under 20 months, and almost every system
+    was built by a founder at 11pm.'
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: Opening paragraph.
+  source_date: '2026-11-06'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Revenue and headcount are the company own words, not verified.
+- id: posting-role-scope
+  claim: 'The role owns the systems that find buyers, reach them, convert them and keep them: not content, posting
+    or campaigns. Build role in Clay, n8n and HubSpot.'
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: The Role.
+  source_date: '2026-11-06'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: ''
+- id: posting-five-projects
+  claim: 'Backlog of five scoped projects: signal machine (Apify capture into Clay allbound engine, rebuilt to route
+    properly), allbound overhaul, hyper-personalised onboarding sequences, nurture for churned and dormant signups,
+    one dashboard for the whole business.'
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: What You'll Build in the First Months.
+  source_date: '2026-11-06'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: ''
+- id: posting-stack
+  claim: 'Stack named: Clay, n8n, HubSpot, Apify, Smartlead or Instantly, RB2B or Syft, Slack, own API, and whatever
+    you can make a case for.'
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: The stack line.
+  source_date: '2026-11-06'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Tools named in the posting are the requested or used stack for this role; not verified as the full
+    company stack.
+- id: posting-product-led-half
+  claim: 'Product-led motion is half the job: enrich every signup, score activation, trigger messages on product
+    behaviour, catch churn, win-back. The posting says nobody owns it today and it has the clearest line to revenue.'
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: The PLG Side, Which Is Half the Job.
+  source_date: '2026-11-06'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: The claim that nobody owns it and that it has the clearest line to revenue is the company own view;
+    no figures given.
+- id: posting-requirements
+  claim: Asks for GTM systems running in production (own company, agency or employer), proper Clay knowledge (HTTP
+    API columns, webhook tables, conditional runs, cost control), n8n or Make, a CRM (ideally HubSpot). Python or
+    SQL is a bonus. Junior to mid role. LinkedIn lists seniority as entry level.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: Who We're Looking For.
+  source_date: '2026-11-06'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: ''
+- id: posting-apply-rules
+  claim: 'Application: no cover letter. Send (1) one system you built with detail that shows it was yours, (2) a
+    two paragraph take on one of the five projects. If it lands, a paid short build project may follow: a few hundred
+    real contacts, 48 hours.'
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: How to Apply.
+  source_date: '2026-11-06'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Exact submission channel is not stated in the text read.
+- id: posting-no-contact-rule
+  claim: The posting text states no rule forbidding contact and no repeat limit, AI-help rule, interview stage list
+    or form fields.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: Whole text read; no such sentence.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Absence in this copy only; one text read, not two independent sources.
+- id: posting-tool-budget
+  claim: Posting promises a real tool budget and final say on the stack.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: Setup & Compensation.
+  source_date: '2026-11-06'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: ''
+- id: posting-events
+  claim: Posting describes the GTM World Tour (ten cities, 60 to 100 people each) with Clay, Make, Gong and HeyReach
+    with Zapmail as hosts or sponsors; the role may attend.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: Events, If You Want Them.
+  source_date: '2026-11-06'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: ''
+- id: posting-open-applicants
+  claim: LinkedIn shows 122 applicants five days after posting.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/jobs/view/4487736855
+  excerpt_or_locator: Header of job page.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Counter on a third party site; no measure of quality.
+- id: founder-hiring-post
+  claim: 'Roman Hipp posted: almost every go-to-market system was built by him at 11pm as a quick fix; inbound now
+    comes in faster than we can route it; the hire owns orchestration, signal routing, HubSpot and the activation
+    flows that depend on him remembering to check something.'
+  entity: Roman Hipp
+  source_url_or_path: https://www.linkedin.com/posts/roman-hipp_almost-every-system-that-runs-our-go-to-market-activity-7525942338465079296-55lN
+  excerpt_or_locator: Post text, 20 hours old when read.
+  source_date: '2026-11-10'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: A founder statement proves the stated belief and priority, not the size of the leak.
+- id: founder-solo-gtm
+  claim: Roman Hipp wrote that for 3 years he owned every part of go-to-market, to multi-million annual recurring
+    revenue, and three weeks before the post handed two slices to Shahin Eyvazzadeh and Ben Yosfan.
+  entity: Roman Hipp
+  source_url_or_path: https://www.linkedin.com/posts/roman-hipp_for-3-years-i-owned-every-part-of-gtm-at-activity-7492604104167301120-cIFC
+  excerpt_or_locator: Post text, 3 months old when read.
+  source_date: about 2026-08
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Roles of the two named people are not stated in the post.
+- id: founder-bootstrapped
+  claim: Roman Hipp describes bootstrapping BetterContact to hundreds of customers in under 2 years mostly via outbound,
+    and says VCs came after traction.
+  entity: Roman Hipp
+  source_url_or_path: https://www.linkedin.com/posts/roman-hipp_i-bootstrapped-my-saas-bettercontact-to-activity-7326215117468045312-GYGh
+  excerpt_or_locator: Post snippet.
+  source_date: '2025'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: snippet only
+  limitation: Only a search snippet was read.
+- id: founder-profile
+  claim: 'Roman Hipp: Co-Founder and Growth since May 2023; host of GTM World Tour since Feb 2026; Berlin; earlier
+    Amazon business development, charles, Moss. Frédéric Bonnand is listed as founder.'
+  entity: Roman Hipp
+  source_url_or_path: https://de.linkedin.com/in/roman-hipp
+  excerpt_or_locator: Experience and leadership lists.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: 'Search extract of a profile; titles and dates unverified. Evidence tier: self-reported.'
+- id: press-founding
+  claim: Press release (Nov 26, 2025) says founded by Roman Hipp and Fredrick Bonnand, first version was a manual
+    waterfall on Make.com, platform crossed 7 figures in annual recurring revenue, and announced a Clay co-hosted
+    Berlin event.
+  entity: BetterContact
+  source_url_or_path: https://finance.yahoo.com/news/ai-powered-waterfall-enrichment-platform-192100782.html
+  excerpt_or_locator: Release text.
+  source_date: '2025-11-26'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Company-issued release. Lists a Lyon street address.
+- id: revenue-conflict
+  claim: 'Revenue statements differ: press release says 7 figures (Nov 2025); posting says multi 7-figure within
+    20 months; founder post says multi-million; GetLatka estimates about 1 million dollars a year for June 2024
+    with 4 employees.'
+  entity: BetterContact
+  source_url_or_path: https://getlatka.com/companies/bettercontact.rocks
+  excerpt_or_locator: Estimate table.
+  source_date: 2024-06 to 2026-11
+  checked_at: '2026-11-11'
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Dates and definitions differ; none verified. Not used as a number.
+- id: funding-none-found
+  claim: Tracxn shows no funding rounds for BetterContact; no investor named in any source read.
+  entity: BetterContact
+  source_url_or_path: https://tracxn.com/d/companies/bettercontact/__lBKvbul80io1JnxiK5osm7Gsbg0YYE6-oQiYfylWaD0
+  excerpt_or_locator: Funding section.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Absence logged from two sources (Tracxn, founder statements); Crunchbase page could not be fetched.
+- id: headcount-conflict
+  claim: 'Headcount differs: posting five people; LinkedIn company page 9; JOIN profile 1 to 10; GetLatka 4 in June
+    2024.'
+  entity: BetterContact
+  source_url_or_path: https://fr.linkedin.com/company/bettercontact
+  excerpt_or_locator: 'Employees: Now 9.'
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Definitions differ (employees versus contractors).
+- id: hq-conflict
+  claim: 'Headquarters differs: Lyon (press release address, CB Insights), Paris (LinkedIn company page), Berlin
+    (role location and founder profile).'
+  entity: BetterContact
+  source_url_or_path: https://www.cbinsights.com/company/bettercontact
+  excerpt_or_locator: 'Headquarters Location: Lyon.'
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Entity and legal name (Hackeez Consulting in one aggregator) not confirmed.
+- id: product-core
+  claim: 'Product: waterfall that queries 20+ data providers in sequence, verifies results, and returns a verified
+    work email or mobile number; credits are charged only when valid data is found.'
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks
+  excerpt_or_locator: Home page and pricing FAQ.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: ''
+- id: product-provider-count-varies
+  claim: 'Provider counts differ on company pages: 20+ (home, pricing), 14 shown in the hero demo, 15+ in the JOIN
+    profile and third-party tables, 7+ for the Lead Finder.'
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks
+  excerpt_or_locator: Home hero shows Providers 14; pricing says 20+.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Could be different products or stale copy; not resolved.
+- id: product-ai-routing
+  claim: Company says its AI (BetterAI) orders providers per lead by geography, industry and seniority from 545M+
+    data points, and that 36.3 percent of provider data fails its verification.
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks
+  excerpt_or_locator: How we use AI section.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: AI Lab page says 50M+ historical outcomes and tens of millions of enrichments; figures differ on the
+    same company site.
+- id: product-connect-intelligence
+  claim: Connect Intelligence scores mobile numbers by likelihood to connect; you pay only for the top bucket (20
+    to 30 percent connect propensity), scored lower buckets are free. Listed on Pro and Enterprise, not Starter.
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/pricing
+  excerpt_or_locator: Pricing table.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Connect rates are company figures; no independent test found.
+- id: product-landbase
+  claim: BetterContact says it joined the Landbase Applied AI Lab, led by Hua Gao, which trained its routing and
+    validation models. Landbase publishes the lab (Mar 2025) and lists Hua Gao as Chief Data Scientist.
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/ai-lab/
+  excerpt_or_locator: AI Lab page.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Nature of the relationship (partnership, investment, service) not stated by either side.
+- id: pricing-plans
+  claim: 'Pricing: Starter $15 a month (200 credits), Pro from $49 a month (1,000 credits), Enterprise from $799
+    a month. 1 credit per verified email, 10 per mobile, 0 when invalid or not found. 50 free credits, no card.
+    Rollover capped at twice the plan; annual billing gives 2 months free.'
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/pricing
+  excerpt_or_locator: Pricing page and FAQ.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: ''
+- id: pricing-unit-math
+  claim: At list price one email costs $0.075 on Starter and about $0.049 on Pro; one mobile costs ten times that.
+    50 free credits equal 50 emails or 5 mobiles.
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/pricing
+  excerpt_or_locator: Computed from the plan figures.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: inference
+  retrieval_status: opened and read
+  limitation: Own arithmetic from published prices.
+- id: pricing-savings-claim
+  claim: Pricing page claims buying the providers separately costs $1,044 a month for the same 1,000 credits against
+    $49.
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/pricing
+  excerpt_or_locator: The math section.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Interested comparison by the vendor; provider prices not verified.
+- id: integrations
+  claim: 28 native integrations plus REST API; Clay column, HubSpot (marketplace listed), Salesforce, Zapier, Make,
+    n8n, Smartlead, Instantly, Lemlist, Sheets, Airtable; page says used by 4,200 teams.
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/integrations/
+  excerpt_or_locator: Integrations page.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: 4,200 teams is a company count; definition unknown.
+- id: agency-share
+  claim: Company says 42 percent of its users are high-volume outbound agencies and offers agency discounts (5,000
+    credits at $169 a month, 20 to 30 percent at 10,000 to 20,000 credits).
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/agency/
+  excerpt_or_locator: Hero and discount section.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: ''
+- id: customer-stories
+  claim: 'Eight published stories (Vangates, TeamUp, The Playbook Agency, C17 Lab, Outbound Catalyst, Throxy, Genesy
+    AI, Kwanzoo): segments are agencies, a sales team, and SaaS companies embedding the API. Results are customer
+    figures chosen by the vendor.'
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/case-study/
+  excerpt_or_locator: Index of stories.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: customer quote published by company
+  retrieval_status: opened and read
+  limitation: Only the index and quotes were read, not each full story. Vendor-published; buying authority not shown.
+- id: affiliate
+  claim: Affiliate program pays 20 percent lifetime on referred accounts.
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/careers (footer of 404 page)
+  excerpt_or_locator: Resources menu text.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: partial
+  limitation: Seen in the menu text only; terms page not opened.
+- id: events-world-tour
+  claim: 'GTM World Tour: Sep 1 to Oct 1 2026, ten cities, application only, 60 seats each, hosted by Roman Hipp
+    and Nicolas Schell with Clay, Gong, Make and others; talks not recorded.'
+  entity: BetterContact
+  source_url_or_path: https://gtmworldtour.com
+  excerpt_or_locator: Tour page.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Attendance and signup effect unknown.
+- id: clay-event-2025
+  claim: 'First hosted event: Clay x BetterContact Christmas Party in Berlin on Dec 4 2025.'
+  entity: BetterContact
+  source_url_or_path: https://finance.yahoo.com/news/ai-powered-waterfall-enrichment-platform-192100782.html
+  excerpt_or_locator: Press release.
+  source_date: '2025-11-26'
+  checked_at: '2026-11-11'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: ''
+- id: founder-content
+  claim: Roman Hipp posts frequently (553 posts, about 13,400 followers) on allbound, GTM stack and events.
+  entity: Roman Hipp
+  source_url_or_path: https://www.linkedin.com/posts/roman-hipp_for-3-years-i-owned-every-part-of-gtm-at-activity-7492604104167301120-cIFC
+  excerpt_or_locator: Profile counters.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Counters on a third party site.
+- id: independent-g2
+  claim: Third-party reviews report a 4.8 of 5 G2 score (43 to 50 reviews), slow batch enrichment (minutes), no
+    cancel mid-run, expensive mobiles at 10 credits, email and phone only, no intent or signal data.
+  entity: BetterContact
+  source_url_or_path: https://derrick-app.com/tools/bettercontact-review
+  excerpt_or_locator: Pros and cons sections.
+  source_date: '2026'
+  checked_at: '2026-11-11'
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: G2 page itself could not be fetched; figures quoted by review sites that sell or compare tools.
+- id: independent-syncgtm
+  claim: A review site states that BetterContact does not track buying signals such as job changes, funding or hiring
+    and offers no intent data.
+  entity: BetterContact
+  source_url_or_path: https://syncgtm.com/blog/bettercontact-review
+  excerpt_or_locator: 'Section: The enrichment centers on contact data.'
+  source_date: '2026-03-16'
+  checked_at: '2026-11-11'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: Review site is itself a competing tool vendor.
+- id: competitor-fullenrich
+  claim: 'FullEnrich: managed waterfall, 25+ sources, $55 a month for 1,000 credits ($0.055 per credit), email 1
+    credit and mobile 10, 50 free credits, credits roll over 3 months monthly or 12 months yearly, charges only
+    on verified data.'
+  entity: FullEnrich
+  source_url_or_path: https://fullenrich.com/pricing
+  excerpt_or_locator: Pricing and FAQ.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: ''
+- id: competitor-clay
+  claim: 'Clay: workspace to build your own waterfall over 150+ partners; Free (100 data credits, 500 actions),
+    Launch from $185 a month (2,500 data credits, 15,000 actions); data credits and actions are billed separately.'
+  entity: Clay
+  source_url_or_path: https://www.clay.com/pricing
+  excerpt_or_locator: Plan descriptions.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Growth tier figures not read from the own page.
+- id: competitor-apollo
+  claim: 'Apollo: own contact database plus waterfall; credits pooled per team, reset each cycle, no rollover; seat
+    based. Entry prices come from third party tables.'
+  entity: Apollo
+  source_url_or_path: https://www.apollo.io/pricing
+  excerpt_or_locator: Credits FAQ.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: partial
+  limitation: Plan prices not read from the own page.
+- id: competitor-third-party-set
+  claim: 'Other alternatives named by comparison sites: Lusha (5 credits per mobile), Dropcontact (EU, algorithmic,
+    no stored database, euro pricing), Prospeo, Cleanlist, Surfe, Persana, Amplemarket, ZoomInfo.'
+  entity: Alternatives
+  source_url_or_path: https://www.fullenrich.com/content/best-waterfall-enrichment-tools
+  excerpt_or_locator: Comparison tables.
+  source_date: '2026-09-14'
+  checked_at: '2026-11-11'
+  evidence_type: third party claim
+  retrieval_status: snippet only
+  limitation: Written by FullEnrich, a competitor; own pages of these tools not opened.
+- id: competitor-clay-waterfall-risk
+  claim: Clay, which hosts BetterContact as a provider column, offers its own multi-provider waterfall and says
+    it buys data from its partners at negotiated rates.
+  entity: Clay
+  source_url_or_path: https://www.clay.com/pricing
+  excerpt_or_locator: Actions and data credits FAQ.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Whether BetterContact is a Clay partner paid per call is not stated.
+- id: open-roles-none
+  claim: 'No other open role found: JOIN page says no open positions, the company site careers link returns a 404,
+    a third party tracker lists 0 open roles.'
+  entity: BetterContact
+  source_url_or_path: https://join.com/companies/bettercontactrocks
+  excerpt_or_locator: No available jobs.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: observed public artifact
+  retrieval_status: opened and read
+  limitation: Three attempts; LinkedIn company jobs tab not opened.
+- id: aggregator-title-remote
+  claim: Aggregators list this role as GTM Engineer (Remote), Paris or Berlin, mid-level; the LinkedIn text says
+    on-site in Berlin.
+  entity: BetterContact
+  source_url_or_path: https://www.getcargo.ai/jobs
+  excerpt_or_locator: Row text.
+  source_date: '2026-11-11'
+  checked_at: '2026-11-11'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: Conflict recorded; the posting text read is treated as the owning source.

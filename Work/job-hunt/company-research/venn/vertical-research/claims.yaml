@@ -1,0 +1,61 @@
+claims:
+  - id: vn-01
+    claim: "Venn at venn.city is an AI platform for real estate, mainly multifamily"
+    source: vn-s03
+    date: "2026-11-19"
+    evidence: observed
+  - id: vn-02
+    claim: "The GTM Engineer role is open on the employer board and is Remote U.S., in the Sales department"
+    source: vn-s02
+    date: "2026-11-19"
+    evidence: observed
+  - id: vn-03
+    claim: "Estimated base pay is 165000 to 180000 US dollars plus bonus and equity"
+    source: vn-s01
+    date: "2026-11-19"
+    evidence: observed
+  - id: vn-04
+    claim: "The role reports to the SVP of Operations and builds a context layer and agents for the full customer lifecycle"
+    source: vn-s01
+    date: "2026-11-19"
+    evidence: observed
+  - id: vn-05
+    claim: "Venn raised more than 140 million dollars; Series B 52 million co-led by NOA and Group 11"
+    source: vn-s05
+    date: "2026-09"
+    evidence: claimed
+  - id: vn-06
+    claim: "Venn bought Zuma for 50 million dollars in September 2026"
+    source: vn-s05
+    date: "2026-09"
+    evidence: claimed
+  - id: vn-07
+    claim: "More than 270 owners and operators, 30 U.S. states, five countries; over one million units expected by year end"
+    source: vn-s05
+    date: "2026-09"
+    evidence: claimed
+  - id: vn-08
+    claim: "Contracted revenue more than quadrupled over the past year"
+    source: vn-s05
+    date: "2026-09"
+    evidence: "claimed (chief executive statement)"
+  - id: vn-09
+    claim: "The company publishes about 40 resource items but dates only some and names no authors; only LinkedIn is linked"
+    source: vn-s04
+    date: "2026-11-19"
+    evidence: observed
+  - id: vn-10
+    claim: "Venn hires in at least three regions: a customer success role in Berlin, engineering in Tel Aviv and sales and strategy roles in the U.S."
+    source: vn-s02
+    date: "2026-11-19"
+    evidence: inferred
+  - id: vn-11
+    claim: "A GTM Engineer is wanted now because the company is integrating an acquisition, growing units about fourfold and has four forward deployed engineer postings open"
+    source: "vn-s02, vn-s05"
+    date: "2026-11-19"
+    evidence: inferred
+  - id: vn-12
+    claim: "Other companies named Venn exist: venn.com (device security) and venn.ca (Toronto)"
+    source: vn-s07
+    date: "2026-11-19"
+    evidence: observed

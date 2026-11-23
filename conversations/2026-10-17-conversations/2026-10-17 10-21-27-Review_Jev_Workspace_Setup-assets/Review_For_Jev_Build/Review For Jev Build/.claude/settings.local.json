@@ -1,9 +1,0 @@
-{
-  "enableAllProjectMcpServers": true,
-  "skillOverrides": {
-    "anthropic-skills:canvas-design": "off",
-    "anthropic-skills:docx": "off"
-  },
-  "outputStyle": "Concise",
-  "spinnerTipsEnabled": true
-}

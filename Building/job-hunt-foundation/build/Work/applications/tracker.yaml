@@ -1,4 +1,0 @@
-# tracker.yaml: one row per application, from qualified lead to final outcome.
-# Each row follows .claude/templates/application-tracker.template.yaml. Rows are added by qualify-lead and moved forward by the later pipelines.
-
-applications: []

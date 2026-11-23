@@ -1,0 +1,18 @@
+checked: "2026-11-19"
+files:
+  - file: linkedin-guest.html
+    what: "LinkedIn guest response for posting 4489135566. The request redirected to https://www.linkedin.com/jobs/archetype-jobs?trk=expired_jd_redirect, a company jobs list page, which is the expired posting redirect. No description text, company name or location was returned."
+  - file: site-home.txt
+    what: "Text of roameris.com home page, tags stripped. Read in full."
+  - file: site-about.txt
+    what: "About page text, read in full."
+  - file: site-solutions.txt
+    what: "Services page (path solutions), read in full."
+  - file: site-contact.txt
+    what: "Contact page, read in full."
+  - file: site-blog.txt
+    what: "Insights page, one post visible, excerpt only."
+  - file: site-blog-feed.xml.txt
+    what: "Blog feed, one post dated 2026-08-15."
+  - file: site-*.html
+    what: "Raw html of the same pages."

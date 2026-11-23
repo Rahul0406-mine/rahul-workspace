@@ -1,8 +1,0 @@
-step_id: 04-enforcement-matrix-part-two-a
-status: done
-done:
-  - Appended rules_gates_agents_commands with 70 items (GATES-01 to GATES-18, FLOW-01 to FLOW-16, AGENT-01 to AGENT-36) to enforcement-matrix.yaml
-  - Counted with python -I: 70 items, all with rule, source, held_by, test, claim_check; no em dash
-left:
-  - The 77 command items (COMMAND-01 to COMMAND-77), summary_part_two and summary_total belong to part two B
-notes: "held_by: instruction 48, hook blocks 13, hook reminds 5, none 3, hook logs 1. claim_check: not claimed 47, understated 12, matches 9, overstated 2 (FLOW-01, FLOW-13)."

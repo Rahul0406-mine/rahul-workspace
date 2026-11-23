@@ -1,0 +1,119 @@
+name: company-study-recommended-final-template
+tags:
+- recommended final pipeline and workaround
+instruction: Copy into a NEW study run; this is a field guide, not completed evidence. Instantiate one record per
+  claim, question, connection, problem and solution. Preserve detailed stage artifacts named by pipelines.
+manifest:
+  company: null
+  run: null
+  purpose: null
+  historical_or_current: null
+  reference_sources: []
+  artifacts: []
+  stage_verdicts: {}
+  open_decisions: []
+  tags:
+  - recommended final pipeline and workaround
+  supersedes_manifest: null
+claim:
+  id: null
+  claim: null
+  entity: null
+  analysis_level: null
+  source_paths_or_urls: null
+  source_excerpt_or_locator: null
+  source_published_at: null
+  checked_at: null
+  evidence_type: null
+  person_evidence_tier_if_applicable: null
+  retrieval_status: null
+  limitations: null
+  contradiction_ids: null
+question:
+  id: null
+  question: null
+  reason_it_matters: null
+  decision_affected: null
+  priority_reason: null
+  source_likely_to_answer: null
+  attempts: null
+  current_answer: null
+  status: null
+  next_action: null
+  stop_reason: null
+connection:
+  from: null
+  to: null
+  buyer_or_actor: null
+  input: null
+  action: null
+  owner: null
+  decision_rule: null
+  tool_or_system: null
+  output: null
+  metric_or_observable: null
+  claim_ids: null
+  evidence_status: null
+  unknowns: null
+problem:
+  id: null
+  problem_statement: null
+  affected_actor: null
+  workflow_step: null
+  company_specific_facts: null
+  supporting_claim_ids: null
+  observed_or_hypothesized: null
+  consequence: null
+  frequency_or_scale: null
+  stage_pattern_if_used: null
+  competing_explanations: null
+  disconfirming_evidence: null
+  research_requests: null
+  importance_reason: null
+  feasibility_constraints: null
+  selection: null
+  selection_reason: null
+solution:
+  problem_id: null
+  company_dependencies: null
+  current_workflow: null
+  proposed_change: null
+  why_this_over_alternatives: null
+  do_nothing_or_manual_alternative: null
+  inputs_and_access: null
+  owners: null
+  decision_policy: null
+  delivery_and_failure_modes: null
+  smallest_useful_scope: null
+  success_measure: null
+  baseline_status: null
+  commercial_need_test: null
+  policy_usefulness_test: null
+  technical_correctness_test: null
+  remaining_risks: null
+  stop_condition: null
+test:
+  question: null
+  objective: null
+  required_access: null
+  protocol: null
+  baseline_or_unknown: null
+  expected_observation: null
+  failure_criterion: null
+  stop_criterion: null
+  what_pass_does_not_prove: null
+  execution_status: not run
+gate_item:
+  original_item_text: null
+  stage: null
+  applicability: null
+  status: null
+  evidence: null
+  exception_reason: null
+  decision_consequence: null
+review:
+  reviewer: null
+  verdict: null
+  findings: []
+  resolution_paths: []
+  remaining_unknowns: []

@@ -1,0 +1,77 @@
+checked: '2026-11-14'
+note: 'Discovery routes: buyer job (reseller of local marketing software), Vendasta own comparison page,
+  search comparisons. Product pages of most rivals were not opened; stage fields are not confirmed. Retrieval
+  state snippet only unless stated.'
+subset_for_detail:
+- HighLevel
+- Doing it by hand with separate tools (manual alternative)
+- Vendasta direct rivals in listings and reputation (Birdeye, Yext)
+competitors:
+- name: HighLevel (GoHighLevel)
+  job: White label CRM, automation and AI for agencies
+  route: company comparison page and affiliate blogs
+  retrieval: comparison read via Vendasta page and affiliate page; HighLevel own pages not opened
+  evidence: claimed
+  note: Main named rival; both sides interested
+- name: Copilot (copilot.app)
+  job: Client portal and agency tooling
+  route: alternatives listicle
+  retrieval: snippet only
+  evidence: claimed
+- name: Moxo
+  job: Client workflow portal
+  route: alternatives listicle
+  retrieval: snippet only
+  evidence: claimed
+- name: Dubsado
+  job: Client management for service businesses
+  route: alternatives listicle
+  retrieval: snippet only
+  evidence: claimed
+- name: HubSpot Starter
+  job: CRM for small local businesses
+  route: HighLevel alternatives list
+  retrieval: snippet only
+  evidence: claimed
+- name: ActiveCampaign
+  job: Marketing automation
+  route: HighLevel alternatives list
+  retrieval: snippet only
+  evidence: claimed
+- name: Yext
+  job: Listings management
+  route: Vendasta page says HighLevel uses Yext for listings
+  retrieval: snippet only
+  evidence: claimed
+- name: Birdeye
+  job: Reputation and messaging for local businesses
+  route: category knowledge, not searched this pass
+  retrieval: not attempted
+  evidence: unknown, from memory, unverified
+- name: Podium
+  job: Local business messaging and reviews
+  route: category knowledge, not searched this pass
+  retrieval: not attempted
+  evidence: unknown, from memory, unverified
+- name: Thryv
+  job: Small business software and marketing services
+  route: category knowledge, not searched this pass
+  retrieval: not attempted
+  evidence: unknown, from memory, unverified
+- name: Wix, Squarespace and GoDaddy agency programmes
+  job: Website and marketing bundles for resellers
+  route: category knowledge
+  retrieval: not attempted
+  evidence: unknown, unverified
+- name: Building a stack by hand from separate tools
+  job: Manual alternative
+  route: reviews and affiliate blogs imply it
+  retrieval: n/a
+  evidence: inferred
+- name: Doing nothing for the small business client
+  job: Substitute
+  route: inference
+  retrieval: n/a
+  evidence: inferred
+unfilled: Fewer than fifteen competitors confirmed. Entries marked from memory are leads to check, not
+  facts.

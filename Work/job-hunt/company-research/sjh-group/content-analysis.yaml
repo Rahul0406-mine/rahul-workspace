@@ -1,0 +1,16 @@
+checked: '2026-11-19'
+note: Little reached. Company social profiles were listed on the site but not opened.
+channels:
+- channel: Substack sjhgroup.substack.com
+  observed: free illustrated books on history, culture and leadership, readable online or as PDF, launched
+    about one month ago, no post list visible
+  source: s-05
+- channel: LinkedIn, X (group_sjh), Instagram, YouTube (stjamesshouse3756), Facebook
+  observed: links exist; content not opened (LinkedIn 403)
+  source: s-01, s-07
+themes: Authority and heritage content (institutions, monarchy, health service anniversaries).
+content_gap: No evidence either way of case studies, client results or a link from content to enquiries.
+  Not verified.
+proof_of_work_angle: 'If ever revisited: a hypothetical public-data anniversary trigger list for institutions
+  (labelled hypothetical, not company data).'
+review_status: first pass, no independent review

@@ -1,0 +1,75 @@
+checked: '2026-11-19'
+note: Long list, first pass. Evidence is search excerpts and one partly sponsored roundup; none of these
+  rivals was read in full; no pricing was compared. Direct rivals for the GTM half are Clay agencies;
+  the applied AI half is a crowded consulting field not mapped.
+competitors:
+- name: Frontal (formerly ColdIQ Agency)
+  what: Clay and outbound agency bundling ads and content
+  source: s-08
+  evidence: claimed, excerpt only
+- name: OneGTM
+  what: founder led Clay agency, New York
+  source: s-08
+  evidence: claimed, excerpt only
+- name: Understory
+  what: Miami signal based outbound in Clay
+  source: s-08
+  evidence: claimed, excerpt only
+- name: The GTM Engineering Company
+  what: Clay agency, reported acquired by a larger firm
+  source: s-08
+  evidence: claimed, excerpt only
+- name: SalesCaptain
+  what: B2B outbound agency
+  source: s-08
+  evidence: claimed, excerpt only
+- name: Growth Engine X
+  what: B2B SaaS growth agency
+  source: s-08
+  evidence: claimed, excerpt only
+- name: RevPartners
+  what: RevOps and go-to-market consultancy
+  source: s-08
+  evidence: claimed, excerpt only
+- name: demandDrive
+  what: B2B demand generation
+  source: s-08
+  evidence: claimed, excerpt only
+- name: Earleads
+  what: outbound lead generation
+  source: s-08
+  evidence: claimed, excerpt only
+- name: DevCommX
+  what: GTM engineering programmes for cybersecurity and other verticals, same cybersecurity focus as
+    Unkapped
+  source: s-08 and search result
+  evidence: claimed, excerpt only
+- name: MGSH
+  what: B2B SaaS growth agency
+  source: s-08
+  evidence: claimed, excerpt only
+- name: Skaled
+  what: GTM consultancy with an "AI GTM engineer" offer and an AI GTM system
+  source: search result
+  evidence: claimed, excerpt only
+- name: Clay in house forward-deployed engineers
+  what: Clay own services layer for its customers
+  source: s-09
+  evidence: claimed, excerpt only
+- name: FullStack Labs GTM AI engineering
+  what: engineering firm selling GTM AI engineering
+  source: search result
+  evidence: claimed, excerpt only
+- name: Apex Fractional
+  what: fractional GTM engineer supply
+  source: search result
+  evidence: claimed, excerpt only
+- name: Large forward-deployed AI consultancies (for the applied AI half)
+  what: not researched in this pass
+  source: not read
+  evidence: claimed, excerpt only
+differentiation_claimed:
+- Cybersecurity and developer tools specialisation
+- Fixed fee audit with findings kept
+- Combined GTM and applied AI forward-deployed model
+- India based engineer pipeline

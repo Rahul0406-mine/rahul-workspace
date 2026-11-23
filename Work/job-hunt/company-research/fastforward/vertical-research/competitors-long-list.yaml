@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+stage_note: 'Comparison is by service type only. No stage match checked; most firms below are older than FastForward. Sources are rival or vendor lists (interested), so descriptions and prices are claims. Prices are monthly retainers in the currency shown unless stated.'
+detailed_set: [The Kiln, ColdIQ, RevPartners, GTM Walnut, Vanderbuild, Understory Agency]
+competitors:
+- {name: The Kiln, offer: 'Clay-native systems for post Series B enterprise; built by early Clay employees (one list); clients named: Windsurf, Browserbase', price: '10,000 plus a month, three month minimum (Clay directory)', kind: direct agency, evidence: 'fs-13 fs-14', state: 'read (fs-13) and excerpt'}
+- {name: ColdIQ, offer: 'outbound plays with dated milestones, 90 day initial term; claims 300 plus companies helped; case reports 7.83 million dollars pipeline', price: scoped per client, kind: direct agency, evidence: fs-13, state: read}
+- {name: RevPartners, offer: 'says it is the only Elite Clay Studio that is also an Elite HubSpot partner', price: '9,850 a month lowest published', kind: direct agency, evidence: 'fs-13 fs-14', state: excerpt}
+- {name: GTM Walnut, offer: 'AI-native go-to-market systems, 40 plus clients, claims 320 million dollars pipeline', price: '2,500 to 6,000', kind: direct agency, evidence: fs-13, state: read}
+- {name: Vanderbuild, offer: 'most cited Clay agency in lists; ranked second globally in the Clay Cup (claimed); founder Mateusz Sekta', price: unknown, kind: direct agency, evidence: fs-14, state: excerpt}
+- {name: Understory Agency, offer: 'Clay Enterprise partner (self described); publishes its own agency ranking', price: unknown, kind: direct agency, evidence: fs-16, state: excerpt}
+- {name: The GTM Engineering Company, offer: 'systems built in the client customer relationship tool for seed to Series B software firms, founder-led', price: '5,000 or 7,000', kind: direct agency, evidence: fs-13, state: read}
+- {name: QC Growth, offer: 'embedded pod of three roles for technical founders', price: '12,000 to 20,000', kind: direct agency, evidence: fs-13, state: read}
+- {name: frontBrick, offer: 'fractional GTM engineer in client tools for three months with handover and training', price: not published, kind: direct agency, evidence: fs-13, state: read}
+- {name: OneGTM, offer: 'signal-driven systems, small New York team, case 2.57 million dollars pipeline', price: not published, kind: direct agency, evidence: fs-13, state: read}
+- {name: Automate RevOps, offer: 'readiness scoring, Brooklyn, founded 2025', price: '5,000 plus (Clay directory)', kind: direct agency, evidence: fs-13, state: read}
+- {name: GTM Base, offer: 'Berlin Clay agency', price: unknown, kind: direct agency, evidence: fs-14, state: excerpt}
+- {name: Go Nimbly, offer: 'revenue operations consultancy with Clay work', price: '10,000 plus', kind: direct and revenue operations consultancy, evidence: fs-13, state: excerpt}
+- {name: Growth Engine X, offer: 'outbound agency listed with Clay agencies', price: unknown, kind: adjacent outbound agency, evidence: fs-14, state: excerpt}
+- {name: CIENCE, offer: 'managed sales development teams, platform plus per person pricing', price: '2,000 team plus 499 platform plus 1,750 per person', kind: substitute (outsourced sales development), evidence: fs-13, state: read}
+- {name: memoryBlue, offer: 'enterprise sales development, 650 plus staff since 2003', price: not published, kind: substitute, evidence: fs-13, state: read}
+- {name: Clay itself (in house enablement and Clay University)', offer: 'the platform teaches GTM engineering and has its own function; clients can train their own staff', price: 'platform plans', kind: substitute and supplier, evidence: fs-20, state: excerpt}
+- {name: Freelance GTM engineers (Clay talent directory)', offer: 'individual builders at lower price; community thread on typical rates', price: 'thread exists, figures not read', kind: substitute, evidence: fs-18, state: excerpt}
+- {name: In house hire (a client hiring its own GTM engineer)', offer: 'the baseline FastForward must beat', price: salary, kind: substitute, evidence: inferred, state: inferred}

@@ -1,0 +1,37 @@
+checked: '2026-11-19'
+note: Prices and funding come from comparison blogs and vendor pages seen as search summaries on 2026-11-19; several authors are competitors. Indicative only, claimed.
+buckets:
+  ai_support_agent_platforms:
+  - name: Sierra
+    pricing: not published; one source says about 1.50 dollars per resolution
+    funding: one source 950 million dollars at 15 billion (May 2026); another 10 billion (September 2025)
+  - name: Decagon
+    pricing: no rate card; mostly per conversation; one source 1.50 dollars plus per resolution
+    funding: about 250 million raised, 4.5 billion valuation (January 2026, one source)
+  - name: Fin (formerly Intercom)
+    pricing: 0.99 dollars per outcome on its own site
+    funding: one source says Salesforce acquisition completed 2026-09-10, another says agreed June 2026; unconfirmed
+  - name: Ada
+    pricing: per conversation, from about 30,000 dollars a year
+  - name: Forethought
+    pricing: not seen
+  - name: Chatbase
+    pricing: published credit plans from 120 dollars a month (see the Chatbase study in the same batch)
+  - name: Zendesk, Salesforce Agentforce, Freshdesk Freddy
+    pricing: not researched; incumbents bundling AI into helpdesks
+  customer_care_outsourcing_with_ai:
+  - name: Teleperformance
+    note: not researched here, large listed outsourcer adding AI
+  - name: Concentrix
+    note: not researched here
+  - name: Majorel (now Teleperformance)
+    note: not researched here
+  regional_or_voice:
+  - name: Tilde (Lithuanian chatbots for public sector)
+    note: appeared in search, tilde.ai article about chatbots in the Lithuanian public sector; not read
+  - name: ML6 autonomous AI customer support
+    note: appeared in search; not read
+  other_in_house_option:
+  - name: Customers building their own on LangChain or similar
+    note: CyberCare itself built in house, so buyers may too
+gap_in_this_list: Only the first five were priced from sources. Outsourcers and regional entrants were named from search results or general knowledge and not checked.

@@ -1,0 +1,31 @@
+checked: '2026-11-14'
+status: assistant argued both sides, no independent review
+tests:
+  - problem_id: P1
+    problem: Small team may lack a repeatable way to find and prioritize Fortune 500 accounts that are ready for ERP agents
+    round_one:
+      skeptic: The posting itself is the evidence; a new role proves requested work, not a failing process. Founders can name the few hundred target accounts by hand, and tools exist off the shelf.
+      evidence_for_skeptic: fg-c01, posting text; the buyer universe of large SAP users is small
+      response: the posting also asks for event contact enrichment, scoring and routing, so volume beyond a hand list is expected; this is still unmeasured
+    round_two:
+      skeptic: Any seller of enterprise software has the same problem; swapping Nova Intelligence in leaves the problem unchanged
+      response: the specific signal is the ECC to S/4HANA move and the clean core claim on the company's own migration page (fg-c19), which gives a company specific trigger to detect. Narrowed wording keeps the problem but ties it to that trigger.
+    result: survives narrowed; stays conditional
+  - problem_id: P2
+    problem: One unconfirmed reference customer may slow trust for buyers who must approve agents that act in financial systems
+    round_one:
+      skeptic: Enterprise deals run on pilots and private references, not public pages
+      response: true; public proof matters less than private proof. The problem narrows to the public layer only.
+    round_two:
+      skeptic: Missing public proof is not a loss
+      response: agreed; no loss shown. It remains a research gap with the test pg-01.
+    result: survives only as a research gap, rank unchanged but labelled claimed
+  - problem_id: P3
+    problem: SAP's own agents and funded startups may compress the window
+    round_one:
+      skeptic: Platform owners often serve the long tail of standard processes while deeply customised environments need outside help, which is FlowGen's stated niche
+      response: this is a fair point and is the company's own position (fg-c05); it also means the buyer pool is customers with heavy customisation
+    round_two:
+      skeptic: Nova targets modernisation work, not finance execution, so overlap is partial
+      response: accepted from s-10; overlap is partial
+    result: survives narrowed to the overlap with SAP's suite

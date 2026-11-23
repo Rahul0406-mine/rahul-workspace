@@ -1,0 +1,35 @@
+company: Roboflow
+domain: roboflow.com
+checked: '2026-11-14'
+vertical: Computer vision developer tools and infrastructure (data, annotation, training, deployment, open models, edge hardware)
+facts:
+- id: rb-01
+  fact: 'Sells a platform for building and running computer vision models: Annotate, Train, Workflows, Deploy, Analyze, Universe (public datasets and models), Agent, AI1 Camera hardware, plus open source (supervision, inference, rf-detr, trackers). Tagline "AI for the physical world."'
+  label: observed, homepage 2026-11-14
+- id: rb-02
+  fact: 'Scale claims: homepage says over 2M developers, 80,000 organizations, over half the Fortune 100; the posting says 1M+ developers and half the Fortune 100; the Labs launch post says millions of developers and 13,000+ research papers citing Roboflow'
+  label: claimed, counts differ by page and date
+- id: rb-03
+  fact: 'Funding: Series B 40 million dollars led by GV (reported 2024-11-19 by CB Insights; some pages say 2025); total 61 to 63 million dollars (PitchBook 61, CB Insights 62.75, posting says over 63); valuation about 300 million dollars from secondary sites, no primary source'
+  label: claimed, third party, conflicting
+- id: rb-04
+  fact: 'Headcount: 156 (posting record), 118 (PitchBook 2026), 100 (Y Combinator page), 50 to 100 (another site)'
+  label: conflict
+- id: rb-05
+  fact: 'Headquarters: Des Moines, Iowa per the posting record; fully distributed with hubs in New York City, San Francisco and Brazil per the posting'
+  label: claimed
+- id: rb-06
+  fact: 'Founders include Joseph Nelson (chief executive); other founder details not verified'
+  label: claimed, one profile
+- id: rb-07
+  fact: 'Roboflow Labs announced 2026-09-30: applied research division working with frontier AI labs (evaluating and distributing their models, building training data and environments), enterprises (evaluations) and the community; hiring in person in San Francisco; the post says the core business is "exploding with real staying power"'
+  label: observed post, company claim
+- id: rb-08
+  fact: 'Pricing page 2026-11-14: Free 0 with 10 credits a month; Core 39 dollars a month with 10 credits included, extra monthly packs from 39 dollars for 10 credits (3.90 each) down to 2.86 each at 500 credits; on demand credits 6 dollars; included credits do not roll over; Enterprise custom with labeling from 0.10 dollars per box; running Roboflow Inference on your own hardware is free on every plan'
+  label: observed
+- id: rb-09
+  fact: 'Open roles: 39 on the Ashby board on 2026-11-14 (14 in the GTM department, six in Roboflow Labs in San Francisco, one in Singapore); revenue operations roles include RevOps Analyst (2026-05-20), Sales Operations Analyst (2026-10-31) and this role (2026-10-31)'
+  label: observed
+- id: rb-10
+  fact: 'Named customers: Rivian, Pella, Chobani, BNSF Railway, American Woodmark, USG, Patrick Industries, Peer Robotics and others; 15 customer stories, three with described results (BNSF, USG, Fletcher)'
+  label: claimed, company published

@@ -1,0 +1,16 @@
+checked: "2026-11-19"
+reached:
+  - "Company news and podcast list at https://www.legalist.com/news (observed)"
+not_reached:
+  - "LinkedIn company page, founder LinkedIn posts, X accounts (not opened)"
+  - "Podcast contents"
+what_legalist_publishes:
+  - "Press coverage links: Bloomberg Law (2026-04-28 and 2026-05-01), Business Insider (2025-08-15), Financial Times (2025-07-08), Legal Dive (2024-07-21)"
+  - "Founder podcast appearances: about six in the list, 2023 to 2025, all Eva Shang"
+  - "No newsletter, no blog, no social links on the site"
+cadence: "Irregular, several months between items; roughly 19 items from February 2023 to May 2026 (observed count of the listing and archive)"
+formats_that_work: "Unknown. Engagement data not reached."
+reading: "The brand is built through earned media and founder voice, not owned content. A GTM Engineer would inherit almost no owned content engine (inferred)."
+opening_for_proof_of_work:
+  - "A hypothetical Clay workflow on public data showing how law firms or government contractors could be found and scored. Must be labelled hypothetical; no Legalist data is claimed."
+  - "A post about messy legal entity matching using public court data."

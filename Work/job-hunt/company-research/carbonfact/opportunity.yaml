@@ -1,0 +1,36 @@
+company: Carbonfact
+checked: '2026-11-14'
+role:
+  title: GTM Engineer - Freelance
+  apply_url: https://careers.carbonfact.com/jobs/8656511-gtm-engineer-freelance
+  title_class: core title (GTM Engineer), freelance
+  reports_to: screening by Lidia (Marketing Director), per stored posting text
+status_now:
+  open: false
+  evidence: 'Apply page fetched 2026-11-14 says "This position is no longer active. Either the position was filled, or the ad has expired." The careers listing page shows five open jobs and no GTM Engineer.'
+  label: observed, two pages agree
+  first_seen_in_curated_feed: 2026-11-03 (stored record said apply page live at that time)
+  note: 'could have closed between November 3 and November 14; reason (filled or expired) unknown'
+workplace:
+  posting_text_location: 'Paris (board record, Paris, Ile-de-France, FR)'
+  remote_or_hybrid_stated: not stated in stored posting text; the closed page now shows no location
+  ways_of_working_quoted: 'weekly sync, async collaboration in Slack, HubSpot and Notion'
+  verdict: 'unknown; async freelance wording suggests remote capable, but this is inferred, not stated. Other Paris roles on the board are Hybrid.'
+pay:
+  stated: none (no day rate, no hourly rate, no monthly figure in the stored text or the closed page)
+  label: not stated
+engagement_quoted:
+  start: as soon as possible
+  hours: '16 to 20 hours per week, ideally over 2 to 3 days'
+  contract: 3-month freelance agreement with option to extend
+requirements_quoted:
+- '2+ years of experience in GTM engineering, RevOps or marketing ops role at a B2B SaaS company'
+- 'hands-on HubSpot admin and Clay (enrichment waterfalls, AI columns, CRM sync)'
+- 'automations with n8n, Make or Zapier, APIs and webhooks'
+- 'email deliverability and LinkedIn outreach tooling'
+- 'works independently part time, clear writing, high fluency in English'
+nice_to_have: 'sequencers (HubSpot Sequences, HeyReach, Lemlist), basic SQL or scripting, BDR or account based support, interest in sustainability, fashion or climate'
+tools_named: Clay, HubSpot, n8n, Zapier, Make, Lemlist, HeyReach, Python, SQL, JavaScript, Notion, Claude, Slack
+hiring_process: online application, screening call, assignment and references, call with stakeholders
+india_eligibility: unknown (no source says)
+fit_note: 2+ years asked, Rahul has no field experience; part time freelance does not match a full time salary goal. Location does not reject (rule).

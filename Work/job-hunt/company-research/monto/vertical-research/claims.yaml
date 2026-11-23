@@ -1,0 +1,106 @@
+claims:
+- id: claim-1
+  statement: Agents automate supplier invoice submission and status collection across customer payment portals.
+  entity: Monto
+  source: https://montopay.com/career-in-monto/
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-2
+  statement: The homepage claims more than 500 connected portals and names Miro and Shutterstock. These are company
+    claims, not independently confirmed adoption or results. Prices, revenue, funding and headcount were not verified.
+  entity: Monto
+  source: https://montopay.com/
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-3
+  statement: The company careers page contains a distinct GTM Engineer section in Tel Aviv. It asks for two or more
+    years in sales development, growth or operations with pipeline results, agent workflow examples, Clay and HubSpot,
+    and partial United States hours. The eight-year requirement belongs to Principal Software Engineer elsewhere
+    on the same page. Pay, sponsorship and remote exceptions are unknown.
+  entity: Monto
+  source: https://montopay.com/career-in-monto/
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-4
+  statement: Retained experience extraction is contaminated by other jobs on the careers page. Do not use eight
+    years as the GTM Engineer minimum.
+  entity: Monto
+  source: https://montopay.com/career-in-monto/
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: rival-1
+  statement: 'Billtrust: Invoice portal submission and status tracking'
+  source: https://www.billtrust.com/products/automated-invoicing-software/ap-portal-delivery
+  evidence_type: claimed
+  retrieval_state: search-page content; not separately reopened
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/monto/company-research/monto/raw/web-read-4102892297.json
+- id: rival-2
+  statement: 'Invoice Butler: Receivables assistance including supplier portals and collections'
+  source: https://www.invoicebutler.com/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: rival-3
+  statement: 'Finero: Collections, payment and ledger reconciliation'
+  source: https://getfinero.com/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: rival-4
+  statement: 'HighRadius: Broader receivables and finance suite'
+  source: https://www.highradius.com/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: rival-5
+  statement: 'Esker: Source-to-pay and invoice-to-cash suite'
+  source: https://www.esker.com/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: rival-6
+  statement: 'In-house scripts: Supplier-operated portal workflows'
+  source: null
+  evidence_type: inferred
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Substitute; reliability and maintenance burden unknown
+- id: rival-7
+  statement: 'Manual portal work: Finance staff handles portals'
+  source: null
+  evidence_type: inferred
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Status quo; no outside funding comparison
+- id: customer-evidence
+  statement: 'Company-published customer story, November 4, 2026: Miro reports more than 630 hours saved and almost
+    ten days lower days sales outstanding over four years. This is attributed customer testimony selected by Monto,
+    without an independent counterfactual. It supports a portal-friction buying situation; it does not prove the
+    outreach system is deficient.'
+  source: https://montopay.com/miro-customer-story/
+  evidence_type: customer-source result or explicit limitation
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: see source map
+  limitation: No general outcome prevalence established.

@@ -1,0 +1,13 @@
+company: Hone
+domain: hone.com
+checked: '2026-11-14'
+vertical: Agentic artificial intelligence platform for autonomous business functions ("Engines" that own outcomes such as inbound conversion, vendor management, credit risk, product adoption)
+facts:
+- {id: hn-01, fact: 'Product is "Engines": persistent agents handed a goal; they onboard themselves to company systems, write their own skills and tools, are tested on past decisions, work in Slack, Teams and email, improve from corrections. Cloud or customer virtual private cloud; claims SOC 2 certification and no training on customer data.', label: 'claimed, homepage and launch post 2026-11-14'}
+- {id: hn-02, fact: 'Funding: 60 million dollar seed announced 2026-10-08. Posting and homepage say from Benchmark and Index Ventures. Third party relays (Bloomberg via aggregators) say Benchmark led with Index and a 285 million dollar valuation; one aggregator says both led. Valuation is company sourced per one relay. Other reported investors: Elad Gil, Hanabi, Definition, Diffusion, Lux, SV Angel, Align.', label: 'claimed; lead and valuation conflict or are single source'}
+- {id: hn-03, fact: 'Founders: Moritz Stephan (chief executive, Stanford computer science, agent research in Chelsea Finn lab, early engineer then chief of staff at Cognition), Oliver Brady (early engineer at Harvey, then led enterprise effort at Mercor), Carlo Kobe (Thiel Fellow, left Harvard, co-founded Fizz with Stephan in 2021).', label: 'claimed, Index Ventures post and search relays; Bloomberg not read'}
+- {id: hn-04, fact: 'Board additions reported: Peter Fenton (Benchmark) and Shardul Shah (Index).', label: 'claimed, one search relay'}
+- {id: hn-05, fact: 'Named customer testimonials on homepage: Modal, Lucanet, Cognition (with named people). Posting says the same three. The launch post and Index post name none. Deployment detail not described.', label: 'claimed'}
+- {id: hn-06, fact: 'Headcount not stated anywhere read. Careers page lists 12 open roles, all San Francisco office. Team claimed from Cognition, Mercor, Ramp, Jane Street, Decagon, Brex, Harvey; half former founders.', label: 'claimed; headcount unknown'}
+- {id: hn-07, fact: 'Headquarters San Francisco. Pricing not public.', label: 'observed on homepage; one search relay agrees'}
+- {id: hn-08, fact: 'Values: Own the Outcome, Set the Standard, Win with Class, Commit to the Racing Line. "Impact outranks title and tenure."', label: 'observed, careers page'}

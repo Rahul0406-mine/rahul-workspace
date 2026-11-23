@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+- name: ashby-board.json
+  what: Full response of https://api.ashbyhq.com/posting-api/job-board/pergolux?includeCompensation=true on 2026-11-14, 40 listings
+not_saved:
+- The Trustpilot Germany page, pergolux.de, the careers page, the Pulse 2.0 interview and the Australian comparison page were read through the fetch tool; only summaries were returned, so no raw copy exists.

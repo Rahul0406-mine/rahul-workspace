@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+note: Hypotheses from public pages only. Not proven company failures.
+gaps:
+- {id: td-g01, gap: 'Case studies are largely anonymous (client names withheld) so a buyer cannot verify the 40 plus ventures claim.', label: observed}
+- {id: td-g02, gap: 'Headcount conflict (80 plus engineers versus 110 people) on the same about page, which weakens trust in size claims.', label: observed}
+- {id: td-g03, gap: 'Articles are credited to a generic engineering team and cover telehealth and system design; nothing speaks to buyers of venture studio or staff augmentation, and no named expert voice.', label: observed}
+- {id: td-g04, gap: 'Seven products with no stated usage, revenue or customer counts except Product Hunt ranking for Sparrow; focus across them is unclear.', label: observed}
+- {id: td-g05, gap: 'The careers page is a list of roles with truncated descriptions; the growth role could not be found there while the apply page shows deleted.', label: observed}
+- {id: td-g06, gap: 'No pricing detail beyond "from $8,000"; no comparison with staff augmentation marketplaces.', label: observed}

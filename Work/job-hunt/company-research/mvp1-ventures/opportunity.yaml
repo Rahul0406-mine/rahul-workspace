@@ -1,0 +1,34 @@
+checked: "2026-11-19"
+role:
+  title: "Go to market-GTM Engineer"
+  posting_id: "linkedin:4489552640"
+  apply_url: "https://www.linkedin.com/jobs/view/4489552640"
+  title_class: "core title (GTM Engineer), not founding, not intern"
+  seniority_on_board: "Entry level (LinkedIn field), while the text asks for an experienced, highly technical builder with production systems; the two conflict"
+status_now:
+  open: true
+  label: "observed"
+  evidence: "LinkedIn guest page fetched directly 2026-11-19 shows the Apply button, 6 days ago, 183 applicants, no closed notice"
+  careers_page_conflict: "mvp1.com.au/careers says no open roles and no rolling job board. A conflict between the company site and LinkedIn. The LinkedIn listing is live, so hiring may run through a recruiter or the careers page is stale (inferred)."
+  apply_page: "LinkedIn apply button. The apply flow needs sign in, so the form fields were not read. Whether it is an easy apply or an external link is unknown."
+workplace:
+  location_on_board: "India"
+  remote_text: "Posting says: Work remotely from India with an international team (observed)"
+  verdict: "Remote from India stated in the posting text. Contract type and the employing entity in India are unknown."
+  label: "observed for the text, inferred for eligibility"
+pay:
+  shown: "not shown"
+  inside_accepted_band: "unknown"
+  note: "If it pays under 60 thousand a year it is tagged, not rejected."
+reporting_line: "not stated"
+team: "Take ownership of the GTM engineering function; probably the first or only dedicated GTM engineer (inferred)"
+stack_named: ["Clay", "Apollo", "ZoomInfo", "Explorium", "n8n", "Make", "Zapier", "Python", "JavaScript", "GoHighLevel", "HubSpot", "Salesforce", "Instantly", "Smartlead"]
+experience_asked: "Strong production experience building GTM automation, practical AI agents, ability to demonstrate real workflows and measurable outcomes. No years stated."
+proof_of_work_asked: "Yes: you should be comfortable demonstrating actual workflows, integrations and AI agents you have built, along with measurable business outcomes."
+market: "Australian, US or UK B2B markets highly regarded"
+blockers:
+  - "Asks for production deployed systems with measurable outcomes; Rahul has no client history"
+  - "183 applicants after 6 days"
+  - "Careers page says no open roles"
+  - "Excellent written English documentation required"
+rahul_fit_signal: "Proof of work is the exact currency asked for, so public demonstrations of Clay, n8n and agent workflows fit. Fit against the production experience claim is unassessed."

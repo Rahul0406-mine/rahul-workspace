@@ -1,0 +1,12 @@
+checked: '2026-11-14'
+sources:
+- {id: s-01, url: 'https://techdome.keka.com/careers/jobdetails/168676', read: 'full page, one line: posting not available anymore', type: primary, company hiring system}
+- {id: s-02, url: 'https://techdome.io', read: 'full page via fetch summary', type: company}
+- {id: s-03, url: 'https://techdome.io/careers', read: 'full page via fetch summary, 25 roles, descriptions truncated', type: company}
+- {id: s-04, url: 'https://techdome.io/insights', read: 'first six of 14 articles; load more not expanded', type: company}
+- {id: s-05, url: 'https://techdome.io/about', read: 'full page via fetch summary', type: company}
+- {id: s-06, url: 'https://www.talentmate.com/jobs/india/hyderabad/gtm-engineer-performance-marketing/2609-9160-87', read: 'full page, posted 2026-09-27', type: aggregator copy}
+- {id: s-07, url: 'https://www.talentmate.com/jobs/india/hyderabad/gtm-engineer/2609-9160-79', read: 'full page, posted 2026-09-16', type: aggregator copy}
+- {id: s-08, url: 'web search: Techdome GTM Engineer', read: 'excerpts only; surfaced a Weekday listing and an Indeed company page', type: search}
+- {id: s-09, url: 'https://in.indeed.com/cmp/Techdome/jobs', read: 'not reached, HTTP 403', type: aggregator}
+- {id: s-10, url: 'Work/job-hunt/job-postings/current-postings.jsonl', read: 'posting record, first seen 2026-11-04, HTTP 404 logged 2026-11-11', type: workspace}

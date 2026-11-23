@@ -1,0 +1,28 @@
+company: Aspire Software (operating group of Valsoft Corporation)
+domain: aspiresoftware.com
+checked: '2026-11-14'
+review_status: first pass, no independent review
+identity_resolution: The posting record says owned by ServiceTitan. That is wrong. Aspire Software here is the operating arm of Valsoft Corporation (Montreal). A different company also called Aspire Software, a commercial landscaping platform from St. Louis, was acquired by ServiceTitan in 2021. Name collision, two unrelated companies.
+vertical: Vertical market software holding and operating group. Own pages say Travel and Leisure focus (hospitality, car rental, food and beverage, retail, marinas, automotive, digital ordering). Not home services.
+facts:
+- id: as-01
+  fact: aspiresoftware.com says Aspire Software, an Operating Group of Valsoft Corp, operates and manages Valsoft's global portfolio of wholly owned software companies, with a decentralised model.
+  label: observed, aspiresoftware.com/about read in full via extract 2026-11-14
+- id: as-02
+  fact: valsoftcorp.com/groups/aspire describes Aspire as an operating group focused on the Travel and Leisure vertical. Chief Operating Officer shown there is Michael Assi; aspiresoftware.com/our-team shows Michael Assi as Chief Executive Officer and Kent Howard as Chief Operating Officer (title conflict, see claims).
+  label: observed
+- id: as-03
+  fact: Portfolio page lists 16 companies filtered by industry (Retail NedFOX 2026, Hospitality Jazzware 2026, Core Cashless 2025, Ampliphi 2025, Servico 2024, Seekda 2023, Microdeb 2023, TigerTMS 2023, ASE 2021, Navotar 2021, H&L POS 2019, CMS Hospitality 2018, Thermeon 2018, Bluebird 2018, DockMaster 2017, InnQuest). Count recounted from the page.
+  label: observed, company claim of ownership
+- id: as-04
+  fact: Restaurant owner customers named in the role match the Food and Beverage unit H&L POS (restaurants, bars, cafes, over 2000 customers claimed, Australia) but the role code AASI is not explained on any page read. Which portfolio company the role serves is unknown.
+  label: inferred from the posting plus portfolio, unconfirmed
+- id: as-05
+  fact: 'Aspire AI Labs (aspiresoftware.com/ai-labs) builds AI products for portfolio companies: Lumina AI, Sadie, Sadie Automotive, ampliphi, Signiphi, Hey Carla, Ella AI. A posting for AI Business Unit Leader to build a new B2B SaaS business is open.'
+  label: observed, company claim
+- id: as-06
+  fact: The record lists 492 employees; Valsoft is listed at 5406. Neither figure was verified from a primary source.
+  label: unknown
+- id: as-07
+  fact: aspiresoftware.com blocks plain fetches by a Cloudflare rule; pages were read through Tavily extract.
+  label: observed

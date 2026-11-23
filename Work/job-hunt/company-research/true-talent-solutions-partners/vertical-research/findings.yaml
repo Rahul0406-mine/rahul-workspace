@@ -1,0 +1,10 @@
+checked: '2026-11-15T15:50:04'
+findings:
+- finding: Do not research or rank the recruiter as though it were the data and infrastructure employer. Do not
+    infer the client identity from tool names or adjacent jobs. Current board absence is a changed availability
+    signal, not definitive closure proof.
+  label: observed source correction or explicit uncertainty
+- finding: The unnamed client wants a dedicated builder to deliver customer systems and turn repeatable services
+    into an offering. This is role evidence, not proof that its current service delivery fails.
+  label: employer request; not demonstrated failure
+limits: This batch completes first-pass reading artifacts, not the methodology study contract.

@@ -1,0 +1,35 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The company is the manufacturing artificial intelligence startup, not Forgepoint Capital
+  attack: Two firms share the name; the posting could be mislabeled
+  result: Posting text, Ashby board path forgepoint, homepage and press all name Jack Strauss, Alex Pareto and Frank. The venture firm was not researched, but nothing links it to this role.
+  status: holds
+- conclusion: The role is live
+  attack: Board may be cached or the posting stale (published 2026-09-11, over two months ago)
+  result: Board queried live 2026-11-19, isListed true. Apply form not opened, so a hidden closure is not excluded. Age suggests it may still be unfilled or the board is not updated.
+  status: holds, caveat
+- conclusion: The role is truly onsite
+  attack: Text may be copied while practice is flexible
+  result: Ashby workplace type OnSite and text "five days a week" agree, and the career page repeats it. No source shows flexibility.
+  status: holds
+- conclusion: The company is growing fast
+  attack: Seven-figure annual recurring revenue and 11 open roles may be inflated claims
+  result: Revenue is company supplied with no figure. The 11 open roles are observed on the board, which supports hiring intent but not revenue. Funding appears in several outlets, but most repeat one press release.
+  status: partly holds, revenue unverified
+- conclusion: Seed is 9.8 million dollars
+  attack: HackerNoon says 98 million
+  result: Body of that article and every other source say 9.8 million; treated as headline typo.
+  status: holds
+- conclusion: Rival pressure is the biggest risk
+  attack: Only excerpts support rival strength; Forgepoint might serve a niche rivals miss
+  result: Rivals exist and are funded, but no source shows head to head losses or wins. Ranking is conditional and inferred.
+  status: weak, kept as conditional
+- conclusion: Content is a campaign, not an engine
+  attack: Only 17 of 28 posts were visible, so gaps may be filled by unseen posts
+  result: Seven April 2026 posts observed; March 2026 and Feb to Jul 2025 empty in the visible set. The 11 unseen posts may close gaps. LinkedIn and X not reached, where activity may be steadier.
+  status: weak
+- conclusion: The technical bar is a gap for Rahul
+  attack: The posting might accept an assisted builder using Clay and low-code
+  result: Text says script, call interfaces, own production reliability; bonus names Clay and Apollo. No years required. Rahul's level against this is unmeasured; treat as gap needing a test, not a rejection.
+  status: holds, caveat

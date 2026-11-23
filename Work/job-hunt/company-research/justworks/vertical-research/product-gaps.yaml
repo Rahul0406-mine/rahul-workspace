@@ -1,0 +1,27 @@
+checked: '2026-11-19'
+label: conditional gaps inferred from the posting, reviews and market; not proven failures
+gaps:
+- id: jw-g01
+  gap: Customer support speed and communication channels draw repeated complaints on review sites, in a category where a service heavy rival (TriNet, Insperity) sells on support.
+  evidence: claimed by reviewers; counts only
+  source: s-09
+- id: jw-g02
+  gap: High per employee fees and cost increases at renewal are named in about 29 reviews each, while Gusto sells a lower cost payroll only route.
+  evidence: claimed by reviewers
+  source: s-09, s-08
+- id: jw-g03
+  gap: About 90 percent of 2021 revenue was insurance and benefits pass through at about 10.8 percent gross margin, so growth depends on attaching software and payroll revenue.
+  evidence: claimed, Sacra, dated
+  source: s-03
+- id: jw-g04
+  gap: Several sales motions with one marketing and lead system in progress; hiring suggests intake, scoring and routing are still being rebuilt (the posting says manual steps should be replaced by agents).
+  evidence: inferred from postings
+  source: s-01, s-06
+- id: jw-g05
+  gap: Search and answer engine results for "Justworks alternatives" and "Justworks vs" are held by affiliate and competitor pages (Rippling blog, review sites), not by Justworks.
+  evidence: inferred from search results returned 2026-11-19; rank and share not measured
+  source: s-08
+- id: jw-g06
+  gap: The Justworks MCP exists for administrators but its depth (read only or actions, which tools) was not read.
+  evidence: unknown
+  source: s-07

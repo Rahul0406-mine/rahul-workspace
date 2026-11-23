@@ -1,0 +1,46 @@
+checked: '2026-11-14'
+limit: First pass. Rival pages were not opened; reviews, social posts and customers were not reached. No independent review.
+findings:
+- id: tr-f01
+  finding: 'Identity confirmed: the vertical is healthcare administrative automation, centred on prior authorization, intake and appeals for specialty and infusion providers.'
+  type: observed
+  claims:
+  - tr-c04
+- id: tr-f02
+  finding: The 17 million dollar funding figure could not be verified. Public databases show 500 thousand dollars total and a masked January 2026 Series A; the same number belongs to a different company (SamaCare, 2024). Treat funding as unknown until a Trellis announcement is found.
+  type: inference
+  claims:
+  - tr-c05
+- id: tr-f03
+  finding: The company publishes strong outcome numbers (95 percent first pass approval, 10 times revenue growth, billions processed) but names no customer and gives no method. For regulated buyers this is an open proof gap and also the content the GTM engineer would be asked to back up.
+  type: observed and inferred
+  claims:
+  - tr-c07
+  - tr-c08
+  - tr-c09
+  - tr-c10
+  - tr-c11
+- id: tr-f04
+  finding: 'The sales team is being built at the same moment: four account executive roles at 250 thousand to 300 thousand and two strategic sales directors are open beside this role, which is the first outbound engine. Pipeline supply has to keep up with that seller capacity.'
+  type: inferred from observed postings
+  claims:
+  - tr-c16
+- id: tr-f05
+  finding: 'The market is crowded and funded: Mandolin (40 million), Forus (150 million Series C), Silna (27 million), SamaCare (17 million), Cohere Health (payer side) and Infinitus (voice calls). Trellis positions on computer-use agents and a human-escalation loop.'
+  type: third party claim, excerpts
+  claims:
+  - tr-c13
+  - tr-c14
+- id: tr-f06
+  finding: The role is onsite in San Francisco with an unresolved remote (United States) secondary location. Pay is on-target earnings 100 thousand to 175 thousand with an unknown base. It asks for 2 or more years and pipeline with numbers.
+  type: observed
+  claims:
+  - tr-c02
+  - tr-c03
+  - tr-c19
+- id: tr-f07
+  finding: The blog shows a burst of buyer education in July 2025 and little dated output after, on the first page read. A November 2026 founder post exists on the post page, but the index shows a conflicting date.
+  type: observed, partial
+  claims:
+  - tr-c14-conflict
+  - tr-c15

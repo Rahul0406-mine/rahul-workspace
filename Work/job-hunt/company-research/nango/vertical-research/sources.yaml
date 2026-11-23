@@ -1,0 +1,156 @@
+checked: 2026-11-13
+note: "Search queries run 2026-11-13 with tavily and exa. Retrieval state: read = full page through exa fetch; excerpt = search excerpt only. Reddit, X posts beyond the profile page, Hacker News threads on Nango, Trustpilot and full G2 reviews were not opened."
+sources:
+  - id: ns-01
+    url: 'https://jobs.ashbyhq.com/Nango/b75bf05a-6f97-4ddf-ac91-d036163110d4'
+    what: role posting
+    state: read
+  - id: ns-02
+    url: 'https://nango.dev'
+    what: homepage
+    state: read
+  - id: ns-03
+    url: 'https://nango.dev/pricing'
+    what: pricing page
+    state: read
+  - id: ns-04
+    url: 'https://www.gradient.com/blog/posts/nango-integration-infrastructure-ai-agents'
+    what: seed investor post 2026-03-23
+    state: read
+  - id: ns-05
+    url: 'https://github.com/NangoHQ/nango'
+    what: repository page
+    state: read
+  - id: ns-06
+    url: 'https://nango.dev/blog'
+    what: company blog index (latest 2026-11-13)
+    state: read
+  - id: ns-07
+    url: 'https://github.com/NangoHQ/nango/issues/5536'
+    what: issue asking what free self-hosting limits
+    state: excerpt
+  - id: ns-08
+    url: 'https://getknit.dev/blog/nango-review-evaluation-integration-platform'
+    what: Knit (rival) evaluation, 2026-10-13
+    state: excerpt
+  - id: ns-09
+    url: 'https://www.merge.dev/blog/composio-vs-nango'
+    what: Merge (rival) comparison
+    state: excerpt
+  - id: ns-10
+    url: 'https://workos.com/blog/pipes-vs-nango-composio-arcade-paragon-and-merge'
+    what: WorkOS comparison with prices
+    state: excerpt
+  - id: ns-11
+    url: 'https://unified.to/blog/which_unified_api_solutions_have_a_usage_based_pricing_model'
+    what: Unified.to (rival) pricing comparison Oct 2026
+    state: excerpt
+  - id: ns-12
+    url: 'https://composio.dev/content/nango-alternatives-ai-agents'
+    what: Composio (rival) 'Nango alternatives' page
+    state: excerpt
+  - id: ns-13
+    url: 'https://www.scalekit.com/blog/nango-alternatives'
+    what: Scalekit (rival) 'Nango alternatives' page
+    state: excerpt
+  - id: ns-14
+    url: 'https://www.cbinsights.com/company/nango'
+    what: CB Insights profile with seed amount
+    state: excerpt
+  - id: ns-15
+    url: 'https://x.com/rguldener'
+    what: chief executive X profile
+    state: excerpt
+  - id: ns-16
+    url: 'https://releasebot.io/updates/nango'
+    what: 'release notes mirror (Oct 2026: 52 new integrations)'
+    state: excerpt
+  - id: ns-17
+    url: 'https://www.g2.com/sellers/nango'
+    what: G2 seller page
+    state: excerpt
+  - id: ns-18
+    url: 'https://www.ycombinator.com/companies/nango'
+    what: Y Combinator profile and job list
+    state: excerpt
+  - id: ns-19
+    url: 'https://newsroom.workday.com/2025-11-19-Workday-Signs-Definitive-Agreement-to-Acquire-Pipedream'
+    what: Workday to acquire Pipedream
+    state: excerpt
+  - id: ns-20
+    url: 'https://okara.ai/blog/composio-revenue-growth'
+    what: Composio funding and usage (third party)
+    state: excerpt
+  - id: ns-21
+    url: https://github.com/NangoHQ/nango/issues/5536
+    what: issue 5536 full thread, 20 timeline items to 2026-11-09
+    state: full-read (tavily extract)
+  - id: ns-22
+    url: https://www.reddit.com/r/webdev/comments/1f9ugv2/zapier_n8n_nango_merge
+    what: Reddit thread (r/SaaS 1jxhny1) Questions on iPaaS and product integration platforms; read through tavily search with raw content (direct extract, exa fetch and old.reddit all blocked)
+    url_actual: https://www.reddit.com/r/SaaS/comments/1jxhny1/questions_on_ipaasproduct_integration_platforms
+    state: full-read
+  - id: ns-23
+    url: https://www.reddit.com/r/SaaS/comments/199r95q/integration_pain_merge_vs_kombo_vs_nango_vs
+    what: Reddit thread Zapier N8N Nango Merge (r/webdev) and r/SaaS integration pain thread
+    state: unreachable (search result returned empty body; tavily extract, exa fetch, old.reddit.com all blocked)
+  - id: ns-24
+    url: https://www.reddit.com/user/nango-robin
+    what: Nango co-founder Reddit profile (snippet says 500+ teams building agent integrations, a survey)
+    state: excerpt only
+  - id: ns-25
+    url: https://www.merge.dev/blog/nango-pricing
+    what: Merge (rival) post on Nango pricing, older price shape
+    state: excerpt
+  - id: ns-29
+    url: https://news.ycombinator.com/item?id=40158481
+    what: Launch HN Nango, 2024-04-25, full thread (tavily extract, 168k characters)
+    state: full-read
+  - id: ns-30
+    url: https://news.ycombinator.com/item?id=44316875
+    what: 'HN comment: Nango is cool but pricing is quite high at scale (2025-06-19)'
+    state: excerpt (extract returned no body)
+  - id: ns-31
+    url: https://news.ycombinator.com/item?id=46918379
+    what: HN comment calling Merge, Nango, Composio commodity
+    state: excerpt
+  - id: ns-32
+    url: https://www.reddit.com/r/b2b_sales/comments/1pk3oxq/mergedev_reviews_or_merge_alternatives_context
+    what: 'Reddit snippets: b2b_sales merge alternatives, mcp usage thread, nocode enterprise OS thread, hermesagent Composio allegation'
+    state: excerpt
+  - id: ns-33
+    url: https://nango.dev/docs/guides/platform/self-hosting/self-hosting
+    what: Nango self-hosting docs with feature table
+    state: full-read
+  - id: ns-34
+    url: https://nango.dev/docs/guides/platform/free-self-hosting/configuration
+    what: Link given in README and issue 5536
+    state: unreachable (404)
+  - id: ns-35
+    url: https://nango.dev/blog/best-self-hosted-api-integration-platforms-for-ai-agents
+    what: Nango blog self-hosted comparison; also byoc-vs-self-hosted and best-enterprise-grade pages
+    state: excerpt
+  - id: ns-36
+    url: https://nango.dev/docs/guides/platform/webhooks-from-nango
+    what: Nango docs, webhooks from Nango, retries and timeout
+    state: excerpt
+  - id: ns-37
+    url: https://github.com/NangoHQ/nango/releases
+    what: Nango releases, CHANGELOG.md and managed-image-releases changelog; self-managed docs page
+    state: excerpt
+  - id: ns-38
+    url: https://www.arcade.dev/pricing
+    what: Arcade pricing
+    state: full-read
+  - id: ns-39
+    url: https://composio.dev/pricing
+    what: Composio pricing
+    state: excerpt
+  - id: ns-40
+    url: https://www.merge.dev/pricing
+    what: Merge pricing
+    state: excerpt
+  - id: ns-41
+    url: https://www.useparagon.com/pricing
+    what: Paragon pricing
+    state: excerpt

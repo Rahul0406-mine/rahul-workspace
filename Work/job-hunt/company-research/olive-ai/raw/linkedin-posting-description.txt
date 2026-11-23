@@ -1,0 +1,795 @@
+Go-to-Market Engineer at Olive AI  -  India | LinkedIn Jobs 
+
+ Skip to main content
+
+ Go-to-Market Engineer
+
+ Olive AI 
+
+ India 
+
+ Apply
+
+ Join or sign in to find your next job
+
+ Join to apply for the Go-to-Market Engineer role at Olive AI 
+
+ Email or phone
+
+ Password
+
+ Show 
+
+ Forgot password? 
+
+ Sign in
+
+ Sign in with Email 
+
+ or
+
+ New to LinkedIn? Join now 
+
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .
+
+ Go-to-Market Engineer
+
+ Olive AI
+
+ India
+
+ 4 days ago
+
+ 175 applicants
+
+ See who Olive AI has hired for this role
+
+ Apply
+
+ Join or sign in to find your next job
+
+ Join to apply for the Go-to-Market Engineer role at Olive AI 
+
+ Email or phone
+
+ Password
+
+ Show 
+
+ Forgot password? 
+
+ Sign in
+
+ Sign in with Email 
+
+ or
+
+ New to LinkedIn? Join now 
+
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .
+
+ Save
+
+ Report this job
+
+ Use AI to assess how you fit
+
+ Get AI-powered advice on this job and more exclusive features.
+
+ Am I a good fit for this job? 
+
+ Tailor my resume 
+
+ Sign in to access AI-powered advices
+
+ Email or phone
+
+ Password
+
+ Show 
+
+ Forgot password? 
+
+ Sign in
+
+ Sign in with Email 
+
+ or
+
+ New to LinkedIn? Join now 
+
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .
+
+ Sign in to evaluate your skills
+
+ Email or phone
+
+ Password
+
+ Show 
+
+ Forgot password? 
+
+ Sign in
+
+ Sign in with Email 
+
+ or
+
+ New to LinkedIn? Join now 
+
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .
+
+ Sign in to tailor your resume
+
+ Email or phone
+
+ Password
+
+ Show 
+
+ Forgot password? 
+
+ Sign in
+
+ Sign in with Email 
+
+ or
+
+ New to LinkedIn? Join now 
+
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .
+
+ About Olive AI 
+
+ Olive AI is an AI-native go-to-market company for startups that are ready to scale. We design and run the outbound engine for our clients: finding the right accounts, enriching and qualifying them, writing signal-based copy, and putting it in front of buyers across email and LinkedIn. We work with YC- and a16z-backed companies, staffing dedicated GTM engineers to each account so clients get speed and real pipeline, not a slide deck.
+
+ The role 
+ You will own the technical side of outbound for a portfolio of 2–4 client accounts. That means turning a client's ICP into a live, data-driven campaign: building the lists, wiring the enrichment and signal workflows, launching sequences on healthy infrastructure, and iterating weekly on what the numbers say.
+ This is a builder role, not a ticket queue. You will work directly with the founding team and with clients, and the playbooks you build become how Olive runs GTM for every startup we take on.
+
+ What you'll do 
+ Translate client ICPs into concrete filters: firmographics, technographics, hiring and funding signals, and decision-maker titles
+ Build and maintain lead lists and enrichment tables in Clay (or similar), with waterfall enrichment and email verification
+ Design signal-based workflows (job changes, funding rounds, website visitors, tech installs) that trigger timely outreach
+ Launch and manage cold email and LinkedIn campaigns, including sequencing, A/B tests, and an 80/20 mix of general and signal-based copy
+ Set up and monitor sending infrastructure: domains, inboxes, warm-up, SPF/DKIM/DMARC, and deliverability health
+ Automate repeatable work in n8n, Make, or Zapier, and use LLM prompts to research accounts and personalize at scale
+ Report weekly on open, reply, positive-reply, and meeting rates, and turn the results into the next experiment
+ Join client calls to scope campaigns, present results, and recommend what to change
+ Document every workflow so it can be reused across accounts
+
+ What we're looking for 
+ 1+ years of experience as a GTM engineer, ideally at a startup or agency
+ Hands-on experience building enrichment tables and lead lists in Clay or a comparable tool
+ You have launched cold email and LinkedIn campaigns yourself and can explain why one performed better than another
+ Experience with LinkedIn outreach automation and multichannel sequencing
+ Working knowledge of email deliverability and sending infrastructure
+ Comfort with automation tools (n8n, Make, or Zapier) and with APIs, webhooks, and JSON
+ Experience using LLMs in production workflows: prompting for research, classification, and personalization
+ Basic Python or JavaScript for scripts and data cleanup
+ CRM administration in HubSpot or Salesforce
+ Experience selling to, or working at, venture-backed B2B SaaS startups
+ Agency experience juggling several clients at once
+ Clear written communication, including writing cold copy that sounds like a person
+ Ownership: you manage multiple accounts, hit turnaround times, and flag problems early
+
+ Show more
+
+ Show less
+
+ Seniority level
+
+ Entry level
+
+ Employment type
+
+ Full-time
+
+ Industries
+
+ Technology, Information and Internet
+
+ Referrals increase your chances of interviewing at Olive AI by 2x
+
+ See who you know
+
+ Get notified about new Engineer jobs in India .
+
+ Sign in to create job alert
+
+ Similar jobs
+
+ Go to market-GTM Engineer
+
+ Go to market-GTM Engineer
+
+ MVP1 Ventures
+
+ India
+
+ 6 days ago
+
+ Forward Deployed Engineer (Remote) (India time zones)
+
+ Forward Deployed Engineer (Remote) (India time zones)
+
+ SigNoz
+
+ India
+
+ 1 year ago
+
+ GTM Engineer / Founder's office (Remote)
+
+ GTM Engineer / Founder's office (Remote)
+
+ LocalOps Inc
+
+ India
+
+ 3 months ago
+
+ AI GTM Engineer
+
+ AI GTM Engineer
+
+ SigNoz
+
+ India
+
+ 3 months ago
+
+ Technical Partnerships Engineer - Lead
+
+ Technical Partnerships Engineer - Lead
+
+ Aurora
+
+ India
+
+ 2 days ago
+
+ Sr. GTM Engineer
+
+ Sr. GTM Engineer
+
+ Firework
+
+ India
+
+ 3 months ago
+
+ Senior Solutions Engineer
+
+ Senior Solutions Engineer
+
+ GitHub
+
+ India
+
+ 4 days ago
+
+ Forward Deployed Engineer
+
+ Forward Deployed Engineer
+
+ Attentive.ai
+
+ India
+
+ 6 months ago
+
+ Developer Relations Engineer
+
+ Developer Relations Engineer
+
+ Aurora
+
+ India
+
+ 2 days ago
+
+ Partner Solution Engineer (GSI focused)
+
+ Partner Solution Engineer (GSI focused)
+
+ Hyland
+
+ India
+
+ 5 days ago
+
+ Developer Relations Engineer (DevRel)
+
+ Developer Relations Engineer (DevRel)
+
+ Nugen
+
+ Itanagar, Arunachal Pradesh, India
+
+ 5 months ago
+
+ Platform Engineer
+
+ Platform Engineer
+
+ Outmarket AI
+
+ India
+
+ 4 months ago
+
+ Site Reliability Engineer - APAC
+
+ Site Reliability Engineer - APAC
+
+ Tyk
+
+ India
+
+ 3 months ago
+
+ Platform Engineer II
+
+ Platform Engineer II
+
+ Precisely
+
+ India
+
+ 2 weeks ago
+
+ Deployment Engineer
+
+ Deployment Engineer
+
+ Maxima
+
+ Bengaluru, Karnataka, India
+
+ 2 months ago
+
+ Solution Engineer : Delhi
+
+ Solution Engineer : Delhi
+
+ DevRev
+
+ India
+
+ 2 days ago
+
+ Forward Deployed Engineer - Agents(Remote)
+
+ Forward Deployed Engineer - Agents(Remote)
+
+ Level AI
+
+ India
+
+ 1 week ago
+
+ Senior Sales Engineer - India
+
+ Senior Sales Engineer - India
+
+ LaunchDarkly
+
+ Bangalore Urban, Karnataka, India
+
+ 1 week ago
+
+ Software Engineer, Delivery : Release
+
+ Software Engineer, Delivery : Release
+
+ GitLab
+
+ Bengaluru, Karnataka, India
+
+ 23 hours ago
+
+ GTM Engineer
+
+ GTM Engineer
+
+ Refold AI
+
+ Bengaluru, Karnataka, India
+
+ 4 months ago
+
+ Implementation Engineer
+
+ Implementation Engineer
+
+ Speedcast
+
+ India
+
+ 1 day ago
+
+ RevOps Engineer
+
+ RevOps Engineer
+
+ Emergence
+
+ India
+
+ 1 month ago
+
+ Release Engineer - Data Plane Internal Tooling and Productivity
+
+ Release Engineer - Data Plane Internal Tooling and Productivity
+
+ ClickHouse
+
+ Bengaluru, Karnataka, India
+
+ 1 week ago
+
+ Platform Engineer I
+
+ Platform Engineer I
+
+ Precisely
+
+ India
+
+ 2 weeks ago
+
+ Staff Engineer - CRM & Automation
+
+ Staff Engineer - CRM & Automation
+
+ HighLevel
+
+ India
+
+ 2 weeks ago
+
+ Forward Deployed Engineer (TypeScript + AI) - Remote - India
+
+ Forward Deployed Engineer (TypeScript + AI) - Remote - India
+
+ FullStack
+
+ India
+
+ 6 days ago
+
+ Backend Engineer (Remote - India)
+
+ Backend Engineer (Remote - India)
+
+ LocalOps Inc
+
+ India
+
+ 1 month ago
+
+ Show more jobs like this
+
+ Show fewer jobs like this
+
+ People also viewed
+
+ Lead Technical Onboarding Engineer
+
+ Lead Technical Onboarding Engineer
+
+ Neo4j
+
+ Bengaluru, Karnataka, India
+
+ 1 week ago
+
+ Lead Technical Onboarding Engineer
+
+ Lead Technical Onboarding Engineer
+
+ Neo4j
+
+ Mumbai, Maharashtra, India
+
+ 1 week ago
+
+ Platform Engineer
+
+ Platform Engineer
+
+ CloudRaft
+
+ India
+
+ 2 months ago
+
+ Technical Operations & AI Automation Engineer - (India/Remote)
+
+ Technical Operations & AI Automation Engineer - (India/Remote)
+
+ Peakflo (YC W22)
+
+ India
+
+ ₹1,200,000.00
+ -
+ ₹1,600,000.00
+
+ 8 months ago
+
+ LLMops Engineer
+
+ LLMops Engineer
+
+ Udemy
+
+ India
+
+ 1 day ago
+
+ Technical Solutions Engineer
+
+ Technical Solutions Engineer
+
+ Kapalins
+
+ India
+
+ ₹1,200,000.00
+ -
+ ₹2,000,000.00
+
+ 3 weeks ago
+
+ Customer Success Engineer, India
+
+ Customer Success Engineer, India
+
+ GitLab
+
+ Mumbai Metropolitan Region
+
+ 3 days ago
+
+ LLMops Engineer
+
+ LLMops Engineer
+
+ Coursera
+
+ India
+
+ 6 days ago
+
+ Enterprise Sales Engineer - India
+
+ Enterprise Sales Engineer - India
+
+ Chainguard
+
+ India
+
+ 2 weeks ago
+
+ Production Support Engineer
+
+ Production Support Engineer
+
+ Hupo
+
+ India
+
+ 2 weeks ago
+
+ Similar Searches
+
+ Site Civil Engineer jobs
+
+ 1,589 open jobs
+
+ Data Engineer jobs
+
+ 28,941 open jobs
+
+ Software Engineer jobs
+
+ 59,663 open jobs
+
+ Java Software Engineer jobs
+
+ 11,988 open jobs
+
+ Senior Reservoir Engineer jobs
+
+ 24 open jobs
+
+ Civil Engineer jobs
+
+ 1,413 open jobs
+
+ Electrical Software Engineer jobs
+
+ 49,440 open jobs
+
+ Developer jobs
+
+ 73,513 open jobs
+
+ Senior Data Engineer jobs
+
+ 13,563 open jobs
+
+ Senior Software Engineer jobs
+
+ 18,207 open jobs
+
+ Full Stack Engineer jobs
+
+ 4,505 open jobs
+
+ Graduate Civil Engineer jobs
+
+ 479 open jobs
+
+ Site Reliability Engineer jobs
+
+ 25,766 open jobs
+
+ Associate Software Engineer jobs
+
+ 52,154 open jobs
+
+ Machine Learning Engineer jobs
+
+ 23,895 open jobs
+
+ Mechanical Engineer jobs
+
+ 2,806 open jobs
+
+ Python Developer jobs
+
+ 12,759 open jobs
+
+ Roads Engineer jobs
+
+ 686 open jobs
+
+ Big Data Developer jobs
+
+ 4,914 open jobs
+
+ Network Engineer jobs
+
+ 23,427 open jobs
+
+ Senior Network Engineer jobs
+
+ 1,683 open jobs
+
+ Engineer in Training jobs
+
+ 10,172 open jobs
+
+ Design Verification Engineer jobs
+
+ 987 open jobs
+
+ Junior Software Engineer jobs
+
+ 52,787 open jobs
+
+ Graduate Software Engineer jobs
+
+ 49,285 open jobs
+
+ Show more
+
+ Show less
+
+ Explore top content on LinkedIn
+
+ Find curated posts and insights for relevant topics all in one place.
+
+ View top content
+
+ More searches
+
+ More searches
+
+ Archetype jobs
+
+ VMS jobs
+
+ Site Civil Engineer jobs
+
+ ADDA.io jobs
+
+ Data Engineer jobs
+
+ Software Engineer jobs
+
+ Java Software Engineer jobs
+
+ Senior Reservoir Engineer jobs
+
+ Civil Engineer jobs
+
+ Electrical Software Engineer jobs
+
+ Developer jobs
+
+ Senior Data Engineer jobs
+
+ Senior Software Engineer jobs
+
+ Full Stack Engineer jobs
+
+ Graduate Civil Engineer jobs
+
+ Site Reliability Engineer jobs
+
+ Associate Software Engineer jobs
+
+ Machine Learning Engineer jobs
+
+ Mechanical Engineer jobs
+
+ Python Developer jobs
+
+ Roads Engineer jobs
+
+ Big Data Developer jobs
+
+ Network Engineer jobs
+
+ Senior Network Engineer jobs
+
+ Engineer in Training jobs
+
+ Design Verification Engineer jobs
+
+ Junior Software Engineer jobs
+
+ Graduate Software Engineer jobs
+
+ Senior Site Engineer jobs
+
+ Senior Geotechnical Engineer jobs
+
+ Chemical Engineer jobs
+
+ Network Security Engineer jobs
+
+ Platform Engineer jobs
+
+ Graduate Structural Engineer jobs
+
+ Graduate Engineer jobs
+
+ Performance Test Engineer jobs
+
+ Junior Engineer jobs
+
+ Office Engineer jobs
+
+ Software Test Engineer jobs
+
+ Project Engineer jobs
+
+ Piping Design Engineer jobs
+
+ Junior Civil Engineer jobs
+
+ Embedded Software Engineer jobs
+
+ Student Software Engineer jobs
+
+ Hadoop Developer jobs
+
+ Structural Engineer jobs
+
+ Perfo

@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+stage_note: 'Product similarity only. All entries from search results and comparison pages written mostly by rival vendors (Statsig, Amplitude, Ringly); pages not opened. Stage and size not checked per rival. No analyst ranking reached.'
+detailed_set: [Optimizely, AB Tasty, VWO, Statsig]
+competitors:
+- {name: Optimizely, offer: 'web experimentation, feature experimentation, content management and commerce suite', serves: mid-market and enterprise, kind: product direct, evidence: ks-07, state: result list only}
+- {name: AB Tasty, offer: 'experimentation and personalization, also French; most direct European peer', serves: marketing teams, kind: product direct, evidence: ks-07, state: result list only}
+- {name: VWO (Wingify), offer: 'testing, insights, personalization', serves: mid-market, kind: product direct, evidence: ks-07, state: result list only}
+- {name: Statsig, offer: 'product experimentation and feature flags for engineering teams', serves: product and engineering, kind: product partial, evidence: ks-07, state: result list only}
+- {name: Adobe Target, offer: 'personalization inside the Adobe suite', serves: enterprise, kind: product direct, evidence: ks-07, state: result list only}
+- {name: Dynamic Yield, offer: 'personalization and recommendations', serves: retail and enterprise, kind: product partial, evidence: not opened, state: named from memory, unverified}
+- {name: LaunchDarkly, offer: 'feature management and experimentation', serves: engineering, kind: product partial, evidence: not opened, state: named from memory, unverified}
+- {name: DevCycle, offer: 'feature flags', serves: engineering, kind: product partial, evidence: ks-07, state: result list only}
+- {name: GrowthBook, offer: 'open source experimentation', serves: engineering, kind: open source, evidence: not opened, state: named from memory, unverified}
+- {name: PostHog, offer: 'product analytics with experiments', serves: product teams, kind: product partial, evidence: ks-07, state: result list only}
+- {name: Convert, offer: 'privacy oriented A/B testing', serves: agencies and mid-market, kind: product direct, evidence: ks-07, state: result list only}
+- {name: Amplitude Experiment, offer: 'experimentation inside analytics', serves: product teams, kind: product partial, evidence: ks-07, state: result list only}
+- {name: Maxymizely, offer: 'small testing tool', serves: small teams, kind: product partial, evidence: ks-07, state: name only}
+- {name: Webtrends Optimize, offer: 'testing and personalization', serves: enterprise, kind: product partial, evidence: ks-07, state: name only}
+- {name: Eppo, offer: 'warehouse native experimentation', serves: data teams, kind: product partial, evidence: not opened, state: named from memory, unverified}
+differentiation_claimed_by_kameleoon: 'marketing friendly visual editor plus engineering features, prompt-based test building, privacy and speed claims. Rival pages say Statsig is for engineers and Kameleoon for marketers (claimed by a competitor).'

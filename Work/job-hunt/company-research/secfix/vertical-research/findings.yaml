@@ -1,0 +1,226 @@
+company: Secfix
+written: '2026-11-12'
+status: Bounded local corrections after recorded second review; no new external retrieval or overall study
+  pass; validation pending.
+status_labels: observed, claimed, inferred, unknown
+conflicts_resolved:
+- conflict: Secfix founding year 2021 versus 2025
+  result: 2021, resolved from the company About page and a dated 2021 university news item. 2025 appears in
+    one tracker record only; 2020 appears in two trackers.
+  claims:
+  - vr-sf-21
+  status: observed
+  status_label: observed
+- conflict: SectorPunk says Berlin and Y Combinator
+  result: Not supported. Registered seat is Munich with offices in Berlin and London; no source links Secfix
+    to Y Combinator; investors are Alstin, Bayern Kapital, neosfer, Octopus (seed led by Octopus, March 2023,
+    per tech.eu and the Secfix seed release). The seed release also names the founders of Blair (Y Combinator
+    summer 2019) as angels, so a Y Combinator alumni link exists but Y Combinator itself is not an investor.
+    Y Combinator is listed by Vanta, a likely mix up (inference).
+  claims:
+  - vr-sf-22
+  - vr-sf-23
+  status: observed for seat and investors; absence of Y Combinator is from a limited search
+  status_label: observed
+where_sources_agree:
+- finding: Platform price is the dominant buyer complaint at the top of the category, and cheaper challengers
+    are recommended to small companies.
+  claims:
+  - vr-sf-06
+  - vr-sf-07
+  - vr-sf-08
+  - vr-sf-14
+  - vr-sf-16
+  status: observed in several buyer statements; vendors repeat it
+- finding: 'Software does not remove the work: evidence, policies and reviews still need staff or an expert.'
+  claims:
+  - vr-sf-09
+  - vr-sf-10
+  - vr-sf-11
+  - vr-sf-13
+  status: observed, from customers and consultants; claims 08, 09 and 10 are three comments in one Reddit thread
+    (V04), so count them as one thread, not three buyers; claim 11 is a second thread (V05) and claim 13 a
+    consultant post
+  status_label: observed
+- finding: Small buyers in Europe now have public price alternatives (Valiido, ComplyJet, CisScan, SimpleAudit;
+    Comp AI and Hicomply prices remain unverified), a Berlin rival with a matching founding year but full stage
+    similarity unconfirmed (heyData) and a Munich rival with the same platform plus experts model (Kertos).
+    Secfix publishes no price.
+  claims:
+  - vr-sf-25
+  - vr-sf-26
+  - vr-sf-27
+  - vr-sf-28
+  status: observed on competitor own pages; interested speakers
+where_everyone_is_blind:
+- blind_spot: 'Earlier sparse-customer-evidence conclusion withdrawn: reopened G2 has readable customer accounts.
+    Full review population and independently measured outcomes remain unknown.'
+  claims:
+  - customer-review-sample-reopened
+  status: unknown; absence in a limited search
+  status_label: unknown
+- blind_spot: Time and cost saved by the Secfix model (platform plus experts) has no independent test. Savings
+    figures in the category come from vendors or vendor paid studies.
+  claims:
+  - vr-sf-15
+  - vr-sf-18
+  status: unknown
+  status_label: unknown
+- blind_spot: Europe specific buyer talk (ISO 27001, TISAX, NIS2) is mostly missing from English sources; German
+    language forums were not searched in either pass.
+  claims: []
+  status: unknown
+  status_label: unknown
+  note: not reached
+industry_beliefs:
+- belief: Automation cuts compliance work by 80 to 90 percent.
+  falsifier: Independent measurement shows evidence work falls far less, or total cost per year does not fall
+    because more audits are run.
+  evidence_against:
+  - vr-sf-15
+  - vr-sf-12
+  - vr-sf-11
+  evidence_for:
+  - vr-sf-10
+  status: contested
+  status_label: inferred
+- belief: A platform is needed even for a first certificate.
+  falsifier: Small teams pass a first audit with a spreadsheet at lower cost.
+  evidence_against:
+  - vr-sf-11
+  - vr-sf-16
+  - vr-sf-19
+  - vr-sf-20
+  evidence_for:
+  - vr-sf-10
+  status: contested
+  status_label: inferred
+  note: Opponents partly sell services
+- belief: Software plus human experts beats software alone.
+  falsifier: Expert hours do not shorten time to certificate, or auditors reject all in one bundles.
+  evidence_against:
+  - vr-sf-09
+  evidence_for:
+  - vr-sf-09
+  - vr-sf-18
+  status_label: unknown
+  status: unresolved; one warning about accounting body rules concerns the SOC 2 audit and may not apply to
+    ISO 27001
+unbuilt_or_weakly_served_pains:
+- pain: Transparent, forecastable pricing and renewals for small companies.
+  claims:
+  - vr-sf-14
+  - vr-sf-13
+  - vr-sf-17
+  status_label: claimed
+  status: claimed by buyers; Secfix publishes no price (research.md)
+- pain: Proof that the green dashboard matches reality (a human check of evidence).
+  claims:
+  - vr-sf-12
+  status: single consultant, interested
+  status_label: claimed
+- pain: 'Prompt, helpful response when a buyer is ready to buy: one buyer account describes a leader vendor
+    that never answered after several attempts.'
+  claims:
+  - vr-sf-14
+  status: single account, relevant to routing and lead response; no source says Secfix has this problem
+  status_label: claimed
+what_winners_know_that_customers_dont_say:
+- hypothesis: Many buyers need the certificate for one enterprise deal, not a program. Vendors sell a program.
+    The moment a deal asks for a report is the trigger.
+  claims:
+  - vr-sf-11
+  - vr-sf-13
+  status: inferred, hypothesis only
+  status_label: inferred
+adversarial_test:
+  method: 'Strongest case against Secfix''s focus (European small and mid-sized companies, ISO 27001 first,
+    software plus experts, sales led), then the strongest case for it, per round. Three rounds, assistant alone,
+    no reviewer. Each round lists evidence against, evidence for, and a defence of the proposed solution as
+    well as the problem. Defences are the assistant''s inference (status_label: inferred), not findings.'
+  rounds:
+  - round: 1
+    case_against: 'Skeptical investor: category leaders already cut prices, challengers undercut on price,
+      and AI tools produce policies for free. A small European player with no public price and almost no independent
+      buyer voice has no moat; software plus experts is a services business with services margins.'
+    evidence_against:
+    - vr-sf-03
+    - vr-sf-06
+    - vr-sf-16
+    - vr-sf-20
+    - vr-sf-01
+    evidence_for:
+    - vr-sf-09
+    - vr-sf-10
+    - vr-sf-11
+    - vr-sf-13
+    case_for_and_solution: 'Buyers and consultants say the software alone leaves the work with the customer
+      (vr-sf-09, 10, 11, 13); a tool plus expert service is what one cancelling buyer asked for. The proposed
+      solution (expert layer, chief information security officer as a service) answers that named pain, and
+      the same evidence shows price alone is not the only axis. Defence: compete on finished certificate, not
+      on tool price.'
+    result: Holds in part. Price pressure and rivals are observed. Secfix stage and margin facts are unknown,
+      and this research cannot show retention or margin. The solution defence rests on a single Reddit thread
+      and consultants who sell services, so it is weak.
+    status_label: inferred
+  - round: 2
+    case_against: Certificate demand is a one time spike; customers churn after the first certificate, and
+      consultants say a spreadsheet is enough. Europe focus is a narrow market.
+    evidence_against:
+    - vr-sf-11
+    - vr-sf-13
+    - vr-sf-19
+    evidence_for:
+    - vr-sf-18
+    - vr-sf-10
+    - vr-sf-25
+    - vr-sf-28
+    case_for_and_solution: 'Secfix says customers met growing demands after first certification (vr-sf-18,
+      company claim). Two European rivals moved toward NIS2, DORA and combined models (vr-sf-25, vr-sf-28),
+      which suggests rivals see recurring regulatory demand. Solution: sell ongoing security leadership after
+      the certificate, which is exactly the chief information security officer as a service move. Defence:
+      renewals and new regulation, not one certificate, are the revenue.'
+    result: 'Holds in part. Secfix itself says customers stayed after certification, but that is its own claim.
+      Regulation (NIS2, DORA) could keep demand, but no buyer source here confirms it. Narrow: treat expansion
+      after certificate as unproven.'
+    status_label: inferred
+  - round: 3
+    case_against: 'Skeptical investor: the combined model is not unique (Kertos raised 14 million euros on
+      the same platform plus experts idea; heyData already states 2,500 customers and a Series A), and price
+      transparent rivals start under 150 euros a month. A sales led company that hides its price loses small
+      buyers to them and wins only where a regulated buyer needs experts.'
+    evidence_against:
+    - vr-sf-25
+    - vr-sf-26
+    - vr-sf-27
+    - vr-sf-28
+    - vr-sf-04
+    evidence_for:
+    - vr-sf-12
+    - vr-sf-18
+    - vr-sf-03
+    case_for_and_solution: 'A directory places Secfix at 20 to 500 staff on ISO 27001 and SOC 2 (vr-sf-04,
+      low reliability); a consultant wants human verification of green dashboards (vr-sf-12); a rival itself
+      describes Secfix as guided onboarding with partner pen testing (vr-sf-03). Solution: narrow to regulated
+      and mid-market buyers who want guided, expert backed certification and leave the cheapest small buyers
+      to price rivals. Defence: guided onboarding and sales led pricing fit larger, regulated buyers.'
+    result: 'Holds in part. Rivals and price floors are observed on their own pages. Secfix customer count,
+      win rate and price are unknown; its own claim of hundreds of customers is below heyData''s stated 2,500.
+      Narrow the thesis: regulated and mid-market buyers who want experts, not the cheapest small buyer.'
+    status_label: inferred
+  outcome: 'Secfix focus is not refuted, not supported by independent buyers either; the third round shows
+    the model is not unique in Europe. For the role: do not assume a lead problem; the evidence available is
+    thin.'
+limits:
+- 'Second pass stopped at the worker context limit. NOT searched or opened: X, YouTube, Hacker News (one unrelated
+  hit), German language forums, G2 and Capterra through Chrome; the Thoropass about page returned 404 (its
+  Series B blog post was read) and the Hicomply about page returned 404. The Drata company page exists and
+  confirms 2020.'
+- Most critical sources are rivals, resellers or consultants who sell services; competitor own pages are marketing.
+closure_update:
+  checked_at: '2026-11-12'
+  summary: Earlier sparse-customer-evidence conclusion withdrawn. G2 has 117-review header; six substantially
+    readable entries include support praise and product requests. Marketplace purchase route is company claimed.
+  reading_copy: Work/job-hunt/master_docs/secfix.md
+  limits: Public retrieval and bounded analysis only; no buyer interviews, private operating data, production
+    test or whole-study approval.

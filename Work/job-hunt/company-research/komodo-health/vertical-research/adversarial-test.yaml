@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+purpose: 'Try to break the conclusions. No independent reviewer ran this; the same researcher tried to disprove each point.'
+tests:
+- conclusion: 'The role is open'
+  attack: 'The board may be cached or the posting may be a stale repost'
+  result: 'Greenhouse API fetched live on 2026-11-14 shows updated 2026-11-12 and first published 2026-11-06; apply page had an active form. A hidden closure by the recruiter cannot be excluded.'
+  status: holds, caveat
+- conclusion: 'The role is remote in the United States'
+  attack: 'The hub paragraph says hybrid and some roles are hub based; the posting may really be New York hybrid'
+  result: 'Office field says Remote (United States) and the tag is #LI-Remote; the pay table gives a rate for all other United States locations, which only makes sense if non-hub locations are allowed. The hybrid paragraph is generic. A recruiter could still expect hub visits.'
+  status: holds, caveat
+- conclusion: 'Pay is 145,000 to 180,000 outside the hub cities'
+  attack: 'Pay ranges can be placeholders'
+  result: 'Both ranges are structured fields in the board record (pay_input_ranges), the form compliance style for pay transparency. Actual offer may differ.'
+  status: holds
+- conclusion: 'The title is not Senior'
+  attack: 'A Senior version may exist on another board'
+  result: 'The sixteen role list has only one web and GTM role, titled without Senior. Aggregator added the word.'
+  status: holds
+- conclusion: 'Komodo Health is a healthcare data and analytics company'
+  attack: 'Name could belong to an unrelated company'
+  result: 'Own site read: Healthcare Map, Marmot, pharma customers, offices. Confirmed.'
+  status: holds
+- conclusion: 'Series E means a recent big raise'
+  attack: 'Title Series E in the brief suggests current funding'
+  result: 'Search excerpts date the 220 million round to March 2021; one tracker mentions a 2022 round; nothing in 2026. Funding age is five years.'
+  status: corrected, funding is old not new
+- conclusion: 'The company is unstable because of layoffs'
+  attack: 'Glassdoor reviews are self selected and angry'
+  result: 'Only excerpts read, mixed positives and negatives, no aggregate score. The company is still posting sixteen roles and a vice president role. Stability is unknown.'
+  status: unresolved, weak evidence
+- conclusion: 'The role is a core GTM engineering role'
+  attack: 'It is a WordPress developer job with agents bolted on'
+  result: 'Posting says about half WordPress. The other half is agent building, revenue stack integration and tracking, which are GTM engineering duties. It is a hybrid of web developer and GTM engineer. Fit risk for Rahul is real because WordPress and PHP depth is required.'
+  status: holds, with a stated limit
+- conclusion: 'Problem ranking (top problem is site and pipeline performance)'
+  attack: 'Ranked on the posting only, and we cannot see site traffic or conversion'
+  result: 'Ranks use stated first year goals; size and impact are judgments, not measured. They stay conditional.'
+  status: holds, conditional

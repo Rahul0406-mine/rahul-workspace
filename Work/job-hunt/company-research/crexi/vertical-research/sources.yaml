@@ -1,0 +1,139 @@
+checked: '2026-11-14'
+note: No tool spend beyond free search and fetch tools. crexi.com returns a Cloudflare challenge to direct requests (HTTP 403), so company pages were read through a search and fetch tool that returned page text.
+sources:
+- id: s-01
+  url: https://boards-api.greenhouse.io/v1/boards/crexi/jobs/4751623005
+  read: full record, saved raw/greenhouse-job.json
+  type: primary, company hiring board
+- id: s-02
+  url: https://boards-api.greenhouse.io/v1/boards/crexi/jobs
+  read: full list of 17 jobs, saved raw/greenhouse-board.json
+  type: primary, company hiring board
+- id: s-03
+  url: https://www.crexi.com/
+  read: "home page text via fetch tool (identity: commercial real estate for sale and lease, auctions)"
+  type: company
+- id: s-04
+  url: https://www.crexi.com/about-us
+  read: search result text of the page (numbers, mission, products); page itself returned 403 to direct requests
+  type: company
+- id: s-05
+  url: https://www.crexi.com/about-us/leadership-team
+  read: search result text (founder and chief executive biography)
+  type: company
+- id: s-06
+  url: https://www.prnewswire.com/news-releases/crexi-expands-crexi-ai-capabilities-to-help-cre-professionals-work-faster-and-close-deals-more-efficiently-302770467.html
+  read: search result text of the May 13, 2026 press release
+  type: company issued press release
+- id: s-07
+  url: https://www.crexi.com/blog/crexi-ai-commercial-real-estate-deal-cycle
+  read: search result text, May 13, 2026
+  type: company
+- id: s-08
+  url: https://www.crexi.com/ai
+  read: search result excerpt only (153 million records, 2.2 million closed transactions)
+  type: company
+- id: s-09
+  url: https://www.crexi.com/blog/ai-for-commercial-real-estate-appraisers
+  read: search result text, October 14, 2026 (Research AI beta)
+  type: company
+- id: s-10
+  url: https://www.credaily.com/briefs/a-decade-of-access-how-crexi-transformed-cre/
+  read: search result text, October 28, 2025, written by the chief executive
+  type: company authored article on trade site
+- id: s-11
+  url: https://builtin.com/articles/how-cre-tech-leader-crexi-transforming-commercial-real-estate-through-data-and-innovation
+  read: search result text, October 27, 2025
+  type: interview, company voice
+- id: s-12
+  url: https://linkedin.com/company/crexi
+  read: search result text of the company page (employee count 423, department split)
+  type: company page, third party aggregated numbers
+- id: s-13
+  url: https://pitchbook.com/profiles/company/150606-73
+  read: search excerpt (rounds list, raised 110 million, 424 employees)
+  type: directory
+- id: s-14
+  url: https://www.prnewswire.com/news-releases/crexi-raises-30m-series-b-funding-to-enhance-commercial-real-estate-ecosystem-300992992.html
+  read: search result text, January 24, 2020 ($30 million, total 55 million)
+  type: company press release
+- id: s-15
+  url: https://siliconvalleyinvestclub.com/funding-rounds/?q=Crexi
+  read: search excerpt (rounds and valuations; unverified directory)
+  type: directory
+- id: s-16
+  url: https://cdn.ca9.uscourts.gov/datastore/opinions/2025/09/05/23-55662.pdf
+  read: search excerpt of the Ninth Circuit opinion, September 5, 2025
+  type: court opinion
+- id: s-17
+  url: https://www.reuters.com/legal/government/costar-must-face-rivals-antitrust-claims-after-us-supreme-court-order-2026-03-23/
+  read: search excerpt, March 23, 2026
+  type: news
+- id: s-18
+  url: https://www.valusignal.com/blog/costar-crexi-lawsuit
+  read: search excerpt, October 20, 2026 (case status, firm disqualified July 2026)
+  type: third party analysis, not verified against the court docket
+- id: s-19
+  url: https://www.costargroup.com/press-room/2025/federal-court-finds-rival-crexi-copied-and-cropped-thousands-costars-copyrighted
+  read: search excerpt, June 26, 2025
+  type: opposing party press release (interested source)
+- id: s-20
+  url: https://www.glassdoor.sg/Reviews/CREXi-Reviews-E2460222.htm
+  read: search excerpt (3.9 from 178 reviews; one 2.0 review dated October 26, 2026)
+  type: employee reviews, anonymous
+- id: s-21
+  url: https://www.glassdoor.co.uk/Reviews/CREXi-Playa-Vista-Reviews-EI_IE2460222.0,5_IL.6,17_IC1163738.htm
+  read: search excerpt (Playa Vista 3.1 from 14 reviews)
+  type: employee reviews, anonymous
+- id: s-22
+  url: https://www.builtinla.com/company/crexi/faq/location/work-life-balance-wellbeing
+  read: search excerpt, October 26, 2026 (hybrid flexibility at Playa Vista)
+  type: third party profile, partly generated text
+- id: s-23
+  url: https://www.capterra.com/p/229507/Crexi-PRO/
+  read: search excerpt (Intelligence 249 dollars a month, 2,388 a year; PRO unpriced)
+  type: review site
+- id: s-24
+  url: https://www.g2.com/compare/crexi-vs-loopnet
+  read: search excerpt (Crexi 4.7 from 103 reviews, LoopNet 3.3 from 81)
+  type: review site
+- id: s-25
+  url: https://www.trustradius.com/compare-products/crexi-vs-loopnet
+  read: search excerpt (one review alleging collections after cancellation)
+  type: review site, incentivized reviews
+- id: s-26
+  url: https://softwarefinder.com/crm/crexi/reviews
+  read: search excerpt (cancellation and renewal complaint, 252 dollars a month)
+  type: review site
+- id: s-27
+  url: https://motioncre.com/resources/crexi-alternatives
+  read: search excerpt, July 1, 2026
+  type: vendor comparison blog (interested)
+- id: s-28
+  url: https://morainecre.com/software/listings-marketplaces
+  read: search excerpt
+  type: directory
+- id: s-29
+  url: https://www.reonomy.com/resources/guide-to-the-best-commercial-real-estate-listings-platforms/
+  read: search excerpt, June 2023 (old)
+  type: rival vendor guide (interested)
+- id: s-30
+  url: https://www.linkedin.com/posts/crexi_crexiauction-landforsale-lasvegas-activity-7516188831826755586-K9-A
+  read: search excerpt of one company post, October 14, 2026
+  type: company social post
+- id: s-31
+  url: https://learn.crexi.com/export-experience-updates
+  read: search excerpt, October 7, 2026 (export hub rebuild, credits for ownership contact data)
+  type: company help center
+- id: s-32
+  url: https://www.hotelmanagement.net/transactions/crexi-launches-embedded-ai-suite-unveils-ipo-crexi-create
+  read: search excerpt, May 19, 2026
+  type: trade news
+not_reached:
+- Direct crexi.com pages (Cloudflare challenge); text only via search tools
+- The Greenhouse apply form (renders by script; fields and any work authorization question unseen)
+- Employee count and funding primary sources (no filing or investor post)
+- Crexi LinkedIn and X feeds beyond one excerpt; podcasts, talks, founder posts
+- Reddit, Hacker News, full Trustpilot, full G2 and Glassdoor pages
+- Any statement of how many days in office the hybrid role needs
+- Pricing pages for Crexi PRO (quote only) and rival pages (excerpts only)

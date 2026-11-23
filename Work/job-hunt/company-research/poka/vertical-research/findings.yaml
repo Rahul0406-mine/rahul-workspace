@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+vertical_note: 'Connected worker software: the buyer is an operations, quality, safety or continuous improvement leader at a manufacturer; the users are frontline operators. This differs from developer infrastructure vendors in earlier studies: the product is sold to plant leaders, rollout is a multi-site change program, and value depends on adoption.'
+findings:
+- {id: pkf-01, finding: 'The role is open but the form asks for United States or Canada residence and no sponsorship need; this is the main gate for Rahul and is observed.', claims: 'pkv-01 pkv-04', label: observed}
+- {id: pkf-02, finding: 'Poka is pushing hard into industrial AI (AI Studio, agents, MCP server). The posting asks the first GTM engineer to make AI central to how Poka sells, which mirrors the product story: the company wants to sell AI and to run on AI.', claims: 'pkv-02 pkv-06', label: inferred}
+- {id: pkf-03, finding: 'The stack is described as already bought, and one duty is closing the gap between tools bought and tools used, so the hire is an adoption and integration role more than a tool selection role.', claims: 'pkv-02 pkv-03', label: inferred}
+- {id: pkf-04, finding: 'Poka leads the category on G2 review count (about 209 to 222 against 24 and 36 for AI-native rivals), so the competitive risk is AI-first rivals and bundled parent software, not lack of customers.', claims: pkv-08, label: claimed, small samples for rivals}
+- {id: pkf-05, finding: 'AI Studio is aimed at operations teams, not developers, so the sale is to plant and continuous improvement leaders; whether the existing sales team can explain agents to that buyer is unknown.', claims: pkv-07, label: inferred}
+- {id: pkf-06, finding: 'IFS ownership brings a large parent customer base and forward deployed engineers for industrial AI; the posting names no cross-sell duty, so how Poka and IFS go-to-market connect is unknown.', claims: 'pkv-05 pkv-11', label: inferred}
+- {id: pkf-07, finding: 'Public evidence of customer pain is thin: G2 pros are ease of use; one third party says analytics are not best in class and adoption drives value.', claims: 'pkv-12', label: claimed}

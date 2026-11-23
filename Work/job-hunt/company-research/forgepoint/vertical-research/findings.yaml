@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+findings:
+- id: fp-f01
+  finding: "The company is Forgepoint, forgepoint.ai, an artificial intelligence quoting and sales coordination product for manufacturers (vertical: manufacturing software). It is not the cybersecurity venture firm."
+  label: observed
+- id: fp-f02
+  finding: The role is live, onsite in New York City five days a week, 160K to 200K plus equity. It is a core GTM Engineer title with a builder scope (outbound, enrichment, customer relationship management data, internal artificial intelligence tools). Location alone does not reject it; India eligibility and sponsorship are unknown.
+  label: observed
+- id: fp-f03
+  finding: The company is early and fast but thinly evidenced publicly. Seed 9.8 million, seven-figure annual recurring revenue and speed figures are all company supplied; one customer quote; no independent reviews found.
+  label: claimed
+- id: fp-f04
+  finding: The posting is a first hire into a founder-led sales motion (chief executive led go-to-market at Xwing). The company hiring 11 roles at once after the seed suggests a scaling push and a go-to-market function being built from the start.
+  label: inferred
+- id: fp-f05
+  finding: The buyer base is fragmented across ten or more manufacturing verticals, each with different enterprise resource planning systems. That makes account research, enrichment and routing by vertical the plain work for a go-to-market builder.
+  label: inferred
+- id: fp-f06
+  finding: "Content looks like a campaign rather than a steady engine: seven posts on 2026-04-01 and 2026-04-02, none listed in March 2026, and a Brand and Content Manager role now open."
+  label: observed and inferred
+- id: fp-f07
+  finding: The technical bar is real (scripts, interfaces, production ownership, TypeScript stack bonus). Rahul reports basic, mostly assisted coding; this is a gap to be honest about, not a rejection.
+  label: inferred

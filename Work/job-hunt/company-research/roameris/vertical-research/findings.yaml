@@ -1,0 +1,17 @@
+checked: "2026-11-19"
+findings:
+  - id: rm-f01
+    finding: "The name belongs to a recruiting firm, so a study of its go-to-market would be about selling recruiting services to startups, a different business from the software companies in other studies."
+    evidence: "observed"
+  - id: rm-f02
+    finding: "The posting is closed and its content is lost, so the role cannot be assessed. No duties, pay, location or tools are known."
+    evidence: "observed"
+  - id: rm-f03
+    finding: "The firm is very new (domain created 2026-08-12) with a unverifiable track record, and one blog post. Whether it employs a GTM Engineer itself is unknown; an agency of this size hiring a GTM Engineer is possible but unproven."
+    evidence: "observed facts, inferred reading"
+  - id: rm-f04
+    finding: "Competing explanation for the posting: a recruiter listing a client role to collect applicants, sometimes a talent pool collection and not a live opening. This cannot be tested without the description."
+    evidence: "inferred"
+  - id: rm-f05
+    finding: "The firm's own claims (95 percent placements, 8+ years) cannot be checked, and are in tension with the domain age."
+    evidence: "inferred"

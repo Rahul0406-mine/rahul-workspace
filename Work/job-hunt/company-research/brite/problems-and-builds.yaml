@@ -1,0 +1,40 @@
+checked: "2026-11-19"
+note: "Ranked by size and impact only (decision 237), not by ease or fit. All are hypotheses from public evidence. No Brite internal data was seen. Builds are conditional proposals labelled hypothetical."
+problems:
+  - rank: 1
+    problem: "A crowded Salesforce partner market with the platform vendor also selling directly may make Brite hard to tell apart from many similar firms"
+    evidence: "inferred, competitors long list, s-10"
+    size_and_impact: "Largest: it touches every deal"
+  - rank: 2
+    problem: "Enlite may have little public proof beyond one state; commercial expansion depends on reference customers that the pages read do not show"
+    evidence: "inferred, s-05, s-07"
+    size_and_impact: "Large: the product is the route to repeatable revenue"
+  - rank: 3
+    problem: "Public sector buyers may find partners through resellers, marketplaces and procurement vehicles, so the own website's contribution to pipeline is unclear"
+    evidence: "inferred, s-03, s-09"
+    size_and_impact: "Large for marketing spend, unmeasured"
+  - rank: 4
+    problem: "Answer-engine visibility is not yet owned; the posting itself asks for it"
+    evidence: "observed ask, s-01"
+    size_and_impact: "Medium"
+  - rank: 5
+    problem: "Web leads need clean routing into Salesforce and alerts to sales; the role was created to own this"
+    evidence: "observed, s-01"
+    size_and_impact: "Medium"
+  - rank: 6
+    problem: "Presence is split: two hiring systems and an unresolved second domain"
+    evidence: "observed links, domain unverified"
+    size_and_impact: "Small"
+builds:
+  - problem_rank: 5
+    name: "Public sector landing page and lead routing demo (hypothetical)"
+    what: "A small Next.js landing page with validated form, spam protection, event tracking and routing to a mock Salesforce-shaped record, on synthetic data"
+    shows: "The exact skills in the posting, for any similar firm"
+    does_not_prove: "Anything about Brite's real systems or results"
+    condition: "Only if a similar open role appears or Rahul wants to learn the stack; needs React experience he may lack"
+  - problem_rank: 4
+    name: "Answer-engine citation check for Salesforce public sector partners (hypothetical)"
+    what: "Ask a fixed question list to several assistants and record which partners are cited"
+    shows: "A measurable method; positions would be public observations"
+    does_not_prove: "Why a firm is or is not cited"
+    condition: "Only after the company is confirmed as a live target"

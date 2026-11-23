@@ -1,0 +1,39 @@
+checked: '2026-11-19'
+ranking_rule: Size and impact only. Difficulty and Rahul experience never lower a rank (decision 237).
+  All are conditional risks from public evidence, not proven failures.
+problems:
+- rank: 1
+  problem: 'Proof gap: a new services firm with no named clients, case studies or results must win the
+    first paying clients on trust alone, while the India target needs 100 audits in under five months.'
+  size: 5
+  impact: 5
+  label: inferred
+  build: Anonymised audit findings kit and a public Clay and n8n reference workflow with measured results
+    on synthetic data, labelled hypothetical.
+  build_status: proposal only, hypothetical, not built
+- rank: 2
+  problem: 'Delivery capacity: two broad service lines sold by three founders, with a hire plan of 100
+    India engineers by 2028 and a bar of no juniors; every audit and build depends on scarce senior people.'
+  size: 5
+  impact: 4
+  label: inferred
+  build: A reusable workflow template library (enrichment waterfall, signal scoring, routing) with a testing
+    harness so a new engineer ships safely; this matches the posting contribution to internal playbooks.
+  build_status: proposal only, hypothetical, not built
+- rank: 3
+  problem: 'Lead flow: the cybersecurity and developer tools focus names a narrow buyer base, and outreach
+    to it competes with many Clay agencies using the same stack.'
+  size: 4
+  impact: 4
+  label: inferred
+  build: A signal based account list for cybersecurity companies built from public data (hiring, security
+    leadership hires, funding), with a scoring model and an outbound queue, on public data only.
+  build_status: proposal only, hypothetical, not built
+- rank: 4
+  problem: Credibility of unverifiable claims (top 1 percent, sample dashboards, paid press) may harm
+    trust with technical buyers.
+  size: 3
+  impact: 4
+  label: inferred
+  build: A public evidence page listing every claim with its source and what it does not prove.
+  build_status: proposal only, hypothetical, not built

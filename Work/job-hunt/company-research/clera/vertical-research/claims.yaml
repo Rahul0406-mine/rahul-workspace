@@ -1,0 +1,46 @@
+checked: '2026-11-19'
+claims:
+- id: cl-c01
+  claim: The Singapore GTM Engineer posting is open now
+  evidence: observed, Ashby board lists it, isListed true, 2026-11-19
+  source: s-01
+- id: cl-c02
+  claim: The role is on-site in Singapore, visa sponsorship available
+  evidence: observed, workplace type OnSite and posting text agree
+  source: s-01
+- id: cl-c03
+  claim: Base pay is 100K to 170K US dollars
+  evidence: observed
+  source: s-01
+- id: cl-c04
+  claim: The hiring company is an early-stage reinforcement learning and evaluation infrastructure company
+  evidence: observed in posting text; the company is not named
+  source: s-01
+- id: cl-c05
+  claim: Clera (getclera.com) is an AI talent agent that introduces candidates to startup hiring managers
+  evidence: claimed by the company
+  source: s-02, s-03
+- id: cl-c06
+  claim: Clera raised a 3 million dollar pre-seed led by 1984 Ventures
+  evidence: claimed by the company blog 2026-04-29; third party excerpts agree on amount and lead, differ on month
+  source: s-03, s-06
+- id: cl-c07
+  claim: 900+ startups and 253,073 candidates on the platform
+  evidence: claimed, company home page; the April blog said 600+ startups and 80,000+ candidates, another search excerpt said 85,000 candidates
+  source: s-02, s-03
+- id: cl-c08
+  claim: Over 1 million dollars annualized revenue in May 2026
+  evidence: claimed, third party attributing founders, unverified
+  source: s-06
+- id: cl-c09
+  claim: Companies pay Clera when they hire; candidate side free
+  evidence: claimed, company FAQ; a 15 percent fee figure comes from a comparison site and is unverified
+  source: s-02, s-07
+- id: cl-c10
+  claim: The posting is published under the Clera board name but describes a different company
+  evidence: inferred from the mismatch between the description and the company page
+  source: s-01, s-02
+- id: cl-c11
+  claim: Clera is a recruiting firm listing roles for client startups
+  evidence: claimed by a search summary, partly supported by the 286 mixed postings on its board
+  source: s-01, s-08

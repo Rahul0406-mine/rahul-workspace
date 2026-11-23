@@ -1,0 +1,28 @@
+checked: "2026-11-14"
+company: Didero
+company_key: didero
+identity_check:
+  own_site: https://didero.ai
+  result: "Confirmed from the company's own site: Didero sells agents for direct spend work (procurement, supply chain, finance) to manufacturers and distributors. The careers page and the Ashby board named didero carry the same company description as the posting (autonomous supply chain, agentic supplier management)."
+  evidence_type: observed
+vertical: "Procurement software for direct materials (manufacturers and distributors). Confirmed from own site, not only from the posting record."
+what_it_sells: "Software agents that sit on top of a customer's existing enterprise resource planning system, read supplier email, purchase orders and invoices, and act on them with human review."
+founded: "December 2023 (third party, yespress profile snippet; not confirmed on own site)"
+founders: ["Tim Spencer, chief executive", "Lorenz Pallhuber", "Tom Petit"]
+founders_source: "TechCrunch 2026-02-12 (article read)"
+headquarters:
+  value: "New York"
+  basis: "Headline investor post and the careers page description (Join Didero in New York). The San Francisco role is an office listing, not the headquarters."
+funding:
+  seed: "7 million dollars, July 2024 (company blog title), led by First Round Capital (Sacra)"
+  series_a: "30 million dollars, 2026-02-12, co-led by Chemistry and Headline, M12 participating (TechCrunch, company blog title)"
+  total: "about 37 million dollars across both rounds (Sacra; SiliconANGLE citing Tracxn)"
+  conflict: "The posting record says 37 million dollars Series A. Sources say the Series A was 30 million dollars and 37 million is the total raised. The record is wrong on round size."
+acquisition: "Covalent AI, July 2025 (company blog listing title only; body not read)"
+customers:
+  named_by_company: ["Footprint", "Spot and Tango", "Fabco", "Lyka", "AGC Chemicals", "Echelon Supply and Service", "Bishop Lifting", "Total Home Supply", "Novilla"]
+  counts_conflict: "dozens (TechCrunch, February 2026), 30 plus (secondary profiles), 100 plus production deployments (chief executive interview as relayed by a search summary; the interview page returned 403). Deployments and customers are different units."
+headcount: "not found"
+revenue: "not found"
+pricing: "No public pricing page. Sacra states 250 to 5,000 dollars per workflow per month (third party claim, underlying source not shown)."
+certifications_claimed: "SOC 2 Type II and ISO 27001 (own site, claimed)"

@@ -1,0 +1,138 @@
+checked: '2026-11-14'
+note: Evidence type is observed (page or artifact read), claimed (a speaker with an interest said it) or inferred (our reasoning). Retrieval state is in sources.yaml.
+claims:
+  - id: pm-c01
+    claim: The GTM Engineer role is open and listed now
+    speaker: Employer job board
+    evidence: observed
+    source: s-01
+    date: '2026-11-14'
+  - id: pm-c02
+    claim: The role is onsite in San Francisco, base 120,000 to 200,000 dollars plus equity, relocation assistance offered, no visa sponsorship, United States work authorization required
+    speaker: Employer posting
+    evidence: observed
+    source: s-01
+    date: '2026-10-13 publication'
+  - id: pm-c03
+    claim: The posting says it is the first go-to-market hire and the person works directly with the founders on pipeline
+    speaker: Employer
+    evidence: claimed
+    source: s-01
+  - id: pm-c04
+    claim: The About page lists two account executives and two sales development representatives, and a Sales Development Representative role is also open, which sits beside the first go-to-market hire statement
+    speaker: Employer pages
+    evidence: observed (names listed); the conflict is inferred
+    source: s-06, s-01
+    limitation: About page is undated; the sales staff may predate or postdate the posting
+  - id: pm-c05
+    claim: Company is a Y Combinator Winter 2026 company, San Francisco, 14 people, formerly Hex Security
+    speaker: Y Combinator
+    evidence: claimed, third party
+    source: s-03
+  - id: pm-c06
+    claim: Funding unknown; third party snippets say 500,000 dollars pre-seed or seed in January or March 2026
+    speaker: vcbacked, neuronfeed, Preqin
+    evidence: claimed, snippet only, conflicting
+    source: s-16
+  - id: pm-c07
+    claim: Rename from Hex Security to Parameter, published 2026-07-30; domain moved from hex.co to parameter.ai; sign in still app.hex.co
+    speaker: Company blog
+    evidence: observed
+    source: s-10
+  - id: pm-c08
+    claim: Homepage claims 30 billion dollars or more in breaches prevented
+    speaker: Company
+    evidence: claimed
+    source: s-05
+  - id: pm-c09
+    claim: Launch post claims an estimated 3 billion dollars or more in prevented damages, based on exposed record counts and IBM breach cost benchmarks
+    speaker: Company
+    evidence: claimed
+    source: s-04
+  - id: pm-c10
+    claim: The homepage figure (30 billion) and the launch post figure (3 billion) differ by ten times with no stated reason; the two may measure different periods or one may be a typing difference
+    speaker: inference
+    evidence: inferred; conflict row
+    source: s-04, s-05
+    id_conflict: pm-c08-pm-c09-conflict
+  - id: pm-c11
+    claim: Under 1 percent false positives, first findings in 24 hours, 24 hours a day coverage, every finding has a working proof of concept; the false positive method and sample are not published
+    speaker: Company
+    evidence: claimed
+    source: s-05, s-07
+  - id: pm-c12
+    claim: Top 3 in the United States on HackerOne, no source or date on the page
+    speaker: Company
+    evidence: claimed
+    source: s-07
+  - id: pm-c13
+    claim: No named customers or case studies on the homepage, About or product page; logos are for the team's past employers
+    speaker: Company pages
+    evidence: observed (absence in three pages read, count 3)
+    source: s-05, s-06, s-07
+  - id: pm-c14
+    claim: Pricing has three plan shapes (Single App, Rightsized, Continuous), no dollar amounts, no seats, talk to sales
+    speaker: Company
+    evidence: observed
+    source: s-07
+  - id: pm-c15
+    claim: About 2,300 penetration tests in three weeks; a sample of 1,200 findings was 11 percent critical, 26 high, 30 medium, 28 low, 5 informational; broken authentication and access control touched 42 percent
+    speaker: Company (post by chief technology officer)
+    evidence: claimed
+    source: s-09
+    limitation: Targets not described; sample method only called random; categories by title keyword
+  - id: pm-c16
+    claim: The posting says findings reported to well known technology companies bring in most customers, and the Sales Development Representative posting says the best conversations start when the company finds something real in a prospect's environment and tells them
+    speaker: Employer
+    evidence: claimed
+    source: s-01
+  - id: pm-c17
+    claim: Site compliance list is SOC 2 Type I report, HIPAA business associate agreement available, GDPR data processing agreement available
+    speaker: Company
+    evidence: claimed
+    source: s-05
+  - id: pm-c18
+    claim: Blog index shows 20 posts from 2026-04-30 to 2026-09-17; 13 of them dated 2026-09-07 to 2026-09-17 are general penetration testing guides, including "57 Best Penetration Testing Companies to Hire in 2026"; research posts are about 6
+    speaker: Company
+    evidence: observed (titles and dates; count 20)
+    source: s-08
+  - id: pm-c19
+    claim: Labs index lists four entries all dated October 2026, including a claimed account takeover of ChatGPT accounts and an agent breach of the DIVD organisation
+    speaker: Company
+    evidence: claimed; entries not opened
+    source: s-11
+  - id: pm-c20
+    claim: Rival XBOW is described by Parameter as best in the category for exploit chaining, with a 50,000 dollar a year price on a cloud marketplace in September 2026 and the self serve tier retired in July 2026
+    speaker: Parameter (competitor, interested)
+    evidence: claimed
+    source: s-12
+  - id: pm-c21
+    claim: Rival funding. XBOW 120 million Series C (March 2026) plus 35 million extension (May 2026); Horizon3.ai 250 million Series E (August 2026); RunSybil 40 million (March 2026); Tenzai 75 million seed; Terra Security 38 million total; MindFort 3 million plus seed (April 2026)
+    speaker: Rival blogs and secondary press
+    evidence: claimed, snippet only, not checked against primary filings
+    source: s-17, s-18
+  - id: pm-c22
+    claim: A rival blog reports 87.8 percent of practitioners say findings from artificial intelligence tools need significant manual validation
+    speaker: Pentest-Tools (competitor)
+    evidence: claimed, interested, snippet only
+    source: s-20
+  - id: pm-c23
+    claim: No independent reviews or community threads about Parameter were found
+    speaker: Our search
+    evidence: observed absence, two searches (s-19, s-20), so "not found in the sources searched"
+    source: s-19, s-20
+  - id: pm-c24
+    claim: One dataset ranks Parameter the fastest growing Y Combinator security company by team growth, plus 220 percent over six months
+    speaker: Crustdata listing via search snippet
+    evidence: claimed, snippet only
+    source: s-19
+  - id: pm-c25
+    claim: The Technical Content Creator posting asks for a body of published content and on camera work for YouTube, LinkedIn and X, and the GTM Engineer posting asks for landing pages, free tools, content and partnerships, so content ownership overlaps between two open roles
+    speaker: Employer
+    evidence: observed; overlap inferred
+    source: s-01
+  - id: pm-c26
+    claim: The Y Combinator page lists two open jobs (Member of Security Staff; Member of Technical Staff) not shown on the Ashby board, and the board lists seven others
+    speaker: Y Combinator and Ashby
+    evidence: observed
+    source: s-03, s-01

@@ -1,0 +1,33 @@
+checked: "2026-11-19"
+ranking_rule: "Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks inferred from public evidence, not proven failures."
+problems:
+  - rank: 1
+    problem: "Marketplace supply and demand must grow together across many countries and languages; the posting hands buyer acquisition, seller acquisition, lifecycle and outbound to one person."
+    size: 5
+    impact: 5
+    label: "inferred from posting and use of funds"
+    build: "Funnel map for buyers and sellers by market with a first measurement plan, and a small working automation that scores sellers and buyers from public signals. Hypothetical, public data only."
+  - rank: 2
+    problem: "Paid media across languages depends on tracking that survives consent rules; server side tracking and conversion upload are named but the state is unknown."
+    size: 4
+    impact: 4
+    label: "inferred"
+    build: "Tracking audit checklist and a sample server side event design on a demo site."
+  - rank: 3
+    problem: "The company is absent from ChatGPT, Claude and Gemini surfaces that its buyers may use for product research; no connector or feed was found."
+    size: 4
+    impact: 4
+    label: "inferred from absence"
+    build: "A demo MCP server over a small public sample of product data that answers module and inverter price questions, labelled hypothetical."
+  - rank: 4
+    problem: "Fee, payment provider and trade credit availability are unclear to a first time visitor, which may slow activation outside Poland, Germany and the Netherlands."
+    size: 3
+    impact: 3
+    label: "observed gaps, inferred effect"
+    build: "Activation experiment backlog by market."
+  - rank: 5
+    problem: "Index reports are the only steady content; lifecycle use of them is unknown."
+    size: 3
+    impact: 3
+    label: "inferred"
+    build: "Index driven lifecycle emails for installers, a draft only."

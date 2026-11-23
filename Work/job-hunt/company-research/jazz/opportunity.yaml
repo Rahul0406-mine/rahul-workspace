@@ -1,0 +1,33 @@
+company: Jazz
+checked: '2026-11-19'
+role:
+  title_live: Business AI Engineer
+  title_in_workspace_record: AI GTM Engineer
+  title_note: "Same position number 70.578. The live Comeet record says Business AI Engineer; the aggregator title AI GTM Engineer is not on the employer page. Whether the employer renamed it or the aggregator used its own title is unknown."
+  department: Engineering
+  reports_to: "not stated; works with the Head of AI GTM, department heads, leadership and founders"
+  posting_id: comeet 6A.009 / 70.578
+  apply_url: https://www.comeet.com/jobs/jazz/6A.009/business-ai-engineer/70.578
+  title_class: "not a core title (not GTM Engineer or Founding GTM Engineer); an internal AI automation engineer role starting where Field, Customer Success and Product meet. Whether it counts as a GTM role by responsibilities is for Rahul to judge, see master document section 6."
+status_now:
+  open: true
+  evidence: "Position returned by the Comeet careers API on 2026-11-19, time_updated 2026-11-18T08:43:24Z. The public apply page renders by script and a plain fetch shows a blank template with a no open positions message; the application form was not opened."
+  label: observed (listed), apply form not tested
+workplace:
+  workplace_type: On-site
+  location: "Tel Aviv, Israel, Sonol Tower next to Carlebach train station"
+  remote: false
+  label: observed
+pay:
+  shown: false
+  note: no pay in the posting or the API response
+requirements_quoted:
+- "5+ years of hands-on development experience in Python and TypeScript, including building with AI tools."
+- "Proven experience writing and shipping production code, including deploying and running services on containers."
+- "Excellent Hebrew and English, written and spoken."
+- "Experience as a founder or entrepreneur is a strong plus."
+tools_named: "Python, TypeScript, containers, LLMs and agents (no customer relationship system, Clay or sales tool named)"
+hard_gates_for_rahul:
+- "Excellent Hebrew is a stated requirement; Rahul's Hebrew is unknown. This is a language requirement, not a location rejection."
+- "5+ years of production development is a stated minimum; Rahul's years of production code is to be checked against his record."
+- "On-site in Tel Aviv; work authorisation for Israel is not stated. India eligibility: unknown."

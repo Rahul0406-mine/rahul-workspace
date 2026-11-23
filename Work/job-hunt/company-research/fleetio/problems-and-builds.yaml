@@ -1,0 +1,98 @@
+checked: '2026-11-13'
+ranking_rule: size plus impact; ties to impact then size; evidence label shown, never changes rank (decision 237)
+problems:
+- rank: '1'
+  problem: Telematics first platforms bundling maintenance and AI may squeeze a maintenance only product, especially at large fleets
+  size: '5'
+  impact: '5'
+  label: inferred
+  claims: fv-12 fv-13 fv-19 nf-02
+- rank: '2'
+  problem: Trial and self serve conversion, onboarding effort and tier limits are unknown in a product reviewers call broad and sometimes overwhelming
+  size: '5'
+  impact: '4'
+  label: unknown
+  claims: fv-11 fv-16 nf-06
+- rank: '3'
+  problem: AI approval is moving to autonomy with only company measured proof; one wrong auto approval costs real money and trust
+  size: '4'
+  impact: '5'
+  label: inferred
+  claims: fv-08 fv-09 fv-10 nf-04
+- rank: '4'
+  problem: The outbound stack (Outreach, 6sense, Sales Navigator, Clay, CRM) and its data may be fragmented, since the role exists to make the stack 'enable (not hinder)' outbound
+  size: '4'
+  impact: '4'
+  label: inferred from posting
+  claims: fv-02 fv-03 fv-05 fv-26
+- rank: '5'
+  problem: Pricing is per vehicle with tier limits (100 vehicle ceiling, programming interface and automation caps) while cheaper and free rivals pressure the low end
+  size: '4'
+  impact: '3'
+  label: observed
+  claims: fv-11 fv-20 nf-05
+- rank: '6'
+  problem: Telematics data sync reliability undermines the one place promise
+  size: '3'
+  impact: '4'
+  label: observed, small sample
+  claims: fv-13 fv-14 nf-07
+- rank: '7'
+  problem: The Auto Integrate shop network depends on repair shops and conflicts with fleet management companies that also sell maintenance
+  size: '4'
+  impact: '3'
+  label: inferred, weak
+  claims: fv-07 fv-19
+- rank: '8'
+  problem: Review ratings and counts vary by site (3.3 to 4.8) and the homepage claims 1,000+ reviews, so proof reads as inconsistent
+  size: '2'
+  impact: '3'
+  label: observed
+  claims: fv-17
+builds:
+- problem_rank: '4'
+  name: Fleet account map from public safety and registration data, with maintenance pain triggers
+  what_it_is: Build a fleet owner database from free public records (United States motor carrier census, roadside inspection and out of service data, recall data), resolve company names across sources, estimate fleet size and vehicle type, add maintenance pain triggers (out of service rates, inspection violations, recalls on owned makes), find which telematics or maintenance tool a company uses from public job posts, case pages and vendor directories, score fit to Fleetio tiers, and push ranked accounts with reasons into the CRM for human review.
+  decision: Which fleets to approach, with what trigger and tier, and what to hand the sales development team first.
+  access: 'Level two: free public records and public web pages. Level one (real) needs Fleetio''s won and lost deals and CRM history to learn what fits. Level three: synthetic fleets for tests.'
+  hard: Matching company names across sources; fleets outside motor carrier records (landscaping, utilities, construction) have no census record; estimating fleet size; scoring with no labelled wins; staying inside outreach rules.
+  baseline: Unknown; presumably intent data and manual lists (the posting names 6sense and Sales Navigator).
+  stop: The company already has this scoring in its stack, or the public records cover too few of its buyers.
+  learning: Entity resolution, scoring and evaluation, SQL and Python depth, CRM data models, outbound tooling
+- problem_rank: '2'
+  name: Trial activation and conversion model (company data needed)
+  what_it_is: Join trial events (assets added, inspections created, shop network connected) to paid conversion and tier choice, find the activation steps that predict conversion, and trigger human or in product help.
+  decision: Which trial accounts need a person, a nudge or nothing.
+  access: Level one only for truth; level three synthetic events prove only that rules run.
+  hard: Causal reading of nudges; small samples by tier.
+  baseline: Unknown.
+  stop: A product qualified lead model already exists.
+  learning: Funnel modelling, experiment design
+- problem_rank: '1'
+  name: Rival feature and price tracker for telematics first platforms
+  what_it_is: Track public pages, documentation, release notes and prices of Samsara, Geotab, Motive and maintenance rivals; flag when a rival ships a maintenance or approval feature Fleetio sells, and which Fleetio accounts and prospects use that rival's telematics.
+  decision: Where to defend, which message to use, which partner to deepen.
+  access: Level two public pages.
+  hard: Reading change in unstructured pages; separating a launch from adoption.
+  baseline: Unknown; presumably manual battlecards.
+  stop: Rival changes rarely appear publicly.
+  learning: Page change detection, extraction
+- problem_rank: '3'
+  name: Approval policy simulator for AI repair order decisions
+  what_it_is: A replay tool where labelled synthetic repair orders (duplicate work, price outliers, warranty cases) run through limit rules and an assessment model; report cost of errors per threshold against a human baseline with confidence intervals.
+  decision: How high an auto approval limit can go for which fleet profile.
+  access: Level three synthetic and level two public parts and labour price ranges; real orders need a customer's consent.
+  hard: Ground truth for unnecessary work; adversarial shops.
+  baseline: Company claim of 41.6 million dollars rejected.
+  stop: No public price or part data to label.
+  learning: Evaluation, threshold analysis, adversarial testing
+- problem_rank: '6'
+  name: Integration health monitor
+  what_it_is: A monitor that checks timeliness of telematics data in a test account against provider data and reports sync lag by provider, using the public programming interface within rate limits.
+  decision: Which integrations need work before they hurt renewals.
+  access: Level two with a free trial account, which Rahul must decide to create; no account is created now.
+  hard: Needing a live telematics source; rate limits.
+  baseline: Unknown.
+  stop: Integrations already have monitoring.
+  learning: Programming interface use, monitoring design
+tests_note: Three separate tests per build (commercial, policy, technical) are described in the master document; none was run.

@@ -1,0 +1,18 @@
+checked: '2026-11-19'
+note: Hypotheses from the role text and category, not proven failures. The client product was not read.
+gaps:
+- id: pg-g01
+  gap: 'Supply side discovery: finding businesses and individuals who hold sellable data looks manual; the role asks for scrapers and enrichment to do it.'
+  label: claimed by the posting
+- id: pg-g02
+  gap: 'Listing quality: the posting asks for listing quality checks and a source of truth for listings, pipeline and revenue, which suggests these are not yet systematic.'
+  label: inferred from role text
+- id: pg-g03
+  gap: 'Provider trust and compliance: data sold to labs raises rights and privacy questions; a sister role is Research Engineer, Privacy and Anonymization, which shows the issue is active.'
+  label: inferred
+- id: pg-g04
+  gap: 'Buyer demand matching: the Account Executive text says listings should match current buyer demand; the matching process is not described.'
+  label: inferred
+- id: pg-g05
+  gap: 'Recruiter side: the employer is anonymous in every posting, which costs trust and hides pay.'
+  label: observed

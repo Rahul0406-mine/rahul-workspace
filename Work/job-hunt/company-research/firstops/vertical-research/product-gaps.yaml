@@ -1,0 +1,7 @@
+checked: '2026-11-14'
+note: Gaps seen from the company's own pages only; no customer evidence found.
+gaps:
+- {id: fg-01, gap: 'Scope is two jobs; the homepage promises phone, scheduling, claims and knowledge agents that the dental page does not show', type: observed}
+- {id: fg-02, gap: 'No security evidence beyond signing a business associate agreement; no certification or audit named', type: observed}
+- {id: fg-03, gap: 'No customer proof beyond two unlabelled logos; no case study or quantified result', type: observed}
+- {id: fg-04, gap: 'No visible founder or team, which lowers trust for health buyers', type: observed}

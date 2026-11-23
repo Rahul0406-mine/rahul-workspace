@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+findings:
+- id: fo-f01
+  finding: The company is real, fast growing and funded, and the role is live; the strongest evidence is the seed round matched by independent outlets and a live 88 role board.
+  label: observed and claimed
+- id: fo-f02
+  finding: The role is the outbound email engine. It matches the title GTM Engineer but the work is cold email infrastructure and deliverability at scale, not product-led growth engineering. It is narrower than a Clay-and-CRM systems role.
+  label: observed
+- id: fo-f03
+  finding: The company has failed at this exact thing before (2,000 domains, 20,000 euros a month, servers dying, unverified deliverability numbers). The hire is a second attempt at a known pain, which is why the posting stresses 99 percent deliverability.
+  label: claimed (founder interview), inferred (link to the role)
+- id: fo-f04
+  finding: Most revenue comes from inbound, ads, partners and sales-assisted demos; outbound was not described as a main channel by Sacra ("future opportunity"). Outbound at fonio is therefore a young channel being built, with a very large sales hiring wave around it (account executives and sales development representatives in about eight markets).
+  label: inferred
+- id: fo-f05
+  finding: "Hard blockers for Rahul to check: native German; personally ran dozens or hundreds of mailboxes on Smartlead or Instantly; Vienna onsite. Remote and India eligibility are unknown or contradicted. Location alone does not reject (decision 207) but the language and hands-on volume asks are real."
+  label: observed
+- id: fo-f06
+  finding: Numbers do not reconcile (customers 7,000 to 12,000; headcount 60 to 80; the 8 week doubling claim has no second source). Treat all scale as claimed.
+  label: observed discrepancies
+- id: fo-f07
+  finding: Net revenue retention below 100 percent with no trial and about 1,000 dollars average revenue per customer means growth depends on constantly adding customers; the sales engine matters more than usual, which makes outbound a real business lever.
+  label: inferred from claimed numbers

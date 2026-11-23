@@ -1,0 +1,25 @@
+checked: "2026-11-19"
+reached:
+  - "Blog post: AI agents vs chatbots (read fully)"
+  - "Blog teasers for two other posts (titles only)"
+not_reached:
+  - "LinkedIn company page and founder posts"
+  - "YouTube channel, podcast, Instagram"
+  - "Press coverage (Forbes Australia, Business Insider and others named on site, not found by search)"
+channels_listed_on_site: ["LinkedIn", "YouTube", "Instagram", "F6S", "podcast", "press pages"]
+blog:
+  count_seen: 3
+  topics: ["build, buy or stabilise custom software", "AI agents versus chatbots", "stalled product roadmap at 2 to 5 million ARR"]
+  audience: "Founders and business leaders at software companies and small businesses"
+  style: "Opens with an anecdote, short sentences, headers, numbered list, key takeaways, ends with a discovery call call to action. Cites Gartner and PwC. No author byline. Updated 20 August 2026."
+  evidence: "observed"
+patterns:
+  - "Content sells the services agency, not the GTM engineer role; the GTM Engine page has no proof."
+  - "Balanced, risk aware tone about agents (governance, start narrow), consistent with a compliance minded brand."
+gaps:
+  - "No public examples of the outbound or enrichment systems the posting asks the engineer to build"
+  - "No named author or founder voice in blog"
+angles_for_rahul:
+  - "Build and publish a small n8n or Clay workflow that scores accounts for an Australian software company using public data, labelled hypothetical"
+  - "Write a short post comparing agents and chatbots for outbound, using one built example"
+  - "Write about measuring cost per qualified opportunity, which the posting names as a metric"

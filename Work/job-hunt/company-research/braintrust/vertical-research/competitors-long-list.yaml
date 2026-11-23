@@ -1,0 +1,17 @@
+checked: '2026-11-14'
+note: 'Compiled from search excerpts and vendor written comparison pages (claimed, not independently verified). Pricing and ownership change often.'
+competitors:
+- {name: LangSmith (LangChain), type: direct, note: 'Best fit for LangChain and LangGraph teams; free Developer tier, Plus about 39 dollars per seat per month, usage billing in normalized units; sources differ on allowances', evidence: claimed}
+- {name: Langfuse (now part of ClickHouse), type: direct, note: 'Open source MIT self-hostable; acquired by ClickHouse, announced 2026-01-16; hosted tier custom', evidence: claimed}
+- {name: Arize AX and Phoenix, type: direct, note: 'Phoenix open source on OpenTelemetry; 70 million dollar Series C February 2025; Dynatrace reported to be acquiring for 915 million dollars August 2026 (weak source)', evidence: claimed}
+- {name: Galileo, type: direct, note: 'Evaluation plus runtime guardrails; Pro about 100 dollars a month per one excerpt', evidence: claimed}
+- {name: Confident AI, type: adjacent, note: 'Evaluation focused; named in Atlan list', evidence: claimed}
+- {name: Patronus AI, type: adjacent, note: 'Evaluation and safety scoring; named in Atlan list', evidence: claimed}
+- {name: Weights and Biases Weave, type: adjacent, note: 'Experiment tracking vendor extending to agent tracing', evidence: claimed}
+- {name: Helicone, type: adjacent, note: 'Gateway and request logging; meters by request', evidence: claimed}
+- {name: Comet Opik, type: adjacent, note: 'Open source evaluation; meters by span', evidence: claimed}
+- {name: Maxim, type: adjacent, note: 'Agent simulation and evaluation; meters traces and logs', evidence: claimed}
+- {name: PostHog, type: adjacent, note: 'Product analytics vendor that publishes a Braintrust alternatives article', evidence: claimed}
+- {name: Datadog and other application monitoring vendors, type: substitute, note: 'Not confirmed in this pass; named here only as the class of bundled incumbent, inferred', evidence: inferred}
+- {name: In house tracing on OpenTelemetry plus a warehouse, type: substitute, note: 'Teams build their own; inferred', evidence: inferred}
+pattern: 'Two direct rivals changed owner in 2026 (Langfuse to a database company, Arize reportedly to an application monitoring company) while Braintrust stayed independent with 80 million dollars (inferred, from claimed facts).'

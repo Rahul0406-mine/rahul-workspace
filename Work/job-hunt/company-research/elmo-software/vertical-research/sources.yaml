@@ -1,0 +1,43 @@
+checked: '2026-11-14'
+tools: WebFetch (free) and WebSearch (free). Tavily, exa and sgai not used (zero spend, enough evidence for a first pass).
+sources:
+- id: s-01
+  what: Posting page on the careers portal
+  url: https://elmotms.elmotalent.com.au/careers/elmotalent/job/view/987
+  state: opened and read (fetch summary plus the retained full text)
+- id: s-02
+  what: Careers portal landing page
+  url: https://elmotms.elmotalent.com.au/careers/elmotalent
+  state: opened; sign-in screen only, no job list visible
+- id: s-03
+  what: Company home page
+  url: https://www.elmosoftware.com.au
+  state: opened and read (fetch summary)
+- id: s-04
+  what: Company about page
+  url: https://www.elmosoftware.com.au/about-us/
+  state: inaccessible (404)
+- id: s-05
+  what: Company blog front page
+  url: https://www.elmosoftware.com.au/blog/
+  state: inaccessible (404)
+- id: s-06
+  what: Search, listing and takeover (query ELMO Software ASX ELO scheme of arrangement acquisition delisted)
+  state: snippet only; results from investsmart, marketscreener, Arnold Bloch Leibler, itnews, Fool Australia
+- id: s-07
+  what: Search, 2026 news and ownership (query ELMO Software 2026 news K1 Investment Management)
+  state: snippet only
+- id: s-08
+  what: Search, competitors (query ELMO Software competitors Employment Hero Deputy Workday Humanforce Dayforce)
+  state: snippet only; G2, Capterra, Software Advice, CB Insights, Craft listings
+- id: s-09
+  what: Search, reviews (query ELMO Software review G2 Capterra HRIS payroll complaints reddit)
+  state: snippet only; Capterra and G2 pages not opened; no Reddit result found
+- id: s-10
+  what: Search, Employment Hero funding
+  state: snippet only; employmenthero.com blog Series F page not opened
+- id: s-11
+  what: Search, Joseph Lyons commentary
+  state: snippet only; AHRI, How I Work podcast, Don't Stop Us Now podcast, hrleader, ChannelLife listings
+queries_total: 6 searches, 5 page fetches (2 returned 404)
+not_reached: application form behind sign-in; other open roles; LinkedIn and X; Reddit; full review pages; earnings and annual reports from the listed years; Australian Securities Exchange filings; employee reviews; pricing (ELMO publishes none on the pages read)

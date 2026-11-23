@@ -1,0 +1,7 @@
+checked: '2026-11-14'
+note: 'Gaps are stakes if material, not shown losses. No reviews exist to confirm any gap. Ranked by size then impact (decision 237).'
+gaps:
+- {rank: 1, gap: 'No public evidence of outcome results with numbers', size: 5, impact: 5, label: observed absence, basis: hv-08}
+- {rank: 2, gap: 'Trust and control for agents that act across business systems (audit, policy are claimed, not shown)', size: 5, impact: 4, label: inferred, basis: hv-06}
+- {rank: 3, gap: 'Pricing opacity makes buying and pipeline qualification harder', size: 4, impact: 4, label: observed pricing absence, inferred effect, basis: hv-10}
+- {rank: 4, gap: 'Customer proof limited to three logos, two of them AI companies', size: 4, impact: 4, label: observed, basis: hv-08}

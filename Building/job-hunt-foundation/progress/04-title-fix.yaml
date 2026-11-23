@@ -1,8 +1,0 @@
-step_id: 04-title-fix
-status: done
-done:
-  - build/Work/job-radar/leads.py (copy with title check)
-  - build/Work/job-radar/test_leads.py
-  - placement.yaml rows added
-test_command: .venv-jobtools\Scripts\python.exe -I Building/job-hunt-foundation/build/Work/job-radar/test_leads.py
-test_output: ok 20 cases

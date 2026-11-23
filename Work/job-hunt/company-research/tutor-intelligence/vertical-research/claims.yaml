@@ -1,0 +1,46 @@
+checked: "2026-11-19"
+claims:
+- id: ti-c01
+  claim: "The GTM Builder / Engineer role is open now"
+  evidence: "observed, apply button and form on 2026-11-19"
+  source: s-01
+- id: ti-c02
+  claim: "The role is on-site in Watertown, Massachusetts"
+  evidence: "observed"
+  source: s-01
+- id: ti-c03
+  claim: "Pay is 130,000 to 250,000 dollars a year"
+  evidence: "observed in a page fetch summary; the workspace record had it blank"
+  source: s-01
+- id: ti-c04
+  claim: "Company raised a 75 million dollar Series B led by Andreessen Horowitz on 2026-11-02, total 117 million"
+  evidence: "claimed by company and multiple news outlets; one directory conflicts and looks unreliable"
+  source: "s-03, s-06"
+- id: ti-c05
+  claim: "Robots operate in almost four times as many facilities as a year ago"
+  evidence: "claimed, company statement reported by news; base number not given"
+  source: s-06
+- id: ti-c06
+  claim: "More than 1,000 robots under contract by end of 2027"
+  evidence: "claimed target, not a result"
+  source: s-06
+- id: ti-c07
+  claim: "Cost per pick falls 10 to 50 percent with no infrastructure change"
+  evidence: "claimed, company page; no method or customer shown"
+  source: s-03
+- id: ti-c08
+  claim: "Team of 160 or more"
+  evidence: "claimed, posting"
+  source: s-01
+- id: ti-c09
+  claim: "Remote human operators guide robots and feed training data"
+  evidence: "claimed; some autonomy level per task is not published"
+  source: "s-06, s-07"
+- id: ti-c10
+  claim: "Sonny is commercially deployed"
+  evidence: "unclear; April 2026 coverage says in development, company page describes it as a product with deployment expected in late 2026 per one summary"
+  source: "s-03, s-08"
+- id: ti-c11
+  claim: "Tutor is the first company to hire a dedicated GTM builder"
+  evidence: "claimed in the posting for Tutor itself only; says nothing about rivals"
+  source: s-01

@@ -1,0 +1,267 @@
+company: Runware
+written: 2026-11-12
+status: second pass, assistant written; counts and stage tags corrected 2026-11-12 after review; not re-reviewed
+purpose: Competitors with market leaders kept as reference and similar stage companies tagged separately.
+verification_summary:
+  checked_on: '2026-11-12'
+  checked_by: assistant, from each company own about or pricing page where it could be opened; Runware itself is not an entry
+  entries: 22
+  verified_with_own_page_yes: 6
+  verified_with_own_page_yes_names:
+  - fal.ai
+  - Replicate
+  - WaveSpeedAI
+  - Atlas Cloud
+  - Segmind
+  - ModelsLab
+  partial: 1
+  partial_names:
+  - Novita AI
+  unverified: 15
+  corrected: 4
+  corrected_names:
+  - Replicate
+  - WaveSpeedAI
+  - Segmind
+  - ModelsLab
+  similar_stage_with_stage_evidence:
+  - WaveSpeedAI
+  - ModelsLab
+  note: Own pages rarely show funding or headcount; those fields stay unverified for every entry. Verified means a founded year, pricing unit or entry price was read on the company own page. Six entries counted as own page (yes) plus one partial (Novita) make seven with any own page read.
+stage_profile_of_runware:
+  note: Third party figures and company claims, not verified. Claim ids given where one exists.
+  founded: 2023 (first pass research figure; no claim id in claims.yaml, unconfirmed)
+  headquarters: unknown; sources disagree between London and San Francisco (no claim id)
+  funding: 50 million dollar Series A December 2025 and 66 million total are unconfirmed first-pass figures; vr-rw-03 does not support Runware funding amounts
+  team: 25, 61 or 72 depending on source (vr-rw-16, tracker estimate, partial)
+  price_unit: per output (image, video second, token) and GPU hour (vr-rw-31, vr-rw-32)
+  segment: creative apps, platforms, developers with own models (vr-rw-03, vr-rw-04)
+  range_justification: fal (founded 2021, own about page) is kept as a leader, not as similar stage. The similar stage range 2022 to 2025 comes from the two entries with a founded year read on their own page (ModelsLab 2022, WaveSpeedAI 2025); Runware 2023 sits inside it.
+tags:
+  leader: Market leader or reference point.
+  similar_stage: Founded year and pricing unit read on the company own page, funding and team unknown; founded 2022 to 2025 and selling inference per output.
+  similar_stage_candidate: Possibly similar stage; no stage evidence read on the company own page. Not counted as similar stage.
+  adjacent: Neighbouring category.
+competitors:
+- name: fal.ai
+  tags:
+  - leader
+  category: generative media API plus serverless plus GPUs
+  verified: yes, own about and pricing pages
+  verified_from: https://fal.ai/about and https://fal.ai/pricing
+  verified_at: '2026-11-12'
+  founded: 2021 (Burkay Gur, Gorkem Yurtseven), San Francisco
+  pricing_unit: per megapixel, image or video second; H100 list 4.50 an hour (as low as 2.49), RTX PRO 6000 list 4.00 (as low as 1.99)
+  entry_price: FLUX.1 schnell 0.003 per megapixel
+  funding: unverified; 140 million at 4.5 billion per press only
+  founders_source: fal about page, read 2026-11-12
+- name: Replicate
+  tags:
+  - leader
+  category: community model hosting
+  verified: yes, own about and pricing pages
+  verified_from: https://replicate.com/about
+  verified_at: '2026-11-12'
+  founded: not shown
+  pricing_unit: per output image, per second of video or hardware time
+  entry_price: FLUX schnell 3.00 dollars per thousand images
+  corrected: independent company -> Replicate's about page now points to Cloudflare careers; this establishes the link only, not an acquisition or closing date
+- name: Together AI
+  tags:
+  - leader
+  - adjacent
+  category: "open model inference, mainly text"
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://runware.ai/blog/runware-raises-50m-series-a-to-power-all-intelligent-applications
+- name: Black Forest Labs API
+  tags:
+  - leader
+  - adjacent
+  category: first party FLUX API
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://lumenfall.ai/blog/top-5-alternatives-to-replicate-for-ai-image-generation-in-2026
+- name: Hugging Face Inference
+  tags:
+  - leader
+  - adjacent
+  category: model hub with inference
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://stablediffusionapi.com/blog/api/litellm-image-generation-modelslab-provider-2026
+- name: Stability AI
+  tags:
+  - leader
+  - adjacent
+  category: model maker with API
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://stablediffusionapi.com/blog/api/litellm-image-generation-modelslab-provider-2026
+- name: WaveSpeedAI
+  tags:
+  - similar_stage
+  category: "image, video, audio API with 1,000 plus models"
+  verified: yes, own about and pricing pages
+  verified_from: https://wavespeed.ai/about
+  verified_at: '2026-11-12'
+  founded: 2025, chief executive Zeyi Cheng, Singapore
+  pricing_unit: per image, per video second
+  entry_price: 0.005 per image (Z-Image Turbo); one dollar free credit
+  team: unverified
+  funding: unverified
+  corrected: 'first pass: unverified -> founded 2025 in Singapore'
+  stage_evidence: about page 2025; pricing unit per image and per video second; funding and team not shown
+- name: Atlas Cloud
+  tags:
+  - similar_stage_candidate
+  category: generative media and language API
+  verified: yes, own about and pricing pages
+  verified_from: https://www.atlascloud.ai/about
+  verified_at: '2026-11-12'
+  founded: not shown; founder and chief executive Jerry Tang
+  pricing_unit: per image or token, 20 percent below official prices on OpenAI models
+  entry_price: image from 0.0859 (GPT Image 2.6 Flare); free sign up credits reported by a reviewer
+  funding: unverified
+  note: also authorised US reseller of Dreamina Seedance 2.5 and Seedream 5.0 Pro per its banner; about page lists SOC 2 and HIPAA marks and founder Jerry Tang, no founding year
+  stage_evidence: 'none: no founded year, team or funding read on the company own page; candidate only'
+- name: Segmind
+  tags:
+  - similar_stage_candidate
+  category: model APIs plus Pixelflow workflows plus dedicated GPUs
+  verified: yes, own pricing page
+  verified_from: https://www.segmind.com/pricing
+  verified_at: '2026-11-12'
+  founded: unverified
+  pricing_unit: credits per call; plans Flexible pay as you go from 10 dollars, Pro 39 a month, Business 99, Scale 599; dedicated H100 9.00 an hour
+  entry_price: 10 dollars minimum credit
+  corrected: first pass 'budget image host' -> a tiered plan seller with workflow tools and dedicated GPUs; about page returned 404
+  stage_evidence: 'none: no founded year, team or funding read on the company own page; candidate only'
+- name: ModelsLab
+  tags:
+  - similar_stage
+  category: "API for 10,000 plus image, video, audio, 3D and language models"
+  verified: yes, own about and pricing pages
+  verified_from: https://modelslab.com/about
+  verified_at: '2026-11-12'
+  founded: 2022 by Adhik Joshi, M Studio AI Inc, Delaware
+  pricing_unit: per API call on plans (Basic 21 a month, Standard 47, Unlimited open source 149)
+  entry_price: 21 dollars a month; no free tier
+  team: unverified
+  funding: unverified
+  corrected: first pass 'Stable Diffusion API' -> multimodal catalogue of 10,000 plus models, 500 own GPUs per its own page
+  stage_evidence: about page 2022; pricing unit per API call on plans; funding and team not shown
+- name: Novita AI
+  tags:
+  - similar_stage_candidate
+  - adjacent
+  category: model APIs plus on demand GPUs plus agent runtimes
+  verified: partial, own pricing page only
+  verified_from: https://novita.ai/pricing
+  verified_at: '2026-11-12'
+  founded: unverified
+  pricing_unit: per million tokens for language models; GPUs by time
+  entry_price: language models from free to 0.06 per million tokens
+  unverified_reason: about page returned 404; founded and funding not found
+  stage_evidence: 'none: no founded year, team or funding read on the company own page; candidate only'
+- name: DeepInfra
+  tags:
+  - similar_stage_candidate
+  - adjacent
+  category: model API
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://stablediffusionapi.com/blog/api/litellm-image-generation-modelslab-provider-2026
+  stage_evidence: 'none: company own page not opened; candidate only'
+- name: KIE.ai
+  tags:
+  - similar_stage_candidate
+  category: cheap broad catalogue
+  verified: unverified
+  unverified_reason: not opened; a Reddit comparison snippet lists Nano Banana Pro at 0.09 and 4 K 0.12
+  source: https://www.reddit.com/r/Bard/comments/1p7qels/nano_banana_pro_api_pricing_complete_breakdown_8
+  stage_evidence: 'none: company own page not opened; candidate only'
+- name: HiAPI
+  tags:
+  - similar_stage_candidate
+  category: all in one gateway
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://www.toolcenter.ai/en/articles/best-ai-image-generation-apis-2026
+  stage_evidence: 'none: company own page not opened; candidate only'
+- name: TokLab
+  tags:
+  - adjacent
+  category: flat rate route reseller
+  verified: unverified
+  unverified_reason: 'blog opened; own about and pricing page not opened; price table read: 0.01875 per image on Nano Banana Pro'
+  source: https://toklab.ai/blog/runware-alternatives
+  tag_note: 'similar_stage tag removed: a reseller of flat rate routes, not an inference host selling per output at Runware stage'
+- name: reapi.ai
+  tags:
+  - adjacent
+  category: flat rate route reseller
+  verified: unverified
+  unverified_reason: not opened; TokLab table lists 0.028 to 0.030
+  source: https://toklab.ai/blog/runware-alternatives
+  tag_note: 'similar_stage tag removed: a reseller of flat rate routes, not an inference host selling per output at Runware stage'
+- name: each::labs
+  tags:
+  - similar_stage_candidate
+  category: model host (X posts show MiniMax H3 Image on launch day)
+  verified: unverified
+  unverified_reason: seen only in an X search card 2026-11-11; no own page opened
+  source: https://x.com/eachlabs
+  stage_evidence: 'none: company own page not opened; candidate only'
+- name: Comfy Router (Comfy)
+  tags:
+  - adjacent
+  category: "router across Comfy, Runware, WaveSpeed, fal, Higgsfield"
+  verified: unverified
+  unverified_reason: snippet of an r/comfyui post only
+  source: https://www.reddit.com/r/comfyui/comments/1woag7j/comfy_router_is_live_one_api_for_frontier_image
+- name: Lumenfall
+  tags:
+  - adjacent
+  category: "router across fal, Replicate, Runware"
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://lumenfall.ai/blog/top-5-alternatives-to-replicate-for-ai-image-generation-in-2026
+- name: VideoRouter
+  tags:
+  - adjacent
+  category: router
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://videorouter.sh/blogs/best-ai-inference-platform-2026
+- name: Modal
+  tags:
+  - adjacent
+  category: serverless GPU
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://stablediffusionapi.com/blog/api/litellm-image-generation-modelslab-provider-2026
+- name: RunPod
+  tags:
+  - adjacent
+  category: GPU rental
+  verified: unverified
+  unverified_reason: not opened this pass
+  source: https://stablediffusionapi.com/blog/api/litellm-image-generation-modelslab-provider-2026
+counts:
+  total_entries: 22
+  leaders: 6
+  similar_stage: 2
+  similar_stage_candidate: 7
+  adjacent: 13
+  verified_with_own_page_yes: 6
+  partial: 1
+  unverified: 15
+  corrected: 4
+  note: Some entries carry two tags. Runware itself is not an entry.
+direct_supplier_alternative: A Reddit commenter (vr-rw-29) names going direct to the model maker at scale; model makers' own APIs (for example Black Forest Labs, OpenAI, Google) are the substitute that exists in every comparison.
+not_run:
+- Product Hunt and Crunchbase similar company lists
+- Together AI and Black Forest Labs own pages
+- OpenRouter
+- Civitai

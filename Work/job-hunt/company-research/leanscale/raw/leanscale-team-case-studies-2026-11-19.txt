@@ -1,0 +1,131 @@
+ RevOps &amp; GTM Ops Case Studies | LeanScale Skip to content Services 
+ Our Team 
+ Case Studies 
+ Careers 
+ Partners 
+ Investors 
+ GTM Brain 
+ Jobs 
+ Connect To MCP Talk To Us 
+ Open menu Services 
+ Our Team 
+ Case Studies 
+ Partners 
+ Investors 
+ GTM Brain 
+ Careers 
+ Jobs 
+ Connect To MCP Talk To Us 
+ Case Studies 
+ RevOps Case Studies 
+ Powering some of the fastest growing companies in the world. Eight engagements, four GTM practices , documented in full.
+ These are RevOps case studies from inside the systems, not summaries written from the outside. Each one shows what was broken at a B2B SaaS company, what LeanScale operators built, and what the company could measure afterward. Most of these engagements began with GTM architecture work: data model, stack and process.
+ Talk To Us Run A GTM Diagnostic 
+ Featured project wealth.com case study 
+ Results 
+ What these engagements produced
+ 3x ARR growth via a sales-led motion, Chainguard 
+ 60 days CRM migration to Salesforce, twice: Integrate.io and Chainguard 
+ 6 weeks DealHub CPQ from design to go live, against a typical three to six months, Wealth.com 
+ 100% Team adoption of the new quoting process, Wealth.com 
+ 100+ Growth-stage B2B SaaS partnerships to date 
+ Every figure on this page is published in full, with its context, on the engagement page it came from.
+ Featured 
+ Featured engagement
+ Wealth.com, AI-powered estate planning for financial advisors
+ DealHub CPQ live in six weeks, with 100% team adoption
+ 6 weeks design to go live
+ 100% team adoption
+ 60% faster quote turnaround
+ Wealth.com needed a quoting and proposal process that could keep up with a sales-led hypergrowth phase, and a project of this size typically takes three to six months. LeanScale designed and shipped it on DealHub CPQ and Salesforce in six weeks, with the whole team using it.
+ “Like every project LeanScale has done for us, they did an incredible job getting our proposal and contracting process developed and completely streamlined with DealHub CPQ.” Tim White, Chief Growth Officer
+ Read The Engagement : Wealth.com 
+ 6 weeks Design to go live 
+ 100% Team adoption 
+ 60% Faster quote turnaround 
+ Case studies 
+ Every engagement, in full
+ Each card links to the full engagement, with the problem, the solution and the outcomes in detail. Jampack runs on fully managed RevOps : LeanScale as its embedded RevOps team.
+ 001 Chainguard
+ Rapid GTM Expansion for Chainguard Chainguard: 3x ARR while scaling from Series B to Series C Chainguard. Series B to Series C ($116M to $256M), 100 to 225+ people. 3x ARR via a sales-led motion HubSpot to Salesforce in 60 days Growth model in 30 days Revenue Operations, Growth Operations · Salesforce, HubSpot Chainguard needed a GTM foundation that could scale as fast as its headcount and funding. LeanScale migrated it from HubSpot to Salesforce in 60 days, built the growth model and the ICP and TAM analysis in 30 days each, and added CPQ in two months, while the sales-led motion took ARR up 3x. “This team does it all, and they do it fast.” Jason Weinreb Director Of Sales Operations 
+ 002 Wealth
+ DealHub CPQ Implementation for Wealth.com Wealth.com: DealHub CPQ live in six weeks, 100% adoption Wealth.com, AI-powered estate planning for financial advisors. Sales-led, hypergrowth. 6 weeks design to go live 100% team adoption 60% faster quote turnaround Revenue Operations, Financial Operations · DealHub CPQ, Salesforce Wealth.com entered a hypergrowth phase with more reps in the field and a high volume of contracts, and its quoting process had to keep up. LeanScale went from process design to go live on DealHub CPQ and Salesforce in six weeks, against a typical three to six months, with 100% team adoption. “Like every project LeanScale has done for us, they did an incredible job getting our proposal and contracting process developed and completely streamlined with DealHub CPQ.” Tim White Chief Growth Officer 
+ 003 Integrate.io
+ Salesforce Implementation for Integrate.io Integrate.io: Salesforce live in 60 days, with 10 years of data intact Integrate.io, cloud data integration platform. Founded 2012, 51 to 100 people. 60 days scoping to go live 10 years of data migrated Full-funnel metrics in Salesforce Revenue Operations · Salesforce, Pipedrive, HubSpot Integrate.io had ten years of revenue data in Pipedrive and processes its CRM could no longer support. LeanScale went from scoping to go live on Salesforce in 60 days, migrated the historical data, and made conversion rates, sales cycles and channel efficiency available in one place. “LeanScale provided the playbook and technical expertise to get us up and running in 60 days.” Donal Tobin CEO 
+ 004 Kometsales
+ Accelerated CRM Deployment for Komet Sales Komet Sales: three CRMs consolidated into one after two years of M&amp;A Komet Sales, software for the floral industry. 51 to 200 people. 3 CRM systems consolidated into 1 2 acquisitions and a merger absorbed Salesforce CPQ implemented Revenue Operations, Financial Operations · Salesforce, Salesforce CPQ Two acquisitions and a merger in two years left Komet with three separate CRM systems and siloed data. LeanScale consolidated all three into one Salesforce instance with CPQ and a single sales process across every rolled-up entity. “They have done an excellent job accelerating integration and maximizing the synergies between our acquisitions.” Dave Sack Operating Partner at Radian Capital 
+ 005 8020 Consulting
+ Clay Implementation for 8020 Consulting 8020 Consulting: hundreds of hours of manual research removed every month 8020 Consulting, financial and gap management consulting, California. Founded 2013, 100 to 250 people. Hundreds of hours a month returned Clay deployed with HubSpot ICP research automated Growth Operations · Clay, HubSpot 8020 was researching its ideal customer profile and running outreach by hand, without the insights its sales team needed to prioritize. LeanScale implemented Clay and automation in HubSpot, so account data now arrives enriched and ready to act on. “Clay has fundamentally changed how 8020 interacts with their ICP, eliminating hundreds of hours of manual research each month, while arming their team with consistently actionable, high-quality insights.” Bernardo Alves Partner, GTM Strategy 
+ 006 Spectora
+ Integrated Growth Plan for Spectora Spectora: a growth model delivered in two weeks Spectora. Series A, founded 2013, 30 people. Growth model in 2 weeks HubSpot built for product-led and sales-led Reporting unified in Holistics Marketing Operations, Growth Operations · HubSpot, Holistics After a fresh raise, Spectora needed a detailed growth plan and a HubSpot setup that could run product-led growth (PLG) and a new sales-led motion side by side. LeanScale built the growth model in two weeks, customized HubSpot for both motions, and unified product, HubSpot and financial data in Holistics. “They gave us a clear roadmap to hit our growth targets and led the implementation of our marketing and sales operations infrastructure.” Ryan Dolan Head Of Finance &amp; Operations 
+ 007 AssemblyAI
+ Sales and Growth Model for AssemblyAI AssemblyAI: a sales and growth model built on data the CRO could trust AssemblyAI, speech recognition and transcription. Series C, 100 to 250 people. 4 week turnaround met Zoho to Salesforce Sales and growth model delivered Revenue Operations · Salesforce, Zoho AssemblyAI needed a full sales capacity and growth model, built on accurate historical funnel data and pressure tested within four weeks. LeanScale had already moved it from Zoho to Salesforce and manages that instance, so the model ran on data the team could trust. “LeanScale was able to build a plan we could trust with accurate data from the Salesforce instance they built and manage.” Matt Willis CRO 
+ 008 Jampack
+ Fully managed RevOps for Jampack Jampack: fully managed RevOps, and a return after trying contractors Jampack. Sales-led, founded 2020, 51 to 100 people. Zoho to Salesforce migration RevOps run as an embedded function Re-engaged after switching away Revenue Operations · Salesforce, Zoho Jampack moved from Zoho to Salesforce with LeanScale, which then ran sales ops, marketing ops and reporting as its embedded RevOps team. When Jampack later moved Salesforce admin work to offshore contractors, it missed that holistic approach and partnered with LeanScale again. “At one point, we decided to move to offshore contractors for Salesforce admin work and quickly felt the pain of losing the holistic approach to RevOps that LeanScale takes and partnered together once again.” Nick Libonati Head of Revenue 
+ Investors 
+ What the investors behind these companies say
+ Both are partners at Radian Capital, whose portfolio companies we operate inside .
+ “This team has done an incredible job with our portcos. They’re ready to engage the second we make an investment and give our founders the best shot at winning.” Michael Dzik Growth Partner, Radian Capital 
+ “We have partnered with LeanScale on multiple vertical SaaS investments, including M&amp;A by portfolio companies. They have done an excellent job accelerating integration and maximizing the synergies between our acquisitions.” Dave Sack Operating Partner, Radian Capital If you are an investor looking at GTM operations across a portfolio, that work has its own page: RevOps for VC portfolio companies .
+ Proof 
+ Join other high-growth technology startups
+ “This is the most competent team I’ve ever worked with. They know exactly what to do and how to tailor it to your business.” Thomas Miller CRO, Human “LeanScale provided the playbook and technical expertise to get us up and running in 60 days. We were impressed by the speed, but even more impressed by how smooth and thorough the process was.” Donal Tobin CEO, Integrate.io 
+ Mistral AI
+ Chainguard
+ AssemblyAI
+ Clio
+ Factory.ai
+ Anrok
+ Integrate.io
+ wealth.com
+ FAQ 
+ Questions about these engagements
+ 01 What does a typical LeanScale engagement actually produce?
+ A configured system and the documentation for it. Across the eight engagements on this page that has meant a migrated CRM, a working forecast, a quoting process, an attribution model, a reporting layer and an automated research workflow. The deliverable is the thing running in production, not a recommendation document.
+ 02 How long do these engagements take?
+ The published timelines on this page range from 2 weeks for a growth model to 60 days for a full CRM migration with a decade of historic data. Engagements run on a 90-day rolling subscription, so the work continues as long as it is earning its place.
+ 03 Which CRM systems do you work in?
+ Salesforce and HubSpot most often, and the engagements here include migrations from Zoho and Pipedrive into Salesforce. The wider stack across these projects includes DealHub CPQ, Salesforce CPQ, Clay and Holistics. The work happens in the client’s own systems.
+ 04 Do you only do CRM migrations?
+ No. Migrations are the most visible projects because they have clean before-and-after dates, but the engagements here also cover growth modeling, ICP and TAM analysis, CPQ and quoting, data enrichment, BI and reporting, and fully managed RevOps as a standing function.
+ 05 Can you keep our historic data in a migration?
+ Yes, and it is usually the hardest part. The Integrate.io engagement moved ten years of revenue history from Pipedrive into Salesforce and kept it maintained, which is what made full-funnel reporting on conversion rates, sales cycles and channel efficiency possible afterward.
+ 06 What size of company are these engagements?
+ The companies on this page range from teams of under 50 people to around 250 at the time of the engagement, from seed stage through Series C and growth equity. That is the stage where GTM systems typically stop keeping up with the business. How we work with companies at this stage is covered on its own page.
+ 07 Which practice does each of these engagements belong to?
+ Each card is tagged with its practice: Revenue Operations, Marketing Operations, Growth Operations or Financial Operations. Several engagements span two, which is normal: a CPQ implementation touches both revenue and financial operations.
+ 08 Are these results typical?
+ They are documented, not typical. Every figure on this page comes from the engagement it is attached to, with the client named, and the scope of each project was different. Published results of this kind are evidence that the work has been done before in comparable situations, not a prediction.
+ 09 Where do I start if I do not know what is broken?
+ Run a GTM Diagnostic. It produces a ranked list of what is wrong with your GTM operation, in priority order, with the practice that owns each item, which makes the first decision an informed one.
+ Get started 
+ See what the same work would look like in your systems
+ Want results like these RevOps case studies? Start with a ranked list of what is actually broken in your GTM systems: run a GTM Diagnostic and get yours.
+ Run A GTM Diagnostic Talk To Us 
+ Four practices. 90-day rolling subscription. 100+ growth-stage B2B SaaS partnerships.
+ The AI-native GTM Ops team for modern GTM
+ Hubspot
+ Clay
+ Salesforce
+ Claude
+ Discover
+ Home 
+ Services 
+ Solutions 
+ Case Studies 
+ Resources 
+ Company
+ About 
+ Careers 
+ Contact 
+ Resources
+ Playbooks 
+ RevOps docs 
+ YouTube 
+ GTM Jobs Board 
+ Socials
+ Explore AI Summary
+ © 2026 LeanScale. All rights reserved
+ Privacy Policy 
+ Terms of Service 
+ 

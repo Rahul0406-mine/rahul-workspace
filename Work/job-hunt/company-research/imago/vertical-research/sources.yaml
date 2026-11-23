@@ -1,0 +1,28 @@
+checked: '2026-11-14'
+sources:
+- {id: s-01, url: 'https://join.com/companies/imago-images/16909256-gtm-engineer-ai-agents-and-automation-f-m-d?pid=e65242534431eadcb0c9', read: full page via fetch tool summary, type: employer posting}
+- {id: s-02, url: 'https://www.imago-images.de/site/legal', read: search extract only (direct fetch 403), type: company legal notice}
+- {id: s-03, url: 'https://join.com/companies/imago-images', read: full page via fetch tool summary, type: employer careers page}
+- {id: s-04, url: 'https://imagosportfotodienstgmbh.teamtailor.com/en-GB/jobs', read: full list and role page via reader, type: employer careers board}
+- {id: s-05, url: 'https://www.imago.com', read: redirect observed to cameca.com, type: wrong domain check}
+- {id: s-06, url: 'https://gtmjobs.xyz/jobs/gtm-engineer-ai-agents-automation-fmd-imago-stock-people-gmbh-recgmjqred2jnvxb1', read: full page via reader, type: board copy}
+- {id: s-07, url: 'https://news.imago-images.com/en/new-at-imago/imago-appoints-sophie-ziervogel-as-new-chief-executive-officer', read: full, type: company news 2025-07-16}
+- {id: s-08, url: 'https://news.imago-images.com/en/new-at-imago/imago-welcomes-ferhat-beyaz-as-the-new-chief-technology-officer-cto-to-drive-innovation-and-growth', read: full, type: company news 2024-12-19}
+- {id: s-09, url: 'https://news.imago-images.com/en', read: news list, first ten items, type: company news}
+- {id: s-10, url: 'https://news.imago-images.com/en/new-at-imago/follow-the-pictures-and-youll-understand-the-world-cup', read: first 3000 characters, type: company article 2026-07-17}
+- {id: s-11, url: 'https://www.screendaily.com/screen-network/imago-is-the-go-to-visual-agency-for-everything-from-red-carpet-images-to-archival-library-footage/5220466.article', read: first 5000 characters, type: sponsored article 2026-09-16 paid by IMAGO}
+- {id: s-12, url: 'https://connect.imago-images.com/en/train-ai-models-with-licensed-multimodal-content-from-imago', read: search extract, type: company enterprise page}
+- {id: s-13, url: 'https://www.imago-images.com/pricing', read: search extract, type: company pricing}
+- {id: s-14, url: 'https://photutorial.com/imago-review/', read: search extract, type: independent review 2024-03-04 (affiliate site, interested)}
+- {id: s-15, url: 'https://assets.publishing.service.gov.uk/media/6a0c1a5dfcae986635db9155/Final_report_19_May_2026.pdf', read: search extract, type: United Kingdom Competition and Markets Authority final report, 2026-05-19}
+- {id: s-16, url: 'https://www.theverge.com/business/1009893/getty-images-bankruptcy-private-plans-agreement', read: extract only, type: news 2026-10-13}
+- {id: s-17, url: 'https://www.kununu.com/de/imago-sportfotodienst1/kommentare', read: search extract, type: employee reviews, four, 2017, with employer reply 2021}
+- {id: s-18, url: 'https://www.glassdoor.de/Bewertungen/imago-stock-and-people-Bewertungen-E2868456.htm', read: search extract, type: employee reviews, few}
+- {id: s-19, url: 'https://fusionbase.com/en/data/organization/3eae986d1b17103146bf1affd6aae93c/imago-sportfotodienst-gmbh', read: search extract, type: register derived third party}
+- {id: s-20, url: 'https://linkedin.com/in/tudor-vodita', read: search extract, type: self reported profile}
+- {id: s-21, url: 'https://www.cepic.org/cepic-members/doppelt-imago-stock-people-gmbh', read: full, type: industry body member page}
+not_reached:
+- LinkedIn company page and founder posts; X; YouTube
+- Application form fields; any recruiter or hiring manager statement
+- Full imago-images.com pages (403 to direct fetch; one reader showed an under construction placeholder)
+- Customer reviews of the product beyond one affiliate review and aggregated blog posts; no Trustpilot page read

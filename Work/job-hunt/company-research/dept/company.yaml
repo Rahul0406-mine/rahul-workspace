@@ -1,0 +1,38 @@
+company: "DEPT"
+company_key: dept
+checked: "2026-11-14"
+identity_check:
+  result: "Confirmed from the company's own site"
+  evidence: "deptagency.com returns a 301 redirect to https://www.dept.global/. The page says The Growth Invention Company, 4,000+ people, 30+ locations on 5 continents. The Greenhouse board uses company_name DEPT with the registered mark."
+  source: "https://www.dept.global/"
+  evidence_type: observed
+  date: "2026-11-14"
+name_note: "Styled DEPT with a registered mark. Not to be confused with other companies called Dept."
+type: "Digital agency network, self described as a Growth Invention company, 50|50 technology and marketing (posting text)"
+vertical: "Agency services: marketing, commerce, customer experience, technology and data for large brands"
+headquarters:
+  value: "Amsterdam, Netherlands"
+  evidence_type: "claimed, workspace posting record; not re-read on the company site in this pass"
+headcount:
+  company_site: "4,000+ people (observed, dept.global, 2026-11-14)"
+  posting_text: "4,000+ specialists (observed)"
+  workspace_record: "4,770 (source not shown in the record)"
+  third_party: "database range 5,001 to 10,000; one 2023 report said over 2,500 (claimed, conflicting)"
+  status: "Conflict, see claim dept-c09. The company's own number is 4,000+. The record figure 4,770 could not be traced."
+ownership:
+  value: "Majority owned by the Carlyle Group since 2020; one database lists PSP Capital Partners as co owner"
+  evidence_type: "third party claim, 2020 trade press; the company site does not say who owns it"
+  note: "Reports in 2022 and 2023 said Carlyle explored a sale; no sale confirmed in the sources read."
+revenue:
+  value: "About 440 million pounds in 2023, 15 percent from the United Kingdom"
+  evidence_type: "third party claim, trade press via search summary; not opened"
+ai_share_of_revenue: "More than a third from AI related services (The Drum, March 2024; page returned empty, search summary only)"
+sub_brands: "Basic, Dogstudio, Hello Monday, Studio Dumbar (observed on dept.global)"
+solutions: "Brand and Media, Commerce, Customer Experience, Tech and Data, AI Transformation, product Deptify (observed)"
+ai_transformation_offers: "Future of the Customer Journey, Future of Work, Future of Software Development (observed, dept.global/ai-transformation)"
+clients:
+  posting_claim: "Google, Lufthansa, Meta, eBay, OpenAI"
+  site: "eBay and an unnamed airline named in growth stories"
+partners: "Adobe, Google, Optimizely, Salesforce, Shopify (observed, site)"
+recognition: "Gartner Magic Quadrant Leader for Global Digital Marketing Agencies 2026 (claimed on site); Webby Agency of the Year; B Corp since 2021"
+open_roles: "186 on the Greenhouse board on 2026-11-14 (observed). London 18. Department Strategy 8, Engineering 18."

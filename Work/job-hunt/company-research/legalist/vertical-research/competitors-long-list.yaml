@@ -1,0 +1,36 @@
+note: "Competitor names come from general knowledge and one search excerpt (Omni Bridgeway). No rival site was fetched. Every row is evidence: inferred, to be verified before use."
+group_litigation_finance:
+  - name: "Burford Capital"
+    segment: "Largest listed litigation funder, large commercial claims"
+    evidence: inferred
+  - name: "Omni Bridgeway"
+    segment: "Global litigation funder, listed in Australia (named in a search excerpt)"
+    evidence: "claimed (search excerpt names it)"
+  - name: "Parabellum Capital"
+    segment: "Commercial litigation and patent finance"
+    evidence: inferred
+  - name: "Longford Capital"
+    segment: "Commercial litigation finance, Chicago"
+    evidence: inferred
+  - name: "Fortress Investment Group legal assets"
+    segment: "Large multi-strategy manager with a legal assets business"
+    evidence: inferred
+  - name: "Bench Walk Advisors"
+    segment: "Litigation finance"
+    evidence: inferred
+  - name: "LCM (Litigation Capital Management)"
+    segment: "Listed litigation funder"
+    evidence: inferred
+  - name: "Therium"
+    segment: "Litigation funder, United Kingdom origin"
+    evidence: inferred
+group_government_receivables:
+  - name: "Invoice factoring and government contractor lenders"
+    segment: "Small specialist lenders and banks that advance cash against federal payments; no specific names verified"
+    evidence: inferred
+group_tech_origination:
+  - name: "Litigation marketplaces and case-matching platforms"
+    segment: "Platforms that connect plaintiffs and law firms to funders; no specific names verified"
+    evidence: unknown
+legalist_position: "Niche, technology-led, low to mid range cases (50,000 to 5 million dollar investments per a search excerpt), contrast with Burford style large claims (claimed, ls-07 excerpt, Bloomberg headline staying a niche)"
+gtm_relevance: "Competitors recruit the same law firms and the same institutional investors, so enrichment quality and outreach speed decide who gets the case. No competitor GTM engineering hiring was checked."

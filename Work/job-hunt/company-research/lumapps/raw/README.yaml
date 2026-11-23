@@ -1,0 +1,11 @@
+checked: '2026-11-14'
+files:
+- posting-live.html: full page fetched by curl from job.lumapps.com, HTTP 200, 78 kilobytes
+- posting-description.txt: the description text from the page structured data (JobPosting), tags removed
+- posting-page-text.txt: visible text of the posting page, scripts removed
+- board-jobs.html and board-jobs.txt: the careers board listing page (21 open jobs, 170 kilobytes html)
+- blog-index.html: the blog index page, which renders no post list without script
+not_saved:
+- Pages read through the fetch tool were summarised by the tool and are not saved as raw files: lumapps.com homepage, 2024 Bridgepoint press release, 2020 Series C release, Agent Hub release, Beekeeper release, leadership release, Comeen article, Forrester announcement, simpplr-alternatives blog post, GTM Marketing Engineer posting, The Next Web article, IT Brief article.
+- Search results were excerpts only.
+note: The sitemap (lumapps.com/sitemap.xml, 2.6 megabytes) lists 644 English blog addresses; its lastmod stamps are a rebuild date (2026-11-13) and give no publication dates.

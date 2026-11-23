@@ -1,0 +1,67 @@
+checked: '2026-11-14'
+sources:
+- id: pg-s01
+  url: https://api.ashbyhq.com/posting-api/job-board/pergolux?includeCompensation=true
+  read: full response, saved as raw/ashby-board.json
+  type: primary, company hiring board
+- id: pg-s02
+  url: https://pergolux.de
+  read: full page through fetch tool summary
+  type: company
+- id: pg-s03
+  url: https://pergolux.careers/
+  read: page through fetch tool summary; job list did not load; values appear only as images
+  type: company
+- id: pg-s04
+  url: https://pulse2.com/pergolux-profile-tim-heneveld-interview/
+  read: full article summary, dated 2025-10-15, company interview with the North America country director
+  type: company interview in trade press (interested)
+- id: pg-s05
+  url: https://de.trustpilot.com/review/pergolux.de
+  read: first page of reviews through fetch tool summary, 2026-11-14; later pages not read
+  type: independent customer statements, anonymous
+- id: pg-s06
+  url: https://pergolux.au/pages/comparison-page-compare-pergolas
+  read: full page summary; competitors anonymous
+  type: company
+- id: pg-s07
+  url: https://pergolux.co.uk/pages/about-us
+  read: page summary; almost no content
+  type: company
+- id: pg-s08
+  url: search result lists for Pergolux funding, headcount and founders (Crunchbase, CB Insights, Built In, Prospeo, Simplify, Vaia)
+  read: snippet only, none of those pages opened
+  type: third party databases
+- id: pg-s09
+  url: search result lists for Pergolux Trustpilot (United Kingdom 315 to 360 reviews, Switzerland 19, Norway 234, Denmark 126, Italy 107, Australia 97)
+  read: snippet only
+  type: independent customer statements, anonymous
+- id: pg-s10
+  url: https://www.barchart.com/story/news/36845823/pergolux-ends-2025-with-us-expansion-smart-pergola-launch-and-roadshow-tour and the B2B program release
+  read: not reachable, fetch returned empty; only search excerpts used; a second copy on mammothtimes failed with a secure connection error
+  type: company press release
+- id: pg-s11
+  url: Series 4 launch release (streetinsider, tullahomanews) and Australian and United Kingdom blog posts
+  read: search excerpts only
+  type: company press release and company blog
+- id: pg-s12
+  url: forum threads (energiesparhaus.at, hausbau-forum.de) and a Warema product page
+  read: search excerpts only
+  type: practitioner and consumer posts, anonymous; competitor page
+queries_run:
+- query: Pergolux Berlin pergola company revenue employees founders funding
+  result: mixed databases
+- query: Pergolux Trustpilot reviews Erfahrungen Pergola Lieferzeit Kundenservice
+  result: per country Trustpilot pages
+- query: Pergolux Gruender Pergola Marke Fulda Berlin Wachstum Umsatz Millionen
+  result: Fulda and Bergen entities, press releases
+- query: Pergolux competitors lamella pergola direct-to-consumer Europe
+  result: a market report naming rivals, own comparison pages
+- query: Pergolux LinkedIn post sales team HubSpot Aircall tier 1 partner outsourced sales
+  result: nothing about Pergolux
+- query: Lamellenpergola Anbieter Vergleich Pergolux Renson Weinor Warema
+  result: forum threads and manufacturer pages
+- query: Pergolux blog LinkedIn YouTube Instagram content Series 4 launch 2026
+  result: press release and blog posts; no social channel pages
+not_reached:
+- LinkedIn company page and posts, X, YouTube, Instagram, Reddit, Glassdoor, kununu, Crunchbase detail pages, German commercial register, Aircall and HubSpot partner pages, competitor pricing pages in full, Trustpilot pages beyond the first of Germany

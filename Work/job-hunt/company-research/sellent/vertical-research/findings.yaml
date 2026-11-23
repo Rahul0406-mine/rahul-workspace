@@ -1,0 +1,30 @@
+checked: "2026-11-19"
+findings:
+  - id: sl-f01
+    finding: "Sellent sells outbound as a service built in Clay and n8n. The GTM engineer is the delivery engine, so the role is the product, not a support function."
+    evidence: "observed"
+    sources: ["s-01", "s-05"]
+  - id: sl-f02
+    finding: "Revenue grew from 241,573 euro (first period) to 514,959 (2024) to 584,934 (2025), about 14 percent in the last year, while losses persisted and equity is negative. The firm looks funded by debt or parent support."
+    evidence: "claimed, aggregator"
+    sources: ["s-04"]
+  - id: sl-f03
+    finding: "Marketing is thin: no case studies, no client logos, no blog, one named client. Proof is claimed percentages only."
+    evidence: "observed"
+    sources: ["s-01"]
+  - id: sl-f04
+    finding: "The role mixes client project lead and technical builder, and also supports consultants. Load is high: several client projects at once."
+    evidence: "observed"
+    sources: ["s-05"]
+  - id: sl-f05
+    finding: "Hiring is a likely replacement or growth for the one listed GTM engineer, Noah Bovee. The site lists one GTM Engineer and the posting mentions fellow GTM engineers."
+    evidence: "inferred"
+    sources: ["s-01", "s-05"]
+  - id: sl-f06
+    finding: "Hard requirements for Rahul are fluent Dutch, driving licence and presence in Antwerp. These are stated in the posting; whether any is waivable is unknown."
+    evidence: "observed"
+    sources: ["s-05"]
+  - id: sl-f07
+    finding: "Competition in Belgium is real: Clay partner agencies (Leadix, Brandsome) and Flemish demand generation agencies (Handlangers) sell similar services, priced about 4,000 to 8,000 dollars a month."
+    evidence: "claimed, directory excerpts"
+    sources: ["s-07", "s-08"]

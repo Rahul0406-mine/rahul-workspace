@@ -1,0 +1,43 @@
+company: IMAGO
+domain: imago-images.com
+checked: '2026-11-14'
+vertical: image, video and archive licensing for news media, broadcast, sports, brands and corporate buyers (confirmed from the company own pages)
+review_status: first pass, no independent review
+identity_resolution:
+  verdict: >-
+    imago images and imago stock and people are the same business, not different companies. The brand IMAGO is run by two legal entities, imago stock&people GmbH and imago sportfotodienst GmbH. The posting employer name on the join.com page is imago stock & people GmbH. The careers board that hosts the same posting is named after the second entity (IMAGO Sportfotodienst GmbH). The company domain recorded in the posting file (imago.com) is wrong: it redirects to cameca.com, an unrelated scientific instruments maker.
+  label: observed
+  evidence: [s-01, s-02, s-03, s-04]
+facts:
+- id: im-01
+  fact: >-
+    Brand IMAGO, Berlin, founded 1997. Legal notice on the company site: IMAGO is an offering of imago stock&people GmbH (managing director Heiko Herzberger, commercial register Berlin Charlottenburg 95695 B, purpose: sale of photographs) and imago sportfotodienst GmbH (managing directors Thomas Leistner and Alexander Krabbe, register 60823, purpose: sale of sports photographs). Office Friedrichstrasse 79, registered address Berliner Strasse 16, 13127 Berlin.
+  label: observed, company legal notice read as a search extract (s-02); the page returned 403 to direct fetch
+- id: im-02
+  fact: >-
+    Ownership of imago sportfotodienst GmbH: Thomas Leistner 50 percent and Alexander Krabbe 50 percent (Fusionbase, derived from the commercial register). The three named co-founders in the 2025 chief executive release are Krabbe, Herzberger and Leistner. A 2019 industry sponsor page calls IMAGO the largest owner-managed photo agency in Germany. A lead database claim that IMAGO is publicly traded is not supported by any other source.
+  label: third party claim (register derived) and company claim; public trading claim unsupported
+- id: im-03
+  fact: >-
+    Scale claims: more than 800 million photos and videos (company, join.com and a September 2026 sponsored article); 200,000 or more photos processed daily; one industry page says more than 500 million assets; a 2024 review says 385 million images and 65 million videos. Headcount: more than 80 at the Berlin headquarters (join.com), 51 to 200 (join.com range), about 90 to 100 and plus 10 percent a year (a LinkedIn derived profile), 265 (Built In), 201 to 500 (LeadIQ), 60 employees in April 2021 (former chief executive). Revenue: no reliable figure; two aggregators give about 21 million dollars and 100 to 250 million dollars, so none is used.
+  label: claimed and conflicting
+- id: im-04
+  fact: >-
+    Leadership: Sophie Ziervogel became chief executive on 2025-07-16, succeeding Markus Kohl (eight years as chief executive, more than 25 years in the company); Ferhat Beyaz chief technology officer since 2024-12-19; Anish Rawat chief sales officer. The December 2024 release names the chief operating officer Sophie Romeiss; the 2025 release says Sophie Ziervogel was the former chief operating officer, probably the same person under a changed name, but no source says so.
+  label: company claim; name identity inferred
+- id: im-05
+  fact: >-
+    Offer: rights managed, royalty free classic and royalty free premium licences for images and video, each with standard and extended scope; credit packages Mini 99, Regular 299, Mega 499, Super Saver 999, Ultra Saver 1,999 dollars (up to 60 percent saving); enterprise custom pricing; application programming interface and file transfer push into publishers systems; free picture research; a 7 day returns guarantee. A separate enterprise site offers licensed multimodal data sets for training artificial intelligence models with free samples and custom pricing, and invites content suppliers to monetise their data sets.
+  label: observed, company pages read as search extracts 2026-11-14
+- id: im-06
+  fact: >-
+    Distribution partnerships: a 2024 independent review says IMAGO distributes through partnerships with Shutterstock, Pond5 and Alamy; a contributor forum says Pond5 content appears at IMAGO. Not confirmed on a company page.
+  label: third party claim
+- id: im-07
+  fact: >-
+    Growth push outside German speaking countries: a September 2026 sponsored article says IMAGO is ramping up efforts to grow outside Germany, Austria and Switzerland through a bespoke service for international producers, free research for live projects and 10 percent off a first documentary or film package; it sponsors the Berlinale film market DocSalon (2026-02-02) and a documentary archive award (2025-11-05).
+  label: company claim, paid placement
+- id: im-08
+  fact: >-
+    Customer relationship tool: the former chief executive wrote in April 2021 that IMAGO works with HubSpot for customer relationship management, marketing and service, replacing an old system. The posting repeats HubSpot.
+  label: company claim 2021 plus posting

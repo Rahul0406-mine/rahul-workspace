@@ -1,0 +1,33 @@
+company: SriAI Revenue Engine
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  title_class: core title (GTM Engineer); company tier founding, 2 to 10 employees
+  posting_id: www.linkedin.com/jobs/view/4485800208
+  apply_url: https://www.linkedin.com/jobs/view/4485800208
+  poster: Meghali, getsriaidotcom (LinkedIn)
+status_now:
+  open: probably open, not confirmed
+  evidence: 'LinkedIn page read 2026-11-19 shows no closed notice, 31 applicants, listed 2 weeks ago; first-seen record 2026-11-08 also 31 applicants. The careers page on getsriai.com lists no roles. Apply button not visible without LinkedIn sign in.'
+  label: observed (no closed notice), inferred (open)
+workplace:
+  stated: full time, on site, Bengaluru
+  label: observed, posting text
+pay:
+  stated: not shown
+  inside_accepted_band: unknown
+  note: 'A 2 to 10 person Indian startup selling 99 dollar a month plans is likely to pay at or below the low end of the accepted band; inferred, tag if under 60000 US dollars a year when known. Not a rejection.'
+eligibility:
+  india: unknown, no source states visa, relocation or remote rules; on site in Bengaluru implies living in or moving to Bengaluru
+  rule: location never rejects a role
+seniority: entry level (LinkedIn field); no years of experience stated
+fit_signals:
+- 'Entry level and bachelor or equivalent practical experience is open to a candidate with no prior marketing background.'
+- 'Asked skills: APIs, webhooks, CRM and ad platform integration, workflow automation, technical documentation. Matches build-and-show proof of work.'
+- 'Travel or hospitality experience is only a plus.'
+risks:
+- 'Very small company with no visible team, funding, customer names or founders.'
+- 'On site only, one city.'
+- 'Pay unknown and likely low.'
+application_path: apply through the LinkedIn posting (sign in needed); or email solutions@getsriai.com (general address, not a hiring address). Draft only, Rahul sends.
+verdict_for_ranking: worth a proof-of-work attempt if cheap; low confidence on company durability; do not rank above funded roles without pay and founder evidence

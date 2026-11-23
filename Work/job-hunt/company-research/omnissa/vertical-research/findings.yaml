@@ -1,0 +1,34 @@
+checked: '2026-11-14'
+findings:
+- id: om-f01
+  finding: 'The identity is real and unusual. This is a roughly 4,000 person, 1.5 billion dollar annual recurring revenue software company owned by KKR, so "Founding" means the first person in a new function inside an established company, not a startup founding team. The posting says so itself: "the scale of an established global business with the ownership of a startup seat".'
+  evidence: observed (posting, launch release), claimed (scale)
+  claims: om-c04, om-c05, om-c06
+- id: om-f02
+  finding: The role is open and remote inside the United States (six remote locations), with Atlanta only as the requisition office. The earlier record's "role not checkable" and "remote unknown" are both superseded; its "workplace hybrid" is only the near office option.
+  evidence: observed
+  claims: om-c01, om-c02
+- id: om-f03
+  finding: 'Timing is a change of leadership. A new chief executive officer (Amit Singh, from Palo Alto Networks and Google Cloud) started 2026-09-28; a Vice President of Revenue Strategy and Operations was posted 2026-10-21; the founding GTM engineer role was posted about 2026-10-28. Three go to market leadership moves in one month. The reporting line is not stated. Hypothesis: the founding role sits under or beside the new revenue operations leader. Competing explanation: it sits under marketing or sales. Next test: ask in the interview, or find the Vice President''s name once hired.'
+  evidence: observed (dates), inferred (link between them)
+  claims: om-c10, om-c11
+- id: om-f04
+  finding: Omnissa already owns Clay and Salesforce. The posting says "Assess and strengthen our Clay foundation. Ramp on what's already built". Somebody has built something; the role is not greenfield tooling, it is taking over and fixing an existing foundation, and building the function around it.
+  evidence: observed (posting), inferred (who built it unknown)
+  claims: om-c04
+- id: om-f05
+  finding: The product story is turning from desktop and device management to agent governance on the endpoint (Elara beta, hosted Model Context Protocol server, Horizon Delegate, chief executive officer prediction "within a year, every laptop and phone an enterprise manages will be an agentic endpoint"). Pricing and packaging for the new products are not yet known (analyst, 2026-11). A new product with an unknown price and four older product lines to cross sell is the main go to market complexity.
+  evidence: observed (analyst and blog), claimed (prediction)
+  claims: om-c15
+- id: om-f06
+  finding: Install base protection is the central commercial fact. Gartner (2024) judged switching away from Omnissa expensive and risky, which helps retention, but Horizon pricing moved up in May 2026 and rivals publish "Horizon alternative" pages. Whether customers are leaving is unproven; the sources that say so are competitors.
+  evidence: claimed by analyst (dated), claimed by interested parties
+  claims: om-c12, om-c13
+- id: om-f07
+  finding: 'Recorded figures to correct. Funding "not found": should read acquired by KKR for about 4 billion dollars in 2024, no rounds. Headcount 3,352: no primary source; company says about 4,000. Customers: 26,000 total, more than 15,000 enterprise (2026-09-28 release). Chief executive officer changed 2026-09-28. Posting first seen 2026-11-01 in the record, but the employer start date is 2026-10-28.'
+  evidence: observed and unverified, see claims
+  claims: om-c08, om-c09, om-c10
+- id: om-f08
+  finding: Candidate bar is high and the sponsorship line matters. Five or more years, production Clay, strong Salesforce, a degree or equivalent, and no employment based immigration sponsorship. Rahul has none of the experience requirements, and India eligibility is unknown. This is a company worth studying for the build and the content; as an application it is a stretch that Rahul decides.
+  evidence: observed (posting), confirmed scope (Rahul)
+  claims: om-c17

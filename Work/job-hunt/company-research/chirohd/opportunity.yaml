@@ -1,0 +1,28 @@
+company: ChiroHD
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  department: Revenue Operations (posting)
+  title_class: core title (GTM Engineer); not marked founding or intern
+  posting_id: chirohd.breezy.hr/p/1c8fe50f9815-gtm-engineer
+  apply_url: https://chirohd.breezy.hr/p/1c8fe50f9815-gtm-engineer
+status_now:
+  open: probable
+  evidence: Apply page fetched 2026-11-19 shows direct, Indeed and LinkedIn apply buttons and no closed notice; posting record verified HTTP 200 with job data on the page. The page does not show a posting date. The apply form was not opened.
+  label: observed
+location:
+  text: United States, remote, full time
+  india_eligibility: unknown (no source says; no sponsorship or work authorization statement in the text)
+  note: "Location never rejects the role. Open question for Rahul: whether a United States only remote role accepts contractors or applicants abroad."
+pay:
+  listed: 'Competitive salary, no figure'
+  band_check: untagged because unknown
+requirements_quoted:
+- 3 to 6+ years across Revenue Operations, Sales Operations or technical go-to-market roles
+- "Deep HubSpot: custom objects, properties, advanced workflows, HubSpot application programming interface"
+- Strong SQL and working Python for REST interfaces, webhooks, data pipelines
+- Claude or other language model workflows that are still active and relied upon
+- "Nice to have: Stripe, Maxio billing data; Snowflake or BigQuery with dbt; n8n, Clay or Temporal; multi product software or post acquisition data consolidation"
+disqualifiers_stated: no-code only admins; core product engineers; task takers; no go-to-market literacy
+fit_note: The years requirement and HubSpot depth are explicit and Rahul has no field history; that is a gap to weigh, not a rejection. The code, SQL and Claude workflow parts match what the workspace already builds. No claim about Rahul's HubSpot skill is made here; ask him.
+build_target: A documented Claude plus Python pipeline joining a HubSpot style customer record, billing events and usage signals into scored routing for a sales team, on synthetic data labelled hypothetical.

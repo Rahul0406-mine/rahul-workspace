@@ -1,0 +1,4 @@
+checked: '2026-11-19'
+files:
+- ashby-board-planhat-2026-11-19.json: full public Ashby board for Planhat (42 listed jobs), fetched 2026-11-19 from api.ashbyhq.com posting-api with compensation requested. Observed.
+note: Saved posting description is in Work/job-hunt/job-postings/current-postings.jsonl (company_key planhat) and copied into posting-snapshot.md.

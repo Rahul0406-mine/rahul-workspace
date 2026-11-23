@@ -1,0 +1,915 @@
+company: mudita-studios
+checked_at: '2026-11-13T21:29:25'
+status: Bounded diagnosis completed; independent correction review failed twice because
+  BetterContact evidence links select the wrong ledger for six active candidates.
+  No whole-study pass.
+ranking_rule: Active problems sorted by size plus impact; ties by impact then size
+  then original order. Confidence and difficulty do not discount scores. Research
+  gaps and category context are reclassified, not downscored. Retained scores describe
+  conditional stakes, not measured or calibrated losses.
+original_candidate_count: 13
+active_problem_count: 3
+reclassified_count: 10
+summary:
+  primary: 3
+  judgment: The earlier highest-ranked item was our lack of public proof, not a diagnosed
+    studio failure. Current public CentSight pages make one venture’s offer and buyer
+    inspectable. They still do not establish a stalled funnel, paying adoption or
+    that this role serves that venture. A shared studio-wide scoring engine remains
+    unjustified.
+  workflow: 'Conditional CentSight case: an accounting or advisory firm evaluates
+    the offer, selects a client workspace, connects permitted books, obtains a useful
+    reviewed answer and repeats useful use before a retained paid workspace. These
+    are proposed evaluation milestones inferred from the offered product, not observed
+    conversion stages or a confirmed employer assignment.'
+  example: 'Proposed synthetic counterexample: an accounting firm evaluating three
+    client workspaces is one buying organization with three scoped workspaces, not
+    three unrelated founder leads. Client permission and isolation remain separate
+    from firm ownership.'
+  next: Keep research only. First establish the role’s venture assignment; then use
+    a venture-specific evaluation and paid-use question. Do not request private data
+    or build a shared engine from a waitlist count. The public product walkthrough
+    is illustrative, not customer proof.
+public_source_checks:
+- id: diagnosis-mudita-terms
+  url: https://www.muditastudios.com/idea-generation
+  retrieval: opened and read
+  finding: A discretionary reward goes to an idea submitter; it is not the studio’s
+    retained stake or a complete founder agreement.
+  locator: How We Review and Reward Ideas, step four
+- id: diagnosis-centsight-buyer
+  url: https://centsight.com/
+  retrieval: opened and read offer sections
+  finding: Current offer targets accounting and advisory firms with separated client
+    workspaces. The displayed walkthrough is labelled illustrative, not customer proof.
+  locator: Who we work with; illustrative walkthrough
+- id: diagnosis-centsight-pricing
+  url: https://centsight.com/pricing
+  retrieval: opened and read
+  finding: A single-company price and a firm quote route are public; firms are priced
+    per client company. Payment conversion is not established.
+  locator: Single company; firm pricing and volume
+- id: diagnosis-centsight-relationship
+  url: https://centsight.com/press/cleveland-business-journal-launch
+  retrieval: opened company-published summary
+  finding: CentSight attributes development and launch support to Mudita’s studio.
+    This does not establish current role assignment or independently verify outcomes.
+  locator: Company summary of launch coverage
+- id: diagnosis-mudita-site-attempt
+  url: https://buildmudita.com/
+  retrieval: 'inaccessible: timeout'
+  finding: Current homepage could not be retrieved. Do not treat a failed fetch as
+    closure or a current product pivot.
+  locator: direct open
+- id: diagnosis-mudita-portfolio-attempt
+  url: https://buildmudita.com/companies
+  retrieval: inaccessible
+  finding: Current portfolio route could not be retrieved. Venture scope remains bounded
+    by source dates.
+  locator: direct open
+candidates:
+- original_rank: 1
+  original_problem: No visible proof that the studio's companies find customers
+  size: 5
+  impact: 5
+  prior_evidence_label: not found in inspected public sources
+  size_reason: Studio-wide proof of venture outcomes
+  impact_reason: Could change the core trust proposition if buyers need public proof
+  disposition: research gap
+  statement: Paid venture outcomes were not established in the inspected public record
+  evidence_basis: An empty kill log and waitlist claims are not a failed customer-acquisition
+    process.
+  current_workflow: Private payments and portfolio operating process remain unknown;
+    CentSight has a current public offer.
+  causal_mechanism: Public silence does not establish an absence of customers or a
+    missing outcomes ledger.
+  rival_explanation: Results are private, immature or provided in diligence.
+  discriminating_evidence: One named venture’s actual payment and repeat-use evidence;
+    do not fabricate a studio-wide proof failure.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Results are private, immature or provided in diligence.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: An empty kill log and waitlist claims are not a failed customer-acquisition
+      process.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Private payments and portfolio operating
+      process remain unknown; CentSight has a current public offer.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: vr-ms-25
+  - id: vr-ms-11
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+- original_rank: 2
+  original_problem: Equity, control and post-launch support worries; terms unpublished
+  size: 4
+  impact: 5
+  prior_evidence_label: claimed (anonymous), partly own research
+  size_reason: Several founder engagement decisions
+  impact_reason: Could change trust and venture formation if concerns deter founders
+  disposition: category hypothesis
+  statement: Unclear founder terms or post-launch commitments could deter some studio
+    engagements
+  evidence_basis: Anonymous category concerns exist; the idea page is not the founder
+    agreement.
+  current_workflow: A discretionary idea-submitter reward is public; negotiated venture
+    agreements and support obligations are unknown.
+  causal_mechanism: Clarifying actual rights and service commitments can help only
+    if relevant founders are deterred by misunderstanding.
+  rival_explanation: Terms are clear in private and category anecdotes describe different
+    models.
+  discriminating_evidence: A permitted actual engagement agreement and a real prospective
+    founder objection; never compare idea rewards with studio retained equity.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Terms are clear in private and category anecdotes describe different
+      models.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Anonymous category concerns exist; the idea page is not the
+      founder agreement.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. A discretionary idea-submitter reward
+      is public; negotiated venture agreements and support obligations are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 1
+  evidence_references:
+  - id: vr-ms-17
+  - id: vr-ms-18
+  - id: vr-ms-23
+  - id: diagnosis-mudita-terms
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+  - '[How We Review and Reward Ideas, step four](https://www.muditastudios.com/idea-generation)'
+- original_rank: 3
+  original_problem: First customers for each venture; interest is not payment
+  size: 4
+  impact: 5
+  prior_evidence_label: claimed (listing), company-claimed waitlist
+  size_reason: Acquisition across portfolio ventures
+  impact_reason: Could change venture survival and growth
+  disposition: employer-requested capability
+  statement: A named venture needs a measurable acquisition-to-paid-use experiment
+  evidence_basis: Listing requests portfolio acquisition; CentSight now names accounting
+    and advisory firm buyers and a paid offer.
+  current_workflow: CentSight offers demo or trial routes and company workspaces;
+    actual evaluation, connection and repeat-use rates are private.
+  causal_mechanism: For this venture, track a firm evaluator to a connected client
+    workspace and repeat useful use before assuming qualification or outreach is missing.
+  rival_explanation: Paid demand and onboarding already work; the role serves another
+    venture or needs channel execution instead.
+  discriminating_evidence: Confirm venture assignment, then permitted firm-level path
+    from source to evaluation, first connection, repeat use and retained paid workspace;
+    do not pool unrelated venture buyers.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Paid demand and onboarding already work; the role serves another
+      venture or needs channel execution instead.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Listing requests portfolio acquisition; CentSight now names
+      accounting and advisory firm buyers and a paid offer.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. CentSight offers demo or trial routes
+      and company workspaces; actual evaluation, connection and repeat-use rates are
+      private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 2
+  evidence_references:
+  - id: posting-snapshot.md
+  - id: diagnosis-centsight-buyer
+  - id: diagnosis-centsight-pricing
+  reading_source_links:
+  - '[Saved employer wording](../company-research/mudita-studios/posting-snapshot.md)'
+  - '[Who we work with](https://centsight.com/)'
+  - '[Single company](https://centsight.com/pricing)'
+- original_rank: 4
+  original_problem: A contracting, consolidating category with capital concentrated
+    in leaders
+  size: 5
+  impact: 4
+  prior_evidence_label: claimed by an interested publisher
+  size_reason: Whole category operating model
+  impact_reason: Could change strategic positioning and capital access
+  disposition: strategic hypothesis
+  statement: Studio economics may face category pressure on capital and survival
+  evidence_basis: An interested category publisher reports consolidation; causal and
+    company-specific exposure remain unknown.
+  current_workflow: Mudita’s studio capital, commitments and unit economics are private
+    and separate from the sister fund.
+  causal_mechanism: A capital constraint affects venture selection or operating costs,
+    not automatically acquisition tooling.
+  rival_explanation: Mudita’s hybrid structure is well funded and category rates do
+    not predict its outcome.
+  discriminating_evidence: Studio-specific runway, commitments and return assumptions;
+    public category averages cannot settle them.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Mudita’s hybrid structure is well funded and category rates do not
+      predict its outcome.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: An interested category publisher reports consolidation; causal
+      and company-specific exposure remain unknown.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Mudita’s studio capital, commitments
+      and unit economics are private and separate from the sister fund.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 3
+  evidence_references:
+  - id: vr-ms-03
+  - id: vr-ms-04
+  - id: vr-ms-05
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+- original_rank: 5
+  original_problem: 'Unclear scope and identity: two sites, Miles, studio against
+    fund, leadership change'
+  size: 4
+  impact: 4
+  prior_evidence_label: observed
+  size_reason: Several entity and role entry points
+  impact_reason: Could improve qualified engagement and hiring clarity
+  disposition: research gap
+  statement: Current website, entity and role assignment need reconciliation
+  evidence_basis: Different public pages and historical leadership descriptions were
+    observed.
+  current_workflow: Current role assignment was not confirmed; buildmudita routes
+    failed during this pass.
+  causal_mechanism: Uncertain scope limits our recommendation; it does not prove internal
+    identity confusion.
+  rival_explanation: The studio has a clear private remit and a deliberate product-site
+    strategy.
+  discriminating_evidence: Owning role and venture assignment plus current entity
+    page; no rebranding project from our retrieval problem.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The studio has a clear private remit and a deliberate product-site
+      strategy.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Different public pages and historical leadership descriptions
+      were observed.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current role assignment was not confirmed;
+      buildmudita routes failed during this pass.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: vr-ms-28
+  - id: research.md
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+  - '[Saved company research](../company-research/mudita-studios/research.md)'
+- original_rank: 6
+  original_problem: Thin public reach for the studio's own buyers (funds, corporates,
+    founders)
+  size: 3
+  impact: 4
+  prior_evidence_label: observed, directory estimate unverified
+  size_reason: Studio acquisition route
+  impact_reason: Could improve qualified studio demand
+  disposition: research gap
+  statement: Public reach estimates do not establish weak studio acquisition
+  evidence_basis: One directory estimate and sister-fund channel counts have different
+    scopes.
+  current_workflow: Qualified introductions and private distribution are unknown.
+  causal_mechanism: Third-party traffic is not a studio demand measure.
+  rival_explanation: Network and partnership channels bring enough suitable engagements.
+  discriminating_evidence: Studio-specific qualified source and conversion evidence;
+    no public-channel rebuild from low follower counts.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Network and partnership channels bring enough suitable engagements.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: One directory estimate and sister-fund channel counts have different
+      scopes.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Qualified introductions and private distribution
+      are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: vr-ms-15
+  - id: vr-ms-27
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+- original_rank: 7
+  original_problem: The artificial intelligence native pitch saves little on the studio's
+    own model
+  size: 3
+  impact: 4
+  prior_evidence_label: claimed by own research
+  size_reason: One venture-building efficiency proposition
+  impact_reason: Could improve operating cost or positioning
+  disposition: category context
+  statement: A modelled technology saving is not an observed Mudita operating problem
+  evidence_basis: The studio’s report models limited savings under assumptions.
+  current_workflow: Actual project costs and useful throughput are private.
+  causal_mechanism: A model tests assumptions; it cannot establish poor execution
+    or an overclaimed realized saving.
+  rival_explanation: The model is cautious and actual value comes from quality or
+    speed rather than coding cost.
+  discriminating_evidence: Matched actual delivery costs and outcomes for comparable
+    venture work before selecting an efficiency intervention.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The model is cautious and actual value comes from quality or speed
+      rather than coding cost.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: The studio’s report models limited savings under assumptions.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Actual project costs and useful throughput
+      are private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: vr-ms-10
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+- original_rank: 8
+  original_problem: Studio funding and revenue are unknown; fund capital is not studio
+    revenue
+  size: 3
+  impact: 4
+  prior_evidence_label: unknown
+  size_reason: Studio economic visibility
+  impact_reason: Could improve an important planning or trust decision
+  disposition: research gap
+  statement: Studio funding and revenue are private and distinct from fund capital
+  evidence_basis: Only sister-fund raises and venture financing were identified.
+  current_workflow: Studio contracts, costs and cash flows are unknown.
+  causal_mechanism: Unknown finances do not establish a financing problem.
+  rival_explanation: The studio is adequately financed through arrangements not published.
+  discriminating_evidence: Entity-specific statements or authorized operating records;
+    never count a portfolio investment as studio sales.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The studio is adequately financed through arrangements not published.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Only sister-fund raises and venture financing were identified.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Studio contracts, costs and cash flows
+      are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: research.md
+  reading_source_links:
+  - '[Saved company research](../company-research/mudita-studios/research.md)'
+- original_rank: 9
+  original_problem: Larger studios with track records, capital and networks
+  size: 4
+  impact: 3
+  prior_evidence_label: observed
+  size_reason: Several competitive comparisons
+  impact_reason: Could improve one measurable acquisition outcome
+  disposition: category context
+  statement: Larger studios are alternatives, not proof Mudita lacks a necessary capability
+  evidence_basis: A broad competitor list describes other models and scale.
+  current_workflow: Actual competitive buyer decisions are unknown.
+  causal_mechanism: Competition becomes a problem only at a specific buyer criterion
+    or capital decision.
+  rival_explanation: Different studio models serve different founders and markets.
+  discriminating_evidence: A lost decision naming a comparable alternative and criterion;
+    otherwise retain competitor context outside the problem ranking.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Different studio models serve different founders and markets.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: A broad competitor list describes other models and scale.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Actual competitive buyer decisions are
+      unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: vertical-research/competitors-long-list.yaml
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+- original_rank: 10
+  original_problem: Waitlist and tool sign-ups are not tied to qualified engagements
+  size: 3
+  impact: 3
+  prior_evidence_label: inferred
+  size_reason: One tool-to-engagement stage
+  impact_reason: Could improve qualified conversion
+  disposition: research gap
+  statement: Tool-to-engagement conversion was not measured publicly
+  evidence_basis: Gated tools and waitlist assets exist; internal linkage was not
+    inspected.
+  current_workflow: Current tracking and buyer maps are unknown.
+  causal_mechanism: Missing outside visibility cannot establish broken routing or
+    conversion.
+  rival_explanation: Existing tool users are served effectively or the tools target
+    a different objective.
+  discriminating_evidence: Intended buyer and current tool outcome definitions before
+    designing any shared funnel.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Existing tool users are served effectively or the tools target a
+      different objective.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Gated tools and waitlist assets exist; internal linkage was
+      not inspected.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current tracking and buyer maps are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: content-analysis.yaml
+  - id: vr-ms-25
+  reading_source_links:
+  - '[Saved channel evidence](../company-research/mudita-studios/content-analysis.yaml)'
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+- original_rank: 11
+  original_problem: A zero-equity fee-based rival model
+  size: 2
+  impact: 3
+  prior_evidence_label: observed offer, demand unknown
+  size_reason: One alternative contract model
+  impact_reason: Could improve terms clarity for affected prospects
+  disposition: category context
+  statement: A zero-equity offer is an alternative contract, not a diagnosed Mudita
+    problem
+  evidence_basis: A rival-style offer was found, without matched demand or delivered
+    service.
+  current_workflow: Comparable equity, fees, services and selection are not established.
+  causal_mechanism: Terms affect choice only when the services and buyer objective
+    are comparable.
+  rival_explanation: Fees and equity buy different services and risk sharing.
+  discriminating_evidence: Actual service scope, capital contribution, contract and
+    buyer preference before a pricing conclusion.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Fees and equity buy different services and risk sharing.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: A rival-style offer was found, without matched demand or delivered
+      service.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Comparable equity, fees, services and
+      selection are not established.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: vr-ms-22
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+- original_rank: 12
+  original_problem: Inconsistent public facts (studio count, leadership, 95 against
+    99 percent, launch year)
+  size: 2
+  impact: 3
+  prior_evidence_label: observed
+  size_reason: Public fact presentation
+  impact_reason: Could reduce meaningful evaluation confusion
+  disposition: research gap
+  statement: Historical public counts and entities need dated reconciliation
+  evidence_basis: Older reporting, portfolio names and rejection percentages differ.
+  current_workflow: Different periods and entity scopes are plausible.
+  causal_mechanism: A changing historical count is not necessarily a current public
+    contradiction.
+  rival_explanation: Portfolio and leadership changed normally between dates.
+  discriminating_evidence: Dated entity-specific snapshots; correct our comparison
+    before proposing a company facts platform.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Portfolio and leadership changed normally between dates.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Older reporting, portfolio names and rejection percentages differ.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Different periods and entity scopes are
+      plausible.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: vr-ms-12
+  - id: vr-ms-28
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/mudita-studios/vertical-research/claims.yaml)'
+- original_rank: 13
+  original_problem: Role scope and hiring status unclear
+  size: 2
+  impact: 2
+  prior_evidence_label: observed
+  size_reason: One role clarification task
+  impact_reason: Could prevent limited wasted application effort
+  disposition: research gap
+  statement: Role status and scope remain unconfirmed from an employer-owned hiring
+    board
+  evidence_basis: The LinkedIn copy is readable but no employer board confirms current
+    intent.
+  current_workflow: Current hiring process is unknown.
+  causal_mechanism: This constrains our opportunity assessment, not a company operating
+    diagnosis.
+  rival_explanation: The role is active through a channel that was not retrieved.
+  discriminating_evidence: An owning posting or permitted role clarification only
+    when applications resume; no outreach now.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The role is active through a channel that was not retrieved.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: The LinkedIn copy is readable but no employer board confirms
+      current intent.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current hiring process is unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: posting-snapshot.md
+  - id: research.md
+  reading_source_links:
+  - '[Saved employer wording](../company-research/mudita-studios/posting-snapshot.md)'
+  - '[Saved company research](../company-research/mudita-studios/research.md)'
+proposals:
+- original_problem_rank: 2
+  current_problem_rank: 1
+  name: Engagement-specific terms and support evidence
+  owner: Proposed studio engagement owner and qualified contract reviewer
+  operator_decision: Explain the actual founder engagement and promised support for
+    a defined model
+  full_system: Separate idea-submitter reward, founder ownership, investment and service
+    commitments; map a permitted agreement to a reviewed explanation and track unresolved
+    prospective-founder questions. No equity recommendation is made from category
+    averages.
+  manual_and_native_baseline: Current private agreement and a manual onboarding explanation
+  inputs_and_access: Authorized engagement agreement and real prospective-founder
+    objections; none available today
+  outcome: Fewer unresolved material questions and better informed engagement decisions,
+    not simply more form submissions
+  stop_condition: Terms are already clear or the relevant agreement cannot be inspected
+  failure_mode: Presenting an idea reward as studio equity or comparing unlike investment
+    and service arrangements
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: A permitted actual engagement agreement and a real prospective founder
+      objection; never compare idea rewards with studio retained equity.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Current private agreement and a manual onboarding explanation
+    expected: Fewer unresolved material questions and better informed engagement decisions,
+      not simply more form submissions
+    failure: Terms are already clear or the relevant agreement cannot be inspected
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Terms are clear in private and category anecdotes describe different
+      models.
+    response: The design stays conditional. A permitted actual engagement agreement
+      and a real prospective founder objection; never compare idea rewards with studio
+      retained equity.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Current private agreement
+      and a manual onboarding explanation'
+    response: Compare incremental outcomes after operating cost before integration.
+      Terms are already clear or the relevant agreement cannot be inspected
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 3
+  current_problem_rank: 2
+  name: Venture-specific evaluation-to-retained-use experiment system
+  owner: Proposed assigned venture operator; current role-to-venture assignment unknown
+  operator_decision: For a confirmed CentSight assignment, decide which eligible firm
+    evaluation needs which intervention
+  full_system: Keep firm identity separate from client workspaces and permissions;
+    join source, evaluation, approved connection, first reviewed useful result, repeated
+    use and paid workspace; register experiments with a baseline, intervention, assignment
+    unit and contribution outcome. A reusable engine may share code, never unrelated
+    buyer data or assumed policy.
+  manual_and_native_baseline: A venture-specific spreadsheet and existing product
+    and billing reports
+  inputs_and_access: Confirmed assignment plus permitted firm, workspace, connection
+    and paid-use events; public offer only supports a conditional design
+  outcome: Incremental retained paid workspaces and contribution per acquisition and
+    onboarding hour; client-isolation incidents are a guardrail
+  stop_condition: The role serves a different venture, existing acquisition is effective,
+    no remediable block exists or data is unavailable
+  failure_mode: Counting one firm with several client workspaces as several independent
+    buyers or treating a waitlist as paid demand
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Confirm venture assignment, then permitted firm-level path from source
+      to evaluation, first connection, repeat use and retained paid workspace; do
+      not pool unrelated venture buyers.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: A venture-specific spreadsheet and existing product and billing reports
+    expected: Incremental retained paid workspaces and contribution per acquisition
+      and onboarding hour; client-isolation incidents are a guardrail
+    failure: The role serves a different venture, existing acquisition is effective,
+      no remediable block exists or data is unavailable
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Paid demand and onboarding already work; the role serves another
+      venture or needs channel execution instead.
+    response: The design stays conditional. Confirm venture assignment, then permitted
+      firm-level path from source to evaluation, first connection, repeat use and
+      retained paid workspace; do not pool unrelated venture buyers.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: A venture-specific
+      spreadsheet and existing product and billing reports'
+    response: Compare incremental outcomes after operating cost before integration.
+      The role serves a different venture, existing acquisition is effective, no remediable
+      block exists or data is unavailable
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 4
+  current_problem_rank: 3
+  name: Studio capital and venture-selection decision review
+  owner: Proposed studio investment and operating leadership
+  operator_decision: Choose venture commitments using the studio’s actual resources
+    and outcomes
+  full_system: Separate fund and studio cash flows, committed operating work, alternative
+    uses and uncertain outcomes; review scenario decisions against actual cohort results
+    rather than import category closure rates as a prediction.
+  manual_and_native_baseline: Existing investment committee and manual operating-budget
+    review
+  inputs_and_access: Private entity-specific economics and mandate; no access exists
+  outcome: Decision quality and capital or operator time allocated against declared
+    objectives; no public-data proof of returns
+  stop_condition: The studio is not facing the hypothesized constraint or authorized
+    economic data is unavailable
+  failure_mode: Using fund size as studio revenue or attributing category survival
+    differences causally to organizational form
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Studio-specific runway, commitments and return assumptions; public category
+      averages cannot settle them.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Existing investment committee and manual operating-budget review
+    expected: Decision quality and capital or operator time allocated against declared
+      objectives; no public-data proof of returns
+    failure: The studio is not facing the hypothesized constraint or authorized economic
+      data is unavailable
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Mudita’s hybrid structure is well funded and category rates do not
+      predict its outcome.
+    response: The design stays conditional. Studio-specific runway, commitments and
+      return assumptions; public category averages cannot settle them.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Existing investment
+      committee and manual operating-budget review'
+    response: Compare incremental outcomes after operating cost before integration.
+      The studio is not facing the hypothesized constraint or authorized economic
+      data is unavailable
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+remaining_limits:
+- No private operating baseline, customer interview, causal experiment or current
+  internal architecture was inspected.
+- This diagnosis does not repair the missing full-study gates or certify current hiring.
+- No new implementation or external contact occurred.
+scoped_review:
+  result: failed
+  rounds: 2
+  remaining_finding: BetterContact vertical claims link to the study claim ledger
+    instead of the vertical claim ledger in six active candidate explanations. The
+    underlying claim references remain recorded.
+  limitation: This status applies to the bounded correction set, not a new factual
+    rejection of every company diagnosis.

@@ -1,0 +1,273 @@
+checked: 2026-11-13
+claims:
+  - id: nv-01
+    statement: 'Nango says it connects agents to 1,200+ APIs and Model Context Protocol servers with 10,000+ tools and 1M+ connected accounts'
+    source: ns-02
+    type: company claim
+    state: read
+  - id: nv-02
+    statement: 'Count of integrations changes by source: 400+ APIs (Y Combinator launch), 500+ (event bio), 600+ (Y Combinator launch headline), 700+ (Gradient, Scalekit), 900+ (CB Insights), 1,000+ (posting, GitHub), 1,200+ (homepage). Tool count 5,000+ in one rival-read table, 10,000+ on the site'
+    source: ns-02 ns-04 ns-05 ns-13 ns-14
+    type: conflict
+    state: mixed
+  - id: nv-03
+    statement: 'Customer quotes on the homepage: Replit tech lead, Vapi founding engineer, Plain staff engineer, Electric vice president of engineering; all company-published'
+    source: ns-02
+    type: customer quote published by company
+    state: read
+  - id: nv-04
+    statement: 'Gradient Ventures led the seed round (2026-03-23) and says Nango''s customers spent 30 to 40 percent of engineering cycles on integrations before switching; Nango processes billions of requests a month for Replit, Mercor and Ramp'
+    source: ns-04
+    type: company claim relayed by investor
+    state: read
+  - id: nv-05
+    statement: 'Seed amount 7.5 million dollars with Horizon, Y Combinator and angels; CB Insights says the date differs between Gradient (2026-03-23) and Nango''s widget (2026-04-01)'
+    source: ns-14
+    type: third party claim
+    state: excerpt
+  - id: nv-06
+    statement: 'Pricing meters: per connection (0.29 a month), compute hours (0.72), data transfer (0.5 per GB); each run rounded up to the next second; sync that finds no change still bills compute'
+    source: ns-03 ns-11
+    type: observed (page) and third party
+    state: read and excerpt
+  - id: nv-07
+    statement: 'Pricing conflict: WorkOS (undated excerpt) lists Free 10 connections, Starter 20 at 50 a month, Growth 100 from 500 a month with 1 dollar per extra connection and per-request meters; the 2026-11-13 page shows Free, Pay-as-you-go 50 with 50 in credits, Growth add-on 450'
+    source: ns-03 ns-10
+    type: conflict
+    state: mixed
+  - id: nv-08
+    statement: 'GitHub repository: 13,204 stars, 1,522 forks, 127 open issues; license is Elastic, source available, free self-hosting has a limited feature set'
+    source: ns-05
+    type: observed
+    state: read
+  - id: nv-09
+    statement: 'Issue 5536 (opened 2026-02-27, still discussed 2026-05) asks what free self-hosting limits; commenters say licensing boundaries are ''too vague and risky'' for them'
+    source: ns-07
+    type: independent user statements
+    state: excerpt
+  - id: nv-10
+    statement: 'Nango documentation: free self-hosting is for hobby projects needing auth and proxy only; functions, syncs, webhooks, Model Context Protocol server, role based access and single sign-on need Enterprise self-hosting or Cloud'
+    source: ns-07 ns-08
+    type: observed
+    state: excerpt
+  - id: nv-11
+    statement: 'Knit (a rival) says webhook processing has a 20 second timeout and two retries, self-hosting is operationally demanding, and total cost of ownership can match managed alternatives for standard categories'
+    source: ns-08
+    type: rival claim
+    state: excerpt
+  - id: nv-12
+    statement: 'Merge (a rival) lists cons: all current case studies are for the unified API product, small seed round, just over a dozen employees, minimal documentation'
+    source: ns-09
+    type: rival claim
+    state: excerpt
+  - id: nv-13
+    statement: 'Composio, Scalekit, Merge and Knit each publish a page on alternatives to Nango; Nango publishes pages on best unified APIs, best enterprise providers, and Composio alternatives'
+    source: ns-09 ns-12 ns-13 ns-06
+    type: observed
+    state: excerpt
+  - id: nv-14
+    statement: 'Nango blog published about one post a day in early November 2026 (11 posts 2026-10-13 to 2026-11-13), mostly comparison, how-to-fix error pages and Model Context Protocol explainers'
+    source: ns-06
+    type: observed
+    state: read
+  - id: nv-15
+    statement: 'Chief executive posts on X: ''Unified APIs went from killer business to dead category in six months'' (2026-06-22); ''Custom integrations on Nango grew 7x since January'' (2026-07-03); ''50+ integrations used to be a big-company thing. Dozens of products on Nango are there now'' (2026-06-29). 783 followers'
+    source: ns-15
+    type: founder statement
+    state: excerpt
+  - id: nv-16
+    statement: 'Nango blog (2026-11-04) says Pipedream Workflows is shutting down and offers a migration guide; Workday agreed to acquire Pipedream on 2025-11-19, expected close by 2026-01-31'
+    source: ns-06 ns-19
+    type: company claim and observed press release
+    state: excerpt
+  - id: nv-17
+    statement: 'Composio raised 25 million dollars Series A led by Lightspeed (2025-07-22), about 29 million total; 200,000+ developers and 100M+ tool calls a month (Jan 2026); Merge raised about 75 million (Tracxn)'
+    source: ns-20
+    type: third party claim
+    state: excerpt
+  - id: nv-18
+    statement: 'G2 lists Nango at 4.5 stars from 67 reviews on the seller page; the product page says users praise ease of use and support; a SaaSOffers listing mentions a six month free Scale deal'
+    source: ns-17
+    type: independent customer statements
+    state: excerpt
+  - id: nv-19
+    statement: 'Y Combinator job list for Nango includes Developer Relations (Founding), Head of Sales (150K to 250K, 0.10% to 2.50%) and engineering roles'
+    source: ns-18
+    type: observed
+    state: excerpt
+  - id: nv-20
+    statement: 'Releases: October 2026 roundup lists 52 new integrations; changelog says syncs are moving to Lambda with a 10 minute cap (CB Insights note)'
+    source: ns-16 ns-14
+    type: company and third party
+    state: excerpt
+  - id: nv-21
+    statement: 'Gradient says unified APIs ''stop making sense'' when a coding agent must write custom logic, and Model Context Protocol tool definitions burn the context window'
+    source: ns-04
+    type: investor claim (interested)
+    state: read
+  - id: nv-22
+    statement: 'Founder article pinned 2026-04-14 ''The emergence of just-in-time integrations''; Nango launched a skill for coding agents to build integrations (2026-04-14)'
+    source: ns-15 ns-06
+    type: company
+    state: excerpt
+  - id: nv-23
+    statement: Issue 5536 "clarify self-hosted feature set" opened 2026-02-27 by an outside developer asking what the free self-hosted version limits; still Open on 2026-11-13 with no reply from any Nango staff in the thread (only a Linear bot link NAN-4871 on day one); stale bot has marked it stale four times and commenters keep replying "not stale" (Mar, Apr, May, Jul, Nov 2026)
+    speaker: developers (YousefED, emilebosch, shivam-clary, sfrvn) and bots
+    speaker_interest: independent users; want an answer
+    source: ns-21
+    state: full-read
+    label: observed
+  - id: nv-24
+    statement: 'Commenter emilebosch (2026-03-03) says integration boundaries "have never been formalised" and quotes an older question in issue 900 (2025): licensing boundaries are "too vague and risky" to embed self-hosted Nango in a SaaS workflow engine without exposing dashboards or client SDK. Five people reacted to the issue.'
+    speaker: emilebosch quoting an earlier commenter
+    speaker_interest: independent prospective self-hoster
+    source: ns-21
+    state: full-read
+    label: observed
+  - id: nv-25
+    statement: Nango internal ticket link (NAN-4871) shows the team saw the issue on the day it was opened; the linked docs page free-self-hosting/configuration exists, so the README question is answered only by reading that docs page, not the README
+    speaker: Linear bot
+    speaker_interest: none (automation)
+    source: ns-21
+    state: full-read
+    label: observed
+  - id: nv-26
+    statement: 'Reddit r/SaaS thread "Questions on IPaaS/Product Integration Platforms" (about 2 years old): a founder of a low revenue per user product found Merge and Paragon prices "prohibitively expensive" and often unpublished, then found Nango and Supaglue and asked how much ongoing time self-hosting Nango needs for updates, scaling, troubleshooting'
+    speaker: thread author (B2B sales SaaS founder)
+    speaker_interest: buyer, independent
+    source: ns-22
+    state: full-read
+    label: observed
+  - id: nv-27
+    statement: 'Same thread: a commenter from Cyclr (an embedded integration platform rival) says Nango open source "still requires ongoing effort", you manage updates, logging and support yourself; another commenter (promoting Stacksync) says self-hosting means ops work that "creeps into your backlog"; a third commenter, a CTO bootstrapping a side SaaS, says "I am loving Nango", it does exactly what is needed for auth, but the unified API is "cost-prohibitive for a bootstrapped app" and asks for OpenAPI specs'
+    speaker: Cyclr employee; Stacksync promoter; CTO user
+    speaker_interest: two rivals (interested), one user (independent)
+    source: ns-22
+    state: full-read
+    label: claimed (rivals) and observed (user)
+  - id: nv-28
+    statement: 'Same thread: Nango co-founder (account nango-robin) replies that Nango is modular and can be used only for authentication, on cloud with usage pricing and a free tier or on the free self-hosted version; thread author says the decision narrowed to build it, Merge or Nango and ruled out embedded iPaaS like Paragon'
+    speaker: Nango co-founder; thread author
+    speaker_interest: vendor (interested); buyer
+    source: ns-22
+    state: full-read
+    label: claimed and observed
+  - id: nv-29
+    statement: 'r/ExperiencedDevs thread "Has anyone used unified api solutions" (3 years old, locked): commenters say unified API services "are great until they''re not": missing target API features, a service layer designed for UI configuration not code, weak developer tools, variable pricing hard to justify against the modest cost of building; a Bindbee account promotes a vertical unified API against horizontal ones'
+    speaker: engineers; Bindbee promoter
+    speaker_interest: engineers independent; Bindbee interested
+    source: ns-26
+    state: full-read
+    label: observed
+  - id: nv-30
+    statement: 'Same thread: Nango co-founder says after speaking with about 300 teams that unified data models make you faster but limit what an integration can do, the supported subset can be small, and deep integrations with Salesforce, Workday, NetSuite break the model; Nango "pre-builds infrastructure (OAuth, retries, webhooks, caching, de-duplication)" instead of integrations. One independent user says they used Nango Auth under a home-rolled unified API and found never refreshing tokens "hugely helpful" and the crew "super helpful"'
+    speaker: Nango co-founder; independent user
+    speaker_interest: vendor (interested); user
+    source: ns-26
+    state: full-read
+    label: claimed and observed
+  - id: nv-31
+    statement: 'Pattern across both threads: in practice most product teams build integrations in house or ship a Zapier connector (commenter with embedded platform background); buyers name auth as the part they most want from Nango; nobody in either thread reports a conversion from self-host to cloud'
+    speaker: commenter plus researcher inference
+    speaker_interest: commenter has a competing service
+    source: ns-22 ns-26
+    state: full-read
+    label: inferred
+  - id: nv-32
+    statement: 'Hacker News Launch HN (2024-04-25, 190 points, 74 comments): a commenter says the Elastic license is hard to parse and asks what it means for their use; another is a little disappointed that most of the really good stuff is not available for self-hosting; another asks how connections are counted for pricing (50 users syncing Trello, is that 50 connections?) and the co-founder answers per connection price is lower for user level connections. The licence and pricing unit confusion therefore dates back to launch, about 2.5 years before issue 5536.'
+    speaker: three Hacker News commenters and the co-founder
+    speaker_interest: commenters independent; co-founder vendor
+    source: ns-29
+    state: full-read
+    label: observed
+  - id: nv-33
+    statement: 'Same Launch HN thread: a user who had used Nango for about a year to handle OAuth for 7 to 8 integrations (Dropbox, Google Drive and others) calls it very stable and the team responsive; another commenter who planned to self-host thanked the co-founder after a reply. Positive remarks center on auth and support, not on syncs.'
+    speaker: lordofmoria and nip (Hacker News)
+    speaker_interest: customers, independent
+    source: ns-29
+    state: full-read
+    label: observed
+  - id: nv-34
+    statement: 'Hacker News comment (2025-06-19) on the Model Context Protocol specification thread: ''Nango is cool, but pricing is quite high at scale.'' Chief executive replied the same day offering volume discounts on all metrics and an email contact; another commenter suggests a free alternative (Jentic).'
+    speaker: czechdeveloper; falcor84; Nango chief executive
+    speaker_interest: commenters independent (one names an alternative); chief executive vendor
+    source: ns-30
+    state: excerpt
+    label: observed
+  - id: nv-35
+    statement: A Hacker News comment (about 2026-02) lumps 'merge.dev, nango, composio.dev' as 'all commodity alternatives to managing integrations, with varying degrees of handholding'; a reply says the hard part is integrating with insurance carriers, not software as a service tools
+    speaker: kimjune01; bpicolo
+    speaker_interest: independent observers
+    source: ns-31
+    state: excerpt
+    label: observed
+  - id: nv-36
+    statement: 'Reddit snippets (not full threads): a r/b2b_sales answer says ''Nango has better security, better self-hosting, and it is code-based so coding agents can build and deploy'' (speaker unknown, may be a vendor); a r/mcp answer lists ''Merge Agent Handler, Nango, Arcade, Speakeasy'' for customer-facing agent integrations; a r/nocode answer says Nango suits technical enterprise teams as the integration layer under an agent platform; a r/hermesagent post alleges Composio hid signup instructions for agents on its site (allegation, unverified)'
+    speaker: unidentified Reddit commenters
+    speaker_interest: unknown; some may be vendor accounts
+    source: ns-32
+    state: excerpt
+    label: claimed
+  - id: nv-37
+    statement: 'Current Nango self-hosting docs page (nango.dev/docs/guides/platform/self-hosting/self-hosting, read 2026-11-13) has a feature table: free self-hosted has API auth, proxy, auth and proxy observability only; syncs, tool calls, webhooks, triggers, MCP server, pre-built syncs and tools, OpenTelemetry export, auth branding, role based access, multi-factor sign-in and audit trail are No; single sign-on is Cloud and bring-your-own-cloud only. It says free self-hosting is for hobby projects and that a self-hosted instance is for a single organization, not hardened as a security boundary between users who do not trust each other.'
+    speaker: Nango documentation
+    speaker_interest: vendor (observed page, so the content is what the vendor currently states)
+    source: ns-33
+    state: full-read (extract with query; table complete)
+    label: observed
+  - id: nv-38
+    statement: The link the README and issue 5536 give for free self-hosting, nango.dev/docs/guides/platform/free-self-hosting/configuration, returns 404 on 2026-11-13. The answer to the issue question therefore exists in docs but not at the address the README gives.
+    speaker: researcher fetch result
+    speaker_interest: none
+    source: ns-34
+    state: full-read (error result)
+    label: observed
+  - id: nv-39
+    statement: 'Nango''s own blog pages (best self-hosted platforms, BYOC versus self-hosted, enterprise providers, compliance) repeat the same split and call free self-hosting ''scoped'', and say Enterprise self-hosting runs five Node services plus Postgres, Redis, object storage and Elasticsearch. They state the licence boundary nowhere in the excerpts seen: what an embedding SaaS may or may not do under the Elastic licence is not discussed.'
+    speaker: Nango blog
+    speaker_interest: vendor
+    source: ns-35
+    state: excerpt
+    label: claimed (blog) and unknown (licence boundary)
+  - id: nv-40
+    statement: 'Nango docs (webhooks-from-nango page, 2026-11-13 search excerpt): Nango retries each outbound webhook that gets a non-2xx response 2 times with exponential backoff (starting delay 100 milliseconds, multiplier 2); webhooks time out after 20 seconds; each attempt is logged; the OpenTelemetry exporter can send them to the customer''s own stack. This confirms the rival claim in nv-11 as current for webhooks Nango sends to the customer''s app.'
+    speaker: Nango documentation
+    speaker_interest: vendor, observed page
+    source: ns-36
+    state: excerpt
+    label: observed
+  - id: nv-41
+    statement: 'Release record: GitHub CHANGELOG shows release 0.72.4 on 2026-11-09; managed image releases mirror at managed-1.7.0-0.72.1 on 2026-11-06 (2,756 line changelog). Release notes show steady small fixes and a Self-Managed docs setting that caps waits between proxy retries at 10 minutes. The 10 minute figure in nv-20 is a proxy retry wait, not necessarily a sync cap: nv-20 should be read as unverified.'
+    speaker: Nango repository
+    speaker_interest: vendor, observed
+    source: ns-37
+    state: excerpt
+    label: observed
+  - id: nv-42
+    statement: 'Arcade pricing page (2026-11-13): Free 0 dollars with 2,000 tool calls a month; Team 25 dollars a month plus 0.01 dollar per tool call; Enterprise custom with VPC or air-gapped deployment, SSO, role based access, audit logs, dedicated field engineer. Unit is the tool call.'
+    speaker: Arcade
+    speaker_interest: vendor, observed page
+    source: ns-38
+    state: full-read
+    label: observed
+  - id: nv-43
+    statement: 'Composio pricing page: Hobby free with 1,000 to 10,000 free calls a month depending on call type; Pro adds per call credits of 0.0001 to 0.0003 dollar; first 1,000 connected accounts free on Composio-managed apps; 50,000 triggers a month in a free allowance; Enterprise custom. Units are tool calls, proxy calls, triggers and connected accounts. Per app rates load by script and were not visible.'
+    speaker: Composio
+    speaker_interest: vendor, observed page
+    source: ns-39
+    state: excerpt
+    label: observed
+  - id: nv-44
+    statement: 'Merge pricing page: Unified Launch tier links 3 production linked accounts free, 650 dollars a month for up to 10, 65 dollars each after; Professional and Enterprise are contract based; separate tabs exist for Agent Handler, Gateway and Workforce. Unit is the linked account.'
+    speaker: Merge
+    speaker_interest: vendor, observed page
+    source: ns-40
+    state: excerpt
+    label: observed
+  - id: nv-45
+    statement: 'Paragon pricing page publishes no prices: Pro and Enterprise both say talk to sales; usage scales with the number of connected users (tenants); Enterprise adds self-host or forward-deploy; the page claims 20 hours a week saved on solutions engineering (company claim).'
+    speaker: Paragon
+    speaker_interest: vendor, observed page
+    source: ns-41
+    state: excerpt
+    label: observed

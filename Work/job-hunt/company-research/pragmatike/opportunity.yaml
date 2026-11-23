@@ -1,0 +1,38 @@
+company: Pragmatike (recruiter) for an unnamed AI training data marketplace client
+checked: '2026-11-19'
+role:
+  title: GTM Engineer (Pacific Time)
+  title_class: core title (GTM Engineer); not founding or intern
+  team: Go-to-Market
+  type: Full-time (posting text); sister sales roles say Independent Contractor, so the contract form is unknown
+  seniority: Mid (job board); 2+ years of software engineering asked
+  stack: Python, TypeScript, SQL (posting)
+  reports_to: not stated; works with founders and the commercial team
+  posting_id: ab6d458d-545c-4fb3-a93d-0bde67be11d3
+  apply_url: https://jobs.ashbyhq.com/pragmatike/ab6d458d-545c-4fb3-a93d-0bde67be11d3/application
+  board_url: https://gtm-engineer-jobs.com/jobs/pragmatike-gtm-engineer-pacific-time-ab6d458d
+status_now:
+  open: true
+  evidence: Ashby posting api on 2026-11-19 lists it with isListed true, published 2026-11-11T15:22:35Z
+  label: observed
+  apply_page: application form fields not opened (page renders by script); a hidden closure is not excluded
+workplace:
+  posting: Fully Remote (Pacific time zones); offices in San Francisco and Singapore with on-site possible; working hours align with Singapore or US Pacific
+  ashby_workplace_type: Remote
+  ashby_locations: United States, plus secondary locations Colombia, Sacramento, Los Angeles, San Francisco, Canada, Costa Rica, Mexico
+  sister_sdr_posting: Pacific Time SDR says candidates must be based within about three hours of San Francisco time (United States, Canada, Mexico, Colombia, Peru, Costa Rica); the GTM posting does not
+    repeat this sentence but shares the Pacific Time label
+pay:
+  shown: not shown on the posting or the Ashby compensation field
+  label: observed absent
+india_eligibility: unknown. No source says India is eligible; the Ashby secondary locations for this role are United States, Colombia, Canada, Costa Rica and Mexico. A Singapore Time GTM Engineer twin exists
+  (e4ea5cf2) whose country list was not read. Location never rejects the role; eligibility must be asked.
+requirements_quoted:
+- 2+ years of professional software engineering experience.
+- Strong programming skills in Python or TypeScript, with fluent SQL.
+- Hands-on experience developing data pipelines and API integrations between different business systems.
+red_flags:
+- 'Employer is hidden behind a recruiter: company, pay, contract form and team size are unknown'
+- Software engineering depth asked, more than a tooling role
+- Contractor form possible (sister roles)
+role_class: GTM Engineer by responsibilities (sourcing pipelines, CRM source of truth, routing, agents), engineering heavy. Judged by work, not title.

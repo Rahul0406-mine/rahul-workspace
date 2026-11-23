@@ -1,0 +1,34 @@
+checked: '2026-11-19'
+claims:
+- id: sj-c01
+  claim: The role is open now
+  evidence: 'inferred false: earlier same-day guest page check says closed; own retry blocked'
+  source: s-06, s-09
+- id: sj-c02
+  claim: SJH Group at sjhgroup.com is an employee-owned London publishing and creative group
+  evidence: observed
+  source: s-01, s-02
+- id: sj-c03
+  claim: The LinkedIn posting belongs to this company
+  evidence: inferred from the Shortlist link to sjhgroup.com; posting text unread
+  source: s-09
+- id: sj-c04
+  claim: Company has a growth, marketing or revenue operations team
+  evidence: unknown, nothing on the site mentions marketing or technology
+  source: s-01
+- id: sj-c05
+  claim: Headcount between 11 and 100
+  evidence: claimed, third party estimates that conflict
+  source: s-04
+- id: sj-c06
+  claim: Location of the role is London or UK
+  evidence: unknown, not shown; company is in London
+  source: s-06
+- id: sj-c07
+  claim: Pay is shown
+  evidence: 'observed false in the record: pay empty'
+  source: s-09
+- id: sj-c08
+  claim: Company started a Substack free book channel about October 2026
+  evidence: observed, "Launched 1 month ago" on 2026-11-19
+  source: s-05

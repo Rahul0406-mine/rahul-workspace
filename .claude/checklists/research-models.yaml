@@ -1,0 +1,98 @@
+name: research-models
+project: job-hunt
+version: 3
+updated: '2026-11-11'
+changes_in_version_3: From the two run logs (Secfix and Runware), improvements i1 to i6 and w3, applied 2026-11-11 on Rahul's word.
+purpose: Five go-to-market models applied to a company during company research, so the research ends in a problem Rahul could work on and not only a list of facts. Adapted from the GTM Checklist with AI Prompts (Notion) and its Miro board (Rahul's PDF, 2026-11-11).
+source: >
+  Method copied from the GTM Strategist checklist and prompt library (Notion pages Conducting a Market-Problem Map Analysis,
+  Understanding the Decision Making Unit, Competitor Analysis, Competitors' Marketing and Sales Activities, Discovering Competitor
+  USPs and UVPs, Defining Your Ideal GTM Motion, Assumption Mapping) and the Miro board with the workshop templates.
+  The originals are written for a founder launching a product. Here each model is turned around: the company is the subject,
+  and Rahul is the outsider studying it. The product launch timeline, minimum viable product, bug hunting, pricing
+  workshops, launch events and investor deck parts are not used.
+when_to_run: First pass right after the site and posting are read, to decide what to read next (each unknown cell becomes a reading task). Second pass after the findings, to fill cells and write the section. The run log says what each model made the research read.
+process_rules:
+- Before the first call to any search or extract tool, read its parameter list; never guess a parameter.
+- Count forbidden characters with character codes in a script, never by typing them into a command.
+- Parse every new YAML file right after writing it, before copying or recording it.
+- Recount every number (posts, pages, searches) from the source before writing it.
+rules:
+- Every cell carries an evidence type next to it: company claim, customer quote, third party, observed, inference or unknown. A cell resting only on company claims is never scored high.
+- A cell marked not found records the number of searches tried; two are the minimum before not found. Not searched is not an allowed state.
+- Fill every cell from facts already in research.md with a source link and an evidence tier. A cell with no source says unknown.
+- Ratings (pain, ability to pay, ease, impact, confidence) are the assistant's judgement. Label them hypothesis, never fact, and state the reason for each score.
+- Never describe the company's internal tools, process or results as known unless a primary source says so (see the evidence discipline items in the company research gate).
+- The models are thinking tools for the research. They write nothing to the company and reach no real person.
+- Output of each model is a short section in research.md under the heading "Research models", with the sources it used.
+models:
+- id: market-problem-map
+  name: Market problem map
+  answers: Which customer segment of the company has which problem, and which pairing the company most likely leans on.
+  borrowed_from: Notion prompt "Conducting a Market-Problem Map Analysis" and the Miro market problem map (segments in rows, problems in columns).
+  inputs: Customer segments and customer stories from the company site, the posting wording, founder posts.
+  how_to_apply:
+  - List two to four customer segments the company actually names or shows in stories. Do not invent a segment.
+  - List the problem each segment is described as having, in the customer's own words where the source gives them.
+  - For each segment and problem pair write level of pain, willingness to buy, and ease of reaching the segment, each as high, medium, low or unknown, with the reason.
+  - For each segment write the job the buyer hires the product for, in the form "when <situation>, I want <outcome>, so I can <result>", from the company's own words or customer stories (Jobs-To-Be-Done, checklist task 28). Mark the form as inference when no source states the situation.
+  - Name the one pair the company's go-to-market work seems built around, and the pair it seems to neglect.
+  output: A small table plus two sentences. The neglected pair is a candidate for Rahul's problem hypothesis.
+  evidence_note: Pain levels from a customer story are company claims, not verified outcomes.
+- id: decision-making-unit
+  name: Decision making unit
+  answers: Who inside a customer company starts, uses, approves and blocks a purchase of this company's product.
+  borrowed_from: Notion prompt "Understanding the Decision Making Unit in B2B Sales".
+  inputs: Product description, price or plan pages, customer stories, job titles the company says it sells to.
+  how_to_apply:
+  - For each role (initiator, user, buyer, decision maker, influencer, gatekeeper) write who it is, what they care about, their likely objection and how they measure success, each only where a source supports it.
+  - Mark the roles the company's content speaks to and the roles it ignores.
+  - Keep user, buyer, stated benefit and unverified outcome apart, as the research pipeline already requires.
+  output: A table of six roles with sources and unknowns. Roles the company ignores are a candidate for the problem hypothesis.
+  evidence_note: A role inferred from similar products is labeled inference, not observation.
+- id: competitor-positioning
+  name: Competitor positioning and activity
+  answers: How the company differs from three or four named competitors in message, unique selling points and go-to-market activity.
+  borrowed_from: Notion prompts "Competitor Analysis", "Discovering Competitor USPs and UVPs" and "Competitors' Marketing and Sales Activities".
+  inputs: The company's and competitors' own websites and LinkedIn pages, only pages that were opened.
+  how_to_apply:
+  - First look for the company's own comparison, alternative, migration and pricing pages (check the site footer and navigation); they name competitors and give prices. Label every figure from them as the company's own comparison.
+  - Name three or four competitors only from a source (the company's own comparison page, a review site, or a search result that was opened). Record how each was found.
+  - For the company and each competitor write the headline promise, the unique value proposition, three unique selling points, target customer, channels in use, and the pricing model and any list prices published on their own site (checklist task 37). Prices not published say not published, never an estimate.
+  - Rate message clarity and difference from the others as high, medium or low with the reason.
+  - Write the gaps: what the company's message leaves out that a competitor covers.
+  output: One comparison table and a gaps list.
+  evidence_note: A channel not seen is written not found with the searches tried (two logged attempts needed to call it absent). For studios and other service companies with no published prices, compare the offer lists and write not published for price rows. A competitor whose page could not be opened stays in the table marked snippet only, with the reason; the gate accepts that as an exception.
+- id: go-to-market-motions
+  name: Go-to-market motion map
+  answers: Which of the seven motions the company runs today and how well each is supported.
+  borrowed_from: Notion prompt "Defining Your Ideal GTM Motion" and the Miro go-to-market motions card (inbound, outbound, paid digital, community, partners, account based marketing, product led growth).
+  inputs: Site, posting, content channels, tool signals from the posting, funding news.
+  how_to_apply:
+  - For each of the seven motions mark observed, signalled in the posting, not found or unknown, with the source and the date of the latest visible activity.
+  - For each observed motion write the tools seen (observed in the posting, or seen on an aggregator, or unknown) and one metric the motion would be judged on.
+  - Growth loops (checklist task 77): note whether any loop is visible in which customers or their work bring in more customers (reviews, trust pages, referrals, partner listings, public badges). Mark each loop observed or not found, with the source.
+  - Say which motion the open role would serve, from the posting's own wording.
+  output: A seven row table and one sentence on where the role sits.
+  evidence_note: Company growth channels are not prospect intent signals.
+- id: assumption-map
+  name: Assumption map and test
+  answers: Which beliefs about the company's go-to-market are unproven, which carry the most risk, and what small test would show.
+  borrowed_from: Notion prompt "Assumption Mapping", the Miro assumption map (known to unknown against low to high risk) and the Miro first experiment table scored on impact, confidence and ease.
+  inputs: Everything gathered by the earlier steps plus the other four models.
+  how_to_apply:
+  - List five to ten assumptions Rahul or the research holds about the company (for example that the first hire is the first go-to-market person, or that outbound is the main motion).
+  - Place each on known against unknown and low risk against high risk.
+  - For the unknown, high risk ones write a small test Rahul could run with public information or synthetic data, the result he expects, what he would observe if he is wrong, and the competing explanation.
+  - Rate each test on impact, confidence and ease as low, medium or high with the reason (high ease means it runs locally in one day on public or synthetic data with no spend; high impact means it would settle one of the highest-risk unknowns; high confidence means a source already supports the need). Pick the one with the most highs.
+  output: An assumption table and one chosen test. This test feeds the problem and build section of the gate.
+  evidence_note: A pass proves only what the test measures. State what it does not prove.
+optional_outside_the_gate:
+- id: lookalike-companies
+  name: Lookalike company builder
+  borrowed_from: Notion prompt "Lookalike company builder"
+  use: When the job radar needs more companies similar to a company that fits. Not part of the per-company gate.
+- id: swot
+  name: Strategic position table
+  borrowed_from: Notion prompt "GTM SWOT Analysis" and the Miro strengths, weaknesses, opportunities and threats board
+  use: Optional summary of the five models for a company Rahul is leaning towards.

@@ -1,0 +1,29 @@
+company: "Brite Systems Inc."
+checked: "2026-11-19"
+role:
+  title: "GTM Engineer"
+  title_class: "core title"
+  posting_id: "linkedin:4488255383"
+  apply_url: "https://www.linkedin.com/jobs/view/4488255383"
+status_now:
+  open: false
+  evidence: "LinkedIn guest page 2026-11-19 shows No longer accepting applications; the company Zoho application board lists only a Salesforce Developer, a Salesforce Technical lead and an IT Administrator"
+  label: observed
+apply_page: "No live apply page found. The board https://britesys.zohorecruit.in/jobs/Careers has no GTM Engineer entry."
+workplace:
+  location: "Greater Chennai Area, India (page heading conflicts: Vijayawada East)"
+  basis: "Posting text: hiring a GTM Engineer in India, async work with a US team"
+  label: observed
+pay: "not shown"
+requirements_quoted:
+  - "3+ years building production websites or web apps in React and TypeScript, with at least 1 year in Next.js."
+  - "Hands-on AWS experience deploying and debugging Lambda functions, hosting, and IAM permissions."
+  - "Experience with a headless CMS (Strapi, Contentful, Sanity or similar) and REST APIs."
+tools_named: "Next.js, Strapi, AWS Lambda, Amplify, Bedrock, GA4, Salesforce, Clay, Apollo, Make, Claude Code"
+nature_of_role: "Marketing web engineering with some automation: mostly website, content system, analytics and lead plumbing; Clay and Make appear as secondary duties. Closer to marketing web developer than revenue operations."
+eligibility:
+  india_remote_eligibility: "The role is located in India (observed in posting). Remote or onsite at Chennai not stated; unknown whether Rahul's location qualifies."
+fit_notes:
+  - "Three years of React and TypeScript is a hard gap for Rahul, who has no field history."
+  - "The role is closed, so this is a study case and a pattern for other roles, not an application target. Applications are drafts only in any case."
+decision_state: "closed role, first pass research; verdict: do not pursue, keep as evidence for a Salesforce partner marketing engineering pattern"

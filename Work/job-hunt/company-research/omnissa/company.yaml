@@ -1,0 +1,37 @@
+company: Omnissa
+domain: omnissa.com
+checked: '2026-11-14'
+vertical: Virtual desktop, digital workspace and end user computing software (unified endpoint management, virtual apps and desktops, digital employee experience, security and compliance)
+review_status: first pass, no independent review
+facts:
+- id: om-01
+  fact: 'Identity confirmed from primary pages. Omnissa was the End User Computing business of VMware and became an independent company in 2024. KKR (a global investment firm) bought it from Broadcom for approximately 4 billion dollars; the launch release is dated July 1, 2024. Majority owned by KKR. United States headquarters 590 E Middlefield Road, Mountain View, California.'
+  label: observed, omnissa.com/about-us and omnissa.com/official-launch-pr read 2026-11-14
+- id: om-02
+  fact: 'Scale claimed by the company: more than 1.5 billion dollars annual recurring revenue and 26,000 customers (launch release 2024-07-01; the careers page still says 26,000+ customers and about 4,000 employees on 2026-11-14). The about page says "over $1B" annual recurring revenue, a looser figure. A release of 2026-09-28 says more than 15,000 of the 26,000 are enterprise customers and tens of millions of endpoints are managed.'
+  label: claimed, company pages; revenue and customer counts not independently audited
+- id: om-03
+  fact: 'Products named on the about page: Omnissa Platform, Horizon 8, Horizon Cloud, Workspace ONE unified endpoint management, Workspace ONE Experience Management (digital employee experience), Omnissa Elara (new, beta, shadow artificial intelligence discovery, an artificial intelligence gateway, change control). The Omnissa One 2026 event added a hosted Model Context Protocol server, Horizon Delegate (agent inside a desktop session), a digital employee experience agent (beta) and Cloud PC (an Omnissa operated desktop service sold at one fixed price).'
+  label: observed (about page); claimed (event coverage, TechTarget analyst article read in full 2026-11-14)
+- id: om-04
+  fact: 'Leadership change: Amit Singh was appointed chief executive officer on 2026-09-28, replacing Shankar Iyer (who led the company at launch). Singh was previously president of Palo Alto Networks and co-founder and president of Google Cloud. No reason for Iyer leaving is given. The about page already lists Singh. KKR board member Angad Singh (co-head of software private equity, North America) is quoted in the release. Other named leaders: chief marketing officer Renu Upadhyay, chief financial officer Steve Shimizu, executive chair John Swainson.'
+  label: observed, IT Brief UK release page dated 2026-09-28 read in full; about page
+- id: om-05
+  fact: 'Funding: no venture or growth funding rounds. The company is a carve out acquired by a private equity firm (about 4 billion dollars). The posting record field funding "not found" is therefore incomplete: the correct statement is the acquisition, not a round.'
+  label: observed (launch release), inferred (no rounds)
+- id: om-06
+  fact: 'Headcount: the company says about 4,000 employees (launch release 2024-07-01; careers page 2026-11-14; 2026-09-28 release). The posting record says 3,352. The source of 3,352 is unknown (likely a professional network profile count, which counts profiles not employees). The company figure is two years old at launch and may be stale. Treat 4,000 as claimed and 3,352 as unverified.'
+  label: claimed (4,000); unverified third party (3,352)
+- id: om-07
+  fact: 'Open roles: the Workday board reports 123 open requisitions in total (queried 2026-11-14). The careers page lists about 48 across seven office cities (Mountain View 8, Atlanta 5, Cork 4, Sofia 2, Bangalore 14, Tokyo 11, Chennai 4). The careers page says roles are onsite, hybrid or remote and vary by position.'
+  label: observed
+- id: om-08
+  fact: 'Market position claims: Leader in the 2026 Gartner Magic Quadrant for Endpoint Management Tools (first ranked in four use cases) and Leader in four IDC MarketScape assessments (company claims). Independent review site mindshare (PeerSpot, March to May 2026): Microsoft Intune 23.8 to 26.0 percent, Workspace ONE 10.9 to 16.9 percent, directional only.'
+  label: claimed (company); third party, weak (PeerSpot)
+- id: om-09
+  fact: 'Pricing and partners: Omnissa made a one time pricing adjustment to Horizon bundles effective 2026-05-04, according to a reseller (Schneider). Gartner (August 2024, The Register) advised customers to "anticipate increased pricing and amended discounting structures" and said Omnissa lacked detailed roadmaps. A competitor (Sangfor) claims partner friction and departures; unverified.'
+  label: claimed by reseller; claimed by analyst; interested competitor source
+not_reached:
+- LinkedIn company page and employee counts (login wall)
+- Omnissa investor or financial statements (private company, none public)
+- Glassdoor, Reddit and G2 pages (not opened)

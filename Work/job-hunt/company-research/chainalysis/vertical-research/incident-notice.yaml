@@ -1,0 +1,25 @@
+# What the company own notice (hs-19, read in full 2026-11-13) proves and does not.
+source: hs-19
+updates:
+  - {when: 'Oct 30', says: 'external actor, offensive agentic techniques; user IDs, names, emails, role labels accessed (called non-sensitive); no indication of access to investigation content, clear-text passwords, MFA secrets or session tokens; unrelated to Binance theft'}
+  - {when: 'Nov 2', says: 'Reactor and Data Solutions offline as a precaution; compliance monitoring products deliberately kept running'}
+  - {when: 'Nov 4 9:50 A.M.', says: 'email to certain customers: on-path attack exposed a subset of passwords, vector contained, accounts locked'}
+  - {when: 'Nov 4 10:30 A.M.', says: 'KYT interface and API, address screening and login page offline for abnormal activity; Reactor, Data Solutions, Chain (Beta) still offline'}
+  - {when: 'Nov 4 11:00 P.M.', says: 'on Monday found names, usernames, password hashes and live tokens for all users exposed; some KYT accounts appear accessed without authorization; no evidence investigations data accessed or attribution manipulated; all users must reset passwords and rotate API keys'}
+  - {when: 'Nov 6', says: 'phased return of KYT and Address Screening behind trusted-IP allowlist'}
+  - {when: 'Nov 7', says: 'Reactor, KYT, Address Screening online with enhanced security'}
+  - {when: 'Nov 10', says: 'Data Solutions online'}
+proves:
+  - 'Three different accounts of credential exposure in five days (hv-14 to hv-18).'
+  - 'All named products restored by Nov 10; outages about 5 days Reactor, 8 Data Solutions, 2 to 3 KYT (our arithmetic).'
+  - 'Some KYT accounts appear accessed without authorization (company statement).'
+does_not_prove:
+  - 'User count, hashing method, token type or scope, entry point, duration, attacker, or whether intercepted traffic was encrypted (hv-19, hv-20).'
+  - 'That investigation data was safe: wording is no evidence to date.'
+  - 'That customers leave or stay: no reaction found (hv-21).'
+  - 'Whether Chain (Beta) returned; not mentioned after Nov 4.'
+  - 'Whether earlier text was edited; only the Nov 10 version of the page was read.'
+changes_to_first_pass:
+  - 'First pass listed updates on Nov 4, 7, 10; the page has eight dated entries Oct 30 to Nov 10.'
+  - 'First pass implied products stayed offline; all restored Nov 7 to Nov 10.'
+  - 'Discovery was Monday Nov 2, disclosed Nov 4.'

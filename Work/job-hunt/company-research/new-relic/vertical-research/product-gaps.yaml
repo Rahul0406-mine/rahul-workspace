@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+note: Hypotheses from public evidence only. Lack of public evidence is not proof of an internal failure.
+gaps:
+- id: nr-g01
+  gap: Growth gap against Datadog; New Relic competes on pricing comparison rather than category leadership
+  evidence: nr-c12, nr-c13, nr-c14
+  label: inferred
+  settle_with: New Relic's own revenue, which is private
+- id: nr-g02
+  gap: The agentic features are in preview or newly released; adoption and proof beyond the company's own 25 percent faster incident resolution claim are not shown
+  evidence: nr-c11
+  label: inferred
+  settle_with: customer case studies, usage numbers
+- id: nr-g03
+  gap: GTM stack integration; at least six sales and marketing tools plus Boomi are being joined, with data hygiene and deduplication named as duties
+  evidence: posting tools and duties
+  label: inferred
+  settle_with: an interview or an operations leader's post
+- id: nr-g04
+  gap: Public view of a GTM engineering function is thin; no revenue operations leader on the leadership page and no content from the team
+  evidence: nr-c10
+  label: inferred, weak
+  settle_with: LinkedIn profiles of the manager and team, not opened

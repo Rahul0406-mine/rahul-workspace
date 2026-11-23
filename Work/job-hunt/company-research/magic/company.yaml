@@ -1,0 +1,36 @@
+company: Magic (product Loyalist)
+domain: magic.company and loyalist.com
+checked: 2026-11-13
+facts:
+- id: mg-01
+  fact: 'Magic is a New York company whose first product Loyalist is an agentic customer relationship platform for restaurants and hospitality: it connects reservation, point-of-sale, events, review and social data into one guest profile and sends email and SMS, tags guests, and drafts review replies
+    with artificial intelligence'
+  label: claimed
+  source: loyalist.com
+- id: mg-02
+  fact: Founder and chief executive Maggie Tang (Wharton graduate; early restaurant jobs including Atelier Crenn and Eleven Madison Park per Fortune and Forbes); Julie Chen is Head of Growth (company careers page and X)
+  label: press and company
+- id: mg-03
+  fact: Seed round 10 million dollars announced 2025-10-20 (about 13 months before this study), led by Lerer Hippeau with Bling Capital, Floodgate, Major Food Group and VCR Group; Fortune covers Mario Carbone backing it; no later round found
+  label: press release
+- id: mg-04
+  fact: 'Scale claims differ: ''hundreds of restaurants in 40+ cities'' and over 2 billion dollars guest spend (October 2025 press); ''1000+ venues across 40+ cities'' (careers page); ''1,000+ venues across 180+ cities'' (posting); 10 billion dollars of restaurant spend tracked (company news page); revenue
+    growth more than 10 times in a year'
+  label: conflict
+- id: mg-05
+  fact: 'Named customers: Major Food Group, Momofuku, Le Bernardin, COTE, The Dinex Group (Daniel Boulud), Tao Group Hospitality, Thomas Keller Restaurant Group, Union Square Hospitality Group, Eleven Madison Park, The Hotel Chelsea'
+  label: claimed
+  source: loyalist customer stories and press
+- id: mg-06
+  fact: 'Integrations listed: OpenTable, Resy, SevenRooms, Tock, Toast, Square, Lightspeed, Tripleseat, Perfect Venue, review platforms, hotel property systems'
+  label: claimed
+  source: loyalist.com
+- id: mg-07
+  fact: 'Correction to the stored record: the cross-check note said Magic is a Y Combinator company; the Y Combinator page found for a company named Magic is a different, inactive pay-by-bank company (joinmagic.com, Summer 2022). The funding sources read here name Lerer Hippeau, not Y Combinator'
+  label: correction
+- id: mg-08
+  fact: 'Open roles seen: Founding GTM Engineer; Founding Account Executive (outbound by in-person visits, referrals and partnerships, 2 to 6 years); earlier a founding sales lead; engineering'
+  label: observed
+- id: mg-09
+  fact: 'Pricing for Loyalist: not found'
+  label: unknown

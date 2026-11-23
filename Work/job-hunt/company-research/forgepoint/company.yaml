@@ -1,0 +1,37 @@
+company: Forgepoint
+domain: forgepoint.ai
+checked: '2026-11-19'
+review_status: first pass, no independent review
+identity:
+  what_it_is: 'Forgepoint Inc., a New York startup selling artificial intelligence workers for manufacturers back offices, first product Frank, an AI Inside Sales Rep for quoting'
+  vertical: 'Artificial intelligence software for manufacturing back offices (request for quote to purchase order, quoting, sales coordination; later purchasing and invoicing)'
+  not_to_confuse_with: 'Forgepoint Capital, a cybersecurity venture capital firm (different company, different domain). The role is posted on jobs.ashbyhq.com/forgepoint and the posting text names founders Jack Strauss and Alex Pareto, which matches forgepoint.ai.'
+  identity_evidence: 'observed: posting text, forgepoint.ai homepage and funding coverage all name the same founders and product; the Forgepoint Capital firm was not researched'
+facts:
+- id: fp-01
+  fact: 'Tagline "AI Inside Sales Rep for Manufacturers"; product Frank qualifies request for quote emails 24 hours a day, prices parts from the shop cost model for human approval, sends the quote and follows up, and logs actions in the customer relationship and enterprise resource planning systems.'
+  label: claimed, forgepoint.ai homepage read 2026-11-19
+- id: fp-02
+  fact: 'Seed round of 9.8 million dollars announced 2026-10-14, led by Primary Venture Partners and a16z speedrun, with angels tied to OpenAI, Brex, Vercel and SoFi. One HackerNoon headline says 98 million, which every other source contradicts.'
+  label: claimed, TNW contributed article and press release excerpts
+- id: fp-03
+  fact: 'Company says seven-figure annual recurring revenue within six months of launching Frank, hundreds of weekly users, quote throughput up 30 percent and time to quote down over 55 percent on average. The homepage separately claims 91 percent faster quote turnaround and 40+ hours saved per rep a month.'
+  label: claimed, company supplied; two different speed figures
+- id: fp-04
+  fact: 'Founders: Jack Strauss, chief executive (Northrop Grumman, Bain advanced manufacturing, Xwing go-to-market through Joby acquisition, Stanford MBA); Alex Pareto, chief technology officer (Meta, founded Demeanor, NTWRK, Brex Spend Management engineering head).'
+  label: claimed, posting text and TNW
+- id: fp-05
+  fact: 'Customers named on homepage: Excal, SIP Manufacturing, Metals of Honor, Black Label Services, Gamma Foundries, Riverside Foundry, Highland Foundry, Premix/Hadlock, Acra Cast. Only SIP Manufacturing has a published quote (founder says he approves a drafted quote in about two minutes).'
+  label: claimed, company page
+- id: fp-06
+  fact: 'Integrations listed: Epicor, NetSuite, SAP, Sage, Infor, Syspro, Acumatica, Synchro plus 50 more; go live in under 30 days; SOC 2 Type II; data not used to train models for other shops.'
+  label: claimed, company page
+- id: fp-07
+  fact: 'No pricing on the site; Request Demo with a 15 minute booking only.'
+  label: observed
+- id: fp-08
+  fact: 'Team size not disclosed anywhere read. Ashby board lists 11 open roles, all New York City onsite: GTM Engineer, Brand and Content Manager, Account Executive, Deployment Strategist, three software engineer levels, Founding Recruiter, Strategic Partnerships Manager, Forward Deployed Engineer, Solutions Engineer.'
+  label: observed, Ashby board 2026-11-19
+- id: fp-09
+  fact: 'Verticals served: metal service centers, steel mills, foundries, injection molding, fabricators, stampers, coating and heat treat, machining, forging, fasteners.'
+  label: observed, homepage navigation

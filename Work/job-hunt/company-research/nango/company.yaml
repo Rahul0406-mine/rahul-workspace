@@ -1,0 +1,30 @@
+company: Nango
+domain: nango.dev
+checked: 2026-11-13
+facts:
+  - id: nn-01
+    fact: 'Founded 2022; Y Combinator Winter 2023; San Francisco (156 2nd Street per CB Insights)'
+    label: claimed
+  - id: nn-02
+    fact: 'Founders Robin Guldener (chief executive; earlier co-founded Avrios, fleet software, 1,000+ customers) and Bastien Beurier (chief technology officer; two-time Y Combinator founder; ex Uber, Trip.com, Triplebyte)'
+    label: claimed
+    source: ycombinator.com/companies/nango
+  - id: nn-03
+    fact: 'Seed round led by Gradient Ventures announced 2026-03-23; CB Insights gives 7.5 million dollars with Horizon, Y Combinator and angels; amount from one third party'
+    label: claimed
+  - id: nn-04
+    fact: 'Team: posting says 20; Y Combinator page says 6 (stale); Merge says ''just over a dozen'' (rival)'
+    label: conflict
+  - id: nn-05
+    fact: '700+ paying customers incl. ServiceNow and Replit (posting). Gradient: billions of requests a month for Replit, Mercor, Ramp; 3,000+ member developer community'
+    label: claimed
+  - id: nn-06
+    fact: 'GitHub NangoHQ/nango: 13,204 stars, 1,522 forks, 127 open issues; Elastic license (source available), free self-hosting limited'
+    label: observed
+  - id: nn-07
+    fact: 'Pricing page 2026-11-13: Free 0 dollars (10 connections, 10 compute hours, 10 GB); Pay-as-you-go 50 dollars a month with 50 in credits (0.29 per connection, 0.72 per compute hour, 0.5 per GB); Growth add-on 450 a month; Enterprise custom'
+    label: observed
+  - id: nn-08
+    fact: 'Product: connects AI agents and products to 1,200+ APIs and Model Context Protocol servers, 10,000+ tools, 1M+ connected accounts (homepage); managed auth, tool calls, syncs, webhooks, logs, permissions, SOC 2 Type II, GDPR, HIPAA'
+    label: claimed
+open_roles_seen: ["GTM Engineer (Founding)", "Developer Relations (Founding)", "Head of Sales", "Engineering roles (Y Combinator job list)"]

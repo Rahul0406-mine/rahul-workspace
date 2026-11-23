@@ -1,0 +1,52 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or a build (decision 237). All are conditional risks, not proven failures. Any build is a demonstration on synthetic or public data, labelled hypothetical, and does not claim access to Justworks systems.
+problems:
+- rank: 1
+  problem: Several sales motions (self-service, hybrid, partner, managed) feed one lead and customer system, and the marketing and lead operations hiring wave says it is being rebuilt. Misrouted, unenriched or untracked leads would lose bookings on the largest revenue line.
+  size: 5
+  impact: 5
+  label: inferred from postings
+  build: "A lead lifecycle design and small working version on synthetic leads: intake, enrichment, score, route by motion, monitored rules, suppression, with a one page spec of the stated qualified lead rules."
+- rank: 2
+  problem: Website chat and voice interest is not qualified and routed in real time, so buyers wait. The posting names this as a first year build.
+  size: 4
+  impact: 5
+  label: observed (stated plan), inferred (current state)
+  build: An inbound qualification agent on sample conversations that scores, extracts company size and states, and hands off to the right motion, with logged decisions and a human approval step.
+- rank: 3
+  problem: Broken tracking before campaign launch (tracking parameters, conversion events, consent) wastes paid spend and corrupts attribution. Named as the campaign quality assurance agent.
+  size: 4
+  impact: 4
+  label: observed (stated plan)
+  build: "A campaign preflight checker on a public landing page set: tracking parameter format, conversion events, consent, form field mapping; outputs a pass or fail report."
+- rank: 4
+  problem: Price and renewal cost complaints plus slow support may feed churn and push buyers to Gusto and Rippling.
+  size: 4
+  impact: 4
+  label: claimed by reviewers, weak sources
+  build: A renewal and support signal design (design only; needs account data) routing risk to customer success.
+- rank: 5
+  problem: Comparison and alternatives search results are held by affiliate and competitor pages.
+  size: 3
+  impact: 4
+  label: inferred
+  build: A tracker of search and answer engine results for Justworks alternatives queries across assistants, with a weekly diff. Measures a gap nobody has measured.
+- rank: 6
+  problem: Data integrity across Salesforce and Customer.io (duplicates, field governance) lets problems surface late downstream.
+  size: 3
+  impact: 4
+  label: observed (stated duty)
+  build: Duplicate detection and field audit on a synthetic contact set with a monitored report.
+- rank: 7
+  problem: AI agents in marketing need permissions, human approvals and monitoring; uptime is owned like a service.
+  size: 3
+  impact: 3
+  label: observed (posting)
+  build: An agent run log and approval gate pattern shown on the earlier builds.
+- rank: 8
+  problem: Software attach and monetization depend on pricing and payroll growth plans (new payroll general manager, pricing lead).
+  size: 3
+  impact: 4
+  label: inferred
+  build: A product usage to expansion signal model on synthetic accounts.
+evidence_decision: The first three builds match the posting directly and would show the stack the role names.

@@ -1,0 +1,89 @@
+checked: '2026-11-15T15:50:04'
+sources:
+- id: source-1
+  url: https://www.anchorsprint.com/careers/gtm-engineer/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Employer role and application process
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-2
+  url: https://www.anchorsprint.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Service and enterprise offer navigation
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-3
+  url: https://www.anchorsprint.com/about-us/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Company context
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-4
+  url: https://www.softwareone.com/en-my
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read via web tool
+  locator: SoftwareOne offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified Separate shell failure does not replace
+    successful web read; method-specific evidence is retained in retrieval_provenance.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/anchor-sprint/company-research/anchor-sprint/raw/web-read-83550903.json
+  failed_shell_snapshot:
+    company: anchor-sprint
+    url: https://www.softwareone.com/en-my
+    status: 429
+    saved: .machine/archive/Building Archive/sixth-ten-research/anchor-sprint/company-research/anchor-sprint/raw/additional-83550903.html
+- id: source-5
+  url: https://www.ibm.com/partnerplus/directory/company/8077
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Crayon Malaysia offer or attempted owning page
+  limitation: Partner-sourced offer overlap; ownership relationship with SoftwareOne needs current verification,
+    so not counted as an independent competitor
+- id: source-6
+  url: https://www.srkk.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: SRKK offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: source-7
+  url: https://my-corp.ingrammicro.com/about-us/become-a-reseller
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Ingram Micro Malaysia offer or attempted owning page
+  limitation: May be upstream channel partner rather than direct end-customer rival; relationship to Anchor unknown
+- id: source-8
+  url: https://mobapp-bak.klsescreener.com/v2/announcements/view/11662953
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: snippet only
+  locator: Century Software offer or attempted owning page
+  limitation: Exchange-announcement copy found; original company announcement not opened
+- id: source-9
+  url: https://news.microsoft.com/en-my/2015/09/22/microsoft-malaysias-cloud-solution-provider-program-mints-seven-new-partners/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: snippet only
+  locator: Maxis offer or attempted owning page
+  limitation: Historical 2015 partner source only; current offer not certified
+- id: source-10
+  url: https://www.shinjiru.com.my/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: inaccessible
+  locator: Shinjiru offer or attempted owning page
+  limitation: Current owning-page access forbidden; retain as research lead
+- id: source-11
+  url: https://www.sortlist.com/es/agency/anchor-sprint-sdn-bhd
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read via web tool
+  locator: Customer evidence attempt
+  limitation: Sortlist listing was read and says no reviews yet. It is a directory observation, not proof that Anchor
+    has no customers or poor satisfaction. Search for Anchor customer reviews found company and directory pages
+    but no independent customer narrative read in this pass. Separate shell failure does not replace successful
+    web read; method-specific evidence is retained in retrieval_provenance.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/anchor-sprint/company-research/anchor-sprint/raw/web-read-1218861798.json
+  failed_shell_snapshot:
+    company: anchor-sprint
+    url: https://www.sortlist.com/es/agency/anchor-sprint-sdn-bhd
+    status: 403
+    saved: .machine/archive/Building Archive/sixth-ten-research/anchor-sprint/company-research/anchor-sprint/raw/additional-1218861798.html
+retrieval_log: .machine/archive/Building Archive/sixth-ten-research/recovery/anchor-sprint-retrieval.json

@@ -1,0 +1,15 @@
+company: FirstOps
+legal_name: FirstOps, Inc. (copyright 2026 on site)
+domain: firstops.dev
+checked: '2026-11-14'
+size_note: Very small. No team page, no funding, no headcount found anywhere. Vertical research kept proportionate.
+vertical: Dental practice billing automation, United States (insurance payment posting and pre-visit insurance verification), sold to practices and groups
+facts:
+- {id: fo-01, fact: 'Homepage headline: "One operating layer for the AI-native practice". Products: Knowledge (answers from a practice records) and Agents (phone, scheduling, claims, custom workflows). "A FirstOps team builds it with you, on the systems you run, then hands it over." For healthcare practices and groups; specialty page shown is Dental.', label: claimed, homepage 2026-11-14}
+- {id: fo-02, fact: 'Dental page: scope today is insurance payment posting (reads remittances, posts clean payments into the practice management system, records write-offs with reasons, flags denials, posts within a day) and pre-visit insurance verification. "More billing work is coming." Works with any practice management system, named Dentrix Ascend, Open Dental, Curve Dental. Dedicated MassHealth Dental page.', label: claimed, dental page 2026-11-14}
+- {id: fo-03, fact: 'Pricing: Starter 750 dollars a month under 250 claims; Growth 249 dollars a month plus 2 dollars a claim for 250 to 1,000 claims; Enterprise custom above 1,000. 2 week free trial, one time 500 dollar setup fee, month to month. Verification quoted separately. A claim is one patient visit billed to insurance.', label: claimed, pricing page 2026-11-14}
+- {id: fo-04, fact: 'Compare page names six alternatives: Teero, Lassie, eAssist, Zentist, DayDream, Wisdom. Says "Where we are not the better fit, we say so." Positions as payment posting, not full outsourced billing.', label: claimed, compare page 2026-11-14}
+- {id: fo-05, fact: 'Two logos shown: Unident Dental Group and Needham Dentistry & Implants. Not labelled as customers. Demo uses an example practice.', label: observed logos, relationship unverified}
+- {id: fo-06, fact: 'Security claim: only "BAA signed first" (HIPAA business associate agreement). No certification named.', label: claimed}
+- {id: fo-07, fact: 'No founder name, team, funding, address or careers page found on the site. Contact: a phone number with a 201 area code (New Jersey) and an email. The posting record says headquarters San Francisco at medium confidence; no source read supports that.', label: unknown, headquarters conflict}
+- {id: fo-08, fact: 'Two web searches on the name returned no independent coverage, only rival dental billing startups (Toothy AI, Zentist, Archy, Onlay AI, Egress Health).', label: observed absence in search index}

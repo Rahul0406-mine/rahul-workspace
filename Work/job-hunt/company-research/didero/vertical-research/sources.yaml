@@ -1,0 +1,27 @@
+checked: "2026-11-14"
+sources:
+  - {id: s01, what: "Ashby public posting interface for didero", url: "https://api.ashbyhq.com/posting-api/job-board/didero", state: "opened and read (full text of the three GTM Engineer postings; other postings read as list fields only)", owner: company}
+  - {id: s02, what: "Company home page", url: "https://didero.ai", state: "opened and read (summary through fetch tool)", owner: company}
+  - {id: s03, what: "Company careers page", url: "https://didero.ai/careers", state: "partial: static text has no roles, embedded Ashby widget; also plain download (200, no job text)", owner: company}
+  - {id: s04, what: "Company blog index", url: "https://didero.ai/blog", state: "partial: titles and dates read, post bodies not read", owner: company}
+  - {id: s05, what: "Company case studies page", url: "https://didero.ai/case-studies", state: "opened and read (summary through fetch tool)", owner: company}
+  - {id: s06, what: "TechCrunch funding article 2026-02-12", url: "https://techcrunch.com/2026/02/12/didero-lands-30m-to-put-manufacturing-procurement-on-agentic-autopilot/", state: "opened and read", owner: press}
+  - {id: s07, what: "Headline investor post", url: "https://blog.headline.com/p/our-investment-in-dideros-30m-series", state: "opened and read", owner: investor (interested)}
+  - {id: s08, what: "Sacra company profile", url: "https://sacra.com/c/didero", state: "opened and read (summary)", owner: research publisher}
+  - {id: s09, what: "Tacto home page", url: "https://www.tacto.ai", state: "opened and read", owner: competitor}
+  - {id: s10, what: "Arkestro home page", url: "https://arkestro.com", state: "opened and read", owner: competitor}
+  - {id: s11, what: "Search: Didero Series A funding (SiliconANGLE, CB Insights, Pitchbook, many copies of one press release)", state: "snippet only", note: "Many results repeat one press release; counted once"}
+  - {id: s12, what: "Procurement Magazine interview with Tim Spencer", url: "https://procurementmag.com/interviews/the-procurement-interview-tim-spencer", state: "inaccessible (403); figures taken only from a search summary", owner: trade press}
+  - {id: s13, what: "Searches for reviews, Reddit, G2, Hacker News about Didero (two queries)", state: "no practitioner or review pages found", count: 2}
+  - {id: s14, what: "Search: direct materials procurement AI competitors and funding (Levelpath, Arkestro, ORO Labs, Tacto)", state: "snippet only", note: "aggregator figures conflict"}
+  - {id: s15, what: "Search: competitors and alternatives for Didero (CB Insights, Slashdot, comparison aggregators)", state: "snippet only"}
+  - {id: s16, what: "Search: founder LinkedIn posts by Tim Spencer", state: "not reached; no post text found"}
+  - {id: s17, what: "Guessed blog post URL on building your own agent systems", url: "https://didero.ai/blog/considerations-for-building-your-own-ai-agent-systems", state: "404; real path unknown"}
+  - {id: s18, what: "Job posting record, current-postings.jsonl, company_key didero", state: "opened and read", owner: workspace}
+  - {id: s19, what: "Plain download of https://jobs.ashbyhq.com/didero, boards.greenhouse.io/didero, jobs.lever.co/didero", state: "all three returned 404 pages; the interface in s01 is the working route"}
+not_reached:
+  - "Founder and company LinkedIn and X feeds"
+  - "G2, Capterra, Reddit (no pages found by two searches)"
+  - "Didero product pages (Agentic Systems, Security, Academy), documentation, changelog"
+  - "Competitor pricing pages beyond Tacto and Arkestro home pages"
+  - "The LinkedIn job page itself"

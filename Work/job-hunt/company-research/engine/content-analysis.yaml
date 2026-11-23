@@ -1,0 +1,21 @@
+checked: '2026-11-19'
+review_status: first pass, no independent review
+evidence_read: engine.com/company-news summary on 2026-11-19. LinkedIn and X were not reached.
+what_they_publish:
+- 'Company news: product launches and deals (Engine Spaces 2026-02-05, Engine X 2026-03-10, Options Travel 2026-07-31, Navan partnership 2026-09-08)'
+- 'Search content: statistics roundups for 2027 posted 2026-11-13, how-to and comparison posts (including posts comparing Engine with rivals), glossary, FAQs, templates'
+- 'Data: Engine Data Lab with a per diem rate tool for 89 US cities'
+- 'Customer stories: IDEA Public Schools, LINX, On Point Installations'
+- 'Agent readable content: an Engine for agents markdown file and an AI information page'
+themes:
+- Travel as infrastructure for software and AI agents
+- Business travel savings and policy
+- Spend and card for small business
+gaps_observed:
+- No engineering or growth engineering blog seen
+- Customer stories do not show numbers in the summary
+- Whether Engine posts on LinkedIn is not checked
+proof_of_work_angles:
+- 'A public data version of account signals: score travel heavy industries from public hiring and event data, labelled hypothetical'
+- A teardown of how comparison and statistics pages could feed account lists
+- A small tool that turns the per diem page into a sales trigger, labelled hypothetical, using only public data

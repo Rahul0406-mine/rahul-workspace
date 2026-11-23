@@ -1,0 +1,30 @@
+checked: '2026-11-14'
+note: No product gap can be established from what was read. No independent customer review, changelog, documentation or competitor feature page was opened. Gaps below are research gaps, not product defects.
+gaps:
+- id: g1
+  gap: Whether the claimed 70 percent zero-touch automation holds across customers
+  affected_actor: finance teams at customers
+  workflow_step: invoice intake to booking
+  claim_refs: [blp-c15]
+  speaker_and_interest: company, interested
+  evidence_strength: weak; claim only, undefined term
+  competing_explanation: figure may be a best case for standard invoice types
+  current_feature_verification: not done; no documentation read
+  next_test: find a customer story with a baseline and a measured touchless rate, or a review naming the rate
+- id: g2
+  gap: Whether enterprise resource planning vendors' own agents cover what BLP sells
+  affected_actor: buyers choosing between an overlay and the native vendor
+  claim_refs: [blp-c03]
+  speaker_and_interest: none; this is an inference
+  evidence_strength: none
+  competing_explanation: BLP's overlay may remain preferred across several enterprise resource planning systems
+  current_feature_verification: not done
+  next_test: read the vendors' product pages and analyst notes
+- id: g3
+  gap: Public pricing and packaging
+  claim_refs: [blp-c14, blp-c08]
+  speaker_and_interest: Bilanz 2022 repeating the company
+  evidence_strength: weak
+  competing_explanation: enterprise quote based pricing is normal in this category
+  next_test: find a current price list or a partner page quoting prices
+no_customer_complaint_evidence: not found in the sources searched (two searches, Glassdoor and general reviews; no buyer review site was searched by name)

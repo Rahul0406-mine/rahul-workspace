@@ -1,0 +1,24 @@
+company: BetterContact
+verdict: bounded research case
+verdict_reason: Two company-grounded problems are selected, but every test of need and of the routing rule needs
+  private funnel data; only the technical test can run on synthetic data, and it cannot prove need. No build is
+  recommended.
+selected_problem_ids:
+- trial-activation
+- inbound-routing
+deferred:
+- churn-win-back
+- events-attribution
+not_selected:
+- clay-dependence
+- number-consistency
+- business-dashboard
+what_would_change_the_verdict:
+- Funnel counts showing silent drop-off is large
+- Inbound volume and reply times
+- Whether the free trial includes Connect Intelligence and mobile enrichment
+files:
+  system: commercial-system.yaml
+  problems: problem-inventory.yaml
+  solutions: solutions.yaml
+  rahul: rahul-use.yaml

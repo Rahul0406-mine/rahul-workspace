@@ -1,0 +1,40 @@
+checked: '2026-11-14'
+ranking_rule: size plus impact; ties to impact then size; evidence label shown, never changes rank (decision 237). Scores describe stakes if the problem is material, not demonstrated loss.
+problems:
+- {rank: '1', problem: 'Developer and community usage may not reach Salesforce as account level pipeline signals', size: '5', impact: '5', label: inferred, claims: 'rv-02 rv-05 rv-09 rn-07', size_reason: 'The main acquisition path (free users, open source, hosted credits) touches every funnel stage', impact_reason: 'Late sight of accounts that hit credit limits or run production workloads moves pipeline and expansion', disproof: 'Usage and account data already join in the warehouse and Salesforce'}
+- {rank: '2', problem: 'General vision models and coding agents may shift demand away from custom training and labeling, the older credit revenue', size: '5', impact: '5', label: inferred, claims: 'rv-14 rv-25 rn-08', size_reason: 'The core product value across the platform', impact_reason: 'Could change the growth path if labeling and training revenue shrinks without a replacement', disproof: 'Share of revenue from hosted inference and enterprise deployments is already rising (unknown)'}
+- {rank: '3', problem: 'Credit use may be hard to predict before training or augmenting, and costly at scale', size: '4', impact: '4', label: 'observed meters, inferred effect', claims: 'rv-06 rv-07 rv-08 rv-18', size_reason: 'Every paid self serve account meets credits', impact_reason: 'Could change conversion and expansion if buyers hesitate or stop', disproof: 'In product estimates exist; support data shows few billing questions'}
+- {rank: '4', problem: 'Account structure, territories, handoffs and forecast gates may lag a sales organisation scaling from developer led to enterprise', size: '4', impact: '4', label: inferred from posting, claims: 'rv-02 rv-05 rn-04', size_reason: 'Several stages from first land to enterprise wide expansion', impact_reason: 'Forecast accuracy and ramp time of new reps are headline sales metrics', disproof: 'Existing Salesforce model already handles hierarchies and sites'}
+- {rank: '5', problem: 'The business is widening (platform, open models, hardware, Labs data and evaluations) and each line needs its own revenue model in the systems', size: '3', impact: '4', label: observed widening, inferred effect, claims: 'rv-14 rv-23 rv-25 rn-03', size_reason: 'One slice of revenue per new line', impact_reason: 'Wrong attribution misguides investment between lines', disproof: 'Lines are tracked separately already'}
+- {rank: '6', problem: 'Data licensing on by default for Free and Core workspaces may weigh on trust with enterprise and regulated buyers', size: '3', impact: '4', label: observed default, unknown extent, claims: 'rv-22', size_reason: 'Segment that evaluates before upgrading', impact_reason: 'Could block enterprise upgrades', disproof: 'Opt out is free and Enterprise excludes data; no buyer objection found'}
+- {rank: '7', problem: 'Selling commercial coverage for AGPL models while promoting Apache models may confuse buyers, and one commenter disputes the open source framing', size: '4', impact: '3', label: observed split, one anonymous comment, claims: 'rv-16 rv-17', size_reason: 'Most developers meet licensing during evaluation', impact_reason: 'Trust cost without clear conversion effect', disproof: 'Buyers value commercial coverage; no loss evidence'}
+- {rank: '8', problem: 'Customer proof is named logos with few quantified outcomes', size: '3', impact: '3', label: observed, claims: 'rv-11', size_reason: 'Enterprise evaluations', impact_reason: 'Could change large deal confidence', disproof: 'Sales uses private references and case numbers'}
+- {rank: '9', problem: 'Partner and cloud marketplace revenue may lack trusted sourced versus influenced attribution', size: '3', impact: '3', label: inferred from posting, claims: 'rv-02', size_reason: 'One channel', impact_reason: 'Partner investment decisions', disproof: 'Marketplace volume is small today (unknown)'}
+- {rank: '10', problem: 'Public price and scale figures vary by page and source (Core 39 versus 79 or 99 dollars; 1M versus 2M developers; headcount 50 to 156)', size: '2', impact: '3', label: observed conflicts, claims: 'rv-08 rv-10 rv-13', size_reason: 'One trust signal', impact_reason: 'Weakens headline claims and complicates comparison', disproof: 'Differences are dated plan changes'}
+builds:
+- problem_rank: '1'
+  name: Developer signal to account pipeline system
+  what_it_is: 'Collect public signals of who builds with Roboflow (organizations behind supervision, rf-detr and inference stargazers and contributors, issues, Universe public projects and forum posts), resolve people and handles to companies, estimate fit and intent, and write ranked accounts with reasons into Salesforce review queues, with a log of what was shown and a holdout to measure effect.'
+  decision: 'Which accounts deserve a human conversation, a guided in product nudge, or nothing'
+  current_workflow: unknown; likely product analytics plus sales judgement
+  access: 'Level one: Roboflow usage and Salesforce data (needs company access). Level two: public proxies (repositories, forum, Universe, blog comments). Level three: synthetic events, labelled synthetic.'
+  hard: 'Identity resolution from a handle or personal email to a company; separating curiosity from production use; scoring with no labelled wins; causal measurement of any nudge'
+  outputs: 'Ranked account queue in Salesforce with evidence links; weekly diff report'
+  baseline: unknown
+  failure_modes: 'Scoring hobbyists as high intent; double counting one organization; stale matches'
+  stop_condition: 'Usage to account join already exists, or volume is too low for a holdout'
+  tests: {commercial: 'needs company data; public proxies cannot show conversion', policy: 'compare the rule with the simple rule of enterprise logo plus usage threshold', technical: 'replay fixtures identically and recover from failed matching'}
+  learning_needed: 'Salesforce data model and Apex, identity matching, experiment design, SQL and BigQuery (a gap, not a reason to reduce scope)'
+- problem_rank: '3'
+  name: Credit cost forecast and replay engine
+  what_it_is: 'Replay labelled workloads (training a model, augmenting a dataset, running hosted inference on images and streams) through the published credit rates to produce a bill estimate and flag where rivals or free self hosting cost less; use the output to test whether the pre purchase view answers the question reviewers raise.'
+  decision: 'Whether published rates are predictable enough and which buyer profiles pay more than they expect'
+  access: 'Level two (published rates) and level three (synthetic workloads); real usage needs a customer consent'
+  hard: 'Realistic workloads; unlike units (credit, image, stream hour, labeled box); keeping pace with price changes and the conflict between sources'
+  baseline: 'Pricing page and in product estimates (unknown)'
+  stop_condition: 'In product estimate already exists, or buyers do not ask about bills'
+  tests: {commercial: 'sales call and support notes needed', policy: 'compare against a simple per image rate card', technical: 'fixture replay'}
+- problem_rank: '2'
+  name: no build justified yet
+  reason: 'A market mix shift question; only company revenue data can size it. Research would track hosted model usage and agent integrations publicly, but no consequential unmet internal need is established.'
+fit_note: 'Rahul fit is weak for the requested Salesforce developer work today; the proposals show what to learn. Selection departs from rank 2 and 4 because their mechanism needs private data.'

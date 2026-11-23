@@ -1,0 +1,69 @@
+checked: '2026-11-14'
+note: Every entry is from search excerpts, vendor pages or interested comparison blogs; none is a verified price. Ratings and prices may be out of date.
+market_line: Product management software moved from roadmap and feedback boards to agent systems that read customer evidence, write specifications and push work to coding agents; incumbents with distribution bundle the same ideas (inferred).
+competitors:
+- name: Jira Product Discovery (Atlassian)
+  offer: Discovery and prioritisation inside Jira; agents and a new Product Collection announced at Team 26; free tier for 3 creators, Standard about 10 dollars per creator per month (excerpt)
+  edge: Native Jira link, huge installed base, bundle pricing
+  limit: Critics call it narrower than Aha! on feedback and scoring
+  source: s-12, s-13
+- name: Aha!
+  offer: Strategy, roadmaps, discovery; Q1 and Q2 2026 launches of AI prototyping, app builder, AI research, Gong integration
+  edge: Depth in strategy and roadmapping
+  limit: Can feel heavy for small teams
+  source: s-12, s-14
+- name: Linear
+  offer: Engineering issue tracking with Product Intelligence and Code Intelligence (beta); paid from about 8 dollars per user per month
+  edge: Speed, engineering loyalty, agent positioning
+  limit: Not a feedback and roadmap system for the whole company; some treat it as complementary
+  source: s-12, s-14
+- name: airfocus
+  offer: Configurable prioritisation and portfolio tool; G2 about 4.4 (vendor stated)
+  edge: Flexible scoring
+  limit: Vendor blog is the source of the comparison
+  source: s-12
+- name: Canny
+  offer: Lightweight customer feedback boards
+  edge: Cheap, simple
+  limit: Narrower scope
+  source: s-12
+- name: ProdPad
+  offer: Roadmaps with AI assistance
+  edge: Product manager focus
+  limit: Smaller
+  source: s-12
+- name: ProductPlan
+  offer: Visual roadmaps for communication
+  edge: Presentation
+  limit: Little discovery depth
+  source: s-12
+- name: Pendo
+  offer: Product analytics plus feedback and roadmap features; also a Spark integration partner
+  edge: Usage data
+  limit: Different core
+  source: s-11, s-05
+- name: UserVoice
+  offer: Feedback management compared with Productboard on G2
+  edge: Enterprise feedback portals
+  limit: Narrower
+  source: s-11
+- name: Dragonboat
+  offer: Product portfolio and roadmap software compared on G2
+  edge: Portfolio view
+  limit: Smaller
+  source: s-11
+- name: Enterpret, Perspective AI, Productlane, UserJot, Featurebase
+  offer: Newer AI feedback analysis and product intelligence tools; several publish Productboard alternative pages
+  edge: AI first, lower price claims
+  limit: Unproven at large accounts; interested sources
+  source: s-12
+- name: General agents with coding tools (Claude, ChatGPT, Cursor) building specifications in house
+  offer: Product managers drafting specs and analysing feedback with general models and Model Context Protocol connections
+  edge: Free or already paid for
+  limit: No shared evidence store (this is the gap Productboard says Spark fills)
+  source: s-05 (company framing), inferred
+- name: Spreadsheets and Notion or Confluence documents
+  offer: Manual prioritisation
+  edge: Zero new cost
+  limit: Does not scale
+  source: inferred

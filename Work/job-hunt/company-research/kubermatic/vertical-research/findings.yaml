@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+vertical: 'Cloud native and Kubernetes infrastructure'
+findings:
+- {id: kf-01, finding: 'The posting is expired on the employer page and the board is empty; the earlier pull failed because the page is script rendered and now expired, not because Rahul or the tool erred', type: observed, evidence: 'kc-01'}
+- {id: kf-02, finding: 'Kubermatic sells an expensive, technical, slow cycle product (platform software and services) to enterprises, defence and public sector. Marketing must create pipeline from events, community and sovereignty content, so the GTM engineer role is about wiring events, community signals and consent into HubSpot', type: inferred, evidence: 'kc-03 kc-08 kc-10'}
+- {id: kf-03, finding: 'Positioning moved in 2024 to 2026 from Kubernetes management to sovereignty and AI infrastructure; the AI page names no customers or price, so proof for the new story is thin', type: inferred, evidence: 'kc-09 kc-11'}
+- {id: kf-04, finding: 'The market is crowded with larger vendors (SUSE, Red Hat, Broadcom VMware); Kubermatic differentiates on open source, multi cloud, edge and German sovereignty', type: inferred, evidence: 'kc-12 kc-13'}
+- {id: kf-05, finding: 'Funding is old (seed in 2021 and 2022, no later round found), headcount unclear; a small team doing GTM tooling by hand is plausible but unproven', type: observed and inferred, evidence: 'kc-05 kc-07'}
+- {id: kf-06, finding: 'Named stack in the posting is HubSpot, Make, Luma, Pretix, Google Analytics 4; these are low cost tools, consistent with a lean team', type: observed, evidence: 'kc-03'}

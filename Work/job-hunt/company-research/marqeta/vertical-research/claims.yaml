@@ -1,0 +1,74 @@
+checked: '2026-11-19'
+claims:
+- id: mq-c01
+  claim: "The GTM Engineer role is open now and listed on the company hiring board"
+  evidence: observed
+  source: s-01
+  date: '2026-11-19'
+  limitation: "apply form not opened; published 2026-09-09"
+- id: mq-c02
+  claim: "The role is remote inside the United States, National pay tier locations only"
+  evidence: observed
+  source: s-01, s-11
+  limitation: "non-US eligibility not stated"
+- id: mq-c03
+  claim: "National base pay is 108,200 to 135,200 dollars"
+  evidence: observed
+  source: s-11
+- id: mq-c04
+  claim: "Marqeta, Inc. is listed on NASDAQ as MQ and sells card issuing and processing"
+  evidence: observed
+  source: s-03, s-04
+- id: mq-c05
+  claim: "Block was 45 percent of 2025 net revenue, 47 percent of 2024 and 68 percent of 2023"
+  evidence: "observed, annual report"
+  source: s-04
+- id: mq-c06
+  claim: "The Cash App and Square Debit Card terms expire in June 2028 and renew yearly after"
+  evidence: "observed, annual report"
+  source: s-04
+- id: mq-c06-conflict
+  claim: "A trade article describes the renewal as through June 2027 and another report says June 2028; joins mq-c06. The annual report wording is used."
+  evidence: "third party claim, conflicting"
+  source: s-10
+- id: mq-c07
+  claim: "New Cash App card issuance is expected to fall to little or nothing by the end of December 2026"
+  evidence: "third party claim reporting management, not checked against the 8-K or call"
+  source: s-06
+- id: mq-c08
+  claim: "Q3 2026 net revenue rose 8 percent and gross profit 7 percent; full-year net revenue guidance cut to 11 to 12 percent"
+  evidence: "third party summary of an 8-K, not opened"
+  source: s-05, s-06
+- id: mq-c09
+  claim: "938 employees at December 31, 2025"
+  evidence: "observed, annual report"
+  source: s-04
+- id: mq-c10
+  claim: "The annual report names Fiserv, FIS, Galileo, i2c, Visa DPS, Adyen and Stripe as competitors"
+  evidence: "observed, annual report"
+  source: s-04
+- id: mq-c11
+  claim: "The company launched fewer programs than projected in fiscal 2024"
+  evidence: "observed, annual report risk factor"
+  source: s-04
+- id: mq-c12
+  claim: "Management pushes bundled offerings and Fortune 500 enterprises"
+  evidence: "claimed, news summary of interviews and calls"
+  source: s-09
+- id: mq-c13
+  claim: "The blog front page is about stablecoin cards, business credit, embedded finance and events, none about sales or marketing"
+  evidence: "observed, 13 posts, dates not shown"
+  source: s-07
+- id: mq-c14
+  claim: "The posting asks for Clay as the orchestration layer across Apollo, Marketo, Salesforce, Demandbase, Gong and ad platforms"
+  evidence: "observed, company claim of what it wants"
+  source: s-11
+- id: mq-c15
+  claim: "A Director, GTM Operations role and a Senior Director, Sales role are also open"
+  evidence: observed
+  source: s-01
+  limitation: "only the first part of the board was read"
+- id: mq-c16
+  claim: "Sutton Bank settled 64, 70 and 76 percent of volume in 2025, 2024 and 2023"
+  evidence: "observed, annual report"
+  source: s-04

@@ -1,0 +1,7 @@
+checked: '2026-11-15T15:50:04'
+files: retained-posting.json holds prior workspace extraction; source-N files hold retrieval bodies and plain-text
+  extracts.
+limitations: Some retrieved bodies are blocked pages or JavaScript shells. Consult retrieval log; body presence
+  never means successful source read.
+web_receipts: web-read-*.json retain short excerpts, locators and successful web-tool retrieval provenance separately
+  from failed shell snapshots.

@@ -1,0 +1,45 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  what: Ashby public board for Planhat (42 jobs) and the role record
+  url: https://api.ashbyhq.com/posting-api/job-board/planhat?includeCompensation=true
+  read: fully, as structured data; saved in raw/
+  date: 2026-11-19
+- id: s-02
+  what: Planhat home page
+  url: https://planhat.com
+  read: fetch summary only (not raw text)
+  date: 2026-11-19
+- id: s-03
+  what: Search result summaries on funding, headcount and headquarters (Dealroom, Clay dossier, CB Insights, Planhat 2022 press release)
+  read: search excerpts only; no database page opened
+  date: 2026-11-19
+- id: s-04
+  what: Planhat Pi page
+  url: https://www.planhat.com/pi
+  read: fetch summary; says no integrations named and a waitlist button
+  date: 2026-11-19
+- id: s-05
+  what: Trade press on Gartner 2026 and Pi announcement
+  url: https://www.martechcube.com/?p=324496
+  read: fetch summary
+  date: 2026-11-19
+- id: s-06
+  what: Search summaries of Planhat editorial, developer and help center pages (Pi story, MCP server, connect Claude by OAuth, MCP plugins, customer success editorial)
+  url: https://www.planhat.com/developers/ai/mcp-server/
+  read: search excerpts only
+  date: 2026-11-19
+- id: s-07
+  what: Planhat page comparing itself with Gainsight
+  url: https://www.planhat.com/request-a-demo/vs-gainsight
+  read: fetch summary; interested source (vendor)
+  date: 2026-11-19
+- id: s-08
+  what: Search summaries from third party comparisons (AI Agent Index, G2 excerpts, briefglance)
+  read: search excerpts only; interested or low reliability
+  date: 2026-11-19
+not_reached:
+- Ashby application form (script rendered)
+- Planhat blog index (planhat.com/blog returned 404; editorial section found by search but not read in full)
+- Pricing (quote only per excerpts), G2 and Reddit reviews, LinkedIn and X company or founder posts, Hacker News
+- Any primary funding statement after 2022, employee reviews

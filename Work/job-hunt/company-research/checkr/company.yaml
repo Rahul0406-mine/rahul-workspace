@@ -1,0 +1,31 @@
+company: Checkr
+domain: checkr.com
+checked: '2026-11-19'
+vertical: 'Background checks, identity verification and income and employment verification sold through an application programming interface and dashboard (workforce screening, mortgage, tenant, trust, insurance, and since August 2026 government benefits)'
+review_status: first pass, no independent review
+identity_check: 'Verified from the company own site on 2026-11-19. checkr.com homepage says Verify candidates with confidence and lists six use cases. This is the screening company, not any other firm of a similar name. The posting text and the careers page match.'
+facts:
+- id: ck-01
+  fact: 'Sells AI assisted background checks and identity verification: criminal, identity, driving record, employment, education, license, credit, drug testing, continuous monitoring, fraud detection. Use cases: Workforce, Mortgage, Tenant, Trust, Personal, Insurance.'
+  label: claimed, checkr.com homepage read 2026-11-19
+- id: ck-02
+  fact: 'Claims more than 140,000 customer businesses; named customers Lyft, Pennymac, Verkada, Kimpton, Virginia Credit Union (homepage) and Uber, Airbnb, Doordash, Anthropic (posting).'
+  label: claimed
+- id: ck-03
+  fact: 'Workforce pricing is public per report: Basic 29.99, Essential 59.99, Complete 94.99 dollars, plus add-ons and pass-through fees; Enterprise is custom quote with automated adjudication and more than 200 applicant tracking integrations.'
+  label: observed, checkr.com/pricing read 2026-11-19
+- id: ck-04
+  fact: 'Careers page claims 500 million dollars or more revenue, a 5 billion dollar Series E, highly profitable, 100 million or more people checked a year, headquarters San Francisco. Headcount not stated; aggregators range from 900 to 1,500 (unverified).'
+  label: claimed, careers page read 2026-11-19
+- id: ck-05
+  fact: 'Announced the acquisition of Truv on 2026-08-18: income, employment and asset verification through payroll and bank connections, and entry into the Government vertical (state benefit programs such as Medicaid and SNAP). Terms not disclosed; the company article reads as announced, not closed.'
+  label: claimed, checkr.com press article read 2026-11-19; trade press agrees by excerpt
+- id: ck-06
+  fact: 'Forbes Cloud 100 2025 list and Y Combinator 2024 Breakthrough Company are cited in the posting.'
+  label: claimed, posting 2026-11-19
+- id: ck-07
+  fact: 'Careers page values: Grit, Ownership, Transparency, Humility, Connection, AI Native; states If you are an AI skeptic this is not for you. Under 48 hours from final round to offer and 81 percent offer acceptance claimed.'
+  label: claimed
+- id: ck-08
+  fact: 'Funding history is conflicted in aggregators: a 250 million dollar Series E at 4.6 billion in September 2021 is documented; a 500 million dollar October 2025 round appears only on one aggregator and was not confirmed.'
+  label: inferred from conflicting search excerpts

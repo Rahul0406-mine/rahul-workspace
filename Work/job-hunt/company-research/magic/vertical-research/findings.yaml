@@ -1,0 +1,63 @@
+checked: 2026-11-13
+findings:
+  - id: mf-01
+    finding: 'Loyalist is a layer over other vendors'' systems; its integration partners include direct competitors in guest CRM (SevenRooms, now inside DoorDash) and the reservation marketplaces, so data access and bundling are structural risks'
+    claims: [mv-01, mv-07, mv-09]
+    label: inferred
+  - id: mf-02
+    finding: 'Public scale claims for the product contradict each other by an order of magnitude on spend and by 4.5 times on cities; no source dates which is current'
+    claims: [mv-03]
+    label: observed conflict
+  - id: mf-03
+    finding: 'The sales motion is in person and relationship-led with prestige logos; the posting asks the first GTM engineer to measure what each event and conversation produced, which suggests attribution of offline activity is not yet solved'
+    claims: [mv-06, mv-04]
+    label: inferred
+  - id: mf-04
+    finding: 'Category beliefs: a single guest profile drives revenue (evidence is company quotes); agentic means better (the product evidence shows emails, tags and review replies); prestige logos pull independents (no evidence either way)'
+    claims: [mv-01, mv-04]
+    label: inferred
+  - id: mf-05
+    finding: 'Blind spots: no public price, no review-site presence found, no retention or churn data, no evidence of how many venues pay against being counted'
+    claims: [mv-03]
+    label: unknown
+  - id: mf-06
+    label: observed
+    claims:
+    - mv-22
+    - mv-23
+    - mv-24
+    - mv-25
+    finding: 'Partner access is being formalised, not closed: Resy names Loyalist in its 2026 CRM API plan, Toast runs a Partner Ecosystem, and Resy and Toast API access is by approval. Dependence is real but today it is a supported route, with the reservation owner naming Loyalist.'
+  - id: mf-07
+    label: observed
+    claims:
+    - mv-26
+    - mv-27
+    - mv-28
+    finding: Operators and observers fear the platform owner holds the guest data (DoorDash, OpenTable terms requiring a primary system). Loyalist as a neutral layer fits that fear; every voice speaking is a vendor or vendor-linked.
+  - id: mf-08
+    label: observed
+    claims:
+    - mv-16
+    - mv-17
+    - mv-32
+    - mv-29
+    finding: 'What winners know and customers do not say: the product is mostly data cleanup (duplicates, notes, inconsistent tags) and Loyalist staff do it first. Customers talk about marketing returns; the founder talks about a cleanup month. A buyer comparing price pages never sees this cost.'
+  - id: mf-09
+    label: inferred
+    claims:
+    - mv-29
+    - mv-18
+    finding: 'Category belief: more connected systems means a fuller guest. Anonymous walk-ins and bar guests stay unknown (one vendor comment) and Loyalist reads point of sale data mostly read-only; unmeasured is the share of guests that become marketable contacts.'
+  - id: mf-10
+    label: inferred
+    claims:
+    - mv-14
+    - mv-20
+    - mv-30
+    finding: 'Everyone is blind to price: Loyalist publishes none, rivals hide quotes, and all comparison content is by rivals or affiliates. Loyalist answers with about ten search-targeted comparison posts in ten days, so its inbound is being built by content, not only dinners.'
+  - id: mf-11
+    label: unknown
+    claims:
+    - mv-29
+    finding: 'Unbuilt pain candidate: unidentified guest capture and attributing DoorDash or marketplace demand to owned guests. No source shows anyone fixing it; one interested comment names it.'

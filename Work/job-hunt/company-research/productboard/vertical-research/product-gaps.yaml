@@ -1,0 +1,27 @@
+checked: '2026-11-14'
+note: Hypotheses about gaps, not proven failures. Each names its basis.
+gaps:
+- id: pb-g01
+  gap: No independent proof that Spark is adopted. Blog gives no customer numbers; key features are beta.
+  basis: s-05 read
+  label: observed absence on one page, inferred
+- id: pb-g02
+  gap: Reporting is the most repeated reviewer complaint.
+  basis: s-11 excerpts
+  label: claimed, weak
+- id: pb-g03
+  gap: Per maker cost climbs for large teams and credits add overage cost.
+  basis: s-11 excerpts, s-04 pricing
+  label: claimed, weak
+- id: pb-g04
+  gap: Higher Business plan limits (Jira and Azure DevOps capped at 5 each; no audit logs, single sign on or Salesforce link) push growing customers to Enterprise, which is sales led only.
+  basis: s-04 read
+  label: observed
+- id: pb-g05
+  gap: Atlassian can bundle discovery and agents into the tool many customers already pay for.
+  basis: s-13 excerpts
+  label: claimed, inferred impact
+- id: pb-g06
+  gap: Trust after layoffs, both internal (morale) and external (customers who saw a third of staff leave).
+  basis: s-07, s-10
+  label: claimed, weak

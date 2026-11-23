@@ -1,0 +1,15 @@
+checked: '2026-11-19'
+claims:
+- {id: ch-c01, claim: The GTM Engineer role is open, evidence: 'observed, apply page with buttons and no closed notice, form not opened', source: s-01}
+- {id: ch-c02, claim: Role is remote, United States, full time, evidence: observed, source: s-01}
+- {id: ch-c03, claim: No pay figure is listed, evidence: observed, source: s-01}
+- {id: ch-c04, claim: 26 million dollars growth capital from Mainsail, evidence: 'claimed, investor release; the posting wording says private equity backed, Mainsail calls it growth equity', source: 's-03, s-01'}
+- {id: ch-c05, claim: Total raised 34 million dollars, evidence: 'claimed, one third party excerpt', source: s-07}
+- {id: ch-c06, claim: Jon Belmonte is chief executive since 2026-02-09, evidence: 'claimed, company release; older pages still name Gabriel Doty', source: s-04}
+- {id: ch-c07, claim: 1,500 practitioners and 5,000 users, evidence: 'claimed, company', source: s-02}
+- {id: ch-c08, claim: SKED and Spark were acquired, evidence: 'claimed, company; Spark date from third party', source: 's-05, s-07'}
+- {id: ch-c09, claim: ChiroBilling was acquired, evidence: 'claimed on one site line, no second source', source: s-02}
+- {id: ch-c10, claim: Product has AI SOAP note builder and voice agent in beta, evidence: 'claimed, newsletter', source: s-06}
+- {id: ch-c11, claim: Capterra 4.8 from 132 reviews, evidence: 'independent excerpt', source: s-08}
+- {id: ch-c12, claim: India eligibility, evidence: unknown, source: none}
+- {id: ch-c13, claim: Pay inside accepted band, evidence: unknown, source: none}

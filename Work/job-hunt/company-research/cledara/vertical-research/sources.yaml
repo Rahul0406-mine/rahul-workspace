@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+sources:
+- {id: cs-01, what: 'Workable apply page for the role', url: 'https://jobs.workable.com/view/8TtDuv9bRr3WCGWM9PuAG5/hybrid-gtm-engineer-in-london-at-cledara', state: read (page reader summary)}
+- {id: cs-02, what: 'Company careers page', url: 'https://www.cledara.com/careers', state: read; no roles in the visible text, culture statements and careers email}
+- {id: cs-03, what: 'Homepage', url: 'https://www.cledara.com', state: read}
+- {id: cs-04, what: 'Pricing page', url: 'https://www.cledara.com/pricing', state: read}
+- {id: cs-05, what: 'About page', url: 'https://www.cledara.com/about', state: read}
+- {id: cs-06, what: 'Blog index', url: 'https://www.cledara.com/blog', state: 'read, titles only; no dates shown'}
+- {id: cs-07, what: 'Funding search results (Nauta Capital, Tech.eu, SiliconANGLE, FinTech Futures, Business Cloud, CB Insights)', url: 'https://nautacapital.com/news-insights/software-management-startup-cledara-raises-20-million-to-fuel-us-market-expansion', state: 'search excerpts; none opened'}
+- {id: cs-08, what: 'Rival and review search results (G2 comparisons, GetApp, Zluri blog, SpendHound)', url: 'https://www.g2.com/compare/cledara-vs-vendr-vendr', state: 'search excerpts; none opened'}
+- {id: cs-09, what: 'News aggregator page', url: 'https://distillintelligence.com/news/cledara', state: 'search excerpt; unverified'}
+- {id: cs-10, what: 'Feed record for the posting', url: 'Work/job-hunt/job-postings/current-postings.jsonl', state: read}
+- {id: cs-11, what: 'Job listing on gtmjobs.xyz', url: 'https://gtmjobs.xyz/jobs/gtm-engineer-cledara-reci891bm3p79vlfq', state: 'not opened; fields taken from the feed record'}
+not_reached: 'G2 review pages, Reddit, Hacker News, X, LinkedIn, Glassdoor, the live Workable page in a browser, the Cledara Agent and application programming interface blog posts, customer stories, press page, and Companies House filings.'

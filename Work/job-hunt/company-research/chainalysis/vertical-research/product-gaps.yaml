@@ -1,0 +1,57 @@
+checked: 2026-11-13
+gaps:
+  - gap: 'Smart contract and NFT investigation clarity'
+    actor: investigator
+    step: investigate
+    claims: [hv-09]
+    strength: one independent review
+    competing: 'review is undated in the excerpt and Reactor has changed since'
+    verify: 'release notes and Reactor documentation'
+    next_test: 'sample more recent reviews'
+  - gap: 'Chain coverage on long-tail networks'
+    actor: compliance analyst
+    step: monitor
+    claims: [hv-08]
+    strength: rival and comparison claims
+    competing: 'the company ships ''automatic token support'' posts for new chains (Arc, HyperEVM)'
+    verify: 'company coverage page'
+    next_test: 'compare current coverage lists'
+  - gap: 'Customer trust in account security after the incident'
+    actor: all customers
+    step: login and use
+    claims: [hv-01 hv-02 hv-03]
+    strength: reported events with conflicting detail
+    competing: 'company says no investigation data affected'
+    verify: 'read the company notice and later updates'
+    next_test: 'read the incident post in full'
+  - gap: 'Rival edge claimed: TRM FedRAMP High, Crystal on-premise'
+    claims:
+    - hv-07
+    - hv-26
+    competing: Chainalysis lists on-premises and FedRAMP Full Authorization (hs-31)
+    verify: company page excerpt only
+    status: weakened, not confirmed
+  - gap: Long-tail chain coverage
+    claims:
+    - hv-25-conflict
+    verify: Reactor 27+ chains (hv-33), Crystal 330+ (hv-36), Elliptic all tradable (hv-35); units differ
+    status: unresolved, conflict widened
+  - gap: Screening continuity during a vendor outage
+    claims:
+    - hv-17
+    - hv-18
+    - hv-20
+    - hv-24
+    competing: dual vendor customers had a fallback
+    verify: no customer statement (hv-21)
+    status: inferred pain, no customer evidence
+  - gap: Smart contract and NFT clarity
+    claims:
+    - hv-09
+    verify: documentation and release notes unreachable, see page-reads unreachable list
+    status: unverified, not called open
+  - gap: KYT alert and case tooling
+    claims:
+    - hv-34
+    verify: KYT page lists bulk alerts, case management, custom groups
+    status: closed, candidate dropped

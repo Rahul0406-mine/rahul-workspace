@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+note: Discovery route is the buyer's job (a large employer needing an intranet or employee hub) plus vendor roundups and review site lists. Names come from search excerpts of vendor roundups (interested) and Gartner alternatives page snippet. Only the Simpplr page was opened. No stage peer is confirmed.
+competitors:
+- {name: Simpplr, offer: 'Intranet and AI employee experience; quote only pricing', stage: 'Series D 70 million dollars (year disputed 2023 or 2025); trackers claim 1,000 customers per its own page', state: rival page opened, label: closest named rival, interested}
+- {name: Staffbase, offer: 'Employee communications and intranet app', stage: 'Series E 115 million dollars March 2022 at about 1.1 billion valuation (TechCrunch snippet); headcount 494 to 600 by trackers', state: snippet only, label: tracker conflict}
+- {name: Workvivo, offer: 'Employee communication app', stage: 'ownership not confirmed in sources read', state: snippet only, label: named in Gartner alternatives and LumApps own comparison}
+- {name: Microsoft SharePoint and Viva Engage, offer: 'Bundled intranet inside Microsoft 365', stage: incumbent, state: not opened, label: LumApps blog argues to replace SharePoint; bundle is the key substitute}
+- {name: Google Workspace sites, offer: 'Bundled with Workspace', stage: incumbent, state: not opened, label: Happeo targets this base}
+- {name: Happeo, offer: 'Intranet for Google Workspace users', stage: unknown, state: snippet only, label: interested}
+- {name: Haiilo (formerly Sociabble), offer: 'Employee communication', stage: unknown, state: snippet only, label: named in roundups}
+- {name: Unily, offer: 'Enterprise intranet, said to need technical resources', stage: unknown, state: snippet only, label: LumApps claim}
+- {name: Firstup, offer: 'Employee communications', stage: unknown, state: not found in searches, label: from background knowledge, unconfirmed}
+- {name: Oak Engage, offer: 'Frontline communication intranet', stage: unknown, state: snippet only, label: vendor roundup}
+- {name: Blink, offer: 'Frontline app', stage: unknown, state: snippet only, label: Gartner alternatives}
+- {name: Interact Software, offer: 'Intranet', stage: unknown, state: snippet only, label: Gartner alternatives}
+- {name: MangoApps, offer: 'Intranet and collaboration', stage: unknown, state: snippet only, label: Gartner alternatives}
+- {name: Omnia Intranet, offer: 'Intranet on Microsoft 365', stage: unknown, state: snippet only, label: Gartner alternatives}
+- {name: Powell Intranet, offer: 'Intranet', stage: unknown, state: snippet only, label: vendor roundup}
+- {name: Jostle, offer: 'Intranet', stage: unknown, state: snippet only, label: vendor roundup}
+- {name: Akumina and Poppulo and eXo Platform, offer: 'Intranet and communications', stage: unknown, state: snippet only, label: G2 comparison pages}
+- {name: Beekeeper, offer: 'Frontline messaging, now part of LumApps', stage: merged 2025, state: release read, label: not a rival now}
+- {name: Doing nothing or a custom built portal, offer: 'Existing intranet plus email', stage: n/a, state: not evidenced, label: inferred}
+detailed_comparison_set: "Simpplr, Staffbase, Microsoft bundle, doing nothing. Prices, units and customer numbers were not comparable: LumApps publishes no price and Simpplr says only get a quote."

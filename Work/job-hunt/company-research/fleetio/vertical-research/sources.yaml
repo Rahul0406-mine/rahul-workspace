@@ -1,0 +1,111 @@
+checked: '2026-11-13'
+note: 'Queries run 2026-11-13 with tavily (search and extract). read = page or feed opened in full; partial = part of the page returned; excerpt = search excerpt only. NOT reached: Reddit threads (the browser check blocked two; one thread titled Thoughts on Fleetio in a diesel technician community is visible only as a title and a note that a Fleetio employee replied), G2 and Capterra review pages (sign in limits; only the Software Advice reviews, a third party aggregator, were read in part), Hacker News, X, LinkedIn feeds, the application form fields, YouTube content, rival changelogs, the full 2026 benchmark report. Queries: posting and company; funding; pricing and plans; competitors; reviews and complaints; Reddit and Trustpilot; AI Service Advisor and Auto Integrate; content and leadership.'
+sources:
+- id: fs-01
+  url: https://job-boards.greenhouse.io/fleetio/jobs/5282148007
+  what: role posting on the application page (duties collapsed)
+  state: partial
+- id: fs-02
+  url: https://boards-api.greenhouse.io/v1/boards/fleetio/jobs/5282148007
+  what: public jobs feed record with the full posting text and department
+  state: read
+- id: fs-03
+  url: https://boards-api.greenhouse.io/v1/boards/fleetio/jobs
+  what: public jobs feed, 21 open roles
+  state: read
+- id: fs-04
+  url: https://www.fleetio.com
+  what: homepage
+  state: read
+- id: fs-05
+  url: https://www.fleetio.com/pricing
+  what: pricing page
+  state: read
+- id: fs-06
+  url: https://www.fleetio.com/careers
+  what: careers page
+  state: read
+- id: fs-07
+  url: https://www.fleetio.com/ai
+  what: AI Service Advisor page
+  state: read
+- id: fs-08
+  url: https://www.fleetio.com/resources/press/first-half-of-2026
+  what: company release, first half of 2026, 2026-07-21
+  state: read
+- id: fs-09
+  url: https://www.fleetio.com/resources/press/fleetio-raises-series-d-and-acquires-auto-integrate
+  what: Series D and Auto Integrate release
+  state: excerpt
+- id: fs-10
+  url: https://www.fleetio.com/resources/press/fleetio-launches-ai-service-advisor-to-simplify-and-accelerate-fleet-maintenance-approvals
+  what: AI Service Advisor launch release, 2026-03-11
+  state: excerpt
+- id: fs-11
+  url: https://help.fleetio.com/s/article/Configure-Approval-Policies-for-Auto-Integrate
+  what: help article on approval limits and Service Advisor auto approvals
+  state: excerpt
+- id: fs-12
+  url: https://www.softwareadvice.com/fleet-management/fleetio-profile/vs/whip-around
+  what: Software Advice comparison with dated reviews
+  state: excerpt
+- id: fs-13
+  url: https://www.softwareadvice.com/fleet-management/fleetio-profile/reviews
+  what: Software Advice reviews
+  state: excerpt
+- id: fs-14
+  url: https://www.trustpilot.com/review/fleetio.com
+  what: Trustpilot, rated 3.3 of 5, with company replies
+  state: partial
+- id: fs-15
+  url: https://www.techradar.com/reviews/fleetio
+  what: TechRadar review
+  state: excerpt
+- id: fs-16
+  url: https://www.fleetio.com/alternatives
+  what: Fleetio's own comparison page
+  state: excerpt
+- id: fs-17
+  url: https://fleetmaintenancesoftwareguide.com/compare/fleetio-vs-whip-around
+  what: comparison site, Whip Around
+  state: excerpt
+- id: fs-18
+  url: https://www.simplyfleet.app/compare/whip-around-vs-fleetio
+  what: rival comparison with review themes
+  state: excerpt
+- id: fs-19
+  url: https://fleetrabbit.com/blogs/post/fleetrabbit-ai-vs-fleetio-vs-samsara-comparison-2026
+  what: rival comparison with pricing
+  state: excerpt
+- id: fs-20
+  url: https://www.technbrains.com/industries/logistics-software-development/samsara-alternatives
+  what: comparison, Samsara alternatives
+  state: excerpt
+- id: fs-21
+  url: https://rtafleet.com/compare/rta-fleet360-vs-fleetio
+  what: rival's page about Fleetio's claims
+  state: excerpt
+- id: fs-22
+  url: https://www.softwarereviews.com/categories/32/products/1850/alternatives
+  what: Software Reviews alternatives
+  state: excerpt
+- id: fs-23
+  url: https://multiples.vc/private-comps/fleetio
+  what: funding database
+  state: excerpt
+- id: fs-24
+  url: https://www.cbinsights.com/company/fleetio
+  what: funding database
+  state: excerpt
+- id: fs-25
+  url: https://www.linkedin.com/posts/jon-meachin_fleetio-raises-series-d-acquires-auto-integrate-activity-7310313396397043713-iaXZ
+  what: chief executive post on the acquisition
+  state: excerpt
+- id: fs-26
+  url: https://www.reddit.com/r/software/comments/1s6fvkp/fleetioclaude_cowork_custom_integration
+  what: Reddit post by a customer who built a custom Fleetio integration for an AI assistant
+  state: excerpt
+- id: fs-27
+  url: https://www.fleetio.com/resources/press/fleetio-accelerates-growth-and-innovation-in-2023
+  what: 2023 growth release
+  state: excerpt

@@ -1,0 +1,341 @@
+claims:
+- id: fr-01
+  statement: Freed was co-founded in January 2023 by Erez Druk (chief executive) and
+    Andrey Bannikov (chief technology officer), both former Facebook engineers
+  entity: Freed
+  source: s08
+  type: company_claim
+  retrieval: snippet
+  limit: Sacra gives founding year 2022 and a Santa Rosa headquarters, see fr-30
+- id: fr-02
+  statement: Series A of 30 million dollars announced March 5, 2025, led by Sequoia
+    Capital with Scale Venture Partners, Daniel Gross, Gokul Rajaram and Ted Zagat;
+    total funding about 34 million dollars; earlier seed of 4 million dollars in November
+    2023
+  entity: Freed
+  source: s09, s10, s11
+  type: company_claim
+  retrieval: snippet
+  limit: seed figure and date are Sacra only
+- id: fr-03
+  statement: 'Paying clinicians: 17,000 (February 2025), 20,000 (reported by an analyst,
+    date not read), 26,000 or more (posting and homepage, November 2026)'
+  entity: Freed
+  source: s10, s03, s01, s14
+  type: company_claim
+  retrieval: opened
+  limit: company counts, not audited
+- id: fr-04
+  statement: Sacra estimates annual recurring revenue of 33 million dollars in August
+    2026, up 22 percent from 27 million dollars at the end of 2025, when it grew 66
+    percent year on year; earlier estimates 1.2 million (Aug 2023), 13 million (Aug
+    2024), 19 million (March 2025)
+  entity: Freed
+  source: s11, s12, s13
+  type: third_party
+  retrieval: opened
+  limit: estimates by an analyst, no Freed confirmation; Freed said it crossed 1.5
+    million dollars within four months of launch (s08)
+- id: fr-05
+  statement: Entry price was 99 dollars a month for one clinician (CNBC, March 2025);
+    the price page now shows Starter (40 notes a month), Core (unlimited notes) and
+    Premier (adds health record push, coding), plus a custom Groups plan
+  entity: Freed pricing
+  source: s10, s04, s05
+  type: observed
+  retrieval: opened
+  limit: see fr-06 for the number conflict
+- id: fr-06
+  statement: 'Conflict on tier prices: the help centre lists Starter 39, Core 79,
+    Premier 119 dollars a month (Premier 104 a month when paid yearly at 1,248); the
+    pricing page toggle and an aggregator show Starter 59 monthly or 39 yearly, Core
+    79 monthly or 59 yearly, Premier 119 monthly or 104 yearly'
+  entity: Freed pricing
+  source: s04, s05, s20
+  type: observed
+  retrieval: opened
+  limit: joins fr-05; the lowest headline price (39) is a yearly price on the aggregator
+    reading
+- id: fr-07
+  statement: Every account gets a 7-day free trial with no card; the trial covers
+    Premier features; after it ends with no subscription the clinician keeps existing
+    notes but cannot record new visits
+  entity: Freed trial
+  source: s05, s06
+  type: company_claim
+  retrieval: snippet
+  limit: Capterra shows 'Free trial not available', see fr-31
+- id: fr-08
+  statement: Subscriptions bought through the Apple App Store or Google Play show
+    one flat higher monthly price and cannot be changed or cancelled by Freed; Freed
+    asks clinicians to move to direct billing through Stripe; the App Store lists
+    a monthly subscription at 139 dollars
+  entity: Freed billing
+  source: s07, s18
+  type: company_claim
+  retrieval: snippet
+  limit: the 139 figure is the store listing on the read date; tier mapping unknown
+- id: fr-09
+  statement: 'The company board lists five open roles on 2026-11-13: GTM Engineer,
+    Member of Technical Staff, ML Engineer, Group Account Manager, New Business Sales
+    Manager'
+  entity: Freed hiring
+  source: s02
+  type: observed
+  retrieval: opened
+  limit: board snapshot only
+- id: fr-10
+  statement: The New Business Sales Manager would inherit a team of three account
+    executives and scale a high-volume small and medium business sales motion; it
+    asks for experience building sales operations and compensation plans
+  entity: Freed sales
+  source: s27
+  type: observed
+  retrieval: snippet
+  limit: undated page; one third party board copy dated 2026-10-18
+- id: fr-11
+  statement: The Group Account Manager would manage hundreds of accounts of two to
+    five provider practices (onboarding, adoption, renewals, expansion) using customer
+    relationship data, usage insights and tools named HubSpot, Gong, Slack and Google
+    Workspace
+  entity: Freed customer success
+  source: s26
+  type: observed
+  retrieval: snippet
+  limit: tools are listed under nice to have; undated copy
+- id: fr-12
+  statement: 'Headcount: about 50 ''Freedos'' (founder post, March 2025); 141 to 144
+    on company data records (November 2026); one record shows -6 in the last quarter'
+  entity: Freed
+  source: s15, s29, s30
+  type: third_party
+  retrieval: snippet
+  limit: LinkedIn style counts include part-time and unverified records
+- id: fr-13
+  statement: Doximity launched Doximity Scribe free for verified United States physicians,
+    nurse practitioners and physician assistants in July 2025, paid for by its advertising
+    business; notes are pasted into the health record by hand
+  entity: Doximity
+  source: s31, s32
+  type: third_party
+  retrieval: snippet
+  limit: Doximity's own page is behind sign-in (s35)
+- id: fr-14
+  statement: OpenEvidence offers scribe features for free funded by advertising (reported
+    run rate 50 million dollars in 2025) and athenahealth says its built-in ambient
+    scribe carries no extra subscription cost
+  entity: Free rivals
+  source: s31, s32
+  type: third_party
+  retrieval: snippet
+  limit: third party summaries
+- id: fr-15
+  statement: An analyst says the AI scribe is now 'effectively dead as a standalone
+    category having been absorbed as a free, bundled feature into OpenEvidence, Doximity,
+    Epic'
+  entity: Category
+  source: s12
+  type: third_party
+  retrieval: snippet
+  limit: opinion by an analyst who also publishes paid research; one voice
+  review_correction: The attribution to source s12 is unverified; source s14 is the
+    analyst category-opinion route in the source ledger. Do not treat this quotation
+    as checked until the owning passage is confirmed.
+- id: fr-16
+  statement: 'Heidi Health: free plan with unlimited transcription; Sacra estimates
+    50 million dollars in annual recurring revenue in March 2026 and a 900 million
+    dollar valuation after a 100 million dollar Series C'
+  entity: Heidi Health
+  source: s12, s34
+  type: third_party
+  retrieval: snippet
+  limit: estimate
+- id: fr-17
+  statement: 'Twofold Personal plan: 49 dollars a month billed yearly (listed as 69
+    before a discount), unlimited notes, coding, signed business associate agreement
+    on every plan, ''works with any EHR'', 7 days free with no card'
+  entity: Twofold
+  source: s33
+  type: company_claim
+  retrieval: opened
+  limit: the 'any EHR' wording means copy and paste in third party reads
+- id: fr-18
+  statement: 'Ratings: Capterra 4.8 from 12 reviews; App Store 4.8 from 514 ratings;
+    Google Play about 4.0 from 53 to 57 reviews; G2 shown as 5.0 from 13 reviews on
+    an aggregator'
+  entity: Freed reviews
+  source: s17, s18, s19, s20
+  type: third_party
+  retrieval: snippet
+  limit: small samples; G2 not opened; store ratings mix years
+  review_correction: Aggregate ratings and an aggregator’s G2 figure are not direct
+    independent customer testimony.
+- id: fr-19
+  statement: 'Customer complaints in store reviews: April 23, 2026 (Google Play) ''NOT
+    A SINGLE NOTE TODAY WORKED'' after an update; January 27, 2025 ''My templates
+    are gone and my notes are inaccurate''; April 2, 2024 (App Store) notes ''very
+    poorly structured'', ten minutes to edit a note versus five to write it; an undated
+    review that the assessment and plan miss the cause of a problem; ''App keeps pausing
+    randomly'' and a battery drain after an update (year not read)'
+  entity: Freed product
+  source: s18, s19
+  type: independent_customer
+  retrieval: snippet
+  limit: single reviews; frequency unknown
+- id: fr-20
+  statement: 'Customer praise: August 28, 2025 App Store ''best overall. Only downside
+    is cost, especially as newer free versions are becoming available''; Capterra
+    November 12, 2026 ''I can complete my progress notes MUCH faster, allowing me
+    to see 2-3 more clients every week''; Capterra November 11, 2026 4.5 stars ''a
+    crutch and backbone'' with ''medication accuracy gaps'' in the title'
+  entity: Freed product
+  source: s18, s17
+  type: independent_customer
+  retrieval: snippet
+  limit: single reviews
+- id: fr-21
+  statement: A study of 162 clinician Reddit threads (2023 to 2025) quotes 'Freed
+    AI is very simple, but being limited to SOAP feels restrictive' and 'I liked Freed
+    AI, but it is not yet integrated with any EHRs'
+  entity: Freed product
+  source: s21
+  type: third_party
+  retrieval: snippet
+  limit: paraphrased by the authors; the second quote predates the health record push
+  review_correction: The study authors report clinician discussion; the original threads
+    were not read. Historical integration comments predate current push features.
+- id: fr-22
+  statement: Premier includes health record push to supported browser-based record
+    systems; competitors describe Freed as copy and paste into the record outside
+    Premier; Epic native tools and athenaAmbient sit inside the record
+  entity: Freed integration
+  source: s04, s05, s31
+  type: company_claim
+  retrieval: snippet
+  limit: the list of supported record systems was not read
+  review_correction: 'Owning /ehr-push page read November 13: lists ten named record
+    systems plus an unlisted-system route. Offered integration is not proof of adoption
+    or coverage for the customer base.'
+- id: fr-23
+  statement: 'Front Desk (AI receptionist) is in beta: 149 dollars a month per block
+    of 250 calls, 7-day trial, no bill for spam or silent calls, warm transfer, two-way
+    text, more than 90 languages; the launch release date was not confirmed'
+  entity: Freed Front Desk
+  source: s22, s23
+  type: company_claim
+  retrieval: opened
+  limit: one named customer result in fr-24
+- id: fr-24
+  statement: 'Front Desk customer result from Premonition Health: 79 percent of calls
+    handled autonomously, 100 percent patient resolution, 60 percent fewer after-hours
+    calls'
+  entity: Freed Front Desk
+  source: s22
+  type: customer_quote_published_by_company
+  retrieval: opened
+  limit: one clinic; baseline and period not stated
+- id: fr-25
+  statement: 'Vendor customer stories: Camarena Health (40 to 50 providers, 24 clinics)
+    ''saved thousands of hours at 1/3 the cost''; Burlington Pediatrics found revenue
+    with the Coding Assistant in 6 weeks; a brain injury practice ''same-day notes,
+    97% zero edits'''
+  entity: Freed customers
+  source: s24
+  type: customer_quote_published_by_company
+  retrieval: partial
+  limit: headlines only; baselines and costs not read
+- id: fr-26
+  statement: 'Group plan features: organisation-wide business associate agreement,
+    centralised billing, volume discount, single sign-on, coding and return on investment
+    dashboards, dedicated account manager, note sharing, live clinic onboarding; price
+    is ''Custom'' via sales'
+  entity: Freed Groups
+  source: s04
+  type: observed
+  retrieval: opened
+  limit: no price
+- id: fr-27
+  statement: Footer links show a referral programme ('Refer a friend') and a form
+    'Stop paying for Freed yourself' (an employer pays route); the form was not opened
+  entity: Freed growth
+  source: s24, s25
+  type: observed
+  retrieval: opened
+  limit: form contents unknown
+- id: fr-28
+  statement: A founder comment on LinkedIn (undated) says the company built 'our b2b
+    business from zero to thousands of clinics and half of our revenue'; the founder
+    also reposted 'here are 5 immediate roles to join my team. I am looking for world-class
+    GTM talent' and welcomed Valerie Zlotsky (chief marketing officer) to 'a company-defining
+    role'
+  entity: Freed
+  source: s28, s29
+  type: company_claim
+  retrieval: snippet
+  limit: dates not read; the comment text attribution to the founder is from a profile
+    summary
+- id: fr-29
+  statement: 'Investors describe the motion as product-led: ''growing in a product-led
+    motion among small- and medium-sized independent practices'' (Sequoia); ''No EMR
+    integration, no long sales cycle, just individual clinicians paying $99'' (Scale);
+    independent practices are about 47 to 50 percent of United States clinicians'
+  entity: Freed
+  source: s15, s16, s11
+  type: third_party
+  retrieval: snippet
+  limit: investor posts are interested
+- id: fr-30
+  statement: 'Conflict: headquarters San Francisco (company) versus Santa Rosa (Sacra);
+    founding year 2023 (company) versus 2022 (Sacra); clinics served 1,300 plus (homepage)
+    versus 1,700 plus (story page); funding 34 million total versus a Sacra table
+    showing 10.3 million (2024)'
+  entity: Freed facts
+  source: s03, s08, s11
+  type: observed
+  retrieval: opened
+  limit: different dates or definitions may explain some
+- id: fr-31
+  statement: 'Conflict: Capterra shows ''Free trial not available'' while Freed''s
+    pages and help centre say every account gets a 7-day free trial'
+  entity: Freed trial
+  source: s17, s06
+  type: observed
+  retrieval: snippet
+  limit: the listing may be stale
+- id: fr-32
+  statement: 'August 2026 study: 190 answers across five platforms; complete text
+    for 114 answers across three. Freed appears in 81 of 114 texts (71 percent); its
+    domain is cited in 37 of 190 answers. Different denominators measure mentions
+    and citations.'
+  entity: Freed visibility
+  source: s36
+  type: third_party
+  retrieval: opened
+  limit: Owning methods and table read during November 13 review; one dated prompt
+    set, no customer-acquisition result or current market-wide conclusion.
+- id: fr-33
+  statement: 'Rival pages target Freed by name: ''Top Freed AI Alternatives'' (Twofold),
+    ''Freed AI Review 2026'' (DeepCura); Freed publishes its own comparison pages
+    (''Freed vs Suki'', ''12 Best Medical Receptionist Software'' ranking itself first)'
+  entity: Freed marketing
+  source: s37, s38, s24
+  type: observed
+  retrieval: snippet
+  limit: all interested
+- id: fr-34
+  statement: The release notes page lists nine dated AI Scribe entries from May 21
+    to August 19, 2026; entry text was not read and no entry after August 19 appeared
+    on November 13
+  entity: Freed product
+  source: s25
+  type: observed
+  retrieval: opened
+  limit: entries may be collapsed or the page stale
+- id: fr-35
+  statement: 'Compliance: HIPAA (United States health privacy law), SOC 2 Type II,
+    recordings not stored (company); Capterra copy says SOC2 Type 1 and 2 and HITECH'
+  entity: Freed
+  source: s03, s17
+  type: company_claim
+  retrieval: opened
+  limit: certificates not inspected

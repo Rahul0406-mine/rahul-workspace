@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+sources:
+- {id: ks-01, url: 'https://kubermatic.bamboohr.com/careers/43', what: 'apply page, fetched by hand', state: 'read: expired, no job text'}
+- {id: ks-02, url: 'https://kubermatic.bamboohr.com/careers/list', what: 'job list feed', state: 'read: zero jobs'}
+- {id: ks-03, url: 'https://www.kubermatic.com/company/careers/', what: 'company careers page', state: 'read: culture text, no role'}
+- {id: ks-04, url: 'https://talents.studysmarter.de/companies/kubermatic-gmbh/gtm-engineer-hubspot-automation-ai-w-m-d-47656586/', what: 'third party mirror of the posting', state: 'read through summarising fetch, not verbatim'}
+- {id: ks-05, url: 'https://www.kubermatic.com/company/about-us/', what: 'about page', state: 'read through summarising fetch'}
+- {id: ks-06, url: 'https://www.kubermatic.com/blog/kubermatic-raises-6m-in-seed-funding-to-accelerate-growth-automation/', what: 'seed announcement', state: 'read; page shows a 2026 date but describes the 2021 round'}
+- {id: ks-07, url: 'https://www.kubermatic.com/solutions/automate-with-ai/', what: 'Kubermatic AI page', state: 'read through summarising fetch'}
+- {id: ks-08, url: 'https://builtincharlotte.com/job/marketing-manager-partner-customer-focus-remote-40h-week-w-m-d/6377085', what: 'earlier marketing manager posting, removed 2025-08-22', state: 'read'}
+- {id: ks-09, url: 'search: Kubermatic funding seed', what: 'press and directory results (Hamburg Business, newswire, ZoomInfo, startup city)', state: 'search excerpts'}
+- {id: ks-10, url: 'search: competitors', what: 'G2, Gartner Peer Insights, CB Insights, Rackspace and Mirantis roundups', state: 'search excerpts'}
+- {id: ks-11, url: 'search: KubeCon Europe 2026', what: 'Kubermatic recap, Swisscom, BWI report (esut.de, September 2026), AI conformance', state: 'search excerpts'}
+not_reached:
+- 'Verbatim posting text and posting date'
+- 'GitHub star counts and release cadence for Kubermatic Kubernetes Platform and KubeOne'
+- 'Kubermatic blog and LinkedIn cadence, event calendar (Luma, Pretix pages)'
+- 'Customer case studies read in full; Gartner document; any 2026 funding round'
+- 'Employee reviews on Glassdoor (page claims 4.8 and 98 percent recommend; not opened)'

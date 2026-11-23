@@ -1,0 +1,21 @@
+purpose: "Try to break the top findings. Written by the same researcher, so it is a self-test, not an independent review."
+tests:
+  - finding: lf-01
+    attack: "The role is outbound to prospects, nothing says investor relations. Fund raising from institutions is usually handled by a capital formation team and by personal relationships, and public solicitation of fund investors is restricted."
+    result: "Partly holds. Downgrade confidence. The posting names sales and marketing but not whom they sell to. Mark as inferred, and ask in an interview who the target accounts are."
+  - finding: lf-02
+    attack: "Origination already runs on in-house scanning and a long-standing sales approach; maybe outbound is not the bottleneck."
+    result: "Holds weakly. The existence of the hire signals a need, but whether the need is origination, investors or contractors is unknown. Keep rank 2 but not as fact."
+  - finding: lf-03
+    attack: "Entity matching is a generic data problem; every Clay role has it."
+    result: "Holds but is generic. Legal and government names (party names, law firm names, contractor identifiers) are harder than standard company data, which supports keeping it."
+  - finding: "role is open"
+    attack: "The careers page lists no roles and its Apply buttons go to a contact form; aggregators may be stale (one dated 23 September)."
+    result: "Open status downgraded to probably open. The Greenhouse address redirect supports it, the direct page does not. Recheck before applying."
+  - finding: "company identity"
+    attack: "Name collision with other Legalist companies."
+    result: "Holds. Own site text matches the posting intro; vertical confirmed as legal finance."
+  - finding: "size"
+    attack: "Headcount 40 comes from a search summary, not an opened article."
+    result: "Keep as claimed, flagged."
+overall: "Findings survive as inferences with lower confidence on lf-01. No finding is presented as observed fact about the company internal state."

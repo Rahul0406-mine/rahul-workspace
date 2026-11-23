@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+vertical_note: 'Agentic artificial intelligence platform sold to companies to run whole business functions. Buyer is likely an operations or revenue leader at an AI-forward company; the first customers are AI companies (Cognition, Modal) and one finance software firm. The company is also its own first customer: the GTM Engineer builds the Engine that sells Engines (inferred from the posting).'
+findings:
+- {id: hn-f1, finding: 'The role is a build-your-own-pipeline job at a company whose product competes with the tools in the role stack. The hire both runs GTM and feeds the product.', evidence: hv-01 hv-06, label: observed posting, inferred meaning}
+- {id: hn-f2, finding: 'Visa sponsorship is stated in the posting but its terms are unknown; the work trial and in person six day week make international candidacy hard to judge.', evidence: hv-02, label: observed, terms unknown}
+- {id: hn-f3, finding: 'Funding is solid at the headline (60 million dollars, two top firms) but lead investor and valuation are not confirmed by a primary source.', evidence: hv-03 hv-04, label: observed headline, claimed detail}
+- {id: hn-f4, finding: 'Public proof of customer results does not exist yet: testimonials without metrics, no pricing, no reviews, product launched 2026-10-08.', evidence: hv-08 hv-10, label: observed}
+- {id: hn-f5, finding: 'Fast pace: all roles in San Francisco, unknown headcount, brand new; stability and runway beyond the seed are unknown.', evidence: hv-09, label: inferred}

@@ -1,0 +1,29 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the client. Difficulty and Rahul experience never lower a rank or build (decision 237). All are conditional, from role text, not proven failures.
+problems:
+- rank: 1
+  problem: 'Supply side sourcing: the marketplace needs many data providers listed against specific lab demand, with a lean commercial team and no stated sourcing system, so growth is capped by manual research.'
+  size: 5
+  impact: 5
+  label: claimed (posting) and inferred
+  build: 'A provider sourcing and enrichment pipeline on public data: define a demand request, find candidate organisations, enrich with contact, size and data type, score fit, route to a sales sheet. Hypothetical
+    demonstration on public data, labelled as not using client data.'
+- rank: 2
+  problem: No single source of truth joining CRM, marketplace and product data for pipeline, listings and revenue, so forecasting and routing run on partial views.
+  size: 4
+  impact: 5
+  label: claimed and inferred
+  build: A small SQL model joining a mock CRM, listings and revenue tables with a pipeline and forecast view and a data quality check. Synthetic data, labelled hypothetical.
+- rank: 3
+  problem: Listing quality checks may be manual, risking low quality or rights unclear listings that damage buyer trust.
+  size: 4
+  impact: 4
+  label: inferred
+  build: 'A listing quality scorer: completeness, provenance fields and privacy flags checked by rules plus a language model review, producing a pass, fix or reject queue.'
+- rank: 4
+  problem: Anonymous recruiter-led hiring hides the employer, so strong candidates may skip the role.
+  size: 3
+  impact: 3
+  label: observed
+  build: No build justified; a fact to weigh in the application decision.
+no_build_justified_if: The client name and its real GTM stack cannot be established; builds above stay hypothetical.

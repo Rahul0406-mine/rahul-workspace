@@ -1,0 +1,37 @@
+checked: '2026-11-14'
+note: Ranking by size and impact only (decision 237). All findings are first pass, no independent review.
+findings:
+- id: nr-f01
+  finding: The posted role looks closed since 2026-11-04. Rahul should not prepare an application for this requisition; the value is the team pattern (a manager role and an individual contributor role under Revenue Velocity) that may reopen.
+  label: inferred
+  basis: nr-c02, nr-c03
+- id: nr-f02
+  finding: New Relic is trying to be the AI native observability vendor (agents that act on incidents) while a faster rival grows 35 percent and New Relic sells on price comparison.
+  label: inferred
+  basis: nr-c11, nr-c12, nr-c13
+  size: 5
+  impact: 5
+- id: nr-f03
+  finding: A private equity owned company with about 3,000 people runs go-to-market on a stack of Salesforce, HubSpot, Salesloft, Marketo, Clay and Boomi. Joining these tools into one automated flow is the stated job, so tool sprawl and CRM data quality are likely big internal problems.
+  label: inferred
+  basis: nr-c15, posting tools list
+  size: 4
+  impact: 4
+- id: nr-f04
+  finding: The team asks for a Junior level engineer with 2 or more years, while a manager layer exists above. The entry route is therefore realistic in pay terms (95K to 119K) but needs revenue operations experience Rahul lacks.
+  label: inferred
+  basis: nr-c05, nr-c16
+  size: 3
+  impact: 3
+- id: nr-f05
+  finding: Sponsorship is not offered and remote eligibility from India is unknown, so even a reopened role may be closed to Rahul for work authorization.
+  label: inferred
+  basis: nr-c06
+  size: 4
+  impact: 4
+- id: nr-f06
+  finding: The company blog actively publishes comparison content against Datadog and a post on forward deployed engineers; GTM content is competitive and technical rather than founder led.
+  label: observed titles
+  basis: nr-c12
+  size: 2
+  impact: 3

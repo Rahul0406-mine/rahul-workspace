@@ -1,0 +1,34 @@
+checked: "2026-11-19"
+ranking_rule: "Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures."
+problems:
+- rank: 1
+  problem: "A large sales team is being hired at once (account executives, enterprise sales, sales development, strategic accounts) after a 75 million raise, with GTM tooling that a single first builder must take over, extend and own, so seller productivity depends on one system being right."
+  size: 5
+  impact: 5
+  label: "claimed (posting) and observed (board)"
+  build: "An account research and routing system for industrial targets: map factories and warehouse networks from public data, score by pick volume proxies and pallet intensity, route to a seller, draft call prep. Demonstration on public data, labelled hypothetical."
+- rank: 2
+  problem: "Sellers cannot yet show customers real outcomes from robot performance data; proof that justifies the claimed 10 to 50 percent cost per pick saving is not public."
+  size: 5
+  impact: 4
+  label: "claimed (posting) and observed (no case numbers)"
+  build: "A deployment data to seller proof pack design: from a synthetic fleet log produce a per-site cost per pick report and a one page customer summary. Hypothetical, not Tutor data."
+- rank: 3
+  problem: "Heavily funded competitors (Dexterity, Pickle, Mujin) sell to the same buyers; without market and penetration mapping, expansion targets are guesses."
+  size: 4
+  impact: 4
+  label: inferred
+  build: "A market penetration map: public facility lists by region and industry with a coverage score and a next-targets list, with sources shown."
+- rank: 4
+  problem: "Buyer facing content is thin and irregular; rivals and trade press frame the category."
+  size: 3
+  impact: 3
+  label: "observed (blog index)"
+  build: "A buyer content calendar and a palletizing cost calculator prototype from public labor cost data."
+- rank: 5
+  problem: "The hourly and per pick pricing is hard to compare with capital purchase quotes, which may slow deals."
+  size: 3
+  impact: 3
+  label: inferred
+  build: "A quote comparison tool: hourly versus purchase over three years with assumptions visible."
+evidence_decision: "Builds are conditional proposals; none is claimed to match what Tutor already has. The posting says tools already exist and are to be extended, so the first step in any real engagement is learning those."

@@ -1,0 +1,78 @@
+checked: 2026-11-13
+sample_note: Only the blog index (about nine titles), the homepage, pricing, Front
+  Desk page, release notes dates, and search excerpts of founder and company LinkedIn
+  were read. No post was watched or read from X, YouTube or LinkedIn feeds. Grades
+  apply only to this sample.
+channels:
+- channel: Company blog and user stories
+  owner: company
+  page: https://www.getfreed.ai/blog
+  retrieved: opened
+  sample: 9 titles
+  grade: title specificity only; substance not assessed
+  reason: titles carry a number or a named practice (97% zero edits, 3x cost, 60%
+    fewer after-hours calls, coding revenue found in 6 weeks), aimed at specialty
+    and group buyers; claims are vendor-published and baselines unread
+  confidence: low to medium
+- channel: Comparison and resource pages
+  owner: company
+  page: https://www.getfreed.ai/resources/freed-vs-suki and best-medical-receptionist-software
+  retrieved: snippet
+  sample: 2
+  grade: mixed
+  reason: written to win search comparisons; the receptionist list ranks Freed first;
+    interested
+  confidence: low
+- channel: Release notes
+  owner: company
+  page: https://www.getfreed.ai/release-notes/ai-scribe
+  retrieved: opened
+  sample: 9 dated entries May 21 to Aug 19, 2026
+  grade: not assessed for substance
+  reason: dates only; nothing after August 19 appeared
+  confidence: low
+- channel: Founder LinkedIn and blog
+  owner: founder (Erez Druk)
+  page: https://linkedin.com/in/drukerez
+  retrieved: snippet
+  sample: 6 recent activity lines
+  grade: not assessed
+  reason: summary only; 7,214 followers; posts are hiring calls, a launch share and
+    personal essays; dates not read
+  confidence: low
+- channel: Company LinkedIn
+  owner: company
+  page: https://www.linkedin.com/company/freed-ai
+  retrieved: snippet
+  sample: summary
+  grade: not assessed
+  reason: 8,775 followers and a testimonial-led description only
+  confidence: low
+- channel: Press releases
+  owner: company via Business Wire
+  page: https://www.getfreed.ai/press
+  retrieved: snippet
+  sample: 2
+  grade: not assessed beyond excerpts
+  reason: numbers, named backers and prices stated; funding release originally distributed
+    March 17, 2025 though the blog post is dated March 5
+  confidence: medium
+- channel: Third party search and answer-engine presence
+  owner: others
+  page: https://naumanriaz.com/research/ambient-scribe-ai-visibility/
+  retrieved: owning methods and table opened during review
+  sample: 81 mentions in 114 complete answer texts; domain cited in 37 of 190 answers
+    across five platforms
+  grade: dated sampled visibility only; commercial effectiveness unknown
+  reason: Different denominators describe mentions and citations, not an unresolved
+    source conflict. One dated prompt set does not measure paying acquisition.
+  confidence: low
+- channel: Referral and employer-pay forms
+  owner: company
+  page: footer links
+  retrieved: link only
+  grade: not assessed
+  reason: forms not opened
+not_established: traffic, lead volume, attribution, which channel drives paying clinicians
+review_correction: The owning visibility study reconciles mention and citation denominators.
+  Grades remain limited to the inspected sample; commercial effectiveness is unknown.

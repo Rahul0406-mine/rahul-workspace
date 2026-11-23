@@ -1,0 +1,81 @@
+checked: '2026-11-14'
+ranking_rule: "Ranked only by size plus impact (decision 237). Difficulty and Rahul's experience never lower a rank. All are conditional mechanisms, not proven failures. Evidence label is separate."
+problems:
+- id: rw-p1
+  rank: 1
+  problem: "Customers of acquired product lines (Visual Dispatch, CRO Software, Rapid Fleet, Rapid Payments) may not appear in one account view, so cross sell and product attach may be found by hand."
+  size: 4
+  size_reason: "Four or more product lines across the customer base of 700 plus (claimed)."
+  impact: 5
+  impact_reason: "Expansion inside a roll up is the main way to grow revenue per customer; the posting names it explicitly."
+  label: inferred from posting and acquisition news
+  disproved_by: "A shared account identifier and an existing attach report."
+- id: rw-p2
+  rank: 2
+  problem: "Common enrichment tools may cover small trade operators (hydrovac, septic, crane, pumping) poorly, which would limit outbound account lists and scoring."
+  size: 4
+  size_reason: "Outbound and scoring touch every new logo."
+  impact: 4
+  impact_reason: "Coverage decides whether outbound can run; unknown fill rate."
+  label: unknown, testable with a free sample
+  disproved_by: "A sample match rate high enough on a known customer list."
+- id: rw-p3
+  rank: 3
+  problem: "One hire is asked to cover outbound, scoring, routing, attribution, warehouse, customer relationship management integrations and AI agents, which may leave parts unowned or stretch delivery."
+  size: 3
+  impact: 4
+  size_reason: "One team's stack."
+  impact_reason: "Delay in the first systems delays pipeline work."
+  label: inferred from posting
+  disproved_by: "A larger revenue operations team already in place."
+- id: rw-p4
+  rank: 4
+  problem: "Rapid Payments adoption among existing customers may not be tracked as a signal that routes to sales and customer success."
+  size: 3
+  impact: 4
+  size_reason: "One product line launched January 2026."
+  impact_reason: "Payments is a revenue line tied to transaction volume."
+  label: inferred from posting text
+  disproved_by: "An existing adoption report."
+- id: rw-p5
+  rank: 5
+  problem: "Public customer proof may be thin (zero reviews on review sites per extract), which may slow trust in evaluations."
+  size: 3
+  impact: 3
+  size_reason: "Evaluation stage."
+  impact_reason: "Measurable for buyers who search."
+  label: claimed by a search extract, unopened
+  disproved_by: "Opened review pages with reviews, or evidence buyers rely on references."
+- id: rw-p6
+  rank: 6
+  problem: "Content volume may be low relative to the number of verticals served."
+  size: 2
+  impact: 3
+  size_reason: "Marketing channel only."
+  impact_reason: "Search position unknown."
+  label: unknown, sample of one
+  disproved_by: "Reading the resource library and webinars."
+- id: rw-p7
+  rank: 7
+  problem: "No public pricing may reduce early comparison for buyers."
+  size: 3
+  impact: 2
+  size_reason: "Evaluation stage."
+  impact_reason: "Normal for the category."
+  label: observed absence of price
+  disproved_by: "Evidence that custom quote buyers convert better."
+builds:
+- for: rw-p1
+  what: "Account and product signal join. Match customers across product systems into one account, compute attach and cross sell signals, route them to owners with approval, report in the customer relationship management system. Write a design, then a small working version on a synthetic account list."
+  current_workflow: unknown
+  access_levels: "Real company data needed to prove need. Public proxy: company customer list on home page and news. Synthetic: labelled events prove only that rules run."
+  what_is_hard: "Identity resolution across separately acquired systems and measuring lift."
+  tests: "Commercial needs company data; policy compares against a simple rule; technical replays events."
+  stop_condition: "Company already has a joined view."
+  learning_needed: "Salesforce or HubSpot objects, identity matching, reverse extract transform load."
+- for: rw-p2
+  what: "Coverage test of enrichment tools on a public sample of pumping, hydrovac and crane operators, reporting match rates and fields; free tier only."
+  access_levels: "Public proxy only."
+  stop_condition: "Free tiers too limited to measure."
+  learning_needed: "Clay and Apollo free tier mechanics."
+selection_note: "First proposal is rank 1; rank 2 is the cheapest to test now."

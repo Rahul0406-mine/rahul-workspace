@@ -1,0 +1,21 @@
+checked: '2026-11-19'
+note: "Gaps are hypotheses from public pages. No reviews, customer interviews or product use were reached, so each is unproven."
+gaps:
+- id: rm-g01
+  gap: "No public pricing, no self serve trial, a book-a-demo path only. Fine for enterprise, but nothing is public to compare against Ketryx."
+  label: observed
+- id: rm-g02
+  gap: "Only one customer case study is visible in the navigation and its page was not read; other customer names are logos or posting text, unlabelled."
+  label: observed
+- id: rm-g03
+  gap: "Founders, team size and funding are not on the About page, so a buyer's quick check of the company finds little."
+  label: observed
+- id: rm-g04
+  gap: "The efficiency claims (70, 93, 74 percent) lack method or sample on the pages read."
+  label: "observed, from summary"
+- id: rm-g05
+  gap: "A services heavy delivery model (embedded domain team, deployment strategists) may limit how far revenue can scale per person."
+  label: inferred
+- id: rm-g06
+  gap: "No review site or independent user feedback was found for the product."
+  label: "observed absence, search limited"

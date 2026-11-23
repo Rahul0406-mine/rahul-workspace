@@ -1,0 +1,60 @@
+checked: '2026-11-14'
+note: All entries are search excerpts or interested sources (rival or comparison vendors). No rival page was read in full. Prices are unverified. Two groups, because the company competes for broker spend with listing rivals and for analyst spend with data rivals. The role also competes with go-to-market automation alternatives (last group).
+competitors:
+- name: LoopNet (CoStar Group)
+  offer: Largest commercial listing marketplace, paid tiers quote based; 500,000 listings per a 2023 rival guide
+  position: Market leader and litigation opponent; one review says Crexi full package costs more than LoopNet
+  source: s-19, s-23, s-29
+- name: CoStar (data)
+  offer: Institutional commercial real estate data; quote only; buyer reported average about 15,130 dollars a year (blog)
+  position: Incumbent data, owner of Ten-X and LoopNet
+  source: s-27
+- name: Ten-X (CoStar Group)
+  offer: Commercial online auctions; claims 96 percent of properties go list to close within 90 days
+  position: Direct rival to Crexi Auction; the chief executive came from this business
+  source: s-28
+- name: Commercial Exchange (Moody's, formerly Catylist)
+  offer: Free listing search; posting from 99 dollars a month
+  position: Regional exchange, Moody's data
+  source: s-29
+- name: CommercialEdge (Yardi)
+  offer: Listing syndication plus market data and free market reports
+  position: Yardi network reach
+  source: s-28
+- name: Reonomy (Moody's)
+  offer: Ownership data and off-market prospecting; 400 to 500 dollars a month (blog)
+  position: Direct rival to Crexi Intelligence ownership and prospecting
+  source: s-27
+- name: CompStak
+  offer: Closed-deal effective rent comparables; about 499 dollars a year tenant tier
+  position: Data niche
+  source: s-28
+- name: Buildout
+  offer: Listing marketing plus broker customer relationship management; seat pricing by quote
+  position: Marketing and workflow rival to Crexi PRO
+  source: s-27, s-28
+- name: RealNex
+  offer: All-in-one broker suite from about 129 dollars a month annual
+  position: Budget rival
+  source: s-27
+- name: Brevitas
+  offer: Cross-border listing marketplace, free to post
+  position: Small rival
+  source: s-29
+- name: Biproxi
+  offer: Free listing platform moving into capital and auctions
+  position: Small rival
+  source: s-29
+- name: MotionCRE
+  offer: Buy-side deal management, 249 to 699 dollars a month
+  position: Adjacent; vendor publishes the Crexi alternatives page
+  source: s-27
+- name: Hutfin and CrowdStreet
+  offer: Investor platforms for property investing
+  position: Adjacent
+  source: s-28
+go_to_market_automation_alternatives:
+- name: Buy a go-to-market automation tool (Clay, Qualified, Outreach AI, Salesforce Agentforce, HubSpot Breeze)
+  note: The posting itself asks for build versus buy evaluation and use of native artificial intelligence features of licensed tools; the hire must prove a custom build beats configuration.
+- name: Agency or revenue operations contractors
+  note: Common for outbound enrichment; not evidenced at Crexi.

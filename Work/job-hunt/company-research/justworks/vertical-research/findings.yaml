@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+review_status: first pass, no independent review
+findings:
+- id: jw-f01
+  finding: The role is a real, newly created entry level position inside a funded, deliberate GTM engineering buildout. The same department opened a campaign operations manager, a funnel and lifecycle manager, a senior growth automation and AI manager (who is asked to govern AI agents), a GTM technology administrator and a planning director in the same window.
+  evidence: observed
+  source: s-02, s-05, s-06
+- id: jw-f02
+  finding: The company is a mature, large, price-competitive human resources and payroll business, not a startup. Per customer revenue is mostly insurance pass through (about 90 percent in 2021), so the software and attach rate story matters to growth.
+  evidence: claimed, third party
+  source: s-03
+- id: jw-f03
+  finding: Justworks sells through four motions (self-service, hybrid, partner, managed sales) per the marketing operations posting, and is adding payroll growth, pricing and monetization roles, so a connected routing and lifecycle system across motions is a stated need.
+  evidence: observed (posting), inferred (need)
+  source: s-06
+- id: jw-f04
+  finding: The posting asks for 2 to 3 years of Salesforce and marketing operations experience and builds on Salesforce, Customer.io and Snowflake. Proof of work for this stack needs either a Salesforce developer sandbox or a clearly labelled synthetic demonstration.
+  evidence: observed
+  source: s-01
+- id: jw-f05
+  finding: Justworks already ships its own AI surface (MCP for administrators, 2026) and hires its internal AI enablement team, so a demo built on the same protocol speaks to the company's own direction.
+  evidence: claimed, search summary
+  source: s-07
+- id: jw-f06
+  finding: Hybrid New York with unstated work authorization is the main eligibility unknown. It is a tag, not a rejection.
+  evidence: observed (hybrid), unknown (authorization)
+  source: s-01
+- id: jw-f07
+  finding: Justworks.com could not be read at all, so company self-description, pricing, newsroom and chief executive were not verified from the company.
+  evidence: observed
+  source: s-12

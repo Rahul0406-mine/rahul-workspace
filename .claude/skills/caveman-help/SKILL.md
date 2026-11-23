@@ -39,7 +39,7 @@ Say "stop caveman" or "normal mode". Resume anytime with `/caveman`.
 
 ## Auto-start
 
-`.claude/hooks/caveman-activate.ps1` runs on every session start (wired in `.claude/settings.json`) and loads `.claude/skills/caveman/SKILL.md` at level full. To turn auto-start off, remove the `SessionStart` entry from `.claude/settings.json`.
+`.claude/hooks/caveman-activate.py` runs on every session start (wired in `.claude/settings.json`) and loads `.claude/skills/caveman/SKILL.md` at level full. To turn auto-start off, remove the `SessionStart` entry from `.claude/settings.json`.
 
 ## More
 

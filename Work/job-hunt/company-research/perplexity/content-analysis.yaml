@@ -1,0 +1,16 @@
+checked: '2026-11-19'
+limit: Only the company blog front page was read (ten posts). LinkedIn, X, YouTube, the chief executive's posts and developer conference material were not reached.
+blog:
+  source: https://www.perplexity.ai/hub/blog
+  window: 2026-11-16 to 2026-11-18 (three days, ten posts)
+  rate: about three posts a day (a launch period)
+  mix: product launches (Teammates voice mode, Context interface, Orchestrator, Monitor interface, Multiagent for Computer, self-improving skills), two guides (context rot in agents; retrieval-augmented generation), one research post
+  customers: no customer story in the ten posts
+  label: observed
+patterns:
+- Developer and agent infrastructure launches dominate, aimed at builders more than at enterprise buyers.
+- Educational guides on agents and retrieval support search capture.
+- No enterprise case study in the window read, which leaves sellers needing proof from elsewhere. Inferred.
+gaps_for_a_gtm_engineer:
+- No evidence read of how product launches turn into lead capture, signals or sales plays. A launch-to-lead signal feed (who from which company tried a new interface) is a possible build.
+- Founder and company social content was not reached, so nothing is claimed about outbound messaging.

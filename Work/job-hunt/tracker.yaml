@@ -1,0 +1,2289 @@
+applications:
+- id: freed
+  company: Freed
+  role_title: GTM Engineer
+  link: https://jobs.ashbyhq.com/freed/98bebab7-e2a7-4fe1-ba34-191c04164793
+  status: needs clarification
+  qualified_date: 2026-11-11
+  drafted_date: none
+  sent_date: none
+  next_action: Retained; eligibility clarification deferred while Secfix demonstration
+    is active
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/freed/opportunity.yaml
+    research: Work/job-hunt/master_docs/freed.md
+    playbook: none
+    draft: none
+  notes: Hybrid San Francisco is confirmed. India employment and remote exception
+    unknown. No location-only rejection.
+- id: secfix
+  company: Secfix
+  role_title: GTM Engineer (Fresh grad, India)
+  link: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+  status: researched
+  qualified_date: 2026-11-11
+  drafted_date: none
+  sent_date: none
+  next_action: Review company problem and local demonstration; write post from actual
+    inspected work. Applications deferred.
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/secfix/opportunity.yaml
+    research: Work/job-hunt/company-research/secfix/research.md
+    playbook: Work/job-hunt/company-research/secfix/playbook-v3.md
+    draft: none
+  notes: Selected company case, not applicant readiness pass. Rahul confirms no employment
+    or internship experience and basic, mostly AI-assisted coding.
+  approval_status: pending
+- id: runware
+  company: Runware
+  role_title: GTM Engineer
+  link: https://apply.workable.com/j/EA6FC77511
+  status: researched
+  qualified_date: 2026-11-11
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads research.md sections 9 to 11 and the run log; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/runware/opportunity.yaml
+    research: Work/job-hunt/company-research/runware/research.md
+    playbook: none
+    draft: none
+  notes: Needs clarification. Pay and India eligibility unknown. Posting requires
+    proven commercial results and asks yes or no questions Rahul cannot answer yes
+    to today. Research only, nothing built or sent.
+  approval_status: pending
+- id: mudita-studios
+  company: Mudita Studios
+  role_title: AI GTM Engineer
+  link: https://www.linkedin.com/jobs/view/4484757540
+  status: researched
+  qualified_date: 2026-11-11
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads research.md sections 9 to 11 and the run log; applications
+    deferred (decisions 221 and 226).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/mudita-studios/opportunity.yaml
+    research: Work/job-hunt/company-research/mudita-studios/research.md
+    playbook: none
+    draft: none
+  notes: Needs clarification. No employer board (LinkedIn copy only, body partly blank),
+    location conflict (New York or remote), pay not stated, studio chief executive
+    left April 2026. Research only, nothing built or sent.
+  approval_status: pending
+- id: nango
+  company: Nango
+  role_title: GTM Engineer (Founding)
+  link: https://jobs.ashbyhq.com/Nango/b75bf05a-6f97-4ddf-ac91-d036163110d4
+  status: researched
+  qualified_date: 2026-11-13
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/nango.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/nango/opportunity.yaml
+    research: Work/job-hunt/master_docs/nango.md
+    playbook: none
+    draft: none
+  notes: First pass research case. In person San Francisco, sponsorship unknown. Full-stack
+    TypeScript bar is a gap for Rahul.
+  approval_status: pending
+- id: captivateiq
+  company: CaptivateIQ
+  role_title: GTM Engineer
+  link: https://jobs.lever.co/captivateiq/7eeba044-5350-427e-bfc4-af60d5679645
+  status: researched
+  qualified_date: 2026-11-13
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/captivateiq.md; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/captivateiq/opportunity.yaml
+    research: Work/job-hunt/master_docs/captivateiq.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Remote United States or Poland per stored record;
+    asks for proof of work; domain experience is a gap.
+  approval_status: pending
+- id: chainalysis
+  company: Chainalysis
+  role_title: Growth Go-to-Market Engineer
+  link: https://jobs.ashbyhq.com/chainalysis-careers/5f4fdc58-82be-4e28-95ec-b3b04211cf01
+  status: researched
+  qualified_date: 2026-11-13
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/chainalysis.md; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/chainalysis/opportunity.yaml
+    research: Work/job-hunt/master_docs/chainalysis.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Remote United States only; security incident disclosed
+    2026-10-30; outbound and marketing experience asked, a gap.
+  approval_status: pending
+- id: magic
+  company: Magic (Loyalist)
+  role_title: Founding GTM Engineer
+  link: https://jobs.ashbyhq.com/magic/539fb88b-61d2-408f-a021-00bfe0109f07
+  status: researched
+  qualified_date: 2026-11-13
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/magic.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/magic/opportunity.yaml
+    research: Work/job-hunt/master_docs/magic.md
+    playbook: none
+    draft: none
+  notes: First pass research case. In person New York, 150K to 190K, three years and
+    distributed systems asked, a large gap. Stored Y Combinator link was wrong.
+  approval_status: pending
+- id: blackwall
+  company: Blackwall
+  role_title: GTM Engineer
+  link: https://careers.blackwall.com/jobs/8688067-gtm-engineer
+  status: researched
+  qualified_date: 2026-11-13
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/blackwall.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/blackwall/opportunity.yaml
+    research: Work/job-hunt/master_docs/blackwall.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Board says Remote - Europe (India eligibility unknown,
+    probably not without an exception); asks experienced production AI, data science,
+    HubSpot; pay not stated.
+  approval_status: pending
+- id: fleetio
+  company: Fleetio
+  role_title: GTM Systems Engineer
+  link: https://job-boards.greenhouse.io/fleetio/jobs/5282148007
+  status: researched
+  qualified_date: 2026-11-13
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/fleetio.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/fleetio/opportunity.yaml
+    research: Work/job-hunt/master_docs/fleetio.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Title in scope under decision 222. Asks 5+ years
+    GTM operations (gap); country not stated, other roles United States; pay not stated.
+  approval_status: pending
+- id: roboflow
+  company: Roboflow
+  role_title: GTM Systems Engineer
+  link: see Work/job-hunt/company-research/roboflow/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/roboflow.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/roboflow/opportunity.yaml
+    research: Work/job-hunt/master_docs/roboflow.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Title in scope under decision 222. Asks 5+ years
+    Salesforce and Apex (gap); remote label says United States; pay not shown; India
+    eligibility unknown.
+  approval_status: pending
+- id: clay
+  company: Clay
+  role_title: GTM Engineer (Customer Experience and Marketing)
+  link: see Work/job-hunt/company-research/clay/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/clay.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/clay/opportunity.yaml
+    research: Work/job-hunt/master_docs/clay.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Asks 6 to 10 years (gap); New York hybrid; 150K
+    to 220K dollars; sponsorship and India eligibility unknown.
+  approval_status: pending
+- id: discern
+  company: Discern
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/discern/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/discern.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/discern/opportunity.yaml
+    research: Work/job-hunt/master_docs/discern.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Remote United States, 140K to 165K dollars; asks
+    5+ years and email deliverability (gap); funding in posting record was wrong (10M
+    dollars, 2026-07-29).
+  approval_status: pending
+- id: kubermatic
+  company: Kubermatic
+  role_title: GTM Engineer (HubSpot, automation, AI)
+  link: see Work/job-hunt/company-research/kubermatic/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/kubermatic.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/kubermatic/opportunity.yaml
+    research: Work/job-hunt/master_docs/kubermatic.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Role likely closed (board page expired 2026-11-14);
+    mirror shows pay estimate only; remote Central European Time region.
+  approval_status: pending
+- id: amplified-people-group
+  company: Amplified People Group
+  role_title: Growth / GTM Engineer
+  link: see Work/job-hunt/company-research/amplified-people-group/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/amplified-people-group.md; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/amplified-people-group/opportunity.yaml
+    research: Work/job-hunt/master_docs/amplified-people-group.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Company real, role not found on any employer page;
+    competitors and content analysis thin.
+  approval_status: pending
+- id: hone
+  company: Hone
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/hone/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/hone.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/hone/opportunity.yaml
+    research: Work/job-hunt/master_docs/hone.md
+    playbook: none
+    draft: none
+  notes: First pass research case. San Francisco onsite six days a week; posting says
+    it sponsors visas; 60M dollar seed (lead and valuation unconfirmed); asks startup
+    and revenue-target experience.
+  approval_status: pending
+- id: kameleoon
+  company: Kameleoon
+  role_title: Junior GTM Engineer
+  link: see Work/job-hunt/company-research/kameleoon/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/kameleoon.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/kameleoon/opportunity.yaml
+    research: Work/job-hunt/master_docs/kameleoon.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Apply page open 2026-11-14; needs Canada work rights,
+    no sponsorship stated; asks 2 to 3 years and an agent built this year; low priority.
+  approval_status: pending
+- id: versapay
+  company: Versapay
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/versapay/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/versapay.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/versapay/opportunity.yaml
+    research: Work/job-hunt/master_docs/versapay.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Open since 2026-10-24; United States remote; 120K
+    to 140K dollars; asks 4+ years B2B software GTM and deep Salesforce (gap); India
+    eligibility unknown.
+  approval_status: pending
+- id: nash
+  company: Nash
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/nash/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/nash.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/nash/opportunity.yaml
+    research: Work/job-hunt/master_docs/nash.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Open since 2026-10-30; Remote United States; pay
+    not shown; thin public proof; India eligibility unknown.
+  approval_status: pending
+- id: firstops
+  company: FirstOps
+  role_title: GTM Engineer Intern
+  link: see Work/job-hunt/company-research/firstops/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/firstops.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/firstops/opportunity.yaml
+    research: Work/job-hunt/master_docs/firstops.md
+    playbook: none
+    draft: none
+  notes: First pass research case. Role closed (LinkedIn no longer accepting); 20K
+    rupees a month part time, tagged under 60K; company to watch; stored San Francisco
+    headquarters unsupported.
+  approval_status: pending
+- id: pubnub
+  company: PubNub
+  role_title: Senior GTM Engineer
+  link: see Work/job-hunt/company-research/pubnub/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/pubnub.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/pubnub/opportunity.yaml
+    research: Work/job-hunt/master_docs/pubnub.md
+    playbook: none
+    draft: none
+  notes: 'Research case, leaning worthwhile. Remote Poland, B2B contract, PLN 12K
+    to 22K a month. Apply page said no openings but the job board lists it live (updated
+    2026-11-09): check in a browser. India eligibility unknown; senior bar is the
+    main gap.'
+  approval_status: pending
+- id: poka
+  company: Poka
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/poka/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/poka.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/poka/opportunity.yaml
+    research: Work/job-hunt/master_docs/poka.md
+    playbook: none
+    draft: none
+  notes: Research case. Role open 2026-11-14. Application form requires US or Canada
+    residence and no sponsorship now or later, so India eligibility leans blocked;
+    decide before any work. Pay not listed; first GTM engineer hire.
+  approval_status: pending
+- id: fastforward
+  company: FastForward
+  role_title: GTM Engineer - Clay
+  link: see Work/job-hunt/company-research/fastforward/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/fastforward.md; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/fastforward/opportunity.yaml
+    research: Work/job-hunt/master_docs/fastforward.md
+    playbook: none
+    draft: none
+  notes: Research case. Company is ff.tech, a seven-month-old Minneapolis agency (the
+    feed domain fastforward.ai is wrong). Role open, asks 3 to 5 years, client-facing
+    agency work; remote country unstated.
+  approval_status: pending
+- id: cledara
+  company: Cledara
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/cledara/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/cledara.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/cledara/opportunity.yaml
+    research: Work/job-hunt/master_docs/cledara.md
+    playbook: none
+    draft: none
+  notes: Research case, not an application candidate yet. Text is really Revenue Operations
+    ownership, hybrid with 3 or more London office days, applicants limited to the
+    United Kingdom; pay and visa unstated. Role probably open (Workable), not proven.
+  approval_status: pending
+- id: redblack-software
+  company: Redblack Software
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/redblack-software/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/redblack-software.md; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/redblack-software/opportunity.yaml
+    research: Work/job-hunt/master_docs/redblack-software.md
+    playbook: none
+    draft: none
+  notes: Keep on list. Vertical is wealth technology for financial advisers (feed
+    domain redblack.com is a lottery site; real domain redblacksoftware.com). Asks
+    0 to 2 years, Atlanta onsite. Whether the role is open now is unconfirmed; visa,
+    pay and India eligibility unknown.
+  approval_status: pending
+- id: justpark
+  company: JustPark
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/justpark/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/justpark.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/justpark/opportunity.yaml
+    research: Work/job-hunt/master_docs/justpark.md
+    playbook: none
+    draft: none
+  notes: Research case. Role open since 2026-11-03. Text says remote United States
+    but the board marks it on site in Dallas; US work authorization required. The
+    10.6M dollar funding figure appears in no source.
+  approval_status: pending
+- id: braintrust
+  company: Braintrust
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/braintrust/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/braintrust.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/braintrust/opportunity.yaml
+    research: Work/job-hunt/master_docs/braintrust.md
+    playbook: none
+    draft: none
+  notes: Research case. Poster is braintrust.dev (AI observability). Open since 2026-11-06.
+    Company board says San Francisco on site, not remote. Asks 3 or more years, dbt
+    and agents shipped; pay and India eligibility unknown.
+  approval_status: pending
+- id: chatbase
+  company: Chatbase
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/chatbase/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/chatbase.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/chatbase/opportunity.yaml
+    research: Work/job-hunt/master_docs/chatbase.md
+    playbook: none
+    draft: none
+  notes: Research case. Role open, onsite five days a week in downtown Toronto, CA$110K
+    to CA$160K base. Asks 3 or more years (gap). The 46M dollar Series A is unverified;
+    a June 2026 company release says no outside funding.
+  approval_status: pending
+- id: grepsr
+  company: Grepsr
+  role_title: AI GTM Engineer
+  link: see Work/job-hunt/company-research/grepsr/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/grepsr.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/grepsr/opportunity.yaml
+    research: Work/job-hunt/master_docs/grepsr.md
+    playbook: none
+    draft: none
+  notes: Research case. Role open on Grepsr's own Zoho board; remote not stated; Kathmandu.
+    Internal sales automation (n8n, Make, Clay, Apollo). Pay and India eligibility
+    unknown.
+  approval_status: pending
+- id: lemlist
+  company: lemlist
+  role_title: GTM engineer, Growth and product led growth
+  link: see Work/job-hunt/company-research/lemlist/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/lemlist.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/lemlist/opportunity.yaml
+    research: Work/job-hunt/master_docs/lemlist.md
+    playbook: none
+    draft: none
+  notes: Stretch role, retain. Live on lemlist's own Ashby board (published 2026-11-09),
+    remote within Europe. The 30M dollar funding figure looks like a 2021 secondary
+    sale; lemlist says bootstrapped. Needs deliverability proof.
+  approval_status: pending
+- id: kernel
+  company: Kernel
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/kernel/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/kernel.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/kernel/opportunity.yaml
+    research: Work/job-hunt/master_docs/kernel.md
+    playbook: none
+    draft: none
+  notes: Poster is kernel.ai (entity data, London), not the browser infrastructure
+    company in the list. Open since 2026-10-28, onsite London four to five days, 70K
+    to 90K pounds. Asks 3 to 5 years and deep Salesforce; no visas offered. Funding
+    conflicts (14M site, 20M posting).
+  approval_status: pending
+- id: motherduck
+  company: MotherDuck
+  role_title: Growth Marketer / GTM Engineer
+  link: see Work/job-hunt/company-research/motherduck/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/motherduck.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/motherduck/opportunity.yaml
+    research: Work/job-hunt/master_docs/motherduck.md
+    playbook: none
+    draft: none
+  notes: 'Research case. Open since 2026-10-28, hybrid San Francisco, 130K to 180K
+    dollars. GTM engineering in substance (Clay, growth agents, SQL). Gaps: lifecycle,
+    HubSpot depth, events. Amazon agreed 2026-08-26 to acquire DuckLabs, which holds
+    equity in MotherDuck. India eligibility unknown.'
+  approval_status: pending
+- id: komodo-health
+  company: Komodo Health
+  role_title: Web & GTM Engineer
+  link: see Work/job-hunt/company-research/komodo-health/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/komodo-health.md; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/komodo-health/opportunity.yaml
+    research: Work/job-hunt/master_docs/komodo-health.md
+    playbook: none
+    draft: none
+  notes: Research case. Open, remote tagged US, 145K to 180K dollars (up to 210K in
+    San Francisco and New York). Half WordPress and PHP, asks 4 or more years (gap).
+    Series E was 2021. Work authorization and India eligibility unknown.
+  approval_status: pending
+- id: crexi
+  company: Crexi
+  role_title: GTM Automation Engineer
+  link: see Work/job-hunt/company-research/crexi/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/crexi.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/crexi/opportunity.yaml
+    research: Work/job-hunt/master_docs/crexi.md
+    playbook: none
+    draft: none
+  notes: 'Research case. Open since 2026-11-05, hybrid Los Angeles (Playa Vista),
+    110K to 150K dollars. Accepts equivalent experience and invites a repo or demo.
+    Risks: unresolved CoStar lawsuit, thin mixed reviews. Office days and work authorization
+    unknown.'
+  approval_status: pending
+- id: techdome
+  company: Techdome
+  role_title: GTM Engineer (Paid Growth and Go-To-Market)
+  link: see Work/job-hunt/company-research/techdome/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/techdome.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/techdome/opportunity.yaml
+    research: Work/job-hunt/master_docs/techdome.md
+    playbook: none
+    draft: none
+  notes: Watch only. Apply page says not available anymore; careers page lists no
+    GTM role. Role is paid media buying (Meta Ads), low match. Pay and work mode not
+    stated. Hyderabad software services company.
+  approval_status: pending
+- id: new-relic
+  company: New Relic
+  role_title: GTM AI Engineer (Automation & AI)
+  link: see Work/job-hunt/company-research/new-relic/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/new-relic.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/new-relic/opportunity.yaml
+    research: Work/job-hunt/master_docs/new-relic.md
+    playbook: none
+    draft: none
+  notes: 'Hold. Posting removed 2026-11-04 per Built In and absent from Greenhouse;
+    employer posting text never read. When open: US in-office or remote, 95K to 119K
+    dollars, no visa sponsorship, 2 or more years revenue operations.'
+  approval_status: pending
+- id: trellis-ai
+  company: Trellis AI
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/trellis-ai/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/trellis-ai.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/trellis-ai/opportunity.yaml
+    research: Work/job-hunt/master_docs/trellis-ai.md
+    playbook: none
+    draft: none
+  notes: Research case. Open since 2026-10-27, onsite San Francisco (a Remote US location
+    is listed unexplained), 100K to 175K on-target earnings plus equity. The 17M funding
+    figure is unverified (may be SamaCare mix-up). Names no customers; first outbound
+    engine beside six sales roles.
+  approval_status: pending
+- id: carbonfact
+  company: Carbonfact
+  role_title: GTM Engineer - Freelance
+  link: see Work/job-hunt/company-research/carbonfact/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/carbonfact.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/carbonfact/opportunity.yaml
+    research: Work/job-hunt/master_docs/carbonfact.md
+    playbook: none
+    draft: none
+  notes: Watch only. Apply page says no longer active. Was part time freelance, 16
+    to 20 hours a week for 3 months, asks 2 or more years, HubSpot, Clay, n8n. Pay
+    and workplace not stated. 15M dollar Series A in April 2024.
+  approval_status: pending
+- id: productboard
+  company: Productboard
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/productboard/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/productboard.md; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/productboard/opportunity.yaml
+    research: Work/job-hunt/master_docs/productboard.md
+    playbook: none
+    draft: none
+  notes: Research case. Open since 2026-11-03, hybrid San Francisco Monday, Tuesday,
+    Thursday, 150K to 180K dollars. About 30 percent layoff April 2026, AI-only pivot
+    around Spark; Series D from 2022. Asks 3 or more years but invites a vibe coded
+    project. US work authorization asked.
+  approval_status: pending
+- id: nscale
+  company: Nscale
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/nscale/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/nscale.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/nscale/opportunity.yaml
+    research: Work/job-hunt/master_docs/nscale.md
+    playbook: none
+    draft: none
+  notes: Research case. Open (published 2026-09-09); work mode not stated; 120K to
+    200K dollars. Asks 4 to 8 years field experience (gap). Initial public offering
+    filing reports show heavy customer concentration and large losses. India eligibility
+    unknown.
+  approval_status: pending
+- id: wordsmith
+  company: Wordsmith
+  role_title: Senior GTM Engineer
+  link: see Work/job-hunt/company-research/wordsmith/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/wordsmith.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/wordsmith/opportunity.yaml
+    research: Work/job-hunt/master_docs/wordsmith.md
+    playbook: none
+    draft: none
+  notes: Open (published 2026-10-21), on site New York, 170K to 230K dollars. First
+    hire of a new go-to-market function reporting to the chief marketing officer.
+    Asks 5 or more years plus production code and agents (largest fit gap so far).
+    Sponsorship and India eligibility unstated. Series B extension and 114M total
+    rest on secondary sources.
+  approval_status: pending
+- id: innovamat
+  company: Innovamat
+  role_title: GTM Operations Engineer
+  link: see Work/job-hunt/company-research/innovamat/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/innovamat.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/innovamat/opportunity.yaml
+    research: Work/job-hunt/master_docs/innovamat.md
+    playbook: none
+    draft: none
+  notes: Weak fit today. Open (posted 2026-11-05), hybrid not remote, pay not shown.
+    Role is developer work (Salesforce Apex, integrations); asks 5 or more years and
+    conversational Spanish. Sibling role AI Builder Engineer, Marketing OS not read
+    and may fit better.
+  approval_status: pending
+- id: strella
+  company: Strella
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/strella/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/strella.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/strella/opportunity.yaml
+    research: Work/job-hunt/master_docs/strella.md
+    playbook: none
+    draft: none
+  notes: Keep as candidate. Open (published 2026-10-26), hybrid New York, pay not
+    stated, asks 5 or more years. Series A was 14M, not 18M (18M is total with seed).
+    The worker skipped the methodology file, so the master document is thin and unchecked
+    against it.
+  approval_status: pending
+- id: ciridae
+  company: Ciridae
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/ciridae/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/ciridae.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/ciridae/opportunity.yaml
+    research: Work/job-hunt/master_docs/ciridae.md
+    playbook: none
+    draft: none
+  notes: Research case. Open, on site San Francisco, pay not stated, asks 3 or more
+    years and a production agent. First go-to-market hire; vertical is artificial
+    intelligence operating systems for mid-market services businesses (20M seed led
+    by Accel). Six of seven open roles are engineering. India eligibility unknown.
+  approval_status: pending
+- id: efficy
+  company: Efficy
+  role_title: GTM Engineer - SaaS
+  link: see Work/job-hunt/company-research/efficy/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/efficy.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/efficy/opportunity.yaml
+    research: Work/job-hunt/master_docs/efficy.md
+    playbook: none
+    draft: none
+  notes: 'Research case. Open, hybrid three days a week in Paris or Brussels area,
+    no pay stated. Posting edited after first capture (now 3 to 5 years). Record errors:
+    owner is now Seven2 plus Fortino Capital (not Apax), funding 33M unsupported,
+    headcount 295 unsupported.'
+  approval_status: pending
+- id: omnissa
+  company: Omnissa
+  role_title: Founding GTM Engineer
+  link: see Work/job-hunt/company-research/omnissa/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/omnissa.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/omnissa/opportunity.yaml
+    research: Work/job-hunt/master_docs/omnissa.md
+    playbook: none
+    draft: none
+  notes: Stretch. Open and checkable (record said not checkable); remote within United
+    States, hybrid near Atlanta or Mountain View; 160K to 200K base. Founding means
+    first in a function inside a roughly 4000 person KKR owned company. Asks 5 or
+    more years, production Clay and Salesforce. No sponsorship; India eligibility
+    unknown.
+  approval_status: pending
+- id: sendbird
+  company: Sendbird
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/sendbird/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/sendbird.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/sendbird/opportunity.yaml
+    research: Work/job-hunt/master_docs/sendbird.md
+    playbook: none
+    draft: none
+  notes: 'Weak fit, no build justified yet. Open, hybrid three or more days in San
+    Mateo, 150K to 170K. The role is a Sales Operations Manager job: asks 6 or more
+    years, Salesforce Administration certification and a degree. No sponsorship; work
+    authorization asked. Headcount 257 matches no source.'
+  approval_status: pending
+- id: zoominfo
+  company: ZoomInfo
+  role_title: GTM Engineer (Professional Services)
+  link: see Work/job-hunt/company-research/zoominfo/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/zoominfo.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/zoominfo/opportunity.yaml
+    research: Work/job-hunt/master_docs/zoominfo.md
+    playbook: none
+    draft: none
+  notes: Weak fit on requirements. Open, hybrid three office days, 86K to 135K, asks
+    2 to 4 years and a degree; work authorization and sponsorship asked. Company shrinking
+    (revenue down 3 percent, about 600 roles cut May 2026). Senior posting text is
+    a consultant role asking 5 to 7 or more years.
+  approval_status: pending
+- id: lumapps
+  company: LumApps
+  role_title: Senior GTM AI Engineer, RevOps
+  link: see Work/job-hunt/company-research/lumapps/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/lumapps.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/lumapps/opportunity.yaml
+    research: Work/job-hunt/master_docs/lumapps.md
+    playbook: none
+    draft: none
+  notes: Research case. Open (published 2026-10-30), hybrid two office days near Lyon;
+    pay, sponsorship and India eligibility unknown. Record Series C 102M is wrong
+    (Series C was 70M in 2020); Bridgepoint majority 2024, merged with Beekeeper 2025.
+    Worker ran out of context, so research may be thinner.
+  approval_status: pending
+- id: apaleo
+  company: Apaleo
+  role_title: GTM Engineer, marketing
+  link: see Work/job-hunt/company-research/apaleo/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/apaleo.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/apaleo/opportunity.yaml
+    research: Work/job-hunt/master_docs/apaleo.md
+    playbook: none
+    draft: none
+  notes: 'Research case. Open (first published 2026-11-03), Munich base but posting
+    allows home, office or hybrid; no pay stated; India eligibility unknown. Record
+    errors: funding round was 20M euro (31M is total), headcount 124 unsourced.'
+  approval_status: pending
+- id: nectar
+  company: Nectar Social
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/nectar/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/nectar.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/nectar/opportunity.yaml
+    research: Work/job-hunt/master_docs/nectar.md
+    playbook: none
+    draft: none
+  notes: 'Research case. Open (listed 2026-11-14, published 2026-10-27), first GTM
+    Engineer hire, hybrid Palo Alto, 150K to 200K. Company is Nectar Social (social
+    commerce software); nectar.social is an unrelated company. Record funding 60M
+    in six rounds unsupported: 40.6M in two rounds. Apply form questions not reached;
+    India eligibility unknown.'
+  approval_status: pending
+- id: pergolux
+  company: Pergolux
+  role_title: GTM Engineer, sales operations and customer relationship management,
+    and GTM Engineer, sales automation and analytics (two roles)
+  link: see Work/job-hunt/company-research/pergolux/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/pergolux.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/pergolux/opportunity.yaml
+    research: Work/job-hunt/master_docs/pergolux.md
+    playbook: none
+    draft: none
+  notes: Research case. Both open (published 2026-11-04), onsite Berlin four days
+    a week; careers page says no visa sponsorship or relocation; pay not published
+    for the first role; India eligibility unknown. Direct to consumer pergola brand;
+    headcount conflicts (224 record, about 300 in postings).
+  approval_status: pending
+- id: logzio
+  company: Logz.io
+  role_title: GTM Engineer, marketing
+  link: see Work/job-hunt/company-research/logzio/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/logzio.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/logzio/opportunity.yaml
+    research: Work/job-hunt/master_docs/logzio.md
+    playbook: none
+    draft: none
+  notes: Research case. Open, hybrid Tel Aviv; no pay stated; asks 3 or more years;
+    India eligibility unknown. Observability rival of Datadog; New Relic role probably
+    closed. Pricing opacity is the main hypothesis, from weak interested sources.
+  approval_status: pending
+- id: didero
+  company: Didero
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/didero/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/didero.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/didero/opportunity.yaml
+    research: Work/job-hunt/master_docs/didero.md
+    playbook: none
+    draft: none
+  notes: 'Research case, bounded. Open on company Ashby board as three postings (San
+    Francisco hybrid, London, Toronto), published 2026-10-28; pay not stated; asks
+    3 years; India eligibility unknown. Record funding wrong: 30M Series A in February
+    2026, 37M is total raised.'
+  approval_status: pending
+- id: rapidworks
+  company: RapidWorks
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/rapidworks/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/rapidworks.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/rapidworks/opportunity.yaml
+    research: Work/job-hunt/master_docs/rapidworks.md
+    playbook: none
+    draft: none
+  notes: 'Candidate, confirm first. Role found on LinkedIn only (52 applicants); no
+    apply page or company board found; a May 2026 posting is closed. Heavy equipment
+    software, Boston. Record funding wrong: 2023 growth equity round, size undisclosed;
+    headcount 75, 103 or 11 to 50 by source.'
+  approval_status: pending
+- id: vendasta
+  company: Vendasta
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/vendasta/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/vendasta.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/vendasta/opportunity.yaml
+    research: Work/job-hunt/master_docs/vendasta.md
+    playbook: none
+    draft: none
+  notes: 'Research case. Open (posted 2026-11-06), in office Boca Raton; pay not listed;
+    asks 3 to 5 years; India eligibility unknown. Record figures unverified: sources
+    show 119.5M Canadian dollar Series D in 2021 and about 600 employees in August
+    2026, not 143M and 1,021.'
+  approval_status: pending
+- id: elmo-software
+  company: ELMO Software
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/elmo-software/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/elmo-software.md; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/elmo-software/opportunity.yaml
+    research: Work/job-hunt/master_docs/elmo-software.md
+    playbook: none
+    draft: none
+  notes: 'Research case, needs clarification. Open (posted 2026-11-05, closes 2026-12-26),
+    Sydney, hybrid; apply leads to a sign in page; pay not stated; asks 4 or more
+    years and strong Salesforce; India eligibility unknown. Record error: not listed,
+    taken private by K1 Investment Management in February 2023.'
+  approval_status: pending
+- id: imago
+  company: IMAGO
+  role_title: Go-to-Market Engineer, revenue operations
+  link: see Work/job-hunt/company-research/imago/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/imago.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/imago/opportunity.yaml
+    research: Work/job-hunt/master_docs/imago.md
+    playbook: none
+    draft: none
+  notes: Research case. Open, employer hosted, onsite Berlin; pay not stated; India
+    eligibility unknown. imago images and imago stock and people are one business;
+    the suspect record duplicates this role. Record domain imago.com redirects to
+    an unrelated company; real domain is imago-images.com.
+  approval_status: pending
+- id: blp
+  company: BLP Digital AG
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/blp/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/blp.md; applications deferred
+    (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/blp/opportunity.yaml
+    research: Work/job-hunt/master_docs/blp.md
+    playbook: none
+    draft: none
+  notes: 'Research case with a gate: fluent German required. Open, hybrid Munich or
+    Cologne; pay not stated. Company is BLP Digital AG, Zurich, about 150 employees;
+    the record of about 5 people and 2.8M seed is another company, so this is not
+    a founding role.'
+  approval_status: pending
+- id: aspire-software
+  company: Aspire Software
+  role_title: GTM Engineer, growth and sales development
+  link: see Work/job-hunt/company-research/aspire-software/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-14
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/aspire-software.md; applications
+    deferred (decision 221).
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/aspire-software/opportunity.yaml
+    research: Work/job-hunt/master_docs/aspire-software.md
+    playbook: none
+    draft: none
+  notes: Weak fit, no build justified. Open (published 2026-11-04), Beirut Lebanon,
+    hybrid; mostly cold calling restaurant owners. Aspire is Valsoft's operating group,
+    not ServiceTitan's; vertical is hospitality, retail and automotive. Valsoft listing
+    is the same posting. Pay not stated; India eligibility unknown.
+  approval_status: pending
+- id: shadeinc
+  company: Shade.inc
+  role_title: GTM Engineer
+  link: https://jobs.ashbyhq.com/shade-inc/dcf146d9-4411-4e98-9d67-e898c0f191ac
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/shadeinc.md; applications remain
+    deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/shadeinc/opportunity.yaml
+    research: Work/job-hunt/master_docs/shadeinc.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. verified
+  approval_status: pending
+- id: parameter
+  company: Parameter
+  role_title: GTM Engineer
+  link: https://jobs.ashbyhq.com/parameter/2a8315d6-4ec3-4868-ac1c-a3c72c6c9caa
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/parameter.md; applications remain
+    deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/parameter/opportunity.yaml
+    research: Work/job-hunt/master_docs/parameter.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. verified
+  approval_status: pending
+- id: flowgen-labs
+  company: FlowGen Labs
+  role_title: GTM Engineer
+  link: https://jobs.ashbyhq.com/FlowGen%20Labs/1d74d7b8-c52f-42cf-a87a-9eb5c22e3fb0
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/flowgen-labs.md; applications
+    remain deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/flowgen-labs/opportunity.yaml
+    research: Work/job-hunt/master_docs/flowgen-labs.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. verified
+  approval_status: pending
+- id: dept
+  company: DEPT®
+  role_title: Forward Deployed AI Engineer
+  link: https://job-boards.greenhouse.io/dept/jobs/8356886
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/dept.md; applications remain
+    deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/dept/opportunity.yaml
+    research: Work/job-hunt/master_docs/dept.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. verified
+  approval_status: pending
+- id: monto
+  company: Monto
+  role_title: GTM Engineer
+  link: https://montopay.com/career-in-monto/
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/monto.md; applications remain
+    deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/monto/opportunity.yaml
+    research: Work/job-hunt/master_docs/monto.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. verified (apply page live)
+  approval_status: pending
+- id: anchor-sprint
+  company: Anchor Sprint
+  role_title: GTM Engineer
+  link: https://www.anchorsprint.com/careers/gtm-engineer/
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/anchor-sprint.md; applications
+    remain deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/anchor-sprint/opportunity.yaml
+    research: Work/job-hunt/master_docs/anchor-sprint.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. verified
+  approval_status: pending
+- id: goodspace-ai
+  company: GoodSpace AI
+  role_title: Senior GTM Engineer - B2B Outbound & Email Deliverability
+  link: https://www.linkedin.com/jobs/view/4485061487
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/goodspace-ai.md; applications
+    remain deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/goodspace-ai/opportunity.yaml
+    research: Work/job-hunt/master_docs/goodspace-ai.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. exact retained senior role availability unresolved; company careers has
+    other roles
+  approval_status: pending
+- id: dirac-trading-group
+  company: Dirac Trading Group
+  role_title: GTM Engineer
+  link: https://www.linkedin.com/jobs/view/4487048669
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/dirac-trading-group.md; applications
+    remain deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/dirac-trading-group/opportunity.yaml
+    research: Work/job-hunt/master_docs/dirac-trading-group.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. company real, role not checkable
+  approval_status: pending
+- id: konica-minolta
+  company: Konica Minolta Business Solutions U.S.A., Inc.
+  role_title: Sr. Marketing Data & GTM Engineer
+  link: https://careers.konicaminoltaus.com/careers-home/jobs/14419
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/konica-minolta.md; applications
+    remain deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/konica-minolta/opportunity.yaml
+    research: Work/job-hunt/master_docs/konica-minolta.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. retained posting extraction only; fresh full role retrieval blocked
+  approval_status: pending
+- id: true-talent-solutions-partners
+  company: True Talent Solutions Partners
+  role_title: GTM Engineer
+  link: https://jobs.ashbyhq.com/true-talent-solutions-partners/84531c74-9b76-4a61-9d84-eb36a94d3b29
+  status: researched
+  qualified_date: '2026-11-15'
+  drafted_date: none
+  sent_date: none
+  next_action: Rahul reads Work/job-hunt/master_docs/true-talent-solutions-partners.md;
+    applications remain deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/true-talent-solutions-partners/opportunity.yaml
+    research: Work/job-hunt/master_docs/true-talent-solutions-partners.md
+    playbook: none
+    draft: none
+  notes: First-pass research and bounded independent review completed. Full study
+    gates, source gaps and candidate readiness remain incomplete. No application or
+    contact. target absent from current public board; underlying client unknown
+  approval_status: pending
+- id: bettercontact
+  company: BetterContact
+  role_title: GTM Engineer (aggregators add Remote)
+  link: https://www.linkedin.com/jobs/view/4487736855
+  status: researched
+  qualified_date: none
+  drafted_date: none
+  sent_date: none
+  next_action: Read the existing master document; applications and contact remain
+    deferred
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/bettercontact/opportunity.yaml
+    research: Work/job-hunt/master_docs/bettercontact.md
+    playbook: none
+    draft: none
+  notes: Recovered missing research-tracker row from existing study. Not a qualification
+    or approval pass. Employment form, employer availability and eligibility require
+    checking. Secfix remains active demonstration.
+  approval_status: pending
+- id: perplexity
+  company: Perplexity
+  role_title: Growth GTM Engineer, Revenue Operations
+  link: see Work/job-hunt/company-research/perplexity/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/perplexity.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/perplexity/opportunity.yaml
+    research: Work/job-hunt/master_docs/perplexity.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification. Open (Ashby, published 2026-11-13), hybrid San Francisco with a remote flag, 175K to 235K plus equity. Asks 4 or more years including 2 or more years building enrichment, routing or integration systems. Work authorization and India eligibility unknown; apply form not reached."
+  approval_status: pending
+- id: fin
+  company: Fin
+  role_title: GTM Engineer (Applied AI)
+  link: see Work/job-hunt/company-research/fin/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/fin.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/fin/opportunity.yaml
+    research: Work/job-hunt/master_docs/fin.md
+    playbook: none
+    draft: none
+  notes: "Research case. Open, hybrid Dublin or London, pay not shown. Fin is the former Intercom, renamed May 2026; Salesforce completed its acquisition 2026-09-10; the employing entity is not stated. Python, Snowflake and evaluations; asks 4 or more years of production software. Visa and India eligibility unknown."
+  approval_status: pending
+- id: reach-ai
+  company: Reach AI
+  role_title: Founding GTM Engineer
+  link: see Work/job-hunt/company-research/reach-ai/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/reach-ai.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/reach-ai/opportunity.yaml
+    research: Work/job-hunt/master_docs/reach-ai.md
+    playbook: none
+    draft: none
+  notes: "Research case. Open (Ashby, published 2026-10-29), in person in Lisbon, pay not stated. Reach AI Labs, an AI search and SEO services firm; claims 1.4M annual recurring revenue, bootstrapped. Posting contradicts itself on content and excludes inbound. India eligibility unknown. Worker suggested drafting an application; not accepted, applications are deferred."
+  approval_status: pending
+- id: gigarev
+  company: gigarev
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/gigarev/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/gigarev.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/gigarev/opportunity.yaml
+    research: Work/job-hunt/master_docs/gigarev.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification. Open; apply by email. GigaRev is a B2B growth agency with an engineering arm, not a software product. Public proof thin; pay open to discussion; asks 3 or more years or equivalent evidence; some roles need client calls until 2 PM US Eastern. India page exists; eligibility otherwise unknown."
+  approval_status: pending
+- id: planhat
+  company: Planhat
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/planhat/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/planhat.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/planhat/opportunity.yaml
+    research: Work/job-hunt/master_docs/planhat.md
+    playbook: none
+    draft: none
+  notes: "Research case, worth reading. Open (listed 2026-11-19), London on site, pay not shown. Customer success and CRM platform for B2B software with the Pi agent (waitlist). No years stated but asks Salesforce code depth. Headquarters, headcount, valuation and chief executive conflict across sources."
+  approval_status: pending
+- id: halter
+  company: Halter
+  role_title: GTM Engineer - Planning & Intelligence
+  link: see Work/job-hunt/company-research/halter/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/halter.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/halter/opportunity.yaml
+    research: Work/job-hunt/master_docs/halter.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification. Open (published 2026-11-10), on site Auckland, pay not shown. New Zealand cattle virtual fencing company; role is internal revenue planning, commission and pricing tooling, not lead flow. 220M Series E at 2B valuation (trade press). India eligibility unknown."
+  approval_status: pending
+- id: spread-ai
+  company: SPREAD AI
+  role_title: GTM Engineer (f/m/d)
+  link: see Work/job-hunt/company-research/spread-ai/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/spread-ai.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/spread-ai/opportunity.yaml
+    research: Work/job-hunt/master_docs/spread-ai.md
+    playbook: none
+    draft: none
+  notes: "Research case. Probably open, Berlin, pay not stated. SPREAD GmbH, engineering data software with AI agents. Names fluent German and 2 to 4 years of sales development as must-haves. 30M Series B about April 2026; sources disagree on the lead. India eligibility unknown."
+  approval_status: pending
+- id: leadpoet-labs
+  company: Leadpoet Labs
+  role_title: Founding GTM Engineer
+  link: see Work/job-hunt/company-research/leadpoet-labs/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/leadpoet-labs.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/leadpoet-labs/opportunity.yaml
+    research: Work/job-hunt/master_docs/leadpoet-labs.md
+    playbook: none
+    draft: none
+  notes: "Research case, tracking only. Open, on site San Francisco, pay not listed. B2B lead sourcing and outreach software; media link it to Bittensor Subnet 71 (inferred, not on its own site). No revenue, funding or headcount found; pricing unsettled. Notion apply page not opened. India eligibility unknown."
+  approval_status: pending
+- id: partsbase
+  company: Partsbase Inc
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/partsbase/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/partsbase.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/partsbase/opportunity.yaml
+    research: Work/job-hunt/master_docs/partsbase.md
+    playbook: none
+    draft: none
+  notes: "Research case, worth a closer look. Open (published 2026-11-11), remote United States, pay not published, no years stated. Aviation parts marketplace with 6,500 or more customer companies; uses Clay, HubSpot and n8n. Main conditional problem: converting suppliers to paid subscribers. India eligibility unknown."
+  approval_status: pending
+- id: automox
+  company: Automox
+  role_title: Go-To-Market Engineer
+  link: see Work/job-hunt/company-research/automox/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/automox.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/automox/opportunity.yaml
+    research: Work/job-hunt/master_docs/automox.md
+    playbook: none
+    draft: none
+  notes: "Research case, worth keeping. Open (first published 2026-11-10), remote United States only in practice (no sponsorship, no California or New York metro, background check). 150K to 160K. Endpoint management software; role is software and AI engineering (TypeScript, Python, MCP servers, AWS, PostgreSQL), no years asked but production proof. Automox ships its own hosted MCP server. India eligibility unknown."
+  approval_status: pending
+- id: mormedi
+  company: Mormedi
+  role_title: GTM Engineer (three month paid internship)
+  link: see Work/job-hunt/company-research/mormedi/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/mormedi.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/mormedi/opportunity.yaml
+    research: Work/job-hunt/master_docs/mormedi.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification. Madrid design and innovation consultancy, not software. Apply page looked open 2026-11-19, form not opened. Needs a Spanish internship agreement and Spain or Europe work permit; pay not stated, probably under 60k. India eligibility unknown."
+  approval_status: pending
+- id: chirohd
+  company: ChiroHD
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/chirohd/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/chirohd.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/chirohd/opportunity.yaml
+    research: Work/job-hunt/master_docs/chirohd.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification. Georgia practice management software for chiropractors. Role reads as revenue operations (HubSpot, SQL, Python, Stripe, Maxio), asks 3 to 6 plus years, remote United States only, pay not listed. New chief executive Feb 2026 after 26M Mainsail round. India eligibility unknown."
+  approval_status: pending
+- id: endor-labs
+  company: Endor Labs
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/endor-labs/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/endor-labs.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/endor-labs/opportunity.yaml
+    research: Work/job-hunt/master_docs/endor-labs.md
+    playbook: none
+    draft: none
+  notes: "Research case. Open, remote United States, pay not stated. Application security (AURI). Role is internal AI transformation in revenue operations, asks 5 plus years and enterprise sales cycle knowledge. Total funding 163M (70M Series A plus 93M Series B; databases disagree). India eligibility unknown."
+  approval_status: pending
+- id: justworks
+  company: Justworks
+  role_title: Associate GTM Engineer
+  link: see Work/job-hunt/company-research/justworks/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/justworks.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/justworks/opportunity.yaml
+    research: Work/job-hunt/master_docs/justworks.md
+    playbook: none
+    draft: none
+  notes: "Worth a deeper study. Open, hybrid New York two days a week, 98K to 122K. Payroll, HR and PEO for small businesses; one of seven GTM Effectiveness hires. Asks 2 to 3 years Salesforce and marketing operations. Work authorization and India eligibility unknown. Site returned 403 on every page."
+  approval_status: pending
+- id: genius-ai
+  company: Genius AI
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/genius-ai/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/genius-ai.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/genius-ai/opportunity.yaml
+    research: Work/job-hunt/master_docs/genius-ai.md
+    playbook: none
+    draft: none
+  notes: "High bar, study and proof of work target. Rebrand of GlossGenius (July 2026), New York; claims about 200M run rate and 1.15B valuation. Open since 2026-11-16, 150K to 170K, hybrid New York Tuesdays and Thursdays (not remote despite board flag), asks 4 plus years. India eligibility unknown."
+  approval_status: pending
+- id: sainapse
+  company: Sainapse
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/sainapse/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/sainapse.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/sainapse/opportunity.yaml
+    research: Work/job-hunt/master_docs/sainapse.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification, not ready to apply. AI for customer operations; open, on site San Francisco, 100K to 200K plus 0.2 to 0.5 percent equity, visa sponsorship stated available. First GTM hire for an enterprise sale, 5 to 7 demos a week by day 90. Founders and funding not published; directories conflict."
+  approval_status: pending
+- id: vega
+  company: Vega
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/vega/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/vega.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/vega/opportunity.yaml
+    research: Work/job-hunt/master_docs/vega.md
+    playbook: none
+    draft: none
+  notes: "Worth a closer look, not yet strong. Vega is the AI insurance claims administrator at vegaclaims.com (the Ashby slug vegatech belongs to a different company). Open since 2026-08-12, four days a week onsite New York, 140K to 180K plus equity. Funding unverified (185M listing matches an unrelated Vega Security). Heavy rivals Reserv and Corgi Claims."
+  approval_status: pending
+- id: salesloft
+  company: Salesloft
+  role_title: Senior GTM Engineer
+  link: see Work/job-hunt/company-research/salesloft/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/salesloft.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/salesloft/opportunity.yaml
+    research: Work/job-hunt/master_docs/salesloft.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification, applications deferred. Salesloft merged with Clari 2025-12-03 (now Clari plus Salesloft); first dedicated GTM Engineer, remote United States, 87K to 149K, asks 5 plus years production experience. Which company acquired the other unconfirmed. India eligibility unknown."
+  approval_status: pending
+- id: cybercare
+  company: CyberCare
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/cybercare/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/cybercare.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/cybercare/opportunity.yaml
+    research: Work/job-hunt/master_docs/cybercare.md
+    playbook: none
+    draft: none
+  notes: "Role open but on site Vilnius at 2600 to 3400 euro gross a month, tagged under 60K. CyberCare of Tesonet (cybercare.cc), customer care outsourcer moving into AI support agents; its AI product has no public name, price or outside customer. India eligibility unknown."
+  approval_status: pending
+- id: fonio-ai
+  company: Fonio.Ai
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/fonio-ai/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/fonio-ai.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/fonio-ai/opportunity.yaml
+    research: Work/job-hunt/master_docs/fonio-ai.md
+    playbook: none
+    draft: none
+  notes: "Research case with blockers to check. Vienna AI phone and WhatsApp agents for small businesses (17M dollar seed, claimed 10M dollar ARR). Open, listed remote but workplace type on site and text says Vienna with relocation; pay conflicts (65K to 95K euro header, 80K to 100K text). Needs native German and hands-on Smartlead or Instantly experience; chief executive reports an earlier failed 2,000 domain cold email setup. India eligibility unknown."
+  approval_status: pending
+- id: nylon
+  company: Nylon
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/nylon/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/nylon.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/nylon/opportunity.yaml
+    research: Work/job-hunt/master_docs/nylon.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification. Nylon (usenylon.com, formerly Law Cyborg), Auckland AI tax and law research tools. Open, onsite Auckland, pay not stated, asks 3 to 5 years and right to work in New Zealand. Posting asks for a note plus links to built work; 20M seed claimed."
+  approval_status: pending
+- id: mews
+  company: Mews
+  role_title: Senior GTM Engineer
+  link: see Work/job-hunt/company-research/mews/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/mews.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/mews/opportunity.yaml
+    research: Work/job-hunt/master_docs/mews.md
+    playbook: none
+    draft: none
+  notes: "Research case, senior bar. Hospitality software, 300M Series D (Jan 2026). Open on Greenhouse; remote in Czechia, Ireland, Spain, Sweden, United Kingdom; asks 4 to 6 years shipped software. India eligibility unknown."
+  approval_status: pending
+- id: crunchr
+  company: Crunchr
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/crunchr/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/crunchr.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/crunchr/opportunity.yaml
+    research: Work/job-hunt/master_docs/crunchr.md
+    playbook: none
+    draft: none
+  notes: "Research case. Amsterdam people analytics software for HR teams. Core title match, tools fit (Claude Code, HubSpot, Apollo); asks 2+ years revenue operations. Amsterdam, no remote wording, no pay listed; likely open (apply form not opened); no public funding data after 2022."
+  approval_status: pending
+- id: rematiq
+  company: REMATIQ
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/rematiq/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/rematiq.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/rematiq/opportunity.yaml
+    research: Work/job-hunt/master_docs/rematiq.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification. Berlin AI compliance platform for medical device and pharma teams, 5.4M euro seed (Apr 2025). First GTM Engineer, asks 2+ years, hybrid about four office days in Berlin; open, pay unpublished, India eligibility unknown."
+  approval_status: pending
+- id: leanscale
+  company: LeanScale
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/leanscale/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/leanscale.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/leanscale/opportunity.yaml
+    research: Work/job-hunt/master_docs/leanscale.md
+    playbook: none
+    draft: none
+  notes: "Research case, not apply ready. GTM operations agency (leanscale.team; not the Dubai studio Built In mixes it with). Open, remote US, but the work is Salesforce or HubSpot administration and asks 2+ years plus an administrator certification Rahul lacks. Pay unpublished."
+  approval_status: pending
+- id: forgepoint
+  company: Forgepoint
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/forgepoint/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/forgepoint.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/forgepoint/opportunity.yaml
+    research: Work/job-hunt/master_docs/forgepoint.md
+    playbook: none
+    draft: none
+  notes: "Research case, strong role match. forgepoint.ai, AI quoting for manufacturers (not Forgepoint Capital); 9.8M seed 2026-10-14. Open, onsite five days in New York City, 160K to 200K plus equity. Technical bar, sponsorship and India eligibility open."
+  approval_status: pending
+- id: marqeta
+  company: Marqeta
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/marqeta/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/marqeta.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/marqeta/opportunity.yaml
+    research: Work/job-hunt/master_docs/marqeta.md
+    playbook: none
+    draft: none
+  notes: "Research case, needs clarification. Public card issuing company. Open, remote United States only, base 108,200 to 135,200, asks 4+ years. Block was 45 percent of 2025 revenue and Q3 2026 growth was 8 percent. India eligibility unknown."
+  approval_status: pending
+- id: gtm-base
+  company: GTM Base
+  role_title: Senior GTM Engineer
+  link: see Work/job-hunt/company-research/gtm-base/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/gtm-base.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/gtm-base/opportunity.yaml
+    research: Work/job-hunt/master_docs/gtm-base.md
+    playbook: none
+    draft: none
+  notes: "Uncertain, low effort at most. gtmbase.io, AI first RevOps and GTM engineering agency of 1 to 10 people. Apply page live but the same posting exists under at least nine ids and one aggregator scores it a likely ghost job; contract, no stated pay, location sources conflict. Thin public proof."
+  approval_status: pending
+- id: legalist
+  company: Legalist
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/legalist/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/legalist.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/legalist/opportunity.yaml
+    research: Work/job-hunt/master_docs/legalist.md
+    playbook: none
+    draft: none
+  notes: "Defer. Legal finance investment firm (about 2.0 billion dollars), not software. Role probably open (medium confidence, employer careers page lists none); asks 2 to 4 years and hands on Clay; remote status and pay unknown. Build a Clay proof of work first."
+  approval_status: pending
+- id: venn
+  company: Venn
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/venn/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/venn.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/venn/opportunity.yaml
+    research: Work/job-hunt/master_docs/venn.md
+    playbook: none
+    draft: none
+  notes: "Strong research case, seniority risk. venn.city, AI platform for multifamily real estate (over 140M raised claimed). Open, Remote U.S., 165K to 180K plus bonus and equity, reports to SVP of Operations; posting asks for customer data unification plus agents. Work authorization and India eligibility unknown."
+  approval_status: pending
+- id: clera
+  company: Clera
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/clera/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/clera.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/clera/opportunity.yaml
+    research: Work/job-hunt/master_docs/clera.md
+    playbook: none
+    draft: none
+  notes: Research case. AI talent agent; the posting describes an unnamed reinforcement learning client. Open, on site Singapore, 100K to 170K USD, visa sponsorship stated. India eligibility unknown. First pass, no independent review.
+  approval_status: pending
+- id: pragmatike
+  company: Pragmatike
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/pragmatike/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/pragmatike.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/pragmatike/opportunity.yaml
+    research: Work/job-hunt/master_docs/pragmatike.md
+    playbook: none
+    draft: none
+  notes: Recruiting agency, real employer unnamed (YC-backed AI training data marketplace, unconfirmed). Open 2026-11-19. Pay unknown, contract form unclear; asks 2+ years software engineering. First pass, no independent review.
+  approval_status: pending
+- id: checkr
+  company: Checkr
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/checkr/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/checkr.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/checkr/opportunity.yaml
+    research: Work/job-hunt/master_docs/checkr.md
+    playbook: none
+    draft: none
+  notes: Background checks and verification. Open on Greenhouse (updated 2026-11-10); 100K to 153K USD by city. Asks 3+ years GTM; remote and India eligibility unknown. Second pass worthwhile. First pass, no independent review.
+  approval_status: pending
+- id: tutor-intelligence
+  company: Tutor Intelligence
+  role_title: GTM Engineer / Builder
+  link: see Work/job-hunt/company-research/tutor-intelligence/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/tutor-intelligence.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/tutor-intelligence/opportunity.yaml
+    research: Work/job-hunt/master_docs/tutor-intelligence.md
+    playbook: none
+    draft: none
+  notes: Research case. Robotics as a service, 75M Series B 2026-11-02. Open, on site Watertown MA; live page shows 130K to 250K USD (single summary, confirm). First dedicated GTM builder. First pass, no independent review.
+  approval_status: pending
+- id: tickpop
+  company: Tickpop
+  role_title: Growth Marketer & GTM Engineer
+  link: see Work/job-hunt/company-research/tickpop/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/tickpop.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/tickpop/opportunity.yaml
+    research: Work/job-hunt/master_docs/tickpop.md
+    playbook: none
+    draft: none
+  notes: AI social and email marketing tool, Colombo. Probably open (30 November deadline, no year); apply by email. Asks 3+ years growth marketing; one pilot customer; pay unknown. First pass, no independent review.
+  approval_status: pending
+- id: sriai-revenue-engine
+  company: SriAI Revenue Engine
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/sriai-revenue-engine/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/sriai-revenue-engine.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/sriai-revenue-engine/opportunity.yaml
+    research: Work/job-hunt/master_docs/sriai-revenue-engine.md
+    playbook: none
+    draft: none
+  notes: Tiny speed-to-lead startup for Indian travel agencies, Bengaluru on site, entry level. Probably open, unconfirmed. Weak proof of claims; cheap proof of work only. First pass, no independent review.
+  approval_status: pending
+- id: united-world-telecom
+  company: United World Telecom
+  role_title: GTM Engineer (RevOps & Automation)
+  link: see Work/job-hunt/company-research/united-world-telecom/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/united-world-telecom.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/united-world-telecom/opportunity.yaml
+    research: Work/job-hunt/master_docs/united-world-telecom.md
+    playbook: none
+    draft: none
+  notes: Real 1996 cloud telephony company, Florida. Careers page lists GTM Specialist in Sao Paulo, in office, contractor, no pay. Saved posting record description is wrong (LinkedIn search page). Low priority. First pass, no independent review.
+  approval_status: pending
+- id: roameris
+  company: Roameris
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/roameris/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/roameris.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/roameris/opportunity.yaml
+    research: Work/job-hunt/master_docs/roameris.md
+    playbook: none
+    draft: none
+  notes: Close. New recruiting firm (domain registered 2026-08-12), not software. Role closed; no description, pay or location. First pass, no independent review.
+  approval_status: pending
+- id: unkapped
+  company: UNKAPPED
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/unkapped/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/unkapped.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/unkapped/opportunity.yaml
+    research: Work/job-hunt/master_docs/unkapped.md
+    playbook: none
+    draft: none
+  notes: GTM engineering agency launched 2026-10-12, no named clients. Open, remote from India or US, apply by Google Form. Asks 2+ years, site says no juniors. Pay unknown. First pass, no independent review.
+  approval_status: pending
+- id: engine
+  company: Engine
+  role_title: Software Engineer - GTM Engineering
+  link: see Work/job-hunt/company-research/engine/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/engine.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/engine/opportunity.yaml
+    research: Work/job-hunt/master_docs/engine.md
+    playbook: none
+    draft: none
+  notes: Role closed. Company is engine.com (formerly Hotel Engine), Denver business travel platform. Open sibling Senior Growth Engineer needs 5+ years. Watch the board. First pass, no independent review.
+  approval_status: pending
+- id: sjh-group
+  company: SJH Group
+  role_title: Go-to-Market Engineer
+  link: see Work/job-hunt/company-research/sjh-group/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/sjh-group.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/sjh-group/opportunity.yaml
+    research: Work/job-hunt/master_docs/sjh-group.md
+    playbook: none
+    draft: none
+  notes: Defer. Employee-owned London publishing and creative group, not software. Role closed, description unreadable; weak fit. First pass, no independent review.
+  approval_status: pending
+- id: brite
+  company: Brite
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/brite/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/brite.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/brite/opportunity.yaml
+    research: Work/job-hunt/master_docs/brite.md
+    playbook: none
+    draft: none
+  notes: Role closed. Brite Systems Inc, Indianapolis Salesforce partner for government and nonprofits; role India based (Chennai), mostly React and TypeScript web work, 3+ years. First pass, no independent review.
+  approval_status: pending
+- id: jazz
+  company: Jazz
+  role_title: AI GTM Engineer
+  link: see Work/job-hunt/company-research/jazz/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/jazz.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/jazz/opportunity.yaml
+    research: Work/job-hunt/master_docs/jazz.md
+    playbook: none
+    draft: none
+  notes: Low fit. jazz.security, AI data loss prevention, 61M raised March 2026. Live title Business AI Engineer, on site Tel Aviv, needs Hebrew and 5+ years. Boston Director of RevOps role is closer. First pass, no independent review.
+  approval_status: pending
+- id: securin
+  company: Securin Inc
+  role_title: Lead GTM Engineer
+  link: see Work/job-hunt/company-research/securin/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/securin.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/securin/opportunity.yaml
+    research: Work/job-hunt/master_docs/securin.md
+    playbook: none
+    draft: none
+  notes: 'Cybersecurity vendor, Albuquerque. Role Chennai hybrid, asks 6+ years, no pay. Open status unresolved: not on the company careers board. First pass, no independent review.'
+  approval_status: pending
+- id: sun-store
+  company: sun.store
+  role_title: Growth Engineer / GTM Engineer
+  link: see Work/job-hunt/company-research/sun-store/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/sun-store.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/sun-store/opportunity.yaml
+    research: Work/job-hunt/master_docs/sun-store.md
+    playbook: none
+    draft: none
+  notes: 'Strongest of this pair of batches. Warsaw B2B solar marketplace, 6M euro seed. Open (posted about 5 days, under 25 applicants), hybrid Warsaw, pay unknown. Hiring ends with a 4 hour task. Gap: 3+ years and paid media. First pass, no independent review.'
+  approval_status: pending
+- id: belle-ai
+  company: Belle.ai
+  role_title: GTM Engineer
+  link: see Work/job-hunt/company-research/belle-ai/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/belle-ai.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/belle-ai/opportunity.yaml
+    research: Work/job-hunt/master_docs/belle-ai.md
+    playbook: none
+    draft: none
+  notes: Research case, not an application. Dermatology AI company; role closed, on site Toulouse, French work rights needed; apply by email. First pass, no independent review.
+  approval_status: pending
+- id: mvp1-ventures
+  company: MVP1 Ventures
+  role_title: Go to market-GTM Engineer
+  link: see Work/job-hunt/company-research/mvp1-ventures/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/mvp1-ventures.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/mvp1-ventures/opportunity.yaml
+    research: Work/job-hunt/master_docs/mvp1-ventures.md
+    playbook: none
+    draft: none
+  notes: Brisbane agency (software, AI agents, outsourced go to market), not the US venture firm. Open on LinkedIn, remote from India per posting, 183 applicants; careers page lists no roles. Pursue only with public proof of work. First pass, no independent review.
+  approval_status: pending
+- id: olive-ai
+  company: Olive AI
+  role_title: Go-to-Market Engineer
+  link: see Work/job-hunt/company-research/olive-ai/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/olive-ai.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/olive-ai/opportunity.yaml
+    research: Work/job-hunt/master_docs/olive-ai.md
+    playbook: none
+    draft: none
+  notes: Research case. Small managed outbound agency at olivegtm.ai (trade name of SkipDial AI LLC), not the shut down healthcare Olive AI. Entry level, 1+ years, 175 applicants in four days; site resembles OutboundOps. First pass, no independent review.
+  approval_status: pending
+- id: sellent
+  company: Sellent
+  role_title: Outbound Project Lead & GTM Engineer
+  link: see Work/job-hunt/company-research/sellent/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/sellent.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/sellent/opportunity.yaml
+    research: Work/job-hunt/master_docs/sellent.md
+    playbook: none
+    draft: none
+  notes: Hold, low practical fit. Antwerp outbound consultancy on Clay and n8n; needs fluent Dutch and a driving licence; apply by email. Loss making per an aggregator. First pass, no independent review.
+  approval_status: pending
+- id: ineight
+  company: InEight
+  role_title: Senior GTM Engineer
+  link: see Work/job-hunt/company-research/ineight/opportunity.yaml
+  status: researched
+  qualified_date: 2026-11-19
+  drafted_date: none
+  sent_date: none
+  next_action: "Rahul reads Work/job-hunt/master_docs/ineight.md; applications deferred (decision 221)."
+  next_action_date: none
+  files:
+    lead: Work/job-hunt/company-research/ineight/opportunity.yaml
+    research: Work/job-hunt/master_docs/ineight.md
+    playbook: none
+    draft: none
+  notes: "A stretch. Construction project controls software, wholly owned Kiewit subsidiary in Scottsdale. Open on LinkedIn (74 applicants), pay unknown; asks 5+ years plus 1+ year of production agents. India eligibility unknown. Stack Salesforce, Clay, Apollo, Qualified. First pass, no independent review."
+  approval_status: pending

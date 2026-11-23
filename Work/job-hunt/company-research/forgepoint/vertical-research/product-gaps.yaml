@@ -1,0 +1,18 @@
+checked: '2026-11-19'
+note: Hypotheses from public pages, each to test, not proven failures. No customer reviews found.
+gaps:
+- id: fp-g01
+  gap: No public pricing, so buyers cannot compare cost with rivals or in house staff before a demo.
+  label: observed
+- id: fp-g02
+  gap: Speed claims use different sizes (91 percent versus over 55 percent) with no stated basis; buyers may ask which is real.
+  label: observed on two company pages
+- id: fp-g03
+  gap: Only one customer is quoted by name with a number; case study depth is thin for a trust-sensitive buyer (the company's own post says every prospect asks the same trust question).
+  label: observed
+- id: fp-g04
+  gap: Go live in under 30 days across 60 plus enterprise resource planning integrations implies implementation load per customer, which can slow sales and onboarding.
+  label: inferred
+- id: fp-g05
+  gap: Industry pages exist for ten verticals but only a few customer logos per vertical; proof by vertical is unknown.
+  label: inferred

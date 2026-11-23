@@ -1,0 +1,33 @@
+checked: "2026-11-14"
+purpose: "Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher attacked each point, two rounds for the top problems."
+tests:
+  - conclusion: "The GTM Engineer role is open"
+    round_one: "The board may list a stale posting; interface may be cached."
+    round_two: "Three postings share the text and published date 2026-10-28; a demand generation post was published 2026-11-10 on the same board, so the board is live."
+    result: "Holds for the board. The apply form was not opened, and the LinkedIn page was not re-read."
+    status: holds with caveat
+  - conclusion: "Record funding is wrong (30 million Series A, not 37)"
+    round_one: "Perhaps a second round closed after February 2026."
+    round_two: "Search results from March 2026 still say 30 million Series A and about 37 million total; the 37 million equals seed plus Series A. No later round found in two searches."
+    result: "Holds; a later round is not excluded."
+    status: holds
+  - conclusion: "Problem 1: a larger funded rival or incumbent may close the overlay window"
+    round_one: "Skeptical investor: Levelpath and ORO Labs sell indirect spend; direct materials follow up is a different job, so overlap is small."
+    round_two: "Sacra raises the same question about incumbents reaching feature parity; Tacto already sells agents to production firms. Overlap is real for manufacturers, but whether any rival does the same email to purchase order work is unverified."
+    result: "Survives, narrowed: wording stays a hypothesis about overlap with manufacturing focused rivals; size reduced from the whole market to the manufacturing segment is not applied since scores describe conditional stakes."
+    status: survives narrowed
+  - conclusion: "Problem 2: proof is only vendor authored and customer counts conflict"
+    round_one: "Young companies often have little independent proof; absence of reviews is normal."
+    round_two: "True, and the absence rests on two searches. But the conflicting units are directly observed and are about a headline number."
+    result: "Survives narrowed to the observed conflict plus an unknown on independent proof; not worded as customers distrust Didero."
+    status: survives narrowed
+  - conclusion: "Problem 3: outbound for manufacturers may lack a repeatable account selection method"
+    round_one: "Maybe outbound already works through sales hires; the posting asks for a builder, not a first outbound hire."
+    round_two: "Account executive and growth postings exist, supporting a forming team; no source shows current outbound results. The posting proves requested work only."
+    result: "Conditional. Kept as hypothesis. Specificity test: swapping another industrial software company keeps the problem unchanged only at the level of Clay and Apollo work; the manufacturing and distribution account signals (tariff exposure, enterprise resource planning vendor, supplier count) are specific to this company, so the build is written around them."
+    status: survives narrowed
+  - conclusion: "Do not build the proof library proposal first"
+    round_one: "A case study index is cheap but does not need Rahul."
+    round_two: "It needs company data to test claims; public proxy only shows consistency, not truth."
+    result: "Left as lower ranked conditional candidate."
+    status: holds

@@ -1,0 +1,35 @@
+checked: '2026-11-14'
+purpose: Same researcher tried to disprove each conclusion; no independent reviewer ran.
+round_one_and_two:
+- conclusion: The role is open
+  attack: Cached or ghost posting
+  result: BambooHR status Open, posted 2026-11-06, also listed on the careers list. Apply form not opened,
+    so a hidden closure is not excluded.
+  status: holds with caveat
+- conclusion: Record figures 143 million and 1,021 are wrong
+  attack: 143 million may be cumulative; 1,021 may include contractors or acquired companies
+  result: 'Round one: no source read supports either. Round two: Vendasta bought several companies, so
+    a larger count is possible, but BDC says 600 in August 2026. Narrowed to unverified, not wrong.'
+  status: narrowed to unverified
+- conclusion: P1 partner activation is the top problem
+  attack: 'Strongest skeptic case: activation roles are standard growth hiring; no public data shows low
+    activation; a GTM Engineer owns internal sales systems, not partner usage.'
+  result: 'Round one: case holds on evidence, there is no activation number. Round two: the posting names
+    renewal and churn triggers and billing joins, which touches partner health; hiring of activation roles
+    shows it matters to the business. Survives narrowed to a conditional mechanism, label inferred.'
+  status: survives narrowed
+- conclusion: P2 renewal triggers need a new system
+  attack: Customer success tools already do this; the posting may describe an old process
+  result: 'Round one: cannot be tested, no tool list. Round two: posting lists CRM, billing, marketing
+    automation as separate tools to connect, which implies joins are not automatic yet. Untested, kept.'
+  status: untested
+- conclusion: 'Specificity test: swap HighLevel into P1'
+  attack: Any resale platform has partner activation
+  result: The minimum spend rule with no rollover and non-qualifying marketplace spend is Vendasta specific;
+    the join of those to renewal is company specific.
+  status: holds
+- conclusion: Build proposal
+  attack: Without real data it proves nothing about need
+  result: Agreed; stated in the build access levels. Sharing a design plus synthetic replay is the honest
+    scope.
+  status: holds, limited

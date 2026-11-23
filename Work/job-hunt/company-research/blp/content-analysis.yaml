@@ -1,0 +1,12 @@
+checked: '2026-11-14'
+verdict: not assessed. The company's own content channels could not be read, so no strong, mixed or generic grade is given.
+sample_actually_read:
+- {item: blp.digital homepage, owner: company, retrieval: opened and read (summary), date: 2026-11-14, observation: 'specific numbers and named customers (FREITAG, Witzig Alteco, Hägele, Pfeiffer), function and industry pages; messaging "Business processes that run themselves" and "System of Action". Page text is claim only.'}
+- {item: Bilanz 2022 profile, owner: press, retrieval: opened and read (summary), date: 2022-10-24, observation: 'earned media, founders named, history only'}
+- {item: swissinfo April 2026, owner: press, retrieval: opened and read (summary), date: 2026-04, observation: 'founder quoted on growth and United States ambition'}
+- {item: partner case study (copebit) and one pager (one resource), owner: implementation partners, retrieval: snippet only, observation: 'partners describe BLP; the FREITAG story is not told on the company site in what was found'}
+- {item: swisspreneur podcast episode 344 with Tim Beck, owner: third party podcast, retrieval: title only in a search result, observation: 'founder does public interviews; content not heard'}
+not_reached: [company and founder posts on LinkedIn and X, YouTube, blog, resources page (four guessed paths returned not found), newsletter, events]
+what_can_be_said: the company appears in press and partner material; whether it publishes its own content at a steady cadence is unknown. Commercial effect of any content is unknown.
+signal_for_the_role: the posting does not mention content or marketing operations work; the hire touches data and automation, not content.
+evidence_that_would_change_the_judgment: eight to ten recent LinkedIn posts from the company page and Tim Beck, and the sitemap of blp.digital

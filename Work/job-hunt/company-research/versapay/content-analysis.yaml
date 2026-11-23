@@ -1,0 +1,34 @@
+checked: '2026-11-14'
+sample: 'Homepage (read), Refresh Miami article (read), search excerpts of press releases, review sites and rival comparison posts. NOT reached: the Versapay blog (path tried returned 404, real address not found), LinkedIn (403), X, YouTube, webinar pages, gated reports. No post body from the company blog was read.'
+channels:
+- channel: Research reports (Cash Flow Clarity Report with Wakefield Research, State of Accounts Receivable Automation)
+  owner: company
+  grade: strong for the sample
+  why: 'An annual commissioned report with headline statistics (69 percent saw more late payments) feeds press releases and sales; consistent with a sales led brand. Gated or not, unknown.'
+  confidence: low to medium
+- channel: Customer stories
+  owner: company
+  grade: mixed
+  why: 'Named results (Laticrete $6 million, TireHub 200 hours a week) but only two seen; whether they cover the three target industries is unknown.'
+  confidence: low
+- channel: Rival comparison pages (versus HighRadius, versus Billtrust)
+  owner: company
+  grade: unknown
+  why: 'Pages exist with pointed titles; content not read and search position unmeasured.'
+  confidence: low
+- channel: Press releases (Chief Sales Officer, Chief Financial Officer, product news such as Virtual Card Connect, network milestones)
+  owner: company and wire services
+  grade: mixed
+  why: 'Regular leadership and product announcements; effect on pipeline unknown.'
+  confidence: low
+- channel: Third party review sites (G2 badge December 2025, Capterra)
+  owner: customers
+  grade: moderate
+  why: 'G2 4.1 from 95 reviews and Capterra 4.4 from 29; thin review volume against HighRadius and Billtrust is unmeasured.'
+  confidence: low
+- channel: Founder or executive voice on LinkedIn
+  owner: executives
+  grade: not assessed
+  why: 'LinkedIn blocked; the chief executive named in 2024 and new sales and finance leaders may post, unverified.'
+  confidence: none
+note: 'The content system serves a sales led, mid market finance buyer. It is not a developer audience.'

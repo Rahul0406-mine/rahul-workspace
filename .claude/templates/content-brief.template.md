@@ -1,10 +1,10 @@
 ---
 # content-brief.template.md: the brief for one post, written by the plan-content pipeline.
-# Copy to Work/posts/drafts/<date>-<slug>-brief.md and fill every heading. Empty is not allowed; write "none" plus a reason.
+# Copy to Work/content-creation/drafts/<date>-<slug>-brief.md and fill every heading. Empty is not allowed; write "none" plus a reason.
 # The draft pipeline reads this brief. Facts come only from the source; nothing is written as Rahul's words.
-angle:          # the angle id and sentence from Work/posts/angles.md
+angle:          # the angle id and sentence from Work/content-creation/angles.md
 source:         # the study note path, or the record path of Rahul's work
-voice_source:   # Work/posts/voice-and-audience.md, or "draft-post voice references" while that file holds headings only
+voice_source:   # Work/content-creation/voice-and-audience.md, or "draft-post voice references" while that file holds headings only
 platforms:      # linkedin, x or both, as Rahul picked
 format:         # text, carousel, thread or video
 status: brief   # brief | confirmed (after Rahul confirms)

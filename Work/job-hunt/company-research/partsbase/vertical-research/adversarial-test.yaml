@@ -1,0 +1,35 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The company is an aviation parts marketplace
+  attack: The name could be a different or defunct company
+  result: The home page, the posting and the press release agree on identity and on the same product names.
+  status: holds
+- conclusion: The role is open now
+  attack: The listing could be stale or closed on the apply side
+  result: Board listing read 2026-11-19 shows it listed and published 2026-11-11. The apply page body is script rendered and the form was not read, so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: The company is growing its sales team
+  attack: Postings from February are still listed, so several could be evergreen
+  result: Account executive postings run from February to October but five are from September and October and customer success and artificial intelligence roles are from mid November. Growth is the likelier reading, evergreen postings cannot be excluded.
+  status: holds, inferred
+- conclusion: Scale of 6,500 companies is roughly right
+  attack: The figure has moved over time and the site counters read zero
+  result: Three company sources give 7,400 (2023), 6,500 and 6k+ (2026). Counts may measure different things. No independent number.
+  status: weak
+- conclusion: Partsbase and ILS are the two largest
+  attack: The source is a vendor blog and undated
+  result: A second article (Aviation Week) frames Partsbase as large but only repeats Partsbase's claims. No independent market share.
+  status: weak
+- conclusion: Rahul has a fit gap on marketing and sales partnership
+  attack: No years are stated, and aviation background is optional
+  result: The gap is on the kind of experience (marketing judgment, HubSpot custom objects, attribution, Sales track record), not on years. Whether proof of work substitutes is the company's call. Location does not reject.
+  status: holds
+- conclusion: Problems ranked first (subscriber conversion and signal capture) are the biggest
+  attack: Ranking rests on one vendor article and the posting text
+  result: Rank rests on inference. Ownership, revenue and funnel numbers were not found, so size is unmeasured.
+  status: weak
+- conclusion: Rahul is eligible from India
+  attack: The text says Remote-United States and the company hires in Malaysia
+  result: Neither shown. Unknown stays unknown.
+  status: unresolved

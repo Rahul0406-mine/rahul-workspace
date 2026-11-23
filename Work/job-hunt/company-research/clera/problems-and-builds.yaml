@@ -1,0 +1,28 @@
+checked: '2026-11-19'
+ranking_rule: "Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures. Problems 1 to 3 concern Clera the company; problem 4 concerns the unnamed client in the posting."
+problems:
+- rank: 1
+  problem: "Two sided cold start: Clera must keep landing paying startups so candidates see real roles, while the paying side only pays on a hire. Startup supply and the share of introductions that become hires decide revenue."
+  size: 5
+  impact: 5
+  label: inferred from the pay on hire model and the board of 286 mixed postings
+  build: "A startup outreach and enrichment system: list of venture backed startups hiring GTM and engineering roles (from public job boards), scored by funding stage, role count and location, with a sequence and a one page pitch, tested on a small sample and reported in a sheet. Hypothetical on public data."
+- rank: 2
+  problem: "Trust gap with startups: public numbers conflict, the fee model is not on the company's own pages and the board shows postings for companies that are not named."
+  size: 4
+  impact: 4
+  label: observed inconsistency, inferred effect
+  build: "A claim and proof tracker for Clera's public numbers plus a one page buyer facing proof sheet template (dated counts, sample introductions, time to interview), built from public pages only."
+- rank: 3
+  problem: "Fast copy competition from Jack and Jill, Wellfound and Paraform with the same promise."
+  size: 4
+  impact: 4
+  label: claimed, excerpts
+  build: "A competitor monitor on pricing, launches and comparison pages, feeding a weekly summary."
+- rank: 4
+  problem: "The unnamed reinforcement learning infrastructure client needs outbound to machine learning engineers and researchers who ignore generic outreach and need credible technical messaging; no existing system is visible."
+  size: 4
+  impact: 5
+  label: claimed in the posting, company unknown
+  build: "Outbound design for technical buyers: a Clay table that finds teams working on reinforcement learning environments and evaluations from public sources, enriches contacts, scores fit and drafts messages per buyer role. Cannot be tailored until the employer is known."
+decision_evidence: "Builds are conditional proposals. No build is started without a confirmed employer, because the posting does not name one."

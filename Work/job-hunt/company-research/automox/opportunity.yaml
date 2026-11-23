@@ -1,0 +1,30 @@
+company: Automox
+checked: '2026-11-19'
+role:
+  title: Go-To-Market Engineer
+  department: Growth team in Marketing (posting text)
+  reports_to: not stated
+  posting_id: "greenhouse:5478171008"
+  apply_url: https://job-boards.greenhouse.io/automox/jobs/5478171008
+  title_class: core title (GTM Engineer)
+  pay: "150000 to 160000 USD base, plus bonus, equity and benefits (posting)"
+status_now:
+  open: true
+  evidence: "Greenhouse public board interface listed it 2026-11-19; first published and updated 2026-11-10; apply page read: active Apply button and form, no closing date"
+  label: observed
+  apply_form: "Name, email, phone, country, resume (required), cover letter optional, LinkedIn profile (required), website, plus questions on legal ability to work in the United States and visa sponsorship now or later"
+workplace:
+  posting_location: Remote - US
+  text: "Fully distributed company of remote employees. Does not hire in California or the New York metro."
+  eligibility: "Posting says it cannot sponsor work visas and requires a federal, state and county background check plus a local in-person verification. India is not mentioned. India eligibility unknown; the sponsorship and background check lines point against it but the company has not been asked. Location does not reject the role."
+requirements:
+- "Production TypeScript and Python with tests and continuous integration and delivery"
+- "Large language model applications in production on Anthropic and OpenAI interfaces"
+- "Model Context Protocol servers with single sign-on or OAuth and least privilege"
+- "Agent workflows with evaluation and human review"
+- "Integrations with Salesforce, HubSpot, Gong, Outreach"
+- "SQL and PostgreSQL including embeddings and vector search"
+- "Amazon Web Services: ECS or EC2, RDS, S3, CloudFront, IAM, GitHub Actions"
+- "Years of experience: no number asked (observed, none in text)"
+nice_to_have: "Claude Code, Codex, Next.js, BigQuery, Okta, Terraform, llms.txt, endpoint management or security background"
+fit_read: "Builder role weighted to software and artificial intelligence engineering more than marketing operations. Heavy on production engineering and cloud. Gap is Rahul's production record, not the title. Applications deferred."

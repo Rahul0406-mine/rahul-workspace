@@ -1,0 +1,66 @@
+checked: "2026-11-14"
+claims:
+- id: dept-c01
+  claim: "The role is open now, with an Apply button and no closing date"
+  evidence: "observed, apply page and board API, 2026-11-14"
+  source: dept-s01
+- id: dept-c02
+  claim: "The employer title is Forward Deployed AI Engineer; the title GTM Engineer for Future Customer Journey comes from the curator board"
+  evidence: "observed, board API title field; curator title from workspace record"
+  source: dept-s02
+- id: dept-c03
+  claim: "DUH is the Greenhouse office value (id 51973, no location) and appears on this one job among 186; it is not a named team or brand on any DEPT page read"
+  evidence: "observed, board API; meaning inferred, not explained by DEPT"
+  source: dept-s02
+- id: dept-c04
+  claim: "The role sits in the Strategy department inside Global AI Strategy and Solutions and serves the Future of the Customer Journey offer"
+  evidence: "observed, posting text and department field"
+  source: dept-s01
+- id: dept-c05
+  claim: "The hire builds agentic components, prototypes and internal tools for growth and strategy teams, partly billable on client projects"
+  evidence: "claimed, posting"
+  source: dept-s01
+- id: dept-c06
+  claim: "Hybrid in London, 2 office days; right to work in the United Kingdom without sponsorship is a required form question"
+  evidence: "observed"
+  source: dept-s01
+- id: dept-c07
+  claim: "DEPT calls itself The Growth Invention Company and says 4,000+ people in 30+ locations"
+  evidence: "claimed, company site"
+  source: dept-s03
+- id: dept-c08
+  claim: "Future of the Customer Journey is one of three AI Transformation offers and is described as half-human, half AI"
+  evidence: "observed, company page; buyers not stated"
+  source: dept-s04
+- id: dept-c09
+  claim: "Headcount conflicts: 4,000+ (company), 4,770 (workspace record, untraced), 5,001 to 10,000 (database), over 2,500 (2023 report)"
+  evidence: "conflict between dept-c07 and third party numbers; definitions and dates differ"
+  source: dept-s03, dept-s11, dept-s08
+- id: dept-c10
+  claim: "DEPT report (June 2026) says brands must treat AI systems as a second audience (business to agent); VP of emerging tech Isabel Perry warns fragmented brands risk becoming invisible"
+  evidence: "claimed, company report as quoted in trade press"
+  source: dept-s05
+- id: dept-c11
+  claim: "Carlyle took a majority stake in 2020; reports in 2022 and 2023 said Carlyle explored a sale; none confirmed"
+  evidence: "third party claim"
+  source: dept-s07, dept-s08
+- id: dept-c12
+  claim: "Revenue about 440 million pounds in 2023; AI services more than a third of revenue (2024)"
+  evidence: "third party claim, search summary only"
+  source: dept-s06, dept-s11
+- id: dept-c13
+  claim: "Several 2026 Glassdoor reviews describe repeated layoff rounds, low pay and London management complaints; one page shows 3.1 of 5 from 535 reviews"
+  evidence: "claimed, anonymous, weak; page not opened (403)"
+  source: dept-s09
+- id: dept-c14
+  claim: "DEPT has 186 open roles including 18 in Engineering and 8 in Strategy; an AI Consultant role is listed across seven cities including London and an AI Engineer role in four eastern European cities"
+  evidence: "observed, board API"
+  source: dept-s02
+- id: dept-c15
+  claim: "Agencies and AI vendors use forward deployed titles for builders embedded with client or marketing teams"
+  evidence: "claimed, vendor and consultancy blogs"
+  source: dept-s13
+- id: dept-c16
+  claim: "GEO tools (Profound, Peec AI, Scrunch, AthenaHQ, Otterly, Semrush, Ahrefs) sell AI visibility measurement as software; Scrunch is now part of Sitecore"
+  evidence: "claimed, mostly vendor comparisons"
+  source: dept-s12

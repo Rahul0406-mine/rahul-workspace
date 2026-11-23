@@ -1,0 +1,28 @@
+checked: '2026-11-14'
+purpose: Try to break each conclusion, two rounds. No independent reviewer ran this; the same researcher attacked each point.
+tests:
+- conclusion: The role is open now
+  round_1: {attack: The portal may keep dead postings up, result: page shows closing date 26 December 2026 and posted 5 November; apply button goes to login, status: holds for the page}
+  round_2: {attack: The role may be filled internally already, result: no source can show this; internal hires are not visible, status: untested}
+  verdict: holds with caveat
+- conclusion: ELMO is not listed (contradicts the brief)
+  round_1: {attack: A relisting may have happened after 2023, result: no search result mentions a new listing; the home page does not mention one, status: holds}
+  round_2: {attack: Search snippets can be wrong, result: investsmart, marketscreener, law firm and news sources agree on the dates, status: holds}
+  verdict: holds; the filings themselves were not opened
+- conclusion: Problem 1, competition with Employment Hero for the same mid-sized buyer
+  round_1: {attack: ELMO may be a stable incumbent with a loyal base, so rivalry is not a problem, result: no retention or win rate is public; stakes are conditional, status: survives narrowed}
+  round_2: {attack: Directories list many rivals so Employment Hero is not special, result: it is the most named and the best funded; but lists are aggregator output, status: survives narrowed}
+  verdict: kept as conditional stake, worded as pressure not failure
+- conclusion: Problem 2, signals in disconnected tools reaching reps as noise
+  round_1: {attack: Every software company says this in a posting; swap in another company, result: the posting names ELMO's stack and five owning teams; the specifics (Demandbase, HockeyStack, Gong, Marketo with Salesforce and a Lead Enterprise Solutions Architect) are this company's, status: passes specificity partly}
+  round_2: {attack: A posting proves requested work, not a failing process, result: agreed; it proves the company wants the work done and sees the problem, status: survives as stated by the company, not as measured loss}
+  verdict: holds as company stated
+- conclusion: Problem 3, new business growth may be capped by an Australia and New Zealand only market
+  round_1: {attack: ELMO may be expanding to the United Kingdom, result: the compliance line names the United Kingdom, which weakly suggests it; customer count shows only Australia and New Zealand, status: weak}
+  round_2: {attack: 2,000 customers of a possible tens of thousands of mid-sized firms is not a ceiling, result: no market size source read, status: untested}
+  verdict: stays low confidence, labelled untested
+- conclusion: Review complaints show a payroll handoff weakness
+  round_1: {attack: Two statements from snippets, result: far too thin to rank high, status: fails as a headline}
+  round_2: {attack: Maybe fixed, result: not checked, status: stays low rank with gap label}
+  verdict: low rank retained, not a headline
+what_changed: Problem 3 and the review problem were kept low; the listing finding was kept firm; the top problem was reworded from rivalry causing loss to rivalry pressure with unknown exposure.

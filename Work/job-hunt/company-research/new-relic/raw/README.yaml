@@ -1,0 +1,11 @@
+checked: '2026-11-14'
+saved: nothing saved as raw files; all pages were read through the fetch tool, which returns a summary
+read_pages:
+  - https://job-boards.greenhouse.io/newrelic/jobs/5436245008 (returned board index, 44 jobs)
+  - https://newrelic.com/about (summary)
+  - https://newrelic.com/about/leadership (summary)
+  - https://newrelic.com/blog (summary, newest post 2026-11-09)
+  - https://www.builtinchicago.org/job/gtm-ai-engineer-automation-ai/11601323 (summary, removed notice)
+not_reachable:
+  - Greenhouse application programming interface (404), the 4dayweek copy (404), the employer posting text, the application form
+  - search results were excerpts only

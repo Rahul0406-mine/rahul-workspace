@@ -12,7 +12,7 @@ upstream_pipelines:
   - discover
 inputs:
   - {name: Source, path: the chat, required: true, made_by: Rahul}
-  - {name: Angles file, path: Work/posts/angles.md, required: true, made_by: study skill and discover}
+  - {name: Angles file, path: Work/content-creation/angles.md, required: true, made_by: study skill and discover}
 responsible: main session
 skills:
   - study
@@ -23,24 +23,24 @@ steps:
     done_by: main session
     reads:
       - the source
-    does: Run the study skill on the source. It checks for an existing note, writes or updates the study note, appends three angles to angles.md and updates the Second Brain index and log.
+    does: Run the study skill on the source. It checks for an existing note, writes or updates the study note, appends three angles to angles.md and updates the brain index and log.
     writes:
-      - Second Brain/study/<type>--<slug>.md
-      - Work/posts/angles.md
-      - Second Brain/index.md
-      - Second Brain/log.md
+      - Brain/MACHINE/knowledge/study/<type>--<slug>.md
+      - Work/content-creation/angles.md
+      - Brain/MACHINE/knowledge/index.md
+      - Brain/MACHINE/knowledge/log.md
     check: The study note exists with its source and studied date, and three new angles link to it.
   - name: Report what is unverified
     done_by: main session
     reads:
-      - Second Brain/study/<type>--<slug>.md
+      - Brain/MACHINE/knowledge/study/<type>--<slug>.md
     does: Tell Rahul the note path, the three angles and anything in the note that could not be checked against the source.
     writes: []
     check: The report names the note path and lists unverified points, or says there are none.
 output:
-  - {path: Second Brain/study/<type>--<slug>.md, format: markdown, versioned: false}
-  - {path: Work/posts/angles.md, format: markdown, versioned: false}
+  - {path: Brain/MACHINE/knowledge/study/<type>--<slug>.md, format: markdown, versioned: false}
+  - {path: Work/content-creation/angles.md, format: markdown, versioned: false}
 approval: none
 failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed.
 done_when: The study note exists and its three angles are in angles.md with status idea.
-evidence: The study note, the new angles and the one line in Second Brain/log.md.
+evidence: The study note, the new angles and the one line in Brain/MACHINE/knowledge/log.md.

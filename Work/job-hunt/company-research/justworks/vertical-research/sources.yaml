@@ -1,0 +1,45 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  what: Greenhouse board API record and saved description of job 8383270
+  url: https://boards-api.greenhouse.io/v1/boards/justworks/jobs/8383270
+  read: in full (record, plus description from the workspace posting record)
+  saved: raw/greenhouse-job-8383270.json
+- id: s-02
+  what: Greenhouse board list, 108 jobs, and department list
+  url: https://boards-api.greenhouse.io/v1/boards/justworks/jobs
+  read: in full (titles, locations, update dates)
+  saved: raw/greenhouse-board-list-2026-11-19.json
+- id: s-03
+  what: Sacra company profile of Justworks
+  url: https://sacra.com/c/justworks
+  read: in full through WebFetch summary; internal figure inconsistencies noted by the page itself (payroll 27 versus 31 billion)
+  note: third party; financials date from 2021 and 2024
+- id: s-04
+  what: Web search summary of company size (Built In, Simplify, Kustiq, Capterra)
+  read: search result summary only, pages not opened
+- id: s-05
+  what: Senior Manager Growth Marketing Automation and AI posting copy on a job aggregator
+  url: https://jobs.thrivecap.com/companies/justworks/jobs/92746520-director-marketing-operations
+  read: in full via WebFetch (page title differs from the url slug; the url slug says Director Marketing Operations)
+- id: s-06
+  what: Other Justworks greenhouse postings read through the board API (Marketing Campaign Operations and Automation Manager, Marketing Operations Manager Funnel and Lifecycle, Revenue Enablement Programs Manager, Senior AI Enablement and AI Engineer roles, Senior Manager AI Enablement, General Manager GTM Strategy, Manager Analytics, Market Researcher, SDR)
+  read: first 900 characters of each description only
+- id: s-07
+  what: Web search summaries of Justworks 2026 news (MCP update 2026-07-16, Electric.ai 2026-08-04, Checkr 2026-10-19, Via acquisition 2023-09-12, February 2025 layoffs)
+  read: search result summaries; the company update pages could not be fetched (host not resolvable) and press pages blocked
+- id: s-08
+  what: Comparison and alternatives articles (Rippling blog, fitsmallbusiness, peoplemanagingpeople, G2 compare)
+  read: search summary only; mostly affiliate style sites
+- id: s-09
+  what: Review sites (G2, GetApp, Capterra, Trustpilot)
+  read: search summary only, no review text read in full
+- id: s-10
+  what: Justworks blog, newsroom, research and webinars, as returned in search
+  read: titles and snippets only; the pages returned HTTP 403
+- id: s-11
+  what: Via acquisition press pages
+  read: search summary only
+- id: s-12
+  what: justworks.com (home, about-us, careers, pricing, press, llms.txt, newsroom)
+  read: not reached; Cloudflare challenge, HTTP 403 to curl and WebFetch on 2026-11-19

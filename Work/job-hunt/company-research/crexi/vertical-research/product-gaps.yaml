@@ -1,0 +1,24 @@
+checked: '2026-11-14'
+note: Hypotheses from public pages and review excerpts, each to be tested. Not proven company failures.
+gaps:
+- id: cx-g01
+  gap: Quote-only pricing for PRO with annual contracts that auto-renew; reviewers report cancellation difficulty, collections and persistent sales calls. This feeds complaints and weakens brand trust with the brokers it sells to.
+  label: claimed, weak sources (s-25, s-26)
+- id: cx-g02
+  gap: Data quality for off-market owner prospecting is disputed (one G2 reviewer calls Intelligence a waste of money; another says comparable sales from appraisals were missing). Reonomy and CoStar compete on this.
+  label: claimed (s-24)
+- id: cx-g03
+  gap: AI answers need source traceability and trust; the company markets source-linked facts and a beta label, showing it knows hallucination is the buying objection. Effect unmeasured.
+  label: claimed, observed in company copy (s-08, s-09)
+- id: cx-g04
+  gap: Territory overlap and churned-lead recycling in the sales team (one review), meaning routing and ownership rules may be weak. A go-to-market engineer could fix routing, deduplication and ownership.
+  label: claimed, single anonymous review (s-20)
+- id: cx-g05
+  gap: First party marketplace activity is rich but, per the posting, needs to be turned into signals reps actually use; that implies it is not yet fully used.
+  label: claimed by company (s-01)
+- id: cx-g06
+  gap: Litigation with CoStar over listing images creates content provenance risk for a marketplace that depends on listing data.
+  label: observed case, claimed allegations (s-17, s-19)
+- id: cx-g07
+  gap: AI tools are sold only to PRO and Intelligence subscribers (Build and Edit free), so AI is an upsell lever; no evidence found of usage based upsell targeting.
+  label: observed, inferred (s-06)

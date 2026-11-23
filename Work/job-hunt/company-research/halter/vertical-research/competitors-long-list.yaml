@@ -1,0 +1,36 @@
+checked: '2026-11-19'
+note: Rivals for the product (cattle collars). The role is internal, so competitors matter for pricing and planning, not for the role's own scope. Entries marked unverified come from general knowledge with no page read in this study.
+competitors:
+- name: Vence (Merck Animal Health)
+  type: virtual fencing for cattle
+  note: Named by Halter's chief executive. Collars leased with a base station; extension tables show roughly 310 to 350 dollars per collar including first year subscription and 10,000 to 12,500 dollars per base station.
+  evidence: claimed, search excerpts (s-06, s-08)
+- name: Nofence
+  type: virtual fencing, Norway origin, collars purchased with subscription
+  note: Extension and press excerpts give about 329 dollars per collar plus subscription; first year subscription free in one source.
+  evidence: claimed, excerpts (s-08)
+- name: eShepherd (Agersens)
+  type: virtual fencing, purchase model
+  note: Price in extension table garbled; not confirmed.
+  evidence: claimed, excerpt (s-08)
+- name: Monil
+  type: virtual fencing, purchase model
+  evidence: claimed, one excerpt (s-08)
+- name: Grazemate
+  type: autonomous drone herding without collars (Y Combinator startup)
+  evidence: claimed, chief executive via TechCrunch (s-06)
+- name: Not changing anything (physical fencing, quad bikes, dogs, labour)
+  type: status quo
+  note: Chief executive calls this the biggest competition; physical fence cost comparison papers from university extension services exist.
+  evidence: claimed (s-06)
+- name: Dairy herd monitoring collars and ear tags (Allflex or SenseHub by MSD, Nedap, CowManager, Afimilk, Lely)
+  type: heat and health monitoring for dairy
+  note: Overlaps Halter's heat detection and health alerts; not read in this study.
+  evidence: unverified, general knowledge (s-10)
+- name: smaXtec (rumen bolus), Moocall and Ceres Tag
+  type: health, calving or tracking devices
+  evidence: unverified, general knowledge
+- name: Satellite and GPS livestock tracking tags
+  type: location only
+  evidence: unverified, general knowledge
+not_checked: current pricing for Halter versus these; farmer reviews; market share.

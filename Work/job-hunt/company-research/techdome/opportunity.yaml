@@ -1,0 +1,30 @@
+company: Techdome
+checked: '2026-11-14'
+role:
+  title: GTM Engineer (Paid Growth and Go-To-Market); aggregator title "GTM Engineer Performance Marketing"
+  title_class: core title (GTM Engineer) by workspace rule; the duties are paid media performance marketing
+  apply_url: https://techdome.keka.com/careers/jobdetails/168676
+status_now:
+  open: false
+  evidence: 'Apply page fetched 2026-11-14 says "The Job posting is not available anymore" and the job "may be deleted or hidden". The workspace record logged HTTP 404 on 2026-11-11. Two aggregator copies (Talentmate, dated 2026-09-16 and 2026-09-27) say "no longer accepting applications". The company careers page lists 25 roles and none is a GTM or growth role.'
+  label: observed
+  caveat: A role could be reposted; a Weekday listing and Indeed company jobs page were not read (Indeed returned 403).
+workplace:
+  location: Hyderabad (aggregator) or Hyderabad or Indore (workspace record)
+  mode: not stated in any copy read (onsite, hybrid or remote unknown)
+  label: observed absence; the company hub in Indore is described as a "hybrid engineering pod" which says nothing about this role
+  note: Several other Techdome roles list Remote, so remote is not ruled out for future roles.
+pay:
+  stated: none; copies say "competitive, performance-linked pay"
+  inside_accepted_band: unknown
+  label: observed absence
+eligibility:
+  india_eligibility: "India located; Rahul is India based so eligibility is not the issue (source: posting location)"
+  experience_asked: 2.5 or more years in digital or performance marketing with advanced Meta Ads skill (aggregator copy)
+  label: claimed
+duties_observed_from_aggregator:
+- Run campaigns on Meta, Google, LinkedIn; own Meta Ads targeting, creative iteration, bid strategy
+- Manage live budgets for efficiency and return; track click rate, cost per click, cost per acquisition, return on ad spend in Google Analytics 4
+- Maintain tracking with Google Tag Manager, pixels, conversion events; build the funnel; keep customer relationship data current; use AI tools for copy and creative
+- Nice to have: Mixpanel or Amplitude, GTM automation, SQL basics
+fit_read: "This is a performance marketing role under a GTM Engineer title, closer to paid media buyer than to workflow engineering (Clay, scoring, routing). Rahul has no marketing background, so the asked experience is a real gap. Verdict: role closed, low match; company stays on a watch list only."

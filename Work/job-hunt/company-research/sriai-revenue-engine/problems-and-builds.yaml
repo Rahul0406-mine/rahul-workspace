@@ -1,0 +1,34 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul experience never lower a rank or a build (decision 237). All are conditional risks, not proven failures.
+labelling: Every build is hypothetical, built on synthetic or public data, claims no SriAI internal access.
+problems:
+- rank: 1
+  problem: 'The conversion and speed claims have no evidence the buyer can check, so a travel agency owner has no reason to pay beyond the festive price.'
+  size: 5
+  impact: 5
+  label: observed absence, inferred impact
+  build: 'A response-time and conversion calculator on synthetic enquiry data: shows what a 60 second reply versus a 30 minute reply could change, with every assumption named and the study source linked. Proves nothing about SriAI results.'
+- rank: 2
+  problem: 'Easy to copy: scoring and WhatsApp replies exist in many cheaper tools and in do-it-yourself Make.com flows.'
+  size: 5
+  impact: 4
+  label: inferred
+  build: 'A competitor comparison grid for Indian travel agency buyers from public vendor pages, with unverified fields marked.'
+- rank: 3
+  problem: 'Automated calls and WhatsApp in India need consent and clean data handling; mistakes block sales and carry legal risk.'
+  size: 4
+  impact: 4
+  label: observed (site notes), inferred
+  build: 'A consent-gated outreach flow design using sample leads: opt-in capture, logging, opt-out, send rules. Design plus a small working version on synthetic leads.'
+- rank: 4
+  problem: 'No feedback loop of qualified leads to Meta yet, so ad spend is not optimised on quality.'
+  size: 3
+  impact: 3
+  label: claimed roadmap
+  build: 'A mock lead qualification to Meta conversions application programming interface event mapper with a test payload, on synthetic data.'
+- rank: 5
+  problem: 'Implementation is a four-hour manual session per customer; that does not scale with a growing client list.'
+  size: 3
+  impact: 3
+  label: claimed (four-hour session), inferred
+  build: 'A reusable onboarding checklist and webhook test harness for Make.com based setups.'

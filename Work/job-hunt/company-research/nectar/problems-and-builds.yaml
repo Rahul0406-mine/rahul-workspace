@@ -1,0 +1,107 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size plus impact (decision 237). Difficulty and Rahul experience never lower a rank.
+  All are conditional, not proven failures. Missing public information is a research gap.
+problems:
+- rank: 1
+  id: nectar-p1
+  problem: The first GTM Engineer may have to build outbound, internal tools and a trusted scoreboard for a revenue
+    team that is being hired fast, with consumer brand inboxes already full of AI emails
+  size: 5
+  impact: 5
+  size_reason: see master document section 7
+  label: claimed (posting) and inferred
+  build: Build A
+- rank: 2
+  id: nectar-p2
+  problem: Attribution (100 million dollars attributed to social) may meet buyer scrutiny because all proof is self-reported
+    and no independent reviews were found
+  size: 5
+  impact: 4
+  size_reason: see master document section 7
+  label: claimed and unknown
+  build: Build B (conditional)
+- rank: 3
+  id: nectar-p3
+  problem: Using consumer conversation data for Nectar own outbound may raise consent and platform rules, which
+    can limit the very edge the posting names
+  size: 3
+  impact: 4
+  size_reason: see master document section 7
+  label: inferred; unknown terms
+  build: Check terms first
+- rank: 4
+  id: nectar-p4
+  problem: A crowded category of incumbents (Sprout, Sprinklr, Khoros, Emplifi) with rival comparison pages may
+    crowd Nectar out of search and answer engine results for alternatives queries
+  size: 4
+  impact: 3
+  size_reason: see master document section 7
+  label: inferred; position unmeasured
+  build: Possible measure of position
+- rank: 5
+  id: nectar-p5
+  problem: Pricing is demo only, so small brands and self-serve buyers may be unreachable; Nectar may choose that
+    on purpose
+  size: 3
+  impact: 3
+  size_reason: see master document section 7
+  label: observed (no price), inferred (effect)
+  build: none
+- rank: 6
+  id: nectar-p6
+  problem: Name collision with many other Nectar products and a redirecting nectar.social domain owned by another
+    company may confuse search and outbound replies
+  size: 2
+  impact: 2
+  size_reason: see master document section 7
+  label: observed
+  build: none
+- rank: 7
+  id: nectar-p7
+  problem: 'Internal tool sprawl: every team (sales, marketing, executives) asking for tools in days may create
+    unmaintained systems'
+  size: 3
+  impact: 3
+  size_reason: see master document section 7
+  label: inferred from posting wording
+  build: part of Build A
+builds:
+- for: nectar-p1
+  name: Conversation-signal outbound system with a scoreboard
+  what: A system that finds consumer brands whose public social replies are slow or unanswered, enriches the account,
+    drafts a short note that names the specific gap and a result Nectar already shows, routes it to a seller for
+    approval, and logs meetings and pipeline per play in one scoreboard. Drafts only; a human sends.
+  current_workflow: unknown
+  inputs_access:
+  - 'Level 1 real data: Nectar conversation and customer data, CRM (Salesforce named in posting), Gong calls (none
+    held)'
+  - 'Level 2 public proxy: public brand pages and response times on a few hundred brands, a sample of 20 to 50 only'
+  - 'Level 3 synthetic events: labeled synthetic for rule testing only'
+  what_is_hard: Linking a conversation signal to a buying account and a person; consent and platform terms; measuring
+    whether outbound lifts meetings versus baseline with a small team
+  outputs: Approved drafts in the sales tool, a ranked account list, a scoreboard of plays
+  decision_rule: Send only to accounts with a verified gap and a named buyer role; kill a play after a stated number
+    of sends without meetings; thresholds set from data
+  failure_modes:
+  - False gap (reply happened privately)
+  - Spam-like volume
+  - Wrong person
+  success_measure: meetings and pipeline per play; baseline unknown
+  stop_condition: terms of data use forbid it, or two plays show no lift
+  learning_needed:
+  - Clay, n8n, Salesforce basics
+  - outbound measurement
+  - social platform data rules
+  tests:
+    commercial: needs Nectar real data; public proxy cannot show value
+    policy: compare against a simple rule (all brands in beauty above a follower count)
+    technical: rules run and replay identically on synthetic events
+  who_did_what: Assistant designs; nothing here is Rahul work until he runs it and can explain it. No outreach sent;
+    share work first and obey the posting contact rule.
+- for: nectar-p2
+  name: Attribution audit view (conditional)
+  what: 'A public-proxy exercise: read each case-study claim, recompute any totals and list what an independent
+    buyer would need to verify.'
+  status: conditional, no build justified until buyers are shown to ask for it
+  stop_condition: no buyer scrutiny evidenced
+no_build_note: Problems 3 to 7 not selected; selection follows impact rank, no departure.

@@ -1,0 +1,214 @@
+company: BetterContact
+written: '2026-11-12'
+status: first pass, assistant written; review fix pass 2026-11-12 applied; not independently re-reviewed
+method_note: Forcing questions asked of the claims ledger. Every finding cites claim ids and states observed,
+  claimed, inferred or unknown. Many sources repeat one origin; counted once.
+where_sources_agree:
+- finding: Core strength is pay only for verified results plus a cheap entry price ($15), stated by the company
+    (page re-opened). Customers on G2 praise coverage and value (ten reviews read); a recruiter quote is second
+    hand.
+  claims:
+  - vr-bc-12
+  - vr-bc-24
+  - vr-bc-03
+  status: claimed, partly supported by independent customer statements
+- finding: 'Weaknesses named by competitor blogs: phone costs 10 credits, slow on large lists, cannot cancel
+    a started run, personal email domains excluded, weaker outside the United States, United Kingdom and Western
+    Europe. Customers on G2 confirm only slow lookups, no cancel and personal emails excluded (10 of 43 reviews);
+    they do not raise the phone cost or weak coverage. The rest is one chain of repetition by interested vendors,
+    not many tests.'
+  claims:
+  - vr-bc-10
+  - vr-bc-24
+  - vr-bc-25
+  status: claimed by interested third parties; three points partly confirmed by customers
+- finding: Buyers place BetterContact as a lower cost enrichment layer, often next to FullEnrich and Clay,
+    not as a platform.
+  claims:
+  - vr-bc-03
+  - vr-bc-07
+  - vr-bc-26
+  status: observed in several practitioner statements (vr-bc-26 is an X search, not a sample). A 42 Agency
+    report (vr-bc-17) says the same but is an agency view, not a practitioner.
+where_everyone_is_blind:
+- blind_spot: Nobody in the sources reports cost per verified match or incremental yield per provider. Fill
+    rate and credits are reported separately.
+  claims:
+  - vr-bc-19
+  - vr-bc-23
+  status: inferred from absence; two sources name the measure, none report it
+- blind_spot: Marketing figure (87 to 95 percent email find rate, reported by SyncGTM as BetterContact own
+    claim) has no independent test in these sources. A 99.5 percent accuracy figure from the first pass has
+    no source and is removed. The only usable-rate benchmark found is a competitor test on FullEnrich, not
+    BetterContact.
+  claims:
+  - vr-bc-33
+  - vr-bc-16
+  - vr-bc-14
+  status: unknown for BetterContact
+- blind_spot: 'The review ecosystem is itself contaminated: the aggregator judges about a third of mentions
+    promotional, and many reviews are written by rivals or affiliates.'
+  claims:
+  - vr-bc-02
+  - vr-bc-10
+  status: observed (aggregator count) and inferred
+industry_beliefs:
+- belief: More providers in the chain means better data.
+  falsifier: Verified incremental coverage from later providers is near zero, or the added records are wrong
+    at a similar rate.
+  evidence_against:
+  - vr-bc-14
+  - vr-bc-16
+  - vr-bc-19
+  evidence_for:
+  - vr-bc-06
+  - vr-bc-07
+  - vr-bc-03
+  status: contested; the strongest counter test is by a rival and uses Clay, not BetterContact
+- belief: Match or fill rate measures quality.
+  falsifier: Usable rate after bounces and wrong domain errors is far below fill rate.
+  evidence_against:
+  - vr-bc-16
+  - vr-bc-18
+  evidence_for: []
+  status: claimed by an agency citing a rival benchmark
+- belief: Pay only on verified results aligns the vendor with the buyer.
+  falsifier: Verification is shallow (syntax, catch-all checks) so verified records still carry wrong people
+    or stale employers; or revenue still rises with credits consumed.
+  evidence_against:
+  - vr-bc-20
+  - vr-bc-21
+  evidence_for:
+  - vr-bc-12
+  status: contested by rivals with interests (vr-bc-20 and vr-bc-21 re-opened; vr-bc-21 does not name BetterContact);
+    no direct BetterContact test found
+- belief: A waterfall is a product, not a skill.
+  falsifier: Buyers build their own chain with direct provider APIs and are satisfied.
+  evidence_against:
+  - vr-bc-18
+  - vr-bc-07
+  evidence_for:
+  - vr-bc-03
+  status: observed in practitioner comments; sample is small
+unbuilt_or_weakly_served_pains:
+- pain: Seeing which provider returned a value and how fresh it is, so a bad record can be traced.
+  claims:
+  - vr-bc-21
+  - vr-bc-22
+  status: 'claimed by a rival at category level (vr-bc-21); vr-bc-22 is weak: no page opened says BetterContact
+    shows no vendor per record, so opacity is inferred from absence'
+- pain: Controlling or previewing spend before a run starts (no cancel, phone credits, per country filter).
+  claims:
+  - vr-bc-10
+  - vr-bc-24
+  status: claimed by competitors; no cancel and phone country filter also named by G2 customers (vr-bc-24)
+- pain: A best guess result that stops the chain on a bad answer without any signal.
+  claims:
+  - vr-bc-18
+  status: single anonymous practitioner (vr-bc-18); general to the category
+what_winners_know_that_customers_dont_say:
+- hypothesis: Reviews and listicles in this category are largely written by vendors competing for the same
+    buyer, so buyers choose partly on seeded signals. Buyers will not say they were influenced by it.
+  claims:
+  - vr-bc-02
+  - vr-bc-10
+  status: inferred, hypothesis only
+- hypothesis: The founder says one big customer left for product reasons (scrappy user interface, five minute
+    runs, bugs, downtime) and returned after a rebuild. That is one customer, so whether product quality is
+    a general churn driver is unknown. The market talks about price and phone cost; speed and reliability may
+    matter more, but this is a hypothesis from one founder post and one aggregator summary.
+  claims:
+  - vr-bc-09
+  - vr-bc-05
+  - vr-bc-24
+  status: inferred from one founder post and one aggregator summary
+adversarial_test:
+  method: Strongest case against each selected problem and its proposed solution (solutions.yaml in the study),
+    argued as a skeptical investor would, then where it holds or fails. Two rounds each. Evidence is split
+    into evidence for the case against and evidence against that case. Done by the assistant alone; no independent
+    reviewer yet.
+  strength_note: Round one of the problem leans on vr-bc-10 (competing vendor, re-opened) and vr-bc-24 and
+    vr-bc-25 (G2, 10 of 43 reviews). vr-bc-11 is now the G2 reading itself. All are interested or partial;
+    none is a funnel measurement.
+  trial_activation_problem:
+  - round: 1
+    case_against: People stop after the free 50 credits because the product did not fit their list (coverage
+      by region, small companies, personal emails), or because phone costs 10 credits so five mobiles use the
+      trial. Follow up messages cannot fix fit; Clay, lemlist and other sequencers already automate follow
+      ups.
+    evidence_for_the_case_against:
+    - vr-bc-10 (competitor vendor lists coverage, personal email and phone cost limits)
+    - vr-bc-24 (G2 customers confirm personal emails excluded, slow lookups, no cancel)
+    - vr-bc-04 (mobile numbers dropped after a cleanup under the Telephone Consumer Protection Act)
+    evidence_against_the_case_against:
+    - vr-bc-25 (G2 customers do not raise the phone cost and call coverage a strength, so too costly and poor
+      coverage are weaker reasons than competitors say)
+    - 'vr-bc-12 (company page: 50 free credits, 10 per mobile, so the five mobile trial limit is real)'
+    - vr-bc-24 (reviewers are users who stayed; those who stopped are not in it, so it cannot test why people
+      stop)
+    result: Holds in part. Fit and slow lookups are named by customers; phone cost is named only by competitors.
+      Nothing here measures why trial users stop.
+  - round: 2
+    case_against: The founder says a big customer left for product reasons and returned after a rebuild, which
+      suggests activation problems were product driven and are partly fixed already, leaving less to gain from
+      a follow up system.
+    evidence_for_the_case_against:
+    - vr-bc-09 (founder, one customer, rebuild)
+    evidence_against_the_case_against:
+    - vr-bc-09 (the founder is not neutral, it is one customer, and says there is still plenty to do)
+    - 'vr-bc-05 (aggregator summary: late 2025 comments say accuracy and speed slipped, so quality problems
+      may persist)'
+    - vr-bc-24 (G2 reviews up to 2026-02 still name slow lookups and bugs)
+    result: Holds in part. It does not show that signup drop off is gone.
+  trial_activation_solution:
+  - round: 1
+    case_against: The activation ladder needs private product and billing events; without them it is a design
+      on paper. A weekly founder review of signups may be enough at this size, and customers describe the founder
+      team as responsive.
+    evidence_for_the_case_against:
+    - vr-bc-24 (G2 customers praise support responsiveness, so founder led handling may already work)
+    - vr-bc-26 (practitioners use it as a step in a stack, so signup level events may misread integration use)
+    evidence_against_the_case_against:
+    - vr-bc-28 and vr-bc-26 (entry through chains and the programming interface is real, which supports event
+      based over day based triggers)
+    - vr-bc-09 (the founder links churn to quality moments that a manual review would catch late)
+    result: Narrowed. Events beat day based messages for users who enter through a chain, but there is no market
+      evidence that the ladder beats the founder review.
+  - round: 2
+    case_against: Even if the ladder works technically, nothing shows trial stops are costly or that a follow
+      up changes behaviour; a synthetic test proves only that the rules run.
+    evidence_for_the_case_against: []
+    evidence_against_the_case_against: []
+    result: 'Cannot be tested from public sources: none of the 33 claims measures trial stops, funnel counts
+      or follow up effect. Stays a hypothesis until company funnel data exists.'
+  trial_activation_outcome: Narrow, do not drop. Any work must first split trial stops by reason (nothing found,
+    too costly, too slow, wrong fit) from a real funnel. Follow up automation only belongs to the segment that
+    found valid results and did not continue. Without funnel data the problem and the solution stay hypotheses.
+  inbound_routing:
+    status: dropped from this adversarial test
+    reason: None of the 33 claims concerns inbound or signal routing. The only related item is a competitor
+      point that BetterContact has no buying signals (SyncGTM, vr-bc-10 source), which is a product feature
+      gap, not the company internal routing problem; G2 customers did not raise it (vr-bc-24). Empty evidence
+      rounds were removed rather than padded. The study problem and solution for inbound routing stand on the
+      study evidence, not on this research.
+  inbound_routing_outcome: Unchanged. Market research does not test it. Do not use this vertical research as
+    support.
+limits:
+- Three Reddit threads, including the one titled Anyone still using Bettercontact, could not be opened. Their
+  text exists only as the aggregator quotes.
+- G2 was read in Chrome for the first 10 of 43 reviews only (vr-bc-24) and could not be re-fetched in the fix
+  pass; Capterra was blocked by a bot check; Trustpilot has no company page; incumbent earnings calls were
+  not tried. X was read (about 40 posts, vr-bc-26) but not re-read in the fix pass.
+- Most critical sources are competitors; most positive sources are reviews on affiliate sites. No independent
+  test of BetterContact accuracy was found.
+- Nothing here has been tested by buyer conversations; that remains Rahul only.
+next:
+- Open the three inaccessible Reddit threads with the Chrome tools if Rahul wants fuller quotes.
+- Read the remaining 33 G2 reviews with a signed in browser and note the low star reviews.
+closure_update:
+  checked_at: '2026-11-12'
+  summary: All eight written stories and ten visible G2 entries read. Buyer value includes maintenance and
+    integration burden. Activation and routing remain unmeasured hypotheses.
+  reading_copy: Work/job-hunt/master_docs/bettercontact.md
+  limits: Public retrieval and bounded analysis only; no buyer interviews, private operating data, production
+    test or whole-study approval.

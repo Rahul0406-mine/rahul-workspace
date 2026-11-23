@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+note: 'Gaps are inferences from public pages, not tested product defects. The product was not used.'
+gaps:
+- {id: kg-01, gap: 'Pricing is not public (links to a plans page, free start and free trial of prompt-based experimentation); buyers compare through third parties', evidence: homepage, type: observed}
+- {id: kg-02, gap: 'Customer proof on the homepage is logos and one Samsung story; no outcome numbers seen on the page read', evidence: homepage, type: observed, note: only homepage read}
+- {id: kg-03, gap: 'Rival-written comparison pages dominate searches for Kameleoon alternatives, so competitors frame the buying comparison', evidence: search results, type: observed}
+- {id: kg-04, gap: 'North America presence appears small relative to Europe (Toronto roles, expansion language); brand awareness and local case studies unknown', evidence: posting, listings, type: inferred}
+- {id: kg-05, gap: 'Prompt-based experimentation claims speed ("idea to test in minutes"); independent evidence is a 19 leader study by an agency named Speero, not opened', evidence: homepage, type: claimed}

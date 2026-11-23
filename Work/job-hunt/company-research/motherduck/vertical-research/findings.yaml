@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+findings:
+- id: md-f01
+  finding: The role is a lifecycle and marketing operations job with real build work (Clay, agents, SQL), written by a company that calls it go-to-market engineering in passing. It fits the accepted role definition by responsibilities and tools even though the title is Growth Marketer.
+  label: observed
+- id: md-f02
+  finding: The company sells to developers and data practitioners through a free tier, community content and events. The growth engine therefore depends on product signups and usage signals, which the role is meant to enrich, segment and nurture.
+  label: inferred from posting and home page
+- id: md-f03
+  finding: Product scope has widened in 2026 from a warehouse to an agent platform (Dives, Dive Apps, Flights, Agent Chat, Bring Your Own Compute, Azure, Amazon Web Services Marketplace). More audiences (founders, operators, software engineers, data teams) means more segments to define.
+  label: observed on home page and blog
+- id: md-f04
+  finding: Ownership and ecosystem risk. DuckDB, the engine under the product, is made by DuckLabs, which Amazon agreed to acquire in August 2026 and which holds equity in MotherDuck. Amazon also sells its own warehouses. Message and partner positioning could be affected; sources disagree on how.
+  label: claimed, secondary coverage
+- id: md-f05
+  finding: Growth is a three person team plus a performance marketer; the posting says "a three-person team move like a much bigger one". The new hire would be the fourth person and the only dedicated operator of enrichment and automation.
+  label: claimed
+- id: md-f06
+  finding: Pricing has three meters (seat style plan fee, compute per hour by instance, storage, plus AI units and Flights hours) and the paid tier is reported to have more than doubled; usage based bills are hard to predict for self serve developers.
+  label: observed on pricing page; price history claimed by one blog
+- id: md-f07
+  finding: Nothing found states customer count or annual recurring revenue; the Series B was in 2023 with an extension reported in 2025. Company health beyond the hiring and shipping pace is not verifiable in this pass.
+  label: observed gap

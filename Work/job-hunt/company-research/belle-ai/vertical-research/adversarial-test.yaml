@@ -1,0 +1,33 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher tried to
+  disprove each point.
+tests:
+- conclusion: Belle.ai is the dermatology company
+  attack: Several firms use the name Belle AI (Tel Aviv retail, Bell.AI)
+  result: The posting text names Belle Inc, Belle Europe SAS and Toulouse; belle.ai structured data lists
+    the same Cambridge address and Toulouse office. Holds.
+  status: holds
+- conclusion: The role is closed
+  attack: The guest page might show a stale state
+  result: Page says posted 2 days ago and closed at once; the recruiter may have closed it after enough
+    applicants or used email only. Holds for LinkedIn only; email route unverified.
+  status: holds, caveat
+- conclusion: The role is mostly marketing, not engineering
+  attack: The title says GTM Engineer
+  result: Four duty groups, one is AI workflow building with no code tools; requirements list growth marketing
+    first and scripting only as nice to have. Holds.
+  status: holds
+- conclusion: Go-to-market is early
+  attack: A 34 paper company with 14 patents may have a mature sales team
+  result: Role reports to Head of Product and its first stage is a Speed Lab before product-market fit;
+    no sales leader appears in anything read. Headcount unknown so it cannot be excluded.
+  status: unresolved
+- conclusion: Funding is modest
+  attack: Newer rounds may exist
+  result: Only older profiles found, with date conflicts; recent rounds not searched in depth.
+  status: unresolved
+- conclusion: Rahul is a plausible match on experience
+  attack: Healthcare, French work rights and in-person presence may be hidden requirements
+  result: French work rights and onsite are stated. Healthcare is a nice to have. Experience bar says
+    strong projects can offset. Holds, with a hard location cost.
+  status: holds, caveat

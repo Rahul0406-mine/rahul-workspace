@@ -1,0 +1,7 @@
+checked: '2026-11-14'
+files:
+- file: gem-board-api-2026-11-14.json
+  what: Full response of the Gem board application programming interface for productboard, 22 listed jobs including the GTM Engineer role, queried 2026-11-14
+  source: https://api.gem.com/job_board/v0/productboard/job_posts/
+not_saved:
+- Page text of productboard.com, pricing, blog and Lupa report was read through a page reader and summarised; the summaries are recorded in company.yaml and sources.yaml, not as raw files.

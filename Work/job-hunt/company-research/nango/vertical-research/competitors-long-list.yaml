@@ -1,0 +1,106 @@
+checked: 2026-11-13
+stage_note: "Product similarity only; company stage is separate and mostly unchecked. All read from search excerpts or rival pages; none opened in full."
+competitors:
+  - name: Composio
+    kind: agent tool runtime
+    evidence: 'ns-12 ns-20: 1,000+ integrations, 29M raised, 200,000+ developers, free tier'
+    state: excerpt
+  - name: Merge (Unified and Agent Handler)
+    kind: unified API plus agent tools
+    evidence: 'ns-10: per linked account 65 after 10; Agent Handler credits'
+    state: excerpt
+  - name: Paragon
+    kind: embedded integration platform plus ActionKit
+    evidence: 'ns-10 ns-14: connected user billing, from 1,000 a month per a comparison'
+    state: excerpt
+  - name: Pipedream Connect
+    kind: workflow and connect
+    evidence: 'ns-19: 3,000+ connectors, being acquired by Workday'
+    state: excerpt
+  - name: Arcade
+    kind: Model Context Protocol runtime
+    evidence: 'ns-10'
+    state: excerpt
+  - name: Scalekit
+    kind: authentication and tools for agents
+    evidence: 'ns-13'
+    state: excerpt
+  - name: Unified.to
+    kind: usage priced unified API
+    evidence: 'ns-11'
+    state: excerpt
+  - name: Knit
+    kind: unified API
+    evidence: 'ns-08'
+    state: excerpt
+  - name: Apideck
+    kind: unified API
+    evidence: 'ns-06 comparison list'
+    state: excerpt
+  - name: Prismatic
+    kind: embedded iPaaS
+    evidence: 'Nango blog alternatives page'
+    state: title only
+  - name: Tray Embedded
+    kind: embedded iPaaS
+    evidence: 'Nango blog alternatives page'
+    state: title only
+  - name: Workato
+    kind: enterprise automation
+    evidence: 'ns-06 enterprise comparison'
+    state: excerpt
+  - name: StackOne
+    kind: agent integrations
+    evidence: 'ns-11'
+    state: excerpt
+  - name: Ampersand
+    kind: usage priced integrations
+    evidence: 'ns-11'
+    state: excerpt
+  - name: Building it in house
+    kind: substitute
+    evidence: 'Nango blog ''build or buy''; Gradient claim 30 to 40 percent of engineering cycles'
+    state: claim
+  - name: Merge
+    kind: unified API plus Agent Handler, Gateway, Workforce
+    pricing_unit: linked account
+    price: 3 free, 650 for 10, 65 each after; Professional and Enterprise by contract
+    claims:
+    - nv-44
+    state: excerpt (own page)
+  - name: Supaglue
+    kind: open source integration rival named by buyers
+    claims:
+    - nv-26
+    - nv-27
+    state: named in a read thread, own pages not opened
+  - name: Stacksync
+    kind: bidirectional sync platform
+    claims:
+    - nv-27
+    state: promoter comment only
+  - name: Cyclr
+    kind: embedded integration platform
+    claims:
+    - nv-27
+    state: commenter employer; pages not opened
+  - name: Bindbee
+    kind: vertical unified API for human resources and learning systems
+    claims:
+    - nv-29
+    state: promoter comment only
+  - name: Jentic
+    kind: free Model Context Protocol server named in Hacker News
+    claims:
+    - nv-34
+    state: comment only
+  - name: Speakeasy
+    kind: Model Context Protocol tooling named in Reddit snippet
+    claims:
+    - nv-36
+    state: snippet only
+  - name: Zapier connector or building in house
+    kind: substitute most teams use in practice
+    claims:
+    - nv-31
+    state: one experienced commenter; unconfirmed

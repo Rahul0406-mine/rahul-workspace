@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+findings:
+- {id: sb-f01, finding: The role is open and checkable through the Greenhouse board; the earlier "not checkable" mark was caused by a script loaded list on the delight.ai careers page, label: observed}
+- {id: sb-f02, finding: The title is misleading; the work is Sales Operations Manager with Salesforce, LeanData and Gainsight ownership and a required Salesforce Administration certification, label: observed}
+- {id: sb-f03, finding: Hybrid, 3 or more office days in San Mateo, no sponsorship, and a United States work authorization question; location alone does not reject but eligibility is blocked unless Rahul has authorization (unknown), label: observed}
+- {id: sb-f04, finding: Record headcount 257 matches no source (127 to 300); funding 221 million dollars is consistent, label: observed comparison}
+- {id: sb-f05, finding: Only four roles open company wide, one more in San Mateo (Forward Deployed Product Manager); the rest in Seoul, label: observed}
+- {id: sb-f06, finding: Company is repositioning from chat infrastructure to artificial intelligence customer agents; migration path for developer customers is not stated in the post read, label: observed absence}
+- {id: sb-f07, finding: Fit for Rahul today is weak because of required years, certification and sales operations scope, label: inferred from observed requirements}

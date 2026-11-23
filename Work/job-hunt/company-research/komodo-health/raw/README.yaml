@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+- greenhouse-job.json: Greenhouse public board API record for job 8933245002 with pay_transparency, fetched 2026-11-14. Observed.
+- posting-text-from-greenhouse-api.txt: the posting content field with markup removed. Observed.
+not_saved: Page fetch results from komodohealth.com, the news page and search excerpts were read in the session and summarized in vertical-research/sources.yaml, not saved as files.
+edit_note: 'Long dash characters in the source text were replaced with commas or hyphens to follow the workspace style rule; no words changed.'

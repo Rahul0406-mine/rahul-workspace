@@ -1,0 +1,49 @@
+company: LumApps
+checked: '2026-11-14'
+role:
+  title: 'Senior GTM AI Engineer, RevOps (RevOps means Revenue Operations)'
+  department: Revenue Operations
+  posting_id: 8640787
+  apply_url: https://job.lumapps.com/jobs/8640787-senior-gtm-ai-engineer-revops
+  title_class: "not one of the named target titles (GTM Engineer, Founding GTM Engineer, intern, GTM Systems Engineer); judged by responsibilities: internal go-to-market systems, integrations, agents, prospecting automation. Responsibilities match the target (decision 210 judges by work, not title)."
+  date_posted: '2026-10-30T09:08:00+01:00 (page structured data, employer published date); the workspace record first_seen 2026-11-04 is the curator date'
+status_now:
+  open: true
+  evidence: The posting page returned HTTP 200 on 2026-11-14 with the role text, a Revenue Operations department tag and an Apply for this job button; the careers board listing of 21 open jobs includes it. directApply is true in the structured data.
+  label: observed
+  application_form: not read. The page shows "Loading application form" (script rendered); fields, deadline and contact rule are unknown.
+workplace:
+  structured_field: Remote status Hybrid, locations Lyon and Tassin-la-Demi-Lune (page and board filter)
+  posting_text: '"Hybrid work model - 2 days at the office, 3 days remote"'
+  verdict: hybrid, two days in the office near Lyon. Not fully remote and not fully onsite. The workspace record said remote unknown; that is now resolved to hybrid (structured field and text agree).
+  label: observed
+  note: Sibling roles on the same board use other labels (Forward Deployed Engineer Toronto is Fully Remote; several roles are Fully Remote), so this role is deliberately hybrid in France.
+pay:
+  base: not stated
+  equity: not stated
+  inside_accepted_band: unknown
+  label: observed absent from the posting page
+requirements_quoted:
+- 'Experience: 5+ years in AI implementation, RevOps engineering, or Forward Deployed Software Engineering.'
+- 'Full-Stack Fluency: Strong proficiency in Python, Node.js, or TypeScript. Comfortable with modern frontend frameworks (React) and robust backend API integration design.'
+- 'AI & Agentic Mastery: Deep technical understanding of Generative AI, RAG architectures, LLM orchestration frameworks, and Agentic Workflows.'
+- 'GTM Ecosystem Knowledge: Direct experience connecting APIs/middleware with systems like Salesforce, HubSpot, Planhat, Outreach, Chargebee or NetSuite.'
+- 'Bonus: Degree in Computer Science, Software Engineering, or related fields from top institutions; OAuth 2.0, SAML, OIDC; Agile/Scrum.'
+tools_named: Salesforce, HubSpot, Planhat, Outreach, Attention, Chargebee, NetSuite, LemList, Clay, n8n, LumApps Agent platform, LumApps Workflows, Python, Node.js, TypeScript, React
+owns:
+- 'Role purpose: "act as the tip of the spear for our internal GTM AI transformation" and "drive and ensure a measurable increase in efficiency across all Go-To-Market teams, including Customer Success, Sales, and Marketing".'
+- 'Middleware between the go-to-market stack and the LumApps Agent platform; orchestration on LumApps Workflows for proactive briefings of go-to-market team members; internal web apps; prompt library and data leakage governance; top-of-funnel agents (prospecting, cold call and email optimisation); reusable templates and "Vertical Packs".'
+eligibility:
+  india_remote_eligibility: unknown (hybrid in France; no source says the company hires from India or sponsors)
+  france_work_authorization_or_sponsorship: unknown, not stated in the posting
+  language: posting is in English; French not listed as required
+fit_notes:
+- The 5+ years requirement and the "deep" retrieval and orchestration knowledge are clear gaps (Rahul reports no employment experience and basic, mostly assisted coding).
+- The degree bonus: degree and graduation year unknown.
+- The target responsibilities match well: agents, workflow automation, CRM and sales tooling integration, prospecting automation.
+- Location (two days a week near Lyon) never rejects the role (decision 207); relocation and permit are open questions.
+- The employer is the vendor of the platform it asks the hire to build on, so proof of work on LumApps Workflows or Agent Studio is not accessible without a customer account (unknown).
+sibling_roles_on_board:
+- 'GTM Marketing Engineer, RevOps, Austin (https://job.lumapps.com/jobs/8638981-gtm-marketing-engineer-revops): 3 to 5+ years; tools HubSpot, Salesforce, Clay, Lusha, ZoomInfo, Nooks, Outreach, LemList, Make, n8n, Workato, Snowflake, BigQuery; workplace not stated. Read 2026-11-14.'
+- 'Forward Deployed Engineer (Toronto, fully remote), Forward Deployed Engineer L5 and manager (Companion, Lyon, hybrid): titles only, not opened.'
+decision_state: research case, needs clarification; applications deferred (decision 221)

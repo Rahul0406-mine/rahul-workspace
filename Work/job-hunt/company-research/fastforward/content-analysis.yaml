@@ -1,0 +1,30 @@
+checked: '2026-11-14'
+sample: 'Blog index (nine posts, titles, dates, authors, read), the Blue Zones post (read in summary), the launch post (read in summary). Other seven posts: titles only. LinkedIn, X, video and the downloadable account-based marketing playbook were not reached.'
+channels:
+- channel: Company blog "The Fast Lane" on ff.tech
+  owner: company
+  grade: moderate
+  why: 'Nine posts since 2026-04-01, five between 2026-09-30 and 2026-11-12; chief executive writes seven of nine. Mix of thought leadership (private equity portfolio angle, Clay conference recap) and one evidence post with numbers.'
+  confidence: medium
+- channel: Gated playbook (Signal-Based Account-Based Marketing Playbook, PDF, 2026-05-12)
+  owner: company
+  grade: unknown
+  why: 'Title only; lead capture use likely, content not read.'
+  confidence: low
+- channel: LinkedIn (executive content is a sold service)
+  owner: company and leaders
+  grade: not assessed
+  why: 'Not reachable. The firm sells executive LinkedIn content, so its own presence is probably active; unverified.'
+  confidence: low
+- channel: Clay community and partner directory
+  owner: Clay and company
+  grade: used for hiring and discovery
+  why: 'Company-authored hiring post 2026-10-12; partner listing with zero reviews.'
+  confidence: medium
+best_post_to_copy_the_method_from: 'Signal-Based Outbound: How We Lifted Reply Rates 7.3x for Blue Zones (2026-11-05). It names the whole stack, the stages, the sample sizes and the caveats. This is the same proof-of-work shape Rahul needs: one named workflow, numbers, limits.'
+what_the_content_says_about_the_company:
+- 'Offer is signals plus Clay plus sequencing, built by operators; message is "fix the foundation before adding artificial intelligence".'
+- 'Honest caveat language ("directional") is a trust signal, but it is also the only result they show.'
+- 'Not visible: engineer-authored posts, client voices, pricing, technical depth beyond one tool list.'
+for_rahul:
+- 'The role asks for real examples of artificial intelligence system orchestration. A public, small Clay signal workflow with honest caveats, in the style of the Blue Zones post, matches what this firm values. Draft only; Rahul decides what to build.'

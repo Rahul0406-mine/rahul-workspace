@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+findings:
+- id: sc-f01
+  finding: The company is real, established (about 200 people, CVE Numbering Authority, certifications)
+    and not a startup guess; it sells to security teams and to public sector buyers through managed services.
+  label: observed and claimed
+- id: sc-f02
+  finding: 'The posting is a genuine GTM Engineer scope: CRM as source of truth, Clay and Apollo enrichment,
+    signal routing, forecasting, AI agents with human approval. It matches the job hunt definition by
+    responsibilities, stack and tools.'
+  label: observed
+- id: sc-f03
+  finding: Location is hybrid Chennai, relocation required if not there; this does not reject the role
+    (decision 207) but it is not remote.
+  label: observed
+- id: sc-f04
+  finding: 'Seniority is the main gap: 6+ years asked, Rahul has no field experience. The practical assignment
+    and note on one built system are the way proof of work can count.'
+  label: inferred
+- id: sc-f05
+  finding: 'Open status conflicts: LinkedIn open per saved check, employer board lacks it. Recheck LinkedIn
+    before any further work.'
+  label: observed conflict
+- id: sc-f06
+  finding: 'The role sits in an early GTM build: the posting says setup is still being configured and
+    asks for a first architecture, so there is room but also no existing runbooks.'
+  label: claimed and inferred
+- id: sc-f07
+  finding: Securin is a product company in a crowded market against Tenable, Rapid7 and Qualys; the launch
+    is only two months old, so go to market maturity may lag product maturity.
+  label: inferred

@@ -1,0 +1,51 @@
+checked: '2026-11-19'
+claims:
+- id: bl-c01
+  claim: Belle.ai is a dermatology AI company, not retail or support software
+  evidence: observed, own site and posting
+  source: bs-01, bs-03
+- id: bl-c02
+  claim: The GTM Engineer role is no longer accepting applications on LinkedIn
+  evidence: observed, 2026-11-19
+  source: bs-03
+- id: bl-c03
+  claim: The role is onsite in Toulouse with French work rights required
+  evidence: observed
+  source: bs-03
+- id: bl-c04
+  claim: Pay is not shown; salary plus stock options
+  evidence: observed
+  source: bs-03
+- id: bl-c05
+  claim: Customers include Dana-Farber, ARPA-H, Urban Health Plan of New York and French community health
+    groups
+  evidence: claimed, logo list, no case study read
+  source: bs-02
+- id: bl-c06
+  claim: 14 patents, 20+ AI modules, 34 publications, 50+ countries
+  evidence: claimed, company; publications count observed in interface (34)
+  source: bs-02
+- id: bl-c07
+  claim: Raised about 7.5 million dollars seed plus a 3.5 million dollar ARPA-H contract
+  evidence: claimed, third party profiles with conflicting dates
+  source: bs-05
+- id: bl-c08
+  claim: CMS chose Belle.ai as one of six from 300 applicants in November 2024
+  evidence: claimed, company issued release
+  source: bs-04
+- id: bl-c09
+  claim: Software is not intended to diagnose; positioned as reference and tracking tool
+  evidence: observed, disclaimer on site and release
+  source: bs-02, bs-04
+- id: bl-c10
+  claim: The employer for this role is a French subsidiary, hired through email not an applicant system
+  evidence: observed
+  source: bs-03
+- id: bl-c11
+  claim: No public pricing, no self-serve signup visible on the home page
+  evidence: inferred, absence in the content read
+  source: bs-02
+- id: bl-c12
+  claim: Headcount is unknown
+  evidence: unknown, nothing found
+  source: none

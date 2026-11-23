@@ -1,0 +1,27 @@
+checked: '2026-11-19'
+limit: First pass, no independent reviewer. Pages read through fetch summaries; no review sites, no LinkedIn, no registry accounts.
+findings:
+- id: mm-f01
+  finding: This is not a classic go to market engineer job. The employer is a design consultancy and the role is a three month internship for a student or recent graduate under a Spanish internship agreement.
+  label: observed
+  claims: mm-c01, mm-c02, mm-c04
+- id: mm-f02
+  finding: "The scope is nonetheless real GTM engineering work for a services firm: account research agents, enrichment, CRM and sequences, tender monitoring, a pipeline dashboard. A services firm sells through relationships and proposals, so the stack is account research plus proposal support, not product led growth."
+  label: observed (scope), inferred (reading)
+  claims: mm-c09, mm-c11, mm-c15
+- id: mm-f03
+  finding: Mormedi is investing in AI credibility in 2026 (senior adviser for digital and AI, AI articles). An internal GTM builder fits that story, but this is inferred.
+  label: inferred
+  claims: mm-c10, mm-c12
+- id: mm-f04
+  finding: Responsible AI duties (GDPR, EU AI Act, confidentiality) and process documentation under ISO standards are part of the job. That is unusual for a GTM role and favours someone who writes careful documentation.
+  label: observed
+  claims: mm-c13
+- id: mm-f05
+  finding: Eligibility is the main question. A convenio de practicas and a Spain or Europe work permit are required. India eligibility unknown; likely blockers but not decided.
+  label: observed (requirements), unknown (eligibility)
+  claims: mm-c04, mm-c16
+- id: mm-f06
+  finding: A small, long running (about 27 to 28 years) boutique with named leadership, little public data on size or revenue. Small commercial team implies low volume and limited budget; pay unstated.
+  label: claimed, inferred
+  claims: mm-c06, mm-c08, mm-c09

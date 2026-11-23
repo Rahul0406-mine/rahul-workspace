@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+- {file: greenhouse-job-8349130.json, what: 'Greenhouse public board API record for the role, fetched 2026-11-14, includes full posting HTML and metadata', type: observed}
+- {file: greenhouse-board.json, what: 'Greenhouse public board API list for PubNub: five open jobs on 2026-11-14', type: observed}
+- {file: posting-text.txt, what: 'Posting text extracted from the job record, tags removed', type: observed}
+note: 'The careers page itself (pubnub.com/company/careers?gh_jid=8349130) was fetched and the reader summary said no current openings. The page is probably drawn by script, so the board API is the stronger evidence of openness. Both are recorded in claims.'

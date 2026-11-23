@@ -1,0 +1,30 @@
+company: Clera
+domain: getclera.com
+checked: '2026-11-19'
+review_status: first pass, no independent review
+identity:
+  what_it_is: "AI talent agent and recruiting marketplace: introduces job candidates directly to founders and hiring managers at venture backed startups; companies pay when they hire."
+  vertical: "AI recruiting and talent marketplace (candidate side agent, startup hiring)"
+  legal_name: Clera Labs, Inc. (also Clera AI), registered Dover, Delaware, founded 2025
+  founders: "Sebastian Scott (chief executive), Alexander Farr (chief operating officer), Daniel Wintermeyer (chief technology officer); met at TU Munich"
+  not_to_confuse: "The hiring text on the posting describes an anonymous AI infrastructure company for reinforcement learning, which is a client or a separate startup, not what getclera.com sells. Other firms share the name, for example a Berlin directory profile with 2.6 million euro funding that may be a data error."
+  label: observed (getclera.com, 2026-11-19)
+facts:
+- id: cl-01
+  fact: "Clera says it introduces candidates to hiring managers at 900+ startups and has 253,073 candidates; median 8 days from signup to first interview."
+  label: claimed, getclera.com home 2026-11-19
+- id: cl-02
+  fact: "Candidates pay nothing; companies pay Clera when they hire. One comparison site lists a 15 percent of first year base salary fee."
+  label: claimed (company FAQ); fee figure from a third party comparison, unverified
+- id: cl-03
+  fact: "3 million dollar pre-seed announced 2026-04-29, led by 1984 Ventures with Deel Ventures and angels. Other sources give February 2026 and a May 2026 round, so dates conflict."
+  label: claimed, company blog 2026-04-29; third party excerpts conflict
+- id: cl-04
+  fact: "Traction figures conflict across the company's own pages: 80,000+ candidates and 600+ startups in April 2026, 900+ startups and 253,073 candidates on the home page in November 2026; a third party reports over 1 million dollars annualized revenue in May 2026 attributed to founders."
+  label: claimed, inconsistent
+- id: cl-05
+  fact: "The Ashby board named Clera lists 286 postings on 2026-11-19 across San Francisco (108), Berlin (44), remote (38), Munich (22), New York (15), Singapore (6). Most are for client startups, a few are Clera's own (Founding Engineer series labelled 3M pre-seed)."
+  label: observed, Ashby posting programming interface 2026-11-19
+- id: cl-06
+  fact: "Locations named: San Francisco, New York, Austin, Germany, United Kingdom. Headcount not stated."
+  label: claimed, pre-seed blog

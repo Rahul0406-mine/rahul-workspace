@@ -1,0 +1,45 @@
+checked: '2026-11-19'
+note: "Vertical is AI recruiting and talent marketplaces for startup hiring. All entries come from search excerpts, comparison pages (interested sources) or general knowledge marked as inferred; no rival page was read in full."
+competitors:
+- name: Jack and Jill
+  offer: "AI career agent for candidates (Jack) and employer matching agent (Jill); backed by Creandum; pricing reports conflict (10 percent of base salary, or 199 dollars a slot a month)"
+  position: closest direct rival in candidate side AI agents
+  label: claimed, excerpts
+- name: Wellfound
+  offer: "Established startup job board and talent network; free tier; rated 4.4 out of 5 from 279 reviews on one comparison site"
+  position: incumbent for startup hiring
+  label: claimed, excerpt
+- name: Paraform
+  offer: "Recruiter marketplace for startups; publishes comparison pages against Jack and Jill"
+  position: marketplace rival, contingent recruiters
+  label: claimed, excerpt
+- name: Qureos
+  offer: "Recruitment platform with a published Jack and Jill alternatives list"
+  position: regional rival
+  label: claimed, excerpt
+- name: Simplify
+  offer: "Job application autofill and tracking with a Clera company page; overlaps with Clera's Autopilot application feature"
+  position: adjacent
+  label: claimed, search result listing
+- name: LinkedIn
+  offer: "Default professional network and job board, with Easy Apply and recruiter tools"
+  position: incumbent default
+  label: inferred
+- name: Otta (now part of Welcome to the Jungle)
+  offer: "Curated startup and tech job matching"
+  position: curated matching incumbent
+  label: inferred, general knowledge
+- name: Mercor
+  offer: "AI hiring and expert marketplace, relevant because the client in this posting sells reinforcement learning data and environments to the same AI labs"
+  position: adjacent, not a recruiting rival of the same kind
+  label: inferred, general knowledge
+- name: Traditional startup recruiting agencies and in house recruiters
+  offer: "Retained or contingent search, typically 15 to 25 percent of first year salary"
+  position: the substitute Clera undercuts on speed
+  label: inferred
+- name: Product Hunt alternatives list for Clera
+  offer: "Lists further products in the same group; not opened"
+  position: unknown
+  label: excerpt only
+for_the_client_company_in_the_posting:
+- note: "Rivals of the unnamed reinforcement learning environments and post training data company are not researched because the company is unnamed. Likely category names such as Mercor, Surge, Scale and Turing are inferred only and are not claimed here."

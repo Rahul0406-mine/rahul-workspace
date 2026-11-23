@@ -1,0 +1,19 @@
+checked: '2026-11-19'
+reach: Planhat blog index returned 404. Editorial and help center pages seen only as search excerpts. LinkedIn, X and YouTube not reached. This is a thin first pass.
+observed_content:
+- {item: Pi story editorial by the chief executive, describes Pi preparing meetings, triaging inboxes, drafting replies, analysing churn, directly or through MCP and API, kind: founder narrative, source: s-06}
+- {item: Customer story on 1upHealth raising gross revenue retention to 90 percent with human instinct plus AI analysis, kind: case study, source: s-06}
+- {item: Planhat for customer success editorial; MCP server released "last year", kind: use case, source: s-06}
+- item: "Help center and developer guides: connect Claude to Planhat by OAuth and MCP (dated 2026-07-01), MCP plugins for admins"
+  kind: "technical documentation"
+  source: "s-06"
+- {item: Gartner and Pi press release 2026-10-26, kind: announcement, source: s-05}
+- {item: Gainsight comparison and switch pages, kind: competitive sales pages, source: s-07}
+patterns:
+- Heavy use of customer outcome numbers and analyst recognition (vendor claims)
+- Technical documentation on MCP and agents is public and detailed, so an outsider can learn the product's integration surface and build against it
+- Messaging unit is the "multiplayer agent" and "Planhat OS"
+gaps_in_content: "no public engineering or go-to-market operations writing found; no visible proof of the \"Planhat on Planhat\" practice. Evidence: inferred from absence in limited search, weak."
+angles_for_rahul_content:
+- Hypothetical, labelled: how a go-to-market engineer could connect Claude to Planhat through its public MCP server to build a renewal brief (public documentation only, no company data)
+- Comparison of what a customer platform agent can see versus a custom agent, from public pages

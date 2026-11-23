@@ -1,0 +1,112 @@
+checked: '2026-11-15T15:50:04'
+sources:
+- id: source-1
+  url: https://www.linkedin.com/jobs/view/4487048669
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Employer-attributed role and sponsorship line
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-2
+  url: https://dirac.software/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Launching-soon site
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-3
+  url: https://dirac.software/about
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: London and excess-stock positioning
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-4
+  url: https://dirac.software/careers
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Contact-only careers page
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-5
+  url: https://diractradinggroup.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Likely related trading offer; legal linkage unresolved
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-6
+  url: https://bstock.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read via web tool
+  locator: Excess and returned-stock auction alternative
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification. Separate shell failure does not replace successful web read; method-specific evidence is retained
+    in retrieval_provenance.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/dirac-trading-group/company-research/dirac-trading-group/raw/web-read-605050597.json
+  failed_shell_snapshot:
+    company: dirac-trading-group
+    url: https://bstock.com/
+    status: 403
+    saved: .machine/archive/Building Archive/sixth-ten-research/dirac-trading-group/company-research/dirac-trading-group/raw/additional-605050597.html
+- id: source-7
+  url: https://stocklear.co.uk/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Stocklear offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: source-8
+  url: https://www.johnpye.co.uk/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read via web tool
+  locator: John Pye offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified Separate shell failure does not replace
+    successful web read; method-specific evidence is retained in retrieval_provenance.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/dirac-trading-group/company-research/dirac-trading-group/raw/web-read-1786045262.json
+  failed_shell_snapshot:
+    company: dirac-trading-group
+    url: https://www.johnpye.co.uk/
+    error: 'HTTPSConnectionPool(host=''jpub4.johnpye.co.uk'', port=443): Max retries exceeded with url: / (Caused
+      by NewConnectionError("HTTPSConnection(host=''jpub4.johnpye.co.uk'', port=443): Failed to establish a new
+      connection: [Errno 111] Connection refused"))'
+- id: source-9
+  url: https://merkandi.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read via web tool
+  locator: Merkandi offer or attempted owning page
+  limitation: Buyer discovery overlap; directory model differs from buying inventory Separate shell failure does
+    not replace successful web read; method-specific evidence is retained in retrieval_provenance.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/dirac-trading-group/company-research/dirac-trading-group/raw/web-read-1819393693.json
+  failed_shell_snapshot:
+    company: dirac-trading-group
+    url: https://merkandi.com/
+    status: 403
+    saved: .machine/archive/Building Archive/sixth-ten-research/dirac-trading-group/company-research/dirac-trading-group/raw/additional-1819393693.html
+- id: source-10
+  url: https://www.surplex.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Surplex offer or attempted owning page
+  limitation: Adjacent liquidation model; industrial assets differ from consumer retail stock
+- id: source-11
+  url: https://www.ghost.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: inaccessible
+  locator: Ghost offer or attempted owning page
+  limitation: Timeout and inaccessible About route; offer not freshly verified
+- id: source-12
+  url: https://www.liquidation.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: inaccessible
+  locator: Liquidation.com offer or attempted owning page
+  limitation: Owning-page access forbidden; details unverified
+- id: source-13
+  url: https://diractradinggroup.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Customer evidence attempt
+  limitation: The likely related trading site explains supplier and buyer channels but no independent customer narrative
+    was read. Searches for Dirac trading customer reviews mainly returned corporate or hiring material and unrelated
+    financial firms. Do not treat unrelated broker reviews as evidence. Legal linkage between the two domains remains
+    unresolved.
+retrieval_log: .machine/archive/Building Archive/sixth-ten-research/recovery/dirac-trading-group-retrieval.json

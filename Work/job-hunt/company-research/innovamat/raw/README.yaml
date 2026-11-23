@@ -1,0 +1,4 @@
+checked: '2026-11-14'
+files:
+- careers-posting.html: full page of the posting on careers.innovamat.com fetched 2026-11-14 (83,914 bytes, contains the structured data block with datePosted 2026-11-05 and the workplace label Hybrid)
+- note: the public site www.innovamat.com returned only a script placeholder ("Loading") to every fetch, including by curl; the careers site and the WestEd study were the readable company sources

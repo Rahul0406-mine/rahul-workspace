@@ -1,0 +1,40 @@
+company: Sainapse
+domain: sainapse.ai
+checked: '2026-11-19'
+vertical: "Customer operations software: AI that resolves customer support tickets, document and order work, and account risk, inside the customer's existing systems (ServiceNow, Salesforce, SAP, Freshdesk, Oracle)"
+review_status: first pass, no independent review
+identity_check:
+  confirmed_company: Sainapse Inc, sainapse.ai. The jobs board slug sainapse hosts the posting, and the posting's About text ("agent-first software for customer operations ... customer support and document and order workflows ... account intelligence") matches the sainapse.ai homepage and workflows pages. Observed, 2026-11-19.
+  other_companies_with_similar_name: None found that sell the same thing. The search engine surfaced Dreamteam (a former Freshworks executive startup) and Bayestree Intelligence (CB Insights page for the same company under an earlier name, inferred) but these are not the hirer. A Dealroom page named sinapisai looks unrelated, not opened.
+  old_identity_conflict: Third party directories describe an older Sainapse as a "System of Intelligence" for customer experience, Atlanta headquarters, founded 2017, team across India and the United States, 11 to 50 employees, Series A funded by Accel, seed 3.5 million dollars in 2021. The company's own about page says Sainapse Inc, founded 2021. Both descriptions are plausibly the same company that repositioned; this is inferred, not confirmed.
+facts:
+- id: sn-01
+  fact: "Describes itself as \"the intelligence layer for customer operations\". One engine, three workflows: Customer Support, Document Intelligence, Account Intelligence. Reads tickets, orders and documents, decides, completes work inside existing systems; uncertain cases go to people; every action gated and logged. Can run in the customer's own cloud or data centre."
+  label: claimed, homepage read 2026-11-19
+- id: sn-02
+  fact: "Named customers and results (company published): Freshworks (accuracy from about 70 percent day 0 to 93 percent by day 90, held to month 12; 100 percent quality review of resolved tickets; 95 percent of resolutions ship without edits per Freshworks SVP of Customer Experience Murali Krishnan; touchpoints from 4 to just over 1; support team of 400); Ford (four year deployment, 300+ specialists, 250K+ tickets a year, 95 percent accept rate, hand-offs 4 to 1.2, 15 percent capacity reclaimed, satisfaction up 35 percent concurrent not causal); Avery Dennison (110,000 orders a week, 95 percent automation); unnamed logistics company (97 percent accuracy, 32 million emails, churn flags 4 to 6 weeks early); a pharma purchase order case on SAP. Also lists Glenmark and Mindsprint."
+  label: claimed, vendor pages read 2026-11-19, none independently verified; the Ford story page itself reports no numbers (the numbers are on the ServiceNow comparison page)
+- id: sn-03
+  fact: 'Pricing page: Starter 500 dollars a month (1,000 AI-handled tickets, 2 integrations, hard spend cap); Growth 2,000 a month (5,000 tickets, 4 integrations incl. Salesforce and ServiceNow, custom workflows, quality gate, SSO); Enterprise custom annual licence (virtual private cloud or dedicated deployment, on-prem connectors, SCIM, customer success manager, service level agreement). Overage 0.50 per extra ticket. 10 percent off annual. No per seat charges. Document Intelligence and Account Intelligence are add-ons, document work scoped inside Enterprise.'
+  label: observed, pricing page read 2026-11-19
+- id: sn-04
+  fact: Ford deployment pattern - dedicated bare-metal virtual machine inside Ford's network, scoped outbound traffic, model calls either to a Ford endpoint or through Sainapse's Anthropic account, support workflow embedded in Ford's ServiceNow.
+  label: claimed, Ford story page updated August 2026
+- id: sn-05
+  fact: Founders and leaders are not named on the company's own pages read. Third party sources name Avijit Biswas as co-founder and chief executive (Crunchbase, a 2024 release), Partha Pratim Ghosh chief scientist, Girish Koppar chief operating officer (Promptloop directory, undated). Other sources conflict (Tracxn names Kishore Konda as chief executive; a GitHub profile claims chief executive for an Abhirup Ghosh). Current leadership unresolved.
+  label: conflict, third party, unverified
+- id: sn-06
+  fact: Funding unresolved. Seedtable lists seed 3.5 million dollars, January 2021, led by Accel. CB Insights and Tracxn label it Series A with Accel. The company's pages do not state funding. No 2026 funding news found.
+  label: conflict, search summaries only (Seedtable page returned 403)
+- id: sn-07
+  fact: Headquarters and size conflict. Directories say Atlanta, headcount 11 to 50 (CB Insights has also a Wilmington address). Jobs board lists all six roles in San Francisco (five on site, two roles marked Remote with San Francisco as location). The posting says "small team".
+  label: conflict
+- id: sn-08
+  fact: "Open roles on the board 2026-11-19 (six): Member of Technical Staff (since 2026-03-03), Forward Deployed Engineer, Member of Marketing Staff, Enterprise Customer Success Manager (Remote), Solutions Engineer Enterprise AI (Remote), GTM Engineer; the last five all published 2026-09-10."
+  label: observed, board response saved in raw/
+- id: sn-09
+  fact: Site has about 100 pages, each with text and markdown mirrors, including nine rival comparison pages (Decagon, Intercom Fin, Sierra, ServiceNow, Zendesk) and a learning section; the blog index says "The first posts are close" (page dated 2026-08-19), so there are no posts yet. Site refresh appears to have been published August 2026 (several pages say updated August 2026).
+  label: observed
+- id: sn-10
+  fact: Security claims on the Ford page include SOC 2 Type II and ISO 27001; a security page and subprocessor list exist.
+  label: claimed, security page itself not opened

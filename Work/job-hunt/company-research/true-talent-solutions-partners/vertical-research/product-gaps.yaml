@@ -1,0 +1,17 @@
+checked: '2026-11-15T15:50:04'
+status: No product absence established.
+conditional_gaps:
+- problem: Client delivery may fail to become a repeatable service
+  test: Identify the employer and compare delivery hours and outcomes across similar projects.
+  alternative: Repeatable systems may already exist; the hire increases delivery capacity.
+- problem: Client targeting may not connect to won-deal evidence
+  test: Audit a sample of target choices against customer wins and rejection reasons.
+  alternative: The company may already have sound targeting methods.
+- problem: Handoff between strategy and campaign delivery may lose context
+  test: Trace a client brief to campaign configuration and outcome review.
+  alternative: Existing account owners may already retain context.
+research_gaps:
+- Primary customer evidence
+- Current competitor pricing and changelogs
+- Current role availability and application fields
+- Internal baseline and tool ownership

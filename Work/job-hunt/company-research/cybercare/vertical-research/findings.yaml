@@ -1,0 +1,20 @@
+checked: '2026-11-19'
+findings:
+- id: cy-f01
+  finding: This is a customer care outsourcing company (people plus AI) pivoting part of its AI Labs work into a productised AI support agent. The GTM Engineer would sell a product that has no public name, pricing or external customer yet.
+  evidence: observed absence plus claimed posting
+- id: cy-f02
+  finding: Its credibility asset is real volume inside Nord group brands, which means real production data, but all proof is self-reported and from sibling companies. An outside buyer will ask for independent references.
+  evidence: inferred
+- id: cy-f03
+  finding: The target buyer in the posting is any company running high volume customer support. That is a large, well defined list that tools like Clay can build, so the outbound system itself is a sound, measurable job.
+  evidence: observed posting; inferred
+- id: cy-f04
+  finding: The market is crowded with funded rivals (Sierra, Decagon, Fin, Ada, Forethought) and with outsourcing companies adding AI. CyberCare's distinct angle is human plus AI in one provider, with multilingual teams.
+  evidence: claimed comparison pages; inferred
+- id: cy-f05
+  finding: Pay is 31k to 41k euro a year gross, on site in Vilnius, below the 60k line (tagged). Eligibility from India is unknown and relocation would be needed unless stated otherwise.
+  evidence: observed; unknown
+- id: cy-f06
+  finding: Ten open roles incl. Product Designer for AI products (posted 2026-11-18) show the product launch is funded and moving now.
+  evidence: observed board

@@ -1,0 +1,47 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company (decision 237). Difficulty and Rahul's experience never lower a rank or shrink a build. All are conditional hypotheses from public evidence, not proven failures.
+problems:
+- rank: 1
+  problem: Protecting and growing a 26,000 customer install base after Horizon price changes (2026-05-04), the Broadcom entitlement dependency and rival "alternative" campaigns, with no visible renewal and expansion signal system.
+  size: 5
+  impact: 5
+  label: claimed (reseller, analyst, competitors) and inferred
+  evidence_against: Gartner says switching is costly, so churn may be low; no churn data exists
+  build: 'A renewal and expansion risk score for installed accounts using public signals (product version and support end dates, job postings that mention rival tools, technology stack changes) joined to account records, with a sample of real public accounts and a test of whether scores order accounts sensibly. Access needed to be real: customer usage and renewal dates from Salesforce, which only the employer has; the first version runs on public data only.'
+- rank: 2
+  problem: Cross selling four older product lines and the new agent products (Elara, Cloud PC) to the same accounts without settled pricing, so account targeting and routing are hard to define.
+  size: 4
+  impact: 5
+  label: observed (products), inferred
+  build: An account sourcing and scoring workflow on Clay that maps public technology signals to the product most likely to fit, with routing rules by region, tested on a sample list.
+- rank: 3
+  problem: An existing Clay and Salesforce foundation of unknown quality (the posting asks to "find the gaps"), with credit spending and data quality unmanaged across regions.
+  size: 4
+  impact: 4
+  label: claimed (posting)
+  build: 'A Clay audit kit: credit use per workflow, duplicate and stale record checks, and a monitoring report, run against a demonstration workspace.'
+- rank: 4
+  problem: Global routing across regions, time zones and the partner channel; routing that ignores partners or regions wastes sales time.
+  size: 4
+  impact: 4
+  label: 'claimed (posting: "every region we sell in"), claimed by reseller and competitor (channel friction)'
+  build: A routing rules engine with region, partner and account tier logic and a replay test on sample leads.
+- rank: 5
+  problem: Measuring go to market impact (coverage, conversion, pipeline, attribution, cost per qualified account) so a new chief executive officer can see what the first engineering hire changed.
+  size: 3
+  impact: 4
+  label: claimed (posting)
+  build: A reporting dashboard design with definitions for each measure and a sample on synthetic data, labelled as such.
+- rank: 6
+  problem: Launching new agent products without a pricing and packaging answer yet, so waitlist conversion and early adopter targeting have no benchmark.
+  size: 3
+  impact: 4
+  label: observed (analyst)
+  build: A waitlist scoring and follow up workflow design to be filled in when pricing lands.
+- rank: 7
+  problem: Few visible customer proof pieces on the public blog front page.
+  size: 3
+  impact: 3
+  label: observed, partial
+  build: Proof content from the customers page once read; outside the role's core.
+build_decision: 'One demonstration at a time. If Rahul pursues this company, start with problem 1 on public data. No build is justified by hiring intent alone: the role is a leader level job and the posting asks for five years.'

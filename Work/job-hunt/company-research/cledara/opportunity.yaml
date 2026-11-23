@@ -1,0 +1,25 @@
+company: Cledara
+checked: '2026-11-14'
+role_title: GTM Engineer (listing title); the posting text describes Revenue Operations ownership
+listing: https://gtmjobs.xyz/jobs/gtm-engineer-cledara-reci891bm3p79vlfq
+apply_page: https://jobs.workable.com/view/8TtDuv9bRr3WCGWM9PuAG5/hybrid-gtm-engineer-in-london-at-cledara
+applicant_tracking_system: Workable (jobs.workable.com). No Ashby or Greenhouse board found. The company careers page lists no roles in the page text read and says to send a curriculum vitae to careers@cledara.com if no role fits.
+open_now: 'Probably open, not proven. The apply page loaded on 2026-11-14 with a direct apply option and no closing date; the structured data date is 2026-11-05, the same as the feed first seen date, and employer publication date is not established.'
+location: 'London, hybrid, at least 3 days a week in the London office. Structured data also marks telecommute and limits applicants to the United Kingdom, which conflicts with the office requirement.'
+pay: Not stated ("competitive salary package"). Under 60 thousand would be tagged, not rejected; pay unknown.
+benefits: 500 pounds a year training, 25 days leave plus public holidays, private medical, ClassPass and onsite gym, company MacBook
+visa_and_india: 'No visa sponsorship statement. India eligibility unknown. The United Kingdom applicant limit in the structured data is a negative sign only; it is not a rejection (location never rejects).'
+experience_asked: 'No years or qualifications listed. Profile: analytical, opinionated about modern revenue operations, curious, hands on builder.'
+tools_named: 'None in the posting text (feed shows Notion only as an investor name). Customer relationship management system, dashboards, automation and artificial intelligence are named generically.'
+duties:
+- 'Analyse end to end go-to-market processes and fix bottlenecks for the sales team'
+- 'Introduce new tools, artificial intelligence and automations to raise sales efficiency and quota attainment'
+- 'Act as a strategic partner to leadership on what modern revenue operations should look like'
+- 'Maintain a clean customer relationship management architecture, automate manual tasks, build dashboards'
+classification: 'Title is GTM Engineer (core under decisions 210 and 222), but the work is revenue operations with build and automation. Not a code heavy role by the text; workflow and system building.'
+verdict: research case, needs clarification
+open_questions:
+- Is the role still accepting applications (read the live Workable page in a browser)
+- Which customer relationship management system and automation tools are in use
+- Compensation range
+- Whether remote or non United Kingdom candidates are considered

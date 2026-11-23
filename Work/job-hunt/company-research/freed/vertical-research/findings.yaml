@@ -1,0 +1,29 @@
+beliefs_the_category_takes_for_granted:
+- belief: "A good ambient scribe is a premium paid product"
+  breaks_if: "free, bundled scribes are good enough for most solo clinicians"
+  evidence: "fr-13, fr-14, fr-15, fr-20 (a customer says cost is the only downside as free versions arrive)"
+  label: claimed
+- belief: "Note accuracy is the main reason a clinician keeps a scribe"
+  breaks_if: "workflow fit, where the note lands in the record, and price decide retention"
+  evidence: "fr-21, fr-22, fr-19"
+  label: claimed
+- belief: "Product-led growth reaches the whole independent segment"
+  breaks_if: "multi-clinician practices buy as a group and the individual seat becomes a leak"
+  evidence: "fr-10, fr-11, fr-26, fr-28"
+  label: inferred
+blind_spots:
+- "Every comparison page and review compares notes and price; none shows retention, churn or switching rates (g6, not found in two searches)."
+- "Comparison pages are written by rivals or by Freed itself, so independent switching evidence is thin (fr-33)."
+- "Free tools are funded by advertising to clinicians; their durability depends on that advertising, which no source tested."
+where_sources_agree:
+- "Freed is easy to start, low priced and well rated by individual clinicians (fr-18, fr-20, fr-29)."
+- "The paid-scribe market is under price pressure from free tools (fr-13, fr-14, fr-15, fr-20)."
+where_sources_conflict:
+- "Growth: company says 26,000 clinicians and rising; the analyst estimate shows growth slowing to 22 percent in 2026 (fr-03, fr-04)."
+unserved_pains: "None established. The independent customer voice shows cost against free rivals, note quality, and record-system fit."
+adversarial_test:
+  claim: "Free scribes are the largest problem for Freed."
+  strongest_case_against: "Freed still grows (66 percent in 2025, 22 percent in eight months of 2026 on one analyst estimate); it leads answer-engine visibility (71 percent); reviews mostly praise it; Doximity has no record-system integration; Freed added coding, evidence and a front desk product."
+  verdict: "Survives narrowed: pressure is shown on price and on the entry tier, not on proven churn. The first task is cohort retention before and after July 2025, which only the company can supply."
+  rounds: 1
+  limit: "One round run by the assistant; no independent reviewer."

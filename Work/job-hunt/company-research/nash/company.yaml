@@ -1,0 +1,36 @@
+company: Nash
+domain: nash.ai
+old_domain: usenash.com (301 redirects to nash.ai)
+checked: '2026-11-14'
+vertical: Logistics and last mile delivery software (delivery dispatch, orchestration and a courier network, sold as an API and dashboard to retailers, grocers, restaurants and platforms)
+facts:
+- id: ns-f01
+  fact: 'Sells an "autonomic logistics platform": Orchestrate (dynamic dispatch and live operations control), Planning (network and zone design), Fleet (internal driver management), Experience (tracking and notifications), plus Agent, a Network of 250+ delivery providers plus the customer own fleet, and Vision. Delivered by REST API, an MCP server and a dashboard. Integrations named: Shopify, Square. No pricing listed and no customer named on the homepage.'
+  label: observed, homepage 2026-11-14
+- id: ns-f02
+  fact: 'Funding: Series A 20 million dollars led by Andreessen Horowitz announced 2022-07-25 (with Y Combinator, Rackhouse Venture Capital, 640 Oxford Ventures); total raised 27.8 million dollars including an earlier 7.8 million dollar seed led by a16z. The 28 million dollar figure is total funding, not the Series A. No later round found.'
+  label: observed, company post; trackers say 27.9 to 29.1 million
+- id: ns-f03
+  fact: 'Founded 2021 in San Francisco by Mahmoud Ghulman and Aziz Alghunaim (Y Combinator summer 2021 per a profile); Alghunaim ex-Palantir forward deployed engineer.'
+  label: claimed, posting and profile
+- id: ns-f04
+  fact: 'Customers named only in the posting and third party pages: Walmart, Urban Outfitters, 7-Eleven, Woolworths, Shopify, Toast; other sources add Morrisons, Ahold Delhaize and Loblaws. The company blog and homepage name almost none (Sharebite in 2022, Meat N Bone in a case post).'
+  label: claimed
+- id: ns-f05
+  fact: 'Walmart: a 2025 conference recap says Walmart onboarded Nash across all 5,000 stores in five weeks; a third party summary says about 100,000 deliveries a day (approximate, no primary source found).'
+  label: claimed, third party, unverified
+- id: ns-f06
+  fact: 'Positioning change: on 2026-05-03 the company announced "autonomic" systems (act, learn, improve) in private beta with pilot customers who ran them in production for several weeks; a new brand and domain nash.ai.'
+  label: observed post, company claim
+- id: ns-f07
+  fact: 'Headcount: 25+ in July 2022; not stated now. The board lists 24 open jobs (2026-11-14) across Sydney, UK, Riyadh and Jeddah, Remote US and San Francisco.'
+  label: observed
+- id: ns-f08
+  fact: 'Recognition: representative vendor in the December 2025 Gartner Market Guide for Last-Mile Delivery Technology; G2 about 4.4 to 4.5 from 15 to 19 reviews (excerpt); Shopify app 17 reviews; a founder LinkedIn post (excerpt) says G2 Leader for last mile delivery, summer 2026.'
+  label: claimed and excerpt
+- id: ns-f09
+  fact: 'Scale claims conflict by source and date: 957 cities in 2 countries and 94 percent of US population (2022); 1,000+ delivery providers in 15+ countries (search excerpt); 250+ providers (homepage 2026); 1,000+ merchants in 20+ countries (a profile); models trained on 100M+ deliveries (excerpt).'
+  label: conflict
+- id: ns-f10
+  fact: 'Internal AI use: coding agent named Carl built on Claude lets non-engineers open pull requests; 1,300+ opened and 700+ merged since February 2026, a little over half of proposals merged, 97 percent of merged work has a human co-author (company self report, 2026-06-18).'
+  label: claimed, company post

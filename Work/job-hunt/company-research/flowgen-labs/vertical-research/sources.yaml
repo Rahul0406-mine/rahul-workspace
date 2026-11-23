@@ -1,0 +1,79 @@
+checked: '2026-11-14'
+sources:
+  - id: s-01
+    what: Ashby job board interface for the FlowGen Labs board (raw/ashby-board.json)
+    state: opened and read
+    note: 11 listed roles; GTM Engineer listed, published 2026-11-09
+  - id: s-02
+    what: Ashby posting and application pages for the role
+    state: partial
+    note: title and HTTP 200 only; the form renders by script and was not read
+  - id: s-03
+    what: FlowGen Labs home page text, read from the preview host fgl-landing.pages.dev (canonical tag names flowgenlabs.com)
+    state: opened and read
+    note: flowgenlabs.com itself answered HTTP 200 but the text was taken from the preview host copy
+  - id: s-04
+    what: Trust center page (fgl-landing.pages.dev/trust)
+    state: opened and read
+  - id: s-05
+    what: Blog index and the post Making wrong actions unrepresentable in a system that writes itself, flowgenlabs.com, 2026-07-15
+    state: opened and read, post read to the first 9,757 characters of text
+  - id: s-06
+    what: DBOS case study, dbos.dev/case-studies/flowgen-labs
+    state: opened and read
+    interest: DBOS sells durable execution, so it is a vendor case study
+  - id: s-07
+    what: Wellfound job listings for FlowGen Labs (funding 8 million dollars seed June 2026, 11 to 50 employees)
+    state: snippet only
+    note: the listing page returned HTTP 410; the figures come from a search summary
+  - id: s-08
+    what: SAP partner directory profile for FlowGen Labs, Inc.
+    state: snippet only
+    note: page returned HTTP 403
+  - id: s-09
+    what: Built In posting Founding Engineer, FlowGen Labs, shown under Pear VC
+    state: opened and read
+    note: 160K to 400K, says well-funded and backed by tier-1 investors, in stealth wording; reposted about three months before the read
+  - id: s-10
+    what: Pulse 2 article, Nova Intelligence raises 40 million dollars
+    state: opened and read (through a summarising fetch)
+  - id: s-11
+    what: Sapphire 2026 coverage of the SAP Autonomous Suite (TechTarget, Constellation Research, others)
+    state: snippet only
+  - id: s-12
+    what: Search for outside confirmation of the Veritiv result
+    state: search summary
+    note: nothing found that confirms 9 million dollars or four weeks; a Veritiv podcast and a Pactum AI Veritiv case study exist and concern other work
+  - id: s-13
+    what: flowgenlabs.com /company, /careers, /customers, /news
+    state: inaccessible
+    note: each returned an 83 character empty shell
+  - id: s-14
+    what: vcbacked.co and aijobs.app pages for FlowGen
+    state: inaccessible
+    note: 60 character responses
+  - id: s-15
+    what: SAP Insider vendor showcase
+    state: inaccessible
+    note: Cloudflare block
+  - id: s-16
+    what: flowgenlabs.com/s4-hana-migration
+    state: opened and read
+  - id: s-17
+    what: Name collision check, search results for FlowGen Berlin, FlowLabs Palo Alto, flowgent.ai
+    state: snippet only
+queries_run:
+  - query: FlowGen Labs SAP AI agents enterprise zero-touch funding
+    result: Wellfound seed figure, SAP partner profile, Veritiv case study
+  - query: FlowGen Labs founders Hemang Rajvanshy seed raised SAP agents
+    result: Wellfound 8 million dollars; Pear VC job board; name collisions; founders not found
+  - query: AI agents for SAP startup autonomous ERP finance operations competitors
+    result: SAP Autonomous Suite coverage, Agent F, Esker, Hyperbots
+  - query: FlowGen Labs Veritiv SAP AI agents four weeks 9M savings
+    result: vendor pages only; DBOS case study
+not_reached:
+  - company and founder posts on LinkedIn and X (links found on the site, not opened)
+  - Reddit, Hacker News, review sites (nothing found by search; not individually attempted)
+  - the application form
+  - primary source for any funding
+  - pages for PDCL

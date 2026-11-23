@@ -1,0 +1,19 @@
+checked: '2026-11-19'
+note: 'Only the first five rows were read, on Sainapse written pages (s-08, s-09), which are interested sources. Remaining rows are listed from general knowledge as names to check, with no page read this session; none is confirmed as a peer or a direct competitor.'
+competitors:
+- {name: Intercom Fin, kind: front door support agent, evidence: 'claimed by Sainapse compare page: 0.99 per outcome, 50 outcome minimum, 14 day trial, works with existing helpdesk', read: s-08}
+- {name: Decagon, kind: front door support agent for chat and voice, evidence: 'claimed: no public rate, per conversation or per resolution, demo only', read: s-08}
+- {name: Sierra, kind: branded outcome priced agent, evidence: 'claimed: no public rate, sales led, third party estimate about 150,000 a year unconfirmed', read: s-08}
+- {name: ServiceNow Now Assist, kind: native AI inside the service desk Sainapse embeds in, evidence: 'claimed: bundled into tiers, no list price, custom agents Prime only', read: s-09}
+- {name: Zendesk AI, kind: native helpdesk AI, evidence: 'a Sainapse compare page exists (zendesk-ai-alternatives); page not opened', read: sitemap only}
+- {name: Freshworks Freddy AI, kind: native helpdesk AI; also Sainapse's reference customer, which keeps Freddy and runs Sainapse beneath it, evidence: s-06, read: s-06}
+- {name: Salesforce Agentforce, kind: platform vendor agents, evidence: not read, read: none}
+- {name: Moveworks (now owned by ServiceNow, per general knowledge, unchecked), kind: employee support agents, read: none}
+- {name: Aisera, kind: enterprise service agents, read: none}
+- {name: Forethought, kind: support automation, read: none}
+- {name: Ada, kind: support automation, read: none}
+- {name: Cognigy (NICE), kind: contact centre agents, read: none}
+- {name: Hyperscience, Rossum, Instabase, kind: document and order processing, relevant to the Document Intelligence workflow, read: none}
+- {name: Building in house on a model API plus the customer's own integrations, kind: substitute, read: none}
+sainapse_pitch_against_them: 'works inside the service desk, writes records into ServiceNow, SAP or Oracle, runs next to a front door agent, per ticket pricing with hard cap and no seats (observed on own pages)'
+stage_peer_check: not done; no funding or headcount source for most names

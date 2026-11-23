@@ -1,0 +1,53 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: customer-journey
+miro_pages: 108-109
+source:
+  kind: from_scratch
+  notion_prompts: []
+  note: 'written from scratch: no Notion prompt covers this frame; built from the board frame content line in company-study.yaml.'
+slots_used:
+- company
+- company_site
+- customer_stories
+- funnel_observations
+- channels_and_activity
+- proof_and_integrations
+- frame_research_output
+- research_output
+- competitors
+research_prompt:
+  role: Customer experience researcher mapping what a customer of [company] does, step by step, from public evidence.
+  goal: 'Collect the observable steps a customer takes from first learning about [company] to using it and renewing:
+    actions, touchpoints, feelings the customer reports, and metrics the company shows.'
+  inputs:
+  - company
+  - company_site
+  - customer_stories
+  - funnel_observations
+  - channels_and_activity
+  - proof_and_integrations
+  rules:
+  - 'Stages: awareness, consideration, decision, onboarding, use, renewal or leaving. Use fewer if evidence stops
+    earlier.'
+  - Each action and touchpoint must be observed on a public page or in a story; a stage with no evidence stays empty
+    and says so.
+  - Feelings are only what a customer stated; the company's wording about benefits is a company claim.
+  - Pains and opportunities are not written in this step.
+  output_format: A table of stages by action, touchpoint, customer feeling (quote), metric shown, with claim ids;
+    empty cells say unknown.
+analysis_prompt:
+  role: Analyst finding where the customer journey of [company] breaks or has no evidence.
+  goal: From the researched journey, mark the pains and the opportunities by stage and the stage where evidence
+    is thinnest.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - competitors
+  rules:
+  - A pain is a stated problem in a customer source; anything else is inference.
+  - An opportunity must name the pain it answers and the claim ids; never invent a pain to fit an idea.
+  - Name the single stage with the weakest evidence and the research task that would improve it.
+  - Current journey and proposed changes are kept apart; proposed items are marked.
+  output_format: The journey table extended with pain and opportunity rows, each with claim ids or inference; plus
+    the weakest stage and its research task.

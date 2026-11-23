@@ -1,0 +1,15 @@
+checked: '2026-11-19'
+note: All entries from search summaries or vendor blogs, which are interested; none opened in full. Confirm stage and price before use.
+competitors:
+- {name: Gong, what: conversation intelligence and revenue platform, edge: reported to pass 500 million dollars annual recurring revenue in May 2026 (one vendor blog, unverified), source: s-10}
+- {name: Outreach, what: sales execution and engagement, edge: direct rival to Salesloft Cadence, has added forecasting, source: s-11}
+- {name: Apollo.io, what: prospecting data plus engagement, edge: low price, product led, source: inferred from category knowledge, not read}
+- {name: ZoomInfo, what: contact data plus engagement and Chorus conversation tool, edge: data ownership, source: not read, also an integration named in the posting}
+- {name: HubSpot Sales Hub, what: customer relationship management with sequences, edge: bundled, source: not read}
+- {name: Salesforce Sales Cloud and Agentforce, what: native sales engagement and forecasting, edge: system of record, source: 'Salesforce compare page appeared in search, not opened'}
+- {name: Revenue.io, what: conversation intelligence and engagement, source: 'search result, not opened'}
+- {name: Aviso, what: forecasting and deal intelligence, source: 'named in search results, not opened'}
+- {name: BoostUp, what: revenue intelligence, source: 'named in search results, not opened'}
+- {name: Abmatic AI, what: account based marketing platform positioning against Clari, source: s-11}
+- {name: Default, what: inbound lead routing and conversion, source: 'search result, not opened'}
+- {name: Outplay and Mixmax, what: lighter engagement tools, source: 'not read'}

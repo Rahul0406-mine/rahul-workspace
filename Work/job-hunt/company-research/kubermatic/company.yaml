@@ -1,0 +1,22 @@
+company: Kubermatic GmbH
+checked: '2026-11-14'
+vertical: 'Cloud native and Kubernetes infrastructure software (container platform management), with a 2026 push into sovereign cloud and AI infrastructure'
+hq: Hamburg, Germany
+founded: '2016 as Loodse GmbH; renamed Kubermatic June 2020 (claimed, company about page)'
+founders: ['Sebastian Scheele (chief executive)', 'Julian Hansert (chief operating officer)']
+headcount: 'Posting record says 65; company seed post says more than 80 (written in 2021, page shows a 2026 date); not stated on the about page. Conflict, unresolved.'
+funding: 'Seed total 8.3 million dollars: 6 million led by Nauta Capital in November 2021 with Celonis co-founders as angels, plus 2.3 million from btov Partners in 2022 (claimed by company and press). No later round found in this pass. Money is about four years old.'
+products:
+- Kubermatic Kubernetes Platform (open source, June 2020)
+- KubeOne (open source lifecycle tool, May 2019)
+- KubeLB (March 2024)
+- Kubermatic Virtualization (October 2024)
+- Kubermatic Developer Platform (November 2024)
+- Kubermatic SecureGuard
+- Kubermatic AI (a platform layer that turns graphics processor infrastructure into a governed self service AI platform; launch date not stated)
+- Professional services and training (certified service provider and training partner of the Cloud Native Computing Foundation, claimed)
+customers: 'Claimed on the careers page: Lufthansa, Bosch, Siemens, T-Systems. Reported elsewhere in 2026: Swisscom sovereign cloud, SNCF, BWI (German federal information technology provider, nine AI models on 27 graphics processors across three data centres per a September 2026 German report). Kubermatic AI page names no customers.'
+analyst_claims: 'Claimed by Kubermatic: 2025 and 2026 Gartner Magic Quadrant for Container Management; Forrester Wave multicloud container platforms Q3 2025; SPARK Matrix edge Kubernetes leader July 2026. A search did not surface the Gartner document itself; not independently verified.'
+marketing_stack_seen: 'From the posting only: HubSpot, Make, Luma, Pretix, Google Analytics 4. Website uses Google Tag Manager and Weglot translation (observed in page source).'
+go_to_market: 'Enterprise sales and partners; sectors defence, public sector, manufacturing, telecom; use cases AI, platform engineering, data sovereignty, move beyond VMware; community led (open source, events, KubeCon).'
+evidence_status: 'first pass, no independent review'

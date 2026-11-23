@@ -1,0 +1,24 @@
+checked: "2026-11-14"
+sample:
+  channel: "Company blog index (https://didero.ai/blog), owner company"
+  retrieval: "index page read; titles and dates only; post bodies not read; one guessed post URL returned 404"
+  items_listed: 15
+  items_2026: 11
+channels_not_reached:
+  - "Company LinkedIn page"
+  - "Founder LinkedIn (Tim Spencer, linkedin.com/in/tspencer15 appears in a profile page)"
+  - "X"
+  - "Video and podcast"
+  - "Agentic Academy free on-demand course (linked from the blog navigation, not opened)"
+topic_inventory:
+  - "Tariffs and trade (2024-11-12, 2025-03-14, 2026-07-20)"
+  - "Agent operating model and coordination (2026-05-22, 2026-06-18, 2026-06-04)"
+  - "Adoption guidance for procurement teams (2026-03-18, 2026-04-16, 2026-05-01)"
+  - "Customer story or feedback (2026-01-14, 2026-03-05)"
+  - "Company news (funding 2026-02-12, acquisition 2025-07-21, name story 2026-04-03, launch 2024-07-14)"
+cadence_in_sample: "11 posts between 2026-01-14 and 2026-07-20, about one every 2.5 weeks; none after 2026-07-20 in the fetched list. The list may be stale or cached, so a current gap is not established."
+audience_fit_in_sample: "Titles are written for procurement and supply chain leaders. No title speaks to an operator doing purchase orders by email. Judged on titles only."
+grade: "not assessed (titles only)"
+grade_reason: "Titles support a topic inventory, not a quality grade; feeds were not read."
+what_would_change_it: "Reading post bodies, the LinkedIn feed, and measures such as reach or leads (not public)."
+commercial_effectiveness: unknown

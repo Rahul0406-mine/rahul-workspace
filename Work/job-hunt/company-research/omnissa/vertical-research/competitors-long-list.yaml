@@ -1,0 +1,58 @@
+checked: '2026-11-14'
+note: 'Found by the buyer job (manage and secure employee devices; deliver desktops and apps remotely; fix employee technology experience; govern agents on endpoints), not by Omnissa own list. Only Microsoft, ServiceNow, Moveworks, Salesforce and the PeerSpot rows come from pages read or searched on 2026-11-14; rows marked prior knowledge were not checked today and need a source before use.'
+competitors:
+- name: Microsoft Intune
+  job: endpoint management
+  position: default for Microsoft first buyers; PeerSpot mindshare 23.8 to 26.0 percent against Workspace ONE 10.9 to 16.9 percent (directional)
+  source: s-12
+  evidence: third party, weak
+- name: Microsoft Windows 365 and Azure Virtual Desktop
+  job: cloud desktops, direct rival to Horizon and the new Cloud PC
+  position: named by the analyst as comparable offering; Windows 365 for Agents also named
+  source: s-07
+  evidence: observed in analyst article
+- name: ServiceNow
+  job: information technology service management, partner and rival for the experience and agent layer
+  position: Elara works with it; also a rival workflow home
+  source: s-07
+  evidence: observed
+- name: Moveworks and Salesforce Agentforce
+  job: outside agents that pull Omnissa digital employee experience data
+  position: partners today, possible rivals for the agent interface
+  source: s-07
+  evidence: observed
+- name: Citrix (Cloud Software Group)
+  job: virtual apps and desktops
+  position: the other long standing rival of Horizon
+  source: none today
+  evidence: prior knowledge, unchecked
+- name: Jamf
+  job: Apple device management
+  position: Apple specialist, strong where fleets are Apple heavy
+  source: s-12 excerpt
+  evidence: reviewer positioning, weak
+- name: Ivanti
+  job: endpoint management
+  position: PeerSpot lists Ivanti Neurons for mobile device management at 2.9 percent
+  source: s-12
+  evidence: weak
+- name: ManageEngine, Hexnode, Esper, SOTI, Kandji (Iru)
+  job: endpoint and mobile device management
+  position: listed as alternatives on review and comparison sites
+  source: s-12 excerpts
+  evidence: weak
+- name: Nutanix, Nerdio, Inuvika, Sangfor, Parallels
+  job: virtual desktop alternatives, migration tooling or hosting
+  position: publish "Horizon alternative" pages aimed at customers unhappy with price changes; interested sources
+  source: s-13 excerpt and search result titles
+  evidence: interested
+- name: Nexthink, Lakeside, Tanium
+  job: digital employee experience and endpoint visibility
+  position: rivals for Omnissa digital employee experience
+  source: none today
+  evidence: prior knowledge, unchecked
+- name: Do nothing, keep existing Horizon or Workspace ONE
+  job: substitute
+  position: Gartner (2024) says switching has a hard financial case, a weak technical case and high risk, which protects the install base from churn
+  source: s-08
+  evidence: analyst quote via trade press, dated 2024

@@ -1,0 +1,114 @@
+company: BetterContact
+verdict: bounded research case
+verdict_reason: Role, product, pricing, founder and competitor evidence read from owning sources, but the employer
+  own board was not found, funding is not found, and funnel, revenue and pay are private; analysis must stay
+  bounded.
+coverage:
+- area: Business and market
+  status: answered with limits
+  summary: Waterfall email and mobile enrichment sold by credits; 42 percent agencies (claim); revenue figures
+    conflict (posting, press release, founder, estimate).
+  claim_ids:
+  - product-core
+  - pricing-plans
+  - agency-share
+  - revenue-conflict
+- area: Company and founders
+  status: answered with limits
+  summary: Roman Hipp runs growth and handed first slices to two people in about July 2026 (profile dates differ);
+    funding not found; four to nine people (one source says 1 to 10); headquarters conflict.
+  claim_ids:
+  - founder-solo-gtm
+  - founder-bootstrapped
+  - headcount-conflict
+  - hq-conflict
+  - funding-none-found
+  - person-hires
+  - founding-date-conflict
+  - cofounder-name-conflict
+  - hua-gao-employer-conflict
+  - person-shahin
+  - person-ben
+  - person-frederic
+  - person-cofounder-spelling
+  - bootstrapped-inference
+  - person-hua-gao
+  - provider-count-conflict
+  - ai-data-figure-conflict
+  - ben-location-conflict
+  - leads-start-date-conflict
+- area: Product and value
+  status: answered with limits
+  summary: Waterfall, validation, Lead Finder, Connect Intelligence on Pro; provider counts and artificial
+    intelligence figures vary across pages.
+  claim_ids:
+  - product-ai-routing
+  - product-connect-intelligence
+  - product-provider-count-varies
+  - product-landbase
+- area: Audiences and purchase
+  status: partial
+  summary: Agencies, sales teams, software embedders; buyer titles in quotes are vendor chosen; approval and
+    payment path inferred as self-serve.
+  claim_ids:
+  - customer-stories
+  - agency-share
+- area: Current commercial system
+  status: partial
+  summary: Self-serve signup, integrations, events, affiliates; internal routing and onboarding are described
+    only by the posting and founder.
+  claim_ids:
+  - posting-product-led-half
+  - founder-hiring-post
+  - integrations
+  - affiliate
+  - events-world-tour
+  - observed-growth-assets
+  - events-size-conflict
+- area: Competitors and substitutes
+  status: answered with limits
+  summary: Five alternatives including manual stacking; three own pages read.
+  claim_ids:
+  - competitor-fullenrich
+  - competitor-fullenrich-buyer
+  - clay-channel-inference
+  - independent-g2
+  - independent-syncgtm
+  - competitor-clay
+  - competitor-apollo
+  - competitor-clay-waterfall-risk
+  - competitor-third-party-set
+  - fullenrich-find-rate
+  - clay-scale-claim
+  - apollo-free-plan
+  - pricing-savings-claim
+- area: Role and constraints
+  status: answered with limits
+  summary: On-site Berlin per text; pay not stated; apply by two artifacts; no contact prohibition found.
+  claim_ids:
+  - posting-onsite-berlin
+  - role-location-and-level-conflict
+  - posting-no-pay
+  - posting-apply-rules
+  - posting-no-contact-rule
+  - culture-lines
+  - open-roles-conflict
+  - posting-no-visa
+  - funnel-data-not-public
+open_question_ids:
+- where-is-role-board
+- pay
+- remote-or-onsite
+- revenue-and-size
+- activation-funnel
+- trial-contents
+- inbound-volume-and-routing
+- clay-dependence
+- competitor-pages
+- landbase-relationship
+- contact-rule-and-channel
+- social-channels
+- people-roles
+revision: 2
+closure_note: All eight written stories read November 12; outcome verification remains unknown. Current master
+  document incorporates vertical evidence; historical study is not certified.

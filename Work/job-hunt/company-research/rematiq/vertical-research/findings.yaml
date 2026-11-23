@@ -1,0 +1,26 @@
+checked: '2026-11-19'
+findings:
+- id: rm-f01
+  finding: "Company identity is clear: Berlin founded 2023 artificial intelligence compliance platform for medical device and pharma product development, backed by a 5.4 million euro seed. The posting's headline of one of Europe's fastest growing artificial intelligence companies is a claim, and a 5.4 million euro seed with thirteen open roles suggests a small company spending its seed."
+  label: "observed and inferred"
+  source: rm-s01, rm-s04, rm-s06
+- id: rm-f02
+  finding: "The company sells with a heavy services layer: an embedded domain team, four deployment strategist roles and a forward deployed engineer. Revenue per head is therefore a real constraint, which fits the posting's goal of growing revenue without matching headcount."
+  label: inferred
+  source: rm-s01, rm-s04
+- id: rm-f03
+  finding: "The hire is a builder for the sales side: prospecting engine, signal routing, an AI outbound motion for long-tail accounts, HubSpot cleanup, and a knowledge base answering security questionnaires and requests for proposal. The tasks map closely to workflows that the open role list shows only one sales seller for."
+  label: "claimed and inferred"
+  source: rm-s05, rm-s04
+- id: rm-f04
+  finding: "The market is a regulated niche with one well funded rival (Ketryx, more than 55 million dollars raised, four of the top five MedTech companies claimed) and several small ones (Klaris, Guideways, QualiVerse, FormlyAI), plus quality management incumbents adding artificial intelligence."
+  label: "claimed, rival and press sources"
+  source: rm-s08, rm-s10
+- id: rm-f05
+  finding: "Buyers are large device makers whose purchases involve regulatory, quality, research and development and information technology teams, so cycles are long and trust and traceability drive purchase. The company's own value statement is certainty over speed."
+  label: "claimed and inferred"
+  source: rm-s02, rm-s05
+- id: rm-f06
+  finding: "Fit for Rahul: tools asked (Claude, n8n, Clay, HubSpot, model context protocol, APIs) match the workspace skills; the two-years experience gate and onsite Berlin (hybrid four days) are the barriers. No pay, no visa statement."
+  label: "observed against the posting"
+  source: rm-s05

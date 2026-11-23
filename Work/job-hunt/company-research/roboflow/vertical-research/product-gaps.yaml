@@ -1,0 +1,38 @@
+checked: '2026-11-14'
+gaps:
+- gap: Credit cost is hard to predict before training or augmenting
+  actor: developer and finance approver
+  step: training and upgrade
+  claims: rv-18 rv-06
+  speaker_and_interest: independent reviewers on G2 (excerpts)
+  evidence_strength: two excerpts, page blocked
+  competing_explanation: A credit estimate may already show in the product before training; pricing page lists per image rates
+  current_feature_check: not checked in the product or documentation
+  next_test: Open the free account (no purchase) and see whether a pre run estimate appears; Rahul's step
+- gap: No on premise or air gapped deployment
+  actor: regulated enterprise
+  step: deployment
+  claims: rv-19 rv-20
+  speaker_and_interest: Picsellia, a rival
+  evidence_strength: rival claim
+  competing_explanation: Pricing page and a blog post show self hosted Inference and an edge add-on
+  current_feature_check: partly contradicted by pricing page 2026-11-14
+  next_test: Read deployment documentation
+- gap: Model weights download needs a paid plan
+  actor: free user
+  step: export
+  claims: rv-18
+  speaker_and_interest: one reviewer excerpt
+  evidence_strength: one excerpt
+  competing_explanation: Pricing page lists weights download on the Free plan
+  current_feature_check: contradicted by pricing page 2026-11-14 (likely resolved or plan changed)
+  next_test: none needed unless raised again
+- gap: Enterprise controls (single sign on, audit trails) questioned by a rival
+  actor: security reviewer
+  step: procurement
+  claims: rv-19
+  speaker_and_interest: Picsellia, a rival
+  evidence_strength: rival claim, no direct statement of absence
+  competing_explanation: Pricing page lists access control and governance as Enterprise add-ons
+  current_feature_check: partly contradicted
+  next_test: Read Enterprise documentation

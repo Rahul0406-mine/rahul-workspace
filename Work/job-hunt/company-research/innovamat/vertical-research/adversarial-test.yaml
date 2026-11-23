@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+purpose: Try to break each conclusion. No independent reviewer ran this; the same researcher attacked each point.
+tests:
+- conclusion: The role is open
+  attack: The page may be cached or the job already filled with the page left up
+  result: Page live with an apply button, listed on the jobs index the same day, posted nine days earlier. A fill cannot be excluded; the application form was not opened.
+  status: holds, caveat
+- conclusion: The role is hybrid, not remote
+  attack: The label may be a default; the text may allow remote work
+  result: The page label and a Remote status field both say Hybrid and the text never mentions remote. Office days per week unknown. Neighbouring roles use the same label, so it is not a unique default but could be a template.
+  status: holds, days unknown
+- conclusion: This is a systems engineering job in GTM clothing
+  attack: Maybe the team also does campaign and lead flow work that fits the GTM engineer pattern
+  result: Day to day items are integrations, Apex, pipelines, incidents and code standards. Sales, Marketing, Customer Success and Finance are the customers. Outbound, enrichment and lead scoring are not named. Holds. Sibling role AI Builder Engineer, Marketing OS may be closer to the GTM engineer pattern (not read).
+  status: holds
+- conclusion: Company identity is Innovamat of Barcelona
+  attack: Several companies share the name (Innovamat appears in search beside unrelated Innovat names)
+  result: The posting, its structured data and the Ara article agree on Barcelona, 2017, mathematics, California adoption. Public site not readable, so the identity rests on the careers site plus press.
+  status: holds
+- conclusion: The efficacy evidence is real but modest
+  attack: The 0.24 effect may be inflated or the study may be marketing
+  result: Authors are an outside research nonprofit and state moderate evidence with reservations and unobserved differences; the study is hosted by the company, funder not read. Excerpt rating promising on 910 students conflicts slightly in sample size with 460, likely different study or counting. Holds as modest, not proven causal.
+  status: holds, caveat
+- conclusion: United States scale is still small
+  attack: The 58 schools figure is undated and the March 2026 40,000 student figure is from a directory
+  result: Both are weak. Fresh jobs (district partnerships, relocation to the US) agree that the push is early. Size is uncertain.
+  status: unresolved
+- conclusion: The 387 employees figure
+  attack: Unverified
+  result: Carried from the posting record; not confirmed anywhere; not used for conclusions.
+  status: unresolved
+- conclusion: Rahul does not meet the experience bar
+  attack: The posting says demonstrated ability is valued above degrees
+  result: The bar is 5+ years of professional software development; the stated flexibility concerns degrees, not years. The gap holds. It still leaves room to build a proof of work around integration reliability as content, and the role is not rejected.
+  status: holds
+- conclusion: India eligibility
+  attack: Spain may allow work visas for engineers
+  result: No source in the posting. Remains unknown.
+  status: unknown

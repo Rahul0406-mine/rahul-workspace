@@ -1,0 +1,21 @@
+checked: '2026-11-14'
+sources:
+- {id: ps-01, url: 'https://boards-api.greenhouse.io/v1/boards/pubnub/jobs', what: 'Greenhouse board list, five jobs', state: read in full}
+- {id: ps-02, url: 'https://boards-api.greenhouse.io/v1/boards/pubnub/jobs/8349130', what: 'Role record and posting text', state: read in full}
+- {id: ps-03, url: 'https://www.pubnub.com/pricing/', what: 'Pricing page', state: fetched, reader summary (page read through a summarizer)}
+- {id: ps-04, url: 'https://www.pubnub.com/', what: 'Homepage', state: fetched, reader summary}
+- {id: ps-05, url: 'https://www.pubnub.com/company/careers?gh_jid=8349130', what: 'Apply page', state: fetched, reader summary said no openings (conflict with ps-01)}
+- {id: ps-06, url: 'https://www.pubnub.com/blog/', what: 'Blog index, first page of nine posts', state: fetched, reader summary}
+- {id: ps-07, url: 'https://www.pubnub.com/blog/introducing-blocks-ai-control-plane-network-layer', what: 'Blocks.ai launch post', state: fetched, reader summary}
+- {id: ps-08, url: 'web search: Blocks.ai launch', what: 'Launch coverage, Product Hunt listing (39 upvotes, 24 comments, rank 18)', state: search excerpt}
+- {id: ps-09, url: 'web search: PubNub funding', what: 'Series E, headcount and revenue estimates', state: search excerpt}
+- {id: ps-10, url: 'https://websocket.org/comparisons/managed-services/', what: 'Managed real-time services comparison written by the co-founder of Ably (disclosed conflict)', state: fetched, reader summary}
+- {id: ps-11, url: 'web search: PubNub vs Ably vs Pusher', what: 'G2 and vendor comparison excerpts', state: search excerpt}
+- {id: ps-12, url: 'web search: PubNub reviews', what: 'G2, AWS Marketplace, RFP.wiki excerpts', state: search excerpt}
+- {id: ps-13, urls: 'four sibling job records from ps-01 (8326911, 8326747, 8129748, 8326786)', what: 'Sister roles text', state: read in part (about 900 characters each)}
+not_reached:
+- 'G2, Capterra, Reddit, Hacker News, X and LinkedIn pages directly (search excerpts only, Reddit returned nothing)'
+- 'Application form itself (no questions returned by the board interface)'
+- 'Competitor sites read directly (only the Ably co-founder comparison and search excerpts)'
+- 'Documentation, changelog, status page, customer story pages, Blocks.ai site and docs'
+- 'Any independent financial data'

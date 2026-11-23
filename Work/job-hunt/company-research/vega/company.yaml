@@ -1,0 +1,29 @@
+company: Vega
+checked: '2026-11-19'
+identity:
+  what_it_is: An AI-native third party administrator (TPA) for property and casualty insurance claims, run by experienced claims operators plus technologists
+  vertical: Insurance claims administration (commercial auto, transportation, car rental, garage keepers liability, errors and omissions, municipal liability, cargo, marine, commercial property and flood)
+  own_site: https://www.vegaclaims.com
+  own_site_evidence: observed 2026-11-19, page read in full (server rendered). Careers, outcomes and customer stories pages are script rendered or blocked and were not read.
+  name_collisions:
+  - name: Vega at vegatech.ai
+    what: Gibraltar based market risk platform for multi-asset brokers. NOT this company, even though the Ashby board slug is vegatech.
+    evidence: observed, site read 2026-11-19
+  - name: Vega Security
+    what: New York AI-native security analytics company, 120 million dollar Series B in February 2026, Accel led. NOT this company.
+    evidence: claimed by press, search 2026-11-19
+  - name: Vega, alternative investments client service software; Vega, crypto derivatives protocol; Webull Vega assistant
+    what: Other unrelated companies
+    evidence: claimed by search results
+  identity_link_evidence: "The Ashby board vegatech lists the GTM Engineer role whose posting text describes the AI-native claims TPA, and the Clay community post (2026-10-26) calls the employer Vega Claims and links the same Ashby board. A separate Ashby board, vegaclaims, exists on the search index (Strategic Projects posting) but the board api at that slug returned 404 on 2026-11-19. Inferred: both slugs point to the same employer."
+  funding_warning: Aggregator pages (Simplify) list 185 million dollars total funding. That is exactly the total reported for Vega Security, so it is probably contamination from the wrong company. Built In FAQ claims 270 million plus including a Series D in December 2025. No primary announcement found for either. Treat all Vega Claims funding figures as unverified.
+facts:
+  hq: New York, NY (HQ and tech hub per own site, observed). Claims center in Atlanta, GA.
+  founded: 2024 per RocketReach (claimed); 2025 per Built In (claimed). Conflict, unresolved.
+  founders: Talha Zubair (co-founder and chief executive, 15 plus years insurtech, two time managing general agent executive, ex Global MetLife) and Mario Brown-Westbrook (co-founder and head of claims, 20 plus years claims, GEICO, Travelers, Pep Boys, Allstate). Observed on own site.
+  investors_claimed: General Catalyst, Lightspeed, Valor (named in the posting text, observed as company claim; no press release found)
+  growth_claimed: '10x year over year revenue growth, on track for a run rate in the tens of millions in under 2 years (posting text, run rate figure redacted as "$XXM")'
+  headcount: Built In says 65 employees, RocketReach says 51 or 27. Unresolved. Board lists 17 open jobs.
+  coverage_claimed: licensed in 50 states, 500 plus W2 adjusters ready to staff, most programs transition in under 30 days (own site, claimed)
+  outcome_claims_on_site: ~70 percent faster cycle time (21 days vs 60 to 90 industry), 5 to 10 percent lower losses, closing ratio 95 to 100 percent, first contact under 3 hours, adjuster churn under 5 percent, customer satisfaction 4.8 of 5. Sourced by the company to its own internal data, so claimed only.
+  customer_types: MGAs, carriers, self-insured entities, captives, reinsurers. Nirvana named in the site menu and in a Built In note as a partnership. Logos beyond that not read.

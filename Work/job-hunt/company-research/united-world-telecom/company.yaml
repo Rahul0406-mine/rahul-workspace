@@ -1,0 +1,28 @@
+company: "United World Telecom"
+domain: unitedworldtelecom.com
+checked: "2026-11-19"
+identity: "Delray Beach, Florida cloud telephony provider founded 1996, selling international virtual phone numbers, toll-free numbers, call forwarding, SIP trunking and local 2-way voice. Same company as the posting record (domain match). A name search for other companies with the same name was not exhaustive."
+vertical: "Cloud telephony and international business phone numbers (voice infrastructure for support, sales and service desk teams)"
+review_status: "first pass, no independent review"
+facts:
+  - id: uwt-01
+    fact: "Sells international local and toll-free numbers in 160+ countries, local 2-way voice in 90+ countries, outbound calling, forwarding, SIP trunking, bring your own carrier, call recording, transcription, AI call insights, integrations with Salesforce, HubSpot, Zendesk, Teams, 3CX."
+    label: "claimed, homepage read 2026-11-19"
+  - id: uwt-02
+    fact: "Says 6,000+ businesses in 160+ countries; logos include Allergan, New Balance, AbbVie, SanDisk, Western Digital, TeamViewer; the posting names IBM and Novartis."
+    label: "claimed, logos not verified as current customers"
+  - id: uwt-03
+    fact: "Founded 1996; headquarters Delray Beach, Florida; offices in Bangkok and Sao Paulo; Estonia entity set up 2026-09-10; team across 8 countries."
+    label: "claimed, company press page"
+  - id: uwt-04
+    fact: "Sao Paulo office opened 2025-06-23 as an engineering and IT hub; the open role is in that office."
+    label: "claimed, company press page"
+  - id: uwt-05
+    fact: "Headcount unknown: posting record says about 30, GoodFirms says 2 to 9. Funding not found; appears privately held and self funded, inferred from absence."
+    label: "conflict, unresolved"
+  - id: uwt-06
+    fact: "Trustpilot 4.8 of 5 on 58 reviews, 9 in the last year, one critical review about business verification."
+    label: "observed, Trustpilot read 2026-11-19; reviews unaudited"
+  - id: uwt-07
+    fact: "Product news: single sign-on added 2026-09-05; the company sells AI call insights and transcription, which the open role would also analyse internally."
+    label: "claimed"

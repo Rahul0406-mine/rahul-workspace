@@ -1,0 +1,27 @@
+checked: '2026-11-14'
+note: Two rounds against the top three ranked problems, argued as a skeptical investor. Assistant-written, no independent review. Problem ids follow problems-and-builds.yaml.
+problem_tests:
+  - problem: sh-p3 Revenue path data foundation (marketing source to demo to revenue to renewal)
+    round_one_case_against: A 20 to 40 person startup with one warehouse-minded hire needs a spreadsheet and a customer relationship management report, not a data foundation; the posting asks for it because the chief executive wants one person, not because the existing reporting fails.
+    evidence_for: Posting says GTM "runs on a patchwork of tools" and leadership should know "why the numbers look the way they do" (sh-c18); 150 percent growth claim makes manual reporting strain plausible (sh-c17).
+    evidence_against: No public sign that reporting is broken; the phrase is a hiring pitch.
+    round_one_result: holds only as a conditional mechanism
+    round_two_case_against: Even if reporting is weak, a first hire builds a dashboard; ranking it highest is a size judgment, not evidence of loss.
+    round_two_response: 'Agreed. Rank rests on size (touches the whole revenue path) not evidence; wording stays "may". First task is the data that would settle it: which metrics leadership cannot answer today.'
+    survived: narrowed, stays first by size, labelled inferred
+  - problem: sh-p1 Signals platform may miss self-serve teams approaching the seat cap
+    round_one_case_against: Signal ranking needs product usage data inside the company; a hire with no access cannot show value, and a business development team of one or two people may not need a ranking at all.
+    evidence_for: Self-serve entry with a free trial plus a seat cap (sh-c07) and a sales-led enterprise path (sh-c16); posting asks for exactly this platform (sh-c18 context in owns list).
+    evidence_against: Number of reps is unknown; one business development role is open; volume of self-serve accounts unknown.
+    round_one_result: narrowed to "if the self-serve pool is large enough to need ranking"
+    round_two_case_against: 'The specificity test: swap in LucidLink or Frame.io and the build is unchanged.'
+    round_two_response: Partly true for the ranking engine. What is specific to Shade is the cap on seats and guests, the media workload signals (assets ingested, search use, review activity) and the account pool of creative teams that outgrow a 15 seat plan. The build must use those inputs or it is generic.
+    survived: narrowed, wording carries "if" and the specific inputs
+  - problem: sh-p2 Call intelligence may not extract the competitive insight that bulk comparison content needs
+    round_one_case_against: Off the shelf call recording tools already summarize calls; a custom build duplicates them and the posting's "minimal dependencies" tenet may argue for building but does not prove the existing tools fail.
+    evidence_for: Posting asks for in-house call intelligence across sales, customer and user interview calls (sh-c30); company publishes many rival comparison pages (sh-c20), which would benefit from first hand objection data.
+    evidence_against: No evidence that the content team lacks call insight; connection is inferred.
+    round_one_result: holds as a mechanism but weakly evidenced
+    round_two_case_against: Even with insight, the comparison pages are search driven and do not need call data.
+    round_two_response: Possible. The test would be whether competitive objections in calls (price, streaming speed, enterprise security) differ from what the pages say. Cannot be tested publicly.
+    survived: narrowed; stays third, labelled inferred; no build justified without call data

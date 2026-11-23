@@ -1,0 +1,49 @@
+checked: '2026-11-15T15:50:04'
+problems:
+- id: problem-1
+  rank: 1
+  problem: Poor lot-to-buyer matching may trap inventory capital
+  size: 5
+  impact: 5
+  score: 10
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The company must find buyers for owned stock. If matching fails, the core cash cycle is exposed;
+    better matching could change recovery and stock dwell time.
+  competing_explanation: Current traders may already match effectively; software adds capacity.
+  disproving_test: Replay stock lots and outcomes against ranked buyer candidates, retaining channel constraints.
+  baseline: unknown
+  source: https://www.linkedin.com/jobs/view/4487048669
+- id: problem-3
+  rank: 2
+  problem: Channel restrictions may conflict with broad buyer reach
+  size: 4
+  impact: 5
+  score: 9
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The likely related site promises control of where stock ends up. If that promise belongs to this
+    employer, uncontrolled matching could threaten supplier trust across the business.
+  competing_explanation: Identity may differ or existing controls may be strong.
+  disproving_test: First establish legal linkage, then audit permitted-channel rules against actual sale destinations.
+  baseline: unknown
+  source: https://www.linkedin.com/jobs/view/4487048669
+- id: problem-2
+  rank: 3
+  problem: Slow response routing may waste perishable buying intent
+  size: 4
+  impact: 4
+  score: 8
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The role requests responses within minutes. Several acquisition and sale stages could be affected
+    if ownership is delayed.
+  competing_explanation: Existing routing may already meet that target.
+  disproving_test: Measure inbound arrival, assignment and first substantive response times.
+  baseline: unknown
+  source: https://www.linkedin.com/jobs/view/4487048669
+selection: A constrained stock-to-buyer matching and execution system. Represent stock condition, quantity, geography,
+  brand exclusions and approved channels; score buyers with cited trading evidence; include expected recovery, transport
+  and stock age; route replies with ownership deadlines; preserve a unit-to-destination trail. Optimize realized
+  recovery and dwell time jointly, rather than raw reply counts. The channel-control component remains conditional
+  on confirming the related trading entity.
+permission: Conditional proposals only; no implementation authorized.
+fit: Rahul has no employment or internship record and basic assisted coding. Assistant-generated demonstration is
+  not evidence of his own commercial results.

@@ -1,0 +1,26 @@
+company: JustPark
+role_title: GTM Engineer
+link: https://apply.workable.com/j/2914336E28
+resolves_to: https://apply.workable.com/j/94F2E2502D (same job, id 6244985)
+found_date: '2026-11-03'
+open_now: 'yes, state published on the Workable public endpoint 2026-11-14 (published 2026-11-03, department Sales Operations)'
+source: 'The Shortlist and gtmjobs.xyz (tracker); confirmed on the company Workable board 2026-11-14'
+location_and_remote: 'Posting text: remote within the United States with regular travel to the Dallas to Fort Worth hub; based in the US with US work authorization. Structured fields: location Dallas, Texas, workplace flag on site, remote flag false. Text and flag conflict. India not listed; exception unknown.'
+title_check: 'pass under decision 210: GTM Engineer; responsibilities match (agentic workflows, enrichment, routing, stack architecture)'
+pay: not shown
+reports_to: Vice President of Revenue Operations (stated)
+fit_notes:
+- 'Builder role: internal agents with a person in the loop, enrichment, signals, outreach drafts, record upkeep; owns architecture of Salesforce, marketing automation, call intelligence, enrichment and engagement tools; lifecycle and routing; commercial reporting and attribution; works beside a data team and a Salesforce administrator'
+- 'Tools named: Clay, n8n, Zapier, Workato, Salesforce, Python or TypeScript, SQL, large language model and agent tooling, evaluation and monitoring'
+- 'Asks 3 plus years in GTM engineering, revenue operations engineering, marketing operations or sales systems where the person built; deep Salesforce beyond admin; marketing automation and CRM integration architecture (gap for Rahul)'
+- 'Success milestones given: day 30 sit with reps and map the stack; day 60 first agentic workflow live; day 90 agents in daily use with evaluation'
+- 'Nice to have: consolidation after a merger, parking or venue technology'
+red_flags:
+- 'US work authorization and US base required: India eligibility and sponsorship not stated (unknown, not a rejection)'
+- 'Structured data says on site Dallas while text says remote: ask before treating as remote'
+- 'Pay not shown'
+- 'Deep Salesforce and 3 plus years building experience asked (gap, not a rejection)'
+verdict: needs clarification
+verdict_reason: 'Open now, strong title and responsibility match with agentic workflow focus. Barriers are US work authorization, the remote versus on site conflict, and Salesforce depth. Research case; applications deferred (decision 221).'
+tracker_row: justpark
+checked: '2026-11-14'

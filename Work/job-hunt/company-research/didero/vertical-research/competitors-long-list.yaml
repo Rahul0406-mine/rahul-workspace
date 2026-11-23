@@ -1,0 +1,26 @@
+checked: "2026-11-14"
+method: "Discovery by buyer job (direct spend purchasing work), TechCrunch named rivals, Sacra named rivals, CB Insights and aggregator alternatives, and own page reads. Product similarity and stage are separate; stage criteria missing means unconfirmed stage candidate."
+detailed_subset: [Tacto, Arkestro, Levelpath, "Manual work and email plus enterprise resource planning (do nothing)"]
+competitors:
+  - {name: Tacto, route: "CB Insights, own page", state: "own page read", offer: "procurement intelligence and agents for production companies", stage: "400 plus customers claimed, 53.8 million dollars raised December 2023 (aggregator)", similarity: high for manufacturers}
+  - {name: Arkestro, route: Sacra, state: "own page read", offer: "predictive sourcing platform", stage: "funding figures conflict 26 to 67 million (aggregators)", similarity: medium, sourcing led}
+  - {name: Levelpath, route: "TechCrunch, Sacra", state: "snippet only (funding articles)", offer: "AI native enterprise procurement, indirect spend", stage: "55 million Series B mid 2025, 100 million total", similarity: medium}
+  - {name: Zip, route: "TechCrunch, Sacra", state: "snippet only", offer: "corporate purchasing", stage: "unconfirmed stage candidate", similarity: low to medium}
+  - {name: "ORO Labs", route: "TechCrunch, Sacra", state: "snippet only", offer: "procurement orchestration", stage: "100 million Series C March 2026 (aggregator)", similarity: medium}
+  - {name: Keelvar, route: "Sacra, CB Insights", state: "snippet only", offer: "sourcing automation", stage: unknown, similarity: medium}
+  - {name: SourceDay, route: Sacra, state: "snippet only; no results found in follow up", offer: "direct materials purchase order collaboration", stage: unknown, similarity: high on purchase orders}
+  - {name: Kavida, route: "CB Insights, Slashdot", state: "snippet only", offer: "supply chain AI", stage: unknown, similarity: medium}
+  - {name: "Sligo AI", route: "CB Insights", state: "snippet only", offer: "procurement AI", stage: unknown, similarity: unknown}
+  - {name: Scoutbee, route: "CB Insights", state: "snippet only", offer: "supplier discovery", stage: unknown, similarity: low to medium}
+  - {name: JAGGAER, route: "CB Insights", state: "snippet only", offer: "incumbent procurement suite", stage: "established", similarity: incumbent}
+  - {name: "SAP Ariba", route: Sacra, state: "snippet only", offer: "incumbent procurement network", stage: incumbent, similarity: incumbent}
+  - {name: Coupa, route: Sacra, state: "snippet only", offer: "incumbent spend platform", stage: incumbent, similarity: incumbent}
+  - {name: "Oracle procurement", route: Sacra, state: "snippet only", offer: "incumbent enterprise resource planning module", stage: incumbent, similarity: incumbent}
+  - {name: Linkana, route: "CB Insights comparison page", state: "snippet only", offer: "supplier data", stage: unknown, similarity: low}
+  - {name: "Order.co", route: "CB Insights", state: "snippet only", offer: "indirect purchasing", stage: unknown, similarity: low}
+  - {name: Cavela, route: "TechCrunch quoting Spencer", state: "snippet only", offer: "small company procurement", stage: unknown, similarity: low to medium}
+  - {name: Pietra, route: "TechCrunch quoting Spencer", state: "snippet only", offer: "small company procurement", stage: unknown, similarity: low to medium}
+  - {name: Coverbase, route: "Slashdot comparison", state: "snippet only", offer: "agents extracting data from email, portals and systems", stage: unknown, similarity: medium}
+  - {name: "Build in house with own agents", route: "buyer alternative", state: "not applicable", offer: "internal teams building own agents; company blog Jun 2026 discusses considerations for building your own agent systems (body not read)", stage: not applicable, similarity: substitute}
+  - {name: "Manual email, spreadsheets and the enterprise resource planning system", route: "Headline post, TechCrunch", state: "claimed by investor", offer: "status quo", stage: not applicable, similarity: substitute}
+not_padded: "Twenty entries; aggregator names are marked snippet only and are not confirmed peers."

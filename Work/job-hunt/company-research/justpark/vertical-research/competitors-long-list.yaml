@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+stage_note: 'Product similarity only. Company stage not checked per rival. Rival pages were not opened except the JustPark competitor page; entries come from that page and aggregator excerpts. None confirmed as a stage peer.'
+detailed_set: [SpotHero with ParkWhiz, AirGarage, ParkJockey, Metropolis, ParkMobile, Passport, Flowbird and EasyPark]
+competitors:
+- {name: SpotHero, offer: 'reservations for airports, venues and garages in North America; Uber agreed to acquire it 2026-02-23', serves: drivers and venue operators, kind: product direct (United States), evidence: 'js-11 js-12', state: 'named by JustPark; acquisition from excerpt'}
+- {name: ParkWhiz, offer: 'price comparison and advance reservation; owned by SpotHero since 2019', serves: drivers and venues, kind: product direct, evidence: 'js-11 js-20', state: 'page named, details excerpt'}
+- {name: AirGarage, offer: 'rents out commercial space with dynamic pricing and automated enforcement', serves: property owners, kind: product direct (operator side), evidence: 'js-11 js-15', state: 'name and one line'}
+- {name: ParkJockey, offer: 'parking space management software for drivers and operators', serves: operators, kind: product direct, evidence: js-11, state: 'name and one line'}
+- {name: Metropolis, offer: 'computer vision based payment free parking in garages and airports', serves: operators of garages and airports, kind: product partial and adjacent, evidence: js-20, state: 'name in aggregator list'}
+- {name: ParkMobile, offer: 'mobile payment for city meters and lots', serves: cities and drivers, kind: product partial (on street payments overlap with Oobeo and On-Demand), evidence: js-20, state: excerpt}
+- {name: Passport, offer: 'municipal parking and mobility payments software', serves: cities, kind: product partial, evidence: js-20, state: 'name in CB Insights list'}
+- {name: EasyPark and Flowbird, offer: 'European and global parking payment and city parking systems', serves: cities and drivers, kind: product partial in the United Kingdom, evidence: 'js-20 (EasyPark named only as ParkWhiz former owner by one guide, conflicts with a second source)', state: 'name only'}
+- {name: Parkopedia, offer: 'parking data and discovery in 90 plus countries', serves: drivers and car makers, kind: adjacent, evidence: js-20, state: excerpt}
+- {name: NCP, APCOA and Initial Parking, offer: 'traditional operators with own apps and enforcement', serves: drivers, kind: substitute in the United Kingdom, evidence: js-14, state: 'named in complaint ranking excerpt'}
+- {name: Parkable and Blucar, offer: 'business parking management and car sharing parking', serves: businesses, kind: product partial, evidence: js-20, state: 'name only'}
+- {name: Google Maps, Apple Maps and ChatGPT as discovery, offer: 'general discovery that may hold the driver relationship before booking', serves: drivers, kind: substitute (inferred; JustPark itself integrates into ChatGPT), evidence: js-10, state: 'company page read'}
+- {name: 'Walk up pay on site, venue in house systems and spreadsheets', offer: 'no software', serves: venues, kind: substitute, evidence: none, state: 'hypothesis, not researched'}
+- {name: 'Ticketing companies adding parking', offer: 'bundled parking at checkout', serves: fans, kind: substitute (inferred; The O2 EventPass shows sold through operators), evidence: js-09, state: 'hypothesis'}

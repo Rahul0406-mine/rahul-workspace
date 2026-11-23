@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+claims:
+- {id: gv-01, statement: 'Employer board lists the role; record status In-progress; Kathmandu, Nepal; full time; salary currency Nepali rupees, no amount', source: 'gs-01 gs-02', type: observed, state: read}
+- {id: gv-02, statement: 'Role is internal sales automation: account intelligence, enrichment, drafted outreach with human approval, integrations, agents with evaluation, reliability and compliance, dashboards and enablement', source: gs-03, type: observed, state: read}
+- {id: gv-03, statement: 'Required: production automation in n8n, Make or Zapier, Python or Google Apps Script, LLM and agent work; preferred Clay, Apollo, HubSpot, Salesforce, retrieval, enrichment. Record field says 4 - 5 years while text accepts equivalent practical experience', source: 'gs-01 gs-03', type: observed, state: read}
+- {id: gv-04, statement: 'No remote or work permit statement found; benefits include daily lunch at the office', source: 'gs-01 gs-03', type: observed absence, state: read}
+- {id: gv-05, statement: 'Company claims 14+ years, 1,500+ enterprise clients, 10B+ records a month, 99.5 percent accuracy with a contractual service level, ISO 27001:2022 and SOC 2 Type II', source: 'gs-04 gs-05', type: claimed, state: read}
+- {id: gv-06, statement: 'No prices on the site; contact sales. Capterra UAE excerpt shows from 350 dollars usage based', source: 'gs-04 gs-08', type: observed and excerpt, state: mixed}
+- {id: gv-07, statement: 'Grepsr sells both a managed service and, since the pline API post of 2026-10-13, a self serve interface with output for language models; the directory dates the Pline launch to 2026-02-10 (unconfirmed)', source: 'gs-06 gs-13', type: claimed, state: 'title read, listing excerpt'}
+- {id: gv-08, statement: 'Blog is largely search aimed vendor comparison posts that name Grepsr as top pick (2026-08-06, 2026-10-10), plus how to and product posts; cadence about every ten days; 115 archive pages', source: gs-06, type: observed, state: titles read}
+- {id: gv-09, statement: 'Funding: none found; aggregators say Grepsr never raised outside money. Revenue 12.4 million dollars is an estimate from one aggregator and the year differs between sources', source: 'gs-07', type: claimed (estimate), state: read}
+- {id: gv-10, statement: 'Capterra 4.8 from 85 reviews; G2 4.5 from 23 reviews, mostly small business, some incentivised; no pricing complaints surfaced', source: 'gs-08 gs-09', type: independent customer statement, state: excerpt}
+- {id: gv-11, statement: 'Rival PromptCloud positions itself against Grepsr on continuous enterprise data pipelines; ScrapeHero reviewers on G2 call it pricier than Grepsr', source: 'gs-10 gs-09', type: rival claim and customer excerpt, state: excerpt}
+- {id: gv-12, statement: 'Careers page lists no role and no location; the role is only on the external board', source: gs-05, type: observed, state: read}
+- {id: gv-13, statement: 'Headcount estimates differ: 81 (December 2023), about 88, 51 to 100; headquarters shown as New York in excerpts while the employer entity is Nepal registered', source: 'gs-07', type: conflict, state: excerpt}

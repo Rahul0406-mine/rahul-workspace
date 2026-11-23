@@ -1,0 +1,74 @@
+checked: '2026-11-14'
+note: Long list. Only entries with a source id were seen this pass; entries marked recalled are from general knowledge, not verified, and need a source before use.
+competitors:
+- name: Listen Labs
+  type: direct, artificial intelligence interview platform with large panel
+  facts: Series B 69 million dollars January 2026 led by Ribbit Capital; customers named Google, Microsoft, Nestle, Procter and Gamble; panel cited 30 million plus; Quality Guard checks, research agent decks, public application interface, Qualtrics integration
+  evidence: claimed
+  source: s-08, s-06
+- name: Outset
+  type: direct, artificial intelligence moderated video, voice and text interviews, enterprise governance
+  facts: 40 plus languages; publishes the "Best Strella Alternatives" page; funding not found this pass
+  evidence: claimed
+  source: s-10
+- name: Conveo
+  type: direct, video first and asynchronous
+  facts: invite by link, QR, WhatsApp, panels; application interface and Model Context Protocol; funding not found this pass
+  evidence: claimed
+  source: s-06
+- name: Koji
+  type: direct, self serve with public per interview pricing
+  evidence: claimed
+  source: s-10
+- name: Usercall
+  type: direct, small
+  evidence: claimed
+  source: s-10
+- name: User Intuition
+  type: direct
+  evidence: named in search summary only
+  source: s-10
+- name: GetWhy
+  type: direct
+  evidence: named in search summary only
+  source: s-10
+- name: Glaut
+  type: direct
+  evidence: named in search summary only
+  source: s-10
+- name: Versive
+  type: direct, competitor authored the comparison page
+  evidence: claimed
+  source: s-06
+- name: Qualtrics
+  type: incumbent survey suite, named by Strella founders as a competitor
+  evidence: claimed
+  source: s-04
+- name: UserTesting
+  type: incumbent usability and video research
+  evidence: named in search summary only
+  source: s-10
+- name: Maze
+  type: product research tool, unmoderated testing
+  evidence: named in search summary only
+  source: s-10
+- name: Great Question
+  type: research operations and recruiting platform
+  evidence: named in search summary only
+  source: s-10
+- name: Dovetail
+  type: analysis and repository tool
+  evidence: recalled, not verified this pass
+  source: none
+- name: Traditional agencies and consultancies, and panel providers such as Respondent
+  type: substitute (full service research agencies); Respondent named as integrated panel by Conveo
+  evidence: inferred
+  source: s-06
+- name: Synthetic respondent tools
+  type: adjacent substitute; Strella itself moved away from this
+  evidence: claimed
+  source: s-04
+- name: General chat assistants used directly by researchers
+  type: substitute, Strella itself is a connector inside Claude and ChatGPT
+  evidence: observed, homepage
+  source: s-02

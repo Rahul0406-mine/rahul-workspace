@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+findings:
+- id: as-f01
+  finding: Identity is corrected. Aspire Software here is Valsoft's operating group, a holding and operating company for vertical software. It is not owned by ServiceTitan and is not home services. Every statement from the posting record about funding and vertical should be replaced.
+  label: observed
+- id: as-f02
+  finding: Lebanon is the country. The office is Beirut, hybrid, so it needs presence in Lebanon. Location alone does not reject the role.
+  label: observed
+- id: as-f03
+  finding: The role is open now (published 2026-11-04) but is a sales development job with some growth engineering. It sits in Customer Support at Aspire Software Lebanon, one of about 54 Aspire roles, nearly all engineering.
+  label: observed
+- id: as-f04
+  finding: The employer for this role is one unnamed portfolio company (code AASI). The customer is restaurants. The only restaurant software unit on the portfolio page is H&L POS. This is an inference only.
+  label: inferred
+- id: as-f05
+  finding: The company has a central AI Labs and open roles to build AI products, so automation of outbound is plausible but nothing public says the GTM Engineer works with it.
+  label: claimed, inferred
+- id: as-f06
+  finding: 'Forcing questions. Category belief: buying many small vertical software firms and letting each run its own sales makes each firm''s outbound a solo job. Who is blind: no source shows how portfolio firms share sales data or tools. Whose pain nobody builds for: restaurant owners on cold calls.'
+  label: inferred

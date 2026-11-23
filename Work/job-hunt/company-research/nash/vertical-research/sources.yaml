@@ -1,0 +1,21 @@
+checked: '2026-11-14'
+note: 'Free WebSearch and WebFetch only; no Tavily credits spent. read = page opened by the page reader; excerpt = search excerpt only; blocked = not reachable. NOT reached: G2 review pages (HTTP 403), Capterra, Reddit and driver forums (nothing relevant returned), X and LinkedIn feeds (one LinkedIn post seen only as a search excerpt), YouTube, the rendered Ashby application page and its form fields, the full Gartner report (paywalled), rival pricing pages, rival changelogs, the Walmart conference recording itself, the Pick & Deliver and Bungii press releases (titles only), the Nash documentation pages (titles only), the Nash brand post (redirect; not opened), Crunchbase and CB Insights pages (excerpt). Queries run: Series A and funding; autonomic platform launch and customers; rivals and reviews; Walmart rollout; Gartner guide; reviews and complaints; GTM OS.'
+sources:
+- {id: ns-01, url: 'https://api.ashbyhq.com/posting-api/job-board/Nash?includeCompensation=true', what: job board feed, 24 jobs, posting metadata, state: read}
+- {id: ns-02, url: 'https://jobs.ashbyhq.com/Nash/9d8d5ebb-f2f4-483c-b1a6-0ffe0e3e9805', what: posting text (from retained extraction in current-postings.jsonl; the page reader returned only the title), state: read via retained text}
+- {id: ns-03, url: 'https://nash.ai', what: homepage, state: read}
+- {id: ns-04, url: 'https://www.nash.ai/blog/nash-raises-20m-series-a-to-make-local-delivery-fast-reliable-and-efficient-for-businesses', what: Series A post 2022-07-25, state: read}
+- {id: ns-05, url: 'https://www.nash.ai/blog/the-autonomic-era-of-logistics', what: autonomic era post 2026-05-03, state: read}
+- {id: ns-06, url: 'https://www.nash.ai/blog/everyone-ships', what: At Nash Everyone Ships 2026-06-18, state: read}
+- {id: ns-07, url: 'https://www.nash.ai/blog/routes-optimized-last-mile-costs-rising', what: last mile cost post 2026-06-10, state: read}
+- {id: ns-08, url: 'https://www.nash.ai/blog/meet-our-ai-outbound-agent-the-autonomous-agent-that-calls-and-resolves-delivery-issues-at-scale', what: AI outbound agent post 2025-09-24, state: read}
+- {id: ns-09, url: 'https://www.nash.ai/blog/nash-mcp-turning-ai-platforms-into-delivery-operations-centers', what: MCP post 2025-08-14, state: read}
+- {id: ns-10, url: 'https://nash.ai/blog', what: blog index, 54 posts visible, 15 titles read, no dates, state: read titles only}
+- {id: ns-11, url: 'search: Nash Series A 28M', what: funding totals (CB Insights 27.93M, Simplify 29.1M, Seedtable about 28M) and 1,000+ providers in 15+ countries, state: excerpt}
+- {id: ns-12, url: 'search: Nash autonomic launch customers', what: Groceryshop listing, Walmart 5,000 stores, 100,000 deliveries a day (yespress.io), Morrisons, Ahold Delhaize, Loblaws, state: excerpt}
+- {id: ns-13, url: 'https://www.deliver.events/america/on-demand-conference-recordings/building-delivery-networks-work-walmarts', what: conference recap, Walmart 5,000 stores in five weeks, two hours per route saved by vendors, state: excerpt}
+- {id: ns-14, url: 'https://www.usenash.com/resources/2025-gartner-market-guide-for-last-mile-delivery-technology-solutions', what: Gartner Market Guide representative vendor listing (December 2025); also Onfleet, Locus, OneRail press, state: excerpt}
+- {id: ns-15, url: 'search: Nash vs Onfleet Bringg Tookan Shipday', what: comparison pages by Routific, SelectHub, Shipday, Spoke, Bringg, Locus, state: excerpt}
+- {id: ns-16, url: 'search: Nash reviews', what: G2 4.4 to 4.5 (15 to 19 reviews), Shopify app 17 reviews, Gartner Peer Insights 4.8 (5 reviews), state: excerpt}
+- {id: ns-17, url: 'https://www.g2.com/products/nash/reviews', what: G2 reviews page, state: blocked (HTTP 403)}
+- {id: ns-18, url: 'search: Nash GTM OS', what: no public source for GTM OS; a Gulf Launcher GTM Lead posting; founder profiles; LinkedIn G2 Leader summer 2026 post, state: excerpt}

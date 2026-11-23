@@ -1,0 +1,76 @@
+checked: 2026-11-13
+stage_note: "Product similarity only; stage figures where a source gave them. All from excerpts or rival pages."
+competitors:
+  - name: TRM Labs
+    kind: blockchain intelligence
+    evidence: 'hs-14 hs-15: 2B valuation 2026-09-09, ARR quadrupled in three years, customers incl. Coinbase PayPal Stripe Visa'
+    state: excerpt
+  - name: Elliptic
+    kind: blockchain analytics
+    evidence: 'hs-12 hs-15: founded 2013 London, priced 30 to 40 percent below Chainalysis at mid tier, 50+ chains'
+    state: excerpt
+  - name: Crystal Intelligence
+    kind: on-premise analytics
+    evidence: 'hs-15: explainable scoring, on-premise deployment'
+    state: excerpt
+  - name: Merkle Science
+    kind: transaction monitoring
+    evidence: 'hs-18'
+    state: title only
+  - name: AnChain.AI
+    kind: analytics
+    evidence: 'hs-18'
+    state: title only
+  - name: Coinfirm
+    kind: analytics
+    evidence: 'hs-18'
+    state: title only
+  - name: Cognyte BLINK
+    kind: law enforcement investigations
+    evidence: 'hs-15 and Fluid comparison'
+    state: excerpt
+  - name: Scorechain
+    kind: regional analytics
+    evidence: 'hs-13'
+    state: title only
+  - name: AMLBot
+    kind: AML and screening operations
+    evidence: 'hs-13'
+    state: excerpt
+  - name: Allium
+    kind: raw data foundation
+    evidence: 'hs-15: standardised data from 150+ chains'
+    state: excerpt
+  - name: CipherTrace (Mastercard)
+    kind: AML and travel rule
+    evidence: 'hs-15: narrower cross-chain coverage, reduced standalone development'
+    state: excerpt
+  - name: Building in house with raw chain data
+    kind: substitute
+    evidence: 'hs-15 data vendor framing'
+    state: claim
+  - name: Hoptrail
+    kind: on-chain analytics
+    evidence: hs-27 mention
+    route: practitioner post
+    state: snippet only
+  - name: Elliptic Lens (formerly Navigator) and Investigator
+    kind: rival product lines
+    evidence: hs-29, hv-35
+    route: comparison page and product page
+    state: Lens page read in full
+  - name: Etherscan and free block explorers
+    kind: substitute named by a customer review
+    evidence: hv-09
+    route: customer review
+    state: excerpt
+  - name: Dune dashboards
+    kind: adjacent research layer
+    evidence: hs-26
+    route: practitioner podcast
+    state: excerpt
+  - name: Two vendors in parallel
+    kind: behaviour
+    evidence: hv-24
+    route: comparison pages
+    state: excerpt, count unknown

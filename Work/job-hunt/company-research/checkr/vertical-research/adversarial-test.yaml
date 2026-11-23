@@ -1,0 +1,35 @@
+checked: '2026-11-19'
+purpose: 'Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.'
+tests:
+- conclusion: 'The role is live'
+  attack: 'The posting could be closed with the page cached, or the board listing stale'
+  result: 'Greenhouse interface returned HTTP 200 live on 2026-11-19 with updated 2026-11-10, and the job is in the 38 posting board listing. The apply form was not opened, so a hidden closure is not excluded.'
+  status: holds, caveat
+- conclusion: 'The role serves the new government line'
+  attack: 'The government sentence may be copied boilerplate for the whole department'
+  result: 'The posting names state governments, SNAP, Medicaid and TANF, and the Truv article of 2026-08-18 supports the move. Still, the team may serve all verticals; the posting says this role connects marketing, sales and customer success generally.'
+  status: holds, weak
+- conclusion: 'Checkr is large and profitable'
+  attack: 'Revenue, profit and funding figures are company claims or aggregator numbers'
+  result: 'Only the company careers page states 500 million revenue, highly profitable and a 5 billion Series E. The 2021 round is documented at 4.6 billion by press release. A 2025 round is unconfirmed. Treat all as claimed.'
+  status: claimed, not verified
+- conclusion: 'The 3 plus years requirement is a blocker'
+  attack: 'Postings often accept a strong portfolio instead of years'
+  result: 'No source says the years are flexible. Greenhouse text says 3+ years in a GTM function. It is a stated gap and an uncertain one; Rahul cannot assume flexibility.'
+  status: holds, uncertain
+- conclusion: 'Litigation signals a compliance driven marketing environment'
+  attack: 'Lawsuit material is plaintiff marketing and old; it may not affect marketing at all'
+  result: 'Most items are plaintiff firm pages or 2018 to 2019 settlements; one 2026 class action report exists. The link to marketing workflow is an inference, not evidence.'
+  status: weak inference
+- conclusion: 'The Truv deal is complete'
+  attack: 'Sources disagree on completion'
+  result: 'The company article says announced; trade excerpts say completed. Unresolved, so the master document says announced.'
+  status: unresolved
+- conclusion: 'Government is missing from the homepage'
+  attack: 'The page summary may omit a menu item'
+  result: 'The tool listed six use cases without Government; a summary may drop items. Treat as a hypothesis to recheck.'
+  status: weak
+- conclusion: 'Rahul can only judge fit after seeing the apply form'
+  attack: 'The form may ask for work authorisation or location that settles eligibility'
+  result: 'True; the form was not read. India eligibility is unknown.'
+  status: open

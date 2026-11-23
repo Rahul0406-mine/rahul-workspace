@@ -1,5 +1,5 @@
 # Harness gates, v2, 2026-10-09 (S0). Replaces v1 (global G0 to G5) and the proposed
-# merged set G0 to G7 plus W1 (Doc 1, D1). Backup of v1: chats/2026-10-09-s0-section-standard/gates.v1.backup.yaml
+# merged set G0 to G7 plus W1 (Doc 1, D1). Backup of v1: .machine/chats/2026-10-09-s0-section-standard/gates.v1.backup.yaml
 #
 # Two layers:
 #   Layer A: session gates. The same four for every task (anything that writes, moves,
@@ -21,7 +21,7 @@ layer_a:
     check:
       - goal, output and done are stated
       - no fact left as an assumption
-      - nothing contradicts decisions.jsonl
+      - nothing contradicts .machine/decisions.jsonl
       - Rahul approved the plan (DEC-024)
     pass_evidence: plan-<name>.md in the chat folder plus Rahul's approval
     fail_action: ask Rahul; change nothing
@@ -35,7 +35,7 @@ layer_a:
       - nothing sent to a real person; drafts only
       - no financial actions
       - no em dashes in any file or message
-      - archive/ and repos/ content not read without Rahul's yes; E:\Obsidian never read
+      - .machine/archive/ and repos/ content not read without Rahul's yes; the personal Obsidian folder is never read
     pass_evidence: actions list in the report
     fail_action: stop before the action; ask Rahul
     enforced_by: Claude now; hooks in section H1 later
@@ -57,8 +57,8 @@ layer_a:
     when: after each step and at the end
     check:
       - state.yaml overwritten
-      - decisions.jsonl, parked.jsonl, workspace.yaml updated when touched
-      - HANDOFF.md updated at session end
+      - .machine/decisions.jsonl, .machine/parked.jsonl, .machine/workspace.yaml updated when touched
+      - .machine/HANDOFF.md updated at session end
       - report lists files changed, what is open, what is next
     pass_evidence: paths of updated files
     fail_action: record before replying

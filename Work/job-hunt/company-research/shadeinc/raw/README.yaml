@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+  ashby-board.json: Ashby board application programming interface response for shade-inc, includeCompensation true, fetched 2026-11-14 with curl. Seven listed jobs.
+  shade-home.html: shade.inc home page html, fetched 2026-11-14 with curl, status 200, final url https://shade.inc/. Title and footer address used for identity check.
+  posting-plain.txt: plain text of the GTM Engineer description taken from ashby-board.json.
+not_saved: Web page fetch results from the fetch tool are summaries, not saved as raw files; each is logged in vertical-research/sources.yaml with its retrieval state.

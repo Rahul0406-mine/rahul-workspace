@@ -1,0 +1,81 @@
+checked: '2026-11-19'
+note: Every rival entry comes from search excerpts or vendor comparison blogs (interested sources). No rival page was read in full. Prices conflict across sources and are not verified. Competitors are found by the buyer's job (run an appointment business) and by the outbound audience, not by the company's own list.
+buyer_job_1: Run bookings, payments and client records for an in-person appointment business
+buyer_job_2: Answer calls and texts and fill the calendar automatically
+buyer_job_3: Reach owners to sell to them (this is the role's concern; rivals here are also outbound competitors for the same owners' attention)
+competitors:
+- name: Vagaro
+  job: bookings, payments, marketing for salons and spas
+  offer: about 24 dollars a month starting (excerpt)
+  position: most direct beauty rival, cheap
+  evidence: claimed, comparison blogs
+- name: Square Appointments
+  job: free tier bookings with Square payments
+  offer: free solo plan; paid plans about 69 to 149 a month (sources conflict)
+  position: strong with solo operators, the exact audience of the solo-operator motion
+  evidence: claimed, comparison blogs
+- name: Fresha
+  job: bookings with marketplace
+  offer: about 14.95 dollars per team member (excerpt)
+  position: cheapest per seat, offers marketplace clients
+  evidence: claimed
+- name: Booksy
+  job: bookings with marketplace for barbers and beauty
+  evidence: named in comparison lists, no detail
+- name: Boulevard
+  job: high end salon and spa software
+  offer: about 158 to 176 a month starting
+  position: upmarket
+  evidence: claimed
+- name: Mangomint
+  job: salon and spa software
+  evidence: named in lists, no detail
+- name: Mindbody
+  job: studios, fitness and wellness
+  position: incumbent in fitness, where Genius AI is expanding
+  evidence: claimed
+- name: Zenoti
+  job: multi-location spas, salons, medspas
+  position: enterprise; also publishes "alternatives" pages that rank against GlossGenius
+  evidence: claimed
+- name: Pabau
+  job: medical spa software with clinical documentation
+  position: competes in the new medspa and EMR line; publishes a GlossGenius alternatives page
+  evidence: claimed
+- name: Jane App, Acuity, Calendly
+  job: scheduling for health practitioners and independents
+  evidence: inferred from the vertical, not seen in excerpts
+- name: Goodcall
+  job: AI phone receptionist for small business
+  offer: about 59 to 79 dollars a month (sources differ), billed by unique caller
+  position: direct rival to Reception
+  evidence: claimed
+- name: Rosie
+  job: AI phone receptionist for trades and solos
+  offer: about 49 dollars a month for 250 minutes
+  evidence: claimed
+- name: Slang.ai
+  job: AI phone for restaurants and hospitality
+  offer: about 399 dollars a month per location
+  evidence: claimed
+- name: Smith.ai, My AI Front Desk, Dialzara, Synthflow, Retell AI
+  job: AI or hybrid receptionists
+  evidence: named in comparison lists, no detail
+- name: Reception.ai (ElevenLabs)
+  job: AI phone receptionist from about 29 a month
+  position: note the name clash with Genius AI's own product Reception
+  evidence: claimed
+- name: Corner Health
+  job: AI run practices for nurse practitioners, raised 25 million (Fortune)
+  position: named by Fortune as another company chasing AI run service businesses
+  evidence: claimed
+- name: Toast and Square (broad)
+  job: payments and point of sale; Square dominates small business payments
+  position: payments competition where margin is made
+  evidence: inferred
+- name: Rival outbound senders into the same owners (Vagaro, Square, Fresha, Booksy sales teams and agencies)
+  job: reach the same independent owners by email and text
+  position: shared inbox pressure that makes deliverability harder
+  evidence: inferred
+substitutes:
+- spreadsheet and paper books, social direct messages, Instagram booking, a Google Business profile booking link, a human receptionist or virtual assistant service

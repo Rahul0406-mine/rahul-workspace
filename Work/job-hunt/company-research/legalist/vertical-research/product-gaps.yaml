@@ -1,0 +1,23 @@
+note: "Legalist sells investment capital, not a software product. Gaps here are gaps in its go-to-market and public presence, all inferred from the pages read."
+gaps:
+  - id: pg-01
+    gap: "Careers page shows no readable role text and all Apply buttons go to a generic contact form"
+    evidence: observed
+    source: ls-03
+    caveat: "Probably a dynamic embed the fetch could not render, so this may be a reading limit, not a real gap"
+  - id: pg-02
+    gap: "No social links, newsletter or owned content on the site; public voice is press and founder podcasts"
+    evidence: observed
+    source: ls-04
+  - id: pg-03
+    gap: "No public explanation of how plaintiffs, law firms or contractors apply for funding beyond a contact page"
+    evidence: inferred
+    source: "ls-01, ls-03"
+  - id: pg-04
+    gap: "Role text states two assets under management numbers, so the posting is not clean"
+    evidence: observed
+    source: ls-05
+  - id: pg-05
+    gap: "Government contractor lending is new (2025) and is covered by press but not explained on the pages read"
+    evidence: inferred
+    source: "ls-04"

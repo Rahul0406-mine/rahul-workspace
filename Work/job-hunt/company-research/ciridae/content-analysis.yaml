@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+reached:
+- Company home page copy (claims, customer quotes, engagement model); read via fetch summary
+- Accel investment essay and Fortune article (third party voice)
+- Blog link on the site: no posts shown
+not_reached: LinkedIn and X posts of the company and founders, podcasts, videos, newsletter, customer written reviews
+findings:
+- {id: ci-t01, finding: 'Public message is thesis led: services businesses rebuilt around AI; the next twenty years; "implementation problem, not a tooling problem" (investor words)', label: observed}
+- {id: ci-t02, finding: 'Proof offered is logos plus short customer quotes (Knight Commercial chief financial officer, DMD chief executive); no numbers on the home page', label: observed}
+- {id: ci-t03, finding: 'No blog posts, so no search content for owners of services companies; the posting asks for an AI managed content engine, so content is planned', label: observed and inferred}
+- {id: ci-t04, finding: 'Three third party voices carry the story: Accel, Fortune and funding press. Company owned channels are thin or unseen', label: inferred}
+- {id: ci-t05, finding: 'The posting asks for strong social following and a portfolio; proof of work content from Rahul fits the stated wish', label: observed}
+content_angles_for_rahul:
+- Design of an executive outbound pipeline with a hold-out group and a positive reply floor, as a worked example with invented sample data, not claims about Ciridae
+- How to repair and monitor sending infrastructure (cousin domains, warmup, verification) as a checklist
+- Why outbound to private equity operating partners differs from outbound to owners (inferred, as a hypothesis)

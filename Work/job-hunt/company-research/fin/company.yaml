@@ -1,0 +1,38 @@
+company: Fin
+domain: fin.ai
+checked: '2026-11-19'
+review_status: first pass, no independent review
+identity:
+  brand_and_legal: >
+    Fin is the former Intercom. Intercom renamed itself Fin, after its AI agent, in May 2026 (The Next Web, secondary, no exact date).
+    Salesforce signed a definitive agreement in June 2026 to buy Fin for about 3.6 billion dollars (secondary press: The Next Web, Techradar, Quartz; value not in the Salesforce release read)
+    and announced completion on 2026-09-10 (Salesforce news release and fin.ai blog post titled "Salesforce completes acquisition of Fin", both observed as titles/pages on 2026-11-19).
+    So today Fin is a Salesforce company, placed in Salesforce AI Labs, led by co-founder and chief executive Eoghan McCabe. The exact legal entity employing staff
+    (for example whether Intercom Software UK or Intercom R&D Unlimited Company in Ireland still contracts) was NOT stated on fin.ai, the careers page or the posting; unverified.
+  label: observed for completion and brand; claimed or secondary for the rename date and price; unknown for the employing legal entity
+  hiring_surface: >-
+    The posting still sits on the Greenhouse board named intercom (company_name field says Fin). Fin careers page says originally founded as Intercom 14 years ago.
+  product_note: >-
+    Fin is both the AI agent (works on top of other helpdesks) and a brand that bundles the Intercom helpdesk. Posting text: "Fin can also be combined with our natively integrated Intercom help desk".
+facts:
+- id: fin-01
+  fact: Fin claims more than 12,000 customers on fin.ai (2026-11-19) and more than 30,000 companies in the Salesforce release (2026-09-10). The two numbers differ; the likely reason (agent customers versus all company customers) is inferred, not stated.
+  label: claimed, conflict
+- id: fin-02
+  fact: Average resolution rate 76 percent, rising about 1 percent a month; 2 million weekly resolutions; 90 percent satisfaction on G2 claimed; own models called Apex (Apex 2.0 announced 2026-10-07).
+  label: claimed by company; one competitor-side source notes Fin counts conversations that never reach a human, including abandoned ones
+- id: fin-03
+  fact: Pricing page 2026-11-19. Fin on your current helpdesk 0.99 dollars per outcome, minimum 50 outcomes a month. Fin with Intercom from 0.99 per outcome plus 19 dollars per helpdesk seat a month. Pro add-on from 100 a month. Copilot add-on 35 per user a month. Qualifications 9.99 each. 14 day trial. Voice custom.
+  label: observed, fin.ai/pricing read 2026-11-19. Older third party pages show seats at 29, 85, 132 dollars; not reconciled.
+- id: fin-04
+  fact: Six offices, Berlin, Chicago, Dublin, London, San Francisco, Sydney. Careers page says 117 open roles; per office counts Dublin 40, London 30, San Francisco 25, Chicago 19, Berlin 6, Sydney 3.
+  label: observed, fin.ai/careers 2026-11-19
+- id: fin-05
+  fact: Named customers on fin.ai include Anthropic, Clay, Lightspeed, Rocket Money, Gamma, WHOOP, Personio, Matterport.
+  label: claimed, company page
+- id: fin-06
+  fact: Funding, revenue and headcount of Fin were not disclosed in any source read. The 1.2 billion dollar annual recurring revenue figure in press relates to Salesforce Agentforce, not Fin.
+  label: observed absence
+- id: fin-07
+  fact: Product shipping pace claimed as 226 updates in 2025 and 191 in 2026 so far; blog cadence about two posts a week (Snowflake and Pendo integrations in November 2026, Fin 4 on 2026-10-07).
+  label: claimed, observed on blog list

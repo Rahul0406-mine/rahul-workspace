@@ -1,0 +1,36 @@
+company: Vega
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  department: Go To Market
+  reports_to: not stated; the posting says it works closely with Sales leadership
+  posting_id: 9cf6e4fd-5063-4744-adac-d7d837c45b45
+  apply_url: https://jobs.ashbyhq.com/vegatech/9cf6e4fd-5063-4744-adac-d7d837c45b45
+  title_class: core title (GTM Engineer); not marked founding or intern
+status_now:
+  open: true
+  evidence: Ashby board application programming interface queried 2026-11-19 lists the posting with isListed true, published 2026-08-12T21:43:42Z
+  label: observed
+  apply_page: the page responds 200 with title "GTM Engineer @ Vega"; the form renders by script so form fields were not read
+  freshness_note: The board date is 2026-08-12, but a Clay community post shared the role on 2026-10-26 and the curated source first saw it 2026-11-18. The role has been open about three months, which can mean a hard to fill role or a rolling req. Inferred.
+workplace:
+  ashby_workplace_type: None (not set)
+  ashby_is_remote: None
+  posting_text: "The posting says: We come into the office 4 days per week. A Clay post says New York City, 4 days in office"
+  verdict: hybrid onsite New York four days a week, no remote option. Remote preference does not reject the role (location never rejects), but it is a weak fit for a remote first search.
+  label: observed
+pay:
+  base: 140,000 to 180,000 US dollars a year plus equity
+  inside_accepted_band: yes, upper part
+  label: observed
+india_eligibility: unknown. Onsite New York with no sponsorship statement; no source addresses it.
+requirements_quoted:
+- 'At least 2 years in RevOps/Sales Ops or GTM Engineering or equivalent.'
+- 'Comfortable with APIs, webhooks, and data integration. SQL and/or Python is a strong plus.'
+- 'You''ve built with LLMs or AI agents, and you already rely on tools like Claude Code or Cursor in your day-to-day work.'
+- 'Experience building, developing or connecting core systems like CRM and adjacent GTM systems + running CRM for a live sales team'
+- 'Direct experience with Clay/Apollo, and other GTM tools.'
+tools_named: CRM (vendor not named), Clay, Apollo, Claude Code, Cursor
+proof_of_work_asked: 'You''ve shipped automations you can walk us through.'
+rahul_fit_read: Meets the AI tooling and Claude Code expectation; the two plus years of RevOps or GTM engineering and live CRM ownership are gaps that a public demonstration only partly closes. The posting says candidates who do not meet 100 percent are encouraged to apply. Fit is a first pass inference, not a readiness assessment.
+other_open_gtm_roles_same_board: Director of Sales (New York, Hybrid), Enterprise Account Executive (United States), Founding Marketing Lead, Strategic Projects GTM, Events Marketing Manager (New York, Hybrid), Founding Customer Happiness Manager. Observed on board 2026-11-19. This shows a go to market team being built at the same moment.

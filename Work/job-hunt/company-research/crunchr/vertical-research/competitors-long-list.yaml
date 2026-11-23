@@ -1,0 +1,16 @@
+checked: "2026-11-19"
+note: "Names come from review site and aggregator excerpts and general knowledge of the field; none were verified on the rivals' own sites in this pass. Evidence for all rows: claimed by aggregators or inferred."
+competitors:
+- {name: Visier, type: "direct, people analytics platform", source: "cr-s06, cr-s08", note: "named the most direct rival; larger and United States centred (claimed)"}
+- {name: "One Model", type: "direct, people data and analytics", source: cr-s10}
+- {name: ChartHop, type: "adjacent, organisation planning and analytics", source: cr-s06}
+- {name: Orgvue, type: "adjacent, workforce planning", source: cr-s06}
+- {name: Vemo, type: "direct", source: cr-s06}
+- {name: SplashBI, type: "adjacent, business intelligence for enterprise systems", source: cr-s06}
+- {name: "Knoetic People Analytics", type: "direct", source: cr-s06}
+- {name: "HiBob", type: "adjacent, HR system with reporting", source: cr-s07}
+- {name: "Workday, SAP SuccessFactors, Oracle HCM built in analytics", type: "incumbent suites with bundled reporting", source: "inferred, field knowledge"}
+- {name: "Tableau, Power BI, Domo", type: "do-it-yourself business intelligence", source: "toolradar excerpt, weaker match"}
+- {name: "Culture Amp, Lattice", type: "adjacent, engagement and performance", source: "inferred"}
+- {name: Moonhub, type: "listed by CB Insights, relevance unverified", source: cr-s10}
+- {name: Opus, type: "listed by CB Insights, relevance unverified", source: cr-s10}

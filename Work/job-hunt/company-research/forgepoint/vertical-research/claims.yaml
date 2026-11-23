@@ -1,0 +1,50 @@
+checked: '2026-11-19'
+claims:
+- id: fp-c01
+  claim: The GTM Engineer role is open now
+  evidence: observed, Ashby board isListed true, published 2026-09-11
+  source: s-01
+- id: fp-c02
+  claim: The role is onsite five days a week in New York City
+  evidence: observed, workplace type OnSite and posting text agree
+  source: s-01
+- id: fp-c03
+  claim: Base pay 160,000 to 200,000 dollars plus 45,000 to 100,000 dollars a year equity
+  evidence: observed
+  source: s-01
+- id: fp-c04
+  claim: Forgepoint raised a 9.8 million dollar seed round in October 2026
+  evidence: claimed, company supplied article; headline typo 98 million in one outlet
+  source: s-06, s-08
+- id: fp-c05
+  claim: Seven-figure annual recurring revenue within six months of launch
+  evidence: claimed, company; no exact figure
+  source: s-06
+- id: fp-c06
+  claim: Quote throughput up 30 percent and time to quote down over 55 percent
+  evidence: claimed, company; method not stated
+  source: s-06
+- id: fp-c07
+  claim: 91 percent faster quote turnaround and 40+ hours saved per rep a month
+  evidence: claimed, homepage; conflicts in size with 55 percent figure; basis not stated
+  source: s-03
+- id: fp-c08
+  claim: SOC 2 Type II certified
+  evidence: claimed, homepage; report not seen
+  source: s-03
+- id: fp-c09
+  claim: Nine named customers
+  evidence: claimed, homepage logos; one quote published
+  source: s-03, s-06
+- id: fp-c10
+  claim: Not the cybersecurity firm Forgepoint Capital
+  evidence: observed, founders and product match forgepoint.ai
+  source: s-01, s-03
+- id: fp-c11
+  claim: The posting predates the funding announcement
+  evidence: inferred, posting names Brex, Xwing, Betterment angels and published 2026-09-11, round announced 2026-10-14
+  source: s-01, s-06
+- id: fp-c12
+  claim: A company insights post claims 78 percent of customers buy from the first responder
+  evidence: unverified, an insights post title; source of the statistic not found, appears only in a secondary source citing the company
+  source: s-04

@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+vertical: aviation aftermarket parts marketplace and locator services
+findings:
+- id: pb-f01
+  finding: The vertical has one clear top pair (Inventory Locator Service and Partsbase), a European and Middle East challenger (Locatory), and many small or free alternatives. Suppliers pay for reach and commitment at the top, so churn and renewal matter as much as new subscribers.
+  evidence: claimed (pb-s05), inferred
+  claims: [pb-c06, pb-c03]
+- id: pb-f02
+  finding: Buyers and sellers are paid by speed and trust. A grounded aircraft is claimed to cost as much as 150,000 dollars for a delay of a couple of hours, so the buyer signal that matters is urgency (aircraft on ground demand). This is why the posting lists aircraft on ground demand, new repair station certifications and fleet changes as account triggers.
+  evidence: claimed (pb-s04), observed (pb-s03)
+  claims: [pb-c08, pb-c05]
+- id: pb-f03
+  finding: The company is moving to AI and automation as a working method, not a product feature. Its posting says performance is measured on artificial intelligence fluency and asks for source references and quality controls on AI output. This is an unusually explicit statement for a company in this sector.
+  evidence: observed
+  claims: [pb-c10, pb-c08]
+- id: pb-f04
+  finding: Partsbase owns proprietary data (parts searches, a government solicitation dataset, marketplace activity). It already turns the government data into a weekly report that ends in a demo request. The same data could feed seller signals, which is the core of the posting.
+  evidence: observed and inferred
+  claims: [pb-c11]
+- id: pb-f05
+  finding: The company is hiring sales capacity at the same time as a GTM Engineer (five account executive postings, customer acquisition manager, customer success manager). A GTM Engineer is therefore meant to feed a growing sales team, not to run alone.
+  evidence: observed and inferred
+  claims: [pb-c13, pb-c14]
+- id: pb-f06
+  finding: Buyer pain in the vertical is search quality, thin listing detail and slow request for quote back and forth. Partsbase's own investments (filters, 18 data points per part, PartStore) aim at those.
+  evidence: claimed
+  claims: [pb-c12, pb-c07]
+- id: pb-f07
+  finding: "A real fit gap exists for Rahul: the role asks for marketing judgment, HubSpot custom objects, attribution and a track record with Sales. No years are stated, so proof of work with Clay and HubSpot could stand in, but nothing here proves the company would accept that."
+  evidence: observed, inferred
+  claims: [pb-c08, pb-c09]

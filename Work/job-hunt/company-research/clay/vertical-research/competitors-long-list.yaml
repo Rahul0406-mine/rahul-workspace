@@ -1,0 +1,78 @@
+checked: '2026-11-14'
+stage_note: Product similarity only. Company stage was not checked per rival. Apollo and ZoomInfo are far larger; most workflow rivals are small and newer. None is a confirmed stage peer.
+competitors:
+- name: Cargo
+  offer: visual go-to-market workflow builder with enrichment and orchestration
+  kind: product direct, closest rival
+  evidence: cs-12
+  state: excerpt
+- name: Bitscale
+  offer: enrichment and workflow tool; publishes pricing comparisons against Clay
+  kind: product direct
+  evidence: cs-11
+  state: read, interested
+- name: Databar
+  offer: data and enrichment workflows; 99 and 495 a month tiers
+  kind: product direct
+  evidence: cs-11
+  state: read, interested
+- name: Deepline
+  offer: code first enrichment; 0.10 per credit
+  kind: product direct, code first
+  evidence: cs-11
+  state: read, interested
+- name: SyncGTM
+  offer: workflow tool; 49 to 249 a month
+  kind: product partial
+  evidence: cs-11
+  state: read, interested
+- name: Freckle
+  offer: workflow tool
+  kind: product partial
+  evidence: cs-12
+  state: excerpt
+- name: Airscale
+  offer: workflow tool; 49 to 189 a month
+  kind: product partial
+  evidence: cs-11
+  state: read, interested
+- name: Exa Websets
+  offer: web search based list building
+  kind: product partial
+  evidence: cs-12
+  state: excerpt
+- name: Apollo
+  offer: sales database with sequencing; bought Pocus in March 2026
+  kind: product direct and data supplier
+  evidence: cs-12
+  state: excerpt
+- name: ZoomInfo
+  offer: incumbent sales data seller
+  kind: product partial, data rival
+  evidence: cs-14
+  state: excerpt
+- name: Cognism
+  offer: data seller strong in Europe
+  kind: product partial
+  evidence: cs-12
+  state: excerpt
+- name: Default
+  offer: inbound routing and qualification
+  kind: product partial
+  evidence: cs-12
+  state: excerpt
+- name: FullEnrich
+  offer: waterfall contact data
+  kind: product partial, also a Clay data source
+  evidence: cs-12
+  state: excerpt
+- name: Do it yourself (Google Sheets, n8n, Apify scripts)
+  offer: self built enrichment
+  kind: substitute
+  evidence: cs-10
+  state: read, interested
+- name: Coding agents (Claude Code, Codex)
+  offer: agents that write enrichment pipelines on demand
+  kind: substitute
+  evidence: cs-10
+  state: read, interested

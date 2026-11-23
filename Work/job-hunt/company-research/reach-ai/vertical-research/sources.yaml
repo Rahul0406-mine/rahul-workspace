@@ -1,0 +1,32 @@
+checked: '2026-11-19'
+sources:
+- id: rc-s01
+  url: https://usereach.ai
+  read: full page through fetch tool
+  note: product, pricing, customers, team, navigation. Company own claims.
+- id: rc-s02
+  url: https://api.ashbyhq.com/posting-api/job-board/reachai
+  read: full json, 2026-11-19
+  note: ten listed roles, workplace types, publish dates
+- id: rc-s03
+  url: https://jobs.ashbyhq.com/reachai/9062a5a8-2d46-4fa8-8739-ed9ed8498d99
+  read: HTTP 200; fetch tool returned only the title (script rendered); full text from saved Ashby record
+- id: rc-s04
+  url: https://usereach.ai/compare/reach-vs-profound
+  read: full page through fetch tool; interested source (own comparison)
+- id: rc-s05
+  url: https://www.arr.club/reach-ai/reach-ai-grew-to-1-4m-arr-in-13-months-bootstrapped
+  read: full page; founder reported, 2026-10-22
+- id: rc-s06
+  url: https://usereach.ai/blog/webinar-recap-winning-gtm-plays-in-the-age-of-ai
+  read: full page, dated 2026-05-22
+- id: rc-s07
+  url: https://usereach.ai/blog
+  read: index markup only, nine article links
+- id: rc-s08
+  url: search excerpts on Profound, Peec AI, AthenaHQ funding (parsers.vc, thenextweb, peec.ai blog, dealroom)
+  read: search excerpts only; third party
+- id: rc-s09
+  url: search excerpt, funding of usereach.ai
+  read: no funding record found
+not_reached: LinkedIn (company and Jose Velez), X, YouTube, customer-results page, the nine blog articles except one, application form, review sites, Reddit, Hacker News, Crunchbase, headcount sources

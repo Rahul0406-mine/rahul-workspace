@@ -1,0 +1,13 @@
+checked: '2026-11-14'
+reached: 'company blog index (six posts, no dates shown). Not reached, LinkedIn, X, founder posts, newsletter, podcast, video.'
+blog_posts_in_order:
+- {title: 'SB 253 and SB 261: What California Climate Disclosure Laws Mean for Fashion Brands', type: regulation guide}
+- {title: 'November 26 Product Release: Benchmark Your Product Footprints', type: product release}
+- {title: 'How Bastadgruppen Is Building a Reliable Product-Data Foundation for Lower-Impact Workwear', type: customer case study}
+- {title: 'The French Textile Eco-Score: 2026 Key Updates', type: regulation guide}
+- {title: 'UK SECR Guide (2026) for Apparel and Footwear', type: regulation guide}
+- {title: 'September 26 Product Release: AI-enabled Carbon Accounting Data Ingestion, with PDF support', type: product release}
+pattern: half regulation explainers written by the marketing lead, a monthly product release series by a product author, one case study. Comparison pages (versus Sweep, Greenly, Watershed, Plan A, Normative) exist on the site.
+what_works: regulation deadlines give search traffic and a reason to reach buyers now; releases show AI data ingestion.
+gaps: only one case study in the six; no visible founder voice; dates absent so cadence unmeasured.
+angles_for_rahul: [designs for regulatory signal prospecting (design, not claims about Carbonfact internals), enrichment of brands by regulation exposure, deliverability setup notes]

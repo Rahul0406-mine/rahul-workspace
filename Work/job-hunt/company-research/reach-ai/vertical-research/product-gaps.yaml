@@ -1,0 +1,8 @@
+checked: '2026-11-19'
+note: "All conditional risks inferred from public pages; not proven failures. Not reached: the product, customer reviews."
+gaps:
+- {id: rc-g01, gap: "Reach tracks 100 or 250 prompts per plan and fewer engines than Profound (which tracks up to nine); Reach admits this on its own page.", evidence: claimed, source: rc-s04}
+- {id: rc-g02, gap: "No free trial and a three month minimum at 8000 a month, a hard first purchase for a prospect.", evidence: observed, source: rc-s01}
+- {id: rc-g03, gap: "AI search attribution is weak; Reach itself reports strict and influenced pipeline and says attribution is not clean.", evidence: claimed, source: rc-s01}
+- {id: rc-g04, gap: "Customer proof is concentrated in a few named accounts and some numbers on the site are labelled illustrative.", evidence: observed, source: rc-s01}
+- {id: rc-g05, gap: "Service delivery by senior experts limits margin and scale unless software replaces labour, the stated plan.", evidence: inferred, source: posting}

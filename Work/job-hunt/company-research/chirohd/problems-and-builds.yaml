@@ -1,0 +1,27 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures.
+problems:
+- rank: 1
+  problem: Three acquired or newly joined products (record, SKED, Spark) and a new chief executive may leave customer, billing and usage data split across systems, so leaders cannot see which practices to retain, upsell or reactivate.
+  size: 5
+  impact: 5
+  label: inferred from the ecosystem announcement and the posting
+  build: 'A unified account view on synthetic data: identity matching across a customer relationship system, billing events and product usage, with a documented model and a monitored sync. Labelled hypothetical.'
+- rank: 2
+  problem: Outbound growth into many small practices needs accurate enrichment, scoring and routing; the posting says an outbound led engine is being scaled now.
+  size: 4
+  impact: 5
+  label: claimed (posting), inferred
+  build: 'A Claude and Python workflow that turns signals (usage, intent, enrichment) into prioritized tasks and routing, with a rep hours saved measure, on a synthetic list.'
+- rank: 3
+  problem: Billing and insurance complaints in reviews, and AI features still in beta against an incumbent documentation assistant, can push practices to rivals at renewal.
+  size: 4
+  impact: 4
+  label: claimed (reviews, newsletter)
+  build: 'A churn risk signal from usage and support signals on synthetic data, feeding customer success tasks.'
+- rank: 4
+  problem: Reporting that leaders trust (pipeline, funnel velocity, multi touch attribution) is still being built by Revenue Operations by hand.
+  size: 3
+  impact: 4
+  label: claimed (posting)
+  build: 'A warehouse backed funnel model with agreed definitions and tests, on public or synthetic data.'

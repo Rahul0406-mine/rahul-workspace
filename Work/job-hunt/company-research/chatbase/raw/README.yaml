@@ -1,0 +1,5 @@
+files:
+- ashby-board.json: full Ashby board response for chatbase, fetched 2026-11-14 with compensation, 13 postings
+not_saved:
+- Pages read through the fetch tool were summarised by the tool, not saved as raw files: chatbase.co/llm-info, /pricing, /customers, /blog, the 2026-06-16 press release (read in full through Tavily extract), SaasRise article.
+- Search results were excerpts only.

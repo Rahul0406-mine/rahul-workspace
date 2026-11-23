@@ -1,0 +1,9 @@
+checked: '2026-11-15T15:50:04'
+findings:
+- finding: Retained experience extraction is contaminated by other jobs on the careers page. Do not use eight years
+    as the GTM Engineer minimum.
+  label: observed source correction or explicit uncertainty
+- finding: Extend an already agent-driven commercial motion across inbound, outbound, segments and use cases; evaluate
+    research quality and connect signals to closed deals.
+  label: employer request; not demonstrated failure
+limits: This batch completes first-pass reading artifacts, not the methodology study contract.

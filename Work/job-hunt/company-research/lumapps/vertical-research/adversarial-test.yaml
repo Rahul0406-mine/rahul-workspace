@@ -1,0 +1,45 @@
+checked: '2026-11-14'
+purpose: The same researcher tried to disprove each point twice. No independent reviewer ran this.
+tests:
+- conclusion: The role is open now
+  round_one_attack: A page can stay live after hiring stops
+  round_one_result: The page and the board both list it and the structured data says direct apply; but page presence is not proof of active hiring intent
+  round_two_attack: The date 2026-10-30 is two weeks old; a sibling role was posted close by
+  round_two_result: Two builder roles on the same team suggest an active plan, still inferred
+  status: holds, caveat (application form not read)
+- conclusion: The role is hybrid
+  round_one_attack: Teamtailor labels can be defaults
+  round_one_result: Structured field and body text agree; other roles on the board carry different labels
+  round_two_attack: Hybrid may require living near Lyon, which is an onsite cost for a person in India
+  round_two_result: True; relocation and permit are unknown, this affects priority not rejection
+  status: holds
+- conclusion: The record funding 102M Series C is wrong
+  round_one_attack: Fintech Futures says 102 million total, so the record may be right on total
+  round_one_result: The total may be 102 million, but the Series C was 70 million; the record's wording is wrong, its number is plausible as a total
+  round_two_attack: Bridgepoint investment may have added primary capital
+  round_two_result: Release says sellers sold stakes; primary capital not stated; unknown
+  status: "narrowed to: the round label is wrong, the total is plausible"
+- conclusion: Headcount 706 is wrong
+  round_one_attack: Beekeeper added staff, so the combined figure could be higher than 600
+  round_one_result: The merged July 2025 report says over 600 combined; the October 2026 posting says over 600; no source found says 706
+  round_two_attack: Comeen and growth since could push it up
+  round_two_result: Possible; 706 unverified, not disproved
+  status: unresolved, leave marked unsupported
+- conclusion: Top problem, the AI employee hub category is crowded and differentiation unproven
+  round_one_attack: LumApps scores top on Forrester per its own release
+  round_one_result: Company reported; rival claims the opposite on the same report; both interested
+  round_two_attack: Being a Leader in two analyst reports is real evidence
+  round_two_result: Holds as standing, does not show buyer preference; problem narrowed to may be hard to differentiate
+  status: survives narrowed
+- conclusion: Internal go-to-market data may be split after the Beekeeper merger
+  round_one_attack: Nothing public shows the stacks are split
+  round_one_result: Correct; the posting lists one stack and the merger is public; inference only
+  round_two_attack: Integration may be finished
+  round_two_result: The posting still says new shareholder Bridgepoint (2024 wording), suggesting stale text; unknown
+  status: conditional, untested
+- conclusion: This is worth pursuing for Rahul
+  round_one_attack: 5+ years, deep retrieval knowledge, degree bonus, France hybrid, pay unknown
+  round_one_result: Real obstacles
+  round_two_attack: Tools and tasks match the target role closely
+  round_two_result: Match on work, gap on experience; verdict stays research case
+  status: holds

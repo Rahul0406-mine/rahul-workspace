@@ -1,0 +1,63 @@
+company: CaptivateIQ
+domain: captivateiq.com
+checked: 2026-11-13
+facts:
+- id: ci-01
+  fact: 'Sells sales performance software: incentive compensation (commissions), capacity
+    and quota planning, territory management, reporting and predictive models, on
+    one platform with a no-code calculation engine (SmartGrid)'
+  label: claimed
+  source: captivateiq.com
+- id: ci-02
+  fact: Founded 2017, San Francisco; Y Combinator backed; founders Mark Schopmeyer
+    and Conway Teng with chief technology officer Hubert Wong
+  label: claimed
+  source: Series C blog, equityzen
+- id: ci-03
+  fact: 'Funding: Series C 100 million dollars on 2022-01-26 at 1.25 billion valuation
+    (Accel, Sequoia, ICONIQ, Sapphire); total about 164.6 million; no later round
+    found'
+  label: claimed
+  source: TechCrunch, PR Newswire, Tracxn
+- id: ci-04
+  fact: Revenue not published; one aggregator estimates about 60 million dollars annual
+    revenue by late 2023 with 209 employees; company said revenue more than tripled
+    in 2021
+  label: third party estimate
+  source: multiples.vc
+- id: ci-05
+  fact: 'Team: 263 (PitchBook) or about 257 (6figr, +4.9 percent in three months to
+    Sep 2026); no layoffs in last 12 months per 6figr'
+  label: third party, conflict
+- id: ci-06
+  fact: 'Customers: ''trusted by 1000+ teams'' (homepage and pricing) against ''Trusted
+    by 800+ companies'' (events page); Netflix, Figma, Stripe named in the posting;
+    one third of the Cloud 100 (pricing page)'
+  label: conflict
+- id: ci-07
+  fact: 'Pricing: custom quote; seat model counting admin users plus payees; one-time
+    setup fee unpublished; add-on for ASC 606 revenue reporting; median annual contract
+    value about 35K dollars (one comparison site)'
+  label: observed and third party
+- id: ci-08
+  fact: Gartner Magic Quadrant for Sales Performance Management 2026 Leader; Forrester
+    Wave Q1 2025 Leader; G2 4.7 from 3,487 reviews (comparison site) against 94 percent
+    CSAT from over 2,500 (company)
+  label: claimed, conflict
+- id: ci-09
+  fact: CaptivateIQ Agents (Planning and Incentives agents, Comp Ops agent, Rev Planning
+    agent) launched 2026-05-14 in limited beta; general availability and a Model Context
+    Protocol server planned later in 2026
+  label: claimed
+  source: PR Newswire
+  historical_note: Original May launch statement retained; current product availability
+    is described in cv-36 and cv-44.
+  current_status: Comp Builder and Rev Planning are generally available according
+    to the October 2026 release; builder access rolls out in cohorts. Protocol server
+    and Comp Ops current status remain unconfirmed.
+  current_source: https://www.captivateiq.com/blog/whats-new-october-2026
+- id: ci-10
+  fact: 'Roles and leadership: chief executive title conflicts (co-CEOs Schopmeyer
+    and Teng on press and G2 post; events page lists Schopmeyer as President and Teng
+    as CEO); vice president of customer experience and head of design hired earlier'
+  label: conflict

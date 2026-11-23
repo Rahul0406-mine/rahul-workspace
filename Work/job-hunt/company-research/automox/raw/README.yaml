@@ -1,0 +1,8 @@
+note: "First pass; pages were read through the fetch tool and summarised, so no raw page copies are saved. The posting description is saved in posting-snapshot.md as a summary. Board data from boards-api.greenhouse.io/v1/boards/automox/jobs on 2026-11-19 showed 2 jobs."
+board_jobs:
+- title: Go-To-Market Engineer
+  location: Remote - US
+  updated: '2026-11-10'
+- title: Software Engineer - Agent Team
+  location: Remote - US
+  updated: '2026-10-26'

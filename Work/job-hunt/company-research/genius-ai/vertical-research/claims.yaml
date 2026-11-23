@@ -1,0 +1,82 @@
+checked: '2026-11-19'
+claims:
+- id: gg-c01
+  claim: The GTM Engineer role is open now
+  evidence: observed, Ashby board lists it (isListed true), published 2026-11-16, checked 2026-11-19
+  source: gg-s01
+- id: gg-c02
+  claim: The employer is Genius AI, formerly GlossGenius, not geniusai.com
+  evidence: observed (careers page title and text) plus claimed by press; geniusai.com is an unrelated drone and IT service
+  source: gg-s03, gg-s04, gg-s08
+- id: gg-c03
+  claim: Workplace is hybrid in New York, Tuesdays and Thursdays required, not remote
+  evidence: observed, posting text and board workplace type agree; board remote flag disagrees
+  source: gg-s01
+- id: gg-c04
+  claim: Base pay 150,000 to 170,000 US dollars
+  evidence: observed
+  source: gg-s01
+- id: gg-c05
+  claim: Series D of 44 million at 1.15 billion valuation led by Lux Capital, announced July 2026
+  evidence: claimed, company announcement carried by several outlets
+  source: gg-s08, gg-s09
+- id: gg-c06
+  claim: Revenue is nearing 200 million dollars annual run rate
+  evidence: claimed, company statement, no audit
+  source: gg-s08, gg-s09
+- id: gg-c07
+  claim: 125,000 plus businesses use the platform
+  evidence: claimed; other company pages say 120,000 plus and 130,000 plus
+  source: gg-s04, gg-s05, gg-s09
+- id: gg-c08
+  claim: Headcount is 300 or 400
+  evidence: claimed, conflict between careers page (300) and Fortune (400)
+  source: gg-s04, gg-s08
+- id: gg-c09
+  claim: The company says it saved 106 to 112 million admin hours and earned customers 2.0 to 2.14 billion dollars
+  evidence: claimed, counters differ by page and date; method unpublished
+  source: gg-s01, gg-s04, gg-s09
+- id: gg-c10
+  claim: The company is moving from beauty to all in-person service businesses, starting health adjacent (med spas, physical therapy, fitness)
+  evidence: claimed, press; observed on the home page navigation (industries list includes physical therapy, behavioral therapy, chiropractic)
+  source: gg-s07, gg-s08
+- id: gg-c11
+  claim: Products include Growth Analyst, Marketer and Reception agents, plus electronic medical records for med spas
+  evidence: observed, home page navigation
+  source: gg-s07
+- id: gg-c12
+  claim: The outbound motion is an account based marketing team using Clay and Smartlead with "internal tools"; the new role builds the infrastructure for it
+  evidence: observed (posting)
+  source: gg-s01
+- id: gg-c13
+  claim: The company judges outbound by signups and activations, so the target is self-serve trial signups of independent owners, not sales meetings
+  evidence: observed (posting wording "double down on what converts to signups")
+  source: gg-s01
+- id: gg-c14
+  claim: Reviewers praise the product (Capterra and Software Advice about 4.8 from about 350 reviews each) but some complain about AI only support, no phone access, and a frozen payments balance of about 11,000 dollars (one review, January 2026)
+  evidence: claimed by reviewers, excerpts only, one anecdote; company response not seen
+  source: gg-s11
+- id: gg-c15
+  claim: A job aggregator cites Better Business Bureau complaints from June 2026 about data handling
+  evidence: unverified, one aggregator, not corroborated; not used in conclusions
+  source: gg-s14
+- id: gg-c16
+  claim: Founding year is 2015, 2016 or 2017
+  evidence: conflict across sources (Techstars 2015 cohort, Pulse 2 says 2017)
+  source: gg-s09, gg-s10
+- id: gg-c17
+  claim: An earlier outbound hire existed (Outbound Marketing Associate, 85k to 110k) using Clay, Unify GTM, HubSpot and 6sense
+  evidence: claimed, aggregator excerpt, date unknown (August 2025 or later); status unknown
+  source: gg-s14
+- id: gg-c18
+  claim: India remote eligibility
+  evidence: unknown; no source says; the role needs commuting to New York
+  source: gg-s01
+- id: gg-c19
+  claim: The company sets the physical economy at about 8 million US businesses and 2 trillion dollars of annual spend
+  evidence: claimed, company sizing, not independently checked (the about page says 2.5 million US service businesses, a different number)
+  source: gg-s05, gg-s09
+- id: gg-c20
+  claim: Pricing is 28, 56 and 168 dollars a month at monthly billing, with card rates of 2.4 percent plus 15 cents
+  evidence: observed, pricing page, 2026-11-19
+  source: gg-s06

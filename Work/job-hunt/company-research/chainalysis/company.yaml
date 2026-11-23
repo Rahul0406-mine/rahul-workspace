@@ -1,0 +1,40 @@
+company: Chainalysis
+domain: chainalysis.com
+checked: 2026-11-13
+facts:
+  - id: ch-01
+    fact: 'Blockchain analytics platform: investigations (Reactor), compliance monitoring and screening (KYT, address screening), data products; customers are government agencies, exchanges, financial institutions, cybersecurity and insurance firms'
+    label: claimed
+    source: chainalysis.com
+  - id: ch-02
+    fact: 'Founded 2014; headquarters New York; offices Washington DC, London, Copenhagen, Aarhus, Tokyo, Singapore, Dubai; founders Michael Gronager, Jonathan Levin, Jan Moller; Levin became chief executive December 2024'
+    label: third party and company
+    source: Fortune, company
+  - id: ch-03
+    fact: 'Funding: Series F 170 million dollars May 2022 at 8.6 billion valuation led by GIC; about 538 million raised in total; no later round found'
+    label: third party
+    source: siliconvalleyinvestclub
+  - id: ch-04
+    fact: 'Customers: over 1,000 in 70+ countries (careers page); over 1,500 (why-Chainalysis page); 1,450 in 100 countries with 250+ paying over 100,000 dollars (chief executive to Fortune, December 2024); 97 percent satisfaction; nine of top ten crypto exchanges'
+    label: conflict
+    source: company pages and Fortune
+  - id: ch-05
+    fact: 'Revenue not published; chief executive said mid-20 percent annual growth (December 2024); one estimate 87 million dollars (Latka, September 2025)'
+    label: claimed and third party
+  - id: ch-06
+    fact: 'Team: about 600 (stored record), 900 (2023), 994 (March 2026 workforce data); about 150 cut in October 2023 and two rounds of layoffs in 2023'
+    label: conflict
+    source: aggregators
+  - id: ch-07
+    fact: 'Security incident disclosed 2026-10-30 (updated November 4, 7 and 10): an attacker using what the company called offensive agentic techniques accessed internal systems and tools; customer names, emails, user IDs and role labels accessed; later reporting says credentials, password hashes and live session tokens for all customers were exposed through an on-path attack and several products were taken offline'
+    label: claimed and reported
+    source: BleepingComputer, TechRadar, regtech.com
+  - id: ch-08
+    fact: 'Gartner Peer Insights 4.7 from 141 reviews (92 percent willing to recommend)'
+    label: independent but small
+    source: gartner.com
+  - id: ch-09
+    fact: 'Government contracts form the majority of sales including Department of Defense, FBI and IRS'
+    label: low-quality aggregator generated from language model answers
+    source: builtin.com
+open_roles_seen: ["Growth Go-to-Market Engineer"]

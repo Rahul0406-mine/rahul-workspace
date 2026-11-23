@@ -1,0 +1,3 @@
+# Greenhouse board https://job-boards.greenhouse.io/venncity fetched 2026-11-19
+10 open jobs: Senior Technical Customer Success Manager (Berlin); Product Manager (Tel Aviv); Data Lead Full-Stack Data Engineer (Tel Aviv); Full Stack Team Leader (Tel Aviv); Senior Full Stack Developer (Tel Aviv); GTM Engineer (Remote U.S., Sales); Forward Deployed Engineer (Remote U.S., Strategy); Forward Deployed Engineer (New York); Forward Deployed Engineer (Washington DC); Forward Deployed Engineer (Chicago).
+Related: Forward Deployed Engineer posting 4716429005 (Remote U.S., up to 25 percent travel, LLMs required, Python or JavaScript nice to have, enterprise client embedding).

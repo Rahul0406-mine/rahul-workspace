@@ -1,0 +1,122 @@
+name: models-run-log
+company: runware
+date: '2026-11-11'
+purpose: Honest record of the second run of the five research models (research-models.yaml version 2), on Runware, written
+  while working so mistakes and weak points can be traced and compared with the Secfix run.
+pick_reason: 'From the 82 core roles: remote, complete posting, no years of experience asked, tools in range, company on the
+  build first list. Not picked: Fleetio (asks 5 years), BetterContact (EU based, under 60k, onsite text conflict), FirstOps
+  (part time intern, partial text), Mudita Studios (weak description).'
+pipeline_order_used: 'Same as Secfix: research steps first, then the models. Improvement i1 (models first) was not tested,
+  so the two runs stay comparable.'
+inputs_used:
+- posting sheet row
+- employer board and application form on Workable
+- runware.ai pages (home, about, pricing, blog, case studies, comparison, migration, startup and creator programs, contact,
+  GitHub)
+- TechCrunch 2026 article
+- fal homepage, Replicate pricing
+- search results for funding, competitors, people, customers, partners, tools, advertising, enterprise
+output: research.md sections 1 to 11, posting-snapshot.md, opportunity.yaml, company.yaml, gate-report.yaml
+numbers:
+  new_searches: 11
+  pages_opened: 22
+  pages_failed: 3 returned 404 (customers, partners, enterprise), 1 board request refused (page two of the Workable board
+    data)
+  competitors_named: 4
+  competitors_with_opened_pages: 2
+  competitors_note: fal and Replicate pages opened; Together AI and WaveSpeed rest on one source each
+  customer_stories_read_in_full: 3
+  customer_stories_listed_unopened: 1
+  market_problem_map_pain_cells_unknown: 5 of 8 (platform and capacity segments unknown); willingness to buy unknown 5 of
+    8
+  decision_unit_roles_unknown: 2 of 6 (buyer, gatekeeper); decision maker and influencer from company-published quotes
+  motions_unknown_or_not_found: 2 of 7 not found after two searches each; 0 left as not searched
+  people_with_start_date_unknown: 4 of 5 (profiles not opened)
+  new_facts_not_in_the_postings_sheet: 'about 30: funding rounds, programs, customers, pricing, competitors, sales hires,
+    application form questions, duplicate posting'
+did_the_models_steer_the_work:
+- 'Yes, twice: the market problem map showed platform, enterprise and capacity buyers had no public story, which sent me to
+  two more searches and the Series A post, which names seven customers; and the go-to-market motion map forced two searches
+  per not-found motion (improvement i4 applied in practice, not yet in the file).'
+- 'Partly: competitor positioning only found its best source (Runware''s own comparison page) because a page footer listed
+  it, not because the model asked for it.'
+- 'No: the assumption map did not change the problem hypothesis; the hypothesis was written from the posting first and the
+  models confirmed its shape.'
+mistakes_of_the_assistant:
+- id: m1
+  what: A shell command carried the text of an escaped em dash check; the workspace guard blocked it and the first write of
+    research.md did not happen.
+  effect: One wasted step; no file changed.
+  cause: 'Same family as Secfix mistake m2: tested for the forbidden character by writing it, even in escaped form.'
+  fix: 'Count with chr(8212) and chr(8211) in a separate script (applied: second check printed 0).'
+- id: m2
+  what: First draft said blog posts were roughly weekly and counted twelve; the page shows ten posts and a seven week gap.
+    It also said paid digital had two searches when only one was targeted.
+  effect: Three wrong statements in the draft; caught at the evidence check and fixed before the gate report.
+  cause: Wrote counts from memory instead of recounting the page and the search log.
+  fix: Recount every number from the source before writing it (gate item "numbers are recounted").
+- id: m3
+  what: Called the Workable board data for page two; refused with 403.
+  effect: Eight of 24 open roles unseen.
+  cause: Assumed the open board interface would page without a browser.
+  fix: Say so and list unseen roles (done); open the board in a browser session if Rahul wants the full list.
+- id: m4
+  what: Did not open the OpenArt story, Together AI or WaveSpeed pages.
+  effect: Two of four competitors and one of four stories rest on a snippet or listing.
+  cause: Stopped when the three main stories and the comparison page covered the table.
+  fix: Gate exception recorded for competitors.
+- id: m5
+  what: Picked the model order of the pipeline again instead of testing models first.
+  effect: The main open question from Secfix (do the models steer research if run first) is still unanswered.
+  cause: Kept the runs comparable by choice; no approval to change the pipeline.
+  fix: Rahul decides improvement i1 now that two runs exist.
+weak_points_of_the_models:
+- id: w1
+  model: market problem map
+  problem: Segments with no public story stay unknown for pain and willingness to buy, so the map shows where evidence is
+    missing but cannot fill it.
+  suggestion: Treat unknown cells as the output (they became the neglected segments) and say so in the model.
+- id: w2
+  model: decision making unit
+  problem: 'The same: buyer and gatekeeper titles are never published; the quotes show a founder, a product lead and a partnerships
+    manager only.'
+  suggestion: Accept two unknown roles as normal for a developer product with self-serve sign-up.
+- id: w3
+  model: competitor positioning
+  problem: Needs the company's own comparison page, which exists for fal-style rivals but not for most companies; prices are
+    company claims.
+  suggestion: First look for the company's comparison, migration or alternative pages, and label every price as the company's
+    own comparison.
+- id: w4
+  model: go-to-market motion map
+  problem: Product led growth, community and partners were easy; account based marketing and paid digital cannot be proven
+    absent from outside.
+  suggestion: Keep two searches per not-found cell; mark as not found, never absent.
+- id: w5
+  model: assumption map
+  problem: Impact, confidence and ease numbers are still the assistant's judgement; here they gave 7, 5 and 8 with no way
+    to check.
+  suggestion: Replace with low, medium, high plus the reason (improvement i5).
+- id: w6
+  model: all five
+  problem: The problem hypothesis was written from the posting before the models; the models confirmed it and exposed two
+    gaps (platform buyers, usage-to-sales link) without changing it.
+  suggestion: Run one company with the models first (improvement i1) to see if the hypothesis changes.
+comparison_with_secfix:
+  similar:
+  - Models added little new evidence about the company itself; most new facts came from reading pages the model forced.
+  - Hypothesis not changed by the models.
+  - Assumption scores are arbitrary.
+  different:
+  - Runware had public price lists and comparison pages, so the competitor model gave a full table; Secfix had none.
+  - Runware has no stated contact rule or pay; Secfix has both.
+  - Runware's readiness gap is explicit in the application form; Secfix accepted fresh graduates.
+judgement_of_usefulness:
+  verdict: Useful as a checklist of what to read, not as a source of conclusions. The two searches per cell rule and the segment
+    table caught real gaps. The models still ran after the findings, so the steering effect is only partial.
+  not_proven: Whether running the models first changes the hypothesis.
+improvements_status: 'i1 to i6 from the Secfix log stay proposed and not applied. One more proposal from this run: add to
+  the competitor model "first look for the company comparison, migration and alternative pages" (w3).'
+open_for_rahul:
+- Apply improvements i1 to i6 plus the w3 proposal now that two runs exist, or run a third company models-first?
+- 'Runware: keep as a research case only, or drop? Readiness gap is large and pay and India eligibility are unknown.'

@@ -1,0 +1,49 @@
+ABOUT THE ROLE
+
+Join the go-to-market team at an early-stage AI infrastructure company focused on reinforcement learning and model evaluation. You will build the systems and messaging that help technical teams discover and adopt its platform, working closely with company leadership to develop the go-to-market playbook.
+
+
+WHAT YOU'LL DO
+
+ - Own the outbound pipeline from prospect targeting and enrichment through outreach, follow-up, and meeting booking.
+
+ - Build and maintain outbound sequences, CRM automations, lead scoring, and custom go-to-market tooling.
+
+ - Use AI tools, scraping, and workflow automation to increase pipeline generation and team productivity.
+
+ - Develop and refine messaging for machine learning engineers, AI researchers, and engineering leaders.
+
+ - Research prospects and their industries to understand workflows, pain points, and product fit.
+
+ - Track pipeline metrics and improve conversion throughout the outbound process.
+
+ - Collaborate with leadership to develop and refine the go-to-market playbook.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - At least 2 years of relevant go-to-market or commercial experience, including measurable results and a track record of closing deals.
+
+ - A computer science or engineering background, or substantial hands-on coding and technical project experience.
+
+ - Ability to engage credibly in technical conversations with machine learning engineers, AI researchers, and engineering leaders.
+
+ - Experience building and maintaining outbound workflows, CRM automation, lead scoring, and custom tooling.
+
+ - Strong familiarity with go-to-market tools such as Clay or Apollo, or equivalent systems, and practical use of AI to automate work.
+
+ - Experience selling developer tools, infrastructure, or AI and machine learning products, ideally in an early-stage startup.
+
+ - Clear, effective written communication and experience iterating on messaging for technical buyers.
+
+ - Familiarity with reinforcement learning concepts, including environments, evaluations, and benchmarks.
+
+
+COMPENSATION & BENEFITS
+
+Base salary: $100,000 to $170,000 annually. Visa sponsorship is available.
+
+
+LOCATION
+
+On-site in Singapore, Singapore.

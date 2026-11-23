@@ -1,0 +1,40 @@
+company: Jazz
+domain: jazz.security
+checked: '2026-11-19'
+vertical: "AI native data loss prevention (DLP), a cybersecurity data security product"
+review_status: first pass, no independent review
+identity:
+  decision: "Jazz at jazz.security, a Tel Aviv and Boston cybersecurity company. It is not JazzHR (jazz.co, recruiting software), not Jazz Pharmaceuticals, not Jazz Aviation and not the Pakistani telecom Jazz."
+  evidence: "The Comeet company record for slug jazz, uid 6A.009, lists website https://jazz.security/ and location Israel; the posting text describes the endpoint DLP product and Melody."
+  label: observed, Comeet API 2026-11-19
+facts:
+- id: jz-01
+  fact: "Sells an AI native DLP platform: a lightweight endpoint agent (the posting says under 1 percent processor use, no browser extension) captures how data moves, including GenAI prompts, clipboard, screenshots and personal cloud uploads; an agentic investigator called Melody investigates each risky flow across four dimensions (data, systems, people, business). Customers get pre-investigated incidents, not alert queues."
+  label: "claimed, jazz.security homepage and posting read 2026-11-19"
+- id: jz-02
+  fact: "Posting claim: a typical 30 day deployment processes 2 million signals and surfaces about 80 incidents ready for a security operations team."
+  label: "claimed, posting; the company homepage itself makes no quantified claims"
+- id: jz-03
+  fact: "Emerged from stealth 2026-03-10 with 61 million dollars combined seed and Series A, led by Glilot Capital Partners and Team8, with Encoded Ventures, MassMutual Ventures, Merlin Ventures, Ten Eleven Ventures and angels. One tracker splits it as 43 million Series A and 18 million seed."
+  label: "claimed, SecurityWeek 2026-03-10 read; the split is from a search summary only"
+- id: jz-04
+  fact: "Founded 2024 by Israeli intelligence veterans (the posting says Unit 81). Chief executive Ido Livneh. Other founders listed by one source: Jake Turetsky, Noam Issachar, Yonatan Zohar."
+  label: claimed
+- id: jz-05
+  fact: "Customer logos on homepage: AlphaSense, Cass Information Systems, Cava, Lemonade, Playtika, Rokt, Similarweb, UCLA. Press: dozens of customers."
+  label: "claimed, homepage 2026-11-19, SecurityWeek"
+- id: jz-06
+  fact: "Recognition: won the 2026 CrowdStrike, AWS and NVIDIA startup accelerator (blog 2026-03-30); Gartner Cool Vendor 2026 in data security (blog 2026-09-28); listed in CrowdStrike Falcon (blog 2026-08-31)."
+  label: "claimed, company blog titles; pages not read in full"
+- id: jz-07
+  fact: "Headcount: 44 (one report) versus 51 to 200 (a directory); not disclosed in the press article."
+  label: conflict
+- id: jz-08
+  fact: "Go to market leaders appointed 2026-07-15: Sean Robinson, vice president sales (ex Halcyon, Palo Alto Networks); Rickie Goyal, vice president revenue operations (ex vice president revenue operations at Cyberhaven, a direct rival); Danielle Guetta, vice president marketing (ex Astrix Security); Michael Calev, chief operating officer."
+  label: "claimed, company news post read 2026-11-19"
+- id: jz-09
+  fact: "Offices: Tel Aviv (Sonol Tower) and Boston. Of 14 open roles, 5 are Tel Aviv engineering or research, 7 Boston onsite sales, field and administration, 2 remote in the United States (Enterprise Solutions Engineer West, Field and Channel Marketing Manager East Coast)."
+  label: "observed, Comeet API 2026-11-19"
+- id: jz-10
+  fact: "The posting mentions a Head of AI GTM, a title not found on the public site or in the leaders announcement; the person is not identified."
+  label: observed in posting, person not identified

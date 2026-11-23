@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+sample: 'Blog index (15 newest titles, no dates), homepage, about page, pricing page, all read. No post body, video, X, LinkedIn or event page was read.'
+channels:
+- {channel: Company blog, owner: company, grade: strong for volume, why: '37 pages of twelve posts; titles are buyer jobs (renewal tracking, cost allocation, accounting for subscriptions, artificial intelligence spend) and product launches; categories include Cledara Comparisons; post substance and dates not read', confidence: low to medium}
+- {channel: Homepage and numeric claims, owner: company, grade: mixed, why: 'Clear numbers (23 percent savings, 27 percent artificial intelligence share) but illustrative video figures and no named audit', confidence: medium}
+- {channel: Customer proof, owner: company, grade: mixed, why: 'Named customers (Marshmallow, Jiminny, IMMO Capital) and testimonials with time saved; no dollar case studies read', confidence: low}
+- {channel: Sponsorship and brand, owner: company, grade: unknown value, why: 'Stadium naming rights and ultra trail partnership show brand spend; return unknown', confidence: low}
+- {channel: Comparison and alternatives pages, owner: rivals (Zluri) and review sites, grade: rivals present, why: 'Zluri publishes a Cledara alternatives page; own comparison pages not found in the newest titles', confidence: low}
+gaps_for_a_go_to_market_hire: 'Pipeline attribution from content to revenue cannot be seen from public pages. Content findings are supporting evidence only and do not change the role verdict.'
+not_reached: 'X, LinkedIn, newsletters, webinars, podcasts, Reddit, Hacker News, and any post bodies.'

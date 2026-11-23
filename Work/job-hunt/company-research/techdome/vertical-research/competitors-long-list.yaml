@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+note: Competitor names are from general knowledge, not read pages; none was fetched and no pricing is stated. Treat every entry as inferred and unverified. Grouped by what Techdome sells.
+groups:
+- group: Software services and venture studios (India and offshore)
+  entries:
+  - {name: Simform, basis: offshore product engineering and staff augmentation, label: inferred}
+  - {name: Radixweb, basis: offshore custom software, label: inferred}
+  - {name: Successive Technologies, basis: custom engineering from India, label: inferred}
+  - {name: Hyperlink InfoSystem, basis: mobile and web development agency, label: inferred}
+  - {name: Cuelogic, basis: product engineering, label: inferred}
+  - {name: Turing and Toptal, basis: vetted remote engineer marketplaces competing with staff augmentation, label: inferred}
+  - {name: Upwork agencies, basis: Techdome itself sells there, label: observed on Techdome site}
+  - {name: Global capability centre builders such as Zinnov partners and Aurigo style boutiques, basis: the capability centre offer, label: inferred, unnamed}
+- group: Product rivals
+  entries:
+  - {name: Postman, Bruno, Hoppscotch, basis: Sparrow competes in API testing, label: inferred}
+  - {name: HireVue, Karat, CodeSignal, basis: JustInterview.ai, label: inferred}
+  - {name: Vapi, Retell, Bland, basis: Aether Voice, label: inferred}
+  - {name: Semrush, Ahrefs, Profound, basis: Geolytics, label: inferred}
+- group: Automation consultancies
+  entries:
+  - {name: n8n partner agencies and Zapier experts, basis: the n8n and AI automation service, label: inferred}
+position_read: Techdome is a mid sized service provider competing on price, speed ("two weeks") and a combined offer of studio plus staff plus products. Distinctiveness is thin; proof is mostly its own claims.

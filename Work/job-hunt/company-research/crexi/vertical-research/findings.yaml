@@ -1,0 +1,29 @@
+checked: '2026-11-14'
+findings:
+- id: cx-f01
+  finding: The role is live and hybrid in Los Angeles. It is not remote. The posting does not say how many days in the office; that is the first question to ask. Location alone does not reject it.
+  label: observed, unknown for days
+- id: cx-f02
+  finding: Crexi is a broker-facing commercial real estate marketplace and data company with about 420 to 500 staff, roughly 45 percent in sales (LinkedIn aggregate). A large sales floor of account executives and sales development reps is the user base for this role's automations.
+  label: claimed, inferred
+- id: cx-f03
+  finding: The role is unusually strong on first party data. Crexi sees who searches, views, saves and bids on which properties and owners. The posting asks the hire to turn that into signals and Slack alerts for reps. That is a real signal source most go-to-market engineers never get.
+  label: claimed (posting), inferred
+- id: cx-f04
+  finding: The posting is a full-stack go-to-market engineering job (Clay, Exa, Salesforce, HubSpot, Outreach, Gong, Qualified, Snowflake, Python or TypeScript, evaluation sets, consent rules). It asks for 3+ years and production large language model work. It says internal tools count and invites a repo or short demo. That is the clearest door for Rahul's proof of work.
+  label: observed
+- id: cx-f05
+  finding: The company is moving from marketplace to artificial intelligence workflow platform (Crexi AI, May 2026; Research AI beta, October 2026) while selling quote-based annual subscriptions through a large sales team. Customer complaints about contracts and renewals and an employee review about territory overlap and churned leads point to sales process and data quality problems, which is exactly what this role touches. All from weak sources.
+  label: claimed, inferred
+- id: cx-f06
+  finding: A live copyright and antitrust case against CoStar (the owner of LoopNet and Ten-X) is unresolved. CoStar alleges a company copy-and-crop policy using offshore agents in India. Crexi has not been found liable; damages are to be set by a jury. Rahul is Indian; this is a reputational note, not a blocker, and it makes consent, data governance and provenance in the posting more significant.
+  label: observed (case status), claimed (allegations)
+- id: cx-f07
+  finding: Headcount appears flat to down (aggregator minus 6 percent), with a small board (17 jobs) and four open sales roles per city and product. The company is hiring this role while many other go-to-market roles sit open, so the engineer would serve a team that is still being staffed.
+  label: inferred
+- id: cx-f08
+  finding: The posting names Claude Code and Cursor as expected tools and says to use simpler rules where AI does not help. Rahul's workspace practice (Claude Code, evaluation of outputs) matches this style.
+  label: observed
+- id: cx-f09
+  finding: Employer reputation is mixed. Overall Glassdoor 3.9, Playa Vista 3.1 from 14 reviews, one October 2026 review calls the sales culture toxic. Sample is small and anonymous.
+  label: claimed

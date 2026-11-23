@@ -1,0 +1,4 @@
+checked: '2026-11-19'
+files:
+  posting-record.json: the saved posting record for chirohd from current-postings.jsonl
+not_saved: Page text for chirohd.com, Mainsail release, PRWeb release and newsletter was read through the fetch tool summary and was not saved as raw files. The bare chirohd.com address returned 403 to one fetch; www.chirohd.com returned content.

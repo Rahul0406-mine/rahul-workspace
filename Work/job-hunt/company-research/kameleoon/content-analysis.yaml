@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+sample: 'Blog index (12 newest titles, 2026-09-15 to 2026-11-12, read), homepage (read), 2019 funding page (read). No blog post body, webinar, podcast, video, X or LinkedIn feed was reached.'
+channels:
+- {channel: Company blog, owner: company, grade: strong for volume, why: 'About two posts a week, mostly A/B testing education (examples, statistics, heatmaps, multivariate, switchback, always valid inference) aimed at search; a few product and artificial intelligence posts; no authors shown. Substance not read.', confidence: low to medium}
+- {channel: Events, owner: company, grade: unknown, why: 'Unite Paris 2026 recap exists; the page notes webinars with their own dates; not opened.', confidence: low}
+- {channel: Podcast and video, owner: company, grade: unknown, why: 'Posting says the content team produces webinars, podcasts, articles and videos; the blog index showed no podcasts; not reached.', confidence: low}
+- {channel: Customer proof, owner: company, grade: weak to mixed, why: 'Logos and one Samsung prompt-based experimentation story on the homepage; no outcome numbers seen.', confidence: low}
+- {channel: Rival comparison pages, owner: competitors, grade: strong against Kameleoon, why: 'Statsig, Amplitude and others rank for Kameleoon alternatives.', confidence: medium}
+gap: 'No proof-of-work content aimed at North America operators or at agent-built marketing workflows was seen. A public example of an agent that runs account research with Apollo, Apify and HubSpot would match the posting opening line.'

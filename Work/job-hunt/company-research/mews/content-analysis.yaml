@@ -1,0 +1,30 @@
+checked: '2026-11-19'
+review_status: 'first pass; blog index read, individual posts mostly not opened; no social profiles reached'
+channels_read:
+  - 'mews.com/en/blog index (17 posts in the listing, 55 pages of pagination, no dates or authors visible)'
+  - 'One post opened in full: Beyond the chatbot (2026-06-05, Director of Engineering)'
+  - 'Press releases: Series D 2026-01-22 (read), ITB Berlin and Guest Messaging launch (search excerpts)'
+channels_not_reached:
+  - 'LinkedIn company page and leaders, X, YouTube, Unfold conference pages, podcast, Mews help centre, community, newsletter, Reddit'
+patterns:
+  - pattern: 'Search style how-to and listicle posts for hoteliers: hotel sales software, rate shopper, direct booking strategy, payment security, banqueting, registration card.'
+    label: 'observed (titles); intent inferred'
+  - pattern: 'Product and company posts: flex living (three posts), multicurrency on terminals in the United States and Canada, Unfold 2027 event, customer stories on revenue management for US independents.'
+    label: 'observed'
+  - pattern: 'Thought leadership on artificial intelligence: 2026 outlook post and the agentic hospitality post by an engineering director.'
+    label: 'observed'
+  - pattern: 'A competitor comparison section with 12 named rivals, with no claims on the index page.'
+    label: 'observed'
+  - pattern: 'A topical news response: four things hoteliers must do now Booking.com does not share guest phone numbers.'
+    label: 'observed'
+gaps_and_angles:
+  - gap: 'Posting date and author absent from the blog index, so cadence could not be measured.'
+    label: 'observed'
+  - gap: 'The content explains the product to hoteliers; nothing found read speaks to the revenue operations or GTM audience (no public operating story about the GTM stack, whereas the job posting describes one).'
+    label: 'inferred from pages read'
+post_angles_for_rahul:
+  note: 'Angles only, for Rahul to write. Each would use public information, and must be labelled as outside observation, not Mews data.'
+  angles:
+    - 'What the Mews GTM stack (Salesforce, HubSpot, Nue, Databricks, Gong) implies as a public reading of four job postings, with the assumptions.'
+    - 'A hypothetical lead routing and enrichment design for a multi-region hotel software sales team, on synthetic data, labelled hypothetical.'
+    - 'How a hotelier buyer compares property management systems: a map of the 12 names on the Mews compare page and what each page does and does not say.'

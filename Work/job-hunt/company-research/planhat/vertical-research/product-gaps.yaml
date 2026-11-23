@@ -1,0 +1,8 @@
+checked: '2026-11-19'
+note: Gaps are possible, inferred from public pages; none verified with customers or the product.
+gaps:
+- {gap: Pi page names no integrations and offers only a waitlist, so buyers cannot yet see it work, label: observed (summary), source: s-04}
+- {gap: Quote only pricing and a reported two month implementation slow evaluation, label: claimed weak, source: s-08}
+- {gap: Customers needing Salesforce as system of record see friction, label: claimed weak, source: s-08}
+- {gap: Support agent still beta, label: observed, source: s-04}
+- {gap: Public problem proof for Pi results is vendor only, label: inferred, source: s-02}

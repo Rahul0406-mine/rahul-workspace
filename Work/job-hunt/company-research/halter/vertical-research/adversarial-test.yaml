@@ -1,0 +1,25 @@
+checked: '2026-11-19'
+method: Each main conclusion was attacked with the strongest opposing reading and the evidence that would change it.
+tests:
+- conclusion: Halter is a real, large, funded company and the role is open.
+  attack: Funding and traction come from trade press repeating company statements; the board could contain stale listings.
+  result: Survives with limits. The board lists the role as listed on the day read and the posting investors match the funding reports. Revenue is unknown, so company health beyond funding is unproven.
+- conclusion: The role is internal revenue planning, pricing and commissions tooling, not classic GTM engineering.
+  attack: The title says GTM Engineer and the role builds AI tools and workflows; it may grow into automation of outbound or lead flow.
+  result: Partly survives. The listed duties and stack (SQL, Salesforce, NetSuite, Linear) are planning and finance operations; nothing in the text mentions lead generation, outbound or enrichment. The title still matches the core titles in the job hunt rules, so the role stays a core title with a different scope.
+- conclusion: Ranked problem one (sales planning at scale) is the largest.
+  attack: Planning at 122 roles may already be handled by the new Revenue Operations Managers and a finance systems hire; the role could be refreshing tools, not fixing a gap.
+  result: Weakened. The posting says the person owns the planning tools "from scoping and building", which suggests no finished tool, but a rebuild is equally possible. Ranking kept because size and impact are large either way.
+- conclusion: Commission schemes are a high stake.
+  attack: Commission design is usually owned by finance and sales leadership; a builder only implements.
+  result: Survives with limit. The posting says the role runs and analyses commissions and improves the scheme with Revenue Operations and Finance.
+- conclusion: On site Auckland.
+  attack: The word "flex" and many Remote field roles might mean remote is possible.
+  result: Fails to change it. The board says OnSite and the posting says office first. Remote is not offered; this does not reject the role (location never rejects), but is a plain fact.
+- conclusion: India eligibility.
+  attack: The careers page mentions visa sponsorship.
+  result: Eligibility stays unknown. The mention is general, not role specific; nothing says whether an applicant from India is considered.
+- conclusion: Mid-range pay unknown.
+  attack: Other Halter roles show pay (130 to 150 thousand dollars for the United States talent role, 210 thousand for a marketing head); this role may be similar.
+  result: Not usable. Pay is hidden for this role and New Zealand pay is probably in New Zealand dollars; no estimate made.
+limits: No independent reviewer; no farmer, seller or employee evidence read.

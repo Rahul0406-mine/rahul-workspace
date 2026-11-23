@@ -1,0 +1,62 @@
+Source: https://api.ashbyhq.com/posting-api/job-board/claylabs?includeCompensation=true, fetched 2026-11-14, 60 roles.
+title|department|team|location|workplace|published|pay
+Growth Strategist, Enterprise (Deployment Strategist) - SF|CX|Growth Strategy, Enterprise|San Francisco|Hybrid|2026-04-15|$150K – $190K • Offers Equity
+Product Design|Product & Design|Design|New York|Hybrid|2024-08-28|$160K – $250K • Offers Equity
+Engineering Manager|Engineering|Engineering|New York|Hybrid|2025-06-18|$240K – $300K • Offers Equity
+Growth Strategist, Enterprise (Customer Success) - London|CX|Growth Strategy, Enterprise|London|Hybrid|2025-07-16|None
+Software Engineer, Developer Experience (AI)|Engineering|Engineering|New York|Hybrid|2026-03-16|$170K – $300K • Offers Equity
+Sales Manager (GTME)|GTM - Sales|GTM - Sales|San Francisco|OnSite|2026-06-01|$290K – $375K • Offers Equity • Offers Commission
+Software Engineer, GTM Ops|Revenue Platform|GTM Operations|New York|Hybrid|2026-09-24|$160K – $230K • Offers Equity
+Product Support Specialist|CX|Product Support|New York|Hybrid|2026-11-13|$80K – $100K • Offers Equity
+Product Support Manager|CX|CX|San Francisco|Hybrid|2026-07-20|$140K – $170K • Offers Equity
+Head of GTM Strategy & Ops|Revenue Platform|GTM Operations|New York|Hybrid|2026-04-10|$230K – $330K • Offers Equity
+Account Executive (GTME - Enterprise)|GTM - Sales|GTM - Sales|London|Hybrid|2026-09-01|None
+Strategic Sales Manager (GTME)|GTM - Sales|GTM - Sales|London|OnSite|2026-07-02|None
+Legal Operations & Innovation|G&A|Legal|New York|Hybrid|2026-04-07|$150K – $225K • Offers Equity
+Product Support Specialist|CX|Product Support|San Francisco|Hybrid|2026-11-13|$80K – $100K • Offers Equity
+Partner Manager|GTM - Sales|GTM Partnerships|London|Hybrid|2026-04-24|None
+Security Engineer|Engineering|Engineering|New York|Hybrid|2026-04-16|$225K – $300K • Offers Equity
+Product Designer, Growth|Product & Design|Product & Design|New York|Hybrid|2026-04-22|$160K – $250K • Offers Equity
+Product Marketing, GTM|Marketing|Marketing|New York|Hybrid|2026-09-15|$200K – $250K • Offers Equity
+GTM Engineer Manager - Seller Efficiency|Revenue Platform|GTM Operations|New York|Hybrid|2026-08-31|$240K – $265K • Offers Equity
+Account Executive (GTME - New Business)|GTM - Sales|GTM - Sales|San Francisco|OnSite|2026-08-12|$170K – $280K • Offers Equity • Offers Commission
+Procurement|G&A|Accounting|New York|OnSite|2026-06-03|$200K – $250K • Offers Equity
+GTM Engineer - Systems and Infrastructure|Revenue Platform|GTM Operations|New York|Hybrid|2026-06-09|$140K – $200K • Offers Equity
+ClayDR - EMEA|GTM - Sales|ClayDR|London|OnSite|2026-11-10|None
+DACH Partner Manager (German Speaking)|GTM - Sales|GTM Partnerships|London|Remote|2026-07-31|None
+ClayDR Manager (EMEA SDR Manager)|GTM - Sales|ClayDR|London|Hybrid|2026-06-30|None
+Marketing Analyst|Revenue Platform|GTM Operations|New York|Hybrid|2026-07-29|$145K – $200K • Offers Equity
+Financial Operations|G&A|Finance|San Francisco|Hybrid|2026-10-20|$150K – $200K • Offers Equity
+Growth Strategist, Strategic (Deployment Strategist) - SF|CX|Growth Strategy, Strategic|San Francisco|Hybrid|2026-08-10|$190K – $210K • Offers Equity
+Software Engineer, Applied AI|Engineering|Engineering|New York|Hybrid|2026-08-14|$170K – $300K • Offers Equity
+Data Scientist|Engineering|Data|San Francisco|Hybrid|2026-08-14|$170K – $300K • Offers Equity
+Software Engineer, Full Stack (Frontend Leaning)|Engineering|Engineering|New York|Hybrid|2026-08-14|$170K – $300K • Offers Equity
+Software Engineer, Data Products & Platform|Engineering|Engineering|New York|Hybrid|2026-08-14|$170K – $300K • Offers Equity
+Software Engineer, Backend (Infrastructure & Platform)|Engineering|Engineering|New York|Hybrid|2026-08-14|$170K – $300K • Offers Equity
+Software Engineer (Prior Staff / Principal Experience)|Engineering|Engineering|New York|Hybrid|2026-08-18|$240K – $300K • Offers Equity
+Data Science & Analytics Manager|Engineering|Data|New York|Hybrid|2026-08-20|$240K – $300K • Offers Equity
+CX Enablement (Growth Strategy)|Revenue Platform|GTM Operations|New York|Hybrid|2026-11-10|$145K – $185K • Offers Equity
+Account Executive (GTME - Top Accounts/Strategic)|GTM - Sales|GTM - Sales|San Francisco|OnSite|2026-08-31|$300K – $350K • Offers Equity • Offers Commission
+Account Executive (GTME - SMB)|GTM - Sales|GTM - Sales|London|Hybrid|2026-10-16|None
+ClayDR (Sales Development Representative) - NYC|GTM - Sales|ClayDR|New York|Hybrid|2026-11-10|$90K – $110K • Offers Equity
+ClayDR (Sales Development Representative) - SF|GTM - Sales|ClayDR|San Francisco|Hybrid|2026-09-23|$90K – $110K • Offers Equity
+VC Partnerships|GTM - Sales|GTM Partnerships|New York|Hybrid|2026-09-09|$160K – $200K • Offers Equity
+Account Executive (GTME - New Business)|GTM - Sales|Sales-Led|New York|Hybrid|2026-09-14|$170K – $280K • Offers Equity • Offers Commission
+Partner & Marketplace Operations Lead|G&A|Data Partnerships|New York|Hybrid|2026-09-17|$180K – $220K • Offers Equity
+Growth Strategist, Strategic (Deployment Strategist) - NY|CX|Growth Strategy, Strategic|New York|Hybrid|2026-11-04|$190K – $210K • Offers Equity
+Head of Field Marketing|Marketing|Marketing|New York|Hybrid|2026-10-12|$215K – $270K • Offers Equity
+GRC Program Manager|Product & Design|Product|New York|Hybrid|2026-10-21|$150K – $200K • Offers Equity
+EMEA Counsel|G&A|Legal|London|Hybrid|2026-10-06|None
+GTM Engineer - Marketing|Revenue Platform|GTM Operations|New York|Hybrid|2026-10-12|$150K – $220K • Offers Equity
+Solutions Engineer|Revenue Platform|GTM Operations|London|Hybrid|2026-10-13|None
+Growth Strategist, Enterprise (Deployment Strategist) - NY|CX|Growth Strategy, Enterprise|New York|Hybrid|2026-10-13|$150K – $190K • Offers Equity
+Growth, Field (AMER West)|Marketing|Marketing|San Francisco|Hybrid|2026-10-19|$170K – $200K • Offers Equity
+Privacy Program Manager|G&A|Legal|San Francisco|Hybrid|2026-10-26|$180K – $230K • Offers Equity
+IT Support Engineer|People|IT|San Francisco|OnSite|2026-11-02|$130K – $160K • Offers Equity
+IT Support Engineer|People|IT|London|OnSite|2026-11-02|None
+GTM Engineer - CX|Revenue Platform|GTM Operations|New York|Hybrid|2026-11-03|$140K – $200K • Offers Equity
+GTM Recruiter|People|Recruiting|San Francisco|Hybrid|2026-11-04|$160K – $200K • Offers Equity
+Manager, Strategic Growth (Customer Success)|CX|Growth Strategy, Strategic|San Francisco|Hybrid|2026-11-05|$220K – $250K • Offers Equity
+Ops Recruiter|People|Recruiting|New York|Hybrid|2026-11-06|$160K – $200K • Offers Equity
+GTM Strategy & Ops EMEA (London)|Revenue Platform|GTM Operations|London|Hybrid|2026-11-12|None
+Machine Learning Engineer|Engineering|Learning|San Francisco|Hybrid|2026-11-14|$170K – $300K • Offers Equity

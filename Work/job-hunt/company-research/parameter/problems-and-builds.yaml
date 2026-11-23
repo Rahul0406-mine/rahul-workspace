@@ -1,0 +1,165 @@
+checked: '2026-11-14'
+ranking_rule: Rank is size plus impact, each 1 to 5 (decision 237). Difficulty and Rahul's experience never lower a rank. Evidence label is shown beside each and never moves a rank. These are conditional stakes, not proven failures; missing public information is a research gap. Ids stay fixed if the order changes.
+problems:
+  - id: pp-01
+    title: The company may be outspent in a category where rivals have raised tens to hundreds of millions of dollars
+    size: 5
+    size_reason: Touches every sale; buyers compare vendors on one job.
+    impact: 5
+    impact_reason: Survival and growth path; funding and brand weight decide which vendor reaches the shortlist.
+    rank_total: 10
+    evidence: claimed (rival figures from secondary press), Parameter funding unknown
+    claims: pm-c06, pm-c21
+    who_hurt: Founders and sales
+    sequence_stage: Arrival and shortlisting
+    overlooked_because: Not necessarily overlooked; the company is probably aware. Posting asks for a sales and marketing hire who builds pipeline cheaply.
+    rival_explanations: Buyers may value breadth (cloud, code, dependencies) that larger rivals lack; the category is large and growing so several vendors can win.
+    disproving_evidence: Named customers and revenue growth data; funding disclosure.
+  - id: pp-02
+    title: Most customers may arrive through founder led findings in prospect environments, which could limit how fast pipeline grows and may carry authorisation and trust risk
+    size: 4
+    size_reason: Main channel by the employer's own statement; several stages (outbound, first meeting, trust).
+    impact: 5
+    impact_reason: If the channel is slow or contested, growth path changes; if prospects take unsolicited testing badly the brand suffers.
+    rank_total: 9
+    evidence: claimed (posting statements), consequences inferred
+    claims: pm-c16, pm-c03
+    who_hurt: Sales development, founders, prospects
+    sequence_stage: Trigger and first conversation
+    overlooked_because: A real finding is a strong opener, so the channel works well while small.
+    rival_explanations: Findings may come from public information or disclosed programs with permission; the posting does not say how permission is handled.
+    disproving_evidence: A published disclosure and permission policy; reply and meeting rates by source.
+  - id: pp-03
+    title: Trust evidence may be too thin for security buyers, who check claims, because numbers conflict and customers are unnamed
+    size: 5
+    size_reason: Every buyer evaluation reads the site; the product is judged on proof.
+    impact: 4
+    impact_reason: Moves signup to paid and shortlist rates, a headline metric.
+    rank_total: 9
+    evidence: observed (conflict and absences), buyer reaction unknown
+    claims: pm-c08, pm-c09, pm-c10, pm-c11, pm-c12, pm-c13
+    who_hurt: Security leads, procurement, the sales team
+    sequence_stage: Evaluation
+    overlooked_because: Early stage; naming customers needs their consent.
+    rival_explanations: Confidentiality norms in security; a clear sample report may answer buyers.
+    disproving_evidence: Sample report with method; named references on calls.
+  - id: pp-04
+    title: Channel to pipeline attribution may be unmeasured across outbound, events, paid advertising, content and findings
+    size: 4
+    size_reason: Spans all channels the role must run.
+    impact: 4
+    impact_reason: Decides where a small budget goes; posting asks for weekly reporting on what becomes pipeline.
+    rank_total: 8
+    evidence: inferred from the posting (asks to track and report), no public measurement data
+    claims: pm-c02, pm-c03
+    who_hurt: Founders, the GTM hire
+    sequence_stage: All stages
+    rival_explanations: A founder may already track it in a sheet; the posting says to track and report, which implies a start, not an absence.
+    disproving_evidence: A current tracking sheet shown by the founders.
+  - id: pp-05
+    title: Six product modules and a rename inside a team of about 14 may dilute the message about what the company is the best at
+    size: 4
+    size_reason: Affects every page and conversation.
+    impact: 4
+    impact_reason: Message clarity drives reply rates and shortlist position.
+    rank_total: 8
+    evidence: observed (modules, rename), effect inferred
+    claims: pm-c07
+    who_hurt: Buyers, sales
+    sequence_stage: Arrival
+    rival_explanations: Platform breadth is exactly what the company says it wins on (versus XBOW).
+    disproving_evidence: Win reasons from sales calls.
+  - id: pp-06
+    title: SOC 2 Type I only may slow enterprise reviews
+    size: 3
+    size_reason: One segment, larger buyers.
+    impact: 4
+    impact_reason: Can block a deal at approval.
+    rank_total: 7
+    evidence: observed (listing), effect unknown
+    claims: pm-c17
+    rival_explanations: Type II needs time; most early buyers may be smaller.
+    disproving_evidence: Customer size mix.
+  - id: pp-07
+    title: Hidden pricing may lose small buyers who compare rivals on price
+    size: 4
+    size_reason: Every shortlisting buyer.
+    impact: 3
+    impact_reason: Clear but measurable in one metric.
+    rank_total: 7
+    evidence: observed (no prices), effect unknown
+    claims: pm-c14, pm-c20
+    rival_explanations: The category hides prices too.
+    disproving_evidence: Quote requests lost for price.
+  - id: pp-08
+    title: A burst of general guides may add search traffic without reaching the technical buyers the research posts reach
+    size: 3
+    size_reason: One channel.
+    impact: 3
+    impact_reason: Traffic effect measurable in one metric; trust effect uncertain.
+    rank_total: 6
+    evidence: observed (cadence, titles), effect unknown
+    claims: pm-c18
+    rival_explanations: Guides may feed a real search funnel for buyers who are new to the topic.
+    disproving_evidence: Traffic and signup source data.
+  - id: pp-09
+    title: A generic company name and a recent rename may make branded search and recall hard
+    size: 3
+    size_reason: Affects discovery.
+    impact: 3
+    impact_reason: One metric, branded search share.
+    rank_total: 6
+    evidence: inferred; many companies share the name (identity check in company.yaml)
+    claims: pm-c07
+    rival_explanations: Buyers arrive by direct outreach, so search matters little.
+    disproving_evidence: Branded search query data.
+  - id: pp-10
+    title: Ownership of content, landing pages and outbound may overlap among three open roles
+    size: 3
+    size_reason: One team.
+    impact: 3
+    impact_reason: Wasted effort and mixed message.
+    rank_total: 6
+    evidence: observed (roles), overlap inferred
+    claims: pm-c04, pm-c25
+    rival_explanations: Roles may be sequenced or cover different stages.
+    disproving_evidence: Founder explanation in the first call.
+builds:
+  selection_note: Proposals go to pp-02 with pp-04 (one shared mechanism, finding to booked meeting with measurement) and pp-03. The first ranked problem, pp-01, is market structure and no build changes it; stated as a departure from rank order. All three build levels below are limited by no real company data; nothing is built or sent.
+  proposals:
+    - id: pb-01
+      for_problems: pp-02, pp-04
+      what_it_is: A finding to meeting ledger. Each research finding that becomes a prospect conversation is logged with who was told, permission state, reply, meeting and stage, and joined to outbound, events, paid and content touches, so weekly reports show which source makes pipeline.
+      current_workflow: unknown (posting names Clay, Apollo, HubSpot, Attio)
+      inputs_and_access: Real data needs read access to the customer relationship tool and the outbound tool; public proxy is the company's public posts and Labs entries; synthetic events can test the rules only.
+      what_is_hard: Attribution when one account has many touches and the finding is the real cause; identity matching across tools; not counting a reply as proof of cause.
+      outputs: Weekly view by source; a gate that blocks outreach on a finding with no permission or disclosure record.
+      why_over_doing_nothing: Posting asks for weekly reporting; a founder sheet may already do this.
+      decision_rule: Credit by first touch and by finding; thresholds set from data after the first fifty accounts.
+      failure_modes: Wrong credit; stale records; Rahul cannot validate rules without real data.
+      success_measure: Meetings per source; baseline unknown.
+      stop_condition: Founders show an existing tracker that already does this.
+      learning_needed: Customer relationship tool schema, outbound tool exports, attribution methods.
+      tests:
+        commercial: Does source level data change where effort goes. Needs real data. A pass does not prove lift.
+        policy: Does multi source credit beat last touch on a replay of real events. Fail if no difference.
+        technical: Does the software follow the rule and recover from bad records. Synthetic events suffice.
+    - id: pb-02
+      for_problems: pp-03
+      what_it_is: A claims and proof page checker. Lists every public number and claim on the site and blog, ties each to its source or marks it unsourced, flags conflicts, and produces a plain proof page for buyers.
+      current_workflow: unknown
+      inputs_and_access: Public pages (proxy level); sample report; the company's own evidence for real use.
+      what_is_hard: Verifying a claim whose source is internal; keeping the page true after each release.
+      outputs: A list of unsourced and conflicting claims and a draft proof page for the founders.
+      why_over_doing_nothing: Security buyers check claims; the 30 billion versus 3 billion figures conflict now.
+      decision_rule: A claim shows only if it has a source and a date.
+      failure_modes: Marking true claims as unsourced because the evidence is private.
+      success_measure: Count of conflicts fixed; effect on evaluation to shortlist is unknown.
+      stop_condition: Founders publish a method and customer references.
+      learning_needed: How buyers audit vendor claims; how to write method notes.
+      tests:
+        commercial: Does a proof page raise shortlist rate. Needs real data.
+        policy: Does the claims rule beat a manual review for catching conflicts.
+        technical: Does it find the known conflict between pm-c08 and pm-c09.
+data_access_levels_note: Level one (real company data) is requested, not held. Level two is the public site, blog and rival pages. Level three is synthetic events, labelled synthetic.
+recording: Assistant work only. Nothing here is Rahul's until he has run and changed it.

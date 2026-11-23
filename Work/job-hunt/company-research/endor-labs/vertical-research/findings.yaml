@@ -1,0 +1,10 @@
+checked: '2026-11-19'
+findings:
+- {id: el-f01, finding: 'The role is open now and the apply page works. It asks resume, LinkedIn, website and a required Country field; there is no cover letter or proof of work field.', label: observed}
+- {id: el-f02, finding: 'The title says GTM Engineer but the work is an internal AI adoption role for the chief executive and executive staff: discovery, agent builds, change management and training.', label: observed and inferred}
+- {id: el-f03, finding: 'The role sits in Revenue Operations (Greenhouse department; the vice president of revenue operations is Casey Moore per the leadership page, but the posting names no manager). The company is hiring about 12 sales roles at once, so internal systems must scale with a fast growing sales team.', label: inferred}
+- {id: el-f04, finding: 'The category is crowded and moving. The company secures AI coding agents while Anthropic and OpenAI could build such controls (a 2026-11-12 blog announces an OpenAI collaboration). Rivals include Snyk, Semgrep, Socket, Aikido, Checkmarx.', label: inferred}
+- {id: el-f05, finding: 'The free developer tier of AURI needs no account. That is a growth lever and also a blind spot: usage that sales cannot see.', label: observed (no account) and inferred (blind spot)}
+- {id: el-f06, finding: 'The content engine is heavy: 8 blog posts in 16 days, plus ebooks, customer stories, vulnerability research and analyst recognition posts. Attribution of content to pipeline is not visible from outside.', label: observed}
+- {id: el-f07, finding: 'The 5 plus years requirement and enterprise sales cycle knowledge are real gaps for Rahul. The tools named (Claude, agents, retrieval, CRM and Slack integration) match his workspace work closely.', label: observed and inferred}
+- {id: el-f08, finding: 'India eligibility is unknown. Endor Labs employs in Bengaluru, but this role says Remote US and no work authorisation text was read.', label: unknown}

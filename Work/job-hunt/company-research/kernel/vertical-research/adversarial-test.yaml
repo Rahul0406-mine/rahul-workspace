@@ -1,0 +1,35 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is live
+  attack: The board might be cached or the role closed in the application form
+  result: Board queried live on 2026-11-14, isListed true, published 2026-10-28. The application page was not opened (script rendered), so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: The role is onsite, not hybrid
+  attack: Board label may be a default and practice may be flexible
+  result: Workplace type OnSite, text says four to five days in the office and calls a mostly remote setup a definite no. Two work from anywhere weeks a year exist. No source shows flexibility.
+  status: holds
+- conclusion: The employer is kernel.ai, not the browser infrastructure company
+  attack: The brief may know something the posting hides, such as a pivot or a merger
+  result: The Ashby board named kernel, the posting text describes a business registry and customer relationship manager work, the careers page is at kernel.ai, the office is London. The browser company is in San Francisco and has its own blog. No source links the two.
+  status: holds
+- conclusion: Funding is 14 million dollars
+  attack: The posting says 20 million, which is later and larger
+  result: The site, a news excerpt and a directory headline agree on 14 million. The posting could reflect a round after the site page. Nothing found. Cannot decide; leave as conflict.
+  status: unresolved
+- conclusion: Revenue operations is built from near zero
+  attack: A Revenue Operations Lead posting may replace a person, and the GTM Engineer may report into an existing function
+  result: The GTM Engineer reports to Finance and Operations; business operations associate exists. The company is about 44 people (excerpt), so a deep operations team is unlikely, but this is inferred.
+  status: holds, inferred
+- conclusion: The role is a poor fit for Rahul because of the experience bar
+  attack: The posting also says you do not need to be a software engineer and values builders; a strong build sample may offset years
+  result: The text asks 3 to 5 years and deep Salesforce twice. Experience matters, but the in person case interview suggests a practical test. Fit is not proven either way. Recorded as the largest gap, not a rejection.
+  status: holds, fit not decided
+- conclusion: Careers page visa sponsorship means Rahul could apply from India
+  attack: The role text says not offered
+  result: Conflict between a fetch summary and the posting. The posting is the more specific source. Eligibility stays unknown.
+  status: unresolved
+- conclusion: The 90 percent accuracy claim is overstated
+  attack: Customers such as Gong and Zip use it and name results
+  result: Customer pages are the company's own; no method published. Claim neither confirmed nor refuted.
+  status: unresolved

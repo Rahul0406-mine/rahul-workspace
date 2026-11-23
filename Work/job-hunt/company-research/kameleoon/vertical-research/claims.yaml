@@ -1,0 +1,13 @@
+checked: '2026-11-14'
+claims:
+- {id: kc-01, statement: 'Posting appears open: apply button and form present, no closing notice', source: ks-01, type: observed, state: read}
+- {id: kc-02, statement: 'Role reports to Head of Marketing North America; fully remote Canada; 75,000 to 90,000 Canadian dollars including a key performance indicator bonus; sponsorship not stated', source: ks-01 ks-02, type: observed, state: read}
+- {id: kc-03, statement: 'Duties center on Apollo lists, HubSpot workflows and scoring, database cleaning, account based marketing, Claude agents, pipeline reporting', source: ks-02, type: observed, state: read}
+- {id: kc-04, statement: 'Asks two to three years in growth, demand generation or revenue operations and advanced HubSpot', source: ks-02, type: observed, state: read}
+- {id: kc-05, statement: 'Product is prompt-based experimentation plus experimentation, feature management, personalization, recommendations', source: ks-03, type: observed, state: read}
+- {id: kc-06, statement: 'Over 1,000 brands, ISO 27001, SOC2, rating figures', source: ks-03, type: claimed, state: read, note: no independent check}
+- {id: kc-07, statement: 'Blog is search oriented A/B testing education, with some AI and product posts, about two to three posts a week', source: ks-04, type: observed, state: read}
+- {id: kc-08, statement: 'Funding last confirmed by company in 2019 at five million euros; later rounds not confirmed', source: ks-05 ks-06, type: claimed, state: read for 2019, not opened for the rest}
+- {id: kc-09, statement: 'Headcount between 205 and 250 across sources', source: ks-02 ks-06, type: claimed, state: not opened}
+- {id: kc-10, statement: 'Other Toronto roles exist (customer success, technical account manager, marketing), so there is a Canadian base', source: ks-08, type: inferred, state: titles only}
+- {id: kc-11, statement: 'No source says non-Canadian residents are considered', source: ks-01, type: observed absence}

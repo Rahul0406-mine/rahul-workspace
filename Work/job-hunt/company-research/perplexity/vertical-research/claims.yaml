@@ -1,0 +1,58 @@
+checked: '2026-11-19'
+claims:
+- id: pp-c01
+  claim: The Growth GTM Engineer role is open now
+  evidence: observed, board isListed true, published 2026-11-13
+  source: s-01
+- id: pp-c02
+  claim: Board workplace type is Hybrid in San Francisco with Austin and New York City as secondary, and the remote flag is true
+  evidence: observed (fields conflict; meaning unclear)
+  source: s-01
+- id: pp-c03
+  claim: Pay 175K to 235K dollars plus equity
+  evidence: observed
+  source: s-01
+- id: pp-c04
+  claim: The role requires 4+ years including 2+ years building enrichment, routing or integration systems
+  evidence: observed
+  source: posting description
+- id: pp-c05
+  claim: The company launched the Computer agent product in 2026 and opened it to enterprise in March 2026 with connectors for Snowflake, Salesforce, HubSpot, Datadog and SharePoint
+  evidence: claimed, press (fetch summary of article dated 2026-03-10) and posting text
+  source: s-06
+- id: pp-c06
+  claim: Enterprise go-to-market team was six people in March 2026; the November board shows many open enterprise sales and operations roles
+  evidence: claimed (March), observed (November)
+  source: s-06, s-01
+- id: pp-c07
+  claim: Last confirmed round 200 million dollars at 20 billion valuation, September 2025
+  evidence: claimed, third party, no primary source
+  source: s-04, s-05
+- id: pp-c08
+  claim: A round above 30 billion with Nvidia was in talks in August 2026
+  evidence: claimed, reported, unconfirmed
+  source: s-04
+- id: pp-c09
+  claim: Annualised revenue above 750 million dollars (August 2026), about 1 billion estimated for November 2026
+  evidence: claimed, press and estimate; dates unclear; not company audited
+  source: s-04, s-05
+- id: pp-c10
+  claim: Company blog publishes product launches almost daily (ten posts in three days, 2026-11-16 to 2026-11-18), mostly developer and Computer features
+  evidence: observed
+  source: s-03
+- id: pp-c11
+  claim: Enterprise tier priced about 40 dollars per seat per month; Pro 17 a month billed yearly; Max 167 a month billed yearly
+  evidence: Pro and Max observed on pricing page; enterprise seat price claimed by third party
+  source: s-07, s-05
+- id: pp-c12
+  claim: Amazon sued over the Comet shopping agent (November 2025); publisher suits (Reddit, Tribune) continue
+  evidence: claimed, aggregators; appeal status unclear
+  source: s-08
+- id: pp-c13
+  claim: Enterprise security claims include SOC 2 Type II, single sign-on, audit logs, zero data retention option, isolated sessions
+  evidence: claimed, press article quoting the company
+  source: s-06
+- id: pp-c14
+  claim: India eligibility for the role
+  evidence: unknown, no source
+  source: none

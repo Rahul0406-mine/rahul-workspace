@@ -1,0 +1,62 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company (decision 237). Difficulty and Rahul's experience
+  never lower a rank or build. All are conditional risks, hypothetical, not proven failures. Builds are labelled
+  hypothetical demonstrations on public or synthetic data; they claim no access to Fin systems.
+problems:
+- rank: 1
+  problem: Fin and Salesforce Agentforce sell overlapping agent products to overlapping customers after the
+    merger, so sellers and customer success staff may lack clear account ownership, routing and next best action.
+  size: 5
+  impact: 5
+  label: inferred
+  build: A hypothetical account routing and overlap signal model on synthetic accounts, showing which account
+    should be sold Fin or Agentforce by size, helpdesk and existing Salesforce use.
+  proposal_status: conditional proposal
+- rank: 2
+  problem: Outcome pricing makes bills unpredictable and the resolution definition is vendor set, which competitors
+    use in sales cycles and which may drive churn or discount pressure.
+  size: 4
+  impact: 5
+  label: claimed by competitors
+  build: A hypothetical bill forecast and resolution definition explainer for sellers, on public pricing, with
+    objection notes sourced from the pricing page and public comparison pages.
+  proposal_status: conditional proposal
+- rank: 3
+  problem: Sales and success staff do not yet get product usage, call content and Fin performance in one view
+    (the posting says the team joins this data).
+  size: 4
+  impact: 5
+  label: claimed by posting
+  build: A hypothetical account health brief generator over synthetic usage, call and CRM data, with an evaluation
+    set and rep edit tracking.
+  proposal_status: conditional proposal
+- rank: 4
+  problem: Agents for reps risk low trust; reps edit or ignore output.
+  size: 4
+  impact: 4
+  label: inferred from posting
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A hypothetical evaluation harness with replay of past traffic and rep edit capture on synthetic
+      notes.
+- rank: 5
+  problem: Headline claims (76 percent, G2 lead, 12,000 versus 30,000 customers) are vendor defined and inconsistent;
+    buyers and competitors challenge them.
+  size: 3
+  impact: 4
+  label: observed conflict
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A claims ledger of Fin and rival public numbers with definitions, kept current for sellers.
+- rank: 6
+  problem: Seat price and brand confusion between the agent, the Intercom helpdesk and the Salesforce relationship.
+  size: 3
+  impact: 3
+  label: observed, inferred
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A one page buyer decision map from public pages.
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

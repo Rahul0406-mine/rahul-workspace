@@ -1,0 +1,49 @@
+checked: '2026-11-15T15:50:04'
+problems:
+- id: problem-1
+  rank: 1
+  problem: Outbound event or exclusion errors may damage acquisition reliability
+  size: 5
+  impact: 5
+  score: 10
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The role explicitly covers suppression, reconciliation and infrastructure. If defects exist, the
+    core employer acquisition path is affected and correction protects both pipeline and reputation.
+  competing_explanation: These duties may maintain an already reliable system.
+  disproving_test: Replay duplicate, unsubscribe and excluded-contact events across campaign and customer relationship
+    records.
+  baseline: unknown
+  source: https://www.linkedin.com/jobs/view/4485061487
+- id: problem-2
+  rank: 2
+  problem: Accepted-opportunity definitions may distort channel decisions
+  size: 4
+  impact: 4
+  score: 8
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The posting asks for agreed definitions and sales feedback. Misaligned cohorts could affect several
+    commercial stages and investment decisions.
+  competing_explanation: Sales and marketing may already share reliable definitions.
+  disproving_test: Sample accepted and rejected handoffs against documented criteria and timestamps.
+  baseline: unknown
+  source: https://www.linkedin.com/jobs/view/4485061487
+- id: problem-3
+  rank: 3
+  problem: Different published hiring fees may confuse employer expectations
+  size: 3
+  impact: 3
+  score: 6
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: Separate pages show different fee figures. The exposure is a buyer segment rather than proven company-wide
+    loss.
+  competing_explanation: They may describe different products or older campaigns.
+  disproving_test: Map each page to contract and offer version before calling this a pricing error.
+  baseline: unknown
+  source: https://www.linkedin.com/jobs/view/4485061487
+selection: A campaign-to-sales reliability ledger with idempotent event ingestion, contact exclusions, explicit
+  cohort definitions, named handoff owners and sales acceptance reasons. Build replayable tests for duplicate deliveries,
+  missing events, delayed unsubscribes and re-uploaded exclusions. Measure reconciled coverage and accepted-opportunity
+  quality before proposing sending increases.
+permission: Conditional proposals only; no implementation authorized.
+fit: Rahul has no employment or internship record and basic assisted coding. Assistant-generated demonstration is
+  not evidence of his own commercial results.

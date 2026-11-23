@@ -1,0 +1,15 @@
+checked: "2026-11-19"
+note: "First pass. Names marked seen were surfaced by searches this session (search excerpts only). Names marked general knowledge were not verified this session. Direction of the list is who a client or a candidate would compare GTM Base with."
+as_employer_competitors_for_gtm_engineer_talent:
+  - {name: "The GTM Engineering Company", kind: "Clay partner agency", evidence: "seen, Clay directory listing excerpt", note: "same service shape"}
+  - {name: "TripleDart", kind: "RevOps and growth agency", evidence: "seen, blog on AI-native RevOps audit from 15 days to three (excerpt)", note: "larger, content led"}
+  - {name: "GTM Ops Agency", kind: "HubSpot marketplace partner", evidence: "seen, excerpt", note: "HubSpot focus"}
+  - {name: "Cleverly", kind: "outbound and GTM engineering content publisher", evidence: "seen, blog excerpt", note: "unclear whether service competitor"}
+  - {name: "Other Clay Solutions Partners", kind: "agencies in the Clay directory", evidence: "inferred from directory existing; list not read", note: "many; names not captured"}
+substitutes:
+  - {name: "In-house GTM engineer or revenue operations hire", evidence: "inferred"}
+  - {name: "Clay itself with self-serve templates", evidence: "inferred from Clay directory being the sales channel"}
+  - {name: "Software replacing agency work: Landbase, Copy.ai agents", evidence: "seen, blog excerpts that market GTM engineering and RevOps content", note: "software vendors pitching the same outcome"}
+  - {name: "General RevOps consultancies and HubSpot or Salesforce partners", evidence: "general knowledge"}
+position: "GTM Base is a very small agency with named mid-market clients, pricing at the low end of agency retainers, and a Clay-centric stack. Differentiator claimed: a limited number of clients and deep embedding."
+limit: "No pricing, team size or client lists for competitors were read."

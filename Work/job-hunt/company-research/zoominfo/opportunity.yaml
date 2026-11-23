@@ -1,0 +1,53 @@
+company: ZoomInfo
+checked: '2026-11-14'
+review_status: first pass, no independent review
+role:
+  title: GTM Engineer (Professional Services); the body text says GTM Engineer III
+  department: Professional Services (ZI Labs), Customer job family, team label 881 Client Services - ZIM CX team
+  reports_to: not stated in the posting
+  posting_id: greenhouse 8893345002, requisition JR108245
+  apply_url: https://www.zoominfo.com/careers?gh_jid=8893345002
+  title_class: core title (GTM Engineer); not founding, not intern
+  other_posting: Senior GTM Engineer (Professional Services), greenhouse 8903581002, 108,500 to 170,500 dollars, body text is a Senior GTM Consultant role asking 5 to 7+ years
+status_now:
+  open: true
+  evidence: Greenhouse board interface listed the posting on 2026-11-14, updated that day, first published 2026-11-02, no deadline
+  label: observed
+  limit: page presence is not verified hiring intent; the form was read through the interface, no application was started
+  apply_page: loads on zoominfo.com/careers with the Apply button (observed in the page data)
+workplace:
+  verdict: hybrid, three days a week in office at Waltham, Vancouver Washington or Bethesda; not remote
+  evidence: '#LI-Hybrid tag in the text and a required form question: "This role is designated as hybrid. Our policy requires 3 days of in-office attendance"'
+  label: observed
+  correction_to_record: the record said "hybrid only" from a text tag; the form wording is stronger and confirms it
+pay:
+  base: 85,750 to 134,750 United States dollars
+  record_value: 86K to 135K (rounded, correct)
+  other_compensation: bonus, commission, equity and benefits may apply, not quantified
+  inside_accepted_band: yes
+  label: observed
+requirements_quoted:
+- '2-4 years of experience in solutions engineering, implementation, technical consulting, data analytics, or a related technical delivery role'
+- "Bachelor's Degree in Business, Economics, Marketing, Computer Science, or related field"
+- 'Experience configuring or implementing Salesforce, HubSpot, Microsoft Dynamics, or marketing automation platforms'
+- 'Working knowledge of SQL for data analysis, data hygiene, and data quality assessment'
+tools_named: Salesforce, HubSpot, Microsoft Dynamics, SQL, Snowflake, Databricks, Asana, Model Context Protocol, command line tools, webhooks
+years_asked: 2 to 4 (the record keeps only the lower bound, 2)
+proof_of_work_asked: none stated
+eligibility:
+  india_remote_eligibility: unknown; no source says India candidates are accepted. The form asks about lawful work authorization in the United States, visa sponsorship, and commutable distance to a Waltham, Vancouver or Bethesda office. These signal a United States based hire, not an explicit rejection.
+  label: observed form questions, unknown outcome
+  decision_rule: location never rejects a role (decision 207); eligibility stays unknown until the company answers
+candidate_fit_map:
+  requirement_to_evidence_gap_or_unknown:
+  - requirement: 2 to 4 years in a technical delivery role
+    status: gap (Rahul has no employment or internship experience, per the confirmed answers)
+  - requirement: bachelor's degree
+    status: unknown (degree and year not recorded in the workspace)
+  - requirement: Salesforce or HubSpot implementation
+    status: gap or unknown, no confirmed hands-on evidence
+  - requirement: SQL working knowledge
+    status: unknown
+  - requirement: exposure to Model Context Protocol, command line tools, webhooks
+    status: partial, Rahul works daily with Claude tooling; not shown as proof
+  note: applications are deferred (decision 221); nothing is drafted for outreach

@@ -1,0 +1,19 @@
+checked: '2026-11-19'
+note: Listed from general market knowledge plus the one article naming Apollo. No rival page was read in this run, so offers and positions are unverified and labelled inferred. Pricing not given.
+competitors:
+- {name: Apollo.io, front: contact database plus sequences, position: 'named in an A/B test per s-06', label: claimed}
+- {name: ZoomInfo, front: enterprise contact and intent data, position: incumbent data vendor, label: inferred}
+- {name: Clay, front: enrichment and workflow builder for outbound, position: popular with GTM engineers, label: inferred}
+- {name: Clearbit (HubSpot Breeze Intelligence), front: enrichment, label: inferred}
+- {name: Instantly, front: cold email sending, label: inferred}
+- {name: Smartlead, front: cold email sending, label: inferred}
+- {name: Outreach, front: sales engagement, label: inferred}
+- {name: Salesloft, front: sales engagement, label: inferred}
+- {name: 11x, front: AI sales development agents, label: inferred}
+- {name: Artisan, front: AI sales development agent, label: inferred}
+- {name: 6sense, front: intent and account based marketing, label: inferred}
+- {name: Common Room, front: signal based prospecting, label: inferred}
+- {name: Cognism, front: contact data, label: inferred}
+- {name: Lusha, front: contact data, label: inferred}
+- {name: Seamless.AI, front: contact data, label: inferred}
+- {name: Other Bittensor subnets for data and lead tasks, front: decentralised data, label: inferred, note: not researched}

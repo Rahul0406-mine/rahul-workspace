@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+ranking_rule: Size plus impact only (decision 237). Difficulty and Rahul's experience never lower a rank. All are conditional, not proven failures. Public information gaps are research gaps.
+problems:
+- {id: lp-01, rank: 1, problem: 'The AI employee hub category may be hard to differentiate: rivals and Microsoft claim agent features too', size: 5, size_reason: 'core product value and the main growth story', impact: 5, impact_reason: 'changes growth trajectory if buyers see no difference', label: inferred, disproving: 'win and loss data showing LumApps wins on agent features'}
+- {id: lp-03, rank: 2, problem: 'Selling the combined LumApps and Beekeeper offer (desk and frontline) may need joined account, product and sales data that two stacks do not yet share', size: 4, size_reason: 'cross-sell across the base', impact: 5, impact_reason: 'the merger thesis depends on cross-sell', label: inferred, disproving: 'a joined account model already exists'}
+- {id: lp-02, rank: 3, problem: 'Internal go-to-market teams may spend time on manual briefings, prospecting and handoffs that agents on their own platform could remove', size: 4, size_reason: 'several stages and teams across 11 offices', impact: 4, impact_reason: 'measurable efficiency, named as the role goal', label: claimed (posting), inferred}
+- {id: lp-04, rank: 4, problem: 'Dogfooding proof: internal agent results could become customer evidence, but no published internal case exists', size: 3, impact: 4, label: inferred}
+- {id: lp-05, rank: 5, problem: 'Customisation and integration limits reported by customers and rivals may slow deals', size: 3, impact: 3, label: claimed, weak}
+- {id: lp-06, rank: 6, problem: 'Public company facts disagree (headcount 400 to 706, founded 2012 or 2015, Series C versus total)', size: 2, impact: 2, label: observed conflict}
+selected_build:
+  problem: lp-02 selected before lp-03 and lp-01 because the role text names it and the mechanism is concrete; lp-01 and lp-03 need company data. This departs from impact rank and is stated.
+  what: 'A proactive account briefing agent built from public company signals plus a CRM record: before a customer or prospect meeting it assembles recent news, product usage flags and open deal data into one brief, delivered where the seller works. A public proxy version can run on a sample of public company pages.'
+  access: 'level one needs LumApps CRM and usage data (unknown); level two is public pages only; level three is synthetic accounts, labelled synthetic'
+  what_is_hard: 'identity resolution between company records, freshness, and not leaking sensitive data'
+  stop_condition: 'sellers do not open the briefs after four weeks'
+  learning_needed: 'retrieval design, workflow orchestration, single sign-on basics, Salesforce and HubSpot interfaces'

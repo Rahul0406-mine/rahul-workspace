@@ -1,0 +1,55 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://getsriai.com
+  type: company site
+  read: home page, read in full via fetch summary
+- id: s-02
+  url: https://getsriai.com/pricing/
+  type: company site
+  read: full
+- id: s-03
+  url: https://getsriai.com/home/about/
+  type: company site
+  read: full
+- id: s-04
+  url: https://getsriai.com/products/travel-revenue-engine/
+  type: company site
+  read: full
+- id: s-05
+  url: https://getsriai.com/values/
+  type: company site
+  read: full
+- id: s-06
+  url: https://getsriai.com/careers
+  type: company site
+  read: loads home content, no roles
+- id: s-07
+  url: https://in.linkedin.com/jobs/view/gtm-engineer-at-sriai-revenue-engine-4485800208
+  type: job board
+  read: public page, no apply button without sign in
+- id: s-08
+  url: https://www.linkedin.com/company/sri-ai-consulting
+  type: company social
+  read: not reached, HTTP 403
+- id: s-09
+  url: https://respond.io/faqs/ai-lead-qualification-travel-agencies-filter-irrelevant-inquiries
+  type: vendor page via search result
+  read: search excerpt only
+- id: s-10
+  url: https://www.adivaha.com/flights-lead-management-tool.html
+  type: vendor page via search result
+  read: search excerpt only
+- id: s-11
+  url: https://www.travelweekly.com/Travel-News/Travel-Agent-Issues/Lovu-Inc-launches-AI-sales-development-representative
+  type: trade press via search result
+  read: search excerpt only
+- id: s-12
+  url: https://arahi.ai/ai-agent/travel/lead-qualification
+  type: vendor page via search result
+  read: search excerpt only
+- id: s-13
+  url: Work/job-hunt/job-postings/current-postings.jsonl
+  type: workspace posting record
+  read: full description field
+not_reached: 'Founder names, funding, customer list, product demo behaviour, social content, any independent review of SriAI. Web search for the company name returned nothing.'

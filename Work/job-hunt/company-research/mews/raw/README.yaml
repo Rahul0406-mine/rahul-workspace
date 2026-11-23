@@ -1,0 +1,8 @@
+purpose: 'Raw captures for the Mews first pass. Fetched 2026-11-19.'
+files:
+  - file: 'greenhouse-board-slim.json'
+    what: 'All 33 open jobs on the Mews Greenhouse board (token mewssystems), trimmed to id, title, location, departments, first published and updated dates. Source: boards-api.greenhouse.io/v1/boards/mewssystems/jobs?content=true'
+  - file: 'job-4962426101-fields.json'
+    what: 'Structured fields of the Senior GTM Engineer posting, description removed (it is in posting-snapshot.md)'
+not_saved:
+  - 'Full page text of the other sources: read through the fetch tool, summarised in sources.yaml with the date read.'

@@ -1,0 +1,377 @@
+# Flow of getaero-io/gtm-signal-scoring (pinned 9b89a18). Second full read 2026-10-30 in the main session.
+# mark: read = seen in code or docs; inferred = from file names or README only.
+repo: gtm-signal-scoring
+title: gtm-signal-scoring, reply to approved send
+why: "Working production backend pattern for outbound replies: ingest, score, draft, human approval, delayed send, customer-system sync."
+agents_note: "No autonomous agents. Every language model call is one prompt and one answer, wrapped in plain code. The scheduler, the queue and the human in Slack decide what runs next."
+lanes:
+  - {id: in, label: "1 Intake", stage: "Retrieve"}
+  - {id: score, label: "2 Qualify and score", stage: "Analyse"}
+  - {id: draft, label: "3 Draft", stage: "Create"}
+  - {id: approve, label: "4 Human approval", stage: "Gate"}
+  - {id: send, label: "5 Send", stage: "Act"}
+  - {id: sync, label: "6 Customer system sync", stage: "Store and route"}
+stages:
+  - id: ingest
+    lane: in
+    name: Ingest reply
+    trigger: Provider webhook (Lemlist, SmartLead, HeyReach, Instantly)
+    in: Provider payload
+    out: Normalised event row in the Deepline event store
+    tools: [Deepline event store]
+    agent: "Script, no model"
+    mark: read
+    why: Store first, process later, so no reply is lost.
+  - id: poll
+    lane: in
+    name: Poll SmartLead replies
+    trigger: "Trigger.dev task, every 15 min, Mon to Fri 8 to 18"
+    in: Campaign ids from settings, replies per campaign
+    out: Lead upserted, reply drafted, posted to Slack
+    tools: [Trigger.dev, Deepline gateway, Postgres]
+    agent: "Scheduler plus script"
+    mark: read
+    why: SmartLead has no push, so it is polled. Only SmartLead is polled in the code, though the README also names Instantly and HeyReach.
+  - id: process
+    lane: in
+    name: Process events
+    trigger: QStash push from Deepline, or Vercel cron every 5 min
+    in: Up to 5 unprocessed events
+    out: Lead upserted, event marked processed, skipped or error
+    tools: [QStash, Postgres]
+    agent: "Script, no model"
+    mark: read
+    why: Cron is the fallback for a missed push. The processed table makes it safe to run twice.
+  - id: inbound
+    lane: in
+    name: Inbound lead form
+    trigger: POST /api/inbound
+    in: Form (name, email, company, message), checked with Zod
+    out: Lead row with category, then ideal customer profile check and routing run in the same request
+    tools: [Neon enrich, Claude Haiku 4.5, Zod]
+    agent: "Claude Haiku 4.5 classifies QUALIFIED, UNQUALIFIED, SUPPORT or FOLLOW_UP"
+    mark: read
+  - id: qualify
+    lane: score
+    name: Qualify lead
+    trigger: "Hourly, by Vercel cron and by a Trigger.dev task (both exist), 50 new leads per run"
+    in: Lead status new
+    out: Status qualified or nurture, score
+    tools: [Apify scrape via Deepline, gpt-5-mini website analysis, Vector.co, Postgres]
+    agent: "gpt-5-mini reads up to 8,000 characters of the site and returns JSON"
+    cost: "Deepline credits for the scrape; model tokens"
+    mark: read
+    why: The first rule whose filters match picks the ideal customer profile. No rule means nurture.
+  - id: score
+    lane: score
+    name: Ideal customer profile score
+    trigger: Inside qualify
+    in: Lead plus website analysis, Vector.co data, engagement, deal stage
+    out: "Score 0 to 100; qualified at the profile's qualified threshold (60 in the example config), else nurture"
+    tools: [config icp-definitions]
+    agent: "Script, rules from YAML"
+    mark: read
+  - id: canvas
+    lane: score
+    name: Routing canvas (form leads)
+    trigger: After the inbound form is saved
+    in: Lead plus the active node graph from the dashboard
+    out: "Walks trigger, enrich, condition (true or false branch), assign rep, auto-reply email, Slack notify"
+    tools: [Postgres, SMTP email, Slack webhook]
+    agent: "Script, graph built by a person in the dashboard"
+    mark: read
+    why: A condition node is the only real branch the founders can edit without code. A repeated node stops the walk.
+  - id: account
+    lane: score
+    name: Account score
+    trigger: Hourly, leads updated in last 2 hours
+    in: Contacts per company
+    out: Account tier T1 70+, T2 40+, T3 below
+    tools: [Postgres]
+    agent: "Script. Weights: best contact 40 percent, engagement 30, company fit 20, coverage 10"
+    mark: read
+  - id: route
+    lane: score
+    name: Route lead
+    trigger: After qualify
+    in: Score and status
+    out: "Qualified: rep by round robin, Slack post, Attio and HubSpot records. Nurture: added to a nurture campaign"
+    tools: [Slack, Deepline to Lemlist, Attio, HubSpot]
+    agent: "Script"
+    mark: read
+    why: "A rule for scores of 80 and up exists in the routing config, but no code path uses it."
+  - id: draft
+    lane: draft
+    name: Draft reply
+    trigger: Inside process
+    in: Reply text, last 10 messages, regex-matched template
+    out: Draft message
+    tools: [gpt-5-mini, company context YAMLs]
+    agent: "gpt-5-mini, one call per reply"
+    cost: "Model tokens only"
+    mark: read
+    why: Reply text is cut to 2000 characters and marked untrusted against prompt injection.
+  - id: slack
+    lane: approve
+    name: Post to Slack
+    trigger: After draft
+    in: Draft plus conversation (pending)
+    out: Slack message with Approve, Edit, Reject
+    tools: [Slack Block Kit]
+    agent: "Script"
+    mark: read
+  - id: gate
+    lane: approve
+    name: Human decision
+    trigger: Button click
+    in: Approve, Edit, Reject
+    out: Queue row, editing state, or stop
+    agent: "Human in Slack"
+    mark: read
+    why: "Nothing is sent without a click. Slack signatures older than 5 minutes are refused."
+  - id: undo
+    lane: approve
+    name: Undo send
+    trigger: Undo click within about 60 seconds
+    in: Queue id
+    out: "Queued message cancelled and conversation back to pending, or a note that it already left"
+    tools: [QStash]
+    agent: "Human in Slack"
+    mark: read
+  - id: stale
+    lane: approve
+    name: Bump stale drafts
+    trigger: Daily 08:00
+    in: Pending drafts older than 12 hours
+    out: Reminder up to 3 times, then auto-skip
+    tools: [Slack]
+    agent: "Scheduler plus script"
+    mark: read
+    note: The reminder text promises auto-skip after 36 hours but the job runs daily, so skip comes about 3 to 4 days in.
+  - id: queue
+    lane: send
+    name: Undo-send queue
+    trigger: Approve click
+    in: Approved message
+    out: Queue row, QStash delivery after 60 seconds
+    tools: [QStash, Postgres]
+    agent: "Script"
+    mark: read
+    why: 60 second undo window as a safety feature. If the publish to QStash fails the row is marked failed.
+  - id: sweep
+    lane: send
+    name: Send sweeper
+    trigger: Cron every minute
+    in: Queued rows 2 minutes past due, 10 per run
+    out: Message sent, row marked sent or failed
+    tools: [Deepline gateway]
+    agent: "Scheduler plus script"
+    mark: read
+    why: Safety net for approvals that missed the push. Claims each row first so QStash and the sweeper never both send.
+  - id: attio
+    lane: sync
+    name: Sync Attio
+    trigger: Daily 06:00
+    in: People, companies, deals (50 per page, cap 5000)
+    out: Leads upserted, feeds hourly qualify
+    tools: [Attio via Deepline]
+    agent: "Scheduler plus script"
+    mark: read
+flows:
+  - {from: ingest, to: process, label: normalised event}
+  - {from: poll, to: draft, label: reply and lead}
+  - {from: process, to: draft, label: lead and thread}
+  - {from: process, to: score, label: reply scored on first profile}
+  - {from: inbound, to: qualify, label: new lead}
+  - {from: inbound, to: canvas, label: saved lead}
+  - {from: qualify, to: score, label: rule picks profile}
+  - {from: score, to: route, label: score and status}
+  - {from: score, to: account, label: contacts}
+  - {from: draft, to: slack, label: draft}
+  - {from: slack, to: gate, label: buttons}
+  - {from: gate, to: queue, label: approve}
+  - {from: queue, to: sweep, label: queued row}
+  - {from: attio, to: qualify, label: Attio leads, kind: loop}
+  - {from: stale, to: slack, label: reminder, kind: loop}
+  - {from: undo, to: gate, label: back to pending, kind: loop}
+actors:
+  - {name: Deepline gateway, kind: service, model: none, does: "Enrichment, website scrape, Attio reads, and sending through Lemlist, SmartLead, Instantly and HeyReach", cost: "Deepline credits", mark: read}
+  - {name: OpenAI gpt-5-mini, kind: language model, model: gpt-5-mini, does: "Drafts replies and analyses a company website as JSON", cost: "Tokens", mark: read}
+  - {name: Anthropic Claude Haiku 4.5, kind: language model, model: claude-haiku-4.5, does: "Sorts form leads into four categories; returns nothing if there is no key", cost: "Tokens", mark: read}
+  - {name: Trigger.dev, kind: scheduler, model: none, does: "Hourly qualification task and 15 minute SmartLead poll; optional per the README", cost: "Plan", mark: read}
+  - {name: Vercel cron, kind: scheduler, model: none, does: "Five jobs: send sweeper, stale drafts, event processing, qualify and score, Attio sync", cost: "Plan", mark: read}
+  - {name: Upstash QStash, kind: queue, model: none, does: "Event push and the 60 second delayed send, with signature checks", cost: "Plan", mark: read}
+  - {name: Person approving in Slack, kind: human, model: none, does: "Approve, edit, reject or undo each draft", cost: "Time", mark: read}
+branches:
+  - id: bp
+    at: process
+    question: "Is the event a reply with text?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Lead upserted and drafting starts", to: draft}
+      - {kind: "no", label: "No (other event type or empty text)", text: "Marked skipped in the processed table", end: "Stops quietly"}
+      - {kind: problem, label: Error while processing, text: "Marked error in the processed table. The row is never picked again, so there is no retry", end: "Reply lost until someone looks"}
+  - id: bd
+    at: draft
+    question: "Does a template pattern match the reply?"
+    outcomes:
+      - {kind: ok, label: "Yes (positive, question or objection)", text: "That template's prompt is used", to: slack}
+      - {kind: "no", label: "No", text: "Falls back to the last template (generic)", to: slack}
+      - {kind: problem, label: Model returns nothing, text: "Only a warning is logged. An empty draft can still reach Slack", to: gate}
+  - id: bg
+    at: gate
+    question: "Which button was clicked?"
+    outcomes:
+      - {kind: ok, label: Approve, text: "Checks below, then the queue", to: queue}
+      - {kind: "no", label: Reject, text: "Status rejected, message struck through, logged", end: "Nothing sent"}
+      - {kind: problem, label: Edit, text: "Status editing and a thread note. The Slack events route only logs, and no code was found that reads the edited reply", end: "Stuck in editing"}
+      - {kind: "no", label: Slack signature wrong or older than 5 min, text: "Request refused with 401", end: "Click ignored"}
+  - id: ba
+    at: gate
+    question: "Approve: still pending and under the limit?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Queued, Attio and HubSpot updated without blocking, Slack shows Undo", to: queue}
+      - {kind: "no", label: "Already approved or rejected", text: "Thread note: already handled", end: "No change"}
+      - {kind: problem, label: "More than 10 approvals in an hour by this person", text: "Thread note with seconds to wait. Stays pending", to: gate, loop: true}
+      - {kind: problem, label: "Lead id or campaign id missing", text: "Nothing is queued but the status still becomes approved and Slack says sending", end: "Silent dead end"}
+  - id: bq
+    at: queue
+    question: "Did the QStash publish work?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Queue id stored with the QStash message id", to: sweep}
+      - {kind: problem, label: "No", text: "Row marked failed, thread note asks the person to try again. Stays pending", to: gate, loop: true}
+  - id: bu
+    at: undo
+    question: "Is the message still queued?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "QStash message deleted, row cancelled, conversation back to pending with Approve and Reject", to: gate, loop: true}
+      - {kind: "no", label: "No", text: "Thread note: may already have been sent", end: "Cannot cancel"}
+  - id: bs
+    at: sweep
+    question: "Did the send work?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Row marked sent", end: "Done"}
+      - {kind: "no", label: "Already claimed, cancelled or sent", text: "Skipped with 200 so QStash stops retrying", end: "Nothing to do"}
+      - {kind: problem, label: "Temporary error (timeout, 429, 502, 503, 504)", text: "Returns 500, QStash retries with backoff, row stays sending so the retry can claim it again", to: queue, loop: true}
+      - {kind: problem, label: Permanent error, text: "Row marked failed, 200 returned. The sweeper marks failed on any error", end: "Failed, no retry"}
+  - id: bi
+    at: inbound
+    question: "Is the form valid?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Lead saved even if enrichment or the model failed (both non-fatal)", to: qualify}
+      - {kind: problem, label: "No", text: "400 with the validation details", end: "Nothing saved"}
+  - id: bz
+    at: qualify
+    question: "Did a qualification rule match?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Website analysis, enrichment, then scoring", to: score}
+      - {kind: "no", label: "No", text: "Status nurture, score 0, reason: no rule matched", to: route}
+      - {kind: problem, label: "Error or missing profile", text: "Lead stays qualifying. The hourly job only picks new leads, so it is never retried", end: "Stuck in qualifying"}
+  - id: bw
+    at: qualify
+    question: "Website analysis: safe domain and scrape ok?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Scrape up to 3 pages, model returns JSON fields", to: score}
+      - {kind: "no", label: "Unsafe domain (IP, localhost, internal)", text: "Analysis skipped, scoring goes on without it", to: score}
+      - {kind: problem, label: "Scrape or model fails", text: "Logged, analysis skipped, scoring goes on without it", to: score}
+  - id: bs2
+    at: score
+    question: "Score at or above the qualified threshold?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Status qualified", to: route}
+      - {kind: "no", label: "No", text: "Status nurture", to: route}
+      - {kind: problem, label: "Anti-fit flag hit", text: "Penalty applied and the flags are written into the reason", to: route}
+  - id: br
+    at: route
+    question: "Qualified or nurture?"
+    outcomes:
+      - {kind: ok, label: Qualified, text: "Rep by round robin, Slack post, Attio person and company, HubSpot contact and deal (reuses an existing deal)", end: "Rep has the lead"}
+      - {kind: "no", label: Nurture, text: "Added to a nurture campaign through Deepline if there is an email, Attio and HubSpot set to nurture", end: "In nurture"}
+      - {kind: problem, label: "Slack post throws", text: "Attio and HubSpot steps after it never run. The task counts an error and does not retry", end: "Half routed"}
+  - id: bc
+    at: canvas
+    question: "Condition node true or false?"
+    outcomes:
+      - {kind: ok, label: "True", text: "High-score path", end: "Follows the true edge"}
+      - {kind: "no", label: "False", text: "Standard path", end: "Follows the false edge"}
+      - {kind: problem, label: "Disallowed field, repeated node or no rep", text: "Blocked field ends the walk, a repeat stops it, no rep logs a failed step and goes on", end: "Walk ends"}
+  - id: bt
+    at: stale
+    question: "Pending for more than 12 hours?"
+    outcomes:
+      - {kind: ok, label: "Yes, bumped fewer than 3 times", text: "Reminder in the Slack thread, count plus one", to: gate, loop: true}
+      - {kind: "no", label: "Yes, bumped 3 times", text: "Auto-skipped, Slack message struck through, no message sent", end: "Draft dropped"}
+pipelines:
+  - name: Reply handling
+    trigger: "A provider reply webhook, or the SmartLead poll"
+    steps: [ingest, poll, process, draft, slack, gate, queue, sweep]
+    output: "A sent reply and Attio and HubSpot updates"
+  - name: Inbound lead
+    trigger: "A form posted to /api/inbound, or an Attio lead picked up by the hourly job"
+    steps: [inbound, canvas, qualify, score, route]
+    output: "A rep with a Slack post, or a nurture campaign"
+  - name: Account score
+    trigger: "Hourly, for domains updated in the last 2 hours"
+    steps: [account]
+    output: "Account tier T1, T2 or T3 for the dashboard"
+  - name: Customer system sync
+    trigger: "Daily at 06:00"
+    steps: [attio]
+    output: "Leads that enter the inbound lead pipeline"
+  - name: Stale draft cleanup
+    trigger: "Daily at 08:00"
+    steps: [stale]
+    output: "Reminders, then auto-skip"
+handoffs:
+  - "Customer system sync feeds Inbound lead (new leads become status new)."
+  - "Reply handling uses the first profile's score on each reply, and writes learnings that the dashboard reads."
+  - "Inbound lead feeds Account score through lead updates."
+stack:
+  - group: Hosting and scheduling
+    items:
+      - {name: Vercel functions and cron, role: "Runs the Next.js app and five cron jobs", used_in: [process, qualify, stale, sweep, attio], mark: read}
+      - {name: Trigger.dev, role: "Optional second scheduler for qualification and the SmartLead poll", used_in: [poll, qualify], mark: read}
+  - group: Data
+    items:
+      - {name: "Neon Postgres (schemas inbound, dl_cache, dl_resolved)", role: "Leads, conversations, message queue, rate limit log, routing log, account scores, learnings", used_in: [process, qualify, score, account, queue, sweep], mark: read}
+  - group: Queue
+    items:
+      - {name: Upstash QStash, role: "Event push, 60 second delayed send, cancel for undo", used_in: [process, queue, undo, sweep], mark: read}
+  - group: Language models
+    items:
+      - {name: OpenAI gpt-5-mini, role: "Reply drafts and website analysis", used_in: [draft, qualify], mark: read}
+      - {name: Anthropic Claude Haiku 4.5, role: "Form lead category", used_in: [inbound], mark: read}
+  - group: Enrichment and data
+    items:
+      - {name: Deepline, role: "Gateway for scrape, enrichment, Attio reads and all sending", used_in: [ingest, poll, qualify, sweep, attio], mark: read}
+      - {name: Vector.co, role: "Company profile (size, industry, funding, technologies), cached", used_in: [qualify], mark: read}
+      - {name: Exa, role: "Optional web search fallback", used_in: [], mark: inferred}
+  - group: Messaging providers
+    items:
+      - {name: "Lemlist, SmartLead, Instantly, HeyReach", role: "Outbound sequences and replies, all reached through Deepline", used_in: [ingest, poll, sweep, route], mark: read}
+      - {name: SMTP email, role: "Auto-reply node in the routing canvas", used_in: [canvas], mark: read}
+  - group: Customer systems
+    items:
+      - {name: Attio, role: "People, companies, deals; synced daily and updated on approve and route", used_in: [attio, route, gate], mark: read}
+      - {name: HubSpot, role: "Contact and deal on route and on approve", used_in: [route, gate], mark: read}
+      - {name: Notion, role: "Optional database sync", used_in: [], mark: inferred}
+  - group: Chat
+    items:
+      - {name: Slack, role: "Block Kit approval messages, thread notes, signature check", used_in: [slack, gate, undo, stale, route], mark: read}
+  - group: Safety
+    items:
+      - {name: "Rate limiter, 10 replies per hour per approver", role: "Stops bulk approvals. Other limits are defined in the table but only the reply limit was seen in use", used_in: [gate], mark: read}
+      - {name: "Signatures and secrets", role: "Slack HMAC with 5 minute window, QStash signature, cron secret", used_in: [gate, sweep, process], mark: read}
+      - {name: "Unsafe domain check", role: "Rejects IP addresses and internal hostnames before scraping", used_in: [qualify], mark: read}
+      - {name: "Atomic claim of queue rows", role: "queued to sending so a message is never sent twice", used_in: [sweep, undo], mark: read}
+knowledge:
+  - {path: "config/outbound/icp-definitions.yaml", teaches: "Score categories, weights, anti-fit flags and the qualified and nurture thresholds (60 and 30)", mark: read}
+  - {path: "config/outbound/qualification-rules.yaml", teaches: "Which leads enter which rule, and the website analysis prompt", mark: read}
+  - {path: "config/outbound/routing-rules.yaml", teaches: "Reps for round robin, Slack channels, HubSpot stages, and three routing rules", mark: read}
+  - {path: "config/outbound/response-templates.yaml", teaches: "Four reply types with trigger patterns, prompts and token limits", mark: read}
+  - {path: "config/outbound/company-context/ (6 YAML files)", teaches: "FAQs, messaging frameworks, personas, proof points, references, use cases fed to the drafting prompt", mark: inferred}
+  - {path: "config/deepline and config/spring-cash", teaches: "Copies of the same config for two other companies (multi-tenant)", mark: inferred}
+  - {path: "docs/SCORING_MODEL.md", teaches: "The account scoring formula (base 20, tech adoption with decay, seniority, engagement, size)", mark: read}
+  - {path: "lib/scoring/scoring-config.json", teaches: "Weights and title patterns for the account score", mark: read}
+  - {path: "docs/CUSTOMIZATION.md, API.md, DATABASE_SCHEMA.md, INTEGRATIONS.md, plans/", teaches: "How to adapt the repo, routes, tables, setup of each integration, and the multi-tenant plans", mark: inferred}
+gaps:
+  - "Not opened: the company context YAML contents, the dashboard pages, the Notion and Exa integrations, the tenant copies of the config, and the docs folder apart from the scoring model. Nothing here is verified by running the code."

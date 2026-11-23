@@ -1,0 +1,8 @@
+files:
+  board-jobs.json: Greenhouse board API list of 76 roles, 2026-11-19
+  job-8046374003.json: 404 response for the target role
+  job-7997352003.txt: Senior Growth Engineer text with pay
+  job-8041625003.txt: Sr. Business Systems Engineer text with pay
+  job-7861153003.json: Sr. Marketing Automation Specialist raw
+  board-info.json: board name
+not_saved: engine.com pages were read through fetch summaries, not saved in full

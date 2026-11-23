@@ -1,0 +1,32 @@
+company: Nscale
+checked: '2026-11-14'
+identity:
+  site: https://www.nscale.com
+  verified_from_own_site: true
+  description: 'Homepage: "Full-stack AI infrastructure powering the world''s most powerful systems, from ground to cloud."'
+  vertical: "artificial intelligence cloud and graphics processor infrastructure (confirmed): cloud platform, dedicated graphics processor infrastructure, purpose-built data centers, energy and power"
+  label: observed (homepage read through fetch summary)
+  note: the legal employer on the posting is Nscale Operations UK Ltd (board name nscaleoperationsukltd); headquarters London per curated record
+products:
+  - Nscale Cloud: dedicated inference, managed Kubernetes and Slurm, enterprise identity and security
+  - Nscale Infrastructure: dedicated graphics processor fleets, fleet operations
+  - Nscale Data Centers: modular liquid-cooled sites
+  - Nscale Energy and Power: behind-the-meter power, linked to an acquisition of American Intelligence and Power Corporation
+  - AI services: Inference Endpoints, Prompt Workbench, Fine-tuning
+sites_claimed: Glomfjord and Narvik (Norway), Loughton (United Kingdom), Texas; partner sites in Portugal, Iceland, Norway, United Kingdom, North Carolina; West Virginia available
+leadership: Josh Payne, chief executive and founder (press release); Justin Osofsky chief operating officer (homepage news); board includes Sheryl Sandberg, Susan Decker, Nick Clegg (press release, 2026-03-09)
+funding:
+  series_c: 2 billion dollars at 14.6 billion valuation, 2026-03-09, led by Aker ASA and 8090 Industries, with NVIDIA, Citadel, Dell, Jane Street, Lenovo, Nokia, Point72 (company press release; label claimed)
+  convertible_notes: 3.36 billion dollars pre-initial-public-offering notes led by Third Point, late September 2026, with a 1 billion dollar NVIDIA commitment expected mid-November 2026 (news report; claimed)
+  initial_public_offering: registration filed about 2026-09-18, New York Stock Exchange, reported ticker NSCL, reported valuation target 30 to 35 billion dollars (several news outlets; claimed, figures differ)
+  acquisition: Anyscale (maker of Ray) announced 2026-07-30, reported 1.65 billion dollars (Bloomberg via secondary reports), about 200 Anyscale staff (claimed)
+financials_per_filing_reports:
+  first_half_2026_revenue: 140.6 million dollars (versus 10.4 million first half 2025)
+  first_half_2026_net_loss: 1.02 billion dollars, of which about 457 million non-cash remeasurements
+  full_year_2025: revenue 33 million, net loss 761.8 million
+  contract_value: 103.4 billion dollars total as of 2026-08-31; Microsoft up to 43.8 billion, Anthropic up to 44.6 billion, together about 85 percent
+  live_capacity: about 55 megawatts, all in Europe, of 1.37 gigawatts signed (one outlet)
+  label: claimed, from news summaries of the registration; the filing itself was not opened
+headcount:
+  estimates: Revelio Labs 607 (March 2026); TipRanks 695 (June 2026); TrueUp 380; Dealroom 500 to 1,000
+  label: conflict, third party only

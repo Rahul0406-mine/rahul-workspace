@@ -1,0 +1,92 @@
+target: BetterContact
+how_found: Buyer job (find verified email and mobile for a list) and budget; BetterContact comparison pages (company
+  authored, interested), independent comparison sites (three of which are written by competitors), and own pages
+  of the three vendors that publish prices.
+criteria_source: Criteria come from the customer quotes, pricing units and the third party cons (slow batches, expensive
+  mobiles), not chosen to favour the target.
+competitors:
+- id: fullenrich
+  name: FullEnrich
+  kind: direct
+  why_relevant: 'Same job: managed email and phone waterfall; closest rival named by independent sites.'
+  offer: Managed waterfall, 25+ sources
+  buyer: GTM teams, agents, agencies, API resellers
+  pricing: $55 a month for 1,000 credits ($0.055 each); email 1, mobile 10; 50 free credits; rollover 3 months monthly
+  proof: Claims about 80 percent find rate (vendor)
+  channel: Self-serve, comparison content
+  source: https://fullenrich.com/pricing
+  retrieval: opened and read
+  claim_ids:
+  - competitor-fullenrich
+- id: clay
+  name: Clay
+  kind: indirect and partner
+  why_relevant: Builds a configurable waterfall; BetterContact is a column inside Clay.
+  offer: Workspace to design waterfalls over 150+ providers plus AI research
+  buyer: GTM engineers and RevOps who want control
+  pricing: Free; Launch from $185 a month with data credits and actions billed separately
+  proof: Says used by 10,000+ companies (press release context)
+  channel: Community, Clay Clubs, agencies
+  source: https://www.clay.com/pricing
+  retrieval: opened and read
+  claim_ids:
+  - competitor-clay
+  - competitor-clay-waterfall-risk
+- id: apollo
+  name: Apollo
+  kind: indirect
+  why_relevant: Own database plus waterfall inside a seat based platform.
+  offer: Database, sequencer, waterfall
+  buyer: Sales teams
+  pricing: Credits pooled per team, reset each cycle; seat prices from third parties
+  proof: not read
+  channel: Free tier, product led
+  source: https://www.apollo.io/pricing
+  retrieval: partial
+  claim_ids:
+  - competitor-apollo
+- id: single-source-and-eu
+  name: Lusha, Dropcontact, Prospeo and similar
+  kind: indirect
+  why_relevant: Single source or EU algorithmic alternatives named by comparison sites.
+  offer: Single database or algorithmic email finding
+  buyer: Reps, EU compliance minded teams
+  pricing: Lusha 5 credits per mobile; Dropcontact euro plans (third party)
+  proof: not read
+  channel: Browser extensions, CSV
+  source: https://www.fullenrich.com/content/best-waterfall-enrichment-tools
+  retrieval: snippet only
+  claim_ids:
+  - competitor-third-party-set
+- id: manual-stack
+  name: Several provider subscriptions, run by hand
+  kind: status quo
+  why_relevant: What agencies do before a managed waterfall; BetterContact's own saving claim is built on it.
+  offer: Separate RocketReach, ContactOut, Hunter, Prospeo subscriptions
+  buyer: Agencies and RevOps
+  pricing: BetterContact says $1,044 a month for 1,000 credits across providers (interested claim)
+  proof: n/a
+  channel: n/a
+  source: https://bettercontact.rocks/pricing
+  retrieval: opened and read
+  claim_ids:
+  - pricing-savings-claim
+buyer_criteria:
+- Find rate for work email and mobile in the buyer region
+- 'Price per valid email and per valid mobile (units differ: credits, actions, seats)'
+- Billing only on valid results
+- Speed (batch minutes versus real time)
+- Control over provider order versus managed routing
+- EU data handling
+- Fit with Clay and HubSpot
+- Extras beyond contact data (signals, firmographics, sequencing)
+unit_math:
+  betterContact_email_starter: 0.075
+  betterContact_email_pro: 0.049
+  betterContact_mobile_pro: 0.49
+  fullenrich_email: 0.055
+  fullenrich_mobile: 0.55
+  note: Plan sizes differ, so the cheapest claim holds only at some volumes. Computed from own pages.
+limits:
+- Lusha, Dropcontact, Prospeo own pages not opened.
+- BetterContact comparison pages are interested claims.

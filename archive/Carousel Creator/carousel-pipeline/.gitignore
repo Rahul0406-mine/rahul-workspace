@@ -1,5 +1,0 @@
-.env
-posts/*/output/
-posts/*/export/
-__pycache__/
-*.pyc

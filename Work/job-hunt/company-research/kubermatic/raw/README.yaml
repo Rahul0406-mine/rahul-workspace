@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+  - {file: bamboohr-careers-43.html, source: 'https://kubermatic.bamboohr.com/careers/43', note: 'full page, 103 KB; title and body say expired; script heavy, no job text'}
+  - {file: bamboohr-list.json, source: 'https://kubermatic.bamboohr.com/careers/list', note: 'totalCount 0'}
+  - {file: kubermatic-careers.html, source: 'https://www.kubermatic.com/company/careers/', note: 'company careers page, culture text only'}
+not_saved: 'Mirror, about page, funding post, Kubermatic AI page and market searches were read through summarising fetches and searches; no raw copies saved'

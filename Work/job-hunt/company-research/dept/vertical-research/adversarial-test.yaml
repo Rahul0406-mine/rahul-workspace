@@ -1,0 +1,43 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher
+  attacked each point, two rounds for the top problems.
+tests:
+- conclusion: The role was publicly listed on November 14
+  attack: Board data may be cached or the posting may be a pipeline requisition kept open
+  result: Saved board and form support listing presence; active hiring intent is not independently verified.
+  status: holds, caveat
+- conclusion: DUH appears as an office field
+  attack: DUH may be a real internal unit such as a global team; only one job uses it so absence elsewhere proves
+    nothing
+  result: The saved response places DUH in an office field; its internal meaning is unknown. This does not prove
+    it is not a team or brand.
+  status: holds, meaning unknown
+- conclusion: Responsibilities combine applied artificial intelligence engineering with an internal commercial strategy
+    mandate
+  attack: Rahul's list counts it as core; GTM engineers also build agent tools; the strategy team sells an offer,
+    so the hire supports go to market
+  result: Technical requirements are substantial, while growth and strategy teams are explicit users. Retain and
+    classify by actual responsibilities; no categorical title exclusion.
+  status: holds, narrowed
+- conclusion: Problem one (hand built diagnostic for each client) matters
+  round_one_attack: Strategy teams may already use vendor tools; a hire may exist only to prototype, not because
+    delivery is inefficient
+  round_one_result: The explicit request to capture methodology rather than reinvent it market by market supports
+    a reuse objective, not measured waste. Existing tooling may already work.
+  round_two_attack: The offer may sell on the strategic narrative, not the tool, so tooling has little impact on
+    revenue
+  round_two_result: Commercial impact remains conditional; compare delivery cost and client value with current practice.
+    Do not infer throwaway builds from prototype work.
+  status: narrowed
+- conclusion: Stability risk from layoffs
+  attack: Anonymous reviews are biased toward the unhappy; 186 open roles and a new AI offer point the other way
+  result: Cannot resolve without an official source. Kept as weak signal only.
+  status: unresolved
+- conclusion: Poor fit for Rahul
+  attack: Posting says apply even if you do not meet everything; location does not reject
+  result: The invitation is generic. Five years of backend shipping and the required United Kingdom right to work
+    remain; the second could end the application at the form. No source shows sponsorship.
+  status: holds
+specificity_test: 'Swap another agency (Media.Monks) into problem one: the evidence changes, because the Future
+  of the Customer Journey offer, the strategy team location and the partly billable rule belong to DEPT. Problem
+  two and three depend on DEPT''s global structure and could apply to any large agency; they are labelled so.'

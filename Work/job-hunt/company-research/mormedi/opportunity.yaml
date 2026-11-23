@@ -1,0 +1,32 @@
+checked: '2026-11-19'
+title: GTM Engineer
+company: Mormedi
+location: Madrid, Spain, at the Madrid office (observed; no remote wording found, text says "our Madrid office")
+role_type: 'THREE MONTH PAID INTERNSHIP, not a permanent role (observed, posting "What we offer"). The title is GTM Engineer; the contents are intern level.'
+open_now: 'Apparently yes. The apply page loaded on 2026-11-19 with an "Apply for this job" button and no closed notice; the saved record shows HTTP 200 on 2026-11-15. No closing date or published date on the page. Label observed, closure not excluded.'
+apply_page: https://www.careers-page.com/mormedi/job/3W7393X8 (apply link path /mormedi/job/3W7393X8/apply was not opened; form fields not read)
+pay: Not stated. Posting says only "paid". Under 60k, so tagged low pay (an internship stipend).
+reports_to: Director of Clients, New Business and Institutional Relations (observed)
+eligibility_stated:
+  - Final year student or recent graduate in engineering, computer science, data, business analytics or related field
+  - Eligibility for an internship agreement (convenio de practicas), a Spanish rule normally tied to a university or training programme (inferred from the term; not explained on the page)
+  - Valid work permit for Spain or Europe
+  - High professional English and Spanish; Italian appreciated
+india_eligibility: unknown. The work permit requirement and the convenio de practicas requirement are likely blockers for someone not enrolled at a European institution and without a permit; the posting does not say whether sponsorship exists. Not decided; location never rejects.
+years_asked: none. Builder mindset, no need to be a software engineer.
+fit_with_job_hunt_rules: 'Intern titles are in scope (decision 222). Role content is a real GTM engineering scope: agents, enrichment, CRM, Apollo, campaigns, proposal tooling, dashboards. Rahul is not a student or recent graduate in the posting sense (status not checked here) and the convenio requirement may exclude him. Under 60k pay tagged.'
+responsibilities:
+  - Agents and workflows for account research, data enrichment, meeting briefings, first drafts
+  - Connect and maintain CRM, Apollo, LinkedIn, email and event tools
+  - Campaign infrastructure: lists, sequences, personalisation, tracking
+  - Proposal support: tender monitoring, content retrieval, compliance checklists
+  - Weekly pipeline dashboard
+  - Tool scouting
+  - Responsible AI and data protection: GDPR, EU AI Act, client confidentiality
+  - Quality and environmental standards (ISO 9001, ISO 14001): documenting processes
+success_measure: Systems in use about 70 percent (workflows in daily use, hours saved, CRM data quality); impact on results about 30 percent (campaign performance, proposal speed)
+tools_named: n8n, Make, Zapier, Copper (CRM or similar), Apollo, LinkedIn Sales Navigator, LLMs and agentic tools, Excel or Google Sheets, dashboarding tools; nice to have Python or JavaScript
+other_openings_seen: Search results list other Mormedi internships (growth, marketing, business innovation) on the same page; not opened.
+data_sources:
+  - Work/job-hunt/job-postings/current-postings.jsonl (company_key mormedi, fetched 2026-11-19, sources The Shortlist 2026-11-15 and gtmjobs.xyz)
+  - Apply page read 2026-11-19 through the page fetch tool (summary, not raw HTML)

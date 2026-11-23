@@ -1,0 +1,117 @@
+checked: '2026-11-13'
+stage_note: Product similarity only. Company stage was not checked per rival. Samsara and Geotab are far larger; Whip Around was reported as acquired by one database but not confirmed here. None is a confirmed stage peer.
+competitors:
+- name: Samsara
+  offer: telematics, cameras and compliance platform with maintenance modules; about 27 to 50 dollars per vehicle plus hardware, multi year contract per rivals
+  serves: connected operations fleets
+  kind: product direct, partner and rival
+  evidence: fs-16 fs-19 fs-20
+  state: excerpt
+- name: Geotab
+  offer: telematics with open marketplace and reseller model
+  serves: midsize to enterprise
+  kind: product partial, partner and rival
+  evidence: fs-20
+  state: excerpt
+- name: Motive
+  offer: trucking compliance, electronic logging, cameras
+  serves: trucking
+  kind: product partial, partner and rival
+  evidence: fs-20
+  state: excerpt
+- name: Verizon Connect
+  offer: telematics first, real time GPS
+  serves: large fleets
+  kind: product partial
+  evidence: fs-15
+  state: excerpt
+- name: Whip Around
+  offer: inspection first, free tier, 5 to 9 dollars per asset, grows into maintenance
+  serves: small and mid fleets
+  kind: product direct
+  evidence: fs-17 fs-12
+  state: excerpt
+- name: MaintainX
+  offer: work order and maintenance platform, free plan, 20 dollars per user
+  serves: industrial and fleet teams
+  kind: product direct, different price unit
+  evidence: fs-17
+  state: excerpt
+- name: UpKeep
+  offer: maintenance management, 24 dollars per user
+  serves: maintenance teams
+  kind: product direct, different price unit
+  evidence: fs-17
+  state: excerpt
+- name: Limble CMMS
+  offer: maintenance management, quote based
+  serves: maintenance teams
+  kind: product direct
+  evidence: fs-17
+  state: excerpt
+- name: ManagerPlus (Eptura Asset)
+  offer: maintenance and asset management, quote based
+  serves: maintenance teams
+  kind: product direct
+  evidence: fs-17
+  state: excerpt
+- name: RTA Fleet360
+  offer: fleet maintenance information system, 6 dollars per asset with a 100 asset minimum, 50+ integrations
+  serves: fleets and government
+  kind: product direct
+  evidence: fs-17 fs-21
+  state: excerpt
+- name: AUTOsist
+  offer: fleet maintenance from 6 dollars per vehicle
+  serves: small fleets
+  kind: product direct
+  evidence: fs-17
+  state: excerpt
+- name: Simply Fleet
+  offer: from 2 dollars per vehicle, free up to 5 vehicles
+  serves: very small fleets
+  kind: product direct, cheaper
+  evidence: fs-17 fs-18
+  state: excerpt
+- name: FleetRabbit
+  offer: 3 dollars per vehicle, free tier, native GPS, no contract (rival claim)
+  serves: small fleets
+  kind: product direct, cheaper
+  evidence: fs-19
+  state: excerpt
+- name: AssetWorks, Trimble, FASTER, AMCS Dossier
+  offer: enterprise and public sector fleet systems
+  serves: large and government fleets
+  kind: product direct, enterprise
+  evidence: fs-16
+  state: excerpt
+- name: GPS Insight, Azuga, ClearPathGPS, Teletrac Navman
+  offer: telematics for small and mid fleets
+  serves: small and mid fleets
+  kind: product partial
+  evidence: fs-22 fs-20
+  state: excerpt
+- name: Fleet management companies (outsourced maintenance)
+  offer: service model with fees, visibility varies per Fleetio
+  serves: large fleets
+  kind: substitute
+  evidence: fs-16
+  state: interested vendor claim
+- name: Fleet by Elevera
+  offer: driver photo inspection to insurance claim, says Fleetio reaches AI damage comparison only through an integration
+  serves: delivery fleets
+  kind: product partial
+  evidence: fs-20
+  state: excerpt
+- name: Paper forms and spreadsheets
+  offer: manual inspection and logs
+  serves: small fleets
+  kind: substitute
+  evidence: fs-14
+  state: excerpt (a Reddit title about converting from paper inspection forms)
+- name: Custom builds on Fleetio's own programming interface and an AI assistant
+  offer: customer built upload automation
+  serves: technical customers
+  kind: complement, shows demand
+  evidence: fs-26
+  state: excerpt

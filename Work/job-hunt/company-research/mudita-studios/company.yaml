@@ -1,0 +1,13 @@
+company: Mudita Studios
+domain: muditastudios.com
+other_domain: buildmudita.com
+picked: true
+picked_date: '2026-11-11'
+status: researched models first (version 3); applications deferred; no build started; gate report written
+files:
+- company.yaml
+- opportunity.yaml
+- posting-snapshot.md
+- research.md
+- models-run-log.yaml
+- gate-report.yaml

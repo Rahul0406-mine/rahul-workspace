@@ -1,0 +1,47 @@
+checked: '2026-11-14'
+gaps:
+- gap: 'Driver finds a booked space occupied or unavailable'
+  actor: driver
+  step: arrival
+  claims: jv-17
+  speaker_and_interest: 'Trustpilot reviewer June 2026 (excerpt)'
+  evidence_strength: 'one excerpt'
+  competing_explanation: 'Third party operator enforcement at the site, not the platform'
+  current_feature_check: 'not checked'
+  next_test: 'Read recent Trustpilot pages by theme (Rahul step, page blocked here)'
+- gap: 'Refund policy when a booking is cancelled is not clear (credit or money back)'
+  actor: driver
+  step: cancel
+  claims: jv-18
+  speaker_and_interest: 'a cashback site reviewer and a promotional blog that disagree'
+  evidence_strength: 'two conflicting excerpts'
+  competing_explanation: 'Terms differ by space type and timing'
+  current_feature_check: 'terms not read'
+  next_test: 'Read the cancellation terms on justpark.com'
+- gap: 'Commercial records not consistent across the former two companies (record created in one place is not right everywhere)'
+  actor: reps and operations
+  step: lifecycle, routing, reporting
+  claims: 'jv-04 jv-07'
+  speaker_and_interest: 'the employer, hiring a fix'
+  evidence_strength: 'posting only'
+  competing_explanation: 'Normal listing of duties for any systems role'
+  current_feature_check: 'internal, cannot be checked'
+  next_test: 'Ask in interview what the stack looks like after the merger'
+- gap: 'Venue operator tooling for live pricing and routing is being built (Operator Suite)'
+  actor: venue operator
+  step: event planning and event day
+  claims: jv-19
+  speaker_and_interest: 'company job posting excerpt'
+  evidence_strength: 'one excerpt'
+  competing_explanation: 'Already partly shipped as Prime and Insights'
+  current_feature_check: 'business page lists Prime and Insights, not Suite'
+  next_test: 'Read the full Operator Suite posting'
+- gap: 'Electric vehicle charging offer is not visible on the business about page'
+  actor: business buyer
+  step: evaluation
+  claims: jv-21 jv-10
+  speaker_and_interest: 'observed absence on one page'
+  evidence_strength: 'weak'
+  competing_explanation: 'Charging lives under the consumer brand in the United Kingdom'
+  current_feature_check: 'not checked'
+  next_test: 'Open the electric vehicle charging page on justpark.com'

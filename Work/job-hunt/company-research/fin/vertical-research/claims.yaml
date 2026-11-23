@@ -1,0 +1,17 @@
+checked: '2026-11-19'
+claims:
+- {id: fn-c01, claim: The GTM Engineer (Applied AI) role is open now, evidence: 'observed, Greenhouse API 200, updated 2026-11-05', source: s-01}
+- {id: fn-c02, claim: Fin is the former Intercom and was renamed in May 2026, evidence: 'observed (Salesforce says formerly Intercom; fin.ai careers says founded as Intercom 14 years ago); the month is secondary', source: 's-05, s-07, s-08'}
+- {id: fn-c03, claim: Salesforce completed its acquisition of Fin on 2026-09-10, evidence: 'observed, Salesforce release and fin.ai blog title; one search summary said not closed and was outdated', source: 's-06, s-07'}
+- {id: fn-c04, claim: Purchase price about 3.6 billion dollars, evidence: 'claimed, secondary press, not in the Salesforce release read', source: 's-08, s-09'}
+- {id: fn-c05, claim: Role is hybrid with three days in office, Dublin or London, evidence: observed in posting text, source: s-01}
+- {id: fn-c06, claim: Role location field lists London only on the board offices field but both cities in text, evidence: observed, source: s-01}
+- {id: fn-c07, claim: Average resolution rate 76 percent, evidence: 'claimed, company and Salesforce; definition vendor set', source: 's-03, s-07'}
+- {id: fn-c08, claim: More than 12,000 customers (fin.ai) and more than 30,000 companies (Salesforce), evidence: 'claimed, conflicting', source: 's-03, s-07'}
+- {id: fn-c09, claim: Pricing 0.99 dollars per outcome, evidence: 'observed, company pricing page', source: s-04}
+- {id: fn-c10, claim: Outcome pricing produces unpredictable bills as automation improves, evidence: 'claimed by competitor blogs; unverified', source: s-11}
+- {id: fn-c11, claim: Pay for the role is unknown, evidence: observed absence, source: s-01}
+- {id: fn-c12, claim: India eligibility, evidence: unknown, no source says, source: s-01}
+- {id: fn-c13, claim: Fin is the highest performing AI customer agent on the market, evidence: 'claimed, company marketing; not independently verified', source: 's-01, s-03'}
+- {id: fn-c14, claim: Fin has about 117 open roles including 40 in Dublin and 30 in London, evidence: observed, source: 's-02, s-05'}
+- {id: fn-c15, claim: Team has other GTM data roles open (GTM Data Scientist in San Francisco, Director Revenue, Senior Director GTM Enablement), evidence: observed on board, source: s-02}

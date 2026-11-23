@@ -1,0 +1,9 @@
+checked: '2026-11-19'
+note: Hypotheses from public pages only; none is a proven failure.
+gaps:
+- {id: el-g01, gap: 'No prices shown for Core, Pro or any module; buyers contact sales, while the company claims a top Forrester score for pricing transparency (vendor claim).', label: observed (no prices) and claimed (Forrester)}
+- {id: el-g02, gap: 'Seat plus scan quota plus add-on credit meters can make a bill hard to forecast for agent heavy teams where scans multiply.', label: inferred from pricing page}
+- {id: el-g03, gap: 'A free tier with no account gives no lead record, so developer interest does not reach sales or marketing systems.', label: inferred}
+- {id: el-g04, gap: 'A thin public review base (9 reviews on G2 for a company claiming 30 times growth) leaves comparison traffic to rival blogs.', label: observed (counts) and inferred}
+- {id: el-g05, gap: 'Static analysis was called less mature by one reviewer; the company now sells AI static analysis heavily.', label: claimed, one review}
+- {id: el-g06, gap: 'Every headline number (97 percent noise reduction, 2.6 times true positives) is self reported; security buyers expect proof on their own repositories.', label: claimed}

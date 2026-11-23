@@ -1,0 +1,118 @@
+checked: '2026-11-14'
+note: Every source was reached by free search and fetch tools; fetch returns a model summary, not raw text, so excerpts are summaries. Nothing here is an independent review.
+sources:
+- id: s-01
+  title: Ashby public board application programming interface, runtrellis, with compensation
+  url: https://api.ashbyhq.com/posting-api/job-board/runtrellis?includeCompensation=true
+  retrieval: opened and read in full (saved raw/ashby-board.json)
+  evidence_type: observed
+  interest: employer
+  date_checked: '2026-11-14'
+- id: s-02
+  title: Trellis AI homepage
+  url: https://runtrellis.com
+  retrieval: opened and read through a fetch summary
+  evidence_type: observed (page), claimed (numbers)
+  interest: employer
+  date_checked: '2026-11-14'
+- id: s-03
+  title: Y Combinator company page for Trellis AI
+  url: https://www.ycombinator.com/companies/trellis-ai
+  retrieval: opened and read through a fetch summary
+  evidence_type: observed, company supplied
+  interest: third party, company supplied
+  date_checked: '2026-11-14'
+- id: s-04
+  title: Trellis blog index
+  url: https://runtrellis.com/blog
+  retrieval: opened, first ten posts only
+  evidence_type: observed
+  interest: employer
+  date_checked: '2026-11-14'
+- id: s-05
+  title: Trellis blog post, Human-agent execution model, by Mac Klinkachorn
+  url: https://runtrellis.com/blog/human-agent-execution-model
+  retrieval: opened and read through a fetch summary
+  evidence_type: observed, founder claims
+  interest: employer
+  date_checked: '2026-11-14'
+- id: s-06
+  title: Trellis prior authorization solution page
+  url: https://runtrellis.com/solution/prior-authorization
+  retrieval: opened and read through a fetch summary
+  evidence_type: observed (page), claimed (results)
+  interest: employer
+  date_checked: '2026-11-14'
+- id: s-07
+  title: Trellis careers page
+  url: https://careers.runtrellis.com/
+  retrieval: opened, role list not loaded
+  evidence_type: observed, claimed
+  interest: employer
+  date_checked: '2026-11-14'
+- id: s-08
+  title: Rx Almanac vendor profile of Trellis AI
+  url: https://rxalmanac.com/vendor/trellis-ai
+  retrieval: opened and read through a fetch summary, last updated September 2026
+  evidence_type: third party claim, directory
+  interest: third party, no interest stated
+  date_checked: '2026-11-14'
+- id: s-09
+  title: CB Insights financials for Trellis
+  url: https://www.cbinsights.com/company/trellis-9/financials
+  retrieval: opened, amounts masked
+  evidence_type: third party claim
+  interest: third party database
+  date_checked: '2026-11-14'
+- id: s-10
+  title: StartupHub and Seedtable profiles (500 thousand dollars)
+  url: https://www.startuphub.ai/startups/trellis-ai
+  retrieval: search excerpt only
+  evidence_type: third party claim, possibly stale
+  interest: aggregator
+  date_checked: '2026-11-14'
+- id: s-11
+  title: letsdatascience article, February 25, 2026
+  url: https://www.letsdatascience.com/news/trellis-ai-automates-healthcare-paperwork-processing-b140b48f
+  retrieval: opened and read through a fetch summary
+  evidence_type: third party repeating company claims
+  interest: article, no named author
+  date_checked: '2026-11-14'
+- id: s-12
+  title: Y Combinator launch post, Automate your Pre-service workflow
+  url: https://www.ycombinator.com/launches/KXH-trellis-ai-automate-your-pre-sevice-workflow
+  retrieval: opened and read through a fetch summary, about two years old
+  evidence_type: claimed
+  interest: company authored
+  date_checked: '2026-11-14'
+- id: s-13
+  title: Web search for competitors and funding (Mandolin, SamaCare, Silna, Cohere Health, Forus, Infinitus, Lamar Health)
+  url: search results 2026-11-14
+  retrieval: search excerpts only, no rival page opened
+  evidence_type: third party claim
+  interest: press and aggregators
+  date_checked: '2026-11-14'
+- id: s-14
+  title: Local posting record, trellisai
+  url: Work/job-hunt/job-postings/current-postings.jsonl
+  retrieval: read
+  evidence_type: observed, curator record
+  interest: workspace
+  date_checked: '2026-11-14'
+- id: s-15
+  title: Search for founder posts and job posting copies
+  url: web search 2026-11-14
+  retrieval: search excerpts only
+  evidence_type: third party claim
+  interest: aggregators
+  date_checked: '2026-11-14'
+not_reached:
+- LinkedIn pages of the company and founders
+- X posts
+- G2, Capterra, Trustpilot, Reddit, Hacker News threads
+- Crunchbase and PitchBook (blocked or login)
+- healthcareittoday.com article (socket closed on fetch)
+- Specialties and workflow automation solution pages
+- Application form
+- Any customer reference or case study (none found)
+- Rival own pages (Mandolin, Infinitus, Forus, SamaCare, Silna, Cohere Health)

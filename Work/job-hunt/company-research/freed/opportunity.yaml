@@ -1,0 +1,43 @@
+company: Freed (getfreed.ai)
+role_title: GTM Engineer
+link: https://jobs.ashbyhq.com/freed/98bebab7-e2a7-4fe1-ba34-191c04164793
+found_date: 2026-11-01
+source: The Shortlist, row in Work/job-hunt/job-postings/all-jobs-and-companies-2026-11-01-to-2026-11-11.csv;
+  posting read on the company's own Ashby board 2026-11-11
+location_and_remote: 'San Francisco, Location Type: Hybrid, full time. The posting
+  adds: ''We are prioritizing candidates based in the San Francisco Bay Area.'' (posting
+  link above)'
+title_check: 'pass: GTM Engineer is the exact title (decision 210). The role sits
+  in the Engineering department and is internal-facing: builds integrations and automations
+  for Sales, Customer Success, Marketing, Support, Finance and Analytics (posting).'
+fit_notes:
+- 'Stack matches Rahul''s target: HubSpot, Stripe, Customer.io, Intercom, n8n, REST
+  APIs, SQL, AI coding agents named in the posting; nice to have: Make, Zapier, dbt,
+  lead routing, outbound sequences (posting).'
+- Asks for projects or working examples you can walk them through, which fits the
+  proof-of-work plan (posting).
+- Pay 170K to 210K base, above the 150K ceiling of the accepted band; recorded only
+  (posting).
+- 'Company is a funded growth startup: $30M Series A led by Sequoia (Fierce Healthcare
+  tracker and Freed press release).'
+red_flags:
+- Role is internal tooling for staff, not customer-facing outbound or growth engineering;
+  judge against the positioning (posting).
+- Health data context (HIPAA); no sign in the posting of whether a non-US hire is
+  possible.
+- Hybrid San Francisco is a practical restriction to record and prioritize, not an
+  automatic rejection.
+pay: $170K to $210K base, plus equity (posting)
+contacts:
+- name: Erez Druk
+  role: Founder and CEO
+  link: https://www.getfreed.ai/author/erez-druk
+  evidence_tier: T1 for his own words on the site; his role is stated by the company
+verdict: needs clarification
+verdict_reason: Retained under decision 207. Hybrid San Francisco and Bay Area preference
+  are confirmed; India employment, sponsorship and any remote exception are unknown.
+  Location alone does not reject this role. Secfix remains the active case.
+tracker_row: freed
+india_remote_eligibility: unknown; hybrid Bay Area preference is not permission to
+  work from India
+candidate_readiness: unassessed; do not claim experience or coding readiness

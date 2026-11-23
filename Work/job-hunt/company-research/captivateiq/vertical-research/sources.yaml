@@ -1,0 +1,159 @@
+checked: 2026-11-13
+note: "Searches 2026-11-13 with tavily and exa. read = full page via exa; excerpt = search excerpt. Not opened: Reddit threads (search returned none directly), full G2 reviews, Gartner and Forrester reports, YouTube demos, LinkedIn feeds, Captivate 2026 event recordings, company Lever board index page."
+sources:
+  - id: cs-01
+    url: 'https://jobs.lever.co/captivateiq/7eeba044-5350-427e-bfc4-af60d5679645'
+    what: role posting
+    state: read
+  - id: cs-02
+    url: 'https://www.captivateiq.com'
+    what: homepage
+    state: read
+  - id: cs-03
+    url: 'https://www.captivateiq.com/pricing'
+    what: pricing page
+    state: read
+  - id: cs-04
+    url: 'https://www.tracxn.com/d/companies/captivateiq'
+    what: funding table
+    state: excerpt
+  - id: cs-05
+    url: 'https://techcrunch.com/2022/01/26/captivateiq-raises-100m-at-a-1-25b-valuation'
+    what: Series C coverage
+    state: excerpt
+  - id: cs-06
+    url: 'https://multiples.vc/private-comps/captivateiq'
+    what: revenue and headcount estimate
+    state: excerpt
+  - id: cs-07
+    url: 'https://www.prnewswire.com/news-releases/captivateiq-launches-captivateiq-agents-marking-a-new-generation-of-compensation-and-sales-planning-with-purpose-built-ai-302772451.html'
+    what: agents launch release 2026-05-14
+    state: excerpt
+  - id: cs-08
+    url: 'https://www.captivateiq.com/blog/state-of-incentive-compensation-2026'
+    what: company survey of 200 leaders
+    state: excerpt
+  - id: cs-09
+    url: 'https://www.visdum.com/blog/captivateiq-pricing'
+    what: Visdum (rival) pricing and G2 figures
+    state: excerpt
+  - id: cs-10
+    url: 'https://www.getcentify.com/best-sales-commission-software'
+    what: Centify (rival) comparison table
+    state: excerpt
+  - id: cs-11
+    url: 'https://www.everstage.com/blog/captivateiq-review'
+    what: Everstage (rival) review
+    state: excerpt
+  - id: cs-12
+    url: 'https://www.performio.co/blog/best-captivateiq-alternatives'
+    what: Performio (rival) alternatives page
+    state: excerpt
+  - id: cs-13
+    url: 'https://www.remuner.com/blog/10-captivateiq-alternatives'
+    what: Remuner (rival) alternatives page
+    state: excerpt
+  - id: cs-14
+    url: 'https://www.softwareadvice.com/sales-performance-management/captivateiq-profile/reviews'
+    what: independent user reviews (some invited with incentive)
+    state: excerpt
+  - id: cs-15
+    url: 'https://www.qobra.co/blog/captivateiq-vs-everstage'
+    what: Qobra (rival) comparison
+    state: excerpt
+  - id: cs-16
+    url: 'https://4dayweek.io/company/captivateiq'
+    what: open roles and pay list
+    state: excerpt
+  - id: cs-17
+    url: 'https://www.captivateiq.com/events/the-road-to-resilient-revenue'
+    what: Captivate 2026 keynote page
+    state: excerpt
+  - id: cs-18
+    url: 'https://www.captivateiq.com/comparison/performio'
+    what: company comparison page with customer quotes
+    state: excerpt
+  - id: cs-19
+    url: 'https://6figr.com/company/captivateiq'
+    what: headcount estimate
+    state: excerpt
+  - id: cs-20
+    query: reddit CaptivateIQ commission software (exa)
+    state: excerpt
+  - id: cs-21
+    query: CaptivateIQ reddit sales comp admin (tavily)
+    state: excerpt
+  - id: cs-22
+    query: hn.algolia.com stories and comments
+    result: only company hiring posts 2018 to 2022, no discussion
+    state: read
+  - id: cs-23
+    query: tavily reddit.com filter
+    result: ten thread titles with short excerpts
+    state: excerpt
+  - id: cs-24
+    query: exa practitioner comparison search
+    state: excerpt
+  - id: cs-25
+    query: tavily RevOps Co-op, X, YouTube
+    state: excerpt
+  - id: cs-26
+    url: https://www.reddit.com/r/revops/comments/1b0m0x2/sales_commissions_platform
+    state: inaccessible
+  - id: cs-27
+    url: https://www.reddit.com/r/Accounting/comments/1tc4eh4/looking_for_feedback_on_captivateiq_vs_everstage
+    state: inaccessible
+  - id: cs-28
+    url: https://www.reddit.com/r/FPandA/comments/1crtaeb/fpa_tools_to_calculate_any_commissions
+    state: snippet only
+  - id: cs-29
+    url: https://www.reddit.com/r/SalesOperations/comments/1qpm9ei/roast_my_plan
+    state: snippet only
+  - id: cs-30
+    url: https://www.reddit.com/r/business/comments/1obwix3/sales_software_to_pay_commissions
+    state: snippet only
+  - id: cs-31
+    url: https://www.g2.com/it/products/captivateiq/reviews?qs=pros-and-cons
+    state: partial excerpt
+  - id: cs-32
+    url: https://www.capterra.com/p/182174/CaptivateIQ/reviews/
+    state: partial excerpt
+  - id: cs-33
+    url: https://www.trustradius.com/compare-products/captivateiq-vs-varicent
+    state: partial excerpt
+  - id: cs-34
+    url: https://www.softwareadvice.co.nz/software/344116/captivateiq
+    state: partial excerpt
+  - id: cs-35
+    url: https://www.visdum.com/captivateiq-vs-visdum
+    state: partial excerpt
+  - id: cs-36
+    url: https://www.incentiveops.com/blog/captivateiq-alternatives
+    state: partial excerpt
+  - id: cs-37
+    url: https://www.linkedin.com/posts/incentiveops_salescompensation-revenueoperations-salesops-activity-7431842816940523520-g9T_
+    state: partial excerpt
+  - id: cs-38
+    url: https://www.quotapath.com/blog/everstage-alternatives/
+    state: partial excerpt
+  - id: cs-39
+    url: https://www.quotapath.com/blog/top-compensation-management-software-tools/
+    state: partial excerpt
+  - id: cs-40
+    url: https://www.xactlycorp.com/xactly-vs-captivateiq
+    state: partial excerpt
+  - id: cs-41
+    url: https://www.everstage.com/commission-software-comparison/everstage-vs-captivateiq
+    state: partial excerpt
+  - id: cs-42
+    url: https://www.captivateiq.com/blog/1-on-g2
+    state: partial excerpt
+  - id: cs-43
+    url: https://www.captivateiq.com/customers/harness
+    state: partial excerpt
+  - id: cs-44
+    url: https://sacra.com/c/captivateiq
+    state: partial excerpt
+  - id: cs-45
+    url: https://www.gartner.com/reviews/product/captivateiq
+    state: partial excerpt

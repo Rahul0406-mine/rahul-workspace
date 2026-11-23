@@ -1,0 +1,11 @@
+checked: '2026-11-14'
+findings:
+- {id: lu-f01, finding: 'The role is live, hybrid in France (two office days), published 2026-10-30. The record said remote unknown; resolved to hybrid.', claims: lu-c01 lu-c02 lu-c03, label: observed}
+- {id: lu-f02, finding: 'The record funding "$102M, Series C" is wrong as worded: Series C was 70 million dollars in 2020, about 100 million total (one trade site says 102 million total). The company is now majority owned by Bridgepoint (2024, 650 million dollar valuation) and merged with Beekeeper (2025, over 1 billion dollars). Funding is not a good size signal.', claims: lu-c05 lu-c06 lu-c07, label: observed and claimed}
+- {id: lu-f03, finding: 'Headcount 706 is unsupported. Best estimate is 600 plus for the combined company, claimed; the posting still says over 600 and the board widget 400.', claims: lu-c08, label: conflict}
+- {id: lu-f04, finding: 'The employer sells the platform the hire must build on. The role is customer zero for LumApps Agent Platform and Workflows, so internal agents are also a product showcase.', claims: lu-c09 lu-c17, label: inferred}
+- {id: lu-f05, finding: 'Both revenue operations builder roles opened together while the company integrates Beekeeper and Comeen, so go-to-market systems are being redesigned during a merger.', claims: lu-c14 lu-c15, label: inferred}
+- {id: lu-f06, finding: 'Analyst standing is contested by rivals: LumApps and Simpplr each cite a Forrester Wave ranking in their own favour. Neither report was read.', claims: lu-c10 lu-c11, label: conflict, claimed}
+- {id: lu-f07, finding: 'The category is moving from intranet to AI employee hub; every named rival and Microsoft are doing the same, so differentiation is unproven. Category beliefs: artificial intelligence agents in the intranet will be adopted by employees; frontline plus desk-based on one platform wins.', claims: lu-c09 lu-c10, label: inferred}
+- {id: lu-f08, finding: 'Customer complaints in excerpts concern customisation limits and missing features; rival claims of slow pages and read-only integrations are interested and unverified.', claims: lu-c12 lu-c13, label: claimed}
+- {id: lu-f09, finding: 'Gap for Rahul: 5+ years asked, deep retrieval and orchestration, degree bonus. Strong match on tools and responsibilities. Pay unknown.', claims: lu-c04, label: observed requirement, inferred gap}

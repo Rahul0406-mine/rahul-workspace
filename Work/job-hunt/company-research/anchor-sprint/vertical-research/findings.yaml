@@ -1,0 +1,9 @@
+checked: '2026-11-15T15:50:04'
+findings:
+- finding: This is a sourcing and commercial operations builder role. Assess responsibilities rather than assuming
+    outbound acquisition from the title.
+  label: observed source correction or explicit uncertainty
+- finding: Make the request-to-provisioning process fast and accurate, then anticipate renewals and related customer
+    needs.
+  label: employer request; not demonstrated failure
+limits: This batch completes first-pass reading artifacts, not the methodology study contract.

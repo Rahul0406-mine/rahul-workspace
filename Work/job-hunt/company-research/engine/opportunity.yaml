@@ -1,0 +1,37 @@
+company: Engine
+checked: '2026-11-19'
+review_status: first pass, no independent review
+role: Software Engineer - GTM Engineering
+posting_record: grnh.se/1cvhfcfy3us, first seen 2026-11-11 in The Shortlist; role title taken from the curated record, not from the employer page
+apply_url: https://grnh.se/1cvhfcfy3us (redirects to job-boards.greenhouse.io/engine/jobs/8046374003)
+status: closed or removed
+status_evidence: The redirect resolves to https://job-boards.greenhouse.io/engine/jobs/8046374003, which returns an error redirect to /engine?error=true. The public board API returns 404 Job not found for
+  id 8046374003 and does not list the id among 76 postings. observed 2026-11-19.
+role_text: 'Not recoverable: the posting was never saved and is gone. Responsibilities, location and pay are unknown for this exact role.'
+location: unknown for this role; Engine sibling roles are mostly Remote US
+pay: unknown for this role; sibling Senior Growth Engineer base 135,150 to 187,000 US dollars
+india_eligibility: unknown; sibling roles say Remote US and no source says India is allowed
+closest_open_roles:
+- title: Senior Growth Engineer
+  id: '7997352003'
+  url: https://job-boards.greenhouse.io/engine/jobs/7997352003
+  location: Remote - US
+  pay: 135,150 to 187,000 USD base
+  years_asked: 5+ years software engineering
+  note: 'Same function as the closed role: builds GTM tools, account sourcing signals, Salesforce data pipelines, experiments. Opens the Growth Engineering function.'
+- title: Sr. Business Systems Engineer
+  id: '8041625003'
+  url: https://job-boards.greenhouse.io/engine/jobs/8041625003
+  location: Remote - US
+  pay: 101,200 to 140,000 USD base
+  note: 'Engineering-led business systems for go-to-market: Salesforce, integrations, git and CI, AI in workflows, Cursor or Claude Code named.'
+- title: Sr. Marketing Automation Specialist
+  id: '7861153003'
+  url: https://job-boards.greenhouse.io/engine/jobs/7861153003
+  location: Remote - US
+  pay: 83,130 to 115,000 USD base
+  note: Customer.io campaigns, HTML and Liquid, data hygiene. Marketing operations, not engineering.
+fit_read: The exact role cannot be applied to. The company is a real, well funded Growth Engineering hirer, but the live sibling roles ask 5+ years of production engineering and Remote US. Treat as a watch,
+  not an application.
+checked_not_found:
+- A retry of the posting page on 2026-11-19 returned the error redirect again; no cached copy found by search.

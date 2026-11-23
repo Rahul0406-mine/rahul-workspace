@@ -1,0 +1,28 @@
+checked: "2026-11-19"
+ranking_rule: "Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or build (decision 237). All are conditional risks."
+label: "hypothetical, no company data; built on public pages only"
+problems:
+  - rank: 1
+    problem: "No signup-to-channel attribution and no measured funnel for the first paying customers"
+    size: 5
+    impact: 5
+    label: "inferred from the posting asking for this"
+    build: "An attribution and funnel tracker design: signup source capture, Stripe event join, weekly report of traffic, signups, activation, conversion. Working small version on a synthetic dataset. Does not prove anything about Tickpop's real numbers."
+  - rank: 2
+    problem: "Price 49 dollars against 5 to 19 dollar rivals with unclear proof of value"
+    size: 4
+    impact: 5
+    label: "observed pricing, inferred risk"
+    build: "A pricing and landing test plan with three variants and cost per paid customer target. Does not prove which wins."
+  - rank: 3
+    problem: "No outbound pipeline to South Asian solo founders and service businesses"
+    size: 4
+    impact: 4
+    label: "inferred"
+    build: "An n8n workflow: source leads, enrich, verify, sequence with human approval, sync to a Notion CRM, on public sample data."
+  - rank: 4
+    problem: "Trial has no end date, weak activation and win-back"
+    size: 3
+    impact: 4
+    label: "observed trial, inferred risk"
+    build: "Lifecycle automation map: welcome, activation, credit top-up, win-back across email and WhatsApp, on a sample."

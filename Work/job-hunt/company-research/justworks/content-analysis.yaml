@@ -1,0 +1,19 @@
+checked: '2026-11-19'
+limit: Justworks.com blog and newsroom pages returned HTTP 403 and were not read; findings come from search result titles and snippets. LinkedIn, X, podcast and video were not reached, and search found no evidence of a podcast.
+observed_from_snippets:
+- Blog: practical human resources, payroll and benefits guides (for example benefits trends for 2026, January 2026; top five human resources issues, March 2026; how to choose human resources software). Label observed (titles only).
+- Research and insights: a quarterly Small Business Index with the United States Chamber of Commerce drawing on more than 15,000 customers; hiring research from customer panels, including one on how AI affects small business hiring. Label claimed.
+- Webinars: a 2026 session on bringing the human resources technology stack into 2026 (February). Label observed (title).
+- Brand: a July 2026 brand platform on small business founders' emotional journeys, with agencies Quality Meats and Noble People. Label claimed.
+- Executive voice: newsroom op-eds (for example "The Kind of Speed Small Businesses Need"). Author unconfirmed.
+- Content hiring: Senior Copywriter, Social Media Lead, Senior Strategic Communications Manager and a Head of Customer Lifecycle Marketing are open. Observed.
+patterns:
+- Brand and research led content aimed at small business owners, plus guides for search capture.
+- Original customer data (index, panels) is a differentiator rivals' affiliate pages do not have.
+gaps_for_a_gtm_engineer:
+- Whether content is tied to lead scoring and lifecycle (read content, then triggered messaging) is not visible.
+- Search and answer engine share against affiliate comparison pages unmeasured.
+- The posting says marketers should launch campaigns without waiting on operations; the volume of campaigns behind that is not visible.
+angles_for_rahul_proof_of_work_posts:
+- Build a campaign quality assurance check on a public synthetic campaign (broken tracking parameters, missing consent) and post what it caught. Label hypothetical.
+- Show an inbound qualification and routing agent on sample data with explicit assumptions.

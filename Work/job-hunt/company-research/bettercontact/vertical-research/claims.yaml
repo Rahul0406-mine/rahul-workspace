@@ -1,0 +1,587 @@
+company: BetterContact
+written: '2026-11-12'
+note: 'Claims from public pages. Interest and retrieval state recorded per claim. Review fix pass 2026-11-12:
+  seven claims that rested on snippets were re-opened and re-based or marked weak; nine claims added for the
+  retry readings (G2 in Chrome, X, competitor own pages) and the second LinkedIn post. Retrieval inaccessible
+  for three Reddit threads; their text appears only through the aggregator quotes. Nothing here has been tested
+  by the assistant.'
+claims:
+- id: vr-bc-01
+  claim: 'Independent Reddit comments on BetterContact are modest in number: 38 kept of 77 mentions, 12 carrying
+    a rated view (6 positive, 1 mixed, 5 negative).'
+  entity: BetterContact
+  source_url_or_path: https://gtmranked.com/tools/bettercontact/
+  excerpt_or_locator: Evidence base paragraph and Evidence section
+  source_date: '2026-10-15'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: 'Counts come from an aggregator that also promotes its own pick; classification method is theirs.
+    Re-opened 2026-11-12: the 12 rated comments (6 positive, 1 mixed, 5 negative), the 29 of 100 score and
+    "roughly a third of all mentions promotional" are confirmed. The counts 38 kept of 77 mentions and 14 of
+    38 promotional were not visible in the re-read excerpt; they may mix two different bases (all mentions
+    versus kept comments), so quote only the confirmed figures.'
+  speaker: aggregator
+- id: vr-bc-02
+  claim: About a third of mentions were promotional or seeded (14 of 38 kept comments read as promotion, per
+    the aggregator), so reviews around this category are polluted by marketing.
+  entity: BetterContact
+  source_url_or_path: https://gtmranked.com/tools/bettercontact/
+  excerpt_or_locator: 'Evidence section: 14 of 38 comments read as promotion or coordinated seeding'
+  source_date: '2026-10-15'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: 'Aggregator judgement, not independently checked. Re-opened 2026-11-12: the 12 rated comments
+    (6 positive, 1 mixed, 5 negative), the 29 of 100 score and "roughly a third of all mentions promotional"
+    are confirmed. The counts 38 kept of 77 mentions and 14 of 38 promotional were not visible in the re-read
+    excerpt; they may mix two different bases (all mentions versus kept comments), so quote only the confirmed
+    figures.'
+  speaker: aggregator
+- id: vr-bc-03
+  claim: A recruiter on r/recruiting listed BetterContact, FullEnrich and Clay waterfalls as the most cost
+    effective options.
+  entity: BetterContact
+  source_url_or_path: https://gtmranked.com/tools/bettercontact/
+  excerpt_or_locator: Quote dated 2025-06-24 in In their own words
+  source_date: '2025-06-24'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: partial
+  limitation: Seen only as quoted by the aggregator; original thread not opened. Anonymous.
+  speaker: Reddit user
+- id: vr-bc-04
+  claim: A user on r/coldemail used BetterContact for a scraped list of CPAs and found it excellent, but said
+    mobile numbers dropped sharply after a cleanup under the Telephone Consumer Protection Act.
+  entity: BetterContact
+  source_url_or_path: https://gtmranked.com/tools/bettercontact/
+  excerpt_or_locator: Quote dated 2025-11-18, thread Anyone still using Bettercontact
+  source_date: '2025-11-18'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: partial
+  limitation: Quoted by the aggregator; thread fetch failed. Anonymous.
+  speaker: Reddit user
+- id: vr-bc-05
+  claim: 'Aggregator summary: long time users said accuracy dropped lately and speed feels behind newer tools
+    (late 2025 comments); others found it expensive and used it only as a last resort.'
+  entity: BetterContact
+  source_url_or_path: https://gtmranked.com/tools/bettercontact/
+  excerpt_or_locator: What users complain about
+  source_date: 2025-11 to 2026-01
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: partial
+  limitation: Summary of comments the aggregator cites; underlying comments not opened.
+  speaker: aggregator summarising Reddit users
+- id: vr-bc-06
+  claim: A r/b2bmarketing commenter recommended a waterfall of website scraping first, then a multi provider
+    application programming interface such as BetterContact, then pattern guessing plus verification, for an
+    estimated 50 to 70 percent email coverage.
+  entity: BetterContact
+  source_url_or_path: https://gtmranked.com/tools/bettercontact/
+  excerpt_or_locator: Quote dated 2026-04-14
+  source_date: '2026-04-14'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: partial
+  limitation: Quoted by the aggregator, truncated; estimate not backed by data.
+  speaker: Reddit user
+- id: vr-bc-07
+  claim: In a revenue operations community thread, one practitioner said both FullEnrich and BetterContact
+    would likely work, that more people use FullEnrich, but that quality was better on BetterContact for their
+    B2B SaaS lists; another said they did direct application programming interface integrations instead.
+  entity: BetterContact
+  source_url_or_path: https://community.revgenius.com/x/chat-revops/uwd9sd7xid35/building-a-programmatic-outbound-stack-with-claude
+  excerpt_or_locator: Comments by Jai T. dated 2026-03-09
+  source_date: '2026-03-09'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: One practitioner opinion, no figures.
+  speaker: practitioner
+- id: vr-bc-08
+  claim: The original poster in that thread believed FullEnrich covers contact and company data while BetterContact
+    looks contacts-only.
+  entity: BetterContact
+  source_url_or_path: https://community.revgenius.com/x/chat-revops/uwd9sd7xid35/building-a-programmatic-outbound-stack-with-claude
+  excerpt_or_locator: Original post, 2026-03-06
+  source_date: '2026-03-06'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: A belief about the product, not verified against BetterContact pages; company data enrichment
+    is listed by a review (the SyncGTM review, source S09).
+  speaker: prospective buyer
+- id: vr-bc-09
+  claim: The founder wrote that a big customer churned from BetterContact about six months before the post
+    because the user interface was scrappy, each enrichment took more than five minutes and there were bugs
+    and downtime; the customer came back after a rebuild.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/posts/roman-hipp_six-months-ago-one-of-our-biggest-customer-activity-7417957064745897984-EUzP
+  excerpt_or_locator: Post text
+  source_date: date not shown
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Founder framing a win; one customer, no numbers on churn. The post text was re-opened on 2026-11-12
+    and matches; the date is still not visible, only that it is recent (comments show 1d).
+  speaker: founder
+- id: vr-bc-10
+  claim: 'Competing vendor reviews repeat the same weaknesses: phone numbers cost 10 credits versus 1 for an
+    email, large lists process slowly, a started enrichment cannot be cancelled, Gmail and Yahoo addresses
+    are excluded, coverage is weaker outside the United States, United Kingdom and Western Europe.'
+  entity: BetterContact
+  source_url_or_path: https://syncgtm.com/blog/bettercontact-review
+  excerpt_or_locator: 'SyncGTM review: downsides, limitations table and data quality sections, opened in full
+    2026-11-12. SalesRobot, Enjyn, Grou and LeadsForge pages matched only as snippets.'
+  source_date: 2026-03-16 to 2026-08-12
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read (SyncGTM page); other matching pages snippet only
+  limitation: Re-based 2026-11-12 on the SyncGTM page, which states every point. Written by a competing vendor;
+    repetition across sites does not mean independent testing. The G2 reading (vr-bc-24) confirms only slow
+    lookups, no cancel and personal emails excluded from customers; the phone cost and weak coverage points
+    are not confirmed by customers (vr-bc-25).
+  speaker: competing vendors
+  rebased_2026-11-12: 'yes'
+- id: vr-bc-11
+  claim: G2 shows BetterContact at 4.8 of 5 from 43 reviews. In the first 10 reviews, which load without signing
+    in, reviewers praise coverage, support responsiveness, verification and value; they name a slower application
+    programming interface, occasional bugs, wanting more integrations and wanting a country filter for mobile
+    numbers.
+  entity: BetterContact
+  source_url_or_path: https://www.g2.com/products/bettercontact/reviews
+  excerpt_or_locator: Reviews page read in Chrome during the retry, first 10 of 43; see vr-bc-24 for the quotes
+  source_date: 2026-02 and earlier (dated reviews on the page)
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read in Chrome, 10 of 43 reviews; not re-confirmable on 2026-11-12 (direct fetch
+    returned 403)
+  limitation: Re-based on the direct Chrome reading, not search highlights. Only 10 of 43 reviews were visible;
+    nine of those ten are 4.5 or 5 stars. The earlier line "reviewers praise accuracy" is replaced by coverage
+    and verification, which is what the ten reviews say. Review sites may skew positive; one source says 93
+    percent are five star.
+  speaker: G2 reviewers
+  rebased_2026-11-12: 'yes'
+- id: vr-bc-12
+  claim: 'Pricing as stated by the company: Starter 15 dollars for 200 credits, Pro from 49 dollars for 1,000
+    credits, Enterprise from 799 dollars; email 1 credit, mobile 10; charged only when valid data is found.'
+  entity: BetterContact
+  source_url_or_path: https://bettercontact.rocks/pricing/
+  excerpt_or_locator: Plan cards and credit explanation, opened 2026-11-12
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Re-based on the company pricing page (earlier version quoted GTM Ranked second hand). A company
+    statement of offers, not of delivered results.
+  speaker: company
+- id: vr-bc-13
+  claim: A LeadLoft video reviewer tested BetterContact lead search on several contacts, got "no leads found"
+    and called it a recurring theme, unsure if the cause was the database, and said it may be better for enrichment
+    than search.
+  entity: BetterContact
+  source_url_or_path: https://www.youtube.com/watch?v=UyexEFBB-yg
+  excerpt_or_locator: Transcript around 0:52 to 1:01; video description
+  source_date: '2025-12-30'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read (transcript)
+  limitation: 'Re-based 2026-11-12: the transcript shows several contacts tested, not one; the "just another
+    database, unproven on quality" wording of the earlier claim was not found, so it is removed. Made by a
+    competitor selling an all in one tool; 231 views; a small test.'
+  speaker: competitor
+  rebased_2026-11-12: 'yes'
+- id: vr-bc-14
+  claim: A competitor founder (Findymail) posted that after taking rows Findymail could not find, a six provider
+    Clay waterfall added only 2 percent more emails, about 60 of 3,000, cost about 2,500 Clay credits, and
+    30 of the 60 were wrong.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/posts/valentin-wln_waterfall-email-enrichment-is-a-scam-activity-7214244012537298944-ozJC
+  excerpt_or_locator: Post text
+  source_date: '2024-07-03'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: Author sells a rival; one self run test on Clay, not BetterContact; two years old. He says waterfall
+    may make more sense for phone numbers. Re-opened 2026-11-12 and confirmed (2,500 credits, 30 of 60 wrong).
+  speaker: competitor founder
+- id: vr-bc-15
+  claim: A practitioner in the same post thread said an Apollo plan gave about 70 percent emails, halved to
+    35 to 40 percent after validation, and that Clay waterfalls were expensive.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/posts/valentin-wln_waterfall-email-enrichment-is-a-scam-activity-7214244012537298944-ozJC
+  excerpt_or_locator: Comment by Rik Renzenbrink 2024-07-04
+  source_date: '2024-07-04'
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: partial
+  limitation: Seen in the search highlight only; single comment.
+  speaker: practitioner
+- id: vr-bc-16
+  claim: A 42 Agency report states that even leading waterfalls land around 48 percent usable email rates after
+    bounces and wrong domain errors, against 87 to 95 percent marketing claims, citing a competitor benchmark.
+  entity: BetterContact
+  source_url_or_path: https://intel.42agency.com/prospecting-data-sentiment/
+  excerpt_or_locator: Section 4, match rate is a vanity number
+  source_date: '2026-06-26'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: 'The benchmark is by Dropcontact, a rival; the report says the figures are directional. The 48.3
+    percent figure is stated for FullEnrich, not BetterContact. Re-opened 2026-11-12: the report calls the
+    figures directional and says the 87 to 95 percent claims are affiliate sourced.'
+  speaker: agency citing a competitor benchmark
+- id: vr-bc-17
+  claim: The same report classes waterfall enrichment (Clay, FullEnrich, BetterContact) as a layer that owns
+    no data and routes across providers, with credit cost unpredictability as its defining failure mode, and
+    says it found no verified named practitioner quote on FullEnrich accuracy.
+  entity: BetterContact
+  source_url_or_path: https://intel.42agency.com/prospecting-data-sentiment/
+  excerpt_or_locator: Layer table and FullEnrich entry
+  source_date: '2026-06-26'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: Agency opinion; BetterContact specific entry not read in full. Speaker is an agency, not a practitioner
+    or a customer.
+  speaker: agency
+- id: vr-bc-18
+  claim: A practitioner on r/gtmengineering said a waterfall is just conditional branching, and that a provider
+    returning its best guess never looks empty, so the chain stops on a bad answer without any signal.
+  entity: BetterContact
+  source_url_or_path: https://www.reddit.com/r/gtmengineering/comments/1taxqof/any_waterfall_enrichment_providers_that_are
+  excerpt_or_locator: Comment by Infinite_Object_9174, 21 days before the page was read
+  source_date: 2026-10
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: Anonymous; thread does not name BetterContact; the commenter may also promote a product. Anonymous;
+    counted as weak evidence.
+  speaker: Reddit user
+- id: vr-bc-19
+  claim: Providers in this category often draw from overlapping sources, which limits what a later provider
+    can add; it is better to measure verified incremental coverage and cost per accepted value.
+  entity: BetterContact
+  source_url_or_path: https://discolike.com/blog/waterfall-enrichment-fallacy/
+  excerpt_or_locator: Why source overlap matters; Measure verified incremental coverage
+  source_date: '2026-07-12'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: Author sells a rival company discovery product; states overlap may not be total. Re-opened 2026-11-12
+    and confirmed.
+  speaker: competitor
+- id: vr-bc-20
+  claim: A practitioner post argued that enrichment platforms earn from credits consumed and high match rates
+    while their product promise is accuracy, so the incentive favours returned fields over correct ones; charging
+    only for verified records reduces credit use.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/posts/nithy_leadenrichment-dataquality-leadgeneration-activity-7460995310035709953-rYcx
+  excerpt_or_locator: Post text
+  source_date: '2026-05-15'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read (guest view, 2026-11-12)
+  limitation: 'Re-based: post text confirmed. Opinion; the figures (80 to 85 percent single source cap, 15
+    percent bounces) come from other vendor blogs the post links, not from tests.'
+  speaker: practitioner
+  rebased_2026-11-12: 'yes'
+- id: vr-bc-21
+  claim: A vendor blog argued that waterfall vendors optimise for volume, lack employment verification and
+    give no provenance for each value, so errors cannot be traced to a provider.
+  entity: BetterContact
+  source_url_or_path: https://revenuebase.ai/blog/waterfall-data-vendors-are-poisoning-your-ai-agents
+  excerpt_or_locator: Perverse incentive and untraceable errors sections
+  source_date: '2025-11-19'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: 'Re-based 2026-11-12: the page makes the volume incentive, missing provenance and no employment
+    verification arguments. Author (founder and chief executive of a verified database vendor) is interested.
+    It does not mention BetterContact by name, so it is category level.'
+  speaker: competitor
+  rebased_2026-11-12: 'yes'
+- id: vr-bc-22
+  claim: Competitor reviews say BetterContact gives little manual control over provider order (SyncGTM), and
+    one reviewer (Breakcold) says it has an incentive to try the cheapest providers first.
+  entity: BetterContact
+  source_url_or_path: https://syncgtm.com/blog/bettercontact-review
+  excerpt_or_locator: SyncGTM limitations table (no manual control over provider order); Breakcold waterfall
+    section (cheapest tools first)
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read (SyncGTM and Breakcold)
+  limitation: 'WEAK. Re-based 2026-11-12. The earlier claim that reviews say BetterContact shows no vendor
+    per record or freshness is NOT confirmed: neither page says it, and the Grou and Enrow pages were not opened.
+    Keep that as an inference from absence. Incentive point is a reviewer inference; reviewers are a competing
+    vendor and a customer relationship management vendor.'
+  speaker: vendor reviewers
+  rebased_2026-11-12: weak, one competing vendor source
+- id: vr-bc-23
+  claim: An independent practitioner article says a waterfall raises coverage, not accuracy, and that provider
+    order changes cost for roughly the same coverage.
+  entity: BetterContact
+  source_url_or_path: https://ivristech.com/waterfall-enrichment/
+  excerpt_or_locator: Key Takeaways
+  source_date: '2026-08-20'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: Re-based 2026-11-12. Single author; no BetterContact specific data. The earlier "Dropcontact
+    style" framing is removed because the article does not cite Dropcontact in the key takeaways.
+  speaker: practitioner
+  rebased_2026-11-12: 'yes'
+- id: vr-bc-24
+  claim: 'In the first 10 G2 reviews read in Chrome, customers themselves name these gaps: slow lookups (the
+    application programming interface is slower than others; several minutes to find an email), personal emails
+    excluded, no country filter for mobile numbers, no way to cancel a processing run (two reviewers across
+    G2 and the Leadsforge quote), occasional bugs and glitches during updates, interface polish, and a wish
+    for more integrations.'
+  entity: BetterContact
+  source_url_or_path: https://www.g2.com/products/bettercontact/reviews
+  excerpt_or_locator: Reviews page, first 10 reviews, quotes recorded in product-gaps.yaml g2_direct_reading
+  source_date: 2026-02-16 and earlier
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read in Chrome, 10 of 43 reviews; 403 on re-fetch 2026-11-12
+  limitation: Only 10 of 43 reviews loaded without sign in; selection by G2 ordering, not random. G2 invites
+    reviews, so users who stayed are over represented. Quotes are in the retry notes, not re-read in the fix
+    pass.
+  speaker: G2 reviewers
+- id: vr-bc-25
+  claim: 'The same 10 G2 reviews do not confirm three things competitor blogs say: the ten credit cost of a
+    phone number is not complained about, support is praised ("the team is reactive", "awesome support") rather
+    than called poor, and coverage is called a strength rather than a gap.'
+  entity: BetterContact
+  source_url_or_path: https://www.g2.com/products/bettercontact/reviews
+  excerpt_or_locator: Same reading; not_confirmed_by_customers_on_g2 in product-gaps.yaml
+  source_date: 2026-02-16 and earlier
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read in Chrome, 10 of 43 reviews; 403 on re-fetch 2026-11-12
+  limitation: Absence in 10 of 43 reviews is weak evidence of absence. The poor support quote that competitors
+    repeat was not among the ten.
+  speaker: G2 reviewers
+- id: vr-bc-26
+  claim: About 40 X posts from 2023 to 2026 about BetterContact are practitioner posts, mostly praise and stack
+    lists; none complains about a specific defect. People name it as a phone number tool and as one step in
+    a stack next to Clay, Findymail, Prospeo and LeadMagic, and as the most affordable platform in one list.
+    Several posters are affiliate partners and one says so.
+  entity: BetterContact
+  source_url_or_path: https://x.com/search?q=bettercontact&f=live
+  excerpt_or_locator: X search results, live tab, read in Chrome
+  source_date: 2023 to 2026
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read in Chrome during the retry; individual post links not recorded; not re-read
+    in the fix pass
+  limitation: Search results are not a sample; affiliates are mixed in; no counts of how many posts were affiliate.
+  speaker: X practitioners and affiliates
+- id: vr-bc-27
+  claim: An X post with about 20 thousand views mapping 35 European GTM companies lists BetterContact as Phone
+    Number Data.
+  entity: BetterContact
+  source_url_or_path: https://x.com/search?q=bettercontact&f=live
+  excerpt_or_locator: Market map post
+  source_date: date not recorded
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: read in Chrome during the retry; post link not recorded
+  limitation: One post; author not recorded; views are not buyers.
+  speaker: X poster
+- id: vr-bc-28
+  claim: An X post with about 14 thousand views tells readers to stop paying a markup for waterfall tools and
+    chain providers on their own server in the order GetLeads, Icypeas, Prospeo, LeadMagic, FullEnrich, Findymail,
+    BetterContact, Datagma, Apollo. BetterContact is one link in the chain.
+  entity: BetterContact
+  source_url_or_path: https://x.com/search?q=bettercontact&f=live
+  excerpt_or_locator: Do it yourself chain post
+  source_date: date not recorded
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: read in Chrome during the retry; post link not recorded
+  limitation: One post; the author may sell something; views are not adopters. It shows a threat shape, not
+    its size.
+  speaker: X poster
+- id: vr-bc-29
+  claim: Reading each competitor own about and pricing page in the retry confirmed or corrected at least one
+    field for 36 of 45 long list entries (19 with corrections); 9 could not be read or showed nothing. Founded
+    year, headcount and funding were rarely on the pages.
+  entity: BetterContact
+  source_url_or_path: https://www.clay.com/about
+  excerpt_or_locator: About and pricing pages listed per entry as verified_from in competitors-long-list.yaml
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read in the retry for 36 of 45; four re-opened in the fix pass (Clay, Persana,
+    Knowlee, FullEnrich)
+  limitation: Company pages are claims by the company; stage figures stay unconfirmed. Counts are the assistant
+    own tally.
+  speaker: companies
+- id: vr-bc-30
+  claim: 'Persana own pricing page shows a banner: "Our next chapter: We are joining forces with Rox". It may
+    no longer be an independent small company.'
+  entity: BetterContact
+  source_url_or_path: https://www.persana.ai/pricing
+  excerpt_or_locator: Page banner
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: The banner gives no terms or date; it is not clear whether Persana is acquired or partnering.
+  speaker: company
+- id: vr-bc-31
+  claim: Knowlee own about page describes a company brain platform deployed in 3 to 4 weeks by a team between
+    Milan and San Francisco; it shows no price. The 499 euro a month figure in the long list came from a Knowlee
+    blog roundup, not from its about page.
+  entity: BetterContact
+  source_url_or_path: https://www.knowlee.ai/about
+  excerpt_or_locator: About page
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: The price may appear on another Knowlee page that was not opened; only the about page was read
+    in the fix pass.
+  speaker: company
+- id: vr-bc-32
+  claim: A second practitioner LinkedIn post argues that putting the cheapest per credit tool first makes teams
+    pay twice for misses, recommends a flat fee coverage provider first and stopping at the first hit, and
+    says the number of tools matters less than their order.
+  entity: BetterContact
+  source_url_or_path: https://www.linkedin.com/posts/cantimagur_a-bad-enrichment-decision-is-building-your-activity-7526239222568022017-Epqc
+  excerpt_or_locator: Post text
+  source_date: 2026 (date not shown)
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read (guest view)
+  limitation: BetterContact is not named in the extract. The author recommends LeadOcean first, so he has an
+    interest. Echoes the cost per match and provider order points in vr-bc-23.
+  speaker: practitioner
+- id: vr-bc-33
+  claim: The 87 to 95 percent email find rate is reported by SyncGTM as BetterContact own claim. A 99.5 percent
+    accuracy figure that appeared in the first pass findings is not stated on any page read in this research
+    and is removed.
+  entity: BetterContact
+  source_url_or_path: https://syncgtm.com/blog/bettercontact-review
+  excerpt_or_locator: Quick answer and data quality sections
+  source_date: 2026-09
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: opened and read
+  limitation: SyncGTM also says G2 reviewers report 87 to 95 percent find rates; that G2 statement was not
+    confirmed in the 10 reviews read. No independent test.
+  speaker: competing vendor
+- id: customer-story-vangates
+  claim: Vangates describes a fragile internal waterfall, scaling burden and invalid-data charges; reports
+    three times more valid data on time and forty percent lower enrichment cost.
+  entity: See claim text
+  source_url_or_path: https://bettercontact.rocks/case-study/michael-ewald-vangates/
+  excerpt_or_locator: Written challenge, selection and result sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: customer quote published by company
+  retrieval_status: opened and read
+  limitation: Published account, not independently verified.
+  evidence_tier: secondhand claim
+- id: customer-story-teamup
+  claim: TeamUp describes missing mobile numbers and reports a thirty-seven percent pipeline increase. Its
+    narrative of two conversations per two hundred dials is not the same baseline as its 3.8 percent connect-rate
+    figure; do not reconcile them silently.
+  entity: See claim text
+  source_url_or_path: https://bettercontact.rocks/case-study/teamup/
+  excerpt_or_locator: Written challenge, selection and result sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: customer quote published by company
+  retrieval_status: opened and read
+  limitation: Published account, not independently verified.
+  evidence_tier: secondhand claim
+- id: customer-story-playbook
+  claim: The Playbook Agency describes scattered subscriptions and weak coverage; reports twenty-eight percent
+    more valid enrichment and forty-seven percent faster campaign launch.
+  entity: See claim text
+  source_url_or_path: https://bettercontact.rocks/case-study/abbas-the-playbook-agency/
+  excerpt_or_locator: Written challenge, selection and result sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: customer quote published by company
+  retrieval_status: opened and read
+  limitation: Published account, not independently verified.
+  evidence_tier: secondhand claim
+- id: customer-story-c17
+  claim: C17 Lab describes inaccurate phone data and reports connection rates between twelve and twenty percent.
+    Some result labels include a plus sign; do not interpret them as percentage-point lift.
+  entity: See claim text
+  source_url_or_path: https://bettercontact.rocks/case-study/enzo-carasso-c17-lab/
+  excerpt_or_locator: Written challenge, selection and result sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: customer quote published by company
+  retrieval_status: opened and read
+  limitation: Published account, not independently verified.
+  evidence_tier: secondhand claim
+- id: customer-story-outbound-catalyst
+  claim: Outbound Catalyst describes scripts and provider maintenance; reports ninety percent enrichment and
+    more than two hours of weekly operating time saved.
+  entity: See claim text
+  source_url_or_path: https://bettercontact.rocks/case-study/olivier-tytgat-outboundcatalyst/
+  excerpt_or_locator: Written challenge, selection and result sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: customer quote published by company
+  retrieval_status: opened and read
+  limitation: Published account, not independently verified.
+  evidence_tier: secondhand claim
+- id: customer-story-throxy
+  claim: Throxy describes sample validation, campaign testing and staged rollout over six days; reports more
+    than ten percent additional untouched leads and twenty percent more meetings.
+  entity: See claim text
+  source_url_or_path: https://bettercontact.rocks/case-study/pablo-ramos-throxy-yc-x25/
+  excerpt_or_locator: Written challenge, selection and result sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: customer quote published by company
+  retrieval_status: opened and read
+  limitation: Published account, not independently verified.
+  evidence_tier: secondhand claim
+- id: customer-story-genesy
+  claim: Genesy describes provider rate limits, verification and billing burden; reports an eleven-day rollout
+    and sixty thousand dollars saved on an internal data engineer. Savings basis and counterfactual not independently
+    established.
+  entity: See claim text
+  source_url_or_path: https://bettercontact.rocks/case-study/kai-brandt-genesy-ai/
+  excerpt_or_locator: Written challenge, selection and result sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: customer quote published by company
+  retrieval_status: opened and read
+  limitation: Published account, not independently verified.
+  evidence_tier: secondhand claim
+- id: customer-story-kwanzoo
+  claim: Kwanzoo describes supplementing rather than fully replacing existing contracted providers; reports
+    a nine-day rollout and eighty-six percent average valid enrichment.
+  entity: See claim text
+  source_url_or_path: https://bettercontact.rocks/case-study/mani-iyer-kwanzoo/
+  excerpt_or_locator: Written challenge, selection and result sections
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: customer quote published by company
+  retrieval_status: opened and read
+  limitation: Published account, not independently verified.
+  evidence_tier: secondhand claim
+- id: review-sample-reopened
+  claim: G2 page exposes a 43-review header and ten visible entries. Customer text praises support and coverage
+    and requests faster processing, cancellation, personal email domains, country filtering and more integrations.
+  entity: See claim text
+  source_url_or_path: https://www.g2.com/products/bettercontact/reviews
+  excerpt_or_locator: Visible review entries
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: independent customer statement
+  retrieval_status: opened and read
+  limitation: Convenience sample; customer statements unverified; no full population or prevalence inference.
+  evidence_tier: secondhand claim

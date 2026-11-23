@@ -1,0 +1,42 @@
+checked: '2026-11-13'
+gaps:
+- gap: Live location and sync reliability for telematics data
+  actor: fleet manager
+  step: data capture
+  claims: fv-13 fv-14
+  evidence_strength: one first hand review plus a third party review
+  competing_explanation: Fleetio is a maintenance system by design, and sync issues may belong to the GPS provider
+  next_test: Check Fleetio's integration documentation and status page
+  current_feature_check: not checked against the live changelog or documentation
+- gap: Downtime is not tracked well in service history
+  actor: maintenance manager
+  step: reporting
+  claims: fv-14
+  evidence_strength: one reviewer
+  competing_explanation: May have been fixed by newer reports
+  next_test: Check the changelog
+  current_feature_check: not checked against the live changelog or documentation
+- gap: Parts reorder levels, laptop barcode scanning, part number cross reference
+  actor: parts manager
+  step: inventory
+  claims: fv-14
+  evidence_strength: one reviewer, Software Advice, vendor replied elsewhere
+  competing_explanation: Premium tier may include parts features
+  next_test: Check plan comparison and help center
+  current_feature_check: not checked against the live changelog or documentation
+- gap: Setup effort for deep controls
+  actor: new customer
+  step: onboarding
+  claims: fv-16
+  evidence_strength: interested rival summarising reviews
+  competing_explanation: Paid onboarding and free training exist
+  next_test: Read G2 reviews directly (sign in limit)
+  current_feature_check: not checked against the live changelog or documentation
+- gap: No public accuracy or error rate for AI approvals
+  actor: buyer
+  step: trust
+  claims: fv-08 fv-09 fv-10
+  evidence_strength: company claims only
+  competing_explanation: Customers raising limits (250 to 2,000 dollars) suggests trust
+  next_test: Look for independent tests
+  current_feature_check: not checked against the live changelog or documentation

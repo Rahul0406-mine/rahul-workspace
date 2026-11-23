@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+claims:
+- {id: ns-c01, claim: The GTM Engineer role is open now, evidence: 'observed, listed on board 2026-11-14, updated 2026-10-29', source: s-01}
+- {id: ns-c02, claim: The posting does not state onsite, hybrid or remote, evidence: 'observed, text and board fields read', source: s-01}
+- {id: ns-c03, claim: Base pay 120,000 to 200,000 US dollars, evidence: observed, source: s-01}
+- {id: ns-c04, claim: Nscale is an artificial intelligence cloud and graphics processor infrastructure company, evidence: 'observed, own homepage', source: s-04}
+- {id: ns-c05, claim: Series C of 2 billion dollars at 14.6 billion valuation announced 2026-03-09, evidence: 'claimed, company release, confirmed by many outlets', source: 's-05, s-13'}
+- {id: ns-c06, claim: 3.36 billion dollar convertible notes round led by Third Point in September 2026, evidence: 'claimed, trade press', source: s-06}
+- {id: ns-c07, claim: Initial public offering registration filed about 2026-09-18 on the New York Stock Exchange, evidence: 'claimed, several outlets agree; filing not opened', source: s-08}
+- {id: ns-c08, claim: First half 2026 revenue 140.6 million dollars and net loss 1.02 billion, evidence: 'claimed, secondary press reading the filing', source: 's-07, s-08'}
+- {id: ns-c09, claim: Total contract value 103.4 billion dollars with Microsoft and Anthropic about 85 percent, evidence: 'claimed, secondary press; one outlet gives 2.6 billion as active value, which is the live portion', source: 's-07, s-08'}
+- {id: ns-c10, claim: Glomfjord site has a six-month delay and about 6.4 megawatts live, with customer penalties, evidence: 'claimed, one lower tier outlet quoting the filing; single source', source: s-07}
+- {id: ns-c11, claim: The Anthropic contract was not yet financed at filing, evidence: 'claimed, two secondary outlets', source: 's-07, s-08'}
+- {id: ns-c12, claim: Nscale agreed to acquire Anyscale announced 2026-07-30 for about 1.65 billion reported, evidence: 'claimed, terms undisclosed by company', source: s-10}
+- {id: ns-c13, claim: Headcount is somewhere between 380 and about 700, evidence: 'conflict, third party estimates only', source: s-12}
+- {id: ns-c14, claim: Only 20 percent would recommend the company, evidence: 'unverified, TrueUp panel with no sample size; one Glassdoor review calls culture hollow while rating 5.0', source: s-12}
+- {id: ns-c15, claim: The GTM organization and its revenue systems are new, evidence: 'claimed by posting ("does not exist yet") and inferred from five or more GTM leadership and enablement roles posted July to October 2026', source: 's-01, s-02'}
+- {id: ns-c16, claim: Publishes about one post a week in busy periods, mostly industry thought pieces, evidence: 'observed, blog index about 84 posts since February 2024, none between 2025-12-19 and 2026-03-10', source: s-09}
+- {id: ns-c17, claim: Customers named on homepage logos include Microsoft, Meta, Google, OpenAI, NVIDIA, evidence: 'claimed, logos only, relationships not described; OpenAI withdrew from two Stargate projects per press', source: 's-04, s-08'}

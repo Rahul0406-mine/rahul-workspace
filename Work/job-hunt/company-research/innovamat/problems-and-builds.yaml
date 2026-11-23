@@ -1,0 +1,55 @@
+checked: '2026-11-14'
+ranking_rule: size and impact on the company only; difficulty and Rahul's experience
+  never lower a problem or build (decision 237). All are conditional, inferred from
+  the posting and public excerpts.
+problems:
+- rank: 1
+  problem: Revenue systems built from no-code flows and hybrid profiles across Salesforce,
+    Iterable, billing and the classroom platform must now support a larger company
+    in nine countries and a new United States motion
+  size: 5
+  impact: 5
+  evidence: claimed in the posting, inferred scale
+  build: An integration reliability layer for the revenue systems, with retries, idempotency,
+    error alerts, a data drift monitor and an incident log, starting with one flow
+    between the customer platform and the classroom platform
+- rank: 2
+  problem: United States district sales needs data and routing that differ from Spanish
+    school sales (adoption calendars, state lists, district contacts, coaching capacity)
+  size: 4
+  impact: 5
+  evidence: observed roles, inferred
+  build: A district account and adoption calendar feed that joins state adoption data
+    to the customer platform and routes accounts to partnership managers
+- rank: 3
+  problem: Efficacy claims are a core selling point; the inspected study is limited
+    and the wider evidence base was not fully searched
+  size: 4
+  impact: 4
+  evidence: observed study
+  build: A claims library with source, sample and limits attached, used by sellers
+    and templates so copy never overstates
+- rank: 4
+  problem: Account level product and classroom platform usage may not reach sales,
+    success and finance in one view
+  size: 4
+  impact: 4
+  evidence: inferred
+  build: Usage to renewal risk scoring and tasks in the customer platform
+- rank: 5
+  problem: Consistent public numbers (2,600 versus 3,300 schools, 500,000 versus 720,000
+    students)
+  size: 2
+  impact: 3
+  evidence: observed difference, probably timing
+  build: A dated fact sheet used by every template
+bounded_review_corrections:
+  scope: Conditional wording and selection only; not a full study pass
+  superseded_wording:
+  - earlier_wording: Efficacy claims are a core selling point and the evidence is
+      a single moderate study with reservations
+    current_wording: Efficacy claims are a core selling point; the inspected study
+      is limited and the wider evidence base was not fully searched
+  commercial_need: unverified
+  ranking: Size and impact scores retained as conditional stakes; no evidence confidence
+    discount

@@ -1,0 +1,52 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: sticky-stack
+miro_pages: '29'
+source:
+  kind: from_scratch
+  notion_prompts: []
+  note: 'written from scratch: no Notion prompt covers this frame; built from the board frame content line in company-study.yaml.'
+slots_used:
+- company
+- company_site
+- proof_and_integrations
+- product_description
+- customer_stories
+- pricing_facts
+- frame_research_output
+- research_output
+- competitors
+research_prompt:
+  role: Product researcher looking for what makes it hard for a customer to leave [company].
+  goal: 'Collect public evidence of switching cost around [company]: integrations, stored data, workflows built
+    on it, contracts, training, ecosystem and standards it supports.'
+  inputs:
+  - company
+  - company_site
+  - proof_and_integrations
+  - product_description
+  - customer_stories
+  - pricing_facts
+  rules:
+  - 'Evidence only: an integration list, an export page, a contract term on a pricing or terms page, a customer
+    story that describes a migration.'
+  - For each item write what the customer would lose by leaving and how easy export or exit is, as stated on the
+    page.
+  - If a source says nothing about exit, write unknown; do not assume lock in.
+  - 'Include the opposite too: anything that makes leaving easy.'
+  output_format: 'A table: stickiness element, what a customer would lose, exit ease as stated, source link, claim
+    id, evidence type; plus a list of things that make leaving easy.'
+analysis_prompt:
+  role: Analyst judging how sticky [company] is, from evidence only.
+  goal: From the researched elements, say how hard it looks to leave [company] and which element carries most of
+    it.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - competitors
+  rules:
+  - Judgement is a hypothesis with a reason; low evidence means thin, not low stickiness.
+  - Say which competitor could pull a customer away and through which element, if the competitor rows support it.
+  - State what evidence would change the judgement.
+  output_format: One paragraph of judgement labelled hypothesis, the carrying element, a list of weak points, and
+    the evidence that would change the view.

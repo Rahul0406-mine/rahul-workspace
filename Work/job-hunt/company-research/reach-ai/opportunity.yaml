@@ -1,0 +1,21 @@
+company: Reach AI
+role: Founding GTM Engineer
+checked: '2026-11-19'
+open_now:
+  status: open, listed
+  evidence: Ashby board query 2026-11-19 lists id 9062a5a8 with isListed true, published 2026-10-29 (observed). Posting page returned HTTP 200. The application form itself was not read (script rendered), so a hidden closure is not excluded.
+apply_url: https://jobs.ashbyhq.com/reachai/9062a5a8-2d46-4fa8-8739-ed9ed8498d99
+location:
+  board: Lisbon, workplace type OnSite, remote flag false
+  text: In person in Lisbon, regular travel to the US, possible New York later. For exceptional candidates elsewhere, relocation support including visa sponsorship where possible. Fully remote is not the default, discussed case by case if fit is undeniable.
+  rule: location never rejects a role; remote is a stated exception only
+pay: "not stated on the board or in the text; equity described as massive upside (claimed). Tag: pay unknown."
+india_eligibility: unknown; visa sponsorship offered where possible for exceptional candidates (claimed), no source on India specifically
+reports_to: Jose Velez, chief executive
+north_star: outbound pipeline and meeting-to-opportunity conversion; primary metric qualified meetings the chief executive takes
+tools_named: Clay, Smartlead, HeyReach, Apollo, Instantly, Attio
+owns: outbound engine; sales systems and revenue operations; partnerships, events and growth loops (free tools, audits, calculators)
+does_not_own: content strategy, brand, inbound (a Growth Marketer owns that)
+internal_contradiction: "the opening paragraph lists LinkedIn thought leadership, workshops and content as methods, while the role section excludes content strategy and inbound. Inferred: content is a channel the person feeds, not owns."
+years_asked: none stated; asks for having built a pipeline engine from zero
+fit_notes: Matches the target title and stack (Clay, outbound, CRM, free tools). Rahul has no prior paid experience; proof of work (a working Clay outbound and Attio style pipeline demo) is the lever. Not assessed beyond that.

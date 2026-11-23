@@ -1,0 +1,5 @@
+checked: '2026-11-19'
+files:
+- file: ashby-board.json
+  what: Ashby public job board interface response for the fonio board, fetched 2026-11-19 11:14 UTC with compensation included. Lists 88 open postings. The GTM Engineer entry is id f1b58a35-d9c9-43bb-958a-c1496329b991.
+note: Web pages were read through the fetch tool and summarised by it; they were not saved as raw files. See vertical-research/sources.yaml for the list.

@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+limit: LinkedIn, X, YouTube and podcasts were not reached; no founder or company social feed was read. The blog index renders without script as an empty list, so a dated recent sample could not be built; the sitemap dates are a rebuild stamp.
+sample:
+- {item: '15 Best Simpplr Alternatives for Enterprise Intranets in 2026', date: 2026-02-05, read: full via fetch summary, type: comparison post, label: observed}
+- {item: 'Agent Hub press release', date: 2025-11-06, read: full via fetch summary, type: press release, label: observed}
+- {item: 'LumApps Companion and Workvivo and Simpplr alternatives posts', date: unknown, read: titles in search results, type: comparison}
+blog:
+  size: about 644 English blog addresses in the sitemap (observed count)
+  themes: comparison and alternatives posts, what is an employee hub, intranet guides, replace SharePoint, templates (sick leave policy, onboarding checklist), recognition news
+  label: observed titles only
+grade: mixed, inside a tiny sample. The one post read is promotional and names no Simpplr facts or prices. Search capture through alternatives posts is the visible tactic. Not assessed for audience fit beyond that.
+evidence_that_could_change_this: the last ten dated posts, LinkedIn cadence of the company page and the chief executive, webinar and event schedule
+gaps_for_a_go_to_market_engineer:
+- No evidence read of how comparison traffic is routed, scored or handed to sellers
+content_angles_for_rahul:
+- A teardown design of how an alternatives post visitor could be enriched and routed, stated as a design, not a claim about LumApps internals

@@ -1,0 +1,46 @@
+checked: '2026-11-15T15:50:04'
+coverage: Owning-source rival offer pass plus explicit blocked or recalled candidates; current pricing, funding
+  and stage details incomplete.
+alternatives:
+- name: LinkedIn Recruiter
+  offer: Candidate sourcing with Hiring Assistant
+  source: https://business.linkedin.com/hire/recruiter
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: Apna
+  offer: India job marketplace with employer hiring route
+  source: https://apna.co/
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: WorkIndia
+  offer: Hiring marketplace emphasizing staff and blue-collar roles
+  source: https://www.workindia.in/
+  label: claimed
+  similarity: Only a partial segment overlap with technology recruiting; stage similarity unknown
+  funding: not checked
+- name: Naukri
+  offer: India recruitment marketplace candidate
+  source: https://www.naukri.com/
+  label: recalled
+  similarity: Owning-page access restricted; current detailed offer not read
+  funding: not checked
+- name: Instahyre
+  offer: Technology hiring candidate
+  source: https://www.instahyre.com/
+  label: unknown
+  similarity: Owning-page fetch failed; current offer not certified
+  funding: not checked
+- name: Traditional recruitment agency
+  offer: Human recruiter service paid on hiring
+  source: null
+  label: inferred
+  similarity: Service-budget alternative to Hire360
+  funding: not checked
+- name: Internal recruiter
+  offer: Employer-owned candidate sourcing and screening
+  source: null
+  label: inferred
+  similarity: Substitute; platform tools can complement internal staff
+  funding: not checked

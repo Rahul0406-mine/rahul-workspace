@@ -1,0 +1,21 @@
+checked: '2026-11-14'
+company_key: ciridae
+posting_id: jobs.ashbyhq.com:7d44aeaa-f41d-4060-8769-7622c3fdc1e8
+title: GTM Engineer
+department: GTM
+open_now: yes. Listed (isListed true) on the board feed on 2026-11-14 (observed, s-02)
+published: 2026-10-10 per board feed; the posting record's first_seen is 2026-11-04 (a curator date). Use the board date.
+apply_page: https://jobs.ashbyhq.com/ciridae/7d44aeaa-f41d-4060-8769-7622c3fdc1e8/application (address from the board feed; the form itself was not opened, so its fields and any work authorization question are unknown)
+workplace: Onsite. Board workplaceType OnSite, isRemote false, location San Francisco. The posting text has no remote or hybrid wording. (observed, s-02)
+pay: not stated on the board feed or in the posting text (observed absence)
+reports_to: not stated
+measured_on: Positive reply rate, meetings booked, pipeline sourced by outbound (observed)
+buyers: "Executives at mid-market companies: chief executives, chief financial officers, operating partners (observed)"
+experience_asked: Three or more years running outbound or growth systems at business software companies between seed and about 50 million dollars annual recurring revenue, including one build from zero (observed)
+proof_asked: Yes. A running automation or agent in production, outbound campaigns with reply and meeting numbers, an attribution dashboard, A/B testing at scale, event campaigns (observed)
+tools_named: Monaco (agentic customer relationship management, live since September 2026), Clay, Explorium, n8n, Zapier, Claude Code, Python, TypeScript, SQL, GA4, Google Search Console
+title_class: core GTM Engineer (decision 210)
+india_eligibility: unknown. No source says.
+location_note: Location alone does not reject the role. Onsite San Francisco with no stated visa position is a blocker to check, not a rejection.
+fit_gaps: Three plus years in the field and a production agent, a CRM build and deliverability work are asked; Rahul has no field experience. The posting also asks for a portfolio, which Rahul's content project can supply.
+status: research case, needs clarification. No application drafted. No outreach.

@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+limit: 'Reached: komodohealth.com home page and news page (headlines only). Not reached: the blog or insights pages in full, LinkedIn and X for the company and leaders, YouTube, webinar pages. This is a thin read.'
+company_site:
+  message: 'Healthcare AI and real world data; Healthcare Map plus Marmot; auditable, reproducible outputs.'
+  proof_style: 'Logos, three named customer testimonials (Alnylam, Merck, Novo Nordisk), one outcome claim (study timelines from six months to a weekend), counts of records and patients.'
+  label: observed, claimed
+news_page:
+  pattern: 'Third party coverage and awards: NCQA partnership (August 2026), TIME list (September 2026), Fierce award, SiliconANGLE finalist, interviews. Almost no company authored posts listed.'
+  label: observed
+  implication: 'Public voice leans on press and awards. Content produced by the marketing team itself was not found in this pass.'
+what_the_posting_says_about_content_work:
+  items:
+    - 'Website content agents for messaging alignment and search opportunity are planned; people approve every publish.'
+    - 'Technical search optimization, schema markup and accessibility are in scope.'
+  label: observed
+rahul_content_angles:
+  - 'A design for a human approved content agent that reads a WordPress site through its API and drafts messaging fixes. Published as a design with a small demo, not as a claim about Komodo internals.'
+  - 'A short write up of how to join web form and campaign parameter data to HubSpot and Salesforce without losing consent state.'
+  - 'A comparison of how healthcare data vendors state their proof (record counts versus method notes), as analysis of public pages.'

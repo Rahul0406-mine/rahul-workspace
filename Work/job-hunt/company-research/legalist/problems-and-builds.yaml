@@ -1,0 +1,26 @@
+note: "Ranked by size and impact only (decision 237). All builds are hypothetical, built on public data, and prove only method, not Legalist results. No Legalist internal data is claimed."
+items:
+  - rank: 1
+    problem_ref: lf-01
+    problem: "Reaching institutional investors"
+    build: "Hypothetical investor target list from public sources (endowment and foundation public filings), enriched and scored in Clay with a documented scoring rule"
+    does_not_prove: "Legalist target accounts, response rates, or regulatory suitability of this outreach"
+    caution: "Fund marketing is regulated; the build stops at a list and a scoring method, no outreach"
+  - rank: 2
+    problem_ref: lf-02
+    problem: "Scoring origination targets"
+    build: "Hypothetical workflow that takes public federal contractor registrations and public court filings, resolves entity names, and scores likely funding need"
+    does_not_prove: "That any such signal predicts a funded deal"
+  - rank: 3
+    problem_ref: lf-03
+    problem: "Entity matching on legal and government names"
+    build: "A small matching and cleaning workflow with a measured match rate on a public sample, written up with failures shown"
+    does_not_prove: "Performance on Legalist data"
+  - rank: 4
+    problem_ref: lf-04
+    problem: "Deliverability monitoring"
+    build: "A checklist and monitoring sheet design, no sending"
+  - rank: 5
+    problem_ref: lf-05
+    problem: "Attribution from outbound to funded deal"
+    build: "A stage model with long deal cycle handling, shown on synthetic data and labelled synthetic"

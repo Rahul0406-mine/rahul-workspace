@@ -1,0 +1,54 @@
+checked: '2026-11-19'
+claims:
+- id: cy-c01
+  claim: The GTM Engineer role is open now
+  evidence: observed, Ashby board isListed true, published 2026-11-13, queried 2026-11-19
+  source: s-01
+- id: cy-c02
+  claim: The role is on site in Vilnius, with two home days after probation
+  evidence: observed
+  source: s-01
+- id: cy-c03
+  claim: Salary 2600 to 3400 euro gross a month
+  evidence: observed in text
+  source: s-01
+- id: cy-c04
+  claim: Hiring company is CyberCare of Tesonet (cybercare.cc), not the United States staffing firm
+  evidence: inferred from agreement of posting text, board and homepage; strong
+  source: s-01, s-03, s-04
+- id: cy-c05
+  claim: AI agents are being launched as a standalone product
+  evidence: claimed, posting only; no public product page or launch found
+  source: s-01, s-03
+- id: cy-c06
+  claim: Agents proven for NordVPN, Surfshark and Oxylabs
+  evidence: claimed; Oxylabs absent from the homepage client list; clients are group siblings
+  source: s-01, s-03
+- id: cy-c07
+  claim: 2.5 million inquiries automated, 4.7 million resolutions a year, 85 percent satisfaction
+  evidence: claimed, company; other sources give different case volumes
+  source: s-03, s-08
+- id: cy-c08
+  claim: Nord Security reached 75 percent automation and 86 percent satisfaction
+  evidence: claimed, vendor story, second hand
+  source: s-07
+- id: cy-c09
+  claim: Headcount 370 to 450 plus
+  evidence: claimed, conflicting
+  source: s-01, s-08
+- id: cy-c10
+  claim: First GTM Engineer; a Head of Go-to-Market exists
+  evidence: claimed, posting
+  source: s-01
+- id: cy-c11
+  claim: The company has no outside customers for the AI product yet
+  evidence: inferred from success target to land first customers in 12 months
+  source: s-01
+- id: cy-c12
+  claim: Competitors Sierra, Decagon, Fin and Ada are heavily funded; Decagon 4.5 billion dollar valuation, Sierra 15 billion in May 2026, Salesforce acquiring Fin
+  evidence: claimed, comparison blogs, figures conflict (Sierra 10 billion also cited; Fin deal date conflicts)
+  source: s-09
+- id: cy-c13
+  claim: India remote eligibility
+  evidence: unknown, on site role, no visa statement
+  source: s-01

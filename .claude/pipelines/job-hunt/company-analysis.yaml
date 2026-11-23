@@ -1,0 +1,125 @@
+name: company-analysis
+project: job-hunt
+version: 3
+updated: '2026-11-11'
+tags:
+- recommended final pipeline and workaround
+purpose: Explain how the business works, list every problem, pick the few that matter, and design company-specific solutions
+  or decide none.
+trigger: Research verdict is ready or bounded in the manifest and Rahul asks for the analysis.
+upstream_pipelines:
+- company-research
+inputs:
+- name: Study contract
+  path: .claude/checklists/company-study.yaml
+  required: true
+  made_by: Rahul and Claude
+- name: Manifest
+  path: Work/job-hunt/company-research/<company>/study/manifest.yaml
+  required: true
+  made_by: company-research
+- name: Dossier
+  path: Work/job-hunt/company-research/<company>/study/research.yaml
+  required: true
+  made_by: company-research
+responsible: main session
+skills: []
+tools:
+- .machine/scripts/check-company-study.py
+templates:
+- .claude/templates/company-study.template.yaml
+steps:
+- name: Check the manifest and the evidence
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  - Work/job-hunt/company-research/<company>/study/manifest.yaml
+  does: Run the checker for the analysis stage. Read the claims and competitors the manifest names. Recheck any consequential
+    fact that may be stale.
+  writes: []
+  check: Checker passes; limits of the research are written down.
+- name: Reconstruct the commercial system
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: Trace arrival to expansion with actor, input, action, owner, rule, tool, output and status per connection. Separate
+    product, studio and parent levels where they exist.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/commercial-system.yaml
+  check: Each connection is observed, claimed, inferred, proposed or unknown.
+- name: List every problem
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: Write the full problem inventory with company facts, rival explanations and evidence that would disprove each.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/problem-inventory.yaml
+  check: At least three candidates when evidence allows; stage patterns not treated as facts.
+- name: Challenge and return for evidence
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: Attack the favourite problem. If missing facts could change the choice, write research requests (assumption, disproving
+    evidence, likely source, choice affected), run company-research in the same study, then rerun only what changed.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/research-requests.yaml
+  check: Each request is concrete with an end condition; private-evidence gaps give a bounded or defer verdict.
+- name: Select problems and design solutions
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: Select one to three problems or none with reasons. For each, compare do nothing, manual fix and the proposal; run
+    the specificity test; write three separate tests.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/solutions.yaml
+  check: Swapping the company name breaks the proposal; unexecuted tests stay proposals.
+- name: Write what it means for Rahul
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  - .claude/docs/job-hunt.md
+  does: Map posting requirements to evidence, gap or unknown. Name the one proof-of-work to share first. Quote and obey the
+    contact rule.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/rahul-use.yaml
+  check: No claim about Rahul beyond confirmed answers; nothing sent.
+- name: Write analysis.md and run the gate
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: Write analysis.md as a supporting section and analysis.yaml. Update the analysis in Work/job-hunt/master_docs/<company>.md without duplicating the reading copy. Fill the analysis gate items in gate.yaml.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/analysis.md
+  - Work/job-hunt/master_docs/<company>.md
+  - Work/job-hunt/company-research/<company>/study/analysis.yaml
+  check: No fail and no untouched analysis item.
+- name: Independent review and handoff
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: A fresh reviewer agent checks evidence, rival explanations, specificity and test separation. Fix, re-review, set the
+    analysis verdict, update the master document review status and run the checker.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/review-analysis.yaml
+  - Work/job-hunt/company-research/<company>/study/manifest.yaml
+  check: python3 .machine/scripts/check-company-study.py <manifest> --stage presentation passes.
+output:
+- path: Work/job-hunt/master_docs/<company>.md
+  format: md
+- path: Work/job-hunt/company-research/<company>/study/commercial-system.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/study/problem-inventory.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/study/solutions.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/study/rahul-use.yaml
+  format: yaml
+- path: Work/job-hunt/company-research/<company>/study/analysis.md
+  format: md
+- path: Work/job-hunt/company-research/<company>/study/analysis.yaml
+  format: yaml
+approval: Internal study only. Nothing is sent, posted, applied or contacted; Rahul sends anything that reaches a person.
+failure_and_retry: 'Contract gap loop: two retry rounds per question, two failed review rounds then stop and show Rahul both.
+  Never invent missing facts.'
+done_when: Selected problems pass the specificity and test checks, or the verdict is defer or no-build; the reviewer passed.
+evidence: Work/job-hunt/company-research/<company>/study/manifest.yaml

@@ -1,7 +1,0 @@
-id: 9a3083b9-64f8-46dc-bf2b-1eedd1e79432
-started: 2026-10-11T20:49:13
-title:            # set with scripts/save-conversation.ps1 -Slug <title> (or /wrap-up); renames the folder
-projects: []      # job-hunt, content-creation, none
-tasks: []
-status: open      # open | closed
-tokens:           # written by scripts/save-conversation.ps1

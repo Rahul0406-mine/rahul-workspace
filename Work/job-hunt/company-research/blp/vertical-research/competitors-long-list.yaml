@@ -1,0 +1,36 @@
+checked: '2026-11-14'
+note: Built from the buyer job (automate supplier invoice and order documents into an enterprise resource planning system), not from the company list. Only the first two routes were used; no competitor own page was opened, so every row is snippet only or list only. Stage (founding, funding, size) is mostly unconfirmed; none is a confirmed peer.
+routes: [analyst shortlist (Forrester Wave announcement, s09), data vendor list (CB Insights, s08), vendor roundups (search results), BLP own coverage naming what it replaces (Pulse 2 snippet)]
+long_list:
+- {name: Basware, route: analyst shortlist, role: accounts payable and purchase to pay suite, state: name only in s09, stage: unconfirmed}
+- {name: Coupa, route: analyst shortlist, role: spend management suite, state: name only, stage: unconfirmed}
+- {name: Esker, route: analyst shortlist, role: order to cash and procure to pay document automation, state: name only, stage: unconfirmed}
+- {name: Rossum, route: analyst shortlist, role: document artificial intelligence for invoices, state: name only, stage: unconfirmed}
+- {name: Medius, route: analyst shortlist, role: accounts payable automation, state: name only, stage: unconfirmed}
+- {name: Ivalua, route: analyst shortlist, role: source to pay suite, state: name only, stage: unconfirmed}
+- {name: Tradeshift, route: analyst shortlist, role: supply chain payments and invoicing, state: name only, stage: unconfirmed}
+- {name: Zip, route: analyst shortlist, role: procurement orchestration, state: name only, stage: unconfirmed}
+- {name: Ramp, route: analyst shortlist, role: spend and bill pay, state: name only, stage: unconfirmed}
+- {name: Emburse, route: analyst shortlist, role: expense and accounts payable, state: name only, stage: unconfirmed}
+- {name: Newgen Software, route: analyst shortlist, role: process and content platform, state: name only, stage: unconfirmed}
+- {name: Quadient, route: analyst shortlist, role: accounts payable automation, state: name only, stage: unconfirmed}
+- {name: Serrala, route: analyst shortlist, role: finance automation, state: name only, stage: unconfirmed}
+- {name: xSuite, route: analyst shortlist, role: invoice automation strongly tied to SAP in the German market (our knowledge, not from the source read), state: name only, stage: unconfirmed, note: likely the closest in the buyer region; verify}
+- {name: Springtime Technologies, route: analyst shortlist, role: not described in sources read, state: name only, stage: unconfirmed}
+- {name: Whitevision, route: data vendor list, role: financial administration and invoice document processing, founded 2005 Breda Netherlands, state: list text only, stage: older, small to mid unknown}
+- {name: Blumatix Intelligence, route: data vendor list, role: artificial intelligence for accounts payable, founded 2016 Salzburg Austria, state: list text only, stage: unconfirmed, note: DACH neighbour}
+- {name: Doosty, route: data vendor list, role: order and invoice management for business to business, state: list text only}
+- {name: SenseTask, route: data vendor list, role: document classification and workflow automation, state: list text only}
+- {name: BotMinds, route: data vendor list, role: no-code agentic platform for workflow and documents, state: list text only}
+- {name: BLU DELTA, route: data vendor list, role: document capture and processing, state: list text only}
+- {name: Conexiom, route: data vendor list, role: order automation for manufacturing and distribution, founded 2005 Vancouver, state: list text only}
+- {name: Acodis, route: data vendor list, role: document extraction, state: name only}
+- {name: zoolo, route: data vendor list, role: no-code data extraction, state: list text only}
+- {name: Optical character recognition plus robotic process automation plus scripts built in house, route: BLP own coverage (BLP says it replaces this mix), role: substitute, state: Pulse 2 snippet}
+- {name: Enterprise resource planning vendors native features (for example SAP), route: inference from the overlay model, role: substitute and platform risk, state: not searched; unconfirmed}
+- {name: Shared service centre staff doing manual invoice entry, route: buyer job, role: do nothing or manual alternative, state: inferred}
+detailed_subset:
+  chosen: [xSuite, Blumatix Intelligence, Whitevision, manual work and in house chains]
+  reason: nearest by region and buyer (German speaking mid market with enterprise resource planning systems). None opened; a comparison table on offer, price and proof cannot be written yet.
+  missing: own pages, pricing and proof for each; the Forrester report body
+not_invented: yes; no competitor was added without a source or an explicit inference label

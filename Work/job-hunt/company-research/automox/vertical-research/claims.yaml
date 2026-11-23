@@ -1,0 +1,46 @@
+checked: '2026-11-19'
+claims:
+- id: ax-c01
+  claim: "The Go-To-Market Engineer role is open now"
+  evidence: "observed, Greenhouse board lists it, published and updated 2026-11-10, apply form live"
+  source: s-01, s-03
+- id: ax-c02
+  claim: "Automox sells cloud-native endpoint management for Windows, macOS and Linux, aimed at IT and security teams"
+  evidence: observed
+  source: s-02
+- id: ax-c03
+  claim: "Pay is 150000 to 160000 USD base plus bonus, equity and benefits"
+  evidence: observed
+  source: s-03
+- id: ax-c04
+  claim: "Location is Remote - US, no hiring in California or New York metro, no visa sponsorship, background check required"
+  evidence: observed
+  source: s-03
+- id: ax-c05
+  claim: "Role sits in the Growth team in Marketing and serves Sales, Professional Services, Alliances and Marketing"
+  evidence: observed
+  source: posting description
+- id: ax-c06
+  claim: "Automox ships a hosted Model Context Protocol server (3.0, 2026-08-19) and the role asks to build and host such servers for internal systems"
+  evidence: "claimed, company; posting observed"
+  source: s-07, posting description
+- id: ax-c07
+  claim: "Justin Talerico, former chief marketing officer, became chief executive officer on 2025-05-15"
+  evidence: "claimed, company press release"
+  source: s-06
+- id: ax-c08
+  claim: "Company reports 362 percent three year return, 4 month payback (IDC study January 2025) and 4.6 of 5 on Gartner Peer Insights"
+  evidence: "claimed, company home page, study sponsorship not verified"
+  source: s-02
+- id: ax-c09
+  claim: "Funding about 152.6 million dollars total, Series C 110 million led by Insight Partners; headcount 201 to 500"
+  evidence: "claimed, third party, dates unclear"
+  source: s-05
+- id: ax-c10
+  claim: "Only two roles are open on the board, one for this role and one for a Software Engineer on the Agent Team"
+  evidence: observed
+  source: s-01
+- id: ax-c11
+  claim: "The company runs a Marketing led hiring path for a builder, reporting line not stated"
+  evidence: inferred from department text
+  source: posting description

@@ -1,0 +1,89 @@
+checked: '2026-11-14'
+purpose: The same researcher argued the strongest case against each top problem and its build, as a skeptical
+  investor would, in two rounds. No independent reviewer ran.
+tests:
+- problem_id: lz-p01
+  conclusion: Agentic repositioning against Datadog is the largest conditional stake
+  round_1:
+    attack: Every observability vendor says agentic; this is category noise, not a Logz.io specific problem.
+      Swap New Relic in and the problem reads identically.
+    result: 'Partly holds. The scale threat and the agentic repositioning are shared with New Relic (the
+      New Relic study ranks growth pressure from Datadog first). What is specific here: Logz.io is a much
+      smaller company with a 99 million dollar published funding history, an unnamed largest customer,
+      and agent pricing on tokens.'
+  round_2:
+    attack: Even if specific, no marketing hire can change it; it is a product and capital issue.
+    result: Holds. A go to market engineer cannot fix product accuracy; the problem stays at rank 1 by
+      size and impact but carries no build proposal for Rahul.
+  status: 'survives narrowed: it is a context problem, not a build target'
+  evidence_for:
+  - lz-c07
+  - lz-c15
+  - lz-c22
+  evidence_against:
+  - lz-c15 shows a very large customer chose the product
+- problem_id: lz-p02
+  conclusion: Four meters and surcharges may make bills hard to forecast
+  round_1:
+    attack: Consumption pricing is industry standard and the company offers fixed cost subscriptions;
+      buyers can predict spend.
+    result: Holds in part. Fixed cost option claimed on Logz.io page; the title stays conditional.
+  round_2:
+    attack: No customer words say the bill is confusing; only a rival (Atatus) and a review summary say
+      bills spike.
+    result: Holds. Evidence is weak and interested. Rank stays because size and impact are scored on stakes,
+      but the label is claimed and the first task is real customer words.
+  status: 'survives narrowed: wording uses may'
+  evidence_for:
+  - lz-c08
+  - lz-c09
+  - lz-c10
+  - lz-c11
+  evidence_against:
+  - lz-c14 notes a fixed cost annual option
+- problem_id: lz-p03
+  conclusion: The marketing to sales handoff and account-based engine is being built from nothing for
+    2027
+  round_1:
+    attack: The posting says build from the ground up, but a company this age very likely already runs
+      HubSpot and Salesforce; the posting proves requested work, not a missing process.
+    result: 'Holds. The wording stays hypothetical: it is a new engine or a rebuild, unknown which. Only
+      three roles open and a Head of Business Operations hiring alongside.'
+  round_2:
+    attack: A hybrid Tel Aviv role with partner teams in revenue operations will be filled by a local
+      candidate with three or more years of HubSpot work; a build by Rahul does not change who is hired.
+    result: Partly holds. That is a fit and access risk, not a defect in the problem. The problem stays;
+      the build is sized as a proof of work that could be shared, not a promise of being hired.
+  status: survives, with fit risk stated
+  evidence_for:
+  - lz-c04
+  - lz-c05
+  - lz-c06
+  evidence_against:
+  - lz-c06 shows only three roles, no sign of a larger go to market build out
+- problem_id: lz-p05
+  conclusion: Trial and website signals may not reach sellers with context for a developer led product
+  round_1:
+    attack: The posting asks for intent signals from target accounts, not trial users; this may be pure
+      account based marketing and the trial may be handled by product led tooling already.
+    result: Holds in part. The posting names intent, website and engagement signals but not trial or product
+      usage. The problem is narrowed to website and engagement signals on target accounts.
+  round_2:
+    attack: Without real signal volume and a conversion baseline, any rule is guesswork.
+    result: Holds. The first step is to ask what signals exist and their volume; synthetic events only
+      prove the rules run.
+  status: survives narrowed
+  evidence_for:
+  - lz-c04
+  evidence_against:
+  - no mention of trial usage in the posting
+specificity_test:
+  method: Swap New Relic, Coralogix or Datadog into each problem.
+  result:
+    lz-p01: Fails specificity (shared with New Relic); kept as context only
+    lz-p02: 'Partly specific: four meters including a tokens meter, a monthly premium of 1.2 times and
+      an overage of 1.4 times; other vendors have similar patterns'
+    lz-p03: 'Specific to this posting: marketing side owns up to the handoff, revenue operations owns
+      Salesforce, HubSpot centred stack, event workflows'
+    lz-p05: Shared with any developer led vendor; the build shape depends on the target account lists
+      and events named in the posting

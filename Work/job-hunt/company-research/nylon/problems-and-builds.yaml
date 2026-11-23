@@ -1,0 +1,33 @@
+checked: "2026-11-19"
+ranking_rule: "Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures."
+problems:
+  - rank: 1
+    problem: "Three-market and soon four-market outbound with a very small go-to-market team: lists, enrichment, consent rules across the Privacy Act, Australian Privacy Principles and UK GDPR, and a CRM that must be trusted by reps in several countries."
+    size: 5
+    impact: 5
+    label: "observed (posting asks for it) and inferred"
+    build: "A working small outbound data pipeline on public data: professional body register to enriched list in Clay, with a waterfall of verification, deduplication, a consent flag per region, and a clean push into a CRM with an object and field design. Labelled hypothetical, public data only."
+  - rank: 2
+    problem: "Incumbents (Thomson Reuters, LexisNexis, Harvey, Blue J) are launching AI research in the same markets and have the content and the contracts."
+    size: 5
+    impact: 4
+    label: "claimed, search excerpts"
+    build: "A competitor tracker for sellers: what each rival launched in New Zealand, Australia and the United Kingdom, pricing, and objections, with source links kept current."
+  - rank: 3
+    problem: "Trust is the product but accuracy claims rely on a self-run benchmark; a single public error would be costly."
+    size: 4
+    impact: 5
+    label: "claimed, inferred"
+    build: "A proof library design: collect customer-approved citations and comparisons by practice area as sales assets. Design only; needs product access."
+  - rank: 4
+    problem: "Pricing is changing and deep research credits add a usage layer to a per-seat model, so upgrade timing from Starter to Adviser is hard to see."
+    size: 3
+    impact: 4
+    label: "observed"
+    build: "A usage to upgrade signal feed: product usage joins the CRM so accounts nearing credit limits route to a rep. Design only; needs product data."
+  - rank: 5
+    problem: "Public content stopped after October 8 and does not reach buyers searching for outbound tools or practice questions."
+    size: 3
+    impact: 3
+    label: "observed"
+    build: "A content calendar of search questions practitioners ask, linked to the benchmark and comparison pages."

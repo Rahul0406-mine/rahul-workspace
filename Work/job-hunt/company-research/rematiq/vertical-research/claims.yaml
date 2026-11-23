@@ -1,0 +1,58 @@
+checked: '2026-11-19'
+claims:
+- id: rm-c01
+  claim: "The GTM Engineer role is open now"
+  evidence: "observed, Ashby board lists it, listed true, published 2026-10-13, queried 2026-11-19"
+  source: rm-s04
+- id: rm-c02
+  claim: "The role is in Berlin, hybrid by text (about four office days) and OnSite by board label"
+  evidence: "observed, conflict between two fields"
+  source: rm-s04, rm-s05
+- id: rm-c03
+  claim: "No pay is published"
+  evidence: "observed, posting and board show none"
+  source: rm-s05
+- id: rm-c04
+  claim: "REMATIQ sells artificial intelligence compliance software to medical device and life science companies"
+  evidence: "observed on company site; product claims are claimed"
+  source: rm-s01
+- id: rm-c05
+  claim: "Seed round of 5.4 million euros, April 2025, led by Project A"
+  evidence: "claimed by company and investor, repeated by several news items"
+  source: rm-s06, rm-s07
+- id: rm-c06
+  claim: "No round after the seed was found"
+  evidence: "inferred from absence in search; the posting says the company is preparing its next stage of scale"
+  source: rm-s05, rm-s07
+- id: rm-c07
+  claim: "Philips, Siemens Healthineers, B. Braun and Novartis are customers"
+  evidence: "claimed, posting; Philips and B. Braun have published quotes; site logos for others are unlabelled"
+  source: rm-s05, rm-s01, rm-s06
+- id: rm-c08
+  claim: "Efficiency gains of 70, 93 and 74 percent in three workflows"
+  evidence: "claimed, company site, not independently verified"
+  source: rm-s01
+- id: rm-c09
+  claim: "Target of 20 million dollars annual recurring revenue without growing headcount at the same pace"
+  evidence: "claimed, posting; current revenue unknown"
+  source: rm-s05
+- id: rm-c10
+  claim: "This is the first GTM Engineer and the function does not yet exist"
+  evidence: "claimed, posting"
+  source: rm-s05
+- id: rm-c11
+  claim: "The company has a go-to-market team with business development representatives, sales, marketing and a head of sales on HubSpot"
+  evidence: "claimed, posting wording; only one sales job (enterprise account executive) is open on the board"
+  source: rm-s05, rm-s04
+- id: rm-c12
+  claim: "Sales is enterprise, long cycle and heavy on security questionnaires and requests for proposal"
+  evidence: "inferred from the responsibilities list and the customer names"
+  source: rm-s05
+- id: rm-c13
+  claim: "Founders are David Boutellier and Florian Scherer"
+  evidence: "claimed, investor post and press"
+  source: rm-s06, rm-s07
+- id: rm-c14
+  claim: "Philips case study page exists on the site"
+  evidence: "claimed, linked in the site navigation; the address tried returned 404 and the page itself was not read"
+  source: rm-s01, rm-s11

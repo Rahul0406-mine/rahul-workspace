@@ -1,0 +1,7 @@
+checked: '2026-11-14'
+note: hypotheses; no customer reviews were reached, so none is observed
+gaps:
+- {id: ws-g01, gap: Public proof is thin, headline outcome figures on the home page render blank and one case study (Trustpilot 85 percent) carries the claim, label: observed blanks, claimed result}
+- {id: ws-g02, gap: Pricing and security evidence are not on the pages read, so buyers must book a demo to learn them, label: observed absence}
+- {id: ws-g03, gap: Product surface is widening fast (Docs, Teams, Connectors, ChatGPT), which raises the load on documentation, enablement and routing of many integration partners, label: inferred}
+- {id: ws-g04, gap: Category pressure from larger funded rivals moving in-house, label: claimed}

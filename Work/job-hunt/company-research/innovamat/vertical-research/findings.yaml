@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+findings:
+- id: in-f01
+  finding: The role is a software engineering job for revenue operations, not an outbound or growth job. It asks for 5+ years of developers experience, Apex, integrations and incident handling. Title says GTM, content says systems engineer.
+  evidence: observed
+- id: in-f02
+  finding: The company says its revenue systems have been run by hybrid profiles with no-code logic that it calls spaghetti, and it wants testing, observability and reliability. That is a stated pain.
+  evidence: claimed, posting
+- id: in-f03
+  finding: The company is scaling in the United States after the California adoption (November 2025) and the New Jersey study (May 2026), and its open roles include district partnerships, a US relocation strategy role and instructional coaches. Operations load rises with each new market, billing regime and school district process.
+  evidence: observed roles, inferred load
+- id: in-f04
+  finding: "Efficacy evidence is real but modest and company hosted: effect size 0.24 on about 460 students in two districts, authors flag reservations. Evidence for ESSA rates it promising. This is a selling asset and a claim risk if sales copy overstates it."
+  evidence: observed
+- id: in-f05
+  finding: Selling is to schools and districts by sales cycle, state adoption lists and instructional coaching, so go to market data (district records, adoption calendars, renewals) differs from software as a service self serve data.
+  evidence: inferred from roles and adoption material
+- id: in-f06
+  finding: "Not reached: site pages, pricing, reviews, employee sentiment, annual accounts. A first pass only."
+  evidence: observed gap

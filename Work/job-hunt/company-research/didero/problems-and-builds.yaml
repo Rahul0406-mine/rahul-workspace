@@ -1,0 +1,97 @@
+checked: "2026-11-14"
+ranking_rule: "Rank equals size plus impact; ties go to impact, then size, then order found. Difficulty and evidence never move a rank. Scores describe conditional stakes, not demonstrated loss (decision 237)."
+problems:
+  - id: di-p1
+    rank: 1
+    title: "Well funded rivals and incumbents may reach feature parity on direct spend agents before Didero's two week deployment lead matters"
+    size: 5
+    size_reason: "Touches the core product value and the whole market position."
+    impact: 5
+    impact_reason: "If true, it threatens the growth trajectory; Sacra names this as the key question."
+    evidence_label: claimed
+    who_hurt: "Didero sales and investors"
+    rival_explanation: "Rivals mostly sell sourcing or indirect spend; direct materials work may stay a separate job."
+    disproving_evidence: "A rival feature page showing purchase order and supplier follow up agents live, or none after checking documentation."
+    unknown_exposure: "Win and loss data not public."
+  - id: di-p2
+    rank: 2
+    title: "Proof that agents act safely inside customer systems may rest only on company and investor statements, and customer counts are stated in conflicting units"
+    size: 4
+    size_reason: "Affects every evaluation stage for a product that acts inside the enterprise resource planning system."
+    impact: 4
+    impact_reason: "Moves enterprise conversion and risk of lost deals."
+    evidence_label: observed (conflict), unknown (independent proof)
+    rival_explanation: "Enterprise buyers use references privately; reviews are rare."
+    disproving_evidence: "Independent references, review pages or a security page with audit detail."
+  - id: di-p3
+    rank: 3
+    title: "Outbound account selection across three offices and many manufacturing and distribution segments may not yet be a repeatable system"
+    size: 4
+    size_reason: "Pipeline across the main acquisition channel in three cities."
+    impact: 4
+    impact_reason: "A repeatable system could move qualified opportunities, the headline metric for a company just funded for go-to-market expansion."
+    evidence_label: inferred (from the role and open postings)
+    rival_explanation: "A sales team may already run strong outbound; the hire may extend it."
+    disproving_evidence: "Pipeline source mix, which the posting does not give; the first interview would show it."
+  - id: di-p4
+    rank: 4
+    title: "Nine case studies across eight industries may not give a buyer in one segment a close reference"
+    size: 4
+    size_reason: "Touches the second half of the sales funnel for every segment."
+    impact: 3
+    impact_reason: "Clear improvement of one metric (reference to demo conversion) if true."
+    evidence_label: observed (spread), unknown (effect)
+    rival_explanation: "Spread may show product breadth and strength."
+    disproving_evidence: "Conversion by segment, not public."
+  - id: di-p5
+    rank: 5
+    title: "No public price may slow self qualification of buyers"
+    size: 3
+    size_reason: "One stage, evaluation."
+    impact: 3
+    impact_reason: "Possible measurable effect on demo requests."
+    evidence_label: observed absence, claimed range
+    rival_explanation: "Common in the category; rivals show none."
+    disproving_evidence: "Demo request data."
+  - id: di-p6
+    rank: 6
+    title: "Public content may speak to procurement leaders while operators who run purchase orders by email are the daily users"
+    size: 3
+    size_reason: "One channel."
+    impact: 3
+    impact_reason: "Possible lift in qualified inbound."
+    evidence_label: inferred, titles only
+    rival_explanation: "Leaders sign the contract."
+    disproving_evidence: "Reading post bodies and feed engagement."
+builds:
+  selection_note: "Proposals for problem 3 (concrete mechanism and the role's own work) and problem 2 (cheap public proxy). Problem 1 is a strategic risk without a build Rahul can start; no build justified yet. Problem 3 is rank 3 and gets the first proposal because the role asks for it directly; this departs from rank order because ranks one and two cannot be built from public data."
+  proposals:
+    - for: di-p3
+      name: "Manufacturing and distribution account signal scorer"
+      what_it_is: "A repeatable list builder that scores manufacturers and distributors by tariff exposure, enterprise resource planning vendor and supplier count signals, then writes a ranked list to a customer relationship tool with a short reason per account."
+      current_workflow: unknown
+      inputs_and_access: "Level 2 public proxies: company websites, public filings, import data summaries, job postings naming procurement tools. Level 3 synthetic accounts to test the rules. Level 1 only if Didero shared outbound results."
+      what_is_hard: "Identifying which signals predict a buyer without outcome data; identity matching of company names across sources."
+      outputs: "Ranked account list with reasons; weekly refresh."
+      why_over_manual: "A manual list across eight industries and three cities is slow to refresh."
+      decision_rule: "Weights start as stated hypotheses and are only changed once real reply and meeting data exist."
+      failure_modes: "Signals that do not predict need; stale data; duplicate companies."
+      success_measure: "Baseline unknown; reply rate and meetings per hundred accounts once data exists."
+      stop_condition: "Real data shows signal scores do not separate replied from silent accounts."
+      learning_needed: "Clay, Apollo, enrichment tools, scripting, basic experiment design."
+      three_tests: {commercial: "Needs Didero pipeline data; public proxy cannot show it", policy: "Compare against a simple industry and size rule on replayed data", technical: "Rules run identically on synthetic accounts; does not prove value"}
+    - for: di-p2
+      name: "Public claim consistency tracker for customer proof"
+      what_it_is: "A dated table of every public customer and deployment number with source, unit and definition, flagging conflicts such as dozens versus 100 plus."
+      inputs_and_access: "Level 2 public pages only."
+      what_is_hard: "Telling customers from deployments from workflows without company definitions."
+      outputs: "A one page consistency table Rahul can use at an interview."
+      decision_rule: "A conflict is flagged only when units are the same."
+      success_measure: "Unknown baseline; useful if Didero confirms definitions."
+      stop_condition: "Company confirms definitions publicly."
+      learning_needed: "Reading company claims critically; no new tools."
+      three_tests: {commercial: "Needs buyer interviews", policy: "Not applicable", technical: "Table reproduces from sources"}
+rahul_fit_notes:
+  fit: "Posting asks Clay, Apollo, CRM, scripting and 1 to 3 plus years; Rahul has no field history, so fit rests on proof of work, assumed not yet shown. Candidate readiness unassessed."
+  learning_gaps: ["Clay and Apollo hands on", "customer relationship tool configuration", "manufacturing and supply chain vocabulary"]
+no_contact: "No outreach drafted or sent."

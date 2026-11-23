@@ -1,0 +1,48 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or a build (decision 237). All are conditional risks, not proven failures. Size and impact are 1 to 5 judgements by the researcher.
+problems:
+- rank: 1
+  problem: Self-serve acquisition at scale needs a prospect data layer that stays clean across many verticals (beauty, med spa, physical therapy, fitness). Without shared enrichment, scoring and suppression, each ABM operator builds their own lists, mails existing customers and burns shared sending domains.
+  size: 5
+  impact: 5
+  label: inferred from the posting ("data layer", "suppression", "without engineering help")
+  build: "A prospect pipeline in code (Python and SQL): ingest public business listings, enrich, dedupe, score by vertical fit, suppress existing customers and complaints, export to a sender. A working version on synthetic data for one niche, with tests and a written design."
+  evidence_needed: the company's current list sources and the existing suppression rules
+- rank: 2
+  problem: Deliverability and complaint risk when mailing independent owners at volume. One bad campaign can harm every campaign on shared sending infrastructure.
+  size: 4
+  impact: 5
+  label: inferred
+  build: "A sending health monitor: per domain and per campaign bounce, complaint and negative reply rates, with automatic pausing and a kill rule (the posting asks for \"the call on when to kill a campaign\")."
+  evidence_needed: sender logs, which Rahul would not have; a synthetic replay is the only possible version
+- rank: 3
+  problem: Support access and payment hold complaints may weaken trust in a payments product and generate complaint pages that outbound has to talk past.
+  size: 4
+  impact: 4
+  label: claimed by reviewers, excerpts, one anecdote
+  build: A review and complaint monitor that classifies public review themes by month and product line and feeds the messaging team. Public data only.
+- rank: 4
+  problem: Message and signup attribution. The posting wants to "trace a message to the conversion it drove", which needs joining outbound events to product signup and activation across systems.
+  size: 4
+  impact: 4
+  label: inferred from the posting
+  build: "An attribution join in SQL: outbound sends, replies, link clicks, signups and activation events by prospect identifier, with a weekly campaign report. Synthetic data demo."
+- rank: 5
+  problem: Rebrand search confusion (geniusai.com, Reception.ai, GlossGenius) splits brand search and may mislead outbound recipients checking the sender.
+  size: 3
+  impact: 3
+  label: observed and inferred
+  build: "A brand search audit: top results for the new and old names and the product names, repeated monthly. Public data only."
+- rank: 6
+  problem: Expanding into health adjacent verticals needs separate lists and compliant messaging (HIPAA appears in press). Reusing beauty lists and claims could be wrong or non compliant.
+  size: 3
+  impact: 4
+  label: claimed in press, inferred
+  build: A vertical readiness checklist and list template per new vertical, with compliance review fields. Design only.
+- rank: 7
+  problem: Company impact counters (hours saved, revenue earned) rise and differ between pages and the method is unpublished, which a skeptical owner or journalist could challenge in outbound replies.
+  size: 2
+  impact: 3
+  label: observed conflict
+  build: A claims register for outbound copy that links each number to a dated source. Small.
+no_build_justified_note: Items 3 to 7 rest on thin public evidence. Item 1 is the problem the role itself names, so it is the strongest and the only one with a posting source.

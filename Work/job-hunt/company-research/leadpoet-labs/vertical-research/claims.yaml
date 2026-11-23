@@ -1,0 +1,14 @@
+checked: '2026-11-19'
+claims:
+- {id: lp-c01, claim: Leadpoet is B2B lead sourcing and outreach software, evidence: observed, source: s-01}
+- {id: lp-c02, claim: The company site never mentions Bittensor, evidence: 'observed (fetch summaries, not a full text search)', source: 's-01, s-03, s-04'}
+- {id: lp-c03, claim: Third parties describe Leadpoet as Bittensor Subnet 71 with miners and validators, evidence: claimed (crypto media), source: 's-05, s-06'}
+- {id: lp-c04, claim: The Subnet 71 project and Leadpoet Labs are the same venture, evidence: 'inferred (same founders and brand; no source states the legal link)', source: 's-04, s-05'}
+- {id: lp-c05, claim: Founding GTM Engineer is open, San Francisco in person, evidence: observed 2026-11-19, source: s-02}
+- {id: lp-c06, claim: Pay is not published, evidence: observed, source: s-02}
+- {id: lp-c07, claim: DSV Fund funded the subnet slot in October 2025 for a share of owner emissions, evidence: claimed (crypto media), source: s-05}
+- {id: lp-c08, claim: 'As of May 2026 about ten enterprise clients were in the pipeline and a listed investment bank was piloting; no revenue figures', evidence: claimed (prospects, not paying customers), source: s-06}
+- {id: lp-c09, claim: 'Media in May 2026 said pricing moved from $150 a month to a minimum of $1,000 a month with annual contracts; the site in November shows $100 and $500 monthly plans', evidence: 'claimed (media) and observed (site); may be different tiers', source: 's-06, s-08'}
+- {id: lp-c10, claim: An A/B test against Apollo was running with results due after several months, evidence: claimed, source: s-06}
+- {id: lp-c11, claim: Named customers include Dropbox and Chutes, evidence: claimed (site logos, not verified), source: s-01}
+- {id: lp-c12, claim: The team is small, evidence: 'inferred (two open roles; a founding role working directly with founders)', source: s-02}

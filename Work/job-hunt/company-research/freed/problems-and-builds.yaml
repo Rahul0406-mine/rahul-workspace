@@ -1,0 +1,96 @@
+checked_at: '2026-11-13T21:29:25'
+authority: problem-diagnosis.yaml
+status: Bounded diagnosis completed; independent correction review failed twice because
+  BetterContact evidence links select the wrong ledger for six active candidates.
+  No whole-study pass.
+problems:
+- rank: 1
+  original_rank: 1
+  problem: Free or bundled substitutes may reduce willingness to pay for standalone
+    notes
+  size: 5
+  impact: 5
+  evidence: strategic hypothesis
+- rank: 2
+  original_rank: 2
+  problem: Unrecognized multi-clinician practices may offer incremental expansion
+    before group enrolment
+  size: 4
+  impact: 5
+  evidence: conditional problem
+- rank: 3
+  original_rank: 3
+  problem: Tier and product mix may create expansion trade-offs that need matched
+    contribution economics
+  size: 4
+  impact: 5
+  evidence: conditional problem
+- rank: 4
+  original_rank: 4
+  problem: Direct and app-store subscription transitions may create reconciliation
+    or support friction
+  size: 5
+  impact: 4
+  evidence: conditional problem
+- rank: 5
+  original_rank: 5
+  problem: Some historical notes were reported to miss or misstate clinically important
+    information
+  size: 3
+  impact: 5
+  evidence: reported customer friction
+- rank: 6
+  original_rank: 6
+  problem: Some releases were followed by reported recording or template failures
+  size: 4
+  impact: 4
+  evidence: reported customer friction
+- rank: 7
+  original_rank: 7
+  problem: Record-transfer fit depends on plan, browser workflow and the buyer’s record
+    system
+  size: 4
+  impact: 4
+  evidence: documented offer boundary
+- rank: 8
+  original_rank: 8
+  problem: The phone product must earn its contribution against relevant alternatives
+  size: 3
+  impact: 4
+  evidence: strategic hypothesis
+- rank: 9
+  original_rank: 10
+  problem: Internal commercial workflows need reliable integration and accountable
+    exception handling
+  size: 3
+  impact: 3
+  evidence: employer-requested capability
+- rank: 10
+  original_rank: 11
+  problem: Search visibility could be vulnerable where comparison-driven discovery
+    materially feeds paid acquisition
+  size: 3
+  impact: 3
+  evidence: strategic hypothesis
+reclassified_original_ranks:
+- 9
+- 12
+builds:
+- for_rank: 1
+  name: Substitute-specific retention and product-response decision support
+  status: conditional; not authorized to build
+- for_rank: 2
+  name: Pre-enrolment practice opportunity audit and incremental expansion
+  status: conditional; not authorized to build
+- for_rank: 3
+  name: Contribution-aware tier and product experiment workflow
+  status: conditional; not authorized to build
+- for_rank: 4
+  name: Entitlement and payment exception reconciliation
+  status: conditional; not authorized to build
+- for_rank: 5
+  name: Qualified release-quality evidence and remediation system
+  status: conditional; not authorized to build
+- for_rank: 9
+  name: Operator-owned internal workflow exception handling
+  status: conditional; not authorized to build

@@ -1,0 +1,39 @@
+checked: '2026-11-19'
+ranking_rule: "Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures."
+problems:
+- rank: 1
+  problem: "Selling an unfamiliar AI native product into a category dominated by bundled and incumbent DLP (Microsoft Purview, Forcepoint, Symantec) and a fast rival (Cyberhaven), while the go to market team was only appointed in July 2026 and the Boston team is still being hired."
+  size: 5
+  impact: 5
+  label: inferred
+  build: "A competitive account intelligence system: from public signals (hiring for DLP, vendor stack, GenAI adoption), score and route target accounts to the new sellers, with a one page design and a small working version on a public sample list."
+- rank: 2
+  problem: "Proof gap: the homepage states no numbers and customers are mostly mid size brands, while security buyers want evidence against incumbents."
+  size: 4
+  impact: 5
+  label: observed absence, interpretation inferred
+  build: "A proof library built from public case material and customer quotes mapped to buyer objections, kept current for sellers. Public sources only."
+- rank: 3
+  problem: "Content and campaign attention (dlp.sucks, live show, reports) may not convert into tracked pipeline."
+  size: 4
+  impact: 4
+  label: inferred
+  build: "A campaign to pipeline flow: capture submissions and registrations, enrich, score and route with approval, report to revenue operations. Design plus sample data."
+- rank: 4
+  problem: "Customer signals, escalations and feature requests between Field, Customer Success and Product are disconnected (the posting says this itself)."
+  size: 4
+  impact: 4
+  label: claimed, posting
+  build: "An agent that tags and routes customer signals to the owning team and measures time to response. Matches the role as written."
+- rank: 5
+  problem: "Trust questions for an agent that investigates every event: accuracy, audit trail, privacy and model cost."
+  size: 3
+  impact: 4
+  label: inferred
+  build: "A buyer security review answer pack that sellers can reuse. Public sources only."
+- rank: 6
+  problem: "Hiring and open role information is inconsistent (careers page shows one role, system shows 14), a small friction for candidates and partners."
+  size: 2
+  impact: 2
+  label: observed
+  build: "None worth building; note only."

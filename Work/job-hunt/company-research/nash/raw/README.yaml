@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+- file: ashby-board.json
+  what: "Ashby posting API response for the Nash board (includeCompensation=true), 24 jobs, retrieved with curl 2026-11-14. The GTM Engineer record shows publishedAt 2026-10-30T13:54:35Z, isListed true, isRemote true, workplaceType Remote, location Remote, US, address country United States, department Marketing & Growth, employment type FullTime, shouldDisplayCompensationOnJobPostings false, compensation tiers empty."
+  state: read (parsed with a script)
+not_saved: "Pages read through the free page reader (homepage, six blog posts, Series A post, blog index) were summarised into the claims file; their full text was not saved. The posting body text was taken from the retained extraction in Work/job-hunt/job-postings/current-postings.jsonl (source Ashby API), not re-fetched, because the page reader returned only the page title for the Ashby application page (script rendered)."

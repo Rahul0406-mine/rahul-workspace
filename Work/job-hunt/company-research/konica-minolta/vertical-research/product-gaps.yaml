@@ -1,0 +1,17 @@
+checked: '2026-11-15T15:50:04'
+status: No product absence established.
+conditional_gaps:
+- problem: Identity and semantic inconsistency may misdirect audiences
+  test: Test representative account-contact joins and metric definitions against adjudicated records.
+  alternative: Enterprise governance may already control this; the hire adds scale.
+- problem: Scoring without outcome feedback may prioritize the wrong accounts
+  test: Compare historical score cohorts to outcomes while controlling for sales exposure.
+  alternative: Existing models may already be calibrated and monitored.
+- problem: Cross-sell audiences may breach eligibility or duplicate contacts
+  test: Replay audience construction with known exclusions and account hierarchies.
+  alternative: Existing exclusions may already be effective.
+research_gaps:
+- Primary customer evidence
+- Current competitor pricing and changelogs
+- Current role availability and application fields
+- Internal baseline and tool ownership

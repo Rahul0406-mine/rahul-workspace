@@ -1,0 +1,43 @@
+company: LumApps
+domain: lumapps.com
+careers_board: https://job.lumapps.com (Teamtailor applicant tracking system)
+checked: '2026-11-14'
+vertical: Employee experience, intranet and AI employee hub software for large and midsize enterprises (communication, knowledge, employee services, workflows, AI agents)
+review_status: first pass, no independent review
+identity_check:
+  result: confirmed. The posting, the careers board, the company site and the 2024 to 2026 press releases all name the same company (LumApps, lumapps.com, chief executive and co-founder Sebastien Ricard, offices near Lyon, Paris and Austin).
+  caution: Beekeeper (Swiss frontline messaging) is now part of LumApps (2025). The posting record's company_key lumapps is the combined company; the posting text itself still describes the pre-merger LumApps (employee counts, offices).
+facts:
+- id: lu-01
+  fact: 'LumApps sells an AI Employee Hub: intranet, internal communications, knowledge search, employee services (Micro-Apps), no-code workflows and, since November 2025, Agent Hub (Agent Studio, Agent Library, Smart Orchestrator). June 2026 launch of "LumApps AI" adds self-service agents and a forward-deployed engineering team for custom agents. No prices published; the site offers only a demo request.'
+  label: "claimed (company site homepage read 2026-11-14, Agent Hub press release read in full, June 2026 launch read via IT Brief). Pricing: observed absent on the homepage, not checked on other pages."
+- id: lu-02
+  fact: 'Funding. Series C was 70 million dollars, announced 2020-01-22, led by Goldman Sachs Growth with Bpifrance, Idinvest, Iris Capital and Famille C; the release says total raised was "around 100 million dollars". One trade site (Fintech Futures) says 102 million dollars total. The posting record says "$102M, Series C", which mixes a total with a round name: the Series C itself was 70 million.'
+  label: observed (PR Newswire release read in full 2026-11-14) for 70 million and about 100 million; third party for 102 million
+- id: lu-03
+  fact: 'Ownership. 2024-05-27: Bridgepoint Europe VII announced a majority investment valuing LumApps at 650 million dollars, buying out Goldman Sachs Alternatives, Eurazeo Growth, Bpifrance and Iris; founders and management stayed invested; closing expected July 2024. 2025-07-02: LumApps and Beekeeper (Swiss) agreed to combine in a Bridgepoint backed deal valuing the combined company at over 1 billion dollars; Bridgepoint keeps majority ownership; recurring revenue about 150 million dollars (The Next Web, a news report, not a company filing).'
+  label: observed (LumApps press release read in full for 2024; The Next Web read in full for 2025); the 150 million revenue figure is third party reporting
+- id: lu-04
+  fact: 'Headcount conflict. Posting record: 706 (source not traceable). Posting text 2026-10-30: "over 600 Lumies spread across 11 offices". Company site structured data: 600. The Next Web, July 2025: "over 600 people" (combined). Careers board footer widget: "Co-workers 400". Nothing found confirms 706.'
+  label: conflict, claimed. The 706 in the workspace record is not supported by any source read. The 400 widget is likely stale.
+- id: lu-05
+  fact: 'Founded year conflict: company site structured data says 2012; careers board footer says 2015. Series A was 2017, Series B 2019 (aggregator, one source).'
+  label: conflict, claimed
+- id: lu-06
+  fact: 'Headquarters: near Lyon (Tassin-la-Demi-Lune, 75 Rue Francois Mermet, 69160 per the posting data); structured data also lists Paris and Austin, Texas; recent press releases are datelined Austin. Eleven offices named in the posting: Lyon, Paris, Lille, Sophia Antipolis, London, Barcelona, Hamburg, Austin, Tokyo, Zurich, Krakow.'
+  label: observed (posting page) and claimed
+- id: lu-07
+  fact: 'Scale claims: more than 10 million users on the Employee Hub (Agent Hub and June 2026 releases); "more than seven million employees" (homepage); about 700 clients (2024 release, posting says over 700); combined LumApps and Beekeeper over 7 million users across 2,000+ organisations (2025 coverage). The user counts disagree between 7 and 10 million.'
+  label: conflict, claimed
+- id: lu-08
+  fact: 'Named customers: Genuine Parts Company, Zapier, Publicis Sapient, Finish Line, IntouchCX, National Veterinary Associates, Consumer Reports, Instructure, Cogeco, FM Logistic, Proximus, Japan Airlines, Servier, Veolia (homepage logos); Ascension Health (Agent Hub release); earlier Airbus, Intuit, Colgate-Palmolive, Valeo (2020 release). Logos are not paying customer proof.'
+  label: claimed
+- id: lu-09
+  fact: 'Analyst standing: Leader in the 2026 Gartner Magic Quadrant for Intranet Packaged Solutions (company site) and in The Forrester Wave Intranet Platforms Q2 2026 (company press release, 2026-04-11, which says LumApps got top scores in ten criteria including artificial intelligence agents and assistants). Both are company reported; the reports were not opened.'
+  label: claimed
+- id: lu-10
+  fact: 'Corporate moves: Beekeeper combination (2025-07, completed by the 2025-09 releases); leadership changes 2025-09-09 (Kees de Vos chief product officer, Nancy Louisnord chief marketing officer, Louise Willoughby chief people officer, Eleonore Depardon chief strategy and transformation officer); definitive agreement to acquire Comeen (workplace experience, signed about 2026-04-20 to 21, closing expected May 2026, closing not confirmed in sources read); Si-Mohamed Said named chief product strategy and growth officer (about July 2026, search result only).'
+  label: observed (press releases read) for the first three; search excerpt for the fourth
+- id: lu-11
+  fact: 'Reviews: G2 about 4.4 out of 5 from about 164 reviews; Gartner Peer Insights 4.3 out of 5 from about 72 ratings (51 percent five-star). Themes in excerpts: integration and communication praised; limited customisation, predefined layouts and missing features criticised. Counts differ by page (one G2 comparison shows 4.3 from 92).'
+  label: independent customer statements, read as search summaries only

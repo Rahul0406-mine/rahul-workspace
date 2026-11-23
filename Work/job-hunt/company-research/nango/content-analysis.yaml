@@ -1,0 +1,27 @@
+checked: 2026-11-13
+sample: "Blog index (11 posts dated 2026-10-13 to 2026-11-13 read as titles and one line each), homepage, pricing page, chief executive X profile excerpt (about 8 posts June to July 2026), Gradient post. No video, newsletter, LinkedIn feed or Slack community was read."
+channels:
+  - channel: Company blog
+    owner: company
+    grade: mixed
+    basis: 'high volume (about one post a day); types are rival comparison pages, error-fix how-tos (HubSpot 400, Google Drive 404, GitHub 404), Model Context Protocol explainers, one controlled experiment on tool loading; titles show intent targeting for people already searching; substance of posts not read'
+    confidence: low
+  - channel: Comparison and alternatives pages
+    owner: company and rivals
+    grade: mixed
+    basis: 'Nango publishes best-of lists that name itself first; four rivals publish alternatives pages; all interested'
+    confidence: medium
+  - channel: Chief executive on X
+    owner: Robin Guldener
+    grade: strong for the sample
+    basis: 'short growth numbers and a sharp category claim (''Unified APIs went from killer business to dead category in six months''); 783 followers; sample is about 8 posts'
+    confidence: low
+  - channel: Open source repository
+    owner: company
+    grade: not assessed for cadence
+    basis: '13.2k stars; releases and issue replies seen only in excerpts'
+  - channel: Customer stories and homepage quotes
+    owner: company
+    grade: generic to mixed
+    basis: 'four short quotes with name and title, no metrics on the homepage'
+not_established: "traffic, signups, which channel yields paying accounts, share of revenue from open source, advertising or marketplace results (the posting says these are still to be launched)"

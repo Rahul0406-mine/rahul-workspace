@@ -1,0 +1,202 @@
+company: BetterContact
+checked_at: '2026-11-12'
+queries:
+- tool: exa
+  query: Reddit discussion of BetterContact email phone enrichment tool honest review
+  result: 10 results; GTM Ranked, LeadsForge, G2, SyncGTM, SalesRobot, Enjyn, YouTube LeadLoft, GTM Algorithm,
+    RevGenius, Puzzly
+- tool: tavily
+  query: BetterContact review waterfall enrichment problems
+  result: 10 results; Breakcold, SalesRobot, Outly, vendor blog, SyncGTM, GitHub spam repos, Yahoo press release,
+    Maildoso, Grou
+- tool: tavily
+  query: BetterContact reddit
+  filter: reddit.com
+  result: 10 results; r/LeadGeneration, r/Recruitment, r/gtmengineering, r/SalesOperations, r/getCredentials;
+    several off topic
+- tool: tavily
+  query: BetterContact vs Clay vs Apollo vs FullEnrich vs Lusha
+  result: 10 results; Overloop, Autosheet, Grou, Oxygen, ZoomInfo Pipeline, Apollo, r/sales_intelligence, AgentJesse,
+    Oppora
+- tool: tavily
+  query: BetterContact accuracy dropped bounce rate switched to FullEnrich
+  result: 10 results; G2 compare, SyncGTM, LinkedIn Automations Guide, ZoomInfo Pipeline, Enrow, Hack'celeration,
+    CB Insights
+- tool: tavily
+  query: BetterContact Roman Hipp founder x.com OR twitter OR linkedin waterfall enrichment
+  result: 10 results; vendor blog, founder LinkedIn, YouTube interview, press release, founder churn post
+- tool: exa
+  query: forum or newsletter post complaining about waterfall enrichment (category level)
+  result: 6 results; Findymail founder LinkedIn, DiscoLike, Nithy LinkedIn, RevenueBase, 42 Agency report,
+    TexAu, two LinkedIn practitioner posts, IvrisTech
+pages:
+- id: S01
+  url: https://gtmranked.com/tools/bettercontact/
+  kind: review aggregator of independent Reddit comments
+  retrieval: opened and read
+  note: 38 independent comments kept of 77 mentions; 14 of 38 read as promotion and were excluded by the site
+    (its own count). Site also promotes its own pick, so treat its scoring as interested.
+- id: S02
+  url: https://www.reddit.com/r/gtmengineering/comments/1taxqof/any_waterfall_enrichment_providers_that_are
+  kind: Reddit thread
+  retrieval: opened and read
+  note: BetterContact is not named; thread is about the category. Several replies are vendor plugs.
+- id: S03
+  url: https://community.revgenius.com/x/chat-revops/uwd9sd7xid35/building-a-programmatic-outbound-stack-with-claude
+  kind: practitioner community thread
+  retrieval: opened and read
+- id: S04
+  url: https://www.linkedin.com/posts/roman-hipp_six-months-ago-one-of-our-biggest-customer-activity-7417957064745897984-EUzP
+  kind: founder LinkedIn post
+  retrieval: opened and read
+  note: Post date not shown on the extract.
+- id: S05
+  url: https://www.linkedin.com/posts/valentin-wln_waterfall-email-enrichment-is-a-scam-activity-7214244012537298944-ozJC
+  kind: competitor founder LinkedIn post (Findymail)
+  retrieval: opened and read
+  note: Posted 2024-07-03. Author sells a rival email finder.
+- id: S06
+  url: https://intel.42agency.com/prospecting-data-sentiment/
+  kind: agency research report
+  retrieval: opened and read (partial)
+  note: Agency has a commercial interest in customer relationship management services; states its figures from
+    competitor and vendor benchmarks are directional.
+- id: S07
+  url: https://discolike.com/blog/waterfall-enrichment-fallacy/
+  kind: vendor blog (competitor in company discovery)
+  retrieval: opened and read
+- id: S08
+  url: https://www.g2.com/products/bettercontact/reviews
+  kind: review site
+  retrieval: snippet only in the first pass; later opened in Chrome, first 10 of 43 reviews (see S21)
+  note: First pass saw search highlights only. The retry read the page in Chrome (S21). In the review fix pass
+    a direct fetch returned 403 and the extract tool failed, so the page could not be re-read.
+- id: S09
+  url: https://syncgtm.com/blog/bettercontact-review
+  kind: competitor vendor review
+  retrieval: snippet only in the first pass; opened and read in full in the review fix pass 2026-11-12
+  note_review_fix: Confirms 10 credits per phone, Gmail and Yahoo excluded, no cancel once started, weaker
+    outside the United States, United Kingdom and Western Europe, no manual control over provider order. Also
+    says the 87 to 95 percent email find rate is BetterContact's claim.
+- id: S10
+  url: https://www.leadsforge.ai/blog/bettercontact-review
+  kind: competitor vendor review claiming 100+ reviews analysed
+  retrieval: snippet only
+- id: S11
+  url: https://www.breakcold.com/blog/bettercontact-rocks-review
+  kind: customer relationship management vendor review
+  retrieval: snippet only in the first pass; opened and read in full in the review fix pass 2026-11-12
+  note_review_fix: Confirms the cheapest tools first incentive remark. Does not discuss which vendor found
+    a record or how fresh it is.
+- id: S12
+  url: https://www.linkedin.com/posts/nithy_leadenrichment-dataquality-leadgeneration-activity-7460995310035709953-rYcx
+  kind: practitioner LinkedIn post
+  retrieval: snippet only in the first pass; opened and read in full in the review fix pass 2026-11-12
+  note_review_fix: Opened as a guest view; post text confirmed, its figures cite other vendor blogs.
+  note: Posted 2026-05-15.
+- id: S13
+  url: https://revenuebase.ai/blog/waterfall-data-vendors-are-poisoning-your-ai-agents
+  kind: competitor vendor blog
+  retrieval: snippet only in the first pass; opened and read in full in the review fix pass 2026-11-12
+  note_review_fix: Confirms the perverse incentive, no provenance and no employment verification arguments.
+    Dated 2025-11-19, author Mark Feldman, founder and chief executive.
+  note: Author sells a verified database; interested.
+- id: S14
+  url: https://www.linkedin.com/posts/milman-blum_clay-is-a-solid-tool-but-for-lead-email-activity-7314919952082243584-r8jO
+  kind: practitioner LinkedIn post
+  retrieval: snippet only
+  note: Clay test, BetterContact not named.
+- id: S15
+  url: https://ivristech.com/waterfall-enrichment/
+  kind: independent practitioner article
+  retrieval: snippet only in the first pass; opened and read in full in the review fix pass 2026-11-12
+  note_review_fix: Confirms the key takeaway that a waterfall raises coverage, not accuracy, and that provider
+    order changes cost.
+- id: S16
+  url: https://www.reddit.com/r/coldemail/comments/1ozojm7/
+  kind: Reddit thread 'Anyone still using Bettercontact?'
+  retrieval: inaccessible
+  note: Fetch failed. Quotes are seen only as copied by S01.
+- id: S17
+  url: https://www.reddit.com/r/LeadGeneration/comments/1i76u8q/
+  kind: Reddit thread asking for a better tool than BetterContact
+  retrieval: inaccessible
+- id: S18
+  url: https://www.reddit.com/r/Recruitment/comments/1n24cuk/
+  kind: Reddit thread, switching away from a provider to ContactOut
+  retrieval: inaccessible
+  note: Whether BetterContact was the provider left is not shown in the snippet.
+- id: S19
+  url: https://www.youtube.com/watch?v=UyexEFBB-yg
+  kind: competitor video (LeadLoft)
+  retrieval: snippet only in the first pass; opened and read in full in the review fix pass 2026-11-12
+  note_review_fix: Video posted 2025-12-30 by LeadLoft; transcript shows no leads found on the contacts tested
+    (more than one contact).
+- id: S20
+  url: https://www.youtube.com/watch?v=HYhY2WZuGd4
+  kind: founder podcast interview
+  retrieval: snippet only
+- id: S21
+  url: https://www.g2.com/products/bettercontact/reviews
+  kind: review site, direct reading in Chrome during the retry
+  retrieval: opened and read in Chrome; first 10 of 43 reviews only (page two redirects to page one without
+    sign in)
+  note: 'Rating 4.8 of 5. Nine of the ten dated reviews are 4.5 or 5 stars. Quotes are first hand. Not repeatable
+    in the review fix pass: direct fetch returned 403.'
+- id: S22
+  url: https://x.com/search?q=bettercontact&f=live
+  kind: X search results, about 40 posts from 2023 to 2026
+  retrieval: opened and read in Chrome during the retry
+  note: Practitioner posts, mostly praise and stack lists, several by affiliate partners. Individual post links
+    were not recorded. Not re-read in the review fix pass.
+- id: S23
+  url: https://x.com/search?q=bettercontact&f=live
+  kind: X post, market map of 35 European GTM companies, about 20 thousand views
+  retrieval: read in Chrome as part of S22
+  note: Lists BetterContact as Phone Number Data.
+- id: S24
+  url: https://x.com/search?q=bettercontact&f=live
+  kind: X post, do it yourself provider chain, about 14 thousand views
+  retrieval: read in Chrome as part of S22
+  note: Tells readers to chain providers on their own server with BetterContact as one link. The author's interest
+    was not recorded.
+- id: S25
+  url: https://www.clay.com/about
+  kind: competitor own pages (about and pricing); this id covers about 40 pages, each listed as verified_from
+    in competitors-long-list.yaml
+  retrieval: opened and read in the retry for 36 of 45 entries; 9 unreadable or empty. Four re-opened in the
+    review fix pass (Clay, Persana, Knowlee, FullEnrich)
+  note: Own pages rarely state founding year, headcount or funding.
+- id: S26
+  url: https://www.linkedin.com/posts/cantimagur_a-bad-enrichment-decision-is-building-your-activity-7526239222568022017-Epqc
+  kind: second practitioner LinkedIn post, waterfall order
+  retrieval: opened and read in the review fix pass (guest view)
+  note: Author builds prospect lists at Allbound OS and recommends LeadOcean first, so he has an interest in
+    the order he recommends. BetterContact is not named in the extract.
+- id: S27
+  url: https://bettercontact.rocks/pricing/
+  kind: company pricing page
+  retrieval: opened and read in the review fix pass 2026-11-12
+  note: Starter 15 dollars a month for 200 credits, Pro 49 for 1,000, Enterprise from 799; one credit per email,
+    ten per mobile; 50 free credits; charged only when valid.
+not_found_or_not_tried:
+- X posts about BetterContact: not found by the first search; read directly in the retry (S22 to S24).
+- Hacker News: no result in these searches.
+- Trustpilot: one source, the Maildoso page, says BetterContact has little presence there; the retry found
+    no company page on Trustpilot.
+- Capterra: blocked by a bot check, not bypassed.
+- Incumbent earnings calls (ZoomInfo, Apollo is private): not attempted in this run.
+- Competitor pricing and docs pages: read in the retry for 36 of 45 entries (S25); the Apollo pricing page
+    shows no prices in readable text.
+closure_retrievals:
+- url: https://bettercontact.rocks/case-study/
+  checked_at: '2026-11-12'
+  result: Index and all eight linked written stories read; videos not watched.
+  tool: public web search or page extraction
+- url: https://www.g2.com/products/bettercontact/reviews
+  checked_at: '2026-11-12'
+  result: Page and ten visible customer review entries read through extraction; 43-review header. Remaining
+    reviews not retrieved.
+  tool: public web search or page extraction
+closure_stop_rule: Targeted decision-relevant public checks completed. Protected pages and private operating
+  data remain bounded; no broad repeat search or account creation.

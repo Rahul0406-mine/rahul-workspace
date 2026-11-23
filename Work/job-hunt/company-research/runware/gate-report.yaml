@@ -1,0 +1,345 @@
+company: runware
+gate_version: 2
+date: '2026-11-11'
+counts:
+  pass: 50
+  unknown: 6
+  not applicable: 4
+  fail: 0
+total: 60
+exceptions:
+- 'Competitors without an opened page: Together AI, WaveSpeed (reason: named from one source each; not opened).'
+open_questions:
+- Which Runware posting is live, the sheet link or the second one published 2026-10-29? (unknown)
+- Eight of 24 board roles unseen (needs a browser session).
+- Overlap and core hours not stated; time zone cannot be converted.
+- Start dates and profiles of the go-to-market people not opened.
+items:
+- section: Before research starts
+  item: The company folder has company.yaml with picked true and a picked date, and opportunity.yaml with a verdict.
+  status: pass
+  evidence: Work/job-hunt/company-research/runware/company.yaml, opportunity.yaml (verdict needs clarification)
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Company appeal, India remote eligibility, candidate readiness and application priority are four separate fields. No role is dropped for
+    location alone (decisions 207 and 220). Unknown stays unknown.
+  status: pass
+  evidence: Work/job-hunt/company-research/runware/opportunity.yaml fields company_appeal, india_remote_eligibility, candidate_readiness, application_priority
+    are separate; no location rejection
+  checked: '2026-11-11'
+- section: Before research starts
+  item: The role title is in scope (GTM Engineer, Founding GTM Engineer, intern titles, GTM Systems Engineer; decisions 210 and 222). Head of
+    GTM is out.
+  status: pass
+  evidence: Title GTM Engineer, decision 210
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Pay is recorded with its source and tagged under 60k, inside 60k to 150k, or above 150k. A tag never rejects a role.
+  status: pass
+  evidence: 'opportunity.yaml pay: not stated, tag unknown, source the posting'
+  checked: '2026-11-11'
+- section: Before research starts
+  item: The posting was read on the employer's own board or application page, not only an aggregator. Link, date checked and a saved snapshot
+    are recorded. Aggregator copies are marked unconfirmed.
+  status: pass
+  evidence: Work/job-hunt/company-research/runware/posting-snapshot.md saved from the employer board (Workable), link and date 2026-11-11; the
+    sheet link is the same board
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Every other open role on the employer's board is listed, with a note on any that could fit or compete.
+  status: unknown
+  evidence: 'research.md section 8: 10 of 24 roles read through board data (page two refused, 403) and 6 more from the about page; eight unseen.
+    Open question 2.'
+  checked: '2026-11-11'
+- section: Before research starts
+  item: 'The application rules were read and the exact sentence quoted for each: channel, contact prohibition, repeat limit (for example once
+    per 60 days), take-home length, whether AI help is allowed, interview stages, and any form fields. Unread parts are marked unknown, not assumed.'
+  status: pass
+  evidence: 'Work/job-hunt/company-research/runware/posting-snapshot.md and research.md section 8: form fields quoted; no contact rule, interview
+    stages, take-home, AI help or repeat limit stated, marked unknown'
+  checked: '2026-11-11'
+- section: Before research starts
+  item: The location and overlap hours are converted to Rahul's time zone. Synchronous or asynchronous work is recorded from the role itself,
+    not from another department.
+  status: unknown
+  evidence: Overlap and core hours not stated in the posting; cannot convert to Rahul's time zone. Open question 3.
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Visa, work authorization and relocation are recorded as stated or unknown for non-remote roles.
+  status: pass
+  evidence: 'research.md section 8: no visa or relocation rule stated for the remote role, recorded as unknown'
+  checked: '2026-11-11'
+- section: Before research starts
+  item: Whether the role is still open is recorded from the live board with the date.
+  status: pass
+  evidence: 'research.md section 8: both postings loaded as open on 2026-11-11'
+  checked: '2026-11-11'
+- section: Candidate readiness
+  item: 'Each requirement in the posting is mapped to evidence, gap or unknown: degree, graduation year, years of experience, startup experience,
+    coding level, named tools, shipped work, live coding.'
+  status: pass
+  evidence: opportunity.yaml candidate_readiness maps degree, years, startup experience, coding, tools, shipped work, live coding to gap or unknown
+  checked: '2026-11-11'
+- section: Candidate readiness
+  item: Only Rahul's confirmed answers and inspected evidence count as his qualifications. A target story is not a resume fact.
+  status: pass
+  evidence: 'Decision 221 and opportunity.yaml: only Rahul''s confirmed answers used'
+  checked: '2026-11-11'
+- section: Candidate readiness
+  item: No generated artifact is described as something Rahul built or can explain until he has run it and changed it himself.
+  status: pass
+  evidence: 'research.md section 9: build not started; nothing described as built by Rahul'
+  checked: '2026-11-11'
+- section: Candidate readiness
+  item: Unknowns about Rahul (for example degree) are listed as questions for him, not guessed.
+  status: pass
+  evidence: 'opportunity.yaml and research.md section 11: degree and graduation year left as questions for Rahul'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Product: described in plain words with a link on the company''s own site.'
+  status: pass
+  evidence: research.md section 1 with runware.ai links
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Buyers and motion: user, buyer, stated benefit and unverified outcome are kept apart. Customer stories are read, not only founder posts.
+    Company growth channels are not treated as prospect intent signals.'
+  status: pass
+  evidence: 'research.md section 2: three stories read in full (OpenArt not opened, listed); user, buyer and stated benefit kept apart'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Stack: each tool is marked observed in the live posting, seen on an aggregator (unconfirmed), or unknown. No tool is stated as the company''s
+    stack without a primary source.'
+  status: pass
+  evidence: 'research.md section 3: tools marked as posting differentiators; company stack unknown, two searches'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'News and funding: every item has a date and a source. Any figure that appears in more than one source is compared; conflicting amounts,
+    rounds or dates are listed and not silently picked.'
+  status: pass
+  evidence: 'research.md section 4: dated table; five conflicts listed, none silently resolved'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'People: name, exact title, start date and source link for each person, with an evidence tier from the human-truth document. A hiring
+    manager guessed from a profile is labeled inference.'
+  status: unknown
+  evidence: 'research.md section 5: titles and sources recorded; start dates unknown for four of five people; three LinkedIn profiles seen only
+    as search snippets (tier T3). Open question 4.'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Contact rules: the posting''s own rule about who may be contacted is quoted, and the plan never breaks it.'
+  status: pass
+  evidence: 'research.md section 5: no contact rule stated, quoted as none; decision 223 applies'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Social and content channels: each channel is marked active or dormant with the date of the latest visible post. Channels that could not
+    be read are listed as not reviewed.'
+  status: pass
+  evidence: 'research.md section 6: blog and GitHub active with dates; X, LinkedIn, YouTube, Discord listed as not reviewed'
+  checked: '2026-11-11'
+- section: Research content
+  item: 'Culture: taken from the hiring team''s own department. Engineering culture is not transferred to the go-to-market team.'
+  status: pass
+  evidence: 'research.md section 7: company principles from the about page; no engineering culture transferred'
+  checked: '2026-11-11'
+- section: Research content
+  item: Regulation or legal applicability to the company's buyers is left unassessed unless verified from a primary source.
+  status: pass
+  evidence: 'research.md section 10.2: security review is an inference; no legal applicability assessed'
+  checked: '2026-11-11'
+- section: Research content
+  item: Competitors and the company's position are named only with a source.
+  status: pass
+  evidence: 'research.md section 10.3: fal and Replicate named by the co-founder and the company''s own pages; Together AI by the CEO; WaveSpeed
+    by Runware''s comparison page'
+  checked: '2026-11-11'
+- section: Research models
+  item: The research file has a Research models section with all five models from research-models.yaml (market problem map, decision making unit,
+    competitor positioning, go-to-market motion map, assumption map and test), each with its sources.
+  status: pass
+  evidence: research.md sections 10.1 to 10.5 with sources
+  checked: '2026-11-11'
+- section: Research models
+  item: Every cell in a model rests on a sourced fact with an evidence tier, or says unknown. No model invents a customer segment, competitor
+    or role.
+  status: pass
+  evidence: 'research.md section 10: unknown cells marked; no segment, competitor or role invented'
+  checked: '2026-11-11'
+- section: Research models
+  item: Scores in the models are labeled hypothesis, each with its reason. None is stated as a fact about the company.
+  status: pass
+  evidence: 'research.md sections 10.1 and 10.5: scores labeled hypothesis with reasons'
+  checked: '2026-11-11'
+- section: Research models
+  item: Competitors in the competitor positioning model each have a record of how they were found and an opened source page.
+  status: unknown
+  evidence: 'Exception with reason: Together AI and WaveSpeed named from one source each and not opened (models-run-log mistake m4, proposed improvement
+    i3)'
+  checked: '2026-11-11'
+- section: Research models
+  item: The assumption map names one chosen test with the expected result, what would show it is wrong, the competing explanation, and what a
+    pass does not prove.
+  status: pass
+  evidence: 'research.md sections 9 and 10.5: expected result, wrong if, competing explanation, what a pass does not prove'
+  checked: '2026-11-11'
+- section: Research models
+  item: The problem hypothesis in the problem and build section traces back to a gap found in at least one model.
+  status: pass
+  evidence: research.md section 9 traces to the platform and enterprise segment gap (10.1), the unknown buyer and gatekeeper (10.2) and the activation
+    signals in the posting
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Every claim has a source link, the date it was checked and an evidence tier.
+  status: pass
+  evidence: 'research.md: links, date checked 2026-11-11 at the top, tiers on people'
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Observations, company claims, unknowns and hypotheses are kept apart in the text.
+  status: pass
+  evidence: research.md uses labels observed, company claim, third party, inference, unknown
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Every hypothesis states the competing explanation, what would disprove it and the next test.
+  status: pass
+  evidence: research.md section 9 competing explanations and what would disprove
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: A claim that something is absent (no tool, no process, no signal) needs at least two logged search attempts, otherwise it is written as
+    not found.
+  status: pass
+  evidence: 'research.md 10.4: not found cells show two searches each (paid digital, account based marketing, tools); recounted 2026-11-11'
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Pages that could not be fetched, were truncated, or were noisy are listed as such. Retrieval is not review.
+  status: pass
+  evidence: 'research.md Sources: failed pages listed (three 404, one 403, OpenArt unopened)'
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Numbers are recounted from the data, not copied from memory. Counts agree across every file that states them.
+  status: pass
+  evidence: models-run-log.yaml numbers recounted; blog count and gap corrected after recount (run log m2)
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Company-history numbers are never used as requirements for the candidate.
+  status: pass
+  evidence: No candidate requirement drawn from company history
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Every link in the sources list was opened; dead links are removed or marked.
+  status: pass
+  evidence: research.md Sources separates opened from search-result-only links
+  checked: '2026-11-11'
+- section: Evidence discipline
+  item: Nothing is stated as certain that rests on one aggregator snippet or one search result.
+  status: pass
+  evidence: Two sources for funding and headcount; single-source items marked (Together AI, WaveSpeed, LinkedIn snippets)
+  checked: '2026-11-11'
+- section: Problem and build
+  item: The problem is written as a hypothesis with its basis (the posting wording, customer evidence) and with alternative explanations. It is
+    never called a confirmed gap.
+  status: pass
+  evidence: 'research.md section 9: hypothesis with basis and alternatives'
+  checked: '2026-11-11'
+- section: Problem and build
+  item: The test says what a pass proves and what it does not prove, and what would make it fail.
+  status: pass
+  evidence: 'research.md sections 9 and 10.5: what a pass proves and does not, what fails it'
+  checked: '2026-11-11'
+- section: Problem and build
+  item: Synthetic data is labeled synthetic everywhere it appears. No private data, no company system, no paid tool (decision 212), no model or
+    email call without Rahul's yes.
+  status: not applicable
+  evidence: No build exists in this run; the synthetic test is described only. Rule is to be followed when it starts.
+  checked: '2026-11-11'
+- section: Problem and build
+  item: 'Who wrote each part is recorded: the assistant''s work and Rahul''s work are separate lines.'
+  status: pass
+  evidence: Assistant wrote all of it; Rahul has done nothing yet (models-run-log.yaml)
+  checked: '2026-11-11'
+- section: Problem and build
+  item: The build can be run from a clean copy with one command, its tests pass, and the output matches the written expectation.
+  status: not applicable
+  evidence: No build exists
+  checked: '2026-11-11'
+- section: Problem and build
+  item: 'Failure cases are tested: duplicate input, missing data, stale data, conflicting data, outage, restart.'
+  status: not applicable
+  evidence: No build exists
+  checked: '2026-11-11'
+- section: Problem and build
+  item: 'Rahul has a way to understand it: a one-page walkthrough and one small change he can make and check.'
+  status: not applicable
+  evidence: No build exists
+  checked: '2026-11-11'
+- section: Outreach and sharing rules
+  item: Nothing is sent, posted or submitted. Everything that reaches a person is a draft for Rahul to send (draft only rule).
+  status: pass
+  evidence: Nothing sent, posted or submitted
+  checked: '2026-11-11'
+- section: Outreach and sharing rules
+  item: 'Build first, ask later (decision 223): no cold favour or eligibility question. Share work first.'
+  status: pass
+  evidence: No question or message drafted; decision 223
+  checked: '2026-11-11'
+- section: Outreach and sharing rules
+  item: The company's own contact rule overrides this plan. If the posting forbids contact, sharing is a public post only, with no message or
+    tag to the team about the role.
+  status: pass
+  evidence: No contact rule stated; none used
+  checked: '2026-11-11'
+- section: Outreach and sharing rules
+  item: Applications stay deferred until Rahul says otherwise (decision 221).
+  status: pass
+  evidence: Applications deferred; tracker row says so
+  checked: '2026-11-11'
+- section: Records and writing
+  item: The research file, problem brief and any playbook are saved under the company folder. A new playbook is a new version; old versions are
+    kept.
+  status: pass
+  evidence: Work/job-hunt/tracker.yaml row runware
+  checked: '2026-11-11'
+- section: Records and writing
+  item: The tracker row, workspace.yaml entries, HANDOFF.md (80 lines or fewer), the chat's state.yaml, and any new decision or parked idea are
+    updated, using the records lock.
+  status: unknown
+  evidence: Tracker row and workspace.yaml entry done; HANDOFF line and chat state done at reply end; no new decision or parked idea this run
+  checked: '2026-11-11'
+- section: Records and writing
+  item: Live copy and log copy both exist for every changed file, with a placement line.
+  status: pass
+  evidence: Building/runware-research/ log copies with placement.yaml
+  checked: '2026-11-11'
+- section: Records and writing
+  item: Every pipeline still passes check-pipeline, and the Codex sync check passes.
+  status: pass
+  evidence: check-pipeline 11 of 11 ok, pipeline-map and sync-codex checks pass (2026-11-11)
+  checked: '2026-11-11'
+- section: Records and writing
+  item: No em dashes and no abbreviations or codes in any file or message written for Rahul.
+  status: pass
+  evidence: No em dash or en dash in any new file (counted with character codes)
+  checked: '2026-11-11'
+- section: Records and writing
+  item: Claims about people carry an evidence tier. Writing meant to be published has not been run through any humanizer step unless Rahul asked.
+  status: pass
+  evidence: People claims carry tiers; nothing humanized
+  checked: '2026-11-11'
+- section: Handing over for review
+  item: gate-report.yaml exists and lists every item above with a status, evidence and date.
+  status: pass
+  evidence: Work/job-hunt/company-research/runware/gate-report.yaml
+  checked: '2026-11-11'
+- section: Handing over for review
+  item: Every fail is fixed. Every unknown is in the open questions. Every exception has a reason.
+  status: unknown
+  evidence: 'Fails: none. Unknown items are the open questions below; exceptions have reasons.'
+  checked: '2026-11-11'
+- section: Handing over for review
+  item: The review request names exactly which files Rahul should read, in order, and at most three decisions that are his.
+  status: pass
+  evidence: Review request in the reply names the files and three decisions
+  checked: '2026-11-11'
+- section: Handing over for review
+  item: The reply states clearly whether the assistant is finished and waiting on Rahul, or what is still not done.
+  status: pass
+  evidence: Reply states finished and waiting
+  checked: '2026-11-11'

@@ -1,0 +1,41 @@
+company: Nscale
+checked: '2026-11-14'
+role:
+  title: GTM Engineer
+  department: Revenue Operations and Enablement
+  title_class: core title (GTM Engineer); not marked founding or intern
+  posting_id: 4972408101
+  short_link: https://grnh.se/b0nw5bo2teu
+  full_posting: https://job-boards.eu.greenhouse.io/nscaleoperationsukltd/jobs/4972408101
+  reports_to: not stated
+status_now:
+  open: true
+  evidence: Greenhouse board interface lists id 4972408101 on 2026-11-14 (listing of 278 jobs); first published 2026-09-09, updated 2026-10-29; apply page loads with an active form
+  label: observed
+  caveat: the board listing is not proof the team is still screening; an older curator note recorded first seen 2026-11-01
+workplace:
+  stated: none; four cities listed, no onsite, hybrid or remote word in the posting or board fields
+  verdict: unknown, treat as probably onsite or hybrid in a hub city until told otherwise (inferred from city list only)
+  note: a single Glassdoor review (May 2026, one person) calls the company remote-first; this conflicts with a city-bound posting and is weak
+  label: unknown
+pay:
+  base: 120,000 to 200,000 US dollars
+  extras: bonus, equity or commission may apply
+  inside_accepted_band: yes, and the top is above the band
+  label: observed
+eligibility:
+  india_remote: unknown; no source says; the posting asks about work authorization and sponsorship
+  location_rule: location never rejects the role (decision 207)
+fit_notes:
+  seniority: asks 4 to 8 years in revenue operations or GTM engineering; Rahul has no field history, so this is a clear experience gap, stated as a gap and not a rejection
+  skills_match: SQL, Python, enrichment, agents and customer relationship management are the stack Rahul is building toward
+  scope: blank-sheet build for a company whose commercial data "does not exist today"
+sibling_roles_same_board:
+  roles:
+    - Director of GTM Strategy (id 4973557101)
+    - Director of Sales Operations (4931014101)
+    - GTM Enablement Lead (4929221101)
+    - GTM Strategy Lead (5008094101)
+    - Senior Manager, Revenue Enablement (4926597101)
+    - Manager and VP Market Intelligence roles
+  note: the GTM organization is hiring leaders and enablement in parallel, which supports the claim that the function is new

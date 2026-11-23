@@ -1,0 +1,413 @@
+# Flow of growthenginenowoslawski/coldoutboundskills (pinned f24320d). Source: README, roadmap listing, and the bodies of cold-email-kickoff, auto-research-public, list-builder, list-quality-scorecard, personalization-subagent-pattern, positive-reply-scoring, experiment-design, email-deliverability-audit, smartlead-campaign-upload-public, campaign-copywriting (hard rules) and the playbooks index. Read 2026-10-30.
+# mark: read = body opened; inferred = described in the README or another skill, body not opened.
+# Counts on disk: 50 SKILL.md (30 top-level skills including the playbooks index, plus 19 signal playbooks, plus one more index file counted in the 50), 186 files.
+repo: coldoutboundskills
+title: "coldoutboundskills: a cold email operating system from first question to weekly review"
+why: "One guided path (kickoff) that turns a business into a campaign plan, a verified list, tested copy and a draft campaign a person starts by hand, then scores replies and feeds the next experiment."
+lanes:
+  - {id: intake, label: "1 Find and build the list", stage: "Retrieve"}
+  - {id: qualify, label: "2 Judge and check", stage: "Analyse"}
+  - {id: draft, label: "3 Strategy and copy", stage: "Create"}
+  - {id: approve, label: "4 Human approval", stage: "Gate"}
+  - {id: send, label: "5 Infrastructure and send", stage: "Act"}
+  - {id: store, label: "6 Score and learn", stage: "Store and route"}
+stages:
+  - id: k1
+    lane: intake
+    name: "Kickoff: infrastructure questions first"
+    trigger: "A new operator or new business asks where to start"
+    in: "Three yes or no answers: sending domains and inboxes, 20 inboxes warm for 2 weeks, API keys in place"
+    out: "infrastructure_status saved in the profile; the menu branch"
+    mark: read
+    why: "Asked before anything else so nobody writes copy for a list they cannot send."
+  - id: k2
+    lane: intake
+    name: "Ideal customer profile intake"
+    trigger: "No client-profile.yaml exists for the business"
+    in: "The business website and an interview"
+    out: "profiles/<slug>/client-profile.yaml"
+    mark: inferred
+    why: "Described in the kickoff and README: scrapes the website first, then interviews. Body not opened."
+  - id: sg
+    lane: intake
+    name: "Signal playbooks: 19 recipes"
+    trigger: "A campaign needs one buying signal on every row"
+    in: "A list and the signal wanted (new in role, funding, hiring, pricing page, tech on site and others)"
+    out: "One copy-ready line per row, such as new_in_role_line"
+    tools: [Clay table, Clay workflow via CLI]
+    mark: read
+    why: "Each ships SKILL.md plus a Clay table build and a Clay workflow build. The README says the Clay files were not built or run in a live workspace."
+  - id: r0
+    lane: intake
+    name: "List expander: seeds to lookalikes to total market"
+    trigger: "About 10 known good seed companies"
+    in: "Seed domains"
+    out: "A qualified company list"
+    tools: [Prospeo, Exa, Parallel, DiscoLike]
+    mark: read
+    why: "Five phases: fingerprint, lookalikes, mined filters scored by precision and volume, wide pull, then judge and live-site check."
+  - id: r1
+    lane: intake
+    name: "List builder: sweep every source"
+    trigger: "Any list request"
+    in: "Seeds, one line profile with disqualifiers, size bands, geography, titles, destination"
+    out: "Candidate companies from every source, deduplicated by domain"
+    tools: [Prospeo, GetLeads, Blitz, Google Maps, Yellow Pages and Yelp via Apify]
+    mark: read
+    why: "Law of the skill: recall first, precision is the judge's job. Local trades get a live Maps, Yellow Pages and Yelp pass that added 56 percent in the repo's own measurement."
+  - id: ar1
+    lane: intake
+    name: "Auto research: scrape the target company"
+    trigger: "One target company domain"
+    in: "Domain and the business profile"
+    out: "Site text from home, about, product, pricing, customers; a short company analysis"
+    tools: [phase-scrape.ts]
+    mark: read
+  - id: r2
+    lane: intake
+    name: "Contacts: every matching title, no cap per company"
+    trigger: "Qualified companies exist"
+    in: "Qualified domains and target titles"
+    out: "leads-final.csv with an email_status column"
+    tools: [GetLeads, Blitz, Prospeo]
+    mark: read
+    why: "Cost order: free counts first, Prospeo person search last because it is the most expensive."
+  - id: q1
+    lane: qualify
+    name: "Judge prompt tuning"
+    trigger: "Before scoring companies at scale"
+    in: "Profile and 10 company rounds"
+    out: "A tuned qualification prompt"
+    mark: read
+    why: "Eight step loop through Task sub-agents; the prompt is locked after 2 clean rounds."
+  - id: q2
+    lane: qualify
+    name: "Score every company, then check the live site"
+    trigger: "Candidates merged"
+    in: "Candidate list and the tuned prompt"
+    out: "Confirmed fits"
+    tools: [GPT-5 nano, score-batch.ts, verify-website.ts]
+    mark: read
+    why: "About 10 percent of database-qualified companies are dead or parked sites; the live homepage re-judge catches them."
+  - id: q3
+    lane: qualify
+    name: "Snowball until dry"
+    trigger: "A round of confirmed fits"
+    in: "Confirmed fits as new seeds"
+    out: "More lookalikes; a convergence curve"
+    mark: read
+    why: "Stops when a round adds under 2 to 3 percent net new qualified companies."
+  - id: q4
+    lane: qualify
+    name: "Validate every email"
+    trigger: "leads-final.csv built"
+    in: "Emails with provider status"
+    out: "Only emails MillionVerifier marks ok"
+    tools: [MillionVerifier]
+    mark: read
+    why: "A provider's verified flag is a hint, not send-ready."
+  - id: q5
+    lane: qualify
+    name: "List quality scorecard: eight dimensions"
+    trigger: "After the list is built and before upload"
+    in: "Lead CSV and the profile"
+    out: "Letter grade A to F, top 5 issues, pre-send checklist"
+    tools: [score-list.ts]
+    mark: read
+    why: "Verification and profile fit count double. Grade B or better ships; F means rebuild the list."
+  - id: k3
+    lane: draft
+    name: "Lead magnet brainstorm"
+    trigger: "The profile has no lead_magnet"
+    in: "Four intake answers"
+    out: "Top 2 or 3 free offers chosen from 10 archetypes"
+    mark: inferred
+    why: "From the kickoff's description of the skill; body not opened."
+  - id: k4
+    lane: draft
+    name: "Campaign strategy: 15 to 25 ideas"
+    trigger: "Profile and lead magnet exist"
+    in: "Profile, website, case studies it can scrape"
+    out: "profiles/<slug>/campaign-strategy.md, then a one page campaign-plan.md"
+    mark: read
+    why: "Sections read by heading: manual research test, personalization principles, required campaign types, creative stretch campaigns, quality checklist."
+  - id: c1
+    lane: draft
+    name: "Campaign copywriting: four confirmed steps"
+    trigger: "A campaign idea and a graded list"
+    in: "Direction, subject, body"
+    out: "Final copy in YAML plus a four email follow-up sequence"
+    mark: read
+    why: "Hard rules: no em dashes, always {{company_name}}, no Curious subject line, lowercase personalized subjects, no 'following up' openers, every email stands alone."
+  - id: c2
+    lane: draft
+    name: "Spam word check and spintax"
+    trigger: "Copy drafted"
+    in: "Subject and body variants"
+    out: "Copy with deliverability-killing phrases removed and optional spintax"
+    mark: inferred
+    why: "Named in the README and the auto research rules; bodies not opened."
+  - id: c3
+    lane: draft
+    name: "Per-lead personalization with sub-agents"
+    trigger: "Prompt locked"
+    in: "Leads with company descriptions, the locked prompt"
+    out: "Three fields per lead: situation line, value line, soft ask"
+    tools: [Task sub-agents]
+    mark: read
+    why: "3 to 10 parallel sub-agents, batches of 10 to 20, merged by lead_id. No API key needed."
+  - id: g1
+    lane: approve
+    name: "Personalization approval loop"
+    trigger: "Before the full fan-out"
+    in: "One sample lead, then batches of 10 shown in a table"
+    out: "A locked prompt saved to the profile"
+    mark: read
+    why: "Exits on zero corrections for 2 rounds in a row, or on the person saying lock it."
+  - id: g2
+    lane: approve
+    name: "Review copy and leads before upload"
+    trigger: "Auto research pauses before copy and before upload"
+    in: "Variants and 5 random spot-checked leads per variant"
+    out: "Go or fix"
+    mark: read
+    why: "Spot-check list in the skill: repetition, wrong claims, AI-speak, hedging."
+  - id: g3
+    lane: approve
+    name: "Person presses Start in Smartlead"
+    trigger: "Campaign exists as DRAFT"
+    in: "Subject lines, inbox assignment, lead count, a few lead rows, schedule"
+    out: "Campaign started by a human"
+    mark: read
+    why: "A launch is never run from a script."
+  - id: i1
+    lane: send
+    name: "Infrastructure: domains, inboxes, warmup"
+    trigger: "Kickoff finds no warm inboxes"
+    in: "Budget and a domain plan"
+    out: "Bought domains, inboxes, warmup settings, active and insurance tags; about 2 weeks before sending"
+    tools: [Dynadot, Zapmail, Smartlead]
+    mark: inferred
+    why: "From the kickoff menu and README; zapmail and inbox manager bodies not opened. The kickoff says it spends real money, so confirm first."
+  - id: s1
+    lane: send
+    name: "Upload to Smartlead as DRAFT"
+    trigger: "Copy and personalized leads ready"
+    in: "leads.csv and variants.yaml"
+    out: "A campaign with sequence, inboxes (least used first), 100-lead batches, schedule Monday to Friday 8 to 5; never started"
+    tools: [Smartlead API]
+    mark: read
+  - id: m1
+    lane: store
+    name: "Experiment log"
+    trigger: "A campaign launched"
+    in: "Campaign id, filters, variants, inboxes, lead count"
+    out: "profiles/<slug>/experiments/<date>-<target>.json"
+    mark: read
+  - id: m2
+    lane: store
+    name: "Positive reply scoring after 21 days"
+    trigger: "21 days after launch"
+    in: "Every reply, classified into one of 11 labels"
+    out: "Positive reply rate = positive replies over total sent; written back to the log"
+    mark: read
+    why: "Positive means interested, soft, or referral. Out-of-office and bounces leave the denominator."
+  - id: m3
+    lane: store
+    name: "Experiment design: change one thing"
+    trigger: "A scored campaign"
+    in: "Past results"
+    out: "A one sentence hypothesis and an experiment plan file, list only, copy only, or combined"
+    mark: read
+  - id: m4
+    lane: store
+    name: "Weekly rhythm and deliverability audit"
+    trigger: "Monday, Wednesday, Friday, and monthly or quarterly slots"
+    in: "Sending stats"
+    out: "Audit report with critical issues, warnings, action items; the 1 percent rule"
+    mark: read
+    why: "A domain with 200 or more sends and under 1 percent replies is flagged. Rhythm sections read by heading only."
+  - id: m5
+    lane: store
+    name: "Deliverability incident response"
+    trigger: "Spam, bounces, blacklists, warmup blocks"
+    in: "Symptoms"
+    out: "A triage playbook"
+    mark: inferred
+    why: "Described in the README; body not opened."
+flows:
+  - {from: k1, to: k2, label: profile needed}
+  - {from: k1, to: i1, label: no infrastructure}
+  - {from: k2, to: k3, label: profile}
+  - {from: k3, to: k4, label: free offer}
+  - {from: k4, to: r0, label: top campaign}
+  - {from: r0, to: r1, label: lookalikes}
+  - {from: r1, to: q1, label: candidates}
+  - {from: q1, to: q2, label: tuned prompt}
+  - {from: q2, to: q3, label: confirmed fits}
+  - {from: q3, to: r0, label: new seeds, kind: loop}
+  - {from: q3, to: r2, label: market dry}
+  - {from: r2, to: q4, label: leads-final.csv}
+  - {from: q4, to: q5, label: valid emails}
+  - {from: q5, to: c1, label: grade B or better}
+  - {from: c1, to: c2, label: copy}
+  - {from: c2, to: c3, label: clean copy}
+  - {from: c3, to: g1, label: sample rows}
+  - {from: g1, to: g2, label: locked prompt}
+  - {from: g2, to: s1, label: approved}
+  - {from: s1, to: g3, label: DRAFT campaign}
+  - {from: g3, to: m1, label: started}
+  - {from: m1, to: m2, label: after 21 days}
+  - {from: m2, to: m3, label: scores}
+  - {from: m3, to: k4, label: next hypothesis, kind: loop}
+  - {from: m3, to: m4, label: weekly check}
+  - {from: m4, to: m5, label: incident}
+  - {from: i1, to: s1, label: warm inboxes}
+  - {from: sg, to: c3, label: signal lines}
+  - {from: ar1, to: r2, label: search filters}
+  - {from: g1, to: c3, label: edits, kind: loop}
+stage_actor:
+  k1: "Claude following the skill, asks the questions"
+  k2: "Claude following the skill"
+  sg: "Claude, a Clay table or a Clay workflow"
+  r0: "Scripts in list-expander, with Claude pruning the candidate terms"
+  r1: "Scripts plus Claude as the process owner"
+  ar1: "Script, then Claude reads and writes the analysis"
+  r2: "Scripts, no model"
+  q1: "Task sub-agents with the person approving each round"
+  q2: "GPT-5 nano judge, scripts"
+  q3: "Scripts"
+  q4: "MillionVerifier"
+  q5: "Script, no model"
+  k3: "Claude following the skill"
+  k4: "Claude following the skill"
+  c1: "Claude, with the person confirming each of four steps"
+  c2: "Script and Claude"
+  c3: "Parallel Task sub-agents"
+  g1: "Person"
+  g2: "Person"
+  g3: "Person"
+  i1: "Scripts and Claude, money spent only after the person confirms"
+  s1: "Script"
+  m1: "Claude writes the JSON"
+  m2: "Claude classifies replies, script fetches them"
+  m3: "Claude following the skill"
+  m4: "Claude and scripts on a calendar"
+  m5: "Claude following the skill"
+agents_note: "No named agents and no .claude/agents folder. Judgment work is done by Claude following a skill, by Task sub-agents (tuning the qualification prompt and personalizing leads), and by a small GPT-5 nano judge inside the list scripts."
+actors:
+  - {name: Claude following a skill, kind: main model, model: whatever runs the session, does: "Intake, strategy, copy, reply classification, orchestration of auto research", cost: Tokens, mark: read}
+  - {name: Task sub-agents, kind: subagent, model: session model, does: "Tune the qualification prompt in 10 company rounds and personalize leads in parallel batches", cost: "Uses the Claude Code plan, no API key", mark: read}
+  - {name: GPT-5 nano judge, kind: language model, model: gpt-5-nano, does: "Scores every candidate company against the tuned profile at concurrency 60", cost: "OpenAI API", mark: read}
+  - {name: TypeScript scripts, kind: runtime, model: none, does: "Scrape, pull, enrich, score, upload, fetch replies", cost: "Provider credits", mark: read}
+  - {name: Person, kind: human, model: none, does: "Confirms spending, approves prompt rounds, reviews copy, presses Start", cost: Time, mark: read}
+branches:
+  - id: bk1
+    at: k1
+    question: "Are there warm inboxes and API keys?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Go to profile intake, then list building", to: k2}
+      - {kind: "no", label: "No or not sure", text: "Offered: set up domains and inboxes now (about 2 weeks warmup), save the plan, or build the list first, which the skill warns is risky", to: i1}
+  - id: bk2
+    at: q4
+    question: "Does MillionVerifier mark the email ok?"
+    outcomes:
+      - {kind: ok, label: "ok", text: "Kept", to: q5}
+      - {kind: problem, label: "catch-all, unknown, invalid", text: "Dropped; never sent", end: "Row removed"}
+  - id: bk3
+    at: q5
+    question: "What is the list grade?"
+    outcomes:
+      - {kind: ok, label: "A or B", text: "Ship it, or fix minor issues first", to: c1}
+      - {kind: "no", label: "C", text: "Fix the top 3 issues and run the scorecard again", to: q5, loop: true}
+      - {kind: problem, label: "D or F", text: "Do not send; clean up or rebuild the list", to: r0, loop: true}
+  - id: bk4
+    at: q3
+    question: "Did the last round add under 2 to 3 percent net new?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "The market is dry; pull contacts", to: r2}
+      - {kind: "no", label: "No", text: "Feed the new fits back as seeds", to: r0, loop: true}
+  - id: bk5
+    at: g1
+    question: "Did the person correct anything in this round of 10?"
+    outcomes:
+      - {kind: ok, label: "Zero corrections twice", text: "Prompt locked and saved; fan out to all leads", to: g2}
+      - {kind: "no", label: "Corrections", text: "Update the prompt and run a new batch; the counter resets", to: c3, loop: true}
+  - id: bk6
+    at: c2
+    question: "Does the spam word check flag the copy?"
+    outcomes:
+      - {kind: ok, label: "Clean", text: "Go on to personalization", to: c3}
+      - {kind: problem, label: "Flagged", text: "Rewrite the copy", to: c1, loop: true}
+  - id: bk7
+    at: g3
+    question: "Does the person approve the draft?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Presses Start in the Smartlead screen", to: m1}
+      - {kind: "no", label: "No", text: "Nothing is sent", end: "Campaign stays DRAFT"}
+  - id: bk8
+    at: m4
+    question: "200 or more sends and under 1 percent replies?"
+    outcomes:
+      - {kind: ok, label: "No", text: "Domain healthy", end: "Keep the rhythm"}
+      - {kind: problem, label: "Yes", text: "Check spam placement, domain reputation, copy, the list (bounce over 3 percent points at the list), and warmup", to: m5}
+pipelines:
+  - name: Guided start
+    trigger: "A new operator runs /cold-email-kickoff"
+    steps: [k1, k2, k3, k4]
+    output: "campaign-plan.md and a menu pointing at the next skill"
+  - name: List to graded CSV
+    trigger: "A campaign idea is chosen"
+    steps: [r0, r1, q1, q2, q3, r2, q4, q5]
+    output: "A graded, verified lead CSV"
+  - name: Copy to draft
+    trigger: "Graded list"
+    steps: [c1, c2, c3, g1, g2, s1, g3]
+    output: "A started Smartlead campaign"
+  - name: Auto research (one command)
+    trigger: "One target company domain"
+    steps: [ar1, r2, q4, c1, c3, s1, m1]
+    output: "A DRAFT campaign with per-lead lines, about 20 minutes and 6 to 10 dollars in the repo's estimate"
+  - name: Learn and repeat
+    trigger: "21 days after launch, then weekly"
+    steps: [m1, m2, m3, m4, m5]
+    output: "A positive reply rate, the next experiment, a clean audit"
+handoffs:
+  - "The kickoff hands a campaign-plan.md to either infrastructure setup or list building, depending on the three infrastructure answers."
+  - "The scorecard's grade decides whether the list goes to copy or back to the list builder."
+  - "The experiment log written at launch is read back by reply scoring and experiment design."
+  - "Signal playbooks produce one line per row that copy and personalization slot in."
+stack:
+  - group: Sending and infrastructure
+    items:
+      - {name: Smartlead, role: "Send, inboxes, warmup, campaign DRAFT upload, reply fetch", used_in: [i1, s1, m2, m4], mark: read}
+      - {name: Dynadot, role: "Buy domains", used_in: [i1], mark: read}
+      - {name: Zapmail, role: "Create inboxes", used_in: [i1], mark: read}
+      - {name: Instantly, role: "Alternative sending platform in the starter kit", used_in: [s1], mark: read}
+  - group: Lists and contacts
+    items:
+      - {name: Prospeo, role: "Company and person search, email finding", used_in: [r0, r1, r2, ar1], mark: read}
+      - {name: GetLeads, role: "Free contact counts and exports", used_in: [r1, r2], mark: read}
+      - {name: Blitz, role: "Domain to people", used_in: [r1, r2], mark: read}
+      - {name: "Google Maps through RapidAPI, Apify (Yellow Pages, Yelp)", role: "Local business discovery", used_in: [r1], mark: read}
+      - {name: "Exa, Parallel, DiscoLike", role: "Lookalike and entity discovery", used_in: [r0], mark: read}
+      - {name: MillionVerifier, role: "Email validation gate", used_in: [q4], mark: read}
+  - group: Language models
+    items:
+      - {name: "GPT-5 nano via OpenAI", role: "Judge for every candidate company", used_in: [q2], mark: read}
+      - {name: OpenRouter, role: "Company analysis enrichment in the starter kit", used_in: [r1], mark: read}
+  - group: Data and files
+    items:
+      - {name: "Local JSON, YAML and CSV under profiles/<slug>/", role: "All state; no database required", used_in: [k2, k4, m1, m2], mark: read}
+      - {name: "Postgres registry (optional)", role: "Cross-run dedup of judged domains", used_in: [q2], mark: read}
+      - {name: "Google Sheet (optional)", role: "Live progress view of verified rows", used_in: [q2, r2], mark: read}
+      - {name: "Clay tables and workflows", role: "Signal playbooks; recipes not run live", used_in: [sg], mark: read}
+      - {name: "Node with tsx", role: "Every script", used_in: [r2, q5, s1], mark: read}
+knowledge:
+  - {path: "skills/campaign-copywriting/ (911 lines)", teaches: "Hard rules, personalization decision framework, the 3 offers, opener patterns, CTA patterns, four email follow-up sequence", mark: read}
+  - {path: "skills/campaign-strategy/ (419 lines)", teaches: "Manual research test, personalization principles, required and creative campaign types", mark: read}
+  - {path: "skills/playbooks/ (19 playbooks and an index)", teaches: "One buying signal to one copy-ready line, with source chain, output contract and locked prompt", mark: read}
+  - {path: "skills/list-builder/RUNBOOK.md and list-expander", teaches: "Decision table and failure playbook for the list lanes", mark: inferred}
+  - {path: "docs/roadmap.md", teaches: "Planned work", mark: inferred}
+gaps:
+  - "Not opened: icp-onboarding, lead-magnet-brainstorm, spam-word-checker, spintax, zapmail, inbox manager, deliverability incident response, weekly rhythm bodies, the TypeScript scripts, and the playbook bodies beyond the index. The README tells readers to run an email-waterfall skill that is not on disk. The Dream 100 protocol named in repos/README.md does not appear in this repo. The Clay recipes were never run live, by the repo's own note."

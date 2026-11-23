@@ -1,0 +1,42 @@
+company: SPREAD AI
+company_key: spreadai
+checked: '2026-11-19'
+identity:
+  domain: spread.ai
+  legal_entity: SPREAD GmbH (copyright line on spread.ai, observed); the job board is spread-gmbh.jobs.personio.de and the posting address is Koepenicker Strasse 40c, 10179 Berlin
+  what_it_is: Software company selling an "Engineering Intelligence" platform. It connects scattered product engineering data (product lifecycle management, requirements, test, enterprise resource planning, simulation, spreadsheets) into "product twins" and runs AI agents on top for compliance checks, change impact and requirement tracing.
+  vertical: Industrial and automotive engineering software, sold to automotive, aerospace and defense, and industrial equipment makers
+  identity_check: spread.ai home page and about page read by fetch summary on 2026-11-19; the job posting text uses the same product language. Name collision warning, several unrelated companies are called Spread (for example a fashion print service); this one is the Berlin engineering software company.
+  label: observed
+  hq: Berlin, Germany (observed)
+  founded: 2019, Berlin (about page, observed)
+  founders: Philipp Noll and Robert Goebel, co-chief executives and managing directors (about page, observed)
+scale:
+- fact: About 100 employees, mostly in Berlin. The careers page says 100+ employees across Europe, 25+ nationalities
+  label: claimed (company), matches a news article of 2026-04-29
+  source: s-02, s-04
+- fact: "Series B of 30 million United States dollars announced about 2026-04-29. Sources disagree on the lead investor (one news site says DTCP Growth, IQT and OTB Ventures; the company about page says led by OTB Ventures). Participants named across sources: DTCP Growth, IQT, OTB Ventures, Thesiger Capital, HV Capital, NAP, Salesforce. A strategic investment from Lockheed Martin Ventures extended the round (about page)"
+  label: claimed, company and press, lead conflicting
+  source: s-02, s-03, s-04
+- fact: Series A about 16 million dollars (14.5 million euros) in May 2023, led by HV Capital with Cavalry Ventures, La Famiglia and angels
+  label: claimed, press and company
+  source: s-03, s-02
+- fact: Valuation and revenue not disclosed
+  label: unknown
+  source: s-03
+- fact: "Use of funds named in press: expand in Europe and the United States and deepen the Salesforce partnership"
+  label: claimed
+  source: s-03
+customers:
+- fact: Home page shows logos of Volkswagen, Audi, Mercedes-Benz, BMW, Salesforce, Ford, Rheinmetall, Bosch, Airbus and Lockheed Martin, plus testimonials from MBDA, KUKA, Accenture, Rheinmetall and Mercedes-Benz. The page does not say which logos are paying customers
+  label: claimed
+  source: s-01
+- fact: The posting says Volkswagen, BMW, Mercedes-Benz, Audi, Bosch and Rheinmetall "already run it". A news article cites Handelsblatt for Rheinmetall, MBDA, BMW and Mercedes
+  label: claimed
+  source: s-05, s-03
+products:
+- Engineering Platform, Requirements Manager, Product Explorer, Error Inspector, SPREAD Studio (low-code app and agent builder) (blog post 2026-07-15, observed)
+- Certifications named: ISO 27001, SOC 2, TISAX, GDPR, European hosting (company, claimed)
+go_to_market_signals:
+- Careers page lists eight open roles on 2026-11-19, four in sales and marketing: Sales Development Representative (Berlin), Senior Enterprise Account Executive (Germany), GTM Engineer (Berlin), Senior Product Marketing Manager (Berlin). Also Senior Solutions Consultant for Value Engineering and Senior Delivery Manager (observed)
+- The posting says the person reports to the Head of Revenue and works with business development representatives and account executives, uses Salesforce, Clay, Claude Code, a Next.js dashboard on Vercel and an internal "Account News" feed. "Our reps already work with Claude agents" (posting, observed)

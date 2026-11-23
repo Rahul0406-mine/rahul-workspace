@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+gaps:
+- gap: Trust at the point of switching a registered agent (fear of a missed notice) is the main barrier for upmarket buyers
+  actor: general counsel and legal operations
+  step: evaluation and switching
+  claims: 'dv-11 dv-13 dv-10'
+  speaker_and_interest: Accolade general counsel quote in the company own press release (interested)
+  evidence_strength: one quote, company published
+  competing_explanation: Switching takes 15 minutes on the customer side and 2 to 4 weeks on the state side; references and SOC 2 may already answer it
+  current_feature_check: not checked in the product
+- gap: Cold outbound to a compliance buyer pool needs good deliverability and precise targeting from public records
+  actor: sales team
+  step: first contact
+  claims: 'dv-06 dv-07'
+  speaker_and_interest: the posting (employer)
+  evidence_strength: posting only
+  competing_explanation: Search content and events may already drive most pipeline
+  current_feature_check: not applicable

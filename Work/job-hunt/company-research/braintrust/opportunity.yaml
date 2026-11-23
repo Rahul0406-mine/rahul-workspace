@@ -1,0 +1,23 @@
+company: Braintrust
+role_title: GTM Engineer
+link: https://jobs.ashbyhq.com/Braintrust/65e834aa-ef60-45de-aed6-bc0fe9066f09
+board_listing: https://gtmjobs.xyz/jobs/gtm-engineer-braintrust-rechzfctyjxtgtmnw
+found_date: '2026-11-06'
+open_status: 'Open and listed on 2026-11-14 (observed): Ashby public feed isListed true, published 2026-11-06T21:33:57Z; company careers page lists it. The Ashby application page itself returned only its heading to the reader, so the application form was not seen.'
+location_and_remote: 'Ashby feed: location San Francisco, workplaceType OnSite, isRemote false, address country United States, no secondary locations (observed). The gtmjobs.xyz board says "United States" without remote detail. Careers page says San Francisco. Remote is NOT offered by the feed. India eligibility and sponsorship: unknown, the posting is silent. Location never rejects (decision 207); this is an in person role to be judged by Rahul.'
+department_in_feed: Marketing (team Marketing), although the text says it serves Sales, Marketing and RevOps
+pay: "not shown (compensation tiers empty in the feed); benefits listed: medical, dental, vision, daily lunch, flexible time off, salary and equity, wifi and cellphone stipend"
+title_check: 'pass under decision 210: GTM Engineer is a main title; duties are agents, internal tools, data pipelines, which match the focus'
+experience_asked: '3+ years in software engineering, growth or GTM engineering, or data engineering; SQL, dbt modeling, pipelines without help; has shipped agents with real users; agentic system design; B2B go to market knowledge (pipeline stages, forecasting, territories, account based marketing)'
+tools_named_in_posting: SQL and dbt. Notion, OpenAI, Stripe are customers named in the company paragraph, not tools the job uses (correction of the posting record tools field).
+proof_of_work_asked: 'Build in public on X (a stated duty). No portfolio request seen.'
+related_open_role: 'Head of GTM Ops, San Francisco, GTM department, published 2026-11-09 (observed); likely future manager or peer, inferred'
+fit_notes:
+- 'Duties match Rahul focus: agents and internal tools, warehouse to enrichment to CRM pipelines, measurement tied to pipeline, building in public on X'
+- 'Gaps: 3 or more years and shipped agents with real users and dbt; Rahul reports basic, mostly assisted coding; no inspected project yet'
+- 'The team uses its own product to build agents (posting claim), a chance to learn the product the company sells'
+red_flags:
+- 'On site San Francisco only in the feed; remote preference not met; eligibility unknown'
+- 'Department mismatch in the feed (Marketing) against the text (Sales, Marketing, RevOps)'
+- 'Reports to whom is not stated'
+next_actions: 'Rahul decides whether an in person San Francisco role is worth a research case; if yes, read the application form in a browser, check the Head of GTM Ops posting for reporting line. Nothing sent.'

@@ -1,0 +1,43 @@
+checked: "2026-11-19"
+sources:
+  - id: tp-s01
+    url: "https://tickpop.com"
+    read: "in full by fetch summary"
+    type: "company site"
+  - id: tp-s02
+    url: "https://tickpop.com/about"
+    read: "in full"
+    type: "company site"
+  - id: tp-s03
+    url: "https://tickpop.com/blog"
+    read: "front page listing only, individual posts not opened"
+    type: "company site"
+  - id: tp-s04
+    url: "https://tickpop.com/integrations"
+    read: "in full"
+    type: "company site"
+  - id: tp-s05
+    url: "https://lk.linkedin.com/jobs/view/growth-marketer-gtm-engineer-tickpop-at-tickpop-4486389509"
+    read: "public page in full by fetch summary"
+    type: "job board"
+  - id: tp-s06
+    url: "Work/job-hunt/job-postings/current-postings.jsonl (company_key tickpop)"
+    read: "description field in full"
+    type: "saved posting record"
+  - id: tp-s07
+    url: "https://buffer.com/pricing"
+    read: "in full"
+    type: "rival pricing page"
+  - id: tp-s08
+    url: "https://predis.ai/pricing/"
+    read: "in full"
+    type: "rival pricing page"
+  - id: tp-s09
+    url: "https://tickpop.com/careers"
+    read: "404 not found"
+    type: "company site"
+not_reached:
+  - "Application mailbox and any reply"
+  - "Publer pricing (redirect loop)"
+  - "Company LinkedIn and X posts, the app itself (app.tickpop.com), reviews, funding or company registry records"
+  - "Any press coverage: searches returned nothing about Tickpop"

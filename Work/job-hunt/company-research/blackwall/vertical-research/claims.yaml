@@ -1,0 +1,132 @@
+checked: '2026-11-13'
+claims:
+- id: bv-01
+  statement: 'Posting: GTM Engineer, Sales department, Remote - Europe, Fully Remote on the company''s own board; no pay, date or applicant count'
+  source: bs-01
+  type: observed
+  state: read
+- id: bv-02
+  statement: Posting asks for production ready artificial intelligence solutions with evaluation and guardrails, predictive modelling and propensity to buy scoring, Python and SQL, deep HubSpot, Clay or comparable tools; nice to have B2B software or cybersecurity, Spanish; says web hosting experience is not required
+  source: bs-01
+  type: observed
+  state: read
+- id: bv-03
+  statement: 'Posting duties: dynamic ideal customer profiles and account segmentation, propensity models in HubSpot, research and enrichment workflows with LLMs and Clay, personalised messaging, multichannel sequences (email, LinkedIn, event invitations), HubSpot automation and data, reporting in HubSpot and Jira, documented repeatable processes'
+  source: bs-01
+  type: observed
+  state: read
+- id: bv-04
+  statement: Series C 100 million dollars at 2.2 billion dollars, led by AVP, announced 2026-10-20; executive chairman says valuation rose 4x since 2025; funds go to 12 regions across North America, Europe, Asia-Pacific and the Middle East and new traffic security products
+  source: bs-04 bs-05
+  type: company claim
+  state: read
+- id: bv-05
+  statement: 'Channel model: Blackwall sells to hosting, cloud and managed service providers, who rebrand it, set prices and share revenue; free tier shows traffic and threats, protection is charged'
+  source: bs-04
+  type: company claim
+  state: read
+- id: bv-06
+  statement: Company says bots are over half of web traffic and 66 percent of bot activity is malicious; says blocking unwanted bots before the server cuts the provider's operating cost
+  source: bs-05
+  type: company claim
+  state: read
+- id: bv-07
+  statement: Investors say partners lower costs by 10 to 25 percent and earn upsell revenue; Dawn Capital says the product went viral with hundreds of customers in weeks and thousands of Reddit discussions
+  source: bs-10 bs-11
+  type: company claim relayed by investor
+  state: excerpt
+- id: bv-08
+  statement: Hosting and managed service providers host thousands to hundreds of thousands of sites each; Dawn says global spending on them exceeds 500 billion dollars a year and old products like hosting and domains no longer drive enough growth
+  source: bs-10 bs-11
+  type: claim by interested investor
+  state: excerpt
+- id: bv-09
+  statement: 'Chief executive: Blackwall''s edge over Cloudflare, Akamai and Imperva is that hosts keep the customer relationship instead of handing it to another security provider; sees agents transacting on websites and needing access and payment rules'
+  source: bs-04
+  type: company claim
+  state: read
+- id: bv-10
+  statement: 'Technique claims: digital fingerprinting identifies the software behind a request (for example Microsoft Office or Codex) and Blackwall''s own models at customer endpoints judge intent to separate a person''s agent from a malicious bot'
+  source: bs-04
+  type: company claim
+  state: read
+- id: bv-11
+  statement: Pricing not published; independent review page says pricing, detailed technical documentation and benchmarks are not public and a sales conversation is needed; rates it 3.4 of 5 overall (ease 3.8, value 3.2, support 3.5) with an unstated method
+  source: bs-08
+  type: third party claim, weak
+  state: partial
+- id: bv-12
+  statement: 'Older AWS Marketplace listing: GateKeeper cost follows server instance type and running hours, not traffic or site count; monitoring mode is free without time limit'
+  source: bs-19
+  type: observed listing
+  state: excerpt
+- id: bv-13
+  statement: Company boards list five roles; only one in sales and one pre-sales role (LATAM); the sales head said in March 2025 the team was expanding to reach more providers in each region
+  source: bs-02 bs-07
+  type: observed and company claim
+  state: read
+- id: bv-14
+  statement: Blackwall is Diamond partner at CloudFest Americas (2026-11-11 to 12) and listed Diamond for CloudFest Global 2027; Gold Pro in 2025; hosting trade events are a main visible channel
+  source: bs-15
+  type: observed
+  state: excerpt
+- id: bv-15
+  statement: 'Distributors carry the product: a Central and Eastern Europe distributor lists BotGuard for managed service providers; listings also on AWS Marketplace and Vultr'
+  source: bs-20 bs-19
+  type: observed
+  state: excerpt
+- id: bv-16
+  statement: Cloudflare blocks artificial intelligence crawlers by default since July 2025, offers allow, charge or block per crawler (AI Crawl Control) and a pay per crawl beta; GoDaddy integrated AI Crawl Control into its hosting in April 2026
+  source: bs-18 bs-09
+  type: observed press
+  state: excerpt
+- id: bv-17
+  statement: 'Hosting companies respond differently: IONOS rate limits training crawlers with HTTP 429 on shared hosting; SiteGround separates training from retrieval crawlers; Kinsta does not block them, absorbs the cost and says it will not charge customers for bot bandwidth'
+  source: bs-09
+  type: observed trade press
+  state: partial
+- id: bv-18
+  statement: Imunify360 (CloudLinux) is sold to hosts per server from 12 dollars a month, has a partner program and a directory of providers, and its WordPress plugin adds AI Bot Management that classifies verified search, verified artificial intelligence, unknown and malicious bots and rate limits each class
+  source: bs-16
+  type: observed vendor pages
+  state: excerpt
+- id: bv-19
+  statement: BitNinja runs a reseller program for shared and VPS hosts with bulk prices up to 60 percent off and a free and 6 dollar tier for small servers; a comparison says it suits bot floods and tight hardware
+  source: bs-17
+  type: vendor and reseller claim
+  state: excerpt
+- id: bv-20
+  statement: A hosting company (Levamo) markets Enterprise Cloudflare with web application firewall and bot management on every plan from 29 dollars a month with no bot add on fees, which shows hosts can bundle Cloudflare instead of a channel product
+  source: bs-22
+  type: interested vendor
+  state: excerpt
+- id: bv-21
+  statement: 'Open question raised by an investor post: blocking malicious bots without shutting out legitimate agents is the hard problem'
+  source: bs-12
+  type: third party view
+  state: excerpt
+- id: bv-22
+  statement: Company figures 2.3 million sites and 100+ partners appear unchanged from the March 2025 release to the November 2026 posting; no named customer or partner is cited in any source read
+  source: bs-10 bs-01
+  type: observed pattern
+  state: excerpt
+- id: bv-23
+  statement: 'Chief executive profile: 1,737 followers (snippet, undated); profile text is the old BotGuard description; company blog index returned not found; recent coverage is mostly third party reposts of one release'
+  source: bs-21 bs-05
+  type: observed
+  state: excerpt
+- id: bv-24
+  statement: 'Location conflict: stored record and curator say Tallinn, Estonia; the company''s own board says Remote - Europe; posting text says international, remote first'
+  source: bs-01 bs-02
+  type: conflict (location)
+  state: read
+- id: bv-25
+  statement: 'Funding history conflict: Series C release says ''recent'' growth and unicorn status ''weeks'' before the round in one outlet, while another says 2025 round was the prior one; seed 2021 at about 5 million euros valuation; amounts of earlier rounds come from one post each'
+  source: bs-12 bs-10
+  type: conflict (dates and amounts)
+  state: excerpt
+- id: bv-26
+  statement: 'Sales head: even people who are not technical can use the dashboard; providers can bundle the service as a new revenue scheme and differentiator'
+  source: bs-07
+  type: company claim
+  state: read

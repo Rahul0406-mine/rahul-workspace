@@ -1,0 +1,36 @@
+company: Wordsmith
+domain: wordsmith.ai
+checked: '2026-11-14'
+vertical: artificial intelligence for in-house legal teams (request intake, routing, contract review and drafting, research)
+review_status: first pass, no independent review
+identity_check:
+  verified_from: wordsmith.ai home page read 2026-11-14 ("legal front door", Receive, Route, Resolve, Record; customers Trustpilot, Canva, Starling) and the Ashby board wordsmith
+  not_to_confuse: other firms named Wordsmith exist (for example the content generation tool Automated Insights Wordsmith); this record is only wordsmith.ai
+facts:
+- id: ws-01
+  fact: Platform for in-house legal teams, with intake from email, Slack, Teams and forms; routing; agents for contract review, NDA and procurement; playbooks; Blueprints for drafting; research. Integrations include Salesforce, Ironclad, Zapier, Jira, Google Docs, Word, ChatGPT listing.
+  label: claimed, wordsmith.ai and Sacra, 2026-11-14
+- id: ws-02
+  fact: Founded 2023 by Ross McNairn (chief executive, former lawyer), Volodymyr Giginiak (chief technology officer) and Robbie Falkenthal (chief operating officer). Chief revenue officer Tim Dorris joined October 2025.
+  label: claimed, Legal Technology, press release
+- id: ws-03
+  fact: Funding 5M seed (June 2024), 25M Series A (June 2025), 70M Series B (June 3 2026, Highland Europe and Index Ventures lead, General Catalyst backer), reported 14M extension (August 2026, Intact Private Capital lead, FT Ventures new). Total about 100M by Series B; workspace record says 114M.
+  label: claimed, several news sites; extension from two sources of unequal weight
+- id: ws-04
+  fact: More than 500 organisations use it; logos Belron, BT, Canva, Deliveroo, Nikon, Rakuten, Skyscanner, Starling, Trustpilot, Trip.com, Financial Times, Sage. Trustpilot case study claims 85 percent faster contract review. Ebury announced November 4 2026.
+  label: claimed, company
+- id: ws-05
+  fact: Headcount about 130 growing to about 300 (June 2026 press); posting record says 161.
+  label: claimed, conflict by date, consistent with growth
+- id: ws-06
+  fact: Headquarters Edinburgh (press); posting says New York HQ in record; New York office was announced for late 2025. Open roles sit in Edinburgh, New York, London and Munich.
+  label: observed board, claimed press
+- id: ws-07
+  fact: Pricing not published; Sacra cites a reference of about 350 pounds per seat per month, not confirmed. Single call to action is book a demo.
+  label: claimed, weak
+- id: ws-08
+  fact: Security claims from Sacra, namely SOC 2 Type II, AES-256, GDPR, UK and US residency, no training on customer data. The home page and comparison page name no certifications.
+  label: claimed, secondary source only
+- id: ws-09
+  fact: Board shows 24 listings, 14 of them in GTM departments (sales, legal engineering, transformation, support) and 5 talent partner roles; the company is hiring recruiters for GTM, Tech and Legal Engineering in New York and London.
+  label: observed, 2026-11-14

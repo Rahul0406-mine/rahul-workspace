@@ -1,0 +1,42 @@
+checked: '2026-11-19'
+claims:
+- id: pg-c01
+  claim: The GTM Engineer (Pacific Time) role is open now
+  evidence: observed, Ashby api isListed true, 2026-11-19
+  source: s-04
+- id: pg-c02
+  claim: Pragmatike is a recruiting agency hiring on behalf of a client, not the employer
+  evidence: observed, posting equal opportunity text "We recruit on behalf of our clients" and home page
+  source: s-01, s-04
+- id: pg-c03
+  claim: The client is an AI training data two sided marketplace backed by Y Combinator with offices in San Francisco and Singapore
+  evidence: claimed, posting text only, client unnamed
+  source: s-04
+- id: pg-c04
+  claim: The client is HUD with its DataVendor marketplace
+  evidence: inferred, unconfirmed hypothesis; no source links the two
+  source: s-06
+- id: pg-c05
+  claim: Pay is not shown
+  evidence: observed
+  source: s-04, s-05
+- id: pg-c06
+  claim: The commercial team is lean and being built from the ground up (first sales hires)
+  evidence: claimed, sister postings say first sales hires and building the commercial team from the ground up
+  source: s-04
+- id: pg-c07
+  claim: 'The client hires five role types at once for both Pacific and Singapore time: GTM Engineer, SDR, Account Executive, two Research Engineer roles'
+  evidence: observed, board 2026-11-19
+  source: s-04
+- id: pg-c08
+  claim: Pragmatike has 10K+ vetted specialists and 48 hour hiring
+  evidence: claimed, company marketing
+  source: s-01
+- id: pg-c09
+  claim: 'The work needs software engineering depth: 2+ years, Python or TypeScript, SQL, pipelines and API integrations'
+  evidence: observed, posting
+  source: s-04
+- id: pg-c10
+  claim: HUD raised 16 million dollars
+  evidence: unverified, two conflicting reports, applies only if the hypothesis holds
+  source: s-06

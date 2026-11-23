@@ -1,0 +1,37 @@
+company: Sainapse
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  department: Marketing (Ashby field); posting says first GTM engineering hire working directly with the founders
+  posting_id: a2359ef0-9eff-4cfa-baf5-acaa8c524980
+  apply_url: https://jobs.ashbyhq.com/sainapse/a2359ef0-9eff-4cfa-baf5-acaa8c524980/application
+  posting_url: https://jobs.ashbyhq.com/sainapse/a2359ef0-9eff-4cfa-baf5-acaa8c524980
+  title_class: core title (GTM Engineer), not marked founding; first of its kind at the company
+status_now:
+  open: true
+  evidence: Ashby public board queried 2026-11-19 lists it with isListed true, publishedAt 2026-09-10. Job page address returns HTTP 200. The page renders by script, so the form fields and any closed notice were not read.
+  label: observed for the board, not observed for the form
+workplace:
+  ashby_workplace_type: OnSite
+  ashby_is_remote: false
+  posting_text: San Francisco, On-site, Full-time; occasional travel
+  verdict: on site in San Francisco; two other roles on the same board are marked Remote, so remote is possible at this company but not offered for this one
+pay:
+  base: 100,000 to 200,000 US dollars a year
+  equity: 0.2 to 0.5 percent
+  inside_accepted_band: yes (wide range)
+  label: observed
+requirements_quoted:
+- 'Evidence that your work created pipeline or revenue: show the baseline, timeframe, result, and your personal contribution.'
+- 'The ability to build, inspect, and improve systems using agents, APIs, scripts, tools, and data.'
+- 'Around 3-6 years of relevant experience is a guide; demonstrated output matters more than credentials.'
+tools_named: none named (agents, APIs, scripts)
+owns: ideal customer profile system, outbound and qualification workflows, experiments across channels, converting website, internal workflows productised, self-serve demos
+success_measure: qualified demos, 2 to 4 a week by day 60 and 5 to 7 by day 90
+hiring_process: not stated
+eligibility:
+  visa_sponsorship: stated available (posting text, observed)
+  india_remote_eligibility: unknown for this role (on site); sponsorship statement does not say who qualifies
+fit_notes:
+- Posting says demonstrated output matters more than credentials and asks for evidence of pipeline or revenue, which Rahul does not have from employment; proof of work is the only route (fit map in the master document).
+- No tool is named, so the stack is open; reasoning about it is inferred.

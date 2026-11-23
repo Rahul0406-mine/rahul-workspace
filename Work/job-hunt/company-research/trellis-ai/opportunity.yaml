@@ -1,0 +1,28 @@
+checked: '2026-11-14'
+role: GTM Engineer
+department: Sales/PMM (board field)
+open_now:
+  value: yes
+  basis: Live Ashby board query on 2026-11-14 lists it, isListed true, published 2026-10-27 (observed, s-01). Application form not opened, so a hidden closure is not excluded.
+  also_listed_on: Y Combinator jobs page (s-03)
+pay:
+  stated: true
+  range: 100000 to 175000 US dollars a year, labelled on-target earnings, plus equity (observed, s-01)
+  caveat: On-target earnings means base plus variable. The base share is not stated. The posting says the target includes pipeline and meetings goals. Inside the accepted band of about 60 thousand to 150 thousand at the lower half; the top is above 150 thousand.
+workplace:
+  board_workplace_type: OnSite
+  primary_location: San Francisco, California
+  secondary_location_on_board: Remote (United States)
+  reading: Onsite in San Francisco is the primary setting. The board also lists a United States remote secondary location for the same posting; the posting text does not say which applies. Careers page says most of the team works in person and some roles are open to remote candidates in the United States (s-07). Conflict between workplace type and secondary location is recorded, not resolved.
+  daily_meals_in_office: posting lists daily meals in the office
+india_eligibility: unknown. No source states visa sponsorship, work authorization or hiring outside the United States.
+application_rules: None stated on the page; form not opened; no deadline, contact rule or interview stages found.
+requirements_quoted:
+  - '2+ years in GTM engineering, growth, sales or revenue operations, or a BDR/SDR role with heavy tooling'
+  - 'Hands-on experience with Clay or similar enrichment and automation tools, plus a CRM (HubSpot or Salesforce)'
+  - 'A track record of generating pipeline you can point to with numbers'
+  - 'Technical comfort: APIs, webhooks, and SQL; Scripting is a plus'
+  - 'Healthcare or health-tech experience is a plus'
+tools_named: Clay, HubSpot, Salesforce, Python, enrichment application programming interfaces, large language models
+role_tier: core (title GTM Engineer; decision 210)
+location_rule: Onsite in San Francisco is not a rejection (location never rejects).

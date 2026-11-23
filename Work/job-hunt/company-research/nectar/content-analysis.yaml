@@ -1,0 +1,41 @@
+checked: '2026-11-14'
+sample: Company blog front page (title list of ten recent items, all dated Nov 8, 2026), llms.txt announcements
+  and Data Desk titles, customers page. Founder LinkedIn and X feeds NOT read (search found no post). Video and
+  podcast not assessed.
+channels:
+- channel: Company blog (owner company)
+  retrieval: opened via fetch summary; list of ten titles
+  observations:
+  - Seven of ten recent titles are rival alternatives pages or best-tools lists (Agorapulse, Khoros, NapoleonCat
+    alternatives; social listening tools for DTC, restaurants, retail, travel)
+  - Three are statistics roundups (conversational commerce, influencer marketing, attribution) with no visible sources
+    in the fetch summary
+  - All ten show the same date, Nov 8, 2026, suggesting a bulk publish or refresh; real publication dates unknown
+  grade: generic inside the sample (search engine and answer engine content), confidence low to medium
+  could_change: dates and bodies of the pages; traffic data
+- channel: Data Desk reports
+  retrieval: titles only from llms.txt (GLP-1 Economy, World Cup); /data-desk returned 404
+  observations:
+  - Original social intelligence reports on timely topics show use of Nectar own data
+  grade: not assessed beyond titles; appears stronger than the SEO pages
+  could_change: reading two reports
+- channel: Customer page and case studies
+  retrieval: opened via summary
+  observations:
+  - Seven named customers with numbers and named executive quotes for e.l.f. and Jones Road
+  - Result metrics mix response rate, engagement and attributed revenue; segment not stated
+  grade: 'mixed: specific numbers but company-chosen'
+  could_change: independent references
+- channel: Founder posts (Misbah Uraizee) on LinkedIn and X
+  retrieval: not reached
+  observations:
+  - Speaker appearances at Shoptalk 2025 and VidCon found in search excerpts only
+  grade: not assessed
+  could_change: opening the profiles
+- channel: Press and investor posts
+  retrieval: search excerpts; GV note opened
+  observations:
+  - Series A coverage by many outlets on May 13 to 14, 2026; Reddit data partnership April 2026
+  grade: strong launch coverage (count of outlets by excerpt)
+  could_change: full articles
+measures_note: Traffic, leads and revenue from content are unknown; content effectiveness not assessed.

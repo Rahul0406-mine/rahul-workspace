@@ -1,0 +1,135 @@
+name: models-run-log
+company: secfix
+date: '2026-11-11'
+purpose: >
+  Honest record of the first run of the five research models (research-models.yaml version 2) on Secfix,
+  so mistakes, friction and weak spots can be traced and the models, pipeline and gate improved.
+  Written by the assistant while working, not reconstructed from memory. Rahul's request: log what I am doing
+  so we can reverse engineer the mistakes.
+inputs_used:
+- Work/job-hunt/company-research/secfix/research.md (sections 1 to 9, 24 KB, already written before the models existed)
+- Work/job-hunt/company-research/secfix/problem-brief.md
+- Work/job-hunt/company-research/secfix/opportunity.yaml and company.yaml
+- .claude/checklists/research-models.yaml (version 2, after the three tweaks)
+- Notion checklist export (102 tasks) in Downloads, read earlier in this chat
+backup_before_run: scratchpad copy research-before-models.md (research.md before section 10 was appended)
+output: research.md section 10 (Research models), 10.1 to 10.6
+timeline:
+- time: '2026-11-11T16:00'
+  step: Tweaked the models file
+  what: Added Jobs-To-Be-Done to the market problem map, growth loops to the motion map, published prices to competitor positioning; version 1 to 2.
+  result: done, three edits applied, assertions passed
+- step: Searched for competitors
+  what: Tavily search "Secfix competitors alternatives ..." and a second search for a Secfix comparison page.
+  result: Found only aggregator and database pages. No Secfix comparison page found. 2 searches.
+- step: Opened competitor pages
+  what: First extract call failed on my own wrong parameter (chunks_per_source). Second call opened Vanta, Drata and the aggregator article; Sprinto failed to fetch, secfix.com/pricing returned 404.
+  result: 3 of 5 pages opened. Sprinto stayed unopened, so one competitor is snippet only.
+- step: Read the existing Secfix files
+  what: Read research.md, problem-brief.md, opportunity.yaml, company.yaml before filling any model.
+  result: Most inputs for four of the five models were already in research.md sections 1 to 9.
+- step: Filled the five models
+  what: Wrote section 10 using only cited facts; marked unknown wherever no source existed; labeled scores as hypothesis.
+  result: appended, 0 em dashes
+numbers:
+  new_searches: 2
+  new_pages_opened: 3
+  pages_failed: 2
+  market_problem_map_pain_cells_unknown: 7 of 12
+  market_problem_map_willingness_to_buy_known: 0 of 12 (only one price range seen, not a willingness signal)
+  decision_unit_roles_unknown: 2 of 6 (buyer and gatekeeper), 3 more are inference
+  competitors_fully_opened: 2 of 3 (Vanta, Drata); Sprinto snippet only
+  competitor_prices_found_public: 0 of 3 (Secfix itself only a blog range)
+  motion_map_motions_unknown_or_not_searched: 3 of 7
+  new_facts_not_already_in_research_md: about 6 (Vanta and Drata headlines, segments and proof claims; aggregator category list; Sprinto conflicts; pricing page 404)
+mistakes_of_the_assistant:
+- id: m1
+  what: Called the extract tool with an unsupported parameter (chunks_per_source).
+  effect: One wasted round trip.
+  cause: Guessed the tool's parameters instead of reading its schema.
+  fix: Check the tool schema before the first call.
+- id: m2
+  what: A shell command contained an em dash inside a grep pattern used to count em dashes; the workspace guard blocked the whole command, including the file append.
+  effect: One wasted step; no file was changed.
+  cause: Tested for the forbidden character by typing it.
+  fix: Count em dashes with the character code in Python, as done in the second attempt.
+- id: m3
+  what: Ran the models after research.md was already finished.
+  effect: Four of the five models mostly rearranged facts that were already written; only the competitor model needed new reading. The models did not decide what to read, so they could not steer the research.
+  cause: The pipeline puts the models step after the findings steps.
+  fix: See improvement i1.
+- id: m4
+  what: Marked several motions "not searched" instead of searching twice.
+  effect: Paid digital, account based marketing and product led growth are unknown, not found. The gate says absence needs two logged searches.
+  cause: Time spent; no rule in the model says how many searches each cell is worth.
+  fix: See improvement i4.
+- id: m5
+  what: Did not read the customer stories pages in full or the Secfix board again for the neglected-segment claim.
+  effect: The neglected segment (existing customers) is a lead, not a finding. It is labeled that way in the file.
+  cause: Reused the earlier summary of the board.
+  fix: Re-read the board and two customer stories before treating it as a finding.
+- id: m6
+  what: Wrote the log file with a colon inside an unquoted value (line 99), so the file did not parse as YAML.
+  effect: The structure check failed after the file was already written and copied; fixed by rewording.
+  cause: The same unquoted colon pattern that broke 14 gate items earlier in this chat. It struck again in the placement file written in the same step; both were caught only by a parse check. I did not validate the file right after writing it.
+  fix: Parse every new YAML file immediately after writing it, before copying or recording it.
+weak_points_of_the_models:
+- id: w1
+  model: market problem map
+  problem: Pain levels come from the company's own claims, so the scoring is circular. Seven of twelve pain cells are unknown and none of the willingness to buy cells had evidence.
+  suggestion: Ask for the evidence type next to each score (company claim, customer quote, third party) and drop scores that rest only on company claims.
+- id: w2
+  model: decision making unit
+  problem: Company pages rarely state job titles of buyers. Most roles ended as unknown or inference.
+  suggestion: Require reading two full customer stories and quoting the person who signed or was interviewed, with title.
+- id: w3
+  model: competitor positioning
+  problem: Needs fetchable competitor pages. Sprinto failed, the Secfix pricing page does not exist, so the table is half empty. The gate item "every competitor has an opened source page" could not be met.
+  suggestion: Add a fallback (use the cached snippet and mark it) and let the gate accept an exception with a reason.
+- id: w4
+  model: motion map
+  problem: Cells marked "not searched" cannot be told apart from "searched and absent".
+  suggestion: Give each cell a count of searches tried and make two the minimum before "not found".
+- id: w5
+  model: assumption map
+  problem: Impact, confidence and ease scores are arbitrary numbers.
+  suggestion: Replace with a short rubric (for example, ease 8 means runnable locally in one day with public data) or use low, medium, high only.
+- id: w6
+  model: all five
+  problem: The gate says the problem hypothesis must trace back to a gap in a model. In this run the problem was written before the models, and the models did not change it. The trace is weak and honest, not strong.
+  suggestion: See improvement i1.
+improvements_proposed:
+- id: i1
+  change: Move "Apply the research models" to the start of research (after reading the posting) and use each model to decide what to read next, not to summarise what was read.
+  why: Mistake m3 and weak point w6. The expected effect is that the models steer the reading and produce the gaps.
+  status: proposed, not applied
+- id: i2
+  change: Add an evidence type column to the models (company claim, customer quote, third party, inference).
+  why: Weak points w1 and w2.
+  status: proposed, not applied
+- id: i3
+  change: Let the gate accept a competitor that could not be opened if the reason is recorded.
+  why: Weak point w3.
+  status: proposed, not applied
+- id: i4
+  change: Record the number of searches per not-found cell and require two.
+  why: Mistake m4 and weak point w4.
+  status: proposed, not applied
+- id: i5
+  change: Replace numeric scores in the assumption map with a rubric.
+  why: Weak point w5.
+  status: proposed, not applied
+- id: i6
+  change: Check tool schemas before the first call and count characters with code, not by typing them.
+  why: Mistakes m1 and m2.
+  status: proposed, not applied
+judgement_of_usefulness:
+  verdict: >
+    Partly useful. The models did not change the problem hypothesis and added little new evidence,
+    because they ran after the research. They did make three things visible: assumption 3 (existing
+    tools such as Clay and a customer relationship system) is the largest unknown and nothing in this run
+    reduced it; G2 reviews and trust centers are candidate signal sources; and expansion of existing
+    customers may be a second use for the same account data, as a lead to check.
+  not_proven: Whether the models would have steered the research better if run first. That is the test for improvement i1.
+open_for_rahul:
+- Decide whether to apply i1 to i6 now or after one more company run.

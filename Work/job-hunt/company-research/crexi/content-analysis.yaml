@@ -1,0 +1,27 @@
+checked: '2026-11-14'
+limit: Blog and help center posts were read as search result text only; the blog index was not opened (site blocks direct fetch). Company LinkedIn feed read as one excerpt. X, YouTube, podcasts and founder posts were not reached.
+company_voice:
+- source: Crexi blog posts and press release (May 13, May 28, October 14, 2026)
+  themes: Crexi AI suite launch, Crexi Create how-to, AI for commercial real estate appraisers, AI in deal-making 2026
+  pattern: Product marketing framed as practical workflow (research to comparables to report), repeated claim that outputs use proprietary transaction data and link to sources, with beta labels for trust.
+  label: observed
+- source: Crexi help center (learn.crexi.com), October 2026 posts on property page updates and export hub
+  themes: Usability updates, export credits for ownership contact data
+  pattern: Customer education; shows credits attached to ownership contact exports, a usage-metered upsell.
+  label: observed
+- source: Company LinkedIn post, October 14, 2026
+  themes: Crexi Auction alert for 19 Clark County land parcels with bidding dates and registration deadline
+  pattern: Auction inventory marketing through short checklist posts with hashtags and tagged sales staff.
+  label: observed (one post)
+- source: Chief executive article (October 28, 2025) and Built In interview (October 27, 2025)
+  themes: Ten years, one trillion dollars, Vault launch, the origin story in a Venice rental house, 'access' as the mission
+  pattern: Founder story and milestone numbers used for brand and hiring.
+  label: observed
+audience_and_gaps:
+- Audience is brokers, investors and appraisers. Voice is product-led with numbers; no evidence read of sales engineering content, public workflow teardowns or go-to-market engineering posts from Crexi staff.
+- No evidence found of employees posting about internal automation or revenue operations. A go-to-market engineer posting design notes would be new in this company's public voice.
+what_rahul_could_post:
+- A design (not a claim about Crexi internals) for turning marketplace activity into rep alerts, with the consent rules named in the posting (CAN-SPAM, TCPA).
+- A small public demo of an enrichment and deduplication flow on public commercial real estate data, showing safe customer relationship management writes and an evaluation set for model drafts.
+- A build versus buy comparison for one go-to-market workflow.
+label: inferred

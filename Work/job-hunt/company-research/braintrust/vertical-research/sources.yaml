@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+sources:
+- {id: bs-01, url: 'https://api.ashbyhq.com/posting-api/job-board/Braintrust', what: 'Ashby public feed, 32 jobs', read: 'full response saved to raw/ashby-board.json', type: observed}
+- {id: bs-02, url: 'https://jobs.ashbyhq.com/Braintrust/65e834aa-ef60-45de-aed6-bc0fe9066f09', what: 'Ashby posting page', read: 'reader returned heading only; text taken from feed and retained record', type: observed (partial)}
+- {id: bs-03, url: 'https://gtmjobs.xyz/jobs/gtm-engineer-braintrust-rechzfctyjxtgtmnw', what: 'Board listing', read: 'full page: United States, posted 2026-11-06, salary not disclosed', type: observed}
+- {id: bs-04, url: 'https://www.braintrust.dev/careers', what: 'Company careers page, 32 roles, GTM Engineer San Francisco', read: 'full page', type: observed}
+- {id: bs-05, url: 'https://www.braintrust.dev', what: 'Homepage', read: 'full page; speed multiplier figures were unfilled placeholders', type: observed}
+- {id: bs-06, url: 'https://www.braintrust.dev/pricing', what: 'Pricing', read: 'full page', type: observed}
+- {id: bs-07, url: 'https://www.braintrust.dev/blog', what: 'Blog index, 15 latest posts Jul to Nov 2026', read: 'index page only, individual posts not opened', type: observed}
+- {id: bs-08, url: 'https://siliconangle.com/2026/02/17/braintrust-breaks-80m-series-b-funding-round-become-observability-layer-ai/ and Axios Pro 2026-02-17', what: 'Series B 80 million dollars, 800 million valuation', read: 'search excerpts only', type: claimed}
+- {id: bs-09, url: 'https://langfuse.com/blog/announcing-acquisition and SiliconANGLE 2026-01-16', what: 'ClickHouse acquired Langfuse, with 400 million dollar Series D', read: 'search excerpts only', type: claimed}
+- {id: bs-10, url: 'search excerpts on Dynatrace and Arize, August 2026', what: 'Dynatrace agreed to acquire Arize AI for 915 million dollars', read: 'excerpt from an aggregator only, sources inconsistent', type: claimed, weak}
+- {id: bs-11, url: 'https://atlan.com/know/ai-agent/ai-agent-evals/braintrust-alternatives/, galileo.ai, posthog.com, braintrust.dev/articles comparison pages', what: 'Competitor lists and comparison articles', read: 'search excerpts only; most are vendor written', type: claimed}
+- {id: bs-12, url: 'usebraintrust.com FAQ and blog', what: 'The other company named Braintrust, decentralized freelance network', read: 'search excerpts only', type: claimed}
+- {id: bs-13, url: 'https://www.braintrust.dev/blog/agent-observability-for-startups', what: 'Startup program post', read: 'returned 404, not read', type: unreachable}
+not_reached: 'Application form; G2, Reddit, Hacker News; X and LinkedIn accounts of the company, its chief executive and sales staff; Glassdoor or any employee view; individual blog posts; Braintrust documentation; employee count from a primary source; the Head of GTM Ops posting text.'

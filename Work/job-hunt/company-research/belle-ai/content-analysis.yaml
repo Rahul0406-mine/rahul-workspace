@@ -1,0 +1,38 @@
+checked: '2026-11-19'
+what_was_read: Four company activity posts (date and opening text) through the content interface; the
+  list of 34 publications (titles, venues, years); five regional Instagram handles (names only). LinkedIn
+  company pages and Instagram posts were not opened.
+not_reached:
+- LinkedIn company feed and engagement counts
+- Instagram post content
+- founder or chief executive personal posts
+- any blog, newsletter or video
+channels:
+- channel: LinkedIn company page
+  evidence: link in site settings; 4 posts in the interface from 2026-07-23 to 2026-09-25
+  label: observed
+- channel: Instagram, five regional accounts
+  handles: belle.ai_europe, belle.ai_north_america, belle.ai_latin_america, belleone.indonesia, belleone_vietnam
+  label: observed, handles only
+- channel: Scientific publications
+  evidence: 34 papers, 2019 to 2026, venues include MICCAI, EADV
+  label: observed
+- channel: Congresses
+  evidence: EADV Vienna, AAD, Dubai Derma, MICCAI 2026, American College of Emergency Physicians
+  label: observed
+themes:
+- Event announcements (congress booths)
+- Hospital and clinical partner visits (Dana-Farber, September 2026)
+- Company values post (23 July 2026)
+- Benchmarking frontier models against expert annotation (research)
+patterns:
+- Voice is institutional and clinical, no founder voice read
+- Proof is papers and events, not outcomes or customer stories
+- 'Posting rate low: 4 items in about two months'
+gaps:
+- No visible customer story with a number
+- No explainer of what the world model does in plain words for clinic managers
+- No posts aimed at hiring
+content_opportunities_for_rahul: 'Hypothetical only: a plain language breakdown of one published paper
+  for primary care readers, clearly labelled as an outside reading, not company data.'
+evidence_note: Thin sample, four posts; do not generalize.

@@ -1,0 +1,47 @@
+checked: '2026-11-14'
+gaps:
+- gap: 'Control over third party courier behavior is limited'
+  actor: merchant operations lead
+  step: delivery execution
+  claims: nv-20 nv-22
+  speaker_and_interest: 'a Shopify app review note (excerpt)'
+  evidence_strength: 'one excerpt'
+  competing_explanation: 'Nash says its orchestration reassigns weak providers and calls drivers; no result figure published'
+  current_feature_check: 'Route Protection and outbound driver calls claimed; not tested'
+  next_test: 'Read the Shopify review text and the delivery quality documentation'
+- gap: 'Public proof of results is missing for the autonomic platform'
+  actor: enterprise buyer and analyst
+  step: evaluation
+  claims: nv-08 nv-11
+  speaker_and_interest: 'observed on homepage and post; no outside speaker'
+  evidence_strength: 'observed absence on two pages'
+  competing_explanation: 'Customers may require confidentiality; case studies may exist in sales material not public'
+  current_feature_check: 'Blog has a Meat N Bone case post and a Gartner mention'
+  next_test: 'Check the customers and resources pages on nash.ai'
+- gap: 'Pricing is not published'
+  actor: platform and small merchant buyer
+  step: evaluation
+  claims: nv-08 nv-21
+  speaker_and_interest: 'observed; rivals Onfleet and Shipday publish prices'
+  evidence_strength: 'observed on homepage only'
+  competing_explanation: 'Enterprise orchestration is usually quoted; Shopify app listing may show a price'
+  current_feature_check: 'Not checked'
+  next_test: 'Open the Shopify app listing and documentation'
+- gap: 'MCP server authentication and permissions are not described in the launch post'
+  actor: security reviewer at a retailer
+  step: integration approval
+  claims: nv-15
+  speaker_and_interest: 'observed on the post; homepage says permission scoped agent tools'
+  evidence_strength: 'one post'
+  competing_explanation: 'Documentation may describe scopes'
+  current_feature_check: 'Homepage says permission scoped; docs not read'
+  next_test: 'Read the Nash MCP integration documentation'
+- gap: 'Company facts differ across public pages (providers, countries, merchants)'
+  actor: prospect and anyone writing outreach from public data
+  step: research
+  claims: nv-18
+  speaker_and_interest: 'company pages and third parties'
+  evidence_strength: 'multiple sources, dates differ'
+  competing_explanation: 'The network may have grown or been rescoped between 2022 and 2026'
+  current_feature_check: 'not applicable'
+  next_test: 'Ask the company'

@@ -1,0 +1,59 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower
+  a rank or the build (decision 237). All are conditional risks, not proven failures. Builds are hypothetical
+  on public or synthetic data and prove nothing about Automox internal systems.
+problems:
+- rank: 1
+  problem: 'Turning the artificial intelligence and autonomous endpoint story into trust and pipeline with
+    cautious IT buyers: sellers need proof that agents can act safely on endpoints.'
+  size: 5
+  impact: 5
+  label: claimed (vision), inferred
+  build: A hypothetical read-only demo agent that uses the public Automox Model Context Protocol server against
+    a sample or documentation-only environment, with an approval step, test set and a one page trust note for
+    sellers. Public data only.
+  proposal_status: conditional proposal
+- rank: 2
+  problem: Differentiation against bundled or suite rivals (Intune, NinjaOne, ManageEngine) must be shown to
+    every prospect; comparison content is vendor written.
+  size: 5
+  impact: 4
+  label: inferred from vendor comparison excerpts
+  build: A source-cited competitor battlecard generator over public pages, with a review step and freshness
+    date, as a small tool for sales.
+  proposal_status: conditional proposal
+- rank: 3
+  problem: Account and activity data split across Salesforce, HubSpot, Gong, Outreach and Google Analytics
+    4; sellers lack one view and Marketing lacks pipeline attribution.
+  size: 4
+  impact: 4
+  label: observed (posting), inferred
+  build: A synthetic-data pipeline into PostgreSQL with a dashboard of account activity and a plain note of
+    assumptions.
+  proposal_status: conditional proposal
+- rank: 4
+  problem: Call recordings (Gong) hold buyer objections that do not reach content or product; transcription,
+    classification and search is on the posting's list.
+  size: 4
+  impact: 3
+  label: observed (posting), inferred
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A transcript classifier with embeddings search over public or synthetic sales calls, scored by a
+      test set.
+- rank: 5
+  problem: 'Governance of internal agents touching customer data: single sign-on, least privilege and review
+    before connecting any tool.'
+  size: 3
+  impact: 4
+  label: observed (posting)
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A hosted Model Context Protocol server template with OAuth, least privilege scopes and an audit
+      log, on synthetic data.
+evidence_decision: Studied company but no proof of work chosen or started. Applications are deferred. The first
+  possible public build is rank 1 against the public server; decide later.
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

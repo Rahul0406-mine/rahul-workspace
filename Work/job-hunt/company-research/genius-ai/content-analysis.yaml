@@ -1,0 +1,34 @@
+checked: '2026-11-19'
+limit: Only the company site was read (careers page, about page, blog topic menu and the blog front page menu; the post list and dates were not read). Company and founder posts on LinkedIn and X, YouTube, newsletters, paid social and the Growth team's own posts were not reached. Nothing below says how often the company posts.
+site_observed:
+  blog_topics: Salon decor and organization, running your business, building clientele, opening a salon, understanding your numbers, raising prices, mental health, becoming independent, product updates, start a business, booking websites, marketing, software reviews, client communication, forms and waivers, employee management, payroll, inventory, memberships, licensing, braiding and locticians, hiring, supplies
+  sitemap: 200 locations listed on the sitemap (observed); alternatives pages such as "fresha alternatives" exist on the company's own blog (observed in search results)
+  reading: A long running search content engine aimed at independent beauty owners. The company writes its own "alternatives" comparison pages while rivals write pages against it.
+  label: observed (topic menu), inferred (purpose)
+careers_page:
+  observed: a "Everyone here is a builder" wall of named employee builds (voice receptionist backend, internal coding agent, onboarding agent, an IT agent, an LTV and go to market payback model) and live counters (revenue earned, hours saved, touch points)
+  reading: Recruiting content in the first person, with named staff and numbers; an AI first brand for hiring
+  label: observed
+press:
+  July 2026: rebrand and Series D told through Fortune, Pulse 2, Techstars, Built In and several funding blogs in one week; message "your genius is the craft, let everything else run itself" and the physical economy
+  label: observed in search results, read in summary
+channels_graded:
+- channel: search content (blog)
+  grade: strong, inferred from breadth of topics
+  basis: topic menu, alternatives pages
+- channel: public relations and funding news
+  grade: strong in July 2026
+  basis: several outlets
+- channel: LinkedIn and X
+  grade: unknown
+  basis: not reached
+- channel: outbound email and account based marketing
+  grade: present, size unknown
+  basis: posting and older job listings
+- channel: paid and creator marketing
+  grade: unknown; the posting mentions tracking paid channels and other outbound campaigns
+  basis: posting
+content_angles_for_rahul:
+- A teardown of how a company with a large self-serve funnel might design suppression across outbound and product email so no active customer is ever emailed as a prospect (hypothetical, on public data)
+- A public repo that builds a prospect enrichment and scoring pipeline for a made up appointment business niche on open data, with a dedupe step in SQL, labelled synthetic
+- A note on the name clash: why searching Genius AI shows a drone service, and what that costs a rebrand (observed, short)

@@ -1,0 +1,70 @@
+checked: '2026-11-14'
+rule: Ranked only by size and impact on the company (decision 237). Difficulty and
+  Rahul's experience do not lower a rank. All are conditional hypotheses from public
+  material.
+problems:
+- rank: 1
+  problem: The posting says the planned executive outbound motion starts this quarter;
+    earlier outreach and repeatability are unknown
+  size: 5
+  impact: 5
+  label: observed and inferred
+  build: 'Outbound pipeline for one vertical: list building from public sources, enrichment,
+    scoring, personalization with human approval, reply triage, hold-out group and
+    weekly report on reply rate, meetings and pipeline. Built and shown as a sample
+    with invented data first.'
+- rank: 2
+  problem: Delivery capacity may limit growth where customers need embedded engineers;
+    actual utilisation and capacity are unknown
+  size: 5
+  impact: 4
+  label: inferred
+  build: Lead qualification sheet that scores prospects by systems fragmentation,
+    size and private equity ownership, with a capacity aware routing rule.
+- rank: 3
+  problem: Two buyer types (private equity firms and operating company executives)
+    need separate messages and channels
+  size: 4
+  impact: 4
+  label: inferred
+  build: Two sequence families with a shared account map linking firms to their portfolio
+    companies, tested separately.
+- rank: 4
+  problem: Thin proof, logos and quotes only, no published numbers
+  size: 3
+  impact: 4
+  label: observed
+  build: Case study template that turns a deployment into a one page proof with before
+    and after numbers, for sequences and the site.
+- rank: 5
+  problem: No posts found in the inspected blog view; public search performance unknown
+  size: 3
+  impact: 3
+  label: observed
+  build: Content engine plan for owners of services businesses, with a measured publish
+    and distribute loop.
+- rank: 6
+  problem: Sending infrastructure and deliverability start from zero while contacts
+    and history move into a new customer relationship system
+  size: 3
+  impact: 3
+  label: observed
+  build: Domain, warmup, verification and monitoring checklist plus a clean data migration
+    spec.
+bounded_review_corrections:
+  scope: Conditional wording and selection only; not a full study pass
+  superseded_wording:
+  - earlier_wording: Revenue growth depends on founder network; no repeatable executive
+      outbound system, and the plan starts only now
+    current_wording: The posting says the planned executive outbound motion starts
+      this quarter; earlier outreach and repeatability are unknown
+  - earlier_wording: Delivery capacity limits growth because every customer needs
+      embedded engineers; leads must be qualified for fit and speed to deploy
+    current_wording: Delivery capacity may limit growth where customers need embedded
+      engineers; actual utilisation and capacity are unknown
+  - earlier_wording: No public content or search presence
+    current_wording: No posts found in the inspected blog view; public search performance
+      unknown
+  commercial_need: unverified
+  ranking: Size and impact scores retained as conditional stakes; no evidence confidence
+    discount

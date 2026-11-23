@@ -1,9 +1,0 @@
-step_id: 01-references-filter
-status: done
-done:
-  - Added is_slash_command and SLASH_COMMAND_RE to check-references.py
-  - Slash commands now skipped from missing, counted in slash_commands_skipped, listed under slash_commands
-  - Ran script with python -I, exit 0, references-check.yaml rewritten
-  - Confirmed the three known stale references are still under missing
-left: []
-notes: missing_count went from 155 to 133; slash_commands_skipped is 28 (22 more than the drop because some slash commands with arguments counted separately are unique references; 155 minus 133 equals 22 means 6 slash commands were not previously missing, they existed as paths such as folders). No slash command remains under missing.

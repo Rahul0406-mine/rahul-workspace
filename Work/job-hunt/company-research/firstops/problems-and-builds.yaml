@@ -1,0 +1,7 @@
+checked: '2026-11-14'
+rule: ranked by size and impact on the company only (decision 237)
+note: Inferred from the site only; very small company, so builds are small.
+problems:
+- {rank: 1, problem: 'Getting booked demos with dental practice owners in a trust-heavy market', size: 'sets every customer', build: 'Outbound system: verified US dental practice list, sequenced cold email, reply routing to the founder calendar (n8n plus Instantly or Smartlead)', evidence: inferred from posting duties}
+- {rank: 2, problem: 'Almost no proof (two unlabelled logos, no named team)', size: 'blocks trust for health buyers', build: 'Case study and results page template with trial data; founder-led LinkedIn content', evidence: 'observed gaps fg-03, fg-04'}
+- {rank: 3, problem: 'Narrow two-job product in a crowded niche', size: 'limits who buys', build: 'Comparison pages and a claims-volume calculator for search and AI answer engines', evidence: observed compare and pricing pages}

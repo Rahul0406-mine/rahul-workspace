@@ -1,0 +1,74 @@
+name: company-presentation
+project: job-hunt
+version: 3
+updated: '2026-11-11'
+tags:
+- recommended final pipeline and workaround
+purpose: Turn the study into an Excalidraw company board in the layout of the Miro board, only with the frames research or
+  analysis can fill.
+trigger: Analysis verdict is ready or bounded in the manifest and Rahul asks for the board.
+upstream_pipelines:
+- company-analysis
+inputs:
+- name: Study contract
+  path: .claude/checklists/company-study.yaml
+  required: true
+  made_by: Rahul and Claude
+- name: Manifest
+  path: Work/job-hunt/company-research/<company>/study/manifest.yaml
+  required: true
+  made_by: company-analysis
+- name: Analysis
+  path: Work/job-hunt/company-research/<company>/study/analysis.yaml
+  required: true
+  made_by: company-analysis
+responsible: main session
+skills: []
+tools:
+- .machine/scripts/check-company-study.py
+templates:
+- .claude/templates/company-study.template.yaml
+steps:
+- name: Check the manifest
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  - Work/job-hunt/company-research/<company>/study/manifest.yaml
+  does: Run the checker for the presentation stage.
+  writes: []
+  check: Checker passes.
+- name: Fill the board file
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: 'Write board.yaml: one block per kept frame with cards that name a claim id or say unknown or inference. Empty frames
+    are marked not enough evidence.'
+  writes:
+  - Work/job-hunt/company-research/<company>/study/board.yaml
+  check: Every kept frame is present; every card has a source mark.
+- name: Build the board
+  done_by: main session
+  reads:
+  - .claude/skills/excalidraw-drawing/rules.yaml
+  does: Run .machine/scripts/build-company-board.py to write Brain/MACHINE/company-boards/<company>/<company>.excalidraw.md. Never
+    edit by hand and never write into Brain/HUMAN.
+  writes:
+  - Brain/MACHINE/company-boards/<company>/<company>.excalidraw.md
+  check: Builder structure and overlap checks report nothing.
+- name: Look at it and review
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study.yaml
+  does: Render the board, look at it for legibility, overlaps, arrows and false certainty; two to four rounds. Independent
+    reviewer checks the board against the analysis. Fill the presentation gate items.
+  writes:
+  - Work/job-hunt/company-research/<company>/study/review-presentation.yaml
+  check: No fail in the presentation gate.
+output:
+- path: Work/job-hunt/company-research/<company>/study/board.yaml
+  format: yaml
+approval: Internal study only. Nothing is sent, posted, applied or contacted; Rahul sends anything that reaches a person.
+failure_and_retry: 'Contract gap loop: two retry rounds per question, two failed review rounds then stop and show Rahul both.
+  Never invent missing facts.'
+done_when: Board built, rendered, reviewed and the gate has no fail.
+evidence: Work/job-hunt/company-research/<company>/study/manifest.yaml

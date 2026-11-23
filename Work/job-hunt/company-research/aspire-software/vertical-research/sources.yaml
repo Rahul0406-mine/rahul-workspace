@@ -1,0 +1,32 @@
+checked: '2026-11-14'
+sources:
+- id: s-01
+  url: https://apply.workable.com/api/v2/accounts/valsoft-corp/jobs/289B919E15
+  read: full JSON saved
+  type: primary, employer hiring board
+- id: s-02
+  url: https://www.aspiresoftware.com/ (home, /about/, /companies/, /open-roles/, /careers-culture/, /our-team/, /ai-labs/, /companies/handl/)
+  read: full page text via Tavily extract
+  type: company
+- id: s-03
+  url: https://www.valsoftcorp.com/groups/aspire
+  read: full page via extract
+  type: parent company
+- id: s-04
+  url: https://techcrunch.com/2021/06/30/servicetitan-acquires-aspire-to-move-into-landscaping-raises-200m-at-a-9-5b-valuation and prnewswire and thomabravo press releases
+  read: search excerpts only
+  type: press, used only to separate the landscaping company
+- id: s-05
+  url: https://www.linkedin.com/company/aspire-software
+  read: search excerpt only
+  type: company, snippet
+- id: s-06
+  url: 'restaurant POS market report on Yahoo Finance (vendor list: Toast, Square, Clover, Revel, TouchBistro, NCR Aloha, Oracle Hospitality, PAR, Shift4, Heartland)'
+  read: search excerpt only
+  type: paid market report summary, weak
+queries_run:
+- Aspire Software Lebanon Beirut Valsoft restaurant software AASI (Tavily, 6 results)
+- ServiceTitan acquires Aspire landscaping software (Tavily, 4 results)
+- AASI Aspire Software restaurant POS Lebanon (Tavily, 5 results, nothing explained AASI)
+- Workable board queries Aspire, GTM, sales development
+not_reached: Glassdoor and employee reviews, LinkedIn posts, X, Reddit, H&L POS own site, customer reviews of H&L POS, application form fields, the meaning of AASI, Lebanon office history.

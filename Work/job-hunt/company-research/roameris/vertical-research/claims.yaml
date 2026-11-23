@@ -1,0 +1,37 @@
+checked: "2026-11-19"
+claims:
+  - id: rm-c01
+    claim: "Roameris is a recruiting firm, not a software company."
+    source: "s01, s03"
+    date: "2026-11-19"
+    evidence: "observed"
+  - id: rm-c02
+    claim: "The GTM Engineer posting is closed."
+    source: "s07 and the earlier curator note"
+    date: "2026-11-19"
+    evidence: "observed"
+  - id: rm-c03
+    claim: "The firm has worked 2000+ requisitions and filled 200+ roles."
+    source: "s02"
+    date: "2026-11-19"
+    evidence: "claimed"
+  - id: rm-c04
+    claim: "The domain is about three months old."
+    source: "s06"
+    date: "2026-11-19"
+    evidence: "observed"
+  - id: rm-c05
+    claim: "The posting recruits for an unnamed client rather than for Roameris itself."
+    source: "none read"
+    date: "2026-11-19"
+    evidence: "inferred, weak"
+  - id: rm-c06
+    claim: "The firm has little outbound or content presence beyond one blog post."
+    source: "s04, s05"
+    date: "2026-11-19"
+    evidence: "observed for the site; LinkedIn and X not read"
+  - id: rm-c07
+    claim: "Many agencies already market a GTM engineer recruiting practice."
+    source: "s09, s10, s11"
+    date: "2026-11-19"
+    evidence: "claimed, excerpts"

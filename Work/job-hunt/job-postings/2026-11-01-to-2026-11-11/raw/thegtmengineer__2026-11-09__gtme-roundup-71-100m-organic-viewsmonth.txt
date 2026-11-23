@@ -1,0 +1,37 @@
+TITLE: GTME Roundup #71: 100M+ organic views/month, the Notion billboard campaign & GTME @ Hone
+DATE: 2026-11-09
+URL: https://thegtmengineer.substack.com/p/gtme-roundup-71-100m-organic-viewsmonth
+AUDIENCE: everyone
+
+
+ [https://substackcdn.com/image/fetch/$s_!okOt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27ae2a76-ecc8-4d11-8773-d5296570ead2_2968x2968.png] 
+ [https://thegtmengineer.substack.com/p/the-creator-engine-is-an-outbound] How Tabs Chocolate gets 100M+ organic views a month
+Tabs Chocolate posts at high volume, tracks what actually hits, and uses the winners to shape the next batch. It’s basically building a cold email system into their creator engine.
+ [https://www.linkedin.com/feed/update/urn:li:activity:7524092575004393472?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7524092575004393472%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29] How Lemlist is using GrokBot
+, and  [https://www.linkedin.com/posts/martykausas_last-week-our-marketing-team-aggressively-share-7523078515970195457-93L_/] what Pylon is seeing
+Charles Tenot says Lemlist has generated 19 opportunities worth millions in pipeline with a Grok workflow that takes 3 minutes a day to run. Marty Kausas at Pylon is seeing the same shift, with more GTM work moving in-house and teams starting to  manage agents like people.
+ [https://www.linkedin.com/feed/update/urn:li:activity:7523732268742389760] Buyers want a 
+ [https://www.linkedin.com/feed/update/urn:li:activity:7523732268742389760] team
+ [https://www.linkedin.com/feed/update/urn:li:activity:7523732268742389760]  of agents, not just an AI agent
+Kyle Poyar shared new research with 1,014 software buyers. Calling something an “AI agent” didn’t make people more likely to buy, but describing the exact same product as a “team of agents” increased purchase intent by 6.3%.
+ [https://thegtmengineer.substack.com/p/how-to-find-6x-more-of-your-buyers] How Mintlify found 6x of its buyers
+Title-based searches were only finding around 10% of the right people for Mintlify’s buyer personas. Using natural-language search with Sumble pushed that to 60%. We broke down exactly how Mintlify’s GTM Engineer, Cole, built this.
+ [https://stateofgtme.com/] The State of GTM Engineering survey is back
+The 2027 survey is live, covering compensation, tooling, and how AI is changing the role. Fill it out and you’ll get your comp percentile plus $6-8K in GTM tool perks.
+ [https://www.linkedin.com/feed/update/urn:li:activity:7523784650717073408/] Notion turned the Mac dock into a billboard
+John Hurley shared how the campaign came together after seeing people debate which AI tools deserved a permanent spot in their Mac dock. Very creative marketing campaign.
+ [https://www.linkedin.com/feed/update/urn:li:activity:7523009878274191361/] A clever growth hack from Granola
+Eoin Clancy spotted Granola pitching its own voice feature at the exact moment he triggered Wispr Flow with a hot key.
+ [https://open.spotify.com/episode/1xvaZhXGU7VHBXjk0wIrhd?si=mgVoXZ0xSSm6c2Oqd_baag] From RevOps to GTM Engineering
+Petra Hajal, the Co-Founder and CEO at RevOps & GTM Engineering agency, RevenueHoop, came onto the podcast to talk about hiring GTM Engineers, how to make the transition from RevOps, some of her favorite work with clients, and more.
+Top roles:
+ [https://jobs.ashbyhq.com/hone/1a8edd4c-b9fa-4cfd-ba87-6bcf96d8a259] Hone (AI Engines that own outcomes w/ $60M raised) - GTM Engineer (SF)
+ [https://jobs.ashbyhq.com/Discern/e2479db3-8ffb-4e60-9400-c679ac9b4f45] Chamelio (AI legal ops w/ ~$36M raised) - GTM Engineer (Remote, US)
+ [https://jobs.ashbyhq.com/Discern/e2479db3-8ffb-4e60-9400-c679ac9b4f45?utm_source=zGbpg7qpYV] Discern (modern registered agent w/ $17.5M raised) - GTM Engineer (Remote, US)
+ [https://jobs.ashbyhq.com/parameter/2a8315d6-4ec3-4868-ac1c-a3c72c6c9caa] Paremeter (24/7 AI security agents that was in YC) - GTM Engineer (SF)
+Get involved:
+Email  [mailto:hi@thegtmengineer.ai] hi@thegtmengineer.ai
+ with any ideas/feedback/suggestions/important content I’ve left out.
+ [https://tally.so/r/GxLp4Z] You can apply to join the GTM Engineer Lab here
+ [https://docs.google.com/forms/d/e/1FAIpQLSd5mGK4H3O2zzMDJPiz8FZ-JyD6W1GGQUJDSAAVx2RzmDMM9Q/viewform] You can take advantage of our talent agency resource here
+ if you’re actively/passively looking for new roles

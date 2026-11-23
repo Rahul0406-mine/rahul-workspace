@@ -1,0 +1,24 @@
+checked: '2026-11-14'
+limit: Only the company blog first page (ten posts) was read. LinkedIn, X, YouTube and the Latent Space interview were not reached. The content creator posting (LinkedIn, X, YouTube, paid social) shows the company is building a content team.
+blog:
+  source: https://www.chatbase.co/blog
+  window: 2026-09-28 to 2026-10-30 (33 days, ten posts)
+  rate: about two posts a week
+  mix: seven Insights, two Use Cases, one Company
+  themes:
+  - Comparison and buyer guides (omnichannel platforms, helpdesk software, Freshdesk alternatives, Agentforce alternatives)
+  - Channel launches (WhatsApp Business app, 2026-10-30)
+  - Product launch (Know Your Agent, 2026-10-22)
+  - Metrics thinking (Deflection vs Resolution, 2026-10-21)
+  - Integration setup and compliance (HubSpot, Shopify on WhatsApp, GDPR)
+  label: observed
+patterns:
+- Search capture through "best X" and "alternatives to rival" posts, aimed at buyers leaving Freshdesk, Agentforce and similar.
+- Rivals do the same against Chatbase (eesel, lindy, myaskai, bigsur review pages), so search results for the brand name are partly controlled by competitors. Inferred from search results.
+- The founder narrative is bootstrapped, profitable and organic ("1 million dollars in 117 days with no paid marketing"). Claimed.
+gaps_for_a_gtm_engineer:
+- No evidence read of outbound content, case study to sales sequence, or product usage triggered messaging.
+- Comparison traffic needs capture, routing and scoring to become pipeline; the posting says inbound is already large and outbound barely exists.
+content_angles_for_rahul:
+- Teardown idea: how a buyer from comparison searches could be enriched and routed (a design, not a claim of what Chatbase does).
+- Do not claim knowledge of Chatbase internal systems; only public pages were read.

@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+stage_note: 'Product similarity only. Stage per rival not checked. All entries come from search excerpts, rival blog pages or comparison listings (interested sources); no rival page was opened.'
+detailed_set: [Zluri, Zylo, Vendr, Spendesk, Ramp]
+competitors:
+- {name: Zluri, offer: 'software as a service management: discovery, management, security, optimisation in one platform; publishes a Cledara alternatives page', serves: information technology teams, kind: product direct, evidence: cs-08, state: excerpt}
+- {name: Zylo, offer: 'enterprise software portfolio management, governance, licence optimisation', serves: large organisations, kind: product direct upmarket, evidence: cs-08, state: excerpt}
+- {name: Vendr, offer: 'pricing intelligence and negotiation, now part of Vertice per one listing', serves: buyers negotiating renewals, kind: product partial, evidence: cs-08, state: excerpt}
+- {name: Spendesk, offer: 'spend management with approvals and cards, 4.7 of 5 on GetApp excerpt', serves: finance teams, kind: product partial and card overlap, evidence: cs-08, state: excerpt}
+- {name: Ramp, offer: 'corporate card and expense platform, 4.9 of 5 on GetApp excerpt', serves: finance teams, kind: adjacent that can absorb the category, evidence: cs-08, state: excerpt}
+- {name: Torii, offer: 'software as a service management', serves: information technology, kind: product direct, evidence: cs-08, state: name only}
+- {name: BetterCloud, offer: 'software as a service operations and security', serves: information technology, kind: product partial, evidence: cs-08, state: name only}
+- {name: Spendflo, offer: 'procurement and software buying', serves: procurement, kind: product partial, evidence: cs-08, state: name only}
+- {name: SpendHound, offer: 'software pricing intelligence and artificial intelligence negotiation agents', serves: buyers, kind: product partial, evidence: cs-08, state: excerpt}
+- {name: CloudEagle, offer: 'software as a service management and procurement', serves: unknown, kind: product direct, evidence: cs-08, state: name only}
+- {name: Vertice, offer: 'software cost and negotiation, owner of Vendr per one listing', serves: unknown, kind: product partial, evidence: cs-08, state: name only}
+- {name: Sastrify, offer: 'software procurement and management; 4.5 on G2', serves: unknown, kind: product direct, evidence: cs-08, state: excerpt}
+- {name: Brex, offer: 'corporate cards and spend platform', serves: finance teams, kind: adjacent, evidence: none, state: 'hypothesis; not researched'}
+- {name: 'Spreadsheets plus accounting software and manual finance process', offer: 'tracking subscriptions by hand', serves: small teams, kind: substitute, evidence: 'cs-03 testimonials about invoice chasing', state: inferred}
+- {name: 'Single sign on and identity vendors (Okta) and corporate cards from banks', offer: 'partial visibility and access control', serves: any, kind: substitute, evidence: cs-03, state: inferred}

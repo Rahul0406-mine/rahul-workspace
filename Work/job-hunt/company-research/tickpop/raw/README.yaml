@@ -1,0 +1,7 @@
+checked: "2026-11-19"
+note: "Fetched page text is stored as the readable summaries the fetch tool returned (not verbatim page dumps). The saved LinkedIn description is the full retained extraction from the posting record."
+files:
+  - linkedin-description-saved.txt: "Full description field from current-postings.jsonl, first seen 2026-11-08"
+  - tickpop-home-and-about.md: "Home, about, integrations and blog front page as returned by fetch on 2026-11-19"
+  - linkedin-live-page.md: "Public LinkedIn page read through the Sri Lanka redirect on 2026-11-19"
+  - competitor-pricing-pages.md: "Buffer and Predis.ai pricing pages read 2026-11-19"

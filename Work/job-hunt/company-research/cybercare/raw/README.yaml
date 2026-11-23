@@ -1,0 +1,6 @@
+checked: '2026-11-19'
+files:
+- file: ashby-board.json
+  what: Full Ashby public job board API response for board cybercare, fetched 2026-11-19 with compensation requested. Ten listed jobs. The GTM Engineer record has publishedAt 2026-11-13, isListed true, workplaceType OnSite, no compensation fields, applyUrl ending /application.
+not_saved:
+- Web page excerpts were read through fetch and summarised in sources.yaml; full page copies were not saved.

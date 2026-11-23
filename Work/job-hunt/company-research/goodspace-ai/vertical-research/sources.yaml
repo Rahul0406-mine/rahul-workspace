@@ -1,0 +1,90 @@
+checked: '2026-11-15T15:50:04'
+sources:
+- id: source-1
+  url: https://www.linkedin.com/jobs/view/4485061487
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Employer-attributed role text
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-2
+  url: https://goodspace.ai/careers
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Current company role list and general location policy
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-3
+  url: https://goodspace.ai/hirer/pricing
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Hire360 fee and replacement conditions
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-4
+  url: https://goodspace.ai/hirer/faq
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Employer workflow and product claims
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-5
+  url: https://goodspace.ai/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Candidate-facing tools and trust claims
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-6
+  url: https://goodspace.ai/hire
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Separate seven-percent fee landing context
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-7
+  url: https://business.linkedin.com/hire/recruiter
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: LinkedIn Recruiter offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: source-8
+  url: https://apna.co/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Apna offer or attempted owning page
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: source-9
+  url: https://www.workindia.in/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read via web tool
+  locator: WorkIndia offer or attempted owning page
+  limitation: Only a partial segment overlap with technology recruiting; stage similarity unknown Separate shell
+    failure does not replace successful web read; method-specific evidence is retained in retrieval_provenance.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/goodspace-ai/company-research/goodspace-ai/raw/web-read-2768181665.json
+  failed_shell_snapshot:
+    company: goodspace-ai
+    url: https://www.workindia.in/
+    status: 403
+    saved: .machine/archive/Building Archive/sixth-ten-research/goodspace-ai/company-research/goodspace-ai/raw/additional-2768181665.html
+- id: source-10
+  url: https://www.naukri.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: not attempted
+  locator: Naukri offer or attempted owning page
+  limitation: Owning-page access restricted; current detailed offer not read
+- id: source-11
+  url: https://www.instahyre.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: inaccessible
+  locator: Instahyre offer or attempted owning page
+  limitation: Owning-page fetch failed; current offer not certified
+- id: source-12
+  url: https://www.trustpilot.com/review/goodspace.ai
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: inaccessible
+  locator: Customer evidence attempt
+  limitation: Trustpilot retrieval failed. Candidate testimonials on GoodSpace homepage are company-published, not
+    independent employer evidence. Targeted employer testimonial search did not yield a read customer case. Employer
+    hiring outcomes and replacement rates therefore remain unknown.
+retrieval_log: .machine/archive/Building Archive/sixth-ten-research/recovery/goodspace-ai-retrieval.json

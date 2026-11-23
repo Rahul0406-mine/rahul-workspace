@@ -1,0 +1,29 @@
+checked: '2026-11-14'
+gaps:
+- gap: Advanced analytics may trail rivals
+  actor: operations leader
+  step: measuring impact
+  claims: pkv-12
+  speaker_and_interest: one third party overview, excerpt
+  evidence_strength: weak, single excerpt
+  competing_explanation: Dashboard and Analytics is a listed product module; the claim may be dated
+  current_feature_check: not checked in product
+  next_test: Ask a Poka demo or read the analytics documentation; Rahul's step
+- gap: Customization takes effort and value drops when adoption is weak
+  actor: plant rollout team
+  step: rollout
+  claims: pkv-12 pkv-09
+  speaker_and_interest: third party comparison sites, interested
+  evidence_strength: weak
+  competing_explanation: normal for any multi-site change program
+  current_feature_check: AI Studio no-code builder is meant to address customization (claimed)
+  next_test: Read AI Studio documentation and customer stories for adoption numbers
+- gap: Safety checks and planning features score lower than Tulip on G2
+  actor: safety and planning users
+  step: daily operations
+  claims: pkv-08
+  speaker_and_interest: G2 feature table, small samples for Tulip
+  evidence_strength: weak
+  competing_explanation: small sample for Tulip
+  current_feature_check: not checked
+  next_test: Open the G2 feature table directly (blocked by 403 this pass)

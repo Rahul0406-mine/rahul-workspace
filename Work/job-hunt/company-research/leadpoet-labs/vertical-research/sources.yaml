@@ -1,0 +1,14 @@
+checked: '2026-11-19'
+note: Page fetches return model summaries of pages, not full text. Third party crypto media is partly promotional.
+sources:
+- {id: s-01, url: 'https://leadpoet.com', type: employer primary, read: fetched 2026-11-19}
+- {id: s-02, url: 'https://leadpoet.com/careers', type: employer primary, read: fetched 2026-11-19 plus saved record}
+- {id: s-03, url: 'https://leadpoet.com/docs', type: employer primary, read: fetched 2026-11-19}
+- {id: s-04, url: 'https://leadpoet.com/about-us', type: employer primary (founder bios, investors), read: fetched 2026-11-19}
+- {id: s-05, url: 'https://taodaily.io/bittensor-investment-firm-dsv-backs-leadpoet-in-first-ever-subnet-incubator-deal', type: crypto media dated 2025-10-14, read: fetched 2026-11-19}
+- {id: s-06, url: 'https://taodaily.io/leadpoet-sn71-is-rebuilding-b2b-sales-around-incentives/', type: crypto media dated 2026-05-20, read: fetched 2026-11-19}
+- {id: s-07, url: 'https://taodaily.io/leadpoet-subnet-71-decentralized-sales-intelligence-on-bittensor', type: crypto media, read: search result only, not opened}
+- {id: s-08, url: 'https://leadpoet.com/pricing', type: employer primary, read: fetched 2026-11-19}
+- {id: s-09, url: 'https://www.producthunt.com/posts/leadpoet', type: launch listing, read: search result only}
+- {id: s-10, url: 'https://brand-overviews.s3.us-west-2.amazonaws.com/036_leadpoet.pdf', type: third party brand overview, read: search summary only}
+not_reached: leadpoet.com/playbook, contact page, the Notion apply page, YouTube demo, LinkedIn and X profiles, any independent review site, any funding database, subnet 71 metrics pages.

@@ -1,0 +1,139 @@
+checked: 2026-11-13
+note: "Searches 2026-11-13 with tavily and exa. read = full page via exa; excerpt = search excerpt. Not opened: the company's own security incident post (a guessed address returned not found; the blog index lists it), Reddit, X, LinkedIn, Gartner full reviews, G2, procurement records."
+sources:
+  - id: hs-01
+    url: 'https://jobs.ashbyhq.com/chainalysis-careers/5f4fdc58-82be-4e28-95ec-b3b04211cf01'
+    what: role posting
+    state: read
+  - id: hs-02
+    url: 'https://www.chainalysis.com/blog/'
+    what: blog index with dated titles to 2026-11-10
+    state: read
+  - id: hs-03
+    url: 'https://www.chainalysis.com/careers/'
+    what: careers page
+    state: read
+  - id: hs-04
+    url: 'https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques'
+    what: incident report 2026-10-31
+    state: excerpt
+  - id: hs-05
+    url: 'https://www.techradar.com/pro/security/chainalysis-admits-all-users-affected-in-major-data-breach-names-usernames-password-hashes-and-live-tokens-all-exposed'
+    what: incident update report
+    state: excerpt
+  - id: hs-06
+    url: 'https://www.regtech.com/news/chainalysis-security-incident-customer-data-accessed'
+    what: incident report
+    state: excerpt
+  - id: hs-07
+    url: 'https://aviatrix.ai/threat-research-center/chainalysis-breach-exposed-credentials-all-customers-2026'
+    what: security vendor write-up (interested)
+    state: excerpt
+  - id: hs-08
+    url: 'https://shattered.io/chainalysis-breach-all-users-four-data-types-live-tokens-2026'
+    what: aggregator listing confirmed and unconfirmed items
+    state: excerpt
+  - id: hs-09
+    url: 'https://siliconvalleyinvestclub.com/companies/chainalysis'
+    what: funding and headcount summary
+    state: excerpt
+  - id: hs-10
+    url: 'https://fortune.com/crypto/2024/12/07/chainalysis-ceo-jonathan-levin'
+    what: chief executive interview December 2024
+    state: excerpt
+  - id: hs-11
+    url: 'https://www.builtin.com/company/chainalysis/faq/stability-growth'
+    what: aggregator text generated from language model answers (weak)
+    state: excerpt
+  - id: hs-12
+    url: 'https://finconduit.com/resources/blockchain-analytics-providers-compared'
+    what: comparison with price ranges
+    state: excerpt
+  - id: hs-13
+    url: 'https://cryptotracelabs.com/blog/chainalysis-vs-elliptic-vs-trm-labs-which-platform-should-investigators-choose'
+    what: comparison
+    state: excerpt
+  - id: hs-14
+    url: 'https://www.trmlabs.com/resources/blog/trm-labs-announces-series-c-expansion-at-usd-2-billion-valuation-to-continue-building-crimefighting-ai'
+    what: TRM Labs Series C expansion 2026-09-09
+    state: excerpt
+  - id: hs-15
+    url: 'https://allium.so/blog/top-blockchain-intelligence-platforms-for-risk-compliance-and-public-sector-teams-in-2025'
+    what: Allium (rival) platform comparison
+    state: excerpt
+  - id: hs-16
+    url: 'https://www.gartner.com/reviews/product/chainalysis-reactor'
+    what: Gartner Peer Insights for Reactor
+    state: excerpt
+  - id: hs-17
+    url: 'https://www.chainalysis.com/why-chainalysis'
+    what: company proof page
+    state: excerpt
+  - id: hs-18
+    url: 'https://www.cbinsights.com/company/chainalysis/alternatives-competitors'
+    what: competitor list
+    state: excerpt
+  - id: hs-19
+    url: https://www.chainalysis.com/blog/security-incident-october-30/
+    what: Company incident notice, all updates Oct 30 to Nov 10 and full customer emails
+    state: read in full
+  - id: hs-20
+    url: https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/
+    what: Ars Technica Nov 6 (55 comments shown, not retrieved)
+    state: read
+  - id: hs-21
+    url: https://therecord.media/chainalysis-all-users-hit-by-agentic-cyberattack
+    what: The Record Nov 5
+    state: read
+  - id: hs-22
+    url: https://news.ycombinator.com/item?id=50406033
+    what: Hacker News submission, 4 points, no comments
+    state: read, empty thread
+  - id: hs-23
+    url: https://www.reddit.com/r/SecOpsDaily/comments/1xk9o24/chainalysis_discloses_data_breach_from_offensive
+    what: Reddit automated press summaries (r/SecOpsDaily, r/CyberNews, r/Information_Security), no customer comments; reached via tavily because the browser tool refuses reddit.com
+    state: excerpt
+  - id: hs-24
+    url: https://x.com/TheHackersNews/status/2116501537140961586
+    what: 'X thread: replies promotion and generic advice'
+    state: excerpt
+  - id: hs-25
+    url: https://news.ycombinator.com/item?id=39632627
+    what: Ask HN March 2024, crypto AML startup founder, 3 comments
+    state: excerpt, long
+  - id: hs-26
+    url: https://www.theaccountantquits.com/podcast/on-onchain-analytics-for-compliance
+    what: Podcast transcript July 2026, practitioner using all three vendors
+    state: excerpt, long
+  - id: hs-27
+    url: https://www.linkedin.com/posts/ocf-institute_every-onchain-analytics-demo-looks-impressive-activity-7496515894366547969-Cimj
+    what: LinkedIn post Aug 2026 on choosing a vendor
+    state: excerpt
+  - id: hs-28
+    url: https://btsesolutions.com/articles/chainanalysis-elliptic-trm-blockchain-analytics-white-label-exchange
+    what: Exchange software vendor comparison (interested)
+    state: excerpt
+  - id: hs-29
+    url: https://tokenizationcompliance.com/comparisons/chainalysis-vs-elliptic-vs-trm/
+    what: Comparison matrix March 2026
+    state: excerpt
+  - id: hs-30
+    url: https://www.gartner.com/reviews/market/it-security/compare/chainalysis-vs-trm-labs
+    what: 'Gartner compare: 141 ratings against 2'
+    state: excerpt
+  - id: hs-31
+    url: https://www.chainalysis.com/law-enforcement
+    what: 'Company page: on-premises, FedRAMP Full Authorization, Rapid, Wallet Scan, Signals'
+    state: excerpt
+  - id: hs-32
+    url: https://www.chainalysis.com/why-chainalysis
+    what: 'Company proof page second read: 1500+ customers, 0.01 percent false positive claim'
+    state: excerpt
+  - id: hs-33
+    url: https://www.chainalysis.com/blog/chainalysis-response-mercado-bitcoin
+    what: Company post Nov 2, 10M dollar freeze
+    state: excerpt
+  - id: hs-34
+    url: secure.com, aviatrix.ai, mind.io, cloudsecurityalliance PDF, infosecurity-magazine, hennepinherald, cointelegraph, esecurityplanet, dev.to neticslabs, kya.fi, security.io, itsec.asia
+    what: Derivative incident write-ups, many repeating the company notice; secure.com says Reactor has no return date, stale against the notice
+    state: excerpt

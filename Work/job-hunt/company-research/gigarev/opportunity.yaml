@@ -1,0 +1,15 @@
+company_key: gigarev
+role: GTM Engineer (India)
+apply_page: https://gigarev.com/careers/gtm-engineer/india
+checked: 2026-11-19
+open_now: "yes, observed: listed under current openings with an active apply-by-email button and no closed notice (s-01, s-05). Publication date not stated; board first seen 2026-11-11."
+apply_method: "Email build@gigarev.com, subject 'Application: GTM Engineer - India - Bengaluru preferred'. Send CV plus two workflow examples (at least one in production): business problem, systems connected, implementation, failure handling, measured impact. Optional short walkthrough or anonymised architecture diagram. Share only client work you have permission to disclose. Draft only; Rahul sends."
+title_class: core title (GTM Engineer); duties are marketing operations and automation for client accounts, agency delivery, not an in-house revenue team
+location: "India, Bengaluru preferred; remote or hybrid. A Dubai version of the role exists. India remote eligibility: page says remote or hybrid; whether a remote hire outside Bengaluru is accepted for Rahul is unknown. Location never rejects."
+pay: "Open to discussion. No figure stated. Tag unknown, not under 60k."
+experience_asked: "3+ years or equivalent evidence of delivery; production workflows personally built and maintained. A clear account of own contribution valued as much as title."
+hours: "Collaboration with US stakeholders during agreed hours; some roles may need client calls until 2:00 PM US Eastern (about 11:30 PM India time). Not a blanket daily requirement."
+tools_named: n8n, Make, Zapier, JavaScript, Python, SQL, LLM APIs with structured outputs, webhooks, CRM, CMS, GA4, Google Tag Manager, Git
+first_90_days: "Day 30 prototype a priority marketing workflow; day 90 show measurable gains in manual effort, reliability or turnaround, plus reusable onboarding templates for more locations (observed, s-01)."
+fit_read: "Stack (n8n, Make, Zapier, Python, webhooks, LLM APIs) matches GTM engineering craft. Gap: asks 3+ years and production workflows; Rahul has no field history, but 'or equivalent evidence' and the sample-based application reward shipped proof of work. Night-hour client calls are a cost to check."
+verdict: research case, needs clarification (pay, remote eligibility, call hours, company size and standing)

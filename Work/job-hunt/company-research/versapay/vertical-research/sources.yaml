@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+vertical_note: 'Accounts receivable automation for mid market finance teams (manufacturing, distribution, professional services). The buyer is a controller or finance leader; the product sits between the seller accounting system and the buyer paying, and takes a fee on payments. Different from developer tools (Roboflow, Nango): sales led, no free tier, no public pricing, so the revenue system matters more than product led signals.'
+note: 'Free WebSearch and WebFetch only; no Tavily credits spent. read = page opened by the page reader; excerpt = search excerpt only; blocked = not reachable. NOT reached: LinkedIn company page (HTTP 403), the blog path tried (HTTP 404, real blog address not found), G2 and Capterra review pages (search summaries only), Versapay comparison pages versus HighRadius and Billtrust (titles only), rival pricing pages and changelogs, the Chief Sales Officer and Cash Flow Clarity press releases (titles only), Reddit, X, YouTube, the application form fields. Queries run: funding and employees; alternatives and competitors; reviews and complaints.'
+sources:
+- {id: vs-01, url: 'https://api.lever.co/v0/postings/versapay', what: Lever board feed, about 31 listings, state: read}
+- {id: vs-02, url: 'https://api.lever.co/v0/postings/versapay/3a09e6e5-743d-41f9-9a2d-6f0973aebaa5', what: posting record with salary range and created date, state: read}
+- {id: vs-03, url: 'https://jobs.lever.co/versapay/3a09e6e5-743d-41f9-9a2d-6f0973aebaa5', what: hosted posting page, state: read}
+- {id: vs-04, url: 'https://www.versapay.com', what: homepage, state: read}
+- {id: vs-05, url: 'https://refreshmiami.com/news/two-years-after-dadesystems-acquisition-versapay-sees-explosive-growth-plants-its-hq-in-miami-dade/', what: Refresh Miami article 2024-06-28, state: read}
+- {id: vs-06, url: 'https://www.cbinsights.com/investor/versapay and https://village.ai/company/versapay and https://www.trysignalbase.com/news/funding/versapay-raises-92m-to-advance-b', what: funding aggregators, state: excerpt}
+- {id: vs-07, url: 'https://www.g2.com/products/versapay/reviews and https://capterra.com/p/164271/VersaPay-ARC/reviews/', what: customer reviews, state: excerpt}
+- {id: vs-08, url: 'https://www.g2.com/products/versapay/competitors/alternatives and Gartner Peer Insights alternatives and Emagia, Kolleno and Resolve alternatives posts', what: competitor lists (vendor authored in part), state: excerpt}
+- {id: vs-09, url: 'https://windsordrake.com/market-intelligence/personnel-moves/versapay-personnel-move-2026-08-20 and https://www.itiger.com/hans/news/2606217390', what: personnel moves, state: excerpt}
+- {id: vs-10, url: 'https://www.prnewswire.com/news-releases/versapay-releases-2026-cash-flow-clarity-report-cfos-face-rising-cash-flow-uncertainty-amid-persistent-payment-delays-302675514.html', what: 2026 Cash Flow Clarity Report release, state: excerpt}

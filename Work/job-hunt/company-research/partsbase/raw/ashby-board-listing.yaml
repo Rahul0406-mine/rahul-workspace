@@ -1,0 +1,24 @@
+read_on: 2026-11-19
+source: https://api.ashbyhq.com/posting-api/job-board/partsbase
+evidence: observed
+board_open_roles: 16
+target_role:
+  id: f6791ddf-d736-4ae3-9c2c-5481f01e65e1
+  title: GTM Engineer
+  location: Remote-United States
+  workplace: Remote
+  published: 2026-11-11
+  listed: true
+  employment: FullTime
+  compensation_published: none
+  apply_url: https://jobs.ashbyhq.com/partsbase/f6791ddf-d736-4ae3-9c2c-5481f01e65e1/application
+other_roles_same_board:
+  - AI Design Engineer, Remote-United States, published 2026-11-17
+  - Forward Deployed Engineer, Remote-United States, published 2026-10-16
+  - Technical Business Analyst, Remote-United States, published 2026-08-28
+  - Manager, Customer Acquisition, Remote-United States, published 2026-10-12
+  - Customer Success Manager, Remote-United States, published 2026-11-17
+  - Account Executive (five postings, United States), published September and October 2026
+  - International Account Executive (United States and Malaysia), Outbound Sales Executive and Business Development Executive (Malaysia)
+  - Financial Controller, Remote-United States, published 2026-10-20
+note: Malaysia sales roles show the company hires outside the United States, so India eligibility is worth asking but is still unknown

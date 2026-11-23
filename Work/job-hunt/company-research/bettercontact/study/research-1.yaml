@@ -1,0 +1,76 @@
+company: BetterContact
+verdict: ready for next stage
+verdict_reason: Role, product, pricing, founder and competitor evidence read from owning sources; private funnel,
+  revenue and pay facts are unknown and block a firm solution, so analysis must stay bounded.
+coverage:
+- area: Business and market
+  status: answered with limits
+  summary: Waterfall email and mobile enrichment sold by credits; 42 percent agencies (claim); revenue figures conflict.
+  claim_ids:
+  - product-core
+  - pricing-plans
+  - agency-share
+  - revenue-conflict
+- area: Company and founders
+  status: answered with limits
+  summary: Roman Hipp runs growth and went from solo go-to-market to first handoffs; bootstrapped; five to nine
+    people; headquarters conflict.
+  claim_ids:
+  - founder-solo-gtm
+  - founder-bootstrapped
+  - headcount-conflict
+  - hq-conflict
+  - funding-none-found
+- area: Product and value
+  status: answered with limits
+  summary: Waterfall, validation, Lead Finder, Connect Intelligence on Pro; provider counts and AI figures vary
+    across pages.
+  claim_ids:
+  - product-ai-routing
+  - product-connect-intelligence
+  - product-provider-count-varies
+  - product-landbase
+- area: Audiences and purchase
+  status: partial
+  summary: Agencies, sales teams, SaaS embedders; buyer titles in quotes are vendor chosen; approval and payment
+    path inferred as self-serve.
+  claim_ids:
+  - customer-stories
+  - agency-share
+- area: Current commercial system
+  status: partial
+  summary: Self-serve signup, integrations, events, affiliates; internal routing and onboarding are described only
+    by the posting and founder.
+  claim_ids:
+  - posting-product-led-half
+  - founder-hiring-post
+  - integrations
+  - affiliate
+  - events-world-tour
+- area: Competitors and substitutes
+  status: answered with limits
+  summary: Five alternatives including manual stacking; three own pages read.
+  claim_ids:
+  - competitor-fullenrich
+  - competitor-clay
+  - competitor-apollo
+- area: Role and constraints
+  status: answered with limits
+  summary: On-site Berlin per text; pay not stated; apply by two artifacts; no contact prohibition found.
+  claim_ids:
+  - posting-onsite-berlin
+  - posting-no-pay
+  - posting-apply-rules
+  - posting-no-contact-rule
+open_question_ids:
+- where-is-role-board
+- pay
+- remote-or-onsite
+- revenue-and-size
+- activation-funnel
+- trial-contents
+- inbound-volume-and-routing
+- clay-dependence
+- competitor-pages
+- landbase-relationship
+- contact-rule-and-channel

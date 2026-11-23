@@ -1,0 +1,38 @@
+company: bettercontact
+reviewed_on: '2026-11-12'
+role: Supporting evidence and gap record; current reading document is ../../master_docs/bettercontact.md
+source_notes: Building/company-master-docs/content/bettercontact-content.md
+source_note_status: Preserved collection notes; judgments corrected by this review where they overclaim.
+review_findings:
+- Company social authorship and current cadence are unclear.
+- Unconfirmed X account cannot establish the company has no active X channel.
+- Search-oriented titles do not establish ineffective filler or missing proof across unread posts.
+- Attribution and routing are candidates, not an established missing system.
+commercial_results: Unknown; no traffic, signup, customer acquisition or revenue attribution supplied.
+source_notes_preserved: true
+channels:
+- channel: Blog
+  sample: Twenty titles or excerpts; two full articles
+  finding_and_limit: Comparison and how-to topics fit buyers evaluating contact tools. Content quality is mixed
+    within the sample; unread articles cannot be labelled unsupported or ineffective
+- channel: Glossary
+  sample: Roughly ninety listed terms with excerpts
+  finding_and_limit: Some topics concern routing and enrichment; others are broader technical definitions. Buyer
+    relevance varies. Search performance and commercial value are unknown
+- channel: Company LinkedIn
+  sample: Five extracted items from an older cached copy; authorship unclear
+  finding_and_limit: Not enough evidence for current company voice, cadence or a whole-channel grade
+- channel: Roman Hipp's LinkedIn
+  sample: Seven full extracted posts plus excerpts; sample concentrated around tour promotion
+  finding_and_limit: Operational examples and named events are concrete. This supports a content-specificity judgment,
+    not a claim that founder content is the best acquisition channel
+- channel: X
+  sample: Only an unconfirmed account found
+  finding_and_limit: Company account and activity unverified. Do not infer that BetterContact has no X presence
+- channel: YouTube, newsletter and podcast
+  sample: Company videos not opened; no owned newsletter or podcast established
+  finding_and_limit: Not graded; not proof of absence
+missing_evidence:
+- Source-attributed visits, signups, qualified demand and commercial results
+- Complete current feeds where access or sampling was limited
+- Current ownership and internal workflow before any system-gap claim

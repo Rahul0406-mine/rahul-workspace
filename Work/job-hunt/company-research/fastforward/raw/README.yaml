@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+- file: posting-record.jsonl
+  what: The retained posting feed record for FastForward copied from Work/job-hunt/job-postings/current-postings.jsonl (first seen 2026-11-04, source The Shortlist). Its cross check field points at fastforward.ai, which is a different company (see company.yaml identity section).
+  state: read
+not_saved: Pages opened through the free page reader (ff.tech homepage, about, services, careers, security, resources index, two blog posts, the posting page; the Clay partner listing; the Clay community hiring post; one agency comparison article) were summarised into the claims file. Their full text was not saved to disk.

@@ -1,0 +1,19 @@
+company: CyberCare
+checked: '2026-11-19'
+review_status: first pass, no independent review
+role:
+  title: GTM Engineer (first one at the company)
+  posting_id: jobs.ashbyhq.com:9ba24227-bfcb-4bce-b7c9-08480b217ee7
+  apply_url: https://jobs.ashbyhq.com/cybercare/9ba24227-bfcb-4bce-b7c9-08480b217ee7/application
+  open_now: yes, observed (Ashby board lists it, isListed true, published 2026-11-13, queried 2026-11-19). The apply form itself was not opened.
+  location: Vilnius, Lithuania, on site (board workplace type OnSite, isRemote false). Home working twice a week after probation, up to 30 days a year abroad.
+  pay: 2600 to 3400 euro gross per month (about 31,200 to 40,800 euro a year), observed in text. Under the 60k threshold, so tagged under 60k, not rejected.
+  team_label_oddity: filed under Brand Marketing and Events although the work is outbound pipeline.
+fit_blockers_to_check:
+- India based remote eligibility: unknown, no source says remote or visa support. On site role in Lithuania, so relocation and work permission are open questions for Rahul. Location alone does not reject it.
+- Asks 2+ years in SDR, BDR, growth or sales operations. Rahul has no field history; this is a real gap to say plainly, not hide.
+- Salary band is low against the 60k to 150k aim, though Vilnius cost of living differs. Rahul's call.
+fit_strengths:
+- Tools named (Clay, Apollo, HubSpot, n8n, Zapier, Claude) are tools Rahul can demonstrate with proof of work.
+- Role owns a zero to one outbound engine for a new product, close to a founding style role with a named Head of Go-to-Market above it.
+decision_for_rahul: apply or skip is his. Evidence supports it as a real, genuinely open, low pay, on site role with unknown relocation eligibility.

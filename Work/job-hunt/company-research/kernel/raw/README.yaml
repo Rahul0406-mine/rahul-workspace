@@ -1,0 +1,6 @@
+files:
+- ashby-board.json: full response from the kernel board posting API, fetched 2026-11-14 with compensation, 17 postings including the GTM Engineer
+not_saved:
+- kernel.ai home page, /series-a-announcement, /why-we-built-kernel, /company/careers were read through the fetch tool, which returns summaries, not raw pages. No raw copies.
+- Search results were excerpts only. Nordic 9 returned HTTP 403. jobs.ashbyhq.com/kernel returned only a title (script rendered).
+- Several search results came from kernel-anyreach-demo.pages.dev, a demo copy of the kernel.ai site; treated as the company's own content, not independent.

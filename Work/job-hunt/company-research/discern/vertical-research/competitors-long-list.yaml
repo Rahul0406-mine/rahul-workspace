@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+stage_note: 'Product similarity only. All entries come from Discern written comparison pages or search excerpts (interested); none opened on the rival own site. Stage peers not confirmed.'
+detailed_set: [CSC Global, Cogency Global, Harbor Compliance, Northwest Registered Agent, ZenBusiness]
+competitors:
+- {name: CSC Global (Corporation Service Company), offer: 'enterprise registered agent, entity management and compliance, 140 plus jurisdictions', serves: large enterprises and law firms, kind: direct incumbent, evidence: 'ds-06 ds-11', state: excerpt, note: 'security certifications held per Discern page'}
+- {name: Cogency Global, offer: 'human delivered registered agent with online portal; no published per entity rates', serves: large multi entity clients, kind: direct incumbent, evidence: ds-11, state: excerpt}
+- {name: Harbor Compliance, offer: 'registered agent 99 dollars a year, separate managed filing; 25,000 plus organizations claimed', serves: mid market and nonprofits, kind: partial, evidence: ds-06, state: read}
+- {name: Northwest Registered Agent, offer: 'registered agent 125 dollars a year, privacy focus, reminders, annual report add on', serves: small businesses, kind: partial, evidence: 'ds-06 ds-11', state: excerpt}
+- {name: ZenBusiness, offer: 'formation, registered agent 199, annual filing add on, AI assistant', serves: startups, kind: partial, evidence: 'ds-06 ds-11', state: excerpt}
+- {name: LegalZoom, offer: 'formation and registered agent 249', serves: individual owners, kind: partial, evidence: ds-06, state: read}
+- {name: Stripe Atlas, offer: 'Delaware C corporation formation with first year agent', serves: startups, kind: adjacent, evidence: ds-06, state: read}
+- {name: Bizee, offer: 'formation and agent for small businesses', serves: small businesses, kind: partial, evidence: ds-11, state: excerpt}
+- {name: Registered Agents Inc, offer: 'registered agent 200 dollars a year', serves: small businesses, kind: partial, evidence: ds-11, state: excerpt}
+- {name: Incorporate.com, offer: 'reseller of CSC style agent service around 235 dollars', serves: small businesses, kind: partial, evidence: ds-06, state: excerpt}

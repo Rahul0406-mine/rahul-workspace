@@ -1,0 +1,64 @@
+checked: '2026-11-14'
+sources:
+- id: s-01
+  url: https://boards-api.greenhouse.io/v1/boards/apaleo/jobs?content=true
+  read: full response, saved raw/greenhouse-board.json
+  type: primary, company hiring board
+- id: s-02
+  url: https://apaleo.com
+  read: full page via fetch tool summary
+  type: company
+- id: s-03
+  url: https://apaleo.com/pricing
+  read: full page via fetch tool summary
+  type: company
+- id: s-04
+  url: https://apaleo.com/careers
+  read: full page via fetch tool summary; the Notion hiring page was not opened
+  type: company
+- id: s-05
+  url: https://apaleo.com/about-us
+  read: full page via fetch tool summary
+  type: company
+- id: s-06
+  url: https://www.hotelspeak.com/2024/11/apaleo-secures-e20-million-growth-equity-investment-led-by-psg-to-accelerate-global-expansion/
+  read: full text via fetch tool summary; republished company release of 2024-11-20
+  type: company release on a trade site
+- id: s-07
+  url: https://www.hospitalitynet.org/news/4103711
+  read: full text via fetch tool summary; 2021 Series A release with recent boilerplate
+  type: company release on a trade site
+- id: s-08
+  url: https://www.cbinsights.com/company/apaleo
+  read: public page via fetch tool summary; total raised 31.24 million dollars, Series B, founded 2017
+  type: third party database
+- id: s-09
+  url: https://www.hospitalitynet.org/news/4135158.html
+  read: full text via fetch tool summary; Model Context Protocol usage release of 2026-10-28
+  type: company release on a trade site
+- id: s-10
+  url: https://apaleo.com/blog
+  read: first page only (six dated posts, June to October 2026); Load more not expanded
+  type: company
+- id: s-11
+  url: https://hoteltechreport.com/compare/apaleo-pms-vs-mews
+  read: full page via fetch tool summary
+  type: third party review aggregator (vendors pay for listings, interested)
+- id: s-12
+  url: search excerpts for headcount (Revelio Labs, LeadIQ, Fundz, GetLatka, Simplify)
+  read: excerpts only, none opened
+  type: third party
+- id: s-13
+  url: search excerpts for Mews and Cloudbeds funding (TechCrunch, PhocusWire, Skift, CB Insights)
+  read: excerpts only
+  type: third party press
+- id: s-14
+  url: search excerpts for comparison pages (RoomMaster, Mews, Hotel Tech Report, Toolradar)
+  read: excerpts only; vendor written pages are interested
+  type: rival and aggregator
+not_reached:
+- LinkedIn company page and posts, X, YouTube, podcasts
+- Review sites beyond one Hotel Tech Report page (Capterra, Software Advice, Trustpilot, Glassdoor, Kununu)
+- Apaleo developer documentation, changelog and community forum
+- Apaleo Notion hiring process page
+- Direct company release for the Series B on apaleo.com (the blog slug was not opened; the trade copy was)

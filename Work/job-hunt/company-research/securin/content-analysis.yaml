@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+limit: The article and resource index pages returned only a title and could not be read; LinkedIn, X,
+  YouTube not opened. Cadence not measured.
+observed:
+- 'Homepage lists research items: zero day entries (CVE-2026-14191, CVE-2026-55474, CVE-2026-46693) and
+  articles by Securin Research, for example The Fix Was Out. Tens of Thousands of Projects Never Installed
+  It, and Frontier AI Finds the Bugs. Securin Proves Which Ones Matter.'
+- 'Resource center categories: Reports, Articles, Press Releases, Media Coverage; plus Glossary, Zero
+  Days, and a public Vulnerability and Threat Intelligence database.'
+- Launch coverage across at least six outlets within days of 2026-09-08 (Business Wire, Help Net Security,
+  CIO Influence, VMblog, Tech Intel Pro, Cybersecurity Insiders), indicating a press release distribution
+  routine.
+patterns:
+- 'Content is research led: vulnerability research and zero days build authority and search traffic, which
+  is the demand source for a threat intelligence product.'
+- Public vulnerability database and glossary are search entry points; the GTM link from these to leads
+  is not visible.
+gtm_content_gap: The posting asks for tracing demand from source to closed revenue, which suggests research
+  traffic is not yet joined to the customer relationship system (inferred).
+post_angle_ideas:
+- How a vulnerability research feed could be scored as a lead signal (hypothetical, public data only)
+- 'What a GTM engineer would measure for a security vendor: from zero day article to meeting'
+label: observed for items listed, inferred for patterns

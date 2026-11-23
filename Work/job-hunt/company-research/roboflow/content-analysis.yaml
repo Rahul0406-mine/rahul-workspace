@@ -1,0 +1,35 @@
+checked: '2026-11-14'
+sample: 'Blog index (12 newest titles, 2026-11-09 to 11-13, read), Labs launch post (read), homepage and customers page (read), licensing page (read). No post body beyond the Labs launch was read; no video, X or LinkedIn feed was reached.'
+channels:
+- channel: Company blog
+  owner: company
+  grade: strong for the sample
+  why: 'Two to three technical how to posts a day, specific to buyer jobs (defect detection, camera setup on Jetson, regression tests, video to dataset) and to named integrations; titles suggest search aimed tutorials for people already building. Substance not read.'
+  confidence: low to medium
+- channel: Customer stories
+  owner: company
+  grade: mixed
+  why: 'Fifteen stories across industries, named enterprises (BNSF, USG), but only three describe results and none gives a dollar or percent outcome.'
+  confidence: medium
+- channel: Open source (supervision, rf-detr, inference)
+  owner: company
+  grade: strong for reach
+  why: 'Star counts on the homepage (supervision 51.6K) show reach among developers; whether stars become paying accounts is unknown. Cadence of repository activity not assessed.'
+  confidence: medium
+- channel: Roboflow Labs launch post
+  owner: company
+  grade: mixed
+  why: 'States a research and frontier lab direction with no revenue model or numbers beyond reach claims.'
+  confidence: medium
+- channel: Events
+  owner: company
+  grade: not assessed
+  why: 'A Visual Intelligence Summit on 2026-10-22 in San Francisco is shown in page titles; not opened.'
+  confidence: low
+- channel: Founder and executive feeds on X and LinkedIn
+  owner: person
+  grade: not assessed
+  why: not reached
+  confidence: none
+not_established: 'Traffic, which channel produces paying accounts, lead volume, conversion from free to paid.'
+could_change: 'Reading several blog posts, the open source repository activity, the founder feed and the Visual Intelligence Summit page.'

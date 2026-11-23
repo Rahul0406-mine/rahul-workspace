@@ -1,0 +1,38 @@
+checked: '2026-11-14'
+claims:
+- id: as-c01
+  claim: The role is open now
+  evidence: observed, Workable API state published 2026-11-14, listed on aspiresoftware.com/open-roles
+  source: s-01
+- id: as-c02
+  claim: Lebanon means the country; office city Beirut
+  evidence: observed, location fields city Beirut countryCode LB
+  source: s-01
+- id: as-c03
+  claim: Aspire Software is owned by Valsoft, not ServiceTitan
+  evidence: observed on company and parent pages; ServiceTitan owns an unrelated landscaping firm of the same name (press, excerpt)
+  source: s-02, s-03, s-04
+- id: as-c04
+  claim: The vertical is home services
+  evidence: contradicted. Own pages say Travel and Leisure, hospitality, car rental, food and beverage, retail. Home services was a name collision.
+  source: s-02, s-03
+- id: as-c05-conflict
+  claim: Chief Executive Officer conflict. valsoftcorp.com calls Michael Assi Chief Operating Officer of the group; aspiresoftware.com calls him Chief Executive Officer and Kent Howard Chief Operating Officer. Probably a difference of date or scope; not resolved.
+  evidence: observed on two pages
+  source: s-02, s-03
+- id: as-c06
+  claim: The role sells to restaurant owners
+  evidence: observed in posting text
+  source: s-01
+- id: as-c07
+  claim: Valsoft has 5406 employees and the group 492
+  evidence: unknown, record fields only
+  source: posting record
+- id: as-c08
+  claim: Over 54 open roles on the Workable board mention Aspire; most are developers and AI engineers in Beirut
+  evidence: observed, board query total 54; the open-roles page lists about 60 roles, most in Lebanon research and development
+  source: s-01, s-02
+- id: as-c09
+  claim: The Aspire AI Labs builds voice and decision agents (Sadie, Hey Carla, Ella, Lumina, ampliphi) for portfolio companies
+  evidence: claimed by company
+  source: s-02

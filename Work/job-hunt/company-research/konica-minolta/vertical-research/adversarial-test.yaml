@@ -1,0 +1,27 @@
+checked: '2026-11-15T15:50:04'
+status: Two written reasoning rounds; no independent or empirical test
+tests:
+- problem: Identity and semantic inconsistency may misdirect audiences
+  round_one:
+    strongest_countercase: Enterprise governance may already control this; the hire adds scale.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Test representative account-contact joins and metric definitions against adjudicated records.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Scoring without outcome feedback may prioritize the wrong accounts
+  round_one:
+    strongest_countercase: Existing models may already be calibrated and monitored.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Compare historical score cohorts to outcomes while controlling for sales exposure.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Cross-sell audiences may breach eligibility or duplicate contacts
+  round_one:
+    strongest_countercase: Existing exclusions may already be effective.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Replay audience construction with known exclusions and account hierarchies.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.

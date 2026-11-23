@@ -1,0 +1,61 @@
+checked: 2026-11-13
+stage_note: "Product similarity only; stage not verified except where a figure appears. All from excerpts or rival pages."
+competitors:
+  - name: SevenRooms
+    kind: reservation and guest CRM
+    evidence: 'ms-14 ms-13: DoorDash owned, 15,000+ restaurants, 299 to 499+ a month'
+    state: excerpt
+  - name: Popmenu
+    kind: website, ordering and marketing
+    evidence: 'ms-13: 179 to 499 a month, 24 month contract complaint'
+    state: excerpt
+  - name: Toast Marketing and Toast Tables
+    kind: point-of-sale ecosystem marketing
+    evidence: 'ms-16'
+    state: excerpt
+  - name: Owner.com
+    kind: restaurant website, ordering and marketing
+    evidence: 'search result'
+    state: title only
+  - name: Bloom Intelligence
+    kind: guest data layer
+    evidence: 'ms-15: headless, claims recovered revenue'
+    state: excerpt
+  - name: BentoBox
+    kind: restaurant websites
+    evidence: 'ms-15 ms-16: Fiserv and Clover ecosystem'
+    state: excerpt
+  - name: Resy
+    kind: reservations with CRM features
+    evidence: 'ms-16'
+    state: excerpt
+  - name: OpenTable
+    kind: reservations marketplace with CRM features
+    evidence: 'ms-14 ms-16: 149 to 499 plus per cover fees'
+    state: excerpt
+  - name: Tock
+    kind: ticketed reservations
+    evidence: 'ms-14'
+    state: excerpt
+  - name: Klaviyo and generic email tools
+    kind: marketing
+    evidence: 'ms-13'
+    state: excerpt
+  - name: Fork Time
+    kind: AI reservation assistant
+    evidence: 'ms-14'
+    state: excerpt
+  - name: Spreadsheets and the point-of-sale customer file
+    kind: substitute
+    evidence: 'ms-13: a dedicated CRM is not needed under about 2,000 monthly customers or fewer than three locations (one site)'
+    state: claim
+  - name: Resy OS
+    route: Own page https://resy.com/os returned only a script shell; pricing page failed to fetch
+    source: ms-39
+    state: not reached directly; plan prices (289 and 459 a month) remain third party (mv-31); partner plan gating from the Resy announcement (mv-22)
+    interest: vendor owned by American Express
+  - name: Toast Marketing
+    route: Product address https://pos.toasttab.com/products/marketing returned not found
+    source: ms-42
+    state: not reached; Toast Partner Connect 25 dollars a month remains an anonymous snippet (mv-24)
+    interest: not applicable

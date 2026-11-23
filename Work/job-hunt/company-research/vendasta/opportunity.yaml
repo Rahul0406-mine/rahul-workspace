@@ -1,0 +1,28 @@
+company_key: vendasta
+checked: '2026-11-14'
+role: GTM Engineer - Boca Raton, FL (In-Office)
+apply_url: https://vendasta.bamboohr.com/careers/847
+status: open, observed
+status_evidence: BambooHR detail data for opening 847 returned jobOpeningStatus Open, datePosted 2026-11-06,
+  department Sales, Full-Time, Boca Raton, Florida 33431. The role also appears in the careers list (12
+  openings). Reached by the page own JSON endpoints because the page text loads by script and the plain
+  fetch returned only the word BambooHR.
+apply_page: The apply link is on the posting page (Apply for This Job); the form itself was not opened
+  or filled. Whether an application form needs account creation is unknown.
+pay: not listed (compensation field empty)
+location_type: office-first, in office, Boca Raton. No remote option stated.
+india_eligibility: unknown, no source says. The company has a Chennai, India office but this role lists
+  Florida only. Location does not reject the role.
+years_asked: 3 to 5 years in revenue operations, sales engineering or a similar technical role in SaaS
+  (stated requirement; degree is an asset)
+tools_named:
+- A major CRM and its automation tools
+- APIs and webhooks
+- An automation platform
+- 'Nice to have: SQL, a BI tool, Vendasta platform experience'
+contact_rule: none stated in the posting
+red_flags:
+- In office only, relocation or visa needs unknown
+- 3 to 5 years asked while Rahul has no prior field experience (stated requirement, not a rejection rule)
+- Pay not listed
+- Headcount and funding in the posting record do not match sources

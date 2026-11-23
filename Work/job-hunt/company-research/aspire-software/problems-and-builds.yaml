@@ -1,0 +1,25 @@
+checked: '2026-11-14'
+ranking_rule: Size plus impact on the company only. Difficulty and Rahul's experience never lower a rank (decision 237). All are conditional.
+problems:
+- id: as-p1
+  rank: 1
+  problem: A restaurant software unit may run outbound by cold call with no shared measurement of which segments, times and messages convert, so each portfolio unit repeats the same learning alone.
+  size: 4
+  impact: 4
+  label: inferred from posting
+  disproving_evidence: an existing dashboard or sales stack at the unit
+  build: 'Outbound experiment ledger and ideal customer profile scoring on a public restaurant list, with call and email outcome logging and a weekly test report. Access level: public proxy and synthetic only. Needs the unit''s real call data to prove need.'
+- id: as-p2
+  rank: 2
+  problem: The group builds AI products centrally but the posting does not connect them to sales; outbound automation may not use them.
+  size: 3
+  impact: 3
+  label: inferred
+- id: as-p3
+  rank: 3
+  problem: Research gap, not a failure. Unit, product, pricing and customers are unnamed, so any build is untested.
+  size: 2
+  impact: 3
+  label: unknown
+no_build_justified_yet: true
+reason: Scope of the unit and its data are unknown; only a conditional first design.

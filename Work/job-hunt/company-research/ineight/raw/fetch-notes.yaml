@@ -1,0 +1,22 @@
+fetched: '2026-11-19'
+note: "Pages were read through a summarising fetch tool, so these are summaries, not verbatim copies. Full posting text is in linkedin-posting-description.txt."
+pages:
+  - url: "https://ineight.com"
+    result: "Read. Project controls software for capital construction. Scottsdale address 9977 N 90th Street Suite 250. Products: Control, Contract, Change, Plan and Progress, Document, Model, Estimate, Schedule, Report and Explore, Billings, Completions, Compliance, Design. Logos: AECOM, Kiewit, WSP, Pattern, Brasfield and Gorrie, Sundt, Ledcor, Graham, Orion, Bird (some from image alt text). Enterprise pricing by sales conversation; per-user monthly or annual option called InEight NOW, no dollar figures. No customer counts on the page."
+  - url: "https://www.linkedin.com/jobs/view/4490766384"
+    result: "Read. Active Apply button, posted 5 days ago, 74 applicants, Mid-Senior level, full time, United States, text says fully remote, pay not listed, apply requires LinkedIn sign in. No closing date."
+  - url: "https://ineight.com/careers/"
+    result: "Read. No openings listed on the page. Links to a SuccessFactors job portal (not opened). Cites a commitment to a remote work model."
+  - url: "https://ineight.com/news/ineight-launches-ineight-intelligence/"
+    result: "Read. Press release 2025-10-13: InEight Intelligence long term AI initiative, conversational project intelligence, agents for RFIs and submittals, issue detection from jobsite photos, Advisor. Claims over 1 trillion dollars of projects and over 850 companies. Chief Executive Jake Macholtz, Chief Product Officer Brad Barth. Vendor claims, no metrics."
+  - url: "https://ineight.com/news/"
+    result: "Read. Six press releases, no blog posts, no dates shown (months inferred from image paths by the fetch tool): Billings award, Nuclearelectrica, PROPAV, REMCAN, Cashman Preload Cryogenics, Mining3. All customer wins and awards."
+  - url: "https://www.bryanboyer.com/chaindrain/research/dossier/ineight/"
+    result: "Read. Third party dossier: wholly owned subsidiary of Kiewit; timeline Hard Dollar 1989, InEight 2014, acquisitions 2018; names competitors Procore, Autodesk, Oracle Aconex, Oracle Primavera; no revenue or size."
+  - url: "search result summaries"
+    result: "Kiewit timeline (Hard Dollar 2012, InEight subsidiary 2014, M-SIX, Digital Time Capture, Aeka Consulting, BASIS artificial intelligence scheduling, deal date not found). G2 ratings 4.0 to 4.2 from about 16 to 31 reviews, complaints complexity and learning curve. Competitor lists from G2, TrustRadius, CB Insights, SoftwareReviews, toolradar."
+not_reachable:
+  - "https://ineight.com/about-us/ (returned an image, no text)"
+  - "kiewit.com InEight page, G2 alternatives page, CB Insights, forconstructionpros BASIS release (HTTP 403)"
+  - "InEight SuccessFactors job portal (not opened, so the company side apply page was not checked)"
+  - "InEight LinkedIn company page and posts (login wall)"

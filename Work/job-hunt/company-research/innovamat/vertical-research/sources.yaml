@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+sources:
+- {id: s-01, url: "https://careers.innovamat.com/jobs/8676244-gtm-operations-engineer", read: full page by fetch tool and by curl (saved raw/careers-posting.html), type: primary company hiring page}
+- {id: s-02, url: "https://careers.innovamat.com/jobs", read: full list page by curl, 20 open entries parsed, type: primary}
+- {id: s-03, url: "https://www.innovamat.com/en/", read: not reachable, only a script placeholder and a region redirect script (regions ES, IT, US, CL, EC, MX, CO, PE, BR), type: company}
+- {id: s-04, url: "https://www.innovamat.com/wp-content/uploads/2026/05/Innovamat-Evaluation-Report-QED-Study-Final.pdf", read: full text via pdftotext, 6,700 words, type: study by WestEd hosted by the company}
+- {id: s-05, url: "https://en.ara.cat/society/innovat-s-empire-grows-it-is-implemented-in-third-of-catalan-schools-and-receives-the-endorsement-of-california_130_5585460.amp.html", read: full article, dated 2025-12-09, type: independent newspaper}
+- {id: s-06, url: "https://nordic9.com/news/innovamat-secures-20-million-in-a-series-a-round-led-by-reach-capital-joined-by-kibo-ventures-bonsai-partners-axon-10x-barlon-capital-and-dozen/", read: search excerpt only, type: press release repost}
+- {id: s-07, url: "https://techcrunch.com/2023/04/17/innovamat-tallies-up-21m-to-reinvent-math-education/", read: search excerpt only, type: independent press}
+- {id: s-08, url: "https://www.cde.ca.gov/ci/ma/im/mathrptoffindings2025.asp", read: search excerpt only, type: California Department of Education}
+- {id: s-09, url: "https://www.cde.ca.gov/Ci/ma/im/2025mathpublishers.asp", read: search excerpt only (list of adopted publishers), type: government}
+- {id: s-10, url: "https://crunchbase.com/organization/innovamat", read: search excerpt only, type: directory}
+- {id: s-11, url: "https://www.innovamat.com/en/blog/study-innovamat-united-states/", read: search excerpt only, type: company blog}
+- {id: s-12, url: "https://www.innovamat.com/en/about-us/", read: search excerpt only, type: company}
+- {id: s-13, url: "https://evidenceforessa.org/?p=2120", read: search excerpt only, type: independent evidence ratings}
+- {id: s-14, url: "https://marketbrief.edweek.org/marketplace-k-12/california-school-districts-arent-waiting-state-list-adopt-math-materials/", read: search excerpt only, type: trade press}
+- {id: s-15, url: "https://emprendedores.es/emprendedores-espanoles/andreu-dotti-innovamat/", read: search excerpt only, type: press profile}
+not_reached:
+- company and founder posts on LinkedIn and X, Reddit, Glassdoor or Spanish employer reviews, G2 or Capterra reviews, the application form, annual accounts (Spanish commercial registry), the California adoption report in full, pricing for schools, rival pricing pages

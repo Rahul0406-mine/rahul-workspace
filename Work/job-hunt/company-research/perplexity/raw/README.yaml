@@ -1,0 +1,3 @@
+files:
+- board-slim.json: full Ashby board response for Perplexity fetched 2026-11-19 with description fields removed (147 jobs; the original was 1.4 MB)
+note: Description of the target role is in Work/job-hunt/job-postings/current-postings.jsonl

@@ -1,0 +1,39 @@
+company: Engine
+domain: engine.com
+checked: '2026-11-19'
+review_status: first pass, no independent review
+identity: Engine at engine.com, the business travel and spend platform formerly named Hotel Engine, headquartered in Denver, Colorado. It is not Engine.is, not Engine Labs and not SriAI Revenue Engine (a
+  separate Bengaluru micro startup that appears in the same posting file).
+identity_evidence:
+- The posting short link grnh.se/1cvhfcfy3us redirects to the Greenhouse board job-boards.greenhouse.io/engine, job 8046374003. observed 2026-11-19.
+- 'That board posts as "About Engine: the AI-native platform for intelligent travel", 40,000 customers, nearly 2 million travelers (job text, observed 2026-11-19). The same text appears on live Engine roles,
+  so the board belongs to engine.com.'
+- 'engine.com title: Engine, All-in-One Travel Management Software for Business (observed 2026-11-19).'
+- Rebrand from Hotel Engine to Engine reported by smartbranding.com and others (search excerpt, claimed).
+vertical: Business travel management software and spend (hotel marketplace, online booking tool, corporate card, group travel, booking API and agent connector)
+facts:
+- id: en-01
+  fact: 'Sells business travel booking and management: hotels, flights, rental cars, corporate travel and spend, group travel. Site says trusted by 40,000+ businesses, free to use, saves 26 percent on average.'
+  label: claimed, engine.com meta description read 2026-11-19
+- id: en-02
+  fact: Series C of 140 million dollars led by a fund advised by Permira, September 2024, valuation 2.1 billion dollars. Series B 65 million at 1.3 billion (2021), Series A 16 million (2019). Reported profitable
+    with 70 percent year over year revenue growth at the time.
+  label: claimed, press coverage seen as search excerpts (Nasdaq, Crunchbase news, Hotel Technology News); not read in full
+- id: en-03
+  fact: Headcount about 1,000 (Skift summary of Options Travel deal, via search); 501 to 1,000 (tryfundable profile).
+  label: claimed, search excerpts
+- id: en-04
+  fact: Acquired Options Travel on 2026-07-30 or 31 (about 408 million dollars gross sales volume) to build an AI-native online booking tool for travel management companies. Launched Engine X small business
+    corporate card 2026-03-10 and Engine Spaces 2026-02-05. Partnership with Navan announced 2026-09-08.
+  label: observed, engine.com/company-news read 2026-11-19; Skift article confirms the acquisition in excerpt
+- id: en-05
+  fact: 'Engine MCP lets Claude, ChatGPT, Gemini or Cursor book hotels with the traveler profile and company policy attached. Omni API: hotel booking inside other products, free to integrate with revenue
+    share. Named builders on Engine: Trimble, Navan, MyRiva. Company figures: 60 percent of chats and 30 percent of calls resolved by AI, 92 percent customer satisfaction on live channels.'
+  label: claimed, engine.com/platform/agents read 2026-11-19
+- id: en-06
+  fact: Engine says it is building a Growth Engineering function for go-to-market problems, hiring a Senior Growth Engineer (135,150 to 187,000 dollars base, Remote US) and a Sr. Business Systems Engineer
+    (101,200 to 140,000, Remote US) that wires CRM, engagement, enrichment and automation.
+  label: observed, Greenhouse API job content 2026-11-19
+- id: en-07
+  fact: Greenhouse board lists 76 open roles on 2026-11-19, most Remote US or Chicago, Denver and Tempe offices. One Remote LATAM role. The target role is not among them.
+  label: observed, Greenhouse public board API boards-api.greenhouse.io/v1/boards/engine/jobs read 2026-11-19

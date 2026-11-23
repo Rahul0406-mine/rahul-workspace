@@ -1,0 +1,40 @@
+company: Forgepoint
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  department: GTM
+  posting_id: db69c972-8872-4943-8dc6-960e10a7e603
+  apply_url: https://jobs.ashbyhq.com/forgepoint/db69c972-8872-4943-8dc6-960e10a7e603
+  application_form_url: https://jobs.ashbyhq.com/forgepoint/db69c972-8872-4943-8dc6-960e10a7e603/application
+  title_class: core title (GTM Engineer); not marked founding or intern, although the text says true 0 to 1 role
+  reports_to: not stated; text says works shoulder to shoulder with the founder and sales and marketing leaders
+status_now:
+  open: true
+  evidence: 'Ashby posting application programming interface queried 2026-11-19, isListed true, published 2026-09-11T21:00:43Z'
+  label: observed
+  apply_page: 'The apply page renders by script; a page fetch returned only the title, so form fields and questions were not read'
+workplace:
+  ashby_workplace_type: OnSite
+  ashby_is_remote: false
+  posting_text: 'In our NYC office five days a week'
+  verdict: truly onsite, not hybrid, not remote
+  label: observed, two fields agree
+  location_rule: location alone never rejects (project rule); it is a real cost to weigh
+pay:
+  base: '160,000 to 200,000 US dollars a year'
+  equity: '45,000 to 100,000 dollars a year in equity cash value (stated by the company)'
+  inside_accepted_band: no, above (60k to 150k accepted; 160k to 200k is above the top, which is not a rejection)
+  label: observed
+eligibility:
+  india_remote: unknown
+  visa_sponsorship: not stated in the posting
+  label: unknown
+duties_observed:
+  - outbound systems from account sourcing and enrichment to personalized outreach, routing, follow-up
+  - customer relationship management data foundation, deduplication, lifecycle updates, pipeline reporting
+  - turn founder-led sales workflows into repeatable systems (account research, call preparation, proposals, pipeline reviews)
+  - build artificial intelligence tools and agents for sales and marketing
+  - experiments, conversion measurement, production ownership
+requirements_observed: 'Technical enough to script and call interfaces; fluent with large language model tooling; product sense for pipeline; five days a week in person; mission care for American manufacturing. Bonus: Clay, Apollo, enrichment providers, customer relationship management interfaces, internal artificial intelligence tools adopted by a team, TypeScript, NodeJS, PostgreSQL. No years of experience stated.'
+posting_note: 'The posting text names angels from Brex, Xwing and Betterment and does not mention the October seed round, so the text predates the 2026-10-14 announcement (inferred).'
+not_reached: 'Application form fields; interview stages; any compensation negotiation notes'

@@ -1,0 +1,106 @@
+company: BetterContact
+stage: research
+checked_at: '2026-11-11T17:45:00'
+items:
+  role-board-read:
+    item: Employer own board page for the role read
+    status: unknown
+    evidence: 'Employer board not found (careers link 404, JOIN empty). The LinkedIn job page, linked from
+      the founder post (claim founder-hiring-post), is the source read and a snapshot is saved; aggregator
+      copies are unconfirmed. Exception: employer board not found.'
+  other-open-roles:
+    item: Other open roles listed
+    status: unknown
+    evidence: None found on three routes (claim open-roles-none), but the founder reposted a Founding Account
+      Executive opening that was not opened (claim open-roles-conflict). A possible opening only, so other
+      roles may exist but are unlisted; LinkedIn company jobs tab not opened.
+  application-rules:
+    item: Application rules quoted
+    status: pass
+    evidence: Claim posting-apply-rules and snapshot quote; channel, repeat limit, artificial intelligence
+      help, stages are not stated in the text read and marked unknown.
+  pay-location-hours:
+    item: Pay, location, hours, visa recorded
+    status: unknown
+    evidence: Correction pass records explicit limits. People dates, full conflict coverage and unstated pay
+      or hours are not certified complete.
+  still-open:
+    item: Role still open recorded with date
+    status: unknown
+    evidence: The LinkedIn page was readable on 2026-11-11 with 122 applicants (claim posting-open-applicants),
+      but no employer board confirms the role is still open and no closing date is shown.
+  product-plain-words:
+    item: Product in plain words with own site link
+    status: pass
+    evidence: claim product-core.
+  buyers-kept-apart:
+    item: User, buyer, benefit and unverified outcome kept apart; stories read
+    status: pass
+    evidence: Eight written vendor-selected stories read November 12; user, claimed benefit and unknown outcome
+      verification kept apart in master and vertical ledger.
+  tools-marked:
+    item: Each tool marked observed, aggregator or unknown
+    status: pass
+    evidence: Stack from the posting only (claim posting-stack); no other stack claimed.
+  news-funding-dated:
+    item: News and funding dated and sourced; conflicts compared
+    status: pass
+    evidence: claims revenue-conflict, funding-none-found, press-founding.
+  people-tiers:
+    item: People with title, date, source and evidence tier
+    status: unknown
+    evidence: Correction pass records explicit limits. People dates, full conflict coverage and unstated pay
+      or hours are not certified complete.
+  social-channels:
+    item: Channels active or dormant with latest date
+    status: unknown
+    evidence: Founder LinkedIn active (2026-11-10); company LinkedIn, X and YouTube not reviewed (open question
+      social-channels, listed in the dossier).
+  culture-own-team:
+    item: Culture from the hiring team only
+    status: pass
+    evidence: Working style taken only from the posting (no process, no onboarding document, writing first,
+      same room, five people); shown in the dossier.
+  competitors-opened:
+    item: Competitors have how-found and opened pages
+    status: pass
+    evidence: Three own pages opened; Lusha, Dropcontact and Prospeo marked snippet only (exception) in competitors-2.yaml.
+  areas-answered:
+    item: Every coverage area answered, bounded or unresolved with reason
+    status: pass
+    evidence: research-2.yaml and questions-2.yaml; verdict is bounded research case.
+  conflicts-listed:
+    item: Every conflicting date, amount, count or entity has a conflict claim row and is in the dossier
+    status: unknown
+    evidence: Correction pass records explicit limits. People dates, full conflict coverage and unstated pay
+      or hours are not certified complete.
+  retries-logged:
+    item: Contradictions, retries and stop reasons logged
+    status: pass
+    evidence: questions-2.yaml lists each route tried per question; funding retried across five searches (questions-2.yaml,
+      revenue-and-size).
+  claim-fields:
+    item: Claim rows have source, date and type
+    status: pass
+    evidence: claims-2.yaml, 76 rows with source, date, type and retrieval state.
+  unfetched-pages:
+    item: Unfetched pages listed
+    status: pass
+    evidence: 'Not read or partial: Crunchbase page, G2 reviews page, Findymail pricing, employer careers page
+      (404), Apollo plan prices (partial), the radar pay row source (aggregator, not opened), the bootstrapped
+      post (cut off), the four person profile pages and the company leadership list (search extracts only),
+      the affiliate terms page, the LinkedIn company jobs tab, and the partly read GetLatka, Tracxn, CB Insights,
+      Derrick, company LinkedIn and FullEnrich comparison pages; all listed in the dossier.'
+  no-single-snippet:
+    item: Nothing certain rests on one snippet
+    status: pass
+    evidence: The bootstrapped statement is one founder post, retrieval partial (page text cut off), stated
+      as one statement and not relied on; funding is written as not found, and the Tracxn "no rounds" line
+      is the only source that says none.
+  independent-review:
+    item: Independent review passed
+    status: unknown
+    evidence: Reviews one through seven failed. Subsequent bounded corrections require fresh review; no historical
+      pass inferred.
+revision: 2
+closure_status: Historical gate corrected, not a whole-study pass.

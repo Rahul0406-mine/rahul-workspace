@@ -1,0 +1,33 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact (decision 237). All are inferred risks, not proven failures.
+gaps:
+- rank: 1
+  gap: 'No proof that fast replies change bookings: the 30 percent claim and the response-time study carry no method, customer data or named case.'
+  size: 5
+  impact: 5
+  label: observed absence of evidence
+- rank: 2
+  gap: 'Commodity risk: WhatsApp, scoring and speed-to-lead are offered by many cheaper or bigger tools; a Make.com stack is easy to copy.'
+  size: 5
+  impact: 4
+  label: inferred
+- rank: 3
+  gap: 'Consent and compliance for automated calls and WhatsApp in India, data processed outside India, vendors not all listed.'
+  size: 4
+  impact: 4
+  label: observed (site notes), inferred
+- rank: 4
+  gap: 'Positioning and pricing split: travel itinerary engine versus Meta qualification at 99 dollars; quote-based on one page, fixed on another.'
+  size: 3
+  impact: 3
+  label: observed
+- rank: 5
+  gap: 'No closed loop to Meta yet (qualified lead feedback is roadmap), so ad optimisation promise is unmet.'
+  size: 3
+  impact: 3
+  label: claimed roadmap
+- rank: 6
+  gap: 'No public customer names, case studies, team or founder; trust and sales credibility are thin.'
+  size: 3
+  impact: 4
+  label: observed

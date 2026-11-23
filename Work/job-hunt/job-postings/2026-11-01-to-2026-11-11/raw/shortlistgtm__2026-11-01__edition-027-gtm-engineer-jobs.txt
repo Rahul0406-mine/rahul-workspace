@@ -1,0 +1,141 @@
+TITLE: Edition 027: GTM Engineer Jobs
+DATE: 2026-11-01
+URL: https://shortlistgtm.substack.com/p/edition-027-gtm-engineer-jobs
+AUDIENCE: everyone
+
+
+27 new roles · 13 disclose compensation · 10 are remote
+Every net-new GTM engineering role since our  [https://shortlistgtm.substack.com/p/edition-026-gtm-engineer-jobs] last edition
+ went out on Wednesday, curated by hand: six worth a closer look up top, then the complete roundup organized by the work they own.
+Hiring a GTM engineer?
+ The Shortlist is run by  [https://gtmengineersearch.com] GTM Engineer Search
+. We help companies define the role they actually need and meet a vetted shortlist within 14 days — technical assessments and a 90-day retention guarantee included.
+Every new GTM engineering role, every Wednesday and Sunday — curated by hand. Subscribe free to get the next edition in your inbox.
+GTM engineers are going beyond outbound
+Most people still picture a GTM engineer running outbound. The six roles highlighted this edition go further, and they do it with the company's own product. At Runlayer, Kernel and Chatbase, the engineer dogfoods the product to run go-to-market: Runlayer governs its stack with the platform it sells, and Kernel deploys Kernel on its own CRM. At Nscale, ShareGate and Runware, the engineer builds go-to-market on the product's first-party data: usage telemetry, sign-ups, first API calls and stalled evaluations decide who to sell to next and which accounts to expand.
+This is the part I find most interesting. Any team can buy the same outbound tools, but no one else has your product or the data it produces. A GTM engineer who combines proprietary usage data with how the company goes to market is building something competitors can't copy.
+Here are the six roles.
+Highlighted roles
+ [https://jobs.ashbyhq.com/runlayer/6bc9fe9a-8a18-464a-9449-f2155457ec3a] GTM Systems Leader
+ @  [https://runlayer.com] Runlayer
+ · New York, NY · Manager · AI-native GTM systems leader building revenue infrastructure
+Runlayer sells governance for MCPs, skills and agents, and its first GTM Systems Leader will "govern the stack with Runlayer's own product — dogfooding the platform we sell." The leader also hires a new team that puts Marketing Ops and GTM Engineering together, and sets the lead routing, attribution and forecast rules on HubSpot.
+ [https://jobs.ashbyhq.com/kernel/6d096880-f331-4bb5-a647-5ec09099fd62?source=linkedin] GTM Engineer
+ @  [https://kernel.ai] Kernel
+ (Seed) · 
+£70K–£90K salary
+ · London, UK · Hands-on GTM systems and revenue-engineering builder
+Kernel builds a business registry for agents, and its GTM engineer has to "be Kernel's own internal customer": deploy Kernel on the company's own CRM, use it to fix GTM data and workflows, and turn what breaks into feedback for Product and Engineering. The role reports to the Head of Finance & Operations and covers Salesforce and outbound through forecasting, renewals and expansion.
+ [https://jobs.ashbyhq.com/chatbase/85b3cce4-a14a-4c97-8d29-66e34a67f37a] GTM Engineer
+ @  [https://chatbase.co] Chatbase
+ · 
+CA$110K–CA$160K base
+ · Toronto, ON · Outbound automation and RevOps systems builder
+More than 10,000 businesses run AI agents on Chatbase, yet the company says it has "almost no outbound machine yet." Its GTM engineer builds that outbound system with Clay, APIs and AI, and is asked to put "AI agents to work inside our own GTM motion wherever they beat a manual process," in person in downtown Toronto.
+ [https://grnh.se/b0nw5bo2teu] GTM Engineer
+ @  [https://nscale.com] Nscale
+ (Venture round / Investors: Pittco Management, Epping Forest Venture Partners) · 
+$120K–$200K base
+ · Houston, TX, New York, NY, San Francisco, CA or Seattle, WA · 0-to-1 GTM infrastructure and automation builder
+Nscale says the revenue infrastructure under its new GTM organization "does not exist yet," so this engineer defines the data for pipeline health, forecast accuracy and capacity sold forward from a blank page. Prospecting starts from data only Nscale has: the posting asks the engineer to mine "the Ray and Anyscale ecosystem, open-source community activity, platform usage telemetry" for prospects and expansion signals.
+ [https://job-boards.greenhouse.io/sharegateen/jobs/5266966007] GTM Engineering - ShareGate
+ @  [https://sharegate.com] ShareGate
+ · 
+CA$110K–CA$140K base (Canada-wide) / CA$120K–CA$155K OTE (Canada-wide)
+ · Remote — Canada · AI-agent builder for retention and expansion motions
+ShareGate already runs "a signal-based, agent-first approach to new customer acquisition," and this role points that system at existing customers. The engineer owns the data flow from ShareGate's product usage systems into the CRM, so renewal-risk scores and cross-sell targets come from how customers use the product.
+ [https://apply.workable.com/j/EA6FC77511] GTM Engineer
+ @  [https://runware.ai] Runware
+ ($3M Seed / Investors: Zero Prime Ventures, Lunar Ventures) · Remote — UK · GTM automation and growth systems builder for AI products
+Runware's product is an API for generative media and LLMs, and its GTM engineer triggers sales and conversion workflows from product usage: "sign-ups, first API calls, stalled model evaluations, and sustained production usage." The posting also expects the engineer to "test an API yourself" and to know how customers weigh model quality, latency, reliability and cost.
+New roles
+Pipeline & growth systems
+ [https://jobs.lever.co/captivateiq/7eeba044-5350-427e-bfc4-af60d5679645] GTM Engineer
+ @  [https://captivateiq.com] CaptivateIQ
+ ($100M Series C / Investors: S28 Capital, Amity Ventures) · 
+$140K–$200K base
+ · Remote — US or Poland · Agentic outbound and GTM automation builder
+ [https://www.linkedin.com/jobs/view/4484472367] Growth / GTM Engineer
+ @  [https://amplifiedgroup.com] Amplified People Group
+ · 
+£60K–£80K salary
+ · London, UK or Remote · Human-in-the-loop GTM automation builder
+ [https://www.linkedin.com/jobs/view/4484405775] GTM Engineer
+ @  [https://didero.ai] Didero
+ ($30M Series A / Investors: M12 - Microsoft's Venture Fund, Headline) · San Francisco, CA · Outbound automation and growth systems builder
+ [https://jobs.ashbyhq.com/strella/4e85b569-463c-461f-b318-45ff31f79e4e] GTM Engineer
+ @  [https://strella.io] Strella
+ ($14M Series A / Investors: Decibel Partners, Future Back Ventures by Bain & Company) · New York, NY · AI-native GTM automation and systems builder
+ [https://www.linkedin.com/jobs/view/4481892520] GTM Engineer (RevOps & Automation)
+ @  [https://unitedworldtelecom.com] United World Telecom
+ · São Paulo, Brazil · RevOps and GTM automation systems builder
+ [https://www.linkedin.com/jobs/view/4484757540] AI GTM Engineer
+ @  [https://muditastudios.com] Mudita Studios
+ · Remote · AI GTM automation and growth experimentation builder
+AI automation & internal tools
+ [https://jobs.ashbyhq.com/freed/98bebab7-e2a7-4fe1-ba34-191c04164793] GTM Engineer
+ @  [https://getfreed.ai] Freed
+ ($30M Series A / Investors: Daniel Gross, Ted Zagat) · 
+$170K–$210K
+ · San Francisco, CA · Internal GTM automation and integrations builder
+ [https://jobs.ashbyhq.com/arketa/3abca43c-8635-4eb6-9327-a1dfd831e631] GTM Strategy and Operations
+ @  [https://arketa.com] Arketa
+ ($15M Series A) · 
+$125K–$150K base
+ · New York, NY · AI-agent orchestrator for GTM execution and operations
+ [https://www.linkedin.com/jobs/view/4481870673] Revenue Operations Engineer
+ @  [https://vcluster.com] vCluster
+ ($24M Series A / Investors: Surface Ventures, Kit Merker) · 
+£75K–£95K
+ · Remote — EMEA · AI-driven RevOps automation and enrichment builder
+ [https://www.linkedin.com/jobs/view/4484289989] GTM AI Systems Engineer
+ @  [https://domestique.info] Domestique
+ · 
+$60–$100/hour (Colorado or California residents only)
+ · Remote — Colorado or California · Client-facing AI GTM infrastructure and automation engineer
+ [https://kubermatic.bamboohr.com/careers/43] GTM Engineer – HubSpot, Automation & AI (w/m/d)
+ @  [https://kubermatic.com] Kubermatic
+ (Seed / Investors: NetApp Excellerator) · Remote — CET ±4h · HubSpot-centered RevOps and GTM automation builder
+ [https://jobs.lever.co/versapay/3a09e6e5-743d-41f9-9a2d-6f0973aebaa5/apply?lever-source=LinkedIn] GTM Engineer
+ @  [https://versapay.com] Versapay
+ · Remote — US · Founding GTM automation and AI workflow builder
+ [https://www.linkedin.com/jobs/view/4482232188] AI-Driven GTM Automation Engineer: Revenue Tools Lead
+ @  [https://sttrinity.com.au] St Trinity Property Group
+ · Davao, Philippines · AI-driven GTM automation and integrations engineer
+Revenue architecture, data & leadership
+ [https://omnissa.wd501.myworkdayjobs.com/en-US/Omnissa_External_Career_Site/job/Remote---Georgia/Founding-GTM-Engineer_R-102402-1?source=LinkedIn] Founding GTM Engineer
+ @  [https://omnissa.com] Omnissa
+ · 
+$160K–$200K base
+ · Atlanta, GA · Founding GTM systems builder and platform owner
+ [https://job-boards.greenhouse.io/impiricus/jobs/5466120008] GTM Systems Manager
+ @  [https://impiricus.com] Impiricus
+ ($3M Seed / Investors: FCA Venture Partners, Surface Ventures) · 
+$85K–$100K base
+ · Atlanta, GA · GTM systems and revenue operations automation manager
+ [https://job-boards.greenhouse.io/opentable/jobs/8922085002?s=LinkedIn] Marketing & GTM Operations Lead (Hybrid)
+ @  [https://opentable.com] OpenTable
+ · 
+CA$85K–CA$98K (Toronto, Canada)
+ · Toronto, ON · Marketing and GTM operations automation architect
+ [https://ats.rippling.com/rippling/jobs/2346b9f5-b643-4f81-b322-b92374617ca0] Senior Manager, GTM Engineering
+ @  [https://rippling.com] Rippling
+ ($450M Series G / Investors: Goldman Sachs Growth Equity, Baillie Gifford) · New York, NY or San Francisco, CA · Manager · GTM engineering leader building AI and data systems
+ [https://ats.rippling.com/fieldpulse/jobs/cc73428d-c665-45c2-909f-794473b66886] GTM Data Operations Manager
+ @  [https://fieldpulse.com] FieldPulse
+ ($50M Series C / Investors: Catalyst Investors, Fulcrum Equity Partners) · Dallas, TX · GTM lead-data and prospecting operations builder
+ [https://jobs.ashbyhq.com/netic/21073800-6406-4c1d-ae5a-22b9f41c3a8d?source=LI] GTM Data Analyst
+ @  [https://netic.ai] Netic
+ ($23M Series B / Investors: Hanabi Capital, Founders Fund) · San Francisco, CA · GTM data operations and quality analyst
+ [https://jobs.ashbyhq.com/protege/814ecfe3-cd0d-485b-95d2-dd81e548c254] Revenue Operations Lead (GTM Engineer)
+ @  [https://withprotege.ai] Protege
+ ($30M Series A / Investors: Andreessen Horowitz, CRV) · Remote — US · Senior · Senior Salesforce and GTM automation operator
+ [https://www.linkedin.com/jobs/view/4484470891] GTM Engineer
+ @  [https://rapidworks.com] Rapidworks
+ (Venture round / Investors: MassMutual Ventures, Wavecrest Growth Partners) · Boston, MA · GTM automation and revenue systems builder
+Hiring a GTM engineer?
+ The Shortlist is run by  [https://gtmengineersearch.com] GTM Engineer Search
+. We help companies define the role they actually need and meet a vetted shortlist within 14 days — technical assessments and a 90-day retention guarantee included.
+Want your open role featured in a future edition? Email joe@gtmengineersearch.com.
+And if this edition was useful, forward it to someone hiring or job-hunting in GTM.
+ [https://shortlistgtm.substack.com/?gtme=gtme-issue:2d030061-eceb-466c-b3d2-550f94b6f58a] ​

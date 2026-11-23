@@ -1,0 +1,35 @@
+checked: '2026-11-14'
+findings:
+- id: dept-f01
+  finding: DUH appears as an office field in the saved employer response; its internal meaning is unknown. Employer
+    title is Forward Deployed AI Engineer and the commercial strategy mandate is explicit.
+  label: observed
+  claims: dept-c02, dept-c03
+- id: dept-f02
+  finding: 'The buyer of the hire''s work is internal first: DEPT growth and strategy teams selling the Future of
+    the Customer Journey offer. The end buyers are DEPT''s enterprise brand clients (examples named by DEPT: Google,
+    Lufthansa, Meta, eBay, OpenAI), reached through chief marketing, digital and commerce leaders. Buyer titles
+    are not stated on any page read.'
+  label: claimed, buyer titles unknown
+  claims: dept-c04, dept-c05, dept-c07
+- id: dept-f03
+  finding: The role asks for reusable methodology components. Whether these should be built, bought or integrated
+    depends on existing DEPT tools and current rival capabilities, which remain incompletely read.
+  label: inferred
+  claims: dept-c04, dept-c16
+- id: dept-f04
+  finding: Saved employer posting supports a listed role and substantial backend experience and work-authorization
+    requirements. Active hiring intent and Rahul eligibility are not independently verified; retain by responsibilities.
+  label: observed
+  claims: dept-c01, dept-c06
+- id: dept-f05
+  finding: 'Stability signals are mixed: 186 open roles and 2026 AI report publicity against anonymous reviews describing
+    layoff rounds and a private equity owner that explored selling. No official layoff source was found.'
+  label: claimed, weak
+  claims: dept-c13, dept-c11, dept-c14
+- id: dept-f06
+  finding: The category belief is that brands must be visible to AI agents. A forcing question is whether an agency
+    sells measurement that clients can buy more cheaply from software vendors, and whether clients pay for a method
+    or for working tools.
+  label: inferred
+  claims: dept-c10, dept-c16

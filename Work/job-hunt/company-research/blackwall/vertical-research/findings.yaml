@@ -1,0 +1,26 @@
+checked: '2026-11-13'
+findings:
+- id: nf-01
+  finding: 'The category has two routes for a host: buy a channel product built for hosts (Blackwall, Imunify360, BitNinja) or hand traffic to Cloudflare and bundle it. GoDaddy chose the second for artificial intelligence crawlers. Which route wins is unknown.'
+  claims: bv-16 bv-18 bv-19 bv-20
+  label: inferred
+- id: nf-02
+  finding: Everyone in the sources agrees bot traffic costs hosts money; nobody shows hosts paying for agent access control yet. The agent revenue thesis rests on the chief executive and investors.
+  claims: bv-06 bv-09 bv-17
+  label: inferred
+- id: nf-03
+  finding: 'Hosts disagree on whose problem bots are: IONOS blocks, Kinsta absorbs cost and does not charge, SiteGround splits training from retrieval. A product that assumes hosts want to resell protection meets hosts who treat it as a cost line.'
+  claims: bv-17
+  label: observed
+- id: nf-04
+  finding: 'Proof is thin in public: no named partners, no benchmark, no price, no first hand reviews found, and the headline reach figures look unchanged for 20 months.'
+  claims: bv-11 bv-22
+  label: observed
+- id: nf-05
+  finding: 'Everyone is blind to partner activation: how many of 100+ partners actively sell protection, and what share of protected sites pay, appears in no source.'
+  claims: bv-04 bv-05 bv-22
+  label: unknown
+- id: nf-06
+  finding: 'Unbuilt pain visible from the hosting side: a clear way for a host to explain and price agent traffic to its own customers.'
+  claims: bv-17 bv-26
+  label: inferred

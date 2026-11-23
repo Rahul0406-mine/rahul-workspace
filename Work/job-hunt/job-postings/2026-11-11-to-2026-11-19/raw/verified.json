@@ -1,0 +1,1455 @@
+[
+ {
+  "company": "Fin",
+  "title": "GTM Engineer (Applied AI)",
+  "apply_url": "https://job-boards.greenhouse.io/intercom/jobs/7749323",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Greenhouse board",
+  "evidence": "greenhouse api intercom/7749323 HTTP 200, updated 2026-11-05",
+  "loc_live": "Dublin, Ireland; London, England",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "GTM Engineer (Applied AI) "
+ },
+ {
+  "company": "Orbital",
+  "title": "AI Ops Engineer (GTM) - Mid Level",
+  "apply_url": "https://jobs.ashbyhq.com/orbital/97cbdfb1-02d7-4e0d-adaf-7ba47287e6fe",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board orbital lists id 97cbdfb1-02d7-4e0d-adaf-7ba47287e6fe; workplaceType Hybrid; secondary []",
+  "loc_live": "New York",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "AI Ops Engineer (GTM) - Mid Level"
+ },
+ {
+  "company": "Roameris",
+  "title": "GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4489135566",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 200)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "Archetype Jobs in United States (10,000+ Open Roles) | LinkedIn"
+ },
+ {
+  "company": "Vetnio (YC W25)",
+  "title": "GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4486654279",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "closed or expired on page",
+  "evidence": "HTTP 200, closed text: No longer accepting",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "GTM Engineer at Vetnio (YC W25) \u2014 Stockholm, Stockholm County, Sweden | LinkedIn Jobs"
+ },
+ {
+  "company": "Canonry",
+  "title": "GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4488485149",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "closed or expired on page",
+  "evidence": "HTTP 200, closed text: No longer accepting",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "GTM Engineer at Canonry \u2014 New York, NY | LinkedIn Jobs"
+ },
+ {
+  "company": "Influentials",
+  "title": "AI GTM & Growth Engineer Intern",
+  "apply_url": "https://influentials.homerun.co/ai-gtm-growth-engineer/apply",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://influentials.homerun.co/ai-gtm-growth-engineer/en_GB/apply, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Reach AI",
+  "title": "Founding GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/reachai/9062a5a8-2d46-4fa8-8739-ed9ed8498d99",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board reachai lists id 9062a5a8-2d46-4fa8-8739-ed9ed8498d99; workplaceType OnSite; secondary []",
+  "loc_live": "Lisbon",
+  "pay": "",
+  "remote": "onsite/unspecified",
+  "live_title": "Founding GTM Engineer"
+ },
+ {
+  "company": "Solvo Global",
+  "title": "GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4487178789",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "closed or expired on page",
+  "evidence": "HTTP 200, closed text: No longer accepting",
+  "loc_live": "",
+  "pay": "",
+  "remote": "mentions remote",
+  "live_title": "GTM Engineer at Solvo Global \u2014 Buenos Aires Province, Argentina | LinkedIn Jobs"
+ },
+ {
+  "company": "UNKAPPED",
+  "title": "GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4486205542",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "company real, role not checkable from LinkedIn guest page",
+  "evidence": "HTTP 200, final url https://www.linkedin.com/jobs/view/4486205542, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "mentions remote",
+  "live_title": "GTM Engineer at UNKAPPED \u2014 India | LinkedIn Jobs"
+ },
+ {
+  "company": "Engine",
+  "title": "Software Engineer - GTM Engineering",
+  "apply_url": "https://grnh.se/1cvhfcfy3us",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 200)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "mentions remote",
+  "live_title": ""
+ },
+ {
+  "company": "Orbital",
+  "title": "AI Ops Engineer (GTM)",
+  "apply_url": "https://jobs.ashbyhq.com/orbital/c611ac8a-86f8-4962-b4dd-0832bc352c4f",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board orbital lists id c611ac8a-86f8-4962-b4dd-0832bc352c4f; workplaceType Hybrid; secondary []",
+  "loc_live": "New York",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "AI Ops Engineer (GTM) "
+ },
+ {
+  "company": "UFORCE",
+  "title": "GTM AI Builder",
+  "apply_url": "https://jobs.ashbyhq.com/uforce/aaeb3d97-0c99-48ec-b1b5-ef3cdbf63e8f",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board uforce lists id aaeb3d97-0c99-48ec-b1b5-ef3cdbf63e8f; workplaceType Remote; secondary ['United States | Remote', 'Europe | Remote']",
+  "loc_live": "United Kingdom | Remote",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "GTM AI Builder"
+ },
+ {
+  "company": "gigarev",
+  "title": "GTM Engineer",
+  "apply_url": "https://gigarev.com/careers/gtm-engineer/india",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://gigarev.com/careers/gtm-engineer/india, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "mentions remote",
+  "live_title": ""
+ },
+ {
+  "company": "LiveKit",
+  "title": "Staff GTM Systems Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/livekit/cbf7c302-9e6a-4f8d-8896-5be61ae908c1",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board livekit lists id cbf7c302-9e6a-4f8d-8896-5be61ae908c1; workplaceType Remote; secondary []",
+  "loc_live": "United States (Remote)",
+  "pay": "$216K \u2013 $292K \u2022 Offers Equity",
+  "remote": "remote",
+  "live_title": "Staff GTM Systems Engineer"
+ },
+ {
+  "company": "Heidi",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/heidihealth.com.au/710c20da-c65a-40e3-93b6-4d67ce0f6a9c",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-11"
+  ],
+  "dates": [
+   "2026-11-11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "not listed on Ashby board (closed or removed)",
+  "evidence": "ashby board heidihealth.com.au HTTP 200, id absent",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Automox",
+  "title": "Go-To-Market Engineer",
+  "apply_url": "https://job-boards.greenhouse.io/automox/jobs/5478171008",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Greenhouse board",
+  "evidence": "greenhouse api automox/5478171008 HTTP 200, updated 2026-11-10",
+  "loc_live": "Remote - US",
+  "pay": "150000-160000 USD",
+  "remote": "unknown",
+  "live_title": "Go-To-Market Engineer"
+ },
+ {
+  "company": "Planhat",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/planhat/659d1071-3218-4137-ad1a-fbcd5fe968ce",
+  "location": "London, England, United Kingdom",
+  "sources": [
+   "The Shortlist 2026-11-15",
+   "gtmjobs.xyz board"
+  ],
+  "dates": [
+   "2026-11-15",
+   "1d ago"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board planhat lists id 659d1071-3218-4137-ad1a-fbcd5fe968ce; workplaceType OnSite; secondary []",
+  "loc_live": "London",
+  "pay": "",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Halter",
+  "title": "GTM Engineer - Planning & Intelligence",
+  "apply_url": "https://jobs.ashbyhq.com/halter/400d2518-86ff-4f68-b40e-7bb30cc9da84",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15",
+   "gtmjobs.xyz board"
+  ],
+  "dates": [
+   "2026-11-15",
+   "2d ago"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board halter lists id 400d2518-86ff-4f68-b40e-7bb30cc9da84; workplaceType OnSite; secondary []",
+  "loc_live": "Auckland",
+  "pay": "",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Engineer - Planning & Intelligence"
+ },
+ {
+  "company": "Perplexity",
+  "title": "Growth GTM Engineer, Revenue Operations",
+  "apply_url": "https://jobs.ashbyhq.com/Perplexity/e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": true,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board Perplexity lists id e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda; workplaceType Hybrid; secondary ['Austin', 'New York City']",
+  "loc_live": "San Francisco",
+  "pay": "$175K \u2013 $235K \u2022 Offers Equity",
+  "remote": "remote",
+  "live_title": "Growth GTM Engineer, Revenue Operations"
+ },
+ {
+  "company": "Visia",
+  "title": "Go-to-Market Engineer",
+  "apply_url": "https://visia.ai/jobs/gtm-engineer",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 404)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "SPREAD AI",
+  "title": "GTM Engineer (f/m/d)",
+  "apply_url": "https://spread-gmbh.jobs.personio.de/job/2884561",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15",
+   "gtmjobs.xyz board"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://spread-gmbh.jobs.personio.de/job/2884561, JobPosting data on page",
+  "loc_live": "Berlin, Berlin, DE",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "GTM Engineer (f/m/d)"
+ },
+ {
+  "company": "First Media US",
+  "title": "Go-to-Market (GTM) Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4489297903",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "company real, role not checkable from LinkedIn guest page",
+  "evidence": "HTTP 200, final url https://www.linkedin.com/jobs/view/4489297903, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "Go-to-Market (GTM) Engineer at First Media US \u2014 United States | LinkedIn Jobs"
+ },
+ {
+  "company": "Leadpoet Labs",
+  "title": "Founding GTM Engineer",
+  "apply_url": "https://leadpoet.com/careers",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://leadpoet.com/careers, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Nxa Intelligence",
+  "title": "Founding GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4487808218",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "closed or expired on page",
+  "evidence": "HTTP 200, closed text: No longer accepting",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "Founding GTM Engineer at NXA Intelligence \u2014 Pakistan | LinkedIn Jobs"
+ },
+ {
+  "company": "Opvia.in",
+  "title": "AI GTM & RevOps Engineer (Clay & Instantly Specialist)",
+  "apply_url": "https://www.linkedin.com/jobs/view/4487465182",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "closed or expired on page",
+  "evidence": "HTTP 200, closed text: No longer accepting",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "AI GTM & RevOps Engineer (Clay & Instantly Specialist) at Opvia \u2014 Greater Kolkata Area | LinkedIn Jobs"
+ },
+ {
+  "company": "Partsbase Inc",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/partsbase/f6791ddf-d736-4ae3-9c2c-5481f01e65e1",
+  "location": "United States",
+  "sources": [
+   "The Shortlist 2026-11-15",
+   "gtmjobs.xyz board"
+  ],
+  "dates": [
+   "2026-11-15",
+   "1d ago"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board partsbase lists id f6791ddf-d736-4ae3-9c2c-5481f01e65e1; workplaceType Remote; secondary []",
+  "loc_live": "Remote-United States",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "SJH Group",
+  "title": "Go-to-Market Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4489943091",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 429)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Brite",
+  "title": "GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4488255383",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 429)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Chowbus",
+  "title": "Full Stack Engineer, GTM Systems (Built with and powered by AI)",
+  "apply_url": "https://job-boards.greenhouse.io/chowbus/jobs/8199735003",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Greenhouse board",
+  "evidence": "greenhouse api chowbus/8199735003 HTTP 200, updated 2026-11-17",
+  "loc_live": "Chicago",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "Full Stack Engineer, GTM Systems (Built with and powered by AI)"
+ },
+ {
+  "company": "Dext",
+  "title": "Senior Software Developer (Applied AI GTM)",
+  "apply_url": "https://jobs.ashbyhq.com/Dext-Careers/8f660a01-d9c4-4e74-b43f-6beb6bae1b6e",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board Dext-Careers lists id 8f660a01-d9c4-4e74-b43f-6beb6bae1b6e; workplaceType Remote; secondary []",
+  "loc_live": "Dext Bulgaria",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "Senior Software Developer (Applied AI GTM)"
+ },
+ {
+  "company": "Jazz",
+  "title": "AI GTM Engineer",
+  "apply_url": "https://www.comeet.com/jobs/jazz/6A.009/ai-gtm-engineer/70.578",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 200)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Mormedi",
+  "title": "GTM Engineer",
+  "apply_url": "https://www.careers-page.com/mormedi/job/3W7393X8",
+  "location": "Madrid, Community of Madrid, Spain",
+  "sources": [
+   "The Shortlist 2026-11-15",
+   "gtmjobs.xyz board"
+  ],
+  "dates": [
+   "2026-11-15",
+   "1d ago"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://www.careers-page.com/mormedi/job/3W7393X8, JobPosting data on page",
+  "loc_live": "Madrid, Spain",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Nivoda",
+  "title": "GTM System Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/Nivoda/252f79d0-cd36-4552-ade1-4582042fe0e0",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board Nivoda lists id 252f79d0-cd36-4552-ade1-4582042fe0e0; workplaceType Hybrid; secondary ['Remote - UK', 'Sweden', 'London']",
+  "loc_live": "United Kingdom",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "GTM System Engineer "
+ },
+ {
+  "company": "ChiroHD",
+  "title": "GTM Engineer",
+  "apply_url": "https://chirohd.breezy.hr/p/1c8fe50f9815-gtm-engineer",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://chirohd.breezy.hr/p/1c8fe50f9815-gtm-engineer, JobPosting data on page",
+  "loc_live": "US",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Securin Inc",
+  "title": "Lead GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4490005485",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-15"
+  ],
+  "dates": [
+   "2026-11-15"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "company real, role not checkable from LinkedIn guest page",
+  "evidence": "HTTP 200, final url https://www.linkedin.com/jobs/view/4490005485, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "Lead GTM Engineer at Securin Inc. \u2014 Chennai, Tamil Nadu, India | LinkedIn Jobs"
+ },
+ {
+  "company": "Endor Labs",
+  "title": "GTM Engineer",
+  "apply_url": "https://grnh.se/cv5hf4zg5us",
+  "location": "US remote",
+  "sources": [
+   "The Shortlist 2026-11-18",
+   "GTM Engineer Pulse 49"
+  ],
+  "dates": [
+   "2026-11-18",
+   "11-16"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://job-boards.greenhouse.io/endorlabs/jobs/4749829005?gh_src=cv5hf4zg5us, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "mentions remote",
+  "live_title": ""
+ },
+ {
+  "company": "Justworks",
+  "title": "Associate GTM Engineer",
+  "apply_url": "https://boards.greenhouse.io/justworks/jobs/8383270?gh_jid=8383270",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Greenhouse board",
+  "evidence": "greenhouse api justworks/8383270 HTTP 200, updated 2026-11-12",
+  "loc_live": "New York, New York",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "Associate GTM Engineer"
+ },
+ {
+  "company": "Genius AI",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/geniusai/c730cbe4-b8d1-4f51-b5fc-cee684075ca5",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board geniusai lists id c730cbe4-b8d1-4f51-b5fc-cee684075ca5; workplaceType Hybrid; secondary []",
+  "loc_live": "NYC",
+  "pay": "$150K \u2013 $170K",
+  "remote": "remote",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Sainapse",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/sainapse/a2359ef0-9eff-4cfa-baf5-acaa8c524980",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board sainapse lists id a2359ef0-9eff-4cfa-baf5-acaa8c524980; workplaceType OnSite; secondary []",
+  "loc_live": "San Francisco",
+  "pay": "$100K \u2013 $200K \u2022 0.2% \u2013 0.5%",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Vega",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/vegatech/9cf6e4fd-5063-4744-adac-d7d837c45b45",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board vegatech lists id 9cf6e4fd-5063-4744-adac-d7d837c45b45; workplaceType None; secondary []",
+  "loc_live": "New York, NY",
+  "pay": "$140K \u2013 $180K \u2022 Offers Equity",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Salesloft",
+  "title": "Senior GTM Engineer",
+  "apply_url": "https://www.salesloft.com/company/careers?gh_jid=8386104",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://www.salesloft.com/company/careers?gh_jid=8386104, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "DrWell Connect",
+  "title": "GTM Engineer, Growth",
+  "apply_url": "https://www.linkedin.com/jobs/view/4491106346",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "closed or expired on page",
+  "evidence": "HTTP 200, closed text: No longer accepting",
+  "loc_live": "",
+  "pay": "",
+  "remote": "mentions remote",
+  "live_title": "GTM Engineer, Growth at DrWell\u00ae Connect \u2014 United States | LinkedIn Jobs"
+ },
+ {
+  "company": "Fonio.Ai",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/fonio/f1b58a35-d9c9-43bb-958a-c1496329b991",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board fonio lists id f1b58a35-d9c9-43bb-958a-c1496329b991; workplaceType OnSite; secondary ['Vienna']",
+  "loc_live": "Remote",
+  "pay": "\u20ac65K \u2013 \u20ac95K \u2022 Offers Equity",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "HowNow",
+  "title": "GTM Engineer - Hybrid (UK)",
+  "apply_url": "https://careers.gethownow.com/jobs/8258068-gtm-engineer-hybrid-uk",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 410)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "CyberCare",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/cybercare/9ba24227-bfcb-4bce-b7c9-08480b217ee7",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board cybercare lists id 9ba24227-bfcb-4bce-b7c9-08480b217ee7; workplaceType OnSite; secondary []",
+  "loc_live": "Vilnius",
+  "pay": "",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "swipejobs",
+  "title": "GTM Engineer Internship",
+  "apply_url": "https://swipejobs.breezy.hr/p/ac1dcdc28b80-gtm-engineer-internship",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://swipejobs.breezy.hr/p/ac1dcdc28b80-gtm-engineer-internship, JobPosting data on page",
+  "loc_live": "North Sydney, NSW, AU",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "GTM Engineer Internship"
+ },
+ {
+  "company": "sun.store",
+  "title": "Growth Engineer / GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4490746176",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 429)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Belle.ai",
+  "title": "GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4490673945",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 429)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "MVP1 Ventures",
+  "title": "Go to market-GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4489552640",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "page not readable (HTTP 429)",
+  "evidence": "",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Nylon",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/nylon/680fc0f6-d81b-4f39-b62e-117583def599",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board nylon lists id 680fc0f6-d81b-4f39-b62e-117583def599; workplaceType OnSite; secondary []",
+  "loc_live": "Auckland",
+  "pay": "",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Olive AI",
+  "title": "Go-to-Market Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4490204525",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "company real, role not checkable from LinkedIn guest page",
+  "evidence": "HTTP 200, final url https://www.linkedin.com/jobs/view/4490204525, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "mentions remote",
+  "live_title": "Go-to-Market Engineer at Olive AI \u2014 India | LinkedIn Jobs"
+ },
+ {
+  "company": "Sellent",
+  "title": "Outbound Project Lead & GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4490736496",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "company real, role not checkable from LinkedIn guest page",
+  "evidence": "HTTP 200, final url https://www.linkedin.com/jobs/view/4490736496, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": "Outbound Project Lead & GTM Engineer at Sellent \u2014 Antwerp, Flemish Region, Belgium | LinkedIn Jobs"
+ },
+ {
+  "company": "Mews",
+  "title": "Senior GTM Engineer",
+  "apply_url": "https://www.mews.com/en/careers/jobs/4962426101?gh_jid=4962426101",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://www.mews.com/en/careers/jobs/4962426101?gh_jid=4962426101, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Crunchr",
+  "title": "GTM Engineer",
+  "apply_url": "https://crunchr.jobs.personio.com/job/2889663",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://crunchr.jobs.personio.com/job/2889663, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "REMATIQ",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/rematiq-gmbh/6f8c3e3f-f526-4cb7-89b3-e1cd807c66fc",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board rematiq-gmbh lists id 6f8c3e3f-f526-4cb7-89b3-e1cd807c66fc; workplaceType OnSite; secondary []",
+  "loc_live": "Berlin",
+  "pay": "",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "InEight",
+  "title": "Senior GTM Engineer",
+  "apply_url": "https://www.linkedin.com/jobs/view/4490766384",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "company real, role not checkable from LinkedIn guest page",
+  "evidence": "HTTP 200, final url https://www.linkedin.com/jobs/view/4490766384, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "mentions remote",
+  "live_title": "Senior GTM Engineer at InEight \u2014 United States | LinkedIn Jobs"
+ },
+ {
+  "company": "Aboon",
+  "title": "GTM Systems Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/aboon/d7e904cf-402c-4992-a0e1-7f20ac9a0ddd",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board aboon lists id d7e904cf-402c-4992-a0e1-7f20ac9a0ddd; workplaceType Remote; secondary []",
+  "loc_live": "United States",
+  "pay": "$115K \u2013 $145K \u2022 Offers Equity \u2022 Offers Bonus",
+  "remote": "remote",
+  "live_title": "GTM Systems Engineer"
+ },
+ {
+  "company": "Companycam",
+  "title": "GTM Systems Developer",
+  "apply_url": "https://jobs.ashbyhq.com/companycam/b6335f3d-853d-4e66-823f-2e09489738a1",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board companycam lists id b6335f3d-853d-4e66-823f-2e09489738a1; workplaceType Remote; secondary ['Headquarters']",
+  "loc_live": "Remote",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "GTM Systems Developer"
+ },
+ {
+  "company": "LeanScale",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/leanscale/347ca32c-272a-4bfe-b67a-ed517ee2cd6a",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board leanscale lists id 347ca32c-272a-4bfe-b67a-ed517ee2cd6a; workplaceType Remote; secondary []",
+  "loc_live": "United States",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Forgepoint",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/forgepoint/db69c972-8872-4943-8dc6-960e10a7e603",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board forgepoint lists id db69c972-8872-4943-8dc6-960e10a7e603; workplaceType OnSite; secondary []",
+  "loc_live": "New York City",
+  "pay": "$160K \u2013 $200K \u2022 $45K \u2013 $100K Equity",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "fal",
+  "title": "GTM Operations Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/fal-ai/11aa0f95-8496-4362-98f7-6b2b948f9597",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board fal-ai lists id 11aa0f95-8496-4362-98f7-6b2b948f9597; workplaceType None; secondary []",
+  "loc_live": "San Francisco",
+  "pay": "$150K \u2013 $180K \u2022 Offers Equity",
+  "remote": "onsite/unspecified",
+  "live_title": "GTM Operations Engineer"
+ },
+ {
+  "company": "Marqeta",
+  "title": "GTM Engineer",
+  "apply_url": "https://jobs.ashbyhq.com/marqeta-inc/54266b1f-83c0-45d5-9e7e-088a969586c1",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board marqeta-inc lists id 54266b1f-83c0-45d5-9e7e-088a969586c1; workplaceType Remote; secondary []",
+  "loc_live": "Remote - USA",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "GTM Base",
+  "title": "Senior GTM Engineer",
+  "apply_url": "https://join.com/companies/gtmbaseio/jobs/16902792-senior-gtm-engineer",
+  "location": "",
+  "sources": [
+   "The Shortlist 2026-11-18"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://join.com/companies/gtmbaseio/16958057-senior-gtm-engineer, JobPosting data on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "Senior GTM Engineer"
+ },
+ {
+  "company": "Legalist",
+  "title": "GTM Engineer",
+  "apply_url": "https://gtmjobs.xyz/jobs/gtm-engineer-legalist-recrzia9r47yhirrk",
+  "location": "New York, New York, United States",
+  "sources": [
+   "gtmjobs.xyz board"
+  ],
+  "dates": [
+   "2d ago"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://gtmjobs.xyz/jobs/gtm-engineer-legalist-recrzia9r47yhirrk, JobPosting data on page",
+  "loc_live": "New York, New York, US",
+  "pay": "",
+  "remote": "mentions remote",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Venn",
+  "title": "GTM Engineer",
+  "apply_url": "https://gtm-engineer-jobs.com/jobs/venn-gtm-engineer-47551730",
+  "location": "Remote U.S.",
+  "sources": [
+   "gtm-engineer-jobs.com"
+  ],
+  "dates": [
+   "Nov 17"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://gtm-engineer-jobs.com/jobs/venn-gtm-engineer-47551730, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Clera",
+  "title": "GTM Engineer",
+  "apply_url": "https://gtm-engineer-jobs.com/jobs/clera-gtm-engineer-b7b3ce84",
+  "location": "Singapore on-site",
+  "sources": [
+   "gtm-engineer-jobs.com"
+  ],
+  "dates": [
+   "Nov 17",
+   "Nov 16"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://gtm-engineer-jobs.com/jobs/clera-gtm-engineer-b7b3ce84, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Pragmatike",
+  "title": "GTM Engineer (Pacific Time)",
+  "apply_url": "https://gtm-engineer-jobs.com/jobs/pragmatike-gtm-engineer-pacific-time-ab6d458d",
+  "location": "US remote",
+  "sources": [
+   "gtm-engineer-jobs.com"
+  ],
+  "dates": [
+   "Nov 11",
+   "Nov 11"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://gtm-engineer-jobs.com/jobs/pragmatike-gtm-engineer-pacific-time-ab6d458d, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ },
+ {
+  "company": "Notion",
+  "title": "Growth Engineer, Startups & SMB",
+  "apply_url": "https://jobs.ashbyhq.com/notion/45f60d0e-e44f-40c5-985e-4096a8966860",
+  "location": "NYC",
+  "sources": [
+   "GTME Roundup 72"
+  ],
+  "dates": [
+   "11-17"
+  ],
+  "tier": "neighbour",
+  "company_known": false,
+  "status": "verified: listed on Ashby board",
+  "evidence": "ashby board notion lists id 45f60d0e-e44f-40c5-985e-4096a8966860; workplaceType Hybrid; secondary []",
+  "loc_live": "New York, New York",
+  "pay": "",
+  "remote": "remote",
+  "live_title": "Growth Engineer, Startups & SMBs"
+ },
+ {
+  "company": "Checkr",
+  "title": "GTM Engineer",
+  "apply_url": "https://job-boards.greenhouse.io/checkr/jobs/8246108",
+  "location": "Denver, Nashville, SF",
+  "sources": [
+   "GTME Roundup 72"
+  ],
+  "dates": [
+   "11-17"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Greenhouse board",
+  "evidence": "greenhouse api checkr/8246108 HTTP 200, updated 2026-11-10",
+  "loc_live": "Denver, Colorado, United States; Nashville, Tennessee, United States; San Francisco, California, United States",
+  "pay": "130000-153000 USD; 111000-130000 USD; 100000-118000 USD",
+  "remote": "unknown",
+  "live_title": "GTM Engineer"
+ },
+ {
+  "company": "Tutor Intelligence",
+  "title": "GTM Engineer / Builder",
+  "apply_url": "https://jobs.lever.co/tutorintelligence/3f819be3-461c-4081-a2f1-52f21adaae47",
+  "location": "Massachusetts",
+  "sources": [
+   "GTME Roundup 72"
+  ],
+  "dates": [
+   "11-17"
+  ],
+  "tier": "core",
+  "company_known": false,
+  "status": "verified: listed on Lever",
+  "evidence": "lever api HTTP 200",
+  "loc_live": "Watertown, MA",
+  "pay": "",
+  "remote": "onsite",
+  "live_title": "GTM Builder / Engineer"
+ },
+ {
+  "company": "ZoomInfo",
+  "title": "Senior GTM Engineer, Professional Services",
+  "apply_url": "https://www.zoominfo.com/careers/jr108255/senior-gtm-engineer-professional-services?gh_jid=8903581002",
+  "location": "",
+  "sources": [
+   "GTM Jobs issue 21"
+  ],
+  "dates": [
+   "11-16"
+  ],
+  "tier": "core",
+  "company_known": true,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://www.zoominfo.com/careers/jr108255/senior-gtm-engineer-professional-services?gh_jid, JobPosting data on page",
+  "loc_live": "Waltham, Massachusetts, US",
+  "pay": "108500-170500 USD",
+  "remote": "unknown",
+  "live_title": "Senior GTM Engineer (Professional Services)"
+ },
+ {
+  "company": "Dust",
+  "title": "Growth Engineer",
+  "apply_url": "https://gtm-engineer-jobs.com/jobs/ashby-3d40a4e8-4d40-42b5-80b1-6940ea3b6649",
+  "location": "New York onsite",
+  "sources": [
+   "GTM Engineer Pulse 49"
+  ],
+  "dates": [
+   "11-16"
+  ],
+  "tier": "neighbour",
+  "company_known": true,
+  "status": "verified (page live)",
+  "evidence": "HTTP 200, final url https://gtm-engineer-jobs.com/jobs/ashby-3d40a4e8-4d40-42b5-80b1-6940ea3b6649, title text on page",
+  "loc_live": "",
+  "pay": "",
+  "remote": "unknown",
+  "live_title": ""
+ }
+]

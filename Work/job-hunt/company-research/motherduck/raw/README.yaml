@@ -1,0 +1,5 @@
+checked: '2026-11-14'
+files:
+  ashby-board.json: Ashby public job board interface for MotherDuck with compensation, fetched 2026-11-14. Six listed roles.
+not_saved: Home page, blog front page, case studies page and careers page were fetched and read as text but not saved. Pricing page read through a page fetch summary.
+note: The apply page renders by script; a page fetch returned only the title.

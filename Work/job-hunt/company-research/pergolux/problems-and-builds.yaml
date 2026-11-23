@@ -1,0 +1,152 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size plus impact (decision 237). Difficulty and Rahul's experience never lower a rank. All are conditional, not proven failures. Problem ids stay fixed.
+problems:
+- id: pg-p01
+  rank: 1
+  problem: The sales engine may lose revenue between lead and order across markets and tiers, so revenue per worked sales hour may be lower than it could be
+  size: 5
+  size_reason: Touches the core revenue path of a direct to consumer company that sells by phone and message in every market
+  impact: 5
+  impact_reason: The company itself names more revenue per worked hour, less leakage and lower cost per sale as the aim of a new hire
+  label: claimed (posting), inferred
+  lenses: stated by the company; hiring signals; measurement blind spots
+  rival_explanations: Leakage is small and the role is optimisation; the company already measures it
+  disproving_evidence: A baseline showing conversion and revenue per worked hour already at target
+- id: pg-p02
+  rank: 2
+  problem: Delivery waits, missing parts and hard to reach complaint handling may suppress conversion and reviews
+  size: 4
+  size_reason: Reported in Germany, Switzerland and Denmark; touches the post sale stage of the biggest segments
+  impact: 5
+  impact_reason: Reviews are a trust signal for a high ticket purchase; a loss here affects every market
+  label: claimed by anonymous reviewers
+  lenses: customer words first hand; operational fragility
+  rival_explanations: Peak season backlog since cleared; a small share of 2,558 reviews
+  disproving_evidence: Current lead time and complaint rates
+  note: Outside a go-to-market engineer's data access; no build proposed
+- id: pg-p03
+  rank: 3
+  problem: A multi market HubSpot portal with several telephony and messaging tools may produce fragmented records, duplicate contacts and inconsistent per market rules
+  size: 4
+  size_reason: Every market and every representative works in the same portal
+  impact: 4
+  impact_reason: Poor records weaken routing, call outcome logging, reporting and bonus data
+  label: inferred from the first posting
+  lenses: operational fragility; stated by the company
+  rival_explanations: The portal is in good order and the role is routine maintenance
+  disproving_evidence: A recent data quality audit result
+- id: pg-p04
+  rank: 4
+  problem: Seasonal peaks may leave tiers under or over covered because capacity across Tier 1, Tier 2, showrooms and Customer Service fallback is planned monthly
+  size: 4
+  size_reason: Covers all sales capacity and an outsourced partner contract
+  impact: 4
+  impact_reason: Coverage affects both missed leads and idle paid hours; hiring and partner volume decisions follow from it
+  label: inferred from the second posting
+  lenses: stated by the company; seasonality of a weather product
+  rival_explanations: A spreadsheet plan works well
+  disproving_evidence: A plan versus actual coverage history within a narrow margin
+- id: pg-p05
+  rank: 5
+  problem: Lead to order attribution and the handover from marketing to sales may not be defined consistently across markets
+  size: 3
+  size_reason: One important funnel stage
+  impact: 4
+  impact_reason: Bonus, budget allocation and lead priority depend on it
+  label: inferred (marketing posting and both sales postings)
+  lenses: hiring signals; measurement blind spots
+  rival_explanations: Normal growth stage work
+  disproving_evidence: An agreed attribution policy in use
+- id: pg-p06
+  rank: 6
+  problem: Tailormade pergolas may be under sold because custom sizing and quoting are hard to do at scale
+  size: 3
+  size_reason: One category but about 70 percent of market demand per the company
+  impact: 4
+  impact_reason: Could change revenue mix and margin
+  label: claimed (posting)
+  lenses: stated by the company; segment mismatch
+  rival_explanations: Margin or delivery time makes the category unattractive by design
+  disproving_evidence: Tailormade conversion and margin figures
+- id: pg-p07
+  rank: 7
+  problem: Bonus calculations for Sales Leads, Tier 2 representatives and the Tier 1 partner may rely on manual builds, risking payout errors and disputes
+  size: 3
+  size_reason: One team's recurring monthly and quarterly work
+  impact: 3
+  impact_reason: Errors cost money and trust but are bounded
+  label: inferred
+  lenses: operational fragility
+  rival_explanations: Already largely automated with a human check
+  disproving_evidence: Error log or the current calculation process
+- id: pg-p08
+  rank: 8
+  problem: Public facts (headcount, markets, headquarters, revenue scale) conflict
+  size: 2
+  size_reason: Affects candidates and press only
+  impact: 2
+  impact_reason: Small trust cost
+  label: observed conflict
+  lenses: trust and proof
+  rival_explanations: Different dates and definitions
+  disproving_evidence: A single dated company statement
+builds:
+  selection_note: Builds follow rank except that rank 2 gets none because it needs logistics data. Rank 3 and rank 4 tie on score; both are proposed. No build is promised as needed; each starts with the data that would settle the problem.
+  proposals:
+  - problem: pg-p01
+    title: Lead to order leakage and revenue per worked hour monitor
+    what_it_is: A pipeline that reads HubSpot lead, call and order events (Aircall outcomes, Shopify orders), builds the funnel from lead to contact to qualification to draft order to order by market, tier, channel and representative, computes revenue per worked hour with stated definitions, and writes a monthly list of three to five findings each with an owner and action.
+    current_workflow: unknown; the posting describes it as to be built
+    inputs_and_access: HubSpot export, Aircall call log, Shopify orders, shift hours; none public
+    what_is_hard: Joining leads to orders across identities (phone, email, draft orders), defining worked hours with an outsourced partner, and separating conversion changes from lead mix changes
+    outputs: Weekly leakage table by stage, monthly findings, a definition document
+    why_over_manual: A manual monthly report cannot rerun with new definitions or split by tier
+    decision_rule: A stage is flagged when conversion drops against its own market tier baseline by more than a threshold set from history; the threshold comes from data
+    failure_modes: Identity mismatches; seasonal swings read as leakage; fixed by comparing with the same weeks of the previous year
+    success_measure: Revenue per worked hour and cost per sale; baseline unknown
+    stop_condition: Real data shows leakage below the noise of the measure
+    data_levels: Real company data is the only level that proves need. Public proxies do not exist for the internal funnel. Synthetic events (labelled synthetic) test only that rules run and replay.
+    tests:
+      commercial: needs real baseline; a pass does not prove incremental revenue
+      policy: compare the flag rule against a simple fixed threshold on synthetic and later real data
+      technical: replay gives identical findings; recovers from duplicate events
+    learning_needed: HubSpot data model and application programming interface, Aircall events, Snowflake and Looker, funnel statistics
+  - problem: pg-p04
+    title: Seasonal capacity and coverage planner for tiers
+    what_it_is: A model that takes forecast lead volume by market and season, answering speed, handling time and shift patterns per tier, and outputs coverage needed, gaps, and a plan versus actual view with scenarios for peak weeks.
+    current_workflow: unknown; monthly refresh per the posting
+    inputs_and_access: Historic lead and call volumes, staffing rosters, partner contract terms; none public
+    what_is_hard: Forecasting a weather driven lead curve with few seasons of data; modelling the outsourced partner's flexibility
+    outputs: Monthly coverage table, peak season plan, early flags for hiring or partner volume change
+    why_over_manual: Scenario reruns and plan versus actual tracking are slow in a spreadsheet
+    decision_rule: Flag a tier when forecast load exceeds planned coverage by a margin set from past service levels
+    failure_modes: Forecast misses on weather shocks; handled by wider intervals and weekly refresh
+    success_measure: Share of hours matched to demand; baseline unknown
+    stop_condition: The existing spreadsheet plan already stays within a narrow margin of actual
+    data_levels: Real data only proves need; synthetic seasonal series prove only that the model runs
+    tests:
+      commercial: need real plan versus actual history
+      policy: beats a last year same week rule
+      technical: reproducible forecasts and plan files
+    learning_needed: Time series basics, queueing basics, workforce planning
+  - problem: pg-p03
+    title: Multi market HubSpot data quality and routing audit
+    what_it_is: A repeatable audit that scores duplicates, missing fields, wrong owners, stale tasks and inactive workflows per market, with a fix queue and a change log.
+    current_workflow: unknown; hygiene programme described in the intern posting
+    inputs_and_access: HubSpot admin read access
+    what_is_hard: Merging duplicates safely and resolving which system owns each property
+    outputs: Per market quality score and fix queue
+    why_over_manual: Manual audits are periodic and not comparable across markets
+    decision_rule: Records are merged automatically only above a stated match confidence; the rest go to a person
+    failure_modes: Wrong merges; protected by dry run and rollback list
+    success_measure: Duplicate and missing field rates; baseline unknown
+    stop_condition: Audit shows rates already low
+    data_levels: As above; a free HubSpot developer account can hold synthetic records only
+    tests:
+      commercial: need real portal rates
+      policy: compare with simple exact match rule
+      technical: dry run reproducibility
+    learning_needed: HubSpot administration, deduplication methods
+rahul_fit:
+  note: Evidence tier for claims about Rahul is not applicable; this is a fit map, not a claim about a person. No readiness assessment made. The first role asks for 3 to 5 plus years; the second asks for proven experience without a year count. Both ask for HubSpot, Aircall or similar and integration experience. Rahul has no stated company experience. Sending is his step; the first role asks for a short note on a project he is proud of, so a built and explained project would meet the ask.
+  learning_gaps: HubSpot administration, Aircall configuration, Shopify data, integration platform tools such as Make, Zapier and n8n, Snowflake and Looker, German language is a plus

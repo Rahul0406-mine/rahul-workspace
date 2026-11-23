@@ -1,0 +1,27 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open now
+  attack: The board might be cached, or the posting may be closed on the apply side
+  result: Board queried live on 2026-11-19, isListed true, published 2026-11-13. The apply page returned HTTP 200 but the form was not read, so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: The role is hybrid in San Francisco
+  attack: The remote flag is true, which could mean remote is allowed
+  result: Two board fields conflict (Hybrid, remote true) and the text states no office days. Cannot decide. Stays unknown, with hybrid as working reading. Location does not reject the role either way.
+  status: unresolved
+- conclusion: The revenue and valuation figures are roughly right
+  attack: Figures come from press and estimators; one source dates a billion in November 2026 loosely
+  result: Sources conflict on valuation (20 to 21 billion, talks above 30 billion) and revenue (450 million in March, 750 million in August, 1 billion estimate). No primary source. Use as order of magnitude only.
+  status: weak
+- conclusion: Perplexity is building out enterprise go-to-market, so a GTM Engineer is needed
+  attack: The six person team figure is from March; the board might list roles that never get filled, and many roles could be evergreen
+  result: Board shows several enterprise roles published October to November 2026 (account executives, sales managers, enablement), which supports growth. Evergreen postings cannot be excluded.
+  status: holds, inferred
+- conclusion: Rahul is below the experience bar
+  attack: The text says language depth matters less than judgment and builds with AI; maybe the years are flexible
+  result: The years requirement is stated twice (4+ overall, 2+ on enrichment and routing systems). No wording suggests flexibility. The gap holds; whether to apply anyway is Rahul's choice and applications are deferred per earlier decisions.
+  status: holds
+- conclusion: Legal disputes are a problem for enterprise sales
+  attack: Sources are aggregators and disagree on the appeal outcome
+  result: Existence of suits is consistent across sources; impact on enterprise deals is not shown by any source. Keep as a weak conditional risk.
+  status: weak

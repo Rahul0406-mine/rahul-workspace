@@ -1,0 +1,23 @@
+company: FastForward
+role_title: "GTM Engineer (feed title: GTM Engineer - Clay)"
+link: https://www.ff.tech/careers/gtm-engineer/
+found_date: '2026-11-04'
+source: The Shortlist (feed record); page read directly 2026-11-14
+open_now: 'yes per page ("Now hiring", apply links shown), no closing date and no posting date shown; employer publication date unknown'
+location_and_remote: 'Remote, country not stated on the page. India eligibility unknown. The company seems based in Minneapolis (Clay listing); hours and timezone not stated. Location does not reject (decision 207).'
+title_check: 'pass under decision 210 by responsibilities and tools: Clay workflows, outbound, enrichment, integrations, dashboards; title is GTM Engineer'
+pay: 'no figure; base plus performance bonus, equity, health benefits, retirement plan, flexible time off (claimed)'
+employment_type: full time, client-facing at an agency; contract roles also listed on the careers page
+years_asked: '3 to 5 years (stated twice) plus 2 years designing and integrating systems. The feed record earlier said 5 years in its fit read; the posting says 3 to 5.'
+apply_method: 'email resume or LinkedIn to the company information address; no form, no contact person named; drafts only, Rahul sends'
+fit_notes:
+- 'Responsibilities match the target vertical (Clay, outbound, enrichment, routing, dashboards, integrations, multi-agent workflows)'
+- 'Experience asked is above what Rahul has; Rahul has no client delivery history in this field (gap, not a rejection)'
+- 'Posting asks for "real-world examples" of artificial intelligence system orchestration, so proof of work (built Clay and agent workflows) is the entry ticket'
+red_flags:
+- 'Company seven months old, no named clients, funding unconfirmed'
+- 'Country, hours, pay and contract terms not stated'
+- 'Client-facing advisory work asked of a first-time field entrant'
+verdict: needs clarification
+verdict_reason: 'Right work, open now, remote, but a young agency with thin public proof and an experience ask above Rahul. Research case; applications stay deferred (decision 221). Ask: hours, country eligibility and pay before any draft.'
+checked: '2026-11-14'

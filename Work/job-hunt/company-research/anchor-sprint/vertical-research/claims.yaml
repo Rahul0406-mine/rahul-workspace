@@ -1,0 +1,122 @@
+claims:
+- id: claim-1
+  statement: Technology sourcing, provisioning and consulting, alongside agent development, training and managed
+    artificial intelligence services.
+  entity: Anchor Sprint
+  source: https://www.anchorsprint.com/careers/gtm-engineer/
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-2
+  statement: Company pages describe agent development, managed Claude services, training and enterprise technology
+    offers. Team size, funding, revenue and independently confirmed customer outcomes remain unknown.
+  entity: Anchor Sprint
+  source: https://www.anchorsprint.com/
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-3
+  statement: Employer page states full-time, hybrid in Shah Alam, Selangor. Work covers request clarification, supplier
+    pricing, quoting, ordering, payment and renewals, followed by automation. It asks for shipped automations and
+    numerical accuracy; named tools include Claude, n8n, Make and Power Automate. Base plus commission is stated
+    without amounts. Sponsorship is not stated.
+  entity: Anchor Sprint
+  source: https://www.anchorsprint.com/careers/gtm-engineer/
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-4
+  statement: This is a sourcing and commercial operations builder role. Assess responsibilities rather than assuming
+    outbound acquisition from the title.
+  entity: Anchor Sprint
+  source: https://www.anchorsprint.com/careers/gtm-engineer/
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: rival-1
+  statement: 'SoftwareOne: Software procurement, subscription optimization and cloud services in Malaysia'
+  source: https://www.softwareone.com/en-my
+  evidence_type: claimed
+  retrieval_state: opened and read via web tool
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/anchor-sprint/company-research/anchor-sprint/raw/web-read-83550903.json
+- id: rival-2
+  statement: 'Crayon Malaysia: IBM software licensing and services, listed in IBM partner directory'
+  source: https://www.ibm.com/partnerplus/directory/company/8077
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Partner-sourced offer overlap; ownership relationship with SoftwareOne needs current verification,
+    so not counted as an independent competitor
+- id: rival-3
+  statement: 'SRKK: Microsoft services, automation, data services and enterprise hardware'
+  source: https://www.srkk.com/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: rival-4
+  statement: 'Ingram Micro Malaysia: Technology distribution and reseller support'
+  source: https://my-corp.ingrammicro.com/about-us/become-a-reseller
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: May be upstream channel partner rather than direct end-customer rival; relationship to Anchor unknown
+- id: rival-5
+  statement: 'Century Software: Microsoft cloud, productivity and security reseller in Malaysia'
+  source: https://mobapp-bak.klsescreener.com/v2/announcements/view/11662953
+  evidence_type: excerpt
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Exchange-announcement copy found; original company announcement not opened
+- id: rival-6
+  statement: 'Maxis: Cloud-solution channel candidate from Microsoft partner announcement'
+  source: https://news.microsoft.com/en-my/2015/09/22/microsoft-malaysias-cloud-solution-provider-program-mints-seven-new-partners/
+  evidence_type: excerpt
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Historical 2015 partner source only; current offer not certified
+- id: rival-7
+  statement: 'Shinjiru: Cloud channel candidate from Microsoft partner announcement'
+  source: https://www.shinjiru.com.my/
+  evidence_type: unknown
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Current owning-page access forbidden; retain as research lead
+- id: rival-8
+  statement: 'Direct vendor purchase: Customer contracts directly with software or hardware vendor'
+  source: null
+  evidence_type: inferred
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Substitute; reseller service and pricing economics differ
+- id: rival-9
+  statement: 'Internal procurement: Customer handles sourcing, licences and renewals'
+  source: null
+  evidence_type: inferred
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Substitute, not stage peer
+- id: customer-evidence
+  statement: Sortlist listing was read and says no reviews yet. It is a directory observation, not proof that Anchor
+    has no customers or poor satisfaction. Search for Anchor customer reviews found company and directory pages
+    but no independent customer narrative read in this pass.
+  source: https://www.sortlist.com/es/agency/anchor-sprint-sdn-bhd
+  evidence_type: customer-source result or explicit limitation
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read via web tool
+  limitation: No general outcome prevalence established.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/anchor-sprint/company-research/anchor-sprint/raw/web-read-1218861798.json

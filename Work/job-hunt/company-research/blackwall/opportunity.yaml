@@ -1,0 +1,18 @@
+company: Blackwall
+role_title: GTM Engineer
+link: https://careers.blackwall.com/jobs/8688067-gtm-engineer
+found_date: '2026-11-09'
+source: gtmjobs.xyz; read on the company's own Teamtailor board 2026-11-13
+location_and_remote: Board says Remote - Europe, fully remote (stored record said Tallinn, Estonia; the board is the owning source)
+title_check: 'pass: GTM Engineer'
+pay: not stated in the posting
+fit_notes:
+- Asks for strong experience building production ready artificial intelligence solutions, hands on data science (propensity to buy scoring, model validation), Python and SQL, deep HubSpot knowledge and Clay or comparable tools; Rahul reports basic, mostly assisted coding and no employment (gap)
+- 'Role is the outbound growth engine: targeting, enrichment, personalised messaging, multichannel sequences, HubSpot data, reporting'
+red_flags:
+- 'Region restricted remote: Europe only; India eligibility not stated and probably not allowed without an exception (restriction to record, not a rejection)'
+- Posting says experienced and asks for production evidence
+- Application form loads by script and was not opened; applicant count, posting date and contact rule unknown
+verdict: needs clarification
+verdict_reason: Strong company and the role matches the GTM Engineer title, but region and technical bar are gaps. Research case only. Applications deferred (decision 221).
+tracker_row: blackwall

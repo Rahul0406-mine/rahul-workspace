@@ -1,0 +1,26 @@
+company: Fleetio
+legal_name: Rarestep, Inc.
+domain: fleetio.com
+checked: '2026-11-13'
+facts:
+- id: fl-01
+  fact: Fleet maintenance and optimization software; founded 2012 (one database says 2011); headquarters Birmingham, Alabama, remote friendly since 2012; founder Tony Summerville is executive chairman; chief executive Jon Meachin since May 2023; chief revenue officer Tyson Goeltz
+  label: claimed
+- id: fl-02
+  fact: Series D of over 450 million dollars announced 2025-03-25, co-led by Elephant and Growth Equity at Goldman Sachs Alternatives, with the acquisition of Auto Integrate; combined business valued at over 1.5 billion dollars; Series C 144.7 million dollars in 2023; total raised 621 to 624 million dollars (two databases differ)
+  label: claimed, company release plus databases
+- id: fl-03
+  fact: 'Scale: homepage ''Powering 1,000,000+ Fleet Assets''; July 2026 release says 8,500+ fleets and 8 million+ assets across its maintenance ecosystem; March 2025 said 7,500 fleets in 100+ countries; 2023 said nearly 6,000 customers and 260 employees; the posting record says 201 to 500 employees'
+  label: claimed, definitions differ
+- id: fl-04
+  fact: 'Growth claims: over 45 percent year over year in 2023, over 50 percent per a 2023 release; Deloitte Fast 500 and Inc. 5000 listings'
+  label: claimed
+- id: fl-05
+  fact: 'Pricing page 2026-11-13: Essential 4 dollars per vehicle per month billed annually (5 monthly), Professional 7, Premium 10 (all assume a five asset band); 14 day free trial, no card; Tools add on from about 0.50 dollars per piece per month; programming interface limits 50 requests a minute on one tier and 250 on the top tier; a five vehicle minimum is reported by two reviewers'
+  label: observed
+- id: fl-06
+  fact: 'Product: maintenance, inspections, work orders, parts, fuel, reporting, a Maintenance Shop Network (80,000+ shops on the homepage, 110,000 to 140,000+ in releases), AI Service Advisor (open beta 2026-03-11), no native live GPS; integrates telematics providers including Samsara, Geotab, Motive and Verizon Connect'
+  label: observed and claimed
+- id: fl-07
+  fact: 'Open roles on the board 2026-11-13: 21, including GTM Systems Engineer, Outbound Sales Development Manager, Sales Development Representative, two Account Executives, Regional Sales Manager, Partner Development Manager, Senior Applied Data Scientist (Fleet Intelligence), Senior Forward Deployed Engineer, two Growth software engineers, Staff Product Manager (Connected Ecosystem)'
+  label: observed

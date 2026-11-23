@@ -1,0 +1,26 @@
+checked: '2026-11-14'
+claims:
+- {id: el-01, claim: The GTM Engineer role is open, posted 5 November 2026, closing 26 December 2026, Sydney, permanent full time, evidence: observed, source: s-01}
+- {id: el-02, claim: The apply button leads to a sign-in or account creation page; the form was not read, evidence: observed, source: s-01}
+- {id: el-03, claim: Company sells cloud HR, payroll and workforce management software to Australian and New Zealand mid-sized organisations, evidence: claimed (company site), source: s-03}
+- {id: el-04, claim: 2,000+ Australian and New Zealand companies; over 1.2 million users on the site, more than one million end users in the posting, evidence: claimed, source: 's-01, s-03'}
+- {id: el-05, claim: Founded 2002, evidence: claimed (posting), source: s-01}
+- {id: el-06, claim: ELMO was delisted from the Australian Securities Exchange on 24 February 2023 after a K1 Investment Management takeover at 4.85 dollars per share; it is not a listed company now, evidence: claimed by several independent search results, source: s-06}
+- {id: el-07, claim: Takeover value reported as about 486 to 490 million Australian dollars and as 319 million by another source, evidence: conflict (el-07-conflict), source: s-06}
+- {id: el-07-conflict, claim: Joins el-07 sources; different currency or equity versus enterprise value may explain it, not verified, evidence: unknown, source: s-06}
+- {id: el-08, claim: Posting record says funding listed company and employees 616; the first is out of date (el-06); the second has no source, evidence: inferred from record, source: current-postings.jsonl}
+- {id: el-09, claim: The company calls itself The Complete AI Workforce Platform with modules Hire, Schedule, Pay, Develop, Plan, HR Core, Insights, Survey, Rewards, Wellbeing, evidence: claimed, source: s-03}
+- {id: el-10, claim: A 2025 Forrester Total Economic Impact study (company says independent) found 129 percent return on investment over three years, payback under six months, 1.2 million dollars value; commissioned study so interested, evidence: claimed, source: s-03}
+- {id: el-11, claim: Joseph Lyons is called President in 2026 material and CEO in older material, evidence: conflict (el-11-conflict), source: s-11}
+- {id: el-11-conflict, claim: Joins title claims for Joseph Lyons, evidence: unknown, source: s-11}
+- {id: el-12, claim: Datapay (Datacom New Zealand payroll) partnered with ELMO on 12 February 2026, evidence: claimed, snippet only, source: s-07}
+- {id: el-13, claim: ELMO 2026 HR Industry Benchmark says 93 percent of HR teams use artificial intelligence and 15 percent call it truly transformative, evidence: claimed by company, snippet, source: s-11}
+- {id: el-14, claim: Employment Hero is the most named rival on directories; private; Series F of 263 million dollars; valuation just under 2 billion; over 650 million raised, evidence: claimed by company blog via snippet, source: s-10}
+- {id: el-15, claim: Directories name Workday, Dayforce, Humanforce, HiBob, Rippling, BambooHR, Deputy, PageUp, Culture Amp, Enboarder as alternatives; lists disagree and are not Australian market share, evidence: claimed by aggregators, source: s-08}
+- {id: el-16, claim: Capterra rates ELMO 4.5 from 248 reviews; G2 about 60 reviews, evidence: claimed by review sites, snippet, source: s-09}
+- {id: el-17, claim: Reviewers report some HR Core fields (gender, employment type) not transferring to ELMO Payroll; recruitment module needs attention; slow loading; no mobile app. Four or five statements, small sample, one G2 review marked incentivised, evidence: independent customer statements, snippet, source: s-09}
+- {id: el-18, claim: Posting says go-to-market signals sit in disconnected tools and reach reps as noise; reps spend too much of the day working out who to call, evidence: observed requested work and company claim, source: s-01}
+- {id: el-19, claim: The role owns process maps, scoring, routing and automation for New Business sales, but production CRM changes are approved by Growth Systems and Revenue Operations, integration patterns by a Lead Enterprise Solutions Architect, metrics by Revenue Analytics and Data Foundations; sales leadership owns adoption, evidence: observed, source: s-01}
+- {id: el-20, claim: Baselines for rep productivity are to be set in the first 90 days, so no baseline exists in public, evidence: observed in posting, source: s-01}
+- {id: el-21, claim: The posting names Australian, New Zealand and United Kingdom privacy and anti-spam obligations, which hints at United Kingdom outbound or data, evidence: inferred, source: s-01}
+- {id: el-22, claim: Posting says hybrid work set up in benefits; no remote or India statement, evidence: observed, source: s-01}

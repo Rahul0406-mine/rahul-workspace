@@ -1,0 +1,47 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  what: Halter home page, halterhq.com
+  how_read: fetch tool summary (page converted, then summarised by a small model); not verbatim
+  date: 2026-11-19
+- id: s-02
+  what: Halter job board on Ashby, 265 postings with department, location, workplace type, published date, listed flag and some compensation
+  how_read: read in full as structured data
+  url: https://api.ashbyhq.com/posting-api/job-board/halter
+  date: 2026-11-19
+- id: s-03
+  what: Saved posting description for GTM Engineer - Planning & Intelligence
+  how_read: read in full from Work/job-hunt/job-postings/current-postings.jsonl
+  date: 2026-11-19
+- id: s-04
+  what: Series E coverage, 2026-03-24 (The Next Web article via fetch summary; Blackbird, agtech and beef trade headlines as search excerpts)
+  url: https://thenextweb.com/news/halter-series-e-virtual-fencing-cattle
+  how_read: fetch summary for The Next Web; excerpts for others
+- id: s-05
+  what: Job page for the role (jobs.ashbyhq.com)
+  how_read: fetch returned the title only (page is script rendered); the application form was not seen
+- id: s-06
+  what: TechCrunch interview with founder Craig Piggott, 2026-04-04
+  url: https://techcrunch.com/2026/04/04/unpacking-peter-thiels-big-bet-on-solar-powered-cow-collars
+  how_read: fetch summary
+- id: s-07
+  what: Revenue, annual recurring revenue and headcount estimates from third party profile sites and search excerpts (Silicon Valley Investclub, CB Insights, NZ Herald, valuation blogs)
+  how_read: search excerpts only; weak
+- id: s-08
+  what: Virtual fencing price comparisons from university extension tables and vendor blogs
+  how_read: search excerpts only; tables garbled; conflicting
+- id: s-09
+  what: Halter careers page
+  url: https://www.halterhq.com/careers
+  how_read: fetch summary
+- id: s-10
+  what: Rival knowledge (Vence, Nofence, eShepherd, Monil, dairy collars)
+  how_read: search excerpts for Vence, Nofence, eShepherd, Monil and Grazemate; other names from general knowledge, marked unverified
+not_reached:
+- Application form
+- Halter blog and stories pages (404 at the paths tried: /blog, /stories)
+- Halter posts on LinkedIn and X, YouTube (not reachable by the fetch tool)
+- Reddit, farm forums, farmer reviews of collar reliability or support
+- Any primary statement of revenue, annual recurring revenue, headcount or pricing
+- Employee reviews
+- Fortune, Blackbird and New Zealand Herald articles (excerpts only)

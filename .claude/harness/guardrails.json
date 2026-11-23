@@ -2,19 +2,6 @@
   "permission_words": {
     "words": [
       {
-        "id": "place",
-        "phrases": [
-          "place them"
-        ],
-        "voice_spellings": [
-          "place them all",
-          "plays them",
-          "place em"
-        ],
-        "slash": "/place",
-        "lifts": "writes and moves in live paths, including replacing a file as part of a placement"
-      },
-      {
         "id": "delete",
         "phrases": [
           "delete it"
@@ -59,7 +46,7 @@
           "open the archives"
         ],
         "slash": null,
-        "lifts": "reads under archive/ and repos/"
+        "lifts": "reads under .machine/archive/"
       },
       {
         "id": "plan",
@@ -143,10 +130,11 @@
   },
   "live_paths": {
     "not_live": [
-      "(?i)^Building(/|$)",
-      "(?i)^chats(/|$)",
-      "(?i)^archive/Building Archive(/|$)",
-      "(?i)^archive/records/(decisions|parked)-archive\\.jsonl$",
+      "(?i)^\\.machine/Building(/|$)",
+      "(?i)^brain/MACHINE(/|$)",
+      "(?i)^\\.machine/chats(/|$)",
+      "(?i)^\\.machine/archive/Building Archive(/|$)",
+      "(?i)^\\.machine/archive/records/(decisions|parked)-archive\\.jsonl$",
       "(?i)(^|/)scratchpad(/|$)",
       "(?i)(^|/)AppData/Local/Temp(/|$)"
     ]
@@ -221,28 +209,19 @@
       ]
     },
     {
-      "id": "GUARD-12",
-      "name": "Archive and repos stay closed",
+      "id": "GUARD-21",
+      "name": "brain/HUMAN is Rahul's, read only",
       "tools": [
-        "Read",
-        "Grep",
-        "Glob",
+        "Write",
+        "Edit",
+        "MultiEdit",
+        "NotebookEdit",
         "Bash",
         "PowerShell"
       ],
       "action": "block",
-      "reason": "WORKSPACE GUARD: archive and repos stay closed. Only archive/archive.yaml, repos/repos.yaml and the two record archives may be read. Rahul lifts this with the permission word \"open the archive\".",
-      "path_patterns": [
-        "(?i)^(archive|repos)(/|$)"
-      ],
-      "text_patterns": [
-        "(?i)\\b(?:cat|type|get-content|gc|select-string|sls|grep|rg|head|tail|less|more)\\b[^|;&\\r\\n]*?(?<![\\w./!-])(?:\\./|[a-z]:/[^\\s'\"|;&]*?/)?(?:archive|repos)/[^'\"|;&\\r\\n]*",
-        "(?i)\\b(?:copy-item|copy|cp)\\s+(?:-\\S+\\s+)*['\"]?(?:\\./|[a-z]:/[^\\s'\"|;&]*?/)?(?:archive|repos)/[^'\"|;&\\r\\n]*"
-      ],
-      "exceptions": [
-        "(?i)(^|[\\s/'\"])(archive/archive\\.yaml|repos/repos\\.yaml|archive/records/(decisions|parked)-archive\\.jsonl)($|[\\s'\"|;&])"
-      ],
-      "permission_word": "archive"
+      "reason": "WORKSPACE GUARD: brain/HUMAN is Rahul's. Claude may read it and copy out of it, never write, edit, delete or move anything in it. No permission word lifts this.",
+      "check": "Test-HumanWrite"
     },
     {
       "id": "GUARD-14",
@@ -258,18 +237,6 @@
       "check": "Test-LiveDelete"
     },
     {
-      "id": "GUARD-16",
-      "name": "A folder with a staged file stays in Building",
-      "tools": [
-        "Bash",
-        "PowerShell"
-      ],
-      "action": "block",
-      "reason": "WORKSPACE GUARD: a folder with a staged file stays in Building. Place the staged files first.",
-      "applies_to": "main",
-      "check": "Test-StagedFolderMove"
-    },
-    {
       "id": "GUARD-20",
       "name": "HANDOFF is written only by scoped chats",
       "tools": [
@@ -281,7 +248,7 @@
         "PowerShell"
       ],
       "action": "block",
-      "reason": "WORKSPACE GUARD: HANDOFF.md is written only by chats whose scope is job-hunt, content-creation or workspace.",
+      "reason": "WORKSPACE GUARD: .machine/HANDOFF.md is written only by chats whose scope is job-hunt, content-creation or workspace.",
       "applies_to": "main",
       "check": "Test-HandoffScope"
     }
@@ -312,7 +279,7 @@
       "Bash",
       "PowerShell"
     ],
-    "writes_only_in": "Building",
+    "writes_only_in": ".machine/Building",
     "also_writes_in_temp": [
       "claude"
     ],
@@ -335,43 +302,5 @@
       "Plan"
     ],
     "pending_drop_seconds": 20
-  },
-  "paused_rules": {
-    "why": "Decision 145: paused for the level zero build; restore after the first real Job Hunt run. The guard ignores this list.",
-    "rules": [
-      {
-        "id": "GUARD-13",
-        "name": "Build in Building first",
-        "tools": [
-          "Write",
-          "Edit",
-          "MultiEdit",
-          "NotebookEdit",
-          "Bash",
-          "PowerShell"
-        ],
-        "action": "block",
-        "reason": "WORKSPACE GUARD: build in Building first. A live path is written only after Rahul says \"place them\".",
-        "applies_to": "main",
-        "check": "Test-LiveWrite",
-        "permission_word": "place"
-      },
-      {
-        "id": "GUARD-15",
-        "name": "Plan approved before building",
-        "tools": [
-          "Write",
-          "Edit",
-          "MultiEdit",
-          "NotebookEdit",
-          "Bash",
-          "PowerShell"
-        ],
-        "action": "block",
-        "reason": "WORKSPACE GUARD: plan first. Show Rahul the plan in plan mode; it counts as approved only when Rahul types \"plan approved\".",
-        "applies_to": "main",
-        "check": "Test-PlanApproved"
-      }
-    ]
   }
 }

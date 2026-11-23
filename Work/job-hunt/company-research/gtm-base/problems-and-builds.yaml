@@ -1,0 +1,24 @@
+checked: "2026-11-19"
+ranking_rule: "Ranked by size and impact on the company only. Difficulty or Rahul's experience never lowers a rank (decision 237). All builds are hypothetical, on synthetic or public data, and claim no access to GTM Base systems."
+problems:
+  - id: gb-p01
+    rank: 1
+    problem: "Concentrated revenue on a few retainers with a small team"
+    evidence: inferred
+    build: "Hypothetical client health and renewal signal dashboard built in Clay and a spreadsheet on synthetic usage data, showing early warning for churn."
+    proves: "Rahul can design the signal workflow."
+    does_not_prove: "That it matches GTM Base's clients or data."
+  - id: gb-p02
+    rank: 2
+    problem: "No public proof of results to win new retainers"
+    evidence: observed absence
+    build: "A hypothetical anonymised case study template with before and after metrics, filled with synthetic numbers and labelled as such."
+    proves: "Ability to structure proof."
+    does_not_prove: "Real outcomes."
+  - id: gb-p03
+    rank: 3
+    problem: "Delivery depends on few Clay builders, so a repeatable template library would raise throughput"
+    evidence: inferred
+    build: "A public Clay table template for lead enrichment, scoring and routing on public company data, plus a Loom walkthrough, mirroring the application ask."
+    proves: "Clay build skill and explanation."
+    does_not_prove: "Client work at scale."

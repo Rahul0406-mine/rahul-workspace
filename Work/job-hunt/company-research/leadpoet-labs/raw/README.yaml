@@ -1,0 +1,4 @@
+checked: '2026-11-19'
+files:
+- posting-record.json: copy of the saved record from Work/job-hunt/job-postings/current-postings.jsonl (employer page text fetched 2026-11-19)
+not_saved: page fetches returned summaries from a small model, not raw pages; no raw HTML kept

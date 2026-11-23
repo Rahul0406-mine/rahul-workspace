@@ -1,0 +1,53 @@
+company: Vendasta
+domain: vendasta.com
+checked: '2026-11-14'
+review_status: first pass, no independent review
+identity: 'Observed: vendasta.com names the company, sells an AI customer acquisition and engagement platform;
+  headquarters Saskatoon, Saskatchewan; offices listed in Chennai, India and Boca Raton, Florida. Matches
+  the posting record.'
+vertical: Marketing, sales and AI workforce software for small and local businesses, sold mainly through
+  resellers (agencies, franchisors, software vendors, telcos, media companies)
+facts:
+- id: v-01
+  fact: Sells AI Employees (AI Receptionist, Reputation Specialist, Sales Assistant, Social Media Manager,
+    Blogger, Data Analyst, Inside Salesperson, Support Agent, Search Specialist, custom) on a platform
+    with CRM, automations, reputation, social, local search, ads, billing, reporting and a Marketplace
+    of rebrandable products.
+  label: claimed, vendasta.com home page read 2026-11-14
+- id: v-02
+  fact: 'Reach claims: used by 8.2 million local businesses; 66,000+ partners; 70 percent return on investment
+    for the AI Receptionist; 100 percent retention using Vendasta AI. May 2026 press release says 60,000+
+    partners and more than 8 million businesses.'
+  label: claimed; numbers differ between pages (see conflict claim v-c06)
+- id: v-03
+  fact: 'Pricing: no subscription, a monthly minimum spent on qualifying products. Starter 99 dollars
+    (fewer than 3 small business clients, monthly, no contract, 1 seat, co-branding), Professional 499
+    (1 year contract, 5 seats, white label), Premium 999 (1 year contract, 10 seats, multi-location),
+    Custom Enterprise. Extra seats 30 to 65 dollars a month, extra snapshot report 2 dollars. No rollover
+    of spend above the minimum. Third party marketplace products do not count toward the minimum. Free
+    14 day trial in the FAQ.'
+  label: observed, vendasta.com/pricing read 2026-11-14
+- id: v-04
+  fact: 'Headcount: 600 employees across three offices (BDC article 2026-08-13); more than 500 in May
+    2021 (BetaKit). The posting record says 1,021, which no source read here supports.'
+  label: claimed, third party; record figure unverified
+- id: v-05
+  fact: 'Funding: Series D was 119.5 million Canadian dollars, announced 2021-05-27, led by Lugard Road
+    Capital (BetaKit); a headline elsewhere gives it as about 99 million US dollars. Series E 20 million
+    Canadian dollars in 2023 (Foundry led) per search results. May 2026: 1,416,100 dollars grant from
+    Canada Regional Artificial Intelligence Initiative. The record figure of 143 million dollars Series
+    D was not found in any source.'
+  label: claimed, third party; record figure unverified
+- id: v-06
+  fact: 'Revenue: run rate above 100 million dollars claimed at the 2023 Series E announcement; no 2026
+    revenue found.'
+  label: claimed, search summary, page not opened
+- id: v-07
+  fact: Co-founders Brendan King (chief executive) and Jeff Tomlin; leaders elevated to the executive
+    team 2026-07-13; new Chief Product Officer John Vars.
+  label: observed in newsroom titles and search results
+unknown:
+- Current revenue
+- Real 2026 headcount
+- Boca Raton team size
+- India remote eligibility for this role (the Chennai office exists but the role is in Florida)

@@ -1,0 +1,8 @@
+checked: '2026-11-19'
+files:
+- file: comeet-position-70.578.json
+  what: "Full Comeet careers API response for the posting (title, location, on-site, description html), fetched 2026-11-19"
+- file: comeet-all-positions.json
+  what: "Fourteen open positions at Jazz from the same API, fetched 2026-11-19"
+notes:
+- "The company website and blog pages were read with the fetch tool as summaries; key text is quoted in the yaml files, not saved verbatim."

@@ -1,0 +1,10 @@
+checked: '2026-11-19'
+note: First pass, no independent review. Findings are inferred from the claims.
+findings:
+- {id: rc-f01, finding: "The company sells a high ticket service (8K to 15K a month) to B2B and ecommerce firms, so every sale is a few large deals; outbound meeting quality matters more than volume.", evidence: inferred, from: "rc-c03, rc-c08"}
+- {id: rc-f02, finding: "Growth so far came from founder-led channels (LinkedIn, webinars, inbound, dinners). The role is the first attempt to make a repeatable outbound system, so there is no existing process to inherit.", evidence: inferred, from: "rc-c04, rc-c06, posting"}
+- {id: rc-f03, finding: "The company already ran an expensive event experiment that underperformed and is moving to intent signals. The role's first useful output is signal driven account lists with measured meeting conversion.", evidence: inferred, from: rc-c06}
+- {id: rc-f04, finding: "The buyer base (ColdIQ, Clay ecosystem, GTM agencies and tools) overlaps the audience Rahul wants to be known by; the role includes referral channels with Clay agencies.", evidence: inferred, from: "posting, rc-c05"}
+- {id: rc-f05, finding: "In person Lisbon is the main barrier; the posting leaves a narrow door for exceptional remote or relocated candidates. India eligibility unknown.", evidence: inferred, from: rc-c10}
+- {id: rc-f06, finding: "Category risk: the AI visibility market is crowded and heavily funded (Profound over 1B valuation), and the founder says the channel pays off mainly after product-market fit. Reach is bootstrapped, so a downturn or slow sales cycle hits a small company directly.", evidence: inferred, from: "rc-c07, rc-c12, rc-c04"}
+- {id: rc-f07, finding: "The posting is contradictory about content (listed in methods, excluded from the role), which suggests scope is still being decided by the chief executive.", evidence: inferred, from: rc-c09}

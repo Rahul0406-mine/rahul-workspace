@@ -1,0 +1,28 @@
+company_key: gigarev
+name: GigaRev
+site: https://gigarev.com
+researched: 2026-11-19
+review_status: first pass, no independent review
+identity:
+  what_it_is: "Services company that builds and operates bespoke AI-powered growth systems for client businesses (strategy, execution, ongoing optimisation). Not a software product: its own FAQ answers 'Is GigaRev a software platform? No.'"
+  vertical: "Growth and marketing agency with engineering, lead focus B2B, also B2C and ecommerce. Offers content studio, campaign automation, GTM engineering and RevOps, software engineering, AI coaching, creative studio, AI websites and headless content management."
+  evidence: observed (homepage and platform page, fetched 2026-11-19), s-02, s-03
+  name_confusion: "Not GigRev (music fan app, Product Hunt) and not the unrelated Giga-named companies that a search returns (s-08)."
+facts:
+  tagline: AI-powered growth systems
+  platform: "Command Center plus seven layers (Command Center, Workflows, Agents, Data and Knowledge, Integrations, Governance, Learning and Intelligence) and a standard library of eight agents. Configured per client, run with GigaRev practitioners, not self-serve. claimed, s-03"
+  named_clients: "Tarana Wireless, Notion, GeckoGreen, Chipr, Chipr Lux, Vyta MenoClinic, Axion Longevity, Blendtec, Tee Box; overview only: Out of the Blue, Accuras, Recoup Health. claimed, s-04. No results or dates on the page."
+  locations: "Careers page lists Bengaluru (India) and Dubai (UAE) for each role. Office count and headquarters not stated. observed, s-05"
+  team_size: not stated
+  founder: not named on any page read
+  funding: not stated; Crunchbase page exists but returned HTTP 403 (not read), s-08
+  pricing: not stated
+  open_roles: "Social Media and Content Marketing Manager, GTM Engineer, Performance Marketing Manager. observed 2026-11-19, s-05"
+  hiring_process: "Application review, online interview with Program Manager and Account Director, final conversation with founder. observed, s-01"
+  contact: build@gigarev.com (application email, observed s-01)
+not_reached:
+  - Crunchbase profile (403)
+  - LinkedIn company page, founder profiles, X
+  - individual case study pages and nine of ten resource articles
+  - company registry filings
+  - /about page was not tried

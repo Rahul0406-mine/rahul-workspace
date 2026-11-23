@@ -1,0 +1,39 @@
+company: sendbird
+checked: '2026-11-14'
+role:
+  title: GTM Engineer
+  actual_work: Sales Operations Manager on the Revenue Operations team (the posting says "As the Sales Operations Manager")
+  department: Revenue Operations
+  reports_to: Head of Revenue Operations
+  posting_id: greenhouse 8895609002
+  requisition_id: '871'
+  apply_url: https://sendbird.com/careers?gh_jid=8895609002
+  title_class: core title (GTM Engineer); not founding or intern
+status_now:
+  open: true
+  evidence: Greenhouse board application programming interface returned the job on 2026-11-14; the whole board lists four jobs
+  first_published: '2026-11-05T18:58:56-05:00'
+  updated: '2026-11-05T19:02:50-05:00'
+  label: observed
+  note: Live posting and live apply form are not proof of verified hiring intent. The delight.ai careers page showed "No open positions match your filters" because it loads by script.
+workplace:
+  type: hybrid
+  text: '"This role requires 3+ days per week in the San Mateo, California, office." Company policy: all employees within a 50 mile radius gather at least three days per week.'
+  remote: not offered in the text read
+  label: observed
+compensation:
+  range: 150000 to 170000 dollars a year, San Francisco Bay market
+  label: observed
+eligibility:
+  visa_sponsorship: "Please note that we are unable to provide visa sponsorship for this role."
+  form_questions: able to work in San Mateo office 3 days; legally authorized to work in the United States; require sponsorship now or later; current location; email to verify Salesforce certification
+  india_remote_eligibility: unknown (no source says remote from India is allowed; the text suggests authorization to work in the United States is needed)
+requirements:
+- 6+ years in Sales Operations
+- 3+ years at a business to business artificial intelligence or software growth company
+- Active Salesforce Administration certification required; LeanData or Gainsight certification a plus
+- Go-to-market stack expertise (HubSpot, RingLead, ZoomInfo, Clay, LinkedIn Sales Navigator, Nooks, Gong)
+- Google Workspace
+- Bachelor's degree required; science, technology, engineering or mathematics degree a plus
+requirement_to_rahul: gap on years, certification and (unknown) degree; Clay unknown level; eligibility unknown. Local demonstrations do not substitute for the required years or certification.
+other_open_roles: AI Agent Engineer Intern (Seoul), Forward Deployed Product Manager (San Mateo, 2026-11-12), Software Engineer AI Agent (Seoul)

@@ -1,0 +1,27 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open now
+  attack: Careers page could be stale or the Notion apply page could be closed
+  result: Careers page listed it on 2026-11-19 with Apply. Notion page not opened, so closure behind it is not excluded.
+  status: holds, caveat
+- conclusion: Leadpoet Labs is the Bittensor Subnet 71 project
+  attack: Names could collide; the company site shows no link
+  result: Founders match across about page and media and the brand is the same, but no source states the legal link, and the DSV article never says Leadpoet Labs. Stays inferred, strong but not proven.
+  status: holds, caveat
+- conclusion: Commercial traction is unproven
+  attack: Absence of evidence is not evidence; named logos like Dropbox could be real customers
+  result: Logos are on the site but unverified; no revenue or customer count found in sources read; funding databases and LinkedIn not checked. Limited to "not shown in sources read".
+  status: weak, depends on unread sources
+- conclusion: Pricing is unsettled
+  attack: The $1,000 minimum may apply to an enterprise tier alongside the public plans
+  result: Plausible; both can coexist. Reduced to "two stated pricing models seen".
+  status: changed
+- conclusion: Company is very small
+  attack: Two open roles do not prove size
+  result: No headcount source. Downgraded to unknown.
+  status: changed
+- conclusion: Not worth applying now
+  attack: A founding role at an early company could be a good entry for someone with no field history
+  result: Applications are deferred by instruction; this note makes no application recommendation. Worth tracking for pay, visa stance and real requirements once the Notion page is read.
+  status: holds

@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+files:
+- name: posting-record.json
+  what: the retained posting record line from Work/job-hunt/job-postings/current-postings.jsonl (company_key omnissa)
+- name: workday-page.html
+  what: the public job page fetched with curl; a script shell only (title empty, no role text), which explains why the earlier check said role text not found
+- name: workday-cxs-job.json
+  what: full posting from the Workday public jobs interface (wday/cxs), includes locations, startDate, canApply, requisition office
+- name: workday-search-GTM.json
+  what: board search for GTM, total 14 matches of which the nine on the first page are listed; the search is loose, most matches are not GTM engineering roles
+- name: workday-search-all.json and workday-search-all-p2.json
+  what: first two result pages of the full board, total 123 open requisitions
+- name: workday-cxs-vp-revops.json
+  what: full posting for Vice President of Revenue Operations and Strategy (R-102375), posted 2026-10-21, read for team context
+note: Workday responses were fetched without sign in. No account was created.

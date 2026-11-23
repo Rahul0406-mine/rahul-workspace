@@ -1,0 +1,26 @@
+checked: '2026-11-19'
+findings:
+- id: f-01
+  finding: Unkapped is a one month old agency whose public proof is positioning and paid press, not client
+    evidence.
+  label: inferred from absence of clients, testimonials and case studies, launch dated 2026-10-12
+- id: f-02
+  finding: The company publishes a high volume of search targeted articles (26 posts, several in one week)
+    including list posts naming rival firms, a sign of a search and answer engine content strategy.
+  label: observed, blog index
+- id: f-03
+  finding: 'The India angle is central: forward-deployed engineer talent in India, 100 audit goal, role
+    remote from India.'
+  label: claimed
+- id: f-04
+  finding: The role is delivery work on client accounts with a stack (Clay, n8n, HubSpot, Salesforce,
+    Instantly, Smartlead) that matches Rahul learning targets and tools already named in earlier postings.
+  label: observed
+- id: f-05
+  finding: The stated experience bar (2 or more years, hands-on Clay and n8n) is above Rahul current record;
+    the site says no juniors.
+  label: observed
+- id: f-06
+  finding: Fixed fee three week audit with findings kept by the client is a low barrier sales offer, which
+    suits a young firm needing proof fast.
+  label: inferred

@@ -1,0 +1,84 @@
+ABOUT CLAY
+
+AI is unleashing the biggest wave of company creation in history. Clay's mission is to be the engine those companies use to grow to their full potential.
+
+Clay predicts the next best action for your business and then helps you take it. We started by aggregating the best data for B2B companies. Then, we built the infrastructure to run any personalized campaign on top of it, including emails, ads, landing pages, and workflows that make reps more productive. Now, we're building agents that can help grow your company for you. We're already helping thousands of customers — including Anthropic, OpenAI, Google, and Visa — go to market with unique data, signals, and AI research.
+
+In 2026, we raised a $115M Series D https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww.nytimes.com%2F2026%2F09%2F09%2Fbusiness%2Fdealbook%2Fclay-ai-fundraising.html%3Fsmid%3Durl-share%26unlocked_article_code%3D1._1A.E5rN.MeYsbgEsUKbB&urlhash=XS4q&mt=4bpSf4a8omAKuAHqAqZx6C11QpbLK_QwIhSV7gSf4Wf9aywPF_KBSiX9IkWE1AhXBEjPH8mK6fAEN7CMFlpvo0lPAtKRjs-dhgzYqHiVKUMCRtw0jScFgxWCRRfYs4HCX0YL9L6PCQz-edBLinvRdU_TaVUL2dA3&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BoQmIsufoRJm7X2HC5Rqd%2Fw%3D%3D at $7.1B Valuation led by Wellington — and are on track to cross $200M in revenue this quarter. We also launched a $1M Scholarship fund for GTME Education.
+
+Some things to know about us:
+
+ - Our community http://community.clay.com includes 17,000+ customers, 200+ integration partners, 125+ agencies, 50+ Clay clubs https://luma.com/claylive, and 30k members on Slack.
+
+ - Our culture https://nextplayso.substack.com/p/spotlight-clay is unique inside and outside of work. Our team members are also DJs, activists, writers, clowns, marathoners, skydivers, psychedelic therapists, social workers, and more.
+
+ - All employees can work with world-class coaches who specialize in creativity, management, and more.
+
+ - Our operating principles — including negative maintenance and non-attached action — guide our work. Read more about them here https://cdn.prod.website-files.com/61477f2c24a826836f969afe/685d83a71452245cc1129791_4d770abfd83e276ec15315a2e06945bd_Clay2025_OperatingPrinciples.pdf.
+
+ - Read about us in the NYT https://www.nytimes.com/2025/08/05/business/dealbook/clay-ai-marketing-fundraise.html, Forbes http://google.com/search?q=forbes+clay&rlz=1C5OZZY_enUS1155US1155&oq=forbes+clay&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBBzkzM2owajSoAgOwAgHxBVAe8UAxJx_p&sourceid=chrome&ie=UTF-8, First Round Review https://review.firstround.com/podcast/inside-clays-unconventional-path-to-1-25b/, and more https://www.clay.com/press.
+   
+   
+
+Hear from our employees directly on our Glassdoor https://www.glassdoor.com/Overview/Working-at-Clay-EI_IE9850794.11,15.htm page!
+
+
+
+
+GTM ENGINEER - MARKETING @ CLAY
+
+We're looking for someone to focus on elevating our top-of-funnel workflows; building automations that generate demand, qualify it faster, and surface which accounts are actually in-market. You'll sit at the intersection of GTM Engineering and the Marketing org, partnering closely with our Demand Gen, Lifecycle, and SDR teams to turn prospect and account data into proactive, measurable action. Strong candidates will be builders with a strong understanding of the marketing org motion: how demand gen, lifecycle, campaign, and SDR teams operate and what data they need to be effective. You will operate with high agency but ground yourself in what your stakeholders need to be successful.
+
+
+
+
+WHAT YOU'LL DO
+
+ - Build and own top-of-funnel workflow automations like lead and account scoring, intent and buying-signal detection, inbound enrichment and routing, speed-to-lead triggers, and proactive outbound plays off marketing signal
+
+ - Partner closely with Demand Gen, Lifecycle Marketing, and SDR leadership to translate business needs into automation requirements and iterate based on feedback
+
+ - Own the instrumentation behind MQL definitions and the marketing funnel; build the insight layer that answers what converts, where leads stall, which sources and campaigns produce real pipeline, and whether our qualification criteria still hold
+
+ - Build the connective tissue between Marketing and SDRs; lead lifecycle and handoff logic, routing and assignment rules, follow-up SLAs, and the feedback loop that tells marketing which leads were actually worth working
+
+ - Build tooling that surfaces the right account and prospect context for SDRs at the right moment; before first touch, during inbound follow-up, and ahead of campaign and event pushes
+
+ - Push the limits of Clay and extend our platform into new use cases, feed our product team innovative ideas, dogfood new features and; act as a practitioner evangelist of Clay infrastructure and GTM Engineering
+
+ - Partner deeply with GTM leaders and frontline teams to understand how our demand motion works today and where it breaks
+
+ - Own projects end-to-end, from discovery and prototyping through rollout, adoption, and iteration; identify opportunities to automate, augment, or redesign workflows using AI, data, and better systems design
+
+ - Design systems that improve speed, visibility, data quality, and execution across the funnel; connect systems through APIs, webhooks, integrations, and automation layers so information moves cleanly across the stack
+
+ - Measure performance, adoption, and business impact of what you build, then improve it over time
+
+ - Act as an internal thought partner on the future of AI-native GTM systems
+
+ - 
+
+
+WHAT YOU’LL BRING
+
+ - At least 6-10 years working in a combination of Marketing Ops, RevOps, GTM Engineering or other similar applied technical discipline
+
+ - At least 3 years in Marketing Ops/Demand Gen Ops or GTM Engineering or equivalent
+
+ - Experience building, developing or connecting core systems like Salesforce and adjacent GTM systems including hands on experience with marketing automation and inbound tooling such as HubSpot, Marketo, Customer.io http://Customer.io, or Braze, and intent/enrichment layers such as 6sense, Demandbase, Clearbit, or Common Room
+
+ - Fluency with the mechanics of the marketing funnel; lead lifecycle design, scoring models, routing logic, attribution, deliverability and database health, and funnel conversion and velocity metrics
+
+ - Proven ability to build and problem solve with methods incorporating Python, JavaScript, SQL, or TypeScript; we pull our own data on this team
+
+ - Track record of deploying and building AI-powered internal tools, automations, or agentic workflows
+
+ - Experience using data warehouses, BI tools, or event-driven systems
+
+ - Executive presence -- you communicate concisely and confidently even about technical topics with non technical people while simultaneously communicating business requirements to technical audiences
+
+ - Proven ability to operate effectively in ambiguous and fluid hypergrowth environments -- you not only embrace change but drive it
+
+ - Experience building in Clay as a primary workflow or enrichment layer is not required but is highly preferred (successful candidates with no experience in Clay will show increasing proficiency throughout the interview process)
+
+ - Bonus points for experience in analytics engineering, data science and /or programming languages

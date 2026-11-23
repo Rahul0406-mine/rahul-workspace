@@ -1,0 +1,31 @@
+checked: '2026-11-14'
+sample: 'Homepage (read in full), search excerpts of AI Studio and Industrial AI launch coverage and Poka pages. No blog post body, video, LinkedIn or X feed was reached.'
+channels:
+- channel: Company website and AI pages
+  owner: company
+  grade: strong on positioning, thin on proof
+  why: 'Clear message ("industrial AI inside the shift, not on top of it"), named logos, percent claims with no method. Pricing hidden.'
+  confidence: medium
+- channel: Trade press and launches
+  owner: company via wire and trade sites
+  grade: strong for the sample
+  why: 'The June 2026 industrial AI announcement ran across automation.com, SD Times, Processing, AiThority, a press wire and a manufacturing feature; coordinated launch.'
+  confidence: medium
+- channel: Webinars and user conference
+  owner: company
+  grade: unknown depth
+  why: 'AI Studio and MCP preview webinar, and a user conference at Unleashed 2026 are listed; content not read.'
+  confidence: low
+- channel: Review sites
+  owner: customers
+  grade: strong volume
+  why: 'About 209 to 222 G2 reviews, ahead of AI-native rivals; content not read (403).'
+  confidence: medium
+- channel: LinkedIn, X, YouTube
+  owner: company and people
+  grade: not reached
+  why: 'Not opened; cannot grade.'
+  confidence: none
+gaps_in_public_content:
+  - 'No visible technical content for revenue technology or agent builders (MCP server how-to, agent examples); an opening for proof of work that a GTM engineer could produce (inferred).'
+  - 'Percent outcomes lack method and date.'

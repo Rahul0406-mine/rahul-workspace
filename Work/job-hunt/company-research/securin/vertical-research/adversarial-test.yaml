@@ -1,0 +1,36 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions; same researcher, no independent reviewer.
+tests:
+- conclusion: The role is open
+  attack: The employer board does not list it; the LinkedIn post may be stale or a recruiter repost
+  result: Not resolved. Saved earlier check says open with 62 applicants; live reload blocked; employer
+    board absent.
+  status: caveat, recheck
+- conclusion: The role is hybrid Chennai, not remote
+  attack: Text may be generic
+  result: Location line, requirement line and closing line all say Chennai hybrid; consistent three times.
+  status: holds
+- conclusion: Rahul is below the experience bar
+  attack: Requirements are often aspirational
+  result: The bar is stated as 6+ years with 2+ in GTM systems, and it is a Lead role. A practical assignment
+    and one built system note could offset, but no source shows the company waives years.
+  status: holds, mild
+- conclusion: Securin is an established company
+  attack: Headcount and funding come from weak excerpts
+  result: CNA status, certifications and awards come from its own page; headcount about 200 only from
+    a press excerpt; funding unknown.
+  status: holds for existence, unknown for size and funding
+- conclusion: Chief executive is Mukkamala
+  attack: Older profiles say Ram Movva
+  result: The company leadership page and May 2025 release agree on Mukkamala; older profile is stale.
+  status: holds
+- conclusion: The GTM stack is early
+  attack: Posting wording may be recruiter filler
+  result: Wording says much of the setup is being configured and asks the hire to own architecture; plausible
+    but inferred only.
+  status: holds, inferred
+- conclusion: Competitive pressure is severe
+  attack: Securin may serve a niche (public sector, managed services) where large vendors are weak
+  result: The named customers are public education and the managed service model is niche-like; the pressure
+    claim is not proven for that segment.
+  status: weakened, conditional

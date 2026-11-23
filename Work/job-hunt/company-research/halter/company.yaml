@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+company: Halter
+identity_check:
+  site: https://www.halterhq.com (observed, fetched 2026-11-19)
+  what_it_is: Virtual fencing company for cattle. Solar-powered collar, low-frequency tower network and a phone app to fence, move and monitor cattle.
+  vertical: Agricultural technology (livestock hardware plus subscription software), dairy and beef.
+  other_companies_named_halter: Not searched exhaustively. Several unrelated firms use the name (search results showed a person named Kevin Halter and pet-collar results), but the posting, the board and the investor list in the posting all match this company.
+  confirmation: The posting text names Founders Fund, Bessemer, BOND, DCVC, Blackbird, Promus, Rocket Lab's Peter Beck and Icehouse Ventures; the Series E reports list the same investors (observed, s-04).
+headquarters: Auckland, New Zealand (observed, board address 66 Sale Street, Auckland 1010); United States base in Boulder, Colorado (observed, board locations)
+founder_chief_executive: Craig Piggott (claimed, press, s-04, s-06)
+funding:
+  series_e: 220 million dollars at 2 billion dollars valuation, announced 2026-03-24, led by Founders Fund (claimed, press, s-04)
+  series_d: 100 million dollars at about 1 billion, June 2025, led by BOND (claimed, s-04)
+  total_raised: roughly 400 million dollars (claimed, s-06)
+  conflicting: One trade headline gives a 2.9 billion valuation; most outlets say 2 billion. Not resolved.
+scale:
+  collars: more than 1 million cattle wearing collars, more than 2,000 farms (claimed, s-06)
+  countries: New Zealand, Australia, United States (22 states); Ireland and United Kingdom expected later in 2026; localized sites for Argentina and Uruguay (claimed, observed)
+  new_zealand_penetration: under 10 percent (claimed, s-06)
+  headcount: unknown; estimates range from about 180 to 300 plus, third party, unverified (s-07). More than 200 new roles planned (claimed, s-04).
+  revenue: not disclosed by the company; third party estimates conflict (ARR 35.9 million to 70 to 100 million dollars); treat as unknown (s-07)
+business_model: Hardware collars leased or sold with a recurring subscription; older quote of 72 dollars per collar per year and a secondary source saying 5 to 9 dollars per cow per month; neither confirmed (claimed, weak, s-08). Pricing on the site requires contacting a local representative (observed, s-01).
+open_roles_on_board: 265 listed on 2026-11-19 (observed, s-02). Sales and Account Management 122; General and Admin 33; Hardware 31; Customer 24; Commercial Strategy, Operations and Marketing 20; Software Engineering 19; Product 15.

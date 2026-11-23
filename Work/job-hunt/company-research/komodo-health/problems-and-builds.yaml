@@ -1,0 +1,33 @@
+checked: '2026-11-14'
+ranking_rule: 'Ranked only by size and impact on the company. Difficulty and Rahul experience never lower a rank or the build (decision 237). All are conditional, derived from the posting and public pages.'
+problems:
+- rank: 1
+  problem: 'The website is meant to be a pipeline channel for a large enterprise sales motion, but the highest traffic templates reportedly do not pass Core Web Vitals and marketers need a developer for ordinary campaign pages.'
+  size: 4
+  impact: 5
+  label: claimed (posting), inferred
+  build: 'A performance and template audit of the public site with a ranked fix list, plus a small library of reusable page blocks and a staging and rollback checklist.'
+- rank: 2
+  problem: 'Website content agents exist as workflows but are not production, so messaging and search work stays manual while leadership expects AI in every role.'
+  size: 4
+  impact: 4
+  label: claimed, inferred
+  build: 'A working content agent: read pages through the WordPress API, compare with approved messaging, draft changes, a person approves, logging and cost checks. Demo on a sample site.'
+- rank: 3
+  problem: 'Web activity may not reach HubSpot and Salesforce accurately, weakening pipeline reporting for the revenue marketing team.'
+  size: 4
+  impact: 4
+  label: inferred
+  build: 'A tracking and consent audit: Google Tag Manager, GA4, form and campaign parameter capture, OneTrust, mapped to CRM fields, with a checklist and test script.'
+- rank: 4
+  problem: 'Code based marketing work has no shared engineering standards (version control, secrets, testing, documentation).'
+  size: 3
+  impact: 4
+  label: claimed (posting)
+  build: 'A one page standards pack and repository template for marketing code and agents.'
+- rank: 5
+  problem: 'Buyers are technical and evidence driven; headline counts such as records and patients appear without method detail on the page read.'
+  size: 3
+  impact: 3
+  label: inferred, weak
+  build: 'A proof page pattern: claim, dated source, method note, reproducibility pointer.'

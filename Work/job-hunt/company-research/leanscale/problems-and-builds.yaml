@@ -1,0 +1,34 @@
+checked: "2026-11-19"
+ranking_rule: "Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures. Any demonstration is on synthetic or public data and labelled hypothetical."
+problems:
+  - rank: 1
+    problem: "Hours based CRM administration and reporting work is the exact work platform native agents and AI tools are starting to automate, which threatens the billable core of a subscription agency."
+    size: 5
+    impact: 5
+    label: "inferred"
+    build: "A hypothetical Salesforce or HubSpot configuration audit agent run on a synthetic sandbox: it reads objects, fields, workflow rules and routing, flags data quality and automation debt, and drafts a prioritised change list with before and after reports. Shows how an operator multiplies capacity. Hypothetical, synthetic data, proves nothing about LeanScale client systems."
+  - rank: 2
+    problem: "Delivery capacity depends on hiring operators who clear a high bar (2 plus years of administration plus certification); the only listed seat has been open since March 2026 and copies are reposted."
+    size: 4
+    impact: 5
+    label: "inferred from observed posting"
+    build: "A structured skills screen and onboarding pack: a take-home built on a public HubSpot developer sandbox that tests configuration, routing and an integration, with a scoring rubric. Hypothetical, designed from the posting only."
+  - rank: 3
+    problem: "The AI-native positioning is not backed by the job or by public demos, so buyers and candidates cannot tell what is real."
+    size: 4
+    impact: 4
+    label: "observed gap, inferred effect"
+    build: "A public worked example: one lead routing and enrichment flow on Clay and HubSpot with public sample data, documented the way their case studies are. Hypothetical."
+  - rank: 4
+    problem: "Trust proof is thin: no public pricing, self published results, headcount and funding unknown, small G2 sample."
+    size: 3
+    impact: 4
+    label: "observed"
+    build: "A one page buyer fact sheet comparing LeanScale's published terms to rival retainer ranges, with sources. Design only."
+  - rank: 5
+    problem: "Name collision and bad aggregator data (Built In mixes LeanScale with the Dubai venture builder) misleads candidates and buyers."
+    size: 2
+    impact: 3
+    label: "observed"
+    build: "A single checked company fact sheet and disambiguation note for listings. Low value as a build."
+decision_note: "No build is justified as a claim about LeanScale internals. The first three are demonstrations of the skill the role needs, on public or synthetic data."

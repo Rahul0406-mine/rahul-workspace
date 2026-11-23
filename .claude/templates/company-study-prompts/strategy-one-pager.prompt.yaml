@@ -1,0 +1,49 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: strategy-one-pager
+miro_pages: 18-21
+source:
+  kind: adapted
+  notion_prompts:
+  - Discover the Best Growth Opportunities and get A Strategic Framework
+  - Crafting a Strategic Narrative
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- study_purpose
+- research_output
+- other_frame_analyses
+- open_questions
+research_prompt:
+  role: Research planner for a go-to-market study of an existing company.
+  goal: List what research the one page strategy needs that the other frames have not yet gathered, so the analysis
+    can state what is known about the market, the customer, the product and the chosen focus of [company].
+  inputs:
+  - company
+  - study_purpose
+  - research_output
+  - open_questions
+  rules:
+  - Work only from the research already done; do not search in this step.
+  - For each of the four areas (market, customer, product, chosen focus) say whether the evidence is enough, thin
+    or missing.
+  - Every missing item becomes one research task with the source to read.
+  output_format: 'A table with four rows (market, customer, product, chosen focus): enough or thin or missing, claim
+    ids relied on, research tasks to close the gap.'
+analysis_prompt:
+  role: Go-to-market strategist who studies a company from outside and never claims inside knowledge.
+  goal: 'Write the one page strategy of [company]: what we know to be true about the market, the customer, the product
+    and the focus the company seems to have chosen, using only the analyses of the other frames.'
+  inputs:
+  - company
+  - research_output
+  - other_frame_analyses
+  - open_questions
+  rules:
+  - 'Four sections only: market, customer, product, chosen focus. One short paragraph each, every sentence ending
+    with its claim ids.'
+  - Say plainly when the focus is inferred from behaviour rather than stated by the company.
+  - End with the three biggest unknowns and which frame would resolve each.
+  - Do not repeat a frame; point to it.
+  output_format: 'Four short paragraphs with claim ids, then a list of three unknowns. If a section has no evidence
+    write: not enough evidence, and what would fill it.'

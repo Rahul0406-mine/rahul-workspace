@@ -1,0 +1,31 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open now
+  attack: A board listing can be stale, or the posting can be a talent pool that never closes
+  result: Board interface and apply page both live on 2026-11-14, first published 2026-11-03 (eleven days old). A reposted or evergreen role cannot be excluded; hiring intent is not certified.
+  status: holds, caveat
+- conclusion: The role is not labelled remote but allows work from home
+  attack: Posting perks text may be copied across roles, so the work-from-home line may not apply to this role
+  result: Five other roles carry a "Remote" label and this one does not, so the label is deliberate; yet the perks text and the careers page both allow remote or hybrid. Real practice is unknown.
+  status: holds, unresolved on practice
+- conclusion: The funding record is wrong (31 million dollar Series B)
+  attack: The 31 million dollar figure could be a later round or a differently counted Series B
+  result: CB Insights lists total 31.24 million dollars and last round 21.1 million; the company release says 20 million euros. No 31 million round found. A later undisclosed round after November 2024 cannot be excluded because search coverage is thin.
+  status: holds, caveat
+- conclusion: The headcount 124 is unsupported
+  attack: A live LinkedIn count could be 124 while databases lag
+  result: LinkedIn was not reachable. Revelio gives 115 for March 2026 with growth of 10 percent, so 124 later in 2026 is plausible. Reported as unverified, not as wrong.
+  status: unresolved
+- conclusion: Apaleo is hiring because marketing data is not joined to pipeline
+  attack: The posting may describe a nice-to-have for a team that already measures pipeline well
+  result: The posting says the team has "already started" and asks to "audit where marketing data lives", which suggests gaps, but does not prove them. Inference only.
+  status: weak, inferred
+- conclusion: Mews outspends Apaleo
+  attack: Excerpt figures could be for a different Mews entity or wrong
+  result: Two excerpts agree on 2026 Series D and valuation; page not opened. Directionally safe, numbers unverified.
+  status: holds, excerpt only
+- conclusion: Small review count hurts demand
+  attack: Enterprise hotel buyers do not buy from review sites
+  result: Cannot be refuted from public data; Apaleo's own blog stresses industry reports and partnerships rather than reviews.
+  status: unresolved

@@ -1,0 +1,309 @@
+company: Secfix
+written: 2026-11-12
+status: Bounded local corrections after recorded second review; no new external retrieval or overall study pass;
+  validation pending.
+status_labels: observed, claimed, inferred, unknown
+purpose: Competitors and neighbours for Secfix, leaders kept as reference point, similar stage tagged separately.
+verification_summary:
+  checked_on: 2026-11-12
+  checked_by: assistant, from each company's own about, pricing or news pages (several read only as search text);
+    not independently reviewed
+  entries: 21
+  verified_with_own_page: 17
+  partial_or_unverified: 4
+  partial_or_unverified_entries:
+  - Kertos (own page read only as search text; news plus a review site)
+  - Hyperproof (own page read but stage fields not on it)
+  - Spreadsheet or Notion tracker plus an auditor (not a company)
+  - Part time security leader or consultant services (not a company)
+  verified_term: 'verified_with_own_page means the company''s own page was read (some as search result text) and
+    confirmed or corrected at least one field. Several of the 17 are still partly verified because founded year,
+    headcount or funding were not on the page (Scrut, Thoropass, Sprinto, Probo, OneClickComply, ComplyJet, Valiido,
+    CisScan). Review fix 2026-11-12: first pass said 19 and 2.'
+  corrected: 12
+  corrected_entries:
+  - Secureframe
+  - Sprinto
+  - Scrut
+  - Scytale
+  - Thoropass
+  - ComplyJet
+  - Valiido
+  - heyData
+  - Comp AI
+  - Hicomply
+  - Kosli
+  - SimpleAudit
+  added:
+  - Kertos
+  retagged:
+  - heyData gains similar_stage
+  - Sprinto loses similar_stage (Series B
+  - 3
+  - 000 customers)
+  similar_stage_count: 'Zero confirmed full-stage matches. Eight unconfirmed candidates: three founding-year matches
+    (heyData 2020, Scytale 2021, Hicomply 2019), plus five with no founding year established (Kertos, ComplyJet,
+    Valiido, CisScan, OneClickComply).'
+  tag_removed_in_review_fix: Comp AI founding date remains unknown because no press release was logged; Probo earliest
+    own blog is February 2025, which does not establish its founding date. Neither has confirmed similar-stage status.
+    Both retained as challenger positioning; lower price is not established.
+  note: verified means the own page confirmed or corrected at least one field; fields the page did not show stay
+    unconfirmed and are flagged. Founded year, headcount and funding were rarely on pages. Own pages are marketing.
+stage_profile_of_secfix:
+  founded: '2021 (confirmed: own About page and dated September 2021 news; 2020 and 2025 in other trackers are outliers).
+    Registered in Munich, offices in Berlin and London.'
+  funding: 12 million dollar Series A (Alstin Capital lead, Bayern Kapital, neosfer) announced February 2026; 17
+    million dollars total per own page
+  team: 'unknown: about 38 to 41 was attributed to trackers but no tracker source was logged (unsourced); one directory
+    says 50 plus (low reliability)'
+  segment: small and mid-sized European companies needing ISO 27001, TISAX, SOC 2, NIS2
+  price: not published
+  sources:
+  - https://www.secfix.com/about-us
+  - https://www.secfix.com/legal/imprint
+tags:
+  leader: market leader, reference point
+  similar_stage: Confirmed founding-year, funding and buyer match; no current entry establishes all criteria.
+  similar_stage_unconfirmed: Candidate only; one or more founding-year, funding or buyer criteria remain unverified.
+    Includes three founding-year matches and five missing-year candidates.
+  europe: Europe based
+  cheap_challenger: lower price positioning claimed or previously inferred; not a verified cost ranking
+  adjacent: neighbouring category
+competitors:
+- name: Vanta
+  tags:
+  - leader
+  pricing: no public price; plans Essentials, Plus, Professional, Enterprise by quote (own page); buyer median 20,000
+    dollars a year (study)
+  stage: founded 2018, offices San Francisco, New York, Sydney, Dublin, London; backers include Sequoia and Y Combinator
+    (own About page)
+  source: https://www.vanta.com/about
+  verified: own page confirmed; no change
+  verified_from: https://www.vanta.com/about
+  verified_at: 2026-11-12
+- name: Drata
+  tags:
+  - leader
+  pricing: plans Foundation, Advanced, Enterprise (own plans page, no figures read); buyer median about 24,900 dollars
+    (study)
+  stage: launched 2020 (own company page); headquarters and funding not on the page read
+  source: https://drata.com/company
+  verified: own page confirmed year; pricing figures unverified
+  verified_from: https://drata.com/company
+  verified_at: 2026-11-12
+  note: Page exists (sources.yaml V34); earlier notes saying the Drata page failed were wrong, an about page failed
+- name: Secureframe
+  tags:
+  - leader
+  pricing: from 7,500 dollars a year per third party; own page figure not read
+  stage: founded 2020, 200 plus employees, 79 million dollars funding, hubs San Francisco, New York, Austin, Denver,
+    Toronto, London (own About page)
+  source: https://secureframe.com/about
+  verified: verified
+  verified_from: https://secureframe.com/about
+  verified_at: 2026-11-12
+  corrected: launched 2020, San Francisco -> founded 2020, 200 plus employees, 79 million dollars, six hubs
+- name: Sprinto
+  tags:
+  - cheap_challenger
+  pricing: not on page read; buyer median 15,000 dollars (study)
+  stage: own About page timeline shows seed, Series A and Series B (Accel, Elevation, Blume) and 3,000 customers;
+    founding year not on text read
+  source: https://sprinto.com/about-us
+  verified: verified; similar_stage tag removed
+  verified_from: https://sprinto.com/about-us
+  verified_at: 2026-11-12
+  corrected: founded 2020 or 2021, similar stage -> Series B and 3,000 customers, not similar stage
+- name: Scrut Automation
+  tags:
+  - cheap_challenger
+  pricing: quote only (unverified)
+  stage: own page says 2,500 plus customers in 65 plus countries; founding year, headquarters and funding not on
+    the text read
+  source: https://www.scrut.io/about-us
+  verified: partly verified
+  verified_from: https://www.scrut.io/about-us
+  verified_at: 2026-11-12
+  corrected: India based -> not stated on page read; 2,500 plus customers
+- name: Scytale
+  tags:
+  - similar_stage_unconfirmed
+  pricing: not read
+  stage: founded 2021 (own page), CEO Meiran Galis (sources.yaml V38), team across United States, Israel, Czech
+    Republic, Portugal, South Africa, hiring New York and Tel Aviv
+  source: https://www.scytale.ai/about-us/
+  verified: verified year
+  verified_from: https://www.scytale.ai/about-us/
+  verified_at: 2026-11-12
+  corrected: founded 2021, Tel Aviv -> founded 2021, distributed team with New York and Tel Aviv hiring
+  founding_year_match: true
+  stage_classification_note: Founding year matches the comparison range; the recorded evidence does not establish
+    every funding and buyer criterion, so full stage similarity remains unconfirmed.
+- name: Thoropass
+  tags:
+  - leader
+  pricing: no pricing page read; median 28,464 dollars (Vendr via study)
+  stage: formerly Laika, started 2019; own blog announced a 35 million dollar Series B with 100 plus employees (date
+    not read); about page 404
+  source: https://www.thoropass.com/blog/series-b
+  verified: partly verified
+  verified_from: https://www.thoropass.com/blog/series-b
+  verified_at: 2026-11-12
+  corrected: stage unknown -> started 2019 as Laika, Series B 35 million dollars
+- name: Hyperproof
+  tags:
+  - leader
+  pricing: unknown
+  stage: own About page names founder Craig Unger (sources.yaml V40) and a large executive team; founding year and
+    headquarters not on the page read
+  source: https://www.hyperproof.io/about
+  verified: unverified for stage fields
+  verified_from: https://www.hyperproof.io/about
+  verified_at: 2026-11-12
+- name: ComplyJet
+  tags:
+  - cheap_challenger
+  - similar_stage_unconfirmed
+  pricing: 'own pricing page: Core from 7,999 dollars a year for one framework and up to 50 employees with one external
+    audit; also 9,999 and 11,999 tiers; own blogs say under 4,999 and 8,000'
+  stage: founding year and size not on pages read
+  source: https://www.complyjet.com/pricing
+  verified: verified price
+  verified_from: https://www.complyjet.com/pricing
+  verified_at: 2026-11-12
+  corrected: fair, no plan gating (one buyer) -> public price from 7,999 dollars
+- name: Valiido
+  tags:
+  - europe
+  - similar_stage_unconfirmed
+  pricing: 'own page: from 149 euros a month (124 yearly), 50 employees flat, Pro tier 299 euros, free ISMS migration'
+  stage: German and English content; founder Christopher Eller (sources.yaml V25), certified ISO 27001 auditor;
+    ISO 27001 and TISAX; the page is inconsistent on NIS2 (navigation and pricing list it, frequently asked questions
+    list two frameworks); size and year not on page
+  source: https://valiido.com
+  verified: verified price
+  verified_from: https://valiido.com
+  verified_at: 2026-11-12
+  corrected: pricing unknown -> from 149 euros a month
+- name: heyData
+  tags:
+  - europe
+  - similar_stage_unconfirmed
+  pricing: not read
+  stage: founded Berlin 2020, over 70 employees, over 2,500 customers, Series A 2026 (own About page); added ISO
+    27001 and NIS2 in 2024
+  source: https://heydata.eu/en/about-us
+  verified: verified
+  verified_from: https://heydata.eu/en/about-us
+  verified_at: 2026-11-12
+  corrected: 'German privacy platform adjacent -> similar stage rival: Berlin, 2020, Series A 2026, 70 plus employees'
+  founding_year_match: true
+  stage_classification_note: Founding year matches the comparison range; the recorded evidence does not establish
+    every funding and buyer criterion, so full stage similarity remains unconfirmed.
+- name: CisScan
+  tags:
+  - europe
+  - similar_stage_unconfirmed
+  - cheap_challenger
+  pricing: early access from about 100 euros a month, public (own page)
+  stage: Danish company CisScan ApS, hosted in Helsinki, built in scanning and pen testing; self stated
+  source: https://www.cisscan.com/eu-hosted-compliance-platform
+  verified: verified; no change
+  verified_from: https://www.cisscan.com/eu-hosted-compliance-platform
+  verified_at: 2026-11-12
+- name: Comp AI (Bubba AI)
+  tags:
+  - cheap_challenger
+  pricing: Price unverified. The second review records base software cost as talk to us and setup fees as zero;
+    the earlier 3,000 to 10,000 dollar figure was Vanta setup fees
+  stage: 'Founding date unknown: earlier end of 2024 attribution has no logged press release'
+  source: https://www.trycomp.ai/soc-2-cost
+  verified: price correction based on recorded second review; not reopened in this continuation
+  verified_from: https://www.trycomp.ai/soc-2-cost
+  verified_at: 2026-11-12
+  corrected: 'Earlier numeric package prices withdrawn: cited source does not support them'
+- name: Probo
+  tags:
+  - cheap_challenger
+  pricing: open source self hostable core with service packages tailored to size, no figure (own pages)
+  stage: CEO Antoine Bouchardy (sources.yaml V41); earliest own blog 2025-02; founding year not stated
+  source: https://github.com/getprobo/probo
+  verified: verified; no price
+  verified_from: https://github.com/getprobo/probo
+  verified_at: 2026-11-12
+- name: Kosli
+  tags:
+  - adjacent
+  pricing: custom pricing around assess, implement, scale (own page)
+  stage: founded 2019, 10 million dollar Series A March 2025 led by Deutsche Bank venture arm; enterprise financial
+    institutions
+  source: https://www.kosli.com/blog/kosli-raises-10-million-series-a-from-deutsche-bank-and-heavybit-to-transform-software-delivery-governance
+  verified: verified
+  verified_from: https://www.kosli.com/blog/kosli-raises-10-million-series-a-from-deutsche-bank-and-heavybit-to-transform-software-delivery-governance
+  verified_at: 2026-11-12
+  corrected: compliance as code, engineering led -> software delivery governance for large banks, 10 million dollars
+    Series A
+- name: Hicomply
+  tags:
+  - europe
+  - similar_stage_unconfirmed
+  pricing: 'Price unverified: cited news page does not show pricing'
+  stage: founded 2019, United Kingdom, 3 million pound round from BGF in 2022 (own news)
+  source: https://www.hicomply.com/news/hicomply-set-to-scale-isms-software
+  verified: verified
+  verified_from: https://www.hicomply.com/news/hicomply-set-to-scale-isms-software
+  verified_at: 2026-11-12
+  corrected: Founding year 2019 supported; earlier 5,300 pound price unsupported
+  founding_year_match: true
+  stage_classification_note: Founding year matches the comparison range; the recorded evidence does not establish
+    every funding and buyer criterion, so full stage similarity remains unconfirmed.
+- name: OneClickComply
+  tags:
+  - europe
+  - similar_stage_unconfirmed
+  pricing: 'own pricing page: Core, Advanced, Complete plans (figures not read); any auditor guarantee refund up
+    to 10,000 pounds'
+  stage: United Kingdom, Cyber Essentials Plus, SOC 2, ISO 27001; calls itself a newer platform; year not stated
+  source: https://oneclickcomply.com/pricing
+  verified: verified; no figure
+  verified_from: https://oneclickcomply.com/pricing
+  verified_at: 2026-11-12
+- name: SimpleAudit
+  tags:
+  - cheap_challenger
+  pricing: 'own pricing page: Prepare 480 dollars one time, Prove 249.99 a month on the plan card (billed 2,999.88
+    a year) but 299.99 a month in the frequently asked questions, so the page conflicts; Sell 41.66 a month on the
+    card against 49.99 in the questions; the 199 a month figure appears only in the video text'
+  stage: audit partner MJD Advisors; founding and size not stated
+  source: https://simpleaudit.io/pricing
+  verified: verified price
+  verified_from: https://simpleaudit.io/pricing
+  verified_at: 2026-11-12
+  corrected: lower than platforms -> specific published prices from 480 dollars
+- name: Kertos
+  tags:
+  - europe
+  - similar_stage_unconfirmed
+  pricing: tailored offer only per a review site
+  stage: German company, Munich and Berlin, 14 million euro Series A September 2025 led by Portage; platform plus
+    certified experts; founded by a lawyer
+  source: https://fintech.global/2025/09/18/compliance-tech-firm-kertos-raises-e14m-series-a
+  verified: added new; news plus review site, own page read only as search text
+  verified_from: https://fintech.global/2025/09/18/compliance-tech-firm-kertos-raises-e14m-series-a
+  verified_at: 2026-11-12
+- name: Spreadsheet or Notion tracker plus an auditor
+  tags:
+  - adjacent
+  pricing: tool cost near zero
+  stage: do it yourself alternative named by buyers
+  source: https://www.reddit.com/r/SaaS/comments/1r8053p/how_much_did_soc_2_actually_cost_your_startup
+  verified: 'unverified: not a company, no own page exists; thread was opened and read in the first pass'
+  note: 'A do it yourself alternative: one spreadsheet option. The second do it yourself entry is a consultant option,
+    not a second spreadsheet.'
+- name: Part time security leader or consultant services
+  tags:
+  - adjacent
+  pricing: unknown
+  stage: services alternative
+  source: https://www.reddit.com/r/soc2/comments/1krz49z/interested_in_feedback_on_vanta
+  verified: 'unverified: not a company, no own page exists'

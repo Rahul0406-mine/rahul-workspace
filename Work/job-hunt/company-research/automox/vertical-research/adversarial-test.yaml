@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+purpose: "Try to break the conclusions. No independent reviewer ran this; the same researcher tried to disprove each point."
+tests:
+- conclusion: "The role is open now"
+  attack: "The board could be cached or the page stale"
+  result: "Board interface and live page both queried 2026-11-19; page shows active Apply and form. No closing date given. Hidden closure cannot be excluded beyond that."
+  status: holds
+- conclusion: "The company is an endpoint management vendor, not a marketing technology company"
+  attack: "The role sits in Marketing and the posting talks about narrative and pipeline, which could mean a marketing agency or tool"
+  result: "Home page and company page both describe endpoint patching and IT automation; posting intro matches. The Marketing placement is a department, not the product."
+  status: holds
+- conclusion: "The role is mostly software engineering, not classic marketing operations"
+  attack: "The title is GTM Engineer and the intro talks about multi-channel marketing and pipeline growth"
+  result: "Intro paragraph is marketing language, but every owned item and every requirement is engineering. The intro may be a template. Both readings keep the role in scope as a core title."
+  status: holds, caveat
+- conclusion: "India eligibility is hard"
+  attack: "Company says fully distributed; maybe it hires through an employer of record abroad"
+  result: "Posting says Remote - US, no visa sponsorship, background check with local in-person verification. No source mentions hiring outside the United States. Stays unknown, not rejected."
+  status: unresolved
+- conclusion: "The hosted Model Context Protocol server shows genuine product momentum"
+  attack: "The only coverage is the company's own releases"
+  result: "A trade site (Help Net Security, 2026-07-08) covered version 2.2, and a public repository and package exist. Tool counts remain vendor claims."
+  status: holds, caveat
+- conclusion: "Marketing authority over this build is likely"
+  attack: "Inference from the chief executive's background and the department only"
+  result: "No source states who requested the role. Stays inferred."
+  status: unresolved
+- conclusion: "Funding and size figures are roughly right"
+  attack: "Third party sources, old rounds"
+  result: "No primary figure for revenue, customers or headcount; use as order of magnitude."
+  status: weak

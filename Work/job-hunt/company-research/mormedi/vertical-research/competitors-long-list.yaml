@@ -1,0 +1,37 @@
+checked: '2026-11-19'
+note: 'Vertical is strategic design and innovation consultancy. Rival names come from general market knowledge, not from a page read in this run. Every entry is unverified, evidence type inferred. Mormedi names no rivals on its site. Rival information that matters to the role: how competitors sell (proposals, tenders, relationships), not their products.'
+competitors:
+- name: IDEO
+  offer: Global design and innovation consultancy
+  position: best known brand in the category, larger
+- name: frog (part of Capgemini Invent)
+  offer: Design and strategy inside a large consulting group
+  position: bundled with a big integrator
+- name: Designit (part of Wipro)
+  offer: Strategic design and innovation
+  position: bundled with an IT services group
+- name: Accenture Song (formerly Fjord)
+  offer: Design, experience, marketing inside a global firm
+  position: scale
+- name: Big strategy consultancies with design arms (McKinsey, BCG Digital Ventures, Deloitte Digital)
+  offer: Strategy plus design and build
+  position: compete for corporate innovation budgets
+- name: Spanish and European boutiques (service design and innovation studios in Madrid and Barcelona)
+  offer: Local service design and innovation work
+  position: direct local rivals for Spanish corporate and public clients; names not verified in this run
+- name: Industrial and product design studios for mobility and rail (specialist studios in Germany, Italy, the United Kingdom)
+  offer: Vehicle, interior, rail design
+  position: rivals in Mormedi's strongest sector (mobility and rail); names not verified
+- name: In house innovation or design teams at large corporates
+  offer: Internal capability
+  position: the alternative to hiring a consultancy
+- name: Freelance and AI assisted consulting
+  offer: Cheaper, AI assisted strategy decks and prototypes
+  position: possible pressure on the low end of design strategy work (inferred)
+alternatives_for_the_role_itself:
+- name: Hire an agency or freelancer for outbound lead generation
+  note: Common for services firms; inferred
+- name: Use existing tools without a dedicated builder (Apollo, CRM automation, Zapier)
+  note: The posting names these tools already, so a partial setup likely exists (inferred)
+- name: Hire a business development graduate rather than a builder
+  note: The same team has growth and new business internships open (search excerpt, not opened)

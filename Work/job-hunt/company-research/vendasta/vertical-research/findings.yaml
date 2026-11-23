@@ -1,0 +1,66 @@
+checked: '2026-11-14'
+review: assistant written, not independently reviewed
+findings:
+- id: f-01
+  finding: The role is open and apply-able as of 2026-11-14, posted 2026-11-06, in office in Boca Raton,
+    pay not listed. Earlier record said role not checkable; it was checkable through the BambooHR data
+    endpoints.
+  claims:
+  - v-c01
+  - v-c02
+  - v-c03
+  label: observed
+- id: f-02
+  finding: The posting record figures (143 million dollars Series D, 1,021 people) do not match sources
+    read (119.5 million Canadian dollars Series D in 2021, 20 million Canadian dollars Series E in 2023,
+    600 people in August 2026). Treat the record as wrong until a source shows otherwise.
+  claims:
+  - v-c10-conflict
+  - v-c09
+  - v-c11
+  label: claimed, conflict
+- id: f-03
+  finding: 'The business sells through resellers, so the buyer of the GTM Engineer outputs serves two
+    audiences: partners and direct small business or enterprise accounts. A revenue operations system
+    must handle partner health, not only leads.'
+  claims:
+  - v-c05
+  - v-c07
+  label: inferred
+- id: f-04
+  finding: Minimum spend pricing with no rollover creates a usage-versus-minimum signal that could drive
+    renewal and churn triggers, which the posting names. Whether the company already tracks it is unknown.
+  claims:
+  - v-c07
+  - v-c04
+  label: inferred
+- id: f-05
+  finding: 'Hiring signals: two AI Activation Strategist roles and an onboarding specialist, plus Boca
+    Raton sales hires, suggest partner activation and a new sales hub are being staffed by people, and
+    the company launched onboarding and blueprint products in Sep and Oct 2026.'
+  claims:
+  - v-c14
+  - v-c19
+  - v-c13
+  label: inferred from observed hiring
+- id: f-06
+  finding: 'Category belief: AI replaces work, so resellers will pay a minimum. Counter: reviewers and
+    rivals say complexity and cost block adoption (weak evidence). Nobody sourced here shows partner activation
+    rates.'
+  claims:
+  - v-c15
+  - v-c16
+  - v-c17
+  label: unknown for rates
+- id: f-07
+  finding: Public reach numbers disagree between company pages, which is a trust and proof issue for outside
+    readers.
+  claims:
+  - v-c06-conflict
+  label: observed conflict
+forcing_questions:
+  what_winners_know: Unknown, no partner interviews
+  taken_for_granted: That white label resale plus AI is easier for agencies than owning delivery
+  agreement: Sources agree the product is broad and the model is resale
+  blind: Partner level adoption numbers; no public figures
+  nobody_building_for: Not established

@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+limit: No blog exists. Read only the home page, series A page, why we built page and careers page summaries. LinkedIn, X, podcast (Spotify), knowledge hub entries, founder sessions and expert interviews were not opened. Search excerpts show a founder sessions page and expert interviews page on a demo copy of the site.
+channels:
+- {channel: knowledge hub (founder sessions, expert interviews, announcements), status: exists, label: observed link names only}
+- {channel: podcast, status: linked on Spotify, label: observed link only, not listened}
+- {channel: LinkedIn, status: linked, not read, label: observed link only}
+- {channel: blog, status: none on the home page, label: observed}
+- {channel: customer stories, status: nine named, number heavy (accounts cleaned, territories built), label: observed}
+patterns:
+- Message is trust and accuracy ("Accurate entity data, guaranteed", "default answer is check Kernel"), aimed at revenue operations leaders; testimonials come from revenue operations titles. Observed.
+- Content is built on customer numbers (20,000 dead accounts removed, 100 reps territories in a week). Observed.
+- Positioning against Dun and Bradstreet is explicit while disclaiming association. Observed.
+gaps_for_a_gtm_engineer:
+- No public content found that turns customer stories into outbound sequences, or product use into triggers; the posting asks for exactly that engine.
+- The GTM Engineer is also asked to use Kernel on Kernel, which creates a natural public story if the company allows it: before and after of its own account data.
+content_angles_for_rahul:
+- Entity matching and account deduplication for a CRM, explained with a small public example (build in Clay or script, no Kernel claims).
+- Why one company can have many records and how routing breaks when accounts are duplicated (concept post, no company assertions).
+- Do not post about Kernel the company until the name clash and the funding conflict are resolved; do not confuse it with the browser company.

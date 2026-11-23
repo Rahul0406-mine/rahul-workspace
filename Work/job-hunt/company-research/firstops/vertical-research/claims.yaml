@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+claims:
+- {id: fc-01, statement: 'Role is closed on LinkedIn', source: fs-01, type: observed}
+- {id: fc-02, statement: 'Stipend 20,000 rupees a month, 4 to 6 hours a day, duration and conversion not stated', source: fs-01, type: observed}
+- {id: fc-03, statement: 'FirstOps sells dental insurance payment posting and verification to US practices', source: 'fs-02, fs-05', type: claimed}
+- {id: fc-04, statement: 'Pricing starts at 750 dollars a month under 250 claims', source: fs-03, type: claimed}
+- {id: fc-05, statement: 'Six named rivals including Zentist and Lassie', source: fs-04, type: claimed}
+- {id: fc-06, statement: 'Company is a very small, new operation: no team, funding or independent coverage found', source: 'fs-02, fs-06', type: inferred}
+- {id: fc-07, statement: 'The intern hire suggests the founder is still finding first customers and wants outbound, ads and content run cheaply', source: 'fs-01, fs-02', type: inferred}
+- {id: fc-08, statement: 'LinkedIn industry label "Computer and Network Security" does not match a dental billing product', source: 'fs-01, fs-02', type: observed mismatch}

@@ -1,0 +1,31 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher attacked each point.
+tests:
+- conclusion: The role is open now
+  attack: The board may keep a closed role listed; the role was first seen by a curator on 2026-11-01 but published 2026-09-09, so it is two months old
+  result: Listed and updated 2026-10-29, apply form loads. An old open role may be slow or deprioritized; no source shows it is filled. The application form was not submitted.
+  status: holds, caveat
+- conclusion: Workplace type is unknown
+  attack: Four hub cities might imply onsite; one review says remote-first
+  result: Neither is strong. City lists on this board appear on many roles (the Director roles share the same four cities), so the list may mark hubs, not an office rule. Left unknown.
+  status: holds
+- conclusion: The company is financially strong
+  attack: Net loss 1.02 billion in half a year, 85 percent concentration, unfunded Anthropic contract, delivery penalties
+  result: "Strength is real in capital raised and contract book, but the filing reports describe liquidity risk. Reworded: well capitalized and exposed, not safe."
+  status: reworded
+- conclusion: The 103.4 billion contract value is large
+  attack: One outlet says active value is 2.6 billion; contracts may be cancellable or take-or-pay
+  result: Both figures appear; 2.6 billion is the live portion with 55 megawatts, per one outlet. Treat 103.4 billion as claimed signed value, not revenue.
+  status: holds, qualified
+- conclusion: The GTM function is new
+  attack: Posting language is promotional; the company may already sell through executives
+  result: Five GTM leadership and enablement roles posted July to October 2026 support newness. Sales activity itself exists (contracts signed). New means new systems, not new selling.
+  status: holds, narrowed
+- conclusion: Rahul has a clear experience gap
+  attack: The posting says 4 to 8 years "ideally", and the stack (Python, SQL, customer relationship management, enrichment) overlaps with his learning
+  result: The years ask is stated as a requirement. Gap stands; whether it is disqualifying is unknown and only an application would show it. Not a rejection.
+  status: holds
+- conclusion: Culture is weak
+  attack: Based on a 20 percent figure of unknown sample and one review
+  result: Unsupported either way. Left as unknown.
+  status: unresolved

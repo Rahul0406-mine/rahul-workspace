@@ -1,0 +1,43 @@
+company: efficy Group
+checked: '2026-11-14'
+posting_record: company_key efficy in Work/job-hunt/job-postings/current-postings.jsonl (first seen 2026-11-01)
+role:
+  title: GTM Engineer - SaaS
+  department: Marketing (board label); reports to the Head of RevOps (revenue operations)
+  posting_id: 8610496
+  apply_url: https://jobs.efficy.com/jobs/8610496-gtm-engineer-saas
+  title_class: core title (GTM Engineer); not founding, not intern
+status_now:
+  open: true
+  evidence: 'page fetched directly 2026-11-14 with status 200 and an Apply today button; board list at jobs.efficy.com/jobs shows ten open roles including it; structured data datePosted 2026-11-02'
+  label: observed; page presence is not proof of active hiring intent
+  apply_form: 'opens as a modal loaded by script; fields not readable; the page instruction is to submit in English; cover letter or portfolio fields unknown'
+workplace:
+  board_field: Hybrid
+  policy_text: two days from home and three days in the office (Paris or Brussels)
+  verdict: hybrid, not remote; onsite presence three days a week in Paris or the Brussels area
+  label: observed
+pay:
+  stated: no
+  note: Brussels permanent 38 hours a week, Paris CDI full time; benefits listed (meal vouchers, health cover, transport in France). Pay unknown, so inside or outside the accepted band is unknown.
+eligibility:
+  india_remote_eligibility: unknown (not remote); sponsorship and work authorisation not stated; Belgium or France work permit would be needed
+  location_rule: location does not reject the role (decision 207 as cited in the other studies)
+requirements_vs_rahul:
+- requirement: '3 to 5 years in GTM engineering, revenue operations or automation at a business to business software company'
+  evidence: Rahul has no employment or internship experience
+  status: gap
+- requirement: 'Shipped large language model workflows into production with a concrete use and measurable outcome'
+  evidence: no production shipping; local demonstrations only, and they count at that level
+  status: gap
+- requirement: 'SQL, application programming interfaces and webhooks (stated as a strong plus)'
+  evidence: basic coding, mostly artificial intelligence assisted
+  status: unknown, partial
+- requirement: 'Full professional English; French a plus'
+  evidence: English not assessed in this record
+  status: unknown
+- requirement: 'Tools named: Lemlist, Outreach, Clay'
+  evidence: not confirmed as hands on
+  status: unknown
+changed_since_record:
+  note: Live text says 3 to 5 years (record said 2 to 5) and no longer names Marketo, Pardot or HubSpot. Reported headcount 295 and funding 33 million dollars in the record are not supported (see company.yaml ef-05 and ef-06).

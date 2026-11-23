@@ -1,0 +1,11 @@
+checked: '2026-11-14'
+claims:
+- {id: td-c01, claim: The GTM Engineer role is open now, evidence: 'observed: official page says not available anymore; aggregators say no longer accepting', source: 's-01, s-06, s-07', verdict: false for now}
+- {id: td-c02, claim: Techdome is a software services company and venture studio in Hyderabad, evidence: 'claimed on own site, consistent across pages', source: 's-02, s-05'}
+- {id: td-c03, claim: Work mode is unknown, evidence: 'observed absence in both copies', source: 's-06, s-07'}
+- {id: td-c04, claim: Pay is not stated, evidence: 'observed absence', source: 's-06, s-07'}
+- {id: td-c05, claim: The role is performance marketing (paid media) under a GTM Engineer title, evidence: 'observed duties in both copies; inferred classification', source: 's-06, s-07'}
+- {id: td-c06, claim: Headcount is 80 plus engineers or 110 people, evidence: 'claimed, conflicting on the same site', source: s-05}
+- {id: td-c07, claim: No external funding, evidence: 'inferred from absence on the site; no funding database reached', source: s-05}
+- {id: td-c08, claim: Techdome has no growth or marketing role open on its own careers page, evidence: 'observed 2026-11-14', source: s-03}
+- {id: td-c09, claim: The company posted the role at least twice (September 16 and 27, 2026), evidence: 'observed aggregator dates; may be reposts of one opening', source: 's-06, s-07'}

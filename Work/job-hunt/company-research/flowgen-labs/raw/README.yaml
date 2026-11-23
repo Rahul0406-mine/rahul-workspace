@@ -1,0 +1,7 @@
+folder: raw material saved 2026-11-14
+files:
+  ashby-board.json: Ashby job board interface, 11 listed roles
+  gtm-engineer-description.txt: plain text of the role from the board
+  site_*.html and .txt: marketing and trust pages of the preview host
+  flowgenlabs_com_*.html and .txt: pages read directly from flowgenlabs.com (blog, post, contact, s4 migration; others are empty shells)
+  builtin, dbos, vcbacked, aijobs, sapinsider files: pages fetched for funding and customer evidence, some blocked or empty

@@ -1,0 +1,26 @@
+checked: '2026-11-14'
+findings:
+- id: st-f01
+  finding: Identity confirmed. strella.io is a New York customer research company with 14 million dollar Series A (Bessemer, October 2025), 18 million total. The workspace record's "Series A 18 million" is the total, not the round.
+  evidence: observed and claimed
+  source: s-02, s-04, s-07
+- id: st-f02
+  finding: Role is open, hybrid in New York City, requires a New York based person at the office, pay not stated, 5 plus years experience asked. Rahul's fit gap is experience and location, not responsibilities or stack.
+  evidence: observed
+  source: s-01
+- id: st-f03
+  finding: The company is in a crowded and fast-funded category. Listen Labs raised 69 million dollars in January 2026 (about four times Strella's total). Outset, Conveo, Koji and others compete, and rivals publish "Strella alternatives" pages.
+  evidence: claimed
+  source: s-08, s-10
+- id: st-f04
+  finding: "Strategy shifted in 2026: connector inside Claude and ChatGPT (March), human moderation (November), and a \"full service insights\" offering mentioned in the posting. The GTM Engineer is described as an early hire for that offering. Blog volume rose from about two posts a month to about twenty in October 2026."
+  evidence: observed
+  source: s-03, s-05, s-01
+- id: st-f05
+  finding: "Go-to-market hiring is heavy: about 9 of 10 open roles are go-to-market or marketing (business development, two account executive roles, insights, events, account manager, product marketing, head of insights, GTM Engineer). This suggests the company is building its revenue machine now and a GTM Engineer would build the system for many new sellers."
+  evidence: observed
+  source: s-01
+- id: st-f06
+  finding: "Public proof is mostly company claims: statistics with no method, panel size shown two ways, review count tiny. Revenue base is not public."
+  evidence: observed
+  source: s-02, s-09

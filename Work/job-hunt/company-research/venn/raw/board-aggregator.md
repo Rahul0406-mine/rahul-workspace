@@ -1,0 +1,3 @@
+# gtm-engineer-jobs.com page, fetched 2026-11-19
+URL https://gtm-engineer-jobs.com/jobs/venn-gtm-engineer-47551730 . Remote U.S., remote, 165K to 180K, mid seniority, posted Nov 17 2026, source Greenhouse, apply link to Greenhouse 4755173005. The page itself gave no website or company description; the logo hinted venn.city.
+Search note: three other companies are named Venn: venn.com (bring your own device security software), venn.ca (Toronto, GTM Engineer in office), and an unrelated Venn marketing listing. The employer here is venn.city, identified by the Greenhouse board slug venncity and the Greenhouse company text.

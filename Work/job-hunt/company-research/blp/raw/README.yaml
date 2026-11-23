@@ -1,0 +1,5 @@
+purpose: raw material for the BLP Digital study, checked 2026-11-14
+files:
+- file: ashby-board.json
+  what: full job board response for blp-digital (50 listed roles) fetched 2026-11-14 22:31 from the Ashby posting application programming interface
+not_saved: page text from blp.digital, swissinfo, fintech.global, Bilanz and Forrester was read through fetch summaries and is quoted in claims.yaml with the URL; full page text was not stored

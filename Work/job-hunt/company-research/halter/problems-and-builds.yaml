@@ -1,0 +1,47 @@
+checked: '2026-11-19'
+note: Hypothetical builds on synthetic or public data only. They do not use or claim Halter internal data.
+  They do not prove how Halter works. Ranked by size and impact (decision 237). No application or outreach
+  drafted.
+builds:
+- rank: 1
+  problem: Revenue planning, quota and territory modelling for a multi country field sales team
+  build: A territory and capacity model on synthetic regions with headcount, ramp time and quota coverage,
+    with scenario switches
+  tools: SQL, spreadsheet or Python, a small web page
+  proves: Planning tool building; not Halter numbers
+  does_not_prove: That Halter's rules look like these
+  proposal_status: conditional proposal
+- rank: 2
+  problem: Commission scheme governance
+  build: A commission calculator and audit checker over synthetic deals with plan rules, accelerators and exceptions,
+    flagging payout errors
+  tools: SQL, Python
+  proves: Precision with payout logic
+  does_not_prove: Halter's actual scheme
+  proposal_status: conditional proposal
+- rank: 3
+  problem: Deal economics for lease plus subscription collars
+  build: A return-on-investment calculator using public ranges (collar price per cow, subscription, claimed
+    20 percent productivity uplift as an input to vary) with sensitivity analysis
+  tools: Spreadsheet or a small app
+  proves: Pricing and return calculator building from public inputs
+  does_not_prove: That the inputs are Halter's; the uplift is a claim and is user adjustable
+  proposal_status: conditional proposal
+- rank: 4
+  problem: Trusted data answers for commercial leaders
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A natural language to SQL assistant over a synthetic sales and renewals database, with answers that
+      cite the query
+    tools: SQL, an LLM interface
+    proves: AI tooling over governed data
+- rank: 5
+  problem: Forecasting renewals and herd growth
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A renewal and expansion forecast on synthetic cohorts
+    tools: Python
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

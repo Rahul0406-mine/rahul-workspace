@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+claims:
+- {id: kn-c01, claim: The GTM Engineer role is open now, evidence: 'observed, board isListed true 2026-11-14, published 2026-10-28', source: s-01}
+- {id: kn-c02, claim: The role is onsite in London four to five days a week, not hybrid or remote, evidence: 'observed, workplace type OnSite and posting text agree', source: s-01}
+- {id: kn-c03, claim: Base pay 70,000 to 90,000 pounds plus equity, evidence: observed, source: s-01}
+- {id: kn-c04, claim: The employer is an entity data company, not browser infrastructure, evidence: 'observed, company site and posting text; the brief label belongs to onkernel.com', source: 's-02, s-04, s-09'}
+- {id: kn-c05, claim: Kernel raised 14 million dollars in total, evidence: 'claimed by company; directories show Series A 8.5 to 9 million', source: 's-03, s-08'}
+- {id: kn-c06, claim: Kernel raised 20 million dollars and grows 12 times a year, evidence: 'claimed in posting only; unverified, conflicts with the 14 million on the site', source: s-01}
+- {id: kn-c07, claim: Record accuracy rises from 14 percent to 90 percent or more, evidence: 'claimed, no method', source: s-02}
+- {id: kn-c08, claim: Customers include Gong, Mistral, Zip, Navan, Remote, n8n, Ada, AlphaSense, GWI, evidence: 'claimed, company pages and case study listings', source: 's-02, s-03'}
+- {id: kn-c09, claim: Visas and relocation are not offered for this role, evidence: 'observed, posting; careers page summary disagrees', source: 's-01, s-05'}
+- {id: kn-c10, claim: Seventeen roles are open, all London onsite, mostly sales, delivery and product, evidence: observed, source: s-01}
+- {id: kn-c11, claim: The role needs deep Salesforce skill and 3 to 5 years in revenue operations at a Series B to E company, evidence: observed, source: s-01}
+- {id: kn-c12, claim: Headcount is about 44, evidence: 'claimed, directory excerpt, not company', source: s-08}
+- {id: kn-c13, claim: Kernel is positioned as a Dun and Bradstreet alternative, evidence: 'claimed, company', source: s-02}

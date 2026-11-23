@@ -1,0 +1,150 @@
+{
+ "fetched": "2026-11-19",
+ "source": "https://api.ashbyhq.com/posting-api/job-board/rematiq-gmbh",
+ "job_count": 13,
+ "jobs": [
+  {
+   "id": "d3626539-6c4d-4871-bb53-1ae227cf6425",
+   "title": "AI Deployment Strategist",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-08-14T10:36:32.840+00:00",
+   "department": "Delivery",
+   "team": "Delivery",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "8d7d188c-d74b-4527-af30-292f8564ef2d",
+   "title": "AI Deployment Strategist - Medtech R&D",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-08-14T14:51:09.922+00:00",
+   "department": "Delivery",
+   "team": "Delivery",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "e2225748-6e97-4f87-9b04-542a3e786f6c",
+   "title": "Senior AI Engineer",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-08-17T13:31:29.601+00:00",
+   "department": "Tech",
+   "team": "Tech",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "7442fb33-a140-4b5a-8790-8cce5054f0a0",
+   "title": "Enterprise Account Executive",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-08-18T15:18:45.436+00:00",
+   "department": "Sales & Marketing",
+   "team": "Sales & Marketing",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "f7620de5-bed8-4edf-b096-63d760cc733c",
+   "title": "Head of Product",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-08-21T13:29:10.884+00:00",
+   "department": "Product",
+   "team": "Product",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "1c0615c5-ad2e-4704-b8f8-91129d1bcc45",
+   "title": "AI Deployment Strategist \u2013 MedTech Regulatory Affairs",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-08-21T18:01:47.557+00:00",
+   "department": "Delivery",
+   "team": "Delivery",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "4523a751-0965-4185-8bf7-3821abb42b27",
+   "title": "AI Deployment Strategist \u2013 MedTech Quality Management",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-08-21T18:05:46.349+00:00",
+   "department": "Delivery",
+   "team": "Delivery",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "a7c8e58b-9126-4ba1-ba42-2b2d59ecf6c1",
+   "title": "Senior Product Manager",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-11-17T17:27:24.266+00:00",
+   "department": "Product",
+   "team": "Product",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "51cd3e31-ac8e-4b8e-88d5-a12c6e8464ba",
+   "title": "Forward Deployed Engineer",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-10-08T16:30:29.849+00:00",
+   "department": "Tech",
+   "team": "Tech",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "6f8c3e3f-f526-4cb7-89b3-e1cd807c66fc",
+   "title": "GTM Engineer",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-10-13T16:21:29.269+00:00",
+   "department": "Sales & Marketing",
+   "team": "Sales & Marketing",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "3ad420af-33fc-48bc-b8df-772ea0fa2d45",
+   "title": "Engineering Manager (Hands-On, Product Engineering)",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-11-18T12:02:23.087+00:00",
+   "department": "Tech",
+   "team": "Tech",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "5e9f6524-e65c-4129-b360-96f63207a967",
+   "title": "Senior Product Engineer (TypeScript, Full-Stack)",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-11-18T12:03:22.589+00:00",
+   "department": "Tech",
+   "team": "Tech",
+   "employmentType": "FullTime"
+  },
+  {
+   "id": "8c95581c-4a34-4307-8566-de48504bca98",
+   "title": "Technical Program Manager",
+   "location": "Berlin",
+   "workplaceType": "OnSite",
+   "isListed": true,
+   "publishedAt": "2026-11-18T12:02:52.890+00:00",
+   "department": "Tech",
+   "team": "Tech",
+   "employmentType": "FullTime"
+  }
+ ]
+}

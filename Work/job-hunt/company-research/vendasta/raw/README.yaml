@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+files:
+  job-847.json: BambooHR detail data for the posting, read 2026-11-14
+  job-847.txt: plain text of the posting description
+  careers-list.json: BambooHR list of all open Vendasta roles, 12 openings on 2026-11-14
+    (Saskatoon 5, Chennai 4, Boca Raton 3)
+note: Other pages were read through the fetch tool and are summarised in vertical-research/sources.yaml,
+  not saved as raw files.

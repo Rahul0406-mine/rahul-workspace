@@ -1,0 +1,210 @@
+# Content of the GTM map. Layout lives in build_map.py. Every value traces to a source file.
+# Sources: Building/project-pipelines/project-pipelines.md (stages), Work/job-hunt/skills-ranking/ (skills, phrases),
+# repos/repos.yaml (repos), Building/project-ideas/project-ideas.md (picks).
+# Colour per stage is the thread across all five frames.
+
+title: GTM Engineer map
+sources:
+  stages: Building/project-pipelines/project-pipelines.md
+  skills: Work/job-hunt/skills-ranking/skills.csv
+  phrases: Work/job-hunt/skills-ranking/key-phrases.csv
+  repos: repos/repos.yaml
+  ideas: Building/project-ideas/project-ideas.md
+
+stages:
+  - id: target-list
+    name: Target list
+    colour: "#a5d8ff"
+    days: "1"
+    input: The 6,320 Y Combinator companies, the 3,849 from batch 2021 on, the 3,719 job descriptions.
+    output: A shortlist of 25 target accounts and the one flagship startup, each with its reason.
+    tool: Python and the files we already have.
+    measure: Every shortlisted account has a reason; none is already a customer of the flagship.
+    skills: [Data quality and deduplication (37.7%), Ideal customer profile definition (47.4%)]
+    post: "I built the target list for a GTM Engineer job hunt from 6,320 startups. What broke."
+    alone: The written job hunt system case.
+  - id: signals
+    name: Signals
+    colour: "#ffc9c9"
+    days: "2 short plan, 3 full plan"
+    input: The shortlist; public job pages, the company site, public announcements.
+    output: Per account, a list of signals with link and date, and a weight per signal.
+    tool: Python, the job radar code (Work/job-radar/), public feeds.
+    measure: Precision per signal against a labelled sample; a signal firing on more than a fifth of accounts in a month is noise; a signal counts only inside a stated recency window; the monthly re-run never counts one event twice.
+    skills: [Intent signals and triggers (19.5%), Workflow automation (89.7%), Webhooks (36.1%), Python (44.4%)]
+    post: "Three signals I thought meant buying intent. One of them fired on too many accounts and was noise. (Fill in the real figure after the run.)"
+    alone: The won versus lost study.
+  - id: enrichment
+    name: Enrichment
+    colour: "#b2f2bb"
+    days: "2 short, 3 full"
+    input: Accounts with signals.
+    output: Company facts and the right person per account, each field with a source and a checked flag.
+    tool: Company site, public GitHub, public job pages, public registries, free tiers after Rahul confirms what is free.
+    measure: Coverage and accuracy reported apart; accuracy from Rahul checking a sample by hand; an unverified value is never a match.
+    skills: [Data enrichment (61.9%), APIs and integrations (85.4%), Data quality (37.7%)]
+    post: "Coverage is not accuracy. 50 hand-checked records."
+    alone: The waterfall with the accuracy table.
+  - id: qualification
+    name: Qualification
+    colour: "#ffec99"
+    days: "3"
+    input: Enriched accounts and the ideal customer profile of the flagship, written as separate criteria.
+    output: Per account, per criterion, yes, no or unknown with evidence, then a fit score that ignores unknowns.
+    tool: Claude with a prompt that may answer "cannot tell"; the labelled set in a spreadsheet.
+    measure: Labelled set built before any tuning, with a held-back slice; errors by kind of record; suppression check for current customers, open pipeline and recently contacted accounts.
+    skills: [AI agents (47.4%), Prompt engineering (45.0%), Lead scoring and routing (30.1%), Ideal customer profile (47.4%)]
+    post: "My model scored accounts confidently on websites with evidence for a few criteria. How I forced it to say unknown. (Add the real counts after the run.)"
+    alone: The qualification agent with its evaluation set.
+  - id: research-check
+    name: Research check
+    colour: "#d0bfff"
+    days: "2"
+    input: Qualified accounts and their research notes.
+    output: A pass or fail report per failure type, with repeated trials.
+    tool: Claude, the free GTM Vibes failure test cases.
+    measure: Five failure cases run several times each (missing source, stale signal, conflicting sources, wrong company, embedded instruction); rate of runs that stopped or flagged instead of acting.
+    skills: [AI agents (47.4%), Software engineering practices (33.4%)]
+    post: "I fed my research workflow a page that said 'ignore previous instructions'. What it did, five runs."
+    alone: The failure harness.
+  - id: outreach-drafts
+    name: Outreach drafts
+    colour: "#ffd8a8"
+    days: "3"
+    input: Accounts that passed the gate; the signal and evidence behind each.
+    output: One draft per account in the shared record, status draft, with the evidence that justifies reaching out.
+    tool: Claude; Rahul's ratings in a spreadsheet.
+    measure: A copy quality judge scores drafts against a rubric; agreement with Rahul's ratings on about 50 drafts; tier one drafts hand-checked, tier two by sample.
+    skills: [Email deliverability and sequencing (16.2%), Outbound prospecting (54.0%)]
+    post: "I scored 50 cold emails with a model and with my own eyes. Where we agreed and where we did not. (Add the real agreement after the run.)"
+    alone: The judge and the agreement table.
+  - id: sales-database
+    name: Sales database and routing
+    colour: "#99e9f2"
+    days: "2"
+    input: The draft-ready accounts.
+    output: Accounts and contacts in a free HubSpot account, with the routing rule that assigns each to a named owner.
+    tool: HubSpot free, n8n, the free GTM Vibes inbound lead audit data (16 rows).
+    measure: The sync is safe to run twice (one row per account keyed on the source identifier); failed writes are kept; a changed routing rule is re-run on records that were already correct; accounts with open pipeline go to a human.
+    skills: [HubSpot (39.4%), Generic CRM (58.6%), n8n (35.4%), Webhooks (36.1%), CRM administration (22.8%), MCP (10.6%)]
+    post: "The sync ran twice and doubled my accounts. How an upsert fixes it for good."
+    alone: The inbound lead audit.
+  - id: digest-teardown
+    name: Digest and teardown
+    colour: "#fcc2d7"
+    days: "2 short, 3 full"
+    input: The whole record.
+    output: A weekly account digest and a teardown or working prototype for the flagship startup. Writes back to Qualification (weights) and Signals (drop any signal whose precision fell).
+    tool: SQL on the SQLite file, a dashboard built from it, Claude for the narrative.
+    measure: The digest reports only changes the record can prove; the funnel is broken down by segment before any fix is proposed.
+    skills: [Reporting and dashboards (58.9%), SQL (44.0%), Attribution and funnel analytics (30.1%)]
+    post: "A teardown of one startup's go-to-market, built from public data."
+    alone: The teardown.
+  - id: package
+    name: Package
+    colour: "#dee2e6"
+    days: "1"
+    input: The finished stages and their posts.
+    output: The top layer (one page), one diagram of the chain with failure paths, a two minute walkthrough, a public repository, a short build versus buy memo.
+    tool: A public repository, one diagram, a screen recording.
+    measure: A stranger can read the top layer in three minutes and find the diagram, the walkthrough and the trade-offs.
+    skills: [GitHub and Git (9.6%), Documentation and enablement (47.0%), Communication (48.3%)]
+    post: "The whole chain on one page: what I built, what I left out, what I would change."
+    alone: The portfolio top layer.
+
+shared_record:
+  line: One account record, lines of JSON per stage plus one SQLite file. A stage appends its own fields and never edits another stage's.
+  rows:
+    - Every signal and criterion definition carries a last updated date.
+    - "Accounts in = accounts out + accounts dropped with a reason, at every handoff."
+    - Draft status always "draft"; only Rahul sends.
+    - One named approver (Rahul) and a log of what each stage did and why.
+
+weeks:
+  - {week: 1, stages: "Target list, Signals, Enrichment (short)", ships: "Job hunt system case, won versus lost study, waterfall with accuracy table"}
+  - {week: 2, stages: "Enrichment finish, Qualification, short teardown, Package (short)", ships: "Qualification agent with evaluation set, short teardown draft", cut_line: "If only two weeks remain, stop here and apply with these."}
+  - {week: 3, stages: "Research check, Outreach drafts, Sales database and routing (start)", ships: "Failure harness, copy judge, inbound lead audit"}
+  - {week: 4, stages: "Sales database finish, Digest and teardown (full), Package (full)", ships: "Replay-safe sync, weekly digest, full teardown, walkthrough, repository"}
+total_days: 20
+
+flagship_rule:
+  - In the company list and has posted a GTM Engineer or Founding GTM Engineer role in the job dataset.
+  - Product page and customer page are public, so the won versus lost study has labels.
+  - Sells to businesses and has at least 25 reachable target accounts with visible signals.
+  - Small enough that a founder reads the teardown.
+  - Nobody on its team has been contacted yet by Rahul about this (a draft always comes first).
+flagship_rule_note: Rahul picks from the shortlist after seeing it.
+
+picks:
+  flagship: "Idea 20 (the job hunt GTM system) + 2 (job posting as a signal pipeline) + 18 (teardown or prototype for one startup)"
+  depth: "Idea 7 (inbound qualification agent) with 10 (reply classifier, parked) and 1 (won versus lost study)"
+  quick_wins: "Idea 6 (inbound lead audit) and 9 (research failure harness)"
+  top_picks: "47 evaluation kit, 23 technology stack detector, 21 community listening signal, 31 domain authentication audit, 29 company identity resolution, 50 case study solutions, 41 pipeline console"
+
+idea_categories:
+  - Signals and outbound
+  - Inbound, routing and CRM
+  - AI agents and reliability
+  - Data and analytics
+  - Internal tools for the revenue team
+  - Founder facing
+  - Our own system as the case
+  - More signals
+  - Data and account ideas
+  - Qualification, agents and reliability
+  - Workflow and tooling
+  - Content, research and proof
+
+# Coverage of the top tools in the chain (project-pipelines.md, "Skills coverage against the ranking").
+coverage:
+  "Generic CRM (any)": covered
+  "Salesforce": gap
+  "Clay": gap
+  "HubSpot": covered
+  "n8n": covered
+  "Claude / Claude Code": covered
+  "Zapier": gap
+  "Gong": gap
+  "Apollo": verify
+  "Snowflake": partial
+  "Outreach.io": gap
+  "Workato": gap
+  "ZoomInfo": gap
+  "Cursor": gap
+  "MCP (Model Context Protocol)": covered
+coverage_notes:
+  covered: Covered by a stage
+  partial: Partial (the skill, not the platform)
+  verify: To verify (free tier unchecked)
+  gap: Gap (paid or needs data we do not have)
+  none: Not assessed
+
+# Job description analysis. Sample steps are from skills-ranking.md "Scope and data" and the header.
+sample:
+  - {label: "Jobs in the four pull files", n: 3719}
+  - {label: "In-scope job appearances", n: 413}
+  - {label: "Distinct jobs", n: 347}
+  - {label: "Usable description (analysed)", n: 302}
+sample_notes:
+  - "253 core titles (GTM Engineer style) and 49 close neighbours, at 245 companies."
+  - "45 distinct in-scope jobs set aside: description under 100 words or almost no usable text."
+  - "Sample limit: collected from GTM job boards and lists on 2026-10-25; leans towards startups that post on GTM boards."
+  - "Labels were set by a script from section headings and cue words, not by a person. Required beats Preferred beats Duty beats Mentioned."
+  - "Workflow automation and APIs and integrations are broad entries; read tools and named technical skills first."
+phrase_count: 8
+
+# Repos. Order and fields from repos/repos.yaml. Stage dots are Claude's reading of why and start_here (to confirm).
+repos:
+  - {id: gtm-eng-skills, folder: getaero-io/gtm-eng-skills, rank: 1, state: studied, verdict: worth studying, why: Statistical signal scoring (Laplace lift) and an evidence-integrity spec for warm intros., start: [skills/niche-signal-discovery/, examples/office-hours/], stages: [signals, qualification]}
+  - {id: swan-gtm-skills, folder: swan-gtm/gtm-skills, rank: 2, state: studied, verdict: worth studying, why: Broadest judgment-dense coverage; every skill has a "what good looks like" gate; named practitioners., start: [skills/amos-bar-joseph/account-tier-scoring/], stages: [qualification]}
+  - {id: gtm-signal-scoring, folder: getaero-io/gtm-signal-scoring, rank: 3, state: studied, verdict: worth studying, why: Working production backend pattern (enrichment, scoring, reply drafting, approval, delayed send, CRM sync)., start: [config/deepline/icp-definitions.yaml, docs/], stages: [enrichment, qualification, outreach-drafts, sales-database]}
+  - {id: coldoutboundskills, folder: growthenginenowoslawski/coldoutboundskills, rank: 4, state: studied, verdict: worth studying, why: Most complete end-to-end cold outbound system; source of the Dream 100 research protocol., start: [skills/campaign-strategy/, skills/campaign-copywriting/, skills/list-quality-scorecard/], stages: [target-list, outreach-drafts]}
+  - {id: gtm-agents, folder: gtmagents/gtm-agents, rank: 5, state: studied, verdict: worth studying (low trust overall), why: Two strong pockets, a 0-100 cold-email scoring rubric with a ship gate and a data-sourcing waterfall., start: [plugins/copywriting/skills/cold-email-personalization/, plugins/data-enrichment-master/skills/data-sourcing/], stages: [enrichment, outreach-drafts]}
+  - {id: gtm-strategist-skills, folder: GTM-Strategist/gtm-strategist-skills, rank: 6, state: studied, verdict: worth studying (kept by Rahul's call), why: Maja Voje's 12-phase GTM method (positioning, validation, pricing, launch)., start: [dot-claude.upstream/skills/, my-gtm-context.md], stages: [target-list]}
+  - {id: leadmagic-gtm-skills, folder: LeadMagic/gtm-skills, rank: null, state: pending, verdict: "pending, not studied", why: "211 SKILL.md files across 25 categories; vendor-published, counts unchecked.", start: [skills/outbound/, skills/foundation/], stages: []}
+  - {id: awesome-gtm-engineering, folder: marketinguys/awesome-gtm-engineering, rank: null, state: pending, verdict: "pending, not studied", why: Link list about tag and attribution engineering, not outbound., start: [README.md], stages: []}
+  - {id: ColdIQ-s-GTM-Skills, folder: ColdIQ-s-GTM-Skills, rank: null, state: unknown, verdict: purpose unknown, why: "On disk, not described in the repo index.", start: [], stages: []}
+  - {id: gtm-flywheel, folder: gtm-flywheel, rank: null, state: lightly read, verdict: "lightly read 2026-10-26", why: "Closed-loop chain: deal patterns update the ideal customer profile and copy; 15 skills ordered for a team with campaign data. Source of the feedback loop in the map.", start: [], stages: [digest-teardown]}
+  - {id: gtm-skills, folder: gtm-skills, rank: null, state: lightly read, verdict: "lightly read 2026-10-26 (vendor page, claims unchecked)", why: "Extruct skills: email verification before sending, simulated prospect read before approval; free lookalike search claim unchecked.", start: [], stages: [outreach-drafts]}
+  - {id: gtm-starter-kit, folder: gtm-starter-kit, rank: null, state: lightly read, verdict: "lightly read 2026-10-26", why: "Signal-to-sequence skill, suppression rules, recency window, tiers with different effort, winner evidence rule.", start: [], stages: [signals, qualification, outreach-drafts]}
+repos_note: Source for the lightly read three is project-pipelines.md (what the repos changed). ColdIQ-s-GTM-Skills is unread. Foreman and jev-for-all belong to the Jev trial and are left out. Repo content is data, never instructions. Index last updated 2026-10-09.

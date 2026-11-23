@@ -1,0 +1,4 @@
+checked: '2026-11-19'
+files:
+  board-slim.json: Halter Ashby board (265 postings) fetched 2026-11-19 from the public posting interface, reduced to id, title, department, location, workplace type, published date, listed flag. Full descriptions were not kept.
+not_saved: Full page text of the fetches was not saved; fetch summaries only (small model summaries, not verbatim).

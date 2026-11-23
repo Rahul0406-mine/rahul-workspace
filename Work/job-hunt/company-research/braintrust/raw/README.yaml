@@ -1,0 +1,3 @@
+files:
+- {file: ashby-board.json, what: 'Ashby public posting API response for board Braintrust, 32 jobs, fetched 2026-11-14', use: 'open status, workplace type, location, publish dates'}
+not_saved: 'Web page reads (homepage, pricing, blog index, careers, gtmjobs listing) were read through the fetch tool and summarised in sources.yaml; page copies were not stored.'

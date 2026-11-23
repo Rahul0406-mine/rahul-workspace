@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+findings:
+- id: sr-f01
+  finding: 'SriAI is a very early, tiny, low-code speed-to-lead product for Indian travel agencies and Meta advertisers. Evidence of traction: three unnamed testimonials and a festive 99 dollar monthly plan. No independent trace in search.'
+  label: observed and inferred
+- id: sr-f02
+  finding: 'Positioning drift: the home page sells a travel itinerary engine; the pricing page sells Meta lead-form qualification at 99 dollars a month. The product may still be finding its niche; the GTM Engineer would be shaping it.'
+  label: inferred
+- id: sr-f03
+  finding: 'The job is mostly implementation and customer onboarding (configure integrations, webhooks, test workflows, pilots, documentation), with pre-sales support. It is closer to a solutions or implementation engineer than a growth role.'
+  label: observed (posting), inferred (classification)
+- id: sr-f04
+  finding: 'Entry level, no years asked, equivalent practical experience accepted: no blocker for a candidate without a marketing background.'
+  label: observed
+- id: sr-f05
+  finding: 'Compliance exposure: automated outbound calls and WhatsApp in India need consent; the site itself says call recording and business-initiated messaging should not be enabled until consent is checked, and data may leave India.'
+  label: observed (site notes), inferred (risk)
+- id: sr-f06
+  finding: 'No founder, team page or funding found, so employer durability and pay cannot be judged.'
+  label: observed absence
+- id: sr-f07
+  finding: 'Stale or cached listing risk: applicants unchanged at 31 over 11 days and no listing on the careers page. Role may already be filled.'
+  label: inferred

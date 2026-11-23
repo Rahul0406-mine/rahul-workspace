@@ -1,0 +1,63 @@
+company: Shade Inc
+company_key: shadeinc
+checked: '2026-11-14'
+role:
+  title: GTM Engineer
+  department: Engineering (Ashby field)
+  reports_to: works directly with the chief executive (posting)
+  posting_id: dcf146d9-4411-4e98-9d67-e898c0f191ac
+  apply_url: https://jobs.ashbyhq.com/shade-inc/dcf146d9-4411-4e98-9d67-e898c0f191ac
+  title_class: core title (GTM Engineer); not marked founding or intern
+status_now:
+  open: true
+  evidence: Ashby board application programming interface queried 2026-11-14 about 17:25 UTC lists the posting with isListed true, published 2026-11-10T01:11:54Z
+  label: observed
+  apply_page: a page fetch of the posting returned only the title "GTM Engineer @ Shade.inc"; the page renders by script, so the application form fields were not read
+workplace:
+  posting_text: '"In-Person (4 days a week), NYC"; benefits line "Shipping code happens in person"; qualification "Based in NYC"'
+  ashby_fields: workplaceType Hybrid and isRemote true
+  verdict: four days in person in New York City per the posting text. The board field says hybrid and isRemote true, which does not match the text. Conflict recorded; the posting text is treated as the rule. Not a remote role.
+  label: observed, two sources disagree
+pay:
+  base_and_equity: '"$160-$180K, 0.05-0.1%" (posting text)'
+  board_field: Ashby shows no compensation (shouldDisplayCompensationOnJobPostings false)
+  inside_accepted_band: above the 60 to 150 thousand band the project accepts as typical; accepted as it is higher, not rejected
+  label: observed in posting text, company claim
+requirements_quoted:
+  - '2+ years of full-stack, full-time engineering experience, ideally working closely with sales, marketing, or growth'
+  - 'Experience at a startup'
+  - 'Experience with typescript/react/nextjs/tanstack'
+  - 'Strong Python and SQL, with experience in BigQuery or another data warehouse'
+  - 'LLM and agent engineering experience'
+  - 'Understanding how a GTM team runs (pipeline stages, handoffs, forecasting, renewals) well enough to spot where reps lose time and where revenue leaks'
+  - 'Based in NYC'
+  - 'If you’ve built side projects that are used by thousands of people or worked at companies where you’ve owned features end to end then we’re probably excited about you.'
+tools_named_check:
+  record_says: Clay, n8n, Python, SQL, BigQuery, LLM
+  posting_actually_says:
+    Clay: named as a customer ("Customers include Meta, The New York Times, Grüns, HelloFresh, and Clay"), not as a tool the hire will use
+    n8n: appears in a product marketing line ("Using n8n automations? Works with Shade"), not as the team's stack
+    Python_SQL_BigQuery_LLM: named as qualifications
+    company_stack: Python, NodeJS, NextJS, C++ with a postgres database
+  consequence: The tool list in the posting record overstates Clay and n8n. This is a full-stack engineering seat, not a no-code tooling seat.
+proof_of_work_asked: partly. The posting asks for shipped code and side projects used by thousands, not for a portfolio link or an application task. Application form not read.
+owns:
+  - All go-to-market tooling and systems across sales, marketing and customer success
+  - 'Full-stack internal tools for business development, account executive and account manager functions: automated call review, deal management, customer relationship management hygiene, next-step prompts'
+  - A signals platform that ranks accounts for business development representatives using intent, product usage and engagement signals
+  - 'Call intelligence end to end: sync every sales call, customer call and user interview and extract product, interview and competitive insights'
+design_tenets_in_posting: minimal dependencies, monolith over microservices, solve the core issue, simplicity of reading files directly
+eligibility:
+  india_remote_eligibility: unknown; no remote option
+  united_states_work_authorization_or_sponsorship: unknown, not stated in the posting
+fit_notes:
+  - Experience requirement (2+ years full time engineering, startup, typescript and React) is a large readiness gap for Rahul.
+  - Location does not reject the role; it needs a relocation and permission to work answer first.
+other_open_roles_same_board:
+  - Business Development Representative (published 2026-05-05)
+  - Account Executive (2026-04-26)
+  - Account Manager (2026-10-21)
+  - Design Generalist (2026-11-09)
+  - Head of Finance (2026-11-10)
+  - HR and Recruiting Lead (2026-11-11)
+decision_state: bounded research case; applications deferred under the standing decision on applications; nothing sent

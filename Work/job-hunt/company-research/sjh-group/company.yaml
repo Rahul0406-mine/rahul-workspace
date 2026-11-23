@@ -1,0 +1,58 @@
+company: SJH Group
+domain: sjhgroup.com
+checked: '2026-11-19'
+review_status: first pass, no independent review
+vertical: 'Employee-owned publishing and creative group in London: commissioned commemorative and institutional
+  books (St James''s House), art and design book imprints, film and digital media (SJH Studios), live
+  events (SJH Events). Not software.'
+identity_note: Several unrelated companies share the name (SJH Group Contractors Ltd, SJH Group Shropshire
+  Limited, SJH Property Group, SJH International Chemical Group, and the separate listed St James's House
+  PLC). The one linked from the Shortlist posting summary is sjhgroup.com, the London publishing group.
+  Whether the LinkedIn posting itself belongs to this company is inferred from that link, not confirmed
+  from the posting text.
+facts:
+- id: sj-01
+  fact: 'Employee-owned group of five businesses: St James''s House, SJH Studios, SJH Events, Artifice
+    Press, Black Dog Press.'
+  label: claimed, company site read 2026-11-19
+  source: s-01
+- id: sj-02
+  fact: Legal entity S.J.H. Group Limited, company 10660656, incorporated 9 March 2017, active, SIC 58190
+    Other publishing activities, registered office Fortess Grove, London NW5 2HD.
+  label: observed, Companies House 2026-11-19
+  source: s-02
+- id: sj-03
+  fact: Moved to employee ownership through an Employee Ownership Trust, confirmed January 2024; board
+    of trustees of five named people.
+  label: claimed, company site; trustee company registered as significant control 31 January 2024 per
+    search result
+  source: s-01, s-02
+- id: sj-04
+  fact: Describes a 25-year story and an increasingly digital way of working. No founding year, headcount,
+    revenue or client names on the site.
+  label: claimed
+  source: s-01
+- id: sj-05
+  fact: 'Headcount estimates conflict: 11 to 50 (ZoomInfo) and 51 to 100 (Prospeo). Both third party estimates,
+    not opened in full.'
+  label: conflict, third party estimates
+  source: s-04
+- id: sj-06
+  fact: 'St James''s House recent titles: Monarchy and Democracy; 100 Years of the Phantom; The Commonwealth
+    at 75; 50 Years of the PFA Awards; 75 Years of the National Health Service; King Charles III. Services:
+    editorial, design, production, launch, publicity.'
+  label: claimed, company page
+  source: s-03
+- id: sj-07
+  fact: Runs a Substack giving free illustrated books on history, culture and leadership, launched about
+    one month before 2026-11-19. This looks like a new owned content channel.
+  label: observed, substack page
+  source: s-05
+- id: sj-08
+  fact: No careers page and no job listings on the company site.
+  label: observed
+  source: s-01
+- id: sj-09
+  fact: 'Funding: none (employee owned). No venture investors found.'
+  label: inferred from ownership structure
+  source: s-01

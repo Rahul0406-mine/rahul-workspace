@@ -1,0 +1,21 @@
+company: BetterContact (bettercontact.rocks)
+role_title: GTM Engineer (aggregators add Remote)
+link: https://www.linkedin.com/jobs/view/4487736855
+found_date: '2026-11-11'
+source: Work/job-hunt/job-postings/current-postings.jsonl (core role, posting id from the January board sweep);
+  text re-read on LinkedIn 2026-11-11. Employer own board not found.
+location_and_remote: 'Posting text: on-site in Berlin (WeWork office), contractor basis possible. Aggregator title
+  says Remote. Conflict recorded in the study claims.'
+title_check: 'pass: GTM Engineer (decision 210).'
+pay: not stated in the posting text; radar figure 2.5K to 3.5K dollars a month is unsourced; if true it is under
+  60K a year and would be tagged, never rejected (decision 209)
+fit_notes:
+- 'Build role: Clay, n8n, HubSpot, signal routing, product-led activation and win-back (posting).'
+- Five person company; founder has run go-to-market alone for three years (founder posts).
+- Junior to mid role, entry level on LinkedIn.
+red_flags:
+- Asks for a system built and running in production; Rahul has none (decision 221).
+- On-site Berlin; visa and relocation not stated; India eligibility unknown.
+- Pay not stated.
+contact_rule: No contact prohibition found in the posting text. Applications deferred (decision 221); share work
+  first (decision 223).

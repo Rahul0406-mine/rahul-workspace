@@ -1,0 +1,34 @@
+checked: '2026-11-14'
+status: assistant written, not independently reviewed
+findings:
+  - id: ff-01
+    finding: The company sells a long cycle, high trust product to Fortune 500 finance and operations buyers, so its go-to-market is account based, not self serve
+    label: inferred
+    claims: fg-c05, fg-c16
+  - id: ff-02
+    finding: The only named result is the company's own Veritiv story; no outside source confirms it
+    label: claimed
+    claims: fg-c06
+  - id: ff-03
+    finding: Funding is unknown from a primary source; third party and hiring wording both contradict the posting record that says unfunded
+    label: claimed, conflict
+    claims: fg-c07, fg-c08, fg-c09
+  - id: ff-04
+    finding: SAP itself and funded startups sell agents into the same buyers, so FlowGen needs a reason to be picked over a platform owner
+    label: claimed
+    claims: fg-c14, fg-c15
+  - id: ff-05
+    finding: Public footprint is thin, one blog post, no reviews, no found founder posts, pages for company and news unreadable
+    label: observed for the blog, inferred for the rest
+    claims: fg-c13, fg-c20
+  - id: ff-06
+    finding: The company is small and hiring broadly at once (11 roles, nine of them non engineering), and the GTM Engineer is asked to build the first systems for account discovery, enrichment and scoring
+    label: observed for the roles, inferred for the reason
+    claims: fg-c01, fg-c10
+forcing_questions:
+  - question: What do the winners know that buyers do not say
+    answer: unknown; buyer words were not found
+  - question: Which belief does the category take for granted
+    answer: that agents inside ERP can be trusted with posting and payment actions; the CTO post treats this as the first question every buyer asks (fg-c11, s-05), so proof of safety is the central sales problem (inferred)
+  - question: Which customer pain is nobody building for
+    answer: unknown; not tested

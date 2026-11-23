@@ -1,0 +1,58 @@
+checked: '2026-11-19'
+claims:
+- id: jw-c01
+  claim: The Associate GTM Engineer role is open now
+  evidence: observed, greenhouse API HTTP 200 and apply page HTTP 200, 2026-11-19
+  source: s-01, s-02
+- id: jw-c02
+  claim: Pay is 98,000 to 122,000 dollars base, hybrid two days a week in New York City
+  evidence: observed, posting text
+  source: s-01
+- id: jw-c03
+  claim: The role builds a campaign quality assurance agent, an inbound chat and voice qualification agent and self-serve campaign tooling
+  evidence: observed (stated plans for the first year; not proof they exist or work)
+  source: s-01
+- id: jw-c04
+  claim: Justworks sells payroll, benefits and human resources services to small businesses mainly as a professional employer organization
+  evidence: claimed by Sacra and review sites; consistent with posting text ("We solve HR issues")
+  source: s-03, s-01
+- id: jw-c05
+  claim: More than 14,000 small business customers and about 140,000 co-employed workers
+  evidence: claimed, third party, September 2024
+  source: s-03
+- id: jw-c06
+  claim: Revenue was 982.7 million dollars in 2021
+  evidence: claimed, third party reading of an old filing
+  source: s-03
+- id: jw-c07
+  claim: Roughly 200 staff were cut in February 2025
+  evidence: claimed, Sacra; one weak aggregator
+  source: s-03, s-07
+- id: jw-c08
+  claim: The company aims to return to profitability in early 2027
+  evidence: claimed, Sacra; no company statement read
+  source: s-03
+- id: jw-c09
+  claim: Justworks launched an MCP connection for administrators on 2026-07-16
+  evidence: claimed, search summary of the company's update page; page not opened
+  source: s-07
+- id: jw-c10
+  claim: The chief executive is Mike Seckler
+  evidence: unverified, conflicts with Sacra (Isaac Oates)
+  source: s-03, s-10
+- id: jw-c11
+  claim: Support is slow and fees are high according to some customers
+  evidence: claimed by reviewers, counts only
+  source: s-09
+- id: jw-c12
+  claim: The company is building an AI enablement function (internal tooling team) and an AI go-to-market governance model with permissions and human approvals
+  evidence: observed in postings
+  source: s-05, s-06
+- id: jw-c13
+  claim: Justworks is rated the best small business PEO by several review sites
+  evidence: claimed, affiliate style sources, no consistency
+  source: s-08
+- id: jw-c14
+  claim: Work authorization or sponsorship is required or offered
+  evidence: unknown, the posting text is silent
+  source: s-01

@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+claims:
+- {id: ws-c01, claim: The Senior GTM Engineer role is open now, evidence: 'observed, Ashby board isListed true 2026-11-14, published 2026-10-21', source: s-01}
+- {id: ws-c02, claim: The role is onsite in New York with no remote wording, evidence: 'observed, workplace type OnSite, isRemote false', source: s-01}
+- {id: ws-c03, claim: Pay 170K to 230K dollars, evidence: 'observed in workspace record; not re-read on the live page', source: s-03}
+- {id: ws-c04, claim: The company is wordsmith.ai, legal AI for in-house teams, evidence: 'observed, home page and board agree', source: s-02}
+- {id: ws-c05, claim: 70M dollar Series B on June 3 2026, evidence: 'claimed, many outlets agree', source: s-04, s-05}
+- {id: ws-c06, claim: 14M extension in August 2026 led by Intact Private Capital, evidence: 'claimed, three secondary sources, no primary read', source: s-08}
+- {id: ws-c07, claim: More than 500 customers, evidence: 'claimed, company and press', source: s-02, s-04}
+- {id: ws-c08, claim: Headcount about 130 in June 2026 aiming at 300, evidence: 'claimed, press', source: s-04}
+- {id: ws-c09, claim: The role is the first hire of a new GTM engineering function reporting to the chief marketing officer, evidence: 'claimed, posting text', source: s-03}
+- {id: ws-c10, claim: Trustpilot cut contract review time 85 percent, evidence: 'claimed, company headline, linked story not read', source: s-02}
+- {id: ws-c11, claim: SOC 2 Type II and AES-256, evidence: 'claimed, secondary source only; company pages read did not state it', source: s-05}
+- {id: ws-c12, claim: US was about 30 percent of revenue mid 2025 and is growing fastest, evidence: 'claimed, Sacra', source: s-05}
+- {id: ws-c13, claim: Company publishes two to three posts a week, evidence: 'observed over a two week window only', source: s-06}
+- {id: ws-c14, claim: Rahul lacks the 5+ years asked, evidence: 'inferred from workspace facts', source: s-03}

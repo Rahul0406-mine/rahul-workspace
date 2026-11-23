@@ -1,0 +1,30 @@
+checked: '2026-11-13'
+findings:
+- id: nf-01
+  finding: Fleetio sells to fleet managers as the maintenance system of record, and now bets that AI plus its repair shop network makes it the place where repair spending is controlled. The distinct pitch is cost control (rejected line items), not tracking.
+  claims: fv-08 fv-09 fv-10
+  label: observed and claimed
+- id: nf-02
+  finding: The category splits into telematics first suites that add maintenance and maintenance first tools that rely on telematics partners. Fleetio depends on partners that also sell against it.
+  claims: fv-12 fv-13 fv-19
+  label: inferred
+- id: nf-03
+  finding: Reviewers praise breadth and support, and complain about setup effort and integration reliability, not about missing features. A product that grows more features raises setup cost.
+  claims: fv-14 fv-15 fv-16
+  label: observed, small sample
+- id: nf-04
+  finding: AI approval is moving from advice to autonomy (auto approval limits). All proof of accuracy is company measured; no false approval rate, no independent test.
+  claims: fv-08 fv-09 fv-10
+  label: observed
+- id: nf-05
+  finding: Cheap entry products (free and 2 to 9 dollars) pressure the low end where Fleetio's trial is aimed; Fleetio prices by vehicle with tier limits so cost rises with fleet size.
+  claims: fv-11 fv-20
+  label: observed
+- id: nf-06
+  finding: Everyone is blind to trial to paid conversion, churn by tier, and what share of shop network repair orders pass through AI approval.
+  claims: fv-08
+  label: unknown
+- id: nf-07
+  finding: 'Unbuilt pain visible in customer words: telematics data that arrives on time, parts reorder logic, downtime tracking in service history.'
+  claims: fv-14
+  label: observed, one or two reviewers each

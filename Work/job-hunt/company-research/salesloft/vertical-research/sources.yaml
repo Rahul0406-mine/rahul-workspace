@@ -1,0 +1,15 @@
+checked: '2026-11-19'
+sources:
+- {id: s-01, url: 'https://boards-api.greenhouse.io/v1/boards/salesloft/jobs/8386104', what: role text, how: read via page reader summary}
+- {id: s-02, url: 'https://boards-api.greenhouse.io/v1/boards/salesloft/jobs', what: full board of 24 roles, how: read via page reader summary}
+- {id: s-03, url: 'https://www.salesloft.com/company/careers?gh_jid=8386104', what: apply page, how: read; landing page only, no role text}
+- {id: s-04, url: 'https://salesloft.com/company/newsroom/clari-salesloft-merger', what: merger release, how: read}
+- {id: s-05, url: 'https://www.salesloft.com', what: homepage, how: read}
+- {id: s-06, url: 'https://www.salesloft.com/company/about-us', what: about page, how: 404, not reached}
+- {id: s-07, url: 'https://www.businesswire.com/news/home/20250805575986/en/Clari-and-Salesloft-Announce-Agreement-to-Merge', what: agreement press release, how: search title only}
+- {id: s-08, url: 'https://www.warntracker.com/layoff/clari-2026-01-05', what: Clari layoff notice January 2026, how: search summary only}
+- {id: s-09, url: 'https://www.warntracker.com/layoff/clari-2026-04-11', what: Clari layoff notice April 2026, how: search summary only}
+- {id: s-10, url: 'https://oliv.ai/blog/best-clari-alternatives-competitors', what: competitor list, how: search summary only, vendor blog, interested}
+- {id: s-11, url: 'https://abmatic.ai/blog/alternatives-to-clari-2026', what: competitor framing, how: search summary only, vendor blog, interested}
+- {id: s-12, url: 'https://industry-lens.com/companies/salesloft', what: aggregator on post-merger layoffs, how: search summary only, weak}
+- {id: s-13, url: 'https://integration.clari.com/press/new-clari-labs-research-reveals-enterprises-missed-revenue-targets-in-2025/', what: Clari Labs research January 2026, how: search summary only}

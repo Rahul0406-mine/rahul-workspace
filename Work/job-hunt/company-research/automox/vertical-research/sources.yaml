@@ -1,0 +1,45 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://boards-api.greenhouse.io/v1/boards/automox/jobs
+  read: "full response (2 jobs) and the single job record, fetched 2026-11-19"
+  type: primary, company hiring board
+- id: s-02
+  url: https://www.automox.com
+  read: "page read through the fetch tool, summary of whole page"
+  type: primary, company
+- id: s-03
+  url: https://job-boards.greenhouse.io/automox/jobs/5478171008
+  read: "page read, apply button and form described; form fields not submitted"
+  type: primary, apply page
+- id: s-04
+  url: https://www.automox.com/resources
+  read: "page read; one featured white paper (The Composition Point), three events; no dated blog list"
+  type: primary, company
+- id: s-05
+  url: "web search excerpts (venturebeat, dbta, securityweek, welcometothejungle, arc.dev, simplify)"
+  read: excerpts only
+  type: third party, weak
+- id: s-06
+  url: https://www.automox.com/resources/news/automox-announces-new-ceo
+  read: "page read through the fetch tool, summary"
+  type: primary, company press release dated 2025-05-15
+- id: s-07
+  url: https://www.automox.com/resources/news/automox-mcp-server-3-0
+  read: "search excerpt only, plus related results (2.2 release, github repository, helpnetsecurity 2026-07-08)"
+  type: company, one independent trade report on version 2.2
+- id: s-08
+  url: "web search excerpts (action1 blog, g2, trustradius, superops, thectoclub, automox own comparison)"
+  read: excerpts only
+  type: vendor and review aggregators, interested sources
+- id: s-09
+  url: https://www.automox.com/company
+  read: "page read, little detail: no founding year, leaders or headcount"
+  type: primary, company
+not_reached:
+- "Automox blog listing (no dated posts returned)"
+- "LinkedIn and X posts of the company, chief executive and chief technology officer"
+- "G2, Gartner Peer Insights and Reddit review text"
+- "Full text of the Composition Point white paper"
+- "Pricing page, customer stories, partner or Alliances program pages"
+- "Any primary revenue, customer count or valuation figure"

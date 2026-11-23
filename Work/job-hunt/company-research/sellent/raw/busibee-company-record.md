@@ -1,0 +1,4 @@
+Source: https://busibee.be/fr/0792973416-sellent.md fetched 2026-11-19 (fetch tool summary of a third party aggregator of Belgian filings).
+Sellent, enterprise number BE 0792.973.416, public limited company (SA), Bredestraat 4, 2000 Antwerpen, founded 27 October 2022. Directors: Bonanza Group (Liesbet Sterkendries), De Cronos Groep (Dirk Deroost), Josephus de Wit. 7 full-time equivalents at end of 2025. Industry codes: IT consulting and PR and communication consulting.
+Revenue: 2025 584,934 euro; 2024 514,959; first period (to end 2023) 241,573. Net result: 2025 minus 72,873; 2024 minus 45,645; first period minus 162,852. Equity 2025 minus 219,370. Debts 330,500. Cash 8,141. Debt ratio 297 percent, aggregator health score 8 percent.
+Note: a Sortlist French profile search excerpt lists the location as Diest; the filing record and company site say Antwerp.

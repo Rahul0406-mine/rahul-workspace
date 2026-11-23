@@ -1,0 +1,10 @@
+note: "Key fetched page text from 2026-11-19, summarised by the fetch tool (not verbatim page dumps). Files below hold the summaries."
+files:
+  - sellent-be-home.md
+  - sellent-be-about.md
+  - lemlist-expert-listing.md
+  - busibee-company-record.md
+not_reached:
+  - "LinkedIn job page (HTTP 429 to my fetch)"
+  - "sortlist.be profile (HTTP 403); only search excerpts seen"
+  - "sellent.zohorecruit.eu careers page (returned only a heading)"

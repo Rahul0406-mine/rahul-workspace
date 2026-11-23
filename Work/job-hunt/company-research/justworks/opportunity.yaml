@@ -1,0 +1,41 @@
+company: Justworks
+checked: '2026-11-19'
+role:
+  title: Associate GTM Engineer
+  requisition: JR103825
+  department: GTM Effectiveness
+  location: New York, New York (55 Water Street office)
+  workplace: Hybrid, two days a week in the office (observed, posting text and hashtag Hybrid)
+  pay: 98,000 to 122,000 dollars a year base for the New York office (observed). One job aggregator shows an estimate of 125,000 to 220,000; ignore it, it is not the employer figure.
+  reports_to: Director of Revenue Strategy and Operations; works in a pod with Marketing; GTM Engineers review code
+  first_published: '2026-11-12'
+  application_deadline: none stated
+open_status:
+  state: open
+  evidence: greenhouse board API returned the job HTTP 200 on 2026-11-19, listed in the 108-role board list; apply page redirects to job-boards.greenhouse.io/justworks/jobs/8383270 and returned HTTP 200. The application form itself was not opened or submitted.
+  label: observed
+apply_page: https://boards.greenhouse.io/justworks/jobs/8383270
+build_first_year_stated:
+- A campaign quality assurance agent that catches broken tracking before launch
+- An inbound agent behind website chat and voice bots that qualifies and routes buyers in real time
+- Self-serve tooling so marketers launch campaigns without waiting on operations
+stack_named: Salesforce, Customer.io, Snowflake, LLM application programming interfaces, Model Context Protocol; preferred LeanData, Chili Piper, Clay, n8n, Zapier, Marketo, HubSpot, Braze, Iterable
+required_as_written:
+- 2 to 3 years in Salesforce administration, marketing operations, business systems or a related technical go-to-market role
+- Hands-on Salesforce (Flows, validation rules, objects, campaign structures)
+- Marketing operations fluency (lead lifecycle, qualified lead and routing logic, campaign setup, tracking parameters and attribution, consent)
+- Evidence of something built with AI or code; a GitHub link or demo beats a certification
+- Working Python or JavaScript or TypeScript plus Git basics; SQL fundamentals; clear written documentation
+ladder: Entry point to a GTM Engineer track; next step GTM Engineer owning production applications end to end.
+eligibility:
+  location: Hybrid in New York City. Remote is not offered for this role. Location never rejects a role (workspace rule); it is tagged for review.
+  work_authorization: The saved posting text does not mention work authorization or sponsorship. Unknown.
+  india_eligibility: unknown, no source says
+  remote_basis: not remote; on site two days a week
+role_class: core title (GTM Engineer family, junior level). Judged by responsibilities, it is real engineering work on marketing operations, not a sales role.
+pay_vs_range: inside the 60,000 to 150,000 accepted band
+caution:
+- The posting asks for evidence of past Salesforce and marketing operations work; the required years and tools are stated plainly. Rahul's readiness is not assessed here.
+- Same department hiring a Senior GTM Technology Administrator and a marketing operations manager suggests the stack work is shared; scope boundaries unknown.
+verdict: Worth a deeper study and an application decision after readiness and work authorization are checked. Role content is strongly GTM engineering. Two open points block an apply call, hybrid New York and unstated authorization.
+review_status: first pass, no independent review

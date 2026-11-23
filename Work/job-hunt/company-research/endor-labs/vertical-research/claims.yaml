@@ -1,0 +1,15 @@
+checked: '2026-11-19'
+claims:
+- {id: el-c01, claim: The GTM Engineer role is open now, evidence: 'observed, board lists it and the job page shows an Apply form, 2026-11-19', source: 's-01, s-02'}
+- {id: el-c02, claim: The role is Remote US, evidence: 'observed, board and page label; practice not otherwise established', source: 's-01, s-02'}
+- {id: el-c03, claim: Pay is not stated, evidence: 'observed, no range on the page', source: s-01}
+- {id: el-c04, claim: The role is internal AI transformation across non-engineering functions, not a product go-to-market role, evidence: 'observed, posting text', source: s-01}
+- {id: el-c05, claim: The role asks for 5 plus years, evidence: 'observed, posting text', source: s-01}
+- {id: el-c06, claim: Total funding is 163 million dollars, evidence: 'claimed, posting; equals Series A 70 plus Series B 93; other databases list 188 and 208 million', source: 's-01, s-06, s-08'}
+- {id: el-c07, claim: Annual recurring revenue grew 30 times in 18 months with 166 percent net revenue retention, evidence: 'claimed, company blog, no absolute revenue figure', source: s-07}
+- {id: el-c08, claim: Customers include OpenAI, SpaceX, Atlassian and others, evidence: 'claimed, posting and site logos; contract size unknown', source: 's-01, s-03'}
+- {id: el-c09, claim: Cursor had a 60 billion dollar exit to SpaceX and Cognition a 48 billion dollar valuation (posting statement), evidence: 'claimed in the posting, not verified; not used as fact', source: s-01}
+- {id: el-c10, claim: Forrester named Endor Labs a Leader in the Agentic Development Security Wave, evidence: 'claimed, company; report not read', source: 's-05, s-09'}
+- {id: el-c11, claim: The free developer tier needs no account, evidence: 'observed, pricing page', source: s-04}
+- {id: el-c12, claim: The company is hiring about 12 sales and sales development roles plus enablement, onboarding and recruiting roles, evidence: 'observed, 42 job board listing', source: s-02}
+- {id: el-c13, claim: Public reviews are positive but few, evidence: 'observed in search summaries; pages not opened', source: s-11}

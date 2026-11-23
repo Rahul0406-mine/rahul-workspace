@@ -1,0 +1,86 @@
+checked: '2026-11-19'
+sources:
+- id: gg-s01
+  what: Ashby board programming interface, board geniusai
+  url: https://api.ashbyhq.com/posting-api/job-board/geniusai?includeCompensation=true
+  read: full response saved at raw/ashby-board.json
+  tier: primary
+- id: gg-s02
+  what: Apply page
+  url: https://jobs.ashbyhq.com/geniusai/c730cbe4-b8d1-4f51-b5fc-cee684075ca5
+  read: page fetch returned the title only (renders by script); form not read
+  tier: primary, not reached
+- id: gg-s03
+  what: geniusai.com (unrelated company check)
+  url: https://geniusai.com
+  read: homepage text, whole
+  tier: primary; shows an unrelated Bay Area IT and drone service
+- id: gg-s04
+  what: glossgenius.com careers page
+  url: https://glossgenius.com/careers
+  read: first part (team stories, counters, values); open roles list not read
+  tier: primary, company issued
+- id: gg-s05
+  what: glossgenius.com about page
+  url: https://glossgenius.com/about
+  read: whole text
+  tier: primary, company issued
+- id: gg-s06
+  what: glossgenius.com pricing page
+  url: https://glossgenius.com/pricing
+  read: first part (plans, rates); add ons partly
+  tier: primary
+- id: gg-s07
+  what: glossgenius.com home page
+  url: https://glossgenius.com
+  read: navigation and first sections
+  tier: primary
+- id: gg-s08
+  what: Fortune, rebrand and Series D
+  url: https://fortune.com/2026/07/21/glossgenius-rebrand-genius-ai-small-businesses-beauty-unicorn-series-d/
+  read: through a page reader (summary), not raw text
+  tier: secondary, press
+- id: gg-s09
+  what: Pulse 2, rebrand and Series D press release rewrite
+  url: https://pulse2.com/genius-ai-announces-series-d-at-1-15-billion-valuation-and-rebrands-from-glossgenius/
+  read: through a page reader (summary)
+  tier: secondary, press release based
+- id: gg-s10
+  what: Techstars blog on the rebrand
+  url: https://www.techstars.com/blog/startup-spotlight/glossgenius-becomes-genius-ai-inside-the-dollar115b-bet-on-the-physical-economy
+  read: through a page reader (summary)
+  tier: secondary, investor affiliated (interested)
+- id: gg-s11
+  what: Review sites (Trustpilot, Capterra, GetApp, Software Advice) for GlossGenius
+  url: https://www.capterra.com/p/174830/GlossGenius/reviews/
+  read: search excerpts only; pages not opened
+  tier: third party, excerpts
+- id: gg-s12
+  what: Vendor comparison blogs (Zenoti, Salonist, Mio Salon, Pabau, thesalonbusiness) on rivals
+  url: https://thesalonbusiness.com/glossgenius-alternatives/
+  read: search excerpts only; interested sources
+  tier: third party, interested
+- id: gg-s13
+  what: AI receptionist comparison pages (Goodcall, Rosie, Slang, Reception.ai)
+  url: https://dupple.com/learn/best-ai-receptionists
+  read: search excerpts only
+  tier: third party, interested
+- id: gg-s14
+  what: Older job listings by the same company (Outbound Marketing Associate, Senior Manager Growth Operations, Growth Lead)
+  url: https://builtin.com/job/outbound-marketing-associate/6997101
+  read: search excerpts only
+  tier: job aggregator, excerpts, dates unknown
+- id: gg-s15
+  what: glossgenius.com blog front page
+  url: https://glossgenius.com/blog
+  read: topic menu only; post list not read. Sitemap lists 200 locations.
+  tier: primary
+not_reached:
+- apply form fields and applicant count
+- LinkedIn and X posts by the company, founders or the Growth team
+- Reddit and community threads from beauty professionals
+- full Trustpilot, Capterra, G2 pages
+- Better Business Bureau complaints cited by one aggregator (unverified)
+- Glassdoor or Blind employee views
+- Crunchbase or PitchBook (paywalled)
+- the Fortune, Pulse 2 and Techstars pages in raw form

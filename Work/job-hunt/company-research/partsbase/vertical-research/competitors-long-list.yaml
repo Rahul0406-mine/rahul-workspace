@@ -1,0 +1,71 @@
+checked: '2026-11-19'
+limit: Built from one vendor comparison article (Rotabull, undated) and search excerpts. Sizes and prices are claims. No competitor site was read directly.
+competitors:
+- name: Inventory Locator Service (ILS)
+  type: direct, parts locator and marketplace
+  claim: Aviation's largest and most active marketplace; with Partsbase one of the two largest listing services
+  pricing: premium with a commitment (claimed)
+  source: pb-s05
+  evidence: claimed
+- name: Locatory
+  type: direct, locator
+  claim: Third largest locator; engagement mostly in Europe, the Middle East and Africa; based in Vilnius, Lithuania; has an artificial intelligence search tool
+  source: pb-s05, pb-s06
+  evidence: claimed
+- name: ePlane
+  type: direct, marketplace with purchase
+  claim: Free for suppliers, buyers can purchase; smaller; recently launched a paid tier
+  source: pb-s05
+  evidence: claimed
+- name: Aeroxchange
+  type: adjacent, order lifecycle network founded by an airline consortium in 2000
+  claim: Complex setup and integration
+  source: pb-s05
+  evidence: claimed
+- name: SkySelect
+  type: adjacent, request for quote automation with no listings
+  claim: Buyer enters a demand list and requests go to selected suppliers
+  source: pb-s05
+  evidence: claimed
+- name: StockMarket.aero
+  type: adjacent, bundled with Quantum Control software
+  claim: Airlines do not search here
+  source: pb-s05
+  evidence: claimed
+- name: b2b-aero.com
+  type: adjacent, repair capability listings
+  claim: More than five million repair capabilities
+  source: pb-s05
+  evidence: claimed
+- name: The145
+  type: adjacent, repair shop listings and awards
+  source: pb-s05
+  evidence: claimed
+- name: AVspares
+  type: direct, free parts listings indexed by search engines
+  source: pb-s05
+  evidence: claimed
+- name: AeroParts Now
+  type: direct, request and quote focus
+  source: pb-s06
+  evidence: claimed
+- name: fipart
+  type: direct, German online parts marketplace founded 2007
+  source: search excerpt on competitor tracking sites
+  evidence: claimed, weak
+- name: Exportery
+  type: direct, global spare parts platform
+  source: search excerpt
+  evidence: claimed, weak
+- name: Rotabull
+  type: adjacent, quoting workflow software for suppliers that sits on top of the marketplaces
+  source: pb-s05 (author)
+  evidence: inferred from authorship
+- name: Aviall and distributor own web stores
+  type: substitute, buying direct from large distributors
+  source: not confirmed; search returned nothing on Aviall
+  evidence: unknown
+- name: Direct relationships, email and phone brokers
+  type: substitute
+  source: inferred, not sourced
+  evidence: inferred

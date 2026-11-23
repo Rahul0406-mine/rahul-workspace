@@ -1,0 +1,33 @@
+company: Sendbird (product brand Delight.ai)
+domain: sendbird.com, delight.ai
+checked: '2026-11-14'
+vertical: Chat, voice and messaging infrastructure for apps, now an omnichannel artificial intelligence customer agent platform
+review_status: first pass, no independent review
+facts:
+- id: sb-01
+  fact: Identity confirmed. The Greenhouse job content names Sendbird, Delight.ai and "Headquartered in San Mateo, California, Sendbird is backed by ICONIQ, SoftBank, Tiger Global, Y Combinator". delight.ai home page says "A Sendbird product".
+  label: observed, 2026-11-14
+- id: sb-02
+  fact: Founded 2013, team size 300, San Francisco Bay Area, over 220 million dollars total funding (Y Combinator company page).
+  label: claimed, third party directory
+- id: sb-03
+  fact: Rounds listed by Clay dossier sum to 220.72 million dollars - seed 120 thousand (March 2016), seed 2.6 million (June 2017), Series A 16 million (December 2017), Series B 102 million (February 2019, valuation about 550 million), Series C 100 million (April 2021, valuation 1.05 billion), secondary sale August 2021, an unnamed January 2022 event.
+  label: third party claim
+- id: sb-04
+  fact: Headcount conflicts across sources - 127 (Korean analysis, October 2025), 170 and 290 (TrueUp), 240 (Built In), 300 (Y Combinator), 251 to 500 (Clay), 201 to 500 (LinkedIn range in search summary). The posting record says 257, which matches none.
+  label: third party, unresolved
+- id: sb-05
+  fact: Rebrand to Delight.ai announced 2025-11-18 (trade press and company blog), pitched as a branded concierge with long-term memory (Agent Memory Platform, Trust OS). 2026 launches include Agent Steward, Trust OS 2.0, Voice 2.0 (May 2026) and Delight Agent Model Context Protocol server. The blog post text read in this pass is dated 2026-03-31, modified 2026-11-06, which conflicts with the 2025-11-18 coverage.
+  label: claimed, company and trade press; date conflict open
+- id: sb-06
+  fact: Chat product pricing page (read 2026-11-14), free trial up to 1,000 monthly active users; Starter 5,000 users 349 dollars a month billed yearly (399 monthly); Pro 499 yearly (599 monthly); Enterprise custom. Table dated June 2021 may be old. No agent pricing on the page.
+  label: observed
+- id: sb-07
+  fact: Customers named by company pages and posting - Match Group, Rakuten, Yahoo, Coupang, DoorDash, Noom, Hyundai, BJ's Wholesale Club, Mixpanel, Docplanner, Hostelworld, Norse Atlantic Airways. Claims "4,000+ apps" and "7 billion conversations a month".
+  label: claimed
+- id: sb-08
+  fact: Layoff signals are weak - a Korean business analysis says about 20 percent of staff were cut in 2023; TrueUp lists employee reported layoffs in May 2025 with no detail; TrueUp also shows a rough secondary market valuation near 100 million dollars (May 2026, not read directly, search excerpt).
+  label: third party, weak
+- id: sb-09
+  fact: Review sites by search excerpt - G2 4.6 of 5 from about 126 reviews, Capterra 4.2 from 31; cost at scale is the most common complaint.
+  label: independent customer statements, excerpt only

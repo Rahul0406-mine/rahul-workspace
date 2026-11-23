@@ -1,0 +1,27 @@
+checked: '2026-11-19'
+limit: Gaps are inferred from public pages and third party articles. No product was used and no customer was interviewed. Labelled hypothetical.
+gaps:
+- id: pb-g01
+  gap: Premium pricing with a commitment (as reported by a vendor blog) pushes suppliers to try free rivals first, so converting a free or trial user into a paid subscriber is the central go-to-market problem.
+  evidence: claimed, inferred
+  source: pb-s05
+- id: pb-g02
+  gap: Thin listing detail and request for quote back and forth are buyer complaints that Partsbase says it is working on; it is not shown how well it works.
+  evidence: claimed
+  source: pb-s06
+- id: pb-g03
+  gap: The home page statistics counters showed zero in the fetched copy, so proof of scale on the front page may not render for every visitor. Needs a browser check.
+  evidence: observed, uncertain
+  source: pb-s01
+- id: pb-g04
+  gap: The weekly government report asks only for a demo booking and collects a long form; there is no newsletter or follow up path for readers who are not ready. Possible lost leads.
+  evidence: observed, inferred
+  source: pb-s07
+- id: pb-g05
+  gap: Community number published by the company has moved (7,400 in 2023, over 6,500 in the posting, 6k+ on the site), which is unclear to a reader checking scale.
+  evidence: observed
+  source: pb-s01, pb-s03, pb-s04
+- id: pb-g06
+  gap: Account triggers named in the posting (fleet changes, new repair station certifications, aircraft on ground demand) imply the signals are not yet systematically captured for sellers.
+  evidence: inferred from posting
+  source: pb-s03

@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+tests:
+- problem: 1. Standalone rebalancer may lose to bundled platforms
+  round1: 'Against: 15 years in market, over 1 trillion dollars on platform, awards, large firms using it, and a fresh Atlanta headquarters says it is investing, not shrinking. The 0.5 percent figure is for intelliflo, not RedBlack.'
+  round2: 'Different route: product pages. Portfolio accounting, billing, client portal and managed services show a move beyond a standalone rebalancer, so the stated risk may already be addressed.'
+  result: survives, narrowed to a pace question; third party opinion plus inferred
+- problem: 2. Independence and trust after ownership changes
+  round1: 'Against: Carlyle is a financial investor, not an asset manager; the company is standalone again under its own team, which removes the independence concern the article raised about Invesco.'
+  round2: 'Different route: customers. Eton Advisors and Vicus Capital statements and the Focus Financial partnership show adviser trust remains.'
+  result: weakened; mostly historical; kept as low rank
+- problem: 3. Go to market systems being rebuilt in the new Atlanta organisation
+  round1: 'Against: a junior role supporting an existing RevOps Manager means systems exist; the role might be a headcount add, not a gap.'
+  round2: 'Different route: posting. Asks about routing, enrichment and scoring running reliably and data quality improving describe problems, but written as aims, not admitted failures. No evidence on actual state.'
+  result: survives as conditional; inferred

@@ -1,0 +1,28 @@
+checked: "2026-11-19"
+note: "Gaps are public-evidence observations about Sellent's offer, not internal failures. Ranked by size and impact."
+gaps:
+  - rank: 1
+    gap: "No public proof: no case studies, no client logos, one named client, results claimed without baseline"
+    impact: "Weakens sales for a firm whose product is trust in outbound results"
+    evidence: "observed (site)"
+    to_settle: "Ask whether clients allow named, measured cases"
+  - rank: 2
+    gap: "Delivery depends on few people; one listed GTM engineer, project lead load across several clients"
+    impact: "Capacity limits growth; revenue grew only about 14 percent in 2025"
+    evidence: "inferred"
+    to_settle: "Headcount and utilisation per consultant"
+  - rank: 3
+    gap: "Financial strain: losses three periods running, negative equity, low cash"
+    impact: "Depends on Cronos support; risk to job stability"
+    evidence: "claimed (aggregator)"
+    to_settle: "Annual accounts from the national register"
+  - rank: 4
+    gap: "No public content engine: no blog, no thought leadership, no published methods"
+    impact: "Lead generation for a lead generation firm appears to rely on network and directories"
+    evidence: "observed, LinkedIn not checked"
+    to_settle: "Check Sellent and Managing Partner LinkedIn posting"
+  - rank: 5
+    gap: "Pricing and offer are not public on own site; only vendor listing shows 3,500 dollar floor"
+    impact: "Friction for small buyers"
+    evidence: "observed"
+    to_settle: "Ask sales"

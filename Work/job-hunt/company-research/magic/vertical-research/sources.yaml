@@ -1,0 +1,185 @@
+checked: 2026-11-13
+note: "Searches 2026-11-13 with tavily and exa. read = full page via exa; excerpt = search excerpt. Not opened: Reddit, full Loyalist customer stories, G2 or other review sites (none found for Loyalist), Magic company LinkedIn feed, restaurant trade press beyond Fortune."
+sources:
+  - id: ms-01
+    url: 'https://jobs.ashbyhq.com/magic/539fb88b-61d2-408f-a021-00bfe0109f07'
+    what: role posting
+    state: read
+  - id: ms-02
+    url: 'https://www.loyalist.com'
+    what: product homepage and frequently asked questions
+    state: read
+  - id: ms-03
+    url: 'https://www.prnewswire.com/news-releases/magic-raises-10m-to-bring-ai-into-the-real-world-302589060.html'
+    what: seed press release 2025-10-20
+    state: excerpt
+  - id: ms-04
+    url: 'https://fortune.com/2025/10/20/mario-carbone-magic-loyalist-major-food-group-ai-restaurants-dining-crm'
+    what: Fortune coverage
+    state: excerpt
+  - id: ms-05
+    url: 'https://medium.com/lerer-hippeau-ventures/please-welcome-magic-the-company-transforming-real-world-experiences-with-ai-3603f28a26d4'
+    what: lead investor post
+    state: excerpt
+  - id: ms-06
+    url: 'https://www.magic.company/news'
+    what: company news page
+    state: excerpt
+  - id: ms-07
+    url: 'https://www.magic.company/join-us'
+    what: careers page
+    state: excerpt
+  - id: ms-08
+    url: 'https://www.loyalist.com/customer-stories'
+    what: customer stories
+    state: excerpt
+  - id: ms-09
+    url: 'https://www.loyalist.com/blog'
+    what: product blog index
+    state: excerpt
+  - id: ms-10
+    url: 'https://www.ycombinator.com/companies/magic-2'
+    what: a different company named Magic (pay by bank, inactive)
+    state: read
+  - id: ms-11
+    url: 'https://x.com/juliechentweets/status/1980273524502675948'
+    what: Head of Growth launch thread 2025-10-20
+    state: excerpt
+  - id: ms-12
+    url: 'https://www.linkedin.com/posts/the-shortlist-ny_she-got-her-first-restaurant-job-at-13-activity-7482442215357767680-a3fj'
+    what: The Shortlist NY post on the founder
+    state: excerpt
+  - id: ms-13
+    url: 'https://restaurantvelocity.com/blog/best-restaurant-marketing-software'
+    what: priced comparison with an operator forum quote
+    state: excerpt
+  - id: ms-14
+    url: 'https://forktime.ai/alternatives/sevenrooms-alternatives'
+    what: Fork Time (rival of SevenRooms) comparison
+    state: excerpt
+  - id: ms-15
+    url: 'https://bloomintelligence.com/restaurant-marketing-platform-comparison'
+    what: Bloom (rival) comparison
+    state: excerpt
+  - id: ms-16
+    url: 'https://ustechautomations.com/resources/blog/restaurant-happy-hour-promotion-automation-comparison'
+    what: marketing automation comparison
+    state: excerpt
+  - id: ms-17
+    url: 'https://jobs.ashbyhq.com/Loyalist/aeb98964-3f63-40a1-aabd-3de53c35a7d8'
+    what: Founding Account Executive posting
+    state: excerpt
+  - id: ms-18
+    url: https://www.loyalist.com/pricing
+    what: pricing page
+    state: read
+  - id: ms-19
+    url: https://www.loyalist.com/blog/batteries-included
+    what: founder essay
+    state: read
+  - id: ms-20
+    url: https://www.loyalist.com/blog/does-your-restaurant-need-a-crm
+    what: founder post
+    state: partial
+  - id: ms-21
+    url: https://www.loyalist.com/blog/the-loyalist-manifesto
+    what: manifesto and FAQ
+    state: read
+  - id: ms-22
+    url: https://www.loyalist.com/blog/the-cookie-for-the-real-world
+    what: context graph essay
+    state: read
+  - id: ms-23
+    url: https://finance.yahoo.com/news/resy-launches-integrations-connecting-resy-130300127.html
+    what: Resy Loyalist integration release
+    state: excerpt
+  - id: ms-24
+    url: https://www.americanexpress.com/en-us/newsroom/articles/travel-and-dining/resy-announces-next-phase-of-its-reservation-and-dining-platform.html
+    what: Resy next phase release
+    state: excerpt via extract
+  - id: ms-25
+    url: https://apis.io/providers/resy
+    what: Resy API access profile
+    state: excerpt
+  - id: ms-26
+    url: https://www.reddit.com/r/ToastPOS/comments/1ep92sd/can_a_restaurant_owner_give_me_access_to_their
+    what: Reddit Toast API access
+    state: snippet only (extract failed)
+  - id: ms-27
+    url: https://www.loyalist.com/blog/loyalist-announces-a-new-integration
+    what: Toast integration post
+    state: excerpt
+  - id: ms-28
+    url: https://www.linkedin.com/posts/allison-page-09a69a18_can-always-appreciate-the-passion-you-bring-activity-7440466289741180929-aAOI
+    what: OpenTable terms thread
+    state: excerpt
+  - id: ms-29
+    url: https://hospitalitytech.com/decoding-doordashs-sevenrooms-deal
+    what: trade press on DoorDash deal
+    state: excerpt
+  - id: ms-30
+    url: https://www.linkedin.com/posts/peterdouglasross_doordash-paid-12-billion-for-this-startup-activity-7493315803354910720-AlLZ
+    what: observer post
+    state: excerpt
+  - id: ms-31
+    url: https://www.reddit.com/r/restaurant/comments/1olvfgw/eat_app_vs_sevenrooms_crm_and_marketing_are_key
+    what: Reddit operator thread
+    state: read via tavily extract
+  - id: ms-32
+    url: https://restaurantvelocity.com/blog/restaurant-reservation-systems/
+    what: operator quotes roundup (affiliate)
+    state: excerpt
+  - id: ms-33
+    url: https://www.tablesready.com/sevenrooms-alternative/
+    what: SevenRooms review synthesis by a rival
+    state: excerpt
+  - id: ms-34
+    url: https://frankiapp.com/blog/sevenrooms-competitors
+    what: ten platform comparison by a vendor
+    state: excerpt
+  - id: ms-35
+    url: https://www.linkedin.com/posts/maggie-tang-381aa1162_im-excited-to-announce-journeys-the-activity-7455646466942939139-AwQr
+    what: Journeys and Guestbook Studio post
+    state: excerpt
+  - id: ms-36
+    url: https://www.reddit.com/r/CRM/comments/1ng6tbr/comparing_restaurant_crm_reservation_platforms
+    what: Reddit CRM comparison
+    state: snippet only (extract failed)
+  - id: ms-37
+    url: https://www.reddit.com/r/CRMSoftware/comments/1xpcdri/do_we_have_sevenrooms_competitors_with_good_guest
+    what: Reddit pricing like airline tickets
+    state: snippet only (extract failed)
+  - id: ms-q01
+    what: 'Query log 2026-11-13 (exa, tavily, 12 queries): Loyalist reviews and Maggie Tang; SevenRooms operator threads; trade press on the DoorDash deal; Resy and Toast partner API access; Reddit duplicate guest profiles. Hacker News search (Algolia) found nothing on Loyalist or Magic; Reddit search json by curl returned nothing'
+    state: logged
+  - id: ms-q02
+    what: 'Not reached: G2 and Capterra full reviews (none for Loyalist; SevenRooms only via rival syntheses), X post bodies, YouTube transcripts, three Reddit threads (extract failed), any Loyalist changelog or help centre (none found), Toast and Resy partner terms (not public). The request premise of a wallet and sign-in company in Y Combinator matches no company in this study: the posting, funding and product are the restaurant guest platform Loyalist'
+    state: logged
+  - id: ms-38
+    url: https://sevenrooms.com/pricing/
+    what: SevenRooms own pricing page
+    state: read
+  - id: ms-39
+    url: https://resy.com/os
+    what: Resy OS own page
+    state: not reached (script shell); pricing address failed
+  - id: ms-40
+    url: https://restaurant.opentable.com/products/guest-center
+    what: OpenTable GuestCenter plans
+    state: read
+  - id: ms-41
+    url: https://www.exploretock.com/business/pricing
+    what: Tock pricing address
+    state: returned unrelated event page
+  - id: ms-42
+    url: https://pos.toasttab.com/products/marketing
+    what: Toast marketing address
+    state: not found (two addresses tried)
+  - id: ms-43
+    url: https://get.popmenu.com/pricing
+    what: Popmenu own pricing page
+    state: read
+  - id: ms-44
+    url: https://www.owner.com/pricing
+    what: Owner.com own pricing page
+    state: read

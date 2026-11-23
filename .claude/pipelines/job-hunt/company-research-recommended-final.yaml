@@ -1,0 +1,150 @@
+name: company-research-recommended-final
+project: job-hunt
+version: 1
+updated: '2026-11-11'
+tags:
+- recommended final pipeline and workaround
+status: Recommended additive version; original pipelines remain available.
+purpose: Find the right company information, inspect sources and retry decision-changing evidence gaps.
+trigger: 'Initial research: Rahul requests study of a named company in a fresh run. Research return: analysis supplies
+  exact active manifest and research-requests paths in the SAME run.'
+upstream_pipelines: []
+inputs:
+- name: Study contract
+  path: .claude/checklists/company-study-recommended-final.yaml
+  required: true
+  made_by: recommended final study
+- name: Company opportunity
+  path: Work/job-hunt/company-research/<company>/opportunity.yaml
+  required: true
+  made_by: recommended final study
+- name: Existing research
+  path: Work/job-hunt/company-research/<company>/research.md
+  required: false
+  made_by: recommended final study
+- name: Analysis return
+  path: Work/job-hunt/company-research/<company>/recommended-final/<run>/research-requests.yaml
+  required: false
+  made_by: recommended final study
+responsible: main session
+skills: []
+tools:
+- .machine/scripts/check-company-study-recommended.py
+templates:
+- .claude/templates/company-study-recommended-final.template.yaml
+steps:
+- name: Initialize a new study or resume its exact manifest
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: For first research only, create a fresh run directory, manifest and progress record after reading constraints.
+    For an analysis return, load the supplied existing manifest and research-requests path in the SAME run; skip
+    initialization. Historical or current scope and original restrictions remain explicit. Return exact manifest
+    revision path after every changed artifact.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/run-manifest.yaml
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/progress.yaml
+  check: Initial run created only once; research returns reuse the explicit run without overwriting files or resetting
+    evidence.
+- name: Plan coverage and decision-changing unknowns
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Use seven contract coverage areas and five reference models to write questions before extensive reading.
+    Include business economics, founder priorities, product, buyers, company stage, systems, competitors and role.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/questions.yaml
+  check: Question ledger names decision affected and likely sources; irrelevant areas justified.
+- name: Read company, founder and product evidence
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Inspect owning sources and dated founder statements, pricing, docs, public product experience, leadership
+    and entity relationships. Separate offer from use and funding from business performance.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/claims.yaml
+  check: Claim ledger records excerpts, dates, entity, retrieval status, source type and limitations.
+- name: Read buyer and current commercial evidence
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Read full relevant customer accounts where available; trace users, purchasers, triggers, value, approval,
+    payment and retention evidence. Inspect forms and public workflows. Record tools as used, requested or unconfirmed.
+  writes: []
+  check: Buyer roles, claimed results and operating facts remain distinct; customer and company levels separate.
+- name: Discover competitors and examine alternatives
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: 'Follow contract competitor protocol: discover by buyer job, validate relevant direct and indirect alternatives,
+    inspect their own offers, pricing, proof and acquisition routes, include manual work and status quo.'
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/competitors.yaml
+  check: Comparison includes relevance, buyer criteria, source for every cell, interested comparisons and explicit
+    unavailable evidence.
+- name: Audit gaps and retry targeted research
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Reconcile conflicting dates and claims. Prioritize unknowns that could change business understanding or
+    problem selection. Run distinct targeted source routes, log exact attempts and new learning. Stop unavailable
+    routes with explicit decision consequences.
+  writes: []
+  check: No absence inference from search counts; every important question answered, bounded or explicitly unresolved.
+- name: Produce sourced dossier and stage audit
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  - .claude/checklists/company-research-gate.yaml
+  does: Write coverage summaries, source-backed buyer and workflow evidence, open questions and competitor comparison.
+    Audit every original research gate item with stage applicability and status; do not inherit old reports or certify
+    later build tasks.
+  writes:
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/research.yaml
+  - Work/job-hunt/company-research/<company>/recommended-final/<run>/gate-audit.yaml
+  check: Research verdict distinguishes ready, bounded research case, blocked or defer; unresolved critical facts
+    cannot become firm conclusions.
+- name: Record handoff or respond to analysis questions
+  done_by: main session
+  reads:
+  - .claude/checklists/company-study-recommended-final.yaml
+  does: Publish a new manifest revision naming exact current artifacts. If this is an analysis return, answer each
+    research request, state what changed and return control to analysis without rewriting prior findings.
+  writes: []
+  check: No unrecorded artifact substitution; no tracker or shared-record rewrite. Research completeness is not
+    proof of a business problem.
+output:
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/run-manifest.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/questions.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/claims.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/competitors.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/research.yaml
+  format: yaml
+  versioned: true
+- path: Work/job-hunt/company-research/<company>/recommended-final/<run>/gate-audit.yaml
+  format: yaml
+  versioned: true
+approval: Internal study only. No external write, build, application or contact follows automatically. Per-company
+  presentation format and access must be authorized at execution.
+failure_and_retry: Follow contract gap loop. Preserve attempts and revisions. Repeated route failures retain unknowns;
+  material reviewer findings require new revisions and re-review. Never fabricate missing facts.
+done_when: Dossier, claim ledger, competitor evidence and gap decisions exist; applicable stage audit has no fail.
+  Material unknowns constrain downstream verdict.
+evidence: Work/job-hunt/company-research/<company>/recommended-final/<run>/run-manifest.yaml and its latest explicitly
+  recorded revision; no rewrite or latest-file guessing.
+entry_arguments:
+- company
+- new run name for initial research only
+- explicit active manifest path for every later stage or research return
+- explicit research-requests path for research return only
+input_resolution: The explicit active manifest argument is authoritative. Input paths below illustrate initial artifacts
+  only. Resolve and check actual artifact paths from supplied manifest, including revised paths. Generic check-pipeline
+  cannot validate this argument or run placeholder; execute semantic handoff checks before work.

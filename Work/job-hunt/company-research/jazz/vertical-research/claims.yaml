@@ -1,0 +1,46 @@
+checked: '2026-11-19'
+claims:
+- id: jz-c01
+  claim: "Jazz is the company at jazz.security, a data loss prevention vendor"
+  evidence: "observed, Comeet company record website field and posting text"
+  source: s-01
+- id: jz-c02
+  claim: "The role is open now"
+  evidence: "observed (listed in the hiring system, updated 2026-11-18); apply form not opened"
+  source: s-01
+- id: jz-c03
+  claim: "The role title is AI GTM Engineer"
+  evidence: "contradicted; the live title is Business AI Engineer. The workspace title came from an aggregator."
+  source: s-01
+- id: jz-c04
+  claim: "The role is on site in Tel Aviv and requires excellent Hebrew and English"
+  evidence: observed
+  source: s-01
+- id: jz-c05
+  claim: "Pay is not shown"
+  evidence: observed
+  source: s-01
+- id: jz-c06
+  claim: "Raised 61 million dollars seed and Series A, March 2026"
+  evidence: "claimed, trade press and company; two sources agree on the total"
+  source: s-10
+- id: jz-c07
+  claim: "A typical 30 day deployment processes 2 million signals and surfaces about 80 incidents"
+  evidence: "claimed, posting only"
+  source: s-01
+- id: jz-c08
+  claim: "Won the 2026 CrowdStrike, AWS and NVIDIA startup accelerator and is a Gartner Cool Vendor"
+  evidence: "claimed, company blog titles; not independently checked"
+  source: s-06
+- id: jz-c09
+  claim: "The company has dozens of customers"
+  evidence: "claimed, press; named logos on homepage"
+  source: s-10
+- id: jz-c10
+  claim: "A Head of AI GTM exists and the Business AI Engineer works with them"
+  evidence: "claimed, posting; person not found publicly"
+  source: s-01
+- id: jz-c11
+  claim: "Fourteen roles are open, seven of them go to market or field roles in Boston or remote United States"
+  evidence: observed
+  source: s-03

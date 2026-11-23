@@ -1,0 +1,13 @@
+checked: '2026-11-19'
+limits: LinkedIn, X, YouTube and a blog were not reached (no GitHub or blog link on the homepage per fetch). Analysis rests on the site and media pieces, so it is partial.
+channels_seen:
+- {channel: Company website with sales playbook page (leadpoet.com/playbook), label: observed link only, page not read}
+- {channel: Product demo video and longer YouTube walkthrough linked from homepage, label: observed link only}
+- {channel: Product Hunt launch listing, label: observed in search, not opened}
+- {channel: Crypto media (TAO Daily) interviews, livestreams and podcasts with the founders, label: observed in search results, partial reading}
+patterns:
+- 'Positioning line: every lead comes with a reason to reach out; buying signals as the hook (observed)'
+- Founder led storytelling in crypto and AI media rather than sales media (inferred)
+- 'The homepage uses a worked example lead (a Notion growth marketer) to show signal, email, LinkedIn follow up, reply (observed)'
+gaps_in_their_content: no public results, case studies with numbers, or comparison to Apollo or Clay found
+content_opportunity_for_rahul: A clearly labelled hypothetical public data demonstration of signal based outbound (what makes a good reason to reach out) would match their framing without claiming access to their data.

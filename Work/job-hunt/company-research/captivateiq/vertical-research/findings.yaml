@@ -1,0 +1,121 @@
+checked: 2026-11-13
+findings:
+- id: cf-01
+  finding: 'The category is crowded: at least ten named rivals; every rival publishes
+    a CaptivateIQ comparison and several claim faster setup or lower cost; CaptivateIQ
+    publishes its own against Performio, Xactly and Everstage'
+  claims:
+  - cv-11
+  - cv-13
+  - cv-16
+  label: observed
+- id: cf-02
+  finding: 'Time to value is the contested claim: company says weeks, reviewers and
+    rivals say two to four months and eleven months to return; the company''s own
+    survey says changes take weeks to months across the market'
+  claims:
+  - cv-06
+  - cv-10
+  label: observed conflict
+- id: cf-03
+  finding: The company offers generally available compensation and planning agents
+    and separately hires for internal sales and marketing agents. Product-agent accuracy
+    and internal sales-output quality are distinct workflows; company survey payout
+    errors do not establish agent-caused errors.
+  claims:
+  - cv-01
+  - cv-10
+  - cv-36
+  - cv-44
+  label: inferred
+- id: cf-04
+  finding: 'Category beliefs: more automation means more trust (survey shows 91 percent
+    trust beside 64 percent errors); no-code means no services (reviewers cite services
+    reliance); implementation in weeks is typical (reviews say months)'
+  claims:
+  - cv-06
+  - cv-10
+  - cv-12
+  label: inferred
+- id: cf-05
+  finding: 'Blind spots: no public data on retention, net revenue retention, win rate
+    against each rival, pipeline sources or how much comes from outbound; revenue
+    and the last funding date are old estimates'
+  claims:
+  - cv-07
+  - cv-08
+  label: unknown
+- id: cf-06
+  finding: Complaints repeat across independent review sites (learning curve, reporting,
+    slowness, setup effort); praise repeats for ease of use and support; samples small,
+    part incentivised
+  claims:
+  - cv-18
+  - cv-19
+  - cv-20
+  - cv-21
+  label: observed
+- id: cf-07
+  finding: Time to value is two to six months in customer and consultancy statements
+    against one month in company stories; company stories likely cover simple cases
+  claims:
+  - cv-06
+  - cv-20
+  - cv-23
+  - cv-30
+  label: observed conflict
+- id: cf-08
+  finding: The hidden cost is an internal admin owner (key person risk), not the licence
+  claims:
+  - cv-23
+  - cv-31
+  - cv-22
+  label: inferred
+- id: cf-09
+  finding: Rivals converge on formulas and setup, and on agents that do the work;
+    likely one origin repeated, counted once
+  claims:
+  - cv-28
+  - cv-11
+  label: claimed
+- id: cf-10
+  finding: Public price unknown; estimates 25 to 60 per payee, Vendr median about
+    37,000 a year; opacity is a rival talking point
+  claims:
+  - cv-26
+  - cv-27-conflict
+  label: observed conflict
+- id: cf-11
+  finding: Practitioner talk sits on Reddit, LinkedIn and review sites, not Hacker
+    News; Reddit could not be read
+  claims:
+  - cv-25
+  - cv-29
+  label: unknown
+- id: cf-12
+  finding: 'Full reads change gaps: mobile app shipped February 2026; reporting exists
+    and the complaint is ease; agents are the company answer to key-person risk, with
+    no independent proof; Spiff publishes 75 per user per month'
+  claims:
+  - cv-33
+  - cv-36
+  - cv-37
+  - cv-38
+  - cv-43
+  label: observed
+- id: cf-13
+  finding: Reddit threads and G2 page could not be fetched; Gartner shows 71 percent
+    five star with reviews gated
+  claims:
+  - cv-40
+  label: unknown
+forcing_questions:
+  winners_know: Rivals sell setup speed and no formula ownership; customers say flexibility
+    is good and the cost is admin skill. The product needs a named expert owner (cv-23,
+    cv-31).
+  category_beliefs: No-code means no owner; flexibility is free. Break on cv-22, cv-23,
+    cv-18.
+  everyone_blind: No source gives time to first payout by plan complexity, renewal
+    or churn reasons. Reddit and X unread.
+  unbuilt_pains: Plan model handover when the builder leaves; explaining period changes;
+    yearly payout export (cv-19, cv-23).

@@ -1,0 +1,33 @@
+checked: '2026-11-19'
+ranking_rule: 'Ranked only by size and impact on the company. Difficulty and Rahul experience never lower a rank or the build (decision 237). All are conditional risks inferred from public evidence, not proven failures. Builds are hypothetical, on public or synthetic data, and prove nothing about Checkr internal systems.'
+problems:
+- rank: 1
+  problem: 'A new government benefits line (Truv, announced 2026-08-18) needs a lead and pipeline motion for state agency buyers, who buy through procurement and do not respond to the self-serve and enterprise workforce funnel. Market claimed at 45 billion dollars for the combined verification space.'
+  size: 5
+  impact: 5
+  label: inferred from observed posting and press article
+  build: 'A government buyer map on Clay using public data only: state benefit agencies, program leads, procurement calendars, with a scoring model and a sequence draft that carries compliance review. One page design and a small working version on a sample of states, labelled hypothetical.'
+- rank: 2
+  problem: 'Marketing claims and automation in a regulated, litigated business (Fair Credit Reporting Act complaints and class actions alleged) can be slowed or exposed by weak compliance review; AI workflows need human oversight, which the posting itself asks for.'
+  size: 4
+  impact: 5
+  label: claimed (plaintiff sources) and inferred
+  build: 'An approval gated content and email workflow: AI draft, claim check against an approved claims list, human sign off, send log. Demonstrated on invented copy for a fictional screening firm.'
+- rank: 3
+  problem: 'After the Truv deal, leads, accounts and attribution may live in two systems, hiding which channel produces revenue across workforce, mortgage, tenant and government.'
+  size: 4
+  impact: 4
+  label: inferred
+  build: 'A synthetic data attribution model and funnel dashboard in Metabase showing how two lead sources would be merged, deduplicated and attributed. Assumptions stated.'
+- rank: 4
+  problem: 'Rivals and plaintiff firms own much of the search and answer engine space for checkr alternatives, checkr lawsuit and checkr dispute; the company blog cadence looks thin.'
+  size: 3
+  impact: 4
+  label: observed (search results) and inferred
+  build: 'A search and answer engine visibility audit from public queries, with a prioritised list of comparison and dispute help pages and a draft outline of three.'
+- rank: 5
+  problem: 'Deliverability and list health at scale across many verticals and a regulated audience, which the posting names (list health, compliance, deliverability).'
+  size: 3
+  impact: 3
+  label: claimed (posting)
+  build: 'A list hygiene and sending reputation checklist and monitor on a test domain, with synthetic lists.'

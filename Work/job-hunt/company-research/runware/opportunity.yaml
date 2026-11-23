@@ -1,0 +1,65 @@
+company: Runware (runware.ai)
+role_title: GTM Engineer
+link: https://apply.workable.com/j/EA6FC77511
+link_second_posting: https://apply.workable.com/runware/j/875170E9F0/ (same text, published 2026-10-29 per board data; repost
+  or second opening unknown)
+found_date: '2026-11-11'
+source: Work/job-hunt/job-postings/all-jobs-and-companies-2026-11-01-to-2026-11-11.csv (posting sheet row); re-read on the
+  employer board 2026-11-11. Picked by Claude on Rahul's instruction in chat 2026-11-11-runware-five-models.
+location_and_remote: 'Board: Remote, United Kingdom, Product Team. Text: remote-first, core hours for calls, in person twice
+  a year, no country or visa rule (snapshot posting-snapshot.md).'
+title_check: 'pass: GTM Engineer (decision 210).'
+fit_notes:
+- Build role across inbound, outbound, activation and expansion for an API product with usage billing (posting).
+- Named tools are Clay, n8n, Zapier, Make, HubSpot, Salesforce as differentiators, plus scripts, APIs, webhooks (posting).
+- Remote-first with flexible hours outside core hours (posting).
+- Signals asked for (sign-ups, first API calls, stalled evaluations, usage) match the Secfix account-evidence build, so one
+  reusable build could serve both (decision 223); inference.
+- 'Funded: $50M Series A 2025-12-11, $66M total (TechCrunch).'
+red_flags:
+- Requires proven commercial results and the form asks three yes or no questions about personally built and deployed workflows
+  plus a measurable-impact description; Rahul has none (decision 221).
+- Resume is required on the form; Rahul has no resume in this field.
+- Pay not stated; India eligibility unknown; board location says United Kingdom; overlap hours not stated.
+- Two postings with the same text; hiring manager and department fit unclear (listed under Product Team).
+- Interview stages, take-home and rules on AI help not stated.
+pay: not stated; tag unknown (decision 209 bands cannot be applied)
+contacts:
+- name: Ioana Hreninciuc
+  role: Co-founder, focuses on operations and GTM
+  link: https://techcrunch.com/2025/12/11/runware-raises-50m-series-a-from-dawn-capital-comcast-ventures-to-become-the-api-for-all-ai
+  evidence_tier: T3 (TechCrunch quote)
+- name: Carlos J. Roman
+  role: Head of Revenue since April 2026
+  link: https://es.linkedin.com/in/carlosjroman
+  evidence_tier: T3 (search snippet of a LinkedIn profile, profile not opened)
+- name: Cameron Kaubris
+  role: Director of Sales, Media Generation since March 2026
+  link: https://www.linkedin.com/in/cameron-kaubris
+  evidence_tier: T3 (search snippet, profile not opened)
+- name: Remon Philip Aguib
+  role: Founding GTM Lead (headline)
+  link: https://www.linkedin.com/in/remon-philip-aguib-02677b65
+  evidence_tier: T3 (search snippet, profile not opened); start date unknown
+contact_rule: 'None stated in the posting or form (read 2026-11-11). Decision 223 still applies: no message, work first.'
+company_appeal: 'high for the research case: funded, public pricing, clear customers, own hardware; not assessed beyond public
+  sources'
+india_remote_eligibility: 'unknown: board says United Kingdom, no country rule in text, team spans 10 countries and 6 time
+  zones (company claim)'
+candidate_readiness:
+  degree: unknown (not asked in the posting)
+  years_of_experience: 'posting asks "proven experience"; Rahul has none (decision 221): gap'
+  startup_experience: not asked; Rahul none
+  coding: 'scripts, queries, APIs, webhooks required; Rahul basic, mostly assistant-written (decision 221): gap or partial,
+    to be shown by work he runs and explains'
+  named_tools: 'Clay, n8n, Zapier, Make, HubSpot, Salesforce are differentiators; Rahul confirmed use: unknown'
+  shipped_work: 'asks for systems with measurable commercial impact: none exists (gap)'
+  live_coding_or_take_home: 'not stated: unknown'
+application_priority: 'low now: applications deferred (decision 221); readiness gap is large; revisit after the Secfix evidence
+  post and one reusable build'
+application_requirements: 'Workable form: resume, three yes or no questions, one free-text answer on a personally built system
+  with measurable impact; cover letter optional. Read in full 2026-11-11 (posting-snapshot.md). No other channel stated.'
+verdict: needs clarification
+verdict_reason: Role and company are in scope and well documented; India eligibility, pay and the hiring manager are unknown
+  and the readiness gap is large, so nothing moves past research until Rahul decides.
+tracker_row: runware

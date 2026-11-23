@@ -1,0 +1,14 @@
+company: Grepsr Pvt. Ltd.
+domain: grepsr.com
+checked: '2026-11-14'
+vertical: Web data extraction and data as a service (managed scraping, scraping interface, data management platform)
+facts:
+- {id: gr-01, fact: 'Sells fully managed web data extraction: Grepsr builds, runs and maintains scrapers and delivers structured data (JSON, CSV, XML, YAML, cloud storage, webhooks, Slack). Products listed: Data as a Service, Web Scraping Solution, Data Management Platform, AI Data Extraction and Transformation, Web Scraping API, Pline by Grepsr, Synthetic Data, RPA web scraping, consulting', label: claimed, source: homepage read 2026-11-14}
+- {id: gr-02, fact: 'Scale claims: 14+ years, 1,500+ enterprise clients, 10B+ records a month, 99.5 percent accuracy under a contractual service level; ISO 27001:2022, SOC 2 Type II and GDPR compliance claimed', label: claimed, source: homepage and careers page read}
+- {id: gr-03, fact: 'Logos shown: BlackSwan, Pearson, Kearney, Rightmove, BCG, Roku; three testimonials without company names; no pricing on site (contact sales)', label: claimed, source: homepage read}
+- {id: gr-04, fact: 'Established 2012 (employer board text). Founder Amit Chaudhary (one aggregator). No outside funding found: aggregators say it never raised venture money', label: claimed, source: Zoho board; getlatka; search excerpts}
+- {id: gr-05, fact: 'Revenue about 12.4 million dollars is a Growjo estimate shown by GetLatka (dated December 2023 on the page; a search excerpt says 2024); headcount 81 (December 2023 estimate), 88 or 51 to 100 elsewhere. Unreliable', label: claimed (estimate), source: getlatka page read; search excerpts}
+- {id: gr-06, fact: 'Headquarters conflict: search excerpts place it in New York; the role is in Kathmandu and the employer is a Nepal registered private limited company (Pvt. Ltd.)', label: conflict, source: search excerpts; posting}
+- {id: gr-07, fact: 'Public ratings: Capterra 4.8 from 85 reviews, G2 4.5 from 23 reviews, 18 of 23 G2 reviewers small business, some incentivised; Capterra UAE listing shows from 350 dollars usage based', label: claimed (third party), source: search excerpts, pages not opened}
+- {id: gr-08, fact: 'Blog: nine dated posts from 2026-07-22 to 2026-10-21 (about one every ten days), mostly vendor comparison and product content; pline API launch post 2026-10-13; a post naming Grepsr the best enterprise service 2026-10-10; Tech Times ranking banner', label: observed, source: blog index read}
+- {id: gr-09, fact: 'Careers page: culture and value claims, no locations, no remote policy, no open roles listed, links to external board and a Drop Your CV form', label: observed, source: careers page read}

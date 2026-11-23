@@ -1,0 +1,53 @@
+checked: '2026-11-19'
+review_status: 'first pass, no independent review'
+ranking_rule: 'Ranked only by size and impact on the company (decision 237). Difficulty and Rahul experience never lower a problem or its build.'
+problems:
+  - rank: 1
+    problem: 'Commercial systems are fragmented and rely on manual steps (Salesforce, HubSpot, Nue, Databricks, Gong) while the company expands into more markets and products.'
+    evidence: 'mc-06, mc-07; mf-05'
+    label: 'claimed; impact inferred'
+    size: 'All deals, all regions.'
+  - rank: 2
+    problem: 'Expansion revenue inside onboarding portfolios is unqualified and does not reach Sales.'
+    evidence: 'mc-08'
+    label: 'claimed; impact inferred from 15,000 customer base'
+    size: 'Installed base expansion; size not measured.'
+  - rank: 3
+    problem: 'Lead routing, scoring and service levels by region, segment and product, being unified under one new leader for the first time.'
+    evidence: 'GTM Operations Leader posting (s02)'
+    label: 'claimed'
+    size: 'Every inbound lead; coverage gaps cost pipeline.'
+  - rank: 4
+    problem: 'Agent products (Mews AI) are partly in beta and the public story and price are not shown; the January funding thesis depends on converting them.'
+    evidence: 'mc-09; mg-05'
+    label: 'claimed; inferred'
+    size: 'Large but depends on product timeline.'
+  - rank: 5
+    problem: 'No published pricing and conflicting third party prices.'
+    evidence: 'mc-12'
+    label: 'observed; pricing page not read'
+    size: 'Every buyer before a demo.'
+  - rank: 6
+    problem: 'Position against 12 named rivals in search and answer engines is unmeasured, and the competitor pages were not read.'
+    evidence: 'mc-10'
+    label: 'observed; unknown depth'
+    size: 'Top of funnel in a heavily compared category.'
+conditional_builds:
+  note: 'Hypothetical, built only on public or synthetic data. None claims access to Mews internal data. Each states what it does not prove.'
+  builds:
+    - for_problem: 1
+      build: 'A reference design and small working demo: a deal enrichment and routing pipeline with a Salesforce style schema on synthetic leads, with error handling and an observability page.'
+      assumptions: 'Synthetic data; the stack shape is taken from the Lead GTM Engineer posting.'
+      does_not_prove: 'That it fits any real Mews system or moves any Mews key performance indicator.'
+    - for_problem: 2
+      build: 'An expansion signal scoring sketch from onboarding project fields, on synthetic project portfolios.'
+      assumptions: 'Field names invented; no Mews data.'
+      does_not_prove: 'That onboarding data at Mews holds such signals.'
+    - for_problem: 6
+      build: 'A public tracker that reads the 12 rival comparison pages and a set of buyer queries, and records which names appear.'
+      assumptions: 'Public pages and public search results only.'
+      does_not_prove: 'Actual buyer behaviour or Mews traffic.'
+    - for_problem: 5
+      build: 'A pricing transparency check across Mews, Cloudbeds, Apaleo and Opera public pages, listing what is published.'
+      assumptions: 'The Mews pricing page must be read first.'
+      does_not_prove: 'Real contract prices.'

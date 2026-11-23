@@ -1,0 +1,35 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open now
+  attack: The board may list a closed posting, or a cached copy was read
+  result: Board queried live 2026-11-19, isListed true, page returns 200. The apply form was not read, so a hidden closure is not excluded. The posting record first seen date (2026-11-18) is the curator date; the board says published 2026-09-10, so the role is about ten weeks old, which raises the chance it is stale or slow to fill.
+  status: holds, caveat
+- conclusion: The identity is the AI customer operations company at sainapse.ai
+  attack: The name is rare and directories describe an older Atlanta based "System of Intelligence" company, founded 2017
+  result: The jobs board text matches the homepage word for word in concept (customer support, document and order workflows, account intelligence). Directory descriptions match the same product family (customer support, data quality, human in the loop). Same company after repositioning is likely but unconfirmed; the directories could describe a predecessor or a differently funded entity.
+  status: holds, caveat
+- conclusion: The company is enterprise led with a heavy deployment model
+  attack: Starter at 500 dollars a month suggests small customers
+  result: Starter exists, but all named customers are large and the Ford page describes a dedicated machine. No small customer is named. Share of revenue from each tier is unknown.
+  status: holds as inferred
+- conclusion: The target customer is not yet settled
+  attack: The posting may simply ask for an ideal customer profile system as a routine task even when the customer is known
+  result: Three workflows with three buyer types, and the explicit phrase "empirical ideal-customer-profile system ... using downstream outcomes" fit an unsettled target, but also fit an experienced founder wanting rigour. Cannot tell.
+  status: partly holds
+- conclusion: Customer results are strong
+  attack: All numbers are vendor published; method and samples undefined; Ford numbers appear only on a comparison page and the Ford story has none
+  result: Cannot be called strong or weak. Freshworks quote names a real executive but is on the vendor's page. Left as claimed.
+  status: unresolved, stay claimed
+- conclusion: There is no public content or independent coverage
+  attack: Search tool coverage is weak; LinkedIn and X posts were not read
+  result: Blog empty observed. Absence of independent coverage rests on two searches only; LinkedIn and X may hold much content. Marked unknown for social channels.
+  status: holds for blog, unknown for social
+- conclusion: The funding and leadership facts
+  attack: Directories conflict widely
+  result: Not resolved. Report as conflict.
+  status: unresolved
+- conclusion: The role is a fit worth pursuing for Rahul
+  attack: Asks for evidence of pipeline or revenue and 3 to 6 years as a guide; on site in San Francisco; tools unnamed
+  result: Experience is a guide and the posting says output beats credentials, which is friendlier than rivals. Rahul has no pipeline or revenue evidence from employment; proof of work with public data labelled hypothetical is the only route. On site location does not reject (decision 207), the sponsorship line helps but its reach is unknown. Verdict stays research case, needs clarification, not apply.
+  status: holds, verdict not final

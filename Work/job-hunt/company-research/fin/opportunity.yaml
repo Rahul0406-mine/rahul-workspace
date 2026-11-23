@@ -1,0 +1,31 @@
+company: Fin
+checked: '2026-11-19'
+role: GTM Engineer (Applied AI)
+posting_id: greenhouse:7749323
+apply_url: https://job-boards.greenhouse.io/intercom/jobs/7749323
+status:
+  open_now: yes, observed. Greenhouse board API for intercom returned the job (HTTP 200) on 2026-11-19; job page HTTP 200; updated_at 2026-11-05; first_published 2026-03-26.
+  caveat: The posting is about eight months old (first published 2026-03-26, before the Salesforce deal) and was refreshed in November. It may be an evergreen or repeatedly refilled requirement. The apply form was not opened or submitted. Whether it is still actively screened is unknown.
+  requisition_id: JR105132
+  department: R&D, metadata field "Sales Team"
+location:
+  text: Dublin or London
+  board_office_field: only London, England listed in offices; location string lists both
+  policy: Hybrid, in office at least three days a week (posting text). Remote not offered. Location does not reject the role (rule); it is a hard cost for Rahul and an open question.
+  india_eligibility: unknown; the posting names no visa, relocation or sponsorship terms and the careers page does not mention them
+pay: Not published for Ireland or UK (the posting carries only a United States compensation paragraph, pay unknown)
+what_the_job_is:
+- Own a commercial problem for Sales and Customer Success end to end: build agents and LLM tools (account research, call prep, post-call follow-up, renewal risk, pipeline review).
+- Stack: Python backends and APIs, data models in Snowflake, feedback pipelines, React frontends.
+- Instrumentation, evaluation sets, human and model graders, regression tests, production monitoring, replay testing.
+- Decide what the agent does alone versus with rep review; measure conversion, win rate, cycle time, retention; run enablement.
+requirements:
+- 4 plus years building production software, applied AI or data products
+- Shipped LLM agents that users rely on; improved them after launch with traces, evals, experiments
+- Strong Python and SQL
+- Heavy AI coding tool use
+nice_to_have: Salesforce, Gong, Outreach; dbt, Airflow; agent evaluation and observability tools; time in sales, customer success or revenue operations.
+fit_notes:
+- Closer to an applied AI software engineer for internal sales tooling than to a marketing operations GTM role. The four year production software bar is the main gap against Rahul's current profile; no marketing background is needed.
+- Role was classified core tier by the workspace. Responsibilities, stack and tools qualify it as a GTM Engineer role.
+label: observed except fit notes (inferred)

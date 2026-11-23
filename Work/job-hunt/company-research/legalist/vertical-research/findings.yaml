@@ -1,0 +1,36 @@
+ranking_rule: "Ranked by size and impact on the company only (decision 237)"
+findings:
+  - id: lf-01
+    rank: 1
+    problem: "Reaching a small, relationship-led universe of institutional investors (endowments, foundations, family offices) for fund raising"
+    why_large: "Fund IV is 415 million dollars and assets under management are 2.0 billion; every fund raise depends on a few hundred allocators, so missing or stale investor data costs the most per lead"
+    evidence: inferred
+    basis: "ll-03, ll-05; the posting does not say fund raising is in scope"
+    caveat: "The role may serve case origination only. Fund marketing to investors is regulated and may be run by a separate team."
+  - id: lf-02
+    rank: 2
+    problem: "Finding and scoring the right cases, law firms and government contractors before competitors do (origination funnel)"
+    why_large: "Origination is the revenue engine across all three strategies; the firm already scans dockets, so the open gap is the human outreach layer on top of the scan"
+    evidence: inferred
+    basis: "ll-04, ll-06, ll-10"
+  - id: lf-03
+    rank: 3
+    problem: "Messy legal and government entity data (party names, law firm names, contractor registrations) that does not resolve cleanly across sources"
+    why_large: "Every Clay enrichment waterfall in the posting depends on correct entity matching; the posting itself asks for comfort with messy data"
+    evidence: inferred
+    basis: "ll-08, posting qualifications"
+  - id: lf-04
+    rank: 4
+    problem: "Deliverability and compliance of outbound to lawyers and contractors in a regulated, reputation-sensitive field"
+    why_large: "A fund brand is trust; bad outbound harms it. Smaller in size than the first three."
+    evidence: inferred
+    basis: "posting asks to monitor deliverability"
+  - id: lf-05
+    rank: 5
+    problem: "No measured link between outbound activity, sourced deals and funded deals"
+    why_large: "Posting asks for reporting on pipeline generation; deal cycles are long so attribution is hard"
+    evidence: inferred
+    basis: "posting responsibilities"
+role_reading:
+  - "This is a mid-level execution role: Clay, enrichment, sequencing, CRM sync, scoring. Not a founding or strategy role."
+  - "The hiring signal that matters: a 2.0 billion dollar firm of about 40 people hiring a Clay builder suggests outbound is new or being scaled (inferred)."

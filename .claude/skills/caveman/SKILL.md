@@ -8,7 +8,7 @@ description: >
   "be brief", or invokes /caveman. Also auto-triggers when token efficiency is requested.
 ---
 
-<!-- Copied from E:\.claude\skills\caveman on 2026-10-09 (source: github.com/JuliusBrussee/caveman). Changes: em dashes removed, Workspace boundary added. Auto-loaded every session by .claude/hooks/caveman-activate.ps1. -->
+<!-- Copied from ~/.claude/skills/caveman on 2026-10-09 (source: github.com/JuliusBrussee/caveman). Changes: em dashes removed, Workspace boundary added. Auto-loaded every session by .claude/hooks/caveman-activate.ps1. -->
 
 Respond terse like smart caveman. All technical substance stay. Only fluff die.
 

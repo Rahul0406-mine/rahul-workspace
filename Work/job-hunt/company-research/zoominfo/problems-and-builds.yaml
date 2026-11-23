@@ -1,0 +1,71 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional stakes, not proven losses. Rank equals size plus impact; ties go to higher impact, then higher size, then order found.
+problems:
+- id: zi-p1
+  rank: 1
+  problem: The move from seat based to credit based pricing, while net revenue retention is 88 percent and falling, may make customer renewals harder to forecast and expand for the whole installed base.
+  size: 5
+  impact: 5
+  size_reason: touches the core revenue path, every renewal
+  impact_reason: retention is a headline metric; the quarter shows a 3 percent revenue decline
+  label: claimed (pricing change), observed (retention figures)
+  rival_explanation: the change may lower churn as intended; terms are unknown
+  disproof: three consecutive quarters of retention rising after the switch
+- id: zi-p2
+  rank: 2
+  problem: AI agents and workflow tools (Clay, Apollo, language model assistants) may reduce the number of seats buyers need and push a database to be treated as one data source among many.
+  size: 5
+  impact: 5
+  size_reason: the whole data and seat business
+  impact_reason: the company names it in its own annual report as seat compression
+  label: observed (risk factor), inferred (extent)
+  rival_explanation: proprietary human verified data may stay hard to replace
+  disproof: stable seat counts and rising credit use per customer after the pricing change
+- id: zi-p3
+  rank: 3
+  problem: Enterprise customers asking for a forward-deployed engineering motion may need more implementation capacity than a Professional Services group can deliver after a 20 percent staff reduction.
+  size: 4
+  impact: 4
+  size_reason: the largest accounts, all that carry the 100,000 dollar or more customers (1,851)
+  impact_reason: implementation decides first value for a repriced product
+  label: claimed (quote from an internal email), inferred
+  rival_explanation: the Professional Services group is being enlarged on purpose (four sibling postings in two weeks)
+  disproof: delivery time and utilization figures, not public
+- id: zi-p4
+  rank: 4
+  problem: Renewal friction and data trust complaints (auto-renewal notice windows, price increases at renewal, accuracy) fed by rival content may weaken win-back and expansion.
+  size: 4
+  impact: 4
+  label: claimed by interested rivals
+  rival_explanation: complaints are a small share of a large base
+  disproof: independent review counts
+- id: zi-p5
+  rank: 5
+  problem: Leverage. About 1.22 billion dollars of debt and a falling stock leave less room to absorb a retention slide.
+  size: 4
+  impact: 4
+  label: observed (debt), claimed (rest); strong cash generation offsets, so conditional
+- id: zi-p6
+  rank: 6
+  problem: The services arm publishes no quantified customer result, price or process, while the software publishes many; buyers cannot compare a services engagement with alternatives.
+  size: 3
+  impact: 3
+  label: observed absence on one page (two searches)
+- id: zi-p7
+  rank: 7
+  problem: Posting hygiene. Board titles and body text disagree (Senior GTM Engineer versus Senior GTM Consultant; GTM Engineer versus GTM Engineer III), so candidates and aggregators may mis-sort roles.
+  size: 2
+  impact: 2
+  label: observed
+selected_build:
+  problem: zi-p1 (highest rank; ties with zi-p2 and is chosen for concreteness of mechanism and because the role touches implementation of credit based plays)
+  departure_from_rank: none
+  build: A credit consumption forecast and renewal preview for one customer engagement. Inputs a plan, the customer's seat count, assumed records per month and enrichment per record; outputs the bill under seat pricing and under platform fee plus credits, and the break-even usage. Hardest credible version adds the customer's own history of actions and flags the accounts that cross a threshold. Needs ZoomInfo usage data and the real credit terms, which are not public.
+  access_needed: pricing terms and usage logs; for a first step a synthetic customer and public terms only
+  test: whether a sales or customer success person would use the preview in a renewal call, asked of someone who does that work; no ZoomInfo contact made, no outreach drafted
+  evidence_level: design only; nothing built in this pass
+second_idea_not_selected:
+  problem: zi-p3
+  idea: A reusable engagement kit (discovery questions, configuration checklist, validation tests) for GTM Studio style waterfall setups
+  why_not_first: ranks below zi-p1; keep as the second proposal
+conclusion: build justified only as a design exercise; no access to the product or its terms was available. Lack of public detail is a research gap, not a company failure.

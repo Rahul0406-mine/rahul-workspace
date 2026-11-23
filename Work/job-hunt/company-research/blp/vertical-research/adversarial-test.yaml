@@ -1,0 +1,36 @@
+checked: '2026-11-14'
+method: argue the strongest case against each problem and its build as a skeptical investor, two rounds. Tested problems are p2, p3, p4 and p5, plus proposal one.
+tests:
+- problem: p2
+  round_1_case_against: A company growing over 100 percent a year with 550 customers must already know its deal slippage; the posting asks for insights because the commercial insights job is new, not because deals are failing. Slippage is an ordinary sales management task owned by the Vice President Sales.
+  evidence_for: the posting names stalls and slipping deals as a task (blp-c16)
+  evidence_against: no pipeline data is public; growth claim suggests the sales motion works (blp-c06)
+  round_1_result: holds in part; the problem is not shown to be a failure
+  round_2_case_against: Even if slippage is a task, the owner of the answer is a sales leader and a monitor adds no decision; a dashboard produces information, not outcomes.
+  round_2_result: survives narrowed. Wording stays a task the posting requests, not a failing process. A decision owner (Vice President Sales) and an intervention (re-engagement and escalation rules) must be named before any build.
+  status: survived narrowed
+- problem: p3
+  round_1_case_against: Onboarding documentation is a generic task for any scale-up; nothing here depends on BLP.
+  round_1_result: specificity test fails in part because the three-region plan is BLP specific, the documentation task is generic
+  round_2_case_against: Ramp time could be driven by product complexity (enterprise resource planning integration sales), which no stack documentation fixes.
+  round_2_result: survives narrowed to the stack and data part of ramp time, with product knowledge named as a rival explanation
+  status: survived narrowed
+- problem: p4
+  round_1_case_against: Duplicate management is a solved problem in HubSpot and Clay; the posting lists it among standard hygiene duties.
+  round_1_result: holds in part; the severity is unknown
+  round_2_case_against: Parent and subsidiary matching only matters if a meaningful share of revenue comes from group accounts; BLP says enterprise customers including Fortune 500 (posting), which supports it, but this is a company claim.
+  round_2_result: survives narrowed; severity untested until duplicate rates are seen
+  status: survived narrowed, untested on real data
+- problem: p5
+  round_1_case_against: The hiring in Boston and London shows that coverage is being built by people, not blocked by data; ZoomInfo is already in the stack.
+  round_1_result: holds in part
+  round_2_case_against: BLP sells against a specific enterprise resource planning footprint; a general data vendor does not know which accounts have a supported system, so the signal list could add value on top of ZoomInfo.
+  round_2_result: survives as a hypothesis with a stop condition (stop if existing vendors return the same accounts)
+  status: survived narrowed
+- problem: proposal_one
+  round_1_case_against: Public job advertisement signals are noisy, any competent revenue operations person already does this with Clay, and a public run cannot show lift.
+  round_1_result: holds; the build is a method demonstration, not a proven need
+  round_2_case_against: A signal list for one company by an outsider is a proof of work, not an operating system; BLP would need to adopt it.
+  round_2_result: accepted. The value to Rahul is the proof of work and a concrete conversation, not a claim of lift. Stated in the master document.
+  status: survived as proof of work only
+not_tested: p1 (needs buyer data), p6, p7, p8 (thin evidence)

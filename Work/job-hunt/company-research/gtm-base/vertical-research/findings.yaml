@@ -1,0 +1,9 @@
+checked: "2026-11-19"
+ranking_rule: "Ranked by size and impact on the company only (decision 237)."
+findings:
+  - {id: gb-f01, rank: 1, finding: "Revenue depends on a few retainers of $5k plus a month; with 1 to 10 people, losing one client is a large share of revenue.", evidence: "inferred from claimed pricing and size", source: "gb-s02, gb-s03"}
+  - {id: gb-f02, rank: 2, finding: "Proof is thin: three named clients, no case studies, zero reviews, no funding record. Buyers cannot verify results.", evidence: "observed absence in sources read", source: "gb-s02"}
+  - {id: gb-f03, rank: 3, finding: "The Senior GTM Engineer role has been republished under at least nine job ids over months, which signals either constant churn, a standing talent pipeline, or a posting used for lead flow.", evidence: "inferred from observed ids and aggregator dates", source: "gb-s03, gb-s07"}
+  - {id: gb-f04, rank: 4, finding: "Delivery is bound to Clay and to people who can build in it; quality depends on a few contract builders.", evidence: "inferred from the posting", source: "gb-s01"}
+  - {id: gb-f05, rank: 5, finding: "The hiring offer is a contract with no stated pay and a paid build challenge, so candidate risk is high and the offer is unclear.", evidence: "observed", source: "gb-s01"}
+  - {id: gb-f06, rank: 6, finding: "Location data conflicts: worldwide remote in text, Germany in structured data, Berlin on directories.", evidence: "observed", source: "gb-s01, gb-s02, gb-s04"}

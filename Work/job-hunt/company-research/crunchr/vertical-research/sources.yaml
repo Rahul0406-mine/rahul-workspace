@@ -1,0 +1,43 @@
+checked: "2026-11-19"
+sources:
+- id: cr-s01
+  url: "https://crunchr.jobs.personio.com/job/2889663"
+  type: "employer posting"
+  read: "page fetched in full, summarised"
+- id: cr-s02
+  url: "https://www.crunchr.com"
+  type: "company home page"
+  read: "page fetched, summarised; logos are images and could not be read"
+- id: cr-s03
+  url: "https://oxx.vc/post/oxx-invests-in-enterprise-people-analytics-platform-crunchr"
+  type: "investor announcement, 2022-02-01"
+  read: "page fetched, summarised"
+- id: cr-s04
+  url: "https://unleash.ai/hr-technology/news/crunchr-to-enter-predictive-analytics-space"
+  type: "trade press"
+  read: "search excerpt only"
+- id: cr-s05
+  url: "https://www.crunchr.com/learn/generative-ai-for-people-analytics/"
+  type: "company page, Crunchr Assistant"
+  read: "search excerpt only, undated"
+- id: cr-s06
+  url: "https://www.gartner.com/reviews/product/crunchr/alternatives"
+  type: "review site"
+  read: "search excerpt only"
+- id: cr-s07
+  url: "https://g2.com/products/crunchr/competitors/alternatives"
+  type: "review site"
+  read: "search excerpt only"
+- id: cr-s08
+  url: "https://www.trustradius.com/compare-products/crunchr-vs-visier"
+  type: "comparison aggregator"
+  read: "search excerpt only"
+- id: cr-s09
+  url: "https://www.crunchr.com/resources/blogs/what-is-people-analytics/"
+  type: "company blog"
+  read: "search excerpt only; blog index url /blog returned 404"
+- id: cr-s10
+  url: "https://www.cbinsights.com/company/crunchr/alternatives-competitors"
+  type: "data aggregator"
+  read: "search excerpt only"
+not_reached: ["application form", "company careers page", "LinkedIn posts and newsletter", "Reddit and Hacker News", "full G2 and Gartner review text", "funding after 2022", "current headcount", "Crunchr blog dates"]

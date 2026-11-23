@@ -1,9 +1,0 @@
-step_id: 09-validation-report
-status: done
-done:
-  - read brief, template and all evidence files
-  - wrote validation-report.md with all sections, ten items, 31 findings, six observations, eight open decisions, next phase input
-left: []
-notes: |
-  Findings by severity: high 5, medium 15, low 11. By class: confirmed defect 10, missing requirement 4, design concern 7, unverified behavior 4, improvement opportunity 6.
-  The inventory file predates the guard fix; the report says so under item 1.

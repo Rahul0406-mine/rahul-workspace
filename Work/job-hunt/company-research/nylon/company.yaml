@@ -1,0 +1,30 @@
+company: "Nylon"
+company_key: nylon
+formerly: "Law Cyborg (lawcyborg.com now redirects to usenylon.com)"
+legal_entity: "Cyborg Limited (website footer copyright holder)"
+website: "https://www.usenylon.com/"
+identity_check:
+  date: "2026-11-19"
+  method: "Opened the company site, rebrand page and hiring board; matched the posting text to the site."
+  result: "The hiring board posting says Nylon builds AI research tools for lawyers and accountants with 2,000+ firms across New Zealand, Australia and the United Kingdom. The company site says the same words. Confirmed same company."
+  other_companies_with_this_name: "Other businesses called Nylon may exist (not searched, not relevant). Only this one posts the role."
+vertical: "Legal technology and accounting technology: AI research tools for tax and law professionals (accountants, solicitors, barristers, tax consultants)."
+what_it_does: "AI research workbench that answers tax and legal questions with citations and a confidence score, plus agent, connector into Claude, ChatGPT and Gemini, document review, and a meeting notetaker that flags tax and compliance issues."
+markets: ["New Zealand", "Australia", "United Kingdom"]
+us_plans: "Product development for the United States, described as the largest opportunity (claimed, press coverage August 2026)."
+headquarters: "Auckland, New Zealand (observed on hiring board and search result summaries); small United Kingdom office in Brighton (hiring board lists Brighton and London roles)."
+founder: "Andrew Wierda, co-founder and chief executive, former tax lawyer at EY Law (claimed, Accountants Daily, October 30, 2026)."
+head_of_go_to_market: "Named in the posting as the manager of this role; name not found."
+size:
+  staff: "25 to 27 (claimed: 22 in New Zealand and 5 in the United Kingdom, press item dated August 6, 2026; 25 per IT Brief)"
+  customers: "More than 2,000 firms (claimed, company site November 12, 2026); 1,800 paying customers (claimed, August 2026)"
+funding:
+  raised_total: "2.5 million dollars (claimed, company newsroom item dated August 6, 2026; currency not stated)"
+  detail: "Angel round (Geoff Nightingale, Michael Heron KC, Adam Clark, Sir Stephen Tindall, Serge van Dam), then pre-seed or seed of about 2 million from Blackbird (claimed)"
+  now_raising: "20 million seed round target, meetings planned in San Francisco, New York and London (claimed, August 2026)"
+  revenue: "Chief executive said revenue is more than what has been raised (claimed, no figures)"
+pricing:
+  currency: "New Zealand dollars per user per month, excluding goods and services tax (observed on the pricing page, 2026-11-19)"
+  plans: ["Starter 39", "Adviser 99 (200 deep research credits)", "Elite 199 (1,000 credits)", "Enterprise custom"]
+security_claims: ["SOC 2 Type 2 (blog July 23, 2026)", "ISO 27001 and ISO 42001 (home page, claimed)", "ICAEW accreditation for the United Kingdom (blog July 12, 2026)"]
+review_status: "First pass, no independent review."

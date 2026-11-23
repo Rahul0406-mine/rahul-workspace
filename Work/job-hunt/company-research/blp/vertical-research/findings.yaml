@@ -1,0 +1,26 @@
+checked: '2026-11-14'
+findings:
+- id: f1
+  finding: The company is BLP Digital AG of Zürich, about 150 employees (founder, April 2026), not a five person seed startup. The earlier size and funding record was another company.
+  basis: [blp-c05, blp-c06, blp-c09]
+  label: observed and claimed
+- id: f2
+  finding: The role is open now and hybrid in Munich or Cologne according to the board. Pay is not stated. Fluent German is a requirement.
+  basis: [blp-c01, blp-c02]
+  label: observed
+- id: f3
+  finding: The company is in a hiring wave (50 open roles, many in sales and consulting in Germany, the United Kingdom and the United States) after a 50 million dollar secondary stake purchase. The GTM Engineer builds the revenue stack under a Revenue Operations Lead for the new regional teams.
+  basis: [blp-c05, blp-c06, blp-c10, blp-c16]
+  label: observed and claimed
+- id: f4
+  finding: The category is crowded and BLP is absent from the Forrester shortlist. Direct rivals could not be compared because no rival page was opened.
+  basis: [blp-c11, blp-c12]
+  label: observed for the absence from the list; unknown for the comparison
+- id: f5
+  finding: Public proof is inconsistent (customer count 550, 450, 500) and the company pages for blog and pricing were not found at guessed paths.
+  basis: [blp-conflict-customers, blp-c14]
+  label: observed
+- id: f6
+  finding: The one concrete angle that is specific to BLP is the enterprise resource planning footprint of the buyer (which system the account runs), because the product connects to 30 plus such systems.
+  basis: [blp-c03]
+  label: inferred

@@ -1,0 +1,245 @@
+company: Runware
+status: second pass; ids S01 to S19 kept, S20 onward added; review defects fixed 2026-11-12
+queries_first_pass:
+- tool: tavily
+  query: Runware review reddit
+  result: 10; Subconscious review, r/AISEOInsider post, Dawn Capital, Google Cloud case study, trackers
+- tool: tavily
+  query: fal.ai versus Replicate versus Runware image generation API comparison
+  result: 10; Lumenfall, Atlas Cloud, Yahoo/TechCrunch, Apidog, ToolCenter
+- tool: exa
+  query: Hacker News discussion of Runware or fal.ai
+  result: 10; five Hacker News threads, Hacker Approved, e8.team
+- tool: tavily
+  query: Runware API problems latency errors support
+  result: '10'
+- tool: tavily
+  query: Runware (Hacker News, Reddit, X domains)
+  result: '10'
+- tool: exa
+  query: switched from Replicate or fal to Runware
+  result: '10'
+queries_second_pass:
+- tool: Hacker News search API (hn.algolia.com)
+  query: runware, comments and stories
+  result: 30 comments, 20 stories; about 10 relevant, rest noise (runway, runWarm)
+- tool: tavily
+  query: Runware API experience reliability cheap flux (reddit.com only)
+  result: 10; snippets only, reddit pages cannot be opened
+- tool: tavily
+  query: Runware fal.ai Replicate which image API are you using (reddit.com only)
+  result: 10; fal complaints (privacy, moderation, quality)
+- tool: tavily
+  query: runware slow timeout credits support complaint (reddit.com only)
+  result: 10; mostly Runway (a different company), one r/comfyui Comfy Router post naming Runware
+- tool: tavily
+  query: Runware review (Trustpilot, G2, Product Hunt, Capterra, Sitejabber)
+  result: 10; G2 seller page, one Trustpilot Atlas Cloud review naming Runware; no Runware Trustpilot page
+    found; Product Hunt and Capterra nothing
+- tool: tavily
+  query: runware API issue (GitHub, Hugging Face, Stack Overflow)
+  result: 10; Runware SDK repos, imgly changelog, ai-sdk provider; no customer issue threads found
+- tool: Chrome
+  query: 'X live search: runware -from:runware'
+  result: one page read; launch news only (MiniMax H3 day one). A second X query was blocked by the tool (query
+    string)
+- tool: tavily
+  query: Runware reviews Product Hunt (producthunt.com only)
+  result: 10 results; Runware Product Hunt page and reviews page found; snippet says 4 reviews, two quoted
+    (SmythOS, Perium); also says no reviews yet
+  search_number: 7
+- tool: tavily
+  query: Runware reviews Capterra Trustpilot (capterra.com and trustpilot.com only)
+  result: 10 results; none about Runware (Capterra pages on Trustpilot only)
+  search_number: 8
+- tool: tavily extract
+  query: 'retry of blocked and snippet pages on 2026-11-12: fal about and pricing, WaveSpeedAI about, Runware
+    pricing, Forbes, GitHub repos, Atlas Cloud about, two Hacker News items'
+  result: fal, WaveSpeedAI, Runware, GitHub and Atlas pages opened; Forbes failed to fetch; Hacker News item
+    49749728 failed; hn.algolia item 42371704 returned not found
+pages:
+- id: S01
+  url: https://news.ycombinator.com/item?id=46175331
+  retrieval: opened and read (through the Hacker News search API; the page itself cannot be fetched)
+  note: two comments by one user, 2025-12-07; a search listing also shows the same user mentioning Runware
+    twice more in 2026 (not opened)
+- id: S02
+  url: https://www.reddit.com/r/AISEOInsider/comments/1m7gsg4/runware_ai_i_tested_every_ai_video_tool_this_one
+  retrieval: snippet only (reddit blocks opening)
+  note: promotional post from a paid programme community
+- id: S03
+  url: https://www.reddit.com/r/LLMDevs/comments/1v8dcje/we_partnered_with_runware_to_serve_opensource
+  retrieval: snippet only
+- id: S04
+  url: https://www.subconscious.dev/providers/runware
+  retrieval: opened and read (extract of the relevant chunks)
+- id: S05
+  url: https://videorouter.sh/blogs/best-ai-inference-platform-2026
+  retrieval: partial
+  note: not reopened in this pass
+- id: S06
+  url: https://toklab.ai/blog/runware-alternatives
+  retrieval: opened and read (relevant chunks)
+  note: sells flat rate routes
+- id: S07
+  url: https://faun.dev/toolbox/replicate-vs-runware/
+  retrieval: inaccessible (fetch failed twice); first pass extract kept as partial
+- id: S08
+  url: https://runware.ai/docs/models-api/rate-limits
+  retrieval: opened and read (relevant chunks)
+- id: S09
+  url: https://runware.ai/docs/serverless/migrating-from-fal.md
+  retrieval: opened and read (mapping table; only the no-equivalent line for fal run seen in this pass, the
+    longer missing feature list stays partial)
+- id: S10
+  url: https://runware.ai/migrate-to-runware
+  retrieval: opened and read (relevant chunks)
+- id: S11
+  url: https://www.atlascloud.ai/blog/guides/low-cost-image-generation-api-runware-segmind
+  retrieval: partial
+- id: S12
+  url: https://lumenfall.ai/blog/top-5-alternatives-to-replicate-for-ai-image-generation-in-2026
+  retrieval: partial
+- id: S13
+  url: https://finance.yahoo.com/news/runware-raises-50m-series-help-110000208.html
+  retrieval: partial
+- id: S14
+  url: https://x.com/Tocelot/status/1999508049535631587
+  retrieval: partial
+- id: S15
+  url: https://hackerapproved.com/p/fal-ai/
+  retrieval: partial
+- id: S16
+  url: https://news.ycombinator.com/item?id=47338699
+  retrieval: opened and read (through the Hacker News search API); the Runware mention is in a reply, the top
+    comment is on all in one video platforms
+- id: S17
+  url: https://wavespeed.ai/blog/competitor-comparison/best-runware-alternatives-image-video-apis/
+  retrieval: snippet only
+- id: S18
+  url: https://tavily.com/knowledge/company/0yo0TFFsAg7P
+  retrieval: partial
+- id: S19
+  url: https://x.com/runware
+  retrieval: partial
+- id: S20
+  url: https://runware.ai/pricing
+  retrieval: 'opened and read (relevant chunks); re-extracted 2026-11-12 in the fix pass: 403 priced models;
+    the reviewer read 417 later the same day'
+- id: S21
+  url: https://www.g2.com/products/runware-ai/reviews
+  retrieval: opened in Chrome; shows 5 reviews, review text hidden behind login; only the search snippet quotes
+    one review
+- id: S22
+  url: https://www.trustpilot.com/review/atlascloud.ai
+  retrieval: opened and read (one review names Runware)
+- id: S23
+  url: https://github.com/imgly/plugins/blob/main/CHANGELOG-AI.md
+  retrieval: snippet only
+- id: S24
+  url: https://www.reddit.com/r/comfyui/comments/1woag7j/comfy_router_is_live_one_api_for_frontier_image
+  retrieval: snippet only
+- id: S25
+  url: https://www.reddit.com/r/StableDiffusion/comments/1kvpwff/best_price_to_image_quality_image_gen_apis_right
+  retrieval: snippet only
+- id: S26
+  url: https://www.reddit.com/r/AIAssisted/comments/1nms66i/looking_for_ai_apis_that_do_strict_maskbased
+  retrieval: snippet only
+- id: S27
+  url: https://www.reddit.com/r/generativeAI/comments/1sz0gyl/reducing_video_generation_costs_direct_provider
+  retrieval: snippet only
+- id: S28
+  url: https://www.reddit.com/r/StableDiffusion/comments/1mh93vr/any_more_privacy_friendly_alternative_to_falai
+  retrieval: snippet only
+- id: S29
+  url: https://x.com/LilithLiJapan/status/2120834191860351097
+  retrieval: opened in Chrome search results (card text read)
+- id: S30
+  url: https://hn.algolia.com/api/v1/items/41313986
+  retrieval: opened and read; 2024 comment on a Midjourney thread
+- id: S31
+  url: https://fal.ai/about and https://fal.ai/pricing
+  retrieval: opened and read; fal about page read again 2026-11-12 (founders, 2021, San Francisco); pricing
+    page lists H100 list 4.50 and RTX PRO 6000 list 4.00
+- id: S32
+  url: https://replicate.com/about and https://replicate.com/pricing
+  retrieval: opened and read
+- id: S33
+  url: https://hn.algolia.com/api/v1/items/42371704
+  retrieval: snippet only (post flagged dead; retry on 2026-11-12 returned not found)
+  note: cited by vr-rw-20
+- id: S34
+  url: https://news.ycombinator.com/item?id=49749728
+  retrieval: snippet only (read from search API output; retry on 2026-11-12 failed to fetch)
+  note: cited by vr-rw-21
+- id: S35
+  url: https://www.forbes.com/sites/gabrielalinzainescu/2026/08/08/runware-squeezes-a-1mw-ai-data-center-into-a-20-foot-shipping-container/
+  retrieval: inaccessible (retried once with tavily extract on 2026-11-12, failed to fetch; Hacker News metadata
+    only)
+  note: cited by vr-rw-22
+- id: S36
+  url: https://www.reddit.com/r/StableDiffusion/comments/1esxa5y/generating_flux_images_in_near_realtime
+  retrieval: snippet only
+  note: cited by vr-rw-25
+- id: S37
+  url: https://wavespeed.ai/about and https://wavespeed.ai/pricing
+  retrieval: about page opened and read 2026-11-12 (2025, Zeyi Cheng, Singapore, 1,000 plus models); pricing
+    page opened and read by the reviewer
+  note: cited by vr-rw-34
+- id: S38
+  url: https://github.com/Runware/ComfyUI-Runware
+  retrieval: opened and read 2026-11-12 (140 stars, 551 commits, one node per model, command line tool named
+    in readme)
+  note: cited by vr-rw-35, vr-rw-36
+- id: S39
+  url: https://github.com/Runware/MCP-Runware
+  retrieval: opened and read 2026-11-12 (9 stars, archived by owner 2026-07-09)
+  note: cited by vr-rw-35, vr-rw-36
+- id: S40
+  url: https://www.trustpilot.com/review/runway.ai
+  retrieval: partial (search result only; Runway is a different company)
+  note: cited by vr-rw-37
+- id: S41
+  url: https://www.atlascloud.ai/about
+  retrieval: opened and read 2026-11-12 (Jerry Tang founder and chief executive; no founding year; SOC 2 and
+    HIPAA marks)
+  note: cited by vr-rw-38
+- id: S42
+  url: https://www.producthunt.com/products/runware/reviews
+  retrieval: 'partial (search snippet: 4 reviews submitted, two quoted; same page also says no reviews yet)'
+  note: cited by vr-rw-37
+- id: S43
+  url: Google Cloud case study on Runware, URL not recorded in the first pass
+  retrieval: not attempted in this pass; the 40x figure in vr-rw-12 stays partial and unconfirmed
+  note: cited by vr-rw-12
+not_reached:
+- Reddit pages themselves (every reddit.com fetch failed; text only as search snippets)
+- Faun review page
+- G2 review text
+- Runware Trustpilot page (none found)
+- Capterra (nothing returned in two searches)
+- Discord
+- YouTube comments
+- newsletters
+- podcasts
+- second X query (blocked by the browser tool)
+- Forbes article on the container data centre (retried once, failed to fetch; cited in vr-rw-22 as title and
+  Hacker News metadata only)
+- Hacker News item 49749728 and hn.algolia item 42371704 (retried once, failed)
+closure_retrievals:
+- url: https://runware.ai/docs/serverless/migrating-from-fal.md
+  checked_at: '2026-11-12'
+  result: Written migration guide read, including missing features, worker concurrency, payload and output
+    schema differences.
+  tool: public web search or page extraction
+- url: https://runware.ai/docs/models-api/rate-limits
+  checked_at: '2026-11-12'
+  result: Rate-limit guidance read in extraction; end of page truncated. No load test performed.
+  tool: public web search or page extraction
+- url: https://www.g2.com/products/runware-ai/reviews
+  checked_at: '2026-11-12'
+  result: Five review entries exposed; mixed developer and image-interface use, including Picfinder. Product
+    attribution needs care.
+  tool: public web search or page extraction
+closure_stop_rule: Targeted decision-relevant public checks completed. Protected pages and private operating
+  data remain bounded; no broad repeat search or account creation.

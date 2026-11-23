@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+note: Each gap is a hypothesis from public pages, not a proven company failure.
+gaps:
+- {id: im-g01, gap: Search filters reported as clumsy and unreliable (one affiliate review, 2024), label: claimed, weak}
+- {id: im-g02, gap: Credit based licences with twelve licence variants may confuse first-time buyers (same review), label: claimed, weak}
+- {id: im-g03, gap: Only US dollars and euros supported; phone support weekdays only (same review, 2024; may be outdated), label: claimed, weak}
+- {id: im-g04, gap: Main site returned 403 to direct fetch and one reader showed an under construction placeholder; automated access by buyers or crawlers may be limited or the site mid-redesign, label: observed on 2026-11-14, cause unknown}
+- {id: im-g05, gap: Outbound and expansion systems are being built from scratch by a first hire, and the prior customer system was described as outdated in 2017 reviews, label: inferred from posting and old reviews}
+- {id: im-g06, gap: Rivals combine with generative tools (Adobe, Canva); IMAGO offers a training data line but no generative offer was found, label: inferred, not found in sources searched twice}

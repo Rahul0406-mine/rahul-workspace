@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+note: all entries are excerpts or interested comparisons (Wordsmith authored pages); prices unverified
+competitors:
+- {name: Harvey, group: broad legal AI for law firms, edge: scale and brand, limit: law firm focus per Wordsmith, source: s-07}
+- {name: Legora, group: broad legal AI, edge: reported Barclays in-house rollout, limit: rollout claim unverified, source: s-08}
+- {name: Spellbook, group: contract drafting inside Word, edge: lawyer productivity, limit: narrower, source: s-07}
+- {name: GC AI, group: general counsel assistant, edge: day to day in-house tasks, limit: Wordsmith says less operational, source: s-07}
+- {name: Ivo, group: contract analytics, edge: clause extraction, limit: narrower, source: s-07}
+- {name: Ironclad, group: contract lifecycle management, edge: enterprise installed base, limit: described by Wordsmith as database first; also an integration partner, source: s-05}
+- {name: Checkbox, group: legal front door, edge: intake specialist, limit: unknown, source: s-05}
+- {name: Coheso, group: legal front door, edge: intake and workflow, limit: unknown, source: s-05}
+- {name: Streamline AI, group: legal front door, edge: intake, limit: unknown, source: s-05}
+- {name: LawVu, group: legal operations, edge: incumbent, limit: unknown, source: s-05}
+- {name: LinkSquares, group: contract analytics, edge: incumbent, limit: unknown, source: s-05}
+- {name: LegalOn, group: contract review, edge: review, limit: unknown, source: s-05}
+- {name: Juro, group: contract platform, edge: integration partner and rival, limit: unknown, source: s-05}
+- {name: Claude Cowork with legal plugin, group: general assistant, edge: no new vendor, limit: Wordsmith says not built for legal workflow, source: s-07}
+- {name: Outside counsel and email inboxes, group: status quo, edge: habit, limit: spend, source: s-08}

@@ -1,0 +1,22 @@
+company: Kubermatic
+role_title: GTM Engineer, HubSpot, Automation and AI (w/m/d)
+link: https://kubermatic.bamboohr.com/careers/43
+found_date: '2026-11-01'
+source: The Shortlist; checked by hand 2026-11-14
+status: 'Employer page says expired and the board lists zero jobs on 2026-11-14 (observed). A third party mirror still shows it.'
+location_and_remote: 'Remote, within 4 hours of Central European Time, 40 hours a week. India about 3.5 to 4.5 hours ahead, so borderline. Country eligibility and contractor or employment form not stated (unknown, not a rejection).'
+title_check: 'pass under decision 210: GTM Engineer, judged by responsibilities (HubSpot administration, automations, large language model scripts, tracking). It sits in Marketing, closer to marketing operations than to outbound.'
+pay: 'Not stated by Kubermatic. Mirror estimate 47,700 to 58,300 euros a year (estimate). Under 60 thousand: tag it.'
+reports_to: Head of Marketing (from the mirror)
+fit_notes:
+- 'Strong overlap with a self taught builder profile: HubSpot, Make style automation, application programming interface and webhook work, Python or JavaScript, large language model workflows are all named'
+- 'Gaps to verify against Rahul evidence: hands-on HubSpot administration at portal level, Google Analytics 4 and campaign tracking, General Data Protection Regulation consent handling'
+- 'Not stated: years required. No proof of work request.'
+red_flags:
+- 'Posting expired on the employer page'
+- 'Marketing operations flavour; pay estimate below 60 thousand'
+- 'German a nice to have, not required'
+verdict: 'needs clarification: likely closed. Keep company as a research case and a cold approach target only if Rahul chooses (drafts only).'
+verdict_reason: 'Role fits the work, but the employer page shows it expired. Company and vertical are real and interesting; a small Hamburg company selling to an expensive, slow enterprise market.'
+india_eligibility: unknown
+no_independent_review: true

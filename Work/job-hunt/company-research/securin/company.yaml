@@ -1,0 +1,60 @@
+company: Securin Inc
+domain: securin.io
+checked: '2026-11-19'
+vertical: 'Cybersecurity software: preemptive exposure management and vulnerability management (platform
+  plus managed services), sold to security teams'
+review_status: first pass, no independent review
+identity_check: 'Confirmed from the company own site: securin.io describes an AI-first Preemptive Exposure
+  Management platform. The LinkedIn posting company (Securin Inc) matches: same wording of AI-driven,
+  CVE Numbering Authority, exposure and vulnerability management. Not to be confused with SecureW2 or
+  other similar names.'
+facts:
+- id: sc-01
+  fact: 'Sells the Securin Platform, generally available since 2026-09-08: Surface (external attack surface),
+    Signals (vulnerability and threat intelligence), Exposure (unified vulnerability management queue),
+    Validate (offensive validation, retests fixes), VERA (multi-agent AI framework), Assure (managed vulnerability
+    management and penetration testing services).'
+  label: claimed, company homepage read 2026-11-19 and Help Net Security launch article read 2026-11-19
+  source: s-01, s-05
+- id: sc-02
+  fact: Headquartered in Albuquerque, New Mexico, with a presence in Silicon Valley and India (Chennai
+    offices).
+  label: claimed, securin.io/overview read 2026-11-19
+  source: s-02
+- id: sc-03
+  fact: 'Leadership: Srinivas Mukkamala (chief executive since May 2025, earlier founder of RiskSense,
+    sold to Ivanti 2021), Kiran Chinnagangannagari (chief technology officer), Jennifer Littlefield (chief
+    financial officer), Hitesh Kapoor (chief product officer), Marsha Espinosa (chief strategy officer),
+    Gaurav Mehta (vice president of customer success). Earlier co-founder Ram Movva is now chairman per
+    one source.'
+  label: claimed, overview page and May 2025 appointment coverage (search excerpt)
+  source: s-02, s-06
+- id: sc-04
+  fact: 'Headcount about 200 (May 2025 press coverage excerpt); third party profiles give 200 to 500.
+    Funding: no outside round found; one profile says self-funded. A Pulse2 interview says recurring revenue
+    was well above 10 million dollars in the prior year, figure not given.'
+  label: claimed, weak third party excerpts; funding unknown
+  source: s-06, s-07
+- id: sc-05
+  fact: 'CVE Numbering Authority and GCVE Numbering Authority. Compliance: SOC 2 Type 2, ISO 9001, ISO
+    27001, CREST penetration testing and vulnerability assessment. Awards: 2026 Cybersecurity Excellence
+    Award, 2025 Best Cyber Security Innovation, 2024 Digital Trust Awards, 2023 SINET 16 Innovator.'
+  label: claimed, overview page read in full via fetch summary
+  source: s-02
+- id: sc-06
+  fact: 'Named customers on the homepage: New Mexico Military Institute and Santa Fe Public Schools (managed
+    vulnerability service and annual penetration testing). The launch release names no customers and no
+    pricing.'
+  label: claimed, homepage and launch article
+  source: s-01, s-05
+- id: sc-07
+  fact: 'Partner program targets security service firms (resellers and managed providers): deal protection,
+    technical backup, recurring revenue model; no tiers or partner names on the page. Product also listed
+    on AWS Marketplace (search excerpt).'
+  label: claimed, partner page read 2026-11-19
+  source: s-08
+- id: sc-08
+  fact: 'The posting says the go-to-market stack is still being configured: HubSpot as source of truth,
+    Zoho, Clay, Apollo, n8n, Make or Zapier. The role reports to the GM of GTM and Growth.'
+  label: claimed, posting text
+  source: s-03

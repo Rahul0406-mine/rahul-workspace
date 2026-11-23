@@ -1,0 +1,33 @@
+checked: "2026-11-19"
+ranking_rule: "Ranked only by size and impact (decision 237). Difficulty and Rahul's experience never lower a rank. All are inferred conditional risks, not proven failures."
+problems:
+  - rank: 1
+    problem: "No automated way to turn website visits and trial sign-ups into sales conversations, for a business selling to 6,000+ accounts worldwide."
+    size: 5
+    impact: 5
+    label: "inferred from posting"
+    build: "Intent scoring workflow: Leadfeeder style visitor data scored by fit, routed to Zoho CRM with an alert. Hypothetical small version on public data."
+  - rank: 2
+    problem: "Customer usage (numbers active, minutes, dormant trials) is not surfaced as upsell or churn signals in the CRM."
+    size: 4
+    impact: 5
+    label: "inferred from posting"
+    build: "Webhook driven usage alert design with a mock data set; design plus working prototype."
+  - rank: 3
+    problem: "Call and meeting transcripts hold objections that never reach deal records."
+    size: 4
+    impact: 4
+    label: "inferred from posting"
+    build: "Transcript to objection summary to CRM note pipeline on sample transcripts."
+  - rank: 4
+    problem: "No visible outbound sequence discipline (deliverability, human approval) for global enterprise accounts."
+    size: 3
+    impact: 4
+    label: inferred
+    build: "Account enrichment and approved sequence flow in Clay with Instantly or Smartlead."
+  - rank: 5
+    problem: "Business verification friction may lose new customers (one review)."
+    size: 2
+    impact: 3
+    label: "claimed, one review"
+    build: "Funnel drop-off report design; needs product data."

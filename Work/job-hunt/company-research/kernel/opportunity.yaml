@@ -1,0 +1,38 @@
+company: Kernel
+checked: '2026-11-14'
+role:
+  title: GTM Engineer
+  department: Operations (Ashby team field)
+  reports_to: Arvin Ashrafi, Head of Finance and Operations
+  posting_id: 6d096880-f331-4bb5-a647-5ec09099fd62
+  company_apply_url: https://jobs.ashbyhq.com/kernel/6d096880-f331-4bb5-a647-5ec09099fd62/application
+  company_job_url: https://jobs.ashbyhq.com/kernel/6d096880-f331-4bb5-a647-5ec09099fd62
+  mirror_url: https://gtm-engineer-jobs.com/jobs/ashby-6d096880-f331-4bb5-a647-5ec09099fd62
+  title_class: core title (GTM Engineer); not founding or intern
+status_now:
+  open: true
+  evidence: Company Ashby board application programming interface queried 2026-11-14 lists the posting, isListed true, published 2026-10-28T22:13:32Z. The jobs.ashbyhq.com page itself renders by script and returned only a title, so the application form was not read.
+  label: observed
+workplace:
+  ashby_workplace_type: OnSite
+  ashby_is_remote: false
+  posting_text: "We are in the office together 4-5 days a week; Want to protect a 9-to-6 or a mostly remote setup is listed under definitely not for you; 2 weeks work-from-anywhere a year; central London office."
+  verdict: truly onsite in London, four to five days a week; not hybrid in any flexible sense, not remote
+  label: observed, board field and text agree
+pay:
+  base: 70,000 to 90,000 pounds a year plus equity
+  band_check: inside the accepted 60k to 150k band
+  label: observed
+requirements:
+  experience: 3 to 5 years in revenue operations, sales operations or GTM engineering at a Series B to E software company, owning meaningful parts of the revenue engine end to end
+  stack: "Salesforce (deep: objects, flows, validation rules, permissions, migration), Clay, APIs, automation platforms, AI tools; plus Gong, enrichment and intent tools, MEDDPICC, compensation and quota planning"
+  not_required: software engineering degree ('you do not need to be a software engineer')
+  label: observed
+visas_and_location:
+  posting: Visas and relocation not offered for this role
+  careers_page_summary: mentions visa sponsorship for UK work visas (conflict, summary only; see kn-09)
+  india_eligibility: unknown (not addressed; the posting says visas not offered, which makes eligibility from India unlikely but is not a rejection rule)
+  rule: location never rejects a role; this is recorded as a cost and a question for the employer
+interview_process: intro call; in person technical case interview; in person coffee chat with the GTM team; founders values interview; references and offer
+scope_note: Much of the role is Salesforce architecture, quota planning, forecasting and incentive compensation, wider than the Clay and outbound focus of other GTM Engineer roles. The role is also the internal customer of the product.
+verdict: research case, needs clarification. Core title and band fit; experience bar (3 to 5 years with Salesforce depth) is the largest gap; onsite London with no visa is a hard cost; India eligibility unknown.

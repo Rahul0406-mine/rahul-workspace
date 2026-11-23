@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+findings:
+- {id: bn-01, finding: 'Identity: the poster is the agent observability company; the freelance network with the same name is unrelated', evidence: 'bc-01', type: observed}
+- {id: bn-02, finding: 'The role is open now but on site in San Francisco only per the feed; the board label "United States" hides this', evidence: 'bc-02', type: observed}
+- {id: bn-03, finding: 'The company is building a large field sales team: ten regional account executive roles, three solutions engineers, two SDRs, enablement, field marketing and a Head of GTM Ops, all published in the last weeks. A GTM engineer would be building tools for a team that is still being hired', evidence: 'bc-07', type: observed (counts), inferred (meaning)}
+- {id: bn-04, finding: 'Free and startup usage is the entry path (free Starter, 6 to 12 months free Pro for startups), so the main GTM data problem is joining product usage to accounts and deciding when free users become paid pipeline', evidence: 'bc-05', type: inferred}
+- {id: bn-05, finding: 'Metered pricing across data, scores and retention makes customer cost hard to predict; expansion signals sit in usage data', evidence: 'bc-05', type: inferred}
+- {id: bn-06, finding: 'Rivals consolidating into larger vendors, while Braintrust remains independent: enterprise deals will face bundled offers', evidence: 'bc-08', type: inferred from claimed}
+- {id: bn-07, finding: 'The posting wants shipped agents with real users and dbt; Rahul coding is basic and assisted, so a real gap against 3+ years', evidence: 'bc-03', type: inferred}
+- {id: bn-08, finding: 'Content: the 15 latest posts are product and engineering; customer proof lives as homepage logos and quotes; comparison articles exist on braintrust.dev/articles', evidence: 'bc-09 bc-10', type: observed}

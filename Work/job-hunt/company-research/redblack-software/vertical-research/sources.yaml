@@ -1,0 +1,16 @@
+checked: '2026-11-14'
+sources:
+- {id: rs-01, url: 'https://gtmjobs.xyz/jobs/gtm-engineer-redblack-software-reccvz3xywrquzbpw', what: 'Board listing: posted 2026-11-02, full time, Atlanta, pay and visa not stated, Apply button', state: read}
+- {id: rs-02, url: 'https://ats.rippling.com/redblack/jobs/d0397e1c-6390-4b98-b0c4-381ae445d8e5', what: 'Company posting', state: 'not reachable now (403 from WebFetch and curl); text from curated record'}
+- {id: rs-03, url: 'https://www.redblacksoftware.com', what: 'Company homepage: products, customer quotes, awards', state: 'read (summary)'}
+- {id: rs-04, url: 'https://www.redblacksoftware.com/careers', what: 'Careers page', state: 'HTTP 404; careers link goes to Rippling'}
+- {id: rs-05, url: 'https://www.01net.it/redblack-software-opens-new-u-s-headquarters-in-atlanta-to-accelerate-growth-and-innovation/', what: 'Business Wire release copy 2026-09-02: Atlanta headquarters', state: read}
+- {id: rs-06, url: 'https://www.thewealthmosaic.com/vendors/redblack/', what: 'Vendor profile: products, 825 billion dollar figure', state: 'read (summary)'}
+- {id: rs-07, url: 'https://www.investmentnews.com/advisor-tech/intelliflo-spins-off-redblack-but-does-anybody-still-pay-for-standalone-rebalancing-software/264791', what: 'Analysis of spin off and standalone rebalancer survival', state: 'read (summary)'}
+- {id: rs-08, url: 'https://www.cbinsights.com/company/redblack-software', what: 'CB Insights: founded 2006, Bedford NH, competitors Envestnet, Osyte, FundGuard', state: 'search excerpt only'}
+- {id: rs-09, url: 'https://www.businesswire.com/news/home/20260608081836/en/RedBlack-Named-a-2026-Finalist-in-WealthManagement.com-Industry-Awards-for-Rebalancing-Technology', what: 'Award finalist release', state: 'title only, 403'}
+- {id: rs-10, url: 'https://www.businesswire.com/news/home/20260423086264/en/Vicus-Capital-Migrates-to-RedBlack-Cloud-to-Support-Ongoing-Growth', what: 'Vicus Capital migration release', state: 'title and snippet only'}
+- {id: rs-11, url: 'https://riabiz.com/a/2010/9/7/redblacks-peter-giza-gives-riabiz-a-look-under-the-hood-of-its-rebalance-express-software', what: '2010 article naming Tamarac and iRebal as rivals', state: 'excerpt, dated'}
+- {id: rs-12, url: 'https://redblack.com', what: 'Wrong domain in posting record: lottery site', state: 'read, rejected as the company'}
+- {id: rs-13, url: 'https://ats.rippling.com/redblack/jobs/fb5ed3ac-abda-4aec-8397-212324eb5097', what: 'Customer Lifecycle Manager posting', state: 'listed in search, 403'}
+not_reached: 'Rippling board, BusinessWire pages, G2 or TrustRadius reviews, Glassdoor, LinkedIn, employee count, funding, executive pages, any content channel of the company (LinkedIn, X, blog)'

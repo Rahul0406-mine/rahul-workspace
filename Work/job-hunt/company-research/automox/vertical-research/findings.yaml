@@ -1,0 +1,20 @@
+checked: '2026-11-19'
+findings:
+- id: ax-f01
+  finding: "The company is an endpoint management software vendor (IT operations and security) with an artificial intelligence strategy centred on a hosted Model Context Protocol server and the Composition Point vision. The role is to build the same kind of agent tooling for its own revenue teams."
+  label: "observed (posting, home page), claimed (strategy)"
+- id: ax-f02
+  finding: "The role is open and unusually concrete: named systems (Salesforce, HubSpot, Gong, Outreach, Google Analytics 4), named cloud stack, named model providers. It reads as an applied artificial intelligence engineer inside Marketing, not marketing operations."
+  label: observed
+- id: ax-f03
+  finding: "The posting asks for no years of experience but asks for production engineering evidence (continuous integration, Amazon Web Services, evaluation sets, single sign-on). Proof of work would need to be running software, not documents."
+  label: observed (text), inferred (proof need)
+- id: ax-f04
+  finding: "A small board (two roles) and a chief executive who came from marketing suggest the Marketing team has real authority over this build; the role was probably created because one person is wanted for several teams' tool requests."
+  label: inferred
+- id: ax-f05
+  finding: "Eligibility for someone outside the United States is unknown and probably hard: no visa sponsorship, in-person background verification, United States state and county checks. India is not mentioned; nobody has been asked."
+  label: "observed (text), inferred (difficulty), unknown (India)"
+- id: ax-f06
+  finding: "Pay of 150 to 160 thousand base sits inside the accepted range and is high for the stack asked."
+  label: observed

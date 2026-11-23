@@ -1,0 +1,37 @@
+checked: '2026-11-14'
+findings:
+- id: pb-f01
+  finding: Productboard is a product management software company, confirmed from its own site, and its core category is under pressure from AI. The chief executive says AI is removing the process layer that tools like Productboard centralise, and the company restructured around Spark.
+  label: claimed (company), inferred reading
+  claims: pb-c04, pb-c05, pb-c08
+- id: pb-f02
+  finding: The company is in a rebuild after a one time cut of more than 30 percent (April 2026). The three go to market systems roles on the board (this one, the marketing systems lead, the AI customer success engineer) were all published September to November 2026, after the cut.
+  label: claimed and observed; the link is inferred
+  claims: pb-c08, pb-c13
+- id: pb-f03
+  finding: The role is open, hybrid in San Francisco on three fixed days, and the form asks about United States work authorization. It is not a remote role.
+  label: observed
+  claims: pb-c01, pb-c02, pb-c16
+- id: pb-f04
+  finding: "The posting is unusually proof of work friendly: it asks to be shown something vibe coded, says many years of experience are not needed, and then also writes 3+ years within a GTM team. The two statements conflict; the opening reads as the real filter."
+  label: observed, inferred reading
+  claims: pb-c15
+- id: pb-f05
+  finding: "The stack named is broad and enterprise heavy: Salesforce, Marketo, HubSpot, Gong, Clay, Qualified, Agentforce, Workato, n8n, Zapier plus Python, SQL, REST, AWS. This is closer to an operations engineer for a whole go to market organisation than a single outbound builder."
+  label: observed
+- id: pb-f06
+  finding: Pricing is sales led, per maker with monthly AI credits and top ups. Credits are a new metered axis that needs usage tracking in the go to market systems.
+  label: observed
+  claims: pb-c06
+- id: pb-f07
+  finding: "Rivals with distribution (Atlassian, Aha!, Linear) announced agent features in 2026 aimed at the same workflow. Productboard's independent evidence for Spark is thin: no customer counts, features in beta."
+  label: claimed, excerpts
+  claims: pb-c14
+- id: pb-f08
+  finding: "Money is old: the last priced round is 2022. No 2026 funding found. The label Series D is correct but four years old."
+  label: claimed
+  claims: pb-c07
+- id: pb-f09
+  finding: Employee and review signals in 2026 are negative (layoff aftermath, political culture) and thin. They matter for retention risk, not for whether the role is real.
+  label: claimed, weak
+  claims: pb-c12

@@ -1,0 +1,17 @@
+note: "Content reached: the Olive home page and the Terms page only. LinkedIn and X posts, founder content and any blog were not reached."
+channels:
+  website:
+    url: "https://olivegtm.ai"
+    observed: "Single page, nine sections, no blog, no case study pages, a booking link to a founder calendar, a terms page."
+  linkedin_company_page: "not reached"
+  founder_profile: "claimed from search excerpt: 2,607 followers, headline about product management, current role Co-Founder at SkipDial; not a GTM content profile"
+  x: "not found"
+messaging:
+  hook: "One GTM engineer with Claude and Clay outperforms an SDR team of ten (claimed)."
+  proof_style: "Counts of demos booked, no named buyers except one client."
+  repeated_with: "OutboundOps"
+gaps_for_a_candidate:
+  - "No public content to study or to reply to; a candidate contribution could be a public teardown of signal based outbound on public data."
+content_opportunities_for_rahul:
+  - "Hypothetical Clay build on public company lists, labelled hypothetical with assumptions."
+  - "Plain explanation of SPF, DKIM and DMARC for cold email, from public documentation."

@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+note: 'Free WebSearch and WebFetch only; no Tavily spent. read = page opened by the page reader (small model summary, not raw text); excerpt = search excerpt only; not reached = unreadable. NOT reached: Bloomberg article, Ashby board page (heading only), reviews of any kind (product is weeks old), Reddit, Hacker News, X and LinkedIn feeds, the full text of aggregator relays, customer deployments, pricing.'
+sources:
+- {id: hs-01, url: 'https://jobs.ashbyhq.com/hone/1a8edd4c-b9fa-4cfd-ba87-6bcf96d8a259', what: posting, state: 'read via retained extraction'}
+- {id: hs-02, url: 'https://hone.com/blog/introducing-engines/', what: launch post 2026-10-08, state: read}
+- {id: hs-03, url: 'https://www.indexventures.com/perspectives/ai-that-owns-business-outcomes-our-investment-in-hone/', what: investor thesis post with founder backgrounds, state: read}
+- {id: hs-04, url: 'https://hone.com/', what: homepage, state: read}
+- {id: hs-05, url: 'https://hone.com/careers/', what: careers page, 12 roles, values, no visa line, state: read}
+- {id: hs-06, url: 'https://www.bloomberg.com/news/articles/2026-10-08/former-openai-cognition-staffers-want-ai-to-help-run-a-business', what: Bloomberg report, state: 'not reached; only a search relay title'}
+- {id: hs-07, url: 'https://alpha-maven.com/news/hedge-fund/ai-agent-start-up-hone-raised-a-60-million-seed-round-led-by-benchmark-and-index-ventures-at-a-285-million-valuation', what: aggregator relay of Bloomberg, lead and valuation, state: excerpt}
+- {id: hs-08, url: 'https://dealroom.co/news/161745-hone-raises-60m-seed-to-build-ai-that-owns-business-outcomes/', what: funding news, state: excerpt}
+- {id: hs-09, url: 'https://dynamicbusiness.com/ai-tools/hone-engines-autonomous-outcome-driven-ai.html', what: product write-up, pricing not disclosed, state: excerpt}
+- {id: hs-10, url: 'https://tooldirectory.ai/blog/sierra-vs-decagon-vs-lindy-best-ai-customer-support-agents-2026', what: rival comparison, state: excerpt}
+- {id: hs-11, url: 'https://jobs.ashbyhq.com/hone', what: Ashby board, state: 'not reached (heading only)'}

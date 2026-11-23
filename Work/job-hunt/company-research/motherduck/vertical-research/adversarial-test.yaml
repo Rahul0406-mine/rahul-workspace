@@ -1,0 +1,27 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open now
+  attack: The board might be cached or the posting closed in the form
+  result: Board queried live 2026-11-14, isListed true, published 2026-10-28. The apply form was not opened.
+  status: holds, caveat
+- conclusion: The role is hybrid, not onsite
+  attack: The board label may be a default; the text says nothing; isRemote true on every posting might mean fully remote allowed
+  result: Workplace type Hybrid is on all six postings, including a Seattle product marketing role and engineers in three countries, so it may be a company wide default rather than a decision for this role. isRemote true is set on all six as well and contradicts a strict hybrid reading. Practice, office days and whether San Francisco residence is required are unknown. Conclusion softened to "board says hybrid; office days and remote flexibility unconfirmed".
+  status: holds with caveat, changed wording
+- conclusion: The company is healthy and growing
+  attack: Headcount estimates conflict (127 flat year on year versus 155 up 52 percent); no revenue disclosure; funding dates from 2023 and 2025
+  result: Hiring pace (six open roles, new products every week in October, first acquisition) supports activity, not revenue. Health beyond activity is unverified.
+  status: weakened, stated as unverified
+- conclusion: The Amazon acquisition of DuckLabs is a risk for MotherDuck
+  attack: It may be neutral or positive (more investment in DuckDB, projects stay open source, a development services agreement exists)
+  result: Sources are secondary and disagree on effect. Risk and upside are both plausible. Kept as an open question, not a ranked certainty.
+  status: holds as uncertainty only
+- conclusion: Pricing complexity is a real problem
+  attack: Only one blog says the plan price rose; the pricing summary came through a summarizer, not raw text
+  result: Current figures are observed through a fetch summary; history unverified. Ranked lower and labelled inferred.
+  status: holds, low confidence
+- conclusion: The job is a fit for a GTM engineering search
+  attack: Title is Growth Marketer; main work is lifecycle and operations, not engineering
+  result: The text says build growth agents "is the heart of the role" and names Claude Code, Clay and SQL, so it passes by responsibilities and tools. But it asks for lifecycle results with numbers, HubSpot workflow depth and event operations, which are field experience gaps for Rahul.
+  status: holds, with experience gap noted

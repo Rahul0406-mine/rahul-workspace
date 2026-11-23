@@ -1,0 +1,42 @@
+company: Mudita Studios
+written: 2026-11-12
+status: "Bounded local corrections after recorded second review; no new external retrieval or overall study pass; validation pending."
+purpose: Studios and company builders around Mudita; leaders kept as reference. Small AI native or hybrid studios are tagged similar stage only when founding year or staff evidence exists, and then as unconfirmed; the rest are tagged unknown stage.
+stage_profile_of_mudita:
+  note: Third party and company claims; no audited figures.
+  founded: studio launched 2023 per a fund release; fund founded 2020 or 2022 depending on source (sources disagree; no cited source, from the earlier study)
+  headquarters: Detroit area, Michigan (Bingham Farms per CB Insights)
+  funding: studio funding not public; sister fund Fund II first close 85 million of 125 million dollars target (company release, 2025-06-25 per earlier study; no claim id, secondhand from the earlier study, not reopened)
+  team: one named studio employee on its team page; 11 on LinkedIn per predecessor
+  portfolio: four listed (CentSight, Predict.law, Sign AI, Zoe Diagnostics)
+  model: hybrid, studio attached to a venture fund, AI first business to business focus
+  sources: [https://buildmudita.com/studio/team, https://buildmudita.com/studio, https://www.cbinsights.com/investor/mudita-venture-partners]
+  source_limit: "Team page is S25; studio and investor directory URLs come from earlier study records and have no logged retrieval in this vertical pass."
+tags:
+  leader: Large or long running studio, reference point.
+  similar_stage_unconfirmed: Small AI native or hybrid studio, founded after 2018, under about 30 staff, on secondhand or directory evidence only (founded and staff fields give the source).
+  older_fund_ai_studio: AI studio run by a fund that predates 2018; studio launch date and staff not sourced.
+  unknown_stage: No founding year or staff evidence; stage not known.
+  hybrid: Studio attached to a fund.
+competitors:
+- {name: AI Fund, tags: [leader, hybrid], stage_signal: "Founded by Andrew Ng; own page says backed by over 370 million dollars; idea to funded in 3 months", verified_from: "https://aifund.ai/", verified_at: 2026-11-12, verified: yes}
+- {name: Pioneer Square Labs, tags: [leader, hybrid], stage_signal: "Seattle studio plus Pioneer Square Labs Ventures; own page says it co-founded roughly 15 percent of Washington early stage funded tech companies in a year; 100 million dollar seed fund", verified_from: "https://www.psl.com/feed-posts/launching-psl-ventures-ii-a-100-million-seed-fund-for-the-pacific-northwest", verified_at: 2026-11-12, verified: yes}
+- {name: High Alpha, tags: [leader, hybrid], stage_signal: "Founded 2015 in Indianapolis; 40 plus studio company starts, 100 plus founders backed", verified_from: "https://www.highalpha.com/about", verified_at: 2026-11-12, verified: yes}
+- {name: Atomic, tags: [leader], stage_signal: "Started about ten years before 2023; 260 million dollar Atomic III fund; over thirty operators", verified_from: "https://www.atomic.vc/blog-posts/atomic-iii-our-new-260m-fund-and-an-open-call-to-future-founders", verified_at: 2026-11-12, verified: yes, note: "blog post, fund figure dated at that release"}
+- {name: Idealab, tags: [leader], stage_signal: "Founded 1996; own page says 145 plus companies and over 45 initial public offerings and acquisitions", verified_from: "https://www.idealab.com", verified_at: 2026-11-12, verified: yes}
+- {name: Founders Factory, tags: [leader, hybrid], stage_signal: "London headquarters with offices on several continents; studio, accelerator and funds", verified_from: "https://foundersfactory.com/about-us", verified_at: 2026-11-12, verified: yes, note: "counts on page not readable in extract"}
+- {name: Betaworks, tags: [leader], stage_signal: "Investing and building since 2008", verified_from: "https://betaworks.com/", verified_at: 2026-11-12, verified: yes}
+- {name: Flagship Pioneering, tags: [leader], stage_signal: "57 percent of disclosed studio raises since 2020 per Mudita report 04", verified: unverified, unverified_reason: "own about page failed to load", attempted_url: "https://www.flagshippioneering.com/about", verified_at: 2026-11-12}
+- {name: Forum Ventures AI Venture Studio, tags: [older_fund_ai_studio, hybrid], founded: "firm older than 2018 per the reviewer, unconfirmed here; studio launch date not on the page", staff: "not on the page (page shows 250 thousand dollars and a co-build team)", stage_signal: "AI first business to business studio; 250 thousand dollars and co-build team on day one", verified_from: "https://www.forumvc.com/ai-studio", verified_at: 2026-11-12, verified: yes}
+- {name: Meta3Ventures, tags: [similar_stage_unconfirmed], founded: "2024 per a directory record versus 2026 in Mudita report 10; unresolved conflict", staff: "unknown; 46 LinkedIn followers only", stage_signal: "AI native studio, Tel Aviv; directory says founded 2024 and 46 LinkedIn followers; Mudita report 10 says founded 2026; Mudita report says outcome figures are the founder's prior career", verified: unverified, unverified_reason: "own site not opened; directory record only", attempted_url: "https://www.meta3ventures.com", verified_at: 2026-11-12}
+- {name: Builders Venture Studio, tags: [similar_stage_unconfirmed, hybrid], founded: "2021 per Mudita report 10 (unverified)", staff: "five partners per Tracxn (unverified)", inconsistency: "Brazil per Tracxn but a euro ticket size; not reconciled until its own page is read", stage_signal: "Founded 2021 per Mudita report; five partners in Brazil per Tracxn; up to 500 thousand euros per venture", verified: unverified, unverified_reason: "own page not opened", verified_at: 2026-11-12}
+- {name: Shape Labs, tags: [similar_stage_unconfirmed], founded: "2026 per Mudita report 10 table (unverified)", staff: "two people ship a first version per its own claim, unverified", stage_signal: "Boutique AI studio, article May 2026; claims two people ship a first version in 6 to 8 weeks", verified: unverified, unverified_reason: "own page not opened; claim from Mudita report 10", verified_at: 2026-11-12}
+- {name: embryonic studio, tags: [unknown_stage], founded: unknown, staff: unknown, stage_signal: "Cybersecurity for the agentic web studio; a sister company writes the first check as a simple agreement for future equity across three gates; found through a Reddit self promotion", verified: unverified, unverified_reason: "no own page opened", verified_at: 2026-11-12}
+- {name: Zero equity AI studio (r/ausbusiness poster), tags: [unknown_stage], founded: unknown, staff: unknown, stage_signal: "Fee for service model, no equity; name not captured", verified: unverified, unverified_reason: "Reddit snippet only, name unknown", verified_at: 2026-11-12}
+- {name: eFounders, tags: [leader], stage_signal: "Teams of about 15 launch each company; 20 plus companies built per its blog", verified: unverified, unverified_reason: "own site not reachable; blog snippet only", attempted_url: "https://www.efounders.co", verified_at: 2026-11-12}
+- {name: Antler, tags: [leader], stage_signal: "Accelerator style competitor named on r/StartUpIndia", verified: unverified, unverified_reason: "no own page opened", verified_at: 2026-11-12}
+- {name: Hexa, tags: [leader], stage_signal: "Studio named by earlier research", verified: unverified, unverified_reason: "hexa.co is a domain for sale page", verified_at: 2026-11-12}
+- {name: Start.vc, tags: [unknown_stage], founded: unknown, staff: unknown, stage_signal: "Named by predecessor from a partly read release", verified: unverified, unverified_reason: "not reopened", verified_at: 2026-11-12}
+- {name: Waveup, tags: [unknown_stage], founded: unknown, staff: unknown, stage_signal: "Named in a listicle partly read by predecessor", verified: unverified, unverified_reason: "not reopened", verified_at: 2026-11-12}
+- {name: AINAD, tags: [unknown_stage], founded: unknown, staff: unknown, stage_signal: "Named in a post partly read by predecessor", verified: unverified, unverified_reason: "not reopened", verified_at: 2026-11-12}
+verification_summary: {entries: 20, verified_with_own_page: 8, unverified: 12, stage_tags: {leader: 11, similar_stage_unconfirmed: 3, older_fund_ai_studio: 1, unknown_stage: 5}}

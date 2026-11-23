@@ -1,0 +1,39 @@
+checked: '2026-11-19'
+name: Mormedi
+website: https://www.mormedi.com
+identity_check:
+  result: One company confirmed. Madrid based strategic design and innovation consultancy, not a software or go to market vendor.
+  basis: Own site (home, about page, thinking articles), the posting text (same mission and values wording as the site), Wikipedia and search results all describe the same Madrid firm. No other company named Mormedi was found; the Wikipedia article does not mention one. Search for a second company was not exhaustive.
+  label: observed
+vertical: "Strategic design and innovation consultancy (service design, product and space design, business model innovation, strategy). Sector pages: connected products, mobility, smart spaces, sustainability, connected services, finance."
+what_it_is: 'Site says: "A global business innovation and strategic design consultancy" that helps organisations unlock sustainable growth and navigate change through a customer centred lens (observed, claimed).'
+founded: 'Conflict. About page: 1997 (observed, via page read). Wikipedia: 1998. Site banner: 27 years of innovation. Not resolved; both are close.'
+founder: Jaime Moreno, chief executive and founder (observed, about page); National Design Award 2015 (claimed on site)
+headquarters: Madrid, Plaza de la Republica Argentina 3, 28002 (observed, home page)
+other_offices: 'Home page lists Madrid, New York (110 E 25th St) and Tokyo. About page also lists Sydney and London as branches and Amsterdam, Mexico City, Rio de Janeiro as partners. Sources differ; label claimed.'
+size: 'Not stated on the company site. Wikipedia article (undated, older) says 25 employees plus an expert network. Current size unknown. Key figures claimed on home page: 200 projects, 20+ countries, 28 international awards.'
+funding: Not applicable found. Privately held design consultancy. Crunchbase page returned HTTP 403 and was not read. No funding information found.
+revenue: unknown
+named_clients: 'About page bios name Airbus, Air Europa, Alstom, BMW, BBVA, Banco Santander, CAF, Iberia, LG, Nissan, Philips, RATP, Renfe, Siemens, Telefonica, Toyota, Virgin Atlantic, Samsung, Vodafone and others. Some names come from individuals earlier work, not necessarily Mormedi projects (the page itself implies this). Home page names no clients. Label claimed.'
+awards: iF Product Design (winner several years to 2025), Red Dot (2013, 2015, 2025), DMI Design Value Award (2021, 2025), German Design Award (2020, 2022), Good Design, New York Product Design Awards (2023 Product of the Year). Claimed on own site.
+public_support: Took part in the ICEX Next export initiation programme, supported by ICEX and co financed by EU FEDER funds (claimed on home page).
+leadership_named_on_about_page:
+  - Jaime Moreno, chief executive and founder
+  - Maruan El Mahgiub, vice president of business innovation
+  - Juliane Trummer, vice president strategy
+  - Blake McEldowney, vice president Asia Pacific
+  - Luis Mendoza, director of bidding and planning
+  - Silvia Cebrian-Sagarriga, director of corporate development
+  - Tomas Moreno Cebrian-Sagarriga, director of new business, growth and institutional relations (the posting reporting line is "Director of Clients, New Business and Institutional Relations", so this is probably the same office, inferred, title wording differs)
+  - Fred Misik, head of design
+  - Denis Agnelli, head of brand and communications
+recent_signals:
+  - '2026-09-24: Angel Barbero joined as Senior Advisor for Digital and AI Transformation (observed, own article).'
+  - '2026-09-15: article on ElevenLabs Madrid pop up and conversational retail, author Denis Agnelli (observed).'
+  - Other 2026 articles on XFutures Summit Madrid, InnoTrans rail design, Fast Company Innovation Festival (titles observed, not read).
+  - Search results show several other Mormedi internships on the same careers page (growth and new business, marketing and communications, business innovation and service design); not opened.
+not_reached:
+  - Crunchbase (403)
+  - LinkedIn company page and employee profiles
+  - Spanish company registry accounts (revenue, headcount)
+  - Glassdoor or employee reviews

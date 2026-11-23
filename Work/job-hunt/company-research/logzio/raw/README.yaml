@@ -1,0 +1,11 @@
+files:
+  lever-board.json: Lever application programming interface response for board logz, fetched 2026-11-14,
+    three postings
+  lever-posting.json: Lever record of this posting, fetched 2026-11-14
+not_saved:
+- Pages read through the fetch tool (posting page, apply page, logz.io home, pricing, about-us, newsroom,
+  blog index, trillion dollar release, Logz.io versus Datadog post, Better Stack and Dash0 alternatives
+  pages) were summarised by the tool and not saved as raw files.
+- Web search results were excerpts only.
+caveat: Fetch summaries come from a small model; numbers are quoted as returned and were not re-read against
+  raw html.

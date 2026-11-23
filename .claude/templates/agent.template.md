@@ -31,7 +31,7 @@ The agent sees only what the caller passes and what it reads itself. It never se
 
 ## Does not read
 
-- `archive/`, `repos/` content, `E:\Obsidian\`
+- `.machine/archive/`, `repos/` content, `E:\Obsidian\`
 - <other paths out of scope for this agent>
 
 ## Method

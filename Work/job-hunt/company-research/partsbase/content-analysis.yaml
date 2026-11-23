@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+limit: Only the home page and one weekly report were read. The blog index returned HTTP 403. LinkedIn, X, YouTube, newsletters and PBExpo pages were not reached.
+channels_observed:
+- channel: Company blog, weekly United States government aerospace procurement intelligence report
+  source: pb-s07
+  window: weekly posts from 2026-03-02 to at least 2026-07-27 (search excerpts), home page links two posts dated 2026-11-09
+  format: executive summary, key metrics, agency concentration, part demand signals, federal supply group trends, high value solicitations, market takeaway, data notes
+  author: none named, published by the company
+  call_to_action: book a demo; long form (email, name, phone, company, a defense supplier code, industry class)
+  gating: report is readable without login; no newsletter
+  evidence: observed
+- channel: Parts and maintenance repair and overhaul intelligence report
+  source: pb-s01 link
+  evidence: observed (title only), content not read
+- channel: Trade show, PBExpo 2027
+  source: pb-s01
+  evidence: observed (promoted), content not read
+patterns:
+- The content is data led and built from the company's own government data, which is a proprietary asset. Inferred: it reads machine assisted (fixed section template, no author, weekly), consistent with the posting's stance on AI.
+- The call to action is a demo, so the content serves sellers of the government data product, not subscriber acquisition on the marketplace.
+- Counts of solicitations and dollar value are given weekly, which gives sellers a signal but does not say which seller should act on which part.
+gaps_for_a_gtm_engineer:
+- No evidence read of how readers are tracked from report to lead, or of a follow up sequence. Hypothetical build: a matcher that links report part demand signals to supplier accounts likely to hold that stock.
+- No named author or customer voice in the pages read, so trust relies on the logos and one testimonial.

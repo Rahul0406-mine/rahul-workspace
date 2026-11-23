@@ -1,0 +1,18 @@
+checked: '2026-11-19'
+note: 'Gaps are from public pages and excerpts. Each is a hypothesis to test, not a proven company failure.'
+gaps:
+- id: ck-g01
+  gap: 'Government buyers (state agencies) differ from the self-serve and enterprise workforce buyers the public site is written for; the homepage navigation lists no Government use case yet (six use cases, Government absent) two months after the Truv announcement.'
+  label: observed on homepage 2026-11-19, inferred
+- id: ck-g02
+  gap: 'Report accuracy complaints and class actions create a standing trust problem for a company whose product is trust; plaintiff firms own much of the search results for checkr lawsuit and checkr dispute.'
+  label: claimed, excerpts
+- id: ck-g03
+  gap: 'Pricing is public for workforce only; mortgage, tenant, trust and insurance say talk to sales or per bind pricing. Rivals and review sites fill the comparison space with their own framing.'
+  label: observed
+- id: ck-g04
+  gap: 'The blog showed one dated post (2026-06-23) on the page read, which suggests a thin content cadence for a company at this scale, though the page may show only a subset.'
+  label: observed, weak
+- id: ck-g05
+  gap: 'Two stacks may now exist after the Truv deal (Checkr and Truv customer records, leads and attribution). Merging marketing data, scoring and routing across them is likely unfinished.'
+  label: inferred

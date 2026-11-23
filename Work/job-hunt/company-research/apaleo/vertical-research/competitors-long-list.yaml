@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+note: All entries come from search excerpts, aggregator pages or rival written pages (interested). No rival site was read in full. Figures conflict across sources and are not verified.
+competitors:
+- name: Mews
+  offer: Cloud property management system, API-first, pre-integrated ecosystem, payments; about 350 integrations on Hotel Tech Report
+  position: closest rival; 300 million dollar Series D January 2026 at 2.5 billion valuation, 110 million in March 2024 (excerpts); about 971 verified reviews, 4.6 of 5
+  source: s-13, s-11
+- name: Cloudbeds
+  offer: All-in-one property management system, channel manager and booking engine, fast onboarding
+  position: breadth and ease of use; 150 million dollars raised 2021; no recent figure found
+  source: s-14, s-13
+- name: Oracle Opera Cloud
+  offer: Enterprise hotel property management system
+  position: incumbent for large chains; not researched beyond name
+  source: s-14 (named in comparison lists), unverified
+- name: Protel, Infor HMS, Sabre SynXis
+  offer: Established hotel systems
+  position: named in comparison lists only; not read
+  source: s-14, unverified
+- name: Maestro PMS, StayNTouch, RMS Cloud, RoomRaccoon, Little Hotelier
+  offer: Property management systems for various hotel sizes
+  position: listed as alternatives on CB Insights; not read
+  source: s-08
+- name: Guesty, Hostaway, Lodgify
+  offer: Short-term rental property management
+  position: relevant to Apaleo's stated expansion into short-term rentals; not researched
+  source: inferred from s-06 expansion segments, unverified
+- name: Rentlio, Check Inn, SQUEEZE, Zonal
+  offer: Regional or niche hospitality software
+  position: listed by CB Insights as competitors; not read
+  source: s-08
+- name: RoomMaster (rival blog)
+  offer: Publishes "Apaleo alternatives", "Mews vs Apaleo" and "Cloudbeds vs Apaleo" pages
+  position: shows rivals buy search results against Apaleo; interested source
+  source: s-14
+- name: Building in house or a custom stack
+  offer: Hotel groups stitching their own tools to an open platform
+  position: the buyer Apaleo targets; also the main alternative to a pre-integrated system
+  source: inferred

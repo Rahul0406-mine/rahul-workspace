@@ -1,0 +1,123 @@
+claims:
+- id: claim-1
+  statement: Buys or distributes excess retail stock, using software, pricing and buyer matching.
+  entity: Dirac Trading Group
+  source: https://www.linkedin.com/jobs/view/4487048669
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-2
+  statement: dirac.software says launching soon; its About page describes a London services firm. A related Dirac
+    Group trading site describes per-line pricing, outright purchase or consignment, traceability and channel restrictions.
+    Name and personnel overlap support a likely link, but legal entity and domain ownership are not established.
+    Published market-size figures differ, so no market total is adopted.
+  entity: Dirac Trading Group
+  source: https://dirac.software/
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-3
+  statement: The employer-attributed LinkedIn GTM Engineer role is London, full-time, and explicitly says visa sponsorship
+    is an option. It requests lot-to-buyer matching, rapid sales routing, inbound handling and purchase automation.
+    A paid one-to-two-day onsite stage is listed. Pay, remote policy and the exact sponsorship criteria remain unknown.
+  entity: Dirac Trading Group
+  source: https://www.linkedin.com/jobs/view/4487048669
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: claim-4
+  statement: 'Retained record undercalls sponsorship: the role expressly says it is an option. Do not confuse Dirac
+    with financial securities trading. Domain linkage remains provisional.'
+  entity: Dirac Trading Group
+  source: https://www.linkedin.com/jobs/view/4487048669
+  locator: See source map and retained full text; compound statements require individual follow-up before full certification.
+  checked: '2026-11-15T15:50:04'
+  source_date: not established
+  evidence_type: first-pass synthesis with limitations
+  retrieval_state: see source map
+  limitation: Not a complete claim-level dossier; independent review and full study gates remain pending.
+- id: rival-1
+  statement: 'B-Stock: Auctions for returned, excess and trade-in stock'
+  source: https://bstock.com/
+  evidence_type: claimed
+  retrieval_state: opened and read via web tool
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/dirac-trading-group/company-research/dirac-trading-group/raw/web-read-605050597.json
+- id: rival-2
+  statement: 'Stocklear: Marketplace and auctions for excess inventory'
+  source: https://stocklear.co.uk/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+- id: rival-3
+  statement: 'John Pye: Retail, insolvency and other auctions'
+  source: https://www.johnpye.co.uk/
+  evidence_type: claimed
+  retrieval_state: opened and read via web tool
+  checked: '2026-11-15T15:50:04'
+  limitation: Product or buyer-budget overlap; stage similarity unverified
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/dirac-trading-group/company-research/dirac-trading-group/raw/web-read-1786045262.json
+- id: rival-4
+  statement: 'Merkandi: Wholesale stock offers and paid access to seller contacts'
+  source: https://merkandi.com/
+  evidence_type: claimed
+  retrieval_state: opened and read via web tool
+  checked: '2026-11-15T15:50:04'
+  limitation: Buyer discovery overlap; directory model differs from buying inventory
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/dirac-trading-group/company-research/dirac-trading-group/raw/web-read-1819393693.json
+- id: rival-5
+  statement: 'Surplex: Industrial equipment auctions'
+  source: https://www.surplex.com/
+  evidence_type: claimed
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Adjacent liquidation model; industrial assets differ from consumer retail stock
+- id: rival-6
+  statement: 'Ghost: Surplus marketplace candidate'
+  source: https://www.ghost.com/
+  evidence_type: unknown
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Timeout and inaccessible About route; offer not freshly verified
+- id: rival-7
+  statement: 'Liquidation.com: Liquidation marketplace candidate'
+  source: https://www.liquidation.com/
+  evidence_type: unknown
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Owning-page access forbidden; details unverified
+- id: rival-8
+  statement: 'Brand outlet: Supplier clears stock through owned channel'
+  source: null
+  evidence_type: inferred
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Substitute with different brand-control constraints
+- id: rival-9
+  statement: 'Existing wholesaler: Relationship-based stock purchase and resale'
+  source: null
+  evidence_type: inferred
+  retrieval_state: see source map
+  checked: '2026-11-15T15:50:04'
+  limitation: Direct business-model alternative; named local peers not confirmed
+- id: customer-evidence
+  statement: The likely related trading site explains supplier and buyer channels but no independent customer narrative
+    was read. Searches for Dirac trading customer reviews mainly returned corporate or hiring material and unrelated
+    financial firms. Do not treat unrelated broker reviews as evidence. Legal linkage between the two domains remains
+    unresolved.
+  source: https://diractradinggroup.com/
+  evidence_type: customer-source result or explicit limitation
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: see source map
+  limitation: No general outcome prevalence established.

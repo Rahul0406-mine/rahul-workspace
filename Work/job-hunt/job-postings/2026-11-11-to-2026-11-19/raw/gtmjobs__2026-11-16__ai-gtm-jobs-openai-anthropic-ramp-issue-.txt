@@ -1,0 +1,179 @@
+TITLE: AI GTM Jobs at OpenAI, Anthropic, Ramp and ElevenLabs — Issue #21
+DATE: 2026-11-16
+URL: https://gtmjobs.substack.com/p/ai-gtm-jobs-openai-anthropic-ramp-issue-21
+AUDIENCE: everyone
+
+This Issue’s Sponsor is PMM Positioning in Claude
+Stop rebuilding your positioning from a blank page. PMM Positioning gives your AI agent April Dunford’s framework as five commands — build a positioning statement, audit existing messaging, generate a 6-slide deck, write sales persona cards, or draft homepage copy.  [https://claude.ai/customize/plugins/id/ad9b1e28-23a8-41e8-b2ad-1b590e3d0c05%40anthropic-plugin-directory] Install the plugin → 
+Cloudflare cut about 20% of its staff in May. GitLab cut 14% in June. Both are hiring senior people this week, GitLab for a Staff Forward Deployed Engineer in EMEA. Taligence counts 36,832 open in-house marketing roles in the US, up 9% on last year. Director-and-above postings are up 15.5% and VP-tier up 28.4%, while entry-level postings are still down 2.5%. GTM engineering follows the same curve: Onfire tracked 209 postings, up 205% in a year, 95% of them mentioning AI or agents. The titles are changing too. Hex wants a product manager for agent governance, Gradial an agentic transformation manager, and Cresta its first marketing engineer. Coding skills add roughly $40K to $45K to a US median of $160K. If you sit in PMM or RevOps, ship one agent or automation with a number attached before year-end. If you are junior, search mid-level postings and bring a build.
+🌟 Featured role
+ [https://jobs.ashbyhq.com/hex/0b305b41-f094-4a97-9bbd-7e793227de89] Product Manager, Agent Governance @ Hex → 
+🏷️ B2B SaaS | 📍 New York | Level: Senior | 💰 $189K–$300K
+Owns product strategy for governing AI agents running on Hex’s data platform.
+
+4 days • Last raised 20 days ago ($100M Series D) • Backed by a16z, Sequoia • Valuation $1.2B • 6 yrs old • ~282 employees (est.)
+🎯  [https://github.com/stefanoskarakasis/Product-Marketing-Skills/blob/main/pmm-toolkit/skills/pmm-resume/SKILL.md] Apply using our Resume Review Skill →  If it helps you, ⭐ the repo.
+Also hiring this week
+🌱 Early-stage startup
+ [https://job-boards.greenhouse.io/gradial/jobs/4485256009] Agentic Transformation Manager @ Gradial → 
+🏷️ AI | 📍 Seattle | Level: Senior 
+Moves enterprise marketing teams’ campaign work onto Gradial’s AI agents.
+
+10 days • Total funding $118M • Last raised ($65M Series C) • Backed by Insight Partners, Madrona • Valuation $675M
+ [https://jobs.ashbyhq.com/Braintrust/65e834aa-ef60-45de-aed6-bc0fe9066f09] GTM Engineer @ Braintrust → 
+🏷️ AI | 📍 San Francisco | Level: Entry & mid-level
+Builds the GTM systems and automations behind Braintrust’s agent observability platform.
+
+10 days • Total funding $121M • Last raised 9mo ago ($80M Series B) • Backed by ICONIQ, a16z, Greylock • Valuation $800M • 3 yrs old • ~101-200 employees (est.)
+ [https://jobs.ashbyhq.com/nooks/68ca0573-8dab-4751-a187-9f9d07aa2095] Senior Product Marketing Manager, Agents & Dialer @ Nooks → 
+🏷️ AI | 📍 San Francisco | Level: Senior PMM
+Owns product marketing for Nooks’ AI agents and dialer.
+
+13 days • Total funding $70M • Last raised 12 days ago ($500M non-dilutive growth capital, General Catalyst) • Backed by Kleiner Perkins • 6 yrs old • ~390 employees (est.)
+ [https://jobs.ashbyhq.com/sanity/15a2442a-76c5-44cf-b4c8-ba8ec102859a] Director, Revenue Operations @ Sanity → 
+🏷️ B2B SaaS | 📍 Remote (US) | Level: Director
+Leads revenue operations for Sanity’s AI content operating system.
+
+4 days • Total funding $136M • Last raised 18mo ago ($85M Series C) • Backed by Bullhound, Heavybit, ICONIQ • 8 yrs old • ~294 employees (est.)
+ [https://jobs.ashbyhq.com/dust/82e73c53-f4e8-4d5f-a383-d64b1a639b88] Product Marketer @ Dust 🇫🇷 → 
+🏷️ AI | 📍 Paris | Level: PMM | 💰 €65K–€110K
+Owns product marketing for the platform where enterprise teams build and run AI agents.
+
+11 days • Total funding $60M+ • Last raised 6mo ago ($40M Series B) • Backed by Sequoia, Abstract • 3 yrs old • ~144 employees (est.)
+ [https://jobs.ashbyhq.com/lemlist/4780f8ba-41be-42c7-9981-35938d12cc76] GTM Engineer, Growth & PLG @ lemlist 🇫🇷 → 
+🏷️ B2B SaaS | 📍 European Union (Remote) | Level: Entry & mid-level 
+Builds growth and product-led automation for lemlist’s go-to-market team.
+
+7 days • Bootstrapped • Valuation $150M (2021 secondary) • 8 yrs old • ~160 employees (est.)
+🪴 Unicorn
+
+ [https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5] Growth Manager, GEO / AEO @ Supabase → 
+🏷️ Cloud + Tech Infrastructure | 📍 Remote (Americas) | Level: Senior | 💰 ⚠️ Not listed
+Owns Supabase’s visibility in AI answers, so developers asking ChatGPT or Claude get pointed to it.
+
+11 days • Last raised 5mo ago ($500M Series F) • Backed by GIC • Valuation $10.5B • 6 yrs old • ~425 employees (est.)
+ [https://jobs.ashbyhq.com/decagon/8b96f2d9-8478-4954-8bff-05331755a9ba] Agent Strategy Manager (Spanish Speaking) @ Decagon → 
+🏷️ AI | 📍 New York | Level: Senior | 💰 $160K–$220K OTE
+Designs and manages AI agent deployments for Spanish-speaking customers on Decagon’s conversational AI platform.
+
+4 days • Total funding $481M • Last raised 10mo ago ($250M Series D) • Backed by Coatue, Index Ventures • Valuation $4.5B • 3 yrs old • ~434 employees
+ [https://jobs.ashbyhq.com/ramp/cdc3cb5a-8c6d-4820-86cf-5f9daa2b41fc] Senior Product Marketing Manager, General @ Ramp → 
+🏷️ FinTech | 📍 New York | Level: Senior PMM | 💰 $195K–$250K base
+Leads general product marketing for Ramp’s spend and finance automation platform.
+
+4 days • Last raised 5mo ago ($750M Series F) • Backed by ICONIQ, GIC • Valuation $44B • 7 yrs old • ~2,565 employees (est.)
+ [https://jobs.ashbyhq.com/Rogo/0080ced3-1d06-46fe-bacf-c7de66f1ba89] Forward Deployed Investor, EMEA @ Rogo 🇬🇧 → 
+🏷️ AI | 📍 London | Level: Entry & mid-level | 💰 ⚠️ Not listed
+Works with banks and investment firms across EMEA to put Rogo’s finance AI to work inside their workflows.
+
+14 days • Total funding $303M • Last raised 7mo ago ($160M Series D) • Backed by Kleiner Perkins • Valuation $2B • 5 yrs old • ~193 employees (est.)
+ [https://jobs.ashbyhq.com/ElevenLabs/33bb01d0-993c-47fa-ae91-81c0c84f367e] Product Marketing, Agents, Government @ ElevenLabs 🇬🇧 → 
+🏷️ Generative AI | 📍 United Kingdom | Level: PMM
+Owns product marketing for ElevenLabs’ voice agents sold to government customers.
+
+14 days • Total funding $781M • Last raised 6mo ago ($500M Series D) • Backed by a16z, Sequoia, ICONIQ • Valuation $22B (Sep secondary) • 4 yrs old • 1,000+ employees (est.)
+ [https://jobs.ashbyhq.com/lovable/f8590c0f-5374-4753-839b-e5c7315a71c2] Forward Deployed Engineering Lead @ Lovable 🇸🇪 → 
+🏷️ Generative AI | 📍 Stockholm | Level: Senior++
+Builds and leads Lovable’s forward-deployed engineering team while still shipping production code.
+
+10 days • Total funding $930M+ • Last raised 3mo ago ($400M Series C) • Backed by Menlo Ventures, EQT • Valuation $13.3B • 3 yrs old • ~300 employees (est.)
+GTM Jobs is an authentic, hand-crafted, human-written weekly newsletter that is free, but not cheap.  [https://gtmjobs.substack.com/subscribe] Please consider supporting our work with a paid option . Paid subs enable us to keep making it free for others.
+ [https://gtmjobs.substack.com/subscribe] Pledge your support 
+🌳 Public tech
+
+ [https://boards.greenhouse.io/cloudflare/jobs/8328820?gh_jid=8328820] Principal, GTM Business Operations Manager @ Cloudflare → 
+🏷️ Cloud + Tech Infrastructure | 📍 Distributed (Hybrid) | Level: Senior++ 
+Runs GTM business operations at principal level for Cloudflare.
+
+14 days • Market cap $114B • 17 yrs old • 5K employees (pre-layoff) • IPO 2019
+ [https://www.zoominfo.com/careers/jr108255/senior-gtm-engineer-professional-services?gh_jid=8903581002] Senior GTM Engineer, Professional Services @ ZoomInfo → 
+🏷️ B2B SaaS | 📍 Waltham, MA | Level: Senior | 💰 $108.5K–$170.5K
+Delivers GTM engineering work for ZoomInfo customers inside its ZI Labs professional services team.
+
+14 days • Market cap $1B • 19 yrs old • 3K employees • IPO 2020
+ [https://boards.greenhouse.io/chime/jobs/8929507002?gh_jid=8929507002] Senior Growth Product Marketing Manager, Chime Enterprise @ Chime → 
+🏷️ FinTech | 📍 New York | Level: Senior PMM
+Owns growth across Chime Enterprise’s B2B2C funnel, turning employees at partner employers into funded members.
+
+13 days • Market cap $11B (as of Oct) • 14 yrs old • 2K employees • IPO 2025
+ [https://job-boards.greenhouse.io/yext/jobs/8334849] AI Transformation Engineer @ Yext → 
+🏷️ B2B SaaS | 📍 New York | Level: Senior
+Builds AI transformation projects at Yext, the enterprise agentic marketing platform.
+
+14 days • Market cap $1B • 20 yrs old • 1K employees • IPO 2017
+ [https://www.mongodb.com/careers/job/?gh_jid=8355989] Senior Product Manager, Marketing AI @ MongoDB → 
+🏷️ Cloud + Tech Infrastructure | 📍 Dublin | Level: Senior
+Owns MongoDB’s marketing agent layer as a product, with the marketing org as its users.
+
+11 days • Market cap $27B • 19 yrs old • 6K employees • IPO 2017
+ [https://job-boards.greenhouse.io/gitlab/jobs/8936153002] Staff Forward Deployed Engineer, EMEA @ GitLab → 
+🏷️ Cloud + Tech Infrastructure | 📍 Remote (EMEA) | Level: Senior++ 
+Works with strategic customers on AI adoption and ships fixes back into GitLab’s product.
+
+4 days • Market cap ~$9B • 12 yrs old • ~2.2K employees (est.) • IPO 2021
+🌲 FAANG+
+
+ [https://jobs.ashbyhq.com/openai/41408133-b45f-4c7b-a0df-c050f16d92de] GTM Strategy & Planning @ OpenAI → 
+🏷️ Generative AI | 📍 New York | Level: Senior | 💰 $239K–$265K
+Sits inside Revenue Operations and shapes how OpenAI invests in and organizes its go-to-market.
+
+10 days • Total funding $199B • Last raised Nov 2026 ($11B initial tranche) • Backed by Thrive Capital, SoftBank • Valuation $1.3T • 11 yrs old • ~8K employees (est.)
+ [https://www.amazon.jobs/en/jobs/10601128/director-marketing-ai-strategy-operations] Director, Marketing AI Strategy & Operations @ Amazon (Audible) → 
+🏷️ Digital Media | 📍 Newark, NJ | Level: Director
+Directs marketing AI strategy and operations at Audible, Amazon’s audiobook business.
+
+5 days • Amazon (parent): market cap $2.9T • 32 yrs old • 1.6M employees • IPO 1997
+ [https://job-boards.greenhouse.io/anthropic/jobs/5471721008] Manager, Forward Deployed Engineering @ Anthropic → 
+🏷️ Generative AI | 📍 Paris | Level: Senior++ 
+Leads forward-deployed engineers in Anthropic’s Applied AI team, working with customers in France.
+
+12 days • Total funding $125B • Last raised 5mo ago ($65B Series H) • Backed by Altimeter, Dragoneer, Sequoia • Valuation $965B • 5 yrs old • 5K employees
+ [https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Remote/AI-Native-Go-to-Market-and-Co-Sell-Manager_JR2025730] AI-Native Go-to-Market and Co-Sell Manager @ Nvidia → 
+🏷️ Semiconductors | 📍 Germany (Remote) | Level: Senior 
+Drives go-to-market and co-sell work with AI-native companies in Germany.
+
+13 days • Market cap $4.0T • 33 yrs old • 42K employees • IPO 1999
+ [https://careers.airbnb.com/positions/8357059?gh_jid=8357059] Business Operations and Growth Lead, DACH & CEE @ Airbnb 🇩🇪 → 
+🏷️ Marketplaces | 📍 Berlin | Level: Senior
+Leads business operations and growth for Airbnb across DACH and CEE.
+
+10 days • Market cap $108B • 18 yrs old • 8K employees • IPO 2020
+
+🧩 Other
+
+ [https://job-boards.greenhouse.io/smartsheet/jobs/8369070] Director, Revenue Enablement, Technical Skills Enablement @ Smartsheet → 
+🏷️ B2B SaaS | 📍 Bellevue, WA (Remote eligible) | Level: Director
+Leads technical skills enablement for Smartsheet’s revenue teams.
+
+6 days • Taken private Jan 2025 ($8.4B) • Backed by Blackstone, Vista Equity • 21 yrs old • 3K employees
+ [https://job-boards.greenhouse.io/cresta/jobs/5476127008] Marketing Engineer (AI Agents) @ Cresta → 
+🏷️ AI | 📍 Remote (US) | Level: Entry & mid-level
+Owns the technical systems behind cresta.com and builds marketing tooling around Cresta’s AI agents.
+
+10 days • Total funding $276M • Last raised 24mo ago ($125M Series D) • Backed by a16z, Greylock, Sequoia • Valuation $1.6B • 9 yrs old • ~700 employees (est.)
+ [https://jobs.ashbyhq.com/paddle/c2d94c17-9f67-4dc5-a8db-b1893c455f1b] Director of Demand Generation @ Paddle → 
+🏷️ FinTech | 📍 United Kingdom | Level: Director 
+Leads demand generation for Paddle’s merchant-of-record payments business.
+
+13 days • Total funding $293M • Last raised 54mo ago ($200M Series D) • Backed by KKR • Valuation $1.4B • 14 yrs old • ~275 employees (est.)
+ [https://jobs.ashbyhq.com/Strava/ef4bfeff-f337-485b-a3d3-1ced8d9d69fa] Senior GTM Operations Manager @ Strava 🇬🇧 → 
+🏷️ Consumer | 📍 London | Level: Senior | 💰 £85K–£95K
+Runs go-to-market operations for Strava from London.
+
+13 days • Last raised 18mo ago ($50M Series F-1) • Backed by Sequoia • Valuation $2.2B • 17 yrs old • ~880 employees (est.)
+ [https://jobs.ashbyhq.com/oyster/440f7cfe-3649-411c-8009-3ad09213435d] Senior AI Solutions Engineer, GTM @ Oyster → 
+🏷️ Future of Work | 📍 EMEA (Remote) | Level: Senior
+Pairs AI solutions engineering with Oyster’s go-to-market team across EMEA.
+
+11 days • Total funding $288M • Last raised 24mo ago ($5M Series D extension) • Backed by ServiceNow Ventures • Valuation $1.2B • 6 yrs old • 550+ employees (est.)
+
+Thanks for reading. I’ll see you next week.
+— Stefanos Karakasis
+This Issue’s Sponsor is Toqan
+Toqan connects your tools and data so AI agents can help you research, analyze information, build apps and dashboards, and automate repetitive tasks—all from one workspace, without writing code.  [https://www.prosus.com/product] Discover Toqan → 
+UNCLASSIFIED ADS
+Stay ahead of what’s changing in FinTech. The Spread cuts through the noise to explain what happened, why it matters, and what happens next.  [https://thespreadnewsletter.substack.com/?utm_source=chatgpt.com] Read The Spread → 
+Stop building your GTM processes from scratch. Battle-tested Notion frameworks for Product Marketing and GTM operators, ready to use from day one.  [https://heystefanos.gumroad.com/?utm_source=chatgpt.com] Get the frameworks and become a member → 
+GTM Job Search. Stop scrolling job boards and rewriting your resume for every posting: this free, open-source Claude plugin finds AI GTM roles straight from company job sites, checks they’re live, researches the company, and tailors your resume.  [https://github.com/stefanoskarakasis/GTM-Job-Search] Install it and run your first search → 
+GTM Jobs is an authentic, hand-crafted, human-written weekly newsletter that is free, but not cheap. Please consider supporting our work with a paid option now at a low price of €50 per year. Paid subs enable us to keep making it free for others.
+ [https://gtmjobs.substack.com/subscribe?] Upgrade to paid 

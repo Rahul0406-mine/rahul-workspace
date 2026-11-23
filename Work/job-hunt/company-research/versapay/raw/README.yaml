@@ -1,0 +1,5 @@
+files:
+- file: lever-posting.json
+  what: Lever public posting API response for the GTM Engineer United States listing, retrieved with curl 2026-11-14; shows createdAt 2026-10-24, salaryRange 120000 to 140000 USD, location United States (Remote), team Revenue Operations
+  state: read (parsed with a script)
+not_saved: Pages read through the free page reader (hosted posting, homepage, Refresh Miami article) were summarised into the claims file; their full text was not saved to disk. The Lever board list (about 31 listings) was printed, not saved.

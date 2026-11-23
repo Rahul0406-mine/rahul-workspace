@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+note: 'Ranked by size and impact only (decision 237). All are hypotheses from public evidence, not confirmed internal facts.'
+findings:
+- {rank: 1, id: af-01, problem: 'The group sells people services by relationship and word of mouth, so growth in new client and candidate demand may depend on a few founders, with no joined data across four brands', evidence: [av-03, av-04, av-09], type: inferred, confidence: medium}
+- {rank: 2, id: af-02, problem: 'Four brands with separate sites and audiences (search, embedded talent, coaching, AI search) may duplicate the same venture client list with no shared view of who buys what', evidence: [av-01, av-02, av-05], type: inferred, confidence: medium}
+- {rank: 3, id: af-03, problem: 'The new AI and engineering search business needs to be introduced to the existing client base after the Higher merger; cross-selling is manual', evidence: [av-02, av-03], type: inferred, confidence: low_to_medium}
+- {rank: 4, id: af-04, problem: 'Much of the work is manual people operations; the group itself says it wants manual work largely removed, but technology has not been a focus', evidence: [av-10], type: claimed, confidence: low}
+- {rank: 5, id: af-05, problem: 'No public careers page and a board with no growth role listed: hiring for the role is hard to verify and candidates cannot see what the job is', evidence: [av-06, av-07, av-08], type: observed, confidence: high}

@@ -1,0 +1,5 @@
+checked: '2026-11-19'
+files:
+- file: ashby-board-summary.json
+  what: "Trimmed copy of the Ashby job board application programming interface answer for rematiq-gmbh, fetched 2026-11-19 (thirteen listed jobs, fields: id, title, location, workplace type, listed flag, published time, department). The full 165 kilobyte answer with descriptions was not kept."
+not_kept: "Web page excerpts were read through the fetch tool and summarised in sources.yaml; no raw page copies saved."

@@ -1,0 +1,46 @@
+company: REMATIQ
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  title_class: "core title; the posting calls it a founding role and the first GTM Engineer"
+  department: Sales and Marketing
+  reports_to: "not named; posting says a direct line to the Head of Sales and the founders"
+  posting_id: 6f8c3e3f-f526-4cb7-89b3-e1cd807c66fc
+  apply_url: https://jobs.ashbyhq.com/rematiq-gmbh/6f8c3e3f-f526-4cb7-89b3-e1cd807c66fc
+status_now:
+  open: true
+  evidence: "Ashby board application programming interface for rematiq-gmbh queried 2026-11-19 lists the posting with listed flag true, published 2026-10-13T16:21:29Z"
+  label: observed
+  apply_page: "A page fetch of the apply address returned only the title; the form fields, whether an apply button is live and any questions were not read. A hidden closure is not excluded."
+workplace:
+  ashby_workplace_type: OnSite
+  posting_text: "hybrid setup, team in the Berlin-Mitte office typically four days per week"
+  verdict: "Two fields disagree in label: the board says OnSite, the text says hybrid with about four office days. Treat as mostly onsite in Berlin, not remote. Remote is not offered by any source."
+  label: "observed, conflict noted"
+pay:
+  base: "not stated on the posting or in the board compensation field"
+  equity: "meaningful equity mentioned, amount not stated"
+  inside_accepted_band: unknown
+eligibility:
+  india_remote_eligibility: "unknown; no source says anything about visas, relocation or candidates outside Germany"
+  note: "Location never rejects the role (workspace rule). Four days a week in Berlin means relocation would be needed; visa sponsorship is unknown and is a question to ask, not a reason to reject."
+requirements_quoted:
+- "2+ years of relevant experience in GTM engineering, growth engineering, revenue operations or a technical role close to revenue, ideally in a high-growth B2B startup"
+- "Truly AI-native: you have shipped real automations, agents and internal apps that a sales or marketing team actually used, built with tools like Claude, ChatGPT, MCPs, n8n, Clay etc."
+- "Hands-on experience building integrations and workflows using APIs, webhooks and data"
+- "High ownership and comfortable being the first and only person in the function initially"
+- "Fluent English"
+nice_to_have:
+- "Enterprise sales experience, Life Sciences or MedTech or regulated industries, fluent German"
+tools_named: "Claude, ChatGPT, model context protocol servers, n8n, Clay, HubSpot"
+responsibilities_quoted:
+- "Design and run a scalable, AI-driven prospecting engine that gives our BDRs a steady flow of high-quality, well-researched leads"
+- "Build signal-based workflows that surface high-intent accounts and route them to the right person"
+- "Develop an AI-SDR motion for long-tail accounts, with clear guardrails, quality controls and compliant outreach"
+- "Improve HubSpot ... enrichment, automatic CRM updates and smart workflows"
+- "Extend and scale our internal AI knowledge base of validated answers, and use it to automate responses to security questionnaires and RFPs"
+- "Automate how we discover and qualify RFPs"
+- "Build tools that help our team create and present tailored business cases and ROI models"
+- "Own the GTM tool stack, decide what to build versus buy"
+experience_gate: "2+ years is asked. Rahul has no GTM employment history; this is a stretch on the stated requirement. Judge by the responsibilities, which a public proof of work can partly show."
+other_open_roles: "Enterprise Account Executive, Forward Deployed Engineer, AI Deployment Strategist (four variants): adjacent, not this title."

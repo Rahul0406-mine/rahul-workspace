@@ -1,0 +1,48 @@
+checked: '2026-11-14'
+sources:
+- id: s-01
+  url: https://api.ashbyhq.com/posting-api/job-board/kernel?includeCompensation=true
+  read: full response, saved raw/ashby-board.json
+  type: primary, company hiring board
+- id: s-02
+  url: https://kernel.ai
+  read: fetch tool summary of the home page
+  type: company
+- id: s-03
+  url: https://kernel.ai/series-a-announcement
+  read: fetch tool summary
+  type: company
+- id: s-04
+  url: https://kernel.ai/why-we-built-kernel
+  read: fetch tool summary
+  type: company
+- id: s-05
+  url: https://kernel.ai/company/careers
+  read: fetch tool summary; contains details that conflict with the posting (kn-09)
+  type: company
+- id: s-06
+  url: https://jobs.ashbyhq.com/kernel
+  read: returned title only; script rendered
+  type: company hiring page, not read
+- id: s-07
+  url: https://nordic9.com/news/kernel-ai-raised-a-total-of-14-million-in-a-series-a-round-with-kinnevik
+  read: HTTP 403, excerpt only via search
+  type: news, third party
+- id: s-08
+  url: https://seedtable.com/companies/kernel-ai/funding-rounds/series-a-2025-10 and https://pitchbook.com/profiles/company/537971-32
+  read: search excerpts only (Series A 9.0 million dated 2025-10-01; 8.66 million; 44 employees; 23 investors)
+  type: directories
+- id: s-09
+  url: https://blog.onkernel.com/series-a-announcement and https://www.axios.com/pro/enterprise-software-deals/2025/10/09/accel-22-million-kernel-ai-agents
+  read: search excerpts only; about the different company (browser infrastructure)
+  type: company and news, other company
+- id: s-10
+  url: https://gtm-engineer-jobs.com/jobs/ashby-6d096880-f331-4bb5-a647-5ec09099fd62
+  read: not fetched; the workspace posting record (Work/job-hunt/job-postings/current-postings.jsonl) holds the same text as the Ashby board
+  type: mirror
+- id: s-11
+  url: Work/job-hunt/job-postings/current-postings.jsonl (company_key kernel)
+  read: full record
+  type: workspace record
+not_reached:
+- Raw kernel.ai pages, docs.kernel.ai, trust.kernel.ai, knowledge hub and founder session pages, podcast, LinkedIn and X, G2 and review sites, rival pricing pages, Companies House filings, any source for the 20 million dollar figure, Glassdoor.

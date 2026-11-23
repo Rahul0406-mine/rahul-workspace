@@ -1,0 +1,34 @@
+company_key: pergolux
+checked: '2026-11-14'
+roles:
+- title: GTM Engineer - Sales Operations CRM Management
+  url: https://jobs.ashbyhq.com/pergolux/1ce72725-c069-43c5-9736-18dde7fdb8f5
+  apply_url: https://jobs.ashbyhq.com/pergolux/1ce72725-c069-43c5-9736-18dde7fdb8f5/application
+  open_now: true
+  evidence: The Ashby board response of 2026-11-14 lists it with isListed true; published 2026-11-04. The application address answers with a normal page, but it is a JavaScript form and was not opened as a form; the fetch tool returned only the title.
+  location: Berlin, onsite (workplace type OnSite)
+  reports_to: Head of Sales Operations
+  pay: not published
+  experience_asked: 3 to 5 plus years in revenue operations, sales operations, marketing operations or go-to-market engineering, with HubSpot administration in a multi team or multi market portal
+  key_tools: HubSpot, Aircall, WhatsApp, Rasayel, Superchat, Shopify, Klaviyo, Zendesk, GA4, Snowflake, Looker, Make, Zapier, n8n, Jira
+  apply_instruction: Send CV and a short note on a customer relationship management or integration project you are proud of, covering what the problem was, what you built and what changed. Apply through pergolux.careers or connect on LinkedIn.
+- title: GTM Engineer - Sales Automation and Analytics Management
+  url: https://jobs.ashbyhq.com/pergolux/d5f2db82-79bc-4d62-b295-e87a7166315b
+  apply_url: https://jobs.ashbyhq.com/pergolux/d5f2db82-79bc-4d62-b295-e87a7166315b/application
+  open_now: true
+  evidence: The Ashby board response of 2026-11-14 lists it with isListed true; published 2026-11-04 (ten days old). Application form not opened.
+  location: Berlin, onsite
+  reports_to: Head of Sales Operations
+  pay: base not published; 20 percent commission on base salary plus a maximum 30 percent additional bonus for exceeding targets (observed in the posting)
+  experience_asked: Proven experience in sales operations, revenue operations or go-to-market engineering; no year count stated
+  key_tools: HubSpot, Aircall, Shopify, messaging platforms, artificial intelligence pilots across the funnel
+  apply_instruction: Apply through pergolux.careers or connect on LinkedIn; no note requested.
+constraints:
+- The careers page (read 2026-11-14) says roles are onsite four days a week and that visa sponsorship and relocation assistance are not offered. Company statement, observed on the page.
+- Remote preference is not a rejection reason (workspace rule). India eligibility is unknown, no source states it. The no sponsorship line is a serious practical obstacle that Rahul must weigh; it is not a rejection by this research.
+- Hiring process per the careers page is application review in about three days, a 30 minute talent acquisition call, a 45 minute technical interview, a case study or live challenge plus an hour pitch to a panel, a 30 minute chief level interview, then references and offer.
+- The posting record says 224 employees; the postings say around 300. Pay for the first role is not stated, so tag pay unknown.
+related_open_roles: Sales Operations Intern (supports the go-to-market engineer, published 2026-11-10), Senior Analytics Engineer Marketing and Growth, Senior Go-to-Market Manager, Marketing Analyst, Operations Process and Systems Manager (Frankfurt). 40 listings on the board in total.
+posting_record_ids:
+- jobs.ashbyhq.com:1ce72725-c069-43c5-9736-18dde7fdb8f5
+- jobs.ashbyhq.com:d5f2db82-79bc-4d62-b295-e87a7166315b

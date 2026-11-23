@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+note: 'Gaps are claims from rivals, small review samples or our reading of the PubNub pages. None is proven. Ranked by size and impact only (decision 237).'
+gaps:
+- {rank: 1, gap: 'Blocks.ai has no named customers, no pricing and a small launch reception, so the demand for a new agent network is untested', evidence: 'pn-09 pn-10', type: observed absence, impact: 'new product bet that needs developers and agent publishers to adopt it; a network is only useful with both sides'}
+- {rank: 2, gap: 'Per user pricing with transaction allowances is hard to predict; presence and history calls can exceed the allowance; reviewers and rivals call it opaque or expensive', evidence: 'pn-08 pn-14 pn-16', type: claimed, impact: 'friction in self serve conversion and renewal conversations'}
+- {rank: 3, gap: 'Rival says no guaranteed ordering and HTTP based transport; rival claims exactly once delivery and lower latency', evidence: 'pn-14 pn-15', type: rival claim (biased), impact: 'could lose technical evaluations; the claim was not tested'}
+- {rank: 4, gap: 'Inconsistent public facts: SLA 99.999 percent on the homepage against 99.95 in a rival article, SDK count 50 plus against 70 plus', evidence: 'pn-06 pn-14', type: conflict, impact: 'credibility if buyers notice; may be date drift'}
+- {rank: 5, gap: 'Thin independent review base: 17 to 24 G2 reviews, no community threads found', evidence: 'pn-16', type: observed absence, impact: 'weak social proof compared with Ably (4.8)'}
+- {rank: 6, gap: 'Illuminate add on has no listed price and the Pro plan has no public price above 50,000 users', evidence: 'pn-08', type: observed, impact: 'sales assisted path for larger buyers, slower evaluation'}

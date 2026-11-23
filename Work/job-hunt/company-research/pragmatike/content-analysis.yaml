@@ -1,0 +1,15 @@
+checked: '2026-11-19'
+limit: Pragmatike has no blog found. LinkedIn, X and YouTube were not reached. The client is unnamed so its content cannot be analysed.
+pragmatike_content:
+  website: Marketing site with testimonials, pricing comparison and FAQ; copyright 2024; no blog read
+  job_content: Posting copy uses one consistent template across postings (About, What you will do, What we are looking for, Why, Equal opportunity)
+  label: observed
+patterns:
+- 'Anonymous client positioning: the client is described by mission and Y Combinator backing only'
+- Paired Pacific Time and Singapore Time postings for each role
+- 'Content hiring: Content Writer, Social Media Manager, Influencer and Brand Creator roles posted 2026-11-03 and 2026-11-19 suggest Pragmatike is building content for itself or a client (unknown)'
+gaps:
+- No founder voice found
+- No proof of recruiter results beyond testimonials
+- No public engagement data
+label: observed and inferred

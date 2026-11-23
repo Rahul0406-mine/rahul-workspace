@@ -1,0 +1,73 @@
+checked: 2026-11-13
+ranking_rule: "size plus impact; ties to impact then size; evidence label shown, never changes rank (decision 237)"
+problems:
+  - rank: '1'
+    problem: 'Customer trust after the October 2026 security incident: buyers are law enforcement and compliance teams, credentials were reported exposed and the public account changed between notices'
+    size: '5'
+    impact: '5'
+    label: observed event, inferred effect
+    claims: 'hv-01 hv-02 hv-03 hf-01'
+  - rank: '2'
+    problem: 'A faster-funded rival (TRM Labs, valuation doubled in seven months) and a cheaper rival (Elliptic) may take deals from the highest-priced vendor'
+    size: '5'
+    impact: '5'
+    label: claimed and inferred
+    claims: 'hv-07 hv-08 hf-02'
+  - rank: '3'
+    problem: 'Outbound and research automation must meet a trust standard unusually high for this buyer, especially now'
+    size: '4'
+    impact: '5'
+    label: inferred from posting and incident
+    claims: 'hv-13 posting hv-01'
+  - rank: '4'
+    problem: 'Growth beyond the biggest exchanges and government buyers may depend on commercial segments with weaker coverage by sellers'
+    size: '4'
+    impact: '4'
+    label: inferred
+    claims: 'hv-05 hv-10 hv-12'
+  - rank: '5'
+    problem: 'Premium pricing may price out mid-tier compliance buyers'
+    size: '4'
+    impact: '4'
+    label: claimed by comparison sources
+    claims: 'hv-08'
+  - rank: '6'
+    problem: 'Research content may not be turned into seller context and account triggers'
+    size: '4'
+    impact: '4'
+    label: observed asset, unknown use
+    claims: 'hv-11 hf-03'
+  - rank: '7'
+    problem: 'Coverage gaps on smart contracts, NFTs and long-tail chains are named by a reviewer and rivals'
+    size: '3'
+    impact: '4'
+    label: claimed
+    claims: 'hv-08 hv-09'
+  - rank: '8'
+    problem: 'Reliance on government contracts and some private-sector attrition may concentrate revenue'
+    size: '3'
+    impact: '4'
+    label: weak aggregator, unknown
+    claims: 'hv-12'
+  - rank: '9'
+    problem: 'Headcount and customer counts differ by source, weakening proof'
+    size: '3'
+    impact: '3'
+    label: observed
+    claims: 'hv-04 hv-06'
+builds:
+  - for_problem: '3'
+    name: 'Source-referenced account research and outbound quality control'
+    summary: 'Clay-based research with a citation for every claim, sensitivity rules (suppress incident-affected or government accounts, no unverified claims), review gate and audit log; hard part is the policy of what may be said to whom and measuring quality'
+  - for_problem: '2'
+    name: 'Competitive displacement signal system'
+    summary: 'Detect accounts using or evaluating TRM Labs or Elliptic and accounts with new compliance triggers (licences, sanctions events, hacks) from public signals; hard part is inferring tool use'
+  - for_problem: '6'
+    name: 'Research-to-play engine'
+    summary: 'Map each published research event (sanction, hack, report) to affected account segments and buying committees and produce evidence-backed seller briefs'
+  - for_problem: '1'
+    name: 'Trust recovery outreach guard and message sequencing'
+    summary: 'A rules layer that governs what outbound may say about the incident, to whom and when, using verified updates only'
+  - for_problem: '8'
+    name: 'Government buying-cycle tracker'
+    summary: 'Public federal contract awards and vendor notices to time outreach to agencies; hard part is entity matching and procurement vehicles'

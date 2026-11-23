@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+- job.json: full Greenhouse response for job 8895609002 including form questions, retrieved by curl 2026-11-14
+- board.json: full Greenhouse board listing for sendbird, four jobs, retrieved by curl 2026-11-14
+not_saved: other pages were read through a summarising fetch tool and are not saved as raw text
+edit: one em dash character in the posting text was replaced by a hyphen to meet the no em dash rule; nothing else changed

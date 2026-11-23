@@ -1,0 +1,20 @@
+checked: '2026-11-19'
+claims:
+- {id: vg-c01, claim: The GTM Engineer role is listed now, published 2026-08-12, New York, 140K to 180K plus equity, evidence: observed, source: v-02}
+- {id: vg-c02, claim: Vega at vegaclaims.com is an AI-native claims TPA based in New York with a claims center in Atlanta, evidence: observed, source: v-01}
+- {id: vg-c03, claim: vegatech.ai is a different company (Gibraltar broker risk platform), evidence: observed, source: v-08}
+- {id: vg-c04, claim: Backers are General Catalyst, Lightspeed and Valor, evidence: claimed by the company in the posting; no press release found, source: v-16}
+- {id: vg-c05, claim: Total funding is 185 million dollars, evidence: unverified, probably the Vega Security total; do not use, source: v-06 v-09}
+- {id: vg-c06, claim: Total raised is 270 million plus with a Series D in December 2025, evidence: unverified, one aggregator snippet, source: v-05}
+- {id: vg-c07, claim: 10x year over year revenue growth, evidence: claimed by the company; the run rate figure is redacted in the posting, source: v-16}
+- {id: vg-c08, claim: About 70 percent faster resolution, 21 days versus 60 to 90 industry, evidence: claimed, company internal data, source: v-01}
+- {id: vg-c09, claim: Risk model trained on 10 million plus claims, evidence: claimed, source: v-01}
+- {id: vg-c10, claim: Licensed in 50 states with 500 plus W2 adjusters ready to staff, evidence: claimed, source: v-01}
+- {id: vg-c11, claim: Headcount is 65, evidence: claimed by an aggregator; other aggregator says 51 or 27; unresolved, source: v-05 v-07}
+- {id: vg-c12, claim: Role is four days a week in the New York office, evidence: observed, posting text and Clay post agree, source: v-16 v-04}
+- {id: vg-c13, claim: Rival Reserv raised 125 million Series C led by KKR in May 2026, evidence: claimed by press summaries, not read in full, source: v-10}
+- {id: vg-c14, claim: Corgi launched Corgi Claims as an AI-native TPA in June 2026, evidence: claimed by press release title, not read in full, source: v-12}
+- {id: vg-c15, claim: Founders Talha Zubair and Mario Brown-Westbrook, evidence: observed on own site; careers of both are self described, source: v-01}
+- {id: vg-c16, claim: Nirvana is a customer or partner, evidence: claimed, one aggregator and a site menu item, source: v-05 v-01}
+- {id: vg-c17, claim: India remote eligibility, evidence: unknown; onsite New York, no source on sponsorship, source: v-16}
+- {id: vg-c18, claim: The company is building a go to market team at once (sales director, account executive, marketing lead, events manager), evidence: observed on board, source: v-02}

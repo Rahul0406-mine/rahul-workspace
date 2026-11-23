@@ -1,0 +1,54 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://api.ashbyhq.com/posting-api/job-board/forgepoint?includeCompensation=true
+  read: full response saved to ../raw/ashby-board.json
+  type: primary, company hiring board
+- id: s-02
+  url: https://jobs.ashbyhq.com/forgepoint/db69c972-8872-4943-8dc6-960e10a7e603
+  read: page fetch returned title only (script rendered)
+  type: primary, apply page
+- id: s-03
+  url: https://forgepoint.ai
+  read: full page via fetch tool summary
+  type: company
+- id: s-04
+  url: https://forgepoint.ai/insights
+  read: 17 of 28 posts (load more not expanded)
+  type: company
+- id: s-05
+  url: https://forgepoint.ai/careers
+  read: full; roles load from Ashby
+  type: company
+- id: s-06
+  url: https://thenextweb.com/news/forgepoint-9-8m-seed-ai-quoting-manufacturers-frank
+  read: full via fetch tool summary; contributed article, so company authored
+  type: company supplied press coverage
+- id: s-07
+  url: https://aimagazine.com/globenewswire/3380766
+  read: search excerpt only
+  type: press release
+- id: s-08
+  url: https://hackernoon.com/forgepoint-raises-$98m-from-primary-and-a16z-speedrun-to-give-factories-an-ai-sales-team
+  read: search excerpt only; headline says 98 million, body and other sources say 9.8 million
+  type: press
+- id: s-09
+  url: https://pulse2.com/uptool-6-million-seed-funding-closed-for-helping-u-s-shops-quote-10x-faster/amp/
+  read: search excerpt only
+  type: press, rival
+- id: s-10
+  url: https://www.paperlessparts.com/demos/llms-vs-manufacturing-aware-ai/
+  read: search excerpt only
+  type: rival, interested
+- id: s-11
+  url: https://www.amfg.ai/amfg-vs-paperlessparts
+  read: search excerpt only
+  type: rival, interested
+- id: s-12
+  url: https://www.designnews.com/artificial-intelligence/ai-tools-for-engineers-frank
+  read: title only in search results, not opened
+  type: trade press
+- id: s-13
+  url: https://forgepoint.ai/about
+  read: HTTP 404
+  type: company

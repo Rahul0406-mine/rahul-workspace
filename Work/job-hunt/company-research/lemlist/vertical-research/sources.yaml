@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+sources:
+- {id: rs-01, url: 'https://api.ashbyhq.com/posting-api/job-board/lemlist', what: 'lemlist public Ashby board, 18 jobs', state: read in full, type: observed}
+- {id: rs-02, url: 'https://jobs.ashbyhq.com/lemlist/4780f8ba-41be-42c7-9981-35938d12cc76', what: 'Posting text (from API and board record)', state: 'API read; rendered page returned title only', type: observed}
+- {id: rs-03, url: 'https://www.lemlist.com/pricing', what: 'Pricing page', state: read via summary, type: observed}
+- {id: rs-04, url: 'https://www.lemlist.com/', what: 'Homepage', state: read via summary, type: claimed}
+- {id: rs-05, url: 'https://coldiq.com/blog/inside-lemlist', what: 'ColdIQ lemlist stack article, 2026-03-17 updated 2026-10-15', state: read via summary, type: third party plus company quotes}
+- {id: rs-06, url: 'https://getlatka.com/companies/lemlist/funding', what: 'Latka revenue and funding profile', state: search excerpt only, type: third party aggregator}
+- {id: rs-07, url: 'https://prospeo.io/s/lemlist-reviews', what: 'Review aggregation of 1,345 reviews and other blogs (lagrowthmachine, woodpecker, salesforge, saleshandy, snov)', state: search excerpts only, type: vendor affiliated third party}
+- {id: rs-08, url: 'https://www.lemlist.com/blog/lemlist-alternatives-2026', what: 'lemlist own alternatives page plus rework, knowlee, instantly, gojiberry, salesforge comparisons', state: search excerpts only, type: vendor claims}
+- {id: rs-09, url: 'https://www.lemlist.com/blog/how-to-set-up-lemlist-mcp', what: 'lemlist MCP guides (2026-03-12), reply.io and enginy MCP reviews, scalekit docs', state: search excerpts only, type: mixed}
+- {id: rs-10, url: 'https://www.growthtalent.org/jobs/growth-marketing/lemlist/gtm-engineer-growth-plg-lemlist', what: 'Aggregator copy of posting, listed hybrid Paris', state: excerpt, type: third party}
+- {id: rs-11, url: 'https://gtmjobs.xyz/jobs/gtm-engineer-growth-plg-lemlist-rec7uizbqryhio1su', what: 'Listing source', state: not fetched, type: record only}
+not_reached: [Trustpilot, G2 review pages, Capterra, Reddit threads, LinkedIn pages of Hugo and Erwan, lemlist careers page, lemlist public changelog, independent deliverability tests]

@@ -1,0 +1,34 @@
+checked: '2026-11-19'
+note: Ranked by size and impact only (decision 237). Builds are conditional proposals, hypothetical, on public
+  or synthetic data. Nothing is claimed about Leadpoet internal data. Not independently reviewed.
+problems:
+- rank: 1
+  problem: Proof that evidence backed leads convert better than list vendor leads is not public
+  size_impact: Decides whether buyers pay more than for Apollo class tools; affects every sale
+  evidence: inferred, s-01, s-06
+  conditional_build: Reply rate comparison design plus a public method to score reason to reach out quality
+    on a synthetic lead set
+  proposal_status: conditional proposal
+- rank: 2
+  problem: Pricing and buyer segment unsettled between small self serve plans and large contracts
+  size_impact: Determines the revenue model and the sales motion a GTM engineer would run
+  evidence: claimed plus observed, s-06, s-08
+  conditional_build: Segment test plan with an ideal customer profile per price tier, built on public data
+  proposal_status: conditional proposal
+- rank: 3
+  problem: Two faces (crypto subnet, ordinary software) may confuse buyers
+  size_impact: Affects trust with enterprise buyers
+  evidence: inferred, s-01, s-05
+  conditional_build: Messaging audit across site, media and docs, using public pages only
+  proposal_status: conditional proposal
+- rank: 4
+  problem: No visible case studies
+  size_impact: Slows enterprise buying
+  evidence: inferred, s-01
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    conditional_build: Case study template filled with hypothetical, labelled data
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

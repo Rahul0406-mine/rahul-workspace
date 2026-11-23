@@ -1,0 +1,3 @@
+2026-11-19 attempt: WebFetch of https://www.linkedin.com/jobs/view/4489943091 returned HTTP 429 (rate limited), nothing read. LinkedIn company page returned HTTP 403.
+Workspace posting record (current-postings.jsonl): verdict closed; evidence 'LinkedIn guest page 2026-11-19 shows No longer accepting applications'; description empty, location and pay unknown; source The Shortlist edition 2026-11-15, which labels it 'Outbound automation and revenue operations builder' with company site sjhgroup.com (a board summary, not the employer text).
+Web searches for the posting text found no copy on any other board.

@@ -1,0 +1,95 @@
+checked: '2026-11-13'
+note: 'Queries run 2026-11-13 with tavily (search and extract). read = page opened in full through extract; partial = extract returned part of the page; excerpt = search excerpt only. NOT reached: Reddit and forum threads about Blackwall or BotGuard (searches returned none), Hacker News threads about Blackwall (one unrelated thread about Google''s BotGuard), G2, Gartner, Trustpilot and Slashdot review pages (Slashdot fetch failed), the company blog index (404), the application form (loads by script), X, LinkedIn feeds, CloudFest talks, rival changelogs. Queries: posting and company; funding; customers and partners; competitors for hosting providers; reviews and forums; hosting response to artificial intelligence crawlers; CloudFest sponsorship; chief executive posts.'
+sources:
+- id: bs-01
+  url: https://careers.blackwall.com/jobs/8688067-gtm-engineer
+  what: role posting
+  state: read
+- id: bs-02
+  url: https://careers.blackwall.com
+  what: careers board, five open roles
+  state: read
+- id: bs-03
+  url: https://blackwall.com
+  what: homepage
+  state: read
+- id: bs-04
+  url: https://techcrunch.com/2026/10/20/blackwall-quadruples-valuation-to-2-2b-as-websites-wrangle-an-increasingly-crowded-internet
+  what: TechCrunch funding story with chief executive interview
+  state: read
+- id: bs-05
+  url: https://blackwall.com/en/blog/blackwall-raises-100m-series-c/
+  what: company Series C post
+  state: read
+- id: bs-06
+  url: https://i2coalition.com/i2coalition-member-spotlight-blackwall
+  what: chief executive interview, i2Coalition, 2025
+  state: read
+- id: bs-07
+  url: https://webhosting.today/2025/03/26/why-did-botguard-rebrand-to-blackwall-and-what-is-their-mission
+  what: sales head interview on the rebrand, 2025-03-26
+  state: read
+- id: bs-08
+  url: https://wafplanet.com/waf/blackwall
+  what: third party review page with ratings
+  state: partial
+- id: bs-09
+  url: https://webhosting.today/2026/03/20/ai-crawlers-are-eating-your-bandwidth-how-hosting-companies-are-fighting-back
+  what: how hosting companies respond to artificial intelligence crawlers
+  state: partial
+- id: bs-10
+  url: https://www.prnewswire.com/news-releases/botguard-raises-45-million-series-b-led-by-dawn-capital-rebrands-to-blackwall-302399841.html
+  what: Series B and rebrand release
+  state: excerpt
+- id: bs-11
+  url: https://medium.com/@dawncapitalteam/why-were-backing-blackwall-the-startup-outmuscling-tech-infrastructure-giants-754d8fc4d4bf
+  what: investor post, Dawn Capital
+  state: excerpt
+- id: bs-12
+  url: https://www.linkedin.com/posts/simon-hmncapital_venturecapital-growthequity-seriesc-activity-7518704500140986368-79Nk
+  what: LinkedIn post on the round with seed history
+  state: excerpt
+- id: bs-13
+  url: https://www.scworld.com/brief/estonia-based-blackwall-raises-100-million-dollars-to-secure-web-traffic
+  what: SC Media brief
+  state: excerpt
+- id: bs-14
+  url: https://www.trendingtopics.eu/blackwall-series-c-valuation
+  what: Trending Topics report
+  state: excerpt
+- id: bs-15
+  url: https://cloudfest.com/americas/partners
+  what: CloudFest Americas partner list 2026
+  state: excerpt
+- id: bs-16
+  url: https://imunify360.com
+  what: Imunify360 site and hosting provider documentation, AI bot management
+  state: excerpt
+- id: bs-17
+  url: https://bitninja.com/for-shared-webhosting
+  what: BitNinja reseller program
+  state: excerpt
+- id: bs-18
+  url: https://www.businessinsider.com/cloudflare-godaddy-ai-bot-swarms-crawlers-google-openai-anthropic-2026-4
+  what: Cloudflare and GoDaddy partnership
+  state: excerpt
+- id: bs-19
+  url: https://aws.amazon.com/marketplace/pp/prodview-7ymttc34esatm
+  what: AWS Marketplace GateKeeper listing
+  state: excerpt
+- id: bs-20
+  url: https://ceecloud.pl/en/technology-providers/botguard-1
+  what: distributor page for BotGuard
+  state: excerpt
+- id: bs-21
+  url: https://il.linkedin.com/in/nikrozenberg
+  what: chief executive profile
+  state: excerpt
+- id: bs-22
+  url: https://levamo.com/blog/ai-crawlers-hosting-bill
+  what: hosting company that bundles Cloudflare
+  state: excerpt
+- id: bs-23
+  url: https://www.imperva.com/blog/best-waap-solutions
+  what: Imperva buyer guide naming rivals
+  state: excerpt

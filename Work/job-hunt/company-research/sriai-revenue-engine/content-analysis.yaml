@@ -1,0 +1,17 @@
+checked: '2026-11-19'
+limit: 'No blog, no case studies and no social posts were found on getsriai.com; LinkedIn company page returned 403; search found no SriAI content. Content analysis is therefore of the website itself only.'
+site_content:
+  observed:
+  - 'Single message repeated everywhere: reply in under a minute, score intent, call the right leads first.'
+  - 'Citation of the Lead Response Management study (21 times, 100 times) with no link.'
+  - 'Interactive hooks: live demo, 90 second video, 5-Minute Lead Journey test, 1-Minute Call, waitlist, walkthrough, countdown festive offer.'
+  - 'Values page rooted in a religious name origin and a sustaining-technology tagline.'
+  - 'Three unnamed testimonials.'
+  gaps:
+  - 'No blog, no founder voice, no customer numbers, no integration documentation, no comparison pages.'
+  label: observed
+channels: 'Website forms, WhatsApp number, LinkedIn page (not read). Posting made by a LinkedIn account named getsriaidotcom.'
+opportunity_for_proof_of_work:
+- 'A public, clearly hypothetical demonstration of a Meta lead form to scored reply to ranked handoff using free tools, labelled as synthetic data and not claiming any SriAI internals.'
+- 'A short teardown of the 5-Minute Lead Journey demo and the claims it makes, from the public site only.'
+label: inferred

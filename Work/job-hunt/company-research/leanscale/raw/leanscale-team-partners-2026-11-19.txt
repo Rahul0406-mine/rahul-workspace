@@ -1,0 +1,452 @@
+ 
+ Partner Network: the 141 systems we run | LeanScale 
+ Skip to content 
+ Home 
+ Answers 
+ Knowledge 
+ Playbooks 
+ Research 
+ Customers 
+ Partners 
+ Podcast 
+ Jobs 
+ Talk to us 
+ The LeanScale Partner Network 
+ We don’t resell your stack. We run it. 
+ 141 GTM systems, implemented and operated inside live client instances by LeanScale teams. Every one is scored in the Arsenal, our own record of how software performs in production.
+ We architect the stack across these systems so the tools work as one system.
+ Start your partner profile 
+ Explore the network 
+ Partners 141 
+ Tasks delivered 4,838 
+ Categories 45 
+ Practices 4 
+ In production across the LeanScale book
+ Salesforce HubSpot Clay Amplemarket Gong DealHub Outreach Salesloft LeanData Chili Piper Marketo Apollo ZoomInfo Vasco DocuSign Snowflake Claude Fireflies.ai Rillet 6sense Gainsight Slack PandaDoc ChurnZero Ironclad Subskribe NetSuite Zapier BigQuery Salesforce HubSpot Clay Amplemarket Gong DealHub Outreach Salesloft LeanData Chili Piper Marketo Apollo ZoomInfo Vasco DocuSign Snowflake Claude Fireflies.ai Rillet 6sense Gainsight Slack PandaDoc ChurnZero Ironclad Subskribe NetSuite Zapier BigQuery 
+ Stripe Pardot Cognism Maxio Vitally Looker Calendly Demandbase Salesforce CPQ Zendesk Planhat Clearbit Intercom ChatGPT Clari Crossbeam n8n Zuora CB Insights Chargebee Chorus Conga Drift Instantly QuickBooks Tableau Teamwork.com Totango Stripe Pardot Cognism Maxio Vitally Looker Calendly Demandbase Salesforce CPQ Zendesk Planhat Clearbit Intercom ChatGPT Clari Crossbeam n8n Zuora CB Insights Chargebee Chorus Conga Drift Instantly QuickBooks Tableau Teamwork.com Totango 
+ Software rarely churns because it was outsold. It churns because nobody configured it. 
+ We’re the team in the instance. Embedded teams across four practices build, migrate and run the systems below for B2B SaaS and AI companies. 
+ And still the admin at renewal. A flat fee, never hours, so the only thing that moves a recommendation is how the product performs. 
+ Every pick runs through the Arsenal. Our own engine: deployment record, AI-nativeness, integrations and headless readiness, scored per system. 
+ The LeanScale Standard One default per category. 4 of 45 are decided.
+ A Standard is the system we recommend by default: named in every diagnostic and roadmap we deliver, and built on by the practice. It is earned, held for twelve months, then earned again.
+ Standard 
+ Salesforce
+ RevOps CRM 
+ The system of record behind most of what we build. Every diagnostic we run opens in Salesforce, and our architects work at ISV depth: managed packages, License Management App, Environment Hub, Partner Community provisioning.
+ 1,417 tasks delivered 
+ How we run it 
+ Standard 
+ HubSpot
+ RevOps CRM Marketing Ops Marketing Automation 
+ A Solutions Partner since 2025. Partner-admin access means we are inside a client portal on day one without consuming a licence, and HubSpot routes implementation work to us.
+ 1,020 tasks delivered 
+ How we run it 
+ Standard 
+ Clay
+ Growth Ops Enrichment &amp; Orchestration 
+ The core system of our Growth Operations practice. We design the waterfalls, size the plan and run the workspace, and a shared channel with Clay has kept builds moving since 2024.
+ 384 tasks delivered 
+ How we run it 
+ Standard 
+ Amplemarket
+ Growth Ops Sales Engagement 
+ The relationship every partner should want. We run Amplemarket on our own outbound, roll it out through a shared channel, trade founder-level introductions, and already co-market without a formal programme.
+ 47 tasks delivered 
+ How we run it 
+ Certified Playbooked and trained on.
+ 17 systems with enough implementations behind them for a written playbook and a delivery team trained on the product.
+ Gong Conversation Intelligence 324 tasks delivered Runs at a third of the customer book DealHub CPQ 251 tasks delivered Outreach Sales Engagement 191 tasks delivered Runs at a third of the customer book Salesloft Sales Engagement 135 tasks delivered LeanData Lead Routing 132 tasks delivered Chili Piper Routing &amp; Scheduling 115 tasks delivered Marketo Marketing Automation 93 tasks delivered Runs at a quarter of the customer book Apollo Data &amp; Enrichment 80 tasks delivered Runs at a quarter of the customer book ZoomInfo Data &amp; Enrichment 77 tasks delivered Runs at a third of the customer book Vasco Revenue Intelligence &amp; Normalization 55 tasks delivered Runs at half the customer book DocuSign E-Signature 28 tasks delivered Runs at a quarter of the customer book Snowflake Data Warehouse 25 tasks delivered Runs at a quarter of the customer book Claude LLM &amp; Assistant 17 tasks delivered Runs at a third of the customer book Fireflies.ai Conversation Intelligence 14 tasks delivered Runs at a quarter of the customer book Rillet ERP 13 tasks delivered 6sense Intent &amp; ABM 12 tasks delivered Runs at a quarter of the customer book Gainsight Customer Success 9 tasks delivered 
+ The Arsenal The stacks we build, by outcome. 
+ Clients rarely buy a tool. They buy an outcome, and the stack follows. These are the systems our teams reach for on each one, Standards ringed.
+ Sales Engagement Platform
+ RevOps · Growth Ops 
+ +3 
+ Customer Segmentation
+ Growth Ops · RevOps 
+ +2 
+ Renewal, Churn, NRR/GRR Reporting
+ RevOps 
+ Onboarding and Process Improvement
+ RevOps 
+ Customer Health Model
+ RevOps 
+ Customer Lifecycle (GTM Lifecycle)
+ RevOps 
+ Automated Outbound Process
+ Growth Ops 
+ Automated Inbound Data Enrichment
+ RevOps · Growth Ops 
+ Activity Capture
+ RevOps · Growth Ops 
+ Show all 26 outcomes 
+ CPQ Implementation
+ RevOps 
+ Quote to Cash
+ RevOps 
+ Customer Success Platform Implementation
+ RevOps 
+ Lead Routing
+ RevOps 
+ E-Signature Implementation
+ RevOps 
+ Speed-to-Lead
+ RevOps · Marketing Ops 
+ Market Map (previously ICP/TAM)
+ Growth Ops 
+ Marketing Automation Platform Implementation/Migration
+ RevOps · Marketing Ops 
+ Sales Qualification Methodology
+ RevOps 
+ Lead Scoring Model Design &amp; Implementation (Product-Led)
+ RevOps · Growth Ops · Marketing Ops 
+ Event Operations: Event Platform Implementation &amp; Registration Tracking
+ RevOps · Marketing Ops 
+ Marketing Database Segmentation
+ RevOps · Growth Ops · Marketing Ops 
+ Marketing-to-Sales Handoff &amp; SLA Tracking
+ RevOps · Marketing Ops 
+ Lead &amp; Opportunity Attribution
+ RevOps · Marketing Ops 
+ Forecasting Process Implementation
+ RevOps 
+ Lead Scoring Model Design &amp; Implementation (Sales-Led)
+ RevOps · Marketing Ops 
+ Marketing Reporting Pack
+ RevOps · Marketing Ops 
+ The network Every system we run, by practice. 
+ 141 partners across 45 categories in four practices, plus the data and AI layer underneath them.
+ All 
+ RevOps Marketing Ops Growth Ops FinOps Data &amp; AI 
+ Search partners 
+ All tiers 
+ Standard 
+ Certified 
+ Deployed 
+ No partner matches that. Try a category, like “CPQ” or “ERP”.
+ Revenue Operations
+ 56 systems · 21 categories 
+ The system of record and everything that runs on it: CRM, quote-to-cash, forecasting, customer success, comp and enablement.
+ Account Data &amp; Hierarchies Seat open 
+ Traction Complete 
+ Kernel 
+ CLM Seat open 
+ Ironclad 
+ SpotDraft 
+ CPQ Contested 
+ DealHub 
+ Certified 
+ Salesforce CPQ 
+ Nue 
+ Conga 
+ CPQ &amp; Billing Seat open 
+ Subskribe 
+ CPQ &amp; Proposals Seat open 
+ PandaDoc 
+ CRM Standard: HubSpot + Salesforce 
+ Salesforce 
+ Standard 
+ HubSpot 
+ Standard 
+ Attio 
+ Zoho CRM 
+ Microsoft Dynamics 365 
+ Pipedrive 
+ Conversation Intelligence Contested 
+ Gong 
+ Certified 
+ Fireflies.ai 
+ Certified 
+ Jiminny 
+ Chorus 
+ Customer Success Contested 
+ Gainsight 
+ Certified 
+ ChurnZero 
+ Vitally 
+ Planhat 
+ Catalyst 
+ Totango 
+ E-Signature Contested 
+ DocuSign 
+ Certified 
+ Dropbox Sign 
+ Forecasting &amp; Revenue Intelligence Seat open 
+ Terret 
+ Gong Forecast 
+ Clari 
+ Incentive Compensation Seat open 
+ Spiff 
+ Everstage 
+ QuotaPath 
+ CaptivateIQ 
+ Xactly 
+ Knowledge &amp; Enablement Seat open 
+ Guru 
+ Lead Routing Contested 
+ LeanData 
+ Certified 
+ Sweep 
+ Migration &amp; Services Seat open 
+ AmbrStack 
+ Partner Ecosystem Seat open 
+ Crossbeam 
+ R 
+ Reveal 
+ Partner Management (PRM) Seat open 
+ Allbound 
+ Impartner 
+ PartnerStack 
+ Routing &amp; Scheduling Contested 
+ Chili Piper 
+ Certified 
+ Default 
+ Sales Enablement Seat open 
+ Highspot 
+ Showpad 
+ Seismic 
+ Mindtickle 
+ Scheduling Seat open 
+ Calendly 
+ Support &amp; Service Seat open 
+ Zendesk 
+ Intercom 
+ Unthread 
+ Territory &amp; Routing Seat open 
+ Fullcast 
+ Marketing Operations
+ 25 systems · 12 categories 
+ Demand capture and measurement: automation, lifecycle messaging, attribution, ABM, events and the web surface.
+ ABM Advertising Seat open 
+ Influ2 
+ Attribution Seat open 
+ Bizible 
+ Dreamdata 
+ Attribution &amp; Analytics Seat open 
+ HockeyStack 
+ Attribution &amp; Intent Seat open 
+ Factors.ai 
+ Conversational Marketing Seat open 
+ Drift 
+ Qualified 
+ Data Orchestration Seat open 
+ Openprise 
+ Events &amp; Webinar Seat open 
+ Goldcast 
+ Wistia 
+ Cvent 
+ Bizzabo 
+ ON24 
+ Splash 
+ Intent &amp; ABM Contested 
+ 6sense 
+ Certified 
+ Demandbase 
+ Lifecycle Messaging Seat open 
+ Customer.io 
+ Braze 
+ Iterable 
+ Marketing Automation Standard: HubSpot 
+ HubSpot 
+ Standard 
+ Marketo 
+ Certified 
+ Pardot 
+ Mailchimp 
+ SEO &amp; Competitive Intelligence Seat open 
+ Semrush 
+ Website Personalization Seat open 
+ Mutiny 
+ Growth Operations
+ 19 systems · 5 categories 
+ Top of funnel: enrichment and orchestration, list building, sales engagement, signal and outbound.
+ Cold Email Seat open 
+ Smartlead 
+ Instantly 
+ Data &amp; Enrichment Contested 
+ Apollo 
+ Certified 
+ ZoomInfo 
+ Certified 
+ Cognism 
+ LinkedIn Sales Navigator 
+ Clearbit 
+ Lusha 
+ LeadIQ 
+ SourceScrub 
+ Enrichment &amp; Orchestration Standard: Clay 
+ Clay 
+ Standard 
+ Sales Engagement Standard: Amplemarket 
+ Amplemarket 
+ Standard 
+ Outreach 
+ Certified 
+ Salesloft 
+ Certified 
+ Gong Engage 
+ Nooks 
+ Groove 
+ Visitor ID &amp; Intent Seat open 
+ RB2B 
+ Common Room 
+ Financial Operations
+ 13 systems · 7 categories 
+ Close to cash: billing, subscription management, ERP, revenue recognition and spend.
+ AP &amp; Spend Seat open 
+ Bill.com 
+ ERP Contested 
+ Rillet 
+ Certified 
+ NetSuite 
+ Campfire 
+ QuickBooks 
+ Payments &amp; Billing Seat open 
+ Stripe 
+ Planning &amp; Modeling Seat open 
+ Anaplan 
+ Runway 
+ Spend Management Seat open 
+ Ramp 
+ Subscription Billing Seat open 
+ Zuora 
+ Chargebee 
+ Lago 
+ Subscription Billing &amp; RevRec Seat open 
+ Maxio 
+ Data &amp; AI layer
+ 29 systems · 19 categories · infrastructure under every practice 
+ The layer every practice runs on: warehouse, pipelines, BI, automation and the model tooling.
+ AI Code Assistant 
+ Cursor 
+ Agentic Infrastructure 
+ C 
+ Custom MCP Servers 
+ Application Database 
+ Supabase 
+ Business Intelligence 
+ Looker 
+ Sigma Computing 
+ Tableau 
+ Collaboration 
+ Slack 
+ Customer Data Platform 
+ Segment 
+ Data &amp; Lakehouse 
+ Databricks 
+ Data Integration (ELT) 
+ Fivetran 
+ Data Transformation 
+ dbt 
+ Data Warehouse 
+ Snowflake 
+ Certified 
+ BigQuery 
+ Redshift 
+ Delivery Management 
+ Teamwork.com 
+ Hosting &amp; Delivery 
+ Netlify 
+ LLM &amp; Assistant 
+ Claude 
+ Certified 
+ ChatGPT 
+ Market Intelligence 
+ CB Insights 
+ Revenue Intelligence &amp; Normalization 
+ Vasco 
+ Certified 
+ Reverse ETL 
+ Hightouch 
+ Census 
+ Polytomic 
+ Work Management 
+ Asana 
+ Workflow Automation 
+ Zapier 
+ n8n 
+ Make 
+ iPaaS &amp; Automation 
+ Workato 
+ Tray.io 
+ For partners Start in the Arsenal. Earn the Standard. 
+ Most categories have no Standard yet, so the pick goes to the best evidence. Every rung up is earned with work, not bought.
+ 01
+ In the Arsenal
+ We can recommend it 
+ An Arsenal profile and full product access: your integrations, API, MCP and a login, so a stack decision made mid-call can include you.
+ A maintained profile in the engine every recommendation runs through 
+ Considered wherever your category comes up 
+ 02
+ Deployed
+ We run it in production 
+ We implement, migrate and operate it inside live client environments. The work is the qualification.
+ Implementation, migration and day-to-day operation in client instances 
+ Named placement here 
+ A maintained profile in the LeanScale Arsenal 
+ 03
+ Certified
+ We are trained on it 
+ Enough implementations for a written playbook and a delivery team trained on the product, plus a named partner contact.
+ A delivery team certified and playbooked on your product 
+ Inclusion in stack recommendations wherever the fit is right 
+ Named placement here and in the LeanScale Arsenal 
+ 04
+ Standard
+ We build on it 
+ Clears the four gates below and the quarterly Standard Review. One per category, held for twelve months, then earned again.
+ The default recommendation in your category, in every diagnostic and roadmap we deliver 
+ Pull-through across the book: named in the stacks we prescribe by objective, not just listed 
+ Joint customer webinars, hosted and promoted by LeanScale 
+ Co-marketing: case studies with real numbers, podcast episodes, LinkedIn and newsletter 
+ The quarterly Field Report: how your product actually performs in production 
+ Warm introductions into engagements where your category is already on the roadmap 
+ An open category is not an open door. Four gates to the Standard, in order.
+ A live build A LeanScale implementation running in a client instance. 
+ Full access The product our clients buy, not a sandbox. If we can’t open you, we can’t pick you. 
+ The client rate A standing rate for LeanScale clients, better than they would get alone. 
+ The Standard Review Scored each quarter by the practice that would build on you. 
+ FAQ Straight answers.
+ Is this a paid listing? No. Every system here is one our teams implement, migrate or run inside live client environments. Nobody buys a place, and the Standard is earned through the four gates above.
+ Do you take referral fees? We prefer a standing rate for our clients over a kickback. Our fee is flat, never hours, so the only thing that moves a recommendation is how the product performs in production.
+ What does the Standard mean if I’m a buyer? It is the system we recommend by default in its category. If you already run something else on this page, we build on that instead. Every partner here is one we run.
+ My category already has a Standard. Is there still a path? Yes. A Standard is held for twelve months and then re-earned, and 41 of 45 categories have no Standard at all.
+ Why do you ask for full product access? The stack gets picked mid-call. Nobody says “we’ll invest in CPQ on the fourth.” If we can show your product working on the call, and design in it before the contract is signed, you are in the decision.
+ How do we get started? Start an Arsenal profile: your integrations, API and MCP, access and how you work with partners. It puts you in our recommendation engine without a meeting.
+ Partner with LeanScale 
+ Get into the stack before it’s picked. 
+ Start your Arsenal profile and you are part of our recommendations from the next call. The full programme, tiers and terms are in the partner deck.
+ Start your partner profile See the partner programme 
+ The AI-native GTM Ops team for modern GTM
+ Hubspot
+ Clay
+ Salesforce
+ Claude
+ Explore
+ Answers 
+ Knowledge topics 
+ Delivery playbooks 
+ Field studies 
+ Customer stories 
+ Partner network 
+ All episodes 
+ Guests 
+ Companies 
+ GTM tools 
+ LeanScale
+ Main site 
+ Services 
+ Solutions 
+ Case studies 
+ GTM Jobs Board 
+ Work with us 
+ For machines
+ llms.txt 
+ sitemap.xml 
+ Markdown twins of every episode 
+ Socials
+ Explore AI Summary
+ © 2026 LeanScale. All rights reserved
+ Privacy Policy 
+ Terms of Service 
+ 

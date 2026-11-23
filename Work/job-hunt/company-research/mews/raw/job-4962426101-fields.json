@@ -1,0 +1,78 @@
+{
+ "absolute_url": "https://www.mews.com/en/careers/jobs/4962426101?gh_jid=4962426101",
+ "data_compliance": [
+  {
+   "type": "gdpr",
+   "requires_consent": false,
+   "requires_processing_consent": false,
+   "requires_retention_consent": false,
+   "retention_period": null,
+   "demographic_data_consent_applies": true
+  }
+ ],
+ "internal_job_id": 4516446101,
+ "location": {
+  "name": "Czechia; Ireland; Spain; Sweden; United Kingdom"
+ },
+ "metadata": [
+  {
+   "id": 4966265101,
+   "name": "Department",
+   "value": [
+    "Technical"
+   ],
+   "value_type": "multi_select"
+  },
+  {
+   "id": 4741254101,
+   "name": "Employment type",
+   "value": "Employee - Permanent",
+   "value_type": "single_select"
+  },
+  {
+   "id": 4966570101,
+   "name": "Location type:",
+   "value": [
+    "Remote"
+   ],
+   "value_type": "multi_select"
+  }
+ ],
+ "id": 4962426101,
+ "updated_at": "2026-11-13T03:53:39-05:00",
+ "requisition_id": "2217",
+ "title": "Senior GTM Engineer",
+ "company_name": "Mews",
+ "first_published": "2026-09-03T04:55:01-04:00",
+ "language": "en",
+ "application_deadline": null,
+ "departments": [
+  {
+   "id": 4083542101,
+   "name": "RND Growth",
+   "child_ids": [],
+   "parent_id": 4070906101
+  }
+ ],
+ "offices": [
+  {
+   "id": 4005613101,
+   "name": "Czechia",
+   "location": null,
+   "child_ids": [
+    4005626101
+   ],
+   "parent_id": null
+  },
+  {
+   "id": 4005620101,
+   "name": "Spain",
+   "location": null,
+   "child_ids": [],
+   "parent_id": null
+  }
+ ],
+ "ai_disclaimer": null,
+ "include_ai_disclaimer": null,
+ "ai_opt_out_request_url": "http://s101.recruiting.eu.greenhouse.io/ai_opt_out_request/job_post/4962426101/ai_opt_out"
+}

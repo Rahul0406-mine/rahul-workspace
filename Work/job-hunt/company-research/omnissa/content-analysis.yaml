@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+limit: Only the company blog front page (nine dated posts) was read. LinkedIn, X, YouTube, customer stories page, podcast or event videos and executive posts were not reached (login walls or not opened). Nothing below is a measure of audience or results.
+blog:
+  source: https://www.omnissa.com/insights/blog/
+  window: 2026-10-26 to 2026-11-13 (19 days, nine posts)
+  rate: about three posts a week, bursty; four posts on 2026-11-04 and 2026-11-05 share an event slug (Omnissa One Europe, Middle East and Africa 2026)
+  mix: product release (Horizon 8 2609, Horizon on Red Hat OpenShift), digital employee experience (agent and explainer), artificial intelligence agent security (zero trust, safe place to run, chief executive officer post "Agents run on the endpoint. Secure them there"), sovereign solution news, one partner post (HP device provisioning)
+  label: observed
+patterns:
+- The lead message has moved to governing artificial intelligence agents on the endpoint, matching the new chief executive officer's public prediction.
+- Event driven bursts, so content is tied to event dates, not a steady feed.
+- No customer stories appear on the blog front page; proof by customer is not visible here.
+- Partner content exists (HP, Red Hat), signalling an ecosystem focus.
+rahul_use:
+- 'A gap Rahul can test in public: a plain explainer of what the go to market signals for an agentic endpoint product might be, using only public pages. Evidence level: draft angle, not published.'
+- Content must be Rahul's own work. Posting is optional evidence distribution, not a prerequisite.
+not_reached:
+- LinkedIn company and executive posts (including Amit Singh and Renu Upadhyay, chief marketing officer)
+- X, YouTube
+- Customer stories page

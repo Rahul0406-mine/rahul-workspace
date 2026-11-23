@@ -1,0 +1,41 @@
+TITLE: GTME Roundup #72: ChatGPT Search Console, The GTM Engineer Gala in NYC, GTME @ Notion
+DATE: 2026-11-17
+URL: https://thegtmengineer.substack.com/p/gtme-roundup-72-chatgpt-search-console
+AUDIENCE: everyone
+
+ [https://substackcdn.com/image/fetch/$s_!dbFf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dc1f7c2-24ca-4653-9b3c-b6c6763e6558_3236x3236.png] 
+
+
+
+
+
+ The GTM Engineer is hosting our biggest event of the year in NYC on Dec 8th:  [https://luma.com/4vwz7bp1] The GTM Engineer Gala.  ​Join 100 of the best GTM engineers and operators for an open bar, food, a surprise DJ set, and The GTM Engineer Awards (like most cracked team, and MVP).
+Get your ticket and save your spot  [https://luma.com/4vwz7bp1] here ! Space is limited.
+ [https://luma.com/4vwz7bp1] Save your spot 
+Favorite resources from the week:
+ [https://www.linkedin.com/feed/update/urn:li:activity:7526009651306450944/] ChatGPT launched its Own Search Console 
+This is a huge deal for anyone in SEO / AEO land. Would highly recommend claiming your page and starting to play around with all of the possibilities
+ [https://www.linkedin.com/feed/update/urn:li:activity:7527116847993798657?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7527116847993798657%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29https://www.linkedin.com/feed/update/urn:li:activity:7527116847993798657/] What Brian Halligan’s return could mean for HubSpot 
+Jason Lemkin reacts to HubSpot being “refounded” as a Customer Harness Company. His take: CRM is going headless, traditional marketing automation is fading, and more GTM work is moving to agents.
+ [https://www.linkedin.com/feed/update/urn:li:activity:7525926748438577152/] Clay and Notion are selling below the line with the time automation is freeing up 
+Rob Cook says both teams are spending more time talking to the people who’ll actually use the product now that they’ve automated a lot of manual sales work. This gives SDRs a better POV on what’s actually broken before they pitch the exec.
+ [https://www.linkedin.com/feed/update/urn:li:activity:7525482470356590592/] How to tell if your marketing agency actually sucks 
+Sjeel K. says you don’t need an expensive audit to figure it out. Her nine tests boil down the three things: are they doing the work, are they telling you the truth, and are they actually good at it?
+ [https://www.linkedin.com/feed/update/urn:li:activity:7525583852602425344/] Ramp’s content machine 
+Dans Krenitsyn compiled some of Ramp’s biggest content plays: research using proprietary data, a 100M+ view stunt, the Broadway show and the Leading Indicators newsletter. A useful example of very creative and effective content to capture attention.
+Top roles:
+ [https://jobs.ashbyhq.com/notion/45f60d0e-e44f-40c5-985e-4096a8966860] Notion - Growth Engineer, Startups & SMB (NYC) 
+
+ [https://jobs.ashbyhq.com/strella/4e85b569-463c-461f-b318-45ff31f79e4e] Strella - GTM Engineer (NYC) 
+
+ [https://job-boards.greenhouse.io/checkr/jobs/8246108] Checkr - GTM Engineer (Denver, Nashville, SF) 
+
+ [https://jobs.lever.co/tutorintelligence/3f819be3-461c-4081-a2f1-52f21adaae47/apply] Tutor - GTM Engineer / Builder (Massachusetts) 
+
+Get involved:
+Email  [mailto:hi@thegtmengineer.ai] hi@thegtmengineer.ai  with any ideas/feedback/suggestions/important content I’ve left out.
+
+ [https://tally.so/r/GxLp4Z] You can apply to join the GTM Engineer Lab here 
+
+ [https://docs.google.com/forms/d/e/1FAIpQLSd5mGK4H3O2zzMDJPiz8FZ-JyD6W1GGQUJDSAAVx2RzmDMM9Q/viewform] You can take advantage of our talent agency resource here  if you’re actively/passively looking for new roles
+

@@ -1,0 +1,53 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://api.ashbyhq.com/posting-api/job-board/marqeta-inc
+  read: "first 100000 of 777597 characters, through a reader summary; saved summary in raw/ashby-board-extract.md"
+  type: "primary, company hiring board"
+- id: s-02
+  url: https://jobs.ashbyhq.com/marqeta-inc/54266b1f-83c0-45d5-9e7e-088a969586c1
+  read: "title only; page renders by script"
+  type: "primary, apply page"
+- id: s-03
+  url: https://www.marqeta.com/
+  read: "full page via reader summary; raw/marqeta-home-extract.md"
+  type: company
+- id: s-04
+  url: https://www.sec.gov/Archives/edgar/data/1522540/000152254026000017/mq-20251231.htm
+  read: "characters 0 to 200000 of 294307 via reader summary; financial statements not read"
+  type: "primary, annual report"
+- id: s-05
+  url: https://www.sec.gov/Archives/edgar/data/0001522540/000152254026000076/mqearningsrelease-q3x2026.htm
+  read: "search excerpt and news summary only"
+  type: "primary, but not opened"
+- id: s-06
+  url: https://finviz.com/news/415016/marqetas-profit-beat-comes-with-a-trimmed-revenue-guide-and-a-cash-app-warning-for-2027
+  read: "full article via reader summary"
+  type: "third party news"
+- id: s-07
+  url: https://www.marqeta.com/blog
+  read: "front page via reader summary, dates not shown"
+  type: company
+- id: s-08
+  url: https://www.marqeta.com/company/salaryzones
+  read: "full page via reader summary"
+  type: company
+- id: s-09
+  url: "https://www.barchart.com/story/news/1731183/mq-q1-deep-dive-platform-expansion-and-product-diversification-shape-outlook"
+  read: "search summary only"
+  type: "third party news"
+- id: s-10
+  url: "https://dashdevs.com/blog/marqeta-card-issuing-and-its-top-10-alternatives-for-modern-payment-solutions-1/ and other comparison guides"
+  read: "search excerpts only"
+  type: "third party, vendor or affiliate, interested"
+- id: s-11
+  url: "Work/job-hunt/job-postings/current-postings.jsonl (company_key marqeta)"
+  read: "saved description read in full"
+  type: "workspace record"
+not_reached:
+- "LinkedIn and X posts by Marqeta or its marketing leaders"
+- "Reddit, Hacker News, Glassdoor and review sites"
+- "Q3 2026 earnings call transcript and the 8-K itself"
+- "Annual report financial statements, sales and marketing expense, customer count"
+- "Apply form fields and applicant count"
+- "Who the hiring manager is"

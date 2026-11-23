@@ -1,0 +1,41 @@
+checked: '2026-11-19'
+note: Competitor facts come from affiliate style comparison pages and Sacra; prices conflict and are indicative. None verified on a vendor site.
+scope: Small business payroll, human resources and professional employer organization (and employer of record abroad)
+competitors:
+- name: Gusto
+  type: Payroll and human resources software, not a co-employer
+  evidence: claimed, comparison sites (about 49 dollars a month plus 6 per employee for a simple plan); Sacra 9.5 billion valuation dated
+  why_matters: Lowest cost route for the same small business buyer; the main substitution threat
+- name: Rippling
+  type: Software first human resources, IT and payroll platform with a professional employer organization
+  evidence: claimed, Rippling blog lists itself and Justworks as software first; Sacra 11.5 billion valuation dated
+  why_matters: Competes on automation and breadth; also publishes comparison pages that rank itself
+- name: TriNet
+  type: Certified professional employer organization, service heavy
+  evidence: claimed, review sites (administrative fee about 80 to 150 per employee per month, unverified); G2 compare page exists
+  why_matters: Direct co-employment rival, listed in nearly every comparison
+- name: Insperity
+  type: Hands on human resources professional employer organization, publicly filed
+  evidence: claimed, review sites (sales cycle about 90 days below 150 employees)
+  why_matters: Service heavy end of the market
+- name: Paychex (including its PEO)
+  type: Payroll and professional employer organization, no published pricing
+  evidence: claimed, review sites
+- name: ADP (TotalSource and RUN)
+  type: Large payroll and professional employer organization
+  evidence: claimed, review sites; Sacra 100 billion valuation dated
+  why_matters: Incumbent for larger accounts
+- name: Zenefits
+  type: Benefits focus, payroll via ADP
+  evidence: claimed, Sacra, dated
+- name: Deel
+  type: Global payroll and employer of record
+  evidence: claimed, Sacra (raised 629 million dollars, dated)
+  why_matters: Competitor for Justworks' international employer of record product, built through the Via acquisition
+- name: Oasis and other regional professional employer organizations
+  type: Professional employer organizations
+  evidence: not reached; search returned nothing on Oasis
+- name: OnPay, Paycor, Paylocity, BambooHR, Papaya Global, Remote
+  type: Payroll, human resources and employer of record software named by alternatives lists
+  evidence: inferred, names recur in alternatives articles that were not opened
+gap_in_evidence: No vendor site was read. Market share and win loss data not found.

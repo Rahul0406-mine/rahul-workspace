@@ -1,0 +1,21 @@
+company: Roboflow
+role_title: GTM Systems Engineer
+link: https://jobs.ashbyhq.com/roboflow/687549b2-b4b3-49ee-9e05-f0393e669db4
+found_date: '2026-11-02'
+source: GTME Roundup and The Shortlist; confirmed on the company's Ashby board and public posting feed 2026-11-14 (published 2026-10-31, department GTM, full time)
+location_and_remote: 'NY, SF or Remote (US). Posting says Roboflow is fully distributed with hubs in New York, San Francisco and Brazil. Address country is United States. India is not listed; exception unknown.'
+title_check: 'pass under decision 222: GTM Systems Engineer is in scope, judged by responsibilities'
+pay: not shown on the posting (compensation display is off in the feed)
+reports_to: Revenue Operations lead (stated in posting)
+fit_notes:
+- 'The job is Salesforce engineering for a revenue team: Apex, Lightning Web Components, Flows, custom objects, account hierarchies, territories, forecasting inputs, BigQuery dashboards, data quality, partner and marketplace attribution, variable compensation data, control point for AI agents in the GTM stack'
+- 'Asks 5+ years building on Salesforce and 5+ years supporting Sales, RevOps or GTM teams (clear gap for Rahul); LLM workflows and AI coding agents are required (partial match)'
+- 'Interview includes a technical assessment and a role relevant project; references required; stand out by writing about something built with Roboflow or contributing to its open source (observed)'
+red_flags:
+- Five years of Salesforce developer experience asked (gap, not a rejection)
+- Remote is labelled US; India eligibility, sponsorship and work authorization not stated (unknown, not a rejection)
+- Pay not stated
+- The role is a builder under the direction of Revenue Operations, not a founding growth role
+verdict: needs clarification
+verdict_reason: In scope by title and responsibilities, remote friendly, strong company in an interesting vertical. The Salesforce developer requirement is the barrier, plus unknown country eligibility. Research case only. Applications deferred (decision 221).
+tracker_row: roboflow

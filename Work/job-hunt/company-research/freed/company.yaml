@@ -1,0 +1,8 @@
+company: Freed
+domain: getfreed.ai
+picked: true
+picked_date: 2026-11-11
+status: retained; location and employment need clarification; secondary to Secfix
+files:
+- company.yaml
+- opportunity.yaml

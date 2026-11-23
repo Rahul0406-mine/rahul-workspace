@@ -1,0 +1,34 @@
+checked: '2026-11-19'
+review_status: first pass, no independent review
+ranking_rule: ranked only by size and impact (decision 237), not by how easy Rahul finds them. Builds are hypothetical, on public or synthetic data, and show what a candidate might demonstrate; they do not use or claim CyberCare internal data.
+problems:
+- rank: 1
+  problem: A new AI product has no first customers and no public proof outside group brands, so outbound must create the whole pipeline from zero.
+  size: the entire revenue goal of the product line
+  impact: decides whether the launch succeeds
+  evidence: inferred from posting success targets; claimed
+  hypothetical_build: An ideal customer profile scoring workflow in Clay or a spreadsheet that ranks public companies by support signals (public help center size, support hiring posts, review volume) and lists a trigger for each. Label as synthetic and public data only.
+- rank: 2
+  problem: Crowded market of funded rivals and incumbents, so a cold email must differentiate on human plus AI and multilingual coverage.
+  size: every outbound conversation faces a comparison
+  impact: affects reply and meeting rates
+  evidence: claimed comparison pages
+  hypothetical_build: A one page comparison and message matrix by segment, using only public pricing pages.
+- rank: 3
+  problem: Self-reported, inconsistent proof numbers weaken outbound credibility.
+  size: affects every message that quotes a statistic
+  impact: trust with support leaders
+  evidence: observed conflicts across sources
+  hypothetical_build: A claims register for messaging with source and status per number.
+- rank: 4
+  problem: "Tooling and data hygiene for a first GTM hire: CRM, enrichment, sequencing and documentation to be created and connected."
+  size: foundation work, a few weeks
+  impact: enables rank 1 and 2
+  evidence: observed in posting
+  hypothetical_build: An n8n or script workflow from list to enrichment to sequence draft to CRM record, on synthetic leads.
+- rank: 5
+  problem: Unclear ownership (Brand Marketing and Events team, Head of Go-to-Market, product) for outbound.
+  size: organisational
+  impact: speed of decisions
+  evidence: observed team label; inferred
+  hypothetical_build: none, ask in interview.

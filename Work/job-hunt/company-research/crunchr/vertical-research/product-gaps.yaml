@@ -1,0 +1,8 @@
+checked: "2026-11-19"
+note: "Gaps are things we could see are absent or unproven from the public site; none tested inside the product."
+gaps:
+- {id: cr-g01, gap: "No integration list on the home page: buyers cannot see compatibility with Workday, SAP, Oracle or other HR systems before talking to sales", evidence: observed, source: cr-s02}
+- {id: cr-g02, gap: "No published pricing", evidence: observed, source: cr-s02}
+- {id: cr-g03, gap: "Dashboard figures on the site look illustrative, not customer proof", evidence: "observed, inferred", source: cr-s02}
+- {id: cr-g04, gap: "Review volume is low: 10 ratings on Gartner per excerpt versus larger rivals", evidence: claimed, source: cr-s06}
+- {id: cr-g05, gap: "Customer logos are images only; named proof is four testimonials", evidence: observed, source: cr-s02}

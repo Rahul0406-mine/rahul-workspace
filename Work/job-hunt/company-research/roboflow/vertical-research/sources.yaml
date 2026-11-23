@@ -1,0 +1,21 @@
+checked: '2026-11-14'
+note: 'Free WebSearch and WebFetch only; no Tavily credits spent. read = page opened by the page reader; excerpt = search excerpt only; blocked = not reachable. NOT reached: G2 review pages (HTTP 403 on direct fetch; only search excerpts), Reddit (no results returned), Hacker News threads (one comment seen as an excerpt), X and LinkedIn feeds, YouTube, the application form fields, Roboflow forum threads (titles and excerpts only), Capterra, Trustpilot, rival changelogs, rival pricing pages, the Series B press article in full, the full text of the Roboflow review blog post (redirect not followed). Queries run: Series B and funding; Roboflow Labs; G2 reviews and complaints; alternatives and comparisons; data licensing; Hacker News and open source model.'
+sources:
+- {id: rs-01, url: 'https://api.ashbyhq.com/posting-api/job-board/roboflow?includeCompensation=true', what: job board feed, 39 jobs, posting metadata, state: read}
+- {id: rs-02, url: 'https://jobs.ashbyhq.com/roboflow/687549b2-b4b3-49ee-9e05-f0393e669db4', what: posting (text from retained extraction), state: read}
+- {id: rs-03, url: 'https://roboflow.com/pricing', what: pricing page, state: read}
+- {id: rs-04, url: 'https://roboflow.com', what: homepage, state: read}
+- {id: rs-05, url: 'https://roboflow.com/customers', what: customer stories list, state: read}
+- {id: rs-06, url: 'https://roboflow.com/blog', what: blog index (12 newest posts, titles only), state: read}
+- {id: rs-07, url: 'https://roboflow.com/blog/roboflow-labs-launch', what: Roboflow Labs launch post 2026-09-30, state: read}
+- {id: rs-08, url: 'https://roboflow.com/licensing', what: licensing page (versions 2026-09-24, 10-26, 10-27), state: read}
+- {id: rs-09, url: 'https://www.cbinsights.com/company/roboflow', what: funding database, state: excerpt}
+- {id: rs-10, url: 'https://pitchbook.com/profiles/company/439526-44', what: funding and headcount database, state: excerpt}
+- {id: rs-11, url: 'https://www.g2.com/products/roboflow/reviews', what: G2 reviews (about 155), state: 'blocked (403); search excerpts only'}
+- {id: rs-12, url: 'https://www.picsellia.com/post/roboflow-alternatives-for-enterprise-computer-vision-teams', what: rival vendor comparison, state: read}
+- {id: rs-13, url: 'https://www.ultralytics.com/blog/best-image-annotation-platforms', what: Ultralytics own comparison, state: read}
+- {id: rs-14, url: 'https://lightly.ai/blog/the-10-best-encord-alternatives-in-2026-a-practical-guide-for-ml-team', what: rival vendor guide, state: excerpt}
+- {id: rs-15, url: 'https://discuss.roboflow.com/t/does-roboflow-jointly-own-my-image-data/4245', what: company forum, data ownership question, state: excerpt}
+- {id: rs-16, url: 'https://blog.roboflow.com/why-agpl-3-0-is-a-risk-for-computer-vision-teams/', what: company blog on AGPL, state: excerpt}
+- {id: rs-17, url: 'https://pr-203-hackernews.vinext.workers.dev/item/48639165', what: Hacker News mirror, one comment disputing the RF-DETR open source claim, state: excerpt}
+- {id: rs-18, url: 'https://roboflow.com/blog/roboflow-review', what: company blog review of Roboflow, state: 'not read (redirect not followed)'}

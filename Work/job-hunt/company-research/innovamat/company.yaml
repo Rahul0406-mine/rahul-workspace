@@ -1,0 +1,28 @@
+company: Innovamat
+checked: '2026-11-14'
+identity_check:
+  result: confirmed
+  evidence: The posting is on careers.innovamat.com, the page's own structured data names hiringOrganization Innovamat with sameAs careers.innovamat.com, address Avinguda de la Generalitat 216, Sant Cugat del Valles, Spain. The posting text matches independent coverage (Ara newspaper, 2025-12-09, Barcelona founded 2017, California approval, nine countries). Not confused with other companies of similar name.
+  label: observed
+  not_reached: www.innovamat.com home, about-us and product pages returned only a script placeholder through the fetch tool and curl; facts about the site come from search excerpts and the careers page
+vertical: education technology, mathematics curriculum, teacher training and classroom platform sold to schools and districts
+what_it_does: "Complete research based math program from early childhood to secondary: curriculum, teacher training, assessment, intervention and a classroom management platform (the posting calls it Classroom Manager). claimed, posting"
+founded: 2017, Barcelona. observed in posting, corroborated by press
+founders: Andreu Dotti (chief executive), Isaac Sayol, Alex Espinet. claimed, press profile excerpt
+scale_claimed:
+  countries: "9 (posting). Region list in the site script: Spain, Italy, United States, Chile, Ecuador, Mexico, Colombia, Peru, Brazil (observed in script)"
+  schools: 3,300+ (posting 2026-11); 2,600 (Ara 2025-12); 800+ in Catalonia, about a third of Catalan centres
+  teachers: 31,000+ (posting)
+  students: 720,000+ (posting); more than half a million (Ara 2025-12)
+  united_states: 58 US schools on the about-us page versus 1,600+ in Spain (search excerpt, date unknown); 40,000 US students March 2026 with a 300,000 in 12 months projection (Caplight excerpt, unverified)
+funding:
+  series_a: 20 million euros, about 21 million US dollars, March 2023, led by Reach Capital with Kibo Ventures, Bonsai Partners, Axon, 10x, Barlon Capital, Dozen (several press items, TechCrunch 2023-04-17 headline)
+  other_figures: CB Insights total 29.6 million dollars (excerpt); posting record says 22 million; one directory says 16 million Series A led by BlackRock and Fin Capital (looks like a different company, not used)
+  label: claimed, consistent across several outlets for 2023; no 2025 or 2026 round found
+employees: 387 per the posting record (source not verified); not found elsewhere
+revenue: not found
+california: Thinking Math! for kindergarten to grade 5 adopted by the State Board of Education 2025-11-06, one of fifteen publishers, the only one not based in the United States (Ara 2025-12-09, California Department of Education 2025 adoption report excerpt). observed in excerpts
+efficacy_evidence:
+  wested_study: Feng and Huang, WestEd, May 2026, quasi-experimental matched comparison, grades 2 and 3, two New Jersey districts, about 460 treated students, effect size 0.24 after two years (about 50th to 58th percentile). Authors state moderate evidence with reservations, cannot rule out unobserved differences. Read in full text. observed (study), commissioned by the company (inferred from hosting on its site, not confirmed)
+  evidence_for_essa: rated promising from one study of 910 students in grades 2 to 4 (search excerpt)
+  edreports: no review found (excerpt)

@@ -1,0 +1,37 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher attacked each point, two rounds for the top problems.
+tests:
+- conclusion: Both roles are open now
+  attack: The board may list a closed posting or cached data
+  result: Board queried live on 2026-11-14, both isListed true, published 2026-11-04. The application form was not opened, so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: The roles are onsite and cannot be done from India
+  attack: Posting text may be generic and the company may hire abroad
+  result: Board workplace type OnSite and careers page says onsite four days and no visa sponsorship. Practice could differ; no source shows an exception. Eligibility stays unknown, but the obstacle is real.
+  status: holds, unknown eligibility
+- conclusion: Rank 1, funnel leakage between lead and order is the biggest problem
+  round_one_attack: The posting only says the hire should reduce leakage. A role description is not a measured loss, and a webshop brand may lose little between lead and order.
+  round_one_result: Fair. The posting states the aim in its first sentence, which shows leadership names leakage and cost per sale as targets, but no figure exists publicly. Wording stays conditional (may).
+  round_two_attack: Swap in another direct to consumer furniture brand with a phone team; the same problem fits, so it is not specific to Pergolux.
+  round_two_result: Partly holds. The specifics that are Pergolux facts are the Tier 1 outsourced partner, tiers by market, capacity model, revenue per worked hour and the high ticket configured product with long delivery. The generic part is leakage; the build must use the tier and partner structure.
+  status: survives, narrowed
+- conclusion: Rank 2, delivery and complaint handling may damage conversion
+  round_one_attack: Reviews are anonymous and the sample is first page only; 77 percent five star
+  round_one_result: Holds as a weak signal. Three countries repeat the delivery theme but the share is unknown.
+  round_two_attack: This is a fulfilment problem, outside a go-to-market engineer's scope and invisible without logistics data
+  round_two_result: Holds. It stays ranked by size and impact but no build is proposed from public data; it is a question for the hiring team.
+  status: survives, no build
+- conclusion: Rank 4, a seasonal capacity model is a need
+  round_one_attack: The role already owns a capacity model, so the company has a process
+  round_one_result: The posting asks for ownership and monthly refresh; this shows a process exists or is being formalised, not that it fails. Kept as conditional.
+  round_two_attack: Capacity planning is spreadsheet work; no software needed
+  round_two_result: Possible. The tester must show a model that beats a spreadsheet in updating, scenario runs and plan versus actual tracking. Unknown until data seen.
+  status: survives, narrowed
+- conclusion: The company is an attractive employer
+  attack: The company claims growth to one billion euro and around 300 staff; the record says 224; no funding found
+  result: Cannot be confirmed. No independent employer review was read (Glassdoor and kununu not reached). Not scored.
+  status: unresolved
+- conclusion: Bonus calculation is manual and error prone
+  attack: Intern preparing bonus data may be a small check step in an automated flow
+  result: The second role posting says automate calculation so payouts need checks rather than manual builds, which suggests builds are manual today; scale and error rate unknown.
+  status: partly holds, inferred

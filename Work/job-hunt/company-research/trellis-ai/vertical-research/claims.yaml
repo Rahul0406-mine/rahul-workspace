@@ -1,0 +1,90 @@
+checked: '2026-11-14'
+claims:
+- id: tr-c01
+  claim: The GTM Engineer role is open now
+  evidence: observed, Ashby board lists it, isListed true, published 2026-10-27
+  source: s-01
+- id: tr-c02
+  claim: Workplace type is OnSite in San Francisco; the board also lists Remote (United States) as a secondary location
+  evidence: observed, both fields in one response; conflict not resolved
+  source: s-01
+- id: tr-c03
+  claim: Pay is 100 thousand to 175 thousand US dollars on-target earnings plus equity; base share not stated
+  evidence: observed
+  source: s-01
+- id: tr-c04
+  claim: The company is the healthcare prior authorization agent company, not another Trellis
+  evidence: observed, homepage, solution page, posting and Y Combinator profile agree
+  source: s-01, s-02, s-03, s-06
+- id: tr-c05
+  claim: Approximately 17 million dollars raised
+  evidence: unverified, no source read states it; CB Insights shows 500 thousand dollars total with a January 16, 2026 Series A of masked size; a different company, SamaCare, reported 17 million dollars in May 2024
+  source: s-09, s-10, s-13
+- id: tr-c06
+  claim: Headcount is 34, 55 or between 51 and 200
+  evidence: conflict (tr-c06-conflict joins the job record 34, Y Combinator page 55, LinkedIn band 51 to 200); different dates may explain it
+  source: s-14, s-03, s-08
+- id: tr-c06-conflict
+  claim: Headcount sources disagree; compare dates before calling one wrong
+  evidence: inference
+  source: s-14, s-03, s-08
+- id: tr-c07
+  claim: Revenue grew 10 times in about six months
+  evidence: claimed, company posting and careers page; no base figure
+  source: s-01, s-07
+- id: tr-c08
+  claim: Billions of dollars of therapies processed a year, 10 billion or more cumulative, in all fifty states
+  evidence: claimed, company; no method
+  source: s-01, s-07
+- id: tr-c09
+  claim: 'Prior authorization results: decision time down 60 percent or more, first pass approval 95 percent or more, accuracy 98 percent'
+  evidence: claimed, company solution page; no sample or method
+  source: s-06
+- id: tr-c10
+  claim: 'Homepage claims: 11 percent revenue increase, 5 times productivity, 10 minutes from referral to authorization, 7 percent higher reimbursement, 80 to 90 percent touchless'
+  evidence: claimed, company, no sources
+  source: s-02
+- id: tr-c11
+  claim: No customer is named on any company page read
+  evidence: observed, five pages read (homepage, solution page, careers, launch post, blog index); one more search found none
+  source: s-02, s-06, s-07, s-12, s-04, s-08
+- id: tr-c12
+  claim: Payer integration is limited to available logins or portal access and the client supplies payer credentials
+  evidence: observed, solution page limits section
+  source: s-06
+- id: tr-c13
+  claim: Product is a computer-use agent that fills gaps where application programming interfaces are missing
+  evidence: claimed by directory, matches homepage portal submission wording
+  source: s-08, s-02
+- id: tr-c14
+  claim: Trellis routes failed tasks to humans and turns escalations into training, with a three tier check and a calibrated pass-through gate
+  evidence: claimed, founder blog post dated November 4, 2026 on the page
+  source: s-05
+- id: tr-c14-conflict
+  claim: Blog index lists Human-agent execution model as February 27, 2025 while the post page shows November 4, 2026
+  evidence: conflict, joins the index and the post page; unresolved
+  source: s-04, s-05
+- id: tr-c15
+  claim: Blog index shows ten posts, mostly dated July 2025, no dated post after the Eylea item
+  evidence: observed, first page only
+  source: s-04
+- id: tr-c16
+  claim: Sixteen other roles are open, including four account executive roles at 250 thousand to 300 thousand on-target earnings and two strategic sales directors at 250 thousand to 475 thousand
+  evidence: observed
+  source: s-01
+- id: tr-c17
+  claim: Investors named include Y Combinator, General Catalyst, Telesoft Partners, Altos Ventures, Carya Venture Partners and Boutique Venture Partners
+  evidence: claimed, lists differ by source
+  source: s-01, s-07, s-08, s-09
+- id: tr-c18
+  claim: SOC 2 Type 2, penetration testing, encryption, no training on customer data, Health Insurance Portability and Accountability Act compliant environment
+  evidence: claimed, company; no trust center opened
+  source: s-06
+- id: tr-c19
+  claim: The posting asks for 2 or more years experience and a track record of pipeline with numbers
+  evidence: observed
+  source: s-01
+- id: tr-c20
+  claim: Eligibility for a candidate in India is not stated
+  evidence: observed absence in posting text and careers page, two sources read
+  source: s-01, s-07

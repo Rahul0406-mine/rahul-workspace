@@ -1,0 +1,13 @@
+checked: '2026-11-14'
+note: Excerpt level only. Rival sites were not opened. Pricing unknown for all. No source names Ciridae's direct rivals; Fortune names none. Entries marked inferred are our grouping.
+competitors:
+- {name: Large consultancies (Accenture, Deloitte, McKinsey), type: alternative approach, offer: 'AI transformation programs for large companies', edge: 'Brand, reach', limit: 'Slow and costly for mid-market', evidence: 'claimed in an analysis excerpt, s-07'}
+- {name: Palantir, type: forward deployed platform, offer: 'Embedded engineers and data platform', edge: 'Proven model', limit: 'Enterprise and government focus', evidence: 'claimed in an analysis excerpt, s-07'}
+- {name: Frontier lab and private equity ventures (OpenAI and Anthropic with large firms), type: embedded engineering, offer: 'Engineers placed in portfolio companies', edge: 'Model access and portfolio distribution', limit: 'Locked to one model family per one critique', evidence: 'claimed, small news sites, s-07'}
+- {name: Long Lake, type: AI led roll up, offer: 'Buys and transforms businesses', edge: 'Owns the outcome', limit: 'Needs capital to buy; different model', evidence: 'Fortune example of the trend, s-05; not opened'}
+- {name: Private equity in house operating teams, type: in house, offer: 'Value creation teams adding AI', edge: 'Trusted by the firm', limit: 'Few engineers', evidence: 'inferred'}
+- {name: Vertical software with AI (field service and construction suites), type: software, offer: 'Servicetitan style suites with AI features', edge: 'Installed base', limit: 'Fixed product, no custom rebuild', evidence: 'inferred, no source opened'}
+- {name: Workflow tools (Zapier, n8n, Make) plus integrators, type: build it yourself, offer: 'Glue between existing systems', edge: 'Cheap', limit: 'No single job record, needs internal skill', evidence: 'inferred'}
+- {name: Local systems integrators and managed service providers, type: services, offer: 'Software implementation for mid-market', edge: 'Existing relationships', limit: 'Not AI native', evidence: 'inferred'}
+- {name: Other forward deployed AI startups, type: direct, offer: 'Embedded AI builds for operations businesses', edge: 'Same thesis', limit: 'Not named in any source read', evidence: 'unknown; names not found'}
+- {name: Doing nothing, type: status quo, offer: 'Spreadsheets and disconnected software', edge: 'No cost, no change risk', limit: 'Competitiveness', evidence: 'inferred from site wording about disconnected systems'}

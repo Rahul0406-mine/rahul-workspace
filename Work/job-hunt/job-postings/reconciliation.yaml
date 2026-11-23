@@ -1,0 +1,68 @@
+canonical: Work/job-hunt/job-postings/current-postings.jsonl
+rows: 235
+role_counts:
+  core: 137
+  neighbour: 54
+  other: 44
+selected_role_verdicts:
+  verified: 70
+  target absent from current public board; underlying client unknown: 1
+  verified (apply page live): 31
+  company real, role not checkable: 11
+  suspect: 2
+  closed in retained November 14 LinkedIn read: 1
+  exact retained senior role availability unresolved; company careers has other roles: 1
+  suspect pattern: 2
+  employer posting and application form observed in retained November 14 read; hiring intent unverified: 1
+  retained posting extraction only; fresh full role retrieval blocked: 1
+  expired on employer page in retained November 14 read: 1
+  employer posting and apply flag observed in retained November 14 read; hiring intent unverified: 1
+  closed: 7
+  closed or not listed on employer board at check: 6
+  not readable at check (retry needed): 1
+omissions:
+- posting_id: grnh.se/um5k14r97us
+  company: Atticor
+  reason: Rahul authorized omission after unresolved company cross-check; raw role retained in core.jsonl.
+- posting_id: greenhouse:8895609002
+  company: Sendbird
+  reason: Duplicate canonical posting identity; represented by delight.ai
+- posting_id: jobs.ashbyhq.com:7d362dfe-02b5-48a6-bce3-67f9de9724d0
+  company: Clay Labs
+  reason: Duplicate canonical posting identity; represented by Clay
+core_description_rows: 116
+source_core_records: 137
+combined_core_descriptions: 116
+checks:
+  unique_posting_identity: true
+  parameter_description_join: true
+  final_verdicts_used: true
+  location_only_no_removed: true
+  company_history_not_experience: true
+  raw_collection_preserved: true
+  corrected_views_match_canonical: true
+limits:
+- Historical company tiers and headcounts have not been freshly verified.
+- Experience extraction is conservative and may miss requirements; supporting quotes must be reviewed.
+- Full retained extraction is not a guarantee of complete source text or human review.
+- Other roles are retained as context, not added targets.
+correction_review:
+  date: '2026-11-15'
+  source: .machine/archive/Building Archive/yesterday-completion/postings/changes.yaml
+  review: .machine/archive/Building Archive/yesterday-completion/review/posting-independent-review.yaml
+  scope: Bounded historical evidence corrections plus current Logz.io title; no fresh hiring certification
+  rows_changed: 28
+  final_role_review: .machine/archive/Building Archive/yesterday-completion/review/final-posting-review.yaml
+update_2026_11_19:
+  canonical_rows: 235
+  added_nov_11_to_19: 71
+  retry: 15 of 16 unreadable or LinkedIn-only roles resolved (7 closed or removed, 8 verified open, Jazz unresolved);
+    backup raw/current-postings.before-retry.jsonl
+  descriptions: 37 of 41 verified new core roles fetched; Venn, Clera, Pragmatike (gtm-engineer-jobs.com) and
+    Salesloft failed
+  combined_csv: all-jobs-and-companies-2026-11-01-to-2026-11-19.csv (old 11-11 csv kept)
+bounded_consistency_review:
+  checked: '2026-11-19'
+  scope: Batch-seven workplace and proposal consistency; not full company-study review
+  posting_rows: 235
+  unique_identities: 235

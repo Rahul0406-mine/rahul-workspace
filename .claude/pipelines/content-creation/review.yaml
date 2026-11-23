@@ -11,9 +11,9 @@ trigger: draft ends with platform drafts saved, or Rahul asks for a review of a 
 upstream_pipelines:
   - draft
 inputs:
-  - {name: Platform drafts, path: Work/posts/drafts/<date>-<slug>-linkedin.md or Work/posts/drafts/<date>-<slug>-x.md, required: true, made_by: draft}
-  - {name: Spine file with Rahul's rough draft, path: Work/posts/drafts/<date>-<slug>.md, required: true, made_by: draft}
-  - {name: Angle source, path: Second Brain/study/<type>--<slug>.md or a record path named in the angle, required: true, made_by: research or Rahul's work}
+  - {name: Platform drafts, path: Work/content-creation/drafts/<date>-<slug>-linkedin.md or Work/content-creation/drafts/<date>-<slug>-x.md, required: true, made_by: draft}
+  - {name: Spine file with Rahul's rough draft, path: Work/content-creation/drafts/<date>-<slug>.md, required: true, made_by: draft}
+  - {name: Angle source, path: Brain/MACHINE/knowledge/study/<type>--<slug>.md or a record path named in the angle, required: true, made_by: research or Rahul's work}
   - {name: Evidence tiers, path: .claude/docs/human-truth.md, required: true, made_by: Rahul}
 responsible: main session
 skills: []   # de-slop, anti-ai and humanizer run only when Rahul names them; this pipeline never starts them
@@ -33,7 +33,7 @@ steps:
     done_by: main session
     reads:
       - the platform drafts
-      - Work/posts/drafts/<date>-<slug>.md
+      - Work/content-creation/drafts/<date>-<slug>.md
     does: Check that every sentence labelled Rahul's matches the Rough draft section of the spine file word for word, that no two Claude sentences sit next to each other, that Claude's share is under about 40 percent, and that there are no em dashes and no clients or results that do not exist.
     writes: []
     check: Each of these points is listed as passed or as a finding.
@@ -43,21 +43,21 @@ steps:
       - the findings
     does: Write the findings into the Review section at the end of each platform draft, each with the line it concerns and a suggested fix, and set its status to reviewed. Fix nothing in the post itself without Rahul's word.
     writes:
-      - Work/posts/drafts/<date>-<slug>-linkedin.md
-      - Work/posts/drafts/<date>-<slug>-x.md
+      - Work/content-creation/drafts/<date>-<slug>-linkedin.md
+      - Work/content-creation/drafts/<date>-<slug>-x.md
     check: Each platform draft has a filled Review section, status reviewed, and its post text is unchanged.
   - name: Rahul signs off
     done_by: Rahul
     reads:
       - the platform drafts
-    does: Rahul reads the findings, asks for fixes or runs de-slop, anti-ai or humanizer by name, then signs off. Claude then sets the draft status to approved. Rahul posts. After posting, draft-post step 11 moves each posted file to Work/posts/shipped/.
+    does: Rahul reads the findings, asks for fixes or runs de-slop, anti-ai or humanizer by name, then signs off. Claude then sets the draft status to approved. Rahul posts. After posting, draft-post step 11 moves each posted file to Work/content-creation/shipped/.
     writes:
-      - Work/posts/drafts/<date>-<slug>-linkedin.md
-      - Work/posts/drafts/<date>-<slug>-x.md
+      - Work/content-creation/drafts/<date>-<slug>-linkedin.md
+      - Work/content-creation/drafts/<date>-<slug>-x.md
     check: Rahul's sign-off is in the chat and the signed-off draft shows status approved.
 output:
-  - {path: Work/posts/drafts/<date>-<slug>-linkedin.md, format: markdown, versioned: true}
-  - {path: Work/posts/drafts/<date>-<slug>-x.md, format: markdown, versioned: true}
+  - {path: Work/content-creation/drafts/<date>-<slug>-linkedin.md, format: markdown, versioned: true}
+  - {path: Work/content-creation/drafts/<date>-<slug>-x.md, format: markdown, versioned: true}
 approval: Rahul signs off on each draft and posts it himself; Claude never posts.
 failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed.
 done_when: Each platform draft has a Review section and Rahul has signed off.

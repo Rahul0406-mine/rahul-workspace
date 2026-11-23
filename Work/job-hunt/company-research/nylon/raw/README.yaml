@@ -1,0 +1,4 @@
+files:
+  - file: "ashby-board.json"
+    what: "Ashby public posting interface for board nylon, with compensation requested, fetched 2026-11-19. Lists 8 open roles: Talent Lead, Chief of Staff, GTM Engineer (Auckland), Demand Generation Specialist, Sales Development Representative (Auckland), GTM Engineer (Brighton), Marketing Lead (London), Sales Development Representative (Brighton). None shows compensation."
+not_saved: "Web pages were read through the fetch tool, which returns summaries, not raw pages. Page text is not saved here. The institute questionnaire PDF was binary and not readable."

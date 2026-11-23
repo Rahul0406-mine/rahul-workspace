@@ -1,0 +1,35 @@
+checked: "2026-11-19"
+ranking_rule: "Problems ranked only by size and impact (decision 237). No difficulty or Rahul experience lowering."
+findings:
+  - id: tp-f01
+    finding: "Vertical: marketing automation for solopreneurs. Crowded with cheap tools: Buffer from 5 dollars per channel, Predis.ai from 19 dollars, both with AI generation. Tickpop at 49 dollars is priced 2 to 10 times higher for a one-person business."
+    evidence: "observed (rival pricing pages) and inferred"
+  - id: tp-f02
+    finding: "Differentiation claimed: six agents, human approval, no per-seat pricing, South Asia compliance content (PDPA). Buffer Team already offers approval workflows."
+    evidence: "observed and inferred"
+  - id: tp-f03
+    finding: "Funnel is thin: 60 users claimed, one pilot customer, one named testimonial, a free trial with no card that has no end date. The hire is meant to find first paying customers."
+    evidence: "claimed and inferred"
+  - id: tp-f04
+    finding: "Region choice: South Asian solo founders have low willingness to pay 49 to 149 dollars, and card payments and Stripe coverage may limit them. Not proven; no data seen."
+    evidence: "inferred"
+  - id: tp-f05
+    finding: "The posting asks for exactly the system a company with no growth machine needs: attribution across site, product and Stripe, outbound, lifecycle email and WhatsApp, weekly experiments."
+    evidence: "observed (posting)"
+problems_ranked:
+  - rank: 1
+    problem: "Almost no paying customers and no measured funnel; no attribution from signup to channel"
+    size: 5
+    impact: 5
+  - rank: 2
+    problem: "Price (49 dollars) against free or 5 dollar rivals for the same posting job, with credit limits (30 images) that may feel tight"
+    size: 4
+    impact: 5
+  - rank: 3
+    problem: "Free trial has no end date, so activation and conversion pressure is weak"
+    size: 3
+    impact: 4
+  - rank: 4
+    problem: "Integration gaps: X not live, Meta Ads and TikTok coming soon, while rivals cover more channels"
+    size: 3
+    impact: 3

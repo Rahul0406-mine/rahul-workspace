@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+claims:
+- {id: rc-01, statement: 'Company is a wealth technology and managed services provider for financial advisers, not a consulting or custom development shop', source: 'rs-03 rs-05 rs-06', type: observed, state: read}
+- {id: rc-02, statement: 'Posting record domain redblack.com is wrong; it serves a lottery brand. Real domain redblacksoftware.com', source: 'rs-12 rs-05', type: observed, state: read}
+- {id: rc-03, statement: 'Atlanta is the new US headquarters announced 2026-09-02, primary base for North American operations; technology development center in Kochi, India', source: rs-05, type: observed, state: read}
+- {id: rc-04, statement: 'Platform assets claim is 1 trillion dollars plus in 2026; older vendor profile says 825 billion; figures are customer managed assets, not company revenue', source: 'rs-05 rs-06', type: claimed, state: read}
+- {id: rc-05, statement: 'Became standalone after Carlyle bought intelliflo from Invesco; Invesco bought RedBlack in late 2019', source: rs-07, type: 'third party', state: read}
+- {id: rc-06, statement: 'Kitces Research found under 0.5 percent adviser adoption for intelliflo and the article doubts standalone rebalancers survive against bundled platforms', source: rs-07, type: 'third party opinion', state: read}
+- {id: rc-07, statement: 'Role is entry level, supports a RevOps Manager, 0 to 2 years, tools Clay HubSpot Salesforce n8n Make Apollo Gong, Python JavaScript SQL, plus BI tools', source: rs-02, type: observed, state: 'retained text'}
+- {id: rc-08, statement: 'Role exists on the company applicant system; open status on 2026-11-14 not reconfirmed (403); board shows Apply button, posted 2026-11-02', source: 'rs-01 rs-02', type: 'observed for board, inferred for open', state: partial}
+- {id: rc-09, statement: 'Two other Atlanta roles seen: Customer Support Specialist (hybrid, 2026-04-04) and Customer Lifecycle Manager; no other revenue operations, sales or marketing role found', source: 'rs-13 search', type: observed, state: 'search result only'}
+- {id: rc-10, statement: 'Homepage names only two customer quotes (Eton Advisors, Balentine) and no pricing or partner list', source: rs-03, type: observed, state: 'read summary'}
+- {id: rc-11, statement: 'Standalone rebalancers named: Flyer Financial Technologies, SoftPak; all in one rivals Orion, Black Diamond, Advyzon, Morningstar Office; iRebal no longer standalone; Blaze winding down', source: rs-07, type: 'third party', state: read}
+- {id: rc-12, statement: 'CB Insights lists Envestnet, Osyte and FundGuard as top competitors; 2010 article named Tamarac and iRebal', source: 'rs-08 rs-11', type: 'third party excerpt', state: excerpt}
+- {id: rc-13, statement: 'Employee count, revenue, funding round and CRM stack in use are not found', source: none, type: 'not found', state: 'not reached'}

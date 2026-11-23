@@ -1,0 +1,70 @@
+checked: '2026-11-19'
+claims:
+- id: hl-c01
+  claim: Halter is a cattle virtual fencing company (solar collar, towers, app), dairy and beef, in New Zealand, Australia and the United States
+  evidence: observed
+  source: s-01
+- id: hl-c02
+  claim: The GTM Engineer - Planning & Intelligence role is open now, on site in Auckland, published 2026-11-10, pay hidden
+  evidence: observed
+  source: s-02
+- id: hl-c03
+  claim: The role is internal commercial planning, pricing, commissions and tooling work in the GTM Planning and BI team
+  evidence: observed
+  source: s-03, s-02
+- id: hl-c04
+  claim: The posting states no years of experience
+  evidence: observed
+  source: s-03
+- id: hl-c05
+  claim: 220 million dollar Series E at 2 billion valuation, led by Founders Fund, March 2026
+  evidence: claimed, multiple trade outlets, no primary statement read
+  source: s-04
+- id: hl-c06
+  claim: More than 1 million collars on more than 2,000 farms; 22 United States states; under 10 percent New Zealand penetration
+  evidence: claimed, company statements as reported
+  source: s-04, s-06
+- id: hl-c07
+  claim: More than 200 new roles planned, mainly product, engineering and customer facing in Auckland
+  evidence: claimed
+  source: s-04
+- id: hl-c08
+  claim: The board lists 265 roles; 122 in Sales and Account Management; 20 in Commercial Strategy, Operations and Marketing
+  evidence: observed
+  source: s-02
+- id: hl-c09
+  claim: "Revenue operations hiring is multi country: Revenue Operations Manager in Auckland and in Buenos Aires (both 2026-10-08), Finance Systems Analyst (2026-10-01), Lifecycle Marketing Specialist (2026-10-14), Growth Engineer - Website (2026-07-28)"
+  evidence: observed
+  source: s-02
+- id: hl-c10
+  claim: Halter's chief executive names inertia (not changing anything) as the main competitor, and names Merck's Vence and Grazemate
+  evidence: claimed
+  source: s-06
+- id: hl-c11
+  claim: Pricing is hardware plus subscription; figures (72 dollars per collar per year; 5 to 9 dollars per cow per month) are unconfirmed
+  evidence: claimed, weak
+  source: s-08
+- id: hl-c12
+  claim: Revenue and annual recurring revenue are not disclosed; third party estimates conflict
+  evidence: observed (conflict), unknown (truth)
+  source: s-07
+- id: hl-c13
+  claim: Halter says the value case is up to 20 percent higher land productivity, and farmer reported labour saving of about 3 hours a day
+  evidence: claimed, not independently verified
+  source: s-06, s-01
+- id: hl-c14
+  claim: "Reliability is a stated risk: at a thousand animals a 1 percent failure rate leaves ten animals out"
+  evidence: claimed, chief executive
+  source: s-06
+- id: hl-c15
+  claim: Halter is office first; the careers page mentions sponsoring work visas and relocation assistance in general
+  evidence: observed
+  source: s-03, s-09
+- id: hl-c16
+  claim: Halter says it has never sold farmer data
+  evidence: claimed
+  source: s-01
+- id: hl-c17
+  claim: Board shows territory manager, regional sales lead and business development executive roles marked Remote in Australia and the United States, so field sales is distributed while the planning role is on site
+  evidence: observed
+  source: s-02

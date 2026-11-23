@@ -1,0 +1,33 @@
+checked: '2026-11-14'
+reached:
+- Company blog front page, ten most recent titles, no dates or authors except the featured one (s-06)
+- Spark announcement post dated 2026-06-22 by Hubert Palan (s-05)
+not_reached:
+- Company and chief executive posts on LinkedIn and X
+- Newsletter, podcast, webinar recordings (a webinar on June 30 was advertised, no date year shown)
+- Customer story pages beyond home page excerpts
+blog_pattern:
+  titles_seen:
+  - Introducing Productboard Spark: The First Agentic Product System
+  - How to Build a Customer Feedback Loop With Sales, CS, and Support
+  - MCP for Product Teams
+  - How Product Leaders Keep Quality Consistent Across Teams
+  - Customer Feedback at Scale
+  - Why Focus Still Wins (Hubert Palan on product strategy in an AI driven market)
+  - Why Most GenAI Tools Fail at Customer Feedback Analysis
+  - Next-Gen Product Tools: How AI Is Reshaping the PM Workflow
+  - How to Trust AI Outputs in Product Management
+  - What Is Organizational Product Memory
+  read: Topic mix is thought leadership for product leaders plus Spark framing (organisational memory, trust in AI outputs, Model Context Protocol). Cadence cannot be measured, the page shows no dates; 48 pages suggests several hundred posts (estimate).
+  label: observed titles, inferred reading
+messages_the_company_repeats:
+- Everyone who builds product, not only product managers
+- Outputs are traceable to sources; no hallucinations (claim, no independent test)
+- AI native rebuild of the whole product
+what_gtm_engineer_can_write_about:
+- How an agent that reads customer feedback can be wired into sales and customer success handoffs (as a design, not a claim about Productboard internals)
+- Eval driven checks on go to market agents (the posting itself names evals and clean model inputs)
+- Credit and usage based pricing signals feeding account routing
+what_not_to_claim: any knowledge of Productboard's internal systems, headcount or layoff details beyond the cited reports; any link between this role and the layoffs stated as fact.
+gaps_for_rahul_content:
+- The company posts almost nothing public on its own go to market machine; a built example of the data hygiene and signal routing the posting describes would be distinctive.

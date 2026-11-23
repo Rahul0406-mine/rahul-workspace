@@ -1,0 +1,55 @@
+checked: "2026-11-19"
+sources:
+  - id: s01
+    url: "https://roameris.com"
+    read: "full page text"
+    note: "company claim"
+  - id: s02
+    url: "https://www.roameris.com/about"
+    read: "full"
+    note: "founder, numbers, claimed"
+  - id: s03
+    url: "https://www.roameris.com/solutions"
+    read: "full"
+    note: "services"
+  - id: s04
+    url: "https://www.roameris.com/blog"
+    read: "excerpt only"
+    note: "one post, August 2026"
+  - id: s05
+    url: "https://www.roameris.com/blog-feed.xml"
+    read: "full"
+    note: "one post, 2026-08-15"
+  - id: s06
+    url: "whois roameris.com"
+    read: "registry fields"
+    note: "created 2026-08-12"
+  - id: s07
+    url: "https://www.linkedin.com/jobs/view/4489135566"
+    read: "redirect page only"
+    note: "expired redirect"
+  - id: s08
+    url: "https://www.linkedin.com/company/roameris/"
+    read: "not reached, HTTP 403"
+    note: "not read"
+  - id: s09
+    url: "https://bettsrecruiting.com/blog/top-10-recruiting-agencies-for-gtm-engineers-in-tech/"
+    read: "search excerpt only"
+    note: "rival firm list, an interested source"
+  - id: s10
+    url: "https://talentfoot.com/?p=38235"
+    read: "search excerpt only"
+    note: "rival, self-reported figures"
+  - id: s11
+    url: "https://rockettalent.co/roles/gtm-engineer-recruiting/"
+    read: "search excerpt only"
+    note: "rival, self-description"
+  - id: s12
+    url: "web search for Roameris"
+    read: "results"
+    note: "no independent coverage of Roameris found; results were about an unrelated roaming app named Roamer"
+not_reached:
+  - "LinkedIn company page, posts and the original posting description"
+  - "X account, founder profile posts"
+  - "Any client company the search was for"
+  - "Independent reviews, funding or registry records of the firm"

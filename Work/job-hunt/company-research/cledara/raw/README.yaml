@@ -1,0 +1,3 @@
+checked: '2026-11-14'
+files: []
+not_saved: 'Worker guard allowed writes only in the Building folder and the page reader returned summaries, so full page text was not saved. Pages read through the free page reader: Workable posting, careers page, homepage, pricing page, about page, blog index. Search excerpts only: funding, rivals, news. The posting record was read from Work/job-hunt/job-postings/current-postings.jsonl (company key cledara).'

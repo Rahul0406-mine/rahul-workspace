@@ -1,0 +1,113 @@
+questions:
+- id: where-is-role-board
+  question: Is there an employer own board page for this role, and is it still open?
+  reason_it_matters: Decides whether the posting text and rules are confirmed.
+  decision_affected: Decides whether the posting text and rules are confirmed.
+  likely_source: Employer site, JOIN, LinkedIn company jobs
+  attempts: Company site careers link 404; JOIN says no open positions; role open on LinkedIn on 2026-11-11 with
+    122 applicants
+  current_answer: Company site careers link 404; JOIN says no open positions; role open on LinkedIn on 2026-11-11
+    with 122 applicants
+  status: partly answered
+  next_action: Open LinkedIn company jobs tab if needed
+  stop_reason: Employer own page not found after three attempts; LinkedIn copy used and marked unconfirmed
+- id: pay
+  question: What does the role pay?
+  reason_it_matters: Pay band tag and whether it is workable.
+  decision_affected: Pay band tag and whether it is workable.
+  likely_source: Posting text, employer, Levels-type data
+  attempts: Not stated in posting; radar figure unsourced
+  current_answer: Not stated in posting; radar figure unsourced
+  status: unresolved
+  next_action: None possible without contact; do not contact (decision 223)
+  stop_reason: 'Private; stop reason: no public source'
+- id: remote-or-onsite
+  question: Is the role remote or on-site, and from which countries?
+  reason_it_matters: Eligibility for Rahul, an India based candidate.
+  decision_affected: Eligibility for Rahul, an India based candidate.
+  likely_source: Posting text
+  attempts: Posting text says on-site Berlin; aggregators say Remote
+  current_answer: Posting text says on-site Berlin; aggregators say Remote
+  status: answered with conflict
+  next_action: Treat posting text as owning source
+  stop_reason: Visa and relocation not stated
+- id: revenue-and-size
+  question: What are real revenue, team size and funding?
+  reason_it_matters: Decides how much the founders can spend and how fast they can change.
+  decision_affected: Decides how much the founders can spend and how fast they can change.
+  likely_source: Press, trackers, founder posts
+  attempts: Claims differ (7 figures to multi-million, 4 to 9 people); no funding found
+  current_answer: Claims differ (7 figures to multi-million, 4 to 9 people); no funding found
+  status: partly answered
+  next_action: None free; private figures
+  stop_reason: 'Stop reason: private facts'
+- id: activation-funnel
+  question: What share of free trial signups reach first valid enrichment and later pay?
+  reason_it_matters: Decides whether the activation problem is the biggest leak.
+  decision_affected: Decides whether the activation problem is the biggest leak.
+  likely_source: Company data only
+  attempts: Not public; posting says signups quietly disappear
+  current_answer: Not public; posting says signups quietly disappear
+  status: unresolved
+  next_action: None without company data
+  stop_reason: Private evidence; blocks a firm solution, allows a bounded case
+- id: trial-contents
+  question: Does the free trial include Connect Intelligence and mobile enrichment?
+  reason_it_matters: Decides what a trial user can reach in 50 credits.
+  decision_affected: Decides what a trial user can reach in 50 credits.
+  likely_source: Pricing page, docs, FAQ
+  attempts: Pricing table lists Connect Intelligence on Pro and Enterprise only; trial plan not stated
+  current_answer: Pricing table lists Connect Intelligence on Pro and Enterprise only; trial plan not stated
+  status: partly answered
+  next_action: Doc pages; creating an account is not allowed
+  stop_reason: Account creation is out of scope
+- id: inbound-volume-and-routing
+  question: How much inbound arrives and how is it routed today?
+  reason_it_matters: Decides whether routing is a real bottleneck.
+  decision_affected: Decides whether routing is a real bottleneck.
+  likely_source: Founder post, posting
+  attempts: Founder says inbound comes faster than it can be routed; no numbers
+  current_answer: Founder says inbound comes faster than it can be routed; no numbers
+  status: unresolved
+  next_action: None without company data
+  stop_reason: Private
+- id: clay-dependence
+  question: How much of signup and revenue comes through Clay and agencies?
+  reason_it_matters: Decides channel concentration risk.
+  decision_affected: Decides channel concentration risk.
+  likely_source: Company pages, case studies
+  attempts: 42 percent agencies claimed; Clay share unknown
+  current_answer: 42 percent agencies claimed; Clay share unknown
+  status: partly answered
+  next_action: None free
+  stop_reason: Private
+- id: competitor-pages
+  question: Do competitors own pages confirm price and waterfall rules?
+  reason_it_matters: Fair comparison.
+  decision_affected: Fair comparison.
+  likely_source: Competitor sites
+  attempts: FullEnrich, Clay, Apollo own pages read; Lusha, Dropcontact, Prospeo not opened
+  current_answer: FullEnrich, Clay, Apollo own pages read; Lusha, Dropcontact, Prospeo not opened
+  status: partly answered
+  next_action: Open Lusha and Dropcontact pages
+  stop_reason: Not needed for the problem choice; marked snippet only
+- id: landbase-relationship
+  question: What is the Landbase relationship?
+  reason_it_matters: Decides how much the AI claims matter.
+  decision_affected: Decides how much the AI claims matter.
+  likely_source: Both companies press
+  attempts: Both mention the lab; nature not stated
+  current_answer: Both mention the lab; nature not stated
+  status: unresolved
+  next_action: Search Landbase press again
+  stop_reason: Low decision weight
+- id: contact-rule-and-channel
+  question: How should an application be sent, and is contact allowed?
+  reason_it_matters: Obeying the contact rule.
+  decision_affected: Obeying the contact rule.
+  likely_source: Posting text
+  attempts: Text says send two things; channel not stated; no prohibition
+  current_answer: Text says send two things; channel not stated; no prohibition
+  status: partly answered
+  next_action: Posting Apply button on LinkedIn
+  stop_reason: Applications deferred anyway

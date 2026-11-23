@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+tests:
+- {against: af-01, challenge: 'Word of mouth may be a strength: referrals close executive search better than systems.', result: 'stands as a risk, weakened; growth three times in a year suggests it works', change: 'rank kept, confidence medium'}
+- {against: af-02, challenge: 'Separate brands are deliberate (multi-brand model, pulse2).', result: 'stands only as a data-sharing question, not a flaw', change: 'wording softened'}
+- {against: af-05, challenge: 'The role may simply be filled or posted on a board not searched.', result: 'cannot be refuted; unverified is the honest state', change: 'verdict stays needs clarification'}
+- {against: av-11, challenge: 'Earlier pull tools Segment and Stripe contradict a services group.', result: 'treated as noise', change: 'not used'}

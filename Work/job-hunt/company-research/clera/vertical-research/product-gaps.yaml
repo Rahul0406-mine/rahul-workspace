@@ -1,0 +1,21 @@
+checked: '2026-11-19'
+note: "Gaps are hypotheses from public pages and excerpts, not proven company failures. Ranked by size and impact only (decision 237)."
+gaps:
+- id: cl-g01
+  gap: "Identity ambiguity on the hiring board: postings under the Clera name describe other companies, so candidates and buyers cannot see who employs them. Trust and conversion cost."
+  label: observed text, inferred effect
+- id: cl-g02
+  gap: "Inconsistent public traction figures (600, 700, 900 startups; 80,000, 85,000, 253,073 candidates) weaken credibility with startups deciding whether to pay on hire."
+  label: observed inconsistency
+- id: cl-g03
+  gap: "Business model and pricing are not on the company's own pages; the 15 percent fee comes only from a third party comparison."
+  label: observed absence
+- id: cl-g04
+  gap: "Little independent proof: no customer reviews, case studies or placement counts found in the pages reached; examples cite employer names for candidates (Stripe, Ramp, Linear, OpenAI) without numbers."
+  label: claimed, excerpt
+- id: cl-g05
+  gap: "Rivals are well funded and similar (Jack and Jill) and publish comparison pages that shape search results for Clera's category."
+  label: claimed, excerpts
+- id: cl-g06
+  gap: "Geographic spread (San Francisco, Berlin, Munich, Singapore, remote) with a thin early stage team may stretch local sales and recruiter capacity."
+  label: inferred from board index

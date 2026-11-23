@@ -1,0 +1,31 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is closed
+  attack: The Keka page may hide a role from anonymous viewers while it is still open, and an aggregator can lag
+  result: Three signals agree (Keka message, workspace 404 on 2026-11-11, both aggregator copies say no longer accepting) and the company careers page has no such role. The Weekday copy and the Indeed page were not read, so a live repost elsewhere is not excluded.
+  status: holds, caveat
+- conclusion: This is a performance marketing role, not a go to market engineering role
+  attack: The title says GTM Engineer and nice to have items include automation and SQL
+  result: Both copies centre on Meta Ads, bids, budget and return on ad spend; automation is optional. A hidden engineering scope is possible but not evidenced.
+  status: holds, inferred
+- conclusion: Techdome is a software services company
+  attack: The role is marketing, so the company might be a marketing agency
+  result: Own homepage, about page and careers list (engineering heavy) agree; the marketing role serves the company's own growth. Marketing agency reading rejected.
+  status: holds
+- conclusion: Pay is probably below 60,000 US dollars a year
+  attack: No pay stated; Indian software services pay varies; performance linked pay might raise it
+  result: Cannot support. The only stated pay on the careers page is a low accountant salary, which is not comparable. Left unknown.
+  status: unknown
+- conclusion: Techdome has no external funding
+  attack: Absence on its own site is weak; no funding database was read
+  result: Cannot confirm either way. Left as not found.
+  status: unresolved
+- conclusion: Rahul is a poor fit now
+  attack: Location is India and does not reject (decision 207); the experience bar may be negotiable; automation interest exists
+  result: The asked 2.5 years of paid media and no marketing background are real gaps; the posting is closed. Fit is low today, no case for effort unless a different Techdome role appears.
+  status: holds
+- conclusion: Techdome is attractive to work for
+  attack: Awards are self reported; no employee reviews were reached
+  result: Unknown.
+  status: unknown

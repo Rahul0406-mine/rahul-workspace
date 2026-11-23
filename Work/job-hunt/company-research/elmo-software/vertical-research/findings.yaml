@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+findings:
+- {id: f-01, finding: The brief and the posting record say ELMO is listed. It is not. It was taken private by K1 Investment Management in February 2023. Treat it as a private equity owned scale-up, evidence: claimed by several sources, claims: el-06, el-08}
+- {id: f-02, finding: The role is open and was posted nine days before the check; closing date 26 December 2026. Application goes through an account on the portal, evidence: observed, claims: el-01, el-02}
+- {id: f-03, finding: The posting is unusually specific about the problem (signals in disconnected tools reach reps as noise) and about success measures, and it names who approves what. This is a well scoped role for a first GTM Engineer in a new business team, evidence: observed, claims: el-18, el-19}
+- {id: f-04, finding: The closest rival by directory and by size of funding is Employment Hero, privately funded to just under 2 billion dollars. ELMO sells to the same mid-sized Australian buyer, evidence: claimed, claims: el-14, el-15}
+- {id: f-05, finding: ELMO's own public message is artificial intelligence plus a connected HR and payroll data foundation. The posting asks for the same idea applied to sales, evidence: claimed, claims: el-09, el-13}
+- {id: f-06, finding: Review sentiment is mostly positive (Capterra 4.5 from 248); the few complaints name the HR to payroll data handoff and speed, evidence: claimed, snippet, claims: el-16, el-17}
+forcing_questions:
+- question: What does the category believe that may be false?
+  answer: That one platform for HR and payroll wins because data is shared. Reviewers still report data not transferring. Hypothesis, not tested.
+- question: Where is everyone blind?
+  answer: Public sources say nothing about how ELMO wins new business (channels, win rates, sales cycle); only the posting hints at it.
+- question: Which pains does nobody appear to build for?
+  answer: Not found in the sources searched (six searches); not concluded.

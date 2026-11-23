@@ -1,0 +1,62 @@
+checked: '2026-11-14'
+claims:
+- id: cx-c01
+  claim: The GTM Automation Engineer role is open now
+  evidence: observed, Greenhouse board lists it on 2026-11-14, published 2026-11-05
+  source: s-01, s-02
+- id: cx-c02
+  claim: The role is hybrid in Los Angeles (Playa Vista), not remote and not stated as fully onsite
+  evidence: observed, posting text 'hybrid in Los Angeles'; days in office unknown
+  source: s-01
+- id: cx-c03
+  claim: Base pay 110,000 to 150,000 US dollars plus bonus and equity
+  evidence: observed
+  source: s-01
+- id: cx-c04
+  claim: Crexi is a commercial real estate marketplace and data platform (not another vertical)
+  evidence: observed, home page, about page and posting agree
+  source: s-03, s-04, s-01
+- id: cx-c05
+  claim: Crexi has more than 1 trillion dollars in transactions facilitated and more than 2 million monthly active users
+  evidence: claimed, company; LinkedIn page gives different figures (2.74 trillion, 23 million yearly users)
+  source: s-04, s-10, s-12
+- id: cx-c06
+  claim: About 420 to 500 employees, shrinking about 6 percent a year per aggregator
+  evidence: claimed, conflicting
+  source: s-05, s-10, s-12, s-13
+- id: cx-c07
+  claim: Total funding about 110 million dollars, last round April 2024, no 2026 round
+  evidence: claimed, directory; only 2020 round has a company release
+  source: s-13, s-14, s-15
+- id: cx-c08
+  claim: Crexi launched five embedded AI tools on May 13, 2026, with Create public May 18
+  evidence: observed, company press release text
+  source: s-06, s-07
+- id: cx-c09
+  claim: Vault cuts underwriting and comparable work from 30 minutes to 2 minutes per document
+  evidence: claimed, company, no method shown
+  source: s-06
+- id: cx-c10
+  claim: The marketplace produces first party activity (searches, listing views, saved properties, auction participation) that the role turns into signals
+  evidence: claimed, posting
+  source: s-01
+- id: cx-c11
+  claim: Crexi is in litigation with CoStar, trial date not set, antitrust counterclaims revived
+  evidence: observed (court opinion, Reuters); copying allegations are CoStar's claims
+  source: s-16, s-17, s-19
+- id: cx-c12
+  claim: Sales makes up about 45 percent of staff
+  evidence: claimed, aggregator computation on 423 profiles
+  source: s-12
+- id: cx-c13
+  claim: Customers report quote only pricing and contract auto-renewal complaints
+  evidence: claimed, review excerpts, small unverified sample
+  source: s-25, s-26
+- id: cx-c14
+  claim: Employee sentiment is mixed (3.9 overall, 3.1 for the Playa Vista office, one harsh recent sales review)
+  evidence: claimed, anonymous
+  source: s-20, s-21
+- id: cx-c15
+  claim: India eligibility for this role
+  evidence: unknown, no source
+  source: s-01

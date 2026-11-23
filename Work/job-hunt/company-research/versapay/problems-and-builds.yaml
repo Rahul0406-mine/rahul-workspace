@@ -1,0 +1,30 @@
+checked: '2026-11-14'
+ranking_rule: size plus impact; ties to impact then size; evidence label shown, never changes rank (decision 237). Scores describe stakes if the problem is material, not demonstrated loss.
+problems:
+- {rank: '1', problem: 'Inbound demand (form fills, demo requests, event leads, rival comparison visitors) may wait too long before a rep touch because routing, matching and alerts are not yet automated end to end', size: '5', impact: '5', label: inferred, claims: 'vc-04 vc-06 vc-09', size_reason: 'Sales led with no public price, so every prospect enters through a lead', impact_reason: 'Response time and untouched leads move pipeline directly', disproof: 'Routing and service levels already exist and response time is already minutes'}
+- {rank: '2', problem: 'Reps, SDRs, marketers and customer success managers may spend large amounts of time on manual research, data entry, call notes and CRM cleanup', size: '4', impact: '4', label: 'inferred from posting', claims: 'vc-04 vc-05 vc-17', size_reason: 'Touches every revenue role', impact_reason: 'Hours returned and data quality drive forecast and conversion', disproof: 'Existing tooling already writes call summaries and handles duplicates'}
+- {rank: '3', problem: 'Buyer and account signals (target account visits, event engagement, champion job changes, renewal and expansion triggers) may not yet become tasks for the right owner', size: '4', impact: '4', label: inferred, claims: 'vc-04 vc-06', size_reason: 'Applies to new business and the installed base of 10,000 customers (claimed)', impact_reason: 'Expansion and renewal are cheaper than new logos', disproof: 'Signals are already routed through the sales engagement tool'}
+- {rank: '4', problem: 'Rival comparison searches (HighRadius, Billtrust, Gaviti and others) may reach buyers before Versapay does', size: '4', impact: '3', label: 'observed pages, inferred effect', claims: 'vc-14 vc-15', size_reason: 'Evaluation stage for every buyer who researches', impact_reason: 'Share of demand unmeasured', disproof: 'Own comparison pages already rank well'}
+- {rank: '5', problem: 'Customers and prospects see conflicting scale figures (payments volume $170B, $257B, $300B+; headcount 374 versus 400+)', size: '2', impact: '3', label: observed conflicts, claims: 'vc-07 vc-08', size_reason: 'One trust signal', impact_reason: 'Weakens headline claims', disproof: 'Differences are dated growth or definitions'}
+- {rank: '6', problem: 'Payment edge cases (non US dollar support, technical difficulties) and slow support appear in reviews and may weigh on conversion and renewal', size: '3', impact: '3', label: observed in summaries, inferred effect, claims: 'vc-13', size_reason: 'Subset of reviewers', impact_reason: 'Reference and renewal risk; not controlled by a GTM role', disproof: 'Fixes shipped since; counts small'}
+- {rank: '7', problem: 'A data and enrichment platform may be chosen without a measured baseline of current data coverage and accuracy', size: '3', impact: '3', label: inferred from conditional Clay wording, claims: 'vc-04', size_reason: 'One tooling decision', impact_reason: 'Spend and rollout effort', disproof: 'Coverage is already measured'}
+builds:
+- problem_rank: '1'
+  name: Speed to lead audit and routing simulator
+  what_it_is: 'A public, synthetic version: a script that takes lead form events and meeting requests, matches lead to account, applies qualification and routing rules, measures time to first touch, and raises alerts when service levels are missed, with a log and a holdout. Labelled synthetic since no company data is available.'
+  decision: 'Which leads go to which owner and what happens when no one responds'
+  current_workflow: unknown; likely Salesforce routing plus manual follow up
+  access: 'Level one needs company data. Level two: public form and booking page timings, if a demo request can be observed (Rahul step, no submission without his say). Level three: synthetic events.'
+- problem_rank: '2'
+  name: Hours saved ranking for manual revenue tasks
+  what_it_is: 'A survey and time log template plus a small ranked output: task, role, frequency, minutes, fix, hours returned a month; a reference of how the baseline for the first 30 days would be measured.'
+  decision: 'Which fix to build first'
+  current_workflow: unknown
+  access: 'Level three: synthetic example, labelled.'
+- problem_rank: '3'
+  name: Signal to action brief for renewal and expansion
+  what_it_is: 'Rules that turn target account website visits, champion job changes and renewal dates into a task or account brief with reasons and a stop switch; written back to a Salesforce style record. Prototype in n8n with synthetic data.'
+  decision: 'Who gets alerted and with what context'
+  current_workflow: unknown
+  access: 'Level three: synthetic.'
+evidence_decision: 'Build proposals are conditional on the problems surviving. No build is justified by evidence beyond the posting; all are drafts for Rahul.'

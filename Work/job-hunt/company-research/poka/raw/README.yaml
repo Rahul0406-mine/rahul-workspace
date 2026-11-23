@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+note: 'No raw dumps saved by this worker (worker may write only inside Building). Greenhouse board listing was read live and summarised below. Posting text is kept in posting-snapshot.md.'
+greenhouse_board_listing_2026-11-14:
+  source: https://boards-api.greenhouse.io/v1/boards/poka/jobs
+  total_jobs: 3
+  jobs:
+    - {id: 6219400004, title: Customer Success Manager, location: Atlanta, updated: '2026-10-09'}
+    - {id: 6242198004, title: GTM Engineer, location: Canada (East), updated: '2026-11-03'}
+    - {id: 6251947004, title: Implementation Delivery Consultant, location: Atlanta, updated: '2026-11-09'}

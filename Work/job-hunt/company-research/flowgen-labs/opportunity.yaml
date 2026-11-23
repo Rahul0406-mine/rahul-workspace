@@ -1,0 +1,31 @@
+company_key: flowgenlabs
+role: GTM Engineer
+posting_id: jobs.ashbyhq.com:1d74d7b8-c52f-42cf-a87a-9eb5c22e3fb0
+apply_url: https://jobs.ashbyhq.com/FlowGen%20Labs/1d74d7b8-c52f-42cf-a87a-9eb5c22e3fb0
+application_url: https://jobs.ashbyhq.com/FlowGen%20Labs/1d74d7b8-c52f-42cf-a87a-9eb5c22e3fb0/application
+checked: '2026-11-14'
+open_now:
+  answer: yes
+  evidence: the Ashby job board interface lists the role with isListed true and publishedAt 2026-11-09T23:48:20Z; the application address returns HTTP 200 (observed)
+  not_reached: the application form fields (the form renders by script)
+location: 'San Francisco, California, in person (posting says "Location, In person, San Francisco Bay Area"); board workplace type OnSite'
+employment: full time
+pay:
+  quote: "Total Compensation: $150,000–$250,000 per year, including base salary and equity. The final package will depend on experience and scope."
+  note: total including equity, base alone not stated; the range overlaps the accepted band of 60k to 150k at its low end
+visa:
+  exact_line: "Visa support and sponsorship available"
+  location_in_posting: last bullet under LOGISTICS (observed, Ashby description, 2026-11-14)
+  limit: the line does not say which visas, whether it applies to candidates abroad or to relocation, or whether it covers new hires from outside the United States
+india_eligibility: unknown, no source says
+experience_asked: "1+ years building software or technical systems in GTM engineering, growth engineering, revenue operations, sales engineering, or a closely related role. A track record of shipping useful systems matters more than a specific title."
+tools_named: Python, TypeScript, SQL, CRMs, enrichment providers, outbound platforms, large language models, evaluations
+proof_of_work_asked: not stated
+contact_rule: not stated in the posting; no outreach in this pass
+red_flags:
+  - in person only; remote not offered
+  - asks for 1+ years in a GTM or adjacent role, which Rahul does not have
+  - strong Python and TypeScript, strong SQL, production code standards
+  - total pay includes equity of unknown size
+fit_notes: title is a core GTM Engineer match; the work is a real engineering role at a small enterprise AI company (build pipelines, enrichment, scoring, agents, CRM sync). Location does not reject the role.
+other_open_roles_same_board: Strategic AI Partnerships Lead, SAP Functional Consultant, SAP Technical Lead, Staff Software Engineer, Founding Research Engineer, AI Strategist, Forward Deployed Engineer, Chief of Staff Founder's Office, Strategic Account Executive, Founding Account Executive (all San Francisco, onsite, published 2026-11-09)

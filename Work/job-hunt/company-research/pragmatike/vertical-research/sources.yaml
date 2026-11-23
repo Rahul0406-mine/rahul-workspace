@@ -1,0 +1,37 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://www.pragmatike.com/
+  what: Pragmatike home page, read in full (text saved raw/pragmatike-home-2026-11-19.txt)
+  status: read
+- id: s-02
+  url: https://www.pragmatike.com/business
+  what: Pragmatike employer page with pricing table
+  status: read, fetch summary only
+- id: s-03
+  url: https://jobgether.com/company/pragmatike/profile
+  what: Jobgether profile and Built In job listings for Pragmatike (founded 2022, Paris, small headcount)
+  status: search excerpts only
+- id: s-04
+  url: https://jobs.ashbyhq.com/pragmatike/ab6d458d-545c-4fb3-a93d-0bde67be11d3
+  what: Ashby board api (52 postings) and the GTM, SDR, Account Executive and Research Engineer descriptions
+  status: read in full, raw/ashby-board-api-2026-11-19.json
+- id: s-05
+  url: https://gtm-engineer-jobs.com/jobs/pragmatike-gtm-engineer-pacific-time-ab6d458d
+  what: Aggregator page, HTTP 200, short summary
+  status: read
+- id: s-06
+  url: https://fourweekmba.com/ai-hud-opens-datavendor-so-companies-can-sell-private-ai-data/
+  what: DataVendor by HUD coverage, plus search excerpts from aitrainer.work and a DEV post
+  status: excerpt only, page returned 403
+- id: s-07
+  url: https://www.extruct.ai/data-room/ai-training-data-marketplaces/
+  what: Directory of AI training data marketplaces with funding (vendor directory, interested)
+  status: read via fetch summary
+not_reached:
+- Client company name (never stated)
+- Pragmatike LinkedIn, Crunchbase, French registry, founders
+- Reviews of Pragmatike as an agency
+- Singapore Time GTM Engineer country list
+- Application form fields
+- LinkedIn and X of the client

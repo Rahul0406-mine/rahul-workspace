@@ -1,0 +1,46 @@
+checked: '2026-11-15T15:50:04'
+coverage: Owning-source rival offer pass plus explicit blocked or recalled candidates; current pricing, funding
+  and stage details incomplete.
+alternatives:
+- name: Xerox
+  offer: Print equipment, workflow and workplace services
+  source: https://www.xerox.com/en-us
+  label: claimed
+  similarity: Product peer in selected lines; broad public company stage comparison unsuitable
+  funding: not checked
+- name: Ricoh
+  offer: Print and digital business services
+  source: https://www.ricoh-usa.com/en
+  label: claimed
+  similarity: Product peer in selected lines; broad public company stage comparison unsuitable
+  funding: not checked
+- name: Canon U.S.A.
+  offer: Business print and related equipment
+  source: https://www.usa.canon.com/
+  label: claimed
+  similarity: Selected product lines overlap; not every parent product competes
+  funding: not checked
+- name: Brother
+  offer: Business print and labelling products
+  source: https://www.brother-usa.com/
+  label: claimed
+  similarity: Partial office-device overlap; narrower than whole service portfolio
+  funding: not checked
+- name: HP
+  offer: Print and workplace candidate
+  source: https://www.hp.com/us-en/printers
+  label: unknown
+  similarity: Attempted route returned not found; no fresh feature comparison
+  funding: not checked
+- name: Existing managed-services supplier
+  offer: Customer technology and support provider
+  source: null
+  label: inferred
+  similarity: Service-budget substitute; depends on product line
+  funding: not checked
+- name: Internal technology team
+  offer: Customer-operated infrastructure and workflows
+  source: null
+  label: inferred
+  similarity: Substitute in some services; may still buy Konica devices
+  funding: not checked

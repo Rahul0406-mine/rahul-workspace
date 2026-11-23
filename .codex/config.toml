@@ -1,0 +1,35 @@
+[mcp_servers.composio]
+url = "https://backend.composio.dev/tool_router/trs_jQmljIQeyf3W/mcp"
+
+[mcp_servers.composio.env_http_headers]
+x-api-key = "COMPOSIO_API_KEY"
+
+[mcp_servers.context7]
+command = "npx"
+args = [
+    "-y",
+    "@upstash/context7-mcp",
+]
+
+[mcp_servers.exa]
+url = "https://mcp.exa.ai/mcp"
+
+[mcp_servers.exa.env_http_headers]
+x-api-key = "EXA_API_KEY"
+
+[mcp_servers.sequential-thinking]
+command = "npx"
+args = [
+    "-y",
+    "@modelcontextprotocol/server-sequential-thinking",
+]
+
+[mcp_servers.sgai]
+url = "https://mcp.scrapegraphai.com/mcp"
+
+[mcp_servers.sgai.env_http_headers]
+X-API-Key = "SGAI_API_KEY"
+
+[mcp_servers.tavily]
+url = "https://mcp.tavily.com/mcp/"
+bearer_token_env_var = "TAVILY_API_KEY"

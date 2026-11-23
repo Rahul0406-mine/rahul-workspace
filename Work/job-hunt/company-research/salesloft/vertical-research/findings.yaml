@@ -1,0 +1,33 @@
+checked: '2026-11-19'
+note: Problems ranked by size and impact on the company only (decision 237). All are conditional risks, not proven failures. Rahul's experience never lowers a rank.
+findings:
+- id: sl-f01
+  rank: 1
+  problem: Two products, two data models and several acquired brands (Salesloft, Clari, Drift, Groove) must become one Predictive Revenue System while the company double-bets on research spend
+  size: 5
+  impact: 5
+  evidence: inferred; release says one dataset and unified system, but login menu still lists separate products and the role stack names Salesloft and Clari as separate systems to integrate (sl-c05, sl-c11)
+- id: sl-f02
+  problem: The company's own go-to-market data is split across many tools (Salesforce, Marketo, LeanData, ZoomInfo, 6sense, 1mind, Tines, Snowflake, Databricks) with no dedicated owner until this first hire
+  rank: 2
+  size: 4
+  impact: 5
+  evidence: observed in posting; the inference that no owner existed rests on the phrase first dedicated GTM Engineer (sl-c04)
+- id: sl-f03
+  problem: Integration debt and staff turnover after the merger may slow roadmap and trust (layoff notices at Clari in 2026; unverified claim of recurring cuts)
+  rank: 3
+  size: 4
+  impact: 4
+  evidence: claimed by trackers, not primary (sl-c09, sl-c10)
+- id: sl-f04
+  problem: Revenue intelligence and sales engagement are being absorbed by customer relationship management vendors and by Gong and Outreach, so differentiation must come from the unified dataset and agents
+  rank: 4
+  size: 5
+  impact: 3
+  evidence: inferred from competitor list (competitors-long-list.yaml), vendor blog sources interested
+- id: sl-f05
+  problem: Marketing claims (97 percent forecast accuracy, 60 percent faster close) have no stated method, so they cannot be used as proof by the company's own marketing team
+  rank: 5
+  size: 2
+  impact: 3
+  evidence: observed absence of method on homepage (sl-c12)

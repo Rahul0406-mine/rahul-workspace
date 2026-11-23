@@ -1,0 +1,17 @@
+checked: '2026-11-14'
+note: 'Free WebSearch and WebFetch only; no Tavily spend. read = page opened in full by the reader; excerpt = search excerpt only; blocked = not reached. NOT reached: G2, Capterra, Trustpilot pages (excerpts only), Reddit, Hacker News, X and LinkedIn feeds, YouTube, the application form, Pline product page and documentation, Crunchbase, any pricing page, any Nepal company registry, rival pricing pages, case studies. Queries: company funding and size; reviews; competitors; pline launch.'
+sources:
+- {id: gs-01, url: 'https://grepsr.zohorecruit.com/jobs/Careers/732393000007528001/AI-GTM-Engineer-Artificial-Intelligence-Go-to-Market', what: employer posting page (embedded record), state: read}
+- {id: gs-02, url: 'https://grepsr.zohorecruit.com/jobs/Careers', what: employer job board, state: read}
+- {id: gs-03, url: 'https://gtmjobs.xyz/jobs/ai-gtm-engineer-artificial-intelligence-go-to-market-grepsr-pvt-ltd-recjbp67pfdae9vqt', what: board copy with full description, state: read}
+- {id: gs-04, url: 'https://www.grepsr.com', what: homepage, state: read}
+- {id: gs-05, url: 'https://www.grepsr.com/careers', what: careers page, state: read}
+- {id: gs-06, url: 'https://www.grepsr.com/blog', what: blog index, state: read}
+- {id: gs-07, url: 'https://getlatka.com/companies/grepsr.com', what: estimate aggregator, state: read}
+- {id: gs-08, url: 'https://www.capterra.com/p/176555/Grepsr/', what: reviews, state: excerpt}
+- {id: gs-09, url: 'https://www.g2.com/products/grepsr', what: reviews, state: excerpt}
+- {id: gs-10, url: 'https://www.promptcloud.com/compare/grepsr-alternative/', what: rival comparison, state: excerpt}
+- {id: gs-11, url: 'https://www.datarade.ai/data-providers/grepsr/alternatives', what: competitor list, state: excerpt}
+- {id: gs-12, url: 'https://www.cbinsights.com/company/grepsr/alternatives-competitors', what: competitor list, state: excerpt}
+- {id: gs-13, url: 'https://www.thejoai.com/ai-tools/pline', what: directory listing, Pline launch date 2026-02-10, state: excerpt}
+- {id: gs-14, url: 'https://soax.com/compare/grepsr', what: rival comparison, state: excerpt}

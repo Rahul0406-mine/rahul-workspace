@@ -1,0 +1,19 @@
+checked: "2026-11-19"
+note: "Limited pass. Company pages were read; Brite's blog, case studies, webinars and LinkedIn posts were not reached."
+observed:
+  site_structure: "Industries (government, nonprofit, private), AI and Data, Products (Enlite, Lumo), Solutions by programme (adult protective services, child welfare, justice, grants and others), Insights (case studies, blogs, white papers, webinars and events). Source s-02, s-03."
+  tone: "Mission and trust language ('Practical AI that works on Monday mornings', 'safely', guardrails and governance). Customer quotes name an agency (DRCOG) on the home page."
+  proof_used: "Partner tier, years, project counts, a 4.9 rating and seven Best Place to Work awards; all company claims."
+  careers_content: "Culture and awards led, with open roles on a separate board."
+channels:
+  website: "Primary. The GTM role owns it (Next.js and Strapi)."
+  linkedin: "Active as a hiring channel; company posts not read."
+  events: "The posting mentions conference landing pages, so events are a lead source (inferred)."
+  press_releases: "At least one in 2025 (prweb)."
+not_reached:
+  - "Real blog and case study URLs; cadence and topics unmeasured"
+  - "LinkedIn company posts"
+  - "Webinar archive"
+read_for_rahul:
+  - "The posting shows what the buyers' marketing needs: fast landing pages, attribution, lead routing to Salesforce and answer-engine visibility."
+  - "A hypothetical proof of work is a public sector buyer landing page kit with lead routing, built on public or synthetic data and labelled hypothetical. Not a claim about Brite's data."

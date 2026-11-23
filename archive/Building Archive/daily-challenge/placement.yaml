@@ -1,8 +1,0 @@
-# placement.yaml: the Daily Challenge mod and where it goes live.
-# Chat: chats/2026-10-16-daily-challenge-mod
-# Status: placed 2026-10-16.
-files:
-  - file: daily-challenge/
-    live: C:/Users/DELL/.claude/skills/daily-challenge/ (outside the workspace, same place as Terminal Desk and Work Report)
-    change: new Claude Code mod; one five-minute Claude Code exercise a day from 365 that never repeat, streak and totals, /challenge, /challenge done, /challenge another, status bar button
-    status: placed 2026-10-16 (validate passes, 25 of 25 tests pass; not seen on screen yet)

@@ -1,0 +1,22 @@
+company: New Relic
+checked: '2026-11-14'
+identity:
+  own_site: https://newrelic.com (opened 2026-11-14; says "Full-Stack Observability helps engineers plan, build, deploy, and run great software")
+  match_to_posting: yes, the Greenhouse board "newrelic" shows New Relic's mission text and roles, same company as newrelic.com
+  vertical: observability software (application performance, infrastructure, logs, digital experience, AI agents for operations)
+  hq: San Francisco, US (posting record, third party; not re-read on own site)
+  ownership: taken private by Francisco Partners and TPG, about 6.5 billion dollars all cash, 87 dollars per share, announced July 2023 (search excerpts of several outlets; closing date inferred, one profile says November 2023). Two profiles say Vista Equity Partners in 2024; contradicted by the others, treated as error. The own-site leadership page carries no ownership statement.
+  employees: 2999 (posting record, undated third party); unverified
+  funding_field: the 1.3B in the posting record is not meaningful for a buyout; ignore
+leadership_own_site:
+  people:
+    - Nandini Ramani, Chief Executive Officer (previously Vice President at Amazon Web Services)
+    - Hein Hellemons, Chief Revenue Officer, worldwide revenue and go-to-market
+    - Katrina Wong, Chief Marketing Officer (previously Twilio Segment)
+    - Ashish Agarwal Chief Financial Officer; Brian Emerson Chief Product Officer; Michael Frendo Chief Technology Officer
+    - no revenue operations leader named on the page
+  source: https://newrelic.com/about/leadership, read 2026-11-14, observed
+products:
+  - Intelligent Observability Platform, one data layer for metrics, events, logs, traces (own site, claimed)
+  - Agentic Platform, no-code builder for agents (preview, press release 2026-02-24); SRE Agent; Knowledge (2026-05-05); Autopilot and Ground Truth (2026-06-23)
+pricing: usage based; own site shows pay as you go 0.40 dollars per GB, 100 GB free per month per account, Standard, Pro, Enterprise tiers (claimed, page summary)

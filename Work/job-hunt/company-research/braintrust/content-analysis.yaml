@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+read: 'Blog index (15 latest posts) and homepage read in full; no individual post opened; X, LinkedIn, newsletters, podcasts and customer pages not read. First pass.'
+channels:
+- {channel: Company blog, observed: '15 posts 2026-07-07 to 2026-11-10; mostly product (Terraform, MCP server usage, workflow evals, Patterns, Loop) and engineering (Trace Lake, Nitro, Brainstore bloom filters); also an open standard post on behavior specs (2026-07-29)', cadence: 'about 3 to 4 per month in the autumn'}
+- {channel: Comparison articles, observed: 'braintrust.dev/articles holds vendor written alternatives pages, for example Arize alternatives and Langfuse alternatives 2026 (seen as search result URLs, bodies not read)', note: 'bottom of funnel search content aimed at rival users'}
+- {channel: Homepage proof, observed: 'logos and quotes from Cloudflare, Replit, Retool; Notion figure of under 24 hours to deploy a new model; calls to action include an eval maturity assessment and benchmarks'}
+- {channel: X, status: 'posting asks the GTM engineer to share learnings on X; company account not read'}
+what_works_to_copy: 'Product led proof: every post shows a feature or technique; the eval maturity assessment is an interactive lead tool'
+gaps: 'No customer story or sales content in the latest 15 posts; no GTM engineering content visible; the GTM team itself publishes nothing found'
+rahul_angle: 'Public proof of work that matches the role: a small agent that scores a company from its public traces or docs, built and described on X; this serves the Content Creation project. Draft only, nothing posted.'

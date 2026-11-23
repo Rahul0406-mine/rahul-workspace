@@ -1,0 +1,31 @@
+checked: "2026-11-19"
+note: "Ranked only by size and impact (decision 237). Everything below is hypothetical, built on public data, with no access to company systems. Evidence is observed or inferred from public pages."
+problems:
+- rank: 1
+  problem: "The go-to-market offer shows no public proof of results while it is the product the new engineer would support"
+  size: "Affects every prospective buyer of the Engine"
+  evidence: "observed, s-02"
+  build: "Hypothetical case study page template and a measured demo campaign on public data, showing pipeline reporting with cost per qualified opportunity"
+  proves: "That Rahul can design reporting and a campaign measure"
+  does_not_prove: "Any result for MVP1 or its clients"
+- rank: 2
+  problem: "The company's own outbound appears underbuilt, relying on discovery call and fit call forms, while it sells outbound to others"
+  size: "Affects the company's own growth"
+  evidence: "inferred, s-01, s-07"
+  build: "A Clay and n8n workflow that finds Australian software companies at 1 to 5 million ARR with stalled roadmap signals and drafts personalised messages for a human to approve"
+  proves: "Signal detection and personalisation workflow skill"
+  does_not_prove: "That the signals predict buying"
+- rank: 3
+  problem: "Name collision with the US venture firm hurts search and intent targeting"
+  size: "Moderate, affects discovery"
+  evidence: "observed, search 2026-11-19"
+  build: "A short search audit and a content plan around the 'AI agents and go-to-market engineering' phrase rather than the brand name"
+  proves: "Basic search research"
+  does_not_prove: "Traffic gains"
+- rank: 4
+  problem: "Pricing is hidden, slowing qualification"
+  size: "Moderate"
+  evidence: "observed, s-01 and s-02"
+  build: "A lead qualification scoring sheet that estimates fit before a call"
+  proves: "Lead scoring design"
+  does_not_prove: "Willingness to pay"

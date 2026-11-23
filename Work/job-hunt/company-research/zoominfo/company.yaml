@@ -1,0 +1,49 @@
+company: ZoomInfo
+domain: zoominfo.com
+checked: '2026-11-14'
+vertical: sales intelligence and go-to-market data (business to business contact and company data, signals, workflow software), the category Clay sits beside
+review_status: first pass, no independent review
+facts:
+- id: zi-01
+  fact: 'Public company, ticker NASDAQ: GTM (the posting boilerplate and the third quarter 2026 release both use GTM; some older postings used ZI). Headquarters Vancouver, Washington (annual report cover: 330 W Columbia Way, Floor 8; release dateline Vancouver, Wash.). Waltham, Massachusetts is a secondary office, not the headquarters.'
+  label: observed, sec.gov release 2026-11-04 read in full via fetch tool; annual report cover via search excerpt
+- id: zi-02
+  fact: 'Headcount: 3,180 employees on 2025-12-31 (662 cost of service, 1,370 sales and marketing, 763 research and development, 385 general and administrative; 72 percent North America). The company then approved on 2026-05-05 a reduction of about 600 roles (about 20 percent of first quarter headcount), about a quarter reallocated, net about 450, and closure of the Israel site by end of 2026. Current headcount is not disclosed in the third quarter release.'
+  label: observed (annual report read, first 100,000 of 322,632 characters), claimed for the restructuring (search excerpt of the 8-K and The Next Web article of 2026-05-11)
+- id: zi-03
+  fact: 'Third quarter 2026 (reported 2026-11-04): revenue 308.8 million dollars, down 3 percent from 318.0 million; net revenue retention 88 percent; 1,851 customers paying 100,000 dollars or more in annual contract value, down 2 percent while their total value rose 4 percent; cash 139.5 million; long-term debt 1,222.6 million; restructuring charges 70.3 million year to date; 2.5 million shares bought back at about 2.94 dollars average.'
+  label: observed, company release read in full
+- id: zi-04
+  fact: 'Guidance: full year 2026 revenue 1.2235 to 1.2265 billion dollars (raised from May guidance of 1.185 to 1.205 billion, which had itself been cut from 1.247 to 1.267 billion); fourth quarter 294 to 297 million, a further decline.'
+  label: claimed, search excerpt of the release and The Next Web article
+- id: zi-05
+  fact: 'Funding: ZoomInfo is public (initial public offering 2020). There is no venture funding figure to check. The record value "public" is correct. Capital structure facts: 1.22 billion dollars of long-term debt, a tax receivable agreement liability of about 2.7 billion dollars (third party article, AI generated, verify), a goodwill impairment of about 650 million dollars in the second quarter 2026 (third party, two figures given).'
+  label: observed for debt; claimed for the rest
+- id: zi-06
+  fact: 'Stock fell 29 percent in one session after the May 2026 guidance cut and restructuring, closing at 4.32 dollars; it traded at 77.35 dollars in November 2021; market value fell from about 25 billion to under 2 billion dollars.'
+  label: claimed, The Next Web article 2026-05-11 read in full
+- id: zi-07
+  fact: 'Strategy: repositioned as an all-in-one AI go-to-market platform. Products named: GTM Studio (workspace joining third party data, signals and customer relationship data, with natural language workflows and a waterfall of 25 or more data vendors), Agent Teams (multi-agent layer in GTM Studio), GTM.AI (headless layer, application programming interface and Model Context Protocol home for agents). Pricing is moving from seat based packages to a platform fee plus prepaid credits (stated on the first quarter 2026 call, per a search excerpt; the third party article says hybrid).'
+  label: claimed, company release and search excerpts
+- id: zi-08
+  fact: 'ZI Labs: the professional services practice. Public page offers custom data attributes, go-to-market modelling, standard operating procedures, automated data pipelines and enrichment, dynamic messaging and playbooks. Quotes from Meta, First Round, Assembled, Boomi and others; no prices, no quantified results, no process steps, no dates.'
+  label: observed page, claimed content
+- id: zi-09
+  fact: 'The chief executive told staff in May 2026 that large customers are asking for a "forward-deployed engineering motion" and that savings are redirected to platform, roadmap and customer-facing engineering (internal email quoted by The Next Web).'
+  label: claimed, one article, quotes an internal email
+- id: zi-10
+  fact: 'Careers board 2026-11-14: 92 open postings. Go-to-market named roles in Waltham include GTM Engineer, Senior GTM Engineer, Manager GTM Engineering, Manager GTM Consulting, Senior GTM Consultant, GTM Data Solutions Architect; integration, solutions and analyst roles sit in Bengaluru and Chennai, India.'
+  label: observed, raw/gh-zoominfo-board.json
+funding_and_headcount_check_against_record:
+  record_funding: public
+  funding_verdict: correct
+  record_employees: 3000 or more
+  employees_verdict: correct as of 2025-12-31 (3,180) but probably stale now; a net reduction of about 450 after May 2026 would put it near 2,700. Inferred, not disclosed.
+  record_hq: Vancouver, Washington, US
+  hq_verdict: correct
+  record_pay: 86K to 135K and 109K to 171K
+  pay_verdict: correct, rounded up from 85,750 to 134,750 and 108,500 to 170,500
+  record_years_asked: '2'
+  years_verdict: incomplete, the posting says 2 to 4 years
+  record_remote: no, hybrid only
+  remote_verdict: correct, now confirmed by the application form (three office days a week)

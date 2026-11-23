@@ -1,0 +1,41 @@
+company: Versapay
+domain: versapay.com
+checked: '2026-11-14'
+vertical: "Accounts receivable automation and business to business payments (invoice to cash: digital invoicing, customer portal, cash application, collections, reconciliation, payment acceptance by bank transfer and card)"
+facts:
+- id: vp-01
+  fact: 'Sells a unified accounts receivable platform: cash application (artificial intelligence and machine learning payment matching), digital invoicing and customer portal, collections management, reporting and reconciliation, business to business payment services (bank transfer, card, embedded in the accounting system), and an "Intelligence Assistant". Headline: "Simplify the entire invoice-to-cash process."'
+  label: observed, homepage 2026-11-14
+- id: vp-02
+  fact: 'Scale claims differ by source and date. Posting (created 2026-10-24): 10,000 customers, 5M+ companies transacting, 110M+ transactions, $300B+ payments volume a year. Homepage 2026-11-14: 10,000+ customers, 5M+ companies, 120M transactions, $257B payments a year. Refresh Miami article 2024-06-28: 5 million businesses, 110M+ transactions, $170B+ a year.'
+  label: claimed, counts conflict between posting and homepage on the same month
+- id: vp-03
+  fact: 'Headcount: posting record says 374; Refresh Miami (2024-06-28) said more than 400 employees, about 20 in South Florida, remote first. Direction of change unknown.'
+  label: conflict
+- id: vp-04
+  fact: 'Headquarters: Miami (Dadeland area, Miami-Dade), moved from Toronto in fall 2023 per Refresh Miami; the company also hires in Canada (every open job but two is listed for both United States and Canada).'
+  label: claimed, 2024 article, plus observed job board
+- id: vp-05
+  fact: 'Ownership and funding: the posting record shows $9M funding; search excerpts give conflicting figures ($9.2M raise with no date, $34M total with a $4M last round on one aggregator, a 2020 take private deal backed by Great Hill Partners on CB Insights). Refresh Miami said Great Hill has put together synergistic companies but did not state ownership. Treated as private equity backed, unconfirmed. No 2026 funding round found.'
+  label: claimed, third party, conflicting
+- id: vp-06
+  fact: 'Acquired DadeSystems in 2022 to widen accounts receivable automation, artificial intelligence and mid market reach (Refresh Miami 2024-06-28). Banks such as Wells Fargo white label the product for their customers (same article, company statement).'
+  label: claimed
+- id: vp-07
+  fact: 'Leadership news in search excerpts: Emily Roccheggiani named Chief Sales Officer (January 2026 per one excerpt, release read only as a title); Chief Financial Officer appointment 2026-08-20 (Glen Braganza, one aggregator). Chief executive named in 2024 article: Carey O Conor Kolaja.'
+  label: claimed, excerpts
+- id: vp-08
+  fact: 'Native accounting system integrations: Oracle NetSuite, Sage Intacct, Microsoft Dynamics 365 Business Central, Dynamics 365 Finance and Supply Chain Management; others through open application programming interfaces or flat files. Industries: manufacturing, wholesale distribution, professional services. PCI and SOC compliance claimed.'
+  label: observed, homepage
+- id: vp-09
+  fact: 'No pricing shown anywhere on the homepage; visitors are sent to talk with an expert or a product tour. Sales led motion.'
+  label: observed
+- id: vp-10
+  fact: 'Customer outcome claims: Laticrete cash receipts up $6 million; TireHub saves 200 hours a week (homepage). 2024 article: 50 percent less time managing receivables, 30 percent fewer past due invoices, 25 percent faster payments. Research claim: 69 percent saw an increase in late payments in the last 12 months (2026 Cash Flow Clarity Report with Wakefield Research, per excerpt).'
+  label: claimed
+- id: vp-11
+  fact: 'Product news 2026: Virtual Card Connect (automates card credentials and remittance arriving through disconnected channels), per a search excerpt; a product updates portal exists.'
+  label: claimed, excerpt
+- id: vp-12
+  fact: 'Ratings: G2 about 4.1 out of 5 from 95 reviews; Capterra (ARC product) 4.4 from 29 reviews (excerpts). Complaints in summaries: payment issues including non US dollar support and technical difficulties (7), slow support (3), implementation harder than expected (2); praise for ease of use and quick implementation.'
+  label: independent customer statements, excerpts only

@@ -1,0 +1,20 @@
+role: "Senior GTM Engineer"
+checked: "2026-11-19"
+apply_url: "https://join.com/companies/gtmbaseio/jobs/16902792-senior-gtm-engineer"
+resolved_url: "https://join.com/companies/gtmbaseio/16958057-senior-gtm-engineer"
+open_now: "yes for the page: Apply now button active and Updated 3 hours ago banner (observed). Real hiring intent doubtful."
+open_caveats:
+  - "Several JOIN job ids for the same title exist (15776970, 16320623, 16388107, 16516200, 16574822, 16627583, 16683126, 16902792, 16958057), so the posting is repeatedly republished (observed in search results)."
+  - "Remote Rocketship dates it 2026-04-13 and scores a 69 percent chance of a ghost job (third party, claimed)."
+  - "Structured data date posted 2026-02-27."
+employment_type: "Fixed-term contract, contract or part-time with a path to full-time (claimed)"
+location: "Remote (worldwide) in text; structured data lists Germany as applicant location requirement; so eligibility from India is unknown"
+india_eligibility: unknown
+pay: "not stated; 'Competitive Salary' only. Under or over 60k cannot be tagged."
+stack: ["Clay", "HubSpot", "Salesforce", "n8n", "Claude", "GPT", "AI agents", "Claude Code (nice to have)"]
+application_asks:
+  - "Share Clay tables as a short Loom walkthrough"
+  - "Shortlisted candidates do a paid build challenge modeled on client work"
+  - "Nice to have: agency background, RevOps knowledge, HubSpot or Salesforce admin"
+years_asked: "not stated"
+fit_notes: "Judged by responsibilities not title: Clay, CRM, enrichment and AI workflow build is core GTM engineering work. Risk is contract status, unclear pay, and a one to ten person agency."

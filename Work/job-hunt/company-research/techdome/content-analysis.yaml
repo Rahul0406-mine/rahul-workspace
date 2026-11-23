@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+limit: Only the company insights page (six of 14 articles) and the footer link list were read. LinkedIn, X, YouTube (automationsbyrahul), Instagram and the newsletter were not reached.
+blog:
+  source: https://techdome.io/insights
+  window: 2026-10-26 to 2026-10-28 (six visible articles on two days)
+  rate: bursts, four on 2026-10-28, two on 2026-10-26; no steady schedule visible
+  mix: four healthcare AI (telehealth), two system design (message queues, webhook retries)
+  author: generic "Techdome Engineering" team, no named people
+  label: observed
+patterns:
+- Articles are short (two to four minutes) and engineering led, matching an organic search approach aimed at telehealth founders
+- A cluster of telehealth articles matches the main case study (38 clinics), so content supports one vertical
+- Newsletter every other Monday and a "Book a 30-minute call" call to action are the conversion path
+- Founder led channel hint: the YouTube channel is named after Rahul Joshi's automations, so the founder is the visible voice (inferred from the channel name)
+what_is_missing:
+- No evidence of paid advertising pages, landing pages or ad library entries was checked; the posting says Meta, Google and LinkedIn spending exists, unconfirmed
+- No content for staff augmentation or the capability centre offer was seen in the visible articles
+proof_of_work_angle: A teardown of Techdome paid funnel and landing page for the venture studio offer, with a tracking and attribution plan, would be concrete. Not outreach; a study only.

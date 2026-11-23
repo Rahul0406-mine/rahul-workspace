@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+findings:
+- {id: kf-01, finding: 'Role is a marketing operations build job in the vertical that sells experimentation. The employer wants someone who already ships agents and HubSpot workflows; the gate is stated in the first lines.', claims: kc-03 kc-04, type: observed}
+- {id: kf-02, finding: 'North America is the growth target (posting says expanding there; Toronto roles exist) while the company is Paris headquartered, so the Head of Marketing North America probably needs pipeline built locally without a large team.', claims: kc-02 kc-10, type: inferred}
+- {id: kf-03, finding: 'Product pivot to prompt-based experimentation and agentic positioning means the company markets AI to marketers and now hires a marketer who builds agents: the role is the internal proof of the story.', claims: kc-05 kc-03, type: inferred}
+- {id: kf-04, finding: 'Content engine is large and education led, so the hire gets raw material but the posting says content will be supplied on request, which means the job is orchestration and measurement, not content creation.', claims: kc-07, type: inferred}
+- {id: kf-05, finding: 'Canadian work rights are the hard blocker; no source offers an exception for India.', claims: kc-11, type: observed absence}
+- {id: kf-06, finding: 'Funding and headcount are unclear: last confirmed raise is 2019. A company with 205 to 250 staff and unconfirmed recent funding may be self funded or privately held; stability not assessable.', claims: kc-08 kc-09, type: inferred}

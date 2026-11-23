@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+stage_note: 'Product similarity only. Company stage not checked per rival. Rival pages were not opened; entries come from comparison lists, several written by rivals (interested). None confirmed as a stage peer.'
+detailed_set: [HighRadius, Billtrust, Gaviti, Upflow, Tesorio, Quadient AR]
+competitors:
+- {name: HighRadius, offer: 'enterprise order to cash and accounts receivable automation, artificial intelligence collections and cash application; publishes "Top 7 Versapay alternatives"', serves: large enterprise and mid market, kind: product direct, evidence: 'vs-08', state: excerpt}
+- {name: Billtrust, offer: 'billing, payments and accounts receivable automation (Unified AR)', serves: mid market and enterprise, kind: product direct, evidence: 'vs-08', state: excerpt}
+- {name: Sidetrade, offer: 'order to cash intelligence platform', serves: mid market and enterprise, kind: product direct, evidence: 'vs-08', state: excerpt}
+- {name: Quadient AR, offer: 'accounts receivable automation; G2 calls it the best overall Versapay alternative', serves: mid market, kind: product direct, evidence: 'vs-08', state: excerpt}
+- {name: Esker, offer: 'accounts receivable solution suite within document process automation', serves: mid market and enterprise, kind: product direct, evidence: 'vs-08', state: excerpt}
+- {name: Gaviti, offer: 'collections, credit decisions, lower days sales outstanding, payment reconciliation', serves: finance teams, kind: product direct, evidence: 'vs-08', state: excerpt}
+- {name: Upflow, offer: 'accounts receivable and collections automation, compared with Versapay on G2', serves: small and mid market, kind: product direct, evidence: 'vs-07', state: excerpt}
+- {name: Tesorio, offer: 'cash flow forecasting and collections', serves: mid market finance, kind: product partial, evidence: 'vs-08', state: excerpt}
+- {name: Invoiced, offer: 'accounts receivable and billing automation', serves: software and services businesses, kind: product direct, evidence: 'vs-08', state: excerpt}
+- {name: Chargezoom, offer: 'payment processing for accounting systems', serves: small business, kind: product partial, evidence: 'vs-08', state: excerpt}
+- {name: Financial Transmission Network, offer: 'accounts receivable payment network', serves: businesses on invoice networks, kind: adjacent, evidence: 'vs-08', state: excerpt}
+- {name: Paystand and Flywire, offer: 'business to business payments (G2 comparison pages)', serves: payments buyers, kind: adjacent, evidence: 'vs-07', state: 'title only'}
+- {name: Stripe and Square payments, offer: 'card and bank payment acceptance', serves: any business, kind: substitute for the payments part, evidence: 'vs-07', state: 'title only'}
+- {name: Accounting system modules (NetSuite, Sage Intacct, QuickBooks Online), offer: 'built in invoicing and collections', serves: small and mid market, kind: substitute, evidence: 'vs-08', state: excerpt}

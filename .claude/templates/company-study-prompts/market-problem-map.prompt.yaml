@@ -1,0 +1,56 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: market-problem-map
+miro_pages: 8-9
+source:
+  kind: adapted
+  notion_prompts:
+  - Conducting a Market-Problem Map Analysis to Identify the Best Go-to-Market Segment
+  - Creating a List of Problem Statements for the ICP and Validation Process
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- company_site
+- customer_segments
+- customer_stories
+- customer_problems
+- posting_text
+- frame_research_output
+- research_output
+- competitors
+research_prompt:
+  role: Market researcher studying who the company sells to and which problem it solves for each group.
+  goal: Find the customer segments [company] actually names or shows in stories, and the problem each segment is
+    described as having.
+  inputs:
+  - company
+  - company_site
+  - customer_segments
+  - customer_stories
+  - customer_problems
+  - posting_text
+  rules:
+  - Two to four segments, only ones the company names or shows in a customer story; never invent a segment.
+  - For each segment write the problem in the customer's own words where a source gives them, with the quote and
+    link.
+  - For each segment note how it can be reached (channels the company uses for it) as observed or unknown.
+  - A segment with one source only is marked thin.
+  output_format: 'A table: segment, problem in customer words, source link and claim id, evidence type, how the
+    segment is reached.'
+analysis_prompt:
+  role: Go-to-market analyst reading a market problem map for one company.
+  goal: From the researched segments and problems, rate each segment and problem pair and name the pair [company]
+    seems built around and the pair it seems to neglect.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - competitors
+  rules:
+  - For each pair give pain, willingness to buy and ease of reaching the segment as high, medium, low or unknown,
+    each labelled hypothesis with a one line reason; never high on company claims alone.
+  - Name the one pair the company's go-to-market seems built around, and the one it seems to neglect.
+  - The neglected pair is a candidate for Rahul's problem hypothesis; list rival explanations for why it is neglected.
+  - Say what evidence would disprove each rating.
+  output_format: 'A grid with segments in rows, problems in columns; each cell: three ratings, evidence type, claim
+    ids. Then two sentences (built around, neglected) and the rival explanations.'

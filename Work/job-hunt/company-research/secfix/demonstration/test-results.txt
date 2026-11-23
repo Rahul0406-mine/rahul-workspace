@@ -1,0 +1,14 @@
+test_conflicting_replay_rejected (test_account_flow.AccountFlowTests.test_conflicting_replay_rejected) ... ok
+test_failure_before_sink_write_remains_pending_and_recovers (test_account_flow.AccountFlowTests.test_failure_before_sink_write_remains_pending_and_recovers) ... ok
+test_frozen_decisions_and_one_assignment (test_account_flow.AccountFlowTests.test_frozen_decisions_and_one_assignment) ... ok
+test_invalid_data_leaves_no_partial_record (test_account_flow.AccountFlowTests.test_invalid_data_leaves_no_partial_record) ... ok
+test_lost_acknowledgement_after_write_does_not_duplicate (test_account_flow.AccountFlowTests.test_lost_acknowledgement_after_write_does_not_duplicate) ... ok
+test_pending_delivery_survives_database_restart (test_account_flow.AccountFlowTests.test_pending_delivery_survives_database_restart) ... ok
+test_replay_and_domain_normalization (test_account_flow.AccountFlowTests.test_replay_and_domain_normalization) ... ok
+test_stale_event_cannot_overwrite_newer_account (test_account_flow.AccountFlowTests.test_stale_event_cannot_overwrite_newer_account) ... ok
+test_suppression_cancels_pending_and_existing_assignment (test_account_flow.AccountFlowTests.test_suppression_cancels_pending_and_existing_assignment) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.008s
+
+OK

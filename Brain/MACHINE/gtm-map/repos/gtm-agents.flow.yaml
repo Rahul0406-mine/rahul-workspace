@@ -1,0 +1,303 @@
+# Flow of gtmagents/gtm-agents (pinned 78e0419). Source: README, find counts per plugin, and the bodies of cold-email-personalization (workflow and scoring rubric), data-sourcing, waterfall-enrichment command, generate-leads command, signal-scoring skill and the lead-researcher agent. Read 2026-10-30.
+# mark: read = counted on disk or body opened; inferred = my grouping of plugins into lanes, or the plugin bodies were not opened. Only 6 of 244 skill bodies were opened.
+# This repo is a marketplace of 67 plugins, each with 3 or 4 agents, 3 or 4 slash commands and 2 to 7 skills. It is not a pipeline. Category boxes are my grouping of the 67 plugins; the two detail flows are the only real procedures I read.
+repo: gtm-agents
+title: "gtm-agents: a marketplace of 67 plugins (204 agents, 204 commands, 244 skills) with two deep procedures"
+why: "Business-first Claude Code plugins for sales, marketing and growth. Most are templated breadth; the cold email scoring rubric and the data sourcing waterfall are the two places with numbers and gates."
+lanes:
+  - {id: intake, label: "1 Find and research", stage: "Retrieve"}
+  - {id: qualify, label: "2 Analyse and check", stage: "Analyse"}
+  - {id: draft, label: "3 Write and create", stage: "Create"}
+  - {id: approve, label: "4 Score before send", stage: "Gate"}
+  - {id: send, label: "5 Sell and run channels", stage: "Act"}
+  - {id: store, label: "6 Retain and operate", stage: "Store and route"}
+stages:
+  - id: r1
+    lane: intake
+    name: "Prospecting and data: 4 plugins"
+    trigger: "A user asks for leads, enrichment or intent signals"
+    in: "Criteria for the ideal customer, a count, an enrichment level"
+    out: "Enriched, qualified leads exported as CSV, JSON, Salesforce or HubSpot"
+    mark: read
+    why: "sales-prospecting, data-enrichment-master, data-signal-enrichment, intent-signal-orchestration. 15 skills, 14 agents. generate-leads takes criteria, count, enrichment level, contacts per account (default 3)."
+  - id: r2
+    lane: intake
+    name: "Research and voice of customer: 3 plugins"
+    trigger: "Market, rival or customer understanding is needed"
+    in: "A market or a set of competitors"
+    out: "Research and competitive notes"
+    mark: inferred
+    why: "market-research, competitive-intelligence, voice-of-customer. 12 skills, 9 agents. Names and counts only."
+  - id: w1
+    lane: intake
+    name: "Data sourcing: pick providers by input"
+    trigger: "An enrichment job"
+    in: "What the record already has (LinkedIn URL, name and company, domain only, email to validate)"
+    out: "A provider order, for example LinkedIn URL goes ContactOut then RocketReach then Apollo"
+    mark: read
+    why: "A selection matrix by input type and by quality tier: premium 90 percent plus success, standard 75, budget 60."
+  - id: w2
+    lane: intake
+    name: "Waterfall enrichment run"
+    trigger: "/waterfall-enrichment with a type and a credit cap"
+    in: "A CSV or a record, max credits per record (default 10)"
+    out: "Found emails, phones or company data, stopping at the first success"
+    tools: [providers.yaml registry]
+    mark: read
+    why: "Cache lifetimes: email 30 days, company 90, intent 7. Cost tiers from free to 5 to 10 credits. Batches over 1000 use a bulk provider."
+  - id: e1
+    lane: intake
+    name: "Cold email step 1: map the customer"
+    trigger: "A request to write cold email"
+    in: "Who the buyer is"
+    out: "Persona, top 3 objections, desired next step"
+    mark: read
+    why: "Gate in the skill: all three must be defined."
+  - id: e2
+    lane: intake
+    name: "Cold email step 2: research signals"
+    trigger: "Customer mapped"
+    in: "A prospect"
+    out: "Custom signals from the last 90 days"
+    mark: read
+    why: "Gate: at least 2 verified signals per prospect. 'Research is the personalization; never fabricate facts.'"
+  - id: q1
+    lane: qualify
+    name: "Analytics and experiments: 7 plugins"
+    trigger: "A report, forecast or test is wanted"
+    in: "Marketing, revenue or customer data"
+    out: "Reports, attribution, forecasts, experiment designs"
+    mark: inferred
+    why: "marketing-analytics, revenue-analytics, customer-analytics, business-intelligence, revenue-forecasting-pipeline, analytics-pipeline-orchestration, growth-experiments. 25 skills, 21 agents."
+  - id: q2
+    lane: qualify
+    name: "Sales operations and pipeline: 2 plugins"
+    trigger: "A pipeline audit or process change"
+    in: "Pipeline data"
+    out: "Audits and process notes"
+    mark: inferred
+    why: "sales-operations, sales-pipeline. 8 skills, 6 agents."
+  - id: w3
+    lane: qualify
+    name: "Validate what the waterfall found"
+    trigger: "Waterfall output"
+    in: "Found emails and data"
+    out: "Validated results (validate defaults to true)"
+    mark: read
+    why: "Email validation providers in the matrix: ZeroBounce, NeverBounce, Debounce."
+  - id: sc
+    lane: qualify
+    name: "Intent signal scoring model"
+    trigger: "A scoring model is designed or revised"
+    in: "Signal sources and their freshness"
+    out: "Weights, decay curves, tier thresholds, governance"
+    mark: read
+    why: "A blueprint skill with five parts and templates. It says to blend at least two independent signals before a high effort play. No numbers are fixed in the skill."
+  - id: c1
+    lane: draft
+    name: "Copy and personalization: 4 plugins"
+    trigger: "Copy is requested"
+    in: "Brand voice and audience"
+    out: "Copy, email programs, personalization plans"
+    mark: inferred
+    why: "copywriting, email-marketing, email-sequence-orchestration, personalization-engine. 13 skills, 13 agents."
+  - id: c2
+    lane: draft
+    name: "Content, SEO and video: 6 plugins"
+    trigger: "Content work"
+    in: "Topic and audience"
+    out: "Content, SEO plans, technical writing, video plans"
+    mark: inferred
+    why: "content-marketing, content-pipeline-orchestration, seo, seo-workflow-orchestration, technical-writing, video-marketing. 23 skills, 18 agents."
+  - id: c3
+    lane: draft
+    name: "Brand, product and pricing: 6 plugins"
+    trigger: "Positioning or launch work"
+    in: "Product and market"
+    out: "Brand platforms, launch plans, pricing, press"
+    mark: inferred
+    why: "brand-strategy, design-creative, pr-communications, product-marketing, pricing-strategy, product-launch-orchestration. 25 skills, 18 agents."
+  - id: c4
+    lane: draft
+    name: "Social media: 3 plugins"
+    trigger: "Social planning"
+    in: "Channels and goals"
+    out: "Posting plans and scheduling"
+    mark: inferred
+    why: "social-media, social-media-marketing, social-scheduler-orchestration. 10 skills, 9 agents."
+  - id: e3
+    lane: draft
+    name: "Cold email step 3: choose a campaign path"
+    trigger: "Signals found"
+    in: "Signals"
+    out: "One of four paths: custom signal, creative idea, whole offer, fallback"
+    mark: read
+  - id: e4
+    lane: draft
+    name: "Cold email step 4: draft"
+    trigger: "Path chosen"
+    in: "Signals and the variable schema"
+    out: "Plain text, 60 to 120 words, one call to action"
+    mark: read
+    why: "The scoring rubric rewards 50 to 90 words, so the two files disagree on length."
+  - id: e6
+    lane: draft
+    name: "Cold email step 6: follow-ups"
+    trigger: "First email passes"
+    in: "The passing email"
+    out: "A sequence that rotates the value proposition each touch"
+    mark: read
+  - id: e5
+    lane: approve
+    name: "Cold email step 5: QA checklist, then score 0 to 100"
+    trigger: "A draft exists"
+    in: "The draft"
+    out: "A score from six dimensions"
+    mark: read
+    why: "Situation recognition 25, value clarity 25, personalization 20, call to action effort 15, punchiness 10, subject line 5."
+  - id: a1
+    lane: send
+    name: "Sales execution: 5 plugins"
+    trigger: "A deal is active"
+    in: "Opportunities"
+    out: "Call, coaching, enablement and handoff outputs"
+    mark: inferred
+    why: "sales-calls, sales-coaching, sales-enablement, sales-handoff-orchestration, enterprise-sales. 19 skills, 15 agents."
+  - id: a2
+    lane: send
+    name: "Campaign channels and orchestration: 8 plugins"
+    trigger: "A campaign is run"
+    in: "Copy and a list"
+    out: "Nurture, paid, event, webinar, account based and partner campaigns"
+    mark: inferred
+    why: "campaign-orchestration, lead-nurture-orchestration, marketing-automation, paid-media, event-marketing, webinar-automation, abm-orchestration, partner-co-marketing-orchestration. 24 skills, 24 agents."
+  - id: s1
+    lane: store
+    name: "Customer lifecycle: 11 plugins"
+    trigger: "A customer exists"
+    in: "Customers and accounts"
+    out: "Onboarding, renewal, advocacy, feedback, loyalty, community and referral programs"
+    mark: inferred
+    why: "customer-success, customer-marketing, customer-advocacy-orchestration, customer-feedback-orchestration, customer-journey-orchestration, loyalty-lifecycle-orchestration, renewal-orchestration, account-management, community-building, community-orchestration, referral-program-orchestration. 38 skills, 33 agents."
+  - id: s2
+    lane: store
+    name: "Growth and partnerships: 2 plugins"
+    trigger: "Growth model work"
+    in: "Product and partners"
+    out: "Product led growth and partner plans"
+    mark: inferred
+    why: "product-led-growth, partnership-development. 8 skills, 6 agents."
+  - id: v1
+    lane: store
+    name: "Vertical packs: 6 plugins"
+    trigger: "A specific industry"
+    in: "An industry"
+    out: "Industry versions of the playbooks"
+    mark: inferred
+    why: "b2b-saas, e-commerce, edtech-growth, financial-services, healthcare-marketing, manufacturing-sales. 24 skills, 18 agents. Lane placement is my judgment."
+flows:
+  - {from: r1, to: c1, label: leads and signals}
+  - {from: r2, to: c1, label: findings}
+  - {from: c1, to: a2, label: copy}
+  - {from: c2, to: a2, label: content}
+  - {from: a2, to: a1, label: handoff}
+  - {from: a1, to: s1, label: closed customers}
+  - {from: s1, to: q1, label: results}
+  - {from: w1, to: w2, label: provider order}
+  - {from: w2, to: w3, label: found data}
+  - {from: w3, to: sc, label: validated data}
+  - {from: e1, to: e2, label: persona set}
+  - {from: e2, to: e3, label: 2 or more signals}
+  - {from: e3, to: e4, label: path}
+  - {from: e4, to: e5, label: draft}
+  - {from: e5, to: e6, label: passes}
+  - {from: e5, to: e4, label: one more pass, kind: loop}
+  - {from: e5, to: e3, label: start over, kind: loop}
+stage_actor:
+  r1: "Plugin agents (the lead-researcher agent runs on Haiku) and slash commands"
+  r2: "Plugin agents"
+  w1: "Claude following the skill"
+  w2: "A slash command that calls the provider order"
+  e1: "Claude following the skill"
+  e2: "Claude following the skill"
+  q1: "Plugin agents"
+  q2: "Plugin agents"
+  w3: "The command's validate option"
+  sc: "Claude following the skill"
+  c1: "Plugin agents"
+  c2: "Plugin agents"
+  c3: "Plugin agents"
+  c4: "Plugin agents"
+  e3: "Claude following the skill"
+  e4: "Claude following the skill"
+  e6: "Claude following the skill"
+  e5: "Claude scores its own draft"
+  a1: "Plugin agents"
+  a2: "Plugin agents"
+  s1: "Plugin agents"
+  s2: "Plugin agents"
+  v1: "Plugin agents"
+agents_note: "204 agent files on disk: 122 declare Haiku and 82 declare Sonnet; none declare Opus. The README says 92 agents, 52 skills and 20 orchestrators, so its counts are far below the disk."
+actors:
+  - {name: Plugin agents (204), kind: subagent files, model: "122 Haiku, 82 Sonnet", does: "Role prompts such as lead-researcher with activation criteria, installed per plugin", cost: Tokens, mark: read}
+  - {name: Slash commands (204), kind: command files, model: none, does: "Parameterised entry points such as /sales-prospecting:generate-leads", cost: Tokens, mark: read}
+  - {name: Skills (244), kind: knowledge files, model: none, does: "Frameworks loaded when relevant; the two deep ones carry gates and rubrics", cost: Tokens, mark: read}
+  - {name: Person, kind: human, model: none, does: "Describes the task in plain English and reviews", cost: Time, mark: read}
+branches:
+  - id: bk1
+    at: e2
+    question: "Are there at least 2 verified signals from the last 90 days?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Choose a campaign path", to: e3}
+      - {kind: "no", label: "No", text: "The fallback path or a whole offer path in the campaign types file", to: e3}
+  - id: bk2
+    at: e5
+    question: "What is the score?"
+    outcomes:
+      - {kind: ok, label: "85 or more", text: "Ship it (rubric file). The skill file says 80 or more and a 3 to 1 recipient to sender ratio", to: e6}
+      - {kind: "no", label: "70 to 84", text: "One more pass", to: e4, loop: true}
+      - {kind: problem, label: "Under 70", text: "Start over", to: e3, loop: true}
+  - id: bk3
+    at: w2
+    question: "Did a provider return the data within the credit cap?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Stop and validate", to: w3}
+      - {kind: "no", label: "No", text: "Try the next provider in the order until the cap per record is reached", end: "Record stays unenriched"}
+pipelines:
+  - name: Cold email personalization (the six step skill)
+    trigger: "A request for cold, outreach or outbound emails"
+    steps: [e1, e2, e3, e4, e5, e6]
+    output: "A scored email and a follow-up sequence"
+  - name: Waterfall enrichment
+    trigger: "/waterfall-enrichment with a type and a credit cap"
+    steps: [w1, w2, w3]
+    output: "Validated emails, phones or company data"
+  - name: Lead generation
+    trigger: "/generate-leads"
+    steps: [r1, w2, w3, sc]
+    output: "Qualified leads exported to a file or a customer system"
+handoffs:
+  - "The plugins do not call each other through code that I read; the lane arrows between categories are my reading of the plugin names and are marked inferred."
+  - "data-enrichment-master supplies the provider registry that sales-prospecting leans on for enrichment (inferred from the generate-leads options)."
+stack:
+  - group: Packaging
+    items:
+      - {name: "Claude Code plugin marketplace", role: "Install any of the 67 plugins on demand", used_in: [r1], mark: read}
+      - {name: "skills-index.json and available_skills.xml", role: "Index of skills", used_in: [], mark: inferred}
+  - group: Data providers named in the data sourcing skill
+    items:
+      - {name: "Apollo, Hunter, RocketReach, ContactOut, FindyMail", role: "Email discovery", used_in: [w1, w2], mark: read}
+      - {name: "ZeroBounce, NeverBounce, Debounce", role: "Email validation", used_in: [w1, w3], mark: read}
+      - {name: "Clearbit, Ocean.io, BuiltWith, HG Insights, Crunchbase, PitchBook", role: "Company, technology and funding data", used_in: [w1], mark: read}
+      - {name: "ZoomInfo, 6sense, B2D AI", role: "Intent signals", used_in: [w1], mark: read}
+      - {name: "providers.yaml", role: "Registry with capabilities, credits and success rates; README says 150 or more providers, I counted 32 top level entries by pattern", used_in: [w2], mark: inferred}
+  - group: Customer systems
+    items:
+      - {name: "Salesforce and HubSpot", role: "Export formats for leads and enrichment", used_in: [r1, w2], mark: read}
+knowledge:
+  - {path: "plugins/copywriting/skills/cold-email-personalization/assets/ (10 files)", teaches: "Ideal customer and objection mapping, research playbook, campaign types, email structure, variable schema, QA checklist, scoring rubric, follow-up strategy, examples", mark: read}
+  - {path: "plugins/data-enrichment-master/skills/data-sourcing/ and config/providers.yaml", teaches: "Provider selection matrix, cost tiers, cache lifetimes, waterfall logic", mark: read}
+  - {path: "plugins/intent-signal-orchestration/skills/ (signal-scoring, suppression-logic, outbound-plays)", teaches: "Composite scoring with decay and governance", mark: inferred}
+  - {path: "workspace/, templates/, docs/, SUMMARY.md, GETTING_STARTED.md", teaches: "Onboarding and templates", mark: inferred}
+gaps:
+  - "Opened only 6 of 244 skill bodies, 2 of 204 commands and 1 of 204 agents. The 13 category boxes are my grouping of 67 plugin names and their counts, not something the repo states. The repo README counts (92 agents, 52 skills, 20 orchestrators) do not match the disk (204, 244). The two files of the cold email skill disagree on the ship score (80 against 85) and on length (60 to 120 against 50 to 90 words)."

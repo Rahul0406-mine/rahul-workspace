@@ -1,0 +1,19 @@
+checked: '2026-11-19'
+ranking_rule: size and impact on the company only (decision 237)
+label: all hypothetical, built on public or synthetic data, no claim of access to company systems
+items:
+- rank: 1
+  problem: sl-f01 merged product and data model
+  build: A small signal router on synthetic data that merges two invented sources (engagement activity and deal-health) into one account score with a documented schema
+  proves: ability to design a shared schema
+  does_not_prove: anything about the real Salesloft or Clari data
+- rank: 2
+  problem: sl-f02 split go-to-market data and no owner
+  build: Synthetic Salesforce, Marketo and enrichment records deduplicated and routed with field governance rules and a named owner log
+  does_not_prove: scale or real data quality
+- rank: 3
+  problem: sl-f03 transition risk
+  build: none proposed; the evidence is too weak to build on
+- rank: 4
+  problem: sl-f04 category absorption
+  build: none proposed from this pass

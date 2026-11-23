@@ -1,0 +1,28 @@
+checked: '2026-11-19'
+note: Hypotheses from public pages, not company data. Ranked by size then impact only.
+gaps:
+- rank: 1
+  gap: 'New verticals and accounts: the posting says Growth Engineering must find high potential accounts in existing and new verticals; Engine now sells industrial, healthcare, education and logistics
+    use cases (customer stories) and a TMC product.'
+  size: large
+  impact: high
+  evidence: observed in sibling posting and company news
+  label: inferred
+- rank: 2
+  gap: Two new products with different buyers (Engine X card for small business, online booking tool for travel management companies) need separate lead sourcing and routing from the hotel marketplace.
+  size: large
+  impact: high
+  evidence: observed launches
+  label: inferred
+- rank: 3
+  gap: 'Partner channel: Navan, Trimble, MyRiva and Omni API builders create partner and developer leads that are likely tracked separately from sales accounts.'
+  size: medium
+  impact: medium
+  evidence: claimed, platform page
+  label: inferred
+- rank: 4
+  gap: Content volume (statistics posts, per diem data, comparison pages) is rich but whether it feeds account signals is unknown.
+  size: medium
+  impact: medium
+  evidence: observed content
+  label: inferred

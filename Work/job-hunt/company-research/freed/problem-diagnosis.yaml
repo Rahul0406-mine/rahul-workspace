@@ -1,0 +1,1052 @@
+company: freed
+checked_at: '2026-11-13T21:29:25'
+status: Bounded diagnosis completed; independent correction review failed twice because
+  BetterContact evidence links select the wrong ledger for six active candidates.
+  No whole-study pass.
+ranking_rule: Active problems sorted by size plus impact; ties by impact then size
+  then original order. Confidence and difficulty do not discount scores. Research
+  gaps and category context are reclassified, not downscored. Retained scores describe
+  conditional stakes, not measured or calibrated losses.
+original_candidate_count: 12
+active_problem_count: 10
+reclassified_count: 2
+summary:
+  primary: 10
+  judgment: Freed already documents group workflows and migration from individual
+    subscriptions. Withdraw the original first-build recommendation of a clinic graph
+    as a diagnosed missing system. Missed pre-enrolment expansion is still a conditional
+    question. The most directly role-grounded capability is reliable cross-system
+    operation, whose actual failure and scale remain private.
+  workflow: A subscription or group lifecycle event should reconcile payment, entitlement
+    and operational state, then assign a genuine exception to a responsible support
+    or finance owner. Current automatic group conversion is a baseline to preserve,
+    not rebuild. Only exceptions outside that working path would justify additional
+    integration.
+  example: 'Proposed synthetic counterexample: a clinician accepts a group invitation
+    while a delayed direct-subscription event arrives. An exception design must preserve
+    the group transition and avoid duplicate lifecycle messages. No evidence shows
+    this incident occurred at Freed.'
+  next: Before choosing either an exception system or an expansion graph, identify
+    a permitted recurring operator task and audit existing native automation. Keep
+    Freed research only; missing study artifacts and incomplete source reads remain
+    visible. Public data cannot validate internal leakage.
+public_source_checks:
+- id: diagnosis-freed-groups
+  url: https://help.getfreed.ai/en/articles/14502569-getting-started-with-your-freed-group-plan-a-guide-for-administrators
+  retrieval: opened and read relevant sections
+  finding: Group onboarding, administration and individual-subscription transition
+    already exist. This refutes missing group infrastructure, not every possible pre-enrolment
+    discovery gap.
+  locator: Setting up group account; existing individual subscriptions
+- id: diagnosis-freed-membership
+  url: https://help.getfreed.ai/en/articles/10519331-manage-and-invite-users-to-a-freed-group-plan-for-group-admins
+  retrieval: opened and read
+  finding: Group membership and invitations are documented. A new proposal must avoid
+    duplicating the existing path.
+  locator: Group administration and invitations
+- id: diagnosis-freed-push
+  url: https://www.getfreed.ai/ehr-push
+  retrieval: opened in preceding correction pass, not reopened in this pass
+  finding: Named browser push integrations are offered. Actual target-buyer coverage
+    and transfer reliability remain unknown.
+  locator: Integration selection
+- id: diagnosis-freed-role-attempt
+  url: https://jobs.ashbyhq.com/freed/124bd092-d218-4786-af5f-c5644875b163
+  retrieval: search excerpt; direct open returned script shell
+  finding: Search text supports group-account work; no fresh full direct-read claim
+    is made.
+  locator: Group Account Manager
+candidates:
+- original_rank: 1
+  original_problem: Free and bundled scribes may pressure willingness to pay for notes
+  size: 5
+  impact: 5
+  prior_evidence_label: observed that the free tools exist; claimed that they cause
+    pressure
+  size_reason: Core paid scribe proposition
+  impact_reason: Could change growth if free substitutes reduce willingness to pay
+  disposition: strategic hypothesis
+  statement: Free or bundled substitutes may reduce willingness to pay for standalone
+    notes
+  evidence_basis: Free alternatives and a few customer cost statements support a threat,
+    not measured Freed churn.
+  current_workflow: Freed offers multiple tiers and additional workflows; actual switching
+    cohorts are private.
+  causal_mechanism: A buyer’s substitute must satisfy its workflow at comparable quality
+    and total cost before it threatens retained contribution.
+  rival_explanation: Paid workflow fit, service or features sustain retention despite
+    free tools.
+  discriminating_evidence: Matched cancellation and retained cohorts with stated alternatives,
+    plan and workflow; no churn claim from rival existence alone.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Paid workflow fit, service or features sustain retention despite
+      free tools.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Free alternatives and a few customer cost statements support
+      a threat, not measured Freed churn.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Freed offers multiple tiers and additional
+      workflows; actual switching cohorts are private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 1
+  evidence_references:
+  - id: fr-13
+  - id: fr-14
+  - id: fr-20
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+- original_rank: 2
+  original_problem: Possible missed clinic-level expansion; account matching unknown
+  size: 4
+  impact: 5
+  prior_evidence_label: inferred
+  size_reason: Several group expansion workflows
+  impact_reason: Could change expansion-led growth if missed clinics are material
+  disposition: conditional problem
+  statement: Unrecognized multi-clinician practices may offer incremental expansion
+    before group enrolment
+  evidence_basis: Groups and migration already exist; no source establishes missing
+    clinic identity resolution.
+  current_workflow: Group administration and individual-to-group transition are documented;
+    pre-enrolment discovery is unknown.
+  causal_mechanism: Only finding additional eligible practice opportunities and generating
+    net incremental contribution justifies an account graph.
+  rival_explanation: Current sales and group tools already find them, or group discounts
+    reduce total contribution.
+  discriminating_evidence: Permitted audit of current practice identification, missed
+    eligible clinics, offer uptake and contribution after discounts and sales effort;
+    do not rebuild group administration.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Current sales and group tools already find them, or group discounts
+      reduce total contribution.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Groups and migration already exist; no source establishes missing
+      clinic identity resolution.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Group administration and individual-to-group
+      transition are documented; pre-enrolment discovery is unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 2
+  evidence_references:
+  - id: fr-10
+  - id: fr-11
+  - id: fr-26
+  - id: diagnosis-freed-groups
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+  - '[Setting up group account](https://help.getfreed.ai/en/articles/14502569-getting-started-with-your-freed-group-plan-a-guide-for-administrators)'
+- original_rank: 3
+  original_problem: Entry-tier packaging and revenue mix; realised revenue trend unknown
+  size: 4
+  impact: 5
+  prior_evidence_label: observed price change; estimated revenue
+  size_reason: Several plan and product revenue paths
+  impact_reason: Could change growth if mix reduces contribution per clinician
+  disposition: conditional problem
+  statement: Tier and product mix may create expansion trade-offs that need matched
+    contribution economics
+  evidence_basis: Different packages and billing terms exist; the prior falling-revenue
+    calculation was invalid.
+  current_workflow: Multiple tiers and Groups already exist; actual same-period mix
+    and contribution are private.
+  causal_mechanism: Upgrade and attachment decisions should improve retained contribution,
+    not only move users into a higher label.
+  rival_explanation: Lower entry prices improve acquisition and profitable upgrades
+    already follow.
+  discriminating_evidence: Same-period paid seats, revenue, refunds, cost-to-serve,
+    upgrade and retention by eligible cohort; no deterioration claim from a headline-price
+    comparison.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Lower entry prices improve acquisition and profitable upgrades already
+      follow.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Different packages and billing terms exist; the prior falling-revenue
+      calculation was invalid.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Multiple tiers and Groups already exist;
+      actual same-period mix and contribution are private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 3
+  evidence_references:
+  - id: fr-04
+  - id: fr-05
+  - id: fr-06
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+- original_rank: 4
+  original_problem: Potential trial and billing friction across website and app stores
+  size: 5
+  impact: 4
+  prior_evidence_label: observed rules; unknown rates
+  size_reason: Core trial-to-subscription path
+  impact_reason: Could move conversion or avoid reconciliation loss
+  disposition: conditional problem
+  statement: Direct and app-store subscription transitions may create reconciliation
+    or support friction
+  evidence_basis: Help excerpts describe billing differences; group migration automates
+    a different transition.
+  current_workflow: Direct and store billing exist; actual mismatch, refund and support
+    rates are unknown.
+  causal_mechanism: Reconcile entitlement and payment before triggering any lifecycle
+    action; fix real exceptions rather than force channel migration.
+  rival_explanation: Store convenience is worth its price and existing reconciliation
+    already handles exceptions.
+  discriminating_evidence: Permitted exception examples, entitlement history, store
+    and direct events and resolution time; compare existing billing reports first.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Store convenience is worth its price and existing reconciliation
+      already handles exceptions.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Help excerpts describe billing differences; group migration
+      automates a different transition.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Direct and store billing exist; actual
+      mismatch, refund and support rates are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 4
+  evidence_references:
+  - id: fr-07
+  - id: fr-08
+  - id: diagnosis-freed-groups
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+  - '[Setting up group account](https://help.getfreed.ai/en/articles/14502569-getting-started-with-your-freed-group-plan-a-guide-for-administrators)'
+- original_rank: 5
+  original_problem: Clinical accuracy and trust in a health product
+  size: 3
+  impact: 5
+  prior_evidence_label: claimed (few reviews, one academic study)
+  size_reason: Clinical note quality for affected users
+  impact_reason: Could create severe trust harm if consequential errors occur
+  disposition: reported customer friction
+  statement: Some historical notes were reported to miss or misstate clinically important
+    information
+  evidence_basis: Sparse store reviews and secondary discussion describe errors; current
+    rate is unknown.
+  current_workflow: Current clinical quality review is private; no qualified clinical
+    assessment was conducted here.
+  causal_mechanism: A reproducible consequential error needs product quality review
+    and correction; acquisition scoring cannot fix it.
+  rival_explanation: Historical issues are fixed or examples are unrepresentative.
+  discriminating_evidence: Qualified reviewers on permitted representative examples,
+    version and severity; synthetic tests only prove workflow handling, never medical
+    accuracy.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Historical issues are fixed or examples are unrepresentative.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Sparse store reviews and secondary discussion describe errors;
+      current rate is unknown.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current clinical quality review is private;
+      no qualified clinical assessment was conducted here.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 5
+  evidence_references:
+  - id: fr-19
+  - id: fr-20
+  - id: fr-21
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+- original_rank: 6
+  original_problem: Release regressions break recording and templates
+  size: 4
+  impact: 4
+  prior_evidence_label: claimed (few reviews)
+  size_reason: Recording and template workflows
+  impact_reason: Could improve reliability and retained usage
+  disposition: reported customer friction
+  statement: Some releases were followed by reported recording or template failures
+  evidence_basis: Dated individual store reports exist, not an incident-rate series.
+  current_workflow: Current monitoring, release and rollback processes are unknown.
+  causal_mechanism: Version-linked reproducible failures can trigger a product fix
+    or rollback and restore service.
+  rival_explanation: Device conditions, old versions or selected angry reviews explain
+    the reports.
+  discriminating_evidence: Versioned support and incident data with denominator and
+    reproduction; compare current triage before a new complaint monitor.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Device conditions, old versions or selected angry reviews explain
+      the reports.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Dated individual store reports exist, not an incident-rate series.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current monitoring, release and rollback
+      processes are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 6
+  evidence_references:
+  - id: fr-19
+  - id: fr-34
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+- original_rank: 7
+  original_problem: Copy and paste outside Premier and outside supported record systems
+  size: 4
+  impact: 4
+  prior_evidence_label: claimed
+  size_reason: Several record-transfer workflows
+  impact_reason: Could improve adoption and retained usage
+  disposition: documented offer boundary
+  statement: Record-transfer fit depends on plan, browser workflow and the buyer’s
+    record system
+  evidence_basis: Current push is offered; historical no-integration comments are
+    stale for supported flows.
+  current_workflow: Push exists for named systems and Premier; current coverage of
+    actual buyers is unknown.
+  causal_mechanism: A supported transfer can reduce handoff effort; an unsupported
+    workflow requires a product or plan decision, not a false missing-feature claim.
+  rival_explanation: Target practices use supported systems and transfer is already
+    reliable.
+  discriminating_evidence: A permitted target-workflow reproduction with plan and
+    record system plus actual affected buyer share; do not infer broad missing integration.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Target practices use supported systems and transfer is already reliable.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Current push is offered; historical no-integration comments
+      are stale for supported flows.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Push exists for named systems and Premier;
+      current coverage of actual buyers is unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 7
+  evidence_references:
+  - id: fr-22
+  - id: diagnosis-freed-push
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+  - '[Integration selection](https://www.getfreed.ai/ehr-push)'
+- original_rank: 8
+  original_problem: Front Desk in a crowded phone-agent market
+  size: 3
+  impact: 4
+  prior_evidence_label: observed rivals; one company claim
+  size_reason: New phone product buyer segment
+  impact_reason: Could improve acquisition or product contribution
+  disposition: strategic hypothesis
+  statement: The phone product must earn its contribution against relevant alternatives
+  evidence_basis: Front Desk offer and competing products exist; one story is not
+    a conversion benchmark.
+  current_workflow: Beta offer, price unit and named claimed outcome are public; actual
+    adoption and costs are private.
+  causal_mechanism: A comparable call workload and safe service outcome determine
+    economics; raw monthly competitor prices may use different units.
+  rival_explanation: Freed’s workflow integration and service performance justify
+    the offer.
+  discriminating_evidence: Matched call volume, included minutes, escalation, failed
+    outcomes, cost and retention; no price disadvantage from unmatched packages.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Freed’s workflow integration and service performance justify the
+      offer.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Front Desk offer and competing products exist; one story is
+      not a conversion benchmark.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Beta offer, price unit and named claimed
+      outcome are public; actual adoption and costs are private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 8
+  evidence_references:
+  - id: fr-23
+  - id: fr-24
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+- original_rank: 9
+  original_problem: Coding assistant return on investment rests on one vendor story
+  size: 3
+  impact: 4
+  prior_evidence_label: claimed
+  size_reason: One premium-tier proof proposition
+  impact_reason: Could improve conversion to the premium offer
+  disposition: research gap
+  statement: Coding-assistant outcome evidence was only sampled from a vendor headline
+  evidence_basis: One retrieved story headline does not describe the full proof inventory.
+  current_workflow: Full story method and existing buyer proof were not inspected.
+  causal_mechanism: A partial read cannot diagnose weak return evidence or establish
+    premium-tier conversion loss.
+  rival_explanation: The full story and private references already provide suitable
+    evidence.
+  discriminating_evidence: Read the full owned case and identify an actual unresolved
+    buyer proof requirement before designing another evidence ledger.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: The full story and private references already provide suitable evidence.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: One retrieved story headline does not describe the full proof
+      inventory.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Full story method and existing buyer
+      proof were not inspected.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: fr-25
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+- original_rank: 10
+  original_problem: Cross-system reliability is requested; current ownership unknown
+  size: 3
+  impact: 3
+  prior_evidence_label: observed request; current state unknown
+  size_reason: One internal operations layer
+  impact_reason: Could improve saved work and workflow reliability
+  disposition: employer-requested capability
+  statement: Internal commercial workflows need reliable integration and accountable
+    exception handling
+  evidence_basis: The employer names HubSpot, Stripe, Customer.io, Intercom and reliability
+    ownership.
+  current_workflow: These systems already exist; architecture, current alerts and
+    operating pain are private.
+  causal_mechanism: A reconciled exception with a responsible owner can reduce repeated
+    support or finance work if the exception currently escapes handling.
+  rival_explanation: Current alerts and integrations are sound; the hire supports
+    scale or new products.
+  discriminating_evidence: A permitted real recurring workflow, exception and operator
+    task with current native automation, resolution time and failure cost; no missing-reliability
+    assertion.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Current alerts and integrations are sound; the hire supports scale
+      or new products.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: The employer names HubSpot, Stripe, Customer.io, Intercom and
+      reliability ownership.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. These systems already exist; architecture,
+      current alerts and operating pain are private.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 9
+  evidence_references:
+  - id: posting-snapshot.md
+  reading_source_links:
+  - '[Saved employer wording](../company-research/freed/posting-snapshot.md)'
+- original_rank: 11
+  original_problem: Search visibility faces rival comparisons; acquisition dependence
+    unknown
+  size: 3
+  impact: 3
+  prior_evidence_label: observed
+  size_reason: One visible acquisition route
+  impact_reason: Could improve qualified acquisition if material
+  disposition: strategic hypothesis
+  statement: Search visibility could be vulnerable where comparison-driven discovery
+    materially feeds paid acquisition
+  evidence_basis: A dated answer study and rival pages show visibility, not acquisition
+    dependence.
+  current_workflow: Current paid acquisition sources and buyer paths are unknown.
+  causal_mechanism: Only a measurable source-to-paid path makes a visibility change
+    commercially material.
+  rival_explanation: Referrals, sales and direct traffic dominate, or the sampled
+    visibility is stable.
+  discriminating_evidence: Dated qualified acquisition and paid cohorts by source,
+    then comparable query samples; do not optimize mention counts as revenue.
+  in_active_ranking: true
+  why_disposition: A company-specific problem, requested capability, reported friction
+    or explicit conditional risk remains plausible; magnitude is not validated.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Referrals, sales and direct traffic dominate, or the sampled visibility
+      is stable.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: A dated answer study and rival pages show visibility, not acquisition
+      dependence.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Current paid acquisition sources and
+      buyer paths are unknown.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: 10
+  evidence_references:
+  - id: fr-32
+  - id: fr-33
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+- original_rank: 12
+  original_problem: Public numbers disagree
+  size: 2
+  impact: 3
+  prior_evidence_label: observed
+  size_reason: Public fact presentation
+  impact_reason: Could reduce meaningful buyer confusion
+  disposition: research gap
+  statement: Public counts and historical prices require matched dates and definitions
+  evidence_basis: Clinic counts, trial listings and founding dates differ across sources.
+  current_workflow: Owning definitions and stale directory refresh dates are incomplete.
+  causal_mechanism: Outside inconsistencies do not establish an internal data failure.
+  rival_explanation: Different dates, packages and entities explain the numbers.
+  discriminating_evidence: Reconcile source dates and scope; update research before
+    proposing a public-facts system.
+  in_active_ranking: false
+  why_disposition: This is an outside evidence limitation or contextual alternative,
+    not evidence of an internal business failure. Historical scores are retained for
+    traceability, not an active rank.
+  falsifier: If the discriminating evidence supports the rival explanation and no
+    material repeat burden or decision improvement remains, withdraw the unmet-need
+    claim.
+  access_boundary: Public evidence was used only where available. The proposed operating
+    test requires later authorized records; no outreach or private access is authorized.
+  adversarial_rounds:
+  - round: 1
+    case_against: Different dates, packages and entities explain the numbers.
+    evidence_for: The recorded workflow or available alternative is a plausible competing
+      explanation; this is an inference, not a measured operating result.
+    evidence_against: Clinic counts, trial listings and founding dates differ across
+      sources.
+    result: Retain only the revised conditional statement; the supporting facts do
+      not quantify loss.
+  - round: 2
+    case_against: Even if the candidate matters, the mechanism may already be handled
+      by current tools or a manual decision. Owning definitions and stale directory
+      refresh dates are incomplete.
+    evidence_for: No current operating comparison has been inspected.
+    evidence_against: No public source establishes incremental intervention benefit.
+    result: A build commitment is withheld pending the discriminating evidence; a
+      synthetic technical result cannot resolve this.
+  rank: null
+  evidence_references:
+  - id: fr-30
+  - id: fr-31
+  reading_source_links:
+  - '[Saved claim evidence](../company-research/freed/vertical-research/claims.yaml)'
+proposals:
+- original_problem_rank: 1
+  current_problem_rank: 1
+  name: Substitute-specific retention and product-response decision support
+  owner: Proposed product and commercial owners
+  operator_decision: Choose a specific product, service or packaging response to an
+    evidenced switching reason
+  full_system: Join dated alternatives to matched cancellation, retention and workflow-fit
+    evidence, choose an eligible intervention, and compare incremental retained contribution
+    with guardrails. A competitor timeline alone is not a retention solution.
+  manual_and_native_baseline: Current cancellation review and a manual workload comparison
+  inputs_and_access: Private matched cohorts, stated reasons, actual competing workflow
+    and contribution; public alternatives only as context
+  outcome: Incremental retained contribution after intervention cost and quality guardrails
+  stop_condition: Free substitutes are not a material switching reason or no feasible
+    intervention improves outcomes
+  failure_mode: Attributing simultaneous product and price changes to a rival launch
+    without comparable cohorts
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Matched cancellation and retained cohorts with stated alternatives,
+      plan and workflow; no churn claim from rival existence alone.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Current cancellation review and a manual workload comparison
+    expected: Incremental retained contribution after intervention cost and quality
+      guardrails
+    failure: Free substitutes are not a material switching reason or no feasible intervention
+      improves outcomes
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Paid workflow fit, service or features sustain retention despite
+      free tools.
+    response: The design stays conditional. Matched cancellation and retained cohorts
+      with stated alternatives, plan and workflow; no churn claim from rival existence
+      alone.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Current cancellation
+      review and a manual workload comparison'
+    response: Compare incremental outcomes after operating cost before integration.
+      Free substitutes are not a material switching reason or no feasible intervention
+      improves outcomes
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 2
+  current_problem_rank: 2
+  name: Pre-enrolment practice opportunity audit and incremental expansion
+  owner: Proposed group-sales owner with commercial systems support
+  operator_decision: Decide whether an eligible practice opportunity missing from
+    current discovery merits an offer
+  full_system: Audit current practice identification first; only if material gaps
+    exist, add reviewable evidence-based matching with a no-match state, correction
+    and merge reversal, current-owner checks and an incrementality test. Reuse existing
+    group invitation and subscription conversion.
+  manual_and_native_baseline: Existing group tools and a manual exact-identifier practice
+    review
+  inputs_and_access: Permitted current practice matching, individual subscriptions,
+    sales ownership and labeled practice membership; a public provider registry alone
+    is not ground truth
+  outcome: Net incremental retained contribution after group discounts and sales effort,
+    with false-merge and unwanted-contact limits
+  stop_condition: Existing matching and group handling cover the cases or discounts
+    only redistribute existing revenue
+  failure_mode: Merging unrelated clinicians or rebuilding working administration
+    rather than finding incremental opportunities
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Permitted audit of current practice identification, missed eligible
+      clinics, offer uptake and contribution after discounts and sales effort; do
+      not rebuild group administration.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Existing group tools and a manual exact-identifier practice review
+    expected: Net incremental retained contribution after group discounts and sales
+      effort, with false-merge and unwanted-contact limits
+    failure: Existing matching and group handling cover the cases or discounts only
+      redistribute existing revenue
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Current sales and group tools already find them, or group discounts
+      reduce total contribution.
+    response: The design stays conditional. Permitted audit of current practice identification,
+      missed eligible clinics, offer uptake and contribution after discounts and sales
+      effort; do not rebuild group administration.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Existing group tools
+      and a manual exact-identifier practice review'
+    response: Compare incremental outcomes after operating cost before integration.
+      Existing matching and group handling cover the cases or discounts only redistribute
+      existing revenue
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 3
+  current_problem_rank: 3
+  name: Contribution-aware tier and product experiment workflow
+  owner: Proposed product, finance and lifecycle owners
+  operator_decision: Offer an appropriate upgrade only to an eligible user whose contribution
+    can improve
+  full_system: Join same-period entitlement, use, billing, refund and serving-cost
+    evidence, define an eligible offer and randomized unit, record treatment and guardrails,
+    and distinguish attachment from discount-driven cannibalization.
+  manual_and_native_baseline: Existing billing and product reports plus a manual eligible-cohort
+    review
+  inputs_and_access: Private matched plan, serving cost, refund, retention and consent
+    data
+  outcome: Incremental retained contribution, not upgrade labels or average revenue
+    from mismatched populations
+  stop_condition: Baseline contribution is unavailable, existing offers suffice or
+    guardrails worsen
+  failure_mode: Comparing capped Starter with former unlimited pricing or ignoring
+    refunds and operating cost
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Same-period paid seats, revenue, refunds, cost-to-serve, upgrade and
+      retention by eligible cohort; no deterioration claim from a headline-price comparison.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Existing billing and product reports plus a manual eligible-cohort
+      review
+    expected: Incremental retained contribution, not upgrade labels or average revenue
+      from mismatched populations
+    failure: Baseline contribution is unavailable, existing offers suffice or guardrails
+      worsen
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Lower entry prices improve acquisition and profitable upgrades already
+      follow.
+    response: The design stays conditional. Same-period paid seats, revenue, refunds,
+      cost-to-serve, upgrade and retention by eligible cohort; no deterioration claim
+      from a headline-price comparison.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Existing billing and
+      product reports plus a manual eligible-cohort review'
+    response: Compare incremental outcomes after operating cost before integration.
+      Baseline contribution is unavailable, existing offers suffice or guardrails
+      worsen
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 4
+  current_problem_rank: 4
+  name: Entitlement and payment exception reconciliation
+  owner: Proposed support and finance owners with commercial systems engineering
+  operator_decision: Resolve a genuine disagreement between payment, entitlement and
+    lifecycle state
+  full_system: Consume authoritative direct and store events, preserve source precedence
+    and event time, reconcile entitlements and exceptions, deliver approved support
+    actions once, and recover from out-of-order events. Preserve documented group
+    migration and do not send automatic sales messages from uncertain state.
+  manual_and_native_baseline: Existing billing reports, native integrations and manual
+    support exception review
+  inputs_and_access: Private direct, store, entitlement and group-transition records
+    with authorized processing
+  outcome: Fewer unresolved incorrect states and repeat support minutes at unchanged
+    refund and access correctness
+  stop_condition: Current native systems already handle the cases or no repeat costly
+    exception is found
+  failure_mode: A late individual event overrides a valid group entitlement or creates
+    duplicate outreach
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Permitted exception examples, entitlement history, store and direct
+      events and resolution time; compare existing billing reports first.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Existing billing reports, native integrations and manual support exception
+      review
+    expected: Fewer unresolved incorrect states and repeat support minutes at unchanged
+      refund and access correctness
+    failure: Current native systems already handle the cases or no repeat costly exception
+      is found
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Store convenience is worth its price and existing reconciliation
+      already handles exceptions.
+    response: The design stays conditional. Permitted exception examples, entitlement
+      history, store and direct events and resolution time; compare existing billing
+      reports first.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Existing billing reports,
+      native integrations and manual support exception review'
+    response: Compare incremental outcomes after operating cost before integration.
+      Current native systems already handle the cases or no repeat costly exception
+      is found
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 5
+  current_problem_rank: 5
+  name: Qualified release-quality evidence and remediation system
+  owner: Proposed clinical quality and product-release owners; no clinician role is
+    assumed for Rahul
+  operator_decision: Route a qualified, reproducible note-quality defect to appropriate
+    review and remediation
+  full_system: Use authorized examples, qualified severity labels, versioned regression
+    sets, reviewer adjudication and release decisions; link support reports to defect
+    resolution. Synthetic cases can test evidence handling only, not clinical accuracy.
+  manual_and_native_baseline: Current qualified manual quality review and release
+    process
+  inputs_and_access: Permitted representative examples, qualified reviewers and approved
+    quality definitions; no patient data access is authorized
+  outcome: Reviewer-defined defect and remediation measures with appropriate denominators;
+    no claim of medical safety or commercial lift from software tests
+  stop_condition: Qualified labels, data permission or operating owner are unavailable,
+    or current review already suffices
+  failure_mode: Treating an unqualified text comparison or selected review as a clinical
+    benchmark
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: Qualified reviewers on permitted representative examples, version and
+      severity; synthetic tests only prove workflow handling, never medical accuracy.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Current qualified manual quality review and release process
+    expected: Reviewer-defined defect and remediation measures with appropriate denominators;
+      no claim of medical safety or commercial lift from software tests
+    failure: Qualified labels, data permission or operating owner are unavailable,
+      or current review already suffices
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Historical issues are fixed or examples are unrepresentative.
+    response: The design stays conditional. Qualified reviewers on permitted representative
+      examples, version and severity; synthetic tests only prove workflow handling,
+      never medical accuracy.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Current qualified
+      manual quality review and release process'
+    response: Compare incremental outcomes after operating cost before integration.
+      Qualified labels, data permission or operating owner are unavailable, or current
+      review already suffices
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+- original_problem_rank: 10
+  current_problem_rank: 9
+  name: Operator-owned internal workflow exception handling
+  owner: Proposed support or finance workflow owner with commercial systems engineering
+  operator_decision: Take responsibility for one real recurring exception instead
+    of silently dropping or duplicating work
+  full_system: Map the real workflow’s authoritative records and native controls,
+    then add only missing identity reconciliation, explicit failure state, retries,
+    reason, owner and audited resolution. Measure adoption and removed repeat effort
+    before expanding across the named stack.
+  manual_and_native_baseline: Current native automation, alerts and a manual exception
+    queue
+  inputs_and_access: One permitted recurring workflow and current operator evidence;
+    actual internal architecture remains unknown
+  outcome: Net saved operator time and fewer unresolved exceptions after maintenance
+    and error costs
+  stop_condition: No recurring burden, native controls suffice or users do not adopt
+    the workflow
+  failure_mode: Assuming every named tool is disconnected or treating a green integration
+    run as a correctly resolved business exception
+  current_baseline_status: Unknown; no private workflow, labeled operating sample
+    or business baseline was inspected.
+  commercial_test:
+    question: Does this candidate impose a material burden or forego a valuable decision?
+    evidence: A permitted real recurring workflow, exception and operator task with
+      current native automation, resolution time and failure cost; no missing-reliability
+      assertion.
+    pass_limit: Need alone does not show this design improves outcomes.
+  policy_test:
+    question: Does the declared action beat the manual or native baseline under the
+      stated outcome?
+    comparison: Current native automation, alerts and a manual exception queue
+    expected: Net saved operator time and fewer unresolved exceptions after maintenance
+      and error costs
+    failure: No recurring burden, native controls suffice or users do not adopt the
+      workflow
+    pass_limit: Historical association is not causal lift; intervention assignment
+      and confounding need explicit treatment.
+  technical_test:
+    question: Does the implementation follow a frozen, reviewed policy and recover
+      without duplicate or lost business actions?
+    evidence: Clearly labelled synthetic or otherwise permitted fixtures; no software
+      was built in this task.
+    expected: Identity, uncertainty, refusal, out-of-order and recovery cases follow
+      the stated policy.
+    pass_limit: This proves neither company need, policy value nor commercial benefit.
+  adversarial_rounds:
+  - round: 1
+    case_against: Current alerts and integrations are sound; the hire supports scale
+      or new products.
+    response: The design stays conditional. A permitted real recurring workflow, exception
+      and operator task with current native automation, resolution time and failure
+      cost; no missing-reliability assertion.
+  - round: 2
+    case_against: 'Existing tools or a manual fix may dominate: Current native automation,
+      alerts and a manual exception queue'
+    response: Compare incremental outcomes after operating cost before integration.
+      No recurring burden, native controls suffice or users do not adopt the workflow
+  permission: Proposal only. No company build, outreach, application, paid access
+    or account creation authorized by this diagnosis.
+remaining_limits:
+- No private operating baseline, customer interview, causal experiment or current
+  internal architecture was inspected.
+- This diagnosis does not repair the missing full-study gates or certify current hiring.
+- No new implementation or external contact occurred.
+scoped_review:
+  result: failed
+  rounds: 2
+  remaining_finding: BetterContact vertical claims link to the study claim ledger
+    instead of the vertical claim ledger in six active candidate explanations. The
+    underlying claim references remain recorded.
+  limitation: This status applies to the bounded correction set, not a new factual
+    rejection of every company diagnosis.

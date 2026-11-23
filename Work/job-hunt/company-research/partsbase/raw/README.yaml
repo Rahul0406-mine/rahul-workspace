@@ -1,0 +1,8 @@
+purpose: raw inputs kept for checking
+files:
+  - file: posting-record-fields.json
+    what: fields of the workspace posting record without the long description (the description is in ../posting-snapshot.md)
+    date: 2026-11-19
+  - file: ashby-board-listing.yaml
+    what: result of the public Ashby job board listing for the partsbase board, read 2026-11-19
+not_saved: web page bodies were read through the fetch tool and summarised in vertical-research/sources.yaml; full pages are not stored

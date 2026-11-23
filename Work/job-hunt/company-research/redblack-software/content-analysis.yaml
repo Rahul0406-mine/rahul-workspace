@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+reach: 'Not reached: company LinkedIn, X, blog, webinars, executive posts. Only press releases and the homepage were read.'
+observed_content:
+- {item: 'Business Wire press releases: Atlanta headquarters (2026-09-02), Vicus Capital migration (2026-04-23), award finalist (2026-06-08), cash management launch (2025-10-16), Focus Financial partnership (2025-05)', cadence: 'about one release every one to three months', source: 'rs-05 search list', label: observed titles}
+- {item: 'Awards and recognition banner on homepage', source: rs-03, label: observed}
+- {item: 'Customer quotes and one case study (Balentine) linked', source: rs-03, label: observed}
+- {item: 'Trade press: Wealth Mosaic profile, InvestmentNews analysis (third party, skeptical)', source: 'rs-06 rs-07', label: observed}
+gaps: 'No evidence of founder or executive posting, educational content, product walk throughs or any content aimed at junior operators. Unknown, not proven absent.'
+opening_for_rahul: 'Content that fits proof of work: public workflow demos using synthetic adviser data (lead routing, enrichment, CRM hygiene) in Clay, n8n or Make, framed for wealth technology vendors. Conditional: the company may not value public content; unknown.'

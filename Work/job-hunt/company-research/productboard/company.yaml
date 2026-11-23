@@ -1,0 +1,37 @@
+company: Productboard
+domain: productboard.com
+checked: '2026-11-14'
+vertical: product management software (customer feedback, prioritisation, roadmaps and now an AI agent system called Spark)
+identity_check: Home page read from productboard.com on 2026-11-14 names the company, describes a product management platform for product teams, and lists Spark. Vertical confirmed from the company's own site, not assumed.
+review_status: first pass, no independent review
+facts:
+- id: pb-01
+  fact: "Sells a product management platform to product teams and their partners (product, engineering, design, sales, customer success). Core: feedback capture and insights, prioritisation, roadmaps, product portals, integrations with Jira, Azure DevOps, Salesforce, Amplitude, Mixpanel. Home page claims 25+ native integrations and a security attestation."
+  label: claimed, s-03, read 2026-11-14
+- id: pb-02
+  fact: Spark, an agent system for product work, announced 2026-06-22 as the first agentic product system. Agents for feedback analysis, spec writing, competitive research and codebase understanding; reusable Skills; a Model Context Protocol connection to push specs to Claude Code, Codex and Cursor. Several features marked beta. No customer numbers given. A third party summary says an earlier Spark agent was unveiled October 2025.
+  label: claimed, s-05 read; October 2025 date from search excerpt
+- id: pb-03
+  fact: Pricing page lists two plans, Business and Enterprise, priced per maker (minimum 5 makers), no dollar figures shown (request a demo or contact sales). Business includes 500 AI credits per maker per month; Enterprise 1,500 base plus 800 per extra maker. Top ups 50 credits for 5 dollars monthly, 600 for 60 dollars annual. Annual billing saves 21 percent.
+  label: observed, s-04 read 2026-11-14
+- id: pb-04
+  fact: "Customer logos on the home page include Autodesk, Zoom, Salesforce, Coca-Cola, Cvent, OutSystems, Cartier, Hilti, Ubisoft, commercetools, Medtronic, McGraw Hill. Results cited: Autodesk scaled product operations across 20 teams in two months; Salesforce cut release planning from three weeks to three days; OutSystems 30 percent productivity gain. No total customer count."
+  label: claimed, s-03
+- id: pb-05
+  fact: Series D of 125 million dollars at a 1.725 billion dollar valuation, announced February 2022, led by Dragoneer and Tiger Global; total funding 262 million dollars. No newer round found.
+  label: claimed by the company in 2022, s-08 excerpt; no 2026 round found, absence not proof
+- id: pb-06
+  fact: In April 2026 the company cut more than 30 percent of staff in one round. The chief executive and co-founder Hubert Palan linked it to AI taking over the process layer of software development and moved the company to an AI-only operating model. Board agreed in February 2026. A second Czech report says about 100 people, one fifth; the two reports disagree.
+  label: claimed, s-07 read, s-09 excerpt
+- id: pb-07
+  fact: "Headcount: more than 350 at end of 2025 (Czech report). After a cut above 30 percent, roughly 245 or fewer is our inference; the retained record says 309 and other trackers say 240 to 340. Treat as unknown."
+  label: conflict, inferred
+- id: pb-08
+  fact: Founded 2014; headquarters San Francisco per posting record, with large teams in Prague and Brno. Chief executive and co-founder Hubert Palan.
+  label: claimed, s-07, s-15
+- id: pb-09
+  fact: Review sites show G2 about 4.3 out of 5 from roughly 254 reviews; common complaints are limited reporting, per maker cost for larger teams and a steep learning curve. Employee sentiment in April 2026 is negative (a one star Glassdoor review calling it a dying unicorn; a tracker shows 38 percent would recommend). Anonymous and small sample.
+  label: claimed, excerpts, s-10, s-11
+- id: pb-10
+  fact: The same hiring board lists a Marketing Systems Strategy and Ops Lead (San Francisco, published 2026-09-17) and an AI Customer Success Engineer (San Francisco, 2026-09-23) alongside this role, so the company is rebuilding go to market systems and customer adoption roles after the cut.
+  label: observed on s-01; reason is inferred

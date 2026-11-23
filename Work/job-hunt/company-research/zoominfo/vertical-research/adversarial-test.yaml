@@ -1,0 +1,36 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher argued against each point, two rounds for the top problems.
+tests:
+- conclusion: The role is open
+  attack: The board may be cached or the posting may be evergreen
+  result: Updated the same day, first published 2026-11-02. Page presence is not hiring intent; four sibling postings in the same wave support real hiring. Application form not submitted.
+  status: holds, caveat
+- conclusion: The role is hybrid, not remote
+  attack: The tag may be copied boilerplate
+  result: The form question states the policy and asks commutable distance. Holds.
+  status: holds
+- conclusion: zi-p1 pricing transition and retention is the top problem
+  round_one_attack: A skeptical investor says the pricing change is a standard move, retention of 88 percent is normal for the category, and cash flow is strong, so the problem is overstated.
+  round_one_result: Operating cash flow and margin of 39 percent are real and cut against survival risk. But retention fell three quarters running (90, 89, 88) and revenue shrank; the size of stakes stays high. Narrowed to "renewal forecasting and expansion under new pricing", not survival.
+  round_two_attack: The retention fall may be the result of the seat cuts and layoffs at customers, not pricing, so a build on pricing misses the cause.
+  round_two_result: Cannot separate the causes from public data. Build stays a conditional design; wording keeps the uncertainty.
+  status: survives narrowed
+- conclusion: zi-p2 AI agents compress seats
+  round_one_attack: Large language models have been predicted to replace data sellers for years; the filing wording is standard risk language.
+  round_one_result: The risk factor wording is generic. But the company itself rebuilt its product (agents, headless layer) and cut staff, which is behaviour, not boilerplate. Holds with narrower claim.
+  round_two_attack: Rivals' accuracy claims are vendor claims; the database may remain superior.
+  round_two_result: True, no independent test found. Keep as inferred.
+  status: survives narrowed
+- conclusion: Specificity test, swap another company in
+  attack: Seat to credit pricing pain applies to any software company
+  result: The seat compression language, the 1,851 large customers, the services arm selling implementation of a new credit model, and the waterfall overlap with Clay are specific to this company. The generic part is the pricing change.
+  status: holds, narrowed to the services and renewal context
+- conclusion: The Professional Services role is separate from the company's own sales machine
+  attack: Job text mentions pre-sales scoping and could be an internal role
+  result: Text says work is within enterprise customer engagements and tracks hours and time. Holds, inferred.
+  status: holds
+- conclusion: The record headcount of 3000 or more is stale
+  attack: Reallocations may keep the total above 3,000
+  result: 20 percent of about 3,000 first quarter headcount, net 450 after reallocation, gives about 2,550 to 2,700. Hiring since is unknown. Conclusion is "probably stale", inferred.
+  status: holds, inferred
+what_changed: zi-p1 and zi-p2 were narrowed from "pricing and AI threaten revenue" to renewal forecasting and seat compression. Survival wording removed.

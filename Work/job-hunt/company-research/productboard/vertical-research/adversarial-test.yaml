@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open now
+  attack: The board might hold a stale listing, or the role might be closed on the apply page.
+  result: Board queried live 2026-11-14 lists it, first published 2026-11-03, eleven days ago. The apply page renders by script and was not opened, so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: The role is hybrid in San Francisco, not remote
+  attack: Boilerplate may be copied across roles while the real policy is flexible, or remote may be allowed for the right hire.
+  result: Board field says hybrid and posting says Monday, Tuesday, Thursday in office, plus the form commute question. The same board labels remote roles in the United Kingdom, Poland and Slovakia, so the labels are used with care. Practice could still differ; no source shows it.
+  status: holds
+- conclusion: The vertical is product management software
+  attack: Brief said so but the company may have pivoted, or the site may describe something else.
+  result: Home page names a product management platform; the pivot is toward AI agents for the same product management work, not a different vertical.
+  status: holds, with the note that the category itself is under pressure
+- conclusion: The April 2026 layoff was more than 30 percent
+  attack: Sources conflict; one says about a fifth (100 people).
+  result: The Lupa report says more than 30 percent and was read; the cc.cz figure of about 100 people was an excerpt. Staff count before was above 350, so 100 people would be under 30 percent. Cannot resolve. Use cut of one fifth to one third.
+  status: unresolved, range stated
+- conclusion: The company is rebuilding go to market after the cut
+  attack: The role may simply replace a departure, and the three roles may be unrelated; hiring right after a layoff can signal churn.
+  result: Dates fit a rebuild but no source states a reason. Churn is possible.
+  status: inference only
+- conclusion: Series D means a healthy recent raise
+  attack: The raise is from 2022.
+  result: Confirmed, the latest round found is February 2022. No newer funding found; search coverage of 2026 news is weak, so a later round cannot be excluded.
+  status: weak, stated as old
+- conclusion: Employee sentiment is negative
+  attack: A handful of anonymous reviews right after a layoff is a biased sample; one source alleges review removal, also anonymous.
+  result: Sample is tiny and timing biased. Used only as a risk flag, never as fact about the company.
+  status: weak signal
+- conclusion: The top problem is Spark adoption against stronger bundles
+  attack: Maybe Spark is already strongly adopted and the company reports it in places not reached.
+  result: No customer numbers found on the Spark post or home page; Atlassian bundle impact is from third party summaries. Not tested with customer data.
+  status: holds as a conditional risk
+- conclusion: Rahul can apply
+  attack: The posting asks for 3+ years in a GTM team, a science degree and United States work authorization.
+  result: Each is a real gap or unknown; the opening text invites candidates without many years and asks for proof of work. Eligibility is unknown and the form asks directly.
+  status: needs clarification, not rejected

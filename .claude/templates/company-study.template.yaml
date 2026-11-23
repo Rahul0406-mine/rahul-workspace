@@ -1,0 +1,29 @@
+# Copy to Work/job-hunt/company-research/<company>/study/manifest.yaml and fill in.
+# Machine ledgers and narrative sections support evidence checks. Rahul reads Work/job-hunt/master_docs/<company>.md.
+company: <company>
+study: <short descriptive name, for example first-study>
+reading_copy: Work/job-hunt/master_docs/<company>.md
+tags:
+- recommended final pipeline and workaround
+purpose: <why this company is studied>
+historical_or_current: current
+created_at: <from .machine/scripts/records.py now>
+stage_verdicts:
+  research: pending        # ready for next stage | bounded research case | blocked | defer | pending
+  analysis: pending
+  presentation: pending
+artifacts:                 # kind: file name inside this folder (newest revision; older files stay)
+  claims: claims-1.yaml
+  questions: questions-1.yaml
+  competitors: competitors-1.yaml
+  research: research-1.yaml
+  dossier: dossier.md
+  gate: gate.yaml
+  review-research: review-research.yaml     # needed before analysis; verdict pass and no unresolved_material_findings
+  review-analysis: review-analysis.yaml     # needed before presentation
+  commercial-system: commercial-system.yaml # presentation stage
+  problem-inventory: problem-inventory.yaml # presentation stage
+  analysis: analysis.yaml                   # presentation stage
+  rahul-use: rahul-use.yaml                 # presentation stage
+open_questions: []
+pending_research_requests: null   # file name when analysis sent research back, else null

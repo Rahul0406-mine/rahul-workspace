@@ -1,0 +1,96 @@
+name: models-run-log
+company: mudita-studios
+date: '2026-11-11'
+purpose: Third run of the five research models (version 3), first company where the pipeline order is models first. Written while working so mistakes and weak points can be traced and compared with the Secfix and Runware logs.
+pick_reason: Named by Rahul in PARK-158 (Mudita Studios models-first). Earlier skipped for Runware because the description was weak; that weakness is confirmed (LinkedIn copy, body partly blank, no employer board).
+pipeline_order_used: 'Site and posting read, first pass of the models written with an unknown list, then the reading tasks, then the research steps, then the second pass. Improvement i1 applied as designed, with one slip (m1).'
+inputs_used:
+- posting sheet row and the Shortlist raw edition
+- LinkedIn posting and company page
+- muditastudios.com (home, idea, corporate, venture), buildmudita.com (home, portfolio, tools, team, research, CentSight), muditavp.com (home, who we back)
+- High Alpha Studio and Atomic home pages
+- search results for the posting, funding, portfolio, the former chief executive and go-to-market hires
+output: research.md sections 1 to 11, posting-snapshot.md, opportunity.yaml, company.yaml, gate-report.yaml
+first_pass:
+  written_after: the home page of muditastudios.com, the LinkedIn posting, one search on the posting, one on the company, the venture and idea pages
+  unknown_cells_and_what_each_made_the_research_read:
+  - cell: market problem map, every segment pain and willingness to buy
+    reading_task: 'read the sister fund site and the portfolio pages for customer stories (done: muditavp.com, buildmudita.com, CentSight release)'
+  - cell: decision making unit, decision maker and gatekeeper
+    reading_task: 'find the studio team page (done: buildmudita.com team; two roles stay unknown)'
+  - cell: competitor positioning, no comparison page named
+    reading_task: 'name two venture studios from a search and open their pages (done: High Alpha, Atomic)'
+  - cell: motion map, outbound and account based marketing not searched
+    reading_task: 'two targeted searches each (partly done: only a general go-to-market hire search and a studio news search ran, so the cells stay unknown)'
+  - cell: posting requirements, fields blank
+    reading_task: 'find the employer board (done: none exists; careers pages 404)'
+  - cell: who runs the studio
+    reading_task: search for the chief executive (found the former chief executive left in April 2026; this was not on any studio page)
+numbers:
+  new_searches: 6
+  pages_opened: 17 (counted from the extract results)
+  pages_failed: 5 (careers and orbit pages and the team page of the fund, all 404)
+  competitors_named: 2 (both pages opened)
+  customer_stories_read_in_full: 0 (CentSight release read as a snippet only; no customer quote from a buyer of the studio)
+  market_problem_map_pain_cells_unknown: 3 of 4 segments
+  decision_unit_roles_unknown: 2 of 6 (decision maker for the role, gatekeeper)
+  motions_unknown_or_not_found: '3 of 7 unknown (outbound, account based marketing, paid digital) after one or two general searches each; none called absent'
+  people_with_start_date_unknown: 1 of 4 (Kayan Mishra)
+  new_facts_not_in_the_postings_sheet: 'about 20: the new site, four companies, Demo Day date, former chief executive, fund size, location conflict, free tools, no employer board'
+did_the_models_steer_the_work:
+- 'Yes, three times: the first pass listed "decision maker unknown" and sent me to the team page; "competitor not named" sent me to two studio pages; "who runs the studio" came from the decision unit table and led to the news that the chief executive left. The last one changes the picture of the company and was on no page the studio published.'
+- 'Partly: the problem map sent me to the portfolio but the studio publishes no buyer story for its own customers, so those cells stay unknown.'
+- 'No: the hypothesis again came from the posting wording first; the models confirmed its shape and added three competing explanations.'
+mistakes_of_the_assistant:
+- id: m1
+  what: Opened two more pages (the fund site and the chief executive search) before writing the first pass, so the first pass was not strictly first.
+  effect: The unknown list is slightly shorter than a true first pass; the steering count above is a lower bound.
+  cause: Read what the search returned instead of stopping at the site and the posting.
+  fix: Write the first pass right after the site and posting; recorded here, not hidden.
+- id: m2
+  what: Read the people slider on muditastudios.com as staff (names with titles such as Director of Sales).
+  effect: 'Caught before writing: the logo captions showed portfolio company names; no staff were wrongly counted.'
+  cause: Titles beside names look like a team page.
+  fix: Check who a name belongs to from the image caption or the company page before listing a person (added to the people step in the gate file note below).
+- id: m3
+  what: Trusted the sheet location (Remote) before opening the posting.
+  effect: The page said New York, NY; two sources disagree and the role is in a location conflict.
+  cause: The sheet copied the newsletter line.
+  fix: Always record the header location of the live listing and mark conflicts.
+- id: m4
+  what: The first LinkedIn extract returned blank sections and I almost treated the posting as read.
+  effect: The text is partial; the gate item on the full posting stays unknown.
+  cause: LinkedIn public pages hide the body for visitors.
+  fix: Marked as partial in the snapshot; readiness fields stay unknown.
+weak_points_of_the_models:
+- id: w1
+  model: competitor positioning
+  problem: Written for product companies; a venture studio has no head to head competitors with published prices, so every price row is not published.
+  suggestion: For service or studio companies, compare the offer lists and say prices are not published.
+- id: w2
+  model: market problem map
+  problem: The studio has two kinds of customer (funds and portfolio companies) and publishes a story for neither buyer type, so the map is mostly unknown.
+  suggestion: Add a row for the company's own funder or parent when the company is part of a group.
+- id: w3
+  model: all five
+  problem: A company with a posting only on an aggregator cannot fill the posting based cells, so the models lean on the company site.
+  suggestion: 'Add a note to the opportunity step: when no employer board exists, record that and cap application priority at low.'
+comparison_with_secfix_and_runware:
+  similar:
+  - The hypothesis was written from the posting and kept; the models added competing explanations, not a new problem.
+  - Assumption scores remain the assistant's judgement; low, medium, high with reasons is easier to defend than numbers.
+  - Most new facts came from reading pages the models forced me to open.
+  different:
+  - 'Models first changed the reading list in three places and surfaced a fact (the chief executive left) that no studio page states. In Secfix and Runware the models ran after the research and found nothing like it. Evidence tier: one company, so not proof the order matters, only a first sign.'
+  - Mudita has no employer board, so the posting side is thin (Secfix and Runware had full boards).
+  - Mudita has no price lists, so the competitor table is shorter than Runware's.
+judgement_of_usefulness:
+  verdict: Running the models first is worth keeping; the unknown list became a useful reading plan and found one fact the studio does not publish. Not proven that it changes a hypothesis.
+  not_proven: Whether models first beats models after on a company with a full employer board.
+pipeline_changes_proposed:
+- 'Opportunity step: record the header location of the live listing, mark conflicts, and when no employer board exists cap application priority at low (m3, w3).'
+- 'People step: check which company a named person belongs to before listing them (m2).'
+- 'Competitor model: for studios and service companies compare offers and say prices are not published (w1).'
+- 'Gate file: add a script run (.machine/scripts/gate-report.py) to the handing over section.'
+open_for_rahul:
+- Whether to leave Mudita as a research case (recommended: applications are deferred and the posting is weak).

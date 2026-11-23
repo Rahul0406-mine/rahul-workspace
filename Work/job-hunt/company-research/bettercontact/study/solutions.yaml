@@ -1,0 +1,96 @@
+company: BetterContact
+status: conditional proposals; nothing built or run
+solutions:
+- problem_id: trial-activation
+  current_workflow: Posting requests activation work; current signup monitoring and message timing not publicly
+    established.
+  proposed_change: 'An activation ladder per signup: entry surface (app upload, Clay column, programming interface),
+    requests sent, valid results returned, mobile requested, second list, zero-valid run, credit limit reached,
+    upgrade. Rules route: low valid share goes to a human with list source and region attached; a high valid
+    share on an agency domain goes to the agency tier offer; users who hit the five-mobile trial cap go to
+    a Pro message. Triggers fire on events, not days.'
+  why_this_over_alternatives: Because billing counts only valid results, credits used understates effort; the
+    ladder uses requested versus valid. A days-based drip would miss a user who failed on day one.
+  do_nothing_or_manual_alternative: Founder reviews a weekly list; costs founder time and misses fast drop-offs.
+  inputs_and_access: Product events and billing data, private; a demonstration would use synthetic events only.
+  owners: GTM engineer (the open role).
+  decision_policy: Human touch when valid share is below a set line after the first run, or a mobile cap is
+    hit; line to be chosen from real data.
+  delivery_and_failure_modes: Credit farming by bots; Clay-origin users seen only as a programming interface
+    key; trial plan contents unknown.
+  smallest_useful_scope: Five events and three routes in one table connected to HubSpot properties.
+  success_measure: Share of signups reaching a first valid result within seven days; baseline unknown.
+  baseline_status: unknown; private
+  stop_condition: Funnel data shows most signups already reach first valid result, or programming interface-only
+    success dominates.
+  company_dependencies:
+  - credit asymmetry of 1 to 10
+  - valid-only billing
+  - 50 free credits
+  - Connect Intelligence on Pro and above
+  - Clay-column entry
+  specificity_test: Not established. Named buyer types, agency tiers and common enrichment events may transfer
+    to rivals. Need company-specific eligibility, ownership, integration constraints and baseline before a
+    specificity pass.
+  commercial_need_test:
+    question: Do silent trial drop-offs cost enough to matter?
+    evidence_access: Company funnel counts only (signups, first valid result, paid)
+    expected: A large share of signups never reach a valid result and those who do convert at a higher rate
+    fails_if: Most signups reach a valid result or convert regardless
+    passing_does_not_prove: That follow-up would change behaviour
+  policy_usefulness_test:
+    question: Is the routing rule better than a simple rule such as touching every company-domain signup?
+    evidence_access: Historical signups with outcomes (private)
+    expected: Higher paid conversion per human minute than the simple rule
+    fails_if: No better than the simple rule
+    passing_does_not_prove: Technical correctness; decision deferred until data exists
+  technical_correctness_test:
+    question: Does the software follow the frozen rules?
+    evidence_access: Synthetic event sequences (labelled synthetic)
+    expected: Each sequence lands on the stated route; replay gives the same result
+    fails_if: Any sequence routes differently from the written rule
+    passing_does_not_prove: Need, policy value or commercial benefit
+  remaining_risks: All three tests need private data; only the technical test can run without it.
+- problem_id: inbound-routing
+  current_workflow: Signals captured through Apify feed a Clay allbound engine; everything fires at everyone;
+    a founder checks.
+  proposed_change: 'Route instead of broadcast: score each inbound or signal by fit (agency, software embedder,
+    sales team) and strength, then send it to one of four places: self-serve nurture, a human reply with context,
+    the agency discount offer, or a partner route through Clay. Keep the reason for each route in the record.'
+  why_this_over_alternatives: The company has three buyer shapes with different offers (agency tiers, embed
+    via programming interface, direct sales team); one blast treats them the same.
+  do_nothing_or_manual_alternative: Founder triage; breaks as inbound grows (founder statement).
+  inputs_and_access: HubSpot, Clay, Apify capture (private); demonstration synthetic.
+  owners: GTM engineer.
+  decision_policy: Route by segment and signal strength; thresholds to be set from reply and conversion history.
+  delivery_and_failure_modes: Misrouted high intent leads; duplicates between Clay and HubSpot.
+  smallest_useful_scope: One signal source, three routes, a log of why.
+  success_measure: Median time from signal to first human reply; baseline unknown.
+  baseline_status: unknown; private
+  stop_condition: Response time already low after the two growth hires.
+  company_dependencies:
+  - three buyer shapes with distinct offers
+  - Clay and HubSpot build owned by a founder
+  - agency tier price points
+  specificity_test: Not established. Named buyer types, agency tiers and common enrichment events may transfer
+    to rivals. Need company-specific eligibility, ownership, integration constraints and baseline before a
+    specificity pass.
+  commercial_need_test:
+    question: Is slow or wrong routing costing deals?
+    evidence_access: Inbound counts and reply times (private)
+    expected: Long reply times on valuable inbound
+    fails_if: Fast replies already
+    passing_does_not_prove: That a rule set will fix it
+  policy_usefulness_test:
+    question: Does segment routing beat first come first served?
+    evidence_access: Past inbound with outcomes (private)
+    expected: More meetings per human minute
+    fails_if: No difference
+    passing_does_not_prove: Technical correctness
+  technical_correctness_test:
+    question: Do synthetic signals reach the stated route with the stated reason?
+    evidence_access: Synthetic fixtures
+    expected: All fixtures route as written
+    fails_if: Any mismatch
+    passing_does_not_prove: Need or benefit
+  remaining_risks: Private data again; segmentation labels may be wrong.

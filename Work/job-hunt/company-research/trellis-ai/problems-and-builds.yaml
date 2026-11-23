@@ -1,0 +1,41 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul experience never lower a rank or build (decision 237). All are conditional risks, not proven failures.
+problems:
+- rank: 1
+  problem: Buyers in a regulated, many stakeholder market are asked to trust large outcome claims with no named customer, case study or published method, while a funded rival names customers.
+  size: 5
+  impact: 5
+  label: observed absence plus inferred; weak on the rival side (search excerpts)
+  build: 'A public proof pack: anonymised outcome report template, a methods page for each number, and a comparison table on what each rival publishes. Done on sample data with sources marked.'
+- rank: 2
+  problem: 'The sales team is being scaled at the same time as the first outbound engine: four account executives and two strategic sales directors are open, with pipeline supply designed from zero.'
+  size: 5
+  impact: 5
+  label: inferred from observed postings
+  build: 'A working outbound engine on Clay: target lists by segment, specialty drug spend, electronic health record system, buying signals, scoring, routing to account executives and a report in HubSpot. Tested on a sample list of public provider groups.'
+- rank: 3
+  problem: Buying signals in this market are time sensitive (new infusion sites, acquisitions, payer policy changes, drug launches) and the public content on payer policy has gone quiet.
+  size: 4
+  impact: 4
+  label: inferred; blog partial
+  build: A signal feed that joins payer policy changes and new site news to named accounts and outbound triggers, with a draft message for each trigger for human approval.
+- rank: 4
+  problem: Security and compliance claims sit on a page with no visible trust center, while buyers handle protected health data and give the agent portal credentials.
+  size: 4
+  impact: 4
+  label: observed absence in pages read; unverified
+  build: A buyer facing security questionnaire answer set and trust page draft built only from the claims the company already makes, each tagged claimed or evidenced.
+- rank: 5
+  problem: Outbound across email, LinkedIn and phone to healthcare operations leaders carries legal and deliverability risk and needs clean data in HubSpot.
+  size: 3
+  impact: 4
+  label: inferred
+  build: 'A rules and logging layer on the engine: suppression lists, consent notes, domain health checks and a weekly report.'
+- rank: 6
+  problem: Funding and headcount are unclear across public sources, which weakens third party research, investor trust and recruiting.
+  size: 3
+  impact: 3
+  label: observed conflict
+  build: A single company facts page maintained from primary sources for the sales team and partners.
+no_build_justified_note: Ranks 1 and 2 rest on observed postings and page absences; none rests on customer data.
+hardest_credible_build: Rank 2, the outbound engine with signals and routing, because the posting asks for exactly this and it can be shown on public data.

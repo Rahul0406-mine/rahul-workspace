@@ -1,0 +1,42 @@
+checked: 2026-11-13
+gaps:
+  - gap: 'Free self-hosting feature boundary unclear'
+    actor: engineer evaluating self-hosting
+    step: evaluation
+    claims: [nv-09, nv-10]
+    strength: independent but small sample
+    competing: 'docs now state the split; issue may predate the docs page'
+    verify: 'read current self-hosting docs and issue after 2026-05'
+    next_test: 'compare docs date against issue dates'
+  - gap: 'Bill prediction across three meters'
+    actor: buyer and finance
+    step: purchase
+    claims: [nv-06, nv-07, nv-11]
+    strength: observed plus rival
+    competing: 'calculator or dashboard spend alerts may cover it (pricing page mentions usage breakdown and alerts)'
+    verify: 'open dashboard (not allowed without account)'
+    next_test: 'model sample workloads from published rates'
+  - gap: 'Webhook delivery guarantees (20 second timeout, two retries)'
+    actor: engineer
+    step: build
+    claims: [nv-11]
+    strength: rival claim only
+    competing: 'may have changed'
+    verify: 'documentation'
+    next_test: 'read webhook docs'
+  - gap: Licence boundary for embedding self-hosted Nango
+    status: open (no answer found)
+    actor: SaaS engineer
+    step: evaluation
+    claims:
+    - nv-24
+    - nv-32
+    strength: independent statements, 2023 to 2026
+    next_test: read licence file; ask the company (Rahul's step)
+  - gap: Self-hosted Nango upkeep burden, no figure
+    status: unknown
+    claims:
+    - nv-26
+    - nv-27
+    competing: answers come from rivals
+    next_test: find a self-hoster's write up

@@ -1,0 +1,39 @@
+checked: '2026-11-19'
+limit: 'Only 17 of 28 posts on forgepoint.ai/insights were visible (load more not expanded). LinkedIn, X, podcasts and the 11 unseen posts were not reached. No category labels on the page.'
+blog:
+  source: https://forgepoint.ai/insights
+  window: 2025-01-10 to 2026-04-02
+  visible_count: 17
+  total_count: 28
+  rate: 'uneven; seven posts on 2026-04-01 and 2026-04-02, two in January 2025, none visible in March 2026 or February to July 2025'
+  latest_visible: 2026-04-02 (over seven months before this check)
+  label: observed
+posts:
+- 'Apr 2 2026: 78% of customers buy from the first responder. What''s your quote turnaround?'
+- 'Apr 2 2026: The reshoring paradox: demand is coming, but can you quote it?'
+- 'Apr 2 2026: What AI agents actually do in a manufacturing back office'
+- 'Apr 1 2026: The 2-hour quote that should take 15 minutes'
+- 'Apr 1 2026: Tariffs Are Back. Your Back Office Isn''t Ready.'
+- 'Apr 1 2026: State-of-the-art shop floor, spreadsheet-driven office'
+- 'Apr 1 2026: The quote-to-cash gap nobody talks about'
+- 'Feb 26 2026: The same question every prospect asks us.'
+- 'Feb 10 2026: The day the spreadsheet broke.'
+- 'Jan 20 2026: Three predictions for manufacturing in 2026.'
+- 'Dec 16 2025: End-of-quarter scrambles aren''t hustle. They''re process failure.'
+- 'Nov 11 2025: The CFO''s case for faster quoting.'
+- 'Oct 21 2025: What automation isn''t.'
+- 'Sep 22 2025: Hiring an estimator in 2025.'
+- 'Aug 13 2025: What a 4-day quote actually costs you.'
+- 'Jan 15 2025: How an AI Inside Sales Rep cuts RFQ turnaround from days to hours'
+- 'Jan 10 2025: Why Human-in-the-Loop is Critical for Manufacturing AI'
+patterns:
+- Pain-led buyer education aimed at estimators, owners and finance leaders (cost of slow quotes, hiring difficulty, tariffs, reshoring). Observed.
+- Trust and human approval are a recurring theme (human-in-the-loop, "same question every prospect asks us"). Observed.
+- Posts are published in bursts, which looks like batch writing rather than a steady weekly rhythm. Inferred.
+- A Brand and Content Manager role is open, so content ownership is being hired. Observed (Ashby board).
+- Press logos (Axios, Forbes, Business Insider, Wall Street Journal, Fortune) on the homepage are claimed; articles not opened except TNW.
+gaps_for_a_go_to_market_builder:
+- No visible content tied to tracking or attribution of leads to quotes requested.
+- No industry-by-industry proof pages beyond one case study (SIP Manufacturing).
+- Nothing visible since April 2026 on the blog; seed announcement and ARR news exist only as external coverage.
+content_opportunity: 'A small proof of work: turn the posting domain into a public data account-and-signal study of United States metal fabricators (hypothetical, public data only, no company data).'

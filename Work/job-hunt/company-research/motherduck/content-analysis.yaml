@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+limit: Only the company blog front page (about 20 posts, 2026-09-21 to 2026-11-13) and the home page were read. LinkedIn, X, YouTube, the newsletter and the Dive Gallery were not reached.
+blog:
+  source: https://motherduck.com/blog/
+  window: 2026-09-21 to 2026-11-13 (about 8 weeks, about 20 posts shown)
+  rate: about two to three posts a week, rising around the October launch week
+  authors_seen: Jordan Tigani (chief executive), Jacob Matson, Simon Spati (ecosystem newsletter), Mehdi Ouazza, Alex Monahan, Sheila Sitaram, Kaitlyn Henry (chief of staff), Dumky de Wilde, Colin Rogers, Hamilton Ulmer
+  label: observed
+themes:
+- Launch posts (Ducktober, eight launches in eight days; Agent Chat; Dive Apps; Flight Explainer; Azure waitlist)
+- Agent era positioning (Data Intelligence Engineer, context layers, business knowledge still king, data engineering as cache invalidation with Josh Wills)
+- Technical tutorials on the SQL language model function with real datasets (100,000 complaints classified in 82 seconds at about one percent of a frontier model cost, company claim)
+- Event content (Data Outpost conference in San Francisco, November 4 and 5)
+- Monthly DuckDB ecosystem newsletter
+- Vendor comparison and "top alternatives" pages (Snowflake, ClickHouse, BigQuery, Redshift, Databricks) that rank MotherDuck favorably, visible in search results
+patterns:
+- Content is written by engineers and the chief executive, in a developer voice, with runnable examples. Observed.
+- Search capture through "alternatives" pages is the same tactic Chatbase and others use; MotherDuck owns the comparison framing for its own name. Inferred.
+- The home page nav links to a free DuckDB book, a free DuckLake book, a SQL cheatsheet, a newsletter, a Slack community and merchandise: a community led funnel before sales. Observed.
+- The role asks for webinar and event operations; the company runs a conference and workshops, so event lead capture is a real workload. Inferred.
+gaps_for_a_growth_role:
+- No visible lifecycle or nurture content on the blog read; lifecycle sits in email and product, outside what was reachable. Not proven.
+- Case study page shows quotes with roles but customer count and results are not stated numerically there. Observed.

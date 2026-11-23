@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+note: 'Conditional risks, ranked only by size and impact on the company (decision 237). Not proven failures.'
+findings:
+- {id: cn-01, rank: 1, finding: 'Large card and expense platforms (Ramp, Spendesk, and others) may absorb software subscription control as a feature, shrinking the standalone category', size: 5, impact: 5, evidence: 'cv-04 cv-10 competitors list', type: inferred}
+- {id: cn-02, rank: 2, finding: 'Product led signups, demos, partners and 1,000 plus customers may not flow into one clean revenue view for a lean team; the posting asks the hire to assess the current setup and fix bottlenecks', size: 4, impact: 4, evidence: 'cv-01 cv-02 cv-06', type: inferred}
+- {id: cn-03, rank: 3, finding: 'Artificial intelligence tools are now 27 percent of platform spend (claimed) and are billed by usage, which per app subscription tracking does not fit; Cledara is building artificial intelligence tracking but delivery and accuracy are unmeasured', size: 4, impact: 4, evidence: 'cv-06 cv-07 cv-11', type: claimed share, inferred effect}
+- {id: cn-04, rank: 4, finding: 'Four stacked price meters (apps, active members, agent jobs, modules) may make cost hard to predict as a customer grows', size: 3, impact: 3, evidence: 'cv-04 cv-05', type: observed meters, inferred effect}
+- {id: cn-05, rank: 5, finding: 'A review site rates Cledara lower than Vendr on spend management depth, and rivals publish Cledara alternatives pages; search position is unmeasured', size: 3, impact: 3, evidence: 'cv-10 cv-11', type: claimed, inferred effect}

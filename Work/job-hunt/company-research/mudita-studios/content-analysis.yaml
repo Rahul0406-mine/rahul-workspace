@@ -1,0 +1,43 @@
+company: mudita-studios
+reviewed_on: '2026-11-12'
+role: Supporting evidence and gap record; current reading document is ../../master_docs/mudita-studios.md
+source_notes: Building/company-master-docs/content/mudita-studios-content.md
+source_note_status: Preserved collection notes; judgments corrected by this review where they overclaim.
+review_findings:
+- Fund and studio channels require separate grades.
+- Few reactions do not measure reach; indexed posts do not establish current cadence.
+- Comment-to-message offer does not establish manual backend execution.
+- New homepage reading differs from studio-site notes; retain the discrepancy as unresolved.
+commercial_results: Unknown; no traffic, signup, customer acquisition or revenue attribution supplied.
+source_notes_preserved: true
+channels:
+- channel: Studio LinkedIn
+  sample: Eight indexed posts, spanning October 2024 to June 2026
+  finding_and_limit: Hiring, venture-building positioning and launches appear in the sample. It is too selective
+    and old to establish current cadence; low reactions do not measure reach
+- channel: Kayan Mishra's LinkedIn
+  sample: Seven indexed posts, mostly a June 2026 cluster
+  finding_and_limit: Named launch and diagnostic offers are more concrete than broad studio slogans. Lead quality
+    and conversion are unknown
+- channel: Fund YouTube
+  sample: Ten video listings; interviews not watched
+  finding_and_limit: Named founder interviews fit founder and operator audiences. Listing views are not evidence
+    of studio acquisition or portfolio-product demand
+- channel: Fund podcast and content hub
+  sample: Five episode summaries and one article
+  finding_and_limit: These support a founder-education proposition. They are fund assets, not proof that the studio
+    serves its products' buyers effectively
+- channel: Fund X
+  sample: One post with uncertain year
+  finding_and_limit: No cadence or effectiveness grade
+- channel: Studio research site
+  sample: Collection notes describe an index and playbook; reports not opened
+  finding_and_limit: This conflicts with this review's homepage showing Miles. The research route could not be reopened;
+    current site structure remains unresolved
+- channel: Portfolio channels, TikTok and newsletter
+  sample: Portfolio feeds unread; other channels not found in the searches
+  finding_and_limit: No absence or quality conclusion
+missing_evidence:
+- Source-attributed visits, signups, qualified demand and commercial results
+- Complete current feeds where access or sampling was limited
+- Current ownership and internal workflow before any system-gap claim

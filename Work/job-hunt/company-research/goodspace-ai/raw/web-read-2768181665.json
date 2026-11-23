@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.workindia.in/",
+  "successful_route": "web tool open",
+  "tool_reference": "turn17view5",
+  "displayed_total_lines": 1068,
+  "retained_short_excerpt": "Get Calls from Candidates, Start Hiring",
+  "read_summary": "Successful web read of hiring marketplace page. Company offer is a vendor claim, not verified hiring outcomes.",
+  "separate_shell_attempt": {
+    "company": "goodspace-ai",
+    "url": "https://www.workindia.in/",
+    "status": 403,
+    "saved": "Building/sixth-ten-research/goodspace-ai/company-research/goodspace-ai/raw/additional-2768181665.html"
+  },
+  "limitation": "This receipt retains the exact short excerpt and source locator from successful tool output, not a successful shell HTML download."
+}

@@ -1,0 +1,17 @@
+# Roboflow: posting snapshot
+
+Source: https://jobs.ashbyhq.com/roboflow/687549b2-b4b3-49ee-9e05-f0393e669db4. Full text read from the retained posting record (Ashby API extraction); live metadata read from the Ashby posting API on 2026-11-14 (saved as raw/ashby-board.json, 39 jobs).
+Published 2026-10-31T17:31Z. Department and team GTM. Full time. Workplace type Remote. Location label "NY, SF or Remote (US)". Address country United States. Compensation: none shown. Applicant count, deadline, hiring manager name: not on the page.
+
+Key sentences, quoted:
+- "We're hiring a GTM Systems Engineer to build and scale the systems our revenue team runs on, reporting into the Revenue Operations lead and working hand-in-hand with sales leadership, finance, marketing, and data engineering."
+- "Revenue Operations owns the operating system for go-to-market at Roboflow: how pipeline is measured, how the forecast is built, how territories and account handoffs work, and whether the numbers can be trusted."
+- "You'll start by building under the direction of the Revenue Operations team and grow into ownership of our Salesforce architecture as the function scales."
+- Duties: "Build and extend Salesforce functionality (Apex, LWC, Flows, custom objects)"; "Implement the data models behind how we sell: account hierarchies and site-level data, product catalog and packaging, territory and coverage assignment"; "Build the inputs and enforcement behind our forecasting models: stage exit criteria and stage gates, forecast categories, pipeline snapshots"; "programmatic BI: SQL and BigQuery, code-defined dashboards"; "Own data quality ... deduplication, field standardization, ownership cleanup"; "Lead integration and data pipeline work across the GTM stack, including migrations as we retire and replace tools"; "Build the infrastructure for partner and cloud marketplace revenue: deal registration, sourced vs. influenced attribution"; "Facilitate the variable compensation program"; "Serve as the control point for AI agents in our GTM stack (permissions, access, and rollout)"; "lead routing and assignment troubleshooting, round-robin logic, SLA misses, and bulk list uploads".
+- Required: "5+ years of experience building on Salesforce in a technical admin or developer capacity"; "5+ years supporting Sales, RevOps, or GTM teams"; working SQL and a data warehouse (BigQuery, Snowflake); "Hands-on experience building or integrating LLM-based workflows, and building with AI coding agents".
+- Preferred: Salesforce Platform Developer 1; source control for Salesforce deployments; "land-and-expand enterprise sales motions, PLG, or developer-first companies"; partner or marketplace operations; variable compensation programs.
+- Where: "Roboflow is a fully distributed company. We currently have Hubs in New York City, San Francisco and Brazil"; travel stipend 4,000 dollars a year; AI stipend 350 dollars a month.
+- Interview: recruiter or hiring manager (30 minutes), technical assessment (60), two team conversations (30 each), leadership culture talk (30); "complete a role-relevant project or challenge"; references required. "The best way to stand out is to write about something you've built with Roboflow or contribute to one of our open source projects."
+
+Not stated: pay, work authorization, sponsorship, India eligibility, degree, applicant count, contact rule beyond the above.
+Quote note: dashes in the original are rewritten to commas or colons where needed.

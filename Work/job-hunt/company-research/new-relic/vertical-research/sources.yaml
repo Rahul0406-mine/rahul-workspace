@@ -1,0 +1,48 @@
+checked: '2026-11-14'
+sources:
+- id: s-01
+  title: New Relic Greenhouse board index
+  url: https://job-boards.greenhouse.io/newrelic/jobs/5436245008
+  read: page fetched, returned board index of 44 jobs, not the posting
+- id: s-02
+  title: Built In Chicago copy of the posting
+  url: https://www.builtinchicago.org/job/gtm-ai-engineer-automation-ai/11601323
+  read: fetched in full (summary); shows removed 2026-11-04
+- id: s-03
+  title: New Relic about page
+  url: https://newrelic.com/about
+  read: fetched
+- id: s-04
+  title: New Relic leadership page
+  url: https://newrelic.com/about/leadership
+  read: fetched
+- id: s-05
+  title: New Relic blog index
+  url: https://newrelic.com/blog
+  read: fetched, newest post 2026-11-09
+- id: s-06
+  title: Search excerpts, GTM AI Engineer and Manager GTM Engineering listings (Built In, 4dayweek, Accel jobs, growthtalent)
+  url: https://jobs.accel.com/companies/new-relic/jobs/84055565-manager-gtm-engineering-automation-ai
+  read: excerpt only
+- id: s-07
+  title: Search excerpts on the 2023 take private (Constellation Research, iTnews, Yahoo, TechTarget, APM Digest)
+  url: https://www.apmdigest.com/new-relic-to-be-acquired-by-francisco-partners-and-tpg
+  read: excerpt only
+- id: s-08
+  title: New Relic Agentic Platform press release 2026-02-24
+  url: https://newrelic.com/press-release/20260224-1
+  read: excerpt only
+- id: s-09
+  title: New Relic Autopilot and Ground Truth press release 2026-06-23
+  url: https://newrelic.com/press-release/20260623-2
+  read: excerpt only
+- id: s-10
+  title: Datadog third quarter 2026 results
+  url: https://finviz.com/news/415232/datadog-announces-third-quarter-2026-financial-results
+  read: excerpt only
+- id: s-11
+  title: Blog posts "Datadog vs. New Relic Pricing" and "Do You Need Forward Deployed Engineers?"
+  url: https://newrelic.com/blog
+  read: titles only, bodies not opened
+not_reached:
+  - employer posting text, application form, Reddit, Hacker News, Glassdoor, G2, LinkedIn, X, Dynatrace and Grafana current figures, New Relic revenue (private)

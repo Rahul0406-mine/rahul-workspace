@@ -1,8 +1,0 @@
-id: 8a16d302-53b9-494d-bda3-82efe92f91b7
-started: 2026-10-19T15:58:37
-title:            # set with scripts/save-conversation.ps1 -Slug <title> (or /wrap-up); renames the folder
-projects: []      # job-hunt, content-creation, workspace
-scope:            # job-hunt, content-creation, workspace or off-scope; set as soon as the subject is clear
-tasks: []
-status: open      # open | closed
-tokens:           # written by scripts/save-conversation.ps1

@@ -1,0 +1,116 @@
+company: Runware
+review_label: "Old format study: not independently reviewed in the new format. Built from research.md and its corrections only."
+checked: 2026-11-11
+source_note: "Built from research.md, research-corrections.md, commercial-sequence.md and review-resolution.md in this folder. External pages were not reopened."
+frames:
+- id: strategy-one-pager
+  name: Strategy one pager
+  cards:
+  - {text: "Market: inference for generated images, video, audio, language and 3D, billed per output or per token, plus rented graphics processors.", kind: claimed, ref: "research.md section 1"}
+  - {text: "Customer: creative and video apps, platforms and enterprise teams, developers with their own models, buyers of reserved capacity.", kind: claimed, ref: "research.md section 2"}
+  - {text: "Product: one programming interface for 400 thousand plus models, own hardware in shipping containers (Sonic Pods), serverless graphics processors.", kind: claimed, ref: "research.md section 1"}
+  - {text: "Focus found: the link between product usage and the people who sell; cause and size of any gap unknown.", kind: inferred, ref: "research.md section 9, research-corrections.md"}
+- id: swot
+  name: SWOT
+  cards:
+  - {text: "Strength: $66 million raised in total, $50 million Series A in December 2025, own hardware, published prices.", kind: claimed, ref: "research.md section 4"}
+  - {text: "Weakness: no public proof for platform and enterprise buyers; the customers, partners and enterprise pages returned errors.", kind: observed, ref: "research.md section 10.1, sources failed list"}
+  - {text: "Opportunity: switching offer aimed at fal, Replicate and WaveSpeed users, which the company claims saves 43 percent on average.", kind: claimed, ref: "research.md section 2"}
+  - {text: "Threat: fal leads with enterprise logos and forward deployed engineers; Together AI is named by the chief executive.", kind: claimed, ref: "research.md section 10.3"}
+- id: market-problem-map
+  name: Market and problem map
+  cards:
+  - {text: "Creative and video apps x cost per generation and launch day access: stated by customers in vendor published stories; pain unrated.", kind: claimed, ref: "research.md section 10.1, corrected by research-corrections.md"}
+  - {text: "Platforms and enterprise x procurement needs (certificates, single sign on, zero retention): no customer story read.", kind: unknown, ref: "research.md section 10.1"}
+  - {text: "Developers with own models x graphics processor cost: price comparison only.", kind: claimed, ref: "research.md section 10.1"}
+  - {text: "Capacity buyers x guaranteed hardware: compute pages not opened.", kind: unknown, ref: "research.md section 10.1"}
+  - {text: "Pain, willingness to buy and ease ratings stay unrated; they rest on company claims.", kind: unknown, ref: "research-corrections.md"}
+- id: customer-profile
+  name: Customer profile
+  cards:
+  - {text: "Creative app team: engineers onboard through the programming interface; stated reasons are cost per generation and no infrastructure work.", kind: claimed, ref: "research.md section 2"}
+  - {text: "Higgsfield AI went live in four hours for a model launch; NightCafe serves 10 million plus generations a day.", kind: claimed, ref: "research.md section 2, customer stories"}
+  - {text: "Named platforms: Wix, Together.ai, ImagineArt, Quora, OpenArt, Freepik. Their relationship (customer, partner, rival) is not one thing.", kind: claimed, ref: "research.md section 2, research-corrections.md"}
+- id: decision-making-unit
+  name: Decision making unit
+  cards:
+  - {text: "Initiator: engineer or product lead at the app.", kind: claimed, ref: "research.md section 10.2"}
+  - {text: "User: engineering team using the programming interface.", kind: claimed, ref: "research.md section 10.2"}
+  - {text: "Decision maker: the founder at small companies (NightCafe quote); larger companies unknown.", kind: claimed, ref: "research.md section 10.2"}
+  - {text: "Buyer who signs: unknown. Gatekeeper: unknown, security review implied by offered features.", kind: unknown, ref: "research.md section 10.2"}
+- id: customer-journey
+  name: Customer journey
+  flow: true
+  cards:
+  - {text: "Arrival: switching offer, creator program, developer tools. Link to any signup unknown.", kind: observed, ref: "commercial-sequence.md step 1"}
+  - {text: "Access: business email signup with $2 credit and usage billing. Signup to first call rate unknown.", kind: observed, ref: "commercial-sequence.md step 2"}
+  - {text: "Value: customer stories claim lower cost and faster launches; typical trial not measured.", kind: claimed, ref: "commercial-sequence.md step 3"}
+  - {text: "Approval: self serve purchase or contact sales form. Real approval path unknown.", kind: unknown, ref: "commercial-sequence.md step 4"}
+  - {text: "Payment and expansion: published rates; conversion and expansion unknown.", kind: unknown, ref: "commercial-sequence.md steps 5 and 6"}
+- id: gtm-motions
+  name: Go to market motions
+  cards:
+  - {text: "Self serve with usage billing and sales assistance for volume: supported by the pricing page and contact form; revenue split unknown.", kind: observed, ref: "research-corrections.md"}
+  - {text: "Switching offer against fal, Replicate and WaveSpeed: observed pages; switching volume unknown.", kind: observed, ref: "research.md section 2"}
+  - {text: "Creator and startup credit programs and developer integrations: distribution assets; attributable adoption unknown.", kind: observed, ref: "research.md section 2"}
+- id: funnel-actions
+  name: Funnel actions
+  flow: true
+  cards:
+  - {text: "Acquisition: blog, comparison pages, partner launches, creator posts, GitHub and ComfyUI nodes.", kind: observed, ref: "research.md section 10.4"}
+  - {text: "Activation: $2 credit, free playground, migration skill files. First call rate unknown.", kind: observed, ref: "research.md section 10.4"}
+  - {text: "Retention: not found.", kind: unknown, ref: "research.md section 10.4"}
+  - {text: "Referral: creators must tag Runware in paid posts; trust badges on pages.", kind: observed, ref: "research.md section 10.4"}
+  - {text: "Revenue: usage rates, startup deposit tiers, volume discounts through sales. Revenue split unknown.", kind: observed, ref: "research.md sections 1 and 2"}
+- id: growth-loop
+  name: Growth loop
+  empty_reason: A growth loop is not established. Creator tagging and trust badges are possible assets, not shown to bring in new users.
+- id: competitor-table
+  name: Competitor table
+  cards:
+  - {text: "fal: fast inference, 1,500 plus models, enterprise logos, forward deployed experts; found in Runware's co-founder quote and comparison page.", kind: observed, ref: "research.md section 10.3"}
+  - {text: "Replicate: community catalog, hardware time pricing ($5.49 an hour for an H100), own containers.", kind: observed, ref: "research.md section 10.3"}
+  - {text: "WaveSpeed: named on Runware's own comparison page; one source, not opened.", kind: claimed, ref: "research.md section 10.3"}
+  - {text: "Together AI: named by the chief executive in a 2024 quote; one source, not opened.", kind: claimed, ref: "research.md section 10.3"}
+- id: competitor-positioning
+  name: Competitor positioning
+  cards:
+  - {text: "Runware public message: cost and breadth (one promise). Difference from fal and Replicate rests on its own comparison.", kind: claimed, ref: "research.md section 10.3"}
+  - {text: "fal leads with enterprise logos and forward deployed engineers; Runware shows fewer named platform customers.", kind: observed, ref: "research.md section 10.3"}
+  - {text: "Two axes derived from buyers (cost per output, enterprise readiness) are proposed, not yet plotted.", kind: proposed, ref: "frame rule: axes come from buyer evidence"}
+- id: pricing-and-value-metric
+  name: Pricing and value metric
+  cards:
+  - {text: "Pay as you go, 403 models with a published rate, from thousandths of a cent per image up to dollars per million tokens.", kind: observed, ref: "research.md section 1"}
+  - {text: "Serverless graphics processors from $1.99 an hour, reserved as low as $0.63.", kind: observed, ref: "research.md section 1"}
+  - {text: "Value metric: price per generation or per token; startup deposit tiers ($25,000 for $35,000, $50,000 for $80,000).", kind: observed, ref: "research.md section 2"}
+  - {text: "Claim of up to 10 times lower cost than market rates is the company's own.", kind: claimed, ref: "research.md section 1"}
+- id: value-proposition
+  name: Value proposition
+  cards:
+  - {text: "Job: launch a new model the same day; ship an image feature that was too expensive.", kind: claimed, ref: "research.md section 10.1"}
+  - {text: "Pain reliever: one programming interface with day zero model access; lower cost per output on own hardware.", kind: claimed, ref: "research.md sections 1 and 10.1"}
+  - {text: "Gain: no infrastructure engineers needed (NightCafe), cost per image cut by over 50 percent (HeyGen). Vendor published outcomes.", kind: claimed, ref: "research.md section 2"}
+- id: problem-space
+  name: Problem space
+  cards:
+  - {text: "Evaluations stall before real production usage: the posting names first calls and stalled evaluations; cause and severity unknown.", kind: inferred, ref: "research-corrections.md problem table"}
+  - {text: "Promising usage does not reach the right sales owner: posting asks for scoring, routing and handoffs; existing process unknown.", kind: inferred, ref: "research-corrections.md problem table"}
+  - {text: "Workflows cost too much or fail silently: posting names monitoring and retiring uneconomic workflows; no operating data.", kind: inferred, ref: "research-corrections.md problem table"}
+- id: sticky-stack
+  name: Sticky stack
+  empty_reason: No evidence read on switching cost or lock in beyond integrations and tools being listed.
+- id: assumption-map
+  name: Assumption map
+  cards:
+  - {text: "High risk, unknown: this is the first go to market engineering hire; Runware already scores accounts from usage.", kind: unknown, ref: "research.md section 10.5"}
+  - {text: "High risk, unknown: remote work from India is possible (board says United Kingdom, no country rule).", kind: unknown, ref: "research.md section 10.5"}
+  - {text: "High risk, known: the bar asks for proven built systems; Rahul has none deployed.", kind: observed, ref: "research.md section 10.5 and 11"}
+  - {text: "Medium risk, unknown: HubSpot and Clay in use; pay; usage data reachable by the go to market team.", kind: unknown, ref: "research.md section 10.5"}
+- id: validation-and-first-test
+  name: Validation and first test
+  cards:
+  - {text: "First test, not started: run synthetic usage events through an inspectable event ledger with duplicates, late events and an outage gap.", kind: proposed, ref: "research.md section 9, research-corrections.md"}
+  - {text: "Pass would show: the logic handles messy events on synthetic data. It does not show Runware has the problem or that Rahul could do the job.", kind: proposed, ref: "research.md section 10.5"}
+  - {text: "Fail would show: the ranking changes when a duplicate or late event is added.", kind: proposed, ref: "research.md section 10.5"}
+  - {text: "Commercial need test needs authorized operator data; none available.", kind: unknown, ref: "research-corrections.md"}

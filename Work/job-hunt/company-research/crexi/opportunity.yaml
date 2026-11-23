@@ -1,0 +1,39 @@
+company: Crexi
+checked: '2026-11-14'
+role:
+  title: GTM Automation Engineer
+  department: Operations (Greenhouse department; posting text says it partners with sales, marketing and revenue operations)
+  posting_id: 4751623005
+  requisition: '235'
+  apply_url: https://job-boards.greenhouse.io/crexi/jobs/4751623005
+  title_class: core family title (GTM automation engineer); not founding, not intern
+status_now:
+  open: true
+  evidence: The Greenhouse board application programming interface returned the full job record and listed it among 17 open jobs on 2026-11-14; first published and last updated 2026-11-05T13:56:55 Eastern time. No application deadline field.
+  label: observed
+  caveat: The apply form was not opened (page renders by script); a hidden closure or paused intake is not excluded. The workspace record said first seen 2026-11-08.
+workplace:
+  board_location_field: Los Angeles; office Crexi-HQ, Playa Vista, California
+  posting_text: 'join our team hybrid in Los Angeles'
+  days_in_office: not stated anywhere read
+  remote_signals: The benefits list says 'Home-office reimbursement for remote employees', which is generic across roles; the Playa Vista pay range implies a location specific role. Four other board roles are listed as United States (not city specific), so the board does distinguish city roles from national roles.
+  third_party: Built In Los Angeles (October 26, 2026) says Playa Vista roles commonly run hybrid; a December 2024 Glassdoor review says hybrid work. Both weak.
+  verdict: hybrid in Los Angeles per the posting; not fully remote; number of office days unknown. Rahul would need to relocate or ask whether remote from India is possible, which no source says.
+  label: observed (posting text), unknown (office days and exceptions)
+pay:
+  base: 110,000 to 150,000 US dollars a year for the Playa Vista location
+  other: eligible for annual bonus and generous equity grant (amounts not stated); medical, dental, vision, 401(k), discretionary paid time off
+  inside_accepted_band: yes
+  label: observed
+requirements:
+  years_asked: 3+ in GTM engineering, growth or revenue operations, software or data engineering, or a similar technical role supporting a revenue team
+  degree: bachelor's degree in computer science, engineering, information systems or related, or equivalent practical experience
+  required_proof: hands-on shipping of large language model applications or automations to production users; internal tools count; share a repo, portfolio or short demo
+  preferred: Clay, search application programming interface, Gong or Qualified; Snowflake or dbt, warehouse to customer relationship management sync; experimentation or analytics; supporting outbound sales teams; commercial real estate, marketplace or business-to-business software experience
+  stack_named: Clay, Exa, Salesforce, HubSpot, Outreach, Gong, Qualified, Slack, Snowflake, Python, TypeScript, SQL, Claude Code, Cursor
+  proof_of_work_invited: yes, explicitly ('candidates are encouraged to share a repo, portfolio, or short demo')
+  label: observed
+eligibility:
+  india: unknown; no sentence about work authorization, visa sponsorship or location outside the United States
+  label: unknown
+process: not stated in the posting

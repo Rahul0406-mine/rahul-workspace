@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+note: Rival data comes from the Sacra page, The Next Web, and rival authored blogs (interested sources). No rival pricing page was opened. Pricing figures are unverified.
+competitors:
+- {name: HappyRobot, kind: enterprise voice agents, position: raised 150 million dollars, targets the enterprise buyers fonio is moving toward, source: s-07}
+- {name: Vapi, kind: developer voice agent platform, position: about 0.05 to 0.14 dollars a minute per Sacra; builders not finished product, source: s-08}
+- {name: Retell AI, kind: developer voice agent platform, position: same band as Vapi, source: s-08}
+- {name: Bland AI, kind: developer voice platform, position: pay as you go 0.09 to 0.24 per minute (rival page inconsistent), source: 's-08, s-10'}
+- {name: Synthflow, kind: voice agents, position: enterprise from about 30,000 dollars a year per Sacra, source: s-08}
+- {name: Parloa, kind: enterprise conversational AI, position: Berlin, enterprise contact centres; listed by Sacra, source: s-08}
+- {name: Sierra, kind: enterprise agents, position: upmarket, source: s-08}
+- {name: Decagon, kind: enterprise agents, position: upmarket, source: s-08}
+- {name: Replicant, kind: contact centre voice, position: enterprise, source: s-08}
+- {name: Doctolib (Aaron.ai acquired), kind: vertical software with AI reception, position: medical practices in DACH and France, could favour its own voice product, source: s-08}
+- {name: ServiceTitan, kind: trades software, position: system of record for trades, source: s-08}
+- {name: Famulor, kind: EU first AI phone platform, position: 0.05 dollars a minute platform fee, agency plans 400 to 500; positions itself as the fonio alternative, source: 's-10, s-11'}
+- {name: Ringly, kind: e-commerce voice agents, position: 40 plus languages, 99 dollars for 50 conversations, source: s-10}
+- {name: Upfirst, kind: AI receptionist, position: 24.95 to 299 dollars a month for 30 to 600 calls, source: s-10}
+- {name: Goodcall, kind: AI receptionist, position: per agent plus 0.50 per unique customer, source: s-10}
+- {name: Aircall, kind: cloud phone with AI voice agent, position: 0.49 per minute agent, 3 seat minimum, source: s-10}
+- {name: Dialpad, kind: unified communications, position: AI inside phone platform, source: 's-08, s-10'}
+- {name: IONOS, RingCentral, Genesys, Five9, NICE, Talkdesk, Zendesk, kind: telephony and contact centre incumbents, position: can add AI reception as a feature, source: s-08}
+- {name: Deepgram, ElevenLabs, kind: speech infrastructure, position: could move up the stack; model labs adding voices, source: 's-07, s-08'}
+- {name: Fluently, kind: Linz rival, position: acquired by fonio 2025-09, source: 's-07, s-08'}

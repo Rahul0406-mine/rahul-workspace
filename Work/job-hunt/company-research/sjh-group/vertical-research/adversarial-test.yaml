@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+tests:
+- claim: SJH Group is a good company to target for a GTM Engineer role
+  attack: Role is closed, unreadable, no growth team visible, traditional publishing with few buyers,
+    employee ownership may cap pay.
+  result: the claim fails on current evidence
+- claim: The posting is from the London publisher
+  attack: The Shortlist could have linked a name match; sjhgroup.com is the only domain found but the
+    LinkedIn text was never read. Other companies share the name.
+  result: probable, not confirmed; labelled inferred
+- claim: A digital push means a GTM function is forming
+  attack: Substack and a digital line are marketing choices that need no engineer; the posting may be
+    a recruiter or board relabel of a marketing assistant job.
+  result: weak support, kept as inference only
+- claim: The role is closed
+  attack: Rests on one guest page check; LinkedIn guest pages sometimes show closed for removed or regional
+    views, and my retry was blocked.
+  result: probably closed; recheck once if the company is ever revisited
+- claim: Commemorative publishing has little GTM engineering surface
+  attack: Anniversaries are public and dated (for example 75 years of an institution), which gives a predictable
+    trigger list, a real data task.
+  result: 'there is a niche build: anniversary trigger list from public dates. Kept as a hypothetical
+    idea, not a company fact.'
+verdict: defer

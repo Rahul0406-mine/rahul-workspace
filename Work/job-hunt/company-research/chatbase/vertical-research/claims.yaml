@@ -1,0 +1,58 @@
+checked: '2026-11-14'
+claims:
+- id: cb-c01
+  claim: The GTM Engineer role is open now
+  evidence: observed, Ashby board lists it, isListed true, 2026-11-14
+  source: s-01
+- id: cb-c02
+  claim: The role is onsite five days a week in downtown Toronto, not hybrid
+  evidence: observed, posting text and board workplace type OnSite agree
+  source: s-01
+- id: cb-c03
+  claim: Base pay CA$110K to CA$160K plus equity
+  evidence: observed
+  source: s-01
+- id: cb-c04
+  claim: The company raised a 46 million dollar Series A
+  evidence: unverified, contradicted by the June 2026 press release (never raised outside funding); no source found
+  source: s-06, s-11
+- id: cb-c05
+  claim: Annual recurring revenue reached 10 million dollars (June 2026)
+  evidence: claimed, company issued
+  source: s-06
+- id: cb-c06
+  claim: More than 10,000 businesses use the platform
+  evidence: claimed, company
+  source: s-02, s-04
+- id: cb-c07
+  claim: The company is profitable
+  evidence: claimed, company posting and press release
+  source: s-01, s-06
+- id: cb-c08
+  claim: Headcount is about 40 and planned to reach about 80 within six months
+  evidence: claimed, one weak third party post; the press release said 26 in June
+  source: s-07, s-06
+- id: cb-c09
+  claim: Almost no outbound machine exists yet; most leads are inbound
+  evidence: claimed, posting
+  source: s-01
+- id: cb-c10
+  claim: Customers include Dolby, Roche, Pearson, Bridgestone, IHG, Miele, National Grid, Noon
+  evidence: claimed, logos only for most
+  source: s-04, s-06
+- id: cb-c11
+  claim: Credit based billing draws repeated complaints (one reply can use several credits, agent stops when credits run out, slow support)
+  evidence: claimed by reviewers, excerpts only, counts conflict
+  source: s-09
+- id: cb-c12
+  claim: Intercom was renamed Fin and acquired by Salesforce on 2026-09-10
+  evidence: unverified, appears once in a search summary; not used in conclusions
+  source: s-10
+- id: cb-c13
+  claim: Rivals Sierra, Decagon and Fin price by resolution or conversation and are heavily funded
+  evidence: claimed, press release and comparison blogs; figures conflict
+  source: s-06, s-10
+- id: cb-c14
+  claim: India remote eligibility
+  evidence: unknown, no remote option; Canadian work authorization not addressed
+  source: s-01

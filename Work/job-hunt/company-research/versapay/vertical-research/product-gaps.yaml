@@ -1,0 +1,38 @@
+checked: '2026-11-14'
+gaps:
+- gap: 'Payments edge cases: non US dollar support and technical difficulties cited most often in review summaries'
+  actor: finance user at a buyer paying invoices
+  step: payment acceptance
+  claims: vc-13
+  speaker_and_interest: independent reviewers on G2 (summaries)
+  evidence_strength: seven mentions in summaries, no review read in full
+  competing_explanation: 'Currency support may have since shipped; summaries are undated'
+  current_feature_check: not checked in the product or documentation
+  next_test: 'Read dated G2 reviews directly in a browser; Rahul step'
+- gap: 'Support response speed'
+  actor: customer admin
+  step: ongoing support
+  claims: vc-13
+  speaker_and_interest: reviewers on G2; Versapay comparison page against Billtrust says "not a ticket queue", showing the company sees it as a competitive point
+  evidence_strength: three mentions, mixed with praise
+  competing_explanation: older Capterra reviews praise hour level answers
+  current_feature_check: not checked
+  next_test: 'Compare dated reviews in 2026 against 2023'
+- gap: 'Accounting system coverage is four native integrations; other systems use application programming interfaces or flat files'
+  actor: finance lead on another accounting system
+  step: evaluation
+  claims: vc-10
+  speaker_and_interest: Versapay homepage (observed list)
+  evidence_strength: homepage read
+  competing_explanation: other integrations may exist through partners not on the page
+  current_feature_check: homepage only
+  next_test: 'Check the integrations directory'
+- gap: 'Public price absent; buyers cannot compare cost before a sales call'
+  actor: mid market buyer
+  step: evaluation
+  claims: vc-09
+  speaker_and_interest: observed homepage; interest is the vendor
+  evidence_strength: homepage read
+  competing_explanation: normal for the category
+  current_feature_check: n/a
+  next_test: 'Check whether rivals publish prices'

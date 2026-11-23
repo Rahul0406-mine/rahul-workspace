@@ -1,0 +1,8 @@
+checked: '2026-11-19'
+files:
+  ashby-board.json: Ashby posting api for board slug vegatech, 17 listed jobs, fetched 2026-11-19
+  site-home.html: https://www.vegatech.ai home page. This is a DIFFERENT company (Gibraltar market risk platform for brokers). Kept only as evidence of the name collision.
+  vegaclaims.html: https://www.vegaclaims.com home page, the company's own site (server rendered, read in full)
+  p-careers.html, p-outcomes.html: client rendered shells, no content reached
+  startupjobs.html: startup.jobs returned a 403 challenge page, no content
+  ashby-page.html: Ashby posting page, title only (page renders by script)

@@ -1,0 +1,92 @@
+company: Logz.io
+legal_entity_per_site_footer: Logshero Ltd.
+domain: logz.io
+checked: '2026-11-14'
+vertical: 'Observability software: logs, metrics and traces on open source foundations, now repositioned
+  as agentic (agent driven) observability under the product name OrionIQ'
+review_status: first pass, no independent review
+identity_check:
+  result: confirmed
+  method: The Lever board id logz (jobs.lever.co/logz) names Logz.io in the posting text; logz.io was
+    read directly and its careers navigation links to the same company; footer names the legal entity
+    Logshero Ltd. The posting says it is an artificial intelligence powered observability platform, matching
+    the site.
+  label: observed
+  sources:
+  - s01
+  - s05
+facts:
+- id: lz-01
+  fact: 'Sells an observability platform (log management, infrastructure monitoring on Prometheus, distributed
+    tracing on Jaeger, Cloud SIEM for security) with artificial intelligence agents for root cause analysis.
+    Home page headline: Innovate Faster, Recover Quicker, Get Automated Insights, with Smarter Observability
+    Powered by Open 360 AI. Product names: Open 360 AI, OrionIQ, AI Agent, App 360, Kubernetes 360.'
+  label: claimed, own home page read 2026-11-14
+  source: s05
+- id: lz-02
+  fact: 'Founded 2014 in Tel Aviv, Israel; Boston office opened 2018 as United States headquarters. Founders
+    per a search result: Tomer Levy (chief executive) and Asaf Yigal. The about page does not name founders
+    or leaders.'
+  label: claimed (about page); founder names from a search snippet
+  source: s07, s17
+- id: lz-03
+  fact: 'Funding listed on the about page: Series A 8 million dollars (2015), Series B 16 million (2016),
+    Series C 23 million (2017), Series D 52 million (2019), which sums to 99 million. Aggregators say
+    about 120 to 143 million total and a Series E of 23 million in November 2020; the about page does
+    not list a Series E. No 2025 or 2026 round found.'
+  label: claimed; sources conflict, see lz-conflict-funding
+  source: s07, s14
+- id: lz-04
+  fact: Posting record says about 100 employees. Not confirmed by any page read; the about page gives
+    no headcount.
+  label: unverified
+  source: s03
+- id: lz-05
+  fact: 'Consumption pricing list rates (aws-us-east): log management 0.92 dollars per ingested gigabyte
+    per day with 7 day retention; infrastructure monitoring 0.40 dollars per 1,000 time series per day;
+    distributed tracing 0.16 dollars per million spans per day; agentic observability 10 dollars per 1
+    million tokens or per agent workflow invocation. Monthly billing is 1.2 times annual; usage above
+    plan is billed on demand at 1.4 times. Free trial 14 days. Subscription plans: Pro (trial) and Enterprise
+    (quote).'
+  label: observed, pricing page read 2026-11-14
+  source: s06
+- id: lz-06
+  fact: 'Newsroom, dated: OrionIQ launch 2026-04-09; Observability Agent Mesh and Incident Triage 2026-05-27;
+    first customer above 1 trillion dollars market capitalisation 2026-02-18 (customer unnamed); OpenTelemetry
+    eBPF integration 2026-01-20; AWS Generative Artificial Intelligence Competency 2025-10-29; newest
+    item 2026-11-12 (AWS Marketplace feature). Visionary in the 2024 Gartner Magic Quadrant for Observability
+    Platforms (2024-08-27).'
+  label: claimed by company, newsroom read 2026-11-14
+  source: s08, s10
+- id: lz-07
+  fact: 'Named customers: Bright Data (chief operating officer quote), ZipRecruiter, Dish Network (claims
+    62 percent of observability data and cost removed), Snyk, The Economist; logos for iFood and Siemens;
+    the posting adds Schneider Electric.'
+  label: claimed, company page and posting
+  source: s05, s01
+- id: lz-08
+  fact: 'Home page headline results: 3.5 times faster recovery, 75 percent less manual troubleshooting,
+    7 times faster root cause analysis; a table for a hypothetical 500 user team shows troubleshooting
+    falling from 90 minutes to 60 seconds. These are company claims, one explicitly hypothetical.'
+  label: claimed
+  source: s05
+- id: lz-09
+  fact: 'Open roles on the Lever board on 2026-11-14: three. GTM Engineer - Marketing (Tel Aviv), Head
+    of Business Operations (Tel Aviv), Solution Engineer (Boston). All hybrid. A small board for a company
+    with a stated plan to build an account-based engine for 2027.'
+  label: observed, Lever application programming interface
+  source: s03
+- id: lz-conflict-funding
+  fact: 'Conflict joining lz-03: the about page sums to 99 million dollars across four rounds; aggregators
+    give 115, 120.8, 122 and 143.3 million. Different counting (later rounds, debt, a Series E not on
+    the about page) could explain it. Not resolved.'
+  label: conflict
+  source: s07, s14, s17
+unknowns:
+- Revenue and growth rate
+- Current headcount
+- Customer count
+- Whether the chief executive is unchanged in 2026 beyond the February 2026 release quote (that release
+  names Tomer Levy as chief executive, so likely yes)
+- Who the hire reports to
+- Whether Gartner rated the company in 2025 or 2026

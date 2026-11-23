@@ -1,0 +1,62 @@
+checked: '2026-11-14'
+claims:
+- id: st-c01
+  claim: The GTM Engineer role is open now
+  evidence: observed, Ashby API isListed true, published 2026-10-26
+  source: s-01
+- id: st-c02
+  claim: The role is hybrid in New York City and requires being based there
+  evidence: observed, workplace type Hybrid plus posting text
+  source: s-01
+- id: st-c03
+  claim: Pay is not published
+  evidence: observed, empty compensation block
+  source: s-01
+- id: st-c04
+  claim: Total funding 18 million dollars, of which Series A 14 million led by Bessemer
+  evidence: claimed, company announcement carried by several outlets, consistent
+  source: s-04, s-07
+- id: st-c05
+  claim: Annual recurring revenue more than quadrupled in the past year
+  evidence: claimed, company posting; no base figure given
+  source: s-01
+- id: st-c06
+  claim: Revenue was approaching 1 million dollars in October 2025 with zero churn
+  evidence: claimed, founders to a reporter, company declined to give figures
+  source: s-04
+- id: st-c07
+  claim: Team is about 10 people
+  evidence: unverified, only the workspace posting record; ten open roles on the board suggest the count may be higher
+  source: s-11, s-01
+- id: st-c08
+  claim: Panel is 8 million participants (one page) or 100 million plus (another page)
+  evidence: claimed, conflicting numbers on the same site, not reconciled
+  source: s-02
+- id: st-c09
+  claim: 90 percent time saving and 70 percent cost saving against traditional research
+  evidence: claimed, homepage statistics with no method or sample
+  source: s-02
+- id: st-c10
+  claim: Strella moved into human moderation on 2026-11-10 after starting AI only
+  evidence: observed, company blog; reason given is human interviews for high stakes and open topics
+  source: s-05
+- id: st-c11
+  claim: Strella pivoted away from synthetic respondents because buyers would not pay
+  evidence: claimed, founder quote in coverage; blog October 2026 still publishes a decision guide on synthetic respondents versus real participants
+  source: s-04, s-03
+- id: st-c12
+  claim: Content output jumped from about 1 to 2 posts a month to about 3 posts a week since September 2026, about 20 in October 2026
+  evidence: observed on blog index, partial archive possible
+  source: s-03
+- id: st-c13
+  claim: Reviews praise speed and ease, and complain about reporting, integrations and customization
+  evidence: claimed, four G2 reviews summarized by search, too few to rely on
+  source: s-09
+- id: st-c14
+  claim: Competitor Listen Labs raised 69 million dollars Series B in January 2026
+  evidence: claimed, several outlets agree; valuation 460 to 500 million dollars varies
+  source: s-08
+- id: st-c15
+  claim: The posting record says 18 million Series A
+  evidence: contradicted, Series A was 14 million, 18 million is the total with seed
+  source: s-04, s-11

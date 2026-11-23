@@ -1,0 +1,24 @@
+checked: '2026-11-14'
+purpose: Same researcher tried to disprove each point; no independent reviewer ran this.
+tests:
+- conclusion: The record's ServiceTitan ownership is wrong
+  attack: ServiceTitan might own part of Valsoft or a deal could have closed
+  result: Company and parent pages say Valsoft; ServiceTitan press about Aspire is from 2021 and about a St. Louis landscaping firm with a different founder team. Holds. Not excluded, only that no source links them.
+  status: holds
+- conclusion: Lebanon means the country
+  attack: A United States town named Lebanon could be meant
+  result: API country Lebanon, countryCode LB, city Beirut, department Aspire Software Lebanon. Holds.
+  status: holds
+- conclusion: The role is open
+  attack: Listing can be stale
+  result: API state published, listed on company open-roles page; apply form not opened. Holds with caveat.
+  status: holds, caveat
+- conclusion: Top problem, no measured outbound system for the restaurant unit
+  attack 1: The posting lists many metrics because the work is standard SDR reporting, so it proves a requested job not a gap.
+  attack 2: Group has AI Labs and central teams, so tooling may exist.
+  result: Both attacks hold. The problem narrows to a conditional mechanism; first step is to learn the existing stack.
+  status: survives narrowed
+- conclusion: Specificity test
+  attack: Swap another firm with a cold calling SDR hire
+  result: The problem as worded survives swap, so it is generic. It becomes company specific only through the holding structure (many units, shared playbook).
+  status: partly fails

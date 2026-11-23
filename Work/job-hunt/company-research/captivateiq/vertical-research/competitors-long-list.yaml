@@ -1,0 +1,72 @@
+checked: 2026-11-13
+stage_note: "Product similarity only; company stage not verified except where a funding figure appears. All from excerpts or rival pages."
+competitors:
+  - name: Xactly
+    kind: incumbent incentive compensation
+    evidence: 'cs-10 cs-11: large enterprise, median spend about 80K, services 15K to 150K+'
+    state: excerpt
+  - name: Salesforce Spiff
+    kind: Salesforce-native commissions
+    evidence: 'cs-10: 75 dollars per user per month; cs-14 reviewer switched to it'
+    state: excerpt
+  - name: Varicent
+    kind: incentive compensation
+    evidence: 'cs-04 cs-12: acquired company, 49M raised'
+    state: excerpt
+  - name: Performio
+    kind: incentive compensation
+    evidence: 'cs-12 cs-18: claims component architecture and SLA edge; CaptivateIQ page attacks it'
+    state: excerpt
+  - name: Everstage
+    kind: commissions plus planning plus quoting
+    evidence: 'cs-11 cs-15: 44.7M raised (Tracxn), go-live 6 to 8 weeks claimed'
+    state: excerpt
+  - name: QuotaPath
+    kind: smaller team commissions
+    evidence: 'cs-04 cs-10: 67.3M raised, published 25 to 50 dollars per user'
+    state: excerpt
+  - name: Visdum
+    kind: commissions mid-market
+    evidence: 'cs-09: one month implementation claimed'
+    state: excerpt
+  - name: Qobra
+    kind: European mid-market commissions
+    evidence: 'cs-10 cs-15'
+    state: excerpt
+  - name: Centify
+    kind: European commissions
+    evidence: 'cs-10: 39 per user per month'
+    state: excerpt
+  - name: Forma.ai
+    kind: enterprise plan design
+    evidence: 'named on company page'
+    state: title only
+  - name: Remuner
+    kind: commissions with AI plan builder
+    evidence: 'cs-13'
+    state: excerpt
+  - name: Spreadsheets and finance-built tools
+    kind: substitute
+    evidence: 'cs-10 cs-08: 18 percent of companies do not use formal software'
+    state: claim
+  - name: Building it with coding agents
+    kind: substitute
+    evidence: 'cv-15: company webinar addresses ''can''t we just vibe code it'''
+    state: company framing
+  - name: IncentiveOps
+    kind: consultancy substitute
+    evidence: cs-36 cs-37
+    state: partial excerpt
+  - name: Palette
+    evidence: named on a directory page
+    state: title only
+  - name: Sales Cookie
+    evidence: cs-33 outgrown by a reviewer
+    state: partial excerpt
+  - name: SAP Commissions, Anaplan, Callidus, Oracle
+    evidence: cs-33 cs-25 buyer mentions
+    state: snippet only
+  - name: Homegrown tools built with AI
+    kind: substitute
+    evidence: company content on build versus buy
+    state: company framing

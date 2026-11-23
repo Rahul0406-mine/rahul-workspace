@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+limit: Company blog front page returned 404; LinkedIn and X were not reached; podcasts and articles were seen as search listings only. No channel cadence can be stated.
+channels:
+- {channel: Company website home page, owner: company, retrieval: opened and read, finding: lists blog items on new releases for Q1 financial year 2027, the ELMO 2026 HR Industry Benchmark Report and the H1 2026 Employee Sentiment Index (72 percent of employees already use artificial intelligence at work)}
+- {channel: Executive articles (Australian HR Institute, IT Brief, HR Leader), owner: Joseph Lyons, retrieval: search listings only, finding: March 2026 sponsored article arguing artificial intelligence impact is a workforce design problem}
+- {channel: Podcasts (How I Work 2026-04-01, Don't Stop Us Now, Data and AI Chief with the chief technology officer), owner: executives, retrieval: listings only, finding: executive talks about running the company with artificial intelligence}
+- {channel: ChannelLife and HR Leader coverage of ELMO Insights, owner: trade press, retrieval: listings only}
+- {channel: Customer roadshow 2026, owner: company, retrieval: search listing only}
+sample_size: about 8 items, all titles or listings
+topics: research reports and benchmarks, artificial intelligence in HR, executive thought leadership, customer events, product releases
+grade: not assessed for substance; the sample is titles and listings, not watched or read posts. Topic inventory suggests a research and thought leadership led mix (inferred).
+effectiveness: unknown. Reach, leads and revenue from content were not found.
+what_would_change_it: reading the blog, LinkedIn company page and founder posts for 8 to 10 dated items each
+note: A research report as a lead magnet does not show missing attribution or a need for software.

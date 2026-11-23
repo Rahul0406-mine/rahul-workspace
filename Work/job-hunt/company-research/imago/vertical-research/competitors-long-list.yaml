@@ -1,0 +1,21 @@
+checked: '2026-11-14'
+note: >-
+  Discovery routes used: the buyer job (licensing editorial and sports images and video), the regulator report naming editorial suppliers, and the company own partner mentions. No rival page was read in full; entries rest on the regulator extract, a 2024 review and general knowledge, so each is labelled. Deeper rival research was not run in this first pass.
+competitors:
+- {name: Getty Images, route: regulator report, label: observed in s-15, position: market leader for editorial in the United Kingdom, close to or above half of supply if merged; merger abandoned per s-16 headline}
+- {name: Shutterstock Editorial (Rex Features archive), route: regulator report, label: observed in s-15, position: about 100 million editorial items, plus Backgrid and Splash entertainment brands}
+- {name: PA Media and Alamy, route: regulator report, label: observed in s-15, position: newswire plus stock; Alamy may suit enterprise buyers; also reported as an IMAGO distribution partner (third party)}
+- {name: Associated Press images, route: regulator report, label: observed in s-15, position: newswire, strong in news}
+- {name: Reuters pictures, route: regulator report, label: observed in s-15, position: newswire, strong in news}
+- {name: Adobe Stock, route: regulator report, label: observed in s-15, position: strong stock competitor with Firefly generation}
+- {name: Canva stock, route: regulator report, label: observed in s-15, position: bundled stock for small and medium businesses}
+- {name: Storyful, route: regulator report, label: observed in s-15, position: niche social video, named alongside IMAGO}
+- {name: SWNS, route: regulator report, label: observed in s-15, position: niche news supplier, named alongside IMAGO}
+- {name: Backgrid, route: regulator report, label: observed in s-15, position: paparazzi content}
+- {name: Splash News, route: regulator report, label: observed in s-15, position: entertainment content}
+- {name: Pond5, route: independent review and contributor forum, label: third party claim, position: partner and rival in video}
+- {name: Freepik, route: regulator report, label: observed in s-15, position: limited constraint}
+- {name: picture alliance and dpa, route: general knowledge, label: not read this pass, position: German editorial leaders; the posting file and the 2019 sponsor page treat IMAGO as Germany largest owner-managed agency; verify before use}
+- {name: Generative image tools (Google, Meta, OpenAI, Midjourney), route: regulator report, label: observed in s-15, position: substitute for creative stock; less so for editorial news and sports}
+- {name: Doing nothing or direct photographer licensing, route: inference, label: inferred, position: documentary producers sometimes research archives themselves}
+detailed_comparison_subset: [Getty Images, Shutterstock Editorial, PA Media and Alamy, generative image tools]

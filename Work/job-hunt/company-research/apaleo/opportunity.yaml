@@ -1,0 +1,51 @@
+company: Apaleo
+checked: '2026-11-14'
+role:
+  title: GTM Engineer, marketing (f/m/d)
+  department: Marketing
+  posting_id: 7987684003
+  short_link_in_record: https://grnh.se/kfvt8ljc3us
+  apply_url: https://job-boards.greenhouse.io/apaleo/jobs/7987684003
+  title_class: core title (GTM Engineer); not marked founding or intern
+  reports_to: not stated
+status_now:
+  open: true
+  evidence: Greenhouse board interface (boards-api.greenhouse.io/v1/boards/apaleo/jobs) lists the posting 2026-11-14; first_published and updated_at both 2026-11-03T07:20:00-05:00; the apply page renders a live form with a Submit button. The record short link redirects (301) to the same posting.
+  label: observed
+  caveat: Page presence is not proof of genuine hiring intent (workspace rule). No application deadline is set (application_deadline field empty).
+workplace:
+  record_says: remote no, remote_basis hybrid only
+  posting_location_field: Munich (board) and Munich, Germany (text)
+  posting_text: 'Perks section: "You can work from home, the office or in a hybrid setup, with flexibility to adapt your schedule as long as it makes sense for your role, your team and our business."'
+  careers_page: hybrid or fully remote depending on team and business needs
+  other_roles_on_board: Five other roles are labelled "Remote" or "remote" in their location text (Account Manager Germany remote, Solutions Architect Munich remote, three engineering roles). This role is labelled Munich only.
+  reading: "Not labelled remote on the board; the text allows work from home. Best reading is hybrid or flexible with Munich as base; the record's \"remote: no\" is plausible for the label but the text is looser than \"hybrid only\". Whether work from home is allowed from outside Germany is not stated."
+  label: observed text, inferred reading
+eligibility:
+  india_remote_eligibility: unknown (no source says)
+  sponsorship_or_visa: not stated; the apply form has no work authorization question
+  note: A German employer hiring for a Munich base normally needs a German or European work right; that is inferred and unverified. Location alone does not reject the role.
+pay: not posted (form has a Salary expectations field)
+languages: English fluent required; German or French a strong plus
+apply_form_fields: required first name, last name, email; optional phone, resume, cover letter, LinkedIn profile, website, availability, salary expectations. No custom questions visible.
+tools_named_in_posting: HubSpot, Google Analytics, LinkedIn (as data sources); agents and workflows unspecified
+requirements_quoted:
+- hands-on experience building AI-native marketing/GTM systems in B2B
+- know how HubSpot, GA, and other marketing platforms pass data between each other
+- at ease with APIs: read the docs, make calls, work with endpoints and data structures without an engineer beside you
+- genuinely curious about hospitality
+years_asked: none stated
+proof_of_work_asked: not asked
+rahul_fit_map:
+- requirement: Hands-on experience building agentic marketing systems in B2B
+  status: unknown; only the local Secfix demonstration exists (assistant written, review pending)
+- requirement: HubSpot and analytics data flows
+  status: unknown, not recorded
+- requirement: Comfort with application programming interfaces
+  status: partial; basic coding, mostly assisted
+- requirement: Curiosity about hospitality
+  status: unknown
+- requirement: German or French
+  status: unknown, not recorded
+- requirement: Munich base
+  status: unknown, not a rejection

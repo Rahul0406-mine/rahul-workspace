@@ -1,0 +1,72 @@
+checked: '2026-11-15T15:50:04'
+sources:
+- id: source-1
+  url: https://careers.konicaminoltaus.com/careers-home/jobs/14419
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: inaccessible
+  locator: Direct role retrieval failed; retained extraction available
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-2
+  url: https://careers.konicaminoltaus.com/careers-home/jobs/14419?lang=en-us
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: snippet only
+  locator: Indexed employer title and seven-year requirement; direct read forbidden
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-3
+  url: https://www.konicaminolta.com/us-en/index.html
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Redirect to official United States presence
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-4
+  url: https://www.xerox.com/en-us
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Workplace and print alternative
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-5
+  url: https://www.ricoh-usa.com/en
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Workplace and print alternative
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-6
+  url: https://www.usa.canon.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read via web tool
+  locator: Canon U.S.A. offer or attempted owning page
+  limitation: Selected product lines overlap; not every parent product competes Separate shell failure does not
+    replace successful web read; method-specific evidence is retained in retrieval_provenance.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/konica-minolta/company-research/konica-minolta/raw/web-read-2885782645.json
+  failed_shell_snapshot:
+    company: konica-minolta
+    url: https://www.usa.canon.com/
+    status: 403
+    saved: .machine/archive/Building Archive/sixth-ten-research/konica-minolta/company-research/konica-minolta/raw/additional-2885782645.html
+- id: source-7
+  url: https://www.brother-usa.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Brother offer or attempted owning page
+  limitation: Partial office-device overlap; narrower than whole service portfolio
+- id: source-8
+  url: https://www.hp.com/us-en/printers
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: inaccessible
+  locator: HP offer or attempted owning page
+  limitation: Attempted route returned not found; no fresh feature comparison
+- id: source-9
+  url: https://www.docucopies.com/press/konica-minolta-partnership/equipment-upgrades-c14010-june-2026/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Customer evidence attempt
+  limitation: Customer-owned DocuCopies article was opened through Konica Minolta July 7, 2026 blog. It confirms
+    a production-print purchasing situation and equipment investment. This is firsthand customer commercial context,
+    not a neutral review or evidence that marketing data is fragmented. Parent-company reputation and this one product
+    story cannot establish the local marketing organization baseline.
+retrieval_log: .machine/archive/Building Archive/sixth-ten-research/recovery/konica-minolta-retrieval.json

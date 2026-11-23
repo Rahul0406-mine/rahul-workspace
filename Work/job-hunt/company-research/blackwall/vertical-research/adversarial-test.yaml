@@ -1,0 +1,15 @@
+checked: '2026-11-13'
+note: Top three ranked problems; round one strongest case against, round two a different source route.
+tests:
+- problem: 1. Cloudflare and bundling routes pull hosts away from a channel product
+  round1: 'Against: Blackwall runs inside the host so the host keeps the customer; Cloudflare''s own pitch needs the customer to hold a Cloudflare account, which is why Kinsta passes the choice to customers. Funding quadrupled in a year, so investors see growth.'
+  round2: 'Route: hosting trade press and rival pricing. GoDaddy chose Cloudflare AI Crawl Control (bv-16) and a small host bundles Cloudflare at 29 dollars (bv-20), so substitution is real at some hosts; but no evidence of a lost Blackwall partner. Survives narrowed: the risk is at the long tail and at hosts that want agent charging, not shown at the core.'
+  result: survives, narrowed; still inferred
+- problem: 2. Partner activation and paid conversion are unknown
+  round1: 'Against: revenue share means Blackwall is paid when partners sell, so the model self selects; 100+ partners and a 4x valuation imply paying usage.'
+  round2: 'Route: figures. The 2.3 million and 100+ numbers are unchanged since March 2025 (bv-22) and no source gives paid share. A valuation is not revenue. The risk stands, label unknown.'
+  result: survives; unknown
+- problem: 3. A new global outbound motion needs a target list and signal system the company may not have
+  round1: 'Against: the sales head already leads two regions and distributors and events bring partners; outbound may be a minor channel for a channel business.'
+  round2: 'Route: hiring and events. Only one sales role and a pre-sales role are open, the posting calls the outbound engine the thing to build, and events are the visible channel (bv-13, bv-14). Outbound is being created, but its share of partner acquisition is unknown.'
+  result: survives; inferred from posting

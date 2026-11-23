@@ -1,0 +1,37 @@
+company: Perplexity
+checked: '2026-11-19'
+role:
+  title: Growth GTM Engineer, Revenue Operations
+  department: Revenue Operations
+  reports_to: Head of Pipeline Operations (posting text)
+  posting_id: e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda
+  apply_url: https://jobs.ashbyhq.com/Perplexity/e916f0c8-5a31-4bb6-b4e3-7c4a64b95fda/application
+  title_class: core title (GTM Engineer)
+status_now:
+  open: true
+  evidence: Ashby board application programming interface queried 2026-11-19, isListed true, publishedAt 2026-11-13T00:06:50Z, 147 jobs on the board
+  label: observed
+  apply_page: returns HTTP 200 but the form renders by script; a fetch returned only the title, so form fields and any work authorization question were not read
+workplace:
+  board_workplace_type: Hybrid
+  board_is_remote_flag: true
+  primary_location: San Francisco
+  secondary_locations: [Austin, New York City]
+  note: The two board fields conflict (Hybrid type, remote flag true). The posting text read states no office days. Treat as hybrid until the company says otherwise. Remote preference is not an automatic rejection and location does not reject.
+  label: observed fields, inferred reading
+pay:
+  salary: 175000 to 235000 United States dollars a year
+  equity: offered, amount not stated
+  label: observed
+  band_check: above the accepted 60K to 150K band at the low end (175K); that is fine, it is not a rejection reason
+years_and_skills_asked:
+  years: 4+ years in GTM engineering, RevOps or marketing operations engineering, growth engineering or data engineering in B2B software, including 2+ years building enrichment, routing or integration systems
+  tools: Salesforce, Clay, Hightouch or Census, Default, Chili Piper, LeanData, Snowflake, SQL, Python, ZoomInfo, Apollo, 6sense, Common Room, dbt (nice to have), LLM application programming interfaces, Computer
+  proof_asked: shipped integrations, automations or agents real users depend on; deep Salesforce data model knowledge
+  label: observed
+eligibility:
+  india: unknown, no source says
+  work_authorization: not stated in the text read; United States locations only listed
+other_perplexity_roles_nearby:
+- Member of Technical Staff (GTM Engineer, Growth), board, published 2026-11-04, observed
+- Sales Systems Engineer, Enterprise Operations and Head of Enterprise Ops and Systems, seen in search excerpts on aggregators (not found in the board title filter; status unknown)

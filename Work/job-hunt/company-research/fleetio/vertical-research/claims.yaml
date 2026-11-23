@@ -1,0 +1,132 @@
+checked: '2026-11-13'
+claims:
+- id: fv-01
+  statement: 'Posting: GTM Systems Engineer, department Marketing, location Remote (no country), first published 2026-11-03, requisition TBH571; the board lists 21 open roles; no pay or application deadline'
+  source: fs-02 fs-03
+  type: observed
+  state: read
+- id: fv-02
+  statement: 'Posting: ''own and optimize the technology powering our outbound operations ... building for the future to ensure our tech stack enables (not hinders) our outbound teams''; sits between Marketing, Business Development, Sales and GTM Operations'
+  source: fs-02
+  type: observed
+  state: read
+- id: fv-03
+  statement: 'Duties: manage Outreach, 6sense, LinkedIn Sales Navigator and Clay and their integrations; design targeting with buying signals, intent data and firmographics; build automated workflows and agentic systems; keep account and contact data accurate, deduplicated and enriched with the GTM Systems team; pilot AI-powered GTM tools or build them; train outbound teams; define outbound KPIs with Data Engineering'
+  source: fs-02
+  type: observed
+  state: read
+- id: fv-04
+  statement: 'Qualifications: 5+ years in GTM, marketing or sales operations with hands on ownership of outbound technology; track record in B2B software; deep experience with Salesforce or HubSpot, Outreach or SalesLoft, Actively, Clay, ChatGPT programming interface, Zapier, Workato, Glean; preferred SQL and one scripting language'
+  source: fs-02
+  type: observed
+  state: read
+- id: fv-05
+  statement: A GTM Systems team and a Data Engineering team already exist (named in the duties); this role is an addition to an existing function, not the first hire
+  source: fs-02
+  type: observed
+  state: read
+- id: fv-06
+  statement: Application page states AI-assisted tools support application review and offers an opt out by email
+  source: fs-01 fs-02
+  type: observed
+  state: read
+- id: fv-07
+  statement: Series D over 450 million dollars (2025-03-25) with the Auto Integrate acquisition, valued at over 1.5 billion dollars; Auto Integrate lets repair shops submit repair orders for fleet approval
+  source: fs-09 fs-23
+  type: company claim
+  state: excerpt
+- id: fv-08
+  statement: 'July 2026 release: 8,500+ fleets, 8 million+ assets; customers rejected 41.6 million dollars of repair line items in the first half (up 112 percent year over year); 80 million repair orders through Auto Integrate since inception; 57 percent of enterprise fleets use AI capabilities; one construction customer raised its automated approval limit from 250 to 2,000 dollars'
+  source: fs-08
+  type: company claim
+  state: read
+- id: fv-09
+  statement: 'AI Service Advisor open beta 2026-03-11: early results 16 percent fewer hours in the shop; the AI page claims 1 billion dollars plus of maintenance spend assessed, 37 percent faster repair approvals and 150+ minutes saved per repair; one customer says it saves an hour and a half a day'
+  source: fs-10 fs-07
+  type: company claim
+  state: excerpt and read
+- id: fv-10
+  statement: Auto approvals work by dollar limit, with Service Advisor approvals inside a limit the customer sets when Smart Assessments are set to automatic; Fleetio cannot approve or deny repair orders itself, a designated user must
+  source: fs-11
+  type: observed help article
+  state: excerpt
+- id: fv-11
+  statement: 'Pricing: Essential 4, Professional 7, Premium 10 dollars per vehicle per month annual; Essential has a 100 vehicle ceiling and lacks automations, parts purchase orders, work orders in full and the maintenance provider network; programming interface 50 and 250 requests a minute on upper tiers; trial 14 days'
+  source: fs-05
+  type: observed
+  state: read
+- id: fv-12
+  statement: Fleetio positions against Samsara by price (about 30 dollars per vehicle per month plus 100 to 200 dollars hardware on Fleetio's page; 27 to 50 plus hardware and a three year contract per a rival) and says Fleetio is a complete maintenance platform while Samsara has limited maintenance
+  source: fs-16 fs-19
+  type: interested vendor claims
+  state: excerpt
+- id: fv-13
+  statement: 'No native GPS: Fleetio needs a telematics provider such as Samsara, Geotab or Motive for live location; reviewers say integrations work but add cost and setup'
+  source: fs-15
+  type: third party review
+  state: excerpt
+- id: fv-14
+  statement: 'First hand complaints on Software Advice: telematics data from one GPS provider ''does not reliably update within Fleetio'' (2026-04-15, a director of operations at a chemicals company, 11 to 50 employees); service history ''doesnt track downtime well''; parts ordering lacks reorder levels, laptop barcode scanning and part number cross reference'
+  source: fs-12 fs-13
+  type: independent customer statement
+  state: excerpt
+- id: fv-15
+  statement: 'Praise on Software Advice: automated maintenance reminders, service history, shop integration; affordable at a basic level and deep for those who enter data; 92 percent of 247 reviewers recommend; rated 4.7'
+  source: fs-12 fs-13
+  type: independent customer statement
+  state: excerpt
+- id: fv-16
+  statement: 'Rival comparison summarising G2 and Capterra themes: some Fleetio reviewers find setup and navigation overwhelming even when daily use improves; deep controls need role setup and training'
+  source: fs-18
+  type: interested rival, reviews checked 2026-07-30
+  state: excerpt
+- id: fv-17
+  statement: 'Ratings differ by site: G2 4.5, Capterra 4.7 to 4.8, Software Advice 4.7, Software Reviews 8.7 of 10, Trustpilot 3.3 of 5 (few reviews, several 5 star from 2022 to 2024); the homepage says 4.8 of 5 from more than 1,000 reviews'
+  source: fs-04 fs-12 fs-14
+  type: conflict (ratings)
+  state: excerpt
+- id: fv-18
+  statement: 'Trustpilot: the company replied on 2025-02-25 to a job applicant that the position applied for ''is only open to candidates residing in the United States''; this is a different role and one source'
+  source: fs-14
+  type: company statement, observed
+  state: partial
+- id: fv-19
+  statement: 'Competitors by job: telematics first (Samsara, Geotab, Motive, Verizon Connect), inspection first (Whip Around), maintenance management (MaintainX, UpKeep, Limble, ManagerPlus, RTA Fleet, AUTOsist, Simply Fleet), enterprise (AssetWorks, Trimble, FASTER, AMCS Dossier), fleet management companies that run maintenance for a fee, and paper or spreadsheets'
+  source: fs-16 fs-17 fs-19 fs-20
+  type: interested vendor and comparison pages
+  state: excerpt
+- id: fv-20
+  statement: 'Cheaper or free rivals: Whip Around free tier and 5 to 9 dollars per asset; Simply Fleet from 2 dollars and free up to 5 vehicles; FleetRabbit 3 dollars (a rival claim)'
+  source: fs-17 fs-19
+  type: interested rival
+  state: excerpt
+- id: fv-21
+  statement: A rival's page says Fleetio's 'limited integrations' claim about it is wrong and lists 50+ integrations; claims on comparison pages are interested on both sides
+  source: fs-21
+  type: interested rival
+  state: excerpt
+- id: fv-22
+  statement: A customer posted that they built a custom connection between Fleetio and an AI assistant to upload work orders automatically; a Fleetio representative replied that easier ways are coming; Fleetio's pricing page lists an MCP server
+  source: fs-26 fs-05
+  type: customer post, excerpt
+  state: excerpt
+- id: fv-23
+  statement: 'Content: the blog publishes several guides and templates a month (maintenance checklists, log templates, conference lists); newsroom releases twice a year plus launches; YouTube channel about 8,690 subscribers (video of 423 views); sponsorship of a racing team; chief executive LinkedIn post on the acquisition drew 650 reactions and 52 comments'
+  source: fs-06 fs-08 fs-25
+  type: observed
+  state: excerpt
+- id: fv-24
+  statement: Fleetio is a founding member of the Rails Foundation and built on Ruby on Rails; software engineering roles name Rails
+  source: fs-02 fs-06 fs-03
+  type: observed
+  state: read
+- id: fv-25
+  statement: 'Scale conflict: 1 million assets on the homepage; 8 million vehicles and assets in the ecosystem; 3 million assets and 6,000 organizations in one database; 7,500 fleets in March 2025 and 8,500 in July 2026'
+  source: fs-04 fs-08 fs-23
+  type: conflict (counts and definitions)
+  state: excerpt
+- id: fv-26
+  statement: 'Board roles show GTM investment: Outbound Sales Development Manager, SDRs, two Account Executives, Regional Sales Manager, Partner Development Manager, Senior Field Marketing Manager, Senior Director Brand Marketing; and data roles: Senior Applied Data Scientist (Fleet Intelligence), Senior Forward Deployed Engineer'
+  source: fs-03
+  type: observed
+  state: read

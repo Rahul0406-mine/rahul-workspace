@@ -1,0 +1,17 @@
+channels:
+  - channel: "venn.city resources"
+    observed: "About 40 items in Impact, Perspectives, Guides, a webinar, Product, News, Press and Partnerships. One dated item (October 21, 2026). No authors."
+    themes: "Company Brain and data ownership; AI agents for accounting close; leasing; resident experience; customer case studies with numbers; podcasts and conference notes."
+  - channel: "LinkedIn company page"
+    observed: "Linked from the site; not opened."
+  - channel: "X, founder posts, video"
+    observed: "Not found linked; not reached."
+what_works: "Case studies with a number in the title (four months to two weeks, 126,000 journal entries, 231 dollars per lease) are concrete."
+gaps:
+  - "No named authors or dates, so thought leadership has no face."
+  - "No evidence of a teardown or build in public content that a go to market engineer could extend."
+  - "No pricing or return calculator linked to the buyer guides."
+content_angles_for_rahul:
+  - "Hypothetical teardown of how a customer story could be joined to pipeline data, labelled hypothetical on public data."
+  - "Explain the Company Brain idea for a revenue team in plain words."
+status: "first pass; the post bodies were not read"

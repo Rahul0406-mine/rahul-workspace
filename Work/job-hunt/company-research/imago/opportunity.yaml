@@ -1,0 +1,28 @@
+company: IMAGO
+checked: '2026-11-14'
+posting_records:
+- company_key: imago
+  title: Go-to-Market Engineer, Revenue Operations (f/m/d)
+  url: https://join.com/companies/imago-images/16909256-gtm-engineer-ai-agents-and-automation-f-m-d?pid=e65242534431eadcb0c9
+  note: the address slug still says gtm-engineer-ai-agents-and-automation, so the title was renamed after the slug was first created
+- company_key: imagostockpeople
+  title: GTM Engineer, AI Agents and Automation (f/m/d)
+  url: https://gtmjobs.xyz/jobs/gtm-engineer-ai-agents-automation-fmd-imago-stock-people-gmbh-recgmjqred2jnvxb1
+  note: board copy of the same posting in an older wording; the board says posted 2026-11-03
+same_role_verdict: >-
+  The two records are one role. The board copy says the agents are built on Claude and n8n and lists Clay as nice to have. The live join.com text says LLMs and automation platforms such as n8n, lists Instantly or Lemlist as nice to have, adds sales operations and marketing operations to the experience line, adds lead lifecycle and MQL and SQL definitions, and adds deduplication of enrichment results. The posting was edited after first publication, probably after the board copied it.
+  label: observed (two texts compared) and inferred (edit order)
+status_now:
+  open: true
+  evidence: >-
+    join.com page fetched 2026-11-14 shows Apply now buttons, no closed notice, published 2026-11-03, onsite, permanent employment, start as soon as possible. The company page on join.com lists two open jobs (this role and Head of Product, Platform Growth, hybrid). The company teamtailor board also lists this role and the same Head of Product role. One aggregator (Aptiora) says fixed term, which conflicts with the employer page saying permanent; the employer page is used.
+  label: observed
+  not_reached: the application form fields (the page shows only Apply now); whether the teamtailor and join.com copies are both run by the employer
+role:
+  reports_to: Head of Revenue Operations. A LinkedIn derived page names Tudor Vodita as Head of RevOps since November 2025 (third party, self reported). Works with a Revenue Operations specialist.
+  workplace: onsite in Berlin; living in Berlin or willing to relocate; no remote language
+  pay: not stated
+  experience: two or more years in GTM engineering, revenue operations, sales operations or marketing operations at a business to business company
+  india_eligibility: unknown, no source says; location does not reject the role
+  proof_of_work_asked: yes, examples of automations a sales team used daily
+  title_class: core title (Go-to-Market Engineer); the posting says first and only GTM Engineer

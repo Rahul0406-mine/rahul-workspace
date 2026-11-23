@@ -1,0 +1,17 @@
+checked: '2026-11-15T15:50:04'
+status: No product absence established.
+conditional_gaps:
+- problem: Quote or provisioning errors may erode deal economics
+  test: Audit a representative quote-to-order sample for corrections, delays and gross margin leakage.
+  alternative: Existing checks may already prevent material errors.
+- problem: Supplier response delays may limit quote speed
+  test: Measure elapsed time and waiting owner at each transition.
+  alternative: Speed may already be competitive and the hire adds capacity.
+- problem: Renewal signals may arrive too late for expansion
+  test: Compare upcoming expiries to documented owner and next action.
+  alternative: A renewal calendar may already exist.
+research_gaps:
+- Primary customer evidence
+- Current competitor pricing and changelogs
+- Current role availability and application fields
+- Internal baseline and tool ownership

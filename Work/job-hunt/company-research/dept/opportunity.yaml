@@ -1,0 +1,24 @@
+company_key: dept
+checked: "2026-11-14"
+role:
+  workspace_title: "DUH - GTM Engineer for Future Customer Journey"
+  employer_title: "Forward Deployed AI Engineer"
+  title_note: "The curated title is not the employer's. The role is an AI engineering role inside a strategy team, not a classic revenue operations or outbound GTM Engineer role."
+  apply_url: "https://job-boards.greenhouse.io/dept/jobs/8356886"
+  open_now: "yes, observed 2026-11-14 on the apply page and the board API"
+  first_published: "2026-11-09"
+  location: "London, United Kingdom, hybrid with 2 office days"
+  pay: "not stated"
+  years_asked: "5 or more in backend software"
+  right_to_work: "The form asks for the legal right to work in the United Kingdom without visa sponsorship, required"
+  india_eligibility: "unknown; the form asks for United Kingdom work rights, so sponsorship is not offered in the text read"
+  location_rule: "Location never rejects the role (workspace rule). The right to work question is a real blocker to check, not a rejection."
+classification:
+  job_hunt_doc_check: "Judged by responsibilities, stack and tools. Responsibilities are building agent components, prototypes and internal tools for strategy teams. Stack is Python or TypeScript, LLM families, retrieval, LangChain or LangGraph, OpenAPI and MCP. This is closer to applied AI engineering than GTM Engineer."
+  tier_in_workspace: "core (curator title); this study says the title is a curator relabel and the tier needs review"
+contact_rule: "none found"
+red_flags:
+- "Five years of backend experience asked; Rahul has no prior field record"
+- "United Kingdom right to work asked up front"
+- "Agency with several 2026 Glassdoor reviews describing layoff rounds (anonymous, weak)"
+- "Partly billable client work"

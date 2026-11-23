@@ -1,0 +1,34 @@
+checked: '2026-11-14'
+ranking_rule: size and impact on the company only; difficulty and Rahul's experience never lower a problem or its build (decision 237). All problems are conditional, inferred from the posting and secondary reports; none is proven.
+problems:
+- rank: 1
+  problem: Sales planning for capacity worth billions has no trusted data model (capacity sold-forward, tranches, utilization, forecast)
+  size: 5
+  impact: 5
+  evidence: claimed by posting ("None of this data exists today"); inferred importance because two customers hold about 85 percent of contract value
+  build: A capacity-aware customer relationship management model and weekly pipeline and capacity dashboard, shown first as a mock on public data
+- rank: 2
+  problem: Usage and ecosystem signals from Ray, Anyscale and platform telemetry are not turned into prospect and expansion triggers
+  size: 4
+  impact: 5
+  evidence: claimed by posting; Anyscale deal not confirmed closed
+  build: A signal pipeline scoring public Ray community activity (repositories, forum, conference lists) into named account triggers, public data only
+- rank: 3
+  problem: Customer base outside the two giants is thin; concentration risk invites broader enterprise and AI-native pipeline
+  size: 5
+  impact: 4
+  evidence: inferred from s-08 concentration figures
+  build: An account research and enrichment agent for AI-native companies likely to need dedicated graphics capacity, with explainable scoring
+- rank: 4
+  problem: No competitive intelligence hub against CoreWeave, Nebius, Lambda, Crusoe and hyperscalers
+  size: 4
+  impact: 4
+  evidence: claimed by posting ("on the blueprint"); competitor set from s-11
+  build: A living competitor comparison board with source links and change alerts
+- rank: 5
+  problem: Seller onboarding and selling workflows do not exist
+  size: 3
+  impact: 3
+  evidence: claimed by posting
+  build: A seller onboarding guide tied to the new customer relationship management stages
+company_only_note: Public data cannot show conversion, win rates or deal cycles; builds above are demonstrations, not claims of fit.

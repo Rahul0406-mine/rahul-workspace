@@ -1,0 +1,28 @@
+company: Partsbase Inc
+identity_check:
+  checked_on: 2026-11-19
+  source: https://www.partsbase.com (read through the fetch tool)
+  result: confirmed, an aviation and aerospace parts marketplace and community
+  evidence: observed
+what_it_does: Online marketplace and parts locator where buyers (airlines, repair stations, distributors, defense buyers) search for and request quotes on aircraft parts, aircraft and engines, and where suppliers pay to list inventory.
+vertical: aviation aftermarket parts marketplace (business to business, subscription plus transaction marketplace)
+products_observed:
+  - PBLocator: parts search, quick request for quote, live chat
+  - PBExpress: aircraft on ground sourcing, listed at 300 dollars one time, 60 days access to over 90 million parts
+  - PartStore: transactional marketplace launched March 2023 on the Oro platform
+  - PBLister: marketplace for aircraft and engines, free for buyers
+  - Government data and analytics, advertising, integrations by application programming interface, PBExpo trade show (2027 edition promoted)
+scale_claimed:
+  - "6k+ customers in over 140 countries\" (company site, 2026-11-19)"
+  - "over 6,500 companies\" (posting, 2026-11-19)"
+  - 7,400 member community (company press release, March 2023, older number)
+  - 25,000 users and over 51,000 daily part searches (company claim quoted by Aviation Week, undated)
+  - 346 new companies in the third quarter of 2022 (press release, March 2023)
+headquarters: Boca Raton, Florida (job listing sites and CB Insights, undated, claimed)
+founded: 1996 (CB Insights, claimed)
+employees: 181 (job listing aggregator, undated, claimed)
+ownership_and_funding: unknown. No primary source found. Third party profiles describe a private company with a thin funding record.
+leadership: Rodrigo Garcia (Chief Operating Officer in 2023, later chief technology and transformation officer, claimed). Chief executive officer listed on CB Insights, unverified.
+customers_named_on_site: Lufthansa, Delta, AAR, Dassault Aviation, Safran, KLM, Air France, Northrop Grumman, Collins Aerospace, Gulfstream, Lockheed Martin, Kawasaki (logos on home page; how each uses it is not stated)
+site_statistics_counters: showed 0M+, 0K+, 0% in the fetched copy, so live figures were not readable
+tools_in_hiring_text: Clay, HubSpot, n8n, Claude, OpenAI, Oro (marketplace vendor; the posting also lists it as a tool), Salesforce, Marketo, Demandbase, Goldcast, Qualified, Power BI, Looker, Tableau

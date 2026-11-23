@@ -1,0 +1,458 @@
+company: Mudita Studios
+written: '2026-11-12'
+note: Claims from public pages. Speaker and interest recorded per claim. No claim names Mudita Studios from
+  an independent source; the category claims come mostly from Mudita's own research, which is interested. Nothing
+  has been tested with buyers.
+claims:
+- id: vr-ms-01
+  claim: 'No independent public discussion naming Mudita Studios was found: Reddit, Hacker News and trade search
+    results for the category never name it.'
+  entity: Mudita Studios
+  source_url_or_path: queries in sources.yaml
+  excerpt_or_locator: three searches and eight Reddit results
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: absence of evidence
+  retrieval_status: searched
+  limitation: Search engines do not index all posts; X, YouTube and Glassdoor are covered separately below.
+  speaker: assistant
+  interest: none known (negative search by the assistant)
+- id: vr-ms-02
+  claim: 'Mudita''s own research says the studio boom is over: active studios changed by minus 0.3 percent
+    from end of 2023 to September 2024 on an independent count, while a studio operator''s self reported series
+    rose 12.3 percent.'
+  entity: venture studio category
+  source_url_or_path: https://buildmudita.com/research/04-state-of-the-studio
+  excerpt_or_locator: Net formation has stalled
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: company claim (research)
+  retrieval_status: opened and read
+  limitation: Published by a studio with a stake in the narrative; the independent count is theirs and not
+    reproduced.
+  speaker: vendor (the studio)
+  interest: studio publisher, sells studio services and research
+- id: vr-ms-03
+  claim: 17.3 percent of pure play studios have closed against 8.4 percent of hybrid studios and 9.6 percent
+    of corporate builders. The report says causality is unproven because a studio that later adds a fund is
+    counted as hybrid.
+  entity: venture studio category
+  source_url_or_path: https://buildmudita.com/research/04-state-of-the-studio
+  excerpt_or_locator: Pure studios are being shaken out
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: company claim (research)
+  retrieval_status: opened and read
+  limitation: Same publisher; survivorship caveat is the report's own.
+  speaker: vendor (the studio)
+  interest: studio publisher, sells studio services and research
+- id: vr-ms-04
+  claim: 'Capital in the category sits with a few firms: Flagship Pioneering holds 57 percent of 12.2 billion
+    dollars in disclosed studio raises since 2020.'
+  entity: venture studio category
+  source_url_or_path: https://buildmudita.com/research/04-state-of-the-studio
+  excerpt_or_locator: Capital sits with a few firms
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: company claim (research)
+  retrieval_status: opened and read
+  limitation: Only the headline figure was read.
+  speaker: vendor (the studio)
+  interest: studio publisher, sells studio services and research
+- id: vr-ms-05
+  claim: The report says 'rise of hybrids' comes from attrition among pure studios and from survivors adding
+    a fund or other revenue line to pay the bills, not from founders choosing hybrid at launch (69 percent
+    of 403 studios founded 2020 to 2024 were pure play).
+  entity: venture studio category
+  source_url_or_path: https://buildmudita.com/research/04-state-of-the-studio
+  excerpt_or_locator: Exhibit 4 paragraph
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: company claim (research)
+  retrieval_status: opened and read
+  limitation: Same publisher.
+  speaker: vendor (the studio)
+  interest: studio publisher, sells studio services and research
+- id: vr-ms-06
+  claim: Mudita's research index says one self reported survey is behind almost every 'studios outperform'
+    statistic and that its series tests those claims against independent data.
+  entity: venture studio category
+  source_url_or_path: https://buildmudita.com/research
+  excerpt_or_locator: header blurb
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Predecessor traced the survey to 258 startups with only 14 studios giving return data and a publisher
+    with a stake; that detail sits in report 02 and was not reopened.
+  speaker: vendor (the studio)
+  interest: studio publisher, sells studio services and research
+- id: vr-ms-07
+  claim: In realised pre seed deals the median studio stake was 17 percent (middle range 12 to 23), against
+    surveys saying 34 percent average (2020) and 59 percent of 123 studios reporting 30 percent or more (2024).
+    The report calls 'the studio norm is a third' a negotiating claim, not a market fact.
+  entity: venture studio category
+  source_url_or_path: https://buildmudita.com/research/08-equity-equation
+  excerpt_or_locator: What studios actually take, and what they publish
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: company claim (research)
+  retrieval_status: opened and read
+  limitation: Passages selected by query, not the full report; PitchBook sample is small.
+  speaker: vendor (the studio)
+  interest: studio publisher, sells studio services and research
+- id: vr-ms-08
+  claim: The only independent deal level comparison the report found shows studio backed pre seed deals exited
+    24 percent of the time against 38 percent for pre seed venture capital, from 38 deals by 23 studios. Studios
+    beat accelerators at 14 percent.
+  entity: venture studio category
+  source_url_or_path: https://buildmudita.com/research/08-equity-equation
+  excerpt_or_locator: Scenario 1 (pessimistic)
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: company claim citing third party analysis
+  retrieval_status: opened and read
+  limitation: Underlying paper not opened; the report cites it secondhand.
+  speaker: vendor (the studio)
+  interest: studio publisher, sells studio services; cites a third party analysis
+- id: vr-ms-09
+  claim: On the report's model, at a 30 percent studio stake the founder's expected equity value at Series
+    A is 9.5 million dollars against 11.7 million on the angel path; only a stake below about 12 percent breaks
+    even if studios give no advantage.
+  entity: venture studio category
+  source_url_or_path: https://buildmudita.com/research/08-equity-equation
+  excerpt_or_locator: Scenario 1
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: model output from the studio
+  retrieval_status: opened and read
+  limitation: Model assumptions are the studio's.
+  speaker: vendor (the studio)
+  interest: studio publisher, sells studio services; model is its own
+- id: vr-ms-10
+  claim: AI tooling is modelled to cut studio cost per minimum viable product by 6 percent (enterprise trials)
+    or 24 percent (greenfield), and the vendor's 80 percent figure by only about 37 percent; the Model Evaluation
+    and Threat Research 2025 result implies a 15 percent rise. Three inputs are the report's own assumptions.
+  entity: AI native studios
+  source_url_or_path: https://buildmudita.com/research/10-ai-native-studios
+  excerpt_or_locator: The results (Exhibit 6, Table 4)
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: model output from the studio
+  retrieval_status: opened and read
+  limitation: Baseline from a 123 response survey with 11 percent response rate; models minimum viable product
+    spend only.
+  speaker: vendor (the studio)
+  interest: studio publisher, sells studio services; model is its own
+- id: vr-ms-11
+  claim: 'Other AI native studios in Mudita''s own dataset publish almost no outcomes: AI Fund (2018, about
+    190 million dollar Fund II, no portfolio level outcome data), Pioneer Square Labs (33 startups since 2015,
+    no unicorn after eight years per Mudita report 10 itself), Meta3Ventures (outcome figures are the founder''s
+    prior career), Builders (2021), Shape Labs (2026).'
+  entity: AI native studios
+  source_url_or_path: https://buildmudita.com/research/10-ai-native-studios
+  excerpt_or_locator: studio table
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: company claim (research)
+  retrieval_status: opened and read (table rows partly)
+  limitation: Dataset is a web search sample, not a census, per the report.
+  speaker: vendor (the studio)
+  interest: studio publisher, competes with the studios it describes
+- id: vr-ms-12
+  claim: GeekWire (2024) says Mudita Venture Partners launched Mudita Studios about a year earlier, run by
+    Stephen Konig from Seattle; companies are funded in part by the fund; four startups had spun out (Official
+    AI, Stellis AI, Predict.law and one more); and 'some criticize such programs for taking too much equity
+    from entrepreneurs'.
+  entity: Mudita Studios
+  source_url_or_path: https://www.geekwire.com/2024/google-vet-leads-new-startup-studio-in-seattle-spinning-out-b2b-software-companies
+  excerpt_or_locator: article body
+  source_date: '2024'
+  checked_at: '2026-11-12'
+  evidence_type: independent press
+  retrieval_status: partial
+  limitation: The portfolio named then differs from today's four; see vr-ms-28 for the Konig and 95 percent
+    differences. Prior collection returned extracted passages; the earlier independent reviewer reported confirming
+    remaining details on the full page. This continuation did not reopen it.
+  speaker: observer (reporter)
+  interest: none known (trade reporter); the quoted studio head has an interest
+- id: vr-ms-13
+  claim: A 2023 fund release said the studio expected to launch up to ten ventures a year and had launched
+    two. Today's site lists four studio companies (CentSight, Predict.law, Sign AI, Zoe Diagnostics) and says
+    99 percent of ideas do not make the cut.
+  entity: Mudita Studios
+  source_url_or_path: https://finance.yahoo.com/news/detroit-based-mudit-venture-partners-120000324.html
+  excerpt_or_locator: About Mudita Studios paragraph; buildmudita.com home
+  source_date: '2023'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: partial (snippets)
+  limitation: 'Paid release; the four names come from the earlier study, not reopened this pass. The 2024 GeekWire
+    portfolio names Official AI and Stellis AI, which the current list does not show: unexplained.'
+  speaker: vendor (the studio)
+  interest: fund and studio, paid release
+- id: vr-ms-14
+  claim: The current site says the studio builds with Mudita Venture Partners, other venture firms and corporate
+    partners; it offers corporate innovation, part time Entrepreneurs in Orbit, and idea submission.
+  entity: Mudita Studios
+  source_url_or_path: https://buildmudita.com
+  excerpt_or_locator: home page sections
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: partial (search snippet)
+  limitation: Studio is described as 'a separate entity' from the fund in other pages; terms of the relationship
+    are not public.
+  speaker: vendor (the studio)
+  interest: studio, sells studio services
+- id: vr-ms-15
+  claim: A directory record shows about 2,965 monthly visits to the studio's site, a 41 percent bounce rate
+    and about 53 seconds per visit.
+  entity: Mudita Studios
+  source_url_or_path: https://tavily.com/knowledge/company/0cO5dbroH5Pe
+  excerpt_or_locator: Web traffic
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: third party estimate
+  retrieval_status: partial (snippet)
+  limitation: Estimate from an aggregator, probably for the older domain; method unknown.
+  speaker: aggregator
+  interest: none known (aggregator)
+- id: vr-ms-16
+  claim: 'Reopened via the Hacker News API on 2026-11-12. Commenter tchock23 (comment 34422744) wrote that
+    he has seen dev agencies rebranded as venture studios ask for six figures in dev fees upfront plus upwards
+    of 40 percent equity from first time non technical founders; this is about rebranded agencies, not all
+    studios. A different commenter, thruflo (comment 34421581), wrote that the more equity a venture builder
+    takes the less attractive the business, and that ''the vehicle is compromised from day one''. '
+  entity: venture studio category
+  source_url_or_path: https://news.ycombinator.com/item?id=34414215
+  excerpt_or_locator: comment 34422744 by tchock23 (fees upfront plus 40 percent) and comment 34421581 by thruflo
+    (compromised from day one)
+  source_date: '2023-01-18'
+  checked_at: '2026-11-12'
+  evidence_type: anonymous practitioner statement
+  retrieval_status: opened and read (full thread via Hacker News API)
+  limitation: Anonymous; three years old; commenters are anonymous handles; none confirmed as studio operators.
+  speaker: observer
+  interest: unknown
+- id: vr-ms-17
+  claim: A r/Entrepreneurs user said a studio wanted full time commitment while offering about 20 percent founder
+    equity and kept majority control, and another said legitimate studios take equity when you succeed while
+    the scam version charges a program fee. A third (embryonic) is a studio promoting itself.
+  entity: venture studio category
+  source_url_or_path: https://www.reddit.com/r/Entrepreneurs/comments/1t4u5wh/has_anyone_actually_used_a_venture_studio_to
+  excerpt_or_locator: comments in snippet
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: anonymous customer statement
+  retrieval_status: unverified (page fetch failed again on retry 2026-11-12; search snippet text only)
+  limitation: Anonymous; the promoting comment is a rival studio.
+  speaker: Reddit users (one rival)
+  interest: unknown (anonymous posters); one commenter is a rival studio
+- id: vr-ms-18
+  claim: The original poster in r/Entrepreneurs asked how much support there is after launch and called studios
+    'another pay us money and we'll make you a founder scam'.
+  entity: venture studio category
+  source_url_or_path: https://www.reddit.com/r/Entrepreneurs/comments/1t4u5wh/has_anyone_actually_used_a_venture_studio_to
+  excerpt_or_locator: post body
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: anonymous prospective customer
+  retrieval_status: unverified (page fetch failed again on retry 2026-11-12; search snippet text only)
+  limitation: A question, not an experience.
+  speaker: Reddit user
+  interest: unknown (anonymous prospective customer)
+- id: vr-ms-19
+  claim: A 2021 r/startups poster considered a studio taking 25 percent plus of equity and worried about idea
+    theft.
+  entity: venture studio category
+  source_url_or_path: https://www.reddit.com/r/startups/comments/nt4k76/considering_using_a_venture_builder_startup_studio
+  excerpt_or_locator: post body
+  source_date: 2021-06
+  checked_at: '2026-11-12'
+  evidence_type: anonymous prospective customer
+  retrieval_status: unverified (search snippet text only; no retry logged)
+  limitation: Old and a question.
+  speaker: Reddit user
+  interest: unknown (anonymous prospective customer)
+- id: vr-ms-20
+  claim: 'A r/venturecapital poster listing pros and cons of being a studio entrepreneur named: lower short
+    term risk, good for first time founders, less ownership of decisions, and long term fundraising risk if
+    the cap table is damaged.'
+  entity: venture studio category
+  source_url_or_path: https://www.reddit.com/r/venturecapital/comments/16otl55/anyone_have_experience_as_a_venture_studio
+  excerpt_or_locator: post body
+  source_date: '2023-09-21'
+  checked_at: '2026-11-12'
+  evidence_type: anonymous prospective customer
+  retrieval_status: unverified (page fetch failed again on retry 2026-11-12; search snippet text only)
+  limitation: Poster's own list, not replies.
+  speaker: Reddit user
+  interest: unknown (anonymous poster)
+- id: vr-ms-21
+  claim: 'A r/Venture_Studios post lists failure modes: acting like an agency but expecting venture returns;
+    red flags ''equity split later'', ''we never kill ideas'', ''founders join for vibes''.'
+  entity: venture studio category
+  source_url_or_path: https://www.reddit.com/r/Venture_Studios/comments/1on0t9f/venture_studio_vs_accelerator_vs_incubator_vs
+  excerpt_or_locator: post body
+  source_date: '2025'
+  checked_at: '2026-11-12'
+  evidence_type: anonymous practitioner statement
+  retrieval_status: partial (snippet)
+  limitation: Author unknown; may run a studio.
+  speaker: Reddit user
+  interest: possibly a studio operator
+- id: vr-ms-22
+  claim: 'A r/ausbusiness poster launched an AI venture studio that takes zero equity (2026), and the ask me
+    anything post’s top comment was ''Don''t oversell the AI''. This is a competing model: fee for service
+    instead of equity.'
+  entity: AI native studios
+  source_url_or_path: https://www.reddit.com/r/ausbusiness/comments/1tpscsi/i_got_tired_of_watching_nontechnical_founders_get
+  excerpt_or_locator: title and top comment
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: vendor post
+  retrieval_status: unverified (page fetch failed again on retry 2026-11-12; search snippet text only)
+  limitation: Vendor self promotion.
+  speaker: vendor (rival)
+  interest: sells a rival
+- id: vr-ms-23
+  claim: Mudita's own page says it takes up to 5.0 percent of founder stock for submitted ideas that are built,
+    and that the amount is at Mudita Studios' discretion; the studio funds 2 to 4 months of modelling, research
+    and development before deciding.
+  entity: Mudita Studios
+  source_url_or_path: https://muditastudios.com/idea-generation
+  excerpt_or_locator: How We Review and Reward Ideas, Step 4
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: partial
+  limitation: Passages selected by query; steps 3 and 4 of the idea review were read, other parts not.
+  speaker: vendor (the studio)
+  interest: studio, sets its own terms
+- id: vr-ms-24
+  claim: An investor directory lists an X handle mudita_studios for Mudita Studios, but opening x.com/mudita_studios
+    showed the account does not exist (S20, vr-ms-27). The directory statement is refuted.
+  entity: Mudita Studios
+  source_url_or_path: https://superscout.co/investor/mudita-studios
+  excerpt_or_locator: Official links
+  source_date: '2026'
+  checked_at: '2026-11-12'
+  evidence_type: third party claim
+  retrieval_status: snippet only
+  limitation: Do not cite the directory for the existence of an account. Directory statement refuted by the
+    recorded direct account check in S20.
+  speaker: aggregator
+  interest: none known (directory)
+- id: vr-ms-25
+  claim: On 2026-11-12 the studio kill log says Nothing published yet, although the home page says 99 percent
+    of ideas do not make the cut.
+  entity: Mudita Studios
+  source_url_or_path: https://buildmudita.com/studio/kill-log
+  excerpt_or_locator: First entries coming
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: observed company page
+  retrieval_status: opened and read
+  limitation: May be filled soon.
+  speaker: vendor (the studio)
+  interest: studio, sells studio services
+- id: vr-ms-26
+  claim: The team page names one studio employee (Kayan Mishra, Chief Innovation Officer), three fund partners
+    and two portfolio executives; Entrepreneurs in Orbit work under two hours a week for equity.
+  entity: Mudita Studios
+  source_url_or_path: https://buildmudita.com/studio/team
+  excerpt_or_locator: Studio team
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: LinkedIn shows 11 staff; not reconciled.
+  speaker: vendor (the studio)
+  interest: studio, sells studio services
+- id: vr-ms-27
+  claim: 'Public presence is thin: the X handle mudita_studios does not exist, one X post mentions the studio
+    (118 views), the only YouTube channel is the fund''s (24 subscribers), and Glassdoor has no company page.'
+  entity: Mudita Studios
+  source_url_or_path: S20 to S23 in sources.yaml
+  excerpt_or_locator: Chrome reads
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: observed
+  retrieval_status: opened and read
+  limitation: X search shows live results only; no videos watched.
+  speaker: assistant
+  interest: none known (assistant observation)
+- id: vr-ms-28
+  claim: 'Two differences between GeekWire (2024) and Mudita''s own pages are unreconciled: GeekWire says Stephen
+    Konig runs the studio and that Mudita axes 95 percent of ideas, while the team page (vr-ms-26) lists only
+    Kayan Mishra as studio employee and the home page says 99 percent of ideas do not make the cut (vr-ms-25).'
+  entity: Mudita Studios
+  source_url_or_path: https://www.geekwire.com/2024/google-vet-leads-new-startup-studio-in-seattle-spinning-out-b2b-software-companies;
+    https://buildmudita.com/studio/team
+  excerpt_or_locator: Konig said Mudita axes 95% of ideas; team page
+  source_date: '2026-11-12'
+  checked_at: '2026-11-12'
+  evidence_type: comparison of two sources
+  retrieval_status: partial
+  limitation: 'Status unknown: Konig may have left or may be at the fund, and the percentage may have changed
+    between 2024 and now; no source says which. Mixed-source retrieval: company homepage confirmation is recorded
+    from the prior reviewer; GeekWire was extracted in passages, with earlier full-page confirmation attributed
+    to that reviewer. No new source retrieval in this continuation.'
+  speaker: assistant
+  interest: none known
+- id: research-index-reopened
+  claim: Research index lists nine published reports and report 03 as coming soon.
+  entity: See claim text
+  source_url_or_path: https://buildmudita.com/research
+  excerpt_or_locator: Ten-report listing
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: opened and read
+  limitation: Published account, not independently verified.
+  evidence_tier: secondhand claim
+- id: validation-model-reopened
+  claim: Report 07 distinguishes capital saved from value created. Its approximately sixty-one percent value
+    threshold is conditional on assumed screen accuracy and other model inputs. The report says no study measures
+    gate accuracy and does not validate Miles.
+  entity: See claim text
+  source_url_or_path: https://buildmudita.com/research/07-kill-fast-scale-smart
+  excerpt_or_locator: Value lens and methodology limitations
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: partial
+  limitation: Interested publisher model, not observed venture results. Final bibliography partly truncated.
+  evidence_tier: secondhand claim
+- id: portfolio-selection-bias
+  claim: Report 02 says removed portfolio companies have higher shutdown rates than still-listed companies;
+    timing-matched comparisons weaken headline studio advantages. Report 09 notes many prices undisclosed and
+    separates studio-built from studio-funded exits.
+  entity: See claim text
+  source_url_or_path: https://buildmudita.com/research/02-born-in-a-studio; https://buildmudita.com/research/09-exit-by-design
+  excerpt_or_locator: Opening findings and attribution method
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: partial
+  limitation: Partial reports from one interested publisher; underlying datasets not audited.
+  evidence_tier: secondhand claim
+- id: graveyard-selection-limit
+  claim: Report 06 studies seventy closed or reduced corporate innovation units. Its lifespan figures describe
+    a selected failure sample, not the survival probability of every corporate innovation unit.
+  entity: See claim text
+  source_url_or_path: https://buildmudita.com/research/06-innovation-graveyard
+  excerpt_or_locator: Dataset definition and first finding
+  source_date: publication date not established
+  checked_at: '2026-11-12'
+  evidence_type: company claim
+  retrieval_status: partial
+  limitation: Partial report; data and coding not independently audited.
+  evidence_tier: secondhand claim
+limits:
+- Reports 01, 03, 05, 06, 07 and 09 not read; report 02 only through the index and report 04.
+- Reddit threads 1t4u5wh, 16otl55 and 1tpscsi could not be fetched on retry 2026-11-12; claims vr-ms-17, 18,
+  20 and 22 stay unverified (search snippet text only). Claim vr-ms-19 is also unverified from a snippet, with
+  no retry logged.
+- No independent third party test of whether Mudita Studios helps founders was found.

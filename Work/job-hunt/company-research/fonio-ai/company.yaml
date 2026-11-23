@@ -1,0 +1,36 @@
+company: fonio.ai (written fonio)
+domain: fonio.ai
+checked: '2026-11-19'
+review_status: first pass, no independent review
+identity:
+  statement: The company is fonio.ai, Vienna, Austria, a voice and messaging AI agent platform for small and medium businesses. The domain, the careers board (jobs.ashbyhq.com/fonio) and press all agree. No other company of the same name was found in the sources read; a search for "Fonio" alone was not run, so a namesake elsewhere (for example the West African grain) is not excluded and is irrelevant.
+  label: observed (fonio.ai home page and Ashby board read 2026-11-19), inferred for the no-namesake statement
+vertical: AI phone assistants and AI agents for small and medium businesses (inbound call answering, appointment booking, WhatsApp, web chat; email and a phone system announced)
+facts:
+- id: fo-01
+  fact: 'Product: AI Phone Assistant (core), AI WhatsApp Bot, AI Chatbot; AI Email Assistant and AI Phone System (private branch exchange) shown as coming soon. Verticals listed: medical, legal and financial, trades and real estate, automotive, retail, hospitality, recruiting. Integrations: 30+ or 100+ (page says both), including Google Calendar, Calendly, Cal.com, Slack, WhatsApp, Notion, Google Sheets, n8n. Headquartered in Austria with servers in Europe; GDPR and EU AI Act listed in footer. Claims to be one of few European providers building its own orchestration layer.'
+  label: claimed, fonio.ai home page read 2026-11-19
+- id: fo-02
+  fact: 'Pricing, AI Phone Assistant, excluding value added tax, annual billing (monthly in brackets): Solo 99 euros (119) for 1,000 minutes, 1 concurrent call; Team 299 (359) for 3,600 minutes, 3 calls; Scale from 539 (599) for 6,000 minutes, custom. Overage 100 minutes for 15 euros. Outbound calls use one minute each plus carrier charges. No free trial; 30 day money-back guarantee. A third party (Sacra) lists slightly different tiers (Team 3,000 minutes, Scale from 499), so the page changed or the third party is stale.'
+  label: observed, fonio.ai/pricing read 2026-11-19
+- id: fo-03
+  fact: Founded in Vienna in autumn 2024 by Daniel Keinrath (chief executive) and Matthias Gruber (chief technology officer). First paying customers October 2024. First hire June 2025.
+  label: claimed, company press release and The Next Web
+- id: fo-04
+  fact: 'Funding: angel round December 2025 (3.9 million dollars per company, 3 million euros per Vestbee); seed round 17 million dollars at 140 million dollars valuation announced 2026-06-09, led by 20VC, with founders or executives of Synthesia, HubSpot and Revolut. Total above 20 million dollars. Vienna.at reports the valuation as about 120 million euros (same deal in another currency).'
+  label: claimed, company press release read in full 2026-11-19; consistent across outlets
+- id: fo-05
+  fact: 'Scale claims: passed 10 million dollars annual recurring revenue, announced 2026-08-11; subscription-only since February 2026; above 30 percent monthly growth; target 20 to 30 million euros by end 2026; net revenue retention slightly below 100 percent with a 110 percent goal (The Next Web). OMR Tech Check says 14.2 million euros annual recurring revenue and about 12,000 customers at end of September 2026. The posting says 1 to 10 million dollars in under 12 months, then 10 to 20 million in about 8 weeks. The August release says 10,000+ customers; the June release says 7,000+; The Next Web says 7,000+. These do not reconcile cleanly.'
+  label: claimed, self-reported and unaudited; conflicting counts
+- id: fo-06
+  fact: 'Headcount: about 40 (June release), about 60 or more than 80 (August release body versus headline), 52 open roles in August, target 130 to 150 by end 2026 across ten markets. The board lists 88 open postings on 2026-11-19, mostly sales, customer success, content and design in Vienna, Barcelona, Warsaw, London, New York and Sao Paulo.'
+  label: claimed (headcount), observed (board count)
+- id: fo-07
+  fact: 'Acquired Linz-based rival fluently in September 2025 (about 450 customers per Sacra). Sacra reports more than 450 reseller and agency partners with lifetime revenue shares of 15 to 35 percent (third party, not confirmed on a company page).'
+  label: claimed
+- id: fo-08
+  fact: 'Go to market history from the chief executive (OMR Tech Check): validated demand in summer 2024 with a fake website and a 1,000 euro Meta ad test (10 sales in two weeks); prospects call the AI, which books into the founder calendar; bought 2,000 domains and spent up to 20,000 euros a month on email infrastructure but most servers died quickly and the deliverability numbers were not verified; a Brazil ad campaign shifted the audience and hurt European revenue for three weeks; no free trial; lead scoring decides who gets a sales consultation; retention alerts after 48 hours of silence; 352 tools in use.'
+  label: claimed, founder interview summary read 2026-11-19
+- id: fo-09
+  fact: 'Reviews: Capterra 4.9 of 5 from 102 reviews; OMR about 300 reviews, mostly positive, praising setup and availability, criticising limits on complex requests and wanting deeper integrations. No Trustpilot page found. Review platforms are partly vendor-influenced.'
+  label: claimed, search excerpts only

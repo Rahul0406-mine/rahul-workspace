@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+review_status: first pass; LinkedIn and X not reached
+reached:
+- cybercare.cc homepage and two blog posts (2025-09-04, 2025-09-16)
+not_reached:
+- LinkedIn company page, employee posts, X, YouTube, newsletters
+items:
+- id: cy-ct01
+  what: Blog, How We Built a GenAI Chatbot in 6 Weeks, by Head of AI Labs Karolis Valaika, 2025-09-04
+  observed: Build story with lessons (commit fully, define success, start small, keep human handoff, go beyond FAQs). No results published. Names LangChain, LangGraph, Model Context Protocol as options.
+  use_for_rahul: Shows the team values engineers who build with agent frameworks. Good conversation hook to ask what the final stack was.
+- id: cy-ct02
+  what: Blog, How AI Is Redefining Customer Care, credited to chief executive Ina Bielske, 2025-09-16
+  observed: General thought piece, AI plus human collaboration, prevention over reaction. No product, number sources or customers named.
+  use_for_rahul: Positioning is human plus AI, not AI replacing people. Messaging for outbound should match.
+- id: cy-ct03
+  what: Homepage claims and client logos
+  observed: Four headline numbers and eleven client logos, mostly group siblings. Book a demo only.
+patterns:
+- Content stops at September 2025 in what was found; nothing about the standalone launch is public, so the first outbound messages will be the market's first look.
+- Voice is corporate and generic, no founder or builder voice found.
+opportunities:
+- A public outbound teardown (hypothetical, labelled as such) of how a company with high volume support would be found, scored and contacted, without using CyberCare data.

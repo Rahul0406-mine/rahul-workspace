@@ -1,0 +1,13 @@
+checked: '2026-11-14'
+claims:
+- {id: hv-01, statement: 'Posting asks for 2+ years in GTM engineering, growth engineering, technical RevOps or software engineering, or equivalent depth from own projects, plus startup time and GTM systems operated against real targets', source: hs-01, type: observed, state: read}
+- {id: hv-02, statement: 'Posting visa line reads exactly: "We sponsor visas and support you through the immigration process"; careers page has no visa line', source: 'hs-01 hs-05', type: observed, state: read}
+- {id: hv-03, statement: 'Seed 60 million dollars announced 2026-10-08 from Benchmark and Index Ventures; homepage and posting do not say who led', source: 'hs-02 hs-04', type: observed, state: read}
+- {id: hv-04, statement: 'Benchmark led, Index co-led, valuation 285 million dollars (Bloomberg relay); one aggregator says both led', source: 'hs-07 hs-08', type: claimed, state: excerpt}
+- {id: hv-05, statement: 'Founders Moritz Stephan, Oliver Brady, Carlo Kobe with backgrounds at Cognition, Harvey, Mercor, Stanford, Fizz', source: hs-03, type: claimed, state: read}
+- {id: hv-06, statement: 'Engines are assigned an outcome, self-onboard, write their own tools, are tested by simulation on past cases, act on events, and share corrections across a team; deploy in cloud or customer virtual private cloud; claim SOC 2', source: 'hs-02 hs-03 hs-04', type: claimed, state: read}
+- {id: hv-07, statement: 'Example Engines: Inbound Conversion, Vendor Management, Credit Risk Manager, Product Adoption, Customer Commitment; use areas revenue, procurement, risk, product, operations', source: hs-04, type: observed, state: read}
+- {id: hv-08, statement: 'Testimonials from Modal, Lucanet and Cognition; no deployment detail, no numbers', source: hs-04, type: claimed, state: read}
+- {id: hv-09, statement: 'Twelve open roles, all San Francisco office; GTM team roles are Brand Marketer, Growth Marketer, GTM Engineer', source: hs-05, type: observed, state: read}
+- {id: hv-10, statement: 'Pricing is not public', source: 'hs-04 hs-09', type: observed, state: 'read and excerpt'}
+- {id: hv-11, statement: 'Most cited rivals in agent products are Sierra and Decagon (support), Lindy (lightweight), Relevance AI (horizontal multi-agent, GTM teams); no independent outcome comparison exists', source: hs-10, type: claimed, state: excerpt}

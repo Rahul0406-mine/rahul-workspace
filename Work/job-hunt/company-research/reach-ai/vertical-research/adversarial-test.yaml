@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher attacked each point.
+tests:
+- conclusion: The role is open now
+  attack: The board may be cached or the form closed
+  result: Board queried live 2026-11-19, listed true, published 2026-10-29. Posting page returned 200. Form not read.
+  status: holds, caveat
+- conclusion: The company is the usereach.ai AI search firm
+  attack: Several companies share the name
+  result: Posting links usereach.ai and its title says Reach AI Labs Inc.; the site names the same people (Jose Velez).
+  status: holds
+- conclusion: The revenue figure is roughly right
+  attack: Only the founder reports it
+  result: Same figure in posting and founder write-up; no independent source. Use as claimed.
+  status: unresolved, labelled claimed
+- conclusion: The role is on site only
+  attack: The text allows remote case by case
+  result: Board says OnSite; text says remote only if fit is undeniable. Treat as on site with a narrow exception. Location does not reject.
+  status: holds
+- conclusion: Company is a good risk
+  attack: Bootstrapped, 1.4M, ten open roles at once could mean fast growth or hiring beyond means
+  result: Cannot decide; no funding or headcount found. Ten roles published within one week of each other suggests a planned hiring push, but cash position is unknown.
+  status: unresolved
+- conclusion: The role is outbound not content
+  attack: Opening paragraph lists content and thought leadership
+  result: Role section explicitly excludes them; contradiction noted, role as written is outbound and revenue operations.
+  status: holds, caveat
+- conclusion: Category is crowded
+  attack: Funding in rivals may signal growth, not crowding
+  result: Both true; rivals are mostly software, Reach sells services plus software, a different position. Unverified excerpts.
+  status: holds, caveat

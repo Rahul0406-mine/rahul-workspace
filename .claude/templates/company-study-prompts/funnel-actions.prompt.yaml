@@ -1,0 +1,57 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: funnel-actions
+miro_pages: 24-28, 145
+source:
+  kind: adapted
+  notion_prompts:
+  - Building the First Funnel
+  - Selecting Key Metrics to Track for a B2B SaaS Product
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- company_site
+- funnel_observations
+- channels_and_activity
+- pricing_facts
+- proof_and_integrations
+- frame_research_output
+- research_output
+- competitors
+- open_questions
+research_prompt:
+  role: Growth researcher reading the public customer path of [company].
+  goal: 'Record the observed actions at each stage of the customer path: acquisition, activation, retention, referral
+    and revenue.'
+  inputs:
+  - company
+  - company_site
+  - funnel_observations
+  - channels_and_activity
+  - pricing_facts
+  - proof_and_integrations
+  rules:
+  - 'Only observed actions: a form, a trial, an onboarding page, a changelog, a referral link, a price page, a customer
+    community.'
+  - A stage with no observed action is a gap and is marked as a gap with the pages checked.
+  - Do not describe internal funnel numbers or tools unless a primary source gives them.
+  - Keep what the company says it does apart from what a visitor can see.
+  output_format: 'A five row table (acquisition, activation, retention, referral, revenue): observed action, page
+    link, claim id, or gap with pages checked.'
+analysis_prompt:
+  role: Analyst finding the strongest and weakest stage of the public customer path.
+  goal: From the observed actions, point out which stages are well served and which are gaps, and what the gaps
+    might mean.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - competitors
+  - open_questions
+  rules:
+  - Compare with the competitors only where the competitor row has an opened source.
+  - Each gap gets two rival explanations (the company does it out of sight, or it does not do it) and what evidence
+    would tell them apart.
+  - Metrics the company could track at each stage are labelled proposed and kept apart from observed facts.
+  output_format: 'A table of stages: status (observed, gap, thin), two rival explanations for each gap, evidence
+    that would separate them; then proposed metrics labelled proposed.'

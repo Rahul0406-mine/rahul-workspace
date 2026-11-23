@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+findings:
+- {id: lf-01, finding: 'The role is open now and remote inside Europe is allowed; nothing about India is stated', claims: 'lc-01 lc-02', label: observed}
+- {id: lf-02, finding: 'The 30M funding figure on the job board is not a raise; the company presents itself as bootstrapped. The record should be corrected', claims: lc-05, label: inferred}
+- {id: lf-03, finding: 'The employer runs its own outbound on its own product and wants the hire to publish results weekly; the real deliverable is public proof, which suits Rahul content goal', claims: 'lc-04 lc-09', label: observed}
+- {id: lf-04, finding: 'The hire is judged on deliverability at scale, a skill with a known pain in the category and in lemlist reviews', claims: 'lc-12 lc-13', label: inferred}
+- {id: lf-05, finding: 'Self serve funnel of about 15,000 signups a month with outbound targeted at 10+ trials a day suggests outbound is a minor share of signups', claims: 'lc-08 lc-04', label: inferred}
+- {id: lf-06, finding: 'Category is crowded with price cutters (Instantly from about 30 dollars) and bundled data (Apollo); lemlist sells 600M+ contact data and agents to defend', claims: 'lc-10 lc-13', label: inferred}
+- {id: lf-07, finding: 'Public numbers disagree across revenue, customers, ratings, funding, so every headline needs a date and source', claims: 'lc-06 lc-07 lc-11', label: observed}

@@ -1,0 +1,32 @@
+# Every slot a prompt template may use, and the study file that fills it. Paths are inside Work/job-hunt/company-research/<company>/.
+# Rule: an empty slot is written into the prompt as the word unknown. It is never guessed and never invented.
+# A prompt marks a slot as [slot_name] in square brackets.
+# Slots from study/claims-1.yaml: the claim ledger has no topic field (fields are id, claim, entity, source, excerpt, dates, evidence type, retrieval status, limitation), so the renderer picks rows whose claim text contains one of the keywords. Rows that match nothing give the word unknown, and the reader of the prompt is told which claim ids were passed.
+slots:
+  company: {from: study/manifest.yaml, key: company}
+  study_purpose: {from: study/manifest.yaml, key: purpose}
+  company_site: {from: company.yaml, key: site}
+  product_description: {from: study/claims-1.yaml, keywords: [product, platform, feature, tool, API], note: plain words, each line carries a claim id}
+  customer_segments: {from: study/claims-1.yaml, keywords: [customer, segment, team, industry, size]}
+  customer_stories: {from: study/claims-1.yaml, keywords: [case study, customer story, testimonial, quote], note: stories read, not only founder posts}
+  customer_problems: {from: study/claims-1.yaml, keywords: [problem, pain, struggle, challenge, manual]}
+  buyer_and_user_roles: {from: study/claims-1.yaml, keywords: [head of, director, manager, founder, buyer, user, role]}
+  pricing_facts: {from: study/claims-1.yaml, keywords: [price, pricing, plan, tier, per seat, per month, free trial]}
+  channels_and_activity: {from: study/claims-1.yaml, keywords: [LinkedIn, X, blog, newsletter, webinar, podcast, event, post]}
+  funnel_observations: {from: study/claims-1.yaml, keywords: [sign up, demo, trial, onboarding, checkout, referral, upgrade]}
+  proof_and_integrations: {from: study/claims-1.yaml, keywords: [integration, certification, security, partner, logo, award, result]}
+  competitors: {from: study/competitors-1.yaml, note: how found, page opened, retrieval state per row}
+  posting_text: {from: opportunity.yaml, key: posting, note: wording of the role, used only as evidence of what the company works on}
+  open_questions: {from: study/questions-1.yaml}
+  research_output: {from: study/research-1.yaml, note: all research findings so far, with claim ids; used by every analysis prompt}
+  frame_research_output: {from: study/research-1.yaml, filter: this frame's section, note: the answer of the research prompt of the same frame; used by its analysis prompt}
+  other_frame_analyses: {from: study/analysis-1.yaml, note: analysis of frames already done; used by the strategy one pager only}
+shared_rules:
+  - Every statement carries a claim id, or is marked unknown, or is marked inference with the claim ids it rests on.
+  - Every cell names its evidence type: company claim, customer quote, third party, observed, inference or unknown. A cell resting only on company claims is never rated high.
+  - A cell marked not found names the searches tried; two is the minimum.
+  - Ratings are the assistant's judgement and are labelled hypothesis with a reason.
+  - Current facts and proposed ideas are kept apart; a proposed or inferred item is marked dashed on the board.
+  - The company's internal tools, process and results are never described as known unless a primary source says so.
+  - Never contact a real person; never invent a segment, competitor, price or quote.
+  - An empty frame is written as not enough evidence, with what would fill it.

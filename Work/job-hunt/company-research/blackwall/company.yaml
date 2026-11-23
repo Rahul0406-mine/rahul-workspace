@@ -1,0 +1,27 @@
+company: Blackwall
+formerly: BotGuard (renamed March 2025)
+domain: blackwall.com
+checked: '2026-11-13'
+facts:
+- id: bw-01
+  fact: Founded 2019 by Nikita Rozenberg (chief executive) and Denis Prochko (chief technology officer); headquarters Tallinn, Estonia; executive chairman Roi Carthy
+  label: claimed
+- id: bw-02
+  fact: Series C of 100 million dollars at a 2.2 billion dollar valuation announced 2026-10-20, led by AVP with Dawn Capital, MMC Ventures and Tera Ventures; valuation four times the 2025 round; earlier Series B of 45 million euros led by Dawn Capital (2025); seed led by Tera Ventures in February 2021
+  label: claimed, several outlets repeat one release
+- id: bw-03
+  fact: 'Sells GateKeeper, a reverse proxy that sits inside hosting, cloud and managed service providers'' infrastructure: bot mitigation, application layer denial of service protection, web application firewall, load balancing, server side encryption, and handling of artificial intelligence agent traffic; providers white label and price it and share revenue with Blackwall'
+  label: claimed
+- id: bw-04
+  fact: 'Company figures: 2.3 million websites and applications protected, 100+ hosting and service partners, billions of requests filtered daily. The 2.3 million and 100+ figures are identical in the March 2025 release and the November 2026 posting'
+  label: claimed, possibly stale
+- id: bw-05
+  fact: 'Team size: about 65 (a 2025 reposted post), 51 to 100 (The Hub), 59 (RocketReach); no current figure from the company'
+  label: conflict, mild
+- id: bw-06
+  fact: 'Open roles on the careers board 2026-11-13: GTM Engineer, Group Financial Controller, Software Engineer, Web Designer (all Remote - Europe), Pre-Sales Solutions Architect LATAM'
+  label: observed
+- id: bw-07
+  fact: Diamond partner of CloudFest Americas (Miami, 2026-11-11 to 12) and listed Diamond partner for CloudFest Global 2027 (Europa-Park, March 15 to 18, 2027); Gold Pro partner in 2025
+  label: observed, excerpt
+pricing: Not published. Free monitoring tier, then paid protection priced and set by each hosting partner (TechCrunch). An older AWS Marketplace listing prices GateKeeper by server instance hours, not by traffic.

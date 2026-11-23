@@ -1,0 +1,68 @@
+checked: '2026-11-14'
+note: Fetches return a summary produced by a small model, so quotes are as returned by the fetch tool, not copied from raw page text. Retrieval state is stated per row.
+sources:
+- id: s01
+  url: https://jobs.ashbyhq.com/blp-digital/fa2ab058-e9b1-436e-ad2f-1d9b46a7b5ef
+  what: posting page
+  state: partial (page renders by script; only the title came back); full text taken from s02
+- id: s02
+  url: https://api.ashbyhq.com/posting-api/job-board/blp-digital?includeCompensation=true
+  what: hiring board data, 50 roles
+  state: opened and read, saved in raw/ashby-board.json
+- id: s03
+  url: https://blp.digital
+  what: own homepage
+  state: opened and read (summary)
+- id: s04
+  url: https://blp.digital/about, /pricing, /blog, /resources
+  what: guessed company pages
+  state: inaccessible, each returned not found; absence of these paths does not prove absence of pages at other paths
+- id: s05
+  url: https://www.swissinfo.ch/eng/goldman-sachs-alternatives-arm-buys-stake-in-swiss-ai-firm-blp/91295425
+  what: news article on the Goldman Sachs stake, headcount and growth
+  state: opened and read (summary)
+- id: s06
+  url: https://fintech.global/2026/04/23/goldman-sachs-backs-blp-digital-with-50m-investment/
+  what: news article on the investment and product
+  state: opened and read (summary)
+- id: s07
+  url: https://www.bilanz.ch/archiv/blp-digitalisiert-dokumente-und-automatisiert-prozesse/b1z5rb6
+  what: 2022 profile of founders, revenue target, model
+  state: opened and read (summary)
+- id: s08
+  url: https://www.cbinsights.com/company/blp-digital/alternatives-competitors
+  what: competitor list by a data vendor; profile not claimed by the company
+  state: opened and read (summary)
+- id: s09
+  url: https://www.forrester.com/blogs/announcing-the-forrester-wave-accounts-payable-invoice-automation-software-q2-2026/
+  what: analyst announcement listing 15 accounts payable invoice automation vendors, 2026-06-16
+  state: opened and read (summary); full report behind download, not read
+- id: s10
+  url: https://www.glassdoor.ca/Reviews/Employee-Review-BLP-Digital-E5466795-RVW102389585.htm
+  what: employee review
+  state: inaccessible (forbidden); content known only from search result summary
+- id: s11
+  url: search results (Pulse 2, thepaypers, Goldman Sachs Asset Management press release pages, swissinfo, Dealroom, startuphub, builtin)
+  what: coverage of the Goldman deal and profile databases
+  state: snippet only for all except s05 and s06
+- id: s12
+  url: https://a.storyblok.com/f/288416606642613/x/fb35026fea/copebit_case-study_blp_a4_v1-nocutmarks.pdf and https://oneresource.com/wp-content/uploads/2023/04/ORES_onePager_BLP_Rechnungseingang_042023-V3.pdf
+  what: partner materials about BLP (implementation partners copebit and one resource)
+  state: snippet only
+- id: s13
+  url: https://www.arbeitnow.com/jobs/companies/blp-digital-ag and growthtalent.org field marketing posting
+  what: aggregator copies of other BLP roles
+  state: snippet only
+queries:
+- {q: 'BLP Digital AG Zurich agentic platform Goldman Sachs growth investment employee-owned', route: web search, result: 12 results, deal confirmed; employee ownership not confirmed outside the posting}
+- {q: 'BLP Digital reviews OR competitors UiPath Basware Tungsten invoice automation AI agents ERP SAP', route: web search, result: profile sites only; no head to head reviews}
+- {q: 'BLP Digital Tim Beck ETH Zurich founded 2019 employees revenue growth', route: web search, result: founding, secondary stake, conflicting headcount and revenue}
+- {q: 'BLP Digital kununu OR glassdoor employee reviews Zurich', route: web search, result: Glassdoor reviews, no kununu result}
+- {q: 'BLP Digital Munich Cologne expansion Germany DACH sales team hiring LinkedIn Tim Beck US expansion Boston', route: web search, result: aggregator postings; no LinkedIn result, no Reddit or Hacker News result}
+- {q: 'AI accounts payable invoice automation ERP agents vendors Rossum Esker Basware Tungsten Automation Hypatos Coupa comparison 2026', route: web search, result: Forrester shortlist and vendor-written roundups}
+- {q: 'blp.digital case study customer FREITAG invoice automation BLP Digital webinar OR podcast OR whitepaper', route: web search, result: partner case study and one pager, no own case study found}
+not_reached:
+- LinkedIn company page and founder posts (Tim Beck), X, Reddit, Hacker News, YouTube, podcast episode (swisspreneur episode 344 appeared in results only as a title)
+- G2 and Capterra pages for BLP Digital (not searched by name; a gap)
+- the application form fields, the Forrester report body, any BLP pricing
+- the Pulse 2, The Paypers and Goldman Sachs press release pages (only in result lists)

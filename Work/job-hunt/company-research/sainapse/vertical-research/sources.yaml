@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+note: Read in full means the page reader returned a summary of the whole page text; the reader summarises, so quotes were not verified character by character. No Tavily spend.
+sources:
+- {id: s-01, what: Ashby public job board response, url: 'https://api.ashbyhq.com/posting-api/job-board/sainapse', status: read in full, saved in raw/}
+- {id: s-02, what: Apply and posting page, url: 'https://jobs.ashbyhq.com/sainapse/a2359ef0-9eff-4cfa-baf5-acaa8c524980', status: HTTP 200 but renders by script; only the title returned; form not read}
+- {id: s-03, what: Homepage, url: 'https://www.sainapse.ai', status: read in full}
+- {id: s-04, what: About page, url: 'https://www.sainapse.ai/about', status: read in full; no founders, funding or location}
+- {id: s-05, what: Pricing page, url: 'https://www.sainapse.ai/pricing', status: read in full}
+- {id: s-06, what: Freshworks customer story, url: 'https://www.sainapse.ai/customers/freshworks-full-ticket-lifecycle', status: read in full, vendor published}
+- {id: s-07, what: Ford customer story, url: 'https://www.sainapse.ai/customers/ford-cross-system-deployment', status: read in full, vendor published, no numbers}
+- {id: s-08, what: Compare page Fin versus Decagon versus Sierra, url: 'https://www.sainapse.ai/compare/fin-vs-decagon-vs-sierra', status: read in full, vendor written, rival prices retrieved by Sainapse 2026-08-18}
+- {id: s-09, what: Compare page ServiceNow alternatives, url: 'https://www.sainapse.ai/compare/servicenow-ai-alternatives', status: read in full, vendor written}
+- {id: s-10, what: Account Intelligence workflow page, url: 'https://www.sainapse.ai/workflows/account-intelligence', status: read in full}
+- {id: s-11, what: Blog index, url: 'https://www.sainapse.ai/blog', status: read in full; empty, says first posts are close}
+- {id: s-12, what: Sitemap, url: 'https://www.sainapse.ai/sitemap.md', status: read in full, about 100 pages}
+- {id: s-13, what: Search summary for funding and leaders (Seedtable, CB Insights, Crunchbase, Tracxn), url: 'https://www.cbinsights.com/company/bayestree-intelligence', status: search excerpts only; Seedtable page 403}
+- {id: s-14, what: Promptloop directory profile, url: 'https://www.promptloop.com/directory/what-does-sainapse-do', status: read in full, undated, describes older positioning}
+- {id: s-15, what: Search for reviews and 2026 news, url: 'web search 2026-11-19', status: nothing found about Sainapse; negative result}
+- {id: s-16, what: Workspace posting record, url: 'Work/job-hunt/job-postings/current-postings.jsonl', status: read}
+not_reached:
+- Homepage case pages for Avery Dennison, logistics and pharma; security page; learning and use case pages; Document Intelligence and Customer Support workflow pages; most compare pages
+- Employee voice, G2, Trustpilot, Reddit, Hacker News, LinkedIn company page, X account (@sainapseai), Crunchbase and Tracxn pages (search excerpts only)
+- Any independent confirmation of customer results, funding, headcount, leadership
+- The application form

@@ -1,0 +1,19 @@
+company: Komodo Health
+checked: '2026-11-14'
+identity_check:
+  own_site: https://www.komodohealth.com read 2026-11-14
+  result: Confirmed. Healthcare AI and real world data analytics sold mainly to life sciences companies. Not a consumer health or lizard themed brand; the vertical assumption (healthcare data and analytics) holds.
+  label: observed
+what_it_is:
+  products: Healthcare Map (data foundation, site cites 1 trillion plus linked records and 330 million plus de-identified patients, refreshed daily); Marmot (artificial intelligence layer, launched August 2025 per press release; site says outputs are reproducible and auditable); apps and agents for querying, building and running analyses.
+  customers_named_on_site: "Alnylam, argenx, Dompe, Fight CRC, Merck, Novo Nordisk, Zevra (logos); testimonials from Alnylam, Merck, Novo Nordisk. Label: claimed."
+  other_markets: financial services, agencies, consultancies, payers, providers (site).
+  mission: Reduce the global burden of disease (posting, site).
+facts:
+  founded: "2014, co-founders Arif Nathoo (chief executive) and Web Sun (search excerpts, several directories agree). Label: claimed."
+  hq: New York City per our posting record; search excerpts say San Francisco. Conflict; site lists offices in New York City, San Francisco, Silicon Valley, Chicago and Chennai. 
+  funding: "Series E of 220 million US dollars led by Tiger Global, announced 2021-03-22 (Business Wire headline in search results); company stated total about 514 million; valuation 3.3 billion by company. The Series E is a 2021 round, not new. No 2026 round found. Label: claimed, press."
+  headcount: "Conflict: 1,064 (our posting record), 971 (a tear sheet, March 2026), 753 (Caplight), 700 (TrueUp 2026). Unknown; large company by any figure."
+  recent_news: "NCQA partnership for quality measure development (late August 2026), TIME top healthtech companies list (September 2026), Fierce AI Innovation award (September 2026). Source: komodohealth.com/news headlines, third party coverage only. Label: claimed."
+  open_roles: 16 roles on the Greenhouse board on 2026-11-14, mixed sales, consulting, platform engineering, product and Salesforce roles; three in India. Observed.
+employee_signal: "Glassdoor review excerpts from 2024 to 2026 mention repeated layoffs and reorganizations, leadership direction complaints, and praise for colleagues and mission. Small self selected sample, no aggregate score reached. Label: claimed, weak."

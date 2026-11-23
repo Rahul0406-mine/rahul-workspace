@@ -1,0 +1,65 @@
+checked: '2026-11-14'
+note: 'type: observed (read on a page), claimed (company or third party statement), inferred (our reasoning). Company facts cl-01 to cl-12 live in ../company.yaml.'
+claims:
+- id: cv-01
+  statement: Clay pricing has two meters. Data credits (from 0.05 each) pay for data; actions pay for running workflow steps. Actions do not roll over, data credits do (the same site also says otherwise elsewhere). HTTP integration calls count as actions since March 2026.
+  source: cs-04 cs-09
+  type: observed
+  state: read
+- id: cv-02
+  statement: Clay called the March 2026 pricing change "intentionally revenue- and profit-negative in the near term" and named lower new-customer conversion and reduced experimentation as risks.
+  source: cs-09
+  type: claimed
+  state: read
+- id: cv-03
+  statement: Reviewers on G2 (excerpt) rate Clay about 4.6 to 4.7 of 5; the most common complaints are a steep learning curve (16 reviewers) and expense (9); support scores 9.1.
+  source: cs-13
+  type: claimed
+  state: excerpt
+- id: cv-04
+  statement: One secondhand account reports about 800 dollars of phone number credits spent in a week and 24 percent wrong numbers. Not verified.
+  source: cs-16
+  type: claimed
+  state: secondhand
+- id: cv-05
+  statement: A rival data seller argues that engineers do not need Clay because coding agents and scripts can do the same enrichment.
+  source: cs-10
+  type: claimed
+  state: read
+  interested: true
+- id: cv-06
+  statement: Clay moved up to enterprise sales in 2024 and in 2026 prices at 7.1 billion dollars after Series D; its own ten person Revenue Platform team builds go-to-market systems on Clay.
+  source: cs-06 cs-07 cs-01
+  type: claimed
+  state: read
+- id: cv-07
+  statement: "Rival prices (units differ, so no cost comparison is made): Deepline 0.10 per credit; SyncGTM 49 to 249; Databar 99 and 495; Airscale 49 to 189; Bitscale published its own pricing article."
+  source: cs-11 cs-12
+  type: claimed
+  state: read
+  interested: true
+- id: cv-08
+  statement: Apollo bought Pocus in March 2026, bringing product usage signals into a data seller. Source is the first worker's progress note; not re-opened.
+  source: cs-12
+  type: claimed
+  state: excerpt
+- id: cv-09
+  statement: Both targeted roles ask for 6 to 10 years of experience, warehouses, Python, JavaScript, SQL or TypeScript and AI internal tools; Clay experience is highly preferred, not required.
+  source: cs-02 cs-03
+  type: observed
+  state: read
+- id: cv-10
+  statement: The customer experience role asks for experience with Gainsight, Vitally or ChurnZero and builds churn, health and expansion signals; the Marketing role asks for instrumentation behind marketing qualified lead definitions and a test of whether qualification criteria still hold.
+  source: cs-02 cs-03
+  type: observed
+  state: read
+- id: cv-11
+  statement: Clay now sells a global agent, Workflows (beta) and a previewed inbound sales development agent (2026-10-08); no pricing published for them.
+  source: cs-15 cs-04
+  type: claimed
+  state: excerpt
+- id: cv-12
+  statement: "Published numbers conflict across Clay's own pages and outlets: Launch 167 vs 185, Growth 446 vs 495; customers 17,000 vs 500,000; staff 710 vs about 1,040."
+  source: cs-04 cs-05 cs-06
+  type: observed
+  state: read

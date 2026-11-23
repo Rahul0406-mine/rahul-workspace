@@ -1,0 +1,36 @@
+company: REMATIQ
+legal_name: "REMATIQ GmbH (Ashby board name rematiq-gmbh)"
+domain: rematiq.com
+checked: '2026-11-19'
+review_status: "first pass, no independent review"
+identity_check:
+  result: "One company matched. The posting text, the rematiq.com site and the investor posts all describe the same Berlin company. No second company with this name was found in search."
+  evidence: "observed: rematiq.com read 2026-11-19 (AI product compliance platform for life science companies); the posting text says founded 2023, Berlin-Mitte office; the Project A post names the founders."
+  what_it_is: "An AI platform for product compliance in medical device and pharma companies. It turns regulations into structured requirements, drafts compliance documents and keeps a traceable link from regulation to requirement to evidence."
+vertical: "Regulatory and quality compliance software for medical device and life science product development (MedTech compliance with artificial intelligence)"
+facts:
+- id: rm-01
+  fact: "Founded 2023 in Berlin by David Boutellier (earlier led cross-functional teams at Kaia Health, handled device approvals in Europe and the United States) and Florian Scherer (built artificial intelligence products for more than eight years, leads technology)."
+  label: "claimed, Project A investor post and press coverage, read 2026-11-19"
+- id: rm-02
+  fact: "Seed round of 5.4 million euros announced 2025-04-10, led by Project A Ventures with Amino Collective, HelloWorld and angels including Boris Lokschin, David Schneider and Timo Flessner. Stated use: artificial intelligence work, engineering hires, expansion in Europe and the United States. No later round was found."
+  label: "claimed, several press items agree (healthcapital.de, startbase, techfundingnews, Project A)"
+- id: rm-03
+  fact: "Product: knowledge graph linking regulations, requirements and records; agent workflows that generate documents, check compliance and build traces; outputs cite source documents; sits on top of existing tools (Veeva, Polarion, SharePoint named); an embedded domain team handles integration, validation and rollout."
+  label: "claimed, rematiq.com home page read 2026-11-19"
+- id: rm-04
+  fact: "Customers named by the posting: Philips, Siemens Healthineers, B. Braun, Novartis. Site shows a Philips case study with a quote from the Head of Regulatory at Philips IGT; Johnson and Johnson, B. Braun, Novartis logos appear but the page does not label them as customers. B. Braun's head of regulatory intelligence is quoted praising the approach in the investor post."
+  label: "claimed (posting, site); Philips and B. Braun quotes are company or investor published"
+- id: rm-05
+  fact: "Vendor efficiency claims: 70 percent on requirements work, 93 percent in regulatory intelligence, 74 percent in impact assessments; investor post says up to 90 percent less documentation effort. Validated under GxP (good practice quality rules for life sciences); ISO and GDPR badges shown."
+  label: "claimed, not independently verified"
+- id: rm-06
+  fact: "Team size is not stated on the site. The job board lists thirteen open roles on 2026-11-19 (deployment strategists in four variants, forward deployed engineer, senior artificial intelligence engineer, enterprise account executive, head of product, senior product manager, engineering manager, senior product engineer, technical program manager, and this role), all Berlin onsite."
+  label: "observed, Ashby board 2026-11-19"
+- id: rm-07
+  fact: "The posting states a target of 20 million dollars annual recurring revenue and calls the company one of Europe's fastest growing artificial intelligence companies. No current revenue figure was found."
+  label: "claimed, posting only"
+- id: rm-08
+  fact: "Company page says the team has artificial intelligence engineers, regulatory experts and product designers; founders are not named on the About page, offices and investors not stated there."
+  label: "observed, rematiq.com about page 2026-11-19"
+not_reached: "Careers page, press page, Why REMATIQ page, Philips case study (the guessed address returned 404), LinkedIn, X, G2, Glassdoor, employee reviews."

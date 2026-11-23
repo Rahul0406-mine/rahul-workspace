@@ -1,0 +1,26 @@
+company: Crunchr
+checked: "2026-11-19"
+role:
+  title: "GTM Engineer (the posting text says Go-to-Market Engineer)"
+  title_class: "core title"
+  apply_url: "https://crunchr.jobs.personio.com/job/2889663"
+  posting_record: "Work/job-hunt/job-postings/current-postings.jsonl, first seen 2026-11-18 from The Shortlist"
+status_now:
+  open: "likely yes"
+  evidence: "observed: page fetched 2026-11-19 shows the title and an Apply for this job button; no closing date and no published date on the page. Not independently confirmed by a second source."
+  apply_page_form: "not opened; form fields not read"
+workplace:
+  location: "Amsterdam (observed)"
+  type: "Full-time, permanent employee (observed)"
+  remote: "The page does not mention remote or hybrid. Remote is therefore not established, and location does not reject the role."
+  company_footprint: "Amsterdam headquarters, London, Boston (posting text)"
+pay: "not listed (observed)"
+india_eligibility: "unknown; no source states visa, relocation or remote policy"
+requirements:
+  years: "2 or more years in revenue, GTM or sales operations, ideally B2B software as a service"
+  must: ["Hands-on HubSpot", "broader GTM stack: enrichment, outbound, conversational intelligence, automation", "track record of AI solutions connecting GTM tools with examples", "comfort with AI coding assistants, formal coding not required", "fluent English"]
+  nice: ["Apollo", "Jiminny or Gong", "Google Analytics", "APIs, webhooks, SQL or Python", "supporting a BDR team", "SPICED"]
+tools_named: ["HubSpot", "Claude", "Claude Code", "VS Code", "Apollo", "Jiminny", "Gong", "Google Analytics"]
+proof_of_work_asked: "yes: examples of AI solutions connecting GTM tools"
+responsibilities: ["AI tools for account research and call preparation", "automated outbound for BDRs: intent, enrichment, triggers, personalization, sequencing, routing", "HubSpot data hygiene and integrations", "marketing support: lead scoring, attribution, campaigns", "dashboards, documentation, team training", "evaluate vendors"]
+fit_note: "Strong tool match for a Claude-first builder. Two years of revenue operations experience asked and Rahul has none in the field: a gap, not a rejection. Application deferred per standing decision; no outreach drafted."

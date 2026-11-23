@@ -1,0 +1,34 @@
+checked: '2026-11-14'
+ranking_rule: size and impact only, no difficulty cap (decision 237). All entries are conditional hypotheses; no independent review.
+problems:
+- rank: 1
+  id: nr-p01
+  problem: Revenue and growth pressure from Datadog while the company repositions around AI agents
+  size: 5
+  impact: 5
+  label: inferred
+  settle_with: New Relic revenue and win rates (private)
+  build_justified: not for a first hire role; context only
+- rank: 2
+  id: nr-p02
+  problem: Joining many sales and marketing tools into one reliable automated flow, with clean CRM data
+  size: 4
+  impact: 4
+  label: inferred from posting duties
+  build: a lead enrichment, deduplication and next best action workflow across a CRM, Clay and an automation platform, at full difficulty with an agent making the routing decision and a human approval step; demonstrated on public data
+  rahul_fit: Rahul has basic assisted coding; needs SQL, CRM data models, webhooks; learning gaps are real
+- rank: 3
+  id: nr-p03
+  problem: Competitive switching content depends on pricing claims that Datadog can counter
+  size: 3
+  impact: 3
+  label: inferred
+  build: a public pricing calculator comparing observability bills from published rate cards (clearly labelled as an outside estimate)
+- rank: 4
+  id: nr-p04
+  problem: Proof of adoption for new agent products
+  size: 3
+  impact: 4
+  label: inferred
+  build: an adoption tracker joining product usage events to expansion signals; needs company data Rahul does not have
+no_build_justified_yet: the role is closed, so build work for this company should wait until a requisition reopens or the team posts again.

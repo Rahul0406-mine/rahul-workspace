@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+sources: 'blog index first page (ps-06), homepage (ps-04), Blocks.ai launch post (ps-07), Product Hunt excerpt (ps-08). LinkedIn and X were not reached.'
+observed:
+- 'Blog posts about once a week from 2026-09-01 to 2026-10-25; four of nine on AI, two on Blocks.ai, one each on real time data, sports media engagement and product updates'
+- 'Total archive of 1,248 posts on 139 pages; older dates not seen'
+- 'Formats seen in titles: guides, product launches, an engineer story (Building real-time features fast with the PubNub MCP: Eric Lake), a product manager lessons post, a playful Blocks post (the Dating Block)'
+- 'Developer tooling is itself content: MCP server, PubNub Skills, llms.txt, prompt templates'
+- 'Hiring a Developer Content Marketing Manager (2026-11-04) and a Developer Advocate for Blocks.ai, so developer content is being staffed up'
+- 'Launch reception for Blocks.ai: 39 upvotes on Product Hunt, mostly syndicated press release coverage'
+not_reached: 'social accounts, video, newsletters, engagement numbers, search rankings, documentation traffic'
+inferred_gaps:
+- 'No customer story for Blocks.ai yet; a playful example (the Dating Block) is the only demonstration seen'
+- 'Posts do not show measured outcomes tied to pipeline; unknown whether this is tracked'
+use_for_rahul: 'Proof of work angle: build and publish an agent on Blocks Network using the open source SDKs, or an automation that turns each blog post into prospect lists; both would be visible, relevant to the role, and show the posting requirements in action. Drafts only.'

@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+claims:
+- {id: rw-c01, claim: The company at rapidworks.com is the employer in the posting, a Boston software company for heavy equipment service firms, evidence: observed, source: 's-01, s-06 (product names match)'}
+- {id: rw-c02, claim: The GTM Engineer role is open on LinkedIn on 2026-11-14, evidence: observed (page loads with Apply; 52 applicants), source: s-06}
+- {id: rw-c03, claim: No company careers page or applicant tracking board was found, evidence: 'not found in the sources searched (two route checks: company jobs path redirect and a board search; investor board list did not render)', source: 's-02, s-03, s-09, s-22'}
+- {id: rw-c04, claim: An earlier and different GTM Engineer posting dated 2026-05-24 is closed, evidence: observed on investor board, source: s-08}
+- {id: rw-c05, claim: Headcount is 75 or 103 or 11 to 50, evidence: conflict, source: 'posting record, s-07, s-09'}
+- {id: rw-c06, claim: Growth equity round on 2023-08-02 led by Wavecrest Growth Partners with MassMutual Ventures, amount undisclosed, evidence: observed company news, source: s-10}
+- {id: rw-c07, claim: Both investors increased their investment around the 2025-10-01 CRO Software acquisition, evidence: observed company news, source: s-11}
+- {id: rw-c08, claim: A Series A of 3.75 million dollars, evidence: unverified; 3.75 million appears as a database total, source: 's-16, s-18'}
+- {id: rw-c09, claim: 700 plus customers and 11 million plus jobs a year, evidence: claimed by company, source: s-01}
+- {id: rw-c10, claim: Customers named include Brundage Bone (2023 release and 2024 partnership for online service requests), evidence: claimed, source: 's-10, s-20'}
+- {id: rw-c11, claim: Review sites show zero user reviews for RapidWorks, evidence: claimed by search extract, pages not opened, source: s-19}
+- {id: rw-c12, claim: Pricing is custom quote, user based, no public prices, evidence: observed, source: s-04}
+- {id: rw-c13, claim: The company grows by acquisition (FleetCommand January 2025, CRO Software October 2025, Visual Dispatch) and launched Rapid Payments January 2026, evidence: claimed company news titles, CRO page read, source: 's-11, s-21'}
+- {id: rw-c14, claim: The company blog shows few posts (one visible, dated 2025-07-09, a free maintenance spreadsheet), evidence: observed partial, source: s-13}
+- {id: rw-c15, claim: Competitors named by listicles include PumpLogix, PumpTrace, Command Alkon, CreteSuite, DispatchThis, Aimsio, Fleet Cost and Care, iCraneTrax, evidence: claimed by vendor or affiliate lists, source: s-20}
+- {id: rw-c16, claim: The role asks for product usage and account signals that surface cross sell, including Rapid Payments adoption, evidence: observed posting text, source: s-06}
+- {id: rw-c17, claim: One person is asked to cover outbound, scoring, routing, attribution, data warehouse, CRM integrations and AI agents, evidence: observed posting, inference on load, source: s-06}

@@ -1,0 +1,31 @@
+checked: '2026-11-14'
+note: gaps are for Strella's product and go-to-market, ranked later in problems-and-builds by size and impact only (decision 237). Each is a hypothesis from public evidence.
+gaps:
+- id: st-g01
+  gap: Panel claim shown as 8 million in one place and 100 million plus in another
+  evidence: observed on one homepage
+  source: s-02
+- id: st-g02
+  gap: No public pricing; every buyer must book a demo, while self serve rivals show per interview prices
+  evidence: observed
+  source: s-02, s-10
+- id: st-g03
+  gap: No documented public application interface (comparison page claim); Listen Labs and Conveo have one
+  evidence: claimed by a competitor page
+  source: s-06
+- id: st-g04
+  gap: Reviewers ask for reporting, integrations and customization
+  evidence: claimed, four reviews
+  source: s-09
+- id: st-g05
+  gap: Homepage statistics (90 percent, 70 percent, 100 percent satisfaction) have no method
+  evidence: observed
+  source: s-02
+- id: st-g06
+  gap: Blog is a large volume of search oriented educational posts since September 2026; whether it yields signups or booked demos is not measurable from outside
+  evidence: inferred
+  source: s-03
+- id: st-g07
+  gap: Many new sellers are being hired at once while the posting says the go-to-market stack is HubSpot, Clay and Lemlist; whether signals, routing and data hygiene exist for them is not visible
+  evidence: inferred
+  source: s-01

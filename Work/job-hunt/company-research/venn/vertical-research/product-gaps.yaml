@@ -1,0 +1,18 @@
+gaps:
+  - id: vn-g01
+    gap: "No public pricing, so buyers cannot size a deal before a demo"
+    evidence: "observed: no pricing page on the resources index (vn-s04)"
+    note: "May be deliberate for enterprise sales"
+  - id: vn-g02
+    gap: "Proof points are headline only with no method or independent verification"
+    evidence: "observed (vn-s03)"
+  - id: vn-g03
+    gap: "Leasing agents are called a commodity by Venn itself while Venn just paid 50 million dollars for one"
+    evidence: "observed post title and claimed price (vn-s04, vn-s05)"
+    note: "Tension in positioning that sales must explain"
+  - id: vn-g04
+    gap: "Customer success hiring in Berlin and a forward deployed team suggest implementation is people heavy"
+    evidence: "inferred (vn-s02)"
+  - id: vn-g05
+    gap: "No public community, developer or social channel beyond LinkedIn"
+    evidence: "observed (vn-s04)"

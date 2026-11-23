@@ -19,7 +19,7 @@ from pathlib import Path
 
 # --- Constants --------------------------------------------------------------
 # All paths and config at the top. Paths are relative to the workspace root.
-# Never point at archive/, repos/ content or E:/Obsidian. Keys come from .env, never logged.
+# Never point at .machine/archive/, repos/ content or E:/Obsidian. Keys come from .env, never logged.
 
 ROOT = Path(__file__).resolve().parents[<n>]  # <n> = folders up to the workspace root
 REQUIRED_PATHS = [

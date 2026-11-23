@@ -1,0 +1,74 @@
+gaps:
+- id: g1
+  gap: Notes are limited to a SOAP layout for some specialties and templates can change
+    after an update
+  actor: clinician
+  step: note generation
+  claims: fr-19, fr-21
+  speaker: independent customers
+  strength: 'weak: single reviews, 2024 and 2025'
+  competing_explanation: Template builder and specialty notes were added in 2025 (Series
+    A post), so the SOAP complaint may be resolved
+  verified_now: not checked against the current template builder
+  next_test: open the template builder in a free trial and try a non-SOAP format
+- id: g2
+  gap: Notes reach the health record only for supported browser-based systems on Premier;
+    others use copy and paste
+  actor: clinician
+  step: after the visit
+  claims: fr-21, fr-22
+  speaker: rivals and customers
+  strength: medium
+  competing_explanation: Many independent practices use browser systems, where push
+    works
+  verified_now: Owning push page read during November 13 review; ten named systems
+    and an unlisted route. Actual buyer coverage remains unknown.
+  next_test: Compare the offered browser push with permitted examples from the target
+    buyer segment; do not infer current absence from old reviews.
+- id: g3
+  gap: Assessment and plan sections miss reasoning the clinician says aloud (cause
+    of a problem, medication details)
+  actor: clinician
+  step: note quality
+  claims: fr-19, fr-20
+  speaker: independent customers
+  strength: 'weak to medium: three reviews over two years'
+  competing_explanation: Complex visits are hard for every scribe (academic study
+    of Reddit)
+  verified_now: unknown
+  next_test: blind comparison on one recorded mock visit across Freed, Heidi and Doximity
+- id: g4
+  gap: 'Reliability after releases: dropped recordings, pausing, battery drain, notes
+    not captured'
+  actor: clinician
+  step: recording
+  claims: fr-19
+  speaker: independent customers
+  strength: 'weak: a handful of store reviews'
+  competing_explanation: Store reviews over-represent angry users; the app is rated
+    4.8 on the App Store
+  verified_now: unknown
+  next_test: count one-star reviews by month against release dates
+- id: g5
+  gap: Billing through app stores is higher priced and cannot be managed by Freed
+    support
+  actor: clinician and support
+  step: subscribe and cancel
+  claims: fr-08
+  speaker: Freed itself
+  strength: 'strong: company admits it'
+  competing_explanation: Store billing may be a deliberate convenience channel
+  verified_now: Company billing policy recorded from help-centre excerpts on November
+    13; no billing transition was executed.
+  next_test: share of subscriptions through stores is unknown; needs company data
+- id: g6
+  gap: No published retention or churn figures, no accuracy benchmark yet public (analyst
+    says Freed plans industry benchmarks)
+  actor: buyer
+  step: evaluation
+  claims: fr-14, s14
+  speaker: analyst
+  strength: weak
+  competing_explanation: Private metrics are normal
+  verified_now: not found in sources searched (two searches)
+  next_test: ask the company only if Rahul applies

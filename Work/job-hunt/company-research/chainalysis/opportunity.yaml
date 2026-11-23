@@ -1,0 +1,19 @@
+company: Chainalysis
+role_title: Growth Go-to-Market Engineer
+link: https://jobs.ashbyhq.com/chainalysis-careers/5f4fdc58-82be-4e28-95ec-b3b04211cf01
+found_date: 2026-11-04
+source: The Shortlist; read on the company's own Ashby board 2026-11-13
+location_and_remote: "Remote - USA (posting); company careers page says employees choose an @office or @remote squad"
+title_check: "borderline: Growth Go-to-Market Engineer is a GTM Engineer variant sitting in the Sales department; role judged by duties (Clay tables, AI research, outbound plays, Salesforce), which match the target"
+pay: "$90K to $155K plus bonus (posting)"
+fit_notes:
+  - "Duties match Rahul's target stack: Clay, AI classification, account research, outbound plays"
+  - "Asks for marketing judgement, a track record working with sales and outbound programme experience; Rahul has no employment record (gap)"
+  - "Posting says AI fluency is tied to performance and the employee owns output quality"
+red_flags:
+  - "Remote only in the United States; India not listed (restriction to record, not a rejection)"
+  - "Company disclosed a security incident on 2026-10-30 affecting customer credentials; hiring posture and priorities may be changing"
+  - "Company sells to government and compliance buyers; domain (crypto compliance) is new to Rahul"
+verdict: needs clarification
+verdict_reason: "Eligibility from India unknown; role duties fit the target stack, but experience asks and a live security incident make the context uncertain; research case only. Applications deferred (decision 221)."
+tracker_row: chainalysis

@@ -1,0 +1,37 @@
+checked: '2026-11-19'
+note: "Search excerpts and vendor comparison blogs only (interested sources, including Automox's own comparison and Action1's); no rival page read in full. Grouped by what each replaces. Pricing not verified."
+competitors:
+- name: Microsoft Intune
+  front: endpoint management inside the Microsoft ecosystem
+  position: "default for Windows heavy organizations already licensed; weaker on third party patching and non-Windows"
+- name: Tanium
+  front: large enterprise endpoint visibility and patching
+  position: "named for large enterprises needing real-time visibility; heavier deployment"
+- name: NinjaOne
+  front: full remote monitoring and management suite for managed service providers and IT teams
+  position: "patching is one component; narrower third party coverage per comparison sources"
+- name: Action1
+  front: patch management, cloud based
+  position: "closest dedicated peer; its own blog and some G2 reviews say its automation is stronger (interested source)"
+- name: ManageEngine Patch Manager Plus and Endpoint Central
+  front: patching and unified endpoint management
+  position: "850 plus third party apps claimed; reviewers say slower return on investment, more expensive, stronger on compliance"
+- name: Ivanti
+  front: patch and endpoint management suite
+  position: "named in Action1 alternative lists; not studied"
+- name: Qualys, Rapid7 and Tenable
+  front: vulnerability management with patch response
+  position: "adjacent; Tenable is also an Automox customer logo on the home page (observed)"
+- name: JumpCloud
+  front: directory and device management
+  position: "adjacent for cross platform small and mid size IT; not read"
+- name: Kandji, Jamf and Mosyle
+  front: Apple device management
+  position: "compete on macOS fleets; not read"
+- name: Syxsense, PDQ and SolarWinds Patch Manager
+  front: patching tools for smaller IT teams
+  position: "appear in review aggregator lists; not read"
+- name: Red Hat Satellite and Canonical Landscape
+  front: Linux fleet management
+  position: "Linux specific rivals; inferred relevance"
+unreached: "No rival pricing page, no analyst quadrant report, no independent win-loss data."

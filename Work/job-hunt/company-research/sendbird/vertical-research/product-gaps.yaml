@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+note: Hypotheses from public pages, not proven company failures.
+gaps:
+- {id: sb-g01, gap: No public pricing for the agent product while rivals publish per resolution prices, label: observed absence, test: read competitor pricing pages and ask sales for a quote}
+- {id: sb-g02, gap: Rebrand post names no path for existing chat customers, label: observed absence in a summary read, test: read the full post and migration documentation}
+- {id: sb-g03, gap: Outcome claims (10 times, 20 percent order value) carry no method, label: observed, test: read the case studies for baselines}
+- {id: sb-g04, gap: Blog index shows no dates per post, hard for buyers and search to judge freshness, label: observed, test: open posts}
+- {id: sb-g05, gap: Cost complaints at scale on review sites, label: claimed excerpt, test: read G2 reviews in full}
+- {id: sb-g06, gap: Role scope suggests one manager carries three systems, compensation and artificial intelligence workflows, label: inferred, test: look for further revenue operations hires}

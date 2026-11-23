@@ -1,0 +1,27 @@
+checked: '2026-11-14'
+limit: "First pass. Two search rounds and a handful of company pages. No review site, forum, video or social page was read, so findings about customer opinion are unknown, not negative."
+findings:
+- id: rw-f01
+  finding: "The employer identity is clear and the 75 people and Series A 3.75 million dollar record is wrong or garbled. The company is a private equity style growth equity backed roll up of heavy equipment software (2023 round led by Wavecrest Growth Partners with MassMutual Ventures, amount undisclosed; follow on investment in 2025; three or more acquisitions). 3.75 million is a database total."
+  label: observed for round and acquisitions; third party for total
+  claims: [rw-c06, rw-c07, rw-c08, rw-c13]
+- id: rw-f02
+  finding: "The role is open on LinkedIn but has no confirmed company board or apply page. The company's own jobs path redirects to a marketing page. An older, different GTM Engineer text (AI tools and shared AI platform) was posted 2026-05-24 and closed. The hire may be a repost, a rewrite after the first search failed, or a second role."
+  label: observed
+  claims: [rw-c02, rw-c03, rw-c04]
+- id: rw-f03
+  finding: "The category is narrow vertical software for operators who started on paper and spreadsheets. Buyers are small and mid size owner operated fleets plus a few large national names. Distribution is demo and custom quote, partner and trade press led, not product led."
+  label: inferred from home page, pricing page, news titles
+  claims: [rw-c09, rw-c12, rw-c14]
+- id: rw-f04
+  finding: "Category beliefs likely taken for granted. (1) Specialist knowledge of pump tickets, hydrovac loads and crane lifts wins over generic field service tools. (2) Buying more verticals by acquisition extends reach. What would break them: acquired products stay separate systems with separate customers, so cross sell depends on joining product usage and account data, which is exactly what the posting asks the hire to build."
+  label: inferred
+  claims: [rw-c13, rw-c16]
+- id: rw-f05
+  finding: "Where sources agree and disagree. Agree on location Boston and on the product lines. Disagree on headcount, founding year and funding total. Listicles name rivals but cite zero reviews for RapidWorks on review sites, so public customer voice is thin."
+  label: observed conflict and claimed
+  claims: [rw-c05, rw-c11, rw-c15]
+- id: rw-f06
+  finding: "Nobody visibly builds for the go to market side of the vertical. The posting asks for account lists across several equipment service verticals, which have no standard firmographic data fields in common enrichment tools. Whether Clay, Apollo or ZoomInfo cover operators like a hydrovac or septic firm well is unknown and testable."
+  label: inferred, unknown coverage
+  claims: [rw-c17]

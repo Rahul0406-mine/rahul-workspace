@@ -1,5 +1,5 @@
 # qualified-lead.template.yaml: one qualified lead, written by the qualify-lead pipeline.
-# Copy to Work/applications/opportunities/<company>.yaml and fill every field. Empty is not allowed; write none plus a reason.
+# Copy to Work/job-hunt/company-research/<company>/opportunity.yaml and fill every field. Empty is not allowed; write none plus a reason.
 # Later pipelines (company-research, company-playbook, application) read this file.
 
 company:              # company name
@@ -13,9 +13,12 @@ fit_notes:            # list of short plain notes on why the role fits Rahul's t
   -
 red_flags:            # list of concerns found in the posting or the company; none plus a reason if there are none
   -
-pay:                  # the pay as stated, or "not stated"; recorded only, never used to filter or rank
+pay:                  # the pay as stated, or "not stated"; under 60k tagged, not rejected; currency and pay structure explicit
 contacts:             # list of people, each with a source link and an evidence tier from .claude/docs/human-truth.md
   - {name: , role: , link: , evidence_tier: }
-verdict:              # go | no-go
+india_remote_eligibility: # confirmed | restricted | unknown, with source
+candidate_readiness:  # confirmed evidence, gaps and unknowns
+application_requirements: # channel, required materials, restrictions and inspection status
+verdict:              # go | needs clarification | no-go
 verdict_reason:       # one or two plain sentences
-tracker_row:          # the id used for this company in Work/applications/tracker.yaml
+tracker_row:          # the id used for this company in Work/job-hunt/tracker.yaml

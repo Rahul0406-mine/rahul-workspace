@@ -1,0 +1,50 @@
+checked: "2026-11-19"
+claims:
+  - id: tp-c01
+    claim: "Tickpop is an AI marketing platform with six agents for solopreneurs and founders"
+    evidence: "observed"
+    source: tp-s01
+  - id: tp-c02
+    claim: "Pricing is Starter 49 and Agency 149 dollars a month, Enterprise custom"
+    evidence: "observed"
+    source: tp-s01
+  - id: tp-c03
+    claim: "The team is five named people, the CEO is Sajjad Naeem"
+    evidence: "observed"
+    source: tp-s02
+  - id: tp-c04
+    claim: "60+ creators joined and 50+ early adopters"
+    evidence: "claimed, the two pages give different numbers and no list"
+    source: "tp-s01, tp-s02"
+  - id: tp-c05
+    claim: "Moai Technology gained 247 percent organic impressions and 3,000 percent engagement"
+    evidence: "claimed, one testimonial, no period or baseline"
+    source: tp-s01
+  - id: tp-c06
+    claim: "First pilot customer signed"
+    evidence: "claimed, posting"
+    source: tp-s06
+  - id: tp-c07
+    claim: "The role is open until 30th November, applied for by email to the CEO"
+    evidence: "observed on LinkedIn page, year not stated"
+    source: tp-s05
+  - id: tp-c08
+    claim: "Role is hybrid in Colombo, pay to be discussed"
+    evidence: "observed"
+    source: "tp-s05, tp-s06"
+  - id: tp-c09
+    claim: "Only Facebook, Instagram, LinkedIn and Meta analytics integrations are live; X is advertised on the home page but not listed live"
+    evidence: "observed, inconsistency between two pages"
+    source: "tp-s01, tp-s04"
+  - id: tp-c10
+    claim: "Content marketing is a 18 post blog about Sri Lankan marketing, last post 27 August 2026"
+    evidence: "observed"
+    source: tp-s03
+  - id: tp-c11
+    claim: "6x faster campaigns, 98 percent brand consistency, 4.2x engagement"
+    evidence: "claimed, no method"
+    source: tp-s01
+  - id: tp-c12
+    claim: "Funding raised"
+    evidence: "unknown, nothing found"
+    source: "none"

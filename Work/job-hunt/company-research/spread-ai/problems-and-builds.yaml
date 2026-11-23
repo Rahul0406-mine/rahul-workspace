@@ -1,0 +1,53 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower
+  a rank or a build (decision 237). All are conditional risks, not proven failures. Builds are hypothetical,
+  on public or synthetic data, and prove nothing about SPREAD's internal systems. Applications are deferred;
+  these are study ideas only.
+problems:
+- rank: 1
+  problem: Getting the first meeting with an engineering director at a large manufacturer.
+  size: 5
+  impact: 5
+  label: observed (posting) and inferred
+  build: 'A hypothetical account and signal system on public data for automotive and defense manufacturers,
+    using Clay or open tools: account map, people list limited to twenty per play, a nightly news, hiring and
+    leadership signal score with stated reasons, and two written plays with a hypothesis and a conversion number
+    to track. Label it hypothetical on public data.'
+  proposal_status: conditional proposal
+- rank: 2
+  problem: A new go-to-market team with unwritten play, handoff and Salesforce data rules.
+  size: 4
+  impact: 5
+  label: observed and inferred
+  build: A one-page play library and funnel definition (stages, owners, retire rules) with a synthetic Salesforce-style
+    dataset and a funnel view.
+  proposal_status: conditional proposal
+- rank: 3
+  problem: Skeptical technical buyers want checkable proof, but customer examples are anonymous.
+  size: 4
+  impact: 4
+  label: observed (content) and inferred
+  build: A public-source proof pack for one use case (for example requirement tracing for a regulation), citing
+    only public standards and labelled as not from SPREAD data.
+  proposal_status: conditional proposal
+- rank: 4
+  problem: New category wording in two languages.
+  size: 4
+  impact: 4
+  label: inferred
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A short first-touch set in English and German for one persona, with a test plan. German quality
+      needs a native check; Rahul's German level is unknown in this pass.
+- rank: 5
+  problem: Sales agent adoption.
+  size: 3
+  impact: 3
+  label: observed (posting)
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: A meeting-preparation agent demonstrated on public company data, with a usage log design.
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

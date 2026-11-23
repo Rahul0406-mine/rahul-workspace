@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+- name: ashby-board.json
+  what: Full Ashby public job board response for runtrellis, with compensation, fetched 2026-11-14 from https://api.ashbyhq.com/posting-api/job-board/runtrellis?includeCompensation=true
+  note: Contains 17 listed jobs. Only the GTM Engineer row is used in detail.
+not_saved: Other pages were read through the fetch tool, which returns a summary, not the raw page. Their text is not stored here.

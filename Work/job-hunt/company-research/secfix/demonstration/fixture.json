@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "enterprise-request",
+    "domain": "https://www.alpha.example/",
+    "observed_at": "2026-11-10",
+    "source_url": "https://evidence.example/alpha",
+    "evidence": "Synthetic: enterprise buyer asked for security certification before contract review.",
+    "enterprise_security_request": true
+  },
+  {
+    "event_id": "funding-only",
+    "domain": "beta.example",
+    "observed_at": "2026-11-09",
+    "source_url": "https://evidence.example/beta",
+    "evidence": "Synthetic funding announcement; no stated security requirement.",
+    "enterprise_security_request": false
+  },
+  {
+    "event_id": "missing-source",
+    "domain": "gamma.example",
+    "observed_at": "2026-11-09",
+    "evidence": "Synthetic unsourced note.",
+    "enterprise_security_request": true
+  },
+  {
+    "event_id": "stale-evidence",
+    "domain": "delta.example",
+    "observed_at": "2026-07-01",
+    "source_url": "https://evidence.example/delta",
+    "evidence": "Synthetic old request.",
+    "enterprise_security_request": true
+  },
+  {
+    "event_id": "suppressed-account",
+    "domain": "epsilon.example",
+    "observed_at": "2026-11-10",
+    "source_url": "https://evidence.example/epsilon",
+    "evidence": "Synthetic request, suppressed from sales handling.",
+    "enterprise_security_request": true,
+    "suppressed": true
+  },
+  {
+    "event_id": "distinct-subsidiary",
+    "domain": "subsidiary.alpha.example",
+    "observed_at": "2026-11-10",
+    "source_url": "https://evidence.example/subsidiary",
+    "evidence": "Synthetic independent subsidiary; no explicit request.",
+    "enterprise_security_request": false
+  }
+]

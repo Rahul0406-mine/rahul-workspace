@@ -1,0 +1,48 @@
+checked: '2026-11-14'
+note: All rival entries are search excerpts or vendor comparison blogs (interested sources) unless stated; no rival page was read in full. Pricing figures conflict and are not verified.
+competitors:
+- name: Fin (the company formerly Intercom)
+  offer: AI agent plus helpdesk; about 0.99 dollars per resolution plus seats from about 29 a month (excerpt)
+  position: category leader by distribution; press release names it a rival
+- name: Sierra
+  offer: Enterprise agents, private pricing, estimates in the hundreds of thousands a year
+  position: heavily funded, enterprise only
+- name: Decagon
+  offer: Enterprise agents, reported about 50,000 dollar platform fee plus per resolution fees
+  position: heavily funded
+- name: Ada
+  offer: Conversation priced agent, quote only; one blog says 3.50 per resolution
+  position: older, enterprise
+- name: Zendesk (AI agents)
+  offer: Incumbent helpdesk with agents; also a Chatbase integration partner
+  position: incumbent and partner at once
+- name: Salesforce Agentforce
+  offer: Agent platform inside Salesforce; Chatbase publishes "6 Best Agentforce Alternatives"
+  position: incumbent bundle
+- name: Botpress
+  offer: Agent builder, developer oriented, no reliable per resolution price found
+  position: closest builder rival
+- name: Freshdesk with Freddy
+  offer: Helpdesk bundled agent; Chatbase publishes Freshdesk alternatives post
+  position: small business bundle
+- name: Crisp
+  offer: Chat and support suite, low price (not verified)
+  position: small business
+- name: Tidio
+  offer: Chat widget with Lyro agent (not verified)
+  position: small business, ecommerce
+- name: eesel
+  offer: Agent on top of existing helpdesks; writes Chatbase comparison posts
+  position: direct rival and content competitor
+- name: SiteGPT, CustomGPT, Denser, Chatfuel, Intercom-style widget builders
+  offer: Train on your content chatbots at low monthly prices
+  position: direct self-serve rivals of the original Chatbase product
+- name: Lindy, YourGPT, Big Sur, Dupple style vendors
+  offer: Publish Chatbase review pages to capture search demand
+  position: content competitors
+- name: Building in house on large model providers
+  offer: Engineering time plus model application programming interfaces
+  position: substitute
+- name: OpenAI and other model makers
+  offer: Direct agent and chat products; the founder names ChatGPT as competition in the May 2026 interview title
+  position: substitute and supplier

@@ -1,0 +1,14 @@
+checked: '2026-11-19'
+sources:
+- {id: s-01, url: 'https://grnh.se/cv5hf4zg5us (saved record) and https://job-boards.greenhouse.io/endorlabs/jobs/4749829005', read: 'saved description read in full; job page read through a fetch summary (open, form fields, no pay, no posted date)', type: primary, employer}
+- {id: s-02, url: 'https://job-boards.greenhouse.io/endorlabs', read: 'full board list via fetch summary, 42 jobs', type: primary, employer}
+- {id: s-03, url: 'https://www.endorlabs.com', read: 'home page via fetch summary', type: company}
+- {id: s-04, url: 'https://www.endorlabs.com/pricing', read: 'full page via fetch summary', type: company}
+- {id: s-05, url: 'https://www.endorlabs.com/blog', read: 'listing page via fetch summary, posts and resources with dates', type: company}
+- {id: s-06, url: 'https://www.endorlabs.com/about-us', read: 'full page via fetch summary', type: company}
+- {id: s-07, url: 'https://www.endorlabs.com/learn/why-we-raised-a-93m-series-b-in-this-market', read: 'full page via fetch summary (published 2025-04-23, updated 2026-06-10)', type: company}
+- {id: s-08, url: 'search summaries on funding (TechCrunch, SecurityWeek, Sacra, CB Insights)', read: 'search excerpts only, not opened', type: third party}
+- {id: s-09, url: 'search summaries on Forrester Wave and Gartner recognition (endorlabs.com pages, forrester.com blog)', read: 'excerpts only; Forrester report paywalled; one direct blog url returned 404', type: company and third party}
+- {id: s-10, url: 'search summaries of comparison blogs (appsecsanta, ssojet, dupple, corgea, tuxcare, ethicalhacking.ai, endorlabs.com/learn/snyk-alternatives)', read: 'excerpts only; many are vendor or affiliate content', type: 'third party, weak'}
+- {id: s-11, url: 'search summaries of reviews (G2, Gartner Peer Insights, rfp.wiki, PeerSpot)', read: 'excerpts only; no review page opened in full', type: reviews}
+not_reached: 'endorlabs.com/company (404), LinkedIn, X, YouTube, podcasts, customer interviews, Reddit, PeerSpot full pages, the Forrester and Gartner reports, headcount, pay, posted date.'

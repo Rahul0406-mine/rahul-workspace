@@ -1,0 +1,33 @@
+company: Komodo Health
+checked: '2026-11-14'
+role:
+  title: Web & GTM Engineer
+  title_note: The brief and our posting record say "Senior Web & GTM Engineer"; the company's own Greenhouse board says "Web & GTM Engineer". Aggregator added Senior (inferred).
+  department: Marketing (Revenue Marketing, website and development group)
+  requisition: '21669'
+  apply_url: https://job-boards.greenhouse.io/komodohealth/jobs/8933245002
+  title_class: GTM Engineer family by responsibilities (agent workflows, revenue stack integration, tracking); about half the job is WordPress development. Not founding, not intern.
+status_now:
+  open: true
+  evidence: Greenhouse public API returned the job on 2026-11-14, first published 2026-11-06, updated 2026-11-12, no deadline; apply page showed an active form.
+  label: observed
+workplace:
+  greenhouse_office: Remote (United States)
+  posting_tag: '#LI-Remote'
+  company_model_text: Hybrid with hubs in San Francisco, New York City and Chicago; some roles anywhere in the country, some regional, some hub based.
+  verdict: Remote within the United States by the office field and tag; the generic hybrid paragraph is company wide boilerplate and does not name a hub for this role. Treat as remote United States, confirm with the recruiter.
+  label: observed (fields), inferred (verdict)
+  location_rule: Location never rejects a role. India eligibility is unknown; no source says it. The role location is the United States only.
+pay:
+  base_hub_cities: 166,000 to 210,000 US dollars (San Francisco Bay Area, New York City)
+  base_other_us: 145,000 to 180,000 US dollars
+  bonus_equity: possible, amounts not stated
+  inside_accepted_band: Upper end of the 60,000 to 150,000 accepted range; the other-US low end (145,000) sits inside it and the rest is above it. Above the band is not a rejection reason.
+  label: observed
+experience_asked: 4+ years in web development, marketing engineering or GTM engineering including a B2B WordPress site
+fit_notes:
+  gaps: Four years of field experience; deep WordPress and PHP (themes, blocks, ACF); Core Web Vitals and technical search work; no healthcare marketing background.
+  matches: Python or JavaScript, LLM APIs, agent patterns, MCP, structured outputs, evaluations, API and webhook work, use of AI coding assistants, human approval before publish.
+  work_authorization: Not stated. Unknown. Do not assume.
+process: Not stated.
+outreach: None drafted. Drafts only; Rahul sends.

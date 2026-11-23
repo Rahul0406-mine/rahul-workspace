@@ -1,0 +1,11 @@
+checked: '2026-11-14'
+status: first pass, no independent review
+tests:
+- {claim: the role is open, attack: board data could be stale or the listing a pooled talent post, result: holds, board lists it with its own id and recent date; apply form not read}
+- {claim: onsite New York, attack: board field could be a default, result: holds for the board field; text had no hybrid wording; remote policy not confirmed from the live page}
+- {claim: company identity is wordsmith.ai, attack: other Wordsmith companies exist, result: holds, home page content and Ashby board match the posting text}
+- {claim: funding about 100M, attack: totals differ (100M versus 114M), result: partly holds; Series B solid, extension from secondary sources only}
+- {claim: the GTM function is new and this is its first hire, attack: posting wording may overstate, result: holds as claimed; the board also lists a GTM Legal Engineer, so GTM engineering partly exists}
+- {claim: top problem is scaling GTM systems for a hiring surge, attack: headcount growth could be a press target not reality, result: holds conditionally; 14 GTM listings and 5 recruiter roles observed}
+- {claim: fit gap is the largest, attack: Rahul may have relevant builds, result: holds against the 5+ years requirement; builds can still be shown as proof}
+unknowns_left: application form contents, sponsorship, who the chief marketing officer is, employee experience, real revenue

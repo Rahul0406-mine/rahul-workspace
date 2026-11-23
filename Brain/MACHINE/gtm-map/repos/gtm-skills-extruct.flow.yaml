@@ -1,0 +1,341 @@
+# Flow of extruct-ai/gtm-skills, folder repos/gtm-skills (21 skills, disk count matches the README). Source: README, and the bodies or key sections of context-building, hypothesis-building, list-building, account-research, list-segmentation, email-prompt-building, email-generation, email-response-simulation, campaign-sending, inbox-reply, plus the description and gate lines of enrichment-design, list-enrichment, table-creation, people-search, email-search, email-verification, competitor-monitoring, post-engagers. Read 2026-10-30.
+# mark: read = body or key sections opened; inferred = README or description only, or API behaviour that lives in the unopened extruct-api reference.
+# The repo is a workflow of independent skills, each of which "works independently" (README). Arrows show the hand-offs the skills name in their own Related Skills blocks, not a fixed sequence.
+repo: gtm-skills-extruct
+title: "Extruct gtm-skills: 21 outbound skills that run on the Extruct API, from context file to inbox reply"
+why: "A research-heavy outbound path where hypotheses decide who is searched, accounts are scored and tiered before any copy, copy is rendered by a deterministic template (no per-row model call), and Tier 1 emails get a skeptical-buyer review."
+lanes:
+  - {id: intake, label: "1 Context and find companies", stage: "Retrieve"}
+  - {id: qualify, label: "2 Enrich, tier, find contacts", stage: "Analyse"}
+  - {id: draft, label: "3 Template and write", stage: "Create"}
+  - {id: approve, label: "4 Review before send", stage: "Gate"}
+  - {id: send, label: "5 Send", stage: "Act"}
+  - {id: store, label: "6 Replies and learning", stage: "Store and route"}
+stages:
+  - id: x1
+    lane: intake
+    name: "Context building: one global context file"
+    trigger: "Start of a company's outbound, or an update after a campaign"
+    in: "Company website, win cases, voice, do not contact list"
+    out: "claude-code-gtm/context/{company}_context.md with what we do, proof library, campaign history, active hypotheses"
+    mark: read
+    why: "Every proof point must trace to a real win case; updates append, never overwrite."
+  - id: x2
+    lane: intake
+    name: "Hypothesis building: 3 to 7 pains"
+    trigger: "Context file exists"
+    in: "Context file and what the person knows about the vertical"
+    out: "hypothesis_set.md; each has a name, description, best fit, and a search angle"
+    mark: read
+    why: "No API call. Each hypothesis is checked: specific to a workflow, confirmable from the reader's own experience, tied to a product capability, with a concrete search angle."
+  - id: x3
+    lane: intake
+    name: "Market research"
+    trigger: "A vertical's pains are unclear"
+    in: "Vertical and a deep research provider the person names"
+    out: "Pain point findings from 3 to 4 focused queries"
+    mark: read
+    why: "Only the first part of the body was opened."
+  - id: x4
+    lane: intake
+    name: "List building: lookalike, semantic, or deep search"
+    trigger: "A hypothesis search angle or a seed customer"
+    in: "Seed domains or search criteria"
+    out: "Companies uploaded to a table, do not contact domains removed"
+    tools: [Extruct Lookalike (free), Extruct Instant Search (free), Extruct Deep Search (1 credit per match)]
+    mark: read
+    why: "A decision tree picks the method: seed present means lookalike, broad exploration means semantic search, qualify means deep search; combining them is expected to overlap about 15 percent; the skill also says to re-run the search after enrichment."
+  - id: x5
+    lane: intake
+    name: "Table creation: rows by domain"
+    trigger: "A list of domains"
+    in: "Parsed domains"
+    out: "An Extruct table with rows and optional agent columns"
+    mark: inferred
+    why: "Delegates all calls to the extruct-api skill, which was not opened."
+  - id: x6
+    lane: intake
+    name: "Account research: one account, deep"
+    trigger: "A priority account (Tier 1)"
+    in: "One domain, context file, depth medium, high or xhigh"
+    out: "overview.md, buyer-map.md, signals.md, account-brief.md plus the raw cited report"
+    tools: [Extruct Deep Research (1 credit per agent, up to 50)]
+    mark: read
+    why: "One brief up to 20,000 characters with six layers (overview, entity tree, numbers, signals, decision-makers, entry angle plus an honest verdict). Signals link to buyers by a three-tier model and are clustered into at most 4 entry angles."
+  - id: x7
+    lane: intake
+    name: "People search"
+    trigger: "A tiered company table"
+    in: "Table and target roles"
+    out: "A people table with LinkedIn profiles (a company_people_finder column)"
+    mark: inferred
+    why: "Description and first steps only."
+  - id: x8
+    lane: intake
+    name: "Post engagers"
+    trigger: "A LinkedIn post whose engagers are the audience"
+    in: "A post URL"
+    out: "Engagers loaded into a table, emails from an enrichment provider after confirmation"
+    mark: inferred
+    why: "Only the dry-run and confirm-before-paying lines were read."
+  - id: y1
+    lane: qualify
+    name: "Enrichment design"
+    trigger: "Hypotheses and a table"
+    in: "Hypothesis set"
+    out: "One or two columns per hypothesis that confirm or deny fit; a confirmed column budget"
+    mark: read
+  - id: y2
+    lane: qualify
+    name: "List enrichment: scoped runs"
+    trigger: "Columns designed"
+    in: "column_configs"
+    out: "Research values per company"
+    mark: read
+    why: "Every run is scoped to the new columns only, to avoid paying to re-run old ones."
+  - id: y3
+    lane: qualify
+    name: "List segmentation: three tiers"
+    trigger: "Enriched table and hypothesis set"
+    in: "Enrichment values, hypotheses"
+    out: "Each company assigned one primary hypothesis and a tier"
+    mark: read
+    why: "Tier 1 is a strong fit with 3 or more populated fields and a clear hook; Tier 2 gets a template; Tier 3 (2 or more N/A fields) is held."
+  - id: y4
+    lane: qualify
+    name: "Email search"
+    trigger: "People found"
+    in: "People table and a provider the person chooses"
+    out: "Verified emails and optional phones"
+    mark: read
+    why: "Step 0 confirms the provider and credentials and learns its credit model first."
+  - id: y5
+    lane: qualify
+    name: "Email verification"
+    trigger: "Emails found"
+    in: "Emails and a verification provider"
+    out: "Validated emails"
+    mark: read
+    why: "Checks credits first; if credits are short it asks to go partial or stop."
+  - id: z1
+    lane: draft
+    name: "Email prompt building: fixed templates"
+    trigger: "A campaign with tiered companies"
+    in: "Context, hypotheses, upstream data"
+    out: "A sequence file with touches, variants routed by a key, and an Input Fields contract"
+    mark: read
+    why: "Copy is committed here, once. An undeclared placeholder is a bug. The skill ends with a list of anti-patterns not to write into any touch."
+  - id: z2
+    lane: draft
+    name: "Email generation: a deterministic renderer"
+    trigger: "Template and contact CSV"
+    in: "Contacts with every declared field"
+    out: "emails CSV with a body, an html body and a gaps column listing fallbacks that fired"
+    mark: read
+    why: "No model call per row. Order is route the variant, substitute, escape last. Checks: no leftover double braces, rows equal contacts times touches."
+  - id: z3
+    lane: draft
+    name: "Atomic message: one message"
+    trigger: "A signal, a persona and a channel"
+    in: "Signal, persona, channel"
+    out: "One primary draft plus one or two angle variants"
+    mark: inferred
+    why: "Craft rules from the README and one reading by a helper, not opened by me."
+  - id: g1
+    lane: approve
+    name: "Email response simulation: the skeptical buyer"
+    trigger: "A Tier 1 draft"
+    in: "One prospect's profile and the draft"
+    out: "A roast and risk flags; scraping tells are high severity"
+    mark: read
+    why: "Tells it looks for: a title left in a name, a full name instead of a first name, a LinkedIn headline used as a job title, a stale employer."
+  - id: g2
+    lane: approve
+    name: "Sending checklist and field mapping"
+    trigger: "Before upload"
+    in: "Emails CSV and the sequencing provider's lead schema"
+    out: "A confirmed mapping, 3 to 5 previewed emails, do not contact check"
+    mark: read
+  - id: s1
+    lane: send
+    name: "Campaign sending"
+    trigger: "Mapping confirmed"
+    in: "Leads and rendered emails"
+    out: "Leads uploaded to the sequencing platform"
+    mark: read
+    why: "Provider and credentials are learned in Step 0; the repo does not name one."
+  - id: m1
+    lane: store
+    name: "Inbox reply"
+    trigger: "Replies arrive"
+    in: "The original email and every reply"
+    out: "Replies classified into 7 intents (interested, objection, not interested, auto-reply, meeting request, question, referral), confirmed by the person, then drafted"
+    mark: read
+    why: "One clear call to action per reply; never start with the word I."
+  - id: m2
+    lane: store
+    name: "Update the context file"
+    trigger: "A campaign finishes"
+    in: "What resonated, replies, hypotheses confirmed or refuted"
+    out: "New win cases, campaign history rows, updated hypotheses"
+    mark: read
+  - id: m3
+    lane: store
+    name: "Competitor monitoring"
+    trigger: "Track 3 to 10 competitors"
+    in: "A confirmed list of competitor domains"
+    out: "Enrichment-powered monitoring tables, refreshed by scoped re-runs"
+    mark: inferred
+    why: "258 lines; headings and refresh note only."
+flows:
+  - {from: x1, to: x2, label: context}
+  - {from: x2, to: x3, label: unclear pain}
+  - {from: x2, to: x4, label: search angles}
+  - {from: x3, to: x4, label: findings}
+  - {from: x4, to: x5, label: companies}
+  - {from: x5, to: y1, label: table}
+  - {from: y1, to: y2, label: column configs}
+  - {from: y2, to: y3, label: enriched rows}
+  - {from: y3, to: x6, label: Tier 1 accounts}
+  - {from: y3, to: x7, label: tiered list}
+  - {from: x6, to: x7, label: buyer map}
+  - {from: x7, to: y4, label: people}
+  - {from: y4, to: y5, label: emails}
+  - {from: y5, to: z1, label: verified}
+  - {from: x8, to: y4, label: engagers}
+  - {from: z1, to: z2, label: sequence and fields}
+  - {from: x6, to: z3, label: signal}
+  - {from: z2, to: g1, label: Tier 1 drafts}
+  - {from: z3, to: g1, label: draft}
+  - {from: g1, to: g2, label: reviewed}
+  - {from: z2, to: g2, label: Tier 2 emails}
+  - {from: g2, to: s1, label: confirmed}
+  - {from: s1, to: m1, label: replies}
+  - {from: m1, to: m2, label: outcomes}
+  - {from: m2, to: x1, label: new proof, kind: loop}
+  - {from: m2, to: x2, label: refuted hypotheses, kind: loop}
+  - {from: z2, to: z1, label: copy problem, kind: loop}
+  - {from: z2, to: y2, label: data problem, kind: loop}
+stage_actor:
+  x1: "Claude following the skill"
+  x2: "Claude following the skill, person reviews"
+  x3: "A deep research provider the person names"
+  x4: "Extruct API through the extruct-api skill"
+  x5: "Extruct API"
+  x6: "Extruct Deep Research agents, Claude assembles the files"
+  x7: "Extruct people finder"
+  x8: "Scripts and an enrichment provider"
+  y1: "Claude following the skill, person confirms the column budget"
+  y2: "Extruct AI table agents"
+  y3: "Claude, pure reasoning"
+  y4: "A contact enrichment provider"
+  y5: "A verification provider"
+  z1: "Claude following the skill"
+  z2: "A renderer (Python reference), no model"
+  z3: "Claude, with a self-check lint"
+  g1: "Claude plays the buyer, person reads"
+  g2: "Person"
+  s1: "Claude and the sequencing provider's API"
+  m1: "Claude classifies, person confirms, Claude drafts"
+  m2: "Claude following the skill"
+  m3: "Extruct tables with scoped refresh"
+agents_note: "No agent files in the repo. The only agents are Extruct's own research agents billed per run (Deep Research up to 50, AI table agents per cell). Everything else is Claude following a skill."
+actors:
+  - {name: Claude following a skill, kind: main model, model: whatever runs the session, does: "Context, hypotheses, tiering, copy, reply drafts", cost: Tokens, mark: read}
+  - {name: Extruct Deep Research agents, kind: vendor agents, model: unknown, does: "10, 25 or 50 agents run one cited account brief", cost: "1 credit per agent", mark: read}
+  - {name: Extruct AI table agents, kind: vendor agents, model: unknown, does: "Research one data point per company", cost: "1 credit per cell (README)", mark: read}
+  - {name: Email renderer, kind: script, model: none, does: "Fills the template for every contact and touch", cost: "None", mark: read}
+  - {name: Person, kind: human, model: none, does: "Approves the column budget, confirms mapping, reads Tier 1 reviews, confirms reply classes", cost: Time, mark: read}
+branches:
+  - id: bk1
+    at: x4
+    question: "Which search method?"
+    outcomes:
+      - {kind: ok, label: "A seed customer exists", text: "Lookalike search (free)", to: x5}
+      - {kind: ok, label: "Broad exploration", text: "Semantic search (free)", to: x5}
+      - {kind: "no", label: "Need to qualify", text: "Deep search, 1 credit per match", to: x5}
+  - id: bk2
+    at: y3
+    question: "Which tier?"
+    outcomes:
+      - {kind: ok, label: "Tier 1", text: "Strong fit, 3 or more populated fields, clear hook: deep account research and individual review", to: x6}
+      - {kind: ok, label: "Tier 2", text: "Templated email", to: x7}
+      - {kind: "no", label: "Tier 3", text: "Two or more fields not available: held", end: "Not contacted yet"}
+  - id: bk3
+    at: y5
+    question: "Are there enough credits for all unique emails?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Verify all", to: z1}
+      - {kind: problem, label: "No", text: "The person chooses partial validation or stop", end: "Stops until the person decides"}
+  - id: bk4
+    at: z2
+    question: "Does the output pass: no leftover placeholders, rows equal contacts times touches?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Go to review", to: g1}
+      - {kind: problem, label: "Copy problem", text: "Fix the template, never hand edit a row", to: z1, loop: true}
+      - {kind: problem, label: "Data problem", text: "Fix the data and re-run the scoped column", to: y2, loop: true}
+  - id: bk5
+    at: g1
+    question: "Does the skeptical buyer find a scraping tell?"
+    outcomes:
+      - {kind: ok, label: "No", text: "Send", to: g2}
+      - {kind: problem, label: "Yes, high severity", text: "Fix the name, title or stale data before sending", to: z2, loop: true}
+  - id: bk6
+    at: g2
+    question: "Does the person confirm the mapping and the 3 to 5 previews?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Upload", to: s1}
+      - {kind: "no", label: "No", text: "Nothing is uploaded", end: "Stays unsent"}
+  - id: bk7
+    at: m1
+    question: "Does the person confirm each reply class?"
+    outcomes:
+      - {kind: ok, label: "Yes", text: "Draft replies", to: m2}
+      - {kind: "no", label: "No", text: "Reclassify", to: m1, loop: true}
+pipelines:
+  - name: Find and tier companies
+    trigger: "A company wants outbound"
+    steps: [x1, x2, x3, x4, x5, y1, y2, y3]
+    output: "A tiered company table"
+  - name: Deep account research
+    trigger: "A Tier 1 account"
+    steps: [x6, z3, g1]
+    output: "A dossier, buyer map and one reviewed message"
+  - name: Contacts to send
+    trigger: "A tiered table"
+    steps: [x7, y4, y5, z1, z2, g1, g2, s1]
+    output: "Leads in the sequencing tool"
+  - name: Replies and learning
+    trigger: "Replies arrive"
+    steps: [m1, m2]
+    output: "Drafted replies and an updated context file"
+handoffs:
+  - "list-segmentation hands Tier 1 to account-research and the rest to people search; account-research hands a buyer map and signals to the outreach skills."
+  - "The context file is read by almost every skill, and campaign results flow back into it."
+  - "The Input Fields contract in the template is the hand-off between email-prompt-building and email-generation."
+stack:
+  - group: Extruct API
+    items:
+      - {name: "Instant Search and Lookalike", role: "Free, unlimited company search", used_in: [x4], mark: read}
+      - {name: "Deep Search", role: "1 credit per match", used_in: [x4], mark: read}
+      - {name: "AI Tables and People Finder", role: "1 credit per cell; 2 per people cell (README)", used_in: [y2, x7], mark: read}
+      - {name: "Deep Research", role: "Dossiers, 1 credit per agent", used_in: [x6], mark: read}
+      - {name: "Free plan 25 credits a month; Starter 49 dollars for 500", role: "From the README", used_in: [], mark: read}
+  - group: Providers the person chooses
+    items:
+      - {name: "Deep research provider", role: "Market research (Perplexity suggested)", used_in: [x3], mark: read}
+      - {name: "Contact enrichment provider", role: "Emails and phones; Fullenrich named in post engagers", used_in: [y4, x8], mark: read}
+      - {name: "Verification provider", role: "Validate emails", used_in: [y5], mark: read}
+      - {name: "Sequencing platform", role: "Not named in the repo", used_in: [s1, m1], mark: read}
+  - group: Files and install
+    items:
+      - {name: "Markdown context and hypothesis files", role: "claude-code-gtm/context/", used_in: [x1, x2, y3], mark: read}
+      - {name: "Reference Python renderer", role: "Fills templates", used_in: [z2], mark: read}
+      - {name: "skills.sh CLI and Claude plugin manager", role: "Install", used_in: [], mark: read}
+knowledge:
+  - {path: "skills/account-research/references/methodology.md and deep-research-engine.md", teaches: "Signal-to-buyer tier model; entry angle rules; the engine's endpoints and poll gotcha", mark: inferred}
+  - {path: "skills/atomic-message/references/craft.md", teaches: "Message craft rules and the self-check lint", mark: inferred}
+  - {path: "skills/extruct-api/ (about 24 KB reference)", teaches: "Every Extruct API operation the other skills delegate to", mark: inferred}
+  - {path: "skills/context-building/references/context-schema.md", teaches: "The context file layout", mark: inferred}
+gaps:
+  - "Not opened by me: the extruct-api reference, atomic-message, the methodology and engine references, market-research beyond its first lines, people-search, post-engagers and competitor-monitoring bodies. The repo has no worked example with real data: its example sequence is generic and marked not instructions. The account-research skill hardcodes an Extruct staff account to check, which a reader must change."

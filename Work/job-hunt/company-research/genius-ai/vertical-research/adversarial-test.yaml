@@ -1,0 +1,35 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The employer is the rebranded GlossGenius, not geniusai.com
+  attack: The press coverage could describe the rebrand while the Ashby board belongs to another Genius AI
+  result: "The careers page on glossgenius.com is titled Careers | Genius AI, its roles match the board (engineering, design, product), the posting text names GlossGenius and Reception, and geniusai.com has no jobs. Holds. Caveat: I did not confirm the Ashby board is linked from the careers page click path."
+  status: holds, caveat
+- conclusion: The role is open now
+  attack: The board can list a role that the form no longer accepts
+  result: Listed with isListed true and published 2026-11-16, three days before the check. The form was not opened, so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: The role is hybrid in New York, not remote
+  attack: The board flag says isRemote true
+  result: Text says in-person, commutable to New York, required Tuesdays and Thursdays, and the board workplace type says Hybrid. The remote flag looks like a default. Holds. A remote exception is not excluded but no source shows one.
+  status: holds
+- conclusion: This is not a first outbound hire
+  attack: The posting calls it "outreach infrastructure the whole ABM team runs on" and "first mission", which could mean the first system, not the first person
+  result: The existing ABM team is stated in the posting; older job listings show outbound hires. The dates and status of those listings are unknown. Holds for the team existing; the first system claim is unclear.
+  status: holds, caveat
+- conclusion: Company scale is large (near 200 million dollars run rate)
+  attack: The only source is the company's own press statement
+  result: Fortune and Pulse 2 repeat the number, but both repeat the company. No filing or customer revenue source. Treated as claimed. Headcount conflicts (300 versus 400), which shows the counters are loose.
+  status: holds as claimed, not as verified
+- conclusion: Support and payment hold complaints are a real gap
+  attack: Review sites over represent angry users; ratings are about 4.8
+  result: Correct. The gap is kept as a low confidence hypothesis; one anecdote is not a pattern. It is also not used in the verdict.
+  status: weakened, kept as hypothesis
+- conclusion: Rahul's fit is low now
+  attack: Years bars in postings are often softer than printed
+  result: This posting adds "hands-on ownership, not just contributions" and "builder role, if your toolkit is Clay templates it won't be a fit", which is harder than a normal soft bar. Pay is also above Rahul's top band edge, which signals seniority. The conclusion holds but is inferred from text; the company's actual screen is unknown.
+  status: holds, inferred
+- conclusion: India eligibility unknown
+  attack: A New York hybrid role may still be filled by a visa sponsored hire
+  result: No sponsorship wording was read in the saved description; the full form was not read. Stays unknown.
+  status: holds

@@ -1,0 +1,19 @@
+checked: '2026-11-14'
+note: Gaps are in the company's go to market system, not product defects. None confirmed; each has competing explanations. The cloud product itself was not tested.
+gaps:
+- id: ns-g01
+  gap: No commercial source of truth or capacity-aware pipeline data exists
+  evidence: claimed, posting says "None of this data exists today"
+  alternative_explanation: the company may run sales on spreadsheets and executive relationships because only a few giant contracts exist
+- id: ns-g02
+  gap: Usage and ecosystem signals (Ray community, platform telemetry) are not yet turned into sales triggers
+  evidence: claimed by posting
+  alternative_explanation: the Anyscale deal had not closed, so the data may not be reachable yet
+- id: ns-g03
+  gap: No competitive intelligence hub or rep-facing agents
+  evidence: claimed, posting says they are "on the blueprint"
+  alternative_explanation: a Market Intelligence team (two roles posted) may already own part of this
+- id: ns-g04
+  gap: No documented onboarding path for new sellers
+  evidence: claimed by posting
+  alternative_explanation: Revenue Enablement hires are in progress and may supply it

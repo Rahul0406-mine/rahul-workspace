@@ -1,0 +1,5 @@
+checked: '2026-11-19'
+files:
+- greenhouse-7749323.json: Greenhouse board API, job 7749323 (metadata, HTTP 200)
+- intercom-board.json: whole Greenhouse board for intercom, 117 jobs
+not_saved: fin.ai home, pricing, careers, blog, Salesforce release and press articles were read through a fetch tool that returns summaries, so no raw page copies exist; facts are recorded in vertical-research/sources.yaml with what was read.

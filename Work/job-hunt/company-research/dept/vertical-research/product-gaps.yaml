@@ -1,0 +1,30 @@
+checked: "2026-11-14"
+note: "DEPT is an agency, so these are offer and delivery gaps, each a hypothesis from public pages. A gap named by one source is one claim."
+gaps:
+- id: dept-g01
+  gap: "The Future of the Customer Journey page gives the method in one sentence and names no buyer, deliverable format, price or proof"
+  actor: "Prospective client, DEPT sellers in other markets"
+  step: "Discovery to proposal"
+  claims: dept-c08
+  speaker_interest: "company page, selling"
+  strength: "observed absence on one page; two logged searches found no detailed offer page"
+  competing_explanation: "Detail is shared in sales meetings, not on the site"
+  next_test: "Ask a seller or read a client proposal"
+- id: dept-g02
+  gap: "Method is applied market by market; posting says the strategy should be captured rather than reinvented market by market"
+  actor: "Global growth and strategy teams"
+  step: "Delivery"
+  claims: dept-c05
+  speaker_interest: "company posting"
+  strength: "claimed"
+  competing_explanation: "Normal early stage of any new offer"
+  next_test: "Learn how many markets sell it"
+- id: dept-g03
+  gap: "Measurement of what AI systems say about a brand is sold by specialist software vendors; no DEPT tool of its own was found"
+  actor: "Client marketing and digital leaders"
+  step: "Diagnosis"
+  claims: dept-c16
+  speaker_interest: "software vendors, interested"
+  strength: "inferred; DEPT lists Deptify as a product but its function was not read"
+  competing_explanation: "DEPT may already own a tool or use a partner product"
+  next_test: "Read the Deptify page"

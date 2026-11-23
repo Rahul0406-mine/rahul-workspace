@@ -1,0 +1,4 @@
+purpose: "Key fetched text for InEight, 2026-11-19."
+files:
+  - linkedin-posting-description.txt: "Full saved posting text from the workspace posting record."
+  - fetch-notes.yaml: "Summaries of each page fetched, with what was not reachable."

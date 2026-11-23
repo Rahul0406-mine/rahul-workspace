@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.softwareone.com/en-my",
+  "successful_route": "web tool open",
+  "tool_reference": "turn27view0",
+  "displayed_total_lines": 171,
+  "retained_short_excerpt": "Software procurement confidence",
+  "read_summary": "Malaysia page offers software purchasing, subscription optimization and cloud services. No funding or relative quality claim.",
+  "separate_shell_attempt": {
+    "company": "anchor-sprint",
+    "url": "https://www.softwareone.com/en-my",
+    "status": 429,
+    "saved": "Building/sixth-ten-research/anchor-sprint/company-research/anchor-sprint/raw/additional-83550903.html"
+  },
+  "limitation": "This receipt retains the exact short excerpt and source locator from successful tool output, not a successful shell HTML download."
+}

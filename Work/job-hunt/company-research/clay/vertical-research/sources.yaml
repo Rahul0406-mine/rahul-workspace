@@ -1,0 +1,81 @@
+checked: '2026-11-14'
+note: 'Compiled from the first worker progress record (progress.yaml) on 2026-11-14. state: read = opened in full; excerpt = search excerpt only; secondhand = repeated by another page; not reached = tried or planned and not opened. interested = the source sells a competing or related product.'
+sources:
+- id: cs-01
+  url: https://jobs.ashbyhq.com/claylabs
+  what: public jobs feed (Ashby posting interface), 60 open roles with pay
+  state: read
+- id: cs-02
+  url: https://jobs.ashbyhq.com/claylabs/9f8067d1-61cf-42cd-aad7-0ac54de8b345
+  what: GTM Engineer, Marketing posting text (from the feed; the application page returned only the title)
+  state: read
+- id: cs-03
+  url: https://jobs.ashbyhq.com/claylabs/7d362dfe-02b5-48a6-bce3-67f9de9724d0
+  what: GTM Engineer, customer experience posting text (from the feed)
+  state: read
+- id: cs-04
+  url: https://www.clay.com/pricing
+  what: Clay pricing page, 2026-11-14
+  state: read
+- id: cs-05
+  url: https://www.clay.com
+  what: Clay homepage
+  state: read
+- id: cs-06
+  url: https://thenextweb.com
+  what: The Next Web article on the Series D (2026-09-09); exact path not recorded by the first worker
+  state: read
+- id: cs-07
+  url: First Round Review interview with the Clay chief executive
+  what: company history, pricing choice, first customers, enterprise move (exact link not recorded)
+  state: read
+- id: cs-08
+  url: Clay community post on the Series D
+  what: community counts (Clay Clubs, members)
+  state: read
+- id: cs-09
+  url: Clay March 2026 pricing memo
+  what: split of credits into data credits and actions; company statement (exact link not recorded)
+  state: read
+- id: cs-10
+  url: LeadGenius article, Clay bear case
+  what: argues engineers and in-house builds do not need Clay
+  state: read
+  interested: true
+- id: cs-11
+  url: Bitscale pricing article
+  what: rival pricing and Clay comparison
+  state: read
+  interested: true
+- id: cs-12
+  url: Bloomberry alternatives article
+  what: Clay alternatives list
+  state: read
+  interested: true
+- id: cs-13
+  url: G2 summary for Clay (search excerpt)
+  what: about 4.6 to 4.7 of 5 from 190 to 226 reviews; steep learning curve (16 reviewers), expensive (9), credits too low (3); support score 9.1 from 173
+  state: excerpt
+- id: cs-14
+  url: ZoomInfo review of Clay (search excerpt)
+  what: rival view
+  state: excerpt
+  interested: true
+- id: cs-15
+  url: Sculpt 2026 recaps (search excerpts)
+  what: 2026-10-08 launch recaps, global agent and Workflows beta
+  state: excerpt
+- id: cs-16
+  url: Reddit threads (secondhand through articles)
+  what: one account of 800 dollars of phone credits in a week; 24 percent wrong numbers; a thread calling Clay the iPhone of GTM in r/SaaS
+  state: secondhand
+not_reached:
+- application form and applicant count
+- G2 pages directly
+- Reddit threads directly
+- X and LinkedIn feeds
+- Sculpt official recap
+- clay.com/gtm-engineer (404)
+- Bloomberry survey page (404)
+- Clay changelog
+- Trustpilot, Hacker News, Capterra

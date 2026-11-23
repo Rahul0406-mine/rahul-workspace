@@ -1,0 +1,70 @@
+checked: '2026-11-14'
+note: Hypotheses from public pages and rival excerpts. None is a proven failure; the changelog and documentation
+  were not read, so no gap is marked open.
+gaps:
+- id: lz-g01
+  gap: Four meters in different units (per gigabyte per day, per thousand series per day, per million
+    spans per day, per million tokens or per invocation), a monthly premium of 1.2 times and an overage
+    of 1.4 times, make a bill hard to forecast.
+  actor: buyer finance and engineering
+  workflow_step: evaluation and renewal
+  claims:
+  - lz-c08
+  - lz-c10
+  speaker: observed on the company page
+  evidence_strength: observed price page; no customer saying it is confusing
+  competing_explanation: This is the normal consumption pricing pattern; Logz.io says it also offers fixed
+    cost annual subscriptions (s11)
+  current_feature_verification: Pricing page read 2026-11-14; calculator or forecast tool not checked
+  next_test: Open the pricing page in a browser and see whether a calculator exists
+- id: lz-g02
+  gap: Cost at scale and difficult onboarding for the ELK based product
+  actor: engineering buyer
+  workflow_step: adoption and scale
+  claims:
+  - lz-c11
+  - lz-c13
+  speaker: competitors and a review summary, interested
+  evidence_strength: weak
+  competing_explanation: Rivals write comparison pages to win the comparison; reviewers also praise support
+    and ease of use
+  current_feature_verification: not checked
+  next_test: Read G2 reviews in full and sort by date
+- id: lz-g03
+  gap: 'Query surface and context switching: Dash0 says investigations stall between metric and log views;
+    Logz.io says OrionIQ now investigates logs, metrics and traces together'
+  actor: on call engineer
+  workflow_step: incident investigation
+  claims:
+  - lz-c13
+  - lz-c14
+  speaker: competitor and company, both interested
+  evidence_strength: weak; allegation against a claimed fix
+  competing_explanation: The fix may already have shipped (OrionIQ April 2026), so the allegation may
+    describe earlier behaviour
+  current_feature_verification: OrionIQ pages not opened
+  next_test: Read the OrionIQ page and its documentation
+- id: lz-g04
+  gap: Customer proof is mostly logos and unnamed or small quotes; the trillion dollar customer is unnamed
+  actor: enterprise evaluator
+  workflow_step: vendor selection
+  claims:
+  - lz-c15
+  - lz-c12
+  speaker: observed on company pages
+  evidence_strength: observed
+  competing_explanation: Large customers often forbid naming; case study pages were not opened
+  current_feature_verification: Case study pages not read
+  next_test: Open the case study page and count named, numbered stories
+- id: lz-g05
+  gap: No public path from the free trial to a sales conversation was seen; the home page offers Free
+    Trial and Schedule Demo side by side
+  actor: developer evaluator and account executive
+  workflow_step: trial to sales handoff
+  claims:
+  - lz-c04
+  speaker: inferred
+  evidence_strength: inferred, thin
+  competing_explanation: The path may exist behind sign in and simply be unpublished
+  current_feature_verification: No trial started (would use a real sign up)
+  next_test: Ask the company, not by signing up

@@ -1,0 +1,20 @@
+checked: "2026-11-19"
+limit: "Only the company blog index and guides list were read; individual posts, LinkedIn, X, YouTube and the Series A letter were not read. Press section shows outlet logos only."
+blog:
+  source: "https://www.tutorintelligence.com/blog"
+  window: "2025-12-01 to 2026-11-09, five posts, plus three guides from 2025-06 to 2026-02"
+  rate: "about one post every two months; irregular with gaps of several months"
+  themes:
+  - "Company milestones (Series A letter, Next Age of Machines)"
+  - "Product launch (Cassie and Sonny next generation, 2026-09-16)"
+  - "Research and data (100-robot data factory, TI-0.1 deployment time compute scaling)"
+  - "Buyer guides (palletizing return on investment, robots as a service at Pack Expo, labor trends)"
+  label: observed
+patterns:
+- "Content serves investors, researchers and recruits more than buyers; guides are the only buyer facing items and number three."
+- "Trade press (Robot Report, Manufacturing Dive, Automate) carries the story, so third parties frame the brand."
+- "No comparison pages against rivals or calculators found; a gap a GTM builder could fill with data from robot performance."
+opportunities_for_the_role:
+- "Turn fleet and deployment data into buyer facing proof (cost per pick by site type) once approved by the company."
+- "Account research agents for factories and 3PL sites feed the trade show and enterprise motion."
+label: inferred

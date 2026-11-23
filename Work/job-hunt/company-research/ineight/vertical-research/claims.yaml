@@ -1,0 +1,45 @@
+claims:
+  - id: ie-c01
+    claim: "The Senior GTM Engineer role is open now"
+    evidence: "observed, LinkedIn page with active Apply button 2026-11-19"
+    source: s-01
+  - id: ie-c02
+    claim: "The role is fully remote"
+    evidence: "claimed, posting text; LinkedIn shows United States"
+    source: s-01
+  - id: ie-c03
+    claim: "Pay is not published"
+    evidence: "observed, absent on LinkedIn page"
+    source: s-01
+  - id: ie-c04
+    claim: "InEight serves over 850 companies and over 1 trillion dollars of projects"
+    evidence: "claimed, company"
+    source: "s-04"
+  - id: ie-c05
+    claim: "InEight is a wholly owned Kiewit subsidiary"
+    evidence: "claimed by posting, supported by third party dossier"
+    source: "s-01, s-06"
+  - id: ie-c06
+    claim: "InEight is building a GTM engineering function"
+    evidence: "claimed, posting says is building; no other source on team size"
+    source: s-01
+  - id: ie-c07
+    claim: "The current GTM stack includes Salesforce, Apollo, Momentum, Sales Navigator, Clay, Qualified"
+    evidence: "claimed, posting"
+    source: s-01
+  - id: ie-c08
+    claim: "Reviewers find InEight complex with a learning curve"
+    evidence: "claimed by reviewers, G2 summary, small sample"
+    source: s-07
+  - id: ie-c09
+    claim: "InEight Intelligence agents exist for RFIs and submittals"
+    evidence: "claimed as planned features; shipping status unverified"
+    source: s-04
+  - id: ie-c10
+    claim: "India candidates are eligible"
+    evidence: "unknown, no source; Sri Lanka is listed, India is not"
+    source: s-01
+  - id: ie-c11
+    claim: "Sales process is long cycle enterprise sales"
+    evidence: "inferred from custom enterprise pricing and the posting phrase enterprise sales cycles"
+    source: "s-01, s-02"

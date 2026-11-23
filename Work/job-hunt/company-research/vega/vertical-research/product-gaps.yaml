@@ -1,0 +1,21 @@
+checked: '2026-11-19'
+note: Gaps are about what a go to market engineer could address, from the posting, own site and board. All are hypotheses, not confirmed internal facts.
+gaps:
+- id: vg-g01
+  gap: Proof claims are all self sourced. The outcome table (70 percent faster, 4.8 of 5) cites internal data and no named customer evidence was reachable.
+  evidence: observed on site that no third party source is cited; customer stories page was blocked
+- id: vg-g02
+  gap: Funding and headcount facts conflict across directories, which can hurt buyer and candidate trust and leaks investor claims into the wrong company.
+  evidence: observed conflict, 185 million equals Vega Security total
+- id: vg-g03
+  gap: Long sales cycle with accounts that are not ready; the posting itself asks for nurture and resurfacing workflows.
+  evidence: claimed in posting
+- id: vg-g04
+  gap: Buying signals (claims leadership changes, loss ratio deterioration, renewal windows, RFPs, state expansion) are named but not yet systematically captured.
+  evidence: inferred from posting asking to build them
+- id: vg-g05
+  gap: Field events (conferences, roadshows, dinners) need targeting before and follow up after.
+  evidence: claimed in posting, and an Events Marketing Manager role is open
+- id: vg-g06
+  gap: CRM as system of record needs clean objects and trusted reporting; the posting says to own it, implying it is not there yet.
+  evidence: inferred

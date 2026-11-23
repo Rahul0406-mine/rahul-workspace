@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+rule: ranked by size and impact on the company only (decision 237)
+problems:
+- {rank: 1, problem: A new first hire must build and govern GTM systems while headcount may go from about 130 to 300 and new sellers start in New York, London and Munich, size: 5, impact: 5, label: claimed and inferred, build: stack audit and one trusted account, contact and pipeline data model with routing rules for new sellers, plus intake and backlog}
+- {rank: 2, problem: Sales and marketing pull on product usage and many integrations but usage data may not reach pipeline systems, size: 4, impact: 5, label: inferred from posting, build: product usage to scoring and lifecycle trigger feed with reverse ETL}
+- {rank: 3, problem: Larger rivals (Harvey, Legora) are moving into in-house legal, so speed to lead and win rate on enterprise accounts matter, size: 4, impact: 5, label: claimed, build: signal based account scoring and rival aware seller brief with account research agent in shadow mode}
+- {rank: 4, problem: Selling to legal teams means GTM data handling must pass customer scrutiny, size: 3, impact: 4, label: observed in posting, build: permissions, retention and audit documentation for GTM tools}
+- {rank: 5, problem: Public proof thin on home page (blank metrics, one headline case study), size: 3, impact: 3, label: observed, build: customer outcome library tied to CRM data}

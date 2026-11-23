@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Top three ranked problems; round one strongest case against, round two a different route. Evidence is thin because company data is private.'
+tests:
+- problem: 1. Inbound demand may wait too long before a first rep touch and leads may sit untouched
+  round1: 'Against: the posting says this is the work to improve, but a company that already runs a Salesforce team and a sales engagement tool probably has routing; the role may extend it, not fix a failure.'
+  round2: 'Route: posting and board. Posting says "cut response time to minutes", "alerts when SLAs are missed" and "no lead sits untouched"; many sales roles are open at once, so volume may rise. No source states the current response time.'
+  result: survives narrowed to a conditional mechanism; inferred
+- problem: 2. Reps, SDRs, marketers and customer success managers lose time to manual tasks and unclean Salesforce data
+  round1: 'Against: every revenue team says this; no number is given, and a Revenue Operations Manager and a Salesforce Developer are being hired too, who may own it.'
+  round2: 'Route: posting. The success metric is hours returned against a 30 day baseline, which implies the hours are unmeasured today. Required: documentation, duplicate prevention, activity capture. No external view.'
+  result: survives, weakened; inferred
+- problem: 3. Competitor comparison searches and rival claims may capture buyers before first contact
+  round1: 'Against: Versapay already publishes comparison pages against HighRadius and Billtrust, so it is not absent from those searches.'
+  round2: 'Route: search lists. HighRadius, Emagia, Kolleno and Resolve publish Versapay alternatives posts; the order on the results page and the visits are unmeasured.'
+  result: survives, weakened; observed pages, inferred effect

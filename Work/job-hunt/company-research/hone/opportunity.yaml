@@ -1,0 +1,24 @@
+company: Hone
+role_title: GTM Engineer
+link: https://jobs.ashbyhq.com/hone/1a8edd4c-b9fa-4cfd-ba87-6bcf96d8a259
+found_date: '2026-11-09'
+source: GTME Roundup; listed on the Ashby board per the posting record. Employer publication date not established.
+location_and_remote: 'San Francisco, in person, Sunday to Friday (posting). Remote: no. Careers page lists all 12 roles as San Francisco office.'
+title_check: 'pass under decision 210: GTM Engineer is a main title'
+pay: 'not shown: "Competitive salary + meaningful equity"'
+visa_line_exact: 'Visa: We sponsor visas and support you through the immigration process'
+visa_reading: 'Observed that the posting states sponsorship. The careers page does not mention visa. Which visa type, whether it covers candidates outside the United States, timing, and whether it is conditional on the two-day San Francisco work trial are all unknown. India eligibility: unknown (no source names a country exception).'
+reports_to: not stated; first interview is with a co-founder
+fit_notes:
+- 'Duties match Rahul target work: account research, outbound, inbound routing, enrichment, deduplication, CRM data, experiments, feedback loops (observed)'
+- 'Builds inside Hone own product (Engines), so the role is partly product engineering (inferred from "Engineer new Engine use cases")'
+- 'Hiring path ends in a two-day work trial in San Francisco: payment not stated (unknown)'
+red_flags:
+- 'Asks 2+ years or equivalent from own projects, time at a fast-growing startup, and GTM systems operated against real pipeline or revenue targets; Rahul has no company experience'
+- 'In person six days a week in San Francisco; relocation needed (relocation support stated)'
+- 'Company is weeks old as a public brand, headcount unknown, no pricing, customers unverified'
+green_flags:
+- 'Visa sponsorship stated in the posting'
+- 'Equivalent depth from own projects is accepted in writing'
+- 'Tools named match Rahul focus: Clay, HubSpot, Salesforce, Python, SQL, TypeScript'
+decision_notes: 'Location never rejects the role (decision 207). Applications stay deferred (decision 221). Drafts only.'

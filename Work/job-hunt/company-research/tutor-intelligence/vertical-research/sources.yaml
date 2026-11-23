@@ -1,0 +1,47 @@
+checked: "2026-11-19"
+sources:
+- id: s-01
+  url: "https://jobs.lever.co/tutorintelligence/3f819be3-461c-4081-a2f1-52f21adaae47"
+  what: "Posting page and employer description text"
+  read: "read in full via record text plus page fetch"
+  type: "company, interested source"
+- id: s-02
+  url: "https://jobs.lever.co/tutorintelligence/3f819be3-461c-4081-a2f1-52f21adaae47/apply"
+  what: "Apply form"
+  read: "read"
+  type: company
+- id: s-03
+  url: "https://www.tutorintelligence.com"
+  what: "Company home page"
+  read: "read via fetch summary"
+  type: "company, interested source"
+- id: s-04
+  url: "https://www.tutorintelligence.com/blog"
+  what: "Blog and guides index"
+  read: "index only, individual posts not read"
+  type: company
+- id: s-05
+  url: "https://jobs.lever.co/tutorintelligence"
+  what: "Job board, about 80 roles"
+  read: "read via fetch summary"
+  type: company
+- id: s-06
+  url: "https://thenextweb.com/news/tutor-intelligence-75m-series-b-a16z-robot-workers"
+  what: "Series B coverage"
+  read: "read via fetch summary"
+  type: "third party news"
+- id: s-07
+  url: "https://www.therobotreport.com/?p=590098"
+  what: "Trade article on pricing and tutors"
+  read: "search summary only"
+  type: "third party trade press"
+- id: s-08
+  url: "https://www.manufacturingdive.com/news/boston-startup-launches-largest-robot-data-factory-us-df1/819576/"
+  what: "Data factory article, Sonny status in April"
+  read: "search summary only"
+  type: "third party trade press"
+- id: s-09
+  url: "https://www.cbinsights.com/compare/dexterity-1-vs-pickle-robot"
+  what: "Rival funding aggregators (CB Insights, Multiples, Robotics 24/7)"
+  read: "search summaries only; totals conflict between aggregators"
+  type: "aggregator"

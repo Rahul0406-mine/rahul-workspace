@@ -1,0 +1,41 @@
+checked: '2026-11-14'
+findings:
+  - id: pf-01
+    finding: Parameter sells in a crowded category where several rivals have raised tens or hundreds of millions of dollars in 2026, while Parameter's own funding is unconfirmed and small by third party snippets.
+    claims: pm-c06, pm-c21
+    label: claimed (rival figures are secondary press and rival blogs)
+  - id: pf-02
+    finding: The sales motion described by the employer is finding a real vulnerability in a prospect and telling them. The posting says this brings in most customers. The system that turns that into booked meetings is what the GTM Engineer posting asks to build.
+    claims: pm-c16, pm-c03
+    label: claimed by the employer
+  - id: pf-03
+    finding: Trust evidence is thin and partly inconsistent. No named customers, a ten times gap between two prevented damage figures, an unsourced Top 3 ranking, and a false positive claim with no method.
+    claims: pm-c08, pm-c09, pm-c10, pm-c11, pm-c12, pm-c13
+    label: observed (absences and conflicts), claimed (numbers)
+  - id: pf-04
+    finding: Public content has two layers. A small set of specific research posts and Labs entries written about real findings, and a burst of 13 general guides in 11 days in September 2026.
+    claims: pm-c15, pm-c18, pm-c19
+    label: observed (titles and dates), quality of guides not assessed
+  - id: pf-05
+    finding: The company hires several growth roles at once (this role, a content creator, a sales development representative) while saying this is the first go-to-market hire; About page lists four sales staff.
+    claims: pm-c03, pm-c04, pm-c25
+    label: observed, conflict unresolved
+  - id: pf-06
+    finding: Beliefs the category takes for granted - that a penetration test must be annual and human, that scanners are good enough, and that fewer false positives means more trust - are each challenged by Parameter itself; whether buyers accept proof by a working exploit is untested in our sources.
+    claims: pm-c11, pm-c15, pm-c22
+    label: inferred
+  - id: pf-07
+    finding: Everyone in the sources is blind to conversion, win rate, sales cycle and retention; no source gives any number. Who pays, how much and how long the cycle runs is unknown.
+    claims: pm-c14
+    label: unknown
+  - id: pf-08
+    finding: The role is an onsite San Francisco job with no sponsorship; pay 120,000 to 200,000 dollars is above Rahul's band edges; asks for a pipeline track record and paid advertising experience Rahul does not have recorded, but includes a one day paid work trial.
+    claims: pm-c02
+    label: observed
+forcing_questions:
+  - question: What do the winners know that customers do not say?
+    answer: Unknown. Winners here are better funded rivals; no independent customer words were found.
+  - question: Where is everyone blind?
+    answer: Buyer outcomes, price paid, and whether proof by exploit changes a purchase.
+  - question: Which pain is nobody building for?
+    answer: Not established; candidates are in problems-and-builds.yaml as inferred.

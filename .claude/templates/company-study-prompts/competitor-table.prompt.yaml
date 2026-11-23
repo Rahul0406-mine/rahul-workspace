@@ -1,0 +1,55 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: competitor-table
+miro_pages: '67'
+source:
+  kind: adapted
+  notion_prompts:
+  - Competitor Analysis
+  - Competitors’ Marketing and Sales Activities
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- product_description
+- customer_problems
+- buyer_and_user_roles
+- competitors
+- pricing_facts
+- frame_research_output
+- research_output
+research_prompt:
+  role: Competitor researcher finding alternatives a buyer of [company] would really consider.
+  goal: Find two to four competitors of [company] and record, for each, the offer, the buyer, the pricing, the proof,
+    the channel and the source.
+  inputs:
+  - company
+  - product_description
+  - customer_problems
+  - buyer_and_user_roles
+  - competitors
+  - pricing_facts
+  rules:
+  - Find competitors by buyer job and budget first, then the company's own comparison pages (these are interested
+    claims), then customer alternatives, then targeted searches.
+  - Every competitor has how found, an opened page and a retrieval state; a competitor known only from a search
+    snippet is marked partial.
+  - Every cell has a source link or says unknown; two searches before not found.
+  - Include one adjacent alternative that is not a direct rival (for example a manual process or an in house build)
+    when the evidence supports it.
+  output_format: 'A table: competitor, how found, offer, buyer, pricing, proof, channel, source link and retrieval
+    state.'
+analysis_prompt:
+  role: Analyst checking whether the competitor set of [company] is fair.
+  goal: From the researched table, say what the set shows and what is missing, and check that the competitors were
+    not chosen to make [company] look good.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - pricing_facts
+  rules:
+  - Name any competitor family that is likely missing and the search that would find it.
+  - Compare pricing only after units are made comparable; if units differ, say so and make no cost claim.
+  - Separate what the company says about rivals from what the rivals say about themselves.
+  output_format: 'A short list: what the set shows, what is missing with the search to run, and any pricing unit
+    mismatch.'

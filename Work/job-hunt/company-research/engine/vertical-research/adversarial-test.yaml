@@ -1,0 +1,27 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions. The same researcher ran this; no independent review.
+tests:
+- conclusion: The company is engine.com, formerly Hotel Engine
+  attack: The board named engine could belong to another Engine, and the short link could be reused
+  result: The redirect lands on the board with Engine travel text and live roles; no other Engine matches the posting file. Holds.
+  status: holds
+- conclusion: The role is closed
+  attack: The error page may come from a bad query string while the job is live; the API may omit unlisted roles
+  result: The API returns 404 for the id and the board list omits it. An internal or unlisted posting is not excluded. Holds for public applicants.
+  status: holds, caveat
+- conclusion: Growth Engineering is a growing function
+  attack: The closed role could mean the function was cut
+  result: The Senior Growth Engineer role is open with fresh 2026-11-16 board dates and the text says the function is being built. A cut is not shown. Holds, inferred.
+  status: holds
+- conclusion: The entry bar is high
+  attack: The closed role may have been junior; Business Systems role is mid level
+  result: Unknown for the closed role. The open one asks 5+ years. Business Systems Engineer is a different bar but also senior.
+  status: unresolved
+- conclusion: Engine is an attractive employer
+  attack: Awards and funding are company or press claims; no review sources read
+  result: Cannot verify culture or stability. Reported profitability and 2026 acquisition support growth but not working conditions.
+  status: unverified
+- conclusion: India candidates may be eligible
+  attack: Remote US wording may be a tax or legal limit
+  result: Unknown. One role is Remote LATAM, so non-US hiring happens at least once. No India source.
+  status: unknown

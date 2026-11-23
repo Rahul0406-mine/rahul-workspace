@@ -1,0 +1,14 @@
+checked: '2026-11-19'
+claims:
+- {id: sl-c01, claim: The role is open now, evidence: 'observed, listed on board 2026-11-19, updated 2026-11-16', source: s-02}
+- {id: sl-c02, claim: Location is United States remote, evidence: 'observed, board field and text', source: s-01}
+- {id: sl-c03, claim: Base pay 87000 to 149000 dollars, evidence: observed, source: s-01}
+- {id: sl-c04, claim: First dedicated GTM Engineer on the team, evidence: 'claimed, posting text', source: s-01}
+- {id: sl-c05, claim: The company is the merged Clari + Salesloft under Steve Cox, evidence: 'claimed, company release; site still Salesloft branded (observed)', source: 's-04, s-05'}
+- {id: sl-c06, claim: Clari was the acquirer backed by Silver Lake, evidence: 'unverified, one search summary; the release does not say', source: s-04}
+- {id: sl-c07, claim: More than 4,000 customers, evidence: 'claimed, company boilerplate', source: s-04}
+- {id: sl-c08, claim: 450 million dollars combined annual recurring revenue, evidence: 'unverified, one aggregator via search', source: s-12}
+- {id: sl-c09, claim: Clari cut 96 and 76 workers in Sunnyvale in 2026, evidence: 'claimed by notice trackers, search summaries only', source: 's-08, s-09'}
+- {id: sl-c10, claim: Salesloft has had recurring layoffs since the merger, evidence: 'unverified, aggregator citing employee reviews', source: s-12}
+- {id: sl-c11, claim: The role stack includes the merged products (Salesloft, Clari) plus Marketo, 6sense, 1mind, Tines, evidence: 'observed, posting', source: s-01}
+- {id: sl-c12, claim: Homepage statistics 97 percent forecast accuracy and 60 percent faster close, evidence: 'claimed, company, no method given', source: s-05}

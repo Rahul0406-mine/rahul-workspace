@@ -1,0 +1,9 @@
+checked: '2026-11-15T15:50:04'
+findings:
+- finding: This is a senior enterprise data role. General automation interest does not establish candidate readiness.
+    Preserve the retained description separately from fresh verified source coverage.
+  label: observed source correction or explicit uncertainty
+- finding: Turn fragmented enterprise data into governed marketing audiences, scoring and activation through collaboration
+    with data engineering.
+  label: employer request; not demonstrated failure
+limits: This batch completes first-pass reading artifacts, not the methodology study contract.

@@ -1,0 +1,71 @@
+](/legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy).
+
+Growth Marketer & GTM Engineer – TickpopAbout the role
+
+Tickpop is hiring one person to own growth end to end: find our first paying customers, then build the systems that find the next hundred.
+
+Tickpop is an AI-powered social media campaign platform. It generates campaign copy and images, and publishes to Facebook, Instagram and LinkedIn from one workspace. Pricing is live at tickpop.com: Starter at $49/mo, Agency at $149/mo, and custom Enterprise. We are early-stage, with our first pilot customer signed and a focus on solo and service-led founders in South Asia.
+
+This is a hybrid role. Half marketer, half engineer: you run the experiments, and you also build the automations, pipelines and tracking that make them repeatable. You report directly to the CEO and work daily with the product and engineering team.
+
+What you'll do
+
+**Growth**
+
+* Own the funnel from first touch to paid subscription, and report weekly on traffic, signups, activation, conversion and churn.
+* Run LinkedIn, Instagram and content-led acquisition aimed at solo founders, consultants, coaches, ecom operators and service businesses.
+* Test positioning, landing pages, pricing-page copy and onboarding flows. Ship at least one experiment a week and document what you learned.
+* Build the case-study and referral engine from our pilot customers.
+* Use Tickpop itself for our own marketing, and feed what you learn back to product.
+
+**GTM engineering**
+
+* Build and maintain outbound pipelines: lead sourcing, enrichment, verification, sequencing and CRM sync, using tools such as n8n, Apollo and Notion.
+* Wire up analytics and attribution across the site, product and Stripe, so every signup traces to a channel.
+* Automate lifecycle messaging: welcome, activation nudges, credit top-up and win-back, by email and WhatsApp.
+* Write scripts, webhooks and small internal tools when no off-the-shelf option fits.
+* Use LLMs in the workflow for research, personalization and content, and keep the quality bar high.
+
+First 90 days
+
+Window
+
+Outcome
+
+Days 1–30
+
+Audit the current funnel and tracking. Fix attribution gaps. Launch one outbound pipeline and one content channel.
+
+Days 31–60
+
+Run 6+ experiments across landing page, onboarding and outbound. Publish 2 customer case studies. Stand up lifecycle automations.
+
+Days 61–90
+
+Double down on the one or two channels that work. Hand the CEO a repeatable acquisition playbook with cost per signup and cost per paid customer for each channel.
+
+What we're looking for
+
+**Must have**
+
+* 3+ years in growth, performance or lifecycle marketing, ideally at a B2B SaaS or early-stage startup.
+* Hands-on automation skills: n8n, Zapier or Make, plus comfort with APIs, webhooks and JSON. You can write Python or JavaScript when needed.
+* Experience running outbound (LinkedIn, cold email) and measuring it properly.
+* Strong analytical habits: funnels, cohorts, CAC, payback. You decide with data and say so when the data is thin.
+* Clear written English, for copy, briefs and short reports.
+* You ship fast, own outcomes, and are comfortable without a playbook.
+
+**Nice to have**
+
+* Experience selling to South Asian or Sri Lankan SMEs and founders.
+* Familiarity with social platform APIs (Meta, LinkedIn) and ad accounts.
+* Experience with Stripe, CRM setup (Notion, HubSpot, Apollo) and product analytics.
+* Prior work with AI tools for content and image generation.
+* A public track record: a newsletter, a built-in-public account, or a growth project you can show us.
+
+Working with us
+
+You join a small team: the CEO, a Chief Strategy Officer, a CTO, an AI engineer and a UI/UX and frontend engineer. Decisions are quick, and your work reaches customers within days. Tickpop is based in Colombo, Sri Lanka.
+
+* Work mode: hybrid
+*

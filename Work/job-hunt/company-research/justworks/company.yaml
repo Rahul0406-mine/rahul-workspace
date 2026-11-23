@@ -1,0 +1,51 @@
+company: Justworks
+domain: justworks.com
+checked: '2026-11-19'
+review_status: first pass, no independent review
+identity:
+  what_it_is: A New York company founded 2012 that sells payroll, benefits, human resources tools and compliance to small businesses. Its main product is a professional employer organization (it co-employs customers' staff for tax and regulatory purposes) wrapped in self-serve software. It also sells payroll only, and employer of record services abroad (Canada, Mexico, and more through the 2023 Via acquisition).
+  vertical: Human resources, payroll and professional employer organization software and services for small businesses
+  name_collision_check: The posting domain is justworks.com, the greenhouse board is named Justworks, and the job text and posting address (55 Water Street, New York City) match the New York payroll company. Search results for the name returned only this company in the human resources space. The company's own site could not be read (see sources), so identity rests on the greenhouse board plus third party profiles that agree with each other.
+  label: observed (board, posting) and claimed (third party profiles)
+facts:
+- id: jw-01
+  fact: 'Co-employment model with self-serve software. Pricing reported by Sacra 59 dollars per employee per month for human resources, payroll and compliance and 99 to add benefits; two review sites list 79 for a basic plan. Figures conflict.'
+  label: claimed, third party; pricing page not readable
+  source: s-03, s-08
+- id: jw-02
+  fact: 'Scale. More than 14,000 small business customers (September 2024), about 140,000 co-employed workers, over 1,000 company staff (a Built In profile says 1,165). A quarterly index with the United States Chamber of Commerce cites more than 15,000 current customers.'
+  label: claimed, third party and company reported
+  source: s-03, s-04, s-10
+- id: jw-03
+  fact: 'Revenue 982.7 million dollars in 2021 (about 90 percent insurance and benefits billing, about 10 percent subscription), from its January 2022 filing as reported by Sacra. No newer revenue figure found. Sacra says the company targets a return to profitability in early 2027.'
+  label: claimed, third party reading of a 2022 filing; dated
+  source: s-03
+- id: jw-04
+  fact: 'Funding and ownership. Total funding about 143 million dollars (FirstMark, Union Square Ventures, Bain Capital), last private valuation 1.43 billion, filed to go public January 2022. No listing found; treated as private. No 2025 or 2026 funding news found.'
+  label: claimed, third party
+  source: s-03, s-07
+- id: jw-05
+  fact: 'Roughly 200 staff cut in February 2025 (Sacra, and an aggregator that could not be verified).'
+  label: claimed, one reliable and one weak third party
+  source: s-03, s-07
+- id: jw-06
+  fact: 'Chief executive conflict. Sacra names Isaac Oates; a 2026 search summary of newsroom pieces names Mike Seckler. Not resolved because the newsroom was not readable.'
+  label: conflict, unresolved
+  source: s-03, s-10
+- id: jw-07
+  fact: '2026 product and partner news, as reported in search summaries of company update pages: Justworks MCP (Model Context Protocol connection between an admin account and AI tools, 2026-07-16, for account administrators on professional employer organization and payroll plans), Electric.ai partnership (2026-08-04, IT provisioning at hire), Checkr integration (2026-10-19), Techstars partnership (2026-08-28), a brand campaign with agency Quality Meats (July 2026).'
+  label: claimed; pages themselves not opened
+  source: s-07, s-10
+- id: jw-08
+  fact: 'Hiring signal. 108 open roles on the board on 2026-11-19. Seven sit in a department called GTM Effectiveness: Associate GTM Engineer, Senior Manager Growth Marketing Automation and AI, Marketing Campaign Operations and Automation Manager, Marketing Operations Manager Funnel and Lifecycle, Senior GTM Technology Administrator, Senior Director GTM Planning and Analysis, Revenue Enablement Programs Manager. Also an AI enablement team being built (Senior Manager AI Enablement, two People-function AI engineers), a Senior Forward Deployed Engineer in Toronto and a Senior Security Engineer for AI.'
+  label: observed
+  source: s-02, s-06
+- id: jw-09
+  fact: 'A new general manager role for payroll is the owner of a payroll fiscal year 2027 plan (bookings, lifetime value, margin) and the company is hiring a pricing strategy lead and a monetization go-to-market product marketer, so payroll growth and pricing are active priorities.'
+  label: observed (posting text), inferred (priority)
+  source: s-06
+- id: jw-10
+  fact: 'Customer review picture. About 4.6 out of 5 across more than 1,100 reviews on G2; recurring themes of expensive, high fees (29 reviews each), payroll issues (29) and slow support (about 50). Trustpilot more negative. No price increase in 2026 documented.'
+  label: claimed by reviewers, aggregate counts only
+  source: s-09
+what_was_not_reached: justworks.com (every page returned HTTP 403 to curl and WebFetch), the Justworks MCP page, the newsroom, pricing page, careers page, LinkedIn, X, Glassdoor. No 2025 or 2026 financials.

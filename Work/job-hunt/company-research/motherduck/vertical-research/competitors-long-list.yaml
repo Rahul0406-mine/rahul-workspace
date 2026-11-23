@@ -1,0 +1,14 @@
+checked: '2026-11-14'
+note: All entries come from search excerpts or vendor comparison pages (interested sources); no rival page was read in full. Prices are not verified.
+competitors:
+- {name: Snowflake, offer: Enterprise cloud data warehouse with credit pricing; changed pricing on 2026-04-01 moving agent features to a separate credit schedule (per MotherDuck page), position: incumbent leader; MotherDuck itself says Snowflake fits multi-petabyte estates and deeper governance}
+- {name: Google BigQuery, offer: Serverless warehouse, on demand pricing by data scanned, position: incumbent; most direct "cost conscious" rival named by MotherDuck's alternatives page}
+- {name: Databricks SQL, offer: Lakehouse platform with SQL warehouses, position: incumbent; MotherDuck publishes a "Databricks alternatives for SQL analytics workloads" page}
+- {name: Amazon Redshift, offer: Amazon warehouse, position: incumbent, and now the parent of the company behind DuckDB if the acquisition closes}
+- {name: ClickHouse Cloud, offer: Column store for fast dashboards and streaming ingestion, position: closest rival for application facing analytics; MotherDuck says ClickHouse wins at petabyte streaming}
+- {name: Postgres based analytics (Neon, Supabase, pg_duckdb style), offer: Run analytics near the transactional database, position: adjacent; the MotherDuck home page links "Postgres is Full" content and a "vs Postgres" page, so the company sees it as a rival}
+- {name: Self hosted DuckDB on object storage, offer: Free, about 5 to 20 dollars a month by one blog estimate, position: the largest substitute; every user starts here}
+- {name: Firebolt, offer: Fast cloud warehouse for customer facing analytics, position: not checked, no current source read}
+- {name: Tinybird, offer: Real time analytics endpoints on ClickHouse, position: not checked}
+- {name: Hex, Omni, Sigma (business intelligence partners), offer: Front ends to the warehouse, position: partners and channels, not rivals; Omni appears in a case study quote and Sigma at the Data Outpost event}
+- {name: Open DuckDB hosting projects (OpenDuck), offer: Open source distribution of DuckDB, position: a Korean language blog reports its appearance; not read}

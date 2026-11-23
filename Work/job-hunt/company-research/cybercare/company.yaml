@@ -1,0 +1,42 @@
+company: CyberCare (cybercare.cc)
+checked: '2026-11-19'
+review_status: first pass, no independent review
+identity_check:
+  result: There are several companies named CyberCare. The one hiring is CyberCare of the Tesonet group, domain cybercare.cc, Lithuania.
+  not_this_company:
+  - cybercare.com: a United States staffing and professional services firm (cybersecurity, information technology, government and commercial), copyright CyberCare, Inc. Read 2026-11-19. Nothing on it mentions AI agents or Tesonet.
+  - CyberCare Health Network and other health or cyber namesakes appear in search; not related.
+  - cybercare.io and cybercare.ai redirect to a "lander" page (parked domains); not read further.
+  how_confirmed: The Ashby board named cybercare is where the posting lives; the posting text names Tesonet, NordVPN and Surfshark; cybercare.cc names the same clients and Tesonet as parent; the Ashby board lists the same Lithuanian cities and a Head of AI Labs wrote the blog on cybercare.cc.
+vertical: Customer care outsourcing for technology brands (live chat and email support teams) moving into AI customer support agents (agentic support platform). Standalone AI product is being launched per the posting.
+facts:
+- id: cy-01
+  fact: Describes itself as AI powered customer care blending automation with a human touch; sells an agentic customer support platform, custom AI assistants, automatic quality assurance of conversations, strategic insights, help center management and 24/7 customer success teams. Call to action is Book a demo. No pricing shown.
+  label: claimed, cybercare.cc homepage read 2026-11-19
+- id: cy-02
+  fact: Clients listed on the homepage are Nordlocker, NordVPN, Incogni, NordPass, Coveron, NordLayer, Surfshark, Heypolo, Saily, Zalgiris and Nexos.ai. Nearly all are Tesonet or Nord group siblings. The posting also names Oxylabs, which is not on the homepage list.
+  label: claimed, homepage and posting
+- id: cy-03
+  fact: Homepage numbers 2.5 million plus inquiries automated, 4.7 million plus resolutions a year, 85 percent satisfaction on AI handled chats, 300 plus customer success managers. Other sources give 4 million cases a year (blog, Village profile), 11 million (Wikipedia, a job post) and 15 million plus (a later job post). Figures conflict.
+  label: claimed, company; conflicting
+- id: cy-04
+  fact: Headcount 370 plus (posting), 450 plus (search result describing job posts and Village profile), more than 400 (Wikipedia 2025). Teams in Lithuania, Ukraine and the Philippines per a search result.
+  label: claimed, conflicting
+- id: cy-05
+  fact: Became a separate company in 2021 from Tesonet's customer service department and remains in the Tesonet ecosystem.
+  label: claimed, Wikipedia Tesonet entry via search summary; Wikipedia page itself not fetched
+- id: cy-06
+  fact: Head of AI Labs Karolis Valaika wrote on 2025-09-04 that the team built a generative AI chatbot in six weeks with four developers and one content manager, replacing earlier static chatbots that took nearly a year to build. Considered LangChain, LangGraph and the Model Context Protocol; final stack not stated; actual results not published.
+  label: observed (post read in full), content claimed
+- id: cy-07
+  fact: Chief executive Ina Bielske is credited with a post on 2025-09-16 on how AI is redefining customer care; no product named.
+  label: observed
+- id: cy-08
+  fact: A nexos.ai customer story (search result only, the page returned 403) says Nord Security partnered with CyberCare AI Labs on an agentic support platform with 75 percent of answers automated, up from about 40 percent, and 86 percent satisfaction. Vendor published, second hand.
+  label: claimed, not read directly
+- id: cy-09
+  fact: Ashby board shows ten open roles on 2026-11-19, including AI Agent Analyst (Vilnius, Kaunas), two Back-End Developers, a Product Designer for B2B and AI products published 2026-11-18, a Product Marketing Manager and Talent Acquisition Partner. All on site. Signals investment in the product.
+  label: observed
+- id: cy-10
+  fact: No funding round, revenue, profit figure or standalone product name found. As a Tesonet group company it is likely funded internally; that is inferred only.
+  label: not found / inferred

@@ -1,0 +1,18 @@
+checked: "2026-11-19"
+limit: "No product was tested. Gaps are inferred from the posting and public pages, not from use."
+gaps:
+  - id: uwt-g01
+    gap: "No outbound or intent system exists in the form the posting describes; it asks the hire to build one (Leadfeeder scoring, buying signals, sequences)."
+    label: "inferred from posting"
+  - id: uwt-g02
+    gap: "Trial activity, number usage and upsell or churn signals are not wired to the CRM; the posting asks for webhooks and alerts."
+    label: "inferred from posting"
+  - id: uwt-g03
+    gap: "Call and meeting transcripts are not mined for objections in the CRM."
+    label: "inferred from posting"
+  - id: uwt-g04
+    gap: "Business verification friction (registration, matching website and email) appears in one review as a reason to leave."
+    label: "claimed, one review"
+  - id: uwt-g05
+    gap: "Competitor comparison and buyer content is thin on the blog; list shows how-to and press topics only."
+    label: "inferred, bodies not read"

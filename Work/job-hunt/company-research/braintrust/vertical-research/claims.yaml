@@ -1,0 +1,13 @@
+checked: '2026-11-14'
+claims:
+- {id: bc-01, statement: 'The employer is braintrust.dev, the agent observability platform, not usebraintrust.com', source: 'bs-01 bs-03 bs-04', type: observed}
+- {id: bc-02, statement: 'The role is open and listed on 2026-11-14, published 2026-11-06, San Francisco, on site, United States address, no pay shown', source: 'bs-01 bs-04', type: observed}
+- {id: bc-03, statement: 'Posting asks 3+ years, SQL, dbt, shipped agents with real users, B2B go to market knowledge, building in public on X', source: bs-03, type: observed}
+- {id: bc-04, statement: 'Product has Observe, Evaluate, Discover, Loop; customers named Cloudflare, Pylon, Box, Notion, Replit, Graphite, Retool', source: bs-05, type: claimed}
+- {id: bc-05, statement: 'Starter free; Pro 249 dollars a month; Enterprise custom; startups get 6 to 12 months of Pro free; metered by data, scores and retention', source: bs-06, type: observed}
+- {id: bc-06, statement: 'Series B 80 million dollars at 800 million, February 2026', source: bs-08, type: claimed}
+- {id: bc-07, statement: '32 open roles; 22 are sales, marketing, recruiting or go to market operations; one remote role only', source: bs-04, type: observed}
+- {id: bc-08, statement: 'Langfuse joined ClickHouse in January 2026; Arize reportedly being acquired by Dynatrace in August 2026', source: 'bs-09 bs-10', type: claimed}
+- {id: bc-09, statement: 'Latest 15 blog posts are product and engineering; none is a customer story or sales post', source: bs-07, type: observed}
+- {id: bc-10, statement: 'Braintrust publishes its own comparison articles (Arize alternatives, Langfuse alternatives) on braintrust.dev/articles', source: bs-11, type: observed (URLs in results), content not read}
+- {id: bc-11, statement: 'The posting says the GTM team uses Braintrust itself', source: bs-03, type: claimed}

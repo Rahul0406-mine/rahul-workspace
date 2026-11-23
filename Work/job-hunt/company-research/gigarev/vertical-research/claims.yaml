@@ -1,0 +1,60 @@
+- id: gr-c01
+  claim: GigaRev is a services company building bespoke AI growth systems, not a software product
+  source: s-02
+  date: 2026-11-19
+  type: observed (own site, self-description)
+- id: gr-c02
+  claim: Lead focus is B2B; also serves B2C and ecommerce
+  source: s-02
+  date: 2026-11-19
+  type: claimed
+- id: gr-c03
+  claim: Role open now with apply-by-email active and no closed notice
+  source: s-01
+  date: 2026-11-19
+  type: observed
+- id: gr-c04
+  claim: Pay open to discussion; Bengaluru preferred, remote or hybrid; 3+ years or equivalent evidence
+  source: s-01
+  date: 2026-11-19
+  type: observed
+- id: gr-c05
+  claim: Named clients include Notion and Tarana Wireless
+  source: s-04
+  date: 2026-11-19
+  type: claimed (client names unverified by any client; Notion work described as database management and revenue operations)
+- id: gr-c06
+  claim: No quantified results anywhere on case studies, platform or the one article read
+  source: s-03, s-04, s-07
+  date: 2026-11-19
+  type: observed (absence on pages read)
+- id: gr-c07
+  claim: Platform has seven layers and eight standard agents with human approval points
+  source: s-03
+  date: 2026-11-19
+  type: claimed
+- id: gr-c08
+  claim: Small, hands-on startup; founder interviews finalists
+  source: s-05
+  date: 2026-11-19
+  type: claimed
+- id: gr-c09
+  claim: Day-90 goal is measurable gains plus reusable templates; US-stakeholder hours, client calls up to 2:00 PM US Eastern for some roles
+  source: s-01
+  date: 2026-11-19
+  type: observed
+- id: gr-c10
+  claim: Founder, team size, funding, headquarters and pricing are not public on pages read
+  source: s-02, s-05
+  date: 2026-11-19
+  type: observed (absence)
+- id: gr-c11
+  claim: GTM engineering agencies in 2026 cluster around Clay, n8n and RevOps with retainers from about 5,000 to 27,000 dollars a month
+  source: s-09
+  date: 2026-11-19
+  type: claimed, weak (competitor-authored excerpts)
+- id: gr-c12
+  claim: Nothing independent about GigaRev (reviews, press, registry) was found
+  source: s-08
+  date: 2026-11-19
+  type: observed (search yielded name collisions only)

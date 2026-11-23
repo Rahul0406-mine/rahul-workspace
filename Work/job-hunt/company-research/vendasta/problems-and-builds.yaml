@@ -1,0 +1,101 @@
+checked: '2026-11-14'
+ranking_rule: Rank is size plus impact, ties go to impact. Difficulty and Rahul experience never lower
+  a rank (decision 237). Scores are conditional stakes, not proven loss. Public absence is not internal
+  failure.
+problems:
+- rank: 1
+  id: P1
+  problem: 'Partner activation: many resellers may sign up but not reach live use of AI Employees, so
+    spend stays at or below the monthly minimum and the partner churns'
+  size: 5
+  impact: 5
+  evidence_label: inferred
+  evidence: Core revenue path is resale through 60,000+ partners (claimed); two AI Activation Strategist
+    roles and new onboarding products show activation is staffed (observed hiring, v-c13, v-c14)
+  rival_and_disproof: 'Rival explanation: activation is healthy and the roles are growth hires. Disproof:
+    partner level activation and minimum shortfall data. Not public.'
+- rank: 2
+  id: P2
+  problem: 'Renewal and churn triggers: with a minimum spend and 1 year contracts, falling usage may go
+    unnoticed until renewal if usage is not joined to billing and the customer record'
+  size: 4
+  impact: 5
+  evidence_label: claimed (posting names renewal and churn triggers) and inferred mechanism
+  evidence: Posting v-c04; pricing v-c07
+  rival_and_disproof: 'Rival: the data team already has this; posting may be a refresh. Disproof: an existing
+    trigger system.'
+- rank: 3
+  id: P3
+  problem: Competitive pressure from HighLevel and similar low entry price white label platforms may shrink
+    the Starter and Professional partner base
+  size: 5
+  impact: 4
+  evidence_label: claimed (both sides interested)
+  evidence: v-c16, v-c17
+  rival_and_disproof: 'Rival: Vendasta marketplace and local search depth defend the base. Disproof: partner
+    win loss data.'
+- rank: 4
+  id: P4
+  problem: Broken syncs between customer relationship management, marketing automation and billing may
+    hide errors from sellers until reps notice
+  size: 4
+  impact: 4
+  evidence_label: claimed (posting says fix before reps notice)
+  evidence: v-c04
+  rival_and_disproof: 'Rival: normal maintenance language. Disproof: sync error logs.'
+- rank: 5
+  id: P5
+  problem: Lead routing and scoring across partners, direct small businesses and enterprise franchise
+    buyers may use one process for different buying situations
+  size: 4
+  impact: 4
+  evidence_label: inferred
+  evidence: v-c04, v-c07 (custom enterprise tier)
+  rival_and_disproof: 'Rival: separate teams already exist. Disproof: routing rules.'
+- rank: 6
+  id: P6
+  problem: A new Boca Raton sales team (sales development, enablement, GTM engineering) may start with
+    no enrichment or sequencing standard
+  size: 3
+  impact: 3
+  evidence_label: inferred
+  evidence: v-c19
+  rival_and_disproof: 'Rival: the tools exist in Saskatoon. Disproof: onboarding documents.'
+- rank: 7
+  id: P7
+  problem: Public reach numbers disagree across company pages and the record, weakening trust for outside
+    buyers and recruits
+  size: 2
+  impact: 3
+  evidence_label: observed conflict
+  evidence: v-c06-conflict
+  rival_and_disproof: 'Rival: rounding and dates. Disproof: same date numbers.'
+build:
+  for: 'P1 and P2 (shared economic mechanism: usage against minimum spend; benefits not added together)'
+  name: Partner spend-to-minimum health ledger with routed intervention
+  what: Join billing spend, product usage and customer record into one weekly partner health score; flag
+    partners trending below the minimum or not live on any AI Employee; route an owner task (activation
+    strategist or account manager) with a reason; track whether the intervention changed spend.
+  current_workflow: unknown
+  inputs_access:
+    real_company_data: billing spend by partner, usage events, CRM accounts (requires employer access)
+    public_proxies: pricing page, product release notes, public partner stories
+    synthetic_events: labelled synthetic; proves only that rules run
+  hard: Defining live use per product, joining partner identity across billing and CRM, separating partners
+    who never started from those who stalled, causal evidence that outreach beats no outreach
+  decision_rule: 'Thresholds set from historical spend curves once real data exists; first version: no
+    qualifying spend in 30 days or spend under half the minimum for two cycles'
+  failure_modes: Wrong identity joins, marketplace spend that does not qualify counted as spend, alert
+    fatigue
+  baseline: unknown
+  stop_condition: Partner activation and minimum shortfall are already tracked and acted on with a better
+    system
+  learning_needed: CRM and billing data modelling, webhooks, an automation platform, SQL and a BI tool,
+    experiment design with a held-out group
+  tests:
+    commercial: Needs real data; evidence would show whether shortfall partners churn at renewal
+    policy: Compare against a simple no-usage-in-30-days rule
+    technical: Replay synthetic events identically; recover from failed syncs
+  selection_note: P3 ranks above P4 in impact order but is a market problem not addressable by one hire;
+    first proposal follows P1 and P2 because the role names renewal and churn triggers.
+  who_did_what: assistant proposal only; not Rahul work until he builds and can explain it

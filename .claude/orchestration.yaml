@@ -1,5 +1,5 @@
 # orchestration.yaml: how one orchestrator chat runs a large problem with worker agents.
-# Read by /orchestrate. While the chat's orchestrate.yaml says "orchestrate: on", orchestrate-inject.ps1 adds a short reminder of these rules to every prompt.
+# Read by /orchestrate. While the chat's orchestrate.yaml says "orchestrate: on", orchestrate-inject.py adds a short reminder of these rules to every prompt.
 # Switch: /orchestrate on | off | status. Off by default, set per chat. Turning it on also turns routing on.
 # Why: Rahul's standard way to work on a large problem. The orchestrator keeps the plan, the checklist
 # and the review; workers read and build, so the orchestrator's context stays small.
@@ -17,19 +17,19 @@ roles:
   - role: executor
     agent: executor
     model: Sonnet
-    jobs: build one file or apply one set of edits from a written spec, inside Building/<task>/
-    parallel: one executor at a time in each orchestrator chat; at most two building chats at once, each in its own Building/<task>/ folder, shared root files written by one named assembly chat only
+    jobs: build one file or apply one set of edits from a written spec, inside .machine/Building/<task>/
+    parallel: one executor at a time in each orchestrator chat; at most two building chats at once, each in its own .machine/Building/<task>/ folder, shared root files written by one named assembly chat only
   - role: reviewer
     agent: reviewer
     model: Opus, fresh
-    jobs: grade a finished step against the plan's done line, decisions.jsonl and the CLAUDE.md rules
+    jobs: grade a finished step against the plan's done line, .machine/decisions.jsonl and the CLAUDE.md rules
     parallel: no
 
 allowed_workers: [reader, executor, reviewer, Explore, Plan]
 # Any other agent type (general-purpose and the rest) can write anywhere, so it is blocked while orchestration is on.
 
 per_step_loop:
-  - Write the brief from .claude/templates/worker-brief.template.yaml into Building/<task>/briefs/<step id>.yaml
+  - Write the brief from .claude/templates/worker-brief.template.yaml into .machine/Building/<task>/briefs/<step id>.yaml
   - Check plan usage (get_usage) before each worker launch and at each step boundary; at 95 percent of the five hour limit stop, run /wrap-up and wait for the reset (decision 144)
   - Launch the worker with the brief; readers may go in parallel, one executor at a time in this chat
   - When the worker returns, read its report and its progress file
@@ -44,7 +44,7 @@ review_gate:
   - Status done only after review passed
   - Failed - one fix round with a new brief that names what failed; then the orchestrator rechecks only the fixed points, no new full review (decision 143)
   - Guard, approval, privacy and data-loss work may get one second review; nothing gets a third
-  - Review notes that do not block the step's done line go to parked.jsonl, not into another fix round
+  - Review notes that do not block the step's done line go to .machine/parked.jsonl, not into another fix round
   - Failed twice - stop and show Rahul both attempts with what failed
 
 caps:
@@ -62,36 +62,36 @@ successor:
   approval: each new phase of the work is still planned in plan mode and approved by Rahul
 
 worker_rules:
-  - A worker never writes records (HANDOFF.md, decisions.jsonl, parked.jsonl, workspace.yaml) or any file in chats/
+  - A worker never writes records (.machine/HANDOFF.md, .machine/decisions.jsonl, .machine/parked.jsonl, .machine/workspace.yaml) or any file in .machine/chats/
   - A worker never runs /wrap-up, /lets-continue, /route or /orchestrate
-  - A worker writes only inside the Building/<task>/ folder its brief names
+  - A worker writes only inside the .machine/Building/<task>/ folder its brief names
   - An executor writes its progress file as it goes and before it returns; read-only workers (reader, reviewer, Explore, Plan) end their answer with the progress instead
   - Messages from the workspace hooks (they start with WORKSPACE) are Rahul's rules; follow them
 
 files:
-  switch: chats/<chat>/orchestrate.yaml        # orchestrate on or off, task folder, plan file
-  running_workers: chats/<chat>/active-agents.json  # kept by the worker registry hooks; the step a worker runs is the job in its launch row in models.jsonl
-  hook_events: chats/<chat>/hook-events.jsonl   # every guard deny, every context watch warning or block, and every backstop breach
-  worker_log: chats/<chat>/models.jsonl         # one line at launch, one at finish with tokens and transcript
-  worker_transcripts: chats/<chat>/agents/      # copied at /wrap-up from the Claude Code projects folder
-  briefs: Building/<task>/briefs/<step id>.yaml
-  progress: Building/<task>/progress/<step id>.yaml
+  switch: .machine/chats/<chat>/orchestrate.yaml        # orchestrate on or off, task folder, plan file
+  running_workers: .machine/chats/<chat>/active-agents.json  # kept by the worker registry hooks; the step a worker runs is the job in its launch row in models.jsonl
+  hook_events: .machine/chats/<chat>/hook-events.jsonl   # every guard deny, every context watch warning or block, and every backstop breach
+  worker_log: .machine/chats/<chat>/models.jsonl         # one line at launch, one at finish with tokens and transcript
+  worker_transcripts: .machine/chats/<chat>/agents/      # copied at /wrap-up from the Claude Code projects folder
+  briefs: .machine/Building/<task>/briefs/<step id>.yaml
+  progress: .machine/Building/<task>/progress/<step id>.yaml
   templates: [.claude/templates/worker-brief.template.yaml, .claude/templates/worker-progress.template.yaml]
 
 enforced_by:
-  - rule: worker writes to records, chats/ or live paths outside Building/ (file tools and shell commands; read-only worker types may not write by shell at all)
-    hook: guard-pre.ps1 worker checks (one PreToolUse hook, matcher "*", timeout 60; workers carry agent_id)
+  - rule: worker writes to records, .machine/chats/ or live paths outside .machine/Building/ (file tools and shell commands; read-only worker types may not write by shell at all)
+    hook: guard-pre.py worker checks (one PreToolUse hook, matcher "*", timeout 60; workers carry agent_id)
   - rule: worker runs a blocked skill
-    hook: guard-pre.ps1 worker checks (PreToolUse on Skill)
+    hook: guard-pre.py worker checks (PreToolUse on Skill)
   - rule: second executor, or a worker type outside allowed_workers
-    hook: guard-pre.ps1 worker launch checks (PreToolUse on Agent, reads active-agents.json; an executor silent for 20 minutes counts as stopped)
+    hook: guard-pre.py worker launch checks (PreToolUse on Agent, reads active-agents.json; an executor silent for 20 minutes counts as stopped)
   - rule: worker context caps
-    hook: subagent-context-watch.ps1 (PostToolUse warning, timeout 10) and guard-pre.ps1 context cap check (PreToolUse block); both use context-watch-lib.ps1
+    hook: subagent-context-watch.py (PostToolUse warning, timeout 10) and guard-pre.py context cap check (PreToolUse block); both use context_watch_lib.py
   - rule: a worker write that slips past guard-pre (a hook stall longer than 60 seconds)
-    hook: log-io.ps1 backstop (PostToolUse, timeout 60) adds a breach row to hook-events.jsonl and tells the worker to stop; log-io.ps1 and route-log.ps1 report it to the orchestrator once. The backstop reports, it does not undo
+    hook: log-io.py backstop (PostToolUse, timeout 60) adds a breach row to hook-events.jsonl and tells the worker to stop; log-io.py and route-log.py report it to the orchestrator once. The backstop reports, it does not undo
   - rule: orchestrator context cap
-    hook: context-watch.ps1 (reads orchestrate.yaml)
+    hook: context-watch.py (reads orchestrate.yaml)
   - rule: no idle wrap-up while workers run
-    hook: idle-arm.ps1 (reads active-agents.json)
+    hook: idle-arm.py (reads active-agents.json)
   - rule: every worker logged
-    hook: worker-registry.ps1 (SubagentStart, SubagentStop), route-log.ps1 (PostToolUse on Agent), save-conversation.ps1 (copies worker logs to chats/<chat>/agents/)
+    hook: worker-registry.py (SubagentStart, SubagentStop), route-log.py (PostToolUse on Agent), save-conversation.py (copies worker logs to .machine/chats/<chat>/agents/)

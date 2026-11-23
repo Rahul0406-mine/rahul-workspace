@@ -1,0 +1,29 @@
+company: Wordsmith
+checked: '2026-11-14'
+role:
+  title: Senior GTM Engineer
+  department: GTM, team RevOps
+  reports_to: chief marketing officer (posting text); the person was not found
+  posting_id: aa12e108-7c0f-4fb4-bdba-9dc600d7d8b0
+  apply_url: https://jobs.ashbyhq.com/wordsmith/aa12e108-7c0f-4fb4-bdba-9dc600d7d8b0
+  title_class: core family title (GTM Engineer) with Senior prefix; first hire of a new function, so founding in substance though not in title
+status_now:
+  open: true
+  evidence: Ashby board interface queried 2026-11-14 16:19 UTC lists it, isListed true, published 2026-10-21
+  label: observed
+  apply_page: renders by script; form fields not read
+workplace:
+  ashby_workplace_type: OnSite
+  ashby_is_remote: false
+  verdict: onsite New York; no remote or hybrid wording; location does not reject (decision 207)
+  label: observed
+pay:
+  range: 170000 to 230000 US dollars (posting record; board pay field not re-read)
+  inside_accepted_band: above the 60K to 150K band at the top; accepted since any legitimate pay is accepted
+  label: observed in record
+eligibility:
+  india_remote: unknown
+  visa_sponsorship: not stated
+  label: unknown
+experience_gap: asks 5+ years building GTM systems; Rahul has none; clear gap
+other_board_roles: a second GTM role is open, GTM Legal Engineer in New York (452d8f49, published 2026-10-14); not assessed here

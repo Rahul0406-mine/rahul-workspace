@@ -1,0 +1,23 @@
+checked: '2026-11-14'
+note: 'Top problems; round one strongest case against, round two a different route. Evidence is thin; company data is private.'
+tests:
+- problem: 1. Outbound deliverability at scale is the hire's hardest and least visible constraint
+  round1: 'Against: lemlist sells a Deliverability Hub and warm-up and employs a team that already took outbound to 40 percent of signed MRR; the problem may be solved.'
+  round2: 'Route: reviews and rivals. Excerpts report spam placement despite warm-up and rivals claim a lead. All sources vendor affiliated. Posting asks for weekly inbox placement tests, which proves the work is needed, not that it fails.'
+  result: survives narrowed to a conditional risk; inferred
+- problem: 2. Outbound influence on other channels is unmeasured
+  round1: 'Against: Mixpanel, Hightouch and a team already track first email to first payment.'
+  round2: 'Route: posting. Twelve month goal is to measure influence against a control group, so it does not exist yet. Absence of the measure is stated by the employer.'
+  result: survives; observed need, inferred gap
+- problem: 3. Credit and add-on pricing may hurt trust and conversion
+  round1: 'Against: published prices, 14 day trial, 4.6 rating on thousands of reviews.'
+  round2: 'Route: pricing page read directly shows credits for emails, phones and signals plus conflicting trial and SMS statements; complaints in excerpts.'
+  result: survives, weakened; observed meters, inferred effect
+- problem: 4. Cheap rivals compress price in a crowded category
+  round1: 'Against: lemlist grew from 40M to about 50M within a year per sources.'
+  round2: 'Route: competitor list. Many comparison pages target lemlist by name. Revenue figures conflict so the growth rate is uncertain.'
+  result: survives, weakened; inferred
+- problem: 5. Funding claim on board record is wrong
+  round1: 'Against: Latka lists a 30M round.'
+  round2: 'Route: posting and Latka both say bootstrapped; the 30M is a 2021 secondary.'
+  result: replaced by a data quality correction; inferred

@@ -1,0 +1,59 @@
+checked: '2026-11-14'
+ranking_rule: size plus impact; ties to impact then size; evidence label shown, never changes rank (decision 237). Scores describe stakes if the problem is material, not demonstrated loss.
+problems:
+- {rank: '1', problem: 'Commercial systems and data from the former United States and United Kingdom companies may not agree, so a record, lead or account differs between tools and teams', size: '5', impact: '5', label: 'inferred from posting', claims: 'jv-04 jv-06 jv-07 jn-01', size_reason: 'Every commercial team and every stage of the funnel depends on the stack', impact_reason: 'Routing, forecast and reporting trust move revenue decisions; the posting itself names reporting leadership can act on without a caveat', disproof: 'Records already sync correctly and the role is routine upkeep'}
+- {rank: '2', problem: 'A rival with Uber distribution (SpotHero) may shift venue and airport demand in the United States while JustPark is still integrating', size: '5', impact: '5', label: 'claimed acquisition, inferred effect', claims: 'jv-14 jv-15 jn-04', size_reason: 'Main United States rival, same event and airport customers', impact_reason: 'Could change win rates on venue contracts and consumer demand', disproof: 'Deal does not close, or JustPark venue contracts lock demand'}
+- {rank: '3', problem: 'Event parking revenue follows event calendars and venue contracts, so pipeline timing and attribution for the Events team are hard to read', size: '4', impact: '5', label: inferred, claims: 'jv-07 jv-09 jv-22', size_reason: 'Events is one of the named account executive teams and the company origin in the United States', impact_reason: 'Forecast and hiring depend on it', disproof: 'Contracts are multi year and recurring'}
+- {rank: '4', problem: 'Three deals in about 20 months (merger, Oobeo, BigParking) leave products, customer lists and tools that must be consolidated', size: '4', impact: '4', label: observed deals, inferred effect, claims: 'jv-08 jv-09', size_reason: 'Several product lines and customer sets', impact_reason: 'Duplicate accounts, fragmented selling and unclear ownership of customers', disproof: 'Units run separately by design'}
+- {rank: '5', problem: 'Sales reps lose time on account research, record upkeep and call preparation', size: '4', impact: '4', label: 'employer claim, unverified', claims: 'jv-04 jn-09', size_reason: 'Whole commercial team', impact_reason: 'Selling time and ramp for new reps (four commercial roles opened on one day)', disproof: 'Tools exist and reps already use them'}
+- {rank: '6', problem: 'Discovery is moving to AI search and assistants, which could shift who holds the driver relationship before booking', size: '4', impact: '4', label: 'claimed company figures, inferred effect', claims: 'jv-13 jn-05', size_reason: 'Consumer acquisition for 14 million drivers', impact_reason: 'Channel cost and ownership of the booking', disproof: 'Bookings still complete in the app and AI referrals stay small'}
+- {rank: '7', problem: 'One brand serves two audiences (drivers in the United Kingdom and venue and property operators in the United States), which complicates message and ownership of accounts', size: '3', impact: '4', label: inferred, claims: 'jv-01 jn-08', size_reason: 'Brand and sales message across all lines', impact_reason: 'Confusion and misrouted leads', disproof: 'Audiences barely overlap'}
+- {rank: '8', problem: 'Consumer trust issues: occupied booked spaces, unclear refunds and fine complaints', size: '3', impact: '3', label: 'observed complaints, small excerpts', claims: 'jv-17 jv-18', size_reason: 'Large driver base', impact_reason: 'Rating and repeat use', disproof: 'Complaints mostly concern third party operators; score about 4.4'}
+- {rank: '9', problem: 'Public scale figures and funding differ by page and source', size: '2', impact: '3', label: 'observed conflicts', claims: 'jv-12 jv-16', size_reason: 'One trust signal', impact_reason: 'Weakens headline claims and outside comparison', disproof: 'Differences are dated or defined differently'}
+- {rank: '10', problem: 'The posting says remote within the United States while the board marks the job on site in Dallas', size: '2', impact: '3', label: 'observed conflict', claims: 'jv-03', size_reason: 'One role', impact_reason: 'Could change who can apply and slow hiring', disproof: 'Flag is a form default'}
+builds:
+- problem_rank: '1'
+  name: Commercial record reconciliation and routing audit
+  what_it_is: 'A read only audit that takes a sample of account and lead records exported from the customer relationship tool, matches duplicates and conflicting owners across the former two companies, lists broken routing paths, and produces a ranked clean up list with the field level conflicts shown.'
+  decision: 'Which records and routing rules to fix first, and which integrations to rebuild or retire'
+  current_workflow: 'unknown; the posting says the data layer is being built'
+  access: 'Level one: company Salesforce and data layer (needs company access). Level two: public data on JustPark venues and councils to build a synthetic example. Level three: synthetic records, labelled synthetic.'
+  hard: 'Duplicate detection across differently named accounts (venue, operator, council); deciding a single owner'
+  outputs: 'Ranked list of conflicts with evidence; routing map'
+  baseline: unknown
+  failure_modes: 'False merges; stale exports'
+  stop_condition: 'The data team already ships the shared account model'
+- problem_rank: '2'
+  name: Venue and airport win and loss signal tracker
+  what_it_is: 'Public monitor that records venue, stadium and airport parking announcements (who partners with JustPark, SpotHero, ParkWhiz, and when) from press releases, blogs and tenders, with date and source, and flags accounts where a rival announced a new partner.'
+  decision: 'Which venue accounts need a fast conversation after a rival move'
+  current_workflow: unknown
+  access: 'Level two: public pages. Level one: company win and loss data.'
+  hard: 'Finding all announcements; separating press from contract status'
+  outputs: 'Weekly list with sources'
+  baseline: unknown
+  failure_modes: 'Missed local news; duplicate counts'
+  stop_condition: 'Sales already tracks rival moves in the customer relationship tool'
+- problem_rank: '3'
+  name: Event calendar demand and pipeline timing view
+  what_it_is: 'Combine public event calendars at named venues with open deals by venue to show when pipeline should close ahead of the season; uses public data until company data is supplied.'
+  decision: 'When Events account executives should push for pre sold parking'
+  current_workflow: unknown
+  access: 'Level two: public event calendars; level one: deal data.'
+  hard: 'Matching events to venues; deal dates'
+  outputs: 'Calendar of opportunity windows'
+  baseline: unknown
+  failure_modes: 'Wrong venue matching'
+  stop_condition: 'Forecasting already uses event calendars'
+- problem_rank: '5'
+  name: Rep call preparation brief with human review
+  what_it_is: 'For one named account, draft a one page brief from public sources (venue facts, existing parking operator, recent news) with sources and gaps; a rep reviews before use; never sent externally. Evaluation by rep rating of accuracy.'
+  decision: 'Whether a briefed rep spends less time preparing'
+  current_workflow: unknown
+  access: 'Level two: public pages; level one: Salesforce history.'
+  hard: 'Accuracy of sources; rep adoption'
+  outputs: 'Brief with source links and accuracy log'
+  baseline: unknown
+  failure_modes: 'Wrong operator; stale news'
+  stop_condition: 'Reps already receive equivalent briefs'
+evidence_decision: 'No build is proposed as proven. Each depends on company data that is not public; level two builds use only public pages. Drafts only, nothing sent.'

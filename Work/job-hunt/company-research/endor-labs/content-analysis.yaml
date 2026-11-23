@@ -1,0 +1,25 @@
+checked: '2026-11-19'
+limit: Only the company blog and resource listing page was read (endorlabs.com/blog). LinkedIn, X, YouTube, podcasts and individual posts were not opened.
+blog:
+  source: https://www.endorlabs.com/blog
+  window: 2026-11-03 to 2026-11-18 (16 days, eight posts)
+  rate: about one post every two days; three posts on 2026-11-18
+  themes:
+  - AI static analysis how to guides (CI and pull requests, best practices, reachability for findings)
+  - Coding agent governance product launch (Sandbox Posture, 2026-11-18)
+  - Vulnerability research with named issues (Docker Sandboxes, an OpenJDK heap overflow)
+  - Partnership and recognition (OpenAI accelerated remediation 2026-11-12, Forrester Leader 2026-11-04)
+  label: observed
+resources:
+  ebooks_and_reports: four between 2026-08-11 and 2026-10-20
+  customer_stories: four between 2025-08-20 and 2026-07-08 (Cursor, Rubrik, Astronomer, Egnyte)
+  solution_briefs: four dated 2026-07-27 (software, financial services, connected products, SBOM Hub)
+  videos: four, the newest dated 2025-09-19
+  label: observed
+patterns:
+- Original research (vulnerability disclosures, benchmarks, risk explorer) works as a lead engine, alongside analyst recognition, which is typical for security buyers (inferred).
+- Customer stories are rare (about one a quarter) relative to the post rate, so social proof lags claims (inferred).
+- Video has gone quiet in the read window (observed).
+gaps_for_a_gtm_engineer:
+- No evidence read of how content reaches sales as signal (which readers, which accounts); the outside view cannot see it.
+- Comparison pages (Snyk alternatives) target rivals customers; routing that traffic into account plays is a systems task (inferred).

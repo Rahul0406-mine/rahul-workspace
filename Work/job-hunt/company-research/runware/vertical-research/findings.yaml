@@ -1,0 +1,321 @@
+company: Runware
+written: '2026-11-12'
+status: second pass, assistant written, review fixes applied 2026-11-12, not re-reviewed
+where_sources_agree:
+- finding: Runware and rival roundups claim low prices for selected open weight image models and compute configurations;
+    several repeat Runware’s own table. The evidence does not establish universal cheapest pricing. Other voices
+    offer limited positive experiences, not a matched price benchmark.
+  claims:
+  - vr-rw-02
+  - vr-rw-04
+  - vr-rw-09
+  - vr-rw-17
+  - vr-rw-23
+  - vr-rw-24
+  status: claimed; not measured
+  retrieval_state: snippet only (weakest cited claim)
+- finding: On closed frontier models Runware is near list price; savings depend on model mix.
+  claims:
+  - vr-rw-04
+  - vr-rw-30
+  status: claimed by one rival
+  retrieval_state: opened and read (weakest cited claim)
+- finding: fal is described as the speed and breadth benchmark by one rival roundup and one aggregator (vr-rw-11
+    and vr-rw-14, counted as one chain); fal's own about page calls itself the fastest platform for generative
+    media (company claim). Replicate's own about page now points to Cloudflare careers (observed, vr-rw-14
+    part).
+  claims:
+  - vr-rw-03
+  - vr-rw-11
+  - vr-rw-14
+  status: claimed (one chain of partial sources; vr-rw-14 praises breadth and day one releases and complains
+    of slow downloads, it does not claim speed)
+  retrieval_state: partial (weakest cited claim)
+- finding: Runware is described as wired in as one provider among several (Comfy Router, imgly, router sites,
+    a builder's script), from snippets and one read comment.
+  claims:
+  - vr-rw-13
+  - vr-rw-26
+  - vr-rw-27
+  status: claimed (vr-rw-26 and vr-rw-27 are snippet only)
+  retrieval_state: snippet only (weakest cited claim)
+where_everyone_is_blind:
+- blind_spot: No outside latency, uptime, quality or churn data; customer outcomes come only from Runware.
+  claims:
+  - vr-rw-09
+  - vr-rw-07
+  status: unknown
+  retrieval_state: opened and read (weakest cited claim)
+- blind_spot: Revenue, customer count, retention unknown; growth figures from an investor and a supplier.
+  claims:
+  - vr-rw-12
+  - vr-rw-16
+  status: unknown
+  retrieval_state: partial (weakest cited claim)
+- blind_spot: 'Review trail is thin: five G2 reviews (text unread), a Product Hunt page with a few reviews
+    (snippet), no Trustpilot or Capterra page in two searches, Reddit unreadable. Silence may mean few self
+    serve developers who write, or buyers who talk in private channels.'
+  claims:
+  - vr-rw-01
+  - vr-rw-18
+  - vr-rw-36
+  - vr-rw-37
+  status: inferred from absence
+  retrieval_state: partial (weakest cited claim)
+unbuilt_or_weakly_served_pains:
+- pain: Knowing price before a run across a huge catalogue (Playground estimate exists; programmatic estimate
+    not seen).
+  claims:
+  - vr-rw-05
+  - vr-rw-31
+  status: claimed
+  retrieval_state: partial (weakest cited claim)
+- pain: New model parameters and per model size rules through a unified schema.
+  claims:
+  - vr-rw-13
+  - vr-rw-27
+  status: two practitioners
+  retrieval_state: snippet only (weakest cited claim)
+- pain: Predictable capacity under shared queues.
+  claims:
+  - vr-rw-07
+  status: admitted in vendor docs
+  retrieval_state: opened and read (weakest cited claim)
+- pain: Output storage beyond seven days.
+  claims:
+  - vr-rw-06
+  status: claimed by one source
+  retrieval_state: opened and read (weakest cited claim)
+- pain: Trust that the named model is the model served; privacy of outputs.
+  claims:
+  - vr-rw-17
+  - vr-rw-28
+  status: customer statements about rivals
+  retrieval_state: snippet only (weakest cited claim)
+industry_beliefs:
+- belief: Lowest price per generation wins developers.
+  falsifier: Switchers return for speed, models or reliability; closed model traffic dominates volume.
+  evidence_for:
+  - vr-rw-02
+  - vr-rw-09
+  - vr-rw-23
+  - vr-rw-24
+  evidence_against:
+  - vr-rw-04
+  - vr-rw-14
+  - vr-rw-30
+  status: contested
+  retrieval_state: snippet only (weakest cited claim)
+- belief: Owned hardware gives a durable cost edge.
+  falsifier: Rivals match open model prices on rented GPUs (WaveSpeed and Segmind publish similar GPU style
+    pricing; fal lists H100 as low as 2.49 against Runware 3.95 on demand).
+  evidence_for:
+  - vr-rw-03
+  - vr-rw-32
+  evidence_against:
+  - vr-rw-33
+  - vr-rw-34
+  status: claimed by Runware and investor; unknown
+  retrieval_state: partial (weakest cited claim)
+- belief: One API for every modality is what buyers want.
+  falsifier: Buyers pick best of breed or add routers.
+  evidence_for:
+  - vr-rw-11
+  - vr-rw-31
+  evidence_against:
+  - vr-rw-13
+  - vr-rw-26
+  status: contested
+  retrieval_state: snippet only (weakest cited claim)
+- belief: Switching is mechanical.
+  falsifier: Vendor specific request format makes leaving costly.
+  evidence_for:
+  - vr-rw-09
+  - vr-rw-24
+  evidence_against:
+  - vr-rw-10
+  - vr-rw-27
+  status: contested
+  retrieval_state: snippet only (weakest cited claim)
+- belief: Day zero model launches win developer attention.
+  falsifier: Developers choose by price and reliability after launch week; launch posts get no discussion.
+  evidence_for:
+  - vr-rw-15
+  evidence_against:
+  - vr-rw-22
+  status: unknown
+  retrieval_state: partial (weakest cited claim)
+solutions_argued:
+- solution: Open model plus custom model volume deals (serverless, reserved capacity).
+  argued_for: Runware lists H100 at 3.95 an hour on its own pricing page. fal lists H100 at 4.50 (Runware about
+    12 percent lower), but fal's 'as low as' H100 rate is 2.49, below Runware's on-demand 3.95 (Runware reserved
+    as low as 2.45). Open image prices are close (0.003 per megapixel at fal against 0.0013 per image quoted
+    for Runware, units differ). Serverless is new (October 2026).
+  argued_against: Missing fal run, streaming, realtime; fal and Replicate have more mature serverless; the
+    price gap at list is 12 percent for H100 and reverses against fal 'as low as' rates.
+  claims:
+  - vr-rw-04
+  - vr-rw-08
+  - vr-rw-32
+  - vr-rw-33
+  status: claimed
+  retrieval_state: partial (weakest cited claim)
+- solution: Migration offer (skill, credits, 43 percent saving).
+  argued_for: Cuts switching effort; comparison pages are findable.
+  argued_against: Saving figure is Runware's; rival Replicate gotchas and lock in unknown.
+  claims:
+  - vr-rw-09
+  - vr-rw-10
+  status: claimed
+  retrieval_state: partial (weakest cited claim)
+adversarial_test:
+  method: Skeptical investor against each selected problem and each argued solution. Two rounds each, assistant
+    alone; no reviewer yet. Evidence for is evidence that supports the investor case against; evidence against
+    is evidence that weakens it.
+  selected_problems_defined:
+  - id: stalled-evaluations
+    statement: Developers who sign up for Runware do not reach real production use; the posting names first
+      calls and stalled evaluations.
+    affected_actor: Runware sales and growth team and the buyer evaluating the API
+    workflow_step: arrival to first value to qualification
+    company_facts: Posting signals in opportunity.yaml and board.yaml (problem table, inferred); cause and
+      severity unknown
+    status: hypothesised, not observed
+    rival_explanations:
+    - model fit
+    - closed model price at list (vr-rw-04, vr-rw-30)
+    - capacity errors (vr-rw-07)
+    - per model size errors (vr-rw-27)
+    - hidden new model parameters (vr-rw-13)
+    evidence_that_would_disprove: A split of stalled evaluations by reason, from permitted data, showing most
+      stall for model, price or capacity reasons
+    selection: selected in the earlier analysis; the full problem inventory is in the analysis stage, not in
+      this folder
+  - id: thin-usage-data
+    statement: The public trail is too thin to tell whether usage data exists in enough volume to score anything.
+    affected_actor: the builder of any scoring system
+    workflow_step: qualification
+    company_facts: tracker traffic only (vr-rw-16); no revenue or customer count
+    status: hypothesised, not observed
+    rival_explanations:
+    - data exists but is private
+    - data is plentiful because growth is fast (vr-rw-12)
+    evidence_that_would_disprove: A count of sign ups and first calls from permitted data
+    selection: selected in the earlier analysis; inventory outside this folder
+  rounds:
+  - target: stalled-evaluations
+    round: 1
+    case_against: Stalls come from model fit, closed model price parity, capacity errors or per model size
+      errors, which scoring cannot fix.
+    evidence_for:
+    - vr-rw-04
+    - vr-rw-30
+    - vr-rw-07
+    - vr-rw-27
+    - vr-rw-13
+    evidence_against:
+    - vr-rw-17
+    - vr-rw-05
+    what_changed: Problem split by reason before any scoring idea; the listed causes exist but no claim shows
+      they cause stalls.
+    result: 'Holds in part: rival explanations are real, none is measured.'
+  - target: stalled-evaluations
+    round: 2
+    case_against: Runware already sees its own funnel; an outsider adds nothing.
+    evidence_for:
+    - vr-rw-15
+    - vr-rw-12
+    evidence_against:
+    - vr-rw-16
+    - vr-rw-37
+    what_changed: Marked as unknown whether Runware already has the system; no claim answers it.
+    result: Unknown; neither side has evidence.
+  - target: thin-usage-data
+    round: 1
+    case_against: There may be too little usage to score.
+    evidence_for:
+    - vr-rw-16
+    - vr-rw-37
+    evidence_against:
+    - vr-rw-12
+    - vr-rw-15
+    what_changed: Tracker traffic of about 316 thousand visits a month (vr-rw-16, estimate) is the only volume
+      figure; growth claims are the investor and a supplier.
+    result: Unknown; no volume figure from Runware.
+  - target: thin-usage-data
+    round: 2
+    case_against: Even if usage exists, access to it may not be permitted.
+    evidence_for: []
+    evidence_against: []
+    what_changed: No claim in this folder bears on data access; this stays a question for the people who would
+      grant access.
+    result: Unknown; no evidence for or against exists in this folder.
+  solution_rounds:
+  - target: open-and-custom-model-volume-deals
+    round: 1
+    case_against: 'Rivals can match the price: fal lists H100 at 4.50 (Runware 3.95, about 12 percent lower)
+      and fal "as low as" 2.49 is lower than Runware on demand; WaveSpeedAI matches closed model prices.'
+    evidence_for:
+    - vr-rw-33
+    - vr-rw-34
+    - vr-rw-04
+    evidence_against:
+    - vr-rw-32
+    - vr-rw-03
+    what_changed: 'The line "rivals cannot match H100 3.95" is replaced by the actual gap: about 12 percent
+      at list, reversed against fal as low as rates; TokLab uses the same 4.50 fal figure copied from Runware.'
+    result: 'Holds in part: the edge is real at list but narrow.'
+  - target: open-and-custom-model-volume-deals
+    round: 2
+    case_against: Serverless is new and lacks features fal has; mature rivals win large builders.
+    evidence_for:
+    - vr-rw-08
+    - vr-rw-06
+    - vr-rw-07
+    evidence_against:
+    - vr-rw-32
+    - vr-rw-09
+    what_changed: Narrowed to volume buyers with custom models who accept missing features; no customer shown.
+    result: Holds for general buyers; survives for custom model volume buyers, unproven.
+  - target: migration-offer
+    round: 1
+    case_against: The 43 percent saving is Runware own figure for fal switchers only.
+    evidence_for:
+    - vr-rw-09
+    - vr-rw-04
+    - vr-rw-33
+    evidence_against:
+    - vr-rw-17
+    - vr-rw-23
+    - vr-rw-24
+    what_changed: Saving stays labelled claimed; per megapixel against per image units noted.
+    result: 'Holds: saving claimed, not verified.'
+  - target: migration-offer
+    round: 2
+    case_against: Own request format makes leaving costly, so switching is not mechanical.
+    evidence_for:
+    - vr-rw-10
+    - vr-rw-27
+    evidence_against:
+    - vr-rw-08
+    - vr-rw-09
+    what_changed: Lock in claim rests on one page not reachable now; migration guide and skill lower entry
+      friction for fal users only.
+    result: Partial; lock in unproven, Replicate switching not covered.
+  outcome: 'Narrow: thesis survives for volume buyers with open or custom models. This research does not support
+    scoring; the first question is to split stalled evaluations by reason from permitted data.'
+limits:
+- Reddit text only as search snippets.
+- G2 review text and Faun page unread.
+- Forbes and two Hacker News pages could not be fetched on retry.
+- Sources mostly rivals, routers or the company; customer voices are few and several anonymous.
+- Nothing tested with buyers; Rahul's step.
+- Stage similarity is based on the limited founded-year and product-unit criteria used by this list, not verified
+  funding or headcount parity. Benchmark claims are not independent measured comparisons.
+closure_update:
+  checked_at: '2026-11-12'
+  summary: Serverless migration limitations confirmed in current documentation; five G2 entries have mixed
+    product scope. No universal closed-model price conclusion.
+  reading_copy: Work/job-hunt/master_docs/runware.md
+  limits: Public retrieval and bounded analysis only; no buyer interviews, private operating data, production
+    test or whole-study approval.

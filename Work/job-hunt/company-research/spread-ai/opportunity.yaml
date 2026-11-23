@@ -1,0 +1,36 @@
+company: SPREAD AI
+checked: '2026-11-19'
+role:
+  title: GTM Engineer (f/m/d)
+  department: Marketing (careers page label); sits between Business Development and Revenue Operations
+  reports_to: Head of Revenue (posting text)
+  posting_id: spread-gmbh.jobs.personio.de/job/2884561
+  apply_url: https://spread-gmbh.jobs.personio.de/job/2884561/apply
+  title_class: core title (GTM Engineer)
+status_now:
+  open: true, probable
+  evidence: Employer page fetched 2026-11-19 shows no closed notice and two Apply buttons linking to /job/2884561/apply; the role is also listed on the company careers page the same day. The apply form itself was not opened, so form fields and any work authorization question were not read. Posting date is not shown; the board record first saw it 2026-11-15.
+  label: observed
+workplace:
+  stated: Berlin (Hybrid), full-time, permanent employee
+  company_wide_note: careers page says hybrid in Berlin, fully remote, or up to 90 days roaming in the European Union, but the role itself is listed hybrid only
+  location_rule: Location never rejects a role. Hybrid in Berlin is a fact to resolve, not a rejection.
+  label: observed
+pay:
+  salary: not stated ("We pay competitively")
+  benefits: annual learning budget, workation options, Deutschlandticket budget, Urban Sports Club, 30 vacation days plus one volunteering day, lunch at the Berlin office three times a week
+  band_check: unknown, cannot be checked against 60K to 150K
+  label: observed
+years_and_skills_asked:
+  years: 2 to 4 years in business-to-business go-to-market as a business development representative, sales development representative, growth or sales operations hire
+  must_have: meetings booked yourself; automations in Clay, n8n, Zapier or Make that others relied on; something shipped with Claude Code, Cursor, Codex or similar; Salesforce at working level; experiment habit; fluent German and English
+  strong_plus: SQL or Salesforce query language, Python or TypeScript, Salesforce admin, Salesloft, Apollo or HubSpot, selling to automotive or engineering software buyers, side project or LinkedIn presence that creates demand
+  proof_of_work_asked: yes in effect, a 3-hour work sample and "something you shipped"
+  label: observed
+blockers_and_unknowns:
+- Fluent German is listed as must-have because most outreach goes to German engineering leaders. Rahul's German level is not in the evidence read here; this is a possible hard blocker, not a rejection. Label: observed requirement, fit unknown.
+- India eligibility: unknown. No source read states visa sponsorship or remote from outside the European Union.
+- The role asks for prior business development or sales development work with booked meetings; Rahul has no such record in the evidence read here. Possible gap, unassessed.
+hiring_process: 30-minute call, 3-hour work sample on own time, two or three interviews, references, under a month (posting); careers page says six steps in two to three weeks ending with a founder meeting (observed, slight mismatch)
+contact_named_in_posting: a recruiter name and recruiting@spread.ai appear in the posting. No outreach is made or recommended in this pass.
+application_status: applications are deferred; nothing drafted.

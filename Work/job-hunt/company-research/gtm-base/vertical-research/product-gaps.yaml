@@ -1,0 +1,7 @@
+checked: "2026-11-19"
+note: "GTM Base is a services agency, so these are service and delivery gaps, not product gaps. All inferred from limited evidence."
+gaps:
+  - {id: gb-g01, gap: "No public case studies with numbers", evidence: "observed absence on the Clay listing; own site not read", size: "large"}
+  - {id: gb-g02, gap: "No reviews on its main discovery channel", evidence: "observed, Clay directory shows no reviews", size: "large"}
+  - {id: gb-g03, gap: "No visible productized offer, repeatable template or public tool the agency owns", evidence: "inferred, not seen", size: "medium"}
+  - {id: gb-g04, gap: "No public content explaining its method, found in sources read", evidence: "unknown, homepage and blog not reached", size: "medium"}

@@ -1,66 +1,93 @@
-# qualify-lead.yaml: the Job Hunt pipeline that decides whether one lead is worth working on.
-# Run after Rahul picks a lead from the radar. It writes the qualified lead file and adds a row to the application tracker.
-# Follows .claude/templates/pipeline.template.yaml version 2.
-
 name: qualify-lead
 project: job-hunt
-version: 1
-updated: 2026-10-21
+version: 2
+updated: '2026-11-11'
 purpose: Check one lead against the target (title, location, remote fit) and record a go or no-go verdict with sources.
 trigger: Rahul names a lead from the radar, gives a digest line, or gives a link to a posting.
 upstream_pipelines:
-  - radar
+- radar
 inputs:
-  - {name: Lead source, path: Work/job-radar/leads.json or a digest line or a link Rahul gives (one of them), required: true, made_by: radar}
-  - {name: Job Hunt document, path: .claude/docs/job-hunt.md, required: true, made_by: Rahul}
+- name: Lead source
+  path: Work/job-hunt/job-radar/leads.json or a digest line or a link Rahul gives (one of them)
+  required: true
+  made_by: radar
+- name: Job Hunt document
+  path: .claude/docs/job-hunt.md
+  required: true
+  made_by: Rahul
 responsible: main session
 skills: []
 tools: []
 templates:
-  - .claude/templates/qualified-lead.template.yaml
+- .claude/templates/qualified-lead.template.yaml
 steps:
-  - name: Open the posting
-    done_by: main session
-    reads:
-      - Work/job-radar/leads.json
-    does: Open the real posting from the lead link and read the title, location, remote type, pay and requirements as the company states them.
-    writes: []
-    check: The posting was opened and its title, location and remote type are noted with the link.
-  - name: Check the title
-    done_by: main session
-    reads:
-      - .claude/docs/job-hunt.md
-    does: Accept only GTM Engineer or Founding GTM Engineer titles (decision 122), in the forms leads.py title_ok accepts (GTM Engineer, GTM Engineering, Go-to-Market Engineer, with Founding in front, plus a location or remote note). A senior, lead, staff, head, manager or other prefixed title fails the check.
-    writes: []
-    check: The title is one of the accepted forms, or the lead is marked fail with the reason.
-  - name: Check location and remote fit
-    done_by: main session
-    reads:
-      - .claude/docs/job-hunt.md
-    does: Compare the location and remote type with the target (remote preferred, anywhere in the world, India on site and hybrid dropped, remote roles from India-based companies kept).
-    writes: []
-    check: Remote type and location are recorded from the posting, and the fit against the target is stated in one line.
-  - name: Fill the qualified lead file
-    done_by: main session
-    reads:
-      - .claude/templates/qualified-lead.template.yaml
-    does: Fill the template with sources, red flags, pay (or not stated), contacts with evidence tiers, and a verdict of go or no-go with the reason.
-    writes:
-      - Work/applications/opportunities/<company>.yaml
-    check: Every template field is filled, every claim has a source link, and the verdict has a reason.
-  - name: Add the tracker row
-    done_by: main session
-    reads:
-      - Work/applications/opportunities/<company>.yaml
-      - .claude/templates/application-tracker.template.yaml
-    does: Add one row to the application tracker with status qualified for a go verdict, or dropped for a no-go verdict.
-    writes:
-      - Work/applications/tracker.yaml
-    check: The tracker has one row for this company whose id matches tracker_row in the lead file.
+- name: Open the posting
+  done_by: main session
+  reads:
+  - Work/job-hunt/job-radar/leads.json
+  does: Open the real posting from the lead link and read the title, location, remote type, pay and requirements
+    as the company states them. Keep the complete description and distinguish employer publication date from curator
+    issue date. Record whether the text was actually reviewed. Record the location shown on the live listing header and mark any conflict with the lead source. If no employer board or careers page exists (check the company site and its sister sites), record that, mark the copy unconfirmed and cap application priority at low.
+  writes: []
+  check: The posting was opened and its title, location and remote type are noted with the link.
+- name: Check the title
+  done_by: main session
+  reads:
+  - .claude/docs/job-hunt.md
+  does: Accept only GTM Engineer or Founding GTM Engineer titles (decision 122), in the forms leads.py title_ok
+    accepts (GTM Engineer, GTM Engineering, Go-to-Market Engineer, with Founding in front, plus a location or remote
+    note). A senior, lead, staff, head, manager or other prefixed title fails the check.
+  writes: []
+  check: The title is one of the accepted forms, or the lead is marked fail with the reason.
+- name: Check location and remote fit
+  done_by: main session
+  reads:
+  - .claude/docs/job-hunt.md
+  does: Record workplace and country eligibility with source quotes. Remote is preferred; onsite roles remain in
+    scope under decision 207. Keep sponsorship, authorization and remote exceptions verified or unknown. Location
+    alone never produces no-go.
+  writes: []
+  check: Company appeal, India remote eligibility, candidate readiness and priority are recorded separately; no
+    location-only rejection.
+- name: Check candidate readiness and application instructions
+  done_by: main session
+  reads:
+  - .claude/docs/job-hunt.md
+  - Work/job-hunt/positioning/08-evidence-log.md
+  does: Map degree, experience, coding and shipped-work requirements to confirmed evidence, gap or unknown. Inspect
+    required application materials, channel and restrictions. Do not infer personal competence from agent-generated
+    work.
+  writes: []
+  check: Every claimed qualification has evidence; missing facts remain unknown; application route and uninspected
+    fields are explicit.
+- name: Fill the qualified lead file
+  done_by: main session
+  reads:
+  - .claude/templates/qualified-lead.template.yaml
+  does: Fill the template with current source evidence, separate eligibility and readiness fields, and go, needs
+    clarification or no-go. Hard exclusions need a stated rule; location alone cannot reject. Preserve unknowns.
+  writes:
+  - Work/job-hunt/company-research/<company>/opportunity.yaml
+  check: Every template field is filled, every claim has a source link, and the verdict has a reason.
+- name: Add the tracker row
+  done_by: main session
+  reads:
+  - Work/job-hunt/company-research/<company>/opportunity.yaml
+  - .claude/templates/application-tracker.template.yaml
+  does: Add the tracker row as qualified, needs clarification or dropped according to the supported verdict. A proposed
+    next stage is not completed work.
+  writes:
+  - Work/job-hunt/tracker.yaml
+  check: The tracker has one row for this company whose id matches tracker_row in the lead file.
 output:
-  - {path: Work/applications/opportunities/<company>.yaml, format: yaml, versioned: false}
-  - {path: Work/applications/tracker.yaml, format: yaml, versioned: false}
+- path: Work/job-hunt/company-research/<company>/opportunity.yaml
+  format: yaml
+  versioned: false
+- path: Work/job-hunt/tracker.yaml
+  format: yaml
+  versioned: false
 approval: none, because nothing leaves the workspace.
-failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed. If the posting is gone, record the lead as dropped with that reason.
-done_when: The qualified lead file exists with a verdict and the tracker has a row with status qualified or dropped.
-evidence: Work/applications/opportunities/<company>.yaml and the matching tracker row.
+failure_and_retry: Same failure twice, stop and show Rahul both attempts with what failed. If the posting is gone,
+  record the lead as dropped with that reason.
+done_when: The opportunity and tracker agree, uncertainties are explicit, and no location-only exclusion occurred.
+evidence: Work/job-hunt/company-research/<company>/opportunity.yaml and the matching tracker row.

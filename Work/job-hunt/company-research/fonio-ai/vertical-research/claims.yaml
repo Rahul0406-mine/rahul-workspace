@@ -1,0 +1,19 @@
+checked: '2026-11-19'
+claims:
+- {id: fo-c01, claim: The GTM Engineer role is open now, evidence: 'observed, board isListed true 2026-11-19, published 2026-08-18', source: s-01}
+- {id: fo-c02, claim: The role is onsite in Vienna with relocation, not remote, evidence: 'observed, workplace type OnSite and text say Vienna; location label says Remote (conflict)', source: s-01}
+- {id: fo-c03, claim: Pay is 65K to 95K euros (header) or 80K to 100K euros (description) plus equity, evidence: observed, conflicting, source: s-01}
+- {id: fo-c04, claim: Native level German is a must-have, evidence: observed, source: s-01}
+- {id: fo-c05, claim: fonio.ai is a Vienna based AI phone and messaging agent platform for small and medium businesses, evidence: observed, source: 's-03, s-07'}
+- {id: fo-c06, claim: 17 million dollar seed round at 140 million dollars valuation in June 2026 led by 20VC, evidence: 'claimed by company, matched by independent outlets', source: 's-05, s-07'}
+- {id: fo-c07, claim: More than 10 million dollars annual recurring revenue in under 12 months, evidence: 'claimed, self-reported, unaudited', source: 's-06, s-07'}
+- {id: fo-c08, claim: 14.2 million euros annual recurring revenue and about 12,000 customers at end September 2026, evidence: 'claimed, founder interview write-up, one source', source: s-09}
+- {id: fo-c09, claim: Posting says 10 to 20 million dollars in about 8 weeks, evidence: 'claimed, not matched by any other source (release says 10 million in August; OMR says 14.2 million euros end September)', source: s-01}
+- {id: fo-c10, claim: Customer count is 7,000 or 10,000 or 12,000, evidence: claimed, conflicting by date and source, source: 's-03, s-05, s-06, s-09'}
+- {id: fo-c11, claim: Net revenue retention slightly below 100 percent, evidence: 'claimed, one article, quoted from company', source: s-07}
+- {id: fo-c12, claim: Outbound email infrastructure of 2,000 domains failed once because servers died and metrics were unverified, evidence: 'claimed by the chief executive in an interview', source: s-09}
+- {id: fo-c13, claim: 88 postings are open on the board on 2026-11-19, evidence: observed, source: s-01}
+- {id: fo-c14, claim: More than 450 partners with 15 to 35 percent lifetime revenue share, evidence: 'claimed, third party only', source: s-08}
+- {id: fo-c15, claim: No free trial, 30 day money-back guarantee, evidence: observed, source: s-04}
+- {id: fo-c16, claim: Rivals include HappyRobot, Vapi, Retell, Synthflow, Parloa and incumbents, evidence: 'claimed by press and analyst; not tested', source: 's-07, s-08'}
+- {id: fo-c17, claim: Headcount is about 40 (June), 60 or 80 (August), target 130 to 150, evidence: claimed, conflicting, source: 's-05, s-06'}

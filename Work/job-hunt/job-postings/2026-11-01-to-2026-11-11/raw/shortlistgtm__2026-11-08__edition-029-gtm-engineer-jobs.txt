@@ -1,0 +1,226 @@
+TITLE: Edition 029: GTM Engineer Jobs
+DATE: 2026-11-08
+URL: https://shortlistgtm.substack.com/p/edition-029-gtm-engineer-jobs
+AUDIENCE: everyone
+
+
+48 new roles · 21 disclose compensation · 11 are remote
+Every net-new GTM engineering role since our  [https://shortlistgtm.substack.com/p/edition-028-gtm-engineer-jobs] last edition
+ went out on Wednesday, curated by hand: five worth a closer look up top, then the complete roundup organized by the work they own.
+Hiring a GTM engineer?
+ The Shortlist is run by  [https://gtmengineersearch.com] GTM Engineer Search
+. We help companies define the role they actually need and meet a vetted shortlist within 14 days — technical assessments and a 90-day retention guarantee included.
+Every new GTM engineering role, every Wednesday and Sunday — curated by hand. Subscribe free to get the next edition in your inbox.
+What a GTM engineer gets paid, filtered to your role
+How much money do GTM engineers get paid?
+To answer this question, we've published a page based on years of job postings.  [https://gtmengineersearch.com/gtm-engineer-salary] GTM Engineer Salary
+ draws on the past 12 months of postings we track. This gives us definitive, data-grounded compensation ranges. For example, a US GTM engineer posting has a $160K median, with a p25 and p75 of $135K and $185K, respectively, based on 947 eligible job postings.
+On this page, you can filter by title level, years required, work mode, employer type, state and the tools a posting names (Clay, Salesforce, n8n, Claude Code + 16 more, matched on any or all of them). Some interesting insights emerge from the filters: for example, years required alone moves the median from $150K for 2–3 years to $212K for 10+.
+If you're weighing an offer or asking for a raise, the same filters show what employers post for a role like yours.
+Each job included in the entire data set (~10k) was enriched, filtered and classified by our custom jobs pipeline. We shared what this looks like in  [https://shortlistgtm.substack.com/p/edition-013-gtm-engineer-jobs] Edition 013
+, although it has gone through several iterations since then. This data is based on publicly available job postings, rather than self-reported and -selected data which may have some bias.
+With that in hand, here are this edition's five highlighted roles.
+Highlighted roles
+ [https://jobs.ashbyhq.com/Perplexity/3b523d3a-23bd-4887-8e3c-239d14d66b06] Member of Technical Staff (GTM Engineer, Growth)
+ @  [https://perplexity.ai] Perplexity
+ · 
+$180K–$270K
+ · San Francisco, CA or New York, NY · Growth GTM engineer for PLG-to-enterprise systems
+Perplexity's growth engineer turns first-party usage of Computer and Enterprise into account-level signals, which means mapping "users and workspaces to accounts" and publishing the results as models that sales uses for scoring and routing. Revenue Operations runs Salesforce, CPQ and routing, and the engineer works with those tools "as a consumer and integrator, not an admin," shipping production code alongside product engineers.
+ [https://job-boards.greenhouse.io/anthropic/jobs/5464234008] Data Engineer, GTM Systems
+ @  [https://anthropic.com] Anthropic
+ ($50B Series H / Investors: Temasek, NTT Venture Capital) · 
+$270K–$345K salary
+ · San Francisco, CA, New York, NY or Seattle, WA · GTM data foundations and intelligence engineer
+Anthropic's GTM Systems data foundations team treats go-to-market data "as a product and a platform": one entity-resolved record per company, attributes "defined once," and scores and AI-generated attributes "held to the same quality bar as any other source." Anthropic's earlier highlights in  [https://shortlistgtm.substack.com/p/edition-009-gtm-engineer-jobs] Edition 009
+ and  [https://shortlistgtm.substack.com/p/edition-010-gtm-engineer-jobs] Edition 010
+ built and governed GTM agents, while this role owns the company data that sellers, operators and analysts work from.
+ [https://apply.workable.com/j/2914336E28] GTM Engineer
+ @  [https://justpark.com] JustPark
+ (Series B / Investors: ITOCHU Corporation) · Remote — US · Agentic GTM systems builder across RevOps and sales
+JustPark names what this engineer does not own, leaving the data layer to the data team and configuration to a Salesforce administrator "so you are not the ticket queue." The engineer builds internal agents and tracks their accuracy, adoption and time saved, so "a degrading agent is caught by you rather than reported by a frustrated rep."
+ [https://jobs.lever.co/logz/55b2afb6-9b40-4e34-a2f7-f5821177e19b] GTM Engineer – Marketing
+ @  [https://logz.io] Logz.io
+ ($23M Series E / Investors: General Catalyst, Pitango VC) · Tel Aviv, Israel · Marketing automation and AI workflows builder for ABM
+Logz.io puts its GTM engineer inside marketing, building HubSpot programs, AI agents for account research and event follow-up, and scoring "on fit and intent, not size or badge scans." Salesforce, the sales process and forecasting stay with RevOps, and the engineer owns "everything up to the handoff," including deciding with RevOps when an account passes to sales.
+ [https://job-boards.greenhouse.io/crexi/jobs/4751623005] GTM Automation Engineer
+ @  [https://crexi.com] Crexi
+ (Series C) · 
+$110K–$150K base (Playa Vista, California)
+ · Los Angeles, CA · AI-driven GTM automation and data-integration builder
+Crexi's marketplace records searches, listing views, saved properties and auction participation, and this engineer combines that activity with CRM, enrichment and Gong data into scores and Slack alerts for reps. The engineer also owns production health through monitoring, retries and "evaluation sets for LLM outputs," and the posting asks for "simpler rules" wherever AI does not improve the outcome.
+New roles
+Pipeline & growth systems
+ [https://jobs.ashbyhq.com/parameter/2a8315d6-4ec3-4868-ac1c-a3c72c6c9caa] GTM Engineer
+ @  [https://parameter.ai] Parameter
+ · 
+$120K–$200K base
+ · San Francisco, CA · Founding · Founding GTM builder for security startup
+ [https://jobs.ashbyhq.com/Discern/e2479db3-8ffb-4e60-9400-c679ac9b4f45] GTM Engineer
+ @  [https://discern.com] Discern
+ (Pre-seed / Investors: Walkabout Ventures) · 
+$140K–$165K salary
+ · United States · Outbound systems and deliverability builder
+ [https://grnh.se/um5k14r97us] GTM Engineer
+ @  [https://atticor.ai] Atticor
+ · 
+$140K–$160K base
+ · Remote · Senior · Full-stack growth engineer for legal lead acquisition
+ [https://career.kameleoon.com/en/jobs/8660833-junior-gtm-engineer-growth-ai-remote] Junior GTM Engineer – Growth & AI (Remote)
+ @  [https://kameleoon.com] Kameleoon
+ · 
+CA$75K–CA$90K total cash
+ · Remote — Canada · Junior · AI-powered outbound and RevOps automation builder
+ [https://www.linkedin.com/jobs/view/4487736855] GTM Engineer (Remote)
+ @  [https://bettercontact.rocks] BetterContact
+ · 
+$2.5K–$3.5K/month
+ · Remote · GTM automation builder for Clay/n8n product-led growth
+ [https://jobs.ashbyhq.com/luminovo/2268b4c7-5804-47d3-8bd6-eb9f98ab0829] GTM Engineering Intern | Revenue Operations (d/f/m)
+ @  [https://luminovo.com] Luminovo
+ ($11.1M Seed / Investors: La Famiglia, Chalfen Ventures) · 
+€2.7K–€3.2K/month base
+ · Munich, Germany · Intern · Outbound automation and signal-generation builder
+ [https://job-boards.greenhouse.io/fleetio/jobs/5282148007] GTM Systems Engineer
+ @  [https://fleetio.com] Fleetio
+ ($450M Series D / Investors: Elephant, Goldman Sachs Alternatives) · Remote · Outbound GTM systems and automation operator
+ [https://careers.factorial.com/job_posting/crm-gtm-automation-specialist-global-expansion-256952] CRM & GTM Automation Specialist - Global Expansion
+ @  [https://factorialhr.com] Factorial
+ ($150M Series D / Investors: General Catalyst, Atomico) · Barcelona, Spain · Clay-driven GTM automation and RevOps builder
+ [https://montopay.com/career-in-monto/] GTM Engineer
+ @  [https://montopay.com] Monto
+ ($9M Seed / Investors: ICON - Israel Collaboration Network, Room40 Ventures) · Tel Aviv, Israel · AI-agent GTM automation builder with outbound ownership
+ [https://jobs.ashbyhq.com/runtrellis/cecb37d5-0b96-40bd-87f3-ebb2140145e7] GTM Engineer
+ @  [https://runtrellis.com] Trellis AI
+ ($500K Pre-seed) · San Francisco, CA · Outbound automation and pipeline generation builder
+ [https://www.360factors.com/careers/gtm-engineer/] GTM Engineer
+ @  [https://360factors.com] 360factors (Pvt.) Ltd.
+ · Karachi, Pakistan · Founding · GTM automation and enrichment builder for regulated B2B SaaS
+ [https://apply.workable.com/valsoft-corp/j/289B919E15] GTM Engineer - Growth & Sales Development - AASI
+ @  [https://aspiresoftware.com] Aspire Software
+ · Lebanon · Outbound growth and sales automation engineer
+ [https://www.linkedin.com/jobs/view/4487048669] GTM Engineer
+ @  [https://dirac.software] Dirac Trading Group
+ · London, UK · Outbound automation and buyer-matching builder
+ [https://www.linkedin.com/jobs/view/4487517239] GTM Engineer Intern – Growth & Automation
+ @  [https://firstops.dev] FirstOps
+ · 
+INR 20K/month
+ · Bengaluru, India · Intern · AI-native growth automation builder and campaign executor
+ [https://www.linkedin.com/jobs/view/4485061487] Senior GTM Engineer - B2B Outbound & Email Deliverability
+ @  [https://goodspace.ai] GoodSpace AI
+ · Noida, India · Senior · B2B outbound and email deliverability systems engineer
+ [https://www.linkedin.com/jobs/view/4486389509] Growth Marketer & GTM Engineer - Tickpop
+ @  [https://tickpop.com] Tickpop
+ · Colombo, Sri Lanka · Growth marketer and GTM automation builder
+ [https://www.anchorsprint.com/careers/gtm-engineer/] GTM Engineer
+ @  [https://anchorsprint.com] Anchor Sprint
+ · Shah Alam, Malaysia · AI sourcing automation builder for client procurement
+AI automation & internal tools
+ [https://jobs.gem.com/productboard/am9icG9zdDrFg9_6wgyO86zOcY8VFSvy] GTM Engineer
+ @  [https://productboard.com] Productboard
+ ($125M Series D / Investors: Tiger Global Management, Kleiner Perkins) · 
+$150K–$180K base (San Francisco area)
+ · San Francisco, CA · AI-driven GTM automation and systems builder
+ [https://www.zoominfo.com/careers?gh_jid=8893345002] GTM Engineer (Professional Services)
+ @  [https://zoominfo.com] ZoomInfo
+ · 
+$86K–$135K base (United States)
+ · Waltham, MA · Customer-facing GTM solutions and automation consultant
+ [https://www.pubnub.com/company/careers?gh_jid=8349130] Senior GTM Engineer
+ @  [https://pubnub.com] pubnub
+ ($65M Series E / Investors: The Raine Group, HPE Growth) · 
+PLN 12K–PLN 22K/month
+ · Remote — Poland · Senior · AI-powered GTM automation and internal tools engineer
+ [https://grnh.se/0kheaui14us] GTM Engineer
+ @  [https://poka.io] Poka Inc.
+ ($24.8M Series B / Investors: McRock Capital, Leclerc family) · Québec City or Montréal, Canada · Founding · Founding GTM AI and automation systems builder
+ [https://grnh.se/kfvt8ljc3us] GTM Engineer, marketing (f/m/d)
+ @  [https://apaleo.com] Apaleo
+ ($21.1M Series B / Investors: redalpine, PSG Equity) · Munich, Germany · Agentic marketing systems and campaign intelligence builder
+ [https://ats.rippling.com/fello-careers/jobs/4af8fa08-a7c1-4d04-9607-12bc98c88b40] Staff Software Engineer, GTM AI Platform
+ @  [https://fello.ai] Fello
+ ($25M Series A / Investors: Ben Rubenstein, Javelin Venture Partners) · Remote — India · Staff · Staff data architect and AI platform engineer
+ [https://careers.innovamat.com/jobs/8676244-gtm-operations-engineer] GTM Operations Engineer
+ @  [https://innovamat.com] Innovamat
+ ($21.4M Series A / Investors: 10X Investments, Kibo Ventures) · Sant Cugat del Vallès, Spain · Operations systems and integration engineer
+ [https://join.com/companies/imago-images/16909256-gtm-engineer-ai-agents-and-automation-f-m-d?pid=e65242534431eadcb0c9] Go-to-Market Engineer – Revenue Operations (f/m/d)
+ @  [https://imago-images.de] IMAGO
+ · Berlin, Germany · Founding · AI agents and GTM automation builder for RevOps
+ [https://elmotms.elmotalent.com.au/careers/elmotalent/job/view/987] GTM Engineer
+ @  [https://elmosoftware.com.au] ELMO Software
+ · Sydney, Australia · Outbound automation and AI workflows builder
+ [https://jobs.ashbyhq.com/claylabs/7d362dfe-02b5-48a6-bce3-67f9de9724d0] GTM Engineer - CX
+ @  [https://clay.com] Clay
+ · New York, NY · Post-sale CX automation and GTM systems builder
+ [https://www.linkedin.com/jobs/view/4485800208] GTM Engineer
+ @  [https://getsriai.com] SriAI Revenue Engine
+ · Bengaluru, India · GTM implementation and revenue workflow engineer
+ [https://www.linkedin.com/jobs/view/4485009722] AI-Powered GTM Automation Engineer
+ @  [https://sttrinity.com.au] St Trinity Property Group
+ · Davao City, Philippines · AI-driven GTM automation and agent builder
+Revenue architecture, data & leadership
+ [https://jobs.ashbyhq.com/vibe/191fe79b-55a3-454d-bedd-86d690417340] VP, GTM Operations & Programs
+ @  [https://vibe.co] Vibe.Co
+ ($50M Series B / Investors: Elaia, Hedosophia) · 
+$275K–$350K base (New York, NY)
+ · New York, NY · Executive · GTM operations and programs executive building AI-enabled revenue systems
+ [https://job-boards.greenhouse.io/gomotive/jobs/8930955002] Senior Manager GTM Analytics
+ @  [https://gomotive.com] Motive
+ ($150M Venture round / Investors: AllianceBernstein, Kleiner Perkins) · 
+$217K–$271K (San Francisco, California) / $207K–$259K (U.S. metropolitan areas: New York City Area and Seattle, WA) / $188K–$235K (Other locations in the United States)
+ · Multiple locations · GTM analytics product and data modeling leader
+ [https://job-boards.greenhouse.io/mavenclinic/jobs/8932349002] Director, GTM Operations & Architecture
+ @  [https://mavenclinic.com] Maven Clinic
+ ($125M Series F / Investors: Icon Ventures, General Catalyst) · 
+$204K–$230K base
+ · New York, NY · Director · Hands-on Salesforce and GTM systems architect-operator
+ [https://www.amazon.jobs/en/jobs/10557828/sr-worldwide-specialist-signal-activation-data-ai-gtm] Sr. Worldwide Specialist - Signal Activation , Data & AI GTM
+ @  [https://aws.amazon.com] Amazon Web Services (AWS)
+ · 
+$163K–$220K base (USA, CA, Mountain View) / $148K–$200K base (USA, CA, San Diego) / $163K–$220K base (USA, CA, San Francisco) / $148K–$200K base (USA, GA, Atlanta) / $148K–$200K base (USA, MA, Boston) / $163K–$220K base (USA, NY, New York) / $148K–$200K base (USA, TX, Austin) / $148K–$200K base (USA, TX, Dallas) / $148K–$200K base (USA, VA, Arlington) / $148K–$200K base (USA, WA, Seattle)
+ · Multiple locations · Senior · AI-native signal activation and GTM campaign operator
+ [https://www.klaviyo.com/careers/jobs/8044943003?gh_jid=8044943003] Lead Technical Project Manager, GTM Systems
+ @  [https://klaviyo.com] Klaviyo
+ · 
+$132K–$198K base (United States)
+ · Boston, MA · Lead · GTM systems program leader driving AI-enabled delivery
+ [https://delight.ai/careers?gh_jid=8895609002] GTM Engineer
+ @  [https://sendbird.com] delight.ai
+ · 
+$150K–$170K salary (San Francisco Bay market)
+ · San Mateo, CA · AI-enabled sales operations and GTM systems builder
+ [https://mplc.careers.hibob.com/jobs/fb07659b-6853-478f-bc06-ecff991a09c5] GTM Data Operations Engineer
+ @  [https://mplc.com] MPLC
+ (Private equity / Investors: Tenzing) · 
+$85K–$100K base
+ · Remote — US · GTM data pipeline builder for US account sourcing and enrichment
+ [https://mplc.careers.hibob.com/jobs/1859bfb6-b5f9-46bd-857a-0ff5db4eb9d1] Principal GTM Data Operations Engineer
+ @  [https://mplc.com] MPLC
+ (Private equity / Investors: Tenzing) · 
+£65K–£75K salary
+ · Remote — UK · Principal · Player-coach GTM data platform and automation leader
+ [https://jobs.ashbyhq.com/chamelio/0b67084c-b184-4cfc-bf89-b9692d9c4ef7] GTM Engineer
+ @  [https://chamelio.ai] Chamelio
+ ($3.5M Seed) · Remote — US · Salesforce-centered GTM systems and automation builder
+ [https://job-boards.greenhouse.io/keepersecurity/jobs/4478638009] GTM Systems Manager
+ @  [https://keepersecurity.com] Keeper Security, Inc
+ (Private equity / Investors: Summit Partners) · Remote — US · Manager · Salesforce GTM systems and RevOps builder
+ [https://jobs.ashbyhq.com/blp-digital/fa2ab058-e9b1-436e-ad2f-1d9b46a7b5ef] GTM Engineer
+ @  [https://blp.digital] BLP
+ · Munich or Cologne, Germany · GTM automation and RevOps systems builder
+ [https://careers.konicaminoltaus.com/careers-home/jobs/14419] Sr. Marketing Data & GTM Engineer
+ @  [https://konicaminolta.us] Konica Minolta Business Solutions U.S.A., Inc.
+ · Ramsey, NJ · Senior · Marketing data and GTM analytics engineer
+ [https://jobs.ashbyhq.com/pergolux/d5f2db82-79bc-4d62-b295-e87a7166315b] GTM Engineer - Sales Automation and Analytics Management
+ @  [https://pergolux.de] PERGOLUX
+ · Berlin, Germany · Sales automation and revenue operations builder
+ [https://jobs.ashbyhq.com/pergolux/1ce72725-c069-43c5-9736-18dde7fdb8f5] GTM Engineer - Sales Operations CRM Management
+ @  [https://pergolux.de] PERGOLUX
+ · Berlin, Germany · Multi-market RevOps systems and integration builder
+Hiring a GTM engineer?
+ The Shortlist is run by  [https://gtmengineersearch.com] GTM Engineer Search
+. We help companies define the role they actually need and meet a vetted shortlist within 14 days — technical assessments and a 90-day retention guarantee included.
+Want your open role featured in a future edition? Email joe@gtmengineersearch.com.
+And if this edition was useful, forward it to someone hiring or job-hunting in GTM.
+ [https://shortlistgtm.substack.com/?gtme=gtme-issue:261c3809-9450-4842-9143-552470b698c1] ​

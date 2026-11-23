@@ -1,0 +1,60 @@
+company: Belle.ai
+legal_names: Belle Inc. (site and posting); BelleTorus Corporation (press release, funding and government
+  records); Belle Europe SAS (French subsidiary, employer on the posting)
+checked: '2026-11-19'
+identity:
+  verified_from_own_site: true
+  what_it_is: 'Dermatology artificial intelligence company: explainable AI for skin, hair and nail health,
+    built around one dermatology world model'
+  vertical: Health technology, clinical dermatology software for healthcare providers, public health and
+    research
+  hq: Cambridge, Massachusetts, United States (245 First Street, Riverview II, 18th Floor)
+  other_offices: Toulouse, France; Hanoi, Vietnam; posting also names Indonesia
+  source: https://belle.ai (page source and content interface at content.belle.ai, read 2026-11-19)
+  label: observed
+  name_collisions:
+  - Belle AI, Tel Aviv retail demand forecasting company (different company, not this one)
+  - Bell.AI (different spelling, support and sales operations company)
+  - The Shortlist posting and the LinkedIn posting both resolve to the dermatology company because the
+    posting text names Belle Inc and Belle Europe SAS in Toulouse
+products:
+- name: BelleOne
+  what: Clinical platform, reference text and images for healthcare professionals
+- name: Hair.ai
+  what: Hair and scalp tracker
+- name: Acne.ai
+  what: Image based acne tracking with standardized severity scores
+- name: Belle Research
+  what: Enterprise and research collaboration through an application programming interface
+- name: BelleLens
+  what: Listed, no description
+- name: BellePro (press release 2024)
+  what: Smartphone app for professionals, comparable reference images for more than 1,600 conditions
+customers_claimed:
+- Dana-Farber Cancer Institute
+- Institut Jules Bordet
+- ARPA-H
+- University Medical Center El Paso
+- Community Health Clinic of Maui
+- Urban Health Plan of New York
+- three French community health professional groups (Sud toulousain, Pays d'Arles, Venissieux Saint-Fons)
+scale_claimed:
+  publications: 34 listed in the content interface, 2019 to 2026
+  patents: '14'
+  ai_modules: 20+
+  clinical_studies: '4'
+  countries: 50+
+  compliance: HIPAA, GDPR, SOC 2 Type II (listed, no certificate read)
+funding:
+  seed: '7.5 million dollars (yespress and VCBacked profiles, date conflicts: 2021 or 2022)'
+  government: 3.5 million dollar ARPA-H contract, October 2023 (press release headline, index only)
+  label: claimed, third party profiles, not read in full
+leadership:
+  ceo: Ly Tran (third party profiles, search summary; not on the home page content read)
+  label: claimed
+headcount: unknown
+activity_2026:
+- Dubai Derma (September 2026)
+- EADV Vienna 30 September to 3 October 2026
+- Dana-Farber visit (September 2026)
+- content interface last updated 2026-10-22

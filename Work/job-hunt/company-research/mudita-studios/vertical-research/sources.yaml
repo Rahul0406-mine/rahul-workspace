@@ -1,0 +1,187 @@
+company: Mudita Studios
+category: venture studio (company builder), now describing itself as AI native; hybrid attached to a venture
+  fund
+checked_at: '2026-11-12'
+queries:
+- tool: tavily
+  query: Mudita Studios venture studio GeekWire
+  result: 8 results; GeekWire 2024 article on the Seattle studio, two Yahoo Finance fund releases, Tavily company
+    record, buildmudita.com, muditavp.com/studios, CB Insights fund page, LinkedIn company page
+- tool: tavily
+  query: Mudita Studios Glassdoor OR X OR YouTube OR review
+  result: 10 results; Tavily company record, Superscout record (lists X handle mudita_studios), LinkedIn, fund
+    releases, idea page; no Glassdoor page for Mudita Studios; results for a Polish electronics company named
+    Mudita and for X Corp were off topic and discarded
+- tool: tavily
+  query: reddit venture studio worth it equity founders experience
+  filter: reddit.com
+  result: 8 results; r/Venture_Studios, r/Entrepreneurs, r/venturecapital, r/Entrepreneur, r/startups, r/StartUpIndia,
+    r/ausbusiness, r/ycombinator; none names Mudita
+- tool: tavily_map
+  query: buildmudita.com/research
+  result: 40 pages listed, including ten research reports, kill-log, studio company pages, demo-day, get-acquired
+- tool: predecessor searches
+  query: Mudita, venture studio category, studio failure, equity, studio vs accelerator
+  result: Predecessor logged no query text; pages listed below were the result. Treated as secondhand.
+pages:
+- id: S01
+  url: https://buildmudita.com/research
+  kind: 'company research index (interested: the studio publishes it)'
+  retrieval: opened and read (reopened 2026-11-12)
+  note: Ten reports, 9 of 10 published; claims one self-reported survey is behind almost every 'studios outperform'
+    statistic.
+- id: S02
+  url: https://buildmudita.com/research/04-state-of-the-studio
+  kind: company research report
+  retrieval: opened and read (reopened 2026-11-12, passages selected by query; predecessor read the first half)
+- id: S03
+  url: https://buildmudita.com/research/08-equity-equation
+  kind: company research report
+  retrieval: opened and read (passages selected by query, 2026-11-12); predecessor had not read it
+- id: S04
+  url: https://buildmudita.com/research/10-ai-native-studios
+  kind: company research report with a table of other AI native studios
+  retrieval: opened and read (passages selected by query, 2026-11-12); predecessor had not read it
+- id: S05
+  url: https://buildmudita.com/research/02-born-in-a-studio
+  kind: company research report
+  retrieval: opened by predecessor (first half); not reopened. Cited only through the research index and report
+    04.
+- id: S06
+  url: https://www.geekwire.com/2024/google-vet-leads-new-startup-studio-in-seattle-spinning-out-b2b-software-companies
+  kind: trade press (GeekWire)
+  retrieval: 'opened and read (2026-11-12): extraction tool returned passages (Konig, Pioneer Square Labs desk,
+    Official AI, Momentum Collective, 95 percent line); a direct fetch returned 403; independent reviewer confirmed
+    the other details on the full page'
+- id: S07
+  url: https://finance.yahoo.com/news/detroit-based-mudit-venture-partners-120000324.html
+  kind: paid press release by the fund
+  retrieval: snippet read
+- id: S08
+  url: https://finance.yahoo.com/news/detroit-based-mudita-venture-partners-204000106.html
+  kind: paid press release by the fund (Fund II)
+  retrieval: snippet read
+- id: S09
+  url: https://news.ycombinator.com/item?id=34414215
+  kind: Hacker News thread, 'Is a venture studio right for you?' (2023-01-18)
+  retrieval: opened and read (excerpt via extraction tool, then the full comment tree through the Hacker News
+    API, 2026-11-12)
+- id: S10
+  url: https://www.reddit.com/r/Entrepreneurs/comments/1t4u5wh/has_anyone_actually_used_a_venture_studio_to
+  kind: Reddit thread
+  retrieval: 'unverified: snippet read in search; page fetch failed again on retry 2026-11-12 (extraction tool)'
+- id: S11
+  url: https://www.reddit.com/r/venturecapital/comments/1apmnrj/
+  kind: Reddit thread named by predecessor
+  retrieval: 'inaccessible: extraction tool fetch failed on 2026-11-12; predecessor read it, so its content
+    is not cited here without a reopen'
+- id: S12
+  url: https://www.reddit.com/r/startups/comments/1sus83n/
+  kind: Reddit thread named by predecessor
+  retrieval: 'inaccessible: extraction tool fetch failed on 2026-11-12; not cited'
+- id: S13
+  url: https://www.reddit.com/r/startups/comments/nt4k76/considering_using_a_venture_builder_startup_studio
+  kind: Reddit thread (2021-06)
+  retrieval: snippet read
+- id: S14
+  url: https://www.reddit.com/r/Venture_Studios/comments/1on0t9f/venture_studio_vs_accelerator_vs_incubator_vs
+  kind: Reddit thread by an unnamed poster describing studio models
+  retrieval: snippet read
+- id: S15
+  url: https://tavily.com/knowledge/company/0cO5dbroH5Pe
+  kind: company directory record (aggregator)
+  retrieval: snippet read
+- id: S16
+  url: https://superscout.co/investor/mudita-studios
+  kind: investor directory record (aggregator; publisher of report 04's cited studio list)
+  retrieval: snippet read; names an X handle mudita_studios, refuted by S20 (account does not exist)
+- id: S17
+  url: https://buildmudita.com
+  kind: company home page
+  retrieval: opened and read by prior second reviewer on 2026-11-12 (99 percent line); not reopened in this
+    continuation
+- id: S18
+  url: Venture Studio Forum newsletter 'Fatal Flaws'; Crain's 2024-03-08; Forum Ventures raise page; Meta3Ventures
+    blog; AINAD post; Start.vc release; TFSF release; Waveup listicle
+  kind: predecessor sources
+  retrieval: read partly by predecessor; URLs not recorded in the notes; not reopened; no claim in claims.yaml
+    rests only on these, except where marked secondhand
+- id: S19
+  url: https://www.discury.com (digest)
+  kind: digest
+  retrieval: 'inaccessible: 404 for predecessor'
+- id: S20
+  url: https://x.com/mudita_studios
+  kind: X profile named in an investor directory
+  retrieval: 'opened in Chrome 2026-11-12: account does not exist'
+- id: S21
+  url: https://x.com/search?q=%22Mudita%20Studios%22&f=live
+  kind: X search
+  retrieval: 'opened and read: one post only, a third party event listing Kayan Mishra as venture capitalist
+    at Mudita Studios, 118 views; live results only'
+- id: S22
+  url: https://www.youtube.com/results?search_query=%22Mudita+Studios%22
+  kind: YouTube search
+  retrieval: 'opened and read: only the fund channel Mudita Venture Partners, 24 subscribers, interviews with
+    2 to 382 views; no studio channel; videos not watched'
+- id: S23
+  url: https://www.glassdoor.com/Search/results.htm?keyword=Mudita%20Studios
+  kind: Glassdoor search
+  retrieval: 'opened and read: no company page, jobs or reviews for Mudita Studios; matches were unrelated
+    firms'
+- id: S24
+  url: https://buildmudita.com/studio/kill-log
+  kind: company page
+  retrieval: 'opened and read: Nothing published yet'
+- id: S25
+  url: https://buildmudita.com/studio/team
+  kind: company team page
+  retrieval: opened and read
+- id: S26
+  url: https://buildmudita.com/research/06-innovation-graveyard
+  kind: company research report
+  retrieval: not opened
+- id: S27
+  url: https://www.reddit.com/r/venturecapital/comments/16otl55/anyone_have_experience_as_a_venture_studio
+  kind: Reddit thread (2023-09-21), source of vr-ms-20
+  retrieval: 'unverified: snippet read in search; fetch failed on reviewer attempt and on retry 2026-11-12'
+- id: S28
+  url: https://www.reddit.com/r/ausbusiness/comments/1tpscsi/i_got_tired_of_watching_nontechnical_founders_get
+  kind: Reddit thread (2026), source of vr-ms-22; a rival studio's own ask me anything post
+  retrieval: 'unverified: snippet read in search; fetch failed on reviewer attempt and on retry 2026-11-12'
+- id: S29
+  url: https://muditastudios.com/idea-generation
+  kind: company page (idea review and reward steps), source of vr-ms-23
+  retrieval: opened and read (2026-11-12, extraction tool passages; steps 3 and 4 and the 5.0 percent founders
+    stock line seen)
+- id: S30
+  url: https://hacker-news.firebaseio.com/v0/item/34414215.json
+  kind: Hacker News API record of S09, used to attribute comments
+  retrieval: 'opened and read (2026-11-12): tchock23 comment 34422744 holds the 40 percent statement; thruflo
+    comment 34421581 holds the compromised from day one line'
+closure_retrievals:
+- url: https://buildmudita.com/research
+  checked_at: '2026-11-12'
+  result: 'Index read: report 03 is coming soon, nine reports published. Earlier unread-report list incorrectly
+    treated 03 as published.'
+  tool: public web search or page extraction
+- url: https://buildmudita.com/research/07-kill-fast-scale-smart
+  checked_at: '2026-11-12'
+  result: Validation model read through methodology and assumptions; final bibliography truncated. Not evidence
+    that Miles predicts outcomes.
+  tool: public web search or page extraction
+- url: https://buildmudita.com/research/02-born-in-a-studio
+  checked_at: '2026-11-12'
+  result: First approximately 7,000 characters read; performance and selection-bias passages, not full report.
+  tool: public web search or page extraction
+- url: https://buildmudita.com/research/06-innovation-graveyard
+  checked_at: '2026-11-12'
+  result: First approximately 7,000 characters read; failure-selected sample, not category-wide survival estimate.
+  tool: public web search or page extraction
+- url: https://buildmudita.com/research/09-exit-by-design
+  checked_at: '2026-11-12'
+  result: First approximately 7,000 characters read; exit attribution and undisclosed-price limits, not full
+    report.
+  tool: public web search or page extraction
+closure_stop_rule: Targeted decision-relevant public checks completed. Protected pages and private operating
+  data remain bounded; no broad repeat search or account creation.

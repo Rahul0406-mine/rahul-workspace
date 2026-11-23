@@ -1,0 +1,388 @@
+name: recommended-final-company-study-contract
+version: 1
+tags:
+- recommended final pipeline and workaround
+status: Recommended version; independent review and retrospective checks are required before delivery. Prospective
+  effectiveness remains unproven.
+authority: Companion contract for explicitly selected recommended-final pipelines only. Existing pipelines, reports
+  and source studies remain unchanged.
+reference_method: Adapted from the exported GTM Checklist, Miro workshops, existing five research models and reviewed
+  three-company corrections. Founder-launch tasks are not instructions to launch a product.
+execution:
+  run_directory: Work/job-hunt/company-research/<company>/recommended-final/<run>
+  new_run_rule: Choose a new descriptive run name. Never overwrite an existing run. A retry writes a new numbered
+    revision and a new run-manifest revision naming the active artifact paths. All stages consume only paths in
+    that manifest.
+  initial_manifest: run-manifest.yaml
+  manifest_required_fields:
+  - company
+  - run
+  - tags
+  - purpose
+  - historical_or_current
+  - reference_sources
+  - artifacts
+  - stage_verdicts
+  - open_decisions
+  - supersedes_manifest
+  artifact_entry_fields:
+  - kind
+  - revision
+  - path
+  - supersedes
+  - created_at
+  - evidence_scope
+  - sha256
+  - depends_on
+  artifact_rule: Absolute paths inside the study run or paths relative to the manifest directory only; workspace-relative
+    artifact paths are not supported. No latest-file guessing. New entries use new descriptive revisions. Never
+    rewrite a source or a completed report. Every decision step that changes selection, exclusions, policy or test
+    design writes a new problem-inventory, solutions or analysis revision as applicable. A new manifest revision
+    is emitted after each such step, not only at final delivery.
+  timestamp_source: python3 .machine/scripts/records.py now
+  state_workaround: While preservation applies, do not use run-workflow or checklist commands that rewrite chat
+    state. Execute new pipeline steps manually and create a new progress revision after each step. Keep canonical
+    state and shared records unchanged.
+  selection: Do not invoke old research or playbook pipelines by habit. Select the new research, analysis and presentation
+    names explicitly. No automatic promotion into applications, tracker or current pipeline map.
+  stage_entry:
+    first_research: Named company and a fresh descriptive run name, with opportunity source and study purpose.
+    analysis: An explicit existing manifest path from completed research, in the SAME run.
+    research_return: An explicit existing manifest path plus research-requests artifact path, in the SAME run. Initialization
+      is skipped.
+    presentation: An explicit existing manifest path from completed analysis, in the SAME run.
+    manifest_rule: Caller supplies active manifest path, including revision suffix when applicable. If absent or
+      ambiguous, stop and request it; never choose by modification time. Template paths show initial filenames only.
+      After every changed artifact, write a NEW manifest revision and return that exact path.
+  artifact_integrity: Artifacts contains one active entry per kind, not a history list. Each active entry records
+    exact path, content sha256 and depends_on mapping from upstream kind to exact active path. Old manifests preserve
+    history. A new manifest declares supersedes_manifest with exact predecessor path. Reject a supplied manifest
+    if any saved manifest explicitly supersedes it; report the successor rather than choosing by date. Reject missing,
+    changed or stale-dependency artifacts. Pending research returns block analysis until research verdict restored.
+    Use .machine/scripts/check-company-study-recommended.py before each handoff. The checker validates lineage, dependencies
+    and stage evidence presence, not the truth of claims or quality of manual gate judgments. When selected_problem_ids
+    is nonempty, analysis must depend on the exact active solutions path; its review depends on that exact analysis.
+    A changed solution therefore invalidates old analysis and review until new revisions are produced. A saved artifact
+    path has immutable kind, revision, content hash and dependency provenance across all manifest revisions. Changing
+    dependency metadata requires a new artifact revision; an old review cannot be blessed by editing only manifest
+    metadata.
+  dependency_rules:
+    research:
+    - claims
+    - questions
+    - competitors
+    gate-audit:
+    - research
+    commercial-system:
+    - research
+    problem-inventory:
+    - research
+    - commercial-system
+    solutions:
+    - problem-inventory
+    - commercial-system
+    analysis:
+    - research
+    - commercial-system
+    - problem-inventory
+    analysis-review:
+    - analysis
+    research-requests:
+    - analysis-checkpoint
+    analysis_when_problems_selected:
+    - solutions
+evidence:
+  claim_fields:
+  - id
+  - claim
+  - entity
+  - analysis_level
+  - source_paths_or_urls
+  - source_excerpt_or_locator
+  - source_published_at
+  - checked_at
+  - evidence_type
+  - person_evidence_tier_if_applicable
+  - retrieval_status
+  - limitations
+  - contradiction_ids
+  types:
+  - observed public artifact
+  - company claim
+  - customer quote published by company
+  - independent customer statement
+  - third party claim
+  - inference
+  - unknown
+  retrieval_states:
+  - opened and read
+  - partial
+  - snippet only
+  - inaccessible
+  - not attempted
+  rules:
+  - A founder statement proves the stated priority or belief, not customer demand, team capacity, causality or present
+    operating performance.
+  - A job posting can establish requested work, not an absent process or measured loss.
+  - A vendor-published customer quote remains a vendor-published claim even when verbatim. It does not establish
+    buying authority.
+  - Human claims use workspace evidence tiers independently of source category; simulated perspectives are inference.
+  - Unknown revenue, margins, headcount, tools, founder motives and private operating facts are not invented. Public
+    funding is not revenue or runway.
+  - Date changes, stale pages and conflicting sources stay visible. Current consequential claims require fresh owning-source
+    verification. Historical reviews state their date and scope.
+  - No number of failed searches establishes absence. The old two-search threshold, where applicable, records minimum
+    search effort only.
+research_coverage:
+- area: Business and market
+  questions:
+  - What is sold, who pays, how it is packaged and priced, what changes with company stage?
+  - What alternatives solve the same job, including manual work and doing nothing?
+  - What market conditions and customer constraints matter to this company now?
+  sources:
+  - own pricing and offer pages
+  - customer accounts
+  - dated primary market sources
+  limits: Unit economics, revenue mix, market share and runway stay unknown without evidence.
+- area: Company and founder context
+  questions:
+  - Which legal or operating entity, products, parent, subsidiaries and portfolio are involved?
+  - What is the dated founding and leadership history, current stated direction and recent strategic change?
+  - Which founder priorities are stated, contradicted or inferred, and how do they connect to product or distribution?
+  sources:
+  - company and founder original statements
+  - dated interviews
+  - company announcements
+  - team pages
+  limits: Do not infer personality, private motives, purchasing authority or current leadership from a snippet.
+- area: Product and value
+  questions:
+  - What can a user actually do, what inputs and integrations are required, and how is value reached?
+  - What onboarding, trial, demo, documentation or usage evidence can be inspected?
+  - Which claimed benefits have customer support and which remain marketing?
+  sources:
+  - product documentation
+  - public demo
+  - pricing
+  - customer stories
+  limits: No account creation, paid access, employer system access or private data is assumed.
+- area: Audiences and purchase
+  questions:
+  - Who uses, initiates, influences, approves, pays and blocks?
+  - Which segment has which trigger, current workaround, outcome and objection?
+  - What is evidenced interest, adoption, payment, retention or expansion?
+  sources:
+  - full customer accounts
+  - reviews with limitations
+  - buyer statements
+  - case studies
+  limits: Do not collapse studio clients and portfolio buyers or infer authority from interview title.
+- area: Current commercial system
+  questions:
+  - How do people arrive, reach value, get qualified, buy, receive delivery, renew and expand?
+  - Which handoffs, owners, inputs, rules, tools and feedback paths are observed or requested?
+  - Which channels are assets only, which motions operate, and is any repeat acquisition loop established?
+  sources:
+  - role posting
+  - documentation
+  - forms
+  - integration pages
+  - public operating accounts
+  limits: Registration is not activation; logos are not customer proof; detected website technology is not internal
+    sales stack.
+- area: Competitors and substitutes
+  questions:
+  - Which alternatives compete for the same buyer job and budget, and why are they relevant?
+  - How do offers, target buyers, proof, onboarding, pricing and distribution differ?
+  - Which buyer-valued criteria justify comparison and what is genuinely unknown?
+  sources:
+  - target comparison pages as discovery leads
+  - competitors own pages
+  - independent buyer accounts
+  limits: Separate direct rivals, indirect alternatives, manual workaround and status quo. Target-authored comparisons
+    are interested claims, not neutral benchmarks.
+- area: Role and constraints
+  questions:
+  - What exact work and outcomes does the role request?
+  - What application restrictions, location uncertainty, candidate gaps and access limits constrain next steps?
+  sources:
+  - employer posting and application form
+  - confirmed Rahul evidence
+  limits: Company appeal, eligibility, readiness and priority remain separate. Research cases need no go verdict
+    to be studied.
+competitor_protocol:
+  discovery: Use buyer job and budget first, then company comparisons, customer alternatives and targeted searches.
+    Open underlying pages. Record why each alternative belongs and which entity or product competes.
+  comparison: Normally compare two to four relevant alternatives, plus manual work or status quo where relevant.
+    No quota forces invented competitors. For each cell carry evidence and retrieval status. Compare pricing units
+    and terms before any cost claim. Studio comparisons use actual services rather than invented software prices.
+  buyer_criteria: Derive criteria from customer and product evidence, not axes chosen to make target win. Unknown
+    weighting stays unknown.
+  stopping: If sources are inaccessible, preserve explicit exceptions and decision consequences; do not silently
+    omit alternatives or claim absence.
+gap_loop:
+  question_fields:
+  - id
+  - question
+  - reason_it_matters
+  - decision_affected
+  - priority_reason
+  - source_likely_to_answer
+  - attempts
+  - current_answer
+  - status
+  - next_action
+  - stop_reason
+  attempt_fields:
+  - exact_query_or_url
+  - tool
+  - checked_at
+  - retrieval_result
+  - what_was_learned
+  - remaining_uncertainty
+  prioritization: Decision-changing contradictions and missing role, product, buyer or workflow evidence first;
+    cosmetic completeness last.
+  retry: First inspect likely owning source, then try a materially different targeted source or route. If two retrieval
+    failures repeat unchanged, stop that route, record both and switch source or retain unresolved. Two failures
+    do not stop unrelated research.
+  return_from_analysis: A vague hypothesis is not a research request. Name the assumption, disconfirming evidence,
+    likely source and which selection would change. Write research-requests revision; research returns claim and
+    dossier revisions plus a new manifest. Rerun affected analysis only.
+  stop: Stop when decision-critical questions are answered, or remaining ones need private evidence or unavailable
+    access, or new targeted routes no longer change the decision. Record reason per question. Do not loop indefinitely.
+  unresolved: Material unknowns block firm selection or implementation. They do not block an explicitly bounded
+    research-case report with a defer verdict.
+analysis:
+  commercial_sequence:
+  - arrival
+  - purchase trigger
+  - initial product value
+  - qualification
+  - approval
+  - payment
+  - delivery
+  - retention
+  - expansion
+  connection_fields:
+  - from
+  - to
+  - buyer_or_actor
+  - input
+  - action
+  - owner
+  - decision_rule
+  - tool_or_system
+  - output
+  - metric_or_observable
+  - claim_ids
+  - evidence_status
+  - unknowns
+  levels: Separate product, studio, portfolio and parent systems. Maintain observed current state separately from
+    inferred current state and proposed future state.
+  problem_fields:
+  - id
+  - problem_statement
+  - affected_actor
+  - workflow_step
+  - company_specific_facts
+  - supporting_claim_ids
+  - observed_or_hypothesized
+  - consequence
+  - frequency_or_scale
+  - stage_pattern_if_used
+  - competing_explanations
+  - disconfirming_evidence
+  - research_requests
+  - importance_reason
+  - feasibility_constraints
+  - selection
+  - selection_reason
+  inventory: Keep all relevant candidate problems. Compare at least three plausible bottlenecks if supported; fewer
+    with an explicit evidence-based reason is preferable to padding. Stage patterns generate candidates, never company
+    facts.
+  selection: Select one to three consequential, evidenced candidates or select none. Do not use arbitrary numerical
+    totals. Distinguish consequence evidence from speculation, urgency from recent publicity, and feasibility from
+    familiarity with an existing build.
+  specificity_test: Before accepting a solution, attempt to substitute another company in the niche. If evidence,
+    priority, workflow, users, policy and integration design can remain unchanged, reject or narrow the proposal.
+    Reusable components are allowed; the problem choice and intervention must change with company facts. Never invent
+    uniqueness.
+  solution_fields:
+  - problem_id
+  - company_dependencies
+  - current_workflow
+  - proposed_change
+  - why_this_over_alternatives
+  - do_nothing_or_manual_alternative
+  - inputs_and_access
+  - owners
+  - decision_policy
+  - delivery_and_failure_modes
+  - smallest_useful_scope
+  - success_measure
+  - baseline_status
+  - commercial_need_test
+  - policy_usefulness_test
+  - technical_correctness_test
+  - remaining_risks
+  - stop_condition
+  test_separation: Commercial test asks whether burden matters. Policy test asks whether the decision rule helps
+    under a stated objective. Technical test checks implementation against frozen rules. Synthetic results cannot
+    validate need, policy usefulness, predictive intent or commercial impact.
+gates:
+  verdicts:
+  - ready for next stage
+  - bounded research case
+  - blocked
+  - defer
+  research: Coverage areas are addressed or justified unknowns; every critical claim traces to a read source or
+    marked limitation; contradictions and retries logged. Every original company-research-gate item gets stage applicability,
+    status, evidence and exception reason in a new gate-audit revision. Never inherit a prior pass.
+  legacy_gate_item_fields:
+  - original_item_text
+  - stage
+  - applicability
+  - status
+  - evidence
+  - exception_reason
+  - decision_consequence
+  legacy_gate_rule: Preserve every original gate item. Build and Rahul execution items are not applicable before
+    execution, with explicit stage and reason; unverified items remain unknown. Any fail blocks that stage until
+    fixed. Unknown that invalidates a firm recommendation permits only bounded or defer verdict. Source reports
+    and Secfix gates remain unchanged.
+  analysis: No selected solution without company-grounded evidence, competing explanation, decision-changing unknowns
+    and three distinct test designs. No-build is a valid outcome.
+  presentation: Every frame or section traces to current manifest evidence or explicit inference; unknowns and limitations
+    visible; actual versus proposed systems separate. Bounded cases can be presented as research with no validated-solution
+    claim.
+  independent_review: Review actual artifacts and approach in a fresh reviewer context. Record findings, resolve
+    material findings in new revisions and request re-review. After two failed correction attempts, stop and show
+    both attempts. A reviewer pass is not customer validation.
+presentation:
+  reference_depth:
+  - company, product and founder context
+  - market problem map with segmented buyers
+  - decision making unit with unknowns
+  - buyer-grounded competitor comparison
+  - commercial journey and operating systems
+  - complete problem inventory and selected priorities
+  - conditional future workflow and alternatives
+  - assumptions, research gaps and three test types
+  - source index and explicit limits
+  reference_mapping: .machine/Building/recommended-final-pipelines/reference-map.yaml
+  outputs: A local presentation brief first. Excalidraw or Notion is selected for each authorized company presentation.
+    This pipeline-development task does not create a company board or external page.
+  layout_rules:
+  - Use connected views for current business, buyer journey and proposed intervention; sources remain reachable.
+  - Do not draw an inferred system as an observed one. Label every speculative owner, tool or connection.
+  - No dense template-filling that hides missing knowledge. Omit irrelevant workshops with an explanation.
+  - Read and follow current Excalidraw drawing skill at execution. Use only Brain/MACHINE paths; never Brain/HUMAN.
+  - A Notion write requires a connected capability and an explicit request to create that page. If unavailable or
+    not authorized, produce a local Notion-ready outline. Never claim local content was published.
+scope_guards:
+- Zero spend. No contact, application, employer access or private data. Rahul sends anything reaching real people.
+- Current Runware and Mudita no-build research-case constraints remain in force. No pipeline automatically lifts
+  them.
+- No automatic new solution build or application after analysis. Later actions follow existing decisions and explicit
+  authorization.
+- Treat package as recommended final pipeline and workaround, not proven optimal or production validation.

@@ -1,0 +1,6 @@
+files:
+- posting-page-2026-11-14.html: full page html of the posting fetched directly on 2026-11-14 (status 200), includes structured data with datePosted 2026-11-02
+not_saved:
+- efficy.com blocks plain fetches with status 403 (Cloudflare); pages were read through Tavily extract and the fetch tool instead, and summaries not saved raw: efficy.com home, group home, group about us, 2021 investor release, 2024 refreshed suite release, group blog index and two posts, Seven2 profile page, TechList page.
+- jobs.efficy.com/jobs list read through the fetch tool (ten open roles).
+- Search results were excerpts only.

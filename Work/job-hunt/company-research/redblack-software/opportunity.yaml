@@ -1,0 +1,20 @@
+company: Redblack Software
+role: GTM Engineer
+checked: '2026-11-14'
+listing_source: https://gtmjobs.xyz/jobs/gtm-engineer-redblack-software-reccvz3xywrquzbpw
+company_posting: https://ats.rippling.com/redblack/jobs/d0397e1c-6390-4b98-b0c4-381ae445d8e5
+company_posting_status: 'Exists on the company applicant system (Rippling). On 2026-11-14 I could not read it: WebFetch and curl both got HTTP 403 from Cloudflare. The curator record says the apply page loaded and the role text was present on 2026-11-02 or shortly after. Open now: not independently reconfirmed; gtmjobs shows an Apply button and "Posted 10d ago" (2026-11-02).'
+location: Atlanta, GA, United States
+workplace_type: 'Onsite per the brief; neither the board page nor the posting text I hold states workplace type. Treat as unconfirmed.'
+department: Revenue
+pay: not disclosed
+years_asked: 'Posting says 0 to 2 years in business operations, finance, technology, analytics or related fields; role described as entry level'
+visa: not mentioned
+india_eligibility: unknown
+tools_named: [Clay, HubSpot, Salesforce, n8n, Make, Apollo, Python, SQL, JavaScript, Gong, Power BI, Tableau]
+reports_to: 'Supports the RevOps Manager (posting)'
+what_they_ask: 'Build automated workflows across CRM, marketing, support and product tools; integrate with low-code tools and basic APIs; CRM data quality; lead routing, enrichment, scoring and handoffs; document automation logic; troubleshoot data inconsistencies; use AI tools daily'
+proof_of_work_asked: none stated
+other_open_roles_seen: ['Customer Support Specialist, Atlanta, hybrid (listing dated 2026-04-04)', 'Customer Lifecycle Manager, Atlanta']
+other_open_roles_not_reached: 'Full board not readable (403)'
+location_rule: 'Atlanta onsite does not reject; remote preference is a preference only. Whether a non US candidate can be hired or sponsored is unknown.'

@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+note: "No product was tested and no review site was read. These are conditional candidates drawn from the annual report and news, not proven gaps."
+gaps:
+- id: pg-01
+  gap: "Credit issuing is young: released publicly October 2023, and the company says it has limited experience administering it"
+  source: "annual report risk factor (observed)"
+  label: "observed statement; whether it hurts sales is inferred"
+- id: pg-02
+  gap: "Dependence on one issuing bank for 64 to 76 percent of volume"
+  source: "annual report (observed)"
+  label: observed
+- id: pg-03
+  gap: "Rivals already inside the buyer's stack (Stripe, Adyen) win on convenience; Marqeta answers with bundling and program management"
+  source: "guide excerpts and news summary"
+  label: inferred
+- id: pg-04
+  gap: "Pricing is not public, so a small buyer cannot self-qualify"
+  source: "guide excerpts say pricing is opaque; Marqeta pricing page not read"
+  label: "inferred, absence not confirmed by two searches"
+- id: pg-05
+  gap: "Not found in the sources searched: any public self-serve sandbox claim; the home page lists an MCP server and UX toolkit which suggest developer tooling exists"
+  source: "home page"
+  label: "unknown"

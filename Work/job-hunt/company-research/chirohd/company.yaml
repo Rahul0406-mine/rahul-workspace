@@ -1,0 +1,43 @@
+company: ChiroHD
+domain: chirohd.com
+checked: '2026-11-19'
+vertical: Cloud practice management and electronic health record software for chiropractors (vertical software as a service), now bundled with patient messaging and artificial intelligence engagement tools
+review_status: first pass, no independent review
+identity:
+  statement: One company matched. ChiroHD is the Georgia, United States chiropractic software company (legal entity listed by a third party as ADIO Software LLC). Its own site, press releases and the posting all describe the same business. No other company called ChiroHD surfaced in searches; this does not prove none exists.
+  label: observed (company site www.chirohd.com, Mainsail release, PRWeb release) plus third party legal name (inferred, one listing)
+facts:
+- id: ch-01
+  fact: "Sells browser based practice management and electronic health record software for chiropractic offices: scheduling, charting, billing, insurance, texting, integrated financials, care management, patient app. Serves single doctor offices to multi location groups and franchises."
+  label: claimed, company site and Mainsail release 2025-04-29
+- id: ch-02
+  fact: Company site claims over 1,500 chiropractic practitioners and 5,000+ users, and a 4.9 out of 5 support satisfaction rating.
+  label: claimed, www.chirohd.com read 2026-11-19; relation between the two counts not explained
+- id: ch-03
+  fact: Raised 26 million dollars of growth capital from Mainsail Partners, announced 2025-04-29. CB Insights lists 34 million dollars total with Ridgepeak Partners also an investor. The posting says private equity backed with 26 million in growth capital.
+  label: claimed, Mainsail release; total from one third party (CB Insights excerpt)
+- id: ch-04
+  fact: Co-founders Gabriel Doty and Luke Doty. Jon Belmonte, formerly chief executive of AutoVitals, was named chief executive on 2026-02-09; Gabriel Doty became chief strategy officer. Press release datelined Marietta, Georgia (earlier release Atlanta).
+  label: claimed, PRWeb release 2026-02-09 read in full via fetch summary
+- id: ch-05
+  fact: "Acquisitions: SKED (communication and automation for chiropractors) and Spark (AI patient engagement and website chatbot), announced around autumn 2025 (CB Insights dates Spark 2025-09-24); the site also announces ChiroBilling. Presented as a connected ecosystem of three products."
+  label: claimed, company page chirohd-expands; ChiroBilling not found in any other source
+- id: ch-06
+  fact: May 2026 newsletter shows an AI SOAP Note Builder (claims charting time cut by up to 60 percent), an AI voice agent called Alina in limited beta, and drip campaigns in beta.
+  label: claimed, content.chirohd.com newsletter read 2026-11-19
+- id: ch-07
+  fact: Partnerships with coaching brands The Remarkable Practice (2026-01-20) and The Pediatric Experience (2026-07-08).
+  label: claimed, PRWeb search excerpts
+- id: ch-08
+  fact: "Capterra shows 4.8 from 132 reviews, support 4.9; G2 4.7 from 9 reviews. Complaints: insurance and billing reports, long implementation, learning curve, price against cheaper rivals."
+  label: independent, small sample, search excerpts only (Capterra page returned 403)
+- id: ch-09
+  fact: Headcount, revenue and total customer count are not disclosed in any source reached.
+  label: unknown
+- id: ch-10
+  fact: The posting names the revenue stack HubSpot, Maxio, Stripe, Intercom, data platforms, and says the team sits inside Revenue Operations and is "scaling outbound-led growth engine now".
+  label: claimed, posting 2026-11-19
+open_questions:
+- Whether Maxio and Stripe billing data relate to the software as a service business of the company or to acquired products.
+- Whether ChiroBilling is a real acquisition or a service line.
+- Headcount of Revenue Operations and sales.

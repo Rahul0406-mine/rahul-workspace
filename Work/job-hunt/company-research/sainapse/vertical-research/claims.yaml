@@ -1,0 +1,19 @@
+checked: '2026-11-19'
+claims:
+- {id: sn-c01, claim: The GTM Engineer role is open now, evidence: 'observed, Ashby board isListed true 2026-11-19; form not read', source: s-01}
+- {id: sn-c02, claim: The role is on site in San Francisco, evidence: 'observed, workplace type OnSite and posting text agree', source: s-01}
+- {id: sn-c03, claim: Base pay 100K to 200K US dollars plus 0.2 to 0.5 percent equity, evidence: observed, source: s-01}
+- {id: sn-c04, claim: Visa sponsorship is available, evidence: 'observed in posting text; scope not stated', source: s-01}
+- {id: sn-c05, claim: This is the first GTM engineering hire, evidence: observed in posting text, source: s-01}
+- {id: sn-c06, claim: Sainapse sells AI that resolves support tickets, document and order work and account risk inside existing systems, evidence: claimed by company, source: s-03}
+- {id: sn-c07, claim: Freshworks resolution accuracy reached 93 percent by day 90 and held 12 months, evidence: 'claimed, vendor story, review method and sample size not defined', source: s-06}
+- {id: sn-c08, claim: Ford deployment ran four years with 300+ specialists and 250K+ tickets a year, evidence: 'claimed, on the ServiceNow comparison page; the Ford story page gives no numbers', source: s-09}
+- {id: sn-c09, claim: Starter plan costs 500 dollars a month for 1,000 tickets, evidence: observed, source: s-05}
+- {id: sn-c10, claim: The company was founded in 2021, evidence: 'claimed on its about page; CB Insights says 2017', source: s-04}
+- {id: sn-c11, claim: Funded by Accel, evidence: 'claimed by directories only; seed 3.5 million dollars 2021 or Series A, conflict', source: s-13}
+- {id: sn-c12, claim: Avijit Biswas is co-founder and chief executive, evidence: 'third party only, other sources name different people; unresolved', source: s-13}
+- {id: sn-c13, claim: Headquarters is San Francisco, evidence: 'inferred from job locations; directories say Atlanta', source: s-01}
+- {id: sn-c14, claim: Headcount is 11 to 50, evidence: 'third party directory, undated; posting says small team', source: s-14}
+- {id: sn-c15, claim: No blog posts exist yet, evidence: 'observed, blog index 2026-11-19', source: s-11}
+- {id: sn-c16, claim: No independent coverage or reviews of Sainapse were found in 2026, evidence: 'observed absence in two searches, limited tool', source: s-15}
+- {id: sn-c17, claim: Sainapse is also building account intelligence, a newer third workflow, evidence: 'posting says "also building"; workflow page says in production use, labelling unclear', source: s-10}

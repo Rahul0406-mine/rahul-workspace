@@ -1,0 +1,63 @@
+checked: '2026-11-15T15:50:04'
+sources:
+- id: source-1
+  url: https://jobs.ashbyhq.com/true-talent-solutions-partners/84531c74-9b76-4a61-9d84-eb36a94d3b29
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: snippet only
+  locator: Search renders full indexed listing; direct page is JavaScript shell
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-2
+  url: https://api.ashbyhq.com/posting-api/job-board/true-talent-solutions-partners
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Public current board response saved; no target identifier or GTM title found
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-3
+  url: Work/job-hunt/job-postings/current-postings.jsonl
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: retained extraction
+  locator: Historical posting text and identity limitations
+  limitation: Company or employer claim unless explicitly identified as analysis; no independent commercial outcome
+    verification.
+- id: source-4
+  url: https://coldiq.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: ColdIQ offer or attempted owning page
+  limitation: Workflow alternative for hypothetical client buyers, not a confirmed rival of unnamed employer
+- id: source-5
+  url: https://coldoutbound.com/
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Growth Engine X offer or attempted owning page
+  limitation: Campaign service alternative; employer identity and actual overlap unknown
+- id: source-6
+  url: https://agent-docs.clay.com/faq/prospecting-platform-hands-on-onboarding-certified-experts
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read
+  locator: Clay Enterprise co-building offer or attempted owning page
+  limitation: Adjacent vendor service; self-service versus managed scope differs
+- id: source-7
+  url: https://www.clay.com/en/experts
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: opened and read via web tool
+  locator: Clay partner agencies offer or attempted owning page
+  limitation: Route to alternatives, not one competitor or proof of equivalent service Separate shell failure does
+    not replace successful web read; method-specific evidence is retained in retrieval_provenance.
+  retrieval_provenance: .machine/archive/Building Archive/sixth-ten-research/true-talent-solutions-partners/company-research/true-talent-solutions-partners/raw/web-read-2098320403.json
+  failed_shell_snapshot:
+    company: true-talent-solutions-partners
+    url: https://www.clay.com/en/experts
+    status: 403
+    saved: .machine/archive/Building Archive/sixth-ten-research/true-talent-solutions-partners/company-research/true-talent-solutions-partners/raw/additional-2098320403.html
+- id: source-8
+  url: https://www.hirednowai.com/companies/true-talent-solutions-partners
+  checked: '2026-11-15T15:50:04'
+  retrieval_state: snippet only
+  locator: Customer evidence attempt
+  limitation: Search for recruiter reviews returned job aggregators rather than a customer narrative; this directory
+    explicitly says it provides no reviews. No customer evidence can be attributed to the unnamed client. Named
+    workflow alternatives below are category context only and cannot cure the employer-identity gap.
+retrieval_log: .machine/archive/Building Archive/sixth-ten-research/recovery/true-talent-solutions-partners-retrieval.json

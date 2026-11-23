@@ -1,0 +1,108 @@
+checked: '2026-11-14'
+claims:
+- id: pg-c01
+  claim: Both go-to-market engineer roles are open now and listed on the Ashby board
+  evidence: observed
+  source: pg-s01
+  date: 2026-11-14
+- id: pg-c02
+  claim: Both roles are onsite in Berlin; the board workplace type is OnSite and the postings give a Berlin office address
+  evidence: observed
+  source: pg-s01
+- id: pg-c03
+  claim: The company says it has around 300 employees, 9 figure revenue and eight markets
+  evidence: claimed, company
+  source: pg-s01
+- id: pg-c04
+  claim: The first posting says it works across 11 plus markets while its own company paragraph says eight markets
+  evidence: observed, internal conflict in company text
+  source: pg-s01
+- id: pg-c05
+  claim: The posting record says 224 employees
+  evidence: curated record, basis unknown, conflicts with around 300 in the postings
+  source: workspace posting record
+- id: pg-c06
+  claim: Headcount third party estimates range from 50 to 500; headquarters is given as Berlin, Fulda or Frankfurt depending on source
+  evidence: third party claim, snippets
+  source: pg-s08
+- id: pg-c07
+  claim: The first role owns HubSpot as single source of truth, Aircall, WhatsApp and messaging platforms, and integrations with Shopify, Klaviyo, Zendesk, GA4 and a Snowflake and Looker warehouse
+  evidence: observed requested work
+  source: pg-s01
+- id: pg-c08
+  claim: The second role aims at more revenue per worked sales hour, less leakage between lead and order and a lower cost per sale, and owns a capacity model, bonus calculations and revenue per worked hour as the core productivity measure
+  evidence: observed requested work
+  source: pg-s01
+- id: pg-c09
+  claim: The sales organisation has a Tier 1 partner (outsourced), Tier 2 own representatives, showrooms and a Customer Service fallback
+  evidence: observed in postings
+  source: pg-s01
+- id: pg-c10
+  claim: Bonus payouts for Sales Leads, Tier 2 and the Tier 1 partner are currently prepared with manual data checks that an intern supports
+  evidence: inferred from the Sales Operations Intern posting, which says the intern prepares monthly bonus data
+  source: pg-s01
+- id: pg-c11
+  claim: Tailormade pergolas are only a small share of revenue while roughly 70 percent of the market demands custom sizing
+  evidence: claimed, company posting for Senior Go-to-Market Manager
+  source: pg-s01
+- id: pg-c12
+  claim: The Senior Analytics Engineer posting says marketing attribution, a single source of truth for customer acquisition cost and multi touch attribution are still to be built by a lean four person team
+  evidence: observed requested work
+  source: pg-s01
+- id: pg-c13
+  claim: Roles are onsite four days a week; no visa sponsorship or relocation help
+  evidence: observed, company statement
+  source: pg-s03
+- id: pg-c14
+  claim: Trustpilot Germany shows 4.4 from 2,558 reviews, 830 in the last 12 months; 77 percent five star and 7 percent one star
+  evidence: observed on the page; anonymous reviewers; Trustpilot does not verify claims
+  source: pg-s05
+  date: 2026-11-14
+- id: pg-c15
+  claim: Recent German negative reviews name delivery waits up to six months, missing screw sets, complaint handling and no telephone contact
+  evidence: independent customer statement, anonymous, first page of recent reviews only
+  source: pg-s05
+- id: pg-c16
+  claim: A Swiss review complained of no delivery after over 12 weeks; a Danish review said logistics processes could be better
+  evidence: independent customer statement, snippet
+  source: pg-s09
+- id: pg-c17
+  claim: The North America country director says the main challenge is meeting high demand while keeping lead times short and installations smooth
+  evidence: claimed, company interview, 2025-10-15
+  source: pg-s04
+- id: pg-c18
+  claim: The careers page says the company is on track toward one billion euro yearly revenue
+  evidence: claimed, company; conflicts in scale with the 9 figure claim and the 12.8 million dollar estimate
+  source: pg-s03
+- id: pg-c19
+  claim: The company claims over 100,000 customers worldwide (German site) while a press release snippet says over 100,000 projects and 10,000 installations in the United States
+  evidence: claimed, company, different units
+  source: pg-s02
+- id: pg-c20
+  claim: Series 4 pergolas launched in 2026 with a patent pending louver system and three times faster assembly (one blog says four times)
+  evidence: claimed, company press release and blog, excerpts
+  source: pg-s11
+- id: pg-c21
+  claim: Warema, Weinor and Renson sell mainly through specialist dealers while Pergolux sells direct online
+  evidence: inferred from a search summary and manufacturer pages; not verified in full
+  source: pg-s12
+- id: pg-c22
+  claim: Consumers in forums call Renson and Gibus very expensive and compare Pergolux with Artosi; one poster warns off Italian louvered roofs
+  evidence: independent consumer statements, anonymous, excerpts
+  source: pg-s12
+- id: pg-c23
+  claim: Funding was not found; one database says none ever raised
+  evidence: third party claim, snippet
+  source: pg-s08
+- id: pg-c24
+  claim: The Australian comparison page compares Series 4 with anonymous Competitor 1 and 2 and claims thicker louvers (1.8 millimetres versus 1.1 to 1.5), 10 year warranty versus 3 and 1 year
+  evidence: claimed, company comparison, interested, rivals unnamed
+  source: pg-s06
+- id: pg-c25
+  claim: The interview and press show repeated stress on a customer service and claims escalation team
+  evidence: claimed, company
+  source: pg-s04
+- id: pg-c26
+  claim: The hiring process includes a case study or live challenge and an hour pitch to a panel
+  evidence: observed, company statement
+  source: pg-s03

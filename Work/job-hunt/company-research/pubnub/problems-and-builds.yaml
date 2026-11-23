@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+rule: 'Ranked by size and impact only. Difficulty and Rahul experience never lower a problem or its build (decision 237). Evidence types: observed, claimed, inferred.'
+problems:
+- rank: 1
+  problem: 'Blocks.ai needs adoption on both sides (agent publishers and callers) with no named customers, no pricing and a small launch'
+  evidence: 'pn-09 pn-10 pn-17'
+  type: observed plus inferred
+  impact: 'the largest new bet of the company; four open roles aim at it'
+  build: 'Lead and usage pipeline for Blocks: track sign ups from the open source SDK and command line tool, enrich them, score developer intent, route to developer advocates; plus a public example agent published on the network'
+- rank: 2
+  problem: 'Self serve activation from free 200 users to paid, with pricing that rivals and reviewers call unpredictable'
+  evidence: 'pn-08 pn-14 pn-16'
+  type: claimed
+  impact: 'affects every self serve developer who signs up'
+  build: 'Usage based cost estimator and activation signals: join product usage to pricing so the team sees who is near the free limit and who will hit allowance surprises; an onboarding automation'
+- rank: 3
+  problem: 'Losing technical evaluations to rivals on delivery guarantees and latency claims'
+  evidence: 'pn-14 pn-15'
+  type: rival claim
+  impact: 'affects larger deals; unproven'
+  build: 'Competitive intelligence agent: monitors rival docs, pricing and changelogs and drafts battlecards for sales; a published, tested comparison with sources'
+- rank: 4
+  problem: 'Developer content is steady but disconnected from measured pipeline'
+  evidence: 'pn-11 pn-17'
+  type: inferred
+  impact: 'about 52 posts a year from a team hiring more content and marketing staff'
+  build: 'Content to account attribution: map readers of each post to company accounts, find sports, gaming, fintech and logistics buyers, and give the content team a weekly report'
+- rank: 5
+  problem: 'Go-to-market data quality and manual prospecting across CRM, marketing automation and customer success'
+  evidence: 'pn-02'
+  type: observed (the posting names it)
+  impact: 'the stated purpose of the role'
+  build: 'Account research and lead enrichment agent writing to the CRM with reviewed fields, a data quality dashboard, adoption measurement for each tool'
+- rank: 6
+  problem: 'Thin public social proof (small review count, few named Blocks customers)'
+  evidence: 'pn-16 pn-09'
+  type: observed absence
+  impact: 'smaller than the problems above'
+  build: 'Review and customer story request workflow triggered by healthy usage'

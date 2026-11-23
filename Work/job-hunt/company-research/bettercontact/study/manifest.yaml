@@ -1,0 +1,38 @@
+company: BetterContact
+study: first-test-run
+tags:
+- recommended final pipeline and workaround
+purpose: Fresh test run of the final company study pipeline on a company not studied before; research case
+  only, no application, no build.
+historical_or_current: current
+created_at: '2026-11-11T17:17:12'
+stage_verdicts:
+  research: bounded research case
+  analysis: pending
+  presentation: pending
+artifacts:
+  claims: claims-2.yaml
+  questions: questions-2.yaml
+  competitors: competitors-2.yaml
+  research: research-2.yaml
+  dossier: dossier.md
+  gate: gate.yaml
+open_questions:
+- where-is-role-board
+- pay
+- remote-or-onsite
+- revenue-and-size
+- activation-funnel
+- trial-contents
+- inbound-volume-and-routing
+- clay-dependence
+- competitor-pages
+- landbase-relationship
+- contact-rule-and-channel
+- social-channels
+- people-roles
+pending_research_requests: null
+revision: 2
+closure_review: review-closure.yaml
+closure_scope: Current source corrections and master context only; stage review and presentation approval remain
+  separate.

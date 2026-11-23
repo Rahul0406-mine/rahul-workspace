@@ -1,0 +1,35 @@
+checked: '2026-11-14'
+note: Gaps are candidates seen in public pages; none is a proven customer complaint. Nothing here comes from a user review.
+gaps:
+- gap: Named customers and case studies
+  seen: Not found on five company pages and one directory. Mandolin names four customers.
+  status: open
+  source: Absence rests on pages read, not a complete search; two searches done
+- gap: Methodology behind 95 percent first pass approval and 10 times growth
+  seen: Company says no method; directory says cohort definitions are not published
+  status: open
+  source: s-06, s-08
+- gap: Pricing
+  seen: Not on the homepage or solution page; only Book demo
+  status: open, normal for enterprise
+  source: s-02
+- gap: Payer portal changes and credentials
+  seen: Product depends on client supplied logins and available portal access
+  status: confirmed limit
+  source: s-06
+- gap: Trust center and certificate evidence
+  seen: Security claims are on a page; no trust center or report opened
+  status: unverified
+  source: s-06
+- gap: Touchless rate, exception staffing and completion guarantees
+  seen: Directory says not documented
+  status: open
+  source: s-08
+- gap: Sponsor and manufacturer reporting
+  seen: Directory says not documented
+  status: open
+  source: s-08
+- gap: Customer reviews
+  seen: No review site reached
+  status: not reached
+  source: G2 and others not opened

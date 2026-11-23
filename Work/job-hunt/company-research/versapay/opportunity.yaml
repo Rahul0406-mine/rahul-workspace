@@ -1,0 +1,27 @@
+company: Versapay
+role_title: GTM Engineer
+link: https://jobs.lever.co/versapay/3a09e6e5-743d-41f9-9a2d-6f0973aebaa5
+apply_link: https://jobs.lever.co/versapay/3a09e6e5-743d-41f9-9a2d-6f0973aebaa5/apply
+found_date: '2026-11-01'
+source: The Shortlist (posting record); confirmed on the company Lever board and public Lever feed 2026-11-14 (created 2026-10-24, department Sales, team Revenue Operations, Regular Full-Time, workplace type remote). Apply link live on the page read.
+open_now: 'yes, observed 2026-11-14: listed on the Lever feed and the page shows an active Apply button'
+duplicate_listing: 'A second listing for the same title exists with location Canada (Remote). Only the United States listing is relevant to this pass.'
+location_and_remote: 'Lever location field: "United States (Remote)"; country field US; workplace type remote. The posting text states no other country rule, no sponsorship statement and no work authorization statement. India: not listed; exception unknown.'
+title_check: 'pass under decision 210: GTM Engineer, and the posting says "first GTM Engineer"'
+pay: 'USD 120,000 to 140,000 per year (Lever salary range field, interval per year salary, observed 2026-11-14). Inside the 60k to 150k band.'
+reports_to: VP of Revenue Operations (stated)
+fit_notes:
+- 'Builder role inside Revenue Operations with Salesforce as system of record: speed to lead and inbound routing, signal based plays, removing manual work, CRM hygiene, AI assisted workflows (pre call research, call summaries written to Salesforce, follow up drafts, deal risk flags), enrichment, integrations, documentation of every workflow'
+- 'Success is measured as hours given back and faster pipeline against a baseline set in the first 30 days; the posting says it does not care how many tools or workflows are deployed (observed)'
+- 'Requires 4+ years in a technical GTM role at a B2B SaaS company (clear gap for Rahul), deep Salesforce knowledge, production workflows in n8n, Workato, Make, Zapier or Tray, Python or JavaScript and basic SQL, practical LLM workflow experience, shipped automations with numbers'
+- 'Clay is only "if we choose" a platform: support the evaluation and lead rollout if approved. Nice to have: LeanData or Chili Piper, 6sense or Demandbase, HubSpot, Outreach or Salesloft, Snowflake, fintech or accounts receivable experience'
+- 'Proof of work is not asked for explicitly; numbers on shipped automations are'
+red_flags:
+- 'Four years in a technical GTM role at B2B SaaS and deep Salesforce knowledge (gap, not a rejection)'
+- 'India eligibility, sponsorship and work authorization not stated (unknown, not a rejection)'
+- 'A separate Salesforce Developer role is open, so Salesforce change control sits with an admin team the hire must work within'
+- 'The Clay platform is conditional, not a given'
+verdict: needs clarification
+verdict_reason: 'In scope by title and responsibilities, open now, pay shown and inside the band, remote United States. The experience gap (four years of technical GTM at B2B SaaS, deep Salesforce) and unknown country eligibility are the open points. Research case only; applications are deferred.'
+tracker_row: versapay
+checked: '2026-11-14'

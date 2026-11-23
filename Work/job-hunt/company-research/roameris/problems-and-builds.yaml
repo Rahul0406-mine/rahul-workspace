@@ -1,0 +1,18 @@
+checked: "2026-11-19"
+status: "Conditional only. No build is proposed because the role is closed, the employer behind the posting is unknown and the duties were never read. Ranked by size and impact only (decision 237)."
+problems:
+  - rank: 1
+    problem: "A new recruiting firm cannot show trust to buyers quickly (no named results)."
+    possible_build_if_role_reopens: "A public case study page template and a client announcement workflow. Hypothetical, built on public data only."
+    evidence: "observed about page"
+    condition: "Only if the posting is shown to be a role at Roameris itself."
+  - rank: 2
+    problem: "Low outbound reach and content volume."
+    possible_build_if_role_reopens: "A sourced-lead list of startups hiring niche roles, built from public job boards and labelled as hypothetical."
+    evidence: "observed site"
+    condition: "Same."
+  - rank: 3
+    problem: "Broad positioning against niche GTM specialists."
+    possible_build_if_role_reopens: "A positioning test on one niche. Not worth building before the role is known."
+    evidence: "observed vs excerpts"
+    condition: "Same."

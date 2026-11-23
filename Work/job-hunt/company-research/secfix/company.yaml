@@ -1,0 +1,15 @@
+company: Secfix
+domain: secfix.com
+picked: true
+picked_date: 2026-11-11
+status: active company problem and local proof; applications deferred; latest playbook
+  pending review
+files:
+- company.yaml
+- opportunity.yaml
+- research.md
+- playbook.md
+- playbook-v2.md
+- playbook-v3.md
+- problem-brief.md
+- models-run-log.yaml

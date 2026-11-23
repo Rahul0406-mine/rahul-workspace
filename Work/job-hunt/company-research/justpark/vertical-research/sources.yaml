@@ -1,0 +1,24 @@
+checked: '2026-11-14'
+note: 'Free WebSearch, WebFetch and direct Workable endpoints only; no Tavily credits spent. read = page opened and read by the page reader; excerpt = search excerpt only; blocked = not reachable. NOT reached: businesswire.com press release (403, read through the LLR Partners copy instead), yespress.io (403), Trustpilot, G2, Glassdoor and app store pages (excerpts only), Reddit, Hacker News, LinkedIn, X, YouTube, the application form, Crunchbase and PitchBook pages, any JustPark or ParkHub customer case study, JustPark blog posts other than three, SpotHero and AirGarage own pages and pricing.'
+sources:
+- {id: js-01, url: 'https://apply.workable.com/api/v2/accounts/justpark/jobs/94F2E2502D', what: 'full posting record, also reached from the tracked id 2914336E28', state: read}
+- {id: js-02, url: 'https://apply.workable.com/api/v3/accounts/justpark/jobs', what: 'board list, 8 jobs with workplace flags', state: read}
+- {id: js-03, url: 'https://apply.workable.com/api/v1/widget/accounts/justpark', what: 'board widget, company description, 8 jobs', state: read}
+- {id: js-04, url: 'https://www.justpark.com', what: 'consumer homepage', state: read}
+- {id: js-05, url: 'https://www.justpark.com/careers', what: 'careers page, offices, hybrid policy', state: read}
+- {id: js-06, url: 'https://justpark.com/business/about-us', what: 'business about page, product list and numbers', state: read}
+- {id: js-07, url: 'https://www.llrpartners.com/parkhub-and-justpark-merge-growth-investment-ftv-capital-llr-partners/', what: 'merger release 2024-03-21', state: read}
+- {id: js-08, url: 'https://www.llrpartners.com/justpark-acquires-oobeo-to-remove-friction-from-everyday-parking/', what: 'Oobeo release 2025-08-04', state: read}
+- {id: js-09, url: 'https://www.justpark.com/business/blog/justpark-acquires-bigparking', what: 'BigParking release 2026-03-02', state: read}
+- {id: js-10, url: 'https://www.justpark.com/resource-centre/justpark-becomes-first-uk-parking-app-to-let-drivers-find-spaces-using-ai', what: 'ChatGPT search release 2026-09-03', state: read}
+- {id: js-11, url: 'https://www.justpark.com/business/blog/competitors', what: 'company competitor page naming SpotHero, ParkWhiz, AirGarage, ParkJockey (contains an error naming JustPark as its own merger partner)', state: read}
+- {id: js-12, url: 'https://siliconangle.com/2025/12/31/uber-reportedly-seeking-to-acquire-parking-startup-spothero/ and privsource deal page', what: 'Uber agreed to buy SpotHero 2026-02-23, close expected first half 2026', state: excerpt}
+- {id: js-13, url: 'https://www.transportxtra.com (crowdfunding items), sp-edge.com, craft.co, CB Insights', what: 'funding history and totals', state: excerpt}
+- {id: js-14, url: 'https://uk.trustpilot.com/review/justpark.com', what: 'Trustpilot score and review count', state: excerpt}
+- {id: js-15, url: 'https://www.g2.com/products/justpark/reviews', what: 'G2 4.3 from 10 reviews', state: excerpt}
+- {id: js-16, url: 'https://www.parksy.com/blog/justpark-review-pros-cons-summary-services', what: 'promotional review blog, refund claim', state: excerpt, caution: promotional}
+- {id: js-17, url: 'https://www.zap-map.com/justpark-zap-map-partner-to-enable-community-charging/ and businessgreen FleetCharge item', what: 'JustCharge and FleetCharge', state: excerpt, caution: undated}
+- {id: js-18, url: 'https://seedtable.com/jobs/145853', what: 'Operator Suite applied AI product manager posting description', state: excerpt}
+- {id: js-19, url: 'https://www.justpark.com/business/blog/justpark-launches-plate-validator', what: 'Plate Validator launch, 2026-06-15 per search summary', state: excerpt}
+- {id: js-20, url: 'https://startupog.com/spothero-alternatives, ahrefs, CB Insights competitor pages', what: 'competitor lists from aggregators', state: excerpt, caution: search engine optimised lists}
+- {id: js-21, url: 'https://www.justpark.com/business/blog', what: 'business blog index, 11 visible posts, titles and dates', state: read}

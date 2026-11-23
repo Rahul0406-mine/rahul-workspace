@@ -1,0 +1,37 @@
+company: Kernel (kernel.ai, legal entity Momentum AI Limited)
+domain: kernel.ai
+checked: '2026-11-14'
+vertical: Business entity data and identity for revenue teams and agents (account matching, corporate hierarchies, persistent Kernel identifier). NOT browser infrastructure.
+review_status: first pass, no independent review
+brief_correction: The brief says the vertical is browser infrastructure for artificial intelligence agents. That describes a different company named Kernel (onkernel.com, kernel.sh, San Francisco, Accel backed). The GTM Engineer posting in London belongs to kernel.ai, an entity data company. Everything in these files is about kernel.ai unless marked otherwise.
+facts:
+- id: kn-01
+  fact: Sells an AI native entity data platform that resolves CRM account records to a persistent identifier (KERN ID), adds corporate hierarchies and firmographics with reasoning and sources per data point, and fixes flagged errors. Positioned as an alternative to Dun and Bradstreet and says it is not associated with them. Integrates with Salesforce, Dynamics 365, HubSpot, Snowflake, Databricks, Claude, Codex, n8n and Clay.
+  label: claimed, kernel.ai home page and /why-we-built-kernel read 2026-11-14
+- id: kn-02
+  fact: Long term vision is a business registry for agents, where agents and people look up accurate context on any entity; stated success measure is that the default answer to an entity data question becomes check Kernel.
+  label: claimed, kernel.ai/why-we-built-kernel; the posting repeats it
+- id: kn-03
+  fact: "Company page marketing claims, no method published and no price listed: CRM record accuracy 14 percent to 90 percent or more on average, 4 times more accurate than legacy tools, accuracy guaranteed."
+  label: claimed, kernel.ai home page
+- id: kn-04
+  fact: Customer stories named on the site with self reported numbers - Zip (150 plus reps; removed 20,000 plus dead or duplicate accounts, enriched 100,000 plus), Navan (300,000 plus accounts territory assigned), Remote (50 plus territories, 15,000 missing accounts added), n8n (50 plus reps), Ada (70 reps, 60,000 plus accounts), AlphaSense (400 plus), GWI (replaced Dun and Bradstreet, cleaned 69,000 accounts), Mistral (100 reps), Gong (200 plus). The posting names Gong, Legora, Mistral, Canva, Notion.
+  label: claimed, company pages, no independent verification
+- id: kn-05
+  fact: Funding conflict. The company site says 14 million dollars total (9 million Series A led by Kinnevik, seed led by Moonfire, pre seed). Directories give Series A 8.5 to 9 million; one dates it 2025-10-01 and another 2025-05-30. The posting says raised 20 million dollars from investors at Plaid, OpenAI, Slack and others and growing 12 times year on year. No source found supports 20 million; a later round after the site was written is possible and was not found.
+  label: conflict, unresolved
+- id: kn-06
+  fact: Founders Anders Krohn (chief executive) and Marcus Henglein (co-founder, head of product and engineering). Role reports to Arvin Ashrafi, Head of Finance and Operations; team named in posting also Amin Shafi (business operations associate) and Dave Bentham (Head of Sales).
+  label: claimed, company careers page and posting
+- id: kn-07
+  fact: Headcount 44 (PitchBook via search excerpt). Company site gives none. Seventeen open roles on the board, all London onsite.
+  label: observed (roles), claimed (headcount excerpt)
+- id: kn-08
+  fact: Formerly Momentum AI. Office 128 City Road, London EC1V 2NX. SOC 2 badges shown, details on trust.kernel.ai (not opened).
+  label: claimed, company page, Welcome to the Jungle excerpt
+- id: kn-09
+  fact: Careers page text (as returned by the fetch tool summary) lists visa sponsorship and a relocation bonus, culture virtues (customer shareholders, play to win, no sugar no salt), and platform figures of about 7 billion tokens a day and 1.8 million agents daily. The visa and platform figures do not match the posting (visas not offered for this role) or the entity data product, so that summary is treated as unreliable until the raw page is read.
+  label: conflict, summary only
+- id: kn-10
+  fact: "The different company named Kernel (onkernel.com): browser as a service for agents, 22 million dollars seed and Series A led by Accel announced October 2025, Y Combinator summer 2025, founders Catherine Jue and Rafael Garcia, San Francisco. Not the employer of this role."
+  label: claimed, search excerpts (company blog, Axios, third party)

@@ -1,0 +1,17 @@
+checked: '2026-11-15T15:50:04'
+status: No product absence established.
+conditional_gaps:
+- problem: Agent research errors may misdirect finance outreach
+  test: Replay historical account decisions against adjudicated finance-buyer labels.
+  alternative: Evaluation may already be strong and this is routine expansion.
+- problem: Portal-specific proof may not transfer across buyer segments
+  test: Compare wins and losses by portal mix and proof shown.
+  alternative: Sales may already segment by portal mix and quantify proof privately.
+- problem: Signal-to-deal attribution may misread channel contribution
+  test: Reconcile a sample of opportunity histories to source events.
+  alternative: Existing reporting may already reconcile these events.
+research_gaps:
+- Primary customer evidence
+- Current competitor pricing and changelogs
+- Current role availability and application fields
+- Internal baseline and tool ownership

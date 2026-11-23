@@ -1,0 +1,50 @@
+checked: '2026-11-19'
+claims:
+- id: ck-c01
+  claim: 'The GTM Engineer role is open now'
+  evidence: 'observed, Greenhouse HTTP 200 and board listing 2026-11-19, updated 2026-11-10'
+  source: s-01
+- id: ck-c02
+  claim: 'Locations are Denver, Nashville and San Francisco; remote not stated'
+  evidence: 'observed'
+  source: s-01
+- id: ck-c03
+  claim: 'Pay 100K to 153K USD by location'
+  evidence: 'observed'
+  source: s-01
+- id: ck-c04
+  claim: 'The team builds for state government income and employment verification (SNAP, Medicaid, TANF)'
+  evidence: 'claimed in posting; consistent with the Truv acquisition article'
+  source: s-01, s-07
+- id: ck-c05
+  claim: 'More than 140,000 customer businesses'
+  evidence: 'claimed, company'
+  source: s-03
+- id: ck-c06
+  claim: 'Revenue 500 million dollars or more and highly profitable'
+  evidence: 'claimed, careers page; aggregator range 500M to 1B, one source says 800M (unverified)'
+  source: s-05, s-09
+- id: ck-c07
+  claim: 'A 5 billion dollar Series E'
+  evidence: 'claimed by company; the 2021 round was 4.6 billion by press release; a 500 million October 2025 round is unconfirmed'
+  source: s-05, s-09
+- id: ck-c08
+  claim: 'Truv acquisition completed'
+  evidence: 'unverified, the company article says announced 2026-08-18 and gives no closing date; some outlets say completed'
+  source: s-07, s-08
+- id: ck-c09
+  claim: 'Headcount is 900 to 1,500'
+  evidence: 'unverified, aggregators only'
+  source: s-09
+- id: ck-c10
+  claim: 'Past and current class action lawsuits allege inaccurate criminal records under the Fair Credit Reporting Act'
+  evidence: 'claimed by plaintiff firms and a news item; a January 2026 Florida federal class action was reported; settlements of 2018 and 2019 reported. Allegations, not findings.'
+  source: s-11
+- id: ck-c11
+  claim: 'Checkr scores lower than HireRight on overall satisfaction on G2'
+  evidence: 'claimed, search excerpt, small samples'
+  source: s-10
+- id: ck-c12
+  claim: 'The role needs 3 or more years in a GTM function'
+  evidence: 'observed'
+  source: s-01

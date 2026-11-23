@@ -1,0 +1,18 @@
+checked: '2026-11-14'
+claims:
+- {id: kh-c01, claim: 'The role is open now', evidence: 'observed, Greenhouse API and apply page 2026-11-14, updated 2026-11-12, no deadline', source: s-01 s-02}
+- {id: kh-c02, claim: 'Pay is 166,000 to 210,000 US dollars in San Francisco Bay Area and New York City, 145,000 to 180,000 elsewhere in the United States', evidence: observed, source: s-02}
+- {id: kh-c03, claim: 'Workplace is remote within the United States', evidence: 'observed office field "Remote (United States)" and #LI-Remote tag; company hybrid hub paragraph also present; verdict inferred', source: s-02}
+- {id: kh-c04, claim: 'The company board title is Web & GTM Engineer, not Senior', evidence: observed, source: s-02}
+- {id: kh-c05, claim: 'Komodo Health sells healthcare AI and real world data analytics to life sciences', evidence: observed on own site, source: s-04}
+- {id: kh-c06, claim: 'Healthcare Map holds 1 trillion plus records on 330 million plus patients', evidence: 'claimed, company site', source: s-04}
+- {id: kh-c07, claim: 'Marmot AI engine launched August 2025', evidence: 'claimed, press release headline in search results; body not opened', source: s-07}
+- {id: kh-c08, claim: 'Series E 220 million dollars led by Tiger Global in March 2021, valuation 3.3 billion, total raised about 514 million', evidence: 'claimed, press and company; round is five years old', source: s-06}
+- {id: kh-c09, claim: 'Headcount is between 700 and 1,064', evidence: 'conflict across excerpts, unknown', source: s-12}
+- {id: kh-c10, claim: 'Employees report repeated layoffs and reorganizations', evidence: 'claimed, Glassdoor excerpts, weak and self selected', source: s-10}
+- {id: kh-c11, claim: 'About half the role is WordPress development and half agent engineering', evidence: observed, posting statement, source: s-01}
+- {id: kh-c12, claim: 'Agent output must be approved by a person before publish', evidence: observed, posting, source: s-01}
+- {id: kh-c13, claim: 'Work authorization and India eligibility are not addressed', evidence: 'observed absence in posting; form not opened for questions', source: s-01}
+- {id: kh-c14, claim: 'Sixteen roles are open on the board, three in India', evidence: observed, source: s-03}
+- {id: kh-c15, claim: 'Company is in the news for the NCQA partnership and awards, August to September 2026', evidence: 'claimed, headlines only', source: s-05}
+- {id: kh-c16, claim: 'Marketing website sits inside Revenue Marketing with specialists in campaigns, events, lifecycle, paid media, website, analytics', evidence: observed, posting, source: s-01}

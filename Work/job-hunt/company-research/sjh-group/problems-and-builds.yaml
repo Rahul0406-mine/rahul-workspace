@@ -1,0 +1,22 @@
+checked: '2026-11-19'
+ranking_rule: size and impact only (decision 237)
+status: hypothetical, built from public information only, nothing observed inside the company
+problems:
+- rank: 1
+  problem: No visible, repeatable way to find organisations before they plan an anniversary, so commissioned
+    book sales depend on relationships.
+  impact: Drives the top line of the largest business.
+  build: 'Anniversary trigger list: public founding and milestone dates of institutions, scored and queued
+    for outreach.'
+  evidence: inferred, sj-g02
+- rank: 2
+  problem: Contacts and audiences split across five businesses and sites.
+  impact: Cross-selling studios, events and books is hard.
+  build: One shared contact and enquiry record across the group.
+  evidence: inferred, sj-g03
+- rank: 3
+  problem: Free book Substack with no visible path to enquiry.
+  impact: Content effort may not convert.
+  build: Reader to enquiry tracking and routing.
+  evidence: inferred, sj-g04
+does_not_prove: That any of these problems exist inside the company.

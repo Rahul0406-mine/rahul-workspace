@@ -1,0 +1,26 @@
+checked: '2026-11-14'
+note: The fetch tool returns a model summary of each page, so "opened and read" means the summary of the whole page was received, not raw text.
+sources:
+- {id: s-01, url: 'https://rapidworks.com', kind: company home page, state: opened and read}
+- {id: s-02, url: 'https://rapidworks.com/jobs', kind: careers path, state: opened, redirects (301) to a marketing page; no careers content}
+- {id: s-03, url: 'https://go.rapidworks.com/heavy-equipment-management-software', kind: marketing page, state: opened and read, result: no careers link}
+- {id: s-04, url: 'https://rapidworks.com/pricing', kind: pricing page, state: opened and read}
+- {id: s-05, url: 'https://rapidworks.com/about-rapidworks', kind: about page, state: inaccessible, reason: 404}
+- {id: s-06, url: 'https://www.linkedin.com/jobs/view/4484470891', kind: posting, state: partial, reason: signed out summary only; full text from retained record}
+- {id: s-07, url: 'https://www.builtinboston.com/company/rapidworks', kind: directory, state: opened, partial; no job list}
+- {id: s-08, url: 'https://jobs.massmutualventures.com/companies/rapidworks-2-d9a2738f-6d55-404f-849a-96b876054c30/jobs/80240761-gtm-engineer', kind: earlier posting on investor board, state: opened and read; closed}
+- {id: s-09, url: 'https://jobs.massmutualventures.com/companies/rapidworks-2-d9a2738f-6d55-404f-849a-96b876054c30', kind: investor board company page, state: partial; open jobs list did not render}
+- {id: s-10, url: 'https://www.rapidworks.com/about/news/rapid-applications-group-raises-significant-growth-equity-financing', kind: company news, state: opened and read}
+- {id: s-11, url: 'https://rapidworks.com/about/news/rapidworks-acquires-cro-software-to-expand-into-waste-management', kind: company news, state: opened and read}
+- {id: s-12, url: 'https://www.streetinsider.com/PRNewswire/RapidWorks+Acquires+CRO+Software+to+Expand+into+Waste+Management/25404516.html', state: inaccessible, reason: 403}
+- {id: s-13, url: 'https://rapidworks.com/blog', kind: company blog, state: partial; one post visible of an unknown number}
+- {id: s-14, url: 'https://talents.vaia.com/companies/rapidworks/boston/gtm-engineer-113128668/', state: inaccessible, reason: 404}
+- {id: s-15, url: 'https://coverager.com/?p=180540', kind: press copy of 2023 round, state: opened and read}
+- {id: s-16, kind: search, query: 'Rapidworks Boston company Series A 3.75M', state: search results only; PitchBook, CB Insights, Built In listed, not opened}
+- {id: s-17, kind: search, query: 'RapidWorks GTM Engineer heavy equipment software careers', state: results; found investor board posting and aggregator copies}
+- {id: s-18, kind: search, query: 'RapidWorks Wavecrest Growth Partners MassMutual Ventures investment', state: results; rename, acquisitions, leadership news titles}
+- {id: s-19, kind: search, query: 'RapidWorks Rapid ERP reviews hydrovac concrete pumping software alternatives', state: results; Capterra, Software Advice, GetApp pages not opened; they show 0 reviews per the search extract}
+- {id: s-20, kind: search, query: 'concrete pumping software dispatch hydrovac software crane rental dispatch software vendors', state: results; listicles and vendor pages not opened}
+- {id: s-21, kind: search, query: 'RapidWorks Tim Curran CEO AI heavy equipment software LinkedIn', state: results; leadership and acquisitions}
+- {id: s-22, kind: search, query: 'RapidWorks careers apply greenhouse ashby lever', state: results; no RapidWorks board found}
+not_attempted: Reddit, X, Hacker News, G2, Trustpilot, YouTube, podcasts, founder LinkedIn feeds, the Rapid Payments launch page, customer story pages, webinars, eBooks. Only about two rounds of search were run in this first pass.

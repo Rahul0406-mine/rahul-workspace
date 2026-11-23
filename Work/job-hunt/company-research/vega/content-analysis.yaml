@@ -1,0 +1,19 @@
+checked: '2026-11-19'
+reached:
+- Own site home page (read in full): positioning, outcome table, lines of business, founders, locations
+- Clay community job share 2026-10-26 (read)
+not_reached:
+- LinkedIn company page and posts, founder posts (not fetched; no logged in access used)
+- Blog, customer stories (blocked 403), careers and outcomes pages (script rendered shells)
+- Trade press tag page (403)
+observations:
+- id: vg-ct01
+  observation: The public message is operator credibility plus AI ("built by claims operators, not vendors", 500 plus years of claims experience) and a hard numeric benchmark table.
+  evidence: observed
+- id: vg-ct02
+  observation: Recruiting posts reach GTM engineers through the Clay community, so the employer already sits in the Clay user audience.
+  evidence: observed
+- id: vg-ct03
+  observation: The posting mentions field events (conferences, roadshows, dinners) as a main channel, so the offline calendar is a real input to the role.
+  evidence: observed
+verdict_for_content_project: A first pass cannot name what content the company or its founders publish, because the social channels were not reached. Next step is reading founder LinkedIn posts. Any post angle should be built from public market facts (the claims industry and its buying signals), not from claims about Vega's internal data.

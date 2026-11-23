@@ -1,0 +1,50 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: problem-space
+miro_pages: '31'
+source:
+  kind: adapted
+  notion_prompts:
+  - Creating a List of Problem Statements for the ICP and Validation Process
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- customer_problems
+- customer_stories
+- buyer_and_user_roles
+- customer_segments
+- frame_research_output
+- research_output
+- competitors
+research_prompt:
+  role: Customer researcher listing what keeps each buyer of [company] awake.
+  goal: List the problems each buyer role of [company] is described as having, in their own words, so the analysis
+    can group and rank them.
+  inputs:
+  - company
+  - customer_problems
+  - customer_stories
+  - buyer_and_user_roles
+  - customer_segments
+  rules:
+  - 'One problem statement per line, in the form: [role] struggles with [problem] because [cause], at [moment];
+    fill only the parts a source supports and write unknown for the rest.'
+  - Quote the source words next to each statement.
+  - A problem stated only by the company is a company claim; a problem stated by a customer is a customer quote.
+  output_format: A list of problem statements by buyer role, each with the quote, link, claim id and evidence type.
+analysis_prompt:
+  role: Analyst grouping and ranking the problems of the buyers of [company].
+  goal: From the researched problem statements, group them by buyer and by theme and say which problem is the strongest
+    evidenced and which looks like it keeps the buyer awake at night.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - competitors
+  rules:
+  - Rank by evidence strength (number of independent sources, customer words, repetition), not by size of the market.
+  - Separate frequent problems from severe problems; each labelled hypothesis with reasons.
+  - Name a problem that appears in customer words but not in the company's own messaging, if any; it is a candidate
+    for Rahul's problem hypothesis.
+  output_format: 'A table: theme, buyer, problems grouped, evidence strength, frequency, severity (hypothesis),
+    claim ids; then the one problem the messaging misses, if any.'

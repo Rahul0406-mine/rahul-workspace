@@ -1,0 +1,20 @@
+company: Braintrust
+checked: '2026-11-14'
+identity_decision:
+  chosen: Braintrust, the AI agent observability and evaluation platform at braintrust.dev (chief executive Ankur Goyal, claimed by Axios Pro via search excerpt)
+  rejected: Braintrust the decentralized freelance talent network at usebraintrust.com (founders Adam Jackson and Gabriel Luna-Ostaseski, crypto token BTRST; search excerpts)
+  evidence:
+  - 'The posting text opens "Braintrust is the agent observability platform" and names Notion, Stripe, Box, OpenAI and Cloudflare as customers (observed, Ashby posting via board feed, 2026-11-14)'
+  - 'The company careers page at braintrust.dev/careers lists the GTM Engineer role, San Francisco (observed, 2026-11-14)'
+  - 'The Ashby board slug Braintrust holds the same posting id 65e834aa-ef60-45de-aed6-bc0fe9066f09 with 32 listed jobs matching the careers page count (observed, 2026-11-14)'
+  confidence: high
+facts:
+- {id: bt-01, fact: 'Sells Observe (tracing and live monitoring), Evaluate (experiments and scoring with models, code or humans), Discover (pattern finding in traces), Loop (assistant that writes prompts, scorers and datasets), plus its own database Brainstore; claims SOC 2 Type II, GDPR and HIPAA', source: braintrust.dev homepage, type: claimed, read: full page}
+- {id: bt-02, fact: 'Named customers on the homepage: Cloudflare, Pylon, Box, Notion, Replit, Graphite, Retool, Coursera; the posting adds Stripe and OpenAI', source: homepage and posting, type: claimed, read: full page}
+- {id: bt-03, fact: 'Pricing page: Starter 0 dollars a month, Pro 249 dollars a month (6 to 12 months free for qualifying startups), Enterprise custom; usage metered by processed data (1 GB then 4 dollars per GB on Starter), scores (10,000 then 2.50 dollars per 1,000), retention 14 days on Starter and 30 days on Pro; self-hosting only on Enterprise', source: braintrust.dev/pricing, type: observed, read: full page}
+- {id: bt-04, fact: 'Series B of 80 million dollars led by Iconiq at 800 million dollars post-money, February 17, 2026, with Andreessen Horowitz, Greylock, basecase capital and Elad Gil; earlier Series A of 36 million dollars led by Andreessen Horowitz; aggregator total about 121 million dollars', source: Axios Pro and SiliconANGLE search excerpts, type: claimed, read: excerpt only}
+- {id: bt-05, fact: 'Employee count: 51 to 200 from one directory listing; weak source', source: Parsers.vc excerpt, type: claimed, read: excerpt only}
+- {id: bt-06, fact: 'Careers page lists 32 open roles across San Francisco, New York City, Seattle, Chicago, Austin, Denver, Boston and London; only one is remote (Software Engineer, SDK). 22 of the 32 are sales, solutions, marketing, recruiting or go to market operations roles (counted from the listing)', source: braintrust.dev/careers and Ashby board feed, type: observed, read: full page and feed}
+- {id: bt-07, fact: 'Ten of the 32 roles are account executives by region, plus three Solutions Engineers, two SDRs, Head of Sales Enablement, Head of Field Marketing, Growth Marketing Lead, Head of GTM Ops, Sales Recruiter: a large go to market build out', source: careers page, type: observed (count), inference (meaning)}
+hq: San Francisco (careers page and Series B coverage; the directory listing says Menlo Park, conflicting)
+stage: Series B, about 9 months after the round

@@ -1,0 +1,104 @@
+checked: '2026-11-13'
+ranking_rule: size plus impact; ties to impact then size; evidence label shown, never changes rank (decision 237)
+problems:
+- rank: '1'
+  problem: Cloudflare and bundling routes may pull hosts away from a channel product, at least at the long tail and at hosts that want agent charging
+  size: '5'
+  impact: '5'
+  label: inferred
+  claims: bv-16 bv-18 bv-19 bv-20 nf-01
+- rank: '2'
+  problem: How many of the 100+ partners actively sell protection, and how many protected sites pay, is not public
+  size: '5'
+  impact: '5'
+  label: unknown
+  claims: bv-04 bv-05 bv-22 nf-05
+- rank: '3'
+  problem: The agent traffic thesis (hosts earning from managing agents) has no buyer evidence yet
+  size: '4'
+  impact: '5'
+  label: inferred
+  claims: bv-09 bv-17 bv-21 nf-02
+- rank: '4'
+  problem: A new global outbound motion for 12 regions needs target lists, signals and a measured loop
+  size: '4'
+  impact: '5'
+  label: inferred from posting and funding
+  claims: bv-01 bv-03 bv-04 bv-13
+- rank: '5'
+  problem: 'Public proof is thin: no named partners, no benchmark, no price, no first hand reviews, unchanged reach figures'
+  size: '4'
+  impact: '4'
+  label: observed
+  claims: bv-11 bv-22 nf-04
+- rank: '6'
+  problem: Hosts disagree on whose problem bots are, so some treat it as a cost line, not a product
+  size: '3'
+  impact: '4'
+  label: observed
+  claims: bv-17 nf-03
+- rank: '7'
+  problem: Mistakes that block legitimate customers or agents land on the host's support desk
+  size: '3'
+  impact: '4'
+  label: inferred
+  claims: bv-21 bv-10
+- rank: '8'
+  problem: Hosting is margin pressured and consolidating, which may shrink or concentrate the buyer pool
+  size: '3'
+  impact: '4'
+  label: inferred, weak (trade headlines only)
+  claims: bv-08
+- rank: '9'
+  problem: Regional selling needs local language and local presence in 12 new regions
+  size: '2'
+  impact: '3'
+  label: inferred
+  claims: bv-02 bv-13
+builds:
+- problem_rank: '4'
+  name: Hosting provider map and signal scoring for outbound
+  what_it_is: Find hosting, cloud and managed service providers worldwide from public sources, resolve the many brands and network numbers of one company into one account, estimate size and fit, add pain signals (public policy posts on artificial intelligence crawlers, status page incidents, event sponsorship, partner directories of rivals), score and rank them, and push ranked accounts with reasons into HubSpot for human review.
+  decision: Which hosts to approach first, with what trigger and message angle.
+  access: 'Level two: public directories, network registries, rival partner lists, event lists, trade press. Level one (real) needs Blackwall''s partner list and won deals to learn what a good partner is. Level three: synthetic hosts for tests.'
+  hard: Entity resolution across brands, resellers and network numbers; estimating hosted domains without private data; scoring with no labelled wins; keeping outreach rules (no cold location asks, no mass sends).
+  baseline: Unknown; presumably manual lists and event leads.
+  stop: Blackwall already has a partner database and scoring, or fewer than a few hundred resolvable hosts.
+  learning: Entity resolution, scoring and evaluation, Python and SQL depth, HubSpot data model (gaps, not reasons to shrink)
+- problem_rank: '1'
+  name: Host adoption radar for rival routes
+  what_it_is: Track public signs that hosts adopt Cloudflare AI Crawl Control, Imunify360 bot management, BitNinja or in house rules (announcements, documentation, changelogs, plan pages, status posts) and show which Blackwall prospects and partners are at risk or open.
+  decision: Where to defend, where to approach, which message to use against which rival.
+  access: Level two public pages only.
+  hard: Reading change in unstructured pages reliably; telling a feature page from real adoption.
+  baseline: Unknown; probably ad hoc.
+  stop: Adoption almost never appears publicly.
+  learning: Page change detection, extraction, evaluation
+- problem_rank: '3'
+  name: Agent versus bot classification benchmark
+  what_it_is: Build a labelled replay set from public verified bot and agent lists and published address ranges, run simple rules and a model against it, and report false blocks of legitimate agents and missed bots with confidence intervals.
+  decision: Whether agent traffic can be sold as a trustworthy feature and where rules fail.
+  access: Level three synthetic and level two public lists; real traffic needs a partner's consent.
+  hard: Ground truth for intent; adversarial agents that imitate verified ones.
+  baseline: Unknown; no public benchmark exists.
+  stop: Public lists too thin to label.
+  learning: Traffic features, evaluation methods, adversarial testing
+- problem_rank: '5'
+  name: 'Evidence pack for hosts: cost of bots calculator'
+  what_it_is: A tested model that lets a host plug in server count and bot share and see cost and speed effects, with every input sourced and uncertainty shown, to replace untested saving claims (10 to 25 percent).
+  decision: Whether a host should trial protection.
+  access: Level two public bot share data; level three synthetic hosts.
+  hard: Honest uncertainty; most inputs are private.
+  baseline: Company claim of 10 to 25 percent.
+  stop: Hosts do not use calculators in buying.
+  learning: Cost modelling, uncertainty communication
+- problem_rank: '2'
+  name: Partner activation tracker (needs company data)
+  what_it_is: Join partner onboarding, protected site counts and paid status to see which partners activate and why; flag partners that stall.
+  decision: Which partners get help, which need a different offer.
+  access: Level one only for truth; synthetic events prove only that the rules run.
+  hard: Causal reading of what makes partners activate.
+  baseline: Unknown.
+  stop: Company already has it.
+  learning: Funnel modelling, experiment design
+tests_note: Three separate tests per build (commercial, policy, technical) are described in the master document; none was run.

@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+ranking_rule: size plus impact; ties to impact then size; evidence label shown, never changes rank (decision 237). Scores describe stakes if the problem is material, not demonstrated loss.
+problems:
+- {rank: '1', problem: 'Existing HubSpot data may be dirty and unscored, so campaigns and sales follow up on weak leads', size: '5', impact: '5', label: inferred, claims: 'kc-03', size_reason: 'Posting makes cleaning, scoring and enrichment the first stated duties; touches every campaign', impact_reason: 'Sales trust and pipeline contribution depend on lead quality', disproof: 'A scoring model and clean data already exist and this is a backfill'}
+- {rank: '2', problem: 'North America pipeline is built by one junior hire from two sources with no stated sales development team', size: '4', impact: '5', label: inferred, claims: 'kc-02 kc-10', size_reason: 'Region described as expansion target', impact_reason: 'Whole regional pipeline rests on one role', disproof: 'A sales development team exists and the hire only supports it'}
+- {rank: '3', problem: 'Competitors write the comparison content buyers read when searching for Kameleoon alternatives', size: '3', impact: '3', label: observed for ranking pages, inferred for deal impact, claims: 'kg-03', size_reason: 'Affects the evaluation stage', impact_reason: 'Unknown effect on enterprise deals', disproof: 'Buyers come through sales led channels that ignore these pages'}
+builds:
+- {for_problem: '1', proposal: 'Public demonstration: a HubSpot style lead scoring and enrichment flow with Apollo and Apify exports, run on sample data with Claude, plus a write-up of the scoring rules', status: conditional, decision_note: 'Do only if Rahul decides to apply; relevant to a dozen similar roles, not only this one. No outreach until Rahul chooses.'}
+- {for_problem: '2', proposal: 'No build justified yet; first learn whether non-residents are considered at all.', status: none}
+- {for_problem: '3', proposal: 'No build; low evidence.', status: none}

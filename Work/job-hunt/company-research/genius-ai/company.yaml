@@ -1,0 +1,23 @@
+company: Genius AI (formerly GlossGenius)
+checked: '2026-11-19'
+identity:
+  verdict: The employer is Genius AI, the July 2026 rebrand of GlossGenius, a New York software company. It is NOT geniusai.com.
+  evidence: observed
+  what_was_checked:
+  - geniusai.com (fetched 2026-11-19) is an unrelated Bay Area IT, electronics and drone video service run by one person. It has no jobs and no link to the Ashby board. Ruled out.
+  - www.geniusai.com returned 404.
+  - glossgenius.com careers page (fetched 2026-11-19) is titled "Careers | Genius AI" and says "Genius AI is the autonomous operating system for service businesses". The Ashby board geniusai holds its engineering, design, product and marketing roles.
+  - Funding and rebrand coverage (Fortune 2026-07-21, Pulse 2 2026-07-24, Techstars blog, search excerpts) says GlossGenius became Genius AI, with GlossGenius kept as one product. Fortune, Pulse 2 and Techstars were read through a page reader (summaries, not raw text).
+  note: Product pages and the apply flow still use the GlossGenius name. The posting text itself names GlossGenius and Reception as products of Genius AI.
+vertical: Software for in-person appointment based service businesses (beauty, wellness, med spas, health adjacent, fitness). Booking, scheduling, payments and point of sale, marketing, client management, payroll, plus AI agents (Growth Analyst, Marketer, Reception voice and text receptionist, electronic medical records for med spas).
+business_model: Monthly software plans (Standard 28, Gold 56, Platinum 168 US dollars a month at monthly billing; annual saves 12 to 14 percent; med spa plans 168 and 298) plus payment processing fees (2.4 percent plus 15 cents card present, 2.9 percent plus 30 cents invoices), instant payout fees, hardware, financing, payroll add ons. The share of revenue from payments is not stated in any source found.
+pricing_source: glossgenius.com/pricing fetched 2026-11-19 (observed)
+founders: Danielle Cohen-Shohet (chief executive) and Leah Cohen-Shohet, twins (claimed, company about page and press)
+launched: 2017 per Pulse 2; other sources say 2015 or 2016 (conflict, founding year unresolved)
+hq: New York City; also San Francisco and Toronto (hiring locations on the board, observed)
+size:
+  businesses: '125,000+ (press July 2026); 130,000+ (about page); 120,000+ (careers page). Conflict in counts, all company issued'
+  employees: '300 (careers page, 2026-11-19) versus 400 (Fortune, 2026-07-21). Conflict, unresolved'
+  revenue: nearing 200 million US dollars annual run rate (company statement in press, July 2026, claimed)
+funding: 44 million Series D at 1.15 billion valuation, led by Lux Capital with Bessemer, Imaginary Ventures, 2048 Ventures, L Catterton Growth, StepStone (claimed, press July 2026). Total raised over 120 or 125 million (sources differ; one directory says 148.9 million).
+impact_claims: 'Posting: 106M admin hours, 2.0B extra revenue, 624M touch points. Careers page: 112M hours, 2.14B, 628M. Press: 112M hours, 2B. The numbers rise over time; counters are company issued and the method is not published.'

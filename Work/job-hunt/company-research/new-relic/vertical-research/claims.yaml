@@ -1,0 +1,70 @@
+checked: '2026-11-14'
+claims:
+- id: nr-c01
+  claim: The company at newrelic.com is the observability company that posted the role
+  evidence: observed, own site and board mission text match
+  source: s-01, s-03
+- id: nr-c02
+  claim: The GTM AI Engineer posting was removed on 2026-11-04
+  evidence: observed on one third party board; not confirmed on the employer page
+  source: s-02
+- id: nr-c03
+  claim: The role is open now
+  evidence: inferred false; removal notice plus absence from the board summary
+  source: s-01, s-02
+- id: nr-c04
+  claim: The role can be done remotely (In-Office or Remote, hiring in Chicago)
+  evidence: observed on third party; claimed, not on employer page
+  source: s-02, s-06
+- id: nr-c05
+  claim: Base pay 95K to 119K dollars plus bonus plan
+  evidence: observed, third party copy
+  source: s-02
+- id: nr-c06
+  claim: Visa sponsorship is not available
+  evidence: observed, third party copy
+  source: s-02
+- id: nr-c07
+  claim: Francisco Partners and TPG took New Relic private in a 6.5 billion dollar deal announced July 2023
+  evidence: claimed, multiple outlets, excerpts
+  source: s-07
+- id: nr-c08
+  claim: Vista Equity Partners bought New Relic in 2024
+  evidence: contradicted by the other sources; discarded
+  source: s-07
+- id: nr-c09
+  claim: Nandini Ramani is chief executive, Hein Hellemons chief revenue officer, Katrina Wong chief marketing officer
+  evidence: observed, own site
+  source: s-04
+- id: nr-c10
+  claim: The leadership page names no revenue operations or GTM engineering leader
+  evidence: observed absence on one page
+  source: s-04
+- id: nr-c11
+  claim: New Relic launched an Agentic Platform (preview, 2026-02-24), Knowledge (2026-05), Autopilot and Ground Truth (2026-06-23)
+  evidence: claimed, company press releases, excerpts
+  source: s-08, s-09
+- id: nr-c12
+  claim: New Relic published two Datadog pricing comparison posts on 2026-11-04
+  evidence: observed titles on blog index
+  source: s-05
+- id: nr-c13
+  claim: Datadog third quarter 2026 revenue was about 1.20 billion dollars, up 35 percent
+  evidence: claimed, Datadog results, excerpt
+  source: s-10
+- id: nr-c14
+  claim: At the 2023 deal New Relic grew about 18 percent against 25 percent for Dynatrace
+  evidence: claimed, press excerpts, three years old
+  source: s-07
+- id: nr-c15
+  claim: The GTM team is a Revenue Velocity engine serving sales led, expansion and product led growth
+  evidence: observed, third party copy of posting
+  source: s-02
+- id: nr-c16
+  claim: A sibling Manager, GTM Engineering role at 136K to 170K was posted 2026-06-25
+  evidence: claimed, search excerpt
+  source: s-06
+- id: nr-c17
+  claim: Headcount is about 2,999
+  evidence: unverified, undated posting record field
+  source: posting record

@@ -1,0 +1,20 @@
+checked: '2026-11-19'
+limit: 'Only checkr.com blog first page, the Truv press article, homepage and careers page were read. LinkedIn, X, YouTube, podcasts and the resources library were not reached, so the content picture is partial.'
+blog:
+  source: https://checkr.com/blog
+  window: 'one dated post visible, 2026-06-23'
+  rate: 'not determinable'
+  themes:
+  - 'Company momentum and product (Checkr AI: answers about identity, safety and credibility), 2026-06-23'
+  - 'Trust as a recurring theme (second post slug building the future of trust)'
+  label: observed
+resources:
+- 'checkr.com/resources/articles hosts long form comparison content, for example Best Employment Verification Platforms for 2026 (appears in search) and the Truv acquisition article.'
+- 'Search capture against Checkr: rivals Cisive, Argyle and Vetty publish Checkr alternatives and comparison posts; Checkr answers with its own comparison article against The Work Number.'
+patterns:
+- 'Brand language is AI verification and decisions that matter; the posting repeats it (AI verification in the moments that matter most).'
+- 'Comparison and alternatives content is the contested search space; Checkr both attacks (platform comparisons) and is attacked.'
+- 'The posting asks for SEO and AEO, email and social execution, so the company wants more content output than the public blog shows.'
+opportunities_for_proof_of_work:
+- 'A hypothetical, labelled public data post: how a marketing team could structure lead flow for state benefit agencies, using only public procurement notices.'
+- 'A comparison of how rivals frame Checkr in answer engines, using public searches only.'

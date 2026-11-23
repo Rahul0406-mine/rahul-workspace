@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+note: 'Conditional build proposals only. No claim these are wanted. Ranked by size and impact; difficulty and Rahul experience never lower a build (decision 237). Evidence is inferred unless stated.'
+builds:
+- {problem: cn-01, build: 'Win and loss map: for each rival, what finance teams switch from or to, built from public review text and comparison pages', first_step: 'Collect review excerpts mentioning Ramp, Spendesk, Zluri and Vendr against Cledara and tag the stated reason', evidence_needed: 'review text (G2 pages were not reached)'}
+- {problem: cn-02, build: 'Revenue operations audit workbook: map signup, demo, partner and customer events to one customer relationship management record and list the breaks', first_step: 'Draw the funnel from public pages (signup, book a demo, partner page) and list the data each step should capture', evidence_needed: 'actual tools in use, only learnable by asking or by an interview'}
+- {problem: cn-03, build: 'Artificial intelligence spend lead signal: spot companies with fast growing artificial intelligence tool spend from public signals and route them to sales', first_step: 'Define three public signals and test on twenty companies', evidence_needed: 'whether Cledara already does this'}
+- {problem: cn-04, build: 'Price meter simulator for prospects across the four meters', first_step: 'Model three company sizes on the published plan prices', evidence_needed: 'Cledara Spend price, not published'}
+- {problem: cn-05, build: 'Alternatives search position tracker for Cledara versus rivals', first_step: 'Record who ranks for twenty Cledara alternatives queries', evidence_needed: 'search results access'}
+immediate_scope: 'Secfix remains the active demonstration; Cledara is a research case. Any build would first need the real revenue stack facts.'

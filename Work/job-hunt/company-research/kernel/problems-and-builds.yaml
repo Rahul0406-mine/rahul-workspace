@@ -1,0 +1,34 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures.
+problems:
+- rank: 1
+  problem: Selling a trust product (guaranteed accuracy, a registry for agents) against Dun and Bradstreet, ZoomInfo and platform native matching with accuracy claims that have no published method. If buyers cannot verify accuracy, enterprise deals stall in proof of value.
+  size: 5
+  impact: 5
+  label: inferred from claims and rival set
+  build: A public accuracy test kit (reproducible matching benchmark on open register data) the sales team can run in a proof of value; first version tests duplicates and parent mapping on a sample customer relationship manager export.
+- rank: 2
+  problem: Revenue operations and commercial systems are built at once (forecasting, quota planning, incentive compensation, routing, attribution) while headcount and sellers grow. Errors in territory, credit or forecast hit every rep.
+  size: 4
+  impact: 5
+  label: inferred from posting and board
+  build: "A revenue rules book in code: account assignment, ownership dispute and meeting credit rules as tested logic with audit trail and a weekly exception report."
+- rank: 3
+  problem: Pipeline and signals for outbound exist as manual research while Kernel's own product is the obvious account foundation; the company is its own first test and its first public proof.
+  size: 4
+  impact: 4
+  label: inferred from posting
+  build: "An account foundation and signal system: Kernel identifier on every account, hierarchy aware scoring, Clay enrichment, routing and approval sequences, reporting by parent."
+- rank: 4
+  problem: Name collision with the browser company and no public blog or search presence to own the brand in agent and revenue operations searches.
+  size: 3
+  impact: 3
+  label: observed in search results
+  build: A search presence tracker for the brand and category terms, with weekly check and content gaps for the marketing team.
+- rank: 5
+  problem: Registry for agents vision has no visible developer entry point (no docs or lookup read), so agents cannot find or try it.
+  size: 3
+  impact: 4
+  label: observed gap in reading
+  build: A free entity lookup prototype spec and an agent tool wrapper (a tool definition that calls Kernel and returns an entity card), shown as a design only.
+builds_note: All builds are conditional proposals. None was shared with the company. Zero tool spend; free reads only.

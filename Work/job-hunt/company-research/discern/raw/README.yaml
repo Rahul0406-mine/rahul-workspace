@@ -1,0 +1,5 @@
+files:
+- file: ashby-board.json
+  what: Ashby posting API response for the Discern board with compensation, retrieved with curl 2026-11-14; 4 jobs; GTM Engineer record published 2026-11-04, remote true, salary 140000 to 165000 dollars a year, equity 0 to 0.1 percent
+  state: read (metadata parsed with a script)
+not_saved: Pages read through the free page reader (homepage, pricing, what-is-discern, comparison page, press release copies) were summarised into the claims file; full text was not saved to disk.

@@ -1,0 +1,104 @@
+company: Logz.io
+checked: '2026-11-14'
+company_key: logzio
+role:
+  title: Marketing AI Specialist
+  department: Marketing
+  team: Marketing
+  commitment: Full-Time
+  posting_id: 55b2afb6-9b40-4e34-a2f7-f5821177e19b
+  apply_url: https://jobs.lever.co/logz/55b2afb6-9b40-4e34-a2f7-f5821177e19b/apply
+  posting_url: https://jobs.lever.co/logz/55b2afb6-9b40-4e34-a2f7-f5821177e19b
+  title_class: Responsibility-based marketing systems engineering match; current title
+    is not GTM Engineer
+  reports_to: not stated
+  historical_title: GTM Engineer - Marketing
+status_now:
+  open: true
+  evidence: Lever posting page read 2026-11-14 shows an Apply for this job button
+    and no closed notice; Lever application programming interface for board logz lists
+    the posting (created 2026-11-04T11:34 UTC); the board lists three postings in
+    total.
+  label: observed
+  publication_date: 2026-11-04 (Lever createdAt field, observed); matches first_seen
+    in the posting record
+apply_page:
+  read: true
+  fields: 'Optional Apply with LinkedIn; resume upload (100 megabyte limit); required:
+    full name, email, phone; optional: current location, current company; link fields
+    for LinkedIn, Twitter, GitHub, portfolio and other site; opt-in consent to be
+    contacted about future roles for up to 4 years; no screening questions shown.'
+  ai_notice: The page says the company may use artificial intelligence tools to review
+    applications, analyse resumes and flag potential inconsistencies or verification
+    signals; final decisions are made by humans.
+  contact_rule: No contact rule or instruction against contacting staff is stated.
+  label: observed
+workplace:
+  lever_workplace_type: hybrid
+  location: Tel Aviv, Israel
+  country_field: IL
+  days_in_office: not stated
+  remote_from_india: not stated; not offered in any text read
+  label: observed
+  note: Hybrid is stated; the number of office days is not. Location never rejects
+    a role (workspace rule), but this one carries a presence requirement for Tel Aviv
+    that must be settled before any application work.
+pay:
+  stated: false
+  note: No pay in the posting or the Lever data (salaryRange absent). Pay band cannot
+    be checked against the 60 to 150 thousand range; tag as pay unknown.
+  label: observed absence in two places (posting page, Lever data)
+india_eligibility: unknown; no source says anything about candidates outside Israel
+  or the United States
+requirements_quoted:
+- 3+ years in marketing operations or GTM engineering at a B2B SaaS company.
+- 'Deep HubSpot expertise: you have built and run complex marketing automation (workflows,
+  nurture, scoring, custom properties and objects, campaign reporting). Certifications
+  are a plus; real builds matter more.'
+- 'A builder mindset: comfortable with APIs, webhooks and integrations, and you build
+  automations with tools like Clay, n8n, Make or Zapier.'
+- 'AI fluency: you have used LLMs (such as Claude) to build practical GTM workflows,
+  not just experiments.'
+- 'Data skills: enrich, clean and dedupe account and contact data; spreadsheets and
+  basic SQL.'
+- Clear communication in fluent English.
+advantages_quoted:
+- Salesforce knowledge
+- Python or JavaScript scripting
+- Experience with data enrichment and intent tools (Clay, ZoomInfo, Apollo or similar)
+- Experience with account-based marketing in North America and Europe, Middle East
+  and Africa
+- Familiarity with B2B SaaS, developer or observability products
+tools_named:
+- HubSpot
+- Salesforce
+- Clay
+- n8n
+- Make
+- Zapier
+- Apollo
+- ZoomInfo
+- Claude
+- Python
+- JavaScript
+- Structured Query Language
+rahul_fit_notes:
+  stated_gap: The posting asks for 3 or more years in marketing operations or GTM
+    engineering at a B2B software company. Rahul has no such record. Posting says
+    real builds matter more than certifications for HubSpot, which leaves room for
+    proof of work, but the years requirement is a stated barrier and is not hidden.
+  label: inferred from the posting; no assessment of Rahul beyond the workspace rules
+red_flags:
+- Presence in Tel Aviv, hybrid, days unknown
+- No pay
+- 3 or more years asked
+- Role depends on partnership with a revenue operations team that owns Salesforce;
+  the boundary is the hire to define
+application_status: none; drafts only, Rahul sends
+current_source_recheck:
+  source: https://api.lever.co/v0/postings/logz?mode=json
+  same_posting_identifier: true
+  result: Same role identifier listed with Marketing AI Specialist title; duties remain
+    HubSpot, scoring, routing and marketing agents. Historical November 14 title preserved.
+  evidence_copy: .machine/archive/Building Archive/yesterday-completion/review/raw/logzio.json
+  hiring_intent: not independently verified

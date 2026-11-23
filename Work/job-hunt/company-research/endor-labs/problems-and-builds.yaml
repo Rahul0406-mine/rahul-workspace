@@ -1,0 +1,40 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul experience never lower a rank or the build (decision 237). All are conditional risks, not proven failures.
+problems:
+- rank: 1
+  problem: A crowded and fast moving category where coding agent vendors and large platforms may bundle security, while the company sells to the same security buyers as Snyk, Semgrep and others.
+  size: 5
+  impact: 5
+  label: inferred
+  build: "A hypothetical competitor and win loss tracker on public data: which rivals ship agent governance features, with dated claims, so sellers see current positioning. Design plus a small working version."
+- rank: 2
+  problem: A fast sales hiring spree (about 12 sales roles open) while internal systems must scale across Sales, Marketing, Business Development and finance at once.
+  size: 5
+  impact: 4
+  label: observed (jobs) and inferred
+  build: "Internal agent workflows for a new seller's first ninety days: account research brief, call preparation, CRM hygiene and follow up drafting. Built on synthetic accounts and labelled hypothetical."
+- rank: 3
+  problem: Free no account developer usage may not reach sales systems, so interest never becomes a known lead.
+  size: 4
+  impact: 5
+  label: inferred
+  build: A signal design that joins public developer activity (stars, installs, content engagement) to account lists with approval before outreach. Design only, since product data is not accessible.
+- rank: 4
+  problem: Content volume is high but pipeline attribution is invisible from outside; comparison pages and research may not feed routing.
+  size: 4
+  impact: 4
+  label: inferred
+  build: A content to account signal map for comparison pages and vulnerability posts, with scoring rules for revenue operations to review.
+- rank: 5
+  problem: No published prices and layered meters create buyer friction and a longer sales cycle.
+  size: 4
+  impact: 3
+  label: observed and inferred
+  build: A quote explainer draft for sellers covering seats, quotas and add-on credits, using public pricing rules only.
+- rank: 6
+  problem: Few public reviews and heavy self reported metrics leave proof to rival blogs and analyst reports.
+  size: 3
+  impact: 3
+  label: observed and inferred
+  build: "A customer proof library process: story, quote and metric tracked per account with consent status."
+evidence_decision: Builds are conditional on someone at the company confirming the problem. Nothing here claims access to their systems.

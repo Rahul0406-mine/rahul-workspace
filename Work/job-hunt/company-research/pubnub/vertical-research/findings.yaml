@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+findings:
+- {id: pf-01, finding: 'The role is a real build role close to what Rahul wants: AI agents, automations, enrichment and integrations for go-to-market teams, in TypeScript and LLM APIs, with Claude Code and agent skills named as nice to have. Pay is shown.', evidence: 'pn-01 pn-02 pn-03', type: observed}
+- {id: pf-02, finding: 'The role is open on the board interface, though the apply page text said no openings. Confirm in a browser before relying on it.', evidence: 'pn-05', type: conflict}
+- {id: pf-03, finding: 'PubNub is pivoting its growth effort to Blocks.ai, a new agent network launched 2026-07-08 with no named customers, no pricing and a small launch reception. Four of five open roles are developer marketing and activation around it.', evidence: 'pn-04 pn-09 pn-10 pn-17', type: observed plus inferred}
+- {id: pf-04, finding: 'The core product competes in a crowded field. Per user pricing is called opaque and sometimes expensive in small review samples and by a rival; a rival with disclosed conflict claims stronger delivery guarantees.', evidence: 'pn-08 pn-14 pn-15 pn-16', type: claimed}
+- {id: pf-05, finding: 'Company size and health are not established: headcount 119 to 147 and revenue 3.4 to 46.2 million dollars depending on source; last confirmed funding is November 2021, nearly five years ago.', evidence: 'pn-12 pn-13', type: unknown}
+- {id: pf-06, finding: 'Country eligibility is unknown. B2B contract in Poland means contractor invoicing; whether a candidate outside Poland is considered is not stated.', evidence: 'pn-01', type: unknown}
+- {id: pf-07, finding: 'Content is steady (about one post a week) and AI heavy; it covers product and developer topics, so the marketing team already produces developer content that a go-to-market engineer could instrument and scale.', evidence: 'pn-11', type: observed plus inferred}

@@ -1,0 +1,41 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact (decision 237), not by what Rahul can build. All are hypotheses from public material; none claims knowledge of Vega's internal systems.
+problems:
+- rank: 1
+  problem: Crowded, heavily funded AI-native TPA field, with proof of results coming only from the company itself
+  size: Reserv (125 million Series C), Corgi Claims, incumbents with their own AI; every deal competes against these
+  impact: Decides win rate on every account
+  evidence: claimed press summaries and observed site
+- rank: 2
+  problem: Long sales cycle in a finite account universe; missing the moment of change costs a deal that cannot be replaced
+  size: Whole revenue motion
+  impact: High; the posting names timing as the core job
+  evidence: observed in posting
+- rank: 3
+  problem: Buying signals are insurance specific and scattered across public sources (leadership changes, loss ratios, filings, RFPs, state expansion)
+  evidence: inferred from posting
+  size: Every account
+  impact: Medium to high
+- rank: 4
+  problem: Field events and follow up are likely handled by hand
+  evidence: inferred from posting and open events role
+  size: One channel
+  impact: Medium
+- rank: 5
+  problem: CRM data model and trusted reporting need to be created while the team scales
+  evidence: inferred
+  size: Internal
+  impact: Medium
+- rank: 6
+  problem: Facts about Vega are muddled across directories and a same named competitor
+  evidence: observed
+  size: Brand trust and search
+  impact: Low to medium
+builds_conditional:
+- for_problem: 3
+  idea: A public data signal map for a sample of carriers and managing general agents, scored from open sources, shown as a hypothetical demonstration on public data
+  labels: Hypothetical. Uses public data only. Does not prove Vega's actual conversion or data. Do not claim Vega access.
+  evidence_decision: Build only after Rahul decides this company is worth a proof of work; first, read the Ashby page and founder posts.
+- for_problem: 2
+  idea: A nurture and resurfacing workflow sketch for long cycle accounts, built on synthetic accounts
+  labels: Hypothetical, synthetic data

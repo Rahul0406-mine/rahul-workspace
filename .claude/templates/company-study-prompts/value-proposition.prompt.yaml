@@ -1,0 +1,55 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: value-proposition
+miro_pages: '30'
+source:
+  kind: adapted
+  notion_prompts:
+  - Creating a Value Proposition Canvas
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- customer_segments
+- customer_stories
+- customer_problems
+- product_description
+- proof_and_integrations
+- frame_research_output
+- research_output
+- competitors
+research_prompt:
+  role: Customer researcher reading the jobs, pains and gains of [company] buyers and what the product offers against
+    them.
+  goal: Collect, for each main segment of [company], the jobs the customer is trying to do, the pains and gains
+    they state, and the products and pain relievers the company offers.
+  inputs:
+  - company
+  - customer_segments
+  - customer_stories
+  - customer_problems
+  - product_description
+  - proof_and_integrations
+  rules:
+  - Customer side (jobs, pains, gains) comes from customer sources; company side (products, pain relievers, gain
+    creators) comes from the company's pages. Keep the two sides apart.
+  - 'Write each job as: when [situation], I want [outcome], so I can [result]; mark it inference when no source
+    states the situation.'
+  - Rank pains and gains only by how often and how strongly sources state them, never by what the product happens
+    to solve.
+  output_format: 'A canvas per segment with two halves: customer (jobs, pains, gains) and company (products, pain
+    relievers, gain creators), each line with claim id and evidence type.'
+analysis_prompt:
+  role: Analyst checking the fit between what customers want and what [company] offers.
+  goal: From the researched canvas, mark which pains have a reliever, which relievers answer no stated pain, and
+    which gains are unserved.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  - competitors
+  rules:
+  - A fit is a pain with a named reliever and both sides sourced; anything else is a candidate, labelled hypothesis.
+  - A reliever answering no stated pain is a possible overclaim; list it.
+  - Say which unserved pain or gain a competitor does serve, with the competitor row id.
+  output_format: 'Three lists: fits, relievers with no pain, pains or gains unserved; each item with claim ids and
+    evidence type.'

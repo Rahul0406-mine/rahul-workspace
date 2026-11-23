@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Free WebSearch and WebFetch only; no Tavily credits spent. NOT reached: LinkedIn and X feeds, Hacker News, Reddit, G2, Trustpilot reviews of Discern, the case study pages (Renofi, Accolade), the Discern security page, the blog index, the original Business Wire release (only copies read), Crunchbase, PitchBook, the application form. Queries run: funding and Series A; rival comparisons.'
+sources:
+- {id: ds-01, url: 'https://api.ashbyhq.com/posting-api/job-board/Discern?includeCompensation=true', what: job board feed, 4 jobs, state: read}
+- {id: ds-02, url: 'https://jobs.ashbyhq.com/Discern/e2479db3-8ffb-4e60-9400-c679ac9b4f45', what: posting text from retained extraction, state: read}
+- {id: ds-03, url: 'https://www.discern.com', what: homepage, state: read}
+- {id: ds-04, url: 'https://www.discern.com/pricing', what: pricing page, state: read}
+- {id: ds-05, url: 'https://www.discern.com/resources/what-is-discern', what: product explainer, state: read}
+- {id: ds-06, url: 'https://www.discern.com/resources/registered-agent-compliance-platform', what: Discern written rival comparison (interested), state: read}
+- {id: ds-07, url: 'https://www.01net.it/800-enterprises-including-vestwell-accolade-partners-and-ia-ventures-now-use-discern-to-automate-state-filings/', what: copy of the 2026-07-29 press release, state: read}
+- {id: ds-08, url: 'https://raising.fi/news/discern-series-a-july-2026', what: funding news, 10 million Series A, names Helen Lin, state: read}
+- {id: ds-09, url: 'https://www.legaltechmonitor.com/2026/07/legal-entity-management-platform-discern-announces-10m-in-series-a-funding/', what: funding news, 10 million, state: read}
+- {id: ds-10, url: 'https://pulse2.com/discern-10-million-series-a-raised-to-automate-state-filings/', what: funding news, state: excerpt}
+- {id: ds-11, url: 'search results for Discern Cogency CSC Northwest comparisons', what: rival comparison pages by Discern, Registered Agents Inc and ZenBusiness, state: excerpt}
+- {id: ds-12, url: 'investor listings for Walkabout Ventures (seedtable, cbinsights, teaserclub)', what: pre-seed 2024 listing and Series A date conflict, state: excerpt}

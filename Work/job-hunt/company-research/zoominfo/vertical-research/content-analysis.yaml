@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+limit: 'Read in full through the fetch tool summary: zoominfo.com/labs, the repositioning page, and two Pipeline blog pages (GTM engineer hype updated 2026-07-07, GTM Studio versus Clay updated 2026-05-30). Not reached: chief executive and company posts on LinkedIn and X, YouTube, podcasts, Reddit, the quarterly call transcript, and any ZI Labs team member posts. No claim about posting frequency can be made.'
+channels_read:
+- channel: Pipeline blog (pipeline.zoominfo.com)
+  evidence: dozens of versus pages (Clay, n8n, Lemlist, Attio, HubSpot, Common Room), a GTM engineering tools list, a GTM engineer explainer
+  label: observed (titles from search results; two pages read)
+patterns:
+- 'Search capture: Clay versus ZoomInfo and X versus Clay (versus ZoomInfo) pages place ZoomInfo in every Clay comparison. Interested content; the pages contain table errors (a column attributes ZoomInfo to Clays database and swaps ratings), so reading them as accurate would be wrong.'
+- 'Defines the GTM engineer role (designs, builds and operates pipelines, enrichment workflows and plays) and cites job posting growth of 205 percent from 2024 to 2025 (a third party figure quoted by ZoomInfo).'
+- 'Uses an author titled GTM Engineer in Residence (Florin Tatulea). Role title is endorsed in public.'
+- 'Quantified customer proof is used for the software (Momentive speed to lead 20 minutes to 60 seconds; Snowflake conversion doubled; Redwood Logistics 99 percent cost per click reduction, 310 percent click through lift, 25 hours a week saved); ZI Labs page has quotes only.'
+grade_for_rahul:
+  what_works_as_proof_of_work: 'a public, honestly labelled comparison of a plan for a customer using GTM Studio style waterfall logic and open tools, with errors in the vendor pages named as such'
+  caution: any post on this company criticising its pricing must carry the evidence label; rival content is interested
+  status: no post drafted, drafts only, applications deferred (decision 221)

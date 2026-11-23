@@ -1,0 +1,34 @@
+checked: '2026-11-14'
+gaps:
+- gap: Cost prediction before running a table (credits wasted on bad inputs, phone number waste)
+  actor: operator or agency builder
+  step: running enrichment
+  claims: cv-01 cv-03 cv-04
+  evidence_strength: G2 excerpt (9 expensive, 3 credits too low) plus one secondhand account
+  competing_explanation: Empty results are not charged and Clay may already show cost estimates in the product
+  next_test: Read Clay documentation on credit estimates and spend limits
+  current_feature_check: not checked against live documentation or changelog
+- gap: Learning curve to first working workflow
+  actor: new operator
+  step: setup
+  claims: cv-03
+  evidence_strength: 16 reviewers in a search excerpt
+  competing_explanation: Templates, university and community may already cut the effort; a powerful tool is allowed a curve
+  next_test: Read G2 reviews directly and the template library
+  current_feature_check: not checked
+- gap: Post-sale health and expansion signals for a usage priced product
+  actor: customer experience and account managers
+  step: renewal and expansion
+  claims: cv-10
+  evidence_strength: inferred from the posting asking for it
+  competing_explanation: Gainsight style tools and Clay Signals may already cover part
+  next_test: Ask only if Rahul applies; build a public synthetic version first
+  current_feature_check: not checked
+- gap: Public price and limits for new agents and Workflows beta
+  actor: buyer evaluating the agent
+  step: evaluation
+  claims: cv-11
+  evidence_strength: one launch recap
+  competing_explanation: Beta products often have no price on purpose
+  next_test: Re-check the pricing page after general release
+  current_feature_check: pricing page 2026-11-14 shows no agent price

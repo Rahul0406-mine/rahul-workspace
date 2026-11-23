@@ -1,0 +1,17 @@
+checked: '2026-11-14'
+note: 'LinkedIn and X pages not reachable; analysis from the posting, ColdIQ and search excerpts only. No post counts or engagement measured.'
+channels:
+- {channel: LinkedIn founder and team accounts, evidence: 'ColdIQ: combined 300,000+ followers (Guillaume 39,000+, Charles 35,000+, a third creator 79,000+)', label: third party claim, date: 2026-03-17}
+- {channel: SEO blog, evidence: '200,000+ monthly visitors per ColdIQ; lemlist blog publishes alternatives, MCP and Claude guides updated 2026-10-07', label: third party claim and observed titles}
+- {channel: GTM Club and webinars, evidence: 'named in the posting as a delivery channel with a club lead (Victor)', label: observed in posting}
+- {channel: Taplio and TweetHunter, evidence: 'sister products for LinkedIn and X creators; hiring fullstack 2026-11-12', label: observed on board}
+- {channel: Creator in Residence, evidence: 'USA remote role posted 2026-11-12 for social media and content', label: observed}
+patterns:
+- 'Operator transparency: "how lemlist uses lemlist" weekly breakdowns with real numbers and mistakes included.'
+- 'Product launches (MCP, Dialer, Lead Finder) each get an outbound play.'
+- 'Comparison and alternatives pages target competitors by name.'
+rahul_angles:
+- 'Study note and post: reverse engineer one lemlist use case campaign publicly, no private data.'
+- 'Build a public deliverability checklist from the 48 hour use case format, shared as proof of work.'
+- 'Post weekly teardown of cold outreach plays in the style the posting asks for.'
+not_measured: 'Post frequency, engagement rates, which topics perform, X presence, YouTube.'

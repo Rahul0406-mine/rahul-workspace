@@ -1,0 +1,43 @@
+checked: '2026-11-14'
+findings:
+- id: pg-f01
+  finding: Both roles are live on the employer's own board and onsite in Berlin four days a week, with no visa sponsorship or relocation help stated. Location does not reject them, but sponsorship is a practical question for Rahul.
+  claims: pg-c01, pg-c02, pg-c13
+  label: observed
+- id: pg-f02
+  finding: The company is a large direct to consumer outdoor brand, not a startup in the software sense. Identity confirmed from its own site. Size is disputed (224 in the record, around 300 in postings) and the posting also says 11 plus markets versus eight.
+  claims: pg-c03, pg-c04, pg-c05, pg-c06
+  label: claimed, conflict
+- id: pg-f03
+  finding: The two roles split one job in two. One owns the system layer (HubSpot, Aircall, messaging, integrations); the other owns the performance layer (funnel analysis, capacity, bonus, revenue per worked hour, automation, artificial intelligence pilots). Together with the intern and analytics engineer posts they show a sales operations team being built around a Tier 1 outsourced partner.
+  claims: pg-c07, pg-c08, pg-c09, pg-c10, pg-c12
+  label: observed
+- id: pg-f04
+  finding: The company's stated aim for the second role is productivity of a sales engine that sells by phone and message, which is unusual for a webshop brand. High ticket, configurable products appear to be sold through consultative calls.
+  claims: pg-c08, pg-c09
+  label: inferred
+- id: pg-f05
+  finding: Customer reviews praise product quality and staff but repeat delivery delays, missing parts and hard to reach complaint handling. This sits beside the sales leakage aim, because a sales engine fed by good reviews depends on fulfilment.
+  claims: pg-c14, pg-c15, pg-c16, pg-c17
+  label: claimed by anonymous reviewers; delivery theme repeated in three countries
+- id: pg-f06
+  finding: Public facts about the company conflict (headquarters, headcount, markets, revenue scale, customer count units). None is resolved by an independent source.
+  claims: pg-c04, pg-c05, pg-c06, pg-c18, pg-c19
+  label: conflict
+- id: pg-f07
+  finding: The category pits an online direct seller against dealer sold premium makers (Renson, Weinor, Warema) and other online sellers. Price and warranty claims are made by each vendor; the company's own comparison page names no rival.
+  claims: pg-c21, pg-c22, pg-c24
+  label: claimed, inferred
+- id: pg-f08
+  finding: A category belief to test is that more automation raises sales productivity. For a high ticket product with long delivery times, the limiting step may be quote follow up, configuration advice and trust, which tooling alone does not fix.
+  claims: pg-c11, pg-c15
+  label: inferred
+- id: pg-f09
+  finding: Nobody in the sources searched talks about the sales operations stack publicly; no practitioner post about the company's HubSpot, Aircall or Tier 1 partner was found (one search, zero relevant results).
+  claims: none
+  label: not found in the sources searched
+forcing_questions:
+- What do winners know that customers do not say? Delivery time is probably the top conversion factor; not evidenced.
+- What does the category take for granted? That a phone sale is needed for a pergola. The company's own Shopify shops and tailormade push may test this.
+- Where is everyone blind? Whether the outsourced Tier 1 partner earns more per worked hour than own staff is not visible publicly.
+- Which pain is nobody building for in public view? Seasonal peak capacity planning for a weather driven product.

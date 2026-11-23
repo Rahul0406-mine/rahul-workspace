@@ -1,0 +1,9 @@
+checked: '2026-11-19'
+verdict: Real, open, early stage role at a very small company in a crowded category; worth tracking, high uncertainty. No application recommended now (applications are deferred).
+findings:
+- {id: lp-f01, finding: 'The role is a founder adjacent pipeline job: run experiments, own campaigns and the systems behind them, for a company whose own product is the outbound system.', evidence: 'observed, s-02'}
+- {id: lp-f02, finding: 'Identity has two faces. The site is a normal sales software product. Outside sources present it as Bittensor Subnet 71 with a token, miners and validators. A candidate should know the company may be partly funded and sold through a crypto network.', evidence: 'observed (site), claimed (media), s-01, s-05, s-06'}
+- {id: lp-f03, finding: 'Commercial proof is thin in public sources. No revenue, funding amount or headcount found; customers are logos and two testimonials; enterprise pipeline described as prospects.', evidence: 'claimed, s-01, s-06'}
+- {id: lp-f04, finding: 'Pricing story is unsettled: public $100 and $500 monthly plans versus a stated $1,000 minimum with annual contracts and outcome pricing talk.', evidence: 'observed plus claimed, s-08, s-06'}
+- {id: lp-f05, finding: 'The role is on site in San Francisco, with no pay listed and no stated requirements. India eligibility unknown. Location does not reject it.', evidence: 'observed, s-02'}
+- {id: lp-f06, finding: 'Product is agent ready (API, MCP server, command line tool), so the company sells into the same agent workflow a GTM engineer would build in.', evidence: 'observed, s-03'}

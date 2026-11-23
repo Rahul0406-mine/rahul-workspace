@@ -1,0 +1,36 @@
+checked: '2026-11-19'
+note: All entries are search excerpts or rival or press release pages; no rival page was read in full. None confirmed as a stage peer. Funding figures are unverified against investor filings.
+competitors:
+- name: Paperless Parts
+  offer: Quoting platform for custom manufacturers with an artificial intelligence assistant called Wingman and Requirements Review that reads prints and models
+  position: established quoting platform, closest named rival in results
+  source: s-10
+- name: Uptool
+  offer: Artificial intelligence quoting for machine and fabrication shops; 6 million dollar seed in February 2026
+  position: same seed stage, narrower to machine shops
+  source: s-09
+- name: AMFG
+  offer: Quoting software for precision machining and additive manufacturing
+  position: adjacent, comparison page written by AMFG
+  source: s-11
+- name: Cableteque
+  offer: Artificial intelligence operating system for wire harness makers; 6 million dollar seed July 2026
+  position: adjacent vertical
+- name: 3D Spark
+  offer: Manufacturability analysis and quoting with supplier pricing; 2 million euro raise May 2025
+  position: German, earlier stage
+- name: Emanate
+  offer: Artificial intelligence for complex industrial materials sales; San Francisco, ten employees
+  position: adjacent, little detail found
+- name: Steelhead Technologies, StartProto Manufacturing Cloud, Phasio
+  offer: Listed as Paperless Parts competitors by a market data aggregator (not primary)
+  position: unverified
+- name: Xometry
+  offer: Manufacturing marketplace with instant quoting; appeared in search results, not read
+  position: different model (marketplace), unverified
+- name: Enterprise resource planning vendors (Epicor, NetSuite, SAP, Infor, Microsoft Dynamics)
+  offer: Quoting modules and artificial intelligence add-ons inside systems the customer already owns; Forgepoint integrates with these
+  position: bundling risk, inferred
+- name: Building in house or hiring estimators
+  offer: Estimator and sales coordination staff; Forgepoint posts argue estimators are hard to hire
+  position: the incumbent alternative

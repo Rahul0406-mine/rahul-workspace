@@ -1,0 +1,51 @@
+checked: '2026-11-14'
+note: Assistant-written, not independently reviewed. Every finding cites claim identifiers and a label.
+findings:
+  - id: sh-f01
+    finding: The company is a funded New York startup selling storage-plus-intelligence to video teams; the vertical is media and creative production software. Confirmed from the company's own site, address and board.
+    claims: sh-c05, sh-c06, sh-c09
+    label: observed
+  - id: sh-f02
+    finding: Funding is about 20 million dollars in total, with a 14 million dollar round led by Khosla Ventures, Construct Capital and Bling Capital announced in April 2026. The round label (Series A) is unconfirmed by the company. Revenue and headcount are not public.
+    claims: sh-c09, sh-c10, sh-c19
+    label: claimed
+  - id: sh-f03
+    finding: The posting record's tool list overstates the stack. Clay is a customer and n8n is a product compatibility line. The real ask is a full-stack engineer (typescript, React, Python, SQL, warehouse, language model agents) who builds internal tools in a monolith with minimal dependencies. This is not a no-code operations seat.
+    claims: sh-c04, sh-c30
+    label: observed
+  - id: sh-f04
+    finding: The role is on site four days a week in New York City, and the board field conflicts with the posting text. The role is open now.
+    claims: sh-c01, sh-c02, sh-c02-conflict
+    label: observed
+  - id: sh-f05
+    finding: 'Category belief: "replace six or seven tools with one platform" and "storage where the work runs". Everyone in the category (LucidLink, Frame.io, Iconik, Suite Studios) sells one of the pieces; Shade sells the bundle and now adds custom objects and automations toward a workflow platform. The pricing units differ (per seat with 500 GB, per member with pooled storage, per user type with credits), so cost claims like "70 percent less" cannot be checked without a workload.'
+    claims: sh-c06, sh-c07, sh-c14, sh-c23
+    label: claimed
+  - id: sh-f06
+    finding: 'Public numbers are inconsistent: customer scale (100,000 plus versus 94), founding year (2022 versus 2024), seat price (20 versus 29.75 dollars), bring-your-own storage (no versus yes). Some differences are dates, not contradictions.'
+    claims: sh-c08-conflict, sh-c11-conflict, sh-c21-conflict, sh-c22
+    label: observed (the conflicts), inferred (their cause)
+  - id: sh-f07
+    finding: The go-to-market is a mix of a self-serve entry (free trial, Growth plan capped at 15 seats and 150 guests) and sales-led enterprise, with business development, account executive and account manager roles open. The seat cap is a natural public signal of where a team outgrows self-serve; whether the company uses it is unknown.
+    claims: sh-c07, sh-c16, sh-c27
+    label: observed (cap), inferred (use as a signal)
+  - id: sh-f08
+    finding: The company publishes comparison and pricing pages in large bursts (hundreds of rival terms), a search-led content strategy. No independent customer reviews of Shade were found; effectiveness and attribution of that content are unknown publicly.
+    claims: sh-c20, sh-c26
+    label: observed (burst), unknown (effect)
+  - id: sh-f09
+    finding: Winners in this category know that editors choose on whether the drive streams without lag in their editing software, not on feature lists; customers rarely say this on vendor pages. No independent source was read that tests it, so this is a hypothesis about what buyers weigh.
+    claims: sh-c06, sh-c26
+    label: inferred
+  - id: sh-f10
+    finding: Nobody read is building for the link between storage usage and sales action in this category; the company itself says its GTM runs on a patchwork of tools and asks the hire to build the signals platform.
+    claims: sh-c18
+    label: claimed (company), inferred (category)
+forcing_questions:
+  beliefs_taken_for_granted:
+    - Consolidation saves money (rests on the vendor's own 70 percent and 30 percent figures, unmatched units)
+    - Natural language search is the reason teams switch (no buyer evidence read)
+  where_sources_agree: Funding amount, investors, product description, April 2026 timing
+  where_sources_disagree: Founding year, customer scale, price, round label
+  blind_spots: Churn, usage depth after the first project, the sales cycle length, what share of revenue is enterprise
+not_reached: Reddit, G2, Capterra, Hacker News, founder feeds, buyers (talking to buyers is Rahul's step).

@@ -1,0 +1,24 @@
+company: Aspire Software (Valsoft operating group)
+role: GTM Engineer - Growth and Sales Development - AASI
+checked: '2026-11-14'
+posting_url: https://apply.workable.com/valsoft-corp/j/289B919E15
+record_company_key: aspiresoftware
+sibling_record: valsoftcorporation (jobs.workable.com copy of the same role, Beirut, first seen 2026-11-04). Same text. Same posting, not a second role.
+status: open now, state published, approvalStatus approved, published 2026-11-04 (observed, Workable API 2026-11-14, saved raw/workable-job.json)
+location: Beirut, Beirut Governorate, Lebanon. Lebanon is the country (countryCode LB), not a United States city. Observed.
+workplace: hybrid per Workable field; remote false. Observed.
+department: Aspire Software Lebanon, Customer Support
+internal_code: HR- 57491 - NBI
+pay: not stated
+employment_type: full
+india_eligibility: unknown (no source states work authorisation or relocation support)
+apply_page: Workable page loads; the application form fields were not opened.
+what_the_role_is: Mostly an outbound sales development job with an experimentation and analytics layer. Cold calls to restaurant owners, email sequences, booking demos, dashboards, A/B tests, ideal customer profile tests, light automation.
+tools_named: HubSpot, Salesforce, Apollo, Outreach, Instantly, Python, SQL (preferred, 'an asset')
+red_flags:
+- Role sits under Customer Support, not marketing or revenue operations.
+- Cold calling is a core duty; 'excellent communication skills and confidence conducting cold calls'.
+- Hybrid in Beirut, no remote stated.
+- No years of experience stated; degree not stated.
+- Pay not stated.
+- Target customer restaurant owners, but the product and portfolio company are not named.

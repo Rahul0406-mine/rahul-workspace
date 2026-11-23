@@ -1,0 +1,58 @@
+checked: '2026-11-15T15:50:04'
+coverage: Owning-source rival offer pass plus explicit blocked or recalled candidates; current pricing, funding
+  and stage details incomplete.
+alternatives:
+- name: B-Stock
+  offer: Auctions for returned, excess and trade-in stock
+  source: https://bstock.com/
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: Stocklear
+  offer: Marketplace and auctions for excess inventory
+  source: https://stocklear.co.uk/
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: John Pye
+  offer: Retail, insolvency and other auctions
+  source: https://www.johnpye.co.uk/
+  label: claimed
+  similarity: Product or buyer-budget overlap; stage similarity unverified
+  funding: not checked
+- name: Merkandi
+  offer: Wholesale stock offers and paid access to seller contacts
+  source: https://merkandi.com/
+  label: claimed
+  similarity: Buyer discovery overlap; directory model differs from buying inventory
+  funding: not checked
+- name: Surplex
+  offer: Industrial equipment auctions
+  source: https://www.surplex.com/
+  label: claimed
+  similarity: Adjacent liquidation model; industrial assets differ from consumer retail stock
+  funding: not checked
+- name: Ghost
+  offer: Surplus marketplace candidate
+  source: https://www.ghost.com/
+  label: unknown
+  similarity: Timeout and inaccessible About route; offer not freshly verified
+  funding: not checked
+- name: Liquidation.com
+  offer: Liquidation marketplace candidate
+  source: https://www.liquidation.com/
+  label: unknown
+  similarity: Owning-page access forbidden; details unverified
+  funding: not checked
+- name: Brand outlet
+  offer: Supplier clears stock through owned channel
+  source: null
+  label: inferred
+  similarity: Substitute with different brand-control constraints
+  funding: not checked
+- name: Existing wholesaler
+  offer: Relationship-based stock purchase and resale
+  source: null
+  label: inferred
+  similarity: Direct business-model alternative; named local peers not confirmed
+  funding: not checked

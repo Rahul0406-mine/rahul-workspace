@@ -1,0 +1,24 @@
+checked: "2026-11-19"
+ranking_rule: "Size and impact only (decision 237). All problems are inferred from public information; none verified inside the company."
+problems:
+- id: cr-p01
+  rank: 1
+  problem: "Winning enterprise and United States HR buyers against much larger people analytics rivals with little public proof (few reviews, no named integrations, no pricing)"
+  evidence: "observed gaps plus claimed rival size; inferred impact"
+  build: "Account research and call preparation agent in Claude for a HR buyer, pulling public signals (job postings for people analytics roles, pay transparency and reporting deadlines, leadership changes) into a one page brief in HubSpot. HYPOTHETICAL: built on public data only, no Crunchr data, does not prove results."
+- id: cr-p02
+  rank: 2
+  problem: "A small outbound team has to run intent, enrichment, triggers, personalization and routing by hand across HubSpot, Apollo and other tools"
+  evidence: "observed in the posting"
+  build: "Trigger-based outbound flow: enrichment, intent score, routing and sequence enrolment with reporting, demonstrated on a synthetic HubSpot developer account. HYPOTHETICAL."
+- id: cr-p03
+  rank: 3
+  problem: "Go-to-market data hygiene and attribution across HubSpot and connected tools; reporting trust"
+  evidence: "observed in the posting"
+  build: "Data quality monitor: duplicate, missing property and stage drift checks with a weekly report. HYPOTHETICAL, synthetic data."
+- id: cr-p04
+  rank: 4
+  problem: "Conversation and call intelligence is not turned into enablement (Jiminny or Gong named as nice to have)"
+  evidence: "inferred from posting"
+  build: "Call summary to follow-up and objection library pipeline on sample transcripts. HYPOTHETICAL."
+learning_gaps: ["HubSpot workflows and properties in depth", "revenue operations vocabulary", "SPICED sales method", "people analytics buying process"]

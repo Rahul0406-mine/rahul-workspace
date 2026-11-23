@@ -1,0 +1,1434 @@
+MASTER REQUIREMENTS QUESTIONNAIRE
+Job Hunt + Content Creation + Shared / Miscellaneous
+Version: 0.1 — comprehensive human-review draft
+Prepared: 31 October 2026
+Purpose: Elicit human-owned requirements before finalizing project identity, knowledge, agents, skills, tools, pipelines and operating rules.
+
+======================================================================
+0. HOW TO USE THIS QUESTIONNAIRE
+======================================================================
+
+This is a decision instrument, not an instruction to implement every recommendation.
+Review the entire document before answering. Add questions, change options, reject
+recommendations, or write a fifth option wherever needed.
+
+RESPONSE RULES
+- Each question has four substantive options (A–D), one recommendation and a rationale.
+- "Other / combine / undecided" is available in the answer field even when it is not
+  one of the four substantive options.
+- Select more than one option only where the question explicitly permits it.
+- If none fits, write your own option. Do not force a false choice.
+- "Undecided" is a valid answer. Record what evidence would help resolve it.
+- Recommendations are advisory, not confirmed decisions.
+- Existing workspace statements are cited as context. Their presence in a file does
+  not automatically prove they remain your current preference.
+- Preliminary decisions are marked PRELIMINARY and must not be treated as final.
+- Human-owned identity and preference files must not be changed without approval.
+
+IMPORTANCE
+CRITICAL = foundational; downstream design depends on it.
+IMPORTANT = materially affects execution or quality.
+OPTIONAL = useful refinement; can be deferred.
+
+STATUS VALUES
+Pending | Answered—provisional | Confirmed | Needs evidence | Deferred | Superseded
+
+ANSWER RECORD FOR EACH QUESTION
+Your answer: _________________________________________________
+Other / combined answer: ______________________________________
+Additional context / examples: _________________________________
+Confidence (low / medium / high): ______________________________
+Status: Pending
+Evidence or follow-up needed: __________________________________
+
+DECISION CATEGORIES
+1. Existing documented information: already present in the workspace; verify only
+   if it is ambiguous, contradictory, stale or important to reconfirm.
+2. Confirmed human decision: explicitly approved by you.
+3. Preliminary human decision: stated as a starting preference, not final.
+4. Assistant recommendation: proposed for your consideration.
+5. Unresolved: requires your input or further evidence.
+
+CURRENT CONTEXT SNAPSHOT — VERIFY, DO NOT ASSUME
+- You chose a hybrid approach: MCQs for direction plus open-ended worksheets for
+  personal facts, examples and nuanced explanations.
+- You requested one universal master text questionnaire, not separate files.
+- Preliminary Job Hunt decisions:
+  * Evaluate roles by underlying responsibilities, not title alone.
+  * Prefer company-specific proof of work.
+  * Balance market demand, existing strengths and strategic differentiation
+    when prioritizing skills.
+  These are preliminary, not final.
+- Existing Job Hunt materials include seven worksheets, a positioning draft,
+  job radar, company research/playbook/application pipelines, a project-pipeline
+  design and skill-ranking research based on 302 job descriptions across 245
+  companies. The live implementation has title filters that may conflict with
+  the preliminary responsibility-based preference.
+- Existing Content Creation materials include three worksheets and five pipelines:
+  discover, research, plan-content, draft and review. Existing instructions frame
+  content largely as sharing work/readings as proof of work for Job Hunt; this
+  may be narrower than the independent content project you want.
+- Existing documented operating constraints include free tools, a 2–4 week
+  project-building horizon before applying, drafts rather than automated external
+  sending, and human-controlled publishing. These must be reconfirmed if they
+  materially constrain the future design.
+- The workspace has shared human-truth, layout, harness, tool registry, session
+  pipeline and orchestration resources. Prefer extending existing governance
+  rather than duplicating it.
+
+======================================================================
+PART I — JOB HUNT (55 QUESTIONS)
+======================================================================
+
+JH-01 | PROFESSIONAL IDENTITY AND POSITIONING
+Existing context: Building/job-hunt-worksheets/1-positioning.md;
+.claude/docs/job-hunt.md; Building/job-hunt-positioning/positioning.md.
+Dependencies: These answers inform JH-02 to JH-06 and all downstream hiring material.
+
+JH-001 [CRITICAL] What should be the foundational professional identity behind Job Hunt?
+A. Business-oriented technical operator: understands business problems and builds technical solutions.
+B. Dedicated software engineer: primarily designs and implements software.
+C. GTM/revenue systems specialist: focuses on RevOps, sales systems and GTM infrastructure.
+D. AI-native systems builder: specializes in AI agents and automation for business problems.
+Recommendation: A.
+Why: It connects business understanding with technical implementation without
+prematurely narrowing you to one title or tool category.
+Your answer / notes: _________________________________________________
+
+JH-002 [CRITICAL] What should be the primary value proposition communicated to employers?
+A. I identify a business problem and build a working system that improves the process or outcome.
+B. I can implement a broad range of technical tasks quickly.
+C. I advise leadership on GTM strategy and operating models.
+D. I automate repetitive work using AI tools.
+Recommendation: A.
+Why: It links a real problem to an implemented solution and can be supported by evidence.
+Your answer / notes: _________________________________________________
+
+JH-003 [IMPORTANT] What should most distinguish you from candidates with similar titles?
+A. Connecting business diagnosis, technical implementation and measured validation.
+B. Deep expertise in one programming language or technical stack.
+C. Broad familiarity with many AI tools.
+D. Communication and networking strength above all else.
+Recommendation: A.
+Why: The combination is differentiated when supported by actual work rather than claims.
+Your answer / notes: _________________________________________________
+
+JH-004 [CRITICAL] How should technical and business capability be balanced in positioning?
+A. Lead with the business outcome, then show the technical implementation.
+B. Lead with engineering depth and mention business context secondarily.
+C. Lead with GTM strategy and delegate implementation.
+D. Lead with AI/automation tools and their features.
+Recommendation: A.
+Why: Employers should understand both the problem you solve and how you implement a solution.
+Your answer / notes: _________________________________________________
+
+JH-005 [IMPORTANT] What evidence should support professional claims?
+A. Verified work, separating independent work, AI-assisted work, prototypes and measured outcomes.
+B. Aspirational claims about what you could do.
+C. Project descriptions without explaining your exact contribution.
+D. AI-generated examples of what a strong candidate might build.
+Recommendation: A.
+Why: Precise attribution protects credibility and avoids overstating experience.
+Your answer / notes: _________________________________________________
+
+JH-006 [IMPORTANT] How should your professional identity evolve over 3–5 years?
+A. Keep a stable problem-solving core while allowing specialization to evolve with evidence.
+B. Commit now to one narrow job title and retain it regardless of market changes.
+C. Remain a generalist without a clear specialization.
+D. Follow whichever technology category is most popular.
+Recommendation: A.
+Why: A stable capability identity can evolve without making your professional story incoherent.
+Your answer / notes: _________________________________________________
+
+JH-02 | CAREER DIRECTION AND ROLE SELECTION
+Existing context: .claude/docs/job-hunt.md; job-radar filters; qualification pipeline.
+Dependency: JH-007 is PRELIMINARY and conflicts with the existing strict title filter.
+
+JH-007 [CRITICAL] What should determine your primary target role category?
+A. Underlying responsibilities and outcomes; titles are discovery signals only.
+B. Exact job title; accept only pre-approved titles.
+C. Seniority level and compensation before responsibilities.
+D. Company brand and funding stage before role content.
+Recommendation: A.
+Why: This matches your preliminary preference, but existing title-based filters must be reconciled.
+Status note: PRELIMINARY USER DECISION = A; not final.
+Your answer / notes: _________________________________________________
+
+JH-008 [CRITICAL] How should roles be grouped after their responsibilities are extracted?
+A. Primary-fit, adjacent-fit and out-of-scope categories with explicit criteria.
+B. One undifferentiated list ranked by keyword similarity.
+C. Only exact GTM Engineer titles.
+D. Separate lists by title without fit categories.
+Recommendation: A.
+Why: It preserves focus while allowing genuinely suitable adjacent opportunities.
+Your answer / notes: _________________________________________________
+
+JH-009 [IMPORTANT] How should seniority be assessed when titles are inconsistent?
+A. Infer it from scope, autonomy, ownership, required experience and decision authority.
+B. Trust the title's seniority word.
+C. Use years of experience as the only measure.
+D. Ignore seniority and assess technical keywords only.
+Recommendation: A.
+Why: Startup titles vary; actual scope and autonomy are more informative.
+Your answer / notes: _________________________________________________
+
+JH-010 [IMPORTANT] What career trajectory should the first role support?
+A. Growing toward ownership of revenue systems and cross-functional business/technical outcomes.
+B. Narrow specialization with little business exposure.
+C. People management as quickly as possible.
+D. Any role with a recognizable company name.
+Recommendation: A.
+Why: It connects the first role to a coherent capability path without fixing every future move.
+Your answer / notes: _________________________________________________
+
+JH-011 [IMPORTANT] How should roles outside the current GTM label be handled?
+A. Consider them when responsibilities match your capabilities and desired trajectory.
+B. Reject every role outside GTM by title.
+C. Accept any technical role regardless of relevance.
+D. Accept only roles recommended by recruiters.
+Recommendation: A.
+Why: Responsibility-based discovery should not become uncontrolled expansion.
+Your answer / notes: _________________________________________________
+
+JH-03 | COMPANY PREFERENCES AND CONSTRAINTS
+Existing context: job-hunt worksheet 1 and 3; positioning draft; company research.
+Several preferences in drafts may be unconfirmed and should be validated.
+
+JH-012 [IMPORTANT] Which company stage should receive the strongest preference?
+A. Favor stages where the role offers meaningful ownership, while assessing fit rather than using stage as an absolute.
+B. Only Series A and B.
+C. Only large, established enterprises.
+D. All stages equally, with no stage-specific evaluation.
+Recommendation: A.
+Why: Stage is a useful signal, but role scope, resources, stability and learning matter more.
+Your answer / notes: _________________________________________________
+
+JH-013 [IMPORTANT] How should company size influence qualification?
+A. Use team size to infer scope and support, then assess the actual role.
+B. Prefer the smallest company because it offers maximum ownership.
+C. Prefer the largest company because processes are mature.
+D. Ignore team size completely.
+Recommendation: A.
+Why: Team size affects ambiguity, mentorship, workload and execution resources.
+Your answer / notes: _________________________________________________
+
+JH-014 [CRITICAL] How should business-model fit be evaluated?
+A. Assess product, buyer, value proposition, revenue model and whether the problem interests you.
+B. Prioritize SaaS companies only.
+C. Prioritize companies with the highest funding.
+D. Use industry popularity as the main filter.
+Recommendation: A.
+Why: Understanding the business model helps assess whether the role's problems are meaningful.
+Your answer / notes: _________________________________________________
+
+JH-015 [CRITICAL] How should industries you do not want to work in be handled?
+A. Maintain explicit exclusion categories and a review path for ambiguous cases.
+B. Create a broad exclusion list that can never be revisited.
+C. Define no exclusions; assess everything from scratch.
+D. Let the classifier infer exclusions from sentiment.
+Recommendation: A.
+Why: Explicit boundaries prevent unsuitable opportunities while preserving human review for edge cases.
+Your answer / notes: _________________________________________________
+
+JH-016 [CRITICAL] How should work arrangement and geography affect qualification?
+A. Apply explicit filters for location, remote status, time zones, employment authorization and relocation.
+B. Prefer remote roles and ignore legal eligibility until later.
+C. Apply globally regardless of authorization or time-zone feasibility.
+D. Consider only roles in the nearest city.
+Recommendation: A.
+Why: An opportunity is not actionable if the working arrangement or eligibility is infeasible.
+Your answer / notes: _________________________________________________
+
+JH-04 | CAPABILITIES, SKILLS AND LEARNING
+Existing context: Work/job-hunt/skills-ranking/; market dataset; capability requirements.
+Dependency: JH-019 incorporates your PRELIMINARY balanced skill-development preference.
+
+JH-017 [CRITICAL] How should your current capability in a skill be represented?
+A. Proficiency levels supported by concrete evidence and a confidence rating.
+B. Self-reported beginner/intermediate/advanced labels only.
+C. Count a skill as proficient if an AI agent can perform it for you.
+D. Count course completion as proof of independent capability.
+Recommendation: A.
+Why: Evidence-based levels prevent inflated claims and reveal where practice is needed.
+Your answer / notes: _________________________________________________
+
+JH-018 [CRITICAL] What proves that you can perform a skill independently?
+A. You can explain, modify, debug and reproduce the work without relying on the original assistant output.
+B. A repository exists with your name on it.
+C. You can describe the concept confidently.
+D. You completed a tutorial or course.
+Recommendation: A.
+Why: Independent explanation and modification are stronger evidence than artifact ownership.
+Your answer / notes: _________________________________________________
+
+JH-019 [IMPORTANT] How should skill gaps be prioritized?
+A. Balance market demand, role relevance, current gap, learning cost and strategic transferability.
+B. Learn the most frequently mentioned skills first.
+C. Learn whichever tool is newest.
+D. Focus only on skills you already enjoy.
+Recommendation: A.
+Why: It reflects your preliminary balanced preference and individualizes market research.
+Status note: PRELIMINARY USER DECISION = A; not final.
+Your answer / notes: _________________________________________________
+
+JH-020 [IMPORTANT] How should must-have versus preferred skills influence priorities?
+A. Weight repeated must-have requirements in target-fit roles more heavily, adjusted for your evidence.
+B. Treat every keyword equally.
+C. Ignore job-description wording and follow general course curricula.
+D. Learn every skill listed in any target posting.
+Recommendation: A.
+Why: Requirement strength and role relevance matter more than raw mention counts.
+Your answer / notes: _________________________________________________
+
+JH-021 [IMPORTANT] When should learning happen relative to applying?
+A. Apply when core fit is credible; learn targeted gaps in parallel unless a gap is a true blocker.
+B. Do not apply until every skill is mastered.
+C. Apply immediately to every role and never adjust skills.
+D. Complete a full curriculum before selecting companies.
+Recommendation: A.
+Why: This avoids both premature applications and indefinite preparation.
+Your answer / notes: _________________________________________________
+
+JH-022 [IMPORTANT] How should AI-assisted work affect capability claims?
+A. Record AI contribution and verify which parts you can independently explain, modify and own.
+B. Do not mention AI assistance.
+C. Describe the full output as independently implemented.
+D. Exclude all AI-assisted work from your portfolio.
+Recommendation: A.
+Why: Transparent attribution recognizes AI-enabled execution without overstating independent skill.
+Your answer / notes: _________________________________________________
+
+JH-023 [IMPORTANT] What should trigger a skill being marked demonstrated?
+A. A practical assessment with observable acceptance criteria and independent review.
+B. Reading documentation and taking notes.
+C. An agent reports that the task is complete.
+D. One successful happy-path run without testing.
+Recommendation: A.
+Why: Demonstration requires repeatable evidence and explicit criteria.
+Your answer / notes: _________________________________________________
+
+JH-05 | JOB DISCOVERY AND QUALIFICATION
+Existing context: .claude/pipelines/job-hunt/radar.yaml and qualify-lead.yaml;
+Work/job-radar/; existing title filters.
+
+JH-024 [CRITICAL] How broad should job discovery be before qualification?
+A. Discover broadly using titles, responsibilities, keywords and hiring signals, then apply stricter qualification.
+B. Search only exact approved titles.
+C. Search only companies already known to you.
+D. Search only roles posted in the last 24 hours.
+Recommendation: A.
+Why: Broad discovery plus disciplined qualification supports responsibility-based evaluation.
+Your answer / notes: _________________________________________________
+
+JH-025 [CRITICAL] How should a role with incomplete information be treated?
+A. Mark unknowns explicitly, gather evidence and do not treat missing information as positive or negative.
+B. Reject it immediately.
+C. Assume it is suitable if the title matches.
+D. Fill missing fields using model inference.
+Recommendation: A.
+Why: The existing pipeline's explicit unknown state is valuable and should be preserved.
+Your answer / notes: _________________________________________________
+
+JH-026 [IMPORTANT] How should role-fit scoring work?
+A. Weighted criteria with hard disqualifiers, evidence links and an explicit unknown state.
+B. One model-generated overall score.
+C. Salary alone.
+D. Number of matching keywords.
+Recommendation: A.
+Why: Transparent scoring makes trade-offs reviewable and reduces false precision.
+Your answer / notes: _________________________________________________
+
+JH-027 [IMPORTANT] How should job-posting freshness be handled?
+A. Track source, posting date, last-checked date and stale/closed status; re-verify before action.
+B. Assume search results are current.
+C. Use discovery date as posting date.
+D. Never revisit a discovered posting.
+Recommendation: A.
+Why: Freshness prevents wasted effort on stale opportunities.
+Your answer / notes: _________________________________________________
+
+JH-028 [IMPORTANT] How should duplicates and reposts be handled?
+A. Resolve by company, role, location and canonical posting; retain repost history and sources.
+B. Delete duplicates without preserving provenance.
+C. Keep every result as a separate opportunity.
+D. Merge anything with a similar title.
+Recommendation: A.
+Why: Canonical records reduce noise without losing evidence of repeated hiring.
+Your answer / notes: _________________________________________________
+
+JH-029 [IMPORTANT] What should discovery optimize for?
+A. A manageable number of high-evidence, high-fit opportunities.
+B. Maximum number of postings collected.
+C. Maximum number of companies regardless of fit.
+D. Only roles with the highest salary.
+Recommendation: A.
+Why: The goal is actionable opportunities, not a large unqualified database.
+Your answer / notes: _________________________________________________
+
+JH-06 | COMPANY RESEARCH AND INTELLIGENCE
+Existing context: company-research and company-playbook pipelines; worksheet 3.
+
+JH-030 [CRITICAL] What should a company research dossier prioritize?
+A. Business model, product, buyer, GTM motion, evidence-backed problems, role context and open questions.
+B. Company history and founder biographies only.
+C. Funding amount and headcount only.
+D. A generic SWOT analysis with inferred claims.
+Recommendation: A.
+Why: Research should explain why the company and role may be a meaningful fit.
+Your answer / notes: _________________________________________________
+
+JH-031 [IMPORTANT] How should material company claims be sourced?
+A. Attach source, date and confidence; distinguish direct evidence from inference.
+B. Use the first search result.
+C. Use AI summaries without checking sources.
+D. Prefer company marketing claims in all cases.
+Recommendation: A.
+Why: Traceability and source diversity reduce unsupported claims.
+Your answer / notes: _________________________________________________
+
+JH-032 [IMPORTANT] How should hiring contacts be identified?
+A. Prioritize publicly relevant hiring managers, team leads or founders and record why they are relevant.
+B. Collect as many employee contacts as possible.
+C. Message the CEO in every case.
+D. Use personal contact information wherever discoverable.
+Recommendation: A.
+Why: Relevance, privacy and context matter more than contact volume.
+Your answer / notes: _________________________________________________
+
+JH-033 [IMPORTANT] How should conflicting company information be handled?
+A. Record the conflict, compare source authority and recency, and leave unresolved claims marked unknown.
+B. Choose the source that supports the preferred conclusion.
+C. Average conflicting numbers.
+D. Ask a model to decide without preserving sources.
+Recommendation: A.
+Why: Conflicts are research findings, not noise to be hidden.
+Your answer / notes: _________________________________________________
+
+JH-07 | COMPANY-SPECIFIC PROJECTS AND PROOF OF WORK
+Existing context: Building/project-pipelines/project-pipelines.md; 59 project ideas;
+project-fit and build-log work planned. Your company-specific proof preference is PRELIMINARY.
+
+JH-034 [CRITICAL] What should primarily trigger a company-specific project?
+A. A credible company problem that maps to a capability you can demonstrate.
+B. A technically impressive project idea.
+C. A trending skill.
+D. The fastest project to complete, regardless of relevance.
+Recommendation: A.
+Why: It reflects your preliminary preference for company-specific proof rather than generic portfolio work.
+Status note: PRELIMINARY USER DECISION = A; not final.
+Your answer / notes: _________________________________________________
+
+JH-035 [CRITICAL] How should a company problem be selected for a demonstration?
+A. Evaluate business impact, evidence strength, role relevance, feasibility and ethical/public-data constraints.
+B. Choose the largest apparent problem even if evidence is weak.
+C. Choose whatever is easiest to automate.
+D. Invent a hypothetical pain point from industry stereotypes.
+Recommendation: A.
+Why: A defensible problem should precede the solution.
+Your answer / notes: _________________________________________________
+
+JH-036 [IMPORTANT] How should project scope be controlled?
+A. Define a minimum credible demonstration, acceptance criteria, timebox and out-of-scope list.
+B. Build a production-grade platform before showing anything.
+C. Add features until the project feels complete.
+D. Stop when a screenshot looks convincing.
+Recommendation: A.
+Why: Bounded scope makes projects finishable and claims defensible.
+Your answer / notes: _________________________________________________
+
+JH-037 [CRITICAL] How should project maturity be described?
+A. Distinguish prototype, tested demo, pilot and production system, with limitations.
+B. Call any working demo production-ready.
+C. Use broad terms such as complete without qualification.
+D. Let the reader infer maturity.
+Recommendation: A.
+Why: Maturity labels prevent overstating what was built or validated.
+Your answer / notes: _________________________________________________
+
+JH-038 [IMPORTANT] What testing should a hiring demonstration require?
+A. Test core paths, edge cases, data quality, failure handling and repeatability; report scope and results.
+B. Show one successful happy-path run.
+C. Rely on code review alone.
+D. Skip testing if public data is used.
+Recommendation: A.
+Why: A tested demonstration proves judgment and reliability, not just implementation.
+Your answer / notes: _________________________________________________
+
+JH-039 [IMPORTANT] How should outcomes be measured without access to company data?
+A. Use transparent public or synthetic data and report system metrics without claiming company impact.
+B. Estimate revenue impact and present it as achieved.
+C. Use vendor benchmarks as if they were your results.
+D. Do not build projects without private company data.
+Recommendation: A.
+Why: System performance can be demonstrated without fabricating business outcomes.
+Your answer / notes: _________________________________________________
+
+JH-040 [IMPORTANT] How much time should one company-specific build receive?
+A. A timebox based on role importance, evidence value and scope, with a stop/review point.
+B. Always spend the full 2–4 weeks regardless of scope.
+C. Spend as long as needed to make it production-ready.
+D. Limit every project to one day.
+Recommendation: A.
+Why: The existing 2–4 week plan is a documented baseline, but effort should follow value and be reconfirmed.
+Your answer / notes: _________________________________________________
+
+JH-041 [IMPORTANT] How should project evidence be packaged?
+A. Problem statement, architecture, walkthrough, repository/demo, tests, your contribution and limitations.
+B. Repository link only.
+C. Polished slide deck only.
+D. Screenshots without technical explanation.
+Recommendation: A.
+Why: Hiring teams need to understand the problem, contribution, working result and limits.
+Your answer / notes: _________________________________________________
+
+JH-08 | APPLICATIONS AND OUTREACH
+Existing context: application pipeline; worksheets 4 and 7; project-pipeline rule that only you send.
+
+JH-042 [CRITICAL] What should an application primarily communicate?
+A. Why the role/company fits, what problem you understand and what verified evidence you bring.
+B. Generic enthusiasm.
+C. A list of every tool you have used.
+D. A broad career story unrelated to the role.
+Recommendation: A.
+Why: A tailored application connects employer needs to credible evidence.
+Your answer / notes: _________________________________________________
+
+JH-043 [IMPORTANT] How should the resume be adapted?
+A. Maintain a truthful master record; tailor emphasis and wording without inventing experience.
+B. Rewrite it from scratch for every job.
+C. Use one generic resume for every role.
+D. Mirror job-description wording even when it overstates experience.
+Recommendation: A.
+Why: Controlled tailoring improves relevance while preserving factual consistency.
+Your answer / notes: _________________________________________________
+
+JH-044 [IMPORTANT] When should a company-specific playbook accompany an application?
+A. When it contains a well-supported insight and useful demonstration proportionate to the opportunity.
+B. Attach a long playbook to every application.
+C. Never share strategic work before employment.
+D. Send a playbook whenever the company has a public website.
+Recommendation: A.
+Why: The playbook should create value without becoming unsolicited speculative consulting.
+Your answer / notes: _________________________________________________
+
+JH-045 [CRITICAL] Who should send applications and outreach?
+A. You review and explicitly send; the system researches and prepares drafts.
+B. An agent sends automatically after a quality score passes.
+C. An agent sends only to founders.
+D. Automated sending occurs after a delay unless cancelled.
+Recommendation: A.
+Why: Existing project rules establish draft-only/human-send boundaries; retain them unless you explicitly change them.
+Your answer / notes: _________________________________________________
+
+JH-046 [IMPORTANT] How should outreach tone and personalization work?
+A. Concise, specific, evidence-backed relevance without fabricated familiarity or excessive flattery.
+B. Highly persuasive generic templates.
+C. Aggressive follow-ups to maximize response.
+D. Imply an existing relationship to gain attention.
+Recommendation: A.
+Why: Specificity and honesty create more credible outreach.
+Your answer / notes: _________________________________________________
+
+JH-09 | INTERVIEWS AND HIRING CONVERSION
+Existing context: interview resources under information/gtmengineeringsearch;
+follow-up and interview pipelines are planned, not fully implemented.
+
+JH-047 [CRITICAL] How should interview preparation be organized?
+A. Role-specific evidence stories, technical walkthroughs, business reasoning and likely evaluation areas.
+B. Memorize generic answers.
+C. Focus only on company facts.
+D. Practice coding questions regardless of role.
+Recommendation: A.
+Why: Interviews can assess business judgment, implementation and communication together.
+Your answer / notes: _________________________________________________
+
+JH-048 [IMPORTANT] How should AI-assisted project work be explained in interviews?
+A. Explain task split, your decisions, AI contribution, verification and what you can independently change.
+B. Avoid mentioning AI unless asked.
+C. Claim full independent authorship.
+D. Let the interviewer assume AI was not involved.
+Recommendation: A.
+Why: Transparent ownership plus demonstrable understanding is stronger than concealment.
+Your answer / notes: _________________________________________________
+
+JH-049 [IMPORTANT] How should unfamiliar requirements or capability gaps be handled?
+A. State the boundary honestly, explain adjacent knowledge and describe a credible learning/validation approach.
+B. Bluff confidently.
+C. Redirect every question to a familiar project.
+D. Say you can do anything with AI.
+Recommendation: A.
+Why: Honest reasoning demonstrates judgment and avoids commitments you cannot support.
+Your answer / notes: _________________________________________________
+
+JH-050 [IMPORTANT] How should follow-ups be managed?
+A. Use a respectful, bounded cadence based on context, last contact and stated timeline.
+B. Follow up every day until answered.
+C. Never follow up.
+D. Send the same message across every channel.
+Recommendation: A.
+Why: A consistent but restrained process protects relationships.
+Your answer / notes: _________________________________________________
+
+JH-051 [IMPORTANT] How should offers be evaluated?
+A. Use a weighted framework for role scope, learning, manager, compensation, stability, values and constraints.
+B. Choose the highest salary.
+C. Choose the best-known company.
+D. Accept the first offer to avoid losing it.
+Recommendation: A.
+Why: An offer is a multi-dimensional career decision.
+Your answer / notes: _________________________________________________
+
+JH-052 [IMPORTANT] How should rejection or non-response be interpreted?
+A. Classify likely causes only when evidence supports them; separate market signal from speculation.
+B. Assume every rejection proves your skills are insufficient.
+C. Assume the company made a mistake.
+D. Change positioning after every rejection.
+Recommendation: A.
+Why: Feedback should inform improvement without overreacting to noisy outcomes.
+Your answer / notes: _________________________________________________
+
+JH-10 | PERFORMANCE AND IMPROVEMENT
+Existing context: cycle-review pipeline appears in the 31 October build checklist as planned.
+
+JH-053 [IMPORTANT] Which outcomes should Job Hunt prioritize?
+A. Qualified opportunities, meaningful conversations, interview progression, offer quality and learning.
+B. Number of applications sent.
+C. Number of projects built.
+D. Number of job postings collected.
+Recommendation: A.
+Why: Activity counts are diagnostics, not the same as progress toward employment.
+Your answer / notes: _________________________________________________
+
+JH-054 [IMPORTANT] How often should Job Hunt strategy be reviewed?
+A. At a regular cadence and when meaningful evidence changes, with a decision log.
+B. Change strategy every day.
+C. Review only after an offer.
+D. Never change strategy once approved.
+Recommendation: A.
+Why: Periodic review balances consistency with adaptation.
+Your answer / notes: _________________________________________________
+
+JH-055 [OPTIONAL] How should the system respond when the market or your goals change?
+A. Present evidence and impact, recommend a change and seek approval for strategic updates.
+B. Automatically rewrite positioning and target roles.
+C. Ignore market changes to preserve consistency.
+D. Follow social-media trends immediately.
+Recommendation: A.
+Why: Strategic changes should be evidence-led and human-approved.
+Your answer / notes: _________________________________________________
+
+JOB HUNT OPEN-ENDED WORKSHEET — RETAIN / EXPAND
+These prompts capture facts and nuance that MCQs cannot safely infer.
+1. List projects you have actually built. For each: problem, your contribution,
+   technologies, AI assistance, testing, outcome, limitations and evidence link.
+2. Describe your strongest work examples in your own words. What did you decide,
+   implement, debug or improve personally?
+3. List skills you believe you have, with one concrete example for each.
+4. List skills you want to develop and why they matter to you.
+5. Describe roles or responsibilities you would refuse, even if the title/pay looked good.
+6. State location, remote, time-zone, relocation, work-authorization and employment
+   constraints that the system must respect.
+7. Describe your compensation needs and flexibility, including what is private.
+8. Describe your preferred manager, team environment, feedback style and work culture.
+9. What would make you proud of your first role after 6, 12 and 24 months?
+10. What must an interviewer understand about you that a resume cannot communicate?
+
+======================================================================
+PART II — CONTENT CREATION (50 QUESTIONS)
+======================================================================
+
+CC-01 | CREATOR IDENTITY AND PURPOSE
+Existing context: .claude/docs/content-creation.md; content worksheets 1–3.
+Important conflict: current project instructions describe posts mainly as proof of
+Job Hunt work. Confirm whether Content Creation is independent, supporting or both.
+
+CC-001 [CRITICAL] What should Content Creation fundamentally be?
+A. An independent long-term professional identity and audience-building project.
+B. A supporting channel used mainly to document Job Hunt activity.
+C. A portfolio distribution channel for finished projects only.
+D. A broad personal account covering anything interesting.
+Recommendation: A.
+Why: An independent purpose gives the project its own strategy; Job Hunt support can remain one objective if desired.
+Your answer / notes: _________________________________________________
+
+CC-002 [CRITICAL] What creator identity should lead?
+A. Practitioner-builder sharing tested work, reasoning and lessons.
+B. Educator primarily explaining concepts.
+C. Analyst interpreting research and industry developments.
+D. Opinion-led commentator challenging conventional thinking.
+Recommendation: A.
+Why: Practitioner-led content can combine authentic experience with useful explanation; your preferred identity must lead.
+Your answer / notes: _________________________________________________
+
+CC-003 [IMPORTANT] How should interests, expertise and public topics relate?
+A. Keep separate lists and publish where they overlap with credible perspective and audience value.
+B. Publish every personal interest equally.
+C. Publish only subjects where you have formal expertise.
+D. Publish only trending professional topics.
+Recommendation: A.
+Why: The overlap avoids an overly narrow identity and unfocused publishing.
+Your answer / notes: _________________________________________________
+
+CC-004 [IMPORTANT] How should creator positioning evolve?
+A. Keep a stable central promise while revisiting pillars based on evidence and audience response.
+B. Lock positioning permanently at launch.
+C. Change positioning after every poorly performing post.
+D. Follow successful creators in your niche.
+Recommendation: A.
+Why: A stable promise with controlled iteration supports coherent audience expectations.
+Your answer / notes: _________________________________________________
+
+CC-005 [IMPORTANT] What should the public identity explicitly avoid?
+A. Generic AI thought leadership and unsupported expertise claims.
+B. A recognizable practitioner voice with opinions and evidence.
+C. A personal learning log with honest boundaries.
+D. Specialist content with a defined audience.
+Recommendation: A.
+Why: Explicit anti-positioning prevents a polished but inauthentic persona.
+Your answer / notes: _________________________________________________
+
+CC-02 | AUDIENCE AND AUDIENCE INTELLIGENCE
+
+CC-006 [CRITICAL] How should the primary audience be defined?
+A. By role, problems, context, knowledge level and decisions they need to make.
+B. By broad labels such as founders or marketers only.
+C. By age and geography primarily.
+D. By whoever engages with early posts.
+Recommendation: A.
+Why: Problem and decision context are more useful than demographic labels alone.
+Your answer / notes: _________________________________________________
+
+CC-007 [IMPORTANT] How many audience tiers should the strategy maintain?
+A. One primary audience, a small number of secondary audiences and explicit non-targets.
+B. One broad audience covering all professionals.
+C. Equal strategies for every possible audience.
+D. No audience definition; optimize for reach.
+Recommendation: A.
+Why: A primary audience keeps the editorial promise focused without excluding adjacent readers.
+Your answer / notes: _________________________________________________
+
+CC-008 [IMPORTANT] What knowledge level should content assume?
+A. A deliberate baseline; explain advanced ideas without diluting technical accuracy.
+B. Every reader is a beginner.
+C. Every reader is an expert.
+D. Change the assumed level randomly per post.
+Recommendation: A.
+Why: A consistent knowledge baseline improves clarity and depth.
+Your answer / notes: _________________________________________________
+
+CC-009 [IMPORTANT] What audience value should content prioritize?
+A. Help readers understand a problem, make a better decision or apply a useful idea.
+B. Motivate readers regardless of practical value.
+C. Entertain first in every post.
+D. Promote your skills in every post.
+Recommendation: A.
+Why: Useful outcomes create a stronger reason to follow than self-promotion alone.
+Your answer / notes: _________________________________________________
+
+CC-010 [IMPORTANT] How should intended audience and actual audience interact?
+A. Compare actual evidence with the target and propose deliberate adjustments.
+B. Redefine the target after every viral post.
+C. Ignore audience data completely.
+D. Automatically target the largest demographic.
+Recommendation: A.
+Why: Audience learning should inform, not dictate, positioning changes.
+Your answer / notes: _________________________________________________
+
+CC-03 | CONTENT PILLARS AND EDITORIAL STRATEGY
+
+CC-011 [CRITICAL] How should content pillars be selected?
+A. At the intersection of credible experience, sustained interest and audience value.
+B. Solely from trending topics.
+C. Every subject related to technology.
+D. Only topics that support Job Hunt.
+Recommendation: A.
+Why: This creates durable subject areas you can credibly explore.
+Your answer / notes: _________________________________________________
+
+CC-012 [IMPORTANT] How many primary pillars should the initial strategy use?
+A. A focused set of roughly 3–5, with subtopics and room for experiments.
+B. One pillar only.
+C. More than ten pillars immediately.
+D. No pillars; choose every post independently.
+Recommendation: A.
+Why: A limited set creates recognizability without over-constraining exploration.
+Your answer / notes: _________________________________________________
+
+CC-013 [IMPORTANT] How should pillars and subtopics be organized?
+A. Define pillars, subtopics and recurring questions separately; allow new evidence to update them.
+B. Treat every post idea as a separate pillar.
+C. Keep broad pillar labels without subtopics.
+D. Use fixed keywords as the entire taxonomy.
+Recommendation: A.
+Why: A hierarchy supports ideation, coverage review and retrieval.
+Your answer / notes: _________________________________________________
+
+CC-014 [IMPORTANT] How should opinions and contrarian positions be used?
+A. Publish when reasoned and relevant; support with evidence or clearly label as opinion.
+B. Prefer provocative opinions because they drive engagement.
+C. Avoid opinions entirely.
+D. Present interpretations as established facts.
+Recommendation: A.
+Why: Distinctive perspective is valuable when paired with intellectual honesty.
+Your answer / notes: _________________________________________________
+
+CC-015 [IMPORTANT] How should content objectives be assigned?
+A. Give each post one primary objective such as teach, explain, document, challenge or invite discussion.
+B. Make every post achieve every objective.
+C. Optimize every post for reach.
+D. Let the objective emerge after publication.
+Recommendation: A.
+Why: A clear primary objective makes planning and evaluation more coherent.
+Your answer / notes: _________________________________________________
+
+CC-04 | PLATFORM STRATEGY AND DISTRIBUTION
+
+CC-016 [CRITICAL] What should LinkedIn primarily accomplish?
+A. Build professional credibility and relationships with a clearly defined audience.
+B. Serve only as a copy of X posts.
+C. Maximize impressions regardless of audience fit.
+D. Function only as a project changelog.
+Recommendation: A.
+Why: LinkedIn can support credibility and professional relationships, but your actual objective needs confirmation.
+Your answer / notes: _________________________________________________
+
+CC-017 [IMPORTANT] What should X primarily accomplish?
+A. Enable faster idea exploration, discussion and interaction with relevant communities.
+B. Republish every LinkedIn post verbatim.
+C. Serve only as a news feed.
+D. Be ignored unless LinkedIn performance is low.
+Recommendation: A.
+Why: A platform-specific role is more useful than duplicating the same format everywhere.
+Your answer / notes: _________________________________________________
+
+CC-018 [IMPORTANT] How should platform-specific adaptation work?
+A. Preserve the core idea while adapting structure, context, length and interaction norms.
+B. Publish identical copy on every platform.
+C. Rewrite the idea so completely that the message changes.
+D. Let the platform tool automatically rewrite without review.
+Recommendation: A.
+Why: Adaptation should respect the medium without changing the underlying claim.
+Your answer / notes: _________________________________________________
+
+CC-019 [IMPORTANT] Which additional platforms should be considered?
+A. Add platforms only when audience fit, format capability and available capacity justify them.
+B. Launch on every major platform immediately.
+C. Add YouTube first regardless of video readiness.
+D. Never consider any platform beyond LinkedIn and X.
+Recommendation: A.
+Why: Distribution should follow strategic fit and sustainable capacity.
+Your answer / notes: _________________________________________________
+
+CC-020 [IMPORTANT] How should publishing cadence be determined?
+A. Set a sustainable baseline, review quality and capacity, then adjust using evidence.
+B. Post daily on every platform regardless of quality.
+C. Publish only when inspiration strikes.
+D. Match the highest-frequency creator in the niche.
+Recommendation: A.
+Why: Sustainable consistency is more useful than an arbitrary volume target.
+Your answer / notes: _________________________________________________
+
+CC-05 | VOICE AND WRITING PERSONALITY
+
+CC-021 [CRITICAL] What should be the source of your writing voice?
+A. Your unpolished real writing and speech, refined only for clarity and audience fit.
+B. A generic professional copywriting style.
+C. A composite of popular creators.
+D. A fixed AI-generated brand voice.
+Recommendation: A.
+Why: Real samples preserve authenticity better than abstract adjectives alone.
+Your answer / notes: _________________________________________________
+
+CC-022 [IMPORTANT] How should formality and directness be balanced?
+A. Use the level that feels natural to you while remaining clear for the audience and context.
+B. Always use formal corporate language.
+C. Always use casual slang.
+D. Change tone to imitate the source being discussed.
+Recommendation: A.
+Why: Voice consistency should come from your natural communication, not a rigid style stereotype.
+Your answer / notes: _________________________________________________
+
+CC-023 [IMPORTANT] How should technical depth be handled?
+A. Explain enough to be useful and precise, with optional deeper detail when needed.
+B. Maximize jargon to signal expertise.
+C. Remove technical details to reach everyone.
+D. Use technical terms without explanation.
+Recommendation: A.
+Why: Useful technical writing balances precision and reader comprehension.
+Your answer / notes: _________________________________________________
+
+CC-024 [IMPORTANT] How should humour, storytelling and personal anecdotes be used?
+A. Use them when natural and relevant; never invent a personal story to improve a post.
+B. Add humour and storytelling to every post.
+C. Avoid all personal elements.
+D. Use dramatic stories even when details are uncertain.
+Recommendation: A.
+Why: These devices should strengthen the point without manufacturing experience.
+Your answer / notes: _________________________________________________
+
+CC-025 [CRITICAL] What should be the rule for phrases and writing habits you dislike?
+A. Maintain an explicit avoid-list and examples, while reviewing context rather than blindly banning words.
+B. Ban broad categories of words without examples.
+C. Let the model decide what sounds inauthentic.
+D. Use popular phrases because they perform well.
+Recommendation: A.
+Why: Concrete negative examples help the writer avoid recognizable generic patterns.
+Your answer / notes: _________________________________________________
+
+CC-06 | CONTENT ORIGINS AND FORMATS
+
+CC-026 [IMPORTANT] Which content origins should be prioritized?
+A. A deliberate mix of real builds, learning, research, original analysis, curation and conversations.
+B. Only daily activity updates.
+C. Only researched industry news.
+D. Only personal opinions.
+Recommendation: A.
+Why: A mix supports variety while each post still needs a credible source.
+Your answer / notes: _________________________________________________
+
+CC-027 [CRITICAL] How should build-in-public content be handled?
+A. Share real progress, decisions, failures and evidence while respecting confidentiality.
+B. Publish every internal detail immediately.
+C. Share only polished successes.
+D. Describe planned work as completed work.
+Recommendation: A.
+Why: Honest process evidence is valuable without exposing private or misleading information.
+Your answer / notes: _________________________________________________
+
+CC-028 [IMPORTANT] How should curated material be transformed into original content?
+A. Add your own analysis, context or application and clearly attribute the source.
+B. Rewrite the source to avoid attribution.
+C. Post the source with a generic reaction.
+D. Copy the most engaging sections.
+Recommendation: A.
+Why: Attribution and added reasoning create value and protect intellectual integrity.
+Your answer / notes: _________________________________________________
+
+CC-029 [IMPORTANT] Which formats should be in scope initially?
+A. Start with formats you can produce consistently; add complex formats after the core workflow works.
+B. Launch text, video, carousels, newsletters and podcasts together.
+C. Text-only permanently.
+D. Use whichever format is trending.
+Recommendation: A.
+Why: A controlled format set makes quality and capacity easier to manage.
+Your answer / notes: _________________________________________________
+
+CC-030 [IMPORTANT] How should recurring series be developed?
+A. Create a series only when a repeatable theme and audience promise emerge.
+B. Create many series before publishing.
+C. Never use recurring series.
+D. Repeat a successful post with only minor wording changes.
+Recommendation: A.
+Why: Series should emerge from a repeatable source of value, not a naming exercise.
+Your answer / notes: _________________________________________________
+
+CC-07 | RESEARCH AND REFERENCES
+
+CC-031 [CRITICAL] What should count as an acceptable factual source?
+A. Primary sources where possible, supplemented by credible secondary sources with provenance.
+B. Any search result with a confident summary.
+C. Social posts alone.
+D. AI model memory without verification.
+Recommendation: A.
+Why: Source quality is foundational to trustworthy content.
+Your answer / notes: _________________________________________________
+
+CC-032 [IMPORTANT] How should research depth be selected?
+A. Match depth to claim risk, novelty, technical complexity and intended audience.
+B. Research every topic for the same fixed duration.
+C. Use minimal research for all posts.
+D. Research only after drafting.
+Recommendation: A.
+Why: Research effort should be proportionate to the claims being made.
+Your answer / notes: _________________________________________________
+
+CC-033 [CRITICAL] How should claims and statistics be verified?
+A. Trace to the original source, check context/date/definitions and record uncertainty.
+B. Trust a number if multiple posts repeat it.
+C. Use a plausible estimate without labeling it.
+D. Ask a second model whether the number sounds right.
+Recommendation: A.
+Why: Repetition does not establish accuracy; claims need source-level verification.
+Your answer / notes: _________________________________________________
+
+CC-034 [IMPORTANT] How should conflicting sources be handled?
+A. Preserve the disagreement, compare methods and state what remains uncertain.
+B. Choose the most convenient number.
+C. Average the figures without explanation.
+D. Omit all disagreement and present one answer.
+Recommendation: A.
+Why: Honest uncertainty is preferable to artificial certainty.
+Your answer / notes: _________________________________________________
+
+CC-035 [IMPORTANT] How should references be organized?
+A. Separate factual knowledge, creative examples and strategic references, with source metadata.
+B. Keep every link in one unsorted file.
+C. Save only links used in published posts.
+D. Rely on browser history.
+Recommendation: A.
+Why: Different reference types serve different purposes and need different retrieval methods.
+Your answer / notes: _________________________________________________
+
+CC-08 | IDEATION, PLANNING AND PRODUCTION
+
+CC-036 [CRITICAL] What should qualify an idea for development?
+A. Audience relevance, credible source, distinct perspective, usefulness and feasible execution.
+B. Novelty alone.
+C. High likelihood of virality.
+D. Ease of writing.
+Recommendation: A.
+Why: Idea quality should be assessed before expensive research and drafting.
+Your answer / notes: _________________________________________________
+
+CC-037 [IMPORTANT] How should ideas be prioritized?
+A. Use a transparent rubric with strategic fit, value, evidence, timeliness and effort.
+B. Always choose the newest idea.
+C. Choose the idea with the most emotional reaction.
+D. Let the agent select without explaining why.
+Recommendation: A.
+Why: A rubric makes editorial decisions reviewable and consistent.
+Your answer / notes: _________________________________________________
+
+CC-038 [IMPORTANT] When should research occur in the production workflow?
+A. After an idea passes initial evaluation and before the angle/argument is finalized.
+B. Only after a complete draft exists.
+C. Before any idea is evaluated.
+D. Research is optional for every post.
+Recommendation: A.
+Why: This avoids wasting research effort on weak ideas while grounding the argument before drafting.
+Your answer / notes: _________________________________________________
+
+CC-039 [IMPORTANT] How should the central angle be selected?
+A. Choose a clear, defensible perspective that adds something beyond repeating the source.
+B. Choose the most provocative framing.
+C. Choose the angle easiest to turn into a hook.
+D. Let the drafting model invent the angle.
+Recommendation: A.
+Why: A distinctive but defensible angle is the bridge between research and useful writing.
+Your answer / notes: _________________________________________________
+
+CC-040 [IMPORTANT] How should drafting begin?
+A. Choose per task between your rough notes, collaborative drafting and a full AI first draft.
+B. Always require you to write the first draft.
+C. Always let AI write the full post without your input.
+D. Use templates with no original input.
+Recommendation: A.
+Why: Different source material and content types need different drafting modes.
+Your answer / notes: _________________________________________________
+
+CC-09 | REVIEW, APPROVAL AND PUBLISHING
+
+CC-041 [CRITICAL] What should the review process independently check?
+A. Truth, source support, originality, voice, audience value, clarity, privacy and platform fit.
+B. Grammar and spelling only.
+C. Engagement potential only.
+D. Whether the post sounds like a popular creator.
+Recommendation: A.
+Why: A strong review covers both factual and editorial quality.
+Your answer / notes: _________________________________________________
+
+CC-042 [IMPORTANT] How should review roles be separated?
+A. Researcher establishes evidence, creator develops the post, reviewer challenges it independently.
+B. One agent researches, writes and approves its own output.
+C. Human reviews grammar only.
+D. Different agents rewrite the same post repeatedly without defined roles.
+Recommendation: A.
+Why: Independent challenge reduces self-confirming errors and improves quality.
+Your answer / notes: _________________________________________________
+
+CC-043 [CRITICAL] Who should approve publication?
+A. You approve the final version; the system may prepare and revise drafts.
+B. The reviewer agent publishes when the score passes.
+C. The creator agent publishes after drafting.
+D. A scheduled workflow publishes unless cancelled.
+Recommendation: A.
+Why: Existing content instructions say drafts only and you post; this preserves explicit human control.
+Your answer / notes: _________________________________________________
+
+CC-044 [IMPORTANT] How should replies and comments be handled?
+A. The system may draft suggested replies, but you decide and send them.
+B. The system replies autonomously to all comments.
+C. Ignore all comments.
+D. Use identical replies to save time.
+Recommendation: A.
+Why: It supports efficiency while preserving your voice and control over public interactions.
+Your answer / notes: _________________________________________________
+
+CC-045 [IMPORTANT] How should content be archived after publishing?
+A. Preserve final copy, platform, date, source references, assets, edits and performance data.
+B. Keep only a link to the post.
+C. Keep only the draft.
+D. Delete drafts and research after publishing.
+Recommendation: A.
+Why: An archive enables reuse, learning, attribution and duplicate detection.
+Your answer / notes: _________________________________________________
+
+CC-10 | PERFORMANCE AND ITERATION
+
+CC-046 [IMPORTANT] Which performance dimensions should be tracked?
+A. Reach, resonance, credibility signals and meaningful opportunities.
+B. Likes and impressions only.
+C. Follower count only.
+D. Revenue attribution only.
+Recommendation: A.
+Why: Content may create value through trust and relationships that simple engagement counts miss.
+Your answer / notes: _________________________________________________
+
+CC-047 [IMPORTANT] How should a successful post influence future content?
+A. Analyze why it worked, identify transferable elements and test them without copying blindly.
+B. Repost it repeatedly with small changes.
+C. Change the entire strategy to match it.
+D. Ignore the result as luck.
+Recommendation: A.
+Why: Learning should distinguish repeatable mechanisms from one-off circumstances.
+Your answer / notes: _________________________________________________
+
+CC-048 [IMPORTANT] How should an unsuccessful post influence future content?
+A. Review distribution, audience fit, idea, timing and execution before drawing conclusions.
+B. Conclude the topic is permanently unsuitable.
+C. Conclude the writing voice is wrong.
+D. Delete the post and ignore it.
+Recommendation: A.
+Why: One outcome is noisy and should not trigger an unsupported strategic change.
+Your answer / notes: _________________________________________________
+
+CC-049 [IMPORTANT] How should experiments be conducted?
+A. Change a limited number of variables, state a hypothesis and record results.
+B. Change format, topic, time and voice simultaneously.
+C. Experiment without recording outcomes.
+D. Copy another creator's strategy exactly.
+Recommendation: A.
+Why: Controlled experiments produce interpretable learning.
+Your answer / notes: _________________________________________________
+
+CC-050 [OPTIONAL] How should content strategy be reviewed?
+A. Review on a regular cadence using performance, audience feedback and your own goals.
+B. Review after every post and change direction immediately.
+C. Review once a year only.
+D. Never revisit strategy.
+Recommendation: A.
+Why: Regular reviews enable adaptation without overreacting to individual posts.
+Your answer / notes: _________________________________________________
+
+CONTENT CREATION OPEN-ENDED WORKSHEET — RETAIN / EXPAND
+1. Describe the creator identity you want in your own words. What should people
+   associate with you after seeing several posts?
+2. List primary, secondary and non-target audiences. For each, describe their
+   problems, knowledge level and decisions.
+3. List subjects you are deeply interested in, subjects you know through practice,
+   and subjects you want to explore publicly.
+4. Provide 5–10 examples of your natural writing or speech. Do not polish them.
+5. List words, phrases, openings, structures and creator styles you dislike.
+6. Provide links or excerpts from posts you admire and explain exactly what you admire:
+   idea, structure, evidence, tone, storytelling, formatting or audience response.
+7. List topics you will not publish about and explain privacy/confidentiality boundaries.
+8. Describe what you are comfortable sharing about projects, failures, learning,
+   personal experiences and unfinished work.
+9. For LinkedIn and X separately, state goals, audience, current account status,
+   preferred formats and any existing commitments.
+10. Describe your realistic weekly capacity for research, writing, editing,
+    engagement and publishing.
+11. Describe what a valuable month of content creation would look like to you.
+12. What would make you stop, pause or materially change the content strategy?
+
+======================================================================
+PART III — SHARED / MISCELLANEOUS (24 QUESTIONS)
+======================================================================
+
+SH-01 | HUMAN IDENTITY AND PERSONAL BOUNDARIES
+Existing context: .claude/docs/human-truth.md; HUMAN ownership rules in layout.md.
+
+SH-001 [CRITICAL] What human information should be shared across projects?
+A. Verified factual identity, skills, experiences and constraints; each project interprets them independently.
+B. All project files and preferences should be shared automatically.
+C. No information should ever be shared.
+D. Share only the latest AI-generated profile.
+Recommendation: A.
+Why: Shared facts reduce duplication without merging project-specific identity or strategy.
+Your answer / notes: _________________________________________________
+
+SH-002 [CRITICAL] How should personal preferences be treated across projects?
+A. Share only preferences explicitly marked global; keep project-specific preferences separate.
+B. Assume every preference applies everywhere.
+C. Never reuse a preference, even when explicitly global.
+D. Let agents infer global preferences from repeated behaviour.
+Recommendation: A.
+Why: A preference can be context-specific; explicit scope prevents accidental generalization.
+Your answer / notes: _________________________________________________
+
+SH-003 [IMPORTANT] How should personal facts be updated?
+A. Preserve human-authored source facts and require your approval before changing them.
+B. Let agents overwrite facts when they infer newer information.
+C. Keep multiple conflicting copies.
+D. Replace personal facts with a generated summary.
+Recommendation: A.
+Why: Human-owned truth should not be silently rewritten by machine interpretation.
+Your answer / notes: _________________________________________________
+
+SH-02 | PROJECT SEPARATION AND CONTEXT ROUTING
+
+SH-004 [CRITICAL] How should project-specific context be loaded?
+A. Load only the relevant project's identity, knowledge, preferences and operating rules.
+B. Load the entire workspace for every task.
+C. Load only global instructions and ignore project files.
+D. Let each agent choose context without rules.
+Recommendation: A.
+Why: Narrow context reduces leakage, confusion and irrelevant instructions.
+Your answer / notes: _________________________________________________
+
+SH-005 [CRITICAL] What should happen when a task could belong to either project?
+A. Classify the task, state the destination context and ask when the boundary materially affects the result.
+B. Always route it to Job Hunt.
+C. Always route it to Content Creation.
+D. Execute in both contexts automatically.
+Recommendation: A.
+Why: Ambiguous ownership should be resolved before project context is mixed.
+Your answer / notes: _________________________________________________
+
+SH-006 [IMPORTANT] How should identically named files such as positioning.md be handled?
+A. Keep separate project-owned files with explicit paths and scope metadata.
+B. Use one universal positioning.md for both projects.
+C. Rename all files to unrelated names.
+D. Let the latest edited file become authoritative for both.
+Recommendation: A.
+Why: Shared filenames are fine when their ownership and context are explicit.
+Your answer / notes: _________________________________________________
+
+SH-007 [IMPORTANT] How should global rules and project-specific rules interact?
+A. Global rules define shared governance; project rules define local strategy and workflow.
+B. Project rules may silently override any global rule.
+C. Global rules should contain every project-specific detail.
+D. No hierarchy is needed.
+Recommendation: A.
+Why: A clear authority hierarchy prevents conflicts and duplication.
+Your answer / notes: _________________________________________________
+
+SH-03 | KNOWLEDGE AND EVIDENCE GOVERNANCE
+
+SH-008 [CRITICAL] How should information be classified by authority?
+A. Distinguish human-authored facts, verified external evidence, machine interpretations and unverified assumptions.
+B. Treat every saved statement as equally reliable.
+C. Treat the newest file as always correct.
+D. Treat repeated AI-generated statements as confirmed.
+Recommendation: A.
+Why: Repetition and recency do not establish truth or authority.
+Your answer / notes: _________________________________________________
+
+SH-009 [CRITICAL] What metadata should important knowledge records carry?
+A. Source, owner, date, scope, verification status and relevant project.
+B. Title and body only.
+C. Author name only.
+D. A confidence score generated by the model only.
+Recommendation: A.
+Why: Provenance and scope make information auditable and reusable.
+Your answer / notes: _________________________________________________
+
+SH-010 [IMPORTANT] How should knowledge lifecycle states work?
+A. Use explicit states such as unverified, researching, confirmed, superseded and archived.
+B. Keep everything active forever.
+C. Delete information when it becomes old.
+D. Let agents decide status without recording why.
+Recommendation: A.
+Why: Lifecycle states prevent stale and speculative information from silently guiding work.
+Your answer / notes: _________________________________________________
+
+SH-011 [IMPORTANT] How should conflicting records be resolved?
+A. Identify the authoritative owner/source, preserve the conflict and request human resolution when needed.
+B. Merge the statements into one compromise.
+C. Choose the newest timestamp automatically.
+D. Choose the statement repeated most often.
+Recommendation: A.
+Why: Conflicts should be resolved by authority and evidence, not convenience.
+Your answer / notes: _________________________________________________
+
+SH-04 | CROSS-PROJECT INFORMATION TRANSFER
+
+SH-012 [CRITICAL] How should information move between Job Hunt and Content Creation?
+A. Through explicit, source-linked transfer records evaluated by the receiving project.
+B. Share all context automatically in both directions.
+C. Never transfer information between projects.
+D. Copy and paste information without provenance.
+Recommendation: A.
+Why: Controlled transfer enables reuse without merging identity or assumptions.
+Your answer / notes: _________________________________________________
+
+SH-013 [IMPORTANT] How should shared project evidence be represented?
+A. Maintain one factual evidence record; each project creates its own interpretation and output.
+B. Maintain separate factual records that may drift.
+C. Let each project rewrite the original facts for its own purpose.
+D. Store only the final public case study.
+Recommendation: A.
+Why: One factual source prevents inconsistent claims while allowing different framing.
+Your answer / notes: _________________________________________________
+
+SH-014 [CRITICAL] What should be required before private Job Hunt research becomes public content?
+A. Check confidentiality, permissions, sensitivity, source rights and your explicit publication approval.
+B. Publish anything gathered from public web pages automatically.
+C. Remove the company name and assume it is safe.
+D. Let the content agent decide whether disclosure is harmless.
+Recommendation: A.
+Why: Public availability does not automatically make every use appropriate or non-sensitive.
+Your answer / notes: _________________________________________________
+
+SH-05 | AGENTS, DELEGATION AND PERMISSIONS
+
+SH-015 [CRITICAL] How should specialized agents be designed?
+A. Define responsibilities and interfaces first; create agents only where separation adds value.
+B. Create one agent for every pipeline step.
+C. Use one universal agent for every project.
+D. Create agents based on the number of folders.
+Recommendation: A.
+Why: Agent count should follow real responsibility boundaries, not architecture aesthetics.
+Your answer / notes: _________________________________________________
+
+SH-016 [IMPORTANT] What should every delegated task brief contain?
+A. Objective, inputs/context, output, permissions, restrictions, quality criteria and completion test.
+B. A short task title only.
+C. A broad goal and permission to decide everything.
+D. A transcript of the entire project.
+Recommendation: A.
+Why: Clear contracts improve delegation, reproducibility and review.
+Your answer / notes: _________________________________________________
+
+SH-017 [IMPORTANT] How should agent output be reviewed?
+A. Independent review for consequential work, with evidence and explicit acceptance criteria.
+B. The producing agent approves its own work.
+C. Review only if something looks wrong.
+D. Trust the highest-confidence model.
+Recommendation: A.
+Why: Independent evaluation reduces self-confirming errors and unsupported completion claims.
+Your answer / notes: _________________________________________________
+
+SH-06 | TOOLS, INTEGRATIONS AND RESOURCES
+
+SH-018 [IMPORTANT] How should tool selection happen?
+A. Define the required capability first, then choose the simplest reliable tool that meets it.
+B. Choose tools first and redesign the workflow around them.
+C. Prefer the newest tool.
+D. Use every available integration.
+Recommendation: A.
+Why: Tool availability should not dictate strategy or create unnecessary complexity.
+Your answer / notes: _________________________________________________
+
+SH-019 [CRITICAL] How should paid tools and spending be governed?
+A. Define per-tool approval, budget limits, renewal checks and a free/low-cost fallback.
+B. Allow agents to subscribe when useful.
+C. Ban every paid tool permanently.
+D. Decide spending after a subscription is started.
+Recommendation: A.
+Why: Explicit spending controls preserve autonomy without accidental costs.
+Your answer / notes: _________________________________________________
+
+SH-020 [IMPORTANT] What should happen when a tool or integration is unavailable?
+A. Use a documented fallback, mark reduced coverage and do not claim equivalent results.
+B. Stop all work immediately.
+C. Silently substitute a different source.
+D. Pretend the task succeeded.
+Recommendation: A.
+Why: Graceful degradation preserves honesty about coverage and limitations.
+Your answer / notes: _________________________________________________
+
+SH-07 | HUMAN APPROVALS AND CHANGE GOVERNANCE
+
+SH-021 [CRITICAL] Which actions should always require your explicit approval?
+A. External consequential actions, strategic identity changes, public publishing, outreach and spending.
+B. Every file read and internal draft.
+C. Only actions involving money.
+D. No actions if an agent passes review.
+Recommendation: A.
+Why: It preserves control where consequences are external or strategic without blocking routine internal work.
+Your answer / notes: _________________________________________________
+
+SH-022 [IMPORTANT] How should operational versus strategic decisions be treated?
+A. Agents may make reversible operational choices within limits; strategic changes require your approval.
+B. Every decision requires you.
+C. Agents make both operational and strategic decisions autonomously.
+D. All decisions are deferred until a weekly review.
+Recommendation: A.
+Why: It balances useful autonomy with human control over direction.
+Your answer / notes: _________________________________________________
+
+SH-023 [IMPORTANT] How should confirmed decisions be recorded and changed?
+A. Record decision, owner, date, rationale, scope and superseded decision; require approval to change.
+B. Overwrite old decisions without history.
+C. Keep decisions only in chat transcripts.
+D. Let the newest agent summary replace the decision record.
+Recommendation: A.
+Why: A decision ledger preserves institutional memory and prevents silent reversals.
+Your answer / notes: _________________________________________________
+
+SH-024 [IMPORTANT] How should the system handle uncertainty or insufficient evidence?
+A. State what is known, unknown and inferred; ask or defer when the uncertainty affects a consequential decision.
+B. Always choose the most likely answer.
+C. Fill gaps with plausible assumptions.
+D. Stop all work whenever any uncertainty exists.
+Recommendation: A.
+Why: Calibrated uncertainty avoids both hallucinated certainty and unnecessary paralysis.
+Your answer / notes: _________________________________________________
+
+SHARED / MISCELLANEOUS OPEN-ENDED PROMPTS
+1. Which personal facts are genuinely global and may be reused across projects?
+2. Which information is sensitive, private, confidential or never to be transferred?
+3. What should the shared evidence repository contain, and who owns each record?
+4. What kinds of cross-project transfer should require explicit approval every time?
+5. What actions may agents perform autonomously, and what are the hard stop boundaries?
+6. What is the acceptable budget for tools, APIs, subscriptions and compute?
+7. Which existing workspace governance files should remain authoritative, and which
+   are known to be incomplete or contradictory?
+8. What should happen when two project instructions conflict with a global rule?
+9. What should the system do when it cannot verify a claim, finish a task or access a tool?
+
+======================================================================
+PART IV — QUESTIONNAIRE REVIEW AND COMPLETION
+======================================================================
+
+A. ADD QUESTIONS YOU BELIEVE ARE MISSING
+Question / section: ________________________________________________
+Why it matters: ___________________________________________________
+Which project: Job Hunt / Content Creation / Shared
+Does it require MCQ, open-ended input or both? _______________________
+
+B. FLAG QUESTIONS THAT SHOULD BE REMOVED OR MERGED
+Question IDs: _____________________________________________________
+Reason: ___________________________________________________________
+
+C. FLAG OPTIONS THAT DO NOT REPRESENT YOUR THINKING
+Question ID: ______________________________________________________
+Option(s) to change: _______________________________________________
+Your replacement: __________________________________________________
+
+D. DECISIONS THAT NEED EVIDENCE BEFORE YOU CAN ANSWER
+Question ID: ______________________________________________________
+Evidence needed: __________________________________________________
+How should it be gathered? _________________________________________
+
+E. FINAL REVIEW
+[ ] I reviewed all Job Hunt questions.
+[ ] I reviewed all Content Creation questions.
+[ ] I reviewed all Shared / Miscellaneous questions.
+[ ] I added missing questions.
+[ ] I identified duplicates or unnecessary questions.
+[ ] I understand recommendations are not decisions.
+[ ] I am ready to answer the questionnaire.
+
+======================================================================
+PART V — POST-ANSWER CONSOLIDATION RULES
+======================================================================
+
+After you complete the questionnaire, consolidate answers into a separate
+MASTER_REQUIREMENTS_ANSWERS.txt. Do not overwrite this original questionnaire.
+
+For every answer:
+- Preserve your exact wording where it expresses a personal fact or preference.
+- Distinguish your answer from the assistant's interpretation.
+- Mark provisional versus confirmed.
+- Record exceptions and conditions.
+- Record evidence where the answer is factual or capability-related.
+- Record unresolved dependencies.
+- Do not convert an unanswered question into an assumed preference.
+
+Only after answer review and explicit approval should confirmed requirements be
+translated into project-specific identity, knowledge, operating, agent, skill,
+tool and pipeline files.
+
+END OF QUESTIONNAIRE

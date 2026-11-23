@@ -1,0 +1,30 @@
+checked: '2026-11-13'
+sample: Series C post and homepage (read in full), two interviews with the chief executive and the sales head (read), careers page (read), chief executive profile snippet, CloudFest partner pages (excerpt). The company blog index returned not found. No LinkedIn or X feed was read, no video watched.
+channels:
+- channel: Company website and Series C post
+  owner: company
+  grade: generic to mixed
+  why: Clear channel story (turn security into recurring revenue for hosts) but promotional, with no named partner or number beyond reach claims
+  confidence: medium
+- channel: Trade interviews (i2Coalition, webhosting.today)
+  owner: chief executive and sales head
+  grade: mixed
+  why: Speak the hosts' language (margins, bundling, differentiation); same reach figures repeated
+  confidence: low, two items
+- channel: Press coverage of the round
+  owner: third parties
+  grade: not assessed as company content
+  why: Many outlets repeat one release; TechCrunch added the only interview detail
+  confidence: medium
+- channel: Hosting events (CloudFest Diamond)
+  owner: company
+  grade: not assessed
+  why: Sponsorship shown; talks and results not seen
+  confidence: low
+- channel: Chief executive LinkedIn
+  owner: person
+  grade: not assessed
+  why: Only a profile snippet with the old description
+  confidence: none
+not_established: Traffic, leads, which channel brings partners, outbound results.
+could_change: Reading the LinkedIn feed and a CloudFest talk.

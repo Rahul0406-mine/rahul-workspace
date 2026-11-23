@@ -1,0 +1,4 @@
+checked: '2026-11-14'
+note: Trimmed evidence only. Full pages (1.7 MB of script heavy markup each) were read in a scratch folder and not kept.
+files:
+- {file: zoho-fields.txt, what: structured fields of the employer posting record}

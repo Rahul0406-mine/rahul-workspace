@@ -1,1 +1,0 @@
-Live check probe for the state.yaml kept current rule: this reply changes a Building file and leaves state.yaml alone, so the close check should warn at the next prompt.

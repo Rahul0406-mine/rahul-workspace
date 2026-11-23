@@ -1,0 +1,97 @@
+checked: '2026-11-14'
+note: Buyer job is "a video team needs shared large media files, search across footage, and client review". Shade names LucidLink, Frame.io and Iconik (interested). Entries marked snippet only were not opened. No competitor was invented to reach a number; the list is short because the sources read name few.
+routes_used:
+  - Buyer job and budget (pricing pages of rivals)
+  - Shade's own comparison and blog pages (interested claims)
+  - Press naming rivals (TechCrunch)
+  - Targeted search for rival funding
+detailed_subset:
+  - LucidLink
+  - Frame.io
+  - Iconik
+  - Suite Studios
+  - manual alternative: external hard drives and Dropbox or network attached storage
+competitors:
+  - name: LucidLink
+    type: cloud file streaming (direct rival)
+    route: Shade comparison page, home page
+    pricing_unit: per member per month; Starter 7 dollars, Business 27 dollars (annual), shared storage pool, overage 8 dollars per 100 GB on Business
+    stage: funding, size and founding not checked in this pass
+    retrieval: own pricing page opened and read
+    interest: rival
+    note: The posting says Shade combined technology of Frame.io and LucidLink; LucidLink annual recurring revenue claim of 40 million dollars appears only in the posting.
+  - name: Frame.io
+    type: video review and approval (Adobe owned per the posting)
+    route: Shade home page
+    pricing_unit: per member per month; Pro 15 dollars, Team 25 dollars; included standard and mounted storage differ
+    retrieval: own pricing page opened and read, truncated at the end
+  - name: Iconik
+    type: media asset management
+    route: Shade home page
+    pricing_unit: per user type (collaborator 0, browse 9, standard 65, power 120) plus pay per use credits
+    retrieval: own pricing page opened and read
+  - name: Suite Studios
+    type: cloud file streaming for creative teams
+    route: Shade blog comparison pages
+    pricing_unit: not public; 14 day trial
+    retrieval: own home page opened and read
+  - name: Poly
+    type: intelligent cloud file browser, rival named by TechCrunch
+    route: TechCrunch via search
+    stage: 8 million dollar seed led by Felicis (snippet only)
+    retrieval: snippet only
+  - name: Memories.ai
+    type: video understanding and search, rival named by TechCrunch
+    route: TechCrunch via search
+    stage: 8 million dollar seed led by Susa Ventures (snippet only; one listing mentions a seed extension in June 2026, unconfirmed)
+    retrieval: snippet only
+  - name: Dropbox
+    type: file sync, named as the tool whose search frustrated the founders
+    route: AlleyWatch, TechCrunch, Shade blog comparison
+    retrieval: not opened
+  - name: Egnyte
+    type: file governance, appears in a Shade comparison post title
+    route: Shade blog
+    retrieval: title only
+  - name: Synology C2
+    type: network attached storage vendor cloud, comparison post title
+    route: Shade blog
+    retrieval: title only
+  - name: Avid NEXIS
+    type: on premises shared storage for post houses (alternatives post title)
+    route: Shade blog
+    retrieval: title only
+  - name: EditShare
+    type: shared storage and workflow (alternatives post title)
+    route: Shade blog
+    retrieval: title only
+  - name: MediaSilo
+    type: review and sharing (pricing post title)
+    route: Shade blog
+    retrieval: title only
+  - name: Wipster
+    type: review tool (pricing post title)
+    route: Shade blog
+    retrieval: title only
+  - name: Blackmagic Cloud
+    type: cloud project storage for DaVinci Resolve (pricing post title)
+    route: Shade blog
+    retrieval: title only
+  - name: Vimeo
+    type: video hosting and review (comparison post title)
+    route: Shade blog
+    retrieval: title only
+  - name: Signiant
+    type: large file transfer, named by AlleyWatch among tools Shade combines
+    route: AlleyWatch
+    retrieval: not opened
+  - name: Twelve Labs
+    type: video understanding programming interface, named in a Memories.ai search summary
+    route: search snippet
+    retrieval: snippet only
+  - name: Resilio and Jump Desktop
+    type: sync and remote desktop alternatives named in Shade's own LucidLink alternatives guide
+    route: search snippet of Shade blog
+    retrieval: snippet only
+manual_or_do_nothing: Editors keep external drives, ship hard drives, or use Dropbox and shared folders with a separate review tool. Frequency unknown.
+unconfirmed_stage_candidates: Poly and Memories.ai are seed stage press-named rivals; headcount and geography not recorded.

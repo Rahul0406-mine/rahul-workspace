@@ -1,0 +1,20 @@
+# Source: search excerpts only (s-09), authored by agencies or tool vendors, not independent. Pricing and rankings unverified. None opened in full.
+note: the market for the agency side
+direct_gtm_engineering_agencies:
+  - {name: OneGTM, note: "Clay partner; reported minimum 5k a month; writes code beyond Clay limits", type: claimed}
+  - {name: RevPartners, note: "HubSpot-centred managed RevOps plus Clay engineering; reported 9,850 to 27,000 a month", type: claimed}
+  - {name: Frontal (formerly ColdIQ), note: "GTM engineering, ABM, paid media, content, RevOps; renamed 2026", type: claimed}
+  - {name: Understory, note: "Miami; signal-based outbound, paid, LinkedIn content, RevOps", type: claimed}
+  - {name: GTM Base, note: "RevOps and GTM engineering built on Clay", type: claimed}
+  - {name: Frontbrick, note: "GTM engineering and ABM in Clay", type: claimed}
+  - {name: Workflows.io, note: "automation-first GTM engineering and RevOps", type: claimed}
+  - {name: RevPack, note: "RevOps engineering, CRM rebuilds, HubSpot and Clay", type: claimed}
+  - {name: GrowthToday, note: "named in a comparison, not detailed", type: claimed}
+  - {name: Restartt, note: "named in a comparison, not detailed", type: claimed}
+broader_alternatives:
+  - {name: in-house GTM engineer, note: "the hire the client could make instead; Clay's own talent pool exists", type: inferred}
+  - {name: Clay, note: "enrichment and workflow platform; vendor and partner channel", type: observed in excerpt}
+  - {name: n8n, Make and Zapier tooling plus freelancers, note: "same tools GigaRev names", type: inferred}
+  - {name: full-service B2B marketing agencies with a technology arm, note: "not individually identified", type: inferred}
+differentiation_of_gigarev: "Bundles creative, content, websites, software and coaching with automation; governance-first message; Notion revenue operations client claimed."
+not_reached: GigaRev's own comparison pages, reviews, pricing, win rates

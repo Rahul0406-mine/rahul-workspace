@@ -1,0 +1,25 @@
+company: InEight
+checked: '2026-11-19'
+review_status: "first pass, no independent review"
+channels_checked:
+  - channel: "InEight news page"
+    result: "observed, six press releases, customer wins and one award, no blog, no dates shown"
+    source: "https://ineight.com/news/"
+  - channel: "InEight Intelligence press release"
+    result: "observed, 2025-10-13, long term AI vision, planned features, no metrics"
+    source: "https://ineight.com/news/ineight-launches-ineight-intelligence/"
+  - channel: "InEight LinkedIn company page"
+    result: "not reachable, login wall; a search result mentioned a July 22 user session on InEight Intelligence"
+    source: "https://linkedin.com/company/ineight"
+  - channel: "X, YouTube, podcasts, webinars"
+    result: "not checked in this pass"
+    source: none
+themes:
+  - "Customer announcements by industry: nuclear, infrastructure, mining, document control"
+  - "Award recognition"
+  - "AI vision framed as practical, trustworthy and human supervised"
+gaps_in_content:
+  - "No teaching content found for a product reviewers call complex"
+  - "No proof or numbers behind AI productivity claims (the release says huge leaps with no metrics)"
+  - "No content addressed to the GTM stack itself, though the role asks for playbooks and templates"
+what_this_means_for_rahul: "A post that shows how to measure and roll back an AI outreach agent on synthetic data would fit the posting language exactly, if hypothetical and labelled. Evidence of an existing InEight audience on LinkedIn was not reached."

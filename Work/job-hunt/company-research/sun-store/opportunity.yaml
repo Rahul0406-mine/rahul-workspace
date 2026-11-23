@@ -1,0 +1,39 @@
+company: "sun.store"
+checked: "2026-11-19"
+role:
+  title: "Growth Engineer / GTM Engineer"
+  posting_id: "linkedin:4490746176"
+  apply_url: "https://www.linkedin.com/jobs/view/4490746176"
+  title_class: "core title (Growth Engineer / GTM Engineer); a growth and performance marketing hybrid, strongest on paid media"
+status_now:
+  open: true
+  evidence: "LinkedIn guest page fetched with a plain request 2026-11-19: full description returned, shows 'Be among the first 25 applicants', posted '5 days ago', Apply button present. The first fetch through the page reader returned HTTP 429, a plain retry worked."
+  label: "observed"
+  apply_page: "Apply button on the LinkedIn guest page goes to a sign in prompt; whether it applies on LinkedIn or on the company site was not established. The company has a Careers page on sun.store that was not read."
+workplace:
+  location: "Warsaw, Poland, hybrid, 2 days a week in the city centre office, rest remote"
+  label: "observed, posting text and LinkedIn location agree"
+  verdict: "hybrid in Warsaw; not stated as fully remote. Whether a remote candidate in another country is considered is unknown. Location never rejects the role."
+pay:
+  stated: "not shown"
+  benefits: "10 paid workation days a year, Lux Med private medical care"
+  label: "observed, absence"
+requirements_quoted:
+  - "3+ years of experience in growth, performance marketing, marketing operations or GTM engineering."
+  - "Hands-on experience with Google Ads and Meta Ads in multiple markets."
+  - "Strong analytical skills, SQL knowledge and experience with product analytics."
+  - "English at C1 level or above; German, Dutch or French is an advantage."
+  - "Nice to have: Marketplace or B2B experience, solar or industrial-sector knowledge, Python or JavaScript."
+tools_named: "Google Ads, Meta Ads, Google Tag Manager, GA4, Customer.io, Mixpanel or PostHog, BigQuery, SQL, Looker Studio, Clay, Apollo, n8n, Make, APIs, MCP, Claude and AI coding agents"
+owns:
+  - "Whole customer funnel from acquisition to repeat purchase, for both buyers and suppliers"
+  - "Paid acquisition across European markets and languages; lifecycle flows; automated outbound from buying and selling signals"
+  - "AI native distribution: presence in ChatGPT, Claude and Gemini ecosystems, apps, connectors, AI search"
+  - "Tracking: server side tracking, Meta Conversions API; experiments; automation with agents and MCP servers"
+hiring_process: "30 minute intro call, 60 minute hiring manager interview, practical task of up to 4 hours (a 90 day growth plan for one market plus one working automation or growth solution built with AI), final interview with leadership and reference check, offer. Application asks for examples of things built."
+eligibility:
+  india_remote_eligibility: "unknown"
+  poland_work_authorization: "unknown, not stated"
+fit_notes:
+  - "The 3+ years line and the Google Ads and Meta Ads hands-on line are gaps; the practical task and the ask for built examples reward a working build."
+  - "Tool list overlaps Clay, n8n, MCP and AI agents, which fits the workspace direction; paid media is the heavier half of the role."

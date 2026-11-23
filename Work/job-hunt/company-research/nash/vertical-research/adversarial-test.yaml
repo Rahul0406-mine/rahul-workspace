@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+note: 'Top three ranked problems; round one strongest case against, round two a different route. Evidence is thin because company data is private. First pass, no independent reviewer.'
+tests:
+- problem: '1. The autonomic story has little public proof, so enterprise sellers carry the proof burden'
+  round1: 'Against: the company names Walmart, 7-Eleven and Woolworths in the posting, appears in the Gartner guide, has G2 leader status and says pilots ran in production; enterprise logistics deals run on private references and demos, not public pages.'
+  round2: 'Route: product pages and posts. Homepage lists no customers or figures; the May post marks its targets illustrative; the cost post cites outside data. Absence on public pages is real but says nothing about private decks. Conclusion: public proof gap is observed; its effect on pipeline is not.'
+  result: survives narrowed to a conditional mechanism (public proof only); inferred
+- problem: '2. Signals and account context across many segments and regions may not reach the right rep in time'
+  round1: 'Against: the posting says GTM OS is in production, the agents run and the stack is connected; the company ships agents faster than most (two dozen in 18 months). The problem may already be solved and the hire only hardens it.'
+  round2: 'Route: posting and board. The posting itself asks for entity resolution, freshness, provenance and segment, region and product rules, and the board shows regional sellers added in September for four regions. Roles show requested work, not failure. No outside evidence of failure.'
+  result: survives as conditional; inferred; most likely outcome is hardening, not rescue
+- problem: '3. Sending at scale from many programs could damage sender reputation'
+  round1: 'Against: the posting names deliverability, domain warming and suppression as a duty, so the owner is being hired; the company already runs outbound agents; no deliverability complaint found anywhere.'
+  round2: 'Route: public record. No source reports blocking, spam complaints or reputation damage. The risk follows from the duty and from the volume agents can send, not from an observed problem.'
+  result: weakened to a design requirement; kept only as a risk of the build, not a current failure

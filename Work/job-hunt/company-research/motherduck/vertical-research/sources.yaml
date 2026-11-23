@@ -1,0 +1,49 @@
+checked: '2026-11-14'
+sources:
+- id: s-01
+  what: Ashby public job board interface, MotherDuck, with compensation
+  url: https://api.ashbyhq.com/posting-api/job-board/MotherDuck?includeCompensation=true
+  read: in full as data (six postings, full description text of the target role)
+- id: s-02
+  what: Apply page
+  url: https://jobs.ashbyhq.com/MotherDuck/20df87d4-bcb0-42d3-b302-7266fe0830da
+  read: not reached beyond the title (script rendered)
+- id: s-03
+  what: Company home page
+  url: https://motherduck.com/
+  read: in full as text (about 9,400 characters)
+- id: s-04
+  what: Pricing page
+  url: https://motherduck.com/product/pricing/
+  read: through a page fetch summary, not raw text
+- id: s-05
+  what: Blog front page
+  url: https://motherduck.com/blog/
+  read: in full as text (about 20 post titles and summaries); individual posts not opened
+- id: s-06
+  what: Case studies page
+  url: https://motherduck.com/case-studies/
+  read: first 3,000 characters of text; employer names not captured
+- id: s-07
+  what: Careers page and about page
+  url: https://motherduck.com/careers/ and https://motherduck.com/about-us/
+  read: only job list data and one about page sentence seen; no workplace policy text found
+- id: s-08
+  what: Search results on funding (TechCrunch 2023, The Register 2023, Forge Global, Sacra, TipRanks, aggregators)
+  read: search summaries only
+- id: s-09
+  what: Search results on the August 2026 Tower acquisition and Amazon agreement to acquire DuckLabs (The New Stack, aicybr, InfoWorld, DuckDB history page)
+  read: search summaries only; original posts not opened
+- id: s-10
+  what: Search results on headcount and revenue (Revelio Labs, Crustdata, TipRanks, Prospeo, LeadIQ, Latka)
+  read: search summaries only
+- id: s-11
+  what: Search results on competitors and MotherDuck comparison pages (motherduck.com learn pages, Toolradar, modern-datatools)
+  read: search summaries only; vendor pages are interested sources
+- id: s-12
+  what: Search results on DuckLake 1.0 and MotherDuck release notes
+  read: search summaries only
+- id: s-13
+  what: Workspace posting record (current-postings.jsonl, company key motherduck)
+  read: in full
+not_reached: Apply form, LinkedIn, X, YouTube, Reddit, Hacker News, G2, Trustpilot, Glassdoor, Crunchbase or PitchBook pages, individual blog posts, rival pricing pages, any customer count or annual recurring revenue statement from the company, any workplace policy text.

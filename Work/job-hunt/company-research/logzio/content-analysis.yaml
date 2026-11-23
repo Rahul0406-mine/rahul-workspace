@@ -1,0 +1,54 @@
+checked: '2026-11-14'
+limit: Only the company newsroom (ten items, dated) and the blog index (ten titles, no dates, Load More
+  not expanded) were read, as lists, not full posts. LinkedIn, X, YouTube, webinars and the podcast style
+  video series were not reached. Cadence and audience fit are judged only inside this sample.
+newsroom:
+  owner: company
+  source: https://logz.io/newsroom/
+  retrieval: list read 2026-11-14, titles and dates only
+  window: 2024-08-27 to 2026-11-12 (ten items over 27 months)
+  rate: about one item every two to three months; four in the first five months of 2026
+  themes:
+  - Agentic observability launches (2024-10-29 agent launch, 2025-06-05 agent savings claim, 2026-04-09
+    OrionIQ, 2026-05-27 agent mesh)
+  - Cloud partnership (AWS competency 2025-10-29, AWS Marketplace feature 2026-11-12)
+  - One large customer win (2026-02-18, unnamed)
+  - Analyst recognition (Gartner visionary 2024-08-27)
+  label: observed
+blog:
+  owner: company
+  source: https://logz.io/blog/
+  retrieval: first ten titles read, no dates
+  themes:
+  - Artificial intelligence observability (three posts including top ten LLM observability tools in 2026,
+    a roundup that also pushes the product)
+  - Cost management (two posts)
+  - Security incident explainers (two posts, a 6.3 billion dollar Binance hack explainer and a PHP vulnerabilities
+    post)
+  - Event (AWS re:Invent 2026 preview)
+  - Product (OrionIQ connects to 600 plus platforms; MCP server)
+  authors: five named authors plus company; a mix of product and security staff
+  label: observed titles; substance not graded
+comparison_content:
+  observed: Own comparison page against Datadog dated 2026-10-12 with price figures about Datadog that
+    are unverified (s11).
+  also: Rivals publish Logz.io alternatives pages (Better Stack 2026-03-16, Dash0 2026-08-26) and a pricing
+    comparison (Atatus). Search position was not measured.
+  label: observed
+grade:
+  blog_and_newsroom_sample: mixed
+  reason: Specific on product launches and pricing; comparison page makes unverified claims about a rival;
+    the sample has no customer numbers beyond company claims. Specific topic coverage of cost and agents
+    matches the buyer in the audience fit; this is an apparent fit, not measured traffic or lead quality.
+  confidence: low to medium, small sample
+  what_would_change_it: Reading full posts, dates on the blog, LinkedIn and X feeds and webinar attendance
+channels_not_graded:
+- LinkedIn company page
+- LinkedIn posts by Tomer Levy
+- X
+- YouTube
+- Webinars and the video series called the AMA Video Series
+- Newsletter
+event_note: The posting names pre-event invites, meeting booking and post-event follow-up as workflows;
+  the blog index has a preview post for AWS re:Invent 2026, which is an apparent event the hire would
+  run workflows for (inferred; attendance not confirmed).

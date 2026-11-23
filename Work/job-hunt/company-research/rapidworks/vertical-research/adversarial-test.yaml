@@ -1,0 +1,30 @@
+checked: '2026-11-14'
+purpose: "Try to break the conclusions. The same researcher ran this; no independent reviewer."
+rounds: 2
+tests:
+- conclusion: "The role is open"
+  round_one_attack: "LinkedIn pages can outlive a filled role; the applicant count rose from 48 to 52, which supports it being live but is not proof."
+  round_two_attack: "The company's own site shows no job, and the older posting on the investor board is closed."
+  result: "Open on LinkedIn only. The apply destination and the employer board were not reached. Narrowed to: listed on LinkedIn, employer confirmation unknown."
+  status: holds narrowed
+- conclusion: "This is the company in the posting, not a similarly named one"
+  round_one_attack: "Several firms are named Rapid something."
+  round_two_attack: "The retained posting names Rapid ERP, Visual Dispatch, CRO Software, Rapid Fleet and Rapid Payments, all on the company's own site."
+  result: "Holds. Identity confirmed from the company site and posting text."
+  status: holds
+- conclusion: "The Series A of 3.75 million dollars is wrong"
+  round_one_attack: "A Series A could exist that databases mislabel."
+  round_two_attack: "The company's news page says a growth equity round of undisclosed amount in August 2023 and a later increase; databases show 3.75 million total."
+  result: "The label Series A and the amount as a round are unverified. Leave the field unverified, not false."
+  status: unresolved
+- conclusion: "Problem 1, that acquired product lines are not joined in the revenue stack, is the biggest"
+  round_one_attack: "The posting asks for product usage signals, which shows a wish, not that none exists. Four products by acquisition are a stated fact, but many such companies already share a customer relationship management system."
+  round_two_attack: "Skeptical investor, a better problem is data coverage for small trade operators, since this decides whether outbound works at all."
+  result: "Narrowed. Problem 1 is kept as a conditional mechanism, worded with 'may'. Problem 2, account data coverage, is tied in rank for impact and is testable now with free tools."
+  status: survives narrowed
+- conclusion: "A first build should be a signal and account data system"
+  round_one_attack: "Without company data it proves nothing about need."
+  round_two_attack: "A public account list builder shows only that rules run."
+  result: "Valid. Build proposals state three data access levels and that synthetic or public data prove only the rules."
+  status: holds narrowed
+- specificity_test: "Swap another vertical software company in. A coverage test of enrichment tools on pump, hydrovac and crane operators depends on this vertical, so it does not transfer unchanged. A generic lead scoring build would, so the proposals are written around the equipment service verticals and the product line list."

@@ -45,7 +45,7 @@
     },
     "connected_servers": {
       "type": "array",
-      "description": "Connected (MCP) servers to use, such as exa, tavily, claude-in-chrome or composio.",
+      "description": "Connected (MCP) servers to use, such as exa, tavily or composio.",
       "items": {
         "type": "object",
         "required": ["name", "why"],

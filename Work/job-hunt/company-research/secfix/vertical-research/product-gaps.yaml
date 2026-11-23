@@ -1,0 +1,254 @@
+company: Secfix
+written: 2026-11-12
+status: Bounded local corrections after recorded second review; no new external retrieval or overall study
+  pass; validation pending.
+status_labels: observed, claimed, inferred, unknown
+purpose: Gaps and wanted features named about Secfix and its category, with speaker and whether the speaker
+  sells a rival.
+warning: Category allegations do not establish Secfix defects. Closure pass adds a limited readable G2 sample;
+  customer requests are not verified current feature absences.
+gaps:
+- id: no-public-price
+  gap: No list price established in the pages reached; pricing route did not return readable content in two
+    tools.
+  speakers: research.md, aggregator
+  speaker_type: observer, reseller
+  sells_rival: reseller yes
+  claims:
+  - vr-sf-17
+  strength: limited search; public price status unresolved
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: no-built-in-scanning
+  gap: Evidence comes through connected tools; penetration testing through a partner; no self service signup.
+  speakers: CisScan
+  speaker_type: competitor
+  sells_rival: true
+  claims:
+  - vr-sf-03
+  strength: single rival source
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: small-team-track-record
+  gap: Small team and short track record raise procurement doubts; narrow framework scope.
+  speakers: directory
+  speaker_type: observer with unreliable facts
+  sells_rival: unknown
+  claims:
+  - vr-sf-04
+  strength: weak
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: no-independent-reviews
+  gap: 'Earlier claim of almost no customer evidence is superseded: G2 now exposes 117 reviews and readable
+    customer accounts.'
+  speakers: observed by assistant
+  speaker_type: observer
+  sells_rival: false
+  claims:
+  - customer-review-sample-reopened
+  strength: superseded absence claim; visible sample read
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: price-too-high-for-small
+  gap: Category platforms are too expensive for small teams and renewals rise.
+  speakers: Reddit users, a buyer account, consultants
+  speaker_type: customers and consultants
+  sells_rival: buyers no; consultants yes
+  claims:
+  - vr-sf-07
+  - vr-sf-08
+  - vr-sf-13
+  - vr-sf-14
+  strength: repeated, several origins
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: still-do-the-work
+  gap: Tool plus implementation service in one is wanted; platform alone leaves the work to the customer.
+  speakers: Reddit user
+  speaker_type: customer
+  sells_rival: false
+  claims:
+  - vr-sf-09
+  strength: single user; supports Secfix's expert model
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: cross-framework-mapping
+  gap: Extra frameworks cost a lot and controls are not mapped across frameworks as claimed.
+  speakers: Reddit user
+  speaker_type: customer
+  sells_rival: false
+  claims:
+  - vr-sf-08
+  strength: single user, about Vanta
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: dashboard-not-reality
+  gap: Green dashboard hides unperformed reviews; wants human verification of evidence.
+  speakers: consultant
+  speaker_type: consultant
+  sells_rival: yes, own tooling
+  claims:
+  - vr-sf-12
+  strength: single, interested
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: sales-responsiveness
+  gap: A ready buyer got no reply from one leader and an aloof reply from another.
+  speakers: buyer
+  speaker_type: customer
+  sells_rival: false
+  claims:
+  - vr-sf-14
+  strength: single account
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: no-public-price-vs-rivals
+  gap: Rivals publish prices (Valiido from 149 euros a month, ComplyJet from 7,999 dollars, Comp AI pricing
+    unverified, SimpleAudit 480 one time and Prove 249.99 or 299.99 a month (page conflicts), Hicomply pricing
+    unverified); Secfix, Vanta and Drata have no public price in the pages read; Kertos pricing is unverified.
+  speakers: competitor own pages
+  speaker_type: competitors
+  sells_rival: true
+  claims:
+  - vr-sf-26
+  - vr-sf-27
+  - vr-sf-28
+  strength: observed on own pages; sellers of rivals
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: customer-count-vs-heydata
+  gap: heyData publishes a larger customer count. Comparable definitions and full stage parity remain unverified;
+    customer counts alone do not establish product superiority.
+  speakers: company pages
+  speaker_type: both are companies
+  sells_rival: true
+  claims:
+  - vr-sf-24
+  - vr-sf-05
+  - vr-sf-25
+  strength: company claims, not compared like for like; the hundreds of customers figure comes from Tech Funding
+    News (V45), not tech.eu
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: same-model-rival-kertos
+  gap: Kertos sells the same platform plus certified experts model in Munich and Berlin with a 14 million euro
+    round; Secfix's expert layer is not unique.
+  speakers: press and review site
+  speaker_type: observers
+  sells_rival: false
+  claims:
+  - vr-sf-28
+  strength: observed funding news; model from a review site
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: audit-bundled-all-in-one
+  gap: Bundled platform plus audit plus pen test (Comp AI, ComplyJet) is a rival marketing offer; relative
+    cost is not established; Secfix sells experts and partner pen testing but no stated bundle price.
+  speakers: competitors
+  speaker_type: competitors
+  sells_rival: true
+  claims:
+  - vr-sf-27
+  - vr-sf-30
+  - vr-sf-03
+  strength: marketing claims
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: open-source-alternative
+  gap: Open source self hostable options (Probo; Comp AI community edition not established by the cited claim)
+    answer the lock in and price complaint; Secfix self-hosting availability was not established in this evidence.
+  speakers: Probo
+  speaker_type: competitor
+  sells_rival: true
+  claims:
+  - vr-sf-30
+  strength: single rival marketing claim
+  affected_actor: Buyer or user described by the cited source; precise segment not established
+  workflow_step: See cited statement; exact workflow not established
+  competing_explanation: Historical request, partial scope or interested comparison may not describe the current
+    product or intended buyer.
+  current_feature_verification: Not independently tested; source date and retrieval limits control.
+  next_test: Check current owning documentation for the exact scope, then seek permitted user examples before
+    prioritizing a build.
+- id: customer-workflow-requests
+  gap: Visible customers request more flexible filtering, customization, reporting and an opportunity register;
+    one describes temporary workarounds.
+  claims:
+  - customer-review-sample-reopened
+  speakers: Visible G2 customer accounts
+  speaker_type: customer
+  sells_rival: unknown
+  strength: limited direct customer sample
+  affected_actor: Compliance operator
+  workflow_step: Ongoing compliance tasks and reporting
+  competing_explanation: Requests are dated and may already be addressed; different plans or configurations
+    may differ.
+  current_feature_verification: Not tested against current product
+  next_test: Inspect current documentation or a permitted customer workspace before asserting absence.
+closure_status: Corrected against available public evidence and explicit limits; independent review pending.

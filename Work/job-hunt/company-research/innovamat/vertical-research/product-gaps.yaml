@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+note: Hypotheses from public excerpts and the posting; none confirmed with customers.
+gaps:
+- {id: in-g01, gap: Internal systems are a fragile mix of no-code flows and hybrid profile work across Salesforce, Iterable, billing and the classroom platform, evidence: claimed by the company in the posting, label: claimed}
+- {id: in-g02, gap: US evidence base is small, one study of about 460 students in two districts with reservations, and no EdReports review found, evidence: observed study, absence in excerpt, label: observed and inferred}
+- {id: in-g03, gap: US footprint is small against Spain, 58 schools on an undated page, so US sales process and data are new, label: claimed}
+- {id: in-g04, gap: Teaching quality depends on coaching and training capacity, with many Math Instructional Coach openings in English, label: observed roles, inferred}
+- {id: in-g05, gap: Little independent review or community voice found, label: unknown, not reached}

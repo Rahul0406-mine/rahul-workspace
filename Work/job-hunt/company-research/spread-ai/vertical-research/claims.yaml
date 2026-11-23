@@ -1,0 +1,15 @@
+checked: '2026-11-19'
+claims:
+- {id: sp-c01, claim: SPREAD is an engineering software company (Engineering Intelligence, product twins) in Berlin, legal entity SPREAD GmbH, founded 2019, evidence: observed, source: s-01 s-02}
+- {id: sp-c02, claim: The GTM Engineer role is probably open now; no closed notice, apply links present; form not opened, evidence: observed, source: s-05 s-02}
+- {id: sp-c03, claim: About 100 employees, evidence: claimed, source: s-02 s-03}
+- {id: sp-c04, claim: Series B of 30 million dollars announced about 2026-04-29; lead investor differs by source, evidence: claimed, source: s-02 s-03 s-04}
+- {id: sp-c05, claim: Salesforce is both a partner and an investor, and funds are used partly to deepen that partnership, evidence: claimed (about page lists Salesforce among Series B investors; press describes partnership; one search summary found no investment confirmation), source: s-02 s-03 s-04}
+- {id: sp-c06, claim: Named big customers include Volkswagen, BMW, Mercedes-Benz, Audi, Bosch, Rheinmetall, MBDA, evidence: claimed (logos and posting; not confirmed as paying), source: s-01 s-03 s-05}
+- {id: sp-c07, claim: The company has a sales team already using Claude agents and a Salesforce, Clay and Next.js dashboard stack, evidence: claimed (posting), source: s-05}
+- {id: sp-c08, claim: Eight roles are open, four in sales and marketing, so go-to-market hiring is active, evidence: observed 2026-11-19, source: s-02}
+- {id: sp-c09, claim: Role requires fluent German and 2 to 4 years of business development or sales development work, evidence: observed, source: s-05}
+- {id: sp-c10, claim: Newsroom shows few items a year (2 in 2026 so far, mostly press coverage), evidence: observed by summary, source: s-06}
+- {id: sp-c11, claim: A customer example in the 2026-07-15 post says a fix found early costs roughly a thousand times less than in the field, evidence: claimed, unsourced figure, source: s-07}
+- {id: sp-c12, claim: Home page news says SPREAD fine-tuned an NVIDIA Nemotron model into a 4-bit engineering model, evidence: claimed, headline only, source: s-01}
+- {id: sp-c13, claim: Posting says up to 10 times faster time to market and 50 percent lower lifecycle cost, evidence: claimed, marketing figures with no study named, source: s-05}

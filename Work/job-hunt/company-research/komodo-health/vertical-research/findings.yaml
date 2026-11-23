@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+findings:
+- {id: kh-f01, finding: 'Identity and vertical confirmed on the company site: healthcare AI and real world data analytics for life sciences.', evidence: observed, claims: kh-c05}
+- {id: kh-f02, finding: 'The role is open, remote tagged for the United States, pays 145,000 to 180,000 US dollars outside two hub cities, and is a marketing role about half WordPress.', evidence: observed, claims: 'kh-c01 kh-c02 kh-c03 kh-c11'}
+- {id: kh-f03, finding: 'The posting names an exact working system for what the company wants: website content agents (messaging alignment, search opportunity) already exist and must move to production with human approval.', evidence: observed, claims: 'kh-c12'}
+- {id: kh-f04, finding: 'The posting title differs from our records: Senior is not on the company board.', evidence: observed, claims: kh-c04}
+- {id: kh-f05, finding: 'Funding is old: Series E in 2021. No new round found. Employee excerpts report layoffs, so stability is a question.', evidence: 'claimed', claims: 'kh-c08 kh-c10'}
+- {id: kh-f06, finding: 'The company sells to a technical, evidence driven buyer (pharma analytics leaders). The marketing site must carry proof, auditability and compliance language, which shapes what a web engineer builds.', evidence: inferred, claims: 'kh-c05 kh-c06'}
+- {id: kh-f07, finding: 'Hiring board shows platform, product, sales engineering and sales roles, so the company is investing in AI products and enterprise sales together, with a SVP of verticals role posted 2026-11-12.', evidence: inferred, claims: kh-c14}

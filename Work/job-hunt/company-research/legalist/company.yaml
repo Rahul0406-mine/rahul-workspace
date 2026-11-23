@@ -1,0 +1,26 @@
+company: Legalist
+company_key: legalist
+checked: "2026-11-19"
+status: "first pass, no independent review"
+identity:
+  what: "Alternative asset manager and investment firm investing in legal assets: litigation finance, government receivables, special situations (debtor-in-possession financing)"
+  vertical: "Legal finance, alternative credit (not software, not a legal-tech vendor)"
+  site: "https://www.legalist.com"
+  careers: "https://www.legalist.com/careers/"
+  founded: "2016 (own site: since 2016; posting: founded out of Y Combinator in 2016)"
+  evidence: observed
+  same_name_check: "Other things named Legalist exist (the ancient Chinese school of thought, other small firms not examined). This company is confirmed by its own site, which matches the posting intro text. Wordsmith AI and GC AI results in search are different companies."
+size:
+  assets_under_management: "2.0 billion dollars (observed on site, 2026); 1.7 billion in 2025; 10 million in 2017"
+  fund_four: "415 million dollars closed April 2026 (observed on site news list; Bloomberg Law headline)"
+  employees: "about 40 full-time (claimed, search summary of ABA Journal, article not opened); site gives no headcount"
+  investments: "more than 650 since 2016, more than 300 realized (claimed on own site)"
+leadership:
+  - "Eva Shang, co-founder, General Partner (observed site)"
+  - "Christian Haigh, co-founder, General Partner (observed site)"
+funding_model: "Raises closed-end funds from endowments, foundations and family offices; not venture backed in the usual sense. Y Combinator and a Thiel Foundation grant of 100,000 dollars appear in search excerpts (claimed)."
+headquarters: "unknown from own site; role location is New York"
+unknowns:
+  - "Whether a GTM team exists today or this is the first hire"
+  - "Who the role reports to"
+  - "Whether the role is remote"

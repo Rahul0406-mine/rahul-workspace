@@ -22,7 +22,7 @@ info_map:
   writes:           # - {path, format, what}. Format follows DEC-001 (md only for Rahul).
     - {path: , format: , what: }
   trackers: []      # jsonl or yaml files this section appends to or updates
-  never_reads: []   # paths blocked for this section (archive/, repos/ content, E:\Obsidian)
+  never_reads: []   # paths blocked for this section (.machine/archive/, repos/ content, E:\Obsidian)
 
 # 2. Agent: who does the work.
 agent:

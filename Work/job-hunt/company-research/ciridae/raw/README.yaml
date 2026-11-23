@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+files:
+  - file: ashby-board.json
+    what: Full public job board feed for Ciridae from the Ashby posting interface, fetched 2026-11-14. Seven listed roles, all OnSite, none remote.
+not_saved:
+  - Company home page, funding articles and the Accel essay were read through the fetch tool as summaries; no raw copy was kept.

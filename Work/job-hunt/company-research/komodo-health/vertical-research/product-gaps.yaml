@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+status: 'Hypotheses about the website and marketing motion, not proven. Source is the posting and the public site only.'
+gaps:
+- {id: kh-g01, gap: 'Marketers cannot build standard campaign and landing pages without a developer', basis: 'posting first year goal 2 says so', label: claimed}
+- {id: kh-g02, gap: 'Core Web Vitals do not pass on the highest traffic templates and there is no shared staging and rollback process', basis: 'posting goal 1', label: claimed}
+- {id: kh-g03, gap: 'Website content agents exist as prototypes, not production', basis: 'posting goal 3', label: claimed}
+- {id: kh-g04, gap: 'No engineering standards for code based marketing work (version control, secrets, testing, documentation)', basis: 'posting goal 5', label: claimed}
+- {id: kh-g05, gap: 'Web activity may not reach HubSpot and Salesforce accurately', basis: 'posting asks to implement and quality check tracking so it does', label: inferred}
+- {id: kh-g06, gap: 'Product pages with 1 trillion records, 330 million patient claims are not independently sourced on the page', basis: 'site shows counts without dated method note on the page read', label: inferred, weak}

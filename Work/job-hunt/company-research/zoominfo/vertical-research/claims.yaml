@@ -1,0 +1,78 @@
+checked: '2026-11-14'
+claims:
+- id: zi-c01
+  claim: The GTM Engineer (Professional Services) role is listed now
+  evidence: observed, board interface 2026-11-14, updated same day, first published 2026-11-02
+  source: s-01
+- id: zi-c02
+  claim: The role is hybrid with three office days a week at Waltham, Vancouver Washington or Bethesda
+  evidence: observed, form question and the hybrid tag
+  source: s-01
+- id: zi-c03
+  claim: Base pay is 85,750 to 134,750 dollars
+  evidence: observed
+  source: s-01
+- id: zi-c04
+  claim: The role asks 2 to 4 years, a bachelor's degree, CRM implementation, SQL
+  evidence: observed
+  source: s-01
+- id: zi-c05
+  claim: The Senior posting's board title is Senior GTM Engineer but its text is a Senior GTM Consultant role asking 5 to 7+ years
+  evidence: observed
+  source: s-01
+- id: zi-c06
+  claim: The form asks about lawful United States work authorization, sponsorship and commutable distance
+  evidence: observed
+  source: s-01
+- id: zi-c07
+  claim: Third quarter 2026 revenue 308.8 million dollars, down 3 percent; net revenue retention 88 percent
+  evidence: observed, company filing
+  source: s-04
+- id: zi-c08
+  claim: 3,180 employees on 2025-12-31
+  evidence: observed, company filing
+  source: s-05
+- id: zi-c09
+  claim: A reduction of about 600 roles (20 percent) was approved 2026-05-05, net about 450 after reallocation, Israel site closing
+  evidence: claimed, press article and search excerpt of the filing
+  source: s-10, s-12
+- id: zi-c10
+  claim: The chief executive says large customers ask for a forward-deployed engineering motion
+  evidence: claimed, one article quoting an internal email; not seen in a primary source
+  source: s-10
+- id: zi-c11
+  claim: Pricing is moving from seats to a platform fee plus prepaid credits from the third quarter of 2026
+  evidence: claimed, search excerpts; the third party article calls it hybrid pricing
+  source: s-11, s-12
+- id: zi-c12
+  claim: ZI Labs has named customers Meta, Stripe, Assembled, Boomi, Mural, First Round (as quote givers)
+  evidence: claimed by the company; no results quantified
+  source: s-06
+- id: zi-c13
+  claim: Clay has a native ZoomInfo integration, so ZoomInfo is both a Clay data source and a Clay rival
+  evidence: claimed, Clay documentation excerpt and vendor comparisons
+  source: s-14, s-13
+- id: zi-c14
+  claim: Renewal friction (auto-renewal notice windows of 60 to 90 days, increases of 10 to 25 percent) is a common complaint
+  evidence: claimed by rival vendors, interested sources, excerpts only; the 231 complaint figure is attributed to the Better Business Bureau by one vendor and is unverified
+  source: s-13
+- id: zi-c15
+  claim: The annual report names seat compression from AI agents as a risk
+  evidence: observed, risk factor text in the annual report read
+  source: s-05
+- id: zi-c16
+  claim: Market value fell from about 25 billion to under 2 billion dollars
+  evidence: claimed, press article
+  source: s-10
+- id: zi-c17-conflict
+  claim: Headcount conflict joining zi-c08 and zi-c09. The record says 3000 or more; the filing says 3,180 at year end; the cut implies fewer now.
+  evidence: different dates explain the difference; the current number is unknown
+  source: s-05, s-10
+- id: zi-c18-conflict
+  claim: Pricing conflict. First quarter excerpts say platform fee plus prepaid credits; the third party article says hybrid; GTM Studio page text says one credit per record and "not publicly tiered".
+  evidence: different descriptions of one transition; exact terms unknown
+  source: s-09, s-11, s-12
+- id: zi-c19-conflict
+  claim: 'Ticker conflict. Some postings and search snippets show NASDAQ, ZI; the current posting and release show NASDAQ, GTM. A rename is the likely explanation; the date was not found.'
+  evidence: observed current ticker, rename date unknown
+  source: s-01, s-04

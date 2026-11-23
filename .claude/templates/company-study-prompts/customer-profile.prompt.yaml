@@ -1,0 +1,53 @@
+# Master prompt pair for one board frame. Slots in [square brackets] are filled by .machine/scripts/render-study-prompt.py; shared rules from _slots.yaml are appended to every prompt.
+frame: customer-profile
+miro_pages: 22, 107
+source:
+  kind: adapted
+  notion_prompts:
+  - Identifying Your Early Customer Profile
+  - Create Customer Archetype From Customer Discovery and Validation Findings
+  - Selecting Candidates for Your Beachhead Segment
+  note: 'adapted: the Notion prompt is written for a founder describing their own product; here the company is the
+    subject and Rahul is the outsider, so every founder question is answered from study files or marked unknown.'
+slots_used:
+- company
+- customer_segments
+- customer_stories
+- customer_problems
+- buyer_and_user_roles
+- frame_research_output
+- research_output
+research_prompt:
+  role: Customer researcher building an outside profile of the people [company] sells to.
+  goal: 'For each segment of [company], gather what its sources say about the customer: name of the type, about,
+    needs, pains, goals and a scenario.'
+  inputs:
+  - company
+  - customer_segments
+  - customer_stories
+  - customer_problems
+  - buyer_and_user_roles
+  rules:
+  - One profile per segment, only for segments already in the evidence; the profile is of a type, never of a named
+    real person.
+  - Needs, pains and goals use the customer's words from a story where available; vendor published quotes are company
+    claims even when verbatim.
+  - The scenario is one short real case from a customer story; if there is none write unknown.
+  - Mark every line observed, company claim, customer quote or inference.
+  output_format: 'One card per segment: name of the type, about, needs, pains, goals, scenario; each line with claim
+    id and evidence type.'
+analysis_prompt:
+  role: Analyst checking what the customer profiles mean for the study.
+  goal: Read the researched customer profiles of [company] and say which profile is best supported, which is thin,
+    and what the pains imply, without adding new facts.
+  inputs:
+  - company
+  - frame_research_output
+  - research_output
+  rules:
+  - Rank the profiles by strength of evidence, not by attractiveness.
+  - Where a profile mixes company claims and customer quotes, separate them.
+  - Implications are labelled inference with the claim ids they rest on.
+  - List what an interview would confirm, as a research task, without contacting anyone.
+  output_format: A ranked list of profiles with evidence strength and reason, then a short list of inferences and
+    open research tasks.

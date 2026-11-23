@@ -1,0 +1,51 @@
+checked: '2026-11-19'
+sources:
+- id: bs-01
+  what: Belle.ai home page source and structured data
+  url: https://belle.ai
+  read: page source read in full; visible text is built by script from the content interface
+  date: '2026-11-19'
+  type: company
+- id: bs-02
+  what: Belle content interface (homepage, products, offices, activities, publications, site)
+  url: https://content.belle.ai/api/homepage
+  read: JSON read in full, saved in raw/
+  date: updated 2026-10-22
+  type: company
+- id: bs-03
+  what: LinkedIn job page, GTM Engineer at Belle.ai
+  url: https://fr.linkedin.com/jobs/view/gtm-engineer-at-belle-ai-4490673945
+  read: full description saved in raw/linkedin-description.txt
+  date: '2026-11-19'
+  type: employer posting
+- id: bs-04
+  what: Press release, CMS selected Belle.ai for first AI Demo Day
+  url: https://prnewswire.com/news-releases/cms-selected-belleai-to-present-its-ai-for-dermatology-in-the-first-artificial-intelligence-demo-day-302302108.html
+  read: read
+  date: '2024-11-12'
+  type: company issued
+- id: bs-05
+  what: 'Search summary: PitchBook, yespress, VCBacked, MTEC, ARPA-H and VentureWell listings'
+  url: https://yespress.io/belle-ai
+  read: excerpts only, pages not read
+  date: '2026-11-19'
+  type: third party directory
+- id: bs-06
+  what: Search summary of dermatology AI competitor listings (CB Insights, Medical Futurist, newmarketpitch)
+  url: https://medicalfuturist.com/the-2023-skin-checking-apps-landscape-infographic
+  read: excerpts only
+  date: '2026-11-19'
+  type: aggregator, some vendor
+- id: bs-07
+  what: Calcalist article, Belle AI retail personalization (different company)
+  url: https://www.calcalistech.com/articles/0,7340,L-3929079,00.html
+  read: title only, used for name collision
+  date: '2026-11-19'
+  type: news
+not_reachable:
+- LinkedIn company page and posts (not fetched; login wall likely)
+- Careers page (none exists on belle.ai)
+- belleone.ai product site (not fetched)
+- Pricing (none published)
+- Full text of funding profiles
+- Glassdoor and employee reviews (not searched)

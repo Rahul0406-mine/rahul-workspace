@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is a three month internship, not a permanent GTM Engineer job
+  attack: The title and success metrics read like a full role; maybe the internship wording is a template for a different post
+  result: The qualifications (final year student, convenio de practicas) and "What we offer" (three month paid internship, possibility of joining afterwards) agree in the same posting. Other Mormedi internships use the same page. Holds.
+  status: holds
+- conclusion: The role is open now
+  attack: Aggregators repost old jobs; the page could be stale
+  result: Page showed an apply button on 2026-11-19 and returned HTTP 200 on 2026-11-15. No posted or closing date exists. A hidden closure cannot be excluded; the apply form was not opened.
+  status: holds, caveat
+- conclusion: The company is one Madrid design consultancy
+  attack: Several companies could share the name
+  result: Own site, posting wording, Wikipedia and press results match. No other company found, but search was not exhaustive.
+  status: holds
+- conclusion: Rahul probably cannot apply as written
+  attack: Rules say location never rejects; the posting could accept non students
+  result: The posting asks for a convenio de practicas and a Spain or Europe work permit. Whether a non student can use that route is not answered by the page. India eligibility stays unknown. This is a blocker that needs clarification, not a rejection.
+  status: holds, needs clarification
+- conclusion: Mormedi is investing in AI credibility
+  attack: Two articles and one adviser may be marketing only
+  result: "Evidence is thin: two adviser mentions, AI articles, and the job itself. Conclusion is a reading, not a fact."
+  status: weak, kept as inferred
+- conclusion: Pay is under 60k
+  attack: Maybe pay is competitive
+  result: Pay is not stated. A paid three month internship in Spain is very likely below 60k a year, but the amount is unknown.
+  status: holds as a tag only (under 60k tagged, not rejected)
+- conclusion: The firm is small
+  attack: Wikipedia headcount is old
+  result: 25 employees is from an undated Wikipedia article. Five or more offices and 200 projects suggest more people plus partners. Size unknown.
+  status: unresolved

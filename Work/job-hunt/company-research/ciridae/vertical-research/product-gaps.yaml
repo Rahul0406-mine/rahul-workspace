@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+note: Hypotheses from public material only. No customer was interviewed and the product was not seen.
+gaps:
+- {id: ci-g01, gap: 'Sales to executives and private equity rests on founder network; no repeatable outbound system yet', evidence: 'observed: posting says outbound starts this quarter', label: observed}
+- {id: ci-g02, gap: 'Proof is logos and two quotes; no published case study with numbers beyond one Dallas story in press', evidence: 'site and Fortune', label: inferred}
+- {id: ci-g03, gap: 'Engagement model implies delivery capacity limits growth: each customer needs embedded engineers', evidence: 'six engineering roles open', label: inferred}
+- {id: ci-g04, gap: 'No pricing shown, so mid-market buyers cannot self-qualify', evidence: 'site', label: observed}
+- {id: ci-g05, gap: 'No public content or blog posts; no search presence for services owners', evidence: 'site blog link empty', label: observed}
+- {id: ci-g06, gap: 'Two audiences with different language: private equity firms and operating company owners; one message may not fit both', evidence: 'posting names chief executives, chief financial officers and operating partners', label: inferred}

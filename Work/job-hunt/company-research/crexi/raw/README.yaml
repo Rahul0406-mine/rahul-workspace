@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+files:
+- file: greenhouse-job.json
+  what: Full job record from the Greenhouse board application programming interface for posting 4751623005 (content field holds the posting text as HTML)
+  fetched: '2026-11-14'
+- file: greenhouse-board.json
+  what: List of all 17 jobs on the Crexi Greenhouse board
+  fetched: '2026-11-14'
+not_saved: Pages read through search and fetch tools (about, leadership, press release, litigation, reviews) are cited by link in sources.yaml; their text was not saved as files.

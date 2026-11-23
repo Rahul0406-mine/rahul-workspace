@@ -1,0 +1,16 @@
+checked: '2026-11-19'
+limit: The fonio blog index returned 404; the company LinkedIn, X and YouTube were not opened. Everything below comes from the home page navigation, the posting, press pages and search excerpts. Content volume and engagement were not measured.
+observed_channels:
+- {channel: Company site sections, detail: 'Blog, Webinars, Integrations, Help Center, Changelog, Customer Stories, Press, partner program ("Become a partner"), Setups', label: observed home page}
+- {channel: Press releases in several languages, detail: 'German, English, Italian copies of the seed and ARR releases on fonio.ai', label: observed}
+- {channel: Founder media, detail: 'Chief executive on OMR Tech Check, Startbase Jungunternehmer and Future Weekly #522 (2026-06-07), TEDAI, Deutsche Startups (2026-07-13); heavy earned media in Austria and Germany', label: claimed from search excerpts}
+- {channel: Founder LinkedIn, detail: 'Milestone posts (10 million dollar ARR; 22 new paying customers in one day, one every 8 minutes; hiring 20 account executives and 20 sales development representatives in 8 countries)', label: claimed from excerpts, not opened}
+- {channel: Paid social, detail: Meta ads since 2024 (1,000 euro test; Brazil campaign), label: claimed interview}
+- {channel: Content hiring, detail: 'Board lists content creators for German, French, Italian, Dutch, UK and US markets, content marketing managers (DACH, Dutch, Polish, US), influencer manager, growth influencer marketing, video producer, motion designer, lead creative strategist, SEO manager', label: observed board 2026-11-19}
+- {channel: Review platforms, detail: 'Capterra 4.9 from 102 reviews; OMR about 300 reviews', label: claimed excerpts}
+read:
+- The company runs a creator and influencer led, localised content machine and a heavy earned media founder story; outbound email is being built alongside it, so cold email copy must match a brand that already has human faces and short videos.
+- A GTM Engineer here would plug into a team of localised content creators; landing pages for A/B tests are named in the posting, so conversion pages per market are in scope.
+angles_for_rahul:
+- Proof of work idea (hypothetical, public data only): a deliverability setup checklist and monitoring design for a multi-domain cold email programme, with a 20 domain sample using only free documentation; labelled hypothetical, no fonio data.
+- A teardown of public pricing and onboarding in this market (Solo, Team, Scale versus rival per-minute models), no claim of fonio internal data.

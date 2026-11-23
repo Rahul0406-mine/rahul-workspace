@@ -1,2 +1,0 @@
-[console_scripts]
-foreman = foreman.cli:app

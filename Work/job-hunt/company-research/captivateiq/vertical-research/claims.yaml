@@ -1,0 +1,401 @@
+checked: 2026-11-13
+claims:
+- id: cv-01
+  statement: 'Homepage headline ''Your logic. Your rules. Your agents.'' and ''Planning
+    and incentives agents that simply work''; products: SmartGrid data engine, incentive
+    compensation management, sales capacity and quota planning, territory management,
+    reporting, predictive modeling, Assist AI'
+  source: cs-02
+  type: company claim
+  state: read
+- id: cv-02
+  statement: Company says 94 percent satisfaction from over 2,500 G2 reviews, 'Trusted
+    by 1000+ teams', a third of the Cloud 100, Gartner Magic Quadrant Leader 2026,
+    Forrester Wave Leader Q1 2025
+  source: cs-02 cs-03
+  type: company claim
+  state: read
+- id: cv-03
+  statement: 'Count conflicts: 1000+ teams (homepage) against 800+ companies (events
+    page); 2,500 reviews (company) against 3,487 (rival page) and 3,300 (company blog,
+    December 2025); G2 rating 4.7 in several sources'
+  source: cs-02 cs-09 cs-17
+  type: conflict
+  state: mixed
+- id: cv-04
+  statement: 'Pricing: seat model of admin users plus payees; custom quote; one-time
+    setup fee; ASC 606 reporting add-on; managed services in three support tiers'
+  source: cs-03
+  type: observed
+  state: read
+- id: cv-05
+  statement: 'Rival price data: median contract about 35K dollars (Centify); setup
+    fee unpublished, mid-market implementation 10K to 30K dollars (Visdum citing Vendr);
+    average negotiated discount 18 to 22 percent'
+  source: cs-09 cs-10
+  type: third party and rival
+  state: excerpt
+- id: cv-06
+  statement: 'Implementation: pricing page says ''weeks instead of months''; G2 reviewers
+    average about 3 months from 18 responses and 11 months to return from 13 (Visdum
+    citing G2); Centify says 8 to 12 weeks; Remuner says 2 to 4 months'
+  source: cs-03 cs-09 cs-10 cs-13
+  type: conflict
+  state: excerpt
+- id: cv-07
+  statement: Series C 100 million dollars 2022-01-26 at 1.25 billion; total about
+    164.6 million; no later round found in sources read
+  source: cs-04 cs-05
+  type: third party and press
+  state: excerpt
+- id: cv-08
+  statement: Estimated 60 million dollars annual revenue and 209 employees by late
+    2023 (aggregator); 263 employees (PitchBook), about 257 (6figr, plus 4.9 percent
+    in three months)
+  source: cs-06 cs-19
+  type: third party
+  state: excerpt
+- id: cv-09
+  statement: CaptivateIQ Agents launched 2026-05-14 in limited beta for select customers;
+    general availability and a Model Context Protocol server planned for later 2026;
+    a partner says agents should turn weeks of manual configuration into days in simpler
+    cases
+  superseded_note: Historical May launch and partner quote retained. Current builder
+    and planning availability superseded by cv-36 and cv-44; no inference about the
+    protocol server or Comp Ops status.
+  source: cs-07
+  type: company claim and partner quote
+  state: excerpt
+- id: cv-10
+  statement: 'Company survey of 200 incentive compensation leaders: 82 percent use
+    formal software; only 33 percent automated commissions end to end; 39 percent
+    take one to two months to implement a plan change, 12 percent under two weeks;
+    64 percent had payout errors in the past year; 93 percent get rep inquiries every
+    pay period; 91 percent report high payee trust'
+  source: cs-08
+  type: company survey (interested)
+  state: excerpt
+- id: cv-11
+  statement: 'Rival-side friction themes: steep initial setup, slow dashboards during
+    peak calculation, heavy services reliance, long onboarding, formula dependency
+    at scale (Qobra, Visdum, Remuner, Everstage); Performio ranks itself first among
+    alternatives'
+  source: cs-09 cs-12 cs-13 cs-15
+  type: rival claim
+  state: excerpt
+- id: cv-12
+  statement: 'Independent users (Software Advice, November 2026): one says tool is
+    powerful and easy but support was outsourced with sub-par results and they might
+    go back after trying Spiff; another praises transparency, reporting and responsive
+    support; some reviews were invited with a small incentive'
+  source: cs-14
+  type: independent customer statements
+  state: excerpt
+- id: cv-13
+  statement: Company comparison page quotes unnamed customers (director of finance,
+    vice president of revenue operations) who moved from Performio; same page lists
+    7,000+ plan configurations and 80+ features shipped last year
+  source: cs-18
+  type: customer quote published by company
+  state: excerpt
+- id: cv-14
+  statement: 'Open roles seen: Enterprise BDR and BDR (Austin, hybrid, 90K), Account
+    Executive Enterprise (remote US), Solutions Architect (150K to 190K), Senior Product
+    Marketing Manager (Toronto), engineering including Staff Engineer AI Platform
+    (Poland); GTM Engineer remote US or Poland 140K to 200K'
+  source: cs-16
+  type: observed (aggregator)
+  state: excerpt
+- id: cv-15
+  statement: Company webinar titled 'Can't We Just Vibe Code It? A Straight Conversation
+    on Build vs. Buy'; co-founder quote 'There are no more moats. There are only head
+    starts.'
+  source: cs-17
+  type: company
+  state: excerpt
+- id: cv-16
+  statement: 'Competing vendors named across sources: Xactly, Salesforce Spiff (75
+    dollars per user per month), Varicent, Performio, Everstage, QuotaPath, Visdum,
+    Qobra, Centify, Forma.ai, Remuner'
+  source: cs-10 cs-11 cs-12 cs-13
+  type: third party
+  state: excerpt
+- id: cv-17
+  statement: 'Leadership titles conflict: Mark Schopmeyer and Conway Teng are ''Co-CEOs''
+    in the 2026 press release and blog, while the events page lists Schopmeyer as
+    President and Teng as CEO; Hubert Wong chief technology officer'
+  source: cs-08 cs-17
+  type: conflict
+  state: excerpt
+- id: cv-18
+  statement: 'G2 aggregated: learning curve 80 mentions, missing features (mobile
+    app, tax estimate) 52, reporting and dashboards 43 (users fall back to Excel),
+    slow loading 43, hard dashboard setup 42; ease of use praised 230'
+  source: cs-31
+  speaker: G2 aggregate of customers
+  interest: review platform, some reviews incentivised
+  type: independent customer statements
+  state: partial excerpt
+- id: cv-19
+  statement: 'Reviewer: reporting is challenging; a full year of payouts needs twelve
+    monthly exports; tracing period changes is hard and usually traces to admin setup
+    error'
+  source: cs-33
+  speaker: revenue operations reviewer
+  interest: invited with small incentive
+  type: independent customer statement
+  state: partial excerpt
+- id: cv-20
+  statement: 'Reviewers: about 90 percent fewer errors than spreadsheets but implementation
+    took a few months; steep learning curve; implementation quality varies by person;
+    white glove worth it unless plans are simple'
+  source: cs-34
+  speaker: two customers
+  interest: some incentivised
+  type: independent customer statement
+  state: partial excerpt
+- id: cv-21
+  statement: 'Capterra reviewer: slow at month end and quarter end; extra clicks from
+    payout total to one deal; early ramp slower than expected'
+  source: cs-32
+  speaker: customer
+  interest: unknown
+  type: independent customer statement
+  state: partial excerpt
+- id: cv-22
+  statement: 'G2 reviews quoted by Visdum: requires consultancy to get a lot working
+    (1.5 of 5, enterprise, April 2026); every formula has to be 100 percent precise
+    (2.5 of 5); reporting impossible to set up (3 of 5, July 2025)'
+  source: cs-35
+  speaker: G2 reviewers picked by a rival
+  interest: harshest quotes chosen
+  type: independent statement selected by rival
+  state: partial excerpt
+- id: cv-23
+  statement: 'IncentiveOps: complex configurations commonly take four to six months;
+    dependence on a skilled admin, plan changes slow when the builder leaves; frustration
+    often from an untidy model fixable without switching; price 25 to 60 dollars per
+    payee per month'
+  source: cs-36
+  speaker: compensation consultancy
+  interest: sells cleanup and migration
+  type: third party claim
+  state: partial excerpt
+- id: cv-24
+  statement: 'IncentiveOps post: CaptivateIQ sells the move from Excel with a clean
+    interface, but those who wanted to leave spreadsheets can be disappointed; Excel-like
+    syntax eases building; QuotaPath quickest for small start-ups; Everstage first
+    with an AI rep assistant'
+  source: cs-37
+  speaker: practitioner consultancy
+  interest: seeks clients
+  type: third party claim
+  state: partial excerpt
+- id: cv-25
+  statement: 'Reddit excerpts, pages unopened: Excel in a browser with much downloading;
+    one ran it at three companies, flexible and powerful but needs brainpower; one
+    chose Visdum in 2024 after CaptivateIQ and Spiff; one tells a builder to just
+    buy it; one tried to implement it then built their own'
+  source: cs-23 cs-26 cs-27 cs-28 cs-29 cs-30
+  speaker: anonymous Reddit users
+  interest: unknown
+  type: weak anonymous
+  state: snippet only
+- id: cv-26
+  statement: 'Vendr median buyer price 37,044 a year for CaptivateIQ and 79,991 for
+    Xactly; G2 October 2026: CaptivateIQ 4.7 from 3,489, Spiff 4.6 from 3,136, Xactly
+    4.2 from 1,096, Everstage 4.8 from 2,192; QuotaPath says its implementation averages
+    30 to 60 days'
+  source: cs-38
+  speaker: QuotaPath
+  interest: rival
+  type: rival citing third party
+  state: partial excerpt
+- id: cv-27-conflict
+  statement: 'Price conflict joining cv-04 and cv-05: about 55 per user per month
+    (QuotaPath), 30 to 60 per payee (CRO Report), 25 to 60 (IncentiveOps), 7,200 per
+    user per year with 10,000 minimum (Sacra); implementation fee 5,000 to 100,000
+    plus; none from the company'
+  source: cs-39 cs-36 cs-44
+  speaker: mixed
+  interest: several rivals
+  type: conflict
+  state: partial excerpt
+- id: cv-28
+  statement: 'Rivals: Xactly says no native revenue forecasting and ASC 606 only as
+    reporting; Everstage says CaptivateIQ agents interpret while its own run the work
+    and data prep stays manual; Visdum says about 0.65 months against 8 to 12 weeks'
+  source: cs-40 cs-41 cs-35
+  speaker: Xactly
+  Everstage: null
+  Visdum: null
+  interest: rivals
+  type: rival claim
+  state: partial excerpt
+- id: cv-29
+  statement: Two Hacker News searches found only company hiring posts from 2018 to
+    2022; zero discussion threads
+  source: cs-22
+  speaker: our search
+  interest: none
+  type: observed absence
+  state: read
+- id: cv-30
+  statement: 'Company: number one on G2 (2025-12-07, over 3,300 reviews); stories
+    claim one month (Harness, Tecan), four months self-serve (Planview), five minutes
+    against five hours (Gong)'
+  source: cs-42 cs-43
+  speaker: CaptivateIQ
+  interest: vendor
+  type: company claim
+  state: partial excerpt
+- id: cv-31
+  statement: Gartner Peer Insights 4.6 from 249 ratings; a Deel posting hires a named
+    CaptivateIQ administrator; aggregator lists 42 open roles
+  source: cs-45 cs-21 cs-25
+  speaker: third party
+  interest: aggregator
+  type: third party
+  state: snippet only
+- id: cv-32-conflict
+  statement: Review counts 3,300 (December 2025), 3,467 (April 2026), 3,489 (October
+    2026) fit growth over time; a date difference, not a contradiction. Joins cv-03
+  source: cs-42 cs-38
+  speaker: mixed
+  interest: mixed
+  type: conflict explained by date
+  state: partial excerpt
+- id: cv-33
+  statement: Payee mobile app is available on Apple App Store and Google Play (announced
+    February 2026). Closes the mobile half of the gap in cv-18; tax estimate not mentioned
+  speaker: CaptivateIQ
+  interest: vendor
+  url: https://www.captivateiq.com/blog/whats-new-at-ciq-february-2026
+  retrieval: full-read
+  label: claimed
+- id: cv-34
+  statement: February 2026 also shipped sub-resource access controls, user visibilities
+    and automated plan assignments (payees mapped by employee attributes, assignment
+    history, out-of-criteria flags)
+  speaker: CaptivateIQ
+  interest: vendor
+  url: https://www.captivateiq.com/blog/whats-new-at-ciq-february-2026
+  retrieval: full-read
+  label: claimed
+- id: cv-35
+  statement: 'June 2026: three agents launched (Comp Builder, Comp Ops, Rev Planning).
+    Rev Planning Agent is read-only, closed beta from June 17 via waitlist through
+    the Customer Success Manager; it explains the model and makes no changes'
+  speaker: CaptivateIQ
+  interest: vendor
+  url: https://www.captivateiq.com/blog/whats-new-at-ciq-june-2026
+  retrieval: full-read
+  label: claimed
+  superseded_note: Historical June read-only closed beta. Rev Planning availability
+    and execution behavior superseded by the October release, cv-44.
+- id: cv-36
+  statement: 'October 2026: Comp Builder Agent generally available. Explains inherited
+    formulas, debugs broken formulas to the upstream source, updates a rate across
+    plans after checking dependencies; shows changes and downstream impact and waits
+    for confirmation; access rolls out to customers in cohorts. Also internal notes
+    on inquiries, multi-hierarchy plan documents, Rev Planning Agent proactive intelligence'
+  speaker: CaptivateIQ
+  interest: vendor
+  url: https://www.captivateiq.com/blog/whats-new-october-2026
+  retrieval: full-read
+  label: claimed
+- id: cv-37
+  statement: The agents target exactly the cost named in cv-23 (builder leaves, nobody
+    can explain inherited logic); the company itself answers key-person risk with
+    explain and debug features. No independent evidence they work
+  speaker: our reading
+  interest: none
+  url: cv-35 and cv-36 pages
+  retrieval: full-read
+  label: inferred
+- id: cv-38
+  statement: 'Reporting is a shipped product, not missing: Quick Reporting (payouts,
+    attainment, cost of commissions), Advanced Reporting, custom and public dashboards,
+    CSV export, templated data exports since 2021. The gap is ease: the company own
+    planning page admits G2 reviewers describe a learning curve with reporting and
+    custom dashboards'
+  speaker: CaptivateIQ
+  interest: vendor
+  url: https://www.captivateiq.com/product/captivate and https://www.captivateiq.com/blog/best-compensation-planning-software
+  retrieval: full-read
+  label: observed
+- id: cv-39
+  statement: 'IncentiveOps full page: learning curve is the most cited G2 drawback;
+    complex builds commonly take four to six months; when the model builder leaves
+    the next change is slow and expensive; price unpublished, estimates 25 to 60 per
+    payee per month; most frustration comes from an untidy model fixable by cleanup
+    before replacement; Everstage reviewers report about two months to implement.
+    Confirms cv-23 in full context'
+  speaker: IncentiveOps
+  interest: sells cleanup and migration
+  url: https://www.incentiveops.com/blog/captivateiq-alternatives
+  retrieval: full-read
+  label: claimed
+- id: cv-40
+  statement: 'Gartner Peer Insights page: 4.6 from 249 ratings (71 percent five star,
+    25 percent four, 2 percent three, 1 percent two, 0 one); profile updated 15 October
+    2026; individual reviews gated behind login; visible reviews are one 5.0 (statement
+    breakdown clear) and one 3.0 (analytics helpful, usability lags); dislike text
+    says interface is behind competitors. Alternatives listed: Xactly Incent 4.3 (277),
+    Salesforce SPM 4.5 (281), Oracle 4.5 (96), Everstage 4.8 (282). Several review
+    texts on the page are placeholders'
+  speaker: Gartner reviewers
+  interest: vendor invites reviews
+  url: https://www.gartner.com/reviews/product/captivateiq
+  retrieval: full-read
+  label: observed
+- id: cv-41
+  statement: 'Everstage comparison page: claims go live in 6 to 8 weeks with a dedicated
+    comp expert; says CaptivateIQ timelines stretch when plans are not templates;
+    says Catalyst and agents help interpret while prepping source data stays manual;
+    its own Crystal forecasts rep earnings from open pipeline'
+  speaker: Everstage
+  interest: direct rival
+  url: https://www.everstage.com/commission-software-comparison/everstage-vs-captivateiq
+  retrieval: full-read
+  label: claimed
+- id: cv-42
+  statement: Visdum page concedes CaptivateIQ is well liked (4.7 G2) and powerful;
+    says the flexible formula model is what takes expertise to maintain; fit test
+    is whether you have someone to own the formulas; quotes are verbatim G2 and Capterra
+    excerpts
+  speaker: Visdum
+  interest: direct rival
+  url: https://www.visdum.com/captivateiq-vs-visdum
+  retrieval: full-read
+  label: claimed
+- id: cv-43
+  statement: Salesforce Spiff publishes 75 dollars per user per month billed annually
+    (checked 21 October 2026 by Revspire and on the Salesforce page); extra connectors
+    about 250 a month each, premium support 30 percent of net price; the page does
+    not define a user; ships Commission Estimator, mobile app, ASC 606 expense report,
+    Spiff Assistant. Transparent price is a contrast with CaptivateIQ unpublished
+    price
+  speaker: Salesforce and third parties
+  interest: vendor and aggregators
+  url: https://www.salesforce.com/sales/incentive-compensation-management/pricing
+  retrieval: full-read
+  label: observed
+- id: cv-44
+  statement: The October 21, 2026 release says Rev Planning Agent proactive intelligence
+    is generally available, building on its September general release. It flags unassigned
+    accounts, quota adjustments and unbalanced territories using plan context; changes
+    require confirmation. Comp Builder is also generally available with cohort rollout
+    and confirmation before changes. This is a company statement, not independent
+    proof of accuracy or commercial benefit.
+  speaker: CaptivateIQ
+  interest: vendor
+  url: https://www.captivateiq.com/blog/whats-new-october-2026
+  source_date: '2026-10-21'
+  checked_at: '2026-11-13T22:59:40'
+  retrieval: full-read
+  label: claimed
+  excerpt_or_locator: 'CaptivateIQ Planning: Rev Planning Agent Proactive Intelligence;
+    CaptivateIQ Incentives: Comp Builder Agent'
+  limitation: Availability and described controls only; actual access, accuracy and
+    benefit were not tested.

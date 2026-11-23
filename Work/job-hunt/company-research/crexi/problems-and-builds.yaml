@@ -1,0 +1,39 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks or opportunities, not proven failures.
+problems:
+- rank: 1
+  problem: A large sales floor (about 45 percent of staff, many account executives and sales development reps across two cities and two products) works leads from marketplace activity, and the posting says that activity still has to be turned into signals reps use. Missed or late signals, and territory overlap, waste a big sales cost base.
+  size: 5
+  impact: 5
+  label: inferred from posting, aggregator headcount split and one review
+  build: Marketplace signal to Slack alert pipeline. Take search, listing view, save and auction events plus customer relationship management history, score by recency and fit, route by territory with deduplication, write safely to Salesforce with rate limits, and report meetings and pipeline created. Design plus a small working version on public or synthetic data.
+- rank: 2
+  problem: Subscription sales run on quote-only annual contracts with renewal and cancellation complaints, and the sales team reportedly recycles churned leads. Retention and brand trust leak revenue.
+  size: 4
+  impact: 5
+  label: claimed, weak sources
+  build: Renewal and churn risk watch. Combine product usage (listing and lead activity), contract dates and support signals into alerts to account managers before a renewal date, with plain-language contract terms in the outreach draft for human review. Design only; needs billing data access.
+- rank: 3
+  problem: Bulk prospecting and owner enrichment compete against Reonomy and CoStar, and data accuracy is disputed in reviews. Reps may spend time on bad records.
+  size: 4
+  impact: 4
+  label: claimed, inferred
+  build: Enrichment and match pipeline using Clay and Exa for companies, owners and brokers, deduplicated against Salesforce and HubSpot, with a confidence score and an evaluation set of known-good records.
+- rank: 4
+  problem: New artificial intelligence tools (Vault, Create, Research AI) are sold only on paid tiers, so upgrade targeting from free users who try Build and Edit, or from heavy listing users, is a possible growth lever with no public evidence of use.
+  size: 4
+  impact: 4
+  label: inferred
+  build: Product qualified lead scoring for the free to paid upgrade, routed to the sales development team with the reason for the alert.
+- rank: 5
+  problem: Outreach compliance and customer data handed to artificial intelligence vendors are explicit risks in the posting (CAN-SPAM, TCPA, vendor data handling) at a company in a public litigation fight over content provenance.
+  size: 3
+  impact: 4
+  label: observed in posting, inferred
+  build: Consent and opt-out checks built into every outreach draft step, with an audit log and a vendor data map.
+- rank: 6
+  problem: Inconsistent public company numbers (users, funding, headcount) will leak into templates and messages.
+  size: 2
+  impact: 3
+  label: observed
+  build: One checked fact sheet for outreach and demo content.

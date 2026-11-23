@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+findings:
+- id: ck-f01
+  finding: 'Checkr is a large, mature, reportedly profitable screening company, not a startup. The GTM Engineer is one hire in a Marketing department inside a business of hundreds of millions in claimed revenue, so ownership will be narrower than at a founding role.'
+  label: inferred from claimed figures
+- id: ck-f02
+  finding: 'The role is live and tied to a new line of business: government benefits verification arriving through the Truv acquisition (August 2026). The role description reads as building the marketing and sales plumbing for a market the company has just entered.'
+  label: observed (posting) and inferred
+- id: ck-f03
+  finding: 'The role is half systems (webhooks, attribution, AI workflows with human review, dashboards) and half execution (email, nurture, list health, deliverability, social, paid and search support). A marketing operations hybrid with an engineering flavour.'
+  label: observed
+- id: ck-f04
+  finding: 'The hard blocker is the 3 plus years in a GTM function requirement. The preferred tools (Clay, HubSpot, Salesforce, Metabase, Gong) are learnable and can be shown with a hypothetical build.'
+  label: observed
+- id: ck-f05
+  finding: 'Buying government is slow and rule bound, and Checkr sells to state agencies through a vendor it has just bought, so a lead flow for agency buyers is a different motion from self-serve workforce screening. This is the largest open problem the role could touch.'
+  label: inferred
+- id: ck-f06
+  finding: 'Trust and compliance are the brand: public litigation over report accuracy and the posting emphasis on human in the loop AI suggest compliance review slows marketing claims. Marketing automation here must carry compliance by design.'
+  label: inferred from claimed complaints
+- id: ck-f07
+  finding: 'Funding and headcount figures in the open web conflict and must not be repeated in any application text without a primary source.'
+  label: observed conflict

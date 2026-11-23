@@ -1,0 +1,16 @@
+checked: '2026-11-19'
+note: Competitor names come from one auto-generated alternatives list (weak, titles only), the company's own positioning, and model knowledge of the industry. No rival page was read. Everything below is inferred unless stated. SPREAD itself says it works with existing systems, so several are partners or data sources as well as rivals.
+competitors:
+- {name: Siemens Teamcenter, front: product lifecycle management incumbent, note: "named in a third party alternatives list (weak); SPREAD connects to such systems"}
+- {name: Dassault Systemes 3DEXPERIENCE (ENOVIA), front: product lifecycle management incumbent, note: inferred}
+- {name: PTC Windchill and Codebeamer, front: product lifecycle management and application lifecycle management, note: inferred}
+- {name: Aras Innovator, front: product lifecycle management platform, note: named in a third party alternatives list (weak)}
+- {name: Jama Connect, front: requirements and traceability, note: inferred}
+- {name: IBM Engineering Requirements Management DOORS, front: requirements incumbent, note: inferred}
+- {name: Siemens Polarion, front: application lifecycle and requirements, note: inferred}
+- {name: CoLab Software, front: engineering design review, note: a comparison page with SPREAD exists on CB Insights (title seen in search results only)}
+- {name: Palantir and large data platform vendors (Foundry, Snowflake, Databricks), front: industrial data and AI integration, note: inferred}
+- {name: Salesforce Agentforce and general agent platforms, front: agent layer; Salesforce is also a partner, note: inferred}
+- {name: Custom internal builds by large manufacturers with in-house data teams, front: the real alternative for large buyers, note: inferred}
+- {name: Large language model vendors selling directly to engineering teams (Anthropic, OpenAI), front: generic assistants on engineering documents, note: inferred}
+not_read: pricing, win and loss data, analyst reports, any rival site.

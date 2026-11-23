@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+findings:
+- id: cl-f01
+  finding: "Two different entities share the name. Clera the company (getclera.com) is an AI recruiting marketplace. The role description is written for an anonymous reinforcement learning infrastructure startup. A candidate applying cannot tell from the posting which company would employ them."
+  label: observed text, inferred reading
+- id: cl-f02
+  finding: "The posting is one of 286 on the board. Several GTM Engineer postings (Singapore, San Francisco, Berlin) share the board, which suggests a repeated template or a pipeline of placements for client startups rather than one team hiring one person."
+  label: inferred from board index
+- id: cl-f03
+  finding: "The role is live (published 2026-11-17, two days before checking), on-site in Singapore, pays 100K to 170K US dollars and states visa sponsorship. Location does not reject it; it is a hard cost."
+  label: observed
+- id: cl-f04
+  finding: "The skill bar is higher than a typical first GTM Engineer listing: closed deals track record, developer tools selling experience and reinforcement learning familiarity. It names Clay and Apollo and asks for coding, which matches Rahul's build skills but not a sales record."
+  label: observed
+- id: cl-f05
+  finding: "Clera the company is young (founded 2025), has a small seed stage round (3 million dollars) and its own traction numbers move fast and conflict across pages (600 to 900 startups). Anything quoted about its size needs a date."
+  label: claimed, conflicting
+- id: cl-f06
+  finding: "Clera's marketplace has a two sided cold start: it needs both startups that pay on hire and candidates. Its own GTM problem is startup supply and conversion of placements, which the board postings show it works on across US, Germany and Singapore."
+  label: inferred
+- id: cl-f07
+  finding: "Whether Clera employs the person or places them is unknown. If it is a placement, the first interview is with Clera's matching process, not the client."
+  label: unknown

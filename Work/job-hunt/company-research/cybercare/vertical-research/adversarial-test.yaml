@@ -1,0 +1,31 @@
+checked: '2026-11-19'
+purpose: Try to break each conclusion. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is open
+  attack: The board may be cached, or the role may be closed behind the form
+  result: Board queried live, isListed true, publishedAt 2026-11-13. The apply form was not opened, so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: The hiring company is Tesonet's CyberCare, not another CyberCare
+  attack: cybercare.com is a real company with the same name
+  result: It is a United States staffing firm with no AI agent product and no Lithuanian link. The posting names Tesonet, NordVPN, Surfshark; homepage cybercare.cc names the same clients. Holds.
+  status: holds
+- conclusion: The standalone AI product has no external customers yet
+  attack: Customers may exist but not be public; the success target says first customers, which could mean first paying for the standalone offer only
+  result: The posting wording supports no outside customers; but Oxylabs is claimed as a supported brand, so some non group use may exist. Inferred only.
+  status: holds, inferred
+- conclusion: The company's AI claims are real production results
+  attack: The Nord story shows a working agent at scale
+  result: The nexos.ai page returned 403, so the 75 and 86 percent figures are second hand; homepage figures conflict with other sources. Cannot confirm or refute.
+  status: unresolved
+- conclusion: Pay is below 60k
+  attack: Gross monthly figure might exclude bonus or be paid 13 times
+  result: Text gives gross monthly 2600 to 3400 and no bonus mention. Under 60k even with a thirteenth month. Holds.
+  status: holds
+- conclusion: A first GTM Engineer is a good founding style role
+  attack: Brand Marketing label and on site only suggest a junior outbound job with the title GTM
+  result: The text says ownership of end to end pipeline, tool stack and CRM, but also asks 2+ years in SDR roles and sits under a Head of Go-to-Market. Both readings fit; role is real GTM engineering work but at junior pay.
+  status: unresolved
+- conclusion: The market is crowded
+  attack: Maybe CyberCare targets mid sized companies that big vendors ignore
+  result: No source states a segment size; posting says companies running high volume support. Plausible niche, not evidenced.
+  status: unresolved

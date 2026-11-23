@@ -1,0 +1,82 @@
+checked: '2026-11-19'
+sources:
+- id: v-01
+  url: https://www.vegaclaims.com
+  what: Company own site home page, read in full
+  type: company, primary
+  reached: yes
+- id: v-02
+  url: https://api.ashbyhq.com/posting-api/job-board/vegatech
+  what: Ashby board, 17 listed jobs, fetched 2026-11-19
+  type: primary employer feed
+  reached: yes
+- id: v-03
+  url: https://jobs.ashbyhq.com/vegatech/9cf6e4fd-5063-4744-adac-d7d837c45b45
+  what: Apply page, title only
+  type: primary
+  reached: partly
+- id: v-04
+  url: https://community.clay.com/x/share-jobs/msg_OnM7QX4pLsPN/hiring-a-gtm-engineer-at-vega-claims
+  what: Clay community job share, 2026-10-26, same pay and four days in office
+  type: third party, employer recruiter post
+  reached: yes
+- id: v-05
+  url: https://builtin.com/company/vega-1/faq/stability-growth
+  what: Built In company profile, 65 employees, 17 jobs, founded 2025, Nirvana partnership
+  type: aggregator
+  reached: yes
+- id: v-06
+  url: https://simplify.jobs/c/Vega
+  what: Simplify profile, 185 million funding (suspect), investors
+  type: aggregator
+  reached: search summary only
+- id: v-07
+  url: https://rocketreach.co/vega-claims-profile_b6b7c699c85f6cf7
+  what: CEO, founded 2024, headcount 51 or 27
+  type: aggregator
+  reached: search summary only
+- id: v-08
+  url: https://www.vegatech.ai
+  what: Different company named Vega (Gibraltar risk platform), name collision evidence
+  type: company, primary for the other company
+  reached: yes
+- id: v-09
+  url: https://techcrunch.com/2026/02/10/vega-raises-120m-series-b-to-rethink-how-enterprises-detect-cyber-threats/
+  what: Vega Security 120 million Series B, source of the 185 million total that matches the Simplify figure
+  type: press
+  reached: search summary only
+- id: v-10
+  url: https://www.tamradar.com/funding-rounds/reserv-series-c-125m
+  what: Reserv 125 million Series C led by KKR, May 2026, AI-native TPA, claimed 100 million ARR
+  type: press and aggregator
+  reached: search summary only
+- id: v-11
+  url: https://www.alvarezandmarsal.com/thought-leadership/the-tpa-reckoning-24-months-to-reveal-who-remains-relevant-in-an-ai-native-market
+  what: Alvarez and Marsal TPA Reckoning, 2026
+  type: consultancy analysis
+  reached: search summary only, content not read
+- id: v-12
+  url: https://www.prnewswire.com/news-releases/corgi-insurance-launches-corgi-claims-the-ai-native-tpa-302813039.html
+  what: Corgi Claims launch of AI-native TPA, June 2026
+  type: press release
+  reached: search summary only
+- id: v-13
+  url: https://coverager.com/tag/vega-claims/
+  what: Trade news tag page
+  type: trade press
+  reached: no, 403
+- id: v-14
+  url: https://startup.jobs/claims-manager-vega-8796607
+  what: Job board mirror
+  type: aggregator
+  reached: no, 403 challenge
+- id: v-15
+  url: https://app.dealroom.co/companies/vega_7
+  what: Funding database
+  type: database
+  reached: no, 403
+- id: v-16
+  url: Work/job-hunt/job-postings/current-postings.jsonl
+  what: Saved posting description, fetched 2026-11-19
+  type: workspace record of primary
+  reached: yes

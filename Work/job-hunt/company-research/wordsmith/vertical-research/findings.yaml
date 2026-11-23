@@ -1,0 +1,10 @@
+checked: '2026-11-14'
+findings:
+- {id: ws-f01, finding: 'The role is live and onsite in New York. Location alone does not reject it. Sponsorship and India eligibility are unknown.', label: observed}
+- {id: ws-f02, finding: 'This is a senior, first of its kind GTM engineering hire at a company that raised about 100M or more in five months and plans to go from about 130 to about 300 people. Systems must scale with a hiring surge; the board shows 14 GTM listings and 5 recruiter listings.', label: observed and claimed}
+- {id: ws-f03, finding: 'The company sells to legal teams and the posting says its own data handling must hold up to their scrutiny. Governance, permissions and documentation are first class parts of the job, not extras.', label: observed in posting}
+- {id: ws-f04, finding: 'Wordsmith is a product led legal AI company with a product release cadence (Google Docs, Connectors, ChatGPT listing, Dispute Triage in about two weeks). The GTM engineer must keep marketing and sales systems current with a fast changing product and many integrations.', label: observed}
+- {id: ws-f05, finding: 'The reporting line is the chief marketing officer, and the role also covers sales, partnerships and post sales. Scope is wide: stack audit, data model, website, agents, budget.', label: observed in posting}
+- {id: ws-f06, finding: 'The asked bar is high: 5+ years, production Python or JavaScript, SQL, agents in production, deep CRM data models. This is the largest fit gap seen so far in the ten company set.', label: observed requirement, inferred gap}
+- {id: ws-f07, finding: 'Funding facts agree across outlets for the Series B; the extension and the total (100M versus 114M) rest on secondary sources. Headcount in the workspace record (161) is later than the press figure (about 130), consistent with growth.', label: claimed}
+- {id: ws-f08, finding: 'Rivals in the legal AI category (Harvey, Legora) are far larger and are moving toward in-house work; Legora reportedly rolled out at Barclays in-house legal. Wordsmith bets on the intake layer.', label: claimed, secondary}

@@ -1,0 +1,29 @@
+checked: '2026-11-14'
+gaps:
+- gap: Pricing is hidden, so buyers cannot estimate cost before a sales call
+  actor: buyer comparing vendors
+  step: evaluation
+  claims: gv-06
+  speaker_and_interest: our observation; a third party blog says the same
+  evidence_strength: weak
+  competing_explanation: Custom data projects cannot be priced publicly
+  current_feature_check: pricing page not opened
+  next_test: Open the pricing details page and the pline listing
+- gap: Enterprise proof is logos and unnamed testimonials without numbers
+  actor: enterprise evaluator
+  step: trust
+  claims: gv-05
+  speaker_and_interest: our reading of the homepage
+  evidence_strength: weak
+  competing_explanation: Private references exist
+  current_feature_check: case studies not opened
+  next_test: Read the customer stories pages
+- gap: Self serve interface (pline API) has no visible independent reviews or pricing
+  actor: developer or artificial intelligence team
+  step: trial
+  claims: gv-07
+  speaker_and_interest: absence in our search
+  evidence_strength: weak
+  competing_explanation: Launched recently
+  current_feature_check: not opened
+  next_test: Open the pline page and documentation

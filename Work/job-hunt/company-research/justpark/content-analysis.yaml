@@ -1,0 +1,40 @@
+checked: '2026-11-14'
+sample: 'Business blog index (11 visible post titles and dates, 2026-07-13 to 2026-11-05, read), four press releases (merger, Oobeo, BigParking, ChatGPT search, read in full), consumer homepage and business about page (read). No post body beyond the releases was read; no video, LinkedIn or X feed, webinar or podcast was reached.'
+channels:
+- channel: Company business blog and press releases
+  owner: company
+  grade: moderate for the sample
+  why: 'Two to three posts a month, a mix of press releases (council rollouts, executive hires, awards), case studies (The O2, Cornwall Council, a Coventry football club) and thought pieces (event parking lessons, hotels). Evidence is mostly company news, not tutorial depth. Cadence is an estimate from an incomplete list.'
+  confidence: medium
+- channel: Customer case studies
+  owner: company
+  grade: mixed
+  why: 'Named venues and councils (The O2, Cornwall Council, Birmingham, Watford, Rutland); the case studies were seen as titles only, so whether they carry numbers is unknown.'
+  confidence: low
+- channel: Awards and industry events
+  owner: company
+  grade: moderate
+  why: 'EventPass won a Parking Technology award at IPC 2026; the 2026 World Cup and event venues feature in content. Shows trade presence, no pipeline data.'
+  confidence: low to medium
+- channel: AI search and ChatGPT integration
+  owner: company
+  grade: strong for novelty, unknown for results
+  why: 'First United Kingdom parking app in ChatGPT through the Model Context Protocol; company figures claim AI search up 86 percent and AI referred traffic up 97 percent. No booking or revenue effect given.'
+  confidence: medium
+- channel: Consumer app reviews and Trustpilot
+  owner: customers
+  grade: strong volume, mixed content
+  why: 'About 195,500 Trustpilot reviews at about 4.4 to 4.5; app aggregator 3.57. Large public voice, mostly United Kingdom drivers.'
+  confidence: low (excerpts)
+- channel: LinkedIn, X, YouTube, webinars, podcasts
+  owner: company
+  grade: not assessed
+  why: 'Not reached.'
+  confidence: none
+strengths:
+- 'Releases carry numbers (counts, survey of 3,100 drivers with 84 percent saying parking stress hurt event attendance) that a posting author can quote with date and source'
+- 'Local council rollouts give a steady supply of dated news'
+gaps_for_content_findings:
+- 'Little visible technical or go to market engineering content; the role mentions agents and commercial systems, and nothing public shows how the commercial team works'
+- 'Case studies were not read; outcome numbers unknown'
+- 'Public counts disagree across pages (see claim jv-12)'

@@ -1,0 +1,62 @@
+checked: '2026-11-19'
+claims:
+- id: sc-c01
+  claim: The company is a cybersecurity software vendor in exposure and vulnerability management, headquartered
+    in Albuquerque
+  evidence: observed (homepage, overview)
+  source: s-01, s-02
+- id: sc-c02
+  claim: The Securin Platform became generally available on 2026-09-08
+  evidence: claimed, company launch coverage
+  source: s-05
+- id: sc-c03
+  claim: The Lead GTM Engineer role is hybrid in Chennai, not remote
+  evidence: observed, posting text
+  source: s-03
+- id: sc-c04
+  claim: The role is open now
+  evidence: 'conflict: LinkedIn open per earlier saved check; absent from employer board of seven roles'
+  source: s-03, s-04
+- id: sc-c05
+  claim: Pay is not shown
+  evidence: observed
+  source: s-03
+- id: sc-c06
+  claim: The role asks for 6+ years with 2+ in GTM systems and is an individual contributor despite the
+    Lead title
+  evidence: observed, posting text
+  source: s-03
+- id: sc-c07
+  claim: Much of the GTM setup is still being configured
+  evidence: claimed, posting
+  source: s-03
+- id: sc-c08
+  claim: The chief executive is Srinivas Mukkamala since May 2025; earlier sources list Ram Movva as chief
+    executive
+  evidence: claimed, leadership page vs older profiles; current page governs
+  source: s-02, s-06
+- id: sc-c09
+  claim: About 200 employees
+  evidence: claimed, one press excerpt, other profiles up to 500
+  source: s-06
+- id: sc-c10
+  claim: No outside funding found
+  evidence: unknown, absence of evidence only
+  source: s-07
+- id: sc-c11
+  claim: Company names only two customers publicly, both education sector public institutions
+  evidence: observed on homepage
+  source: s-01
+- id: sc-c12
+  claim: Securin has a partner program aimed at service firms, plus an AWS Marketplace listing
+  evidence: claimed, page and excerpt
+  source: s-08
+- id: sc-c13
+  claim: Tenable, Qualys and Rapid7 sell exposure management at larger scale; Tenable cites 26.6 percent
+    share of 2025 exposure management market by IDC
+  evidence: claimed, Tenable own citation via comparison excerpt
+  source: s-10
+- id: sc-c14
+  claim: Securin is a CVE Numbering Authority
+  evidence: claimed, company, two pages
+  source: s-01, s-02

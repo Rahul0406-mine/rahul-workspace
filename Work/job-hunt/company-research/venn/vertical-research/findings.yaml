@@ -1,0 +1,25 @@
+findings:
+  - id: vn-f01
+    finding: "Identity: venn.city, AI platform for multifamily and commercial real estate. Not venn.com or venn.ca."
+    evidence: observed
+    claims: [vn-01, vn-12]
+  - id: vn-f02
+    finding: "The role is open now and pays above the accepted band; it reports to the SVP of Operations, not marketing, and is a revenue operations and agent build role."
+    evidence: observed
+    claims: [vn-02, vn-03, vn-04]
+  - id: vn-f03
+    finding: "The company is well funded and growing fast but is absorbing an acquisition, which creates a duplicate customer data problem across Venn and Zuma systems."
+    evidence: inferred
+    claims: [vn-05, vn-06, vn-08]
+  - id: vn-f04
+    finding: "Venn sells forward deployed engineering, so its own go to market needs engineers who can scale the same pattern internally."
+    evidence: inferred
+    claims: [vn-11]
+  - id: vn-f05
+    finding: "Content is product and customer story marketing; authors and dates are mostly missing and no social presence beyond LinkedIn is linked."
+    evidence: observed
+    claims: [vn-09]
+  - id: vn-f06
+    finding: "Posting says nothing on years of experience or U.S. work authorization in the summary read; both unknown."
+    evidence: observed
+    claims: []

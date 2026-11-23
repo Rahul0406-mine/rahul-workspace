@@ -1,0 +1,52 @@
+checked: '2026-11-19'
+sources:
+- id: s-01
+  url: https://securin.io
+  read: company homepage, read via fetch summary 2026-11-19
+  type: company
+- id: s-02
+  url: https://securin.io/overview
+  read: leadership, offices, certifications, read via fetch summary 2026-11-19
+  type: company
+- id: s-03
+  url: https://www.linkedin.com/jobs/view/4490005485
+  read: posting; saved description in raw/linkedin-posting-description-saved.txt; live refetch HTTP 429
+  type: primary, posting
+- id: s-04
+  url: https://careers.securin.io/jobs/Careers
+  read: employer Zoho Recruit board, HTTP 200, titles parsed, saved raw/careers-board-zoho-2026-11-19.txt
+  type: primary, company hiring board
+- id: s-05
+  url: https://www.helpnetsecurity.com/2026/09/09/securin-exposure-management-platform/
+  read: platform launch article, read via fetch summary
+  type: trade press
+- id: s-06
+  url: https://www.businesswire.com/news/home/20250520562822/en/
+  read: chief executive appointment May 2025, direct fetch HTTP 403, read only as search excerpts
+  type: press release excerpt
+- id: s-07
+  url: https://pulse2.com/securin-rahul-kannan-profile/
+  read: interview profile, search excerpt only
+  type: third party excerpt
+- id: s-08
+  url: https://securin.io/partner-program
+  read: partner program page, read via fetch summary
+  type: company
+- id: s-09
+  url: https://jobs.weekday.works/lead-gtm-engineer-at-securin-inc-wkdysb8lp0
+  read: aggregator mirror of the role; no open or closed marker
+  type: aggregator
+- id: s-10
+  url: https://www.wiz.io/academy/cloud-security/tenable-competitors
+  read: and tech-insider comparisons, search excerpts about Tenable, Qualys, Rapid7 pricing and share
+  type: interested vendor and comparison blog excerpts
+- id: s-11
+  url: https://securin.io/articles/ and https://securin.io/resources/
+  read: content index pages; fetch returned only the page title, content not readable
+  type: not reached
+not_reached:
+- LinkedIn live page and apply form (HTTP 429)
+- Business Wire release direct (HTTP 403)
+- Securin article and resource index pages (title only)
+- G2, Gartner Peer Insights, Reddit, Glassdoor, X, YouTube
+- Securin careers rss

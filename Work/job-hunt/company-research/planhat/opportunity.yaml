@@ -1,0 +1,29 @@
+company: Planhat
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  team: GTM Operations and Strategy Team (department Ops)
+  location: London, United Kingdom
+  workplace: OnSite (board field), no secondary locations, remote false
+  employment: Full time
+  pay: Not shown (board compensation fields empty)
+  published: '2026-11-11 (board publishedAt)'
+  open_now: 'Yes. Listed on the public board on 2026-11-19 with isListed true (observed).'
+  apply_page: https://jobs.ashbyhq.com/planhat/659d1071-3218-4137-ad1a-fbcd5fe968ce/application (url given by the board; page script rendered, form fields not read)
+  india_eligibility: unknown; no source says. Work authorisation for the United Kingdom not stated.
+  location_rule: Location never rejects the role. On site London is a constraint to clarify, not a rejection.
+requirements_read_from_posting:
+- Shipped AI systems that sales, customer success or marketing use daily, with a measured outcome
+- JavaScript or TypeScript integration services (APIs, webhooks, authentication, rate limits, tests)
+- Hands-on Salesforce or equivalent, declarative and code (Flows, Apex, SOQL, Lightning Web Components, Platform Events, SFDX)
+- Applied AI engineering with LLM APIs
+- RevOps, GTM systems, growth or GTM engineering agency experience in B2B software
+- SQL, CRM data models, deduplication, enrichment waterfalls
+- Clay, n8n, Make, warehouse and reverse extract-transform-load
+- No year count stated (observed: no years figure in the saved description)
+nice_to_have: Planhat, Gainsight or ChurnZero experience; HubSpot; Salesforce certifications; public side projects or GitHub; founder, agency or early-stage experience
+duties: agentic workflows; "Planhat on Planhat" (run own go-to-market on own platform and feed learning to Product); signals and scores; integrations including MCP; build versus buy pilots; enablement
+stated_stance: "We care more about what you have shipped than where you studied."
+fit_reading:
+  evidence: inferred
+  note: Strong stack match on AI workflows, integrations, Clay and n8n. Salesforce depth and shipped daily-use systems are the large gaps to check honestly. Public proof of work is explicitly welcomed. No application drafted; applications are deferred.

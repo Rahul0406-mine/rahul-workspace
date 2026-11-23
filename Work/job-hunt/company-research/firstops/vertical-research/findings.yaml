@@ -1,0 +1,8 @@
+checked: '2026-11-14'
+vertical: US dental revenue cycle automation (payment posting and eligibility checks)
+findings:
+- {id: ff-01, finding: 'Buyers are US dental practice owners and office managers, reachable by cold email at volume; the bottleneck is trust (health data agreements) more than reach.', type: inferred}
+- {id: ff-02, finding: 'Crowded niche: Toothy AI (Y Combinator W25), Zentist, Archy, Onlay AI, Egress Health, plus outsourced billers. A tiny company must win on price and narrow scope.', type: 'observed rivals in search, inferred pressure'}
+- {id: ff-03, finding: 'Flat monthly price against percentage-of-collections rivals is the sharpest differentiator the site uses.', type: observed}
+- {id: ff-04, finding: 'Role is closed and there is no careers page, so any route in is a direct message to the founder, whose name was not found.', type: observed}
+- {id: ff-05, finding: 'Headquarters conflict: record says San Francisco; site shows a New Jersey area code phone and no address. Not resolved.', type: unknown}

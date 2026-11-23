@@ -1,0 +1,29 @@
+checked: '2026-11-14'
+gaps:
+- id: gap-01
+  gap: HR Core fields may not transfer to ELMO Payroll
+  actor: payroll coordinators
+  workflow_step: payroll set up and data handoff
+  claims: el-17
+  speaker: independent customer reviewers on G2 and Capterra
+  interest: none known; one G2 review flagged incentivised, not these
+  strength: weak (two statements, snippet only)
+  competing_explanation: set up error or old version; reviews may predate a fix
+  current_verification: not checked; release notes not found
+  next_test: read the full review pages and the ELMO release notes for payroll integration
+- id: gap-02
+  gap: No mobile app mentioned by a reviewer
+  actor: employees
+  workflow_step: self service
+  claims: el-17
+  speaker: one reviewer
+  strength: very weak
+  current_verification: not checked, ELMO may have released one since
+  next_test: check app stores
+- id: gap-03
+  gap: Recruitment module needs attention
+  actor: HR teams
+  claims: el-17
+  strength: very weak (one statement)
+  next_test: compare with Employment Hero and PageUp feature pages
+note: These are product gaps, not go-to-market problems; they matter to the role only as proof and messaging risk. No gap is verified as current.

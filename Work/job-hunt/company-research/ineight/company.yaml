@@ -1,0 +1,35 @@
+company: InEight
+domain: ineight.com
+checked: '2026-11-19'
+vertical: "Construction project controls and capital project management software (estimating, scheduling, cost control, document control, contracts, field)"
+review_status: "first pass, no independent review"
+identity_check: "Confirmed from ineight.com and the posting: InEight sells software to contractors, engineers and asset owners on large capital projects. It is not a sales tool company. The GTM role sells enterprise project controls software."
+facts:
+  - id: ie-01
+    fact: "Project controls software for capital construction; modular products: Control, Contract, Change, Plan and Progress, Document, Model, Estimate, Schedule, Report and Explore, Billings, Completions, Compliance, Design."
+    label: "observed, ineight.com home page 2026-11-19"
+  - id: ie-02
+    fact: "Wholly owned subsidiary of Kiewit Corporation, set up in 2014; headquarters Scottsdale, Arizona."
+    label: "claimed by posting; third party dossier agrees (bryanboyer.com); 2014 date from Kiewit timeline via search summary"
+  - id: ie-03
+    fact: "Claims over 850 companies and over 1 trillion dollars of projects managed on the platform."
+    label: "claimed, press release 2025-10-13 and posting"
+  - id: ie-04
+    fact: "Remote model with employees in the United States, Canada, Australia, Sri Lanka and Europe. India is not listed."
+    label: "claimed, posting text"
+  - id: ie-05
+    fact: "AI initiative InEight Intelligence announced 2025-10-13: conversational search, agents for RFIs and submittals, issue detection from photos, Advisor. Described as planned features and phases, not shipped results."
+    label: "claimed, press release read 2026-11-19"
+  - id: ie-06
+    fact: "Recent news is customer wins and one award: Nuclearelectrica, PROPAV, REMCAN, Cashman Preload Cryogenics, Mining3, Billings award. No blog on the news page."
+    label: "observed, ineight.com/news 2026-11-19; dates inferred by the fetch tool"
+  - id: ie-07
+    fact: "Pricing is custom enterprise quotes by users, products and contract length; a per-user monthly option called InEight NOW exists. No dollar figures."
+    label: "observed, ineight.com 2026-11-19"
+  - id: ie-08
+    fact: "Review sites: G2 about 4.0 to 4.2 from 16 to 31 reviews; most frequent complaints are complexity and learning curve."
+    label: "observed via search summary, small sample, figures differ by page"
+unknown:
+  - "Revenue, headcount, funding (subsidiary, no outside funding found)"
+  - "Size of the existing sales and marketing team"
+  - "Whether the GTM engineering function is a first hire or a team"

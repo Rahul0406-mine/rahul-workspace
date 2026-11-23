@@ -1,0 +1,16 @@
+checked: '2026-11-19'
+note: Only the company website was read. LinkedIn company page, founder posts and X account (@sainapseai) were not reachable, so social content is unknown.
+channels:
+  blog: {status: empty, evidence: 'blog index says "The first posts are close", planned topics: how resolution gets measured, what the numbers look like at scale, where the work actually goes', label: observed}
+  learning_section: {status: about 11 explainer pages (ai grounding, ai helpdesk, how to evaluate vendors, what is an AI support layer), label: observed in sitemap, not read}
+  comparison_pages: {status: nine pages against Decagon, Fin, Sierra, ServiceNow, Zendesk, label: observed in sitemap, three read; written to capture search queries and to frame the category}
+  customer_stories: {status: eight pages, label: observed in sitemap, three read}
+  solutions_pages: {status: pharma, middle east, SaaS, one ServiceDesk Plus page, label: observed in sitemap}
+  machine_readable: "every page has text and markdown mirrors, sitemap as markdown, label: observed; suggests optimisation for answer engines, inferred"
+  social: unknown
+what_works_for_them: Comparison pages with published prices make Sainapse easy to cite for questions like "Decagon pricing" or "Fin alternatives". The August 2026 refresh was done in one batch.
+gaps_in_content:
+- No customer proof by a named independent voice outside vendor pages
+- No benchmark or measurement post although the company says its edge is measured resolution
+- Rival price figures were retrieved 2026-08-18 and will age; a regular refresh is not visible
+content_angles_for_rahul: 'Hypothetical only, no company data: a public, source-linked teardown of the five price models on the compare pages; how a first GTM engineer would measure a qualified demo; an account research workflow demonstrated on public data. Drafts only, not for publication without Rahul.'

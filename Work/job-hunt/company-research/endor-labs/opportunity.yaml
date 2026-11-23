@@ -1,0 +1,33 @@
+company: Endor Labs
+checked: '2026-11-19'
+role:
+  title: GTM Engineer (the posting body calls it AI GTM Engineer)
+  department: Revenue Operations (Greenhouse board)
+  posting_id: 4749829005
+  apply_url: https://grnh.se/cv5hf4zg5us
+  final_url: https://job-boards.greenhouse.io/endorlabs/jobs/4749829005
+  title_class: core title (GTM Engineer); not founding or intern
+status_now:
+  open: true
+  evidence: The Greenhouse board (42 open jobs, 2026-11-19) lists RevOps, GTM Engineer, Remote US. The job page shows an Apply button and a full form. The page states no posted date and no pay range.
+  label: observed
+  not_checked: the form was not submitted; a hidden closure cannot be excluded
+workplace:
+  location: Remote US (board and page)
+  remote_basis: the label says Remote US; no office days language in the saved description
+  india_eligibility: unknown. The form has a required Country field and the board says Remote US; no source says non-US residents are accepted. Endor Labs has a Bengaluru office and ten Bengaluru roles, but those are separate roles.
+  rule: location never rejects the role (workspace rule); it is a question to ask, not a rejection
+pay:
+  stated: none on the page
+  label: not stated; tag unknown
+what_the_role_is: |
+  Not a product go-to-market role. It is an internal AI transformation role: work with the chief executive and executive staff across Sales, Marketing, Business Development, BizOps and G&A to find use cases, build agent workflows (Claude, Gemini, custom integrations, retrieval, content pipelines, CRM enrichment), connect Salesforce, HubSpot, Slack and Google Workspace, and own change management (training, champions, adoption metrics).
+requirements_read:
+  years: 5 plus years in software engineering, data science, AI or machine learning engineering, or technical operations
+  other: production AI systems used daily by real teams; understanding of enterprise sales cycles and pipeline; change management instincts; builder mindset
+  tools_named: Claude, Gemini, Salesforce, HubSpot, Slack, Google Workspace
+  proof_of_work_asked: none stated; the form asks resume, LinkedIn, website
+fit_notes:
+- The years requirement and enterprise sales cycle knowledge are hard gaps for Rahul. A stated years requirement is employer preference, not a rule; the apply decision is Rahul's.
+- Strength match is agent workflows, Claude, retrieval, automation and CRM and Slack integration, which are the tools named.
+- The build is internal, so proof of work would be a hypothetical demonstration on synthetic data.

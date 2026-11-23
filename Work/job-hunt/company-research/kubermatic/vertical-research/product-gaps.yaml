@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+gaps:
+- {id: pg-01, gap: 'Kubermatic AI page lists no customers, no price and no launch date', evidence: kc-09, type: observed}
+- {id: pg-02, gap: 'Customer proof on the careers page is a list of famous logos without stories; named 2026 references (Swisscom, SNCF, BWI) come from event recaps and press', evidence: 'kc-10 kc-11', type: observed}
+- {id: pg-03, gap: 'Analyst recognition is claimed; the Gartner document was not located in this pass', evidence: kc-12, type: observed}
+- {id: pg-04, gap: 'No visible public pricing for the platform; page offers talk to an expert', evidence: kc-09, type: observed, state: 'one page only; other pages not checked'}

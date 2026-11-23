@@ -1,0 +1,15 @@
+checked: '2026-11-14'
+ranking_rule: 'size plus impact; ties to impact then size; evidence label shown, never changes rank (decision 237). Builds are conditional proposals, not offers, and must be validated before use.'
+problems:
+- {rank: 1, problem: 'Product usage may not reach the CRM as account level pipeline signals', size: 5, impact: 5, label: inferred, claims: 'bc-03 bc-05'}
+- {rank: 2, problem: 'Independent platform against rivals owned by bigger vendors', size: 5, impact: 4, label: inferred, claims: 'bc-06 bc-08'}
+- {rank: 3, problem: 'Sales hire wave needs trusted territory, routing and forecast data', size: 4, impact: 4, label: inferred, claims: 'bc-03 bc-07'}
+- {rank: 4, problem: 'Metered pricing hard to forecast, slowing purchase and expansion', size: 3, impact: 4, label: inferred, claims: bc-05}
+- {rank: 5, problem: 'Thin public customer proof in the blog', size: 3, impact: 3, label: observed absence, claims: bc-09}
+builds:
+- {for_problem: 1, build: 'Usage to account score: a dbt model that joins free and trial workspaces to company accounts and flags usage thresholds as paid conversion signals into the CRM', evidence_needed: 'whether the warehouse already holds usage by workspace and how accounts map', public_demo: 'a mock version on public pricing limits and synthetic data'}
+- {for_problem: 2, build: 'Competitor change tracker: an agent that watches rival pricing, acquisitions and comparison pages and writes a weekly battle card note for sales', evidence_needed: 'what sales uses now'}
+- {for_problem: 3, build: 'Territory and routing check: a pipeline that tests territory rules and lead routing against the account table for gaps and double ownership as the sales team grows', evidence_needed: 'the CRM and territory design'}
+- {for_problem: 4, build: 'Pricing estimator: a tool that turns a prospect trace volume into an estimated monthly bill and an expansion trigger', evidence_needed: 'actual rates beyond the public page'}
+- {for_problem: 5, build: 'Customer proof harvester: an agent that pulls public mentions and customer quotes into a reviewable proof library', evidence_needed: 'permission and current library'}
+decision_stage: 'Rahul decides whether the role is worth continuing (on site San Francisco, 3+ years asked). No build starts before that.'

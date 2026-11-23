@@ -1,0 +1,25 @@
+checked: "2026-11-19"
+note: "Ranked by size and impact only. All are hypotheses from public evidence; no access to Sellent internal data is claimed."
+problems:
+  - rank: 1
+    problem: "Hard to prove results to prospects because there are no public cases or measured outcomes"
+    impact: "Large: trust is the product of a consultancy"
+    evidence: "observed"
+    build: "Hypothetical case study kit: a public data outbound workflow in Clay and n8n with measured reply rates on a small test list, with assumptions stated and what it does not prove"
+    rahul_fit: "Medium; needs Clay and n8n practice"
+    learning_gaps: ["Clay tables", "n8n workflows", "email deliverability basics"]
+  - rank: 2
+    problem: "Project load per engineer: lists, enrichment and campaign setup done by hand across several clients"
+    impact: "Medium to large: limits growth"
+    evidence: "inferred"
+    build: "Reusable campaign template library with a standard intake brief, enrichment waterfall and quality checks"
+    rahul_fit: "Medium"
+    learning_gaps: ["Enrichment provider comparison", "CRM integration"]
+  - rank: 3
+    problem: "Dutch language outbound copy at scale needs quality control"
+    impact: "Medium"
+    evidence: "inferred from Dutch and English requirement"
+    build: "Not buildable by Rahul without Dutch; flag as limit"
+    rahul_fit: "Low"
+    learning_gaps: ["Dutch"]
+no_build_justified_yet: "Internal problems unknown; builds rest on public evidence only."

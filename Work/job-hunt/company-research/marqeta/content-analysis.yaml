@@ -1,0 +1,25 @@
+checked: '2026-11-19'
+limit: "Only the company blog front page was read (13 posts, no dates shown). LinkedIn, X, YouTube, podcasts, webinars and newsletters were not reached."
+blog:
+  source: https://www.marqeta.com/blog
+  window: "unknown, dates not shown"
+  mix:
+    stablecoin: 3
+    credit: 3
+    embedded_finance_for_software_platforms: 2
+    money20_20_event: 2
+    other: "disputes and chargebacks, unified card and non-card platform, analyst leaderboard, foundation announcement"
+  audience: "program owners at fintechs, banks, software platforms and retailers"
+  voice: "corporate and product led; titles with a hook exist (for example one about a revenue leak a platform has not noticed)"
+  marketing_or_sales_topics: none
+channels_not_read:
+  - LinkedIn
+  - X
+  - YouTube
+  - events beyond blog mention
+grade:
+  value_to_buyer: "medium, hypothesis from titles only"
+  fit_with_role: "The role runs signal-based outbound and advertising on LinkedIn, Demandbase Ads and Reddit, so owned content is one input among many. The posting does not ask for content work."
+  reason: "title-level read only, so no score is justified beyond medium"
+opportunities:
+  - "Proof of work that maps the posting's signal list (funding events, hiring changes, tech stack changes) onto payments buyers could be posted without any claim about Marqeta internals, labelled hypothetical."

@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+tests:
+- {finding: 'Role is closed', attack: 'Page might say closed only to unauthenticated or script-less fetch', result: 'Holds. Closed text plus listing page without the role agree; both pages read through one fetch tool, so a script-only render is a small residual risk.'}
+- {finding: 'Vertical is fashion carbon accounting', attack: 'Brief could be wrong or footer entity Kanso, Inc. could mean another business', result: 'Holds. Homepage, customers, blog and funding all say apparel and footwear. Kanso entity unexplained, small unresolved.'}
+- {finding: 'No pay stated', attack: 'Pay may exist in the application form or a hidden field', result: 'Holds for read sources only. Form was not reached.'}
+- {finding: 'Workplace unknown', attack: 'Paris plus async might mean remote', result: 'Stays unknown. Hybrid on Paris employee roles is not proof for freelancers.'}
+- {finding: 'Regulation drives demand', attack: 'Blog is marketing for search traffic, not proof of demand', result: 'Partly holds. Topics are real laws but demand size is not measured.'}
+- {finding: 'Small marketing team', attack: 'Freelance may be a cost choice, not size', result: 'Weak inference, kept labelled inferred.'}
+- {finding: 'Funding 17 million', attack: 'Directory totals differ', result: 'Holds as range 15 to 19 million; Series A exact figure is consistent.'}

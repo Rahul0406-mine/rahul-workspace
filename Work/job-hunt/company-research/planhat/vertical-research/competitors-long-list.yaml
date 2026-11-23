@@ -1,0 +1,13 @@
+checked: '2026-11-19'
+note: Only Gainsight has comparison material read (vendor page and excerpts). Other entries are from search excerpts or general knowledge, labelled inferred; no rival page read in full; pricing not verified.
+competitors:
+- {name: Gainsight, front: customer success platform, label: claimed, position: closest rival; Planhat's own page says it sits alongside the CRM and is post-sales only}
+- {name: Salesforce (Agentforce, Service Cloud, customer success features), front: CRM suite with agents, label: inferred, position: incumbent system of record and also an integration partner}
+- {name: HubSpot (Customer Success Workspace, Breeze agents), front: CRM suite, label: inferred, position: mid-market rival and integration partner}
+- {name: Totango (with Catalyst), front: customer success, label: inferred, position: direct customer success rival}
+- {name: ChurnZero, front: customer success, label: inferred, position: named in the job description as a familiar tool}
+- {name: Vitally, front: customer success for start-ups, label: inferred, position: smaller rival}
+- {name: Gong, front: revenue intelligence and conversation data, label: inferred, position: adjacent, appeared only as integration partner in excerpts}
+- {name: Clari, front: revenue operations and forecasting, label: inferred, position: adjacent}
+- {name: Custom built agents on Claude or ChatGPT with MCP, front: do it yourself, label: inferred, position: Planhat's own MCP server invites this}
+- {name: Zendesk and Intercom, front: support with agents, label: inferred, position: overlap with Pi for Support (beta)}

@@ -1,0 +1,22 @@
+checked: 2026-11-13
+sample: "Blog index with about 21 dated titles (2026-09-16 to 2026-11-10), careers page, why-Chainalysis proof page. Report titles seen: 2026 Geography of Cryptocurrency Report, Crypto Tax Report, Defining the Cluster. No post, video, webinar or LinkedIn feed was read in full."
+channels:
+  - channel: Blog and research reports
+    owner: company
+    grade: strong for the sample
+    basis: 'dense dated output (about three posts a week) tied to named events: sanctions, hack tracing, adoption by region, a court ruling on evidence; titles carry named entities and numbers; substance not read'
+    confidence: medium
+  - channel: Annual reports (Crypto Crime, Global Adoption Index)
+    owner: company
+    grade: not assessed beyond titles
+    basis: 'flagship reports named in aggregators and blog titles; contents not read'
+  - channel: Customer proof
+    owner: company
+    grade: mixed
+    basis: 'satisfaction and exchange-share claims with an unnamed government quote; third party Gartner rating exists'
+    confidence: low
+  - channel: Security incident communication
+    owner: company
+    grade: not assessed
+    basis: 'notice dated 2026-10-30 updated three times; company page not opened; reporting says content changed between updates'
+not_established: "traffic, leads, pipeline from content, outbound reply rates, number of sellers, current use of Clay, how content reaches sellers"

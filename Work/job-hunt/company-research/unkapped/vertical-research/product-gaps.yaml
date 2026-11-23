@@ -1,0 +1,24 @@
+checked: '2026-11-19'
+note: Gaps in the offer as seen publicly, labelled inferred unless stated.
+gaps:
+- id: g-01
+  gap: No named clients, case studies or testimonials; home page results are sample data
+  label: observed
+  why_it_matters: Buyers of a services firm buy on proof; a new firm has none public
+- id: g-02
+  gap: No pricing or engagement size published
+  label: observed
+  why_it_matters: Prospects cannot self qualify; longer sales cycle
+- id: g-03
+  gap: No careers page; hiring runs through a LinkedIn post and a Google Form
+  label: observed
+  why_it_matters: Candidates cannot verify the role or terms from the company
+- id: g-04
+  gap: Two broad service lines (GTM engineering and applied AI) plus marketing services for a firm of
+    unknown small size
+  label: inferred
+  why_it_matters: Delivery depth may be thin across lines; quality risk
+- id: g-05
+  gap: Evidence trail for the claim of top 1 percent Clay expertise is not shown
+  label: observed
+  why_it_matters: Claim is unverifiable

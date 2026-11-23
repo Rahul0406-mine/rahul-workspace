@@ -1,0 +1,109 @@
+company: BetterContact
+level: one product, one company (no studio or parent level found)
+connections:
+- from: arrival
+  to: trigger
+  actor: prospect (agency, sales team, software company)
+  input: content, Clay column, events, affiliates, comparison pages
+  action: finds the product
+  owner: Current ownership unknown; founder-led assets visible
+  rule: none public
+  tool: LinkedIn, Clay, comparison pages, affiliate links
+  output: a visit and a signup
+  observable: signups by source
+  claim_ids: events-world-tour,founder-content,integrations,affiliate
+  status: inferred
+  unknowns: Assets observed, actual arrival and source contribution unmeasured
+- from: trigger
+  to: first value
+  actor: new user
+  input: 50 free credits, no card; spreadsheet upload, programming interface or Clay column
+  action: runs first enrichment
+  owner: user
+  rule: credits charged only for valid results
+  tool: app, programming interface, Clay
+  output: verified emails or mobiles
+  observable: first valid result
+  claim_ids: pricing-plans,integrations
+  status: claimed
+  unknowns: Time to first useful result not established; unsupported forty-five-second figure withdrawn.
+- from: first value
+  to: qualification
+  actor: founders today; GTM engineer after hire
+  input: signup data
+  action: enrich signup, pick ones worth a human touch
+  owner: Current owner unknown; posting requests this responsibility
+  rule: not public
+  tool: HubSpot, Clay, n8n (posting stack)
+  output: routed lead with context
+  observable: response time, share of signups touched
+  claim_ids: posting-product-led-half,founder-hiring-post,posting-stack
+  status: claimed
+  unknowns: How routing works today and how much inbound there is
+- from: qualification
+  to: approval
+  actor: buyer
+  input: plan page, agency form, talk to sales
+  action: chooses a plan or requests an agency rate
+  owner: buyer (self-serve) or founder (enterprise, agency)
+  rule: agency tiers by monthly credits
+  tool: pricing page, form
+  output: a plan or an agency discount
+  observable: plan mix
+  claim_ids: pricing-plans,agency-share
+  status: inferred
+  unknowns: Who approves on larger accounts is not shown
+- from: approval
+  to: payment
+  actor: buyer
+  input: plan choice
+  action: pays monthly or yearly (two months free)
+  owner: buyer
+  rule: credit rollover capped at twice the plan
+  tool: billing
+  output: active subscription
+  observable: paid conversion
+  claim_ids: pricing-plans
+  status: inferred
+  unknowns: Conversion and churn are private
+- from: payment
+  to: delivery
+  actor: BetterContact system
+  input: list or record
+  action: waterfall across providers, validate, charge only valid
+  owner: product
+  rule: artificial intelligence orders providers; 4 layer validation
+  tool: provider APIs, validators
+  output: valid email or mobile
+  observable: find rate, valid share
+  claim_ids: product-core,product-ai-routing
+  status: claimed
+  unknowns: Find rates are company or third party figures
+- from: delivery
+  to: retention
+  actor: customer
+  input: usage over months
+  action: keeps buying or stops
+  owner: Current retention owner unknown
+  rule: not public
+  tool: none known
+  output: renewal or churn
+  observable: monthly credit use, churn
+  claim_ids: posting-five-projects,posting-product-led-half
+  status: inferred
+  unknowns: Current win-back design and churn data unknown; backlog request does not prove absence
+- from: retention
+  to: expansion
+  actor: customer
+  input: volume growth
+  action: moves to a bigger tier, adds Lead Finder, Connect Intelligence, programming interface embedding
+  owner: customer; founders for enterprise
+  rule: agency volume discounts; Connect Intelligence on Pro and up
+  tool: pricing tiers, programming interface
+  output: larger plan or embedded use
+  observable: plan upgrades, embedded partners
+  claim_ids: agency-share,product-connect-intelligence,customer-stories
+  status: inferred
+  unknowns: Upgrade behaviour unknown; embedded cases come from vendor stories
+note: Channel assets (events, affiliates, content) are listed as assets. No repeating growth loop is evidenced,
+  so none is drawn.

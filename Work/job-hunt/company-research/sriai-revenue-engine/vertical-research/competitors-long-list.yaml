@@ -1,0 +1,56 @@
+checked: '2026-11-19'
+limit: 'Competitor facts come from search excerpts of vendor marketing pages, not full reads; none independently benchmarked. Pricing not collected.'
+competitors:
+- name: respond.io
+  type: omnichannel messaging with AI agents
+  overlap: separates booking-ready travellers from casual browsers using agency criteria
+  source: s-09
+- name: SleekFlow AgentFlow
+  type: omnichannel AI agent over WhatsApp, Instagram, Messenger, web
+  overlap: qualifies budget and dates, hands to human advisor
+  source: search result
+- name: Adivaha
+  type: travel customer relationship management
+  overlap: AI scoring on intent and budget, agent assignment, quote-tied tracking
+  source: s-10
+- name: Lead Peak
+  type: small agency customer relationship management, India aimed
+  overlap: WhatsApp Business reply and itinerary sharing; claims 40 percent conversion increase
+  source: search result
+- name: Cunnekt
+  type: WhatsApp AI qualification
+  overlap: asks targeted questions and scores intent
+  source: search result
+- name: BotPenguin
+  type: chatbot vendor with travel case studies
+  overlap: travel lead qualification on WhatsApp and web
+  source: search result
+- name: Tars
+  type: chatbot and WhatsApp agent builder
+  overlap: native links to Salesforce, HubSpot, Zoho, Google Sheets
+  source: search result
+- name: TripLeads.ai (Lovu Inc)
+  type: AI sales development agent for travel
+  overlap: engages website visitors, routes qualified leads, tracks response time
+  source: s-11
+- name: Arahi AI
+  type: travel lead qualification agent
+  overlap: stresses fast response to new travel leads
+  source: s-12
+- name: TechMe
+  type: AI platform for travel agencies (Belgrade)
+  overlap: faster offers for agencies
+  source: search result
+- name: HubSpot, Zoho, Salesforce built-in scoring
+  type: general customer relationship management
+  overlap: AI lead scoring with custom travel fields
+  source: search result
+- name: Greentick, MSG91, Fonada
+  type: WhatsApp Business application programming interface providers for Indian travel
+  overlap: instant auto-reply within seconds
+  source: search result
+- name: Make.com or n8n built in house by agencies
+  type: do it yourself workflow
+  overlap: the real substitute for a 99 dollar plan
+  source: inferred
+whitespace_claim: 'Itinerary-as-first-reply was not confirmed in any competitor excerpt; may be SriAI real differentiator. Not verified beyond excerpts.'

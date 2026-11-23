@@ -1,0 +1,27 @@
+checked: '2026-11-15T15:50:04'
+status: Two written reasoning rounds; no independent or empirical test
+tests:
+- problem: Quote or provisioning errors may erode deal economics
+  round_one:
+    strongest_countercase: Existing checks may already prevent material errors.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Audit a representative quote-to-order sample for corrections, delays and gross margin leakage.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Supplier response delays may limit quote speed
+  round_one:
+    strongest_countercase: Speed may already be competitive and the hire adds capacity.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Measure elapsed time and waiting owner at each transition.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.
+- problem: Renewal signals may arrive too late for expansion
+  round_one:
+    strongest_countercase: A renewal calendar may already exist.
+    result: No demonstrated failure. Keep conditional wording.
+  round_two:
+    test: Compare upcoming expiries to documented owner and next action.
+    result: Unresolved without company data. No confidence upgrade.
+  specificity: Tied to this role workflow; actual internal need remains unproven.

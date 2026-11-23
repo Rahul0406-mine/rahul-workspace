@@ -1,0 +1,40 @@
+company: Clay
+domain: clay.com
+checked: '2026-11-14'
+facts:
+- id: cl-01
+  fact: 'GTM data, enrichment and agent workflow platform; founded 2017 by Kareem Amin (chief executive) and Nicolae Rusan; Varun Anand third co-founder 2021; New York; began as a spreadsheet joined to programming interfaces for non-coders'
+  label: 'claimed (TNW 2026-09-09; First Round Review)'
+- id: cl-02
+  fact: 'Series D 115 million dollars at 7.1 billion announced 2026-09-09, led by Wellington with Sequoia, StepStone, a16z Perennial, Meritech, DST, CapitalG, BoxGroup, boldstart, Bloomberg Beta, Evolution; Series C 100 million at 3.1 billion August 2025; one outlet reports a January 2026 tender at 5 billion'
+  label: 'claimed, outlets repeat one origin'
+- id: cl-03
+  fact: 'Revenue is not disclosed in sources read. The posting says "on track to cross $200M in revenue this quarter" (company claim); a rival article says 100 million annual recurring revenue at the Series C (secondary estimate)'
+  label: 'claimed, conflict'
+- id: cl-04
+  fact: 'Customer counts differ by definition: homepage "more than 500,000 leading GTM teams"; announcement and posting 17,000 customers; "80 percent of the Forbes AI 50"; logos Anthropic, OpenAI, Google, Stripe, Visa, UPS, Rippling, Intercom'
+  label: 'claimed, conflict kept'
+- id: cl-05
+  fact: 'Headcount 710 (posting record) against about 1,040 (rival article, undated)'
+  label: 'conflict'
+- id: cl-06
+  fact: 'Pricing page 2026-11-14: Free 0 (500 actions, 100 data credits a month, 200 rows per table); Launch from 54 a month annual or 60 monthly (15,000 actions, 3,000 data credits), headline 167; Growth from 185 annual or 205 monthly, headline 446; Enterprise custom. Data credits from 0.05. Actions do not roll over, data credits do. Own API keys cost one action. Empty results are not charged. Phone numbers, signals, CRM sync and HTTP integrations are tier gated'
+  label: 'observed'
+- id: cl-07
+  fact: 'Same-site conflicts: FAQ lists Launch 185 and Growth 495 (matches the March memo and rival articles) against table headlines 167 and 446; rollover stated two ways; sequencer on Free stated two ways'
+  label: 'observed conflict'
+- id: cl-08
+  fact: 'March 11, 2026 pricing memo (read): credits split into Data Credits and Actions; data cost cut 50 to 90 percent; HTTP integration calls now count as actions; "intentionally revenue- and profit-negative in the near term"; risks named include lower new-customer conversion and reduced experimentation'
+  label: 'observed, company statement'
+- id: cl-09
+  fact: 'Product: data marketplace (150+ sources), Claygent agents, Sculptor builder, email sequencer, Signals, Audiences, CRM sync, ad audiences, API and command line, coding agent plugin and skills marketplace. Sculpt 2026-10-08 (San Francisco) launched a global agent and Workflows (beta) and previewed an inbound sales development agent; no pricing published for them'
+  label: 'observed (homepage, pricing) and claimed (community posts, recaps)'
+- id: cl-10
+  fact: '60 open roles on the feed 2026-11-14 (GTM Sales 14, Engineering 11, Revenue Platform 10, Customer Experience 9, General and Administrative 6, People 4, Product and Design 3, Marketing 3). The ten Revenue Platform roles all sit in GTM Operations and include both targets, GTM Engineer Systems and Infrastructure (140K to 200K), GTM Engineer Manager Seller Efficiency (240K to 265K), Head of GTM Strategy and Ops (230K to 330K), Marketing Analyst, Customer Experience Enablement, Software Engineer GTM Ops, Solutions Engineer'
+  label: 'observed'
+- id: cl-11
+  fact: 'Clay says it introduced the "GTM engineer" role in 2023, thousands now hold it, and funds a 1 million dollar scholarship; community 30,000 Slack members, 125+ agencies (posting); about 100 Clay Clubs (announcement) against 50+ (posting)'
+  label: 'claimed'
+- id: cl-12
+  fact: 'History: launched February 2022, waitlist removed about mid 2023; chose credits over seats in 2022; first customers cold email agencies found in communities and Reddit; failed professional services attempt fall 2023; enterprise sales since 2024; Rippling went from hundreds to thousands a month in about eight weeks in 2023'
+  label: 'claimed (First Round Review)'

@@ -1,0 +1,107 @@
+
+          About Belle.ai
+Headquarters: Belle Inc (Belle.ai) is a global corporation specializing in artificial intelligence, focusing on image recognition and processing solutions based on artificial intelligence. Belle is present in 4 countries: the USA, France, Vietnam, and Indonesia.
+French Branch: Belle Europe SAS is a wholly owned division of the Belle Inc, serving as Belle AI development hub in France, based in Toulouse, where our AI research and development work is carried out alongside the Group's global go-to-market activities.
+
+
+About Job
+Working Location: Toulouse, France (onsite only; global collaboration: US, France, Vietnam)
+Employer: Belle Europe SAS
+Reports to: Head of Product
+Level: Junior+ (1-3 years of experience)
+Employment Type: Full-time CDI
+
+
+Belle.ai is looking for a Junior+ GTM Engineer / Growth Marketer, reporting to the Head of Product, who helps build and run our global go-to-market engine, working from Toulouse. You are not here just to run campaigns; you will help open new markets, test what works and turn it into repeatable, AI-automated growth workflows.
+
+
+You will work closely with Head of Product to define and execute the go-to-market of Belle's AI products in global markets, keeping a "System Thinking" mindset about how products, partners and end users fit together. This role is ideal for an energetic, outgoing and curious builder who wants to combine engineering, marketing and sales skills in a fast-moving AI company.
+
+
+Mindset (very important)
+Young, energetic and outgoing: you love meeting people, building networks and representing Belle in the field
+Market builder: you create demand and relationships where none exist yet, and take ownership of your tasks and results
+Experimentation-driven: you form hypotheses, test fast, measure honestly and scale what works
+AI-native: you instinctively reach for AI tools and workflows to automate and accelerate your work
+Creative and innovative: always looking for better ways to reach and convince users
+Fearless attitude: comfortable with uncertainty, experimentation, and change
+
+
+
+Key Responsibilities
+1. Market Building & Experimentation (Concept to Scale)
+You will help Belle move from first tests to repeatable growth in two stages, underpinned by a strong data mindset:
+Market & Data Insight: Help define key Growth Metrics (Acquisition, Activation, Engagement and Business Value) and use them to guide priorities rather than following assumptions.
+
+Stage 1: The "Speed Lab" (Pre-PMF / Market Discovery)
+Build Fast, Learn Fast: Run rapid tests of segments, channels, offers and messages. Your goal is to find the quickest way to validate hypotheses about who buys and why.
+Rapid Iteration: Prioritize speed and flexibility. Launch "Good Enough" campaigns and landing pages that generate real market data immediately.
+Experiment Backlog: Maintain a clear hypothesis backlog, run weekly experiment cycles and document every learning.
+
+Stage 2: The "Scale Engine" (Post-PMF / Growth)
+Robust Mindset: Once a channel works, shift focus to optimizing funnels, conversion and retention, and build robust, scalable growth systems.
+Process & Quality: Document playbooks, clean the data and CRM, and make what works repeatable for new markets and new teammates.
+
+
+
+2. AI-Powered GTM Automation
+AI Workflows: Design, build and maintain AI workflows and agents (e.g. lead sourcing and enrichment, outreach sequencing, content production, reporting) using tools such as Claude, ChatGPT, n8n, Make or Zapier.
+GTM Stack: Connect CRM, marketing automation, analytics and no-code/low-code tools into one coherent, measurable system.
+Tool Scouting: Continuously evaluate new AI tools and decide what to adopt, adapt or drop.
+
+
+
+3. Value Proposition & Go-To-Market Packaging
+Positioning: Translate product capabilities and AI model strengths into clear value propositions and messaging for each product, segment and customer type.
+Assets: Create the materials that carry them: landing pages, pitch decks, one-pagers, case studies, email and social content, localized for each target market.
+Field Presence: Support the building of local partnerships and relationships (clinics, practitioners, communities, events) and represent Belle in person in Toulouse and in our target markets worldwide.
+
+
+
+4. Product Collaboration (Portfolio-Wide, Ecosystem-Aware)
+The Bridge: Work with the C-team, the development team and the business team to align go-to-market priorities and share market and user insights that inform what is built next.
+Launch Coordination: Support the planning and coordination of launches and feed lead, funnel and feedback data back to the product team.
+Unified Logic: Help ensure growth initiatives are aligned with the product experience and workflows across Belle's portfolio.
+
+
+
+Requirements
+Must-Haves
+Experience: Junior+ profile with 1-3 years of experience in growth marketing, GTM, sales operations or a similar role, preferably in AI, SaaS or B2B2C product companies. Strong hands-on projects can offset a shorter track record.
+AI Workflow Mastery: Hands-on proficiency with AI tools and automation workflows applied to marketing and market testing.
+Market Builder Mindset: Self-starter who is comfortable building from zero and owning your tasks and results.
+Value Proposition Skills: Ability to package a product into a clear, persuasive value proposition.
+Experimentation: Hypothesis-led, data-driven, comfortable with fast test-and-learn cycles.
+Product Collaboration: Tech-savvy enough to speak the developers' language and work smoothly with product and engineering teams.
+Personality: Energetic, outgoing and a natural communicator.
+Communication: Excellent verbal and written English.
+Location: Able to work fully onsite in Toulouse, France, with the right to work in France.
+
+
+
+Nice-to-Haves
+Experience in HealthTech, Telemedicine, or Beauty/Skincare industries
+Basic scripting skills (Python, JavaScript, APIs) and CRM experience (e.g. HubSpot)
+Experience working in a Startup environment where priorities change rapidly
+
+
+
+The Culture Fit: "Builder & Storyteller"
+Clarity over Complexity: You simplify chaos into structured plans and clear messages.
+Speed with Discipline: You launch quick experiments in the "Speed Lab", then build robust, documented systems for the "Scale Engine".
+Empathy: You deeply understand the pain points of both end users and business customers.
+
+
+
+Why Join Belle.ai?
+Strategic Impact: You will contribute directly to Belle's global market entry and growth, with strong mentoring and room to grow.
+Global Collaboration: Daily interaction with diverse teams across 3 continents.
+Innovation: Pioneer the use of AI in go-to-market and growth automation.
+Compensation: Competitive salary + Stock Options (ESOP).
+
+
+
+How to Apply
+Please send us your CV application to productteam@belle.ai
+
+        

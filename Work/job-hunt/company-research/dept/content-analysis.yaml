@@ -1,0 +1,22 @@
+checked: "2026-11-14"
+limit: "Almost nothing was read in full. DEPT insights page had navigation only. LinkedIn and X were not reached. The sample below is two published items known from search summaries and one company page, far short of eight to ten. No grade is given."
+channels:
+- channel: "dept.global site (company)"
+  sample: "home page and AI transformation page, read via summary"
+  observation: "Positions DEPT as The Growth Invention Company; AI Transformation offers named; Future of the Customer Journey has one sentence of description"
+  grade: "not assessed"
+- channel: "DEPT report on the agentic web (June 2026), as covered by Decision Marketing"
+  observation: "Concept business to agent; three priorities and starting actions such as AI visibility audits; no clients named"
+  grade: "not assessed"
+- channel: "DEPT articles on GEO and AI customer journeys (May, August 2026), search summaries"
+  observation: "Opinion and framework pieces on B2C to B2A, routine versus high stakes decisions"
+  grade: "not assessed"
+- channel: "LinkedIn and X (company and FCJ team)"
+  observation: "not reached"
+  grade: "not assessed"
+gaps_for_the_role:
+- "No public case study with numbers for the Future of the Customer Journey offer was found"
+- "No named lead for the offer was found"
+content_angles_for_rahul:
+- "A public teardown of how a brand appears in several AI assistants, built from free tools, would show the same skill the posting asks for. Do not claim knowledge of DEPT internal work."
+what_could_change_the_judgment: "Reading the insights listing and the company LinkedIn posts for the last ten items"

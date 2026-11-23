@@ -1,0 +1,42 @@
+checked: "2026-11-19"
+sources:
+  - id: s-01
+    url: "https://www.unitedworldtelecom.com/careers/sales-marketing-automation-specialist/"
+    what: "Open role page"
+    read: "fully, via fetch summary"
+  - id: s-02
+    url: "https://unitedworldtelecom.com/careers"
+    what: "Careers listing"
+    read: "fully"
+  - id: s-03
+    url: "https://unitedworldtelecom.com"
+    what: "Homepage"
+    read: "fully, summary"
+  - id: s-04
+    url: "https://www.unitedworldtelecom.com/category/press"
+    what: "Press releases"
+    read: "list read, individual releases not opened"
+  - id: s-05
+    url: "https://unitedworldtelecom.com/blog"
+    what: "Blog first page"
+    read: "list only, post bodies not read"
+  - id: s-06
+    url: "https://www.trustpilot.com/review/unitedworldtelecom.com"
+    what: "Customer reviews"
+    read: "summary, reviews unaudited"
+  - id: s-07
+    url: "https://www.goodfirms.co/company/united-world-telecom"
+    what: "Directory size listing 2 to 9"
+    read: "search snippet only"
+  - id: s-08
+    url: "https://www.linkedin.com/jobs/view/4481892520"
+    what: "Record listing"
+    read: "not reached, HTTP 429"
+  - id: s-09
+    url: "current-postings.jsonl"
+    what: "Saved posting record"
+    read: "yes; description field is a search results page"
+  - id: s-10
+    url: "researcher background knowledge"
+    what: "Competitor descriptions, not fetched this run"
+    read: "no; inferred only"

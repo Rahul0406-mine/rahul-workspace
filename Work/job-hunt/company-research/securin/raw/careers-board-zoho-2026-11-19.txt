@@ -1,0 +1,8 @@
+Securin own careers board (Zoho Recruit) https://careers.securin.io/jobs/Careers fetched 2026-11-19, HTTP 200. Posting titles parsed from page data (7 listed; no GTM Engineer). Date_Opened values seen: 2026-10-13, 2026-08-28, 2026-08-17, 2026-09-18, 2026-09-01, 2026-08-03.
+- Security Analyst | city: Chennai
+- Project Coordinator | city: Chennai
+- Penetration Tester | city: Albuquerque
+- Agentic Full-Stack Engineer | ABQ, NM + San Jose, CA Only | city: None
+- Senior Product Manager | ABQ, NM | city: Albuquerque
+- DevOps Automation Engineer | city: Albuquerque
+- Head of SLED | city: None

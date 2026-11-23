@@ -1,0 +1,13 @@
+checked: '2026-11-14'
+note: Names only, from the FirstOps compare page and search lists. Rival pages not opened.
+competitors:
+- {name: Teero, source: compare page, type: claimed}
+- {name: Lassie, source: compare page, type: claimed}
+- {name: eAssist, source: compare page, type: claimed, kind: outsourced dental billing}
+- {name: Zentist, source: compare page and search, type: claimed, note: 'sells to dental support organizations; Remit AI payment posting'}
+- {name: DayDream, source: compare page, type: claimed}
+- {name: Wisdom, source: compare page, type: claimed}
+- {name: Toothy AI, source: search, type: claimed, note: 'Y Combinator W25, dental insurance and claims agents'}
+- {name: Archy Revenue, source: search, type: claimed, note: 'payment posting inside Archy'}
+- {name: Onlay AI, source: search, type: claimed}
+- {name: Egress Health, source: search, type: claimed}

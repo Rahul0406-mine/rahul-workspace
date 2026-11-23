@@ -1,0 +1,21 @@
+checked: '2026-11-14'
+note: Gaps are from public pages and reviewer excerpts. Each is a hypothesis to test, not a proven company failure.
+gaps:
+- id: cb-g01
+  gap: Credit based metering is hard to predict (one reply can use several credits; agent stops at zero; auto-recharge), while rivals market per resolution outcomes. The resolution pricing is not on the pricing page.
+  label: claimed by reviewers, observed on pricing page
+- id: cb-g02
+  gap: Support responsiveness complaints (Trustpilot, Capterra sub score 3.8) at the same time the product sells support.
+  label: claimed, excerpts
+- id: cb-g03
+  gap: Hallucinations on questions outside indexed content reported on Product Hunt; the company response is a "Know Your Agent" launch and a testing tool, effect unknown.
+  label: claimed
+- id: cb-g04
+  gap: Enterprise proof is mostly logos without numbers; case studies with numbers are from small or public sector accounts (Jumia, Firecrawl, Sandbox VR).
+  label: observed
+- id: cb-g05
+  gap: Single agent on lower plans (1 agent, 8 to 12 actions) while enterprise buyers need many agents and roles; upmarket features sit behind a demo request.
+  label: observed
+- id: cb-g06
+  gap: Inbound heavy lead flow with almost no outbound, enrichment, routing or scoring (posting).
+  label: claimed by company

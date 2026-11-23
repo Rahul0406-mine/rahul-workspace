@@ -1,0 +1,113 @@
+checked: '2026-11-14'
+sources:
+- id: s01
+  url: https://jobs.lever.co/logz/55b2afb6-9b40-4e34-a2f7-f5821177e19b
+  retrieval_state: opened and read
+  type: primary, employer posting
+- id: s02
+  url: https://jobs.lever.co/logz/55b2afb6-9b40-4e34-a2f7-f5821177e19b/apply
+  retrieval_state: opened and read (form fields)
+  type: primary, application form
+- id: s03
+  url: https://api.lever.co/v0/postings/logz?mode=json
+  retrieval_state: opened and read, saved raw/lever-board.json
+  type: primary, employer board data
+- id: s04
+  url: https://api.lever.co/v0/postings/logz/55b2afb6-9b40-4e34-a2f7-f5821177e19b
+  retrieval_state: opened and read, saved raw/lever-posting.json
+  type: primary
+- id: s05
+  url: https://logz.io
+  retrieval_state: opened and read (tool summary)
+  type: company, interested
+- id: s06
+  url: https://logz.io/pricing/
+  retrieval_state: opened and read (tool summary)
+  type: company, interested
+- id: s07
+  url: https://logz.io/about-us/
+  retrieval_state: opened and read (tool summary)
+  type: company, interested
+- id: s08
+  url: https://logz.io/newsroom/
+  retrieval_state: opened and read (list of ten items)
+  type: company, interested
+- id: s09
+  url: https://logz.io/blog/
+  retrieval_state: opened and read (ten titles, no dates shown, Load More not expanded)
+  type: company, interested
+- id: s10
+  url: https://logz.io/news-posts/logzio-first-trillion-dollar-market-cap-customer/
+  retrieval_state: opened and read
+  type: company release
+- id: s11
+  url: https://logz.io/blog/logz-io-vs-datadog-in-2026/
+  retrieval_state: opened and read; dated 2026-10-12
+  type: company comparison page, interested
+- id: s12
+  url: https://betterstack.com/community/comparisons/logzio-alternatives
+  retrieval_state: opened and read; updated 2026-03-16
+  type: competitor comparison, interested
+- id: s13
+  url: https://www.dash0.com/comparisons/best-logz-io-alternatives
+  retrieval_state: opened and read; dated 2026-08-26
+  type: competitor comparison, interested
+- id: s14
+  url: 'web search: Logz.io funding total raised investors 2025 2026 layoffs CEO'
+  retrieval_state: snippet only; aggregator pages (Crunchbase, multiples.vc, caplight and others) not
+    opened
+  type: third party aggregators
+- id: s15
+  url: 'web search: Logz.io reviews G2 pros cons complaints pricing'
+  retrieval_state: snippet only; G2 pages not opened
+  type: independent customer statements via search summary, weak
+- id: s16
+  url: 'web search: Logz.io alternatives competitors (Datadog, Grafana Cloud, Elastic, Coralogix, Dynatrace,
+    New Relic)'
+  retrieval_state: snippet only; Similarweb, CostBench, Capterra, Toolradar not opened
+  type: third party lists
+- id: s17
+  url: 'web search: Logz.io CEO 2026 Tomer Levy OrionIQ'
+  retrieval_state: snippet only
+  type: mixed, search summary
+- id: s18
+  url: 'web search: Logz.io Reddit or Hacker News experience bill'
+  retrieval_state: snippet only; no Reddit or Hacker News thread returned; PeerSpot, Atatus and Indie
+    Hackers hits not opened
+  type: search result
+- id: s19
+  url: Work/job-hunt/master_docs/new-relic.md
+  retrieval_state: opened and read (first sixty lines)
+  type: workspace study of the sibling observability company, unreviewed first pass
+queries_run:
+- posting page
+- apply page
+- board api
+- posting api
+- company home
+- pricing
+- about
+- newsroom
+- blog
+- release
+- rival comparison pages x3
+- funding search
+- reviews search
+- alternatives search
+- chief executive search
+- Reddit and Hacker News search
+not_reached:
+- G2 reviews beyond search summary
+- Capterra
+- Trustpilot
+- Glassdoor
+- LinkedIn company and employee pages
+- X
+- Reddit threads
+- Hacker News
+- YouTube and webinars
+- Case study pages
+- Careers site beyond Lever
+- Gartner report
+- OrionIQ product pages
+- Datadog and Grafana own pages

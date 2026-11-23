@@ -1,0 +1,43 @@
+problems:
+- rank: 1
+  problem: Public outcome evidence was not established by the pages checked; whether this reduces buyer trust
+    is an unverified hypothesis.
+  size: 4
+  impact: 5
+  type: research gap and inferred commercial risk
+  build: 'Hypothetical measurement sheet and dashboard for a multi-location booking funnel on synthetic data:
+    leads to bookings to attendance to paid, with methodology and limits stated.'
+  proves: Rahul can design a reconciliation and reporting model.
+  does_not_prove: Any GigaRev client result.
+  proposal_status: conditional proposal
+- rank: 2
+  problem: Turning bespoke pilots into reusable multi-location components without rebuilding each time.
+  size: 4
+  impact: 4
+  type: inferred (posting asks for reusable components)
+  build: Parameterised n8n workflow template (location map, campaign identifier rules, lead routing) deployed
+    to three synthetic locations, with retries, deduplication and alerts.
+  proves: Template thinking.
+  does_not_prove: Fit with their stack.
+  proposal_status: conditional proposal
+- rank: 3
+  problem: 'Data trust: matching leads, bookings, attendance and paid outcomes with inconsistent campaign identifiers.'
+  size: 3
+  impact: 4
+  type: inferred
+  build: Validation script (Python plus SQL) that flags missing or inconsistent UTMs and unmatched bookings
+    on public-style sample data.
+  proposal_status: conditional proposal
+- rank: 4
+  problem: 'Making governance visible: approval queues and audit trails for AI-generated campaign content.'
+  size: 3
+  impact: 3
+  type: observed claim, inferred need
+  proposal_status: research question only; no build proposed
+  historical_proposal:
+    build: Small human-review step with logging for LLM briefs using structured outputs and evaluation checks;
+      sample logs published.
+proposal_policy: Only the first three ranked items are current conditional build proposals. Later items remain
+  research questions. Historical proposals are retained for traceability, not recommended. Applications remain
+  deferred; Secfix is the first active demonstration. Assistant work is not evidence Rahul can explain, execute
+  or modify it.

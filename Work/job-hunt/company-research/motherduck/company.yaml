@@ -1,0 +1,33 @@
+company: MotherDuck
+domain: motherduck.com
+checked: '2026-11-14'
+vertical: Cloud data warehouse and analytics platform built on DuckDB (serverless, per user isolated compute, agent tooling)
+review_status: first pass, no independent review
+facts:
+- id: md-01
+  fact: "Sells a serverless cloud data warehouse built on DuckDB. Home page 2026-11-14 headline is \"Your AI Data Team\": it ingests data, writes queries, builds data apps and visualizations. Named features: Ducklings (per user isolated compute), Pulse compute, Dives (agent built visualizations and embeddable dashboards), Dive Apps (custom data apps that write back), Flights (Python runtime for pipelines and enrichment), Guides (context layer for agent queries), MCP server, DuckLake and Iceberg storage, Bring Your Own Compute (launched October 2026)."
+  label: claimed, company home page and blog front page read 2026-11-14
+- id: md-02
+  fact: 'Pricing page (read through a page fetch summary 2026-11-14): Lite from 0 dollars (3 internal users, 10 GB storage, 10 hours Pulse compute a month); Business 250 dollars per organization per month plus usage (10 internal users, 99.9 percent availability agreement); Enterprise custom. Usage: storage 0.04 dollars per GB per month; Pulse compute 0.60 per compute unit hour; instance sizes Standard 2.40, Jumbo 4.80, Mega 12.00, Giga 24.00 dollars per hour; Flights from 0.15 per hour; AI Units 1.00 each. One third party blog says Business jumped from 100 to 250 dollars without announcement (unverified).'
+  label: observed on pricing page (summary, not raw page); price history claimed by one blog
+- id: md-03
+  fact: 'Funding: Series B of 52.5 million dollars announced 2023-09-20 led by Felicis, total raised about 100 million dollars, reported valuation 400 million dollars (TechCrunch, The Register via search excerpts). Forge Global lists a 33 million dollar extension on 2025-05-29 at about 496 million dollars; Sacra puts total near 133 million. No 2026 funding announcement found. The posting record says 100 million dollars, Series B, which matches the 2023 total.'
+  label: claimed, search excerpts; extension is private market data, not announced
+- id: md-04
+  fact: 'Headcount estimates conflict: 127 (Revelio Labs, March 2026, flat year on year), 155 (Crustdata, August 2026, 52 percent growth), 164 (TipRanks, 2026-10-05), 160 (posting record). Revenue: no official figure; modeled estimates 40 million (Prospeo) and 50 to 100 million (LeadIQ) are unreliable; Latka 5.8 million run rate for 2023.'
+  label: conflict, third party estimates
+- id: md-05
+  fact: First acquisition announced 2026-08-25, the Python pipeline startup Tower, already the infrastructure behind Flights. Separately, Amazon signed an agreement on 2026-08-26 to acquire DuckLabs (the Amsterdam company behind DuckDB). Per a summary of the DuckDB FAQ, MotherDuck has a development services agreement with DuckLabs and DuckLabs owns equity in MotherDuck. Effect on MotherDuck not agreed across sources.
+  label: claimed, secondary coverage (The New Stack summary, aicybr, InfoWorld titles); original posts not opened
+- id: md-06
+  fact: Chief executive Jordan Tigani (blogs as CEO, 2026-10-28 and 2026-11-11). Headquarters Seattle (posting record; company founding team first met in Seattle June 2022 per about page). Engineering roles in Berlin, Amsterdam, New York City.
+  label: claimed, company blog and about page
+- id: md-07
+  fact: 'Case study quotes on the company page (read 2026-11-14) from a design enablement engineer, a director of data engineering, a chief technology officer (healthcare), an investment firm founder (Omni user), a data scientist (agriculture telemetry, moved off MySQL), a co-founder and chief technology officer ("pipelines took eight hours, now eight minutes"). Names of employers were not captured in the text read. Customer count not stated anywhere found.'
+  label: claimed, company page
+- id: md-08
+  fact: "Events: Data Outpost, an AI and data conference in San Francisco, workshops 2026-11-04 and main day 2026-11-05, with speakers from Canva, Stripe, DoorDash, Posit, dbt and partners (Vercel, Sigma, Prefect, Airbyte, Braintrust, Together AI). Ducktober: eight launches in eight days (blog 2026-11-05)."
+  label: claimed, company blog
+- id: md-09
+  fact: 'Product signals this autumn: DuckLake 1.0 support (April 2026), Azure waitlist (2026-10-15), Amazon Web Services Marketplace listing, Bring Your Own Compute, secure views, Giga instance, Agent Chat (2026-11-03), a SQL function that calls a language model on columns (the page text names it with a pseudonymized word; read as seen). Blog front page text shows company positioning shifting from "DuckDB in the cloud" to agent era data work ("Data Intelligence Engineer", "context layers").'
+  label: claimed, observed on blog front page

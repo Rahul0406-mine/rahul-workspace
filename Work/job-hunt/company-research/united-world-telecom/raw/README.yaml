@@ -1,0 +1,6 @@
+purpose: "Key fetched page text for United World Telecom, saved 2026-11-19. Fetch tool returned summaries, not raw html."
+files:
+  - "careers-page.txt: careers page listing"
+  - "gtm-specialist-posting.txt: the open role page, full responsibilities and tools"
+  - "homepage-and-press-notes.txt: homepage, blog, press, Trustpilot notes"
+not_reached: "LinkedIn job page returned HTTP 429. Contact email is obfuscated. Raw html not saved."

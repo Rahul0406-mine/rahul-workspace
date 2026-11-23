@@ -1,0 +1,29 @@
+checked: '2026-11-14'
+note: 'All entries are search excerpts or vendor and listicle pages (interested sources); none opened. Pricing is mostly custom quote and not comparable. Entries from review site automatic alternatives lists are not evidence of fit. Stage fields (founding, funding, size) were not collected, so none is a confirmed peer.'
+discovery_routes: 'buyer job (dispatch and tickets for pumping, hydrovac, crane), review site alternatives lists, listicles. Customer stated alternatives, partially: a customer quote on the home page describes paper ("pencil and eraser") as the starting point.'
+competitors:
+- {name: PumpLogix, group: concrete pumping specialist, evidence: listicle excerpt, state: snippet only}
+- {name: PumpTrace, group: concrete pumping specialist, evidence: listicle excerpt, state: snippet only}
+- {name: PumpDocket, group: concrete pumping tickets, evidence: Capterra page in search results, state: snippet only}
+- {name: CreteSuite, group: concrete pumping, evidence: search result, state: snippet only}
+- {name: DispatchThis, group: concrete pumping dispatch, evidence: trade site result, state: snippet only}
+- {name: C Ment Dispatch, group: concrete dispatch, evidence: Capterra result, state: snippet only}
+- {name: Command Alkon, group: ready mix dispatch with pumping extensions, evidence: listicle excerpt, state: snippet only}
+- {name: Aimsio, group: hydrovac field management, evidence: search result, state: snippet only}
+- {name: Fleet Cost and Care, group: crane fleet dispatch apps, evidence: trade press result, state: snippet only}
+- {name: iCraneTrax, group: crane dispatch and fleet, evidence: 2019 article, state: snippet only, caveat: possibly outdated}
+- {name: HCSS Dispatcher, group: construction dispatch, evidence: GetApp result, state: snippet only}
+- {name: BuildOps, group: commercial construction service management, evidence: review site alternatives, state: snippet only}
+- {name: Jobber, group: generic field service, evidence: review sites and listicles, state: snippet only}
+- {name: Skimmer, group: generic field service, evidence: review site, state: snippet only}
+- {name: FieldPulse, group: generic field service, evidence: review site, state: snippet only}
+- {name: Fieldd, group: generic field service, evidence: review site, state: snippet only}
+- {name: Connecteam, group: workforce app, evidence: review site, state: snippet only}
+- {name: Rentman, group: rental management, evidence: review site, state: snippet only}
+- {name: Point of Rental, group: equipment rental management, evidence: review site, state: snippet only}
+- {name: Booqable, group: rental management, evidence: review site, state: snippet only}
+- {name: Quipli, group: rental management, evidence: review site, state: snippet only}
+- {name: Acumatica, group: broader enterprise resource planning, evidence: Capterra extract, state: snippet only}
+- {name: QuoteIQ, group: generic quoting for pumping, evidence: listicle, state: snippet only}
+- {name: Spreadsheets and paper, group: manual alternative, evidence: customer quote on home page, state: claimed by company}
+shortlist_for_detail: 'PumpLogix, Aimsio, Fleet Cost and Care, plus manual work. Detail comparison not done; no rival page was opened.'

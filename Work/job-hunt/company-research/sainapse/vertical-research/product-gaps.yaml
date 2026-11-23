@@ -1,0 +1,23 @@
+checked: '2026-11-19'
+note: Gaps are candidates from public pages, each with a competing explanation. None treated as open until checked against current product and customer data.
+gaps:
+- id: sn-g01
+  gap: No self-serve path from the 500 dollar Starter plan to a working agent is shown; Starter needs 2 integrations into a service desk, which needs admin access and security review.
+  competing_explanation: Starter is a priced entry that always leads to a sales call, and self-serve experiences are what the posting asks the new hire to build.
+  label: inferred
+- id: sn-g02
+  gap: No public independent proof, reviews or marketplace listings; accuracy numbers have no defined review method or sample size.
+  competing_explanation: Enterprise buyers rely on reference calls, not reviews, and the site is new.
+  label: observed absence
+- id: sn-g03
+  gap: Account Intelligence has thin public evidence (one unnamed logistics case, one Freshworks routing use); it is sold as an add-on and the posting calls it "also building".
+  competing_explanation: It is early and not yet a main revenue line.
+  label: observed, inferred
+- id: sn-g04
+  gap: Document Intelligence is scoped only as part of Enterprise engagements; no public price or self-serve route.
+  competing_explanation: Each document workflow is custom and a quoted engagement is the right model.
+  label: observed on pricing page
+- id: sn-g05
+  gap: "No public content: blog empty, no teardown or benchmark despite planned topics on measurement."
+  competing_explanation: Content is deliberately waiting for the new hire and the August refresh.
+  label: observed

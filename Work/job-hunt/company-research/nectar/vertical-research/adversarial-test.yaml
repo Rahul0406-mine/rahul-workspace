@@ -1,0 +1,48 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher attacked each point.
+  Two rounds each.
+tests:
+- conclusion: The role is live
+  round_1: Board could be cached
+  round_2: Queried live on 2026-11-14; publishedAt 2026-10-27; isListed true; careers page lists it too
+  result: Holds for the board. Apply form not opened, so a hidden closure is not excluded.
+  status: holds, caveat
+- conclusion: This Nectar is Nectar Social at nectarsocial.com
+  round_1: Posting says Palo Alto and names e.l.f., Caraway, Kosas, which match nectarsocial.com customers
+  round_2: The board slug nectar-social and Ashby address match Palo Alto; nectar.social is a different company
+  result: Holds. Oura named in the posting not found on company pages, a small inconsistency only.
+  status: holds
+- conclusion: Funding is 40.6 million in two rounds, not 60 million in six
+  round_1: Databases may count grants, pre-seed, venture debt as extra rounds; the record may be right
+  round_2: The seed announcement says combined pre-seed and seed, so some databases may split it into more rounds;
+    still, no source supports 60 million
+  result: 'Narrowed: round count may differ by definition (pre-seed versus seed), the 60 million total remains unsupported.
+    Crunchbase not read.'
+  status: holds, narrowed, unresolved
+- conclusion: 'Rank 1: building outbound with no system for a new revenue team is the biggest problem'
+  round_1: 'Skeptical investor: a 26 role company with a VP of Sales and enablement hired may already run outbound
+    on Clay and Salesforce; the posting proves requested work, not a missing process'
+  round_2: Posting says outbound is to be designed "from the ground up" and calls the role the first GTM Engineer,
+    which supports no prior engineer; but sales leadership may already run a manual motion
+  result: 'Survives narrowed to: the first GTM Engineer must create the system and the scoreboard; whether a prior
+    ad hoc motion exists is unknown. Stays top, wording conditional.'
+  status: holds, narrowed
+- conclusion: 'Rank 2: attribution claims may meet buyer skepticism'
+  round_1: Attribution is the core product and customers (Portland Leather, e.l.f.) renewed and quoted; skepticism
+    may be minor
+  round_2: No independent review found, but absence of reviews is a research gap; named executive quotes (e.l.f.
+    chief technology officer) are published by the company so they prove only that the quote was approved
+  result: 'Narrowed: unproven, conditional on how buyers audit attribution; the company counters with the line that
+    every number links to the posts behind it. Stays, lower evidence.'
+  status: holds, narrowed, untested
+- conclusion: 'Specificity test: swap in another social vendor (Sprout Social)'
+  round_1: Outbound-first-engineer problem would transfer to any growing software vendor
+  round_2: The build ties to Nectar data (conversation signals, brands with unanswered comment backlogs) which another
+    vendor lacks; the posting names this edge explicitly
+  result: Problem 1 stays generic at the headline; the build is specific to Nectar conversation data. Reworded accordingly.
+  status: holds for the build, generic for the headline
+- conclusion: Doing a build is justified now
+  round_1: Without real Nectar data a build proves nothing about lift
+  round_2: A public proxy (public brand pages) can show the idea works but cannot show commercial value
+  result: Build stays a design plus a public proxy demonstration; commercial test needs real data and is not claimed.
+  status: narrowed

@@ -1,0 +1,76 @@
+checked: '2026-11-14'
+queries:
+- Vendasta funding Series D employees revenue 2026
+- Vendasta reviews complaints G2 Capterra reseller white label platform
+- Vendasta alternatives GoHighLevel HighLevel vs Vendasta white label agencies
+- Vendasta CEO Brendan King LinkedIn AI employees partners sales hiring Boca Raton
+sources:
+- id: s-01
+  source: https://vendasta.bamboohr.com/careers/847
+  what: Employer posting, detail data
+  retrieval: opened and read via JSON endpoint; plain page fetch returned only the word BambooHR
+- id: s-02
+  source: https://vendasta.bamboohr.com/careers/list
+  what: Employer careers list
+  retrieval: opened and read via JSON endpoint
+- id: s-03
+  source: https://www.vendasta.com
+  what: Company home page
+  retrieval: opened and read
+- id: s-04
+  source: https://www.vendasta.com/pricing/
+  what: Pricing page
+  retrieval: opened and read
+- id: s-05
+  source: https://www.vendasta.com/markdown/vendasta-vs-gohighlevel.md
+  what: Vendasta own comparison with HighLevel, interested
+  retrieval: opened and read
+- id: s-06
+  source: https://www.bnnbloomberg.ca/press-releases/2026/05/07/canada-is-funding-the-ai-workforce-for-local-businesses-vendasta-is-building-it/
+  what: Press release 2026-05-07 (company issued)
+  retrieval: opened and read; the vendasta.com copy returned 404
+- id: s-07
+  source: https://betakit.com/vendasta-secures-119-5-million-in-venture-funding-after-pausing-ipo-plans/
+  what: News, Series D 2021
+  retrieval: opened and read
+- id: s-08
+  source: https://www.bdc.ca/en/articles-tools/technology/artificial-intelligence/canadian-company-helping-small-businesses-save-time-with-ai
+  what: BDC article 2026-08-13
+  retrieval: opened and read
+- id: s-09
+  source: https://supplygem.com/compare/vendasta-vs-gohighlevel/
+  what: Comparison blog by a HighLevel affiliate, interested
+  retrieval: opened and read
+- id: s-10
+  source: https://www.capterra.com/p/168614/Vendasta-Platform/reviews
+  what: Capterra reviews
+  retrieval: inaccessible, HTTP 403; ratings seen only in a search summary
+- id: s-11
+  source: https://www.g2.com/products/vendasta/reviews
+  what: G2 reviews
+  retrieval: snippet only through search summary (ratings 4.5 with counts that differ by page)
+- id: s-12
+  source: https://www.vendasta.com/newsroom/
+  what: Company newsroom list
+  retrieval: opened and read, ten titles with dates
+- id: s-13
+  source: 'search: Vendasta funding Series D employees revenue 2026'
+  what: Search summaries on funding, Series E, grant
+  retrieval: snippet only for Series E and revenue claim
+- id: s-14
+  source: 'search: Vendasta CEO Brendan King LinkedIn AI employees partners'
+  what: Search on leadership and interviews (Localogy, BetaKit)
+  retrieval: snippet only
+- id: s-15
+  source: 'search: Vendasta alternatives GoHighLevel'
+  what: Search on rivals
+  retrieval: snippet only; reddit and LinkedIn not reached
+not_reached:
+- Reddit threads on Vendasta (not searched with the tool that reads them; search summaries only)
+- LinkedIn posts by the chief executive or sales leaders
+- G2 and Capterra review text
+- Vendasta changelog, documentation and blog posts
+- Applicant count and the apply form itself
+- Competitor pricing pages other than HighLevel via third parties
+stop_reason: Free tools only; stopped after the owning sources, one rival comparison and one affiliate
+  source stopped adding new evidence.

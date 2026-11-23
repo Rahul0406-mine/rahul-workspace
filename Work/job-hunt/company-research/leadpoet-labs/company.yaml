@@ -1,0 +1,24 @@
+company: Leadpoet Labs (brand name Leadpoet)
+checked: '2026-11-19'
+identity:
+  what_it_is: B2B lead sourcing and outreach software. Finds companies and contacts showing buying signals, shows the evidence per lead, runs email and LinkedIn outreach from the customer's own accounts, with an AI sales agent and a self-updating CRM. API, MCP server, command line tool and HubSpot, Slack, webhook integrations.
+  vertical: Sales intelligence and sales automation (B2B outbound, intent data)
+  label: observed
+  source: s-01 (leadpoet.com), s-03 (docs)
+  site_says_bittensor: false (homepage, about page and docs show no mention of Bittensor, subnets, miners, validators or tokens, per page fetch summaries)
+  decentralised_link:
+    finding: Third party sources describe "Leadpoet (Subnet 71)" as a decentralised B2B lead generation subnet on Bittensor, with miners sourcing leads, validators scoring them, and miners paid in a subnet token. The same two founders, Gavin Zaentz and Pranav Ramesh, are named in those sources and on the company about page.
+    label: claimed (third party crypto media, some promotional interviews); inferred that Leadpoet Labs and Subnet 71 are the same project because founders and brand match
+    caveat: No source read states how the legal company Leadpoet Labs relates to the subnet. The careers page and product site present only a conventional software company.
+    sources: [s-05, s-06, s-07]
+founders:
+- Gavin Zaentz, co-founder and CEO: data scientist (Tulane), previously general partner at a digital asset hedge fund and senior product manager for equities at Nasdaq (claimed, about page)
+- Pranav Ramesh, co-founder and CTO: engineer (Columbia), production machine learning and data pipelines at AWS and Nasdaq (claimed, about page)
+advisors: [Siam Kidd (product strategy; named as chief investment officer of DSV in a news piece), Mark Creaser (growth and partnerships)]
+investors_named: DSV Fund, Beyond Finance, Astrid Intelligence; programs NVIDIA Inception and Salesforce Launchpad (claimed, about and careers pages)
+funding_amounts: not disclosed in any source read
+founded: not stated
+headquarters: San Francisco, in person roles (observed, careers page)
+size: unknown
+customers_named_on_site: "[Chutes, Dropbox, Taureau Group, Mutt Data, Pine Health Staffing, AppSentinels, OpenCrawl, Score, Margin, Fundable, Lium] (claimed, logos or testimonials, not verified)"
+pricing: Free $0; Launch $100 a month (200 credits); Accelerate $500 a month (1,000 credits); Scale custom (observed, pricing page 2026-11-19)

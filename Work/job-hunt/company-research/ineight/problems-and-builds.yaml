@@ -1,0 +1,27 @@
+note: "Problems ranked only by size and impact (decision 237). Builds are conditional proposals on public or synthetic data, labelled hypothetical. They do not claim access to InEight systems and do not prove InEight results. Rahul decides whether any is built."
+problems:
+  - rank: 1
+    problem: "Quality control for rep and customer facing artificial intelligence output"
+    evidence: "claimed, posting asks to build evaluations, human review, logging, rollback"
+    build_proposal: "Evaluation and rollback harness for an outreach drafting agent: a test set of synthetic construction buyer accounts, a scoring rubric for personalisation and factual accuracy, a review queue, versioned prompts with one step rollback."
+    hypothetical: true
+    does_not_prove: "That InEight lacks this, or that it works on their data"
+  - rank: 2
+    problem: "Data consistency across Salesforce, Apollo, Clay, Momentum and Qualified"
+    evidence: "inferred from posting"
+    build_proposal: "Field mapping and drift checker between a sample customer relationship management export and an enrichment table, flagging status and attribution mismatches."
+    hypothetical: true
+    does_not_prove: "Actual mismatch rates at InEight"
+  - rank: 3
+    problem: "Account scoring and tiering for a small named construction market"
+    evidence: "claimed, posting"
+    build_proposal: "Scoring model on public data: public capital project announcements and contractor lists combined into a tiered account list with signals."
+    hypothetical: true
+    does_not_prove: "Fit with InEight real ideal customer profile"
+  - rank: 4
+    problem: "Speed-to-lead routing for inbound"
+    evidence: "claimed, posting; current speed unknown"
+    build_proposal: "Routing and first response workflow in n8n with a timing log, on test leads."
+    hypothetical: true
+    does_not_prove: "Existing response times"
+decision_on_building: "Not decided. Evidence decision belongs to Rahul. Given the stretch fit, the first problem is the only one worth building before applying."

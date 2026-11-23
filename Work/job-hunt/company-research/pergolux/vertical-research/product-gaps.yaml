@@ -1,0 +1,53 @@
+checked: '2026-11-14'
+note: Gaps come from public pages and anonymous reviews. Each is a hypothesis to test, not a proven company failure. None was checked against a changelog or documentation.
+gaps:
+- id: pg-g01
+  gap: Delivery waits and missing parts reported by buyers (six months in one German review, over 12 weeks in a Swiss review)
+  affected_actor: buyer after purchase, and sales representatives answering delivery questions
+  workflow_step: fulfilment and aftersales
+  claims: pg-c15, pg-c16
+  speaker: anonymous customers; interest is a complaint
+  strength: weak to medium, three countries, small sample
+  competing_explanation: peak season backlog that has since cleared; a few unlucky orders in thousands
+  verification: not checked against any current lead time figure
+  next_test: compare the stated lead time on each shop with review dates
+- id: pg-g02
+  gap: Telephone reachability and complaint handling described as poor by some German reviewers
+  affected_actor: existing customers
+  workflow_step: customer service
+  claims: pg-c15
+  speaker: anonymous customers
+  strength: weak
+  competing_explanation: 7 percent one star reviews against 77 percent five star shows most customers are satisfied
+  verification: not checked
+  next_test: read more review pages and the company reply pattern
+- id: pg-g03
+  gap: Tailormade pergolas are a small revenue share although most buyers need custom sizes
+  affected_actor: buyers with non standard spaces
+  workflow_step: configuration and quoting
+  claims: pg-c11
+  speaker: company posting; interest is justifying a hire
+  strength: claimed
+  competing_explanation: tailormade has lower margin or longer delivery by design
+  verification: German site shows custom made from 8,162 euro
+  next_test: ask what blocks quoting for custom sizes
+- id: pg-g04
+  gap: Marketing attribution and a single customer acquisition cost definition are still being built
+  affected_actor: marketing and sales operations
+  workflow_step: lead source to order measurement
+  claims: pg-c12
+  speaker: company posting
+  strength: observed request, not proof of current failure
+  competing_explanation: a normal maturing step, not a gap
+  verification: n/a
+  next_test: ask how bonus and attribution disputes are settled today
+- id: pg-g05
+  gap: Inconsistent public facts on size, markets and customers
+  affected_actor: candidates, buyers, journalists
+  workflow_step: trust and proof
+  claims: pg-c04, pg-c05, pg-c19
+  speaker: company text and databases
+  strength: observed conflict
+  competing_explanation: different dates and definitions
+  verification: not resolved
+  next_test: ask the hiring team

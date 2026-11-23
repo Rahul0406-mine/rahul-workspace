@@ -1,0 +1,33 @@
+checked: '2026-11-19'
+ranking_rule: Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional hypotheses; no internal data seen. Any demonstration would use public data and be labelled hypothetical.
+problems:
+- rank: 1
+  problem: A small commercial team carries client relationships, campaigns and proposals by hand, so winning new corporate and public work depends on a few people's time.
+  size: 4
+  impact: 5
+  label: claimed (posting) and inferred
+  build: Account research and briefing agent that gathers public information on a target company, sector news and past contact notes into a one page brief before a meeting. Small working version on public data for five sample companies, with the privacy limits written down.
+- rank: 2
+  problem: Proposal and tender work (monitoring tenders, finding past content, compliance checklists) is repetitive and slows response time on opportunities with deadlines.
+  size: 4
+  impact: 4
+  label: claimed (posting) and inferred
+  build: Tender monitor on a public tender feed that flags matches to Mormedi's sectors, plus a compliance checklist generator. Hypothetical, public data only.
+- rank: 3
+  problem: Pipeline visibility; the team has no weekly dashboard to decide where to focus, and CRM data quality is a stated target.
+  size: 3
+  impact: 4
+  label: inferred
+  build: Pipeline dashboard on a sample CRM export with data quality checks (missing owner, stale stage, duplicates) and a weekly focus list.
+- rank: 4
+  problem: Campaign infrastructure (lists, sequences, personalisation, tracking) not joined into one coherent system across CRM, Apollo, LinkedIn, email and events.
+  size: 3
+  impact: 3
+  label: claimed (posting)
+  build: One workflow map and a small automation in n8n or Make that moves an event attendee list into a tagged CRM list and a follow up draft for approval.
+- rank: 5
+  problem: AI workflows must respect GDPR, the EU AI Act and client confidentiality, which slows tool adoption if there is no clear policy and checklist.
+  size: 3
+  impact: 3
+  label: claimed (posting)
+  build: One page data protection checklist per workflow type (what data goes to which model, what is stored, who approves), written as a design, not a legal claim.

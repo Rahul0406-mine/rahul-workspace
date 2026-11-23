@@ -1,0 +1,9 @@
+checked: '2026-11-14'
+files:
+  - file: ashby-board.json
+    what: Full Ashby public posting api response for the parameter board with compensation, fetched 2026-11-14. Seven listed jobs.
+  - file: blog.html
+    what: Raw html of parameter.ai/blog, fetched 2026-11-14, used to find post addresses.
+  - file: sitemap.xml
+    what: parameter.ai sitemap, 168 addresses, used to list the site sections (comparison pages, compliance pages, labs, knowledge center).
+note: Other pages were read through the free page reader tool and are recorded in vertical-research/sources.yaml with their retrieval state.

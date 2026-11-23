@@ -1,0 +1,207 @@
+GTM Engineer Job in Malaysia: Tech Sourcing & Automation | Anchor Sprint
+Home
+AI Solutions overview
+Enterprise directory
+Company
+Singapore
+Blog
+Contact
+AI Agent Development
+Claude Managed Service
+Claude & AI Training
+Anchor Academy
+Agent Rescue
+Conversational AI
+AI SEO Agency
+QuickBooks Connector
+Use Case Directory
+Logistics
+Retail & F&B
+AI governance
+Budget 2027 Guide
+Why we choose Claude
+Claude Partner Singapore
+Using Claude
+Plans & Pricing
+ChatGPT plans
+ChatGPT Intelligent UI
+Cost Calculator
+Privacy & Compliance
+Claude Cowork
+SonarQube
+Microsoft
+Red Hat
+DGX Spark
+RTX Spark laptops
+NVIDIA GPUs
+Compliance hub
+BNM RMiT guide
+RMiT source code review
+Enterprise Resilience Assessment
+SonarQube setup & training
+Software Development and Support
+Cloud Architecture Design and Implementation
+System Integration and Support
+Website Development & Hosting
+Hardware & Software Provisioning
+About Us
+Our People
+Corporate Values
+Corporate Mission
+Industries We Serve
+Our Partners
+Claude Partner
+OpenAI Partner
+Careers
+Life at Anchor Sprint
+Anchor Sprint
+AI Digital Agency
+Home
+AI & Agentic
+Enterprise
+Company
+Singapore
+Blog
+Contact
+Meet with Us
+All open roles
+03
+Full-time
+Shah Alam, Selangor · Hybrid
+GTM Engineer — Tech Sourcing
+Not a sales engineer. An engineer who builds the AI machine that sources technology for our clients — and runs it.
+Clients come to us for software, AI tools and hardware from the world's leading brands. Requests land every working day, often on tight deadlines. You own the whole flow: turn a request into a sharp quote fast, then get it ordered, provisioned and renewed on time. Do it by hand first. Then automate it with AI, end to end, until nobody beats us on speed.
+What you'll do
+Own every sourcing request: work out what the client needs, get pricing, quote, order and follow through to payment
+Run it by hand, log every pain point, then automate it end to end with Claude, agents and workflows — from request to quote to a live, provisioned service
+Keep our CRM spotless so every deal and its status is clear
+Spot what clients will need next — licences, renewals, hardware — before they ask
+What we're looking for
+You've built and shipped real automations: scripts, agents, n8n/Make/Power Automate workflows. Show us
+Sharp with spreadsheets and numbers
+Happy talking to clients and suppliers, and not shy about chasing
+Obsessive about accuracy — every quote carries our name
+Bonus: software licensing know-how, CRM experience, Bahasa Malaysia or Mandarin
+Why it's exciting
+You're builder and closer in one. You sit where AI meets real business buying, and every week brings new products and live deals. Speed wins here, and you build the machine that makes us fastest. Basic salary plus commission on every deal you convert — so your upside grows with the business.
+Apply for this role
+Other open roles
+Not quite you? Try these
+01
+Full-time
+Shah Alam, Selangor · Hybrid
+AI Solution — Business Development
+Walk into Malaysian businesses and show them what AI can really do.
+See the full role
+02
+Full-time
+Shah Alam, Selangor · Hybrid
+Forward Deployed Engineer
+Take frontier AI out of the demo and into real Malaysian businesses.
+See the full role
+04
+Internship
+Shah Alam, Selangor · Hybrid
+Product Engineer Intern
+Ship real AI product from day one. No coffee runs.
+See the full role
+How to apply
+Show us you build — the rest we'll figure out together
+Apply & quick screen
+Send your CV or GitHub and a few honest lines on what you've built. A link to something you made beats a cover letter. If it fits, we have a short chat.
+Take-home
+A short, real-world brief you can do in a few hours. Use AI — we expect you to. We care how you think, not how long you grind.
+Live interview
+We meet online. You walk us through your take-home, then we work through a real problem together. No trick questions, no whiteboard theatre.
+Decision
+No ghosting, no endless rounds. If it clicks on both sides, you'll hear from us quickly.
+Free consultation
+Don't see your exact role?
+If you're a builder who's excited about agentic AI and Malaysian businesses, introduce yourself anyway — the best people rarely fit a tidy job title.
+Introduce yourself
+Talk AI with us
+Quick question or full roadmap, our team replies within one business day.
+Chat on WhatsApp
+Contact Us
+Anchor Sprint
+Delivering tailored technology solutions for seamless transformation, enhanced performance, and lasting growth.
+Certified in the Claude Partner Network
+Team includes Claude Certified Architects
+Services
+AI Solutions
+Claude Managed Service
+AI Agent Development
+Claude & AI Training
+Anchor Academy
+Conversational AI
+Software Development and Support
+Cloud Architecture Design and Implementation
+System Integration and Support
+Enterprise Resilience Assessment
+Website Development & Hosting
+Hardware & Software Provisioning
+AI Consulting
+AI SEO Agency Malaysia
+AI SEO Kuala Lumpur
+Vibe Code Rescue
+Enterprise Solutions
+Enterprise Directory
+Request a Quote
+Adobe Malaysia
+NVIDIA Malaysia
+All brands
+Private LLM
+NVIDIA DGX Spark
+ASUS Ascent GX10
+Dell Pro Max GB10
+HP ZGX Nano
+Lenovo ThinkStation PGX
+Acer Veriton GN100
+Request a quotation
+Company
+Blog
+AI governance
+Live Website Demos
+Claude partner in Malaysia
+OpenAI partner in Malaysia
+Anchor QuickBooks Connector
+About Us
+Our People
+Corporate Values
+Corporate Mission
+Industries We Serve
+Our Partners
+Why we choose Claude
+AI Deploy Malaysia
+AI Deploy Singapore
+Free WhatsApp team inbox → EzyChat
+Contact
+Anchor Sprint Malaysia
+No. 68-1, Jalan Setia Utama AS U13/AS,
+Setia Alam, Seksyen U13, 40170 Shah Alam, Selangor, Malaysia
+Anchor Sprint Sdn Bhd · 1535934-D
+Anchor Sprint Singapore
+7 Temasek Boulevard, #12-07 Suntec Tower One,
+Singapore 038987
+Anchor Sprint Pte. Ltd. · UEN 202632732Z
++6011 59246128
+general@anchorsprint.com
+©
+2026
+Anchor Sprint
+.
+All rights reserved.
+·
+Privacy Notice
+·
+QuickBooks Connector Terms
+v2.1.1 (c98ba69)
+•
+Last updated:
+November 15, 2026
+Claude and Anthropic are trademarks of Anthropic, PBC. Anchor Sprint is Certified in the Claude Partner Network;
+this does not imply endorsement of our services.
+OpenAI and ChatGPT are trademarks of OpenAI. Anchor Sprint is an
+OpenAI Select Partner;
+this does not imply endorsement of our services.
+Powered by EzyChat

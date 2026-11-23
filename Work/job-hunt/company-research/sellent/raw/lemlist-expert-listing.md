@@ -1,0 +1,2 @@
+Source: https://www.lemlist.com/experts/sellent fetched 2026-11-19 (fetch tool summary).
+Antwerp consultancy for technology-driven B2B prospecting using AI tools, prospecting software, Clay and n8n. Multichannel Outbound from 3,500 dollars a month; Data, Intent and Enrichment from 3,500 dollars a month; Technical Set Up from 3,500 dollars a project (email infrastructure, workflows, CRM integration with lemlist); Consulting and Training from 93 dollars an hour. Tools: lemlist, Clay, n8n. No reviews or case studies on the page.

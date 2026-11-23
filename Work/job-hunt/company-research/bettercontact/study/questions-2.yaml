@@ -1,0 +1,184 @@
+questions:
+- id: where-is-role-board
+  question: Is there an employer own board page for this role, and is it still open?
+  reason_it_matters: Decides whether the posting text and rules are confirmed.
+  decision_affected: Whether the posting text and application rules are confirmed by the employer
+  likely_source: Employer site, JOIN, LinkedIn company jobs
+  attempts:
+  - 'search: BetterContact GTM Engineer job careers (result: aggregators and LinkedIn only)'
+  - 'fetch: bettercontact.rocks/careers (404 page)'
+  - 'fetch: join.com/companies/bettercontactrocks (no open positions)'
+  - 'fetch: LinkedIn job page (read in full)'
+  current_answer: Company site careers link 404; JOIN says no open positions; role open on LinkedIn on 2026-11-11
+    with 122 applicants
+  status: partly answered
+  next_action: Open LinkedIn company jobs tab if needed
+  stop_reason: Employer own page not found after three attempts; LinkedIn copy used and marked unconfirmed
+- id: pay
+  question: What does the role pay?
+  reason_it_matters: Pay band tag and whether it is workable.
+  decision_affected: Pay band tag and whether the role is workable
+  likely_source: Posting text, employer, Levels-type data
+  attempts:
+  - 'read: LinkedIn posting text twice (extract and fetch; no figure)'
+  - 'search: radar row source (aggregator only, not opened)'
+  current_answer: Not stated in posting; radar figure unsourced
+  status: unresolved
+  next_action: None possible without contact; do not contact (decision 223)
+  stop_reason: 'Private; stop reason: no public source'
+- id: remote-or-onsite
+  question: Is the role remote or on-site, and from which countries?
+  reason_it_matters: Eligibility for Rahul, an India based candidate.
+  decision_affected: Whether Rahul can be considered at all
+  likely_source: Posting text
+  attempts:
+  - 'read: LinkedIn posting text (on-site Berlin)'
+  - 'read: Cargo and aggregator rows (Remote label)'
+  current_answer: Posting text says on-site Berlin; aggregators say Remote
+  status: answered with conflict
+  next_action: Treat posting text as owning source
+  stop_reason: Visa and relocation not stated
+- id: revenue-and-size
+  question: What are real revenue, team size and funding?
+  reason_it_matters: Decides how much the founders can spend and how fast they can change.
+  decision_affected: How much change the founders can fund
+  likely_source: Press, trackers, founder posts
+  attempts:
+  - 'search 1 Crunchbase (search limited to crunchbase.com, 2026-11-11): no BetterContact page returned, only
+    unrelated pages; the Crunchbase page was not fetched'
+  - 'search 2 CB Insights (limited to cbinsights.com): company page exists, founded 2022; public text shows
+    no stage or amount'
+  - 'search 3 Tracxn: states BetterContact has not raised any funding rounds yet'
+  - 'search 4 GetLatka: revenue estimate about 1 million dollars a year (June 2024), 4 employees, no funding'
+  - 'search 5 JOIN company page: no funding listed (earlier fetch)'
+  - 'read: founder post (bootstrapped wording, one post), press release'
+  current_answer: Claims differ (7 figures to multi-million, 4 to 9 people); no funding found. Only Tracxn
+    says none; the others are silent
+  status: partly answered
+  next_action: None free; private figures
+  stop_reason: 'Stop reason: private facts'
+- id: activation-funnel
+  question: What share of free trial signups reach first valid enrichment and later pay?
+  reason_it_matters: Decides whether the activation problem is the biggest leak.
+  decision_affected: Whether trial activation is the biggest leak (selected problem)
+  likely_source: Company data only
+  attempts:
+  - 'search: reviews and complaints queries (no funnel data)'
+  - 'read: posting statement only'
+  current_answer: No public funnel measurements. Posting requests activation work; it does not establish silent
+    losses.
+  status: unresolved
+  next_action: None without company data
+  stop_reason: Private evidence; blocks a firm solution, allows a bounded case
+- id: trial-contents
+  question: Does the free trial include Connect Intelligence and mobile enrichment?
+  reason_it_matters: Decides what a trial user can reach in 50 credits.
+  decision_affected: What a trial user can reach in 50 credits
+  likely_source: Pricing page, docs, frequently asked questions
+  attempts:
+  - 'read: pricing page table and frequently asked questions (trial plan not stated)'
+  current_answer: Pricing table lists Connect Intelligence on Pro and Enterprise only; trial plan not stated
+  status: partly answered
+  next_action: Doc pages; creating an account is not allowed
+  stop_reason: Account creation is out of scope
+- id: inbound-volume-and-routing
+  question: How much inbound arrives and how is it routed today?
+  reason_it_matters: Decides whether routing is a real bottleneck.
+  decision_affected: Whether routing is a real bottleneck (selected problem)
+  likely_source: Founder post, posting
+  attempts:
+  - 'read: founder hiring post (no numbers)'
+  current_answer: Founder says inbound comes faster than it can be routed; no numbers
+  status: unresolved
+  next_action: None without company data
+  stop_reason: Private
+- id: clay-dependence
+  question: How much of signup and revenue comes through Clay and agencies?
+  reason_it_matters: Decides channel concentration risk.
+  decision_affected: Whether channel concentration deserves a problem slot
+  likely_source: Company pages, case studies
+  attempts:
+  - 'read: integrations and agency pages (42 percent agencies claim)'
+  - 'read: Clay pricing page'
+  current_answer: 42 percent agencies claimed; Clay share unknown
+  status: partly answered
+  next_action: None free
+  stop_reason: Private
+- id: competitor-pages
+  question: Do competitors own pages confirm price and waterfall rules?
+  reason_it_matters: Fair comparison.
+  decision_affected: Fairness of the comparison
+  likely_source: Competitor sites
+  attempts:
+  - 'fetch: FullEnrich, Clay, Apollo pricing pages (read)'
+  - 'fetch: Findymail pricing (failed)'
+  - 'not opened: Lusha, Dropcontact, Prospeo own pages'
+  current_answer: FullEnrich, Clay, Apollo own pages read; Lusha, Dropcontact, Prospeo not opened
+  status: partly answered
+  next_action: Open Lusha and Dropcontact pages
+  stop_reason: Not needed for the problem choice; marked snippet only
+- id: landbase-relationship
+  question: What is the Landbase relationship?
+  reason_it_matters: Decides how much the artificial intelligence claims matter.
+  decision_affected: Weight of the artificial intelligence claims
+  likely_source: Both companies press
+  attempts:
+  - 'search: Landbase BetterContact acquisition or partnership (both sides mention the lab only)'
+  current_answer: Both mention the lab; nature not stated
+  status: unresolved
+  next_action: Search Landbase press again
+  stop_reason: Low decision weight
+- id: contact-rule-and-channel
+  question: How should an application be sent, and is contact allowed?
+  reason_it_matters: Obeying the contact rule.
+  decision_affected: How and whether to contact
+  likely_source: Posting text
+  attempts:
+  - 'read: posting text (no channel or prohibition stated)'
+  current_answer: Text says send two things; channel not stated; no prohibition
+  status: partly answered
+  next_action: Posting Apply button on LinkedIn
+  stop_reason: Applications deferred anyway
+- id: customer-stories-read
+  question: Do the full customer stories show buyer titles, triggers and approval, beyond vendor-chosen quotes?
+  reason_it_matters: Buyer roles for the decision making unit.
+  decision_affected: Who approves and pays, shown on the board
+  likely_source: bettercontact.rocks/case-study pages
+  attempts:
+  - 'read: story index and homepage quotes only'
+  current_answer: All eight written customer stories read November 12; outcomes remain vendor-selected and
+    unverified.
+  status: answered with limits
+  next_action: No repeat page-reading task; seek independent outcome evidence only if it changes problem choice.
+  stop_reason: Written-page coverage complete; independent outcome data unavailable
+  closure_status: Written-page read completed November 12; outcomes remain vendor-published and unverified.
+  prior_answer: Index read; stories not opened
+- id: social-channels
+  question: Which company channels are active (company LinkedIn, X, YouTube) and when was the latest post?
+  reason_it_matters: Which motion is live.
+  decision_affected: Growth motion evidence on the board
+  likely_source: Company social pages
+  attempts:
+  - 'read: founder LinkedIn posts (latest 2026-11-10)'
+  - 'not opened: company LinkedIn posts, X, YouTube'
+  current_answer: Founder channel active; company channels not reviewed
+  status: partly answered
+  next_action: Open the company channels
+  stop_reason: Not decision-critical
+- id: people-roles
+  question: What are the titles and start dates of Shahin Eyvazzadeh, Ben Yosfan and the cofounder?
+  reason_it_matters: Who owns activation and routing today.
+  decision_affected: Whether the routing problem is already being absorbed
+  likely_source: Their public profiles
+  attempts:
+  - 'read: founder post naming the two hires (no roles)'
+  - 'search and read: Shahin Eyvazzadeh public profile (GTM Partnership Lead since June 2026)'
+  - 'search and read: Ben Yosfan public profile (Founding GTM Lead since August 2026)'
+  - 'search and read: Frédéric Bonnand public profile (founder since December 2021)'
+  current_answer: Titles and start dates found on self reported profiles (claims person-shahin, person-ben,
+    person-frederic). Ownership of routing and activation is still not stated. A Founding GTM Lead already
+    exists, so overlap with the posted role is unknown. Frédéric reposted a Founding Account Executive opening,
+    not opened.
+  status: partly answered
+  next_action: Open the Founding Account Executive posting if the analysis needs it
+  stop_reason: Remit inside growth is not public

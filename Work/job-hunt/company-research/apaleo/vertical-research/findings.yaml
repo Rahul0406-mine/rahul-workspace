@@ -1,0 +1,20 @@
+checked: '2026-11-14'
+findings:
+- id: ap-f01
+  finding: The role is live, first published 2026-11-03, apply page open with a standard form and no custom questions. It is not labelled remote; text allows work from home or hybrid.
+  label: observed
+- id: ap-f02
+  finding: "Record errors. Funding \"31 million dollars Series B 2024\" mixes a total with a round: the round was 20 million euros (about 21.1 million dollars). Headcount 124 has no source; third party estimates run 49 to 115. Remote \"no, hybrid only\" is stricter than the posting text. Correct the record before any application text uses them."
+  label: observed against third party and company sources
+- id: ap-f03
+  finding: The posting asks for an agentic layer plus a campaign-to-pipeline data foundation built on HubSpot, Google Analytics and LinkedIn data. It says the function is new and the team has "already started", so existing partial work exists and is not described.
+  label: observed
+- id: ap-f04
+  finding: Apaleo is positioning hard on artificial intelligence agents (Model Context Protocol server, Agent Hub, agentic blog themes). The marketing role therefore sells an agent platform to hoteliers while being asked to build agents inside marketing itself. Strong narrative fit for a proof of work built with agents.
+  label: inferred
+- id: ap-f05
+  finding: "Apaleo is much smaller than its rival Mews (excerpt: 300 million dollar round in 2026 versus 20 million euros) and has 30 verified reviews against about 971. Share of voice, review volume and measured pipeline are plausible marketing gaps."
+  label: observed counts, inferred effect
+- id: ap-f06
+  finding: Candidate cost. German base, German or French a plus, no stated sponsorship, no pay range. India eligibility unknown. These are costs to record, not reasons to reject.
+  label: observed and unknown

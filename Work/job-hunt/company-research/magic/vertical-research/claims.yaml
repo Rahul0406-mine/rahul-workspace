@@ -1,0 +1,202 @@
+checked: 2026-11-13
+claims:
+  - id: mv-01
+    statement: 'Loyalist homepage: artificial intelligence powered guest experience and marketing platform that connects reservations, point of sale, reviews and events into one guest profile; automated emails and SMS, auto-tagging, AI review replies, a VIP private text line; it sits on top and does not replace the reservation system or point of sale'
+    source: ms-02
+    type: company claim
+    state: read
+  - id: mv-02
+    statement: 'Seed 10 million dollars on 2025-10-20 led by Lerer Hippeau with Bling Capital, Floodgate, Major Food Group and VCR Group; investors credit tens of millions of guest interactions a year, over 2 billion dollars guest spend and revenue up 10 times in a year'
+    source: ms-03 ms-05
+    type: company and investor claim
+    state: excerpt
+  - id: mv-03
+    statement: 'Scale statements conflict: hundreds of restaurants in 40+ cities (press, October 2025); 1000+ venues across 40+ cities (careers page); 1,000+ venues across 180+ cities (posting); 10 billion dollars tracked restaurant spend (company news page) against over 2 billion dollars guest spend (press)'
+    source: ms-03 ms-06 ms-07 ms-01
+    type: conflict
+    state: excerpt and read
+  - id: mv-04
+    statement: 'Customer quotes: a three-restaurant group says ''within two weeks the return on marketing outreach through Loyalist was so undeniably strong'' it enrolled its third restaurant; others praise guest look-up, VIP line and visibility across properties'
+    source: ms-08 ms-02
+    type: customer quote published by company
+    state: excerpt
+  - id: mv-05
+    statement: 'Fortune: Mario Carbone says messaging in a restaurant''s voice is the point and that without tight tracking of guests revenue is left to chance; Tang says her software should help restaurants keep customers coming back'
+    source: ms-04
+    type: customer and founder statement via press
+    state: excerpt
+  - id: mv-06
+    statement: 'Sales motion: ''We sell in person... walks into restaurants, hosts dinners for operators, and shows up at the industry''s events''; a Founding Account Executive posting says outbound comes from in-person visits, referrals and strategic partnerships and deals are multi-threaded across operators, general managers and ownership groups'
+    source: ms-01 ms-17
+    type: observed
+    state: read and excerpt
+  - id: mv-07
+    statement: 'Competitor SevenRooms: reservation and guest CRM, owned by DoorDash after a 1.2 billion dollar acquisition in 2025, over 15,000 restaurants, roughly 299 to 499 plus dollars a month per venue, implementation two to four weeks, steep learning curve reported'
+    source: ms-14 ms-13
+    type: third party and rival
+    state: excerpt
+  - id: mv-08
+    statement: 'Other restaurant guest tools: Popmenu (179 to 499 a month, operator complaint about a 24 month contract), Toast Marketing (inside the Toast ecosystem), Owner.com (website, ordering and marketing), Bloom Intelligence (headless guest intelligence, claims 53,000 dollars recovered per location a year), BentoBox, Klaviyo, OpenTable, Resy, Tock'
+    source: ms-13 ms-15 ms-16
+    type: rival and third party
+    state: excerpt
+  - id: mv-09
+    statement: 'Loyalist integrates with Resy, OpenTable, SevenRooms, Tock, Toast, Square, Lightspeed, Tripleseat, Perfect Venue; the product blog lists a Toast integration announcement, ''Journeys'' infrastructure and ''Guestbook Studio'''
+    source: ms-02 ms-09
+    type: company claim
+    state: read and excerpt
+  - id: mv-10
+    statement: 'Head of Growth Julie Chen says ''Engineers talk to operators. GTM shapes product. Everyone has a voice''; careers page promises a day trailing a restaurant and daily lunch from New York restaurants'
+    source: ms-07 ms-11
+    type: company
+    state: excerpt
+  - id: mv-11
+    statement: 'A Y Combinator profile found for a company named Magic belongs to a different, inactive company (pay by bank, joinmagic.com, Summer 2022); funding sources for this company name Lerer Hippeau and no Y Combinator'
+    source: ms-10 ms-03
+    type: observed correction
+    state: read
+  - id: mv-12
+    statement: 'Product blog (about 12 posts seen as titles): how a restaurant group gets private event bookings, turning reviews into repeat guests, pricing a buyout, VIP channels, whether a restaurant needs a CRM, review replies and AI, the Loyalist manifesto ''Handshake Hospitality in a Digital World'''
+    source: ms-09
+    type: observed
+    state: excerpt
+  - id: mv-13
+    statement: 'Founding sales lead hiring announced on LinkedIn (September 2025, ''hundreds of locations globally in 30+ cities''); the Loyalist company page has about 2,900 followers'
+    source: ms-12
+    type: observed
+    state: excerpt
+  - id: mv-14
+    statement: 'Loyalist pricing page opened: only the heading Loyalist Pricing Package and Get started; no price, plan or unit published'
+    source: ms-18
+    type: observed absence
+    state: read
+  - id: mv-15
+    statement: 'Customer stories page: seven named operator quotes (Happy Cooking, Major Food Group, Glendale Hospitality, The Noortwyck, High Street Hospitality, Mattos Hospitality, Grassfed Culture) on guest look-up, central VIP line, segmentation for private events, one return claim; Grassfed says it had not used a CRM like Loyalist before and the learning curve was painless. Interest: vendor-chosen; Major Food Group is also an investor'
+    source: ms-08
+    type: customer quote published by company
+    state: read
+  - id: mv-16
+    statement: 'Founder essay Batteries Included (2026-09-02): vendors leave integration, data cleaning and training to the customer; Magic judges itself on the outcome. One regular appeared under 10 profiles; guest books were cleaned by hand, then by AI agents (Guestbook Studio); some customers do not own a laptop so the product texts or writes back into platforms they use. Interest: founder'
+    source: ms-19
+    type: founder statement
+    state: read
+  - id: mv-17
+    statement: 'Founder post Does your restaurant need a CRM (updated 2026-10-26): expect a cleanup month first (duplicate guests, messy notes); groups use inconsistent VIP definitions per general manager. Interest: founder selling the category'
+    source: ms-20
+    type: founder statement
+    state: partial (first 7,000 characters)
+  - id: mv-18
+    statement: 'Manifesto FAQ: Loyalist reads from point of sale, reservation, ordering, ecommerce and events systems; write-back is narrow (notes and tags to supported reservation platforms); point of sale and ordering data stay read-only'
+    source: ms-21
+    type: company claim
+    state: read
+  - id: mv-19
+    statement: 'Essay Cookie for the Real World (2026-02-18): thesis is a language-model context graph built from messy notes, compressed to two or three facts at service time; restaurants are the training ground for hotels, retail, travel'
+    source: ms-22
+    type: company claim
+    state: read
+  - id: mv-20
+    statement: 'Loyalist blog 2026-11-02 to 2026-11-12: about ten posts in ten days, mostly search-targeted comparison titles by Loyalist Staff; one linked post returned not found'
+    source: ms-09
+    type: observed
+    state: read index
+  - id: mv-21
+    statement: 'Magic news page opened: agentic CRM, hundreds of restaurants in 40+ cities, 10B dollars tracked spend, infrastructure pitched for hotels, retail, gyms, wellness'
+    source: ms-06
+    type: company claim
+    state: read
+  - id: mv-22
+    statement: 'Resy announced Loyalist and Fishbowl integrations (October 2025) via middleware from Rooam (bought by American Express 2024); only on Resy Platform, Platform 360 and Advanced plans. Interest: Resy owner'
+    source: ms-23
+    type: company claim by partner
+    state: excerpt
+  - id: mv-23
+    statement: 'American Express newsroom: Resy plans in 2026 a CRM API to connect with core restaurant tools like Loyalist, upgraded partner APIs for AI platforms, Tock venues moved under Resy'
+    source: ms-24
+    type: company claim by partner
+    state: excerpt via extract
+  - id: mv-24
+    statement: 'API Evangelist: Resy has no self-serve developer portal; partner API only for approved point of sale, CRM, loyalty, discovery vendors. Reddit snippet: Toast API private, third parties need Partner Connect add-on at 25 dollars a month'
+    source: ms-25 ms-26
+    type: third party; anonymous snippet
+    state: excerpt
+  - id: mv-25
+    statement: Loyalist joined the Toast Partner Ecosystem December 2025; says onboarding needs no engineering project; uses checks, spend and menu items
+    source: ms-27
+    type: company claim
+    state: excerpt
+  - id: mv-26
+    statement: 'LinkedIn thread March 2026: OpenTable terms require it as primary system for reservation, table and guest management. Allison Page (SevenRooms co-founder, in DoorDash) says this blocks multi-system use; Brandon Barton says it is unenforceable and DoorDash and Resy use exclusives too. Both interested'
+    source: ms-28
+    type: observer and rival
+    state: excerpt
+  - id: mv-27
+    statement: 'Hospitality Technology May 2025: a Church''s Texas Chicken technology vice president warns DoorDash owning SevenRooms could aggregate guest data across brands, advises reading contracts on guest profile ownership and demanding open APIs; an Oracle vice president sees benefit for small operators. Interest: vendor-linked'
+    source: ms-29
+    type: observer
+    state: excerpt
+  - id: mv-28
+    statement: 'Pete Ross LinkedIn 2026-08-12: SevenRooms sold own your guest relationship and now belongs to a marketplace; a reply says restaurants still keep emails and phones from DoorDash demand'
+    source: ms-30
+    type: observer
+    state: excerpt
+  - id: mv-29
+    statement: 'Reddit r/restaurant Eat App vs SevenRooms (read in full): a group operator quotes SevenRooms about 700 dollars a month (300 with discounts), no 24/7 support, Eat App 179; a vendor founder (MyPlace) says both are reservation-fed so walk-ins and bar guests stay anonymous and the share of marketable contacts decides value'
+    source: ms-31
+    type: independent customer statement (anonymous, weak) plus vendor comment
+    state: read
+  - id: mv-30
+    statement: 'Rival and affiliate syntheses of SevenRooms: quote-only price with setup fee and 90 day renewal notice; complexity (8 of 93 reviews by a rival count); slow screens (10 of 93); staff training praised (15 of 93); an operator says OpenTable cost 1,100 to 1,200 a month against 140 on Tock'
+    source: ms-32 ms-33
+    type: third party and rival
+    state: excerpt
+  - id: mv-31
+    statement: 'Third party prices: Resy Platform 289 and Platform 360 459 a month (CRM integrations on higher plans); Eat App free to 179; Popmenu 179; Hostme 98 to 149; Olo Engage, TableCheck, ResDiary quote-only'
+    source: ms-32 ms-34
+    type: third party
+    state: excerpt
+  - id: mv-32
+    statement: 'Guestbook Studio post: same guest appearing 6 times with 3 different emails; deduplication and normalisation agents; Journeys launched. Product depth beyond emails and review replies. Interest: founder'
+    source: ms-35
+    type: company claim
+    state: excerpt
+  - id: mv-33-conflict
+    statement: 'Definition conflict joining mv-16, mv-17, mv-25: cleanup of weeks and hand-cleaned guest books against setup with no engineering project; both describe onboarding, counting different work'
+    source: ms-19 ms-20 ms-27
+    type: conflict
+    state: read
+  - id: mv-34
+    statement: 'Resy plans to merge the Resy and Tock venue networks in summer (year of release 2026): over 25,000 venues bookable on Resy, Tock consumer app and exploretock.com decommissioned, Tock venues operate under the Resy brand, Tock restaurant software continues as is inside the Resy product suite'
+    source: ms-24
+    type: company claim by partner
+    state: read in full
+    interest: Resy owner announcing its own roadmap
+  - id: mv-35
+    statement: Resy says it plans to integrate with key technology partners into one stack linking discovery and booking, table and guestbook management, ticketing, check-level point of sale data, customer relationship management and American Express membership
+    source: ms-24
+    type: company claim by partner
+    state: read in full
+    interest: Resy owner; a plan, not a shipped product
+  - id: mv-36
+    statement: Resy and Toast plan, later in 2026, an integration connecting Toast Digital Chits to the Resy guestbook so guest notes (a regular's favourite wine, a birthday) show on Toast point of sale and handhelds during service; first step is reservations bookable inside the Local by Toast app
+    source: ms-24
+    type: company claim by partner
+    state: read in full
+    interest: Resy and Toast, both selling the joint plan
+  - id: mv-37
+    statement: Resy plans in 2026 an upgraded set of partner APIs for third parties including generative artificial intelligence platforms, and a new CRM API that helps connect Resy with core restaurant tools "like Loyalist" for personalised marketing and loyalty. Loyalist is the only customer relationship tool named on the page
+    source: ms-24
+    type: company claim by partner
+    state: read in full (full text of mv-23)
+    interest: Resy owner; no date inside the year, no terms, no price
+  - id: mv-38
+    statement: 'Gap in the page: no access terms, fees, approval rules or data ownership rules for the CRM API are stated; it does not say partners may export guest data or write back to the guestbook'
+    source: ms-24
+    type: observed absence
+    state: read in full
+  - id: mv-39
+    statement: 'Scale figures on the page: Resy has 60 million registered users and the merged network more than 25,000 venues including Tock restaurants and over 1,200 wineries; American Express ties these to card benefits and loyalty infrastructure'
+    source: ms-24
+    type: company claim by partner
+    state: read in full
+    interest: Resy owner

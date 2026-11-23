@@ -1,0 +1,38 @@
+checked: '2026-11-19'
+ranking_rule: "Ranked only by size and impact on the company. Difficulty and Rahul's experience never lower a rank or the build (decision 237). All are conditional risks inferred from public sources, not proven failures."
+problems:
+- rank: 1
+  problem: "One customer, Block, was 45 percent of 2025 revenue and new Cash App card issuance is reported falling to almost nothing, so growth slowed to 8 percent in Q3 2026 and 2027 growth was not framed. New customer revenue must replace it."
+  size: 5
+  impact: 5
+  label: "observed concentration, third party reported shift, inferred consequence"
+  build: "A hypothetical target account engine for card programs: find companies that signal a card launch or migration (new credit product, funding, hiring of payments leads, stablecoin or embedded finance announcements), enrich and score them in Clay, route to named sellers with the signal as context, and measure which signals precede real meetings. Built on public data only and labelled hypothetical."
+  needs: "Clay, public signal sources, a sample of public fintech launches as test data; real conversion data would require Marqeta access"
+- rank: 2
+  problem: "The move to Fortune 500 enterprises, credit and Europe needs account-by-account selling into long deal cycles, while the company says new customer performance is hard to predict and it launched fewer programs than planned in 2024."
+  size: 4
+  impact: 4
+  label: "claimed strategy, observed risk factor, inferred"
+  build: "An enterprise account map for one vertical (for example retailers adding credit or earned wage access): buying committee roles, trigger events and a play per trigger, reusable as the ABM target list the posting describes."
+  needs: "public data, plus judgement about payments buyers that Rahul must learn"
+- rank: 3
+  problem: "Rivals with a built-in distribution advantage (Stripe, Adyen) and developer-first issuers win buyers who are already in their stack, and Marqeta's price is not public."
+  size: 3
+  impact: 4
+  label: "inferred from interested sources"
+  build: "A competitive signal monitor: detect when a target company starts using a rival issuer or payments stack (job posts, tech stack changes) and trigger a tailored outreach draft."
+  needs: "tech stack data provider, job posting feed"
+- rank: 4
+  problem: "A large marketing technology stack (Clay, Apollo, Marketo, Salesforce, Demandbase, Gong, ad platforms) wired through one orchestration layer is fragile unless data quality and change control are managed; the posting itself lists documentation and version control as duties."
+  size: 3
+  impact: 3
+  label: "observed in posting, inferred risk"
+  build: "A workflow health dashboard concept: naming standards, change log and data quality checks for Clay tables. Example repository on synthetic data."
+  needs: "Clay account, synthetic data"
+- rank: 5
+  problem: "Public content on the blog front page is product and industry news with no visible demand generation topics, so inbound education for the new enterprise and credit audience may be thin."
+  size: 2
+  impact: 2
+  label: "observed on 13 titles only; weak"
+  build: "none justified until LinkedIn, X and events are read"
+no_build_justified_note: "Problem 5 only. The others have a build described above, none verified with Marqeta data."

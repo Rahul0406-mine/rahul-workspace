@@ -1,0 +1,26 @@
+checked: "2026-11-19"
+limit: "Only the blog index, home page and news items were read through summaries. LinkedIn, X, YouTube, the benchmark report, the comparison page and individual blog posts were not reached."
+blog:
+  source: "https://www.usenylon.com/blog"
+  window: "2026-07-12 to 2026-10-08 (five posts)"
+  rate: "about one post every three weeks; none since October 8 as of November 12"
+  themes:
+    - "Credibility: benchmark (October 8), SOC 2 Type 2 (July 23), ICAEW accreditation (July 12)"
+    - "Product: five new features (July 13)"
+    - "Regulation: Tax Practitioners Board guidance on artificial intelligence (September 2)"
+  label: "observed"
+other_public_material:
+  - "Newsroom: funding and press pickups (August 2026), Accountants Daily profile (October 30)"
+  - "Resources: benchmark report, comparisons, an AI policy builder, help centre, security page"
+  - "Demo booking through Calendly"
+patterns:
+  - "Trust first: accreditation, certificates and a benchmark, because buyers are professionals who need citations."
+  - "A free AI policy builder is a lead magnet aimed at firms writing their own artificial intelligence rules (inferred from navigation label only; not opened)."
+  - "Partnership channel: a professional body offer of one month free access (search result, claimed)."
+what_is_missing:
+  - "No publicly visible founder or company voice on LinkedIn or X was reached, so the social channel is unknown."
+  - "Content aimed at the outreach side (how list building and consent work) is absent; the audience is customers, not the market for data work."
+opportunities_for_rahul:
+  - "Write about how an outbound list for professional firms can be built from public registers with consent rules in three regions, as a method on public data, labelled hypothetical, not claims about Nylon's data."
+  - "A short post on one automation built in Clay or n8n for a legal or accounting lead list, with the data quality checks named."
+  - "Nothing is posted or sent; drafts only."

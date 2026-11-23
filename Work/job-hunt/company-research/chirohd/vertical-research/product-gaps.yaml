@@ -1,0 +1,8 @@
+checked: '2026-11-19'
+note: Hypotheses from public pages and review excerpts, not proven failures.
+gaps:
+- {id: ch-g01, gap: 'Reviewers cite insurance processing and report accuracy problems, billing errors where dates or providers change automatically, a long implementation and a learning curve', label: claimed, excerpts from Capterra and G2 via search}
+- {id: ch-g02, gap: 'Price is called high against cheaper rivals such as Jane at about 54 a month; ChiroHD pricing is not published on pages reached', label: claimed (G2 summary) and unknown}
+- {id: ch-g03, gap: 'Three products (record, SKED, Spark) bought in 2025 may still run on separate data, so no single view of a practice''s usage, billing and engagement', label: inferred from the ecosystem announcement and the posting''s data identity task}
+- {id: ch-g04, gap: 'AI features are in beta or newly launched while ChiroTouch already markets a documentation assistant', label: claimed, newsletter versus rival excerpt}
+- {id: ch-g05, gap: 'One reviewer left for a competitor because physical therapy notes and billing were not met, so the product may be thin outside chiropractic', label: claimed, one review}

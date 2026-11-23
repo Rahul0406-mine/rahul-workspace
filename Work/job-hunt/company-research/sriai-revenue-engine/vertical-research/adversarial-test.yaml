@@ -1,0 +1,27 @@
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+checked: '2026-11-19'
+tests:
+- conclusion: The company is SriAI at getsriai.com
+  attack: Another company named SriAI could own the posting; LinkedIn company slug is sri-ai-consulting
+  result: Posting poster handle is getsriaidotcom, posting text matches site product, travel and hospitality named in both. Search found no other SriAI. Holds; legal entity name unresolved.
+  status: holds, caveat
+- conclusion: The role is probably open
+  attack: Page shows no closed notice, but a cached page would show the same; applicants unchanged at 31 for 11 days; careers page lists nothing
+  result: Cannot separate open from stale. Apply flow not opened.
+  status: unresolved, mark probably open
+- conclusion: The role is implementation heavy rather than growth
+  attack: Title is GTM Engineer and the text mentions pre-sales and conversion metrics
+  result: Duties list is mostly configure, integrate, test, troubleshoot, document; pre-sales is one clause. Holds, but the company may redefine it as it grows.
+  status: holds
+- conclusion: The company is tiny and low-paying
+  attack: Size 2 to 10 and funding not found come from a saved record; a 99 dollar plan does not prove small headcount
+  result: Site shows no team, one product, one festive plan, university programme participation. No contrary evidence. Pay itself is unknown.
+  status: holds for size, pay unknown
+- conclusion: Competitors make the product commodity
+  attack: Competitor claims come from vendor marketing excerpts; none were tested for itinerary-first replies
+  result: Overlap on scoring and WhatsApp is plausible, itinerary-first differentiation untested. Weakens conclusion to a risk, not a fact.
+  status: holds, weakened
+- conclusion: Entry level means Rahul qualifies despite no marketing background
+  attack: Posting also asks for go-to-market or sales engineering background
+  result: Equivalent practical experience is accepted and years are not stated, but the stated sales engineering background is a gap. Proof of work covers it only partly.
+  status: holds, caveat

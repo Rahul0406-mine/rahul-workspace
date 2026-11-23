@@ -1,5 +1,0 @@
-At most 700 words, bullets, a citation on every claim, "not in sources" where silent. Context: a one-person Claude Code workspace with hooks (see Workspace brief).
-
-1. jev-router and jev-for-all inside Claude Code: how do they plug in (hook type, proxy, settings), which labels do they route to, what misroute rate and what saving did they measure, and what went wrong for users?
-2. jev-belay: which hook, which configuration switches (shadow, threshold, caps), what it logs, and cost per session.
-3. A short list of what the sources say Jev should never be used for, and which items apply to a job radar, a lead pipeline, post drafts, or agent rule files.

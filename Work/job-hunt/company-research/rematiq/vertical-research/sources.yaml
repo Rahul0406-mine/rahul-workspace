@@ -1,0 +1,64 @@
+checked: '2026-11-19'
+note: "Reach column says what was actually read. Web search excerpts were not page reads."
+sources:
+- id: rm-s01
+  url: https://www.rematiq.com
+  what: "Company home page"
+  reach: "read through the fetch tool (summarised by the tool, not raw text), 2026-11-19"
+  interest: "company, vendor claims"
+- id: rm-s02
+  url: https://www.rematiq.com/about-us
+  what: "About page"
+  reach: "read, summarised, 2026-11-19"
+  interest: "company"
+- id: rm-s03
+  url: https://jobs.ashbyhq.com/rematiq-gmbh/6f8c3e3f-f526-4cb7-89b3-e1cd807c66fc
+  what: "Apply page"
+  reach: "fetched; only the title came back (page renders by script); form not read"
+  interest: "company"
+- id: rm-s04
+  url: https://api.ashbyhq.com/posting-api/job-board/rematiq-gmbh
+  what: "Job board application programming interface, thirteen jobs"
+  reach: "read in full 2026-11-19; trimmed copy in raw/"
+  interest: "company, primary for open status"
+- id: rm-s05
+  url: Work/job-hunt/job-postings/current-postings.jsonl (company_key rematiq)
+  what: "Saved posting record and description"
+  reach: "read in full"
+  interest: "company"
+- id: rm-s06
+  url: https://www.project-a.vc/blog/partnering-with-rematiq-revolutionising-compliance-in-medtech
+  what: "Lead investor post on the seed round"
+  reach: "read, summarised, 2026-11-19"
+  interest: "investor, positive by nature"
+- id: rm-s07
+  url: https://www.healthcapital.de/en/news/article/rematiq-raises-eur54-million-seed-round-to-transform-medtech-compliance-with-ai
+  what: "Seed round news, also startbase, techfundingnews, bebeez"
+  reach: "search excerpts only"
+  interest: "press release based"
+- id: rm-s08
+  url: https://www.ketryx.com/company
+  what: "Ketryx company page (rival)"
+  reach: "read, summarised"
+  interest: "rival, vendor claims"
+- id: rm-s09
+  url: https://www.greenlight.guru/greenlight-vs-ketryx
+  what: "Greenlight Guru comparison with Ketryx"
+  reach: "search excerpt only"
+  interest: "rival marketing"
+- id: rm-s10
+  url: https://tech.eu/2026/02/17/klaris-raises-1m-to-address-regulatory-challenges-in-medtech/
+  what: "Klaris pre-seed news; also guideways.ai, QMB, FormlyAI items"
+  reach: "search excerpts only"
+  interest: "press"
+- id: rm-s11
+  url: https://www.rematiq.com/customer-story/philips
+  what: "Guessed Philips case study address"
+  reach: "returned 404; real address not found"
+  interest: "n/a"
+- id: rm-s12
+  url: https://app.dealroom.co/companies/rematiq
+  what: "Dealroom profile (40 percent of research and development capacity claim)"
+  reach: "search excerpt only"
+  interest: "third party database"
+not_reached: "Careers page, press page, Why REMATIQ, Solutions pages, Platform page, LinkedIn, X, YouTube, G2, Glassdoor, Reddit, review sites, customer interviews."

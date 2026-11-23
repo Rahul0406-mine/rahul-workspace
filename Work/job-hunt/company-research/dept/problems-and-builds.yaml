@@ -1,0 +1,80 @@
+checked: '2026-11-14'
+ranking_rule: Ranked only by size plus impact (decision 237). Difficulty and Rahul's experience never lower a rank.
+  All are conditional mechanisms, not proven failures. Public data cannot show DEPT internal practice.
+problems:
+- id: dept-p01
+  rank: 1
+  problem: The Future of the Customer Journey diagnosis may be rebuilt by hand for each client and market, so diagnosis
+    cost and consistency depend on who is staffed
+  size: 4
+  size_reason: Touches the flagship offer across markets, the main new service of the AI Transformation group
+  impact: 4
+  impact_reason: A repeatable diagnostic tool could cut cost per engagement and make results comparable across markets
+  label: inferred
+  evidence: dept-c04, dept-c05, dept-g02
+  rival_explanation: Tooling may already exist in a partner product; the hire may be for client specific prototypes
+  disproving_evidence: Existing internal diagnostic tool, or a seller saying engagements are mostly workshops
+  build: 'A reusable multi-market diagnostic platform for the Future of the Customer Journey offer: version product
+    ground truth, retrieve source evidence, run repeatable brand and journey query sets across models and locales,
+    evaluate answer divergence, retain provenance and uncertainty, support strategist review, and hand validated
+    components and findings to product and delivery teams. A fictional-brand replay is only a bounded test of the
+    platform mechanics.'
+- id: dept-p02
+  rank: 2
+  problem: Self-service visibility software may change what buyers will pay an agency for measurement alone; current
+    price comparability is unverified
+  size: 4
+  size_reason: Affects how the flagship offer is priced against alternatives
+  impact: 3
+  impact_reason: Could force the offer toward fix and strategy rather than measurement
+  label: inferred
+  evidence: dept-c16, dept-f03
+  rival_explanation: Clients may pay for strategic diagnosis, integration and delivery rather than the measurement
+    component; software vendors may also provide services.
+  disproving_evidence: Client wins that name the offer as the reason
+- id: dept-p03
+  rank: 3
+  problem: Ownership by a private equity firm that explored a sale and anonymous reports of layoff rounds may mean
+    pressure on utilisation and a risk to the hire's seat
+  size: 3
+  size_reason: Potential exposure across a new offer team if cost pressure exists; company-wide effects are not
+    established.
+  impact: 3
+  impact_reason: Could end or reshape a new team
+  label: claimed, weak
+  evidence: dept-c11, dept-c13
+  rival_explanation: Normal agency churn; 186 open roles show hiring
+  disproving_evidence: Official headcount and results statements
+- id: dept-p04
+  rank: 4
+  problem: A sampled offer page may provide limited self-qualification evidence; whether that matters in a seller-led
+    motion is unknown
+  size: 3
+  size_reason: One page of the offer funnel
+  impact: 2
+  impact_reason: Seller led deals may not need it
+  label: inferred from one sampled page, not established absence across the company
+  evidence: dept-g01
+- id: dept-p05
+  rank: 5
+  problem: Public company facts conflict (headcount 4,000+ against records of 4,770 and 5,001 to 10,000), which
+    could confuse buyers and candidates
+  size: 2
+  size_reason: Reference data only
+  impact: 1
+  impact_reason: Cosmetic
+  label: observed conflict
+  evidence: dept-c09
+build_selection: One conditional platform proposal for problem one, supported by the explicit employer request to
+  reuse methodology rather than reinvent market by market. No commercial failure is established; other candidates
+  remain context or research gaps.
+build_tests:
+  commercial: Compare delivery time, reuse and buyer usefulness with existing DEPT practice; internal access required.
+  policy: Evaluate factual divergence and prioritization against strategist-adjudicated examples; compare with a
+    simple mismatch-count baseline.
+  technical: Use saved model responses for deterministic replay; separately test live response variance, provenance,
+    retries and human-review handoff. Repeatability does not require live models to return identical text.
+data_access: Level two public proxies and level three synthetic only. Labelled.
+stop_condition: A DEPT seller or the hiring team says diagnostics already run on a partner platform.
+learning_needed: Retrieval and agent frameworks, evaluation and tracing of language model applications, and the
+  five years of backend experience the posting asks for.

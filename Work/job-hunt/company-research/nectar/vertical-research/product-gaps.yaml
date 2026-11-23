@@ -1,0 +1,29 @@
+checked: '2026-11-14'
+note: Candidate gaps only; none verified against a changelog. A rival allegation is not customer evidence, a missing
+  public item is a research gap, not a company failure.
+gaps:
+- gap: Independent proof of revenue attribution
+  affected_actor: brand buyer and finance approver
+  workflow_step: evaluation
+  claims: n-c07, n-c08, n-c17
+  evidence: vendor claims only; no independent reviews found
+  rival_explanation: 'Gap may be real or just absent from search; test: ask for reference calls'
+- gap: Public pricing
+  affected_actor: brand buyer
+  workflow_step: evaluation
+  claims: n-c11
+  evidence: demo only pricing is common in enterprise; vendors like Sprout publish tiers
+  rival_explanation: 'Rivals may win self-serve small brands; Nectar may choose not to serve them; test: read rival
+    pricing pages'
+- gap: Consent and privacy rules for using brand customers consumer conversations in Nectar own outbound
+  affected_actor: Nectar GTM engineer and its customers
+  workflow_step: outbound design
+  claims: n-c03
+  evidence: not found in the sources searched (2 searches)
+  rival_explanation: 'unknown whether the data terms allow it; test: read the Data Processing Agreement and terms'
+- gap: Posting out of date versus company facts (over 30 million raised, Oura named)
+  affected_actor: candidate
+  workflow_step: research
+  claims: n-c16, n-c06
+  evidence: posting copy lags the company
+  rival_explanation: just stale copy; no product meaning

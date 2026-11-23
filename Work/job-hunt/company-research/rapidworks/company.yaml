@@ -1,0 +1,34 @@
+company: RapidWorks
+former_name: Rapid Applications Group (also called Rapid Apps); renamed to RapidWorks, announced January 2024
+domain: rapidworks.com
+checked: '2026-11-14'
+vertical: Vertical software for heavy equipment and site service companies (job management, dispatch, fleet maintenance, payments)
+review_status: first pass, no independent review
+identity_check:
+  result: Company identified from its own site. RapidWorks at rapidworks.com sells job management and dispatch software for heavy equipment service companies, Boston based. Matches the posting text, which names Rapid ERP, Visual Dispatch, CRO Software, Rapid Fleet and Rapid Payments.
+  other_companies_with_similar_names: RapDev (Boston, ServiceNow and DevOps services), RapidFort, RapidCanvas, Rapid Robotics, RapidAPI. None is this company. Several funding search hits belonged to these, so funding claims were checked against RapidWorks news pages.
+facts:
+- id: rw-01
+  fact: Sells a platform for heavy equipment and site service operators across concrete pumping, crane rental, drilling and boring, hauling, hydrovac excavation, portable sanitation, roll-off, septic and grease, scrap and recycling, traffic control and waste management. Products named in the site menu are RapidWorks Platform (Rapid enterprise resource planning), CRO Software, Visual Dispatch, Rapid Fleet Maintenance, Rapid Payments, a mobile app and Rapid Service Request.
+  label: claimed, rapidworks.com home page read 2026-11-14
+- id: rw-02
+  fact: Home page claims 700 plus customers and 11 million plus jobs booked and managed each year. Named customers include Ground Breakers Hydrovac, Atlas Crane, CF&T Concrete Pumping, Davis Crane, Brundage Bone and GRACO Enterprises. Customer quote from Davis Crane. Support phone numbers for the United States, United Kingdom and Australia.
+  label: claimed, company page
+- id: rw-03
+  fact: Pricing page lists no prices. It says user based pricing and asks for a custom quote; modules listed include scheduling and dispatching, job tracking, invoicing, electronic job tickets, telematics, maintenance, time sheets and analytics.
+  label: observed, rapidworks.com/pricing read 2026-11-14
+- id: rw-04
+  fact: Funding. Growth equity round announced 2023-08-02 on the company news page, led by Wavecrest Growth Partners with MassMutual Ventures, amount not disclosed. October 2025 acquisition press release says both investors increased their investment. Third party databases (PitchBook, CB Insights) show 3.75 million dollars raised in total. No source found calls it a Series A of 3.75 million dollars.
+  label: observed for the 2023 round and 2025 follow on (company pages); the 3.75 million figure is a third party total, not a round
+- id: rw-05
+  fact: Headcount conflict. Posting record says 75; Built In Boston says 103; MassMutual Ventures board says 11 to 50. The 11 to 50 board also says founded 2023, a different founding year from Built In (2010) and PitchBook (2002); 2023 matches the year of the financing and rename, not the company founding.
+  label: conflict, see claims rw-c05
+- id: rw-06
+  fact: Leadership. Chief executive Tim Curran appointed September 2023; Matt DePaolis appointed president (date not read); Jim Lynch joined the board; co-founder Matthew Bullis named in the 2023 financing release.
+  label: claimed, company news titles and search extracts; individual pages not all read
+- id: rw-07
+  fact: Acquisitions. FleetCommand (fleet maintenance software), January 2025; CRO Software (waste management and recycling software, founded 2013, 300 customers), 2025-10-01; Visual Dispatch (crane operations software) also acquired earlier. Rapid Payments launched January 2026.
+  label: claimed, company news pages and a PR Newswire copy (CRO page read in full; others titles and search extracts)
+- id: rw-08
+  fact: Headquarters Boston, Massachusetts (262 Washington Street per several directories). Workplace described as hybrid with many remote employees (Built In).
+  label: third party claim

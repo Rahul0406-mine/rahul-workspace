@@ -1,0 +1,123 @@
+TITLE: Edition 028: GTM Engineer Jobs
+DATE: 2026-11-04
+URL: https://shortlistgtm.substack.com/p/edition-028-gtm-engineer-jobs
+AUDIENCE: everyone
+
+
+24 new roles · 9 disclose compensation · 9 are remote
+Every net-new GTM engineering role since our  [https://shortlistgtm.substack.com/p/edition-027-gtm-engineer-jobs] last edition
+ went out on Sunday, curated by hand: five worth a closer look up top, then the complete roundup organized by the work they own.
+Hiring a GTM engineer?
+ The Shortlist is run by  [https://gtmengineersearch.com] GTM Engineer Search
+. We help companies define the role they actually need and meet a vetted shortlist within 14 days — technical assessments and a 90-day retention guarantee included.
+Every new GTM engineering role, every Wednesday and Sunday — curated by hand. Subscribe free to get the next edition in your inbox.
+GTM engineers are inheriting the agents
+In six of this edition's roles, the agents already exist. Besides building new ones, the GTM engineer is hired to audit what the existing agents produce, decide which prototypes survive, and set what each agent is allowed to touch.
+My read is that a lot of GTM teams spent the past year spinning up agents fast, and now they live with the sprawl: overlapping prototypes, thin guardrails, and nobody clearly accountable when an agent gets something wrong. The GTM engineers hired today walk into that environment, and keeping the existing agents honest is becoming part of the job.
+Now, the five roles worth a closer look this edition.
+Highlighted roles
+ [https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007] Director, GTM AI Engineering
+ @  [https://samsara.com] Samsara
+ · 
+$182K–$325K base (United States)
+ · Remote — US · Director · Hands-on GTM AI platform and agent engineering leader
+Samsara's new director spends "about 70%" of the job building and owns one shared GTM AI platform, whose MCP and SDK contracts let Salesforce, Slack, desktop and Claude plugins use "one set of governed capabilities." The role also sets model routing across vendors and per-user spend limits, and runs agent evals in production as well as in development.
+ [https://synd.io/careers/?gh_jid=6241578004] GTM AI Builder
+ @  [https://synd.io] Syndio
+ ($50M Series C / Investors: Voyager Capital, Anita Lynch) · 
+$130K–$170K salary (United States)
+ · Remote — US · AI-native internal revenue product builder
+Syndio says the market version of a GTM engineer "feeds the funnel," so it titled this role differently and calls it "closer to a founding product engineer for the revenue org." Agents already run recurring revenue work in production, and the builder improves them with Claude Code, checks the results "against the live system, not against what the model claims it did," and is judged on whether people adopt what ships.
+ [https://job.lumapps.com/jobs/8640787-senior-gtm-ai-engineer-revops] Senior GTM AI Engineer, RevOps
+ @  [https://lumapps.com] LumApps
+ (Private equity / Investors: Bridgepoint) · Tassin-la-Demi-Lune, France · Senior · GTM AI and RevOps automation engineer
+LumApps' engineer builds GTM agents and micro-apps on the company's own LumApps Agent Platform, and writes the middleware that connects Salesforce, HubSpot, Planhat and Outreach to it under OAuth, SAML and OIDC standards. Patterns that repeat across GTM teams go back into LumApps' core engineering stack as reusable "Vertical Packs."
+ [https://jobs.ashbyhq.com/Nash/9d8d5ebb-f2f4-483c-b1a6-0ffe0e3e9805] GTM Engineer
+ @  [https://nash.ai] Nash
+ ($20M Series A / Investors: Rackhouse Venture Capital, Y Combinator) · Remote — US · AI GTM systems and outbound automation engineer
+Nash sells an autonomic logistics platform and wants its go-to-market to run the same way: "a signal comes in, an agent decides what to do with it," and every outcome writes back to improve the next decision. Its internal GTM OS is already in production, so this engineer owns the account context the agents rely on (entity resolution, freshness, provenance) and holds the system to a bar where it "reports its own failures before a rep finds them."
+ [https://jobs.lever.co/iru/7953e8ff-75df-4766-ad65-fbb4968b4a4c] Senior Manager, GTM Engineering
+ @  [https://iru.com] Iru
+ ($100M Series D / Investors: General Catalyst) · Miami, FL · Manager · Hands-on GTM systems engineering manager for quote-to-cash
+Candidates for Iru's GTM engineering lead go through "the same technical interviews as our senior R&D engineers," and the team owns quote to subscription across CPQ, HubSpot and Stripe, with metric calculations kept in reviewed, versioned code. The posting also spells out the boundary with Finance, which owns collections, revenue recognition and the close, while GTM engineering owns "the systems that feed them accurate data."
+New roles
+Pipeline & growth systems
+ [https://jobs.ashbyhq.com/Nango/b75bf05a-6f97-4ddf-ac91-d036163110d4] GTM Engineer (Founding)
+ @  [https://nango.dev] Nango
+ ($4.5M Seed / Investors: Gradient, Horizon) · 
+$150K–$225K
+ · San Francisco, CA · Full-stack growth engineering builder for B2B SaaS
+ [https://jobs.ashbyhq.com/MotherDuck/20df87d4-bcb0-42d3-b302-7266fe0830da] Growth Marketer / GTM Engineer
+ @  [https://motherduck.com] MotherDuck
+ ($52.5M Series B / Investors: Zero Prime Ventures, Altimeter) · 
+$130K–$180K
+ · San Francisco, CA · Lifecycle marketing and growth automation builder
+ [https://jobs.ashbyhq.com/chainalysis-careers/5f4fdc58-82be-4e28-95ec-b3b04211cf01] Growth Go-to-Market Engineer
+ @  [https://chainalysis.com] Chainalysis
+ (Venture round / Investors: C1Fund, Hercules Capital) · 
+90K–155K
+ · Remote — US · AI-powered outbound and growth workflow builder
+ [https://jobs.ashbyhq.com/ciridae/7d44aeaa-f41d-4060-8769-7622c3fdc1e8] GTM Engineer
+ @  [https://ciridae.com] Ciridae
+ · San Francisco, CA · Outbound automation and agentic CRM builder
+ [https://www.ff.tech/careers/gtm-engineer/] GTM Engineer - Clay
+ @  [https://ff.tech] FastForward
+ · Remote · Client-facing Clay and GTM automation systems builder
+ [https://techdome.keka.com/careers/jobdetails/168676] GTM Engineer (Paid Growth and Go-To-Market)
+ @  [https://techdome.io] Techdome
+ · Hyderabad or Indore, India · Paid growth and GTM performance marketer
+AI automation & internal tools
+ [https://ats.rippling.com/maplesoft/jobs/ca313024-62f3-4d2b-bf76-905b5e6aa5c7?source=LinkedIn] AI GTM and Automation Specialist
+ @  [https://maplesoft.com] Maplesoft
+ · 
+CA$55K–CA$70K salary
+ · Waterloo, ON · AI-driven GTM automation and workflow builder
+ [https://jobs.ashbyhq.com/kong/33442c96-802c-450c-8200-16bbdf911142] Forward Deployed Engineer, GTM
+ @  [https://konghq.com] Kong
+ ($175M Series E / Investors: CRV, Tiger Global Management) · Remote — California, US · AI-agent builder for GTM systems and workflows
+ [https://jobs.ashbyhq.com/checkout.com/69e77801-efff-411c-889e-900d8b3b3ab5] Manager, GTM Engineer
+ @  [https://checkout.com] Checkout.com
+ (Venture round) · London, UK · Manager · AI-assisted marketing workflow and agent builder
+ [https://jobs.efficy.com/jobs/8610496-gtm-engineer-saas] GTM Engineer - SaaS
+ @  [https://efficy.com] Efficy
+ · Paris, France or Brussels, Belgium · AI-driven GTM automation builder across RevOps
+ [https://www.linkedin.com/jobs/view/4483990712] AI GTM Automation Lead - Revenue Tools Architect
+ @  [https://sttrinity.com.au] St Trinity Property Group
+ · Davao City, Philippines · AI-powered GTM automation and revenue tools architect
+ [https://www.linkedin.com/jobs/view/4484398256] AI-Driven GTM Automation Engineer
+ @  [https://sttrinity.com.au] St Trinity Property Group
+ · Davao City, Philippines · AI-driven GTM automation and data-pipeline builder
+Revenue architecture, data & leadership
+ [https://jobs.ashbyhq.com/scribe/ce76fdea-cfe1-49fa-910b-ad0a1e7a647f] Staff Analytics Engineer, GTM
+ @  [https://scribe.com] Scribe
+ ($75M Series C / Investors: New York Life Ventures, Morado Ventures) · 
+$200K–$250K
+ · San Francisco, CA · Staff · GTM analytics engineering and revenue data builder
+ [https://www.zoominfo.com/careers?gh_jid=8903581002] Senior GTM Engineer (Professional Services)
+ @  [https://zoominfo.com] ZoomInfo
+ · 
+$109K–$171K base (United States)
+ · Waltham, MA · Senior · Enterprise GTM transformation consultant and solution architect
+ [https://careers.kula.ai/invoca/66064-senior-gtm-ai-architect] Senior GTM AI Architect
+ @  [https://invoca.com] Invoca
+ ($83M Series F / Investors: Kingfisher Investment Advisors, Hollyport Capital) · 
+$130K–$165K base
+ · Remote — US (select metros) · Senior · GTM data architecture and enrichment builder
+ [https://careers.factorialhr.com/job_posting/gtm-ops-manager-331528] GTM Ops Manager
+ @  [https://factorialhr.com] Factorial
+ ($150M Series D / Investors: General Catalyst, Atomico) · Barcelona, Spain · Manager · Hands-on GTM systems and AI automation manager
+ [https://jobs.lever.co/findem/b94bb3a2-5f97-4225-9f58-7f6bf67bf5a5] GTM Systems Manager(US Shift)
+ @  [https://findem.ai] Findem
+ ($36M Series C / Investors: Four Rivers Group, Harmony Partners) · Bangalore, India · Salesforce and AI-driven GTM systems operator
+ [https://jobs.ashbyhq.com/roboflow/687549b2-b4b3-49ee-9e05-f0393e669db4] GTM Systems Engineer
+ @  [https://roboflow.com] Roboflow
+ ($40M Series B / Investors: Amjad Masad, Guillermo Rauch) · New York, NY, San Francisco, CA or Remote — US · Salesforce and AI-powered GTM systems builder
+ [https://recruiting.paylocity.com/Recruiting/Jobs/Details/4627362] Director of Growth and GTM Operations
+ @  [https://itential.com] Itential
+ ($20M Series B / Investors: Elsewhere Partners) · Remote — US · Director · Agentic GTM growth and operations leader
+Hiring a GTM engineer?
+ The Shortlist is run by  [https://gtmengineersearch.com] GTM Engineer Search
+. We help companies define the role they actually need and meet a vetted shortlist within 14 days — technical assessments and a 90-day retention guarantee included.
+Want your open role featured in a future edition? Email joe@gtmengineersearch.com.
+And if this edition was useful, forward it to someone hiring or job-hunting in GTM.
+ [https://shortlistgtm.substack.com/?gtme=gtme-issue:dbe21151-80a3-4afb-9c40-80b0c3bb470c] ​

@@ -1,0 +1,24 @@
+checked: '2026-11-14'
+note: 'Free WebSearch and WebFetch only; no Tavily credits spent. The page reader returns summaries produced by a small model, so quotes are as reported by the reader, not verified against raw HTML. read = page opened; excerpt = search result text only; not reached = not opened.'
+sources:
+- {id: fs-01, url: 'https://www.ff.tech/', what: homepage, state: read}
+- {id: fs-02, url: 'https://www.ff.tech/about/', what: about page, state: read}
+- {id: fs-03, url: 'https://www.ff.tech/services/', what: services and engagement model, state: read}
+- {id: fs-04, url: 'https://www.ff.tech/careers/', what: careers page with four roles and culture, state: read}
+- {id: fs-05, url: 'https://www.ff.tech/careers/gtm-engineer/', what: the posting, state: read (summary); full wording from retained feed record}
+- {id: fs-06, url: 'https://www.ff.tech/security/', what: security page, state: read}
+- {id: fs-07, url: 'https://www.ff.tech/resources/', what: blog index, nine posts, 2026-04-01 to 2026-11-12, state: read}
+- {id: fs-08, url: 'https://www.ff.tech/blog/signal-based-outbound-podcast-signals/', what: Blue Zones case post 2026-11-05, state: read}
+- {id: fs-09, url: 'https://www.ff.tech/blog/introducing-fastforward/', what: launch post 2026-04-01, state: read}
+- {id: fs-10, url: 'https://www.ff.tech/sitemap.xml', what: sitemap index, state: read}
+- {id: fs-11, url: 'https://www.clay.com/experts/partner/fastforward', what: Clay solutions partner listing, state: read}
+- {id: fs-12, url: 'https://community.clay.com/x/share-jobs/msg_I11nD5qiN4ga/we-are-hiring-for-a-vp-of-services-at-fastforward', what: Clay community hiring post for vice president of services, 2026-10-12, state: read}
+- {id: fs-13, url: 'https://www.joinvalley.co/blog/best-gtm-engineering-agencies-2026', what: rival agency comparison with prices, state: read; FastForward not mentioned}
+- {id: fs-14, url: 'https://www.salesforge.ai/blog/clay-agencies', what: Clay agency list by a tool vendor, state: excerpt}
+- {id: fs-15, url: 'https://europeanbusinessmagazine.com/best-clay-agencies/', what: Clay agency list, state: excerpt}
+- {id: fs-16, url: 'https://understoryagency.com/blog/best-gtm-engineering-agencies', what: agency self-published list, state: excerpt}
+- {id: fs-17, url: 'https://leadmagic.io/blog/clay-agency-data-costs', what: Clay agency data cost article, state: excerpt}
+- {id: fs-18, url: 'https://community.clay.com/x/general/msg_XQYtcfdRGaHe/typical-pricing-and-rates-for-gtm-engineering-serv', what: Clay community pricing thread, state: excerpt}
+- {id: fs-19, url: 'https://www.svb.com/news/client-news/fastforward.ai-raises-$8-million-seed-round-to-develop-the-mobile-industrys-most-innovative-social-media-automation-platform/', what: a different company named fastforward.ai, used only to rule it out, state: excerpt}
+- {id: fs-20, url: 'https://www.clay.com/blog/gtm-engineering', what: Clay blog on GTM engineering, state: excerpt}
+not_reached: 'LinkedIn company page and the vice president of services job post (LinkedIn blocks readers); LinkedIn posts by the three leaders; the individual blog posts other than two; the Blue Zones client side; Clutch, G2 and Glassdoor (no hits in search); Reddit and Hacker News (no hits); Crunchbase and PitchBook for this firm (no entry found); state business registry for the legal entity; the full text of the posting as raw HTML; the careers contract role pages; Clay partner program tier rules; the other Clay agency pages for pricing.'

@@ -1,0 +1,48 @@
+checked: '2026-11-15T15:50:04'
+problems:
+- id: problem-1
+  rank: 1
+  problem: Identity and semantic inconsistency may misdirect audiences
+  size: 5
+  impact: 5
+  score: 10
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The retained role centers on fragmented data and reusable business definitions. If joins misidentify
+    accounts, the core customer data path is exposed and correcting it could improve multiple commercial outcomes.
+  competing_explanation: Enterprise governance may already control this; the hire adds scale.
+  disproving_test: Test representative account-contact joins and metric definitions against adjudicated records.
+  baseline: unknown
+  source: https://careers.konicaminoltaus.com/careers-home/jobs/14419
+- id: problem-2
+  rank: 2
+  problem: Scoring without outcome feedback may prioritize the wrong accounts
+  size: 4
+  impact: 4
+  score: 8
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The role asks for back-testing and monitoring. If thresholds drift, marketing and sales could misallocate
+    effort across several stages.
+  competing_explanation: Existing models may already be calibrated and monitored.
+  disproving_test: Compare historical score cohorts to outcomes while controlling for sales exposure.
+  baseline: unknown
+  source: https://careers.konicaminoltaus.com/careers-home/jobs/14419
+- id: problem-3
+  rank: 3
+  problem: Cross-sell audiences may breach eligibility or duplicate contacts
+  size: 4
+  impact: 4
+  score: 8
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The retained description spans products and channel activation. A flawed rule could affect several
+    product motions and customer experience.
+  competing_explanation: Existing exclusions may already be effective.
+  disproving_test: Replay audience construction with known exclusions and account hierarchies.
+  baseline: unknown
+  source: https://careers.konicaminoltaus.com/careers-home/jobs/14419
+selection: 'A governed audience and scoring data product: version account-contact identity rules, semantic definitions,
+  eligibility and exclusion logic; retain lineage from source to activated audience; back-test scores on time-separated
+  outcomes; monitor coverage, drift and sales adoption with reasoned actions. This needs enterprise data access
+  and ownership agreements; public or synthetic data tests software behavior only.'
+permission: Conditional proposals only; no implementation authorized.
+fit: Rahul has no employment or internship record and basic assisted coding. Assistant-generated demonstration is
+  not evidence of his own commercial results.

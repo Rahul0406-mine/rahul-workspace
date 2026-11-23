@@ -1,0 +1,45 @@
+checked: "2026-11-19"
+limit: "Competitor facts here are researcher background knowledge, not fetched this run; treat as inferred and verify before use. Pricing not verified."
+note: "United World Telecom sells international and toll-free numbers with forwarding and local 2-way voice, a number and carrier service more than a developer platform."
+competitors:
+  - name: "Twilio"
+    kind: "developer voice and messaging platform, very large"
+    overlap: "international numbers and SIP trunking"
+    label: inferred
+  - name: "Telnyx"
+    kind: "carrier-owned voice and number platform"
+    overlap: "numbers in many countries, SIP, programmable voice"
+    label: inferred
+  - name: "Bandwidth"
+    kind: "US carrier and voice platform"
+    overlap: "numbers and trunking, mainly US"
+    label: inferred
+  - name: "Plivo"
+    kind: "cloud communications platform"
+    overlap: "numbers and voice API"
+    label: inferred
+  - name: "Vonage"
+    kind: "communications platform"
+    overlap: "business voice and numbers"
+    label: inferred
+  - name: "Sinch"
+    kind: "communications platform with voice carrier assets"
+    overlap: "voice and numbers"
+    label: inferred
+  - name: "Zoom Phone"
+    kind: "business phone in a meeting suite"
+    overlap: "business phone numbers; one Trustpilot reviewer moved to it"
+    label: "observed in one review, otherwise inferred"
+  - name: "CallHippo"
+    kind: "virtual phone system for sales teams"
+    overlap: "virtual numbers in many countries"
+    label: inferred
+  - name: "Global Call Forwarding"
+    kind: "international forwarding numbers"
+    overlap: "appears linked to the same company (globalcallforwarding.com appeared in search results); link not verified"
+    label: inferred
+  - name: "Phone.com and similar virtual phone providers"
+    kind: "small business phone"
+    overlap: "numbers and forwarding"
+    label: inferred
+position_read: "Small, long standing specialist against very large platforms. Claimed edge: no contract, 160+ countries, local presence numbers. Inferred."

@@ -1,0 +1,36 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions. No independent reviewer ran this; the same researcher attacked each point.
+tests:
+- conclusion: imago images and imago stock and people are the same business
+  attack_round_one: The two names could be unrelated firms with similar names.
+  evidence: The company legal notice names both entities as the operators of IMAGO; the join.com page for imago-images shows the employer as imago stock & people GmbH; the register extracts give one address for both.
+  attack_round_two: The legal notice was read only as a search extract.
+  evidence_two: Two further pages (the magazine legal notice and the privacy policy extract) repeat the same two entities.
+  result: holds
+- conclusion: The role is live
+  attack_round_one: Apply buttons can remain on closed postings.
+  evidence: No closed notice, the company page and the board both list it, but the form was not opened.
+  attack_round_two: Board copies can be stale.
+  evidence_two: The two employer pages show the live edited text, which the board copy lacks.
+  result: holds with caveat, form not opened
+- conclusion: The suspect record is a duplicate, not a second employer
+  attack_round_one: The wording differs, which could mean two roles.
+  evidence: Differences are small edits to the same text and the same reporting line; the join.com address slug still carries the old title.
+  attack_round_two: Two separate hires for the same title would be unusual given the first and only wording.
+  evidence_two: The posting says first and only GTM Engineer.
+  result: holds
+- conclusion: The scope is too wide for one hire
+  attack_round_one: Wide scope is normal for a first hire at a small firm.
+  evidence: Several companies ask the same; no proof of overload.
+  attack_round_two: IMAGO may have a revenue operations specialist to share work.
+  evidence_two: The posting names one.
+  result: survives narrowed, a question to ask not a defect
+- conclusion: IMAGO is a niche player, not a leader
+  attack_round_one: The regulator may understate a German market leader.
+  evidence: The regulator report is about the United Kingdom editorial market; IMAGO claims to be Germany leading independent agency.
+  attack_round_two: Revenue is unknown so size cannot be checked.
+  evidence_two: No reliable figure found.
+  result: narrowed, niche in the United Kingdom, stronger in German speaking countries (claimed)
+- conclusion: This is worth pursuing for Rahul
+  attack: Onsite Berlin, German language is nice to have, two or more years asked, and visa or relocation support is not stated.
+  result: location alone does not reject. The two year experience line and relocation are real obstacles; status stays a research case needing clarification. India eligibility unknown.

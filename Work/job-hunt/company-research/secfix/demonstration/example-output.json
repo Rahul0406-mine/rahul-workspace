@@ -1,0 +1,75 @@
+{
+  "accounts": [
+    {
+      "domain": "alpha.example",
+      "decision": "review now",
+      "reason": "Explicit enterprise security request in synthetic evidence",
+      "owner": "review owner",
+      "event_id": "enterprise-request",
+      "observed_at": "2026-11-10",
+      "source_url": "https://evidence.example/alpha"
+    },
+    {
+      "domain": "beta.example",
+      "decision": "watch",
+      "reason": "No explicit enterprise security request; funding alone is insufficient",
+      "owner": null,
+      "event_id": "funding-only",
+      "observed_at": "2026-11-09",
+      "source_url": "https://evidence.example/beta"
+    },
+    {
+      "domain": "delta.example",
+      "decision": "needs review",
+      "reason": "Evidence older than demonstration freshness window",
+      "owner": null,
+      "event_id": "stale-evidence",
+      "observed_at": "2026-07-01",
+      "source_url": "https://evidence.example/delta"
+    },
+    {
+      "domain": "epsilon.example",
+      "decision": "suppressed",
+      "reason": "Suppression flag requires no sales assignment",
+      "owner": null,
+      "event_id": "suppressed-account",
+      "observed_at": "2026-11-10",
+      "source_url": "https://evidence.example/epsilon"
+    },
+    {
+      "domain": "gamma.example",
+      "decision": "needs review",
+      "reason": "Evidence text and source reference required",
+      "owner": null,
+      "event_id": "missing-source",
+      "observed_at": "2026-11-09",
+      "source_url": ""
+    },
+    {
+      "domain": "subsidiary.alpha.example",
+      "decision": "watch",
+      "reason": "No explicit enterprise security request; funding alone is insufficient",
+      "owner": null,
+      "event_id": "distinct-subsidiary",
+      "observed_at": "2026-11-10",
+      "source_url": "https://evidence.example/subsidiary"
+    }
+  ],
+  "assignments": [
+    {
+      "domain": "alpha.example",
+      "owner": "review owner",
+      "event_id": "enterprise-request"
+    }
+  ],
+  "outbox": [
+    {
+      "event_id": "enterprise-request",
+      "domain": "alpha.example",
+      "owner": "review owner",
+      "status": "delivered",
+      "attempts": 1,
+      "last_error": null
+    }
+  ]
+}

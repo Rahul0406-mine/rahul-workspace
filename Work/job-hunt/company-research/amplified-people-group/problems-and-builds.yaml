@@ -1,0 +1,6 @@
+checked: '2026-11-14'
+status: 'conditional proposals only; the role duties are unread, so no build is tied to the job (decision 237 ranking by size and impact).'
+builds:
+- {problem: af-01, build: 'Shared client and candidate relationship map across the four brands, one view of venture portfolio companies and who at the group knows them', evidence_needed: 'Role duties; whether the group already uses a customer system', ranked: 1}
+- {problem: af-03, build: 'Cross-sell trigger list: when a Foundation Partners client raises funding or hires engineers, suggest an AI and engineering search conversation', evidence_needed: 'Client overlap between brands', ranked: 2}
+- {problem: af-05, build: 'No build. Verify the role first.', ranked: 3}

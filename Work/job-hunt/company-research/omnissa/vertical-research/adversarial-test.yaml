@@ -1,0 +1,35 @@
+checked: '2026-11-14'
+purpose: Try to break the conclusions before relying on them. No independent reviewer ran this; the same researcher tried to disprove each point.
+tests:
+- conclusion: The role is live
+  attack: The apply flag may stay on after hiring stops, or the data may be cached
+  result: Queried live on 2026-11-14, canApply true, appears in the board search list with 17 days posted. The application form was not opened and no applicant count was seen, so real hiring intent is not certified.
+  status: holds for page presence only
+- conclusion: The role is remote in the United States
+  attack: Posting text may be copied while Atlanta is the real home
+  result: Text says Anywhere US/Remote, and the requisition lists six remote locations beside the Atlanta office. Practice for an Atlanta hire could differ.
+  status: holds
+- conclusion: Founding means first in a function inside a large company, not a startup
+  attack: The employer may use the title for a small separate unit
+  result: The posting claims "scale of an established global business" and the company is 4,000 people on its own pages. The 4,000 figure is two years old, though a 2026 careers page repeats it.
+  status: holds
+- conclusion: The headcount 3,352 is wrong
+  attack: The company figure may be the inflated one, since it was copied from launch day
+  result: 4,000 appears on the careers page in 2026, but might never have been updated. 3,352 has no source. Neither is verified.
+  status: both unverified, company figure preferred with caveat
+- conclusion: The three leadership moves are linked
+  attack: Coincidence; the vice president and founding roles may have been planned before the new chief executive officer
+  result: Dates only show proximity. A requisition takes weeks and the founding role could predate Singh. No source links them.
+  status: weakened, kept as hypothesis only
+- conclusion: Install base churn risk is the biggest problem
+  attack: Gartner says switching is hard, so churn may be low; rivals' claims are marketing
+  result: True, no churn data exists. The risk ranks high because of size (26,000 customers, over 1.5 billion dollars recurring revenue) and price adjustments, not because churn is proven. Rank kept, labelled conditional.
+  status: holds, conditional
+- conclusion: A first build on renewal and expansion signals suits the role
+  attack: The posting lists many equal duties; renewal signals may not be a priority
+  result: The posting names "expansion, renewal and customer success signals" explicitly but lists account sourcing first. Priority unknown.
+  status: holds, needs the interview to confirm
+- conclusion: Rahul should not rule this role out for experience alone
+  attack: Five years is stated and "equivalent experience" only applies to the degree
+  result: The bar is real and Rahul has none of it; the workspace rule says tag and judge by responsibilities, not reject. The study is still useful for content and the build. Application is Rahul's decision.
+  status: holds, flagged as a stretch

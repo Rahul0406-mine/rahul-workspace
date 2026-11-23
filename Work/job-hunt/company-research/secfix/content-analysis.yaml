@@ -1,0 +1,40 @@
+company: secfix
+reviewed_on: '2026-11-12'
+role: Supporting evidence and gap record; current reading document is ../../master_docs/secfix.md
+source_notes: Building/company-master-docs/content/secfix-content.md
+source_note_status: Preserved collection notes; judgments corrected by this review where they overclaim.
+review_findings:
+- Customer stories already contain numbers; a blanket lack-of-numeric-proof claim contradicts the sample.
+- Blog audit guides address control owners; end-user content is not established as absent.
+- One visible X post, no Instagram posts and unwatched videos cannot establish retired channels.
+- Content assets do not establish a need to rebuild routing.
+commercial_results: Unknown; no traffic, signup, customer acquisition or revenue attribution supplied.
+source_notes_preserved: true
+channels:
+- channel: Blog and guides
+  sample: Evidence notes list ten full articles and a guide index
+  finding_and_limit: Specific audit guidance appears relevant to compliance leads and control owners. The October
+    date cluster cannot establish original publication cadence or how drafting was done
+- channel: Customer stories
+  sample: Seven stories reported in the notes; index reopened
+  finding_and_limit: Named examples include a claimed reduction of more than fifty percent in questionnaire time
+    and certification within two months. Numerical proof is present, but remains company-published and often undated
+- channel: Company LinkedIn
+  sample: Seven indexed post copies; live page blocked
+  finding_and_limit: Named events and audit partners fit a security-leader audience. Current cadence, originality
+    across the full feed and effectiveness are unverified
+- channel: Fabiola Munguia's LinkedIn
+  sample: Ten indexed post copies
+  finding_and_limit: Sample covers company milestones, hiring, leadership and partners. It supports an inference
+    of credibility and recruiting content; it does not measure buyer conversion
+- channel: X and Instagram
+  sample: One X post; no Instagram posts rendered
+  finding_and_limit: Insufficient evidence to call either channel retired or judge its current content
+- channel: YouTube
+  sample: Twenty-eight video listings; no videos watched
+  finding_and_limit: Tutorials, product walkthroughs and customer stories are visible formats. Content quality,
+    current completeness and commercial effect are not assessed
+missing_evidence:
+- Source-attributed visits, signups, qualified demand and commercial results
+- Complete current feeds where access or sampling was limited
+- Current ownership and internal workflow before any system-gap claim

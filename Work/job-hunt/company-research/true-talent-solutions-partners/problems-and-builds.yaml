@@ -1,0 +1,48 @@
+checked: '2026-11-15T15:50:04'
+problems:
+- id: problem-1
+  rank: 1
+  problem: Client delivery may fail to become a repeatable service
+  size: 4
+  impact: 4
+  score: 8
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The listing asks for reusable templates and playbooks. If bespoke work dominates, an important
+    service line could struggle to scale.
+  competing_explanation: Repeatable systems may already exist; the hire increases delivery capacity.
+  disproving_test: Identify the employer and compare delivery hours and outcomes across similar projects.
+  baseline: unknown
+  source: https://jobs.ashbyhq.com/true-talent-solutions-partners/84531c74-9b76-4a61-9d84-eb36a94d3b29
+- id: problem-2
+  rank: 2
+  problem: Client targeting may not connect to won-deal evidence
+  size: 4
+  impact: 4
+  score: 8
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The role calls for targeting from wins and transcripts. If evidence is weak, several customer campaigns
+    could be affected.
+  competing_explanation: The company may already have sound targeting methods.
+  disproving_test: Audit a sample of target choices against customer wins and rejection reasons.
+  baseline: unknown
+  source: https://jobs.ashbyhq.com/true-talent-solutions-partners/84531c74-9b76-4a61-9d84-eb36a94d3b29
+- id: problem-3
+  rank: 3
+  problem: Handoff between strategy and campaign delivery may lose context
+  size: 3
+  impact: 4
+  score: 7
+  evidence: inferred conditional mechanism, not demonstrated loss
+  score_reasons: The role crosses client calls, targeting and execution. If requirements are lost, one major service
+    stage may suffer.
+  competing_explanation: Existing account owners may already retain context.
+  disproving_test: Trace a client brief to campaign configuration and outcome review.
+  baseline: unknown
+  source: https://jobs.ashbyhq.com/true-talent-solutions-partners/84531c74-9b76-4a61-9d84-eb36a94d3b29
+selection: No company-specific build is justified yet. The employer identity is a necessary research dependency.
+  A conditional client-delivery evidence system could later connect brief, won-deal evidence, approved targeting,
+  campaign decisions and outcome reviews, but it must be redesigned around the actual employer and existing tools
+  before selection.
+permission: Conditional proposals only; no implementation authorized.
+fit: Rahul has no employment or internship record and basic assisted coding. Assistant-generated demonstration is
+  not evidence of his own commercial results.

@@ -1,0 +1,10 @@
+checked: "2026-11-19"
+files:
+  britesys-home.txt: "Text of https://www.britesys.com home page, tags stripped"
+  britesys-careers.txt: "Text of https://www.britesys.com/careers (links to the Zoho board)"
+  company_about.txt: "Text of https://www.britesys.com/company/about"
+  products_enlite.txt: "Text of https://www.britesys.com/products/enlite"
+  linkedin-posting.txt: "Guest page for the posting, full description, shows No longer accepting applications"
+  weekday-posting.txt: "Aggregator copy of the posting, partial"
+  zoho-openings.txt: "Titles on the live application board"
+not_saved: "Press pages (techpoint, prweb) were read through WebFetch summaries, not saved as full text"

@@ -1,0 +1,32 @@
+company: Checkr
+checked: '2026-11-19'
+role:
+  title: GTM Engineer
+  department: Marketing
+  requisition: R4242
+  posting_id: 'greenhouse 8246108'
+  apply_url: https://job-boards.greenhouse.io/checkr/jobs/8246108
+  title_class: core title (GTM Engineer); not marked founding or intern
+  first_published: '2026-10-20'
+  last_updated: '2026-11-10'
+locations: 'Denver, Colorado; Nashville, Tennessee; San Francisco, California'
+pay: 'San Francisco 130K to 153K, Denver 111K to 130K, Nashville 100K to 118K USD, labelled on-target earnings or base salary (the posting does not say which per location)'
+status_now:
+  open: true
+  evidence: 'Greenhouse board interface returned the posting with HTTP 200 on 2026-11-19, updated 2026-11-10; it is also in the 38 posting board listing. The apply form itself was not opened, so a hidden closure is not excluded.'
+  label: observed
+apply_page: 'The Greenhouse page is the apply page (same address as the posting). Form fields, questions and any assessment were not read.'
+remote_and_eligibility:
+  remote: 'no: the posting says individuals are expected to work from the office 3 or more days a week at the hub locations (hybrid). Corrected 2026-11-19 after review.'
+  india_eligibility: unknown, no source says
+  location_rule: location never rejects a role (workspace rule)
+requirements_quoted:
+- '3+ years in a GTM function (marketing, sales, RevOps, CS) with a background in B2B, B2G, or SaaS.'
+- 'Proficiency with CRMs and martech tools (e.g., Clay, HubSpot, Salesforce, Metabase, Gong).'
+- 'Hands-on experience with LLMs, low-code/no-code tools, and technical SEO/AEO.'
+tools_named: Clay, HubSpot, Salesforce, Metabase, Gong, webhooks, APIs
+blockers_for_rahul:
+- 'Asks for 3 or more years in a GTM function; Rahul has none. This is a real gap, stated as such, not a rejection.'
+- 'Hybrid, 3 or more office days a week; no India eligibility statement. Work authorisation in the United States unknown.'
+fit_notes:
+- 'The role mixes systems building (webhooks, attribution, AI workflows with human review) with campaign execution (email, nurture, deliverability). It sits in Marketing, with a government verification focus in the team description.'

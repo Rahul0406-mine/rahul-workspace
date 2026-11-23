@@ -1,0 +1,53 @@
+checked: '2026-11-19'
+claims:
+- id: uk-c01
+  claim: The role is open now
+  basis: probably open; LinkedIn shows over 200 applicants and no closed label on 2026-11-19; no company
+    careers page to confirm
+  evidence: observed, partial
+  source: s-06,s-10
+- id: uk-c02
+  claim: The role is remote from India or the US
+  basis: posting text says Remote (India & US) and remote first from India
+  evidence: observed
+  source: s-06
+- id: uk-c03
+  claim: UNKAPPED is a services agency, not a product company
+  basis: 'site and releases: engagements start with a paid readiness audit, delivered by embedded engineers'
+  evidence: observed
+  source: s-01,s-04
+- id: uk-c04
+  claim: Company launched in October 2026
+  basis: paid press releases dated 2026-10-12; blog posts begin November 2026; company is very young
+  evidence: claimed
+  source: s-03,s-04
+- id: uk-c05
+  claim: Company is bootstrapped
+  basis: stated in paid release; no funding database confirms
+  evidence: claimed
+  source: s-04
+- id: uk-c06
+  claim: Top 1 percent of Clay experts
+  basis: self claim, no ranking source
+  evidence: claimed, unverified
+  source: s-02
+- id: uk-c07
+  claim: Goal of 100 Indian enterprise audits by March 2027
+  basis: stated target in press release only
+  evidence: claimed
+  source: s-03
+- id: uk-c08
+  claim: Has paying clients
+  basis: no client names or testimonials found; home page numbers are sample data
+  evidence: unknown
+  source: s-01
+- id: uk-c09
+  claim: Pay for the role
+  basis: not stated anywhere read
+  evidence: unknown
+  source: s-06
+- id: uk-c10
+  claim: Bangalore team exists
+  basis: Bangalore dateline and Indian founder statement only; no address
+  evidence: inferred, weak
+  source: s-03

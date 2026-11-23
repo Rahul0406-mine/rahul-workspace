@@ -1,0 +1,26 @@
+checked: '2026-11-14'
+findings:
+- id: cb-f01
+  finding: The role is live and truly onsite in Toronto five days a week; it is not hybrid or remote. Location alone does not reject it, but it is a hard cost for Rahul.
+  label: observed
+- id: cb-f02
+  finding: The 46 million dollar Series A in the brief is not supported. A June 2026 company press release says no outside funding was ever raised and the chief executive hinted at operating like a venture backed company afterwards. Either a round closed after June that search missed, or the figure is wrong. Resolve before any application text mentions funding.
+  label: conflict, unknown
+- id: cb-f03
+  finding: The company is in a build the sales team phase. Ten of thirteen open roles are sales and growth in Toronto (Head of Sales, BDR manager, founding enterprise sellers, growth, partnerships, content, video). The GTM Engineer is one of a cluster of hires, so systems must serve many new sellers at once.
+  label: observed
+- id: cb-f04
+  finding: Chatbase grew almost entirely self-serve and organically (1 million dollars in 117 days, no paid marketing). The outbound and enterprise motion is new; the first GTM Engineer builds enrichment, scoring, routing and sequencing from nothing.
+  label: claimed
+- id: cb-f05
+  finding: The market is heavily funded (Sierra, Decagon, Fin) and increasingly priced by resolution. Chatbase prices by message credits, which reviewers say is opaque and drives billing complaints. This is a go to market problem a GTM Engineer can touch (usage data, pricing signals, handoff) but not fix alone.
+  label: inferred
+- id: cb-f06
+  finding: The company's own content attacks the resolution measurement gap ("Deflection vs Resolution") and publishes about two comparison and buyer guide posts a week; its search content is a major growth channel.
+  label: observed
+- id: cb-f07
+  finding: The requirement of 3+ years in GTM engineering, RevOps or growth engineering is the clearest gap; the code bar (APIs and scripts) is lower than Nango's.
+  label: observed requirement, inferred gap
+- id: cb-f08
+  finding: Public facts are inconsistent (headcount 18, 26, 32, 40; funding; headquarters San Francisco versus Toronto). The GTM stack will start with messy data about its own company.
+  label: observed

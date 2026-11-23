@@ -1,0 +1,141 @@
+checked: '2026-11-14'
+legend: Evidence type is observed, claimed or inferred (unknown where nothing found). Speaker and interest are given for statements.
+claims:
+  - id: sh-c01
+    statement: The GTM Engineer role is open and listed on the Ashby board on 2026-11-14, published 2026-11-10.
+    source: sh-s01
+    evidence: observed
+    limitation: Open on the board does not prove it is unfilled in the company's process.
+  - id: sh-c02
+    statement: Posting text says in person four days a week in New York City; the board field says hybrid with isRemote true.
+    source: sh-s01, sh-s02
+    evidence: observed
+    limitation: Conflict recorded, see sh-c02-conflict.
+  - id: sh-c02-conflict
+    statement: Conflict joining sh-c02 text (four days in person, based in NYC) and the board field (hybrid, remote true). The posting text is treated as the rule.
+    source: sh-s01
+    evidence: observed
+  - id: sh-c03
+    statement: Pay in the posting text is 160 to 180 thousand dollars plus 0.05 to 0.1 percent equity; the board shows no compensation.
+    source: sh-s02
+    evidence: claimed (employer)
+  - id: sh-c04
+    statement: The posting lists Clay as a customer and n8n in a product line; the stack is Python, NodeJS, NextJS, C++ and postgres. The posting record's tool list treats Clay and n8n as tools to use, which the text does not say.
+    source: sh-s02
+    evidence: observed
+  - id: sh-c05
+    statement: The company is Shade Inc at 734 Broadway, New York, selling cloud storage for video teams.
+    source: sh-s03
+    evidence: observed
+  - id: sh-c06
+    statement: The product mounts cloud storage like a local drive, streams files into editing software, adds artificial intelligence search, review and approval, client delivery, and claims to replace LucidLink, Frame.io and Iconik.
+    source: sh-s03
+    evidence: claimed (vendor)
+  - id: sh-c07
+    statement: Growth plan is 29.75 dollars per seat per month billed annually, up to 15 seats and 150 guests, 500 GB per seat; Enterprise is custom with unlimited seats.
+    source: sh-s04
+    evidence: observed (page); the 35 dollar figure has no stated billing term on the pricing page
+  - id: sh-c08
+    statement: TechCrunch in April 2026 reported pricing of 20 dollars per seat per month with 500 GB per seat.
+    source: sh-s07
+    evidence: claimed (press)
+  - id: sh-c08-conflict
+    statement: Conflict joining sh-c07 (29.75) and sh-c08 (20). Different dates (November versus April 2026), so a price change is plausible; not established.
+    source: sh-s04, sh-s07
+    evidence: inferred
+  - id: sh-c09
+    statement: Shade raised 14 million dollars led by Khosla Ventures, Construct Capital and Bling Capital, total about 20 million; the round closed in March 2026 and was announced 2026-04-21 or 2026-04-22.
+    source: sh-s07, sh-s08, sh-s09
+    evidence: claimed (company and press agree)
+  - id: sh-c10
+    statement: Neither the company blog nor TechCrunch names the round as Series A; some aggregators do.
+    source: sh-s07, sh-s09
+    evidence: observed (absence in two sources)
+  - id: sh-c11
+    statement: Founders are Brandon Fan (chief executive) and Emerson Dove (chief technology officer), friends since high school, started in 2024.
+    source: sh-s07, sh-s08
+    evidence: claimed
+  - id: sh-c11-conflict
+    statement: Conflict on founding year, joining sh-c11 (2024) with TechCrunch "nearly four-year-old" and CMSWire and Slashdot (2022).
+    source: sh-s07, sh-s12, sh-s22
+    evidence: observed (conflicting sources)
+  - id: sh-c12
+    statement: More than 60 million assets ingested in the last nine months, for unnamed large brands, agencies and sports organizations.
+    source: sh-s08, sh-s09
+    evidence: claimed (company)
+  - id: sh-c13
+    statement: Use of funds is user experience, search across images, video and text, custom objects linked to files with no-code workflows, and extensibility including an app store.
+    source: sh-s09
+    evidence: claimed
+  - id: sh-c14
+    statement: Custom Objects and Automations released 2026-06-29, with no-code connections to Slack, Notion, Asana, Linear, Airtable, HubSpot and Salesforce. The chief executive said "The storage isn't just where the work sits, it's where the work runs."
+    source: sh-s10
+    evidence: claimed (press release)
+  - id: sh-c15
+    statement: The academy documents a REST application programming interface, webhooks and a Model Context Protocol server; it does not name n8n or Zapier.
+    source: sh-s11
+    evidence: observed
+  - id: sh-c16
+    statement: Enterprise is sales-led with bucketed packages and volume discounts; small teams are self-serve with trials.
+    source: sh-s08, sh-s04
+    evidence: claimed
+  - id: sh-c17
+    statement: The posting claims growth of 150 percent quarter over quarter and 120 percent net revenue retention, customers Meta, The New York Times, Gruns, HelloFresh and Clay, and "thousands of hours of video and tens of millions of requests every day".
+    source: sh-s02
+    evidence: claimed (employer, undated, no base figures)
+  - id: sh-c18
+    statement: Posting says GTM "runs on great people and a patchwork of tools".
+    source: sh-s02
+    evidence: claimed (employer, verbatim speaker words)
+  - id: sh-c19
+    statement: A search summary of an October 2025 repost says Shade had 94 customers and projected 10 million dollars revenue the next year, and raised 5 million dollars.
+    source: sh-s13
+    evidence: claimed, snippet only, weak
+  - id: sh-c20
+    statement: The blog published a burst of comparison and pricing pages (about 13 posts on 2026-11-09 and 2026-11-10 and about 39 on 2026-11-05 per the fetch summary), authors not named.
+    source: sh-s05
+    evidence: observed (listing), counts are from a model summary and are approximate
+  - id: sh-c21
+    statement: Shade's own comparison page says "100,000+" customers with no support, while other sources report tens to low hundreds of customers.
+    source: sh-s18, sh-s13
+    evidence: claimed, conflicting
+  - id: sh-c21-conflict
+    statement: Conflict on customer scale joining sh-c21 (100,000 plus), sh-c19 (94 customers, October 2025). Different dates and definitions (users versus paying customers) may explain part of it.
+    source: sh-s18, sh-s13
+    evidence: inferred
+  - id: sh-c22
+    statement: The comparison page says Shade offers no bring-your-own storage; a search summary of the founder interview says customers can bring Wasabi, AWS or Google buckets.
+    source: sh-s18, sh-s13
+    evidence: claimed, conflicting
+  - id: sh-c23
+    statement: LucidLink pricing is 7 dollars per member (Starter) and 27 dollars per member (Business) per month annual, with shared storage pooled; Frame.io is 15 dollars (Pro) and 25 dollars (Team) per member per month; Iconik prices by user type and pay per use credits.
+    source: sh-s14, sh-s15, sh-s16
+    evidence: observed
+  - id: sh-c24
+    statement: Suite Studios sells cloud file streaming with a 14 day free trial and no public prices.
+    source: sh-s17
+    evidence: observed (page), claims are vendor claims
+  - id: sh-c25
+    statement: Memories.ai raised an 8 million dollar seed led by Susa Ventures; Poly raised an 8 million dollar seed led by Felicis. TechCrunch names both as rivals in AI video and file search.
+    source: sh-s07, sh-s19
+    evidence: claimed, snippet for funding
+  - id: sh-c26
+    statement: No independent customer review of Shade was found on G2, Capterra or Reddit in two searches. Not opened directly.
+    source: sh-s20
+    evidence: not found in the sources searched
+  - id: sh-c27
+    statement: Seven jobs are open on the board, of which three are sales (business development representative, account executive, account manager) plus the GTM Engineer, a Head of Finance, an HR and Recruiting Lead and a Design Generalist.
+    source: sh-s01
+    evidence: observed
+  - id: sh-c28
+    statement: India remote eligibility and United States work authorization are not stated anywhere read.
+    source: sh-s02
+    evidence: unknown
+  - id: sh-c29
+    statement: Case studies page lists seven customers with percentage claims and no baselines (Giard and Co, The James Agency, FieldWrk, Forager, Columbia University, Spellman Performance, Sky Elements); none of the posting's headline customers appears there.
+    source: sh-s06, sh-s02
+    evidence: observed (listing), claimed (results)
+  - id: sh-c30
+    statement: The company calls its design tenets minimal dependencies, monolith over microservices and building core fixes directly, which is the opposite of stacking bought tools.
+    source: sh-s02
+    evidence: claimed (employer)

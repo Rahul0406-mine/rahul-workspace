@@ -1,0 +1,59 @@
+checked: '2026-11-19'
+note: "Vertical is construction project controls. Named from third party lists; positioning notes are from list descriptions, not product testing. Hexagon appeared in no source read."
+competitors:
+  - name: Procore
+    type: direct, construction management platform
+    evidence: "observed in G2, TrustRadius, bryanboyer dossier; G2 calls it the best overall alternative; TrustRadius shows higher user rating than InEight on one feature score"
+    source: "s-06, s-07, s-08"
+  - name: Autodesk Forma (formerly Autodesk Construction Cloud)
+    type: direct, design and construction platform
+    evidence: "observed, G2 comparison pages and dossier"
+    source: "s-06, s-07"
+  - name: Oracle Aconex
+    type: direct, document and project delivery
+    evidence: "observed, G2 comparison, dossier; G2 ease of use 8.8 against InEight 7.9"
+    source: "s-06, s-07"
+  - name: Oracle Primavera
+    type: direct, scheduling and project controls
+    evidence: "observed, dossier and G2 comparison page title"
+    source: "s-06, s-07"
+  - name: Trimble ProjectSight and Viewpoint
+    type: direct, project management
+    evidence: "observed, G2 and rfp.wiki comparison (low confidence, generated)"
+    source: s-07
+  - name: Kahua
+    type: direct, owner and capital project platform
+    evidence: "observed, G2 comparison page title"
+    source: s-07
+  - name: Octave Sequence Enterprise (EcoSys)
+    type: adjacent, capital project cost and portfolio controls
+    evidence: "observed, G2 comparison page title"
+    source: s-07
+  - name: CMiC
+    type: adjacent, construction enterprise resource planning
+    evidence: "observed, TrustRadius comparison"
+    source: s-08
+  - name: HCSS
+    type: adjacent, heavy civil estimating and operations
+    evidence: "observed, TrustRadius comparison"
+    source: s-08
+  - name: PMWeb
+    type: direct, project management
+    evidence: "observed, SourceForge comparison"
+    source: s-08
+  - name: ALICE Technologies
+    type: adjacent, artificial intelligence scheduling optimisation, overlaps the BASIS style planning product
+    evidence: "observed, rfp.wiki comparison"
+    source: s-08
+  - name: Newforma Project Center
+    type: adjacent, document and project information
+    evidence: "observed, TrustRadius comparison"
+    source: s-08
+  - name: ConstructConnect
+    type: adjacent, bid management; also hiring a similar Senior GTM Software Engineer role (iCIMS posting seen in search)
+    evidence: "observed, TrustRadius comparison and search result"
+    source: s-08
+  - name: Hexagon
+    type: unverified
+    evidence: "no source read named it as an InEight competitor"
+    source: none

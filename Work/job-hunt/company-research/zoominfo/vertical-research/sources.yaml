@@ -1,0 +1,72 @@
+checked: '2026-11-14'
+sources:
+- id: s-01
+  url: https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs/8893345002?pay_transparency=true
+  read: full record and form questions, saved in raw/
+  type: primary, company hiring board
+- id: s-02
+  url: https://boards-api.greenhouse.io/v1/boards/zoominfo/jobs
+  read: full listing of 92 postings, saved raw/gh-zoominfo-board.json
+  type: primary
+- id: s-03
+  url: https://www.zoominfo.com/careers?gh_jid=8893345002
+  read: page shell saved, structured data confirms datePosted and employment type; team label and Apply button seen
+  type: primary
+- id: s-04
+  url: https://www.sec.gov/Archives/edgar/data/0001794515/000179451526000066/gtm-8kex991x20261104.htm
+  read: full release via fetch tool summary
+  type: primary, company filing
+- id: s-05
+  url: https://www.sec.gov/Archives/edgar/data/1794515/000179451526000012/zi-20251231.htm
+  read: first 100,000 of 322,632 characters via fetch tool summary (human capital, competition, risk factor headings); the rest not read
+  type: primary, company filing
+- id: s-06
+  url: https://www.zoominfo.com/labs
+  read: full page via fetch tool summary
+  type: company marketing
+- id: s-07
+  url: https://www.zoominfo.com/resources/from-b2b-data-to-gtm-intelligence
+  read: full page via fetch tool summary, no date on page
+  type: company marketing
+- id: s-08
+  url: https://pipeline.zoominfo.com/sales/gtm-engineer-hype
+  read: full page via fetch tool summary; updated 2026-07-07, author Florin Tatulea, GTM Engineer in Residence
+  type: company content, interested
+- id: s-09
+  url: https://pipeline.zoominfo.com/sales/gtm-studio-vs-clay
+  read: full page via fetch tool summary; updated 2026-05-30; contains internal table inconsistencies
+  type: company content, interested
+- id: s-10
+  url: https://thenextweb.com/news/zoominfo-beat-earnings-cut-600-jobs-and-lost-29-per-cent-of-its-stock-price-its-database-is-being-repriced-by-ai
+  read: full via fetch tool summary; published 2026-05-11
+  type: third party press
+- id: s-11
+  url: https://www.panabee.com/news/zoominfo-earnings-q3-2026-ended-2026-09-30
+  read: full via fetch tool summary; the page says it is AI generated and may contain errors
+  type: third party, weak
+- id: s-12
+  url: 'search excerpts of the sec.gov restructuring filing, finviz, marketbeat, barchart, stockstory and earningswhispers on 2026 results'
+  read: excerpts only
+  type: third party and filing excerpts
+- id: s-13
+  url: 'search excerpts from vendor comparison blogs: prospeo, abmatic, salesforge, datalane, deepline, syncgtm, factors, uplead, coffee'
+  read: excerpts only, not opened; all are sellers of alternatives
+  type: interested
+- id: s-14
+  url: https://university.clay.com/docs/zoominfo-integration
+  read: search excerpt only
+  type: company documentation (rival)
+- id: s-15
+  url: https://g2.com/products/gtm-studio-powered-by-zoominfo/implementation
+  read: search excerpt only
+  type: review site
+- id: s-16
+  url: https://gtm-studio-digest.pages.dev/newsletters/gtm-studio-edition-2
+  read: search excerpt only; unknown publisher
+  type: unverified third party
+not_reached:
+- Reddit, Hacker News, Glassdoor, Blind, LinkedIn and X posts by the chief executive, ZI Labs staff or the GTM Engineer in Residence
+- full G2, Gartner Peer Insights and Trustpilot pages
+- the rest of the annual report after character 100,000 and the third quarter earnings call transcript
+- the careers page employee benefits and interview process
+- any application started; no outreach drafted

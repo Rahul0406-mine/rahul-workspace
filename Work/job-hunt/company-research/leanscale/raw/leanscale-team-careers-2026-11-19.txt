@@ -1,0 +1,115 @@
+ Careers at LeanScale: GTM, RevOps and Client Roles Skip to content Services 
+ Our Team 
+ Case Studies 
+ Careers 
+ Partners 
+ Investors 
+ GTM Brain 
+ Jobs 
+ Connect To MCP Talk To Us 
+ Open menu Services 
+ Our Team 
+ Case Studies 
+ Partners 
+ Investors 
+ GTM Brain 
+ Careers 
+ Jobs 
+ Connect To MCP Talk To Us 
+ Careers 
+ Become the ultimate startup operator, builder, architect.
+ Looking to hire a GTM architect for your company rather than join us? Our architects design and build GTM systems for B2B SaaS teams.
+ Work inside the GTM systems of the fastest-growing B2B SaaS companies in the market, across four practices: RevOps, Marketing Ops, Growth Ops and FinOps. Fully remote across North America. Pay benchmarked through Pave. Most operators tell us they gain experience five to ten times faster here than they did in-house, because you are not working on one company’s stack, you are working on many.
+ Open Positions 
+ Be a part of an A+ team 
+ Join experienced &amp; passionate GTM experts. 
+ Collaborate with leaders across revenue organizations with 20+ years of experience. We value creativity, encourage innovation, and strive to nurture growth.
+ More About Us 
+ Anthony Enrico
+ Co-Founder &amp; Chief Executive Officer
+ Joe Zaghloul
+ Chief Operating Officer
+ Cameron Legge
+ Chief Customer Officer
+ Jake Toepel
+ Chief Technology Officer
+ Why join us 
+ Do the best work of your career, alongside people who actually care about your growth. 
+ You work in real systems, not in slide decks
+ You will be inside live Salesforce and HubSpot instances at companies between Series A and late stage, rebuilding the parts of a go-to-market operation that are actively breaking. Not producing recommendations for someone else to implement. Configuration, migration, data model design, reporting, documentation and enablement, shipped in cycles of four to twelve weeks. One client was up and running in 60 days.
+ AI-native, and we mean the tooling not the pitch
+ Every pod is backed by bespoke AI agents and playbooks built across hundreds of B2B SaaS deployments. You are not rebuilding the same lead-routing logic from scratch for the ninth time. You are starting from what already worked, adapting it, and adding what you learn back into the playbook for whoever runs the next one.
+ You see more stacks in a year than most operators see in five
+ In-house, you learn one company’s architecture deeply and slowly. Here you work across many, which is the actual mechanism behind gaining experience five to ten times faster. You will see what breaks at Series A, what breaks again at Series C, and which fixes hold. Our clients include companies backed by the biggest VCs in tech, and you work directly with their CROs, CMOs and RevOps leads rather than through an account manager.
+ Who we are 
+ Sales-led operators .
+ Partner with the team that knows what it takes to operate a world-class RevOps system.
+ Partner With Us 
+ What we actually offer .
+ Benchmarked through Pave means the band is set against real market data for your role and level, not against what the last person in the seat happened to accept.
+ Pay &amp; Benefits
+ Competitive Pay Benchmarked With Pave
+ Health, Vision, and Dental Insurance
+ 401k 3% Contributions (not just matched!)
+ Family &amp; Balance
+ Flexible PTO - Mandatory 2 Weeks off
+ Fully Remote Work Environment
+ Paternity and Maternity Leave
+ Growth
+ Quarterly Team Offsites
+ Stipends for Training &amp; Certifications
+ Professional Community Memberships
+ Gain experience five to ten times faster .
+ This is the claim we make most often and it is worth being specific about what is behind it. An operator in-house runs one stack, one data model, one set of processes, and gets one set of problems per year. Here you run several, in parallel, at companies at different stages. The compounding is in the variety, not in the hours. You also get a training stipend, quarterly offsites with the whole team, and direct access to leaders with 20+ years of experience across revenue organizations, rather than a manager two levels removed from the work.
+ FAQ 
+ Working at LeanScale: common questions
+ 01 What does a Client Engagement Director do at LeanScale?
+ The Client Engagement Director owns the relationship and the outcome for a set of client accounts. That means running the engagement rather than administering it: understanding what the client is trying to fix, making sure the pod is pointed at the right problem, holding the sequence and the commitments, and being the person the client’s CRO or Head of RevOps calls first. It is a client-facing operator role, not a pure account management one.
+ 02 Are these roles remote?
+ Yes. LeanScale is fully remote, with roles open across North America unless a listing states otherwise, and the team meets in person at quarterly offsites.
+ 03 What does “gain experience 5-10x faster” actually mean?
+ You work across many client stacks rather than one. An in-house operator sees one architecture and one year of its problems. Here you see several, at companies at different stages, in parallel. The compounding comes from the variety of systems you touch, not from working longer hours.
+ 04 Do I need agency experience?
+ No. Many of our operators come from in-house RevOps, Marketing Ops or sales operations roles. What matters is that you have done the work in a real system and can hold a client conversation about it.
+ 05 Which systems should I know?
+ Salesforce and HubSpot are the core. Beyond those, the stack varies by client and typically includes marketing automation, enrichment and outbound tooling, and the integration layer between them. Depth in one CRM plus a willingness to learn the rest is the right shape.
+ 06 What are the benefits?
+ Competitive pay benchmarked via Pave, health, vision and dental insurance, a 401k with 3 percent contributions, flexible PTO with a mandatory two-week minimum, fully remote work, paternity and maternity leave, quarterly team offsites, stipends for training and certifications, and professional community memberships.
+ 07 Who would I be working with?
+ The leadership team is Anthony Enrico (co-founder and CEO), Joe Zaghloul (COO), Cameron Legge (CCO) and Jake Toepel (CTO), leaders with 20+ years of experience across revenue organizations. Day to day you work in a pod with other operators and directly with client-side CROs, CMOs and RevOps leads.
+ 08 There is no role open that fits me. Should I still get in touch?
+ Yes. Send us what you have worked on and what you want to work on next. We hire ahead of listings more often than not.
+ Open roles 
+ Apply for one of our open roles.
+ Every role listed here is fully remote across North America unless the listing says otherwise. If nothing here fits and you are a GTM operator who thinks we should know you, tell us anyway.
+ Go-to-Market Engineer
+ Role objective 
+ You will be responsible for maintaining, customizing, and optimizing all Go-to-Market platforms while partnering closely with Architects. Although primarily behind-the-scenes, you will be customer-facing and a key part of relationship building across all of our engagements.
+ North America (Remote)
+ Apply Today (opens in new tab) 
+ The AI-native GTM Ops team for modern GTM
+ Hubspot
+ Clay
+ Salesforce
+ Claude
+ Discover
+ Home 
+ Services 
+ Solutions 
+ Case Studies 
+ Resources 
+ Company
+ About 
+ Careers 
+ Contact 
+ Resources
+ Playbooks 
+ RevOps docs 
+ YouTube 
+ GTM Jobs Board 
+ Socials
+ Explore AI Summary
+ © 2026 LeanScale. All rights reserved
+ Privacy Policy 
+ Terms of Service 
+ 

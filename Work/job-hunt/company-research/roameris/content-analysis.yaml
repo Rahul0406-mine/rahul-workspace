@@ -1,0 +1,13 @@
+checked: "2026-11-19"
+scope: "Only the company website was read. LinkedIn, X and the founder's posts were not reachable."
+observed:
+  - "One blog post, 'How Startups Can Find Niche Talent Through Focused Recruiting', dated 2026-08-15 (recruiting insights, August 2026). The insights page shows one excerpt."
+  - "The home page has a newsletter signup and a testimonials block."
+  - "X account roameris and a LinkedIn company page are linked from the site; their content is unknown."
+read:
+  - "Content volume is minimal; the site is a brochure. Topics are about the buyer (startups hiring niche talent), not about candidates."
+  - "No content about GTM engineers, outbound systems or sales hiring was seen."
+unknown:
+  - "Post cadence, engagement, whether the founder posts daily on LinkedIn, and whether the GTM Engineer role was announced there."
+next:
+  - "Read the LinkedIn company page and Saad Ali Khan's posts if a logged in view is available."

@@ -1,0 +1,28 @@
+# All fetched 2026-11-19. Fetch tool returns condensed text, not raw pages.
+- id: s-01
+  url: https://gigarev.com/careers/gtm-engineer/india
+  read: fully (two fetches); open, apply by email
+- id: s-02
+  url: https://gigarev.com
+  read: homepage text; identity, FAQ, services, clients
+- id: s-03
+  url: https://gigarev.com/platform
+  read: seven layers, eight agents, Command Center; no numbers
+- id: s-04
+  url: https://gigarev.com/case-studies
+  read: nine detailed stories and three overviews; no results, no dates
+- id: s-05
+  url: https://gigarev.com/careers
+  read: three roles, Bengaluru or Dubai, values, process
+- id: s-06
+  url: https://gigarev.com/resources
+  read: index of ten articles, undated
+- id: s-07
+  url: https://gigarev.com/resources/gtm-engineering-vs-revops
+  read: one article in full; no author, no date, no numbers
+- id: s-08
+  url: web search results "GigaRev" and agency queries (WebSearch)
+  read: excerpts only; Crunchbase gigarev page exists but fetch returned 403
+- id: s-09
+  url: https://mailshake.com/?p=18328 and https://zenabm.com/blog/best-gtm-engineering-agencies.md and others named in competitors-long-list.yaml
+  read: search excerpts only, not opened; vendor or agency authored, not independent

@@ -1,0 +1,29 @@
+findings:
+  - id: ny-f01
+    finding: "Nylon is a New Zealand legal and tax AI research company (formerly Law Cyborg), roughly 25 to 27 staff, over 2,000 firms claimed, raising a 20 million seed round."
+    claims: ["ny-01", "ny-03", "ny-04", "ny-05"]
+    evidence: "claimed"
+  - id: ny-f02
+    finding: "The role is open and onsite in Auckland, with an identical onsite GTM Engineer posting in Brighton; pay is not stated."
+    claims: ["ny-11"]
+    evidence: "observed"
+  - id: ny-f03
+    finding: "The posting asks for a note and links on one data or automation problem solved, which is a direct invitation for a proof of work in Clay, n8n and a CRM."
+    claims: ["ny-13"]
+    evidence: "observed"
+  - id: ny-f04
+    finding: "The stack is modern and concrete (Attio, Clay, n8n, Metabase), and the posting stresses data quality and consent across three privacy regimes, which is the compliance side of list building."
+    claims: ["ny-13"]
+    evidence: "observed"
+  - id: ny-f05
+    finding: "Work authorization is the main gate: right to work in New Zealand is required for the Auckland role and in the United Kingdom for the Brighton role. Neither mentions sponsorship."
+    claims: ["ny-11"]
+    evidence: "observed"
+  - id: ny-f06
+    finding: "Verified claims are weak independent evidence: the main accuracy number is company-run, and no independent customer review was found."
+    claims: ["ny-06"]
+    evidence: "claimed"
+  - id: ny-f07
+    finding: "Why a GTM Engineer now: money-backed expansion to the United Kingdom and United States with a go-to-market team of SDRs, demand generation and a Head of Go-to-Market."
+    claims: ["ny-16"]
+    evidence: "inferred"

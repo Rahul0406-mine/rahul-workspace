@@ -1,0 +1,4 @@
+checked: '2026-11-19'
+files:
+- current-postings-record.json: the saved posting record, copied unchanged
+note: Web pages were read through fetch summaries, not saved as raw files. Pages read are listed in vertical-research/sources.yaml.

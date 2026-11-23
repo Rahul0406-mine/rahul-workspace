@@ -1,0 +1,66 @@
+checked: '2026-11-14'
+claims:
+- id: pb-c01
+  claim: The GTM Engineer role is open now
+  evidence: observed, Gem board lists it 2026-11-14, first published 2026-11-03
+  source: s-01
+- id: pb-c02
+  claim: The role is hybrid with three fixed office days (Monday, Tuesday, Thursday) in downtown San Francisco, not remote
+  evidence: observed, board location type hybrid and posting text agree
+  source: s-01, s-15
+- id: pb-c03
+  claim: Base pay 150,000 to 180,000 dollars plus equity eligibility
+  evidence: observed
+  source: s-01
+- id: pb-c04
+  claim: Productboard sells product management software for product teams
+  evidence: observed, the company's own home page
+  source: s-03
+- id: pb-c05
+  claim: Spark, an agentic product system, was announced 2026-06-22 and several features are beta
+  evidence: observed on the company blog; the earlier October 2025 date is from an excerpt
+  source: s-05
+- id: pb-c06
+  claim: Pricing is per maker (minimum 5) with monthly AI credits, sales led, no listed dollar figures
+  evidence: observed
+  source: s-04
+- id: pb-c07
+  claim: The latest priced round is the 125 million dollar Series D of February 2022 at 1.725 billion dollars; total 262 million dollars
+  evidence: claimed by the company, read as excerpt; no newer round found
+  source: s-08
+- id: pb-c08
+  claim: More than 30 percent of staff were laid off in April 2026 as part of a move to an AI-only model
+  evidence: claimed by a news report quoting the chief executive; a second report says about one fifth (100 people)
+  source: s-07, s-09
+- id: pb-c09
+  claim: Current headcount is about 309
+  evidence: conflict; retained record says 309, trackers 240 to 340, a Czech report more than 350 before the cut; inferred about 245 or fewer after
+  source: s-07, s-10, s-15
+- id: pb-c10
+  claim: Customers include Autodesk, Zoom, Salesforce, Coca-Cola, Medtronic, Ubisoft
+  evidence: claimed, logos only
+  source: s-03
+- id: pb-c11
+  claim: G2 rating is about 4.3 from about 254 reviews; reporting is the most repeated complaint
+  evidence: claimed, excerpts
+  source: s-11
+- id: pb-c12
+  claim: Employee sentiment in 2026 is negative
+  evidence: claimed, anonymous, small sample, one source alleges review removal (unverified)
+  source: s-10
+- id: pb-c13
+  claim: The company is rebuilding go to market systems roles (marketing systems lead, AI customer success engineer, this role) after the cut
+  evidence: inferred from observed board listings dated September to November 2026
+  source: s-01
+- id: pb-c14
+  claim: Atlassian, Aha! and Linear are adding agent features aimed at the same discovery to delivery workflow
+  evidence: claimed, third party summaries and vendor pages, excerpts
+  source: s-13, s-14
+- id: pb-c15
+  claim: The role requires 3+ years within a GTM team
+  evidence: observed, posting text, though the same posting says many years are not necessary
+  source: s-01
+- id: pb-c16
+  claim: The role requires United States work authorization or sponsorship answer
+  evidence: observed in the retained form extraction of 2026-11-03; live form not re-read
+  source: s-15
