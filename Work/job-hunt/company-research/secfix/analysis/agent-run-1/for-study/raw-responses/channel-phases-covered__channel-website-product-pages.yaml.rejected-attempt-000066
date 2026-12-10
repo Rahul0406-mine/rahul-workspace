@@ -1,0 +1,135 @@
+job: "channel-phases-covered"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "channel-website-product-pages"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  channel: "channel-website-product-pages"
+execution_attempt: "attempt-000066"
+status: "partial"
+result:
+  coverage: "All five phases checked for the owned homepage and product pages channel. One phase (evaluation) is shown. Awareness, purchase, delivery and after sales are not shown for this channel; that does not mean they are absent from the business. The pricing page was inaccessible."
+  phases_covered:
+    awareness: "not shown"
+    evaluation: "shown"
+    purchase: "not shown"
+    delivery: "not shown"
+    after_sales: "not shown"
+  items:
+    - item_key: "phase-awareness"
+      text: "Awareness: the pages are not shown to be an acquisition source; an owned website does not prove customers arrive through it."
+      answer_type: "not public from the sources checked"
+      claim_numbers: []
+      outcome_references:
+        - job: "channels-listed"
+          run_item_key: "company"
+          result_item_key: "channel-website-product-pages"
+          study_version: "secfix-pilot-2026-11-30"
+      phase: "awareness"
+      mark: "not shown"
+      phases_covered: []
+    - item_key: "phase-evaluation"
+      text: "Evaluation: the homepage presents the offer, its feature list and its integrations, which a buyer can read to assess the product. Page content is observed; Secfix's descriptions of the offer are its own assertions."
+      answer_type: "observed"
+      claim_numbers:
+        - 1
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+      outcome_references:
+        - job: "channels-listed"
+          run_item_key: "company"
+          result_item_key: "channel-website-product-pages"
+          study_version: "secfix-pilot-2026-11-30"
+      phase: "evaluation"
+      mark: "shown"
+      phases_covered:
+        - "evaluation"
+    - item_key: "phase-purchase"
+      text: "Purchase: no purchase or pricing function was seen on the product pages themselves. A book-demo route appears on the same homepage but the parent list records it as its own channel, so it is not counted here. The pricing page was inaccessible, so a self-service purchase route is neither seen nor ruled out."
+      answer_type: "not public from the sources checked"
+      claim_numbers:
+        - 2
+      outcome_references:
+        - job: "channels-listed"
+          run_item_key: "company"
+          result_item_key: "channel-book-demo-route"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "channels-listed"
+          run_item_key: "company"
+          result_item_key: "channel-website-product-pages"
+          study_version: "secfix-pilot-2026-11-30"
+      phase: "purchase"
+      mark: "not shown"
+      phases_covered: []
+    - item_key: "phase-delivery"
+      text: "Delivery: the product pages show no delivery function. A claimed expert guidance route is listed as a separate channel in the parent list, so it is not counted for this channel."
+      answer_type: "not public from the sources checked"
+      claim_numbers: []
+      outcome_references:
+        - job: "channels-listed"
+          run_item_key: "company"
+          result_item_key: "channel-expert-guidance-delivery"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "channels-listed"
+          run_item_key: "company"
+          result_item_key: "channel-website-product-pages"
+          study_version: "secfix-pilot-2026-11-30"
+      phase: "delivery"
+      mark: "not shown"
+      phases_covered: []
+    - item_key: "phase-after-sales"
+      text: "After sales: no after sales function was seen on the product pages in the packet."
+      answer_type: "not public from the sources checked"
+      claim_numbers: []
+      outcome_references:
+        - job: "channels-listed"
+          run_item_key: "company"
+          result_item_key: "channel-website-product-pages"
+          study_version: "secfix-pilot-2026-11-30"
+      phase: "after sales"
+      mark: "not shown"
+      phases_covered: []
+claim_numbers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+outcome_references:
+  - job: "channels-listed"
+    run_item_key: "company"
+    result_item_key: "channel-website-product-pages"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "channels-listed"
+    run_item_key: "company"
+    result_item_key: "channel-book-demo-route"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "channels-listed"
+    run_item_key: "company"
+    result_item_key: "channel-expert-guidance-delivery"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "The parent channel record says the homepage presents the offer, features and integrations as an evaluation route and is not shown to be an acquisition source (claims 1 and 3). Claims 4 to 9 add the feature and integration listings read on the same page. Each phase was tested separately against the visible functions of this channel only. Evaluation is the only phase with a visible function. Purchase and delivery have routes in the packet, but the parent list assigns them to separate channels, so this record does not claim them and creates no cross-channel gap judgment."
+limits:
+  - "Not shown does not mean the phase is absent from the business."
+  - "The pricing page was inaccessible, so a self-service purchase route is neither seen nor ruled out."
+  - "Only five pages were read directly; traffic, effectiveness and exclusivity are not evidenced."
+  - "The channel is scoped to the homepage; other product pages were not read."
+research_requests:
+  - missing_fact: "Awareness sources that feed the website, such as search, social, events or referrals"
+    source_sought: "Secfix social and press pages, partner pages, third-party mentions"
+    affected_decision: "whether the website channel is also an awareness route"
+    stop_condition: "one source per route, or documented absence on the pages checked"
+  - missing_fact: "Pricing and purchase route on the product pages"
+    source_sought: "Secfix pricing page by a retrievable route"
+    affected_decision: "whether the product pages cover purchase, contact-sales only or self-service"
+    stop_condition: "page read, or documented failed retrieval"

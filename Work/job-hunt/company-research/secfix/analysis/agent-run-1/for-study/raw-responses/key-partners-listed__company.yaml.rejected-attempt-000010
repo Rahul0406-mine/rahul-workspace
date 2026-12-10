@@ -1,0 +1,89 @@
+job: key-partners-listed
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000010
+status: partial
+result:
+  coverage: "Six named integration parties found, all stated only by Secfix on its homepage. No supplier, commercial partnership or contract evidence. Customers named in story headlines are customers, not partners, and are excluded."
+  items:
+    - item_key: partner-aws
+      text: "Secfix lists AWS among cloud provider integrations. The relationship is an integration listing stated by Secfix; a commercial contract or dependency is not shown."
+      answer_type: claimed
+      claim_numbers: [8]
+      outcome_references: []
+      partner: AWS
+      what_it_provides: "cloud provider integration (named as an integration; what data or access it supplies is not stated)"
+      relationship_type: "integration listing; dependency versus optional compatibility unknown"
+      stated_by: "Secfix, own homepage, checked 2026-11-30"
+    - item_key: partner-google-cloud
+      text: "Secfix lists Google Cloud among cloud provider integrations. Integration listing only; no commercial terms."
+      answer_type: claimed
+      claim_numbers: [8]
+      outcome_references: []
+      partner: Google Cloud
+      what_it_provides: "cloud provider integration (supplied data or access not stated)"
+      relationship_type: "integration listing; dependency versus optional compatibility unknown"
+      stated_by: "Secfix, own homepage, checked 2026-11-30"
+    - item_key: partner-azure
+      text: "Secfix lists Azure among cloud provider integrations. Integration listing only; no commercial terms."
+      answer_type: claimed
+      claim_numbers: [8]
+      outcome_references: []
+      partner: Azure
+      what_it_provides: "cloud provider integration (supplied data or access not stated)"
+      relationship_type: "integration listing; dependency versus optional compatibility unknown"
+      stated_by: "Secfix, own homepage, checked 2026-11-30"
+    - item_key: partner-microsoft-365
+      text: "Secfix lists Microsoft 365 among identity provider integrations. Integration listing only; no commercial terms."
+      answer_type: claimed
+      claim_numbers: [9]
+      outcome_references: []
+      partner: Microsoft 365
+      what_it_provides: "identity provider integration (supplied data or access not stated)"
+      relationship_type: "integration listing; dependency versus optional compatibility unknown"
+      stated_by: "Secfix, own homepage, checked 2026-11-30"
+    - item_key: partner-azure-ad
+      text: "Secfix lists Azure AD among identity provider integrations. Integration listing only; no commercial terms."
+      answer_type: claimed
+      claim_numbers: [9]
+      outcome_references: []
+      partner: Azure AD
+      what_it_provides: "identity provider integration (supplied data or access not stated)"
+      relationship_type: "integration listing; dependency versus optional compatibility unknown"
+      stated_by: "Secfix, own homepage, checked 2026-11-30"
+    - item_key: partner-google-workspace
+      text: "Secfix lists Google Workspace among identity provider integrations. Integration listing only; no commercial terms."
+      answer_type: claimed
+      claim_numbers: [9]
+      outcome_references: []
+      partner: Google Workspace
+      what_it_provides: "identity provider integration (supplied data or access not stated)"
+      relationship_type: "integration listing; dependency versus optional compatibility unknown"
+      stated_by: "Secfix, own homepage, checked 2026-11-30"
+    - item_key: partner-suppliers-and-commercial-partnerships
+      text: "No supplier, reseller, certification-body or other commercial partner is named in the claims. Not found in the sources checked; partner pages were not read."
+      answer_type: not public from the sources checked
+      claim_numbers: []
+      outcome_references:
+        - {job: claim-answer-types, run_item_key: company, result_item_key: null, study_version: secfix-pilot-2026-11-30}
+      partner: "none named in sources checked"
+      what_it_provides: "unknown"
+      relationship_type: "unknown"
+      stated_by: "not applicable"
+claim_numbers: [8, 9]
+outcome_references:
+  - {job: claim-answer-types, run_item_key: company, result_item_key: null, study_version: secfix-pilot-2026-11-30}
+reasoning: "Test: name external parties and separate integrations from suppliers, commercial partnerships and customers. Claims 8 and 9 name six parties, all stated by Secfix itself, so each is claimed and none is tagged reported by others; no partner's own page was read. An integration listing does not establish a contract, so dependency versus optional compatibility stays unknown. Claims 18 to 20 name customers, which are not partners and are excluded. Strongest limit: no partner or supplier source exists in the packet."
+limits:
+  - "Integration names show compatibility claims, not dependency, contract or what is supplied."
+  - "Names of the cloud and identity providers come from one homepage; no partner-side page was read."
+  - "No evidence on suppliers such as hosting, certification bodies or the expert team's sourcing."
+research_requests:
+  - missing_fact: "Partner-side pages or marketplace listings for the six integrations, and any supplier or reseller relationships"
+    source_sought: "integration documentation, partner marketplaces, security or subprocessor pages"
+    affected_decision: "whether any partner is a real dependency and whether any entry should be tagged reported by others"
+    stop_condition: "partner and supplier pages read, or documented absence"

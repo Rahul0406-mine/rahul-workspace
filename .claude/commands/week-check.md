@@ -10,7 +10,7 @@ Weekly review for this workspace. Named `/week-check` on purpose so it never col
 2. `Work/job-hunt/company-research/`: any new or updated company playbook this week, and its status (research, building, submitted).
 3. `Work/content-creation/angles.md`: count of angles by status (idea, drafted, shipped).
 4. `Work/content-creation/drafts/` and `Work/content-creation/shipped/`: files added in the last 7 days.
-5. Posting cadence target: read the `Posting cadence target` line in `CLAUDE.md`. If missing or no number, say the target is UNKNOWN. Do not invent one.
+5. Posting cadence target: not yet decided (PARK-005). Report it as UNKNOWN. Do not invent one.
 6. Job-hunt signal: postings reviewed, replies received, interviews, anything read from a real hiring manager or posting this week. Read by hand, per `.claude/docs/human-truth.md`; do not infer this from file activity alone.
 
 ## Output (max 18 lines)

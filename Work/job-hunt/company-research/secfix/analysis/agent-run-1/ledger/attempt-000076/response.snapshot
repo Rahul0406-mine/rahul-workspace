@@ -1,0 +1,32 @@
+job: "role-stack-and-tools-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "role-ashby-posting-59670476"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  role: "role-ashby-posting-59670476"
+execution_attempt: "attempt-000076"
+status: "not enough evidence"
+result:
+  coverage: "Incomplete. The posting address was opened once and returned only a JavaScript-required notice. No tool, language or system attached to this role was read, and no responsibility exists from which a tool could be inferred. This is not a finding that the role names no tools."
+  items: []
+  quote: null
+claim_numbers:
+  - 25
+outcome_references:
+  - job: "open-roles-listed"
+    run_item_key: "company"
+    result_item_key: "role-ashby-posting-59670476"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Evidence: claim 25 shows the page was a script shell, and the open-roles-listed outcome records the role content as unseen. Test: a listed tool must be quoted from the posting and attached to a duty or qualification; an inferred tool needs a supporting responsibility and an inferred label. There is no posting text and no extracted responsibility, so neither a named nor an inferred tool is supported. Cloud and identity providers on the company homepage (claims 8 and 9) describe the company product and, under the method, do not establish this role's tool demand, so they are not listed. The list is empty and the extra field quote is null."
+limits:
+  - "Empty because the source was unreadable, not because the role names no tools."
+  - "Required, preferred and incidental mentions could not be distinguished."
+  - "Company technology elsewhere on the site is not evidence of this role's stack."
+  - "One retrieval on 2026-11-30; no rendered copy exists."
+research_requests:
+  - missing_fact: "Full rendered posting text naming tools, languages and systems for the role"
+    source_sought: "rendered Ashby posting at the same address, the Secfix Ashby board index, Secfix careers page"
+    affected_decision: "whether any tool can be quoted or inferred for this role"
+    stop_condition: "posting text read and saved, or an explicit closed notice, or two failed retrievals logged"

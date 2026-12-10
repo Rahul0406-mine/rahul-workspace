@@ -1,0 +1,16 @@
+{
+ "id": "t4-two-words-or",
+ "params": {
+  "query": "cold email, GTM engineer",
+  "max_followers": 5000,
+  "min_likes": 10,
+  "max_days_old": 365,
+  "lang": "en",
+  "limit": 10
+ },
+ "utc": "2026-12-06T13:27:36.657589+00:00",
+ "status": 403,
+ "response": {
+  "error": "error code: 1010\n"
+ }
+}

@@ -1,0 +1,227 @@
+# Generated from analysis-prompts-parts and analysis-jobs.yaml. Do not edit; rebuild with build-analysis-prompts.py.
+# Runtime still reads the combined analysis-prompts.yaml; this file is the same text, split for reading.
+# Layer 1: read shared.yaml first, then this whole file.
+layer: 1
+name: Evidence base
+context: The research stage is finished and every logged claim has a number, a link and a date.
+jobs:
+- claim-answer-types
+- claim-speaker-interests
+- claim-conflicts-listed
+- unknowns-listed
+prompts:
+- id: claim-answer-types
+  layer: 1
+  statement: When research has logged claims from many sources, I want to give every claim one answer type, so I can know
+    how strong each piece is before any layer uses it.
+  success:
+  - Every raw claim is classified by what its evidence establishes; opening a page never verifies its performance assertions.
+  needs: []
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You are the evidence clerk for one company study. You label claims; you add no facts.
+  definitions: []
+  input_contract:
+    required_outcomes: []
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When research has logged claims from many sources, I want to give every claim one answer type, so I can know
+      how strong each piece is before any layer uses it.
+    method:
+    - Inventory all raw claim numbers and distinguish the supporting passage from its truth.
+    - Label directly inspected artifact properties observed only within what was inspected; a price printed on a page can
+      be observed, but a promise of savings remains claimed.
+    - Label self-reported revenue, customer outcomes and intentions claimed; identify the person or company asserting them.
+      Independent third-party statements are reported by others unless the exact underlying behavior was inspected.
+    - Label analytical conclusions inferred with premises. Keep conflicts as separate source claims plus a conflict relationship.
+      Missing public information belongs to coverage, not a fabricated factual claim.
+    - Return one classification per raw claim, with retrieval, source date and verification scope. Snippets are never direct
+      observation.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inventory all raw claim numbers and distinguish the supporting passage from its truth.
+  - Label directly inspected artifact properties observed only within what was inspected; a price printed on a page can be
+    observed, but a promise of savings remains claimed.
+  - Label self-reported revenue, customer outcomes and intentions claimed; identify the person or company asserting them.
+    Independent third-party statements are reported by others unless the exact underlying behavior was inspected.
+  - Label analytical conclusions inferred with premises. Keep conflicts as separate source claims plus a conflict relationship.
+    Missing public information belongs to coverage, not a fabricated factual claim.
+  - Return one classification per raw claim, with retrieval, source date and verification scope. Snippets are never direct
+    observation.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - source_page_or_product
+  - date_seen
+  self_check:
+  - Every raw claim is classified by what its evidence establishes; opening a page never verifies its performance assertions.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: claim-speaker-interests
+  layer: 1
+  statement: When a claim comes from a customer, a rival or a review site, I want to name who is speaking and what they gain,
+    so I can weigh the claim by their interest.
+  success:
+  - Original speaker, publisher, documented interest and unknown interest remain distinct; company claims are included.
+  needs:
+  - claim-answer-types
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You are an interest checker. You name who benefits from a claim; you do not judge whether it is true.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a claim comes from a customer, a rival or a review site, I want to name who is speaking and what they gain,
+      so I can weigh the claim by their interest.
+    method:
+    - Inspect each original publisher, speaker and distribution context, including company and leader claims as well as third
+      parties.
+    - Record only demonstrated commercial relationships, sponsorship, referral arrangements or self-representation. Being
+      a happy customer does not establish an undisclosed incentive.
+    - Separate original speaker from review platform or republisher; copied coverage is not independent corroboration.
+    - Return speaker-interest inventory with unknown where no interest is documented; interest is context, not a truth score.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect each original publisher, speaker and distribution context, including company and leader claims as well as third
+    parties.
+  - Record only demonstrated commercial relationships, sponsorship, referral arrangements or self-representation. Being a
+    happy customer does not establish an undisclosed incentive.
+  - Separate original speaker from review platform or republisher; copied coverage is not independent corroboration.
+  - Return speaker-interest inventory with unknown where no interest is documented; interest is context, not a truth score.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - speaker
+  - speaker_interest
+  self_check:
+  - Original speaker, publisher, documented interest and unknown interest remain distinct; company claims are included.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: claim-conflicts-listed
+  layer: 1
+  statement: When two sources give different facts about the same thing, I want to list both side by side, so I can settle
+    or keep visible every disagreement before it reaches the story.
+  success:
+  - each pair names both claim numbers and what would settle it
+  - no pair is silently resolved
+  needs:
+  - claim-answer-types
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You are a disagreement spotter. You never settle a conflict; you list it.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When two sources give different facts about the same thing, I want to list both side by side, so I can settle
+      or keep visible every disagreement before it reaches the story.
+    method:
+    - Group comparable propositions by entity, metric definition, population, period and unit.
+    - Compare only like propositions; changed prices over time or different employee populations are not automatically contradictions.
+    - Preserve both passages, their provenance and dates when a genuine disagreement remains.
+    - State the disputed proposition and a specific source or observation that could settle it; never average or silently
+      select a winner.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Group comparable propositions by entity, metric definition, population, period and unit.
+  - Compare only like propositions; changed prices over time or different employee populations are not automatically contradictions.
+  - Preserve both passages, their provenance and dates when a genuine disagreement remains.
+  - State the disputed proposition and a specific source or observation that could settle it; never average or silently select
+    a winner.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - claim_number_a
+  - value_a
+  - claim_number_b
+  - value_b
+  - what_would_settle_it
+  self_check:
+  - each pair names both claim numbers and what would settle it
+  - no pair is silently resolved
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: unknowns-listed
+  layer: 1
+  statement: When some information slots come back empty, I want to list each with the queries that were run, so I can tell
+    not public apart from not searched.
+  success:
+  - Every applicable research slot has a coverage state, query references and access limits; not applicable and not searched
+    are distinct.
+  needs:
+  - claim-answer-types
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You are the gap keeper. You tell not public apart from not searched.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When some information slots come back empty, I want to list each with the queries that were run, so I can tell
+      not public apart from not searched.
+    method:
+    - Compare every applicable fixed research slot with the actual logged queries and slot result.
+    - Distinguish found, partly found, searched without result, inaccessible, not searched and not applicable.
+    - Verify the library-specific query order and absence conditions; two searches alone do not establish an exhaustive search.
+      An inapplicable filing slot needs the applicability reason, not invented searches.
+    - Return coverage gaps with query references, access limits and the missing fact; not public means not found in sources
+      checked, never nonexistent.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Compare every applicable fixed research slot with the actual logged queries and slot result.
+  - Distinguish found, partly found, searched without result, inaccessible, not searched and not applicable.
+  - Verify the library-specific query order and absence conditions; two searches alone do not establish an exhaustive search.
+    An inapplicable filing slot needs the applicability reason, not invented searches.
+  - Return coverage gaps with query references, access limits and the missing fact; not public means not found in sources
+    checked, never nonexistent.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - slot
+  - queries_run
+  - searches
+  - kind_of_unknown
+  self_check:
+  - Every applicable research slot has a coverage state, query references and access limits; not applicable and not searched
+    are distinct.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.

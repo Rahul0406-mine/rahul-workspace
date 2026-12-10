@@ -1,0 +1,35 @@
+job: "role-requirements-extracted"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "role-ashby-posting-59670476"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  role: "role-ashby-posting-59670476"
+execution_attempt: "attempt-000082"
+status: "not enough evidence"
+result:
+  coverage: "Empty inventory, reason incomplete: the only retrieved posting page returned a JavaScript-required notice, so no qualification text was seen. None found does not apply, because the posting content was never read."
+  items: []
+  requirement_kind: null
+  required_or_preferred: null
+  quote: null
+  alternatives: null
+claim_numbers:
+  - 25
+outcome_references:
+  - job: "open-roles-listed"
+    run_item_key: "company"
+    result_item_key: "role-ashby-posting-59670476"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Bound to role role-ashby-posting-59670476. The open-roles-listed outcome records this posting address as unreadable (claim 25: the retrieved page only says that JavaScript must be enabled). No requirement, degree, experience, authorization, language or technical qualification text exists in the packet, so none can be quoted. Inventing requirements from the company homepage or from role title assumptions would break the contract, so the list is left empty and the result extra fields are null."
+limits:
+  - "The page was a script shell; no posting text, role title or date of publication was seen."
+  - "An empty list here means the text was not read, not that the posting has no requirements."
+  - "Whether the role is still open is not established."
+  - "No degree, experience or language condition can be assessed against Rahul from this packet."
+research_requests:
+  - missing_fact: "Rendered posting text with qualifications, required and preferred, for this role"
+    source_sought: "rendered Ashby posting page or its public job data for posting 59670476, Secfix careers page"
+    affected_decision: "which requirements the role states and whether any is a hard condition"
+    stop_condition: "posting text read in full, or an explicit closed notice, or two failed retrievals logged"

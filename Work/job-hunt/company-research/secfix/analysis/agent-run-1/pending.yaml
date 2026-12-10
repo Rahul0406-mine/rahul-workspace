@@ -1,0 +1,720 @@
+pending:
+- job: claim-answer-types
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/claim-answer-types__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000001
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/claim-answer-types__company.yaml
+  status: accepted
+  tries: 1
+- job: claim-speaker-interests
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/claim-speaker-interests__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000002
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/claim-speaker-interests__company.yaml
+  status: accepted
+  tries: 1
+- job: claim-conflicts-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/claim-conflicts-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000003
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/claim-conflicts-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+  - 'FAIL: (''claim-conflicts-listed'', ''company''): declared job field missing claim_number_a'
+  - 'FAIL: (''claim-conflicts-listed'', ''company''): declared job field missing value_a'
+  - 'FAIL: (''claim-conflicts-listed'', ''company''): declared job field missing claim_number_b'
+  - 'FAIL: (''claim-conflicts-listed'', ''company''): declared job field missing value_b'
+  - 'FAIL: (''claim-conflicts-listed'', ''company''): declared job field missing what_would_settle_it'
+- job: unknowns-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/unknowns-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000004
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/unknowns-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: company-one-sentence
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/company-one-sentence__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000005
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/company-one-sentence__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: customer-segments-named
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-segments-named__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000006
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-segments-named__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: value-propositions-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/value-propositions-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000007
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/value-propositions-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: channels-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channels-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000008
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channels-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: revenue-streams-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/revenue-streams-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000009
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/revenue-streams-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+  - 'FAIL: (''revenue-streams-listed'', ''company''): declared job field missing who_pays'
+  - 'FAIL: (''revenue-streams-listed'', ''company''): declared job field missing pays_for'
+  - 'FAIL: (''revenue-streams-listed'', ''company''): declared job field missing stream_type'
+- job: key-partners-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/key-partners-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000010
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/key-partners-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: funding-history-recorded
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/funding-history-recorded__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000011
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/funding-history-recorded__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: net-revenue-retention-stated
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/net-revenue-retention-stated__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000012
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/net-revenue-retention-stated__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: customer-count-recorded
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-count-recorded__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000013
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-count-recorded__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+  - 'FAIL: (''customer-count-recorded'', ''company''): declared job field missing what_is_counted'
+- job: headcount-trend-recorded
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/headcount-trend-recorded__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000014
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/headcount-trend-recorded__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: leaders-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/leaders-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000015
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/leaders-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: open-roles-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/open-roles-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000016
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/open-roles-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: claim-conflicts-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/claim-conflicts-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000017
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/claim-conflicts-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: unknowns-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/unknowns-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000018
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/unknowns-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: company-one-sentence
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/company-one-sentence__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000019
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/company-one-sentence__company.yaml
+  status: rejected-retried
+  tries: 2
+  errors:
+  - 'FAIL: (''company-one-sentence'', ''company''): proposition trace outcome omitted from outcome provenance'
+- job: customer-segments-named
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-segments-named__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000020
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-segments-named__company.yaml
+  status: accepted
+  tries: 2
+- job: value-propositions-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/value-propositions-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000021
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/value-propositions-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: channels-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channels-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000022
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channels-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: revenue-streams-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/revenue-streams-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000023
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/revenue-streams-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: key-partners-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/key-partners-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000024
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/key-partners-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: funding-history-recorded
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/funding-history-recorded__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000025
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/funding-history-recorded__company.yaml
+  status: accepted
+  tries: 2
+- job: net-revenue-retention-stated
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/net-revenue-retention-stated__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000026
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/net-revenue-retention-stated__company.yaml
+  status: accepted
+  tries: 2
+- job: customer-count-recorded
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-count-recorded__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000027
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-count-recorded__company.yaml
+  status: accepted
+  tries: 2
+- job: headcount-trend-recorded
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/headcount-trend-recorded__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000028
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/headcount-trend-recorded__company.yaml
+  status: accepted
+  tries: 2
+- job: leaders-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/leaders-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000029
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/leaders-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: open-roles-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/open-roles-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000030
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/open-roles-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: company-one-sentence
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/company-one-sentence__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000031
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/company-one-sentence__company.yaml
+  status: accepted
+  tries: 3
+- job: channel-phases-covered
+  item: channel-book-demo-route
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channel-phases-covered__channel-book-demo-route.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000032
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channel-phases-covered__channel-book-demo-route.yaml
+  status: accepted
+  tries: 1
+- job: channel-phases-covered
+  item: channel-website-product-pages
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channel-phases-covered__channel-website-product-pages.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000033
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channel-phases-covered__channel-website-product-pages.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - " \"mapping values are not allowed here\",\n            self.get_mark())\nyaml.scanner.ScannerError: mapping values are\
+    \ not allowed here\n  in \"<unicode string>\", line 104, column 157:\n     ... ly evaluation has direct support: the page\
+    \ content is observed,  ... \n                                         ^"
+- job: channel-phases-covered
+  item: channel-about-page
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channel-phases-covered__channel-about-page.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000034
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channel-phases-covered__channel-about-page.yaml
+  status: accepted
+  tries: 1
+- job: channel-phases-covered
+  item: channel-customer-stories-page
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channel-phases-covered__channel-customer-stories-page.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000035
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channel-phases-covered__channel-customer-stories-page.yaml
+  status: accepted
+  tries: 1
+- job: channel-phases-covered
+  item: channel-mid-market-solutions-page
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channel-phases-covered__channel-mid-market-solutions-page.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000036
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channel-phases-covered__channel-mid-market-solutions-page.yaml
+  status: accepted
+  tries: 1
+- job: channel-phases-covered
+  item: channel-expert-guidance-delivery
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channel-phases-covered__channel-expert-guidance-delivery.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000037
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channel-phases-covered__channel-expert-guidance-delivery.yaml
+  status: accepted
+  tries: 1
+- job: customer-relationships-described
+  item: label-mid-market
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__label-mid-market.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000038
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-relationships-described__label-mid-market.yaml
+  status: accepted
+  tries: 1
+- job: customer-relationships-described
+  item: usecase-mid-market-one-control-set
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__usecase-mid-market-one-control-set.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000039
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-relationships-described__usecase-mid-market-one-control-set.yaml
+  status: accepted
+  tries: 1
+- job: customer-relationships-described
+  item: usecase-mid-market-group-programs
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__usecase-mid-market-group-programs.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000040
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-relationships-described__usecase-mid-market-group-programs.yaml
+  status: accepted
+  tries: 1
+- job: customer-relationships-described
+  item: usecase-mid-market-recurring-work
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__usecase-mid-market-recurring-work.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000041
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-relationships-described__usecase-mid-market-recurring-work.yaml
+  status: accepted
+  tries: 1
+- job: customer-relationships-described
+  item: usecase-fastgen-enterprise-sales
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__usecase-fastgen-enterprise-sales.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000042
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-relationships-described__usecase-fastgen-enterprise-sales.yaml
+  status: accepted
+  tries: 1
+- job: customer-relationships-described
+  item: usecase-detoxi-partnerships
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__usecase-detoxi-partnerships.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000043
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-relationships-described__usecase-detoxi-partnerships.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: (''customer-relationships-described'', ''usecase-detoxi-partnerships''): missing claim_numbers'
+  - 'FAIL: (''customer-relationships-described'', ''usecase-detoxi-partnerships''): missing outcome_references'
+- job: customer-relationships-described
+  item: usecase-brand-leadership-questionnaires
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__usecase-brand-leadership-questionnaires.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000044
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-relationships-described__usecase-brand-leadership-questionnaires.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: (''customer-relationships-described'', ''usecase-brand-leadership-questionnaires''): missing claim_numbers'
+  - 'FAIL: (''customer-relationships-described'', ''usecase-brand-leadership-questionnaires''): missing outcome_references'
+- job: key-resources-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/key-resources-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000045
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/key-resources-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: (''key-resources-listed'', ''company''): missing claim_numbers'
+  - 'FAIL: (''key-resources-listed'', ''company''): missing outcome_references'
+- job: key-activities-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/key-activities-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000046
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/key-activities-listed__company.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: (''key-activities-listed'', ''company''): missing claim_numbers'
+  - 'FAIL: (''key-activities-listed'', ''company''): missing outcome_references'
+- job: customer-relationships-described
+  item: usecase-detoxi-partnerships
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__usecase-detoxi-partnerships.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000047
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-relationships-described__usecase-detoxi-partnerships.yaml
+  status: accepted
+  tries: 2
+- job: customer-relationships-described
+  item: usecase-brand-leadership-questionnaires
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__usecase-brand-leadership-questionnaires.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000048
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/customer-relationships-described__usecase-brand-leadership-questionnaires.yaml
+  status: accepted
+  tries: 2
+- job: key-resources-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/key-resources-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000049
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/key-resources-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: key-activities-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/key-activities-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000050
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/key-activities-listed__company.yaml
+  status: accepted
+  tries: 2
+- job: filings-available-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/filings-available-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000051
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/filings-available-listed__company.yaml
+  status: accepted
+  tries: 1
+- job: buyer-roles-listed
+  item: label-mid-market
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/buyer-roles-listed__label-mid-market.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000052
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__label-mid-market.yaml
+  status: accepted
+  tries: 1
+- job: buyer-roles-listed
+  item: usecase-mid-market-one-control-set
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/buyer-roles-listed__usecase-mid-market-one-control-set.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000053
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__usecase-mid-market-one-control-set.yaml
+  status: accepted
+  tries: 1
+- job: buyer-roles-listed
+  item: usecase-mid-market-group-programs
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/buyer-roles-listed__usecase-mid-market-group-programs.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000054
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__usecase-mid-market-group-programs.yaml
+  status: accepted
+  tries: 1
+- job: buyer-roles-listed
+  item: usecase-mid-market-recurring-work
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/buyer-roles-listed__usecase-mid-market-recurring-work.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000055
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__usecase-mid-market-recurring-work.yaml
+  status: accepted
+  tries: 1
+- job: buyer-roles-listed
+  item: usecase-fastgen-enterprise-sales
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/buyer-roles-listed__usecase-fastgen-enterprise-sales.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000056
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__usecase-fastgen-enterprise-sales.yaml
+  status: accepted
+  tries: 1
+- job: buyer-roles-listed
+  item: usecase-detoxi-partnerships
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/buyer-roles-listed__usecase-detoxi-partnerships.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000057
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__usecase-detoxi-partnerships.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: buyer-roles-listed
+  item: usecase-brand-leadership-questionnaires
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/buyer-roles-listed__usecase-brand-leadership-questionnaires.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000058
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__usecase-brand-leadership-questionnaires.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: segment-business-job
+  item: label-mid-market
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__label-mid-market.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000059
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__label-mid-market.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: segment-business-job
+  item: usecase-mid-market-one-control-set
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-mid-market-one-control-set.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000060
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-mid-market-one-control-set.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: segment-business-job
+  item: usecase-mid-market-group-programs
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-mid-market-group-programs.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000061
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-mid-market-group-programs.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: segment-business-job
+  item: usecase-mid-market-recurring-work
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-mid-market-recurring-work.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000062
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-mid-market-recurring-work.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: segment-business-job
+  item: usecase-fastgen-enterprise-sales
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-fastgen-enterprise-sales.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000063
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-fastgen-enterprise-sales.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: segment-business-job
+  item: usecase-detoxi-partnerships
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-detoxi-partnerships.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000064
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-detoxi-partnerships.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: segment-business-job
+  item: usecase-brand-leadership-questionnaires
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-brand-leadership-questionnaires.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000065
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-brand-leadership-questionnaires.yaml
+  status: rejected-retried
+  tries: 1
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: channel-phases-covered
+  item: channel-website-product-pages
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channel-phases-covered__channel-website-product-pages.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000066
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channel-phases-covered__channel-website-product-pages.yaml
+  status: rejected-retried
+  tries: 2
+  errors:
+  - 'FAIL: Input changed after execution started; retry against current snapshot'
+- job: products-and-services-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/products-and-services-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000067
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/products-and-services-listed__company.yaml
+  status: accepted
+  tries: 1
+- job: leader-backgrounds-recorded
+  item: leader-fabiola-munguia
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/leader-backgrounds-recorded__leader-fabiola-munguia.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000068
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/leader-backgrounds-recorded__leader-fabiola-munguia.yaml
+  status: accepted
+  tries: 1
+- job: leader-backgrounds-recorded
+  item: leader-grigory-emelianov
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/leader-backgrounds-recorded__leader-grigory-emelianov.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000069
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/leader-backgrounds-recorded__leader-grigory-emelianov.yaml
+  status: accepted
+  tries: 1
+- job: leader-backgrounds-recorded
+  item: leader-branko-dzakula
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/leader-backgrounds-recorded__leader-branko-dzakula.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000070
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/leader-backgrounds-recorded__leader-branko-dzakula.yaml
+  status: accepted
+  tries: 1
+- job: dated-statements-recorded
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/dated-statements-recorded__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000071
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/dated-statements-recorded__company.yaml
+  status: accepted
+  tries: 1
+- job: company-timeline-recorded
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/company-timeline-recorded__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000072
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/company-timeline-recorded__company.yaml
+  status: accepted
+  tries: 1
+- job: public-content-channels-listed
+  item: company
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/public-content-channels-listed__company.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000073
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/public-content-channels-listed__company.yaml
+  status: accepted
+  tries: 1
+- job: role-open-checked
+  item: role-ashby-posting-59670476
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/role-open-checked__role-ashby-posting-59670476.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000074
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/role-open-checked__role-ashby-posting-59670476.yaml
+  status: accepted
+  tries: 1
+- job: role-responsibilities-extracted
+  item: role-ashby-posting-59670476
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/role-responsibilities-extracted__role-ashby-posting-59670476.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000075
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/role-responsibilities-extracted__role-ashby-posting-59670476.yaml
+  status: accepted
+  tries: 1
+- job: role-stack-and-tools-listed
+  item: role-ashby-posting-59670476
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/role-stack-and-tools-listed__role-ashby-posting-59670476.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000076
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/role-stack-and-tools-listed__role-ashby-posting-59670476.yaml
+  status: accepted
+  tries: 1
+- job: workplace-type-recorded
+  item: role-ashby-posting-59670476
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/workplace-type-recorded__role-ashby-posting-59670476.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000077
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/workplace-type-recorded__role-ashby-posting-59670476.yaml
+  status: accepted
+  tries: 1
+- job: hiring-locations-recorded
+  item: role-ashby-posting-59670476
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/hiring-locations-recorded__role-ashby-posting-59670476.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000078
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/hiring-locations-recorded__role-ashby-posting-59670476.yaml
+  status: accepted
+  tries: 1
+- job: pay-range-recorded
+  item: role-ashby-posting-59670476
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/pay-range-recorded__role-ashby-posting-59670476.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000079
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/pay-range-recorded__role-ashby-posting-59670476.yaml
+  status: accepted
+  tries: 1
+- job: contract-type-recorded
+  item: role-ashby-posting-59670476
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/contract-type-recorded__role-ashby-posting-59670476.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000080
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/contract-type-recorded__role-ashby-posting-59670476.yaml
+  status: accepted
+  tries: 1
+- job: application-route-recorded
+  item: role-ashby-posting-59670476
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/application-route-recorded__role-ashby-posting-59670476.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000081
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/application-route-recorded__role-ashby-posting-59670476.yaml
+  status: accepted
+  tries: 1
+- job: role-requirements-extracted
+  item: role-ashby-posting-59670476
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/role-requirements-extracted__role-ashby-posting-59670476.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000082
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/role-requirements-extracted__role-ashby-posting-59670476.yaml
+  status: accepted
+  tries: 1
+- job: channel-phases-covered
+  item: channel-website-product-pages
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/channel-phases-covered__channel-website-product-pages.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000083
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/channel-phases-covered__channel-website-product-pages.yaml
+  status: accepted
+  tries: 3
+- job: buyer-roles-listed
+  item: usecase-detoxi-partnerships
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/buyer-roles-listed__usecase-detoxi-partnerships.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000084
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__usecase-detoxi-partnerships.yaml
+  status: accepted
+  tries: 2
+- job: buyer-roles-listed
+  item: usecase-brand-leadership-questionnaires
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/buyer-roles-listed__usecase-brand-leadership-questionnaires.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000085
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__usecase-brand-leadership-questionnaires.yaml
+  status: accepted
+  tries: 2
+- job: segment-business-job
+  item: label-mid-market
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__label-mid-market.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000086
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__label-mid-market.yaml
+  status: accepted
+  tries: 2
+- job: segment-business-job
+  item: usecase-mid-market-one-control-set
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-mid-market-one-control-set.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000087
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-mid-market-one-control-set.yaml
+  status: accepted
+  tries: 2
+- job: segment-business-job
+  item: usecase-mid-market-group-programs
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-mid-market-group-programs.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000088
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-mid-market-group-programs.yaml
+  status: accepted
+  tries: 2
+- job: segment-business-job
+  item: usecase-mid-market-recurring-work
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-mid-market-recurring-work.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000089
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-mid-market-recurring-work.yaml
+  status: accepted
+  tries: 2
+- job: segment-business-job
+  item: usecase-fastgen-enterprise-sales
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-fastgen-enterprise-sales.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000090
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-fastgen-enterprise-sales.yaml
+  status: accepted
+  tries: 2
+- job: segment-business-job
+  item: usecase-detoxi-partnerships
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-detoxi-partnerships.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000091
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-detoxi-partnerships.yaml
+  status: accepted
+  tries: 2
+- job: segment-business-job
+  item: usecase-brand-leadership-questionnaires
+  packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-brand-leadership-questionnaires.slim.yaml
+  attempt: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000092
+  response: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-brand-leadership-questionnaires.yaml
+  status: accepted
+  tries: 2

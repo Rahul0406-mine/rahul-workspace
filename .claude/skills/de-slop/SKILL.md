@@ -1,6 +1,6 @@
 ---
 name: de-slop
-description: Verify a finished output against universal slop and voice standards before it ships. Flags AI slop, false facts, off-voice writing, and readability problems in a single scorecard table, each row naming what is off, the source standard, and a suggestion. It detects and suggests only; it never edits, rewrites, or applies fixes to the output. Use when the user says "de-slop", "de-slop this", "check this before it ships", "is this good to send", "run de-slop", "slop check", or has produced a post, reply, doc, or draft and wants it checked first.
+description: Verify a finished output against universal slop and voice standards before it ships. Flags AI slop, false facts, off-voice writing, and readability problems in a single scorecard table, each row naming what is off, the source standard, and a suggestion. It detects and suggests only; it never edits, rewrites, or applies fixes to the output. Use only when the user invokes de-slop by name.
 allowed-tools: Read, Grep, Glob, Bash, Task
 ---
 

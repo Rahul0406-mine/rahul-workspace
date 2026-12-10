@@ -1,0 +1,46 @@
+job: customer-count-recorded
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000027
+status: not enough evidence
+result:
+  coverage: "Checked all 25 logged claims for a reported number of customers. None found. Claims 18, 19 and 20 name three customers (Fastgen, detoxi, Brand Leadership) through selected story headlines; these are individual stories, not a count. Claim 16 is a headcount of staff, not customers. Complete for the 25 logged claims only; the customers page was read for story headlines in the logged claims, and no logo gallery or count is in the packet."
+  items: []
+  what_is_counted: null
+claim_numbers:
+  - 16
+  - 18
+  - 19
+  - 20
+outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-16
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-18
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-19
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-20
+    study_version: secfix-pilot-2026-11-30
+reasoning: "Test: a customer count needs a number, what it counts (paying organizations, users, accounts, sign-ups, logos), who said it and when. No claim gives a number of customers. Three named customers appear only as headlines of company-published stories that the claim-answer-types outcome marks as claimed, headline only. Turning those into a count of three would treat selected stories as a population, which the method forbids, and would say nothing about paying or current status. The staff figure in claim 16 is a different population and is not used. The list is empty and what_is_counted is null for that reason."
+limits:
+  - "No customer count, lower bound or logo gallery is in the logged claims."
+  - "Named customers come from headline wording only; whether they pay, are current or are the full set is unknown."
+  - "Every statement is from Secfix itself; no third party count exists in the packet."
+  - "Empty list means no count found in the logged claims, not that Secfix publishes none."
+research_requests:
+  - missing_fact: "Any stated number of customers, with what it counts and its date"
+    source_sought: "full homepage and customers page text (counts, logo galleries with wording), press releases, investor announcements, third-party profiles"
+    affected_decision: "whether a customer count observation can be recorded and over how many customers revenue is spread"
+    stop_condition: "a dated count statement read with its counted population, or documented absence"

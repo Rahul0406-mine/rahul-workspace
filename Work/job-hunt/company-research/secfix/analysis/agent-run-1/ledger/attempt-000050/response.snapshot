@@ -1,0 +1,98 @@
+job: "key-activities-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "company"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+execution_attempt: "attempt-000050"
+status: "partial"
+result:
+  coverage: "Four activities are listed: one stated by Secfix and three reconstructed as logically required. Revenue streams are an empty list (pricing page inaccessible), so no revenue capture activity is listed. Coverage is limited to the 25 logged claims from a direct read of five pages. The Ashby posting was a script shell, so no open role evidence exists."
+  items:
+    - item_key: "activity-expert-guided-certification"
+      text: "Experts guide customers through the certification path from kickoff to certificate. Stated by Secfix as a service it provides; whether it runs daily and how is not evidenced."
+      answer_type: "claimed"
+      claim_numbers: [1, 10, 17]
+      outcome_references:
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-guidance-kickoff-to-certificate"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "channels-listed"
+          run_item_key: "company"
+          result_item_key: "channel-expert-guidance-delivery"
+          study_version: "secfix-pilot-2026-11-30"
+      tied_to:
+        - "promise-guidance-kickoff-to-certificate"
+        - "channel-expert-guidance-delivery"
+    - item_key: "activity-run-compliance-automation"
+      text: "Build and operate the compliance automation platform that automates framework work for customers. The promise is claimed; that Secfix does this work every day is reconstructed from the promise and is unverified."
+      answer_type: "inferred"
+      claim_numbers: [1, 4, 10]
+      outcome_references:
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-automation-with-experts"
+          study_version: "secfix-pilot-2026-11-30"
+      tied_to:
+        - "promise-automation-with-experts"
+    - item_key: "activity-maintain-integrations"
+      text: "Keep the listed cloud and identity provider integrations working so the platform can read customer systems. Reconstructed from the integration listing and the automation promise; unverified."
+      answer_type: "inferred"
+      claim_numbers: [8, 9, 1]
+      outcome_references:
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-automation-with-experts"
+          study_version: "secfix-pilot-2026-11-30"
+      tied_to:
+        - "promise-automation-with-experts"
+    - item_key: "activity-handle-demo-requests"
+      text: "Respond to book-a-demo requests from the homepage. Reconstructed from the presence of a demo route; whether and how requests are handled was not tested."
+      answer_type: "inferred"
+      claim_numbers: [2]
+      outcome_references:
+        - job: "channels-listed"
+          run_item_key: "company"
+          result_item_key: "channel-book-demo-route"
+          study_version: "secfix-pilot-2026-11-30"
+      tied_to:
+        - "channel-book-demo-route"
+claim_numbers: [1, 2, 4, 8, 9, 10, 17]
+outcome_references:
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-guidance-kickoff-to-certificate"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-automation-with-experts"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "channels-listed"
+    run_item_key: "company"
+    result_item_key: "channel-expert-guidance-delivery"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "channels-listed"
+    run_item_key: "company"
+    result_item_key: "channel-book-demo-route"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "revenue-streams-listed"
+    run_item_key: "company"
+    result_item_key: null
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Promises and channels were traced to the work needed to create and deliver them. Only expert guidance is stated as an activity in Secfix wording (claimed). The other three are logically required work reconstructed from the promises and channels and are marked inferred, not documented. Revenue streams are empty (no charging claim, pricing inaccessible), so no activity to capture revenue is listed and none is assumed. No role posting was readable (claim 25 is a script shell), so no intended responsibility was taken from a role. No failure or missing owner is inferred."
+limits:
+  - "Three of four activities are reconstructed, not documented."
+  - "No activity to capture revenue is listed because revenue streams are an empty incomplete list."
+  - "No role posting content was read, so no intended responsibility is evidenced."
+  - "Frequency, owner and scale of every activity are unknown."
+research_requests:
+  - missing_fact: "How Secfix charges and bills, to identify revenue capture activities"
+    source_sought: "rendered pricing page or archived copy"
+    affected_decision: "whether any billing or sales activity can be listed"
+    stop_condition: "pricing text read, or documented that no pricing is public"
+  - missing_fact: "Responsibilities in current open roles at Secfix"
+    source_sought: "readable job posting or careers listing"
+    affected_decision: "whether inferred activities can be marked as intended responsibilities"
+    stop_condition: "posting text read, or documented failed retrieval"

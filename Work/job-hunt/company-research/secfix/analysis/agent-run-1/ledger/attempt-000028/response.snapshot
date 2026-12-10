@@ -1,0 +1,44 @@
+job: headcount-trend-recorded
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000028
+status: partial
+result:
+  coverage: One dated headcount observation, from the company's own about page. No profile-site count and no second date exists
+    in the packet, so no trend can be formed.
+  items:
+  - item_key: headcount-company-about-page-2026-11-30
+    text: 'Secfix states a team of more than fifty people across Europe, seen on its about page on 2026-11-30. Self-reported size
+      band, not a payroll count. No publication date is on the page, so the date is the date seen.'
+    answer_type: claimed
+    claim_numbers: [16]
+    outcome_references:
+    - {job: claim-answer-types, run_item_key: company, result_item_key: claim-16, study_version: secfix-pilot-2026-11-30}
+    counted_group: people across Europe, as worded by the company; whether employees, contractors or others is not stated
+    date: '2026-11-30 (date seen; page publication date not shown)'
+    source: Secfix about page (https://www.secfix.com/about-us)
+    figure: 50+ (open-ended band, no upper bound)
+    reported_by: company itself (not a profile site, so not tagged reported by others)
+claim_numbers: [16]
+outcome_references:
+- {job: claim-answer-types, run_item_key: company, result_item_key: claim-16, study_version: secfix-pilot-2026-11-30}
+reasoning: 'Inventory: claim 16 is the only headcount observation. It is a company statement, so it stays claimed. The count
+  is an open-ended band for an unspecified group, so it could not be compared with any other observation even if one existed.
+  The job asks for two or more dates; only one exists, so the series is incomplete and no change in size is stated. Claim 15
+  (funding) and claim 11 (since 2021) are not headcount observations and are not used.'
+limits:
+- Only one dated observation; no comparison and no trend are possible.
+- The figure is a band, 50 or more, with no upper bound.
+- The counted group is not specified, and a self-described team size is not a payroll count.
+- No profile-site count (for example from a professional network or a company-data site) was read, so none is tagged reported
+  by others.
+- No hiring or layoff conclusion is drawn.
+research_requests:
+- missing_fact: Headcount at one or more other dates, and profile-site counts with their dates
+  source_sought: professional network company page, company-data profile sites, archived copies of the Secfix about page, registry filings
+  affected_decision: whether a headcount trend can be recorded at all
+  stop_condition: at least two dated counts of the same group, or documented absence

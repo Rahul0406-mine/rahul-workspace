@@ -1,0 +1,50 @@
+blocks:
+- job: claim-answer-types
+  item: company
+  type: brief-conflicts-with-guard
+  reason: 'Trial worker could not write its response under the run folder: workspace
+    guard allows workers to write only inside .machine/Building/. Fixed by putting
+    responses in .machine/Building/secfix-agent-run/responses/. First attempt discarded
+    before any response existed.'
+- job: all
+  item: all
+  type: baseline-leak
+  reason: Each claim carried a classification_for_pilot field holding the manual pilot
+    answer. Worker saw it. Stripped from the run copy of claims.
+- job: tier 2 batch
+  item: 14 jobs
+  type: parallel-batch-invalidates-input-snapshot
+  reason: 'The ledger captures a hash of outcomes.yaml when a packet is rendered and
+    rejects any response if that file changed. Accepting the first response of a tier
+    changed the file, so the other 14 same-tier responses were rejected with "Input
+    changed after execution started". Same-tier jobs do not depend on each other,
+    so the rejection is a false alarm. Workaround in the driver: check every response
+    against the frozen tier snapshot, then add all accepted outcomes at the end of
+    the tier. The 14 worker responses were wasted and re-run (about 380k tokens).'
+- job: revenue-streams-listed, customer-count-recorded (and any empty list)
+  type: empty-list-cannot-carry-job-fields
+  reason: Validator needs each declared extra field either in result or on every item.
+    An empty list has no items, so fields like who_pays, pays_for, stream_type, what_is_counted
+    fail. Workers must put null fields in result for empty inventories; the prompt
+    does not say so.
+- job: tier 3, 5 jobs
+  item: various
+  type: worker-format-errors
+  reason: 'Two kinds of rejection: (a) a response with an unquoted colon inside text
+    was not valid YAML; (b) four responses carried claim_numbers and outcome_references
+    only on items, not at top level, which the contract requires. Both are brief gaps,
+    fixed in worker-brief.yaml (top_level_fields, yaml_safety). Workers have no way
+    to run the checker themselves.'
+- job: channel-phases-covered
+  item: channel-website-product-pages
+  type: render-failed
+  reason: 'Rendered channel-phases-covered for channel-website-product-pages
+
+    FAIL: Prior attempt is still unfinished'
+- job: tier 3, 10 jobs
+  item: buyer-roles, segment-business-job, channel-phases
+  type: orchestrator-error-stale-snapshot
+  reason: 'Operator rendered 36 packets at once, recorded the first 10 responses,
+    then recorded the next 10 against a changed outcomes file: all 10 rejected, about
+    300k tokens re-run. Driver now restores the exact snapshot each attempt captured
+    before validating, so record order no longer matters.'

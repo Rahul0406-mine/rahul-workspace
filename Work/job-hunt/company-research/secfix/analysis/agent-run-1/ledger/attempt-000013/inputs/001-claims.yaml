@@ -1,0 +1,401 @@
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+scope: &id001
+  entity: Secfix
+  business_model: compliance software with expert support
+research_log: Work/job-hunt/company-research/secfix/analysis/agent-run-1/research-links.yaml
+claims:
+- number: 1
+  statement: Secfix describes compliance automation paired with expert support.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Secfix automates ISO 27001, NIS2, GDPR, and more, and pairs it with dedicated
+    experts
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 2
+  statement: Homepage exposes a book-demo route.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Book a demo
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 3
+  statement: The homepage lists employee compliance as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Employee Compliance
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 4
+  statement: The homepage lists an automated checklist as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Automated Checklist
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 5
+  statement: The homepage lists vendor management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Vendor Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 6
+  statement: The homepage lists risk management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Risk Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 7
+  statement: The homepage lists policy management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Policy Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 8
+  statement: Secfix lists cloud provider integrations.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: AWS, Google Cloud and Azure.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 9
+  statement: Secfix lists identity provider integrations.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Microsoft 365, Azure AD, and Google Workspace.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 10
+  statement: Secfix describes a combined platform and expert-team offer.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Secfix is a compliance platform and CISO team in one.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 11
+  statement: Secfix dates its story to 2021.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Since 2021
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 12
+  statement: Secfix identifies Fabiola Munguia as co-founder and chief executive.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Fabiola Munguia Co-founder and CEO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 13
+  statement: Secfix identifies Grigory Emelianov as co-founder and technology leader.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Grigory Emelianov Co-founder and CTO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 14
+  statement: Secfix identifies Branko Džakula as co-founder and security leader.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Branko Džakula Co-founder and CISO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 15
+  statement: Secfix claims seventeen million dollars raised; this is not current cash.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: $17M raised from leading European investors
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 16
+  statement: Secfix currently describes a team of more than fifty people across Europe.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: We are 50+ people across Europe.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 17
+  statement: Secfix claims expert guidance from kickoff to certificate.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: guide you from kickoff to certificate.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 18
+  statement: A selected company-published Fastgen story links certification to enterprise
+    sales and claims two months.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How Fastgen got ISO 27001 certification in just 2 months to unlock enterprise
+    sales
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 19
+  statement: A selected company-published detoxi story links certification to partnerships.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How detoxi streamlined ISO 27001 certification to enable health insurance
+    partnerships
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 20
+  statement: A selected company-published Brand Leadership story claims reduced questionnaire
+    time.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How Brand Leadership cut security questionnaire time by over 50%
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 21
+  statement: Secfix markets reuse of a control set across frameworks.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Run every framework from one control set
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 22
+  statement: Secfix markets separate compliance programs within a group.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Run a distinct compliance program for each subsidiary, product, or business
+    unit
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 23
+  statement: Secfix markets recurring work coordination for ongoing audit readiness.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Recurring work is scheduled, assigned, and tracked
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 24
+  statement: The marketed collaboration spans several internal functions.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Compliance, IT, quality management, legal, HR, and management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 25
+  statement: The current retrieved employer page is a JavaScript shell; it does not
+    establish role openness.
+  url: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: posting
+  speaker: Secfix
+  quotation: You need to enable JavaScript to run this app.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/role.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 81e4daaaa5285c263b11bec853fd4c4a5e46a233ee28ce567e77a1f04f099178
+preparation:
+  mode: diagnostic
+  research_gate: fail
+  research_errors:
+  - 'row 1: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or
+    custom-N'
+  - 'row 2: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or
+    custom-N'
+  - 'row 3: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or
+    custom-N'
+  - 'row 4: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or
+    custom-N'
+  - 'row 5: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or
+    custom-N'
+  - 'row 6: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or
+    custom-N'
+  - 'slot 1 website-and-product-pages: no slot_results row and no queries run'
+  - 'slot 2 about-page: no slot_results row and no queries run'
+  - 'slot 3 what-is-sold: no slot_results row and no queries run'
+  - 'slot 4 pricing: no slot_results row and no queries run'
+  - 'slot 5 founders: no slot_results row and no queries run'
+  - 'slot 6 founder-posts: no slot_results row and no queries run'
+  - 'slot 7 company-social-pages: no slot_results row and no queries run'
+  - 'slot 8 funding-and-size: no slot_results row and no queries run'
+  - 'slot 9 legal-entity-and-status: no slot_results row and no queries run'
+  - 'slot 10 annual-and-interim-reports-us: no slot_results row and no queries run'
+  - 'slot 11 private-offering-filings-us: no slot_results row and no queries run'
+  - 'slot 12 annual-reports-other-countries: no slot_results row and no queries run'
+  - 'slot 13 investor-material: no slot_results row and no queries run'
+  - 'slot 14 news-and-launches: no slot_results row and no queries run'
+  - 'slot 15 employee-reviews: no slot_results row and no queries run'
+  - 'slot 16 docs-and-changelog: no slot_results row and no queries run'
+  - 'slot 17 integrations: no slot_results row and no queries run'
+  - 'slot 18 free-trial-contents: no slot_results row and no queries run'
+  - 'slot 19 stated-customers-and-icp: no slot_results row and no queries run'
+  - 'slot 20 testimonials: no slot_results row and no queries run'
+  - 'slot 21 case-study-results: no slot_results row and no queries run'
+  - 'slot 22 buyer-roles-and-triggers: no slot_results row and no queries run'
+  - 'slot 23 acquisition-channels-and-content: no slot_results row and no queries
+    run'
+  - 'slot 24 sales-motion: no slot_results row and no queries run'
+  - 'slot 25 onboarding-path: no slot_results row and no queries run'
+  - 'slot 26 job-posting: no slot_results row and no queries run'
+  - 'slot 27 careers-board: no slot_results row and no queries run'
+  - 'slot 28 pay-location-and-contact-rules: no slot_results row and no queries run'
+  - 'slot 29 gtm-people-on-team: no slot_results row and no queries run'
+  - 'slot 30 competitors-by-buyer-job: no slot_results row and no queries run'
+  - 'slot 31 own-comparison-pages: no slot_results row and no queries run'
+  - 'slot 32 competitor-pages: no slot_results row and no queries run'
+  - 'slot 33 directories-and-listings: no slot_results row and no queries run'
+  - 'slot 34 customer-named-alternatives: no slot_results row and no queries run'
+  - 'slot 35 review-sites: no slot_results row and no queries run'
+  - 'slot 36 reddit: no slot_results row and no queries run'
+  - 'slot 37 hacker-news-and-forums: no slot_results row and no queries run'
+  - 'slot 38 practitioner-posts: no slot_results row and no queries run'
+  - 'slot 39 blogs-newsletters-podcasts-video: no slot_results row and no queries
+    run'
+  - 'slot 40 complaints-and-switching-signals: no slot_results row and no queries
+    run'
+  - 'slot 41 competitor-filings: no slot_results row and no queries run'
+  - 'slot 42 category-analysis: no slot_results row and no queries run'
+  publication_ready: false

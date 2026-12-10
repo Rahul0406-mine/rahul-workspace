@@ -1,0 +1,29 @@
+job: claim-conflicts-listed
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000003
+status: supported
+result:
+  coverage: "All 25 logged claims were grouped by entity, metric, population, period and unit and compared. No genuine disagreement pair was found within these 25 claims. This is a none found result for the 25 logged claims only; the research run was a diagnostic direct read of five pages, so it does not say that no conflict exists elsewhere."
+  items: []
+claim_numbers: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: null
+    study_version: secfix-pilot-2026-11-30
+reasoning: "Every claim has the single speaker Secfix and comes from its own pages. Comparable groups: offer description (claims 1 and 10) agree in meaning, both describe automation plus experts. Funding (claim 15) and headcount (claim 16) each appear once. Founders (claims 12 to 14) are three different people with different roles, not competing answers about the same role. Customer story headlines (claims 18 to 20) describe three different customers. Feature and integration listings (claims 3 to 9) are different items. Marketing statements (claims 21 to 24) are different capabilities. Claim 25 says nothing about any other claim. The claim answer types outcome also records no conflict. Test applied: same entity, metric, population, period and unit with different values. No group met it. Strongest limit: a single-speaker, single-date source set cannot show a conflict even if one exists in third-party sources."
+limits:
+  - "Every source is a Secfix-owned page checked on 2026-11-30, so there is no second speaker that could disagree."
+  - "No publication dates exist, so a change over time between two statements could not be told from a conflict."
+  - "Diagnostic direct read of five pages, not a completed research library; the pricing page was inaccessible."
+  - "None found here means no pair among the 25 logged claims, not that the company has no disagreeing public statements."
+research_requests:
+  - missing_fact: "Independent statements about funding, headcount, founders and customer outcomes that could be compared with claims 12 to 20"
+    source_sought: "company registry, investor announcements, third-party press, customer-side statements"
+    affected_decision: "whether any disagreement pair exists once a second speaker is available"
+    stop_condition: "one independent source per fact compared, or documented absence"

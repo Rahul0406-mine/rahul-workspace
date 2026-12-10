@@ -1,0 +1,58 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-mid-market-group-programs"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-mid-market-group-programs"
+execution_attempt: "attempt-000088"
+status: "partial"
+result:
+  coverage: "One candidate use case examined, using claim 22 and the two required outcomes. The outcome is claimed by Secfix; the trigger, purpose and success criteria are not stated in any claim."
+  items:
+    - item_key: "job-statement-group-programs"
+      text: "When an organisation has several subsidiaries, products or business units (implied by the wording; trigger not stated), I want to run a distinct compliance program for each unit, so I can (higher purpose not stated, unknown). Core outcome is claimed by Secfix marketing wording and the job form is inferred from it; this is not customer testimony."
+      answer_type: "inferred"
+      claim_numbers:
+        - 22
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-group-programs"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-separate-programs-per-unit"
+          study_version: "secfix-pilot-2026-11-30"
+      situation_claims:
+        - 22
+      motivation_claims: []
+      outcome_claims:
+        - 22
+claim_numbers:
+  - 22
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-mid-market-group-programs"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-separate-programs-per-unit"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Claim 22 gives the marketed outcome, a distinct compliance program for each subsidiary, product or business unit. The situation, an organisation with several units, is only implied by that wording, so it is inferred, not observed. The job form is inferred from company messaging with the progress sought stated separately from the product. No claim states a trigger or why separate programs matter, so motivation stays empty and the personal job is unknown. One core outcome was found, so no boundary revision is requested."
+limits:
+  - "Every statement rests on Secfix marketing wording; no customer account was read."
+  - "The buyer role is unresolved and the mid-market label is not defined by the page text read."
+  - "Trigger, negative emotions, success criteria and higher level job are not evidenced."
+  - "Whether separate programs are needed for legal, audit or customer reasons is unknown."
+research_requests:
+  - missing_fact: "Why organisations need a separate program per unit, the trigger, and success criteria"
+    source_sought: "Customer-side statements, customer stories and the full mid-market page text"
+    affected_decision: "whether situation, motivation and success criteria can move from unknown to sourced"
+    stop_condition: "customer statement or page text read, or documented absence"
+  - missing_fact: "Buyer and decision maker role for group-level compliance programs"
+    source_sought: "Secfix solutions pages and customer stories naming who buys"
+    affected_decision: "personal job of the decision maker"
+    stop_condition: "buyer role quoted, or documented absence"

@@ -1,0 +1,13 @@
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+independent: true
+verdict: fail
+reviewed_at: '2026-11-30T19:09:49'
+unresolved_material_findings:
+- A partial one-sentence result can omit provenance and use arbitrary nonempty proposition
+  traces.
+- Generic division rejects valid revenue-per-employee and runway inputs; dedicated
+  dimensional and temporal operations are missing.
+review_scope: Implementation and bounded real-source outcome replay; not a completed
+  company study or independent model execution.
+source: Independent review in this chat, two rounds.

@@ -1,0 +1,366 @@
+{
+ "query": "client left url:x.com/i/article min_faves:30",
+ "when": "2026-12-09T21:48:56",
+ "items": [
+  {
+   "url": "https://x.com/itsalexvacca/status/2128557792755847507",
+   "links": [
+    "https://x.com/itsalexvacca/status/2128557792755847507",
+    "https://x.com/itsalexvacca/status/2128557792755847507/analytics"
+   ],
+   "text": "Alex Vacca\n@itsalexvacca\n\u00b7\nDec 4\n Article\nThe Only GTM Stack You'll Need in 2027\nThis is the GTM stack I'd run in 2027, with every tool doing 1 job.\nApollo pulls the companies. A Claude Haiku bot find",
+   "metrics": "3 replies, 3 reposts, 50 likes, 72 bookmarks, 3414 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/dr_cintas/status/2036853598793994449",
+   "links": [
+    "https://x.com/dr_cintas/status/2036853598793994449",
+    "https://x.com/dr_cintas/status/2036853598793994449/analytics"
+   ],
+   "text": "Alvaro Cintas\n@dr_cintas\n\u00b7\nMar 25\n Article\nClaude Cowork: The Complete Guide (From 0 to 100)\nEverything you need to know to set up, automate, and master Claude's desktop agent.\nMost AI tools are conve",
+   "metrics": "14 replies, 95 reposts, 699 likes, 2497 bookmarks, 979320 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/itsalexvacca/status/2125650039456559166",
+   "links": [
+    "https://x.com/itsalexvacca/status/2125650039456559166",
+    "https://x.com/itsalexvacca/status/2125650039456559166/analytics"
+   ],
+   "text": "Alex Vacca\n@itsalexvacca\n\u00b7\nNov 25\n Article\nHow To Run Your GTM In 2027 (Do These 9 Things First)\nBefore you buy one more GTM tool for 2027, there are 9 things I'd do first.\nI'm taking them from the 31",
+   "metrics": "7 replies, 8 reposts, 94 likes, 254 bookmarks, 26434 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/YesJustBen/status/2038951517911146878",
+   "links": [
+    "https://x.com/YesJustBen/status/2038951517911146878",
+    "https://x.com/YesJustBen/status/2038951517911146878/analytics"
+   ],
+   "text": "Mr Ben\n@YesJustBen\n\u00b7\nMar 31\n Article\nmy clients pay me $3,500/month to run automations i built in plain english\nthree clients. $10,500 a month. retainer contracts.\nnone of them care how the automation",
+   "metrics": "3 replies, 5 reposts, 58 likes, 167 bookmarks, 17586 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/itsalexvacca/status/2044502868556992937",
+   "links": [
+    "https://x.com/itsalexvacca/status/2044502868556992937",
+    "https://x.com/itsalexvacca/status/2044502868556992937/analytics"
+   ],
+   "text": "Alex Vacca\n@itsalexvacca\n\u00b7\nApr 16\n Article\nHow to Build Services-as-Software Business \nSequoia partner Julien Bek recently published the thesis I have been betting on since 2022. \nHe calls it \"Service",
+   "metrics": "36 replies, 215 reposts, 2001 likes, 6274 bookmarks, 870885 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/jakecastilloooo/status/2069417525947912540",
+   "links": [
+    "https://x.com/jakecastilloooo/status/2069417525947912540",
+    "https://x.com/jakecastilloooo/status/2069417525947912540/analytics"
+   ],
+   "text": "Jake Castillo\n@jakecastilloooo\n\u00b7\nJun 23\n Article\nThe Ultimate Guide To Build And Scale Consumer Apps\nI ran the marketing and operations for Cal AI that took us from nothing to #1 app in Health & Fitne",
+   "metrics": "51 replies, 232 reposts, 2789 likes, 9891 bookmarks, 988080 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/DeRonin_/status/2076690611399176506",
+   "links": [
+    "https://x.com/DeRonin_/status/2076690611399176506",
+    "https://x.com/DeRonin_/status/2076690611399176506/analytics"
+   ],
+   "text": "Ronin\n@DeRonin_\n\u00b7\nJul 13\n Article\nStart a 1-Person Business with Claude (FULL COURSE)\nI run a $40k MRR agency with zero employees\nNo developers. No sales team. No ops manager. No agency partners takin",
+   "metrics": "64 replies, 237 reposts, 1741 likes, 5390 bookmarks, 637427 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/itsalexvacca/status/2048486401105358933",
+   "links": [
+    "https://x.com/itsalexvacca/status/2048486401105358933",
+    "https://x.com/itsalexvacca/status/2048486401105358933/analytics"
+   ],
+   "text": "Alex Vacca\n@itsalexvacca\n\u00b7\nApr 27\n Article\nHow to Build a One-Person Services-as-Software Company\nOne person can now run an AI services business that generates the revenue a 30-person agency used to n",
+   "metrics": "15 replies, 114 reposts, 929 likes, 2712 bookmarks, 100124 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/tuanle/status/2128882123184783622",
+   "links": [
+    "https://x.com/tuanle/status/2128882123184783622",
+    "https://x.com/tuanle/status/2128882123184783622/analytics"
+   ],
+   "text": "Tuan Le\n@tuanle\n\u00b7\nDec 4\n Article\nHow I Accidentally Built a $10 Million Business\nI started editing YouTube videos for $20 when I was 15.\nThis year, Shortscut crossed $10 million in annual recurring re",
+   "metrics": "8 replies, 26 reposts, 200 likes, 246 bookmarks, 18124 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/EXM7777/status/2051663177746878760",
+   "links": [
+    "https://x.com/EXM7777/status/2051663177746878760",
+    "https://x.com/EXM7777/status/2051663177746878760/analytics"
+   ],
+   "text": "Machina\n@EXM7777\n\u00b7\nMay 5\n Article\nHow to build an ai-powered agency from $0 to $50k MRR: \nFor the first time in the history of the agency model, the bottleneck between you and $50K a month is no longe",
+   "metrics": "24 replies, 57 reposts, 673 likes, 1824 bookmarks, 121906 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/itsalexvacca/status/2041547607995228198",
+   "links": [
+    "https://x.com/itsalexvacca/status/2041547607995228198",
+    "https://x.com/itsalexvacca/status/2041547607995228198/analytics"
+   ],
+   "text": "Alex Vacca\n@itsalexvacca\n\u00b7\nApr 7\n Article\nWhy We Sent Zero Emails to 40% of Our TAM\nOur total addressable market was 15,000 companies. We ran AI qualification scoring and cut it to 8,900 before sendin",
+   "metrics": "4 replies, 11 reposts, 84 likes, 176 bookmarks, 28683 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/elvar_official/status/2129919943848153259",
+   "links": [
+    "https://x.com/elvar_official/status/2129919943848153259",
+    "https://x.com/elvar_official/status/2129919943848153259/analytics"
+   ],
+   "text": "Elvar\n@elvar_official\n\u00b7\nDec 7\n Article\nHow I Built an AI Content Factory in One Browser\nI made $14,780 last month from 3 clients. 5 AI tools made the content. Octo Browser kept the clients apart.\nThe ",
+   "metrics": "7 replies, 5 reposts, 52 likes, 45 bookmarks, 5879 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Voxyz_ai/status/2062928213605543938",
+   "links": [
+    "https://x.com/Voxyz_ai/status/2062928213605543938",
+    "https://x.com/Voxyz_ai/status/2062928213605543938/analytics"
+   ],
+   "text": "Vox\n@Voxyz_ai\n\u00b7\nJun 5\n Article\nStart with Repetitive, High-Judgment Work: Building Your First Skill Library\nThe first step in building a skill library is the easiest to get wrong.\nMany people start wi",
+   "metrics": "5 replies, 30 reposts, 195 likes, 384 bookmarks, 21931 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/coreyganim/status/2028470330247803361",
+   "links": [
+    "https://x.com/coreyganim/status/2028470330247803361",
+    "https://x.com/coreyganim/status/2028470330247803361/analytics"
+   ],
+   "text": "Corey Ganim\n@coreyganim\n\u00b7\nMar 2\n Article\nClaude Cowork Masterclass for Beginners (full tutorial)\nMost people are still using Claude like a chatbot. Ask a question, get an answer, repeat.\nThat's leavin",
+   "metrics": "108 replies, 934 reposts, 6613 likes, 30839 bookmarks, 5270833 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/ridark_eth/status/2129921537998278825",
+   "links": [
+    "https://x.com/ridark_eth/status/2129921537998278825",
+    "https://x.com/ridark_eth/status/2129921537998278825/analytics"
+   ],
+   "text": "Ridark\n@ridark_eth\n\u00b7\nDec 7\n Article\nThe Most Profitable AI Business of 2027\nGoldman Sachs forecasts the creator economy at $480 billion by 2027, nearly double the $250 billion it measured in 2023.\nThe",
+   "metrics": "32 replies, 33 reposts, 280 likes, 533 bookmarks, 60212 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/charliejhills/status/2129560028873208319",
+   "links": [
+    "https://x.com/charliejhills/status/2129560028873208319",
+    "https://x.com/charliejhills/status/2129560028873208319/analytics"
+   ],
+   "text": "Charlie Hills\n@charliejhills\n\u00b7\nDec 6\n Article\nHow to get dangerously good at AI before 2027 (in 26 days)\nDo one a day and you'll start 2027 ahead of almost everyone you work with.\nThis is the X versio",
+   "metrics": "13 replies, 33 reposts, 272 likes, 584 bookmarks, 51870 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/51bodila/status/2039005867983470828",
+   "links": [
+    "https://x.com/51bodila/status/2039005867983470828",
+    "https://x.com/51bodila/status/2039005867983470828/analytics"
+   ],
+   "text": "bodila\n@51bodila\n\u00b7\nMar 31\n Article\nHow to find a client and sell them a website for $5,000 made with AI for $0 in 1 hour (Part II)\nThis is not clickbait or scam\nYou can make $$$$ in just a few days\nI ",
+   "metrics": "10 replies, 27 reposts, 235 likes, 578 bookmarks, 115551 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/imsehej/status/2034682603803234382",
+   "links": [
+    "https://x.com/imsehej/status/2034682603803234382",
+    "https://x.com/imsehej/status/2034682603803234382/analytics"
+   ],
+   "text": "Singh\n@imsehej\n\u00b7\nMar 19\n Article\nBuilt an info product in 3 hours using claude posted it from a faceless page\nfirst sale in 4 days\n$4,100 in the first month\ntotal human effort: one afternoon\neverythin",
+   "metrics": "5 replies, 13 reposts, 211 likes, 446 bookmarks, 16846 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Shawnife/status/2031319212229107990",
+   "links": [
+    "https://x.com/Shawnife/status/2031319212229107990",
+    "https://x.com/Shawnife/status/2031319212229107990/analytics"
+   ],
+   "text": "Iseunife The First\n@Shawnife\n\u00b7\nMar 10\n Article\nThe Freelancer's Guide to Using Claude\nThere is a pattern I keep seeing: talented freelancers, good at what they do, stuck earning less than they should.",
+   "metrics": "19 replies, 121 reposts, 353 likes, 1059 bookmarks, 155061 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/MitchellKeller_/status/2124907888367792309",
+   "links": [
+    "https://x.com/MitchellKeller_/status/2124907888367792309",
+    "https://x.com/MitchellKeller_/status/2124907888367792309/analytics"
+   ],
+   "text": "Mitchell Keller\n@MitchellKeller_\n\u00b7\nNov 23\n Article\nHow to Be a World-Class GTM Engineer\nTL;DR: The full roadmap to world-class GTM engineering: the skills to start with, the level 1 to 3 system, how t",
+   "metrics": "19 replies, 13 reposts, 152 likes, 271 bookmarks, 13367 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/MichLieben/status/2126000967573471589",
+   "links": [
+    "https://x.com/MichLieben/status/2126000967573471589",
+    "https://x.com/MichLieben/status/2126000967573471589/analytics"
+   ],
+   "text": "Michel Lieben\n@MichLieben\n\u00b7\nNov 26\n Article\nHow to build lead lists in Claude Code (for really cheap)\nWe went through 1M+ cold emails in Instantly: 100K blasts got 2-3% reply rates, while lists of 500",
+   "metrics": "9 replies, 20 reposts, 130 likes, 430 bookmarks, 35661 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/DeRonin_/status/2062301065312407891",
+   "links": [
+    "https://x.com/DeRonin_/status/2062301065312407891",
+    "https://x.com/DeRonin_/status/2062301065312407891/analytics"
+   ],
+   "text": "Ronin\n@DeRonin_\n\u00b7\nJun 4\n Article\nHow I Run an AI Agency Solo (No Employees, $40k MRR)\nI run an agency that does $40k MRR\nNo employees. No contractors. No standups. No payroll. No \"let me check with my",
+   "metrics": "68 replies, 106 reposts, 1187 likes, 3162 bookmarks, 261182 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Atenov_D/status/2128589483654410365",
+   "links": [
+    "https://x.com/Atenov_D/status/2128589483654410365",
+    "https://x.com/Atenov_D/status/2128589483654410365/analytics"
+   ],
+   "text": "Atenov int.\n@Atenov_D\n\u00b7\nDec 4\n Article\nHow to Use Gemini 4 Neon to Build an AI Business and Find Your First Customers\nGoogle just released Gemini 4 Neon. Paired with Antigravity, it can help you turn ",
+   "metrics": "8 replies, 9 reposts, 34 likes, 29 bookmarks, 22655 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/danmartell/status/2074164927137468561",
+   "links": [
+    "https://x.com/danmartell/status/2074164927137468561",
+    "https://x.com/danmartell/status/2074164927137468561/analytics"
+   ],
+   "text": "Dan Martell\n@danmartell\n\u00b7\nJul 6\n Article\n1000+ hours of Learning Claude in 15 Minutes (Beginner to Pro)\nI've spent over 1,000 hours inside Claude.\nEvery. Single. Day.\nBuilding tools. Running workflows",
+   "metrics": "11 replies, 41 reposts, 185 likes, 461 bookmarks, 43917 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/coreyganim/status/2046938820621357093",
+   "links": [
+    "https://x.com/coreyganim/status/2046938820621357093",
+    "https://x.com/coreyganim/status/2046938820621357093/analytics"
+   ],
+   "text": "Corey Ganim\n@coreyganim\n\u00b7\nApr 22\n Article\nClaude Design Masterclass for Beginners (FULL COURSE)\nYou've got an idea. A landing page. A pitch deck. A product prototype. But you're not a designer, and hi",
+   "metrics": "7 replies, 132 reposts, 864 likes, 1880 bookmarks, 292865 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/giyu_codes/status/1855657905611260216",
+   "links": [
+    "https://x.com/giyu_codes/status/1855657905611260216",
+    "https://x.com/giyu_codes/status/1855657905611260216/analytics"
+   ],
+   "text": "giyu_codes\n@giyu_codes\n\u00b7\nNov 10, 2024\n Article\nHow I got a job in tech in 30 days. Zero experience -> First job. \nThe purpose of this article is to give you the real ACTIONABLE steps to take on gettin",
+   "metrics": "76 replies, 433 reposts, 6592 likes, 10905 bookmarks, 953568 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/ItsMeBenChan/status/2128457620738720028",
+   "links": [
+    "https://x.com/ItsMeBenChan/status/2128457620738720028",
+    "https://x.com/ItsMeBenChan/status/2128457620738720028/analytics"
+   ],
+   "text": "Benjamin Chan\n@ItsMeBenChan\n\u00b7\nDec 3\n Article\n1000 Days Of Twitter Growth Advice In 7 Minutes\nI spent 1000 days studying what makes the best content on X.\nTried every single algorithm hack.\n80% of them",
+   "metrics": "7 replies, 6 reposts, 52 likes, 103 bookmarks, 11693 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/heynavtoor/status/2042291937483637219",
+   "links": [
+    "https://x.com/heynavtoor/status/2042291937483637219",
+    "https://x.com/heynavtoor/status/2042291937483637219/analytics"
+   ],
+   "text": "Nav Toor\n@heynavtoor\n\u00b7\nApr 9\n Article\n7 Claude Skills That Sell for $2,000-$5,000/Month. I Built All 7. Here's the Exact Blueprint\nThree weeks ago, I built a Claude Skill in 47 minutes.\nIt takes a 45-",
+   "metrics": "13 replies, 75 reposts, 739 likes, 3372 bookmarks, 428646 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/milesdeutscher/status/2130329068696731656",
+   "links": [
+    "https://x.com/milesdeutscher/status/2130329068696731656",
+    "https://x.com/milesdeutscher/status/2130329068696731656/analytics"
+   ],
+   "text": "Miles Deutscher\n@milesdeutscher\n\u00b7\nDec 8\n Article\nI Made 8 Figures at 24. Here's How I'd Do It Again in 2027 (practical advice)\nIf you're young, ambitious, and know you want more out of life, but haven",
+   "metrics": "22 replies, 85 reposts, 519 likes, 1205 bookmarks, 143722 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/DinScales26/status/2124822144894882160",
+   "links": [
+    "https://x.com/DinScales26/status/2124822144894882160",
+    "https://x.com/DinScales26/status/2124822144894882160/analytics"
+   ],
+   "text": "Din\n@DinScales26\n\u00b7\nNov 23\n Article\nHow To Master Linkedin Outreach With Claude (Full Guide)\n4M+ LinkedIn dms sent\n1,000+ meetings booked for B2B companies\nClaude does the reading, the research and the",
+   "metrics": "1 reply, 3 reposts, 41 likes, 108 bookmarks, 23940 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/hellosprice/status/2070265741165969701",
+   "links": [
+    "https://x.com/hellosprice/status/2070265741165969701",
+    "https://x.com/hellosprice/status/2070265741165969701/analytics"
+   ],
+   "text": "Samantha Price\n@hellosprice\n\u00b7\nJun 26\n Article\nopen to work: startup jobs  \nthe most interesting jobs aren't always on linkedin. 22 roles open across eng + sales at AI startups that are genuinely crush",
+   "metrics": "14 replies, 13 reposts, 191 likes, 320 bookmarks, 31097 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/coldemailchris/status/2128965676492611949",
+   "links": [
+    "https://x.com/coldemailchris/status/2128965676492611949",
+    "https://x.com/coldemailchris/status/2128965676492611949/analytics"
+   ],
+   "text": "Christian\n@coldemailchris\n\u00b7\nDec 5\n Article\nHow To Master Cold Calling... (FULL COURSE)\nFor one of our clients, 41,150 cold emails booked 20 meetings.\nAnd 32,577 cold calls into the same market booked ",
+   "metrics": "5 replies, 6 reposts, 83 likes, 293 bookmarks, 32082 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/0xchromium/status/2071938151061377459",
+   "links": [
+    "https://x.com/0xchromium/status/2071938151061377459",
+    "https://x.com/0xchromium/status/2071938151061377459/analytics"
+   ],
+   "text": "Chrome\n@0xchromium\n\u00b7\nJun 30\n Article\nOne Claude System That Makes You the $2,000 Freelancer\nSomewhere right now a freelancer is charging a client $2,000, and the work behind it is not magic, it's a se",
+   "metrics": "8 replies, 14 reposts, 56 likes, 104 bookmarks, 64410 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/paolo_scales/status/2015795450851274996",
+   "links": [
+    "https://x.com/paolo_scales/status/2015795450851274996",
+    "https://x.com/paolo_scales/status/2015795450851274996/analytics"
+   ],
+   "text": "paolo trivellato\n@paolo_scales\n\u00b7\nJan 26\n Article\nhow to print \u00a3287,000 in 2026 with a linkedin inbound funnel\nthis is the EXACT step-by-step system that helped 40+ B2B companies scale past $500k ARR w",
+   "metrics": "12 replies, 15 reposts, 150 likes, 601 bookmarks, 70971 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Timmysofine/status/2033905129703846242",
+   "links": [
+    "https://x.com/Timmysofine/status/2033905129703846242",
+    "https://x.com/Timmysofine/status/2033905129703846242/analytics"
+   ],
+   "text": "Oluwatimileyin\n@Timmysofine\n\u00b7\nMar 17\n Article\nHow to Make Money With Claude in 2026: A Proven Guide From Someone Who Actually Did It\nLet me tell you what most guides about making money with AI get wro",
+   "metrics": "26 replies, 128 reposts, 810 likes, 1333 bookmarks, 42023 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/runsonai/status/2087188785431785873",
+   "links": [
+    "https://x.com/runsonai/status/2087188785431785873",
+    "https://x.com/runsonai/status/2087188785431785873/analytics"
+   ],
+   "text": "Thanh Pham\n@runsonai\n\u00b7\nAug 11\n Article\nHow I Run an AI Consulting Practice with AI Agents\nBefore I go to bed, I press one button labeled Supervise on my Streamdeck. It starts a watchdog over my agent ",
+   "metrics": "8 replies, 12 reposts, 138 likes, 364 bookmarks, 11025 views",
+   "card": null
+  }
+ ]
+}

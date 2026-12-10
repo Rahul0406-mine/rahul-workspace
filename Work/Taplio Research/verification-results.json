@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-06T22:44:17",
+  "source": "Local retained evidence only; no new network calls",
+  "accounting": {
+    "ledger_rows": 19,
+    "attempts": 18,
+    "successful_responses": 12,
+    "failed_responses": 6,
+    "cache_hits": 1,
+    "raw_files": 18,
+    "raw_files_with_headers": 6,
+    "all_ledger_files_exist": true
+  },
+  "coverage": {
+    "observations": 180,
+    "unique_post_identities": 172,
+    "unique_exact_texts": 157,
+    "unique_author_profiles": 134,
+    "coded_rows": 172,
+    "coded_unique_identities": 172,
+    "missing_coded_identities": [],
+    "normalized_originals_equal_raw": true
+  },
+  "postings": {
+    "historical_csv_rows": 85,
+    "historical_nonempty_descriptions": 82,
+    "historical_distinct_companies_with_text": 78,
+    "newer_core_rows": 55,
+    "newer_core_with_description": 37,
+    "all_core_with_description": 116
+  },
+  "limits": [
+    "Original LinkedIn posts, commenters and current account state not verified.",
+    "No independent full recoding; selected key claims traced only.",
+    "The reported numerator 12 has not been independently reclassified across all source rows."
+  ]
+}

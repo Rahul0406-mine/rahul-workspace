@@ -1,0 +1,73 @@
+job: "buyer-roles-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-brand-leadership-questionnaires"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-brand-leadership-questionnaires"
+execution_attempt: "attempt-000058"
+status: "not enough evidence"
+result:
+  items:
+    - item_key: "role-user"
+      text: "User role for the Brand Leadership questionnaires use case is not stated. The only evidence is a company-published story headline; the story text was not read."
+      answer_type: "not public from the sources checked"
+      claim_numbers: [20]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-brand-leadership-questionnaires"
+          study_version: "secfix-pilot-2026-11-30"
+      role_kind: "user"
+      job_title: "not stated"
+    - item_key: "role-recommender"
+      text: "Recommender role for the Brand Leadership questionnaires use case is not stated. No claim names who recommends the product."
+      answer_type: "not public from the sources checked"
+      claim_numbers: [20]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-brand-leadership-questionnaires"
+          study_version: "secfix-pilot-2026-11-30"
+      role_kind: "recommender"
+      job_title: "not stated"
+    - item_key: "role-approver"
+      text: "Approver role for the Brand Leadership questionnaires use case is not stated. Budget authority is not inferred from seniority or from the customer name."
+      answer_type: "not public from the sources checked"
+      claim_numbers: [20]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-brand-leadership-questionnaires"
+          study_version: "secfix-pilot-2026-11-30"
+      role_kind: "approver"
+      job_title: "not stated"
+    - item_key: "role-payer"
+      text: "Payer role for the Brand Leadership questionnaires use case is not stated. Pricing was not accessible and no claim names who pays."
+      answer_type: "not public from the sources checked"
+      claim_numbers: [20]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-brand-leadership-questionnaires"
+          study_version: "secfix-pilot-2026-11-30"
+      role_kind: "payer"
+      job_title: "not stated"
+  coverage: "Four roles checked (user, recommender, approver, payer) against all 25 claims in the packet. Only claim 20, a company-published story headline naming Brand Leadership, relates to this use case. No claim names any role or job title. Incomplete, not a finding of absence."
+claim_numbers: [20]
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-brand-leadership-questionnaires"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "The customer-segments-named outcome records the customer role for this candidate as unresolved because the story text was not read. Claim 20 is a headline claiming security questionnaire time was cut by over 50 percent; it names a customer (Brand Leadership) but no person, function or job title. A typical buying committee is not evidence, so each of the four roles stays not stated. Missing role statements do not prove that no such role exists."
+limits:
+  - "Only a headline was read; the Brand Leadership story text and any customer-side statements were not."
+  - "Claim 20 is a Secfix assertion, not customer testimony."
+  - "Not stated does not mean absent; it means not evidenced in the sources checked."
+research_requests:
+  - missing_fact: "Job titles of the people who use, recommend, approve and pay for Secfix at Brand Leadership"
+    source_sought: "Full Brand Leadership story page and any customer-side statement or Secfix sales material naming roles"
+    affected_decision: "Whether any of the four roles can move from not stated to a named job title"
+    stop_condition: "Story text read and roles quoted, or documented absence"

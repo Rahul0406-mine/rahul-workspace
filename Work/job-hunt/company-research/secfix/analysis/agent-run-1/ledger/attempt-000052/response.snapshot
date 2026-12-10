@@ -1,0 +1,73 @@
+job: "buyer-roles-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "label-mid-market"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "label-mid-market"
+execution_attempt: "attempt-000052"
+status: "not enough evidence"
+result:
+  coverage: "Checked all 25 claims and the finished customer-segments-named outcome for the label-mid-market item. The only claim tied to this item is claim 21, a marketing line, and it names no user, recommender, approver or payer. None found after checking, not unsearched."
+  items:
+    - item_key: "label-mid-market-user"
+      text: "Who uses the product for the mid-market label is not stated. The customer-segments-named outcome records the label as a page address only and customer role as unresolved."
+      answer_type: "not public from the sources checked"
+      role_kind: "user"
+      job_title: "not stated"
+      claim_numbers: [21]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "label-mid-market"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "label-mid-market-recommender"
+      text: "Who recommends the product for the mid-market label is not stated in any claim."
+      answer_type: "not public from the sources checked"
+      role_kind: "recommender"
+      job_title: "not stated"
+      claim_numbers: [21]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "label-mid-market"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "label-mid-market-approver"
+      text: "Who approves the purchase for the mid-market label is not stated in any claim."
+      answer_type: "not public from the sources checked"
+      role_kind: "approver"
+      job_title: "not stated"
+      claim_numbers: [21]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "label-mid-market"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "label-mid-market-payer"
+      text: "Who pays for the product for the mid-market label is not stated in any claim."
+      answer_type: "not public from the sources checked"
+      role_kind: "payer"
+      job_title: "not stated"
+      claim_numbers: [21]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "label-mid-market"
+          study_version: "secfix-pilot-2026-11-30"
+claim_numbers: [21]
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "label-mid-market"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "The label-mid-market item comes from the solutions page address. The parent outcome says the page text does not define the group and marks customer role unresolved. Claim 21 is a use case line, not a buyer statement. The method forbids inferring roles from seniority or from a typical buying committee, so all four roles stay not stated."
+limits:
+  - "The label is a page address, not a defined customer group."
+  - "A company marketing page is a company assertion, and no claim names any buyer role."
+  - "Unknown roles do not prove that no such roles exist."
+research_requests:
+  - missing_fact: "Who Secfix names as the user, recommender, approver and payer for its mid-market offer"
+    source_sought: "Secfix mid-market page text beyond the saved passages, other solutions pages, and customer-side statements"
+    affected_decision: "whose job the product must serve in a mid-market deal"
+    stop_condition: "buyer roles read, or documented absence on the pages checked"

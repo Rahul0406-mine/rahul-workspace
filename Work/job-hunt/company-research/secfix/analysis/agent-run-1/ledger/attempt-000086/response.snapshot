@@ -1,0 +1,53 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "label-mid-market"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "label-mid-market"
+execution_attempt: "attempt-000086"
+status: "not enough evidence"
+result:
+  coverage: "Empty inventory, reason incomplete: label-mid-market is a source label taken from a page address. The page text read does not say who counts as mid-market, so no customer actor, situation, trigger or single core outcome can be stated for the label itself."
+  items: []
+  situation_claims: null
+  motivation_claims: null
+  outcome_claims: null
+claim_numbers:
+  - 21
+  - 22
+  - 23
+  - 24
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "label-mid-market"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-mid-market-one-control-set"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-mid-market-group-programs"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-mid-market-recurring-work"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Bound to candidate segment label-mid-market. The customer-segments-named outcome marks this item as a label only with customer role and core job unresolved (claim 21 is the only claim tied to the label). The same page carries three different company-worded outcomes: reuse of one control set across frameworks (claim 21), separate programs per subsidiary, product or business unit (claim 22), and scheduled, assigned and tracked recurring work (claim 23). Claim 24 names collaborating functions but not who buys. These are three distinct core outcomes, so they are not merged into one job here. They already exist as separate candidate use cases (usecase-mid-market-one-control-set, usecase-mid-market-group-programs, usecase-mid-market-recurring-work), and each should receive its own business job run. A candidate-boundary revision is requested: the label should not be treated as one segment with one job. No higher purpose or customer motivation is evidenced, and none is inferred from company marketing."
+limits:
+  - "The label comes from the page address; no definition of mid-market, such as size or other descriptors, is in the claims."
+  - "All wording is Secfix marketing, so any job would be claimed or inferred, not customer testimony."
+  - "Customer situation, trigger and higher purpose are not stated in any claim."
+  - "Empty items here do not show that no job exists, only that the label alone does not support one."
+research_requests:
+  - missing_fact: "Who Secfix defines as mid-market, with size or other descriptors, situation and buyer role"
+    source_sought: "mid-market solutions page text beyond the saved passages, other Secfix solutions pages"
+    affected_decision: "whether label-mid-market resolves to a customer actor and a single core job"
+    stop_condition: "definition read, or documented absence on the pages checked"
+  - missing_fact: "Candidate-boundary revision: confirm that the three mid-market use cases replace the label as the units for business job statements"
+    source_sought: "the customer-segments-named outcome and the mid-market page"
+    affected_decision: "which candidate items receive a business job run"
+    stop_condition: "the three use cases are accepted as separate candidates, or the label is given a source definition that unifies them"

@@ -1,0 +1,19 @@
+{
+  "status": "passed within stated limits",
+  "source_sha256": "9defe5c12200f87ad2e3ce0fc6b73615eabdb04439cc28647af4807d7e9b799b",
+  "classified_core_roles": 137,
+  "retained_descriptions_screened": 116,
+  "missing_descriptions_unknown": 21,
+  "source_backed_category_entries": 79,
+  "all_evidence_quotes_match_retained_source_offsets": true,
+  "category_role_and_employer_counts_recomputed": true,
+  "preserved_original_data_files": 46,
+  "raw_ledger_normalized_coding_and_codebook_hashes_unchanged": true,
+  "reading_files_checked": 10,
+  "local_link_errors": [],
+  "analysis_script_syntax": "passed",
+  "independent_second_coder": "not performed",
+  "semantic_review": "Matching passages and context manually adjudicated; not a second full line-by-line reading of all descriptions",
+  "external_verification": "not performed",
+  "readiness_or_customer_fit_certified": false
+}

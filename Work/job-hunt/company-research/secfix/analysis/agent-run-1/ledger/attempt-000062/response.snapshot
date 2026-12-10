@@ -1,0 +1,67 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-mid-market-recurring-work"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-mid-market-recurring-work"
+execution_attempt: "attempt-000062"
+status: "partial"
+result:
+  coverage: "One candidate use case (usecase-mid-market-recurring-work) bound to its parent customer-segments-named item and its matching value-propositions-listed item. Only claims 23 and 24 speak to it. Situation, trigger, success criteria and higher purpose are not stated in any claim."
+  items:
+    - item_key: "job-usecase-mid-market-recurring-work"
+      text: "When compliance work has to be repeated over time (situation inferred from the wording 'ongoing audit readiness'; the trigger is not stated), I want to keep ongoing audit readiness running through scheduled, assigned and tracked recurring tasks, so I can [higher purpose not stated in the sources]. This is a claimed job from company marketing, not customer testimony."
+      answer_type: "inferred"
+      claim_numbers:
+        - 23
+        - 24
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-recurring-work"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-recurring-work-tracked"
+          study_version: "secfix-pilot-2026-11-30"
+      customer_actor: "unresolved; the internal functions compliance, IT, quality management, legal, HR and management are named as collaborating (claim 24); the buyer is not stated"
+      situation: "recurring compliance work that must continue for audit readiness (inferred from claim 23 statement); specific trigger unknown"
+      expected_outcome: "keep ongoing audit readiness running through assigned recurring tasks"
+      success_criteria: "unknown; the sources give no measurable direction or level"
+      higher_purpose: "unknown; not stated in any claim"
+      personal_job: "unknown; no interviews were run and nothing in the claims names it"
+      situation_claims:
+        - 24
+      motivation_claims: []
+      outcome_claims:
+        - 23
+  situation_claims:
+    - 24
+  motivation_claims: []
+  outcome_claims:
+    - 23
+claim_numbers:
+  - 23
+  - 24
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-mid-market-recurring-work"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-recurring-work-tracked"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Inputs: claim 23 (quotation 'Recurring work is scheduled, assigned, and tracked', statement words it as ongoing audit readiness) and claim 24 (collaborating functions). The segment outcome and the promise outcome both rest on claim 23 and are claimed company wording. Test: customer actor and progress sought were separated from the product. The progress sought is keeping audit readiness running; the product feature is scheduling, assigning and tracking. Only one core outcome appears, so no boundary revision is needed. Situation is inferred from the claim statement; trigger, success criteria, higher purpose and personal job have no evidence and stay unknown."
+limits:
+  - "Every element rests on Secfix marketing wording; no customer testimony."
+  - "Buyer and role are not stated; claim 24 lists functions, not a buyer."
+  - "The mid-market label comes from the page address; the page text read does not define who counts as mid-market."
+  - "Higher purpose, trigger, success criteria and personal job are unknown, not absent."
+research_requests:
+  - missing_fact: "Who the page says the recurring work coordination is for, the trigger that makes them need it, and what they use it to achieve"
+    source_sought: "Full mid-market solutions page text and customer-side statements about ongoing audit readiness"
+    affected_decision: "the situation, success criteria and higher purpose of this job"
+    stop_condition: "segment, trigger and purpose statements read, or documented absence on the pages checked"

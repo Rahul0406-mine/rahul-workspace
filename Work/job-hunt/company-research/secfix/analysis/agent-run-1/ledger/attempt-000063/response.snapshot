@@ -1,0 +1,67 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-fastgen-enterprise-sales"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-fastgen-enterprise-sales"
+execution_attempt: "attempt-000063"
+status: "partial"
+result:
+  coverage: "One candidate use case (usecase-fastgen-enterprise-sales) bound to its parent customer-segments-named item and its matching value-propositions-listed item. Only claim 18, a company-published headline, speaks to it. The story text was not read."
+  items:
+    - item_key: "job-usecase-fastgen-enterprise-sales"
+      text: "When enterprise sales are pursued and certification is the stated gate (situation and trigger taken from the headline only, not confirmed), I want to obtain ISO 27001 certification, so I can unlock enterprise sales. The company headline adds the wording 'in just 2 months', which is a claimed success level. This is a claimed job from company marketing, not customer testimony."
+      answer_type: "claimed"
+      claim_numbers:
+        - 18
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-fastgen-enterprise-sales"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-fastgen-fast-certification"
+          study_version: "secfix-pilot-2026-11-30"
+      customer_actor: "Fastgen as named in the headline; the role of the person who acts is unresolved"
+      situation: "pursuing enterprise sales where ISO 27001 certification is implied to matter (inferred from the headline); concrete trigger unknown"
+      expected_outcome: "obtain ISO 27001 certification"
+      success_criteria: "claimed: certification in two months (claim 18); no measurable level confirmed by a customer"
+      higher_purpose: "claimed: unlock enterprise sales (claim 18)"
+      personal_job: "unknown; not evidenced"
+      situation_claims:
+        - 18
+      motivation_claims:
+        - 18
+      outcome_claims:
+        - 18
+  situation_claims:
+    - 18
+  motivation_claims:
+    - 18
+  outcome_claims:
+    - 18
+claim_numbers:
+  - 18
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-fastgen-enterprise-sales"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-fastgen-fast-certification"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Inputs: claim 18 (quotation 'How Fastgen got ISO 27001 certification in just 2 months to unlock enterprise sales') and the two parent outcomes, which both rest on that single claim. The progress sought is getting certified; enterprise sales is the stated higher purpose; the product role (Secfix) is kept apart. One core outcome appears, so no boundary revision. The headline is a company assertion, so the job is claimed. Context details such as Fastgen's size or why enterprise buyers require certification are not evidenced and are left unknown."
+limits:
+  - "Headline only; the story text and the customer were not checked."
+  - "The two months figure is a company claim, not a confirmed customer result."
+  - "Customer role, trigger and negative emotions are not stated."
+  - "Whether buyers require ISO 27001 is not evidenced; the headline only links certification to unlocking sales."
+research_requests:
+  - missing_fact: "Full Fastgen story text, customer role and the situation that led to the certification effort"
+    source_sought: "the Fastgen story page and any Fastgen-side statement"
+    affected_decision: "situation, trigger, success criteria and higher purpose for this job"
+    stop_condition: "story text read, or documented absence"

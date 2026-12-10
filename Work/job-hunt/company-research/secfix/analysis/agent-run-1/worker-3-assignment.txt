@@ -1,0 +1,16 @@
+Worker 3 packets (5). Read these first: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/worker-brief.yaml and /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/shared-contract.yaml.
+1. packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/workplace-type-recorded__role-ashby-posting-59670476.slim.yaml
+   attempt name (use as execution_attempt): attempt-000077
+   response path: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/workplace-type-recorded__role-ashby-posting-59670476.yaml
+2. packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/hiring-locations-recorded__role-ashby-posting-59670476.slim.yaml
+   attempt name (use as execution_attempt): attempt-000078
+   response path: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/hiring-locations-recorded__role-ashby-posting-59670476.yaml
+3. packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/pay-range-recorded__role-ashby-posting-59670476.slim.yaml
+   attempt name (use as execution_attempt): attempt-000079
+   response path: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/pay-range-recorded__role-ashby-posting-59670476.yaml
+4. packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/contract-type-recorded__role-ashby-posting-59670476.slim.yaml
+   attempt name (use as execution_attempt): attempt-000080
+   response path: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/contract-type-recorded__role-ashby-posting-59670476.yaml
+5. packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/application-route-recorded__role-ashby-posting-59670476.slim.yaml
+   attempt name (use as execution_attempt): attempt-000081
+   response path: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/application-route-recorded__role-ashby-posting-59670476.yaml

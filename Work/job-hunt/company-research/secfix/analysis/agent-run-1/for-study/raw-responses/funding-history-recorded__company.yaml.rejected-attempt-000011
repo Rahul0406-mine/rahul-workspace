@@ -1,0 +1,46 @@
+job: funding-history-recorded
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000011
+status: partial
+result:
+  coverage: "Incomplete. Only one funding statement exists in the 25 logged claims: a cumulative total from Secfix. No dated round, round label or named investor is in the evidence. No database or third-party source was read. No round is added."
+  items:
+    - item_key: funding-total-claimed
+      text: "Secfix claims seventeen million dollars raised in total. This is a cumulative figure stated by the company, not a single round and not current cash."
+      date: "not stated"
+      amount: 17000000
+      currency: "dollars as written on the page; the currency code is not stated"
+      round_name: "not stated"
+      investors: "not named; the page says only leading European investors"
+      kind_of_figure: "cumulative funding claimed by the company; not new proceeds of one round, not a valuation, not a debt facility"
+      quotation: "$17M raised from leading European investors"
+      source: "Secfix about page, checked 2026-11-30, no publication date"
+      answer_type: claimed
+      claim_numbers: [15]
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-15
+          study_version: secfix-pilot-2026-11-30
+claim_numbers: [15]
+outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-15
+    study_version: secfix-pilot-2026-11-30
+reasoning: "Evidence: claim 15 is the only funding statement. Test: a funding round needs a date, an amount, a currency and a source. Only the amount and a source exist, and the amount is cumulative, so it is recorded as one total entry rather than a round. The success rule that each round has a date is not met, so the status is partial. The rule that database figures are tagged reported by others does not apply because no database figure was read; the item is tagged claimed because the speaker is Secfix itself. The figure is not treated as cash balance, runway or revenue."
+limits:
+  - "Self-reported, unverified against investors, filings or a database."
+  - "No date, round label, instrument or named investor; the total could include several rounds."
+  - "Amount raised is not cash today."
+  - "Diagnostic direct read of five pages, not a completed research library."
+research_requests:
+  - missing_fact: "Dated funding rounds with amount, currency, round label and named investors"
+    source_sought: "investor announcements, company registry filings, funding database entries (tag as reported by others), press coverage"
+    affected_decision: "whether the 17 million total can be split into dated rounds and whether it holds"
+    stop_condition: "one independent source per round, or documented absence"

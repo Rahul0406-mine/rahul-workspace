@@ -1,0 +1,821 @@
+# Generated from analysis-prompts-parts and analysis-jobs.yaml. Do not edit; rebuild with build-analysis-prompts.py.
+# Runtime still reads the combined analysis-prompts.yaml; this file is the same text, split for reading.
+# Layer 7: read shared.yaml first, then this whole file.
+layer: 7
+name: Commercial system
+context: Audience, product and vertical jobs are done.
+jobs:
+- arrival-step-described
+- trigger-step-described
+- first-value-step-described
+- qualification-step-described
+- approval-step-described
+- payment-step-described
+- delivery-step-described
+- retention-step-described
+- expansion-step-described
+- sales-motion-named
+- growth-loop-described
+- sticky-stack-described
+prompts:
+- id: arrival-step-described
+  layer: 7
+  statement: When I look at how a stranger first reaches the company, I want to describe the arrival step with its actor,
+    input, action, owner, rule, tool and output, so I can see where attention comes from.
+  success:
+  - step record has actor, input, action, owner, rule, tool and output, each observed, inferred or unknown
+  needs:
+  - channels-listed
+  - segment-trigger-named
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe how a stranger first reaches the company.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - channels-listed
+    - segment-trigger-named
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at how a stranger first reaches the company, I want to describe the arrival step with its actor,
+      input, action, owner, rule, tool and output, so I can see where attention comes from.
+    method:
+    - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+    - Describe how attention first arrives; inspect documented discovery route and incoming audience; channel existence alone
+      does not prove traffic.
+    - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+      per field. Use unknown for undisclosed fields.'
+    - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof
+      of a single chronology or private workflow.
+    - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+  - Describe how attention first arrives; inspect documented discovery route and incoming audience; channel existence alone
+    does not prove traffic.
+  - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+    per field. Use unknown for undisclosed fields.'
+  - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof of
+    a single chronology or private workflow.
+  - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - actor
+  - input
+  - action
+  - owner
+  - rule
+  - tool
+  - output
+  - field_status_per_field
+  self_check:
+  - step record has actor, input, action, owner, rule, tool and output, each observed, inferred or unknown
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: trigger-step-described
+  layer: 7
+  statement: When a buyer's trigger fires, I want to describe what the company puts in front of the buyer at that moment,
+    so I can see whether it is present when buying starts.
+  success:
+  - same step record fields
+  - compared against the segment trigger
+  needs:
+  - arrival-step-described
+  - segment-trigger-named
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe what the company puts in front of a buyer when the trigger fires.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - arrival-step-described
+    - segment-trigger-named
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a buyer's trigger fires, I want to describe what the company puts in front of the buyer at that moment,
+      so I can see whether it is present when buying starts.
+    method:
+    - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+    - Describe how company response to the buyer trigger; inspect buyer trigger versus company message availability; temporal
+      alignment needs evidence.
+    - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+      per field. Use unknown for undisclosed fields.'
+    - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof
+      of a single chronology or private workflow.
+    - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+  - Describe how company response to the buyer trigger; inspect buyer trigger versus company message availability; temporal
+    alignment needs evidence.
+  - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+    per field. Use unknown for undisclosed fields.'
+  - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof of
+    a single chronology or private workflow.
+  - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - actor
+  - input
+  - action
+  - owner
+  - rule
+  - tool
+  - output
+  - field_status_per_field
+  self_check:
+  - same step record fields
+  - compared against the segment trigger
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: first-value-step-described
+  layer: 7
+  statement: When a buyer first uses the product, I want to describe how and when it gets value, so I can see how fast a stranger
+    reaches proof.
+  success:
+  - same step record fields
+  - time to first value stated or unknown
+  needs:
+  - trigger-step-described
+  - products-and-services-listed
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe how and when a stranger first gets value.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - trigger-step-described
+    - products-and-services-listed
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a buyer first uses the product, I want to describe how and when it gets value, so I can see how fast a
+      stranger reaches proof.
+    method:
+    - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+    - Describe how customer first obtains a useful result; inspect specific customer success event; sign-up, login and trial
+      start alone are not first value.
+    - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+      per field. Use unknown for undisclosed fields.'
+    - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof
+      of a single chronology or private workflow.
+    - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+    - Record elapsed time to first value only with a stated start event, success event and measured or attributed duration;
+      otherwise time unknown.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+  - Describe how customer first obtains a useful result; inspect specific customer success event; sign-up, login and trial
+    start alone are not first value.
+  - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+    per field. Use unknown for undisclosed fields.'
+  - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof of
+    a single chronology or private workflow.
+  - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+  - Record elapsed time to first value only with a stated start event, success event and measured or attributed duration;
+    otherwise time unknown.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - actor
+  - input
+  - action
+  - owner
+  - rule
+  - tool
+  - output
+  - field_status_per_field
+  - first_value_event
+  - time_to_first_value
+  self_check:
+  - same step record fields
+  - time to first value stated or unknown
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: qualification-step-described
+  layer: 7
+  statement: When a lead reaches the company, I want to describe how it decides whether the lead is worth selling to, so I
+    can see who is welcomed, who is filtered out and by whom.
+  success:
+  - same step record fields
+  - the rule used is quoted or unknown
+  needs:
+  - first-value-step-described
+  - buyer-roles-listed
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe how the company decides whether a lead is worth selling to.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - first-value-step-described
+    - buyer-roles-listed
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a lead reaches the company, I want to describe how it decides whether the lead is worth selling to, so
+      I can see who is welcomed, who is filtered out and by whom.
+    method:
+    - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+    - Describe how opportunity is assessed; inspect explicit filtering criterion and responsible party; absent public rule
+      is unknown.
+    - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+      per field. Use unknown for undisclosed fields.'
+    - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof
+      of a single chronology or private workflow.
+    - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+  - Describe how opportunity is assessed; inspect explicit filtering criterion and responsible party; absent public rule is
+    unknown.
+  - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+    per field. Use unknown for undisclosed fields.'
+  - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof of
+    a single chronology or private workflow.
+  - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - actor
+  - input
+  - action
+  - owner
+  - rule
+  - tool
+  - output
+  - field_status_per_field
+  self_check:
+  - same step record fields
+  - the rule used is quoted or unknown
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: approval-step-described
+  layer: 7
+  statement: When a buyer wants to purchase, I want to describe who must approve and how, so I can see how many people stand
+    between interest and payment.
+  success:
+  - same step record fields
+  - roles taken from buyer-roles-listed
+  needs:
+  - qualification-step-described
+  - buyer-roles-listed
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe who must approve a purchase and how.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - qualification-step-described
+    - buyer-roles-listed
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a buyer wants to purchase, I want to describe who must approve and how, so I can see how many people stand
+      between interest and payment.
+    method:
+    - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+    - Describe how purchase approval is obtained; inspect actual approver function and required evidence; vendor job titles
+      do not establish buyer authority.
+    - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+      per field. Use unknown for undisclosed fields.'
+    - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof
+      of a single chronology or private workflow.
+    - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+  - Describe how purchase approval is obtained; inspect actual approver function and required evidence; vendor job titles
+    do not establish buyer authority.
+  - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+    per field. Use unknown for undisclosed fields.'
+  - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof of
+    a single chronology or private workflow.
+  - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - actor
+  - input
+  - action
+  - owner
+  - rule
+  - tool
+  - output
+  - field_status_per_field
+  self_check:
+  - same step record fields
+  - roles taken from buyer-roles-listed
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: payment-step-described
+  layer: 7
+  statement: When a buyer says yes, I want to describe how it pays, so I can see the friction between yes and money.
+  success:
+  - same step record fields
+  - payment method, billing unit and contract form stated or unknown
+  needs:
+  - approval-step-described
+  - pricing-mechanism-named
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe how the buyer pays.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - approval-step-described
+    - pricing-mechanism-named
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a buyer says yes, I want to describe how it pays, so I can see the friction between yes and money.
+    method:
+    - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+    - Describe how commercial commitment and payment occur; inspect billing unit, contract terms, timing and payment method;
+      listed price does not prove actual collection.
+    - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+      per field. Use unknown for undisclosed fields.'
+    - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof
+      of a single chronology or private workflow.
+    - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+  - Describe how commercial commitment and payment occur; inspect billing unit, contract terms, timing and payment method;
+    listed price does not prove actual collection.
+  - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+    per field. Use unknown for undisclosed fields.'
+  - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof of
+    a single chronology or private workflow.
+  - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - actor
+  - input
+  - action
+  - owner
+  - rule
+  - tool
+  - output
+  - field_status_per_field
+  self_check:
+  - same step record fields
+  - payment method, billing unit and contract form stated or unknown
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: delivery-step-described
+  layer: 7
+  statement: When payment is done, I want to describe how the product is delivered and set up, so I can see the effort between
+    payment and use.
+  success:
+  - same step record fields
+  - customer effort taken from segment-cocreator-supporting-job
+  needs:
+  - payment-step-described
+  - segment-cocreator-supporting-job
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe how the product is delivered and set up.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - payment-step-described
+    - segment-cocreator-supporting-job
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When payment is done, I want to describe how the product is delivered and set up, so I can see the effort between
+      payment and use.
+    method:
+    - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+    - Describe how solution is provisioned and made usable; inspect provider work and customer contributions; delivery may
+      precede payment.
+    - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+      per field. Use unknown for undisclosed fields.'
+    - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof
+      of a single chronology or private workflow.
+    - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+  - Describe how solution is provisioned and made usable; inspect provider work and customer contributions; delivery may precede
+    payment.
+  - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+    per field. Use unknown for undisclosed fields.'
+  - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof of
+    a single chronology or private workflow.
+  - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - actor
+  - input
+  - action
+  - owner
+  - rule
+  - tool
+  - output
+  - field_status_per_field
+  self_check:
+  - same step record fields
+  - customer effort taken from segment-cocreator-supporting-job
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: retention-step-described
+  layer: 7
+  statement: When a customer has finished its first term, I want to describe what keeps it or makes it leave, so I can understand
+    how long the revenue lasts.
+  success:
+  - Retention record distinguishes continued value, renewal condition and switching constraint without treating lock-in as
+    satisfaction.
+  needs:
+  - delivery-step-described
+  - segment-transferrer-supporting-job
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe what keeps a customer or makes it leave.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - delivery-step-described
+    - segment-transferrer-supporting-job
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a customer has finished its first term, I want to describe what keeps it or makes it leave, so I can understand
+      how long the revenue lasts.
+    method:
+    - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+    - Describe how continued use or renewal occurs; inspect documented repeat-value mechanism, renewal condition or departure
+      route; lock-in does not prove satisfaction.
+    - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+      per field. Use unknown for undisclosed fields.'
+    - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof
+      of a single chronology or private workflow.
+    - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+  - Describe how continued use or renewal occurs; inspect documented repeat-value mechanism, renewal condition or departure
+    route; lock-in does not prove satisfaction.
+  - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+    per field. Use unknown for undisclosed fields.'
+  - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof of
+    a single chronology or private workflow.
+  - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - actor
+  - input
+  - action
+  - owner
+  - rule
+  - tool
+  - output
+  - field_status_per_field
+  self_check:
+  - Retention record distinguishes continued value, renewal condition and switching constraint without treating lock-in as
+    satisfaction.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: expansion-step-described
+  layer: 7
+  statement: When a customer is established, I want to describe how it buys more, so I can see how revenue per customer can
+    grow.
+  success:
+  - same step record fields
+  - upsell, seats or usage named or unknown
+  needs:
+  - retention-step-described
+  - net-revenue-retention-stated
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe how an established customer buys more.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - retention-step-described
+    - net-revenue-retention-stated
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a customer is established, I want to describe how it buys more, so I can see how revenue per customer can
+      grow.
+    method:
+    - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+    - Describe how an existing customer extends use or spend; inspect specific seat, usage, product or account expansion route;
+      retention figure alone does not identify its mechanism.
+    - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+      per field. Use unknown for undisclosed fields.'
+    - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof
+      of a single chronology or private workflow.
+    - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select only records belonging to its mapped candidate contexts and relevant commercial path.
+  - Describe how an existing customer extends use or spend; inspect specific seat, usage, product or account expansion route;
+    retention figure alone does not identify its mechanism.
+  - 'Produce one structured step record: actor, input, action, owner, rule, tool and output, with source and evidence type
+    per field. Use unknown for undisclosed fields.'
+  - Preserve optional paths, predecessor conditions and actual timing. The nine labels are a reading scaffold, not proof of
+    a single chronology or private workflow.
+  - Do not add a separate performance judgment or assume ownership from an unrelated team posting.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - actor
+  - input
+  - action
+  - owner
+  - rule
+  - tool
+  - output
+  - field_status_per_field
+  self_check:
+  - same step record fields
+  - upsell, seats or usage named or unknown
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: sales-motion-named
+  layer: 7
+  statement: When I know how buyers reach first value and how leads are qualified, I want to name the go to market motion
+    for each segment, so I can know whether customers buy alone, through sales or through partners.
+  success:
+  - one motion per segment backed by what a buyer can do without talking to anyone
+  needs:
+  - first-value-step-described
+  - qualification-step-described
+  - final-segments-decided
+  shape: one_choice
+  repeat_for: final segment
+  closed_set:
+  - self serve
+  - sales led
+  - partner led
+  - community led
+  - mixed
+  - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You name the go to market motion of one segment.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - first-value-step-described
+    - qualification-step-described
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know how buyers reach first value and how leads are qualified, I want to name the go to market motion
+      for each segment, so I can know whether customers buy alone, through sales or through partners.
+    method:
+    - For final segment [item], trace who drives discovery, evaluation, purchase and activation in evidenced paths.
+    - Self serve means buyer can obtain value and purchase without required seller intervention; sales led means seller interaction
+      drives a material conversion step; partner led requires evidenced intermediary role; community led requires evidenced
+      community-driven demand.
+    - Choose mixed only with two supported motions in the same scoped segment or context; mere channel presence does not establish
+      a motion.
+    - Return not enough evidence if material steps are unknown; preserve claimed versus inspected path evidence.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], trace who drives discovery, evaluation, purchase and activation in evidenced paths.
+  - Self serve means buyer can obtain value and purchase without required seller intervention; sales led means seller interaction
+    drives a material conversion step; partner led requires evidenced intermediary role; community led requires evidenced
+    community-driven demand.
+  - Choose mixed only with two supported motions in the same scoped segment or context; mere channel presence does not establish
+    a motion.
+  - Return not enough evidence if material steps are unknown; preserve claimed versus inspected path evidence.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - buyer_can_do_alone
+  self_check:
+  - one motion per segment backed by what a buyer can do without talking to anyone
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: growth-loop-described
+  layer: 7
+  statement: When I look at how customers arrive and expand, I want to describe any loop where one customer's use brings the
+    next customer, so I can see whether distribution repeats without new spend.
+  success:
+  - loop named with its input, action and output, or the words none found with what was searched
+  needs:
+  - expansion-step-described
+  - channels-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe any loop where one customer brings the next.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - expansion-step-described
+    - channels-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at how customers arrive and expand, I want to describe any loop where one customer's use brings
+      the next customer, so I can see whether distribution repeats without new spend.
+    method:
+    - Inspect documented customer actions that produce an output reaching prospective new buyers.
+    - Name input, customer action, exposure output and evidenced route from exposure back into new participation.
+    - A referral feature or public sharing surface alone is a proposed mechanism, not proof of a working growth loop.
+    - Return documented loops or bounded hypotheses, with unknown conversion and no inferred growth impact.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect documented customer actions that produce an output reaching prospective new buyers.
+  - Name input, customer action, exposure output and evidenced route from exposure back into new participation.
+  - A referral feature or public sharing surface alone is a proposed mechanism, not proof of a working growth loop.
+  - Return documented loops or bounded hypotheses, with unknown conversion and no inferred growth impact.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - input
+  - action
+  - output
+  self_check:
+  - loop named with its input, action and output, or the words none found with what was searched
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: sticky-stack-described
+  layer: 7
+  statement: When I look at integrations and what leaving takes, I want to describe what the product connects to that makes
+    it hard to remove, so I can see how deep it sits in the customer's tools.
+  success:
+  - Dependencies preserve provenance; actual switching effort is not inferred from integration presence alone.
+  needs:
+  - retention-step-described
+  - key-partners-listed
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You describe what the product connects to that makes it hard to remove.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - retention-step-described
+    - key-partners-listed
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at integrations and what leaving takes, I want to describe what the product connects to that makes
+      it hard to remove, so I can see how deep it sits in the customer's tools.
+    method:
+    - For final segment [item], inventory documented dependencies, data holdings and workflow integrations.
+    - Explain what removal would require, using actual export, integration and migration evidence.
+    - Integration existence is a dependency observation; switching cost and lock-in remain hypotheses unless supported.
+    - Return dependency record with reversibility and unknown removal effort, without declaring retention strength.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], inventory documented dependencies, data holdings and workflow integrations.
+  - Explain what removal would require, using actual export, integration and migration evidence.
+  - Integration existence is a dependency observation; switching cost and lock-in remain hypotheses unless supported.
+  - Return dependency record with reversibility and unknown removal effort, without declaring retention strength.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - integration
+  - kind
+  self_check:
+  - Dependencies preserve provenance; actual switching effort is not inferred from integration presence alone.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.

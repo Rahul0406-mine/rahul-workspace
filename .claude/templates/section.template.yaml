@@ -19,7 +19,7 @@ done_when:          # testable, one line
 info_map:
   reads:            # - {path, what, why}
     - {path: , what: , why: }
-  writes:           # - {path, format, what}. Format follows DEC-001 (md only for Rahul).
+  writes:           # - {path, format, what}. Format follows DEC-247 (md only for Rahul).
     - {path: , format: , what: }
   trackers: []      # jsonl or yaml files this section appends to or updates
   never_reads: []   # paths blocked for this section (.machine/archive/, repos/ content, E:\Obsidian)

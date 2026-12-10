@@ -1,0 +1,99 @@
+job: channel-phases-covered
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: channel-book-demo-route
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+  channel: channel-book-demo-route
+execution_attempt: attempt-000032
+status: partial
+result:
+  phases_covered:
+    awareness: not shown
+    evaluation: inferred
+    purchase: inferred
+    delivery: not shown
+    after sales: not shown
+  items:
+  - item_key: phase-awareness
+    text: Awareness is not shown for the book-demo route. It is a printed route on the homepage; no evidence that it brings new customers to learn the company exists. Not shown does not mean absent from the business.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 2
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-book-demo-route
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-evaluation
+    text: Evaluation is inferred. The homepage shows a book-demo route (observed, route not tested). A demo is a way for a buyer to assess the product; this follows from the route wording and the channels list placing it in evaluation or purchase.
+    answer_type: inferred
+    phases_covered: inferred
+    claim_numbers:
+    - 2
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-book-demo-route
+      study_version: secfix-pilot-2026-11-30
+    - job: claim-answer-types
+      run_item_key: company
+      result_item_key: claim-2
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-purchase
+    text: Purchase is inferred. The route could open a sales conversation, but no purchase, pricing or contract step is seen; the pricing page was inaccessible, so self-service purchase is neither seen nor ruled out.
+    answer_type: inferred
+    phases_covered: inferred
+    claim_numbers:
+    - 2
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-book-demo-route
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-delivery
+    text: Delivery is not shown for the book-demo route. The route text carries no delivery function. Not shown does not mean absent from the business.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 2
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-book-demo-route
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-after-sales
+    text: After sales is not shown for the book-demo route. Not shown does not mean absent from the business.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 2
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-book-demo-route
+      study_version: secfix-pilot-2026-11-30
+claim_numbers:
+- 2
+outcome_references:
+- job: channels-listed
+  run_item_key: company
+  result_item_key: channel-book-demo-route
+  study_version: secfix-pilot-2026-11-30
+- job: claim-answer-types
+  run_item_key: company
+  result_item_key: claim-2
+  study_version: secfix-pilot-2026-11-30
+reasoning: Each of the five phases tested separately against the one visible function of this channel, a book-demo route on the homepage (claim 2, observed as words on the page, not tested). Evaluation and purchase are marked inferred from the route's nature and the channels list, not observed. Awareness, delivery and after sales have no evidence on this channel and are marked not shown, not absent from the business. No cross-channel gap judgment is made here.
+limits:
+- Route presence is observed; whether it works, where it leads and any result are not tested.
+- Purchase is inferred only; the pricing page was inaccessible, so the purchase route is unverified.
+- Direct read of five owned pages; not shown is not absence.
+- The phases_covered extra field is given both as a mapping in result and as a per-item value, because the brief is ambiguous on which is wanted.
+research_requests:
+- missing_fact: Where the book-demo route leads and whether a purchase or contract step follows
+  source_sought: Secfix demo booking page and pricing page by a retrievable route
+  affected_decision: whether purchase is supported for this channel or only inferred
+  stop_condition: page read, or documented failed retrieval

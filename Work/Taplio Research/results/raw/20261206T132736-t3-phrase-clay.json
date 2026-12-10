@@ -1,0 +1,14 @@
+{
+ "id": "t3-phrase-clay",
+ "params": {
+  "query": "clay waterfall enrichment",
+  "max_days_old": 365,
+  "lang": "en",
+  "limit": 10
+ },
+ "utc": "2026-12-06T13:27:36.356602+00:00",
+ "status": 403,
+ "response": {
+  "error": "error code: 1010\n"
+ }
+}

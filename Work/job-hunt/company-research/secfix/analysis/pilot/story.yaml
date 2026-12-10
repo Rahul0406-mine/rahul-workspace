@@ -1,0 +1,166 @@
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+checked_at: '2026-11-30T18:59:52'
+evidence_cutoff: '2026-11-30T18:59:52'
+research_verdict: incomplete direct-source diagnostic
+analysis_verdict: bounded diagnostic; not a completed company study
+review_scope: Independent implementation and bounded-pilot review pending
+sections:
+- name: What the company does
+  status: partial
+  paragraphs:
+  - text: Secfix describes an offer combining compliance software and expert support. Its public pages cover both obtaining
+      certification for commercial access and coordinating continuing compliance work.
+    answer_type: claimed
+    claim_numbers:
+    - 1
+    - 10
+    - 18
+    - 22
+    - 23
+    outcome_references: []
+  limits:
+  - Public positioning and selected stories do not establish representative customer needs or measured outcomes.
+- name: Origins and direction
+  status: partial
+  paragraphs:
+  - text: Secfix dates its story to 2021 and names Fabiola Munguia, Grigory Emelianov and Branko Džakula as co-founders with
+      executive, technology and security responsibilities. No dated leader statement in this packet establishes the latest
+      strategic priority.
+    answer_type: claimed
+    claim_numbers:
+    - 11
+    - 12
+    - 13
+    - 14
+    outcome_references: []
+  limits:
+  - Company origin and current role assertions have not been independently verified. No causal history is reconstructed from
+    them.
+- name: Customer jobs and buying situations
+  status: partial
+  paragraphs:
+  - text: 'Two provisional job groups help organize this packet: obtaining certification for enterprise sales or partnerships,
+      and coordinating recurring compliance across entities and frameworks. These are working analytical groups, not validated
+      customer segments. Their boundaries remain unresolved without customer success criteria and commercial evidence.'
+    answer_type: inferred
+    claim_numbers:
+    - 18
+    - 19
+    - 21
+    - 22
+    - 23
+    outcome_references: []
+  limits:
+  - Customer criteria priority, actual buyer authority and willingness to pay remain unknown. Demographic labels do not define
+    these groups.
+- name: Offer and evidence of value
+  status: partial
+  paragraphs:
+  - text: The company markets automation, expert guidance and control reuse. Selected published accounts connect certification
+      to sales or partnerships. Those accounts supply attributed examples; they do not establish general product-market fit,
+      retention or independently measured economic value.
+    answer_type: inferred
+    claim_numbers:
+    - 1
+    - 17
+    - 18
+    - 19
+    - 21
+    outcome_references: []
+  limits:
+  - The packet cannot rank unmet needs or certify on-paper fit against actual customer priorities.
+- name: How a transaction works
+  status: partial
+  paragraphs:
+  - text: A demo request is visible on the website, and Secfix describes guidance from kickoff toward certification. The selected
+      sources do not establish the full evaluation, approval, payment, delivery or renewal path. Listed integrations do not
+      establish switching cost.
+    answer_type: inferred
+    claim_numbers:
+    - 2
+    - 8
+    - 9
+    - 17
+    outcome_references: []
+  limits:
+  - Internal ownership, qualification rules, actual payment terms and time to first value remain unknown.
+- name: Revenue, costs and financing
+  status: partial
+  paragraphs:
+  - text: Secfix claims seventeen million dollars raised and describes a team of more than fifty people across Europe. Funding
+      is not revenue or current cash. Platform operation and expert delivery imply cost categories, but this packet contains
+      no defensible revenue, margin, payback or runway calculation.
+    answer_type: inferred
+    claim_numbers:
+    - 1
+    - 10
+    - 15
+    - 16
+    - 17
+    outcome_references: []
+  limits:
+  - No filing was retrieved. Pricing access failed; no contact-sales arrangement is inferred from that failure.
+- name: Alternatives and industry structure
+  status: not enough evidence
+  paragraphs: []
+  limits:
+  - No matched competitor or independent industry evidence was retrieved in this diagnostic. Industry force ratings and uniqueness
+    claims are intentionally withheld.
+- name: Tensions, risks and unresolved questions
+  status: partial
+  paragraphs:
+  - text: The available material is dominated by company-selected assertions. It supports a description of the offer, but
+      no current internal failure or consequential unmet company need can be diagnosed from this packet. Missing public disclosure
+      remains a research gap, not a ranked company problem.
+    answer_type: inferred
+    claim_numbers:
+    - 1
+    - 10
+    - 18
+    - 19
+    - 21
+    - 22
+    - 23
+    outcome_references: []
+  limits:
+  - Complete fixed research and compare actual customer, competitor and hiring evidence before choosing a new problem.
+- name: Role and application decision
+  status: partial
+  paragraphs:
+  - text: The currently retrieved employer role page contains only a JavaScript shell. This does not prove closure, an open
+      application route or present hiring intent. Role requirements and current eligibility cannot be assessed from it, so
+      no application recommendation is made.
+    answer_type: inferred
+    claim_numbers:
+    - 25
+    outcome_references: []
+  limits:
+  - Prior saved posting notes remain historical. Existing application and contact restrictions are not lifted by this pilot.
+- name: Conditional solution proposals
+  status: not enough evidence
+  paragraphs: []
+  limits:
+  - No new proposal is justified by the current diagnostic evidence. Existing Secfix demonstration remains active; a company
+    problem is not invented to fill this section.
+- name: Learning and proof of work
+  status: not enough evidence
+  paragraphs: []
+  limits:
+  - No new skill or commercial-result claim is made for Rahul. The existing demonstration still needs his execution, explanation
+    and validation at its actual evidence level.
+- name: Writing angles and next evidence
+  status: partial
+  paragraphs:
+  - text: A possible learning angle is the difference between an attributed certification success story and evidence of repeatable
+      customer value. This pilot also shows why a financing announcement cannot supply cash runway and why an unreadable role
+      page cannot establish closure.
+    answer_type: inferred
+    claim_numbers:
+    - 15
+    - 18
+    - 19
+    - 25
+    outcome_references: []
+  limits:
+  - This is a suggested angle grounded in the pilot, not a drafted post or permission to publish company claims.

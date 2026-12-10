@@ -1,0 +1,408 @@
+{
+ "id": "p2-three-clay-data-under5k",
+ "params": {
+  "query": "clay enrichment data quality problems waterfall",
+  "max_followers": 5000,
+  "max_days_old": 365,
+  "lang": "en",
+  "limit": 20
+ },
+ "request_url": "https://api.taplio.com/v1/inspirations?query=clay+enrichment+data+quality+problems+waterfall&max_followers=5000&max_days_old=365&lang=en&limit=20",
+ "utc": "2026-12-06T16:28:08.809663+00:00",
+ "status": 200,
+ "response_headers": {
+  "Date": "Sun, 06 Dec 2026 16:28:13 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "54847",
+  "Connection": "close",
+  "CF-Ray": "a65ca97c389a9d0b-SIN",
+  "CF-Cache-Status": "DYNAMIC",
+  "Accept-Ranges": "bytes",
+  "Cache-Control": "no-store",
+  "ETag": "W/\"d63f-amqOUDtnCegwXOIpUKh9Ldj49qU\"",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31556926",
+  "Vary": "cookie,authorization, x-fh-requested-host, accept-encoding",
+  "alt-svc": "h3=\":443\"; ma=86400",
+  "x-cache": "MISS",
+  "x-cache-hits": "0",
+  "x-cloud-trace-context": "27b15364f5037b4442c47409168c706e;o=1",
+  "x-country-code": "SG",
+  "x-request-id": "req_f1XJCRerB8",
+  "x-served-by": "cache-sin-wsat1880029-SIN",
+  "x-timer": "S1796574489.040894,VS0,VE4932",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=CvSDJ2czyS2G%2B90ik4F8C3n0hlMdGf4d0A58GUkgxcUmvZ%2F7q%2Bvpe%2Fqf4OzvWpYU0wZOPsC9HmbW86NzZ6bX57fw3fsGvUfCzMvzLCHXkV%2FxIIWKQvMH2S3RzKDtFUBAfg%3D%3D\"}]}",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+ },
+ "refresh_reason": null,
+ "response": {
+  "data": [
+   {
+    "content": "99% of people are learning AI the wrong way.\n\nRead THIS before learning another tool \u2193\n\nBefore choosing tools, there\u2019s one thing you need to get right.\n\nThe use case.\n\nIf you\u2019re a CEO, you don\u2019t need to understand Claude Code.\n\nJust like a CFO doesn\u2019t need to know Cursor.\n\nWhat you do need is clarity on:\n- what work should be automated\n- what decisions should be accelerated\n- what workflows should be replaced entirely\n\nOnly then does it make sense to pick the tool.\n\nBelow is the framework I use, mapped by use case:\n\n1. Writing\n\u274c Old: Google Docs\n\u2705 New: Claude\n\nClaude is the gold standard for LLM-based writing.\nBest-in-class conversational tone that actually reads like a human wrote it.\n\n2. Research\n\u274c Old: Google Search\n\u2705 New: Perplexity Comet\n\nComet is an AI-native browser with agentic capabilities.\nBuilt for deep, structured research, not link-hopping.\n\n3. Coding\n\u274c Old: Stack Overflow\n\u2705 New: Cursor\n\nThis is a complete behaviour shift for developers:\n \u2192 hit a problem\n \u2192 ask Cursor inside the editor\n \u2192 get a solution written for your code\n \u2192 apply it in one click\n\n4. SEO / AEO / GEO\n\u274c Old: Semrush\n\u2705 New: Searchable\n\nSearchable connects analytics, actions, and agentic workflows to actually increase AI search visibility (not just report on it).\n\n5. Pitch Decks\n\u274c Old: PowerPoint\n\u2705 New: Gamma\n\nWhat used to take hours of edits and polishing\nnow takes ~5 minutes to get to something presentation-ready.\n\n6. Outreach\n\u274c Old: Mailchimp\n\u2705 New: Clay\n\nMailchimp = broadcast.\nClay = data enrichment + personalised outreach at scale.\nCompletely different game.\n\n7. Speech to Text\n\u274c Old: Rev\n\u2705 New: Willow AI\n\nThe best AI dictation I\u2019ve used.\nYou literally stop typing, and start writing at ~5x speed with your voice.\n\n8. Email\n\u274c Old: Gmail\n\u2705 New: Superhuman\n\nEmail shouldn\u2019t feel like admin.\nSuperhuman helps you write and send high-quality emails fast.\n\n9. Productivity\n\u274c Old: Trello\n\u2705 New: Claude Code\n\nHard to fit into a single category.\nBut arguably the most efficient AI tool on the market if used correctly.\n\nAcross all of these, the pattern is the same.\nAI-native tools don\u2019t just make work faster.\n\nThey remove entire steps in the workflow.\n\nThat same shift is now happening in discovery and visibility.\nMost teams haven\u2019t rebuilt that workflow yet.\n\nThat\u2019s exactly the problem we\u2019re solving at Searchable. \n\nGrab a 14-day free trial: https://lnkd.in/djHykzsY\n\nWhat\u2019s your favourite AI tool right now?\n\n\u267b\ufe0f Repost to help your network build with AI.\n\ud83d\udd14 Follow Emilia M\u00f6ller for more.\u00a0\n________________________________________\n\n\ud835\uddd5\ud835\uddf2\ud835\uddf0\ud835\uddfc\ud835\uddfa\ud835\uddf2 \ud835\uddef\ud835\uddf2\ud835\ude01\ud835\ude01\ud835\uddf2\ud835\uddff \ud835\uddee\ud835\ude01 \ud835\uddd4\ud835\udddc \ud835\uddf6\ud835\uddfb \ud835\udff1 \ud835\uddfa\ud835\uddf6\ud835\uddfb\ud835\ude02\ud835\ude01\ud835\uddf2\ud835\ude00 \ud835\uddee \ud835\ude04\ud835\uddf2\ud835\uddf2\ud835\uddf8.\n\ud835\uddda\ud835\uddf2\ud835\ude01 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\uddd4\ud835\udddc \ud835\uddfb\ud835\uddf2\ud835\ude04\ud835\ude00\ud835\uddf9\ud835\uddf2\ud835\ude01\ud835\ude01\ud835\uddf2\ud835\uddff \ud835\ude00\ud835\uddfa\ud835\uddee\ud835\uddff\ud835\ude01 \ud835\uddfa\ud835\uddee\ud835\uddff\ud835\uddf8\ud835\uddf2\ud835\ude01\ud835\uddf2\ud835\uddff\ud835\ude00 \ud835\uddff\ud835\uddf2\ud835\uddee\ud835\uddf1.\n\ud835\udde6\ud835\uddf6\ud835\uddf4\ud835\uddfb \ud835\ude02\ud835\uddfd \ud835\uddf3\ud835\uddff\ud835\uddf2\ud835\uddf2 \ud835\uddfb\ud835\uddfc\ud835\ude04 \u2192 https://lnkd.in/dGUVH2WC\n________________________________________",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7430222878593159168/",
+    "author": {
+     "name": "Emilia M\u00f6ller",
+     "headline": "Leading Marketing, Brand, and Growth at Searchable.\n\nAbout me: \n#1 female LinkedIn creator in Sweden \ud83c\uddf8\ud83c\uddea\n#1 worldwide for Growth & Lead Generation\nTop 3 AI voice in Sweden\n\nHere, I share:\n- How to stay visible in AI search in 2026 and beyond\n- Practical frameworks for discovery as search shifts\n- Marketing and growth strategies that actually scale\n- Behind the scenes from growing one of the fastest-growing startups in AI search\n\nI also write a weekly newsletter, AI for Marketing, read by 17,000+ marketers and founders.\n\nIf you care about staying visible as search evolves, you\u2019ll probably enjoy the content.\n\nCommercial enquiries: info@emiliamoller.com",
+     "profile_url": "https://www.linkedin.com/in/emilia-moller",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAC8koQ0BGybeRdVuMFNl0BOT-UV7pv3ewC8.jpg",
+     "followers_count": 349
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 789,
+     "comments": 128,
+     "shares": 0
+    },
+    "published_at": "2026-02-19T12:13:01.122Z"
+   },
+   {
+    "content": "We replaced Clay enrichment with vibe-coded retrieval + ranking and doubled coverage for 20x less $$. Same pipeline. Wildly different outcome. How so?\n\nContext: A customer needed help with enriching Slack community members (names + handles only) with LinkedIn profiles (URL/title/company).\n\nBeing a \u201cstart in Clay\u201d person, I enriched the ~10k list with a simple pipeline: Run Google search enrichment to find LinkedIn pages that match the names\nand then pick the best profile using Claygent.\n\n\u23f3 ~45 minutes later, I got.. \n42% enrichment for $525. Not good! \n\nThe surprise: the bottleneck wasn\u2019t the pipeline. It was control + freshness + economics, plus the human overhead of wiring everything up in the UI. \n- Clay\u2019s Google search enrichment was stale and didn't return results when it should have.\n- We paid credits even when Google enrichment didn\u2019t yield results.\n- And the usual steps for wiring up the table and double checking everything took time.\n\nSo we took the exact same architecture and vibe-coded an agent with Claude that used Google Search API + Gemini for Ranking.\n\nTook ~15 minutes of human time (it wrote the code, did initial testing, and produced samples to spot-check) then it ran for ~1 hour on our machine..\n\n\ud83d\ude2e Result: ~80% coverage for ~$60!\n\nWe got 2x the enrichment rate and 20x less cost/enrichment.\n\nThe takeaway here is not that Clay is bad - it is great at prototyping.\n\nBut you can get an order of magnitude better cost and much higher data quality if you leverage the right tools, APIs, and get comfortable with vibe coding! \n\nPlus it would take you much less time as you gain experience with your vibe coding environment!\n\nCurious: where has vibe coding replaced your default \u201cdo it in Clay\u201d workflow?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7412309613972488192/",
+    "author": {
+     "name": "Imran Patel \u26a1\ufe0f",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/imranspatel",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAB23JQBIKpKqf1o2k-iHYMwculf2W8kKnA.jpg",
+     "followers_count": 3871
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 76,
+     "comments": 28,
+     "shares": 4
+    },
+    "published_at": "2026-01-01T01:52:06.024Z"
+   },
+   {
+    "content": "2026 Revenue AI Tool Recommendations\n\nI have spent most of 2025 auditing and implementing AI tools for sales and marketing leaders.\n\nData & Enrichment \n\u2192 Clay: Deep ICP intelligence on accounts and scoring your inbound and outbound lists so can prioritise them more effectively. Clay can also help with turning this intelligence into personalised messaging. \n\nCampaign Automation (Personalised inbound, outbound and cross-sell by email and LinkedIn)\n \u2192 Smartlead: High-volume email with mailbox warm -up\n \u2192 Lemlist: LinkedIn automation\n \u2192 La Growth Machine: Multi-channel orchestration over LinkedIn and email\n\nConversation Intelligence (my focus is EMEA companies selling in multiple languages)\n\u2192 Attention: Leading the pack in this category for insights on product, deal risks and competition. Attention is also nailing the use of day-to-day slack agents for reps and managers. Sophisticated implementation process that will require sales leader effort but worth it 100% to save your managers time in 2026.\n\u2192 Glyphic: A very close second. Great for skill development and automated CRM entry. Just recently released an agent module... so watch this space.\n\u2192 Modjo: Good for out-of-the-box insights and CRM note-taking, but not as flexible for reporting or deal strategy or rep coaching recommendations. \n\nAI Coaching & Role-Play\n\u2192 Avarra: Finely-tuned video AI coaching agents for methodology and deal strategy. Great for enterprise use cases or training experienced reps. You will need somebody dedicated to setup the avatars initially.\n\u2192 Hyperbound: Purpose-built for BDR practice at scale. No video avatar, just voice. Out of the box role plays but they still need customising for specific products, regions and personas so don't invest without capacity in your teams to build this out.\n\nAI Sales Avatars (emerging category to watch) \n\u2192 Buzztrail: Best interaction quality, avatar has vision capability and affordable entry point \n\u2192 1mind: Strong interaction quality \n\nMy other key learning from this year is that tool choice really depends on your segment, vertical and GTM motion: For example, SMB vs Enterprise, Inbound vs outbound, new biz Vs cross sell. DM me if you have a specific use case or growth drivers for revenue in 2026 and I can share more ideas.\n\nWant to accelerate your Revenue AI journey in 2026?\n\nAt Compound Revenue Lab, we deliver 6-month Revenue AI Transformation programs to help B2B SAAS companies accelerate their revenue AI journey. From audit to implementation, we help you improve inbound and outbound pipeline, win rates, cross-sell revenue and AOV. \n\nVarun Anand Katie Nocerino (Hillman) Mike Pritchett (GAICD) Devang Agrawal Jacob Fleisher Tarek Al Khatib",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407344031250161665/",
+    "author": {
+     "name": "Amelia Scott",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/amelia-scott-2b532451",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAArncqkBftLS4NAgLgEb_fa_zCVuJA6GK1Q.jpg",
+     "followers_count": 4561
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 75,
+     "comments": 21,
+     "shares": 1
+    },
+    "published_at": "2025-12-18T09:00:38.847Z"
+   },
+   {
+    "content": "We are getting 5x more efficient CPqLs on Meta (!!!)\n\nOver the last month, we've been running A/B tests to understand the down funnel impact of Clay audiences on ads.\n\nExperimental Design: We maintained the same ad format, creative, and budget and used Meta's native A/B functionality for a proper holdout group.\n\nControl: Meta native targeting\nTest: Clay seed audience \u2192 1% lookalike - Seed\n\nHere's what the A/B test showed:\n\u2192 27% cheaper cost per lead\n\u2192 10% higher lead quality (median fit score)\n\u2192 21 pp drop in disqualification rate\n\u2192 5x more efficient on a per-qualified-lead basis\n\nMeta's algorithm is incredible at optimization but it needs a better starting signal to perform for B2B.\n\nAs a performance marketer myself, I'm so so so excited to share that you can now plug Clay's list-building and data enrichment engine directly into Meta ads.\n\nOutbound-level targeting. Meta-level scale. B2C CPqLs.\n\nWe are hosting a LIVE workshop next Wednesday to help you build the exact workflows we use at Clay for our digital strategy:\nhttps://lnkd.in/gKNMcW3w",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429927746111332352/",
+    "author": {
+     "name": "Talia Schleifer",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/taliaschleifer",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADJXS6gB0HCZSQz1SxYsYDe9tdmtZMdsgwE.jpg",
+     "followers_count": 1516
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 67,
+     "comments": 6,
+     "shares": 6
+    },
+    "published_at": "2026-02-18T16:40:16.055Z"
+   },
+   {
+    "content": "Excited to share: I just joined Clay Bootcamp \ud83e\udd7e as a Technical Coach \ud83c\udf89\n\nIf you\u2019ve ever worked inside a CRM that feels....haunted \ud83d\udc7b You know the real cost isn\u2019t \u201cmessy data.\u201d\n\nIt\u2019s what messy data breaks:\n\u274c Sales stops trusting the CRM\n \u274c Marketing can\u2019t segment or personalize campaigns\n \u274c Reporting becomes guesswork\n \u274c Teams waste hours cleaning leads instead of closing deals\n\nAt Clay Bootcamp, I\u2019ll be helping students master Clay + CRM workflows like:\n\ud83d\udd0d Full CRM cleanup + enrichment (fresh foundation, reliable reporting)\n \ud83c\udfaf ICP enrichment (better targeting, smarter prioritization)\n \ud83d\ude80 Inbound lead enrichment (qualify + route leads before they hit the CRM)\n \ud83d\udd04 Ongoing enrichment automation (staying accurate over time)\n\nBecause bad data isn\u2019t just annoying\u2026it\u2019s a silent killer of productivity and revenue.\n\nTruly grateful for my amazing team Nathan Lippi \ud83e\udd7e, Patricia Chu \ud83e\udd7e, Tanay Mishra \ud83e\udd7e and the extended circle of A-players in the Clay Bootcamp community. \n\nIf you're building systems to scale outbound, inbound, RevOps, or lifecycle marketing \u2014 I\u2019d love to connect \ud83e\udd1d\n\n#Clay #RevOps #HubSpot #CRM #SalesOps #MarketingOps #B2BData #Automation",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7420627982844846080/",
+    "author": {
+     "name": "Marcelo Arnez",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/marnez",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAHr2aIB8OvPIYksVpEQ-gjQwHgEkuNA9s4.jpg",
+     "followers_count": 1466
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 67,
+     "comments": 7,
+     "shares": 2
+    },
+    "published_at": "2026-01-24T00:46:19.711Z"
+   },
+   {
+    "content": "Everyone talks about \ud835\uddd4\ud835\udddc \ud835\uddff\ud835\uddf2\ud835\uddfd\ud835\uddf9\ud835\uddee\ud835\uddf0\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\udde6\ud835\uddd7\ud835\udde5\ud835\ude00.\n\nBut the real shift in 2026 is something else:\n\n\ud835\udde6\ud835\uddee\ud835\uddf9\ud835\uddf2\ud835\ude00 \ud835\ude00\ud835\ude01\ud835\uddee\ud835\uddf0\ud835\uddf8\ud835\ude00 \ud835\uddee\ud835\uddff\ud835\uddf2 \ud835\uddef\ud835\uddf2\ud835\uddf0\ud835\uddfc\ud835\uddfa\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\ude00\ud835\uddf6\ud835\uddf4\ud835\uddfb\ud835\uddee\ud835\uddf9-\ud835\uddf1\ud835\uddff\ud835\uddf6\ud835\ude03\ud835\uddf2\ud835\uddfb.\n\nThe best GTM teams aren\u2019t just sending more outbound.\n\nThey\u2019re building systems that:\n\n\u2022 identify the \ud835\uddff\ud835\uddf6\ud835\uddf4\ud835\uddf5\ud835\ude01 \ud835\uddee\ud835\uddf0\ud835\uddf0\ud835\uddfc\ud835\ude02\ud835\uddfb\ud835\ude01\ud835\ude00\n\u2022 enrich them with \ud835\uddff\ud835\uddf2\ud835\uddee\ud835\uddf9-\ud835\ude01\ud835\uddf6\ud835\uddfa\ud835\uddf2 \ud835\uddf1\ud835\uddee\ud835\ude01\ud835\uddee\n\u2022 trigger automated outreach\n\u2022 personalize communication at scale\n\u2022 prioritize accounts \ud835\uddee\ud835\uddf0\ud835\ude01\ud835\ude02\ud835\uddee\ud835\uddf9\ud835\uddf9\ud835\ude06 \ud835\uddff\ud835\uddf2\ud835\uddee\ud835\uddf1\ud835\ude06 \ud835\ude01\ud835\uddfc \ud835\uddef\ud835\ude02\ud835\ude06\n\nHere\u2019s a stack I see more and more modern revenue teams using:\n\n\u2e3b\n\n1\ufe0f\u20e3 BuiltWith \u2014 \ud835\ude01\ud835\uddf2\ud835\uddf0\ud835\uddf5\ud835\uddfb\ud835\uddfc\ud835\uddf4\ud835\uddff\ud835\uddee\ud835\uddfd\ud835\uddf5\ud835\uddf6\ud835\uddf0 \ud835\uddf6\ud835\uddfb\ud835\ude01\ud835\uddf2\ud835\uddf9\ud835\uddf9\ud835\uddf6\ud835\uddf4\ud835\uddf2\ud835\uddfb\ud835\uddf0\ud835\uddf2\n\nBuiltWith helps you identify the technology stack companies are already using.\nThis allows sales teams to prioritize companies that are more likely to adopt their solution or are using competing products.\n\nIt\u2019s extremely powerful for ICP refinement, competitor targeting, and technographic segmentation.\n\n\u2e3b\n\n2\ufe0f\u20e3 Clay \u2014 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\uddd4\ud835\udddc \ud835\uddf1\ud835\uddee\ud835\ude01\ud835\uddee \ud835\uddf9\ud835\uddee\ud835\ude06\ud835\uddf2\ud835\uddff\n\nClay has become one of the most powerful data orchestration tools for GTM teams.\nIt connects multiple data providers and AI models to enrich, qualify, and score leads automatically.\n\nTeams use it to build dynamic lead lists, enrichment pipelines, and automated research workflows.\n\n\u2e3b\n\n3\ufe0f\u20e3 Clearbit \u2014 \ud835\uddff\ud835\uddf2\ud835\uddee\ud835\uddf9-\ud835\ude01\ud835\uddf6\ud835\uddfa\ud835\uddf2 \ud835\uddf2\ud835\uddfb\ud835\uddff\ud835\uddf6\ud835\uddf0\ud835\uddf5\ud835\uddfa\ud835\uddf2\ud835\uddfb\ud835\ude01\n\nClearbit enhances prospect and company profiles with firmographic, demographic, and behavioral data.\n\nThis helps teams improve lead routing, segmentation, and personalization while giving sales reps deeper context about each account.\n\n\u2e3b\n\n5\ufe0f\u20e3 Jason AI (Reply) \u2014 \ud835\uddd4\ud835\udddc \ud835\udde6\ud835\uddd7\ud835\udde5 \ud835\uddee\ud835\ude02\ud835\ude01\ud835\uddfc\ud835\uddfa\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb\n\nJason AI acts as an AI-powered SDR that automates outbound workflows.\n\nIt can generate personalized emails, handle follow-ups, respond to replies, and even schedule meetings \u2014 dramatically reducing manual sequence management.\n\n\u2e3b\n\n6\ufe0f\u20e3 Sendspark \u2014 \ud835\uddfd\ud835\uddf2\ud835\uddff\ud835\ude00\ud835\uddfc\ud835\uddfb\ud835\uddee\ud835\uddf9\ud835\uddf6\ud835\ude07\ud835\uddf2\ud835\uddf1 \ud835\ude03\ud835\uddf6\ud835\uddf1\ud835\uddf2\ud835\uddfc \ud835\uddfc\ud835\ude02\ud835\ude01\ud835\uddff\ud835\uddf2\ud835\uddee\ud835\uddf0\ud835\uddf5\n\nSendspark enables teams to create personalized videos at scale.\n\nVideo messages stand out in crowded inboxes and can significantly increase reply rates for high-value accounts or demo follow-ups.\n\n\u2e3b\n\n7\ufe0f\u20e3 n8n \u2014 \ud835\uddee\ud835\ude02\ud835\ude01\ud835\uddfc\ud835\uddfa\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb \ud835\uddef\ud835\uddee\ud835\uddf0\ud835\uddf8\ud835\uddef\ud835\uddfc\ud835\uddfb\ud835\uddf2\n\nn8n is an automation platform that connects tools across your sales stack.\n\nIt allows teams to automate lead routing, CRM updates, notifications, and workflow triggers without manual operational work.\n\n\u2e3b\n\n8\ufe0f\u20e3 Pocus \u2014 \ud835\uddff\ud835\uddf2\ud835\ude03\ud835\uddf2\ud835\uddfb\ud835\ude02\ud835\uddf2 \ud835\ude00\ud835\uddf6\ud835\uddf4\ud835\uddfb\ud835\uddee\ud835\uddf9 \ud835\ude01\ud835\uddff\ud835\uddee\ud835\uddf0\ud835\uddf8\ud835\uddf6\ud835\uddfb\ud835\uddf4\n\nPocus focuses on identifying buying signals and product usage signals.\n\nIt helps teams prioritize accounts that are most likely to convert, expand, or upgrade \u2013 making sales efforts much more efficient.\n\n\u2e3b\n\nWhen you combine tools like these, something interesting happens:\n\nSales becomes less about volume\nand more about \ud835\ude01\ud835\uddf6\ud835\uddfa\ud835\uddf6\ud835\uddfb\ud835\uddf4.\n\nThe teams that win are the ones that know:\n\nwho is ready to buy \u2013 and when.\n\nCurious:\n\nWhat tools would you add to this stack? \ud83d\udc47",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7436818805886099456/",
+    "author": {
+     "name": "Alex Tartach",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/alex-tartach",
+     "image": "",
+     "followers_count": 624
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 109,
+     "comments": 4,
+     "shares": 1
+    },
+    "published_at": "2026-03-09T17:02:52.735Z"
+   },
+   {
+    "content": "My entire GTM tech stack (and what each tool does):\n\nBuilding a GTM engine that doesn't require a 10-person ops team + helps you stop wasting money on Clay Credits. \n\nHere's what powers it:\n\nList Sourcing\n\n- Apollo \u2192 Company list building (love filtering by job titles on team)\n- AI Ark \u2192 AI-powered prospecting\n- DiscoLike \u2192 Lookalike audiences & list expansion\n- GTME. business \u2192 Disgustingly + cheapest good local lead scraping (Gmaps)\n- Followingg.co \u2192 Competitor/partner follower scraping (gauges company maturity)\n- Crunchbase \u2192 SaaS/investor data for enterprise targeting\n- ScrapeCreators \u2192 Social scraping\n- TopYappers \u2192 Influencer data (tiktok + IG)\n- LeadsonTrees \u2192 Daily Newly funded startups fully enriched.\n- CCLeads \u2192 coaches and creator biz's\n\nResearch & Intelligence\n\n- Serper \u2192 Google Search API for Maps, News, general data (~$50/mo vs $500+ traditional)\n- Custom RSS feeds (Serper + Google News) \u2192 Funding alerts, competitor monitoring\n- Spider. Cloud \u2192 Web scraping at scale\n- Apify, Scrapingdog, RapidAPI \u2192 Various scraping for cheap (including the business network ;))\n- Job post monitoring \u2192 Competitor hiring signals\n- TheirStack \u2192 historical technology data from sites and job posts\n\nLead Enrichment (Waterfall System)\n\n- Icypeas \u2192 TryKitt.ai \u2192 LeadMagic\n~$0.005-0.01/email vs $0.50+ on ZoomInfo\n- BlitzAPI \u2192 LinkedIn enrichment (trialing - extremely promising)\n\nPhone data: Leadmagic + clay waterfall\n\nList Hygiene & Deliverability\n\n- EmailGuard \u2192 Spam checking, placement tests, Surble checks\n- In-house MX checker \u2192 Security gateway detection\n- In-house list batching \u2192 Send cadence optimization\nOutreach\n\n- EmailBison \u2192 Campaigns, sequences, best in class deliverability\n- Raw Claude+claudecode + custom skill \u2192 Copy generation\n\nSales & Conversion\n\n- Fireflies.ai \u2192 Meeting transcription, summaries, content fuel\n- Gamma \u2192 AI-generated proposals & custom client resources\n- Tella\u2192 Personalized VSLs & 1:1 video outreach\nContent & Distribution\n- Any CRM tbh. \n\nKnowledge & Client Management\n\nGitHub + Git worktrees \u2192 Client knowledge bases in markdown\nFireflies.ai \u2192 Feeds content creation + improves knowledge base over time\nGoogle Workspace \u2192 Deliverables\nGitBook \u2192 Client-facing knowledge sharing\n\n\nRaw Infrastructure\n\n- Supabase \u2192 Database backend\n- OpenRouter \u2192 LLM API routing (pay per token, not per seat)\n- Trigger.dev \u2192 Background jobs & automation\nn8n \u2192 Workflow automation (self-hosted = $0)\n- Trigify.io \u2192 socail data -> Slowly replacing with in-house solutions\n- Brightdata \u2192 Disgustingly good proxies and data unblockers\n- Snowflake \u2192 Tons of free bulk data\n\n\nThe glue: Claude Code and Clay\nSkills (SOPs as code) tie everything together. One command can:\n\n- Conduct research\n- Qualify companies, format data\n- Programmatically search Supabase to pull leads\n- Spintax and spam check copy iteratively.\n\nWhereas Clay has extreme concurrency, and useful tools built in. \n\nThe individual tools are commodities. The orchestration layer is the multiplier.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7419823523570831361/",
+    "author": {
+     "name": "Mitchell Keller",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/mitchell-keller",
+     "image": "https://media.licdn.com/dms/image/D5603AQEXmRPK8qEDdQ/profile-displayphoto-shrink_100_100/0/1668731711536?e=1681344000&v=beta&t=6JvaYDjjpz4coFX9Xqm8XspWsvglxgQVqLVLNrslgCg",
+     "followers_count": 3410
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 56,
+     "comments": 11,
+     "shares": 3
+    },
+    "published_at": "2026-01-21T19:29:41.674Z"
+   },
+   {
+    "content": "Claude Skills just changed how GTM teams operate.\u00a0Five SKILL.md files, and every agent runs the same playbook. \n\nYour best prompt works perfectly.\nThen it lives in one person's chat history.\nNobody else can use it.\n\nClaude Skills fix this permanently.\n\n\ud83d\udd25 A Skill = a SKILL.md file with YAML frontmatter + instructions.\nDeploy once. Every Claude session, every agent, every team member uses it.\n101K+ GitHub stars. Fastest growing agent framework.\n\nHere are 5 Claude Skills that replaced our GTM team\u2019s old way of working.\n\n\u2747\ufe0f 5 GTM Skills we deployed:\n\n\ud83d\udcab Skill 1: /lead-scorer\n\u2192 Input: Clay enrichment data + Firecrawl blog content\n\u2192 Reasoning: Matches against ICP criteria using context, not just fields\n\u2192 Output: Score 1-10 + reasoning + recommended approach\n\u2192 Connected via MCP to CRM for auto-write\n\n\ud83d\udcab Skill 2: /email-personalizer\n\u2192 Input: Research brief from browser-use + G2 complaints\n\u2192 Rules: Max 120 words, reference specific pain, no buzzwords\n\u2192 Output: Subject + body + 2 follow-up variants\n\u2192 Feeds directly into Smartlead via n8n\n\n\ud83d\udcab Skill 3: /deal-analyzer\n\u2192 Input: CRM deal notes + email thread via MCP\n\u2192 Reasoning: Identifies risk signals, stakeholder gaps\n\u2192 Output: Close probability + 3 recommended next steps\n\n\ud83d\udcab Skill 4: /competitor-intel\n\u2192 Input: Competitor URL via Firecrawl\n\u2192 Processing: Extracts positioning, pricing, reviews\n\u2192 Output: Battle card with differentiation angles\n\n\ud83d\udcab Skill 5: /meeting-brief\n\u2192 Input: Calendar event + contact email\n\u2192 Auto-triggers 10min before call\n\u2192 Pulls Clay enrichment + LinkedIn + deal history\n\u2192 Posts formatted brief to Slack DM\n\nEvery Skill:\n\u2192 Version controlled (update once, everyone gets it)\n\u2192 Connected to tools via MCP\n\u2192 Runs in Claude Code, Claude Desktop, or your agent stack\n\nYour GTM playbook should not be a PDF nobody reads.\nIt should be executable code your agents run every day.\n\n\ud83d\udc47 Comment 'SKILLS', connect with me and I will send you all 5 GTM SKILL.md files ready to deploy with MCP connection configs and step-by step deployment guide.\n\n\u267b\ufe0f Repost this if someone in your network needs Claude Skills for GTM",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442219403628195840/",
+    "author": {
+     "name": "Dmitrii Lukin",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/bigtechmind",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADy4858BAB6OdsAhOVNal3dPhupKYMg8XB8.jpg",
+     "followers_count": 2525
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 153,
+     "comments": 544,
+     "shares": 3
+    },
+    "published_at": "2026-03-24T14:42:55.575Z"
+   },
+   {
+    "content": "\ud835\udc0f\ud835\udc2b\ud835\udc22\ud835\udc1c\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc22\ud835\udc2c\ud835\udc27\u2019\ud835\udc2d \ud835\udc1a \ud835\udc2b\ud835\udc1e\ud835\udc2f\ud835\udc1e\ud835\udc27\ud835\udc2e\ud835\udc1e \ud835\udc25\ud835\udc1e\ud835\udc2f\ud835\udc1e\ud835\udc2b.\n\ud835\udc08\ud835\udc2d\u2019\ud835\udc2c \ud835\udc1a \ud835\udc25\ud835\udc1e\ud835\udc1a\ud835\udc2b\ud835\udc27\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc1e\ud835\udc27\ud835\udc20\ud835\udc22\ud835\udc27\ud835\udc1e.\n\nMost SaaS founders optimize for \ud835\udc00\ud835\udc11\ud835\udc0f\ud835\udc14.\n\nWe optimized for \ud835\udc1f\ud835\udc1e\ud835\udc1e\ud835\udc1d\ud835\udc1b\ud835\udc1a\ud835\udc1c\ud835\udc24 \ud835\udc2f\ud835\udc1e\ud835\udc25\ud835\udc28\ud835\udc1c\ud835\udc22\ud835\udc2d\ud835\udc32.\n\nInstead of asking:\n\n- \u201cHow do we extract more per account?\u201d\n\nWe asked:\n\n- \u201cHow fast can pricing teach us what customers truly value?\u201d\n\nThat shift changed everything.\n\nMost pricing models are built around:\n\n\u2022 Seats\n\u2022 Feature bundles\n\u2022 Artificial tier cliffs\n\nThey\u2019re optimized for upsell logic.\n\nWe built ours around \ud835\udc2c\ud835\udc22\ud835\udc20\ud835\udc27\ud835\udc1a\ud835\udc25 \ud835\udc25\ud835\udc28\ud835\udc28\ud835\udc29\ud835\udc2c.\n\n\n1\ufe0f\u20e3 \ud835\udc0f\ud835\udc2b\ud835\udc28\ud835\udc23\ud835\udc1e\ud835\udc1c\ud835\udc2d\ud835\udc2c = \ud835\udc12\ud835\udc2d\ud835\udc2b\ud835\udc1a\ud835\udc2d\ud835\udc1e\ud835\udc20\ud835\udc22\ud835\udc1c \ud835\udc14\ud835\udc27\ud835\udc22\ud835\udc2d\n\nNot seats.\n\nA \u201cproject\u201d represents a real strategic outcome.\n\nWe structured billing in Stripe (flexible usage-based logic, upgrade experiments).\n\nWe use Paddle when testing alternative payment models across geographies (tax handling + subscription flexibility).\n\nThen we track behavioral usage inside:\n\n\u2022 HubSpot \u2192 deal progression + expansion velocity\n\u2022 Amplitude \u2192 feature adoption by pricing tier\n\u2022 Mixpanel \u2192 cohort retention across packaging versions\n\nIf projects stall \u2192 pricing friction.\nIf projects expand \u2192 validated value.\n\nPricing becomes product telemetry.\n\n\n2\ufe0f\u20e3 \ud835\udc11\ud835\udc1e\ud835\udc1f\ud835\udc2b\ud835\udc1e\ud835\udc2c\ud835\udc21 \ud835\udc02\ud835\udc32\ud835\udc1c\ud835\udc25\ud835\udc1e\ud835\udc2c = \ud835\udc15\ud835\udc1a\ud835\udc25\ud835\udc2e\ud835\udc1e \ud835\udc02\ud835\udc21\ud835\udc1e\ud835\udc1c\ud835\udc24\ud835\udc29\ud835\udc28\ud835\udc22\ud835\udc27\ud835\udc2d\ud835\udc2c\n\nInstead of locking customers into annual contracts blindly,\n\nwe design structured re-evaluation moments.\n\nWe analyze:\n\n\u2022 Metabase / Looker \u2192 usage-to-renewal correlation\n\u2022 ChartMogul \u2192 MRR expansion & contraction patterns\n\u2022 Baremetrics \u2192 churn reason segmentation\n\nEach refresh tells us:\n\nWas value clear?\nWas pricing aligned with outcome?\nDid we underprice depth?\n\nRenewal becomes a learning checkpoint.\n\n\n3\ufe0f\u20e3 \ud835\udc00\ud835\udc1d\ud835\udc1d-\ud835\udc28\ud835\udc27\ud835\udc2c = \ud835\udc12\ud835\udc22\ud835\udc20\ud835\udc27\ud835\udc1a\ud835\udc25 \ud835\udc03\ud835\udc1e\ud835\udc29\ud835\udc2d\ud835\udc21\n\nInstead of upselling random features,\n\nwe layer signal intensity.\n\nMore scanning.\nMore enrichment.\nMore routing logic.\n\nWe test willingness-to-pay with:\n\n\u2022 Typeform \u2192 pricing perception surveys\n\u2022 Hotjar | by Contentsquare \u2192 on-page friction heatmaps\n\u2022 Stripe Checkout A/B experiments \u2192 real behavioral validation\n\nAdd-on activation tells us where perceived leverage lives.\n\nAdd-ons aren\u2019t revenue tricks.\n\nThey\u2019re depth validators.\n\n\n4\ufe0f\u20e3 \ud835\udc02\ud835\udc0e\ud835\udc06\ud835\udc12 = \ud835\udc03\ud835\udc22\ud835\udc2c\ud835\udc1c\ud835\udc22\ud835\udc29\ud835\udc25\ud835\udc22\ud835\udc27\ud835\udc1e\n\nSignal infrastructure isn\u2019t free.\n\nAPIs.\nCompute.\nData enrichment.\n\nWe model cost impact per customer tier inside internal dashboards (built with Notion + Airtable + Metabase).\n\nIf a feature increases COGS without increasing validated signal \u2014\n\nit doesn\u2019t deserve pricing weight.\n\nCOGS forces clarity.\n\n\n5\ufe0f\u20e3 \ud835\udc0f\ud835\udc2b\ud835\udc22\ud835\udc1c\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc04\ud835\udc31\ud835\udc29\ud835\udc1e\ud835\udc2b\ud835\udc22\ud835\udc26\ud835\udc1e\ud835\udc27\ud835\udc2d\ud835\udc1a\ud835\udc2d\ud835\udc22\ud835\udc28\ud835\udc27 = \ud835\udc05\ud835\udc1a\ud835\udc2c\ud835\udc2d \ud835\udc0b\ud835\udc28\ud835\udc28\ud835\udc29\ud835\udc2c\n\nWe test packaging hypotheses using:\n\n\u2022 VWO / Optimizely \u2192 pricing page experiments\n\u2022 LaunchDarkly \u2192 feature gating experiments\n\u2022 Clay \u2192 enrichment-based segmentation before pricing offers\n\nFaster experiments \u2192 faster clarity.\n\n\ud835\udc0c\ud835\udc28\ud835\udc2c\ud835\udc2d founders design pricing to maximize margin.\n\nWe design pricing to maximize \ud835\udc2f\ud835\udc1a\ud835\udc25\ud835\udc22\ud835\udc1d\ud835\udc1a\ud835\udc2d\ud835\udc1e\ud835\udc1d \ud835\udc2c\ud835\udc22\ud835\udc20\ud835\udc27\ud835\udc1a\ud835\udc25 \ud835\udc29\ud835\udc1e\ud835\udc2b \ud835\udc1c\ud835\udc32\ud835\udc1c\ud835\udc25\ud835\udc1e.\n\nMargin compounds once learning compounds.\n\nAre you optimizing for extraction\u2026\n\nor iteration speed? \u26a1\ufe0f\u26a1\ufe0f\u26a1\ufe0f",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429887449146904576/",
+    "author": {
+     "name": "Sergey Grizzly \u2728",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/sergey-grizzly-\u2728-74137ba8",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABbV6WEBhmrBa89NYV9XRx7o7Pou1N8oqBg.jpg",
+     "followers_count": 3413
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 133,
+     "comments": 3,
+     "shares": 1
+    },
+    "published_at": "2026-02-18T14:00:08.510Z"
+   },
+   {
+    "content": "We're doing upwards of $7M annually. \nHere's the exact 10-tool system that makes it possible.\n\nStop collecting tools.\nStart building systems.\n\n1. Precision Targeting \nClay - Enrichment + AI research in one place\nWhy it matters: Everything downstream depends on targeting the right people. It builds lists, enriches data, and spots intent without platform-hopping.\n\n2. Contact Validation \nLeadMagic - Speed meets accuracy, bounces under 3%\nWhy it matters: One bad list torches your domain for months. It verifies fast and keeps your sender reputation clean.\n\n3. Timing Signals \nPhantomBuster - Social intent tracking on steroids\nWhy it matters: Connect when they're already showing interest. Track profile visits, content engagement, and competitor interactions automatically.\n\n4. AI Intelligence \nOpenAI - Powers personalization at scale\nWhy it matters: Generic outreach gets ignored. It analyzes prospect data and generates personalized messaging that actually resonates.\n\n5. Email Delivery \nInstantly.ai - Scale without killing your domains\nWhy it matters: Volume without deliverability is just spam. It handles warmup and rotation so you actually land in inboxes.\n\n6. Multi-Channel Sequencing \nlemlist - Creative cross-channel automation\nWhy it matters: Email alone doesn't cut it. Orchestrate LinkedIn, email, and phone in sequences that feel human.\n\n7. AI Call Intelligence \nFireflies.ai - Automatically analyzes every conversation\nWhy it matters: Your best reps say things your worst don't. It shows you what's working in real conversations.\n\n8. Inbound Routing \nDefault - Never drop a hot lead again\nWhy it matters: Every inbound lead hits the right rep instantly with full context. Nothing falls through the cracks.\n\n9. Deal Management \nAttio - CRM that doesn't make you want to quit\nWhy it matters: If your team hates the CRM, they won't use it. It is intuitive and adapts to how you actually work.\n\n10. Proposal Closing \nQwilr - Docs that actually get signed\nWhy it matters: Your proposal is the last impression. It creates interactive documents that track engagement and make signing easy.\n\nThe real play?\nRevenue isn't about tool count.\nIt's about tool compatibility.\n\nWe picked these because they integrate seamlessly and pass data cleanly, not because they're trending.\n\nBuild your stack around what actually talks to each other.\n\nDrop a comment: Which single tool would break your operation if it disappeared tomorrow?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7415004140386295808/",
+    "author": {
+     "name": "Shubham Sandilya",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/shubhamsandilya",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACOYifMBul9Ow37WSi3ggc0dthWvqpMdu94.jpg",
+     "followers_count": 3698
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 52,
+     "comments": 31,
+     "shares": 1
+    },
+    "published_at": "2026-01-08T12:19:11.183Z"
+   },
+   {
+    "content": "Want to scale outbound without scaling headcount?\n\nThe right tools let you do more with less.\n\nSave this you'll want to look back to it when building your stack.\n\nHere are the sales tools you need in 2026:\n\n1\ufe0f\u20e3 Finding Prospects (Database)\n\nSales Navigator \u2013 One of the best B2B databases\nClay - Find and enrich your next ideal customer\nCrunchbase - Track funding rounds and company growth\nApollo - All-in-one B2B database\nOcean.io - Lookalike company search\nVainu- If you want accurate nordic companies.\n\n2\ufe0f\u20e3 Finding Emails & Phone Numbers\n\nProspeo.io - Email finder + phone numbers\nWiza \u2013 Email and phone number finder\nFullEnrich \u2013 15 providers on the backend for emails + phone numbers\nLeadMagic - Email finder with high accuracy\nBetterContact - Waterfall enrichment for emails\n\n3\ufe0f\u20e3 Sequencers\n\nInstantly.ai \u2013 Automated email campaigns (now integrated with Aimfox for multichannel)\nSmartlead \u2013 AI-powered email outreach\nEmailBison - Cold email infrastructure\nHeyReach.io \u2013 Automated LinkedIn messaging\nlemlist - Multichannel outreach\n\n4\ufe0f\u20e3 Scraping tools\n\nClaygent \u2013 AI-powered data extraction\nPhantomBuster \u2013 Versatile scraping and automation. (LinkedIn)\nApify - Store of custom scrapers\nInstant data scraper - Quick web scraping\n\n5\ufe0f\u20e3 Database Personalization\nClay \u2013 Automates data enrichment and segmentation\nPersana AI - Automate data enrichment and segmentation\n\n6\ufe0f\u20e3 Intent Data\nTheirStack - Job openings & Technographics\nTrigify.io - The most complete social intent/signal platform\nRB2B - Website visitor tracking (now integrated with Instantly)\nClay - Covers most 3rd party signals.\nFibbler - LinkedIn ad engagement tracking\nHarmonic.ai - Fundraising signals and alerts\nJungler - Social listening, track keywords in posts.\nAlbacross - Website visitor identification\n\nNot sure which tools are right for you?\n\nSend me a DM and I'll help you if you have any question regarding what tools to get.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7414290156041543681/",
+    "author": {
+     "name": "Yassin Muse",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/yassin-muse",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADNDqsgBPlrTKdrlZSnyl4Z4iVr1fTkbXI4.jpg",
+     "followers_count": 1086
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 80,
+     "comments": 46,
+     "shares": 5
+    },
+    "published_at": "2026-01-06T13:02:04.050Z"
+   },
+   {
+    "content": "GTM in 2026 is hard enough.\n\nWhen it comes to tools, I am here for you.\n\nHere\u2019s the exact stack to help you streamline your GTM strategy in 2026:\n\n1\ufe0f\u20e3 Finding Prospects (Database)\n\n- LinkedIn Sales Nav \u2013 The OG of lead finders\n- Prospeo.io - Find and enrich your next ideal customer thanks to their V2\n- CompanyEnrich - Best company data enrichment at scale\n- Clodura.AI - GenAI powered sales co-pilot\n\n2\ufe0f\u20e3 Finding Emails\n\n- Enrow \u2013 Powerful email enrichment.\n- Prospeo.io \u2013 Reliable email finding.\n- FullEnrich \u2013 Great for bulk email discovery and high mail finding rates.\n\n3\ufe0f\u20e3 Verifying Emails\n\n- MailTester.Ninja \u2013 The cheapest and best email verifier for Newsletters and Outreach\n- Enrow \u2013 Ensures deliverability.\n- ZeroBounce \u2013 Cleans and validates email lists.\n\n4\ufe0f\u20e3 Finding Phone Numbers\n\n- FullEnrich (my favorite) \u2013 Accurate, scalable.\n- Enrow \u2013 Strong alternative for phone data.\n- Kaspr \u2013 Easy LinkedIn phone extraction.\n- Cleon1 - Best phone finder for scaling\n- ZELIQ - Great waterfall enrichment mobile finder\n\n5\ufe0f\u20e3 Cold Email Outreach\n\n- Instantly.ai \u2013 High deliverability, automations and integrations.\n- Smartlead \u2013 AI-powered email outreach.\n- Saleshandy - All-in-one cold-email platform, huge emphasis on deliverability\n\n7\ufe0f\u20e3 LinkedIn DMs\n\n- HeyReach.io \u2013 Automated LinkedIn messaging.\n- ReactIn - ALL-IN-ONE LinkedIn outreach tool\n- Aimfox - Scalable linkedin outreach platform\n\n8\ufe0f\u20e3 Multichannel Outreach\n\n- lemlist \u2013 Personalized multi-touch campaigns.\n- Emelia.io \u2013 Combines email + LinkedIn messaging.\n- GetSales.io - Multichannel outreach\n\n9\ufe0f\u20e3 Web Scraping & Enrichment\n\n- Claygent \u2013 AI-powered data extraction.\n- PhantomBuster \u2013 Versatile scraping and automation.\n- Scrupp Blogs - Easy LinkedIn sales nav scraper\n\n\ud83d\udd1f Database Personalization\n\n- Clay \u2013 Automates data enrichment and segmentation.\n- Persana AI - Autamate data enrichment and segmentation.\n\n1\ufe0f\u20e31\ufe0f\u20e3 Intent data\n\n- ProntoHQ - sales intelligence via job changes, new hires and other signals\n- Trigify.io - the most complete intent/signal platform\n- RB2B - website visitor tracking\n- Referly - identify and engage your warmest leads\n- ReactIn - Outreach only to the right people\n- Clay also allows you to get access to great signals\n\nThis is the exact GTM stack that will keep you ahead in 2026.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7420050101609426944/",
+    "author": {
+     "name": "Raouf Lemouchi",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/raouf-lemouchi",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAClnHwQBHcROBjsTiRVAvGkfq_R69YDiVOs.jpg",
+     "followers_count": 1156
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 179,
+     "comments": 126,
+     "shares": 15
+    },
+    "published_at": "2026-01-22T10:30:02.088Z"
+   },
+   {
+    "content": "GTM in 2026 is hard enough.\n\nWhen it comes to tools, I am here for you.\n\nHere\u2019s the exact stack to help you streamline your GTM strategy in 2025:\n\n1\ufe0f\u20e3 Finding Prospects (Database)\n\n- LinkedIn Sales Nav \u2013 The OG of lead finders\n- Prospeo.io - Find and enrich your next ideal customer thanks to their V2\n- CompanyEnrich - Best company data enrichment at scale\n- Clodura.AI - GenAI powered sales co-pilot\n\n2\ufe0f\u20e3 Finding Emails\n\n- Enrow \u2013 Powerful email enrichment.\n- Prospeo.io \u2013 Reliable email finding.\n- FullEnrich \u2013 Great for bulk email discovery and high mail finding rates.\n\n3\ufe0f\u20e3 Verifying Emails\n\n- MailTester.Ninja \u2013 The cheapest and best email verifier for Newsletters and Outreach\n- Enrow \u2013 Ensures deliverability.\n- ZeroBounce \u2013 Cleans and validates email lists.\n\n4\ufe0f\u20e3 Finding Phone Numbers\n\n- FullEnrich (my favorite) \u2013 Accurate, scalable.\n- Enrow \u2013 Strong alternative for phone data.\n- Kaspr \u2013 Easy LinkedIn phone extraction.\n- Cleon1 - Best phone finder for scaling\n- ZELIQ - Great waterfall enrichment mobile finder\n\n5\ufe0f\u20e3 Cold Email Outreach\n\n- Instantly.ai \u2013 High deliverability, automations and integrations.\n- Smartlead \u2013 AI-powered email outreach.\n- Saleshandy - All-in-one cold-email platform, huge emphasis on deliverability\n\n7\ufe0f\u20e3 LinkedIn DMs\n\n- HeyReach.io \u2013 Automated LinkedIn messaging.\n- ReactIn - ALL-IN-ONE LinkedIn outreach tool\n- Aimfox - Scalable linkedin outreach platform\n\n8\ufe0f\u20e3 Multichannel Outreach\n\n- lemlist \u2013 Personalized multi-touch campaigns.\n- La Growth Machine \u2013 Combines email + LinkedIn messaging.\n- GetSales.io - Multichannel outreach\n\n9\ufe0f\u20e3 Web Scraping & Enrichment\n\n- Claygent \u2013 AI-powered data extraction.\n- PhantomBuster \u2013 Versatile scraping and automation.\n- Scrupp Blogs - Easy LinkedIn sales nav scraper\n\n\ud83d\udd1f Database Personalization\n\n- Clay \u2013 Automates data enrichment and segmentation.\n- Persana AI - Autamate data enrichment and segmentation.\n\n1\ufe0f\u20e31\ufe0f\u20e3 Intent data\n\n- ProntoHQ - sales intelligence via job changes, new hires and other signals\n- Trigify.io - the most complete intent/signal platform\n- RB2B - website visitor tracking\n- Referly - identify and engage your warmest leads\n- ReactIn - Outreach only to the right people\n- Clay also allows you to get access to great signals\n\nThis is the exact GTM stack that will keep you ahead in 2026.\n\nIf you want more Sales Tech insights, subscribe to my newsletter here: https://lnkd.in/eBPC-4VC",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434175746450817024/",
+    "author": {
+     "name": "Raouf Lemouchi",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/raouf-lemouchi",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAClnHwQBHcROBjsTiRVAvGkfq_R69YDiVOs.jpg",
+     "followers_count": 1156
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 125,
+     "comments": 134,
+     "shares": 7
+    },
+    "published_at": "2026-03-02T10:00:18.260Z"
+   },
+   {
+    "content": "Officially a Clay Bootcamp \ud83e\udd7e Graduate! \ud83c\udf93 \nThrilled to share that I've completed the Clay Bootcamp, a intensive program designed to master Clay and GTM Engineering through 1-on-1 training and mentorship from industry experts.\nWhat is Clay Bootcamp? It's a career accelerator trusted by Clay itself and top agencies like The Kiln, Understory, and Sculpted. The program focuses on:\n\ud83d\udd39 Mastering Clay for sales automation and data enrichment \n\ud83d\udd39 Building workflows with n8n and automation tools \n\ud83d\udd39 Designing and executing high-performing email campaigns \n\ud83d\udd39 GTM Engineering strategies and best practices\nFirst and foremost, I want to thank Mauricio Vergara and Pete Thomas for believing in me and giving me the opportunity to grow through this training. I'm deeply grateful for your trust, this wouldn't have been possible without you. \ud83d\ude4f\nTo my fellow bootcampers and mentors: the support, collaboration, and knowledge-sharing made this experience truly special. Thank you for everything! \ud83d\ude4c\nNow, I'm paying it forward, if you have any questions about Clay, n8n, email campaigns, or anything we covered during the bootcamp, my DMs are always open. Happy to help!\nShoutout to the incredible team, cohort and friends: Nathan Lippi \ud83e\udd7e, Patricia Chu \ud83e\udd7e, Tanay Mishra \ud83e\udd7e, Anna Bui \ud83e\udd7e, Adam Andrewjeski, Joy Victoria \ud83e\udd7e\u2699\ufe0f, Natalia M\u00e9ndez Cort\u00e9s, Martin Sacchi, Gabriel Lopez \ud83e\udd7e, Diego Hernandez \ud83e\udd7e, Jorge B. Mac\u00edas \ud83c\uddf5\ud83c\uddf7 \n\n#ClayBootcamp #GTMEngineering #SalesAutomation #n8n #EmailMarketing #GrowthMindset #CareerDevelopment",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7425019792262127616/",
+    "author": {
+     "name": "Ana Sofia Grass Giraldo \ud83e\udd7e",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/sofiagrass",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAFpFonAByXEOr4q2Sq2rzgS917HZTVjbOR0.jpg",
+     "followers_count": 1569
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 64,
+     "comments": 19,
+     "shares": 0
+    },
+    "published_at": "2026-02-05T03:37:48.672Z"
+   },
+   {
+    "content": "I am beyond thrilled to share that I'm joining Clay to lead sales in EMEA!\n\nI got to know Clay as a sales leader first -- what was this product my team was dying to get their hands on? Was it really going to solve our data challenges, especially in Europe where coverage was particularly spotty?\n\nThe more I dove into the product, the more I understood the answer was yes.\n\nData enrichment and automation are just the tip of the iceberg. Clay is the unlock to make GTM teams faster, smarter, and more human in their interactions with customers and prospects. (and don't just take it from me: https://lnkd.in/eNX3-HiD)\n\nBut great ideas alone don't make a great company -- people do. I'm here in our NY HQ for onboarding and I am blown away by the warmth, creativity, and hustle of the Clay team. These are people that deeply care about their customers, their craft, and each other (\"quiet egos\" might just be my favourite operating principle I've come across). I felt all this from the first time I met Varun Anand, Kareem Amin, Becca Lindquist, Everett Berry and from every Claymate I meet.\n\nClay is at a unique moment: a world-class product, a deeply passionate community, and the foundational strength of a team that\u2019s building something truly transformative. With 20% of our revenue already coming from Europe and an incredible grassroots movement of claygencies and claymakers across the region, the opportunity ahead of us is immense.\n\nAnd we are hiring!! We're building our founding team out of London and hiring across GTM Engineering (our version of Sales), Customer Experience, Marketing, Partnerships and more. DM me for details or referrals <3\n\nhttps://www.clay.com/about",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7425534612455522304/",
+    "author": {
+     "name": "Ellen (Moeller) McCormack",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/ellen-moeller-mccormack-2a85b42b",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAZRQ6ABuVsPzCTTglcxx4F6L5hziXl1_l8.jpg",
+     "followers_count": 4866
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 199,
+     "comments": 36,
+     "shares": 1
+    },
+    "published_at": "2026-02-06T13:43:31.371Z"
+   },
+   {
+    "content": "\ud835\udfd7\ud835\udfce% \ud835\udc28\ud835\udc1f \ud835\udc12\ud835\udc03\ud835\udc11 \ud835\udc29\ud835\udc22\ud835\udc29\ud835\udc1e\ud835\udc25\ud835\udc22\ud835\udc27\ud835\udc1e\ud835\udc2c \ud835\udc1d\ud835\udc22\ud835\udc1e \ud835\udc1b\ud835\udc1e\ud835\udc1f\ud835\udc28\ud835\udc2b\ud835\udc1e $\ud835\udfcf\ud835\udc0c \ud835\udc00\ud835\udc11\ud835\udc11 \ud83d\udc80.\n\nNot because of leads.\n\nBecause of structure \u274c.\n\nMost founders stack tools:\n\n\u2022 lemlist \u2013 great for multichannel outbound sequences and personalization at scale.\n\u2022 Instantly.ai \u2013 strong email infrastructure with high deliverability control.\n\u2022 HeyReach.io \u2013 LinkedIn automation across multiple accounts.\n\u2022 Clay \u2013 powerful enrichment and trigger-based data workflows.\n\u2022 HubSpot \u2013 CRM backbone for tracking deals and activity.\n\nAll solid tools.\n\nBut tools don\u2019t fix broken decision logic.\n\nHere\u2019s the structure that actually scales:\n\n\u2e3b\n\n1\ufe0f\u20e3 \ud835\udc12\ud835\udc22\ud835\udc20\ud835\udc27\ud835\udc1a\ud835\udc25 \ud835\udc03\ud835\udc1e\ud835\udc2d\ud835\udc1e\ud835\udc1c\ud835\udc2d\ud835\udc22\ud835\udc28\ud835\udc27\n(Clay workflows / LinkedIn activity / hiring & funding triggers)\n\nClay can enrich thousands of accounts.\nLinkedIn shows who\u2019s engaging.\nHiring signals indicate expansion.\n\nBut enrichment \u2260 prioritization.\n\nIdentify who is moving now.\n\n\u2e3b\n\n2\ufe0f\u20e3 \ud835\udc12\ud835\udc1c\ud835\udc28\ud835\udc2b\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc0b\ud835\udc1a\ud835\udc32\ud835\udc1e\ud835\udc2b\n(Custom scoring in HubSpot / Airtable / internal logic)\n\nHubSpot tracks stages.\nAirtable can build flexible scoring models.\n\nBut unless you define weighted signals (role change, hiring, engagement depth),\nyou\u2019re still ranking by activity, not probability.\n\nTier leads by likelihood, not by volume.\n\n\u2e3b\n\n3\ufe0f\u20e3 \ud835\udc02\ud835\udc21\ud835\udc1a\ud835\udc27\ud835\udc27\ud835\udc1e\ud835\udc25 \ud835\udc00\ud835\udc1c\ud835\udc2d\ud835\udc22\ud835\udc2f\ud835\udc1a\ud835\udc2d\ud835\udc22\ud835\udc28\ud835\udc27\n(Instantly.ai for email / HeyReach.io for LinkedIn)\n\nInstantly.ai can send thousands of emails.\nHeyReach.io can scale LinkedIn touches.\n\nBut automation should only touch Tier A + B accounts.\n\nVolume before routing kills conversion.\n\n\u2e3b\n\n4\ufe0f\u20e3 \ud835\udc05\ud835\udc28\ud835\udc2e\ud835\udc27\ud835\udc1d\ud835\udc1e\ud835\udc2b \ud835\udc02\ud835\udc25\ud835\udc28\ud835\udc2c\ud835\udc1e\n\nTop 10% handled manually.\n\nNo automation touches high intent.\n\nFounder energy is a scarce asset.\n\nUse it where probability is highest.\n\nAsk Alex Tartach / Alex Vacca \ud83e\udde0\ud83d\udee0\ufe0f or Michel Lieben \ud83e\udde0 about this \ud83d\ude31\n\n\u2e3b\n\nPipeline doesn\u2019t scale with more outreach.\n\nIt scales with better routing \u26a1\ufe0f\u26a1\ufe0f\u26a1\ufe0f.\n\nIf you removed your scoring layer tomorrow \u2014\nwould your stack still convert?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429155133114056704/",
+    "author": {
+     "name": "Sergey Grizzly \u2728",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/sergey-grizzly-\u2728-74137ba8",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABbV6WEBhmrBa89NYV9XRx7o7Pou1N8oqBg.jpg",
+     "followers_count": 3413
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 118,
+     "comments": 17,
+     "shares": 1
+    },
+    "published_at": "2026-02-16T13:30:10.762Z"
+   },
+   {
+    "content": "Big personal update!!! I\u2019ve officially started The GTM Factory \ud83c\udfed\n\nOver the past few years, I\u2019ve worked at the intersection of: \n\u2022 go-to-market strategy\n\u2022 automation & integrations\n\u2022 data enrichment & RevOps\n\u2022 AI-powered workflows\n\u2022 ... and all while running sale cycles (ABC ya know? haha :D) \n\nI've founded an agency focused on Go-To-Market Engineering designing the data pipelines, automations, and workflows while infusing AI that modern revenue orgs want to use.\n\nWhat I\u2019ve worked on lately:\n\u2022 CRM enrichment and territory segmentation\n\u2022 Automated outbound systems using Clay  + Make  \n\u2022 AI-driven research and prospecting workflows\n\u2022 GTM data pipelines that replace spreadsheets\n\u2022 Integration strategy and architecture for SaaS companies\n\nEarly projects include: \n\u2022 Gathering, sorting, and mapping over 100k of healthcare clinic locations and identifying decision-makers\n\u2022 Enriching CRM record completeness from ~40% to 90%+\n\u2022 Reducing manual prospecting time by ~60% using signals & automation\n\u2022 Intrinsic table builds for Clay to achieve full certification\n\nI also want to say thank you \ud83d\ude4f\n\nTo mentors like Ayan, Adam, and Brian who pushed my thinking throughout the years.\nTo friends and colleagues on this GTME/Clay journey \u2014 Kellen, Mitchell, Jacob, Nico, Jorge, Tyler, Ketan, and so many, many more! (seriously the list is long and sorry if I missed ya!)\nTo the Clay team Yash, Izzy, Chris, and Sarah, \u2014 iron sharpening iron.\nTo programs like Codecademy and Harvard Online, which gave me foundations in C, Python, JavaScript, and helped me think more rigorously about computational systems.\n\nLastly, a huge thank you to my early customers for trusting me while this was still being built \u2014 your belief means a lot :)\n\nExcited, a little nervous \ud83d\ude05, but mostly grateful.\n\nHere\u2019s to the next chapter: The GTM Factory \ud83c\udfed !",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7414037358985007104/",
+    "author": {
+     "name": "Willy Hernandez",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/willyalexishernandez",
+     "image": "https://ez4cast.s3.amazonaws.com/linkedinProfilePictures/ACoAAA0-5DsBTwga2j4gSZya8b5zVn8U2qp1UJI.jpg",
+     "followers_count": 3703
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 234,
+     "comments": 137,
+     "shares": 0
+    },
+    "published_at": "2026-01-05T20:17:32.535Z"
+   },
+   {
+    "content": "You don't need 5 LinkedIn tools.\nYou need one that connects the dots.\nHere's the stack most founders are overpaying for.\n\nThe typical LinkedIn intelligence setup:\n\nTaplio: content scheduling & inspiration ~$49/month\nShield Analytics: profile & post analytics ~$29/month\nBrand24: mention & brand monitoring ~$99/month\nClay: prospect enrichment & outreach automation ~$149/month\nManual tracking: competitor profiles, prospect activity ~$0 but costs you 2 hours every day\n\nTotal: $326/month + 60 hours/month\nFor tools that don't talk to each other.\n\nHere's the gap nobody talks about:\n\nTaplio tells you what to post.\u00a0\nShield tells you how it performed.\u00a0\nBrand24 tells you who mentioned you.\u00a0\nClay tells you whom to enrich.\n\nBut none of them tells you:\n\n\u2192 When your competitor just went silent\u00a0\n\u2192 When your prospect just reactivated\u00a0\n\u2192 When is the right moment to send the DM\n\u2192 What signals are actually moving in your category right now\n\nYou're not missing more tools.\nYou're missing the connective layer.\nThe one that turns scattered data into actionable signals.\n\nThat's the gap PostHawk fills.\nOne tool. \n\nCompetitor tracking.\u00a0\nProspect monitoring.\u00a0\nSignal alerts.\u00a0\nAll connected.\u00a0\nAll automatic.\n\nStarts at $5/month.\n\nThe expensive stack tells you what happened.\nPostHawk tells you what to do next.\n\nFree to try \u2192 posthawk.io\n\nWhat tools are currently in your LinkedIn stack? Drop them below.\n\n\u2192 Share this to help others\u00a0\n\ud83d\udc4b Follow Sanjay K. for LinkedIn growth and lead generation tips",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442050402746880000/",
+    "author": {
+     "name": "TS Sanjay",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/tssanjay",
+     "image": "https://ez4cast.s3.amazonaws.com/linkedinProfilePictures/ACoAAB3GDvoB9iRB_pig9Z7Q6eDCHVoSrhsrF3A.jpg",
+     "followers_count": 485
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 60,
+     "comments": 51,
+     "shares": 0
+    },
+    "published_at": "2026-03-24T03:31:22.625Z"
+   },
+   {
+    "content": "\u201cCold Email is cheaper, so there\u2019s more competition in the inbox. So, why bother with cold emails?\u201d\n\nThese 8 steps will help you stay ahead of your competition \ud83d\udc47\n\n\n\ud83d\udd34 Most companies do cold emails wrong in the first place:\n\n- emails without a decent offer\n- with generic AI copy\n- sent to a random prospect list\n\n\ud83d\udfe2 Instead, focus on aligning THE BIG 3:\n\n1. PROSPECTS\n2. OFFER\n3. TIMING\n\nNot a new concept, right?\n\nOne thing\u2019s different, though:\n\nIt\u2019s never been easier.\n\nHere are 8 steps to do it (+6 tweaks that make it easier):\n\n1\ufe0f\u20e3 Build narrower ICP segments.\n\nZoom in on your best customers and search for similarities to create granular ICP segments.\n\nTweak: use a data enrichment tool like Clay to find look-alikes and save time.\n\n2\ufe0f\u20e3 Double down on your prospects\u2019 pains.\n\nCustomer interviews and sales calls are your best friends.\n\nTweak: use AI to help you organize data from conversations with customers, categorize it and find patterns.\n\n3\ufe0f\u20e3 Fine-tune your offer for each group.\n\nWithout a solid offer, even the best emails won\u2019t get you very far.\n\nSo:\n- what makes you the medicine for their pain?\n- how are you different from the other 14 companies that are trying to sell them?\n\nTweak: fine-tune your offer so it\u2019s relevant to each narrowed-down ICP group.\n\n4\ufe0f\u20e3 Use sales triggers.\n\nWhen is your prospect likely to need your solution, or switch from their current one?\n\nTweak: use tools like Trigify to get specific signals that are relevant to your offer.\n\n5\ufe0f\u20e3 Write context-based emails.\n\nHere\u2019s where your prospects, offer and timing come together.\n\nTweak: use the data you got when creating ICP groups + notes from customer interviews to show how your solution is relevant to the prospect.\n\n6\ufe0f\u20e3 Share value first.\n\nDon\u2019t pitch right away.\n\nTweak: Based on what you\u2019ve learned about each ICP group, prepare a set of tips that you can share to connect.\n\n7\ufe0f\u20e3 Test different messages and sending strategies.\n\nCreating narrower ICP groups lets you test with lesser risk.\n\n(It\u2019s like you\u2019re diversifying your assets)\n\n8\ufe0f\u20e3 Stay curious and open to change.\n\nWhat works today might not work in 6 months.\n\n\nAnd that\u2019s how you create cold emails that build connections and convert. \ud83d\udc46",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7426981865619681280/",
+    "author": {
+     "name": "Margaret Sikora",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/margaretsikora",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAB9nvFEBwZAedS5CBlngY1IigHqKgOp2fpU.jpg",
+     "followers_count": 3753
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 54,
+     "comments": 10,
+     "shares": 0
+    },
+    "published_at": "2026-02-10T13:34:23.414Z"
+   },
+   {
+    "content": "LinkedIn in 2026 isn't one motion.\n\nHere's the system we run:\n\nMost people still treat it like 2021.\n\nPost something. Hope it hits. Wait for leads.\n\nDoesn't work when organic reach dropped 40%.\n\nYou need 5 systems working together:\n\n1. Content intelligence\n\nStop guessing what works.\n\u2192 Scribe shows what's performing\n\u2192 Taplio optimizes timing\n\u2192 Both track patterns\n\nDouble down on winners.\n\n2. Outreach at scale\n\nOrganic won't carry you alone.\n\u2192 Expandi connects with warm prospects\n\u2192 Intent signals trigger the right message\n\u2192 Follow-ups run automatically\n\nSocial selling without busywork.\n\n3. Data enrichment\n\nComments mean context.\n\u2192 Clay enriches every lead\n\u2192 Company data, tech stack, funding signals\n\u2192 Scores and routes automatically\n\nRaw engagement becomes pipeline.\n\n4. Automation orchestration\n\nThe glue between systems.\n\u2192 n8n surfaces posts in Slack for commenting\n\u2192 Lead data flows between tools\n\u2192 Reports generate automatically\n\nZero time on operational tasks.\n\n5. Paid amplification\n\nOrganic starts it. Paid scales it.\n\u2192 Boost top posts\n\u2192 Run thought leadership ads\n\u2192 Hit specific accounts with ABM\n\nBudget accordingly.\n\nThese 5 systems feed each other:\n\u2192 Intelligence improves content\n\u2192 Content drives engagement\n\u2192 Engagement creates outreach\n\u2192 Outreach fills pipeline\n\u2192 Pipeline funds paid\n\u2192 Paid increases reach\n\u2192 Reach generates intelligence\n\nRepeat. Compound.\n\nStill doing \"post and pray\"?\n\nYou're working 5x harder for half the results.\n\n--\n\nWhich system needs work for you?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427642761262149632/",
+    "author": {
+     "name": "Nil Rasmussen",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/nilrasmussen",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAB-4uy4B3I9tIiDxs9-BOMiU0VayxNhR9Zg.jpg",
+     "followers_count": 2302
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 73,
+     "comments": 40,
+     "shares": 5
+    },
+    "published_at": "2026-02-12T09:20:33.214Z"
+   }
+  ],
+  "meta": {
+   "request_id": "req_f1XJCRerB8",
+   "api_version": "v1",
+   "has_more": true,
+   "next_cursor": "eyJvZmZzZXQiOjIwfQ"
+  }
+ }
+}

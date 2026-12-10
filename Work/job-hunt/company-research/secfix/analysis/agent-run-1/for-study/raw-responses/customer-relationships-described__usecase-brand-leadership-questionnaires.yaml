@@ -1,0 +1,58 @@
+job: "customer-relationships-described"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-brand-leadership-questionnaires"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-brand-leadership-questionnaires"
+execution_attempt: "attempt-000048"
+status: "partial"
+result:
+  coverage: "Two relationship types are supported, both only by company-wide Secfix wording. No claim documents an interaction with Brand Leadership itself: claim 20 is a story headline and the story text was not read. Self-service, communities, co-creation and plain personal assistance are not evidenced."
+  items:
+    - item_key: "relationship-brand-leadership-dedicated-personal-assistance"
+      text: "Dedicated personal assistance, claimed. Secfix says it pairs its automation with dedicated experts and guides customers from kickoff to certificate. This is company-wide wording, not shown for Brand Leadership specifically. The Brand Leadership headline (claim 20) only places it as a customer with a claimed questionnaire time reduction."
+      answer_type: "claimed"
+      claim_numbers: [1, 10, 17, 20]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-brand-leadership-questionnaires"
+          study_version: "secfix-pilot-2026-11-30"
+      relationship_type: "dedicated personal assistance"
+      stage: "after purchase, from kickoff to certificate"
+      candidate_segment: "usecase-brand-leadership-questionnaires"
+    - item_key: "relationship-brand-leadership-automated-services"
+      text: "Automated services, claimed. Secfix says it automates ISO 27001, NIS2 and GDPR work and lists an automated checklist as a feature. This is company-wide wording, not shown for Brand Leadership specifically."
+      answer_type: "claimed"
+      claim_numbers: [1, 4, 20]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-brand-leadership-questionnaires"
+          study_version: "secfix-pilot-2026-11-30"
+      relationship_type: "automated services"
+      stage: "after purchase, during product use"
+      candidate_segment: "usecase-brand-leadership-questionnaires"
+claim_numbers: [1, 4, 10, 17, 20]
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-brand-leadership-questionnaires"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "The selected candidate is the Brand Leadership questionnaires use case, bound by the customer-segments-named outcome (headline only, customer role unresolved). Claims 1, 10 and 17 describe expert support and claims 1 and 4 describe automation, all as Secfix assertions about the offer in general. Mapping to the definition sheet gives dedicated personal assistance and automated services. Claim 2 (book a demo) shows a route but not what kind of interaction follows, so no before-purchase relationship type is listed. No lower-cost type was chosen; no cost or stickiness is inferred. The headline claim of over 50 percent less questionnaire time is a company assertion and is not used as evidence of a relationship."
+limits:
+  - "Every item rests on Secfix wording about its offer in general; no claim ties these relationships to Brand Leadership."
+  - "The Brand Leadership story text was not read, so no interaction with Brand Leadership is documented before, during or after purchase."
+  - "A relationship label does not show servicing cost or retention."
+  - "Pricing page inaccessible, so purchase stage interactions beyond the demo route are unknown."
+research_requests:
+  - missing_fact: "Interactions between Secfix and Brand Leadership before, during and after purchase"
+    source_sought: "the Brand Leadership story page and any customer-side statement"
+    affected_decision: "whether the two company-wide relationship types apply to this candidate and at which stages"
+    stop_condition: "story text read, or documented absence"
+  - missing_fact: "What happens after a book-a-demo request and whether a self-service route exists"
+    source_sought: "rendered pricing and demo pages"
+    affected_decision: "whether a before-purchase personal assistance or self-service type can be listed"
+    stop_condition: "page read, or documented failed retrieval"

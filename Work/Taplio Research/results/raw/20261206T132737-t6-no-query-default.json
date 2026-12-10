@@ -1,0 +1,12 @@
+{
+ "id": "t6-no-query-default",
+ "params": {
+  "max_followers": 5000,
+  "limit": 10
+ },
+ "utc": "2026-12-06T13:27:37.264312+00:00",
+ "status": 403,
+ "response": {
+  "error": "error code: 1010\n"
+ }
+}

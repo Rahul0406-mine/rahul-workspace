@@ -1,0 +1,396 @@
+{
+ "query": "delegate delivery url:x.com/i/article min_faves:30",
+ "when": "2026-12-09T21:46:03",
+ "items": [
+  {
+   "url": "https://x.com/djfarrelly/status/2031838984813297748",
+   "links": [
+    "https://x.com/djfarrelly/status/2031838984813297748",
+    "https://x.com/djfarrelly/status/2031838984813297748/analytics"
+   ],
+   "text": "Dan Farrelly\n@djfarrelly\n\u00b7\nMar 12\n Article\nThree sub-agent patterns you need for your agentic system\nEvery agentic system that actually ships ends up needing three delegation patterns: one that blocks",
+   "metrics": "4 replies, 44 reposts, 350 likes, 759 bookmarks, 60280 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/pbteja1998/status/2017662163540971756",
+   "links": [
+    "https://x.com/pbteja1998/status/2017662163540971756",
+    "https://x.com/pbteja1998/status/2017662163540971756/analytics"
+   ],
+   "text": "Bhanu Teja P\n@pbteja1998\n\u00b7\nJan 31\n Article\nThe Complete Guide to Building Mission Control: How We Built an AI Agent Squad\nI turned this into a SaaS product. You can use it at MissionControlHQ.ai\nThis ",
+   "metrics": "441 replies, 1163 reposts, 8506 likes, 31427 bookmarks, 3940203 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/GoogleCloudTech/status/2074940791277932742",
+   "links": [
+    "https://x.com/GoogleCloudTech/status/2074940791277932742",
+    "https://x.com/GoogleCloudTech/status/2074940791277932742/analytics"
+   ],
+   "text": "Google Cloud Tech\n@GoogleCloudTech\n\u00b7\nJul 9\n Article\nBuild Long-running AI agents that pause, resume, and never lose context with ADK \nBy @Saboo_Shubham_ and Eric Dong\n\nMost agent tutorials end at a st",
+   "metrics": "8 replies, 33 reposts, 128 likes, 131 bookmarks, 12866 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/cyrilXBT/status/2036280031782060364",
+   "links": [
+    "https://x.com/cyrilXBT/status/2036280031782060364",
+    "https://x.com/cyrilXBT/status/2036280031782060364/analytics"
+   ],
+   "text": "CyrilXBT\n@cyrilXBT\n\u00b7\nMar 24\n Article\n300 Powerful Claude Prompts That Replace Hours of Manual Work\n50 prompts across 6 categories. Copy. Paste. Execute. Every prompt in this guide is built for real wo",
+   "metrics": "20 replies, 214 reposts, 1416 likes, 4222 bookmarks, 403854 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/humzaakhalid/status/2080954210456334798",
+   "links": [
+    "https://x.com/humzaakhalid/status/2080954210456334798",
+    "https://x.com/humzaakhalid/status/2080954210456334798/analytics"
+   ],
+   "text": "Hamza Khalid\n@humzaakhalid\n\u00b7\nJul 25\n Article\n100 Tips & Tricks for Building Your Personal AI Agent\nWeek one: 100% building, 0% working. Today: 20% building, 80% working. Every rule below came from som",
+   "metrics": "12 replies, 49 reposts, 346 likes, 1571 bookmarks, 568845 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/EyalToledano/status/2010780225475432769",
+   "links": [
+    "https://x.com/EyalToledano/status/2010780225475432769",
+    "https://x.com/EyalToledano/status/2010780225475432769/analytics"
+   ],
+   "text": "Eyal Toledano\n@EyalToledano\n\u00b7\nJan 12\n Article\nThe Attention Bottleneck\nYour best engineer is mass-producing code. Your team is shipping at the same speed as last year. The math doesn't add up until yo",
+   "metrics": "21 replies, 97 reposts, 867 likes, 1437 bookmarks, 97548 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Voxyz_ai/status/2035018811720552485",
+   "links": [
+    "https://x.com/Voxyz_ai/status/2035018811720552485",
+    "https://x.com/Voxyz_ai/status/2035018811720552485/analytics"
+   ],
+   "text": "Vox\n@Voxyz_ai\n\u00b7\nMar 20\n Article\nWhat Nobody Tells You About Agent Companies: How 5 AI Employees Clock In, Get Paid, and Get Reviewed\n0. TL DR\nAfter writing \"I Built an AI Company with OpenClaw,\" I rea",
+   "metrics": "1 reply, 6 reposts, 36 likes, 82 bookmarks, 8760 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/SheetlyXbt/status/2014118115760820523",
+   "links": [
+    "https://x.com/SheetlyXbt/status/2014118115760820523",
+    "https://x.com/SheetlyXbt/status/2014118115760820523/analytics"
+   ],
+   "text": "Sheetly\n@SheetlyXbt\n\u00b7\nJan 22\n Article\n$SUT Is Not Just a Token, But a Utility Layer for the Future of Sustainable Cities\nAmid the surge of cryptocurrency projects that often focus more on speculation ",
+   "metrics": "40 replies, 1 repost, 99 likes, 2 bookmarks, 3117 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/viks_rum/status/2065890028778303800",
+   "links": [
+    "https://x.com/viks_rum/status/2065890028778303800",
+    "https://x.com/viks_rum/status/2065890028778303800/analytics"
+   ],
+   "text": "Vikram Aditya\n@viks_rum\n\u00b7\nJun 14\n Article\nAI agents as primary users of products\nIt is a Tuesday in 2032. You wake up, and your personal agent has already moved your morning meeting because a mentor w",
+   "metrics": "12 replies, 5 reposts, 34 likes, 19 bookmarks, 16091 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/nurijanian/status/2063186118409929161",
+   "links": [
+    "https://x.com/nurijanian/status/2063186118409929161",
+    "https://x.com/nurijanian/status/2063186118409929161/analytics"
+   ],
+   "text": "George from prodmgmt.world\n@nurijanian\n\u00b7\nJun 6\n Article\n/problem-first: a simple skill to invert bad ideas\nIf you're a PM who walked in on day one to find a roadmap full of solutions the team wants yo",
+   "metrics": "17 replies, 76 reposts, 1161 likes, 2847 bookmarks, 296405 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/X_FINALBOSS/status/2040696201499288048",
+   "links": [
+    "https://x.com/X_FINALBOSS/status/2040696201499288048",
+    "https://x.com/X_FINALBOSS/status/2040696201499288048/analytics"
+   ],
+   "text": "ALEX SUZUKI\n@X_FINALBOSS\n\u00b7\nApr 5\n Article\nHow I do $450K+ per month selling digital products & services organically on X (several accounts)\nThe Complete X Digital Products Business Blueprint\nOVERVIEW\n",
+   "metrics": "1 reply, 17 reposts, 114 likes, 326 bookmarks, 40475 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/useAqua_xyz/status/2013627645892665856",
+   "links": [
+    "https://x.com/useAqua_xyz/status/2013627645892665856",
+    "https://x.com/useAqua_xyz/status/2013627645892665856/analytics"
+   ],
+   "text": "Aqua (OMEGA Arc)\n@useAqua_xyz\n\u00b7\nJan 20\n Article\nMegaETH's Missing Piece\nWe're close to unlocking institutional-grade liquidity on MegaETH.\nBy moving beyond external dependencies, we\u2019ve created a robus",
+   "metrics": "15 replies, 3 reposts, 52 likes, 4 bookmarks, 2952 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Mortid_X/status/2091548015001469167",
+   "links": [
+    "https://x.com/Mortid_X/status/2091548015001469167",
+    "https://x.com/Mortid_X/status/2091548015001469167/analytics"
+   ],
+   "text": "Mortid\n@Mortid_X\n\u00b7\nAug 23\n Article\nGrok Bot Agents: From Install to Autonomous Fleet in 30 Days (Full Tutorial)\nGrok Bot launched two weeks ago. Twenty guides came out in the first seven days. They al",
+   "metrics": "21 replies, 23 reposts, 61 likes, 49 bookmarks, 40020 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/SolSt1ne/status/2040016633197215974",
+   "links": [
+    "https://x.com/SolSt1ne/status/2040016633197215974",
+    "https://x.com/SolSt1ne/status/2040016633197215974/analytics"
+   ],
+   "text": "st1ne\n@SolSt1ne\n\u00b7\nApr 3\n Article\nI Replaced Myself With Claude. $4K/Month. 0 Regrets.\nFor 3 years I showed up to standups, closed tickets, and watched my salary stay almost exactly the same.\nI was a P",
+   "metrics": "11 replies, 7 reposts, 83 likes, 138 bookmarks, 46394 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/zakaria_airak/status/1996678017318604865",
+   "links": [
+    "https://x.com/zakaria_airak/status/1996678017318604865",
+    "https://x.com/zakaria_airak/status/1996678017318604865/analytics"
+   ],
+   "text": "Zakaria_airakaz\n@zakaria_airak\n\u00b7\nDec 5, 2025\n Article\nWe Stopped Making Ad Variations and Started Doing $1M/Day\nIntent Over Iteration: Why Your Creative Testing Strategy Is Backwards\nThe real reason y",
+   "metrics": "23 replies, 19 reposts, 274 likes, 409 bookmarks, 35709 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/bajpaiharsh244/status/1881684567695998981",
+   "links": [
+    "https://x.com/bajpaiharsh244/status/1881684567695998981",
+    "https://x.com/bajpaiharsh244/status/1881684567695998981/analytics"
+   ],
+   "text": "harsh\n@bajpaiharsh244\n\u00b7\nJan 21, 2025\n Article\nZK opcodes on FuelVM \nFuelVM was built from the ground up, starting from the first principles. We learned from the mistakes of the EVM and designed a VM o",
+   "metrics": "7 replies, 36 reposts, 82 likes, 16 bookmarks, 33022 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/sfbots/status/1920483221306765458",
+   "links": [
+    "https://x.com/sfbots/status/1920483221306765458",
+    "https://x.com/sfbots/status/1920483221306765458/analytics"
+   ],
+   "text": "Steve Botsford\n@sfbots\n\u00b7\nMay 8, 2025\n Article\nBillionaires Should Build Universities, Not Buy Names on Buildings\nListening to Derek Thompson\u2019s podcast yesterday (while divvying along the lakefront) fi",
+   "metrics": "11 replies, 11 reposts, 141 likes, 10 bookmarks, 54035 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/RobLaurensonD4P/status/1850155491730579890",
+   "links": [
+    "https://x.com/RobLaurensonD4P/status/1850155491730579890",
+    "https://x.com/RobLaurensonD4P/status/1850155491730579890/analytics"
+   ],
+   "text": "Dr Robert Laurenson\n@RobLaurensonD4P\n\u00b7\nOct 26, 2024\n Article\nRCGP AGM 13th November 2024 Special Resolution 4 concerns\nThe RCGP is proposing to dilute medical representation in its own trustee board a",
+   "metrics": "2 replies, 60 reposts, 97 likes, 7 bookmarks, 51969 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/neil_xbt/status/2058536136901902728",
+   "links": [
+    "https://x.com/neil_xbt/status/2058536136901902728",
+    "https://x.com/neil_xbt/status/2058536136901902728/analytics"
+   ],
+   "text": "NeilXbt\n@neil_xbt\n\u00b7\nMay 24\n Article\nThe AI Research Service That Pays $7,000 Per Month Doing Work Executives Cannot Do Themselves.\nThere is a specific kind of work that senior executives need constant",
+   "metrics": "13 replies, 8 reposts, 60 likes, 73 bookmarks, 16102 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/nykdotdev/status/2074000009646014658",
+   "links": [
+    "https://x.com/nykdotdev/status/2074000009646014658",
+    "https://x.com/nykdotdev/status/2074000009646014658/analytics"
+   ],
+   "text": "nyk | builderz.dev\n@nykdotdev\n\u00b7\nJul 6\n Article\nHermes Agent Masterclass: build the agent OS that keeps learning after the chat ends\nClaude is not the bottleneck when Hermes Agent gives you 60+ tools, ",
+   "metrics": "5 replies, 23 reposts, 108 likes, 282 bookmarks, 46215 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/aymanalabdul/status/2128129024534745330",
+   "links": [
+    "https://x.com/aymanalabdul/status/2128129024534745330",
+    "https://x.com/aymanalabdul/status/2128129024534745330/analytics"
+   ],
+   "text": "Ayman Al-Abdullah \n@aymanalabdul\n\u00b7\nDec 2\n Article\n70 Things I'd Tell Any Founder Who Wants to Become a 9-Figure CEO\nI took AppSumo from $3M to $84M in annual revenue in 6 years as CEO. Bootstrapped.\nW",
+   "metrics": "3 replies, 1 repost, 39 likes, 54 bookmarks, 4670 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/seelffff/status/2047844670634381327",
+   "links": [
+    "https://x.com/seelffff/status/2047844670634381327",
+    "https://x.com/seelffff/status/2047844670634381327/analytics"
+   ],
+   "text": "self.dll\n@seelffff\n\u00b7\nApr 25\n Article\nThe Practical Beginner's Guide to Claude and the Modern Anthropic Workflow\nIf you are new to Claude, the biggest mistake is thinking of it as \"just another chatbot",
+   "metrics": "9 replies, 16 reposts, 68 likes, 136 bookmarks, 72190 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/bahdcoder/status/2012096307213594930",
+   "links": [
+    "https://x.com/bahdcoder/status/2012096307213594930",
+    "https://x.com/bahdcoder/status/2012096307213594930/analytics"
+   ],
+   "text": "Frantz Kati\n@bahdcoder\n\u00b7\nJan 16\n Article\nThe right way to build a tech career in 2026\nThe software engineering industry isn't changing. It has changed. AI agents are no longer a trend, or a new shiny ",
+   "metrics": "6 replies, 7 reposts, 95 likes, 127 bookmarks, 7476 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/iamdavenick/status/2013589362894872918",
+   "links": [
+    "https://x.com/iamdavenick/status/2013589362894872918",
+    "https://x.com/iamdavenick/status/2013589362894872918/analytics"
+   ],
+   "text": "Dave Nick\n@iamdavenick\n\u00b7\nJan 20\n Article\nhow to get rich on YouTube in 30 days\nthis is not AI written.\n\nI made $15M on YouTube, and have been posting since 2011.\n\nI have access to data from over 70 su",
+   "metrics": "18 replies, 52 reposts, 708 likes, 1387 bookmarks, 63836 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/DivyanshT91162/status/2036424574460645810",
+   "links": [
+    "https://x.com/DivyanshT91162/status/2036424574460645810",
+    "https://x.com/DivyanshT91162/status/2036424574460645810/analytics"
+   ],
+   "text": "divyansh tiwari\n@DivyanshT91162\n\u00b7\nMar 24\n Article\n300+ Claude Prompts That Turn Hours Into Minutes\n50 prompts across 6 categories. Copy. Paste. Execute. Every prompt in this guide is built for real wo",
+   "metrics": "9 replies, 52 reposts, 224 likes, 406 bookmarks, 33308 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/devloperhs/status/2011015427552670167",
+   "links": [
+    "https://x.com/devloperhs/status/2011015427552670167",
+    "https://x.com/devloperhs/status/2011015427552670167/analytics"
+   ],
+   "text": "harsh\n@devloperhs\n\u00b7\nJan 13\n Article\nInside Google  A2A  : Breaking the Silos of AI Agents\nGoogle introduced the Agent-to-Agent (A2A) Protocol in 2025, and it made making waves in the AI space. From tr",
+   "metrics": "12 replies, 8 reposts, 36 likes, 9 bookmarks, 2520 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/ianjanicki/status/2080413883798540451",
+   "links": [
+    "https://x.com/ianjanicki/status/2080413883798540451",
+    "https://x.com/ianjanicki/status/2080413883798540451/analytics"
+   ],
+   "text": "Ian Janicki\n@ianjanicki\n\u00b7\nJul 24\n Article\nBuilding an Agent-Ready Company\nAgents are here and they're buying. Is your company ready? \n\nI am writing this because we had an inflection this week with age",
+   "metrics": "13 replies, 13 reposts, 58 likes, 85 bookmarks, 19999 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/exploraX_/status/2063902481080336651",
+   "links": [
+    "https://x.com/exploraX_/status/2063902481080336651",
+    "https://x.com/exploraX_/status/2063902481080336651/analytics"
+   ],
+   "text": "m0h\n@exploraX_\n\u00b7\nJun 8\n Article\nHow to Build a 7-Figure Solo Business with AI (Full Guide)\na few years ago, building a million-dollar business meant building a team first: developers, marketers, desig",
+   "metrics": "3 replies, 6 reposts, 41 likes, 73 bookmarks, 12888 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/tonysimons/status/2076011080229552207",
+   "links": [
+    "https://x.com/tonysimons/status/2076011080229552207",
+    "https://x.com/tonysimons/status/2076011080229552207/analytics"
+   ],
+   "text": "Tony Simons\n@tonysimons\n\u00b7\nJul 11\n Article\nHermes Agent Master Class Part 6: Cron Makes Hermes Infrastructure\nEvery article in this series so far has been about a reactive system. You send a message. T",
+   "metrics": "2 replies, 18 reposts, 107 likes, 206 bookmarks, 12604 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/steinRWA/status/2026285701977797005",
+   "links": [
+    "https://x.com/steinRWA/status/2026285701977797005",
+    "https://x.com/steinRWA/status/2026285701977797005/analytics"
+   ],
+   "text": "stein\n@steinRWA\n\u00b7\nFeb 24\n Article\nRWA Vaults\nIn this article, I'll be explaining the types of vaults, their use cases, and how they can transform finance completely. (Enjoy the read).\nWhat Is a Vault?",
+   "metrics": "6 reposts, 32 likes, 20 bookmarks, 2274 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/OptimFi/status/1914022683727237325",
+   "links": [
+    "https://x.com/OptimFi/status/1914022683727237325",
+    "https://x.com/OptimFi/status/1914022683727237325/analytics"
+   ],
+   "text": "Optim Finance\n@OptimFi\n\u00b7\nApr 20, 2025\n Article\nWhy OADA?\nOADA is more than a yield product.\nIt\u2019s the tool to advance DeFi and decentralization on Cardano\nBy improving both liquidity and network securi",
+   "metrics": "2 replies, 6 reposts, 34 likes, 1634 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Yan_xbt/status/2068629714776756339",
+   "links": [
+    "https://x.com/Yan_xbt/status/2068629714776756339",
+    "https://x.com/Yan_xbt/status/2068629714776756339/analytics"
+   ],
+   "text": "YanXbt\n@Yan_xbt\n\u00b7\nJun 21\n Article\n15 LEVELS OF HERMES AGENT. FROM CHATBOT TO 24/7 AUTONOMOUS SYSTEM.\nMost people install Hermes Agent and use it as a chatbot. They type a prompt, get a response, close",
+   "metrics": "15 replies, 84 reposts, 669 likes, 1764 bookmarks, 708427 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/chandler_agi/status/2090772369912586318",
+   "links": [
+    "https://x.com/chandler_agi/status/2090772369912586318",
+    "https://x.com/chandler_agi/status/2090772369912586318/analytics"
+   ],
+   "text": "Chandler Fang\n@chandler_agi\n\u00b7\nAug 21\n Article\nHow Agentic Economy Expands Utility on XRPL\nThe first million agent transactions on XRPL answered one question: can autonomous software use the ledger to ",
+   "metrics": "3 replies, 25 reposts, 77 likes, 29 bookmarks, 29531 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/sinthive/status/1920893960173875298",
+   "links": [
+    "https://x.com/sinthive/status/1920893960173875298",
+    "https://x.com/sinthive/status/1920893960173875298/analytics"
+   ],
+   "text": "SINT\n@sinthive\n\u00b7\nMay 9, 2025\n Article\nSINT Bridge: A Universal MCP Adapter for AI Web2/3\nHow one open protocol is turning integration hell into single-click ease\nThe real barrier isn\u2019t smarter models ",
+   "metrics": "1 reply, 9 reposts, 27 likes, 5 bookmarks, 17047 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/whotfiszackk/status/2026236480264479109",
+   "links": [
+    "https://x.com/whotfiszackk/status/2026236480264479109",
+    "https://x.com/whotfiszackk/status/2026236480264479109/analytics"
+   ],
+   "text": "zack\n@whotfiszackk\n\u00b7\nFeb 24\n Article\nmade $120k last year from pages i check once a day while brushing my teeth\n2 minutes in the morning\nthat's it\nand you're \"grinding\" 12 hours daily wondering why yo",
+   "metrics": "1 reply, 4 reposts, 51 likes, 96 bookmarks, 15550 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/563defi/status/1920096154798240237",
+   "links": [
+    "https://x.com/563defi/status/1920096154798240237",
+    "https://x.com/563defi/status/1920096154798240237/analytics"
+   ],
+   "text": "563\n@563defi\n\u00b7\nMay 7, 2025\n Article\nThis is your brain on AI\nHuge thank you to @cryptopunk7213, @k_pangolin, @kelxyz_, @Mikeblocmates, and @0xaioli for their discussion and feedback on these topics, w",
+   "metrics": "25 replies, 44 reposts, 166 likes, 120 bookmarks, 26937 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/tonysimons/status/2078972949483454619",
+   "links": [
+    "https://x.com/tonysimons/status/2078972949483454619",
+    "https://x.com/tonysimons/status/2078972949483454619/analytics"
+   ],
+   "text": "Tony Simons\n@tonysimons\n\u00b7\nJul 20\n Article\nHermes Agent Master Class Part 12: What to Skip, What Breaks, and How to Stay Sane\nEleven articles of features, tools, and possibilities. Now the real talk.\nH",
+   "metrics": "7 replies, 11 reposts, 79 likes, 107 bookmarks, 12475 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/AlphaSignalAI/status/2057523186766377470",
+   "links": [
+    "https://x.com/AlphaSignalAI/status/2057523186766377470",
+    "https://x.com/AlphaSignalAI/status/2057523186766377470/analytics"
+   ],
+   "text": "AlphaSignal\n@AlphaSignalAI\n\u00b7\nMay 21\n Article\nSpec-Driven Development is the New Default for AI Coding \nTop 5 repos defining it, the academic case for why, and who says it's wrong.\n \nIn ~8 mins: what S",
+   "metrics": "9 replies, 53 reposts, 309 likes, 617 bookmarks, 62251 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/kyronis_talks/status/2081044596990050304",
+   "links": [
+    "https://x.com/kyronis_talks/status/2081044596990050304",
+    "https://x.com/kyronis_talks/status/2081044596990050304/analytics"
+   ],
+   "text": "Kyronis\n@kyronis_talks\n\u00b7\nJul 25\n Article\nThe Loop Is the New Prompt\nThe hand-cranked way\nEvery major lab has quietly rebuilt itself around the same idea: a loop that keeps working after you stop typin",
+   "metrics": "5 replies, 63 reposts, 71 likes, 52 bookmarks, 263660 views",
+   "card": null
+  }
+ ]
+}

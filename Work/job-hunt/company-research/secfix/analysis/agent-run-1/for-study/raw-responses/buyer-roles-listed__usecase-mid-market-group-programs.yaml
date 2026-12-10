@@ -1,0 +1,73 @@
+job: "buyer-roles-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-mid-market-group-programs"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-mid-market-group-programs"
+execution_attempt: "attempt-000054"
+status: "not enough evidence"
+result:
+  coverage: "Checked all 25 claims and the finished customer-segments-named outcome for this use case. Claim 22 states the use case and names no buyer role. The parent outcome says organisations with several units are implied and buyer role is not stated. None found after checking, not unsearched."
+  items:
+    - item_key: "group-programs-user"
+      text: "Who uses the product to run separate compliance programs per subsidiary, product or business unit is not stated."
+      answer_type: "not public from the sources checked"
+      role_kind: "user"
+      job_title: "not stated"
+      claim_numbers: [22]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-group-programs"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "group-programs-recommender"
+      text: "Who recommends the product for the group programs use case is not stated."
+      answer_type: "not public from the sources checked"
+      role_kind: "recommender"
+      job_title: "not stated"
+      claim_numbers: [22]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-group-programs"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "group-programs-approver"
+      text: "Who approves the purchase for the group programs use case is not stated."
+      answer_type: "not public from the sources checked"
+      role_kind: "approver"
+      job_title: "not stated"
+      claim_numbers: [22]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-group-programs"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "group-programs-payer"
+      text: "Who pays for the product for the group programs use case is not stated."
+      answer_type: "not public from the sources checked"
+      role_kind: "payer"
+      job_title: "not stated"
+      claim_numbers: [22]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-group-programs"
+          study_version: "secfix-pilot-2026-11-30"
+claim_numbers: [22]
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-mid-market-group-programs"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Claim 22 is a use case line with no role. The parent outcome marks customer role unresolved for this item. Claim 24 names functions for the page, but the parent outcome links it to the one control set and recurring work items, not to this one, so it is not used. The method forbids using a typical buying committee as evidence, so all four roles stay not stated."
+limits:
+  - "All evidence is Secfix marketing wording."
+  - "No claim names any job title or person for this use case."
+  - "Unknown roles do not prove that no such roles exist."
+research_requests:
+  - missing_fact: "Who uses, recommends, approves and pays when a company buys Secfix to run separate compliance programs per subsidiary, product or business unit"
+    source_sought: "Secfix mid-market page text beyond the saved passages, the demo flow, and customer-side statements"
+    affected_decision: "whose job the product must serve in a multi-unit deal"
+    stop_condition: "buyer roles read, or documented absence on the pages checked"

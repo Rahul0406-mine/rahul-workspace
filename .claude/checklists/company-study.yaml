@@ -126,10 +126,8 @@ research:
   - Maintain the broad long list and product gap inventory under vertical_research.competitor_map; use a smaller
     evidence-backed subset for detailed comparison.
   gap_loop:
-  - Write questions before reading: question, decision it could change, likely source, attempts, answer, status.
+  - 'Do not write questions. Run every slot of .claude/checklists/research-queries.yaml (DEC-246): fixed main queries, then backups by slot type in order, then at most two custom queries, then a stop reason. Log every link in research-links.yaml. python3 .machine/scripts/check-research-queries.py <company> must pass before analysis.'
   - Read owning sources first. Then fix the unknowns that could change the problem choice.
-  - Retry with a materially different source or route. At most two retry rounds per question. After two identical
-    failures stop that route and switch or leave it unresolved.
   - Stop when decision-critical questions are answered, or the rest need private evidence, or new routes no
     longer change the decision. Write the stop reason per question.
   - Analysis may send research requests back (assumption, evidence that would disprove it, likely source, which
@@ -146,16 +144,15 @@ vertical_research:
   folder: Work/job-hunt/company-research/<company>/vertical-research/
   files:
   - sources.yaml
-  - claims.yaml
   - findings.yaml
   - competitors-long-list.yaml
   - product-gaps.yaml
   steps:
   - Discover where people talk about the company, its competitors and the category: Reddit, X, Hacker News,
-      forums, blogs, newsletters, video, podcasts, review sites, app stores, the company's own pages. No fixed
-      site list; search by company name, product name, category pain and competitor names. Log every query
-      and result in sources.yaml with retrieval state.
-  - Read the pages found, not snippets. Add each usable statement to claims.yaml with the study's claim fields.
+      forums, blogs, newsletters, video, podcasts, review sites, app stores, the company's own pages, by running
+      the conversation slots of .claude/checklists/research-queries.yaml. Log every query and link in
+      research-links.yaml and every result in sources.yaml with retrieval state.
+  - Read the pages found, not snippets. Add each usable statement as a numbered candidate in analysis/claim-candidates.yaml (the only claims store; no separate vertical claims file), tagged kind vertical, with the study's claim fields.
     Mark who is speaking (customer, competitor, vendor, observer) and any interest they have.
   - Add raw market material when public and relevant: competitor pricing, case study and documentation pages,
       and incumbent earnings calls or investor letters.
@@ -392,7 +389,7 @@ gate:
   - Role requirements mapped to evidence, gap or unknown for Rahul; unknowns about him are questions, not guesses.
   - Contact rule quoted and obeyed; nothing is sent, posted or submitted.
   - Adversarial test run for each selected problem and solution, with rounds and outcome written.
-  - Vertical research folder present with sources, claims and findings, or the reason it is absent.
+  - Vertical research folder present with sources and findings (its claims are numbered candidates in analysis/claim-candidates.yaml), or the reason it is absent.
   - Independent review passed with no open material finding.
   presentation_items:
   - Every kept frame is filled with sourced cards or marked not enough evidence; dropped frames listed with

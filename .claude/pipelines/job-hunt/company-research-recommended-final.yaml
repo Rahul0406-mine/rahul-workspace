@@ -10,6 +10,10 @@ trigger: 'Initial research: Rahul requests study of a named company in a fresh r
   exact active manifest and research-requests paths in the SAME run.'
 upstream_pipelines: []
 inputs:
+- name: Research query library
+  path: .claude/checklists/research-queries.yaml
+  required: true
+  made_by: Rahul and Claude
 - name: Study contract
   path: .claude/checklists/company-study-recommended-final.yaml
   required: true
@@ -30,6 +34,7 @@ responsible: main session
 skills: []
 tools:
 - .machine/scripts/check-company-study-recommended.py
+- .machine/scripts/check-research-queries.py
 templates:
 - .claude/templates/company-study-recommended-final.template.yaml
 steps:
@@ -46,15 +51,16 @@ steps:
   - Work/job-hunt/company-research/<company>/recommended-final/<run>/progress.yaml
   check: Initial run created only once; research returns reuse the explicit run without overwriting files or resetting
     evidence.
-- name: Plan coverage and decision-changing unknowns
+- name: Run the fixed query library
   done_by: main session
   reads:
-  - .claude/checklists/company-study-recommended-final.yaml
-  does: Use seven contract coverage areas and five reference models to write questions before extensive reading.
-    Include business economics, founder priorities, product, buyers, company stage, systems, competitors and role.
+  - .claude/checklists/research-queries.yaml
+  does: 'Run every slot of the library for this company, layer 1 first, then layer 2. Fill only the placeholders;
+    no invented questions or queries. Main queries, then backups by slot type in order, then at most two custom
+    queries, then a stop reason. Log every link in research-links.yaml.'
   writes:
-  - Work/job-hunt/company-research/<company>/recommended-final/<run>/questions.yaml
-  check: Question ledger names decision affected and likely sources; irrelevant areas justified.
+  - Work/job-hunt/company-research/<company>/research-links.yaml
+  check: python3 .machine/scripts/check-research-queries.py <company> passes.
 - name: Read company, founder and product evidence
   done_by: main session
   reads:
@@ -87,8 +93,8 @@ steps:
   reads:
   - .claude/checklists/company-study-recommended-final.yaml
   does: Reconcile conflicting dates and claims. Prioritize unknowns that could change business understanding or
-    problem selection. Run distinct targeted source routes, log exact attempts and new learning. Stop unavailable
-    routes with explicit decision consequences.
+    problem selection. The library backups and at most two custom queries per slot are the retries; log exact attempts
+    and new learning, then re-run the query gate. Stop unavailable routes with explicit decision consequences.
   writes: []
   check: No absence inference from search counts; every important question answered, bounded or explicitly unresolved.
 - name: Produce sourced dossier and stage audit

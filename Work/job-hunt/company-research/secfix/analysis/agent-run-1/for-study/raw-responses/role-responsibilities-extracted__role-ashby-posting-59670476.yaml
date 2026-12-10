@@ -1,0 +1,32 @@
+job: "role-responsibilities-extracted"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "role-ashby-posting-59670476"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  role: "role-ashby-posting-59670476"
+execution_attempt: "attempt-000075"
+status: "not enough evidence"
+result:
+  coverage: "Incomplete. The posting address was opened once and returned only a JavaScript-required notice. No responsibility text was read, so no responsibility can be extracted. This is not a finding that the role has no stated responsibilities."
+  items: []
+  quote: null
+claim_numbers:
+  - 25
+outcome_references:
+  - job: "open-roles-listed"
+    run_item_key: "company"
+    result_item_key: "role-ashby-posting-59670476"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Evidence: claim 25 quotes the retrieved page as a script shell, and the open-roles-listed outcome records role title, team and workplace as unknown and the page as unreadable. Test: each responsibility must be a quoted passage from the posting with a locator. The only text read is the JavaScript notice, which is not a duty. The method forbids reconstructing a plausible responsibility from a missing source, so the list is empty and the extra field quote is null. Company marketing claims on other pages describe the product, not this role, and are not used as duties."
+limits:
+  - "Empty because the source was unreadable, not because the role lists no duties."
+  - "No role title, seniority, ownership language or required scope is known."
+  - "One retrieval on 2026-11-30; no second attempt or rendered copy exists."
+  - "Duties, qualifications and benefits could not be separated because no posting text was seen."
+research_requests:
+  - missing_fact: "Full rendered posting text including responsibilities, with locators"
+    source_sought: "rendered Ashby posting at the same address, the Secfix Ashby board index, Secfix careers page"
+    affected_decision: "whether any responsibilities can be quoted and the role judged by what it does"
+    stop_condition: "posting text read and saved, or an explicit closed notice, or two failed retrievals logged"

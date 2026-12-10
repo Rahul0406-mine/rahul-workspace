@@ -1,0 +1,38 @@
+job: revenue-streams-listed
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000023
+status: not enough evidence
+result:
+  coverage: "Checked all 25 logged claims for a statement of what a payer is charged for. None found. The pricing page was inaccessible (research log: retrieval inaccessible, web retrieval failed), so absence of a price here is not evidence of contact-sales pricing or of any pricing model. List is incomplete, not confirmed empty."
+  items: []
+  who_pays: null
+  pays_for: null
+  stream_type: null
+claim_numbers:
+  - 2
+  - 25
+outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-2
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: null
+    study_version: secfix-pilot-2026-11-30
+reasoning: "Test: a revenue stream needs an evidenced payer and a charging claim for a product, usage or service. Claim 2 shows a book-a-demo route, which is a way to start a sales conversation and not a charge. Claims 3 to 9 list features and integrations without any price or billing wording. Claims 1, 10 and 17 describe the offer (software plus experts) but give no fee. Claim 25 is a script shell with no role content. A subscription, service fee or certification fee is plausible for software with expert support, but that would be a hypothesis with no charging claim behind it, so it is not listed. No competitor description was used. The result fields who_pays, pays_for and stream_type are null because the list has no items."
+limits:
+  - "Pricing page was inaccessible; the entire pricing slot is unread."
+  - "Features and the expert offer are described but never priced in the logged claims."
+  - "No current revenue, customer count or commercial success is inferred."
+  - "Empty list means unsearched pricing evidence, not that Secfix has no revenue stream."
+research_requests:
+  - missing_fact: "How Secfix charges: plan names, billing basis, any price, or an explicit contact-sales statement"
+    source_sought: "rendered Secfix pricing page, or archived copy, or third-party pricing listing; also any statement on whether expert support is included or billed separately"
+    affected_decision: "whether any revenue stream (who pays, for what, stream type) can be listed"
+    stop_condition: "pricing text read, or contact-sales wording read, or documented that no pricing is public"

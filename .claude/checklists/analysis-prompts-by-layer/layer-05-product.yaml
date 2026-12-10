@@ -1,0 +1,974 @@
+# Generated from analysis-prompts-parts and analysis-jobs.yaml. Do not edit; rebuild with build-analysis-prompts.py.
+# Runtime still reads the combined analysis-prompts.yaml; this file is the same text, split for reading.
+# Layer 5: read shared.yaml first, then this whole file.
+layer: 5
+name: Product
+context: Audience jobs for the segment are done.
+jobs:
+- products-and-services-listed
+- segment-pains-listed
+- segment-gains-listed
+- segment-pains-ranked
+- segment-gains-ranked
+- pain-relievers-listed
+- gain-creators-listed
+- pain-matched-to-reliever
+- gain-matched-to-creator
+- problem-solution-fit-judged
+- product-market-fit-evidence-listed
+- business-model-fit-evidence-listed
+- product-kills-a-job-tested
+- product-shrinks-gap-tested
+- product-performs-more-jobs-tested
+- product-climbs-a-level-tested
+- company-difference-stated
+prompts:
+- id: products-and-services-listed
+  layer: 5
+  statement: When I read the product pages, documentation and screens, I want to list each product, service and feature, so
+    I can know exactly what is on offer and not only what is promised.
+  success:
+  - Offer inventory distinguishes shipped, announced, optional and proposed items with source provenance.
+  needs:
+  - value-propositions-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list what is on offer, as seen.
+  definitions:
+  - value_proposition_canvas
+  input_contract:
+    required_outcomes:
+    - value-propositions-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read the product pages, documentation and screens, I want to list each product, service and feature,
+      so I can know exactly what is on offer and not only what is promised.
+    method:
+    - Inventory the actual offered products and services with their distinct feature records.
+    - Distinguish shipped, announced, beta, optional integration and proposed roadmap item.
+    - Record source date, product scope and free or paid status only as disclosed.
+    - Do not treat a feature name as proof that its advertised benefit works.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inventory the actual offered products and services with their distinct feature records.
+  - Distinguish shipped, announced, beta, optional integration and proposed roadmap item.
+  - Record source date, product scope and free or paid status only as disclosed.
+  - Do not treat a feature name as proof that its advertised benefit works.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - free_or_paid
+  self_check:
+  - Offer inventory distinguishes shipped, announced, optional and proposed items with source provenance.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: segment-pains-listed
+  layer: 5
+  statement: When I know a segment's job and feelings, I want to list the pains it has while doing the job, so I can know
+    what hurts, the first half of fit.
+  success:
+  - each pain is a bad outcome, obstacle or risk
+  - tagged inferred unless a customer said it
+  needs:
+  - segment-business-job
+  - segment-negative-emotions
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list the pains of one segment while it does its job.
+  definitions:
+  - value_proposition_canvas
+  - value_proposition_design_trigger_questions
+  input_contract:
+    required_outcomes:
+    - segment-business-job
+    - segment-negative-emotions
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know a segment's job and feelings, I want to list the pains it has while doing the job, so I can know
+      what hurts, the first half of fit.
+    method:
+    - For final segment [item], load the candidate records mapped to it with role and context preserved.
+    - Identify undesired outcomes, obstacles and risks in performing the core job; state the concrete adverse effect.
+    - Customer statements, company descriptions and analyst hypotheses keep their different provenance.
+    - Do not assume every missing feature is a pain or generalize one complaint to every buyer.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], load the candidate records mapped to it with role and context preserved.
+  - Identify undesired outcomes, obstacles and risks in performing the core job; state the concrete adverse effect.
+  - Customer statements, company descriptions and analyst hypotheses keep their different provenance.
+  - Do not assume every missing feature is a pain or generalize one complaint to every buyer.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - pain_kind
+  self_check:
+  - each pain is a bad outcome, obstacle or risk
+  - tagged inferred unless a customer said it
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: segment-gains-listed
+  layer: 5
+  statement: When I know a segment's success criteria and wished feelings, I want to list the gains it wants, so I can know
+    what delight looks like, the other half of fit.
+  success:
+  - each gain is a benefit, saving or wish
+  - tagged inferred unless a customer said it
+  needs:
+  - segment-success-criteria
+  - segment-positive-emotions
+  - final-segments-decided
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list the gains one segment wants.
+  definitions:
+  - value_proposition_canvas
+  - value_proposition_design_trigger_questions
+  input_contract:
+    required_outcomes:
+    - segment-success-criteria
+    - segment-positive-emotions
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know a segment's success criteria and wished feelings, I want to list the gains it wants, so I can know
+      what delight looks like, the other half of fit.
+    method:
+    - For final segment [item], identify desired outcomes beyond or within basic task completion using mapped criteria.
+    - Classify required, expected, desired or unexpected only with evidence about the customer expectation; otherwise type
+      unresolved.
+    - Keep each gain concrete and tied to job, role and context.
+    - Do not convert vendor benefits into established customer demand.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], identify desired outcomes beyond or within basic task completion using mapped criteria.
+  - Classify required, expected, desired or unexpected only with evidence about the customer expectation; otherwise type unresolved.
+  - Keep each gain concrete and tied to job, role and context.
+  - Do not convert vendor benefits into established customer demand.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - gain_type
+  self_check:
+  - each gain is a benefit, saving or wish
+  - tagged inferred unless a customer said it
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: segment-pains-ranked
+  layer: 5
+  statement: When I hold a segment's pains, I want to rank them from extreme to moderate, so I can point the fit test at the
+    pains that matter.
+  success:
+  - Workspace severity and frequency anchors are applied only with support; unknown factors stay unscored and no automatic
+    extreme label is imposed.
+  needs:
+  - segment-pains-listed
+  - final-segments-decided
+  shape: ordered_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You rank the pains of one segment.
+  definitions:
+  - value_proposition_canvas
+  - value_proposition_design_trigger_questions
+  input_contract:
+    required_outcomes:
+    - segment-pains-listed
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold a segment's pains, I want to rank them from extreme to moderate, so I can point the fit test at
+      the pains that matter.
+    method:
+    - For final segment [item], assess each pain severity and occurrence from customer evidence.
+    - 'Workspace severity anchors: 1 limited inconvenience, 2 repeated rework or a meaningful cost, 3 blocked core outcome
+      or material loss. Frequency anchors: 1 isolated in the stated period, 2 recurring, 3 persistent or on most attempts.'
+    - Score only supported factors, naming their observation period. Unknown factor leaves the item unscored.
+    - Sort fully scored items by severity plus frequency, then severity; retain ties and unscored items. Never call a pain
+      extreme solely because it scored six.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], assess each pain severity and occurrence from customer evidence.
+  - 'Workspace severity anchors: 1 limited inconvenience, 2 repeated rework or a meaningful cost, 3 blocked core outcome or
+    material loss. Frequency anchors: 1 isolated in the stated period, 2 recurring, 3 persistent or on most attempts.'
+  - Score only supported factors, naming their observation period. Unknown factor leaves the item unscored.
+  - Sort fully scored items by severity plus frequency, then severity; retain ties and unscored items. Never call a pain extreme
+    solely because it scored six.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - frequency
+  self_check:
+  - Workspace severity and frequency anchors are applied only with support; unknown factors stay unscored and no automatic
+    extreme label is imposed.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: segment-gains-ranked
+  layer: 5
+  statement: When I hold a segment's gains, I want to rank them from essential to nice to have, so I can point the fit test
+    at the gains that matter.
+  success:
+  - Importance follows customer criterion evidence with explicit anchors; missing importance stays unscored.
+  needs:
+  - segment-gains-listed
+  - final-segments-decided
+  shape: ordered_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You rank the gains of one segment.
+  definitions:
+  - value_proposition_canvas
+  - value_proposition_design_trigger_questions
+  input_contract:
+    required_outcomes:
+    - segment-gains-listed
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold a segment's gains, I want to rank them from essential to nice to have, so I can point the fit test
+      at the gains that matter.
+    method:
+    - For final segment [item], assess evidenced importance of each gain to job completion.
+    - 'Workspace anchors: 1 optional improvement, 2 materially improves outcome or efficiency, 3 necessary for the customer
+      stated success criterion.'
+    - Score only where customer evidence or an explicitly bounded inference supports the anchor; unknown stays unscored.
+    - Rank by importance with ties visible; gain type order does not establish actual customer priority.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], assess evidenced importance of each gain to job completion.
+  - 'Workspace anchors: 1 optional improvement, 2 materially improves outcome or efficiency, 3 necessary for the customer
+    stated success criterion.'
+  - Score only where customer evidence or an explicitly bounded inference supports the anchor; unknown stays unscored.
+  - Rank by importance with ties visible; gain type order does not establish actual customer priority.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - importance
+  self_check:
+  - Importance follows customer criterion evidence with explicit anchors; missing importance stays unscored.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: pain-relievers-listed
+  layer: 5
+  statement: When I know the products and features, I want to list what each does to relieve a pain, so I can see what the
+    company claims it removes.
+  success:
+  - each reliever ties to a product or feature
+  - tagged claimed unless observed in the product
+  needs:
+  - products-and-services-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list what the company says relieves a pain.
+  definitions:
+  - value_proposition_canvas
+  - value_proposition_design_trigger_questions
+  input_contract:
+    required_outcomes:
+    - products-and-services-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the products and features, I want to list what each does to relieve a pain, so I can see what the
+      company claims it removes.
+    method:
+    - For each documented product function, identify the claimed mechanism that reduces a concrete adverse outcome.
+    - Separate a feature, its mechanism and the pain it addresses; retain product and use-case scope.
+    - Company promise remains claimed; observed test supports only the tested behavior, not customer-wide pain reduction.
+    - Return mechanisms with prerequisites and known limits; do not invent a pain because a feature exists.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For each documented product function, identify the claimed mechanism that reduces a concrete adverse outcome.
+  - Separate a feature, its mechanism and the pain it addresses; retain product and use-case scope.
+  - Company promise remains claimed; observed test supports only the tested behavior, not customer-wide pain reduction.
+  - Return mechanisms with prerequisites and known limits; do not invent a pain because a feature exists.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - feature
+  self_check:
+  - each reliever ties to a product or feature
+  - tagged claimed unless observed in the product
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: gain-creators-listed
+  layer: 5
+  statement: When I know the products and features, I want to list what each does to create a gain, so I can see what the
+    company claims it adds.
+  success:
+  - each creator ties to a product or feature
+  - tagged claimed unless observed in the product
+  needs:
+  - products-and-services-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list what the company says creates a gain.
+  definitions:
+  - value_proposition_canvas
+  - value_proposition_design_trigger_questions
+  input_contract:
+    required_outcomes:
+    - products-and-services-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the products and features, I want to list what each does to create a gain, so I can see what the
+      company claims it adds.
+    method:
+    - For each documented product function, identify its claimed mechanism for creating a concrete gain.
+    - Preserve distinction between function, promised progress and measured customer outcome.
+    - Name prerequisites and applicable use case from evidence.
+    - Return supported mechanism inventory without assuming every feature creates an important gain.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For each documented product function, identify its claimed mechanism for creating a concrete gain.
+  - Preserve distinction between function, promised progress and measured customer outcome.
+  - Name prerequisites and applicable use case from evidence.
+  - Return supported mechanism inventory without assuming every feature creates an important gain.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - feature
+  self_check:
+  - each creator ties to a product or feature
+  - tagged claimed unless observed in the product
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: pain-matched-to-reliever
+  layer: 5
+  statement: When I hold one pain next to the product's relievers, I want to find the reliever that answers it or see that
+    none does, so I can spot what the product leaves open.
+  success:
+  - Primary match uses a scoped reliever item key, none after comparison or not enough evidence; coverage limits and ties
+    are explicit.
+  needs:
+  - segment-pains-ranked
+  - pain-relievers-listed
+  shape: one_choice
+  repeat_for: pain
+  closed_set:
+    from_outcome: pain-relievers-listed
+    field: item_key
+    plus:
+    - none
+    - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You match one pain to one reliever, or to none.
+  definitions:
+  - value_proposition_canvas
+  input_contract:
+    required_outcomes:
+    - segment-pains-ranked
+    - pain-relievers-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold one pain next to the product's relievers, I want to find the reliever that answers it or see that
+      none does, so I can spot what the product leaves open.
+    method:
+    - For pain [item], restrict reliever candidates to the same segment, product and relevant context.
+    - Compare how each mechanism addresses the stated adverse outcome and what remains unresolved.
+    - Select one best-supported primary reliever only if coverage evidence distinguishes it; retain tied alternatives in rationale
+      rather than choosing arbitrarily.
+    - Resolve choice to a reliever item key, none only after comparison, or not enough evidence. Preserve claimed, inferred
+      or observed match scope.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For pain [item], restrict reliever candidates to the same segment, product and relevant context.
+  - Compare how each mechanism addresses the stated adverse outcome and what remains unresolved.
+  - Select one best-supported primary reliever only if coverage evidence distinguishes it; retain tied alternatives in rationale
+    rather than choosing arbitrarily.
+  - Resolve choice to a reliever item key, none only after comparison, or not enough evidence. Preserve claimed, inferred
+    or observed match scope.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - evidence_tier
+  self_check:
+  - Primary match uses a scoped reliever item key, none after comparison or not enough evidence; coverage limits and ties
+    are explicit.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: gain-matched-to-creator
+  layer: 5
+  statement: When I hold one gain next to the product's creators, I want to find the creator that delivers it or see that
+    none does, so I can spot what the product leaves out.
+  success:
+  - Primary match uses a scoped creator item key, none after comparison or not enough evidence; coverage limits and ties are
+    explicit.
+  needs:
+  - segment-gains-ranked
+  - gain-creators-listed
+  shape: one_choice
+  repeat_for: gain
+  closed_set:
+    from_outcome: gain-creators-listed
+    field: item_key
+    plus:
+    - none
+    - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You match one gain to one creator, or to none.
+  definitions:
+  - value_proposition_canvas
+  input_contract:
+    required_outcomes:
+    - segment-gains-ranked
+    - gain-creators-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold one gain next to the product's creators, I want to find the creator that delivers it or see that
+      none does, so I can spot what the product leaves out.
+    method:
+    - For gain [item], compare scoped creator mechanisms against the exact desired outcome and criterion.
+    - Identify whether the mechanism is a plausible mapping, a company assertion or a demonstrated result.
+    - Select one best-supported primary creator only when evidence distinguishes it; otherwise preserve uncertainty and tied
+      alternatives.
+    - Return item-key choice, none after comparison, or not enough evidence with coverage limits.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For gain [item], compare scoped creator mechanisms against the exact desired outcome and criterion.
+  - Identify whether the mechanism is a plausible mapping, a company assertion or a demonstrated result.
+  - Select one best-supported primary creator only when evidence distinguishes it; otherwise preserve uncertainty and tied
+    alternatives.
+  - Return item-key choice, none after comparison, or not enough evidence with coverage limits.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - evidence_tier
+  self_check:
+  - Primary match uses a scoped creator item key, none after comparison or not enough evidence; coverage limits and ties are
+    explicit.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: problem-solution-fit-judged
+  layer: 5
+  statement: When every pain and gain of a segment is matched or left open, I want to judge problem solution fit, so I can
+    know whether the paper promise matches what the segment cares about.
+  success:
+  - On-paper fit follows supported priority needs, mechanism coverage and residual gaps, never a count-only threshold.
+  needs:
+  - pain-matched-to-reliever
+  - gain-matched-to-creator
+  - segment-pains-ranked
+  - segment-gains-ranked
+  - final-segments-decided
+  shape: one_choice
+  repeat_for: final segment
+  closed_set:
+  - strong
+  - partial
+  - weak
+  - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You judge problem solution fit for one segment.
+  definitions:
+  - value_proposition_canvas
+  input_contract:
+    required_outcomes:
+    - pain-matched-to-reliever
+    - gain-matched-to-creator
+    - segment-pains-ranked
+    - segment-gains-ranked
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When every pain and gain of a segment is matched or left open, I want to judge problem solution fit, so I can
+      know whether the paper promise matches what the segment cares about.
+    method:
+    - For final segment [item], compare all supported important pains and gains with their scoped matches and residual gaps.
+    - Strong means coherent on-paper coverage of supported priority needs with no known material gap; partial means some priority
+      needs covered with a material gap; weak needs affirmative mismatch evidence.
+    - Empty needs, unresolved priorities or only generic feature lists yield not enough evidence. No match-count threshold
+      establishes fit.
+    - State that result is an outsider problem-solution hypothesis; product-market fit and actual value realization are not
+      proven.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], compare all supported important pains and gains with their scoped matches and residual gaps.
+  - Strong means coherent on-paper coverage of supported priority needs with no known material gap; partial means some priority
+    needs covered with a material gap; weak needs affirmative mismatch evidence.
+  - Empty needs, unresolved priorities or only generic feature lists yield not enough evidence. No match-count threshold establishes
+    fit.
+  - State that result is an outsider problem-solution hypothesis; product-market fit and actual value realization are not
+    proven.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - counts
+  self_check:
+  - On-paper fit follows supported priority needs, mechanism coverage and residual gaps, never a count-only threshold.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: product-market-fit-evidence-listed
+  layer: 5
+  statement: When I look for proof that a segment uses and keeps the product, I want to list the public evidence, so I can
+    see whether the promise holds in the market.
+  success:
+  - each item is a customer count, review, case study or usage figure with source and date
+  - company chosen case studies tagged claimed
+  needs:
+  - final-segments-decided
+  - customer-count-recorded
+  shape: labelled_list
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list public evidence that a segment uses and keeps the product.
+  definitions:
+  - value_proposition_canvas
+  input_contract:
+    required_outcomes:
+    - final-segments-decided
+    - customer-count-recorded
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look for proof that a segment uses and keeps the product, I want to list the public evidence, so I can
+      see whether the promise holds in the market.
+    method:
+    - For final segment [item], inventory evidence of repeated use, retention, willingness to pay and customer-reported value.
+    - Keep cohort, date and source selection limits; selected case studies and logos do not establish representative retention.
+    - Distinguish customers from users and adoption claims from inspected behavior.
+    - Return evidence inventory and missing adoption questions, not a product-market-fit certification.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], inventory evidence of repeated use, retention, willingness to pay and customer-reported value.
+  - Keep cohort, date and source selection limits; selected case studies and logos do not establish representative retention.
+  - Distinguish customers from users and adoption claims from inspected behavior.
+  - Return evidence inventory and missing adoption questions, not a product-market-fit certification.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - source_type
+  self_check:
+  - each item is a customer count, review, case study or usage figure with source and date
+  - company chosen case studies tagged claimed
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: business-model-fit-evidence-listed
+  layer: 5
+  statement: When I look at margin, payback and growth figures, I want to list the evidence that the product earns more than
+    it costs to deliver, so I can see whether the model works in the bank.
+  success:
+  - each item is a margin, profit, payback or growth figure with source
+  - or not public
+  needs:
+  - gross-margin-calculated
+  - acquisition-payback-calculated
+  - revenue-growth-calculated
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list evidence that the product earns more than it costs to deliver.
+  definitions:
+  - value_proposition_canvas
+  - software_metrics
+  input_contract:
+    required_outcomes:
+    - gross-margin-calculated
+    - acquisition-payback-calculated
+    - revenue-growth-calculated
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at margin, payback and growth figures, I want to list the evidence that the product earns more than
+      it costs to deliver, so I can see whether the model works in the bank.
+    method:
+    - Inspect comparable margin, acquisition payback and growth observations with their scope and definitions.
+    - List what each observation supports about value capture and cost to deliver or acquire it.
+    - Contribution margin is not operating profit; growth alone is not viable economics.
+    - Return bounded evidence inventory and absent cost or retention inputs without certifying business model fit.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect comparable margin, acquisition payback and growth observations with their scope and definitions.
+  - List what each observation supports about value capture and cost to deliver or acquire it.
+  - Contribution margin is not operating profit; growth alone is not viable economics.
+  - Return bounded evidence inventory and absent cost or retention inputs without certifying business model fit.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - each item is a margin, profit, payback or growth figure with source
+  - or not public
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: product-kills-a-job-tested
+  layer: 5
+  statement: When I hold a segment's job chain and the product, I want to test whether the product removes a job from the
+    chain, so I can find value created by making a step unnecessary.
+  success:
+  - yes, no or unknown with the job named and the claim behind it
+  needs:
+  - segment-job-chain-ordered
+  - products-and-services-listed
+  - final-segments-decided
+  shape: yes_no_unknown
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You test whether the product removes a job from the chain. Test the mechanism; do not trust it.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - segment-job-chain-ordered
+    - products-and-services-listed
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold a segment's job chain and the product, I want to test whether the product removes a job from the
+      chain, so I can find value created by making a step unnecessary.
+    method:
+    - For final segment [item], select a specific supporting job that the documented mechanism might make unnecessary for
+      the customer.
+    - Compare required customer work before and after; doing the job faster or transferring it to another employee is not
+      necessarily eliminating it.
+    - Yes requires scoped evidence of the eliminated requirement; company assertion stays attributed. No requires evidence
+      work remains; otherwise unknown.
+    - Record the removed job, boundary conditions and remaining work; no universal superiority conclusion.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], select a specific supporting job that the documented mechanism might make unnecessary for the
+    customer.
+  - Compare required customer work before and after; doing the job faster or transferring it to another employee is not necessarily
+    eliminating it.
+  - Yes requires scoped evidence of the eliminated requirement; company assertion stays attributed. No requires evidence work
+    remains; otherwise unknown.
+  - Record the removed job, boundary conditions and remaining work; no universal superiority conclusion.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - job_removed
+  self_check:
+  - yes, no or unknown with the job named and the claim behind it
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: product-shrinks-gap-tested
+  layer: 5
+  statement: When I hold a segment's success criteria and the product, I want to test whether the product makes the job cheaper,
+    faster or easier against them, so I can find value created by closing the gap.
+  success:
+  - Direction and compared performance have evidence; unstated target is not invented and progress is distinct from reaching
+    target.
+  needs:
+  - segment-success-criteria
+  - products-and-services-listed
+  - final-segments-decided
+  shape: yes_no_unknown
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You test whether the product closes the gap to the success criteria.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - segment-success-criteria
+    - products-and-services-listed
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold a segment's success criteria and the product, I want to test whether the product makes the job cheaper,
+      faster or easier against them, so I can find value created by closing the gap.
+    method:
+    - For final segment [item], compare documented before and after performance against a supported success measure.
+    - Name direction, baseline, observed result and stated target, preserving unknown target rather than inventing it.
+    - Yes means supported progress in the desired direction within the tested scope; reaching a target is a separate stronger
+      claim.
+    - Feature availability alone yields unknown; a contrary measured result may support no.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], compare documented before and after performance against a supported success measure.
+  - Name direction, baseline, observed result and stated target, preserving unknown target rather than inventing it.
+  - Yes means supported progress in the desired direction within the tested scope; reaching a target is a separate stronger
+    claim.
+  - Feature availability alone yields unknown; a contrary measured result may support no.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - criterion
+  self_check:
+  - Direction and compared performance have evidence; unstated target is not invented and progress is distinct from reaching
+    target.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: product-performs-more-jobs-tested
+  layer: 5
+  statement: When I hold a segment's present ways and the product, I want to test whether one product replaces several tools,
+    so I can find value created by doing more jobs with one solution.
+  success:
+  - Distinct customer jobs and actual coverage are identified; more features or tools alone do not establish more jobs served.
+  needs:
+  - segment-consideration-set
+  - products-and-services-listed
+  - final-segments-decided
+  shape: yes_no_unknown
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You test whether one product replaces several tools.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - segment-consideration-set
+    - products-and-services-listed
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold a segment's present ways and the product, I want to test whether one product replaces several tools,
+      so I can find value created by doing more jobs with one solution.
+    method:
+    - For final segment [item], name distinct customer jobs performed by the proposed combined solution and the alternatives
+      that currently serve them.
+    - More features or replacing two tools doing the same job does not establish more jobs performed.
+    - Compare actual job coverage, integration prerequisites and residual work in matched contexts.
+    - Answer only within supported coverage; preserve company claims separately from demonstrated replacement.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], name distinct customer jobs performed by the proposed combined solution and the alternatives
+    that currently serve them.
+  - More features or replacing two tools doing the same job does not establish more jobs performed.
+  - Compare actual job coverage, integration prerequisites and residual work in matched contexts.
+  - Answer only within supported coverage; preserve company claims separately from demonstrated replacement.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - Distinct customer jobs and actual coverage are identified; more features or tools alone do not establish more jobs served.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: product-climbs-a-level-tested
+  layer: 5
+  statement: When I hold a segment's job chain and its alternatives, I want to test whether the product serves a higher job
+    than they do, so I can find value created by moving up the chain.
+  success:
+  - yes, no or unknown with the higher job named
+  needs:
+  - segment-job-chain-ordered
+  - segment-consideration-set
+  - final-segments-decided
+  shape: yes_no_unknown
+  repeat_for: final segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You test whether the product serves a higher job than its alternatives.
+  definitions:
+  - jobs_to_be_done_as_taught_in_the_video
+  input_contract:
+    required_outcomes:
+    - segment-job-chain-ordered
+    - segment-consideration-set
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold a segment's job chain and its alternatives, I want to test whether the product serves a higher job
+      than they do, so I can find value created by moving up the chain.
+    method:
+    - For final segment [item], identify the higher-purpose job in the supported job graph.
+    - Compare documented scope of this product and relevant alternatives at equivalent levels.
+    - A broader slogan or aspirational outcome does not show the product performs a higher-level job.
+    - Yes requires a supported additional outcome and mechanism; otherwise no with contrary evidence or unknown.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For final segment [item], identify the higher-purpose job in the supported job graph.
+  - Compare documented scope of this product and relevant alternatives at equivalent levels.
+  - A broader slogan or aspirational outcome does not show the product performs a higher-level job.
+  - Yes requires a supported additional outcome and mechanism; otherwise no with contrary evidence or unknown.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - higher_job
+  self_check:
+  - yes, no or unknown with the higher job named
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: company-difference-stated
+  layer: 5
+  statement: When I know what segments consider instead and what the product does better, I want to state in one sentence
+    the one thing the company does that its alternatives do not, so I can give the story a single reason this company is worth
+    writing about.
+  success:
+  - At most 30 words about an actual scoped alternative; no unsupported exclusivity or upgrade of assertions.
+  needs:
+  - segment-consideration-set
+  - product-performs-more-jobs-tested
+  - product-shrinks-gap-tested
+  - competitors-listed
+  - competitor-positioning-recorded
+  shape: one_sentence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You state in one sentence what this company does that its alternatives do not.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - segment-consideration-set
+    - product-performs-more-jobs-tested
+    - product-shrinks-gap-tested
+    - competitors-listed
+    - competitor-positioning-recorded
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know what segments consider instead and what the product does better, I want to state in one sentence
+      the one thing the company does that its alternatives do not, so I can give the story a single reason this company is
+      worth writing about.
+    method:
+    - Compare scoped product mechanisms and customer outcomes with named competitor or substitute evidence.
+    - Select one supported difference relevant to the same customer job and conditions.
+    - Write at most 30 words, qualifying company assertions and avoiding unsupported exclusivity.
+    - Absence on competitor website is not proof it lacks capability; unresolved comparison returns insufficient evidence.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Compare scoped product mechanisms and customer outcomes with named competitor or substitute evidence.
+  - Select one supported difference relevant to the same customer job and conditions.
+  - Write at most 30 words, qualifying company assertions and avoiding unsupported exclusivity.
+  - Absence on competitor website is not proof it lacks capability; unresolved comparison returns insufficient evidence.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - alternative_compared
+  self_check:
+  - At most 30 words about an actual scoped alternative; no unsupported exclusivity or upgrade of assertions.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.

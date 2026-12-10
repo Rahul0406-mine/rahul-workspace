@@ -1,0 +1,79 @@
+job: "buyer-roles-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-detoxi-partnerships"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-detoxi-partnerships"
+execution_attempt: "attempt-000084"
+status: "not enough evidence"
+result:
+  coverage: "Four purchase functions checked for the detoxi partnerships use case: user, recommender, approver, payer. No role is evidenced for any of them. The only source is a company headline naming detoxi and its health insurance partnerships goal."
+  items:
+    - item_key: "usecase-detoxi-partnerships-user"
+      text: "User role: not stated. The headline names the customer detoxi but no person, function or job title who uses the product."
+      answer_type: "not public from the sources checked"
+      claim_numbers:
+        - 19
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-detoxi-partnerships"
+          study_version: "secfix-pilot-2026-11-30"
+      role_kind: "user"
+      job_title: "not stated"
+    - item_key: "usecase-detoxi-partnerships-recommender"
+      text: "Recommender role: not stated. No source says who proposed or evaluated the product at detoxi."
+      answer_type: "not public from the sources checked"
+      claim_numbers:
+        - 19
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-detoxi-partnerships"
+          study_version: "secfix-pilot-2026-11-30"
+      role_kind: "recommender"
+      job_title: "not stated"
+    - item_key: "usecase-detoxi-partnerships-approver"
+      text: "Approver role: not stated. No source says who approved the purchase; no authority is inferred from seniority or from a typical buying committee."
+      answer_type: "not public from the sources checked"
+      claim_numbers:
+        - 19
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-detoxi-partnerships"
+          study_version: "secfix-pilot-2026-11-30"
+      role_kind: "approver"
+      job_title: "not stated"
+    - item_key: "usecase-detoxi-partnerships-payer"
+      text: "Payer role: not stated. No source says who pays or holds the budget."
+      answer_type: "not public from the sources checked"
+      claim_numbers:
+        - 19
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-detoxi-partnerships"
+          study_version: "secfix-pilot-2026-11-30"
+      role_kind: "payer"
+      job_title: "not stated"
+claim_numbers:
+  - 19
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-detoxi-partnerships"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Bound to candidate segment usecase-detoxi-partnerships. The customer-segments-named outcome records this candidate from claim 19, a company-published headline, with customer role unresolved because the story text was not read. The headline contains no person, function or title. Each of the four functions is therefore listed as not stated, with the answer type not public from the sources checked. Roles from the mid-market page (claim 24) belong to a different candidate and are not carried over. No typical industry buying committee is used."
+limits:
+  - "Headline only; the story text and any customer statement were not read."
+  - "Not stated does not mean no such role exists at detoxi, only that the sources checked do not name one."
+  - "No named person, job title or budget authority is evidenced."
+  - "The headline is a company assertion, not customer testimony."
+research_requests:
+  - missing_fact: "Roles of the people at detoxi who used, recommended, approved and paid for the product"
+    source_sought: "full detoxi story page on the Secfix site, any customer-side statement"
+    affected_decision: "whose job the product must serve in this partnerships deal"
+    stop_condition: "story text read with roles quoted, or documented absence of roles in the text"

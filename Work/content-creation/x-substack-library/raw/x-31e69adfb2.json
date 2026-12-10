@@ -1,0 +1,386 @@
+{
+ "query": "retention url:x.com/i/article min_faves:150",
+ "when": "2026-12-09T21:21:18",
+ "items": [
+  {
+   "url": "https://x.com/MarkKnd/status/2015077518261227559",
+   "links": [
+    "https://x.com/MarkKnd/status/2015077518261227559",
+    "https://x.com/MarkKnd/status/2015077518261227559/analytics"
+   ],
+   "text": "Mark Vassilevskiy\n@MarkKnd\n\u00b7\nJan 24\n Article\nFull guide on creating a viral launch video\nLaunch video is an essential part of every startup, as it's a key to organic distribution.\nThere are only 3 way",
+   "metrics": "16 replies, 11 reposts, 225 likes, 470 bookmarks, 36682 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/ryangrowthh/status/2126335635917242616",
+   "links": [
+    "https://x.com/ryangrowthh/status/2126335635917242616",
+    "https://x.com/ryangrowthh/status/2126335635917242616/analytics"
+   ],
+   "text": "Ryan\n@ryangrowthh\n\u00b7\nNov 27\n Article\nHow to Command Attention (#1 Skill of 2027)\nAttention is the most valuable currency in the world right now. \nIt's the one thing that can get you anything you want: ",
+   "metrics": "32 replies, 77 reposts, 517 likes, 1218 bookmarks, 98617 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/wannercashcow/status/2015197776406106475",
+   "links": [
+    "https://x.com/wannercashcow/status/2015197776406106475",
+    "https://x.com/wannercashcow/status/2015197776406106475/analytics"
+   ],
+   "text": "wannercashcow\n@wannercashcow\n\u00b7\nJan 25\n Article\nThe Psychology of Scriptwriting\nThis guide will show you exactly how to write scripts that keep people watching, even for faceless YouTube channels\n\nPART",
+   "metrics": "1 reply, 31 reposts, 212 likes, 437 bookmarks, 24154 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/MarkKnd/status/2021452005303353485",
+   "links": [
+    "https://x.com/MarkKnd/status/2021452005303353485",
+    "https://x.com/MarkKnd/status/2021452005303353485/analytics"
+   ],
+   "text": "Mark Vassilevskiy\n@MarkKnd\n\u00b7\nFeb 11\n Article\nFull guide on how to actually get clients\nI've been running my agency for over a year now, and throughout this time we got hundreds of leads, tens of clien",
+   "metrics": "36 replies, 46 reposts, 1040 likes, 2073 bookmarks, 74413 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/VibeMarketer_/status/2019435524532904205",
+   "links": [
+    "https://x.com/VibeMarketer_/status/2019435524532904205",
+    "https://x.com/VibeMarketer_/status/2019435524532904205/analytics"
+   ],
+   "text": "J.B.\n@VibeMarketer_\n\u00b7\nFeb 5\n Article\nthe skill that changed how i use claude for marketing \nit's called a recursive self-improvement loop. and once you understand it, you'll never prompt the normal wa",
+   "metrics": "60 replies, 181 reposts, 2894 likes, 10188 bookmarks, 980722 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/maxwellcopy/status/2018697630898139270",
+   "links": [
+    "https://x.com/maxwellcopy/status/2018697630898139270",
+    "https://x.com/maxwellcopy/status/2018697630898139270/analytics"
+   ],
+   "text": "Max Sturtevant\n@maxwellcopy\n\u00b7\nFeb 3\n Article\nThe $100M Ecom Subscription Playbook: 3 Pillars To Scaling\nWhat\u2019s the commonality between the fastest growing brands in DTC right now?\nThey are subscriptio",
+   "metrics": "15 replies, 38 reposts, 373 likes, 1158 bookmarks, 165017 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/maxwellcopy/status/2051640749100531800",
+   "links": [
+    "https://x.com/maxwellcopy/status/2051640749100531800",
+    "https://x.com/maxwellcopy/status/2051640749100531800/analytics"
+   ],
+   "text": "Max Sturtevant\n@maxwellcopy\n\u00b7\nMay 5\n Article\nThe Most Valuable Ecommerce Funnel Training You'll Ever Read \nGr\u00fcns just got acquired for $1.2 billion, AG1 does $600M a year, and IM8 hit $100M faster tha",
+   "metrics": "6 replies, 33 reposts, 334 likes, 1143 bookmarks, 146384 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/VibeMarketer_/status/2130307956373872722",
+   "links": [
+    "https://x.com/VibeMarketer_/status/2130307956373872722",
+    "https://x.com/VibeMarketer_/status/2130307956373872722/analytics"
+   ],
+   "text": "J.B.\n@VibeMarketer_\n\u00b7\nDec 8\n Article\nThe Psychology of Making People Obsessed (Complete Masterclass)\nAfter reading this, you'll be able to manipulate the human brain, turning strangers into fans who s",
+   "metrics": "9 replies, 32 reposts, 258 likes, 616 bookmarks, 42670 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/phosphenq/status/2037225607180800036",
+   "links": [
+    "https://x.com/phosphenq/status/2037225607180800036",
+    "https://x.com/phosphenq/status/2037225607180800036/analytics"
+   ],
+   "text": "Phosphen\n@phosphenq\n\u00b7\nMar 26\n Article\nNotebookLM + Claude + Anki  How to Learn Any Language by Watching Series\n504 flashcards from one series. Zero textbooks. Two AIs and one algorithm trained on 700 ",
+   "metrics": "44 replies, 409 reposts, 2720 likes, 5759 bookmarks, 553555 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/itsalexvacca/status/2044502868556992937",
+   "links": [
+    "https://x.com/itsalexvacca/status/2044502868556992937",
+    "https://x.com/itsalexvacca/status/2044502868556992937/analytics"
+   ],
+   "text": "Alex Vacca\n@itsalexvacca\n\u00b7\nApr 16\n Article\nHow to Build Services-as-Software Business \nSequoia partner Julien Bek recently published the thesis I have been betting on since 2022. \nHe calls it \"Service",
+   "metrics": "36 replies, 215 reposts, 2001 likes, 6275 bookmarks, 870880 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/rork/status/2055680870447480996",
+   "links": [
+    "https://x.com/rork/status/2055680870447480996",
+    "https://x.com/rork/status/2055680870447480996/analytics"
+   ],
+   "text": "Rork\n@rork\n\u00b7\nMay 16\n Article\nHow to scale your mobile app to $50k+/month (The Complete Guide)\nRork builders are shipping more apps to the App Store than ever before.\nSome of them are making $20k-$50k ",
+   "metrics": "13 replies, 68 reposts, 664 likes, 2500 bookmarks, 309365 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/thisisgrantlee/status/2018728776419643683",
+   "links": [
+    "https://x.com/thisisgrantlee/status/2018728776419643683",
+    "https://x.com/thisisgrantlee/status/2018728776419643683/analytics"
+   ],
+   "text": "Grant Lee\n@thisisgrantlee\n\u00b7\nFeb 3\n Article\nStartups should stop setting goals and do this instead.\nEarly stage startups should stop worrying about goals.\nWhen you\u2019re searching for product-market fit, ",
+   "metrics": "21 replies, 30 reposts, 317 likes, 541 bookmarks, 71998 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/jakecastilloooo/status/2080670471394091502",
+   "links": [
+    "https://x.com/jakecastilloooo/status/2080670471394091502",
+    "https://x.com/jakecastilloooo/status/2080670471394091502/analytics"
+   ],
+   "text": "Jake Castillo\n@jakecastilloooo\n\u00b7\nJul 24\n Article\nThe Ultimate Paywall & Onboarding Playbook\nTwo years ago while building Cal AI, we did the opposite of what every app growth blog and guru on the inter",
+   "metrics": "23 replies, 59 reposts, 764 likes, 2522 bookmarks, 142577 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/thedankoe/status/2081415714636996844",
+   "links": [
+    "https://x.com/thedankoe/status/2081415714636996844",
+    "https://x.com/thedankoe/status/2081415714636996844/analytics"
+   ],
+   "text": "DAN KOE\n@thedankoe\n\u00b7\nJul 26\n Article\nHow to remember everything you read (stop trying)\nIf you need to remember it, it\u2019s not important. If it\u2019s important, you will remember it.\nFor some reason, it\u2019s be",
+   "metrics": "222 replies, 3752 reposts, 23443 likes, 59709 bookmarks, 13815922 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Av1dlive/status/2044453102703841645",
+   "links": [
+    "https://x.com/Av1dlive/status/2044453102703841645",
+    "https://x.com/Av1dlive/status/2044453102703841645/analytics"
+   ],
+   "text": "Avid\n@Av1dlive\n\u00b7\nApr 15\n Article\nAI Agent Stack Everyone Must Use in 2026 (Builder\u2019s Guide)\nhere is the truth nobody tells ai builders. \n\nyou do not need to build your own model.\nall you need to build",
+   "metrics": "55 replies, 352 reposts, 2337 likes, 10024 bookmarks, 4227701 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/PhedEU/status/2017713066914259249",
+   "links": [
+    "https://x.com/PhedEU/status/2017713066914259249",
+    "https://x.com/PhedEU/status/2017713066914259249/analytics"
+   ],
+   "text": "phed\n@PhedEU\n\u00b7\nFeb 1\n Article\nHow YouTube Actually Works\nThis will by no means be an AI slop explanation of the algorithm.\nThis is the side of YouTube most people don\u2019t understand, because they keep t",
+   "metrics": "48 replies, 223 reposts, 1877 likes, 4843 bookmarks, 560529 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/jforjacob/status/2013928426860847366",
+   "links": [
+    "https://x.com/jforjacob/status/2013928426860847366",
+    "https://x.com/jforjacob/status/2013928426860847366/analytics"
+   ],
+   "text": "Jacob\n@jforjacob\n\u00b7\nJan 21\n Article\nMaximizing Hook and Hold Rates on Social Media. A Comprehensive Guide\nPart One: The Psychology of Attention\nWhy People Stop Scrolling\nThe human brain is fundamentall",
+   "metrics": "38 replies, 39 reposts, 614 likes, 1458 bookmarks, 96535 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/thedankoe/status/2086197754452377955",
+   "links": [
+    "https://x.com/thedankoe/status/2086197754452377955",
+    "https://x.com/thedankoe/status/2086197754452377955/analytics"
+   ],
+   "text": "DAN KOE\n@thedankoe\n\u00b7\nAug 9\n Article\nThe Art Of Strategic Thinking (How To Become Wildly Successful)\nEveryone is racing to be successful right now.\nAs you'd guess, 99.99% of them will not, in fact, bec",
+   "metrics": "186 replies, 1459 reposts, 9925 likes, 21414 bookmarks, 1637948 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/PawelHuryn/status/2028902129536999818",
+   "links": [
+    "https://x.com/PawelHuryn/status/2028902129536999818",
+    "https://x.com/PawelHuryn/status/2028902129536999818/analytics"
+   ],
+   "text": "Pawe\u0142 Huryn\n@PawelHuryn\n\u00b7\nMar 4\n Article\nPM Skills Marketplace: The AI OS for Better Product Decisions\nI\u2019ve just launched the PM Skills Marketplace on GitHub.\n65 PM skills and 36 chained workflows acr",
+   "metrics": "10 replies, 78 reposts, 656 likes, 1358 bookmarks, 117436 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/zakaria_airak/status/1992400799171813564",
+   "links": [
+    "https://x.com/zakaria_airak/status/1992400799171813564",
+    "https://x.com/zakaria_airak/status/1992400799171813564/analytics"
+   ],
+   "text": "Zakaria_airakaz\n@zakaria_airak\n\u00b7\nNov 23, 2025\n Article\nGIVE ME 5 MINUTES. I'LL GIVE YOU THE SCRIPT WRITING SYSTEM THAT PRINTS ME MONEY.\nThe $100M Tested Loop From thousands of Scripts That Actually Co",
+   "metrics": "16 replies, 26 reposts, 294 likes, 505 bookmarks, 25395 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/JosephKChoi/status/2024201897322709065",
+   "links": [
+    "https://x.com/JosephKChoi/status/2024201897322709065",
+    "https://x.com/JosephKChoi/status/2024201897322709065/analytics"
+   ],
+   "text": "Joseph Choi\n@JosephKChoi\n\u00b7\nFeb 19\n Article\nTikTok farming playbook for app marketing (30 phones, 50M+ views)\nFirst: He built an app more retentive than TikTok itself\nWhen An, the founder of Flamme, fi",
+   "metrics": "9 replies, 24 reposts, 384 likes, 1112 bookmarks, 56121 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/fdotinc/status/2046798130637832605",
+   "links": [
+    "https://x.com/fdotinc/status/2046798130637832605",
+    "https://x.com/fdotinc/status/2046798130637832605/analytics"
+   ],
+   "text": "Founders Inc\n@fdotinc\n\u00b7\nApr 22\n Article\nThe 13 rules every founder learns by accident.\nMost founders are too vague, or at least start that way.\nVague about what they\u2019re building.\nVague about what they",
+   "metrics": "14 replies, 72 reposts, 517 likes, 819 bookmarks, 57582 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/LinoLeighton/status/2077197856348270690",
+   "links": [
+    "https://x.com/LinoLeighton/status/2077197856348270690",
+    "https://x.com/LinoLeighton/status/2077197856348270690/analytics"
+   ],
+   "text": "Lino\n@LinoLeighton\n\u00b7\nJul 15\n Article\nI scaled My App to 15K/Month in 2 Months (FULL GUIDE)\nMy apps made 18K this month at 18 years old....\n\nAnd I only started 2.5 Months ago with literally...\nNo codin",
+   "metrics": "35 replies, 54 reposts, 512 likes, 1734 bookmarks, 199329 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/mustufa4socials/status/2016885450863169982",
+   "links": [
+    "https://x.com/mustufa4socials/status/2016885450863169982",
+    "https://x.com/mustufa4socials/status/2016885450863169982/analytics"
+   ],
+   "text": "Mustufa Khan\n@mustufa4socials\n\u00b7\nJan 29\n Article\nFull guide: how to start a business in 1 day & make $10k in 30 days (its simpler than you think)\nAt some point in life, we've all been frustrated with o",
+   "metrics": "8 replies, 52 reposts, 430 likes, 820 bookmarks, 41005 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/mattgittleson/status/2056872413854654625",
+   "links": [
+    "https://x.com/mattgittleson/status/2056872413854654625",
+    "https://x.com/mattgittleson/status/2056872413854654625/analytics"
+   ],
+   "text": "Matt\n@mattgittleson\n\u00b7\nMay 20\n Article\nI vibecoded a B2C app and exited for $375,000 in 6 months (full guide) \nI went from idea to $375,000 in 6 months. No team, no coding ability. What I'm about to br",
+   "metrics": "53 replies, 88 reposts, 1084 likes, 3981 bookmarks, 715317 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/TheAhmadOsman/status/2058745340895870985",
+   "links": [
+    "https://x.com/TheAhmadOsman/status/2058745340895870985",
+    "https://x.com/TheAhmadOsman/status/2058745340895870985/analytics"
+   ],
+   "text": "Ahmad\n@TheAhmadOsman\n\u00b7\nMay 25\n Article\nStep-By-Step LLM Engineering Projects (2026 Edition) \nAt some point, reading about LLMs stops being enough. You need to build the stack yourself: Tokenizer first",
+   "metrics": "19 replies, 211 reposts, 1431 likes, 3885 bookmarks, 506216 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/tr1ckastley/status/2048510305471459706",
+   "links": [
+    "https://x.com/tr1ckastley/status/2048510305471459706",
+    "https://x.com/tr1ckastley/status/2048510305471459706/analytics"
+   ],
+   "text": "trickastley\n@tr1ckastley\n\u00b7\nApr 27\n Article\nHow to get lucky. \nSori for the cover image ^\nIf you dont know me already I'm Satvik. I often get lucky. \n5 internships 6th right now @thineai @merlinaibyfoy",
+   "metrics": "37 replies, 46 reposts, 241 likes, 299 bookmarks, 42353 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/EXM7777/status/2051663177746878760",
+   "links": [
+    "https://x.com/EXM7777/status/2051663177746878760",
+    "https://x.com/EXM7777/status/2051663177746878760/analytics"
+   ],
+   "text": "Machina\n@EXM7777\n\u00b7\nMay 5\n Article\nHow to build an ai-powered agency from $0 to $50k MRR: \nFor the first time in the history of the agency model, the bottleneck between you and $50K a month is no longe",
+   "metrics": "24 replies, 57 reposts, 673 likes, 1824 bookmarks, 121903 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/skyirezumi/status/2074524268285538350",
+   "links": [
+    "https://x.com/skyirezumi/status/2074524268285538350",
+    "https://x.com/skyirezumi/status/2074524268285538350/analytics"
+   ],
+   "text": "Alejandro Sanchez\n@skyirezumi\n\u00b7\nJul 7\n Article\nHow I marketed my Screen-Time app to $1,000,000 (with a $0 budget)\nOver the course of 1 year our app Pushscroll has made over $1M in total iOS and Androi",
+   "metrics": "27 replies, 57 reposts, 594 likes, 1824 bookmarks, 99130 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/itsalexvacca/status/2048486401105358933",
+   "links": [
+    "https://x.com/itsalexvacca/status/2048486401105358933",
+    "https://x.com/itsalexvacca/status/2048486401105358933/analytics"
+   ],
+   "text": "Alex Vacca\n@itsalexvacca\n\u00b7\nApr 27\n Article\nHow to Build a One-Person Services-as-Software Company\nOne person can now run an AI services business that generates the revenue a 30-person agency used to n",
+   "metrics": "15 replies, 114 reposts, 929 likes, 2712 bookmarks, 100122 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/elwatto/status/2065600711078146170",
+   "links": [
+    "https://x.com/elwatto/status/2065600711078146170",
+    "https://x.com/elwatto/status/2065600711078146170/analytics"
+   ],
+   "text": "Miguel Carranza\n@elwatto\n\u00b7\nJun 13\n Article\n100 Lessons From Building a 100-Person Org\n@RevenueCat  now has more than 150 team members. Around 100 of them are in my org.\n\nThis is still a little crazy t",
+   "metrics": "26 replies, 76 reposts, 340 likes, 538 bookmarks, 89223 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/trq212/status/2033949937936085378",
+   "links": [
+    "https://x.com/trq212/status/2033949937936085378",
+    "https://x.com/trq212/status/2033949937936085378/analytics"
+   ],
+   "text": "Thariq\n@trq212\n\u00b7\nMar 17\n Article\nLessons from Building Claude Code: How We Use Skills \nSkills have become one of the most used extension points in Claude Code. They\u2019re flexible, easy to make, and simp",
+   "metrics": "388 replies, 2784 reposts, 16418 likes, 43337 bookmarks, 7051649 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/eptwts/status/2082083321383997553",
+   "links": [
+    "https://x.com/eptwts/status/2082083321383997553",
+    "https://x.com/eptwts/status/2082083321383997553/analytics"
+   ],
+   "text": "EP\n@eptwts\n\u00b7\nJul 28\n Article\ndistribution 101: how to sell your products\nthe consensus on AI twitter right now is that BUILDING is the skill worth learning...\nand while that's true, building has gotte",
+   "metrics": "79 replies, 141 reposts, 1431 likes, 3646 bookmarks, 310532 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Pseudo_Sid26/status/2049175615195242821",
+   "links": [
+    "https://x.com/Pseudo_Sid26/status/2049175615195242821",
+    "https://x.com/Pseudo_Sid26/status/2049175615195242821/analytics"
+   ],
+   "text": "Siddharth\n@Pseudo_Sid26\n\u00b7\nApr 28\n Article\nHow AI Actually Remembers (Full Guide)\nYour AI agent forgets and makes up details all the time \nSo I decided to find out why, here is what I found.\n\n\n \nINTROD",
+   "metrics": "18 replies, 41 reposts, 250 likes, 628 bookmarks, 136133 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/sairahul1/status/2071522523053744247",
+   "links": [
+    "https://x.com/sairahul1/status/2071522523053744247",
+    "https://x.com/sairahul1/status/2071522523053744247/analytics"
+   ],
+   "text": "Rahul\n@sairahul1\n\u00b7\nJun 29\n Article\n10 Books Every AI Engineer Should Read in 2026\nMost people trying to learn AI are doing it wrong.\nThey watch tutorial after tutorial.\nThey collect courses they never",
+   "metrics": "20 replies, 102 reposts, 466 likes, 1241 bookmarks, 537098 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/vxanand/status/2021613465853477235",
+   "links": [
+    "https://x.com/vxanand/status/2021613465853477235",
+    "https://x.com/vxanand/status/2021613465853477235/analytics"
+   ],
+   "text": "Varun Anand\n@vxanand\n\u00b7\nFeb 11\n Article\nThe rise of the GTM engineer \nYour GTM motion isn\u2019t under-staffed\u2014it\u2019s under-engineered.\nIf you\u2019re a GTM leader whose team is bogged down by manual research, slo",
+   "metrics": "19 replies, 57 reposts, 594 likes, 1267 bookmarks, 231885 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/hooeem/status/2049585251048145036",
+   "links": [
+    "https://x.com/hooeem/status/2049585251048145036",
+    "https://x.com/hooeem/status/2049585251048145036/analytics"
+   ],
+   "text": "hoeem\n@hooeem\n\u00b7\nApr 30\n Article\nhow to make money with AI (real):\neveryone will tell you the latest ai news.\nno-one will tell you how to make money.\nhere's 11 proven methods you can use to start monet",
+   "metrics": "21 replies, 45 reposts, 395 likes, 909 bookmarks, 188430 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/julscales/status/2129250906252120196",
+   "links": [
+    "https://x.com/julscales/status/2129250906252120196",
+    "https://x.com/julscales/status/2129250906252120196/analytics"
+   ],
+   "text": "jul\n@julscales\n\u00b7\nDec 5\n Article\nThe Psychology Behind Addictive Hooks.\nA Masterclass On Why Your Brain Can't Scroll Past Certain Videos and Slideshows.\n \n\nmy first slideshows for my app were \"decent\".",
+   "metrics": "18 replies, 24 reposts, 236 likes, 587 bookmarks, 36677 views",
+   "card": null
+  }
+ ]
+}

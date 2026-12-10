@@ -1,0 +1,1 @@
+{"verdict":"fail","errors":["Response could not be read: not valid YAML (unquoted colon inside text)"]}

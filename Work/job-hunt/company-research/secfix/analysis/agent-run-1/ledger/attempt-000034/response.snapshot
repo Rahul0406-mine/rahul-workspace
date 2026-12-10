@@ -1,0 +1,109 @@
+job: channel-phases-covered
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: channel-about-page
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+  channel: channel-about-page
+execution_attempt: attempt-000034
+status: partial
+result:
+  phases_covered:
+    awareness: not shown
+    evaluation: shown
+    purchase: not shown
+    delivery: asserted
+    after sales: not shown
+  items:
+  - item_key: phase-awareness
+    text: Awareness is not shown. An owned about page is not shown to bring customers in. Not shown does not mean absent from the business.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 10
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-about-page
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-evaluation
+    text: Evaluation is shown. The about page describes the company, team and expert offer (compliance platform and CISO team in one), which a buyer can read to assess the company. Page presence is observed; the description is a company self-description.
+    answer_type: observed
+    phases_covered: shown
+    claim_numbers:
+    - 10
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-about-page
+      study_version: secfix-pilot-2026-11-30
+    - job: claim-answer-types
+      run_item_key: company
+      result_item_key: claim-10
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-purchase
+    text: Purchase is not shown. No buying, pricing or demo step is evidenced on the about page in the packet.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 10
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-about-page
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-delivery
+    text: Delivery is asserted. The about page states that experts guide customers from kickoff to certificate. This is a company statement about a delivery route; the page itself does not deliver and delivery was not inspected. The separate channel expert guidance delivery carries the same assertion.
+    answer_type: claimed
+    phases_covered: asserted
+    claim_numbers:
+    - 17
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-about-page
+      study_version: secfix-pilot-2026-11-30
+    - job: claim-answer-types
+      run_item_key: company
+      result_item_key: claim-17
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-after-sales
+    text: After sales is not shown. The kickoff to certificate wording does not state support after certification or renewal; no after-sales function is evidenced.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 17
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-about-page
+      study_version: secfix-pilot-2026-11-30
+claim_numbers:
+- 10
+- 17
+outcome_references:
+- job: channels-listed
+  run_item_key: company
+  result_item_key: channel-about-page
+  study_version: secfix-pilot-2026-11-30
+- job: claim-answer-types
+  run_item_key: company
+  result_item_key: claim-10
+  study_version: secfix-pilot-2026-11-30
+- job: claim-answer-types
+  run_item_key: company
+  result_item_key: claim-17
+  study_version: secfix-pilot-2026-11-30
+reasoning: Five phases tested separately against what the about page visibly does. Evaluation is shown from the page describing the company and offer (claim 10, observed presence, self-description). Delivery is asserted only because the page states expert guidance from kickoff to certificate (claim 17, claimed). Awareness, purchase and after sales have no evidence here and are marked not shown, not absent from the business. No cross-channel gap judgment is made.
+limits:
+- Page presence is observed; every description on it is Secfix's own assertion.
+- Delivery assertion is not inspected and the page is not itself a delivery route.
+- Direct read of five owned pages; not shown is not absence.
+- The channels-listed outcome cites only claim 10 for this channel; claim 17 is taken from the packet's claims and the sibling delivery channel item.
+- The phases_covered extra field is given both as a mapping in result and as a per-item value, because the brief is ambiguous on which is wanted.
+research_requests:
+- missing_fact: Awareness role of the about page and any post-certification support or renewal described
+  source_sought: Secfix support, renewal and help pages; third-party mentions
+  affected_decision: whether awareness or after sales can be marked
+  stop_condition: one source per phase, or documented absence on pages checked

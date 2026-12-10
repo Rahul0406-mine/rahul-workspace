@@ -1,0 +1,80 @@
+job: leaders-listed
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000015
+status: partial
+result:
+  coverage: "Three people are named as co-founders in the 25 logged claims, all from the Secfix about page. No start dates, no other senior leaders and no third-party profile data are in the evidence. Claim 11 (Since 2021) dates the company story, not any person's role, so it is not used as a start date. Complete for the 25 logged claims only."
+  items:
+    - item_key: leader-fabiola-munguia
+      text: "Secfix names Fabiola Munguia as co-founder and chief executive."
+      name: "Fabiola Munguia"
+      role: "Co-founder and chief executive (page label: Co-founder and CEO), as stated by the company on 2026-11-30; whether the role is still current is not independently confirmed"
+      start_date: "not stated"
+      answer_type: claimed
+      human_evidence: "secondhand: the company's own statement about the person, not the person's words and not observed behavior"
+      claim_numbers: [12]
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-12
+          study_version: secfix-pilot-2026-11-30
+      source: "Secfix about page, team section, no publication date"
+    - item_key: leader-grigory-emelianov
+      text: "Secfix names Grigory Emelianov as co-founder and technology leader."
+      name: "Grigory Emelianov"
+      role: "Co-founder and technology leader (page label: Co-founder and CTO), as stated by the company on 2026-11-30; whether the role is still current is not independently confirmed"
+      start_date: "not stated"
+      answer_type: claimed
+      human_evidence: "secondhand: the company's own statement about the person, not the person's words and not observed behavior"
+      claim_numbers: [13]
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-13
+          study_version: secfix-pilot-2026-11-30
+      source: "Secfix about page, team section, no publication date"
+    - item_key: leader-branko-dzakula
+      text: "Secfix names Branko Džakula as co-founder and security leader."
+      name: "Branko Džakula"
+      role: "Co-founder and security leader (page label: Co-founder and CISO), as stated by the company on 2026-11-30; whether the role is still current is not independently confirmed"
+      start_date: "not stated"
+      answer_type: claimed
+      human_evidence: "secondhand: the company's own statement about the person, not the person's words and not observed behavior"
+      claim_numbers: [14]
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-14
+          study_version: secfix-pilot-2026-11-30
+      source: "Secfix about page, team section, no publication date"
+claim_numbers: [12, 13, 14]
+outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-12
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-13
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-14
+    study_version: secfix-pilot-2026-11-30
+reasoning: "Evidence: claims 12 to 14 are the only statements naming people with roles. Test: each person needs a role, a start date and a source. Role and source exist for all three; start date exists for none, so each start date is stated as not stated and the status is partial. All three are company assertions from the company's own page, so they are claimed; the rule to tag profile site data as reported by others does not apply because no profile site was read. Per the human truth rules these statements are secondhand claims about people, not the person's own words; no emotion, intent or decision power is inferred from a title. Whether a title means decision authority is not claimed."
+limits:
+  - "Company's own page is the only speaker; no registry, press or profile site confirms the people or roles."
+  - "No start dates; title is a public title, the legal role is unknown."
+  - "Only founders are listed; no other senior leaders appear in the evidence, which does not show there are none."
+  - "Current employment is not confirmed beyond the check date 2026-11-30 and the page has no publication date."
+  - "Diagnostic direct read of five pages, not a completed research library."
+research_requests:
+  - missing_fact: "Start dates, legal roles and any further senior leaders for Secfix"
+    source_sought: "company registry, investor announcements, third-party press, professional profile sites (tag as reported by others)"
+    affected_decision: "whether start dates and current status can be filled in, and who else decides"
+    stop_condition: "one independent source per person, or documented absence"

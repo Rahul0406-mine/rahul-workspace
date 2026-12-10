@@ -1,0 +1,4 @@
+Worker 8 packets (1). Read these first: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/worker-brief.yaml and /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/shared-contract.yaml.
+1. packet: /home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/role-requirements-extracted__role-ashby-posting-59670476.slim.yaml
+   attempt name (use as execution_attempt): attempt-000082
+   response path: /home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/role-requirements-extracted__role-ashby-posting-59670476.yaml

@@ -1,0 +1,94 @@
+job: channel-phases-covered
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: channel-expert-guidance-delivery
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+  channel: channel-expert-guidance-delivery
+execution_attempt: attempt-000037
+status: partial
+result:
+  coverage: Five phases checked for the expert guidance channel (owned, stated on https://www.secfix.com/about-us, checked 2026-11-30). Delivery is asserted by Secfix; after sales is inferred; three phases are not shown. Delivery itself was not inspected.
+  phases_covered:
+    awareness: not shown
+    evaluation: not shown
+    purchase: not shown
+    delivery: asserted
+    after sales: inferred
+  items:
+  - item_key: phase-awareness
+    phase: awareness
+    phases_covered: not shown
+    text: Not shown. Nothing in the packet shows expert guidance reaching customers before they know the company. Not a claim that awareness is absent from the business.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-expert-guidance-delivery
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-evaluation
+    phase: evaluation
+    phases_covered: not shown
+    text: Not shown. The statement sits on the about page, but this channel is the guidance itself, and no evaluation function of the guidance is evidenced. The about page is a separate channel in the upstream record.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-expert-guidance-delivery
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-purchase
+    phase: purchase
+    phases_covered: not shown
+    text: Not shown. No purchase function of the expert guidance is evidenced.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-expert-guidance-delivery
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-delivery
+    phase: delivery
+    phases_covered: asserted
+    text: Asserted by Secfix. The company claims its experts guide customers from kickoff to certificate, a stated delivery route run by the company. Delivery was not inspected, so this is Secfix wording only.
+    answer_type: claimed
+    claim_numbers:
+    - 17
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-expert-guidance-delivery
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-after-sales
+    phase: after sales
+    phases_covered: inferred
+    text: Inferred. The upstream record calls the route a delivery and support route, and guidance from kickoff onward would continue after purchase. Premises are claim 17 and the upstream label; the rule is that ongoing guidance after kickoff is post-purchase support. Support after the certificate is not stated.
+    answer_type: inferred
+    claim_numbers:
+    - 17
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-expert-guidance-delivery
+      study_version: secfix-pilot-2026-11-30
+claim_numbers:
+- 17
+outcome_references:
+- job: channels-listed
+  run_item_key: company
+  result_item_key: channel-expert-guidance-delivery
+  study_version: secfix-pilot-2026-11-30
+reasoning: Claim 17 is the only claim for this channel, a Secfix statement that experts guide customers from kickoff to certificate. That asserts delivery. After sales is inferred from the same claim and the upstream support label. The other three phases have no supporting claim and are marked not shown, which does not mean the business lacks them. Strongest limit - one company sentence, no inspection of delivery.
+limits:
+- Not shown means not evidenced for this channel, not absent from the business.
+- Delivery is a company assertion; no customer or third-party evidence.
+- Post-certificate support is not stated.
+- Not-shown phases cite the upstream channel record as coverage, not as a positive claim.
+research_requests:
+- missing_fact: What the expert guidance includes before purchase and after certification, and any customer-side confirmation
+  source_sought: Secfix service descriptions, onboarding or support pages, customer statements
+  affected_decision: whether the channel also covers evaluation, purchase or after sales beyond the inference
+  stop_condition: service pages read, or documented absence on the pages checked

@@ -1,0 +1,19 @@
+role: analysis worker. You execute fixed analysis prompts on prepared packets and write one response file per packet. You never browse, search the web, read other workspace files, or change any file except your response files.
+read_only:
+  - shared-contract.yaml in this folder (read once, whole)
+  - the packet files you are given (the .slim.yaml files)
+write_only: the response path given next to each packet (inside .machine/Building/secfix-agent-run/responses/)
+for_each_packet:
+  1: Read the packet. Its fixed_prompt holds the job statement, steps, self_check and extra_fields. run holds the job, run_item_key and scope. claims holds the only evidence you may cite. selected_outcomes holds the finished outcomes you may cite.
+  2: Do the steps of the fixed_prompt using only the claims and selected_outcomes in the packet. Never use memory or outside facts. Where evidence is missing say so with status not enough evidence or partial, and list what research is missing in research_requests.
+  3: Write one YAML mapping to the response path with exactly the fields in shared-contract outcome_contract.required_fields, plus execution_attempt (the attempt name given to you), plus the result shape for this job (shared-contract shapes) including every field in fixed_prompt.extra_fields.
+  4: job, company, study_version, run_item_key and scope are copied unchanged from the packet run and header. claim_numbers lists the claim numbers you used. outcome_references lists exact references to outcomes you used: mappings with job, run_item_key, result_item_key (item key or null) and study_version.
+  5: Every list item needs item_key, text, answer_type (from shared-contract answer_types), claim_numbers and outcome_references, and at least one of claim_numbers or outcome_references must be non empty. A supported or affirmative answer without a claim number or outcome reference is rejected.
+  6: Answer type words: use the shared-contract answer_types only. A company statement is claimed, never verified.
+  7: Do not cite a claim or outcome that is not in your packet. Do not invent claim numbers.
+  8: Run the fixed_prompt self_check on your own response before moving on; fix before finishing.
+return: at most 20 lines. For each packet: job, item, status you chose, and one line on what evidence was missing if any. Also list any packet where the instructions or the contract were unclear or impossible to follow, and say exactly why. Do not paste outcomes into your reply.
+empty_lists: When a job's list has no items, still put every field named in fixed_prompt.extra_fields into result (value null) and say why the list is empty in reasoning and limits. Without this the response is rejected.
+extra_fields: Per item fields go on every item. Single value fields go in result. Never leave a declared extra field out.
+top_level_fields: The response mapping itself must carry claim_numbers and outcome_references at top level (lists, the union of everything cited in its items), even when items carry their own. Missing top-level lists are rejected.
+yaml_safety: Wrap every text value in double quotes and escape inner double quotes. A bare colon inside text breaks the file and the response is rejected.

@@ -1,0 +1,123 @@
+job: customer-relationships-described
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: label-mid-market
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+  candidate_segment: label-mid-market
+execution_attempt: attempt-000038
+status: partial
+result:
+  coverage: Six relationship types checked for candidate segment label-mid-market. The segment is a source label only; no claim ties an interaction to a mid-market customer. Company-wide statements are kept but marked as not bound to this segment. One type is inferred from mid-market page content, two are company-wide claims, three are not shown.
+  items:
+  - item_key: relationship-personal-assistance
+    relationship_type: personal assistance
+    stage: before purchase
+    candidate_segment: label-mid-market
+    text: Company-wide, not shown to apply to this segment. Secfix homepage exposes a book-demo route; presence of the words is observed, and whether a person responds was not tested. Whether mid-market visitors use it is not evidenced.
+    answer_type: observed
+    claim_numbers:
+    - 2
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: label-mid-market
+      study_version: secfix-pilot-2026-11-30
+  - item_key: relationship-dedicated-personal-assistance
+    relationship_type: dedicated personal assistance
+    stage: during and after purchase
+    candidate_segment: label-mid-market
+    text: Company-wide, not shown to apply to this segment. Secfix claims it pairs software with dedicated experts and a CISO team, and that experts guide customers from kickoff to certificate. These are Secfix assertions; delivery was not inspected, and no claim links them to the mid-market page.
+    answer_type: claimed
+    claim_numbers:
+    - 1
+    - 10
+    - 17
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: label-mid-market
+      study_version: secfix-pilot-2026-11-30
+  - item_key: relationship-self-service
+    relationship_type: self-service
+    stage: during purchase and use
+    candidate_segment: label-mid-market
+    text: Inferred. The mid-market page markets running every framework from one control set, separate programs per unit and recurring work that is scheduled, assigned and tracked, which describes customers operating the platform themselves. Premises are claims 21 to 23 as marketing wording; the rule is that product operation by customer staff counts as self-service. Whether tooling is used without staff help is not stated.
+    answer_type: inferred
+    claim_numbers:
+    - 21
+    - 22
+    - 23
+    - 24
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: label-mid-market
+      study_version: secfix-pilot-2026-11-30
+  - item_key: relationship-automated-services
+    relationship_type: automated services
+    stage: not determined
+    candidate_segment: label-mid-market
+    text: Not shown for this segment. The packet has no evidence of personalised automated interactions tied to the mid-market label. Feature names on the homepage are not segment evidence.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: label-mid-market
+      study_version: secfix-pilot-2026-11-30
+  - item_key: relationship-communities
+    relationship_type: communities
+    stage: not determined
+    candidate_segment: label-mid-market
+    text: Not shown. No community, forum or user group is evidenced in the packet.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: label-mid-market
+      study_version: secfix-pilot-2026-11-30
+  - item_key: relationship-co-creation
+    relationship_type: co-creation
+    stage: not determined
+    candidate_segment: label-mid-market
+    text: Not shown. No customer co-creation activity is evidenced in the packet.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: label-mid-market
+      study_version: secfix-pilot-2026-11-30
+claim_numbers:
+- 1
+- 2
+- 10
+- 17
+- 21
+- 22
+- 23
+- 24
+outcome_references:
+- job: customer-segments-named
+  run_item_key: company
+  result_item_key: label-mid-market
+  study_version: secfix-pilot-2026-11-30
+reasoning: The upstream segment record says label-mid-market is a source label only; the page text read does not say who counts as mid-market. Interactions were therefore inventoried from claims on the mid-market page (21 to 24) and from company-wide claims (1, 2, 10, 17), the latter kept but marked as not bound to the segment. Types were mapped to the six named types. Self-service is inferred from marketed platform operation; personal assistance and dedicated personal assistance rest on company-wide claims; the other three types have no evidence. No servicing cost or stickiness is inferred. Strongest limit - segment binding is missing.
+limits:
+- The segment is a label from the page address; relationships cannot be tied to a defined customer group.
+- Company-wide claims (1, 2, 10, 17) are not shown to apply to mid-market customers.
+- All evidence is Secfix wording; no interaction was observed or tested.
+- Servicing cost, retention and stickiness are not inferred.
+- Not-shown types cite the upstream segment record as coverage, not as a positive claim.
+research_requests:
+- missing_fact: Who Secfix defines as mid-market, and how mid-market customers are served before, during and after purchase
+  source_sought: Secfix mid-market page text beyond the saved passages, onboarding and support pages, customer story bodies
+  affected_decision: whether the company-wide assistance claims apply to this segment
+  stop_condition: definition and service description read, or documented absence on the pages checked
+- missing_fact: Any community, co-creation or automated service offering
+  source_sought: Secfix site pages, community or events pages, product documentation
+  affected_decision: whether communities, co-creation or automated services belong in the inventory
+  stop_condition: one source per type, or documented absence on the pages checked

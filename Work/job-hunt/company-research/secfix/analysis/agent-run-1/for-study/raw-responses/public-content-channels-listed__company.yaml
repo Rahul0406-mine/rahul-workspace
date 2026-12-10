@@ -1,0 +1,28 @@
+job: "public-content-channels-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "company"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+execution_attempt: "attempt-000073"
+status: "not enough evidence"
+result:
+  coverage: "Incomplete. No public content channel address (social profile, blog, newsletter, podcast, video channel) appears in the 25 logged claims or in the leaders outcome. Four company pages were read in the direct-source pilot but none produced a channel claim. No channel search was run."
+  items: []
+  address: null
+  owner: null
+  last_post_date: null
+claim_numbers: []
+outcome_references: []
+reasoning: "Evidence: the leaders outcome names three co-founders with no profile addresses; the claims cover homepage, about, customers and mid-market pages and the role page, and none states a channel address. Test: each channel needs address, owner and last post date. No candidate channel exists in the inputs, so the list is empty. This is not a finding that no channels exist; the research log says this was a direct-source pilot, not a completed research run, so channel discovery was never attempted. The empty list means not found in the inputs, not none after search. The extra fields address, owner and last_post_date are therefore null."
+limits:
+  - "Empty because the inputs hold no channel evidence, not because channels were checked and found absent."
+  - "No company or founder channel was opened; last post dates are unknown for all."
+  - "The research log shows no channel search; it is a diagnostic pilot of five direct page reads plus one failed pricing read."
+  - "No audience size or distribution effectiveness is assessed."
+research_requests:
+  - missing_fact: "Official company channels and each named co-founder's public channels, with address, owner and most recent post date"
+    source_sought: "footer and social links on the Secfix website, company and founder profile pages on professional networks and social sites, company blog, newsletter, video channel, third-party coverage"
+    affected_decision: "whether any channel can be listed for reading what the company and its leaders say publicly"
+    stop_condition: "address, owner and latest post date recorded per channel, or documented absence after the company site footer and a search for each of the three named leaders"

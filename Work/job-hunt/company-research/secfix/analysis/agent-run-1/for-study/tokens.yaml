@@ -1,0 +1,63 @@
+ceiling: 5000000
+workers:
+- tier: 1
+  worker: trial discarded (guard block)
+  tokens: 68804
+- tier: 1
+  packets: 1
+  tokens: 69013
+- tier: 2
+  packets: 8
+  tokens: 202520
+- tier: 2
+  packets: 7
+  tokens: 180870
+- tier: 2 retry
+  packets: 7
+  tokens: 182125
+- tier: 2 retry
+  packets: 7
+  tokens: 185839
+- tier: 3
+  packets: 4
+  tokens: 118788
+- tier: 3
+  packets: 4
+  tokens: 117733
+- tier: 3
+  packets: 4
+  tokens: 120187
+- tier: 3
+  packets: 4
+  tokens: 135891
+- tier: 3 retry+new
+  packets: 5
+  tokens: 143337
+- tier: 3 retry+new
+  packets: 5
+  tokens: 135094
+- tier: 3
+  packets: 5
+  tokens: 146398
+- tier: 3
+  packets: 5
+  tokens: 153133
+- tier: 3
+  packets: 5
+  tokens: 124283
+- tier: 3
+  packets: 5
+  tokens: 130855
+- tier: 3
+  packets: 5
+  tokens: 134124
+- tier: 3
+  packets: 5
+  tokens: 138761
+- tier: 3
+  packets: 3
+  tokens: 114455
+- tier: 3
+  packets: 3
+  tokens: 115161
+total: 2717371

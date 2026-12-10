@@ -59,7 +59,7 @@ successor:
   how: start_session, fresh context, in this workspace
   brief: Run /lets-continue. This chat continues <this chat folder> as the orchestrator for <task>; the plan is <plan file>. Rahul's rule - the work continues until it is complete, so do not wait for go inside the approved plan. First copy the plan entry and the checklist as they stand into this chat's state.yaml, then run /orchestrate on <task>, resume any stopped worker from its progress, and continue from the first step that is neither done nor dropped.
   not_when: idle mode wrap-up, or wrapping another chat
-  approval: each new phase of the work is still planned in plan mode and approved by Rahul
+  approval: each new phase of the work is planned first; ask Rahul only if a question or choice is his (CLAUDE.md step 4)
 
 worker_rules:
   - A worker never writes records (.machine/HANDOFF.md, .machine/decisions.jsonl, .machine/parked.jsonl, .machine/workspace.yaml) or any file in .machine/chats/

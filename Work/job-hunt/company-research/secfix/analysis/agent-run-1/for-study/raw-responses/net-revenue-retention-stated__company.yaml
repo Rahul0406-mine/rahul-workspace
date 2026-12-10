@@ -1,0 +1,41 @@
+job: net-revenue-retention-stated
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000026
+status: not enough evidence
+result:
+  value: null
+  unit: null
+  currency: null
+  definition: Net revenue retention as defined in software_metrics (starting recurring revenue plus expansion minus contraction
+    minus churn, divided by starting recurring revenue, one cohort, one period, excluding new customers). No reported figure exists
+    to compare against it.
+  entity_scope: Secfix
+  period: null
+  source_date: null
+  formula: null
+  inputs: []
+  answer_type: not public from the sources checked
+  formula_given_by_source: null
+claim_numbers: []
+outcome_references:
+- {job: claim-answer-types, run_item_key: company, result_item_key: null, study_version: secfix-pilot-2026-11-30}
+reasoning: 'None of the 25 claims reports net revenue retention, gross revenue retention, customer retention or any recurring
+  revenue figure. Claims 18 to 20 are customer story headlines and report customer-side outcomes, not Secfix retention. The
+  figure is recorded as not found in the sources checked, and no figure is calculated or reconstructed from customer logos. Strongest
+  limit: only five Secfix-owned pages were read, with no filings, third-party sources or investor material, so this is not
+  a finding that the figure does not exist.'
+limits:
+- Sources checked were five Secfix pages read directly, plus one inaccessible pricing page; no filings or third-party sources.
+- The claim-answer-types outcome states the run is not a completed research library, so not public here means not found in
+  those pages.
+- Not reported is not the same as not tracked; nothing here concerns how Secfix measures retention internally.
+research_requests:
+- missing_fact: Any company or filing statement of net revenue retention with period, cohort and formula
+  source_sought: company filings or annual reports, investor announcements, funding press, Secfix blog or press pages
+  affected_decision: whether the figure is public and what it says about existing customer spend
+  stop_condition: figure found with period and speaker, or documented absence across filings, press and investor pages

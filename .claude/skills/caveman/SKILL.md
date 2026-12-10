@@ -70,4 +70,4 @@ Code/commits/PRs: write normal. "stop caveman" or "normal mode": revert. Level p
 
 ## Workspace boundary (Rahul Workspace)
 
-Caveman = chat replies to Rahul only. Write normal for: anything saved to disk (notes, docs, HANDOFF, handovers), drafts, posts, applications, messages to real people. Those still run `anti-ai` then `de-slop`. CLAUDE.md hard rules win over caveman (no em dashes anywhere).
+Caveman = chat replies to Rahul only. Write normal for: anything saved to disk (notes, docs, HANDOFF, handovers), drafts, posts, applications, messages to real people. `anti-ai`, `de-slop` and `humanizer` run only when Rahul names them. CLAUDE.md hard rules win over caveman (no em dashes anywhere).

@@ -1,0 +1,407 @@
+{
+ "id": "p1-one-hiring-what-i-look-for",
+ "params": {
+  "query": "hiring a GTM engineer, what I look for, show me what you built",
+  "max_days_old": 365,
+  "lang": "en",
+  "limit": 20
+ },
+ "request_url": "https://api.taplio.com/v1/inspirations?query=hiring+a+GTM+engineer%2C+what+I+look+for%2C+show+me+what+you+built&max_days_old=365&lang=en&limit=20",
+ "utc": "2026-12-06T16:28:01.765478+00:00",
+ "status": 200,
+ "response_headers": {
+  "Date": "Sun, 06 Dec 2026 16:28:05 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "37386",
+  "Connection": "close",
+  "CF-Ray": "a65ca9502fdc4094-SIN",
+  "CF-Cache-Status": "DYNAMIC",
+  "Accept-Ranges": "bytes",
+  "Cache-Control": "no-store",
+  "ETag": "W/\"920a-TSiXkNSCA/AH/TgO/TPNo4ojVGM\"",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31556926",
+  "Vary": "cookie,authorization, x-fh-requested-host, accept-encoding",
+  "alt-svc": "h3=\":443\"; ma=86400",
+  "x-cache": "MISS",
+  "x-cache-hits": "0",
+  "x-cloud-trace-context": "7a351619b80490290e6f6245ee00aeed",
+  "x-country-code": "SG",
+  "x-request-id": "req_pVaPthcprCU",
+  "x-served-by": "cache-sin-wsat1880034-SIN",
+  "x-timer": "S1796574482.032337,VS0,VE3668",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=MqMEa9Xjy3vkON4tKMr8wlK77FvL2UlqbiTdDdg5mau%2Bg4PtXnE9kooOfmqXgbGXOiQBCwuICGgubDjomefSVS2oHdbX94jQon%2B7U06ldSTgmYLI%2FzfltBkfew09i0c5oQ%3D%3D\"}]}",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+ },
+ "refresh_reason": null,
+ "response": {
+  "data": [
+   {
+    "content": "We're hiring a GTM Engineer.\n(show us what you built, not your CV)\nHere's what we actually look for:\n\n1. Ownership\n\u2192 Walks us through a build, end to end\n\u2192 Problem, build, result, with numbers\n\n2. Data Judgment\n\u2192 Tests a source on a sample first\n\u2192 Doesn't default to one provider\n\n3. Debugging\n\u2192 Knows what broke and how they found out\n\u2192 Shows the fix they shipped\n\n4. Discovery\n\u2192 Asks how the process works first\n\u2192 Then picks what to automate\n\n5. Measurement\n\u2192 Ties every workflow to pipeline\n\u2192 Knows which number moved\n\n6. Proof of Work\n\u2192 Shares a repo or a workflow\n\u2192 Explains one decision in it\n\nJoin us at Arrel.ai:\n\u2192 Remote-friendly, team in Barcelona\n\u2192 1-3 years in GTM, RevOps or engineering\n\u2192 Show us a build: a note or a Loom\n\nLink in the comments.\n\nP.S. What would you ask a GTM Engineer?\n\n--\nFollow Nil Rasmussen for more on GTM.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534190882414026753/",
+    "author": {
+     "name": "Nil Rasmussen",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/nilrasmussen",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAB-4uy4B3I9tIiDxs9-BOMiU0VayxNhR9Zg.jpg",
+     "followers_count": 6017
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 140,
+     "comments": 80,
+     "shares": 2
+    },
+    "published_at": "2026-12-03T09:44:44.865Z"
+   },
+   {
+    "content": "The top GTM engineer roles now pay $250K. Anthropic, Vercel and OpenAI have all hired one.\n\nWe've hired more than 30 GTMEs at ColdIQ so far, and there are currently over 3,000 roles are open right now.\n\n\nHere is what the job actually is:\n\nThe Go To Market Engineer owns the whole outbound machine.\n\n- The list, the enrichment and the signals\n- Deliverability and the inbox pool\n- The copy, the sequences and the agents running them\n\n\nHere are the four plays I watch them run every week \ud83d\udc47\n\n1. \ud83c\udf0d TAM mapping\n\nBefore a campaign launches, the market becomes accounts and contacts.\n\nWe use GetLeads for that. The costs are at a flat rate, so nobody rations credits.\n\n\n2. \ud83c\udf81 Give before you ask\n\nEvery campaign we've run sits in one repository.\n\nOur ColdIQ MCP pulls the ones that worked on the prospect's exact ICP.\n\nSo, they get a niche list and campaign ideas to run this week.\n\nWhat you give away proves you can do the work!\n\n\n3. \ud83e\udd16 Campaigns that learn\n\nThe agent runs the loop instead of the GTME.\n\nIt picks the segment that works.\n\nThen it enriches with Vibe Prospecting in Claude Code.\n\nIt writes the copy, pushes it to Instantly.ai, reads the replies and starts over.\n\n\n4. \ud83c\udfa5 Context mining\n\nEvery call we record in Claap tells us why they bought, and why not.\n\nThose become the first line (aka the \"Hook\") of the next email.\n\n\nUsing a capable GTM Engineer, you would be saving money.\n\nA team of SDRs would cost about $28k a month. One GTM engineer with this stack costs about $6k-$10k depending on expertise.\n\nAnd the tools drop from $7k to $3k.\n\nBoth book 20 to 40 meetings a month.\n\n-----\nThe rest is on the sheet. Let me know in the comments if you want it in HD.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7498338899241517056/",
+    "author": {
+     "name": "Soheil Saeidmehr",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/soheil-saeidmehr",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA5JFJ0BDhuujMCa4FTB2RlN1NickZDPxFg.jpg",
+     "followers_count": 16122
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 58,
+     "comments": 23,
+     "shares": 0
+    },
+    "published_at": "2026-08-26T11:21:45.979Z"
+   },
+   {
+    "content": "We scanned 2.5 billion job postings to gather every GTM Engineer hire and their team in the last 6 years. Sentrion partnered with Alex Lindahl, Garrett Wolfe, and Maja Voje to build the first-ever:\n\nState of GTM Engineering report.\n\nThey surveyed 228 GTMEs across 30+ countries on pay, tooling, equity, and where this role is headed.\n\nWe\u2019re giving away the report + the fully enriched contact list for free:\n\n\u2705 Every company that's ever posted a GTME role\n\u2705 Decision-maker contacts (Head of GTM, VP Sales, Head of RevOps, CRO, GTM Engineer) with verified emails\n\u2705 Enriched with initiatives, tech stack and target ICPs\n\n\u2192 If you run a GTM agency \u2192 target these companies and their lookalikes\n\u2192 If you're a freelancer \u2192 find companies already bought into the GTME model\n\u2192 If you're an in-house GTME \u2192 know exactly which companies are hiring\n\nThe full report drops this Thursday, March 5th.\n\nWant to receive both?\n\n1\ufe0f\u20e3 Follow me + connect\n2\ufe0f\u20e3 Comment \"GTME\" below\n\nI'll DM you the full report + enriched list as soon as it launches.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434632832129544194/",
+    "author": {
+     "name": "Rafael Guerreiro",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/rafaelsentrion",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAB6wQEgBhOjNlc4b3Z86-gpiocabEhHwuvY.jpg",
+     "followers_count": 6803
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 128,
+     "comments": 307,
+     "shares": 7
+    },
+    "published_at": "2026-03-03T16:16:35.978Z"
+   },
+   {
+    "content": "There are 3 types of GTM engineers.\n\nBut companies hire one person and expect them to do all the three things.\n\nType 1: Outbound GTM\nThis is what 99% of companies are hiring for.\n\nThey\u2019re supposed to build fancy Clay tables, reach out to prospects and help the company enter new markets.\n\nType 2: Inbound GTM\nThis person takes everything marketing does: LinkedIn posts, website visitors, you name it - and combines it with direct outreach.\n\nEvery dollar you spend on marketing is amplified with outbound by this person.\n\nType 3: Operational GTM\nThis is the one nobody thinks about.\nOperational GTM engineers empower the rest of the team to do things better.\n\nFor example: If you drop a new feature, they will create a sample audience from your customer base and say, \"These people are likely to pay more if you introduce them to this.\"\n\nIn simple words, they help the success team find ways to upsell and cross-sell existing customers.\n\nAt HeyReach, we have Umer Ishaq. Best operational GTM engineer there is.\n\nHe tracks our creator program.\nEmpowers the success team to upsell and cross-sell.\n\nHelps me as CRO understand which leads are most likely to pay so I can prioritize better.\n\nCompanies post jobs looking for \"all in one.\"\n\nBut they don\u2019t understand that if this person existed, they\u2019d be much better running their own agency.\n\nAnd even if they did all three at some point, they excel at one thing now.\nNot all three.\n\nIf you're a company: Know what's missing from your stack and hire accordingly.\n\nAnd if you're a GTM engineer: Pick one and excel at it. Because that\u2019s what the market actually pays for.\n\n#gtmengineer #gtmspecialist #B2Bsales",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7421923149753049088/",
+    "author": {
+     "name": "Ilija Stojkovski",
+     "headline": "Senior sales insurance agent turned marketing enthusiast - nice to meet you!\n\nIt took me 9+ years in sales to finally recognize the need for balance between my logical and creative side, so here I am - developing marketing strategies while brainstorming new tactics with my amazing team as the Head of Growth @Howitzer.\n\nI found that my preferred way to build profit is by putting people first. So if you have any questions related to all things Reddit or LinkedIn marketing, growth-hacking, or automation in these fields - drop a line in my inbox, and say \u201cHi\u201d, I\u2019ll do my best to provide you with the right answers from my experience.\n=====================================\n\u27a1\ufe0f Just launched HeyReach.io",
+     "profile_url": "https://www.linkedin.com/in/ilija-stojkovski",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADRtkMABl97g5i_TgoCPrsonvO6mhO-OCSc.jpg",
+     "followers_count": 8792
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 59,
+     "comments": 27,
+     "shares": 1
+    },
+    "published_at": "2026-01-27T14:32:51.565Z"
+   },
+   {
+    "content": "There are 3 types of GTM engineers.\n\nBut companies hire one person and expect them to do all the three things.\n\nType 1: Outbound GTM\nThis is what 99% of companies are hiring for.\n\nThey\u2019re supposed to build fancy Clay tables, reach out to prospects and help the company enter new markets.\n\nType 2: Inbound GTM\nThis person takes everything marketing does: LinkedIn posts, website visitors, you name it - and combines it with direct outreach.\n\nEvery dollar you spend on marketing is amplified with outbound by this person.\n\nType 3: Operational GTM\nThis is the one nobody thinks about.\nOperational GTM engineers empower the rest of the team to do things better.\n\nFor example: If you drop a new feature, they will create a sample audience from your customer base and say, \"These people are likely to pay more if you introduce them to this.\"\n\nIn simple words, they help the success team find ways to upsell and cross-sell existing customers.\n\nAt HeyReach, we have Umer Ishaq. Best operational GTM engineer there is.\n\nHe tracks our creator program.\nEmpowers the success team to upsell and cross-sell.\n\nHelps me as CRO understand which leads are most likely to pay so I can prioritize better.\n\nCompanies post jobs looking for \"all in one.\"\n\nBut they don\u2019t understand that if this person existed, they\u2019d be much better running their own agency.\n\nAnd even if they did all three at some point, they excel at one thing now.\nNot all three.\n\nIf you're a company: Know what's missing from your stack and hire accordingly.\n\nAnd if you're a GTM engineer: Pick one and excel at it. Because that\u2019s what the market actually pays for.\n\n#gtmengineer #gtmspecialist #B2Bsales",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7422028573542326272/",
+    "author": {
+     "name": "Ilija Stojkovski",
+     "headline": "Senior sales insurance agent turned marketing enthusiast - nice to meet you!\n\nIt took me 9+ years in sales to finally recognize the need for balance between my logical and creative side, so here I am - developing marketing strategies while brainstorming new tactics with my amazing team as the Head of Growth @Howitzer.\n\nI found that my preferred way to build profit is by putting people first. So if you have any questions related to all things Reddit or LinkedIn marketing, growth-hacking, or automation in these fields - drop a line in my inbox, and say \u201cHi\u201d, I\u2019ll do my best to provide you with the right answers from my experience.\n=====================================\n\u27a1\ufe0f Just launched HeyReach.io",
+     "profile_url": "https://www.linkedin.com/in/ilija-stojkovski",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADRtkMABl97g5i_TgoCPrsonvO6mhO-OCSc.jpg",
+     "followers_count": 8792
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 63,
+     "comments": 30,
+     "shares": 1
+    },
+    "published_at": "2026-01-27T21:31:46.555Z"
+   },
+   {
+    "content": "A few years ago, no one was hiring GTM engineers.\n\nNow it's becoming one of the highest-leverage hires in B2B. Research by The Signal (weekly newsletter created by Brendan Short) found that 54% of the fastest-growing B2B SaaS companies already have a GTM engineer.\n\nWhy?\n\nBecause modern revenue teams don't just need marketers or salespeople. They need someone who can:\n\n\u2192 Automate lead enrichment and routing\n\u2192 Connect your CRM, outbound, and AI tools\n\u2192 Turn buying signals into sustainable pipeline\n\u2192 Build workflows that continuously improve over time\n\nAs AI reshapes go-to-market, this is a role more founders should have on their radar.\n\nRead our full guide on GTM engineers: https://lnkd.in/g_4GZV7y",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490482303840907264/",
+    "author": {
+     "name": "Jonathan Grana",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/jgrana",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAKfzcoBhey32YshKk-fLTbRs98eFp0Qblo.jpg",
+     "followers_count": 4842
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 98,
+     "comments": 12,
+     "shares": 5
+    },
+    "published_at": "2026-08-04T19:02:27.667Z"
+   },
+   {
+    "content": "Hiring a GTM Engineer? Hand them this.\n(a pipeline from first signal to closed won)\nHere's the full breakdown:\n\n\u2192 Signals\nWebsite visits, job changes, hiring spikes, funding, intent.\n\nTools: RB2B, Crunchbase, Bombora, G2\n\n\u2192 Identify\nMatch company, find person, dedupe against CRM.\n\nTools: Bitscale, Ocean.io, Apollo.io, HubSpot\n\n\u2192 Enrich\nWaterfall: work email, verify, mobile, account research.\n\nTools: Findymail, Prospeo, ZeroBounce, Linkup\n\n\u2192 Score\nFit plus intent, one score per account.\n\nTools: Bitscale, Ocean.io, RB2B, Bombora\n\n\u2192 Route\nTier A gets a human.\nTier B gets automation + personal touch.\nTier C gets nurture at scale.\n\nTools: Nooks, Aircall, Instantly.ai, lemlist\n\n\u2192 Respond\nAI triages every reply:\nInterested, objection, not now, no reply.\n\nTools: Slack, HubSpot, Claude\n\n\u2192 Book\nMeeting booked, or back to signals for a re-score.\n\nTools: Calendly, Chili Piper, Fireflies.ai\n\n\u2192 Pipeline\nDiscovery, demo, proposal, signature. Closed won.\n\nTools: Loom, PandaDoc, Docusign\n\n--\nFollow Nil Rasmussen for more on GTM.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7516073623040966656/",
+    "author": {
+     "name": "Nil Rasmussen",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/nilrasmussen",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAB-4uy4B3I9tIiDxs9-BOMiU0VayxNhR9Zg.jpg",
+     "followers_count": 6017
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 478,
+     "comments": 85,
+     "shares": 76
+    },
+    "published_at": "2026-10-14T09:53:13.628Z"
+   },
+   {
+    "content": "GTM Engineering job postings went up 205% in 2025 vs 2024.\nWhy?\n\nBecause revenue teams have reached a breaking point.\n\nThey\u2019re not short on tools, AI pilots, or headcount.\nThey\u2019re short on people who own the system end to end.\nThat\u2019s what GTM Engineers solve.\n\nThey build the infrastructure that makes revenue repeatable, in ways like:\n\n* Turning messy signals into structured actions\n* Making outbound workflows scalable across reps\n* Connecting tools and data so AI can actually drive outcomes\n* Designing systems where pipeline grows instead of resets\n\nHow do you know if your team needs a GTME? \ud83e\udd14 \n\nHere\u2019s what it looks like when the GTM system has no clear owner:\n\n- Each rep runs a different version of the playbook\n- \u201cIntegrated\u201d tools constantly break handoffs\n- CRM updates happen manually (if at all)\n- AI experiments never make it into live workflows\n- Weekly pipeline reviews feel more like firefighting instead of optimization\n\nIf 2 or more of these sound familiar, you need a GTME.\n\nAnd if you\u2019re thinking,\n\"That sounds like the kind of impact I want to have...\"\n\nGTM Engineering is one of the few roles growing fast, even in a tough market.\nThis role sits at the center of AI, systems, and revenue.\nAnd it will only become more and more foundational.\n\nWe put everything into the visual below:\nThe 2026 GTM Engineer Playbook\nWhat the role is, what skills it needs, expected salary and how to prepare for it.\n\nSave it.\nShare it with someone who wants to grow into this role.\nTag them below, this could be their next move.\ud83d\udc47",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7420077276572143616/",
+    "author": {
+     "name": "Bill Stathopoulos",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/billstath",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAedfqEBL5ZyGxuYUyT6ApGjjn4p6vm57gU.jpg",
+     "followers_count": 19266
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 62,
+     "comments": 27,
+     "shares": 3
+    },
+    "published_at": "2026-01-22T12:18:01.104Z"
+   },
+   {
+    "content": "GTM Engineering job postings went up 205% in 2025 vs 2024.\nWhy?\n\nBecause revenue teams have reached a breaking point.\n\nThey\u2019re not short on tools, AI pilots, or headcount.\nThey\u2019re short on people who own the system end to end.\nThat\u2019s what GTM Engineers solve.\n\nThey build the infrastructure that makes revenue repeatable, in ways like:\n\n* Turning messy signals into structured actions\n* Making outbound workflows scalable across reps\n* Connecting tools and data so AI can actually drive outcomes\n* Designing systems where pipeline grows instead of resets\n\nHow do you know if your team needs a GTME? \ud83e\udd14 \n\nHere\u2019s what it looks like when the GTM system has no clear owner:\n\n- Each rep runs a different version of the playbook\n- \u201cIntegrated\u201d tools constantly break handoffs\n- CRM updates happen manually (if at all)\n- AI experiments never make it into live workflows\n- Weekly pipeline reviews feel more like firefighting instead of optimization\n\nIf 2 or more of these sound familiar, you need a GTME.\n\nAnd if you\u2019re thinking,\n\"That sounds like the kind of impact I want to have...\"\n\nGTM Engineering is one of the few roles growing fast, even in a tough market.\nThis role sits at the center of AI, systems, and revenue.\nAnd it will only become more and more foundational.\n\nWe put everything into the visual below:\nThe 2026 GTM Engineer Playbook\nWhat the role is, what skills it needs, expected salary and how to prepare for it.\n\nSave it.\nShare it with someone who wants to grow into this role.\nTag them below, this could be their next move.\ud83d\udc47",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7420407184594976768/",
+    "author": {
+     "name": "Bill Stathopoulos",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/billstath",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAedfqEBL5ZyGxuYUyT6ApGjjn4p6vm57gU.jpg",
+     "followers_count": 19266
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 62,
+     "comments": 27,
+     "shares": 3
+    },
+    "published_at": "2026-01-23T10:08:57.306Z"
+   },
+   {
+    "content": "We're hiring a GTM Engineer.\n\nThis is the role I wish existed when I started 129 Scaled.\n\nNot a marketer. \n\nNot an SDR. \n\nA builder who treats pipeline like a system to engineer, wiring Clay, cold email, and LinkedIn into one machine that runs without babysitting.\n\nThe GTM Engineer is quietly becoming one of the most valuable roles in B2B. \n\nMost companies haven't figured out they need one yet. \n\nWe have.\n\nFull breakdown is in the one-pager attached.\n\nIf it sounds like you, comment \"GTM\" (or tag someone who'd be a fit) and I'll send over the interview form.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7482538833738293248/",
+    "author": {
+     "name": "Nubi M.",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/nubi-m",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADqOqUkBd9ooSj75bRvjIsgIfoUoZwaP9n0.jpg",
+     "followers_count": 3474
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 122,
+     "comments": 162,
+     "shares": 1
+    },
+    "published_at": "2026-07-13T20:57:56.812Z"
+   },
+   {
+    "content": "These 10 GTM engineers are CRUSHING it, and now sharing their skills for free:\n\n\nI'm a GTM engineer. It's still a weird title in most rooms.. so when I went through www.gtmskills.com and found a whole bench of people who build revenue systems for a living, I read every single one of their skills.\n\nThese 10 are the ones I'd hand any GTM engineer on day one:\n\n1/ GTM data architecture - Rutger Katz, NEON Triforce\nWarehouse-native GTM data patterns for revenue operators who are not data engineers. The foundation everything else sits on.\nhttps://lnkd.in/eEY6uUNy\n\n2/ Company domain resolver - Boaz Descalo, Founder of node8\nPaste any list of company names (CRM export, event attendees) and get resolved domains with match confidence.\nhttps://lnkd.in/eXfTbZbQ\n\n3/ Multichannel campaign builder - Erwann Lefevre, GTM Engineer at La Growth Machine\nA complete outbound sequence, every touch across LinkedIn and email.. three angles to choose from, each message ready to send.\nhttps://lnkd.in/eqVDzzn2\n\n4/ Meta Ads operating system - Ivan Falco, Ads Engineer at Frontal AI\nEvery operational decision on a Meta account.. pause, scale, graduate, budget, creative count.. as a decision framework with the formulas.\nhttps://lnkd.in/e6MnzY8E\n\n5/ Territory signal digest - Gal Tamir, Marketing Ops at Lusha\nWeekly sweep of your whole territory: promotions, job changes, funding, hiring surges, ranked into one brief.\nhttps://lnkd.in/esyZVHkp\n\n6/ Competitor monitoring - Alon Goldenberg, Nimble\nLive-web competitor tracking: who's making moves, what changed, briefed before your pipeline review.\nhttps://lnkd.in/eYTiJNgR\n\n7/ Signal interpreter - Din Arbel, GTM at Utila\nTakes any raw GTM signal.. a business event, an intent spike.. and turns it into meaning, strength, confidence, and a why-now you can act on.\nhttps://lnkd.in/ee9Ksczh\n\n8/ Track contact job changes - Jorge Mac\u00edas, The GTM Engineering Company\nThe quarterly \"did anyone move?\" sweep on your CRM, automated. Job changes are the cheapest pipeline you're not mining.\nhttps://lnkd.in/eTgG7__5\n\n9/ Track champion job changes - Sungwan Jo, SEO/AEO Lead at Clay\nFollows your champions and past buyers to their new companies, so the warmest deal in your pipeline finds you.\nhttps://lnkd.in/ezmeJePW\n\n10/ Champion move detection - Ariel Cohen\nThe one I run monthly inside Swan AI: finds champions of your paying customers who changed jobs, scores the new account.\nhttps://lnkd.in/ekSPtmb9\n\nThe part I love about this: Every skill on this list is a system someone runs in production, packaged so your agent can run it too.\n\nAll free, one line to install.\n\n\u267b\ufe0f Repost for a growth friend who could use this!",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7498022554754793472/",
+    "author": {
+     "name": "Ariel Cohen",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/arielcohen-aigrowth",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAC3yNTcBtprYXLA8PR4wlOOLMZJs8sciALM.jpg",
+     "followers_count": 42300
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 214,
+     "comments": 76,
+     "shares": 14
+    },
+    "published_at": "2026-08-25T14:24:43.576Z"
+   },
+   {
+    "content": "We run a 20 person GTM engineering org.\n\nThese are the 11 skills we look for in a complete GTM engineer:\n\n1\ufe0f\u20e3 Tech Stack Evaluations\n- Knowing which GTM tools to allocate budget to.\n\n2\ufe0f\u20e3 Workflow Design\n- Automations across tools like HubSpot, Clay, and Claude Code.\n\n3\ufe0f\u20e3 TAM Mapping\n- Modelling an ICP and building an AI-qualified account list.\n\n4\ufe0f\u20e3 Signal Tracking\n- Activating 1st-, 2nd-, and 3rd-party intent signals.\n\n5\ufe0f\u20e3 Data Enrichment\n- Mining relevant account/contact research to inform the strategy.\n\n6\ufe0f\u20e3 Automated Outbound\n- Automated e-mail and DM campaigns to avoid manual prospecting.\n\n7\ufe0f\u20e3 Inbound Orchestration\n- Designing inbound flows to maximize conversion and stay organized.\n\n8\ufe0f\u20e3 Ads Audiences\n- Creating audiences out of TALs is straightforward with the above skills (you don't need to be a media buying expert).\n\n9\ufe0f\u20e3 Scoring Systems\n- Account-fit and awareness scoring to find the biggest opportunities.\n\n\ud83d\udd1f CRMs\n- Sales process and technical execution in HubSpot or Salesforce.\n\n... and potentially the most powerful of all.\n\nContent Engineering.\n\n---\n\nIf you find someone with all 11 of these skills.\n\nHire them at all costs.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450876251503915008/",
+    "author": {
+     "name": "Dan Rosenthal",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/dan-m-rosenthal",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAC3DieoBOxkbJfZ2zY_BaLytBRURPzzFK5A.jpg",
+     "followers_count": 40300
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 255,
+     "comments": 47,
+     "shares": 13
+    },
+    "published_at": "2026-04-17T12:02:08.945Z"
+   },
+   {
+    "content": "Everyone's hiring a GTM Engineer.\n(few know where the role is going)\nHere's the full story:\n\nWhat a GTM Engineer does:\n\u2192 Builds the system that finds buyers\n\u2192 Reaches them and books the meetings\n\u2192 Mixes sales, ops and engineering\n\n2021: the title appears\n\u2192 Scale AI posts a \"GTM Engineer\" job\n\u2192 Almost nobody knows what it means yet\n\n2023: it becomes a real job\n\u2192 Clayy turns the title into a role\n\u2192 It mixes sales calls and data work\n\n2024: the first team\n\u2192 Nine GTM Engineers at Clayy\n\n2025: everyone starts hiring\n\u2192 Under 10 job posts a month to about 45\n\n2026: interest peaks\n\u2192 Searches for it hit an all-time high\n\n2027: where it's going\n\u2192 The role moves into the customer\n\u2192 GTM Engineers work inside client teams\n\nThat's how we work at Arrel.ai\nOur GTM engineers sit inside your team.\n\n--\nFollow Nil Rasmussensen for more on GTM.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7525518000909774848/",
+    "author": {
+     "name": "Nil Rasmussen",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/nilrasmussen",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAB-4uy4B3I9tIiDxs9-BOMiU0VayxNhR9Zg.jpg",
+     "followers_count": 6017
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 116,
+     "comments": 65,
+     "shares": 4
+    },
+    "published_at": "2026-11-09T11:21:48.780Z"
+   },
+   {
+    "content": "What does GTM engineering actually mean?\n\nHere's your 4-layer playbook for 2026:\n\nMost B2B companies are still running the 2019 playbook.\n\nHire SDRs. Buy a database. Spray emails. Pray.\n\nThat model is inefficient.\n\nThe companies winning now focus on a very clear ICP, a killer value proposition, and a go to market system that intelligently mixes content, advertising, and outbound. \n\nGTM Engineering is the convergence of:\n\n\u2192 Engineering rigor (systems that compound)\n\u2192 Marketing craft (attention that converts)\n\u2192 Sales methodology (signals that matter)\n\nIt's not growth hacking.\nIt's not buying another AI tool.\nIt's not adding headcount to scale linearly.\n\nIt's building revenue systems that learn, adapt, and compound.\n\nThis is the exact framework we used to add $600k ARR in 60 days.\n\nAnd the exact framework that led to $15m in pipeline for our clients in 2025.\n\nSwipe through \u2193\n\nP.S: Want to implement the same system? Connect with our team on earleads(.)com",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7424145228812521472/",
+    "author": {
+     "name": "Othmane Khadri",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/othmane-khadri-b48162236",
+     "image": "https://ez4cast.s3.amazonaws.com/linkedinProfilePictures/ACoAADrBZegB0cqWsSrghWwl1nFOzsh_goKAL7w.jpg",
+     "followers_count": 12561
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 62,
+     "comments": 20,
+     "shares": 6
+    },
+    "published_at": "2026-02-02T17:42:36.497Z"
+   },
+   {
+    "content": "I just filled a GTM Engineer role in London in under a week.\n\nTo find the one, I built a shortlist of 5+ GTMEs.\n\n\u2192 Good fit. \n\n\u2192 Reasonable fee.\n\n\u2192 Part time. \n\n\u2192 Fractional. \n\n\u2192 Full time.\n\nEvery one of them was strong.\n\nThey just didn't get picked this time.\n\nSo now I'm sitting on a list of killer RevOps & GTM Engineer hires who are actively open.\n\nThe kind of GTME who is genuinely fluent in:\n\n\u2192 Clay\n\u2192 n8n\n\u2192 Claude Code\n\nIf you're hiring for exactly this, don't start your search from scratch.\n\nDM me the word \"hiring\" and I'll share a few profiles for you to consider.\n\nThat's it. No fee. Just want to make the most of the candidates I found.\n\nPS: If you want to become a killer GTM Engineer - join the waitlist for Unlock GTME launching next week: https://lnkd.in/ey5n7Kzs",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7480230325747568642/",
+    "author": {
+     "name": "\u2600\ufe0f Tim Yakubson",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/timyakubson",
+     "image": "https://media.licdn.com/dms/image/D4E03AQEwF1VNjuh7LA/profile-displayphoto-shrink_800_800/0/1685217563899?e=1726704000&v=beta&t=pjIICQCFVZtC0tpBgFiQYZWM5me0LGtyTkocWhMAebw",
+     "followers_count": 22907
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 50,
+     "comments": 9,
+     "shares": 0
+    },
+    "published_at": "2026-07-07T12:04:45.617Z"
+   },
+   {
+    "content": "GTM Engineer is the hottest role in tech sales. We ramped up 100+.\n\nToday, we\u2019re launching a marketplace to help you hire them.\n\nNow there's a reason why this role has exploded over the last 2 years:\n\nA single strategic GTM Engineer can replace 5+ extra hires by owning the full data lifecycle:\n\n- Data Aggregation: pulling signals from CRMs, intent data, databases, and 5+ sources\n- Data Enrichment: filtering, scoring, and qualifying leads with AI agents and waterfall enrichments\n- Data Activation: turning all of it into pipeline through outbound, RevOps, content & ads\n\nThe best ones master tools like: Clay, Apify, Claude Code, Relevance AI, lemlist, Instantly.ai, Expandi, PredictLeads, Common Room, Attio, AirOps... stitching them together into workflows that outperform entire teams.\n\nThe problem? Finding these people is still surprisingly hard.\n\nCompanies come to us every week looking to hire the kind of GTM talent we\u2019ve built at ColdIQ. \n\nBut they don\u2019t know where to start. \n\nMeanwhile, talented operators are looking for their next opportunity in a space that\u2019s evolving fast.\n\nSo we built something to fix that: \n\u2192 A dedicated talent marketplace for GTM roles.\n\nThis isn\u2019t a typical hiring agency. \n\nOur marketplace is integrated directly with ColdIQ, which means we\u2019re already plugged into a network of world-class GTM operators. \n\nWe know who\u2019s out there, what they\u2019re good at, and what they\u2019re looking for.\n\nWhether you\u2019re hiring or exploring your next role... the process starts the same way.\n\nP.S: Interested in hiring or getting hired? \nLink to the form is in the comments \ud83d\udc47",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427664671446331393/",
+    "author": {
+     "name": "Michel Lieben \ud83e\udde0",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/michel-lieben",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABz69VcBRJaBY9RjHepUO_eOzgx7ou7WMl8.jpg",
+     "followers_count": 66139
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 282,
+     "comments": 112,
+     "shares": 0
+    },
+    "published_at": "2026-02-12T10:47:37.009Z"
+   },
+   {
+    "content": "GTM Engineer is the hottest role in tech sales. We ramped up 100+.\n\nToday, we\u2019re launching a marketplace to help you hire them.\n\nNow there's a reason why this role has exploded over the last 2 years:\n\nA single strategic GTM Engineer can replace 5+ extra hires by owning the full data lifecycle:\n\n- Data Aggregation: pulling signals from CRMs, intent data, databases, and 5+ sources\n- Data Enrichment: filtering, scoring, and qualifying leads with AI agents and waterfall enrichments\n- Data Activation: turning all of it into pipeline through outbound, RevOps, content & ads\n\nThe best ones master tools like: Clay, Apify, Claude Code, Relevance AI, lemlist, Instantly.ai, Expandi, PredictLeads, Common Room, Attio, AirOps... stitching them together into workflows that outperform entire teams.\n\nThe problem? Finding these people is still surprisingly hard.\n\nCompanies come to us every week looking to hire the kind of GTM talent we\u2019ve built at ColdIQ. \n\nBut they don\u2019t know where to start. \n\nMeanwhile, talented operators are looking for their next opportunity in a space that\u2019s evolving fast.\n\nSo we built something to fix that: \n\u2192 A dedicated talent marketplace for GTM roles.\n\nThis isn\u2019t a typical hiring agency. \n\nOur marketplace is integrated directly with ColdIQ, which means we\u2019re already plugged into a network of world-class GTM operators. \n\nWe know who\u2019s out there, what they\u2019re good at, and what they\u2019re looking for.\n\nWhether you\u2019re hiring or exploring your next role... the process starts the same way.\n\nP.S: Interested in hiring or getting hired? \nLink to the form is in the comments \ud83d\udc47",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427978044897738753/",
+    "author": {
+     "name": "Michel Lieben \ud83e\udde0",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/michel-lieben",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABz69VcBRJaBY9RjHepUO_eOzgx7ou7WMl8.jpg",
+     "followers_count": 66139
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 272,
+     "comments": 110,
+     "shares": 7
+    },
+    "published_at": "2026-02-13T07:32:51.062Z"
+   },
+   {
+    "content": "Vercel replaced a 10 person sales team with 1 GTM engineer. \n\nSteps to become a wizard at GTM engineering (highest paid role of 2027): \n\n1/ Open Claude code\n\n2/ Have it run deep research on your website, your customers, and your top competitors.\n\n3/ Ask it for the best GTM workflows to build first: lead lists, enrichment, outbound campaigns.\n\n4/ Drop those prompts into Origami, or build the workflows by hand in Clay.\n\n5/ Watch revenue follow.\n\nThat's the playbook. \n\nOne engineer plus a few sharp agents now does the work that used to take 10, and the gap only widens from here.\n\nThe next great GTM hire isn't a rep. \n\nIt's someone who can build this.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7466189036303474688/",
+    "author": {
+     "name": "Finn Mallery",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/finnmallery",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACiYRjsB5_BToSbNjEDJbSqmZwGBkfsrksQ.jpg",
+     "followers_count": 25825
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 134,
+     "comments": 21,
+     "shares": 2
+    },
+    "published_at": "2026-05-29T18:09:41.339Z"
+   },
+   {
+    "content": "The hottest orgs in the world are hiring GTM Engineers for $150-$250K/year\n\nHere's how to become one (after ramping up 100+):\n\nFirst, understand why this role exploded:\n\nA good GTM Engineer can replace 5+ people by owning the entire data lifecycle:\n\n- pulling signals from CRM, internal data & intent sources\n- scoring, segmenting & enriching with AI agents\n- orchestrating the above through outbound.\n\nAfter 100s of interviews, I've seen that the ones getting hired are the ones able to build end-to-end machines.\n\nThat is: systems that find, score, & warm accounts.\nBonus point if they can prove their work turned into measurable revenue.\n\nHere are the 4 plays I'd master before everything else:\n\n1. Proper TAM mapping\n\n> Turn your total addressable market into a precise list of accounts & people.\n> Score the entire list with 4-6 relevant signals so your team knows which targets to priorize.\n> You can do so w/ tools such as: Apollo.io, Prospeo, GetLeads, FullEnrich, PredictLeads, Explorium & ColdIQ's MCP\n\n2. Context mining\n\n> Centralize & enrich all your existing data.\n> That is data from your CRM (e.g: folk), your meeting app (e.g: Claap), results from your outreach campaigns (inside Instantly.ai / lemlist / Expandi).\n> Uncover patterns from your best clients to guide your next campaigns.\n\n3. Account Research\n\n> Get agents to deep search individual accounts\n> Look at website, LinkedIn, 10-K, jobs, news, tech stack\n> Get a full picture of the accounts your team is trying to win\n\n4. Outbound\n\n> If you can generate leads via outbound, you'll never struggle to find a job.\n\nAnd... if you're looking for your next role\nHere are some listings worth checking out:\n\n- Cresta - $150-230K (remote US)\n- Profound - $130-200K (NYC)\n- Conversion - $150-250K (SF)\n- Handshake - $156-195K (SF)\n- Glimpse - $140-$180K (NYC)\n- Sierra - $150-230K (SF)\n- Finix - $140-180K (SF)\n- HUD - $120-170K (SF)\n\nP.S: Who's getting started with GTM Engineering this year?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7503405193321963521/",
+    "author": {
+     "name": "Michel Lieben \ud83e\udde0",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/michel-lieben",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABz69VcBRJaBY9RjHepUO_eOzgx7ou7WMl8.jpg",
+     "followers_count": 80376
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 161,
+     "comments": 104,
+     "shares": 11
+    },
+    "published_at": "2026-09-09T10:53:24.615Z"
+   },
+   {
+    "content": "Last year I hired 4 GTM engineers off one question: \"how good are you in Clay?\"\n\nThree of them couldn't tell me what pain the buyer actually felt.\n\nThey'd build a 12-table waterfall in 20 minutes. Beautiful stuff. And then go quiet when I asked the only question that matters: why would this campaign land?\n\nNo idea. The product, the market, the actual human on the other end of the email - blank. That's on me. I qualified for the wrong thing.\n\nAnd hiring for GTM engineers is super difficult.\n\nClay is a tool. A brilliant one. But a kid can learn the interface in a weekend now, and Claude Code is eating half the manual work anyway. The waterfall isn't the moat. The moat is whether you understand the market well enough to know why someone would reply.\n\nWe re-hired the role with one filter: research depth. Show me you can sit with a product you've never seen and tell me who's hurting and why.\n\nDifferent agency now. Genuinely.\n\nIf you're hiring GTM engineers on tool speed in 2026, you're hiring builders who can't tell you what they're building or problem they're solving for. Also - pay peanuts, get monkeys.\n\nWhat are you actually filtering for when you hire GTMEs?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7466039382756753408/",
+    "author": {
+     "name": "Emil J\u00f8rgensen",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/emil-j\u00f8rgensen-7605a020b",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADVNWjgBTRcPRKpPVdw6znqOAnYiS84-U2Q.jpg",
+     "followers_count": 6716
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 75,
+     "comments": 21,
+     "shares": 0
+    },
+    "published_at": "2026-05-29T08:15:01.153Z"
+   }
+  ],
+  "meta": {
+   "request_id": "req_pVaPthcprCU",
+   "api_version": "v1",
+   "has_more": true,
+   "next_cursor": "eyJvZmZzZXQiOjIwfQ"
+  }
+ }
+}

@@ -1,0 +1,89 @@
+job: customer-relationships-described
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: usecase-detoxi-partnerships
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+  candidate_segment: usecase-detoxi-partnerships
+execution_attempt: attempt-000043
+status: partial
+result:
+  coverage: "Candidate segment usecase-detoxi-partnerships rests on one customer story headline (claim 19). No claim describes an interaction between Secfix and detoxi. The three items below come from company-wide statements (claims 1, 2, 4, 10, 17) applied to this candidate by inference. Self-service, communities and co-creation have no evidence at all. The inventory is incomplete, not confirmed complete."
+  items:
+    - item_key: relationship-personal-assistance-book-demo
+      text: "Before purchase: the homepage exposes a book-demo route (claim 2, company-wide, observed as words on the page). Inferred relationship type is personal assistance, on the premise that a demo booking leads to a human conversation, which the claim does not state. Inference rule: a demo route is a sales conversation start. Whether detoxi used this route is not stated; the headline in claim 19 does not describe how detoxi began."
+      answer_type: inferred
+      claim_numbers:
+        - 2
+        - 19
+      outcome_references:
+        - job: customer-segments-named
+          run_item_key: company
+          result_item_key: usecase-detoxi-partnerships
+          study_version: secfix-pilot-2026-11-30
+      relationship_type: personal assistance
+      stage: before purchase
+      candidate_segment: usecase-detoxi-partnerships
+      scope_note: company-wide statement, not segment-specific; application to detoxi is inferred
+    - item_key: relationship-personal-assistance-expert-guidance
+      text: "During purchase and after: Secfix claims dedicated experts paired with the automation (claims 1, 10) and guidance from kickoff to certificate (claim 17). Mapped to personal assistance. Whether the experts are assigned to one customer (dedicated personal assistance) is not stated, so that type is left unresolved. The detoxi headline (claim 19) concerns ISO 27001 certification, which matches the certification path in claim 17, but the story text was not read, so applying this to detoxi is an inference."
+      answer_type: inferred
+      claim_numbers:
+        - 1
+        - 10
+        - 17
+        - 19
+      outcome_references:
+        - job: customer-segments-named
+          run_item_key: company
+          result_item_key: usecase-detoxi-partnerships
+          study_version: secfix-pilot-2026-11-30
+      relationship_type: personal assistance
+      stage: during
+      candidate_segment: usecase-detoxi-partnerships
+      scope_note: company-wide company assertion; dedicated personal assistance unresolved; application to detoxi is inferred
+    - item_key: relationship-automated-services-platform
+      text: "During: Secfix says it automates ISO 27001, NIS2 and GDPR compliance (claim 1) and lists an automated checklist feature (claim 4). Mapped to automated services. Inference rule: a company-stated automation feature is an automated service relationship. Company assertion only; use by detoxi is not stated."
+      answer_type: inferred
+      claim_numbers:
+        - 1
+        - 4
+        - 19
+      outcome_references:
+        - job: customer-segments-named
+          run_item_key: company
+          result_item_key: usecase-detoxi-partnerships
+          study_version: secfix-pilot-2026-11-30
+      relationship_type: automated services
+      stage: during
+      candidate_segment: usecase-detoxi-partnerships
+      scope_note: company-wide company assertion; application to detoxi is inferred
+  claim_numbers:
+    - 1
+    - 2
+    - 4
+    - 10
+    - 17
+    - 19
+  outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: usecase-detoxi-partnerships
+      study_version: secfix-pilot-2026-11-30
+reasoning: "Bound to the detoxi partnerships candidate (claim 19, headline only, customer role unresolved). Searched all 25 claims for documented interactions before, during and after purchase. No claim documents a segment-specific interaction. Company-wide claims 2 (book a demo), 1, 10 and 17 (dedicated experts, kickoff to certificate) and 4 (automated checklist) map to the definition types personal assistance and automated services. Each mapping is inferred because the link from a company-wide statement to this customer is not evidenced. Types with no evidence (self-service, communities, co-creation, dedicated personal assistance) are not listed and not ruled out. After-purchase stage has no evidence: claim 19 is a published story, not a described interaction. No servicing cost or stickiness is inferred."
+limits:
+  - The detoxi story text was not read; only the headline (claim 19) exists, so no segment-specific interaction is documented.
+  - All three items apply company-wide wording to this candidate by inference.
+  - Whether experts are assigned to individual customers is not stated, so dedicated personal assistance is unresolved.
+  - The pricing page was inaccessible, so a self-service purchase route is neither seen nor ruled out.
+  - Servicing cost and customer retention are not inferred from any relationship label.
+research_requests:
+  - missing_fact: Full detoxi story text showing how detoxi and Secfix interacted before, during and after purchase
+    source_sought: the detoxi story page on the Secfix customers section and any detoxi-side statement
+    affected_decision: whether the three inferred relationship types hold for this candidate and whether any after-purchase type exists
+    stop_condition: story text read, or documented absence of interaction detail
+  - missing_fact: Whether Secfix experts are assigned to individual customers and how a customer first starts, including pricing page purchase route
+    source_sought: Secfix pricing page by a retrievable route, product pages and onboarding descriptions
+    affected_decision: personal assistance versus dedicated personal assistance, and presence of self-service
+    stop_condition: assignment wording read, or documented absence on the pages checked

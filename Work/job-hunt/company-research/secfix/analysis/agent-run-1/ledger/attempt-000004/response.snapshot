@@ -1,0 +1,94 @@
+job: unknowns-listed
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000004
+status: partial
+result:
+  coverage: "Incomplete. Only the six slots in the research log are listed. The fixed forty-two-slot library is not in the packet and the log states this was a diagnostic direct read, not a completed research run, so the remaining slots cannot be listed one by one."
+  items:
+    - item_key: slot-website-and-product-pages
+      text: "Homepage read and saved. Found: offer description, demo route, feature list and integration names, all as company wording."
+      answer_type: observed
+      claim_numbers: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+      outcome_references: []
+      slot: website-and-product-pages
+      queries_run: [diagnostic-direct-read]
+      searches: "none; one direct page read of https://www.secfix.com/"
+      kind_of_unknown: found
+    - item_key: slot-about-page
+      text: "About page read and saved. Found: offer description, start year, leaders, funding claim, team size and guidance claim, all as company wording."
+      answer_type: observed
+      claim_numbers: [10, 11, 12, 13, 14, 15, 16, 17]
+      outcome_references: []
+      slot: about-page
+      queries_run: [diagnostic-direct-read]
+      searches: "none; one direct page read of https://www.secfix.com/about-us"
+      kind_of_unknown: found
+    - item_key: slot-testimonials
+      text: "Customers page read and saved, but only three story headlines were used. Partly found: no story text and no customer-side statement was read."
+      answer_type: observed
+      claim_numbers: [18, 19, 20]
+      outcome_references: []
+      slot: testimonials
+      queries_run: [diagnostic-direct-read]
+      searches: "none; one direct page read of https://www.secfix.com/customers"
+      kind_of_unknown: partly found
+    - item_key: slot-stated-customers-and-icp
+      text: "Mid-market solution page read and saved. Partly found: marketing statements about use are present, but no named customer list or ideal customer description was extracted."
+      answer_type: observed
+      claim_numbers: [21, 22, 23, 24]
+      outcome_references: []
+      slot: stated-customers-and-icp
+      queries_run: [diagnostic-direct-read]
+      searches: "none; one direct page read of https://www.secfix.com/solutions/mid-market"
+      kind_of_unknown: partly found
+    - item_key: slot-job-posting
+      text: "Employer job page was opened but returned only a script-required notice. Partly found: the page exists but no role content, date or application route was read. This is unreadable, not closed."
+      answer_type: observed
+      claim_numbers: [25]
+      outcome_references: []
+      slot: job-posting
+      queries_run: [diagnostic-direct-read]
+      searches: "none; one direct page read of the Ashby role link"
+      kind_of_unknown: inaccessible
+    - item_key: slot-pricing
+      text: "A direct read of the pricing page failed. Inaccessible: this does not show whether pricing is public or contact-sales only."
+      answer_type: observed
+      claim_numbers: []
+      outcome_references:
+        - {job: claim-answer-types, run_item_key: company, result_item_key: null, study_version: secfix-pilot-2026-11-30}
+      slot: pricing
+      queries_run: [diagnostic-direct-read]
+      searches: "none; one direct page read of https://www.secfix.com/pricing, retrieval inaccessible"
+      kind_of_unknown: inaccessible
+    - item_key: slot-remaining-library-slots
+      text: "No other slot has a logged query or slot result (slot_results is empty). Their state is not searched, not 'not public'. Which of them apply to Secfix cannot be decided here because the fixed slot list is not in the packet."
+      answer_type: observed
+      claim_numbers: []
+      outcome_references:
+        - {job: claim-answer-types, run_item_key: company, result_item_key: null, study_version: secfix-pilot-2026-11-30}
+      slot: all remaining fixed research slots (not enumerable from the packet)
+      queries_run: []
+      searches: "none logged"
+      kind_of_unknown: not searched
+claim_numbers: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+outcome_references:
+  - {job: claim-answer-types, run_item_key: company, result_item_key: null, study_version: secfix-pilot-2026-11-30}
+reasoning: "Test: compare each logged slot with its logged query and result. The log holds six direct reads under one query id, no search queries and an empty slot_results list. Slots with usable saved content are found or partly found; the two failed or script-only reads are inaccessible; everything else is not searched. Not public is not used anywhere, because no slot was searched with the library query order, and two or fewer reads never establish absence. Strongest limit: the fixed slot list and its query order are absent from the packet, so applicability of the remaining slots is unresolved."
+limits:
+  - "Coverage is incomplete; this list is not the full forty-two-slot gap list."
+  - "No not applicable slot is asserted because no applicability reason is in the packet."
+  - "Pricing and the job posting are access failures, not evidence of contact-sales pricing or role closure."
+research_requests:
+  - missing_fact: "The fixed research slot list with its query order and absence conditions"
+    source_sought: "the research query library"
+    affected_decision: "which remaining slots are not searched versus not applicable"
+    stop_condition: "every applicable slot has a state, query references and access limits"
+  - missing_fact: "Rendered job posting, pricing page and customer story text"
+    source_sought: "rendered Ashby posting, pricing page, full story pages"
+    affected_decision: "moving inaccessible and partly found slots to found or searched without result"
+    stop_condition: "page content read, or documented absence after the library queries"

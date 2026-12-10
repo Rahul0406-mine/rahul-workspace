@@ -1,0 +1,66 @@
+{
+ "query": "consulting url:x.com/i/article min_faves:150",
+ "when": "2026-12-09T21:13:29",
+ "items": [
+  {
+   "url": "https://x.com/michael_dng/status/2129848309829521597",
+   "links": [
+    "https://x.com/michael_dng/status/2129848309829521597",
+    "https://x.com/michael_dng/status/2129848309829521597/analytics"
+   ],
+   "text": "Michael\n@michael_dng\n\u00b7\nDec 7\n Article\nThe Principles of Getting Attention\nYou've probably seen 1,000 posts teaching you how to go viral, how to get attention to your product\nEach post teaches you a di",
+   "metrics": "15 replies, 60 reposts, 376 likes, 1176 bookmarks, 100487 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/PaulKlayVC/status/2130079456899252582",
+   "links": [
+    "https://x.com/PaulKlayVC/status/2130079456899252582",
+    "https://x.com/PaulKlayVC/status/2130079456899252582/analytics"
+   ],
+   "text": "Paul Klay\n@PaulKlayVC\n\u00b7\nDec 8\n Article\nhow to become dangerously good at research (16 golden rules) \nyes, you can just paste this into your AI agent and it will become much better at research, but i'd",
+   "metrics": "42 replies, 381 reposts, 3167 likes, 6421 bookmarks, 257627 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/kimiabuilds/status/2129561579238858936",
+   "links": [
+    "https://x.com/kimiabuilds/status/2129561579238858936",
+    "https://x.com/kimiabuilds/status/2129561579238858936/analytics"
+   ],
+   "text": "Kimia\n@kimiabuilds\n\u00b7\nDec 6\n Article\nHow to future-proof your income (the most valuable skill in 2027)\nOver the last 5 years, I've helped scale a digital business from zero to millions.\nIt's taught me ",
+   "metrics": "9 replies, 37 reposts, 263 likes, 534 bookmarks, 41305 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/milesdeutscher/status/2130329068696731656",
+   "links": [
+    "https://x.com/milesdeutscher/status/2130329068696731656",
+    "https://x.com/milesdeutscher/status/2130329068696731656/analytics"
+   ],
+   "text": "Miles Deutscher\n@milesdeutscher\n\u00b7\n23h\n Article\nI Made 8 Figures at 24. Here's How I'd Do It Again in 2027 (practical advice)\nIf you're young, ambitious, and know you want more out of life, but haven't",
+   "metrics": "22 replies, 84 reposts, 505 likes, 1179 bookmarks, 140770 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/CernBasher/status/2129939647430090856",
+   "links": [
+    "https://x.com/CernBasher/status/2129939647430090856",
+    "https://x.com/CernBasher/status/2129939647430090856/analytics"
+   ],
+   "text": "Cern Basher\n@CernBasher\n\u00b7\nDec 7\n Article\nTesla and SpaceX: Did We Just Sacrifice Trillions Over a Fraction? \nWhy the termination of merger talks may create an opportunity for Elon Musk to reenter the ",
+   "metrics": "87 replies, 74 reposts, 495 likes, 180 bookmarks, 65068 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/LizHollowe4pp/status/2129991814824300883",
+   "links": [
+    "https://x.com/LizHollowe4pp/status/2129991814824300883",
+    "https://x.com/LizHollowe4pp/status/2129991814824300883/analytics"
+   ],
+   "text": "Liz Hollowell \n@LizHollowe4pp\n\u00b7\nDec 7\n Article\nQatar Just Showed Its Hand. Is It Too Late?\nPart I \u2014 From American Universities to Your Child's Classroom\nFor years, we've been hearing about the billion",
+   "metrics": "84 replies, 66 reposts, 1365 likes, 4 bookmarks, 71807 views",
+   "card": null
+  }
+ ]
+}

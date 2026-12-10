@@ -1,0 +1,36 @@
+job: open-roles-listed
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000016
+status: not enough evidence
+result:
+  coverage: "Incomplete. One employer role link was logged and its page was unreadable. The employer job board listing page was not read, so the full set of open roles is unknown. Zero roles are confirmed open and zero are confirmed closed."
+  items:
+    - item_key: role-ashby-59670476
+      text: "One employer role link is logged. The retrieved page returned only a script-required notice, so title, team, workplace, apply route and openness are all unknown. This is an unreadable page, not a closure."
+      answer_type: observed
+      claim_numbers: [25]
+      outcome_references: []
+      team: null
+      workplace: null
+      date_seen: "2026-11-30"
+      link: "https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf"
+      date_closed: null
+      state: "listing link logged; page unreadable (script shell); apply route not verified; not marked closed"
+claim_numbers: [25]
+outcome_references:
+  - {job: claim-answer-types, run_item_key: company, result_item_key: null, study_version: secfix-pilot-2026-11-30}
+reasoning: "Test: inventory role evidence with source, date and exact status, keeping listing, apply route, closure and unreadable states apart. Claim 25 shows the logged employer page rendered only a script notice. That keeps this role as an uncertain, previously known role to recheck, per the rule that a missing or unreadable page does not prove closure. No other role evidence exists, and the job board index was not read."
+limits:
+  - "The result keeps the uncertain role although the shape backup would also allow an empty list; the method says to preserve uncertain roles."
+  - "Listing presence would not certify active hiring intent; this is not a hiring judgment."
+  - "The role title, team and location were not visible, so no fit statement is possible."
+research_requests:
+  - missing_fact: "Rendered content of the Ashby role and the employer job board listing with all open roles"
+    source_sought: "rendered Ashby posting, Secfix careers page"
+    affected_decision: "which roles are open, their apply route, and whether this role is open or closed"
+    stop_condition: "role text and board listing read, or confirmed closure notice"

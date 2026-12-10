@@ -1,0 +1,77 @@
+company: Secfix
+mode: diagnostic
+placeholders:
+  company: Secfix
+  website_url: https://www.secfix.com/
+  domain: secfix.com
+links:
+- url: https://www.secfix.com/
+  label: homepage
+  slot: website-and-product-pages
+  query_id: diagnostic-direct-read
+  query_text: Direct URL read for diagnostic pilot; no library search claimed
+  kind: website
+  speaker: Secfix
+  retrieval: opened and read
+  retrieved: '2026-11-30T18:59:52'
+  useful: 'yes'
+  note: Saved actual page HTML; selected passages checked by main session.
+- url: https://www.secfix.com/about-us
+  label: about
+  slot: about-page
+  query_id: diagnostic-direct-read
+  query_text: Direct URL read for diagnostic pilot; no library search claimed
+  kind: website
+  speaker: Secfix
+  retrieval: opened and read
+  retrieved: '2026-11-30T18:59:52'
+  useful: 'yes'
+  note: Saved actual page HTML; selected passages checked by main session.
+- url: https://www.secfix.com/customers
+  label: customers
+  slot: testimonials
+  query_id: diagnostic-direct-read
+  query_text: Direct URL read for diagnostic pilot; no library search claimed
+  kind: website
+  speaker: Secfix
+  retrieval: opened and read
+  retrieved: '2026-11-30T18:59:52'
+  useful: 'yes'
+  note: Saved actual page HTML; selected passages checked by main session.
+- url: https://www.secfix.com/solutions/mid-market
+  label: mid-market
+  slot: stated-customers-and-icp
+  query_id: diagnostic-direct-read
+  query_text: Direct URL read for diagnostic pilot; no library search claimed
+  kind: website
+  speaker: Secfix
+  retrieval: opened and read
+  retrieved: '2026-11-30T18:59:52'
+  useful: 'yes'
+  note: Saved actual page HTML; selected passages checked by main session.
+- url: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+  label: role
+  slot: job-posting
+  query_id: diagnostic-direct-read
+  query_text: Direct URL read for diagnostic pilot; no library search claimed
+  kind: posting
+  speaker: Secfix
+  retrieval: opened and read
+  retrieved: '2026-11-30T18:59:52'
+  useful: 'no'
+  note: Script shell only; current role details and application route not verified.
+- url: https://www.secfix.com/pricing
+  label: pricing access attempt
+  slot: pricing
+  query_id: diagnostic-direct-read
+  query_text: Direct URL read, no search claimed
+  kind: website
+  speaker: Secfix
+  retrieval: inaccessible
+  retrieved: '2026-11-30T18:59:52'
+  useful: 'no'
+  note: Web retrieval failed; not evidence of contact-sales pricing.
+slot_results: []
+limits:
+- This direct-source pilot is not a completed forty-two-slot research run. No search query or successful research gate is
+  invented.

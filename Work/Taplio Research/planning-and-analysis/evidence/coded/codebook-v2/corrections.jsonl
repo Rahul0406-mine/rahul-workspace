@@ -1,0 +1,10 @@
+{"post_identity": "45a712607e7a", "field": "final_labels.call_to_action", "old_value": "none", "new_value": "comment_for_file", "reason": "Tail reread: Drop \"LIST\" in the comments and I'll send it over in full resolution."}
+{"post_identity": "45a712607e7a", "field": "final_labels.flags", "old_value": [], "new_value": ["comment_gated"], "reason": "Keyword in comments gets a file."}
+{"post_identity": "45a712607e7a", "field": "final_labels.copyable_asset", "old_value": "unknown", "new_value": "yes", "reason": "A breakdown of data sources is offered as a file."}
+{"post_identity": "45a712607e7a", "field": "format_cue", "old_value": null, "new_value": "full resolution", "reason": "Text hints at an image; format stays unknown."}
+{"post_identity": "45a712607e7a", "field": "spans.cta", "old_value": null, "new_value": "Drop \"LIST\" in the comments and I'll send it over in full resolution.", "reason": "Exact span from the tail."}
+{"post_identity": "45a712607e7a", "field": "final_labels.proof_type", "old_value": "none", "new_value": "none", "reason": "Unchanged after tail reread: no measured result of the author's work."}
+{"post_identity": "48d2f3815a15", "field": "final_labels.call_to_action", "old_value": "none", "new_value": "comment_for_file", "reason": "Tail reread: Comment \"System\" below and DM me \"System\" if you want the video; comment is the first named step."}
+{"post_identity": "48d2f3815a15", "field": "final_labels.flags", "old_value": ["promotion"], "new_value": ["promotion", "comment_gated"], "reason": "Keyword in comments gets a video."}
+{"post_identity": "48d2f3815a15", "field": "final_labels.copyable_asset", "old_value": "no", "new_value": "yes", "reason": "A step by step video is offered."}
+{"post_identity": "48d2f3815a15", "field": "spans.cta", "old_value": null, "new_value": "Comment \"System\" below and DM me “System” if you want the video.", "reason": "Exact span from the tail."}

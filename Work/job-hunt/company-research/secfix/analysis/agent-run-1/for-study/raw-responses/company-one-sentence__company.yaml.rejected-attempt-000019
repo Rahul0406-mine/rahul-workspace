@@ -1,0 +1,69 @@
+job: company-one-sentence
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000019
+status: partial
+result:
+  sentence: "Secfix says it offers compliance automation for ISO 27001, NIS2 and GDPR, paired with dedicated experts; the intended buyer is not stated in the evidence."
+  proposition_trace:
+    - proposition: "Secfix offers compliance automation covering ISO 27001, NIS2 and GDPR, paired with dedicated experts"
+      answer_type: claimed
+      claim_numbers:
+        - 1
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-1
+          study_version: secfix-pilot-2026-11-30
+      note: "Company assertion from the homepage; the offer was not inspected. The word says carries the attribution."
+    - proposition: "The offer combines a platform with an expert team"
+      answer_type: claimed
+      claim_numbers:
+        - 10
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-10
+          study_version: secfix-pilot-2026-11-30
+      note: "Supports the paired-with-experts wording; self-description."
+    - proposition: "The intended buyer is not stated in the evidence"
+      answer_type: not public from the sources checked
+      claim_numbers: []
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: null
+          study_version: secfix-pilot-2026-11-30
+      note: "No claim names a buyer. Claim 24 lists functions inside a customer organization (compliance, IT, quality management, legal, human resources, management) as marketing wording, which does not identify the buyer."
+claim_numbers:
+  - 1
+  - 10
+  - 24
+outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-1
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-10
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-24
+    study_version: secfix-pilot-2026-11-30
+reasoning: "Offer: claims 1 and 10 give the offer in the company's own words, automation of named frameworks paired with experts. Both are company assertions, so the sentence opens with Secfix says. Buyer: no claim states who buys. The mid-market page address appears in claims 21 to 24 sources, but no quoted passage names a customer segment, so naming one would be a polished guess. The sentence therefore states the buyer gap instead of filling it. Customer outcome: claims 18 to 20 are headline-only customer stories and were left out as promotional. The sentence has 25 words. Status is partial because the offer is supported as claimed but the buyer half of the required statement is missing."
+limits:
+  - "All evidence is Secfix self-description; nothing is independently verified."
+  - "Buyer or customer segment is not stated in any logged claim."
+  - "The sentence is a claim about what Secfix says it offers, not a verified description of what it sells."
+  - "Diagnostic direct read of five pages; the pricing page was inaccessible, so how the offer is sold is unknown."
+research_requests:
+  - missing_fact: "Who Secfix names as its intended buyer (company size, role, industry)"
+    source_sought: "text of the mid-market solutions page and other solutions or customers pages, read in full with the segment wording quoted"
+    affected_decision: "whether the sentence can name the buyer instead of stating the gap"
+    stop_condition: "a quoted segment statement read, or documented absence of any stated buyer"

@@ -1,2278 +1,651 @@
 ---
-generated: 2026-11-21T04:40
+generated: 2026-12-10T20:27
 ---
 # Timeline: what changed, by day
 
 Newest day first. Each chat lists its files by folder with the time of the first write. Made by `.machine/scripts/changed.py --md`; ask Claude to refresh it.
 
-## 2026-11-21
+## 2026-12-10
 
-### 2026-11-21-singing-take-review (off-scope), 00:36 to 00:58, 1 files
-- `.machine/chats/2026-11-21-singing-take-review/`
-  - 00:36 `state.yaml` (Edit/Write, x3, last 00:58)
+### 2026-12-10-brand-video-transcripts (content-creation), 19:14 to 19:19, 4 files
+- `Work/content-creation/brand-library/clean/`
+  - 19:14 `alex-hormozi-build-a-personal-brand-in-2027.md` (Write, once)
+  - 19:14 `joanna-wiebe-psychology-of-a-personal-brand.md` (Write, once)
+  - 19:15 `dan-koe-better-personal-brand-than-99-percent.md` (Write, once)
+  - 19:19 `caleb-ralston-personal-brand-full-course.md` (Write, once)
 
-### 2026-11-21-kdenlive-video-editing-setup (content-creation), 01:45 to 01:57, 2 files
-- `./`
-  - 01:57 `HANDOFF.md` (Edit, once)
-- `.machine/chats/2026-11-21-2b5e6407/`
-  - 01:45 `session.yaml` (Edit, once)
+### 2026-12-10-video-transcripts-seven (content-creation), 19:35 to 19:38, 6 files
+- `Work/content-creation/brand-library/clean/`
+  - 19:35 `diandra-escobar-optimize-your-linkedin-profile.md` (Write, once)
+  - 19:35 `diandra-escobar-growing-on-linkedin-is-this-simple.md` (Write, once)
+  - 19:35 `diandra-escobar-grow-your-linkedin-fast.md` (Write, once)
+  - 19:35 `diandra-escobar-131-viral-linkedin-hooks.md` (Write, once)
+  - 19:35 `chris-do-build-an-unforgettable-personal-brand.md` (Write, once)
+  - 19:38 `albert-olgaard-personal-brand-with-ai-full-course.md` (Write, once)
 
-### 2026-11-21-orca-usage-review (workspace), 02:04 to 02:31, 5 files
-- `./`
-  - 02:09 `HANDOFF.md` (Edit, once)
-- `.machine/chats/2026-11-21-orca-usage-review/`
-  - 02:04 `session.yaml` (Edit, once)
-  - 02:08 `plan-adopt-orca-features.md` (Write, once)
-  - 02:31 `plan-root-tidy.md` (Write, once)
+### 2026-12-10-prompt-harness-audits (workspace), 20:25 to 20:25, 2 files
+- `.machine/chats/2026-12-10-prompt-harness-audits/`
+  - 20:25 `prompt-audit.md` (Write, once)
+  - 20:25 `harness-audit.md` (Edit/Write, x2, last 20:25)
+
+### no chat logged it (shell or other tool), 302 files
+- `./` 1 files, 20:26 to 20:26
+- `.agents/skills/source-command-lets-continue/` 1 files, 20:26 to 20:26
+- `.agents/skills/source-command-week-check/` 1 files, 20:26 to 20:26
+- `.agents/skills/source-command-wrap-up/` 1 files, 20:26 to 20:26
+- `.claude/` 2 files, 20:26 to 20:26
+- `.claude/agents/` 2 files, 20:26 to 20:26
+- `.claude/commands/` 3 files, 20:26 to 20:26
+- `.claude/docs/` 1 files, 20:26 to 20:26
+- `.claude/harness/` 1 files, 20:26 to 20:26
+- `.claude/skills/caveman/` 1 files, 20:26 to 20:26
+- `.claude/skills/de-slop/` 1 files, 20:26 to 20:26
+- `.claude/skills/study/` 1 files, 20:26 to 20:26
+- `.codex/agents/` 2 files, 20:26 to 20:26
+- `.machine/` 5 files, 19:30 to 20:27
+- `.machine/Building/brand-video-transcripts/` 6 files, 19:07 to 19:15
+- `.machine/Building/brand-video-transcripts/clean/` 4 files, 19:15 to 19:21
+- `.machine/Building/hiring-people-posts/` 5 files, 19:32 to 19:37
+- `.machine/Building/lead-magnet-workbook/` 2 files, 18:12 to 18:12
+- `Brain/MACHINE/` 1 files, 20:22 to 20:22
+- `Work/content-creation/brand-library/raw/` 19 files, 01:03 to 19:33
+- `Work/content-creation/brand-library/transcripts/` 11 files, 19:07 to 19:34
+- `Work/content-creation/lead-magnets/` 1 files, 18:12 to 18:12
+- `Work/content-creation/visual-library/gtm/` 177 files, 00:00 to 02:28
+- `Work/job-hunt/hiring-demand/` 6 files, 19:28 to 19:37
+- `Work/job-hunt/hiring-demand/raw/` 46 files, 19:06 to 19:29
+- `Work/job-hunt/hiring-managers/` 1 files, 18:29 to 18:29
+
+## 2026-12-09
+
+### 2026-12-09-founder-segments (content-creation), 07:22 to 07:38, 5 files
+- `Brain/MACHINE/knowledge/`
+  - 07:22 `founder-segments.md` (Write, once)
+  - 07:27 `founder-segment-new-buyers.md` (Write, once)
+  - 07:37 `founder-segment-founder-bound-selling.md` (Write, once)
+  - 07:37 `founder-segment-delivery-capacity.md` (Write, once)
+  - 07:38 `founder-segment-losing-clients.md` (Write, once)
+
+### 2026-12-09-taplio-post-analysis (content-creation), 17:01 to 17:06, 2 files
+- `.machine/chats/2026-12-09-4e76fd9f/`
+  - 17:01 `session.yaml` (Edit, once)
+- `Brain/MACHINE/knowledge/`
+  - 17:06 `taplio-post-analysis.md` (Write, once)
+
+### 2026-12-09-visual-library (content-creation), 19:44 to 20:16, 2 files
+- `.machine/chats/2026-12-09-visual-library/`
+  - 19:44 `grab.py` (Write, once)
+- `Brain/MACHINE/knowledge/research/`
+  - 20:16 `x-and-substack-algorithm-and-reading-2026-12-09.md` (Write, once)
+
+### 2026-12-09-x-substack-research-mapping (content-creation), 20:19 to 20:19, 1 files
+- `Brain/MACHINE/knowledge/research/`
+  - 20:19 `x-substack-segment-map-2026-12-09.md` (Write, once)
+
+### 2026-12-09-x-substack-library (content-creation), 21:34 to 21:34, 1 files
+- `Brain/MACHINE/knowledge/research/`
+  - 21:34 `x-substack-article-analysis-2026-12-09.md` (Write, once)
+
+### 2026-12-09-linkedin-library-and-brand-research (content-creation), 22:22 to 22:23, 1 files
+- `Brain/MACHINE/knowledge/research/`
+  - 22:22 `brand-videos-what-they-say-2026-12-09.md` (Edit/Write, x2, last 22:23)
+
+### no chat logged it (shell or other tool), 899 files
+- `.claude/tools/` 1 files, 20:29 to 20:29
+- `.machine/Building/content-summary-pdf/` 10 files, 22:09 to 22:25
+- `.machine/Building/creator-list-merge/` 6 files, 22:02 to 22:02
+- `.machine/Building/founder-customer-profile/` 2 files, 03:58 to 03:58
+- `.machine/Building/founder-grading/` 13 files, 06:10 to 06:19
+- `.machine/Building/founder-pockets/` 14 files, 06:36 to 06:59
+- `.machine/Building/founder-ranking/` 4 files, 06:30 to 06:59
+- `.machine/Building/founder-rewrite/` 11 files, 06:22 to 06:23
+- `.machine/Building/founder-segments/` 13 files, 07:43 to 07:51
+- `.machine/Building/no-even-counts/` 2 files, 06:16 to 06:16
+- `.machine/Building/records-review/` 3 files, 01:49 to 01:58
+- `.machine/Building/taplio-post-analysis/` 6 files, 17:06 to 17:37
+- `.machine/Building/value-proposition-method/` 2 files, 03:35 to 03:36
+- `.machine/Building/x-substack-tool-order/` 3 files, 20:29 to 20:51
+- `Brain/Excalidraw/` 1 files, 02:36 to 02:36
+- `Brain/MACHINE/` 1 files, 01:58 to 01:58
+- `Brain/MACHINE/checklists/` 9 files, 05:07 to 22:02
+- `Brain/MACHINE/knowledge/` 12 files, 06:59 to 22:25
+- `Brain/MACHINE/knowledge/research/` 1 files, 21:55 to 21:55
+- `Work/content-creation/brand-library/raw/` 10 files, 22:19 to 22:20
+- `Work/content-creation/creators/` 9 files, 21:59 to 22:02
+- `Work/content-creation/visual-library/` 3 files, 19:46 to 23:22
+- `Work/content-creation/visual-library/gtm/` 58 files, 23:20 to 23:59
+- `Work/content-creation/visual-library/viral-broad/` 208 files, 19:46 to 23:02
+- `Work/content-creation/x-substack-library/` 22 files, 20:31 to 21:56
+- `Work/content-creation/x-substack-library/articles/` 47 files, 21:31 to 21:56
+- `Work/content-creation/x-substack-library/raw/` 428 files, 20:31 to 21:56
+
+## 2026-12-07
+
+### 2026-12-07-taplio-single-doc (content-creation), 16:39 to 16:39, 1 files
+- `Work/Taplio Research/`
+  - 16:39 `taplio-research-in-one.md` (Write, once)
+
+### no chat logged it (shell or other tool), 2 files
+- `Brain/MACHINE/checklists/` 1 files, 16:39 to 16:39
+- `Work/Taplio Research/` 1 files, 16:39 to 16:39
+
+## 2026-12-06
+
+### 2026-12-06-taplio-chat-first-research (content-creation), 21:24 to 21:28, 3 files
+- `.machine/chats/2026-12-06-taplio-chat-first-research/`
+  - 21:24 `plan-value-proposition-foundation.md` (Write, once)
+  - 21:25 `state.yaml` (Write, once)
+- `Work/content-creation/value-proposition/`
+  - 21:28 `foundation-and-pipeline-plan.md` (Write, once)
+
+### 2026-12-06-review-codex-value-proposition (content-creation), 22:11 to 22:32, 12 files
+- `.machine/Building/research-operating-plan/staged/codebook/`
+  - 22:11 `codebook-v2.yaml` (Write, once)
+- `.machine/Building/research-operating-plan/staged/creators/`
+  - 22:30 `shortlist.md` (Edit, x2, last 22:30)
+  - 22:30 `michel-lieben.md` (Write, once)
+  - 22:31 `luke-shalom.md` (Write, once)
+  - 22:31 `tim-yakubson.md` (Write, once)
+  - 22:31 `alex-vacca.md` (Write, once)
+  - 22:31 `salman-habib.md` (Write, once)
+  - 22:31 `imran-patel.md` (Write, once)
+  - 22:32 `joris-van-kappen.md` (Write, once)
+  - 22:32 `mike-fishbein.md` (Write, once)
+- `.machine/Building/research-operating-plan/staged/evidence/samples/`
+  - 22:11 `pilot-blind-check.md` (Write, once)
+- `.machine/Building/research-operating-plan/staged/research/`
+  - 22:11 `api-decisions.md` (Write, once)
+
+### no chat logged it (shell or other tool), 158 files
+- `./` 1 files, 16:03 to 16:03
+- `.machine/Building/research-operating-plan/` 13 files, 21:53 to 22:37
+- `.machine/Building/research-operating-plan/staged/content/` 1 files, 22:37 to 22:37
+- `.machine/Building/research-operating-plan/staged/creators/` 1 files, 22:32 to 22:32
+- `.machine/Building/research-operating-plan/staged/evidence/coded/codebook-v2/` 11 files, 22:10 to 22:27
+- `.machine/Building/research-operating-plan/staged/maps/employers/` 1 files, 22:37 to 22:37
+- `.machine/Building/research-operating-plan/staged/research/` 4 files, 22:36 to 22:37
+- `.machine/Building/research-operating-plan/worker1-scratch/` 6 files, 22:06 to 22:08
+- `.machine/Building/taplio-research/` 2 files, 18:58 to 18:58
+- `.machine/Building/value-proposition-plan/` 2 files, 21:28 to 21:32
+- `.machine/Building/value-proposition-review/` 2 files, 21:42 to 21:42
+- `.machine/Building/value-proposition-review-fixes/` 3 files, 21:47 to 21:47
+- `.machine/scripts/` 2 files, 22:46 to 22:46
+- `Brain/MACHINE/checklists/` 4 files, 21:28 to 23:04
+- `Work/Taplio Research/` 5 files, 22:44 to 23:03
+- `Work/Taplio Research/analysis-tools/` 1 files, 23:02 to 23:02
+- `Work/Taplio Research/chat-records/` 5 files, 19:21 to 22:42
+- `Work/Taplio Research/earlier-versions/` 2 files, 21:32 to 21:47
+- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/` 1 files, 22:47 to 22:47
+- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/planning-and-analysis/content/` 1 files, 22:37 to 22:37
+- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/planning-and-analysis/creators/` 9 files, 22:32 to 22:32
+- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/planning-and-analysis/maps/employers/` 1 files, 22:37 to 22:37
+- `Work/Taplio Research/earlier-versions/before-employer-evidence-repair/planning-and-analysis/research/` 6 files, 21:55 to 23:03
+- `Work/Taplio Research/planning-and-analysis/` 4 files, 21:41 to 22:46
+- `Work/Taplio Research/planning-and-analysis/codebook/` 2 files, 22:12 to 22:12
+- `Work/Taplio Research/planning-and-analysis/content/` 1 files, 23:00 to 23:00
+- `Work/Taplio Research/planning-and-analysis/creators/` 10 files, 22:32 to 23:02
+- `Work/Taplio Research/planning-and-analysis/evidence/` 1 files, 22:46 to 22:46
+- `Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/` 11 files, 22:10 to 22:28
+- `Work/Taplio Research/planning-and-analysis/evidence/employer-proof/` 2 files, 23:02 to 23:02
+- `Work/Taplio Research/planning-and-analysis/evidence/normalized/` 1 files, 22:37 to 22:37
+- `Work/Taplio Research/planning-and-analysis/evidence/samples/` 1 files, 22:12 to 22:12
+- `Work/Taplio Research/planning-and-analysis/maps/employers/` 2 files, 23:00 to 23:00
+- `Work/Taplio Research/planning-and-analysis/research/` 7 files, 22:57 to 23:02
+- `Work/Taplio Research/results/` 1 files, 22:12 to 22:12
+- `Work/Taplio Research/results/chats/` 1 files, 19:27 to 19:27
+- `Work/Taplio Research/results/raw/` 18 files, 18:57 to 22:12
+- `Work/Taplio Research/results/readable/` 12 files, 22:37 to 22:37
+
+## 2026-12-03
+
+### 2026-12-03-printing-and-bluetooth-fix (off-scope), 05:56 to 05:56, 1 files
+- `.machine/chats/2026-12-03-4f11ef61/`
+  - 05:56 `session.yaml` (Edit, once)
+
+### no chat logged it (shell or other tool), 3 files
+- `Brain/MACHINE/checklists/` 3 files, 08:29 to 09:06
+
+## 2026-12-02
+
+### 2026-12-02-monitor-layout-drag-tool (off-scope), 16:46 to 16:46, 1 files
+- `.machine/chats/2026-12-02-monitor-layout-drag-tool/`
+  - 16:46 `state.yaml` (Write, once)
+
+### 2026-12-02-55df2b29 (off-scope), 16:49 to 16:49, 1 files
+- `.machine/chats/2026-12-02-55df2b29/`
+  - 16:49 `session.yaml` (Edit, once)
+
+## 2026-12-01
+
+### 2026-11-30-analysis-jobs-colour-map (job-hunt), 01:06 to 01:25, 48 files
+- `.machine/Building/secfix-agent-run/responses/`
+  - 01:06 `company-one-sentence__company.yaml` (Write, once)
+  - 01:06 `channel-phases-covered__channel-customer-stories-page.yaml` (Write, once)
+  - 01:06 `channel-phases-covered__channel-book-demo-route.yaml` (Write, once)
+  - 01:06 `channel-phases-covered__channel-mid-market-solutions-page.yaml` (Write, once)
+  - 01:06 `channel-phases-covered__channel-website-product-pages.yaml` (Write, x3, last 01:18)
+  - 01:06 `channel-phases-covered__channel-expert-guidance-delivery.yaml` (Write, once)
+  - 01:06 `channel-phases-covered__channel-about-page.yaml` (Write, once)
+  - 01:07 `customer-relationships-described__label-mid-market.yaml` (Write, once)
+  - 01:07 `customer-relationships-described__usecase-mid-market-one-control-set.yaml` (Write, once)
+  - 01:08 `customer-relationships-described__usecase-mid-market-group-programs.yaml` (Write, once)
+  - 01:08 `customer-relationships-described__usecase-mid-market-recurring-work.yaml` (Write, once)
+  - 01:08 `customer-relationships-described__usecase-detoxi-partnerships.yaml` (Write, x2, last 01:12)
+  - 01:08 `customer-relationships-described__usecase-fastgen-enterprise-sales.yaml` (Write, once)
+  - 01:08 `customer-relationships-described__usecase-brand-leadership-questionnaires.yaml` (Write, x2, last 01:12)
+  - 01:08 `key-resources-listed__company.yaml` (Write, x2, last 01:13)
+  - 01:09 `key-activities-listed__company.yaml` (Write, x2, last 01:13)
+  - 01:12 `buyer-roles-listed__label-mid-market.yaml` (Write, once)
+  - 01:12 `buyer-roles-listed__usecase-mid-market-one-control-set.yaml` (Write, once)
+  - 01:12 `buyer-roles-listed__usecase-mid-market-group-programs.yaml` (Write, once)
+  - 01:12 `buyer-roles-listed__usecase-mid-market-recurring-work.yaml` (Write, once)
+  - 01:12 `buyer-roles-listed__usecase-fastgen-enterprise-sales.yaml` (Write, once)
+  - 01:13 `filings-available-listed__company.yaml` (Write, once)
+  - 01:14 `buyer-roles-listed__usecase-detoxi-partnerships.yaml` (Write, x2, last 01:18)
+  - 01:14 `buyer-roles-listed__usecase-brand-leadership-questionnaires.yaml` (Write, x2, last 01:18)
+  - 01:14 `segment-business-job__label-mid-market.yaml` (Write, x2, last 01:18)
+  - 01:14 `segment-business-job__usecase-mid-market-recurring-work.yaml` (Write, x2, last 01:20)
+  - 01:14 `segment-business-job__usecase-mid-market-one-control-set.yaml` (Write, x2, last 01:19)
+  - 01:14 `segment-business-job__usecase-fastgen-enterprise-sales.yaml` (Write, x2, last 01:19)
+  - 01:14 `segment-business-job__usecase-mid-market-group-programs.yaml` (Write, x2, last 01:20)
+  - 01:14 `segment-business-job__usecase-detoxi-partnerships.yaml` (Write, x2, last 01:20)
+  - 01:14 `segment-business-job__usecase-brand-leadership-questionnaires.yaml` (Write, x2, last 01:20)
+  - 01:17 `products-and-services-listed__company.yaml` (Write, once)
+  - 01:17 `company-timeline-recorded__company.yaml` (Write, once)
+  - 01:17 `public-content-channels-listed__company.yaml` (Write, once)
+  - 01:17 `leader-backgrounds-recorded__leader-fabiola-munguia.yaml` (Write, once)
+  - 01:17 `role-open-checked__role-ashby-posting-59670476.yaml` (Write, once)
+  - 01:17 `leader-backgrounds-recorded__leader-grigory-emelianov.yaml` (Write, once)
+  - 01:17 `role-responsibilities-extracted__role-ashby-posting-59670476.yaml` (Write, once)
+  - 01:17 `leader-backgrounds-recorded__leader-branko-dzakula.yaml` (Write, once)
+  - 01:17 `role-stack-and-tools-listed__role-ashby-posting-59670476.yaml` (Write, once)
+  - 01:17 `dated-statements-recorded__company.yaml` (Write, once)
+  - 01:18 `workplace-type-recorded__role-ashby-posting-59670476.yaml` (Write, once)
+  - 01:18 `hiring-locations-recorded__role-ashby-posting-59670476.yaml` (Write, once)
+  - 01:18 `role-requirements-extracted__role-ashby-posting-59670476.yaml` (Write, once)
+  - 01:18 `pay-range-recorded__role-ashby-posting-59670476.yaml` (Edit/Write, x3, last 01:18)
+  - 01:18 `contract-type-recorded__role-ashby-posting-59670476.yaml` (Write, once)
+  - 01:18 `application-route-recorded__role-ashby-posting-59670476.yaml` (Write, once)
 - `.machine/scripts/`
-  - 02:22 `new-worktree.py` (Write, once)
-
-### 2026-11-21-diet-sheet (off-scope), 04:40 to 04:40, 1 files
-- `.machine/chats/2026-11-21-diet-sheet/`
-  - 04:40 `state.yaml` (Write, once)
-
-### no chat logged it (shell or other tool), 200 files
-- `./` 3 files, 02:38 to 02:43
-- `.agents/skills/source-command-doctor-tools/` 1 files, 02:38 to 02:38
-- `.agents/skills/source-command-github-review/` 1 files, 02:38 to 02:38
-- `.agents/skills/source-command-lets-continue/` 1 files, 02:38 to 02:38
-- `.agents/skills/source-command-orchestrate/` 1 files, 02:38 to 02:38
-- `.agents/skills/source-command-route/` 1 files, 02:38 to 02:38
-- `.agents/skills/source-command-run-workflow/` 1 files, 02:38 to 02:38
-- `.agents/skills/source-command-week-check/` 1 files, 02:38 to 02:38
-- `.agents/skills/source-command-wrap-up/` 1 files, 02:49 to 02:49
-- `.claude/` 4 files, 02:36 to 02:37
-- `.claude/agents/` 3 files, 02:37 to 02:38
-- `.claude/checklists/` 3 files, 02:38 to 02:38
-- `.claude/commands/` 8 files, 02:36 to 02:49
-- `.claude/docs/` 3 files, 02:36 to 02:38
-- `.claude/harness/` 5 files, 02:14 to 02:38
-- `.claude/hooks/` 11 files, 02:37 to 02:38
-- `.claude/pipelines/content-creation/` 1 files, 02:37 to 02:37
-- `.claude/pipelines/job-hunt/` 7 files, 02:38 to 02:38
-- `.claude/plans/` 1 files, 02:36 to 02:36
-- `.claude/skills/draft-post/` 1 files, 02:37 to 02:37
-- `.claude/templates/` 8 files, 02:37 to 02:38
-- `.claude/templates/company-study-prompts/` 17 files, 02:38 to 02:38
-- `.claude/tools/` 1 files, 02:38 to 02:38
-- `.codex/agents/` 3 files, 02:38 to 02:49
-- `.machine/` 5 files, 02:52 to 04:40
-- `.machine/Building/changed-on/` 2 files, 02:42 to 02:43
-- `.machine/Building/machine-folder/` 2 files, 02:38 to 02:38
-- `.machine/Building/orca-adoption/` 4 files, 02:09 to 02:23
-- `.machine/Building/orca-timeline-panel/` 2 files, 02:49 to 02:49
-- `.machine/Building/orca-timeline-panel/.orca/` 1 files, 02:49 to 02:49
-- `.machine/Building/orca-timeline-panel/.orca/types/` 1 files, 02:49 to 02:49
-- `.machine/Building/orca-timeline-panel/.orca/types/orca/` 1 files, 02:49 to 02:49
-- `.machine/Building/orca-timeline-panel/.orca/types/orca-frame/` 1 files, 02:49 to 02:49
-- `.machine/Building/orca-timeline-panel/.orca/types/orca-host/` 1 files, 02:49 to 02:49
-- `.machine/Building/orca-timeline-panel/.orca/types/orca-services/` 1 files, 02:49 to 02:49
-- `.machine/Building/orca-timeline-panel/.orca/types/orca-testing/` 1 files, 02:49 to 02:49
-- `.machine/Building/orca-timeline-panel/.orca/types/orca-worker/` 1 files, 02:49 to 02:49
-- `.machine/Building/orca-timeline-panel/src/` 3 files, 02:51 to 02:51
-- `.machine/Building/root-tidy/` 1 files, 02:31 to 02:31
-- `.machine/Building/timeline-file-kinds/` 4 files, 02:53 to 03:24
-- `.machine/orca-plugins/timeline/` 2 files, 02:48 to 03:29
-- `.machine/orca-plugins/timeline/.orca/` 1 files, 02:51 to 02:51
-- `.machine/orca-plugins/timeline/.orca/types/` 1 files, 02:51 to 02:51
-- `.machine/orca-plugins/timeline/.orca/types/orca/` 1 files, 02:51 to 02:51
-- `.machine/orca-plugins/timeline/.orca/types/orca-frame/` 1 files, 02:51 to 02:51
-- `.machine/orca-plugins/timeline/.orca/types/orca-host/` 1 files, 02:51 to 02:51
-- `.machine/orca-plugins/timeline/.orca/types/orca-services/` 1 files, 02:51 to 02:51
-- `.machine/orca-plugins/timeline/.orca/types/orca-testing/` 1 files, 02:51 to 02:51
-- `.machine/orca-plugins/timeline/.orca/types/orca-worker/` 1 files, 02:51 to 02:51
-- `.machine/orca-plugins/timeline/src/` 3 files, 03:21 to 03:24
-- `.machine/scripts/` 15 files, 02:38 to 02:42
-- `.machine/scripts/job-radar/` 7 files, 02:38 to 02:38
-- `Brain/MACHINE/` 1 files, 04:27 to 04:27
-- `Brain/MACHINE/checklists/` 2 files, 02:09 to 02:39
-- `Brain/MACHINE/pipelines/` 4 files, 02:38 to 02:38
-- `Work/content-creation/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/anchor-sprint/vertical-research/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/bettercontact/` 1 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/bettercontact/study/` 1 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/dirac-trading-group/vertical-research/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/goodspace-ai/vertical-research/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/konica-minolta/vertical-research/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/logzio/` 1 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/monto/vertical-research/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/mudita-studios/` 1 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/secfix/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/company-research/true-talent-solutions-partners/vertical-research/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/job-postings/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/job-postings/2026-11-11-to-2026-11-19/raw/` 2 files, 02:38 to 02:38
-- `Work/job-hunt/master_docs/` 15 files, 02:38 to 02:38
-- `Work/job-hunt/positioning/` 1 files, 02:38 to 02:38
-
-## 2026-11-20
-
-### 2026-11-20-piano-app-build (off-scope), 15:52 to 15:52, 1 files
-- `.machine/chats/2026-11-20-8048b01d/`
-  - 15:52 `state.yaml` (Write, once)
-
-### 2026-11-20-singing-app-plan (off-scope), 23:54 to 23:54, 1 files
-- `.machine/chats/2026-11-20-singing-app-plan/`
-  - 23:54 `state.yaml` (Write, once)
-
-### no chat logged it (shell or other tool), 5 files
-- `Brain/MACHINE/checklists/` 5 files, 16:07 to 17:41
-
-## 2026-11-19
-
-### 2026-11-19-batch-seven-research (job-hunt), 16:16 to 16:26, 31 files
-- `.machine/Building/batch-seven-research/fin/master_docs/`
-  - 16:16 `fin.md` (Write, once)
-- `.machine/Building/batch-seven-research/gigarev/master_docs/`
-  - 16:19 `gigarev.md` (Write, once)
-- `.machine/Building/batch-seven-research/halter/master_docs/`
-  - 16:22 `halter.md` (Write, once)
-- `.machine/Building/batch-seven-research/leadpoet-labs/company-research/leadpoet-labs/`
-  - 16:24 `company.yaml` (Write, once)
-  - 16:24 `opportunity.yaml` (Write, once)
-  - 16:24 `posting-snapshot.md` (Write, once)
-  - 16:24 `content-analysis.yaml` (Write, once)
-  - 16:25 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-seven-research/leadpoet-labs/company-research/leadpoet-labs/raw/`
-  - 16:24 `README.yaml` (Write, once)
-- `.machine/Building/batch-seven-research/leadpoet-labs/company-research/leadpoet-labs/vertical-research/`
-  - 16:24 `sources.yaml` (Write, once)
-  - 16:24 `claims.yaml` (Write, once)
-  - 16:24 `findings.yaml` (Write, once)
-  - 16:24 `competitors-long-list.yaml` (Write, once)
-  - 16:24 `product-gaps.yaml` (Write, once)
-  - 16:24 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-seven-research/leadpoet-labs/master_docs/`
-  - 16:25 `leadpoet-labs.md` (Write, once)
-- `.machine/Building/batch-seven-research/partsbase/company-research/partsbase/`
-  - 16:24 `company.yaml` (Write, once)
-  - 16:24 `opportunity.yaml` (Write, once)
-  - 16:25 `content-analysis.yaml` (Write, once)
-  - 16:25 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-seven-research/partsbase/company-research/partsbase/raw/`
-  - 16:24 `README.yaml` (Write, once)
-  - 16:24 `ashby-board-listing.yaml` (Write, once)
-- `.machine/Building/batch-seven-research/partsbase/company-research/partsbase/vertical-research/`
-  - 16:24 `sources.yaml` (Write, once)
-  - 16:24 `claims.yaml` (Write, once)
-  - 16:25 `findings.yaml` (Write, once)
-  - 16:25 `competitors-long-list.yaml` (Write, once)
-  - 16:25 `product-gaps.yaml` (Write, once)
-  - 16:25 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-seven-research/partsbase/master_docs/`
-  - 16:26 `partsbase.md` (Write, once)
-- `.machine/Building/batch-seven-research/perplexity/master_docs/`
-  - 16:16 `perplexity.md` (Write, once)
-- `.machine/Building/batch-seven-research/spread-ai/master_docs/`
-  - 16:22 `spread-ai.md` (Write, once)
-
-### 2026-11-19-batch-eight-research (job-hunt), 16:31 to 16:47, 29 files
-- `.machine/Building/batch-eight-research/fonio-ai/master_docs/`
-  - 16:47 `fonio-ai.md` (Write, once)
-- `.machine/Building/batch-eight-research/genius-ai/company-research/genius-ai/`
-  - 16:38 `posting-snapshot.md` (Write, once)
-  - 16:39 `company.yaml` (Write, once)
-  - 16:39 `opportunity.yaml` (Write, once)
-  - 16:40 `content-analysis.yaml` (Write, once)
-  - 16:40 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-eight-research/genius-ai/company-research/genius-ai/raw/`
-  - 16:39 `README.yaml` (Write, once)
-- `.machine/Building/batch-eight-research/genius-ai/company-research/genius-ai/vertical-research/`
-  - 16:39 `sources.yaml` (Write, once)
-  - 16:39 `claims.yaml` (Write, once)
-  - 16:39 `competitors-long-list.yaml` (Write, once)
-  - 16:39 `findings.yaml` (Write, once)
-  - 16:39 `product-gaps.yaml` (Write, once)
-  - 16:40 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-eight-research/genius-ai/master_docs/`
-  - 16:40 `genius-ai.md` (Write, once)
-- `.machine/Building/batch-eight-research/mormedi/company-research/mormedi/`
-  - 16:31 `company.yaml` (Write, once)
-  - 16:32 `opportunity.yaml` (Write, once)
-  - 16:32 `posting-snapshot.md` (Write, once)
-  - 16:32 `content-analysis.yaml` (Write, once)
-  - 16:32 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-eight-research/mormedi/company-research/mormedi/raw/`
-  - 16:32 `README.yaml` (Write, once)
-- `.machine/Building/batch-eight-research/mormedi/company-research/mormedi/vertical-research/`
-  - 16:32 `sources.yaml` (Write, once)
-  - 16:32 `claims.yaml` (Write, once)
-  - 16:32 `findings.yaml` (Write, once)
-  - 16:32 `competitors-long-list.yaml` (Write, once)
-  - 16:32 `product-gaps.yaml` (Write, once)
-  - 16:32 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-eight-research/mormedi/master_docs/`
-  - 16:33 `mormedi.md` (Write, once)
-- `.machine/Building/batch-eight-research/sainapse/master_docs/`
-  - 16:41 `sainapse.md` (Write, once)
-- `.machine/Building/batch-eight-research/vega/master_docs/`
-  - 16:44 `vega.md` (Write, once)
-
-### 2026-11-19-batch-nine-research (job-hunt), 16:50 to 17:06, 47 files
-- `.machine/Building/batch-nine-research/crunchr/master_docs/`
-  - 16:55 `crunchr.md` (Write, once)
-- `.machine/Building/batch-nine-research/forgepoint/master_docs/`
-  - 16:59 `forgepoint.md` (Write, once)
-- `.machine/Building/batch-nine-research/leanscale/master_docs/`
-  - 17:00 `leanscale.md` (Write, once)
-- `.machine/Building/batch-nine-research/legalist/company-research/legalist/`
-  - 17:05 `posting-snapshot.md` (Write, once)
-  - 17:05 `company.yaml` (Write, once)
-  - 17:05 `opportunity.yaml` (Write, once)
-  - 17:06 `content-analysis.yaml` (Write, once)
-  - 17:06 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-nine-research/legalist/company-research/legalist/raw/`
-  - 17:05 `homepage-and-about-2026-11-19.md` (Write, once)
-- `.machine/Building/batch-nine-research/legalist/company-research/legalist/vertical-research/`
-  - 17:05 `sources.yaml` (Write, once)
-  - 17:05 `claims.yaml` (Write, once)
-  - 17:05 `findings.yaml` (Write, once)
-  - 17:05 `competitors-long-list.yaml` (Write, once)
-  - 17:06 `product-gaps.yaml` (Write, once)
-  - 17:06 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-nine-research/legalist/master_docs/`
-  - 17:06 `legalist.md` (Write, once)
-- `.machine/Building/batch-nine-research/marqeta/company-research/marqeta/`
-  - 17:02 `posting-snapshot.md` (Write, once)
-  - 17:02 `company.yaml` (Write, once)
-  - 17:02 `opportunity.yaml` (Write, once)
-  - 17:03 `content-analysis.yaml` (Write, once)
-  - 17:03 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-nine-research/marqeta/company-research/marqeta/raw/`
-  - 17:02 `ashby-board-extract.md` (Write, once)
-  - 17:02 `marqeta-home-extract.md` (Write, once)
-  - 17:02 `sec-filings-extract.md` (Write, once)
-  - 17:02 `salary-zones-extract.md` (Write, once)
-- `.machine/Building/batch-nine-research/marqeta/company-research/marqeta/vertical-research/`
-  - 17:02 `sources.yaml` (Write, once)
-  - 17:02 `claims.yaml` (Write, once)
-  - 17:03 `competitors-long-list.yaml` (Write, once)
-  - 17:03 `product-gaps.yaml` (Write, once)
-  - 17:03 `findings.yaml` (Edit/Write, x2, last 17:03)
-  - 17:03 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-nine-research/marqeta/master_docs/`
-  - 17:03 `marqeta.md` (Write, once)
-- `.machine/Building/batch-nine-research/mews/master_docs/`
-  - 16:53 `mews.md` (Write, once)
-- `.machine/Building/batch-nine-research/nylon/company-research/nylon/`
-  - 16:50 `company.yaml` (Write, once)
-  - 16:50 `opportunity.yaml` (Write, once)
-  - 16:50 `posting-snapshot.md` (Write, once)
-  - 16:51 `content-analysis.yaml` (Write, once)
-  - 16:52 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-nine-research/nylon/company-research/nylon/raw/`
-  - 16:50 `README.yaml` (Edit/Write, x2, last 16:50)
-- `.machine/Building/batch-nine-research/nylon/company-research/nylon/vertical-research/`
-  - 16:51 `sources.yaml` (Write, once)
-  - 16:51 `claims.yaml` (Write, once)
-  - 16:51 `competitors-long-list.yaml` (Write, once)
-  - 16:51 `product-gaps.yaml` (Write, once)
-  - 16:51 `findings.yaml` (Write, once)
-  - 16:51 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-nine-research/nylon/master_docs/`
-  - 16:52 `nylon.md` (Write, once)
-- `.machine/Building/batch-nine-research/rematiq/master_docs/`
-  - 16:56 `rematiq.md` (Write, once)
-
-### 2026-11-19-batch-ten-eleven-research (job-hunt), 18:20 to 18:49, 74 files
-- `./`
-  - 18:49 `HANDOFF.md` (Edit, once)
-- `.machine/Building/batch-eleven-research/belle-ai/master_docs/`
-  - 18:42 `belle-ai.md` (Write, once)
-- `.machine/Building/batch-eleven-research/brite/company-research/brite/`
-  - 18:35 `posting-snapshot.md` (Write, once)
-  - 18:35 `company.yaml` (Write, once)
-  - 18:35 `opportunity.yaml` (Write, once)
-  - 18:36 `content-analysis.yaml` (Write, once)
-  - 18:36 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/brite/company-research/brite/raw/`
-  - 18:35 `zoho-openings.txt` (Write, once)
-  - 18:35 `README.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/brite/company-research/brite/vertical-research/`
-  - 18:35 `sources.yaml` (Write, once)
-  - 18:35 `claims.yaml` (Write, once)
-  - 18:35 `competitors-long-list.yaml` (Write, once)
-  - 18:36 `findings.yaml` (Write, once)
-  - 18:36 `product-gaps.yaml` (Write, once)
-  - 18:36 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/brite/master_docs/`
-  - 18:36 `brite.md` (Write, once)
-- `.machine/Building/batch-eleven-research/ineight/company-research/ineight/`
-  - 18:48 `company.yaml` (Write, once)
-  - 18:48 `opportunity.yaml` (Write, once)
-  - 18:48 `content-analysis.yaml` (Write, once)
-  - 18:48 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/ineight/company-research/ineight/raw/`
-  - 18:48 `fetch-notes.yaml` (Write, once)
-  - 18:48 `README.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/ineight/company-research/ineight/vertical-research/`
-  - 18:48 `sources.yaml` (Write, once)
-  - 18:48 `claims.yaml` (Write, once)
-  - 18:48 `competitors-long-list.yaml` (Write, once)
-  - 18:48 `findings.yaml` (Write, once)
-  - 18:48 `product-gaps.yaml` (Write, once)
-  - 18:48 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/ineight/master_docs/`
-  - 18:49 `ineight.md` (Write, once)
-- `.machine/Building/batch-eleven-research/jazz/company-research/jazz/`
-  - 18:37 `company.yaml` (Write, once)
-  - 18:37 `opportunity.yaml` (Write, once)
-  - 18:38 `content-analysis.yaml` (Write, once)
-  - 18:38 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/jazz/company-research/jazz/raw/`
-  - 18:37 `README.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/jazz/company-research/jazz/vertical-research/`
-  - 18:37 `sources.yaml` (Write, once)
-  - 18:37 `claims.yaml` (Write, once)
-  - 18:37 `findings.yaml` (Write, once)
-  - 18:37 `competitors-long-list.yaml` (Write, once)
-  - 18:38 `product-gaps.yaml` (Write, once)
-  - 18:38 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/jazz/master_docs/`
-  - 18:38 `jazz.md` (Write, once)
-- `.machine/Building/batch-eleven-research/mvp1-ventures/company-research/mvp1-ventures/`
-  - 18:43 `company.yaml` (Write, once)
-  - 18:43 `opportunity.yaml` (Write, once)
-  - 18:43 `content-analysis.yaml` (Write, once)
-  - 18:44 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/mvp1-ventures/company-research/mvp1-ventures/raw/`
-  - 18:43 `mvp1-site-notes.md` (Write, once)
-- `.machine/Building/batch-eleven-research/mvp1-ventures/company-research/mvp1-ventures/vertical-research/`
-  - 18:43 `sources.yaml` (Write, once)
-  - 18:43 `claims.yaml` (Write, once)
-  - 18:43 `findings.yaml` (Write, once)
-  - 18:43 `competitors-long-list.yaml` (Write, once)
-  - 18:43 `product-gaps.yaml` (Write, once)
-  - 18:43 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-eleven-research/mvp1-ventures/master_docs/`
-  - 18:44 `mvp1-ventures.md` (Write, once)
-- `.machine/Building/batch-eleven-research/olive-ai/master_docs/`
-  - 18:46 `olive-ai.md` (Write, once)
-- `.machine/Building/batch-eleven-research/sun-store/master_docs/`
-  - 18:41 `sun-store.md` (Write, once)
-- `.machine/Building/batch-ten-research/clera/company-research/clera/`
-  - 18:20 `company.yaml` (Write, once)
-  - 18:21 `opportunity.yaml` (Write, once)
-  - 18:21 `posting-snapshot.md` (Write, once)
-  - 18:21 `content-analysis.yaml` (Write, once)
-  - 18:21 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/batch-ten-research/clera/company-research/clera/raw/`
-  - 18:20 `page-notes-2026-11-19.md` (Write, once)
-- `.machine/Building/batch-ten-research/clera/company-research/clera/vertical-research/`
-  - 18:21 `sources.yaml` (Write, once)
-  - 18:21 `claims.yaml` (Write, once)
-  - 18:21 `findings.yaml` (Write, once)
-  - 18:21 `competitors-long-list.yaml` (Write, once)
-  - 18:21 `product-gaps.yaml` (Write, once)
-  - 18:21 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/batch-ten-research/clera/master_docs/`
-  - 18:22 `clera.md` (Write, once)
-- `.machine/Building/batch-ten-research/engine/master_docs/`
-  - 18:33 `engine.md` (Write, once)
-- `.machine/Building/batch-ten-research/pragmatike/master_docs/`
-  - 18:22 `pragmatike.md` (Write, once)
-- `.machine/Building/batch-ten-research/roameris/master_docs/`
-  - 18:30 `roameris.md` (Write, once)
-- `.machine/Building/batch-ten-research/tickpop/master_docs/`
-  - 18:27 `tickpop.md` (Write, once)
-- `.machine/Building/batch-ten-research/tutor-intelligence/master_docs/`
-  - 18:25 `tutor-intelligence.md` (Write, once)
-- `.machine/Building/batch-ten-research/unkapped/master_docs/`
-  - 18:33 `unkapped.md` (Write, once)
-
-### no chat logged it (shell or other tool), 1693 files
-- `.machine/Building/batch-eight-research/` 1 files, 16:47 to 16:47
-- `.machine/Building/batch-eight-research/chirohd/company-research/chirohd/` 5 files, 16:33 to 16:47
-- `.machine/Building/batch-eight-research/chirohd/company-research/chirohd/raw/` 2 files, 16:32 to 16:32
-- `.machine/Building/batch-eight-research/chirohd/company-research/chirohd/vertical-research/` 6 files, 16:32 to 16:33
-- `.machine/Building/batch-eight-research/chirohd/master_docs/` 1 files, 16:33 to 16:33
-- `.machine/Building/batch-eight-research/cybercare/company-research/cybercare/` 5 files, 16:45 to 16:47
-- `.machine/Building/batch-eight-research/cybercare/company-research/cybercare/raw/` 2 files, 16:45 to 16:45
-- `.machine/Building/batch-eight-research/cybercare/company-research/cybercare/vertical-research/` 6 files, 16:46 to 16:46
-- `.machine/Building/batch-eight-research/cybercare/master_docs/` 1 files, 16:46 to 16:46
-- `.machine/Building/batch-eight-research/endor-labs/company-research/endor-labs/` 5 files, 16:36 to 16:47
-- `.machine/Building/batch-eight-research/endor-labs/company-research/endor-labs/raw/` 2 files, 16:35 to 16:36
-- `.machine/Building/batch-eight-research/endor-labs/company-research/endor-labs/vertical-research/` 6 files, 16:36 to 16:36
-- `.machine/Building/batch-eight-research/endor-labs/master_docs/` 1 files, 16:37 to 16:37
-- `.machine/Building/batch-eight-research/fonio-ai/company-research/fonio-ai/` 5 files, 16:45 to 16:47
-- `.machine/Building/batch-eight-research/fonio-ai/company-research/fonio-ai/raw/` 2 files, 16:44 to 16:45
-- `.machine/Building/batch-eight-research/fonio-ai/company-research/fonio-ai/vertical-research/` 6 files, 16:46 to 16:47
-- `.machine/Building/batch-eight-research/genius-ai/company-research/genius-ai/raw/` 1 files, 16:37 to 16:37
-- `.machine/Building/batch-eight-research/justworks/company-research/justworks/` 5 files, 16:35 to 16:47
-- `.machine/Building/batch-eight-research/justworks/company-research/justworks/raw/` 3 files, 16:35 to 16:35
-- `.machine/Building/batch-eight-research/justworks/company-research/justworks/vertical-research/` 6 files, 16:36 to 16:36
-- `.machine/Building/batch-eight-research/justworks/master_docs/` 1 files, 16:36 to 16:36
-- `.machine/Building/batch-eight-research/sainapse/company-research/sainapse/` 5 files, 16:39 to 16:47
-- `.machine/Building/batch-eight-research/sainapse/company-research/sainapse/raw/` 3 files, 16:41 to 16:41
-- `.machine/Building/batch-eight-research/sainapse/company-research/sainapse/vertical-research/` 6 files, 16:39 to 16:47
-- `.machine/Building/batch-eight-research/salesloft/company-research/salesloft/` 5 files, 16:42 to 16:43
-- `.machine/Building/batch-eight-research/salesloft/company-research/salesloft/raw/` 1 files, 16:42 to 16:42
-- `.machine/Building/batch-eight-research/salesloft/company-research/salesloft/vertical-research/` 6 files, 16:43 to 16:43
-- `.machine/Building/batch-eight-research/salesloft/master_docs/` 1 files, 16:43 to 16:43
-- `.machine/Building/batch-eight-research/vega/company-research/vega/` 5 files, 16:42 to 16:47
-- `.machine/Building/batch-eight-research/vega/company-research/vega/raw/` 9 files, 16:41 to 16:42
-- `.machine/Building/batch-eight-research/vega/company-research/vega/vertical-research/` 6 files, 16:43 to 16:47
-- `.machine/Building/batch-eleven-research/belle-ai/company-research/belle-ai/` 5 files, 18:41 to 18:42
-- `.machine/Building/batch-eleven-research/belle-ai/company-research/belle-ai/raw/` 9 files, 18:40 to 18:42
-- `.machine/Building/batch-eleven-research/belle-ai/company-research/belle-ai/vertical-research/` 6 files, 18:42 to 18:42
-- `.machine/Building/batch-eleven-research/brite/company-research/brite/raw/` 7 files, 18:34 to 18:34
-- `.machine/Building/batch-eleven-research/ineight/company-research/ineight/` 1 files, 18:47 to 18:47
-- `.machine/Building/batch-eleven-research/ineight/company-research/ineight/raw/` 1 files, 18:47 to 18:47
-- `.machine/Building/batch-eleven-research/jazz/company-research/jazz/` 1 files, 18:37 to 18:37
-- `.machine/Building/batch-eleven-research/jazz/company-research/jazz/raw/` 2 files, 18:35 to 18:35
-- `.machine/Building/batch-eleven-research/mvp1-ventures/company-research/mvp1-ventures/` 1 files, 18:42 to 18:42
-- `.machine/Building/batch-eleven-research/mvp1-ventures/company-research/mvp1-ventures/raw/` 1 files, 18:42 to 18:42
-- `.machine/Building/batch-eleven-research/olive-ai/company-research/olive-ai/` 5 files, 18:44 to 18:45
-- `.machine/Building/batch-eleven-research/olive-ai/company-research/olive-ai/raw/` 7 files, 18:46 to 18:46
-- `.machine/Building/batch-eleven-research/olive-ai/company-research/olive-ai/vertical-research/` 6 files, 18:45 to 18:45
-- `.machine/Building/batch-eleven-research/securin/company-research/securin/` 5 files, 18:39 to 18:39
-- `.machine/Building/batch-eleven-research/securin/company-research/securin/raw/` 2 files, 18:38 to 18:39
-- `.machine/Building/batch-eleven-research/securin/company-research/securin/vertical-research/` 6 files, 18:39 to 18:39
-- `.machine/Building/batch-eleven-research/securin/master_docs/` 1 files, 18:39 to 18:39
-- `.machine/Building/batch-eleven-research/sellent/company-research/sellent/` 5 files, 18:45 to 18:46
-- `.machine/Building/batch-eleven-research/sellent/company-research/sellent/raw/` 5 files, 18:45 to 18:45
-- `.machine/Building/batch-eleven-research/sellent/company-research/sellent/vertical-research/` 6 files, 18:45 to 18:46
-- `.machine/Building/batch-eleven-research/sellent/master_docs/` 1 files, 18:46 to 18:46
-- `.machine/Building/batch-eleven-research/sjh-group/company-research/sjh-group/` 5 files, 18:34 to 18:34
-- `.machine/Building/batch-eleven-research/sjh-group/company-research/sjh-group/raw/` 7 files, 18:34 to 18:34
-- `.machine/Building/batch-eleven-research/sjh-group/company-research/sjh-group/vertical-research/` 6 files, 18:34 to 18:34
-- `.machine/Building/batch-eleven-research/sjh-group/master_docs/` 1 files, 18:35 to 18:35
-- `.machine/Building/batch-eleven-research/sun-store/company-research/sun-store/` 5 files, 18:40 to 18:40
-- `.machine/Building/batch-eleven-research/sun-store/company-research/sun-store/raw/` 3 files, 18:39 to 18:40
-- `.machine/Building/batch-eleven-research/sun-store/company-research/sun-store/vertical-research/` 6 files, 18:40 to 18:40
-- `.machine/Building/batch-nine-research/` 1 files, 17:07 to 17:07
-- `.machine/Building/batch-nine-research/crunchr/company-research/crunchr/` 3 files, 16:55 to 16:55
-- `.machine/Building/batch-nine-research/crunchr/company-research/crunchr/raw/` 1 files, 16:55 to 16:55
-- `.machine/Building/batch-nine-research/crunchr/company-research/crunchr/vertical-research/` 8 files, 16:55 to 16:55
-- `.machine/Building/batch-nine-research/forgepoint/company-research/forgepoint/` 5 files, 16:58 to 17:06
-- `.machine/Building/batch-nine-research/forgepoint/company-research/forgepoint/raw/` 2 files, 16:56 to 16:57
-- `.machine/Building/batch-nine-research/forgepoint/company-research/forgepoint/vertical-research/` 6 files, 16:58 to 17:06
-- `.machine/Building/batch-nine-research/gtm-base/company-research/gtm-base/` 5 files, 17:01 to 17:02
-- `.machine/Building/batch-nine-research/gtm-base/company-research/gtm-base/raw/` 2 files, 17:01 to 17:01
-- `.machine/Building/batch-nine-research/gtm-base/company-research/gtm-base/vertical-research/` 6 files, 17:02 to 17:02
-- `.machine/Building/batch-nine-research/gtm-base/master_docs/` 1 files, 17:02 to 17:02
-- `.machine/Building/batch-nine-research/leanscale/company-research/leanscale/` 5 files, 16:58 to 16:59
-- `.machine/Building/batch-nine-research/leanscale/company-research/leanscale/raw/` 8 files, 16:57 to 16:58
-- `.machine/Building/batch-nine-research/leanscale/company-research/leanscale/vertical-research/` 6 files, 16:59 to 16:59
-- `.machine/Building/batch-nine-research/mews/company-research/mews/` 5 files, 16:51 to 16:53
-- `.machine/Building/batch-nine-research/mews/company-research/mews/raw/` 3 files, 16:50 to 16:51
-- `.machine/Building/batch-nine-research/mews/company-research/mews/vertical-research/` 6 files, 16:51 to 16:52
-- `.machine/Building/batch-nine-research/nylon/company-research/nylon/raw/` 1 files, 16:49 to 16:49
-- `.machine/Building/batch-nine-research/rematiq/company-research/rematiq/` 5 files, 16:54 to 16:55
-- `.machine/Building/batch-nine-research/rematiq/company-research/rematiq/raw/` 2 files, 16:54 to 16:54
-- `.machine/Building/batch-nine-research/rematiq/company-research/rematiq/vertical-research/` 6 files, 16:55 to 16:55
-- `.machine/Building/batch-nine-research/venn/company-research/venn/` 5 files, 17:05 to 17:06
-- `.machine/Building/batch-nine-research/venn/company-research/venn/raw/` 6 files, 17:05 to 17:05
-- `.machine/Building/batch-nine-research/venn/company-research/venn/vertical-research/` 6 files, 17:05 to 17:06
-- `.machine/Building/batch-nine-research/venn/master_docs/` 1 files, 17:06 to 17:06
-- `.machine/Building/batch-seven-research/` 1 files, 16:28 to 16:28
-- `.machine/Building/batch-seven-research/automox/company-research/automox/` 5 files, 16:27 to 16:28
-- `.machine/Building/batch-seven-research/automox/company-research/automox/raw/` 1 files, 16:27 to 16:27
-- `.machine/Building/batch-seven-research/automox/company-research/automox/vertical-research/` 6 files, 16:27 to 16:27
-- `.machine/Building/batch-seven-research/automox/master_docs/` 1 files, 16:28 to 16:28
-- `.machine/Building/batch-seven-research/fin/company-research/fin/` 5 files, 16:15 to 16:15
-- `.machine/Building/batch-seven-research/fin/company-research/fin/raw/` 3 files, 16:14 to 16:16
-- `.machine/Building/batch-seven-research/fin/company-research/fin/vertical-research/` 6 files, 16:15 to 16:15
-- `.machine/Building/batch-seven-research/gigarev/company-research/gigarev/` 5 files, 16:18 to 16:18
-- `.machine/Building/batch-seven-research/gigarev/company-research/gigarev/raw/` 1 files, 16:18 to 16:18
-- `.machine/Building/batch-seven-research/gigarev/company-research/gigarev/vertical-research/` 6 files, 16:18 to 16:18
-- `.machine/Building/batch-seven-research/halter/company-research/halter/` 5 files, 16:21 to 16:25
-- `.machine/Building/batch-seven-research/halter/company-research/halter/raw/` 2 files, 16:20 to 16:21
-- `.machine/Building/batch-seven-research/halter/company-research/halter/vertical-research/` 6 files, 16:21 to 16:25
-- `.machine/Building/batch-seven-research/leadpoet-labs/company-research/leadpoet-labs/raw/` 1 files, 16:24 to 16:24
-- `.machine/Building/batch-seven-research/partsbase/company-research/partsbase/` 1 files, 16:26 to 16:26
-- `.machine/Building/batch-seven-research/partsbase/company-research/partsbase/raw/` 1 files, 16:24 to 16:24
-- `.machine/Building/batch-seven-research/perplexity/company-research/perplexity/` 5 files, 16:14 to 16:25
-- `.machine/Building/batch-seven-research/perplexity/company-research/perplexity/raw/` 2 files, 16:13 to 16:14
-- `.machine/Building/batch-seven-research/perplexity/company-research/perplexity/vertical-research/` 6 files, 16:15 to 16:15
-- `.machine/Building/batch-seven-research/planhat/company-research/planhat/` 5 files, 16:20 to 16:25
-- `.machine/Building/batch-seven-research/planhat/company-research/planhat/raw/` 2 files, 16:20 to 16:20
-- `.machine/Building/batch-seven-research/planhat/company-research/planhat/vertical-research/` 6 files, 16:20 to 16:20
-- `.machine/Building/batch-seven-research/planhat/master_docs/` 1 files, 16:20 to 16:20
-- `.machine/Building/batch-seven-research/reach-ai/company-research/reach-ai/` 5 files, 16:17 to 16:25
-- `.machine/Building/batch-seven-research/reach-ai/company-research/reach-ai/raw/` 1 files, 16:17 to 16:17
-- `.machine/Building/batch-seven-research/reach-ai/company-research/reach-ai/vertical-research/` 6 files, 16:17 to 16:25
-- `.machine/Building/batch-seven-research/reach-ai/master_docs/` 1 files, 16:18 to 16:18
-- `.machine/Building/batch-seven-research/spread-ai/company-research/spread-ai/` 5 files, 16:22 to 16:25
-- `.machine/Building/batch-seven-research/spread-ai/company-research/spread-ai/raw/` 2 files, 16:22 to 16:22
-- `.machine/Building/batch-seven-research/spread-ai/company-research/spread-ai/vertical-research/` 6 files, 16:22 to 16:25
-- `.machine/Building/batch-ten-research/checkr/company-research/checkr/` 5 files, 18:24 to 18:25
-- `.machine/Building/batch-ten-research/checkr/company-research/checkr/raw/` 4 files, 18:22 to 18:23
-- `.machine/Building/batch-ten-research/checkr/company-research/checkr/vertical-research/` 6 files, 18:24 to 18:24
-- `.machine/Building/batch-ten-research/checkr/master_docs/` 1 files, 18:25 to 18:25
-- `.machine/Building/batch-ten-research/clera/company-research/clera/raw/` 2 files, 18:20 to 18:20
-- `.machine/Building/batch-ten-research/engine/company-research/engine/` 5 files, 18:32 to 18:32
-- `.machine/Building/batch-ten-research/engine/company-research/engine/raw/` 9 files, 18:31 to 18:32
-- `.machine/Building/batch-ten-research/engine/company-research/engine/vertical-research/` 6 files, 18:32 to 18:32
-- `.machine/Building/batch-ten-research/pragmatike/company-research/pragmatike/` 5 files, 18:22 to 18:22
-- `.machine/Building/batch-ten-research/pragmatike/company-research/pragmatike/raw/` 3 files, 18:20 to 18:20
-- `.machine/Building/batch-ten-research/pragmatike/company-research/pragmatike/vertical-research/` 6 files, 18:22 to 18:22
-- `.machine/Building/batch-ten-research/roameris/company-research/roameris/` 5 files, 18:29 to 18:29
-- `.machine/Building/batch-ten-research/roameris/company-research/roameris/raw/` 14 files, 18:28 to 18:29
-- `.machine/Building/batch-ten-research/roameris/company-research/roameris/vertical-research/` 6 files, 18:29 to 18:29
-- `.machine/Building/batch-ten-research/sriai-revenue-engine/company-research/sriai-revenue-engine/` 5 files, 18:26 to 18:27
-- `.machine/Building/batch-ten-research/sriai-revenue-engine/company-research/sriai-revenue-engine/raw/` 1 files, 18:26 to 18:26
-- `.machine/Building/batch-ten-research/sriai-revenue-engine/company-research/sriai-revenue-engine/vertical-research/` 6 files, 18:27 to 18:27
-- `.machine/Building/batch-ten-research/sriai-revenue-engine/master_docs/` 1 files, 18:27 to 18:27
-- `.machine/Building/batch-ten-research/tickpop/company-research/tickpop/` 5 files, 18:26 to 18:27
-- `.machine/Building/batch-ten-research/tickpop/company-research/tickpop/raw/` 5 files, 18:25 to 18:26
-- `.machine/Building/batch-ten-research/tickpop/company-research/tickpop/vertical-research/` 6 files, 18:27 to 18:27
-- `.machine/Building/batch-ten-research/tutor-intelligence/company-research/tutor-intelligence/` 5 files, 18:23 to 18:24
-- `.machine/Building/batch-ten-research/tutor-intelligence/company-research/tutor-intelligence/raw/` 2 files, 18:23 to 18:23
-- `.machine/Building/batch-ten-research/tutor-intelligence/company-research/tutor-intelligence/vertical-research/` 6 files, 18:24 to 18:24
-- `.machine/Building/batch-ten-research/united-world-telecom/company-research/united-world-telecom/` 5 files, 18:30 to 18:30
-- `.machine/Building/batch-ten-research/united-world-telecom/company-research/united-world-telecom/raw/` 4 files, 18:30 to 18:30
-- `.machine/Building/batch-ten-research/united-world-telecom/company-research/united-world-telecom/vertical-research/` 6 files, 18:30 to 18:30
-- `.machine/Building/batch-ten-research/united-world-telecom/master_docs/` 1 files, 18:30 to 18:30
-- `.machine/Building/batch-ten-research/unkapped/company-research/unkapped/` 5 files, 18:32 to 18:32
-- `.machine/Building/batch-ten-research/unkapped/company-research/unkapped/raw/` 4 files, 18:32 to 18:32
-- `.machine/Building/batch-ten-research/unkapped/company-research/unkapped/vertical-research/` 6 files, 18:32 to 18:32
-- `.machine/Building/company-study-completion/cohort-one/captivateiq/company-research/captivateiq/study/` 2 files, 16:26 to 16:27
-- `.machine/Building/deep-company-review/` 5 files, 19:41 to 19:53
-- `.machine/Building/deep-company-review/batch-seven/` 1 files, 19:54 to 19:54
-- `.machine/Building/deep-company-review/batch-seven/fin/before/` 1 files, 19:54 to 19:54
-- `.machine/Building/deep-company-review/batch-seven/fin/before/supporting/` 5 files, 16:15 to 16:37
-- `.machine/Building/deep-company-review/batch-seven/fin/before/supporting/raw/` 3 files, 16:14 to 16:16
-- `.machine/Building/deep-company-review/batch-seven/fin/before/supporting/vertical-research/` 6 files, 16:15 to 16:15
-- `.machine/Building/deep-company-review/batch-seven/fin/customer-evidence/` 11 files, 19:55 to 19:55
-- `.machine/Building/deep-company-review/batch-seven/fin/new-evidence/` 21 files, 19:54 to 19:54
-- `.machine/Building/deep-company-review/batch-seven/perplexity/` 8 files, 19:53 to 19:54
-- `.machine/Building/deep-company-review/batch-seven/perplexity/alternative-evidence/` 3 files, 19:51 to 19:51
-- `.machine/Building/deep-company-review/batch-seven/perplexity/before/` 1 files, 19:50 to 19:50
-- `.machine/Building/deep-company-review/batch-seven/perplexity/before/supporting/` 5 files, 16:14 to 16:37
-- `.machine/Building/deep-company-review/batch-seven/perplexity/before/supporting/raw/` 2 files, 16:13 to 16:14
-- `.machine/Building/deep-company-review/batch-seven/perplexity/before/supporting/vertical-research/` 6 files, 16:15 to 16:15
-- `.machine/Building/deep-company-review/batch-seven/perplexity/customer-evidence/` 11 files, 19:51 to 19:51
-- `.machine/Building/deep-company-review/batch-seven/perplexity/new-evidence/` 17 files, 19:50 to 19:51
-- `.machine/Building/deep-company-review/batch-seven/perplexity/proposed/` 4 files, 19:54 to 19:54
-- `.machine/Building/deep-company-review/batch-seven/perplexity/proposed/vertical-research/` 4 files, 19:54 to 19:54
-- `.machine/Building/deep-company-review/older/` 2 files, 19:54 to 19:54
-- `.machine/Building/deep-company-review/sainapse/` 3 files, 19:47 to 19:52
-- `.machine/Building/deep-company-review/sainapse/new-evidence/` 22 files, 19:42 to 19:43
-- `.machine/Building/deep-company-review/sainapse/proposed/` 5 files, 19:49 to 19:52
-- `.machine/Building/deep-company-review/sainapse/proposed/vertical-research/` 4 files, 19:49 to 19:49
-- `.machine/Building/deep-company-review/tutor-intelligence/` 8 files, 19:45 to 19:49
-- `.machine/Building/deep-company-review/tutor-intelligence/new-evidence/` 23 files, 19:40 to 19:45
-- `.machine/Building/deep-company-review/tutor-intelligence/proposed/` 3 files, 19:51 to 19:51
-- `.machine/Building/deep-company-review/tutor-intelligence/proposed/vertical-research/` 6 files, 19:51 to 19:52
-- `.machine/Building/next-ten-research/kameleoon/company-research/kameleoon/raw/` 1 files, 16:27 to 16:27
-- `.machine/Building/next-ten-research/versapay/company-research/versapay/` 1 files, 16:27 to 16:27
-- `.machine/Building/positioning-claude-review/docs/` 1 files, 16:27 to 16:27
-- `.machine/Building/research-clay/` 1 files, 16:27 to 16:27
-- `.machine/Building/research-clay/clay/vertical-research/` 1 files, 16:27 to 16:27
-- `.machine/Building/review-fix-batches-7-to-11/` 51 files, 19:26 to 19:35
-- `.machine/Building/review-mudita-vertical/` 1 files, 16:27 to 16:27
-- `.machine/Building/second-ten-research/braintrust/company-research/braintrust/` 1 files, 16:27 to 16:27
-- `.machine/Building/second-ten-research/chatbase/company-research/chatbase/` 2 files, 16:27 to 16:27
-- `.machine/Building/second-ten-research/chatbase/company-research/chatbase/vertical-research/` 1 files, 16:27 to 16:27
-- `.machine/Building/second-ten-research/fastforward/company-research/fastforward/` 2 files, 16:27 to 16:27
-- `.machine/Building/second-ten-research/grepsr/company-research/grepsr/` 1 files, 16:27 to 16:27
-- `.machine/Building/second-ten-research/poka/company-research/poka/` 1 files, 16:27 to 16:27
-- `.machine/Building/third-ten-research/crexi/company-research/crexi/vertical-research/` 2 files, 16:27 to 16:27
-- `.machine/Building/third-ten-research/komodo-health/company-research/komodo-health/` 2 files, 16:27 to 16:27
-- `.machine/Building/third-ten-research/motherduck/company-research/motherduck/` 2 files, 16:27 to 16:27
-- `.machine/Building/third-ten-research/new-relic/company-research/new-relic/` 1 files, 16:27 to 16:27
-- `.machine/Building/third-ten-research/nscale/company-research/nscale/` 2 files, 16:27 to 16:27
-- `.machine/Building/third-ten-research/nscale/company-research/nscale/vertical-research/` 1 files, 16:27 to 16:27
-- `.machine/Building/third-ten-research/productboard/company-research/productboard/` 3 files, 16:27 to 16:27
-- `.machine/Building/third-ten-research/productboard/company-research/productboard/vertical-research/` 1 files, 16:27 to 16:27
-- `.machine/Building/third-ten-research/techdome/company-research/techdome/` 2 files, 16:27 to 16:27
-- `Brain/MACHINE/checklists/` 5 files, 16:29 to 19:39
-- `Work/job-hunt/` 7 files, 16:02 to 18:49
-- `Work/job-hunt/company-research/automox/` 5 files, 16:27 to 16:37
-- `Work/job-hunt/company-research/automox/raw/` 1 files, 16:27 to 16:27
-- `Work/job-hunt/company-research/automox/vertical-research/` 6 files, 16:27 to 16:27
-- `Work/job-hunt/company-research/belle-ai/` 5 files, 18:41 to 18:42
-- `Work/job-hunt/company-research/belle-ai/raw/` 9 files, 18:40 to 18:42
-- `Work/job-hunt/company-research/belle-ai/vertical-research/` 6 files, 18:42 to 18:42
-- `Work/job-hunt/company-research/brite/` 5 files, 18:35 to 18:36
-- `Work/job-hunt/company-research/brite/raw/` 9 files, 18:34 to 18:35
-- `Work/job-hunt/company-research/brite/vertical-research/` 6 files, 18:35 to 18:36
-- `Work/job-hunt/company-research/checkr/` 5 files, 18:24 to 19:35
-- `Work/job-hunt/company-research/checkr/raw/` 4 files, 18:22 to 18:23
-- `Work/job-hunt/company-research/checkr/vertical-research/` 6 files, 18:24 to 18:24
-- `Work/job-hunt/company-research/chirohd/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/chirohd/raw/` 2 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/chirohd/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/clera/` 5 files, 18:20 to 18:21
-- `Work/job-hunt/company-research/clera/raw/` 3 files, 18:20 to 18:20
-- `Work/job-hunt/company-research/clera/vertical-research/` 6 files, 18:21 to 18:21
-- `Work/job-hunt/company-research/crunchr/` 3 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/crunchr/raw/` 1 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/crunchr/vertical-research/` 8 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/cybercare/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/cybercare/raw/` 2 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/cybercare/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/endor-labs/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/endor-labs/raw/` 2 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/endor-labs/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/engine/` 5 files, 18:32 to 18:32
-- `Work/job-hunt/company-research/engine/raw/` 9 files, 18:31 to 18:32
-- `Work/job-hunt/company-research/engine/vertical-research/` 6 files, 18:32 to 18:32
-- `Work/job-hunt/company-research/fin/` 5 files, 16:15 to 16:37
-- `Work/job-hunt/company-research/fin/raw/` 3 files, 16:14 to 16:16
-- `Work/job-hunt/company-research/fin/vertical-research/` 6 files, 16:15 to 16:15
-- `Work/job-hunt/company-research/fonio-ai/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/fonio-ai/raw/` 2 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/fonio-ai/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/forgepoint/` 5 files, 17:07 to 19:35
-- `Work/job-hunt/company-research/forgepoint/raw/` 2 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/forgepoint/vertical-research/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/genius-ai/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/genius-ai/raw/` 2 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/genius-ai/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/gigarev/` 5 files, 16:18 to 16:37
-- `Work/job-hunt/company-research/gigarev/raw/` 1 files, 16:18 to 16:18
-- `Work/job-hunt/company-research/gigarev/vertical-research/` 6 files, 16:18 to 16:18
-- `Work/job-hunt/company-research/gtm-base/` 5 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/gtm-base/raw/` 2 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/gtm-base/vertical-research/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/halter/` 5 files, 16:21 to 16:37
-- `Work/job-hunt/company-research/halter/raw/` 2 files, 16:20 to 16:21
-- `Work/job-hunt/company-research/halter/vertical-research/` 6 files, 16:21 to 16:25
-- `Work/job-hunt/company-research/ineight/` 5 files, 18:47 to 18:48
-- `Work/job-hunt/company-research/ineight/raw/` 3 files, 18:47 to 18:48
-- `Work/job-hunt/company-research/ineight/vertical-research/` 6 files, 18:48 to 18:48
-- `Work/job-hunt/company-research/jazz/` 5 files, 18:37 to 18:38
-- `Work/job-hunt/company-research/jazz/raw/` 3 files, 18:35 to 18:37
-- `Work/job-hunt/company-research/jazz/vertical-research/` 6 files, 18:37 to 18:38
-- `Work/job-hunt/company-research/justworks/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/justworks/raw/` 3 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/justworks/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/leadpoet-labs/` 5 files, 16:24 to 16:37
-- `Work/job-hunt/company-research/leadpoet-labs/raw/` 2 files, 16:24 to 16:24
-- `Work/job-hunt/company-research/leadpoet-labs/vertical-research/` 6 files, 16:24 to 16:24
-- `Work/job-hunt/company-research/leanscale/` 5 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/leanscale/raw/` 8 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/leanscale/vertical-research/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/legalist/` 5 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/legalist/raw/` 1 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/legalist/vertical-research/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/marqeta/` 5 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/marqeta/raw/` 4 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/marqeta/vertical-research/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/mews/` 5 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/mews/raw/` 3 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/mews/vertical-research/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/mormedi/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/mormedi/raw/` 1 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/mormedi/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/mvp1-ventures/` 5 files, 18:42 to 18:44
-- `Work/job-hunt/company-research/mvp1-ventures/raw/` 2 files, 18:42 to 18:43
-- `Work/job-hunt/company-research/mvp1-ventures/vertical-research/` 6 files, 18:43 to 18:43
-- `Work/job-hunt/company-research/nylon/` 5 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/nylon/raw/` 2 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/nylon/vertical-research/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/olive-ai/` 5 files, 18:44 to 18:45
-- `Work/job-hunt/company-research/olive-ai/raw/` 7 files, 18:46 to 18:46
-- `Work/job-hunt/company-research/olive-ai/vertical-research/` 6 files, 18:45 to 18:45
-- `Work/job-hunt/company-research/partsbase/` 5 files, 16:24 to 19:35
-- `Work/job-hunt/company-research/partsbase/raw/` 3 files, 16:24 to 19:35
-- `Work/job-hunt/company-research/partsbase/vertical-research/` 6 files, 16:24 to 16:25
-- `Work/job-hunt/company-research/perplexity/` 5 files, 16:14 to 16:37
-- `Work/job-hunt/company-research/perplexity/raw/` 2 files, 16:13 to 16:14
-- `Work/job-hunt/company-research/perplexity/vertical-research/` 6 files, 16:15 to 16:15
-- `Work/job-hunt/company-research/planhat/` 5 files, 16:20 to 16:37
-- `Work/job-hunt/company-research/planhat/raw/` 2 files, 16:20 to 16:20
-- `Work/job-hunt/company-research/planhat/vertical-research/` 6 files, 16:20 to 16:20
-- `Work/job-hunt/company-research/pragmatike/` 5 files, 18:22 to 18:22
-- `Work/job-hunt/company-research/pragmatike/raw/` 3 files, 18:20 to 18:20
-- `Work/job-hunt/company-research/pragmatike/vertical-research/` 6 files, 18:22 to 18:22
-- `Work/job-hunt/company-research/reach-ai/` 5 files, 16:17 to 16:38
-- `Work/job-hunt/company-research/reach-ai/raw/` 1 files, 16:17 to 16:17
-- `Work/job-hunt/company-research/reach-ai/vertical-research/` 6 files, 16:17 to 16:25
-- `Work/job-hunt/company-research/rematiq/` 5 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/rematiq/raw/` 2 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/rematiq/vertical-research/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/roameris/` 5 files, 18:29 to 18:29
-- `Work/job-hunt/company-research/roameris/raw/` 14 files, 18:28 to 18:29
-- `Work/job-hunt/company-research/roameris/vertical-research/` 6 files, 18:29 to 18:29
-- `Work/job-hunt/company-research/sainapse/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/sainapse/raw/` 3 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/sainapse/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/salesloft/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/salesloft/raw/` 1 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/salesloft/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/securin/` 5 files, 18:39 to 18:39
-- `Work/job-hunt/company-research/securin/raw/` 2 files, 18:38 to 18:39
-- `Work/job-hunt/company-research/securin/vertical-research/` 6 files, 18:39 to 18:39
-- `Work/job-hunt/company-research/sellent/` 5 files, 18:45 to 18:46
-- `Work/job-hunt/company-research/sellent/raw/` 5 files, 18:45 to 18:45
-- `Work/job-hunt/company-research/sellent/vertical-research/` 6 files, 18:45 to 18:46
-- `Work/job-hunt/company-research/sjh-group/` 5 files, 18:34 to 18:34
-- `Work/job-hunt/company-research/sjh-group/raw/` 7 files, 18:34 to 18:34
-- `Work/job-hunt/company-research/sjh-group/vertical-research/` 6 files, 18:34 to 18:34
-- `Work/job-hunt/company-research/spread-ai/` 5 files, 16:22 to 16:37
-- `Work/job-hunt/company-research/spread-ai/raw/` 2 files, 16:22 to 16:22
-- `Work/job-hunt/company-research/spread-ai/vertical-research/` 6 files, 16:22 to 16:25
-- `Work/job-hunt/company-research/sriai-revenue-engine/` 5 files, 18:26 to 18:27
-- `Work/job-hunt/company-research/sriai-revenue-engine/raw/` 1 files, 18:26 to 18:26
-- `Work/job-hunt/company-research/sriai-revenue-engine/vertical-research/` 6 files, 18:27 to 18:27
-- `Work/job-hunt/company-research/sun-store/` 5 files, 18:40 to 18:40
-- `Work/job-hunt/company-research/sun-store/raw/` 3 files, 18:39 to 18:40
-- `Work/job-hunt/company-research/sun-store/vertical-research/` 6 files, 18:40 to 18:40
-- `Work/job-hunt/company-research/tickpop/` 5 files, 18:26 to 18:27
-- `Work/job-hunt/company-research/tickpop/raw/` 5 files, 18:25 to 18:26
-- `Work/job-hunt/company-research/tickpop/vertical-research/` 6 files, 18:27 to 18:27
-- `Work/job-hunt/company-research/tutor-intelligence/` 5 files, 18:23 to 18:24
-- `Work/job-hunt/company-research/tutor-intelligence/raw/` 2 files, 18:23 to 18:23
-- `Work/job-hunt/company-research/tutor-intelligence/vertical-research/` 6 files, 18:24 to 18:24
-- `Work/job-hunt/company-research/united-world-telecom/` 5 files, 18:30 to 19:35
-- `Work/job-hunt/company-research/united-world-telecom/raw/` 4 files, 18:30 to 18:30
-- `Work/job-hunt/company-research/united-world-telecom/vertical-research/` 6 files, 18:30 to 19:35
-- `Work/job-hunt/company-research/unkapped/` 5 files, 18:32 to 18:32
-- `Work/job-hunt/company-research/unkapped/raw/` 4 files, 18:32 to 18:32
-- `Work/job-hunt/company-research/unkapped/vertical-research/` 6 files, 18:32 to 18:32
-- `Work/job-hunt/company-research/vega/` 5 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/vega/raw/` 9 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/vega/vertical-research/` 6 files, 16:47 to 16:47
-- `Work/job-hunt/company-research/venn/` 5 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/venn/raw/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/company-research/venn/vertical-research/` 6 files, 17:07 to 17:07
-- `Work/job-hunt/job-postings/` 1 files, 16:38 to 16:38
-- `Work/job-hunt/job-postings/2026-11-11-to-2026-11-19/` 3 files, 15:56 to 16:38
-- `Work/job-hunt/job-postings/2026-11-11-to-2026-11-19/raw/` 12 files, 15:53 to 15:56
-- `Work/job-hunt/job-postings/2026-11-11-to-2026-11-19/raw/retry/` 17 files, 16:07 to 16:09
-- `Work/job-hunt/master_docs/` 50 files, 19:26 to 19:35
-
-## 2026-11-18
-
-### 2026-11-17-9765590b (workspace), 13:23 to 13:23, 1 files
-- `.machine/chats/2026-11-17-9765590b/`
-  - 13:23 `session.yaml` (Edit, once)
-
-### 2026-11-18-substack-reading-list (job-hunt), 18:33 to 18:40, 2 files
-- `.machine/Building/gtm-reading-list/`
-  - 18:40 `gtm-reading-and-follow-list-2026-11-18.md` (Write, once)
-- `Brain/MACHINE/knowledge/`
-  - 18:33 `substack-reading-list-2026-11-18.md` (Write, once)
-
-### 2026-11-18-sp-records-kanban (workspace), 18:50 to 18:50, 1 files
-- `.machine/scripts/`
-  - 18:50 `sp-records-board.py` (Write, once)
-
-### 2026-11-18-sp-bar-and-keystroke-menu (off-scope), 20:54 to 20:54, 1 files
-- `.machine/chats/2026-11-18-df9c2725/`
-  - 20:54 `state.yaml` (Write, once)
-
-### 2026-11-18-518f0434 (off-scope), 23:23 to 23:47, 3 files
-- `.claude/tools/`
-  - 23:42 `tools.yaml` (Edit, once)
-- `.machine/chats/2026-11-18-518f0434/`
-  - 23:23 `session.yaml` (Edit, once)
-  - 23:26 `state.yaml` (Edit, x3, last 23:47)
-
-### no chat logged it (shell or other tool), 8 files
-- `.machine/Building/time-left/` 3 files, 19:38 to 19:46
-- `.machine/Building/tray-box/` 3 files, 19:25 to 19:39
-- `Brain/MACHINE/knowledge/` 1 files, 18:40 to 18:40
-- `Work/job-hunt/` 1 files, 18:29 to 18:29
-
-## 2026-11-16
-
-### 2026-11-16-chatgpt-project-export (workspace), 16:19 to 16:19, 1 files
-- `./`
-  - 16:19 `ChatGPT_Project_Instructions.txt` (Write, once)
-
-### 2026-11-16-master-docs-standardize (job-hunt), 17:02 to 17:12, 12 files
-- `.machine/Building/master-docs-standardize/`
-  - 17:02 `audit-master-docs.py` (Write, once)
-  - 17:03 `information-schema.yaml` (Write, once)
-  - 17:03 `readability-checklist.yaml` (Write, once)
-  - 17:04 `readability-scores.yaml` (Write, once)
-  - 17:05 `pilot_lib.py` (Write, once)
-  - 17:06 `build_secfix.py` (Write, once)
-  - 17:08 `build_bettercontact.py` (Write, once)
-  - 17:09 `build_firstops.py` (Write, once)
-  - 17:11 `master-document-audit.md` (Write, once)
-  - 17:12 `formatting-guide.md` (Write, once)
-  - 17:12 `pilot-comparison.md` (Write, once)
-  - 17:12 `adoption-recommendation.md` (Write, once)
-
-### 2026-11-16-human-playbook-additions (job-hunt), 20:39 to 20:59, 5 files
-- `./`
-  - 20:52 `workspace.yaml` (Edit, once)
-- `.claude/checklists/`
-  - 20:59 `company-study.yaml` (Edit, x3, last 20:59)
-- `.claude/pipelines/job-hunt/`
-  - 20:59 `company-research.yaml` (Edit, x3, last 20:59)
-- `Brain/MACHINE/knowledge/`
-  - 20:39 `human-playbook-additions.md` (Write, once)
-  - 20:59 `public-filings-study-guide.md` (Write, once)
-
-### 2026-11-16-filings-gate-and-cleanup (job-hunt), 21:12 to 21:12, 1 files
-- `Brain/MACHINE/knowledge/`
-  - 21:12 `secfix-playbook-run.md` (Write, once)
-
-### no chat logged it (shell or other tool), 41 files
-- `.claude/docs/` 1 files, 17:47 to 17:47
-- `.claude/pipelines/job-hunt/` 1 files, 17:47 to 17:47
-- `.claude/templates/` 3 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/` 1 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/after/` 2 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/after/.claude/docs/` 2 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/after/.claude/pipelines/job-hunt/` 1 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/after/.claude/templates/` 3 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/after/Brain/MACHINE/knowledge/` 1 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/before/` 2 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/before/.claude/docs/` 2 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/before/.claude/pipelines/job-hunt/` 1 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/before/.claude/templates/` 1 files, 17:47 to 17:47
-- `.machine/Building/company-study-workflow/before/Brain/MACHINE/knowledge/` 1 files, 17:47 to 17:47
-- `.machine/Building/filings-step/` 4 files, 21:00 to 21:00
-- `.machine/Building/human-playbook-additions/` 1 files, 20:39 to 20:39
-- `.machine/Building/master-docs-standardize/` 7 files, 17:02 to 17:10
-- `.machine/Building/master-docs-standardize/pilot/` 3 files, 17:10 to 17:11
-- `.machine/Building/secfix-playbook-run/` 2 files, 21:12 to 21:12
-- `Brain/MACHINE/checklists/` 1 files, 20:56 to 20:56
-- `Brain/MACHINE/knowledge/` 1 files, 17:47 to 17:47
-
-## 2026-11-15
-
-### 2026-11-15-complete-company-studies-pilot (job-hunt), 16:20 to 16:22, 4 files
-- `.machine/Building/company-study-completion/cohort-one/captivateiq/`
-  - 16:22 `checklist.yaml` (Write, once)
-- `.machine/Building/company-study-completion/cohort-one/captivateiq/company-research/captivateiq/study/`
-  - 16:21 `employer-board-1.yaml` (Write, once)
-  - 16:22 `manifest.yaml` (Write, once)
-- `.machine/Building/company-study-completion/cohort-one/fleetio/`
-  - 16:20 `proposed-master.md` (Write, once)
-
-### no chat logged it (shell or other tool), 370 files
-- `.machine/Building/company-study-completion/` 1 files, 16:07 to 16:07
-- `.machine/Building/company-study-completion/cohort-one/bettercontact/` 2 files, 16:16 to 16:16
-- `.machine/Building/company-study-completion/cohort-one/bettercontact/company-research/bettercontact/study/` 12 files, 16:09 to 16:16
-- `.machine/Building/company-study-completion/cohort-one/blackwall/` 2 files, 16:16 to 16:16
-- `.machine/Building/company-study-completion/cohort-one/blackwall/company-research/blackwall/study/` 11 files, 16:15 to 16:16
-- `.machine/Building/company-study-completion/cohort-one/captivateiq/company-research/captivateiq/study/` 3 files, 16:22 to 16:22
-- `.machine/Building/company-study-completion/cohort-one/chainalysis/` 2 files, 16:22 to 16:22
-- `.machine/Building/company-study-completion/cohort-one/chainalysis/company-research/chainalysis/study/` 9 files, 16:21 to 16:22
-- `.machine/Building/company-study-completion/cohort-one/fleetio/` 1 files, 16:19 to 16:19
-- `.machine/Building/company-study-completion/cohort-one/fleetio/company-research/fleetio/study/` 9 files, 16:18 to 16:19
-- `.machine/Building/company-study-completion/cohort-one/fleetio/company-research/fleetio/study/raw/` 2 files, 16:18 to 16:18
-- `.machine/Building/company-study-completion/cohort-one/nango/` 1 files, 16:20 to 16:20
-- `.machine/Building/company-study-completion/cohort-one/nango/company-research/nango/study/` 9 files, 16:20 to 16:20
-- `.machine/Building/company-study-completion/cohort-two/` 1 files, 16:09 to 16:09
-- `.machine/Building/company-study-completion/cohort-two/freed/company-research/freed/study/` 1 files, 16:09 to 16:09
-- `.machine/Building/company-study-completion/cohort-two/magic/company-research/magic/study/` 1 files, 16:09 to 16:09
-- `.machine/Building/company-study-completion/cohort-two/mudita-studios/company-research/mudita-studios/study/` 1 files, 16:09 to 16:09
-- `.machine/Building/company-study-completion/cohort-two/runware/company-research/runware/study/` 1 files, 16:09 to 16:09
-- `.machine/Building/company-study-completion/cohort-two/secfix/company-research/secfix/study/` 1 files, 16:09 to 16:09
-- `.machine/Building/company-study-completion/cohort-two/strella/company-research/strella/study/` 1 files, 16:09 to 16:09
-- `.machine/Building/company-study-completion/reviews/` 72 files, 16:09 to 16:09
-- `.machine/Building/correct-pilot-verdicts/` 5 files, 16:40 to 16:40
-- `Brain/MACHINE/checklists/` 5 files, 16:03 to 16:07
-- `Work/job-hunt/company-research/anchor-sprint/` 7 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/anchor-sprint/raw/` 15 files, 15:46 to 15:56
-- `Work/job-hunt/company-research/anchor-sprint/vertical-research/` 4 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/ciridae/` 1 files, 15:49 to 15:49
-- `Work/job-hunt/company-research/clay/vertical-research/` 1 files, 15:49 to 15:49
-- `Work/job-hunt/company-research/dept/` 1 files, 15:51 to 15:51
-- `Work/job-hunt/company-research/dept/vertical-research/` 2 files, 15:51 to 15:51
-- `Work/job-hunt/company-research/dirac-trading-group/` 7 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/dirac-trading-group/raw/` 21 files, 15:46 to 15:56
-- `Work/job-hunt/company-research/dirac-trading-group/vertical-research/` 4 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/goodspace-ai/` 7 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/goodspace-ai/raw/` 16 files, 15:46 to 15:56
-- `Work/job-hunt/company-research/goodspace-ai/vertical-research/` 4 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/innovamat/` 1 files, 15:49 to 15:49
-- `Work/job-hunt/company-research/kameleoon/raw/` 1 files, 15:49 to 15:49
-- `Work/job-hunt/company-research/konica-minolta/` 7 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/konica-minolta/raw/` 16 files, 15:46 to 15:56
-- `Work/job-hunt/company-research/konica-minolta/vertical-research/` 4 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/monto/` 7 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/monto/raw/` 15 files, 15:46 to 15:56
-- `Work/job-hunt/company-research/monto/vertical-research/` 4 files, 15:50 to 15:56
-- `Work/job-hunt/company-research/secfix/` 1 files, 15:54 to 15:54
-- `Work/job-hunt/company-research/sendbird/` 1 files, 15:49 to 15:49
-- `Work/job-hunt/company-research/strella/` 1 files, 15:53 to 15:53
-- `Work/job-hunt/company-research/true-talent-solutions-partners/` 7 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/true-talent-solutions-partners/raw/` 11 files, 15:46 to 15:56
-- `Work/job-hunt/company-research/true-talent-solutions-partners/vertical-research/` 4 files, 15:50 to 15:54
-- `Work/job-hunt/company-research/versapay/` 1 files, 15:49 to 15:49
-- `Work/job-hunt/job-postings/` 2 files, 15:58 to 16:01
-- `Work/job-hunt/job-postings/2026-11-01-to-2026-11-11/` 2 files, 15:58 to 16:01
-- `Work/job-hunt/master_docs/` 42 files, 15:59 to 16:40
-
-## 2026-11-14
-
-### 2026-11-14-next-ten-company-research (job-hunt), 18:45 to 19:02, 30 files
-- `.machine/Building/next-ten-research/firstops/company-research/firstops/`
-  - 19:02 `posting-snapshot.md` (Write, once)
-  - 19:02 `company.yaml` (Write, once)
-  - 19:02 `opportunity.yaml` (Write, once)
-  - 19:02 `content-analysis.yaml` (Write, once)
-  - 19:02 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/next-ten-research/firstops/company-research/firstops/raw/`
-  - 19:02 `README.yaml` (Write, once)
-- `.machine/Building/next-ten-research/firstops/company-research/firstops/vertical-research/`
-  - 19:02 `sources.yaml` (Write, once)
-  - 19:02 `claims.yaml` (Write, once)
-  - 19:02 `findings.yaml` (Write, once)
-  - 19:02 `competitors-long-list.yaml` (Write, once)
-  - 19:02 `product-gaps.yaml` (Write, once)
-  - 19:02 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/next-ten-research/firstops/master_docs/`
-  - 19:02 `firstops.md` (Write, once)
-- `.machine/Building/next-ten-research/nash/master_docs/`
-  - 19:02 `nash.md` (Write, once)
-- `.machine/Building/next-ten-research/roboflow/company-research/roboflow/`
-  - 18:48 `company.yaml` (Write, once)
-  - 18:48 `opportunity.yaml` (Write, once)
-  - 18:48 `posting-snapshot.md` (Write, once)
-  - 18:49 `content-analysis.yaml` (Write, once)
-  - 18:50 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/next-ten-research/roboflow/company-research/roboflow/raw/`
-  - 18:48 `README.yaml` (Write, once)
-- `.machine/Building/next-ten-research/roboflow/company-research/roboflow/vertical-research/`
-  - 18:48 `sources.yaml` (Write, once)
-  - 18:49 `claims.yaml` (Write, once)
-  - 18:49 `findings.yaml` (Write, once)
-  - 18:49 `competitors-long-list.yaml` (Write, once)
-  - 18:49 `product-gaps.yaml` (Write, once)
-  - 18:49 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/next-ten-research/roboflow/master_docs/`
-  - 18:51 `roboflow.md` (Write, once)
-- `.machine/Building/next-ten-research/versapay/master_docs/`
-  - 19:00 `versapay.md` (Write, once)
-- `.machine/Building/research-clay/master_docs/`
-  - 18:52 `clay.md` (Write, once)
-- `Work/job-hunt/`
-  - 18:45 `next-ten-companies.md` (Write, once)
-
-### 2026-11-14-second-ten-company-research (job-hunt), 19:29 to 19:43, 4 files
-- `.machine/Building/second-ten-research/braintrust/master_docs/`
-  - 19:37 `braintrust.md` (Write, once)
-- `.machine/Building/second-ten-research/justpark/master_docs/`
-  - 19:38 `justpark.md` (Write, once)
-- `.machine/Building/second-ten-research/lemlist/master_docs/`
-  - 19:43 `lemlist.md` (Write, once)
-- `.machine/Building/second-ten-research/pubnub/master_docs/`
-  - 19:29 `pubnub.md` (Write, once)
-
-### 2026-11-14-third-ten-company-research (job-hunt), 20:09 to 20:23, 30 files
-- `.machine/Building/third-ten-research/crexi/master_docs/`
-  - 20:13 `crexi.md` (Write, once)
-- `.machine/Building/third-ten-research/kernel/master_docs/`
-  - 20:09 `kernel.md` (Write, once)
-- `.machine/Building/third-ten-research/new-relic/company-research/new-relic/`
-  - 20:14 `company.yaml` (Write, once)
-  - 20:14 `opportunity.yaml` (Write, once)
-  - 20:14 `posting-snapshot.md` (Write, once)
-  - 20:15 `content-analysis.yaml` (Write, once)
-  - 20:15 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/third-ten-research/new-relic/company-research/new-relic/raw/`
-  - 20:15 `README.yaml` (Write, once)
-- `.machine/Building/third-ten-research/new-relic/company-research/new-relic/vertical-research/`
-  - 20:15 `sources.yaml` (Write, once)
-  - 20:15 `claims.yaml` (Write, once)
-  - 20:15 `findings.yaml` (Write, once)
-  - 20:15 `competitors-long-list.yaml` (Write, once)
-  - 20:15 `product-gaps.yaml` (Write, once)
-  - 20:15 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/third-ten-research/new-relic/master_docs/`
-  - 20:16 `new-relic.md` (Write, once)
-- `.machine/Building/third-ten-research/nscale/master_docs/`
-  - 20:23 `nscale.md` (Write, once)
-- `.machine/Building/third-ten-research/productboard/company-research/productboard/`
-  - 20:20 `company.yaml` (Write, once)
-  - 20:20 `opportunity.yaml` (Write, once)
-  - 20:21 `content-analysis.yaml` (Write, once)
-  - 20:21 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/third-ten-research/productboard/company-research/productboard/raw/`
-  - 20:20 `README.yaml` (Write, once)
-- `.machine/Building/third-ten-research/productboard/company-research/productboard/vertical-research/`
-  - 20:20 `sources.yaml` (Write, once)
-  - 20:20 `claims.yaml` (Write, once)
-  - 20:20 `competitors-long-list.yaml` (Write, once)
-  - 20:20 `findings.yaml` (Write, once)
-  - 20:20 `product-gaps.yaml` (Write, once)
-  - 20:21 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/third-ten-research/productboard/master_docs/`
-  - 20:21 `productboard.md` (Write, once)
-- `.machine/Building/third-ten-research/techdome/master_docs/`
-  - 20:15 `techdome.md` (Write, once)
-- `.machine/Building/third-ten-research/trellis-ai/master_docs/`
-  - 20:19 `trellis-ai.md` (Write, once)
-
-### 2026-11-14-fourth-ten-company-research (job-hunt), 21:51 to 22:14, 39 files
-- `.machine/Building/fourth-ten-research/apaleo/master_docs/`
-  - 22:11 `apaleo.md` (Write, once)
-- `.machine/Building/fourth-ten-research/ciridae/master_docs/`
-  - 21:55 `ciridae.md` (Write, once)
-- `.machine/Building/fourth-ten-research/efficy/master_docs/`
-  - 21:58 `efficy.md` (Write, once)
-- `.machine/Building/fourth-ten-research/innovamat/master_docs/`
-  - 21:52 `innovamat.md` (Write, once)
-- `.machine/Building/fourth-ten-research/lumapps/company-research/lumapps/`
-  - 22:05 `company.yaml` (Edit/Write, x2, last 22:05)
-  - 22:05 `opportunity.yaml` (Write, once)
-  - 22:05 `posting-snapshot.md` (Write, once)
-  - 22:07 `content-analysis.yaml` (Write, once)
-  - 22:07 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/fourth-ten-research/lumapps/company-research/lumapps/raw/`
-  - 22:05 `README.yaml` (Write, once)
-- `.machine/Building/fourth-ten-research/lumapps/company-research/lumapps/vertical-research/`
-  - 22:06 `sources.yaml` (Write, once)
-  - 22:06 `claims.yaml` (Write, once)
-  - 22:06 `findings.yaml` (Write, once)
-  - 22:06 `competitors-long-list.yaml` (Write, once)
-  - 22:06 `product-gaps.yaml` (Write, once)
-  - 22:06 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/fourth-ten-research/lumapps/master_docs/`
-  - 22:07 `lumapps.md` (Write, once)
-- `.machine/Building/fourth-ten-research/omnissa/company-research/omnissa/`
-  - 21:58 `company.yaml` (Write, once)
-  - 21:58 `opportunity.yaml` (Write, once)
-  - 22:00 `content-analysis.yaml` (Write, once)
-  - 22:00 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/fourth-ten-research/omnissa/company-research/omnissa/vertical-research/`
-  - 21:59 `sources.yaml` (Write, once)
-  - 21:59 `claims.yaml` (Write, once)
-  - 21:59 `competitors-long-list.yaml` (Write, once)
-  - 21:59 `findings.yaml` (Write, once)
-  - 21:59 `product-gaps.yaml` (Write, once)
-  - 21:59 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/fourth-ten-research/omnissa/master_docs/`
-  - 22:00 `omnissa.md` (Write, once)
-- `.machine/Building/fourth-ten-research/sendbird/company-research/sendbird/`
-  - 22:01 `company.yaml` (Write, once)
-  - 22:01 `opportunity.yaml` (Write, once)
-  - 22:01 `posting-snapshot.md` (Write, once)
-- `.machine/Building/fourth-ten-research/sendbird/company-research/sendbird/raw/`
-  - 22:01 `README.yaml` (Write, once)
-- `.machine/Building/fourth-ten-research/sendbird/master_docs/`
-  - 22:01 `sendbird.md` (Write, once)
-- `.machine/Building/fourth-ten-research/strella/company-research/strella/`
-  - 21:54 `content-analysis.yaml` (Write, once)
-  - 21:54 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/fourth-ten-research/strella/master_docs/`
-  - 21:54 `strella.md` (Write, once)
-- `.machine/Building/fourth-ten-research/wordsmith/master_docs/`
-  - 21:51 `wordsmith.md` (Write, once)
-- `.machine/Building/fourth-ten-research/zoominfo/master_docs/`
-  - 22:06 `zoominfo.md` (Write, once)
-- `Work/job-hunt/`
-  - 22:14 `next-ten-companies-5.md` (Write, once)
-
-### 2026-11-14-claude-company-research-review (job-hunt), 22:17 to 23:03, 66 files
-- `.machine/Building/fifth-ten-research/blp/company-research/blp/`
-  - 22:33 `company.yaml` (Write, once)
-  - 22:33 `opportunity.yaml` (Write, once)
-  - 22:34 `problems-and-builds.yaml` (Write, once)
-  - 22:35 `content-analysis.yaml` (Write, once)
-- `.machine/Building/fifth-ten-research/blp/company-research/blp/vertical-research/`
-  - 22:33 `sources.yaml` (Write, once)
-  - 22:33 `claims.yaml` (Write, once)
-  - 22:34 `competitors-long-list.yaml` (Write, once)
-  - 22:34 `adversarial-test.yaml` (Write, once)
-  - 22:34 `product-gaps.yaml` (Write, once)
-  - 22:34 `findings.yaml` (Write, once)
-- `.machine/Building/fifth-ten-research/blp/master_docs/`
-  - 22:35 `blp.md` (Write, once)
-- `.machine/Building/fifth-ten-research/imago/company-research/imago/`
-  - 22:32 `company.yaml` (Write, once)
-  - 22:32 `opportunity.yaml` (Write, once)
-  - 22:32 `posting-snapshot.md` (Write, once)
-  - 22:33 `content-analysis.yaml` (Write, once)
-  - 22:33 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/fifth-ten-research/imago/company-research/imago/raw/`
-  - 22:32 `README.yaml` (Write, once)
-- `.machine/Building/fifth-ten-research/imago/company-research/imago/vertical-research/`
-  - 22:32 `sources.yaml` (Write, once)
-  - 22:33 `claims.yaml` (Write, once)
-  - 22:33 `findings.yaml` (Write, once)
-  - 22:33 `competitors-long-list.yaml` (Write, once)
-  - 22:33 `product-gaps.yaml` (Write, once)
-  - 22:33 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/fifth-ten-research/imago/master_docs/`
-  - 22:33 `imago.md` (Write, once)
-- `.machine/Building/fifth-ten-research/logzio/company-research/logzio/`
-  - 22:22 `posting-snapshot.md` (Write, once)
-- `.machine/Building/fifth-ten-research/logzio/master_docs/`
-  - 22:24 `logzio.md` (Write, once)
-- `.machine/Building/fifth-ten-research/nectar/master_docs/`
-  - 22:19 `nectar.md` (Write, once)
-- `.machine/Building/fifth-ten-research/pergolux/company-research/pergolux/`
-  - 22:17 `company.yaml` (Write, once)
-  - 22:17 `opportunity.yaml` (Write, once)
-  - 22:19 `problems-and-builds.yaml` (Write, once)
-  - 22:19 `content-analysis.yaml` (Write, once)
-- `.machine/Building/fifth-ten-research/pergolux/company-research/pergolux/raw/`
-  - 22:17 `README.yaml` (Write, once)
-- `.machine/Building/fifth-ten-research/pergolux/company-research/pergolux/vertical-research/`
-  - 22:18 `sources.yaml` (Write, once)
-  - 22:18 `claims.yaml` (Write, once)
-  - 22:18 `competitors-long-list.yaml` (Write, once)
-  - 22:18 `findings.yaml` (Write, once)
-  - 22:18 `product-gaps.yaml` (Write, once)
-  - 22:18 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/fifth-ten-research/pergolux/master_docs/`
-  - 22:20 `pergolux.md` (Write, once)
-- `.machine/Building/fifth-ten-research/rapidworks/master_docs/`
-  - 22:30 `rapidworks.md` (Write, once)
-- `.machine/Building/fifth-ten-research/vendasta/master_docs/`
-  - 22:27 `vendasta.md` (Write, once)
-- `.machine/Building/sixth-ten-research/dept/master_docs/`
-  - 23:03 `dept.md` (Write, once)
-- `.machine/Building/sixth-ten-research/flowgen-labs/master_docs/`
-  - 23:03 `flowgen-labs.md` (Write, once)
-- `.machine/Building/sixth-ten-research/parameter/company-research/parameter/`
-  - 22:56 `company.yaml` (Edit/Write, x3, last 22:56)
-  - 22:56 `opportunity.yaml` (Write, once)
-  - 22:57 `content-analysis.yaml` (Write, once)
-  - 22:58 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/sixth-ten-research/parameter/company-research/parameter/raw/`
-  - 22:56 `README.yaml` (Write, once)
-- `.machine/Building/sixth-ten-research/parameter/company-research/parameter/vertical-research/`
-  - 22:56 `sources.yaml` (Write, once)
-  - 22:56 `claims.yaml` (Write, once)
-  - 22:57 `competitors-long-list.yaml` (Write, once)
-  - 22:57 `product-gaps.yaml` (Write, once)
-  - 22:57 `findings.yaml` (Write, once)
-  - 22:58 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/sixth-ten-research/parameter/master_docs/`
-  - 22:59 `parameter.md` (Write, once)
-- `.machine/Building/sixth-ten-research/shadeinc/company-research/shadeinc/`
-  - 22:56 `company.yaml` (Write, once)
-  - 22:56 `opportunity.yaml` (Write, once)
-  - 22:58 `content-analysis.yaml` (Write, once)
-  - 22:58 `problems-and-builds.yaml` (Write, once)
-- `.machine/Building/sixth-ten-research/shadeinc/company-research/shadeinc/vertical-research/`
-  - 22:56 `sources.yaml` (Write, once)
-  - 22:57 `claims.yaml` (Write, once)
-  - 22:57 `findings.yaml` (Write, once)
-  - 22:57 `competitors-long-list.yaml` (Write, once)
-  - 22:57 `product-gaps.yaml` (Edit/Write, x2, last 22:58)
-  - 22:58 `adversarial-test.yaml` (Write, once)
-- `.machine/Building/sixth-ten-research/shadeinc/master_docs/`
-  - 22:59 `shadeinc.md` (Write, once)
-
-### no chat logged it (shell or other tool), 1341 files
-- `.machine/Building/claude-company-research-review/` 1 files, 22:16 to 22:16
-- `.machine/Building/fifth-ten-research/` 1 files, 22:36 to 22:36
-- `.machine/Building/fifth-ten-research/aspire-software/company-research/aspire-software/` 5 files, 22:35 to 22:36
-- `.machine/Building/fifth-ten-research/aspire-software/company-research/aspire-software/raw/` 3 files, 22:34 to 22:35
-- `.machine/Building/fifth-ten-research/aspire-software/company-research/aspire-software/vertical-research/` 6 files, 22:35 to 22:36
-- `.machine/Building/fifth-ten-research/aspire-software/master_docs/` 1 files, 22:36 to 22:36
-- `.machine/Building/fifth-ten-research/blp/company-research/blp/` 1 files, 22:33 to 22:33
-- `.machine/Building/fifth-ten-research/blp/company-research/blp/raw/` 2 files, 22:31 to 22:33
-- `.machine/Building/fifth-ten-research/didero/company-research/didero/` 5 files, 22:22 to 22:24
-- `.machine/Building/fifth-ten-research/didero/company-research/didero/raw/` 2 files, 22:20 to 22:22
-- `.machine/Building/fifth-ten-research/didero/company-research/didero/vertical-research/` 6 files, 22:23 to 22:24
-- `.machine/Building/fifth-ten-research/didero/master_docs/` 1 files, 22:24 to 22:24
-- `.machine/Building/fifth-ten-research/elmo-software/company-research/elmo-software/` 5 files, 22:29 to 22:30
-- `.machine/Building/fifth-ten-research/elmo-software/company-research/elmo-software/raw/` 1 files, 22:29 to 22:29
-- `.machine/Building/fifth-ten-research/elmo-software/company-research/elmo-software/vertical-research/` 6 files, 22:30 to 22:30
-- `.machine/Building/fifth-ten-research/elmo-software/master_docs/` 1 files, 22:31 to 22:31
-- `.machine/Building/fifth-ten-research/logzio/company-research/logzio/` 4 files, 22:21 to 22:23
-- `.machine/Building/fifth-ten-research/logzio/company-research/logzio/raw/` 3 files, 22:19 to 22:22
-- `.machine/Building/fifth-ten-research/logzio/company-research/logzio/vertical-research/` 6 files, 22:22 to 22:23
-- `.machine/Building/fifth-ten-research/nectar/company-research/nectar/` 5 files, 22:17 to 22:18
-- `.machine/Building/fifth-ten-research/nectar/company-research/nectar/raw/` 3 files, 22:15 to 22:18
-- `.machine/Building/fifth-ten-research/nectar/company-research/nectar/vertical-research/` 6 files, 22:17 to 22:18
-- `.machine/Building/fifth-ten-research/pergolux/company-research/pergolux/` 1 files, 22:20 to 22:20
-- `.machine/Building/fifth-ten-research/pergolux/company-research/pergolux/raw/` 1 files, 22:15 to 22:15
-- `.machine/Building/fifth-ten-research/rapidworks/company-research/rapidworks/` 5 files, 22:26 to 22:27
-- `.machine/Building/fifth-ten-research/rapidworks/company-research/rapidworks/raw/` 1 files, 22:26 to 22:26
-- `.machine/Building/fifth-ten-research/rapidworks/company-research/rapidworks/vertical-research/` 7 files, 22:26 to 22:27
-- `.machine/Building/fifth-ten-research/vendasta/company-research/vendasta/` 5 files, 22:27 to 22:27
-- `.machine/Building/fifth-ten-research/vendasta/company-research/vendasta/raw/` 4 files, 22:25 to 22:27
-- `.machine/Building/fifth-ten-research/vendasta/company-research/vendasta/vertical-research/` 6 files, 22:27 to 22:27
-- `.machine/Building/fourth-ten-research/` 1 files, 22:11 to 22:11
-- `.machine/Building/fourth-ten-research/apaleo/company-research/apaleo/` 5 files, 22:09 to 22:11
-- `.machine/Building/fourth-ten-research/apaleo/company-research/apaleo/raw/` 2 files, 22:07 to 22:09
-- `.machine/Building/fourth-ten-research/apaleo/company-research/apaleo/vertical-research/` 6 files, 22:09 to 22:11
-- `.machine/Building/fourth-ten-research/ciridae/company-research/ciridae/` 5 files, 21:53 to 22:11
-- `.machine/Building/fourth-ten-research/ciridae/company-research/ciridae/raw/` 2 files, 21:52 to 21:53
-- `.machine/Building/fourth-ten-research/ciridae/company-research/ciridae/vertical-research/` 6 files, 21:54 to 22:11
-- `.machine/Building/fourth-ten-research/efficy/company-research/efficy/` 5 files, 21:57 to 21:58
-- `.machine/Building/fourth-ten-research/efficy/company-research/efficy/raw/` 2 files, 21:57 to 21:57
-- `.machine/Building/fourth-ten-research/efficy/company-research/efficy/vertical-research/` 6 files, 21:58 to 21:58
-- `.machine/Building/fourth-ten-research/innovamat/company-research/innovamat/` 5 files, 21:50 to 21:51
-- `.machine/Building/fourth-ten-research/innovamat/company-research/innovamat/raw/` 2 files, 21:50 to 21:51
-- `.machine/Building/fourth-ten-research/innovamat/company-research/innovamat/vertical-research/` 6 files, 21:51 to 21:51
-- `.machine/Building/fourth-ten-research/lumapps/company-research/lumapps/raw/` 6 files, 22:02 to 22:04
-- `.machine/Building/fourth-ten-research/omnissa/company-research/omnissa/` 1 files, 21:59 to 21:59
-- `.machine/Building/fourth-ten-research/omnissa/company-research/omnissa/raw/` 8 files, 21:55 to 21:59
-- `.machine/Building/fourth-ten-research/sendbird/company-research/sendbird/` 2 files, 22:01 to 22:02
-- `.machine/Building/fourth-ten-research/sendbird/company-research/sendbird/raw/` 2 files, 21:59 to 22:02
-- `.machine/Building/fourth-ten-research/sendbird/company-research/sendbird/vertical-research/` 6 files, 22:01 to 22:01
-- `.machine/Building/fourth-ten-research/strella/company-research/strella/` 3 files, 21:53 to 22:11
-- `.machine/Building/fourth-ten-research/strella/company-research/strella/raw/` 2 files, 21:52 to 21:53
-- `.machine/Building/fourth-ten-research/strella/company-research/strella/vertical-research/` 6 files, 21:54 to 22:11
-- `.machine/Building/fourth-ten-research/wordsmith/company-research/wordsmith/` 5 files, 21:50 to 21:51
-- `.machine/Building/fourth-ten-research/wordsmith/company-research/wordsmith/raw/` 2 files, 21:49 to 21:50
-- `.machine/Building/fourth-ten-research/wordsmith/company-research/wordsmith/vertical-research/` 6 files, 21:51 to 21:51
-- `.machine/Building/fourth-ten-research/zoominfo/company-research/zoominfo/` 4 files, 22:04 to 22:05
-- `.machine/Building/fourth-ten-research/zoominfo/company-research/zoominfo/raw/` 10 files, 22:01 to 22:04
-- `.machine/Building/fourth-ten-research/zoominfo/company-research/zoominfo/vertical-research/` 7 files, 22:05 to 22:06
-- `.machine/Building/next-ten-research/` 2 files, 18:45 to 19:03
-- `.machine/Building/next-ten-research/amplified-people-group/company-research/amplified-people-group/` 5 files, 18:56 to 18:56
-- `.machine/Building/next-ten-research/amplified-people-group/company-research/amplified-people-group/raw/` 1 files, 18:56 to 18:56
-- `.machine/Building/next-ten-research/amplified-people-group/company-research/amplified-people-group/vertical-research/` 6 files, 18:56 to 18:56
-- `.machine/Building/next-ten-research/amplified-people-group/master_docs/` 1 files, 18:56 to 18:56
-- `.machine/Building/next-ten-research/discern/company-research/discern/` 5 files, 18:52 to 18:53
-- `.machine/Building/next-ten-research/discern/company-research/discern/raw/` 2 files, 18:51 to 18:52
-- `.machine/Building/next-ten-research/discern/company-research/discern/vertical-research/` 6 files, 18:53 to 18:53
-- `.machine/Building/next-ten-research/discern/master_docs/` 1 files, 18:54 to 18:54
-- `.machine/Building/next-ten-research/hone/company-research/hone/` 5 files, 18:56 to 18:57
-- `.machine/Building/next-ten-research/hone/company-research/hone/raw/` 1 files, 18:56 to 18:56
-- `.machine/Building/next-ten-research/hone/company-research/hone/vertical-research/` 6 files, 18:57 to 18:57
-- `.machine/Building/next-ten-research/hone/master_docs/` 1 files, 18:57 to 18:57
-- `.machine/Building/next-ten-research/kameleoon/company-research/kameleoon/` 5 files, 18:57 to 18:58
-- `.machine/Building/next-ten-research/kameleoon/company-research/kameleoon/vertical-research/` 6 files, 18:58 to 18:58
-- `.machine/Building/next-ten-research/kameleoon/master_docs/` 1 files, 18:58 to 18:58
-- `.machine/Building/next-ten-research/kubermatic/company-research/kubermatic/` 3 files, 18:54 to 18:54
-- `.machine/Building/next-ten-research/kubermatic/company-research/kubermatic/raw/` 4 files, 18:53 to 18:54
-- `.machine/Building/next-ten-research/kubermatic/company-research/kubermatic/vertical-research/` 8 files, 18:55 to 18:55
-- `.machine/Building/next-ten-research/kubermatic/master_docs/` 1 files, 18:55 to 18:55
-- `.machine/Building/next-ten-research/nash/company-research/nash/` 5 files, 19:00 to 19:02
-- `.machine/Building/next-ten-research/nash/company-research/nash/raw/` 2 files, 18:59 to 19:02
-- `.machine/Building/next-ten-research/nash/company-research/nash/vertical-research/` 6 files, 19:01 to 19:01
-- `.machine/Building/next-ten-research/roboflow/company-research/roboflow/raw/` 1 files, 18:47 to 18:47
-- `.machine/Building/next-ten-research/versapay/company-research/versapay/` 4 files, 18:59 to 19:00
-- `.machine/Building/next-ten-research/versapay/company-research/versapay/raw/` 2 files, 18:58 to 18:59
-- `.machine/Building/next-ten-research/versapay/company-research/versapay/vertical-research/` 6 files, 18:59 to 19:00
-- `.machine/Building/podcast-interview-corrections/originals/` 1 files, 13:01 to 13:01
-- `.machine/Building/research-clay/clay/` 5 files, 18:50 to 18:52
-- `.machine/Building/research-clay/clay/raw/` 3 files, 18:50 to 18:50
-- `.machine/Building/research-clay/clay/vertical-research/` 5 files, 18:51 to 18:51
-- `.machine/Building/second-ten-research/` 3 files, 19:25 to 20:05
-- `.machine/Building/second-ten-research/braintrust/company-research/braintrust/` 4 files, 19:35 to 19:36
-- `.machine/Building/second-ten-research/braintrust/company-research/braintrust/raw/` 2 files, 19:34 to 19:35
-- `.machine/Building/second-ten-research/braintrust/company-research/braintrust/vertical-research/` 6 files, 19:36 to 19:36
-- `.machine/Building/second-ten-research/chatbase/company-research/chatbase/` 3 files, 19:39 to 19:40
-- `.machine/Building/second-ten-research/chatbase/company-research/chatbase/raw/` 2 files, 19:37 to 19:39
-- `.machine/Building/second-ten-research/chatbase/company-research/chatbase/vertical-research/` 5 files, 19:40 to 19:40
-- `.machine/Building/second-ten-research/chatbase/master_docs/` 1 files, 19:40 to 19:40
-- `.machine/Building/second-ten-research/cledara/company-research/cledara/` 5 files, 19:30 to 19:31
-- `.machine/Building/second-ten-research/cledara/company-research/cledara/raw/` 1 files, 19:30 to 19:30
-- `.machine/Building/second-ten-research/cledara/company-research/cledara/vertical-research/` 6 files, 19:31 to 19:31
-- `.machine/Building/second-ten-research/cledara/master_docs/` 1 files, 19:32 to 19:32
-- `.machine/Building/second-ten-research/fastforward/company-research/fastforward/` 3 files, 19:30 to 19:32
-- `.machine/Building/second-ten-research/fastforward/company-research/fastforward/raw/` 2 files, 19:30 to 19:30
-- `.machine/Building/second-ten-research/fastforward/company-research/fastforward/vertical-research/` 6 files, 19:31 to 19:31
-- `.machine/Building/second-ten-research/fastforward/master_docs/` 1 files, 19:33 to 19:33
-- `.machine/Building/second-ten-research/grepsr/company-research/grepsr/` 4 files, 19:39 to 19:40
-- `.machine/Building/second-ten-research/grepsr/company-research/grepsr/raw/` 2 files, 19:39 to 19:39
-- `.machine/Building/second-ten-research/grepsr/company-research/grepsr/vertical-research/` 6 files, 19:40 to 19:40
-- `.machine/Building/second-ten-research/grepsr/master_docs/` 1 files, 19:41 to 19:41
-- `.machine/Building/second-ten-research/justpark/company-research/justpark/` 5 files, 19:35 to 19:38
-- `.machine/Building/second-ten-research/justpark/company-research/justpark/raw/` 4 files, 19:33 to 19:35
-- `.machine/Building/second-ten-research/justpark/company-research/justpark/vertical-research/` 6 files, 19:36 to 19:37
-- `.machine/Building/second-ten-research/lemlist/company-research/lemlist/` 5 files, 19:42 to 19:42
-- `.machine/Building/second-ten-research/lemlist/company-research/lemlist/raw/` 2 files, 19:41 to 19:42
-- `.machine/Building/second-ten-research/lemlist/company-research/lemlist/vertical-research/` 6 files, 19:42 to 19:43
-- `.machine/Building/second-ten-research/poka/company-research/poka/` 4 files, 19:27 to 19:27
-- `.machine/Building/second-ten-research/poka/company-research/poka/raw/` 1 files, 19:27 to 19:27
-- `.machine/Building/second-ten-research/poka/company-research/poka/vertical-research/` 6 files, 19:27 to 19:27
-- `.machine/Building/second-ten-research/poka/master_docs/` 1 files, 19:28 to 19:28
-- `.machine/Building/second-ten-research/pubnub/company-research/pubnub/` 5 files, 19:27 to 19:28
-- `.machine/Building/second-ten-research/pubnub/company-research/pubnub/raw/` 4 files, 19:26 to 19:27
-- `.machine/Building/second-ten-research/pubnub/company-research/pubnub/vertical-research/` 6 files, 19:27 to 19:28
-- `.machine/Building/second-ten-research/redblack-software/company-research/redblack-software/` 5 files, 19:34 to 19:34
-- `.machine/Building/second-ten-research/redblack-software/company-research/redblack-software/raw/` 1 files, 19:34 to 19:34
-- `.machine/Building/second-ten-research/redblack-software/company-research/redblack-software/vertical-research/` 6 files, 19:34 to 19:34
-- `.machine/Building/second-ten-research/redblack-software/master_docs/` 1 files, 19:34 to 19:34
-- `.machine/Building/third-ten-research/` 2 files, 20:06 to 20:24
-- `.machine/Building/third-ten-research/carbonfact/company-research/carbonfact/` 5 files, 20:17 to 20:18
-- `.machine/Building/third-ten-research/carbonfact/company-research/carbonfact/raw/` 1 files, 20:17 to 20:17
-- `.machine/Building/third-ten-research/carbonfact/company-research/carbonfact/vertical-research/` 6 files, 20:17 to 20:18
-- `.machine/Building/third-ten-research/carbonfact/master_docs/` 1 files, 20:18 to 20:18
-- `.machine/Building/third-ten-research/crexi/company-research/crexi/` 5 files, 20:11 to 20:13
-- `.machine/Building/third-ten-research/crexi/company-research/crexi/raw/` 3 files, 20:10 to 20:11
-- `.machine/Building/third-ten-research/crexi/company-research/crexi/vertical-research/` 4 files, 20:12 to 20:12
-- `.machine/Building/third-ten-research/kernel/company-research/kernel/` 5 files, 20:07 to 20:08
-- `.machine/Building/third-ten-research/kernel/company-research/kernel/raw/` 2 files, 20:06 to 20:07
-- `.machine/Building/third-ten-research/kernel/company-research/kernel/vertical-research/` 6 files, 20:08 to 20:08
-- `.machine/Building/third-ten-research/komodo-health/company-research/komodo-health/` 3 files, 20:10 to 20:11
-- `.machine/Building/third-ten-research/komodo-health/company-research/komodo-health/raw/` 3 files, 20:12 to 20:12
-- `.machine/Building/third-ten-research/komodo-health/company-research/komodo-health/vertical-research/` 6 files, 20:11 to 20:11
-- `.machine/Building/third-ten-research/komodo-health/master_docs/` 1 files, 20:12 to 20:12
-- `.machine/Building/third-ten-research/motherduck/company-research/motherduck/` 3 files, 20:07 to 20:08
-- `.machine/Building/third-ten-research/motherduck/company-research/motherduck/raw/` 2 files, 20:06 to 20:07
-- `.machine/Building/third-ten-research/motherduck/company-research/motherduck/vertical-research/` 6 files, 20:08 to 20:08
-- `.machine/Building/third-ten-research/motherduck/master_docs/` 1 files, 20:09 to 20:09
-- `.machine/Building/third-ten-research/nscale/company-research/nscale/` 3 files, 20:21 to 20:22
-- `.machine/Building/third-ten-research/nscale/company-research/nscale/raw/` 3 files, 20:20 to 20:21
-- `.machine/Building/third-ten-research/nscale/company-research/nscale/vertical-research/` 5 files, 20:21 to 20:21
-- `.machine/Building/third-ten-research/productboard/company-research/productboard/` 1 files, 20:20 to 20:20
-- `.machine/Building/third-ten-research/productboard/company-research/productboard/raw/` 1 files, 20:19 to 20:19
-- `.machine/Building/third-ten-research/techdome/company-research/techdome/` 3 files, 20:14 to 20:14
-- `.machine/Building/third-ten-research/techdome/company-research/techdome/raw/` 1 files, 20:14 to 20:14
-- `.machine/Building/third-ten-research/techdome/company-research/techdome/vertical-research/` 6 files, 20:14 to 20:14
-- `.machine/Building/third-ten-research/trellis-ai/company-research/trellis-ai/` 5 files, 20:17 to 20:18
-- `.machine/Building/third-ten-research/trellis-ai/company-research/trellis-ai/raw/` 2 files, 20:15 to 20:17
-- `.machine/Building/third-ten-research/trellis-ai/company-research/trellis-ai/vertical-research/` 6 files, 20:18 to 20:18
-- `Brain/MACHINE/checklists/` 6 files, 19:43 to 22:17
-- `Work/job-hunt/` 4 files, 19:25 to 22:53
-- `Work/job-hunt/company-research/amplified-people-group/` 5 files, 18:56 to 18:56
-- `Work/job-hunt/company-research/amplified-people-group/raw/` 1 files, 18:56 to 18:56
-- `Work/job-hunt/company-research/amplified-people-group/vertical-research/` 6 files, 18:56 to 18:56
-- `Work/job-hunt/company-research/apaleo/` 5 files, 22:09 to 22:11
-- `Work/job-hunt/company-research/apaleo/raw/` 2 files, 22:07 to 22:09
-- `Work/job-hunt/company-research/apaleo/vertical-research/` 6 files, 22:09 to 22:11
-- `Work/job-hunt/company-research/aspire-software/` 5 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/aspire-software/raw/` 3 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/aspire-software/vertical-research/` 6 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/blp/` 5 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/blp/raw/` 2 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/blp/vertical-research/` 6 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/braintrust/` 5 files, 19:43 to 20:37
-- `Work/job-hunt/company-research/braintrust/raw/` 2 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/braintrust/vertical-research/` 6 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/carbonfact/` 5 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/carbonfact/raw/` 1 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/carbonfact/vertical-research/` 6 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/chatbase/` 5 files, 19:43 to 20:37
-- `Work/job-hunt/company-research/chatbase/raw/` 2 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/chatbase/vertical-research/` 6 files, 19:43 to 20:37
-- `Work/job-hunt/company-research/ciridae/` 4 files, 21:53 to 22:11
-- `Work/job-hunt/company-research/ciridae/raw/` 2 files, 21:52 to 21:53
-- `Work/job-hunt/company-research/ciridae/vertical-research/` 6 files, 21:54 to 22:11
-- `Work/job-hunt/company-research/clay/` 5 files, 18:52 to 18:52
-- `Work/job-hunt/company-research/clay/raw/` 3 files, 18:52 to 18:52
-- `Work/job-hunt/company-research/clay/vertical-research/` 5 files, 18:52 to 18:52
-- `Work/job-hunt/company-research/cledara/` 5 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/cledara/raw/` 1 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/cledara/vertical-research/` 6 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/crexi/` 5 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/crexi/raw/` 3 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/crexi/vertical-research/` 6 files, 20:23 to 20:37
-- `Work/job-hunt/company-research/dept/` 4 files, 23:01 to 23:02
-- `Work/job-hunt/company-research/dept/raw/` 4 files, 22:59 to 23:01
-- `Work/job-hunt/company-research/dept/vertical-research/` 4 files, 23:01 to 23:02
-- `Work/job-hunt/company-research/didero/` 5 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/didero/raw/` 2 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/didero/vertical-research/` 6 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/discern/` 5 files, 18:54 to 18:54
-- `Work/job-hunt/company-research/discern/raw/` 2 files, 18:54 to 18:54
-- `Work/job-hunt/company-research/discern/vertical-research/` 6 files, 18:54 to 18:54
-- `Work/job-hunt/company-research/efficy/` 5 files, 21:57 to 21:58
-- `Work/job-hunt/company-research/efficy/raw/` 2 files, 21:57 to 21:57
-- `Work/job-hunt/company-research/efficy/vertical-research/` 6 files, 21:58 to 21:58
-- `Work/job-hunt/company-research/elmo-software/` 5 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/elmo-software/raw/` 1 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/elmo-software/vertical-research/` 6 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/fastforward/` 5 files, 19:43 to 20:37
-- `Work/job-hunt/company-research/fastforward/raw/` 2 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/fastforward/vertical-research/` 6 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/firstops/` 5 files, 19:02 to 19:02
-- `Work/job-hunt/company-research/firstops/raw/` 1 files, 19:02 to 19:02
-- `Work/job-hunt/company-research/firstops/vertical-research/` 6 files, 19:02 to 19:02
-- `Work/job-hunt/company-research/flowgen-labs/` 5 files, 23:01 to 23:03
-- `Work/job-hunt/company-research/flowgen-labs/raw/` 33 files, 22:59 to 23:02
-- `Work/job-hunt/company-research/flowgen-labs/vertical-research/` 6 files, 23:01 to 23:03
-- `Work/job-hunt/company-research/grepsr/` 5 files, 19:43 to 20:37
-- `Work/job-hunt/company-research/grepsr/raw/` 2 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/grepsr/vertical-research/` 6 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/hone/` 5 files, 18:57 to 18:57
-- `Work/job-hunt/company-research/hone/raw/` 1 files, 18:57 to 18:57
-- `Work/job-hunt/company-research/hone/vertical-research/` 6 files, 18:57 to 18:57
-- `Work/job-hunt/company-research/imago/` 5 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/imago/raw/` 1 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/imago/vertical-research/` 6 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/innovamat/` 4 files, 21:50 to 21:51
-- `Work/job-hunt/company-research/innovamat/raw/` 2 files, 21:50 to 21:51
-- `Work/job-hunt/company-research/innovamat/vertical-research/` 6 files, 21:51 to 21:51
-- `Work/job-hunt/company-research/justpark/` 5 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/justpark/raw/` 4 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/justpark/vertical-research/` 6 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/kameleoon/` 5 files, 18:58 to 18:58
-- `Work/job-hunt/company-research/kameleoon/vertical-research/` 6 files, 18:58 to 18:58
-- `Work/job-hunt/company-research/kernel/` 5 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/kernel/raw/` 2 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/kernel/vertical-research/` 6 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/komodo-health/` 5 files, 20:23 to 20:37
-- `Work/job-hunt/company-research/komodo-health/raw/` 3 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/komodo-health/vertical-research/` 6 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/kubermatic/` 3 files, 18:55 to 18:55
-- `Work/job-hunt/company-research/kubermatic/raw/` 4 files, 18:55 to 18:55
-- `Work/job-hunt/company-research/kubermatic/vertical-research/` 8 files, 18:55 to 18:55
-- `Work/job-hunt/company-research/lemlist/` 5 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/lemlist/raw/` 2 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/lemlist/vertical-research/` 6 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/logzio/` 4 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/logzio/raw/` 3 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/logzio/vertical-research/` 6 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/lumapps/` 5 files, 22:05 to 22:07
-- `Work/job-hunt/company-research/lumapps/raw/` 7 files, 22:02 to 22:05
-- `Work/job-hunt/company-research/lumapps/vertical-research/` 6 files, 22:06 to 22:07
-- `Work/job-hunt/company-research/motherduck/` 5 files, 20:23 to 20:37
-- `Work/job-hunt/company-research/motherduck/raw/` 2 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/motherduck/vertical-research/` 6 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/nash/` 5 files, 19:03 to 19:03
-- `Work/job-hunt/company-research/nash/raw/` 2 files, 19:03 to 19:03
-- `Work/job-hunt/company-research/nash/vertical-research/` 6 files, 19:03 to 19:03
-- `Work/job-hunt/company-research/nectar/` 5 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/nectar/raw/` 3 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/nectar/vertical-research/` 6 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/new-relic/` 5 files, 20:23 to 20:37
-- `Work/job-hunt/company-research/new-relic/raw/` 1 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/new-relic/vertical-research/` 6 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/nscale/` 5 files, 20:23 to 20:57
-- `Work/job-hunt/company-research/nscale/raw/` 3 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/nscale/vertical-research/` 6 files, 20:23 to 20:37
-- `Work/job-hunt/company-research/omnissa/` 5 files, 21:58 to 22:01
-- `Work/job-hunt/company-research/omnissa/raw/` 8 files, 21:55 to 21:59
-- `Work/job-hunt/company-research/omnissa/vertical-research/` 6 files, 22:00 to 22:01
-- `Work/job-hunt/company-research/parameter/` 5 files, 22:54 to 22:59
-- `Work/job-hunt/company-research/parameter/raw/` 4 files, 22:53 to 22:56
-- `Work/job-hunt/company-research/parameter/vertical-research/` 6 files, 22:56 to 22:58
-- `Work/job-hunt/company-research/pergolux/` 5 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/pergolux/raw/` 2 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/pergolux/vertical-research/` 6 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/poka/` 5 files, 19:43 to 20:38
-- `Work/job-hunt/company-research/poka/raw/` 1 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/poka/vertical-research/` 6 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/productboard/` 5 files, 20:23 to 20:37
-- `Work/job-hunt/company-research/productboard/raw/` 2 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/productboard/vertical-research/` 6 files, 20:23 to 20:37
-- `Work/job-hunt/company-research/pubnub/` 5 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/pubnub/raw/` 4 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/pubnub/vertical-research/` 6 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/rapidworks/` 5 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/rapidworks/raw/` 1 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/rapidworks/vertical-research/` 7 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/redblack-software/` 5 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/redblack-software/raw/` 1 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/redblack-software/vertical-research/` 6 files, 19:43 to 19:43
-- `Work/job-hunt/company-research/roboflow/` 5 files, 18:51 to 18:51
-- `Work/job-hunt/company-research/roboflow/raw/` 2 files, 18:51 to 18:51
-- `Work/job-hunt/company-research/roboflow/vertical-research/` 6 files, 18:51 to 18:51
-- `Work/job-hunt/company-research/sendbird/` 4 files, 22:01 to 22:02
-- `Work/job-hunt/company-research/sendbird/raw/` 3 files, 21:59 to 22:02
-- `Work/job-hunt/company-research/sendbird/vertical-research/` 6 files, 22:01 to 22:01
-- `Work/job-hunt/company-research/shadeinc/` 5 files, 22:56 to 22:59
-- `Work/job-hunt/company-research/shadeinc/raw/` 4 files, 22:53 to 22:56
-- `Work/job-hunt/company-research/shadeinc/vertical-research/` 6 files, 22:57 to 22:59
-- `Work/job-hunt/company-research/strella/` 4 files, 21:53 to 22:11
-- `Work/job-hunt/company-research/strella/raw/` 2 files, 21:52 to 21:53
-- `Work/job-hunt/company-research/strella/vertical-research/` 6 files, 21:54 to 22:11
-- `Work/job-hunt/company-research/techdome/` 5 files, 20:23 to 20:37
-- `Work/job-hunt/company-research/techdome/raw/` 1 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/techdome/vertical-research/` 6 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/trellis-ai/` 5 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/trellis-ai/raw/` 2 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/trellis-ai/vertical-research/` 6 files, 20:23 to 20:23
-- `Work/job-hunt/company-research/vendasta/` 5 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/vendasta/raw/` 4 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/vendasta/vertical-research/` 6 files, 22:36 to 22:36
-- `Work/job-hunt/company-research/versapay/` 4 files, 19:00 to 19:00
-- `Work/job-hunt/company-research/versapay/raw/` 2 files, 19:00 to 19:00
-- `Work/job-hunt/company-research/versapay/vertical-research/` 6 files, 19:00 to 19:00
-- `Work/job-hunt/company-research/wordsmith/` 5 files, 21:50 to 21:51
-- `Work/job-hunt/company-research/wordsmith/raw/` 2 files, 21:49 to 21:50
-- `Work/job-hunt/company-research/wordsmith/vertical-research/` 6 files, 21:51 to 21:51
-- `Work/job-hunt/company-research/zoominfo/` 4 files, 22:04 to 22:05
-- `Work/job-hunt/company-research/zoominfo/raw/` 10 files, 22:01 to 22:04
-- `Work/job-hunt/company-research/zoominfo/vertical-research/` 7 files, 22:05 to 22:06
-- `Work/job-hunt/master_docs/` 10 files, 19:42 to 21:00
-
-## 2026-11-13
-
-### 2026-11-13-master-docs-ranked-problems (job-hunt), 19:25 to 19:28, 2 files
-- `.machine/Building/master-docs-rewrite/`
-  - 19:25 `bettercontact.md` (Write, once)
-  - 19:28 `00_research_methodology.md` (Write, once)
-
-### 2026-11-13-master-docs-rewrite-remaining (job-hunt), 20:17 to 20:22, 3 files
-- `.machine/Building/rewrite-three-master-docs/`
-  - 20:17 `secfix.md` (Write, once)
-  - 20:20 `runware.md` (Write, once)
-  - 20:22 `mudita-studios.md` (Write, once)
-
-### 2026-11-13-freed-research-master-doc (job-hunt), 20:54 to 20:54, 1 files
-- `Work/job-hunt/master_docs/`
-  - 20:54 `freed.md` (Write, once)
-
-### 2026-11-13-four-companies-research (job-hunt), 21:43 to 21:52, 4 files
-- `Work/job-hunt/master_docs/`
-  - 21:43 `nango.md` (Write, once)
-  - 21:47 `captivateiq.md` (Write, once)
-  - 21:49 `chainalysis.md` (Write, once)
-  - 21:52 `magic.md` (Write, once)
-
-### 2026-11-13-vertical-research-four-companies (job-hunt), 21:59 to 22:02, 13 files
-- `.machine/Building/chainalysis-vertical-deepening/`
-  - 22:00 `incident-notice.yaml` (Write, once)
-  - 22:00 `claims-additions.yaml` (Write, once)
-  - 22:00 `sources-additions.yaml` (Write, once)
-  - 22:00 `findings.yaml` (Write, once)
-  - 22:00 `adversarial-test.yaml` (Write, once)
-  - 22:00 `competitors-and-gaps-additions.yaml` (Write, once)
-  - 22:00 `master-doc-sections-5-and-7.md` (Write, once)
-  - 22:01 `page-reads.yaml` (Edit/Write, x2, last 22:01)
-- `.machine/Building/magic-vertical-deepening/`
-  - 21:59 `claims-additions.yaml` (Write, once)
-  - 21:59 `sources-additions.yaml` (Write, once)
-  - 22:00 `findings-adversarial-sections.yaml` (Write, once)
-  - 22:02 `master-doc-sections-5-and-7.md` (Write, once)
-- `.machine/Building/nango-vertical-deepening/`
-  - 21:59 `progress.yaml` (Write, once)
-
-### 2026-11-13-research-blackwall-fleetio (job-hunt), 22:11 to 22:16, 4 files
-- `Work/job-hunt/company-research/blackwall/`
-  - 22:11 `posting-snapshot.md` (Write, once)
-- `Work/job-hunt/company-research/fleetio/`
-  - 22:15 `posting-snapshot.md` (Write, once)
-- `Work/job-hunt/master_docs/`
-  - 22:12 `blackwall.md` (Write, once)
-  - 22:16 `fleetio.md` (Write, once)
-
-### no chat logged it (shell or other tool), 217 files
-- `.machine/Building/captivateiq-vertical-deepening/` 8 files, 22:00 to 22:01
-- `.machine/Building/claude-day-review/` 6 files, 21:09 to 21:14
-- `.machine/Building/claude-day-review/copies/Work/job-hunt/company-research/freed/` 4 files, 21:09 to 21:12
-- `.machine/Building/claude-day-review/copies/Work/job-hunt/company-research/freed/vertical-research/` 4 files, 21:12 to 21:12
-- `.machine/Building/claude-day-review/copies/Work/job-hunt/master_docs/` 12 files, 21:09 to 21:12
-- `.machine/Building/claude-followup-review/` 6 files, 22:36 to 22:45
-- `.machine/Building/company-problem-diagnosis/` 9 files, 21:21 to 21:37
-- `.machine/Building/company-problem-diagnosis/copies/Work/job-hunt/company-research/bettercontact/` 2 files, 21:32 to 21:37
-- `.machine/Building/company-problem-diagnosis/copies/Work/job-hunt/company-research/freed/` 6 files, 21:12 to 21:37
-- `.machine/Building/company-problem-diagnosis/copies/Work/job-hunt/company-research/freed/vertical-research/` 2 files, 21:12 to 21:35
-- `.machine/Building/company-problem-diagnosis/copies/Work/job-hunt/company-research/mudita-studios/` 2 files, 21:32 to 21:37
-- `.machine/Building/company-problem-diagnosis/copies/Work/job-hunt/company-research/runware/` 2 files, 21:32 to 21:37
-- `.machine/Building/company-problem-diagnosis/copies/Work/job-hunt/company-research/secfix/` 2 files, 21:32 to 21:37
-- `.machine/Building/company-problem-diagnosis/copies/Work/job-hunt/master_docs/` 10 files, 21:11 to 21:37
-- `.machine/Building/gtm-demand-map/` 3 files, 22:20 to 22:29
-- `.machine/Building/gtm-demand-map/scripts/` 12 files, 22:24 to 22:29
-- `.machine/Building/magic-vertical-deepening/` 4 files, 22:01 to 22:02
-- `.machine/Building/master-docs-rewrite/` 7 files, 19:22 to 19:29
-- `.machine/Building/nango-vertical-deepening/` 7 files, 22:02 to 22:02
-- `.machine/Building/rewrite-three-master-docs/` 4 files, 20:15 to 20:22
-- `.machine/Building/vertical-apply/` 2 files, 22:02 to 22:03
-- `.machine/Building/vertical-apply/magic-normalized/` 7 files, 22:03 to 22:03
-- `.machine/scripts/` 1 files, 23:03 to 23:03
-- `Brain/MACHINE/checklists/` 12 files, 19:28 to 23:06
-- `Brain/MACHINE/knowledge/` 2 files, 22:20 to 22:29
-- `Work/job-hunt/` 1 files, 23:05 to 23:05
-- `Work/job-hunt/company-research/blackwall/` 4 files, 22:10 to 22:10
-- `Work/job-hunt/company-research/blackwall/vertical-research/` 6 files, 22:10 to 22:10
-- `Work/job-hunt/company-research/captivateiq/` 5 files, 21:44 to 23:00
-- `Work/job-hunt/company-research/captivateiq/vertical-research/` 6 files, 22:02 to 22:59
-- `Work/job-hunt/company-research/chainalysis/` 5 files, 21:47 to 21:48
-- `Work/job-hunt/company-research/chainalysis/vertical-research/` 7 files, 22:02 to 22:02
-- `Work/job-hunt/company-research/fleetio/` 4 files, 22:14 to 22:14
-- `Work/job-hunt/company-research/fleetio/vertical-research/` 6 files, 22:14 to 22:14
-- `Work/job-hunt/company-research/freed/` 4 files, 20:51 to 21:37
-- `Work/job-hunt/company-research/freed/raw/` 3 files, 20:49 to 20:49
-- `Work/job-hunt/company-research/freed/vertical-research/` 5 files, 20:51 to 21:35
-- `Work/job-hunt/company-research/magic/` 5 files, 21:50 to 21:51
-- `Work/job-hunt/company-research/magic/vertical-research/` 6 files, 22:03 to 22:03
-- `Work/job-hunt/company-research/mudita-studios/` 1 files, 21:37 to 21:37
-- `Work/job-hunt/company-research/nango/` 5 files, 21:41 to 22:52
-- `Work/job-hunt/company-research/nango/vertical-research/` 6 files, 22:03 to 22:52
-- `Work/job-hunt/company-research/runware/` 1 files, 21:37 to 21:37
-- `Work/job-hunt/company-research/secfix/` 1 files, 21:37 to 21:37
-
-## 2026-11-12
-
-### 2026-11-12-company-master-docs (job-hunt), 20:00 to 20:40, 10 files
-- `./`
-  - 20:02 `workspace.yaml` (Edit, x2, last 20:10)
-- `.machine/Building/company-master-docs/`
-  - 20:00 `mudita-studios-master.md` (Write, once)
-  - 20:00 `runware-master.md` (Write, once)
-  - 20:01 `secfix-master.md` (Write, once)
-  - 20:01 `bettercontact-master.md` (Write, once)
-- `.machine/Building/company-master-docs/content/`
-  - 20:39 `secfix-content.md` (Write, once)
-  - 20:39 `bettercontact-content.md` (Write, once)
-  - 20:40 `runware-content.md` (Write, once)
-  - 20:40 `mudita-studios-content.md` (Write, once)
-- `Brain/MACHINE/knowledge/`
-  - 20:10 `research-methodology-and-models.md` (Edit/Write, x2, last 20:10)
-
-### 2026-11-12-bettercontact-competitor-map (job-hunt), 21:31 to 21:34, 3 files
-- `.machine/chats/2026-11-12-bettercontact-competitor-map/`
-  - 21:31 `plan-competitor-map.md` (Write, once)
-- `Work/job-hunt/company-research/bettercontact/vertical-research/`
-  - 21:34 `competitors-long-list.yaml` (Write, once)
-  - 21:34 `product-gaps.yaml` (Write, once)
-
-### 2026-11-12-company-research-continuation (job-hunt), 22:02 to 22:05, 7 files
-- `.machine/Building/mudita-studios-vertical-research/`
-  - 22:03 `master-doc-sections.md` (Write, once)
-- `.machine/Building/mudita-studios-vertical-research/vertical-research/`
-  - 22:03 `findings.yaml` (Write, once)
-  - 22:03 `competitors-long-list.yaml` (Write, once)
-  - 22:03 `product-gaps.yaml` (Write, once)
-- `.machine/Building/runware-vertical-research/`
-  - 22:05 `progress.yaml` (Write, once)
-- `.machine/Building/secfix-vertical-research/`
-  - 22:02 `build2.py` (Write, once)
-  - 22:02 `master-doc-sections.md` (Write, once)
-
-### no chat logged it (shell or other tool), 204 files
-- `.claude/pipelines/job-hunt/` 1 files, 20:57 to 20:57
-- `.machine/Building/bettercontact-review-fixes/` 3 files, 22:05 to 22:05
-- `.machine/Building/bettercontact-review-fixes/tools/` 6 files, 22:02 to 22:05
-- `.machine/Building/bettercontact-review-fixes/vertical-research/` 5 files, 22:02 to 22:05
-- `.machine/Building/company-master-docs/` 1 files, 20:42 to 20:42
-- `.machine/Building/competitor-map/` 3 files, 21:34 to 21:37
-- `.machine/Building/job-radar-move/` 7 files, 20:53 to 20:53
-- `.machine/Building/mudita-review-fixes/` 3 files, 22:10 to 22:10
-- `.machine/Building/mudita-review-fixes/vertical-research/` 5 files, 22:09 to 22:10
-- `.machine/Building/mudita-studios-vertical-research/` 1 files, 22:03 to 22:03
-- `.machine/Building/mudita-studios-vertical-research/vertical-research/` 2 files, 22:03 to 22:03
-- `.machine/Building/podcast-interview-corrections/` 9 files, 00:10 to 00:12
-- `.machine/Building/podcast-interview-corrections/audio-check/` 31 files, 00:04 to 00:07
-- `.machine/Building/podcast-interview-corrections/source-check/` 6 files, 00:06 to 00:06
-- `.machine/Building/review-mudita-vertical/` 1 files, 22:12 to 22:12
-- `.machine/Building/review-runware-vertical/` 1 files, 22:07 to 22:07
-- `.machine/Building/review-secfix-vertical/` 2 files, 22:07 to 22:12
-- `.machine/Building/runware-review-fixes/` 2 files, 22:11 to 22:11
-- `.machine/Building/runware-review-fixes/vertical-research/` 5 files, 22:11 to 22:11
-- `.machine/Building/runware-vertical-research/` 8 files, 21:59 to 22:05
-- `.machine/Building/runware-vertical-research/vertical-research/` 5 files, 22:03 to 22:05
-- `.machine/Building/secfix-review-fixes/` 3 files, 22:10 to 22:10
-- `.machine/Building/secfix-review-fixes/vertical-research/` 5 files, 22:09 to 22:10
-- `.machine/Building/secfix-vertical-research/` 1 files, 22:02 to 22:02
-- `.machine/Building/secfix-vertical-research/vertical-research/` 5 files, 22:02 to 22:02
-- `.machine/Building/vertical-research-method/` 3 files, 21:20 to 21:20
-- `Brain/MACHINE/checklists/` 10 files, 00:01 to 22:35
-- `Brain/MACHINE/knowledge/` 2 files, 00:12 to 00:12
-- `Work/job-hunt/company-research/bettercontact/` 1 files, 20:53 to 20:53
-- `Work/job-hunt/company-research/bettercontact/study/` 12 files, 22:28 to 22:32
-- `Work/job-hunt/company-research/bettercontact/study/frame-analysis/` 17 files, 22:31 to 22:31
-- `Work/job-hunt/company-research/bettercontact/study/frame-research/` 17 files, 22:31 to 22:31
-- `Work/job-hunt/company-research/bettercontact/vertical-research/` 3 files, 22:28 to 22:32
-- `Work/job-hunt/company-research/mudita-studios/` 1 files, 20:53 to 20:53
-- `Work/job-hunt/company-research/mudita-studios/vertical-research/` 5 files, 22:16 to 22:32
-- `Work/job-hunt/company-research/runware/` 1 files, 20:53 to 20:53
-- `Work/job-hunt/company-research/runware/vertical-research/` 5 files, 22:17 to 22:32
-- `Work/job-hunt/company-research/secfix/` 1 files, 20:53 to 20:53
-- `Work/job-hunt/company-research/secfix/vertical-research/` 5 files, 22:17 to 22:34
-
-## 2026-11-11
-
-### 2026-11-11-voice-and-audience (content-creation), 12:04 to 12:13, 3 files
-- `.claude/hooks/`
-  - 12:13 `sweep-wrap.py` (Write, once)
-- `Work/handy/`
-  - 12:07 `handy-backup.py` (Write, once)
-- `Work/posts/`
-  - 12:04 `voice-and-audience.md` (Write, once)
-
-### 2026-11-11-job-postings-nov-onward (job-hunt), 12:21 to 12:21, 1 files
-- `.machine/chats/2026-11-11-89a2037d/`
-  - 12:21 `session.yaml` (Edit, once)
-
-### 2026-11-11-work-folder-restructure (workspace), 13:55 to 13:55, 1 files
-- `./`
-  - 13:55 `HANDOFF.md` (Edit, once)
-
-### 2026-11-11-codex-review-fixes (job-hunt), 15:17 to 15:17, 1 files
-- `.claude/checklists/`
-  - 15:17 `company-research-gate.yaml` (Write, once)
-
-### 2026-11-11-research-models (job-hunt), 15:57 to 16:06, 4 files
-- `.claude/checklists/`
-  - 15:57 `research-models.yaml` (Write, once)
-  - 15:57 `company-research-gate.yaml` (Edit, x2, last 15:57)
-- `.claude/pipelines/job-hunt/`
-  - 15:57 `company-research.yaml` (Edit, x2, last 15:57)
-- `Work/job-hunt/company-research/secfix/`
-  - 16:06 `models-run-log.yaml` (Edit/Write, x3, last 16:06)
-
-### 2026-11-11-runware-five-models (job-hunt), 16:14 to 16:16, 3 files
-- `./`
-  - 16:16 `HANDOFF.md` (Edit, once)
-- `Work/job-hunt/company-research/runware/`
-  - 16:14 `research.md` (Write, once)
-  - 16:15 `posting-snapshot.md` (Write, once)
-
-### 2026-11-11-park-158-research-pipeline (job-hunt), 16:27 to 16:30, 2 files
-- `.machine/scripts/`
-  - 16:27 `gate-report.py` (Write, once)
-- `Work/job-hunt/company-research/mudita-studios/`
-  - 16:30 `research.md` (Write, once)
-
-### 2026-11-11-final-company-study-pipeline (workspace), 17:14 to 17:21, 3 files
-- `.claude/checklists/`
-  - 17:14 `company-study.yaml` (Write, once)
-- `Work/job-hunt/company-research/bettercontact/study/`
-  - 17:19 `dossier.md` (Write, once)
-  - 17:21 `analysis.md` (Write, once)
-
-### 2026-11-11-company-study-round-two (workspace), 17:26 to 17:41, 2 files
-- `.machine/chats/2026-11-11-a87bfc4c/`
-  - 17:26 `session.yaml` (Edit, once)
-- `.machine/scripts/`
-  - 17:41 `build-company-board.py` (Write, once)
-
-### 2026-11-11-board-reference-and-fixes (job-hunt), 18:25 to 18:25, 2 files
-- `Work/job-hunt/company-research/mudita-studios/`
-  - 18:25 `board.yaml` (Write, once)
-- `Work/job-hunt/company-research/runware/`
-  - 18:25 `board.yaml` (Write, once)
-
-### 2026-11-11-bettercontact-review-seven (job-hunt), 18:36 to 18:48, 2 files
-- `.machine/Building/miro-recreation/`
-  - 18:48 `pdf2excalidraw.py` (Write, once)
-- `.machine/chats/2026-11-11-e223a9e3/`
-  - 18:36 `session.yaml` (Edit, once)
-
-### 2026-11-11-research-analysis-master-prompts (job-hunt), 21:34 to 21:36, 34 files
-- `Work/job-hunt/company-research/bettercontact/study/frame-analysis/`
-  - 21:36 `swot.md` (Write, once)
-  - 21:36 `market-problem-map.md` (Write, once)
-  - 21:36 `customer-profile.md` (Write, once)
-  - 21:36 `decision-making-unit.md` (Write, once)
-  - 21:36 `customer-journey.md` (Write, once)
-  - 21:36 `gtm-motions.md` (Write, once)
-  - 21:36 `funnel-actions.md` (Write, once)
-  - 21:36 `growth-loop.md` (Write, once)
-  - 21:36 `competitor-table.md` (Write, once)
-  - 21:36 `competitor-positioning.md` (Write, once)
-  - 21:36 `pricing-and-value-metric.md` (Write, once)
-  - 21:36 `value-proposition.md` (Write, once)
-  - 21:36 `problem-space.md` (Write, once)
-  - 21:36 `sticky-stack.md` (Write, once)
-  - 21:36 `assumption-map.md` (Write, once)
-  - 21:36 `validation-and-first-test.md` (Write, once)
-  - 21:36 `strategy-one-pager.md` (Write, once)
-- `Work/job-hunt/company-research/bettercontact/study/frame-research/`
-  - 21:34 `strategy-one-pager.md` (Write, once)
-  - 21:34 `swot.md` (Write, once)
-  - 21:34 `market-problem-map.md` (Write, once)
-  - 21:34 `customer-profile.md` (Write, once)
-  - 21:34 `decision-making-unit.md` (Write, once)
-  - 21:34 `customer-journey.md` (Write, once)
-  - 21:35 `gtm-motions.md` (Write, once)
-  - 21:35 `funnel-actions.md` (Write, once)
-  - 21:35 `growth-loop.md` (Write, once)
-  - 21:35 `competitor-table.md` (Write, once)
-  - 21:35 `competitor-positioning.md` (Write, once)
-  - 21:35 `pricing-and-value-metric.md` (Write, once)
-  - 21:35 `value-proposition.md` (Write, once)
-  - 21:35 `problem-space.md` (Write, once)
-  - 21:35 `sticky-stack.md` (Write, once)
-  - 21:35 `assumption-map.md` (Write, once)
-  - 21:35 `validation-and-first-test.md` (Write, once)
-
-### 2026-11-11-omniget-transcript-and-interview-sheet (job-hunt), 23:54 to 23:54, 1 files
-- `Brain/MACHINE/knowledge/`
-  - 23:54 `gtm-engineer-interview-practice-sheet.md` (Write, once)
-
-### no chat logged it (shell or other tool), 4207 files
-- `.claude/hooks/` 1 files, 12:13 to 12:13
-- `.claude/pipelines/content-creation/` 4 files, 13:52 to 13:52
-- `.claude/pipelines/job-hunt/` 1 files, 14:41 to 14:41
-- `.claude/skills/de-slop/` 1 files, 13:52 to 13:52
-- `.claude/skills/study/` 2 files, 13:52 to 13:52
-- `.claude/templates/` 6 files, 13:52 to 16:59
-- `.claude/templates/company-study-prompts/` 2 files, 21:30 to 21:30
-- `.machine/Building/archive-old-postings/` 4 files, 12:59 to 12:59
-- `.machine/Building/auto-wrap-stale-chats/` 1 files, 12:14 to 12:14
-- `.machine/Building/auto-wrap-stale-chats/.claude/commands/` 2 files, 12:14 to 12:14
-- `.machine/Building/auto-wrap-stale-chats/.claude/hooks/` 5 files, 12:14 to 12:14
-- `.machine/Building/auto-wrap-stale-chats/scripts/` 1 files, 12:14 to 12:14
-- `.machine/Building/claude-day-review/` 2 files, 14:34 to 14:36
-- `.machine/Building/claude-review-corrections/` 10 files, 14:40 to 14:51
-- `.machine/Building/claude-review-corrections/before/` 1 files, 12:14 to 12:14
-- `.machine/Building/claude-review-corrections/before/.agents/skills/source-command-lets-continue/` 1 files, 14:49 to 14:49
-- `.machine/Building/claude-review-corrections/before/.agents/skills/source-command-wrap-up/` 1 files, 14:49 to 14:49
-- `.machine/Building/claude-review-corrections/before/.claude/docs/` 1 files, 13:52 to 13:52
-- `.machine/Building/claude-review-corrections/before/.claude/pipelines/job-hunt/` 4 files, 13:52 to 13:52
-- `.machine/Building/claude-review-corrections/before/.claude/templates/` 2 files, 13:52 to 13:52
-- `.machine/Building/claude-review-corrections/before/Brain/MACHINE/pipelines/` 4 files, 14:49 to 14:49
-- `.machine/Building/claude-review-corrections/before/Building/company-grading/` 2 files, 13:12 to 13:44
-- `.machine/Building/claude-review-corrections/before/Building/job-descriptions-nov/` 1 files, 14:05 to 14:05
-- `.machine/Building/claude-review-corrections/before/Work/content-creation/` 3 files, 12:04 to 13:52
-- `.machine/Building/claude-review-corrections/before/Work/job-hunt/` 1 files, 14:28 to 14:28
-- `.machine/Building/claude-review-corrections/before/Work/job-hunt/company-research/freed/` 2 files, 13:57 to 13:57
-- `.machine/Building/claude-review-corrections/before/Work/job-hunt/company-research/secfix/` 3 files, 14:08 to 14:14
-- `.machine/Building/claude-review-corrections/before/Work/job-hunt/job-postings/` 3 files, 14:05 to 14:43
-- `.machine/Building/claude-review-corrections/before/Work/job-hunt/job-postings/2026-11-01-to-2026-11-11/` 6 files, 12:55 to 14:05
-- `.machine/Building/claude-review-corrections/before/Work/job-hunt/positioning/` 1 files, 13:52 to 13:52
-- `.machine/Building/claude-review-corrections/placed/` 1 files, 14:41 to 14:41
-- `.machine/Building/claude-review-corrections/placed/.agents/skills/source-command-lets-continue/` 1 files, 14:49 to 14:49
-- `.machine/Building/claude-review-corrections/placed/.agents/skills/source-command-wrap-up/` 1 files, 14:49 to 14:49
-- `.machine/Building/claude-review-corrections/placed/.claude/docs/` 1 files, 14:46 to 14:46
-- `.machine/Building/claude-review-corrections/placed/.claude/pipelines/job-hunt/` 4 files, 14:41 to 14:41
-- `.machine/Building/claude-review-corrections/placed/.claude/templates/` 2 files, 14:41 to 14:41
-- `.machine/Building/claude-review-corrections/placed/Brain/MACHINE/pipelines/` 4 files, 14:49 to 14:49
-- `.machine/Building/claude-review-corrections/placed/Building/company-grading/` 2 files, 14:49 to 14:49
-- `.machine/Building/claude-review-corrections/placed/Building/job-descriptions-nov/` 1 files, 14:42 to 14:42
-- `.machine/Building/claude-review-corrections/placed/Work/content-creation/` 3 files, 14:49 to 14:49
-- `.machine/Building/claude-review-corrections/placed/Work/content-creation/drafts/` 1 files, 14:49 to 14:49
-- `.machine/Building/claude-review-corrections/placed/Work/job-hunt/` 1 files, 14:46 to 14:46
-- `.machine/Building/claude-review-corrections/placed/Work/job-hunt/company-research/freed/` 2 files, 14:46 to 14:46
-- `.machine/Building/claude-review-corrections/placed/Work/job-hunt/company-research/secfix/` 5 files, 14:46 to 14:46
-- `.machine/Building/claude-review-corrections/placed/Work/job-hunt/company-research/secfix/demonstration/` 7 files, 14:47 to 14:49
-- `.machine/Building/claude-review-corrections/placed/Work/job-hunt/job-postings/` 3 files, 14:44 to 14:44
-- `.machine/Building/claude-review-corrections/placed/Work/job-hunt/job-postings/2026-11-01-to-2026-11-11/` 6 files, 14:44 to 14:44
-- `.machine/Building/claude-review-corrections/placed/Work/job-hunt/positioning/` 5 files, 14:41 to 14:49
-- `.machine/Building/codex-review-fixes/` 4 files, 14:56 to 14:57
-- `.machine/Building/company-grading/` 13 files, 13:09 to 14:49
-- `.machine/Building/company-grading/hq/` 71 files, 13:34 to 13:35
-- `.machine/Building/company-grading/raw/` 81 files, 13:10 to 13:11
-- `.machine/Building/company-grading/unclear/` 22 files, 13:42 to 13:42
-- `.machine/Building/company-grading/unclear2/` 6 files, 13:44 to 13:44
-- `.machine/Building/company-research-corrections/` 23 files, 16:40 to 16:45
-- `.machine/Building/job-descriptions-nov/` 9 files, 14:01 to 14:42
-- `.machine/Building/job-postings-nov/` 10 files, 12:30 to 12:55
-- `.machine/Building/jobs-csv/` 2 files, 13:03 to 13:09
-- `.machine/Building/master-prompts/` 2 files, 21:32 to 21:32
-- `.machine/Building/master-prompts/company-study-prompts/` 19 files, 21:32 to 21:32
-- `.machine/Building/miro-recreation/` 10 files, 18:49 to 19:02
-- `.machine/Building/miro-recreation/.venv/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/bin/` 21 files, 18:46 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/PIL/` 114 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/_yaml/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fitz/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/flatbuffers/` 10 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/flatbuffers-25.12.19.dist-info/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/` 10 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/cffLib/` 6 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/colorLib/` 6 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/config/` 1 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/cu2qu/` 9 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/designspaceLib/` 5 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/diff/` 5 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/encodings/` 4 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/feaLib/` 12 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/merge/` 9 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/misc/` 39 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/misc/filesystem/` 12 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/misc/plistlib/` 2 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/mtiLib/` 2 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/otlLib/` 4 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/otlLib/optimize/` 3 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/pens/` 31 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/qu2cu/` 7 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/subset/` 5 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/svgLib/` 1 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/svgLib/path/` 4 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/t1Lib/` 1 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/ttLib/` 14 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/ttLib/tables/` 112 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/ufoLib/` 11 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/unicodedata/` 6 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/varLib/` 25 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/varLib/avar/` 6 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/varLib/instancer/` 7 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fontTools/voltLib/` 7 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fonttools-4.68.0.dist-info/` 7 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/fonttools-4.68.0.dist-info/licenses/` 2 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/google/_upb/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/google/protobuf/` 34 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/google/protobuf/compiler/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/google/protobuf/internal/` 18 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/google/protobuf/pyext/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/google/protobuf/testdata/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/google/protobuf/util/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx-3.7.dist-info/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx-3.7.dist-info/licenses/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/` 57 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/approximation/` 15 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/approximation/tests/` 15 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/assortativity/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/assortativity/tests/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/bipartite/` 15 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/bipartite/tests/` 15 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/centrality/` 22 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/centrality/tests/` 21 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/coloring/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/coloring/tests/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/community/` 14 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/community/tests/` 14 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/components/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/components/tests/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/connectivity/` 10 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/connectivity/tests/` 9 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/flow/` 12 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/flow/tests/` 10 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/isomorphism/` 9 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/isomorphism/tests/` 15 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/link_analysis/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/link_analysis/tests/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/minors/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/minors/tests/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/operators/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/operators/tests/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/shortest_paths/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/shortest_paths/tests/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/tests/` 58 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/traversal/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/traversal/tests/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/tree/` 8 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/algorithms/tree/tests/` 8 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/classes/` 10 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/classes/tests/` 16 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/drawing/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/drawing/tests/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/drawing/tests/baseline/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/generators/` 31 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/generators/tests/` 29 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/linalg/` 8 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/linalg/tests/` 8 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/readwrite/` 13 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/readwrite/json_graph/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/readwrite/json_graph/tests/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/readwrite/tests/` 12 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/tests/` 11 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/utils/` 10 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/networkx/utils/tests/` 11 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/` 28 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/ma/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy.libs/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_core/` 66 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_core/include/numpy/` 25 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_core/include/numpy/random/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_core/lib/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_core/lib/pkgconfig/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_core/tests/` 68 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_core/tests/data/` 24 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_core/tests/examples/cython/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_core/tests/examples/limited_api/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_pyinstaller/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_pyinstaller/tests/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_typing/` 14 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/_utils/` 8 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/char/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/core/` 36 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/ctypeslib/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/doc/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/` 36 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/_backends/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/src/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/` 35 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/abstract_interface/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/array_from_pyobj/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/assumed_shape/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/block_docstring/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/callback/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/cli/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/common/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/` 21 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/f2cmap/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/inplace/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/isocintrin/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/kind/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/mixed/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/modules/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh25337/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh26920/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/negative_bounds/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/parameter/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/quoted_character/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/regression/` 12 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/return_character/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/return_complex/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/return_integer/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/return_logical/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/return_real/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/routines/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/size/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/string/` 9 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/f2py/tests/src/value_attrspec/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/fft/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/fft/tests/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/lib/` 64 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/lib/tests/` 26 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/lib/tests/data/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/linalg/` 8 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/linalg/tests/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/ma/` 13 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/ma/tests/` 9 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/matrixlib/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/matrixlib/tests/` 8 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/polynomial/` 19 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/polynomial/tests/` 11 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/random/` 28 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/random/_examples/cffi/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/random/_examples/cython/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/random/_examples/numba/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/random/lib/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/random/tests/` 11 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/random/tests/data/` 14 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/rec/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/strings/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/testing/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/testing/_private/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/testing/tests/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/tests/` 12 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/typing/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/typing/tests/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/typing/tests/data/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/typing/tests/data/fail/` 47 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/typing/tests/data/misc/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/typing/tests/data/pass/` 35 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/numpy/typing/tests/data/reveal/` 61 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime-1.31.1.dist-info/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/backend/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/capi/` 11 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/datasets/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/quantization/` 17 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/quantization/CalTableFlatBuffers/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/quantization/execution_providers/qnn/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/quantization/fusions/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/quantization/neural_compressor/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/quantization/operators/` 24 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/tools/` 17 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/tools/mobile_helpers/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/tools/ort_format_model/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/` 46 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/tools/qdq_helpers/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/tools/qnn/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/` 83 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/bart/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/bert/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/gpt2/` 7 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/llama/` 10 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/longformer/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/phi2/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/sam2/` 11 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/stable_diffusion/` 17 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/t5/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/onnxruntime/transformers/models/whisper/` 11 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/packaging/` 21 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/packaging-26.3.dist-info/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/packaging-26.3.dist-info/licenses/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/packaging/licenses/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pillow-13.0.0.dist-info/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pillow-13.0.0.dist-info/licenses/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pillow-13.0.0.dist-info/sboms/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pillow.libs/` 18 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/` 4 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/` 6 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/cachecontrol/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/certifi/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/distlib/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/distro/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/msgpack/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/packaging/` 3 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/pkg_resources/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/platformdirs/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/pygments/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/pyproject_hooks/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/requests/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/resolvelib/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/rich/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/tomli/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/tomli_w/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/truststore/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/urllib3/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/` 8 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/build_env/` 6 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/cli/` 13 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/commands/` 19 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/distributions/` 5 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/index/` 4 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/locations/` 4 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/metadata/` 4 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/metadata/importlib/` 4 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/models/` 13 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/network/` 8 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/operations/` 4 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/operations/build/` 6 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/operations/install/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/req/` 8 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/resolution/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/resolution/legacy/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/resolution/resolvelib/` 9 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/utils/` 26 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_internal/vcs/` 6 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/` 4 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/cachecontrol/` 11 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/cachecontrol/caches/` 3 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/certifi/` 6 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/distlib/` 12 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/distro/` 5 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/idna/` 12 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/msgpack/` 5 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/packaging/` 22 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/packaging/licenses/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/pkg_resources/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/platformdirs/` 11 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/pygments/` 16 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/pygments/filters/` 1 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/pygments/formatters/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/pygments/lexers/` 3 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/pygments/styles/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/` 4 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/` 2 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/requests/` 21 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/resolvelib/` 6 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/resolvelib/resolvers/` 5 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/rich/` 79 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/tomli/` 6 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/tomli_w/` 4 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/truststore/` 8 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/urllib3/` 14 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/urllib3/contrib/` 3 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/urllib3/contrib/emscripten/` 6 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/urllib3/http2/` 3 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pip/_vendor/urllib3/util/` 13 files, 18:46 to 18:46
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/protobuf-7.36.2.dist-info/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/psutil/` 11 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/psutil-7.2.2.dist-info/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/` 25 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf-2.1.dist-info/` 8 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/layout/` 14 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/layout/onnx/` 20 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/layout/presidio/` 2 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/layout/resources/onnx/` 19 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/mupdf-devel/include/mupdf/` 11 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/mupdf-devel/include/mupdf/fitz/` 58 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/mupdf-devel/include/mupdf/helpers/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/mupdf-devel/include/mupdf/pdf/` 19 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf/mupdf-devel/lib/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf4llm/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf4llm-2.1.dist-info/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf4llm/helpers/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf4llm/helpers/chunking/` 10 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf4llm/helpers/table_html/` 3 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf4llm/llama/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf4llm/ocr/` 14 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pymupdf_layout-2.1.dist-info/` 4 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pyyaml-6.0.3.dist-info/` 5 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/pyyaml-6.0.3.dist-info/licenses/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/tabulate/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/tabulate-0.10.0.dist-info/` 6 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/tabulate-0.10.0.dist-info/licenses/` 1 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/lib/python3.14/site-packages/yaml/` 18 files, 18:47 to 18:47
-- `.machine/Building/miro-recreation/.venv/share/man/man1/` 1 files, 18:50 to 18:50
-- `.machine/Building/miro-recreation/pages/` 33 files, 18:59 to 19:02
-- `.machine/Building/miro-recreation/renders/` 132 files, 18:59 to 19:02
-- `.machine/Building/park-158-research-pipeline/` 1 files, 16:32 to 16:32
-- `.machine/Building/park-158-research-pipeline/files/` 5 files, 16:32 to 16:32
-- `.machine/Building/park-158-research-pipeline/files/mudita-studios/` 6 files, 16:32 to 16:32
-- `.machine/Building/podcast-interview-corrections/originals/` 1 files, 23:58 to 23:58
-- `.machine/Building/recommended-final-pipelines/` 19 files, 16:54 to 17:05
-- `.machine/Building/recommended-final-pipelines/first-draft/.claude/checklists/` 1 files, 16:58 to 16:58
-- `.machine/Building/recommended-final-pipelines/first-draft/.claude/pipelines/job-hunt/` 3 files, 16:58 to 16:58
-- `.machine/Building/recommended-final-pipelines/first-draft/.claude/templates/` 1 files, 16:58 to 16:58
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/absolute-paths/` 6 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/changed-content/` 6 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/cross-run-artifact/` 6 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/missing-artifact/` 6 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/missing-dependency/` 6 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/missing-tag/` 6 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/same-run/` 17 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/selected-solution/` 13 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/stale-dependency/` 6 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-final/undeclared-solution-dependency/` 11 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/absolute-paths/` 6 files, 17:03 to 17:03
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/changed-content/` 6 files, 17:03 to 17:03
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/cross-run-artifact/` 6 files, 17:03 to 17:03
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/missing-artifact/` 6 files, 17:03 to 17:03
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/missing-dependency/` 6 files, 17:03 to 17:03
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/missing-tag/` 6 files, 17:03 to 17:03
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/same-run/` 17 files, 17:03 to 17:03
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/selected-solution/` 14 files, 17:03 to 17:04
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/stale-dependency/` 6 files, 17:03 to 17:03
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures-reviewed/undeclared-solution-dependency/` 11 files, 17:03 to 17:03
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures/changed-content/` 6 files, 17:01 to 17:01
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures/cross-run-artifact/` 6 files, 17:01 to 17:01
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures/missing-artifact/` 6 files, 17:01 to 17:01
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures/missing-dependency/` 6 files, 17:01 to 17:01
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures/missing-tag/` 6 files, 17:01 to 17:01
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures/same-run/` 17 files, 17:01 to 17:01
-- `.machine/Building/recommended-final-pipelines/handoff-fixtures/stale-dependency/` 6 files, 17:01 to 17:01
-- `.machine/Building/recommended-final-pipelines/log-copy/.claude/checklists/` 1 files, 17:04 to 17:04
-- `.machine/Building/recommended-final-pipelines/log-copy/.claude/pipelines/job-hunt/` 3 files, 17:01 to 17:01
-- `.machine/Building/recommended-final-pipelines/log-copy/.claude/templates/` 1 files, 16:59 to 16:59
-- `.machine/Building/recommended-final-pipelines/log-copy/scripts/` 1 files, 17:04 to 17:04
-- `.machine/Building/research-models/` 1 files, 16:06 to 16:06
-- `.machine/Building/research-models/placed/.claude/checklists/` 2 files, 15:58 to 16:09
-- `.machine/Building/research-models/placed/.claude/pipelines/job-hunt/` 1 files, 15:58 to 15:58
-- `.machine/Building/research-models/placed/Brain/MACHINE/checklists/` 1 files, 15:58 to 15:58
-- `.machine/Building/research-models/placed/Work/job-hunt/company-research/secfix/` 2 files, 16:06 to 16:06
-- `.machine/Building/runware-research/` 7 files, 16:17 to 16:21
-- `.machine/Building/runware-research/improvements/` 3 files, 16:21 to 16:21
-- `.machine/Building/secfix-research/` 6 files, 14:09 to 14:14
-- `.machine/Building/voice-and-audience/` 1 files, 12:04 to 12:04
-- `.machine/Building/voice-and-audience/Work/posts/` 1 files, 12:04 to 12:04
-- `.machine/Building/work-restructure/` 1 files, 13:52 to 13:52
-- `.machine/scripts/` 1 files, 17:04 to 17:04
-- `Brain/MACHINE/checklists/` 12 files, 13:52 to 21:32
-- `Brain/MACHINE/company-boards/bettercontact/` 2 files, 18:27 to 18:29
-- `Brain/MACHINE/company-boards/mudita-studios/` 2 files, 18:25 to 18:29
-- `Brain/MACHINE/company-boards/runware/` 2 files, 18:25 to 18:29
-- `Brain/MACHINE/company-boards/secfix/` 2 files, 18:25 to 18:29
-- `Brain/MACHINE/knowledge/metadata/` 1 files, 13:52 to 13:52
-- `Brain/MACHINE/knowledge/notion-gtm-prompts/` 1 files, 21:30 to 21:30
-- `Work/content-creation/` 1 files, 14:49 to 14:49
-- `Work/content-creation/drafts/` 1 files, 14:49 to 14:49
-- `Work/job-hunt/company-research/bettercontact/` 2 files, 17:18 to 17:18
-- `Work/job-hunt/company-research/bettercontact/study/` 7 files, 17:42 to 18:23
-- `Work/job-hunt/company-research/freed/` 2 files, 14:46 to 14:46
-- `Work/job-hunt/company-research/mudita-studios/` 7 files, 16:30 to 16:44
-- `Work/job-hunt/company-research/runware/` 7 files, 16:15 to 16:44
-- `Work/job-hunt/company-research/secfix/` 8 files, 14:46 to 17:43
-- `Work/job-hunt/company-research/secfix/demonstration/` 7 files, 14:47 to 14:49
-- `Work/job-hunt/job-postings/` 1 files, 15:04 to 15:04
-- `Work/job-hunt/job-postings/2026-11-01-to-2026-11-11/` 9 files, 12:42 to 14:44
-- `Work/job-hunt/job-postings/2026-11-01-to-2026-11-11/raw/` 12 files, 12:30 to 12:31
-- `Work/job-hunt/positioning/` 4 files, 14:41 to 14:41
-
-## 2026-11-10
-
-### 2026-11-10-positioning-foundation-review (job-hunt), 18:56 to 19:00, 8 files
-- `.machine/Building/positioning-claude-review/docs/`
-  - 18:56 `14-working-backward-method.md` (Write, once)
-  - 18:57 `19-practitioner-field-guide.md` (Write, once)
-  - 18:57 `structure-review.md` (Write, once)
-  - 18:57 `15-testbed-map.md` (Write, once)
-  - 18:58 `16-company-sourcing-and-selection.md` (Write, x2, last 18:58)
-  - 18:59 `17-proof-and-publishing.md` (Write, once)
-  - 18:59 `18-operating-budget.md` (Write, once)
-  - 19:00 `self-check.yaml` (Write, once)
-
-### no chat logged it (shell or other tool), 48 files
-- `.machine/Building/claude-review-corrections/before/Work/job-hunt/positioning/` 4 files, 18:32 to 18:49
-- `.machine/Building/codex-sync/` 4 files, 20:13 to 20:13
-- `.machine/Building/positioning-claude-review/` 1 files, 19:04 to 19:04
-- `.machine/Building/positioning-claude-review/live-edits/` 1 files, 20:00 to 20:00
-- `.machine/Building/positioning-rebuild/` 4 files, 18:46 to 18:51
-- `.machine/Building/positioning-rebuild/briefs/` 3 files, 18:58 to 18:58
-- `.machine/Building/positioning-rebuild/positioning/` 14 files, 18:31 to 18:49
-- `.machine/Building/positioning-rebuild/progress/` 2 files, 18:44 to 18:49
-- `.machine/Building/titles-only/` 3 files, 19:54 to 19:54
-- `.machine/scripts/` 1 files, 20:12 to 20:12
-- `Brain/MACHINE/checklists/` 2 files, 18:51 to 19:04
-- `Work/job-hunt/positioning/` 9 files, 18:31 to 20:00
-
-## 2026-11-09
-
-### 2026-11-09-twenty-import (job-hunt), 20:01 to 20:07, 2 files
-- `.machine/chats/2026-11-09-twenty-import/`
-  - 20:01 `plan-twenty-import.md` (Write, once)
-  - 20:07 `state.yaml` (Write, once)
-
-### 2026-11-09-local-file-access (workspace), 20:23 to 20:23, 3 files
-- `Work/job-hunt/positioning/`
-  - 20:23 `06-fit-and-limits.md` (Write, once)
-  - 20:23 `07-gap-and-scorecard.md` (Write, once)
-  - 20:23 `08-evidence-log.md` (Write, once)
-
-### no chat logged it (shell or other tool), 10 files
-- `.machine/Building/positioning-rebuild/before/` 9 files, 20:22 to 20:23
+  - 01:25 `build-run-study-folder.py` (Write, once)
+
+### 2026-12-01-four-section-master-doc (job-hunt), 19:30 to 19:30, 1 files
+- `.machine/chats/2026-12-01-36caa808/`
+  - 19:30 `session.yaml` (Edit, once)
+
+### no chat logged it (shell or other tool), 807 files
+- `.machine/Building/secfix-agent-run/` 5 files, 01:21 to 01:25
+- `.machine/Building/secfix-agent-run/responses/` 15 files, 01:06 to 01:15
+- `.machine/scripts/` 1 files, 01:15 to 01:15
 - `Brain/MACHINE/checklists/` 1 files, 20:23 to 20:23
+- `Brain/MACHINE/knowledge/` 2 files, 20:23 to 22:43
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/` 15 files, 01:10 to 01:21
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/` 5 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-01-evidence-base/` 4 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-02-business-model/` 14 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-03-money-and-filings/` 17 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-04-audience/` 27 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-05-product/` 17 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-06-vertical-and-industry/` 16 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-07-commercial-system/` 12 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-08-founder-and-team/` 11 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-09-problems/` 31 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/layer-10-rahul-fit/` 17 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/for-study/raw-responses/` 92 files, 01:25 to 01:25
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/` 1 files, 01:20 to 01:20
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000031/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000032/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000033/` 4 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000034/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000035/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000036/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000037/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000038/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000039/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000040/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000041/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000042/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000043/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000044/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000045/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000046/` 4 files, 01:09 to 01:09
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000047/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000047/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000048/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000048/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000049/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000049/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000050/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000050/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000051/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000051/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000052/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000052/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000053/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000053/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000054/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000054/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000055/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000055/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000056/` 6 files, 01:10 to 01:13
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000056/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000057/` 6 files, 01:10 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000057/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000058/` 6 files, 01:10 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000058/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000059/` 6 files, 01:10 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000059/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000060/` 6 files, 01:10 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000060/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000061/` 6 files, 01:10 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000061/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000062/` 6 files, 01:10 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000062/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000063/` 6 files, 01:10 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000063/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000064/` 6 files, 01:10 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000064/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000065/` 6 files, 01:10 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000065/inputs/` 2 files, 01:10 to 01:10
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000066/` 6 files, 01:11 to 01:15
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000066/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000067/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000067/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000068/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000068/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000069/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000069/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000070/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000070/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000071/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000071/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000072/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000072/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000073/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000073/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000074/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000074/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000075/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000075/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000076/` 6 files, 01:11 to 01:17
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000076/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000077/` 6 files, 01:11 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000077/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000078/` 6 files, 01:11 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000078/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000079/` 6 files, 01:11 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000079/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000080/` 6 files, 01:11 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000080/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000081/` 6 files, 01:11 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000081/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000082/` 6 files, 01:11 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000082/inputs/` 2 files, 01:11 to 01:11
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000083/` 6 files, 01:16 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000083/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000084/` 6 files, 01:16 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000084/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000085/` 6 files, 01:16 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000085/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000086/` 6 files, 01:16 to 01:19
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000086/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000087/` 6 files, 01:16 to 01:20
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000087/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000088/` 6 files, 01:16 to 01:20
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000088/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000089/` 6 files, 01:16 to 01:20
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000089/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000090/` 6 files, 01:16 to 01:20
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000090/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000091/` 6 files, 01:16 to 01:20
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000091/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000092/` 6 files, 01:16 to 01:20
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000092/inputs/` 2 files, 01:16 to 01:16
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/` 72 files, 01:10 to 01:16
+
+## 2026-11-30
+
+### 2026-11-30-analysis-jobs-colour-map (job-hunt), 20:31 to 20:42, 20 files
+- `.machine/Building/secfix-agent-run/responses/`
+  - 20:33 `claim-answer-types__company.yaml` (Write, once)
+  - 20:34 `claim-conflicts-listed__company.yaml` (Write, x2, last 20:39)
+  - 20:35 `company-one-sentence__company.yaml` (Write, x3, last 20:42)
+  - 20:35 `claim-speaker-interests__company.yaml` (Write, once)
+  - 20:35 `value-propositions-listed__company.yaml` (Write, x2, last 20:39)
+  - 20:35 `revenue-streams-listed__company.yaml` (Write, x2, last 20:39)
+  - 20:35 `unknowns-listed__company.yaml` (Write, x2, last 20:39)
+  - 20:35 `funding-history-recorded__company.yaml` (Write, x2, last 20:39)
+  - 20:35 `customer-count-recorded__company.yaml` (Write, x2, last 20:39)
+  - 20:35 `customer-segments-named__company.yaml` (Write, x2, last 20:39)
+  - 20:35 `leaders-listed__company.yaml` (Write, x2, last 20:40)
+  - 20:35 `channels-listed__company.yaml` (Write, x2, last 20:39)
+  - 20:36 `key-partners-listed__company.yaml` (Write, x2, last 20:40)
+  - 20:36 `net-revenue-retention-stated__company.yaml` (Write, x2, last 20:40)
+  - 20:36 `headcount-trend-recorded__company.yaml` (Write, x2, last 20:40)
+  - 20:36 `open-roles-listed__company.yaml` (Write, x2, last 20:40)
+  - 20:42 `channel-phases-covered__channel-book-demo-route.yaml` (Write, once)
+  - 20:42 `channel-phases-covered__channel-website-product-pages.yaml` (Write, once)
+  - 20:42 `channel-phases-covered__channel-about-page.yaml` (Write, once)
+- `.machine/scripts/`
+  - 20:31 `analysis-tier-driver.py` (Write, once)
+
+### no chat logged it (shell or other tool), 897 files
+- `.claude/checklists/` 6 files, 18:54 to 19:48
+- `.claude/checklists/analysis-prompts-by-layer/` 11 files, 19:45 to 19:45
+- `.claude/checklists/analysis-prompts-parts/` 1 files, 18:58 to 18:58
+- `.claude/pipelines/job-hunt/` 2 files, 19:41 to 19:50
+- `.machine/Building/analysis-completion/` 7 files, 18:59 to 19:09
+- `.machine/Building/analysis-completion/current/.claude/checklists/` 4 files, 18:54 to 18:59
+- `.machine/Building/analysis-completion/current/.claude/checklists/analysis-prompts-parts/` 1 files, 18:58 to 18:58
+- `.machine/Building/analysis-completion/current/.claude/pipelines/job-hunt/` 2 files, 18:58 to 18:58
+- `.machine/Building/analysis-completion/current/.machine/scripts/` 6 files, 18:57 to 19:07
+- `.machine/Building/analysis-completion/current/Brain/MACHINE/knowledge/` 2 files, 19:08 to 19:08
+- `.machine/Building/analysis-completion/current/Work/job-hunt/company-research/secfix/analysis/pilot/` 10 files, 18:59 to 19:09
+- `.machine/Building/analysis-completion/current/Work/job-hunt/company-research/secfix/analysis/pilot/sources/` 5 files, 18:57 to 18:57
+- `.machine/Building/analysis-completion/tests/` 4 files, 19:07 to 19:08
+- `.machine/Building/analysis-execution-repair/` 1 files, 19:15 to 19:15
+- `.machine/Building/analysis-execution-repair/before/.machine/scripts/` 4 files, 19:05 to 19:07
+- `.machine/Building/analysis-execution-repair/competitors/attempts/` 66 files, 19:23 to 19:24
+- `.machine/Building/analysis-execution-repair/foundation/` 4 files, 19:18 to 19:18
+- `.machine/Building/analysis-execution-repair/foundation/attempts/` 44 files, 19:14 to 19:19
+- `.machine/Building/analysis-execution-repair/foundation/research_notes/Secfix verified research run/` 1 files, 19:19 to 19:19
+- `.machine/Building/analysis-execution-repair/foundation/sources/` 19 files, 19:16 to 19:19
+- `.machine/Building/analysis-execution-repair/foundation/stage-two/` 2 files, 19:21 to 19:21
+- `.machine/Building/analysis-execution-repair/foundation/stage-two/attempts/` 40 files, 19:20 to 19:22
+- `.machine/Building/analysis-execution-repair/foundation/stage-two/sources/` 1 files, 19:22 to 19:22
+- `.machine/Building/analysis-execution-repair/ledger-regressions/` 1 files, 19:39 to 19:39
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00001/` 6 files, 19:23 to 19:23
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00001/ledger/` 1 files, 19:23 to 19:23
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00001/ledger/attempt-000001/` 5 files, 19:23 to 19:23
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00001/ledger/attempt-000001/inputs/` 1 files, 19:23 to 19:23
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00001/ledger/attempt-000002/` 5 files, 19:23 to 19:23
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00001/ledger/attempt-000002/inputs/` 1 files, 19:23 to 19:23
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00003/` 6 files, 19:36 to 19:36
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00003/ledger/` 1 files, 19:36 to 19:36
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00003/ledger/attempt-000001/` 5 files, 19:36 to 19:36
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00003/ledger/attempt-000001/inputs/` 1 files, 19:36 to 19:36
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00003/ledger/attempt-000002/` 5 files, 19:36 to 19:36
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00003/ledger/attempt-000002/inputs/` 1 files, 19:36 to 19:36
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00004/` 6 files, 19:39 to 19:39
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00004/ledger/` 1 files, 19:39 to 19:39
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00004/ledger/attempt-000001/` 5 files, 19:39 to 19:39
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00004/ledger/attempt-000001/inputs/` 1 files, 19:39 to 19:39
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00004/ledger/attempt-000002/` 5 files, 19:39 to 19:39
+- `.machine/Building/analysis-execution-repair/ledger-regressions/run-00004/ledger/attempt-000002/inputs/` 1 files, 19:39 to 19:39
+- `.machine/Building/analysis-execution-repair/ledger-tests/` 6 files, 19:17 to 19:17
+- `.machine/Building/analysis-execution-repair/ledger-tests/ledger/` 1 files, 19:17 to 19:17
+- `.machine/Building/analysis-execution-repair/ledger-tests/ledger/attempt-000001/` 5 files, 19:17 to 19:17
+- `.machine/Building/analysis-execution-repair/ledger-tests/ledger/attempt-000001/inputs/` 1 files, 19:17 to 19:17
+- `.machine/Building/analysis-execution-repair/ledger-tests/ledger/attempt-000002/` 5 files, 19:17 to 19:17
+- `.machine/Building/analysis-execution-repair/ledger-tests/ledger/attempt-000002/inputs/` 1 files, 19:17 to 19:17
+- `.machine/Building/analysis-execution-repair/ledger-tests/tamper-ledger/` 1 files, 19:17 to 19:17
+- `.machine/Building/analysis-execution-repair/ledger-tests/tamper-ledger/attempt-000001/` 5 files, 19:17 to 19:17
+- `.machine/Building/analysis-execution-repair/market/` 4 files, 19:18 to 19:19
+- `.machine/Building/analysis-execution-repair/market/attempts/` 36 files, 19:14 to 19:17
+- `.machine/Building/analysis-execution-repair/market/research_notes/Secfix verified research run/` 1 files, 19:19 to 19:19
+- `.machine/Building/analysis-execution-repair/market/sources/` 24 files, 19:16 to 19:18
+- `.machine/Building/analysis-execution-repair/market/stage-two/` 3 files, 19:22 to 19:22
+- `.machine/Building/analysis-execution-repair/market/stage-two/attempts/` 8 files, 19:20 to 19:21
+- `.machine/Building/analysis-execution-repair/market/stage-two/sources/` 4 files, 19:21 to 19:22
+- `.machine/Building/analysis-execution-repair/tests/` 4 files, 19:51 to 19:51
+- `.machine/Building/analysis-execution-repair/voice/attempts/` 47 files, 19:21 to 19:24
+- `.machine/Building/analysis-jobs-colour-map/` 3 files, 20:05 to 20:09
+- `.machine/Building/pipeline-cost-fix/` 10 files, 19:42 to 19:52
+- `.machine/Building/pipeline-cost-fix/analysis-prompts-by-layer/` 11 files, 19:45 to 19:45
+- `.machine/Building/secfix-agent-run/responses/` 15 files, 20:34 to 20:39
+- `.machine/scripts/` 14 files, 18:57 to 20:09
+- `Brain/MACHINE/checklists/` 2 files, 19:09 to 19:17
+- `Brain/MACHINE/knowledge/` 2 files, 19:08 to 20:09
+- `Brain/MACHINE/pipelines/` 4 files, 19:50 to 19:50
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/` 3 files, 20:31 to 20:32
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000001/` 6 files, 20:32 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000001/inputs/` 2 files, 20:32 to 20:32
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000002/` 6 files, 20:33 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000002/inputs/` 2 files, 20:33 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000003/` 6 files, 20:33 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000003/inputs/` 2 files, 20:33 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000004/` 6 files, 20:33 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000004/inputs/` 2 files, 20:33 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000005/` 6 files, 20:33 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000005/inputs/` 2 files, 20:33 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000006/` 6 files, 20:33 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000006/inputs/` 2 files, 20:33 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000007/` 6 files, 20:33 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000007/inputs/` 2 files, 20:33 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000008/` 6 files, 20:33 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000008/inputs/` 2 files, 20:33 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000009/` 6 files, 20:33 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000009/inputs/` 2 files, 20:33 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000010/` 6 files, 20:33 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000010/inputs/` 2 files, 20:33 to 20:33
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000011/` 6 files, 20:34 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000011/inputs/` 2 files, 20:34 to 20:34
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000012/` 6 files, 20:34 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000012/inputs/` 2 files, 20:34 to 20:34
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000013/` 6 files, 20:34 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000013/inputs/` 2 files, 20:34 to 20:34
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000014/` 6 files, 20:34 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000014/inputs/` 2 files, 20:34 to 20:34
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000015/` 6 files, 20:34 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000015/inputs/` 2 files, 20:34 to 20:34
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000016/` 6 files, 20:34 to 20:36
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000016/inputs/` 2 files, 20:34 to 20:34
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000017/` 6 files, 20:37 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000017/inputs/` 2 files, 20:37 to 20:37
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000018/` 6 files, 20:37 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000018/inputs/` 2 files, 20:37 to 20:37
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000019/` 6 files, 20:37 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000019/inputs/` 2 files, 20:37 to 20:37
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000020/` 6 files, 20:37 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000020/inputs/` 2 files, 20:37 to 20:37
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000021/` 6 files, 20:37 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000021/inputs/` 2 files, 20:37 to 20:37
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000022/` 6 files, 20:38 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000022/inputs/` 2 files, 20:38 to 20:38
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000023/` 6 files, 20:38 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000023/inputs/` 2 files, 20:38 to 20:38
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000024/` 6 files, 20:38 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000024/inputs/` 2 files, 20:38 to 20:38
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000025/` 6 files, 20:38 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000025/inputs/` 2 files, 20:38 to 20:38
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000026/` 6 files, 20:38 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000026/inputs/` 2 files, 20:38 to 20:38
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000027/` 6 files, 20:38 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000027/inputs/` 2 files, 20:38 to 20:38
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000028/` 6 files, 20:38 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000028/inputs/` 2 files, 20:38 to 20:38
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000029/` 6 files, 20:38 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000029/inputs/` 2 files, 20:38 to 20:38
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000030/` 6 files, 20:38 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000030/inputs/` 2 files, 20:38 to 20:38
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000031/` 2 files, 20:40 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000031/inputs/` 2 files, 20:40 to 20:40
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000032/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000032/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000033/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000033/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000034/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000034/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000035/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000035/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000036/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000036/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000037/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000037/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000038/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000038/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000039/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000039/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000040/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000040/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000041/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000041/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000042/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000042/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000043/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000043/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000044/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000044/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000045/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000045/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000046/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000046/inputs/` 2 files, 20:41 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/` 52 files, 20:32 to 20:41
+- `Work/job-hunt/company-research/secfix/analysis/agent-run-1/sources/` 5 files, 18:57 to 18:57
+- `Work/job-hunt/company-research/secfix/analysis/pilot/` 10 files, 18:59 to 19:09
+- `Work/job-hunt/company-research/secfix/analysis/pilot/sources/` 5 files, 18:57 to 18:57
+
+## 2026-11-28
+
+### no chat logged it (shell or other tool), 60 files
+- `.claude/checklists/` 1 files, 00:16 to 00:16
+- `.claude/checklists/analysis-prompts-parts/` 6 files, 00:29 to 00:29
+- `.machine/Building/analysis-completion/before/.claude/checklists/` 2 files, 00:28 to 00:29
+- `.machine/Building/analysis-completion/before/.claude/checklists/analysis-prompts-parts/` 1 files, 00:29 to 00:29
+- `.machine/Building/analysis-final-review/` 1 files, 00:29 to 00:29
+- `.machine/Building/analysis-final-review/after/` 10 files, 00:28 to 00:29
+- `.machine/Building/analysis-final-review/before/` 10 files, 00:27 to 00:29
+- `.machine/Building/analysis-review/` 9 files, 00:08 to 00:20
+- `.machine/Building/analysis-review/final/.claude/checklists/` 3 files, 00:16 to 00:19
+- `.machine/Building/analysis-review/final/.claude/checklists/analysis-prompts-parts/` 7 files, 00:16 to 00:19
+- `.machine/Building/analysis-review/final/.machine/scripts/` 2 files, 00:15 to 00:17
+- `.machine/Building/analysis-review/final/Brain/MACHINE/knowledge/` 4 files, 00:17 to 00:19
+- `.machine/scripts/` 1 files, 00:17 to 00:17
+- `Brain/MACHINE/checklists/` 1 files, 00:21 to 00:21
+- `Brain/MACHINE/knowledge/` 2 files, 00:19 to 00:19
+
+## 2026-11-27
+
+### 2026-11-27-analysis-jobs-definitions (job-hunt), 22:58 to 23:03, 3 files
+- `.claude/checklists/`
+  - 22:59 `analysis-framework-definitions.yaml` (Edit/Write, x2, last 23:03)
+- `.machine/`
+  - 23:00 `workspace.yaml` (Edit, once)
+- `.machine/chats/2026-11-27-e9e6bed4/`
+  - 22:58 `plan-analysis-jobs-pipeline.md` (Write, once)
+
+### 2026-11-27-analysis-jobs-verify (job-hunt), 23:08 to 23:22, 3 files
+- `.claude/checklists/`
+  - 23:11 `analysis-framework-definitions.yaml` (Edit, x2, last 23:11)
+- `.machine/chats/2026-11-27-72b67ff4/`
+  - 23:08 `session.yaml` (Edit, once)
+- `Brain/MACHINE/knowledge/`
+  - 23:22 `analysis-layer-mapping.md` (Write, once)
+
+### 2026-11-27-analysis-jobs-big-picture (job-hunt), 23:43 to 23:43, 2 files
+- `.machine/`
+  - 23:43 `workspace.yaml` (Edit, once)
+- `.machine/scripts/`
+  - 23:43 `build-analysis-map.py` (Write, once)
+
+### no chat logged it (shell or other tool), 39 files
+- `.machine/Building/analysis-jobs-big-picture/` 3 files, 23:43 to 23:43
+- `.machine/Building/analysis-jobs-list/` 3 files, 23:38 to 23:38
+- `.machine/Building/analysis-jobs-pipeline/` 4 files, 23:04 to 23:22
+- `.machine/Building/analysis-prompts/` 10 files, 23:54 to 23:58
+- `.machine/Building/analysis-review/before/.claude/checklists/` 3 files, 23:53 to 23:58
+- `.machine/Building/analysis-review/before/.claude/checklists/analysis-prompts-parts/` 7 files, 23:58 to 23:58
+- `.machine/Building/analysis-review/before/.machine/scripts/` 2 files, 23:43 to 23:58
+- `.machine/Building/analysis-review/before/Brain/MACHINE/knowledge/` 4 files, 23:04 to 23:43
+- `Brain/MACHINE/checklists/` 3 files, 23:32 to 23:58
 

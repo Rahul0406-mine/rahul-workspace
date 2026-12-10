@@ -1,0 +1,19 @@
+{
+  "id": "attempt-000063",
+  "finished_at": "2026-12-01T01:15:32",
+  "status": "rejected",
+  "invocation": "Claude Code sub-agent (Sonnet 5.5) executed the rendered packet and wrote the response file",
+  "response": {
+    "original_path": "/home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/segment-business-job__usecase-fastgen-enterprise-sales.yaml",
+    "snapshot": "response.snapshot",
+    "sha256": "34c7e5db210656e4d333be4378ea023d15a5064cb36023780f1b1d79a7385f03",
+    "bytes": 3904
+  },
+  "checks": {
+    "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000063/validation.original.json",
+    "snapshot": "checks.snapshot",
+    "sha256": "92f77a3b23fed9b5693590968cee1299ce931d6af58e6d679212684479c16d62",
+    "bytes": 4467
+  },
+  "request_sha256": "47ddf2de5c5a45e7e0c298a4d583d242eaacdb5016b5e4f04bdc33dea9608a5b"
+}

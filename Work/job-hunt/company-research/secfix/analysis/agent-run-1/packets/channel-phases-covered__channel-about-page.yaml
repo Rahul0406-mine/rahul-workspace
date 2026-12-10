@@ -1,0 +1,990 @@
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run:
+  job: channel-phases-covered
+  run_item_key: channel-about-page
+  scope:
+    entity: Secfix
+    business_model: compliance software with expert support
+    channel: channel-about-page
+  dependencies:
+  - job: channels-listed
+    run_item_key: company
+    result_item_key: null
+    study_version: secfix-pilot-2026-11-30
+shared_contract:
+  version: 2
+  purpose: One fixed, evidence-bounded prompt per analysis job. Execute the shared contract and job-specific method together.
+    A missing input or ambiguous scope produces an explicit limit or research request, never an improvised fact.
+  prompt_form:
+    copied_from_job_list:
+    - id
+    - layer
+    - statement
+    - success
+    - needs
+    - shape
+    - repeat_for
+    - closed_set
+    written_per_job:
+    - role
+    - definitions
+    - input_contract
+    - reasoning_contract
+    - steps
+    - extra_fields
+    - self_check
+    - backup
+    shared_by_shape:
+    - output_fields
+    - self_check
+    - backup
+  placeholders:
+    company: company name as written on its website (same as the research library)
+    claims_file: Work/job-hunt/company-research/[company]/claims.yaml, the numbered claim log made at the end of research
+    outcomes_file: Work/job-hunt/company-research/[company]/analysis/outcomes.yaml; explicit run registry plus outcomes keyed
+      by job and scoped run item, with coverage
+    item: Scoped item record selected by item_key, with its parent segment, role, problem or build keys; not an unbound text
+      label
+    needs: the finished outcomes of the jobs named in the job's needs list, loaded from the outcomes file; nothing else is
+      read except claims
+    definitions: the entries of analysis-framework-definitions.yaml named in the prompt; the agent loads them and uses no
+      definition from memory
+    research_log: Work/job-hunt/company-research/[company]/research-links.yaml; queries and slot results, not factual evidence
+      by itself
+    personal_evidence: Confirmed Rahul answers and inspected artifacts from live positioning, project constraints and this
+      session; target narratives are not proof
+    study_scope: Company legal entity, business model, study version and checked date
+  claims_file_fields:
+    number: Unique stable integer; never recycled within a study.
+    statement: One factual proposition, preserving qualifications.
+    url: Exact source link or filing reference; also link to saved source text.
+    date: Checked date and publication or measurement date separately.
+    kind: Source kind from research-links.yaml.
+    speaker: Identified speaker and original publisher, or unknown.
+    quotation: Exact supporting passage, locator and saved source path; paraphrase kept in statement.
+    retrieval: opened and read, snippet only, inaccessible, or not attempted.
+    scope: Legal entity, product, geography, segment, cohort and period where relevant.
+    answer_type: Assigned by claim-answer-types; not required for its raw input.
+    note: A source inventory row does not become a claim until its supporting content is available.
+  run_rules:
+  - Produce only the job's named outcome. Evidence, attributes and the bounded rationale support it; do not add a downstream
+    judgment.
+  - Bind company, business model, study version and item keys first. Load the declared direct inputs and exact repeated child
+    records before using them.
+  - Use the evidence preparation, input and outcome contracts. Read a company assertion as an assertion, even if its page
+    was opened.
+  - Apply job-specific tests, not topic-level restatements. A list is an evidence-backed inventory; a judgment shows the evidence-to-conclusion
+    link.
+  - Closed sets constrain classification values only. Narrative text, explanations and source wording remain plain language.
+    Dynamic sets resolve to exact scoped item keys plus their listed sentinel values.
+  - Missing evidence never selects the least contradicted option. Use the permitted unknown value or null result with status
+    not enough evidence. None means no qualifying item after checking; it does not mean unsearched.
+  - No new live research in a prompt run. Log a targeted research request when missing or stale evidence can change the conclusion.
+  - Treat deadlines, scoring rubrics and hypotheses as workspace choices, not attributed framework truths. No invented benchmark,
+    numeric target, motive, internal process or data access.
+  - After writing the outcome, perform shared and job-specific self-checks. Correct one failed draft, then stop and report
+    both attempts if the second also fails.
+  - Preserve all candidate problems. Evidence status and feasibility never lower size or impact scores; unknown scores remain
+    unscored. No messages, applications or builds are executed by analysis.
+  answer_types:
+  - observed
+  - claimed
+  - reported by others
+  - inferred
+  - not public from the sources checked
+  - sources conflict
+  shapes:
+    labelled_list:
+      output_fields:
+      - items
+      rules:
+      - One inventory or structured record is the job outcome. Each item has item_key, text, answer_type, claim_numbers and
+        outcome_references plus job-specific attributes.
+      - One factual proposition per evidence claim; a structured object may contain related attributes without creating independent
+        judgments.
+      - Empty inventory states coverage and whether none found, incomplete or not applicable. Do not ban the word and as a
+        proxy for atomicity.
+      self_check:
+      - Every item is supported within its declared scope; relevant input items are included or their exclusion is explained.
+      backup: Return empty items with coverage and status not enough evidence when completeness cannot be established; no
+        absence claim from a missing input.
+    one_choice:
+      output_fields:
+      - choice
+      - reason_line
+      rules:
+      - One value from a literal list or a resolved dynamic item-key set.
+      - reason_line states the decision concisely; reasoning and evidence fields carry the full necessary basis.
+      self_check:
+      - Choice belongs to the resolved set; missing data uses an allowed unknown or null with explicit status.
+      backup: Use permitted uncertainty value; otherwise null choice and status not enough evidence. Never guess.
+    rating:
+      output_fields:
+      - rating
+      - rubric
+      - factor_assessments
+      - reason_line
+      rules:
+      - Use the named qualitative or numeric workspace rubric; each factor has evidence or unknown.
+      - Unknown scores remain null or the permitted not enough evidence value, never low or zero.
+      - No aggregate rating without its rule and adequate relevant evidence; mixed factors remain visible.
+      self_check:
+      - Every rating follows its explicit rubric; factor evidence uses matching population and period.
+      backup: Return not enough evidence and name the missing factor that could change the rating.
+    one_sentence:
+      output_fields:
+      - sentence
+      - proposition_trace
+      rules:
+      - The answer sentence has at most 30 words; evidence and limits are separate fields.
+      - Trace factual propositions to exact claims or outcomes. Grammar, connecting words and faithful paraphrases do not
+        require matching source nouns.
+      - Preserve attributed and inferred qualifications.
+      self_check:
+      - No unsupported comparison, superlative or causal assertion; sentence preserves evidence strength.
+      backup: Return null sentence with status not enough evidence and identify missing proposition.
+    yes_no_unknown:
+      output_fields:
+      - answer
+      - reason_line
+      rules:
+      - Exactly yes, no or unknown as strings.
+      - Yes and no require affirmative evidence relevant to the actual test; absence of public disclosure normally yields
+        unknown.
+      - A proposed capability, company assertion or incomplete search does not prove an operational result.
+      self_check:
+      - The test is explicit; the chosen answer follows scoped evidence and its limitations.
+      backup: Return unknown and state the specific observation needed to settle it.
+    figure:
+      output_fields:
+      - value
+      - unit
+      - currency
+      - definition
+      - entity_scope
+      - period
+      - source_date
+      - formula
+      - inputs
+      - answer_type
+      rules:
+      - One scalar result; numerical inventories and ranges use their own structured fields rather than pretending multiple
+        observations are one scalar.
+      - Every calculation shows source inputs with units and dates, formula, denominator checks and precision. Recompute independently.
+      - Percentages distinguish fraction from percent and percentage-point addition. Currency is not applicable for counts,
+        ratios or time.
+      - Keep incompatible observations separate; do not compute across different metric definitions, entities, cohorts or
+        unaligned periods.
+      - pay-range-recorded uses low and high structured fields with scalar value null; no midpoint is invented.
+      self_check:
+      - Input dimensions, denominator, entity scope and periods agree; recomputation matches within stated rounding.
+      backup: Return null value and a specific missing, incompatible, stale or not-applicable reason. Funding is not current
+        cash.
+    ordered_list:
+      output_fields:
+      - ranked_items
+      - unscored_items
+      - ranking_rule
+      rules:
+      - Rank by the named workspace rule; retain all items, unknown scores and disproof verdicts.
+      - Scoring assumptions are explicit, distinct from source facts. Ties remain ties; display order may use stable item
+        keys.
+      self_check:
+      - Every input item is ranked, unscored or explicitly inapplicable; scores follow anchors rather than invented precision.
+      backup: Keep the inventory with unscored items and state what prevents ranking.
+  evidence_preparation:
+    responsible: Research-to-analysis handoff in the main session; an explicit preparation step before any analysis run.
+    steps:
+    - Check the fixed research library gate. Preserve its actual verdict; do not relabel incomplete research as complete.
+    - Read saved source passages for useful opened sources; extract atomic claims, each with the schema above. Never invent
+      facts from a link label or a search snippet.
+    - Retain company assertions as assertions and conflicting statements as separate claims. Preserve quotations and measurement
+      dates.
+    - Write claims.yaml with top-level claims list and research_log path. Missing source content becomes an extraction request,
+      not a synthesized fact.
+    - Validate unique claim numbers, source links, quotations, scope and retrieval. Give the raw log to claim-answer-types.
+      Its output classifies the claims without requiring preassigned types.
+    stop: Missing or invalid source content, research coverage or metadata blocks production. company-research runs prepare-analysis-claims.py
+      before analysis. Diagnostic mode records research failure and never permits publication.
+  input_contract:
+    always_allowed:
+    - claims_file and saved passages referenced by those claims
+    - outcomes explicitly named in needs, including assembly members
+    - named definitions and applicable rules_files
+    - study_scope and the selected item record
+    - research_log and fixed research query library for coverage and absence checks
+    - confirmed personal_evidence for jobs that assess Rahul
+    - claim-answer-types outcome as the immutable typed view of the raw claims after that root job finishes; raw claims remain
+      unmodified
+    no_silent_research: Analysis does not search or open new live pages. Emit a research request naming missing fact, source
+      sought, affected decision and stop condition. Research logs new evidence; rerun affected jobs. A freshness check is
+      part of that return, not an exception.
+    missing_dependencies: A required outcome entry missing from the file blocks the run. A present outcome with insufficient-evidence
+      status allows a bounded run but never supplies a fact.
+    selection: Input selectors state same item, both candidate segments, all child items or company-wide. Always preserve
+      business model and entity scope. Resolve all required repeated child outcomes, not merely one entry with the right job
+      name.
+  outcome_contract:
+    required_fields:
+    - job
+    - company
+    - study_version
+    - run_item_key
+    - scope
+    - status
+    - result
+    - claim_numbers
+    - outcome_references
+    - reasoning
+    - limits
+    - research_requests
+    status_values:
+    - supported
+    - partial
+    - not enough evidence
+    - sources conflict
+    - not applicable
+    - blocked
+    reference_fields:
+    - job
+    - run_item_key
+    - result_item_key
+    - study_version
+    item_rule: Every inventory result item has a stable item_key. Claim numbers reference source claims; outcome_references
+      address exact result items or complete run records. No imaginary outcome numbers.
+    reasoning: 'Give a concise decision trail: relevant evidence, test applied, why it supports the result, strongest material
+      limitation. Do not supply hidden deliberation or a word-limited substitute for necessary evidence.'
+    inference_rule: An inference names its supporting premises and inference rule. A proposed test or intervention is labelled
+      proposed, carries input references and is not presented as a sourced event. Unknown and absence statements cite coverage,
+      not fabricated positive claims.
+    conflict_rule: A source conflict does not replace each source provenance. Keep original claim types and write disagreement
+      separately.
+    human_claims: 'Claims about people carry human_evidence: verbatim person statement, observed behavior, secondhand practitioner
+      account, or inference or simulation. Never infer emotion from a logo or job title.'
+  universal_prompt_parts:
+    note: Added to every prompt by build-analysis-prompts.py, so the part files hold only job specific text. Edit here once,
+      not in 166 prompts.
+    first_step: Bind study scope and the selected item, then verify declared inputs and their completion status.
+    last_step: Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run
+      all self-checks before saving.
+    self_check:
+    - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+    - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+    self_check_for_repeating_jobs: Confirm the run item and every cited child have matching parent scope keys.
+    backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+      and next observation needed; never guess an allowed answer.
+    reasoning_limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or
+      operational failure.
+fixed_prompt:
+  id: channel-phases-covered
+  layer: 2
+  statement: When I hold the list of channels, I want to mark which of awareness, evaluation, purchase, delivery and after
+    sales each one covers, so I can find phases where the company has no visible channel.
+  success:
+  - Every phase is checked for this channel; unsupported phases are not shown, not declared absent from the business.
+  needs:
+  - channels-listed
+  shape: labelled_list
+  repeat_for: channel
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You check coverage of the five channel phases for one channel.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - channels-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold the list of channels, I want to mark which of awareness, evaluation, purchase, delivery and after
+      sales each one covers, so I can find phases where the company has no visible channel.
+    method:
+    - For channel [item], test awareness, evaluation, purchase, delivery and after sales separately against its actual visible
+      functions.
+    - Mark each phase shown, asserted, inferred or not shown with evidence; not shown does not mean the phase is absent from
+      the business.
+    - Return one phase-coverage record for this channel, preserving audience and business model scope.
+    - Do not create a new cross-channel gap judgment here; a deterministic assembly may collect unshown phases.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For channel [item], test awareness, evaluation, purchase, delivery and after sales separately against its actual visible
+    functions.
+  - Mark each phase shown, asserted, inferred or not shown with evidence; not shown does not mean the phase is absent from
+    the business.
+  - Return one phase-coverage record for this channel, preserving audience and business model scope.
+  - Do not create a new cross-channel gap judgment here; a deterministic assembly may collect unshown phases.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - phases_covered
+  self_check:
+  - Every phase is checked for this channel; unsupported phases are not shown, not declared absent from the business.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+definition_values:
+  business_model_canvas.blocks:
+  - name: Customer Segments
+    pdf_page: 25
+    definition: The different groups of people or organizations an enterprise aims to reach and serve.
+    separate_segment_if:
+    - Their needs require and justify a distinct offer
+    - They are reached through different channels
+    - They require different types of relationships
+    - They have substantially different profitabilities
+    - They are willing to pay for different aspects of the offer
+    types_named_on_page_26:
+    - mass market
+    - niche market
+    - segmented
+    - diversified
+    - multi-sided platforms
+    guiding_question: For whom are we creating value?
+  - name: Value Propositions
+    pdf_page: 27
+    definition: The bundle of products and services that create value for a specific customer segment. It is the reason customers
+      turn to one company over another, and it solves a customer problem or satisfies a customer need.
+    types_named_on_pages_28_to_30:
+    - newness
+    - performance
+    - customization
+    - getting the job done
+    - design
+    - brand and status
+    - price
+    - cost reduction
+    - risk reduction
+    - accessibility
+    - convenience and usability
+    guiding_question: What value do we deliver to the customer?
+  - name: Channels
+    pdf_page: 31
+    definition: How a company communicates with and reaches its customer segments to deliver a value proposition.
+    phases_named_on_page_32:
+    - awareness
+    - evaluation
+    - purchase
+    - delivery
+    - after sales
+  - name: Customer Relationships
+    pdf_page: 33
+    definition: The types of relationships a company establishes with specific customer segments.
+    types_named_on_page_34:
+    - personal assistance
+    - dedicated personal assistance
+    - self-service
+    - automated services
+    - communities
+    - co-creation
+  - name: Revenue Streams
+    pdf_page: 35
+    definition: The cash a company generates from each customer segment. Costs must be subtracted from revenues to create
+      earnings.
+    two_kinds:
+    - transaction revenues from one-time payments
+    - recurring revenues from ongoing payments
+    ways_named_on_pages_36_and_37:
+    - asset sale
+    - usage fee
+    - subscription fees
+    - lending renting or leasing
+    - licensing
+    - brokerage fees
+    - advertising
+    guiding_question: For what value is each customer segment truly willing to pay?
+  - name: Key Resources
+    pdf_page: 39
+    definition: The most important assets required to make a business model work.
+    kinds_named:
+    - physical
+    - intellectual
+    - human
+    - financial
+  - name: Key Activities
+    pdf_page: 41
+    definition: The most important things a company must do to make its business model work.
+    kinds_named:
+    - production
+    - problem solving
+    - platform or network
+  - name: Key Partnerships
+    pdf_page: 43
+    definition: The network of suppliers and partners that make the business model work.
+    kinds_named:
+    - strategic alliances
+    - coopetition
+    - joint ventures
+    - buyer-supplier relationships
+  - name: Cost Structure
+    pdf_page: 45
+    definition: All costs incurred to operate a business model. They can be calculated relatively easily once key resources,
+      key activities and key partnerships are defined.
+    named_on_page_46:
+    - cost-driven
+    - value-driven
+    - fixed costs
+    - variable costs
+    - economies of scale
+    - economies of scope
+claims:
+- number: 1
+  statement: Secfix describes compliance automation paired with expert support.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Secfix automates ISO 27001, NIS2, GDPR, and more, and pairs it with dedicated experts
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: &id001
+    entity: Secfix
+    business_model: compliance software with expert support
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 2
+  statement: Homepage exposes a book-demo route.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Book a demo
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 3
+  statement: The homepage lists employee compliance as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Employee Compliance
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 4
+  statement: The homepage lists an automated checklist as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Automated Checklist
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 5
+  statement: The homepage lists vendor management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Vendor Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 6
+  statement: The homepage lists risk management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Risk Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 7
+  statement: The homepage lists policy management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Policy Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 8
+  statement: Secfix lists cloud provider integrations.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: AWS, Google Cloud and Azure.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 9
+  statement: Secfix lists identity provider integrations.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Microsoft 365, Azure AD, and Google Workspace.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 10
+  statement: Secfix describes a combined platform and expert-team offer.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Secfix is a compliance platform and CISO team in one.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 11
+  statement: Secfix dates its story to 2021.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Since 2021
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 12
+  statement: Secfix identifies Fabiola Munguia as co-founder and chief executive.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Fabiola Munguia Co-founder and CEO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 13
+  statement: Secfix identifies Grigory Emelianov as co-founder and technology leader.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Grigory Emelianov Co-founder and CTO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 14
+  statement: Secfix identifies Branko Džakula as co-founder and security leader.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Branko Džakula Co-founder and CISO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 15
+  statement: Secfix claims seventeen million dollars raised; this is not current cash.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: $17M raised from leading European investors
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 16
+  statement: Secfix currently describes a team of more than fifty people across Europe.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: We are 50+ people across Europe.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 17
+  statement: Secfix claims expert guidance from kickoff to certificate.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: guide you from kickoff to certificate.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 18
+  statement: A selected company-published Fastgen story links certification to enterprise sales and claims two months.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How Fastgen got ISO 27001 certification in just 2 months to unlock enterprise sales
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 19
+  statement: A selected company-published detoxi story links certification to partnerships.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How detoxi streamlined ISO 27001 certification to enable health insurance partnerships
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 20
+  statement: A selected company-published Brand Leadership story claims reduced questionnaire time.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How Brand Leadership cut security questionnaire time by over 50%
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 21
+  statement: Secfix markets reuse of a control set across frameworks.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Run every framework from one control set
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 22
+  statement: Secfix markets separate compliance programs within a group.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Run a distinct compliance program for each subsidiary, product, or business unit
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 23
+  statement: Secfix markets recurring work coordination for ongoing audit readiness.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Recurring work is scheduled, assigned, and tracked
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 24
+  statement: The marketed collaboration spans several internal functions.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Compliance, IT, quality management, legal, HR, and management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 25
+  statement: The current retrieved employer page is a JavaScript shell; it does not establish role openness.
+  url: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: posting
+  speaker: Secfix
+  quotation: You need to enable JavaScript to run this app.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/role.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 81e4daaaa5285c263b11bec853fd4c4a5e46a233ee28ce567e77a1f04f099178
+selected_outcomes:
+- job: channels-listed
+  company: Secfix
+  study_version: secfix-pilot-2026-11-30
+  run_item_key: company
+  scope:
+    entity: Secfix
+    business_model: compliance software with expert support
+  execution_attempt: attempt-000022
+  status: partial
+  result:
+    coverage: Routes seen on five Secfix-owned pages. No partner, distributor, marketplace or third-party route is evidenced.
+      Traffic, effectiveness and exclusivity are not evidenced for any route.
+    items:
+    - item_key: channel-book-demo-route
+      text: The homepage shows a book-demo route. Presence of the words is observed; whether the route works was not tested.
+        It fits the evaluation or purchase phase.
+      answer_type: observed
+      claim_numbers:
+      - 2
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-2
+        study_version: secfix-pilot-2026-11-30
+      owned_or_partner: owned
+      where_observed: Secfix homepage (https://www.secfix.com/), checked 2026-11-30
+    - item_key: channel-website-product-pages
+      text: The homepage presents the offer, its feature list and its integrations. As an owned page it is an evaluation route;
+        it is not shown to be an acquisition source.
+      answer_type: observed
+      claim_numbers:
+      - 1
+      - 3
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-3
+        study_version: secfix-pilot-2026-11-30
+      owned_or_partner: owned
+      where_observed: Secfix homepage (https://www.secfix.com/), checked 2026-11-30
+    - item_key: channel-about-page
+      text: An about page describes the company, team and expert offer. Page presence is observed; it is an evaluation route.
+      answer_type: observed
+      claim_numbers:
+      - 10
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-10
+        study_version: secfix-pilot-2026-11-30
+      owned_or_partner: owned
+      where_observed: Secfix about page (https://www.secfix.com/about-us), checked 2026-11-30
+    - item_key: channel-customer-stories-page
+      text: A customers page carries company-published story headlines. Page presence is observed; the story outcomes are
+        only claimed.
+      answer_type: observed
+      claim_numbers:
+      - 18
+      - 19
+      - 20
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-18
+        study_version: secfix-pilot-2026-11-30
+      owned_or_partner: owned
+      where_observed: Secfix customers page (https://www.secfix.com/customers), checked 2026-11-30
+    - item_key: channel-mid-market-solutions-page
+      text: A solutions page addressed to a mid-market audience label exists. Page presence is observed; it is an evaluation
+        route.
+      answer_type: observed
+      claim_numbers:
+      - 21
+      - 22
+      - 23
+      - 24
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-21
+        study_version: secfix-pilot-2026-11-30
+      owned_or_partner: owned
+      where_observed: Secfix mid-market solutions page (https://www.secfix.com/solutions/mid-market), checked 2026-11-30
+    - item_key: channel-expert-guidance-delivery
+      text: Secfix claims its experts guide customers from kickoff to certificate. This is a stated delivery and support route
+        run by the company; delivery was not inspected.
+      answer_type: claimed
+      claim_numbers:
+      - 17
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-17
+        study_version: secfix-pilot-2026-11-30
+      owned_or_partner: owned
+      where_observed: Secfix about page (https://www.secfix.com/about-us), checked 2026-11-30
+  claim_numbers:
+  - 1
+  - 2
+  - 3
+  - 10
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  - 24
+  outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: null
+    study_version: secfix-pilot-2026-11-30
+  reasoning: 'Inventory: routes a customer can see on the pages read, grouped by phase. Awareness and acquisition sources
+    are not evidenced: an owned website does not prove customers arrive through it. Evaluation is covered by the owned pages,
+    purchase by the book-demo route (the route and any pricing page are unverified; the pricing page was inaccessible), delivery
+    and support by the claimed expert guidance. Integrations (claims 8 and 9) are not channels and are excluded. The Ashby
+    posting (claim 25) is an employer route, not a customer route, and is excluded. No partner channel is named, so none is
+    listed and none is assumed from industry norms.'
+  limits:
+  - Channel existence is separated from traffic, effectiveness and exclusivity; none of those three is evidenced.
+  - No awareness channel such as search, social, events, referrals or partners is evidenced in the packet.
+  - The pricing page was inaccessible, so a self-service purchase route is neither seen nor ruled out.
+  - The research was a direct read of five pages, so absence of other channels is not shown.
+  research_requests:
+  - missing_fact: Awareness and acquisition channels such as social profiles, events, referral or partner programs
+    source_sought: Secfix social and press pages, partner pages, third-party mentions
+    affected_decision: whether any partner or third-party channel exists
+    stop_condition: one source per channel, or documented absence on the pages checked
+  - missing_fact: Pricing and purchase route
+    source_sought: Secfix pricing page by a retrievable route
+    affected_decision: whether purchase is contact-sales only or also self-service
+    stop_condition: page read, or documented failed retrieval
+research_coverage:
+  company: Secfix
+  mode: diagnostic
+  placeholders:
+    company: Secfix
+    website_url: https://www.secfix.com/
+    domain: secfix.com
+  links:
+  - url: https://www.secfix.com/
+    label: homepage
+    slot: website-and-product-pages
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://www.secfix.com/about-us
+    label: about
+    slot: about-page
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://www.secfix.com/customers
+    label: customers
+    slot: testimonials
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://www.secfix.com/solutions/mid-market
+    label: mid-market
+    slot: stated-customers-and-icp
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+    label: role
+    slot: job-posting
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: posting
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'no'
+    note: Script shell only; current role details and application route not verified.
+  - url: https://www.secfix.com/pricing
+    label: pricing access attempt
+    slot: pricing
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read, no search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: inaccessible
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'no'
+    note: Web retrieval failed; not evidence of contact-sales pricing.
+  slot_results: []
+  limits:
+  - This direct-source pilot is not a completed forty-two-slot research run. No search query or successful research gate is
+    invented.
+rules: {}
+personal_evidence:
+  confirmed:
+  - Rahul is based in India, recently graduated and reports no employment or internship experience.
+  - Coding is basic and mostly assistant-supported.
+  - Independent execution and explanation of the existing Secfix demonstration are not established by this pilot.
+  sources:
+  - .claude/docs/job-hunt.md
+  - Work/job-hunt/master_docs/secfix.md
+  limits:
+  - No degree qualification inferred. No new personal performance claim.
+execution_note: Execute this fixed prompt with these inputs; preserve missing evidence. Do not treat this rendered packet
+  as a completed outcome.

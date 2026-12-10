@@ -1,0 +1,642 @@
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run:
+  job: leader-backgrounds-recorded
+  run_item_key: leader-grigory-emelianov
+  scope:
+    entity: Secfix
+    business_model: compliance software with expert support
+    leader: leader-grigory-emelianov
+  dependencies:
+  - job: leaders-listed
+    run_item_key: company
+    result_item_key: null
+    study_version: secfix-pilot-2026-11-30
+fixed_prompt:
+  id: leader-backgrounds-recorded
+  layer: 8
+  statement: When I look at one leader, I want to record their earlier roles and companies, so I can see what they have seen
+    before and what they tend to build.
+  success:
+  - each earlier role has company, years and source
+  needs:
+  - leaders-listed
+  shape: labelled_list
+  repeat_for: leader
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You record earlier roles of one leader.
+  definitions: []
+  rules_files:
+  - .claude/docs/human-truth.md
+  input_contract:
+    required_outcomes:
+    - leaders-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at one leader, I want to record their earlier roles and companies, so I can see what they have seen
+      before and what they tend to build.
+    method:
+    - For leader [item], inventory earlier roles, organizations and dates with matching identity evidence.
+    - Separate confirmed dates from profile ranges and self-reported biography.
+    - Do not infer competence, personality or what the person always builds from prior employers.
+    - Return dated background record with identity and coverage limits.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For leader [item], inventory earlier roles, organizations and dates with matching identity evidence.
+  - Separate confirmed dates from profile ranges and self-reported biography.
+  - Do not infer competence, personality or what the person always builds from prior employers.
+  - Return dated background record with identity and coverage limits.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - company
+  - title
+  - years
+  self_check:
+  - each earlier role has company, years and source
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+definition_values: {}
+claims:
+- number: 1
+  statement: Secfix describes compliance automation paired with expert support.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Secfix automates ISO 27001, NIS2, GDPR, and more, and pairs it with dedicated experts
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: &id001
+    entity: Secfix
+    business_model: compliance software with expert support
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 2
+  statement: Homepage exposes a book-demo route.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Book a demo
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 3
+  statement: The homepage lists employee compliance as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Employee Compliance
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 4
+  statement: The homepage lists an automated checklist as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Automated Checklist
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 5
+  statement: The homepage lists vendor management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Vendor Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 6
+  statement: The homepage lists risk management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Risk Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 7
+  statement: The homepage lists policy management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Policy Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 8
+  statement: Secfix lists cloud provider integrations.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: AWS, Google Cloud and Azure.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 9
+  statement: Secfix lists identity provider integrations.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Microsoft 365, Azure AD, and Google Workspace.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 10
+  statement: Secfix describes a combined platform and expert-team offer.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Secfix is a compliance platform and CISO team in one.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 11
+  statement: Secfix dates its story to 2021.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Since 2021
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 12
+  statement: Secfix identifies Fabiola Munguia as co-founder and chief executive.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Fabiola Munguia Co-founder and CEO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 13
+  statement: Secfix identifies Grigory Emelianov as co-founder and technology leader.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Grigory Emelianov Co-founder and CTO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 14
+  statement: Secfix identifies Branko Džakula as co-founder and security leader.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Branko Džakula Co-founder and CISO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 15
+  statement: Secfix claims seventeen million dollars raised; this is not current cash.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: $17M raised from leading European investors
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 16
+  statement: Secfix currently describes a team of more than fifty people across Europe.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: We are 50+ people across Europe.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 17
+  statement: Secfix claims expert guidance from kickoff to certificate.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: guide you from kickoff to certificate.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 18
+  statement: A selected company-published Fastgen story links certification to enterprise sales and claims two months.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How Fastgen got ISO 27001 certification in just 2 months to unlock enterprise sales
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 19
+  statement: A selected company-published detoxi story links certification to partnerships.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How detoxi streamlined ISO 27001 certification to enable health insurance partnerships
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 20
+  statement: A selected company-published Brand Leadership story claims reduced questionnaire time.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How Brand Leadership cut security questionnaire time by over 50%
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 21
+  statement: Secfix markets reuse of a control set across frameworks.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Run every framework from one control set
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 22
+  statement: Secfix markets separate compliance programs within a group.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Run a distinct compliance program for each subsidiary, product, or business unit
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 23
+  statement: Secfix markets recurring work coordination for ongoing audit readiness.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Recurring work is scheduled, assigned, and tracked
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 24
+  statement: The marketed collaboration spans several internal functions.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Compliance, IT, quality management, legal, HR, and management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 25
+  statement: The current retrieved employer page is a JavaScript shell; it does not establish role openness.
+  url: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: posting
+  speaker: Secfix
+  quotation: You need to enable JavaScript to run this app.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/role.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 81e4daaaa5285c263b11bec853fd4c4a5e46a233ee28ce567e77a1f04f099178
+selected_outcomes:
+- job: leaders-listed
+  company: Secfix
+  study_version: secfix-pilot-2026-11-30
+  run_item_key: company
+  scope:
+    entity: Secfix
+    business_model: compliance software with expert support
+  execution_attempt: attempt-000029
+  status: partial
+  result:
+    coverage: Three named co-founders listed from the Secfix about page (claims 12, 13, 14). No other senior leader appears
+      in the logged claims. Complete for the 25 logged claims only; no profile site or third-party source was read, so no
+      person is tagged reported by others.
+    items:
+    - item_key: leader-fabiola-munguia
+      text: Secfix names Fabiola Munguia as co-founder and chief executive. Company assertion about a person; no independent
+        confirmation; current status is as shown on the page read on 2026-11-30.
+      answer_type: claimed
+      claim_numbers:
+      - 12
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-12
+        study_version: secfix-pilot-2026-11-30
+      name: Fabiola Munguia
+      role: co-founder and chief executive (public title on the Secfix about page; legal role not stated)
+      start_date: null
+      human_evidence: 'secondhand account: the company''s own page statement about the person, not the person''s words and
+        not observed behavior'
+    - item_key: leader-grigory-emelianov
+      text: Secfix names Grigory Emelianov as co-founder and technology leader. Company assertion; no independent confirmation.
+      answer_type: claimed
+      claim_numbers:
+      - 13
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-13
+        study_version: secfix-pilot-2026-11-30
+      name: Grigory Emelianov
+      role: co-founder and technology leader (public title on the Secfix about page; legal role not stated)
+      start_date: null
+      human_evidence: 'secondhand account: the company''s own page statement about the person, not the person''s words and
+        not observed behavior'
+    - item_key: leader-branko-dzakula
+      text: Secfix names Branko Džakula as co-founder and security leader. Company assertion; no independent confirmation.
+      answer_type: claimed
+      claim_numbers:
+      - 14
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-14
+        study_version: secfix-pilot-2026-11-30
+      name: Branko Džakula
+      role: co-founder and security leader (public title on the Secfix about page; legal role not stated)
+      start_date: null
+      human_evidence: 'secondhand account: the company''s own page statement about the person, not the person''s words and
+        not observed behavior'
+  claim_numbers:
+  - 12
+  - 13
+  - 14
+  outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-12
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-13
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-14
+    study_version: secfix-pilot-2026-11-30
+  reasoning: 'Evidence: claims 12, 13 and 14 each quote a name and title from the Secfix about page and are tagged claimed
+    by the claim-answer-types outcome. Test: each person needs a role, a start date and a source. Role and source are present;
+    start date is not stated anywhere. Claim 11 (Since 2021) dates the company story, not any person''s appointment, so it
+    is not used as a start date and start_date stays null. Co-founder wording suggests an early role, but that is an inference
+    and is not recorded as a date. The titles are public titles; the legal role is unknown. No profile site data exists in
+    the packet, so none is tagged reported by others. Human evidence for each person is the company''s own statement about
+    them; the contract''s human_evidence categories have no exact match, so the nearest, secondhand account, is used and noted.'
+  limits:
+  - All three entries rest on one company page; no independent confirmation of the people, roles or that they are current.
+  - Start dates are not stated for any person.
+  - No senior leaders beyond the three co-founders are in the packet; the team of more than fifty people is not enumerated.
+  - Public titles only; legal roles (such as registered directors) are unknown.
+  - Publication date of the page is null; roles are as seen on 2026-11-30.
+  research_requests:
+  - missing_fact: Start dates and independent confirmation of roles for the founders, and any other senior leaders
+    source_sought: company registry officer records, professional profile sites (to be tagged reported by others), investor
+      announcements, third-party press
+    affected_decision: whether start_date can be filled and whether claims 12 to 14 can move from claimed to reported by others
+    stop_condition: one independent dated source per person, or documented absence
+research_coverage:
+  company: Secfix
+  mode: diagnostic
+  placeholders:
+    company: Secfix
+    website_url: https://www.secfix.com/
+    domain: secfix.com
+  links:
+  - url: https://www.secfix.com/
+    label: homepage
+    slot: website-and-product-pages
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://www.secfix.com/about-us
+    label: about
+    slot: about-page
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://www.secfix.com/customers
+    label: customers
+    slot: testimonials
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://www.secfix.com/solutions/mid-market
+    label: mid-market
+    slot: stated-customers-and-icp
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+    label: role
+    slot: job-posting
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: posting
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'no'
+    note: Script shell only; current role details and application route not verified.
+  - url: https://www.secfix.com/pricing
+    label: pricing access attempt
+    slot: pricing
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read, no search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: inaccessible
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'no'
+    note: Web retrieval failed; not evidence of contact-sales pricing.
+  slot_results: []
+  limits:
+  - This direct-source pilot is not a completed forty-two-slot research run. No search query or successful research gate is
+    invented.
+rules:
+  .claude/docs/human-truth.md: '# Human truth rules
+
+
+    The hardest failure in this work is a confident, polished, wrong belief about what a buyer or hiring manager feels. GTM
+    engineering means placing yourself on both the buyer side and the seller side and reading how a real person actually reacts,
+    not assuming. This file is the rule that catches the failure.
+
+
+    ## Evidence tiers
+
+
+    Every claim about a person carries a label:
+
+
+    - **T1:** verbatim words from a real person, with source and date. Includes Rahul''s own calls, replies, DMs.
+
+    - **T2:** observed behavior: what they clicked, bought, complained about, hired for.
+
+    - **T3:** a practitioner''s secondhand claim (an article, a post, someone else''s write-up).
+
+    - **T4:** my inference or simulation.
+
+
+    A claim at T4 must say so. A playbook, post, or application cannot rest on T4 alone.
+
+
+    ## Two-seat rule
+
+
+    Before research, outreach copy, or a playbook, write a short read from both sides, each line tagged with its tier:
+
+
+    - **Buyer / hiring seat:** what their day looks like, what triggered the search, what they fear, what they''d do with
+    this (ignore, reply, forward).
+
+    - **Seller / candidate seat:** what they''re under pressure to prove, their constraints, what they need to believe to
+    act.
+
+
+    ## `simulate-perspectives` and any agent panel
+
+
+    Output from a simulated perspective, a cold-read agent, a buyer-seat or seller-seat reviewer is T4, always. It sharpens
+    a draft and catches unsupported claims. It cannot tell us what a real person feels. It ends with how to test the finding
+    against a real person.
+
+
+    Roles available when a task calls for one (built out as they''re actually used, not pre-scripted): Cold Reader, Buyer
+    Seat, Seller Seat, Evidence Auditor. Each runs isolated: blind to the others'' output and blind to this session''s context,
+    per the leak test confirmed 2026-09-28 (a fresh subagent inherits nothing unless it''s put directly in the prompt).
+
+
+    ## Rule
+
+
+    Never invent a quote, a result, or a persona. Unknown stays labeled unknown.
+
+    '
+personal_evidence:
+  confirmed:
+  - Rahul is based in India, recently graduated and reports no employment or internship experience.
+  - Coding is basic and mostly assistant-supported.
+  - Independent execution and explanation of the existing Secfix demonstration are not established by this pilot.
+  sources:
+  - .claude/docs/job-hunt.md
+  - Work/job-hunt/master_docs/secfix.md
+  limits:
+  - No degree qualification inferred. No new personal performance claim.
+execution_note: Execute this fixed prompt with these inputs; preserve missing evidence. Do not treat this rendered packet
+  as a completed outcome.

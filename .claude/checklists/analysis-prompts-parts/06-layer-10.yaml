@@ -1,0 +1,552 @@
+# Reviewed job-specific methods. Shared contracts live in 00-shared.yaml.
+# Universal first step, last step, self checks, backup and limits are injected from 00-shared.yaml (universal_prompt_parts).
+prompts:
+- id: role-open-checked
+  role: You check whether a role is open on the employer's own board now.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I have found a role, I want to check whether it is open on the employer's own board today, so I can avoid spending time on a closed role.
+    method:
+    - For role [item], inspect latest logged employer listing, application-route evidence and checked time.
+    - Yes means employer listing and available application route are supported as of that check, not confirmed hiring intent.
+    - No requires explicit closure or equivalent authoritative confirmation; inaccessible, removed without context or stale evidence gives unknown and refresh request.
+    - Do not submit or interact with application forms; record freshness limits.
+  steps:
+  - For role [item], inspect latest logged employer listing, application-route evidence and checked time.
+  - Yes means employer listing and available application route are supported as of that check, not confirmed hiring intent.
+  - No requires explicit closure or equivalent authoritative confirmation; inaccessible, removed without context or stale evidence gives unknown and refresh request.
+  - Do not submit or interact with application forms; record freshness limits.
+  extra_fields:
+  - link
+  - checked_at
+  self_check:
+  - yes, no or unknown, with link, date and time of the check
+  rules_files:
+  - .claude/docs/job-hunt.md
+  - .claude/docs/human-truth.md
+- id: role-title-class-set
+  role: You place one role in one title class by what it does.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    - role-responsibilities-extracted
+    - role-stack-and-tools-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read a role's responsibilities, tools and title, I want to place it in one title class, so I can apply the title rules of my job hunt.
+    method:
+    - For role [item], compare exact responsibilities and tools with current role scope in job-hunt rules.
+    - Classify substantive work, preserving original title separately; intern and systems titles may be in scope.
+    - Other role that fits requires a stated responsibility-based reason. Ambiguous duties yield not enough evidence.
+    - Neither company attractiveness nor incidental tool mentions can establish role fit.
+  steps:
+  - For role [item], compare exact responsibilities and tools with current role scope in job-hunt rules.
+  - Classify substantive work, preserving original title separately; intern and systems titles may be in scope.
+  - Other role that fits requires a stated responsibility-based reason. Ambiguous duties yield not enough evidence.
+  - Neither company attractiveness nor incidental tool mentions can establish role fit.
+  extra_fields:
+  - setting_evidence
+  self_check:
+  - one class judged by responsibilities, tools and stack, not title alone
+  rules_files:
+  - .claude/docs/job-hunt.md
+  - .claude/docs/human-truth.md
+- id: role-responsibilities-extracted
+  role: You copy the responsibilities of one role in the posting's own words.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read a posting, I want to extract the responsibilities in its own words, so I can judge the role by what it does.
+    method:
+    - For role [item], extract distinct responsibility passages with exact source locators.
+    - Separate duties from qualifications, company history and employee benefits.
+    - Preserve required scope, seniority and ownership language; short excerpts reference complete saved text.
+    - Incomplete or noisy source leaves an extraction limit, not a reconstructed plausible responsibility.
+  steps:
+  - For role [item], extract distinct responsibility passages with exact source locators.
+  - Separate duties from qualifications, company history and employee benefits.
+  - Preserve required scope, seniority and ownership language; short excerpts reference complete saved text.
+  - Incomplete or noisy source leaves an extraction limit, not a reconstructed plausible responsibility.
+  extra_fields:
+  - quote
+  self_check:
+  - each responsibility quoted
+  rules_files:
+  - .claude/docs/job-hunt.md
+  - .claude/docs/human-truth.md
+- id: role-stack-and-tools-listed
+  role: You list the tools and stack the posting names.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read a posting, I want to list the tools and stack it names, so I can see what I would work in.
+    method:
+    - For role [item], extract tools, languages and systems actually attached to role duties or qualifications.
+    - Distinguish required, preferred, currently used and incidental mentions.
+    - An inferred tool requirement needs a supporting responsibility and explicit inferred label, never the same status as named requirement.
+    - Return scoped inventory; company technology elsewhere does not establish this role tool demand.
+  steps:
+  - For role [item], extract tools, languages and systems actually attached to role duties or qualifications.
+  - Distinguish required, preferred, currently used and incidental mentions.
+  - An inferred tool requirement needs a supporting responsibility and explicit inferred label, never the same status as named requirement.
+  - Return scoped inventory; company technology elsewhere does not establish this role tool demand.
+  extra_fields:
+  - quote
+  self_check:
+  - each tool quoted
+  - tools implied but not named are tagged inferred
+  rules_files:
+  - .claude/docs/job-hunt.md
+  - .claude/docs/human-truth.md
+- id: workplace-type-recorded
+  role: You record remote, hybrid or on site from the posting.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read a posting, I want to record whether the role is remote, hybrid or on site, so I can apply my remote preference.
+    method:
+    - For role [item], compare workplace wording in employer posting and application instructions.
+    - Choose remote, hybrid, on site or not stated with exact evidence and date.
+    - Conflicting location statements remain sources conflict rather than an arbitrary choice.
+    - Remote does not imply worldwide eligibility; no location-based rejection occurs here.
+  steps:
+  - For role [item], compare workplace wording in employer posting and application instructions.
+  - Choose remote, hybrid, on site or not stated with exact evidence and date.
+  - Conflicting location statements remain sources conflict rather than an arbitrary choice.
+  - Remote does not imply worldwide eligibility; no location-based rejection occurs here.
+  extra_fields:
+  - posting_words
+  self_check:
+  - one value with the posting's own words
+  rules_files:
+  - .claude/docs/job-hunt.md
+- id: hiring-locations-recorded
+  role: You record where the employer says it hires.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a posting or its application form limits where the employer hires, I want to record the countries or regions, so I can apply the remote preference without
+      rejecting on location alone.
+    method:
+    - For role [item], extract employer-stated countries, regions, time zones and onsite expectations.
+    - Record work authorization, sponsorship and relocation wording separately where stated.
+    - A country dropdown is not proof the employer hires in every listed country.
+    - Keep absent rules as none stated, preserving source and missing checks; do not fill from another department.
+  steps:
+  - For role [item], extract employer-stated countries, regions, time zones and onsite expectations.
+  - Record work authorization, sponsorship and relocation wording separately where stated.
+  - A country dropdown is not proof the employer hires in every listed country.
+  - Keep absent rules as none stated, preserving source and missing checks; do not fill from another department.
+  extra_fields:
+  - quote
+  - where_found
+  self_check:
+  - each limit quoted from the posting or the application form, or the words none stated
+  rules_files:
+  - .claude/docs/job-hunt.md
+  - .claude/docs/human-truth.md
+- id: location-eligibility-checked
+  role: You check whether Rahul can be hired from where he is.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - workplace-type-recorded
+    - hiring-locations-recorded
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the workplace type and the hiring locations, I want to check whether I can be hired from where I am, so I can stop only on a stated limit and never
+      on a guess.
+    method:
+    - For role [item], compare stated hiring scope with confirmed Rahul location and any stated work-authorization or relocation conditions.
+    - Yes requires affirmative scope support and no unresolved necessary condition; no records an explicit incompatible rule for the current arrangement.
+    - Unresolved sponsorship, relocation or exceptions remain unknown. Neither no nor onsite status automatically rejects the opportunity.
+    - State exact restriction and possible unresolved route without giving legal advice or inventing authorization.
+  steps:
+  - For role [item], compare stated hiring scope with confirmed Rahul location and any stated work-authorization or relocation conditions.
+  - Yes requires affirmative scope support and no unresolved necessary condition; no records an explicit incompatible rule for the current arrangement.
+  - Unresolved sponsorship, relocation or exceptions remain unknown. Neither no nor onsite status automatically rejects the opportunity.
+  - State exact restriction and possible unresolved route without giving legal advice or inventing authorization.
+  extra_fields:
+  - stated_rule
+  self_check:
+  - yes, no or unknown, with the stated rule and the application form check
+  rules_files:
+  - .claude/docs/job-hunt.md
+- id: pay-range-recorded
+  role: You record the pay range as stated.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a posting or a source states pay, I want to record the range with currency and period, so I can tag roles under 60 thousand a year without rejecting them.
+    method:
+    - For role [item], record stated lower and upper base pay, currency, period and employment basis; scalar value remains null for a range.
+    - Separate base, variable compensation, equity, total target earnings and third-party estimate.
+    - Under-sixty-thousand tag requires a comparable annual currency basis with rate and date if converted; overlapping range or missing basis stays qualified.
+    - Low pay is tagged, never alone rejected; preserve original currency and do not invent an exchange rate.
+  steps:
+  - For role [item], record stated lower and upper base pay, currency, period and employment basis; scalar value remains null for a range.
+  - Separate base, variable compensation, equity, total target earnings and third-party estimate.
+  - Under-sixty-thousand tag requires a comparable annual currency basis with rate and date if converted; overlapping range or missing basis stays qualified.
+  - Low pay is tagged, never alone rejected; preserve original currency and do not invent an exchange rate.
+  extra_fields:
+  - low
+  - high
+  - currency
+  - period
+  - compensation_kind
+  - under_sixty_thousand_tag
+  self_check:
+  - range or not stated; converted figure labelled inferred
+  rules_files:
+  - .claude/docs/job-hunt.md
+- id: contract-type-recorded
+  role: You record the contract type from the posting.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read a posting, I want to record whether the role is full time, part time, contract or internship, so I can know what kind of work arrangement it is.
+    method:
+    - For role [item], extract full-time, part-time, contract, freelance or internship terms as distinct attributes.
+    - Choose the closest supported allowed class but preserve exact wording; internship is not itself a weekly-hours classification.
+    - A full-time contractor remains contract for exclusion purposes; missing hours or employee status remains unknown.
+    - No assumption that every internship is allowed regardless of arrangement.
+  steps:
+  - For role [item], extract full-time, part-time, contract, freelance or internship terms as distinct attributes.
+  - Choose the closest supported allowed class but preserve exact wording; internship is not itself a weekly-hours classification.
+  - A full-time contractor remains contract for exclusion purposes; missing hours or employee status remains unknown.
+  - No assumption that every internship is allowed regardless of arrangement.
+  extra_fields:
+  - posting_words
+  self_check:
+  - one value from the posting
+  rules_files:
+  - .claude/docs/job-hunt.md
+- id: application-route-recorded
+  role: You record how to apply.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a role is open, I want to record how one applies, so I can know the exact step I must take.
+    method:
+    - For role [item], inventory exact employer-stated submission route and required materials or exercises.
+    - Preserve channel restrictions, request for a resume or proof, and specific content instructions.
+    - Listing a route does not authorize sending, completing an exercise or paying.
+    - Unknown route gives targeted evidence request; never invent a contact channel.
+  steps:
+  - For role [item], inventory exact employer-stated submission route and required materials or exercises.
+  - Preserve channel restrictions, request for a resume or proof, and specific content instructions.
+  - Listing a route does not authorize sending, completing an exercise or paying.
+  - Unknown route gives targeted evidence request; never invent a contact channel.
+  extra_fields:
+  - route
+  - required_materials
+  self_check:
+  - board link, form or address, as the posting states
+  rules_files:
+  - .claude/docs/job-hunt.md
+- id: role-skill-match-rated
+  role: You rate Rahul's readiness for one responsibility. You use the stated proof of work and skills only.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - role-responsibilities-extracted
+    - role-stack-and-tools-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold one responsibility next to my proof of work and skills, I want to rate how ready I am for it, so I can see where I am ready and where I must learn.
+    method:
+    - For responsibility [item], assess confirmed ability to perform its actual task and tools.
+    - 'Workspace anchors: high means independently demonstrated comparable work Rahul can explain and modify; medium means partial comparable evidence with a named gap; low
+      means an evidenced substantial skill gap.'
+    - Missing evidence is not enough evidence, not automatically low. Assistant-written artifact alone proves neither ability nor inability.
+    - Cite actual personal evidence, role parent and remaining test; rating does not lower company problem priority.
+  steps:
+  - For responsibility [item], assess confirmed ability to perform its actual task and tools.
+  - 'Workspace anchors: high means independently demonstrated comparable work Rahul can explain and modify; medium means partial comparable evidence with a named gap; low means
+    an evidenced substantial skill gap.'
+  - Missing evidence is not enough evidence, not automatically low. Assistant-written artifact alone proves neither ability nor inability.
+  - Cite actual personal evidence, role parent and remaining test; rating does not lower company problem priority.
+  extra_fields:
+  - proof_cited
+  self_check:
+  - Rating cites confirmed personal evidence with explicit ability anchors; no evidence is unknown rather than automatic low.
+  rules_files:
+  - .claude/docs/job-hunt.md
+  - .claude/docs/human-truth.md
+- id: build-fit-to-rahul-checked
+  role: You check whether Rahul can finish one build at its data level.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - build-learning-needed-listed
+    - build-data-access-level-chosen
+    - build-first-test-defined
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know what a build needs and what I would have to learn, I want to check whether I can build it at its data access level, so I can pick a build I can finish
+      and show.
+    method:
+    - For build [item], compare proposed test, data access and learning requirements with confirmed resources and availability.
+    - Yes needs a defensible path to execute and demonstrate the test; no needs a specific current blocking constraint.
+    - Unknown duration or untested ability remains unknown; do not estimate learning speed from enthusiasm or artifact existence.
+    - Preserve ambitious proposal and problem rank. Feasibility finding informs sequencing rather than shrinking business need.
+  steps:
+  - For build [item], compare proposed test, data access and learning requirements with confirmed resources and availability.
+  - Yes needs a defensible path to execute and demonstrate the test; no needs a specific current blocking constraint.
+  - Unknown duration or untested ability remains unknown; do not estimate learning speed from enthusiasm or artifact existence.
+  - Preserve ambitious proposal and problem rank. Feasibility finding informs sequencing rather than shrinking business need.
+  extra_fields:
+  - gap_size
+  self_check:
+  - Feasibility uses confirmed skills, resources and availability; unknown learning duration is not fabricated or a reason to reduce problem rank.
+  rules_files:
+  - .claude/docs/job-hunt.md
+- id: apply-decision-made
+  role: You recommend apply, hold for evidence or skip for one role, as a plan for Rahul. You submit nothing.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - role-open-checked
+    - role-title-class-set
+    - location-eligibility-checked
+    - pay-range-recorded
+    - role-skill-match-rated
+    - contract-type-recorded
+    - application-route-recorded
+    - role-requirements-extracted
+    - role-requirement-match-recorded
+    - application-instructions-checked
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When role facts and my requirement matches are available, I want to recommend apply, hold for evidence or skip, so I can plan effort while preserving stated constraints
+      and Rahul's control.
+    method:
+    - For role [item], separate opportunity fit, eligibility, readiness, application instructions and current permission limits.
+    - Skip only with supported closure, excluded employment arrangement, incompatible substantive work or Rahul explicit rejection. Location restriction and low pay alone never
+      trigger skip.
+    - Hold for evidence if a material requirement or submission condition is unresolved, or current application deferral remains active. Unknown private runway is context,
+      not an automatic blocker.
+    - Apply is only a planning recommendation when necessary role facts and confirmed readiness support it and no active deferral blocks it. Claimed facts retain attribution.
+    - Return one recommendation with decisive facts, remaining uncertainty and next evidence step; send nothing.
+  steps:
+  - For role [item], separate opportunity fit, eligibility, readiness, application instructions and current permission limits.
+  - Skip only with supported closure, excluded employment arrangement, incompatible substantive work or Rahul explicit rejection. Location restriction and low pay alone never
+    trigger skip.
+  - Hold for evidence if a material requirement or submission condition is unresolved, or current application deferral remains active. Unknown private runway is context, not
+    an automatic blocker.
+  - Apply is only a planning recommendation when necessary role facts and confirmed readiness support it and no active deferral blocks it. Claimed facts retain attribution.
+  - Return one recommendation with decisive facts, remaining uncertainty and next evidence step; send nothing.
+  extra_fields:
+  - blocking_facts
+  - unknown_facts
+  self_check:
+  - Closed roles, excluded work arrangements and incompatible duties have explicit evidence; unknowns remain visible.
+  - Location and low pay do not alone reject a role; active demonstration and application deferrals are obeyed.
+  - Recommendation is planning only, never authorization to submit.
+  rules_files:
+  - .claude/docs/job-hunt.md
+- id: proof-of-work-picked
+  role: You pick one proposed build, or none, from the build proposals and the ranked problem list.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - build-fit-to-rahul-checked
+    - build-stop-condition-stated
+    - ranked-problem-list
+    - build-worth-doing-judged
+    - build-intervention-proposed
+    - build-options-compared
+    - build-first-test-defined
+    - build-data-access-level-chosen
+    - build-learning-needed-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold the ranked problems and the builds I could do, I want to pick the one build to make, or none, so I can turn the study into a visible proof of work.
+    method:
+    - Compare proposed build item keys in the complete ranked problem inventory, preserving adversarial verdicts and unknown scores.
+    - Prefer consequential surviving need and a company-specific intervention with a decision-relevant test; do not replace impact ranking with ease or existing Rahul skills.
+    - Use feasibility to expose access blocks and learning plan. If highest-impact choices cannot yet be compared, return not enough evidence rather than silently picking an
+      easy lower problem.
+    - Existing one-to-three conditional proposal limit remains; this job selects one next proof or none. Secfix remains first active demonstration unless Rahul explicitly changes
+      that constraint.
+    - Return scoped item-key choice with hypothetical disclosure, assumptions and what validation remains; selection never starts another demonstration.
+  steps:
+  - Compare proposed build item keys in the complete ranked problem inventory, preserving adversarial verdicts and unknown scores.
+  - Prefer consequential surviving need and a company-specific intervention with a decision-relevant test; do not replace impact ranking with ease or existing Rahul skills.
+  - Use feasibility to expose access blocks and learning plan. If highest-impact choices cannot yet be compared, return not enough evidence rather than silently picking an
+    easy lower problem.
+  - Existing one-to-three conditional proposal limit remains; this job selects one next proof or none. Secfix remains first active demonstration unless Rahul explicitly changes
+    that constraint.
+  - Return scoped item-key choice with hypothetical disclosure, assumptions and what validation remains; selection never starts another demonstration.
+  extra_fields:
+  - data_access_level
+  - learning_needed
+  self_check:
+  - One proposed build item key, none or not enough evidence; highest-impact comparison and active demonstration constraint are preserved.
+  rules_files:
+  - .claude/docs/job-hunt.md
+- id: role-requirements-extracted
+  role: You copy a posting's qualification requirements, kept apart from its responsibilities.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a posting describes qualifications, I want to inventory its actual requirements, so I can check experience, degree and other conditions separately from responsibilities.
+    method:
+    - For role [item], inventory explicit qualification requirements with exact passage and stable requirement item key.
+    - Separate required from preferred and degree, experience, authorization, language and technical capability.
+    - Preserve alternatives and equivalencies; do not convert preferences into hard blockers.
+    - Attach role parent and source date so matches cannot leak between postings.
+  steps:
+  - For role [item], inventory explicit qualification requirements with exact passage and stable requirement item key.
+  - Separate required from preferred and degree, experience, authorization, language and technical capability.
+  - Preserve alternatives and equivalencies; do not convert preferences into hard blockers.
+  - Attach role parent and source date so matches cannot leak between postings.
+  extra_fields:
+  - requirement_kind
+  - required_or_preferred
+  - quote
+  - alternatives
+  self_check:
+  - Every required or preferred qualification is quoted with alternatives, source and stable role-parented item key.
+  rules_files:
+  - .claude/docs/job-hunt.md
+  - .claude/docs/human-truth.md
+- id: role-requirement-match-recorded
+  role: You record whether one requirement is met by confirmed personal evidence. You never invent experience.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - role-requirements-extracted
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a role requirement and confirmed personal evidence are available, I want to record whether that requirement is met, so I can expose readiness gaps without
+      inventing experience.
+    method:
+    - For role requirement [item], compare exact condition against confirmed personal answers and inspected evidence.
+    - Record met, gap or unknown with evidence; aspirational positioning and generated artifacts do not establish experience or competence.
+    - Preserve preferred versus required and stated alternatives; no invented degree or professional history.
+    - Name missing evidence or learning need without silently rejecting the whole role.
+  steps:
+  - For role requirement [item], compare exact condition against confirmed personal answers and inspected evidence.
+  - Record met, gap or unknown with evidence; aspirational positioning and generated artifacts do not establish experience or competence.
+  - Preserve preferred versus required and stated alternatives; no invented degree or professional history.
+  - Name missing evidence or learning need without silently rejecting the whole role.
+  extra_fields:
+  - match
+  - personal_evidence
+  - gap
+  self_check:
+  - Each requirement is met, gap or unknown using confirmed evidence; generated artifacts and target narrative are not experience.
+  rules_files:
+  - .claude/docs/job-hunt.md
+  - .claude/docs/human-truth.md
+- id: application-instructions-checked
+  role: You record which required application materials are available. Availability is not permission to submit.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - application-route-recorded
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When the application route lists instructions, I want to record which required materials are available, so I can distinguish a viable opportunity from permission
+      to submit.
+    method:
+    - For role [item], compare required application materials and contact restrictions with actually available artifacts and current execution limits.
+    - Record each instruction ready, missing, unclear or blocked with source and artifact evidence.
+    - Read current application deferral and demonstration constraints; no permission is inferred from a technically complete package.
+    - Return readiness record only; never submit, contact or fabricate a requested qualification.
+  steps:
+  - For role [item], compare required application materials and contact restrictions with actually available artifacts and current execution limits.
+  - Record each instruction ready, missing, unclear or blocked with source and artifact evidence.
+  - Read current application deferral and demonstration constraints; no permission is inferred from a technically complete package.
+  - Return readiness record only; never submit, contact or fabricate a requested qualification.
+  extra_fields:
+  - instruction
+  - readiness
+  - available_artifact
+  - execution_limits
+  self_check:
+  - Every submission requirement has actual readiness and current execution-limit status; nothing is sent.
+  rules_files:
+  - .claude/docs/job-hunt.md

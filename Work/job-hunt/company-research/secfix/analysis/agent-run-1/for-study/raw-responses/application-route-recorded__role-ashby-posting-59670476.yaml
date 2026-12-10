@@ -1,0 +1,32 @@
+job: "application-route-recorded"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "role-ashby-posting-59670476"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  role: "role-ashby-posting-59670476"
+execution_attempt: "attempt-000081"
+status: "not enough evidence"
+result:
+  coverage: "Incomplete. The only role source, the employer posting address, returned a JavaScript-required notice. No submission route, form field, address, required material or exercise was read, and the role is not confirmed open."
+  items: []
+  route: null
+  required_materials: null
+claim_numbers:
+  - 25
+outcome_references:
+  - job: "open-roles-listed"
+    run_item_key: "company"
+    result_item_key: "role-ashby-posting-59670476"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "The list is empty because no employer-stated route could be read. Claim 25 shows a script shell and the open-roles-listed item states the application route is not confirmed. The posting address itself is the link where the role was found, but whether it is the application route is unverified, so it is not recorded as a route. The homepage book-a-demo route (claim 2) is for product demos, not applications, and is not used. No contact channel is invented, and listing a route would not authorize sending anything."
+limits:
+  - "Empty items means no readable evidence, not that no route exists."
+  - "Required materials, resume or proof requests and exercises are unknown."
+  - "The role is not confirmed open, so the premise of this job is unmet."
+research_requests:
+  - missing_fact: "Exact submission route, application form fields, required materials and any exercises or channel restrictions for the role"
+    source_sought: "rendered Ashby posting and application form, Secfix careers page"
+    affected_decision: "the exact step Rahul must take to apply"
+    stop_condition: "route and form read, or the page shows an explicit closed notice, or two failed retrievals logged"

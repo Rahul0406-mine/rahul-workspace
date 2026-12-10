@@ -1,0 +1,201 @@
+{
+ "id": "t3-phrase-clay",
+ "params": {
+  "query": "clay waterfall enrichment",
+  "max_days_old": 365,
+  "lang": "en",
+  "limit": 10
+ },
+ "utc": "2026-12-06T13:27:56.532309+00:00",
+ "status": 200,
+ "response": {
+  "data": [
+   {
+    "content": "80% of leads never convert to customers.\n\n\nNot because you're generating the wrong leads. \nBecause you're using the wrong tools at the wrong stage.\n\n\nThe 5 pillars of a modern lead gen stack we use:\n\n\n1) Contact data + prospecting intelligence\n\nYour foundation. Bad data breaks everything.\n\nZoomInfo: enterprise database + buying signals\n\nCognism: strong EMEA coverage, GDPR-first\n\nApollo: best value for speed + sequencing\n\n\n\n2) Inbound capture + conversion\n\nMost websites convert 2\u20134% by default.\n\nHubSpot: forms, automation, analytics, CRM\n\nLeadfeeder (Dealfront): identifies visiting companies pre-form\n\nOptinMonster: exit-intent capture for lift\n\nDrift: real-time qualification via chat\n\n\n3) Sales engagement + automation\n\nWhere targeting becomes meetings.\n\nInstantly / Smartlead: scalable cold email execution\n\nSalesloft / Outreach: structured cadences for 10+ rep teams\n\n\n4) Intent data + ABM\n\nThis is pipeline acceleration.\n\n6sense: in-market detection + prioritisation\n\nDemandbase: ABM orchestration for strategic accounts\n\nBombora: intent infrastructure layer\n\n\n5) Enrichment + verification\n\nThe connective tissue that keeps the stack usable.\n\nClay: waterfall enrichment across sources\n\nClearbit: real-time attributes + form shortening\n\nHunter: email finding + verification\n\n\n\nSelection rules (simple, practical):\n\n\n1. Early-stage: Apollo or HubSpot. Validate ICP and messaging first.\n\n2. Mid-market: keep CRM, add specialised data + intent.\n\n3. Enterprise: ABM platforms to coordinate buying groups.\n\n\n\nBefore you add another platform, ask:\n\n1. Is this solving a capability gap or masking a strategy problem\n\n2. Will the team actually adopt it\n\n3. Does it integrate cleanly end-to-end\n\n\nThe best stack is the one your team uses consistently, with clean data flow from prospecting to closed revenue.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7420112865698959360/",
+    "author": {
+     "name": "Lukas Otompasis, MSc",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/lukas-otompasis",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACGiBFIBBiTJYcK0CcvkNvCayzX9DQziIFQ.jpg",
+     "followers_count": 14272
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 228,
+     "comments": 2,
+     "shares": 0
+    },
+    "published_at": "2026-01-22T14:39:26.213Z"
+   },
+   {
+    "content": "We generated 741 interested leads and $3.7M in sales pipeline for a B2B building materials company with our outbound system (here\u2019s exactly how we did it):\n\nThe breakdown:\n\n741 interested leads generated.\n$3,705,000 in sales pipeline.\n7-8 messaging angles tested to find the winners.\n\nFollow this system:\n\n1) Start with the right prospects: \n\n\u21b3 Source relevant businesses from industry-specific online directories.\n\u21b3 Use Apollo.io to build targeted prospect lists.\n\u21b3 Focus on companies that fit your offer and target market.\n\n2) Test your messaging before scaling:\nWe tested 7-8 different messaging angles to find what resonated.\n\n\u21b3 Lead with a clear commercial outcome.\n\u21b3 Make the value of your offer immediately understandable.\n\u21b3 Identify the winning angles and scale those.\n\nFor out client (building materials company), the offer focused on solving a costly problem and reducing cost per square foot.\n\n3) Build a reliable enrichment system:\n\nWe used Clay waterfall enrichment with -\n\u21b3 LeadMagic\n\u21b3 Prospeo\n\u21b3 Icypeas\n\nThis helped enrich prospect records and build stronger outbound lists.\n\n4) Get your sending infrastructure right:\n\u21b3 ScaledMail for Google and Microsoft email accounts.\n\u21b3 EmailBison for campaign sequencing.\n\nBuild infrastructure that can support consistent outbound without compromising deliverability.\n\n5) Connect outbound to your CRM:\n\u21b3 OutboundSync to push leads into HubSpot.\n\u21b3 Give your sales team a central place to manage and follow up with interested prospects.\n\nThe numbers:\n231,649 emails sent\n128,292 people contacted\n4,155 replies (3.24%)\n741 interested leads (17.8% of replies)\n\n$3.705M in sales pipeline\n\nIt just needed the fundamentals in the right order: a clear offer, clean data, reliable infrastructure, and a message that had already proven itself.\n\nThe system below \ud83d\udc47",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529108816307732480/",
+    "author": {
+     "name": "Christian Plascencia",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/coldemailchris",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADk150wBiizQU0iw182IpaBOfbhXZXZ4tSw.jpg",
+     "followers_count": 24446
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 82,
+     "comments": 45,
+     "shares": 4
+    },
+    "published_at": "2026-11-19T09:10:25.885Z"
+   },
+   {
+    "content": "My entire GTM tech stack (and what each tool does):\n\nBuilding a GTM engine that doesn't require a 10-person ops team + helps you stop wasting money on Clay Credits. \n\nHere's what powers it:\n\nList Sourcing\n\n- Apollo \u2192 Company list building (love filtering by job titles on team)\n- AI Ark \u2192 AI-powered prospecting\n- DiscoLike \u2192 Lookalike audiences & list expansion\n- GTME. business \u2192 Disgustingly + cheapest good local lead scraping (Gmaps)\n- Followingg.co \u2192 Competitor/partner follower scraping (gauges company maturity)\n- Crunchbase \u2192 SaaS/investor data for enterprise targeting\n- ScrapeCreators \u2192 Social scraping\n- TopYappers \u2192 Influencer data (tiktok + IG)\n- LeadsonTrees \u2192 Daily Newly funded startups fully enriched.\n- CCLeads \u2192 coaches and creator biz's\n\nResearch & Intelligence\n\n- Serper \u2192 Google Search API for Maps, News, general data (~$50/mo vs $500+ traditional)\n- Custom RSS feeds (Serper + Google News) \u2192 Funding alerts, competitor monitoring\n- Spider. Cloud \u2192 Web scraping at scale\n- Apify, Scrapingdog, RapidAPI \u2192 Various scraping for cheap (including the business network ;))\n- Job post monitoring \u2192 Competitor hiring signals\n- TheirStack \u2192 historical technology data from sites and job posts\n\nLead Enrichment (Waterfall System)\n\n- Icypeas \u2192 TryKitt.ai \u2192 LeadMagic\n~$0.005-0.01/email vs $0.50+ on ZoomInfo\n- BlitzAPI \u2192 LinkedIn enrichment (trialing - extremely promising)\n\nPhone data: Leadmagic + clay waterfall\n\nList Hygiene & Deliverability\n\n- EmailGuard \u2192 Spam checking, placement tests, Surble checks\n- In-house MX checker \u2192 Security gateway detection\n- In-house list batching \u2192 Send cadence optimization\nOutreach\n\n- EmailBison \u2192 Campaigns, sequences, best in class deliverability\n- Raw Claude+claudecode + custom skill \u2192 Copy generation\n\nSales & Conversion\n\n- Fireflies.ai \u2192 Meeting transcription, summaries, content fuel\n- Gamma \u2192 AI-generated proposals & custom client resources\n- Tella\u2192 Personalized VSLs & 1:1 video outreach\nContent & Distribution\n- Any CRM tbh. \n\nKnowledge & Client Management\n\nGitHub + Git worktrees \u2192 Client knowledge bases in markdown\nFireflies.ai \u2192 Feeds content creation + improves knowledge base over time\nGoogle Workspace \u2192 Deliverables\nGitBook \u2192 Client-facing knowledge sharing\n\n\nRaw Infrastructure\n\n- Supabase \u2192 Database backend\n- OpenRouter \u2192 LLM API routing (pay per token, not per seat)\n- Trigger.dev \u2192 Background jobs & automation\nn8n \u2192 Workflow automation (self-hosted = $0)\n- Trigify.io \u2192 socail data -> Slowly replacing with in-house solutions\n- Brightdata \u2192 Disgustingly good proxies and data unblockers\n- Snowflake \u2192 Tons of free bulk data\n\n\nThe glue: Claude Code and Clay\nSkills (SOPs as code) tie everything together. One command can:\n\n- Conduct research\n- Qualify companies, format data\n- Programmatically search Supabase to pull leads\n- Spintax and spam check copy iteratively.\n\nWhereas Clay has extreme concurrency, and useful tools built in. \n\nThe individual tools are commodities. The orchestration layer is the multiplier.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7419823523570831361/",
+    "author": {
+     "name": "Mitchell Keller",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/mitchell-keller",
+     "image": "https://media.licdn.com/dms/image/D5603AQEXmRPK8qEDdQ/profile-displayphoto-shrink_100_100/0/1668731711536?e=1681344000&v=beta&t=6JvaYDjjpz4coFX9Xqm8XspWsvglxgQVqLVLNrslgCg",
+     "followers_count": 3410
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 56,
+     "comments": 11,
+     "shares": 3
+    },
+    "published_at": "2026-01-21T19:29:41.674Z"
+   },
+   {
+    "content": "The biggest mistake I see in outbound campaigns?\n\nTrusting bad data \u2026 and wondering why nothing works.\n\nBecause poor data quality leads to:\n\n\u2192 Sky-high bounce rates that destroy your sender reputation\n\u2192 Spam filters blocking your domain\n\u2192 Reply rates that tank\n\nMost legacy data providers are static.\n\nThey don't refresh.\n\nThey don't adapt.\n\nThat's exactly why I use BetterContact in Clay\u2019s waterfall enrichment.\n\nIt connects to over 20 vendors through a waterfall enrichment process - cycling through sources until it finds the valid contact information.\n\nIf you want help fixing your data quality issues, reach out.\n\nAt Allbound OS, we're a Certified Agency Partner with BetterContact.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7428015072536477697/",
+    "author": {
+     "name": "S. Can Tima\u011fur",
+     "headline": "Hey, I am Can.\n\nI help B2B companies and Founders:\n\n\u2611 Get outbound leads on autopilot.\n\u2611 Build GTM workflows that increase your pipeline.\n\u2611 Help you get warm leads through Linkedin content.\n\u2611 Build AI outbound workflows that scale your revenue.\n\u2611 Choose the right sales tech stack without breaking the bank.\n\nWithout hiring expensive 5+ SDRs.\n\nIf you are:\n\n- Founder\n- SDR\n- BDR\n- Account executive\n- Sales leader\n- Growth marketer\n\nWhat I can do for you:\n\n- Build outbound system\n\u21b3 Sales tech stack/tools\n\u21b3 Email infrastructure\n\u21b3 Build lead list\n\u21b3 Offer\n\u21b3 Lead magnet\n\u21b3 Sales copy\n\u21b3 Automate prospecting\n\u21b3 Leverage AI to maximize outbound success\n\n- Build inbound system\n\u21b3 Create Linkedin contents that match your ICP\n\u21b3 Setup newsletter and email marketing system\n\nYes, you are in the right place.\n\nWant to learn how I can help your business?\n\n\u2192 Feel free to DM me.\n\u2192 Send me an email: can@allboundos.com",
+     "profile_url": "https://www.linkedin.com/in/cantimagur",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABoiKJgBb23gZNJ2TZrw_il8wEVU30YxTVc.jpg",
+     "followers_count": 12762
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 62,
+     "comments": 83,
+     "shares": 0
+    },
+    "published_at": "2026-02-13T09:59:59.139Z"
+   },
+   {
+    "content": "The \"No-Code\" GTM panic is finally over.\n\nI\u2019ll be honest: seeing everyone\u2019s complex Clay tables and waterfall enrichments used to stress me out.\n\nI\u2019m not a technical wizard. I felt like the industry was sprinting toward AI automation, and I was standing still.\n\nBut recent insights from GTM leaders like \ud83e\uddbeEric and Soheil Saeidmehr have confirmed what I secretly hoped was true:\n\nTechnical complexity \u2260 Better results.\n\nIn fact, the heavy usage of AI \"personalization\" is tanking conversion rates. Prospects have developed a radar for it. They ignore the \"I saw you liked a post about X\" intros because they know it took zero effort to write.\n\nHere is the irony: I never adopted the hyper-technical stuff. I stuck to relevant, problem-centric messaging. And my clients kept getting results.\n\nWe are seeing a return to the fundamentals. To win now, you don't need Python scripts or API keys.\n\nYou need Relevance.\n\n- Strategy over Syntax.\n- Offering over Enrichment.\n- Logic over LLMs.\n\nI\u2019m glad the tech is taking a back seat to the message again.\n\nHere are some recent client wins, with 0 personalization.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407722727094046720/",
+    "author": {
+     "name": "S\u00f6nke Venjacob \u2b50\ufe0f",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/soenkevenjacob",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABSmRdgBFL5JLKmGVAdyeUSCTUyJu-Z0RTc.jpg",
+     "followers_count": 23525
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 132,
+     "comments": 58,
+     "shares": 2
+    },
+    "published_at": "2025-12-19T10:05:26.972Z"
+   },
+   {
+    "content": "The \"No-Code\" GTM panic is finally over.\n\nI\u2019ll be honest: seeing everyone\u2019s complex Clay tables and waterfall enrichments used to stress me out.\n\nI\u2019m not a technical wizard. I felt like the industry was sprinting toward AI automation, and I was standing still.\n\nBut recent insights from GTM leaders like \ud83e\uddbeEric and Soheil Saeidmehr have confirmed what I secretly hoped was true:\n\nTechnical complexity \u2260 Better results.\n\nIn fact, the heavy usage of AI \"personalization\" is tanking conversion rates. Prospects have developed a radar for it. They ignore the \"I saw you liked a post about X\" intros because they know it took zero effort to write.\n\nHere is the irony: I never adopted the hyper-technical stuff. I stuck to relevant, problem-centric messaging. And my clients kept getting results.\n\nWe are seeing a return to the fundamentals. To win now, you don't need Python scripts or API keys.\n\nYou need Relevance.\n\n- Strategy over Syntax.\n- Offering over Enrichment.\n- Logic over LLMs.\n\nI\u2019m glad the tech is taking a back seat to the message again.\n\nHere are some recent client wins, with 0 personalization.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7408153003158876160/",
+    "author": {
+     "name": "S\u00f6nke Venjacob \u2b50\ufe0f",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/soenkevenjacob",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABSmRdgBFL5JLKmGVAdyeUSCTUyJu-Z0RTc.jpg",
+     "followers_count": 23525
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 135,
+     "comments": 60,
+     "shares": 2
+    },
+    "published_at": "2025-12-20T14:35:12.780Z"
+   },
+   {
+    "content": "8 resources to help you master cold email in 2027 \ud83d\udc47\n\n(1) ICP + TAM mapping\n\u21b3 How to Map Every Account in 6 Steps - Michel Lieben \ud83e\udde0  (Article)\n\ud83d\udd17 https://lnkd.in/eEwXTqzw\n\n(2) Signals + what\u2019s working now\n\u21b3 What\u2019s Working in B2B GTM in 2026 - Kyle Poyar & Maja Voje (Report)\n\ud83d\udd17 https://lnkd.in/eRyzq9SA\n\n(3) Waterfall enrichment\n\u21b3 The Complete Guide to Waterfall Enrichment - Clay (Guide)\n\ud83d\udd17 https://lnkd.in/eRR3dwh3\n\n(4) Deliverability\n\u21b3 How to Hit 90%+ Cold Email Deliverability in 2026 - Instantly.ai (Article)\n\ud83d\udd17 https://lnkd.in/eMR8jmTe\n\n(5) Offer creation\n\u21b3 Focus on Offers Made To Convert Cold Traffic  - \ud83e\uddbeEric Nowoslawski (Video)\n\ud83d\udd17 https://lnkd.in/eb48tMMh\n\n(6) Cold email copywriting\n\u21b3 The Library (free cold email + copywriting guides) - Josh Braun (Library)\n\ud83d\udd17 https://lnkd.in/esAwUPg9\n\n(7) LinkedIn outreach\n\u21b3 LinkedIn Cold Outreach Bible - StackOptimise (Ebook)\n\ud83d\udd17 https://lnkd.in/eRiTHrAM\n\n(8) Message-market fit\n\u21b3 Find Message-Market Fit in 1 Month or Less - StackOptimise (Ebook)\n\ud83d\udd17 https://lnkd.in/egiaphY8\n\nWhat would you add to the list? \ud83d\udc47\n\nStackOptimise \u2699\ufe0f",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528789922774716416/",
+    "author": {
+     "name": "Felix Frank \u2699\ufe0f",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/felix-frank-stack",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACH6mkkBDSEvLzES-HYYMobeZ6AjjpoWjVM.jpg",
+     "followers_count": 41048
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 51,
+     "comments": 22,
+     "shares": 2
+    },
+    "published_at": "2026-11-18T12:03:15.742Z"
+   },
+   {
+    "content": "Clay reached a $3.1B valuation by turning content into an echo chamber. I spent 4 hours studying their exact playbook so you don't have to. Here it is so you can drive demand and pipeline in 2026:\n\u00a0\n1. Top-tier product \u2192 Superfans\n\u00a0\nFor years, the outbound tech stack was disjointed. Separate tools for AI personalisation, waterfall enrichment, and verifying contact data. Clay came in and chained all those siloed tools together.\n\u00a0\nBefore anything else, Clay built a product that was so good, people were naturally excited to talk about it.\n\u00a0\nNothing else matters if your product is shit.\n\u00a0\n2. Product-led \u2192 Employee-led content\n\u00a0\nTheir exec team and early employees started posting on LinkedIn (Bruno Estrella was the mastermind behind this). New features, real results, demos, etc., all driving more demand and sign-ups to the platform.\n\u00a0\n3. UGC campaigns at scale\n\u00a0\nThe product naturally drove organic user-generated content. For a while, it felt like everyone was posting about Clay. It was impossible to escape your feed of workflows, results, and playbooks.\n\u00a0\nUGC campaigns started going viral and created this echo chamber across every platform.\n\u00a0\n4. Clay Creator Program\n\u00a0\nThe Clay Creator program launched shortly after:\n\u00a0\nApplication-only + 20% rev share = Instant credibility for members\n\u00a0\nIt became cool to be associated with the brand, almost cult-like. They also built a referral program that incentivised users with 3,000 Clay credits whenever someone signed up.\n\u00a0\n5. Positioning as momentum (the feedback loop)\n\u00a0\nClay used their own growth as positioning. They reached unicorn status early last year. By June, they were valued at over $3 billion. People wanted to be associated with the company.\n\u00a0\nAgencies and businesses started becoming \"Clay experts\" and adding it to their socials. The more people talked about the company, the higher status they got. Instant feedback loop.\n\u00a0\nTAKEAWAYS:\n\u00a0\nIt's not enough to have just one founder-led strategy. The true impact of your content strategy should cater to creating an echo chamber for your market. To look like you're running the market.\n\u00a0\nClay had 500 LinkedIn creators all talking about them. The more you see something, the more you value it.\n\u00a0\nRB2B, Unify, all the biggest brands are following this playbook right now.\n\u00a0\nBecause it works better than anything else.\n\u00a0\nWant help implementing it for your own company so you can drive consistent pipeline from LinkedIn? DM the word \"GROW\" and I'll audit your set-up.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7419015919533756416/",
+    "author": {
+     "name": "Luke Shalom",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/lukeshalom",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACSA434BD8bhqddkF_40oAKhyjjKYIhf2mg.jpg",
+     "followers_count": 75690
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 92,
+     "comments": 57,
+     "shares": 0
+    },
+    "published_at": "2026-01-19T14:00:33.867Z"
+   },
+   {
+    "content": "I compiled 100 Clay Use Cases. Here is the sheet people keep asking for.\n\nMost people use Clay for one or two things.\nEmail enrichment. Maybe LinkedIn scraping. That leaves most of the value unused.\n\nI put together a single sheet with 100 practical Clay use cases I use or see teams run in production. The sheet is grouped into five areas. Each area has 20 concrete use cases.\n\nWhat you get inside the sheet\n\n- Data enrichment use cases\n\n\u2022 Waterfall enrichment across providers\n\u2022 Hiring and funding signal detection\n\u2022 G2 review-based targeting\n\u2022 Tech stack and firmographic filtering\n\n- AI-powered research and personalization\n\n\u2022 First line personalization from LinkedIn posts\n\u2022 Job-based pain point inference\n\u2022 Persona-specific messaging\n\u2022 Funding and news-based hooks\n\n- Workflow automation\n\n\u2022 CRM sync and backfill\n\u2022 Trigger-based outbound from hiring or reviews\n\u2022 Multi-channel orchestration\n\u2022 Lead routing and scoring logic\n\n- Data cleaning and conditional logic\n\n\u2022 Title and industry normalization\n\u2022 Deduplication and validation\n\u2022 Credit saving enrichment logic\n\u2022 Dynamic persona tagging\n\n- Sales and marketing campaigns\n\n\u2022 Cold outbound and ABM plays\n\u2022 Inbound scoring and routing\n\u2022 Event and webinar follow-ups\n\u2022 Re-engagement and lifecycle campaigns\n\nThis is not a theory. Each use case is written to be implemented inside a Clay table.\n\nIf you want the sheet\n\u2022 Follow me\n\u2022 Like this post\n\u2022 Comment Clay\n\nI will DM you the full 100-use-case sheet directly.\n\n#Clay #GTM",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7411523652224999425/",
+    "author": {
+     "name": "Arpana Priyadarshini",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/arpana",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAA5UG4BShbJtgdSn3B1bh1X_VedFJGeanM.jpg",
+     "followers_count": 10801
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 68,
+     "comments": 92,
+     "shares": 1
+    },
+    "published_at": "2025-12-29T21:48:58.141Z"
+   },
+   {
+    "content": "You think everyone in sales knows about Clay.\nOn Friday I talked to a VP based in San Francisco, $10M ARR, 15 reps.\nHe's never heard of it.\n\nNot \"doesn't use it.\" \nNever heard of it.\n\nThis guy runs a Series B SaaS sales team. \nReads the newsletters. \nActive on LinkedIn.\n\nI mentioned waterfall enrichment in conversation.\nBlank stare.\n\nThat's when I realized: I'm living in a tiny bubble.\n\nI spend my days in Clay. \nBuilding enrichment cascades, stacking data sources, automating research that used to take hours.\n\nScroll my feed and it feels like the entire GTM world is here.\n\nThen I looked at the numbers:\nClay: ~4,800 companies using it\nHubSpot: 184,000+ customers globally\n\nQuick math: 2.6% adoption.\nWhat's the other 97.4% doing?\n\nApollo or ZoomInfo. One tool, maybe 50% email coverage. \n{{FirstName}} personalization. \nManual digging reserved for enterprise deals only.\n\nThere are roughly 300,000 B2B companies running outbound across Europe.\nIf 2-3% use modern enrichment, that's 291,000+ teams still grinding manually.\n\nIf you're in that 2.6% right now, you've got a 2-3 year head start.\n\nEarly always feels weird. \nUntil suddenly it doesn't.\n\nWhat tool do you use daily that most people in your space have never heard of?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7421541179239882752/",
+    "author": {
+     "name": "Gianluca D'Auria \ud83e\ude84",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/gianlucadauria-prospeiq",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACJAg6wB4I2hOe8YmHnzcZiHa24YzX_Uzss.jpg",
+     "followers_count": 3824
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 75,
+     "comments": 52,
+     "shares": 2
+    },
+    "published_at": "2026-01-26T13:15:02.698Z"
+   }
+  ],
+  "meta": {
+   "request_id": "req_8YugiLKByZo",
+   "api_version": "v1",
+   "has_more": true,
+   "next_cursor": "eyJvZmZzZXQiOjEwfQ"
+  }
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "id": "p3-nine-build-file-under5k",
+ "params": {
+  "query": "I built this workflow, here is the file",
+  "max_followers": 5000,
+  "max_days_old": 365,
+  "lang": "en",
+  "limit": 20
+ },
+ "request_url": "https://api.taplio.com/v1/inspirations?query=I+built+this+workflow%2C+here+is+the+file&max_followers=5000&max_days_old=365&lang=en&limit=20",
+ "utc": "2026-12-06T16:28:17.088533+00:00",
+ "status": 200,
+ "response_headers": {
+  "Date": "Sun, 06 Dec 2026 16:29:22 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "64649",
+  "Connection": "close",
+  "CF-Ray": "a65cab275d52fdc7-SIN",
+  "CF-Cache-Status": "DYNAMIC",
+  "Accept-Ranges": "bytes",
+  "Cache-Control": "no-store",
+  "ETag": "W/\"fc89-kp9GviAQ28UwgJi1ZtZF4OdVKds\"",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31556926",
+  "Vary": "cookie,authorization, x-fh-requested-host, accept-encoding",
+  "alt-svc": "h3=\":443\"; ma=86400",
+  "x-cache": "MISS",
+  "x-cache-hits": "0",
+  "x-cloud-trace-context": "f7c2779d74e304fb8e2c7580835dd67a",
+  "x-country-code": "SG",
+  "x-request-id": "req_iJYtFM3MPI",
+  "x-served-by": "cache-sin-wsat1880083-SIN",
+  "x-timer": "S1796574557.389897,VS0,VE5083",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ipYLgJwcdldTz769nWvhOW0H58ljO79qu8o2IZkVkbyOOZ%2BcM1jzFeBKcOIxmsIKrwQK2xBAVK%2Ff%2BMQd9ewYbVbQmYyfprxsLN%2BQ4thxEWOuFTnaBTjy%2B3pCxZOm2AbImg%3D%3D\"}]}",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+ },
+ "refresh_reason": null,
+ "response": {
+  "data": [
+   {
+    "content": "I turned Claude Code into the ultimate slide deck agent. It runs our entire pipeline from discovery to client stand ups. \n\nMy company Atherial is on track for a record quarter. Making demo decks, proposals, and kickoff decks became a full-time job. So I built this system that cut time by 83% and improved quality. \n\nIt's 6 Slash Commands and 5 Skills that crush design and copy based on context from prospect call recordings.\n\nNo more 3am wake ups fiddling with spacing issues. Just text prompt Claude Code and it builds for you in code. \n\nHere's what it does: \n\n- Run /new-demo-deck and it grabs client context, duplicates a template, applies copywriting and design system Skills, and builds every slide including a Mermaid architecture diagram. \n\n- Run /demo-proposal and it converts the demo deck into a proposal. It grabs the demo call recording transcript, extracts what changed, makes scope adjustments, and asks you questions on what else you want to propose.\n \n- Run /add-weekly-update and it builds a full standup deck: what we built, updated architecture diagram, open questions for the client, and what we're building next. \n\n- Every command reads the same Skills before writing a single word of copy or code. You update the skills once and every future deck inherits them. No more reminding AI not to use em dashes. \n\nHow to build this:\n\n- Create a .claude/commands/ folder. Every .md file you put in it becomes a slash command that you can run from the Claude Code CLI. Write each command as a numbered workflow: what to ask you the user, what files to read, what to build, and where to save the output.\n\n- Create a .claude/skills/ folder for best practices docs. They get read by commands that need them. Copywriting rules, brand guidelines, pricing tiers, diagram patterns. Point every command at the same skills files and tell it to read them before writing. \n\n- Create templates with your design system and the standard content slide options. Currently, Gemini 3.1 is best for design and Claude Sonnet 4.6 is best for copy IMO. \n\n- Use a consistent content/ folder structure. proposals/[client]/ for deck configs. calls/[client]/ for transcripts and dev updates. Give every command the same folder conventions so everything is organized.\n\n- Push to GitHub + Vercel so you can share links with clients. \n\nCustom agents and tools like this are how we're building an AI-Native Agency. We're a team of 2 building a $2M company. \n\nWant a plan .md file you can give to Claude Code to build this deck agent for you? Comment \"DECK\" and I'll DM you the doc.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7435327349828509696/",
+    "author": {
+     "name": "Mike Fishbein",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/michaelbfishbein",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAOhYDkBgXoHN0crRBknBylxTkRLne0WoPs.jpg",
+     "followers_count": 4338
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 213,
+     "comments": 561,
+     "shares": 5
+    },
+    "published_at": "2026-03-05T14:16:21.901Z"
+   },
+   {
+    "content": "You can speed up learning from courses right now.\n\nI set up Claude Code + Chrome, and while you watch the lesson, the agent structures the material.\n\nI gave it one job: collect content from open public sources, organize it in Markdown, and save it using a template.\n\nHere is the exact setup.\n\n1. You need a paid Claude plan. Pro is $20/month or $200/year. Max 5x is $100/month. Max 20x is $200/month.\n\n2. Install Claude Desktop - claude .ai/download\n\n3. Add the Claude extension from the Chrome Web Store\n\n4. In Terminal, run: npm install -g @ anthropic-ai/claude-code\n\n5. In Claude Desktop, go to Settings > Connectors and turn on Chrome\n\n6. Check that Claude in Chrome is enabled and available in Desktop through Connectors\n\nIf the extension is active and the connector is enabled, it works.\n\n7. CLAUDE .md is the agent's brain at the start\n\nCreate a file called CLAUDE .md in your working folder.\n\nThis is not just a README.\n\nThis is the agent's starting context.\n\nThe agent reads it every time it starts and understands:\n\nwhat project it is working on\nhow to name files\nwhat format to save in\nwhat to do if something goes wrong\n\n8. Folder structure\n\n/my-project/\nCLAUDE .md\n.claude/\nsettings .local .json\noutput/\n\nWhere:\n\nCLAUDE .md = instructions for the agent\nsettings .local .json = permissions\noutput/ = the folder where the agent writes files\n\n9. Legal use cases for automation\n\nSummarizing open articles, blogs, and documentation\nStructuring your own notes\nCollecting public data like jobs, prices, and announcements\nAutomating your own Google Docs and Sheets\nMonitoring public pages\n\n10. How to use it with courses legally and fast\n\nYou should not scrape paid platforms.\n\nBut an agent can still make learning much faster in a different way.\n\nWhile you watch the lesson, the agent structures the material.\n\nThe workflow looks like this:\n\n1. You watch the video and manually open the transcript\n\n2. The agent sees the open tab and moves the text into a Markdown file using your template\n\n3. After each lesson, a finished summary appears in the /output/ folder\n\n4. What to put in CLAUDE .md for courses\n\nMode: course note-taking\n\nWait until I open the lesson.\n\nWhen I type \"ready\", read the transcript from the active tab and save it to /output/ using this template:\n\nTitle\nKey points\nExamples\nMy notes\n\n11. What you get at the end\n\na structured archive of the whole course\ncross-links between lessons\none summary file for the full course\nyour personal notes built into the context\n\nA 3-day course turns into a few hours of watching plus a finished knowledge base.\n\nYou are still the one watching.\n\nThe agent just makes sure the knowledge does not disappear.\n\n12. What breaks ToS and is better to avoid\n\nAutomatically going through lessons without human participation\nDownloading video or protected content\nMass parsing of paid platforms in ways that bypass rate limits",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442134965137338368/",
+    "author": {
+     "name": "Victor Sankin",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/victor-sankin-89377b7a",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABDX-i8BZGXeyitgp5Ey_XMB4kSl69RBfWs.jpg",
+     "followers_count": 2830
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 63,
+     "comments": 87,
+     "shares": 0
+    },
+    "published_at": "2026-03-24T09:07:23.870Z"
+   },
+   {
+    "content": "OpenAI's harness engineering team built a million-line codebase with just 3 engineers. Their biggest lesson: progress was slow until they stopped focusing on the agent's coding ability and instead started building the tools, feedback loops, and scaffolding that made agents reliable.\n\nEvery serious agentic engineering company or developer has arrived at the same place.\n\nAnthropic built a 100K-line C compiler across 2,000 Claude Code sessions and found environment design was as critical as model capability. Geoffrey Huntley demonstrated autonomous loops shipping MVPs but only with senior engineering judgment guiding every loop. Vivek Trivedy coined \"harness engineering\" and Dexter Horthy showed that managing context utilization is the difference between agents that hallucinate and agents that ship. A new paper (Vasilopoulos, 2026) validated it across 283 development sessions: three-tier context infrastructure on a 108K-line codebase prevented failures that single-file AGENTS.md can't handle at scale.\n\nAddy Osmani nailed it: \"The rise of AI coding doesn't replace the craft of software engineering \u2014 it raises the bar for it.\"\n\nThis is why I built Atomic (https://lnkd.in/g923WPGG) with the sole purpose of making coding agents function on complex work. It's an open-source CLI that wraps Claude Code, GitHub Copilot CLI, and OpenCode with the infrastructure layer these teams built, but that coding agents don't ship with:\n\n-> Specialized sub-agents that research your codebase in parallel with scoped system prompts tuned per task (locating files, analyzing implementations, finding patterns to model after, web research) that outperform general-purpose explore agents\n-> Persistent memory via filesystem-backed research docs and specs enabling agents to rebuild context from disk artifacts. Every prompt template is technically curated to be optimized for both coding agent consumption and human review at each checkpoint\n-> Structured flywheel: Research \u2192 Spec \u2192 Execute \u2192 Verify (Review + Debug) with explicit human-in-the-loop gates via waitNodes in a graph execution engine\n-> Event-driven streaming layer \u2014 a unified client interface across all three SDKs routes workflow events, agent lifecycle, and UI updates through a single resilient pipeline regardless of provider\n-> Ralph \u2014 DAG-based autonomous execution with dependency-aware task scheduling, parallel worker dispatch, and a reviewer sub-agent that audits output and performs fixes\n\nDepending on your agent of choice, Claude Code, GitHub Copilot CLI, or OpenCode is the engine. Atomic is the harness. Agents need infrastructure to be reliable on complex work or the same principle as production systems needing CI/CD and monitoring.\n\nOpen source. Local-first. No cloud dependency. https://lnkd.in/g923WPGG\n\nFor a technical deep dive into harness engineering and learnings applied to Atomic check out the post here: https://lnkd.in/gjcQK7fe",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434664464689451009/",
+    "author": {
+     "name": "Alex Lavaee",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/alexlavaee",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACqPdCoBcNLsjWV2QflyUuBhEUkGfVtLlEA.jpg",
+     "followers_count": 2109
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 89,
+     "comments": 6,
+     "shares": 14
+    },
+    "published_at": "2026-03-03T18:22:17.768Z"
+   },
+   {
+    "content": "\ud83d\udee0\ufe0f\ud83e\udded\u00a0How to Build AI Agents from Scratch \u2013 Even If You\u2019ve Never Done It Before.\nUsing my \ud835\udde6\ud835\udde0\ud835\uddd4\ud835\udde5\ud835\udde7 \ud835\uddd6\ud835\udde2\ud835\udde0\ud835\udde3\ud835\uddd4\ud835\udde6\ud835\udde6 \ud835\uddff\ud835\uddfc\ud835\uddee\ud835\uddf1\ud835\uddfa\ud835\uddee\ud835\uddfd I built \ud835\uddee \ud835\uddd6\ud835\ude06\ud835\uddef\ud835\uddf2\ud835\uddff \ud835\uddd7\ud835\uddf2\ud835\uddf3\ud835\uddf2\ud835\uddfb\ud835\ude00\ud835\uddf2 \ud835\udde6\ud835\ude06\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddfa in 12 minutes in Langgraph.\n\nMy Hands-on Tutorial: https://lnkd.in/ehDfxUxv\nHere is my roadmap so you can build it Yourself:\n\n\ud835\udde3\ud835\uddf5\ud835\uddee\ud835\ude00\ud835\uddf2 \ud835\udfed: \ud835\udde6\ud835\udde0\ud835\uddd4\ud835\udde5\ud835\udde7 (The Core) \n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udfed: \ud835\udde6etup & Stack\n\u2738 Don't start from zero. Initialize the core requirements.\n\u2738 Choose cost-effective models for high-volume analysis.\n\n\u2192 Tools: LangGraph, LangChain, OpenAI\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udfee: \ud835\udde0ission\n\u2738 Define the exact goal. We aren't building a chatbot.\n\u2738 Goal: \"Ingest logs, detect anomalies, and classify risks.\"\n\n\u2192 Outcome: A clear objective for the agent system.\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udfef: \ud835\uddd4rchitecture\n\u2738 Map out the team structure (Nodes).\n\u2738 Assign specific roles: Ingest, Detect, Classify, Report.\n\n\u2192 Concept: Multi-Agent Nodes instead of one massive prompt.\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udff0: \ud835\udde5easoning\n\u2738 Equip agents with \"ReAct\" (Reason + Act) capabilities.\n\u2738 Allow them to\u00a0think\u00a0before they decide to use a tool.\n\n\u2192 Framework: ReAct Agent Construction\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udff1: \ud835\udde7ools\n\u2738 Create Python functions the AI can call upon.\n\u2738 Specific skills: Pattern Detector, Anomaly Detector, Threat Lookup.\n\n\u2192 Code:\u00a0@ tool\u00a0decorated functions\n\nFor 9 more Real-World AI Agents Projects (incl. architecture, tools, design) Watch this:\nhttps://lnkd.in/eAxVTess\n\n\ud835\udde3\ud835\uddf5\ud835\uddee\ud835\ude00\ud835\uddf2 \ud835\udfee: \ud835\uddd6\ud835\udde2\ud835\udde0\ud835\udde3\ud835\uddd4\ud835\udde6\ud835\udde6 (\ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\udde1\ud835\uddee\ud835\ude03\ud835\uddf6\ud835\uddf4\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb) \n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udff2: \ud835\uddd6ollaboration\n\u2738 Build the Graph (The Workflow).\n\u2738 Define Edges: Connect Ingest \u2192 Detect \u2192 Classify.\n\u2738 Add Conditional Logic: If no threats found \u2192 End.\n\n\u2192 Tool: LangGraph StateGraph\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udff3: \ud835\udde2perate\n\u2738 Run the initial pass to validate the data flow.\n\u2738 Ensure the graph compiles and agents communicate.\n\n\u2192 Action: Initial execution & debugging.\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udff4: \ud835\udde0emory\n\u2738 Add persistence so agents share context.\n\u2738 Use a Checkpointer so Agent B knows what Agent A saw.\n\n\u2192 Tool: LangGraph MemorySaver\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udff5: \ud835\udde3resent & Prompt\n\u2738 Force outputs into readable formats (Markdown).\n\u2738 Refine personas: \"You are a Senior Security Analyst.\"\n\n\u2192 Technique: System Prompt Engineering\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udfed\ud835\udfec: \ud835\uddd4ssess\n\u2738 Validate the output against business logic.\n\u2738 Check Agent Confidence Scores against real data.\n\n\u2192 Metric: Precision/Recall on anomalies.\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udfed\ud835\udfed: \ud835\udde6ense (The UI)\n\u2738 Stop working in the terminal.\n\u2738 Build a simple frontend for file uploads.\n\n\u2192 Tool: Gradio Interface\n\n\u300b\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\udfed\ud835\udfee: \ud835\udde6how (Live Dashboard)\n\u2738 Deploy the system.\n\u2738 Allow users to upload logs and see real-time agent collaboration.\n\n\u2192 Result: A production-ready Cyber Defense Dashboard.\n\n\u2014-\n\n\ua19b Join 46,000 AI Agents Builders - free:\n\n+ Zero to Hero: How to Build AI Agents (30-min training)\n+ 2 Guides: 88 pages of real-world agent best practices\n\n\u2192 https://lnkd.in/eqDxeGFR",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7448766184977502209/",
+    "author": {
+     "name": "Maryam Miradi, PhD",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/maryammiradi",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAL6vg4BpRRm1GeavAlqBcvltv39PXHen68.jpg",
+     "followers_count": 4079
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 177,
+     "comments": 26,
+     "shares": 0
+    },
+    "published_at": "2026-04-11T16:17:29.882Z"
+   },
+   {
+    "content": "Claude Code can build workflows faster. So why do I still use N8N?\n\nI built the same workflow twice.\nOne in Claude Code. One in N8N.\nClaude Code finished in 20 minutes. N8N took 30.\nSo why am I still picking N8N for client projects?\nHere's what nobody's talking about.\nWhen you build in N8N, you drag the tools in, connect them, hit activate.\nDone. It runs.\nWhen Claude Code builds you an agentic workflow, it writes beautiful code.\nThen you need somewhere to host it. Then you need to deploy it. Then you pray nothing breaks.\nBut things break. Always.\nIn N8N, I click \"Executions.\" I see exactly where it failed. I see the data that caused it. I fix it in 2 minutes.\nIn code? I'm digging through files. Or I give the whole codebase back to Claude and explain what went wrong. Then I get updated files. Then I redeploy. Then I test again.\nWant to add a new step to your N8N workflow?\nDrag. Drop. Connect. Done.\nWant to add something to your Claude-built agent?\nOpen the code. Explain the change. Review the output. Test. Redeploy.\nEvery. Single. Time.\nLook, I love Claude Code. I use it daily.\nAnd I love N8N. I've built 300+ workflows on it.\nThis isn't about which tool is \"better.\"\nIt's about which problem you're solving.\nClaude Code builds things fast. N8N keeps things running.\nFor most service businesses, \"running\" is the whole game.\n94% of my clients are still using workflows I built years ago.\nNot because I'm a genius.\nBecause when something breaks at 2am, they can see exactly what happened.\nThey fix it themselves.\nThat's the 10% human in the loop I always build in.\nMy take: stop comparing Claude Code to N8N.\nOne is a builder. One is an operator.\nYou probably need both.\nWhat are you using right now for your automations?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427550813935583232/",
+    "author": {
+     "name": "Salman Habib",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/salman-habib-3479191b9",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADLcC6cB6ozfgBhYfUbvNyF-OuPY3-phpxc.jpg",
+     "followers_count": 253
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 234,
+     "comments": 51,
+     "shares": 9
+    },
+    "published_at": "2026-02-12T03:15:11.263Z"
+   },
+   {
+    "content": "\ud835\udc0f\ud835\udc25\ud835\udc1e\ud835\udc1a\ud835\udc2c\ud835\udc1e \ud835\udc2c\ud835\udc2d\ud835\udc28\ud835\udc29 \ud835\udc25\ud835\udc1e\ud835\udc2d\ud835\udc2d\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc32\ud835\udc28\ud835\udc2e\ud835\udc2b \ud835\udc00\ud835\udc08 \ud835\udc20\ud835\udc2e\ud835\udc1e\ud835\udc2c\ud835\udc2c.\n\nWe often complain that AI agents \"lose the plot\" or ignore existing architectural patterns. But usually, that\u2019s because we skip the most critical steps of software engineering: Research and Planning.\n\nTo fix this, I implemented a modular Context Engineering Framework for Claude, strictly following the ACE (Advanced Context Engineering) methodology made by HumanLayer.\n\nInstead of a chaotic chat, I built a structured CLI workflow that forces the agent to adhere to a strict development lifecycle:\n\nPhase 1: Research ( /\ud835\ude9b\ud835\ude8e\ud835\ude9c\ud835\ude8e\ud835\ude8a\ud835\ude9b\ud835\ude8c\ud835\ude91_\ud835\ude8c\ud835\ude98\ud835\ude8d\ud835\ude8e\ud835\ude8b\ud835\ude8a\ud835\ude9c\ud835\ude8e) Before writing a single line of code, the agent must analyze the current architecture, dependencies, and patterns. It generates a docs file explaining how it understands the system.\nPhase 2: Plan ( /\ud835\ude8c\ud835\ude9b\ud835\ude8e\ud835\ude8a\ud835\ude9d\ud835\ude8e_\ud835\ude99\ud835\ude95\ud835\ude8a\ud835\ude97) Based on the research, it creates a detailed implementation plan. If the plan is wrong, we fix it here\u2014not in the code.\nPhase 3: Implementation ( /\ud835\ude92\ud835\ude96\ud835\ude99\ud835\ude95\ud835\ude8e\ud835\ude96\ud835\ude8e\ud835\ude97\ud835\ude9d_\ud835\ude99\ud835\ude95\ud835\ude8a\ud835\ude97) Only once the context is clear and the plan is approved, the agent executes the code.\n\nKey principle: Context Hygiene. Clearing the terminal (/\ud835\ude8c\ud835\ude95\ud835\ude8e\ud835\ude8a\ud835\ude9b) between phases ensures the context window never gets polluted with irrelevant data (keeping it below 40%).\n\nThe Results:\u00a0\n- Almost zero hallucinations\n- Code that actually fits our style guide\n- Automatic documentation for every PR\n- 4x cost reduction through cache optimization\n- Faster development cycles with fewer refactorings \n\nWinclap doesn't just allow AI adoption, it actively supports engineers in exploring how these tools can amplify our capabilities.\n\nA huge thank you to Dexter Horthy and the HumanLayer team for pioneering this space and sharing their learnings so openly. Their work on context engineering is genuinely changing how we build with AI.\n\u00a0\n#AI #DeveloperProductivity #ContextEngineering #ClaudeAI",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7419955934220931072/",
+    "author": {
+     "name": "Agust\u00edn Zago",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/agustinzago",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACBnzFQBS_K7Blekn_qg3c8HNUVrk6QXpBY.jpg",
+     "followers_count": 842
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 52,
+     "comments": 4,
+     "shares": 2
+    },
+    "published_at": "2026-01-22T04:15:50.833Z"
+   },
+   {
+    "content": "I replaced 4 hours/day of Manual LinkedIn outreach with Claude\n\nThats why I built an AI Lead Generation System\n\nMost people use Claude like a tool.\n\nTop performers use it as an AI SDR.\n\nBut only if you set it up right.\n\nHere's the 6-steps setup: \ud83d\udc47\n\n1\ufe0f\u20e3 Step 1: Give It a Role\nNot: \"Write me a LinkedIn message\"\nYes: \"You are my AI SDR. Your job is to find warm signals, score leads 0-100, and write personalized DMs that reference their specific buying intent.\"\n\n2\ufe0f\u20e3 Step 2: Build Workflows, Not One-Offs\nStop re-explaining everything every time.\ne.g. Build 3 repeatable workflows:\n\u2192 Signal capture (find warm leads)\n\u2192 Lead scoring (qualify 0-100)\n\u2192 Message writing (personalize by signal)\n\n3\ufe0f\u20e3 Step 3: Give It Memory\nKeep a context file with:\n\u2192 Your ICP\n\u2192 Your value prop\n\u2192 Your tone/style\n\u2192 Past winning messages\n\u2192 Current projects\n\n4\ufe0f\u20e3 Step 4: Let It Handle Low-Value Work\nAudit your week. What takes time but doesn't need you?\n\u2192 Finding leads\n\u2192 Researching signals\n\u2192 Writing first drafts\n\u2192 Scoring leads\n\u2192 Use a Workflow to send Connection Request and Messages\n\u2b50\ufe0f That's your Claude task list.\n\n5\ufe0f\u20e3 Step 5: Refine Weekly\nEvery Friday, review outputs:\n\u2192 What didn't hit the mark?\n\u2192 What prompt change would fix it?\n\u2192 What new task can I add?\nYour system compounds. The tool doesn't get better. Your prompts do.\n\n6\ufe0f\u20e3 Step 6: Scale What Works\nOne workflow saves 4 hours/week? Build 3 more.\n\u2192 Signal capture\n\u2192 Lead scoring\n\u2192 Message writing\n\u2192 Reply handling\n\u2192 Meeting qualification\n\n\ud83c\udfc6 The result:\nBefore: 4 hours/day on manual prospecting\n\nAfter: 30 min/week reviewing Claude's work\n\nThe difference: \nManual Outreach VS. A predictable Lead Generation System\n\nWant the exact setup?\n\n\ud83d\udc49 Comment \"SYSTEM\" and I'll send you:\n\u21b3 The 6-step Claude AI SDR system\n\u21b3 5 copy-paste prompts (signal capture, scoring, messaging)\n\u21b3 Context file template\n\u21b3 Weekly refinement checklist\n\u21b3 Outreach Workflows\n\nP.S: The ones who implement this will be running modern operation in 30 days.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7458421683377594369/",
+    "author": {
+     "name": "Natalia Gawlik",
+     "headline": "Marketing Manager @ Houdiny | Helping 10,000+ teams automate LinkedIn & Email outreach and generate leads on autopilot",
+     "profile_url": "https://www.linkedin.com/in/natalia-gawlik-2011133a3",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAGLLYmEBJ9iA0zJxCu8mfCCP3rp_Fo0R7CQ.jpg",
+     "followers_count": 1135
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 197,
+     "comments": 1067,
+     "shares": 13
+    },
+    "published_at": "2026-05-08T07:45:00.091Z"
+   },
+   {
+    "content": "Stop using one AI tool for everything.\nI\u2019ve watched marketing teams burn entire quarters doing exactly that.\n\nThey pick one model.\nStandardise on it.\nForce every workflow through it.\n\nThen they wonder why:\n\n\u2022 Outputs feel inconsistent\n\u2022 Insights contradict each other\n\u2022 Workflows break under pressure\n\u2022 The ROI slide looks optimistic but fragile\n\nHere\u2019s the uncomfortable truth for 2026:\n\nThe tool isn\u2019t the decision.\nThe workflow is the decision.\n\n\ud83c\udfaf AI in Digital Marketing Is a Stack, Not a Subscription\n\nDifferent tools solve different problems.\n\nTrying to use one for everything is like running paid media, SEO, CRM, and analytics from the same spreadsheet.\n\nLet\u2019s make this practical \ud83d\udc47\n\n\ud83e\udde0 ChatGPT \u2192 Ideation & Structured Drafting\n\nBest for:\n\n\u2022 Campaign brainstorming\n\u2022 GTM outlines\n\u2022 Messaging variations\n\u2022 Scenario modeling\n\nUse it to expand thinking.\n\nDon\u2019t use it as your final source of truth.\n\n\ud83d\udcc4 Claude \u2192 Deep Document Analysis\n\nBest for:\n\n\u2022 Reviewing 30-page strategy docs\n\u2022 Extracting insights from research\n\u2022 Long-form synthesis\n\nUse it when depth matters.\n\n\ud83d\udd0e Perplexity \u2192 Cited, Real-Time Research\n\nBest for:\n\n\u2022 Market validation\n\u2022 Competitive scanning\n\u2022 Trend sourcing with citations\n\nUse it when accuracy matters.\n\n\ud83e\udde9 Gemini \u2192 Workspace Integration\n\nBest for:\n\n\u2022 Google Workspace collaboration\n\u2022 Slide drafting\n\u2022 Document workflows\n\nUse it when context across files matters.\n\n\ud83d\udcca Grok \u2192 Trend & Sentiment Monitoring\n\nBest for:\n\n\u2022 Real-time cultural signals\n\u2022 Social sentiment analysis\n\u2022 Rapid reaction insights\n\nUse it when speed and pulse matter.\n\n\ud83c\udfd7 The 2026 Leadership Shift\n\nThe teams pulling ahead aren\u2019t asking:\n\u201cWhich AI is best?\u201d\n\nThey\u2019re asking:\n\u2022 Which tool fits this task?\n\u2022 Where does human review sit?\n\u2022 How is quality evaluated?\n\u2022 Who owns the outcome?\n\nThat\u2019s workflow architecture.\nThat\u2019s operating model design.\nThat\u2019s where advantage compounds.\n\n\ud83e\udde0 The 3C AI Leadership Model\u2122\n\n1. Clarity \u2192 Define what each tool is responsible for.\n2. Control \u2192 Govern how it\u2019s deployed and evaluated.\n3. Capability \u2192 Execute across the stack without fragility.\n\nWithout that?\n\nYou don\u2019t have an AI strategy.\nYou have multiple subscriptions.\n\n\ud83d\udee0 Make This Actionable This Week\n\nAsk your team:\n\n1\ufe0f\u20e3 Which tool is assigned to which workflow?\n2\ufe0f\u20e3 Who owns the output quality?\n3\ufe0f\u20e3 How are we measuring performance and drift?\n4\ufe0f\u20e3 What happens when the tool fails?\n\nIf those answers are unclear, the tools aren\u2019t the problem.\n\nThe operating model is.\n\n\ud83c\udfaf In 2026, AI in Digital Marketing Is About:\n\u274c Not \u201cbest model debates\u201d\n\u274c Not viral tool hype\n\u274c Not prompt tricks\n\nIt\u2019s about:\n\u2705 Mapping tools to decisions\n\u2705 Designing governed workflows\n\u2705 Protecting brand + budget\n\u2705 Turning AI into infrastructure\n\nStop chasing the tool.\nDesign the system.\n\n\ud83d\udd01 Repost if you believe systems beat subscriptions\n\u2795 Follow Sandeep Gulati\ud83c\udfaf for AI \u00d7 digital marketing \u00d7 frameworks built for what\u2019s coming next\n\n\ud83d\udc49 Join Proptifi.com for more AI-powered interior design ideas\n\nIC: Ashish Joshi",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434885525536313344/",
+    "author": {
+     "name": "Sandeep Gulati\ud83c\udfaf",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/sangulati",
+     "image": "https://app.tweethunter.io/emptyProfile.jpg",
+     "followers_count": 4112
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 1024,
+     "comments": 251,
+     "shares": 0
+    },
+    "published_at": "2026-03-04T09:00:42.781Z"
+   },
+   {
+    "content": "Stop using one AI tool for everything.\nI\u2019ve watched marketing teams burn entire quarters doing exactly that.\n\nThey pick one model.\nStandardise on it.\nForce every workflow through it.\n\nThen they wonder why:\n\n\u2022 Outputs feel inconsistent\n\u2022 Insights contradict each other\n\u2022 Workflows break under pressure\n\u2022 The ROI slide looks optimistic but fragile\n\nHere\u2019s the uncomfortable truth for 2026:\n\nThe tool isn\u2019t the decision.\nThe workflow is the decision.\n\n\ud83c\udfaf AI in Digital Marketing Is a Stack, Not a Subscription\n\nDifferent tools solve different problems.\n\nTrying to use one for everything is like running paid media, SEO, CRM, and analytics from the same spreadsheet.\n\nLet\u2019s make this practical \ud83d\udc47\n\n\ud83e\udde0 ChatGPT \u2192 Ideation & Structured Drafting\n\nBest for:\n\n\u2022 Campaign brainstorming\n\u2022 GTM outlines\n\u2022 Messaging variations\n\u2022 Scenario modeling\n\nUse it to expand thinking.\n\nDon\u2019t use it as your final source of truth.\n\n\ud83d\udcc4 Claude \u2192 Deep Document Analysis\n\nBest for:\n\n\u2022 Reviewing 30-page strategy docs\n\u2022 Extracting insights from research\n\u2022 Long-form synthesis\n\nUse it when depth matters.\n\n\ud83d\udd0e Perplexity \u2192 Cited, Real-Time Research\n\nBest for:\n\n\u2022 Market validation\n\u2022 Competitive scanning\n\u2022 Trend sourcing with citations\n\nUse it when accuracy matters.\n\n\ud83e\udde9 Gemini \u2192 Workspace Integration\n\nBest for:\n\n\u2022 Google Workspace collaboration\n\u2022 Slide drafting\n\u2022 Document workflows\n\nUse it when context across files matters.\n\n\ud83d\udcca Grok \u2192 Trend & Sentiment Monitoring\n\nBest for:\n\n\u2022 Real-time cultural signals\n\u2022 Social sentiment analysis\n\u2022 Rapid reaction insights\n\nUse it when speed and pulse matter.\n\n\ud83c\udfd7 The 2026 Leadership Shift\n\nThe teams pulling ahead aren\u2019t asking:\n\u201cWhich AI is best?\u201d\n\nThey\u2019re asking:\n\u2022 Which tool fits this task?\n\u2022 Where does human review sit?\n\u2022 How is quality evaluated?\n\u2022 Who owns the outcome?\n\nThat\u2019s workflow architecture.\nThat\u2019s operating model design.\nThat\u2019s where advantage compounds.\n\n\ud83e\udde0 The 3C AI Leadership Model\u2122\n\n1. Clarity \u2192 Define what each tool is responsible for.\n2. Control \u2192 Govern how it\u2019s deployed and evaluated.\n3. Capability \u2192 Execute across the stack without fragility.\n\nWithout that?\n\nYou don\u2019t have an AI strategy.\nYou have multiple subscriptions.\n\n\ud83d\udee0 Make This Actionable This Week\n\nAsk your team:\n\n1\ufe0f\u20e3 Which tool is assigned to which workflow?\n2\ufe0f\u20e3 Who owns the output quality?\n3\ufe0f\u20e3 How are we measuring performance and drift?\n4\ufe0f\u20e3 What happens when the tool fails?\n\nIf those answers are unclear, the tools aren\u2019t the problem.\n\nThe operating model is.\n\n\ud83c\udfaf In 2026, AI in Digital Marketing Is About:\n\u274c Not \u201cbest model debates\u201d\n\u274c Not viral tool hype\n\u274c Not prompt tricks\n\nIt\u2019s about:\n\u2705 Mapping tools to decisions\n\u2705 Designing governed workflows\n\u2705 Protecting brand + budget\n\u2705 Turning AI into infrastructure\n\nStop chasing the tool.\nDesign the system.\n\n\ud83d\udd01 Repost if you believe systems beat subscriptions\n\u2795 Follow Sandeep Gulati\ud83c\udfaffor AI \u00d7 digital marketing \u00d7 frameworks built for what\u2019s coming next\n\n\ud83d\udc49 Join Proptifi.com for more AI-powered interior design ideas\n\nIC: Ashish Joshi",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7439324621075714048/",
+    "author": {
+     "name": "Sandeep Gulati\ud83c\udfaf",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/sangulati",
+     "image": "https://app.tweethunter.io/emptyProfile.jpg",
+     "followers_count": 4112
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 316,
+     "comments": 134,
+     "shares": 0
+    },
+    "published_at": "2026-03-16T15:00:05.632Z"
+   },
+   {
+    "content": "Stop using one AI tool for everything.\nI\u2019ve watched marketing teams burn entire quarters doing exactly that.\n\nThey pick one model.\nStandardise on it.\nForce every workflow through it.\n\nThen they wonder why:\n\n\u2022 Outputs feel inconsistent\n\u2022 Insights contradict each other\n\u2022 Workflows break under pressure\n\u2022 The ROI slide looks optimistic but fragile\n\nHere\u2019s the uncomfortable truth for 2026:\n\nThe tool isn\u2019t the decision.\nThe workflow is the decision.\n\n\ud83c\udfaf AI in Digital Marketing Is a Stack, Not a Subscription\n\nDifferent tools solve different problems.\n\nTrying to use one for everything is like running paid media, SEO, CRM, and analytics from the same spreadsheet.\n\nLet\u2019s make this practical \ud83d\udc47\n\n\ud83e\udde0 ChatGPT \u2192 Ideation & Structured Drafting\n\nBest for:\n\n\u2022 Campaign brainstorming\n\u2022 GTM outlines\n\u2022 Messaging variations\n\u2022 Scenario modeling\n\nUse it to expand thinking.\n\nDon\u2019t use it as your final source of truth.\n\n\ud83d\udcc4 Claude \u2192 Deep Document Analysis\n\nBest for:\n\n\u2022 Reviewing 30-page strategy docs\n\u2022 Extracting insights from research\n\u2022 Long-form synthesis\n\nUse it when depth matters.\n\n\ud83d\udd0e Perplexity \u2192 Cited, Real-Time Research\n\nBest for:\n\n\u2022 Market validation\n\u2022 Competitive scanning\n\u2022 Trend sourcing with citations\n\nUse it when accuracy matters.\n\n\ud83e\udde9 Gemini \u2192 Workspace Integration\n\nBest for:\n\n\u2022 Google Workspace collaboration\n\u2022 Slide drafting\n\u2022 Document workflows\n\nUse it when context across files matters.\n\n\ud83d\udcca Grok \u2192 Trend & Sentiment Monitoring\n\nBest for:\n\n\u2022 Real-time cultural signals\n\u2022 Social sentiment analysis\n\u2022 Rapid reaction insights\n\nUse it when speed and pulse matter.\n\n\ud83c\udfd7 The 2026 Leadership Shift\n\nThe teams pulling ahead aren\u2019t asking:\n\u201cWhich AI is best?\u201d\n\nThey\u2019re asking:\n\u2022 Which tool fits this task?\n\u2022 Where does human review sit?\n\u2022 How is quality evaluated?\n\u2022 Who owns the outcome?\n\nThat\u2019s workflow architecture.\nThat\u2019s operating model design.\nThat\u2019s where advantage compounds.\n\n\ud83e\udde0 The 3C AI Leadership Model\u2122\n\n1. Clarity \u2192 Define what each tool is responsible for.\n2. Control \u2192 Govern how it\u2019s deployed and evaluated.\n3. Capability \u2192 Execute across the stack without fragility.\n\nWithout that?\n\nYou don\u2019t have an AI strategy.\nYou have multiple subscriptions.\n\n\ud83d\udee0 Make This Actionable This Week\n\nAsk your team:\n\n1\ufe0f\u20e3 Which tool is assigned to which workflow?\n2\ufe0f\u20e3 Who owns the output quality?\n3\ufe0f\u20e3 How are we measuring performance and drift?\n4\ufe0f\u20e3 What happens when the tool fails?\n\nIf those answers are unclear, the tools aren\u2019t the problem.\n\nThe operating model is.\n\n\ud83c\udfaf In 2026, AI in Digital Marketing Is About:\n\u274c Not \u201cbest model debates\u201d\n\u274c Not viral tool hype\n\u274c Not prompt tricks\n\nIt\u2019s about:\n\u2705 Mapping tools to decisions\n\u2705 Designing governed workflows\n\u2705 Protecting brand + budget\n\u2705 Turning AI into infrastructure\n\nStop chasing the tool.\nDesign the system.\n\n\ud83d\udd01 Repost if you believe systems beat subscriptions\n\u2795 Follow Sandeep Gulati\ud83c\udfaffor AI \u00d7 digital marketing \u00d7 frameworks built for what\u2019s coming next\n\n\ud83d\udc49 Join Proptifi.com for more AI-powered interior design ideas\n\nIC: Ashish Joshi",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442495704557715456/",
+    "author": {
+     "name": "Sandeep Gulati\ud83c\udfaf",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/sangulati",
+     "image": "https://app.tweethunter.io/emptyProfile.jpg",
+     "followers_count": 4112
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 671,
+     "comments": 194,
+     "shares": 0
+    },
+    "published_at": "2026-03-25T09:00:50.850Z"
+   },
+   {
+    "content": "Stop using one AI tool for everything.\nI\u2019ve watched marketing teams burn entire quarters doing exactly that.\n\nThey pick one model.\nStandardise on it.\nForce every workflow through it.\n\nThen they wonder why:\n\n\u2022 Outputs feel inconsistent\n\u2022 Insights contradict each other\n\u2022 Workflows break under pressure\n\u2022 The ROI slide looks optimistic but fragile\n\nHere\u2019s the uncomfortable truth for 2026:\nThe tool isn\u2019t the decision.\nThe workflow is the decision.\n\n\ud83c\udfaf AI in Digital Marketing Is a Stack, Not a Subscription\n\nDifferent tools solve different problems.\nTrying to use one for everything is like running paid media, SEO, CRM, and analytics from the same spreadsheet.\n\nIt\u2019s possible.\nBut it\u2019s inefficient, fragile, and eventually expensive.\n\nLet\u2019s make this practical \ud83d\udc47\n\n\ud83e\udde0 ChatGPT \u2192 Ideation & Structured Drafting\n\nBest for:\n\u2022 Campaign brainstorming\n\u2022 GTM outlines\n\u2022 Messaging variations\n\u2022 Scenario modelling\n\nUse it to expand thinking.\n\nNot as your final source of truth.\n\n\ud83d\udcc4 Claude \u2192 Deep Document Analysis\n\nBest for:\n\u2022 Reviewing long strategy documents\n\u2022 Extracting insights from research\n\u2022 Long-form synthesis\n\nUse it when depth matters.\n\n\ud83d\udd0e Perplexity \u2192 Cited, Real-Time Research\n\nBest for:\n\u2022 Market validation\n\u2022 Competitive intelligence\n\u2022 Trend sourcing with citations\n\nUse it when accuracy matters.\n\n\ud83e\udde9 Gemini \u2192 Workspace Integration\n\nBest for:\n\u2022 Google Workspace collaboration\n\u2022 Document workflows\n\u2022 Slide generation\n\nUse it when context across files matters.\n\n\ud83d\udcca Grok \u2192 Trend & Sentiment Monitoring\n\nBest for:\n\u2022 Real-time cultural signals\n\u2022 Social sentiment analysis\n\u2022 Rapid reaction insights\n\nUse it when speed and pulse matter.\n\n\ud83c\udfd7 The 2026 Leadership Shift\n\nThe teams pulling ahead aren\u2019t asking:\n\n\u201cWhich AI is best?\u201d\n\nThey\u2019re asking:\n\u2022 Which tool fits this task?\n\u2022 Where does human review sit?\n\u2022 How is quality evaluated?\n\u2022 Who owns the outcome?\n\nThat\u2019s workflow architecture.\nThat\u2019s operating model design.\n\nThat\u2019s where advantage compounds.\n\n\ud83e\udde0 The 3C AI Leadership Model\u2122\n\n1\ufe0f\u20e3 Clarity \u2192 Define what each tool is responsible for\n2\ufe0f\u20e3 Control \u2192 Govern how it\u2019s deployed and evaluated\n3\ufe0f\u20e3 Capability \u2192 Execute across the stack without fragility\n\nWithout that?\nYou don\u2019t have an AI strategy.\nYou have multiple subscriptions.\n\n\ud83d\udee0 Make This Actionable This Week\n\nAsk your team:\n\n1\ufe0f\u20e3 Which tool is assigned to which workflow?\n2\ufe0f\u20e3 Who owns the output quality?\n3\ufe0f\u20e3 What happens when the tool fails?\n\nIf those answers are unclear, the tools aren\u2019t the problem.\n\nThe operating model is.\n\n\ud83c\udfaf In 2026, AI in Digital Marketing Is About:\n\u274c Not \u201cbest model debates\u201d\n\u274c Not viral tool hype\n\u274c Not prompt tricks\n\nIt\u2019s about:\n\u2705 Mapping tools to decisions\n\u2705 Designing governed workflows\n\u2705 Protecting brand + budget\n\u2705 Turning AI into infrastructure\n\nStop chasing the tool.\n\nDesign the system.\n\n\ud83d\udd01 Repost if you believe systems beat subscriptions\n\u2795 Follow Sandeep Gulati\ud83c\udfaffor AI \u00d7 marketing \u00d7 frameworks built for what\u2019s coming next\n\n\ud83d\udc49 Join Proptifi.com for more AI-powered interior design ideas\n\nIC: Ashish Joshi",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7436335210691973120/",
+    "author": {
+     "name": "Sandeep Gulati\ud83c\udfaf",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/sangulati",
+     "image": "https://app.tweethunter.io/emptyProfile.jpg",
+     "followers_count": 4112
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 496,
+     "comments": 146,
+     "shares": 0
+    },
+    "published_at": "2026-03-08T09:01:14.656Z"
+   },
+   {
+    "content": "\ud83d\ude80 Launching Cisco's AI Security Scanner IDE plugin \ud83d\ude80 \n\nI\u2019m super excited to launch this. I originally built it for myself to fix a problem I kept running into, but quickly realized how much value something like this could have more broadly.\n\nHow many of you actually install a GitHub security tool like a Skill Scanner or MCP Scanner before adding something to your dev workflow? And how often do you realistically run it?\n\nIf we\u2019re being honest, almost no one does this consistently. There\u2019s too much friction. Even for those of us working in this space, it often feels like an extra step that gets skipped.\n\nThat friction is exactly what we\u2019re trying to solve.\n\nAfter releasing MCP and Skill Scanners, we\u2019re now taking the next step by shifting security left and moving it directly into the developer\u2019s IDE. The goal is to make security something that happens as you build, not something you have to remember to do afterward.\n\n\u27a1\ufe0f Install the free, enterprise grade Cisco AI Security Scanner IDE Plugin here on your IDE of choice here: https://lnkd.in/gngEnPZe \u2b05\ufe0f \n\nThe approach is simple. Protect critical configuration files like memory.md and .cursorrules in real time to prevent issues like memory poisoning or unauthorized injections. Treat MCP servers and agent skills as third-party dependencies and analyze their behavior before they introduce risk. And guide the model to generate secure code from the start instead of trying to catch vulnerabilities after the fact.\nSecurity shouldn\u2019t be a separate step. It should be part of the development loop itself.\n\nHuge thanks to Idan Habler, PhD for helping me build this as well as support from Arjun Sambamoorthy, DJ Sampath, Adam Swanda, Harish Santhanalakshmi Ganesan, Benjamin Risher Ruchika P. Amy Chang for helping me bring this to the market! \n\nAlso thankful for OWASP GenAI Security Project community for producing the base research on which this was build John Sotiropoulos, Rock Lambros, Ken Huang, Keren Katz, Chris Hughes, Apostol Vassilev, Ron F. Del Rosario, Steve Wilson, Chris H., Scott Clinton, Ads Dawson, Eva Benn, Evgeniy Kokuykin, Sandy Dunn, Venkata Sai Kishore Modalavalasa, Kayla Underkoffler, Helen Oakley, Allie Howe \n\n#AISecurity #DevSecOps #ShiftLeft #AppSec #DeveloperTools #GenAI #CodeSecurity #SecureCoding",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7441951923739533312/",
+    "author": {
+     "name": "Vineeth Sai Narajala",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/vineethsai",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABm5h9wBsv6IU3NuQsQ52c2TkIhRbEvWzaU.jpg",
+     "followers_count": 2194
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 115,
+     "comments": 6,
+     "shares": 13
+    },
+    "published_at": "2026-03-23T21:00:03.400Z"
+   },
+   {
+    "content": "Yesterday, before they took down Fable 5, I was able to build a 3D editor tool that turns text into low poly 3D assets for games. It does work also with Opus 4.8 and GPT 5.5 but obviously Fable 5 was a bit more mindblowing.\n\nThis doesn't use technology like Meshy or Tripo. Each model is built with a STEP file format, which LLMs understand well and it also allows for super easy editing, like: \"Make the countertop bigger\".\n\nThe second part, was solving a fast way to texture those assets using AI image generation, combined with texture projection.\n\nIn the 5 images here there:\n1) Initial concept art.\n2) Concept transformed into a CAD sheet.\n3) A rendered image at a specific camera angle.\n4) Text-to-3D with STEP.\n5) Texture projection.\n\nThe interesting unlock that game developers should fully embrace is that AI makes it much easier to create custom tools for exactly what your game needs.\n\nIn the past, a developer had to jump between many different tools, each with its own workflow, limitations, and learning curve. Now you could build a focused tool in a day, use it immediately, and keep adding features only when the project actually needs them.\n\nNot every tool needs to be a product.\nNot every pipeline needs to be universal.\nSometimes the best tool is the one built quickly for a very specific job.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7471636158762860544/",
+    "author": {
+     "name": "Lorenzo Nuvoletta",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/lorenzonuvoletta",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAFoC8UBg7Snbv_N2CbbL0A8jNCKD9_OWRk.jpg",
+     "followers_count": 1288
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 155,
+     "comments": 23,
+     "shares": 6
+    },
+    "published_at": "2026-06-13T18:54:36.536Z"
+   },
+   {
+    "content": "The people who learn Claude Code for Oracle ERP right now will be the star performers by next quarter. The rest will be catching up. The only question is ' where do you begin' ? \nIt's called \"The AI-ERP Playbook: Claude Code and Oracle.\" \n\nDownload the pdf here \nhttps://lnkd.in/gcs3RZJP\n\n12 chapters. 48 diagrams. Zero fluff.\n\nWritten for business users who have never touched Claude Code and want to understand what all the noise is about.\n\n\ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\uddfd\ud835\uddff\ud835\uddfc\ud835\uddef\ud835\uddf9\ud835\uddf2\ud835\uddfa \ud835\ude01\ud835\uddf5\ud835\uddf6\ud835\ude00 \ud835\ude00\ud835\uddfc\ud835\uddf9\ud835\ude03\ud835\uddf2\ud835\ude00\nEvery Oracle customer I talk to has the same questions.\n\u2192 What is Claude Code, and do I need to be technical \n\u2192 Is my data safe \n\u2192 How does AI actually connect to Oracle \n\u2192 Will it make stuff up \n\u2192 Does it work with EBS or only Fusion\nThis document answers all of them. In plain English. With a diagram on nearly every page.\n\n\ud835\uddea\ud835\uddf5\ud835\uddee\ud835\ude01'\ud835\ude00 \ud835\uddf6\ud835\uddfb\ud835\ude00\ud835\uddf6\ud835\uddf1\ud835\uddf2\n\ud835\udde3\ud835\uddee\ud835\uddff\ud835\ude01 \ud835\udfed \u2014 Demystifying Claude Code \n\u2192 What it is and what it isn't \n\u2192 The 3 step flow from question to answer \n\u2192 SKILL.md files and CLAUDE.md configuration \n\u2192 MCP as the universal translator \n\u2192 All through simple analogies, a non-technical person can follow\n\n\ud835\udde3\ud835\uddee\ud835\uddff\ud835\ude01 \ud835\udfee \u2014 Security and Accuracy \n\u2192 Where your data lives and who can see what \n\u2192 Why your data never leaves your cloud \n\u2192 How SKILL.md guardrails eliminate hallucination \n\u2192 Every answer traceable to real Oracle tables\n\n\ud835\udde3\ud835\uddee\ud835\uddff\ud835\ude01 \ud835\udfef \u2014 Oracle EBS and Fusion Cloud \n\u2192 Full chapters on both platforms with equal depth \n\u2192 Integration architecture and data flow diagrams \n\u2192 Supply Chain Planning, Procurement, Inventory, Order Management, Financials \n\u2192 Eight detailed use cases per platform\n\n\ud835\udde3\ud835\uddee\ud835\uddff\ud835\ude01 \ud835\udff0 \u2014 The U2xAI Advantage \n\u2192 Traditional customization versus the AI approach \n\u2192 Autonomous agents and multi-agent collaboration \n\u2192 Workflow automation with real-world scenarios \n\u2192 Time saved metrics and a clear getting-started roadmap\n\ud835\uddea\ud835\uddf5\ud835\uddfc \ud835\ude01\ud835\uddf5\ud835\uddf6\ud835\ude00 \ud835\uddf6\ud835\ude00 \ud835\uddf3\ud835\uddfc\ud835\uddff\n\u2192 Supply Chain leaders evaluating AI for planning and forecasting \n\u2192 Procurement teams exploring spend analytics automation \n\u2192 Finance controllers tired of waiting weeks for custom reports \n\u2192 Oracle admins curious about how MCP actually works \n\u2192 CIOs building the business case for AI in ERP \n\u2192 Anyone who works with Oracle and keeps hearing about AI but has no clue what it looks like in practice\n\n\ud835\uddea\ud835\uddf5\ud835\uddee\ud835\ude01 \ud835\ude01\ud835\uddf5\ud835\uddf6\ud835\ude00 \ud835\uddf6\ud835\ude00 \ud835\uddfb\ud835\uddfc\ud835\ude01\nThis is not a sales deck. Not a whitepaper with three pages of content and seven pages of logos.\n\nIt's a teaching document. Every concept starts from zero. Every diagram is built for someone seeing this for the first time. Every chapter walks through real Oracle queries and real results.\n\n\ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\uddef\ud835\uddfc\ud835\ude01\ud835\ude01\ud835\uddfc\ud835\uddfa \ud835\uddf9\ud835\uddf6\ud835\uddfb\ud835\uddf2\nIf you have ever been stuck between \"I know AI is coming to ERP\" and \"I have no idea what that means for my day-to-day\" this guide closes that gap.\n\nhashtag\n\n#OracleERP hashtag\n\n#ClaudeCode hashtag\n\n#AI hashtag\n\n#SupplyChain hashtag\n\n#Procurement hashtag\n\n#OracleCloud hashtag\n\n#OracleEBS hashtag\n\n#ERP hashtag\n\n#U2xAI hashtag\n\n#AIinEnterprise hashtag\n\n#DigitalTransformation",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7435043768044675073/",
+    "author": {
+     "name": "Sambit Tripathy",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/sambit-tripathy-4207163",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAACjv9gBeo1ivgd3whWKIJyMhhsFxzGD8A0.jpg",
+     "followers_count": 3597
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 51,
+     "comments": 0,
+     "shares": 4
+    },
+    "published_at": "2026-03-04T19:29:30.735Z"
+   },
+   {
+    "content": "The fastest path to AI productivity is not solo. Not even close.\n\nI joined a community.\nI asked questions along the way.\nI made real progress because others were building alongside me.\n\nFrankly, without that community, the productivity gains I have made with AI would not have happened nearly as fast.\n\nWhich is why I want to lift up what Ronnie Parsons is doing.\n\nHis Claude Cowork Bootcamp is a game-changer.  \nAnd he is one of the most generous as well as brilliant systems thinkers I know.\n\nAnd by generous, his Co-work boot camp is a perfect example. He gives you the scripts, skills, and tools to get set up from the start.  \n\nI've taken it, as well as am part of his community. \nI wouldn't be where I am with AI without him.\n\nAnd the great news...it's for anyone who wants to increase their productivity as well as develop some AI knowledge: \n\nFounders. VPs. Directors. Line workers. Someone starting a business. Anyone who just wants their current work to sing so they can focus on what matters most.\n\nFor sales professionals, this could be a genuine personal productivity partner depending on where your company is in its AI journey.\n\nCheck out Ronnie Parsons's upcoming bootcamp. \nHere are the details:\n\n*******\nMost people use Claude the same way they use Google. \n\nType a question, get an answer, start over next time. That works for quick answers. But Claude can now handle real work across your business \u2014 \ud835\ude24\ud835\ude30\ud835\ude2f\ud835\ude35\ud835\ude26\ud835\ude2f\ud835\ude35, \ud835\ude33\ud835\ude26\ud835\ude34\ud835\ude26\ud835\ude22\ud835\ude33\ud835\ude24\ud835\ude29, \ud835\ude30\ud835\ude31\ud835\ude26\ud835\ude33\ud835\ude22\ud835\ude35\ud835\ude2a\ud835\ude30\ud835\ude2f\ud835\ude34, \ud835\ude24\ud835\ude2d\ud835\ude2a\ud835\ude26\ud835\ude2f\ud835\ude35 \ud835\ude25\ud835\ude26\ud835\ude2d\ud835\ude2a\ud835\ude37\ud835\ude26\ud835\ude33\ud835\ude3a \u2014 \ud835\ude04\ud835\uddf6\ud835\ude01\ud835\uddf5\ud835\uddfc\ud835\ude02\ud835\ude01 \ud835\ude06\ud835\uddfc\ud835\ude02 \ud835\uddf1\ud835\uddff\ud835\uddf6\ud835\ude03\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\uddf2\ud835\ude03\ud835\uddf2\ud835\uddff\ud835\ude06 \ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddfd.\n\nThis bootcamp sets that up: https://lnkd.in/gtNnSsqd\n \nOn April 28\u201330, we spend 3 sessions building yours:\n \n\ud835\udfed. \ud835\uddec\ud835\uddfc\ud835\ude02\ud835\uddff \ud835\uddef\ud835\ude02\ud835\ude00\ud835\uddf6\ud835\uddfb\ud835\uddf2\ud835\ude00\ud835\ude00 \ud835\uddfc\ud835\uddff\ud835\uddf4\ud835\uddee\ud835\uddfb\ud835\uddf6\ud835\ude07\ud835\uddf2\ud835\uddf1 \ud835\uddf6\ud835\uddfb \ud835\uddd6\ud835\uddfc\ud835\ude04\ud835\uddfc\ud835\uddff\ud835\uddf8 Folders, context files, and a playbook that tells Claude how your business works. Live demo: a full content pipeline start to finish.\n \n\ud835\udfee. \ud835\uddd6\ud835\ude02\ud835\ude00\ud835\ude01\ud835\uddfc\ud835\uddfa \ud835\ude00\ud835\uddf8\ud835\uddf6\ud835\uddf9\ud835\uddf9\ud835\ude00 \ud835\uddef\ud835\ude02\ud835\uddf6\ud835\uddf9\ud835\ude01 \ud835\uddf3\ud835\uddff\ud835\uddfc\ud835\uddfa \ud835\ude06\ud835\uddfc\ud835\ude02\ud835\uddff \ud835\uddff\ud835\uddf2\ud835\uddee\ud835\uddf9 \ud835\ude04\ud835\uddfc\ud835\uddff\ud835\uddf8\ud835\uddf3\ud835\uddf9\ud835\uddfc\ud835\ude04\ud835\ude00 You pick a workflow you actually do every week. We turn it into a skill Claude runs your way, with your standards. You watch it happen live and leave knowing how to build more.\n \n\ud835\udfef. \ud835\uddd8\ud835\ude03\ud835\uddf2\ud835\uddff\ud835\ude06\ud835\ude01\ud835\uddf5\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\uddf0\ud835\uddfc\ud835\uddfb\ud835\uddfb\ud835\uddf2\ud835\uddf0\ud835\ude01\ud835\uddf2\ud835\uddf1, \ud835\uddff\ud835\ude02\ud835\uddfb\ud835\uddfb\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\uddee\ud835\ude00 \ud835\uddfc\ud835\uddfb\ud835\uddf2 \ud835\ude00\ud835\ude06\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddfa Claude wired to your actual tools \u2014 Gmail, Slack, Notion, whatever you use. Memory between sessions. A full day running your business with the system you built.\n \nEvery participant also gets:\n \n\u2192 3 folder structure templates ready to use \n\u2192 Skills blueprint and agents blueprint \n\u2192 Playbook template and brand voice template \n\u2192 4 curated plugins with setup guide \n\u2192 Full recordings of every session \n\u2192 Between-session assignments to keep momentum\n \nNo code required. You build on your business while I show you exactly what to set up and why.\n\n$99 early bird. 100 spots.\n\nLink in comments.\n*******\n\nFollow Holly Moe for insights that future-proof sellers and win great deals.\nSave this if you are ready to stop going solo with AI.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7449818255902392320/",
+    "author": {
+     "name": "Holly Moe",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/hollyamoe",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAFwucIBdyPQvlbR6P9zIIz1f58o7RDiuqQ.jpg",
+     "followers_count": 1356
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 170,
+     "comments": 108,
+     "shares": 0
+    },
+    "published_at": "2026-04-14T13:58:03.137Z"
+   },
+   {
+    "content": "Most people think Google AI is just Gemini.\nIt\u2019s not even close.\n\nGoogle has built one of the most complete AI ecosystems and I mapped the whole thing out so you don\u2019t have to spend hours piecing it together.\n\nHere\u2019s what\u2019s actually inside it:\n\nThe Brain \nGemini Flash, Flash Lite, Pro, and Advanced. Each one built for a different job, from fast, lightweight responses to deep, complex reasoning. You pick the right one for the right task.\n\nCreative & Video Tools\nVeo turns your text prompts into video. Flow Studio helps you build scene-based stories. Google Vids makes video creation a team sport. If you\u2019re still making videos the old way, this changes things.\n\nDesign & UI \nStitch AI converts your ideas into UI layouts. Whisk visualizes concepts from prompts. NanoCanvas handles image generation. Designers and developers, this one\u2019s for you.\n\nCoding Tools\nGemini CLI brings AI into your terminal. Antigravity IDE is an AI-powered dev environment. Jules Assistant handles async coding across projects. Your workflow will never look the same.\n\nKnowledge Tools\nNotebook AI organizes everything you know. Pomelli AI generates campaign ideas. AI Search Mode gives you advanced multimodal search. Think smarter, not harder.\n\nAutonomous Agents\nGoogle ADK lets you build scalable AI agents. FileSearch API powers retrieval intelligence. A2A Protocol enables agent-to-agent communication. This is where AI stops being a tool and starts taking action.\n\nMost people are only using 10% of what Google AI can actually do.\n\nNow you know what the other 90% looks like.\n\nSave this post. You\u2019ll want to come back to it.\n\nI publish deep dives like this every week on my newsletter\n\u2192 https://lnkd.in/gYpAAyW4\n\nFollow me Sufyan Maan, M.Eng.  for more\nRepost to help others",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7443620411235459072/",
+    "author": {
+     "name": "Sufyan Maan, M.Eng",
+     "headline": "\"Knowledge has to be improved, challenged, and increased constantly, or it vanishes.\" Peter F. Drucker\n\nI believe technology magnifies human intent, and when applied by great, empathetic people, it can transform our world for the better.\n\nMy newsletter and articles speak for themselves\u2014all thanks to my dedication to writing, which has gained a loyal audience of 71,000+.\n\nAs a lifelong learner and a technology optimist, I aim to help companies by guiding teams with my customer knowledge to build loved products. I have worked in various industries, including telecommunications, e-commerce, education (eLearning), intelligent transportation, and tech startups.\n\nI hold a master's in engineering and a bachelor's in mathematics/CS; my diverse background as a writer, entrepreneur, researcher, engineer, and product manager has allowed me to develop strong analytical and leadership skills.\n\nI am passionate about technology and education charities because I believe that education can solve all problems.\n\nAs a global citizen and world traveler, I bring a unique breadth of perspective.\n\nIf you want to learn more, you can join my newsletter:\n\n\u2192 GO HERE: https://www.sufyanmaan.com/newsletter\n\nTwitter: @sufyanmaan\nMedium: @sufyanmaan\nInstagram: @sufyanmaan\nYouTube: @sufyanmaan\nTikTok:@sufyanmaan_",
+     "profile_url": "https://www.linkedin.com/in/sufyanmaan",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAMn0IkBVwLEcTDMkKnkoyup2BwAVI2nZEg.jpg",
+     "followers_count": 2436
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 310,
+     "comments": 111,
+     "shares": 11
+    },
+    "published_at": "2026-03-28T11:30:01.818Z"
+   },
+   {
+    "content": "Building AI agents might sound like sci-fi, but it\u2019s actually more like building with LEGOs. \ud83e\uddf1\n\nI just finished breaking down a great guide on how to build AI Agents from scratch\u2014even if you have zero previous knowledge. \n\nHere is the blueprint to go from \"AI curious\" to \"AI architect.\"\n\n\ud83e\udd16 What exactly is an AI Agent?\nOpenAI defines an agent as a system that independently accomplishes tasks on your behalf. Think of it as software that doesn't just follow a script but can think, decide, and act without you micromanaging every single step.\n\nThe 3 Core Building Blocks:\nTo make an agent work, you need three things:\n1. The Brain (LLM): This handles the reasoning and decision-making.\n2. The Hands & Eyes (Tools/APIs): These allow the agent to interact with the world and access real-time data.\n3. The Instructions (Prompt): This defines the specific behavior and personality of your agent.\n\n\ud83e\udde0 Strategy: Start Smart, Then Optimize\nWhen picking a \"Brain\" for your agent, follow this professional workflow:\n\n\ud83d\udd39 Establish a Baseline: Build your prototype using the most powerful model (like GPT-4) to see what\u2019s possible.\n\ud83d\udd39 Meet Accuracy Targets: Focus on getting the job done right first with the best models.\n\ud83d\udd39 Optimize for Cost: Once it works, swap in smaller, cheaper models for simple tasks like intent classification to save on latency and budget.\n\n\ud83d\udee0\ufe0f Giving Your Agent \"Hands\"\nAgents aren't restricted to just chatting; they can use tools to get work done:\n\ud83d\udd39 Data Tools: Web search for up-to-date info or file search to read PDFs.\n\ud83d\udd39 Action Tools: Sending emails, updating a CRM, or processing a refund.\n\ud83d\udd39 Computer Use: Some agents can even operate browsers and apps exactly like a human would.\n\n\ud83d\udcdd The Secret Sauce: Robust Instructions\nA \"helpful\" agent is a vague agent. To make yours robust, use a structured prompt template:\n\ud83d\udd39 Define the Role: \"You are a Technical Support Agent...\".\n\ud83d\udd39 Outline the Process: Step-by-step instructions on how to categorize and handle tasks.\n\ud83d\udd39 Set Constraints: Explicitly tell the agent what never to do (e.g., \"Never guess facts\").\n\nThe future isn't just about using AI; it's about building systems that work for you while you sleep. \ud83d\ude80",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7436259411016437761/",
+    "author": {
+     "name": "Niharika Tanaya",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/niharika-tanaya-763241117",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAB0LlvsBtx9AFETgA1VJNQVBMZ6Un4I6bIg.jpg",
+     "followers_count": 1865
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 50,
+     "comments": 17,
+     "shares": 0
+    },
+    "published_at": "2026-03-08T04:00:02.605Z"
+   },
+   {
+    "content": "\ud835\udddb\ud835\uddfc\ud835\ude04 \ud835\udddc \ud835\uddd6\ud835\uddff\ud835\uddf2\ud835\uddee\ud835\ude01\ud835\uddf2\ud835\uddf1 \ud835\udde7\ud835\uddf5\ud835\uddf6\ud835\ude00 \ud835\udddf\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddd6\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddff \ud835\udde0\ud835\uddee\ud835\uddfd \ud835\uddfc\ud835\uddf3 \ud835\uddd5\ud835\uddf2\ud835\uddfb\ud835\uddf6\ud835\uddfb (\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd-\ud835\uddef\ud835\ude06-\ud835\udde6\ud835\ude01\ud835\uddf2\ud835\uddfd \ud835\uddf6\ud835\uddfb \ud835\udde4\ud835\uddda\ud835\udddc\ud835\udde6)\n\nHere is the workflow I used to produce this \ud835\udddf\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddd6\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddff \ud835\udde0\ud835\uddee\ud835\uddfd \ud835\uddfc\ud835\uddf3 \ud835\uddd5\ud835\uddf2\ud835\uddfb\ud835\uddf6\ud835\uddfb using \ud835\uddd8\ud835\udde6\ud835\udde5\ud835\udddc \ud835\udde6\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\uddf6\ud835\uddfb\ud835\uddf2\ud835\uddf9\u2010\ud835\udfee \ud835\udfed\ud835\udfec\ud835\uddfa \ud835\udddf\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddd6\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddff and elevation data from \ud835\udde8\ud835\udde6\ud835\uddda\ud835\udde6.\n\n\ud835\udfed. \ud835\uddd7\ud835\uddfc\ud835\ude04\ud835\uddfb\ud835\uddf9\ud835\uddfc\ud835\uddee\ud835\uddf1 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\uddd7\ud835\uddee\ud835\ude01\ud835\uddee\n\n\ud835\udddf\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddd6\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddff \ud835\uddd7\ud835\uddee\ud835\ude01\ud835\uddee\n\nDownload the \ud835\udfee\ud835\udfec\ud835\udfee\ud835\udff0 \ud835\uddd8\ud835\udde6\ud835\udde5\ud835\udddc \ud835\udde6\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\uddf6\ud835\uddfb\ud835\uddf2\ud835\uddf9-\ud835\udfee \ud835\udfed\ud835\udfec\ud835\uddfa \ud835\udddf\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddd6\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddff \ud835\uddf1\ud835\uddee\ud835\ude01\ud835\uddee\ud835\ude00\ud835\uddf2\ud835\ude01 from:\n\nArcGIS Living Atlas: https://lnkd.in/d7vZ2u_K\n\n\ud835\uddd8\ud835\uddf9\ud835\uddf2\ud835\ude03\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb \ud835\uddd7\ud835\uddee\ud835\ude01\ud835\uddee\n\nDownload \ud835\udde6\ud835\udde5\ud835\udde7\ud835\udde0 \ud835\uddd7\ud835\uddd8\ud835\udde0 \ud835\ude01\ud835\uddf6\ud835\uddf9\ud835\uddf2\ud835\ude00 from:\n\nUSGS Earth Explorer: https://lnkd.in/dhfrySmj\n\n\ud835\udfee. \ud835\udde0\ud835\uddfc\ud835\ude00\ud835\uddee\ud835\uddf6\ud835\uddf0 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\udddf\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddd6\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddff \ud835\udde7\ud835\uddf6\ud835\uddf9\ud835\uddf2\ud835\ude00\n\nIn \ud835\udde4\ud835\uddda\ud835\udddc\ud835\udde6:\n\n\ud835\udde5\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff \u2192 \ud835\udde0\ud835\uddf6\ud835\ude00\ud835\uddf0\ud835\uddf2\ud835\uddf9\ud835\uddf9\ud835\uddee\ud835\uddfb\ud835\uddf2\ud835\uddfc\ud835\ude02\ud835\ude00 \u2192 \ud835\uddd5\ud835\ude02\ud835\uddf6\ud835\uddf9\ud835\uddf1 \ud835\udde9\ud835\uddf6\ud835\uddff\ud835\ude01\ud835\ude02\ud835\uddee\ud835\uddf9 \ud835\udde5\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff\n\nSettings:\n\n\u2022 Input layers \u2192 Select the Sentinel-2 land cover tiles\n\u2022 Keep \u201c\ud835\udde3\ud835\uddf9\ud835\uddee\ud835\uddf0\ud835\uddf2 \ud835\uddf2\ud835\uddee\ud835\uddf0\ud835\uddf5 \ud835\uddf6\ud835\uddfb\ud835\uddfd\ud835\ude02\ud835\ude01 \ud835\uddf3\ud835\uddf6\ud835\uddf9\ud835\uddf2 \ud835\uddf6\ud835\uddfb\ud835\ude01\ud835\uddfc \ud835\uddee \ud835\ude00\ud835\uddf2\ud835\uddfd\ud835\uddee\ud835\uddff\ud835\uddee\ud835\ude01\ud835\uddf2 \ud835\uddef\ud835\uddee\ud835\uddfb\ud835\uddf1\u201d unchecked\n\u2022 Enable \ud835\uddd4\ud835\uddf9\ud835\uddf9\ud835\uddfc\ud835\ude04 \ud835\uddfd\ud835\uddff\ud835\uddfc\ud835\uddf7\ud835\uddf2\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb \ud835\ude01\ud835\uddff\ud835\uddee\ud835\uddfb\ud835\ude00\ud835\uddf3\ud835\uddfc\ud835\uddff\ud835\uddfa\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb if required\n\u2022 Save output as \ud835\uddd5\ud835\uddf2\ud835\uddfb\ud835\uddf6\ud835\uddfb_\ud835\udddf\ud835\uddd6.\ud835\ude03\ud835\uddff\ud835\ude01\n\nThis creates a seamless \ud835\uddf9\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddf0\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddff \ud835\uddfa\ud835\uddfc\ud835\ude00\ud835\uddee\ud835\uddf6\ud835\uddf0.\n\n\ud835\udfef. \ud835\uddd6\ud835\uddf9\ud835\uddf6\ud835\uddfd \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\udde5\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff \ud835\ude01\ud835\uddfc \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\uddd5\ud835\uddf2\ud835\uddfb\ud835\uddf6\ud835\uddfb \ud835\uddd5\ud835\uddfc\ud835\ude02\ud835\uddfb\ud835\uddf1\ud835\uddee\ud835\uddff\ud835\ude06\n\nDownload a \ud835\uddd5\ud835\uddf2\ud835\uddfb\ud835\uddf6\ud835\uddfb \ud835\uddee\ud835\uddf1\ud835\uddfa\ud835\uddf6\ud835\uddfb\ud835\uddf6\ud835\ude00\ud835\ude01\ud835\uddff\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\ude03\ud835\uddf2 \ud835\uddef\ud835\uddfc\ud835\ude02\ud835\uddfb\ud835\uddf1\ud835\uddee\ud835\uddff\ud835\ude06 (e.g., Natural Earth or GADM).\n\nThen run:\n\n\ud835\udde5\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff \u2192 \ud835\uddd8\ud835\ude05\ud835\ude01\ud835\uddff\ud835\uddee\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb \u2192 \ud835\uddd6\ud835\uddf9\ud835\uddf6\ud835\uddfd \ud835\udde5\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff \ud835\uddef\ud835\ude06 \ud835\udde0\ud835\uddee\ud835\ude00\ud835\uddf8 \ud835\udddf\ud835\uddee\ud835\ude06\ud835\uddf2\ud835\uddff\n\nSettings:\n\n\u2022 Input raster \u2192 Land cover VRT\n\u2022 Mask layer \u2192 Benin boundary\n\u2022 Output \u2192 \ud835\uddd5\ud835\uddf2\ud835\uddfb\ud835\uddf6\ud835\uddfb_\ud835\udddf\ud835\uddd6_\ud835\uddd6\ud835\uddf9\ud835\uddf6\ud835\uddfd\ud835\uddfd\ud835\uddf2\ud835\uddf1.\ud835\ude01\ud835\uddf6\ud835\uddf3\n\n\ud835\udff0. \ud835\udde5\ud835\uddf2\ud835\uddfd\ud835\uddff\ud835\uddfc\ud835\uddf7\ud835\uddf2\ud835\uddf0\ud835\ude01 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\udde5\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\uddd4\ud835\uddf0\ud835\uddf0\ud835\ude02\ud835\uddff\ud835\uddee\ud835\ude01\ud835\uddf2 \ud835\uddd4\ud835\uddff\ud835\uddf2\ud835\uddee \ud835\uddd6\ud835\uddee\ud835\uddf9\ud835\uddf0\ud835\ude02\ud835\uddf9\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb\ud835\ude00\n\nArea calculations must be performed in **projected coordinates**.\n\nIn QGIS:\n\n\ud835\udde5\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff \u2192 \ud835\udde3\ud835\uddff\ud835\uddfc\ud835\uddf7\ud835\uddf2\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb\ud835\ude00 \u2192 \ud835\uddea\ud835\uddee\ud835\uddff\ud835\uddfd (\ud835\udde5\ud835\uddf2\ud835\uddfd\ud835\uddff\ud835\uddfc\ud835\uddf7\ud835\uddf2\ud835\uddf0\ud835\ude01)\n\nParameters:\n\n\u2022 Target CRS \u2192 \ud835\uddea\ud835\uddda\ud835\udde6\ud835\udff4\ud835\udff0 / \ud835\udde8\ud835\udde7\ud835\udde0 \ud835\udded\ud835\uddfc\ud835\uddfb\ud835\uddf2 \ud835\udfef\ud835\udfed\ud835\udde1\n\u2022 Resampling method \u2192 \ud835\udde1\ud835\uddf2\ud835\uddee\ud835\uddff\ud835\uddf2\ud835\ude00\ud835\ude01 \ud835\udde1\ud835\uddf2\ud835\uddf6\ud835\uddf4\ud835\uddf5\ud835\uddef\ud835\uddfc\ud835\ude02\ud835\uddff (critical for categorical land cover data)\n\u2022 Output \u2192 \ud835\uddd5\ud835\uddf2\ud835\uddfb\ud835\uddf6\ud835\uddfb_\ud835\udddf\ud835\uddd6_\ud835\udde8\ud835\udde7\ud835\udde0.\ud835\ude01\ud835\uddf6\ud835\uddf3\n\n\ud835\udff1. \ud835\uddd6\ud835\uddee\ud835\uddf9\ud835\uddf0\ud835\ude02\ud835\uddf9\ud835\uddee\ud835\ude01\ud835\uddf2 \ud835\uddd4\ud835\uddff\ud835\uddf2\ud835\uddee \ud835\uddfd\ud835\uddf2\ud835\uddff \ud835\udddf\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddd6\ud835\uddfc\ud835\ude03\ud835\uddf2\ud835\uddff \ud835\uddd6\ud835\uddf9\ud835\uddee\ud835\ude00\ud835\ude00\n\nOpen the \ud835\udde3\ud835\uddff\ud835\uddfc\ud835\uddf0\ud835\uddf2\ud835\ude00\ud835\ude00\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\udde7\ud835\uddfc\ud835\uddfc\ud835\uddf9\ud835\uddef\ud835\uddfc\ud835\ude05 and run:\n\n\ud835\udde5\ud835\uddee\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddff \ud835\udddf\ud835\uddee\ud835\ude06\ud835\uddf2\ud835\uddff \ud835\udde8\ud835\uddfb\ud835\uddf6\ud835\uddfe\ud835\ude02\ud835\uddf2 \ud835\udde9\ud835\uddee\ud835\uddf9\ud835\ude02\ud835\uddf2\ud835\ude00 \ud835\udde5\ud835\uddf2\ud835\uddfd\ud835\uddfc\ud835\uddff\ud835\ude01\n\nInput:\n\n\u2022 `Benin_LC_UTM.tif`\n\nThe output table provides:\n\n\u2022 Pixel value (class)\n\u2022 Pixel count\n\n\ud835\udff2. \ud835\uddd6\ud835\uddfc\ud835\uddfb\ud835\ude03\ud835\uddf2\ud835\uddff\ud835\ude01 \ud835\udde3\ud835\uddf6\ud835\ude05\ud835\uddf2\ud835\uddf9 \ud835\uddd6\ud835\uddfc\ud835\ude02\ud835\uddfb\ud835\ude01\ud835\ude00 \ud835\ude01\ud835\uddfc \ud835\uddd4\ud835\uddff\ud835\uddf2\ud835\uddee\n\nFor \ud835\udde6\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\uddf6\ud835\uddfb\ud835\uddf2\ud835\uddf9-\ud835\udfee \ud835\udfed\ud835\udfec \ud835\uddfa \ud835\uddff\ud835\uddf2\ud835\ude00\ud835\uddfc\ud835\uddf9\ud835\ude02\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb:\n\n10 m \u00d7 10 m = \ud835\udfed\ud835\udfec\ud835\udfec \ud835\uddfa\ud835\udfee \ud835\uddfd\ud835\uddf2\ud835\uddff \ud835\uddfd\ud835\uddf6\ud835\ude05\ud835\uddf2\ud835\uddf9\n\nConvert to square kilometres:\n\n100 m\u00b2 = \ud835\udfec.\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfed \ud835\uddf8\ud835\uddfa\ud835\udfee\n\nUsing the \ud835\uddd9\ud835\uddf6\ud835\uddf2\ud835\uddf9\ud835\uddf1 \ud835\uddd6\ud835\uddee\ud835\uddf9\ud835\uddf0\ud835\ude02\ud835\uddf9\ud835\uddee\ud835\ude01\ud835\uddfc\ud835\uddff:\n\n\ud835\uddd4\ud835\uddff\ud835\uddf2\ud835\uddee (\ud835\uddf8\ud835\uddfa\ud835\udfee)\n\n\"\ud835\ude24\ud835\ude30\ud835\ude36\ud835\ude2f\ud835\ude35\" * 0.0001\n\n\ud835\uddd4\ud835\uddff\ud835\uddf2\ud835\uddee (%)\n\n\"\ud835\ude08\ud835\ude33\ud835\ude26\ud835\ude22_\ud835\ude2c\ud835\ude2e2\" / \ud835\ude22\ud835\ude28\ud835\ude28\ud835\ude33\ud835\ude26\ud835\ude28\ud835\ude22\ud835\ude35\ud835\ude26(@\ud835\ude2d\ud835\ude22\ud835\ude3a\ud835\ude26\ud835\ude33,'\ud835\ude34\ud835\ude36\ud835\ude2e',\"\ud835\ude08\ud835\ude33\ud835\ude26\ud835\ude22_\ud835\ude2c\ud835\ude2e2\") * 100\n\nLast steps in the comments. \u2b07\ufe0f \n\nIf you find this post valuable, kindly consider reposting.\n\n#GIS #Geospatial #RemoteSensing #QGIS #Sentinel #ArcGIS #Mapping #Cartography #DataViz #DataAnalytics #Landsat #ESRI #USGS",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7438162502728847360/",
+    "author": {
+     "name": "Mashford Mahute",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/mashford-mahute-012487178",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACoSp04Blqq4uieNUr9-V7mHt-HqVd24dCc.jpg",
+     "followers_count": 1733
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 1484,
+     "comments": 83,
+     "shares": 157
+    },
+    "published_at": "2026-03-13T10:02:15.027Z"
+   },
+   {
+    "content": "Here is the playbook I wish I had on day one.\n\nHow to spend your first 60 minutes.\n\n\ud83d\udd39 Start a real task (5 min)\nWrite a clear prompt with context and a goal.\n\nAsk Claude to ask you questions before it answers.\nUse Opus 4.7 for anything that needs real reasoning.\n\n\ud83d\udd39 Build your core .md files (15 min)\nCreate about-me.md and a personal style guide.\n\nAdd your tone, preferences, format, and workflow.\n\nContext is what turns generic output into your output.\n\n\ud83d\udd39 Create a dedicated Project (10 min)\nOne project per active stream of work.\n\nUpload reference files. Connect the relevant folders.\n\nKeep the surrounding noise out.\n\n\ud83d\udd39 Build your folder system (15 min)\nCreate one parent folder: CLAUDE COWORK.\n\nInside it: ABOUT, TEMPLATES, PROJECTS, OUTPUTS\n\nStructure compounds. Mess taxes every prompt you write.\n\n\ud83d\udd39 Set global instructions (10 min)\nDefine the rules Claude must follow in every chat.\nLock in tone, length, format, and your hard \u201cdo nots.\u201d\n\nWrite it once\nApply it everywhere\n\n\ud83d\udd39 Add tools and automations (5 min)\nInstall the official plugins (11+ available).\n\nConnect Slack, Drive, Gmail, and Calendar.\n\nSchedule the repetitive work you keep redoing.\n\nThe people getting 10x leverage are not smarter.\n\nThey just spent 60 minutes others refused to.\n\n\ud83d\udce9 More like this \u2192 sufyanmaan.substack.com",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7452680138779181056/",
+    "author": {
+     "name": "Sufyan Maan, M.Eng",
+     "headline": "\"Knowledge has to be improved, challenged, and increased constantly, or it vanishes.\" Peter F. Drucker\n\nI believe technology magnifies human intent, and when applied by great, empathetic people, it can transform our world for the better.\n\nMy newsletter and articles speak for themselves\u2014all thanks to my dedication to writing, which has gained a loyal audience of 71,000+.\n\nAs a lifelong learner and a technology optimist, I aim to help companies by guiding teams with my customer knowledge to build loved products. I have worked in various industries, including telecommunications, e-commerce, education (eLearning), intelligent transportation, and tech startups.\n\nI hold a master's in engineering and a bachelor's in mathematics/CS; my diverse background as a writer, entrepreneur, researcher, engineer, and product manager has allowed me to develop strong analytical and leadership skills.\n\nI am passionate about technology and education charities because I believe that education can solve all problems.\n\nAs a global citizen and world traveler, I bring a unique breadth of perspective.\n\nIf you want to learn more, you can join my newsletter:\n\n\u2192 GO HERE: https://www.sufyanmaan.com/newsletter\n\nTwitter: @sufyanmaan\nMedium: @sufyanmaan\nInstagram: @sufyanmaan\nYouTube: @sufyanmaan\nTikTok:@sufyanmaan_",
+     "profile_url": "https://www.linkedin.com/in/sufyanmaan",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAMn0IkBVwLEcTDMkKnkoyup2BwAVI2nZEg.jpg",
+     "followers_count": 2436
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 129,
+     "comments": 80,
+     "shares": 0
+    },
+    "published_at": "2026-04-22T11:30:09.186Z"
+   },
+   {
+    "content": "Most people don\u2019t realise this \ud83d\udc47\n\nYou do not need better prompts.\nYou need a\u00a0better setup.\n\nIf you use ChatGPT for the same task again and again, you should not be starting from a blank chat every time.\n\nYou can create your own custom GPT in minutes.\nNo coding.\nNo technical setup.\nNo engineering background.\n\nHere is how it actually works.\n\n1. Go to GPTs \u2192 Create\nOpen ChatGPT on the web, click GPTs, then hit Create.\n\n2. Define the job\nGive it a name.\nWrite a short description.\nTell it exactly what it is responsible for and what it is not.\n\n3. Set behaviour, not prompts\nThis is where most people go wrong.\nYou define tone, structure, constraints, and decision rules.\nThis is what makes the output consistent.\n\n4. Train it lightly\nUpload reference files if needed.\nTest it with real examples.\nAdjust what it does when it gets things wrong.\n\n5. Refine over time\nClick Edit GPT and tighten the instructions as you use it.\nGood GPTs are built once and improved, not rewritten daily.\n\nThat is it.\nYou now have an assistant that behaves the same way every time.\n\nA well-built GPT does not feel clever; it feels boring and reliable. That is the point.\n\nIf you want a custom GPT built around your role, your workflows, or your business context, message me.\n\nI build these to be used, not demoed.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7407004154159591424/",
+    "author": {
+     "name": "William Gilmurray",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/williamgilmurray",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAD7mLJ4Bat0XF5N68otNlVLMwtL015Z8WEM.jpg",
+     "followers_count": 3184
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 52,
+     "comments": 4,
+     "shares": 0
+    },
+    "published_at": "2025-12-17T10:30:05.834Z"
+   }
+  ],
+  "meta": {
+   "request_id": "req_iJYtFM3MPI",
+   "api_version": "v1",
+   "has_more": true,
+   "next_cursor": "eyJvZmZzZXQiOjIwfQ"
+  }
+ }
+}

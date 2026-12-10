@@ -1,0 +1,83 @@
+job: customer-relationships-described
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: usecase-fastgen-enterprise-sales
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+  candidate_segment: usecase-fastgen-enterprise-sales
+status: partial
+execution_attempt: attempt-000042
+result:
+  coverage: 'Checked all 25 claims in the packet. The only segment-specific source is a story headline (claim 18); the story text was not read, so no interaction with this customer is documented. The items below are company-level claims that may apply to the segment, but the sources do not tie them to it. Servicing cost and stickiness are not inferred.'
+  items:
+  - item_key: rel-dedicated-experts-company-level
+    text: 'Secfix claims its automation is paired with dedicated experts, and describes itself as a platform and a CISO team in one. Mapped to dedicated personal assistance on the company wording "dedicated"; whether experts are assigned to an individual customer, and whether this applies to this segment, is not stated.'
+    answer_type: claimed
+    claim_numbers: [1, 10]
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: usecase-fastgen-enterprise-sales
+      study_version: secfix-pilot-2026-11-30
+    relationship_type: dedicated personal assistance
+    stage: not stated
+    candidate_segment: usecase-fastgen-enterprise-sales
+  - item_key: rel-guided-kickoff-to-certificate-company-level
+    text: 'Secfix claims experts guide the customer from kickoff to certificate. Mapped to personal assistance. Company-level claim; the headline claim 18 (certification in two months) names an outcome, not the guidance given, so the link to this segment is not established.'
+    answer_type: claimed
+    claim_numbers: [17, 18]
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: usecase-fastgen-enterprise-sales
+      study_version: secfix-pilot-2026-11-30
+    relationship_type: personal assistance
+    stage: during purchase and delivery (kickoff to certificate, as worded by the company)
+    candidate_segment: usecase-fastgen-enterprise-sales
+  - item_key: rel-automated-platform-company-level
+    text: 'Secfix claims it automates ISO 27001, NIS2, GDPR and more, and lists an automated checklist as a feature. Mapped to automated services. Company-level claim; whether it applies to this segment is not stated.'
+    answer_type: claimed
+    claim_numbers: [1, 4]
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: usecase-fastgen-enterprise-sales
+      study_version: secfix-pilot-2026-11-30
+    relationship_type: automated services
+    stage: not stated (during or after purchase)
+    candidate_segment: usecase-fastgen-enterprise-sales
+  - item_key: rel-demo-route-company-level
+    text: 'The homepage exposes a Book a demo route. Mapped to personal assistance as an inference only: the route exists, but the source does not say a person runs the demo.'
+    answer_type: inferred
+    claim_numbers: [2]
+    outcome_references:
+    - job: customer-segments-named
+      run_item_key: company
+      result_item_key: usecase-fastgen-enterprise-sales
+      study_version: secfix-pilot-2026-11-30
+    relationship_type: personal assistance
+    stage: before purchase
+    candidate_segment: usecase-fastgen-enterprise-sales
+claim_numbers: [1, 2, 4, 10, 17, 18]
+outcome_references:
+- job: customer-segments-named
+  run_item_key: company
+  result_item_key: usecase-fastgen-enterprise-sales
+  study_version: secfix-pilot-2026-11-30
+reasoning: 'Test: map evidenced interactions to the six relationship types, with stage and source. Claim 18 is a company-published headline that links Fastgen, certification in two months and enterprise sales; it names an outcome and no interaction, so it supports no relationship type by itself. Claims 1, 10 and 17 give company wording for expert support; claims 1 and 4 give automated services; claim 2 gives a demo route (inferred only). All are company assertions. Self-service, communities and co-creation have no evidence, so they are not listed; absence of evidence is not proof they do not exist. Status is partial because the story text was not read and no segment-specific interaction is documented.'
+limits:
+- Every item is a Secfix assertion read from its own website; none is observed or reported by others.
+- The Fastgen story rests on a headline only; the claimed two months is a company assertion and says nothing about how Fastgen was served.
+- Company-level claims are listed because the sources do not tie them to this customer; applicability is unconfirmed.
+- Self-service use, communities and co-creation are not evidenced either way.
+- Pricing page was inaccessible; no servicing cost or stickiness is inferred.
+research_requests:
+- missing_fact: Full Fastgen story text, showing which interactions (expert guidance, support, tooling) Fastgen received before, during and after purchase
+  source_sought: the Fastgen story page and any customer-side statement
+  affected_decision: which relationship types are documented for this use case
+  stop_condition: story text read, or documented absence
+- missing_fact: Whether the demo is run by a person and who the dedicated experts are assigned to
+  source_sought: demo booking flow and expert team descriptions
+  affected_decision: whether the personal assistance and dedicated personal assistance mappings hold
+  stop_condition: wording read, or documented absence

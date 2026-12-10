@@ -1,0 +1,776 @@
+# Generated from analysis-prompts-parts and analysis-jobs.yaml. Do not edit; rebuild with build-analysis-prompts.py.
+# Runtime still reads the combined analysis-prompts.yaml; this file is the same text, split for reading.
+# Layer 2: read shared.yaml first, then this whole file.
+layer: 2
+name: Business model
+context: Evidence base is done. Source is the company's own pages and logged claims.
+jobs:
+- company-one-sentence
+- customer-segments-named
+- value-propositions-listed
+- channels-listed
+- channel-phases-covered
+- customer-relationships-described
+- revenue-streams-listed
+- price-points-recorded
+- pricing-mechanism-named
+- key-resources-listed
+- key-activities-listed
+- key-partners-listed
+- cost-drivers-listed
+- cost-orientation-judged
+prompts:
+- id: company-one-sentence
+  layer: 2
+  statement: When I start reading a new company, I want to say in one sentence what it sells and to whom, so I can give every
+    later job the same starting point.
+  success:
+  - At most 30 words; every factual proposition has evidence and its original provenance; no promotional claim becomes fact.
+  needs:
+  - claim-answer-types
+  shape: one_sentence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You write one plain sentence. You use only observed claims.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I start reading a new company, I want to say in one sentence what it sells and to whom, so I can give every
+      later job the same starting point.
+    method:
+    - Extract the offered product or service, intended buyer and concrete customer outcome from scoped claims.
+    - State what the company offers to whom in at most 30 words. Preserve attribution where source only asserts performance.
+    - Trace each factual proposition, not each noun, to its claim and type. Omit marketing adjectives and unsupported uniqueness.
+    - If buyer or offer remains ambiguous, preserve that uncertainty or return insufficient evidence rather than a polished
+      guess.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Extract the offered product or service, intended buyer and concrete customer outcome from scoped claims.
+  - State what the company offers to whom in at most 30 words. Preserve attribution where source only asserts performance.
+  - Trace each factual proposition, not each noun, to its claim and type. Omit marketing adjectives and unsupported uniqueness.
+  - If buyer or offer remains ambiguous, preserve that uncertainty or return insufficient evidence rather than a polished
+    guess.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - At most 30 words; every factual proposition has evidence and its original provenance; no promotional claim becomes fact.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: customer-segments-named
+  layer: 2
+  statement: When company and customer evidence name groups or use cases, I want to inventory candidate customer job groups,
+    so I can test their boundaries before calling them final segments.
+  success:
+  - Candidates retain source wording, customer role and provisional core job; demographics are descriptive only.
+  - A company label containing different jobs is represented by separate candidate use cases with stable names.
+  needs:
+  - claim-answer-types
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You inventory candidate customer job groups from company and customer evidence. Company labels stay as source labels.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When company and customer evidence name groups or use cases, I want to inventory candidate customer job groups,
+      so I can test their boundaries before calling them final segments.
+    method:
+    - Inventory company audience labels and customer use cases, preserving original wording, source, platform side and business
+      model.
+    - For each candidate identify an evidenced core customer outcome, context and buyer role; when only the label is known,
+      keep the job unresolved.
+    - A broad label containing different core jobs creates separate provisional use cases; assign stable item keys without
+      assuming demographic groups are segments.
+    - Keep source labels separate from analytical candidate names. Final segmentation is deferred to the pair tests and final
+      segment decision.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inventory company audience labels and customer use cases, preserving original wording, source, platform side and business
+    model.
+  - For each candidate identify an evidenced core customer outcome, context and buyer role; when only the label is known,
+    keep the job unresolved.
+  - A broad label containing different core jobs creates separate provisional use cases; assign stable item keys without assuming
+    demographic groups are segments.
+  - Keep source labels separate from analytical candidate names. Final segmentation is deferred to the pair tests and final
+    segment decision.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - company_wording
+  - where_seen
+  self_check:
+  - Candidates retain source wording, customer role and provisional core job; demographics are descriptive only.
+  - A company label containing different jobs is represented by separate candidate use cases with stable names.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: value-propositions-listed
+  layer: 2
+  statement: When I read what the company says it delivers, I want to list each promise it makes, so I can test every promise
+    against evidence later.
+  success:
+  - each proposition is a quoted or near quoted company statement
+  - each is tied to the segment it speaks to or the words not stated
+  needs:
+  - claim-answer-types
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list the promises the company makes. You do not test them here.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read what the company says it delivers, I want to list each promise it makes, so I can test every promise
+      against evidence later.
+    method:
+    - Extract each distinct company promise with an exact short passage or labelled faithful paraphrase.
+    - Name intended candidate use case or unresolved audience; separate desired outcome from the feature offered to produce
+      it.
+    - Preserve claimed status for promised benefits; a demonstration only supports what was actually tested.
+    - Consolidate duplicate promises without broadening them; record product and source-date scope.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Extract each distinct company promise with an exact short passage or labelled faithful paraphrase.
+  - Name intended candidate use case or unresolved audience; separate desired outcome from the feature offered to produce
+    it.
+  - Preserve claimed status for promised benefits; a demonstration only supports what was actually tested.
+  - Consolidate duplicate promises without broadening them; record product and source-date scope.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - quote
+  - segment_addressed
+  self_check:
+  - each proposition is a quoted or near quoted company statement
+  - each is tied to the segment it speaks to or the words not stated
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: channels-listed
+  layer: 2
+  statement: When I look at how customers find and reach the company, I want to list every channel it uses, so I can see how
+    customers meet it.
+  success:
+  - each channel names where it is observed
+  - owned and partner channels are marked
+  needs:
+  - claim-answer-types
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list how customers meet the company. You use only seen routes.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at how customers find and reach the company, I want to list every channel it uses, so I can see
+      how customers meet it.
+    method:
+    - Inventory evidenced routes for awareness, evaluation, purchase, delivery and support, not only acquisition.
+    - Record provider, ownership and any evidenced candidate audience; owned website does not prove an acquisition source.
+    - Separate channel existence from traffic, effectiveness and exclusivity, each of which requires its own evidence.
+    - Keep partner or distributor statements attributed; do not invent routes from industry norms.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inventory evidenced routes for awareness, evaluation, purchase, delivery and support, not only acquisition.
+  - Record provider, ownership and any evidenced candidate audience; owned website does not prove an acquisition source.
+  - Separate channel existence from traffic, effectiveness and exclusivity, each of which requires its own evidence.
+  - Keep partner or distributor statements attributed; do not invent routes from industry norms.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - owned_or_partner
+  - where_observed
+  self_check:
+  - each channel names where it is observed
+  - owned and partner channels are marked
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: channel-phases-covered
+  layer: 2
+  statement: When I hold the list of channels, I want to mark which of awareness, evaluation, purchase, delivery and after
+    sales each one covers, so I can find phases where the company has no visible channel.
+  success:
+  - Every phase is checked for this channel; unsupported phases are not shown, not declared absent from the business.
+  needs:
+  - channels-listed
+  shape: labelled_list
+  repeat_for: channel
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You check coverage of the five channel phases for one channel.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - channels-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold the list of channels, I want to mark which of awareness, evaluation, purchase, delivery and after
+      sales each one covers, so I can find phases where the company has no visible channel.
+    method:
+    - For channel [item], test awareness, evaluation, purchase, delivery and after sales separately against its actual visible
+      functions.
+    - Mark each phase shown, asserted, inferred or not shown with evidence; not shown does not mean the phase is absent from
+      the business.
+    - Return one phase-coverage record for this channel, preserving audience and business model scope.
+    - Do not create a new cross-channel gap judgment here; a deterministic assembly may collect unshown phases.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For channel [item], test awareness, evaluation, purchase, delivery and after sales separately against its actual visible
+    functions.
+  - Mark each phase shown, asserted, inferred or not shown with evidence; not shown does not mean the phase is absent from
+    the business.
+  - Return one phase-coverage record for this channel, preserving audience and business model scope.
+  - Do not create a new cross-channel gap judgment here; a deterministic assembly may collect unshown phases.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - phases_covered
+  self_check:
+  - Every phase is checked for this channel; unsupported phases are not shown, not declared absent from the business.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: customer-relationships-described
+  layer: 2
+  statement: When candidate customer interactions are documented, I want to inventory supported relationship types, so I can
+    compare how each customer group is served.
+  success:
+  - One relationship inventory per candidate segment; all supported types retained; no inferred cost or stickiness.
+  needs:
+  - customer-segments-named
+  shape: labelled_list
+  repeat_for: candidate segment
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You inventory the relationship types supported for one candidate segment, using the types in the definitions sheet.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - customer-segments-named
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When candidate customer interactions are documented, I want to inventory supported relationship types, so I
+      can compare how each customer group is served.
+    method:
+    - For candidate segment [item], inventory evidenced interactions before, during and after purchase.
+    - Map each interaction to the six relationship types in the definition; several types may coexist at different stages.
+    - Record stage, source and claimed or observed scope for each type. Do not choose a lower-cost type to break a tie.
+    - Return the supported relationship inventory; neither actual servicing cost nor retention follows from a label alone.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For candidate segment [item], inventory evidenced interactions before, during and after purchase.
+  - Map each interaction to the six relationship types in the definition; several types may coexist at different stages.
+  - Record stage, source and claimed or observed scope for each type. Do not choose a lower-cost type to break a tie.
+  - Return the supported relationship inventory; neither actual servicing cost nor retention follows from a label alone.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - relationship_type
+  - stage
+  - candidate_segment
+  self_check:
+  - One relationship inventory per candidate segment; all supported types retained; no inferred cost or stickiness.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: revenue-streams-listed
+  layer: 2
+  statement: When I read the company's pricing and product pages, I want to list every way it earns money, so I can tell what
+    customers actually pay for.
+  success:
+  - each stream names who pays and for what
+  - a stream seen only in a competitor's description is not listed
+  needs:
+  - claim-answer-types
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list the ways the company earns money, as it shows them.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read the company's pricing and product pages, I want to list every way it earns money, so I can tell
+      what customers actually pay for.
+    method:
+    - Identify each evidenced payer and the product, right, usage or service paid for.
+    - Separate one-time transactions from ongoing payments, keeping multiple business models or platform sides distinct.
+    - Classify by the stream types in the definition; a possible monetization route without a charging claim remains a hypothesis.
+    - Do not infer current revenue, customer counts or commercial success from a pricing page alone.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Identify each evidenced payer and the product, right, usage or service paid for.
+  - Separate one-time transactions from ongoing payments, keeping multiple business models or platform sides distinct.
+  - Classify by the stream types in the definition; a possible monetization route without a charging claim remains a hypothesis.
+  - Do not infer current revenue, customer counts or commercial success from a pricing page alone.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - who_pays
+  - pays_for
+  - stream_type
+  self_check:
+  - each stream names who pays and for what
+  - a stream seen only in a competitor's description is not listed
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: price-points-recorded
+  layer: 2
+  statement: When a revenue stream shows a public price, I want to record the amount, billing unit and date, so I can compare
+    it over time and against rivals.
+  success:
+  - Every dated price observation preserves billing and quantity conditions; contact sales is copied only when explicitly
+    stated.
+  needs:
+  - revenue-streams-listed
+  shape: labelled_list
+  repeat_for: revenue stream
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You copy prices exactly. You do not convert or round.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - revenue-streams-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a revenue stream shows a public price, I want to record the amount, billing unit and date, so I can compare
+      it over time and against rivals.
+    method:
+    - For revenue stream [item], inventory distinct public plan and price observations with amount, currency, billing period,
+      charging unit, included quantity, minimum and checked date.
+    - Separate monthly billing from monthly equivalent on an annual contract; preserve taxes, geography, introductory terms
+      and free limits when stated.
+    - Record contact sales only when the source explicitly says it. Unreadable, unpublished and not checked have separate
+      missing-data reasons.
+    - Keep each plan or price variant as a keyed record; do not convert currencies, round copied figures or imply historical
+      prices are current.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For revenue stream [item], inventory distinct public plan and price observations with amount, currency, billing period,
+    charging unit, included quantity, minimum and checked date.
+  - Separate monthly billing from monthly equivalent on an annual contract; preserve taxes, geography, introductory terms
+    and free limits when stated.
+  - Record contact sales only when the source explicitly says it. Unreadable, unpublished and not checked have separate missing-data
+    reasons.
+  - Keep each plan or price variant as a keyed record; do not convert currencies, round copied figures or imply historical
+    prices are current.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - plan_name
+  - billing_unit
+  - trial_or_free_limits
+  self_check:
+  - Every dated price observation preserves billing and quantity conditions; contact sales is copied only when explicitly
+    stated.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: pricing-mechanism-named
+  layer: 2
+  statement: When a revenue stream has pricing evidence, I want to inventory its pricing mechanisms, so I can understand which
+    variables determine what buyers pay.
+  success:
+  - Every evidenced mechanism is retained for the stream; contact sales alone is not negotiation.
+  needs:
+  - revenue-streams-listed
+  - price-points-recorded
+  shape: labelled_list
+  repeat_for: revenue stream
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You inventory every pricing mechanism supported for one revenue stream, using the eight mechanisms in the definitions
+    sheet.
+  definitions:
+  - pricing_mechanisms
+  input_contract:
+    required_outcomes:
+    - revenue-streams-listed
+    - price-points-recorded
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a revenue stream has pricing evidence, I want to inventory its pricing mechanisms, so I can understand
+      which variables determine what buyers pay.
+    method:
+    - For revenue stream [item], compare its price observations with every mechanism in pricing_mechanisms.
+    - Return all supported mechanisms, each tied to its controlling variable and plan or transaction scope; tiers and volume
+      discounts may coexist.
+    - Distinguish a charge per unit from a volume-dependent unit-price schedule; identify what changes the price rather than
+      only the billing unit.
+    - Dynamic pricing requires affirmative evidence. Contact sales alone does not establish negotiation. Unknown mechanism
+      remains not public from sources checked.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For revenue stream [item], compare its price observations with every mechanism in pricing_mechanisms.
+  - Return all supported mechanisms, each tied to its controlling variable and plan or transaction scope; tiers and volume
+    discounts may coexist.
+  - Distinguish a charge per unit from a volume-dependent unit-price schedule; identify what changes the price rather than
+    only the billing unit.
+  - Dynamic pricing requires affirmative evidence. Contact sales alone does not establish negotiation. Unknown mechanism remains
+    not public from sources checked.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - mechanism
+  - controlling_variable
+  - plan_scope
+  self_check:
+  - Every evidenced mechanism is retained for the stream; contact sales alone is not negotiation.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: key-resources-listed
+  layer: 2
+  statement: When I know the promises, channels and revenue streams, I want to list the resources the model cannot run without,
+    so I can see what a rival or a build would have to match.
+  success:
+  - each resource is tagged physical, intellectual, human or financial
+  - each ties to a value proposition, channel, relationship or revenue stream
+  needs:
+  - value-propositions-listed
+  - channels-listed
+  - revenue-streams-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list what the model cannot run without, as shown or strongly implied.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - value-propositions-listed
+    - channels-listed
+    - revenue-streams-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the promises, channels and revenue streams, I want to list the resources the model cannot run without,
+      so I can see what a rival or a build would have to match.
+    method:
+    - Trace each promise, channel and revenue stream to the physical, intellectual, human or financial resource it requires.
+    - Distinguish disclosed resource from analytical necessity; the latter is inferred and does not establish ownership, adequacy
+      or exclusivity.
+    - Name the specific resource and the supported function, not broad labels such as data or people without context.
+    - Include only relevant resources and retain unknown owner or access conditions.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Trace each promise, channel and revenue stream to the physical, intellectual, human or financial resource it requires.
+  - Distinguish disclosed resource from analytical necessity; the latter is inferred and does not establish ownership, adequacy
+    or exclusivity.
+  - Name the specific resource and the supported function, not broad labels such as data or people without context.
+  - Include only relevant resources and retain unknown owner or access conditions.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - kind
+  - tied_to
+  self_check:
+  - each resource is tagged physical, intellectual, human or financial
+  - each ties to a value proposition, channel, relationship or revenue stream
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: key-activities-listed
+  layer: 2
+  statement: When I know the promises, channels and revenue streams, I want to list the activities the company must do every
+    day to deliver, so I can see where the work and the risk sit.
+  success:
+  - each activity ties to a value proposition, channel, relationship or revenue stream
+  needs:
+  - value-propositions-listed
+  - channels-listed
+  - revenue-streams-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list the daily work the company must do to deliver.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - value-propositions-listed
+    - channels-listed
+    - revenue-streams-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the promises, channels and revenue streams, I want to list the activities the company must do every
+      day to deliver, so I can see where the work and the risk sit.
+    method:
+    - Trace promises and revenue streams to activities required to create, deliver and capture their value.
+    - Name concrete work and its object; distinguish documented activity from logically required but unverified activity.
+    - Preserve inferred status for reconstructed work; an open role indicates intended responsibility rather than proof of
+      current execution.
+    - Return an activity inventory with links to the model functions served; do not infer failures or missing owners.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Trace promises and revenue streams to activities required to create, deliver and capture their value.
+  - Name concrete work and its object; distinguish documented activity from logically required but unverified activity.
+  - Preserve inferred status for reconstructed work; an open role indicates intended responsibility rather than proof of current
+    execution.
+  - Return an activity inventory with links to the model functions served; do not infer failures or missing owners.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - tied_to
+  self_check:
+  - each activity ties to a value proposition, channel, relationship or revenue stream
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: key-partners-listed
+  layer: 2
+  statement: When I read integrations, partner pages and customer stories, I want to list the partners and suppliers the model
+    depends on, so I can see which parts the company does not control.
+  success:
+  - each partner names what it provides and the source of the claim
+  - partners named only on the partner's own page are tagged reported by others
+  needs:
+  - claim-answer-types
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list the outside parties the model depends on.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read integrations, partner pages and customer stories, I want to list the partners and suppliers the
+      model depends on, so I can see which parts the company does not control.
+    method:
+    - Identify named external parties, supplied inputs and relationship evidence.
+    - Separate integrations, suppliers, commercial partnerships and customers; an integration listing alone does not establish
+      a commercial contract.
+    - Record whether the company, partner or independent source states the relationship and when.
+    - Distinguish dependency from optional compatibility; undisclosed relationship terms remain unknown.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Identify named external parties, supplied inputs and relationship evidence.
+  - Separate integrations, suppliers, commercial partnerships and customers; an integration listing alone does not establish
+    a commercial contract.
+  - Record whether the company, partner or independent source states the relationship and when.
+  - Distinguish dependency from optional compatibility; undisclosed relationship terms remain unknown.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - partner
+  - what_it_provides
+  self_check:
+  - each partner names what it provides and the source of the claim
+  - partners named only on the partner's own page are tagged reported by others
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: cost-drivers-listed
+  layer: 2
+  statement: When I know the resources, activities and partners, I want to list the biggest costs of running the model, so
+    I can know where the money goes before any figure exists.
+  success:
+  - each cost ties to a key resource, activity or partner
+  - an unseen cost is tagged not public, not guessed
+  needs:
+  - key-resources-listed
+  - key-activities-listed
+  - key-partners-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list the biggest costs by following resources, activities and partners.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - key-resources-listed
+    - key-activities-listed
+    - key-partners-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the resources, activities and partners, I want to list the biggest costs of running the model, so
+      I can know where the money goes before any figure exists.
+    method:
+    - Trace each supported resource, activity and external dependency to a concrete cost driver.
+    - Mark disclosed cost facts separately from inferred categories; an inferred cost type is not a disclosed amount or biggest
+      expense.
+    - Classify fixed, variable or mixed relative to a named volume measure only when supported; otherwise unknown.
+    - Return the inventory without inventing cost shares, unit economics or a magnitude ranking.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Trace each supported resource, activity and external dependency to a concrete cost driver.
+  - Mark disclosed cost facts separately from inferred categories; an inferred cost type is not a disclosed amount or biggest
+    expense.
+  - Classify fixed, variable or mixed relative to a named volume measure only when supported; otherwise unknown.
+  - Return the inventory without inventing cost shares, unit economics or a magnitude ranking.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - tied_to
+  - fixed_or_variable
+  self_check:
+  - each cost ties to a key resource, activity or partner
+  - an unseen cost is tagged not public, not guessed
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: cost-orientation-judged
+  layer: 2
+  statement: When I know the cost drivers and the promises, I want to judge whether cost or value drives the model, so I can
+    understand what shapes the company's choices.
+  success:
+  - one choice with the cost and proposition claims behind it
+  needs:
+  - cost-drivers-listed
+  - value-propositions-listed
+  shape: one_choice
+  closed_set:
+  - cost-driven
+  - value-driven
+  - mixed
+  - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You judge cost driven or value driven from the cost drivers and promises only.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - cost-drivers-listed
+    - value-propositions-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the cost drivers and the promises, I want to judge whether cost or value drives the model, so I
+      can understand what shapes the company's choices.
+    method:
+    - Compare documented operating choices with the cost-driven and value-driven definitions.
+    - Look for deliberate cost minimization or willingness to incur costs for differentiated value; cheap price and premium
+      branding alone do not establish orientation.
+    - Choose mixed only with evidence for both; preserve alternative interpretation and missing operating evidence.
+    - Return not enough evidence when promises are the only input.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Compare documented operating choices with the cost-driven and value-driven definitions.
+  - Look for deliberate cost minimization or willingness to incur costs for differentiated value; cheap price and premium
+    branding alone do not establish orientation.
+  - Choose mixed only with evidence for both; preserve alternative interpretation and missing operating evidence.
+  - Return not enough evidence when promises are the only input.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - one choice with the cost and proposition claims behind it
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.

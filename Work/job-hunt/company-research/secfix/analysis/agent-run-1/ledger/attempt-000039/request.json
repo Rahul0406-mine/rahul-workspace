@@ -1,0 +1,29 @@
+{
+  "id": "attempt-000039",
+  "kind": "analysis",
+  "name": "customer-relationships-described for usecase-mid-market-one-control-set",
+  "started_at": "2026-11-30T20:41:18",
+  "executor": "Claude Sonnet 5.5 sub-agent worker",
+  "retry_of": null,
+  "prompt": {
+    "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/customer-relationships-described__usecase-mid-market-one-control-set.yaml",
+    "snapshot": "prompt.snapshot",
+    "sha256": "5f4a80bad55d7715e13c8eaf6d5ec00fee0509645a4341c8cab063745eb85886",
+    "bytes": 45756
+  },
+  "inputs": [
+    {
+      "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/claims.yaml",
+      "snapshot": "inputs/001-claims.yaml",
+      "sha256": "d06e5fc4b37bc51831748c438031d270dbc0ed8fe28253333ee03a07ad1a236a",
+      "bytes": 16545
+    },
+    {
+      "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/outcomes.yaml",
+      "snapshot": "inputs/002-outcomes.yaml",
+      "sha256": "197c99a35e3a8b5e6d02422c7f204d215a03c1a21f6b9db8a940bda0720ea14f",
+      "bytes": 109979
+    }
+  ],
+  "recording_rule": "Snapshot created before execution; finish must preserve the actual response without replacing it with corrected output."
+}

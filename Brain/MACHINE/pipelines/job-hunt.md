@@ -18,6 +18,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 **Upstream:** none
 
 **Reads (inputs):**
+- `.claude/checklists/research-queries.yaml` (required, from Rahul and Claude): Research query library
 - `.claude/checklists/company-study-recommended-final.yaml` (required, from recommended final study): Study contract
 - `Work/job-hunt/company-research/<company>/opportunity.yaml` (required, from recommended final study): Company opportunity
 - `Work/job-hunt/company-research/<company>/research.md` (optional, from recommended final study): Existing research
@@ -28,6 +29,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 
 **Tools:**
 - .machine/scripts/check-company-study-recommended.py
+- .machine/scripts/check-research-queries.py
 
 **Templates:**
 - .claude/templates/company-study-recommended-final.template.yaml
@@ -38,11 +40,11 @@ Run order: company-research-recommended-final > positioning > radar > company-an
    - reads: `.claude/checklists/company-study-recommended-final.yaml`
    - writes: `Work/job-hunt/company-research/<company>/recommended-final/<run>/run-manifest.yaml`, `Work/job-hunt/company-research/<company>/recommended-final/<run>/progress.yaml`
    - check: Initial run created only once; research returns reuse the explicit run without overwriting files or resetting evidence.
-2. **Plan coverage and decision-changing unknowns** (main session)
-   - does: Use seven contract coverage areas and five reference models to write questions before extensive reading. Include business economics, founder priorities, product, buyers, company stage, systems, competitors and role.
-   - reads: `.claude/checklists/company-study-recommended-final.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/recommended-final/<run>/questions.yaml`
-   - check: Question ledger names decision affected and likely sources; irrelevant areas justified.
+2. **Run the fixed query library** (main session)
+   - does: Run every slot of the library for this company, layer 1 first, then layer 2. Fill only the placeholders; no invented questions or queries. Main queries, then backups by slot type in order, then at most two custom queries, then a stop reason. Log every link in research-links.yaml.
+   - reads: `.claude/checklists/research-queries.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/research-links.yaml`
+   - check: python3 .machine/scripts/check-research-queries.py <company> passes.
 3. **Read company, founder and product evidence** (main session)
    - does: Inspect owning sources and dated founder statements, pricing, docs, public product experience, leadership and entity relationships. Separate offer from use and funding from business performance.
    - reads: `.claude/checklists/company-study-recommended-final.yaml`
@@ -59,7 +61,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
    - writes: `Work/job-hunt/company-research/<company>/recommended-final/<run>/competitors.yaml`
    - check: Comparison includes relevance, buyer criteria, source for every cell, interested comparisons and explicit unavailable evidence.
 6. **Audit gaps and retry targeted research** (main session)
-   - does: Reconcile conflicting dates and claims. Prioritize unknowns that could change business understanding or problem selection. Run distinct targeted source routes, log exact attempts and new learning. Stop unavailable routes with explicit decision consequences.
+   - does: Reconcile conflicting dates and claims. Prioritize unknowns that could change business understanding or problem selection. The library backups and at most two custom queries per slot are the retries; log exact attempts and new learning, then re-run the query gate. Stop unavailable routes with explicit decision consequences.
    - reads: `.claude/checklists/company-study-recommended-final.yaml`
    - writes: nothing
    - check: No absence inference from search counts; every important question answered, bounded or explicitly unresolved.
@@ -381,6 +383,8 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 **Reads (inputs):**
 - `.claude/checklists/company-study.yaml` (required, from Rahul and Claude): Study contract
 - `Work/job-hunt/company-research/<company>/opportunity.yaml` (required, from qualify-lead): Qualified lead
+- `.claude/checklists/research-queries.yaml` (required, from Rahul and Claude): Research query library
+- `.claude/checklists/execution-economy.yaml` (required, from Rahul and Claude): Execution economy rules
 - `.claude/docs/human-truth.md` (required, from Rahul): Evidence tiers
 
 **Skills:**
@@ -388,6 +392,10 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 
 **Tools:**
 - .machine/scripts/check-company-study.py
+- .machine/scripts/check-research-queries.py
+- .machine/scripts/prepare-analysis-claims.py
+- .machine/scripts/analysis-execution-log.py
+- .machine/scripts/excerpt-source.py
 
 **Templates:**
 - .claude/templates/company-study.template.yaml
@@ -398,47 +406,52 @@ Run order: company-research-recommended-final > positioning > radar > company-an
    - reads: `.claude/checklists/company-study.yaml`, `Work/job-hunt/company-research/<company>/opportunity.yaml`
    - writes: `Work/job-hunt/company-research/<company>/study/manifest.yaml`
    - check: One study folder per company; a return reuses it and overwrites nothing.
-2. **Plan the questions** (main session)
-   - does: Use the coverage areas to write questions before reading: what, why it matters, decision it could change, likely source.
-   - reads: `.claude/checklists/company-study.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/study/questions.yaml`
-   - check: Every question names a decision it could change.
+2. **Run the fixed query library** (main session)
+   - does: Run every slot of the library for this company, layer 1 first, then layer 2. Fill only the placeholders; no invented questions or queries. Main queries, then backups by slot type in order, then at most two custom queries, then a stop reason. Log every link in research-links.yaml. Cost and logging rules from execution-economy.yaml, applying these. Split the slots across at most four fresh workers given a written brief, never forks of this chat; every search or fetch goes through analysis-execution-log.py start and finish, result cap 8,000 characters, raw response saved to disk and read back only with excerpt-source.py; workers return at most thirty lines and stop at 120,000 tokens of context. The main session merges the part files.
+   - reads: `.claude/checklists/research-queries.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/research-links.yaml`
+   - check: python3 .machine/scripts/check-research-queries.py <company> passes.
 3. **Read the owning sources** (main session)
    - does: Employer board and application page, product pages, pricing, docs, founder posts, customer stories, funding news, team pages. Save the posting snapshot. Log each claim with source, date and evidence type.
    - reads: `.claude/checklists/company-study.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/study/claims.yaml`, `Work/job-hunt/company-research/<company>/study/posting-snapshot.md`
-   - check: Every claim has source, date, evidence type and retrieval state.
+   - writes: `Work/job-hunt/company-research/<company>/analysis/claim-candidates.yaml`, `Work/job-hunt/company-research/<company>/study/posting-snapshot.md`
+   - check: Every claim has source, date, evidence type and retrieval state. Claims are written only as numbered candidates; the old study claims file is generated, never hand written.
 4. **Check public filings** (main session)
    - does: First establish the legal entity, country and status: listed, private or subsidiary of a group. Then follow the filings protocol in the study contract: listed companies, pull the annual report, interim report, offering document and earnings material for the country; private companies, check the country register and any exempt offering filings. Log each figure as a dated, sourced claim with entity, metric, definition, period end, filing date, currency and whether it is consolidated with a parent. Scripted countries are fetched by script; manual countries are listed for Rahul to download by hand.
    - reads: `.claude/checklists/company-study.yaml`, `Brain/MACHINE/knowledge/public-filings-study-guide.md`
-   - writes: `Work/job-hunt/company-research/<company>/study/filings.yaml`, `Work/job-hunt/company-research/<company>/study/claims.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/study/filings.yaml`, `Work/job-hunt/company-research/<company>/analysis/claim-candidates.yaml`
    - check: Entity and status recorded. Every figure has source, filing date and period. If nothing usable exists, the line reads "not publicly available from the sources checked", never "no financials".
 5. **Discover and read competitors** (main session)
    - does: Follow the competitor protocol: find by buyer job, open each competitor own pages, compare offer, buyer, pricing, proof and channel. Maintain the broad long list and product-gap inventory using the contract discovery routes. Separate product similarity from unconfirmed company-stage parity; record customer, vendor and rival interests.
    - reads: `.claude/checklists/company-study.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/study/competitors.yaml`, `Work/job-hunt/company-research/<company>/vertical-research/sources.yaml`, `Work/job-hunt/company-research/<company>/vertical-research/claims.yaml`, `Work/job-hunt/company-research/<company>/vertical-research/findings.yaml`, `Work/job-hunt/company-research/<company>/vertical-research/competitors-long-list.yaml`, `Work/job-hunt/company-research/<company>/vertical-research/product-gaps.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/study/competitors.yaml`, `Work/job-hunt/company-research/<company>/vertical-research/sources.yaml`, `Work/job-hunt/company-research/<company>/analysis/claim-candidates.yaml`, `Work/job-hunt/company-research/<company>/vertical-research/findings.yaml`, `Work/job-hunt/company-research/<company>/vertical-research/competitors-long-list.yaml`, `Work/job-hunt/company-research/<company>/vertical-research/product-gaps.yaml`
    - check: Every cell has a source and a retrieval state; unopened competitors are marked snippet only.
 6. **Audit gaps and retry** (main session)
-   - does: Rank unknowns by the decision they could change. Retry each with a different route, at most two rounds. Write stop reasons.
+   - does: Rank unknowns by the decision they could change. The library backups and two custom queries per slot are the retries; write stop reasons. Re-run the query gate.
    - reads: `.claude/checklists/company-study.yaml`
    - writes: nothing
-   - check: No absence claim without two logged searches.
-7. **Write the dossier and run the gate** (main session)
+   - check: No absence claim without the slot main query and every backup logged; check-research-queries.py passes.
+7. **Prepare the numbered analysis claim log** (main session)
+   - does: Extract atomic candidate claims from saved opened source passages into analysis/claim-candidates.yaml with exact quotations, checked and publication dates, entity scope and source paths. Preserve historical hand written study claim files; the script refuses to overwrite one, so a company with an old hand written file keeps it, the legacy view goes to study/claims-numbered-view.yaml and the manifest claims entry is changed to that path. Run python3 .machine/scripts/prepare-analysis-claims.py --candidates Work/job-hunt/company-research/<company>/analysis/claim-candidates.yaml --research-log Work/job-hunt/company-research/<company>/research-links.yaml --output Work/job-hunt/company-research/<company>/claims.yaml --mode production --legacy-view Work/job-hunt/company-research/<company>/study/claims.yaml (a new study), or study/claims-numbered-view.yaml when an old hand written claims file exists. The numbered claims file is the only evidence system; the legacy view exists so the older study checker keeps working. A failed fixed research gate blocks production preparation.
+   - reads: `.claude/checklists/analysis-runtime.yaml`, `Work/job-hunt/company-research/<company>/research-links.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/analysis/claim-candidates.yaml`, `Work/job-hunt/company-research/<company>/claims.yaml`, `Work/job-hunt/company-research/<company>/study/claims.yaml`, `Work/job-hunt/company-research/<company>/study/claims-numbered-view.yaml`
+   - check: Every numbered claim matches its saved quotation and source hash; claim numbers remain stable; fixed research gate passes.
+8. **Write the dossier and run the gate** (main session)
    - does: Write dossier.md as a supporting section and research.yaml. Consolidate the findings into Work/job-hunt/master_docs/<company>.md with sources, gaps and current review status. Fill the research gate items in gate.yaml.
    - reads: `.claude/checklists/company-study.yaml`
    - writes: `Work/job-hunt/company-research/<company>/study/dossier.md`, `Work/job-hunt/master_docs/<company>.md`, `Work/job-hunt/company-research/<company>/study/research.yaml`, `Work/job-hunt/company-research/<company>/study/gate.yaml`
    - check: No fail and no untouched item in the research gate.
-8. **Independent review and handoff** (main session)
+9. **Independent review and handoff** (main session)
    - does: A fresh reviewer agent checks the dossier against the contract. Fix findings in new files, re-review. Set the research verdict in the manifest, update the master document review status and run the checker.
    - reads: `.claude/checklists/company-study.yaml`
    - writes: `Work/job-hunt/company-research/<company>/study/review-research.yaml`, `Work/job-hunt/company-research/<company>/study/manifest.yaml`
    - check: python3 .machine/scripts/check-company-study.py <manifest> --stage analysis passes.
 
-**Output:** [{"path": "Work/job-hunt/master_docs/<company>.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/filings.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/manifest.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/claims.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/competitors.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/dossier.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/research.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/gate.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/sources.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/claims.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/findings.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/competitors-long-list.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/product-gaps.yaml", "format": "yaml"}]
+**Output:** [{"path": "Work/job-hunt/master_docs/<company>.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/filings.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/manifest.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/claims.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/claims-numbered-view.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/competitors.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/dossier.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/research.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/gate.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/sources.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/findings.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/competitors-long-list.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/product-gaps.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/claims.yaml", "format": "yaml"}]
 
 **Approval:** Internal study only. Nothing is sent, posted, applied or contacted; Rahul sends anything that reaches a person.
 
-**Done when:** Dossier, claims, competitors and gate exist, the reviewer passed, and the research verdict is ready for next stage or bounded research case.
+**Done when:** Dossier, claims, competitors and gate exist, the reviewer passed, and the research verdict is ready for next stage or bounded research case. The numbered analysis claims file is prepared and source-checked in production mode.
 
 ## company-analysis
 
@@ -452,63 +465,60 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 - `.claude/checklists/company-study.yaml` (required, from Rahul and Claude): Study contract
 - `Work/job-hunt/company-research/<company>/study/manifest.yaml` (required, from company-research): Manifest
 - `Work/job-hunt/company-research/<company>/study/research.yaml` (required, from company-research): Dossier
+- `.claude/checklists/execution-economy.yaml` (required, from Rahul and Claude): Execution economy rules
+- `.claude/checklists/analysis-jobs.yaml` (required, from Rahul and Codex): Fixed analysis jobs
+- `.claude/checklists/analysis-prompts.yaml` (required, from prompt builder): Reviewed prompts
+- `Work/job-hunt/company-research/<company>/claims.yaml` (required, from company-research): Numbered source-checked claims
 
 **Skills:**
 - none
 
 **Tools:**
 - .machine/scripts/check-company-study.py
+- .machine/scripts/prepare-analysis-claims.py
+- .machine/scripts/render-analysis-job.py
+- .machine/scripts/check-analysis-outcomes.py
+- .machine/scripts/render-company-story.py
+- .machine/scripts/analysis-execution-log.py
+- .machine/scripts/excerpt-source.py
 
 **Templates:**
 - .claude/templates/company-study.template.yaml
+- .claude/checklists/analysis-runtime.yaml
+- .claude/checklists/company-story.yaml
 
 **Steps:**
-1. **Check the manifest and the evidence** (main session)
-   - does: Run the checker for the analysis stage. Read the claims and competitors the manifest names. Recheck any consequential fact that may be stale.
-   - reads: `.claude/checklists/company-study.yaml`, `Work/job-hunt/company-research/<company>/study/manifest.yaml`
-   - writes: nothing
-   - check: Checker passes; limits of the research are written down.
-2. **Reconstruct the commercial system** (main session)
-   - does: Trace arrival to expansion with actor, input, action, owner, rule, tool, output and status per connection. Separate product, studio and parent levels where they exist.
-   - reads: `.claude/checklists/company-study.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/study/commercial-system.yaml`
-   - check: Each connection is observed, claimed, inferred, proposed or unknown.
-3. **List every problem** (main session)
-   - does: Write the full problem inventory with company facts, rival explanations and evidence that would disprove each.
-   - reads: `.claude/checklists/company-study.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/study/problem-inventory.yaml`
-   - check: At least three candidates when evidence allows; stage patterns not treated as facts.
-4. **Challenge and return for evidence** (main session)
-   - does: Attack the favourite problem. If missing facts could change the choice, write research requests (assumption, disproving evidence, likely source, choice affected), run company-research in the same study, then rerun only what changed.
-   - reads: `.claude/checklists/company-study.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/study/research-requests.yaml`
-   - check: Each request is concrete with an end condition; private-evidence gaps give a bounded or defer verdict.
-5. **Select problems and design solutions** (main session)
-   - does: Select one to three problems or none with reasons. For each, compare do nothing, manual fix and the proposal; run the specificity test; write three separate tests.
-   - reads: `.claude/checklists/company-study.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/study/solutions.yaml`
-   - check: Swapping the company name breaks the proposal; unexecuted tests stay proposals.
-6. **Write what it means for Rahul** (main session)
-   - does: Map posting requirements to evidence, gap or unknown. Name the one proof-of-work to share first. Quote and obey the contact rule.
-   - reads: `.claude/checklists/company-study.yaml`, `.claude/docs/job-hunt.md`
-   - writes: `Work/job-hunt/company-research/<company>/study/rahul-use.yaml`
-   - check: No claim about Rahul beyond confirmed answers; nothing sent.
-7. **Write analysis.md and run the gate** (main session)
-   - does: Write analysis.md as a supporting section and analysis.yaml. Update the analysis in Work/job-hunt/master_docs/<company>.md without duplicating the reading copy. Fill the analysis gate items in gate.yaml.
-   - reads: `.claude/checklists/company-study.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/study/analysis.md`, `Work/job-hunt/master_docs/<company>.md`, `Work/job-hunt/company-research/<company>/study/analysis.yaml`
-   - check: No fail and no untouched analysis item.
-8. **Independent review and handoff** (main session)
-   - does: A fresh reviewer agent checks evidence, rival explanations, specificity and test separation. Fix, re-review, set the analysis verdict, update the master document review status and run the checker.
-   - reads: `.claude/checklists/company-study.yaml`
-   - writes: `Work/job-hunt/company-research/<company>/study/review-analysis.yaml`, `Work/job-hunt/company-research/<company>/study/manifest.yaml`
-   - check: python3 .machine/scripts/check-company-study.py <manifest> --stage presentation passes.
+1. **Check upstream research and initialize scoped runs** (main session)
+   - does: Run the existing research query and manifest gates. Check source-verified numbered claims. Initialize analysis/outcomes.yaml with company, study version, scope, production mode, personal evidence, run registry and coverage. Derive repeated domains from runtime repeat_sources as source outcomes finish. A diagnostic pilot uses a separate analysis/pilot/ folder, diagnostic mode and explicit research failures; it cannot publish.
+   - reads: `.claude/checklists/analysis-runtime.yaml`, `.claude/checklists/analysis-jobs.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/analysis/outcomes.yaml`
+   - check: Production admission requires research and manifest gates; no silent fallback to diagnostic.
+2. **Execute fixed jobs in dependency order** (main session)
+   - does: For each ready run render exact prompt and inputs with render-analysis-job.py --claims <claims file> --outcomes <outcomes file> --job <job name> --item <item key> --output <packet file>. Execute that prompt in the current tier's clean context (a fresh worker given only the tier packets, or the main session when it is itself fresh), write its typed outcome, run self-checks, and validate with check-analysis-outcomes.py --claims <claims file> --outcomes <outcomes file> --partial. Cost and logging rules from execution-economy.yaml, applying these. Run by dependency tier, one clean context per tier that holds only that tier's packets and the outcomes they depend on; never read analysis-prompts.yaml whole; wrap every prompt run in analysis-execution-log.py start and finish so each outcome has an attempt record with its exact prompt, inputs, response and retry link. A scripted replay of prewritten answers is a diagnostic fixture, not a prompt run. Material missing evidence returns a concrete research request; never fill from memory.
+   - reads: `.claude/checklists/analysis-prompts.yaml`, `.claude/checklists/analysis-framework-definitions.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/analysis/outcomes.yaml`
+   - check: Every outcome has scoped source references, declared inputs, one result, honest status and a matching attempt record in the ledger; repeated child domains are enumerated.
+3. **Complete assemblies and runtime coverage** (main session)
+   - does: Join finished outcomes into named assemblies without new judgments. Sort complete problem inventory by size and impact, preserving rejected and unscored problems. Write legacy supporting commercial-system, problem-inventory, solutions and rahul-use records from the same outcomes. Run check-analysis-outcomes.py without --partial and save analysis/gate.yaml.
+   - reads: `.claude/checklists/analysis-jobs.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/analysis/gate.yaml`, `Work/job-hunt/company-research/<company>/study/commercial-system.yaml`, `Work/job-hunt/company-research/<company>/study/problem-inventory.yaml`, `Work/job-hunt/company-research/<company>/study/solutions.yaml`, `Work/job-hunt/company-research/<company>/study/rahul-use.yaml`
+   - check: All fixed jobs have complete derived coverage or explicit empty domains; no structural error.
+4. **Write the structured company story and private decisions** (main session)
+   - does: Write analysis/story.yaml following every fixed section in order. Synthesize only completed outcomes; cite factual paragraphs and preserve assertions, inferences and unknowns. Render a diagnostic or review draft to analysis/story-draft.md using render-company-story.py. Never create another live master.
+   - reads: `.claude/checklists/company-story.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/analysis/story.yaml`, `Work/job-hunt/company-research/<company>/analysis/story-draft.md`
+   - check: Every fixed section present; unsupported sections state missing evidence rather than generic prose.
+5. **Independent semantic review and publication decision** (main session)
+   - does: A fresh reviewer agent checks source relevance, segmentation, company claims, rival explanations, all three personal chains and story clarity. Record study version, independent true, verdict and unresolved material findings in analysis/review.yaml. Fix findings and rerun gates. Publish only if research, runtime, story and independent review pass, using render-company-story.py --publish at the existing canonical master path; preserve its before copy. A diagnostic result stays a draft. Update old study manifest and gate only to verdicts actually achieved; run existing check-company-study.py before presentation.
+   - reads: `.claude/checklists/company-story.yaml`, `.claude/checklists/company-study.yaml`
+   - writes: `Work/job-hunt/company-research/<company>/analysis/review.yaml`, `Work/job-hunt/master_docs/<company>.md`, `Work/job-hunt/company-research/<company>/study/review-analysis.yaml`, `Work/job-hunt/company-research/<company>/study/manifest.yaml`
+   - check: No unresolved material finding. A production research failure or diagnostic mode forbids publication. Old presentation-stage gate remains independently required.
 
-**Output:** [{"path": "Work/job-hunt/master_docs/<company>.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/commercial-system.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/problem-inventory.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/solutions.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/rahul-use.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/analysis.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/analysis.yaml", "format": "yaml"}]
+**Output:** [{"path": "Work/job-hunt/master_docs/<company>.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/commercial-system.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/problem-inventory.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/solutions.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/rahul-use.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/analysis.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/analysis.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/analysis/outcomes.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/analysis/story.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/analysis/gate.yaml", "format": "yaml"}]
 
 **Approval:** Internal study only. Nothing is sent, posted, applied or contacted; Rahul sends anything that reaches a person.
 
-**Done when:** Selected problems pass the specificity and test checks, or the verdict is defer or no-build; the reviewer passed.
+**Done when:** Source-checked claims, complete applicable runtime outcomes, structured story and independent semantic review are recorded. A diagnostic pilot may finish as a diagnostic with explicit missing research, but never certifies production readiness or replaces the current master.
 
 ## company-playbook
 

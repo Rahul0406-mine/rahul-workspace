@@ -1,0 +1,29 @@
+{
+  "id": "attempt-000091",
+  "kind": "analysis",
+  "name": "segment-business-job for usecase-detoxi-partnerships",
+  "started_at": "2026-12-01T01:16:23",
+  "executor": "Claude Sonnet 5.5 sub-agent worker",
+  "retry_of": "attempt-000064",
+  "prompt": {
+    "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/segment-business-job__usecase-detoxi-partnerships.yaml",
+    "snapshot": "prompt.snapshot",
+    "sha256": "4839801b13e3425d22367fac5ebbcf513bb82e75303b93e53d19428536d17344",
+    "bytes": 57955
+  },
+  "inputs": [
+    {
+      "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/claims.yaml",
+      "snapshot": "inputs/001-claims.yaml",
+      "sha256": "d06e5fc4b37bc51831748c438031d270dbc0ed8fe28253333ee03a07ad1a236a",
+      "bytes": 16545
+    },
+    {
+      "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/outcomes.yaml",
+      "snapshot": "inputs/002-outcomes.yaml",
+      "sha256": "94f93da48ad86918f5a5788a88841a6f0bb8d7762248e79e81c740148ce716bd",
+      "bytes": 213625
+    }
+  ],
+  "recording_rule": "Snapshot created before execution; finish must preserve the actual response without replacing it with corrected output."
+}

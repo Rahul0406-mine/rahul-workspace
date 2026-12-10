@@ -1,0 +1,21 @@
+version: 1
+status: superseded by codebook-v2.yaml (frozen 2026-12-06)
+unit: one post (one row per post identity); one claim per pain row
+rules: [unknown is separate from other, multiple topic labels allowed, every label carries a reason and the exact text span, generated or secondhand text is marked secondhand]
+post:
+  author_type: [practitioner, vendor_or_company_page, agency, recruiter, educator_or_newsletter, founder, other, unknown]
+  audience_addressed: [builders, heads_of_gtm_or_founders, entrants, hiring, none_clear, unknown]
+  territory: [crm_revops_reporting, automation_plumbing, outbound_prospecting, ai_agents_engineering, data_stack, growth_web, career_entry, market_commentary, other]
+  format: [text, carousel, image, video, link, poll, unknown]
+  hook: [claim, question, list, story, contrarian, number, other]
+  proof_type: [screenshot, numbers, workflow_diagram, code_or_repository, story_only, none]
+  copyable_asset: [yes, no, unknown]
+  call_to_action: [comment_for_file, link, question, none]
+  flags: [promotion, hiring_ad, engagement_bait, duplicate]
+  observable_writing_features: [tidy_list, repeated_sentence_shape, stock_phrase, plain_personal_voice]   # features only, never authorship or cause of engagement
+  band: [under_5k, 5k_to_20k, 20k_to_50k, over_50k, unknown]   # disjoint, set from followers at fetch time
+pain_or_job_claim:
+  fields: [situation, affected_actor, job, pain_text_exact, proposed_cause_marked_inference, mechanism, consequence, stated_severity, competing_explanation, observable_test, evidence_tier]
+  evidence_tier: [verbatim_verified, secondhand, inference]
+counting_units: [post, author, company, posting_identity]   # report each separately; repeats count once
+blind_check: small varied sample, first labels hidden, disagreement per category with reasons, provenance failures checked first; no passing percentage

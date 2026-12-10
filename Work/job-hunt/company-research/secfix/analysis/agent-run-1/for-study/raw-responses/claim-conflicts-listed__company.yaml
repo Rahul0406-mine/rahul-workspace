@@ -1,0 +1,34 @@
+job: claim-conflicts-listed
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000017
+status: partial
+result:
+  coverage: "Checked all 25 logged claims (all opened and read, all spoken by Secfix) for pairs that describe the same thing with different facts. No genuine pair found. Complete for the 25 logged claims only; the research run was a diagnostic direct read of five pages, so a conflict with a source not in the log cannot be ruled out."
+  items: []
+  claim_number_a: null
+  value_a: null
+  claim_number_b: null
+  value_b: null
+  what_would_settle_it: null
+claim_numbers: []
+outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: null
+    study_version: secfix-pilot-2026-11-30
+reasoning: "The list is empty because no two claims give different facts about the same entity, metric, period and unit. The nearest candidates were compared and rejected. Claim 11 (story dates to 2021) and claim 16 (more than fifty people now) describe different things, a start year and a present headcount. Claim 1 (automation paired with dedicated experts) and claim 10 (platform and expert team in one) agree. Claims 18 to 20 are three different customer stories with different outcomes, not rival statements about one outcome. The claim-answer-types outcome also records that no two claims contradict each other. Status is partial rather than supported because every source is a single speaker (Secfix) and the library is diagnostic, so an empty list shows no conflict inside the logged claims, not that none exists."
+limits:
+  - "Every claim has the single speaker Secfix, so a disagreement between sources cannot appear in this packet by construction."
+  - "Empty list means none found among 25 claims, not that other sources were searched and agree."
+  - "The pricing page was inaccessible and the role page was only a script shell, so those topics have no claims to compare."
+  - "Publication dates are null for all claims, so a change over time could not be separated from a conflict."
+research_requests:
+  - missing_fact: "A third party statement on funding, headcount, founders or founding year to compare with the Secfix statements (claims 11, 12, 13, 14, 15, 16)"
+    source_sought: "company registry, investor announcements, third-party press"
+    affected_decision: "whether any Secfix self-reported fact conflicts with an independent source"
+    stop_condition: "one independent source per fact read, or documented absence"

@@ -1,0 +1,31 @@
+job: "workplace-type-recorded"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "role-ashby-posting-59670476"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  role: "role-ashby-posting-59670476"
+execution_attempt: "attempt-000077"
+status: "not enough evidence"
+result:
+  choice: "not stated"
+  reason_line: "The posting page returned only a JavaScript-required notice, so no workplace wording was seen; the value not stated here means no wording was available, not that the posting omits it."
+  posting_words: null
+claim_numbers:
+  - 25
+outcome_references:
+  - job: "open-roles-listed"
+    run_item_key: "company"
+    result_item_key: "role-ashby-posting-59670476"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Claim 25 shows the employer page was a script shell with the quotation 'You need to enable JavaScript to run this app.' The open-roles-listed item for this role records workplace as unknown and no role content seen. The test compares workplace wording in the posting and application instructions; neither was readable. Missing evidence does not select remote, hybrid or on site, so the permitted value not stated is used with status not enough evidence. No remote eligibility or worldwide eligibility is implied and no location-based rejection is made."
+limits:
+  - "No posting text was read, so the value not stated reflects missing evidence and not an absence of workplace wording in the real posting."
+  - "Application instructions were not seen."
+  - "The employer board index and any aggregator listing were not read."
+research_requests:
+  - missing_fact: "Workplace wording (remote, hybrid or on site) in the rendered posting and application instructions"
+    source_sought: "rendered Ashby posting at the employer address, Secfix Ashby board index, Secfix careers page"
+    affected_decision: "whether the remote preference can be applied to this role"
+    stop_condition: "workplace wording read, or two failed retrievals logged"

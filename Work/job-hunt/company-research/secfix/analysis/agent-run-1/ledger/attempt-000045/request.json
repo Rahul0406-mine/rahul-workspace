@@ -1,0 +1,29 @@
+{
+  "id": "attempt-000045",
+  "kind": "analysis",
+  "name": "key-resources-listed for company",
+  "started_at": "2026-11-30T20:41:34",
+  "executor": "Claude Sonnet 5.5 sub-agent worker",
+  "retry_of": null,
+  "prompt": {
+    "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/packets/key-resources-listed__company.yaml",
+    "snapshot": "prompt.snapshot",
+    "sha256": "92b2ac577861e16a6acc4981d45524430c3b0a0487e4b89a9dc255de918805f6",
+    "bytes": 56207
+  },
+  "inputs": [
+    {
+      "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/claims.yaml",
+      "snapshot": "inputs/001-claims.yaml",
+      "sha256": "d06e5fc4b37bc51831748c438031d270dbc0ed8fe28253333ee03a07ad1a236a",
+      "bytes": 16545
+    },
+    {
+      "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/outcomes.yaml",
+      "snapshot": "inputs/002-outcomes.yaml",
+      "sha256": "197c99a35e3a8b5e6d02422c7f204d215a03c1a21f6b9db8a940bda0720ea14f",
+      "bytes": 109979
+    }
+  ],
+  "recording_rule": "Snapshot created before execution; finish must preserve the actual response without replacing it with corrected output."
+}

@@ -1,0 +1,18 @@
+# Query matrix for Taplio post search (inspirations). Written 2026-12-06 before any data.
+# Budget: 25 planned calls, 20 held in reserve, hard cap 45 a day. Run through .machine/scripts/taplio-search.py (cache checked first).
+common: {lang: en, max_days_old: 365, limit: 20}
+pilot_order: [one-page1, three-small, nine-small]
+cells:
+  - {id: one-page1, audience: hiring side, hypothesis: 2, query: "hiring a GTM engineer, what I look for, show me what you built", sizes: [any], pages: 2}
+  - {id: two, audience: hiring side, hypothesis: 2, query: "got hired as a GTM engineer because of a project I built", sizes: [any], pages: 1}
+  - {id: three, audience: builders, hypothesis: 4, query: "clay enrichment data quality problems waterfall", sizes: [5000, 20000, 50000], pages: 1}
+  - {id: four, audience: builders, hypothesis: 4, query: "cold email deliverability mistakes I made", sizes: [5000, 20000, 50000], pages: 1}
+  - {id: five, audience: builders, hypothesis: 4, query: "n8n or Zapier workflow broke CRM sync", sizes: [5000, 20000, 50000], pages: 1}
+  - {id: six, audience: builders, hypothesis: 4, query: "AI agent outbound prospecting signals what worked", sizes: [5000, 20000, 50000], pages: 1}
+  - {id: seven, audience: heads of GTM and founders, hypothesis: 4, query: "outbound stopped working, what we changed", sizes: [any], pages: 1}
+  - {id: eight, audience: role scope, hypothesis: 1, query: "what a GTM engineer actually does day to day", sizes: [any], pages: 1}
+  - {id: nine, audience: format study, hypothesis: 3, query: "I built this workflow, here is the file", sizes: [5000], pages: 2}
+  - {id: ten, audience: format study, hypothesis: 3, query: "free template you can copy, Clay table", sizes: [5000], pages: 2}
+  - {id: eleven, audience: entrants, hypothesis: none, query: "how to become a GTM engineer from scratch", sizes: [20000], pages: 1, priority: low}
+  - {id: twelve, audience: disconfirming, hypothesis: all, query: "GTM engineer is overhyped, does not work", sizes: [any], pages: 2}
+stop_rules: [daily cap 45, reserve 20 untouched unless a hypothesis cannot be judged, no per-creator leads or comments calls]

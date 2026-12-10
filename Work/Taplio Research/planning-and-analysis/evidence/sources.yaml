@@ -1,0 +1,13 @@
+- source: Taplio post search (inspirations)
+  tool: .machine/scripts/taplio-search.py
+  raw_files: Work/Taplio Research/results/raw/
+  call_ledger: Work/Taplio Research/results/calls.jsonl
+  limits: [45 calls a day (trial allows 50), selected popular slice about 40 likes and up, no format or comment text, no per-creator leads or comments calls]
+  terms_checked: 2026-12-06 public terms of service, keyword read only; trial converts to paid automatically; no copying or resale of the service or competing product; no storing clause found
+  use: private research, short quotes with author and link, no resale
+- source: Taplio chat clips
+  folder: Work/Taplio Research/results/chats/
+  status: secondhand until original post is verified
+- source: Current postings
+  file: Work/job-hunt/job-postings/current-postings.jsonl
+  rows: 235 (137 core, 54 related, 44 other)

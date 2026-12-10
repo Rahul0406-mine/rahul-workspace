@@ -1,0 +1,61 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-mid-market-recurring-work"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-mid-market-recurring-work"
+execution_attempt: "attempt-000089"
+status: "partial"
+result:
+  coverage: "One candidate use case examined, using claims 23 and 24 and the two required outcomes. The outcome and a purpose of ongoing audit readiness are claimed by Secfix; trigger and success criteria are not stated in any claim."
+  items:
+    - item_key: "job-statement-recurring-work"
+      text: "When compliance work recurs across internal functions such as compliance, IT, quality management, legal, HR and management (trigger not stated), I want to have recurring work scheduled, assigned and tracked, so I can keep ongoing audit readiness (purpose as worded in the claim statement, claimed by Secfix; the personal job is unknown). The job form is inferred from company marketing wording; this is not customer testimony."
+      answer_type: "inferred"
+      claim_numbers:
+        - 23
+        - 24
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-recurring-work"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-recurring-work-tracked"
+          study_version: "secfix-pilot-2026-11-30"
+      situation_claims:
+        - 24
+      motivation_claims:
+        - 23
+      outcome_claims:
+        - 23
+claim_numbers:
+  - 23
+  - 24
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-mid-market-recurring-work"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-recurring-work-tracked"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Claim 23 gives the marketed outcome, recurring work scheduled, assigned and tracked, and its statement words the purpose as ongoing audit readiness; both are company assertions. Claim 24 names the internal functions that collaborate, which gives actor context only. The job form is inferred from company messaging with the progress sought stated separately from the product. No claim states a trigger, success criteria or the personal job of the decision maker, so those stay unknown. One core outcome was found, so no boundary revision is requested."
+limits:
+  - "Every statement rests on Secfix marketing wording; no customer account was read."
+  - "The purpose of ongoing audit readiness comes from the claim statement wording, not from the quoted page passage, which only states scheduling, assignment and tracking."
+  - "Buyer role is not stated and the mid-market label is not defined by the page text read."
+  - "Trigger, negative emotions, success criteria and personal job are not evidenced."
+research_requests:
+  - missing_fact: "Trigger, success criteria and personal motivation for running recurring compliance work"
+    source_sought: "Customer-side statements, customer stories and the full mid-market page text"
+    affected_decision: "whether situation, motivation and success criteria can move from unknown to sourced"
+    stop_condition: "customer statement or page text read, or documented absence"
+  - missing_fact: "Page passage that states audit readiness as the purpose of recurring work"
+    source_sought: "Secfix mid-market page text around the recurring work passage"
+    affected_decision: "whether the higher purpose is quoted by Secfix or only paraphrased in the claim statement"
+    stop_condition: "passage located, or documented absence"

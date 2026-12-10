@@ -1,0 +1,44 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "label-mid-market"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "label-mid-market"
+execution_attempt: "attempt-000059"
+status: "not enough evidence"
+result:
+  items:
+    - item_key: "job-label-mid-market"
+      text: "No core business job can be stated for the label mid-market. The label comes from the page address only; the page text read does not say who counts as mid-market, so the customer actor, situation, trigger, outcome and higher purpose are all unresolved."
+      answer_type: "not public from the sources checked"
+      claim_numbers: [21]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "label-mid-market"
+          study_version: "secfix-pilot-2026-11-30"
+      situation_claims: []
+      motivation_claims: []
+      outcome_claims: []
+  situation_claims: []
+  motivation_claims: []
+  outcome_claims: []
+  coverage: "One label item checked. The three jobs found on the mid-market page (one control set, group programs, recurring work) are separate candidate use cases and are not merged into this label."
+claim_numbers: [21]
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "label-mid-market"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "The customer-segments-named outcome marks this item as a source label only, with customer role and provisional core job both unresolved. Claim 21 is marketing wording from the mid-market page about reusing one control set; it does not define the group and belongs to a separate use case candidate. A job cannot be stated without a customer actor and progress sought, so the list of situation, motivation and outcome claims is empty and the job stays unresolved. Boundary revision: the secondary jobs on this page already return as their own candidate use cases."
+limits:
+  - "The mid-market label comes from the page address; the page text read does not define the group."
+  - "No claim states a customer situation, trigger, motivation or success criteria for this label."
+  - "Unknown customer motivation stays unknown; no motive is inferred."
+research_requests:
+  - missing_fact: "Who Secfix defines as mid-market, with size or other descriptors and the role of the buyer"
+    source_sought: "Mid-market page text beyond the saved passages and other Secfix solutions pages"
+    affected_decision: "Whether label-mid-market resolves to one customer with a stated core job"
+    stop_condition: "Definition read, or documented absence on the pages checked"

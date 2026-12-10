@@ -1,0 +1,37 @@
+job: "filings-available-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "company"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+execution_attempt: "attempt-000051"
+status: "not enough evidence"
+result:
+  coverage: "No filing or register entry is evidenced in any logged claim. The research log holds six slots (website and product pages, about page, testimonials, stated customers, job posting, pricing), all run as one direct URL read with query reference diagnostic-direct-read and no search. None of the six is a filing or register slot, and slot results are empty. No other slot has a logged query. The list is incomplete, not confirmed empty."
+  items: []
+  filing_type: null
+  register: null
+  period: null
+  link: null
+claim_numbers: []
+outcome_references:
+  - job: "unknowns-listed"
+    run_item_key: "company"
+    result_item_key: "slots-not-in-research-log"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "The list is empty because the research run logged no filing or register query. The unknowns-listed outcome shows six slots read by direct URL and every other slot of the research library as not searched. The only financial wording in the claims is claim 15 (seventeen million dollars raised, a Secfix website assertion), which is not a filing and names no register or period, so it is not listed. The legal entity and its country of registration are not stated in the packet, so no register can be named. The four extra fields in result are null because the list has no items. No legal-duty conclusion is drawn."
+limits:
+  - "Empty list means filing slots not run, not that no filings exist."
+  - "The legal entity name and country of registration are not in the packet; parent and subsidiary entities are unknown."
+  - "Slots and queries run were only the six direct reads with query reference diagnostic-direct-read; no search query was run for any filing slot."
+  - "A claimed funding amount on the website is not a filing and does not show any financial statement is public."
+research_requests:
+  - missing_fact: "Legal entity name and country of registration of Secfix"
+    source_sought: "website imprint or legal notice, company register entries"
+    affected_decision: "which register to search and whether any filing exists"
+    stop_condition: "entity and register identified, or documented absence"
+  - missing_fact: "Filings and register entries for the legal entity, such as annual accounts or registration records, with period and link"
+    source_sought: "the company register of the entity's country and any filing aggregator"
+    affected_decision: "whether money jobs can use primary sources"
+    stop_condition: "filing slots run with logged queries, or documented not found"

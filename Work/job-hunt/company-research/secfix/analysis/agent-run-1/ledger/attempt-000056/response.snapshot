@@ -1,0 +1,73 @@
+job: "buyer-roles-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-fastgen-enterprise-sales"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-fastgen-enterprise-sales"
+execution_attempt: "attempt-000056"
+status: "not enough evidence"
+result:
+  coverage: "Checked all 25 claims and the finished customer-segments-named outcome for this use case. Claim 18 is a story headline only; the story text was not read. No claim names a user, recommender, approver or payer at Fastgen. None found after checking, not unsearched."
+  items:
+    - item_key: "fastgen-enterprise-sales-user"
+      text: "Who at Fastgen used the product is not stated. Only a company-published headline was read."
+      answer_type: "not public from the sources checked"
+      role_kind: "user"
+      job_title: "not stated"
+      claim_numbers: [18]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-fastgen-enterprise-sales"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "fastgen-enterprise-sales-recommender"
+      text: "Who at Fastgen recommended the product is not stated."
+      answer_type: "not public from the sources checked"
+      role_kind: "recommender"
+      job_title: "not stated"
+      claim_numbers: [18]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-fastgen-enterprise-sales"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "fastgen-enterprise-sales-approver"
+      text: "Who at Fastgen approved the purchase is not stated."
+      answer_type: "not public from the sources checked"
+      role_kind: "approver"
+      job_title: "not stated"
+      claim_numbers: [18]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-fastgen-enterprise-sales"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "fastgen-enterprise-sales-payer"
+      text: "Who at Fastgen paid for the product is not stated."
+      answer_type: "not public from the sources checked"
+      role_kind: "payer"
+      job_title: "not stated"
+      claim_numbers: [18]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-fastgen-enterprise-sales"
+          study_version: "secfix-pilot-2026-11-30"
+claim_numbers: [18]
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-fastgen-enterprise-sales"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Claim 18 is a headline that names a customer, a certification goal and a two month claim, with no role. The parent outcome records customer role as unresolved because the story text was not read. The method forbids inferring roles from a typical buying committee or from seniority, so all four roles stay not stated."
+limits:
+  - "Headline only; the story text and Fastgen were not checked."
+  - "The two month figure is a Secfix claim and is not used for roles."
+  - "Unknown roles do not prove that no such roles exist."
+research_requests:
+  - missing_fact: "Full Fastgen story text, and who at Fastgen used, recommended, approved and paid"
+    source_sought: "the Fastgen story page on the Secfix customers page and Fastgen-side statements"
+    affected_decision: "whose job the product must serve in an enterprise-sales-driven certification deal"
+    stop_condition: "story text read, or documented absence"

@@ -1,0 +1,53 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-mid-market-group-programs"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-mid-market-group-programs"
+execution_attempt: "attempt-000061"
+status: "partial"
+result:
+  items:
+    - item_key: "job-group-programs"
+      text: "When an organization has several subsidiaries, products or business units (trigger not stated), I want to keep a separate compliance program for each unit, so I can reach a higher purpose that is not stated. Core outcome inferred from Secfix marketing wording, not customer testimony."
+      answer_type: "inferred"
+      claim_numbers: [22]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-group-programs"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-separate-programs-per-unit"
+          study_version: "secfix-pilot-2026-11-30"
+      situation_claims: [22]
+      motivation_claims: []
+      outcome_claims: [22]
+  situation_claims: [22]
+  motivation_claims: []
+  outcome_claims: [22]
+  coverage: "One core outcome stated for this candidate use case. Situation only implied by the quoted wording (organizations with several units). Trigger, success criteria, higher purpose, buyer role and emotions are not evidenced."
+claim_numbers: [22]
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-mid-market-group-programs"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-separate-programs-per-unit"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Claim 22 is the Secfix promise to run a distinct compliance program for each subsidiary, product or business unit. Inference rule: a company promise of separate programs per unit implies the customer seeks to keep separate compliance programs inside one group, which matches the provisional core job in the customer-segments-named outcome and the promise listed in the value-propositions-listed outcome. The customer actor is implied only as an organization with several units; the buyer role is not stated. One verb (keep) is used for one core outcome. Higher purpose and trigger have no evidence and stay unstated. The job is claimed by the company and inferred by this analysis, not tested with a customer."
+limits:
+  - "The only source is Secfix marketing wording; no customer statement supports the job."
+  - "Success criteria (direction and level) are not stated, so no measurable criterion is given."
+  - "Higher level job, trigger, negative emotions, buyer role and personal job of the decision maker are unknown."
+  - "The mid-market label does not define the customer group, and the wording does not say that such organizations are mid-market."
+research_requests:
+  - missing_fact: "Trigger, success criteria, higher purpose and buyer role for organizations running separate programs per unit"
+    source_sought: "Customer statements or Secfix pages describing why and when groups adopt separate programs per unit"
+    affected_decision: "Whether the inferred job can move from inferred to a sourced job with success criteria and higher purpose"
+    stop_condition: "Customer or company statement quoted, or documented absence"

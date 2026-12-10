@@ -37,18 +37,6 @@
         "lifts": "git push, git clone and GitHub writes"
       },
       {
-        "id": "archive",
-        "phrases": [
-          "open the archive"
-        ],
-        "voice_spellings": [
-          "open archive",
-          "open the archives"
-        ],
-        "slash": null,
-        "lifts": "reads under .machine/archive/"
-      },
-      {
         "id": "plan",
         "phrases": [
           "plan approved"
@@ -159,20 +147,6 @@
       "check": "Test-EmDashWrite"
     },
     {
-      "id": "GUARD-09",
-      "name": "Git is Rahul's",
-      "tools": [
-        "Bash",
-        "PowerShell"
-      ],
-      "action": "block",
-      "reason": "WORKSPACE GUARD: git is Rahul's. Rahul lifts this with the word \"commit\" or \"push\".",
-      "text_patterns": [
-        "(?i)\\b(git|gh)(\\.exe)?\\b"
-      ],
-      "check": "Test-GitWrite"
-    },
-    {
       "id": "GUARD-10",
       "name": "Never read Obsidian",
       "tools": [
@@ -183,12 +157,12 @@
         "PowerShell"
       ],
       "action": "block",
-      "reason": "WORKSPACE GUARD: never read Obsidian. The folder E:/Obsidian is closed to every tool and no permission word opens it.",
+      "reason": "WORKSPACE GUARD: never read Obsidian. The folder ~/Obsidian is closed to every tool and no permission word opens it.",
       "path_patterns": [
-        "(?i)(^|[^a-z0-9])(e:|/e|/mnt/e)/obsidian($|[^a-z0-9])"
+        "(?i)(^|[\\s'\"=])(~|\\$HOME|/home/rahulk)/Obsidian($|[/\\s'\"])"
       ],
       "text_patterns": [
-        "(?i)(^|[^a-z0-9])(e:|/e|/mnt/e)/obsidian($|[^a-z0-9])"
+        "(?i)(^|[\\s'\"=])(~|\\$HOME|/home/rahulk)/Obsidian($|[/\\s'\"])"
       ]
     },
     {
@@ -200,12 +174,13 @@
         "Glob"
       ],
       "action": "block",
-      "reason": "WORKSPACE GUARD: global config is limited to three files. From E:/.claude only SOUL.md, IDENTITY.md and USER.md may be read; no permission word opens the rest.",
+      "reason": "WORKSPACE GUARD: global config is limited. From ~/.claude only SOUL.md, IDENTITY.md, USER.md and the projects, skills, plans and plugins folders may be read; no permission word opens the rest.",
       "path_patterns": [
-        "(?i)^e:/\\.claude(/|$)"
+        "(?i)^(~|/home/rahulk)/\\.claude(/|$)"
       ],
       "exceptions": [
-        "(?i)^e:/\\.claude/(soul|identity|user)\\.md$"
+        "(?i)^(~|/home/rahulk)/\\.claude/(soul|identity|user)\\.md$",
+        "(?i)^(~|/home/rahulk)/\\.claude/(projects|skills|plans|plugins)(/|$)"
       ]
     },
     {

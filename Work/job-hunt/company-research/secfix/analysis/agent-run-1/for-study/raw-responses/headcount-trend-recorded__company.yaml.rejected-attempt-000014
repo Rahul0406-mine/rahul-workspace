@@ -1,0 +1,36 @@
+job: headcount-trend-recorded
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000014
+status: partial
+result:
+  coverage: "One observation only, from the company's own about page. No profile site count and no second dated count exist in the packet, so no trend can be shown."
+  items:
+    - item_key: headcount-company-about-page-2026-11-30
+      text: "Secfix states 'We are 50+ people across Europe.' This is a self-reported size band (a floor, not an exact count), seen on 2026-11-30. The page carries no publication date, so the date of the statement itself is unknown."
+      answer_type: claimed
+      claim_numbers: [16]
+      outcome_references: []
+      counted_group: "people across Europe, as worded by the company; employees versus contractors not stated"
+      count: "50+ (lower bound only)"
+      date_seen: "2026-11-30"
+      source_published_date: null
+      source: "Secfix about page (https://www.secfix.com/about-us), company statement"
+claim_numbers: [16]
+outcome_references:
+  - {job: claim-answer-types, run_item_key: company, result_item_key: null, study_version: secfix-pilot-2026-11-30}
+reasoning: "Test: list dated headcount observations with population and source. Claim 16 is the only observation. It is a company size band and is tagged claimed because it is self-reported. No profile site was read, so no reported by others count exists. With one observation and an unknown employee population, no change over time can be stated, and no hiring or layoffs are inferred."
+limits:
+  - "Single observation; a trend needs at least two dates with matching population."
+  - "The figure is a lower bound, so even a later count could not give an exact change."
+  - "Population is not defined (employees, contractors, advisers)."
+  - "The funding claim (claim 15) is not an input here and is not current cash."
+research_requests:
+  - missing_fact: "Dated headcount from profile sites and earlier snapshots of the about page"
+    source_sought: "professional network company page, company data sites, archived copies of secfix.com/about-us"
+    affected_decision: "whether any trend can be recorded"
+    stop_condition: "at least two dated counts with matching population, or documented absence"

@@ -1,0 +1,77 @@
+job: company-one-sentence
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000005
+status: partial
+result:
+  sentence: "Secfix says it sells a compliance platform that automates ISO 27001, NIS2 and GDPR, paired with dedicated experts; its intended buyer is not clearly stated."
+  word_count: 26
+  proposition_trace:
+    - proposition: "Secfix says it sells a compliance platform paired with a team of experts."
+      claim_numbers: [1, 10]
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-1
+          study_version: secfix-pilot-2026-11-30
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-10
+          study_version: secfix-pilot-2026-11-30
+      answer_type: claimed
+      provenance: "Secfix homepage and about page; company assertion, not tested."
+    - proposition: "The automation covers ISO 27001, NIS2, GDPR and more, according to the company."
+      claim_numbers: [1]
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-1
+          study_version: secfix-pilot-2026-11-30
+      answer_type: claimed
+      provenance: "Secfix homepage; company assertion."
+    - proposition: "The intended buyer is not clearly stated."
+      claim_numbers: [22, 24]
+      outcome_references:
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-22
+          study_version: secfix-pilot-2026-11-30
+        - job: claim-answer-types
+          run_item_key: company
+          result_item_key: claim-24
+          study_version: secfix-pilot-2026-11-30
+      answer_type: not public from the sources checked
+      provenance: "The mid-market page quotes talk about subsidiaries, product and business units and internal functions, but none of the quoted passages names a buyer type or company size."
+claim_numbers: [1, 10, 22, 24]
+outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-1
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-10
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-22
+    study_version: secfix-pilot-2026-11-30
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-24
+    study_version: secfix-pilot-2026-11-30
+reasoning: "Offer: claims 1 and 10 are the only statements of what Secfix sells; both are company assertions, so the sentence is attributed with the words Secfix says. Buyer: claims 22 and 24 describe use across subsidiaries, product lines, business units and internal functions, but quote no buyer type or size, so the buyer is left stated as unclear rather than guessed. Concrete customer outcome: claims 18 to 20 are headline-level company claims about three named customers and are omitted to keep the sentence short and avoid turning promotional outcomes into fact. Test applied: at most 30 words (26 counted), every factual proposition traced, no promotional adjective."
+limits:
+  - "The brief role line says use only observed claims, but the claim answer types outcome marks every claim about the offer as claimed, and only page-property claims (2 to 9, 25) are observed. An observed-only sentence would not say what Secfix sells, so the sentence uses claimed claims with explicit attribution."
+  - "Buyer segment is not established; the mid-market page address is not a quoted statement of the buyer."
+  - "Every source is a Secfix-owned page; no independent confirmation of the offer."
+  - "Diagnostic direct read of five pages, not a completed research library; pricing was inaccessible."
+research_requests:
+  - missing_fact: "Stated target buyer (company type, size, role of the person who buys)"
+    source_sought: "Secfix solutions pages, customer stories full text, pricing or contact page"
+    affected_decision: "whether the sentence can name a buyer instead of saying it is unclear"
+    stop_condition: "a quoted buyer statement is read, or its absence is documented"

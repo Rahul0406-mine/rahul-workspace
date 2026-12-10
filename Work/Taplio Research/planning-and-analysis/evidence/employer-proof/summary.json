@@ -1,0 +1,100 @@
+{
+  "source_sha256": "9defe5c12200f87ad2e3ce0fc6b73615eabdb04439cc28647af4807d7e9b799b",
+  "main_cohort": "Canonical core-role labels, including known excluded employment retained as context. Not all accepted title families.",
+  "all_core": {
+    "roles": 137,
+    "roles_with_text": 116,
+    "employer_keys_with_text": 112,
+    "provisional_employer_groups_with_text": 111,
+    "missing_descriptions": 21,
+    "categories": {
+      "application work material": {
+        "roles": 10,
+        "employer_keys": 10,
+        "provisional_employer_groups": 10
+      },
+      "show or explain prior work": {
+        "roles": 22,
+        "employer_keys": 22,
+        "provisional_employer_groups": 21
+      },
+      "encouraged work material": {
+        "roles": 4,
+        "employer_keys": 4,
+        "provisional_employer_groups": 4
+      },
+      "public work or publishing": {
+        "roles": 5,
+        "employer_keys": 5,
+        "provisional_employer_groups": 5
+      },
+      "deployed or used prior work": {
+        "roles": 30,
+        "employer_keys": 30,
+        "provisional_employer_groups": 29
+      },
+      "hiring exercise": {
+        "roles": 8,
+        "employer_keys": 8,
+        "provisional_employer_groups": 8
+      }
+    },
+    "any_show_share_or_public_work": {
+      "roles": 37,
+      "employer_keys": 37,
+      "provisional_employer_groups": 36
+    }
+  },
+  "excluding_known_contract_or_freelance": {
+    "roles": 134,
+    "roles_with_text": 113,
+    "employer_keys_with_text": 109,
+    "provisional_employer_groups_with_text": 108,
+    "missing_descriptions": 21,
+    "categories": {
+      "application work material": {
+        "roles": 9,
+        "employer_keys": 9,
+        "provisional_employer_groups": 9
+      },
+      "show or explain prior work": {
+        "roles": 22,
+        "employer_keys": 22,
+        "provisional_employer_groups": 21
+      },
+      "encouraged work material": {
+        "roles": 4,
+        "employer_keys": 4,
+        "provisional_employer_groups": 4
+      },
+      "public work or publishing": {
+        "roles": 5,
+        "employer_keys": 5,
+        "provisional_employer_groups": 5
+      },
+      "deployed or used prior work": {
+        "roles": 30,
+        "employer_keys": 30,
+        "provisional_employer_groups": 29
+      },
+      "hiring exercise": {
+        "roles": 7,
+        "employer_keys": 7,
+        "provisional_employer_groups": 7
+      }
+    },
+    "any_show_share_or_public_work": {
+      "roles": 36,
+      "employer_keys": 36,
+      "provisional_employer_groups": 35
+    }
+  },
+  "limits": [
+    "Historical retained extracts; source completeness and live hiring unverified.",
+    "No-ask coding is not evidence that the employer does not value proof.",
+    "Provisional employer alias grouping shown separately from retained employer keys.",
+    "Accepted related title families have no canonical description text in the current source; not silently counted as negative.",
+    "Categories overlap; do not add category totals.",
+    "Manual source-passage adjudication; no full independent second pass."
+  ]
+}

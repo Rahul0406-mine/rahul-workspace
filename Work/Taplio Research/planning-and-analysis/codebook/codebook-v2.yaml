@@ -1,0 +1,49 @@
+version: 2
+status: frozen
+frozen_on: 2026-12-06
+basis: the 20 post blind check, evidence/samples/pilot-blind-check.md, and worker 1 coding notes
+unit: one post (one row per post identity); one claim per pain row
+rules:
+  - unknown is separate from other
+  - multiple territory labels allowed, at most three, the first is the main subject
+  - every label carries a reason and the exact text span, copied from original.content in records.jsonl and checked by substring in code
+  - author_type comes from the post text and the author headline field of the same row only; anything learned from another post is a cross reference, never the label (blind check posts 2, 6, 11)
+  - the author headline is a separate field (author.headline); never quote it as a claim of the post, only as the source for author_type when the post text is silent (source recorded)
+  - generated or secondhand text is marked secondhand
+  - format stays unknown unless the post text states it; a text cue such as "Swipe through" or "In the 5 images" is recorded in format_cue with its exact span
+  - hook is the opening device of the first line; a list in the body is recorded as a writing feature
+  - followers are recorded per call row; the band comes from the call that surfaced the post, because the same author shows different follower counts in different calls
+post:
+  author_type: [practitioner, vendor_or_company_page, employee_of_vendor, agency, recruiter, educator_or_newsletter, founder, other, unknown]
+  audience_addressed: [builders, heads_of_gtm_or_founders, entrants, hiring, none_clear, unknown]   # hiring means the post speaks to candidates or hiring managers about a role
+  territory: [crm_revops_reporting, automation_plumbing, outbound_prospecting, ai_agents_engineering, data_stack, growth_web, role_and_hiring, career_entry, market_commentary, other]
+  format: [text, carousel, image, video, link, poll, unknown]
+  format_cue: exact span of text that hints at a format, or empty
+  hook: [claim, question, list, story, contrarian, number, other]
+  proof_type: [screenshot, numbers, workflow_diagram, code_or_repository, story_only, none]   # numbers means a measured result of the author's work, not a count or an audience size
+  copyable_asset: [yes, no, unknown]
+  call_to_action: [comment_for_file, dm_keyword, dm_invite, link, question, none]   # dm_keyword: DM the word named in the post; dm_invite: DM without a keyword
+  flags: [promotion, hiring_ad, engagement_bait, comment_gated, off_topic, duplicate]   # comment_gated: comment a word to get a file, kept separate because it inflates comment counts; off_topic: the post is not about GTM work
+  observable_writing_features: [tidy_list, repeated_sentence_shape, stock_phrase, plain_personal_voice]   # features only, never authorship or cause of engagement; a feature is kept only with an exact span
+  band: [under_5k, 5k_to_20k, 20k_to_50k, over_50k, unknown]   # disjoint, from followers at the call that surfaced the post
+pain_or_job_claim:
+  fields: [situation, affected_actor, job, pain_text_exact, proposed_cause_marked_inference, mechanism, consequence, stated_severity, competing_explanation, observable_test, evidence_tier]
+  evidence_tier: [verbatim_verified, secondhand, inference]
+counting_units: [post, author, company, posting_identity]   # report each separately; repeats count once
+duplicates: same text under different urls is flagged duplicate and counts the author once; the same url in two calls is one post with two rows joined by url
+blind_check: done on 20 posts, first labels hidden, disagreement per category with reasons; no passing percentage
+changes_from_v1:
+  - {change: "call_to_action adds dm_keyword", reason: "posts 5 (DM the word hiring) and others use it; neither comment_for_file nor none fits"}
+  - {change: "call_to_action adds dm_invite", reason: "posts 9 and 14 invite a DM without a keyword; both passes had to pick none"}
+  - {change: "author_type adds employee_of_vendor", reason: "posts 8, 10, 14 and 3 come from employees of vendors; vendor_or_company_page hid that"}
+  - {change: "flag comment_gated", reason: "keyword gated files (posts 1, 3, 20) inflate comment counts, so they must be separable from engagement_bait for hypothesis three"}
+  - {change: "flag off_topic", reason: "posts 8, 16, 17, 18, 19 are not about GTM work"}
+  - {change: "territory adds role_and_hiring", reason: "hiring and role description posts (2, 6, 7) fit no value; career_entry was misused"}
+  - {change: "territory limit of three, first is main", reason: "post 6 split four versus three values"}
+  - {change: "format_cue field, format stays unknown without a statement", reason: "posts 4 and 16 gave carousel and image from a cue; first pass inferred, blind pass did not"}
+  - {change: "author headline is separate data, never a claim of the post", reason: "posts 8 and 18; the headline sits in author.headline, not in content"}
+  - {change: "followers per call, band from the call that surfaced the post", reason: "the same author shows 6017 and 2302 followers in different calls"}
+  - {change: "author_type from this row only, cross references kept apart", reason: "provenance problems in posts 2, 6, 11"}
+  - {change: "hook is the opening device", reason: "post 9 split list versus question"}
+  - {change: "proof type numbers means a measured result", reason: "post 7 split on a count claim"}
+  - {change: "writing features need an exact span", reason: "only 4 of 20 posts agreed; features stay descriptive"}

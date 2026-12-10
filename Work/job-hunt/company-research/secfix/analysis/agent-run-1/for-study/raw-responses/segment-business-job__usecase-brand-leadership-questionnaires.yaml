@@ -1,0 +1,68 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-brand-leadership-questionnaires"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-brand-leadership-questionnaires"
+execution_attempt: "attempt-000092"
+status: "partial"
+result:
+  coverage: "One candidate use case examined (Brand Leadership security questionnaires). One core job stated; the higher purpose is not stated in any claim. Evidence is one company-published headline plus a company promise; the story text was not read."
+  items:
+    - item_key: "job-brand-leadership-questionnaires"
+      text: "When a company has to answer security questionnaires (situation inferred from the headline, trigger not stated), I want to answer them in much less time, with the headline claiming a cut of over 50 percent, so I can reach a higher purpose that is unknown. Company wording only, so this is a claimed job and not customer testimony. Higher purpose, customer role, buyer role, personal job, negative emotions and consideration set are unknown."
+      answer_type: "claimed"
+      claim_numbers:
+        - 20
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-brand-leadership-questionnaires"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-brand-leadership-questionnaire-time"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "claim-answer-types"
+          run_item_key: "company"
+          result_item_key: "claim-20"
+          study_version: "secfix-pilot-2026-11-30"
+      situation_claims:
+        - 20
+      motivation_claims: []
+      outcome_claims:
+        - 20
+  situation_claims:
+    - 20
+  motivation_claims: []
+  outcome_claims:
+    - 20
+claim_numbers:
+  - 20
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-brand-leadership-questionnaires"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-brand-leadership-questionnaire-time"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "claim-answer-types"
+    run_item_key: "company"
+    result_item_key: "claim-20"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Actor and progress sought were taken from claim 20, a Secfix headline: a customer named Brand Leadership cut security questionnaire time by over 50 percent. The outcome (answer security questionnaires faster) and the one visible success criterion (a cut of over 50 percent, direction down) come from that headline and are company assertions. The situation is inferred: the headline implies the customer faces security questionnaires. No claim states why this matters to the customer, so the higher purpose stays unknown and motivation_claims is empty. Unknown customer motivation stays unknown by the method rule, so the status is partial. Only one core outcome appears, so no boundary revision is requested."
+limits:
+  - "Headline only; the Brand Leadership story text was not read, and the method and customer confirmation for the over 50 percent figure were not seen."
+  - "Higher purpose is not stated in any claim and is left unknown, not inferred."
+  - "Trigger, negative emotions, consideration set, customer role and buyer role are not stated and stay unknown."
+  - "The personal job of the decision maker is unknown; no interviews exist."
+  - "Who sends the questionnaires and what they gate is not stated."
+research_requests:
+  - missing_fact: "Full Brand Leadership story text, customer role, who sends the questionnaires, what they gate, the baseline time and how the over 50 percent cut was measured"
+    source_sought: "The Brand Leadership story page on the Secfix customers site and any customer side statement"
+    affected_decision: "Whether situation, trigger, success criteria and higher purpose can move from inferred or unknown to observed or claimed"
+    stop_condition: "Story text read, or documented absence"

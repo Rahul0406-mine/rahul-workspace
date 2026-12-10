@@ -1,0 +1,67 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-detoxi-partnerships"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-detoxi-partnerships"
+execution_attempt: "attempt-000064"
+status: "partial"
+result:
+  coverage: "One candidate use case (usecase-detoxi-partnerships) bound to its parent customer-segments-named item and its matching value-propositions-listed item. Only claim 19, a company-published headline, speaks to it. The story text was not read."
+  items:
+    - item_key: "job-usecase-detoxi-partnerships"
+      text: "When health insurance partnerships are being sought and certification is the stated enabler (situation and trigger taken from the headline only, not confirmed), I want to obtain ISO 27001 certification with less effort, so I can enable health insurance partnerships. The wording 'streamlined' is a claimed quality with no measurable level. This is a claimed job from company marketing, not customer testimony."
+      answer_type: "claimed"
+      claim_numbers:
+        - 19
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-detoxi-partnerships"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-detoxi-partnerships"
+          study_version: "secfix-pilot-2026-11-30"
+      customer_actor: "detoxi as named in the headline; the role of the person who acts is unresolved"
+      situation: "seeking health insurance partnerships where ISO 27001 certification is implied to matter (inferred from the headline); concrete trigger unknown"
+      expected_outcome: "obtain ISO 27001 certification"
+      success_criteria: "claimed: a streamlined certification process (claim 19); no direction or level stated"
+      higher_purpose: "claimed: enable health insurance partnerships (claim 19)"
+      personal_job: "unknown; not evidenced"
+      situation_claims:
+        - 19
+      motivation_claims:
+        - 19
+      outcome_claims:
+        - 19
+  situation_claims:
+    - 19
+  motivation_claims:
+    - 19
+  outcome_claims:
+    - 19
+claim_numbers:
+  - 19
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-detoxi-partnerships"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-detoxi-partnerships"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Inputs: claim 19 (quotation 'How detoxi streamlined ISO 27001 certification to enable health insurance partnerships') and the two parent outcomes, which both rest on that single claim. The progress sought is getting certified; partnerships is the stated higher purpose. One core outcome appears, so no boundary revision. This candidate has the same outcome verb as the Fastgen candidate but a different higher purpose and criterion, so it stays separate here; any merge belongs to a later boundary test. Everything is a company assertion, so the job is claimed."
+limits:
+  - "Headline only; the story text and the customer were not checked."
+  - "Why health insurers need certification from a partner is not evidenced."
+  - "Customer role, trigger, negative emotions and success level are not stated."
+  - "'Streamlined' has no measure in the claim."
+research_requests:
+  - missing_fact: "Full detoxi story text, customer role and the situation that led to the certification effort"
+    source_sought: "the detoxi story page and any detoxi-side statement"
+    affected_decision: "situation, trigger, success criteria and higher purpose for this job"
+    stop_condition: "story text read, or documented absence"

@@ -1,0 +1,573 @@
+{
+  "moved_at": "2026-12-06T22:46:49",
+  "moves": [
+    {
+      "old_path": "Work/content-creation/value-proposition/codebook/codebook-v1.yaml",
+      "new_path": "Work/Taplio Research/planning-and-analysis/codebook/codebook-v1.yaml",
+      "sha256_before": "cff3f83ac757490299857b49f350f29dfb5ae7df91e1306dbe23eeecc5ddb19d",
+      "kind": "move",
+      "sha256_after": "cff3f83ac757490299857b49f350f29dfb5ae7df91e1306dbe23eeecc5ddb19d",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/codebook/codebook-v2.yaml",
+      "new_path": "Work/Taplio Research/planning-and-analysis/codebook/codebook-v2.yaml",
+      "sha256_before": "35be87da2c7873e57d1ebcfe638ae02d6f5472d2de3e32d613c39a397a7a76c3",
+      "kind": "move",
+      "sha256_after": "35be87da2c7873e57d1ebcfe638ae02d6f5472d2de3e32d613c39a397a7a76c3",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/codex-review-and-alternative-plan.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/codex-review-and-alternative-plan.md",
+      "sha256_before": "34406d2d9549222803c520f2e62359564040a74e86d55ac5c739904542d295a0",
+      "kind": "move",
+      "sha256_after": "34406d2d9549222803c520f2e62359564040a74e86d55ac5c739904542d295a0",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/content/fact-spines.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/content/fact-spines.md",
+      "sha256_before": "5bdb860c72e7ce2519c23728f6845403d46003ca5251d97278633da13e9cf7a8",
+      "kind": "move",
+      "sha256_after": "5bdb860c72e7ce2519c23728f6845403d46003ca5251d97278633da13e9cf7a8",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/alex-vacca.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/alex-vacca.md",
+      "sha256_before": "db55383dd817c2cb01f7b129ad2d5fa9c74a8673838181d636f40990151b42b0",
+      "kind": "move",
+      "sha256_after": "db55383dd817c2cb01f7b129ad2d5fa9c74a8673838181d636f40990151b42b0",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/authors.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/authors.jsonl",
+      "sha256_before": "68b65c7f9d876119d4232c22466e23d24b9016e0d8815721b25f132a8690aa78",
+      "kind": "move",
+      "sha256_after": "68b65c7f9d876119d4232c22466e23d24b9016e0d8815721b25f132a8690aa78",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/imran-patel.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/imran-patel.md",
+      "sha256_before": "a2cf0c0f3a2cce46c3dbd755ae8c00b8c3f9ee4c11aa6118fa7b69a485abfc30",
+      "kind": "move",
+      "sha256_after": "a2cf0c0f3a2cce46c3dbd755ae8c00b8c3f9ee4c11aa6118fa7b69a485abfc30",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/joris-van-kappen.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/joris-van-kappen.md",
+      "sha256_before": "f16c08bac7d842ebc0aab1fdc51a282844e0f462a193d937d7988b4097ff2c4e",
+      "kind": "move",
+      "sha256_after": "f16c08bac7d842ebc0aab1fdc51a282844e0f462a193d937d7988b4097ff2c4e",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/luke-shalom.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/luke-shalom.md",
+      "sha256_before": "e1c97db30b5cc38d37c593e4e193857ea9a681a73ef57202bdc54cd2457a13d9",
+      "kind": "move",
+      "sha256_after": "e1c97db30b5cc38d37c593e4e193857ea9a681a73ef57202bdc54cd2457a13d9",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/michel-lieben.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/michel-lieben.md",
+      "sha256_before": "7c6c5afabdc27991ea998ce7f9a0c81eff727bc70baa0f8148180c24820614a2",
+      "kind": "move",
+      "sha256_after": "7c6c5afabdc27991ea998ce7f9a0c81eff727bc70baa0f8148180c24820614a2",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/mike-fishbein.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/mike-fishbein.md",
+      "sha256_before": "01fe1cd0cde0b0f43690b9f814641fe20daca6d307f5cfffe8d531366a88d0d5",
+      "kind": "move",
+      "sha256_after": "01fe1cd0cde0b0f43690b9f814641fe20daca6d307f5cfffe8d531366a88d0d5",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/salman-habib.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/salman-habib.md",
+      "sha256_before": "54aba8b5953811b065313ba144aadd8915bb8403cf6d18c437edcc0046366cb4",
+      "kind": "move",
+      "sha256_after": "54aba8b5953811b065313ba144aadd8915bb8403cf6d18c437edcc0046366cb4",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/shortlist.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/shortlist.md",
+      "sha256_before": "6dfbc437f735a4f9d1698ac48cfd1f8b4ae5af191b97daaa7d00a5f72997bc34",
+      "kind": "move",
+      "sha256_after": "6dfbc437f735a4f9d1698ac48cfd1f8b4ae5af191b97daaa7d00a5f72997bc34",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/creators/tim-yakubson.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/creators/tim-yakubson.md",
+      "sha256_before": "9c144682096eded3b0cdcd2bfb0f41ed7f9ee27308e6480c87849a1dda545db5",
+      "kind": "move",
+      "sha256_after": "9c144682096eded3b0cdcd2bfb0f41ed7f9ee27308e6480c87849a1dda545db5",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/coded-ids.txt",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/coded-ids.txt",
+      "sha256_before": "2f5f19d58335db9d18b1dd5dc81ecb53b05c3617889ce8b79b0347d16b1d32d9",
+      "kind": "move",
+      "sha256_after": "2f5f19d58335db9d18b1dd5dc81ecb53b05c3617889ce8b79b0347d16b1d32d9",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/codes-part-1.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/codes-part-1.jsonl",
+      "sha256_before": "37cb6fa1cf23d44bdc903216d934226e9e7bd04e3e205e142ebc19f31a8c7806",
+      "kind": "move",
+      "sha256_after": "37cb6fa1cf23d44bdc903216d934226e9e7bd04e3e205e142ebc19f31a8c7806",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/codes-part-2.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/codes-part-2.jsonl",
+      "sha256_before": "94535d11d57657213653c5548a163d2e11bd44b41598a115c8291702850477a3",
+      "kind": "move",
+      "sha256_after": "94535d11d57657213653c5548a163d2e11bd44b41598a115c8291702850477a3",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/codes-part-3.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/codes-part-3.jsonl",
+      "sha256_before": "4d707a45545f3144e9f300edd4f163bd7b82a733b8486928f143305f3f6863fa",
+      "kind": "move",
+      "sha256_after": "4d707a45545f3144e9f300edd4f163bd7b82a733b8486928f143305f3f6863fa",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/codes-part-4.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/codes-part-4.jsonl",
+      "sha256_before": "0d8584bac234f04a3faea3e15cd60f40b1c2ae76b4ff71c1b8fafc0d6461265f",
+      "kind": "move",
+      "sha256_after": "0d8584bac234f04a3faea3e15cd60f40b1c2ae76b4ff71c1b8fafc0d6461265f",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/codes-part-5.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/codes-part-5.jsonl",
+      "sha256_before": "7bd4a8733efec03ab9cf984ea8aeae53f6b43a13a7b5d150eed37b604ae97634",
+      "kind": "move",
+      "sha256_after": "7bd4a8733efec03ab9cf984ea8aeae53f6b43a13a7b5d150eed37b604ae97634",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/codes-part-6.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/codes-part-6.jsonl",
+      "sha256_before": "3c24c8da5fee80233490274f4703005bd94ff723625fd0bbfb643b70010deacf",
+      "kind": "move",
+      "sha256_after": "3c24c8da5fee80233490274f4703005bd94ff723625fd0bbfb643b70010deacf",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/codes-part-7.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/codes-part-7.jsonl",
+      "sha256_before": "7e2dbd21e81bd005e3647004ca545ba38da79af58ccd231841c6ed6b38f12f07",
+      "kind": "move",
+      "sha256_after": "7e2dbd21e81bd005e3647004ca545ba38da79af58ccd231841c6ed6b38f12f07",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/codes-part-8.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/codes-part-8.jsonl",
+      "sha256_before": "f4885eb5fc1992b43d47cfcdc76b096022806bb0c2ba04855b0a5898302a8c85",
+      "kind": "move",
+      "sha256_after": "f4885eb5fc1992b43d47cfcdc76b096022806bb0c2ba04855b0a5898302a8c85",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/corrections.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/corrections.jsonl",
+      "sha256_before": "b390a757347d1efd115a23ced67229ee2e2607454360f436897469c48b2282c0",
+      "kind": "move",
+      "sha256_after": "b390a757347d1efd115a23ced67229ee2e2607454360f436897469c48b2282c0",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/coded/codebook-v2/pilot-codes.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/coded/codebook-v2/pilot-codes.jsonl",
+      "sha256_before": "6e98807eceec165a400992c046e22a753fcf3a2a3a7c4aaeb09c3a62ab149a63",
+      "kind": "move",
+      "sha256_after": "6e98807eceec165a400992c046e22a753fcf3a2a3a7c4aaeb09c3a62ab149a63",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/normalized/records.jsonl",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/normalized/records.jsonl",
+      "sha256_before": "bbd3962476ff030e09dfb25c5d8c7b22df7f2e42c8a453f15d42f8bffae081aa",
+      "kind": "move",
+      "sha256_after": "bbd3962476ff030e09dfb25c5d8c7b22df7f2e42c8a453f15d42f8bffae081aa",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/samples/pilot-blind-check.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/samples/pilot-blind-check.md",
+      "sha256_before": "54c554c998ebce19df17758593e376d20dc03be8ef006e1d02ce3caf0127b0fd",
+      "kind": "move",
+      "sha256_after": "54c554c998ebce19df17758593e376d20dc03be8ef006e1d02ce3caf0127b0fd",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/evidence/sources.yaml",
+      "new_path": "Work/Taplio Research/planning-and-analysis/evidence/sources.yaml",
+      "sha256_before": "e6f44c180221d322b8ad0812de02b4514fb1103fbc25940b7651883a8c9804eb",
+      "kind": "move",
+      "sha256_after": "0b1bd4136574f571d2716c6f5ea9c6746323e2fd93dee2d850cc3183a91a5a48",
+      "path_references_updated": true
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/foundation-and-pipeline-plan.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/foundation-and-pipeline-plan.md",
+      "sha256_before": "c6565a08ef677018fa35802e6557841f51bccdc24153589a3255ee1d21a29600",
+      "kind": "move",
+      "sha256_after": "3cd8ad5c28d27c2cc5e9428e3705a0e89fe2a246012422947fa07517e89106fb",
+      "path_references_updated": true
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/maps/employers/customer-profile-v1.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/maps/employers/customer-profile-v1.md",
+      "sha256_before": "67298c148e46bd6f7bd23de2589a297339b76eb66cbfef69d8cd8d7640e247ad",
+      "kind": "move",
+      "sha256_after": "67298c148e46bd6f7bd23de2589a297339b76eb66cbfef69d8cd8d7640e247ad",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/queries.yaml",
+      "new_path": "Work/Taplio Research/planning-and-analysis/queries.yaml",
+      "sha256_before": "66e6d1ac33c53e184eeff4df272d50e683565716fff1eef09ee56effa069b165",
+      "kind": "move",
+      "sha256_after": "66e6d1ac33c53e184eeff4df272d50e683565716fff1eef09ee56effa069b165",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/research/api-decisions.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/research/api-decisions.md",
+      "sha256_before": "02cfc35d8600379e8ccb5f28c70ac704d2e73ca937105544e9f36ca2b16b4385",
+      "kind": "move",
+      "sha256_after": "02cfc35d8600379e8ccb5f28c70ac704d2e73ca937105544e9f36ca2b16b4385",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/research/learning-card-builder-pains-with-consequence.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/research/learning-card-builder-pains-with-consequence.md",
+      "sha256_before": "e0f4d97aee39497b1ec0f910c155235f8b08dd6e52da98aa3b51cef7b077f7d5",
+      "kind": "move",
+      "sha256_after": "e0f4d97aee39497b1ec0f910c155235f8b08dd6e52da98aa3b51cef7b077f7d5",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/research/learning-card-employers-ask-for-shown-work.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/research/learning-card-employers-ask-for-shown-work.md",
+      "sha256_before": "fae206f89452c2d92f8e40520cad03717d6310ea0171458f1553cf066a0ac89b",
+      "kind": "move",
+      "sha256_after": "fae206f89452c2d92f8e40520cad03717d6310ea0171458f1553cf066a0ac89b",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/research/learning-card-hiring-side-say-versus-do.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/research/learning-card-hiring-side-say-versus-do.md",
+      "sha256_before": "f14e2013db4a539e8b3bc66c893f00018bb04986c70431daa76bcf514a48b92d",
+      "kind": "move",
+      "sha256_after": "f14e2013db4a539e8b3bc66c893f00018bb04986c70431daa76bcf514a48b92d",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/research/learning-card-small-accounts-build-posts.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/research/learning-card-small-accounts-build-posts.md",
+      "sha256_before": "1567f72c059fc478fa1782d885bed65751266838861603f8553d89b2c81215bf",
+      "kind": "move",
+      "sha256_after": "1567f72c059fc478fa1782d885bed65751266838861603f8553d89b2c81215bf",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/research/post-analysis.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/research/post-analysis.md",
+      "sha256_before": "8f50e700d7328d542fd0c4f309bdb22e1292d9c41a233e83b244517cc2c490d3",
+      "kind": "move",
+      "sha256_after": "8f50e700d7328d542fd0c4f309bdb22e1292d9c41a233e83b244517cc2c490d3",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/value-proposition/research-operating-plan.md",
+      "new_path": "Work/Taplio Research/planning-and-analysis/research-operating-plan.md",
+      "sha256_before": "1845bc330294ec6cb0ee45cb8bbc0c02edf0fe8705390c10833a47beca0017f4",
+      "kind": "move",
+      "sha256_after": "1845bc330294ec6cb0ee45cb8bbc0c02edf0fe8705390c10833a47beca0017f4",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/calls.jsonl",
+      "new_path": "Work/Taplio Research/results/calls.jsonl",
+      "sha256_before": "f9bed2768edabdf264df50346d05ff183c8b31b763e2d737d05121b7cb8be6d3",
+      "kind": "move",
+      "sha256_after": "f9bed2768edabdf264df50346d05ff183c8b31b763e2d737d05121b7cb8be6d3",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/chats/2026-12-06-round0-capability-probe.md",
+      "new_path": "Work/Taplio Research/results/chats/2026-12-06-round0-capability-probe.md",
+      "sha256_before": "79bd21897de67d5f9259f6447ad5e624c56225a8972b81d7a470bc9c12e3d48b",
+      "kind": "move",
+      "sha256_after": "79bd21897de67d5f9259f6447ad5e624c56225a8972b81d7a470bc9c12e3d48b",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132735-t1-plain-gtm-engineer.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132735-t1-plain-gtm-engineer.json",
+      "sha256_before": "77a34495b1cfc048fbf4dbf5ed47d7469082884689fb613ce075be336d8fecb7",
+      "kind": "move",
+      "sha256_after": "77a34495b1cfc048fbf4dbf5ed47d7469082884689fb613ce075be336d8fecb7",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132736-t2-cold-email-small.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132736-t2-cold-email-small.json",
+      "sha256_before": "f8a3a1fd6e0fab1161ed194a986ec9ade13a997042ca51d0ae0aa46cc2ea7c73",
+      "kind": "move",
+      "sha256_after": "f8a3a1fd6e0fab1161ed194a986ec9ade13a997042ca51d0ae0aa46cc2ea7c73",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132736-t3-phrase-clay.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132736-t3-phrase-clay.json",
+      "sha256_before": "f1e17ceff2c6b7ba5c637ef248f757164c6bb82c31a740e8160b575c6e11d6f3",
+      "kind": "move",
+      "sha256_after": "f1e17ceff2c6b7ba5c637ef248f757164c6bb82c31a740e8160b575c6e11d6f3",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132736-t4-two-words-or.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132736-t4-two-words-or.json",
+      "sha256_before": "ff8c682cd516de9d91031b27fa8c49c33e900482c4c2d81d44798e5888832471",
+      "kind": "move",
+      "sha256_after": "ff8c682cd516de9d91031b27fa8c49c33e900482c4c2d81d44798e5888832471",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132736-t5-low-bar-small.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132736-t5-low-bar-small.json",
+      "sha256_before": "ed815087f91674ca49266c7b62a7fee2083e0a972b7bcdfef89407519e767127",
+      "kind": "move",
+      "sha256_after": "ed815087f91674ca49266c7b62a7fee2083e0a972b7bcdfef89407519e767127",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132737-t6-no-query-default.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132737-t6-no-query-default.json",
+      "sha256_before": "78da53d2fb9cfc703ad44663c35da288762b9990b24b250c789d81a713154b9b",
+      "kind": "move",
+      "sha256_after": "78da53d2fb9cfc703ad44663c35da288762b9990b24b250c789d81a713154b9b",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132749-t1-plain-gtm-engineer.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132749-t1-plain-gtm-engineer.json",
+      "sha256_before": "f92c8727722971d01a61172b91c64a84d00564872acbc81cbe46ba208102b18f",
+      "kind": "move",
+      "sha256_after": "f92c8727722971d01a61172b91c64a84d00564872acbc81cbe46ba208102b18f",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132752-t2-cold-email-small.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132752-t2-cold-email-small.json",
+      "sha256_before": "e0c2a1f15a658e769eae130e13acabbed33fb2cbcb4304a963c9ec7ab86590d8",
+      "kind": "move",
+      "sha256_after": "e0c2a1f15a658e769eae130e13acabbed33fb2cbcb4304a963c9ec7ab86590d8",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132756-t3-phrase-clay.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132756-t3-phrase-clay.json",
+      "sha256_before": "8e41be0bb0ce7edb6419c248fd0950f36c9b9120e91aab3d000ea5d6aa18d1eb",
+      "kind": "move",
+      "sha256_after": "8e41be0bb0ce7edb6419c248fd0950f36c9b9120e91aab3d000ea5d6aa18d1eb",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132800-t4-two-words-or.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132800-t4-two-words-or.json",
+      "sha256_before": "199c1c8c9c240ce30f8cd35a2331ab024bb651ea360398105dd28ae514d9250f",
+      "kind": "move",
+      "sha256_after": "199c1c8c9c240ce30f8cd35a2331ab024bb651ea360398105dd28ae514d9250f",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132804-t5-low-bar-small.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132804-t5-low-bar-small.json",
+      "sha256_before": "bb23d0aaae4a48f0a5ba2c41f9a1538a8b5ca09ef9177f24671ce56983109bd3",
+      "kind": "move",
+      "sha256_after": "bb23d0aaae4a48f0a5ba2c41f9a1538a8b5ca09ef9177f24671ce56983109bd3",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T132808-t6-no-query-default.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T132808-t6-no-query-default.json",
+      "sha256_before": "803196d37ddec4161fa226d840a0996e3bcb9187e91a3aebdb8302cdafb87365",
+      "kind": "move",
+      "sha256_after": "803196d37ddec4161fa226d840a0996e3bcb9187e91a3aebdb8302cdafb87365",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T162801-p1-one-hiring-what-i-look-for.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T162801-p1-one-hiring-what-i-look-for.json",
+      "sha256_before": "22efacf3432f849f1cca398b8c3d9e0c3ca9c04d36e90de84d205aa28945b6f0",
+      "kind": "move",
+      "sha256_after": "22efacf3432f849f1cca398b8c3d9e0c3ca9c04d36e90de84d205aa28945b6f0",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T162808-p2-three-clay-data-under5k.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T162808-p2-three-clay-data-under5k.json",
+      "sha256_before": "06ac75bea0f6b9eab62c5acf47c6d00341023c212c7164b62f7c841ef2d4a996",
+      "kind": "move",
+      "sha256_after": "06ac75bea0f6b9eab62c5acf47c6d00341023c212c7164b62f7c841ef2d4a996",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T162817-p3-nine-build-file-under5k.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T162817-p3-nine-build-file-under5k.json",
+      "sha256_before": "d4d7c64b732b221336c6b7117277e21bb2acbe2de1ef24bb4ffa1c84ef29f63d",
+      "kind": "move",
+      "sha256_after": "d4d7c64b732b221336c6b7117277e21bb2acbe2de1ef24bb4ffa1c84ef29f63d",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T164209-p4-two-hired-by-project.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T164209-p4-two-hired-by-project.json",
+      "sha256_before": "767f4268851847cb26d3c46d4bbf856e2b1f478fba099ca9fdd450cd4c8b668a",
+      "kind": "move",
+      "sha256_after": "767f4268851847cb26d3c46d4bbf856e2b1f478fba099ca9fdd450cd4c8b668a",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T164226-p5-five-n8n-crm-under5k.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T164226-p5-five-n8n-crm-under5k.json",
+      "sha256_before": "99eff7f1fbf5b9a853ea0d486543d51c5992749f88eb799fcfb29f291acd93c8",
+      "kind": "move",
+      "sha256_after": "99eff7f1fbf5b9a853ea0d486543d51c5992749f88eb799fcfb29f291acd93c8",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/raw/20261206T164239-p6-seven-outbound-stopped.json",
+      "new_path": "Work/Taplio Research/results/raw/20261206T164239-p6-seven-outbound-stopped.json",
+      "sha256_before": "74c0433a8c2a29488adabbbb87d19773b70a25c8033801e0ca87bb79cac42c5b",
+      "kind": "move",
+      "sha256_after": "74c0433a8c2a29488adabbbb87d19773b70a25c8033801e0ca87bb79cac42c5b",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/p1-one-hiring-what-i-look-for.md",
+      "new_path": "Work/Taplio Research/results/readable/p1-one-hiring-what-i-look-for.md",
+      "sha256_before": "c30dd1d6d721f6b7475be8989748bbe89358251e7313ed4a33d065794a8d3e11",
+      "kind": "move",
+      "sha256_after": "c30dd1d6d721f6b7475be8989748bbe89358251e7313ed4a33d065794a8d3e11",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/p2-three-clay-data-under5k.md",
+      "new_path": "Work/Taplio Research/results/readable/p2-three-clay-data-under5k.md",
+      "sha256_before": "56d2a049288fab59e55de95fe5c81d08f71be6e3bc05f86d2c799647ecdeb82a",
+      "kind": "move",
+      "sha256_after": "56d2a049288fab59e55de95fe5c81d08f71be6e3bc05f86d2c799647ecdeb82a",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/p3-nine-build-file-under5k.md",
+      "new_path": "Work/Taplio Research/results/readable/p3-nine-build-file-under5k.md",
+      "sha256_before": "2189a38121dc610b27244a78bf6abcbb455831a3be51fdbd7335349afe2634e7",
+      "kind": "move",
+      "sha256_after": "2189a38121dc610b27244a78bf6abcbb455831a3be51fdbd7335349afe2634e7",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/p4-two-hired-by-project.md",
+      "new_path": "Work/Taplio Research/results/readable/p4-two-hired-by-project.md",
+      "sha256_before": "6a015044fa8c8eedb5b5baa6239de9ef62b8f410406162bec2d6e6f4b470ac9f",
+      "kind": "move",
+      "sha256_after": "6a015044fa8c8eedb5b5baa6239de9ef62b8f410406162bec2d6e6f4b470ac9f",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/p5-five-n8n-crm-under5k.md",
+      "new_path": "Work/Taplio Research/results/readable/p5-five-n8n-crm-under5k.md",
+      "sha256_before": "265b4be05999116336a0e54083364cb94b264f2b87810bfc87ebd9b19f266527",
+      "kind": "move",
+      "sha256_after": "265b4be05999116336a0e54083364cb94b264f2b87810bfc87ebd9b19f266527",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/p6-seven-outbound-stopped.md",
+      "new_path": "Work/Taplio Research/results/readable/p6-seven-outbound-stopped.md",
+      "sha256_before": "a6b2b8ddb178ba6af59f15cdfb90b5ef4ff19943547d54ab5360934ae811835e",
+      "kind": "move",
+      "sha256_after": "a6b2b8ddb178ba6af59f15cdfb90b5ef4ff19943547d54ab5360934ae811835e",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/t1-plain-gtm-engineer.md",
+      "new_path": "Work/Taplio Research/results/readable/t1-plain-gtm-engineer.md",
+      "sha256_before": "f28d50d9e5998189192eec9415fb46a103ec5d17f7eb81de2a0269b1323012db",
+      "kind": "move",
+      "sha256_after": "f28d50d9e5998189192eec9415fb46a103ec5d17f7eb81de2a0269b1323012db",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/t2-cold-email-small.md",
+      "new_path": "Work/Taplio Research/results/readable/t2-cold-email-small.md",
+      "sha256_before": "1c80606c7e04642ace1be99616191749d298787e51bba51331577359faa1e34e",
+      "kind": "move",
+      "sha256_after": "1c80606c7e04642ace1be99616191749d298787e51bba51331577359faa1e34e",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/t3-phrase-clay.md",
+      "new_path": "Work/Taplio Research/results/readable/t3-phrase-clay.md",
+      "sha256_before": "9c2752f24cb2ae87030a333390432ca6ee601b9ff72a2bd3394d755bd8020754",
+      "kind": "move",
+      "sha256_after": "9c2752f24cb2ae87030a333390432ca6ee601b9ff72a2bd3394d755bd8020754",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/t4-two-words-or.md",
+      "new_path": "Work/Taplio Research/results/readable/t4-two-words-or.md",
+      "sha256_before": "dddbb9d84a45fa731326be6dc1a0103126c367e86f8d1439585755b9506b81e7",
+      "kind": "move",
+      "sha256_after": "dddbb9d84a45fa731326be6dc1a0103126c367e86f8d1439585755b9506b81e7",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/t5-low-bar-small.md",
+      "new_path": "Work/Taplio Research/results/readable/t5-low-bar-small.md",
+      "sha256_before": "ae593863ae0d0d4189a5088a0439495970f29905572d18abff891911aa12a5c7",
+      "kind": "move",
+      "sha256_after": "ae593863ae0d0d4189a5088a0439495970f29905572d18abff891911aa12a5c7",
+      "path_references_updated": false
+    },
+    {
+      "old_path": "Work/content-creation/taplio-research/readable/t6-no-query-default.md",
+      "new_path": "Work/Taplio Research/results/readable/t6-no-query-default.md",
+      "sha256_before": "a121e845102e190a82fce495d0f95e982cc17d6fd1940fc3e9ec6cffdecafe7f",
+      "kind": "move",
+      "sha256_after": "a121e845102e190a82fce495d0f95e982cc17d6fd1940fc3e9ec6cffdecafe7f",
+      "path_references_updated": false
+    }
+  ],
+  "path_only_updates": [
+    "Work/Taplio Research/planning-and-analysis/foundation-and-pipeline-plan.md",
+    "Work/Taplio Research/planning-and-analysis/evidence/sources.yaml",
+    ".machine/scripts/taplio-search.py",
+    ".machine/scripts/taplio-normalize.py"
+  ],
+  "preservation": "Raw responses, ledger, normalized observations and coded records unchanged byte for byte. Only full workspace path references in selected plans and source notes updated. Historical snapshots remain unchanged.",
+  "historical_sources": "Machine chat folders and Building log copies retained in original locations."
+}

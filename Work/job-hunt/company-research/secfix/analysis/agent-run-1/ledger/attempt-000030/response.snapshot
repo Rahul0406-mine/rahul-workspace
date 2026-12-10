@@ -1,0 +1,44 @@
+job: open-roles-listed
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000030
+status: not enough evidence
+result:
+  coverage: One employer posting address was opened. It returned an unreadable script shell, so no role content was seen. The
+    employer job board as a whole and any aggregator listing were not read.
+  items:
+  - item_key: role-ashby-posting-59670476
+    text: 'An employer-hosted posting address exists and was opened on 2026-11-30, but it returned only a JavaScript-required
+      notice. State: unreadable page. This is not a confirmed listing, not a confirmed application route and not a closure.'
+    answer_type: observed
+    claim_numbers: [25]
+    outcome_references:
+    - {job: claim-answer-types, run_item_key: company, result_item_key: claim-25, study_version: secfix-pilot-2026-11-30}
+    team: unknown
+    workplace: unknown
+    date_seen: '2026-11-30'
+    link: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+    date_closed: null
+    state: unreadable page; listing, apply route and closure all unverified
+    role_title: unknown
+claim_numbers: [25]
+outcome_references:
+- {job: claim-answer-types, run_item_key: company, result_item_key: claim-25, study_version: secfix-pilot-2026-11-30}
+reasoning: 'Inventory: claim 25 is the only role evidence. The page returned a script shell, so title, team, workplace and apply
+  route are unknown. Under the rule that a missing or unreadable page does not prove closure, date_closed is null and the item
+  is preserved for later checking. Listing presence does not certify active hiring intent and is not assessed here. No other
+  role evidence is in the packet.'
+limits:
+- No role content was seen, so no role is confirmed open.
+- The employer job board index was not read, so other open roles are unknown, not absent.
+- No aggregator listing was checked.
+- The research log marks this read as not useful and the role details and application route as not verified.
+research_requests:
+- missing_fact: Rendered role text, team, workplace and application route for the posting, and the full list of roles on the employer board
+  source_sought: rendered Ashby posting, the Secfix Ashby board index, Secfix careers page
+  affected_decision: whether the role is open and what it asks for
+  stop_condition: role text read, or the page shows an explicit closed notice, or two failed retrievals logged

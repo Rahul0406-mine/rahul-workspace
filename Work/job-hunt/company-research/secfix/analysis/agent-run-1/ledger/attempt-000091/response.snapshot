@@ -1,0 +1,70 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-detoxi-partnerships"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-detoxi-partnerships"
+execution_attempt: "attempt-000091"
+status: "partial"
+result:
+  coverage: "One candidate use case examined (detoxi health insurance partnerships). One core job stated. Evidence is one company-published headline plus company promises; the story text was not read."
+  items:
+    - item_key: "job-detoxi-partnerships"
+      text: "When a company wants to partner with health insurers and ISO 27001 certification is part of getting there (situation inferred from the headline, trigger not stated), I want to complete ISO 27001 certification in a streamlined way, so I can enable health insurance partnerships. Company wording only, so this is a claimed job and not customer testimony. Success criteria are not stated beyond the word streamlined, which is not measurable. Customer role, buyer role, personal job, negative emotions and consideration set are unknown."
+      answer_type: "claimed"
+      claim_numbers:
+        - 19
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-detoxi-partnerships"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-detoxi-partnerships"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "claim-answer-types"
+          run_item_key: "company"
+          result_item_key: "claim-19"
+          study_version: "secfix-pilot-2026-11-30"
+      situation_claims:
+        - 19
+      motivation_claims:
+        - 19
+      outcome_claims:
+        - 19
+  situation_claims:
+    - 19
+  motivation_claims:
+    - 19
+  outcome_claims:
+    - 19
+claim_numbers:
+  - 19
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-detoxi-partnerships"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-detoxi-partnerships"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "claim-answer-types"
+    run_item_key: "company"
+    result_item_key: "claim-19"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Actor and progress sought were taken from claim 19, a Secfix headline: a customer named detoxi streamlined ISO 27001 certification to enable health insurance partnerships. The job is written in the fixed form with one core outcome (complete certification smoothly) and the higher purpose stated in the headline (enable health insurance partnerships). The situation is only implied, so it is inferred from claim 19 on the rule that a headline linking certification to partnerships implies certification was a condition for those partnerships. Whether the real core outcome is certification itself or the partnership is a boundary question the headline cannot settle. Only one core outcome appears, so no boundary revision is requested."
+limits:
+  - "Headline only; the detoxi story text was not read and the customer was not checked."
+  - "Streamlined is not a measurable success criterion and no level or direction is stated."
+  - "Trigger, negative emotions, consideration set, customer role and buyer role are not stated in any claim and stay unknown."
+  - "The personal job of the decision maker is unknown; no interviews exist."
+  - "Whether certification was required by the insurers is not stated."
+research_requests:
+  - missing_fact: "Full detoxi story text, customer role, what the health insurance partners required and what triggered the certification effort"
+    source_sought: "The detoxi story page on the Secfix customers site and any customer side statement"
+    affected_decision: "Whether situation, trigger, success criteria and higher purpose can move from inferred to observed or claimed"
+    stop_condition: "Story text read, or documented absence"

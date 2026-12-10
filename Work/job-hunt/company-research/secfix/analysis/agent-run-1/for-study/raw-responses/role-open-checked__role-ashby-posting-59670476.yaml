@@ -1,0 +1,33 @@
+job: "role-open-checked"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "role-ashby-posting-59670476"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  role: "role-ashby-posting-59670476"
+execution_attempt: "attempt-000074"
+status: "not enough evidence"
+result:
+  answer: "unknown"
+  reason_line: "The employer posting address returned only a JavaScript-required shell, so neither a live listing, an application route nor an explicit closure was seen."
+  link: "https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf"
+  checked_at: "2026-11-30T18:59:52"
+claim_numbers:
+  - 25
+outcome_references:
+  - job: "open-roles-listed"
+    run_item_key: "company"
+    result_item_key: "role-ashby-posting-59670476"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Evidence: claim 25 quotes the retrieved page text You need to enable JavaScript to run this app, and the open-roles-listed outcome records the same item as an unreadable page with listing, apply route and closure all unverified. Test: yes needs a supported employer listing and an available application route as of the check; no needs explicit closure or equivalent authoritative confirmation. Neither is present. A script shell is not a closure notice, and an unreadable page is not a listing, so the rule gives unknown with a refresh request. No application form was opened or used."
+limits:
+  - "The check is a single direct read on 2026-11-30 at 18:59:52; it is stale by any later reading."
+  - "No role title, team, workplace or application route was seen."
+  - "The employer board index and the Secfix careers page were not read, so other states of this posting are unknown."
+  - "Even a yes would show listing presence only, not verified hiring intent."
+research_requests:
+  - missing_fact: "Rendered role page or board entry showing the listing and application route, or an explicit closed notice"
+    source_sought: "rendered Ashby posting at the same address, the Secfix Ashby board index, the Secfix careers page"
+    affected_decision: "whether the answer moves from unknown to yes or no"
+    stop_condition: "role text and application route read, or an explicit closed notice seen, or two failed retrievals logged"

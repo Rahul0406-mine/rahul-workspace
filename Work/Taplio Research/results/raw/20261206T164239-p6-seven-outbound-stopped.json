@@ -1,0 +1,407 @@
+{
+ "id": "p6-seven-outbound-stopped",
+ "params": {
+  "query": "outbound stopped working, what we changed",
+  "max_days_old": 365,
+  "lang": "en",
+  "limit": 20
+ },
+ "request_url": "https://api.taplio.com/v1/inspirations?query=outbound+stopped+working%2C+what+we+changed&max_days_old=365&lang=en&limit=20",
+ "utc": "2026-12-06T16:42:39.151309+00:00",
+ "status": 200,
+ "response_headers": {
+  "Date": "Sun, 06 Dec 2026 16:42:44 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "56831",
+  "Connection": "close",
+  "CF-Ray": "a65cbebb99e6fdbe-SIN",
+  "CF-Cache-Status": "DYNAMIC",
+  "Accept-Ranges": "bytes",
+  "Cache-Control": "no-store",
+  "ETag": "W/\"ddff-60r/tMF9OETXU8ARoksTwKjFrQI\"",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31556926",
+  "Vary": "cookie,authorization, x-fh-requested-host, accept-encoding",
+  "alt-svc": "h3=\":443\"; ma=86400",
+  "x-cache": "MISS",
+  "x-cache-hits": "0",
+  "x-cloud-trace-context": "b2c8d0804b0ecec28bee3c444c5f1976;o=1",
+  "x-country-code": "SG",
+  "x-request-id": "req_Khdteu1hlNU",
+  "x-served-by": "cache-sin-wsap440097-SIN",
+  "x-timer": "S1796575359.330039,VS0,VE5044",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=habeCQmPdkVg%2FBRWUOAmdfSSLiUQLEiEPD3YzNwuLbCBUXMcHOBHWR2ySFVCYYfnwmtsHrqHkyD5jTAKOQq00sGAskL7dB0LN%2FKO4c8mhCd6buzx3DSQp5gkRQPgNZK%2FXA%3D%3D\"}]}",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+ },
+ "refresh_reason": null,
+ "response": {
+  "data": [
+   {
+    "content": "I learned early that most outbound fails before the first email is sent.\n\nNot because the message is bad.\n\nBecause the math doesn\u2019t work.\n\nEarly on, I spent time on copy.\nHooks. Openers. Personalization.\n\nSome campaigns worked.\nOthers didn\u2019t.\n\nWhen I looked closer, the difference wasn\u2019t language.\n\nIt was economics.\n\nCampaigns with average copy succeeded when the numbers made sense.\n\nCampaigns with great copy failed when they didn\u2019t.\n\nThat changed how I approach outbound.\n\nI stopped starting with \u201cWhat should we say?\u201d\n\nI started with \u201cWhat does this need to work?\u201d\n\n\u2192 Lifetime value.\n\u2192 Acceptable CAC.\n\u2192 How much we can afford to spend to prove value before a meeting.\n\nAt scale, personalization can hide bad offers.\n\nIt creates replies and activity.\nBut it never fixes the equation.\n\nA weak offer stays weak.\n\nA broken CAC to LTV ratio stays broken.\n\nThat\u2019s why copy has never been the leverage.\n\nHere\u2019s how I think about it now.\n\n\u2013 Lock the economics first\n\u2013 Design the offer to remove risk\n\u2013 Decide how much CAC you can afford to spend proving value\n\u2013 Use copy to deliver the message, not to rescue it\n\nWhen the math is right, copy gets simple.\n\nMost teams do this in reverse.\n\nThey polish words and hope the numbers follow.\n\nThe ones that scale fix the numbers first.\n\nWant to see how we design outbound strategies that convert?\n\nThat\u2019s what we do at C17 Lab.\n\nWe run a no-cost pilot campaign and show the process working before you commit.\n\nApply here: https://bit.ly/C17Pilot\n\nRepost this for someone rewriting copy instead of fixing the math.\n\nFollow Enzo Carasso \ud83e\uddf2 for more on outbound, offer design, and GTM execution.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7420072513558253568/",
+    "author": {
+     "name": "Enzo Carasso",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/coldoutreach",
+     "image": "https://ez4cast.s3.amazonaws.com/taplio-account/PPw8hU58h2",
+     "followers_count": 13915
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 131,
+     "comments": 97,
+     "shares": 1
+    },
+    "published_at": "2026-01-22T11:59:05.513Z"
+   },
+   {
+    "content": "I cut an outbound list from 10,000 contacts to 3,200. After changing one thing the replies jumped from 4.2% to 6.8%. Here\u2019s what changed.\n\n\nThe same campaign was run twice.\n\nSame ICP. Same message. Same sequences.\n\nFirst pass:\n\u2192 10,000 contacts\n\u2192 4.2% reply rate\n\nSecond pass:\n\u2192 3,200 contacts\n\u2192 6.8% reply rate\n\nThe only change was timing.\n\nFirmographics alone stopped working for outbound in 2025.\n\nVP of Sales at Series A SaaS, 50-200 employees looks perfect on paper.\nBut many of them:\n\u2192 Just signed 2-year contracts\n\u2192 Don't have room in their budget\n\u2192 Or even plan to leave in a few weeks\n\nPerfect ICP, but just bad timing. Not everyone is always in need of your product. \n\nWe fixed that by layering intent signals with \u03a1r\u03bf\u0455\u0440\u0435\u03bf V2.\n\nClient sells pipeline management software to SaaS.\n\nOld targeting:\n\u2192 B2B SaaS, 50-200 employees, Series A-B, US-based\n\u2192 VP of Sales or CRO\n\nResult: 10,000 contacts, 4.2% replies.\n\nNew targeting with Prospeo V2:\n\u2192 Same firmographics\n\u2192 Sales dept grew 30%+ last 90 days\n\u2192 Raised funding in last 6 months\n\u2192 Using Salesforce or HubSpot\n\nResult: 3,200 contacts, 6.8% replies.\n\nThe reply quality changed too.\n\nOld list replies:\n\u2192 \u201cNot a priority right now.\u201d\n\u2192 \u201cTry again in 6 months.\u201d\n\nNew list replies:\n\u2192 \u201cThis is something that is actually quite timely\u201d\n\u2192 \u201cWhat does your calendar look like?\u201d\n\nPeople already felt the pain when we reached out.\n\nHere is the exact search workflow we use:\n\n1) Start with firmographics\nIndustry, company size, funding stage, location.\n\n2) Add growth signals\n\u2192 Department headcount growth\n\u2192 Recent funding rounds\n\u2192 Active job postings\n\n3) Add tech stack filters\n\u2192 Current tools\n\u2192 Integrations we support\n\u2192 Competitors we replace\n\n4) Filter for contact quality\n\u2192 Verified email\n\u2192 Verified mobile\n\u2192 No incomplete data\n\nExport to CSV \u2192 enrich in Clay \u2192 push to Instantly.ai.\n\nThat is how we avoid burning through 50,000 contacts each quarter and instead hit 15,000 with 2x performance.\n\nThe three intent signals that win most:\n\n1) Department growth\nSales team grew 30%+ in 90 days = scaling = needs infrastructure.\n\n2) Recent funding\nFresh round = unfrozen budgets and leadership under pressure to act.\n\n3) Job postings\nHiring SDRs = thinking about outbound.\nHiring sales ops = thinking about tools.\nActive hiring = clear priority on that function.\n\nStack all three and you show up when the company is ready to buy, not when your sequence is ready to send.\n\nP.S. How are you finding real buying windows in your outbound right now?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7428074915309780993/",
+    "author": {
+     "name": "Kenny Damian",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/kenny-damian-90aba221a",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADdZYJoBQELtP2AjI9WwZNeXipRC6jDcpPI.jpg",
+     "followers_count": 10006
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 68,
+     "comments": 39,
+     "shares": 3
+    },
+    "published_at": "2026-02-13T13:57:46.768Z"
+   },
+   {
+    "content": "I cut an outbound list from 10,000 contacts to 3,200. After changing one thing the replies jumped from 4.2% to 6.8%. Here\u2019s what changed.\n\n\nThe same campaign was run twice.\n\nSame ICP. Same message. Same sequences.\n\nFirst pass:\n\u2192 10,000 contacts\n\u2192 4.2% reply rate\n\nSecond pass:\n\u2192 3,200 contacts\n\u2192 6.8% reply rate\n\nThe only change was timing.\n\nFirmographics alone stopped working for outbound in 2025.\n\nVP of Sales at Series A SaaS, 50-200 employees looks perfect on paper.\nBut many of them:\n\u2192 Just signed 2-year contracts\n\u2192 Don't have room in their budget\n\u2192 Or even plan to leave in a few weeks\n\nPerfect ICP, but just bad timing. Not everyone is always in need of your product. \n\nWe fixed that by layering intent signals with \u03a1r\u03bf\u0455\u0440\u0435\u03bf V2.\n\nClient sells pipeline management software to SaaS.\n\nOld targeting:\n\u2192 B2B SaaS, 50-200 employees, Series A-B, US-based\n\u2192 VP of Sales or CRO\n\nResult: 10,000 contacts, 4.2% replies.\n\nNew targeting with Prospeo V2:\n\u2192 Same firmographics\n\u2192 Sales dept grew 30%+ last 90 days\n\u2192 Raised funding in last 6 months\n\u2192 Using Salesforce or HubSpot\n\nResult: 3,200 contacts, 6.8% replies.\n\nThe reply quality changed too.\n\nOld list replies:\n\u2192 \u201cNot a priority right now.\u201d\n\u2192 \u201cTry again in 6 months.\u201d\n\nNew list replies:\n\u2192 \u201cThis is something that is actually quite timely\u201d\n\u2192 \u201cWhat does your calendar look like?\u201d\n\nPeople already felt the pain when we reached out.\n\nHere is the exact search workflow we use:\n\n1) Start with firmographics\nIndustry, company size, funding stage, location.\n\n2) Add growth signals\n\u2192 Department headcount growth\n\u2192 Recent funding rounds\n\u2192 Active job postings\n\n3) Add tech stack filters\n\u2192 Current tools\n\u2192 Integrations we support\n\u2192 Competitors we replace\n\n4) Filter for contact quality\n\u2192 Verified email\n\u2192 Verified mobile\n\u2192 No incomplete data\n\nExport to CSV \u2192 enrich in Clay \u2192 push to Instantly.ai.\n\nThat is how we avoid burning through 50,000 contacts each quarter and instead hit 15,000 with 2x performance.\n\nThe three intent signals that win most:\n\n1) Department growth\nSales team grew 30%+ in 90 days = scaling = needs infrastructure.\n\n2) Recent funding\nFresh round = unfrozen budgets and leadership under pressure to act.\n\n3) Job postings\nHiring SDRs = thinking about outbound.\nHiring sales ops = thinking about tools.\nActive hiring = clear priority on that function.\n\nStack all three and you show up when the company is ready to buy, not when your sequence is ready to send.\n\nP.S. How are you finding real buying windows in your outbound right now?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7428177280172204032/",
+    "author": {
+     "name": "Kenny Damian",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/kenny-damian-90aba221a",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADdZYJoBQELtP2AjI9WwZNeXipRC6jDcpPI.jpg",
+     "followers_count": 10006
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 67,
+     "comments": 31,
+     "shares": 4
+    },
+    "published_at": "2026-02-13T20:44:32.453Z"
+   },
+   {
+    "content": "The framework that transformed my business.  \n\n3 years ago, Capital Partners was doing well on paper.\n\nBut I had a problem:\n\nI was working IN the business, not ON it.\n\nI was reacting to opportunities, not creating them.\n\nI was known in the profession but had little influence in my target market.\n\nThen I went through Daniel Priestley\u2019s Key Person of Influence programme.\n\nThe impact on my thinking was huge and it changed our focus and strategy.\n\nHere are the 5 components that transformed the business:\n\n1. Pitch\n\nI stopped talking about what we do.\n\nI began focusing on the transformation we bring about.\n\nOne shift. Immediately better conversations.\n\n2. Publish\n\nI'd avoided content creation for years. I was always \"too busy.\"\n\nThen I went all in:\n\n\u2192 Launched 2 podcasts\n\u2192 Published frameworks\n\u2192 Launched a newsletter\n\u2192 Shared my thinking consistently.\n\nThe right clients started finding ME.\n\n3. Product\n\nI packaged our expertise into structured IP:\n\n - Plan \u2022 Portfolio \u2022 Partner\n - The Exit Strategy System\u2122\n - Future Map\n - Intelligent Investing\n\nSuddenly, we weren't selling wealth management and tax planning. We were selling outcomes.\n\n4. Profile\n\nI got intentional about visibility.\n\nNot vanity metrics. Strategic presence.\n\nThe compound effect?\n\n\u2192 Created trust at scale\n\u2192 Met billionaires and high-profile entrepreneurs \n\u2192 Was invited to speak at exclusive events across the UK, Europe, and the USA\n\n5. Partnerships\n\nThis was the unlock that I didn't see coming.\n\nCollaborating with M&A advisers and entrepreneur communities accelerated growth faster than any outbound strategy ever could.\n\nThe results:\n\n\u2713 Stronger brand\n\u2713 More focused positioning\n\u2713 Inbound, qualified pipeline\n\u2713 Work I actually want to do\n\nIn a world of generic AI-created content, your future clients want to engage with a real human they understand and trust\n\nThe KPI framework is effective because it provides a straightforward system for becoming the go-to expert in your field.\n\nIf you\u2019re a business owner, adviser, or aspiring entrepreneur, my challenge to you in 2026:\n\nBecome a Key Person of Influence in your niche.\n\nGood luck.\n\nPS If you want to subscribe to my newsletter, the link is in the comments box below.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7416623303362248704/",
+    "author": {
+     "name": "Alan Smith",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/alancapital",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAGL-osBB5J9FG7DYl7gbE6yJJeY4a6Hh8U.jpg",
+     "followers_count": 19294
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 156,
+     "comments": 34,
+     "shares": 4
+    },
+    "published_at": "2026-01-12T23:33:09.719Z"
+   },
+   {
+    "content": "THE PIVOT\n\nSomewhere in Bengaluru. \n\nDhruv Mehra and Ashish Tripathy met me for dinner.\n\nEarlier that day, we had a deep discussion about my future at Pype AI.\n\nThey asked me to lead healthcare growth.\nI almost said no. I knew nothing about healthcare.\n\nHere's what changed my mind.\nThat evening at 7 PM.\nI was ready to explain why real estate wasn't working.\n\nDhruv started first: \"Real estate isn't the market. We know.\"\nAshish: \"It's not you. It's the market fit.\"\nRelief washed over me.\n\nThen Dhruv said: \"We want you to lead healthcare.\"\n\nMe: \"But I know nothing about healthcare. HMS systems. Hospital operations.\"\nDhruv pulled up his laptop: \"Let me show you what 5 months of validation built.\"\n\nFinding 1: Patient communication is broken.\nFinding 2: The financial impact.\nFinding 3: Patient experience suffering,no staff capacity.\"\nFinding 4: System-wide problem.\nFinding 5: Hospitals desperate.\n\nThen Ashish opened his code.\n\"Here's what 5 months of building looks like.\"\n\nHe showed me the system:\nHMS Integrations:\nSmart Calling Logic:\nMulti-Language Support:\nContext Retention:\n\nAI remembers. Continue conversation. Not starting from scratch each time.\"\n\nPatient Data Privacy: \"Full compliance. No data leakage. Encrypted. Hospitals trust us with sensitive information.\"\n\nI sat there stunned.\n\nAshish continued:\n\"Every feature from validated pain:\n\u2192 Picks up every call (solves IVR) \u2192 Books 24/7 (solves after-hours)\n\u2192 Sends reminders (reduces no-shows) \u2192 Post-discharge follow-ups (retention) \u2192 Outbound campaigns (vaccine drives)\n\nNot just AI calling. Healthcare communication system.\"\n\nDhruv looked at me:\n\"We've done early hospitals through our networks.\nBut this market is huge. Need a pipeline. Process. Scale.\nYou did structured validation. Same skills. Different customers.\"\n\nMe: \"I don't know HMS-\"\n\nDhruv stopped me:\n\"You'll learn. We did. It took 7 months.\nI trust your execution. Work ethic. Ability to learn.\nDomain? You'll pick it up.\"\n\nThat moment.\nReal estate: 3 months, no validated pain.\nHealthcare: 5 months validation + technical depth.\n\n\"When do we start?\"\n\"Tomorrow.\"\n\nThat night. This photo.\nCelebrating clarity.\n\nWe knew what we were building. Who for. Why it mattered.\n\nWeek 2:\nBangalore: \"Can AI do post-discharge calls?\"\nDelhi: \"30% no-shows = \u20b918L loss. Pricing?\"\nMumbai : \"Send contract. I got my first POC.\"\n\nBy July:\nAdded hospitals.\nNot because I became an expert.\nBecause they'd done validation AND built proper tech.\nI scaled it.\n\nThe lesson:\nValidated pain + proper tech = market fit.\n\nReal estate: Looking for problems.\nHealthcare: They tell us problems. We have a solution.\n\nTomorrow: The mistake I almost made next.\n\nIf a founder showed you 5 months of validation + technical depth:\n\nThat trust changes everything.\n\n(Day 3/4)\n\n#StartupLife #TechSales #GTM #Pipelinegeneration #Outbound #0to1 #StartupReality #GrowthJourney #healthcare #realestate #hustle #Leadership #AgenticAI",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427317596116488192/",
+    "author": {
+     "name": "Kartik Khilwani",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/kartikhilwani",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAADPgz6kBpEg3Zkj75abdFUmVcl25MzJDgw0.jpg",
+     "followers_count": 2766
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 70,
+     "comments": 6,
+     "shares": 0
+    },
+    "published_at": "2026-02-11T11:48:27.802Z"
+   },
+   {
+    "content": "\"Posting on LinkedIn\" didn\u2019t take ColdIQ to $7M ARR.\n\nThis engine did.\n\nWhen I joined ColdIQ as Growth Lead we were just below $2M ARR.\n\nOutbound was working.\nBut ads weren\u2019t a real motion yet.\nAnd content didn't have a system behind it.\n\nI tried to scale the 3 motions, but it flopped.\n\nUntil I stopped treating them like 3 separate \u201cchannels\u201d\u2026\n\n\u2026and built one GTM engine where each touch makes the next touch cheaper.\n\n(That engine is the graphic attached)\n\nWhat actually changed for us\n\n1) We defined the ICP + tiering first\n\nNot \u201cmore leads.\u201d\nA clear list of who we want, and how aggressive we are by tier.\n\n2) We standardized messaging\n\nOne narrative across content, ads, and outbound.\nSame brain. Different format.\n\n3) We made each channel do its real job\n\n\u2192 Content = trust + signal (who\u2019s leaning in, what angles hit)\n\n\u2192 Ads = controlled repetition (amplify what\u2019s already resonating, stay present, target your ICP)\n\n\u2192 Outbound = conversion (prioritize based on signals, not volume)\n\n4) We added RevOps orchestration so everything talks to each other\n\nThis is the glue.\n\nAll intent signals + enrichment + workflows flow through one system:\nCRM \u2194 Clay \u2194 outbound tools \u2194 ad audiences \u2194 attribution.\n\nWe used AI + GTM tech to automate the boring parts so we could move faster:\n\ncapture signals \u2192 enrich + score \u2192 route + sequence \u2192 retarget \u2192 track what actually creates pipeline\n\nThat creates a compounding loop.\n\nThat\u2019s how we 2x our revenue, with LinkedIn as our main pipeline channel.\n\nThe uncomfortable lesson for me was this:\n\nIt can look like you're \u201cwinning on LinkedIn\u201d\u2026\n\nand still be losing in pipeline.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413964892019408896/",
+    "author": {
+     "name": "Ivan Guerrero Falco",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/ivanfalco",
+     "image": "https://media.licdn.com/dms/image/v2/D4E03AQE9ei-DgQkqfw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1694213343729?e=1730332800&v=beta&t=EaFY_6HkgmxGkLYhA6Ct_vSHuIhcovv0V2ZK6MjSuA4",
+     "followers_count": 19448
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 59,
+     "comments": 29,
+     "shares": 2
+    },
+    "published_at": "2026-01-05T15:29:35.064Z"
+   },
+   {
+    "content": "\"Can you send me an email about this?\"\nI used to HATE hearing this on cold calls.\n\nUntil I realized I was doing it all wrong.\n\nWhat changed everything:\n\nI stopped making cold calls my first touch.\n\nNow here's what happens instead \u2193\n\nWhen a prospect says \"just email me,\" I respond:\n\n\"Absolutely. I actually tried reaching out multiple times, most recently last week. \n\nSubject line was '[exact subject].' Did you happen to see it?\"\n\nSilence.\n\nThat's when they actually start listening.\n\nBecause now they realize:\n\n\u00a01. This isn't random\n\u00a02. I've done my homework\n\u00a03. Email clearly wasn't working\n\nThen I continue:\n\n\"I've been trying to reach you because I noticed [specific trigger]. \n\nBased on what I'm seeing with [their situation], I think there's a real opportunity to [specific value].\"\n\nBoom. Now we're having a real conversation.\n\nWhat most reps miss:\n\nPhone calls feel uncomfortable to prospects. You're a stranger asking questions they're not ready to answer about a company they've never heard of.\n\nSo when they say \"email me,\" they're not blowing you off, they're asking for context first.\n\nThat's exactly why I send emails before calling. \n\nAnd to make sure they actually land (not spam), I use @Maildoso to keep my deliverability clean. Set it up in 5min and see your open rate rise!\u00a0\n#Maildosopartner \n\nBecause what's the point of \"warming them up\" if your emails never arrive?\n\nThe email creates familiarity. \n\nThe call creates the meeting.\n\nWhen you call someone who's already seen your name, your company, and your business case, even if they didn't respond, you're not a random interruption anymore.\n\nYou're a persistent professional who clearly believes you can help.\n\nMy framework:\n\n1- Send a solid email sequence first\u00a0\n2- Wait 3-5 days minimum\n3- Call + Reference the email immediately when they object\n4- Tie it to a specific, relevant trigger\n5- Book the meeting\n\nStop treating email and phone as either/or.\nThey work together.\n\nThe email earns you the right to call.\nThe call earns you the right to meet.\n\nWhat's your take, email first or call first?\n\nFollow me @Jonathan Molina for more outbound tactics!",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7421899814969262080/",
+    "author": {
+     "name": "Jonathan Molina",
+     "headline": "Hi there \ud83d\udc4b\n\nAccidental switch to sales - turned out to be the best move I\u2019ve ever made.\n\nI started at the bottom as an Associate SDR, coming from a background in international relations and public sector work. What I found in sales? Full ownership, constant learning, and space to channel my overachiever mindset without being held back.\n\nNow an AE at Deel, I focus on new business and thrive in the discovery stage, where the real conversations happen.\n\nI share honest takes on sales, cold calling, and navigating bold career pivots.\nFollow me if you're into that.",
+     "profile_url": "https://www.linkedin.com/in/jonathan-molina-account-executive",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA-6hgMBdr8YHgIEXI9l1wEiOQlWOB2A-7g.jpg",
+     "followers_count": 22489
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 85,
+     "comments": 49,
+     "shares": 0
+    },
+    "published_at": "2026-01-27T13:00:08.119Z"
+   },
+   {
+    "content": "How to outreach like the top 1%\n(Instantly and lemlist, Levander just released their benchmarks)\n\nHere is what the top campaigns had in common:\n\nStep 1: Fix the car\u2019s engine before you drive the car\n\nBefore anyone touches copy, we check the foundation.\n\n\u21b3 Is the targeting actually good, or just filtered by persona and company size?\n\u21b3 Is the data accurate and up to date? Do we have a system in place to keep it accurate?\n\u21b3 Are emails landing in the inbox at all? Do we have a deliverability system in place?\n\nDon\u2019t spend a week on copy when the segmentation strategy was wrong from day one. It\u2019s like fixing the colour of the car when the engine doesn\u2019t run.\n\nWe use Clay for all signals, enrichment, tiering, and scoring, all in one place.\nWe use EmailBison  and EmailGuard  to run our automated email infrastructure.\n\nStep 2: Test ONE thing at a time\n\nNew ICP. New angle. New tool. Never all three at once.\n\n\u21b3 Change one variable per test \u2192 targeting, copy, sequence structure\n\u21b3 If two things change at once, you learn nothing\n\u21b3 If you slow down to get the right foundation, you get to the desired outcome faster\n\nStep 3: Build feedback loops\n\nStart paying attention to:\n\n\u21b3 Which segments actually replied (vertical, persona, signal)\n\u21b3 Where people stopped responding (which step, on what angle, why)\n\u21b3 Which objections came up more than once\n\nIf you are building outbound from scratch right now, make learning the #1 KPI.\nNo meetings booked. Learning.\n\nCross-validate this against your sales calls using HubSpot  + Fellow - AI Meeting Assistant \n\nStep 4: Write down and systemize what works\n\nWhen something starts performing, document it.\nThen systemize it.\n\n\u21b3 Segmentation and targeting logic that worked\n\u21b3 Deliverability standards that outperform other patterns\n\u21b3 Messaging patterns that came from real conversations\n\nHere is what healthy looks like for reference:\n\nConnection acceptance rate: 30\u201340% = strong\nCold email reply rate: 2\u20135% = stable \u00b7 8%+ = strong\nPositive reply rate: 8\u201312% = healthy\nBounce rate: under 3% = safe\n\nIf you are below these, the problem is usually in Step 1 or Step 3.\nNot the copy.\n\nOutbound gets less exciting once it is structured.\n(This is how you know it\u2019s working)\n\nGo-to-market channels don't change that much.....\nThe modern GMT tools and playbooks just amplify what's working \n(or what is not)\n\nDo you feel you have everything in place to run truly structured experiments?\n\nIf you think somebody else would benefit from this, repost it.\n\nP.S. We build and run this system end-to-end for B2B GTM teams at Growth Today.\nIf you want to see what this looks like for your pipeline, book time with me.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7468632787366072320/",
+    "author": {
+     "name": "Jani Vrancsik",
+     "headline": "Enterprise Clay Partner agency founder | Sales leaders: I'll help you build a scalable outbound engine that gets meetings booked on autopilot in the next 180 days | DM me \"outbound\" to learn more",
+     "profile_url": "https://www.linkedin.com/in/janivrancsik",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAyVlXMBT484Y_KLDJqBYrRXUvNb9emEq9I.jpg",
+     "followers_count": 12132
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 84,
+     "comments": 100,
+     "shares": 2
+    },
+    "published_at": "2026-06-05T12:00:16.995Z"
+   },
+   {
+    "content": "How to cold email like the top 1%\n(after analysing 670k+ B2B messages in Instantly.ai  and lemlist )\n\nStep 1: Fix the car\u2019s engine before you drive the car\n\nBefore anyone touches copy, we check the foundation.\n\n\u21b3 Is the targeting actually good, or just filtered by persona and company size?\n\u21b3 Is the data accurate and up to date? Do we have a system in place to keep it accurate?\n\u21b3 Are emails landing in the inbox at all? Do we have a deliverability system in place?\n\nDon\u2019t spend a week on copy when the segmentation strategy was wrong from day one.\nIt\u2019s like fixing the colour of the car when the engine doesn\u2019t run.\n\nWe use Clay  for all signals, enrichment, tiering, and scoring, all in one place.\nWe use EmailBison  and EmailGuard to run our automated email infrastructure.\n\nStep 2: Test ONE thing at a time\n\nNew ICP. New angle. New tool. Never all three at once.\n\n\u21b3 Change one variable per test \u2192 targeting, copy, sequence structure\n\u21b3 If two things change at once, you learn nothing\n\u21b3 If you slow down to get the right foundation, you get to the desired outcome faster\n\nStep 3: Build feedback loops\n\nStart paying attention to:\n\n\u21b3 Which segments actually replied (vertical, persona, signal)\n\u21b3 Where people stopped responding (which step, on what angle, why)\n\u21b3 Which objections came up more than once\n\nIf you are building outbound from scratch right now, make learning the #1 KPI.\nNo meetings booked. Learning.\n\nStep 4: Write down and systemize what works\n\nWhen something starts performing, document it.\nThen systemize it.\n\n\u21b3 Segmentation and targeting logic that worked\n\u21b3 Deliverability standards that outperform other patterns\n\u21b3 Messaging patterns that came from real conversations\n\nHere is what healthy looks like for reference:\n\nConnection acceptance rate: 30\u201340% = healthy \u00b7 50%+ = strong\nCold email reply rate: 3\u20138% = stable \u00b7 10%+ = strong\nPositive reply rate: 8\u201312% = healthy\nBounce rate: under 3% = safe\n\nIf you are below these, the problem is usually in Step 1 or Step 3.\nNot the copy.\n\nOutbound gets less exciting once it is structured.\n(This is how you know it\u2019s working)\n\nNo go-to-market channel does not change that much.\nThe channel only amplifies what is already working underneath it.\n(or what is not)\n\nDo you feel you have everything in place to run truly structured experiments?\n\nIf you think somebody else would benefit from this, repost it.\n\nP.S. We build and run this system end-to-end for B2B GTM teams who 1)know their ICP 2) have run outbound 3) have a sales team in place. DM me if that's you.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7477330243326881792/",
+    "author": {
+     "name": "Brigitta Ruha",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/brigittaruha",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/taplio-account/evQ9b6MjQ-",
+     "followers_count": 20550
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 109,
+     "comments": 117,
+     "shares": 3
+    },
+    "published_at": "2026-06-29T12:00:52.087Z"
+   },
+   {
+    "content": "My Sales and CS predictions for 2026:\n\n1. AI in sales finally graduates from time savings to performance.\n\nTime-saving AI (emails, CRM updates) becomes baseline. The advantage shifts to AI that actually raises win rates and shortens sales cycles. I\u2019m already seeing our customers do this in the wild. \u201cDo the same things faster\u201d didn\u2019t close the quota gap. Deals are still complex. Buyers\u2019 expectations are higher. And boards got stricter. That strategy gets punished.\n\n2. AI will erase product differentiation. HOW you sell will decide who survives.\n\nLook around\u2026 It\u2019s the same AI features, same messaging, everywhere. Sales leaders waiting on product to \u201csave them\u201d will get crushed in competitive blood baths. HOW you sell now determines IF you sell. Speed, frictionless process, buyer enablement, exec involvement. Buying experience becomes top 3 priority.\n\n3. Teams optimizing for sales calls will slow down fighting the inevitable change.\n\nFirst, digital shifted information access to buyers. Then self-service tilted control. Now AI is accelerating both. The power dynamic flipped. Most buying work happens outside calls. Teams still optimizing for call time are fighting how buyers buy today. Winners facilitate buying: champion selling, async selling, buyer enablement tools.\n\n4. Forecast accuracy\u2019s finally solved using buying signals & AI. RIP rep opinions.\n\nBetter stages, MEDDIC and CRM rules are old-school troubleshooting. When AI analyzes every email, call, and deal room buying activity, it dwarfs rep input. Stakeholder adds, asset consumption, MAP progress, internal sharing, risk analysis \u2013 all trackable. Leaders still fixing \u201crep input\u201d will keep getting surprised.\n\n5. Winners go \u2018old-school\u2019 again to crack outbound. The rest get stuck in AI traps.\n\nOutbound is an attention game. A tactic works. Everyone copies it. Then it dies. AI\u2019s getting good enough at email, so the herd runs towards it. But this time, the cycle will shift faster. Great emails will become table stakes, so it stops working. Which is why we\u2019ll see a comeback: phone, small events, direct mail, gifting \u2013 with AI reserved for targeting & research. Not automating everything.\n\n6. The power dynamics will shift from reps to buyer-side agents. Fast.\n\nForrester says agentic RFQs are coming, and 20% of sellers will be forced into agent-led quote negotiations in 2026. If seller-side AI isn\u2019t embedded across the selling workflow to counter, reps will lose leverage long before negotiations even start.\n\n7. CS is moving closer to revenue, whether CS likes it or not.\n\nBoards are pushing back on linear CS scale when retention and expansion don\u2019t move with hiring. The CS model built around \u201crelationship coverage\u201d stopped scaling. More check-ins didn\u2019t lift NRR \u2013 so CS lost budget leverage. The teams that win in 2026 will be smaller, run CS with sales-grade skills (discovery, multithreading, value proof), and be directly accountable for improving NRR.\n\n\u2014\u2014\n\nWhat\u2019s your boldest 2026 prediction?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7414302302603485186/",
+    "author": {
+     "name": "Gal Aga",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/galaga",
+     "image": "https://media.licdn.com/dms/image/C4E03AQGiZ-EyjMd7Rg/profile-displayphoto-shrink_100_100/0/1653970023250?e=1694044800&v=beta&t=_rgIGFbo2ek1NvcQIYtnWdnfX2BqI4bOszk7k9mzuyc",
+     "followers_count": 90649
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 172,
+     "comments": 70,
+     "shares": 0
+    },
+    "published_at": "2026-01-06T13:50:20.016Z"
+   },
+   {
+    "content": "This Friday, I\u2019m moderating a panel at the Apollo x Creatop event, and this one goes deep into outbound as it actually works today.\n\nTogether with Dimitrije Jimmy Re\u0161etar, Teodora Vukasinovic \ud83d\udd25, Teodora Rafailovi\u0107, and Milana Petkovic, we\u2019ll break down outbound from data \u2192 outreach \u2192 response \u2192 close \u2192 scale.\n\nHere\u2019s what we\u2019re covering:\n\n\u2022 What data really means in outbound, and how teams actually get quality data\n\u2022 How outreach has evolved (and what stopped working, but people still do)\n\u2022 What targeting the right person actually looks like in practice\n\u2022 What impacts response rate today (LinkedIn activity, timing, Calendly, follow-ups, tools like Apollo)\n\u2022 What really drives close rate (systems, touchpoints, cold calling, funnels)\n\u2022 Where teams most often break outbound when they try to scale it\n\nWhether you\u2019re:\n\u2192 just starting with outbound\n\u2192 refining your sales motion\n\u2192 or scaling a sales team\n\nYou\u2019ll leave with practical insights.\n\nSee you on Friday!",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7419836023465140224/",
+    "author": {
+     "name": "Milica Balaban",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/milicabalaban",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAB7BoW4BAEIjMk69hu2RTUGp6QXxdZeCTM0.jpg",
+     "followers_count": 22962
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 162,
+     "comments": 56,
+     "shares": 2
+    },
+    "published_at": "2026-01-21T20:19:21.881Z"
+   },
+   {
+    "content": "We rebuilt the old SDR playbook from scratch.\n\nThe old one was built for 2019 SaaS. We're selling AI in 2026 and it just wasn't working anymore.\n\nOn Feb 18 at 9 AM PT | 6 PM CET, I'm doing a live session with Charles from lemlist to walk through what actually worked and what we're still figuring out.\n\nWhat I'll cover:\n- Why we stopped hiring \"experienced SDRs\" (and who we hire instead)\n- The one automation decision that bought us 15 hours/week\n- How we use our own product in outreach (and 3x'd meeting conversion)\n- Why inbound is strong but we're still doubling down on outbound\n\nFormat: 45 min, live Q&A, templates shared after.\nLink in comments.\n\nWant to learn more about our outbound strategy at\u00a0ElevenLabs?\nFollow Shana Inch, Laura Brady, Kate Kawa, Szymon Galazka, Oscar Lanzendorf, Lorenzo Minissale, Sebastian M\u00fcller\n\n#outbound #pipegen #aigtm #elevenlabs",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7426889196902043648/",
+    "author": {
+     "name": "Jonathan C.",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/chemouny",
+     "image": "https://app.tweethunter.io/emptyProfile.jpg",
+     "followers_count": 2026
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 206,
+     "comments": 43,
+     "shares": 5
+    },
+    "published_at": "2026-02-10T07:26:09.470Z"
+   },
+   {
+    "content": "We rebuilt the old SDR playbook from scratch.\n\nThe old one was built for 2019 SaaS. We're selling AI in 2026 and it just wasn't working anymore.\n\nOn Feb 18 at 9 AM PT | 6 PM CET, I'm doing a live session with Charles from lemlist to walk through what actually worked and what we're still figuring out.\n\nWhat I'll cover:\n- Why we stopped hiring \"experienced SDRs\" (and who we hire instead)\n- The one automation decision that bought us 15 hours/week\n- How we use our own product in outreach (and 3x'd meeting conversion)\n- Why inbound is strong but we're still doubling down on outbound\n\nFormat: 45 min, live Q&A, templates shared after.\nLink in comments.\n\nWant to learn more about our outbound strategy at\u00a0ElevenLabs?\nFollow Shana Inch, Laura Brady, Kate Kawa, Szymon Galazka, Oscar Lanzendorf, Lorenzo Minissale, Sebastian M\u00fcller\n\n#outbound #pipegen #aigtm #elevenlabs",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7426890217602871296/",
+    "author": {
+     "name": "Jonathan C.",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/chemouny",
+     "image": "https://app.tweethunter.io/emptyProfile.jpg",
+     "followers_count": 2026
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 275,
+     "comments": 46,
+     "shares": 5
+    },
+    "published_at": "2026-02-10T07:30:12.824Z"
+   },
+   {
+    "content": "\ud83d\udc49 After years of working with B2B companies worldwide, I\u2019ve noticed a shift in how I see the game. On paper, the advice is always the same:\n\n\u201cFix the funnel.\u201d\n\u201cRun better ads.\u201d\n\u201cPost more content.\u201d\n\nAnd look - we do all of that for our clients. It works. It drives meetings and revenue. But here\u2019s the truth nobody wants to admit:\n\n\ud835\udde6\ud835\uddfc\ud835\uddfa\ud835\uddf2\ud835\ude01\ud835\uddf6\ud835\uddfa\ud835\uddf2\ud835\ude00 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\ude01\ud835\uddee\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\uddf0\ud835\ude00 \ud835\uddee\ud835\uddff\ud835\uddf2\ud835\uddfb\u2019\ud835\ude01 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\uddfd\ud835\uddff\ud835\uddfc\ud835\uddef\ud835\uddf9\ud835\uddf2\ud835\uddfa.\n\nI\u2019ve seen teams do everything \u201cright\u201d for years. They\u2019ve got 2,000 posts under their belt, hundreds of videos, and they\u2019ve tested every hook and outreach template in the book.\n\nYet, the needle barely moves.\n\nThen I see the opposite. A company makes a few small moves on LinkedIn and suddenly, deals start flying in.\n\nSame volume. Same effort. Massive results.\n\n\ud835\udde6\ud835\uddfc, \ud835\ude04\ud835\uddf5\ud835\uddee\ud835\ude01\u2019\ud835\ude00 \ud835\uddee\ud835\uddf0\ud835\ude01\ud835\ude02\ud835\uddee\ud835\uddf9\ud835\uddf9\ud835\ude06 \ud835\uddf5\ud835\uddee\ud835\uddfd\ud835\uddfd\ud835\uddf2\ud835\uddfb\ud835\uddf6\ud835\uddfb\ud835\uddf4?\n\nIt\u2019s not about personal vs. corporate brands, or experts vs. agencies. It\u2019s anyone selling B2B.\n\nThe difference is \ud835\udde3\ud835\uddee\ud835\uddf0\ud835\uddf8\ud835\uddee\ud835\uddf4\ud835\uddf6\ud835\uddfb\ud835\uddf4.\n\nI\u2019m not talking about design or visuals. I\u2019m talking about how the market \"gets\" you in five seconds:\n\n-The actual problem you\u2019re solving.\n-Who is this for.\n-Why your way is better.\n-Why you\u2019re the only logical choice.\n\nWhen the packaging is off, everything feels heavy. Your content gets likes, but no buyers. Your outbound gets replies, but no meetings.\n\nBut when the packaging clicks? \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\uddf2\ud835\ude05\ud835\uddee\ud835\uddf0\ud835\ude01 \ud835\ude00\ud835\uddee\ud835\uddfa\ud835\uddf2 \ud835\ude01\ud835\uddee\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\uddf0\ud835\ude00 \ud835\ude00\ud835\ude02\ud835\uddf1\ud835\uddf1\ud835\uddf2\ud835\uddfb\ud835\uddf9\ud835\ude06 \ud835\ude00\ud835\ude01\ud835\uddee\ud835\uddff\ud835\ude01 \ud835\ude04\ud835\uddfc\ud835\uddff\ud835\uddf8\ud835\uddf6\ud835\uddfb\ud835\uddf4!\n\nI keep seeing this pattern: same expertise, same team, same marketing channels. \n\nBut after we reposition the message? Sales cycles shrink and revenue jumps - sometimes by millions in a single quarter.\n\nIt\u2019s not because we found a \u201csecret\u201d lead gen hack. It\u2019s because the market finally understood the value.\n\nIt\u2019s funny - most people hire us to fix their lead gen. But this week, a client stopped me mid-sentence and said: \n\n\"You know what you actually are? You\u2019re translation experts. You translate what we do into what people actually want to buy.\"\n\nWell, I couldn't have said it better myself.\n\nYes, we\u2019ll build the funnel and refine the outbound. But the \"overnight\" results usually come from \ud835\uddd6\ud835\uddf9\ud835\uddee\ud835\uddff\ud835\uddf6\ud835\ude01\ud835\ude06. We look at what your buyer is actually hearing. We find the gap between what you do and what the market thinks you do - and we close it.\n\nOnce that happens, lead gen stops feeling like a push and starts feeling like a pull.\n\nYou\u2019ve seen those companies that can send 50 messages and land a client in 2 days, over and over again. That isn\u2019t luck. Their positioning is doing half the selling before the first call even happens.\n\nMeanwhile, there are incredible companies out there - true experts - who can\u2019t reach the right buyers. Not because they aren\u2019t good, but because their value isn't resonating.\n\nIf you\u2019re putting in the work - the content, the outbound, the ads - but the revenue isn't matching the effort...\n\nYou might not have a lead gen problem.\n\nYou might have a packaging problem\u2026\n\nP.S. Feel free to send me a DM if this resonates.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7427813534828302337/",
+    "author": {
+     "name": "Artem Smirnov",
+     "headline": "\ud83d\udc49 \ud835\uddea\ud835\uddf5\ud835\uddee\ud835\ude01 \ud835\udddc \ud835\uddf1\ud835\uddfc: I help B2B companies get more leads, sales and clients every single month. To do that I'm using my proven strategies: \ud835\udfed) LinkedIn marketing and lead generation campaigns, \ud835\udfee) cold email campaigns to increase volume up to 1000+ contacts per day (depending on your goals), and \ud835\udfef) retargeting ads (Meta Ads or LinkedIn Ads or Google Ads) to increase conversions.\n\n\ud835\uddea\ud835\uddf5\ud835\uddfc \ud835\uddf6\ud835\ude00 \ud835\ude01\ud835\uddf5\ud835\uddf6\ud835\ude00 \ud835\uddf3\ud835\uddfc\ud835\uddff:\nOur proven strategies work for any business selling high-ticket products and services like:\n\n-B2B tech companies,\n-Financial services companies,\n-Advertising agencies,\n-Software development companies,\n-Marketing agencies,\n-SEO agencies,\n-Branding agencies,\n-UX design studios,\n-B2B consultants,\n-Advisors,\n-Experts,\n-Professional service providers,\n-Public speakers,\n-Business coaches,\n-Management consulting firms,\n-Construction companies.\n\n**I've worked with many companies and entrepreneurs for the last 12 years, including small businesses and even big brands like Google, HubSpot, T-mobile, Microsoft, Hewlett Packard Enterprise, Stripe, IBM, Skoda, MaxMara, Century 21, Lotto, Nestle, Lukoil, Gazprom, KTM, Pirelli, Fisher and Kappa and many many more.**\n\n\u2705 \ud835\udddb\ud835\uddf2\ud835\uddff\ud835\uddf2 \ud835\uddee\ud835\uddff\ud835\uddf2 \ud835\uddf7\ud835\ude02\ud835\ude00\ud835\ude01 \ud835\ude00\ud835\uddfc\ud835\uddfa\ud835\uddf2 \ud835\uddff\ud835\uddf2\ud835\ude00\ud835\ude02\ud835\uddf9\ud835\ude01\ud835\ude00 \ud835\uddf3\ud835\uddff\ud835\uddfc\ud835\uddfa \ud835\uddfa\ud835\ude06 \ud835\uddf0\ud835\uddf9\ud835\uddf6\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\ude00 \ud835\uddff\ud835\uddf2\ud835\uddf0\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\uddf9\ud835\ude06:\n- Software development company -> scaled from $7.1 mil to $24.3 mil (revenue) in just 12 months\n- UX design company -> scaled from \u00a3550k to 4.2 mil (revenue) in 12 months\n- SEO agency -> helped them generate $3.1 mil in new contracts in just 11 months\n- Facebook ads agency -> $2.6 mil in new contracts in 12 months\n- Financial services company -> $31.1 mil in new revenue from the leads we generated for them in 10 months\n- IT consulting firm (+software development) -> $18.4 mil (revenue) from new projects they got in just 12 months\n\n\ud835\udddb\ud835\uddfc\ud835\ude04 \ud835\uddf6\ud835\ude01 \ud835\ude04\ud835\uddfc\ud835\uddff\ud835\uddf8\ud835\ude00: \n\u2714\ufe0f 1-on-1 Coaching / Consulting\n\u2714\ufe0f Group Coaching\n\u2714\ufe0f Done-For-You Services: hire my team to generate leads and sales for you\n\n\ud835\udddb\ud835\uddfc\ud835\ude04 \ud835\ude01\ud835\uddfc \ud835\uddf4\ud835\uddf2\ud835\ude01 \ud835\uddf6\ud835\ude01: \n- send me a DM here on LinkedIn to see if we are a good fit\n- or email me at: artem@smirnovartem.com\n\n\ud835\uddd7\ud835\uddfc\ud835\ude04\ud835\uddfb\ud835\uddf9\ud835\uddfc\ud835\uddee\ud835\uddf1 \ud835\uddfa\ud835\ude06 \ud835\uddef\ud835\uddfc\ud835\uddfc\ud835\uddf8 - \ud835\udde7\ud835\uddf5\ud835\uddf2 \ud835\uddd5\ud835\udde0\ud835\udff4 \ud835\uddd9\ud835\uddfc\ud835\uddff\ud835\uddfa\ud835\ude02\ud835\uddf9\ud835\uddee - \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\uddd9\ud835\udde5\ud835\uddd8\ud835\uddd8 \ud835\uddf5\ud835\uddf2\ud835\uddff\ud835\uddf2:\nhttps://smirnovartem.com/the-book/\n\n\ud835\uddea\ud835\uddf2\ud835\uddef\ud835\ude00\ud835\uddf6\ud835\ude01\ud835\uddf2:\nwww.smirnovartem.com\n\n\ud835\uddd8\ud835\uddfa\ud835\uddee\ud835\uddf6\ud835\uddf9:\ncontact@smirnovartem.com",
+     "profile_url": "https://www.linkedin.com/in/artem-smirnov-live",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACt1AS0Be-nCT7x4a0nyyJ7jlvY3LOZYO8A.jpg",
+     "followers_count": 56575
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 74,
+     "comments": 8,
+     "shares": 0
+    },
+    "published_at": "2026-02-12T20:39:08.805Z"
+   },
+   {
+    "content": "Job posting: $145K SDR\n\nWe need pipeline. Here's the role.\n\nHit quota in 90 days on a list nobody validated.\nDial a market we've never tested.\nRun a script three people half-wrote and none of them defend.\nOwn the number but don't touch the data.\nUse the tools we bought before we knew what we needed.\nCoach yourself, because the Founder who hired you stopped answering Slack in week two.\n\nComp:\n\nBlamed in the Monday pipeline review.\nOn a PIP by month four.\nFired by month six.\nReal income before they fire you: $32k.\n\nThat's not a job description.\n\nThat's involuntary manslaughter.\n\nYou're not hiring an SDR. You're hiring someone to stand where the system failed and take the fall for it.\n\nThen you reload. Second SDR. Same list. Same script. Same funeral.\n\nThird one's interviewing now. You already know how it ends.\n\nAnd somewhere in that eighteen months you'll say the line every broken outbound team says out loud to excuse the bodies: \"outbound just doesn't work for us.\"\n\nOutbound worked fine. You never built it. You kept hiring people to take the fall for the parts you skipped.\n\nNo follow up system. Wrong targeting. Calling people who never answer. A vomit inducing script. No feedback. The rep inherits all of it and gets graded on the one thing they couldn't control: meetings set.\n\nIf you can't tell me who they're calling, who picks up, and how you'll know it's working before payroll clears, you don't have a hiring problem.\n\nYou have a GTM body count.\n\nStop killing SDRs. Test the system before you staff it.\n\nhttps://lnkd.in/g9XKab_q\n\n#SDRlivesmatter",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7466108844792844288/",
+    "author": {
+     "name": "Ronen R. Pessar",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/rpessar",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAwcjW4BvCJUAK0fWiSBca-E80oRWsQF_oI.jpg",
+     "followers_count": 47903
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 122,
+     "comments": 55,
+     "shares": 8
+    },
+    "published_at": "2026-05-29T12:51:02.193Z"
+   },
+   {
+    "content": "I take on two clients a month. Here's exactly what we build in the 90 days.\n\nThis is my 1:1 advisory. It's the deepest work I do, and it's for established experts only.\n\nFirst, the conviction behind it.\n\nThe expert businesses pulling ahead this year aren't the loudest or the most followed. They're the ones who stopped renting their client acquisition and started owning it. Founder-led. AI-native. A system that gets sharper every month instead of a retainer that resets to zero.\n\nThat's what we build together. A real machine, installed. Not a course, not a template.\n\nHere's what the 90 days looks like.\n\nWe start with positioning and your offer. The foundation. Get this wrong and everything downstream is noise.\n\nThen your content engine. It models what's converting in your niche, surfaces the viral angles worth stealing, and on the back end it's plugged into every top-performing post I've written in four years, scored by what actually drove pipeline. You never stare at a blank page again.\n\nThen the outbound. One system that runs your entire outbound from Claude. Lists, buying intent, live campaigns, using Oxygen for the tooling. My team writes your messaging for you, based on what's working right now for expert businesses in your space.\n\nThen we install the machine. Content system, a DM agent trained on your voice, outbound, and a knowledge base, all managed through Claude with one toolkit. The whole thing runs in 30 to 60 minutes a day.\n\nPicture the morning. You record a voice note over coffee. By the time the cup's empty, there's a post drafted in your voice, twenty qualified conversations opened in your DMs, and every reply waiting on your judgement. Thirty minutes. The rest of the day is yours to deliver.\n\nWhat you get, across the 90 days:\n\nA weekly 1:1 with me, building and optimising your content and outbound\nDirect access to my GTM manager on Slack and calls, whenever you need it\nA private community and your own Slack channel\nThe full system installed and owned, not rented\n\nBonus: we build the AI brain for your business, so you stop losing context and start compounding an AI version of yourself.\n\nThe outcome we're driving: a founder-led demand system that books 5 to 10 deals a month and takes you from $20k to $50k. An asset you own, replacing the $5-8k a month you'd otherwise hand an agency.\n\nThis is high-ticket. It's not cheap and it's not meant to be. It costs less than the retainer it replaces, and at the end, it's yours.\n\nWho it's for:\n\n\nAn expert-led business with a proven offer and 3+ clients\nSelling on LinkedIn\n1,000+ followers or 500+ connections\n\nIf that's not you yet, this isn't the one, and I'll tell you so.\n\nIf it is: I cap this at five clients and take on two a month. August already has one. That's one seat left, which sets you live going into Q4.\n\nReach out through \"visit my website\" at the top of the post and I'll tell you straight whether it's a fit.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7496189358685892608/",
+    "author": {
+     "name": "Luke Shalom",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/lukeshalom",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACSA434BD8bhqddkF_40oAKhyjjKYIhf2mg.jpg",
+     "followers_count": 76817
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 95,
+     "comments": 53,
+     "shares": 0
+    },
+    "published_at": "2026-08-20T13:00:15.574Z"
+   },
+   {
+    "content": "My client Joya Dass fired us after we doubled her business.\n\nThen rehired us to build her in-house Atticus Predictable LinkedIn Sales system.\n\nPhase 1 - October 2024 - August 2025\n\nWhen we started with Joya Dass, Women\u2019s Leadership Lab sat at 5 sales calls a week.\n\nWe took her to 10-20 qualified calls a week.\n\nAll from people who had already seen or engaged with her content.\n\nOver that year:\n\n\u2192 Her rates went up by $10,000 from better fit prospects\n\u2192 She closed $130,000 from the Atticus Done-for-you system\n\u2192 ROI was 4.5x on what she paid us\n\nWe did not flood her calendar.\n\nWe filtered hard so she only spoke with senior women leaders from places like Harvard, Berkeley, high level firms.\n\nThen we paused the done-for-you work after we sunsetted the done for you SDR service.\n\nI counted that as fired.\n\nPhase 2 - September 2025 - December 2025)\n\nOn a later call, I was about to refer her to another vendor.\n\nThen I walked her through our new Atticus Predictable LinkedIn Sales system.\n\nHow she could bring all her client acquisition in-house in under 30 minutes a day...\n\nWe started again.\n\nDifferent model. \n\nFirst 10 days:\n\n\u2192 Built a content bank in her exact voice with our content engineer \n\u2192 Structured posts to shift beliefs and drive demand\n\u2192 Trained an agent in ChatGPT so she could write expert content herself\n\u2192 Mapped a 6 month content calendar tied to real sales conversations\n\nNext 20 days, we built outbound:\n\n\u2192 Deep GTM research on her ideal client\n\u2192 Lead list playbook so she could find the right people on demand\n\u2192 AI sales rep trained on her offer, her tone, her dos and donts\n\u2192 Workflows triggered by real intent signals like job changes and thought leadership pushes\n\u2192 A/B tests on talk tracks until we hit message market fit (what she needed to send to get responses)\n\u2192 Plugged in and trained a setter once the machine booked meetings on repeat\n\nResult in the last 2 months of the year:\n\n\u2192 $70,000 closed\n\u2192 Women\u2019s Leadership Lab went from $150,000 to $300,000\n\u2192 Agency spend dropped from $4,000 a month to $400 a month\n\u2192 Her LinkedIn system now drives $510,000 in qualified pipeline every month\n\nWhat you do not see:\n\nWe blew up campaigns that stopped working.\nWe rebuilt whole flows from scratch.\nWe had dead weeks where nothing landed.\n\nJoya did not blame the system.\nShe co-created the result.\n\nThat is what my best clients understand.\n\nYou are not buying magic.\n\nYou are building a machine together. \n\nI recorded a step by step video on Joya\u2019s whole strategy that doubled her business using LinkedIn, showing:\n\n\u2192 Why we did not fix her problem with content or outbound first\n\u2192 Why her content never generated inbound before, but did in 10 days with the new system\n\u2192 How we took her from 2\u20136 hours in the DMs a day to 30 minutes then to zero\n\u2192 Why she now only talks to people who already like, know and trust her\n\nComment \"System\" below and DM me \u201cSystem\u201d if you want the video.\n\nP.S Proud of you Joya Dass and can't wait to see your growth this year.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413962494655873025/",
+    "author": {
+     "name": "Luke Shalom",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/lukeshalom",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACSA434BD8bhqddkF_40oAKhyjjKYIhf2mg.jpg",
+     "followers_count": 43543
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 103,
+     "comments": 50,
+     "shares": 0
+    },
+    "published_at": "2026-01-05T15:20:03.488Z"
+   },
+   {
+    "content": "My client Joya Dass fired us after we doubled her business.\n\nThen rehired us to build her in-house Atticus Predictable LinkedIn Sales system.\n\nPhase 1 - October 2024 - August 2025\n\nWhen we started with Joya Dass, Women\u2019s Leadership Lab sat at 5 sales calls a week.\n\nWe took her to 10-20 qualified calls a week.\n\nAll from people who had already seen or engaged with her content.\n\nOver that year:\n\n\u2192 Her rates went up by $10,000 from better fit prospects\n\u2192 She closed $130,000 from the Atticus Done-for-you system\n\u2192 ROI was 4.5x on what she paid us\n\nWe did not flood her calendar.\n\nWe filtered hard so she only spoke with senior women leaders from places like Harvard, Berkeley, high level firms.\n\nThen we paused the done-for-you work after we sunsetted the done for you SDR service.\n\nI counted that as fired.\n\nPhase 2 - September 2025 - December 2025)\n\nOn a later call, I was about to refer her to another vendor.\n\nThen I walked her through our new Atticus Predictable LinkedIn Sales system.\n\nHow she could bring all her client acquisition in-house in under 30 minutes a day...\n\nWe started again.\n\nDifferent model. \n\nFirst 10 days:\n\n\u2192 Built a content bank in her exact voice with our content engineer \n\u2192 Structured posts to shift beliefs and drive demand\n\u2192 Trained an agent in ChatGPT so she could write expert content herself\n\u2192 Mapped a 6 month content calendar tied to real sales conversations\n\nNext 20 days, we built outbound:\n\n\u2192 Deep GTM research on her ideal client\n\u2192 Lead list playbook so she could find the right people on demand\n\u2192 AI sales rep trained on her offer, her tone, her dos and donts\n\u2192 Workflows triggered by real intent signals like job changes and thought leadership pushes\n\u2192 A/B tests on talk tracks until we hit message market fit (what she needed to send to get responses)\n\u2192 Plugged in and trained a setter once the machine booked meetings on repeat\n\nResult in the last 2 months of the year:\n\n\u2192 $70,000 closed\n\u2192 Women\u2019s Leadership Lab went from $150,000 to $300,000\n\u2192 Agency spend dropped from $4,000 a month to $400 a month\n\u2192 Her LinkedIn system now drives $510,000 in qualified pipeline every month\n\nWhat you do not see:\n\nWe blew up campaigns that stopped working.\nWe rebuilt whole flows from scratch.\nWe had dead weeks where nothing landed.\n\nJoya did not blame the system.\nShe co-created the result.\n\nThat is what my best clients understand.\n\nYou are not buying magic.\n\nYou are building a machine together. \n\nI recorded a step by step video on Joya\u2019s whole strategy that doubled her business using LinkedIn, showing:\n\n\u2192 Why we did not fix her problem with content or outbound first\n\u2192 Why her content never generated inbound before, but did in 10 days with the new system\n\u2192 How we took her from 2\u20136 hours in the DMs a day to 30 minutes then to zero\n\u2192 Why she now only talks to people who already like, know and trust her\n\nComment \"System\" below and DM me \u201cSystem\u201d if you want the video.\n\nP.S Proud of you Joya Dass and can't wait to see your growth this year.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413995831302778880/",
+    "author": {
+     "name": "Luke Shalom",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/lukeshalom",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACSA434BD8bhqddkF_40oAKhyjjKYIhf2mg.jpg",
+     "followers_count": 75690
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 96,
+     "comments": 48,
+     "shares": 2
+    },
+    "published_at": "2026-01-05T17:32:31.564Z"
+   },
+   {
+    "content": "If your outbound isn't working, it's probably not your copy.\n\nIt's your data. Here is how to find the best one.\n\nMost sales teams are sourcing leads from the exact same places.\n\nLinkedIn. ZoomInfo. Apollo.\n\nYour competitor builds a list Monday morning.\nYou build the same list Monday afternoon.\n\nNow you're both chasing the same person who's already drowning in pitches.\n\nThis is why outbound feels broken.\n\nIt's not your messaging.\nIt's that you're fishing in the same pond as everyone else.\n\nWe stopped doing that.\n\nInstead, we started hunting in places nobody's paying attention to:\n\n\u2192 Product Hunt launches where founders list their email publicly\n\u2192 G2 reviews where buyers complain about your competitor\n\u2192 Job boards where hiring signals reveal budget and growth\n\u2192 GitHub repos where technical buyers reveal themselves\n\u2192 Reddit threads where people ask for alternatives\n\u2026and 57 other data sources.\n\nAll accessible and ignored by 95% of sales teams.\n\nWe built a breakdown of every underused data source for outbound.\nWhat you can scrape from each.\nThe sales signal it reveals.\n\nDrop \"LIST\" in the comments and I'll send it over in full resolution.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413878241603739649/",
+    "author": {
+     "name": "Alex Vacca",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/alex-vacca",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABcwGZ0BPKyEbC2o13Qq7MhrAaZaSOhz9HU.jpg",
+     "followers_count": 60258
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 244,
+     "comments": 264,
+     "shares": 0
+    },
+    "published_at": "2026-01-05T09:45:15.995Z"
+   },
+   {
+    "content": "If your outbound isn't working, it's probably not your copy.\n\nIt's your data. Here is how to find the best one.\n\nMost sales teams are sourcing leads from the exact same places.\n\nLinkedIn. ZoomInfo. Apollo.\n\nYour competitor builds a list Monday morning.\nYou build the same list Monday afternoon.\n\nNow you're both chasing the same person who's already drowning in pitches.\n\nThis is why outbound feels broken.\n\nIt's not your messaging.\nIt's that you're fishing in the same pond as everyone else.\n\nWe stopped doing that.\n\nInstead, we started hunting in places nobody's paying attention to:\n\n\u2192 Product Hunt launches where founders list their email publicly\n\u2192 G2 reviews where buyers complain about your competitor\n\u2192 Job boards where hiring signals reveal budget and growth\n\u2192 GitHub repos where technical buyers reveal themselves\n\u2192 Reddit threads where people ask for alternatives\n\u2026and 57 other data sources.\n\nAll accessible and ignored by 95% of sales teams.\n\nWe built a breakdown of every underused data source for outbound.\nWhat you can scrape from each.\nThe sales signal it reveals.\n\nDrop \"LIST\" in the comments and I'll send it over in full resolution.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7413899546667290624/",
+    "author": {
+     "name": "Alex Vacca",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/alex-vacca",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABcwGZ0BPKyEbC2o13Qq7MhrAaZaSOhz9HU.jpg",
+     "followers_count": 60258
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 247,
+     "comments": 289,
+     "shares": 7
+    },
+    "published_at": "2026-01-05T11:09:55.518Z"
+   }
+  ],
+  "meta": {
+   "request_id": "req_Khdteu1hlNU",
+   "api_version": "v1",
+   "has_more": true,
+   "next_cursor": "eyJvZmZzZXQiOjIwfQ"
+  }
+ }
+}

@@ -1,0 +1,606 @@
+# Framework definitions with source-read limits preserved.
+version: 3
+written: '2026-11-27'
+status: second pass done 2026-11-27; gaps listed in each not_read or still_not_read line
+purpose: Every definition a prompt relies on has a source and a place in it, or is marked unverified. A prompt never uses
+  a definition that is not in this file.
+sources:
+  business_model_generation:
+    title: Business Model Generation
+    authors: Alexander Osterwalder and Yves Pigneur
+    year: 2010
+    file: /home/rahulk/Downloads/Business-model-generation-_-a-handbook-for-visionaries-game-changers-and-challengers-PDFDrive-1-2-288.pdf
+    read: building block chapter, PDF pages 22 to 47
+  value_proposition_design:
+    title: Value Proposition Design
+    authors: Alexander Osterwalder, Yves Pigneur and others
+    year: 2014
+    file: /home/rahulk/Downloads/Value-Proposition-Design-Book.pdf
+    read: customer profile, value map and fit, PDF pages 37 to 61 and 76 to 77
+  jobs_video:
+    title: So you think you know Jobs To Be Done?
+    speaker: Ivan Zamesin
+    link: https://youtu.be/6sA0G1hjtXg
+    read: full automatic subtitles, 30 minutes
+    evidence_tier: claimed. One practitioner's method (called Advanced Jobs to be Done and Next Move Theory). His figures
+      about courses, companies and revenue growth are his own statements and are not used as facts.
+  porter_five_forces_and_value_chain:
+    title: The Five Forces and The Value Chain (Harvard Business School, Institute for Strategy and Competitiveness)
+    links:
+    - https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx
+    - https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-value-chain.aspx
+    retrieved: '2026-11-27'
+    read: both pages opened and read in full
+    evidence_tier: observed. A university page about Porter's own work. Porter's original 1979 and 2008 articles and the 1985
+      book were not opened.
+  forces_of_progress:
+    title: The Four Forces of Progress (jobstobedone.org, Moesta and Spiek)
+    link: https://jobstobedone.org/the-four-forces
+    retrieved: '2026-11-27'
+    read: page opened and read in full
+    evidence_tier: claimed. The page is run by the model's authors and says they developed it. It is the author's own account.
+  financial_statements:
+    title: Beginners' Guide to Financial Statements (SEC) and the SEC glossary
+    links:
+    - https://www.sec.gov/investor/pubs/begfinstmtguide.htm
+    - https://www.sec.gov/resources-small-businesses/glossary
+    retrieved: '2026-11-27'
+    read: search excerpts only, not the full pages
+    evidence_tier: observed for the four statement types, snippet only. Ratios not read here.
+  software_metrics:
+    title: Vendor and finance blogs (Capstone CFO, Jumpstart Partners, Fiscal Lion, SaaS Insights, Ordway, Wall Street Prep)
+    retrieved: '2026-11-27'
+    read: search excerpts only
+    evidence_tier: reported by others. No single authoritative definition exists; the blogs disagree on several measures.
+business_model_canvas:
+  source: business_model_generation
+  purpose: Nine building blocks that together describe how an organization creates, delivers and captures value.
+  blocks:
+  - name: Customer Segments
+    pdf_page: 25
+    definition: The different groups of people or organizations an enterprise aims to reach and serve.
+    separate_segment_if:
+    - Their needs require and justify a distinct offer
+    - They are reached through different channels
+    - They require different types of relationships
+    - They have substantially different profitabilities
+    - They are willing to pay for different aspects of the offer
+    types_named_on_page_26:
+    - mass market
+    - niche market
+    - segmented
+    - diversified
+    - multi-sided platforms
+    guiding_question: For whom are we creating value?
+  - name: Value Propositions
+    pdf_page: 27
+    definition: The bundle of products and services that create value for a specific customer segment. It is the reason customers
+      turn to one company over another, and it solves a customer problem or satisfies a customer need.
+    types_named_on_pages_28_to_30:
+    - newness
+    - performance
+    - customization
+    - getting the job done
+    - design
+    - brand and status
+    - price
+    - cost reduction
+    - risk reduction
+    - accessibility
+    - convenience and usability
+    guiding_question: What value do we deliver to the customer?
+  - name: Channels
+    pdf_page: 31
+    definition: How a company communicates with and reaches its customer segments to deliver a value proposition.
+    phases_named_on_page_32:
+    - awareness
+    - evaluation
+    - purchase
+    - delivery
+    - after sales
+  - name: Customer Relationships
+    pdf_page: 33
+    definition: The types of relationships a company establishes with specific customer segments.
+    types_named_on_page_34:
+    - personal assistance
+    - dedicated personal assistance
+    - self-service
+    - automated services
+    - communities
+    - co-creation
+  - name: Revenue Streams
+    pdf_page: 35
+    definition: The cash a company generates from each customer segment. Costs must be subtracted from revenues to create
+      earnings.
+    two_kinds:
+    - transaction revenues from one-time payments
+    - recurring revenues from ongoing payments
+    ways_named_on_pages_36_and_37:
+    - asset sale
+    - usage fee
+    - subscription fees
+    - lending renting or leasing
+    - licensing
+    - brokerage fees
+    - advertising
+    guiding_question: For what value is each customer segment truly willing to pay?
+  - name: Key Resources
+    pdf_page: 39
+    definition: The most important assets required to make a business model work.
+    kinds_named:
+    - physical
+    - intellectual
+    - human
+    - financial
+  - name: Key Activities
+    pdf_page: 41
+    definition: The most important things a company must do to make its business model work.
+    kinds_named:
+    - production
+    - problem solving
+    - platform or network
+  - name: Key Partnerships
+    pdf_page: 43
+    definition: The network of suppliers and partners that make the business model work.
+    kinds_named:
+    - strategic alliances
+    - coopetition
+    - joint ventures
+    - buyer-supplier relationships
+  - name: Cost Structure
+    pdf_page: 45
+    definition: All costs incurred to operate a business model. They can be calculated relatively easily once key resources,
+      key activities and key partnerships are defined.
+    named_on_page_46:
+    - cost-driven
+    - value-driven
+    - fixed costs
+    - variable costs
+    - economies of scale
+    - economies of scope
+  second_pass_read_2026_11_27:
+    channels:
+      types:
+      - direct (own sales force
+      - web sales
+      - own stores)
+      - indirect (partner stores
+      - wholesaler)
+      phases:
+      - awareness
+      - evaluation
+      - purchase
+      - delivery
+      - after sales
+      phase_questions:
+        awareness: How do we raise awareness about our company's products and services?
+        evaluation: How do we help customers evaluate our organization's Value Proposition?
+        purchase: How do we allow customers to purchase specific products and services?
+        delivery: How do we deliver a Value Proposition to customers?
+        after_sales: How do we provide post-purchase customer support?
+      guiding_question: Through which Channels do our Customer Segments want to be reached? (pdf page 32)
+    customer_relationships:
+      motivations:
+      - customer acquisition
+      - customer retention
+      - boosting sales (upselling)
+      guiding_question: What type of relationship does each of our Customer Segments expect us to establish and maintain with
+        them? Which ones have we established? How costly are they? How are they integrated with the rest of our business model?
+    key_resources:
+      kinds:
+      - physical
+      - intellectual
+      - human
+      - financial
+      guiding_question: What Key Resources do our Value Propositions require? Our Distribution Channels? Customer Relationships?
+        Revenue Streams?
+    key_activities:
+      kinds:
+      - production
+      - problem solving
+      - platform or network
+      guiding_question: What Key Activities do our Value Propositions require? Our Distribution Channels? Customer Relationships?
+        Revenue streams?
+    key_partnerships:
+      kinds:
+      - strategic alliances between non-competitors
+      - coopetition
+      - joint ventures
+      - buyer-supplier relationships
+      motivations_seen:
+      - optimization and economy of scale
+      - acquisition of particular resources and activities
+      motivations_not_seen: the third motivation (the page was cut in the extract). Do not list it in a prompt until read.
+      guiding_question: Who are our Key Partners? Who are our key suppliers? Which Key Resources are we acquiring from partners?
+        Which Key Activities do partners perform?
+    still_not_read: customer relationship types beyond the six names on page 34, and the cost structure guiding questions.
+      Use the names already listed; do not invent definitions.
+value_proposition_canvas:
+  source: value_proposition_design
+  purpose: Two sides that must meet. The customer profile describes one customer segment. The value map describes how the
+    offer creates value for it.
+  customer_profile:
+    pdf_page: 37
+    definition: Describes a specific customer segment in a more structured and detailed way, broken into jobs, pains and gains.
+    customer_jobs:
+      pdf_page: 40
+      definition: What customers are trying to get done in their work and in their lives, as expressed in their own words.
+        A job can be a task to perform, a problem to solve or a need to satisfy. Take the customer's perspective.
+      types:
+      - functional
+      - social
+      - personal or emotional
+      - supporting
+      supporting_jobs: Arise from three roles. Buyer of value (comparing, deciding, buying, taking delivery), cocreator of
+        value (reviews, feedback, design input) and transferrer of value (canceling, disposing, reselling).
+      qualifiers: job context (pdf page 41) and job importance, from important to insignificant (pdf page 41)
+    pains:
+      pdf_page: 42
+      definition: Anything that annoys customers before, during or after trying to get a job done, or prevents them from getting
+        it done. Includes risks, which are undesired potential outcomes.
+      kinds:
+      - functional
+      - social
+      - emotional
+      - ancillary
+      severity: extreme or moderate
+      also_includes: obstacles and undesired characteristics
+    gains:
+      pdf_page: 44
+      definition: The outcomes and benefits customers want. Some are required, expected or desired. Some are unexpected.
+  value_map:
+    pdf_page: 54
+    parts:
+    - products and services
+    - pain relievers
+    - gain creators
+    pain_relievers:
+      pdf_page: 59
+      definition: How exactly the products and services alleviate specific customer pains.
+      relevance: essential or nice to have
+    gain_creators:
+      pdf_page: 61
+      definition: How the products and services create customer gains.
+      relevance: essential or nice to have
+  rule_from_the_book: A value proposition does not need a reliever for every pain or a creator for every gain. It should focus
+    on the ones that matter to customers, particularly the extreme pains. (pdf pages 59 and 61)
+  fit:
+    pdf_page: 37
+    definition: 'Fit is achieved when the value map meets the customer profile: the products and services produce pain relievers
+      and gain creators that match one or more of the jobs, pains and gains important to the customer.'
+    three_kinds:
+      pdf_pages:
+      - 76
+      - 77
+      problem_solution_fit: On paper. Evidence that customers care about certain jobs, pains and gains, and a value proposition
+        designed to address them. No evidence yet that customers care about the proposition.
+      product_market_fit: In the market. Evidence that the products, pain relievers and gain creators actually create customer
+        value and get traction.
+      business_model_fit: In the bank. Evidence that the value proposition can be embedded in a profitable and scalable business
+        model. Not reached until revenues exceed the cost to create and deliver it.
+  origin_note: The book states (pdf page 40, footnote) that the jobs to be done concept was developed independently by several
+    thinkers including Anthony Ulwick, Rick Pedi, Bob Moesta and Denise Nitterhouse, and was popularized by Clay Christensen
+    and Anthony Ulwick.
+jobs_to_be_done_as_taught_in_the_video:
+  source: jobs_video
+  evidence_tier: claimed. This is the template Rahul uses; it is one practitioner's version.
+  job_template:
+    when_part:
+    - context
+    - trigger
+    - negative emotions
+    - consideration set
+    i_want_to_part:
+    - expected outcome
+    - success criteria
+    in_order_to_part:
+    - the list of higher level jobs this job is performed for
+    feeling_part: positive emotions wanted
+    success_criteria_note: The speaker calls success criteria the most important part, because it tells what value must be
+      created.
+  job_as_transition: A move from point A (context, negative emotions, trigger) to point B (outcome done, success criteria
+    met, ready for the higher level job).
+  job_graph: A hierarchy and chains of jobs performed to get a higher level job done. The higher level job is done when the
+    last job in the chain is done. Different segments have different job graphs.
+  map_of_segments: Customers grouped by similarity of jobs, not by demographics or company size.
+  b2b_rule: A business to business product has at least two jobs for the decision maker, a business job and a personal job.
+    The personal job is the motivation for performing the business job.
+  problem_and_job: The speaker says the problem is downstream of the job (job is the cause, problem is the effect).
+  value: The speaker defines value as the efficiency of performing the job, and added value as the difference from the previous
+    way or from what the brain expects.
+  mechanics_named: kill a job, shrink the gap between jobs, perform more jobs with one solution, climb up a level
+  stated_limits: The mechanics list (26 in the video) and the speaker's science claims are not checked here.
+differences_to_fix_in_the_layers_file:
+- id: job statement source
+  layers_file_says: Job statement (when, I want to, so I can) from Christensen, with the forces of progress from Moesta and
+    Spiek.
+  sources_show: The template Rahul uses (context, trigger, negative emotions, consideration set, outcome, success criteria,
+    higher level jobs, positive emotions) comes from the video, one practitioner. The two books attribute the concept to several
+    thinkers. The four forces are not in any supplied source.
+  action: Rename the audience layer method as the video's job template. Mark the four forces unverified until fetched.
+- id: customer segments
+  layers_file_says: Audience layer uses the ideal customer profile.
+  sources_show: The video groups segments by similarity of jobs, not demographics. The Business Model Canvas defines segments
+    by differences in needs, channels, relationships, profitability and willingness to pay.
+  action: Define a segment in prompts by those five tests plus job similarity. Decide whether the ideal customer profile stays.
+- id: fit
+  layers_file_says: Fit means a pain reliever or gain creator is evidenced against a named pain or gain.
+  sources_show: The book defines three kinds of fit. The layers file tests only the first, and only on paper.
+  action: Product layer reports problem-solution fit. Product-market fit and business model fit are reported separately with
+    the evidence each needs, or as not public.
+- id: customer job types
+  layers_file_says: One job statement per segment.
+  sources_show: The book separates functional, social, personal or emotional and supporting jobs. The video adds a business
+    job and a personal job for business buyers.
+  action: One job record per type per segment, with the supporting jobs of buyer, cocreator and transferrer.
+five_forces:
+  source: porter_five_forces_and_value_chain
+  purpose: A framework for understanding the competitive forces in an industry, which drive how economic value is divided
+    among the actors. Industry structure plus a company's position in it are the two basic drivers of company profitability.
+  forces:
+  - name: Threat of new entrants
+    definition: Entry brings new capacity and pressure on prices and costs, so the threat caps the industry's profit potential.
+      It depends on the size of barriers to entry (economies of scale, cost of building brand awareness, access to distribution
+      channels, government restrictions) and on the capabilities of likely entrants.
+  - name: Bargaining power of suppliers
+    definition: Powerful suppliers charge higher prices or demand better terms. A supplier group is stronger if only one or
+      two supply an essential input or if switching suppliers is expensive or slow.
+  - name: Bargaining power of buyers
+    definition: Powerful customers force prices down or demand more service. Buyer power is highest when buyers are large
+      relative to the competitors serving them, products are undifferentiated and a significant cost to the buyer, and switching
+      costs are low. There may be several buyer segments with different power.
+  - name: Threat of substitute products or services
+    definition: A substitute meets the same underlying need in a different way. The threat is high if it offers an attractive
+      price-performance trade-off and the buyer's cost of switching to it is low.
+  - name: Rivalry among existing competitors
+    definition: Intense rivalry drives down prices or raises the cost of competing. Fiercer when competitors are numerous
+      or equal in size, industry growth is slow, fixed costs are high, exit barriers are high, rivals are highly committed,
+      or firms have differing goals.
+  note: Industry structure changes over time, so each rating carries a date.
+  not_in_the_source: A rating scale. Any scale used in prompts is the workspace's own and is labelled so.
+value_chain:
+  source: porter_five_forces_and_value_chain
+  definition: A tool for splitting a company into its strategically relevant activities to find the sources of competitive
+    advantage, meaning the specific activities that result in higher prices or lower costs. The company's value chain sits
+    inside a larger value system that includes upstream suppliers and downstream distribution channels.
+  key_concepts_from_the_page:
+  - activities deliver value to customers
+  - activities are the basic units of competitive advantage
+  - strategy is reflected in how activities are configured and linked
+  primary_and_support_lists:
+    verified: 2026-11-27, second pass
+    source_read: Cambridge Institute for Manufacturing page "Porter's Value Chain" (https://www.ifm.eng.cam.ac.uk/research/dstools/value-chain-)
+      and a United Nations Food and Agriculture Organization PDF (https://www.fao.org/fileadmin/user_upload/fisheries/docs/ValueChain.pdf),
+      both citing Porter 1985, read as search excerpts. The 1985 book itself was not opened.
+    evidence_tier: reported by others, consistent across five sources
+    primary_activities:
+    - Inbound logistics: receive, store and disseminate inputs
+    - Operations: transform inputs into outputs
+    - Outbound logistics: collect, store and distribute the output
+    - Marketing and sales: inform buyers, induce them to buy, facilitate the purchase
+    - Service: keep the product or service working for the buyer after sale and delivery
+    support_activities:
+    - Procurement: acquisition of inputs or resources
+    - Human resource management: recruiting, hiring, training, developing, compensating, dismissing
+    - Technology development: equipment, hardware, software, procedures and technical knowledge used to transform inputs into
+        outputs
+    - Firm infrastructure: accounting, legal, finance, planning, public affairs, quality assurance, general management (the
+        Cambridge page lists it fourth as "Infrastructure")
+    note: Margin is what the buyer pays above the summed cost of all activities.
+  fit_to_software: Porter's activity names come from physical goods. Mapping them to a software company is the workspace's
+    own step and is labelled so.
+four_forces_of_progress:
+  source: forces_of_progress
+  evidence_tier: claimed (authors' own account)
+  purpose: Explains why a customer does or does not switch, in a specific moment. A model of demand, not of competitive position.
+  forces:
+  - name: Push of the situation
+    definition: The problem with the current situation, the friction or broken moment that makes someone start looking. No
+      push, no search.
+  - name: Pull of the new solution
+    definition: The magnetism of the new way, the vision of progress the customer imagines. Not the feature list.
+  - name: Anxiety of the new solution
+    definition: Fear of the unknown (will it work, will I look foolish, what about my data).
+  - name: Habit of the present
+    definition: Comfortable inertia of what people already know and do.
+  switching_rule: A customer switches only when push plus pull outweighs anxiety plus habit.
+  how_it_is_gathered: From an interview with a recent buyer about the events that led to the purchase. Our analysis has no
+    interviews, so the forces can only be inferred from public statements and are tagged inferred, never observed.
+financial_statements:
+  source: financial_statements
+  four_statements:
+  - balance sheet
+  - income statement
+  - cash flow statement
+  - statement of shareholders' equity
+  balance_sheet: What a company owns (assets), what it owes (liabilities) and what is left for shareholders (equity), at a
+    fixed point in time.
+  income_statement: How much money a company made and spent over a period of time.
+  cash_flow_statement: 'The exchange of money between the company and the outside world over a period. Three categories: operating,
+    investing and financing activities (operating confirmed in the excerpt; the other two not read).'
+  relation: The statements are related. Cash flow is related to but not equivalent to net income.
+  revenue: The dollar value of all products sold or services provided to customers, shown on the income statement.
+  not_read: The full guide, the 10-K reading guide and every ratio. Private startups publish none of these, so the financial
+    layer will mostly answer "not public from the sources checked".
+software_metrics:
+  source: software_metrics
+  evidence_tier: reported by others
+  rule_for_prompts: A figure is never reported without its definition, period, currency and the source that stated it. When
+    two sources define a measure differently, the prompt states which definition it used.
+  measures:
+  - name: Gross margin
+    formula: (revenue minus cost of revenue) divided by revenue
+    agreement: all sources agree
+  - name: Net revenue retention
+    formula: (starting recurring revenue plus expansion minus contraction minus churn) divided by starting recurring revenue,
+      for one cohort over one period, excluding new customers
+    agreement: sources agree
+  - name: Gross revenue retention
+    formula: (starting recurring revenue minus contraction minus churn) divided by starting recurring revenue; excludes expansion
+    agreement: sources agree
+  - name: Customer acquisition cost payback
+    formula: acquisition cost divided by monthly gross profit per customer
+    agreement: sources differ on the cost inputs (one uses sales and marketing cost divided by new recurring revenue times
+      gross margin); state the version used
+  - name: Rule of 40
+    formula: revenue growth percent plus a profit margin percent
+    agreement: sources DISAGREE on the profit margin (earnings before interest, tax, depreciation and amortization; operating
+      margin; or free cash flow margin) and on the growth base (recurring revenue or accounting revenue). Different choices
+      give different scores. Always state both.
+  - name: Burn multiple, magic number, quick ratio
+    status: appear in the sources with differing formulas; defined only if a prompt needs them
+  benchmarks_seen: Some sources give median figures. They come from vendor datasets of different methods, are not comparable
+    with each other and are not used as thresholds.
+value_proposition_design_trigger_questions:
+  source: value_proposition_design
+  read: 2026-11-27 second pass, book pages 15 to 17 and 30 to 33 (printed numbers), PDF text extract
+  pain_trigger_questions:
+  - How do your customers define too costly (takes a lot of time, costs too much money, requires substantial efforts)?
+  - What makes your customers feel bad (frustrations, annoyances, headaches)?
+  - How are current value propositions underperforming (missing features, performance issues, malfunctions)?
+  - What are the main difficulties and challenges (do not understand how things work, difficulty getting things done, resist
+    particular jobs)?
+  - What negative social consequences do they encounter or fear (loss of face, power, trust, status)?
+  - What risks do they fear (financial, social, technical, what could go wrong)?
+  - What is keeping them awake at night (big issues, concerns, worries)?
+  - What common mistakes do they make (using a solution the wrong way)?
+  - What barriers keep them from adopting a value proposition (upfront cost, steep learning curve, other obstacles)?
+  pain_part_names_seen:
+  - obstacles
+  pain_part_note: The other names on the pain page (undesired outcomes and characteristics, risks) are in the definitions
+    above.
+  gain_types:
+  - required
+  - expected
+  - desired
+  - unexpected
+  gain_trigger_questions:
+  - Which savings would make them happy (time, money, effort)?
+  - What quality levels do they expect, and what would they wish for more or less of?
+  - How do current value propositions delight them?
+  - What would make their jobs or lives easier (flatter learning curve, more services, lower cost of ownership)?
+  - What positive social consequences do they desire (look good, power, status)?
+  - What are they looking for most (good design, guarantees, specific or more features)?
+  - What do they dream about (aspirations, a big relief)?
+  - How do they measure success and failure (performance, cost)?
+  - What would increase their likelihood of adopting a value proposition (lower cost, less investment, lower risk, better
+    quality)?
+  pain_reliever_and_gain_creator_questions: 'Each pain trigger has a matching "could your products and services..." form on
+    book pages 31 and 33 (produce savings, make customers feel better, fix underperforming solutions, end difficulties, wipe
+    out negative social consequences, eliminate risks, help them sleep at night, limit common mistakes, eliminate adoption
+    barriers; and for gains: create savings, exceed expectations, outperform current solutions, make work or life easier,
+    create positive social consequences, do what customers look for, fulfil dreams, match success and failure criteria, make
+    adoption easier).'
+  rule: Concreteness. Describe pains and gains as concretely as possible, ask how much or how long, so severity and relevance
+    can be compared (book pages 15 and 16 tips).
+  use_in_analysis: Our analysis has no interviews. Every answer drawn from these questions is tagged inferred or claimed,
+    and the question that produced it is named.
+ajtbd_public_canon:
+  source: https://github.com/zamesin/Next-Move-Theory-Canon-and-Skills (Advanced-Jobs-To-Be-Done/job-structure.md and segmentation.md),
+    raw files read in full 2026-11-27
+  author: Ivan Zamesin, the video speaker. Licence CC BY-NC-SA 4.0. Free book "The Nature of Product" is read on nextmovetheory.com
+    (not opened). The repo says the public canon is about 25 percent of the whole method; the rest is sold as courses.
+  evidence_tier: claimed. One practitioner's method. His site statements about student numbers and revenue growth are his
+    own and are not used as facts.
+  eight_elements_of_a_job:
+  - context: 'Features of the person and situation that cause exactly these criteria. Test: if it does not change the outcome
+      or criteria, discard it.'
+  - negative_emotions: What the customer feels in state A while the result is not reached.
+  - consideration_set: The customer's existing knowledge of ways to perform the higher level job, held as four slots (slots
+      not read), compared when the trigger fires.
+  - trigger: The event that flips the customer from thinking about the job to spending energy on it. Can be internal or external.
+      A taxonomy of two axes and four cells exists (not read).
+  - expected_outcome: '"I want to" plus an infinitive verb, plus an object when the verb needs one.'
+  - success_criteria: Concrete and measurable with two components, direction and level. Not adjectives ("fast" becomes "arrived
+      in under 4 minutes").
+  - higher_level_job: The job for which this job is performed. Do not confuse it with the job the product performs.
+  - positive_emotions: What the customer expects to feel in state B.
+  three_confusables: Trigger is the event that starts action. Consideration set is stored knowledge. Aha moment is a positive
+    surprise during first use, after the trigger.
+  fidelity_levels:
+    level_one: all eight elements, plus frequency, budget and importance. Source of truth for research.
+    level_two: '"When {context} + {trigger}, I want to {expected outcome} with {main success criteria}, in order to {expected
+      outcome of the higher-level Job}" (one sentence for briefs and comparisons).'
+    level_three: '"I want to {expected outcome} with {main success criteria}" (headline use only).'
+    rule: Levels two and three are derived from level one and re-derived on demand.
+  one_job_per_verb: Each "I want to" verb is a separate job.
+  same_outcome_different_criteria: Different jobs.
+  b2b: Every role in a deal has two graphs, business jobs (KPIs) and personal jobs (job security, bonus, recognition, avoiding
+    blame). Personal jobs dominate motivation. A record naming only business jobs is incomplete. Interview questions that
+    surface the personal job exist, but we run no interviews, so the personal job is inferred.
+  segmentation:
+    root: A segment is customers who perform similar core jobs with similar success criteria. The big jobs refine the segment
+      but are not a co-equal criterion.
+    priority_order: The same criteria in a different priority order are different segments.
+    sub_segment: Same core job under a sharper context. A new segment is a different core job or a materially different criteria
+      set.
+    causal_criteria: A criterion counts only if it changes a decision. Slices that only name groups are fake criteria.
+    b2b_addition: Role chain, approval process and budget structure.
+    maps_expire: Segment maps drift as the market changes, so each map carries a date.
+  not_read: job-graph.md, value-creation.md, the mechanics list, the consideration activators page and the trigger taxonomy.
+company_story_examples:
+  asked: Who already wrote company-facing or outsider company analysis documents whose method we can copy (check 5).
+  found:
+  - name: Colossus Business Breakdowns
+    link: https://colossus.com/series/business-breakdowns
+    what_it_is: 'Audio series where an outside investor explains one business from origins and model to financials and competitive
+      edge. Episode timestamps for Auto1 show the order: overview, founding story, how a transaction works, unit economics
+      by segment, network effects and data moat, margin path, growth levers, key risks.'
+    evidence_tier: observed for the format (series page and timestamps); the episodes themselves were not listened to.
+    use: 'A story order to copy: what it is, how it started, how one transaction works, who it serves, how it makes money,
+      why it wins, where it could break.'
+    limit: Written for investors, not for the company, and not in a document form. Closest public pattern found; no example
+      found of an outsider document written for a company's own team.
+  - name: Growth teardowns (Drew Teller, Growth Unhinged by Kyle Poyar)
+    link: https://www.drewteller.com/growth-teardowns
+    what_it_is: Outsider teardowns of product led software companies covering acquisition, retention and monetization.
+    evidence_tier: reported by others; search excerpts only, no teardown opened.
+    use: Evidence that outsider teardowns with growth stages are an existing practice.
+  conclusion: No complete company-facing example was found. The story structure is therefore our own design, copying the Business
+    Breakdowns order, and is labelled from scratch where it departs.
+pricing_mechanisms:
+  source: business_model_generation
+  pdf_page: 39
+  printed_page: 33
+  read: 2026-11-27, the Pricing Mechanisms table in the Revenue Streams section
+  purpose: The closed set for the job pricing-mechanism-named. Two families, four fixed menu and four dynamic mechanisms.
+  fixed_menu_pricing:
+    family_definition: Predefined prices are based on static variables.
+    list_price: Fixed prices for individual products, services, or other Value Propositions
+    product_feature_dependent: Price depends on the number or quality of Value Proposition features
+    customer_segment_dependent: Price depends on the type and characteristic of a Customer Segment
+    volume_dependent: Price as a function of the quantity purchased
+  dynamic_pricing:
+    family_definition: Prices change based on market conditions.
+    negotiation_bargaining: Price negotiated between two or more partners depending on negotiation power and/or negotiation
+      skills
+    yield_management: Price depends on inventory and time of purchase (normally used for perishable resources such as hotel
+      rooms or airline seats)
+    real_time_market: Price is established dynamically based on supply and demand
+    auctions: Price determined by outcome of competitive bidding
+  closed_set_for_prompt:
+  - list price
+  - product feature dependent
+  - customer segment dependent
+  - volume dependent
+  - negotiation
+  - yield management
+  - real time market
+  - auctions
+  - not public
+  note: The book gives the mechanisms, not a test for choosing one. A software company with only a contact sales button is
+    recorded as not public, never guessed as negotiation.
+operational_boundaries:
+  source: Workspace review of analysis design; these are implementation choices, not extra rules claimed from the books or
+    video.
+  segmentation: Core job and materially decision-changing criteria drive boundaries. Five commercial tests explain refinements
+    without a two-test numerical vote. Missing evidence does not justify merging.
+  ratings: Qualitative force ratings and numeric size or impact anchors are workspace rubrics; frameworks do not supply those
+    exact scales.
+  fit: On-paper coverage is distinct from actual use, retention, value realization and viable economics.
+  human_inference: Customer and leader motives require evidence; no inference becomes personal testimony.
+  financials: Funding raised, current cash and revenue are distinct; all calculations require compatible definitions, entities
+    and periods.
+  reverification_limits: The public-canon raw segmentation URL returned not found during this review. Its prior-read attribution
+    is retained, not newly certified. Strategyzer canvas and Harvard five-forces pages were reopened; historical book page
+    claims and incomplete metric source reads were not all independently reverified.

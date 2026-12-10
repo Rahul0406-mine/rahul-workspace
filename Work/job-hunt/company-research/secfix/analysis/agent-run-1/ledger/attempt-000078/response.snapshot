@@ -1,0 +1,32 @@
+job: "hiring-locations-recorded"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "role-ashby-posting-59670476"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  role: "role-ashby-posting-59670476"
+execution_attempt: "attempt-000078"
+status: "not enough evidence"
+result:
+  coverage: "Incomplete. The only role source, the employer posting address, returned a JavaScript-required notice, so no posting text or application form was read. No hiring location limit, time zone, onsite expectation, work authorization, sponsorship or relocation wording could be checked."
+  items: []
+  quote: null
+  where_found: null
+claim_numbers:
+  - 25
+outcome_references:
+  - job: "open-roles-listed"
+    run_item_key: "company"
+    result_item_key: "role-ashby-posting-59670476"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "The list is empty because completeness cannot be established, not because none stated was confirmed. Claim 25 shows an unreadable script shell and the open-roles-listed item records workplace unknown. The about page statement of a team across Europe (claim 16) describes the company team, not this posting, and is not used to fill a hiring location. The quote and where_found fields are null for this reason."
+limits:
+  - "Empty items means no readable evidence, not that the posting states no limits."
+  - "Application form fields were not seen, so a country dropdown or eligibility question could not be checked."
+  - "No location is inferred from other pages or departments."
+research_requests:
+  - missing_fact: "Employer-stated countries, regions, time zones, onsite expectations, work authorization, sponsorship and relocation wording in the posting and application form"
+    source_sought: "rendered Ashby posting and its application form, Secfix careers page"
+    affected_decision: "how to record location limits for this role without rejecting on location alone"
+    stop_condition: "posting and form read, or two failed retrievals logged"

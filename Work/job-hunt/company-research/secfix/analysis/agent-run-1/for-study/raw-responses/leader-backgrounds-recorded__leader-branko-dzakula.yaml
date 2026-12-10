@@ -1,0 +1,33 @@
+job: "leader-backgrounds-recorded"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "leader-branko-dzakula"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  leader: "leader-branko-dzakula"
+execution_attempt: "attempt-000070"
+status: "not enough evidence"
+result:
+  company: null
+  title: null
+  years: null
+  coverage: "Checked all 25 logged claims and the leaders-listed outcome for Branko Džakula. The only claim naming him is claim 14, which gives his current public title and no earlier role, company or years. Incomplete: no profile site, registry or third-party source was read."
+  items: []
+claim_numbers: [14]
+outcome_references:
+  - job: "leaders-listed"
+    run_item_key: "company"
+    result_item_key: "leader-branko-dzakula"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Test: an earlier role needs a company, years and a source tied to this person. The leaders-listed outcome and claim 14 identify him as co-founder and security leader (page title CISO) of Secfix, a company assertion on the about page and a current title, not an earlier role. Claim 11 (Since 2021) dates the company story, not his career, and is not used as a start date. No claim describes any previous employer, title or period, so the list is empty. Empty means no earlier role in the logged evidence, not that none exists. No competence or tendency is inferred."
+limits:
+  - "The list is empty because no earlier role appears in the 25 logged claims; this is a coverage gap, not evidence of no prior career."
+  - "His current title rests on one company page and is a company assertion, not independently confirmed."
+  - "No profile site, company registry, press or interview source was read, so no biography is tagged reported by others or self-reported."
+  - "Page publication date is null; title is as seen on 2026-11-30."
+research_requests:
+  - missing_fact: "Earlier roles, employers, titles and years for Branko Džakula"
+    source_sought: "professional profile site, company registry officer records, investor announcements, third-party interviews or press"
+    affected_decision: "whether any earlier role can be recorded with company, years and source"
+    stop_condition: "one dated source per earlier role with identity match, or documented absence after checking"

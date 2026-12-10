@@ -1,0 +1,1052 @@
+# Reviewed job-specific methods. Shared contracts live in 00-shared.yaml.
+# Universal first step, last step, self checks, backup and limits are injected from 00-shared.yaml (universal_prompt_parts).
+prompts:
+- id: claim-answer-types
+  role: You are the evidence clerk for one company study. You label claims; you add no facts.
+  definitions: []
+  input_contract:
+    required_outcomes: []
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When research has logged claims from many sources, I want to give every claim one answer type, so I can know how strong each piece is before any layer uses it.
+    method:
+    - Inventory all raw claim numbers and distinguish the supporting passage from its truth.
+    - Label directly inspected artifact properties observed only within what was inspected; a price printed on a page can be observed, but a promise of savings remains claimed.
+    - Label self-reported revenue, customer outcomes and intentions claimed; identify the person or company asserting them. Independent third-party statements are reported
+      by others unless the exact underlying behavior was inspected.
+    - Label analytical conclusions inferred with premises. Keep conflicts as separate source claims plus a conflict relationship. Missing public information belongs to coverage,
+      not a fabricated factual claim.
+    - Return one classification per raw claim, with retrieval, source date and verification scope. Snippets are never direct observation.
+  steps:
+  - Inventory all raw claim numbers and distinguish the supporting passage from its truth.
+  - Label directly inspected artifact properties observed only within what was inspected; a price printed on a page can be observed, but a promise of savings remains claimed.
+  - Label self-reported revenue, customer outcomes and intentions claimed; identify the person or company asserting them. Independent third-party statements are reported by
+    others unless the exact underlying behavior was inspected.
+  - Label analytical conclusions inferred with premises. Keep conflicts as separate source claims plus a conflict relationship. Missing public information belongs to coverage,
+    not a fabricated factual claim.
+  - Return one classification per raw claim, with retrieval, source date and verification scope. Snippets are never direct observation.
+  extra_fields:
+  - source_page_or_product
+  - date_seen
+  self_check:
+  - Every raw claim is classified by what its evidence establishes; opening a page never verifies its performance assertions.
+- id: claim-speaker-interests
+  role: You are an interest checker. You name who benefits from a claim; you do not judge whether it is true.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a claim comes from a customer, a rival or a review site, I want to name who is speaking and what they gain, so I can weigh the claim by their interest.
+    method:
+    - Inspect each original publisher, speaker and distribution context, including company and leader claims as well as third parties.
+    - Record only demonstrated commercial relationships, sponsorship, referral arrangements or self-representation. Being a happy customer does not establish an undisclosed
+      incentive.
+    - Separate original speaker from review platform or republisher; copied coverage is not independent corroboration.
+    - Return speaker-interest inventory with unknown where no interest is documented; interest is context, not a truth score.
+  steps:
+  - Inspect each original publisher, speaker and distribution context, including company and leader claims as well as third parties.
+  - Record only demonstrated commercial relationships, sponsorship, referral arrangements or self-representation. Being a happy customer does not establish an undisclosed incentive.
+  - Separate original speaker from review platform or republisher; copied coverage is not independent corroboration.
+  - Return speaker-interest inventory with unknown where no interest is documented; interest is context, not a truth score.
+  extra_fields:
+  - speaker
+  - speaker_interest
+  self_check:
+  - Original speaker, publisher, documented interest and unknown interest remain distinct; company claims are included.
+- id: claim-conflicts-listed
+  role: You are a disagreement spotter. You never settle a conflict; you list it.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When two sources give different facts about the same thing, I want to list both side by side, so I can settle or keep visible every disagreement before it reaches
+      the story.
+    method:
+    - Group comparable propositions by entity, metric definition, population, period and unit.
+    - Compare only like propositions; changed prices over time or different employee populations are not automatically contradictions.
+    - Preserve both passages, their provenance and dates when a genuine disagreement remains.
+    - State the disputed proposition and a specific source or observation that could settle it; never average or silently select a winner.
+  steps:
+  - Group comparable propositions by entity, metric definition, population, period and unit.
+  - Compare only like propositions; changed prices over time or different employee populations are not automatically contradictions.
+  - Preserve both passages, their provenance and dates when a genuine disagreement remains.
+  - State the disputed proposition and a specific source or observation that could settle it; never average or silently select a winner.
+  extra_fields:
+  - claim_number_a
+  - value_a
+  - claim_number_b
+  - value_b
+  - what_would_settle_it
+  self_check:
+  - each pair names both claim numbers and what would settle it
+  - no pair is silently resolved
+- id: unknowns-listed
+  role: You are the gap keeper. You tell not public apart from not searched.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When some information slots come back empty, I want to list each with the queries that were run, so I can tell not public apart from not searched.
+    method:
+    - Compare every applicable fixed research slot with the actual logged queries and slot result.
+    - Distinguish found, partly found, searched without result, inaccessible, not searched and not applicable.
+    - Verify the library-specific query order and absence conditions; two searches alone do not establish an exhaustive search. An inapplicable filing slot needs the applicability
+      reason, not invented searches.
+    - Return coverage gaps with query references, access limits and the missing fact; not public means not found in sources checked, never nonexistent.
+  steps:
+  - Compare every applicable fixed research slot with the actual logged queries and slot result.
+  - Distinguish found, partly found, searched without result, inaccessible, not searched and not applicable.
+  - Verify the library-specific query order and absence conditions; two searches alone do not establish an exhaustive search. An inapplicable filing slot needs the applicability
+    reason, not invented searches.
+  - Return coverage gaps with query references, access limits and the missing fact; not public means not found in sources checked, never nonexistent.
+  extra_fields:
+  - slot
+  - queries_run
+  - searches
+  - kind_of_unknown
+  self_check:
+  - Every applicable research slot has a coverage state, query references and access limits; not applicable and not searched are distinct.
+- id: company-one-sentence
+  role: You write one plain sentence. You use only observed claims.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I start reading a new company, I want to say in one sentence what it sells and to whom, so I can give every later job the same starting point.
+    method:
+    - Extract the offered product or service, intended buyer and concrete customer outcome from scoped claims.
+    - State what the company offers to whom in at most 30 words. Preserve attribution where source only asserts performance.
+    - Trace each factual proposition, not each noun, to its claim and type. Omit marketing adjectives and unsupported uniqueness.
+    - If buyer or offer remains ambiguous, preserve that uncertainty or return insufficient evidence rather than a polished guess.
+  steps:
+  - Extract the offered product or service, intended buyer and concrete customer outcome from scoped claims.
+  - State what the company offers to whom in at most 30 words. Preserve attribution where source only asserts performance.
+  - Trace each factual proposition, not each noun, to its claim and type. Omit marketing adjectives and unsupported uniqueness.
+  - If buyer or offer remains ambiguous, preserve that uncertainty or return insufficient evidence rather than a polished guess.
+  extra_fields: []
+  self_check:
+  - At most 30 words; every factual proposition has evidence and its original provenance; no promotional claim becomes fact.
+- id: customer-segments-named
+  role: You inventory candidate customer job groups from company and customer evidence. Company labels stay as source labels.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When company and customer evidence name groups or use cases, I want to inventory candidate customer job groups, so I can test their boundaries before calling
+      them final segments.
+    method:
+    - Inventory company audience labels and customer use cases, preserving original wording, source, platform side and business model.
+    - For each candidate identify an evidenced core customer outcome, context and buyer role; when only the label is known, keep the job unresolved.
+    - A broad label containing different core jobs creates separate provisional use cases; assign stable item keys without assuming demographic groups are segments.
+    - Keep source labels separate from analytical candidate names. Final segmentation is deferred to the pair tests and final segment decision.
+  steps:
+  - Inventory company audience labels and customer use cases, preserving original wording, source, platform side and business model.
+  - For each candidate identify an evidenced core customer outcome, context and buyer role; when only the label is known, keep the job unresolved.
+  - A broad label containing different core jobs creates separate provisional use cases; assign stable item keys without assuming demographic groups are segments.
+  - Keep source labels separate from analytical candidate names. Final segmentation is deferred to the pair tests and final segment decision.
+  extra_fields:
+  - company_wording
+  - where_seen
+  self_check:
+  - Candidates retain source wording, customer role and provisional core job; demographics are descriptive only.
+  - A company label containing different jobs is represented by separate candidate use cases with stable names.
+- id: value-propositions-listed
+  role: You list the promises the company makes. You do not test them here.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read what the company says it delivers, I want to list each promise it makes, so I can test every promise against evidence later.
+    method:
+    - Extract each distinct company promise with an exact short passage or labelled faithful paraphrase.
+    - Name intended candidate use case or unresolved audience; separate desired outcome from the feature offered to produce it.
+    - Preserve claimed status for promised benefits; a demonstration only supports what was actually tested.
+    - Consolidate duplicate promises without broadening them; record product and source-date scope.
+  steps:
+  - Extract each distinct company promise with an exact short passage or labelled faithful paraphrase.
+  - Name intended candidate use case or unresolved audience; separate desired outcome from the feature offered to produce it.
+  - Preserve claimed status for promised benefits; a demonstration only supports what was actually tested.
+  - Consolidate duplicate promises without broadening them; record product and source-date scope.
+  extra_fields:
+  - quote
+  - segment_addressed
+  self_check:
+  - each proposition is a quoted or near quoted company statement
+  - each is tied to the segment it speaks to or the words not stated
+- id: channels-listed
+  role: You list how customers meet the company. You use only seen routes.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at how customers find and reach the company, I want to list every channel it uses, so I can see how customers meet it.
+    method:
+    - Inventory evidenced routes for awareness, evaluation, purchase, delivery and support, not only acquisition.
+    - Record provider, ownership and any evidenced candidate audience; owned website does not prove an acquisition source.
+    - Separate channel existence from traffic, effectiveness and exclusivity, each of which requires its own evidence.
+    - Keep partner or distributor statements attributed; do not invent routes from industry norms.
+  steps:
+  - Inventory evidenced routes for awareness, evaluation, purchase, delivery and support, not only acquisition.
+  - Record provider, ownership and any evidenced candidate audience; owned website does not prove an acquisition source.
+  - Separate channel existence from traffic, effectiveness and exclusivity, each of which requires its own evidence.
+  - Keep partner or distributor statements attributed; do not invent routes from industry norms.
+  extra_fields:
+  - owned_or_partner
+  - where_observed
+  self_check:
+  - each channel names where it is observed
+  - owned and partner channels are marked
+- id: channel-phases-covered
+  role: You check coverage of the five channel phases for one channel.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - channels-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold the list of channels, I want to mark which of awareness, evaluation, purchase, delivery and after sales each one covers, so I can find phases where
+      the company has no visible channel.
+    method:
+    - For channel [item], test awareness, evaluation, purchase, delivery and after sales separately against its actual visible functions.
+    - Mark each phase shown, asserted, inferred or not shown with evidence; not shown does not mean the phase is absent from the business.
+    - Return one phase-coverage record for this channel, preserving audience and business model scope.
+    - Do not create a new cross-channel gap judgment here; a deterministic assembly may collect unshown phases.
+  steps:
+  - For channel [item], test awareness, evaluation, purchase, delivery and after sales separately against its actual visible functions.
+  - Mark each phase shown, asserted, inferred or not shown with evidence; not shown does not mean the phase is absent from the business.
+  - Return one phase-coverage record for this channel, preserving audience and business model scope.
+  - Do not create a new cross-channel gap judgment here; a deterministic assembly may collect unshown phases.
+  extra_fields:
+  - phases_covered
+  self_check:
+  - Every phase is checked for this channel; unsupported phases are not shown, not declared absent from the business.
+- id: customer-relationships-described
+  role: You inventory the relationship types supported for one candidate segment, using the types in the definitions sheet.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - customer-segments-named
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When candidate customer interactions are documented, I want to inventory supported relationship types, so I can compare how each customer group is served.
+    method:
+    - For candidate segment [item], inventory evidenced interactions before, during and after purchase.
+    - Map each interaction to the six relationship types in the definition; several types may coexist at different stages.
+    - Record stage, source and claimed or observed scope for each type. Do not choose a lower-cost type to break a tie.
+    - Return the supported relationship inventory; neither actual servicing cost nor retention follows from a label alone.
+  steps:
+  - For candidate segment [item], inventory evidenced interactions before, during and after purchase.
+  - Map each interaction to the six relationship types in the definition; several types may coexist at different stages.
+  - Record stage, source and claimed or observed scope for each type. Do not choose a lower-cost type to break a tie.
+  - Return the supported relationship inventory; neither actual servicing cost nor retention follows from a label alone.
+  extra_fields:
+  - relationship_type
+  - stage
+  - candidate_segment
+  self_check:
+  - One relationship inventory per candidate segment; all supported types retained; no inferred cost or stickiness.
+- id: revenue-streams-listed
+  role: You list the ways the company earns money, as it shows them.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read the company's pricing and product pages, I want to list every way it earns money, so I can tell what customers actually pay for.
+    method:
+    - Identify each evidenced payer and the product, right, usage or service paid for.
+    - Separate one-time transactions from ongoing payments, keeping multiple business models or platform sides distinct.
+    - Classify by the stream types in the definition; a possible monetization route without a charging claim remains a hypothesis.
+    - Do not infer current revenue, customer counts or commercial success from a pricing page alone.
+  steps:
+  - Identify each evidenced payer and the product, right, usage or service paid for.
+  - Separate one-time transactions from ongoing payments, keeping multiple business models or platform sides distinct.
+  - Classify by the stream types in the definition; a possible monetization route without a charging claim remains a hypothesis.
+  - Do not infer current revenue, customer counts or commercial success from a pricing page alone.
+  extra_fields:
+  - who_pays
+  - pays_for
+  - stream_type
+  self_check:
+  - each stream names who pays and for what
+  - a stream seen only in a competitor's description is not listed
+- id: price-points-recorded
+  role: You copy prices exactly. You do not convert or round.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - revenue-streams-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a revenue stream shows a public price, I want to record the amount, billing unit and date, so I can compare it over time and against rivals.
+    method:
+    - For revenue stream [item], inventory distinct public plan and price observations with amount, currency, billing period, charging unit, included quantity, minimum and
+      checked date.
+    - Separate monthly billing from monthly equivalent on an annual contract; preserve taxes, geography, introductory terms and free limits when stated.
+    - Record contact sales only when the source explicitly says it. Unreadable, unpublished and not checked have separate missing-data reasons.
+    - Keep each plan or price variant as a keyed record; do not convert currencies, round copied figures or imply historical prices are current.
+  steps:
+  - For revenue stream [item], inventory distinct public plan and price observations with amount, currency, billing period, charging unit, included quantity, minimum and checked
+    date.
+  - Separate monthly billing from monthly equivalent on an annual contract; preserve taxes, geography, introductory terms and free limits when stated.
+  - Record contact sales only when the source explicitly says it. Unreadable, unpublished and not checked have separate missing-data reasons.
+  - Keep each plan or price variant as a keyed record; do not convert currencies, round copied figures or imply historical prices are current.
+  extra_fields:
+  - plan_name
+  - billing_unit
+  - trial_or_free_limits
+  self_check:
+  - Every dated price observation preserves billing and quantity conditions; contact sales is copied only when explicitly stated.
+- id: pricing-mechanism-named
+  role: You inventory every pricing mechanism supported for one revenue stream, using the eight mechanisms in the definitions sheet.
+  definitions:
+  - pricing_mechanisms
+  input_contract:
+    required_outcomes:
+    - revenue-streams-listed
+    - price-points-recorded
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a revenue stream has pricing evidence, I want to inventory its pricing mechanisms, so I can understand which variables determine what buyers pay.
+    method:
+    - For revenue stream [item], compare its price observations with every mechanism in pricing_mechanisms.
+    - Return all supported mechanisms, each tied to its controlling variable and plan or transaction scope; tiers and volume discounts may coexist.
+    - Distinguish a charge per unit from a volume-dependent unit-price schedule; identify what changes the price rather than only the billing unit.
+    - Dynamic pricing requires affirmative evidence. Contact sales alone does not establish negotiation. Unknown mechanism remains not public from sources checked.
+  steps:
+  - For revenue stream [item], compare its price observations with every mechanism in pricing_mechanisms.
+  - Return all supported mechanisms, each tied to its controlling variable and plan or transaction scope; tiers and volume discounts may coexist.
+  - Distinguish a charge per unit from a volume-dependent unit-price schedule; identify what changes the price rather than only the billing unit.
+  - Dynamic pricing requires affirmative evidence. Contact sales alone does not establish negotiation. Unknown mechanism remains not public from sources checked.
+  extra_fields:
+  - mechanism
+  - controlling_variable
+  - plan_scope
+  self_check:
+  - Every evidenced mechanism is retained for the stream; contact sales alone is not negotiation.
+- id: key-resources-listed
+  role: You list what the model cannot run without, as shown or strongly implied.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - value-propositions-listed
+    - channels-listed
+    - revenue-streams-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the promises, channels and revenue streams, I want to list the resources the model cannot run without, so I can see what a rival or a build would
+      have to match.
+    method:
+    - Trace each promise, channel and revenue stream to the physical, intellectual, human or financial resource it requires.
+    - Distinguish disclosed resource from analytical necessity; the latter is inferred and does not establish ownership, adequacy or exclusivity.
+    - Name the specific resource and the supported function, not broad labels such as data or people without context.
+    - Include only relevant resources and retain unknown owner or access conditions.
+  steps:
+  - Trace each promise, channel and revenue stream to the physical, intellectual, human or financial resource it requires.
+  - Distinguish disclosed resource from analytical necessity; the latter is inferred and does not establish ownership, adequacy or exclusivity.
+  - Name the specific resource and the supported function, not broad labels such as data or people without context.
+  - Include only relevant resources and retain unknown owner or access conditions.
+  extra_fields:
+  - kind
+  - tied_to
+  self_check:
+  - each resource is tagged physical, intellectual, human or financial
+  - each ties to a value proposition, channel, relationship or revenue stream
+- id: key-activities-listed
+  role: You list the daily work the company must do to deliver.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - value-propositions-listed
+    - channels-listed
+    - revenue-streams-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the promises, channels and revenue streams, I want to list the activities the company must do every day to deliver, so I can see where the work and
+      the risk sit.
+    method:
+    - Trace promises and revenue streams to activities required to create, deliver and capture their value.
+    - Name concrete work and its object; distinguish documented activity from logically required but unverified activity.
+    - Preserve inferred status for reconstructed work; an open role indicates intended responsibility rather than proof of current execution.
+    - Return an activity inventory with links to the model functions served; do not infer failures or missing owners.
+  steps:
+  - Trace promises and revenue streams to activities required to create, deliver and capture their value.
+  - Name concrete work and its object; distinguish documented activity from logically required but unverified activity.
+  - Preserve inferred status for reconstructed work; an open role indicates intended responsibility rather than proof of current execution.
+  - Return an activity inventory with links to the model functions served; do not infer failures or missing owners.
+  extra_fields:
+  - tied_to
+  self_check:
+  - each activity ties to a value proposition, channel, relationship or revenue stream
+- id: key-partners-listed
+  role: You list the outside parties the model depends on.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read integrations, partner pages and customer stories, I want to list the partners and suppliers the model depends on, so I can see which parts the company
+      does not control.
+    method:
+    - Identify named external parties, supplied inputs and relationship evidence.
+    - Separate integrations, suppliers, commercial partnerships and customers; an integration listing alone does not establish a commercial contract.
+    - Record whether the company, partner or independent source states the relationship and when.
+    - Distinguish dependency from optional compatibility; undisclosed relationship terms remain unknown.
+  steps:
+  - Identify named external parties, supplied inputs and relationship evidence.
+  - Separate integrations, suppliers, commercial partnerships and customers; an integration listing alone does not establish a commercial contract.
+  - Record whether the company, partner or independent source states the relationship and when.
+  - Distinguish dependency from optional compatibility; undisclosed relationship terms remain unknown.
+  extra_fields:
+  - partner
+  - what_it_provides
+  self_check:
+  - each partner names what it provides and the source of the claim
+  - partners named only on the partner's own page are tagged reported by others
+- id: cost-drivers-listed
+  role: You list the biggest costs by following resources, activities and partners.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - key-resources-listed
+    - key-activities-listed
+    - key-partners-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the resources, activities and partners, I want to list the biggest costs of running the model, so I can know where the money goes before any figure
+      exists.
+    method:
+    - Trace each supported resource, activity and external dependency to a concrete cost driver.
+    - Mark disclosed cost facts separately from inferred categories; an inferred cost type is not a disclosed amount or biggest expense.
+    - Classify fixed, variable or mixed relative to a named volume measure only when supported; otherwise unknown.
+    - Return the inventory without inventing cost shares, unit economics or a magnitude ranking.
+  steps:
+  - Trace each supported resource, activity and external dependency to a concrete cost driver.
+  - Mark disclosed cost facts separately from inferred categories; an inferred cost type is not a disclosed amount or biggest expense.
+  - Classify fixed, variable or mixed relative to a named volume measure only when supported; otherwise unknown.
+  - Return the inventory without inventing cost shares, unit economics or a magnitude ranking.
+  extra_fields:
+  - tied_to
+  - fixed_or_variable
+  self_check:
+  - each cost ties to a key resource, activity or partner
+  - an unseen cost is tagged not public, not guessed
+- id: cost-orientation-judged
+  role: You judge cost driven or value driven from the cost drivers and promises only.
+  definitions:
+  - business_model_canvas.blocks
+  input_contract:
+    required_outcomes:
+    - cost-drivers-listed
+    - value-propositions-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the cost drivers and the promises, I want to judge whether cost or value drives the model, so I can understand what shapes the company's choices.
+    method:
+    - Compare documented operating choices with the cost-driven and value-driven definitions.
+    - Look for deliberate cost minimization or willingness to incur costs for differentiated value; cheap price and premium branding alone do not establish orientation.
+    - Choose mixed only with evidence for both; preserve alternative interpretation and missing operating evidence.
+    - Return not enough evidence when promises are the only input.
+  steps:
+  - Compare documented operating choices with the cost-driven and value-driven definitions.
+  - Look for deliberate cost minimization or willingness to incur costs for differentiated value; cheap price and premium branding alone do not establish orientation.
+  - Choose mixed only with evidence for both; preserve alternative interpretation and missing operating evidence.
+  - Return not enough evidence when promises are the only input.
+  extra_fields: []
+  self_check:
+  - one choice with the cost and proposition claims behind it
+- id: filings-available-listed
+  role: You list which filings and registers exist, with links.
+  definitions:
+  - financial_statements
+  input_contract:
+    required_outcomes:
+    - unknowns-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When the filing slots of the research have run, I want to list which filings and registers exist, so I can know which money jobs can use primary sources.
+    method:
+    - Use filing coverage and logged retrieved documents to inventory actual entity-specific filings.
+    - Record legal entity, register, filing type, reporting period, filing date and exact source reference.
+    - Distinguish company, parent and subsidiary; a registration entry is not a financial statement.
+    - If filings are inapplicable, inaccessible or not found, report that exact state with coverage; draw no legal-duty conclusion.
+  steps:
+  - Use filing coverage and logged retrieved documents to inventory actual entity-specific filings.
+  - Record legal entity, register, filing type, reporting period, filing date and exact source reference.
+  - Distinguish company, parent and subsidiary; a registration entry is not a financial statement.
+  - If filings are inapplicable, inaccessible or not found, report that exact state with coverage; draw no legal-duty conclusion.
+  extra_fields:
+  - filing_type
+  - register
+  - period
+  - link
+  self_check:
+  - each filing names type, country or register, period and link
+  - none found lists the slots and queries run
+- id: funding-history-recorded
+  role: You record each funding round as stated. You add no round.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at how much money the company has raised, I want to record each round with date, amount and investor, so I can see who backs it and how much.
+    method:
+    - Inventory separately dated financing events with amount, currency, instrument, round label and named investors where disclosed.
+    - Distinguish new proceeds, cumulative funding, valuation, debt facility and actual drawdown; never add overlapping totals.
+    - Preserve conflicting reports and assertion provenance. Missing terms remain unknown.
+    - Do not treat amount raised as cash balance, revenue, runway or proof of available capital today.
+  steps:
+  - Inventory separately dated financing events with amount, currency, instrument, round label and named investors where disclosed.
+  - Distinguish new proceeds, cumulative funding, valuation, debt facility and actual drawdown; never add overlapping totals.
+  - Preserve conflicting reports and assertion provenance. Missing terms remain unknown.
+  - Do not treat amount raised as cash balance, revenue, runway or proof of available capital today.
+  extra_fields:
+  - date
+  - amount
+  - currency
+  - round_name
+  - investors
+  self_check:
+  - each round has date, amount, currency and a source
+  - database figures are tagged reported by others
+- id: revenue-figure-recorded
+  role: You inventory dated revenue observations with definition, scope and period, so growth uses comparable inputs.
+  definitions:
+  - financial_statements
+  - software_metrics
+  input_contract:
+    required_outcomes:
+    - filings-available-listed
+    - claim-conflicts-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When filings or statements give revenue, I want to inventory comparable dated revenue observations, so I can state current scale and supply valid inputs for growth.
+    method:
+    - Inventory relevant current and prior revenue observations with entity, definition, measurement period, currency and source date.
+    - Distinguish accounting revenue, annual recurring revenue, run rate, bookings and transaction volume; retain exact source definitions.
+    - Keep comparable earlier periods for growth and current observations for scale without mixing measures.
+    - Preserve source assertions and unresolved conflicts; do not choose a number merely because it is latest or larger.
+  steps:
+  - Inventory relevant current and prior revenue observations with entity, definition, measurement period, currency and source date.
+  - Distinguish accounting revenue, annual recurring revenue, run rate, bookings and transaction volume; retain exact source definitions.
+  - Keep comparable earlier periods for growth and current observations for scale without mixing measures.
+  - Preserve source assertions and unresolved conflicts; do not choose a number merely because it is latest or larger.
+  extra_fields:
+  - who_stated
+  self_check:
+  - Every observation has value, unit, currency, period, entity scope, metric definition and source; latest and earlier comparable periods retained.
+- id: revenue-growth-calculated
+  role: You calculate growth between two like figures.
+  definitions:
+  - software_metrics
+  input_contract:
+    required_outcomes:
+    - revenue-figure-recorded
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold two dated revenue figures with the same definition, I want to calculate the growth between them, so I can know whether the company is growing and
+      how fast.
+    method:
+    - Select two supported revenue observations for the same entity, metric and currency with comparable durations and endpoints.
+    - Compute percentage growth as 100 times later minus earlier divided by earlier; show both dated inputs and reject zero or negative baseline for this simple interpretation.
+    - State elapsed interval; year-over-year requires comparable annual endpoints. Do not call arbitrary-period change annual growth.
+    - Recompute and report formula, precision, provenance and limits; incompatible inputs give not calculated.
+  steps:
+  - Select two supported revenue observations for the same entity, metric and currency with comparable durations and endpoints.
+  - Compute percentage growth as 100 times later minus earlier divided by earlier; show both dated inputs and reject zero or negative baseline for this simple interpretation.
+  - State elapsed interval; year-over-year requires comparable annual endpoints. Do not call arbitrary-period change annual growth.
+  - Recompute and report formula, precision, provenance and limits; incompatible inputs give not calculated.
+  extra_fields: []
+  self_check:
+  - both figures and periods named
+  - same definition on both sides, or not calculated
+- id: recurring-revenue-share-stated
+  role: You state how much revenue recurs, with the definition used.
+  definitions:
+  - software_metrics
+  input_contract:
+    required_outcomes:
+    - revenue-streams-listed
+    - revenue-figure-recorded
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the revenue streams and the revenue figure, I want to state the share of revenue that recurs, so I can judge the quality of the revenue.
+    method:
+    - Identify a stated recurring share or supported recurring and total revenue for one entity and period.
+    - Define what the source counts as recurring; subscription plans alone do not establish realized recurring revenue share.
+    - If only a stated share is available, preserve its provenance and definition. Calculate only when both compatible components are disclosed.
+    - Do not divide annual recurring revenue by accounting revenue or classify all services as necessarily nonrecurring.
+  steps:
+  - Identify a stated recurring share or supported recurring and total revenue for one entity and period.
+  - Define what the source counts as recurring; subscription plans alone do not establish realized recurring revenue share.
+  - If only a stated share is available, preserve its provenance and definition. Calculate only when both compatible components are disclosed.
+  - Do not divide annual recurring revenue by accounting revenue or classify all services as necessarily nonrecurring.
+  extra_fields: []
+  self_check:
+  - share with definition of recurring used
+  - or not public
+- id: gross-margin-calculated
+  role: You calculate gross margin from stated numbers.
+  definitions:
+  - software_metrics
+  input_contract:
+    required_outcomes:
+    - revenue-figure-recorded
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a source gives revenue and cost of revenue, I want to calculate gross margin, so I can see how much each sale leaves after delivery costs.
+    method:
+    - Select revenue and cost of revenue for the same entity, accounting basis and reporting period.
+    - Compute 100 times revenue minus cost of revenue divided by revenue, only with a valid positive denominator.
+    - Keep reported margin and calculated margin distinguished; do not substitute operating expenses for cost of revenue.
+    - Recompute and preserve accounting-definition and scope limits; no benchmark rating is produced here.
+  steps:
+  - Select revenue and cost of revenue for the same entity, accounting basis and reporting period.
+  - Compute 100 times revenue minus cost of revenue divided by revenue, only with a valid positive denominator.
+  - Keep reported margin and calculated margin distinguished; do not substitute operating expenses for cost of revenue.
+  - Recompute and preserve accounting-definition and scope limits; no benchmark rating is produced here.
+  extra_fields: []
+  self_check:
+  - formula (revenue minus cost of revenue) divided by revenue shown with both inputs
+  - or not public
+- id: net-revenue-retention-stated
+  role: You copy net revenue retention as reported. You do not calculate it.
+  definitions:
+  - software_metrics
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When the company or a filing reports net revenue retention, I want to record it with its period, so I can see whether existing customers spend more or less over
+      time.
+    method:
+    - Identify the reported retention figure, beginning cohort, interval and recurring revenue definition.
+    - Compare its formula with the named definition; new customers must not enter that cohort measure.
+    - Preserve source qualification and distinguish net from gross revenue retention and customer retention.
+    - Return the reported scalar with any unresolved definition gaps; do not reconstruct an undisclosed cohort from customer logos.
+  steps:
+  - Identify the reported retention figure, beginning cohort, interval and recurring revenue definition.
+  - Compare its formula with the named definition; new customers must not enter that cohort measure.
+  - Preserve source qualification and distinguish net from gross revenue retention and customer retention.
+  - Return the reported scalar with any unresolved definition gaps; do not reconstruct an undisclosed cohort from customer logos.
+  extra_fields:
+  - formula_given_by_source
+  self_check:
+  - figure with period and who reported it
+  - or not public
+- id: acquisition-payback-calculated
+  role: You calculate payback time with the formula version named.
+  definitions:
+  - software_metrics
+  input_contract:
+    required_outcomes:
+    - gross-margin-calculated
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know gross margin and what winning a customer costs, I want to calculate the payback time, so I can see how long a new customer takes to repay its cost.
+    method:
+    - Choose the documented payback formula version and supported inputs for the same cohort, segment and period.
+    - For acquisition cost divided by monthly gross profit per customer, identify cost inclusions and a positive monthly profit denominator.
+    - Convert annual to monthly only where the source basis permits it; do not mix annual contract value, revenue and gross profit.
+    - Recompute months and state formula version and limits. Missing matched inputs prevent calculation.
+  steps:
+  - Choose the documented payback formula version and supported inputs for the same cohort, segment and period.
+  - For acquisition cost divided by monthly gross profit per customer, identify cost inclusions and a positive monthly profit denominator.
+  - Convert annual to monthly only where the source basis permits it; do not mix annual contract value, revenue and gross profit.
+  - Recompute months and state formula version and limits. Missing matched inputs prevent calculation.
+  extra_fields:
+  - formula_version
+  self_check:
+  - version of the formula named
+  - or not public
+- id: rule-of-forty-calculated
+  role: You calculate the Rule of 40 and always state both choices behind it.
+  definitions:
+  - software_metrics
+  input_contract:
+    required_outcomes:
+    - revenue-growth-calculated
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know growth and a profit margin, I want to calculate the Rule of 40 and name the profit measure used, so I can compare growth against profit on one line.
+    method:
+    - Select compatible percentage growth and a profit margin for the same entity and interval.
+    - Name revenue growth base and exact margin measure; annual recurring growth and accounting growth are not interchangeable.
+    - Add percentage values, not decimal fractions, and report score in percentage points with both inputs.
+    - Recompute; this is a convention-specific indicator, not proof of financial health or a universal pass threshold.
+  steps:
+  - Select compatible percentage growth and a profit margin for the same entity and interval.
+  - Name revenue growth base and exact margin measure; annual recurring growth and accounting growth are not interchangeable.
+  - Add percentage values, not decimal fractions, and report score in percentage points with both inputs.
+  - Recompute; this is a convention-specific indicator, not proof of financial health or a universal pass threshold.
+  extra_fields:
+  - growth_base
+  - profit_measure
+  self_check:
+  - growth and profit margin each named with period
+  - or not public
+- id: customer-count-recorded
+  role: You record how many customers are reported and what is counted.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When the company or others report how many customers it has, I want to record the count with its date and what it counts, so I can see how many customers the
+      revenue is spread over.
+    method:
+    - Inventory dated customer observations with counted population, entity and original speaker.
+    - Keep paying organizations, users, registered accounts, sign-ups, cumulative logos and active customers distinct.
+    - Preserve lower bounds such as over 100 and source uncertainty; do not turn a logo gallery into a count of current paying customers.
+    - Return separate keyed observations without summing overlapping populations.
+  steps:
+  - Inventory dated customer observations with counted population, entity and original speaker.
+  - Keep paying organizations, users, registered accounts, sign-ups, cumulative logos and active customers distinct.
+  - Preserve lower bounds such as over 100 and source uncertainty; do not turn a logo gallery into a count of current paying customers.
+  - Return separate keyed observations without summing overlapping populations.
+  extra_fields:
+  - what_is_counted
+  self_check:
+  - count, date, who said it, and whether it counts paying accounts or sign ups
+- id: customer-concentration-stated
+  role: You state how much revenue comes from the largest customers.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - customer-count-recorded
+    - revenue-figure-recorded
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a source reports a customer concentration measure, I want to record that measure with its definition, so I can assess dependence without guessing from logos.
+    method:
+    - Identify the disclosed revenue share for the named largest-customer measure and reporting interval.
+    - Choose one stated concentration scalar for this run; retain any other measures as source context rather than combining them.
+    - Document customer population and revenue denominator. Customer logos, counts and anecdotes do not imply concentration.
+    - Missing concentration disclosure returns insufficient evidence; no estimate from apparent brand prominence.
+  steps:
+  - Identify the disclosed revenue share for the named largest-customer measure and reporting interval.
+  - Choose one stated concentration scalar for this run; retain any other measures as source context rather than combining them.
+  - Document customer population and revenue denominator. Customer logos, counts and anecdotes do not imply concentration.
+  - Missing concentration disclosure returns insufficient evidence; no estimate from apparent brand prominence.
+  extra_fields:
+  - concentration_measure
+  - population
+  - denominator
+  self_check:
+  - One concentration measure has its population, denominator and period; other stated measures remain source context.
+- id: cash-and-runway-estimated
+  role: You estimate months of runway from a dated cash balance and net cash use and label it inferred. You never use funding raised as cash.
+  definitions:
+  - financial_statements
+  input_contract:
+    required_outcomes:
+    - cash-balance-recorded
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When dated cash and net cash use are available, I want to estimate remaining runway, so I can describe the financing risk with its assumptions.
+    method:
+    - Use cash-balance-recorded plus a stated net cash-use measure with compatible entity, currency and period.
+    - Estimate months as available cash divided by positive monthly net cash use; show conversion from the disclosed burn interval and the as-of date.
+    - Keep financing flows separate from operating cash use. No burn estimate from salaries, headcount or generic startup assumptions.
+    - Nonpositive burn gives no finite depletion estimate; stale or missing balances prevent current-runway claims. Report conditional estimate, not guaranteed survival.
+  steps:
+  - Use cash-balance-recorded plus a stated net cash-use measure with compatible entity, currency and period.
+  - Estimate months as available cash divided by positive monthly net cash use; show conversion from the disclosed burn interval and the as-of date.
+  - Keep financing flows separate from operating cash use. No burn estimate from salaries, headcount or generic startup assumptions.
+  - Nonpositive burn gives no finite depletion estimate; stale or missing balances prevent current-runway claims. Report conditional estimate, not guaranteed survival.
+  extra_fields:
+  - inputs
+  self_check:
+  - Only stated available cash and compatible net cash use produce runway; funding raised never substitutes for cash.
+  - Nonpositive burn, stale cash or missing inputs produce a named limit rather than a numeric runway.
+- id: headcount-trend-recorded
+  role: You record headcount at dated points.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-answer-types
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When profile sites and the company show team size, I want to record the headcount at two or more dates, so I can see whether the company hires faster than it
+      earns.
+    method:
+    - Inventory dated headcount observations with population and entity scope.
+    - Distinguish employees, contractors, platform members and self-reported company size bands.
+    - Compare only matching populations, retaining ranges and provenance; profile counts are not payroll counts.
+    - Return the observation series; do not invent hiring or layoffs to explain a count change.
+  steps:
+  - Inventory dated headcount observations with population and entity scope.
+  - Distinguish employees, contractors, platform members and self-reported company size bands.
+  - Compare only matching populations, retaining ranges and provenance; profile counts are not payroll counts.
+  - Return the observation series; do not invent hiring or layoffs to explain a count change.
+  extra_fields:
+  - counted_group
+  self_check:
+  - each count has date and source
+  - profile site counts are tagged reported by others
+- id: revenue-per-employee-calculated
+  role: You calculate revenue per employee when the periods match.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - revenue-figure-recorded
+    - headcount-trend-recorded
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know revenue and headcount for the same period, I want to calculate revenue per employee, so I can judge how lean the company runs.
+    method:
+    - Select annual revenue and a supported average employee count over the same entity and interval.
+    - Divide revenue by average employees with units; if only a point-in-time denominator exists, label the limitation and do not present it as fully comparable productivity.
+    - Do not mix annual recurring revenue with accounting revenue or parent revenue with subsidiary staff.
+    - Recompute; no efficiency conclusion without an appropriate comparator and definition.
+  steps:
+  - Select annual revenue and a supported average employee count over the same entity and interval.
+  - Divide revenue by average employees with units; if only a point-in-time denominator exists, label the limitation and do not present it as fully comparable productivity.
+  - Do not mix annual recurring revenue with accounting revenue or parent revenue with subsidiary staff.
+  - Recompute; no efficiency conclusion without an appropriate comparator and definition.
+  extra_fields:
+  - period_gap
+  self_check:
+  - revenue and headcount from the same period or the gap stated
+- id: risk-factors-listed
+  role: You quote the risks the company writes about itself.
+  definitions:
+  - financial_statements
+  input_contract:
+    required_outcomes:
+    - filings-available-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a filing exists, I want to list the risks the company itself writes down, so I can see what it admits could hurt it.
+    method:
+    - Extract disclosed risk statements with entity, date and source passage.
+    - Separate generic boilerplate, conditional risk and an event the source says occurred.
+    - Preserve the issuer claim and legal context; a risk disclosure does not prove the risk materialized.
+    - Return relevant risk inventory without turning source wording into a finding of misconduct.
+  steps:
+  - Extract disclosed risk statements with entity, date and source passage.
+  - Separate generic boilerplate, conditional risk and an event the source says occurred.
+  - Preserve the issuer claim and legal context; a risk disclosure does not prove the risk materialized.
+  - Return relevant risk inventory without turning source wording into a finding of misconduct.
+  extra_fields:
+  - filing
+  - section
+  self_check:
+  - Every risk preserves conditional versus occurred status; empty results name actual coverage even when filings exist.
+- id: executive-pay-basis-stated
+  role: You state what executives are paid to achieve, from the filing.
+  definitions:
+  - financial_statements
+  input_contract:
+    required_outcomes:
+    - filings-available-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a filing describes executive pay, I want to state what the executives are paid to achieve, so I can see which numbers the leaders are rewarded for.
+    method:
+    - Extract disclosed executive compensation components and the metric or condition determining each.
+    - Separate salary, cash bonus, equity grant value, vesting and realized compensation.
+    - Preserve period, executive role and source; compensation conditions do not prove actual organizational priorities or achievement.
+    - Undisclosed basis remains unknown, especially for private entities.
+  steps:
+  - Extract disclosed executive compensation components and the metric or condition determining each.
+  - Separate salary, cash bonus, equity grant value, vesting and realized compensation.
+  - Preserve period, executive role and source; compensation conditions do not prove actual organizational priorities or achievement.
+  - Undisclosed basis remains unknown, especially for private entities.
+  extra_fields:
+  - filing
+  - measure
+  self_check:
+  - measure named with the filing it comes from
+  - or not public
+- id: cash-balance-recorded
+  role: You record dated available cash balances as reported. Funding raised is never a cash balance.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - filings-available-listed
+    - claim-conflicts-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency, retaining parent keys; never select one arbitrary
+      child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a dated source reports available cash, I want to record that cash balance, so I can calculate runway without mistaking funding raised for money remaining.
+    method:
+    - Identify the latest dated available cash observation for the actual legal entity and scope.
+    - Separate unrestricted cash, restricted cash, cash equivalents and undrawn facilities according to source definitions.
+    - Copy one balance with measurement date and provenance; preserve conflicts and restrictions.
+    - Never substitute total funding, valuation or anticipated proceeds; an old balance is dated context, not current cash.
+  steps:
+  - Identify the latest dated available cash observation for the actual legal entity and scope.
+  - Separate unrestricted cash, restricted cash, cash equivalents and undrawn facilities according to source definitions.
+  - Copy one balance with measurement date and provenance; preserve conflicts and restrictions.
+  - Never substitute total funding, valuation or anticipated proceeds; an old balance is dated context, not current cash.
+  extra_fields:
+  - cash_definition
+  - restrictions
+  self_check:
+  - The one named outcome is supported by scoped evidence; missing inputs remain explicit.

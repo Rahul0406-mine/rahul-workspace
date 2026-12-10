@@ -1,0 +1,64 @@
+job: "segment-business-job"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-brand-leadership-questionnaires"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-brand-leadership-questionnaires"
+execution_attempt: "attempt-000065"
+status: "partial"
+result:
+  coverage: "One candidate use case (usecase-brand-leadership-questionnaires) bound to its parent customer-segments-named item and its matching value-propositions-listed item. Only claim 20, a company-published headline, speaks to it. The story text was not read."
+  items:
+    - item_key: "job-usecase-brand-leadership-questionnaires"
+      text: "When security questionnaires arrive and take time to answer (situation and trigger inferred from the headline, not confirmed), I want to answer security questionnaires in less time, so I can [higher purpose not stated in the sources]. The headline claims over 50 percent less time, which is a claimed success level. This is a claimed job from company marketing, not customer testimony."
+      answer_type: "claimed"
+      claim_numbers:
+        - 20
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-brand-leadership-questionnaires"
+          study_version: "secfix-pilot-2026-11-30"
+        - job: "value-propositions-listed"
+          run_item_key: "company"
+          result_item_key: "promise-brand-leadership-questionnaire-time"
+          study_version: "secfix-pilot-2026-11-30"
+      customer_actor: "Brand Leadership as named in the headline; the role of the person who acts is unresolved"
+      situation: "handling security questionnaires, implied by the headline; who sends them and what triggers the work are unknown"
+      expected_outcome: "answer security questionnaires in less time"
+      success_criteria: "claimed: questionnaire time reduced by over 50 percent (claim 20); baseline and measurement method not seen"
+      higher_purpose: "unknown; the headline states no purpose"
+      personal_job: "unknown; not evidenced"
+      situation_claims:
+        - 20
+      motivation_claims: []
+      outcome_claims:
+        - 20
+  situation_claims:
+    - 20
+  motivation_claims: []
+  outcome_claims:
+    - 20
+claim_numbers:
+  - 20
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-brand-leadership-questionnaires"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "value-propositions-listed"
+    run_item_key: "company"
+    result_item_key: "promise-brand-leadership-questionnaire-time"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Inputs: claim 20 (quotation 'How Brand Leadership cut security questionnaire time by over 50%') and the two parent outcomes, which both rest on that single claim. The progress sought is answering questionnaires faster; no higher purpose appears, so it stays unknown rather than guessed. One core outcome appears, so no boundary revision. The headline is a company assertion, so the job is claimed. The parent outcome gives the provisional job as answering customer security questionnaires faster, but 'customer' is not in the claim wording, so who sends the questionnaires is left open."
+limits:
+  - "Headline only; the story text and the customer were not checked."
+  - "The over 50 percent figure is a company claim with no baseline or method seen."
+  - "Higher purpose, trigger, customer role and who sends the questionnaires are not stated."
+research_requests:
+  - missing_fact: "Full Brand Leadership story text, who sends the questionnaires, how time was measured and what the time saving was used for"
+    source_sought: "the Brand Leadership story page and any Brand Leadership-side statement"
+    affected_decision: "situation, success criteria and higher purpose for this job"
+    stop_condition: "story text read, or documented absence"

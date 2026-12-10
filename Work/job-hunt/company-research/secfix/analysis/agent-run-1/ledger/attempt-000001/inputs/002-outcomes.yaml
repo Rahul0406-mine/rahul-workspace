@@ -1,0 +1,30 @@
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+mode: diagnostic
+runs:
+- job: claim-answer-types
+  run_item_key: company
+  scope:
+    entity: Secfix
+    business_model: compliance software with expert support
+  dependencies: []
+outcomes: []
+coverage: {}
+personal_evidence:
+  confirmed:
+  - Rahul is based in India, recently graduated and reports no employment or internship experience.
+  - Coding is basic and mostly assistant-supported.
+  - Independent execution and explanation of the existing Secfix demonstration are not established by this pilot.
+  sources:
+  - .claude/docs/job-hunt.md
+  - Work/job-hunt/master_docs/secfix.md
+  limits:
+  - No degree qualification inferred. No new personal performance claim.
+execution:
+  operator: Claude main session with sub-agent workers
+  kind: real sub-agent prompt execution; diagnostic, research library incomplete
+  research_library_complete: false
+execution_log: Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger

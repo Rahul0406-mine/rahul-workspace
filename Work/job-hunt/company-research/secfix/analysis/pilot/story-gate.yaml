@@ -1,0 +1,67 @@
+structural_verdict: pass
+errors: []
+research_verdict: fail
+research_errors:
+- 'row 1: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or custom-N'
+- 'row 2: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or custom-N'
+- 'row 3: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or custom-N'
+- 'row 4: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or custom-N'
+- 'row 5: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or custom-N'
+- 'row 6: query_id ''diagnostic-direct-read'' is not <slot>.main-N, backup-N or custom-N'
+- 'slot 1 website-and-product-pages: no slot_results row and no queries run'
+- 'slot 2 about-page: no slot_results row and no queries run'
+- 'slot 3 what-is-sold: no slot_results row and no queries run'
+- 'slot 4 pricing: no slot_results row and no queries run'
+- 'slot 5 founders: no slot_results row and no queries run'
+- 'slot 6 founder-posts: no slot_results row and no queries run'
+- 'slot 7 company-social-pages: no slot_results row and no queries run'
+- 'slot 8 funding-and-size: no slot_results row and no queries run'
+- 'slot 9 legal-entity-and-status: no slot_results row and no queries run'
+- 'slot 10 annual-and-interim-reports-us: no slot_results row and no queries run'
+- 'slot 11 private-offering-filings-us: no slot_results row and no queries run'
+- 'slot 12 annual-reports-other-countries: no slot_results row and no queries run'
+- 'slot 13 investor-material: no slot_results row and no queries run'
+- 'slot 14 news-and-launches: no slot_results row and no queries run'
+- 'slot 15 employee-reviews: no slot_results row and no queries run'
+- 'slot 16 docs-and-changelog: no slot_results row and no queries run'
+- 'slot 17 integrations: no slot_results row and no queries run'
+- 'slot 18 free-trial-contents: no slot_results row and no queries run'
+- 'slot 19 stated-customers-and-icp: no slot_results row and no queries run'
+- 'slot 20 testimonials: no slot_results row and no queries run'
+- 'slot 21 case-study-results: no slot_results row and no queries run'
+- 'slot 22 buyer-roles-and-triggers: no slot_results row and no queries run'
+- 'slot 23 acquisition-channels-and-content: no slot_results row and no queries run'
+- 'slot 24 sales-motion: no slot_results row and no queries run'
+- 'slot 25 onboarding-path: no slot_results row and no queries run'
+- 'slot 26 job-posting: no slot_results row and no queries run'
+- 'slot 27 careers-board: no slot_results row and no queries run'
+- 'slot 28 pay-location-and-contact-rules: no slot_results row and no queries run'
+- 'slot 29 gtm-people-on-team: no slot_results row and no queries run'
+- 'slot 30 competitors-by-buyer-job: no slot_results row and no queries run'
+- 'slot 31 own-comparison-pages: no slot_results row and no queries run'
+- 'slot 32 competitor-pages: no slot_results row and no queries run'
+- 'slot 33 directories-and-listings: no slot_results row and no queries run'
+- 'slot 34 customer-named-alternatives: no slot_results row and no queries run'
+- 'slot 35 review-sites: no slot_results row and no queries run'
+- 'slot 36 reddit: no slot_results row and no queries run'
+- 'slot 37 hacker-news-and-forums: no slot_results row and no queries run'
+- 'slot 38 practitioner-posts: no slot_results row and no queries run'
+- 'slot 39 blogs-newsletters-podcasts-video: no slot_results row and no queries run'
+- 'slot 40 complaints-and-switching-signals: no slot_results row and no queries run'
+- 'slot 41 competitor-filings: no slot_results row and no queries run'
+- 'slot 42 category-analysis: no slot_results row and no queries run'
+mode: diagnostic
+publication_ready: false
+execution_admitted: true
+limits:
+- Structural checks do not certify causal truth, evidence relevance or customer motivation.
+- Publication additionally requires complete story validation and independent semantic review.
+story_errors: []
+independent_review_passed: false
+review_artifacts_current: false
+expected_review_hashes:
+  claims: 381eaaca5edd0115b26ff62c77dd5287ac2554f1c9cb7e66d7ed778eac05f3d3
+  outcomes: 0e25732529d97bf4c875e3867bc2416bddcdce16081a4691acfc8c55a10c8ec8
+  story: 1686cf573ebca465c2f48ebcd84ca16697053b601b3756ffe2968c19482d1032
+  story_contract: 9fdb08fcd7c77c06c08bf00b86801c986db4eead677cdbbf16c285fde8bbe09f
+  prompt_library: 1fd95d68b85ffdf6a86086ce41fc2a2da632835ca1237246a36df59df1ca1da7

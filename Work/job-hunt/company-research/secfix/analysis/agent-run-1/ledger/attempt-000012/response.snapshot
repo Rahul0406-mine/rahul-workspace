@@ -1,0 +1,35 @@
+job: net-revenue-retention-stated
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: company
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+execution_attempt: attempt-000012
+status: not enough evidence
+result:
+  value: null
+  unit: null
+  currency: null
+  definition: "Net revenue retention as named in the workspace metric definition: (starting recurring revenue plus expansion minus contraction minus churn) divided by starting recurring revenue, for one cohort over one period, excluding new customers. No reported figure exists to compare with it."
+  entity_scope: "Secfix, compliance software with expert support"
+  period: null
+  source_date: null
+  formula: null
+  inputs: []
+  answer_type: not public from the sources checked
+  formula_given_by_source: null
+  reason: "None of the 25 logged claims states a net revenue retention figure, a cohort or a recurring revenue base. Claim 20 states a questionnaire time reduction, which is not a retention figure. Not reconstructed from customer headlines."
+claim_numbers: []
+outcome_references:
+  - {job: claim-answer-types, run_item_key: company, result_item_key: null, study_version: secfix-pilot-2026-11-30}
+reasoning: "Test: find a reported net revenue retention scalar with period and reporter. The claim-answer-types run record covers all 25 logged claims from Secfix's own homepage, about page, customers page, mid-market page and a job page; none reports retention. The research was a diagnostic direct read, so the result is not public in the sources checked, never nonexistent. No calculation is made, per the role, and no cohort is built from customer logos."
+limits:
+  - "Only five Secfix pages were read; filings, investor material, press and data rooms were not searched."
+  - "Secfix is a private company; whether it discloses retention anywhere is unknown."
+  - "A null value here means not found, not zero or low retention."
+research_requests:
+  - missing_fact: "Any company, investor or filing statement of net revenue retention with cohort and period"
+    source_sought: "company press, investor announcements, funding coverage, annual reports or registry filings"
+    affected_decision: "whether a reported figure exists to record"
+    stop_condition: "library queries for retention run, or documented absence"

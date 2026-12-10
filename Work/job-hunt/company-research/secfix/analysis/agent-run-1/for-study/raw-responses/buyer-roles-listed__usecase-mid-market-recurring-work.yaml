@@ -1,0 +1,74 @@
+job: "buyer-roles-listed"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "usecase-mid-market-recurring-work"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+  candidate_segment: "usecase-mid-market-recurring-work"
+execution_attempt: "attempt-000055"
+status: "partial"
+result:
+  coverage: "Checked all 25 claims and the finished customer-segments-named outcome for this use case. Claim 23 states the use case, which includes assigning work, and claim 24 names the internal functions in the marketed collaboration. One user role is partly evidenced as functions; recommender, approver and payer are not stated."
+  items:
+    - item_key: "recurring-work-user-functions"
+      text: "The same mid-market page names compliance, IT, quality management, legal, HR and management as collaborating functions, and claim 23 says recurring work is scheduled, assigned and tracked. That these functions receive or carry out the assigned recurring work in the product is an inference, not a stated fact. Only function names are given, no job titles."
+      answer_type: "inferred"
+      role_kind: "user"
+      job_title: "not stated"
+      claim_numbers: [23, 24]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-recurring-work"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "recurring-work-recommender"
+      text: "Who recommends the product for the recurring work use case is not stated."
+      answer_type: "not public from the sources checked"
+      role_kind: "recommender"
+      job_title: "not stated"
+      claim_numbers: [23, 24]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-recurring-work"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "recurring-work-approver"
+      text: "Who approves the purchase for the recurring work use case is not stated. Management appears in claim 24 as a collaborating function, and approval authority is not inferred from that."
+      answer_type: "not public from the sources checked"
+      role_kind: "approver"
+      job_title: "not stated"
+      claim_numbers: [23, 24]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-recurring-work"
+          study_version: "secfix-pilot-2026-11-30"
+    - item_key: "recurring-work-payer"
+      text: "Who pays for the product for the recurring work use case is not stated."
+      answer_type: "not public from the sources checked"
+      role_kind: "payer"
+      job_title: "not stated"
+      claim_numbers: [23, 24]
+      outcome_references:
+        - job: "customer-segments-named"
+          run_item_key: "company"
+          result_item_key: "usecase-mid-market-recurring-work"
+          study_version: "secfix-pilot-2026-11-30"
+claim_numbers: [23, 24]
+outcome_references:
+  - job: "customer-segments-named"
+    run_item_key: "company"
+    result_item_key: "usecase-mid-market-recurring-work"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Claim 23 is the use case line and the parent outcome points to claim 24 for the internal functions. Premise: work that is assigned goes to people in the named functions. Rule: inference from marketing wording, so the user entry is labelled inferred. The method forbids inferring budget authority from seniority, so approver and payer stay not stated, and recommender has no evidence."
+limits:
+  - "All evidence is Secfix marketing wording."
+  - "Function names are not job titles, and no named persons are given."
+  - "Claim 24 is not explicitly tied to the recurring work line on the page; the link comes from the parent outcome."
+  - "Unknown roles do not prove that no such roles exist."
+research_requests:
+  - missing_fact: "Who recommends, approves and pays when a company buys Secfix to schedule, assign and track recurring compliance work"
+    source_sought: "Secfix mid-market page text beyond the saved passages, the demo flow, and customer-side statements"
+    affected_decision: "whose job the product must serve in this deal"
+    stop_condition: "buyer roles read, or documented absence on the pages checked"

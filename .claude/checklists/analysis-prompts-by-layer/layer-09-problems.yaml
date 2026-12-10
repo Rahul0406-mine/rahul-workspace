@@ -1,0 +1,1904 @@
+# Generated from analysis-prompts-parts and analysis-jobs.yaml. Do not edit; rebuild with build-analysis-prompts.py.
+# Runtime still reads the combined analysis-prompts.yaml; this file is the same text, split for reading.
+# Layer 9: read shared.yaml first, then this whole file.
+layer: 9
+name: Problems
+context: Layers 1 to 8 are done. A problem may only cite answers from them.
+jobs:
+- lens-stated-by-company
+- lens-hiring-signals
+- lens-measurement-blind-spots
+- lens-pricing-and-packaging
+- lens-customer-words
+- lens-channel-and-partner-dependence
+- lens-competitors-and-substitutes
+- lens-category-beliefs
+- lens-segment-mismatch
+- lens-operational-fragility
+- lens-legal-and-data-provenance
+- lens-trust-and-proof
+- lens-missing-growth-loop
+- lens-history
+- problems-merged
+- problem-level-labelled
+- problem-commercial-position-stated
+- problem-rival-explanations-listed
+- problem-disproof-stated
+- problem-size-scored
+- problem-impact-scored
+- problem-adversarial-test-run
+- build-worth-doing-judged
+- build-decision-named
+- build-data-needed-listed
+- build-data-access-level-chosen
+- build-first-test-defined
+- build-stop-condition-stated
+- build-learning-needed-listed
+- build-intervention-proposed
+- build-options-compared
+prompts:
+- id: lens-stated-by-company
+  layer: 9
+  statement: When I read the company's own statements and posting reasons, I want to find the problems it admits, such as
+    backlogs, complaints and work nobody owns, so I can start from what the company already says hurts.
+  success:
+  - each candidate quotes the statement and its date
+  needs:
+  - dated-statements-recorded
+  - role-hiring-reason-stated
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for problems the company admits. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - dated-statements-recorded
+    - role-hiring-reason-stated
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read the company's own statements and posting reasons, I want to find the problems it admits, such as
+      backlogs, complaints and work nobody owns, so I can start from what the company already says hurts.
+    method:
+    - Inspect every declared input for explicitly admitted backlog, failed outcome or constraint; preserve speaker, date,
+      actual consequence and whether current.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for explicitly admitted backlog, failed outcome or constraint; preserve speaker, date, actual
+    consequence and whether current.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate quotes the statement and its date
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-hiring-signals
+  layer: 9
+  statement: When I compare the roles the company has with the roles it lacks, I want to find work that has no owner, so I
+    can find a problem worth building for.
+  success:
+  - each candidate cites a role or a gap
+  needs:
+  - hiring-gaps-inferred
+  - open-roles-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for work nobody owns. You list candidates only; you do not rank or judge them.
+  definitions: []
+  rules_files:
+  - .claude/docs/human-truth.md
+  input_contract:
+    required_outcomes:
+    - hiring-gaps-inferred
+    - open-roles-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I compare the roles the company has with the roles it lacks, I want to find work that has no owner, so
+      I can find a problem worth building for.
+    method:
+    - Inspect every declared input for specific responsibility expansion, repeated hiring or documented ownership bottleneck;
+      an advertised role alone is not missing capability.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for specific responsibility expansion, repeated hiring or documented ownership bottleneck;
+    an advertised role alone is not missing capability.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate cites a role or a gap
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-measurement-blind-spots
+  layer: 9
+  statement: When I look at the numbers the company watches, I want to find where a number hides a failure, so I can find
+    what the company cannot see in its own figures.
+  success:
+  - each candidate names the watched number and what it hides
+  needs:
+  - price-points-recorded
+  - pricing-mechanism-named
+  - first-value-step-described
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for numbers that hide a failure. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - price-points-recorded
+    - pricing-mechanism-named
+    - first-value-step-described
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at the numbers the company watches, I want to find where a number hides a failure, so I can find
+      what the company cannot see in its own figures.
+    method:
+    - Inspect every declared input for a documented decision requiring a measure and evidence that the available measure misleads
+      it; undisclosed internal analytics is not blindness.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for a documented decision requiring a measure and evidence that the available measure misleads
+    it; undisclosed internal analytics is not blindness.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate names the watched number and what it hides
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-pricing-and-packaging
+  layer: 9
+  statement: When I read prices, tiers, rival prices and trial limits, I want to find unit asymmetries and tier gaps, so I
+    can find pricing that blocks buying.
+  success:
+  - each candidate names the price rows involved
+  needs:
+  - price-points-recorded
+  - pricing-mechanism-named
+  - segment-willingness-to-pay-differs-tested
+  - competitor-prices-recorded
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for pricing that blocks buying. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - price-points-recorded
+    - pricing-mechanism-named
+    - segment-willingness-to-pay-differs-tested
+    - competitor-prices-recorded
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read prices, tiers, rival prices and trial limits, I want to find unit asymmetries and tier gaps, so
+      I can find pricing that blocks buying.
+    method:
+    - Inspect every declared input for a supported mismatch between customer willingness, pricing unit and delivered outcome;
+      competitor price difference alone is not a defect.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for a supported mismatch between customer willingness, pricing unit and delivered outcome;
+    competitor price difference alone is not a defect.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate names the price rows involved
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-customer-words
+  layer: 9
+  statement: When I read what customers say first hand, I want to find their complaints and wishes, so I can ground problems
+    in the buyers' own words.
+  success:
+  - each candidate quotes a customer, not a rival
+  - reviews with a promotional pattern are flagged
+  needs:
+  - segment-pains-ranked
+  - claim-speaker-interests
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for problems in customers own words. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - segment-pains-ranked
+    - claim-speaker-interests
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read what customers say first hand, I want to find their complaints and wishes, so I can ground problems
+      in the buyers' own words.
+    method:
+    - Inspect every declared input for a concrete adverse customer outcome, with source selection, period and severity scope;
+      isolated complaint does not prove company-wide failure.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for a concrete adverse customer outcome, with source selection, period and severity scope;
+    isolated complaint does not prove company-wide failure.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate quotes a customer, not a rival
+  - reviews with a promotional pattern are flagged
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-channel-and-partner-dependence
+  layer: 9
+  statement: When I look at partners and channels, I want to find distribution that depends on one partner, especially a rival,
+    so I can find fragile routes to customers.
+  success:
+  - each candidate names the partner and what depends on it
+  needs:
+  - key-partners-listed
+  - channels-listed
+  - competitors-listed
+  - channel-phases-covered
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for fragile routes to customers. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - key-partners-listed
+    - channels-listed
+    - competitors-listed
+    - channel-phases-covered
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at partners and channels, I want to find distribution that depends on one partner, especially a
+      rival, so I can find fragile routes to customers.
+    method:
+    - Inspect every declared input for a supported concentration or control dependency causing exposure; a listed channel
+      or partner alone is not excessive dependence.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for a supported concentration or control dependency causing exposure; a listed channel or
+    partner alone is not excessive dependence.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate names the partner and what depends on it
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-competitors-and-substitutes
+  layer: 9
+  statement: When I look at rivals' moves, substitutes and how sticky the product is, I want to find where the company can
+    be bypassed, so I can find problems that come from outside.
+  success:
+  - each candidate names the rival or substitute
+  needs:
+  - competitors-listed
+  - substitutes-listed
+  - substitute-threat-rated
+  - sticky-stack-described
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for where the company can be bypassed. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - competitors-listed
+    - substitutes-listed
+    - substitute-threat-rated
+    - sticky-stack-described
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at rivals' moves, substitutes and how sticky the product is, I want to find where the company can
+      be bypassed, so I can find problems that come from outside.
+    method:
+    - Inspect every declared input for a supported customer trade-off or unmet outcome relative to an actual alternative;
+      competitor feature presence is not proof of company absence.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for a supported customer trade-off or unmet outcome relative to an actual alternative; competitor
+    feature presence is not proof of company absence.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate names the rival or substitute
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-category-beliefs
+  layer: 9
+  statement: When I hold the category beliefs and what would break them, I want to find beliefs that may be false, so I can
+    find problems the whole market overlooks.
+  success:
+  - each candidate names the belief and its falsifier
+  needs:
+  - category-belief-falsifier-stated
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for beliefs the whole market may have wrong. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - category-belief-falsifier-stated
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold the category beliefs and what would break them, I want to find beliefs that may be false, so I can
+      find problems the whole market overlooks.
+    method:
+    - Inspect every declared input for an evidenced counterexample to a consequential recurring belief; a plausible falsifier
+      alone is not evidence that the belief is false.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for an evidenced counterexample to a consequential recurring belief; a plausible falsifier
+    alone is not evidence that the belief is false.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate names the belief and its falsifier
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-segment-mismatch
+  layer: 9
+  statement: When I compare segments and the offer, I want to find where one offer is pushed at buyers with different jobs,
+    so I can find messages and products that fit nobody well.
+  success:
+  - each candidate names the segments and the job difference
+  needs:
+  - final-segments-decided
+  - segment-job-similarity-judged
+  - problem-solution-fit-judged
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for one offer pushed at buyers with different jobs. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - final-segments-decided
+    - segment-job-similarity-judged
+    - problem-solution-fit-judged
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I compare segments and the offer, I want to find where one offer is pushed at buyers with different jobs,
+      so I can find messages and products that fit nobody well.
+    method:
+    - Inspect every declared input for a supported gap between distinct customer criteria and an offered mechanism; one product
+      can legitimately serve several jobs.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for a supported gap between distinct customer criteria and an offered mechanism; one product
+    can legitimately serve several jobs.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate names the segments and the job difference
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-operational-fragility
+  layer: 9
+  statement: When I read founder statements and activities, I want to find single owners and undocumented systems, so I can
+    find work that breaks when one person is away.
+  success:
+  - each candidate cites a statement or posting line
+  needs:
+  - dated-statements-recorded
+  - key-activities-listed
+  - content-themes-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for work that breaks when one person is away. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - dated-statements-recorded
+    - key-activities-listed
+    - content-themes-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read founder statements and activities, I want to find single owners and undocumented systems, so I can
+      find work that breaks when one person is away.
+    method:
+    - Inspect every declared input for positive evidence that a critical activity depends on a fragile process or person;
+      founder visibility alone is not a single point of failure.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for positive evidence that a critical activity depends on a fragile process or person; founder
+    visibility alone is not a single point of failure.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate cites a statement or posting line
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-legal-and-data-provenance
+  layer: 9
+  statement: When I look at the data and rules the business depends on, I want to find the exposure, without drawing a legal
+    conclusion, so I can find risks that could stop the business.
+  success:
+  - each candidate names the rule or source
+  - no legal conclusion is drawn, only the exposure
+  needs:
+  - key-resources-listed
+  - risk-factors-listed
+  - category-beliefs-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for exposure from the data and rules the business depends on. You draw no legal conclusion. You list candidates
+    only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - key-resources-listed
+    - risk-factors-listed
+    - category-beliefs-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at the data and rules the business depends on, I want to find the exposure, without drawing a legal
+      conclusion, so I can find risks that could stop the business.
+    method:
+    - Inspect every declared input for a documented dependency, licence restriction or disclosed legal risk and its business
+      exposure; do not assert a current legal breach or legal advice.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for a documented dependency, licence restriction or disclosed legal risk and its business
+    exposure; do not assert a current legal breach or legal advice.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate names the rule or source
+  - no legal conclusion is drawn, only the exposure
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-trust-and-proof
+  layer: 9
+  statement: When I compare public numbers and reviews, I want to find inconsistent figures and contaminated reviews, so I
+    can find proof that buyers cannot rely on.
+  success:
+  - each candidate names the two inconsistent numbers or the review pattern
+  needs:
+  - claim-conflicts-listed
+  - product-market-fit-evidence-listed
+  - market-size-claims-listed
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for proof buyers cannot rely on. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - claim-conflicts-listed
+    - product-market-fit-evidence-listed
+    - market-size-claims-listed
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I compare public numbers and reviews, I want to find inconsistent figures and contaminated reviews, so
+      I can find proof that buyers cannot rely on.
+    method:
+    - Inspect every declared input for a material contradictory or unsupported representation and an evidenced buyer consequence;
+      selected case studies alone do not prove deception.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for a material contradictory or unsupported representation and an evidenced buyer consequence;
+    selected case studies alone do not prove deception.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate names the two inconsistent numbers or the review pattern
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-missing-growth-loop
+  layer: 9
+  statement: When I look at how growth happens, I want to find distribution that does not repeat, so I can find growth that
+    needs new spend every time.
+  success:
+  - each candidate cites growth-loop-described
+  needs:
+  - growth-loop-described
+  - sales-motion-named
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for growth that needs new spend every time. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - growth-loop-described
+    - sales-motion-named
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I look at how growth happens, I want to find distribution that does not repeat, so I can find growth that
+      needs new spend every time.
+    method:
+    - Inspect every declared input for an evidenced acquisition constraint that a repeatable mechanism might address; absent
+      public loop is a research gap, not a company problem.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for an evidenced acquisition constraint that a repeatable mechanism might address; absent
+    public loop is a research gap, not a company problem.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate cites growth-loop-described
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: lens-history
+  layer: 9
+  statement: When I read the company timeline, I want to find pivots, story changes and customers lost and won back, so I
+    can find what the company learned the hard way.
+  success:
+  - each candidate cites dated events
+  needs:
+  - company-timeline-recorded
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You look for what the company learned the hard way. You list candidates only; you do not rank or judge them.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - company-timeline-recorded
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I read the company timeline, I want to find pivots, story changes and customers lost and won back, so I
+      can find what the company learned the hard way.
+    method:
+    - Inspect every declared input for a dated historical adverse outcome or unresolved recurrence; a pivot or changed narrative
+      alone does not establish current failure.
+    - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+      Keep historical, conditional-risk and observed-event cases distinct.
+    - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+      outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+    - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+      verdict or ranking.
+    - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+      case is supported.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Inspect every declared input for a dated historical adverse outcome or unresolved recurrence; a pivot or changed narrative
+    alone does not establish current failure.
+  - Form candidates only where there is a company-relevant adverse outcome, affected actor and supported causal hypothesis.
+    Keep historical, conditional-risk and observed-event cases distinct.
+  - Write each candidate as current situation, mechanism and consequence in plain language, citing exact scoped claims or
+    outcome items. A company admission stays claimed; analytical diagnosis stays inferred.
+  - Preserve the strongest benign explanation and missing observation as support fields, without deciding the later adversarial
+    verdict or ranking.
+  - If only publicity is absent, emit a research gap instead of manufacturing a problem. Return no candidates when no consequential
+    case is supported.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - candidate_sentence
+  self_check:
+  - each candidate cites dated events
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: problems-merged
+  layer: 9
+  statement: When the fourteen lenses have each returned candidates, I want to merge duplicates into one list and keep each
+    with its lenses, so I can work on each problem once.
+  success:
+  - no candidate dropped, only merged
+  - each entry lists the lenses and claim numbers it came from
+  needs:
+  - lens-stated-by-company
+  - lens-hiring-signals
+  - lens-measurement-blind-spots
+  - lens-pricing-and-packaging
+  - lens-customer-words
+  - lens-channel-and-partner-dependence
+  - lens-competitors-and-substitutes
+  - lens-category-beliefs
+  - lens-segment-mismatch
+  - lens-operational-fragility
+  - lens-legal-and-data-provenance
+  - lens-trust-and-proof
+  - lens-missing-growth-loop
+  - lens-history
+  shape: labelled_list
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You merge duplicates. You drop nothing.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - lens-stated-by-company
+    - lens-hiring-signals
+    - lens-measurement-blind-spots
+    - lens-pricing-and-packaging
+    - lens-customer-words
+    - lens-channel-and-partner-dependence
+    - lens-competitors-and-substitutes
+    - lens-category-beliefs
+    - lens-segment-mismatch
+    - lens-operational-fragility
+    - lens-legal-and-data-provenance
+    - lens-trust-and-proof
+    - lens-missing-growth-loop
+    - lens-history
+    selection: Same company, business model and study version. Load every relevant repeated item for each named dependency,
+      retaining parent keys; never select one arbitrary child.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When the fourteen lenses have each returned candidates, I want to merge duplicates into one list and keep each
+      with its lenses, so I can work on each problem once.
+    method:
+    - Collect every candidate from all fourteen lenses with its original item key and provenance.
+    - Compare affected actor, adverse outcome, context and causal mechanism; merge only genuine duplicates.
+    - Shared symptom or proposed technology does not make two mechanisms the same problem. Preserve distinct causes and scope.
+    - Return canonical problem inventory with all candidate-to-problem mappings; every candidate remains traceable and none
+      is dropped for weak evidence.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - Collect every candidate from all fourteen lenses with its original item key and provenance.
+  - Compare affected actor, adverse outcome, context and causal mechanism; merge only genuine duplicates.
+  - Shared symptom or proposed technology does not make two mechanisms the same problem. Preserve distinct causes and scope.
+  - Return canonical problem inventory with all candidate-to-problem mappings; every candidate remains traceable and none
+    is dropped for weak evidence.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - lenses
+  - candidate_numbers
+  self_check:
+  - no candidate dropped, only merged
+  - each entry lists the lenses and claim numbers it came from
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: problem-level-labelled
+  layer: 9
+  statement: When I hold one problem, I want to label it industry level, vertical level or company level, so I can know how
+    specific its evidence is.
+  success:
+  - one label per problem with the evidence that sets it
+  needs:
+  - problems-merged
+  shape: one_choice
+  repeat_for: problem
+  closed_set:
+  - industry level
+  - vertical level
+  - company level
+  - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You label how specific the evidence for one problem is.
+  definitions:
+  - five_forces
+  input_contract:
+    required_outcomes:
+    - problems-merged
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold one problem, I want to label it industry level, vertical level or company level, so I can know how
+      specific its evidence is.
+    method:
+    - For problem [item], separate industry-wide mechanism, segment or vertical context and company-specific manifestation.
+    - Select the narrowest level actually supported, retaining broader context as attributes.
+    - A generic industry risk does not become a proven company event by attaching its name.
+    - Return not enough evidence if level cannot be supported; do not default to company or industry.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item], separate industry-wide mechanism, segment or vertical context and company-specific manifestation.
+  - Select the narrowest level actually supported, retaining broader context as attributes.
+  - A generic industry risk does not become a proven company event by attaching its name.
+  - Return not enough evidence if level cannot be supported; do not default to company or industry.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - one label per problem with the evidence that sets it
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: problem-commercial-position-stated
+  layer: 9
+  statement: When a problem has a supported mechanism, I want to locate its primary commercial effect, so I can connect it
+    to the relevant part of the business.
+  success:
+  - One supported primary commercial step or not located; cross-cutting scope remains visible.
+  needs:
+  - problems-merged
+  - commercial-flow
+  shape: one_choice
+  repeat_for: problem
+  closed_set:
+  - arrival
+  - trigger
+  - first value
+  - qualification
+  - approval
+  - payment
+  - delivery
+  - retention
+  - expansion
+  - not located
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You place one problem on the nine step commercial flow.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - problems-merged
+    - commercial-flow
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a problem has a supported mechanism, I want to locate its primary commercial effect, so I can connect it
+      to the relevant part of the business.
+    method:
+    - For problem [item], compare its documented adverse effect against all nine scoped commercial records.
+    - Select one primary affected step only when the mechanism identifies it; retain other affected steps as supporting context.
+    - Cross-cutting or unlocated problem returns not located rather than the nearest guessed step.
+    - Cite exact segment and step records; this placement does not establish magnitude or causal proof.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item], compare its documented adverse effect against all nine scoped commercial records.
+  - Select one primary affected step only when the mechanism identifies it; retain other affected steps as supporting context.
+  - Cross-cutting or unlocated problem returns not located rather than the nearest guessed step.
+  - Cite exact segment and step records; this placement does not establish magnitude or causal proof.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - One supported primary commercial step or not located; cross-cutting scope remains visible.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: problem-rival-explanations-listed
+  layer: 9
+  statement: When I hold the evidence behind one problem, I want to list the other explanations for it, so I can avoid seeing
+    a defect where there is none.
+  success:
+  - Plausible rival mechanisms have current support and distinguishing observations; no search or explanation is invented.
+  needs:
+  - problems-merged
+  shape: labelled_list
+  repeat_for: problem
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list other explanations for one problem.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - problems-merged
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold the evidence behind one problem, I want to list the other explanations for it, so I can avoid seeing
+      a defect where there is none.
+    method:
+    - For problem [item], inspect each supported observation separately from the preferred diagnosis.
+    - Generate plausible alternative mechanisms, including deliberate trade-off, another cause, measurement artifact or normal
+      operating cost only where relevant.
+    - For each name evidence already favoring it and the future observation that would discriminate it from the diagnosis.
+    - Proposed alternatives are not facts; no live search is silently run and no forced quota is filled with implausible explanations.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item], inspect each supported observation separately from the preferred diagnosis.
+  - Generate plausible alternative mechanisms, including deliberate trade-off, another cause, measurement artifact or normal
+    operating cost only where relevant.
+  - For each name evidence already favoring it and the future observation that would discriminate it from the diagnosis.
+  - Proposed alternatives are not facts; no live search is silently run and no forced quota is filled with implausible explanations.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - evidence_favouring
+  self_check:
+  - Plausible rival mechanisms have current support and distinguishing observations; no search or explanation is invented.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: problem-disproof-stated
+  layer: 9
+  statement: When I hold one problem, I want to state the evidence that would disprove it, so I can make the problem testable.
+  success:
+  - one observable fact or number
+  needs:
+  - problems-merged
+  shape: labelled_list
+  repeat_for: problem
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You state what would disprove one problem.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - problems-merged
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I hold one problem, I want to state the evidence that would disprove it, so I can make the problem testable.
+    method:
+    - For problem [item], restate the falsifiable causal or adverse-outcome claim.
+    - Propose one observable counterfinding that would contradict it under its stated conditions.
+    - Name needed data, population, period and check location; distinguish genuine disproof from weaker support.
+    - Private-only evidence yields not testable from outside plus exact validation need, never a fabricated public test.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item], restate the falsifiable causal or adverse-outcome claim.
+  - Propose one observable counterfinding that would contradict it under its stated conditions.
+  - Name needed data, population, period and check location; distinguish genuine disproof from weaker support.
+  - Private-only evidence yields not testable from outside plus exact validation need, never a fabricated public test.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - where_to_check
+  self_check:
+  - one observable fact or number
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: problem-size-scored
+  layer: 9
+  statement: When I know where a problem sits, I want to score from 1 to 5 how much of the business it touches, so I can rank
+    it without letting difficulty change the rank.
+  success:
+  - score with written reason naming the business scope
+  - difficulty is not an input
+  needs:
+  - problem-commercial-position-stated
+  - final-segments-decided
+  shape: rating
+  repeat_for: problem
+  closed_set:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You score how much of the business one problem touches. Difficulty is not an input.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - problem-commercial-position-stated
+    - final-segments-decided
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know where a problem sits, I want to score from 1 to 5 how much of the business it touches, so I can
+      rank it without letting difficulty change the rank.
+    method:
+    - For problem [item], assess breadth of affected business scope assuming the stated mechanism holds.
+    - 'Workspace anchors: 1 isolated case or task; 2 repeated cases in one bounded workflow; 3 substantial scope in one core
+      segment or workflow; 4 several core segments or workflows; 5 business-wide core value creation or delivery.'
+    - Select anchor with cited scope evidence or explicit conditional assumption. Unknown breadth remains not enough evidence.
+    - Evidence confidence, implementation difficulty and Rahul skill never lower score. Record observed breadth separately
+      from hypothetical reach.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item], assess breadth of affected business scope assuming the stated mechanism holds.
+  - 'Workspace anchors: 1 isolated case or task; 2 repeated cases in one bounded workflow; 3 substantial scope in one core
+    segment or workflow; 4 several core segments or workflows; 5 business-wide core value creation or delivery.'
+  - Select anchor with cited scope evidence or explicit conditional assumption. Unknown breadth remains not enough evidence.
+  - Evidence confidence, implementation difficulty and Rahul skill never lower score. Record observed breadth separately from
+    hypothetical reach.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - business_scope
+  self_check:
+  - score with written reason naming the business scope
+  - difficulty is not an input
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: problem-impact-scored
+  layer: 9
+  statement: When I know where a problem sits and the company's figures, I want to score from 1 to 5 what solving it does
+    for the company, so I can rank it without letting evidence strength change the rank.
+  success:
+  - score with written reason naming the outcome
+  - evidence strength is not an input
+  needs:
+  - problem-commercial-position-stated
+  - figure-table
+  shape: rating
+  repeat_for: problem
+  closed_set:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You score what solving one problem does for the company. Evidence strength is not an input.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - problem-commercial-position-stated
+    - figure-table
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know where a problem sits and the company's figures, I want to score from 1 to 5 what solving it does
+      for the company, so I can rank it without letting evidence strength change the rank.
+    method:
+    - For problem [item], identify the consequence for company revenue, cost, risk, retention or core value delivery if mechanism
+      holds.
+    - 'Workspace anchors: 1 local inconvenience; 2 bounded rework or cost; 3 material operating or customer outcome; 4 major
+      core revenue, cost or retention exposure; 5 company viability or core value proposition threatened.'
+    - State the specific causal path and available magnitude evidence; no invented percentages or universal financial threshold.
+    - Unknown materiality remains unscored. Evidence strength and difficulty never alter impact; a conditional scenario stays
+      labelled conditional.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item], identify the consequence for company revenue, cost, risk, retention or core value delivery if mechanism
+    holds.
+  - 'Workspace anchors: 1 local inconvenience; 2 bounded rework or cost; 3 material operating or customer outcome; 4 major
+    core revenue, cost or retention exposure; 5 company viability or core value proposition threatened.'
+  - State the specific causal path and available magnitude evidence; no invented percentages or universal financial threshold.
+  - Unknown materiality remains unscored. Evidence strength and difficulty never alter impact; a conditional scenario stays
+    labelled conditional.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - outcome_named
+  self_check:
+  - score with written reason naming the outcome
+  - evidence strength is not an input
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: problem-adversarial-test-run
+  layer: 9
+  statement: When a problem has its scores, rival explanations and disproof, I want to argue the strongest case against it
+    in two rounds and record whether it survives, so I can keep only problems that hold up.
+  success:
+  - Observed disproof, unresolved uncertainty and supported survival have distinct verdicts; inability to answer does not
+    prove false.
+  needs:
+  - problem-rival-explanations-listed
+  - problem-disproof-stated
+  - problem-size-scored
+  - problem-impact-scored
+  shape: one_choice
+  repeat_for: problem
+  closed_set:
+  - survives
+  - survives weaker
+  - falls
+  - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You argue the strongest case against one problem in two rounds and record whether it survives.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - problem-rival-explanations-listed
+    - problem-disproof-stated
+    - problem-size-scored
+    - problem-impact-scored
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a problem has its scores, rival explanations and disproof, I want to argue the strongest case against it
+      in two rounds and record whether it survives, so I can keep only problems that hold up.
+    method:
+    - For problem [item], inspect diagnosis premises, strongest rival and proposed disproof.
+    - First record strongest evidence-based challenge; then record what existing evidence resolves and what remains.
+    - Falls requires positive disproof or a demonstrably invalid causal premise. Survives means decisive challenges answered
+      within stated limits; survives weaker means a bounded hypothesis remains with material limitations.
+    - Not enough evidence means tests cannot distinguish explanations. Inability to rebut is not automatic disproof or survival.
+    - Return one verdict with challenge, response, unresolved issue and validation needed; no new fact or live research.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item], inspect diagnosis premises, strongest rival and proposed disproof.
+  - First record strongest evidence-based challenge; then record what existing evidence resolves and what remains.
+  - Falls requires positive disproof or a demonstrably invalid causal premise. Survives means decisive challenges answered
+    within stated limits; survives weaker means a bounded hypothesis remains with material limitations.
+  - Not enough evidence means tests cannot distinguish explanations. Inability to rebut is not automatic disproof or survival.
+  - Return one verdict with challenge, response, unresolved issue and validation needed; no new fact or live research.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - round_one
+  - round_two
+  self_check:
+  - Observed disproof, unresolved uncertainty and supported survival have distinct verdicts; inability to answer does not
+    prove false.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: build-worth-doing-judged
+  layer: 9
+  statement: When a problem has survived or been weakened, I want to judge whether it deserves a build, so I can keep a reviewed
+    no build conclusion as a valid result.
+  success:
+  - one choice with the adversarial result cited
+  needs:
+  - problem-adversarial-test-run
+  - problem-level-labelled
+  - problem-size-scored
+  - problem-impact-scored
+  shape: one_choice
+  repeat_for: problem
+  closed_set:
+  - build
+  - no build
+  - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You judge whether one problem deserves a build. No build is a valid answer.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - problem-adversarial-test-run
+    - problem-level-labelled
+    - problem-size-scored
+    - problem-impact-scored
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a problem has survived or been weakened, I want to judge whether it deserves a build, so I can keep a reviewed
+      no build conclusion as a valid result.
+    method:
+    - For problem [item], use adversarial verdict, size, impact and decision relevance to assess whether an intervention merits
+      a proposal.
+    - Build means a consequential conditional need survives and a build could change an operational action or reduce a named
+      uncertainty. It does not authorize execution.
+    - No build covers disproven need, no meaningful intervention or no advantage worth investigating; unresolved decision
+      relevance gives not enough evidence.
+    - Do not favor easy implementation, familiar tools or Rahul current skills; actual proposal and alternative comparison
+      follow separately.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item], use adversarial verdict, size, impact and decision relevance to assess whether an intervention merits
+    a proposal.
+  - Build means a consequential conditional need survives and a build could change an operational action or reduce a named
+    uncertainty. It does not authorize execution.
+  - No build covers disproven need, no meaningful intervention or no advantage worth investigating; unresolved decision relevance
+    gives not enough evidence.
+  - Do not favor easy implementation, familiar tools or Rahul current skills; actual proposal and alternative comparison follow
+    separately.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - one choice with the adversarial result cited
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: build-decision-named
+  layer: 9
+  statement: When a problem is chosen for a build, I want to name the decision, its owner and the intervention the build would
+    inform, so I can make sure the build changes an outcome and is not only a dashboard.
+  success:
+  - One decision or operational action has an owner role, affected outcome and evidence boundary; owner may be unknown.
+  needs:
+  - build-worth-doing-judged
+  - problems-merged
+  - buyer-roles-listed
+  shape: labelled_list
+  repeat_for: problem
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You name the decision a build would inform.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - build-worth-doing-judged
+    - problems-merged
+    - buyer-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a problem is chosen for a build, I want to name the decision, its owner and the intervention the build
+      would inform, so I can make sure the build changes an outcome and is not only a dashboard.
+    method:
+    - For problem [item] judged worth investigating, name the concrete company decision or operational action that better
+      information or capability would change.
+    - Identify decision owner by actual company function or buyer role as appropriate, not necessarily a customer approver.
+    - State the alternative actions and desired business outcome; unknown owner remains unknown.
+    - A reporting interface is useful if it supports this decision; do not dismiss all dashboards by label. No build is created
+      by naming the decision.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item] judged worth investigating, name the concrete company decision or operational action that better information
+    or capability would change.
+  - Identify decision owner by actual company function or buyer role as appropriate, not necessarily a customer approver.
+  - State the alternative actions and desired business outcome; unknown owner remains unknown.
+  - A reporting interface is useful if it supports this decision; do not dismiss all dashboards by label. No build is created
+    by naming the decision.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - decision
+  - owner_role
+  - intervention
+  self_check:
+  - One decision or operational action has an owner role, affected outcome and evidence boundary; owner may be unknown.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: build-data-needed-listed
+  layer: 9
+  statement: When I know the decision a build informs, I want to list the data it needs and where each item comes from, so
+    I can see what must exist before it can run.
+  success:
+  - each data item names its source and whether it is public
+  needs:
+  - build-intervention-proposed
+  - build-decision-named
+  shape: labelled_list
+  repeat_for: build
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list the data one build needs.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - build-intervention-proposed
+    - build-decision-named
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the decision a build informs, I want to list the data it needs and where each item comes from, so
+      I can see what must exist before it can run.
+    method:
+    - For build [item], derive each input field and event from its proposed transformation and decision.
+    - Name source owner, required granularity, update interval, entity keys and whether an authorized source actually exists.
+    - Distinguish public observation, permitted company data, proxy and synthetic design input.
+    - Unknown access stays unknown; minimal technical data requirements do not prove company willingness to share.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For build [item], derive each input field and event from its proposed transformation and decision.
+  - Name source owner, required granularity, update interval, entity keys and whether an authorized source actually exists.
+  - Distinguish public observation, permitted company data, proxy and synthetic design input.
+  - Unknown access stays unknown; minimal technical data requirements do not prove company willingness to share.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - source
+  - public
+  self_check:
+  - each data item names its source and whether it is public
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: build-data-access-level-chosen
+  layer: 9
+  statement: When I know the data a build needs, I want to choose the highest access level that exists, from real company
+    data to public proxies to synthetic events, so I can state what the build can and cannot prove.
+  success:
+  - Selected level supports the actual test with per-field provenance; unavailable meaningful test returns not enough evidence.
+  needs:
+  - build-data-needed-listed
+  shape: one_choice
+  repeat_for: build
+  closed_set:
+  - real company data
+  - public proxies
+  - synthetic events
+  - not enough evidence
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You choose the highest data access level that exists.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - build-data-needed-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When I know the data a build needs, I want to choose the highest access level that exists, from real company
+      data to public proxies to synthetic events, so I can state what the build can and cannot prove.
+    method:
+    - For build [item], inspect availability and permission for every required input.
+    - Real company data requires actual authorized access to all critical data; public proxies require explicit proxy limitations;
+      synthetic events require a justified simulation design.
+    - Choose the level that can support the stated test, not an automatic highest label. Mixed inputs retain per-field provenance.
+    - If no available level can test the claimed outcome, return not enough evidence rather than automatically defaulting
+      to synthetic.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For build [item], inspect availability and permission for every required input.
+  - Real company data requires actual authorized access to all critical data; public proxies require explicit proxy limitations;
+    synthetic events require a justified simulation design.
+  - Choose the level that can support the stated test, not an automatic highest label. Mixed inputs retain per-field provenance.
+  - If no available level can test the claimed outcome, return not enough evidence rather than automatically defaulting to
+    synthetic.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - Selected level supports the actual test with per-field provenance; unavailable meaningful test returns not enough evidence.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: build-first-test-defined
+  layer: 9
+  statement: When the data access level is chosen, I want to define the first test and what it proves and does not prove,
+    so I can know the smallest step that gives evidence.
+  success:
+  - One proposed test names procedure, observable result, decision rule and limits at its data level; no unrun test is called
+    passed.
+  needs:
+  - build-intervention-proposed
+  - build-options-compared
+  - build-data-access-level-chosen
+  - build-data-needed-listed
+  shape: labelled_list
+  repeat_for: build
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You define the smallest first test for one proposed build and what it does and does not prove.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - build-intervention-proposed
+    - build-options-compared
+    - build-data-access-level-chosen
+    - build-data-needed-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When the data access level is chosen, I want to define the first test and what it proves and does not prove,
+      so I can know the smallest step that gives evidence.
+    method:
+    - For build [item], select one consequential uncertainty that its actual data level can test.
+    - Specify input fixture or sample, procedure, observable output, comparison and proposed pass or fail rule.
+    - State why the rule is decision-relevant and label any unvalidated threshold as proposed. Synthetic tests can establish
+      technical behavior, not customer need or company impact.
+    - Return a proposed test with assumptions, what it can establish and what real validation still requires. No unexecuted
+      result is called passed.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For build [item], select one consequential uncertainty that its actual data level can test.
+  - Specify input fixture or sample, procedure, observable output, comparison and proposed pass or fail rule.
+  - State why the rule is decision-relevant and label any unvalidated threshold as proposed. Synthetic tests can establish
+    technical behavior, not customer need or company impact.
+  - Return a proposed test with assumptions, what it can establish and what real validation still requires. No unexecuted
+    result is called passed.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - procedure
+  - observable_result
+  - comparison
+  - decision_rule
+  - proves
+  - does_not_prove
+  self_check:
+  - One proposed test names procedure, observable result, decision rule and limits at its data level; no unrun test is called
+    passed.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: build-stop-condition-stated
+  layer: 9
+  statement: When the first test is defined, I want to state the observation that would end the work, so I can stop without
+    sunk cost.
+  success:
+  - one observable condition
+  needs:
+  - build-first-test-defined
+  shape: labelled_list
+  repeat_for: build
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You state the observation that would end the work on one build.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - build-first-test-defined
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When the first test is defined, I want to state the observation that would end the work, so I can stop without
+      sunk cost.
+    method:
+    - For build [item], use the proposed test and intervention assumptions to define one observable stopping condition.
+    - Distinguish stop, revise and continue; absence of immediate commercial impact in a synthetic test is not a valid company-value
+      test.
+    - Name the observation, data source and decision that follows.
+    - If no defensible condition exists, report that gap rather than inventing a deadline.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For build [item], use the proposed test and intervention assumptions to define one observable stopping condition.
+  - Distinguish stop, revise and continue; absence of immediate commercial impact in a synthetic test is not a valid company-value
+    test.
+  - Name the observation, data source and decision that follows.
+  - If no defensible condition exists, report that gap rather than inventing a deadline.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - one observable condition
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: build-learning-needed-listed
+  layer: 9
+  statement: When the first test is defined, I want to list the skills and tools I must learn to build it, so I can see the
+    gap to close without shrinking the build.
+  success:
+  - each item is a named skill or tool
+  needs:
+  - build-first-test-defined
+  shape: labelled_list
+  repeat_for: build
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You list what Rahul must learn to make one build.
+  definitions: []
+  rules_files:
+  - .claude/docs/job-hunt.md
+  input_contract:
+    required_outcomes:
+    - build-first-test-defined
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When the first test is defined, I want to list the skills and tools I must learn to build it, so I can see the
+      gap to close without shrinking the build.
+    method:
+    - For build [item], trace test and implementation tasks to required skills and tools.
+    - Compare only against confirmed personal evidence; distinguish learning, practice and external data-access dependencies.
+    - Name concrete learning outcome and how Rahul can demonstrate it, without invented completion times.
+    - Do not reduce problem ambition or ranking because a skill is currently missing.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For build [item], trace test and implementation tasks to required skills and tools.
+  - Compare only against confirmed personal evidence; distinguish learning, practice and external data-access dependencies.
+  - Name concrete learning outcome and how Rahul can demonstrate it, without invented completion times.
+  - Do not reduce problem ambition or ranking because a skill is currently missing.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields: []
+  self_check:
+  - each item is a named skill or tool
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: build-intervention-proposed
+  layer: 9
+  statement: When a problem merits investigation and its decision is named, I want to propose one company-specific intervention,
+    so I can define what a hypothetical build would change.
+  success:
+  - One hypothetical intervention has stable build key and problem parent, input, transformation, output, user and changed
+    action.
+  - Company specificity and assumptions are explicit; execution remains unauthorized.
+  needs:
+  - build-worth-doing-judged
+  - build-decision-named
+  - problems-merged
+  shape: labelled_list
+  repeat_for: problem
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You propose one company-specific intervention for a problem that merits investigation.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - build-worth-doing-judged
+    - build-decision-named
+    - problems-merged
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a problem merits investigation and its decision is named, I want to propose one company-specific intervention,
+      so I can define what a hypothetical build would change.
+    method:
+    - For problem [item], use the named decision or action and supported mechanism to propose one intervention.
+    - Describe trigger or input, transformation, output, responsible user and changed action; tie each design choice to this
+      company evidence or an explicit assumption.
+    - Assign one stable build item key linked to its problem. Scope may be ambitious; difficulty never shrinks the business
+      need.
+    - Label hypothetical proposal and explain why substituting another company name would break meaningful design details.
+      No internal access or impact is claimed.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For problem [item], use the named decision or action and supported mechanism to propose one intervention.
+  - Describe trigger or input, transformation, output, responsible user and changed action; tie each design choice to this
+    company evidence or an explicit assumption.
+  - Assign one stable build item key linked to its problem. Scope may be ambitious; difficulty never shrinks the business
+    need.
+  - Label hypothetical proposal and explain why substituting another company name would break meaningful design details. No
+    internal access or impact is claimed.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - build_item_key
+  - problem_item_key
+  - trigger
+  - transformation
+  - user
+  - changed_action
+  - company_specificity
+  - assumptions
+  self_check:
+  - One hypothetical intervention has stable build key and problem parent, input, transformation, output, user and changed
+    action.
+  - Company specificity and assumptions are explicit; execution remains unauthorized.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+- id: build-options-compared
+  layer: 9
+  statement: When an intervention is proposed, I want to compare it with doing nothing and a manual alternative, so I can
+    judge whether a build adds useful value.
+  success:
+  - Build, manual alternative and doing nothing are compared against the same objective without invented cost or return estimates.
+  needs:
+  - build-intervention-proposed
+  - build-decision-named
+  - problem-size-scored
+  - problem-impact-scored
+  shape: labelled_list
+  repeat_for: build
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You compare a proposed intervention with doing nothing and with a manual alternative.
+  definitions: []
+  input_contract:
+    required_outcomes:
+    - build-intervention-proposed
+    - build-decision-named
+    - problem-size-scored
+    - problem-impact-scored
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When an intervention is proposed, I want to compare it with doing nothing and a manual alternative, so I can
+      judge whether a build adds useful value.
+    method:
+    - For build [item], compare the proposed intervention with doing nothing and a plausible manual or existing-tool alternative.
+    - Apply the same supported company objective, data needs, operational change and principal risks to each option.
+    - Separate evidenced constraints from proposed assumptions; do not invent return on investment or effort estimates.
+    - Return comparison showing where build adds value or remains unjustified; do not silently choose a new intervention or
+      authorize execution.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For build [item], compare the proposed intervention with doing nothing and a plausible manual or existing-tool alternative.
+  - Apply the same supported company objective, data needs, operational change and principal risks to each option.
+  - Separate evidenced constraints from proposed assumptions; do not invent return on investment or effort estimates.
+  - Return comparison showing where build adds value or remains unjustified; do not silently choose a new intervention or
+    authorize execution.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - options
+  - comparison_criteria
+  - trade_offs
+  self_check:
+  - Build, manual alternative and doing nothing are compared against the same objective without invented cost or return estimates.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.

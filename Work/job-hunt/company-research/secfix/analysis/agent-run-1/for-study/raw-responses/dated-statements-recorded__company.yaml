@@ -1,0 +1,40 @@
+job: "dated-statements-recorded"
+company: "Secfix"
+study_version: "secfix-pilot-2026-11-30"
+run_item_key: "company"
+scope:
+  entity: "Secfix"
+  business_model: "compliance software with expert support"
+execution_attempt: "attempt-000071"
+status: "not enough evidence"
+result:
+  quote: null
+  date: null
+  speaker: null
+  place: null
+  coverage: "Checked all 25 logged claims and the leaders-listed outcome. No claim records a statement spoken or written by a named leader. Claims 12 to 14 name the three co-founders and their titles only. Incomplete: no interview, post, talk or press source was read."
+  items: []
+claim_numbers: [12, 13, 14]
+outcome_references:
+  - job: "leaders-listed"
+    run_item_key: "company"
+    result_item_key: "leader-fabiola-munguia"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "leaders-listed"
+    run_item_key: "company"
+    result_item_key: "leader-grigory-emelianov"
+    study_version: "secfix-pilot-2026-11-30"
+  - job: "leaders-listed"
+    run_item_key: "company"
+    result_item_key: "leader-branko-dzakula"
+    study_version: "secfix-pilot-2026-11-30"
+reasoning: "Test: a recorded statement needs exact words, an identified leader as speaker, a date and a place. The leaders-listed outcome gives three leaders, each with a title only (claims 12, 13, 14). The website passages in the other claims are written by the company, speaker Secfix, with no named leader and a null publication date, so they are company copy and are not attributed to any leader. Attributing them to a founder would be an invented quotation. The list is empty because no qualifying statement exists in the logged evidence, not because none exists publicly."
+limits:
+  - "The list is empty because the logged claims hold no leader attributed statement; this is a coverage gap, not evidence that leaders have said nothing in public."
+  - "All website passages are company voice with null publication dates, so none can be dated or tied to a person."
+  - "No interview, podcast, post, conference talk or press source was read."
+research_requests:
+  - missing_fact: "Dated public statements by Fabiola Munguia, Grigory Emelianov or Branko Džakula about priorities, problems or plans"
+    source_sought: "interviews, podcasts, founder posts on professional profile sites, conference talks, funding announcements and press quotes"
+    affected_decision: "whether any statement can be recorded word for word with speaker, date and place"
+    stop_condition: "at least one dated, attributed excerpt per leader with saved passage, or documented absence after checking"

@@ -1,0 +1,99 @@
+job: channel-phases-covered
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: channel-mid-market-solutions-page
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+  channel: channel-mid-market-solutions-page
+execution_attempt: attempt-000036
+status: partial
+result:
+  coverage: Five phases checked for the mid-market solutions page channel (owned, https://www.secfix.com/solutions/mid-market, checked 2026-11-30). Evaluation is shown as company marketing content; the other four phases are not shown.
+  phases_covered:
+    awareness: not shown
+    evaluation: shown
+    purchase: not shown
+    delivery: not shown
+    after sales: not shown
+  items:
+  - item_key: phase-awareness
+    phase: awareness
+    phases_covered: not shown
+    text: Not shown. The packet does not show how customers reach this page. The mid-market audience label is not evidence of a traffic source. Not a claim that awareness is absent from the business.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-mid-market-solutions-page
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-evaluation
+    phase: evaluation
+    phases_covered: shown
+    text: Shown as owned marketing content addressed to a mid-market audience label. The page presents multi-framework use from one control set, separate programs per subsidiary, product or business unit, recurring work that is scheduled, assigned and tracked, and collaboration across several internal functions. Page presence is observed; the descriptions are Secfix marketing wording, so what they say is only claimed. The upstream channel record classifies the page as an evaluation route.
+    answer_type: observed
+    claim_numbers:
+    - 21
+    - 22
+    - 23
+    - 24
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-mid-market-solutions-page
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-purchase
+    phase: purchase
+    phases_covered: not shown
+    text: Not shown. No purchase or contact route is evidenced for this page in the claims.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-mid-market-solutions-page
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-delivery
+    phase: delivery
+    phases_covered: not shown
+    text: Not shown. The page content describes product use, but delivery through this page was not evidenced.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-mid-market-solutions-page
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-after-sales
+    phase: after sales
+    phases_covered: not shown
+    text: Not shown. No after-sales function of this page is evidenced.
+    answer_type: not public from the sources checked
+    claim_numbers: []
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-mid-market-solutions-page
+      study_version: secfix-pilot-2026-11-30
+claim_numbers:
+- 21
+- 22
+- 23
+- 24
+outcome_references:
+- job: channels-listed
+  run_item_key: company
+  result_item_key: channel-mid-market-solutions-page
+  study_version: secfix-pilot-2026-11-30
+reasoning: The upstream channel record lists this owned page as an evaluation route with claims 21 to 24 behind it. Evaluation is therefore shown, with the content being company marketing. The other four phases have no supporting claim and are marked not shown, which does not mean the business lacks them. Strongest limit - the page text read does not define who counts as mid-market and no call to action on the page was recorded.
+limits:
+- Not shown means not evidenced for this channel, not absent from the business.
+- The audience is a label from the page address; the page text read does not define it.
+- No traffic, conversion or effectiveness evidence.
+- Not-shown phases cite the upstream channel record as coverage, not as a positive claim.
+research_requests:
+- missing_fact: Calls to action, links and traffic sources for the mid-market page
+  source_sought: Full mid-market page including navigation and calls to action, plus inbound links
+  affected_decision: whether the page also covers awareness or purchase
+  stop_condition: page calls to action read, or documented absence

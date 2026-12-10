@@ -1,0 +1,1352 @@
+{
+ "on": {
+  "name": "On Substack",
+  "base_url": "https://on.substack.com",
+  "author": "Substack Team",
+  "ranking": null,
+  "cats": [
+   "Business#1"
+  ]
+ },
+ "lenny": {
+  "name": "Lenny's Newsletter",
+  "base_url": "https://www.lennysnewsletter.com",
+  "author": "Lenny Rachitsky",
+  "ranking": "Tens of thousands of paid subscribers",
+  "cats": [
+   "Business#2"
+  ]
+ },
+ "kickresume": {
+  "name": "Career Sidekick by Peter from Kickresume",
+  "base_url": "https://kickresume.substack.com",
+  "author": "Peter Duris",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Business#3"
+  ]
+ },
+ "profgmedia": {
+  "name": "Prof G Media",
+  "base_url": "https://www.profgmedia.com",
+  "author": "Prof G Media",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#4"
+  ]
+ },
+ "realestatenow": {
+  "name": "Real Estate Now - Sam\u2019s Substack",
+  "base_url": "https://realestatenow.substack.com",
+  "author": "Sam Thompson",
+  "ranking": null,
+  "cats": [
+   "Business#5"
+  ]
+ },
+ "noahpinion": {
+  "name": "Noahpinion",
+  "base_url": "https://www.noahpinion.blog",
+  "author": "Noah Smith",
+  "ranking": "Tens of thousands of paid subscribers",
+  "cats": [
+   "Business#6"
+  ]
+ },
+ "oneusefulthing": {
+  "name": "One Useful Thing",
+  "base_url": "https://www.oneusefulthing.org",
+  "author": "Ethan Mollick",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#7"
+  ]
+ },
+ "juanlombana": {
+  "name": "Mercatinews",
+  "base_url": "https://juanlombana.substack.com",
+  "author": "Juan Lombana",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Business#8"
+  ]
+ },
+ "bryanzaslow": {
+  "name": "[Inside] Jobs",
+  "base_url": "https://bryanzaslow.substack.com",
+  "author": "Bryan J. Zaslow",
+  "ranking": "Launched 6 years ago",
+  "cats": [
+   "Business#9"
+  ]
+ },
+ "katiegattitassin": {
+  "name": "Money with Katie",
+  "base_url": "https://www.katiegattitassin.com",
+  "author": "Katie Gatti Tassin",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Business#10"
+  ]
+ },
+ "jakeclaver": {
+  "name": "Strategic Wealth Briefing with Jake Claver, QFOP",
+  "base_url": "https://jakeclaver.substack.com",
+  "author": "Jake Claver",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Business#11"
+  ]
+ },
+ "thevccorner": {
+  "name": "The VC Corner",
+  "base_url": "https://www.thevccorner.com",
+  "author": "Ruben Dominguez",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#12"
+  ]
+ },
+ "notboring": {
+  "name": "Not Boring by Packy McCormick",
+  "base_url": "https://www.notboring.co",
+  "author": "Packy McCormick",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#13"
+  ]
+ },
+ "timdenning": {
+  "name": "Modern Freedom",
+  "base_url": "https://timdenning.substack.com",
+  "author": "Tim Denning",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#14"
+  ]
+ },
+ "fiveminutereads1": {
+  "name": "Five Minute Reads",
+  "base_url": "https://fiveminutereads1.substack.com",
+  "author": "Five Minute Reads",
+  "ranking": "Launched 7 months ago",
+  "cats": [
+   "Business#15"
+  ]
+ },
+ "derekthompson": {
+  "name": "Derek Thompson",
+  "base_url": "https://www.derekthompson.org",
+  "author": "Derek Thompson",
+  "ranking": null,
+  "cats": [
+   "Business#16"
+  ]
+ },
+ "mattstoller": {
+  "name": "BIG by Matt Stoller",
+  "base_url": "https://www.thebignewsletter.com",
+  "author": "Matt Stoller",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#17"
+  ]
+ },
+ "emilysundberg": {
+  "name": "Feed Me",
+  "base_url": "https://www.readfeedme.com",
+  "author": "Emily Sundberg",
+  "ranking": null,
+  "cats": [
+   "Business#18"
+  ]
+ },
+ "linas": {
+  "name": "Linas's Newsletter",
+  "base_url": "https://linas.substack.com",
+  "author": "Linas Beli\u016bnas",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#19"
+  ]
+ },
+ "admiredleadership": {
+  "name": "Admired Leadership Field Notes",
+  "base_url": "https://admiredleadership.substack.com",
+  "author": "Admired Leadership",
+  "ranking": "Launched 6 years ago",
+  "cats": [
+   "Business#20"
+  ]
+ },
+ "milkkarten": {
+  "name": "Link in Bio",
+  "base_url": "https://www.linkinbio.news",
+  "author": "Rachel Karten",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#21"
+  ]
+ },
+ "holisticmillionaire": {
+  "name": "Holistic Millionaire",
+  "base_url": "https://holisticmillionaire.substack.com",
+  "author": "Holistic Millionaire",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#22"
+  ]
+ },
+ "lazymillionaireofficial": {
+  "name": "Lazy Millionaire",
+  "base_url": "https://lazymillionaireofficial.substack.com",
+  "author": "Amie - Lazy Millionaire",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#23"
+  ]
+ },
+ "osotrava": {
+  "name": "Oso Trava Daily",
+  "base_url": "https://osotrava.substack.com",
+  "author": "Oso Trava",
+  "ranking": "Launched 5 years ago",
+  "cats": [
+   "Business#24"
+  ]
+ },
+ "nextbigapp": {
+  "name": "Next Big App",
+  "base_url": "https://join.nextbig.app",
+  "author": "Selim Yoruk",
+  "ranking": "Launched 3 years ago",
+  "cats": [
+   "Business#25"
+  ]
+ },
+ "supercompanies": {
+  "name": "Supercompanies with Greg & Taylor",
+  "base_url": "https://supercompanies.substack.com",
+  "author": "Supercompanies",
+  "ranking": "Launched 3 years ago",
+  "cats": [
+   "Business#26"
+  ]
+ },
+ "scottdclary": {
+  "name": "Scott's Newsletter",
+  "base_url": "https://newsletter.scottdclary.com",
+  "author": "Scott D. Clary",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#27"
+  ]
+ },
+ "thegeneralist": {
+  "name": "The Generalist",
+  "base_url": "https://www.generalist.com",
+  "author": "Mario Gabriele",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#28"
+  ]
+ },
+ "marily": {
+  "name": "AI Product Academy Newsletter",
+  "base_url": "https://marily.substack.com",
+  "author": "Marily Nika",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#29"
+  ]
+ },
+ "sharransrivatsaa": {
+  "name": "The Next Billion",
+  "base_url": "https://www.mynextbillion.com",
+  "author": "Sharran Srivatsaa",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#30"
+  ]
+ },
+ "almosttimely": {
+  "name": "Almost Timely Newsletter",
+  "base_url": "https://almosttimely.substack.com",
+  "author": "Christopher S. Penn",
+  "ranking": "Launched 3 years ago",
+  "cats": [
+   "Business#31"
+  ]
+ },
+ "platypuseconomics": {
+  "name": "Platypus Economics",
+  "base_url": "https://newsletter.platypuseconomics.com",
+  "author": "Justin Wolfers",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#32"
+  ]
+ },
+ "patrickmurphypa": {
+  "name": "The Secretary's SitRep",
+  "base_url": "https://patrickmurphypa.substack.com",
+  "author": "Patrick J. Murphy",
+  "ranking": null,
+  "cats": [
+   "Business#33"
+  ]
+ },
+ "humpdays": {
+  "name": "Hump \ud83d\udc2a Days",
+  "base_url": "https://humpdays.substack.com",
+  "author": "Humphrey Yang",
+  "ranking": "Launched 6 years ago",
+  "cats": [
+   "Business#34"
+  ]
+ },
+ "marketingideas": {
+  "name": "Marketing Ideas",
+  "base_url": "https://www.marketingideas.com",
+  "author": "Tom Orbach",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#35"
+  ]
+ },
+ "nithinkamath": {
+  "name": "Nithin Kamath",
+  "base_url": "https://nithinkamath.substack.com",
+  "author": "Nithin Kamath",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#36"
+  ]
+ },
+ "robertglazer": {
+  "name": "Friday Forward",
+  "base_url": "https://robertglazer.substack.com",
+  "author": "Robert Glazer",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#37"
+  ]
+ },
+ "venturestreet": {
+  "name": "Product Market Fit",
+  "base_url": "https://www.productmarketfit.tech",
+  "author": "Guillermo Flor",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#38"
+  ]
+ },
+ "betteryounotes": {
+  "name": "Better You",
+  "base_url": "https://betteryounotes.substack.com",
+  "author": "FRIEND",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#39"
+  ]
+ },
+ "workinghard": {
+  "name": "Working Hard",
+  "base_url": "https://www.workinghard.co.uk",
+  "author": "Working Hard",
+  "ranking": "Launched 4 months ago",
+  "cats": [
+   "Business#40"
+  ]
+ },
+ "thefoundercorner": {
+  "name": "The Founders Corner\u00ae",
+  "base_url": "https://www.the-founders-corner.com",
+  "author": "Ruben Dominguez",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#41"
+  ]
+ },
+ "weekendbriefing": {
+  "name": "Weekend Briefing",
+  "base_url": "https://www.weekendbriefing.com",
+  "author": "Kyle Westaway",
+  "ranking": "Launched 5 years ago",
+  "cats": [
+   "Business#42"
+  ]
+ },
+ "lex": {
+  "name": "Fintech Blueprint \ud83e\udd16\ud83c\udfe6\ud83e\udded",
+  "base_url": "https://lex.substack.com",
+  "author": "Lex Sokolin",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#43"
+  ]
+ },
+ "thebusinessengineer": {
+  "name": "The Business Engineer ",
+  "base_url": "https://businessengineer.ai",
+  "author": "Gennaro Cuofano",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#44"
+  ]
+ },
+ "becauseofmarketing": {
+  "name": "Because of Marketing",
+  "base_url": "https://becauseofmarketing.substack.com",
+  "author": "Because of Marketing",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#45"
+  ]
+ },
+ "mindfulawareness": {
+  "name": "Mindful Awareness",
+  "base_url": "https://mindfulawareness.substack.com",
+  "author": "Mindful Awareness",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#46"
+  ]
+ },
+ "dylan": {
+  "name": "Gold Nuggets by REACH",
+  "base_url": "https://dylan.substack.com",
+  "author": "Dylan Huey",
+  "ranking": "Launched 2 months ago",
+  "cats": [
+   "Business#47"
+  ]
+ },
+ "laylool": {
+  "name": "Things you'll learn the hard way (but wish you didn't)",
+  "base_url": "https://laylool.substack.com",
+  "author": "Layla Shaikley",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#48"
+  ]
+ },
+ "finstoryai": {
+  "name": "AI In Finance",
+  "base_url": "https://aifinance.finstory.ai",
+  "author": "AI In Finance",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#49"
+  ]
+ },
+ "netinterest": {
+  "name": "Net Interest",
+  "base_url": "https://www.netinterest.co",
+  "author": "Marc Rubinstein",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#50"
+  ]
+ },
+ "growthstory1": {
+  "name": "Business Breakdowns",
+  "base_url": "https://shorts.growthx.club",
+  "author": "Abhishek",
+  "ranking": "Launched 5 years ago",
+  "cats": [
+   "Business#51"
+  ]
+ },
+ "mindfulmondays": {
+  "name": "Mindful Mondays",
+  "base_url": "https://mindfulmondays.substack.com",
+  "author": "Mindful Mondays",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#52"
+  ]
+ },
+ "businessanalytics": {
+  "name": "Business Analytics Review",
+  "base_url": "https://businessanalytics.substack.com",
+  "author": "Business Analytics Newsletter",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#53"
+  ]
+ },
+ "realeismanplaybook": {
+  "name": "Steve Eisman",
+  "base_url": "https://realeismanplaybook.substack.com",
+  "author": "Steve Eisman",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#54"
+  ]
+ },
+ "liamaustin": {
+  "name": "Inside Talks",
+  "base_url": "https://liamaustin.substack.com",
+  "author": "Liam Austin",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Business#55"
+  ]
+ },
+ "edwardelson": {
+  "name": "Simply Put by Ed Elson",
+  "base_url": "https://edwardelson.substack.com",
+  "author": "Ed Elson",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Business#56"
+  ]
+ },
+ "z1mena": {
+  "name": "\u0635\u0641\u0631 \u0644\u0648\u0627\u062d\u062f",
+  "base_url": "https://www.newsletter.zto.sa",
+  "author": "\u0635\u0641\u0631 \u0644\u0648\u0627\u062d\u062f",
+  "ranking": null,
+  "cats": [
+   "Business#57"
+  ]
+ },
+ "workshopbank": {
+  "name": "WorkshopBank",
+  "base_url": "https://workshopbank.substack.com",
+  "author": "Nick Martin",
+  "ranking": "Launched 9 months ago",
+  "cats": [
+   "Business#58"
+  ]
+ },
+ "freelancingfemales": {
+  "name": "Freelancing Females Newsletter",
+  "base_url": "https://freelancingfemales.substack.com",
+  "author": "Freelancing Females",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Business#59"
+  ]
+ },
+ "webofjobs": {
+  "name": "Web Of Jobs",
+  "base_url": "https://webofjobs.substack.com",
+  "author": "Web of Jobs",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#60"
+  ]
+ },
+ "thebearcave": {
+  "name": "The Bear Cave by Hunterbrook Media",
+  "base_url": "https://thebearcave.substack.com",
+  "author": "The Bear Cave",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#61"
+  ]
+ },
+ "mediabistro": {
+  "name": "Mediabistro",
+  "base_url": "https://mediabistro.substack.com",
+  "author": "Mediabistro",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Business#62"
+  ]
+ },
+ "garyvee": {
+  "name": "Underpriced Actions",
+  "base_url": "https://garyvee.substack.com",
+  "author": "Gary Vaynerchuk",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Business#63"
+  ]
+ },
+ "kleanifyinsights": {
+  "name": "Ecom Alchemy by Kleanify",
+  "base_url": "https://kleanifyinsights.substack.com",
+  "author": "Sahil",
+  "ranking": null,
+  "cats": [
+   "Business#64"
+  ]
+ },
+ "andreachiarelli": {
+  "name": "The Art of Asking Questions",
+  "base_url": "https://www.theartofaskingquestions.com",
+  "author": "Andrea Chiarelli",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#65"
+  ]
+ },
+ "ecommerceinnovators": {
+  "name": "E-Commerce Innovator\u2019s Journal",
+  "base_url": "https://ecommerceinnovators.substack.com",
+  "author": "Murat Kahraman",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#66"
+  ]
+ },
+ "fromthedeskofamysuto": {
+  "name": "\u270d\ufe0f Make Writing Your Job",
+  "base_url": "https://www.makewritingyourjob.com",
+  "author": "Amy Suto",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#67"
+  ]
+ },
+ "theweeklyfromshieldadvisory": {
+  "name": "The Weekly",
+  "base_url": "https://theweeklyfromshieldadvisory.substack.com",
+  "author": "Matt and Luigi",
+  "ranking": "Launched 5 years ago",
+  "cats": [
+   "Business#68"
+  ]
+ },
+ "effyai": {
+  "name": "AI-Native HR",
+  "base_url": "https://effyai.substack.com",
+  "author": "Andrew Makhovskyi",
+  "ranking": "Launched 3 years ago",
+  "cats": [
+   "Business#69"
+  ]
+ },
+ "thecfooffice": {
+  "name": "AI CFO Office",
+  "base_url": "https://cfooffice.io",
+  "author": "AI CFO Office",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Business#70"
+  ]
+ },
+ "videodoodles": {
+  "name": "Doodle Video",
+  "base_url": "https://videodoodles.substack.com",
+  "author": "Doodle Video",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Business#71"
+  ]
+ },
+ "productforengineers": {
+  "name": "build mode",
+  "base_url": "https://newsletter.posthog.com",
+  "author": "PostHog",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Business#72"
+  ]
+ },
+ "andjelicaaa": {
+  "name": "The Sociology of Business",
+  "base_url": "https://www.sociologyofbusiness.com",
+  "author": "Ana Andjelic",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Business#73"
+  ]
+ },
+ "theprofile": {
+  "name": "The Profile",
+  "base_url": "https://www.readtheprofile.com",
+  "author": "Polina Pompliano",
+  "ranking": null,
+  "cats": [
+   "Business#74"
+  ]
+ },
+ "francescooknz": {
+  "name": "The Money Memo",
+  "base_url": "https://francescooknz.substack.com",
+  "author": "Frances Cook",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Business#75"
+  ]
+ },
+ "bytebytego": {
+  "name": "ByteByteGo Newsletter",
+  "base_url": "https://blog.bytebytego.com",
+  "author": "Alex Xu",
+  "ranking": null,
+  "cats": [
+   "Technology#1"
+  ]
+ },
+ "pragmaticengineer": {
+  "name": "The Pragmatic Engineer",
+  "base_url": "https://newsletter.pragmaticengineer.com",
+  "author": "Gergely Orosz",
+  "ranking": "Tens of thousands of paid subscribers",
+  "cats": [
+   "Technology#2"
+  ]
+ },
+ "piratewires": {
+  "name": "Pirate Wires",
+  "base_url": "https://piratewires.substack.com",
+  "author": "Pirate Wires",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#3"
+  ]
+ },
+ "careerbrew": {
+  "name": "Career Brew",
+  "base_url": "https://careerbrew.substack.com",
+  "author": "Career Brew",
+  "ranking": "Launched 3 years ago",
+  "cats": [
+   "Technology#4"
+  ]
+ },
+ "tmindset": {
+  "name": "Growth Mindset",
+  "base_url": "https://tmindset.substack.com",
+  "author": "Growth Mindset",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Technology#5"
+  ]
+ },
+ "sabrinaramonov": {
+  "name": "Sabrina Ramonov \ud83c\udf44",
+  "base_url": "https://www.sabrina.dev",
+  "author": "Sabrina Ramonov \ud83c\udf44",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Technology#6"
+  ]
+ },
+ "a16z": {
+  "name": "a16z",
+  "base_url": "https://www.a16z.news",
+  "author": "a16z",
+  "ranking": "Launched 6 years ago",
+  "cats": [
+   "Technology#7"
+  ]
+ },
+ "semianalysis": {
+  "name": "SemiAnalysis",
+  "base_url": "https://newsletter.semianalysis.com",
+  "author": "Dylan Patel",
+  "ranking": "Tens of thousands of paid subscribers",
+  "cats": [
+   "Technology#8"
+  ]
+ },
+ "understandingai": {
+  "name": "Understanding AI",
+  "base_url": "https://www.understandingai.org",
+  "author": "Timothy B. Lee",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#9"
+  ]
+ },
+ "metatrends": {
+  "name": "Metatrends",
+  "base_url": "https://metatrends.substack.com",
+  "author": "Peter H. Diamandis",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#10"
+  ]
+ },
+ "systemdesignone": {
+  "name": "The System Design Newsletter",
+  "base_url": "https://newsletter.systemdesign.one",
+  "author": "Neo Kim",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#11"
+  ]
+ },
+ "theaicorner1": {
+  "name": "The AI Corner",
+  "base_url": "https://www.the-ai-corner.com",
+  "author": "Ruben Dominguez",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#12"
+  ]
+ },
+ "aakashgupta": {
+  "name": "Product Growth",
+  "base_url": "https://www.news.aakashg.com",
+  "author": "Aakash Gupta",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#13"
+  ]
+ },
+ "aisupremacy": {
+  "name": "AI Supremacy ",
+  "base_url": "https://www.ai-supremacy.com",
+  "author": "Michael Spencer",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#14"
+  ]
+ },
+ "thegreyswan": {
+  "name": "TheGreySwan",
+  "base_url": "https://thegreyswan.substack.com",
+  "author": "TheGreySwan",
+  "ranking": null,
+  "cats": [
+   "Technology#15"
+  ]
+ },
+ "gregorojstersek": {
+  "name": "Engineering Leadership",
+  "base_url": "https://newsletter.eng-leadership.com",
+  "author": "Gregor Ojstersek",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#16"
+  ]
+ },
+ "garymarcus": {
+  "name": "Marcus on AI",
+  "base_url": "https://garymarcus.substack.com",
+  "author": "Gary Marcus",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#17"
+  ]
+ },
+ "centerforhumanetechnology": {
+  "name": "[ Center for Humane Technology ]",
+  "base_url": "https://centerforhumanetechnology.substack.com",
+  "author": "Center for Humane Technology",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Technology#18"
+  ]
+ },
+ "haystackapp": {
+  "name": "Haystack Digest",
+  "base_url": "https://haystackapp.substack.com",
+  "author": "Haystack",
+  "ranking": "Launched 6 years ago",
+  "cats": [
+   "Technology#19"
+  ]
+ },
+ "techscoop": {
+  "name": "Tech Scoop",
+  "base_url": "https://techscoop.substack.com",
+  "author": "Hey Maria",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Technology#20"
+  ]
+ },
+ "natesnewsletter": {
+  "name": "Nate\u2019s Substack",
+  "base_url": "https://natesnewsletter.substack.com",
+  "author": "Nate",
+  "ranking": "Tens of thousands of paid subscribers",
+  "cats": [
+   "Technology#21"
+  ]
+ },
+ "exponentialview": {
+  "name": "Exponential View",
+  "base_url": "https://www.exponentialview.co",
+  "author": "Azeem Azhar",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#22"
+  ]
+ },
+ "a16zjobs": {
+  "name": "a16z Jobs",
+  "base_url": "https://a16zjobs.substack.com",
+  "author": "Katie Schwartz",
+  "ranking": null,
+  "cats": [
+   "Technology#23"
+  ]
+ },
+ "bensbites": {
+  "name": "Ben's Bites",
+  "base_url": "https://www.bensbites.com",
+  "author": "Ben Tossell",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Technology#24"
+  ]
+ },
+ "aibyaakash": {
+  "name": "AI by Aakash",
+  "base_url": "https://www.aibyaakash.com",
+  "author": "Aakash Gupta",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Technology#25"
+  ]
+ },
+ "cryptoniteventures": {
+  "name": "Cryptonite Weekly Rap",
+  "base_url": "https://cryptoniteventures.substack.com",
+  "author": "The Cryptonite Weekly Rap",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Technology#26"
+  ]
+ },
+ "refactoring": {
+  "name": "Refactoring",
+  "base_url": "https://refactoring.fm",
+  "author": "Luca Rossi",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#27"
+  ]
+ },
+ "unchartedterritories": {
+  "name": "Uncharted Territories",
+  "base_url": "https://unchartedterritories.tomaspueyo.com",
+  "author": "Tomas Pueyo",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#28"
+  ]
+ },
+ "techaimint": {
+  "name": "Mint Tech & AI",
+  "base_url": "https://techaimint.substack.com",
+  "author": "Mint Tech & AI",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Technology#29"
+  ]
+ },
+ "dwarkesh": {
+  "name": "Dwarkesh Podcast",
+  "base_url": "https://www.dwarkesh.com",
+  "author": "Dwarkesh Patel",
+  "ranking": "Launched 6 years ago",
+  "cats": [
+   "Technology#30"
+  ]
+ },
+ "excellentprompts": {
+  "name": "Excellent AI Prompts",
+  "base_url": "https://excellentprompts.substack.com",
+  "author": "Excellent AI Prompts",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#31"
+  ]
+ },
+ "importai": {
+  "name": "Import AI",
+  "base_url": "https://importai.substack.com",
+  "author": "Jack Clark",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#32"
+  ]
+ },
+ "kenhuangus": {
+  "name": "Agentic AI ",
+  "base_url": "https://kenhuangus.substack.com",
+  "author": "Ken Huang",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#33"
+  ]
+ },
+ "bigtechnology": {
+  "name": "Big Technology",
+  "base_url": "https://www.bigtechnology.com",
+  "author": "Alex Kantrowitz",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#34"
+  ]
+ },
+ "peteryang": {
+  "name": "Behind the Craft",
+  "base_url": "https://creatoreconomy.so",
+  "author": "Peter Yang",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#35"
+  ]
+ },
+ "prodfolks": {
+  "name": "The Product Folks",
+  "base_url": "https://prodfolks.substack.com",
+  "author": "Suhas",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Technology#36"
+  ]
+ },
+ "nextplayso": {
+  "name": "next play",
+  "base_url": "https://nextplayso.substack.com",
+  "author": "Ben Lang",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#37"
+  ]
+ },
+ "hitrecordjoe": {
+  "name": "Joe's Journal",
+  "base_url": "https://journal.hitrecord.org",
+  "author": "Joseph Gordon-Levitt",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Technology#38"
+  ]
+ },
+ "futureinsidernews": {
+  "name": "Future Insider ",
+  "base_url": "https://futureinsidernews.substack.com",
+  "author": "Future Insider",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Technology#39"
+  ]
+ },
+ "theaibreak": {
+  "name": "The AI Break",
+  "base_url": "https://theaibreak.substack.com",
+  "author": "The AI Break",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#40"
+  ]
+ },
+ "insightsbykp": {
+  "name": "Insights by KP",
+  "base_url": "https://insightsbykp.substack.com",
+  "author": "KP Reddy Co",
+  "ranking": "Launched 2 years ago",
+  "cats": [
+   "Technology#41"
+  ]
+ },
+ "opinionai": {
+  "name": "Opinion AI",
+  "base_url": "https://opinionai.substack.com",
+  "author": "Opinion AI",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#42"
+  ]
+ },
+ "richontech": {
+  "name": "Rich on Tech",
+  "base_url": "https://richontech.tv",
+  "author": "Rich DeMuro",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#43"
+  ]
+ },
+ "lastweekinai": {
+  "name": "Last Week in AI",
+  "base_url": "https://lastweekin.ai",
+  "author": "Last Week in AI",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#44"
+  ]
+ },
+ "artificialintelligencemadesimple": {
+  "name": "Artificial Intelligence Made Simple",
+  "base_url": "https://www.artificialintelligencemadesimple.com",
+  "author": "Devansh",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#45"
+  ]
+ },
+ "newcomer": {
+  "name": "Newcomer",
+  "base_url": "https://www.newcomer.co",
+  "author": "Eric Newcomer",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#46"
+  ]
+ },
+ "artificialcorner": {
+  "name": "Artificial Corner",
+  "base_url": "https://artificialcorner.com",
+  "author": "Frank Andrade",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#47"
+  ]
+ },
+ "packtmobilepro": {
+  "name": "Mobile & App DevPro Newsletter by Packt",
+  "base_url": "https://packtmobilepro.substack.com",
+  "author": "Packt",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Technology#48"
+  ]
+ },
+ "thedreydossier": {
+  "name": "The Drey Dossier",
+  "base_url": "https://thedreydossier.substack.com",
+  "author": "The Drey Dossier",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#49"
+  ]
+ },
+ "pulseline": {
+  "name": "Pulse Line",
+  "base_url": "https://pulseline.substack.com",
+  "author": "Pulse Line",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Technology#50"
+  ]
+ },
+ "abhijayvuyyuru": {
+  "name": "AI Action Letter",
+  "base_url": "https://abhijayvuyyuru.substack.com",
+  "author": "Abhijay Arora Vuyyuru",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Technology#51"
+  ]
+ },
+ "theshortcut": {
+  "name": "The Shortcut",
+  "base_url": "https://substack.theshortcut.com",
+  "author": "Matt Swider",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#52"
+  ]
+ },
+ "thesequence": {
+  "name": "TheSequence",
+  "base_url": "https://thesequence.substack.com",
+  "author": "Jesus Rodriguez",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#53"
+  ]
+ },
+ "dunyahalleri": {
+  "name": "D\u00fcnya Halleri",
+  "base_url": "https://bulten.mserdark.com",
+  "author": "M. Serdar Kuzuloglu",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Technology#54"
+  ]
+ },
+ "toplinemedia": {
+  "name": "Topline",
+  "base_url": "https://toplinemedia.substack.com",
+  "author": "Topline",
+  "ranking": "Launched 9 months ago",
+  "cats": [
+   "Technology#55"
+  ]
+ },
+ "samfjacobs": {
+  "name": "Sundays with Sam",
+  "base_url": "https://samfjacobs.substack.com",
+  "author": "Sam Jacobs",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Technology#56"
+  ]
+ },
+ "huryn": {
+  "name": "The Product Compass",
+  "base_url": "https://www.productcompass.pm",
+  "author": "Pawe\u0142 Huryn",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#57"
+  ]
+ },
+ "constructionphysics": {
+  "name": "Construction Physics",
+  "base_url": "https://www.construction-physics.com",
+  "author": "Brian Potter",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#58"
+  ]
+ },
+ "levelupwithethanevans": {
+  "name": "Level Up Newsletter",
+  "base_url": "https://levelupwithethanevans.substack.com",
+  "author": "Ethan Evans",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#59"
+  ]
+ },
+ "simonw": {
+  "name": "Simon Willison\u2019s Newsletter",
+  "base_url": "https://simonw.substack.com",
+  "author": "Simon Willison",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Technology#60"
+  ]
+ },
+ "ryanlpeterman": {
+  "name": "The Peterman Post",
+  "base_url": "https://www.developing.dev",
+  "author": "Ryan Peterman",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Technology#61"
+  ]
+ },
+ "promptguy1": {
+  "name": "Prompt Guy",
+  "base_url": "https://promptguy1.substack.com",
+  "author": "Prompt Guy",
+  "ranking": "Launched 4 months ago",
+  "cats": [
+   "Technology#62"
+  ]
+ },
+ "cloudedjudgement": {
+  "name": "Clouded Judgement",
+  "base_url": "https://cloudedjudgement.substack.com",
+  "author": "Jamin Ball",
+  "ranking": "Launched 6 years ago",
+  "cats": [
+   "Technology#63"
+  ]
+ },
+ "taylorlorenz": {
+  "name": "User Mag",
+  "base_url": "https://www.usermag.co",
+  "author": "Taylor Lorenz",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#64"
+  ]
+ },
+ "deeplearningweekly": {
+  "name": "Deep Learning Weekly",
+  "base_url": "https://www.deeplearningweekly.com",
+  "author": "Deep Learning Weekly",
+  "ranking": "Launched 6 years ago",
+  "cats": [
+   "Technology#65"
+  ]
+ },
+ "robotic": {
+  "name": "Interconnects AI",
+  "base_url": "https://www.interconnects.ai",
+  "author": "Nathan Lambert",
+  "ranking": "Thousands of paid subscribers",
+  "cats": [
+   "Technology#66"
+  ]
+ },
+ "elenaverna": {
+  "name": "Elena's Growth Scoop",
+  "base_url": "https://www.elenaverna.com",
+  "author": "Elena Verna",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#67"
+  ]
+ },
+ "theaipixel": {
+  "name": "The AI Pixel",
+  "base_url": "https://theaipixel.substack.com",
+  "author": "The AI Pixel",
+  "ranking": "Launched 3 years ago",
+  "cats": [
+   "Technology#68"
+  ]
+ },
+ "wearemarketers": {
+  "name": "20/80 di WeAreMarketers",
+  "base_url": "https://wearemarketers.substack.com",
+  "author": "Dario Vignali",
+  "ranking": "Launched 9 months ago",
+  "cats": [
+   "Technology#69"
+  ]
+ },
+ "ntbts": {
+  "name": "Not the boring tech stuff",
+  "base_url": "https://ntbts.substack.com",
+  "author": "HackSultan",
+  "ranking": "Launched 5 years ago",
+  "cats": [
+   "Technology#70"
+  ]
+ },
+ "sublimeinternet": {
+  "name": "The Sublime Newsletter",
+  "base_url": "https://sublimeinternet.substack.com",
+  "author": "Sari Azout",
+  "ranking": "Launched 4 years ago",
+  "cats": [
+   "Technology#71"
+  ]
+ },
+ "teamlearnn": {
+  "name": "Hands On",
+  "base_url": "https://teamlearnn.substack.com",
+  "author": "Learnn",
+  "ranking": "Launched 7 months ago",
+  "cats": [
+   "Technology#72"
+  ]
+ },
+ "secpro": {
+  "name": "Packt SecPro ",
+  "base_url": "https://secpro.substack.com",
+  "author": "Packt",
+  "ranking": "Launched 5 years ago",
+  "cats": [
+   "Technology#73"
+  ]
+ },
+ "4irnews": {
+  "name": "4IR - Daily AI News",
+  "base_url": "https://www.4ir.news",
+  "author": "Scott D. Clary",
+  "ranking": "Launched a year ago",
+  "cats": [
+   "Technology#74"
+  ]
+ },
+ "thezvi": {
+  "name": "Don't Worry About the Vase",
+  "base_url": "https://thezvi.substack.com",
+  "author": "Zvi Mowshowitz",
+  "ranking": "Hundreds of paid subscribers",
+  "cats": [
+   "Technology#75"
+  ]
+ }
+}

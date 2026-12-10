@@ -10,7 +10,7 @@ rules:
     - If ToolSearch finds nothing for a tool listed here, use the exact name below and retry; not loaded does not mean not installed.
     - If no tool fits, stop and ask Rahul. Never substitute silently.
     - Everything (voidtools) is installed and indexes every drive. To find a file, folder or program by name or path anywhere on the computer, run es first (see everything below); it answers in under a second where Get-ChildItem -Recurse or find takes minutes.
-    - Web research order - exa, tavily, sgai, TinyFish, then WebSearch/WebFetch. Browser only when a live rendered page is required.
+    - Web research order (DEC-271) - tavily and TinyFish first, then sgai, exa only after tavily and TinyFish run out, then WebSearch/WebFetch. Log every search and extracted page raw with its link. Browser only when a live rendered page is required.
   setup:
     - MCP servers go in .mcp.json; plain REST API keys go in .env. Both gitignored. Exception - treg is registered at Claude Code user scope (see treg below).
     - A new MCP server works only after Claude Code restarts. Before a restart, verify the key by calling the provider's REST API with curl.
@@ -32,7 +32,7 @@ tools:
 
   exa:
     kind: mcp
-    when: web search and page fetch for market, company and content research; first choice
+    when: web search and page fetch for market, company and content research; last choice, only after tavily and TinyFish run out (DEC-271)
     invoke: ToolSearch "select:mcp__exa__web_search_exa,mcp__exa__web_fetch_exa"
     auth: x-api-key header in .mcp.json
     docs: https://docs.exa.ai/reference/exa-mcp
@@ -41,7 +41,7 @@ tools:
 
   tavily:
     kind: mcp
-    when: web search, second choice after exa
+    when: web search and page extraction, first choice with TinyFish (DEC-271); free plan, check credits before big runs
     invoke: ToolSearch "+tavily"
     auth: Authorization Bearer header in .mcp.json
     status: active
@@ -233,7 +233,7 @@ tools:
 
   tinyfish:
     kind: rest
-    when: scraping a JS-heavy page with a plain-English goal
+    when: scraping a JS-heavy page with a plain-English goal; first choice with tavily (DEC-271); tested 2026-12-09, works
     invoke: POST https://agent.tinyfish.ai/v1/automation/run-sse with X-API-Key and body {url, goal, output_schema?}; read with curl -N, result in the last event's result field
     auth: X-API-Key header, key TINYFISH_API_KEY
     status: active

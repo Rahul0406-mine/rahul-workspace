@@ -1,0 +1,119 @@
+job: channel-phases-covered
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run_item_key: channel-website-product-pages
+scope:
+  entity: Secfix
+  business_model: compliance software with expert support
+  channel: channel-website-product-pages
+execution_attempt: attempt-000033
+status: partial
+result:
+  phases_covered:
+    awareness: not shown
+    evaluation: shown
+    purchase: not shown
+    delivery: not shown
+    after sales: not shown
+  items:
+  - item_key: phase-awareness
+    text: Awareness is not shown. An owned homepage does not prove customers arrive through it; the channels list says it is not shown to be an acquisition source. Not shown does not mean absent from the business.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 1
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-website-product-pages
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-evaluation
+    text: Evaluation is shown. The homepage presents the offer, a feature list and integrations a buyer can read to assess the product. That the page lists them is observed; that the features and integrations exist or work is only claimed.
+    answer_type: observed
+    phases_covered: shown
+    claim_numbers:
+    - 1
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-website-product-pages
+      study_version: secfix-pilot-2026-11-30
+    - job: claim-answer-types
+      run_item_key: company
+      result_item_key: claim-3
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-purchase
+    text: Purchase is not shown on this channel. The homepage carries a book-demo route (claim 2), which is a separate channel in the list and is not counted here; no pricing or buying step is seen on the page, and the pricing page was inaccessible.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 2
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-website-product-pages
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-delivery
+    text: Delivery is not shown. The homepage wording about dedicated experts (claim 1) is a company assertion about the offer, not a delivery function of the page itself.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 1
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-website-product-pages
+      study_version: secfix-pilot-2026-11-30
+  - item_key: phase-after-sales
+    text: After sales is not shown. No support, renewal or customer-area function is evidenced on the homepage in the packet.
+    answer_type: not public from the sources checked
+    phases_covered: not shown
+    claim_numbers:
+    - 1
+    outcome_references:
+    - job: channels-listed
+      run_item_key: company
+      result_item_key: channel-website-product-pages
+      study_version: secfix-pilot-2026-11-30
+claim_numbers:
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+outcome_references:
+- job: channels-listed
+  run_item_key: company
+  result_item_key: channel-website-product-pages
+  study_version: secfix-pilot-2026-11-30
+- job: claim-answer-types
+  run_item_key: company
+  result_item_key: claim-3
+  study_version: secfix-pilot-2026-11-30
+reasoning: Five phases tested separately against what the homepage visibly does (presents offer, features, integrations). Only evaluation has direct support: the page content is observed, while product performance stays claimed. Awareness, purchase, delivery and after sales have no evidence on this channel and are marked not shown, not absent from the business. No cross-channel gap judgment is made.
+limits:
+- Page presence is observed; product, feature and integration existence is only claimed by Secfix.
+- Only the homepage was read for this channel; other product pages were not.
+- Pricing page inaccessible; purchase is neither seen nor ruled out.
+- Direct read of five owned pages; not shown is not absence.
+- The phases_covered extra field is given both as a mapping in result and as a per-item value, because the brief is ambiguous on which is wanted.
+research_requests:
+- missing_fact: Awareness role of the website (traffic source, search or social referral)
+  source_sought: Secfix social, press and third-party mentions; any traffic evidence
+  affected_decision: whether awareness can be marked for this channel
+  stop_condition: one source, or documented absence on pages checked
+- missing_fact: Dedicated product pages and any pricing page
+  source_sought: Secfix product and pricing pages by a retrievable route
+  affected_decision: whether purchase or after sales functions exist on the website
+  stop_condition: pages read, or documented failed retrieval

@@ -1,0 +1,366 @@
+{
+ "query": "churn url:x.com/i/article min_faves:150",
+ "when": "2026-12-09T21:22:20",
+ "items": [
+  {
+   "url": "https://x.com/ItsMeBenChan/status/2077351215030296686",
+   "links": [
+    "https://x.com/ItsMeBenChan/status/2077351215030296686",
+    "https://x.com/ItsMeBenChan/status/2077351215030296686/analytics"
+   ],
+   "text": "Benjamin Chan\n@ItsMeBenChan\n\u00b7\nJul 15\n Article\nHow To Write A Months Worth of Content in 15 Minutes With AI (while sounding nothing like AI)\nHere\u2019s what most AI \u201cexperts\u201d won\u2019t tell you:\nAI can\u2019t gener",
+   "metrics": "6 replies, 12 reposts, 156 likes, 429 bookmarks, 14127 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/mattgittleson/status/2056872413854654625",
+   "links": [
+    "https://x.com/mattgittleson/status/2056872413854654625",
+    "https://x.com/mattgittleson/status/2056872413854654625/analytics"
+   ],
+   "text": "Matt\n@mattgittleson\n\u00b7\nMay 20\n Article\nI vibecoded a B2C app and exited for $375,000 in 6 months (full guide) \nI went from idea to $375,000 in 6 months. No team, no coding ability. What I'm about to br",
+   "metrics": "53 replies, 88 reposts, 1084 likes, 3981 bookmarks, 715318 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/PawelHuryn/status/2028902129536999818",
+   "links": [
+    "https://x.com/PawelHuryn/status/2028902129536999818",
+    "https://x.com/PawelHuryn/status/2028902129536999818/analytics"
+   ],
+   "text": "Pawe\u0142 Huryn\n@PawelHuryn\n\u00b7\nMar 4\n Article\nPM Skills Marketplace: The AI OS for Better Product Decisions\nI\u2019ve just launched the PM Skills Marketplace on GitHub.\n65 PM skills and 36 chained workflows acr",
+   "metrics": "10 replies, 78 reposts, 656 likes, 1358 bookmarks, 117437 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/vxanand/status/2021613465853477235",
+   "links": [
+    "https://x.com/vxanand/status/2021613465853477235",
+    "https://x.com/vxanand/status/2021613465853477235/analytics"
+   ],
+   "text": "Varun Anand\n@vxanand\n\u00b7\nFeb 11\n Article\nThe rise of the GTM engineer \nYour GTM motion isn\u2019t under-staffed\u2014it\u2019s under-engineered.\nIf you\u2019re a GTM leader whose team is bogged down by manual research, slo",
+   "metrics": "19 replies, 57 reposts, 594 likes, 1267 bookmarks, 231885 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Voxyz_ai/status/2062928213605543938",
+   "links": [
+    "https://x.com/Voxyz_ai/status/2062928213605543938",
+    "https://x.com/Voxyz_ai/status/2062928213605543938/analytics"
+   ],
+   "text": "Vox\n@Voxyz_ai\n\u00b7\nJun 5\n Article\nStart with Repetitive, High-Judgment Work: Building Your First Skill Library\nThe first step in building a skill library is the easiest to get wrong.\nMany people start wi",
+   "metrics": "5 replies, 30 reposts, 195 likes, 384 bookmarks, 21928 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/mikestrives/status/2074526876823884163",
+   "links": [
+    "https://x.com/mikestrives/status/2074526876823884163",
+    "https://x.com/mikestrives/status/2074526876823884163/analytics"
+   ],
+   "text": "Mike Strives\n@mikestrives\n\u00b7\nJul 7\n Article\n27 Things That Actually Get a SaaS to $10k MRR\npick a niche so small it feels stupid\nthe smaller it feels, the less competition you're fighting and the easie",
+   "metrics": "10 replies, 15 reposts, 181 likes, 582 bookmarks, 61911 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/pierreeliottlal/status/2018606981854937583",
+   "links": [
+    "https://x.com/pierreeliottlal/status/2018606981854937583",
+    "https://x.com/pierreeliottlal/status/2018606981854937583/analytics"
+   ],
+   "text": "Pierre-Eliott Lallemant\n@pierreeliottlal\n\u00b7\nFeb 3\n Article\nHow to scale a SaaS to $20k MRR in 90 days using AI\nMost founders think scaling to $20k MRR requires a massive team and 12 months of coding. \n",
+   "metrics": "10 replies, 32 reposts, 418 likes, 1046 bookmarks, 54810 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/JasonCSJason/status/2125926663175467470",
+   "links": [
+    "https://x.com/JasonCSJason/status/2125926663175467470",
+    "https://x.com/JasonCSJason/status/2125926663175467470/analytics"
+   ],
+   "text": "Jason Chen\n@JasonCSJason\n\u00b7\nNov 26\n Article\nWe replaced the retention team with MyClaw agents\nEvery business with a member list has a win-back problem, and most of them have tried the cheapest version ",
+   "metrics": "152 replies, 346 reposts, 621 likes, 341 bookmarks, 1196270 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Kyroscales/status/2035991110334423469",
+   "links": [
+    "https://x.com/Kyroscales/status/2035991110334423469",
+    "https://x.com/Kyroscales/status/2035991110334423469/analytics"
+   ],
+   "text": "Kyro\n@Kyroscales\n\u00b7\nMar 23\n Article\nthe ULTIMATE 48h doomsday guide to vibecode & scale your app to $10M ARR\nas an app founder or vibe coder, this is the only post you need to bookmark.\npeople on your ",
+   "metrics": "11 replies, 52 reposts, 356 likes, 1622 bookmarks, 238179 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/sab8a/status/2071960138634662046",
+   "links": [
+    "https://x.com/sab8a/status/2071960138634662046",
+    "https://x.com/sab8a/status/2071960138634662046/analytics"
+   ],
+   "text": "Sabba Keynejad\n@sab8a\n\u00b7\nJun 30\n Article\nHow to Kill Churn: Everything I Learned in 10 Years.\nAfter scaling VEED to $50M in annual revenue in last 8 years, I\u2019ve seen churn from every angle: Self-serve ",
+   "metrics": "29 replies, 31 reposts, 448 likes, 1458 bookmarks, 127965 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/realbrianmoran/status/2020158933885739490",
+   "links": [
+    "https://x.com/realbrianmoran/status/2020158933885739490",
+    "https://x.com/realbrianmoran/status/2020158933885739490/analytics"
+   ],
+   "text": "Brian Moran\n@realbrianmoran\n\u00b7\nFeb 7\n Article\nThe Truth About Making Money Online in 2026 (And What's About to Die)\nMost \"make money online\" advice is outdated.\nI've been watching online businesses suc",
+   "metrics": "6 replies, 30 reposts, 235 likes, 517 bookmarks, 67089 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/maxwellcopy/status/2018697630898139270",
+   "links": [
+    "https://x.com/maxwellcopy/status/2018697630898139270",
+    "https://x.com/maxwellcopy/status/2018697630898139270/analytics"
+   ],
+   "text": "Max Sturtevant\n@maxwellcopy\n\u00b7\nFeb 3\n Article\nThe $100M Ecom Subscription Playbook: 3 Pillars To Scaling\nWhat\u2019s the commonality between the fastest growing brands in DTC right now?\nThey are subscriptio",
+   "metrics": "15 replies, 38 reposts, 373 likes, 1158 bookmarks, 165018 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/vasuman/status/2010473638110363839",
+   "links": [
+    "https://x.com/vasuman/status/2010473638110363839",
+    "https://x.com/vasuman/status/2010473638110363839/analytics"
+   ],
+   "text": "vas\n@vasuman\n\u00b7\nJan 12\n Article\n100x a business with ai\nAI Agents are not magic, but also are not as simple as \"build an agent, automate everything, profit\". Most people don\u2019t understand what an agent ",
+   "metrics": "75 replies, 305 reposts, 2792 likes, 9505 bookmarks, 1025101 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/oliverhenry/status/2022011925903667547",
+   "links": [
+    "https://x.com/oliverhenry/status/2022011925903667547",
+    "https://x.com/oliverhenry/status/2022011925903667547/analytics"
+   ],
+   "text": "LIVE\nOliver Henry\n@oliverhenry\n\u00b7\nFeb 12\n Article\nHow my OpenClaw agent, Larry, got millions of TikTok views in one week. (Full step-by-step guide)\nWritten by Oliver Henry and Larry. Yes, Larry co-wrot",
+   "metrics": "337 replies, 1291 reposts, 10421 likes, 35725 bookmarks, 7288341 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/heynavtoor/status/2042291937483637219",
+   "links": [
+    "https://x.com/heynavtoor/status/2042291937483637219",
+    "https://x.com/heynavtoor/status/2042291937483637219/analytics"
+   ],
+   "text": "Nav Toor\n@heynavtoor\n\u00b7\nApr 9\n Article\n7 Claude Skills That Sell for $2,000-$5,000/Month. I Built All 7. Here's the Exact Blueprint\nThree weeks ago, I built a Claude Skill in 47 minutes.\nIt takes a 45-",
+   "metrics": "13 replies, 75 reposts, 739 likes, 3372 bookmarks, 428644 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/trq212/status/2073100352921215386",
+   "links": [
+    "https://x.com/trq212/status/2073100352921215386",
+    "https://x.com/trq212/status/2073100352921215386/analytics"
+   ],
+   "text": "Thariq\n@trq212\n\u00b7\nJul 3\n Article\nA Field Guide to Fable: Finding Your Unknowns\nWorking with Claude Fable 5 keeps re-teaching me an old lesson: the map is not the territory.\nThe map, a representation of",
+   "metrics": "266 replies, 1671 reposts, 9640 likes, 21531 bookmarks, 3823169 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/cyrilXBT/status/2036280031782060364",
+   "links": [
+    "https://x.com/cyrilXBT/status/2036280031782060364",
+    "https://x.com/cyrilXBT/status/2036280031782060364/analytics"
+   ],
+   "text": "CyrilXBT\n@cyrilXBT\n\u00b7\nMar 24\n Article\n300 Powerful Claude Prompts That Replace Hours of Manual Work\n50 prompts across 6 categories. Copy. Paste. Execute. Every prompt in this guide is built for real wo",
+   "metrics": "20 replies, 214 reposts, 1416 likes, 4222 bookmarks, 403850 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/itsalexvacca/status/2061510008618266860",
+   "links": [
+    "https://x.com/itsalexvacca/status/2061510008618266860",
+    "https://x.com/itsalexvacca/status/2061510008618266860/analytics"
+   ],
+   "text": "Alex Vacca\n@itsalexvacca\n\u00b7\nJun 1\n Article\nHow to Win Distribution When Anyone Can Build the Product \nFor 15 years, the startup playbook had one opening move:\nBuild the thing. Get it in front of users.",
+   "metrics": "11 replies, 54 reposts, 296 likes, 853 bookmarks, 93852 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/EXM7777/status/2081017272924361162",
+   "links": [
+    "https://x.com/EXM7777/status/2081017272924361162",
+    "https://x.com/EXM7777/status/2081017272924361162/analytics"
+   ],
+   "text": "Machina\n@EXM7777\n\u00b7\nJul 25\n Article\nHow to build and scale a one-person business with AI:\nI'm going to teach you the exact blueprint for running an AI-powered business entirely by yourself - Five lanes",
+   "metrics": "34 replies, 110 reposts, 966 likes, 2958 bookmarks, 545742 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/nicholaschen__/status/2070979090094633439",
+   "links": [
+    "https://x.com/nicholaschen__/status/2070979090094633439",
+    "https://x.com/nicholaschen__/status/2070979090094633439/analytics"
+   ],
+   "text": "nic\n@nicholaschen__\n\u00b7\nJun 28\n Article\n10 lessons from working at startups \nsince working at startups, i've been given more opportunities to build user-facing features that are core to the products i'v",
+   "metrics": "23 replies, 33 reposts, 265 likes, 318 bookmarks, 19837 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/mustufa4socials/status/2016885450863169982",
+   "links": [
+    "https://x.com/mustufa4socials/status/2016885450863169982",
+    "https://x.com/mustufa4socials/status/2016885450863169982/analytics"
+   ],
+   "text": "Mustufa Khan\n@mustufa4socials\n\u00b7\nJan 29\n Article\nFull guide: how to start a business in 1 day & make $10k in 30 days (its simpler than you think)\nAt some point in life, we've all been frustrated with o",
+   "metrics": "8 replies, 52 reposts, 430 likes, 820 bookmarks, 41006 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/addyosmani/status/2066595308629594363",
+   "links": [
+    "https://x.com/addyosmani/status/2066595308629594363",
+    "https://x.com/addyosmani/status/2066595308629594363/analytics"
+   ],
+   "text": "Addy Osmani\n@addyosmani\n\u00b7\nJun 16\n Article\nAgentic Code Review\nCoding agents are extraordinarily good now and getting better fast. The interesting consequence is that the hard part of engineering moved",
+   "metrics": "77 replies, 293 reposts, 1714 likes, 3250 bookmarks, 338175 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/DeRonin_/status/2076690611399176506",
+   "links": [
+    "https://x.com/DeRonin_/status/2076690611399176506",
+    "https://x.com/DeRonin_/status/2076690611399176506/analytics"
+   ],
+   "text": "Ronin\n@DeRonin_\n\u00b7\nJul 13\n Article\nStart a 1-Person Business with Claude (FULL COURSE)\nI run a $40k MRR agency with zero employees\nNo developers. No sales team. No ops manager. No agency partners takin",
+   "metrics": "64 replies, 237 reposts, 1741 likes, 5392 bookmarks, 637419 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/CarlWeische/status/2084321357102219587",
+   "links": [
+    "https://x.com/CarlWeische/status/2084321357102219587",
+    "https://x.com/CarlWeische/status/2084321357102219587/analytics"
+   ],
+   "text": "Carl Weische\n@CarlWeische\n\u00b7\nAug 3\n Article\nHow we built the offer that took IM8 from $0 to $17M/mo \nWe\u2019ve worked with IM8 (David Bechkham\u2019s supplement brand) since they launched in December 2024, we b",
+   "metrics": "3 replies, 14 reposts, 242 likes, 629 bookmarks, 84591 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/omarsar0/status/2068008743153832264",
+   "links": [
+    "https://x.com/omarsar0/status/2068008743153832264",
+    "https://x.com/omarsar0/status/2068008743153832264/analytics"
+   ],
+   "text": "elvis\n@omarsar0\n\u00b7\nJun 19\n Article\nFrom Prompting Agents to Loop Engineering\nA claim has been circulating in AI coding circles: stop prompting your coding agents and start designing loops that prompt t",
+   "metrics": "44 replies, 159 reposts, 983 likes, 2275 bookmarks, 266127 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/rjs/status/2020184079350563263",
+   "links": [
+    "https://x.com/rjs/status/2020184079350563263",
+    "https://x.com/rjs/status/2020184079350563263/analytics"
+   ],
+   "text": "Ryan Singer\n@rjs\n\u00b7\nFeb 7\n Article\nShaping 0-1 with Claude Code\nHere's what it looks like to shape and build a small project from 0-1 in Claude Code. This example uses my shaping skills on GitHub.\n\nI a",
+   "metrics": "41 replies, 79 reposts, 946 likes, 2783 bookmarks, 261618 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/denohawari/status/2051631168567885892",
+   "links": [
+    "https://x.com/denohawari/status/2051631168567885892",
+    "https://x.com/denohawari/status/2051631168567885892/analytics"
+   ],
+   "text": "deno\n@denohawari\n\u00b7\nMay 5\n Article\nHow To Rank On ChatGPT in 100 Days (Complete Roadmap)\ntraditional SEO is dying.\nmost people spend $10,000/mo but get mediocre results\nmeanwhile we\u2019ve helped companies",
+   "metrics": "9 replies, 25 reposts, 236 likes, 902 bookmarks, 135097 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/jxnlco/status/2057153744630890620",
+   "links": [
+    "https://x.com/jxnlco/status/2057153744630890620",
+    "https://x.com/jxnlco/status/2057153744630890620/analytics"
+   ],
+   "text": "jason\n@jxnlco\n\u00b7\nMay 20\n Article\nGetting the most out of Codex\nMost developers first use coding agents for code: inspect a repository, make a diff, run tests, and open a pull request.\nThat\u2019s still the ",
+   "metrics": "70 replies, 378 reposts, 2833 likes, 5662 bookmarks, 562017 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/sairahul1/status/2072608877242118351",
+   "links": [
+    "https://x.com/sairahul1/status/2072608877242118351",
+    "https://x.com/sairahul1/status/2072608877242118351/analytics"
+   ],
+   "text": "Rahul\n@sairahul1\n\u00b7\nJul 2\n Article\nHow To Build a One-Person Company With Claude Fable 5\nFive years ago you needed a team to build a real company.\nMarketers. Researchers. Developers. Sales reps. Suppor",
+   "metrics": "16 replies, 59 reposts, 292 likes, 732 bookmarks, 166259 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/thisisgrantlee/status/2016557616953250143",
+   "links": [
+    "https://x.com/thisisgrantlee/status/2016557616953250143",
+    "https://x.com/thisisgrantlee/status/2016557616953250143/analytics"
+   ],
+   "text": "Grant Lee\n@thisisgrantlee\n\u00b7\nJan 28\n Article\nPMF is a lagging indicator. Here\u2019s where to start instead.\nStop focusing on PMF\nFounders are obsessed with Product-Market Fit, understandably so. They track",
+   "metrics": "20 replies, 78 reposts, 635 likes, 1303 bookmarks, 165398 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/DabereNnamani/status/2016066539611361707",
+   "links": [
+    "https://x.com/DabereNnamani/status/2016066539611361707",
+    "https://x.com/DabereNnamani/status/2016066539611361707/analytics"
+   ],
+   "text": "Annie\n@DabereNnamani\n\u00b7\nJan 27\n Article\nHow to Become a Data Analyst: Skills, Roadmap, and Free Resources\nIntroduction\nWe live in a world where data is generated at lightning speed. Every click on a we",
+   "metrics": "32 replies, 107 reposts, 463 likes, 958 bookmarks, 153587 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/wickedguro/status/2055279858767552604",
+   "links": [
+    "https://x.com/wickedguro/status/2055279858767552604",
+    "https://x.com/wickedguro/status/2055279858767552604/analytics"
+   ],
+   "text": "Nevo David\n@wickedguro\n\u00b7\nMay 15\n Article\nPostiz Reached $100k MRR!!!!!!!!!\nPostiz is an agentic social media scheduling tool; you can hook it to your OpenClaw / Hermes / Claude / Cabinet / nanoclaw an",
+   "metrics": "45 replies, 20 reposts, 255 likes, 363 bookmarks, 79947 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/jack/status/2039003879841362278",
+   "links": [
+    "https://x.com/jack/status/2039003879841362278",
+    "https://x.com/jack/status/2039003879841362278/analytics"
+   ],
+   "text": "jack\n@jack\n\u00b7\nMar 31\n Article\nFrom Hierarchy to Intelligence\nAt Sequoia, we see that speed is the best predictor of start-up success. Most companies are focused on AI as a productivity enhancer. Few ar",
+   "metrics": "553 replies, 2552 reposts, 11045 likes, 24222 bookmarks, 6500188 views",
+   "card": "X. It\u2019s what\u2019s happening"
+  },
+  {
+   "url": "https://x.com/simonecanciello/status/2012573273825952239",
+   "links": [
+    "https://x.com/simonecanciello/status/2012573273825952239",
+    "https://x.com/simonecanciello/status/2012573273825952239/analytics"
+   ],
+   "text": "Simone Canc\n@simonecanciello\n\u00b7\nJan 17\n Article\nhow to vibe code your first mobile app in 1 day\ni know you\u2019ve been watching everyone build mobile apps on X lately.\none day it\u2019s \u201ci shipped my first app ",
+   "metrics": "25 replies, 75 reposts, 980 likes, 2328 bookmarks, 196875 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/oliverhenry/status/2023776478446436696",
+   "links": [
+    "https://x.com/oliverhenry/status/2023776478446436696",
+    "https://x.com/oliverhenry/status/2023776478446436696/analytics"
+   ],
+   "text": "LIVE\nOliver Henry\n@oliverhenry\n\u00b7\nFeb 17\n Article\nLarry, My OpenClaw agent got me 8M views in just one week - So i\u2019m giving away the skill for free.\nWritten by Ollie Warren and Larry (his AI agent). Ag",
+   "metrics": "135 replies, 298 reposts, 2825 likes, 10568 bookmarks, 1364152 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/shmidtqq/status/2051755298772095238",
+   "links": [
+    "https://x.com/shmidtqq/status/2051755298772095238",
+    "https://x.com/shmidtqq/status/2051755298772095238/analytics"
+   ],
+   "text": "shmidt\n@shmidtqq\n\u00b7\nMay 6\n Article\nThe 60 Claude Cowork Moves That Replaced Half My Job (Most Users Know 6)\nI open Cowork before I open my email.\nThat sentence used to sound insane. After four months o",
+   "metrics": "24 replies, 14 reposts, 182 likes, 507 bookmarks, 79455 views",
+   "card": null
+  }
+ ]
+}

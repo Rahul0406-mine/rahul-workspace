@@ -1,0 +1,793 @@
+company: Secfix
+study_version: secfix-pilot-2026-11-30
+run:
+  job: role-requirements-extracted
+  run_item_key: role-ashby-posting-59670476
+  scope:
+    entity: Secfix
+    business_model: compliance software with expert support
+    role: role-ashby-posting-59670476
+  dependencies:
+  - job: open-roles-listed
+    run_item_key: company
+    result_item_key: null
+    study_version: secfix-pilot-2026-11-30
+fixed_prompt:
+  id: role-requirements-extracted
+  layer: 10
+  statement: When a posting describes qualifications, I want to inventory its actual requirements, so I can check experience,
+    degree and other conditions separately from responsibilities.
+  success:
+  - Every required or preferred qualification is quoted with alternatives, source and stable role-parented item key.
+  needs:
+  - open-roles-listed
+  shape: labelled_list
+  repeat_for: role
+  scope: one business model and the named item, with source date and entity scope preserved
+  role: You copy a posting's qualification requirements, kept apart from its responsibilities.
+  definitions: []
+  rules_files:
+  - .claude/docs/job-hunt.md
+  - .claude/docs/human-truth.md
+  input_contract:
+    required_outcomes:
+    - open-roles-listed
+    selection: Same company, business model and study version. Bind [item] with its parent keys; same-scope parents and matching
+      child records only. Pair runs load both candidates.
+    additional_sources:
+    - research_log for coverage and freshness only
+    - personal_evidence only for Rahul assessments
+  reasoning_contract:
+    question: When a posting describes qualifications, I want to inventory its actual requirements, so I can check experience,
+      degree and other conditions separately from responsibilities.
+    method:
+    - For role [item], inventory explicit qualification requirements with exact passage and stable requirement item key.
+    - Separate required from preferred and degree, experience, authorization, language and technical capability.
+    - Preserve alternatives and equivalencies; do not convert preferences into hard blockers.
+    - Attach role parent and source date so matches cannot leak between postings.
+    limits: Report only the stated result. Unknown fields do not prove an absent capability, motive, process or operational
+      failure.
+  steps:
+  - Bind study scope and the selected item, then verify declared inputs and their completion status.
+  - For role [item], inventory explicit qualification requirements with exact passage and stable requirement item key.
+  - Separate required from preferred and degree, experience, authorization, language and technical capability.
+  - Preserve alternatives and equivalencies; do not convert preferences into hard blockers.
+  - Attach role parent and source date so matches cannot leak between postings.
+  - Write the specified answer shape with evidence, concise reasoning, limits and targeted research requests. Run all self-checks
+    before saving.
+  extra_fields:
+  - requirement_kind
+  - required_or_preferred
+  - quote
+  - alternatives
+  self_check:
+  - Every required or preferred qualification is quoted with alternatives, source and stable role-parented item key.
+  - Verify factual propositions against exact scoped claims or outcomes; preserve provenance and explicit uncertainty.
+  - Reapply the method decision rule; material unsupported premises cannot yield an affirmative conclusion.
+  - Confirm the run item and every cited child have matching parent scope keys.
+  backup: Use the shape uncertainty contract and the method-specific stop rule. Name the missing fact, exact affected conclusion
+    and next observation needed; never guess an allowed answer.
+definition_values: {}
+claims:
+- number: 1
+  statement: Secfix describes compliance automation paired with expert support.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Secfix automates ISO 27001, NIS2, GDPR, and more, and pairs it with dedicated experts
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: &id001
+    entity: Secfix
+    business_model: compliance software with expert support
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 2
+  statement: Homepage exposes a book-demo route.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Book a demo
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 3
+  statement: The homepage lists employee compliance as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Employee Compliance
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 4
+  statement: The homepage lists an automated checklist as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Automated Checklist
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 5
+  statement: The homepage lists vendor management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Vendor Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 6
+  statement: The homepage lists risk management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Risk Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 7
+  statement: The homepage lists policy management as an offered feature.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Policy Management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 8
+  statement: Secfix lists cloud provider integrations.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: AWS, Google Cloud and Azure.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 9
+  statement: Secfix lists identity provider integrations.
+  url: https://www.secfix.com/
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Microsoft 365, Azure AD, and Google Workspace.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/homepage.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: b2d2aa2f462d18e3d2219bba0fcbe59296c254b98db003975c88ea6476023d43
+- number: 10
+  statement: Secfix describes a combined platform and expert-team offer.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Secfix is a compliance platform and CISO team in one.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 11
+  statement: Secfix dates its story to 2021.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Since 2021
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 12
+  statement: Secfix identifies Fabiola Munguia as co-founder and chief executive.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Fabiola Munguia Co-founder and CEO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 13
+  statement: Secfix identifies Grigory Emelianov as co-founder and technology leader.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Grigory Emelianov Co-founder and CTO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 14
+  statement: Secfix identifies Branko Džakula as co-founder and security leader.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Branko Džakula Co-founder and CISO
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 15
+  statement: Secfix claims seventeen million dollars raised; this is not current cash.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: $17M raised from leading European investors
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 16
+  statement: Secfix currently describes a team of more than fifty people across Europe.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: We are 50+ people across Europe.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 17
+  statement: Secfix claims expert guidance from kickoff to certificate.
+  url: https://www.secfix.com/about-us
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: guide you from kickoff to certificate.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/about.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: c5736967ecf2898d4e87d191d10c0e2922a1de9f03a363dc77f601dc48a693c8
+- number: 18
+  statement: A selected company-published Fastgen story links certification to enterprise sales and claims two months.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How Fastgen got ISO 27001 certification in just 2 months to unlock enterprise sales
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 19
+  statement: A selected company-published detoxi story links certification to partnerships.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How detoxi streamlined ISO 27001 certification to enable health insurance partnerships
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 20
+  statement: A selected company-published Brand Leadership story claims reduced questionnaire time.
+  url: https://www.secfix.com/customers
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: How Brand Leadership cut security questionnaire time by over 50%
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/customers.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 35ff31cba740c591793c632035eb3f8935efafb3392e220cd1c08d56582491aa
+- number: 21
+  statement: Secfix markets reuse of a control set across frameworks.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Run every framework from one control set
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 22
+  statement: Secfix markets separate compliance programs within a group.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Run a distinct compliance program for each subsidiary, product, or business unit
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 23
+  statement: Secfix markets recurring work coordination for ongoing audit readiness.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Recurring work is scheduled, assigned, and tracked
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 24
+  statement: The marketed collaboration spans several internal functions.
+  url: https://www.secfix.com/solutions/mid-market
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: website
+  speaker: Secfix
+  quotation: Compliance, IT, quality management, legal, HR, and management
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/mid-market.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 56449e7df62ae0e5176f33209ed5859ea892b5e33b31c071e81517f4b4a08283
+- number: 25
+  statement: The current retrieved employer page is a JavaScript shell; it does not establish role openness.
+  url: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+  date:
+    checked: '2026-11-30T18:59:52'
+    published: null
+  kind: posting
+  speaker: Secfix
+  quotation: You need to enable JavaScript to run this app.
+  source_path: Work/job-hunt/company-research/secfix/analysis/pilot/sources/role.html
+  retrieval: opened and read
+  scope: *id001
+  source_sha256: 81e4daaaa5285c263b11bec853fd4c4a5e46a233ee28ce567e77a1f04f099178
+selected_outcomes:
+- job: open-roles-listed
+  company: Secfix
+  study_version: secfix-pilot-2026-11-30
+  run_item_key: company
+  scope:
+    entity: Secfix
+    business_model: compliance software with expert support
+  execution_attempt: attempt-000030
+  status: not enough evidence
+  result:
+    coverage: One employer posting address was opened. It returned an unreadable script shell, so no role content was seen.
+      The employer job board as a whole and any aggregator listing were not read.
+    items:
+    - item_key: role-ashby-posting-59670476
+      text: 'An employer-hosted posting address exists and was opened on 2026-11-30, but it returned only a JavaScript-required
+        notice. State: unreadable page. This is not a confirmed listing, not a confirmed application route and not a closure.'
+      answer_type: observed
+      claim_numbers:
+      - 25
+      outcome_references:
+      - job: claim-answer-types
+        run_item_key: company
+        result_item_key: claim-25
+        study_version: secfix-pilot-2026-11-30
+      team: unknown
+      workplace: unknown
+      date_seen: '2026-11-30'
+      link: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+      date_closed: null
+      state: unreadable page; listing, apply route and closure all unverified
+      role_title: unknown
+  claim_numbers:
+  - 25
+  outcome_references:
+  - job: claim-answer-types
+    run_item_key: company
+    result_item_key: claim-25
+    study_version: secfix-pilot-2026-11-30
+  reasoning: 'Inventory: claim 25 is the only role evidence. The page returned a script shell, so title, team, workplace and
+    apply route are unknown. Under the rule that a missing or unreadable page does not prove closure, date_closed is null
+    and the item is preserved for later checking. Listing presence does not certify active hiring intent and is not assessed
+    here. No other role evidence is in the packet.'
+  limits:
+  - No role content was seen, so no role is confirmed open.
+  - The employer job board index was not read, so other open roles are unknown, not absent.
+  - No aggregator listing was checked.
+  - The research log marks this read as not useful and the role details and application route as not verified.
+  research_requests:
+  - missing_fact: Rendered role text, team, workplace and application route for the posting, and the full list of roles on
+      the employer board
+    source_sought: rendered Ashby posting, the Secfix Ashby board index, Secfix careers page
+    affected_decision: whether the role is open and what it asks for
+    stop_condition: role text read, or the page shows an explicit closed notice, or two failed retrievals logged
+research_coverage:
+  company: Secfix
+  mode: diagnostic
+  placeholders:
+    company: Secfix
+    website_url: https://www.secfix.com/
+    domain: secfix.com
+  links:
+  - url: https://www.secfix.com/
+    label: homepage
+    slot: website-and-product-pages
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://www.secfix.com/about-us
+    label: about
+    slot: about-page
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://www.secfix.com/customers
+    label: customers
+    slot: testimonials
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://www.secfix.com/solutions/mid-market
+    label: mid-market
+    slot: stated-customers-and-icp
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'yes'
+    note: Saved actual page HTML; selected passages checked by main session.
+  - url: https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf
+    label: role
+    slot: job-posting
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read for diagnostic pilot; no library search claimed
+    kind: posting
+    speaker: Secfix
+    retrieval: opened and read
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'no'
+    note: Script shell only; current role details and application route not verified.
+  - url: https://www.secfix.com/pricing
+    label: pricing access attempt
+    slot: pricing
+    query_id: diagnostic-direct-read
+    query_text: Direct URL read, no search claimed
+    kind: website
+    speaker: Secfix
+    retrieval: inaccessible
+    retrieved: '2026-11-30T18:59:52'
+    useful: 'no'
+    note: Web retrieval failed; not evidence of contact-sales pricing.
+  slot_results: []
+  limits:
+  - This direct-source pilot is not a completed forty-two-slot research run. No search query or successful research gate is
+    invented.
+rules:
+  .claude/docs/job-hunt.md: '# Job hunt
+
+
+    Confirmed facts only. Anything not listed here is genuinely undecided, don''t invent it.
+
+
+    ## Target
+
+
+    - Role: judged by responsibilities, tech stack and tools, not title. In: GTM Engineer and Founding GTM Engineer (DEC-210,
+    replaces the 2026-11-06 list), plus intern titles and GTM Systems Engineer (DEC-222). Head of GTM stays out.
+
+    - Location: anywhere in the world, remote or on site, with more focus on remote. No role is dropped for location alone.
+    Record onsite location, sponsorship, work authorization and any remote exception as verified or unknown.
+
+    - Employment: full-time.
+
+    - Deadline: hired by 2026-12-31.
+
+    - Pay: a legitimate role paying about 60k to 150k a year is accepted; a role under 60k is tagged, not rejected (decided
+    2026-11-06).
+
+    - Rahul''s availability: full-time on this, no other job right now.
+
+    - Rahul''s background: from India, just graduated, no prior job, no resume in this field. Presented as someone with decent
+    GTM knowledge who builds in public, not a beginner. Proof of work substitutes for a resume.
+
+
+    ## The application
+
+
+    Each application is a custom GTM playbook built for that specific company, used instead of (or alongside) a traditional
+    resume.
+
+
+    - Format: undecided. Could be a write-up, a deck, a video, a Notion page. Decided per playbook, when building it, not
+    in advance (correction logged 2026-09-29: do not pre-build a template for a deliverable we haven''t built once yet).
+
+    - Whether the target company must have an open posting right now, or can be picked aspirationally: decided per company,
+    not a blanket rule.
+
+    - Submission: Rahul submits every application and message; the assistant drafts only.
+
+
+    ## Technical vs non-technical
+
+
+    Both, not one or the other. Whether a specific tool (Clay, a CRM, scripting) gets learned is decided by what real postings
+    actually ask for, not assumed in advance.
+
+
+    ## Job search
+
+
+    Runbook, sources and hard gates for logged-in accounts: `.machine/scripts/job-radar/README.md`.
+
+    - Lead search: `leads.py` every few days at a random time; leads in `Work/job-hunt/job-radar/leads.json`, table view in
+    `leads.html`.
+
+    - Funding radar: `radar.py` once a day.
+
+
+    ## Company reading documents
+
+
+    Rahul''s company reading documents live in `Work/job-hunt/master_docs/<company>.md`, one per researched company. Each
+    brings together company and role facts, research, problem analysis, content and channels, uncertainties, evidence limits
+    and the next step. Update the same document when a section changes. Do not create separate current master copies in company
+    folders.
+
+
+    `Work/job-hunt/company-research/<company>/` retains the source evidence, structured records, individual sections, gates,
+    manifests and historical files. These support verification and gap tracking; Rahul is not expected to read them all. Their
+    evidence still controls factual claims. A centralized reading copy does not imply the underlying study passed review.
+
+
+    ## Authoritative inputs and evidence
+
+
+    Current constraints are this file and the latest applicable decisions. The live reference is `Work/job-hunt/positioning/`;
+    `final-reading-copy/` and staged review additions are historical or proposed copies, not authorities. Personal qualifications
+    come only from Rahul’s confirmed answers and inspected evidence. A target narrative is not a resume fact.
+
+
+    Before shortlisting, read the actual role description and record its source and checked date. Keep company appeal, India
+    remote eligibility, candidate readiness and application priority separate. Onsite or country restrictions may reduce priority
+    but do not authorize dropping a role for location alone. Unknown eligibility is not rejection or acceptance. Contract,
+    freelance and small gigs remain excluded. Low pay is tagged, not rejected; a disclosed salary earns no automatic advantage.
+
+
+    Posting presence, a live application page and verified hiring intent are different claims. Never certify genuine active
+    hiring from page presence alone. Preserve final verification categories and evidence; derive all views from the same current
+    records. Use canonical posting identity, assert join counts, retain deliberate omissions with reasons, and keep source
+    issue dates separate from employer publication dates. Reconcile summaries before presenting them. Description retrieval
+    is not a full human review. Keep complete source text; label incomplete or noisy extraction. Candidate requirements need
+    exact supporting sentences, not company-history numbers or incidental tool words.
+
+
+    For company research, distinguish observations, company claims, unknowns and hypotheses. Each proposed gap states its
+    evidence, competing explanation and next test. A requested improvement does not prove a capability is absent. Read relevant
+    customer evidence as well as founder statements. Do not infer go-to-market working arrangements from another department.
+    The role-specific posting and application instructions control availability, required materials and contact channels.
+
+
+    Before claiming applicant fit, map requirements to evidence, gap or unknown, including degree, experience, coding and
+    interview demands. A generated artifact is not proof Rahul can explain or modify it. Local demonstrations count at their
+    actual evidence level and do not establish adoption or commercial impact. Public posting is optional evidence distribution,
+    not a prerequisite for competence.
+
+
+    Rank company problems only by problem size and impact on the company (DEC-237); difficulty and Rahul''s experience never
+    lower a rank or shrink the build. Aim the first build at the hardest credible solution to the highest-impact problem,
+    with its access needs and a test stated. Broad market frequency is supporting context, not a cutoff that removes a role-critical
+    capability. Use one demonstration at a time rather than a compulsory set of three to five speculative projects. Respect
+    the zero-spend budget; tool names and subscriptions do not establish free automated access.
+
+
+    Track draft, review and approval separately. A playbook draft does not mark the approval stage complete. Inspect actual
+    application fields before treating proof as a substitute for a resume. Never assume take-home reuse or permitted assistance
+    before reading its instructions. Rahul sends through the requested channel.
+
+
+    ## Current execution scope
+
+
+    Rahul confirms no employment or internship experience and basic coding with mostly artificial intelligence assistance.
+    Degree and graduation year remain unknown. Current sequence is Secfix problem research, bounded tested solution and shareable
+    content. Applications and interview preparation are deferred under decision 221. Record assistant implementation separately
+    from Rahul’s own explanation, execution and changes.
+
+
+    ## Company study to proof of work
+
+
+    The flow: read a company master document, think about it in a raw notebook, learn the concepts the study needs, name the
+    problems, plan a company-specific solution package, build one demonstration at a time, then turn finished work into drafts.
+    It is iterative. Learning can reveal new problems and building can invalidate assumptions, so go back without ceremony.
+    Rahul picks which company to study; there is no mandatory priority order.
+
+
+    **Reading and research.** Read the master document first and use existing research. Start new research only when something
+    important is missing or stale, and say so. Master documents, company evidence and the research methodology are not edited
+    by this flow.
+
+
+    **Raw thinking.** Rahul''s notes live in `Work/job-hunt/company-thinking/<company>.md` (template `.claude/templates/company-thinking.template.md`),
+    linked to the master document, with no copied research. They are Rahul''s own thinking. Claude may analyze them, point
+    out misunderstandings and suggest corrections, but never rewrites or appends to Rahul''s text on its own. A correction
+    is added only when Rahul asks. Tags such as observation, question, hypothesis, idea or evidence-backed are optional. When
+    a misunderstanding is corrected, the original wording stays. Keep these categories apart: researched company problems
+    (master document section 7), Rahul''s raw hypotheses (thinking document), and the problems chosen for a solution package
+    (playbook).
+
+
+    **Concepts.** Learn a GTM concept only when a company problem needs it. Write a note at `Brain/MACHINE/knowledge/concepts/<slug>.md`
+    (template `.claude/templates/gtm-concept.template.md`), one home per concept, listed in the knowledge index and log. Company
+    notes link to the concept and record only that company''s use of it, marking what is known versus assumed. Never prepopulate
+    and never invent company examples. These notes do not follow the study skill''s source and post-angle rules. Business-to-business
+    is a customer relationship, software as a service is a delivery and commercial model, and a go-to-market motion is how
+    customers are reached and won; a company can use several motions at once.
+
+
+    **Problem levels.** Label each problem industry level (broad), vertical level (segment, regulation, product category,
+    purchasing process) or company level (evidence specific to the company). Evidence labels stay as they are. Never present
+    an inferred problem as confirmed, and never claim access to internal systems or data. Importance, evidence strength, relevance
+    to the company, relevance to the job and suitability for a demonstration are separate judgments; do not merge them into
+    one score. Decision 237 ranking is unchanged.
+
+
+    **Company-specific solution packages.** A package lives in the company playbook. It is justified by that company''s product,
+    model, customers, buyers, motion, market, triggers, constraints, evidence, role and data. Reusable technical components
+    are encouraged; the business diagnosis, decision logic, configuration and justification must be company-specific. Substitution
+    test: could the same diagnosis, workflow and justification go to another company by changing only the name? If yes, find
+    the company evidence that should change the design, or admit the two companies need the same thing. Never invent differences.
+    A package may hold several connected components when one business objective and the evidence justify them. The one-to-three
+    proposal limit (decision 238) applies to the research stage and master document section 8 only. One demonstration is active
+    at a time.
+
+
+    **Timing (decision 223 clarified).** Studying, analyzing and planning packages for other companies is allowed now. Secfix
+    is the first active demonstration. Building a demonstration for another company waits for the Secfix milestone unless
+    Rahul explicitly approves a change. No application is drafted before then.
+
+
+    **Hypothetical demonstrations** are allowed when the problem cannot be verified from outside. Each one must: ground itself
+    in real company or vertical research; state the business hypothesis; cite supporting evidence; list assumptions; say what
+    cannot be verified; use synthetic or permitted public data; never present a simulation as company infrastructure or a
+    hypothetical result as a measured outcome; say what real validation inside the company needs; and mark what is demonstrated
+    versus proposed. Never claim a broken system, hours lost, a conversion gain, an integration or real customer records without
+    evidence. Record these in `company-research/<company>/demonstration/` as the Secfix precedent does.
+
+    '
+  .claude/docs/human-truth.md: '# Human truth rules
+
+
+    The hardest failure in this work is a confident, polished, wrong belief about what a buyer or hiring manager feels. GTM
+    engineering means placing yourself on both the buyer side and the seller side and reading how a real person actually reacts,
+    not assuming. This file is the rule that catches the failure.
+
+
+    ## Evidence tiers
+
+
+    Every claim about a person carries a label:
+
+
+    - **T1:** verbatim words from a real person, with source and date. Includes Rahul''s own calls, replies, DMs.
+
+    - **T2:** observed behavior: what they clicked, bought, complained about, hired for.
+
+    - **T3:** a practitioner''s secondhand claim (an article, a post, someone else''s write-up).
+
+    - **T4:** my inference or simulation.
+
+
+    A claim at T4 must say so. A playbook, post, or application cannot rest on T4 alone.
+
+
+    ## Two-seat rule
+
+
+    Before research, outreach copy, or a playbook, write a short read from both sides, each line tagged with its tier:
+
+
+    - **Buyer / hiring seat:** what their day looks like, what triggered the search, what they fear, what they''d do with
+    this (ignore, reply, forward).
+
+    - **Seller / candidate seat:** what they''re under pressure to prove, their constraints, what they need to believe to
+    act.
+
+
+    ## `simulate-perspectives` and any agent panel
+
+
+    Output from a simulated perspective, a cold-read agent, a buyer-seat or seller-seat reviewer is T4, always. It sharpens
+    a draft and catches unsupported claims. It cannot tell us what a real person feels. It ends with how to test the finding
+    against a real person.
+
+
+    Roles available when a task calls for one (built out as they''re actually used, not pre-scripted): Cold Reader, Buyer
+    Seat, Seller Seat, Evidence Auditor. Each runs isolated: blind to the others'' output and blind to this session''s context,
+    per the leak test confirmed 2026-09-28 (a fresh subagent inherits nothing unless it''s put directly in the prompt).
+
+
+    ## Rule
+
+
+    Never invent a quote, a result, or a persona. Unknown stays labeled unknown.
+
+    '
+personal_evidence:
+  confirmed:
+  - Rahul is based in India, recently graduated and reports no employment or internship experience.
+  - Coding is basic and mostly assistant-supported.
+  - Independent execution and explanation of the existing Secfix demonstration are not established by this pilot.
+  sources:
+  - .claude/docs/job-hunt.md
+  - Work/job-hunt/master_docs/secfix.md
+  limits:
+  - No degree qualification inferred. No new personal performance claim.
+execution_note: Execute this fixed prompt with these inputs; preserve missing evidence. Do not treat this rendered packet
+  as a completed outcome.

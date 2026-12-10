@@ -1,0 +1,19 @@
+{
+  "id": "attempt-000057",
+  "finished_at": "2026-12-01T01:15:22",
+  "status": "rejected",
+  "invocation": "Claude Code sub-agent (Sonnet 5.5) executed the rendered packet and wrote the response file",
+  "response": {
+    "original_path": "/home/rahulk/Work/Workspace/.machine/Building/secfix-agent-run/responses/buyer-roles-listed__usecase-detoxi-partnerships.yaml",
+    "snapshot": "response.snapshot",
+    "sha256": "80d350f72c78386d2fe7c0c79afa4d1553bf8ff80e28aa1023894a44e51568ac",
+    "bytes": 4035
+  },
+  "checks": {
+    "original_path": "/home/rahulk/Work/Workspace/Work/job-hunt/company-research/secfix/analysis/agent-run-1/ledger/attempt-000057/validation.original.json",
+    "snapshot": "checks.snapshot",
+    "sha256": "92f77a3b23fed9b5693590968cee1299ce931d6af58e6d679212684479c16d62",
+    "bytes": 4467
+  },
+  "request_sha256": "2b38602435867c33d8df3c71063d3a32656080febdfe4b93b926d766354a340a"
+}

@@ -1,0 +1,196 @@
+{
+ "query": "AI agents url:x.com/i/article min_faves:150",
+ "when": "2026-12-09T21:11:31",
+ "items": [
+  {
+   "url": "https://x.com/rakibalislamm/status/2129804564794884430",
+   "links": [
+    "https://x.com/rakibalislamm/status/2129804564794884430",
+    "https://x.com/rakibalislamm/status/2129804564794884430/analytics"
+   ],
+   "text": "Rakib\n@rakibalislamm\n\u00b7\nDec 7\n Article\nmy whole AI content business runs on two tools and 2h from my everyday time. \nThe two tools are Grok and Monid. and 2h time from me\nThe business pays $3,000 a mon",
+   "metrics": "38 replies, 113 reposts, 370 likes, 393 bookmarks, 55346 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/mayorxbt/status/2032082959797264800",
+   "links": [
+    "https://x.com/mayorxbt/status/2032082959797264800",
+    "https://x.com/mayorxbt/status/2032082959797264800/analytics"
+   ],
+   "text": "Mayor\n@mayorxbt\n\u00b7\nMar 12\n Article\nThe Only Free Resource List You Need to Build AI Agents\nTLDR;\n7 Books \u2014 from LLM basics to full agent engineering\n7 Papers \u2014 the blueprints every serious builder has ",
+   "metrics": "19 replies, 182 reposts, 1172 likes, 2498 bookmarks, 81186 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/beamnxw/status/2081022966645535079",
+   "links": [
+    "https://x.com/beamnxw/status/2081022966645535079",
+    "https://x.com/beamnxw/status/2081022966645535079/analytics"
+   ],
+   "text": "beamnxw ./\n@beamnxw\n\u00b7\nJul 25\n Article\nAgent Harness Engineering vs. Loop Engineering vs. Graph Engineering\nA practical guide to the three architecture layers people keep mixing together\n \nThe confusio",
+   "metrics": "86 replies, 699 reposts, 3577 likes, 9185 bookmarks, 1921277 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/HussainIbarra/status/2127428280307646572",
+   "links": [
+    "https://x.com/HussainIbarra/status/2127428280307646572",
+    "https://x.com/HussainIbarra/status/2127428280307646572/analytics"
+   ],
+   "text": "Hussain Ibarra\n@HussainIbarra\n\u00b7\nNov 30\n Article\nHow smart people will succeed in the next 10 years (do this to stay relevant)\nPrediction: as AI takes over more jobs, more people will be pushed into en",
+   "metrics": "170 replies, 1140 reposts, 5875 likes, 21328 bookmarks, 3019678 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/zodchiii/status/2034924354337714642",
+   "links": [
+    "https://x.com/zodchiii/status/2034924354337714642",
+    "https://x.com/zodchiii/status/2034924354337714642/analytics"
+   ],
+   "text": "darkzodchi\n@zodchiii\n\u00b7\nMar 20\n Article\nTop 50 Claude Skills & GitHub  Repos for AI \u2014 The Only List You  Need.\nI scanned 1,000+ repos and tested 200+ skills so you don't have to.\nHere are the 90 AI too",
+   "metrics": "132 replies, 1756 reposts, 10020 likes, 41433 bookmarks, 6971430 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/dair_ai/status/2124510548070895895",
+   "links": [
+    "https://x.com/dair_ai/status/2124510548070895895",
+    "https://x.com/dair_ai/status/2124510548070895895/analytics"
+   ],
+   "text": "DAIR.AI\n@dair_ai\n\u00b7\nNov 22\n Article\nTop AI Papers of the Week \n1. Self-Improvement Memory\n \nHarness optimization is usually studied with one fixed model and one fixed benchmark. When either changes, th",
+   "metrics": "25 replies, 82 reposts, 634 likes, 1085 bookmarks, 98496 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/akshay_pachaar/status/2036429137695613190",
+   "links": [
+    "https://x.com/akshay_pachaar/status/2036429137695613190",
+    "https://x.com/akshay_pachaar/status/2036429137695613190/analytics"
+   ],
+   "text": "Akshay \n@akshay_pachaar\n\u00b7\nMar 24\n Article\nHow to Build an OS for Your AI Workforce?\nA first-principles look at why managing a fleet of AI agents requires an OS layer, not a better framework, and what ",
+   "metrics": "19 replies, 69 reposts, 458 likes, 978 bookmarks, 113586 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/lukepierceops/status/2125727519991120372",
+   "links": [
+    "https://x.com/lukepierceops/status/2125727519991120372",
+    "https://x.com/lukepierceops/status/2125727519991120372/analytics"
+   ],
+   "text": "Luke Pierce\n@lukepierceops\n\u00b7\nNov 26\n Article\nThe Full Guide to Building an AI-Native Operating System\nIf your company does $2M to $50M a year, building an AI-native operating system is most likely the",
+   "metrics": "21 replies, 30 reposts, 346 likes, 990 bookmarks, 52743 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/ellen_in_sf/status/2032526928352260441",
+   "links": [
+    "https://x.com/ellen_in_sf/status/2032526928352260441",
+    "https://x.com/ellen_in_sf/status/2032526928352260441/analytics"
+   ],
+   "text": "ellen livia \u1bc5\n@ellen_in_sf\n\u00b7\nMar 14\n Article\nKarpathy\u2019s autoresearch Quickstart\nEarlier this week Andrej @karpathy released autoresearch.\nSo I tried something: running AI research with a single comman",
+   "metrics": "20 replies, 168 reposts, 1296 likes, 2446 bookmarks, 220416 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/eng_khairallah1/status/2037816689665147355",
+   "links": [
+    "https://x.com/eng_khairallah1/status/2037816689665147355",
+    "https://x.com/eng_khairallah1/status/2037816689665147355/analytics"
+   ],
+   "text": "Khairallah AL-Awady\n@eng_khairallah1\n\u00b7\nMar 28\n Article\nTop 60 Claude Skills, Workflows, and GitHub Repos for AI \u2014 The Complete List.\nI spent 100+ hours testing AI tools so you do not have to.\nSave thi",
+   "metrics": "91 replies, 445 reposts, 2671 likes, 10097 bookmarks, 1822847 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/addyosmani/status/2128026328871952420",
+   "links": [
+    "https://x.com/addyosmani/status/2128026328871952420",
+    "https://x.com/addyosmani/status/2128026328871952420/analytics"
+   ],
+   "text": "Addy Osmani\n@addyosmani\n\u00b7\nDec 2\n Article\nYour Ambition is your Agent's Bottleneck.\nThe 10-100x more ambitious version of your goals may be more achievable with today's models than you think. You may b",
+   "metrics": "700 replies, 3702 reposts, 18607 likes, 51790 bookmarks, 8346004 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/gregisenberg/status/2128546860163879229",
+   "links": [
+    "https://x.com/gregisenberg/status/2128546860163879229",
+    "https://x.com/gregisenberg/status/2128546860163879229/analytics"
+   ],
+   "text": "GREG ISENBERG\n@gregisenberg\n\u00b7\nDec 3\n Article\nHow to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)\nThe defacto guide for using AI agents and getting more out of 'em. Probably the m",
+   "metrics": "703 replies, 4427 reposts, 28967 likes, 111723 bookmarks, 11119014 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/heman10x/status/2128259171921588346",
+   "links": [
+    "https://x.com/heman10x/status/2128259171921588346",
+    "https://x.com/heman10x/status/2128259171921588346/analytics"
+   ],
+   "text": "Hemant\n@heman10x\n\u00b7\nDec 3\n Article\nLLM Inference 0 to 1: From GPU Memory to Production Serving\nThe economics of AI just flipped. In 2025, global spending on running models (inference) passed spending o",
+   "metrics": "9 replies, 47 reposts, 440 likes, 638 bookmarks, 22052 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/michael_dng/status/2129848309829521597",
+   "links": [
+    "https://x.com/michael_dng/status/2129848309829521597",
+    "https://x.com/michael_dng/status/2129848309829521597/analytics"
+   ],
+   "text": "Michael\n@michael_dng\n\u00b7\nDec 7\n Article\nThe Principles of Getting Attention\nYou've probably seen 1,000 posts teaching you how to go viral, how to get attention to your product\nEach post teaches you a di",
+   "metrics": "15 replies, 60 reposts, 376 likes, 1175 bookmarks, 100476 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/himanshutwtxs/status/2129478254096429392",
+   "links": [
+    "https://x.com/himanshutwtxs/status/2129478254096429392",
+    "https://x.com/himanshutwtxs/status/2129478254096429392/analytics"
+   ],
+   "text": "hims\n@himanshutwtxs\n\u00b7\nDec 6\n Article\nHow To Build A Knowledge Factory\nEvery company/organization runs on a knowledge of how work gets done. Current agents keep getting smarter but seem to fail to have",
+   "metrics": "4 replies, 19 reposts, 198 likes, 324 bookmarks, 9298 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/Haideedotxyz/status/2129962108108361989",
+   "links": [
+    "https://x.com/Haideedotxyz/status/2129962108108361989",
+    "https://x.com/Haideedotxyz/status/2129962108108361989/analytics"
+   ],
+   "text": "JustHaidee\n@Haideedotxyz\n\u00b7\nDec 7\n Article\n45+ Hackathons and Builder Opportunities to Join in December 2026\nDecember has plenty of opportunities for developers, designers, researchers, students, found",
+   "metrics": "9 replies, 18 reposts, 185 likes, 311 bookmarks, 7978 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/usenaive/status/2129281336078983485",
+   "links": [
+    "https://x.com/usenaive/status/2129281336078983485",
+    "https://x.com/usenaive/status/2129281336078983485/analytics"
+   ],
+   "text": "na\u00efve\n@usenaive\n\u00b7\nDec 5\n Article\n 2027 Guide: Fully Autonomous Companies Are Becoming Legal\nToday, we're publishing our read of the draft law that would let AI agents run entire companies in Delaware,",
+   "metrics": "43 replies, 75 reposts, 624 likes, 677 bookmarks, 278043 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/ryangrowthh/status/2129954818718576973",
+   "links": [
+    "https://x.com/ryangrowthh/status/2129954818718576973",
+    "https://x.com/ryangrowthh/status/2129954818718576973/analytics"
+   ],
+   "text": "Ryan\n@ryangrowthh\n\u00b7\nDec 7\n Article\n\ud835\udd4f (Twitter) Marketing 101: Winning the Timeline\nThe ultimate guide to \ud835\udd4f marketing in 2027: building brands, best practices, and getting the most out of the world's",
+   "metrics": "34 replies, 33 reposts, 283 likes, 423 bookmarks, 36717 views",
+   "card": null
+  },
+  {
+   "url": "https://x.com/soareso/status/2128816314965774731",
+   "links": [
+    "https://x.com/soareso/status/2128816314965774731",
+    "https://x.com/soareso/status/2128816314965774731/analytics"
+   ],
+   "text": "Soares \n@soareso\n\u00b7\nDec 4\n Article\nComo ficar muito bom com agentes de IA (resumo pr\u00e1tico em PT-BR)\nResumo adaptado do guia \"How to get dangerously good with AI agents\", publicado por Greg Isenberg (@g",
+   "metrics": "1 reply, 10 reposts, 186 likes, 236 bookmarks, 7365 views",
+   "card": null
+  }
+ ]
+}

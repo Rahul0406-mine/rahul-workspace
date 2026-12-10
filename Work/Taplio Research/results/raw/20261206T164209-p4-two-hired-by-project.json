@@ -1,0 +1,407 @@
+{
+ "id": "p4-two-hired-by-project",
+ "params": {
+  "query": "got hired as a GTM engineer because of a project I built",
+  "max_days_old": 365,
+  "lang": "en",
+  "limit": 20
+ },
+ "request_url": "https://api.taplio.com/v1/inspirations?query=got+hired+as+a+GTM+engineer+because+of+a+project+I+built&max_days_old=365&lang=en&limit=20",
+ "utc": "2026-12-06T16:42:09.808623+00:00",
+ "status": 200,
+ "response_headers": {
+  "Date": "Sun, 06 Dec 2026 16:42:15 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "49578",
+  "Connection": "close",
+  "CF-Ray": "a65cbe042b4dc5bc-SIN",
+  "CF-Cache-Status": "DYNAMIC",
+  "Accept-Ranges": "bytes",
+  "Cache-Control": "no-store",
+  "ETag": "W/\"c1aa-7DFyijDKjBJjkVY56wUbZ+W5lEE\"",
+  "Server": "cloudflare",
+  "Strict-Transport-Security": "max-age=31556926",
+  "Vary": "cookie,authorization, x-fh-requested-host, accept-encoding",
+  "alt-svc": "h3=\":443\"; ma=86400",
+  "x-cache": "MISS",
+  "x-cache-hits": "0",
+  "x-cloud-trace-context": "9eb9e61e172e284a87b20afa1ac1b590",
+  "x-country-code": "SG",
+  "x-request-id": "req_cYOodAnXW5M",
+  "x-served-by": "cache-sin-wsap440060-SIN",
+  "x-timer": "S1796575330.010030,VS0,VE5739",
+  "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6JEefpL%2BC2dEaUoLllaqkTZv%2FqdST3FmQhVot8LbkWOjo00cwCOu66ibeTGbVX0V0GT2YwQykwcIteyS1xImxBeTTdBKgMhwchOqq6E6rr0uLT3q6vmpwZEvnC%2B6t6edCw%3D%3D\"}]}",
+  "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+ },
+ "refresh_reason": null,
+ "response": {
+  "data": [
+   {
+    "content": "The founder's role has changed forever because of AI. \n\nBuilding a LinkedIn sales system used to take 6-12 months of trial and error. \n\nNow it only takes 60 days. Here's how to take advantage of the AI era as a founder or business owner:\n\nThe Old Way of building a content-led outbound system used to look something like this:\n\n(1) You tried creating content with AI and got generic slop. Still, you'd post it on LinkedIn and get ZERO qualified calls.\n\n(2) You hired an outbound agency that burned through your TAM because messages felt spammy, didn't sound like you, and just didn't work.\n\n(3) You looked at Clay funnels that feel like they required an engineering degree and thought, \"This won't work for my niche.\" So you bought all the tools separately and couldn't get them to work. Now you're stuck asking, \"Why do I need help when I can just buy the tools myself?\" Sure, you can. But you'll waste 6 months trying to piece them all together.\n\nThe New Way of content-led outbound:\n\n(1) A Founder-Led Sales Engineer captures your voice, builds content that converts, and creates workflows you actually own. Every day, they blend content expertise with GTM strategy to move prospects from skeptical to ready-to-buy.\n\n(2) They train you on proven LinkedIn structures, help you move from \"how-to\" to \"how-I\" content, and give you road-tested content that actually drives demand and converts into clients.\n\n(3) They deeply research your ICP and build AI-trained outbound systems based on your voice, offer, and intent signals. Not personalisation for personalisation's sake. Catching people at the right time who are ready to buy from you now.\n\nSo what does that mean for you as a founder?\n\nYou double down on done-accelerated-with-you:\n\nYou no longer need a monthly retainer to validate if LinkedIn works for you. All you need is a 60-day program to validate fast, then bring the system in-house so you own it 100%.\n\nAnd no increase in headcount means you can focus more on the things that actually matter: running your business, closing deals, and building a system that works without you.\n\nYou lean into AI, but keep the human element:\n\nLearn to use AI as leverage, not a replacement. The best systems have a mix of both:\n\n- AI handles content creation, outbound workflows, and lead capture at scale\n\n- Founders anchor truth, approve strategy, and stay in the process where it matters\n\nThis is exactly what we do at Atticus, and it's why our clients go from 3-4 calls/month to 5-7 calls every single week in just 60 days. \n\nIt's exactly what the founders who are winning with AI are doing, and it's why we've driven $125M+ in pipeline across 100+ founder-led brands.\n\nFollow me (Luke Shalom) for daily posts on LinkedIn demand generation.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7425549030421782528/",
+    "author": {
+     "name": "Luke Shalom",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/lukeshalom",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACSA434BD8bhqddkF_40oAKhyjjKYIhf2mg.jpg",
+     "followers_count": 75690
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 70,
+     "comments": 45,
+     "shares": 0
+    },
+    "published_at": "2026-02-06T14:40:48.882Z"
+   },
+   {
+    "content": "Big news: I'm the CEO now! \n\n5 months ago I left beehiiv. I was their first sales hire. Joined at $700K ARR, closed about $4M myself, and built the GTM team that helped take it past $35M.\n\nAnd for the last 2 years I've been running several other businesses with AI agents. Almost no team. All while working a full time, demanding startup sales job.\n\nThings started clicking for me when I made $75,000 producing a silly little podcast in ~1 hour per week. That was an \"ah hah\" moment for me. Sort of like... oh, I can actually permanently change my entire life by scaling everything with AI agents.\n\nA few things I've built since then:\n\n- An autonomous agent that books billionaire guests for Moneywise\n- Another one that books local advertisers for my media company\n- One that cuts, captions and posts podcast clips up to hundreds of times a week\n- An SEO agent that took a product from barely indexed in August to #2 on Google\n- A reads four inboxes and 30+ bots and briefs me every morning\n- One is my Chief of Staff. Its job is managing the other agents\n\nI'm not an engineer. I just got obsessed. \n\nThen a few months ago my buddy Nathan May called me and told me about a company called Creme Digital.\n\n6 years old, 7 figures, 200+ brand portfolio, including Fortune 500 media companies. They do for companies exactly what I'd been doing for myself, but at a way crazier scale.\n\n\"I want to buy this company, and I want you to be the CEO.\"\n\nIt feels good to be wanted. But at first I actually wasn't sure. I was living my best life. I host one of the most popular money podcasts in the world, I have 3 kids under 5. I can do whatever I want every day and still pay my bills.\n\nBut two things I couldn't shake:\n\n1. Creme Digital already has product market fit. They've been at it for years (successfully!) and have worked with some insane clients.\n2. Their need is growth. More clients, bigger clients. In a space that I have been living and breathing for years. And I just so happen to be really good at growth. \n3. Working with Nathan is exciting. We complement each other's strengths. For example, I am bald and he has hair. A perfect match.\n\nSo I said yes. \n\nI've actually been operating as CEO for 2 months already! And we closed our biggest deal in history 52 days after I started \ud83d\ude0f \n\nHere's what I believe: a 5 person team in 2025 can run like a 30 person team in 2026. The tools are already very good. The gap is adoption and skepticism. People don't think the tools are good enough because they haven't seen it done yet (I have, every day).\n\nThe companies that move in the next 12 months will look like they hired way more people than they did.\n\nEveryone else will spend 2027 catching up.\n\nAnd so what we're doing now is offering AI training, strategy, and implementation to companies who know they should be leaning into AI to scale but simply don't know how to.\n\nLearn more about the AI audit here: https://lnkd.in/et4sCcaR\n\nLet's frickin go  \ud83e\udee1",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7523383572230053888/",
+    "author": {
+     "name": "Daniel Berk \ud83d\udc1d",
+     "headline": "Taking over the newsletter galaxy @beehiiv.\n\nWant to build, grow, and monetize your newsletter with the best products and features available?\n\nDMs are open. \ud83e\udd1d",
+     "profile_url": "https://www.linkedin.com/in/danielberk",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA7J_KsB6LAy_KMV1PvRsXE_cWJfFpTqqpw.jpg",
+     "followers_count": 28641
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 272,
+     "comments": 203,
+     "shares": 5
+    },
+    "published_at": "2026-11-03T14:00:21.327Z"
+   },
+   {
+    "content": "I just got off a call with a founder at $3.5M ARR.\n\nPipeline is slow.\nSales team can't close without him.\nWorking 80-hour weeks.\n\n\"What am I doing wrong?\" he asked.\n\nMy answer surprised him:\n\n\"\ud835\udc0d\ud835\udc28\ud835\udc2d\ud835\udc21\ud835\udc22\ud835\udc27\ud835\udc20. \ud835\udc18\ud835\udc28\ud835\udc2e'\ud835\udc2b\ud835\udc1e \ud835\udc1d\ud835\udc28\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc1e\ud835\udc2f\ud835\udc1e\ud835\udc2b\ud835\udc32\ud835\udc2d\ud835\udc21\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc2d\ud835\udc21\ud835\udc1a\ud835\udc2d \ud835\udc06\ud835\udc0e\ud835\udc13 \ud835\udc32\ud835\udc28\ud835\udc2e \ud835\udc21\ud835\udc1e\ud835\udc2b\ud835\udc1e. \n\ud835\udc13\ud835\udc21\ud835\udc1a\ud835\udc2d'\ud835\udc2c \ud835\udc2d\ud835\udc21\ud835\udc1e \ud835\udc29\ud835\udc2b\ud835\udc28\ud835\udc1b\ud835\udc25\ud835\udc1e\ud835\udc26.\"\n\nHere's what I mean:\n\nThe GTM playbook from 0 \u2192 $2M is completely different from $2M \u2192 $15M.\n\nAnd most founders don't realize this until they're stuck.\n\n\ud835\udfce \u2192 $\ud835\udfd0\ud835\udc0c \ud835\udc29\ud835\udc25\ud835\udc1a\ud835\udc32\ud835\udc1b\ud835\udc28\ud835\udc28\ud835\udc24:\n\u2192 Founder closes everything personally\n\u2192 Outbound to anyone who responds\n\u2192 Move fast, break things\n\u2192 Founder is the brand\n\u2192 Hire agencies as Band-Aids\n\nThis works. Until it doesn't.\n\n\ud835\udc00\ud835\udc2d $\ud835\udfd0\ud835\udc0c, \ud835\udc2d\ud835\udc21\ud835\udc22\ud835\udc2c \ud835\udc29\ud835\udc25\ud835\udc1a\ud835\udc32\ud835\udc1b\ud835\udc28\ud835\udc28\ud835\udc24 \ud835\udc1b\ud835\udc1e\ud835\udc1c\ud835\udc28\ud835\udc26\ud835\udc1e\ud835\udc2c \ud835\udc32\ud835\udc28\ud835\udc2e\ud835\udc2b \ud835\udc1c\ud835\udc1e\ud835\udc22\ud835\udc25\ud835\udc22\ud835\udc27\ud835\udc20:\n\u2717 You can't clone yourself to close more deals\n\u2717 Your \"hustle\" outbound stops working at scale\n\u2717 Moving fast now means breaking things that matter\n\u2717 Founder burnout is real\n\u2717 7 agencies, zero coordination, nothing compounds\n\n\ud835\udc13\ud835\udc21\ud835\udc1e $\ud835\udfd0\ud835\udc0c \u2192 $\ud835\udfcf\ud835\udfd3\ud835\udc0c \ud835\udc29\ud835\udc25\ud835\udc1a\ud835\udc32\ud835\udc1b\ud835\udc28\ud835\udc28\ud835\udc24 \ud835\udc2b\ud835\udc1e\ud835\udc2a\ud835\udc2e\ud835\udc22\ud835\udc2b\ud835\udc1e\ud835\udc2c \ud835\udc1a \ud835\udc1c\ud835\udc28\ud835\udc26\ud835\udc29\ud835\udc25\ud835\udc1e\ud835\udc2d\ud835\udc1e \ud835\udc12\ud835\udc18\ud835\udc12\ud835\udc13\ud835\udc04\ud835\udc0c \ud835\udc11\ud835\udc04\ud835\udc16\ud835\udc11\ud835\udc08\ud835\udc13\ud835\udc04:\n\n\u2713 Sales process that works without you\n\u2713 Outbound driven by signals, not volume\n\u2713 Systems that compound, not Band-Aids\n\u2713 Founder as strategic voice, not bottleneck\u00a0\u00a0\n\u2713 ONE partner who owns the integrated system\n\nThis is where 90% of companies die.\n\nThey keep doing more of what worked before.\n\nMore cold emails. (Kills deliverability)\nMore agencies. (Creates chaos)\nMore tactics. (Nothing compounds)\nMore hours. (Founder burns out)\n\nWhat they actually need:\n\nLESS tactics, MORE systems.\nLESS vendors, MORE integration.\nLESS hustle, MORE automation.\nLESS founder hero mode, MORE scalable processes.\n\n\ud835\udc13\ud835\udc21\ud835\udc22\ud835\udc2c \ud835\udc22\ud835\udc2c \ud835\udc2d\ud835\udc21\ud835\udc1e \ud835\udc0e\ud835\udc27\ud835\udc1e\ud835\udc06\ud835\udc13\ud835\udc0c \ud835\udc26\ud835\udc28\ud835\udc1d\ud835\udc1e\ud835\udc25.\n\nWe don't give you more tactics.\nWe engineer the system that takes you from $2M plateau to $15M+ predictable growth.\n\n\ud835\udc0e\ud835\udc27\ud835\udc1e \ud835\udc29\ud835\udc1a\ud835\udc2b\ud835\udc2d\ud835\udc27\ud835\udc1e\ud835\udc2b \ud835\udc30\ud835\udc21\ud835\udc28 \ud835\udc28\ud835\udc30\ud835\udc27\ud835\udc2c:\n\u2192 Product Marketing (positioning for enterprise)\n\u2192 GTM Engineering (signals + automation)\n\u2192 Founder Content (authority that drives inbound)\n\u2192 AI Automation (compounds monthly)\n\nNot 7 disconnected agencies.\nNot tactics that worked in 2019.\nNot \"we'll get you leads\" promises.\n\nA system that scales without breaking.\n\nBecause what got you here won't get you there.\n\n---\n\n\ud835\udc02\ud835\udc32\ud835\udc1b\ud835\udc1e\ud835\udc2b\ud835\udc2c\ud835\udc1e\ud835\udc1c\ud835\udc2e\ud835\udc2b\ud835\udc22\ud835\udc2d\ud835\udc32 & \ud835\udc03\ud835\udc1e\ud835\udc2f\ud835\udc13\ud835\udc28\ud835\udc28\ud835\udc25\ud835\udc2c \ud835\udc1f\ud835\udc28\ud835\udc2e\ud835\udc27\ud835\udc1d\ud835\udc1e\ud835\udc2b\ud835\udc2c: We've executed this transition 8 times. The playbook exists.\n\n Like and repost this post, if you think it can help someone.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7419275155270619136/",
+    "author": {
+     "name": "Sachin Jha",
+     "headline": "Founder OneGTMLab | We Engineer GTM Systems That Scale | Product Marketing, AI GTM Engineering, and Founder-Led Growth Expert | Top 100 Product Marketing Influencers",
+     "profile_url": "https://www.linkedin.com/in/jha-sachin",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAjdMpcB6eGUyrM8R_NZIlpczHbmcOp1L_8.jpg",
+     "followers_count": 11011
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 71,
+     "comments": 25,
+     "shares": 0
+    },
+    "published_at": "2026-01-20T07:10:40.483Z"
+   },
+   {
+    "content": "I spent 4 weeks interviewing 20+ of the top 1% GTM Engineers\u2026\n\nAnd I asked them the questions nobody talks about publicly:\n\nHow to break into the GTME space?\nWhat do you do as a GTME on a daily basis?\nWhat tools do you need to master to become a killer GTME?\nWhat education or courses do you recommend for aspiring GTMEs?\nHow long does it take to go from \u201cWhat\u2019s GTME?\u201d to becoming great at GTM Engineering?\n\nThe answers were gold\u2026\n\nBecause we got to interview the likes of: \n\nJaveria Shah - Clay GTM World Cup Champion 2025 \ud83c\udfc6. Had her face featured on Times Square for winning Clay\u2019s GTME of the year award for 2025. Needs no intro.\nUmer Ishaq who solo-managed the GTME at HeyReach.io as they scaled all the way to $9m+ ARR\nMuhammad Taimoor Ali - used to manage >$20k MRR in service fullfillment for C17 Labs under Enzo Carasso \ud83e\uddf2, just started his own agency.\nPrabesh Khanal \ud83c\uddf3\ud83c\uddf5 - one of the first GTME hires by Penn Frank \u2699\ufe0f & Felix Frank \u2699\ufe0fat StackOptimise \u2699\ufe0f as they scaled past $1m ARR in under a year.\nKhaydien Anderson - one of the most talented GTMEs I ever had the pleasure to work with - the one I trust to build most of our Clay tables over at B2B Boosted\nSaad Zia ul Mazhry who learned things first-hand from Kellen Casebeer who popularised the term \u201cmessage-market fit\u201d.\nMoaaz Mazhry - one of the best at using Make, N8N as well as Clay for GTM engineering.\nEishan D. who spilled the beans on why CRM & RevOps is a better use case that cold email outreach for Clay.\nHafsa Khalid - a killer B2B cold outreach copywriter,\nSameer Malla Thakuri - the best GTME that Prabesh Khanal \ud83c\uddf3\ud83c\uddf5 has ever seen.\nNayab Osaf - one of my fav Clay educators on Linkedin. Yes, I save 1 of 3 of her Linkedin posts. And I promise you that Nayab didn\u2019t pay me (yet) to say this lol.\n\nAnd now, I packaged them all into 1 place: \n\n(WITH my free 3+ hour Clay crash course included)\n\n\u2022 Interviews with 20+ top GTMEs (tagged)\n\u2022 How they got started (most weren't \"technical\")\n\u2022 Their biggest\u00a0learning mistakes\n\u2022 What \u201cshiny objects\u201d to avoid & which free education to trust\n\u2022 And real advice for breaking into the space\n\nTHESE are the kinds of resources I wish existed 2 years ago when I was getting into the space.\n\nSo\u2026\n\nIf you're an aspiring GTME, comment \"START\" \n\nAnd I'll send you the video swipe file PLUS my free 3-hour Clay crash course to kick things off.\n\nPS\n\nAnd if you're one of the GTMEs I interviewed\u2026\n\nTag 1 person in the comments who deserves free access to Unlock Clay. I'll make it happen.\nOh, and if you repost this post, I will enter you into a giveaway for a free Unlock Clay course.\nLet\u2019s go!",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7424853944499240960/",
+    "author": {
+     "name": "\u2600\ufe0f Tim Yakubson",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/timyakubson",
+     "image": "https://media.licdn.com/dms/image/D4E03AQEwF1VNjuh7LA/profile-displayphoto-shrink_800_800/0/1685217563899?e=1726704000&v=beta&t=pjIICQCFVZtC0tpBgFiQYZWM5me0LGtyTkocWhMAebw",
+     "followers_count": 20072
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 131,
+     "comments": 290,
+     "shares": 17
+    },
+    "published_at": "2026-02-04T16:38:47.484Z"
+   },
+   {
+    "content": "I got laid off from Salesforce.\n\nNot because I was bad at my job.\n\nBecause my job couldn't contain what I actually do.\n\nI spent 15+ years being \"ish.\"\n\nTech-ish. Sales-ish. Engineering-ish. Leader-ish.\n\nSolutions Engineers don't get a clean label.\n\nToo technical for the sales floor. Too commercial for the dev team. Too strategic for the doers. Too hands-on for the strategists.\n\nAnd for years? That haunted me.\n\nEvery reorg. Every layoff. Every \"we're going in a different direction.\"\n\nI thought \"ish\" was the reason I kept getting cut.\n\nUntil I sat across from a VP who couldn't explain what his own team needed.\n\nHe couldn't. But I could.\n\nIn his language. In engineering's language. In the CFO's language. In the customer's language.\n\n\"Ish\" was never the problem. It was the whole point.\n\nAnd \"ish\" has receipts:\n\n6x MVP. 2x President's Club \u2014 as an SE who never carried a quota. 3 M&As \u2014 where most get cut, I got kept. 2 IPOs \u2014 built the plane while flying it. Twice. Salesforce. UiPath. Tableau. Informatica. MicroStrategy.\n\nNot in spite of being \"ish.\" BECAUSE of it.\n\nThe people who close the unclosable deal. Who save the implementation. Who make the demo feel like a conversation.\n\nThey're all \"ish.\"\n\nThey don't fit in one box because they ARE the bridge between the boxes.\n\nBut most \"ish\" people can't articulate their own value.\n\nThey translate everyone else's story. Except their own.\n\nThey crush the demo. Then fumble the interview.\n\nThey rescue the deal. Then undersell themselves in comp.\n\nThat's not a skills problem. That's a story problem.\n\nAnd it's the one I was built to solve.\n\nDM me \"ISH\" if you're ready to tell yours.\n\nI've been on the other side of the hiring table. Hundreds of interviews. Dozens of hires. 15+ years.\n\nI know what makes someone unforgettable in that room.\n\nIt's not your resume. It's your ISH.\n\nDM me \"ISH\" and I'll show you how to turn your biggest career identity crisis into your most powerful positioning.\n\nNo fluff. No scripts. Just the story that makes them say, \"When can you start?\"\n\n\u267b\ufe0f Repost for every SE, SA, SC, and GTM hybrid who's been \"too something\" for both sides.\n\nLife Begins at 35, 45, 55... NOW!\n\nMabuhay. Mahalo. Namaste. \ud83d\ude4f",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7425511332650594304/",
+    "author": {
+     "name": "Jerry Valerio \u2014 CHPC, MBA, PMP",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/jerryvalerio",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAABalnkBDrcP4sHt7-3KuYykzDNjUav9dBQ.jpg",
+     "followers_count": 13273
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 51,
+     "comments": 13,
+     "shares": 2
+    },
+    "published_at": "2026-02-06T12:11:01.033Z"
+   },
+   {
+    "content": "Here's the thing about being in the Clay Cup:  it made me pretty damn bullish.\n\nHere's the writing on the wall people are missing:\n\n1) Clay just had a huge Q2: multiple 7-figure deals signed\n2) They shipped CLI and API access\n3) Launched Workflows (genuinely great) and a stack of other releases\n\nThey basically created the job title \"GTM Engineer\", thousands of open roles for it globally right now, and growing\n\nSo we're building on that.\n\nI've run an agency for 4 years. We got really good at sending emails. \n\nNow we're adding managed Clay builds to what we offer. Why? Because the demand for GTM engineering is real, the data backs it, and we're already doing the hardest version of this work for serious companies.\n\nIf this goes the way I think it does, we hire 50+ GTM Engineers, all trained to build agentic, governed workflows using Claude and Codex as the reasoning layer, Clay as the execution layer. \n\nThat combination, not another point solution bolted together with duct tape is where this is headed.\n\nStake in the ground: no matter how many Clay alternatives show up, I'm doubling down on the work we do in Clay. You don't bet against a unicorn that keeps growing more magical horns.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7490456424465133568/",
+    "author": {
+     "name": "Josh Whitfield",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/joshwhitfieldai",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAY28EkBfhOKuHWxSy_ogLR7feweOFjJpks.jpg",
+     "followers_count": 14528
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 66,
+     "comments": 18,
+     "shares": 0
+    },
+    "published_at": "2026-08-04T17:19:37.543Z"
+   },
+   {
+    "content": "I do the hiring at Frontal AI, and my team got smaller.\n\u00a0\nWe went from 4 designers to 1. AI took over the coordination around the design work, the briefing, the handoffs, the status updates and the chasing.\n\u00a0\nWith a smaller team, every hire carries more of the work, and Ben Horowitz's The Hard Thing About Hard Things is exactly about that.\n\u00a0\nHe wrote it in 2014 about the calls a CEO dreads, like layoffs and firing an executive.\n\u00a0\nHe ran Loudcloud, later renamed Opsware, from 1999 to 2007. The company went public at $6 a share in March 2001, fell to 35 cents in September 2002, and sold to HP for $14.25 a share in 2007.\n\u00a0\nThe book is about the calls he made between the IPO and the sale to HP.\n\u00a0\nThree rounds of layoffs, 400 people in total by his count, and he says he handled the first one badly.\n\u00a0\nSelling the only business they had, running other companies' websites, to the IT services company EDS for $63.5M, and keeping the software that ran those websites.\n\u00a0\nTurning down his team's shortcuts, like a lighter product for smaller customers, and spending nine months fixing the product they had after a competitor, BladeLogic, started beating them in big deals.\n\u00a0\nHe also hired Mark Cranney as head of sales in 2004, though some of the other interviewers found Cranney \"standoffish.\"\n\u00a0\nIn his interview with Horowitz, Cranney only wanted to talk about how to win deals. Horowitz says sales grew more than tenfold during Cranney's time there.\n\u00a0\nHorowitz's hiring rule is to \"hire for strength rather than lack of weakness.\" \n\u00a0\nHe wrote that when a group picks an executive by consensus, it almost always drifts to the candidate with the fewest weaknesses.\n\u00a0\nIn the book that's advice for hiring executives. On a smaller team, it's the rule for every hire.\n\u00a0\nIn October 2026, Horowitz co-wrote a piece for his venture firm, a16z, saying the shift AI brings \"will make great people more valuable, not less.\"\n\u00a0\nThat matches what we all see in GTM. \n\u00a0\nAverage GTM engineers will get replaced by AI agents, and the best ones will get paid far more because they do the work of ten people.\n\u00a0\nIf your team had half the seats next year, what's the one strength you'd hire for?\n\u00a0\nI'm breaking down one business book at a time. Follow for the next one.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532421762198736896/",
+    "author": {
+     "name": "Alex Vacca",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/alex-vacca",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABcwGZ0BPKyEbC2o13Qq7MhrAaZaSOhz9HU.jpg",
+     "followers_count": 72868
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 132,
+     "comments": 96,
+     "shares": 6
+    },
+    "published_at": "2026-11-28T12:34:53.737Z"
+   },
+   {
+    "content": "You can win the money game and still feel lost.\n\nNobody warns you about that part.\n\nI've sat across from people who did everything right. \n\nIncome up. Portfolio up. Debt gone. \n\nAnd something still felt unfinished.\n\nIt's not a failure. \n\nIt's a question nobody made them answer: what is all of this actually for?\n\nThe signs are easy to miss because they don't look like problems:\n\n\u2192 A full calendar that somehow feels empty\n\u2192 A portfolio that performs but doesn't satisfy\n\u2192 Choices that pencil out but don't sit right\n\nNone of that means the plan is broken. \n\nIt means the plan and the person haven't been checked against each other in a while.\n\nMoney doesn't need a destination. It needs a direction.\n\nWhat direction is yours actually pointed in right now?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495105942477369344/",
+    "author": {
+     "name": "Hugh Meyer,  MBA",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/hughmeyer",
+     "image": "https://media.licdn.com/dms/image/D5603AQF8JWNSexnsiw/profile-displayphoto-shrink_800_800/0/1687280527768?e=1715212800&v=beta&t=z3Z8VKzoyJOAgK8bY2QusMtoEs22iNRmympJ8v45oOM",
+     "followers_count": 18820
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 55,
+     "comments": 1,
+     "shares": 0
+    },
+    "published_at": "2026-08-17T13:15:09.021Z"
+   },
+   {
+    "content": "A little birdie told me I don't post as much as I used to \ud83d\ude33\n\nThey don't see me on the feed 3-4 times a day like they used to \ud83e\udee3\n\nSome of y'all think I fell off \ud83d\ude0f\n\nHere's what nobody's saying: I didn't fall off. I fell IN \u2014 into the work.\n\nLikes never built a training center. Comments never closed on a building. Validation never trained a single welder.\n\nSo while y'all were checking the feed, I was checking blueprints.\n\nNext week I close on our building in Philadelphia for the JARC Training andDVIRC Philly Training Center \u2014 free CNC and welding training for a community the system already wrote off.\n\nAnd pause \u2014 because I don't do quiet announcements: we're partnering with Tiger WoodsTGR Foundation Learning Labs to bring CNC exposure and certs into their K-12 pipeline. Starting in#Philly. #Atlanta's next. Then #Anaheim. Then wherever the need is loudest.\n\nThat's not a redemption story. That's infrastructure.\n\nSummer break is over. I'm rolling nonstop from here to the end of the year \u2014 building, training, placing. I'm popping into Community College of Philadelphia to see my manRon Sizer and this viral coolantOmegacool. Then at the end of the week it's off to #Charlotte to sit down withOkuma America Corporation and check outRowan-Cabarrus Community College.\n\nLikes are cool. But nothing beats actually doing the work.\n\nGenius is equally distributed. Opportunity is not \u2014 yet.\n\nLet's build.\n\n#NAMR #ManufacturingRenaissance #CourageGap #NewCollarLeadership #SecondChanceHiring #StopBleedingTalent",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495145999473012736/",
+    "author": {
+     "name": "Andrew Crowe",
+     "headline": "\u201cGenius is equally distributed. Opportunity is not.\u201d\n\n    This saying, as grim as it is true, is also one Andrew \u201cThe MFG\u201d Crowe has used as the foundation for a stage engineered to show today\u2019s children that their cultural background, the color of their skin, and the mistakes made in their past don\u2019t define who they are and that a successful career they can be proud of is within their reach in the field of manufacturing. With his emotionally charged and educational speeches he\u2019s helped fill crucial positions in manufacturing facilities across the United States, as well as piqued interests in the next generation of job seekers and empowering men and women in blue collar positions all over the country.\n\n    This same thought-provoking commentary caught the attention of some of the biggest names in the industry, earning him sponsorships and support from companies like Mastercam, FactoryFix, Edge Factor, Mavens of Manufacturing and The Culture Locker, just to name a few.  From there the voice of The New American Manufacturing Renaissance was given an image and appearances in various TV and web based shows such as The Manufacturing Happy Hour, Flex and Friends, Making Chips, and Project MFG, a show funded by The Department of Defense where he is both a judge and host. To date, Drew has been a keynote speaker at numerous conferences, commencements and addresses, voted one of the Top People in Aerospace and Aviation, and been featured in Forbes magazine where he discussed in detail his ideals as well as his American Manufacturing Renaissance Tour which is coming to Detroit later this month. Spots are available if you\u2019d like to see him speak at an event near you. \n\nBooking & Information : www.calendly.com/themfg",
+     "profile_url": "https://www.linkedin.com/in/expertandrewcrowe",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABgFEIwB1paQRpKYH2RG3Rv0hM1NioSs9os.jpg",
+     "followers_count": 12655
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 76,
+     "comments": 32,
+     "shares": 0
+    },
+    "published_at": "2026-08-17T15:54:19.353Z"
+   },
+   {
+    "content": "Philanthropy lost its meaning.\n\nBecause money stole the story.\n\nThe word \ud835\ude65\ud835\ude5d\ud835\ude5e\ud835\ude61\ud835\ude56\ud835\ude63\ud835\ude69\ud835\ude5d\ud835\ude67\ud835\ude64\ud835\ude65\ud835\ude6e means love (\ud835\ude65\ud835\ude5d\ud835\ude5e\ud835\ude61) of humanity (\ud835\ude56\ud835\ude63\ud835\ude69\ud835\ude5d\ud835\ude67\ud835\ude64\ud835\ude65\ud835\ude64\ud835\ude68). Not love of grantmaking. And people in many \u2018poorer\u2019 Global South countries give more than \u2018rich\u2019 Global North nations.\n\nJust look at the World Giving Index. \u2935\n\n\ud83c\uddee\ud83c\udde9 Indonesia tops the list seven straight years.\n\u21b3 Based on donating, volunteering, and helping strangers.\n\nLow & mid-income countries are half the top 20:\n\ud83c\uddf0\ud83c\uddea Kenya\n\ud83c\uddf1\ud83c\uddf7 Liberia\n\ud83c\uddf3\ud83c\uddec Nigeria\n\ud83c\uddec\ud83c\uddf3 Guinea\n\ud83c\uddfa\ud83c\udde6 Ukraine\n\ud83c\uddf9\ud83c\udded Thailand\n\ud83c\uddf2\ud83c\uddfe Malaysia\n\ud83c\uddf2\ud83c\uddf2 Myanmar\n\ud83c\uddec\ud83c\uddf2 The Gambia\n\nAfrica also boasts in the top 45:\n\ud83c\uddf1\ud83c\uddfe Libya\n\ud83c\uddf9\ud83c\udde9 Chad\n\ud83c\uddec\ud83c\udded Ghana\n\ud83c\uddea\ud83c\uddf9 Ethiopia\n\ud83c\uddf8\ud83c\uddf3 Senegal\n\ud83c\uddf8\ud83c\uddf1 Sierra Leone\n\n\ud83c\uddfa\ud83c\uddf8 Yet, USA is the sole \u2018Western power\u2019 in the top 10.\n\n\ud83c\uddea\ud83c\uddfa Europe has only three in the top 15, fewer than Africa.\n\n\ud83c\uddec\ud83c\udde7 The UK ranks just 22nd most generous (and trending downward).\n\n\ud83d\udc4d\ud83c\udffe Across the globe, immigrants are more likely to give than nationals.\n\nWhy does this matter?\n\nOnce again, we must shatter the illusion of Global South donor dependency.\n\n\u201cSixteen years in the field have shown me that actual philanthropists \u2026 are much more prevalent among the regular population and are only rarely found inside the field\u2019s formal institutions,\u201d says Edgar Villanueva.\n\nIn other words, many of us already practice real \ud835\ude31\ud835\ude29\ud835\ude2a\ud835\ude2d-\ud835\ude22\ud835\ude2f\ud835\ude35\ud835\ude29\ud835\ude33\ud835\ude30\ud835\ude31\ud835\ude30\ud835\ude34.\n\nHelping out a stranger.\nSending remittances.\nDonating small gifts.\nVolunteering time.\n\nAll #philanthropy.\n\nBecause generosity isn\u2019t a VIP club.\nCash isn\u2019t the only ticket in.\n\nSo if we monetize the story of giving, we bankrupt its very soul.\n\n\ud83d\udcaa\ud83c\udffd\ud83d\udc9b",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495370159272960000/",
+    "author": {
+     "name": "Kevin L. Brown",
+     "headline": "Building nonprofit & foundation brands to maximize funding & advance social justice | CEO at MIGHTY ALLY | Acumen Fellow | \ud83d\udcaa\ud83c\udffd\ud83d\udc9b",
+     "profile_url": "https://www.linkedin.com/in/kevinlbrown",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAACDvxUBsIRc8eiGFJO8JsOdcZk4kFcsMt0.jpg",
+     "followers_count": 14297
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 411,
+     "comments": 42,
+     "shares": 0
+    },
+    "published_at": "2026-08-18T06:45:03.214Z"
+   },
+   {
+    "content": "It has been a little quieter on my side for the last two weeks, and there is a reason for that.\n\nAbout 16 years ago, I founded my first MedTech startup.\n\nThe product was approved, the regulatory side was in place, and on paper, many things looked right.\n\nBut in the end, it still wasn\u2019t enough.\n\nThat experience taught me something I have carried with me ever since: getting a medical device approved is only one part of it. Building a company around it that actually works and can grow is a completely different challenge.\n\nThere are many things I wish I had known back then.\n\nFor the past few months, Felix Lenhard and I have been working on a project that connects very closely to that experience.\n\nThe idea is to give MedTech startups the kind of practical support I wish I had when I started my first company.\n\nWe are almost ready to share more.\n\nAnd Felix and I are definitely not the only ones involved, so keep an eye on a few other profiles over the next days as well. \ud83d\udc40\n\nMore soon.\n\nSean Smith HATEM RABEH, MD, MSc ing Jose Bohorquez, PhD Leonard (Leo) Eisner\nKarandeep Singh Badwal Bastian Krapinger-Ruether Markus Mueller Manuel Rainer Lukas Poterpin Marjetka Kralj Kun\u010di\u010d Mike B. W. Monir El Azzouzi Srividya Narayanan MS,CQSP Mojca Fir Nikhil Khadabadi, MD Karsten Litschel Christina Sommer Georg Digel Monica Huonder\nHarald Dotterweich Angelina Lisandrelli Bernhard Fabian\nUros Tacar Christian Martin Sist",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495374176837525505/",
+    "author": {
+     "name": "Tibor Zechmeister",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/tibor-zechmeister",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAABiMuZsBS7xyy0kAmIDK0tGjM-io-dCWOk4.jpg",
+     "followers_count": 5527
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 98,
+     "comments": 32,
+     "shares": 0
+    },
+    "published_at": "2026-08-18T07:01:01.076Z"
+   },
+   {
+    "content": "I created this cool Mentos ad with Seedacne 2.5!\n\nMy idea was simple \u2013 a man who sits in his office and the air conditioner is not working.\n\nThe man is suffering, the atmosphere is so hot.\n\nSo he pulls out a single Mentos Mint, throw it on the floor, and the entire environment transform into ice! \n\nCool, right?\n\nIt was all thanks to Kolbo.AI!\n\nI created the image in Nano Banana 2, then build a VERY long and detailed in GPT, and after that, entered the image and the prompt into Seedance 2.5!\nIt was fun and creative at the same time!\n\nSo\u2026\n\nImage:\n\u2192 Nano Banana 2\n\nPrompt / Storyboard:\n\u2192 ChatGPT\n\nVideo:\n\u2192 Seedance 2.5\n\nPlatform:\n\u2192 Kolbo\n\nWhat did you think?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495397053649354752/",
+    "author": {
+     "name": "Nati Zaretsky",
+     "headline": "Hi, I'm Nati Zaretsky! I've always loved Animation, and when I found 3D, it was like a dream come true. I live by the Disney\u2019s motto: \"If you can dream it, you can do it.\" My passion for Animation began when I was young, and discovering 3D let me mix classic art with cool new technology.\n\n\ud83c\udf1f 3D Art: Making Imagination Real \ud83c\udf1f\n\nI've learned a lot working as a 3D artist. The key is passion and always learning new things. I've been lucky to know many creative people, turning ideas into amazing art. I think 3D art is always changing, and it's important to stay up-to-date with new tools and ways of working. This helps me be a better artist, and I love sharing what I know with others.\n\n\u270d\ufe0f Writing About My Passions: Movies, Fun, Growing, and 3D \u270d\ufe0f\n\nI also enjoy writing on Linkedin about the things I love: Movies, Entertainment, Personal Growth, and 3D art. My posts are a mix of interesting facts, personal stories, and helpful tips for other artists who want to get better. If you want to follow my journey in the world of 3D art or just want to hear a new point of view on being creative, hit the \ud83d\udd14 icon to stay updated with my latest thoughts.\n\nI always say that Animation is one of the best ways to tell a story, and some of the greatest movies of all times are animation movies.\nLet's go on this exciting adventure together and see what amazing things we can create with 3D arts.",
+     "profile_url": "https://www.linkedin.com/in/nati-zaretsky",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAACyjl2UBkdPtQZuwTgi9HAFy45trmC0Nn00.jpg",
+     "followers_count": 44867
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 78,
+     "comments": 59,
+     "shares": 0
+    },
+    "published_at": "2026-08-18T08:31:55.333Z"
+   },
+   {
+    "content": "CEOs of Supercell, Peak, Loom Games, Superplay, and Dream have two things in common. They've all exited. And Affan Butt was on their side when they did it. \u2028\u2028\n\n5 things I learned from Affan, co-founder of an investment bankAream & Co., whose company has done 110 deals in gaming worth north of $40 billion.\n\u2028\n1. \ud835\udc13\ud835\udc21\ud835\udc1e \ud835\udc1d\ud835\udc1e\ud835\udc1a\ud835\udc25 \ud835\udc2c\ud835\udc2d\ud835\udc1a\ud835\udc2b\ud835\udc2d\ud835\udc2c \ud835\udc32\ud835\udc1e\ud835\udc1a\ud835\udc2b\ud835\udc2c \ud835\udc1b\ud835\udc1e\ud835\udc1f\ud835\udc28\ud835\udc2b\ud835\udc1e \ud835\udc2d\ud835\udc21\ud835\udc1e \ud835\udc1d\ud835\udc1e\ud835\udc1a\ud835\udc25. Affan cold-messaged Supercell's Ilkka Paananen on LinkedIn and flew to Helsinki to pitch nothing. Just hang out for a day. Clash had not shipped yet. Yet the relationship was already formed.\u2028\u2028\n\n2. \ud835\udc01\ud835\udc1a\ud835\udc27\ud835\udc24\ud835\udc1e\ud835\udc2b\ud835\udc2c \ud835\udc1d\ud835\udc28 \ud835\udc27\ud835\udc28\ud835\udc2d \ud835\udc1c\ud835\udc2b\ud835\udc1e\ud835\udc1a\ud835\udc2d\ud835\udc1e \ud835\udc05\ud835\udc0e\ud835\udc0c\ud835\udc0e. It is the game and the team that create the real FOMO. What the banker adds is proof that something will actually happen. Buyers need that assurance to start the process.\u2028\u2028\n\n3. \ud835\udc00 \"\ud835\udc27\ud835\udc28\" \ud835\udc1f\ud835\udc2b\ud835\udc28\ud835\udc26 \ud835\udc1a \ud835\udc1b\ud835\udc2e\ud835\udc32\ud835\udc1e\ud835\udc2b \ud835\udc22\ud835\udc2c \ud835\udc27\ud835\udc1e\ud835\udc2f\ud835\udc1e\ud835\udc2b \ud835\udc1f\ud835\udc2b\ud835\udc1e\ud835\udc1e. Every pass is added to the buyer's database. Next time, the bar will be higher. Some founders are thinking about just testing the market. Don't. When you decide to sell, do it properly. \u2028\u2028\n\n4. The market was red hot. The offers were on the table. The founders wanted to focus on building. They didn't take secondaries either. Market turned. Deals went away. And you don't know if they will ever resurface. \ud835\udc13\ud835\udc21\ud835\udc1e \ud835\udc26\ud835\udc28\ud835\udc2c\ud835\udc2d \ud835\udc1e\ud835\udc31\ud835\udc29\ud835\udc1e\ud835\udc27\ud835\udc2c\ud835\udc22\ud835\udc2f\ud835\udc1e \ud835\udc26\ud835\udc22\ud835\udc2c\ud835\udc2d\ud835\udc1a\ud835\udc24\ud835\udc1e \ud835\udc22\ud835\udc2c \ud835\udc27\ud835\udc28\ud835\udc2d \ud835\udc1a \ud835\udc1b\ud835\udc1a\ud835\udc1d \ud835\udc1d\ud835\udc1e\ud835\udc1a\ud835\udc25. \ud835\udc08\ud835\udc2d \ud835\udc22\ud835\udc2c \ud835\udc1a \ud835\udc26\ud835\udc22\ud835\udc2c\ud835\udc2c\ud835\udc1e\ud835\udc1d \ud835\udc28\ud835\udc27\ud835\udc1e.\n\n\u20285. The buyer pool has collapsed. Most of the acquirers who defined the last decade have themselves been acquired. Acquirers are not large, and they look for large targets. And above a certain size, \ud835\udc32\ud835\udc28\ud835\udc2e \ud835\udc1e\ud835\udc27\ud835\udc1d \ud835\udc2e\ud835\udc29 \ud835\udc30\ud835\udc22\ud835\udc2d\ud835\udc21 \ud835\udc2d\ud835\udc21\ud835\udc1e \ud835\udc12\ud835\udc1a\ud835\udc2e\ud835\udc1d\ud835\udc22\ud835\udc2c \ud835\udc28\ud835\udc2b \ud835\udc2d\ud835\udc21\ud835\udc1e \ud835\udc02\ud835\udc21\ud835\udc22\ud835\udc27\ud835\udc1e\ud835\udc2c\ud835\udc1e. \u2028\u2028\n\nA founder sells once. Affan and his team have been in that room where deals are made or lost hundreds of times. \u2028\u2028\n\nIf you're a founder, a future founder, or someone holding ESOPs, you will want to listen to how the deals go down. \n\nFull episode on Deconstructor of Fun podcast and blog \u2192 link in the description.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495397047437697026/",
+    "author": {
+     "name": "Michail Katkoff",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/michailkatkoff",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAALeYikBuk3SrHK3XM_b2pm2gMyBL_LitSA.jpg",
+     "followers_count": 12412
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 151,
+     "comments": 12,
+     "shares": 0
+    },
+    "published_at": "2026-08-18T08:31:53.852Z"
+   },
+   {
+    "content": "I asked LinkedIn for four things. I got a button, and they removed the MOST useful thing they have. Here's the running list:\n \n- Fewer scammers in the inbox \u2192 still waiting.\n- Fewer engagement tricks in the feed \u2192 still waiting.\n- A way to tailor my own timeline (hide posts based on keywords) \u2192 still waiting.\n- Button that will hide photos, so it stops feeling like Instagram \u2192 still waiting.\n\nNone of these are wild requests, and I am sure that you would love to have at least 2 of those.\n\nWhat they shipped instead? A \"this may be slop\" button.\nNot a \"this is good, show me more of it\" button, just a new way to downvote.\n\nAnd this week, they quietly removed a feature I LOVED for years.  \ud83d\ude1f \n\nYou can no longer message people who send you a connection request directly from \"Manage invitations.\" (I still hope this is just some bug)\n\nThat feature was the only way to tell someone I hit the 30,000 networking limit that LinkedIn set and not ignore them. And still hand them something useful for their job search or answer their questions. \n\nSo now invitations sit there, and I cannot reply, because silence has become part of the product design. \n\nIf you sent me a connection request and I never replied, I didn't ghost you. \nLinkedIn did that for me. Sorry!",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495398301031313410/",
+    "author": {
+     "name": "Jan Tegze",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/jantegze",
+     "image": "https://app.tweethunter.io/emptyProfile.jpg",
+     "followers_count": 54960
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 101,
+     "comments": 34,
+     "shares": 0
+    },
+    "published_at": "2026-08-18T08:36:52.732Z"
+   },
+   {
+    "content": "Should law firms be able to use celebrities in their advertising?\n\nMorgan and Morgan just sued the Florida Bar, arguing that its ban on celebrity advertisements violates the First Amendment. \n\nI\u2019ve never been accused of being a Morgan and Morgan fan. But I think they\u2019re right about this. \n\nWhat is a celebrity?\n\nThe comment to the Florida Bar Rule provides the definiton:\n\n\u201cA celebrity is an individual who is known to the target audience and whose voice or image is recognizable to the intended audience. A person can be a celebrity on a regional or local level, not just a national level.\u201d\n\nThis restriction seems ridiculous and unlikely to survive a First Amendment challenge.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7495291434883846144/",
+    "author": {
+     "name": "darl-champion-georgia-injury-lawyer",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/darl-champion-georgia-injury-lawyer",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAANdSUoBNgjXpJS0y4EXq00ANuJRE7ODscg.jpg",
+     "followers_count": 10643
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 56,
+     "comments": 38,
+     "shares": 0
+    },
+    "published_at": "2026-08-18T01:32:13.857Z"
+   },
+   {
+    "content": "Mixing finances creates confusion.\n\nSeparating them creates clarity.\n\nOne day, you'll review your numbers.\nYou'll prepare for tax season.\nYou'll want to know where your money went.\n\nBut the systems you built.\nThe records you kept.\nThe discipline you practiced.\n\nThat\u2019s the financial clarity no one can take.\n\n5 principles for separating business and personal expenses \n\n1. Clarity over convenience\nBefore every purchase, ask:\n\"Is this ordinary and necessary for my business?\"\n\n2. Business over personal\nOffice rent, software, marketing, and training help your business grow.\nKnow what belongs where.\n\n3. Separation over mixing\nPersonal spending supports your lifestyle.\nBusiness spending supports your operations.\n\n4. Documentation over assumptions\nKeep receipts and records.\nGood documentation turns uncertainty into confidence.\n\n5. Systems over stress\nSeparate bank accounts.\nReview expenses monthly.\nBuild habits that make bookkeeping easier.\n\nBecause in the end, clean records do more than save time.\nThey provide visibility, confidence, and better decisions.\n\nThey remember:\n\u2728 how organized your finances were.\n\u2728 how clearly you understood your business.\n\u2728 how intentionally you managed your money.\n\nFinancial clarity isn't complicated.\nIt's consistent.\n\nWhat's one habit that's helped you keep your business and personal finances separate?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7493613575815618560/",
+    "author": {
+     "name": "Marc Henn",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/marc-henn",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAKuduoBOoTKSPUjjKTK5zZkXU2wtQC5aHY.jpg",
+     "followers_count": 36376
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 168,
+     "comments": 204,
+     "shares": 4
+    },
+    "published_at": "2026-08-13T10:25:01.082Z"
+   },
+   {
+    "content": "Sharing the note I sent to the team today. I\u2019m incredibly proud of all we\u2019ve accomplished together and deeply grateful to the extraordinary people and customers who made this chapter so meaningful. I\u2019m excited for what lies ahead and will be cheering this remarkable team on every step of the way.\n++++\nTeam,\n\nI wanted to let you know that I made the difficult decision to leave OpenAI in the coming weeks to pursue other opportunities.\n\nThe opportunity to work hands-on with the most transformative technology in the world has been nothing short of incredible. I am so proud of what we have accomplished and, even more, of how this team has shown up for our customers and one another.\u00a0\nThank you for your trust, your partnership, your hard work, and the energy you bring every day. You\u2019ve kept an extraordinary pace, all while staying focused on delivering value for our customers. No one works harder than this team. I\u2019m deeply grateful to every one of you.\n\nI\u2019ve been working with @gdb to ensure a smooth transition as we\u2019ve discussed the future needs of the business. He will share more about those plans shortly. I will still be here for a bit continuing to partner with the team and our customers as we make this change. If you need anything, please reach out on Slack anytime.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7493699644359630848/",
+    "author": {
+     "name": "Denise Holland Dresser",
+     "headline": null,
+     "profile_url": "https://www.linkedin.com/in/denisedresser",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAABTfPUB4jeHXMnsviyuC2r0A6GD8gr1CNQ.jpg",
+     "followers_count": 19926
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 942,
+     "comments": 25,
+     "shares": 0
+    },
+    "published_at": "2026-08-13T16:07:01.422Z"
+   },
+   {
+    "content": "You're not paid by your effort.\nYou're paid by the assets you own.\n\nMost people spend their lives asking:\n\u21b3 \"How can I make more money?\"\n\u21b3 \"How can I get a raise?\"\n\u21b3 \"How can I work harder?\"\n\nBut wealth builders ask a different question:\n\n\"How much did my assets earn today?\"\n\nHere's the shift:\n\n1. Build cash flow first\n\u21b3 Income-producing assets create options and flexibility.\n\n2. Use cash flow to create freedom\n\u21b3 It can cover expenses, fund investments, and provide resilience during uncertainty.\n\n3. Understand the tax code\n\u21b3 Many cash-flow assets come with legitimate tax advantages when structured appropriately.\n\n4. Diversify your income sources\n\u21b3 One paycheck creates dependence. Multiple streams create stability.\n\n5. Focus on ownership\n\u21b3 Rental properties, dividend stocks, businesses, and royalties can continue working when you aren't.\n\n6. Think beyond earned income\n\u21b3 Financial freedom begins when your assets start paying your bills.\n\nThe goal isn't to avoid taxes.\nThe goal is to build assets that work for you while operating within the rules that already exist.\n\nHigh earners trade time for money.\nWealth builders trade money for more money.\n\nStop asking, \"What did I earn this month?\"\n\nStart asking, \"What did I own?\"\n\nBecause cash flow isn't just income.\nIt's freedom.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7493975963777773568/",
+    "author": {
+     "name": "Marc Henn",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/marc-henn",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAKuduoBOoTKSPUjjKTK5zZkXU2wtQC5aHY.jpg",
+     "followers_count": 36376
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 137,
+     "comments": 163,
+     "shares": 2
+    },
+    "published_at": "2026-08-14T10:25:01.105Z"
+   },
+   {
+    "content": "Horrible news yesterday with Netflix announcing the closureNight School: A Netflix Game Studio and Helsinki-based Moonloot. Netflix attributed the studio closures to a prioritization around kids gaming, party games, story-driven fare and games with mainstream hooks, such as a recently released FIFA game.\n\u201cWe see an opportunity to be more focused in our execution, so we are making organizational changes to the business to match those priorities,\u201d a Netflix spokesperson told Game File. Netflix is also cutting jobs from its internal games team. A rep declined to say how many jobs were being lost by these cutbacks. \u201cWe are incredibly grateful to the talented colleagues we\u2019re saying goodbye to today. We thank them for all their contributions to Netflix, and wish them the best,\u201d the rep said.\n(source:https://lnkd.in/eC2gctdh)\n\nTo those impacted, please find the resources below:\n\n\ud83e\udd47 I have updated my Discipline Games Jobs Resources:\nI would urge you to check them out, if anything just to see what would be available to you: gamesjobsindex.com\nYou can find over 11,000 jobs there, covering a range of disciplines and frequent updates to remote and entry level jobs.\n\n\ud83e\udd48 If you are interested in what jobs we offer at Epic Games, please check out https://lnkd.in/eZKhyppJ, and if you need a referral then let's chat! \n\n\ud83e\udd49 I have listed 600+ studios who are currently hiring - please check out the list and reach out to those studios: https://lnkd.in/eYMAWxAY\n\n\ud83c\udf96 Fourth, please bookmark the Ultimate list of Video Games Career\nThis should be your one-stop shop for all information from my dear friend Amir Satvat - please check them out at:https://asgc.gg/\nI urge you to check out the areas in particular about CV support and mentoring, as these will help you no matter what industry you are hailing from or are looking into going next.\n\n\ud83c\udf96 Fifth, my dear friend Mirko Minenza has founded PlayHire, a platform providing free masterclasses, mentors and CV reviews from industry veterans to connects affected talent to learning, feedback, and opportunities across the games industry. Please check out PlayHire and what it can offer you:https://lnkd.in/eqEXjC75\n\n\ud83c\udf96 Finally, do not give up. Ever.\nNo matter how dark things may look right now, I KNOW you will get through this, you have got this! \ud83d\udc4a\nRemember you are not alone.\nIf you need help, advice, or even an ear to listen, so many amazing people in this industry are here for you. Always!\n\n\n\u27a1 A request to my community, please can I ask you to repost this post to your colleagues and friends, so that we can get as many into jobs as possible! And please comment if you or your studio are currently hiring - let's help each other!\n\nMuch love \u2764\ufe0f\n\n#nightschool #moonloot #closure #layoffs",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7494015144616906755/",
+    "author": {
+     "name": "Alexander Rehm",
+     "headline": "Live Ops Director with over 15 years of experience in operating live games, software, infrastructure and platforms in the game / entertaiment industries as well as bluechip, B2B / B2C and banking environments. \n\nI have a solid background in leading, steering, and completing multi-channel transformation projects varying in scope, complexity, and budget for a variety of clients within a wide range of industries. I also hold extensive expertise operating in international environments, including Europe and North America. \n\nI am a skilled team builder and pragmatic problem solver recognised for strong interpersonal, communication, negotiation, and project management skills. In addition, I also have strong understanding in various phases of product lifecycle, incorporating SaaS/PaaS abilities to enhance development.\n\nI am eager to interact with other industry professionals and welcome all to connect.",
+     "profile_url": "https://www.linkedin.com/in/alexanderrehm",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAHCPugB9bRUZQm1JL4SSfT4gBRNDnBgaus.jpg",
+     "followers_count": 53773
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 142,
+     "comments": 6,
+     "shares": 0
+    },
+    "published_at": "2026-08-14T13:00:42.545Z"
+   },
+   {
+    "content": "Tax policy debates become unproductive the moment someone declares a proposal \"fair.\"\n\n\"Fair\" means different things to different people.\n\nTo some, fairness means everyone pays the same percentage.\nTo others, it means those with more pay more.\nTo others, it means paying only for the services they use.\n\nThe challenge is that tax policy isn't a question of fairness.\nIt's a question of incentives, trade-offs, and outcomes.\n\nBefore asking, \"Is it fair?\"\nAsk:\n\n\u2192 Does it encourage productivity?\n\u2192 Does it promote economic growth?\n\u2192 Is it simple to understand?\n\u2192 Is it sustainable over time?\n\u2192 What behaviors does it reward or discourage?\n\n\"Fair\" is an emotional argument.\n\nTax policy is an economic one.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7494338352096165888/",
+    "author": {
+     "name": "Marc Henn",
+     "headline": "",
+     "profile_url": "https://www.linkedin.com/in/marc-henn",
+     "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAKuduoBOoTKSPUjjKTK5zZkXU2wtQC5aHY.jpg",
+     "followers_count": 36376
+    },
+    "language": "en",
+    "metrics": {
+     "likes": 178,
+     "comments": 148,
+     "shares": 2
+    },
+    "published_at": "2026-08-15T10:25:01.213Z"
+   }
+  ],
+  "meta": {
+   "request_id": "req_cYOodAnXW5M",
+   "api_version": "v1",
+   "has_more": true,
+   "next_cursor": "eyJvZmZzZXQiOjIwfQ"
+  }
+ }
+}
