@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Infographic Style Library</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#0b0f0e;--grid:rgba(255,255,255,.05);--card:#121a18;--ink:#f4f6f5;--muted:#8fa39d;--accent:#ff7a59;--accent2:#7ef0c8;--good:#7ef0c8;--bad:#ff6b6b;--warn:#ffd166;--line:#2a3a36;--hfont:'Inter',system-ui,sans-serif;--bfont:'Inter',system-ui,sans-serif;--radius:16px;--stroke:2px;--frame:none;--scale:1}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#1b1b1f;color:#eee}
+#lab{position:sticky;top:0;z-index:5;background:#202026;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;border-bottom:1px solid #333;font-size:13px}
+#lab label{display:flex;flex-direction:column;gap:2px;color:#aaa}#lab select,#lab input[type=color],#lab input[type=range],#lab button{font:inherit}
+#lab select,#lab button{background:#2c2c34;color:#eee;border:1px solid #444;border-radius:6px;padding:4px 6px}#lab button{cursor:pointer;background:#ff7a59;color:#111;border:0;padding:8px 12px;font-weight:700}
+#stage{padding:20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(520px,1fr));gap:20px}
+.slide{position:relative;aspect-ratio:16/9;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;border-radius:12px;overflow:hidden;color:var(--ink);font-family:var(--bfont);padding:calc(28px*var(--scale));display:flex;flex-direction:column;gap:12px;font-size:calc(15px*var(--scale));outline:var(--frame)}
+.slide.nogrid{background-image:none}.slide .tag{position:absolute;right:10px;bottom:6px;font:10px monospace;color:var(--muted)}
+h2{font-family:var(--hfont);font-size:2em;margin:0;line-height:1.1}h2 em{font-style:normal;color:var(--accent2)}
+.box{background:var(--card);border:var(--stroke) solid var(--line);border-radius:var(--radius);padding:12px 14px}
+.row{display:flex;gap:12px;align-items:stretch}.row>*{flex:1}.arrow{flex:0 0 auto;align-self:center;color:var(--accent);font-size:1.8em}
+.hl{background:linear-gradient(transparent 55%,var(--warn) 55%,var(--warn));color:#111;padding:0 4px}
+.big{font-family:var(--hfont);font-size:3.2em;color:var(--accent)}.muted{color:var(--muted)}.good{border-color:var(--good)}.bad{border-color:var(--bad)}
+.bar{height:14px;border-radius:7px;background:var(--accent);margin:4px 0}.bottom{background:var(--good);color:#111;border-radius:var(--radius);padding:10px 14px;font-weight:700;margin-top:auto}
+.code{font-family:ui-monospace,monospace;background:#0006;border-radius:12px;overflow:hidden}.code .dots{padding:8px 10px;display:flex;gap:6px}.code .dots i{width:10px;height:10px;border-radius:50%;background:#ff5f56}.code .dots i:nth-child(2){background:#ffbd2e}.code .dots i:nth-child(3){background:#27c93f}.code pre{margin:0;padding:6px 14px 12px;color:var(--accent2)}
+.cam{position:absolute;left:14px;bottom:14px;width:18%;aspect-ratio:1;border-radius:50%;background:#888 center/cover;border:3px solid var(--accent);display:none;align-items:center;justify-content:center;font-size:11px;color:#111}
+body.cam .cam{display:flex}.num{width:2em;height:2em;border-radius:50%;background:var(--accent);color:#111;display:grid;place-items:center;font-weight:800;flex:0 0 auto}
+.step{display:flex;gap:10px;align-items:center}
+
+#edit{padding:20px;border-top:3px solid #ff7a59;background:#16161a}#edit h1{font:700 20px system-ui;margin:0 0 4px}#edit p.n{color:#999;font-size:13px;margin:0 0 14px}
+#egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}.ecard{background:#202026;border-radius:12px;padding:12px;font-size:13px}.ecard h3{margin:0 0 6px;font-size:14px}.ecard .src{color:#8a8;font-size:11px;margin-top:6px}
+.pv{height:150px;border-radius:8px;background:var(--bg);color:var(--ink);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;font-family:var(--hfont);font-size:22px}
+.ecard button{margin-top:8px;background:#333;color:#eee;border:1px solid #555;border-radius:6px;padding:4px 10px;cursor:pointer}
+.ecard label{display:block;margin-top:6px;color:#aaa}.ecard input[type=range]{width:100%}
+@keyframes pop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+@keyframes slideup{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+@keyframes slideleft{from{transform:translateX(120px);opacity:0}to{transform:none;opacity:1}}
+@keyframes type{from{width:0}to{width:100%}}
+@keyframes hl{from{background-size:0 100%}to{background-size:100% 100%}}
+@keyframes punch{0%{transform:scale(1)}40%{transform:scale(var(--z,1.25))}100%{transform:scale(var(--z,1.25))}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes glitch{0%,100%{transform:none}20%{transform:translate(-6px,2px);filter:hue-rotate(90deg)}40%{transform:translate(5px,-3px)}60%{transform:translate(-3px,0);filter:hue-rotate(-90deg)}}
+@keyframes shape{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(75% at 50% 50%)}}
+@keyframes wordin{from{opacity:.25;transform:translateY(6px)}to{opacity:1;transform:none}}
+.a{animation-duration:var(--dur,.7s);animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+</style></head><body>
+<div id="lab">
+<label>Preset<select id="preset"></select></label>
+<label>Fonts<select id="fonts"></select></label>
+<label>Background<input type="color" id="bg"></label>
+<label>Card<input type="color" id="card"></label>
+<label>Text<input type="color" id="ink"></label>
+<label>Accent<input type="color" id="accent"></label>
+<label>Accent 2<input type="color" id="accent2"></label>
+<label>Grid<select id="gridsel"><option value="on">Grid on</option><option value="off">Grid off</option></select></label>
+<label>Radius<input type="range" id="radius" min="0" max="32"></label>
+<label>Size<input type="range" id="scale" min="70" max="140" value="100"></label>
+<label>Face-cam<select id="camsel"><option value="off">Hidden</option><option value="on">Slot shown</option></select></label>
+<button id="copy">Copy my pick</button><span id="msg"></span>
+</div>
+<div id="stage"></div>
+<script>
+const P={
+"Dark teal slides (Claude Code tricks, Claude limit, Nick)":{bg:"#0b0f0e",card:"#121a18",ink:"#f4f6f5",accent:"#ff7a59",accent2:"#7ef0c8",line:"#2a3a36",grid:1,radius:16,fonts:0},
+"Whiteboard on yellow gradient (Excalidraw: finance, $12.5K, Voice AI)":{bg:"#ffffff",card:"#fff8e1",ink:"#1a1a1a",accent:"#e8590c",accent2:"#2f9e44",line:"#1a1a1a",grid:0,radius:10,fonts:2},
+"Dark sketch cards on paper grid (Agents new SaaS, Learn AI)":{bg:"#1c1c1e",card:"#2a2a2e",ink:"#f5f5f0",accent:"#ffd43b",accent2:"#74c0fc",line:"#555",grid:1,radius:14,fonts:2},
+"Dark canvas Excalidraw (RSA board)":{bg:"#121212",card:"#1e1e24",ink:"#e9e9ee",accent:"#ff922b",accent2:"#69db7c",line:"#4a4a55",grid:0,radius:12,fonts:2},
+"Cream and coral editorial (Claude limit intro)":{bg:"#f6efe3",card:"#fffaf0",ink:"#2b2118",accent:"#e8553d",accent2:"#2b7a6b",line:"#d8c9b0",grid:0,radius:18,fonts:1}};
+const F=[["Inter / Inter","'Inter',system-ui,sans-serif","'Inter',system-ui,sans-serif"],["Georgia serif / Inter","Georgia,serif","'Inter',system-ui,sans-serif"],["Handwriting (Excalidraw style)","'Segoe Print','Comic Sans MS',cursive","'Segoe Print','Comic Sans MS',cursive"],["Mono headings","ui-monospace,Menlo,monospace","system-ui,sans-serif"],["Impact / Arial","Impact,'Arial Black',sans-serif","Arial,sans-serif"],["Trebuchet / Georgia","'Trebuchet MS',sans-serif","Georgia,serif"]];
+const T=[
+["Title + highlight",s=>`<h2>Never hit your <em>limit</em> again</h2><p class="muted">One idea per slide. <span class="hl">Highlight</span> the key phrase.</p><div class="box">Supporting card text goes here.</div>`],
+["3-box flow (old, new, outcome)",s=>`<h2>Building agents is the <em>new SaaS</em></h2><div class="row"><div class="box"><b>OLD SAAS</b><br><span class="muted">Seats, dashboards</span></div><div class="arrow">→</div><div class="box"><b>AGENT SAAS</b><br><span class="muted">Does the work</span></div><div class="arrow">→</div><div class="box good"><b>OUTCOME</b><br><span class="muted">Paid per result</span></div></div>`],
+["Stat card",s=>`<h2>The <em>unit economics</em></h2><div class="row"><div class="box"><div class="big">2,105</div><span class="muted">runs per week</span></div><div class="box"><div class="bar" style="width:90%"></div><div class="bar" style="width:60%;background:var(--accent2)"></div><div class="bar" style="width:30%;background:var(--warn)"></div></div></div>`],
+["Numbered steps chain",s=>`<h2>Six steps to <em>launch</em></h2>${[1,2,3,4].map(n=>`<div class="step"><div class="num">${n}</div><div class="box" style="flex:1">Step ${n} description</div></div>`).join('')}`],
+["Old way vs new way",s=>`<h2>Old way vs <em>new way</em></h2><div class="row"><div class="box bad"><b>Old way</b><br>Manual, slow</div><div class="box good"><b>New way</b><br>Automated, fast</div></div><div class="bottom">Cost: $10K mistake avoided</div>`],
+["Tier tree (phases + revenue)",s=>`<h2>Three <em>phases</em></h2><div class="box" style="text-align:center">Phase 1 · $2K/mo</div><div class="row"><div class="box">Phase 2a · $5K</div><div class="box">Phase 2b · $5K</div></div><div class="box good" style="text-align:center">Phase 3 · $12.5K/mo</div>`],
+["Code / terminal window",s=>`<h2>Add this to <em>CLAUDE.md</em></h2><div class="code"><div class="dots"><i></i><i></i><i></i></div><pre>1  # Rules\n2  - Plan before coding\n3  - Keep context small</pre></div>`],
+["Column board + bottom line",s=>`<h2>The board: <em>4 columns</em></h2><div class="row">${[1,2,3,4].map(n=>`<div class="box"><div class="num">${n}</div><b>Column ${n}</b><br><span class="muted">Short point</span></div>`).join('')}</div><div class="bottom">Bottom line: one sentence takeaway</div>`]];
+const $=id=>document.getElementById(id),root=document.documentElement;
+$('preset').innerHTML=Object.keys(P).map(k=>`<option>${k}</option>`).join('');
+$('fonts').innerHTML=F.map((f,i)=>`<option value="${i}">${f[0]}</option>`).join('');
+$('stage').innerHTML=T.map(t=>`<div class="slide">${t[1]()}<div class="cam">face-cam</div><span class="tag">${t[0]}</span></div>`).join('');
+function set(k,v){root.style.setProperty('--'+k,v)}
+function applyPreset(){const p=P[$('preset').value];['bg','card','ink','accent','accent2'].forEach(k=>{$(k).value=p[k];set(k,p[k])});set('line',p.line);set('radius',p.radius+'px');$('radius').value=p.radius;$('gridsel').value=p.grid?'on':'off';$('fonts').value=p.fonts;grid();fnt()}
+function grid(){document.querySelectorAll('.slide').forEach(s=>s.classList.toggle('nogrid',$('gridsel').value=='off'));set('grid',$('bg').value&&parseInt($('bg').value.slice(1,3),16)>128?'rgba(0,0,0,.06)':'rgba(255,255,255,.05)')}
+function fnt(){const f=F[$('fonts').value];set('hfont',f[1]);set('bfont',f[2])}
+$('preset').onchange=applyPreset;$('fonts').onchange=fnt;$('gridsel').onchange=grid;
+['bg','card','ink','accent','accent2'].forEach(k=>$(k).oninput=()=>{set(k,$(k).value);grid()});
+$('radius').oninput=()=>set('radius',$('radius').value+'px');$('scale').oninput=()=>set('scale',$('scale').value/100);
+$('camsel').onchange=()=>document.body.classList.toggle('cam',$('camsel').value=='on');
+$('copy').onclick=()=>{const o={preset:$('preset').value,fonts:F[$('fonts').value][0],bg:$('bg').value,card:$('card').value,ink:$('ink').value,accent:$('accent').value,accent2:$('accent2').value,radius:$('radius').value,scale:$('scale').value,grid:$('gridsel').value,facecam:$('camsel').value};navigator.clipboard.writeText(JSON.stringify(o,null,1));$('msg').textContent='Copied';setTimeout(()=>$('msg').textContent='',1500)};
+applyPreset();
+</script>
+<section id="edit"><h1>Editing styles</h1><p class="n">Preview with Play. Duration slider applies to all. Uses the colours and fonts picked above. Pacing numbers are measured from 3 videos; the rest are inferred from frames and flagged "needs example".</p>
+<label style="color:#aaa;font-size:13px">Animation speed (s) <input type="range" id="dur" min="2" max="20" value="7" style="width:200px"></label>
+<div id="egrid"></div></section>
+<script>
+const E=[
+["Enter: pop","Infographic cards pop in with overshoot","<div class='a' data-a='pop' style='background:var(--accent);color:#111;padding:10px 18px;border-radius:var(--radius)'>New idea</div>","Inferred from frames (Nick, Claude Code tricks). Needs example."],
+["Enter: slide up","Stacked cards slide up one after another","<div class='a' data-a='slideup' style='background:var(--card);border:2px solid var(--line);padding:10px 18px;border-radius:var(--radius)'>Step 1</div>","Inferred. Needs example."],
+["Enter: slide from side","Cards slide in from the right","<div class='a' data-a='slideleft' style='background:var(--card);border:2px solid var(--accent);padding:10px 18px;border-radius:var(--radius)'>Fan-in</div>","Inferred. Needs example."],
+["Enter: type-on","Terminal or code lines type on","<div style='overflow:hidden;white-space:nowrap;font-family:monospace;width:12em'><div class='a' data-a='type' style='overflow:hidden;white-space:nowrap;color:var(--accent2)'>claude --plan</div></div>","Terminal cards seen in Claude Code videos."],
+["Highlighter swipe","Yellow highlighter wipes under the key phrase","<span class='a' data-a='hl' style='background:linear-gradient(var(--warn),var(--warn)) no-repeat left/0 55%;background-position:0 90%;background-size:0 45%;color:var(--ink);padding:0 6px'>the key phrase</span>","Seen: handwritten titles with yellow swipe (Agents new SaaS, Learn AI)."],
+["Arrow draw / wipe","Arrow or line reveals left to right","<div class='a' data-a='wipe' style='font-size:42px;color:var(--accent)'>\u2192\u2192\u2192</div>","Hand-drawn arrows seen; draw animation inferred."],
+["Zoom punch-in","Quick scale up on a key moment (slider = strength)","<div class='a' data-a='punch' style='background:var(--card);padding:14px 22px;border-radius:var(--radius)'>Key line</div>","Needs example: not verifiable from still frames.",1],
+["Transition: shape wipe","Circle reveal between scenes","<div class='a' data-a='shape' style='position:absolute;inset:0;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#111'>Scene B</div>","Seen: shape wipes (Voice AI)."],
+["Transition: glitch","Short glitch cut","<div class='a' data-a='glitch' style='color:var(--accent2)'>GLITCH CUT</div>","Seen: glitch (Voice AI). Retro-OS hook (Nick)."],
+["Captions: word pop","Words appear one by one, last word recoloured","<div style='font-weight:800'><span class='a' data-a='wordin' style='--dur:.4s'>Never</span> <span class='a' data-a='wordin' style='animation-delay:.4s'>hit</span> <span class='a' data-a='wordin' style='animation-delay:.8s;color:var(--accent2)'>limits</span></div>","Headline style seen (white bold, last word recoloured). Subtitle style needs example."],
+["Face-cam: corner bubble","Round webcam bottom-left over content","<div style='position:absolute;left:12px;bottom:12px;width:60px;height:60px;border-radius:50%;background:#999;border:3px solid var(--accent)'></div><span style='font-size:14px'>content</span>","Seen: left-edge inset (Agents new SaaS), bottom-left (finance)."],
+["Face-cam: framed on gradient","Webcam inset left, white board card, gradient margin","<div style='position:absolute;inset:0;background:linear-gradient(135deg,#ffd43b,#ff922b)'></div><div style='position:absolute;inset:14px 14px 14px 70px;background:#fff;border-radius:8px'></div><div style='position:absolute;left:12px;top:40px;width:46px;height:46px;border-radius:50%;background:#777'></div>","Seen: finance, $12.5K, Voice AI."]
+];
+document.getElementById('egrid').innerHTML=E.map((e,i)=>`<div class="ecard"><h3>${e[0]}</h3><div class="pv" id="pv${i}">${e[2]}</div><div>${e[1]}</div>${e[4]?`<label>Strength <input type="range" min="105" max="160" value="125" oninput="document.getElementById('pv${i}').style.setProperty('--z',this.value/100)"></label>`:''}<button onclick="play(${i})">Play</button><div class="src">${e[3]}</div></div>`).join('');
+function play(i){const pv=document.getElementById('pv'+i),d=document.getElementById('dur').value/10;pv.querySelectorAll('.a').forEach((el,k)=>{el.style.animation='none';el.offsetHeight;el.style.setProperty('--dur',d+'s');el.style.animationName=el.dataset.a;el.style.animationDuration=d+'s';el.style.animationFillMode='both';})}
+</script>
+</body></html>

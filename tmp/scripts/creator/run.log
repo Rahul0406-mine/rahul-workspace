@@ -1,0 +1,58 @@
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+5C_l4yBFeq8 shots 171 secs 3410
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/home/rahulk/Work/Workspace/tmp/scripts/creator/audio.py", line 10, in <module>
+    segs,_=model.transcribe(wav,word_timestamps=True,vad_filter=True,beam_size=1)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rahulk/Work/Workspace/tmp/venv-frames/lib/python3.14/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+  File "/home/rahulk/Work/Workspace/tmp/venv-frames/lib/python3.14/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "generated/av/container/core.py", line 482, in av.container.core.open
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+hdFfDdPXRVk shots 175 secs 1052
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+DvKZlIiiQGM shots 101 secs 1946
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+csuqL67z0iE shots 15 secs 467
+83fWzQSWB10 shots 53 secs 1564
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+niAKQyv5hZU shots 82 secs 917
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+Bkx6G_4zX6M shots 156 secs 1461
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+jJIOA4GroBw shots 37 secs 1794
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+pYsK9dfUnYA shots 148 secs 1746
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+Gs7ijBsc4Yk shots 78 secs 785
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+jEUHvkhUD_w shots 52 secs 1050
+8ZC1G1ezN5o shots 31 secs 2119
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+H2nWsau3ItE shots 129 secs 706
+/home/rahulk/Work/Workspace/tmp/scripts/creator/visual.py:10: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  shots = [(a.get_seconds(), b.get_seconds()) for a,b in scenes]
+vXNrzWe5cNI shots 109 secs 1118
+4HcU5leyATA shots 138 secs 669
+ALL DONE
