@@ -4,6 +4,8 @@ STATUS: TARGET NARRATIVE AND DRAFT SHAPES. No sentence about a completed build, 
 
 ## Why this work
 
+**Headline: I am figuring out how to do the work of 2 to 10 person GTM teams.** Every story, post and application opens from this, then shows the tested build that is the evidence. Say "figuring out" and "testing", never "I replaced a team".
+
 Rahul's earlier words were: "I want to make a company dependent on me." The useful professional expression is wanting to own revenue work the company relies on. The operating standard is to make systems dependable and understandable to teammates, including when Rahul is absent.
 
 The target story: I learn the company's market, identify a bounded problem, build a working response and explain the evidence. My lack of prior employment in this field remains explicit when relevant. Builds make ability easier to assess; they do not erase every experience gap.

@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7510923790260998144)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "The bimodal volume pattern is more useful than an average daily ticket count. I would also split it by case type and effort: ten simple requests are very different from ten unresolved technical cases. Staffing for the pattern and the backlog should improve response times without burning out the team.",
+   "commenter": {
+    "name": "Ahmed Zoher",
+    "headline": "AI & Digital Transformation Leader | Customer Operations & Contact Centre Transformation | Enterprise Service Design | Founder, Quantara AI | UAE & GCC",
+    "linkedin_url": "https://www.linkedin.com/in/ahmedzoher",
+    "urn": "ACoAABowEvkBaXFziIYzoaFrxOxF0NctyMQossk"
+   },
+   "posted_at": "2026-09-30T04:49:37.815Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7425805593669500928)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "Interesting. Moreeeer",
+   "commenter": {
+    "name": "Sagar Subhash",
+    "headline": "GTM - Various at Sagentic",
+    "linkedin_url": "https://www.linkedin.com/in/sagar-subhash-b90b9657",
+    "urn": "ACoAAAwZfBwBmJQS03HzcTfnX7sYuinh8jnQPo4"
+   },
+   "posted_at": "2026-02-07T07:40:18.328Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7422852634627231747)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "Varun Anand  This really resonates. From a Finance lens, the data that matters most for a Support org is a clear productivity model; mapping headcount capacity to bookings-driven growth. Metrics like tickets per support engineer and ticket mix by complexity are key. Long term, AI should drive productivity gains without proportional headcount investment, with T1 ideally moving to self-serve. To improve margins, having the right Support KPI\u2019s in the foundation.",
+   "commenter": {
+    "name": "Prachi Shah",
+    "headline": "Finance leader building AI native FP&A and Strategic Finance teams | Capital Allocation, Long Range Planning & Unit Economics | Partner to CFO",
+    "linkedin_url": "https://www.linkedin.com/in/prachi-n-shah",
+    "urn": "ACoAAAjZrBABJXGaCystcNyrBFInj9-g5ya-CSs"
+   },
+   "posted_at": "2026-01-30T04:06:18.029Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7421184402925174784)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "Such a good share. I really appreciated the clarity around response time goals and what fast service actually means. We noticed similar patterns at Zeffy, so we reorganized around it. The team spends the early part of the week on ticket volume and uses lower volume days (about 30% of their time) for improvement projects like automation, content, and QA. We rotate projects every 2 months so the team can really learn various new skills. We also set up a voluntary weekend coverage program coupled with weekday swaps which has helped avoid the Monday pileup! It's a success so far, the program is voluntary but the past 3 months I've had coverage every single weekend. \n\nCurious to know how you approached customer-facing expectations once you defined sub-1 hour. Did you publish that anywhere or keep it internal? ",
+   "commenter": {
+    "name": "Maryse F.",
+    "headline": "Head of Customer Support at Zeffy | Scaling high-quality support for +100k nonprofits | We\u2019re hiring!",
+    "linkedin_url": "https://www.linkedin.com/in/marysefd",
+    "urn": "ACoAAAcYdfABiZZ9-MITikUXYfJ4FRmVE_ZREqs"
+   },
+   "posted_at": "2026-01-25T13:37:20.597Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420575434540552192)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "Appreciated this convo. Wheel program sounds super interesting, especially bringing the context support agents have to the rest of the business - thats been untapped across most orgs. ",
+   "commenter": {
+    "name": "Joshua Kanakaratnam",
+    "headline": "Solutions Engineer @ Fin.ai",
+    "linkedin_url": "https://www.linkedin.com/in/joshua-kanakaratnam",
+    "urn": "ACoAAAXZzNIBNTqFD1FrMM6fkqK_kyK7JYuYRDU"
+   },
+   "posted_at": "2026-01-23T21:17:31.220Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420517768061513729)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "the Thursday-Friday drop is real and nobody talks about it",
+   "commenter": {
+    "name": "Paolo Perrone",
+    "headline": "Shipping Production AI: Agents, Inference, GPU. Read by 1M+ AI engineers.",
+    "linkedin_url": "https://www.linkedin.com/in/paoloperrone",
+    "urn": "ACoAAAWy1ToBOCCi0ildR12MNTXMvqvygTADf6c"
+   },
+   "posted_at": "2026-01-23T17:28:22.460Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420448221228961793)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "Varun Anand, George Dilthey\n\nYou are still optimising to increase your support volume by using more people. But I will suggest looking at how you can improve your self-serve volume as much as possible.\n\nThe way to address it is to implement a continuous documentation process. \n\nFor example, for every support ticket received, there is a process associated with it. After each ticket, there is some kind of committee that reviews it and says, \"This should have been a self-serve ticket rather than coming down to L2/L3 support.\" If it hasn't already been addressed, let the technical writing team document the process. The next time the same problem happens, it goes through the self-serve route.\n\nIt's not an overnight success but if you have a team (let's say you have 50 people on your support), make sure you at least have five documentation consultants/writers. They write the content, and I'm sure over a 6-9-12 month period, most of your users will be going through the self-serve, and only the edge cases or things that aren't documented will come to your support. This is what we are trying to do, and a lot of our customers are also going down the same route.\n\nDocument360\u00a0",
+   "commenter": {
+    "name": "Saravana Kumar",
+    "headline": "CEO @ Kovai.co (Products: Document360, Turbo360, BizTalk360)",
+    "linkedin_url": "https://www.linkedin.com/in/saravanamv",
+    "urn": "ACoAAAAkdAgBhkMkKNNRxdWwogrN4jIXXSuPCUc"
+   },
+   "posted_at": "2026-01-23T12:52:01.203Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420395905926717440)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "Are some support reps in Europe on the cards? \ud83d\udc40",
+   "commenter": {
+    "name": "Tom Veysey",
+    "headline": "AD AGENCIES & ECOM BRANDS: stop paying people to do AI\u2019s work | Systems that protect your profit, craft your ads, and hand you your week back | Book a call",
+    "linkedin_url": "https://www.linkedin.com/in/tom-veysey",
+    "urn": "ACoAADt79dcBtta96IncXyomaxL4oFSqXECo6vY"
+   },
+   "posted_at": "2026-01-23T09:24:08.263Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420380275601342464)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "You proved that speed doesn\u2019t help if clarity is missing",
+   "commenter": {
+    "name": "Hasnain Raza",
+    "headline": "GTM Engineer | List Building | Certified Clay Expert \ud83c\udfc6 | Go-to-market with data only the top 1% have and use it to win more customers.",
+    "linkedin_url": "https://www.linkedin.com/in/hasnainrazagtm",
+    "urn": "ACoAADJPM9kBs8bC9yi1Um7iVzJFHs6LVxAkTzc"
+   },
+   "posted_at": "2026-01-23T08:22:01.703Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420344704589963264)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "This is a great example of where \u201chire more people\u201d is a comforting answer, not a correct one.\n \nWhat stood out is the return to first principles. Support isn\u2019t about eliminating wait time at all costs, it\u2019s about defining what good looks like and then designing around reality, not averages.\n \nI\u2019ve seen teams drown because volume felt random, when in fact it was patterned and predictable. Without that insight, capacity planning becomes guesswork and burnout feels inevitable.\n \nThe reframe here is that scale problems are often clarity problems wearing an operational mask.\n \nOnce you understand when demand shows up and why, you stop fighting fires and start designing systems.\n \nThis kind of work rarely gets attention, but it\u2019s what quietly turns \u201cunderwater teams\u201d into sustainable ones.",
+   "commenter": {
+    "name": "Shivam Chand Srivastava",
+    "headline": "VC-in-Residence@LvlUp Ventures | Masters\u2019 Union\u201927 | CEO\u2019s / Founder\u2019s Office leader \u2022 0\u21921 builder & scaled across Park+, Blinkit, Paytm and H&M | VC/PE & founder networks | LinkedIn Creator - Business & Startups",
+    "linkedin_url": "https://www.linkedin.com/in/shivamchandsrivastava",
+    "urn": "ACoAAB9J5oABtI9eIzLYrR3UztYCQBBQQyeUmxw"
+   },
+   "posted_at": "2026-01-23T06:00:40.912Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_H6GqwkMGeiQ",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

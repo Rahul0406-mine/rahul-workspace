@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7445224451102801920)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "Incredible! Would love to interview you about this for one of my clients. Will reach out via DM.",
+   "commenter": {
+    "name": "Ana Cvetkovi\u0107",
+    "headline": "Freelance Copywriter, Content Marketer, & SEO Expert",
+    "linkedin_url": "https://www.linkedin.com/in/anacvetkovic",
+    "urn": "ACoAAA70bhQB-HIYbkoFo4gMEf6HE0BMmWbh8ok"
+   },
+   "posted_at": "2026-04-01T21:43:54.724Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7444777360140423168)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "The hard work is building the foundation \u2014 after that new use cases are just new inputs \u2014 that's the architecture principle behind ReplyLayer. Phase 1 is always context mapping \u2014 where does the information live, how does it flow, what does the rep actually need. Once that foundation is built, every new account is just a new input. Same engine. Same speed. 30 sec context access every time. Foundation first. Always.",
+   "commenter": {
+    "name": "Jurijs Saboha",
+    "headline": "Technical B2B Sales | Pipeline & Forecast Discipline for Manufacturers | Civil Engineer",
+    "linkedin_url": "https://www.linkedin.com/in/jurijs-saboha-b078b6139",
+    "urn": "ACoAACHFWbcBVYZ82HXGXbNTqMelSNcWGrBFa_U"
+   },
+   "posted_at": "2026-03-31T16:07:19.933Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7444718010747150337)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "unified is the way to go",
+   "commenter": {
+    "name": "Ian McGavin",
+    "headline": "Founder of Strataigize Marketing & Automation",
+    "linkedin_url": "https://www.linkedin.com/in/ian-mcgavin",
+    "urn": "ACoAAChf3FYBtZ4lhkUC25M0BSg2n3UDu5knSvA"
+   },
+   "posted_at": "2026-03-31T12:11:29.935Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7444321360916410368)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "every time i see people hacking together a new clay table for every campaign instead of just putting in the effort to build a core enrichment engine i know they're going to hate their life in quarter two\n\nthe workflow is the product. you can't go back to spreadsheets once you see it running like this",
+   "commenter": {
+    "name": "Yannic Schwock",
+    "headline": "Founded @sending.ac to stop cold-emailers from having to rebuild again & again.",
+    "linkedin_url": "https://www.linkedin.com/in/itsyannic",
+    "urn": "ACoAACmtfKYBw-SYwkTrRTOCNM8NnC8rW-BRUKI"
+   },
+   "posted_at": "2026-03-30T09:55:21.246Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7443945825094807552)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "Love the speed of execution here. But I\u2019m curious about the 27 personas - for a Series B startup, that sounds like a lot to manage. How do you ensure the AI-generated angles don't become too generic or noisy for the sales team to actually act on? Quality over quantity is usually the killer in event outreach.",
+   "commenter": {
+    "name": "Tobias Engstrand",
+    "headline": "Architect, Data & Analytics | Scaling GCP, Azure, AWS - Real-Time Telemetry & Semantic Layers | Infrastructure as the New Alpha. No Data = No AI.",
+    "linkedin_url": "https://www.linkedin.com/in/tobiasengstrand",
+    "urn": "ACoAAA05VIgBHotMkqabmolGckLajrjcPlqJ0PQ"
+   },
+   "posted_at": "2026-03-29T09:03:06.528Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7443816627294351360)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "Makes sense. I usually build a centralized events table and have each event as a feeder. Usually the list comes via ticket requesting campaign ID, etc. From there it's what Pre Event and Post Event actions do you want to take, how much customization, and who executed (marketing or sales)",
+   "commenter": {
+    "name": "Jeff Ignacio",
+    "headline": "SaaS CROs: Hit 100%+ of your commit every quarter with a revenue system built in your CRM in 90 days | Client A: from no forecast to $1.6M committed, $1.9M+ closed, a record quarter | Book a call \ud83d\udc47",
+    "linkedin_url": "https://www.linkedin.com/in/jeffbethechange",
+    "urn": "ACoAAABDkJ4BHxwfZd4NUYr-J8UdVmSI0ehvtEs"
+   },
+   "posted_at": "2026-03-29T00:29:43.373Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7443655171857080320)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "Wow so this is a custom solution you\u2019ve built?",
+   "commenter": {
+    "name": "David Walker-Dobson",
+    "headline": "Founder @ Tentt | GTM Engineer",
+    "linkedin_url": "https://www.linkedin.com/in/david-walker-dobson",
+    "urn": "ACoAACEqDSYB58pp9rgExVFVibbthVWbTK7PmCE"
+   },
+   "posted_at": "2026-03-28T13:48:09.397Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7443641676268490752)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "How did you go about building the 27 persona buckets? You said you ran it through something you\u2019d been building for a while. ",
+   "commenter": {
+    "name": "Devin Mason",
+    "headline": "Marketing + Operations + GTM Systems Leader | B2B SaaS and Healthcare Tech | 15+ years turning strategy into pipeline",
+    "linkedin_url": "https://www.linkedin.com/in/devinmason",
+    "urn": "ACoAAACeMR4BaqYDbrBtwKH5E-5C4zfCff1x6Co"
+   },
+   "posted_at": "2026-03-28T12:54:31.798Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7443527097043709952)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "How'd did you and the client previously arrive to 27 personas? Seems like quite a few. I get the need to personalize a bit, but are there clear distinctions within all of them, or do some of them have quite a bit of overlap and was just a difference of one dimension out of numerous dimensions?\n\nTLDR: how'd you know when was good to deem a set of dimensions as a persona instead of smaller number like 5-8 or proliferating it to 100?",
+   "commenter": {
+    "name": "Winson Liu",
+    "headline": "GTM/Revenue Operations Leader | ex-Rippling, Amplitude, & Adobe",
+    "linkedin_url": "https://www.linkedin.com/in/winsonjliu",
+    "urn": "ACoAAAILu9ABQg7G_3TVOCILoEx3tJKIa97xcbQ"
+   },
+   "posted_at": "2026-03-28T05:19:13.982Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7443292762340392961)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "static table builds in clay forced most to get into the habit of building static like this. though I agree, it's definitely not best practice. ",
+   "commenter": {
+    "name": "\ud83e\udd16 Jacob Tuwiner",
+    "headline": "HubSpot & Clay managed services",
+    "linkedin_url": "https://www.linkedin.com/in/jacob-tuwiner",
+    "urn": "ACoAACKkNs4BcmsDQOjjwdJiTczv0Ryv4PXKNag"
+   },
+   "posted_at": "2026-03-27T13:48:04.235Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_nWGz4958j3Y",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

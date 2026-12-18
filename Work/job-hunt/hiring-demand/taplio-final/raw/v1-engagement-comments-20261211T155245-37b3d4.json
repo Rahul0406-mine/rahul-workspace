@@ -1,0 +1,136 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7431588965545144320)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Love the simplicity tbh the only tweak perhaps would be to spot orgs with real movement rather than betting just on ICP like orgs with no context \ud83e\udee1",
+   "commenter": {
+    "name": "Georgi Furnadzhiev",
+    "headline": "Spot who is about to hire | CEO @Signalbase",
+    "linkedin_url": "https://www.linkedin.com/in/georgi-furnadzhiev",
+    "urn": "ACoAADL-V-kBZ5Dd-k90zDpKft0ia3Qr36MFn1M"
+   },
+   "posted_at": "2026-02-23T06:41:21.633Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430992282658680832)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "You also *maintain* the system yourself \ud83d\ude2c",
+   "commenter": {
+    "name": "Trevor Fox",
+    "headline": "Growth \u2022 Data \u2022 Strategy",
+    "linkedin_url": "https://www.linkedin.com/in/trevormfox",
+    "urn": "ACoAAAuStLcBK0wTrkOnv0TQouxAsdTqi3Jse6M"
+   },
+   "posted_at": "2026-02-21T15:10:21.347Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430952233846042624)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Love this Joe and fully agree!",
+   "commenter": {
+    "name": "Nick Janes",
+    "headline": "Co-Founder @ dialed.tech | We Build Your GTM Operations Around Attio | Creator of DeckParse, Dialed Forms, Public Views & DeDupe",
+    "linkedin_url": "https://www.linkedin.com/in/nickjanesdotcom",
+    "urn": "ACoAAA6KkWwB6Hvrq6kFZ5yOs7J-mJ2GGXg_cuo"
+   },
+   "posted_at": "2026-02-21T12:31:12.966Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430802923229540352)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "I love this, and I laugh a bit because this was the OG way to do it. It was just hard and expensive so nobody did. Then came low code tools, then connectors, and then ai driven versions, and now we are back to 2010s. Building is sexy again because building has never been easier.",
+   "commenter": {
+    "name": "Austin Hay",
+    "headline": "Applied AI, Growth, Systems & Ops \u2022 Khosla Ventures \u2022 Growth Stack Mafia",
+    "linkedin_url": "https://www.linkedin.com/in/austinahay",
+    "urn": "ACoAAAI7hBcBqFPY9gXTXFQqsfiRBfIOYdWU2zc"
+   },
+   "posted_at": "2026-02-21T02:37:54.540Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430762526365081600)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "100%, the closer to the metal the better. AI coding tools have changed everything. \n\na curious, motivated ops person can cover so much more ground themselves, so much faster than ever before.\n\ngone are the days of learning to configure your tech stack or data enrichment pipeline tool by tool in individual UIs to make everything work, one centralized hub orchestrating through claude code is the future.",
+   "commenter": {
+    "name": "Liam Redmond",
+    "headline": "Senior Director, RevOps @ Recharge | Founder",
+    "linkedin_url": "https://www.linkedin.com/in/liamredmond1",
+    "urn": "ACoAABxx5_QBfSJbJyE-KR5WkBstobbkyJbdkIA"
+   },
+   "posted_at": "2026-02-20T23:57:23.177Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430745348513472512)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Totally agree - it takes a considerable amount of time to vet, implement, and evaluate a vendor, so before I start thinking about buying something, I always take a day to see if I can build it myself.\n\nTLDR: Most of the \u201cSDR as a service\u201d functionality can be built in a few hours with cursor and deployed on modal.\n\nI\u2019ve been calling it the MAD stack\n\nModal: infra where our lead routing server  and background jobs run\n\nAgents: sits on top of the code, data, and CRM to give insights, make decisions, and enable sellers\n\nData warehouse: centralizes data from all systems of record, centralizes business logic (e.g. account segmentation, lead scoring) to be reverse ETLd to systems of record",
+   "commenter": {
+    "name": "Chris Prinz",
+    "headline": "Member of GTM Staff (MOGS) at Modal",
+    "linkedin_url": "https://www.linkedin.com/in/chris-prinz",
+    "urn": "ACoAABZ5zoUByenki9a0t9azWmpZ7ezwHz_8fGU"
+   },
+   "posted_at": "2026-02-20T22:49:07.658Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430744390920204288)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "sequencers",
+   "commenter": {
+    "name": "Karim Za\u00efdi",
+    "headline": "cracked gtme | in my voice era",
+    "linkedin_url": "https://www.linkedin.com/in/karim7zaidi",
+    "urn": "ACoAAAZB9e4Bil7LwnxjPoJDli-3Cc0Zpjh8yno"
+   },
+   "posted_at": "2026-02-20T22:45:19.351Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430738383116705792)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Hell yeah! ",
+   "commenter": {
+    "name": "Justin Tung \u2601",
+    "headline": "Advisor / Consultant (Ex Ramp, Segment, Twilio, Airbnb)",
+    "linkedin_url": "https://www.linkedin.com/in/tungjustin",
+    "urn": "ACoAAAMwMzUBEpsNmXkNYLnxzepxSaIZ3RFz0hY"
+   },
+   "posted_at": "2026-02-20T22:21:26.978Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430734781178433536)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Full metal gtm alchemist",
+   "commenter": {
+    "name": "Mitchell Keller",
+    "headline": "learn GTM engineering | Daily tips on how to go from cold to sold \ud83c\udf05 GTM Education Lead @ Instantly ai",
+    "linkedin_url": "https://www.linkedin.com/in/mitchell-keller",
+    "urn": "ACoAADUppKQBlbmkU_2g8eEbDpsodn653D2yEK0"
+   },
+   "posted_at": "2026-02-20T22:07:08.210Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_d2ugCoPE0SI",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjozfQ"
+ }
+}

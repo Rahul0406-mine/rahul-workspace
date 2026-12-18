@@ -1,0 +1,23 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7414652751537872896,7414654807803695105)",
+   "post_urn": "urn:li:activity:7414652751537872896",
+   "text": "I love how you're carefully defining the direction this industry is taking.\n\nAt the end of the day, a GTMe is still a marketing person; any tactics to cover attract, engage and delight customers at scale while optimizing for speed",
+   "commenter": {
+    "name": "Ajayi Joel",
+    "headline": "GTME | RevOps | Building GTMe systems that help companies scale their revenue | Creator economy believer",
+    "linkedin_url": "https://www.linkedin.com/in/ajayijoel",
+    "urn": "ACoAABio4ycBqVO8-s8ISWXesock71ejD19P9TU"
+   },
+   "posted_at": "2026-01-07T13:11:03.806Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_cQ6hbTN2aEk",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

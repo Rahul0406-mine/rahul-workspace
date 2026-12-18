@@ -1,0 +1,716 @@
+{
+ "creator": "Nick Saraev",
+ "source_video": "5C_l4yBFeq8",
+ "how_read": "Each entry is one graphic seen on screen. 'measured' means a number taken from frames or audio by script. 'seen' means read from a frame by eye. 'inferred' means a guess the frames support but do not prove. Fonts read from frames are closest matches except where he names the font on screen.",
+ "tool_facts": {
+  "library_title": "Motion graphics library",
+  "template_count": 54,
+  "categories": {
+   "Data": 11,
+   "Process": 10,
+   "Compare": 10,
+   "UI": 11,
+   "Emphasis": 10,
+   "Explain": 1,
+   "Structure": 1
+  },
+  "components_rebuilt_here": 23,
+  "components_not_rebuilt": "41 of his 54 templates were never shown long enough on screen to copy. Names seen but not rebuilt: Leaderboard swap, Impact-effort quadrant, Numbered steps, Messy in clean out, Week video pipeline (kanban), Six week agency build (timeline), Hidden work iceberg, Automation pyramid, Tech layer stack, Balance scale, Code diff, Browser wireframe, The client dashboard, The build loop, Claude edits the scorer, Landing page first draft, Client onboarding automated, Lead to invoice."
+ },
+ "graphics": [
+  {
+   "id": "price-cards",
+   "name": "Price comparison cards",
+   "cat": "Compare",
+   "type": "motion",
+   "dur": 4.2,
+   "ui_id": "intro-price-cards",
+   "desc": "Three old prices sit in tiles. A highlighted row enters, the new price pops, the old prices strike through and grey.",
+   "layout": "Card on grain paper. Title and grey subtitle top left, three tiles in a row, one full-width highlight row below with an accent left rule.",
+   "fonts": "Chakra Petch bold for title and prices, small grey label above each price",
+   "colours": {
+    "paper": "#d3d3cb",
+    "card": "#ffffff",
+    "tile": "#f1f1ef",
+    "accent": "#e53913",
+    "accent_tint": "#fbe9e4"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "title and tiles settle in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.2,
+     "what": "highlight row enters",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.6,
+     "what": "new price pops 0.4 s after the row",
+     "conf": "measured"
+    },
+    {
+     "at_s": 2.4,
+     "what": "old prices strike through and grey about 0.8 s after the pop",
+     "conf": "measured"
+    }
+   ],
+   "refs": [
+    "i_price_cards.jpg",
+    "i_price_row.jpg",
+    "i_price_zero.jpg",
+    "i_price_strike.jpg"
+   ]
+  },
+  {
+   "id": "count-donut",
+   "name": "Count-up stat with donut",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 6.2,
+   "ui_id": "intro-count-donut",
+   "desc": "A big number counts up, then a donut fills to 100 percent beside it.",
+   "layout": "Number left, thin vertical rule, donut right. Title top left.",
+   "fonts": "Chakra Petch bold, number about 88 px in a 960 px frame",
+   "colours": {
+    "track": "#e6e2d8",
+    "ring": "#e53913",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "number counts 0 to 30 over about 2 s",
+     "conf": "measured"
+    },
+    {
+     "at_s": 3.8,
+     "what": "donut starts 3.6 to 4.0 s after the counter starts (frames 0226 to 0246 at 5 fps)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 3.8,
+     "what": "donut fills 0 to 100 percent over about 1.2 s",
+     "conf": "measured"
+    }
+   ],
+   "refs": [
+    "i_count_0.jpg",
+    "i_count_30.jpg",
+    "i_donut_34.jpg",
+    "i_donut_100.jpg"
+   ]
+  },
+  {
+   "id": "process-row",
+   "name": "Five step process row",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 4.8,
+   "ui_id": "intro-process-row",
+   "desc": "Five chips appear together. The first is outlined as the human step, the rest tint in left to right, then a 100 percent rule draws.",
+   "layout": "Title and subtitle top left, five chips with small arrows, two labelled rules underneath.",
+   "fonts": "Chakra Petch bold in the chips, small grey sub label",
+   "colours": {
+    "chip": "#f1f1ef",
+    "outline": "#222222",
+    "tint": "#fbe3dc",
+    "accent": "#e53913"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "chips appear together",
+     "conf": "measured"
+    },
+    {
+     "at_s": 1.0,
+     "what": "first chip outlined with the label Human",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.8,
+     "what": "other four tint left to right over about 1.2 s",
+     "conf": "measured"
+    },
+    {
+     "at_s": 3.3,
+     "what": "100 percent rule and label draw",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "i_process_chips.jpg",
+    "i_process_tint.jpg",
+    "i_process_done.jpg"
+   ]
+  },
+  {
+   "id": "headline-blur",
+   "name": "Headline only with blur wipe",
+   "cat": "Emphasis",
+   "type": "motion",
+   "dur": 3.2,
+   "ui_id": "intro-headline",
+   "desc": "A single bold headline blurs in and blurs out. Used as the beat between graphics.",
+   "layout": "Title top left on the card, nothing else.",
+   "fonts": "Chakra Petch bold",
+   "colours": {
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "blur 18 px to 0 and fade in over 0.4 s (frames 0222 sharp, 0224 blurred, 0226 sharp: so 0.4 s plus or minus 0.4 s)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 2.6,
+     "what": "blur out over 0.4 s (frames 0222 sharp, 0224 blurred, 0226 sharp: so 0.4 s plus or minus 0.4 s)",
+     "conf": "measured"
+    }
+   ],
+   "refs": [
+    "i_blur_wipe.jpg"
+   ]
+  },
+  {
+   "id": "setting-slider",
+   "name": "Setting slider",
+   "cat": "Explain",
+   "type": "motion",
+   "dur": 3.6,
+   "ui_id": "b0-slider",
+   "desc": "A setting on a scale. The knob drops onto the spoken value and the value word appears.",
+   "layout": "Title and subtitle top left, Low and Max at the track ends, value word centred under the knob with a small grey note.",
+   "fonts": "Chakra Petch bold for the value and ends",
+   "colours": {
+    "track": "pale accent to full accent gradient",
+    "knob": "#ffffff with ink ring and accent dot"
+   },
+   "animation": [
+    {
+     "at_s": 0.4,
+     "what": "knob drops in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.2,
+     "what": "value word fades in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "r_1812.jpg"
+   ]
+  },
+  {
+   "id": "prompt-card",
+   "name": "Typing prompt card",
+   "cat": "UI",
+   "type": "motion",
+   "dur": 4.6,
+   "ui_id": "b0-prompt",
+   "desc": "A prompt file types in line by line while a request counter ticks.",
+   "layout": "File name in mono top left, counter top right in accent, four rows with a mono accent label left and large text right.",
+   "fonts": "Chakra Petch mono-feel labels, large sans line text, dashed pills for placeholders",
+   "colours": {
+    "label": "#e53913",
+    "pill": "dashed grey"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "each line types in about 0.9 s, caret follows",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.2,
+     "what": "counter goes 1/4 to 4/4",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1812.jpg"
+   ]
+  },
+  {
+   "id": "filter-funnel",
+   "name": "Filtering funnel",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 4.6,
+   "ui_id": "b0-funnel",
+   "desc": "Dots fall through a two stage funnel while counts tick and a kept percentage lands.",
+   "layout": "Left stat stack, funnel centre, big accent percentage right.",
+   "fonts": "Serif title in the source style, Chakra Petch in the house style",
+   "colours": {
+    "funnel": "pale accent",
+    "dots": "#111111",
+    "pct": "#e53913"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "dots fall, most stop at the first stage",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.2,
+     "what": "kept percentage appears",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1620.jpg"
+   ]
+  },
+  {
+   "id": "hero-stat",
+   "name": "Hero stat",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "b1-01-hero-stat",
+   "desc": "One big number counts up, its label rises, a change chip pops, three parts fill below.",
+   "layout": "Big number left, change chip right, divider, three sub stats with bars.",
+   "fonts": "Chakra Petch bold, number about 110 px",
+   "colours": {
+    "chip": "#e53913",
+    "bars": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "number counts up over about 1.6 s",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.9,
+     "what": "change chip pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.4,
+     "what": "three bars fill in turn",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1824.jpg"
+   ]
+  },
+  {
+   "id": "ranked-bars",
+   "name": "Ranked bars",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 4.2,
+   "ui_id": "b1-02-ranked-bars",
+   "desc": "Five bars grow from the left edge in turn while their values count up.",
+   "layout": "Title top left, label column, bars, value right. Top bar in accent.",
+   "fonts": "Chakra Petch bold values",
+   "colours": {
+    "bar": "#9a9a96",
+    "top": "#e53913"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "bars grow one after another, about 0.35 s apart",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1836.jpg"
+   ]
+  },
+  {
+   "id": "line-chart",
+   "name": "Self drawing line chart",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 6.2,
+   "ui_id": "b1-03-line-chart",
+   "desc": "Axis and grid fade in, the line draws itself past a marked event, the end point pops with its value.",
+   "layout": "Title top left, chart fills the card, big accent value top right, dashed event marker with a small label.",
+   "fonts": "Chakra Petch bold title and value, small grey axis labels",
+   "colours": {
+    "line": "#e53913",
+    "area": "#fbe3dc",
+    "marker": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "axis and grid fade in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.6,
+     "what": "line draws over about 3.6 s",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.4,
+     "what": "end point pops",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1836.jpg"
+   ]
+  },
+  {
+   "id": "before-after",
+   "name": "Before and after",
+   "cat": "Compare",
+   "type": "motion",
+   "dur": 3.6,
+   "ui_id": "b1-04-before-after",
+   "desc": "Two big numbers side by side. An arrow draws between them and a change badge pops.",
+   "layout": "Title top left, two numbers with small labels, arrow between, accent badge.",
+   "fonts": "Chakra Petch bold",
+   "colours": {
+    "before": "#8a8a86",
+    "after": "#111111",
+    "badge": "#e53913"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "title and before number blur in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.2,
+     "what": "arrow draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.8,
+     "what": "after number and badge pop",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1836.jpg"
+   ]
+  },
+  {
+   "id": "pipeline-token",
+   "name": "Pipeline token",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 5.2,
+   "ui_id": "b2-02-pipeline",
+   "desc": "A token runs through five stage boxes. Each lights as it passes and the stats row counts up.",
+   "layout": "Stage boxes in a row, stats row with a timer, a stage counter and minutes of manual work.",
+   "fonts": "Chakra Petch bold stats",
+   "colours": {
+    "lit": "#e53913",
+    "box": "#f1f1ef"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "token passes each box in turn, about 0.8 s apart",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.3,
+     "what": "stats count with it",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_2040.jpg"
+   ]
+  },
+  {
+   "id": "ticking-checklist",
+   "name": "Ticking checklist",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 5.2,
+   "ui_id": "b2-06-checklist",
+   "desc": "Five tasks tick off one by one with a drawn tick and a strike; the counter climbs.",
+   "layout": "Counter top right in accent, rows with a tick box and text.",
+   "fonts": "Chakra Petch bold counter, regular row text",
+   "colours": {
+    "tick": "#e53913"
+   },
+   "animation": [
+    {
+     "at_s": 0.5,
+     "what": "one task ticks about every 0.85 s",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1844.jpg"
+   ]
+  },
+  {
+   "id": "chat-thread",
+   "name": "Chat thread",
+   "cat": "UI",
+   "type": "motion",
+   "dur": 4.2,
+   "ui_id": "b4-01-chat-thread",
+   "desc": "User and assistant bubbles appear in turn; three dots type before each reply, the last one fills in.",
+   "layout": "Avatar left, bubbles stacked, input bar low.",
+   "fonts": "Sans body",
+   "colours": {
+    "bubble": "#efefec",
+    "avatar": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "user bubble",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.1,
+     "what": "typing dots",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.9,
+     "what": "reply fills in",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1852.jpg"
+   ]
+  },
+  {
+   "id": "terminal-run",
+   "name": "Terminal run",
+   "cat": "UI",
+   "type": "motion",
+   "dur": 4.4,
+   "ui_id": "b4-02-terminal",
+   "desc": "A command types with a caret, output lines print one by one, then a success line.",
+   "layout": "Dark window inside the card, three window dots, mono text.",
+   "fonts": "Mono",
+   "colours": {
+    "window": "#111111",
+    "text": "#f4f4f4",
+    "ok": "#e53913"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "command types over about 1 s",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.6,
+     "what": "output lines print about 0.5 s apart",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1852.jpg"
+   ]
+  },
+  {
+   "id": "delegation-tree",
+   "name": "Delegation tree",
+   "cat": "Structure",
+   "type": "motion",
+   "dur": 3.8,
+   "ui_id": "b0-tree",
+   "desc": "One node delegates to five. The tree draws itself branch by branch.",
+   "layout": "Root box top centre, a horizontal bar, five branches down to child boxes.",
+   "fonts": "Serif title in the source style, small sans in the boxes",
+   "colours": {
+    "line": "#111111",
+    "root": "#ffffff with ink border"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "root box, then stem line",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "bar and five branches draw",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.8,
+     "what": "children appear left to right",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1620.jpg",
+    "r_0918.jpg"
+   ]
+  },
+  {
+   "id": "fan-out-merge",
+   "name": "One task, four agents",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 4.4,
+   "ui_id": "b3-fan-out",
+   "desc": "A task fans out into four parallel lanes that fill, then merge into one result.",
+   "layout": "Task box left, four lanes, accent result box right.",
+   "fonts": "Chakra Petch bold",
+   "colours": {
+    "result": "#e53913",
+    "lane": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0.4,
+     "what": "lines fan out",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "lanes fill at different speeds",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.2,
+     "what": "merge to result",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "r_1824.jpg"
+   ]
+  },
+  {
+   "id": "serif-headline-glow",
+   "name": "Serif headline on horizon glow",
+   "cat": "Emphasis",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "pub-premise",
+   "desc": "Four line statement over charcoal with an orange horizon glow. Lines alternate serif and sans and the last phrase turns accent.",
+   "layout": "Left aligned stack, glow along the top edge, face cam inset right.",
+   "fonts": "Instrument Serif light for lines 1 and 3, bold sans for lines 2 and 4 (closest match)",
+   "colours": {
+    "bg": "#101010",
+    "glow": "#e8572a",
+    "ink": "#f4f4f4",
+    "accent": "#e8794f"
+   },
+   "animation": [],
+   "refs": [
+    "r_0196.jpg"
+   ]
+  },
+  {
+   "id": "pyramid",
+   "name": "Pyramid",
+   "cat": "Structure",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "pub-pyramid",
+   "desc": "A three level pyramid with orange apex fading into the dark base and labels on the right.",
+   "layout": "Serif title top left, triangle left of centre, three labels right with small grey subtitles.",
+   "fonts": "Instrument Serif title, light sans labels",
+   "colours": {
+    "bg": "#161616",
+    "apex": "#e8794f",
+    "base": "#222222"
+   },
+   "animation": [],
+   "refs": [
+    "r_0168.jpg"
+   ]
+  },
+  {
+   "id": "social-post-card",
+   "name": "Social post card",
+   "cat": "UI",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "pub-post",
+   "desc": "A post on a dark page: avatar, handle, follow, a block of text and engagement counts, next to a portrait capture.",
+   "layout": "Portrait capture left, post column right, thin border, black page.",
+   "fonts": "Platform UI sans",
+   "colours": {
+    "bg": "#000000",
+    "text": "#e7e7e7",
+    "sub": "#8a8a8a"
+   },
+   "animation": [],
+   "refs": [
+    "r_0230.jpg"
+   ]
+  },
+  {
+   "id": "article-card",
+   "name": "Article card",
+   "cat": "UI",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "pub-article",
+   "desc": "A white article page with serif headline floats on a dark frame with its image below.",
+   "layout": "White card, small site bar, serif headline, subhead, image with orange tone.",
+   "fonts": "Serif headline",
+   "colours": {
+    "bg": "#101010",
+    "page": "#ffffff",
+    "image": "#e0802e"
+   },
+   "animation": [],
+   "refs": [
+    "r_0897.jpg"
+   ]
+  },
+  {
+   "id": "retro-news-card",
+   "name": "Retro OS news card",
+   "cat": "Emphasis",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "short-retro",
+   "desc": "Faceless news card for his shorts: an old desktop window with status lines, a big pixel headline and a light caption bar.",
+   "layout": "Portrait frame, window centred, taskbar and player strip below.",
+   "fonts": "Pixel display for the headline, mono for status lines (closest match)",
+   "colours": {
+    "bg": "#06121f",
+    "window": "#0d2a5a",
+    "headline": "#ff6fb0",
+    "caption": "#e9e9e4"
+   },
+   "animation": [],
+   "refs": [
+    "r_0262.jpg"
+   ]
+  },
+  {
+   "id": "screen-share-frame",
+   "name": "Screen share on sage with face cam",
+   "cat": "Structure",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "layout-screen-share",
+   "desc": "A rounded dark window on a blurred sage background with the face cam card overlapping the right edge.",
+   "layout": "Window 85 percent wide on the left, face cam card at right middle, overlap about 13 px.",
+   "fonts": "None",
+   "colours": {
+    "bg": "#9bb08a to #b9c9a3 blur",
+    "window": "#0b0b0b"
+   },
+   "animation": [],
+   "refs": [
+    "r_1620.jpg",
+    "r_1812.jpg"
+   ]
+  }
+ ]
+}

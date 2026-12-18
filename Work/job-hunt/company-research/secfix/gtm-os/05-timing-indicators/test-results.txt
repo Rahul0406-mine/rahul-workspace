@@ -1,0 +1,75 @@
+PASS every real signal passes validation
+PASS every fixture passes validation (fixtures are valid inputs that carry flags)
+PASS signal ids are unique across both files
+PASS real signals are all public source and none synthetic
+PASS every fixture is data origin synthetic, labelled, on a synthetic company
+PASS every record has all three dates as separate fields and an observed date
+PASS event, publication and observed dates differ in at least one real signal (Atira funding)
+PASS Atira funding keeps event 2026-09-03, publication 2026-09-09, observed 2026-12-12
+PASS event date equal to publication date always states its basis (assumed or stated)
+PASS evidence and interpretation are separate fields, interpretation labelled hypothetical assumption
+PASS no signal reads as purchase intent: no banned phrase in any interpretation
+PASS every signal says it is not evidence of purchase intent and carries purchase intent evidence none by itself
+PASS there are not found and not checked signals in the real file
+PASS every not found or not checked signal is incomplete, has no event date and carries no negative wording
+PASS not found signals say 'unknown, not a negative'
+PASS no found signal is graded stale or no fit by an absence
+PASS clarait funding is labelled conflicting
+PASS clarait hiring is labelled conflicting
+PASS Kickscale old funding is stale on an assumed event date and the evidence is stale
+PASS Kickscale trust page update is fresh only on a page update stamp, kind unknown, content change not verified, recheck kept
+PASS a baseline statement is not read as a change: no rule applied
+PASS pretix unlabelled page date stays unverified and is not used as an event date
+PASS freshness rules differ per signal type (not one blanket cutoff)
+PASS every rule is marked GUESS with no source
+PASS hiring statement (not a listed role) has no hiring rule applied
+PASS freshness_result values are only the named labels
+PASS a company with undated funding gets no rule, not stale (Atmen)
+PASS fixture FX-01 (irrelevant hiring) gets exactly the expected flags
+PASS fixture FX-02 (old funding) gets exactly the expected flags
+PASS fixture FX-03 (conflicting dates) gets exactly the expected flags
+PASS fixture FX-04a (duplicate pair, first copy) gets exactly the expected flags
+PASS fixture FX-04b (duplicate pair, second copy of the same event and source) gets exactly the expected flags
+PASS fixture FX-05 (vanished source) gets exactly the expected flags
+PASS fixture FX-06 (real but irrelevant) gets exactly the expected flags
+PASS fixture FX-07 (misleading) gets exactly the expected flags
+PASS fixture irrelevant hiring is not a timing candidate
+PASS fixture old funding is graded stale on a stated event date by the rule
+PASS fixture conflicting dates is conflicting, has no single event date and lists both dates
+PASS fixture duplicate: second copy is flagged duplicate, first is not, real file has no duplicates
+PASS fixture vanished source is unverified at low confidence
+PASS fixture real but irrelevant signal has no freshness rule and is not a candidate
+PASS fixture cosmetic security edit is flagged cosmetic and gets no freshness rule despite a recent date
+PASS duplicate detection finds no duplicate among real signals
+PASS DELIBERATE FAILURE: purchase intent wording is rejected
+PASS DELIBERATE FAILURE: missing purchase intent caveat is rejected
+PASS DELIBERATE FAILURE: observed date missing is rejected
+PASS DELIBERATE FAILURE: event date after the observed date is rejected
+PASS DELIBERATE FAILURE: not found written as a negative is rejected
+PASS DELIBERATE FAILURE: not found graded supported is rejected
+PASS DELIBERATE FAILURE: conflicting dates stored as supported is rejected
+PASS DELIBERATE FAILURE: freshness result that differs from the rule is rejected
+PASS DELIBERATE FAILURE: cosmetic edit marked as a timing candidate is rejected
+PASS DELIBERATE FAILURE: review status accepted at creation is rejected
+PASS DELIBERATE FAILURE: interpretation not labelled hypothetical is rejected
+PASS DELIBERATE FAILURE: unknown signal type is rejected
+PASS every applied hiring result reads currently listed at observation, never fresh
+PASS funding results split stated from assumed event dates
+PASS only the Atira round has a stated event date; the other six dated rounds are assumed from the article date
+PASS freshness group agrees with the result on every record
+PASS relevance value hypothesized_relevance replaces candidate everywhere
+PASS no file text uses the overstated label fresh supported candidate signal
+PASS interpretations of found signals read potential timing context only
+PASS no interpretation has a missing full stop (no lower case word run into This is)
+PASS DELIBERATE FAILURE: hiring result called fresh is rejected
+PASS DELIBERATE FAILURE: page update stamp that claims a verified content change is rejected
+PASS DELIBERATE FAILURE: the old label fresh supported candidate signal in a record is rejected
+PASS interface test: every real signal joins records.jsonl by company id (no orphan signals)
+PASS interface test: every company in records.jsonl has at least one signal (no orphan records)
+PASS interface test: no fixture joins a real record
+PASS interface test: every funding signal with a date matches the record's funding source date when the record has one
+PASS interface test: the clarait record and the clarait signals agree it is conflicting
+PASS interface test: signals do not change fit (no fit field in any signal)
+PASS interface test: a record with no funding found has a not found signal (pretix)
+PASS review status is pending on every record
+74 of 74 passed

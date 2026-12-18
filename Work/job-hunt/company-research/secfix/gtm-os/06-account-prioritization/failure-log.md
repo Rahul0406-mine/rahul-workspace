@@ -1,0 +1,14 @@
+# Failure log, slice 6
+
+| What failed or was found | Effect | Handling |
+| --- | --- | --- |
+| The build copy sits in a build folder where the sibling slice folders do not exist, so the relative paths found no inputs on the first run | Build stopped with a file not found error | Added the optional environment variable `GTM_OS_BASE`; the default stays the sibling folders, which is correct at the live position. The variable was used only for the run from the build folder |
+| Under the default rules timing changes no position among the ten | The ranking equals slice 4; a reader may ask why timing is in the ranking at all, and the review found no test showed the tie-break working | Reported plainly. A synthetic unit test now shows two identical fit assessments reordering through the default timing tie-break; on the real ten it still breaks no tie. The list is called a triage view |
+| The review found the old output ranked all ten, giving the unverified and disqualified companies ranks 6 to 10 | The numbers implied a prospect order that does not exist | Only the five opportunity companies carry a triage rank; Klarent sits in a review group and the four no fit companies in a disposition group with recheck flags |
+| A first run with timing placed first in the key order let Klarent sort above clarait and reebuild | A rule order could lift a review company above the opportunity group | The group is now the first sort key and cannot be reordered; the test that caught it passes |
+| A shorter funding window alone does not change the order | Looks as if the window does nothing | Declared in the rules and tested: the window changes the labels, the key order decides whether they matter |
+| Sipfront and Delta Labs tie on every key | Position 1 versus 2 is meaningless | Declared in each row reason; the company id breaks the tie |
+| The first version of this log described a stale Atmen weak mark in the slice 4 table | The claim no longer holds: the slice 4 table is now written from fit.jsonl by the builder, so the two cannot disagree | Claim removed; the slice 4 table and the saved file are generated from the same data |
+| Unknown timing has to sit somewhere in an order | Placing it below stale would turn unknown into negative; placing it above would reward missing data | Stale, no rule, not found and not checked share one level, behind fresh. Tested. It still favours companies that have a fresh signal |
+| No test failed on the first run | None | Reported honestly. Tests share the builder's code, so they catch drift, not a wrong rule. The alternate rule test and the deliberate failures were checked to fail in the right way |
+| Timing counts overlap (not found is also no rule) | A column sum is not the signal total | Stated in the table key; counted plus flagged equals total is tested |

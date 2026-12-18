@@ -1,0 +1,121 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7454519155761950720,7454897969495064576)",
+   "post_urn": "urn:li:activity:7454519801542111233",
+   "text": "Love this level of context depth. Graph links solve for nuance and debugging, not just filling boxes. Makes the whole thing way less brittle.",
+   "commenter": {
+    "name": "Herve Soursou",
+    "headline": "GTM Engineer & GTM System Architect | ex- Maersk, Mercedes-Benz, YouSee | 4x SaaS Startup Co-founder",
+    "linkedin_url": "https://www.linkedin.com/in/hervesoursou",
+    "urn": "ACoAAAADiAcBzWaGdrH0AT1GbGUB_62ThpvgRyI"
+   },
+   "posted_at": "2026-04-28T14:23:01.235Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7454519155761950720,7454776169373270017)",
+   "post_urn": "urn:li:activity:7454519801542111233",
+   "text": "I posted a post not long ago about the idea of modelling your business as a dynamic graph, I\u2019m glad I see this being applied ",
+   "commenter": {
+    "name": "Vitalie Costas",
+    "headline": "RevOps - GTM Architect & Engineer",
+    "linkedin_url": "https://www.linkedin.com/in/vitalie-costas",
+    "urn": "ACoAADoBQqgBv1JHXYh3lMPgbASJ8Wb3rQ-4ad0"
+   },
+   "posted_at": "2026-04-28T06:19:01.823Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7454519155761950720,7454574236205215744)",
+   "post_urn": "urn:li:activity:7454519801542111233",
+   "text": "Interesting... following closely!",
+   "commenter": {
+    "name": "Brandon Guerrero",
+    "headline": "Senior GTM Engineer | AI-Native Revenue Systems | Technical Scoping, Automation & Enablement",
+    "linkedin_url": "https://www.linkedin.com/in/bmguerrero",
+    "urn": "ACoAABwGd9kBoXaQLEatmOycieqTz5eGDzr6rq4"
+   },
+   "posted_at": "2026-04-27T16:56:37.203Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7454519155761950720,7454569175773163520)",
+   "post_urn": "urn:li:activity:7454519801542111233",
+   "text": "Nice! Doing something similar - creating paragraphs as building blocks - then merging for email construction. But dude, there\u2019s so much drift on the last piece \ud83e\udd72 very curius to see your outputs",
+   "commenter": {
+    "name": "Panos Sisamos",
+    "headline": "Creative GTM is the only moat. \ud83e\udde0",
+    "linkedin_url": "https://www.linkedin.com/in/panos-sisamos",
+    "urn": "ACoAAC6wb0UBWcJOrjLypDs84RkNT6JzTZPvQiE"
+   },
+   "posted_at": "2026-04-27T16:36:30.703Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7454519155761950720,7454567529076871169)",
+   "post_urn": "urn:li:activity:7454519801542111233",
+   "text": "Doing the same over here. The work becomes the context building and it\u2019s definitely more interesting anyway. Nice vid/post \ud83d\ude4c",
+   "commenter": {
+    "name": "David Reich",
+    "headline": "Building AI GTM",
+    "linkedin_url": "https://www.linkedin.com/in/david-reich-38a721196",
+    "urn": "ACoAAC4GXtoBS8K8z5BtfEdFEL-voweHv51fG_w"
+   },
+   "posted_at": "2026-04-27T16:29:58.100Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7454519155761950720,7454561010914471938)",
+   "post_urn": "urn:li:activity:7454519801542111233",
+   "text": "Spot on as always Joe Rhew, and appreciate the shout.\n\nPeople are starting to wake up to the realization that all the static prompts were just actually a fancier version of the same old template problem (stale, silo'd, management nightmare), but with the twist of them actually holding back your AI progress now. Your agents want to walk a context graph and get access to a surface it can reason across, they no longer need (or want) the rigidness and almost immediate staleness of context that gets welded into prompts.",
+   "commenter": {
+    "name": "Zach Vidibor",
+    "headline": "Co-founder @ Octave | Building the context layer for GTM",
+    "linkedin_url": "https://www.linkedin.com/in/zachvidibor",
+    "urn": "ACoAAANKMHMBnPoOv72crElbJDbrRUpldM4CjhE"
+   },
+   "posted_at": "2026-04-27T16:04:04.049Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7454519155761950720,7454549218763128832)",
+   "post_urn": "urn:li:activity:7454519801542111233",
+   "text": "This is very interesting! \nLetting the smarter LLM take over vs our limited copy with defined variables. \nHow are you building context graph nodes into your workflow- what's the architecture look like ? Is it set of defined fields or everything you know about the customer such as all existing touchpoints? ",
+   "commenter": {
+    "name": "Abhijith Shetty",
+    "headline": "Building Legos @ Clutch",
+    "linkedin_url": "https://www.linkedin.com/in/abhijith-shetty",
+    "urn": "ACoAAAafQOYBEPn792pvydis7q_hZQky7jqPNLo"
+   },
+   "posted_at": "2026-04-27T15:17:12.582Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7454519155761950720,7454535563161960448)",
+   "post_urn": "urn:li:activity:7454519801542111233",
+   "text": "This is what redesign from first principles looks like. How do you think about the signal / trigger for the outbound account or cohort when you\u2019re composing everything from scratch?",
+   "commenter": {
+    "name": "Sam Gong",
+    "headline": "Co-Founder at Fresh Context",
+    "linkedin_url": "https://www.linkedin.com/in/rsamgong",
+    "urn": "ACoAAAFqsI0BqcQKWn2_g-8hC1gN7S1ANopL5rg"
+   },
+   "posted_at": "2026-04-27T14:22:56.832Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_Xce5ms0P4M",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

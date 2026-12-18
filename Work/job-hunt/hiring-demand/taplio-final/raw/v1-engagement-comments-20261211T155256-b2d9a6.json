@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430648063850930176)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "That opening line got me amped  \ud83d\udca5 ",
+   "commenter": {
+    "name": "Shane Firek",
+    "headline": "GTM Systems Architect | AI-Native Revenue Infrastructure | B2B SaaS",
+    "linkedin_url": "https://www.linkedin.com/in/shanefirek",
+    "urn": "ACoAABgxzYABeP14AZ-S3zAHJygqetm2ei3KM4c"
+   },
+   "posted_at": "2026-02-20T16:22:33.188Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430646804460920832)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "This is a meaningful shift.\n\nOwning the GTM stack instead of stitching vendors together changes the control surface. You\u2019re no longer bending process to fit tooling. You\u2019re designing the system around your motion.\n\nBut the real advantage isn\u2019t writing your own code. It\u2019s tightening the feedback loop between signal and decision. If owning the pipeline means faster iteration tied to revenue quality and margin, that compounds.\n\nIf it just creates more custom infrastructure to maintain, it\u2019s complexity in a new form.\n\nBare metal GTM only wins if it sharpens the economic spine of the business \u2014 not just the technical one.",
+   "commenter": {
+    "name": "Rufus Salami",
+    "headline": "VP Growth & Commercial Director | GTM, Product Growth, Revenue Transformation & P&L | $50M+ Impact | UAE \u2022 UK \u2022 Global",
+    "linkedin_url": "https://www.linkedin.com/in/rufussalami",
+    "urn": "ACoAAAF_rwMBB1mtF6GydcjTRid8m5rmaxlxGok"
+   },
+   "posted_at": "2026-02-20T16:17:32.926Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430640490556928000)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "totally agree and love this -- wdyt about twentycrm for this been on my radar lately",
+   "commenter": {
+    "name": "Harris Kenny",
+    "headline": "Founder @ OutboundSync | Get outbound data in Salesforce & HubSpot | AI agent-friendly API, MCP, and more",
+    "linkedin_url": "https://www.linkedin.com/in/harriskenny",
+    "urn": "ACoAAAMRf5EBQw63ClGTMoTu-LfxWTALWuU2r-U"
+   },
+   "posted_at": "2026-02-20T15:52:27.573Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430639215488516097)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "big fan of the terminology - if you wanna win at GTM long term, owning the process is important IMO. Non-tech people may have a hard time wrapping their heads around the value but as AI gets better and better, achieving these systems will feel more and more reasonable",
+   "commenter": {
+    "name": "Roshan Kathir",
+    "headline": "Co-Founder @ Kale Acquisition",
+    "linkedin_url": "https://www.linkedin.com/in/roshankathir",
+    "urn": "ACoAAB0CwN0BGIxC-tzRH5UXRC__ZMmJ7xcWmhs"
+   },
+   "posted_at": "2026-02-20T15:47:23.574Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430627280051191809)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "I recently started experimenting with open source tools, running it in your own server does make a big impact Joe",
+   "commenter": {
+    "name": "Mathew Joseph",
+    "headline": "Clay Certified GTM Engineer | I help founders move beyond referral-only pipeline by building outbound systems their teams own and run",
+    "linkedin_url": "https://www.linkedin.com/in/gtm-engineer-mathew",
+    "urn": "ACoAACB6Q3oBqW7pTKi0q1RoTnwp1c4mQU1Xu54"
+   },
+   "posted_at": "2026-02-20T14:59:57.944Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_vp08pJ1ujI",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

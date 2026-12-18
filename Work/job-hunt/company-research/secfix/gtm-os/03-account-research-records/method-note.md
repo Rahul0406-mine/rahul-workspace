@@ -1,0 +1,8 @@
+# Method note, slice 3
+
+1. Candidates: free web searches on funding news for small European software companies (9 searches; two seedtable pages returned HTTP 403 and were skipped).
+2. Per company: start from the news article, find the company's own domain, read the homepage and security, trust, about and careers pages (up to 4 pages each) through a fetch agent. Only page text is recorded; quotes kept short.
+3. Records follow workflow 2's Company object plus provenance fields from plan v2. A field with no source is written `unknown` with evidence status incomplete.
+4. Certificate rule (workflow 1): a stated certificate is `held` with the quote and the claim noted; a statement that does not say the company is certified (built on the standard, certified data centres) stays `unknown`; a missing badge or page is never a negative. Added after the ChatGPT review: every held status also carries a verification status (company claim not independently verified; trust centre listing or certificate download offered but not inspected); evidence status stays supported at medium confidence for a company statement, so one rule applies to Atira, Atmen and Klarent. A held certificate is a provisional disqualifier only: renewal or a further framework is unknown. Unknown fields also carry a search state (found, not found after search, not checked). Segment is a hypothetical assumption set in slice 4. Company size is unknown for 8 of 10 and is never inferred from funding or appearance.
+5. Review status is pending for every record. A person decides acceptance in a later slice.
+6. Rebuild: `python3 build_records.py` writes `records.jsonl`; `python3 test_records.py` runs the test set.

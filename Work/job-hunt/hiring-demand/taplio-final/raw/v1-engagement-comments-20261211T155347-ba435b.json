@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421993287844139008)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "Spencer thank you for your wisdom",
+   "commenter": {
+    "name": "Mathias Powell",
+    "headline": "VP, GTM Ops @ 2X",
+    "linkedin_url": "https://www.linkedin.com/in/mathias-powell",
+    "urn": "ACoAADdv12EB7PfjZFZo2R35xDbbkfJXyXnKCNc"
+   },
+   "posted_at": "2026-01-27T19:11:33.790Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421988311025553408)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "i\u2019d be curious how you track pipeline attribution as part of this workflow (eg: is it as simple as 1) campaign object and 2) source tagging? or\nsomething else) ",
+   "commenter": {
+    "name": "brendan short",
+    "headline": "Founder, The Signal (AI x GTM newsletter and live show) | Playing long-term games with long-term people \ud83e\udee1",
+    "linkedin_url": "https://www.linkedin.com/in/brendan-short",
+    "urn": "ACoAAAlxVTsBQYj2UNhbZHjA4-T_SXoNyE3RxOI"
+   },
+   "posted_at": "2026-01-27T18:51:47.224Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421985373712531457)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "So here for how Clay uses Clay!",
+   "commenter": {
+    "name": "Katarina Nordin",
+    "headline": "CMO @ Voyado | B2B tech Leader | First principles, not playbooks",
+    "linkedin_url": "https://www.linkedin.com/in/katarinanordin",
+    "urn": "ACoAAAlQov4B04N6JHl2Fg_ZhXIiEYhBWXoeuOk"
+   },
+   "posted_at": "2026-01-27T18:40:06.914Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421982450517663744)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "The engagement-pipeline gap is where most teams leak revenue. Turning LinkedIn signal into CRM-ready action is exactly what GTM needs. Looking forward to seeing the workflow.",
+   "commenter": {
+    "name": "Jamie Wheeler",
+    "headline": "Sales @ Amazon Web Services (AWS) | Enterprise AI & Cloud",
+    "linkedin_url": "https://www.linkedin.com/in/wheelerjamie",
+    "urn": "ACoAAAF4V94B2mnOyOyISsyhsIHFV2UYs74HDJM"
+   },
+   "posted_at": "2026-01-27T18:28:29.969Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421981176363520000)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "\ud83d\ude80",
+   "commenter": {
+    "name": "brad haft",
+    "headline": "social lead @ clay",
+    "linkedin_url": "https://www.linkedin.com/in/bradhaft",
+    "urn": "ACoAACTQeM8BlLB1qKSZLXJRP7NeQkSmd0LKkac"
+   },
+   "posted_at": "2026-01-27T18:23:26.187Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421976404608598017)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "This is \ud83d\udd25",
+   "commenter": {
+    "name": "Diana Marcela Gonzalez",
+    "headline": "Go-To-Market Director | Allbound Clay Strategy | Revenue Operations Through HubSpot",
+    "linkedin_url": "https://www.linkedin.com/in/diana-gonzalez-c",
+    "urn": "ACoAAB9RxHgBMy3aCXIumQ1zANjKlMonUf2jEug"
+   },
+   "posted_at": "2026-01-27T18:04:28.513Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421973712020672513)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "Emile Geeraert Quentin Le Gall Louise Texier",
+   "commenter": {
+    "name": "Lydia Bellahouel",
+    "headline": "Co-founder & CEO @Verso I Ex-BCG",
+    "linkedin_url": "https://www.linkedin.com/in/lydia-bellahouel-0247b0105",
+    "urn": "ACoAABqi3xwBWWmvi12SGgwJNEdMEG4YZAP0FrA"
+   },
+   "posted_at": "2026-01-27T17:53:46.550Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421966089817079809)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "Love what you're doing at Clay!",
+   "commenter": {
+    "name": "Eric Snethkamp",
+    "headline": "Co-Founder - VertiCrew - SaaS for Telecom Field Service Operations | Advisor - AI Marketing Implementations, Local Media Platforms, Channel & Partnership Management Platforms | Author - \u201cStrategic Alliances Management\u201d",
+    "linkedin_url": "https://www.linkedin.com/in/ericsnethkamp",
+    "urn": "ACoAAAB1TckB-fDvuk0IrnMbE01Q1E4bBKMUFp8"
+   },
+   "posted_at": "2026-01-27T17:23:29.275Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421965539167674368)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "you know its an hounour someone has to exclude all your posts cus of the clout you bring...",
+   "commenter": {
+    "name": "Jordan Villanueva",
+    "headline": "Founder of Nueva",
+    "linkedin_url": "https://www.linkedin.com/in/understandingclay",
+    "urn": "ACoAABeKppsBmqosDSSxZoQxcSyGkTgPUdlHqXA"
+   },
+   "posted_at": "2026-01-27T17:21:17.990Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7421963114075643905,7421965020886118400)",
+   "post_urn": "urn:li:activity:7421963115426316288",
+   "text": "This is exciting!!",
+   "commenter": {
+    "name": "Tommy Gaston",
+    "headline": "LinkedIn Content \ud83d\udc10 | The reason your CEO went viral | 5 execs past 500K monthly impressions each",
+    "linkedin_url": "https://www.linkedin.com/in/tommygaston",
+    "urn": "ACoAACZfw7sBG5QUIb5l1FJWU8c0teiT4Re2F9k"
+   },
+   "posted_at": "2026-01-27T17:19:14.422Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_OdaBJb9QOy4",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjo1fQ"
+ }
+}

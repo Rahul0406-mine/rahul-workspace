@@ -1,0 +1,136 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420336394805551104)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "https://m.youtube.com/shorts/uzhgGg3Da6I",
+   "commenter": {
+    "name": "Alessio Molinari",
+    "headline": "Vigilanza presso Grotte di Catullo Sirmione",
+    "linkedin_url": "https://www.linkedin.com/in/alessio-molinari-8a291266",
+    "urn": "ACoAAA4Eb3oBTfsq9W1dztV3-9E_e2uF_uzI4NE"
+   },
+   "posted_at": "2026-01-23T05:27:39.706Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420332534078676992)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "How many support teams do you know that are hiring for average volume instead of designing around their actual demand curves?\n",
+   "commenter": {
+    "name": "Pujun Bhatnagar",
+    "headline": "Cofounder & CEO @Kintsugi AI: global Indirect Tax Compliance Infrastructure for the internet | Stanford CS + AI | MIT & HBS MBA dropout",
+    "linkedin_url": "https://www.linkedin.com/in/pujun",
+    "urn": "ACoAABDevZABO7fPj-EZhSrUJ-U9-O-A83D2Ogg"
+   },
+   "posted_at": "2026-01-23T05:12:19.237Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420209434515095552)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "Thanks for sharing \ud83d\udc9c  Haven't you thought as well on prioritizing tickets based on the level experience of who's reporting it/level of complexity of the ticket issue (easy to be done with AI). \n\nI'm pretty sure that, right now and thanks to your success and spread, you've got a high volume of tickets from more inexperienced Clay-tables-crunchers. ",
+   "commenter": {
+    "name": "Blanca A.",
+    "headline": "EM Dash Human \ud83e\udea1 \u2022 GTM Engineering & Automation Systems that Grow @ BlackOrchid Lab",
+    "linkedin_url": "https://www.linkedin.com/in/blanca-ag",
+    "urn": "ACoAAALzZU0BpBUvDlM9BUr40SV5DBGoMSBhrAA"
+   },
+   "posted_at": "2026-01-22T21:03:10.013Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420203453517320195)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "John Wang tap in",
+   "commenter": {
+    "name": "Jessica Jin",
+    "headline": "schemes @ clay",
+    "linkedin_url": "https://www.linkedin.com/in/heyjjwtf",
+    "urn": "ACoAAAb66X8BebroRo_xoQvC7wm_aZu0-lUCqcU"
+   },
+   "posted_at": "2026-01-22T20:39:24.033Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420177370889801728)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "Reminds me of my Ritual days - such an interesting topic! \n\nUnderstanding ticket inflow distribution and timing is great, but the real unlock is combining that with ticket complexity and the level of support you want to offer across each bucket and customer segments. \n\nA few principles that worked well for us:\n\n1. Design follow\u2011the\u2011sun coverage with teams across time zones, trained at different depth levels, so complex issues always have a clear owner.\n2. Be intentional about the mix: outsource vs in\u2011house, full\u2011time vs part\u2011time, and where you rely on human vs AI\u2011assisted vs self\u2011serve support.\n3. Plan ahead with data as your best friend, but keep the voice of the customer as the final source of truth when making tradeoffs.\n4. Invest in enablement: train\u2011the\u2011trainer programs, stronger technical skills, and tight feedback loops into product and engineering so support insights actually ship.\n\nCurious how Clay thinks about complexity bucketing today..",
+   "commenter": {
+    "name": "Deep Singh",
+    "headline": "Applied AI in Recruitment & Staffing | Helping GTME Talent find their next role | Founder at Effi Flo | Ex-7-figure recruitment agency entrepreneur | 5x startup leader",
+    "linkedin_url": "https://www.linkedin.com/in/deep-ai",
+    "urn": "ACoAAAH4CsQBLGdMy4QNdRTTlaZJNrBOWdXtGdA"
+   },
+   "posted_at": "2026-01-22T18:55:45.450Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420173786567720960)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "Love the breakdown, and how the conversation shifted from 'hiring more' to 'what does the data tell us'. Curious - now that you\u2019ve analyzed the 'when' of the 10k tickets, did you spot patterns in the 'why'? \nWe often find that specific spikes in volume correlate with issues that are perfect for Agentic Automation. Check out Level AI , we use Voice of the Customer to identify recurring concerns and layer in AI agents to automate the repetitive ones.",
+   "commenter": {
+    "name": "Manisha Karn",
+    "headline": "Director of Growth Strategy @ Level AI | ex-BCG | ISB | CA AIR-8",
+    "linkedin_url": "https://www.linkedin.com/in/manisha-karn",
+    "urn": "ACoAAAmOaUcBuzbZhtWwzyvId3_Bf8uw8uevfSQ"
+   },
+   "posted_at": "2026-01-22T18:41:30.881Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420172299103903744)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "The sharp part here isn\u2019t the tooling, it\u2019s redefining what \"good support\" actually means before scaling headcount.\n\nMost teams jump straight to hiring because pain feels like volume. In reality it\u2019s variance. Ticket load is lumpy and predictable. If you don\u2019t model when demand shows up, you\u2019ll always feel underwater no matter how many people you add.\n\nThis is what mature ops looks like: data first, principles second, hiring last.",
+   "commenter": {
+    "name": "Federico Donatone",
+    "headline": "CEO at growthcab.com \u203a close deals with the companies on your wishlist",
+    "linkedin_url": "https://www.linkedin.com/in/federicodonatone",
+    "urn": "ACoAADL_-c0Bo6cAth7O9SZueghtJ9DxoaGh8vo"
+   },
+   "posted_at": "2026-01-22T18:35:36.242Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420168240623951873)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "This is so interesting. Love the data first approach here",
+   "commenter": {
+    "name": "\ud83e\udd16 Jacob Tuwiner",
+    "headline": "HubSpot & Clay managed services",
+    "linkedin_url": "https://www.linkedin.com/in/jacob-tuwiner",
+    "urn": "ACoAACKkNs4BcmsDQOjjwdJiTczv0Ryv4PXKNag"
+   },
+   "posted_at": "2026-01-22T18:19:28.625Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420160945001463810)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "\u201cLI posts that should have been Pylon\u201d",
+   "commenter": {
+    "name": "Dor Sasson",
+    "headline": "Co-founder & CEO at Stigg | We're hiring!",
+    "linkedin_url": "https://www.linkedin.com/in/datapm",
+    "urn": "ACoAABsFyoABaaApo2sqfVfFKjr67lreogm6TG8"
+   },
+   "posted_at": "2026-01-22T17:50:29.213Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_sFkmpgSkdgU",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjozfQ"
+ }
+}

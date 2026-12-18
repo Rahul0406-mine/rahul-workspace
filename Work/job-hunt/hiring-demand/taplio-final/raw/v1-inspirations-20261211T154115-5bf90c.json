@@ -1,0 +1,495 @@
+{
+ "data": [
+  {
+   "content": "Ads in Clay officially launches this Wednesday for enterprise customers. We're coming out of beta! \n\nThis might be the most electric product-market fit we've seen for a new feature in a long time. I met with 8 prospects about Ads last week and they couldn't get enough. \n\nSo, yesterday I sat down with the godfather of Ads, Clay engineer Alex Reznik, to share why we built Ads and how we used it to decrease our Cost-Per Qualified Lead by 80% with just one click. \n\nHe is going to tell you the full Ads story. Where the idea came from (Bruno is claiming credit), how Alex went rogue to build it on his own, what the ads orchestration process actually looks like for growth marketers today (super painful and wasteful), and how we're already getting match rates of 90% on LinkedIn and 60%+ on Meta for customers like Slack, Anthropic, and Rippling. \n\nPlus, we share all of the coolest use cases and plays we're running internally at Clay (check out below)\n\nBut that's not all! As part of our \"How Clay Uses Clay\" series, we\u2019re hosting a LIVE workshop on Thursday, February 26th, to help YOU build these Ad use cases end-to-end.\n\nOur Head of Growth Davide Grieco will show you exactly how to build the entire Clay Ads flow in 30-40 minutes. You'll leave the session with an automated workflow, higher match rates and way better targeting.\n\nSign up here: https://lnkd.in/eFa78RrD\n\nHere are two plays we're already using this for internally just to whet your appetite:\n\nPLG Exclusion: We have hundreds of thousands of people across our ecosystem - customers, users, competitors, employees, agencies. Showing ads to them was burning up to 20% of our budget. Dynamic exclusion lists now auto-refresh so that spend goes to net-new prospects.\n\nFull-Funnel ABM: Because audiences are dynamic and constantly updating, you cater content to funnel stage. Cold accounts get awareness ads. Medium engagement gets social proof - case studies, webinars. Hot accounts get leadgen ads direct to sales. All programmatic as engagement scores go up.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7432132345882796032/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 114,
+    "comments": 20,
+    "shares": 2
+   },
+   "published_at": "2026-02-24T18:40:33.600Z"
+  },
+  {
+   "content": "Today, Clay is opening our first international office -- in London!\n\nAfter spending nearly a month in Europe this past winter, it was so clear to me that we needed to go all in.\n\nWe already have thousands of customers across the region, tens of thousands of active community members, and Clay [Clubs] running in dozens of cities. Teams like Lovable, Legora, Sana, Mistral AI, and Verkada are building so creatively with Clay, and we had almost no one on the ground! \n\nAs part of this launch, we're announcing new data partnerships with Lusha and Beauhurst, and expanding our work with Dealfront and Openmart to go deeper on European coverage.\n\nEurope is already 20% of our revenue. We opened an office to better serve those customers and to continue to build our partnerships and community in the region. \n\nThank you to everyone who came to events across the continent last fall. We can't wait to spend more time with you! \n\n\u2192 Check out the full story on our expansion in the comments and apply to join us at clay.com/careers",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434904876373094400/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 1302,
+    "comments": 109,
+    "shares": 19
+   },
+   "published_at": "2026-03-04T10:17:36.380Z"
+  },
+  {
+   "content": "Today, Clay is opening our first international office -- in London!\n\nAfter spending nearly a month in Europe this past winter, it was so clear to me that we needed to go all in.\n\nWe already have thousands of customers across the region, tens of thousands of active community members, and Clay [Clubs] running in dozens of cities. Teams like Lovable, Legora, Sana, Mistral AI, and Verkada are building so creatively with Clay, and we had almost no one on the ground! \n\nAs part of this launch, we're announcing new data partnerships with Lusha and Beauhurst, and expanding our work with Dealfront and Openmart to go deeper on European coverage.\n\nEurope is already 20% of our revenue. We opened an office to better serve those customers and to continue to build our partnerships and community in the region. \n\nThank you to everyone who came to events across the continent last fall. We can't wait to spend more time with you! \n\n\u2192 Check out the full story on our expansion in the comments and apply to join us at clay.com/careers",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434926921899122689/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 1267,
+    "comments": 109,
+    "shares": 19
+   },
+   "published_at": "2026-03-04T11:45:12.443Z"
+  },
+  {
+   "content": "Today, Clay is opening our first international office -- in London!\n\nAfter spending nearly a month in Europe this past winter, it was so clear to me that we needed to go all in.\n\nWe already have thousands of customers across the region, tens of thousands of active community members, and Clay [Clubs] running in dozens of cities. Teams like Lovable, Legora, Sana, Mistral AI, and Verkada are building so creatively with Clay, and we had almost no one on the ground! \n\nAs part of this launch, we're announcing new data partnerships with Lusha and Beauhurst, and expanding our work with Dealfront and Openmart to go deeper on European coverage.\n\nEurope is already 20% of our revenue. We opened an office to better serve those customers and to continue to build our partnerships and community in the region. \n\nThank you to everyone who came to events across the continent last fall. We can't wait to spend more time with you! \n\n\u2192 Check out the full story on our expansion in the comments and apply to join us at clay.com/careers",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7434992475267706880/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 1314,
+    "comments": 109,
+    "shares": 19
+   },
+   "published_at": "2026-03-04T16:05:41.584Z"
+  },
+  {
+   "content": "Today, Clay is opening our first international office -- in London!\n\nAfter spending nearly a month in Europe this past winter, it was so clear to me that we needed to go all in.\n\nWe already have thousands of customers across the region, tens of thousands of active community members, and Clay [Clubs] running in dozens of cities. Teams like Lovable, Legora, Sana, Mistral AI, and Verkada are building so creatively with Clay, and we had almost no one on the ground! \n\nAs part of this launch, we're announcing new data partnerships with Lusha and Beauhurst, and expanding our work with Dealfront and Openmart to go deeper on European coverage.\n\nEurope is already 20% of our revenue. We opened an office to better serve those customers and to continue to build our partnerships and community in the region. \n\nThank you to everyone who came to events across the continent last fall. We can't wait to spend more time with you! \n\n\u2192 Check out the full story on our expansion in the comments and apply to join us at clay.com/careers",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7435027403212623872/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 1290,
+    "comments": 109,
+    "shares": 19
+   },
+   "published_at": "2026-03-04T18:24:29.055Z"
+  },
+  {
+   "content": "If you're a sales nerd (like me), this is for you. We just recorded an 11-minute deep dive on how we're building Clay's first-ever SDR team. \n\nWe're 8 weeks in and have hired 7 reps.\n\nThey're ramping incredibly quickly.\n\nOur Head of Sales Development Rob Cook walks me through the early results (opportunities created, pipeline, etc), the plays that are working, the mistakes we made, our best AI workflows, and much, much more.\n\nWatch below. \ud83d\udc47\n\nIf you have questions, let us know!",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7441845406545809410/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 353,
+    "comments": 40,
+    "shares": 8
+   },
+   "published_at": "2026-03-23T13:56:47.722Z"
+  },
+  {
+   "content": "This is a real conversation I had with a fast-growing early-stage AI startup founder:\n\n(The only reason I didn't screenshot it is because there were so many threaded replies that it would have been impossible to read!)\n\nFounder: Can I ask you something? We're losing our YC hacker house feel and starting to institutionalize a bit. What did your company values look like when you started scaling? Did you have formal company rules?\n\nMe: I just posted our operating principles on LinkedIn. Here https://lnkd.in/eqa9sNx7\n\nFounder: When did you make these?\n\nMe: Two months ago.\u00a0We had nothing written down until this year.\n\nFounder: Wait, really? What meetings did you mandate at our stage? Weekly all-hands and sprint demos? Anything else?\n\nMe: Just All-Hands.\n\nFounder: How do you handle sprint planning? Through all-hands? I was thinking of sending a company-wide email every Sunday with mid-term goals, short-term goals, and how we're tracking against them.\n\nMe: At your stage? Do what feels authentic to you. That's not authentic to us. But if it is for you, go for it.\n\nFounder: I don't know what's authentic to us yet.\n\nMe: It means instinctively doing what feels right. Fix problems you actually see. Don't do things just because you think you \"should.\"\n\n\u2013\u2013\u2013\n\nI have a version of this conversation with early-stage founders a few times a month. It's natural to want to know what others are doing. But there is no one way to build a company. And no one else knows the context of your company better than you do. Do what feels authentic. Solve the problems actually in front of you. Never invent solutions because some other founder (or investor) made you feel like you're behind.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7440545699731193857/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 196,
+    "comments": 21,
+    "shares": 1
+   },
+   "published_at": "2026-03-19T23:52:13.470Z"
+  },
+  {
+   "content": "For years, I've been sad that we couldn't figure out Indian food in New York. London had it down - why couldn't we get our act together? \n\nWell, I'm thrilled to report we are now going through an Indian food renaissance.\n\nThere are three elite players: \n\n-Ambassador's Clubhouse \n-Musaafer \n-Bungalow\n\nHonorable mention to Tera Mera in Cobble Hill which has captured my heart.\n\nIf you're thinking \"What about Unapologetic Foods (Dhamaka, Semma, etc.)?\" - no! Too spicy, too oily.\n\nLondon, we're coming for you!!",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7453443652523323392/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 768,
+    "comments": 164,
+    "shares": 0
+   },
+   "published_at": "2026-04-24T14:04:05.048Z"
+  },
+  {
+   "content": "I do several interviews a day. Most candidates ask me, \"Can you tell me about Clay's culture?\" To be honest, I really struggle to answer.\n\nSo I asked our head of experience, Puneet Sabharwal, for help. \n\nHis advice: \"Tell them you don't know and to ask someone who works here.\"\n\nSo that's what I did.\n\nI pulled Spencer Chemtob (one of our GTM engineers) into this a few hours before filming and said, don't tell me your answer yet. We're doing it live.\n\nHe had three observations that define Clay's culture. Each one grounded in a specific person on our team.\n\n1. Ideas are always changing, that's why we chat every week > strategy\n2. Never revert to the mean\n3. Know your comparative advantage\n\nWe are hiring for 70 roles. You can apply here: https://www.clay.com/jobs\n\nJust don't ask me to define Clay's culture.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7452354947792433152/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 173,
+    "comments": 25,
+    "shares": 1
+   },
+   "published_at": "2026-04-21T13:57:57.613Z"
+  },
+  {
+   "content": "We have 40 salespeople at Clay. By the end of the year, we will add another 60. So, I sat down with our Head of Sales Becca Lindquist for an 8min deep-dive on how we are building our sales org:\n\nFor color, we're scaling aggressively and just retooled our interview process, hiring profiles, territories, comp, how we do pipegen, how we use AI, everything.\n\nIf you want an inside look at how Clay runs sales (and my biggest fears as we grow), watch this. \ud83d\udc47\n\nThere's no better place on earth to be at the cutting edge of AI x GTM and learn to sell with AI than Clay. Apply to join us here: https://www.clay.com/jobs\n\nAsk us anything in the comments!",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7449598513098723328/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 504,
+    "comments": 56,
+    "shares": 10
+   },
+   "published_at": "2026-04-13T23:24:52.370Z"
+  },
+  {
+   "content": "Hiring is very simple and sometimes that means I need to talk to your mom.\n\nThe art of interviewing is filling out the watercolor of who a human being is. You want people to feel seen and in order to do that, you need to see them for who they are. Your goal is to understand their authentic self beyond what they're used to showing in a typical interview.\n\nSometimes what helps with that is getting out of the normal context of a 1:1 Zoom. You go for a walk, you look through their Notes app (with consent!), you get on a call with their mom. You'll be surprised at how much information you get to help determine the best match for you both.\n\nImane, Sarah and Izzy all came in to their final interview with me at Clay for specific roles. Then, our conversation led them to completely different ones.\n\nWatch below to see how.\n\nP.S. Chris I still like you \u2665\ufe0f",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7453103547589722113/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 471,
+    "comments": 86,
+    "shares": 6
+   },
+   "published_at": "2026-04-23T15:32:37.713Z"
+  },
+  {
+   "content": "We have bathroom DJs at Clay now.\n\nKicking things off is Jen Ayala, our head of recruiting. It's a weekly rotation. Claymates put together their favorite playlist, and when you walk in to do your business, those tunes are booming on the Sonos.\n\nShoutout to Tess Liberman for bringing this idea over from Notion. I don't know how we lived before this.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7455271615069753364/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 261,
+    "comments": 36,
+    "shares": 0
+   },
+   "published_at": "2026-04-29T15:07:45.281Z"
+  },
+  {
+   "content": "Couples invite the wrong people to their weddings.\n\nMost wedding guest lists are filled with people from a couple's longtime past. People they feel they have an obligation to invite. Yet at a surprising rate, those friendships fade (and you know they will too!). \n\nRarely do couples instead think about inviting people from their future. They aren't taking proactive bets - that is a mistake! \n\nI mean, I get it might be awkward to invite someone you've only known for 6 months. But if you're bullish on the friendship, it'll be an accelerant when you invite them! They'll feel so touched, and it will escalate your relationship. \n\nKaran likes to remind me that he was the last invite to my wedding, and now he\u2019s both one of my closest friends and Clay's head of finance - strong ROI! \n\nGabrielle was the newest friend invited to Evan\u2019s wedding, which may be surprising because today they're great friends, their dogs are best friends, and Evan joined as our head of revenue platform because Gabby referred him.\n\nMy advice if you're planning a wedding is to take a bigger bet on early relationships you're bullish on because it will help manifest them as core friendships for the future. \n\nMaybe you\u2019ll even get a CFO out of it ;)\n\nP.S. these were the E-shaped tables at my wedding, and I'm a big fan of them because they encourage more connections!",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7457426410819895296/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 373,
+    "comments": 50,
+    "shares": 1
+   },
+   "published_at": "2026-05-05T13:50:08.622Z"
+  },
+  {
+   "content": "All I knew about Mishti Sharma when I hired her in 2023 was that she was the best writer I knew. Clay was 10 people back then. She had no interest in joining, and we didn't really NEED a full-time content person.\n\nBut hiring people who are world-class at something \u2014 and putting them in an environment where they can lean into their natural spikes \u2014 has never let me down. That has invariably been how we've cultivated our uniqueness, and I've been happy to get creative about roles, pay, and titles to make it happen.\n\nToday First Round Capital published an incredible 5,000 word article by Mishti \u2014 now our Head of Narratives \u2014 on what happened when she decided to take the plunge and join Clay: how we built a role around her strengths as a storyteller, how that work shaped our brand, and how we scaled past $100M ARR in the process. And as to be expected, it's the most intimate and moving portrait ever written about Clay.\n\nNear the end, she captures what has become our North Star for our people: \n\n\"Looking back, I think what made all of this possible was simple: Clay created the conditions where I felt safe enough to be myself. When I finally relaxed, trusted my team, and did the work that was most mine, the output was something that no other company could have replicated.\"\n\nThis is the sense of psychological safety that we're dedicated to creating, and that I know will make us the best employer in the world. Every day, we ask people to do the most creative work of their careers, and we do it by seeing who they actually are \u2014 far beyond just a title or a resume. \n\nRead the full piece for the whole story... and an inside look at the many ways I've grown since 2023 :) https://lnkd.in/eenNx3tZ\n\n(All spiritually, of course. I'm still 6'4\")",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7457830038122491904/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 1299,
+    "comments": 72,
+    "shares": 10
+   },
+   "published_at": "2026-05-06T16:34:00.870Z"
+  },
+  {
+   "content": "Issuing a correction on a prior statement: donuts are NOT high floor, low ceiling. They are low floor, low ceiling. There are very bad donuts out there. Baked ziti (which I just had this weekend) on the other hand, is high floor, low ceiling - a reliable winner that's hard to mess up but also hard to change your life.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7459600707126706176/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 103,
+    "comments": 18,
+    "shares": 0
+   },
+   "published_at": "2026-05-11T13:50:01.258Z"
+  },
+  {
+   "content": "If there's one thing that rivals my love for Indian food it's my love for dessert. In honor of that obsession, I wanted to drop my favorite sweets in NYC right now:\n\nBlondie @ Red Gate Bakery - This is full stop the best blondie I've ever had. It melts in your mouth, has the right amount of crunch, and flavor is spot on. Red Gate's cookies (esp chocolate chip!), pecan bar and cakes are also terrific too.\n\nChocolate Pudding Cake @ Gramercy Tavern - I go to GT just to have this dessert, and I've done so 50+ times over the last decade. This dessert has it all: soft with hard, hot with cold - all in one perfect bowl.\n\nApple Cake @ Union Square Cafe - I don't even like apples that much and yet I can't get enough of this apple cake. Such great texture, a perfect scoop of ice cream on top, and a sauce that brings it all together.\n\nCaffe Panna ice cream / Misi gelato - The best ice cream in the U.S. is right here in New York (finally!). We have a freezer full of Caffe Panna pints. And though it's hard to get, Misi's gelato is on another level.\n\nWhat's your favorite? Drop them below\ud83d\udc47\ufe0f",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7465044093077823488/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 183,
+    "comments": 48,
+    "shares": 2
+   },
+   "published_at": "2026-05-26T14:20:05.602Z"
+  },
+  {
+   "content": "As I said last week, events are our top performing channel. And dinners are at the top of that list. But preparing for them is overwhelming for our team. So we've invested in using Clay to build briefings for every team member to read and understand the context on the attendees beforehand.\n\nHere's how it works. Every action a prospect or customer takes \u2014 and every action our reps take  \u2014 gets logged in Clay against the right person and account. Calls, emails, deal data, intent and signal data, product usage, Claygent research. It all lives in our customer data graph. The day before a dinner, a workflow fires automatically and generates a brief for every one of the 30 or so attendees. Tess and I wrote the prompts on how we want to receive this data, so every brief comes back with the tone and information we need \u2014 deal stage, what got discussed on the last call, what they're spending with us, what intel is worth knowing walking in. The AI gets it 80-90% right on its own, then we push the drafts into a Slack channel where the account owners confirm the details before the dinner.\n\nYou can see what a sample brief looks like below (had to censor a bit!)\n\nYour execs should have as much context as your frontline sellers. Most of the time they don't. This is how Clay bridges that gap.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7465766354193739776/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 131,
+    "comments": 21,
+    "shares": 4
+   },
+   "published_at": "2026-05-28T14:10:06.071Z"
+  },
+  {
+   "content": "I am pumped for Clay's first summit in London on June 4th!\n\nIt's going to be 200 of the absolute best go-to-market builders all in the same room. Everyone has to apply. We're handpicking the guest list.\n\nWe have leaders from some of the most innovative GTM teams in Europe, like Adyen, ElevenLabs, HubSpot, and Verkada, joining us to to share their playbooks and tactics. \n\nApply to join us here: https://lnkd.in/e88EuggD",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7463588289841897472/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 242,
+    "comments": 38,
+    "shares": 6
+   },
+   "published_at": "2026-05-22T13:55:15.063Z"
+  },
+  {
+   "content": "Heres how a boys trip to the Masters drove a 40x pipeline:spend ABM campaign for Clay:\n\nT'was the night before Moving Day at Augusta, and I had an idea. \n\nPeople were waiting in line for hours just to buy Masters swag. The demand was insane. I thought: people go nuts for Masters merch, what if we could deliver some of that magic to our top prospects (many of whom love golf!)?\n\nSaturday morning, we raided the store. Had to ask the manager if we could buy that much stuff. Walked out with $3,000 in Masters hats and mugs.\n\nWhen I got back to the office on Monday, we got to work.\n\nFirst, we needed to find the right people: Prospects at Tier 1 accounts who actually care about golf. We used Claygent to cross-reference social profiles with web research to find \"golf signals\". One contact played D1 golf in college. Another's dad was a scratch golfer. A third wrote a post about what golf taught him about B2B SaaS. \n\nSecond, for a proper delight campaign we needed to find the right addresses without having to ruin the surprise with an awkward, \"hey, what's your address?\" email. So we used Clay to infer them. Find the company's corporate HQs, cross-reference where each person shows up on LinkedIn, use distance from city center to identify the right office. \n\nThird, we needed to follow-up at the right time. So we connected to the UPS API and had a sequence from our ClayDR team ready to fire when the package status flipped from shipped to delivered. \n\nBy Thursday, the campaign was in flight, and we had 114 custom swag packages with hand written notes in transit.\n\nThe campaign stats (so far):\n\n$3000 in gifts\n$2280 in shipping costs \nTotal cost = $5280\n\n114 sends\n110 deliveries (96.5% delivery rate)\n\nDozens of positive replies and meetings booked with C-suite GTM leaders at large enterprise companies. I expect it's close to a ~100x Pipeline:Spend campaign after maturation.\n\nFrom a spur of the moment idea, to a quick and clean ABM campaign that delighted our prospects within a few days.\n\nMy favorite response so far?\n\n\"I'd be an a-hole if I didn't at least take a meeting\".\n\nMassive shouts to everyone involved in making this happen: Talia, \nJessica,  Andrew, Hisham, Alex, Rob.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7468299292601135105/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 1206,
+    "comments": 156,
+    "shares": 17
+   },
+   "published_at": "2026-06-04T13:55:05.647Z"
+  },
+  {
+   "content": "Stray thought: keep your weekends unscheduled. Live your life like you\u2019re going to get invited to the Super Bowl at a moment\u2019s notice.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7468990209423126528/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 164,
+    "comments": 35,
+    "shares": 1
+   },
+   "published_at": "2026-06-06T11:40:33.054Z"
+  },
+  {
+   "content": "We just wrapped Clay's first-ever European summit! The video we made to kick off the event was so perfect and appealed to the transit nerd in me, so I had to share it for anyone that missed out.\n\nA big THANK YOU to the 250 incredible humans (customers, prospects, presenters, and partners) who joined us in London for GTM in GMT. I'm still buzzing. It felt like hanging out with your smartest friends, the energy was palpable, and the learnings felt very tactical and useful.\n\nAfter opening our first European office just a few months ago, it was surreal to see how quickly the Clay community is growing here. We can't wait to spend more time with all of you! \n\nNow, enjoy this video. and don't forget to MIND THE GAP \ud83d\ude87",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7470092679608143874/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 311,
+    "comments": 33,
+    "shares": 5
+   },
+   "published_at": "2026-06-09T12:41:22.429Z"
+  },
+  {
+   "content": "Wow. This is the third Claygency to be acquired this year. Congratulations to Brendan Tolleson and RevPartners on this incredible outcome! \n\nThe Clay ecosystem is booming and the momentum of GTM Engineering is only speeding up. The fastest growing companies are using Clay to build out their GTM infrastructure, and RevPartners are some of the best in the business! So proud of them and what they've built. \ud83c\udf89\n\nPlus, as a native Georgian, I\u2019m excited to see a GA startup thrive!",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7470500791489933313/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 157,
+    "comments": 12,
+    "shares": 5
+   },
+   "published_at": "2026-06-10T15:43:03.884Z"
+  },
+  {
+   "content": "Quick thought I was just having: don't accept jobs with long feedback loops (especially early in your career!).\n\nMany years ago, I was interviewing for a few roles, one at an indoor farming startup that had yet to commercialize, and another was to help with the LA Olympics 2028 bid. \n\nEspecially early in your career (but also later too), you want to optimize for learning. When you join a company that is still heavy in R&D or has many years to go until the event itself, you lose infinite cycles of feedback that are crucial in your growth and development. \n\nInstead, I joined a company called Candid that started e-commerce and wanted to launch a retail business. They wanted to open up a lot of stores in a very short period of time. Putting aside whether or not that was a good idea, it did actually teach me a lot -- quickly. \n\nGo places where the pace is high, the people are great, and the feedback loops from what you are doing and the impact you are having is fast. That way you know what works, what doesn't, what you're good at, and where you have to improve. By the way, Clay meets that criteria ... come join us ;)",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7477713817733427200/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 358,
+    "comments": 31,
+    "shares": 2
+   },
+   "published_at": "2026-06-30T13:25:03.352Z"
+  },
+  {
+   "content": "Today we're launching Clay's CLI and API. \n\nYou can now build on Clay right from your terminal in Claude Code, Codex, or Cursor.\n\nUse our new API to build Clay data, workflows, and governance directly into your GTM system. Or build on Clay in natural language via a coding agent with the CLI.\n\nHow our customers operate has changed. Shipping product fast is only half the battle now. Distribution is the differentiator, and the GTM teams that win are the ones that build, test, and iterate fastest. More of that work is happening in coding agents, and you shouldn't have to choose between that speed and the foundation you've already built in Clay. \n\nOur job is to make sure Clay is accessible however you want to use it. So as of today: no more context switching and bouncing between UIs.\n\nThis is a really exciting expansion for the product!\n\nWelcome to Week 1 of Clay's Summer of Launches.\n\nThere is SO MUCH MORE to come.\n\nGet started by pasting this into your coding agent: Set up the Clay plugin by following the steps here: https://lnkd.in/eiyHT5ZA\n\nMy cofounder Kareem will be talking about this and all of our other upcoming features launches in a livestream on July 21st, sign up here:\u00a0 clay.link/vSELFt6\n\nPlus check out the video our team made to tease this product \ud83d\udc47",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7481053131963969536/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 554,
+    "comments": 87,
+    "shares": 18
+   },
+   "published_at": "2026-07-09T18:34:17.906Z"
+  },
+  {
+   "content": "Every time I see a message like this, I know a product launch is going to crush. Can't wait to see what Clay customers do with this. Stay tuned \ud83d\udc40",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7479913311124410368/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 121,
+    "comments": 14,
+    "shares": 0
+   },
+   "published_at": "2026-07-06T15:05:03.441Z"
+  },
+  {
+   "content": "We\u2019re launching 12 new products in 12 weeks. And we\u2019re documenting the entire thing. Welcome to Clay's Summer of Launches!\n\nThe stakes are high. If we don't get this right, we become old news. And we want to share this story with full transparency. We're pumped to ship the features our community has been asking us for months. \n\nWe even got Kareem on video :) \n\nWatch Episode 1 here: clay.link/CM6FrmQ",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7480707413621321729/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 294,
+    "comments": 18,
+    "shares": 1
+   },
+   "published_at": "2026-07-08T19:40:32.230Z"
+  },
+  {
+   "content": "Next Tuesday, Kareem is going live to walk you through Clay's Summer of Launches product roadmap.\n\nGTM is changing fast. That's why we've been heads down with our customers and community for six months figuring out how we think the best GTM orgs will operate 24 months from now.\n\nThat process led us to 12 new big releases we're shipping over the next 12 weeks. In the livestream, Kareem is going to demo use cases and lay out the foundation for a self-improving revenue engine.\n\nJoin us here: clay.link/OLo6Ns6\n\nJuly 21st @ 1pm ET.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7483215583480721410/",
+   "author": {
+    "name": "Varun Anand",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/vaanand",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAAtPmiYBsPOa8UNL8EpTLBA9IXUe9I6Ps0w.jpg",
+    "followers_count": 44254
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 73,
+    "comments": 4,
+    "shares": 0
+   },
+   "published_at": "2026-07-15T17:47:06.524Z"
+  }
+ ],
+ "meta": {
+  "request_id": "req_T2EVkhpvkw",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7450633772401577984)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "Especially when you reach management or leadership in RevOps, the best skill you can have is stakeholders and negotiation skill. Your seniority is shown in being capable of being that \u201cbridge\u201d between product- finance- data and commercial teams",
+   "commenter": {
+    "name": "Margherita di Mauro",
+    "headline": "Revenue Operations Leader with the goal to optimize GTM for impact and scale Growth through Cross-Functional Leadership and Execution",
+    "linkedin_url": "https://www.linkedin.com/in/margheritadimauro",
+    "urn": "ACoAAAe2kJ8BwFjfz-4My2Z_gVie9QR-SWdt5u0"
+   },
+   "posted_at": "2026-04-16T19:58:37.422Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7450548206901329920)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "Spot On. ",
+   "commenter": {
+    "name": "Adnan R.",
+    "headline": "GTM Strategy & Revenue Operation | Marketing & Growth | Digital & AI Transformation | IIT Patna Alumni | Ex Livspace",
+    "linkedin_url": "https://www.linkedin.com/in/adnanrafe",
+    "urn": "ACoAABQP1f8BSGdac0c8lRSm-JUQNTUeID53OC4"
+   },
+   "posted_at": "2026-04-16T14:18:37.017Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7450328502194606081)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "I spent 15+ years in revenue leadership across EdTech and public sector. Lived every bullet point on this list. The realization that changed how I think about it:\n\nRevOps is not chaotic because the people are bad. RevOps is chaotic because there is no architectural layer between the CRM and the decisions that need to happen. Every broken process lands in RevOps because RevOps is the only team that sees across the entire revenue motion. But seeing the\nproblem and having the architecture to solve it are two different things.\n\nI ended up building PILLAR as a love letter to the RevOps community. The operating layer above the CRM where scoring, decisions, and cadences actually live. Because the best operators I have worked with are not just cleaning up messes. They are the ones who see the structural gaps no one else can see. They deserve an architecture that matches their thinking.\n\nThe non-obvious skill; knowing when a broken process is a people problem versus when it is an architecture problem.\n\nMost of the time it is architecture. Fix the structure, and the people suddenly look a lot better.",
+   "commenter": {
+    "name": "Eligius J.",
+    "headline": "Founder, PILLAR | Agent-Ready Revenue Architecture & Evidence Infrastructure for EdTech & Public Sector | Revenue Architect | $0\u2013$50M+ | 2 Exits | Columbia MBA",
+    "linkedin_url": "https://www.linkedin.com/in/elijameson",
+    "urn": "ACoAADN9LBcBci-b9GfL-lO68m9b-57n9c-jCvI"
+   },
+   "posted_at": "2026-04-15T23:45:35.334Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7450265641825275904)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "This resonates because it\u2019s not really about RevOps.\n\nRevOps becomes \u201cchaotic\u201d when the business hasn\u2019t made clear decisions on how revenue is actually generated \u2014 ownership, definitions, trade-offs.\n\nHaving spent years in it \u2014 and now seeing it across companies through Demevia \u2014 the pattern is consistent:\nyou can build the right model, but it only takes one function to operate outside it for the system to lose integrity.\n\nAt that point, RevOps isn\u2019t driving performance.\nIt\u2019s absorbing misalignment.",
+   "commenter": {
+    "name": "Natalia B.",
+    "headline": "VP of Revenue | Commercial Operating Model Architect Designing Scalable Revenue for SaaS & Scale-Ups | Board & C-Suite Advisor | Fractional CCO | Founder Demevia Advisory Group |",
+    "linkedin_url": "https://www.linkedin.com/in/nataliaborkowska1008",
+    "urn": "ACoAAA40J60Bvq_pyMw9Z5URQvbKRrBwOp9-svk"
+   },
+   "posted_at": "2026-04-15T19:35:48.254Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7450252201630986240)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "Coming from sales compensation, I've seen all of this. I think the key skill I've built is having to be fluent in multiple \"languages\": deciphering a strategy coming from leadership, translate the ask into practical processes that can be executed cleanly,  and then build it all into plans & slides for sales enablement. ",
+   "commenter": {
+    "name": "Emily Salvucci",
+    "headline": "Sales Compensation Consultant | Incentive Program Design, Xactly Ownership & Commission Accuracy | SaaS and High-Growth B2B",
+    "linkedin_url": "https://www.linkedin.com/in/emilysalvucci",
+    "urn": "ACoAAATxez4BtWLV3qnINkZvBHTGqtkdR-gMMTI"
+   },
+   "posted_at": "2026-04-15T18:42:23.862Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7450246495720779776)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "Knowing how to be professionally annoying. You have opinions about every team\u2019s workflow and authority over exactly none of them. The job is 40% systems thinking, 60% being a polite pest until clean data becomes someone else\u2019s idea.",
+   "commenter": {
+    "name": "Anthony Pannell",
+    "headline": "Revenue Operations Manager | RevOps \u00b7 HubSpot \u00b7 Salesforce \u00b7 Forecasting | AI-Driven GTM Automation (Python, Claude/LLM agents)",
+    "linkedin_url": "https://www.linkedin.com/in/anthonypannell",
+    "urn": "ACoAAAeJopMBo_3zqy-KMl-twtAIL1tVkwe4ta0"
+   },
+   "posted_at": "2026-04-15T18:19:43.467Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7450162665047404544)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "Pessimism/realism: I might think I'm great, you might think I'm great and we might both be great (and modest \ud83d\ude06 ). But the business doesn't have an opinion - we have to plan on today's numbers and not the hope someone is going to turn water into wine just by \"being great\".",
+   "commenter": {
+    "name": "John Alexander Adam",
+    "headline": "Founder at PerfectFit",
+    "linkedin_url": "https://www.linkedin.com/in/john-alexander-adam-105617",
+    "urn": "ACoAAAAXSNUB0uV_-eI6TdWlC4v5ClkTfidsXBo"
+   },
+   "posted_at": "2026-04-15T12:46:36.677Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7450015038100242432)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "Speaking like an educated toddler. You have to break down the why behind everything so the teams know why your asking , what it\u2019s for, and how it helps. The simpler, the better.",
+   "commenter": {
+    "name": "Sharon Kopp",
+    "headline": "GTM & Revenue Transformation Executive | Value Creation | Commercial Operations | AI-Enabled Operations | PE-Backed SaaS & Healthcare | Chief of Staff",
+    "linkedin_url": "https://www.linkedin.com/in/sharkopp",
+    "urn": "ACoAABGRQwIBuwBJtCKrXJa2CxENoVBDagcXmDI"
+   },
+   "posted_at": "2026-04-15T02:59:59.670Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7449819593558245376)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "Ah yes, RevOps, the guys to blame if anything goes wrong",
+   "commenter": {
+    "name": "Sotiris Gianniris",
+    "headline": "GTM Engineer @Stealth | Documenting GTM builds @ sotirisgianniris.com",
+    "linkedin_url": "https://www.linkedin.com/in/sotirisgianniris",
+    "urn": "ACoAAFKEzQ8BKEjyD_MGmL5C9CiRLYPKrFTtDkc"
+   },
+   "posted_at": "2026-04-14T14:03:22.060Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449429435130273793,7449813134745444352)",
+   "post_urn": "urn:li:activity:7449429435130273793",
+   "text": "That might be the most real-world description of what RevOps actually is that I have ever read. \n\nAgree with many of the commenters - the solution is defined scope and RACI (or your acronym of choice) and a roadmap tied to strategy. These help you spend less time in the weeds. (But doesn\u2019t eliminate it)",
+   "commenter": {
+    "name": "Matthew Magee",
+    "headline": "Revenue Operations & Optimization that Scales 10x | GTM Architect & Ops Director | I help businesses run faster, smoother, and smarter - with fewer moving parts | Strategic Problem Solver | Process & Data Nerd",
+    "linkedin_url": "https://www.linkedin.com/in/matthewjmagee",
+    "urn": "ACoAAAEjHSYBL8xqS9bfp6Wsa88szXQtP6iQT0w"
+   },
+   "posted_at": "2026-04-14T13:37:42.158Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_wiB6X3bAgg",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjozfQ"
+ }
+}

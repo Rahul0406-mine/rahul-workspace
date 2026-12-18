@@ -1,0 +1,135 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7443031043697352704)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "This is really interesting! Im curious how you handle scoring and ranking while abandoning ICP fit. I assume you are still layering on Firmographics and weighted persona matches to generate rank?",
+   "commenter": {
+    "name": "Brendan Grills",
+    "headline": "Data Migration Specialist at Commerce7",
+    "linkedin_url": "https://www.linkedin.com/in/brendan-grills",
+    "urn": "ACoAABRnQJABKZZsHm9P4OCOtia7hhguP9FlUi4"
+   },
+   "posted_at": "2026-03-26T20:28:05.648Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7443006210108252160)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "This is so good. I wrote about how you need to load up your marketing strategy as a skill into Claude before doing anything else recently. And that extends that to various parts of marketing: get the foundation right and all outputs get better.",
+   "commenter": {
+    "name": "Emily Kramer",
+    "headline": "Founder at MKT1 Newsletter: B2B Startup Marketing + AI | Marketing Advisor & Investor",
+    "linkedin_url": "https://www.linkedin.com/in/emilykramer",
+    "urn": "ACoAAAC36HYBYwE6pfdDyi_36enIwk6IrfnVTyU"
+   },
+   "posted_at": "2026-03-26T18:49:24.858Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7442986643248222208)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "Is personna match a LLM call asking for a score or actually a scoring math logic where you look for different features and score them  ",
+   "commenter": {
+    "name": "Adarsh Sharma",
+    "headline": "GTM @ Console",
+    "linkedin_url": "https://www.linkedin.com/in/ad0rsh",
+    "urn": "ACoAADNLDS4BlGeZJQ_4zL73BwJHOT5J9hiudWM"
+   },
+   "posted_at": "2026-03-26T17:31:39.755Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7442983432202235904)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "That was an impressive system that you had, doing all those things for sure. Very organized and strategic. Well done! ",
+   "commenter": {
+    "name": "Gaurav Verma",
+    "headline": "CMO | Growth | Author | Product Marketing & Full-funnel Demand Programs | Agentic AI/ML, Platforms, Data, Analytics | HRTech | Manufacturing | eCommerce | Telecom | Podcaster",
+    "linkedin_url": "https://www.linkedin.com/in/gvermag",
+    "urn": "ACoAAAB5DBcBU-Ptga0Qnyrl-wF97_yyCduZuHc"
+   },
+   "posted_at": "2026-03-26T17:18:54.183Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7442965336779390976)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "Everyone reinvents the wheel until they hit a 5,000-row CSV and remember pipelines are meant to work for everything.",
+   "commenter": {
+    "name": "Alfredo Talib\ud83d\udcd0",
+    "headline": "Founder\u00a0@ Cornersight || Top 16 Clay Cup 26\u2019",
+    "linkedin_url": "https://www.linkedin.com/in/alfredo-iscandar-talib",
+    "urn": "ACoAADPzOx0B7pN0kKreilD6wspXVQTQQjfRXkQ"
+   },
+   "posted_at": "2026-03-26T16:06:59.898Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7442951405746892801)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "custom software ? - that's sick",
+   "commenter": {
+    "name": "Kishan Sripada",
+    "headline": "Engineering at Natural",
+    "linkedin_url": "https://www.linkedin.com/in/kishansripada",
+    "urn": "ACoAADe4QfIBXJ8IAvphR03EzCXtAgDNOrvYifA"
+   },
+   "posted_at": "2026-03-26T15:11:38.481Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7442944218093805568)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "And this ladies and gentlemen is why i love doing CRM foundational work first THEN layer in inbound/outbound/signals etc. ",
+   "commenter": {
+    "name": "Jorge B. Mac\u00edas \ud83c\uddf5\ud83c\uddf7",
+    "headline": "Founder @ The GTM Engineering Company",
+    "linkedin_url": "https://www.linkedin.com/in/jorge-b-macias",
+    "urn": "ACoAAB-7Cn0B0Oev_QYfxUOKNMBNExJcv2azczA"
+   },
+   "posted_at": "2026-03-26T14:43:04.811Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7442931855298838528)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "I need this workflow! event lists are the bane of my existence. ",
+   "commenter": {
+    "name": "Jeannie Cambria",
+    "headline": "VP of Marketing @ ApartmentIQ/MavenAI",
+    "linkedin_url": "https://www.linkedin.com/in/jeanniecambria",
+    "urn": "ACoAAAOaE4cBL0K4P7A_l1C-_ZBsD9-KLJ_3Qlg"
+   },
+   "posted_at": "2026-03-26T13:53:57.291Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442920049226481664,7442925139043897344)",
+   "post_urn": "urn:li:activity:7442920049226481664",
+   "text": "Love Your GTM builds, they always show the best motion to outcomes achievable with the current advance of GTM tech, thx for sharing Joe Rhew ",
+   "commenter": {
+    "name": "Herve Soursou",
+    "headline": "GTM Engineer & GTM System Architect | ex- Maersk, Mercedes-Benz, YouSee | 4x SaaS Startup Co-founder",
+    "linkedin_url": "https://www.linkedin.com/in/hervesoursou",
+    "urn": "ACoAAAADiAcBzWaGdrH0AT1GbGUB_62ThpvgRyI"
+   },
+   "posted_at": "2026-03-26T13:27:16.011Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_4dlho1DfOrk",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

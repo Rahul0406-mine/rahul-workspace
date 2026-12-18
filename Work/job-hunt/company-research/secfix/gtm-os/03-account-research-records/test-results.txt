@@ -1,0 +1,23 @@
+PASS all ten records pass the field rules
+PASS known case pretix: held with quote, disqualifier
+PASS known case Delta Labs: built on standard stays unknown
+PASS known case Valuemize: data centre ISO not copied to the company
+PASS known case reebuild and clarait: no statement stays unknown
+PASS Atmen: homepage claim is supported at medium confidence, not independently verified (same rule as Atira)
+PASS every held certificate carries a verification status and none says verified
+PASS every field says found, not_found_after_search or not_checked
+PASS segment is labelled a hypothetical assumption and not checked
+PASS the match interpretation is labelled hypothetical in every record
+PASS each identity field (name, domain, country, hq_city) has its own provenance object with source, evidence status and confidence
+PASS identity values equal the flat fields that later slices read
+PASS every known identity value names a source and an unknown one names none and is incomplete
+PASS country and city are not marked supported without a saved quote (overclaim guard)
+PASS pretix city is unknown and incomplete, not guessed
+PASS Klarent certificate claim is recorded as not checked (trust centre page was not read)
+PASS Atira and Atmen certificate claims were read on a page (search state found)
+PASS company size is unknown for 8 of 10 and never inferred
+PASS conflicting clarait funding is labelled conflicting
+PASS stale Kickscale funding is labelled stale
+PASS company ids unique and domains unique
+PASS DELIBERATE FAILURE: 'not certified' from a missing badge is rejected
+PASS interface test: every workflow 2 Company field exists

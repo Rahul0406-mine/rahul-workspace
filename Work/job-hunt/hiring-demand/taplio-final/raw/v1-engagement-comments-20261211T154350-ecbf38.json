@@ -1,0 +1,23 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7435728874207916032,7435729124758933504)",
+   "post_urn": "urn:li:activity:7435728874207916032",
+   "text": "\ud83d\udd17 Link to the event:https://lgm.rocks/eg1",
+   "commenter": {
+    "name": "No\u00ebmie J.",
+    "headline": "\ud83c\udf0e 1st GTM Engineering Recruiter | Trusted by https://www.linkedin.com/redir/suspicious-page?url=Instantly%2eai, Salesforge & YC-backed SaaS | Hiring GTM Engineers, GTM Forward Deployed Engineers & RevOps Leaders | SF, NYC and London | Hiring Now? DM me!",
+    "linkedin_url": "https://www.linkedin.com/in/noemiejacquemin",
+    "urn": "ACoAACKZDW8BGcJMTcHrn7CXz2hbNiL03pNtIZs"
+   },
+   "posted_at": "2026-03-06T16:52:52.510Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_BJtyzf9Mng",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

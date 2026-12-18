@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7437908786108940289)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Doug Webb this gives you context for what we were talking! ",
+   "commenter": {
+    "name": "Shivakumar Bharathi",
+    "headline": "You know what move matters. Making it happen consistently \u2014 that\u2019s the harder problem | I coach founders to do both",
+    "linkedin_url": "https://www.linkedin.com/in/shivakumarbharathi",
+    "urn": "ACoAAAHBDW8B6_TIybC76lsQ7qSbuJly3yBvBms"
+   },
+   "posted_at": "2026-03-12T17:14:04.272Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7437485525923622912)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "I love how the old stack is like <2 years old and barely adopted at enterprise. The real old stack is still zoominfo + legacy abm tool +.... ",
+   "commenter": {
+    "name": "Victor Sowers",
+    "headline": "2x founder & 3x VP, Currently a human in the loop",
+    "linkedin_url": "https://www.linkedin.com/in/victorsowers",
+    "urn": "ACoAAAO6wFMBgXhxD98uB6_41zYNDz9dJRougX0"
+   },
+   "posted_at": "2026-03-11T13:12:11.180Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7437184563069685760)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "\u201cIt\u2019s code you wrote and can debug\u201d \n\nTotally \ud83d\ude05",
+   "commenter": {
+    "name": "Connor Loftis",
+    "headline": "Powering the Voice AI economy & trusted by 200,000+ developers to build low-latency, enterprise-grade Voice AI at scale",
+    "linkedin_url": "https://www.linkedin.com/in/connorloftis",
+    "urn": "ACoAACKXRd4BOtHwjAl_OPvWW0PAFO-cDoJvakg"
+   },
+   "posted_at": "2026-03-10T17:16:16.044Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7436224505292849152)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "This sounds like the direction I've been going in. I know the traditional tools but if I can just build the same thing in Claude Code to exact needs for business use, Why wouldn't you? Granted I come from an engineering background and designing the architecture and making sure it scales is second nature, so so i'm sidestepping a lot of growth pains.\n\nIn the past maintaining internal tools might be a pain due to technical debt; But if what you build isn't sacred due to sunk cost and can be replaced quickly, the only constraint is having a tight enough, well defined spec. It's a very cost different argument.",
+   "commenter": {
+    "name": "Joseph Sherman",
+    "headline": "Expert Solutions Engineer at Adobe",
+    "linkedin_url": "https://www.linkedin.com/in/joseph-sherman-sc",
+    "urn": "ACoAAAcmj1UBq4cIk4-8TbHBJviu6SaK484XcG4"
+   },
+   "posted_at": "2026-03-08T01:41:20.432Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7433071056183107586)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Curious as to what are the skill sets needed for a \"bare metal\" build like this. Python or Typescript? ",
+   "commenter": {
+    "name": "John Tay",
+    "headline": "AI Adoption @ Micron",
+    "linkedin_url": "https://www.linkedin.com/in/johntay10",
+    "urn": "ACoAACf1UeYB-1r-5bOa4CtkREq7MG35hnBAAw8"
+   },
+   "posted_at": "2026-02-27T08:50:39.577Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7432654404719161344)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Bare metal is a game changer. Full control = faster loops, tighter signals.",
+   "commenter": {
+    "name": "Fernando Scarafia",
+    "headline": "We turn outbound chaos into a repeatable revenue machine \ud83d\ude80 | GTM Engineer at automate rev.ops.",
+    "linkedin_url": "https://www.linkedin.com/in/fernando-scaraf%C3%ADa",
+    "urn": "ACoAAChk9_cBm8g4em1UUvnAXtP-EcDoxLyHX-s"
+   },
+   "posted_at": "2026-02-26T05:15:02.127Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7432232162386542592)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "This is the way",
+   "commenter": {
+    "name": "Mark Hardy",
+    "headline": "Head of RevOps @ depthfirst",
+    "linkedin_url": "https://www.linkedin.com/in/-markhardy",
+    "urn": "ACoAABlCKsUB8OcgGwS900BZdPhLRVSOYA5S3vg"
+   },
+   "posted_at": "2026-02-25T01:17:11.710Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7432127535859097600)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "This is exactly the shift I made with my clients last year. Moved from Clay workflows to Supabase + GitHub Actions, and the biggest unlock wasn't cost savings. It was finally being able to debug the entire pipeline end to end. When something breaks in a vendor tool, you're guessing. When it's your code, you're fixing. The \"strategy to implementation in one person\" point is spot on. I'm curious what happens next though. Once enough people build their own bare metal systems, how many of them will try to productize what they've built? And how robust will those systems actually be at scale?",
+   "commenter": {
+    "name": "Kamil Sobiszewski",
+    "headline": "GTM Engineer | AI GTM engines your sales team actually uses | 8 years in B2B sales and go-to-market, SDR to Head of Sales",
+    "linkedin_url": "https://www.linkedin.com/in/kamilsobiszewski",
+    "urn": "ACoAAB0B_g4BXPE_XE42fc4m6yM89BEQ3oYWJcY"
+   },
+   "posted_at": "2026-02-24T18:21:26.802Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7432065913211985920)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Directionally agree with this - the only thing is that it comes with all the headaches of managing a codebase. More to come on this.",
+   "commenter": {
+    "name": "Everett Berry",
+    "headline": "GTM Leadership at Anthropic",
+    "linkedin_url": "https://www.linkedin.com/in/everettberry",
+    "urn": "ACoAAAwbyz0B3p4tCSe2fljCNPNw33_GVQK86B4"
+   },
+   "posted_at": "2026-02-24T14:16:34.818Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7431706722408452097)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Leonardo B. Alban V. Henri D.",
+   "commenter": {
+    "name": "Henri de Chabannes",
+    "headline": "GTM Engineer @Fabriq",
+    "linkedin_url": "https://www.linkedin.com/in/henri-de-chabannes-growth",
+    "urn": "ACoAACICVf4Bz9Wvv4NgESr3Jqz3S5OpFvwgPdY"
+   },
+   "posted_at": "2026-02-23T14:29:17.057Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_1kH0WyZhkus",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

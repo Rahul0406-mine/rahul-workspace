@@ -1,0 +1,440 @@
+{
+ "creator": "Harry Long",
+ "video": "niAKQyv5hZU",
+ "caveat": "Two videos. Video 1 (niAKQyv5hZU, 917 s): 5.3 cuts per minute, median shot 5.51 s. Video 2 (4HcU5leyATA, 669 s): 12.29 cuts per minute, median shot 3.2 s. Whole-video stats above are video 1; video 2 whole-video stats: {\"face cam full\": 0.513, \"screen or text heavy\": 0.229, \"graphic with little text\": 0.145, \"b-roll or no text\": 0.114}. Three 60 s stretches per video (opening, middle, late; video 2 rows start v2_) stand for each, so they do not prove his usual pace. Colour, layout and wipe entries marked seen come from frames viewed by eye for video 1 only.",
+ "whole_video": {
+  "duration_s": 917,
+  "shots": 82,
+  "cuts_per_min": 5.3,
+  "shot_length_s": {
+   "median": 5.51,
+   "p25": 2.94,
+   "p75": 14.21,
+   "max": 80.8
+  },
+  "shot_type_share_by_time": {
+   "graphic with little text": 0.438,
+   "face cam full": 0.27,
+   "b-roll or no text": 0.195,
+   "screen or text heavy": 0.096
+  },
+  "zoom": {
+   "seconds_with_scale_change": 36,
+   "share": 0.039,
+   "median_scale_change_per_250ms": 0.0187,
+   "punch_in_jumps": 7
+  }
+ },
+ "segments": {
+  "opening": {
+   "start": 0,
+   "end": 60,
+   "what": "First 60 s: hook and setup",
+   "conf": "measured",
+   "cuts": 3,
+   "cuts_per_min": 3.0,
+   "median_shot_s": 15.89,
+   "cut_times_s": [
+    7.24,
+    23.92,
+    44.91
+   ],
+   "wpm": 198,
+   "voice_db_median": -23.1,
+   "face_on_screen_share": 0.78,
+   "text_heavy_share": 0.2
+  },
+  "middle": {
+   "start": 428,
+   "end": 488,
+   "what": "60 s around the middle of the video",
+   "conf": "measured",
+   "cuts": 5,
+   "cuts_per_min": 5.0,
+   "median_shot_s": 10.84,
+   "cut_times_s": [
+    434.0,
+    449.68,
+    466.8,
+    468.4,
+    487.09
+   ],
+   "wpm": 204,
+   "voice_db_median": -23.6,
+   "face_on_screen_share": 1.0,
+   "text_heavy_share": 0.45
+  },
+  "late": {
+   "start": 837,
+   "end": 897,
+   "what": "60 s starting 80 s before the end, before any outro",
+   "conf": "measured",
+   "cuts": 1,
+   "cuts_per_min": 1.0,
+   "median_shot_s": 30.0,
+   "cut_times_s": [
+    895.43
+   ],
+   "wpm": 201,
+   "voice_db_median": -24.0,
+   "face_on_screen_share": 0.92,
+   "text_heavy_share": 0.67
+  },
+  "v2_opening": {
+   "start": 0,
+   "end": 60,
+   "what": "second video (4HcU5leyATA): First 60 s: hook and setup",
+   "conf": "measured",
+   "cuts": 14,
+   "cuts_per_min": 14.0,
+   "median_shot_s": 3.2,
+   "cut_times_s": [
+    0.33,
+    3.17,
+    7.31,
+    12.95,
+    13.35,
+    13.61,
+    19.62,
+    21.02,
+    24.22,
+    37.7,
+    45.68,
+    49.58,
+    51.52,
+    59.76
+   ],
+   "wpm": 207,
+   "voice_db_median": -29.5,
+   "face_on_screen_share": 0.47,
+   "text_heavy_share": 0.73
+  },
+  "v2_middle": {
+   "start": 304,
+   "end": 364,
+   "what": "second video (4HcU5leyATA): 60 s around the middle of the video",
+   "conf": "measured",
+   "cuts": 11,
+   "cuts_per_min": 11.0,
+   "median_shot_s": 4.66,
+   "cut_times_s": [
+    312.25,
+    321.59,
+    336.0,
+    336.27,
+    340.01,
+    343.71,
+    349.75,
+    350.02,
+    355.59,
+    361.83,
+    362.1
+   ],
+   "wpm": 244,
+   "voice_db_median": -32.3,
+   "face_on_screen_share": 0.95,
+   "text_heavy_share": 0.3
+  },
+  "v2_late": {
+   "start": 589,
+   "end": 649,
+   "what": "second video (4HcU5leyATA): 60 s starting 80 s before the end, before any outro",
+   "conf": "measured",
+   "cuts": 13,
+   "cuts_per_min": 13.0,
+   "median_shot_s": 2.95,
+   "cut_times_s": [
+    600.6,
+    601.93,
+    610.68,
+    613.01,
+    613.28,
+    616.85,
+    619.29,
+    619.55,
+    623.02,
+    626.83,
+    642.64,
+    642.91,
+    646.65
+   ],
+   "wpm": 240,
+   "voice_db_median": -32.5,
+   "face_on_screen_share": 0.75,
+   "text_heavy_share": 0.47
+  }
+ },
+ "transitions": [
+  {
+   "name": "Solid blue wipe between cards",
+   "conf": "seen",
+   "evidence": "frame at 87 s (wipe covers frame then next card), first video"
+  },
+  {
+   "name": "Blur in from a blurred dark opener",
+   "conf": "seen",
+   "evidence": "blurred dark opener at 0 s then text blurs in, video 1. No blurred whip between cards was found: cuts at 84.6 s and 103.1 s use a cyan light bloom wipe, about 0.4 s (seen, video 1)."
+  },
+  {
+   "name": "Hard cut between face cam and graphic",
+   "conf": "inferred",
+   "evidence": "82 shots of median 5.51 s, no dissolve length measured"
+  },
+  {
+   "name": "Cyan light bloom wipe between a graphic and the face cam",
+   "conf": "seen",
+   "evidence": "sweeps in from the lower right and turns the frame pale cyan for about 0.2 to 0.4 s at 84.8 to 85.0 s and 102.9 to 103.5 s, video 1; length read off frame spacing of about 33 ms, so approximate"
+  }
+ ],
+ "camera_moves": {
+  "zoom_seconds": 36,
+  "punch_in_jumps": 7,
+  "sample_zoom_seconds": [],
+  "note": "Zoom seconds come from motion.csv scale change per 250 ms. Punch-in count is face size jumps between seconds, so cuts between framings are included. Sample seconds list up to 12 steady scale changes away from cuts.",
+  "conf": "measured"
+ },
+ "face_cam_layouts": [
+  {
+   "name": "Face circle bottom left over article card",
+   "where": "about 390 s",
+   "conf": "seen",
+   "frames": [
+    "tag_top_left_article_card_face_circle.jpg"
+   ]
+  },
+  {
+   "name": "Full frame face cam in a lower third title",
+   "where": "48 to 57 s, grey gradient, white t-shirt, bright room",
+   "conf": "seen",
+   "frames": [
+    "lower_third_white_glow_title.jpg"
+   ]
+  }
+ ],
+ "captions": {
+  "style": "A subtitle strip near the bottom edge with whole phrases is read by text detection in 20 seconds (small text, lower band). Style by eye not checked.",
+  "conf": "measured",
+  "words_per_line": "whole phrase, from text detection",
+  "highlight": "not checked"
+ },
+ "grading_and_backgrounds": [
+  {
+   "name": "Dark blue to black radial gradient",
+   "hex": "#101030",
+   "use": "behind graphics",
+   "conf": "seen"
+  },
+  {
+   "name": "Bright room with white t-shirt face cam",
+   "use": "face cam shots",
+   "conf": "seen"
+  }
+ ],
+ "rhythm_by_segment_note": "Cuts per minute by stretch, video 1: opening 3.0, middle 5.0, late 1.0. Video 2: opening 14.0, middle 11.0, late 13.0. Stretches are 60 s samples, not the whole video.",
+ "second_video": {
+  "creator": "Harry Long",
+  "video": "4HcU5leyATA",
+  "caveat": "One video of 669 s, a single talking head tutorial. Three stretches of 60 s (opening, middle, late) stand for the whole, so they do not prove his usual pace. Colour, layout and wipe entries marked seen come from frames viewed by eye for the first video only (HANDOFF steps 1 and run 2).",
+  "whole_video": {
+   "duration_s": 669,
+   "shots": 138,
+   "cuts_per_min": 12.29,
+   "shot_length_s": {
+    "median": 3.2,
+    "p25": 0.43,
+    "p75": 5.97,
+    "max": 48.6
+   },
+   "shot_type_share_by_time": {
+    "face cam full": 0.513,
+    "screen or text heavy": 0.229,
+    "graphic with little text": 0.145,
+    "b-roll or no text": 0.114
+   },
+   "zoom": {
+    "seconds_with_scale_change": 67,
+    "share": 0.1,
+    "median_scale_change_per_250ms": 0.0135,
+    "punch_in_jumps": 41
+   }
+  },
+  "segments": {
+   "opening": {
+    "start": 0,
+    "end": 60,
+    "what": "First 60 s: hook and setup",
+    "conf": "measured",
+    "cuts": 14,
+    "cuts_per_min": 14.0,
+    "median_shot_s": 3.2,
+    "cut_times_s": [
+     0.33,
+     3.17,
+     7.31,
+     12.95,
+     13.35,
+     13.61,
+     19.62,
+     21.02,
+     24.22,
+     37.7,
+     45.68,
+     49.58,
+     51.52,
+     59.76
+    ],
+    "wpm": 207,
+    "voice_db_median": -29.5,
+    "face_on_screen_share": 0.47,
+    "text_heavy_share": 0.73
+   },
+   "middle": {
+    "start": 304,
+    "end": 364,
+    "what": "60 s around the middle of the video",
+    "conf": "measured",
+    "cuts": 11,
+    "cuts_per_min": 11.0,
+    "median_shot_s": 4.66,
+    "cut_times_s": [
+     312.25,
+     321.59,
+     336.0,
+     336.27,
+     340.01,
+     343.71,
+     349.75,
+     350.02,
+     355.59,
+     361.83,
+     362.1
+    ],
+    "wpm": 244,
+    "voice_db_median": -32.3,
+    "face_on_screen_share": 0.95,
+    "text_heavy_share": 0.3
+   },
+   "late": {
+    "start": 589,
+    "end": 649,
+    "what": "60 s starting 80 s before the end, before any outro",
+    "conf": "measured",
+    "cuts": 13,
+    "cuts_per_min": 13.0,
+    "median_shot_s": 2.95,
+    "cut_times_s": [
+     600.6,
+     601.93,
+     610.68,
+     613.01,
+     613.28,
+     616.85,
+     619.29,
+     619.55,
+     623.02,
+     626.83,
+     642.64,
+     642.91,
+     646.65
+    ],
+    "wpm": 240,
+    "voice_db_median": -32.5,
+    "face_on_screen_share": 0.75,
+    "text_heavy_share": 0.47
+   }
+  },
+  "transitions": [
+   {
+    "name": "Hard cut between face cam and graphic",
+    "conf": "inferred",
+    "evidence": "138 shots of median 3.20 s; frames of this video not yet viewed by eye"
+   }
+  ],
+  "camera_moves": {
+   "zoom_seconds": 67,
+   "punch_in_jumps": 41,
+   "sample_zoom_seconds": [
+    233,
+    308,
+    322,
+    439,
+    481
+   ],
+   "note": "Zoom seconds come from motion.csv scale change per 250 ms. Punch-in count is face size jumps between seconds, so cuts between framings are included. Sample seconds list up to 12 steady scale changes away from cuts.",
+   "conf": "measured"
+  },
+  "face_cam_layouts": [
+   {
+    "name": "Face cam right, text panel left",
+    "where": "60 to 200 s and 450 to 600 s",
+    "conf": "measured",
+    "frames": [
+     "4hcu_face_cam_right_dark_panel_left.jpg"
+    ],
+    "note": "Speaker on the right third in a bright room, dark blue panel with blue label and white lines on the left."
+   },
+   {
+    "name": "Full frame talking head",
+    "where": "most of the middle (0, 40, 300, 400 s)",
+    "conf": "measured",
+    "frames": [],
+    "note": "White t-shirt, mic on a boom arm, bright room, no graphics."
+   },
+   {
+    "name": "Comment pills around face cam",
+    "where": "10 to 13 s",
+    "conf": "measured",
+    "frames": [
+     "4hcu_floating_comment_pills_over_face_cam.jpg"
+    ],
+    "note": "White comment cards float on both sides."
+   },
+   {
+    "name": "Grey room with shelves and dartboard",
+    "where": "369 and 652 s",
+    "conf": "measured",
+    "frames": [
+     "4hcu_caption_white_blue_word_grey_room.jpg"
+    ],
+    "note": "Different room, purple light strip, grey sweater, caption over the lower third."
+   },
+   {
+    "name": "Full screen share card",
+    "where": "350, 550 and 650 s",
+    "conf": "measured",
+    "frames": [
+     "4hcu_screen_share_browser_card.jpg"
+    ],
+    "note": "White browser or phone card centred on dark blue background."
+   }
+  ],
+  "captions": {
+   "style": "A subtitle strip near the bottom edge with whole phrases is read by text detection in 76 seconds (small text, lower band). Style by eye not checked.",
+   "conf": "measured",
+   "words_per_line": "whole phrase, from text detection",
+   "highlight": "not checked"
+  },
+  "grading_and_backgrounds": [
+   {
+    "name": "Dark navy starry gradient",
+    "hex": "#0f141e",
+    "use": "graphic backgrounds, with a light blue glow in one corner",
+    "conf": "measured"
+   },
+   {
+    "name": "Bright warm room",
+    "hex": "#d0d0d0",
+    "use": "face cam rooms, light and low contrast",
+    "conf": "inferred"
+   },
+   {
+    "name": "Blue and yellow accents",
+    "hex": "#3b91fb",
+    "use": "blue accent words and labels, yellow only on the golden hour ring",
+    "conf": "measured"
+   }
+  ],
+  "rhythm_by_segment_note": "Cuts per minute by stretch: opening 14.0, middle 11.0, late 13.0. Stretches are 60 s samples, not the whole video."
+ },
+ "second_video_note": "Second video numbers are now in segments (v2_ rows), caveat and rhythm note."
+}

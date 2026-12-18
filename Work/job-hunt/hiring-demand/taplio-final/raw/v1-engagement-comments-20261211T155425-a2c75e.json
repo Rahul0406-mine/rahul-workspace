@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7439650903156224001)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "I built BillionVerify for email verification.",
+   "commenter": {
+    "name": "Lishi He",
+    "headline": "BillionSend.com | Agent-native email marketing tool built for large-scale volumes.",
+    "linkedin_url": "https://www.linkedin.com/in/ikbear",
+    "urn": "ACoAAAF0iS0BSmGxEUnJ0czh2hFAgZEtOyOch3o"
+   },
+   "posted_at": "2026-03-17T12:36:37.343Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7438543875821981696)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "Michael McBride ",
+   "commenter": {
+    "name": "\u26a1Florian G.",
+    "headline": "Head of DACH @ Enmacc | B2B Sales Leader | KI im Vertriebsalltag: was ich teste, was ich behalte, was ich daraus gelernt habe.",
+    "linkedin_url": "https://www.linkedin.com/in/fgodefroy",
+    "urn": "ACoAAA7WwWEBT-gBnfLVMLi3OhXVWzJsEYlEinw"
+   },
+   "posted_at": "2026-03-14T11:17:41.459Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7437252841787998208)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "The LinkedIn ad accounts not is pretty sweet!",
+   "commenter": {
+    "name": "Matt Savarick",
+    "headline": "I help leaders grow their companies, and what they\u2019re worth | Co-Founder & CEO, Vibe GTM | Previously led growth @ Headspace, Talkspace, Stryker & TriNet",
+    "linkedin_url": "https://www.linkedin.com/in/matthewsavarick",
+    "urn": "ACoAAAHCpDkBYZMpyQfi4DqQupz8vwnRNylmR6E"
+   },
+   "posted_at": "2026-03-10T21:47:34.959Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7437130423245234176)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "This is a great example of AI reducing operational friction. Pushing insights and actions directly into Slack instead of jumping between tools is a huge productivity win.",
+   "commenter": {
+    "name": "Spencer Parikh",
+    "headline": "I help GTM Leaders build scalable AI-first revenue engines.",
+    "linkedin_url": "https://www.linkedin.com/in/spencerparikh",
+    "urn": "ACoAAABPde0Bu6_aWFPXqovA5vdeYsU9Ubcnkwc"
+   },
+   "posted_at": "2026-03-10T13:41:08.103Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7437057237682122752)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "Impressive innovations! It's remarkable how these tools can enhance efficiency in RevOps. Excited to see what you create next.",
+   "commenter": {
+    "name": "Vignesh W.",
+    "headline": "Helping facilities, malls, hospitals and airports keep washrooms clean and prove it | LAVIQ smart hygiene monitoring by Osel Devices (NSE: OSELDEVICE) | VP Operations and GTM Engineering",
+    "linkedin_url": "https://www.linkedin.com/in/vigneshw",
+    "urn": "ACoAAAuEf58B3lCl8o7ZdWq5Wbef7pKfK1CGKUo"
+   },
+   "posted_at": "2026-03-10T08:50:19.305Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7437026815782723584)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "Impressive innovations! It's inspiring to see how technology can enhance RevOps efficiency. Looking forward to seeing more updates.",
+   "commenter": {
+    "name": "Ana Koppa",
+    "headline": "Director of Growth | Helping Dental DSOs & Multi-Location Practices Drive Patient Acquisition, Marketing ROI & Revenue Growth |",
+    "linkedin_url": "https://www.linkedin.com/in/anantha-koppa",
+    "urn": "ACoAADrlp0MBRX6z94wVcLnsGx30DKDB4Eqagrs"
+   },
+   "posted_at": "2026-03-10T06:49:26.160Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7437010614377553921)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "Nice builds. I've mostly been using AI to speed up lead research and outreach prep, mapping signals, pain hypothesis, and generating personalized angles before outreach. Saves a lot of manual digging.",
+   "commenter": {
+    "name": "Sharique Ahmad",
+    "headline": "Account Research Done-for-you | Rows your team can send without re-checking them | For agencies, startups and SMB sales teams.",
+    "linkedin_url": "https://www.linkedin.com/in/sharique-ahmad-",
+    "urn": "ACoAAFyQLJQB0D6i8JI7qYKRC-hzFarJaGsN-rc"
+   },
+   "posted_at": "2026-03-10T05:45:03.444Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7436959502748389376)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "Clay signal checker with confidence scores turns generic lists into ICP gold instantly.",
+   "commenter": {
+    "name": "Gururaj Pandurangi",
+    "headline": "Founder, ThriveStack.ai. AI visibility & Revenue Intelligence | AI search | Revenue attribution | Ex, Bing, Oracle, Zscaler | 3x founder, 2 exits",
+    "linkedin_url": "https://www.linkedin.com/in/gururajp",
+    "urn": "ACoAAACCwzMBS9am2yviTEeVLNEWYgWhkJ8dWC4"
+   },
+   "posted_at": "2026-03-10T02:21:57.481Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7436937310711033857)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "The \u201cstop app hopping\u201d part is very real \ud83d\ude05",
+   "commenter": {
+    "name": "Olivier D.",
+    "headline": "Profitable Growth at Scale | Data Driven Growth Strategies | Executive MBA ESCP",
+    "linkedin_url": "https://www.linkedin.com/in/olivierdombre",
+    "urn": "ACoAAAFRBesB_trJr1hcBL7jXvXkUvJPDwoZatw"
+   },
+   "posted_at": "2026-03-10T00:53:46.488Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7436931071503405058)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "Claude code is insane when done right. \n5 shipping cycles in 2 weeks is a massive pace. It\u2019s a testament to how Claude Code turns \"I wish we had a tool for...\" into a \"shipped\" notification in the same afternoon.\n",
+   "commenter": {
+    "name": "Kanchan Bhatta",
+    "headline": "AI Growth Operator for early-stage startups",
+    "linkedin_url": "https://www.linkedin.com/in/growthxkanchan",
+    "urn": "ACoAADahrIoBm3N4R9wBMPo9-fMzl0izel5SbCU"
+   },
+   "posted_at": "2026-03-10T00:28:58.945Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_frYgXrv7niQ",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

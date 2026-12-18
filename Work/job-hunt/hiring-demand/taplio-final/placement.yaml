@@ -1,0 +1,8 @@
+- file: taplio-final/
+  live: Work/job-hunt/hiring-demand/taplio-final/
+  when: "2026-12-11T15:59:08Z"
+  changed: Taplio final pull; live copy not written, blocked by worker guard
+- file: browser/ (search.sh, parse.py, raw, notes)
+  live: Work/job-hunt/hiring-demand/taplio-final/browser/
+  when: 2026-12-12T01:08:03
+  what: four Taplio browser searches and findings

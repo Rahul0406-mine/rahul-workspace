@@ -1,0 +1,65 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7452328397143224320,7452364473807478786)",
+   "post_urn": "urn:li:activity:7452328397143224320",
+   "text": "Learned this the hard way, spent weeks building a full outbound system for a client, presented it, they zoned out in 3 minutes. Reframed it to \"you were spending 3 hours on prospecting daily, now it's 20 minutes\" and suddenly they got it. Referred me to 2 founders that same week. Same system, different words. Best GTM engineers aren't the best builders, they're the best translators.",
+   "commenter": {
+    "name": "Lazar Lazarov",
+    "headline": "CEO @ Flowtiq.ai | Fractional GTM Engineer for B2B SaaS | Cold Email \u00b7 LinkedIn Outreach \u00b7 Clay Enrichment",
+    "linkedin_url": "https://www.linkedin.com/in/lazar-lazarov-aa6a90170",
+    "urn": "ACoAACi9Fx4BOkXvlmD0B6idwcb9inqObw_WOjI"
+   },
+   "posted_at": "2026-04-21T14:35:48.794Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7452328397143224320,7452344222541705216)",
+   "post_urn": "urn:li:activity:7452328397143224320",
+   "text": "The technical-to-business translation gap is real. I see it with engineers who build genuinely impressive stuff but cant explain the outcome to a founder in one sentence. I came across a LinkedIn Talent Trends stat, 92% of hiring pros say soft skills matter as much as hard skills, yet there's a 45% communication gap inside technical teams specifically. the people who close deals and land roles arent always the best builders, theyre the best explainers.",
+   "commenter": {
+    "name": "Oleg Zankov",
+    "headline": "CTO at Debex Holding | Founder & Owner of Latenode, SpeakNode & Vibenode | AI & Business Automation",
+    "linkedin_url": "https://www.linkedin.com/in/oleg-zankov",
+    "urn": "ACoAADD8NQwBxIG2m8TQ3K4LXttauXEgSu3JjqY"
+   },
+   "posted_at": "2026-04-21T13:15:20.515Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7452328397143224320,7452339392058241024)",
+   "post_urn": "urn:li:activity:7452328397143224320",
+   "text": "I totally agree with this. I had an awful experience with something like this.Here's the gist: There's this lady that we chatted for a while hopping she wants to give me a project to work on sometimes last year.The chat went for almost a week, until she sent a message to me that put everything i was doing then on hold, She said, \"Seriously, I still don't understand what you do.\" Everywhere was blurry because what do you mean after these chats?Since then, I leant to communicate better.",
+   "commenter": {
+    "name": "Awwal Garuba",
+    "headline": "GTM Engineer at closed:in",
+    "linkedin_url": "https://www.linkedin.com/in/awwalgaruba",
+    "urn": "ACoAAEo4imcBpGJTtmZPkvwnzJIaWuVEBDGDiQw"
+   },
+   "posted_at": "2026-04-21T12:56:08.838Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7452328397143224320,7452330475941195776)",
+   "post_urn": "urn:li:activity:7452328397143224320",
+   "text": "literally record yourself doing the following: building, launching, testing, analysing, & refining. Showing live workflows on LinkedIn or creating YouTube videos will ehance communication very QUICKLY",
+   "commenter": {
+    "name": "Michael Kyriakides \ud83d\ude80",
+    "headline": "Building Outbound Engines We Wished Existed 3 years ago \ud83d\udc40",
+    "linkedin_url": "https://www.linkedin.com/in/michael-kyriakides-prospectology",
+    "urn": "ACoAACV_-VcBFBHCXIyixDGo5vpdSyfW-uOj3OU"
+   },
+   "posted_at": "2026-04-21T12:20:43.069Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_tJx1AKiAk",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

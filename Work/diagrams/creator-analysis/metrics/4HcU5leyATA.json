@@ -1,0 +1,70 @@
+{
+ "video": "4HcU5leyATA",
+ "duration_s": 669,
+ "shots": 138,
+ "cuts_per_min": 12.29,
+ "shot_length_s": {
+  "median": 3.2,
+  "p25": 0.43,
+  "p75": 5.97,
+  "max": 48.6
+ },
+ "shot_type_share_by_time": {
+  "face cam full": 0.513,
+  "screen or text heavy": 0.229,
+  "graphic with little text": 0.145,
+  "b-roll or no text": 0.114
+ },
+ "zoom": {
+  "seconds_with_scale_change": 67,
+  "share": 0.1,
+  "median_scale_change_per_250ms": 0.0135,
+  "punch_in_jumps": 41
+ },
+ "speech": {
+  "wpm_overall": 240.7,
+  "wpm_while_speaking": 247.4
+ },
+ "audio": {
+  "voice_db": -30.5,
+  "gap_db": -40.9,
+  "quietest_gap_db": -55.3,
+  "tempo_estimate_bpm": 125,
+  "strong_onsets_outside_speech": 6,
+  "of_which_within_0.4s_of_cut": 3
+ },
+ "top_colours": [
+  [
+   "#d0d0d0",
+   0.362
+  ],
+  [
+   "#101010",
+   0.167
+  ],
+  [
+   "#f0f0f0",
+   0.082
+  ],
+  [
+   "#b0b0b0",
+   0.062
+  ],
+  [
+   "#101030",
+   0.049
+  ],
+  [
+   "#303050",
+   0.031
+  ],
+  [
+   "#505050",
+   0.027
+  ],
+  [
+   "#707070",
+   0.015
+  ]
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7467513072526696448)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "In fintech and marketplace systems, unmanaged automation quickly turns into hidden operational risk. Governance and ownership matter more than speed at scale.",
+   "commenter": {
+    "name": "Kinjal Desai",
+    "headline": "VP \u2013 Marketplace Products & Fintech Platforms | Cross-Border Payments | Revenue, P&L & GTM Ownership | Sales-to-Product | Ecosystem Growth | Embedded Finance | Platform Scaling | AI-Driven Growth | B2B Payments",
+    "linkedin_url": "https://www.linkedin.com/in/desai-kinjal-vp-marketplace-products-fintech-platform-cross-border-payments",
+    "urn": "ACoAAAbRJ-kBh8Po-LX0aehgTToA_2iT7V0HpMc"
+   },
+   "posted_at": "2026-06-02T09:50:56.174Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465749851180388352)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "I\u2019d add retention rules to the ownership list. Agent logs, prompt versions, and CRM write permissions need expiry and review dates, otherwise the cleanup becomes archaeology six months later.",
+   "commenter": {
+    "name": "Nikita Sklyarov",
+    "headline": "Technical Lead | Building Agentic AI Systems | TypeScript \u00b7 Rust \u00b7 Python",
+    "linkedin_url": "https://www.linkedin.com/in/nikita-sklyarov",
+    "urn": "ACoAAC63AhQBG5g3WRlJpRN8r_3eNVAr6V303y0"
+   },
+   "posted_at": "2026-05-28T13:04:31.446Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465650580275945472)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "Strong point , AI without clear human oversight can  accelerates confusion, duplication, and bad decisions at scale !",
+   "commenter": {
+    "name": "Haydar Alharbi",
+    "headline": "General Manager",
+    "linkedin_url": "https://www.linkedin.com/in/haydralharbi",
+    "urn": "ACoAAAuHEiEBlsFlzbnk4g8aMhSVqM_QO0Zgc78"
+   },
+   "posted_at": "2026-05-28T06:30:03.419Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465625813053382656)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "Boooo.",
+   "commenter": {
+    "name": "James Zayner",
+    "headline": "Fractional VP of Marketing - My AI knows too much. It\u2019s also the best employee I have ever had.",
+    "linkedin_url": "https://www.linkedin.com/in/jameszayner",
+    "urn": "ACoAABUWrpgBYemtCrlYjGZtjXIwCmZt_lvM8kw"
+   },
+   "posted_at": "2026-05-28T04:51:38.453Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465590736630005761)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "Absolutely Nico, treating ops logic like prod code is the only way to protect GTM from ghost workflows and budget black holes",
+   "commenter": {
+    "name": "S. Can Tima\u011fur",
+    "headline": "Founder @Allbound OS | Building AI-Native GTM Systems",
+    "linkedin_url": "https://www.linkedin.com/in/cantimagur",
+    "urn": "ACoAABoiKJgBb23gZNJ2TZrw_il8wEVU30YxTVc"
+   },
+   "posted_at": "2026-05-28T02:32:15.582Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465469259180298240)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "IBM was ahead of it's time. In the late 80s, when microprocessors became mainstream, multiple niche companies entered.Instead of following the trend, IBM acknowledged it was still a platform solution, and repositioned that strength towards customer outcomes. \"Use cases\" as we call them today. Today, multiple AI tools are being created. It's an exciting time forsure. But in the similar vain of not handing over decisions to AI, we shouldn't build without a clear idea, of what we wanna achieve. That's what's creating a lot of the AI fatigue we're feeling now. ",
+   "commenter": {
+    "name": "Santa Claus",
+    "headline": "fractional product marketer for b2b saas | icp + sales play development | we\u2019re not marketers \ud83c\udf99\ufe0f",
+    "linkedin_url": "https://www.linkedin.com/in/zgroberts",
+    "urn": "ACoAABAkC4cB6Vmd2rQS97H503DMZcPnH-RfY-8"
+   },
+   "posted_at": "2026-05-27T18:29:33.101Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465417303740878848)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "\"One owner per agent\" curious what you mean here?  Because in engineering we mean the owner as being a domain team, not one person...are you extending the same logic?\n\nAlso, great POV and agree...I'd add that we're obsessed with automating things and often pick the wrong things to automate. In almost 20 years of doing this now, it seems that most companies continue to just still do a lot of manual work in excel...no matter how much automation and tooling is given.\n\nit's just what the default is.",
+   "commenter": {
+    "name": "Matt Pieper",
+    "headline": "Right Sizing Your Tech Stack | Business Systems Leader | Developer Relations | Photographer | rightsized.tech | mattpieper.com",
+    "linkedin_url": "https://www.linkedin.com/in/piepermatthew",
+    "urn": "ACoAAATG7hwBMpaer3MrQCoMPflwzvPgfIYJzgU"
+   },
+   "posted_at": "2026-05-27T15:03:05.959Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465415454010892288)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "We keep people accountable and what?",
+   "commenter": {
+    "name": "Can E.",
+    "headline": "Market Manager, Pet Food & Stand up Pouches",
+    "linkedin_url": "https://www.linkedin.com/in/can-e-28a4369",
+    "urn": "ACoAAAGqXQoBq7d2OjBriW3s78x03Mkmb376DcA"
+   },
+   "posted_at": "2026-05-27T14:55:44.949Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465404276308090880)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "Practically this means you need to run agents out of GitHub with observability and trace logging or else",
+   "commenter": {
+    "name": "Scott Martinis",
+    "headline": "AI was supposed to raise revenue per head. It didn\u2019t. Let\u2019s change that. | Founder, B2B Catalyst | AI-native go-to-market for B2B revenue teams",
+    "linkedin_url": "https://www.linkedin.com/in/scott-martinis",
+    "urn": "ACoAAAng1MwBohYpWHsw-qZyJBs9x8rs3SXrM_8"
+   },
+   "posted_at": "2026-05-27T14:11:19.976Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465395041591713793)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "amazing read, thanks for sharing ",
+   "commenter": {
+    "name": "Yonathan Levy",
+    "headline": "Strong brands don\u2019t pitch",
+    "linkedin_url": "https://www.linkedin.com/in/yonathan-levy",
+    "urn": "ACoAADFsKccB0gJPu-pBEcfD2hQ2nHfHPQYTwSk"
+   },
+   "posted_at": "2026-05-27T13:34:38.249Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_jWnvhjURsKk",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

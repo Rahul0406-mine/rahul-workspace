@@ -1,0 +1,38 @@
+PASS one fit record per company, ten in all
+PASS all fit records pass validation against the rules
+PASS known good Delta Labs lands no known objection or partial
+PASS known good Valuemize lands no known objection or partial
+PASS known bad pretix lands no fit
+PASS known bad Atira lands no fit
+PASS unknown certificate never produces a no fit on that criterion
+PASS Valuemize lower bound '10 or more' stays unknown size
+PASS reebuild (not stated, unknown certificate) is cannot assess, not no fit
+PASS Atmen disqualifier is a company claim at medium confidence: not weak, same class as Atira, both provisional
+PASS size unknown stays unknown for Sipfront and reebuild: no small company fit awarded
+PASS outside Europe gives no fit
+PASS other European country gives partial region
+PASS unknown country gives cannot assess
+PASS 200 people is partial size
+PASS fit file order equals rule order
+PASS classes appear in order no known objection, partial, cannot assess, unverified certificate claim, no fit
+PASS no saved class is named fit
+PASS class order documented: unverified certificate claim sits between cannot assess and no fit
+PASS Klarent (held claim, source page not read) is unverified certificate claim, not no fit
+PASS Klarent is kept out of outreach
+PASS gate: held claim with search state not checked gives unverified, never no fit
+PASS gate: held claim with page read gives no fit
+PASS unverified claim counts as unresolved in known summary
+PASS no fit sets only on a read page: all no fit records have search state found
+PASS Kickscale and pretix no fit are provisional and say the certificate document was not opened
+PASS Atira and Atmen no fit are provisional without the not opened remark
+PASS region reads identity provenance: weak for all ten (country incomplete, low confidence)
+PASS region is not weak when the identity country is supported at high confidence
+PASS known summary on every record, certificate status named first among critical unknowns
+PASS Sipfront shows 2 of 5 known and names certificate status
+PASS outreach is never authorized by class: no record says eligible
+PASS DELIBERATE FAILURE: unknown certificate forced to no fit is rejected
+PASS DELIBERATE FAILURE: unread-page certificate claim forced to no fit is rejected
+PASS interface test: fit.jsonl joins records.jsonl by company id, no orphans either way
+PASS interface test: every record_field exists in the joined record
+PASS interface test: record_value copied equals the joined record value
+37 of 37 passed

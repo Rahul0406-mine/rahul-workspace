@@ -1,0 +1,32 @@
+{
+ "done": [
+  "leads",
+  "posts",
+  "comments",
+  "README"
+ ],
+ "remaining": [
+  "next day leads and posts after 00:00 UTC",
+  "move folder to Work/job-hunt/hiring-demand/taplio-final/"
+ ],
+ "allowance_used": {
+  "2026-12-11": {
+   "/v1/leads": {
+    "calls": 15,
+    "returned": 100,
+    "failed": 0
+   },
+   "/v1/inspirations": {
+    "calls": 48,
+    "returned": 60,
+    "failed": 0
+   },
+   "/v1/engagement/comments": {
+    "calls": 143,
+    "returned": 1019,
+    "failed": 1
+   }
+  }
+ },
+ "next_action": "after 00:00 UTC: python3 -I call.py /v1/leads ... and posts.py <handles>"
+}

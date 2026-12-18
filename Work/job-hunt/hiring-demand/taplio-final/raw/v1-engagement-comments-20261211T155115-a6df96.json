@@ -1,0 +1,23 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7444731151577034752,7444739527862095873)",
+   "post_urn": "urn:li:activity:7444731151577034752",
+   "text": "Great list! I appreciate #1 because it's so foundational. Routine and discipline are the foundations of growth, especially in a field like GTM that challenges you every day\n\nJust wanted to add that for #2, GTMCafe.com (Kellen Casebeer's baby) is the an amazing GTM community. You have literally some of the best minds in GTM sharing knowledge freely, including on Friday calls. It honestly feels too good, I'm trying to figure out what the catch is 1 year in \ud83d\ude02",
+   "commenter": {
+    "name": "Sanat Sethi",
+    "headline": "Setting up AI sales workflows for B2B services firms | Business improvement with AI & Automation",
+    "linkedin_url": "https://www.linkedin.com/in/sanatsethi",
+    "urn": "ACoAAAK4kaEBdUEW1-N7JaFoCV-Hf85s_0q_Mug"
+   },
+   "posted_at": "2026-03-31T13:37:00.015Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_vkCyp1AZTdo",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

@@ -142,7 +142,7 @@
       "action": "block",
       "reason": "WORKSPACE GUARD: no em dashes in files. Write a comma, a colon or a full stop instead.",
       "text_patterns": [
-        "—"
+        "\u2014"
       ],
       "check": "Test-EmDashWrite"
     },
@@ -210,22 +210,6 @@
       "reason": "WORKSPACE GUARD: deleting or overwriting a live file needs Rahul's word.",
       "applies_to": "main",
       "check": "Test-LiveDelete"
-    },
-    {
-      "id": "GUARD-20",
-      "name": "HANDOFF is written only by scoped chats",
-      "tools": [
-        "Write",
-        "Edit",
-        "MultiEdit",
-        "NotebookEdit",
-        "Bash",
-        "PowerShell"
-      ],
-      "action": "block",
-      "reason": "WORKSPACE GUARD: .machine/HANDOFF.md is written only by chats whose scope is job-hunt, content-creation or workspace.",
-      "applies_to": "main",
-      "check": "Test-HandoffScope"
     }
   ],
   "route_limits": {

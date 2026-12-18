@@ -1,0 +1,93 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7442556998606446592,7442595329503428608)",
+   "post_urn": "urn:li:activity:7442556998606446592",
+   "text": "This is so real, honestly GTM in SaaS is maybe 15% outbound email campaigns",
+   "commenter": {
+    "name": "Alfie Lloyd",
+    "headline": "BizOps @ Jiga | Building AI-native GTM & RevOps systems",
+    "linkedin_url": "https://www.linkedin.com/in/-alfie-lloyd",
+    "urn": "ACoAAESgAiMBRDIAgpHhOcjSrXUSEx1u7YXbF5U"
+   },
+   "posted_at": "2026-03-25T15:36:43.289Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442556998606446592,7442570439215783936)",
+   "post_urn": "urn:li:activity:7442556998606446592",
+   "text": "Currently working as a GTME in a design and animation agency. Didn't know about the difference lol",
+   "commenter": {
+    "name": "Souvik Bera",
+    "headline": "GTM Engineer | Building Outbound and Workflow Automation Systems for B2B Companies | Clay \u2726 Hubspot \u2726 Claude Code & n8n",
+    "linkedin_url": "https://www.linkedin.com/in/souvikberaofficial",
+    "urn": "ACoAADlWtjYB1w9KEYrxaKnjfnCOBDsSTtonepc"
+   },
+   "posted_at": "2026-03-25T13:57:48.982Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442556998606446592,7442566419248226304)",
+   "post_urn": "urn:li:activity:7442556998606446592",
+   "text": "This is such a clear breakdown. Same title, totally different day to day. Making the jump takes more than skills; it takes context and experience in the new environment.\n",
+   "commenter": {
+    "name": "Muhammad Bilal",
+    "headline": "Helping Business Owners & Coaches Convert LinkedIn Profiles Into Clients | Branding & Lead Generation Specialist | 700+ Personal Brands Built",
+    "linkedin_url": "https://www.linkedin.com/in/mbilalrana",
+    "urn": "ACoAADF_-_EBLZex4LfJSc8sBpmIOGCFP1Oey1s"
+   },
+   "posted_at": "2026-03-25T13:41:50.546Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442556998606446592,7442564948666314753)",
+   "post_urn": "urn:li:activity:7442556998606446592",
+   "text": "reach+++++++++++++++++++++++++++++++++++++ ",
+   "commenter": {
+    "name": "Nayab Osaf",
+    "headline": "Scaling outbound? We engineer it to 7x \u2192 TALK TO YOUR REAL CUSTOMERS!",
+    "linkedin_url": "https://www.linkedin.com/in/nayab-osaf-7xgtm",
+    "urn": "ACoAADCLZygBv8BEabzAHZbQ2wy6erYu9wRKpi0"
+   },
+   "posted_at": "2026-03-25T13:35:59.933Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442556998606446592,7442563203986841600)",
+   "post_urn": "urn:li:activity:7442556998606446592",
+   "text": "Who do GTMEs in agencies service? ;)",
+   "commenter": {
+    "name": "Sotiris Gianniris",
+    "headline": "GTM Engineer @Stealth | Documenting GTM builds @ sotirisgianniris.com",
+    "linkedin_url": "https://www.linkedin.com/in/sotirisgianniris",
+    "urn": "ACoAAFKEzQ8BKEjyD_MGmL5C9CiRLYPKrFTtDkc"
+   },
+   "posted_at": "2026-03-25T13:29:03.969Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7442556998606446592,7442562097604984833)",
+   "post_urn": "urn:li:activity:7442556998606446592",
+   "text": "Are there any in betweens?",
+   "commenter": {
+    "name": "Timi Digifa",
+    "headline": "GTM Helping B2B leaders build scalable outbound systems",
+    "linkedin_url": "https://www.linkedin.com/in/timi-digifa",
+    "urn": "ACoAAEAPakUBm5WUdmuCwckiqR6mkt5WJXDKaSE"
+   },
+   "posted_at": "2026-03-25T13:24:40.187Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_t0A0Hu5Rz0",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

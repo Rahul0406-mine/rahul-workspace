@@ -1,0 +1,445 @@
+{
+ "creator": "Diandra Escobar",
+ "video": "Bkx6G_4zX6M",
+ "caveat": "Flat top level is Bkx6G_4zX6M (the video the library page uses). All three videos are under videos. Measured from one frame per second and a cut detector, so cuts closer than a second may be missed.",
+ "whole_video": {
+  "duration_s": 1460,
+  "shots": 156,
+  "cuts_per_min": 6.37,
+  "shot_length_s": {
+   "median": 6.06,
+   "p25": 3.8,
+   "p75": 11.88,
+   "max": 43.9
+  },
+  "shot_type_share_by_time": {
+   "face cam full": 0.773,
+   "screen or text heavy": 0.098,
+   "b-roll or no text": 0.069,
+   "graphic with little text": 0.06
+  },
+  "zoom": {
+   "seconds_with_scale_change": 150,
+   "share": 0.103,
+   "median_scale_change_per_250ms": 0.0141,
+   "punch_in_jumps": 128
+  }
+ },
+ "segments": {
+  "opening": {
+   "start": 0,
+   "end": 60,
+   "what": "Opening: question hook, face cam, first graphics",
+   "conf": "measured",
+   "cuts": 10,
+   "cuts_per_min": 10.0,
+   "median_shot_s": 4.04,
+   "cut_times_s": [
+    2.84,
+    6.8,
+    10.84,
+    23.76,
+    29.0,
+    33.92,
+    37.84,
+    41.12,
+    50.44,
+    52.64
+   ],
+   "wpm": 194,
+   "voice_db_median": -24.8,
+   "face_on_screen_share": 0.83
+  },
+  "middle": {
+   "start": 600,
+   "end": 660,
+   "what": "Middle stretch of the profile video",
+   "conf": "measured",
+   "cuts": 7,
+   "cuts_per_min": 7.0,
+   "median_shot_s": 5.32,
+   "cut_times_s": [
+    1.72,
+    7.6,
+    38.12,
+    43.44,
+    47.12,
+    49.52,
+    51.92
+   ],
+   "wpm": 186,
+   "voice_db_median": -25.5,
+   "face_on_screen_share": 0.9
+  },
+  "late": {
+   "start": 1200,
+   "end": 1260,
+   "what": "Late stretch of the profile video",
+   "conf": "measured",
+   "cuts": 4,
+   "cuts_per_min": 4.0,
+   "median_shot_s": 12.18,
+   "cut_times_s": [
+    11.72,
+    29.92,
+    36.08,
+    41.32
+   ],
+   "wpm": 202,
+   "voice_db_median": -23.8,
+   "face_on_screen_share": 0.8
+  }
+ },
+ "transitions": [
+  {
+   "name": "Hard cut between face cam and graphic",
+   "conf": "inferred",
+   "evidence": "156 shots in 1460 s; no wipes noted on sheets"
+  }
+ ],
+ "camera_moves": {
+  "zoom_seconds": 150,
+  "punch_in_jumps": 128,
+  "note": "Scale change in 10.3 percent of seconds; punch ins counted from motion.csv.",
+  "conf": "measured"
+ },
+ "face_cam_layouts": [
+  {
+   "name": "Rounded face cam top left on teal grid",
+   "where": "graphic moments",
+   "conf": "seen",
+   "frames": [
+    "v3_0184s_f.jpg"
+   ]
+  },
+  {
+   "name": "Full frame face cam",
+   "where": "most of the video (0.773 of time)",
+   "conf": "measured",
+   "frames": [
+    "v3_0000s_f.jpg"
+   ]
+  }
+ ],
+ "captions": {
+  "style": "White and cyan two tone bold capitals, often over the face cam (seen)",
+  "conf": "seen",
+  "font": "closest match: Helvetica-like bold sans",
+  "words_per_line": "2 to 4",
+  "highlight": "last word or key word in cyan"
+ },
+ "grading_and_backgrounds": [
+  {
+   "name": "Dark teal",
+   "hex": "#071a1c",
+   "use": "graphic backgrounds with faint grid",
+   "conf": "measured"
+  },
+  {
+   "name": "Cyan accent",
+   "hex": "#4ecfcd",
+   "use": "key words, icons, glow",
+   "conf": "measured"
+  },
+  {
+   "name": "Warm lamp lit room",
+   "hex": "#301010",
+   "use": "face cam footage",
+   "conf": "measured"
+  }
+ ],
+ "rhythm_by_segment_note": "Three stretches of 60 seconds each from Bkx6G_4zX6M.",
+ "videos": {
+  "Bkx6G_4zX6M": {
+   "video": "Bkx6G_4zX6M",
+   "caveat": "Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the opening, middle and late 60 seconds.",
+   "whole_video": {
+    "duration_s": 1460,
+    "shots": 156,
+    "cuts_per_min": 6.37,
+    "shot_length_s": {
+     "median": 6.06,
+     "p25": 3.8,
+     "p75": 11.88,
+     "max": 43.9
+    },
+    "shot_type_share_by_time": {
+     "face cam full": 0.773,
+     "screen or text heavy": 0.098,
+     "b-roll or no text": 0.069,
+     "graphic with little text": 0.06
+    },
+    "zoom": {
+     "seconds_with_scale_change": 150,
+     "share": 0.103,
+     "median_scale_change_per_250ms": 0.0141,
+     "punch_in_jumps": 128
+    }
+   },
+   "segments": {
+    "opening": {
+     "start": 0,
+     "end": 60,
+     "what": "Opening: question hook, face cam, first graphics",
+     "conf": "measured",
+     "cuts": 10,
+     "cuts_per_min": 10.0,
+     "median_shot_s": 4.04,
+     "cut_times_s": [
+      2.84,
+      6.8,
+      10.84,
+      23.76,
+      29.0,
+      33.92,
+      37.84,
+      41.12,
+      50.44,
+      52.64
+     ],
+     "wpm": 194,
+     "voice_db_median": -24.8,
+     "face_on_screen_share": 0.83
+    },
+    "middle": {
+     "start": 600,
+     "end": 660,
+     "what": "Middle stretch of the profile video",
+     "conf": "measured",
+     "cuts": 7,
+     "cuts_per_min": 7.0,
+     "median_shot_s": 5.32,
+     "cut_times_s": [
+      1.72,
+      7.6,
+      38.12,
+      43.44,
+      47.12,
+      49.52,
+      51.92
+     ],
+     "wpm": 186,
+     "voice_db_median": -25.5,
+     "face_on_screen_share": 0.9
+    },
+    "late": {
+     "start": 1200,
+     "end": 1260,
+     "what": "Late stretch of the profile video",
+     "conf": "measured",
+     "cuts": 4,
+     "cuts_per_min": 4.0,
+     "median_shot_s": 12.18,
+     "cut_times_s": [
+      11.72,
+      29.92,
+      36.08,
+      41.32
+     ],
+     "wpm": 202,
+     "voice_db_median": -23.8,
+     "face_on_screen_share": 0.8
+    }
+   }
+  },
+  "Gs7ijBsc4Yk": {
+   "video": "Gs7ijBsc4Yk",
+   "caveat": "Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the busiest, second busiest and a typical 60 seconds.",
+   "whole_video": {
+    "duration_s": 785,
+    "shots": 78,
+    "cuts_per_min": 5.89,
+    "shot_length_s": {
+     "median": 6.9,
+     "p25": 5.12,
+     "p75": 12.96,
+     "max": 40.3
+    },
+    "shot_type_share_by_time": {
+     "face cam full": 0.526,
+     "screen or text heavy": 0.177,
+     "graphic with little text": 0.166,
+     "b-roll or no text": 0.131
+    },
+    "zoom": {
+     "seconds_with_scale_change": 90,
+     "share": 0.115,
+     "median_scale_change_per_250ms": 0.0131,
+     "punch_in_jumps": 70
+    }
+   },
+   "segments": {
+    "busiest": {
+     "start": 320,
+     "end": 380,
+     "what": "Busiest 60 seconds by cut count",
+     "conf": "measured",
+     "cuts": 10,
+     "cuts_per_min": 10.0,
+     "median_shot_s": 6.36,
+     "cut_times_s": [
+      1.88,
+      2.8,
+      5.12,
+      11.88,
+      17.36,
+      23.32,
+      28.64,
+      36.72,
+      44.96,
+      56.44
+     ],
+     "wpm": 206,
+     "voice_db_median": -23.9,
+     "face_on_screen_share": 0.77
+    },
+    "second_busiest": {
+     "start": 410,
+     "end": 470,
+     "what": "Second busiest 60 seconds, not overlapping",
+     "conf": "measured",
+     "cuts": 9,
+     "cuts_per_min": 9.0,
+     "median_shot_s": 6.08,
+     "cut_times_s": [
+      6.72,
+      11.92,
+      18.88,
+      24.96,
+      32.24,
+      37.96,
+      43.08,
+      43.6,
+      56.28
+     ],
+     "wpm": 168,
+     "voice_db_median": -25.1,
+     "face_on_screen_share": 0.5
+    },
+    "typical": {
+     "start": 60,
+     "end": 120,
+     "what": "A typical 60 seconds (median cut count), not overlapping",
+     "conf": "measured",
+     "cuts": 6,
+     "cuts_per_min": 6.0,
+     "median_shot_s": 8.8,
+     "cut_times_s": [
+      9.2,
+      11.2,
+      18.68,
+      31.64,
+      41.76,
+      46.96
+     ],
+     "wpm": 166,
+     "voice_db_median": -25.4,
+     "face_on_screen_share": 0.82
+    }
+   }
+  },
+  "vXNrzWe5cNI": {
+   "video": "vXNrzWe5cNI",
+   "caveat": "Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the busiest, second busiest and a typical 60 seconds.",
+   "whole_video": {
+    "duration_s": 1118,
+    "shots": 109,
+    "cuts_per_min": 5.8,
+    "shot_length_s": {
+     "median": 6.2,
+     "p25": 2.96,
+     "p75": 12.36,
+     "max": 89.6
+    },
+    "shot_type_share_by_time": {
+     "face cam full": 0.431,
+     "b-roll or no text": 0.269,
+     "graphic with little text": 0.182,
+     "screen or text heavy": 0.118
+    },
+    "zoom": {
+     "seconds_with_scale_change": 68,
+     "share": 0.061,
+     "median_scale_change_per_250ms": 0.0232,
+     "punch_in_jumps": 34
+    }
+   },
+   "segments": {
+    "busiest": {
+     "start": 0,
+     "end": 60,
+     "what": "Busiest 60 seconds by cut count",
+     "conf": "measured",
+     "cuts": 13,
+     "cuts_per_min": 13.0,
+     "median_shot_s": 2.32,
+     "cut_times_s": [
+      1.08,
+      1.68,
+      2.28,
+      3.6,
+      4.56,
+      6.64,
+      10.08,
+      11.28,
+      13.84,
+      33.84,
+      40.0,
+      43.44,
+      47.88
+     ],
+     "wpm": 190,
+     "voice_db_median": -26.4,
+     "face_on_screen_share": 0.58
+    },
+    "second_busiest": {
+     "start": 470,
+     "end": 530,
+     "what": "Second busiest 60 seconds, not overlapping",
+     "conf": "measured",
+     "cuts": 13,
+     "cuts_per_min": 13.0,
+     "median_shot_s": 2.36,
+     "cut_times_s": [
+      8.48,
+      10.84,
+      14.32,
+      16.16,
+      18.04,
+      22.24,
+      41.8,
+      44.56,
+      50.88,
+      52.92,
+      53.88,
+      54.88,
+      57.24
+     ],
+     "wpm": 192,
+     "voice_db_median": -26.5,
+     "face_on_screen_share": 0.7
+    },
+    "typical": {
+     "start": 60,
+     "end": 120,
+     "what": "A typical 60 seconds (median cut count), not overlapping",
+     "conf": "measured",
+     "cuts": 6,
+     "cuts_per_min": 6.0,
+     "median_shot_s": 8.5,
+     "cut_times_s": [
+      0.24,
+      10.64,
+      41.8,
+      48.4,
+      51.84,
+      57.68
+     ],
+     "wpm": 169,
+     "voice_db_median": -28.1,
+     "face_on_screen_share": 0.7
+    }
+   }
+  }
+ }
+}

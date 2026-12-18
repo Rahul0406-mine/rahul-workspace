@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7451816509548515328)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "Think my decision to cancel Superhuman, one of my favorite products, for Gmail + API access feels fairly predictive! No API == replace with tool that does.",
+   "commenter": {
+    "name": "Jai Toor",
+    "headline": "Co-Founder @ Deepline - GTM infrastructure for Coding Agents | Data + Growth | Ex-Uber, Capchase",
+    "linkedin_url": "https://www.linkedin.com/in/jai-toor",
+    "urn": "ACoAAAMmMRQBRf507GpdlmSCvHhjJ6jLv4EWHNs"
+   },
+   "posted_at": "2026-04-20T02:18:23.933Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7451602930111156224)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "The context quality problem you're describing isn't new Nico. RevOps has been fighting the same battle for years: contradictory lifecycle definitions, scattered enrichment data, GTM logic buried across dozens of automations. The difference is that a human rep running on bad context slows down and asks a question. An agent running on bad context accelerates confidently in the wrong direction.\nThe failure mode is identical. The velocity of the damage is not.\n\nWhich makes the data governance work that most GTM teams have deprioritized for years suddenly existential rather than just inconvenient. Clean schemas and structured context aren't infrastructure hygiene anymore. They're the prerequisite for any agent layer that actually compounds.\n\nThe teams that invested in RevOps architecture early have a meaningful head start here that most people aren't naming yet.",
+   "commenter": {
+    "name": "Jo\u00e3o Coelho",
+    "headline": "Founder & CEO @Non Casu | GTM Engineer & RevOps Architect | Building the systems behind revenue growth",
+    "linkedin_url": "https://www.linkedin.com/in/j-16coelho",
+    "urn": "ACoAADWKM0kBRWcBreUWgHKocd0Md4x_VxGdGIo"
+   },
+   "posted_at": "2026-04-19T12:09:42.627Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450763264810098689)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "\"The agent is the last thing to fix, not the first.\" \u2014 this is exactly right.\nWe run 51 skills and 30 agents on the same Claude model. The difference between our output and raw prompting isn't the AI \u2014 it's what sits between the data and the diagnosis.\n\nBut I'd push one layer deeper. Clean context + MCP gets the data to the agent. The question is: what framework tells the agent which data point is actually load-bearing? \n\nWe found that the interpretation layer \u2014 the diagnostic logic that decides \"this metric matters, that one is noise\" \u2014 is what separates a confident wrong answer from a useful one. Same structured data, same MCP, completely different conclusion depending on what the agent is told to look for.\n\nProprietary context is the floor. The diagnostic framework on top of it is the moat.",
+   "commenter": {
+    "name": "L\u00e1szl\u00f3 Fazakas",
+    "headline": "Founder & Director at Arcanian Labs",
+    "linkedin_url": "https://www.linkedin.com/in/lfazakas",
+    "urn": "ACoAAACO7FUB-43vripx20oxJBy_f12Ia5AoGKM"
+   },
+   "posted_at": "2026-04-17T04:33:10.819Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450565502743080961)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "This resonates hard.\nI've been building a system around this exact premise \u2014 organizational knowledge that writes itself from work exhaust (AI conversations, git, meetings), structured as schema-validated files that any agent can consume without guessing.\u00a0\nNo UI, no dashboard. Just an infrastructure layer that sits inside the tools people already use.\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0\nThe core bet: nobody will write docs. Ever. But if you capture decisions and context automatically, in a format agents can actually read, you get compounding organizational memory for free.\nEarly-stage, open-core. Happy to share with anyone who wants to kick the tires.",
+   "commenter": {
+    "name": "Vinicius Marino",
+    "headline": "Group Product Manager | Product Strategy | Platform Products | B2B SaaS | AI Products",
+    "linkedin_url": "https://www.linkedin.com/in/vinimarino",
+    "urn": "ACoAAAZYl4wBRybJzg_nUaR8EGPrtu_jpfdqnkU"
+   },
+   "posted_at": "2026-04-16T15:27:20.668Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450548107781730305)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "The schema governance piece is what trips most teams. Once the agent has write access, your 'source of truth' becomes multiplayer and nobody agreed on conflict resolution. The MCP layer is easy",
+   "commenter": {
+    "name": "Mustafa Y\u0131ld\u0131z",
+    "headline": "I build AI agents, internal tools and SaaS | 30+ projects delivered | For work your team still does by hand",
+    "linkedin_url": "https://www.linkedin.com/in/mustafaayildiz",
+    "urn": "ACoAAD2lUYwBbLSGGrlebEF8f0E6782x9eATxX8"
+   },
+   "posted_at": "2026-04-16T14:18:13.385Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450366303959154688)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "I was just telling a customer we don\u2019t have an iPhone app, just use @Radi8 directly through Claude ai or chatGPT. Great post!",
+   "commenter": {
+    "name": "Michael Ashley",
+    "headline": "Founder @ Radi8.com | Strategic Advisor",
+    "linkedin_url": "https://www.linkedin.com/in/mashley",
+    "urn": "ACoAAABZMfsBJlwJ7Hhsuo-dZtW3176kB6C8A6Y"
+   },
+   "posted_at": "2026-04-16T02:15:47.976Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450344182860210176)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "Yep. Talked with Joe Rhew about this. Sames true for services. Ultimate they converge...",
+   "commenter": {
+    "name": "Trevor Fox",
+    "headline": "Growth \u2022 Data \u2022 Strategy",
+    "linkedin_url": "https://www.linkedin.com/in/trevormfox",
+    "urn": "ACoAAAuStLcBK0wTrkOnv0TQouxAsdTqi3Jse6M"
+   },
+   "posted_at": "2026-04-16T00:47:53.895Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450336719347916800)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "This hits hard, Nico. You're absolutely right about context being the foundation - I see this constantly with teams who have their data scattered across dozens of tools and wonder why their AI agents are making weird decisions.\n\nThe MCP shift is fascinating because it flips the entire product strategy. Instead of building prettier dashboards, companies need to think about how their data gets consumed by agents. We've been automating workflows through Latenode and the difference between clean, structured data sources versus messy integrations is night and day for agent performance.\n\nCurious - what's been your experience with companies trying to retrofit their existing data mess versus starting fresh with agent-native architecture?",
+   "commenter": {
+    "name": "Dmitrii Glushakov",
+    "headline": "Head of Growth @ FeedHeat | Reddit presence and AI visibility | Head of Growth @ Latenode",
+    "linkedin_url": "https://www.linkedin.com/in/dmitrii-glushakov",
+    "urn": "ACoAAD6DDoQBjEVYnPeaBP_uLvF59JWEMmGVCiM"
+   },
+   "posted_at": "2026-04-16T00:18:14.456Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450294216909504512)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "This is the part most teams underestimate: agent performance is a downstream variable of data architecture, not model capability.\n\nOnce context becomes fragmented across tools, \u201cbetter agents\u201d won\u2019t fix it\u2014clean, governed GTM data becomes the real product surface.",
+   "commenter": {
+    "name": "Reza Zarei",
+    "headline": "Research-backed LinkedIn carousels for consultants, coaches & B2B founders | Research, English copy & design in one package | Every claim sourced",
+    "linkedin_url": "https://www.linkedin.com/in/zarei-reza",
+    "urn": "ACoAADOdYrQBwNmkDbyNONEFziaL4kmm1RiTmVY"
+   },
+   "posted_at": "2026-04-15T21:29:21.084Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450193183558303744)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "Well said! And for SaaS companies without a headless option, new agent-friendly industry standards, like Google's WebMCP, will be crucial to ensure AI agents can reason over your UI properly and quickly. ",
+   "commenter": {
+    "name": "JEREMY ROSS",
+    "headline": "World\u2019s Best Enterprise GTM Engineer | Claude Code Architect | Clay Expert | Building GTM AI Agents for B2B via \u201cGTM-as-a-Product\u201d",
+    "linkedin_url": "https://www.linkedin.com/in/jeremyscottross",
+    "urn": "ACoAACjLFxEBaevMXzOR-PygY49TAE7d1EyuCuQ"
+   },
+   "posted_at": "2026-04-15T14:47:52.856Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_CuwXCslUuQY",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7428098170733297664,7428113756972433411)",
+   "post_urn": "urn:li:activity:7428098170733297664",
+   "text": "Absolutely, automation without the right strategy creates more inefficiency.",
+   "commenter": {
+    "name": "Sam Lawes",
+    "headline": "Sales Leader | AI GTM Engineer | Trainer | ResponseiQ & Lumenarc",
+    "linkedin_url": "https://www.linkedin.com/in/sam-lawes",
+    "urn": "ACoAAALo2jYB7tBx8ULcDI8eq9Ho7Htk1vOqxUA"
+   },
+   "posted_at": "2026-02-13T16:32:07.343Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_JIATAXySEI",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

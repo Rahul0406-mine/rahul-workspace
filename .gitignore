@@ -2,6 +2,7 @@
 .env
 .env.*
 !.env.example
+!.env.template
 .mcp.json
 *.pem
 *.key
@@ -57,3 +58,21 @@ __pycache__/
 *.pyc
 
 .machine/scripts/job-radar/__pycache__/
+
+# Scope: only GTM work, content creation and agent config are tracked
+.machine/
+.obsidian/
+.venv-jobtools-windows-old/
+tmp/
+Videos/
+home-design-app/
+Work/diagrams/creator-analysis/raw/
+
+# Large binaries and media: never tracked (GitHub limit 100 MB)
+*.mp4
+*.webm
+*.mkv
+*.part
+*.so
+*.bin
+*.pkl

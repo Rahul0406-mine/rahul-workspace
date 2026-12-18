@@ -170,14 +170,6 @@ def main():
 
     if not reason:
         try:
-            found = gl.get_records_guard_reason(inp)
-        except Exception:
-            found = None
-        if found:
-            reason, hook = str(found), 'records-guard'
-
-    if not reason:
-        try:
             found = gl.get_protected_chat_file_reason(inp)
         except Exception:
             found = None

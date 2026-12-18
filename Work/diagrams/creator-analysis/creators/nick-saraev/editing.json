@@ -1,0 +1,264 @@
+{
+ "creator": "Nick Saraev",
+ "video": "5C_l4yBFeq8",
+ "caveat": "Whole-video numbers are 57 minutes of screen-share tutorial and describe his tutorial format, not his edit style. Edit style is measured only on the edited stretches below.",
+ "whole_video": {
+  "duration_s": 3410,
+  "shots": 171,
+  "cuts_per_min": 2.99,
+  "shot_length_s": {
+   "median": 3.53,
+   "p25": 1.03,
+   "p75": 14.77,
+   "max": 320.5
+  },
+  "shot_type_share_by_time": {
+   "screen or text heavy": 0.674,
+   "graphic with little text": 0.164,
+   "face cam full": 0.106,
+   "b-roll or no text": 0.057
+  },
+  "zoom": {
+   "seconds_with_scale_change": 14,
+   "share": 0.004,
+   "median_scale_change_per_250ms": 0.0126,
+   "punch_in_jumps": 17
+  }
+ },
+ "segments": {
+  "final_intro": {
+   "start": 2535,
+   "end": 2610,
+   "what": "His finished intro, built with the library (measured at 5 frames per second)",
+   "conf": "measured",
+   "cuts": 7,
+   "cuts_per_min": 5.6,
+   "median_shot_s": 6.3,
+   "cut_times_s": [
+    2.4,
+    20.3,
+    21.53,
+    37.0,
+    43.3,
+    48.4,
+    49.1
+   ],
+   "wpm": 266,
+   "voice_db_median": -25.5,
+   "face_on_screen_share": 0.16,
+   "text_heavy_share": 0.8
+  },
+  "published_video_a": {
+   "start": 165,
+   "end": 230,
+   "what": "His published long video, shown on screen: serif headline, pyramid, fast cuts",
+   "conf": "measured",
+   "cuts": 28,
+   "cuts_per_min": 25.8,
+   "median_shot_s": 0.73,
+   "cut_times_s": [
+    15.4,
+    15.77,
+    16.27,
+    16.93,
+    17.83,
+    18.5,
+    19.67,
+    20.47,
+    21.0,
+    21.3,
+    21.6,
+    21.97,
+    22.43,
+    23.3,
+    23.9,
+    25.0,
+    25.47,
+    26.03,
+    26.87,
+    29.97,
+    30.27,
+    33.93,
+    35.3,
+    36.8,
+    45.5,
+    53.27,
+    57.0,
+    57.53
+   ],
+   "wpm": 265,
+   "voice_db_median": -24.7,
+   "face_on_screen_share": 0.0,
+   "text_heavy_share": 0.95
+  },
+  "published_video_b": {
+   "start": 897,
+   "end": 921,
+   "what": "His published long video, shown on screen: article, tweet, delegation graphic",
+   "conf": "measured",
+   "cuts": 18,
+   "cuts_per_min": 45.0,
+   "median_shot_s": 0.8,
+   "cut_times_s": [
+    0.5,
+    3.6,
+    8.0,
+    10.9,
+    12.13,
+    12.63,
+    13.47,
+    14.1,
+    14.63,
+    15.67,
+    17.0,
+    18.17,
+    18.8,
+    19.27,
+    20.03,
+    20.7,
+    20.97,
+    21.53
+   ],
+   "wpm": 262,
+   "voice_db_median": -23.7,
+   "face_on_screen_share": 0.04,
+   "text_heavy_share": 1.0
+  },
+  "short_clip": {
+   "start": 224,
+   "end": 275,
+   "what": "His short: phone capture, news card, word captions",
+   "conf": "measured",
+   "cuts": 4,
+   "cuts_per_min": 4.7,
+   "median_shot_s": 6.28,
+   "cut_times_s": [
+    12.27,
+    37.07,
+    39.97,
+    47.93
+   ],
+   "wpm": 252,
+   "voice_db_median": -23.5,
+   "face_on_screen_share": 0.0,
+   "text_heavy_share": 0.78
+  },
+  "tool_tour": {
+   "start": 1800,
+   "end": 1860,
+   "what": "Scrolling his motion graphics library",
+   "conf": "measured",
+   "cuts": 10,
+   "cuts_per_min": 10.0,
+   "median_shot_s": 4.25,
+   "cut_times_s": [
+    8.6,
+    11.27,
+    19.83,
+    28.53,
+    32.63,
+    35.17,
+    38.17,
+    44.43,
+    48.83,
+    50.93
+   ],
+   "wpm": 243,
+   "voice_db_median": -24.8,
+   "face_on_screen_share": 0.0,
+   "text_heavy_share": 1.0
+  }
+ },
+ "transitions": [
+  {
+   "name": "Blur wipe between graphics",
+   "duration_s": 0.4,
+   "conf": "measured",
+   "evidence": "5 fps frames t2500_0222 to t2500_0226 (2543.8 to 2545.2 s): card text blurs out and the next card blurs in Sampled every 0.4 s, so the true length is 0.4 s plus or minus 0.4 s."
+  },
+  {
+   "name": "Hard cut to full face cam between graphics",
+   "conf": "seen",
+   "evidence": "final intro, graphics are separated by full-frame face cam shots"
+  },
+  {
+   "name": "Scroll in tool: graphic plays when it enters view",
+   "conf": "seen",
+   "evidence": "library page 1812 to 1852 s"
+  }
+ ],
+ "camera_moves": {
+  "zoom_seconds": 14,
+  "punch_in_jumps": 17,
+  "note": "Almost no camera moves in the tutorial. The one deliberate zoom is a screen zoom he performs live (about 457 s). Punch-in count is face-size jumps between seconds, so cuts between face cam framings are included.",
+  "conf": "measured"
+ },
+ "face_cam_layouts": [
+  {
+   "name": "Right middle portrait card on graphic",
+   "where": "final intro, library page",
+   "box_1280x720": [
+    1087,
+    224,
+    161,
+    271
+   ],
+   "conf": "measured",
+   "frames": [
+    "r_2539.jpg",
+    "r_1812.jpg"
+   ]
+  },
+  {
+   "name": "Inset on blurred sage green with screen share",
+   "where": "whole tutorial",
+   "conf": "seen",
+   "frames": [
+    "r_1620.jpg"
+   ]
+  },
+  {
+   "name": "Full frame face cam, grey backdrop",
+   "where": "intro, 0 to 20 s",
+   "conf": "seen",
+   "frames": [
+    "r_0002.jpg"
+   ]
+  },
+  {
+   "name": "Small portrait inset over his published video",
+   "where": "165 to 230 s",
+   "conf": "seen",
+   "frames": [
+    "r_0196.jpg"
+   ]
+  }
+ ],
+ "captions": {
+  "style": "One or two words at a time, lower case, white bold sans, centred under the capture (seen in the short clip, 224 to 230 s: 'use', 'every single')",
+  "conf": "seen",
+  "font": "closest match: geometric bold sans",
+  "words_per_line": "1 to 2",
+  "highlight": "none seen"
+ },
+ "grading_and_backgrounds": [
+  {
+   "name": "Grain paper",
+   "hex": "#d3d3cb",
+   "use": "behind graphic cards",
+   "conf": "measured"
+  },
+  {
+   "name": "Charcoal with orange horizon glow",
+   "hex": "#101010",
+   "use": "published long videos",
+   "conf": "seen"
+  },
+  {
+   "name": "Blurred sage green",
+   "use": "behind screen share windows",
+   "conf": "seen"
+  }
+ ],
+ "rhythm_by_segment_note": "The published-video stretches cut every 0.7 to 0.8 s at the median (26 to 45 cuts per minute). The final intro holds shots about 6 s. These are two different paces and should not be averaged."
+}

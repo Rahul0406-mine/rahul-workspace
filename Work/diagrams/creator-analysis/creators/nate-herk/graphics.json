@@ -1,0 +1,827 @@
+{
+ "creator": "Nate Herk",
+ "source_video": "hdFfDdPXRVk",
+ "how_read": "Each entry is one graphic seen on screen. 'measured' means a number taken from frames or audio by script. 'seen' means read from a frame by eye. 'inferred' means a guess the frames support but do not prove. Animation timings here are inferred from stills, not measured. Fonts are closest matches. Colours were sampled from frames. Frames come from two confirmed videos (39 Claude Code Tricks and the usage limit video).",
+ "tool_facts": {
+  "library_title": "Motion graphics library",
+  "template_count": 22,
+  "categories": {
+   "Mascot": 2,
+   "Headline": 4,
+   "Callout": 2,
+   "Compare": 4,
+   "Terminal": 3,
+   "Docs": 1,
+   "Social": 1,
+   "Process": 1,
+   "Data": 4
+  },
+  "components_rebuilt_here": 22,
+  "components_not_rebuilt": "Seen but not rebuilt: image card with portraits, light UI mock input, transcript with filmstrip, company card tiles, folder code lines, refill pill card."
+ },
+ "graphics": [
+  {
+   "id": "mascot-boot",
+   "name": "Pixel mascot terminal boot",
+   "cat": "Mascot",
+   "type": "motion",
+   "dur": 3.0,
+   "ui_id": "intro-mascot-boot",
+   "desc": "A coral pixel mascot pops in on black, then a terminal prompt types with a block cursor.",
+   "layout": "Black screen, mascot centred, prompt line below.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "mascot pops in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1,
+     "what": "prompt types out",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_mascot_boot_0.jpg"
+   ]
+  },
+  {
+   "id": "level-index",
+   "name": "Four level title grid",
+   "cat": "Headline",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "intro-level-index",
+   "desc": "Four columns with coral pill headers and small numbered items. Columns rise in turn; later the active level stays lit.",
+   "layout": "Title top left, four columns across, mascot top right in his frame.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "columns rise one after another",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 2.2,
+     "what": "one level stays lit, others dim",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "s_level_index_8.jpg"
+   ]
+  },
+  {
+   "id": "pill-callout",
+   "name": "Face cam pill callouts",
+   "cat": "Callout",
+   "type": "motion",
+   "dur": 3.0,
+   "ui_id": "facecam-pill-callout",
+   "desc": "Dark rounded pills with a small dot or icon rise over the full face cam, one command per pill.",
+   "layout": "Face cam full frame, pills bottom left, stacked.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "first pill rises",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.2,
+     "what": "second pill rises",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "f_pill_callout_18.jpg",
+    "f_face_full_11.jpg",
+    "f_pill_toast_291.jpg"
+   ]
+  },
+  {
+   "id": "compare-dim-bright",
+   "name": "Dim versus bright number cards",
+   "cat": "Compare",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "compare-dim-bright",
+   "desc": "Two dark cards, the left dim and grey, the right with a large coral number that counts up.",
+   "layout": "Title top, two equal cards side by side.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "left card in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.5,
+     "what": "right card in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.2,
+     "what": "number counts to 62 percent",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_compare_cards_42.jpg"
+   ]
+  },
+  {
+   "id": "never-vs-ask",
+   "name": "Never versus ask cards",
+   "cat": "Compare",
+   "type": "motion",
+   "dur": 3.0,
+   "ui_id": "compare-never-vs-ask",
+   "desc": "A red cross card for the bad instruction greys out while a check card for the better one comes in.",
+   "layout": "Headline top with one coral word, two cards in a row.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "cross card slides in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.2,
+     "what": "check card pops in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.6,
+     "what": "cross card greys",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_say_instead_182.jpg"
+   ]
+  },
+  {
+   "id": "terminal-highlight-box",
+   "name": "Terminal with orange highlight box",
+   "cat": "Terminal",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "terminal-highlight-box",
+   "desc": "A thin terminal strip at the bottom of a black screen. An orange outline box draws around one phrase.",
+   "layout": "Black screen, text line low, footer hint line under it.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "line fades in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1,
+     "what": "orange box widens around the phrase",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_terminal_highlight_64.jpg",
+    "s_terminal_commands_117.jpg"
+   ]
+  },
+  {
+   "id": "terminal-prompt",
+   "name": "Terminal window typing prompt",
+   "cat": "Terminal",
+   "type": "motion",
+   "dur": 3.2,
+   "ui_id": "terminal-prompt",
+   "desc": "A window with three dots and the title Claude Code. A prompt types with a block cursor and the last phrase gets an orange outline.",
+   "layout": "Window centred on dark ground.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.5,
+     "what": "typing starts",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 2.5,
+     "what": "phrase outlined orange",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "s_terminal_prompt_391.jpg"
+   ]
+  },
+  {
+   "id": "docs-highlighter",
+   "name": "Cream docs page with yellow highlight",
+   "cat": "Docs",
+   "type": "motion",
+   "dur": 3.0,
+   "ui_id": "docs-highlighter",
+   "desc": "A light cream docs page. A yellow highlighter sweeps across one sentence left to right.",
+   "layout": "Full light page, heading and body text.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "page fades in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.1,
+     "what": "highlighter sweeps the sentence",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_docs_highlighter_96.jpg",
+    "s_one_line_lesson_456.jpg"
+   ]
+  },
+  {
+   "id": "tweet-card",
+   "name": "Tweet card with close button",
+   "cat": "Social",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "social-tweet-card",
+   "desc": "A dark post card with avatar, name, handle and a round close button pops in centre.",
+   "layout": "Card centred, close button top right.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "card pops in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_tweet_card_418.jpg"
+   ]
+  },
+  {
+   "id": "mode-flow",
+   "name": "Mode flow diagram",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "process-mode-flow",
+   "desc": "Five labelled nodes (Idle, Loading, Ready, Checkout, Paid) pop in left to right joined by coral arrows.",
+   "layout": "Headline top with a coral phrase, nodes on one line.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "first node pops",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.6,
+     "what": "arrow draws to next node, repeated",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_mode_flow_683.jpg",
+    "s_flow_row_439.jpg"
+   ]
+  },
+  {
+   "id": "bar-chart-days",
+   "name": "Two bar chart",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "data-bar-chart",
+   "desc": "Two bars grow from the base with counting values, grey for the old one and coral for the new one.",
+   "layout": "Headline top, chart panel below.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.4,
+     "what": "first bar grows",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.1,
+     "what": "second bar grows",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_bar_chart_775.jpg",
+    "s_bar_cache_56.jpg",
+    "s_bar_cost_164.jpg"
+   ]
+  },
+  {
+   "id": "agents-row",
+   "name": "Row of numbered mascots",
+   "cat": "Mascot",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "mascot-agents-row",
+   "desc": "Twenty small coral pixel mascots numbered one to twenty pop in two rows, then a caption fades in.",
+   "layout": "Headline top, two rows of ten, caption below.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "mascots pop in sequence about 0.07 s apart",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 2,
+     "what": "caption fades in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_agents_row_941.jpg"
+   ]
+  },
+  {
+   "id": "headline-phrase",
+   "name": "Centred headline with one coral phrase",
+   "cat": "Headline",
+   "type": "motion",
+   "dur": 2.0,
+   "ui_id": "headline-phrase",
+   "desc": "A large centred headline where one phrase takes the accent colour.",
+   "layout": "Centred on dark ground.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "headline rises and fades in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_title_699.jpg",
+    "s_say_instead_182.jpg"
+   ]
+  },
+  {
+   "id": "donut-share",
+   "name": "Donut share",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 3.0,
+   "ui_id": "data-donut-share",
+   "desc": "A ring fills to a share while the percentage counts up inside it.",
+   "layout": "Headline top, ring centred.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.4,
+     "what": "ring fills and number counts",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_donut_301.jpg",
+    "s_big_seven_251.jpg"
+   ]
+  },
+  {
+   "id": "before-after-pct",
+   "name": "Before and after percentages",
+   "cat": "Compare",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "compare-before-after",
+   "desc": "Two cards show a number before and after a change, the second in coral.",
+   "layout": "Headline top, two cards side by side.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for terminal text",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "before card in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.6,
+     "what": "after card in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.4,
+     "what": "after number counts",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_before_after_370.jpg",
+    "s_usage_meter_4.jpg"
+   ]
+  },
+  {
+   "id": "fix-index",
+   "name": "Five fixes index",
+   "cat": "Headline",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "fix-index-tiles",
+   "desc": "Title with five numbered tiles and three source cards; tile 3 lights up later (the Fix three variant).",
+   "layout": "Title top, row of five tiles, row of three source cards below.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for code",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.15,
+     "what": "tiles rise in one after another; real video hard-cuts into a near-final state and settles 0.5 s or more",
+     "conf": "measured"
+    },
+    {
+     "at_s": 1.1,
+     "what": "source cards rise",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 2.4,
+     "what": "one tile lit with accent outline and glow, others dim",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "s_five_fixes_14.jpg",
+    "s_fix_three_240.jpg"
+   ]
+  },
+  {
+   "id": "big-number",
+   "name": "Big numbered tile",
+   "cat": "Headline",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "big-number-tile",
+   "desc": "One tile zoomed and lit: big italic number, icon square, short label, neighbour tile dim.",
+   "layout": "Lit tile left, dim neighbour right.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for code",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.0,
+     "what": "cut in, scale settles from slightly large, residual about 10 percent at 0.5 s",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.3,
+     "what": "neighbour tile fades up dim",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_numbered_tile_31.jpg"
+   ]
+  },
+  {
+   "id": "bar-pair",
+   "name": "Cost bar pair",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "bar-pair-cost",
+   "desc": "Three ghost column tracks, a tall red bar and a short grey bar with cent values and a multiplier pill.",
+   "layout": "Title and subline top, columns centre, pill above the tall bar.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for code",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.15,
+     "what": "red bar grows and number counts; real settle about 0.4 s",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.3,
+     "what": "grey bar grows",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.8,
+     "what": "multiplier pill fades in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_bar_cost_164.jpg"
+   ]
+  },
+  {
+   "id": "cache-cards",
+   "name": "Cache comparison cards",
+   "cat": "Compare",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "cache-cards",
+   "desc": "Headline over two big cards with outlined pill labels and a vs circle between.",
+   "layout": "Headline top, two equal cards, vs circle at the join.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for code",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.0,
+     "what": "hard cut, settles in about 0.3 s, right card moves most",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.3,
+     "what": "vs circle pops",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_cache_cards_821.jpg"
+   ]
+  },
+  {
+   "id": "claudemd-card",
+   "name": "CLAUDE.md code card",
+   "cat": "Terminal",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "claudemd-card",
+   "desc": "Headline over a code window with traffic lights, file path and numbered lines.",
+   "layout": "Headline top, code window centre.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for code",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.0,
+     "what": "cut in, settles about 0.3 s",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.25,
+     "what": "lines appear one by one",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_claudemd_card_210.jpg"
+   ]
+  },
+  {
+   "id": "toast",
+   "name": "Notification toast",
+   "cat": "Callout",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "toast-cache-keeper",
+   "desc": "Large dark rounded toast with info icon, text and a close x.",
+   "layout": "Single toast centre on black.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for code",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.0,
+     "what": "slides in; change over 0.5 s is tiny",
+     "conf": "measured"
+    }
+   ],
+   "refs": [
+    "s_toast_840.jpg"
+   ]
+  },
+  {
+   "id": "usage-meter",
+   "name": "Usage meter card",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "usage-meter",
+   "desc": "Light beige ground, coral logo, You've used, huge serif percentage, coral bar on grey track.",
+   "layout": "Logo and label top-left, huge number, full-width bar.",
+   "fonts": "Clean bold sans for titles and numbers (closest match, Inter family); monospace for code",
+   "colours": {
+    "bg": "#101010",
+    "card": "#181818",
+    "text": "#f0f0f0",
+    "sub": "#909090",
+    "accent": "#d57755",
+    "teal_variant": "#55efe0",
+    "highlight_yellow": "#e9b711",
+    "orange_box": "#e4ab2e"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "number counts to 52 and bar fills together",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "s_usage_meter_4.jpg"
+   ]
+  }
+ ]
+}

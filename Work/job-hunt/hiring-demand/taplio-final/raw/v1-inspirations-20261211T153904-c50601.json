@@ -1,0 +1,279 @@
+{
+ "data": [
+  {
+   "content": "my only goal for 2026?\nkeep doing harder things.\n\nNot because I enjoy suffering. But because every meaningful inflection point in my life has come after discomfort.\n\nWhenever things felt heavy, confusing, or unnecessarily hard, that\u2019s usually where the growth was hiding.\n\nThat\u2019s why this Stoic line stuck with me all year:\n\n\"The obstacle is the way\"\n\nLooking back at 2025, most of what I\u2019m proud of came from leaning into that idea instead of avoiding it.\n\nPersonal highlights\n\n>>  Finally lived the digital nomad life I\u2019d been dreaming about for years\n>>  10+ countries in 9 months: beautiful and exhausting\n>>  Ran an 80km ultra with 5,500m of elevation gain (Verbier still hurts)\n>>  Led a Burning Man camp with 150+ friends: mud, chaos, love & responsibility\n>>  Made the call to relocate to San Francisco and start over\n>>  Invested in 8 startups I deeply believe in\n\n\nProfessional highlights\n\n>> Doubled my LinkedIn following (still small, still grateful)\n>> Tripled the top line of The Revenue Architects\n>> Hired my first full-time employee (that one felt big)\n>> Got to advise exceptional revenue teams:  Canva, Linear, Descript, WorkOS, and help generate real pipeline, not slides\n>> I doubled my ACV by saying no more often\n\nNone of this felt linear while it was happening. A lot of it felt uncomfortable.\n\nBut that\u2019s the pattern.\n\n2026 won\u2019t be about chasing comfort.\nIt\u2019ll be about staying curious in a moment when everything we know is being challenged faster than ever.\n\nAnd choosing the HARD thing, on purpose. \n\nOnwards!",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7414364993418133504/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 6271
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 83,
+    "comments": 21,
+    "shares": 0
+   },
+   "published_at": "2026-01-06T17:59:26.671Z"
+  },
+  {
+   "content": "I\u2019ve hit my personal scaling limit.\n\nFor the last 18+ months, I\u2019ve been doing most of the PM work myself:\nstrategy, coordination, QA, client comms.\n\nThat level of involvement is why the work is good. It\u2019s also why it\u2019s becoming the bottleneck.\n\nIf I want to scale impact, not just workload, I need to stop being the system.\n\nSo I\u2019m hiring my first Head of Delivery!\n\nThis is a part-time role for someone senior who knows how to take messy, high-context work and turn it into clean execution.\n\nIf you\u2019ve been that person before, please reach out. \n\nFull JD attached\nLet\u2019s build.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7415202411767582720/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 6271
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 65,
+    "comments": 21,
+    "shares": 0
+   },
+   "published_at": "2026-01-09T01:27:02.764Z"
+  },
+  {
+   "content": "\"What if we just used Claude Code for all RevOps?\"\n\nThis is an actual suggestion from a client exec last week (not joking)\n\nOn paper, it sounds incredible: create a report, add a new field, automate workflows, forecast revenue, you name it...\n\nBut in practice: It\u2019s chaos.\n\nWith the explosion of Claude Code, I start to see this magical belief that AI is plug-and-play, capable of creating perfect GTM systems overnight\u2026 without strategic human oversight.\n\nNot everyone should be allowed to design or deploy AI-driven systems.\nReducing the friction of execution is powerful, but it cannot reduce the rigor of architectural thinking.\n\nAI access without governance doesn\u2019t create leverage, it creates entropy.\n\nThe best teams treat AI like production infrastructure: \n1. Clear ownership and escalation process\n2. Guardrails on what can (and cannot) be changed\n3. Humans are accountable for system design\n\nWhat worries me most is seeing the \u201clet AI handle everything\u201d mindset become the default + watching core architectural principles quietly disappear in the process.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7418713792752148480/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 6271
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 59,
+    "comments": 29,
+    "shares": 1
+   },
+   "published_at": "2026-01-18T18:00:01.229Z"
+  },
+  {
+   "content": "The unsexy truth about building GTM systems is that your execution speed is capped by your data architecture. Not your tools, team size, or budget. Your foundation.\n\nI learned this the hard way 8 months ago. We were scaling a PLG motion for a Series B client. Great product, strong signal, conversion rates looked solid on the surface.\n\nBut when we tried to build agentic workflows for lead scoring and routing, the data was a mess.\n\nUser attributes were scattered across six different tools. There was zero standardization on lead sources. Product usage data was siloed from the CRM. Manual enrichment created weeks of lag.\n\nWe couldn't automate anything until we rebuilt the data model from scratch. Three weeks of unglamorous architecture work: schema design, field mapping, integration rewiring. Not sexy, not fun.\n\nBut once the foundation was solid, we shipped an AI-powered lead router in four days. We cut the sales cycle by 30% and scaled to 10x volume with the same team size.\n\nMost GTM teams miss this architecture:\n\nLayer 1: Clean data model\nStandardized fields, single source of truth, real-time sync.\n\nLayer 2: Orchestration layer\nWorkflows that actually trigger based on complete, accurate data.\n\nLayer 3: Intelligence layer\nAI agents that can trust their inputs.\n\nMost teams try to build Layer 3 first:then wonder why their \u201cAI-powered\u201d workflows keep breaking.\n\nThe real shift happening in 2025? AI doesn\u2019t just amplify your GTM motion:it exposes every crack in your foundation.\n\nBad data means your agents hallucinate. Broken workflows mean automation fails silently. Unclear attribution means models optimize for the wrong signal.\n\nThe foundation is what gets you there:not the flashy AI tool you just bought.\n\nWhat's the most painful data issue blocking your GTM automation right now?\n\n\ud83c\udfd7\ufe0f #GTMEngineering #RevOps #AIpoweredGTM #DataArchitecture #PLG",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7426625940144750593/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 6271
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 46,
+    "comments": 6,
+    "shares": 1
+   },
+   "published_at": "2026-02-09T14:00:04.168Z"
+  },
+  {
+   "content": "CRO: We can now vibe code anything we want\nGTM Engineer: Great, what should we build??\n... silence \n\nThat silence is the most expensive moment in modern GTM.\n\nFive years ago, the hard part was the stack.\nGetting Salesforce, ZoomInfo, Clearbit, and Outreach to talk to each other required a dedicated RevOps architect and months of configuration.\n\nClay collapsed that entire layer. One tool, one interface, infinite flexibility. AI is accelerating the rest. You can vibe-code an internal tool in an afternoon. Spin up an AI SDR by Friday. Ship a custom enrichment workflow before lunch.\n\nBut something interesting happened when building got easy: the bottleneck didn't disappear. \n\nIt moved upstream.\n\nThe companies struggling right now aren't struggling because they lack tools. They're struggling because they're automating the wrong things. Scaling bad targeting with better infrastructure. Building faster workflows around broken processes.\n\nThe hard part was never \"can we build this?\"\n\nThe hard part is:\n\u2192What's the actual unit of work we're trying to replace?\n\u2192Which top company metrics are we improving? \n\u2192Why does this workflow break in the first place?\n\u2192How do we scope this so it doesn't spiral into a six-month project?\n\nClay's response? Forward-deployed GTM engineers who help customers scope and configure their workflows.\nThat's the smartest GTM move in the space: embedding the diagnosis layer into the product experience\n\nAnd it reveals the new scarcity.\n\nMost implementation partners can execute a plan. Most AI tools can automate a workflow. But very few people can look at a GTM motion and tell you what the plan should be. Where the process actually breaks. \n\nWhich workflow will create leverage vs. which one just creates tech dept.\n\nTechnology stopped being the constraint years ago. \nThe scarce skill now is the ability to make the right decision and imagine the system before you build it.\n\nAnd that gap is widening every day.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7428098170733297664/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 6271
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 47,
+    "comments": 10,
+    "shares": 0
+   },
+   "published_at": "2026-02-13T15:30:11.293Z"
+  },
+  {
+   "content": "The best GTM Engineers are not in the US.\nThey're in France.\nAnd not for the reasons you'd expect.\n\nIt's not the math education. It's not the grandes \u00e9coles. Forget that framing.\n\nIt's because French GTM engineers learned to build without permission, without budget, and without a safety net of venture capital to bail out bad decisions.\n\nThey didn't have Salesforce training budgets. So they broke Salesforce until they understood it. \n\nThey didn't have access to enrichment tools. So they scraped. \n\nThey didn't have RevOps teams. So they wrote the Python script themselves at midnight and shipped it the next morning.\n\nMost GTM french founders didn't build tools because they had resources. They built them because they couldn't afford what existed and decided to build the thing they needed. \n\nLook at what came out of France in the last five years: lemlist. LaGrowthMachine. FullEnrich. Cargo. Dust.\n\nThese aren't funded moonshots. They're products built by people who were already doing the thing manually, got frustrated, and engineered their way out.\n\nThat's a different DNA than the US growth playbook, which optimizes for scale with budget. French GTM engineers optimized for results \ud835\ude38\ud835\ude2a\ud835\ude35\ud835\ude29\ud835\ude30\ud835\ude36\ud835\ude35 budget. Constraint didn't slow them down. It made them precise.\n\nThere's also something the safety net gives you that nobody talks about: real risk tolerance.\n\nWhen I need someone who can build a repeatable GTM system from scratch, with limited tools, unclear data, and no playbook to follow?\n\nI'm hiring in France.\n\nWho are the French GTM engineers I should know?",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7431347146848628737/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 6271
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 98,
+    "comments": 24,
+    "shares": 0
+   },
+   "published_at": "2026-02-22T14:40:27.562Z"
+  },
+  {
+   "content": "I moved to the US 7 years ago. For most of that time, I tried to find an employer who'd be okay with me spending a few weeks a year working from France. Most weren't...\n\nNot because I wasn't delivering. But because in US startup culture, wanting to be near your family in the south of France reads as lack of ambition. The unspoken rule is simple: you're either all in, or you're not serious.\n\nThe south of France sounds like a vacation. But that's where my parents live. Where I grew up. Where my closest friends are. My girlfriend lives in Europe. Parents get older. Friends get further away. Seven years abroad makes you feel that distance in ways you don't expect.\n\nWhen I started The Revenue Architects, the first thing I designed wasn't a service offering. It was a schedule that let me spend a third of my year in Europe without apologizing for it.\n\nHere's what that actually looks like.\n\n---\n\nWhen I'm in Europe, I wake up at 9 am. Gym. Meditate. Journal. Breakfast with my girlfriend. I don't open my laptop until noon.\n\nFrom 12pm to 6pm I get six hours of deep work that I never get in the US. No meetings. No Slack. No \"quick calls.\" Just building: client strategy, writing, agents building, experiments design.\n\nAt 6pm Paris time, California wakes up. Three to four hours of back-to-back meetings. Then I log off. Dinner. Walk. Friends. Bed by midnight.\n\nNine to ten hours of work. Every day. Sometimes weekends.\n\nBut here's what nobody talks about when they post their \"work from anywhere\" content:\n\n\ud835\ude1b\ud835\ude29\ud835\ude26\ud835\ude33\ud835\ude26 \ud835\ude22\ud835\ude33\ud835\ude26 \ud835\ude33\ud835\ude26\ud835\ude22\ud835\ude2d \ud835\ude35\ud835\ude33\ud835\ude22\ud835\ude25\ud835\ude26-\ud835\ude30\ud835\ude27\ud835\ude27\ud835\ude34.\n\nI lose connectivity. I'm not in SF grabbing coffee with founders. I miss the spontaneous stuff. The hallway conversations that turn into deals. That cost is real and I feel it every time.\n\nWhat I gain is depth. My best strategic thinking, my best writing, my best client work: it all comes from those quiet European afternoons where nobody can reach me.\n\n---\n\nI've worked summers from Sweden. Ski seasons in the Alps. Months from Paris. Not because I'm on some digital nomad journey. Because my parents are getting older  and my other half lives there and I refuse to only see them twice a year.\n\nThe hardest part wasn't building the schedule. It was unlearning the guilt.\n\nThe guilt that says if you're not always available, you're not serious. If you're near a beach, you're not working. If you prioritize family, you lack drive.\n\nI work harder now than I ever did at a startup. The difference is I designed the life around the work, not the other way around.\n\nYou don't have to choose between building something great and being there for the people who matter.\n\nBut nobody's going to give you that schedule, you have to build it yourself.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7441514168387518464/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 97,
+    "comments": 16,
+    "shares": 1
+   },
+   "published_at": "2026-03-22T16:00:34.391Z"
+  },
+  {
+   "content": "The companies I advise are cutting their GTM stack in half. \nHere's what stays \u2b07\ufe0f\n\nOnly 3 things matter: interoperability + simplicity + 1 tool per layer\n\nYour GTM stack has 4 core layers:\n\n\ud835\udde6\ud835\ude06\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddfa \ud835\uddfc\ud835\uddf3 \ud835\udde5\ud835\uddf2\ud835\uddf0\ud835\uddfc\ud835\uddff\ud835\uddf1\nCRM or Data Warehouse. Your source of truth for customer data\n\n\ud835\udde6\ud835\ude06\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddfa \ud835\uddfc\ud835\uddf3 \ud835\uddd6\ud835\uddfc\ud835\uddfb\ud835\ude01\ud835\uddf2\ud835\ude05\ud835\ude01 (where agents build) \nGitHub/Octave. Where your GTM context lives - ICP definitions, personas, prompts, value prop etc.. The brain your agents read from.\n\n\ud835\udde6\ud835\ude06\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddfa \ud835\uddfc\ud835\uddf3 \ud835\udde2\ud835\uddff\ud835\uddf0\ud835\uddf5\ud835\uddf2\ud835\ude00\ud835\ude01\ud835\uddff\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb\nClay/Freckle/Cargo (pick ONE) data pipeline handling enrichment, scoring, routing and downstream sync. \n\n\ud835\udde6\ud835\ude06\ud835\ude00\ud835\ude01\ud835\uddf2\ud835\uddfa \ud835\uddfc\ud835\uddf3 \ud835\uddd4\ud835\uddf0\ud835\ude01\ud835\uddf6\ud835\ude03\ud835\uddee\ud835\ude01\ud835\uddf6\ud835\uddfc\ud835\uddfb\nUnify or Lemlist for execution. How you actually reach people.\n\nThat's it.  \n\nONE tool per layer \n\nYes, you'll need point solutions: dialers, recorders, schedulers, analytics. But those are add-ons. The duplication is where GTM becomes impossible to track.\n\nClaude/Cursor is replacing most point solutions.\n\nMy clients are building custom tools that used to cost $50K/year in SaaS subscriptions.\n\nBut these 4 layers? Not going anywhere. These are the products worth investing in.\n\nOne non-negotiable: any vendor MUST be API-first.                                                                                                       \n                                                                                                                                                            \nThe unlock isn't more tools.\nIt's making the ones you have open for agents to operate in the background.                                                  \n                                                                                                                                                            \nBefore adding another tool to your stack, ask yourself: \"Can we build this?\"\n\nWhat's the one tool you wish were API-first?",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7433185734158639105/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 71,
+    "comments": 33,
+    "shares": 2
+   },
+   "published_at": "2026-02-27T16:26:20.936Z"
+  },
+  {
+   "content": "We\u2019re hiring another rockstar GTM Engineer \ud83d\udd25 \n\nWe\u2019re not a regular agency. We\u2019re a growth studio.\nWe design and deploy GTM systems for some of the most technical AI companies in Silicon Valley (Linear, WorkOs, Canva etc).\n\nThink:\n- GTM Experiments \n- AI agents\n- Signal-based outbound\n- Revenue decision systems\n\nSmall team + High ownership + Very technical.\n\nIf you like APIs, automation, AI, and building systems that generate pipeline, you\u2019ll probably like working with us!\n\nEU citizen required (VIE program).\n\nDM me.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444488673208913920/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 61,
+    "comments": 8,
+    "shares": 2
+   },
+   "published_at": "2026-03-30T21:00:11.604Z"
+  },
+  {
+   "content": "Your agent works perfectly.\nThe context it's reading is a disaster.\n\nAn agent is only as good as the context it runs on. \nGive it contradictory ICP definitions, scattered enrichment data, and GTM logic buried across 47 Zaps, it doesn't fail loudly. \nIt just runs confidently in the wrong direction.\n\nThe agent is the last thing to fix, not the first.\n\nBut SaaS founders are getting it wrong on the other side too. They're still optimizing for UI.\n\nI work through 6+ products every day: Linear, Notion, Slack, Gmail, Salesforce, and I barely open their interfaces anymore. \nI interact with them through MCPs: structured protocols that let an agent read, query, and write data directly. \nThe dashboard is something I check once a week to make sure things look right.\n\nThe SaaS companies that will matter in 18 months have clean data schemas and MCP servers that expose useful objects. \nReal structured data an agent can consume without guessing. \nPDF exports and screenshot scraping don't survive this shift.\n\nThe teams pulling ahead got two things right early. \nTheir internal context is structured, owned, and maintained in one place. \nThe agent reads from it. \nHumans decide when it changes. \nAnd the products they depend on expose data in ways agents can actually work with.\n\nProprietary context is the moat. MCP-native products are the infrastructure. The agent is just the execution layer sitting on top.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450162265145851904/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 73,
+    "comments": 20,
+    "shares": 8
+   },
+   "published_at": "2026-04-15T12:45:01.332Z"
+  },
+  {
+   "content": "Your Git repo is worth more than your CRM.\nIt's the only thing Claude can actually \"remember.\"\n\nEvery GTM team I audit has the same problem:\n\nThey open a chat, paste their ICP, type the task, and get something usable.\nThen they close the tab, and everything disappears.\nNext week, they rebuild the context from scratch. The signals, the positioning, what worked last time.\n\nThe teams I've built systems for at Linear and Descript don't work that way.\n\nTheir Claude already knows the ICP before anyone types a prompt.\nIt knows the signal library, the competitive context, the current priorities.\nThe knowledge lives in a repository that Claude reads at the start of every session.\nNobody re-explains the GTM. They just work.\n\nThe repo is the work. The session is just execution.\n\nKarl Rafidimanana and I built this architecture working directly with those teams over the past year.\n\nThis week, we open-sourced it with Maja Voje.\nFull starter kit in the comments.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7449799917331431425/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": null
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 136,
+    "comments": 27,
+    "shares": 4
+   },
+   "published_at": "2026-04-14T12:45:10.881Z"
+  },
+  {
+   "content": "I see this everywhere right now.\n\nA function that took 3 lines in 2022 now takes 25 because someone wrapped an LLM around it.\n\nDefaulting to AI feels like progress.\n\nThe best engineers don't do this.\nThey use AI where the problem has genuine complexity: context-dependent logic, ambiguous inputs, pattern recognition at scale.\n\nA capital letter check doesn't qualify.\n\nKnowing the difference is the actual skill now.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7467556892869836802/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 7074
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 91,
+    "comments": 20,
+    "shares": 7
+   },
+   "published_at": "2026-06-02T12:45:03.758Z"
+  },
+  {
+   "content": "GTM firms are either strategic advisors or technical builders.\n\nThe strategic advisor tells you what to do.\u00a0\nThe technical builder makes something work. \n\nRarely the same person.\u00a0\nAlmost never the same firm.\n\nThat gap is where execution breaks.\n\nThe strategy lands in a deck. The implementation goes to someone else.\u00a0\nBy the time it hits the ground, half the context is gone.\n\nAt The Revenue Architects we sit in a strategy session with a CRO in the morning and write\u00a0\nthe agent logic that delivers it in the evening. \n\nThe same two people, the same week, with the full context intact.\n\nThat continuity is what makes the architecture actually compound.\n\nWhat part of your GTM is losing something in the handoff?",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7467919278755827714/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 7074
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 70,
+    "comments": 13,
+    "shares": 3
+   },
+   "published_at": "2026-06-03T12:45:03.286Z"
+  },
+  {
+   "content": "Pocus just got acquired by Apollo.\nCommon Room is next.\n\nHere's the pattern I've seen play out across every PLG team\u00a0\nthat went down this road.\n\nMonth 1: the first sales rep gets access. Suddenly, he can see\u00a0\nwhich free users are from a Series B company, which accounts\u00a0\nspiked in usage last week, which contacts have the right title.\u00a0\nIt feels like a superpower.\n\nMonth 6: the team has grown to 12 reps. Nobody agrees on what\u00a0\nthe scores mean. Two reps worked the same account without knowing.\u00a0\nThe data can't be piped into Salesforce cleanly because nobody\u00a0\nknows where it comes from. RevOps opens a ticket to fix the\u00a0\nreporting. The ticket sits for three weeks.\n\nMonth 12: the contract renewal comes up. $25K/month. Leadership\u00a0\nasks what the ROI is. Nobody can answer because the attribution\u00a0\nlogic lives inside a black box that the vendor controls.\n\nThe tool that felt like a superpower at seat 1 becomes a\u00a0\ngovernance problem at seat 10 and a budget question at seat 12.\n\nThe data was always yours. You were renting access to it.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7467194510830370816/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 7074
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 49,
+    "comments": 16,
+    "shares": 3
+   },
+   "published_at": "2026-06-01T12:45:05.147Z"
+  },
+  {
+   "content": "GTM teams are making the same mistake IBM warned about in 1979.\n\nAnd they're not connecting the dots.\n\nIBM said a computer can never be held accountable, therefore it must never make management decisions.\n\nAutomation waves since then have hit the same wall.\n\nTen years ago it was Zapier. Thousands of unowned workflows, duplicate logic across three platforms, bills nobody could trace back to a decision.\n\nTook the better part of a decade to fix.\n\nThe same cycle is starting again with agents, on a timeline ten times faster.\n\nA misconfigured agent drafts and sends outbound, books meetings, writes into your CRM, in parallel, at scale.\n\nNo one on the team can tell you how many agents are running this week.\n\nTwo functions built the same workflow without knowing about each other.\n\nAI spend grew faster than anyone planned for, and nobody owns the line item.\n\nThe teams avoiding this treated agent logic the same way engineering treats production code.\n\nOne owner per agent. Version control on every workflow and nothing ships without review.\n\nThe companies doing it again won't get a second chance.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7465382555299803136/",
+   "author": {
+    "name": "Nico Druelle",
+    "headline": null,
+    "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+    "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/ACoAAA4oG04BDJXgEg2qjh3g6PsaJvZGKB24Bq0.jpg",
+    "followers_count": 7074
+   },
+   "language": "en",
+   "metrics": {
+    "likes": 81,
+    "comments": 13,
+    "shares": 7
+   },
+   "published_at": "2026-05-27T12:45:01.284Z"
+  }
+ ],
+ "meta": {
+  "request_id": "req_1wRQY3c1Xi4",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

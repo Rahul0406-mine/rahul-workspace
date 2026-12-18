@@ -1,0 +1,136 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7449799917331431425,7450157797834379264)",
+   "post_urn": "urn:li:activity:7449799917331431425",
+   "text": "Well organized! \n",
+   "commenter": {
+    "name": "Gregory Cox",
+    "headline": "Founder @ RootSignals.io | RevOps and Analytics for Green Startups & SMBs | We Help Climate Companies Go-To-Market \ud83c\udf0e Life-Long Nature Nerd \ud83c\udf33 Terra.do Alumni",
+    "linkedin_url": "https://www.linkedin.com/in/gdcox",
+    "urn": "ACoAAABV5T8BUsUVM5E1U_n31rCfkBxLN0kgxbM"
+   },
+   "posted_at": "2026-04-15T12:27:16.242Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449799917331431425,7450100534289727488)",
+   "post_urn": "urn:li:activity:7449799917331431425",
+   "text": "Ditch the \"disappearing tab\" habit and start using Maja Voje\u2019s starter kit to anchor your marketing context in a repo that lives beyond a single session",
+   "commenter": {
+    "name": "Anatolii Lavryk",
+    "headline": "Helping HR Managers & CEOs at 50-200 person companies stop drowning in CVs | AI screening + interviews @ Careerswift | Head of Growth | 3x Founder",
+    "linkedin_url": "https://www.linkedin.com/in/anatolii-lavryk",
+    "urn": "ACoAADYMXzEBaGZpHn0BCVosEWvCIdJhZsYin64"
+   },
+   "posted_at": "2026-04-15T08:39:43.550Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449799917331431425,7449861449683775488)",
+   "post_urn": "urn:li:activity:7449799917331431425",
+   "text": "This would reduce a lot of repeated prompting \n ",
+   "commenter": {
+    "name": "Alfredo Talib\ud83d\udcd0",
+    "headline": "Founder\u00a0@ Cornersight || Top 16 Clay Cup 26\u2019",
+    "linkedin_url": "https://www.linkedin.com/in/alfredo-iscandar-talib",
+    "urn": "ACoAADPzOx0B7pN0kKreilD6wspXVQTQQjfRXkQ"
+   },
+   "posted_at": "2026-04-14T16:49:41.338Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449799917331431425,7449841209629544448)",
+   "post_urn": "urn:li:activity:7449799917331431425",
+   "text": "100%. I've built something similar with my own custom MCP. So agents can brain_ingest and brain_search actual context. ",
+   "commenter": {
+    "name": "Alexis Girard",
+    "headline": "Freelance B2B Growth | GTM Engineer | Ex @Swile @Libeo",
+    "linkedin_url": "https://www.linkedin.com/in/alexis-girard",
+    "urn": "ACoAABlWAEEB5rrajwwmibSyahP-OM6nXblE8XY"
+   },
+   "posted_at": "2026-04-14T15:29:15.733Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449799917331431425,7449830741896560641)",
+   "post_urn": "urn:li:activity:7449799917331431425",
+   "text": "GOLD - thanks for sharing mate",
+   "commenter": {
+    "name": "Pierre Verhoeven",
+    "headline": "GTM Engineer @ TaxDome | RevOps | I deploy automations, AI agents and the systems to scale to USD 100M ARR | Clay \u221e Cargo \u221e HubSpot \u221e Claude Code",
+    "linkedin_url": "https://www.linkedin.com/in/pierre-verhoeven-paf",
+    "urn": "ACoAABK28jYBzc8aXoI64WJBMkDkkvUdh4OUalQ"
+   },
+   "posted_at": "2026-04-14T14:47:40.031Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449799917331431425,7449820487628591106)",
+   "post_urn": "urn:li:activity:7449799917331431425",
+   "text": "Nice work Nico Druelle!  Here's an easy way to put MCP GraphQL on top :) https://github.com/trevorfox/spandrel",
+   "commenter": {
+    "name": "Trevor Fox",
+    "headline": "Growth \u2022 Data \u2022 Strategy",
+    "linkedin_url": "https://www.linkedin.com/in/trevormfox",
+    "urn": "ACoAAAuStLcBK0wTrkOnv0TQouxAsdTqi3Jse6M"
+   },
+   "posted_at": "2026-04-14T14:06:55.223Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449799917331431425,7449816312383680512)",
+   "post_urn": "urn:li:activity:7449799917331431425",
+   "text": "Nico Druelle may I know how teams are interacting with this repo? Are they operating inside Claude code? ",
+   "commenter": {
+    "name": "Yu-Sheng Kuo",
+    "headline": "Building tools",
+    "linkedin_url": "https://www.linkedin.com/in/yu-sheng-kuo-87658743",
+    "urn": "ACoAAAkpaBoBawn-5HIc8yiYo5-Uh6U_GWUt_6s"
+   },
+   "posted_at": "2026-04-14T13:50:19.767Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449799917331431425,7449809308076224512)",
+   "post_urn": "urn:li:activity:7449799917331431425",
+   "text": "Memory is clearly the best way to radically increase Claude's output. That's exactly what we do, a unified memory that is continuously updated to always adapt over time.",
+   "commenter": {
+    "name": "Clement Milard",
+    "headline": "Founder",
+    "linkedin_url": "https://www.linkedin.com/in/cl%C3%A9ment-milard-b84767260",
+    "urn": "ACoAAEAvL9QBtNsbzX2arG5MiGarsu_Slg-JS5A"
+   },
+   "posted_at": "2026-04-14T13:22:29.810Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7449799917331431425,7449808120350031872)",
+   "post_urn": "urn:li:activity:7449799917331431425",
+   "text": "Good structure!I think most important is how Claude code see the cross-linking between context files no matter how repos are structure. without cross-linking (knoweldge graph/db/wiki), Claude Code will do glob pattern searches and trying to connect the dots.",
+   "commenter": {
+    "name": "\ud83d\udd01Hamid A.",
+    "headline": "GTM Traffic Architect | Engineering traffic into revenue with systems that learn from outcomes | B2B SaaS & Recruitment",
+    "linkedin_url": "https://www.linkedin.com/in/gtm-architect",
+    "urn": "ACoAAEzqzl0BZyLAVlbHYtKOhOK5f4Maz87ew_U"
+   },
+   "posted_at": "2026-04-14T13:17:46.634Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_VHH0WhVOc0g",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

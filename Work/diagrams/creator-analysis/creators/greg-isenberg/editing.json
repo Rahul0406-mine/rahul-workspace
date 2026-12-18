@@ -1,0 +1,1210 @@
+{
+ "video": "pYsK9dfUnYA",
+ "caveat": "Flat top level is pYsK9dfUnYA (the video his library page uses). All six videos are under videos. Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the busiest, second busiest and a typical 60 seconds.",
+ "whole_video": {
+  "duration_s": 1745,
+  "shots": 148,
+  "cuts_per_min": 5.05,
+  "shot_length_s": {
+   "median": 5.1,
+   "p25": 5.0,
+   "p75": 10.21,
+   "max": 131.0
+  },
+  "shot_type_share_by_time": {
+   "screen or text heavy": 0.443,
+   "graphic with little text": 0.374,
+   "face cam full": 0.155,
+   "b-roll or no text": 0.028
+  },
+  "zoom": {
+   "seconds_with_scale_change": 20,
+   "share": 0.011,
+   "median_scale_change_per_250ms": 0.0155,
+   "punch_in_jumps": 20
+  }
+ },
+ "segments": {
+  "busiest": {
+   "start": 40,
+   "end": 100,
+   "what": "Busiest 60 seconds by cut count",
+   "conf": "measured",
+   "cuts": 17,
+   "cuts_per_min": 17,
+   "median_shot_s": 1.58,
+   "cut_times_s": [
+    0.0,
+    0.54,
+    2.71,
+    3.25,
+    3.83,
+    7.71,
+    8.25,
+    14.96,
+    22.92,
+    25.75,
+    28.29,
+    29.17,
+    30.71,
+    31.58,
+    33.17,
+    33.75,
+    55.79
+   ],
+   "wpm": 136,
+   "voice_db_median": -23.15,
+   "face_on_screen_share": 0.78,
+   "text_heavy_share": 0.62
+  },
+  "second_busiest": {
+   "start": 920,
+   "end": 980,
+   "what": "Second busiest 60 seconds, not overlapping",
+   "conf": "measured",
+   "cuts": 12,
+   "cuts_per_min": 12,
+   "median_shot_s": 5.0,
+   "cut_times_s": [
+    0.5,
+    5.5,
+    10.5,
+    15.5,
+    20.5,
+    25.5,
+    30.54,
+    35.5,
+    40.5,
+    45.5,
+    50.46,
+    55.5
+   ],
+   "wpm": 143,
+   "voice_db_median": -23.3,
+   "face_on_screen_share": 1.0,
+   "text_heavy_share": 0.33
+  },
+  "typical": {
+   "start": 130,
+   "end": 190,
+   "what": "A typical 60 seconds (median cut count of all 60 second windows), not overlapping",
+   "conf": "measured",
+   "cuts": 5,
+   "cuts_per_min": 5,
+   "median_shot_s": 10.21,
+   "cut_times_s": [
+    0.75,
+    10.96,
+    36.5,
+    40.79,
+    45.79
+   ],
+   "wpm": 156,
+   "voice_db_median": -23.8,
+   "face_on_screen_share": 1.0,
+   "text_heavy_share": 0.98
+  }
+ },
+ "transitions": [
+  {
+   "name": "Podcast bumper",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "OCR finds the words startup and podcast at 623 to 633 s."
+  },
+  {
+   "name": "Sponsor card",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "OCR finds a sponsor name at 382, 390, 425 and 426 s; second 426 is a black logo on white full frame."
+  },
+  {
+   "name": "Hard cut",
+   "duration_s": 0,
+   "conf": "inferred",
+   "evidence": "Shot changes come from the cut detector at one frame per second. Short fades or wipes could not be told apart from hard cuts."
+  }
+ ],
+ "camera_moves": {
+  "zoom_seconds": 20,
+  "punch_in_jumps": 20,
+  "note": "measured, whole video"
+ },
+ "face_cam_layouts": [
+  {
+   "name": "Inset left, top left, rounded",
+   "where": "dark board on orange frame (existing first-pass note)",
+   "conf": "seen",
+   "frames": [
+    "v1_0100s_excalidraw_facecam.jpg"
+   ],
+   "box_1280x720": [
+    46,
+    248,
+    160,
+    160
+   ],
+   "box_note": "median face box over 1412 seconds with a small face found, in the whole video, not only this frame"
+  }
+ ],
+ "captions": {
+  "style": "White bold sans caption, lower left or lower centre, the last word dim then brightening (seen in the second 38 frame of jJIO and the second 67 frame of DvKZ).",
+  "conf": "seen",
+  "font": "Outfit bold, closest match, inferred",
+  "highlight": "dim last word (seen)"
+ },
+ "grading_and_backgrounds": [
+  {
+   "name": "Near white",
+   "hex": "#f0f0f0",
+   "use": "share of picture 62.8 percent (quantised)",
+   "conf": "measured"
+  },
+  {
+   "name": "Top colour 2",
+   "hex": "#f0d090",
+   "use": "share of picture 5.1 percent (quantised)",
+   "conf": "measured"
+  },
+  {
+   "name": "Top colour 3",
+   "hex": "#b0b0b0",
+   "use": "share of picture 4.5 percent (quantised)",
+   "conf": "measured"
+  },
+  {
+   "name": "Top colour 4",
+   "hex": "#507050",
+   "use": "share of picture 4.3 percent (quantised)",
+   "conf": "measured"
+  }
+ ],
+ "rhythm_by_segment_note": "Cuts per 60 second window (step 10 s) range 0 to 17, median 5. Stretches were picked by count, so the busiest one is the top of that range, not an average. text_heavy_share counts seconds with 6 or more text boxes found by OCR; face_on_screen_share counts seconds where a face box was found by the motion pass.",
+ "creator": "Greg Isenberg",
+ "videos": {
+  "pYsK9dfUnYA": {
+   "video": "pYsK9dfUnYA",
+   "caveat": "Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the busiest, second busiest and a typical 60 seconds.",
+   "whole_video": {
+    "duration_s": 1745,
+    "shots": 148,
+    "cuts_per_min": 5.05,
+    "shot_length_s": {
+     "median": 5.1,
+     "p25": 5.0,
+     "p75": 10.21,
+     "max": 131.0
+    },
+    "shot_type_share_by_time": {
+     "screen or text heavy": 0.443,
+     "graphic with little text": 0.374,
+     "face cam full": 0.155,
+     "b-roll or no text": 0.028
+    },
+    "zoom": {
+     "seconds_with_scale_change": 20,
+     "share": 0.011,
+     "median_scale_change_per_250ms": 0.0155,
+     "punch_in_jumps": 20
+    }
+   },
+   "segments": {
+    "busiest": {
+     "start": 40,
+     "end": 100,
+     "what": "Busiest 60 seconds by cut count",
+     "conf": "measured",
+     "cuts": 17,
+     "cuts_per_min": 17,
+     "median_shot_s": 1.58,
+     "cut_times_s": [
+      0.0,
+      0.54,
+      2.71,
+      3.25,
+      3.83,
+      7.71,
+      8.25,
+      14.96,
+      22.92,
+      25.75,
+      28.29,
+      29.17,
+      30.71,
+      31.58,
+      33.17,
+      33.75,
+      55.79
+     ],
+     "wpm": 136,
+     "voice_db_median": -23.15,
+     "face_on_screen_share": 0.78,
+     "text_heavy_share": 0.62
+    },
+    "second_busiest": {
+     "start": 920,
+     "end": 980,
+     "what": "Second busiest 60 seconds, not overlapping",
+     "conf": "measured",
+     "cuts": 12,
+     "cuts_per_min": 12,
+     "median_shot_s": 5.0,
+     "cut_times_s": [
+      0.5,
+      5.5,
+      10.5,
+      15.5,
+      20.5,
+      25.5,
+      30.54,
+      35.5,
+      40.5,
+      45.5,
+      50.46,
+      55.5
+     ],
+     "wpm": 143,
+     "voice_db_median": -23.3,
+     "face_on_screen_share": 1.0,
+     "text_heavy_share": 0.33
+    },
+    "typical": {
+     "start": 130,
+     "end": 190,
+     "what": "A typical 60 seconds (median cut count of all 60 second windows), not overlapping",
+     "conf": "measured",
+     "cuts": 5,
+     "cuts_per_min": 5,
+     "median_shot_s": 10.21,
+     "cut_times_s": [
+      0.75,
+      10.96,
+      36.5,
+      40.79,
+      45.79
+     ],
+     "wpm": 156,
+     "voice_db_median": -23.8,
+     "face_on_screen_share": 1.0,
+     "text_heavy_share": 0.98
+    }
+   },
+   "transitions": [
+    {
+     "name": "Podcast bumper",
+     "duration_s": null,
+     "conf": "seen",
+     "evidence": "OCR finds the words startup and podcast at 623 to 633 s."
+    },
+    {
+     "name": "Sponsor card",
+     "duration_s": null,
+     "conf": "seen",
+     "evidence": "OCR finds a sponsor name at 382, 390, 425 and 426 s; second 426 is a black logo on white full frame."
+    },
+    {
+     "name": "Hard cut",
+     "duration_s": 0,
+     "conf": "inferred",
+     "evidence": "Shot changes come from the cut detector at one frame per second. Short fades or wipes could not be told apart from hard cuts."
+    }
+   ],
+   "camera_moves": {
+    "zoom_seconds": 20,
+    "punch_in_jumps": 20,
+    "note": "measured, whole video"
+   },
+   "face_cam_layouts": [
+    {
+     "name": "Inset left, top left, rounded",
+     "where": "dark board on orange frame (existing first-pass note)",
+     "conf": "seen",
+     "frames": [
+      "v1_0100s_excalidraw_facecam.jpg"
+     ],
+     "box_1280x720": [
+      46,
+      248,
+      160,
+      160
+     ],
+     "box_note": "median face box over 1412 seconds with a small face found, in the whole video, not only this frame"
+    }
+   ],
+   "captions": {
+    "style": "White bold sans caption, lower left or lower centre, the last word dim then brightening (seen in the second 38 frame of jJIO and the second 67 frame of DvKZ).",
+    "conf": "seen",
+    "font": "Outfit bold, closest match, inferred",
+    "highlight": "dim last word (seen)"
+   },
+   "grading_and_backgrounds": [
+    {
+     "name": "Near white",
+     "hex": "#f0f0f0",
+     "use": "share of picture 62.8 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 2",
+     "hex": "#f0d090",
+     "use": "share of picture 5.1 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 3",
+     "hex": "#b0b0b0",
+     "use": "share of picture 4.5 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 4",
+     "hex": "#507050",
+     "use": "share of picture 4.3 percent (quantised)",
+     "conf": "measured"
+    }
+   ],
+   "rhythm_by_segment_note": "Cuts per 60 second window (step 10 s) range 0 to 17, median 5. Stretches were picked by count, so the busiest one is the top of that range, not an average. text_heavy_share counts seconds with 6 or more text boxes found by OCR; face_on_screen_share counts seconds where a face box was found by the motion pass."
+  },
+  "83fWzQSWB10": {
+   "video": "83fWzQSWB10",
+   "caveat": "Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the busiest, second busiest and a typical 60 seconds.",
+   "whole_video": {
+    "duration_s": 1563,
+    "shots": 53,
+    "cuts_per_min": 2.0,
+    "shot_length_s": {
+     "median": 6.92,
+     "p25": 2.54,
+     "p75": 19.21,
+     "max": 329.7
+    },
+    "shot_type_share_by_time": {
+     "screen or text heavy": 0.626,
+     "face cam full": 0.315,
+     "b-roll or no text": 0.042,
+     "graphic with little text": 0.017
+    },
+    "zoom": {
+     "seconds_with_scale_change": 6,
+     "share": 0.004,
+     "median_scale_change_per_250ms": 0.0153,
+     "punch_in_jumps": 81
+    }
+   },
+   "segments": {
+    "busiest": {
+     "start": 40,
+     "end": 100,
+     "what": "Busiest 60 seconds by cut count",
+     "conf": "measured",
+     "cuts": 14,
+     "cuts_per_min": 14,
+     "median_shot_s": 2.77,
+     "cut_times_s": [
+      0.67,
+      2.79,
+      5.79,
+      11.04,
+      18.92,
+      28.42,
+      43.92,
+      44.29,
+      50.08,
+      52.62,
+      53.5,
+      55.04,
+      55.92,
+      57.5
+     ],
+     "wpm": 140,
+     "voice_db_median": -22.0,
+     "face_on_screen_share": 0.82,
+     "text_heavy_share": 0.6
+    },
+    "second_busiest": {
+     "start": 160,
+     "end": 220,
+     "what": "Second busiest 60 seconds, not overlapping",
+     "conf": "measured",
+     "cuts": 10,
+     "cuts_per_min": 10,
+     "median_shot_s": 3.6,
+     "cut_times_s": [
+      6.83,
+      15.79,
+      32.54,
+      36.46,
+      37.92,
+      38.83,
+      39.92,
+      42.46,
+      53.38,
+      56.67
+     ],
+     "wpm": 149,
+     "voice_db_median": -22.35,
+     "face_on_screen_share": 0.9,
+     "text_heavy_share": 0.78
+    },
+    "typical": {
+     "start": 100,
+     "end": 160,
+     "what": "A typical 60 seconds (median cut count of all 60 second windows), not overlapping",
+     "conf": "measured",
+     "cuts": 1,
+     "cuts_per_min": 1,
+     "median_shot_s": 62.67,
+     "cut_times_s": [
+      4.17
+     ],
+     "wpm": 131,
+     "voice_db_median": -22.0,
+     "face_on_screen_share": 0.88,
+     "text_heavy_share": 0.92
+    }
+   },
+   "transitions": [
+    {
+     "name": "Podcast bumper",
+     "duration_s": null,
+     "conf": "seen",
+     "evidence": "OCR finds the words startup and podcast at 92 to 117 s."
+    },
+    {
+     "name": "Hard cut",
+     "duration_s": 0,
+     "conf": "inferred",
+     "evidence": "Shot changes come from the cut detector at one frame per second. Short fades or wipes could not be told apart from hard cuts."
+    }
+   ],
+   "camera_moves": {
+    "zoom_seconds": 6,
+    "punch_in_jumps": 81,
+    "note": "measured, whole video"
+   },
+   "face_cam_layouts": [
+    {
+     "name": "Rounded face cam overlapping the left edge of the board",
+     "where": "second 44, dark board",
+     "conf": "seen",
+     "frames": [
+      "83fW_0044s_excalidraw_board_facecam.jpg"
+     ],
+     "box_1280x720": [
+      26,
+      302,
+      144,
+      144
+     ],
+     "box_note": "median face box over 901 seconds with a small face found, in the whole video, not only this frame"
+    },
+    {
+     "name": "Full frame bookshelf shot",
+     "where": "second 100, to camera",
+     "conf": "seen",
+     "frames": [
+      "83fW_0100s_bookshelf_facecam_full.jpg"
+     ]
+    }
+   ],
+   "captions": {
+    "style": "White bold sans caption, lower left or lower centre, the last word dim then brightening (seen in the second 38 frame of jJIO and the second 67 frame of DvKZ).",
+    "conf": "seen",
+    "font": "Outfit bold, closest match, inferred",
+    "highlight": "dim last word (seen)"
+   },
+   "grading_and_backgrounds": [
+    {
+     "name": "Near black",
+     "hex": "#101010",
+     "use": "share of picture 54.0 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Near white",
+     "hex": "#f0f0f0",
+     "use": "share of picture 11.1 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 3",
+     "hex": "#905050",
+     "use": "share of picture 5.0 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 4",
+     "hex": "#503030",
+     "use": "share of picture 4.9 percent (quantised)",
+     "conf": "measured"
+    }
+   ],
+   "rhythm_by_segment_note": "Cuts per 60 second window (step 10 s) range 0 to 14, median 1. Stretches were picked by count, so the busiest one is the top of that range, not an average. text_heavy_share counts seconds with 6 or more text boxes found by OCR; face_on_screen_share counts seconds where a face box was found by the motion pass."
+  },
+  "jJIOA4GroBw": {
+   "video": "jJIOA4GroBw",
+   "caveat": "Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the busiest, second busiest and a typical 60 seconds.",
+   "whole_video": {
+    "duration_s": 1793,
+    "shots": 37,
+    "cuts_per_min": 1.2,
+    "shot_length_s": {
+     "median": 9.92,
+     "p25": 2.33,
+     "p75": 95.92,
+     "max": 188.6
+    },
+    "shot_type_share_by_time": {
+     "screen or text heavy": 0.406,
+     "face cam full": 0.402,
+     "b-roll or no text": 0.167,
+     "graphic with little text": 0.025
+    },
+    "zoom": {
+     "seconds_with_scale_change": 1,
+     "share": 0.001,
+     "median_scale_change_per_250ms": 0.0124,
+     "punch_in_jumps": 60
+    }
+   },
+   "segments": {
+    "busiest": {
+     "start": 0,
+     "end": 60,
+     "what": "Busiest 60 seconds by cut count",
+     "conf": "measured",
+     "cuts": 14,
+     "cuts_per_min": 14,
+     "median_shot_s": 2.54,
+     "cut_times_s": [
+      2.04,
+      8.5,
+      15.5,
+      24.38,
+      31.83,
+      36.92,
+      37.46,
+      47.25,
+      49.79,
+      52.33,
+      53.21,
+      54.75,
+      55.62,
+      57.21
+     ],
+     "wpm": 158,
+     "voice_db_median": -19.8,
+     "face_on_screen_share": 0.5,
+     "text_heavy_share": 0.42
+    },
+    "second_busiest": {
+     "start": 1340,
+     "end": 1400,
+     "what": "Second busiest 60 seconds, not overlapping",
+     "conf": "measured",
+     "cuts": 4,
+     "cuts_per_min": 4,
+     "median_shot_s": 6.12,
+     "cut_times_s": [
+      38.83,
+      39.67,
+      42.0,
+      51.92
+     ],
+     "wpm": 160,
+     "voice_db_median": -22.3,
+     "face_on_screen_share": 0.55,
+     "text_heavy_share": 0.13
+    },
+    "typical": {
+     "start": 240,
+     "end": 300,
+     "what": "A typical 60 seconds (median cut count of all 60 second windows), not overlapping",
+     "conf": "measured",
+     "cuts": 1,
+     "cuts_per_min": 1,
+     "median_shot_s": 104.12,
+     "cut_times_s": [
+      51.83
+     ],
+     "wpm": 164,
+     "voice_db_median": -21.6,
+     "face_on_screen_share": 0.62,
+     "text_heavy_share": 0.13
+    }
+   },
+   "transitions": [
+    {
+     "name": "Orange blurry b-roll between face cam and board",
+     "duration_s": null,
+     "conf": "seen",
+     "evidence": "Second 37 frame is an orange blurred shot between the skills slide and the board at 38 to 42 s. Length not measured at one frame per second."
+    },
+    {
+     "name": "Podcast bumper sequence of four stages",
+     "duration_s": null,
+     "conf": "seen",
+     "evidence": "Seconds 50 to 53: lime, orange doodle strip, tiled orange rows, solid orange with outlined cartons. About one stage per second."
+    },
+    {
+     "name": "Hard cut",
+     "duration_s": 0,
+     "conf": "inferred",
+     "evidence": "Shot changes come from the cut detector at one frame per second. Short fades or wipes could not be told apart from hard cuts."
+    }
+   ],
+   "camera_moves": {
+    "zoom_seconds": 1,
+    "punch_in_jumps": 60,
+    "note": "measured, whole video"
+   },
+   "face_cam_layouts": [
+    {
+     "name": "Rounded face cam overlapping the left edge of the board, podcast chip below",
+     "where": "second 62, dark board on dotted page",
+     "conf": "seen",
+     "frames": [
+      "jJIO_0062s_board_facecam_spotify_chip.jpg"
+     ],
+     "box_1280x720": [
+      42,
+      282,
+      170,
+      170
+     ],
+     "box_note": "median face box over 674 seconds with a small face found, in the whole video, not only this frame"
+    }
+   ],
+   "captions": {
+    "style": "White bold sans caption, lower left or lower centre, the last word dim then brightening (seen in the second 38 frame of jJIO and the second 67 frame of DvKZ).",
+    "conf": "seen",
+    "font": "Outfit bold, closest match, inferred",
+    "highlight": "dim last word (seen)"
+   },
+   "grading_and_backgrounds": [
+    {
+     "name": "Near black",
+     "hex": "#101010",
+     "use": "share of picture 31.6 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Near white",
+     "hex": "#f0f0f0",
+     "use": "share of picture 12.5 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 3",
+     "hex": "#d0d0d0",
+     "use": "share of picture 10.5 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 4",
+     "hex": "#103010",
+     "use": "share of picture 9.9 percent (quantised)",
+     "conf": "measured"
+    }
+   ],
+   "rhythm_by_segment_note": "Cuts per 60 second window (step 10 s) range 0 to 14, median 1. Stretches were picked by count, so the busiest one is the top of that range, not an average. text_heavy_share counts seconds with 6 or more text boxes found by OCR; face_on_screen_share counts seconds where a face box was found by the motion pass."
+  },
+  "DvKZlIiiQGM": {
+   "video": "DvKZlIiiQGM",
+   "caveat": "Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the busiest, second busiest and a typical 60 seconds.",
+   "whole_video": {
+    "duration_s": 1946,
+    "shots": 101,
+    "cuts_per_min": 3.08,
+    "shot_length_s": {
+     "median": 10.46,
+     "p25": 3.96,
+     "p75": 21.12,
+     "max": 144.3
+    },
+    "shot_type_share_by_time": {
+     "face cam full": 0.557,
+     "screen or text heavy": 0.238,
+     "graphic with little text": 0.143,
+     "b-roll or no text": 0.061
+    },
+    "zoom": {
+     "seconds_with_scale_change": 7,
+     "share": 0.004,
+     "median_scale_change_per_250ms": 0.0246,
+     "punch_in_jumps": 290
+    }
+   },
+   "segments": {
+    "busiest": {
+     "start": 0,
+     "end": 60,
+     "what": "Busiest 60 seconds by cut count",
+     "conf": "measured",
+     "cuts": 16,
+     "cuts_per_min": 16,
+     "median_shot_s": 2.54,
+     "cut_times_s": [
+      3.25,
+      9.75,
+      10.29,
+      13.5,
+      14.04,
+      30.0,
+      31.83,
+      33.58,
+      34.96,
+      36.5,
+      39.67,
+      42.21,
+      44.58,
+      48.08,
+      50.0,
+      55.46
+     ],
+     "wpm": 151,
+     "voice_db_median": -21.8,
+     "face_on_screen_share": 0.78,
+     "text_heavy_share": 0.25
+    },
+    "second_busiest": {
+     "start": 60,
+     "end": 120,
+     "what": "Second busiest 60 seconds, not overlapping",
+     "conf": "measured",
+     "cuts": 14,
+     "cuts_per_min": 14,
+     "median_shot_s": 2.4,
+     "cut_times_s": [
+      4.79,
+      15.79,
+      18.04,
+      28.5,
+      33.46,
+      36.0,
+      36.88,
+      38.42,
+      39.29,
+      40.88,
+      41.46,
+      43.21,
+      51.29,
+      57.79
+     ],
+     "wpm": 128,
+     "voice_db_median": -22.3,
+     "face_on_screen_share": 0.9,
+     "text_heavy_share": 0.1
+    },
+    "typical": {
+     "start": 130,
+     "end": 190,
+     "what": "A typical 60 seconds (median cut count of all 60 second windows), not overlapping",
+     "conf": "measured",
+     "cuts": 2,
+     "cuts_per_min": 2,
+     "median_shot_s": 25.0,
+     "cut_times_s": [
+      18.33,
+      20.62
+     ],
+     "wpm": 173,
+     "voice_db_median": -22.5,
+     "face_on_screen_share": 1.0,
+     "text_heavy_share": 0.05
+    }
+   },
+   "transitions": [
+    {
+     "name": "Podcast bumper on a lime frame",
+     "duration_s": null,
+     "conf": "seen",
+     "evidence": "Second 94 frame (contact sheet), lime with curved small podcast text."
+    },
+    {
+     "name": "Black sponsor card",
+     "duration_s": null,
+     "conf": "seen",
+     "evidence": "Second 77, black frame with white logo, from the contact sheet."
+    },
+    {
+     "name": "Hard cut",
+     "duration_s": 0,
+     "conf": "inferred",
+     "evidence": "Shot changes come from the cut detector at one frame per second. Short fades or wipes could not be told apart from hard cuts."
+    }
+   ],
+   "camera_moves": {
+    "zoom_seconds": 7,
+    "punch_in_jumps": 290,
+    "note": "measured, whole video"
+   },
+   "face_cam_layouts": [
+    {
+     "name": "Full frame bookshelf shot with lower left title",
+     "where": "second 377, Rule 2 title",
+     "conf": "seen",
+     "frames": [
+      "DvKZ_0377s_rule2_title_facecam.jpg"
+     ]
+    },
+    {
+     "name": "Rounded box bottom left on app screenshot",
+     "where": "second 996, orange frame",
+     "conf": "seen",
+     "frames": [
+      "DvKZ_0996s_brex_app_facecam_orange_frame.jpg"
+     ],
+     "box_1280x720": [
+      86,
+      283,
+      147,
+      147
+     ],
+     "box_note": "median face box over 1178 seconds with a small face found, in the whole video, not only this frame"
+    }
+   ],
+   "captions": {
+    "style": "White bold sans caption, lower left or lower centre, the last word dim then brightening (seen in the second 38 frame of jJIO and the second 67 frame of DvKZ).",
+    "conf": "seen",
+    "font": "Outfit bold, closest match, inferred",
+    "highlight": "dim last word (seen)"
+   },
+   "grading_and_backgrounds": [
+    {
+     "name": "Near white",
+     "hex": "#f0f0f0",
+     "use": "share of picture 27.9 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 2",
+     "hex": "#705030",
+     "use": "share of picture 10.8 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Near black",
+     "hex": "#101010",
+     "use": "share of picture 9.8 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 4",
+     "hex": "#103030",
+     "use": "share of picture 7.7 percent (quantised)",
+     "conf": "measured"
+    }
+   ],
+   "rhythm_by_segment_note": "Cuts per 60 second window (step 10 s) range 0 to 16, median 2. Stretches were picked by count, so the busiest one is the top of that range, not an average. text_heavy_share counts seconds with 6 or more text boxes found by OCR; face_on_screen_share counts seconds where a face box was found by the motion pass."
+  },
+  "8ZC1G1ezN5o": {
+   "video": "8ZC1G1ezN5o",
+   "caveat": "Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the busiest, second busiest and a typical 60 seconds.",
+   "whole_video": {
+    "duration_s": 2118,
+    "shots": 31,
+    "cuts_per_min": 0.85,
+    "shot_length_s": {
+     "median": 14.96,
+     "p25": 4.04,
+     "p75": 112.96,
+     "max": 348.2
+    },
+    "shot_type_share_by_time": {
+     "screen or text heavy": 0.909,
+     "face cam full": 0.06,
+     "b-roll or no text": 0.024,
+     "graphic with little text": 0.007
+    },
+    "zoom": {
+     "seconds_with_scale_change": 2,
+     "share": 0.001,
+     "median_scale_change_per_250ms": 0.0107,
+     "punch_in_jumps": 25
+    }
+   },
+   "segments": {
+    "busiest": {
+     "start": 50,
+     "end": 110,
+     "what": "Busiest 60 seconds by cut count",
+     "conf": "measured",
+     "cuts": 10,
+     "cuts_per_min": 10,
+     "median_shot_s": 2.06,
+     "cut_times_s": [
+      23.96,
+      30.04,
+      31.0,
+      44.75,
+      48.79,
+      51.33,
+      52.21,
+      53.75,
+      54.62,
+      56.21
+     ],
+     "wpm": 144,
+     "voice_db_median": -21.2,
+     "face_on_screen_share": 0.83,
+     "text_heavy_share": 0.42
+    },
+    "second_busiest": {
+     "start": 580,
+     "end": 640,
+     "what": "Second busiest 60 seconds, not overlapping; no cuts in this window, so the single shot runs the full 60 s",
+     "conf": "measured",
+     "cuts": 2,
+     "cuts_per_min": 2,
+     "median_shot_s": 46.46,
+     "cut_times_s": [
+      38.04,
+      51.08
+     ],
+     "wpm": 159,
+     "voice_db_median": -22.8,
+     "face_on_screen_share": 0.85,
+     "text_heavy_share": 0.78
+    },
+    "typical": {
+     "start": 110,
+     "end": 170,
+     "what": "A typical 60 seconds (median cut count of all 60 second windows), not overlapping",
+     "conf": "measured",
+     "cuts": 0,
+     "cuts_per_min": 0,
+     "median_shot_s": 60.0,
+     "cut_times_s": [],
+     "wpm": 168,
+     "voice_db_median": -20.9,
+     "face_on_screen_share": 0.87,
+     "text_heavy_share": 1.0
+    }
+   },
+   "transitions": [
+    {
+     "name": "Podcast bumper",
+     "duration_s": null,
+     "conf": "seen",
+     "evidence": "OCR finds the words startup and podcast at 115 to 131 s."
+    },
+    {
+     "name": "Hard cut",
+     "duration_s": 0,
+     "conf": "inferred",
+     "evidence": "Shot changes come from the cut detector at one frame per second. Short fades or wipes could not be told apart from hard cuts."
+    }
+   ],
+   "camera_moves": {
+    "zoom_seconds": 2,
+    "punch_in_jumps": 25,
+    "note": "measured, whole video"
+   },
+   "face_cam_layouts": [
+    {
+     "name": "Small face cam bottom right corner on dark slide",
+     "where": "second 500",
+     "conf": "seen",
+     "frames": [
+      "8ZC1_0500s_dark_slide_small_facecam.jpg"
+     ],
+     "box_1280x720": [
+      1125,
+      540,
+      131,
+      131
+     ],
+     "box_note": "median face box over 1695 seconds with a small face found, in the whole video, not only this frame"
+    }
+   ],
+   "captions": {
+    "style": "White bold sans caption, lower left or lower centre, the last word dim then brightening (seen in the second 38 frame of jJIO and the second 67 frame of DvKZ).",
+    "conf": "seen",
+    "font": "Outfit bold, closest match, inferred",
+    "highlight": "dim last word (seen)"
+   },
+   "grading_and_backgrounds": [
+    {
+     "name": "Near black",
+     "hex": "#101010",
+     "use": "share of picture 74.4 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Near white",
+     "hex": "#f0f0f0",
+     "use": "share of picture 7.6 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 3",
+     "hex": "#303030",
+     "use": "share of picture 3.6 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 4",
+     "hex": "#705030",
+     "use": "share of picture 1.8 percent (quantised)",
+     "conf": "measured"
+    }
+   ],
+   "rhythm_by_segment_note": "Cuts per 60 second window (step 10 s) range 0 to 10, median 0. Stretches were picked by count, so the busiest one is the top of that range, not an average. text_heavy_share counts seconds with 6 or more text boxes found by OCR; face_on_screen_share counts seconds where a face box was found by the motion pass."
+  },
+  "jEUHvkhUD_w": {
+   "video": "jEUHvkhUD_w",
+   "caveat": "Measured from one frame per second and a cut detector, so cuts closer than a second may be missed. Stretches are the busiest, second busiest and a typical 60 seconds. No face cam reference frame was viewed for this video.",
+   "whole_video": {
+    "duration_s": 1049,
+    "shots": 52,
+    "cuts_per_min": 2.92,
+    "shot_length_s": {
+     "median": 6.54,
+     "p25": 3.0,
+     "p75": 24.96,
+     "max": 251.0
+    },
+    "shot_type_share_by_time": {
+     "screen or text heavy": 0.575,
+     "graphic with little text": 0.264,
+     "face cam full": 0.144,
+     "b-roll or no text": 0.017
+    },
+    "zoom": {
+     "seconds_with_scale_change": 20,
+     "share": 0.019,
+     "median_scale_change_per_250ms": 0.015,
+     "punch_in_jumps": 29
+    }
+   },
+   "segments": {
+    "busiest": {
+     "start": 0,
+     "end": 60,
+     "what": "Busiest 60 seconds by cut count",
+     "conf": "measured",
+     "cuts": 17,
+     "cuts_per_min": 17,
+     "median_shot_s": 2.0,
+     "cut_times_s": [
+      5.67,
+      6.21,
+      19.17,
+      19.71,
+      23.42,
+      24.33,
+      30.92,
+      33.92,
+      34.54,
+      41.04,
+      43.46,
+      46.0,
+      46.88,
+      48.42,
+      49.29,
+      50.88,
+      51.46
+     ],
+     "wpm": 185,
+     "voice_db_median": -21.3,
+     "face_on_screen_share": 0.92,
+     "text_heavy_share": 0.4
+    },
+    "second_busiest": {
+     "start": 280,
+     "end": 340,
+     "what": "Second busiest 60 seconds, not overlapping",
+     "conf": "measured",
+     "cuts": 8,
+     "cuts_per_min": 8,
+     "median_shot_s": 4.75,
+     "cut_times_s": [
+      23.92,
+      28.08,
+      33.17,
+      37.33,
+      41.75,
+      45.54,
+      52.21,
+      59.62
+     ],
+     "wpm": 169,
+     "voice_db_median": -22.35,
+     "face_on_screen_share": 1.0,
+     "text_heavy_share": 0.17
+    },
+    "typical": {
+     "start": 150,
+     "end": 210,
+     "what": "A typical 60 seconds (median cut count of all 60 second windows), not overlapping",
+     "conf": "measured",
+     "cuts": 2,
+     "cuts_per_min": 2,
+     "median_shot_s": 35.15,
+     "cut_times_s": [
+      17.62,
+      52.62
+     ],
+     "wpm": 200,
+     "voice_db_median": -21.3,
+     "face_on_screen_share": 1.0,
+     "text_heavy_share": 0.67
+    }
+   },
+   "transitions": [
+    {
+     "name": "Podcast bumper",
+     "duration_s": null,
+     "conf": "seen",
+     "evidence": "OCR finds the words startup and podcast at 56 to 73 s."
+    },
+    {
+     "name": "Hard cut",
+     "duration_s": 0,
+     "conf": "inferred",
+     "evidence": "Shot changes come from the cut detector at one frame per second. Short fades or wipes could not be told apart from hard cuts."
+    }
+   ],
+   "camera_moves": {
+    "zoom_seconds": 20,
+    "punch_in_jumps": 29,
+    "note": "measured, whole video"
+   },
+   "face_cam_layouts": [],
+   "captions": {
+    "style": "White bold sans caption, lower left or lower centre, the last word dim then brightening (seen in the second 38 frame of jJIO and the second 67 frame of DvKZ).",
+    "conf": "seen",
+    "font": "Outfit bold, closest match, inferred",
+    "highlight": "dim last word (seen)"
+   },
+   "grading_and_backgrounds": [
+    {
+     "name": "Near white",
+     "hex": "#f0f0f0",
+     "use": "share of picture 65.8 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 2",
+     "hex": "#f0d090",
+     "use": "share of picture 5.6 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 3",
+     "hex": "#f09030",
+     "use": "share of picture 3.0 percent (quantised)",
+     "conf": "measured"
+    },
+    {
+     "name": "Top colour 4",
+     "hex": "#305030",
+     "use": "share of picture 2.6 percent (quantised)",
+     "conf": "measured"
+    }
+   ],
+   "rhythm_by_segment_note": "Cuts per 60 second window (step 10 s) range 0 to 17, median 2. Stretches were picked by count, so the busiest one is the top of that range, not an average. text_heavy_share counts seconds with 6 or more text boxes found by OCR; face_on_screen_share counts seconds where a face box was found by the motion pass."
+  }
+ }
+}

@@ -48,6 +48,9 @@ try:
     # The automatic idle wrap-up runs on a fork with its own session id; do nothing there.
     if is_headless():
         sys.exit(0)
+    if os.environ.get('QUICK_CHAT'):
+        out('QUICK CHAT: no chat folder, no records, no recent chats. Answer from the question alone; read nothing unless asked.')
+        sys.exit(0)
     inp = read_hook_input() or {}
     sid = inp.get('session_id') or os.environ.get('CLAUDE_CODE_SESSION_ID')
     source = inp.get('source') or 'startup'
@@ -77,14 +80,15 @@ try:
     else:
         text = ("Chat folder: %s (session.yaml, state.yaml). Once the chat's subject is clear, set its title with "
                 ".machine/scripts/save-conversation.py --slug <title> (or /wrap-up). Save each approved plan as plan-<name>.md and "
-                "update state.yaml after each step." % rel)
+                "update state.yaml after each step. On the first message run python3 .machine/scripts/records-index.py start (map, decisions and "
+                "parked digests); read full records only through its relevant and ws commands." % rel)
         try:
             chats = get_all_chats(claude_projects_dir())
             recent = get_recent_chats(chats, sid)
             if recent:
                 text += '\n\nRecent chats (newest first; HANDOFF holds project state, these hold what each chat did):'
                 for c in recent:
-                    text += '\n' + '\n'.join(format_chat_lines(c))
+                    text += '\n' + '\n'.join(format_chat_lines(c, compact=True))
             unwrapped = get_unwrapped_chats(chats, sid)
             if unwrapped:
                 auto = {c.name for c in get_auto_wrap_chats(chats, sid)}
@@ -99,7 +103,7 @@ try:
                          "before and have had no new activity: name them and the reason in idle-wrap-up.failed to Rahul.")
                 for c in unwrapped:
                     mark = 'wrapping started' if c.name in auto else 'not auto wrapped (running workers, wrap in progress or failed before: not retried)'
-                    text += '\n[' + mark + '] ' + '\n'.join(format_chat_lines(c))
+                    text += '\n[' + mark + '] ' + '\n'.join(format_chat_lines(c, compact=True))
             moved = move_empty_chats(chats, sid)
             if moved:
                 text += '\n\nMoved %d empty chat folders to .machine/archive/chats-empty/.' % len(moved)

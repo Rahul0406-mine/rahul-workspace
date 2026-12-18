@@ -1,0 +1,23 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7465382555299803136,7465384574416605184)",
+   "post_urn": "urn:li:activity:7465382555299803136",
+   "text": "unowned automation is just a faster way to inherit someone elses bad decision! Nico",
+   "commenter": {
+    "name": "Noam Nisand",
+    "headline": "content is the new sales",
+    "linkedin_url": "https://www.linkedin.com/in/noam-nisand",
+    "urn": "ACoAAC0JhlEB0nmgbxVYxAcgQbc_2t1pF6EkDVs"
+   },
+   "posted_at": "2026-05-27T12:53:02.680Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_KZBBvOYVS2M",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

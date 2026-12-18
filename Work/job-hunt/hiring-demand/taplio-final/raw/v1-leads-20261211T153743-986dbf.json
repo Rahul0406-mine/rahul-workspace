@@ -1,0 +1,91 @@
+{
+ "data": [
+  {
+   "id": "769160894",
+   "username": "laasya-peddada-435028191",
+   "profile_url": "https://www.linkedin.com/in/laasya-peddada-435028191",
+   "name": "Laasya Peddada",
+   "headline": "Head of GTM & Strategy | AI-Driven GTM Execution at DeepVox AI & EchoLeads.ai | Scaling VoiceAI & SalesAI Platforms | Revenue Growth \u2022 Pipeline Acceleration \u2022 Cross-Functional GTM Leadership",
+   "location": "Hyderabad, Telangana, India",
+   "country": "India",
+   "job_title": "Head of GTM & Strategy",
+   "department": "Other",
+   "company_name": "DeepVox AI",
+   "company_username": "deepvoxai",
+   "company_industry": "Technology, Information and Media",
+   "company_size": 11,
+   "followers_count": 4463,
+   "connections_count": 4452,
+   "refreshed_at": "2026-02-08 10:11:41 UTC"
+  },
+  {
+   "id": "1632656",
+   "username": "brettsamurin",
+   "profile_url": "https://www.linkedin.com/in/brettsamurin",
+   "name": "Brett Samurin",
+   "headline": "GTM Leader | Head of Sales | Transforming B2B Marketing with AI",
+   "location": "Washington, District of Columbia, United States",
+   "country": "United States",
+   "job_title": "Founding Head of GTM",
+   "job_level": "Department Leadership",
+   "department": "Sales",
+   "company_name": "Phave",
+   "company_username": "phave",
+   "company_industry": "Technology, Information and Media",
+   "company_size": 12,
+   "followers_count": 5032,
+   "connections_count": 500,
+   "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/lemlead-20502528.jpg",
+   "languages": [
+    "English",
+    "Spanish"
+   ],
+   "refreshed_at": "2026-12-06 03:13:55 UTC"
+  },
+  {
+   "id": "2706480",
+   "username": "jamison-clouthier-49235511",
+   "profile_url": "https://www.linkedin.com/in/jamison-clouthier-49235511",
+   "name": "Jamison Clouthier",
+   "headline": "Head of Sales - Isovalent",
+   "location": "Portsmouth, Rockingham County, New Hampshire, United States",
+   "country": "United States",
+   "job_title": "Head of Sales and GTM, Americas & US Federal, Isovalent at Cisco",
+   "job_level": "Department Leadership",
+   "department": "Sales",
+   "company_name": "Isovalent",
+   "company_username": "isovalent",
+   "company_industry": "Professional Services",
+   "company_size": 170,
+   "followers_count": 2567,
+   "connections_count": 500,
+   "refreshed_at": "2026-12-05 09:20:59 UTC"
+  },
+  {
+   "id": "3562688",
+   "username": "jerrybarsz",
+   "profile_url": "https://www.linkedin.com/in/jerrybarsz",
+   "name": "Jerry Barsz",
+   "headline": "Head of US Sales & GTM Strategy | Healthcare Commercial Operator | Revenue Architecture | Enterprise Growth | Founder, Altus Growth Partners",
+   "location": "Charlotte, Mecklenburg County, North Carolina, United States",
+   "country": "United States",
+   "job_title": "Head of US Sales & GTM Strategy",
+   "job_level": "Department Leadership",
+   "department": "Sales",
+   "company_name": "Vivo Care",
+   "company_username": "vivo-care-inc",
+   "company_industry": "Hospitals and Health Care",
+   "company_size": 77,
+   "followers_count": 3233,
+   "connections_count": 500,
+   "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/lemlead-28282668.jpg",
+   "refreshed_at": "2026-12-05 15:23:23 UTC"
+  }
+ ],
+ "meta": {
+  "request_id": "req_Yj4NznPHLvo",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJvZmZzZXQiOjV9"
+ }
+}

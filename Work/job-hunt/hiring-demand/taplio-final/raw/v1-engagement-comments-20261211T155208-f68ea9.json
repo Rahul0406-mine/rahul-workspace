@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7414289673591771136,7414310258984267776)",
+   "post_urn": "urn:li:activity:7414289673591771136",
+   "text": "This nails the disconnect. Tool mastery gets attention, but revenue understanding earns trust. The best GTM Engineers think in closed deals, not workflows.",
+   "commenter": {
+    "name": "Pankaj Kumar",
+    "headline": "I build and run outbound GTM and AEO/GEO systems for B2B companies, and the agents that run them | Fractional GTM",
+    "linkedin_url": "https://www.linkedin.com/in/pankaj-kumar-gtm-revops",
+    "urn": "ACoAACNE-cgBihCp5TlQEO0n336XPqXWKmCsz1k"
+   },
+   "posted_at": "2026-01-06T14:21:56.965Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7414289673591771136,7414302611958329344)",
+   "post_urn": "urn:li:activity:7414289673591771136",
+   "text": "I am just getting started with GTM and clay.\n\nThis is a reality check for me where to focus on. Thanks for the clarity.",
+   "commenter": {
+    "name": "Raheel Hussain",
+    "headline": "Meta Ads Media Buyer for D2C | $20K/month managed, 5x ROAS | Cut CAC 25% in 30 days | Open to roles | Day 8/30: decoding Meta Ads metrics daily",
+    "linkedin_url": "https://www.linkedin.com/in/raheelmediabuyer",
+    "urn": "ACoAAEJWbuMB-XH0Mi27NjzjvclaudegskyxMGA"
+   },
+   "posted_at": "2026-01-06T13:51:33.773Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7414289673591771136,7414297914782662656)",
+   "post_urn": "urn:li:activity:7414289673591771136",
+   "text": "The real promotion for a GTM Engineer in 2026 is when finance, sales, and the board all argue about strategy but still agree that your systems are the single source of truth for how money actually moves.",
+   "commenter": {
+    "name": "\ud83c\udf0a Grady Teske",
+    "headline": "Fractional Sales Leader | 300+ B2B Clients | Most B2B teams don\u2019t need leads, they need to work the deals harder that drive sales. We help with digital field sales representation. | Principal @ Rising Tides",
+    "linkedin_url": "https://www.linkedin.com/in/grady-teske",
+    "urn": "ACoAAAdtDs0BzUvYM75YHnQRM-lqM3nLFEnHPzY"
+   },
+   "posted_at": "2026-01-06T13:32:53.879Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7414289673591771136,7414296168664502272)",
+   "post_urn": "urn:li:activity:7414289673591771136",
+   "text": "Spot on. I've been in meetings where perfect lead routing metrics mean nothing because the lead handoff is still broken \ud83e\udd37\u200d\u2640\ufe0f ",
+   "commenter": {
+    "name": "Diane Walker",
+    "headline": "I build GTM Architecture | Data, Automation & AI Across the Customer Lifecycle that drives Revenue Growth",
+    "linkedin_url": "https://www.linkedin.com/in/diane-walker",
+    "urn": "ACoAAAKMb4gBoZcZf0fvwTg9EZ04PCZATZX2Wjo"
+   },
+   "posted_at": "2026-01-06T13:25:57.572Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7414289673591771136,7414292546237054977)",
+   "post_urn": "urn:li:activity:7414289673591771136",
+   "text": "Exactly. A GTME is meant to design and build the technical foundation of revenue generation.\n\nThey create scalable systems, tooling, and processes that change how a company reaches its market.\n\nThey bridge the gap between ideas and reality - like an engineer. The tools they use are irrelevant if the definition stands.\n\nAnd yes, that means GTMEs don't need to always use Clay, Freckle or any of those tools \ud83e\udd2f",
+   "commenter": {
+    "name": "Ruadh\u00e1n \u00d3 C\u00fal\u00e1in",
+    "headline": "Principal @ The GTM Architects",
+    "linkedin_url": "https://www.linkedin.com/in/ruadhanoculain",
+    "urn": "ACoAADzXRmgBpVPQ2U6X8LvtCTkOOb6VF4yx3DY"
+   },
+   "posted_at": "2026-01-06T13:11:33.918Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_VbfBm7mHQnY",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

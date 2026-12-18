@@ -1,0 +1,783 @@
+{
+ "creator": "Diandra Escobar",
+ "source_video": "Bkx6G_4zX6M (frames also from vXNrzWe5cNI)",
+ "how_read": "17 components rebuilt from frames viewed on contact sheets. Each ref frame was picked to show that component. Text is only what was read on the frames; motion timings are inferred from single frames, so static where only one frame was seen.",
+ "tool_facts": {
+  "library_title": "Motion graphics library",
+  "template_count": 0,
+  "categories": {
+   "Layout": 3,
+   "List": 2,
+   "Text": 3,
+   "Explain": 3,
+   "Screenshot": 7,
+   "Icon": 5
+  },
+  "components_rebuilt_here": 23,
+  "components_not_rebuilt": "She shows no library tool. Not rebuilt: article card over face cam, step lower thirds and the 3D renders themselves (icons here are flat CSS shapes). Stat chart, five node diagram, compass, clock, outro URL and floating words are rebuilt with timings from 1 frame per second sampling (about 1 s accuracy), easing inferred."
+ },
+ "graphics": [
+  {
+   "id": "teal-grid-facecam",
+   "name": "Teal grid with face cam",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "diandra-teal-grid-facecam",
+   "desc": "Dark teal grid background, rounded face cam top left, a pill reading \"Your authority\" rises beside it.",
+   "layout": "Face cam rounded box top left, pill below right of it, faint grid across the card.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "grid and face cam in place",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "pill rises into place",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "vx_0750s_teal-grid-facecam-top-left-pill.jpg"
+   ]
+  },
+  {
+   "id": "numbered-reveal",
+   "name": "Numbered post reveal",
+   "cat": "List",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "diandra-numbered-reveal",
+   "desc": "Post card on the left, a big numeral and a white bold label to its right.",
+   "layout": "Card left third, numeral and label centre right, teal grid behind.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "card slides in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.8,
+     "what": "numeral pops, label follows",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "vx_0676s_post-card-4-namejacking.jpg"
+   ]
+  },
+  {
+   "id": "cyan-caps-lowerthird",
+   "name": "Cyan caps lower third",
+   "cat": "Text",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "diandra-cyan-caps-lowerthird",
+   "desc": "Small white line over bold cyan capitals near the bottom of the face cam.",
+   "layout": "Two lines bottom left over the face cam.",
+   "fonts": "Helvetica-like bold sans, capitals (closest: Archivo)",
+   "colours": {
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "white line fades in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.5,
+     "what": "cyan caps line rises",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "vx_0188s_lower-third-thought-leader-facecam.jpg"
+   ]
+  },
+  {
+   "id": "glass-card-stack",
+   "name": "Glass card stack",
+   "cat": "Explain",
+   "type": "motion",
+   "dur": 4.2,
+   "ui_id": "diandra-glass-card-stack",
+   "desc": "Title \"6 FORMATS\" with six glassy cards stacking beside it.",
+   "layout": "Title left, stack of translucent cards right of centre.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "card": "rgba(78,207,205,.12)"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "title in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.6,
+     "what": "cards drop in one by one",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "vx_0143s_six-formats-glass-card-stack.jpg"
+   ]
+  },
+  {
+   "id": "viral-white-title",
+   "name": "Viral white title",
+   "cat": "Text",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "diandra-viral-white-title",
+   "desc": "Full frame white background with the word VIRAL in black bold sans.",
+   "layout": "Single centred word on white.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#ffffff",
+    "text": "#111111"
+   },
+   "animation": [],
+   "refs": [
+    "vx_0002s_viral-white-title.jpg"
+   ]
+  },
+  {
+   "id": "post-card-row",
+   "name": "Perspective row of post cards",
+   "cat": "Screenshot",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "diandra-post-card-row",
+   "desc": "Row of tilted social post screenshots on a teal grid, each topped by a view count. Numbers 28,731 / 225,326 / 228,049 / 145,375 / 29,995 / 104,471 / 41,664 / 35,873 seen; card contents are drawn as placeholders.",
+   "layout": "Eight cards in a row, tilt grows toward the left, impressions number above each.",
+   "fonts": "Helvetica-like bold sans for the numbers (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "card": "#e8eeee",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "row of cards with view counts in place (one frame, no motion read)",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "vx_0003s_post-card-row-perspective-views.jpg"
+   ]
+  },
+  {
+   "id": "profile-numbered-circle",
+   "name": "Profile screenshot with numbered circle",
+   "cat": "Screenshot",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "diandra-profile-numbered-circle",
+   "desc": "Blurred light profile screenshot, one section boxed in pink with a teal numbered circle on its corner. Text \"Content changed my business' trajectory and my life.\" and \"Top skills\" read from the frame; other profile text is not shown.",
+   "layout": "Boxed About section centre, circle on the top left corner of the box.",
+   "fonts": "Screenshot UI font plus bold sans number (closest: Inter)",
+   "colours": {
+    "bg": "#e9e9e9",
+    "box": "#e0457f",
+    "circle": "#4ecfcd"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "box and circle in place (one frame)",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "bk_1312s_profile-pink-box-numbered-circle.jpg"
+   ]
+  },
+  {
+   "id": "message-annotation-boxes",
+   "name": "Message with coloured annotation boxes",
+   "cat": "Screenshot",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "diandra-message-annotation-boxes",
+   "desc": "Light chat screenshot, three lines of the message boxed in red, yellow and blue with matching labels at the right. Labels Thank you / Personal connection / Relevant observation seen.",
+   "layout": "Message left, labels stacked right in the same colours as the boxes.",
+   "fonts": "Screenshot UI font plus bold sans labels (closest: Inter)",
+   "colours": {
+    "bg": "#f0f0ec",
+    "red": "#c0392b",
+    "yellow": "#c9a21a",
+    "blue": "#2f5fc4"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "boxes and labels in place (one frame)",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "gs_0550s_message-annotation-boxes-cream.jpg"
+   ]
+  },
+  {
+   "id": "chat-bubbles",
+   "name": "Chat bubbles",
+   "cat": "Screenshot",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "diandra-chat-bubbles",
+   "desc": "A dark message bubble pops in, then a white chat card rises and a teal highlight sweeps one line. Both elements are seen on frames; the timings are guessed from single frames.",
+   "layout": "Bubble upper left, white card lower right, both over a dark teal background.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bubble": "#0a0a0a",
+    "card": "#ffffff",
+    "highlight": "#4ecfcd"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "dark bubble pops in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.2,
+     "what": "white card rises",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 2.0,
+     "what": "highlight sweeps across a line",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "gs_0168s_level-2-stairs-platforms-chat-bubble.jpg",
+    "gs_0135s_white-chat-card-highlight.jpg"
+   ]
+  },
+  {
+   "id": "intent-ladder",
+   "name": "Glowing intent ladder",
+   "cat": "Icon",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "diandra-intent-ladder",
+   "desc": "Title in cyan caps above a glowing teal ladder with four labelled rungs and one to four stars. Real one is a textured 3D ladder; here it is flat shapes with a glow.",
+   "layout": "Ladder centred, numbers and stars to the right of each rung.",
+   "fonts": "Bold sans caps title, small caps rung labels (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.4,
+     "what": "rungs light up from the bottom, connection requests first",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "gs_0072s_intent-ladder-3d-teal.jpg"
+   ]
+  },
+  {
+   "id": "chess-minimum",
+   "name": "Glowing chess pieces",
+   "cat": "Icon",
+   "type": "motion",
+   "dur": 3.0,
+   "ui_id": "diandra-chess-minimum",
+   "desc": "White heading \"The daily minimum\" over a row of dark glossy chess pieces on a grid. Piece order is guessed; the real pieces are 3D renders.",
+   "layout": "Heading top centre, six pieces in a row, a pale base strip below.",
+   "fonts": "Rounded bold sans heading (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "pieces": "#1b2424",
+    "glow": "#4ecfcd"
+   },
+   "animation": [
+    {
+     "at_s": 0.5,
+     "what": "pieces rise in one by one",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "gs_0642s_daily-minimum-chess-pieces.jpg"
+   ]
+  },
+  {
+   "id": "you-arrows",
+   "name": "You with News, Brand and Person arrows",
+   "cat": "Explain",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "diandra-you-arrows",
+   "desc": "Three labelled boxes at the left, curved arrows to a white stick figure labelled You. Labels News, Brand, Person, You seen; arrows in the real frame are thin and partly drawn.",
+   "layout": "Boxes left, figure right, arrows between.",
+   "fonts": "Bold sans labels (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "three boxes slide in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 1.0,
+     "what": "arrows draw toward the figure",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "vx_0482s_stick-figure-you-news-brand-person.jpg"
+   ]
+  },
+  {
+   "id": "round-keys-keyboard",
+   "name": "Teal keyboard of round keys",
+   "cat": "Layout",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "diandra-round-keys-keyboard",
+   "desc": "A keyboard shape made of round teal keys with a caption underneath: and your CONNECTIONS' CONNECTIONS. Real keys show tiny profile icons; here they are plain round keys.",
+   "layout": "Keys centred top, two-tone caption bottom.",
+   "fonts": "Bold sans caption, white plus cyan caps (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "keyboard and caption in place (one frame)",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "vx_0060s_teal-keyboard-round-keys-connections.jpg"
+   ]
+  },
+  {
+   "id": "blackboard-funnel",
+   "name": "Laptop and blackboard with circle face cam",
+   "cat": "Layout",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "diandra-blackboard-funnel",
+   "desc": "A white laptop frame with a blackboard, a circle face cam at the lower left and a chalk funnel at the right. Funnel words GROWTH, AUTHORITY, SA seen (the last word is cut off in the frame). The face cam is a placeholder circle.",
+   "layout": "Profile header on the frame, funnel right, circle cam lower left.",
+   "fonts": "Chalk-style handwriting in the real frame (here Inter bold)",
+   "colours": {
+    "bg": "#071a1c",
+    "frame": "#fafafa",
+    "board": "#2a2d2d"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "all in place (one frame)",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "vx_0230s_blackboard-funnel-circle-facecam.jpg"
+   ]
+  },
+  {
+   "id": "light-grey-posts",
+   "name": "Light grey three post cards",
+   "cat": "Screenshot",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "diandra-light-grey-posts",
+   "desc": "Three post screenshot cards on a light grey background, one tall left, one tall middle, two stacked right. Texts \"Apple Raises Prices\" and \"SHUTTING DOWN\" seen on two cards; the rest are placeholders.",
+   "layout": "Three columns, right column has two cards.",
+   "fonts": "Screenshot UI font (closest: Inter)",
+   "colours": {
+    "bg": "#d8d8d8",
+    "card": "#ffffff",
+    "text": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "cards in place (one frame)",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "vx_0551s_light-grey-three-post-cards.jpg"
+   ]
+  },
+  {
+   "id": "level-stairs",
+   "name": "Level stairs",
+   "cat": "Icon",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "diandra-level-stairs",
+   "desc": "LEVEL 2 label with a chat bubble at the left, three glowing step platforms labelled at the right. Labels CONNECTION REQUEST, PROFILE VIEW, POST ENGAGEMENT seen.",
+   "layout": "Bubble left, three platforms stacked right, middle one largest.",
+   "fonts": "Bold sans caps (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "platforms rise in one by one",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.6,
+     "what": "bubble rises",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "gs_0168s_level-2-stairs-platforms-chat-bubble.jpg"
+   ]
+  },
+  {
+   "id": "plus-bullets",
+   "name": "Glowing sparkle bullets",
+   "cat": "List",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "diandra-plus-bullets",
+   "desc": "Three white labels each with a cyan sparkle icon, stacked at the right of the face cam. Skills, Job history, Certifications seen; a fourth sparkle with no text shown. Timing guessed.",
+   "layout": "List at the right third of the frame over the dark face cam.",
+   "fonts": "Bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "items appear one after another",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "bk_0205s_plus-bullets-skills-job-history.jpg"
+   ]
+  },
+  {
+   "id": "stat-chart-card",
+   "name": "Stat chart card with number bullets",
+   "cat": "Screenshot",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "diandra-stat-chart-card",
+   "desc": "Dark rounded analytics card (89,894 impressions, white line chart, red hand-drawn rising arrow) slides in top left; bullets \"Reach up 226%\" and \"Engagement up 327%\" appear one second apart with cyan numbers.",
+   "layout": "Card top left (about 25% of frame width, 42% height), bullets stacked below in bold white with cyan numbers.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#1d2a2b",
+    "accent": "#4ecfcd",
+    "text": "#ffffff",
+    "arrow": "#ff4d4d"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card slides in from the left, settled by about 1 s (s15 partly off screen, s16 settled)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.9,
+     "what": "\"Reach up 226%\" appears (s16)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 1.9,
+     "what": "\"Engagement up 327%\" appears (s17)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.6,
+     "what": "chart line draws and red arrow fades in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 5.0,
+     "what": "card gone by s21 (visible about 5 s in the video, loop is shortened)",
+     "conf": "measured"
+    }
+   ],
+   "refs": [
+    "bk_0017s_stat-chart-card.jpg"
+   ]
+  },
+  {
+   "id": "five-node-diagram",
+   "name": "Five fields node diagram",
+   "cat": "Explain",
+   "type": "motion",
+   "dur": 5.0,
+   "ui_id": "diandra-five-node-diagram",
+   "desc": "Hard cut to a teal scanline field. A glowing translucent post card top centre; five pills (Name, Headline, Company, Industry, Title) hang from it by curved lines; title THE FIVE FIELDS types in with a white line below.",
+   "layout": "Card top centre, pills in a row below, title bottom centre; whole composition drifts up and scales slightly.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff",
+    "fill": "teal at about 45% alpha"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "hard cut in (s177 to s178)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.3,
+     "what": "title types in; THE dim at s178, full by s179",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.5,
+     "what": "card then pills drop in with connectors, staggered",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "composition drifts up about 5% and scales slightly across s178-183",
+     "conf": "measured"
+    },
+    {
+     "at_s": 3.0,
+     "what": "pills spread then bunch left (s181-183)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 3.0,
+     "what": "exact stagger and easing",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "bk_0179s_five-fields-node-diagram.jpg"
+   ]
+  },
+  {
+   "id": "compass-crowd",
+   "name": "Compass and crowd",
+   "cat": "Icon",
+   "type": "motion",
+   "dur": 7.0,
+   "ui_id": "diandra-compass-crowd",
+   "desc": "Light grey-green vignette. 20 grey-teal avatars in a 4 by 5 grid flow into two streams while a blue compass icon (label Sales Navigator) grows in the centre; avatars then gather into four hand-drawn dark green circles labelled 1. Job title, 2. Industry, 3. Company size, 4. Region.",
+   "layout": "Compass centre about 22% of frame height; circles in four corners.",
+   "fonts": "Hand-ish dark green bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#c4cfca",
+    "accent": "#2f7fe0",
+    "text": "#1f4a38",
+    "avatars": "#7fa7a4"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "4 by 5 grid of avatars (s235)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 1,
+     "what": "avatars flow to two curved streams, compass grows in centre (s236)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 3.5,
+     "what": "streams settle, avatars gather (s238-239)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 4.2,
+     "what": "circles appear 1 to 3 (s239-240), circle 4 Region (s241-242)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 4.2,
+     "what": "0.5 s stagger between circles, hand-drawn stroke not animated",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "gs_0241s_compass-four-circles.jpg",
+    "gs_0238s_sales-navigator-compass-crowd.jpg"
+   ]
+  },
+  {
+   "id": "analogue-clock",
+   "name": "Alarm clock caption",
+   "cat": "Icon",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "diandra-analogue-clock",
+   "desc": "Caption types in lower left (\"If a live conversation goes quiet, wait 24\" with 24 cyan); a dark green analogue alarm clock with roman numerals pops in bottom right; caption becomes \"wait 24 HOURS\" and the clock grows; hard cut to a chat screenshot.",
+   "layout": "Caption lower left over the laptop with soft shadow; clock about 12% of frame width bottom right.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff",
+    "clock": "#1f4a38"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "caption types in (s597 \"If a\", s598 full first line)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 1.5,
+     "what": "second line \"wait 24\" with 24 cyan, clock pops in (s599)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 2.4,
+     "what": "\"HOURS\" added and clock larger (s600)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 4.0,
+     "what": "hard cut to chat screenshot (s601)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0,
+     "what": "hand rotation speed and pop easing",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "gs_0600s_clock-24-hours-caption.jpg"
+   ]
+  },
+  {
+   "id": "outro-url",
+   "name": "Outro URL over changing page card",
+   "cat": "Screenshot",
+   "type": "motion",
+   "dur": 4.0,
+   "ui_id": "diandra-outro-url",
+   "desc": "A website screenshot card top left swaps about every second (white \"Turn your expertise into pipeline\", dark image, white \"From 0 to $1M in 3 Years\", dark teal \"Why your LinkedIn isn't working (yet)\") while cyan glowing caps DISTINCTIVA.IO stay fixed under it.",
+   "layout": "Card top left about 25% of frame width, URL directly under it.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card appears with URL (s1365)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 1,
+     "what": "card swaps to dark image (s1366)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 2,
+     "what": "swaps to white \"From 0 to $1M\" page (s1367)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 3,
+     "what": "swaps to dark teal \"Why your LinkedIn isn't working\" page (s1368-1369)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 5,
+     "what": "URL gone by s1370",
+     "conf": "measured"
+    }
+   ],
+   "refs": [
+    "bk_1367s_outro-url-distinctiva.jpg"
+   ]
+  },
+  {
+   "id": "floating-words",
+   "name": "Floating words row",
+   "cat": "Text",
+   "type": "motion",
+   "dur": 5.0,
+   "ui_id": "diandra-floating-words",
+   "desc": "White bold \"The system can read\" with cyan glowing MEANING below, then a row of three words \"buzzword | buzzword | buzzword\" with thin vertical bars enters from the left over the laptop, holds still about 4 s with a soft glow.",
+   "layout": "Caption lower left; word row lower centre.",
+   "fonts": "Helvetica-like bold sans (closest: Inter)",
+   "colours": {
+    "bg": "#071a1c",
+    "accent": "#4ecfcd",
+    "text": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "\"The system can read\" and MEANING visible (s309)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 2,
+     "what": "first word enters from the left, grey fade (s311)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 3,
+     "what": "three words with bars (s312)",
+     "conf": "measured"
+    },
+    {
+     "at_s": 3,
+     "what": "row holds still s313-316",
+     "conf": "measured"
+    },
+    {
+     "at_s": 2.5,
+     "what": "entry easing and per-word stagger",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "bk_0312s_floating-words-buzzword.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,562 @@
+{
+ "creator": "Harry Long",
+ "source_video": "niAKQyv5hZU",
+ "how_read": "Each entry is one graphic seen on screen. 'measured' means a number taken from frames or audio by script. 'seen' means read from a frame by eye. 'inferred' means a guess the frames support but do not prove. Fifteen components. Frame pairings checked by eye in step 2b; 4HcU5leyATA components were not viewed in frames and are not included.",
+ "tool_facts": {
+  "library_title": "Motion graphics library",
+  "template_count": 0,
+  "categories": {
+   "Emphasis": 6,
+   "Process": 3,
+   "UI": 7,
+   "Structure": 4,
+   "Brand": 1
+  },
+  "components_rebuilt_here": 21,
+  "components_not_rebuilt": "Everything else in the video is not yet rebuilt."
+ },
+ "graphics": [
+  {
+   "id": "glow-typed-headline",
+   "name": "Glow typed headline",
+   "cat": "Emphasis",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "harry-glow-typed-headline",
+   "desc": "White glowing headline typed letter by letter with a blue cursor.",
+   "layout": "Headline top left over a dark photo (seen at 42 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "letters appear one by one",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "cursor blinks at end",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "headline_glow_typed_laptop_photo.jpg"
+   ]
+  },
+  {
+   "id": "step-card",
+   "name": "Step card",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 2.0,
+   "ui_id": "harry-step-card",
+   "desc": "Blue \"Step N\" over a white bold title.",
+   "layout": "Centred on dark blue gradient with a faded Semrush mark top right (seen at 101 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "text blurs in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "step_card_blue_step_white_title.jpg"
+   ]
+  },
+  {
+   "id": "label-tag-top-left",
+   "name": "Label tag over article card",
+   "cat": "UI",
+   "type": "motion",
+   "dur": 2.0,
+   "ui_id": "harry-label-tag-top-left",
+   "desc": "Blue tag \"Step 2 / Prompts\" top left over an article card with a face cam circle bottom left.",
+   "layout": "Blue tag top left, white article or screen share card centre, circle face cam bottom left (seen at 420 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "tag then card blur in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "tag_top_left_article_card_face_circle.jpg"
+   ]
+  },
+  {
+   "id": "lower-third-offer",
+   "name": "Lower third offer card",
+   "cat": "Structure",
+   "type": "motion",
+   "dur": 2.0,
+   "ui_id": "harry-lower-third-offer",
+   "desc": "Dark app icon with white glow title \"7 Day Free Trial\" (second words blue) and a white line \"See if ChatGPT mentions your business\".",
+   "layout": "Lower third over face cam (seen at 87 s and 48 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "rises into place",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "lower_third_brand_trial_card.jpg",
+    "lower_third_white_glow_title.jpg"
+   ]
+  },
+  {
+   "id": "blue-wipe",
+   "name": "Pale cyan flash wipe",
+   "cat": "Structure",
+   "type": "motion",
+   "dur": 1.2,
+   "ui_id": "harry-blue-wipe",
+   "desc": "Pale cyan and blue flash that wipes the frame at the start of a step, with dark LinkedIn style letters behind.",
+   "layout": "Full frame (seen at 99 s, before Step 1).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.6,
+     "what": "wipe covers frame then reveals next card",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "cyan_flash_wipe_step_start.jpg"
+   ]
+  },
+  {
+   "id": "brand-card",
+   "name": "Brand card with glow",
+   "cat": "Brand",
+   "type": "motion",
+   "dur": 2.0,
+   "ui_id": "harry-brand-card",
+   "desc": "Large white logo word \"leadR\" with glow and a small line \"Marketing With Harry\" under it.",
+   "layout": "Centred on dark blue gradient (seen at 96 s and 676 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "blurs in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "brand_card_logo_glow.jpg"
+   ]
+  },
+  {
+   "id": "article-card-face-cam",
+   "name": "White article card beside face cam",
+   "cat": "UI",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "harry-article-card-face-cam",
+   "desc": "White rounded card with a bold title \"7. Informational queries trigger the most ghost citations\" and small body text, face cam on the right.",
+   "layout": "Card left, face cam right (seen at 320 s). Body text is a placeholder.",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "shown as one frame",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "white_article_card_beside_face_cam.jpg"
+   ]
+  },
+  {
+   "id": "circle-cam-screen-share",
+   "name": "Circle face cam on screen share",
+   "cat": "UI",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "harry-circle-cam-screen-share",
+   "desc": "Screen share card centred with a round face cam bottom left.",
+   "layout": "Centre card, circle bottom left (seen at 160 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "shown as one frame",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "screen_share_circle_face_cam.jpg"
+   ]
+  },
+  {
+   "id": "chat-popup-cards",
+   "name": "Chat popup cards",
+   "cat": "UI",
+   "type": "motion",
+   "dur": 1.4,
+   "ui_id": "harry-chat-popup-cards",
+   "desc": "Blue and white message cards pop over the face cam.",
+   "layout": "Over face cam (seen at 33 s). Wording is a placeholder.",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "cards blur in one after the other",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "chat_popup_cards_over_face_cam.jpg"
+   ]
+  },
+  {
+   "id": "crowd-glow-logos",
+   "name": "Crowd with glowing logos",
+   "cat": "Structure",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "harry-crowd-glow-logos",
+   "desc": "Dark crowd silhouettes with a row of four small glowing logo tiles.",
+   "layout": "Row centred over the crowd (seen at 24 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "shown as one frame",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "crowd_with_glowing_logos.jpg"
+   ]
+  },
+  {
+   "id": "logo-glow-headline",
+   "name": "Logo with glow headline",
+   "cat": "Emphasis",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "harry-logo-glow-headline",
+   "desc": "Round black logo with white glow and a white glowing headline under it.",
+   "layout": "Centred on dark photo (seen at 9 s). Headline text is a placeholder.",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "shown as one frame",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "logo_glow_headline_dark.jpg"
+   ]
+  },
+  {
+   "id": "highlight-label-list",
+   "name": "Highlight label with list text",
+   "cat": "UI",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "harry-highlight-label-list",
+   "desc": "Blue highlighted label \"2 ChatGPT Bot\", bold \"GPTBot\" and small grey body text.",
+   "layout": "Left side, face cam right (seen at 130 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "shown as one frame",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "highlight_label_list_card.jpg"
+   ]
+  },
+  {
+   "id": "prompt-tag-bottom-right",
+   "name": "Prompt tag bottom right",
+   "cat": "UI",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "harry-prompt-tag-bottom-right",
+   "desc": "Small black tag \"Prompt\" joined to a blue tag \"Find the Prompts You're Missing\" under a screen share.",
+   "layout": "Bottom right of a screen share (seen at 860 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "shown as one frame",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "prompt_tag_bottom_right_screen_share.jpg"
+   ]
+  },
+  {
+   "id": "typed-step-title",
+   "name": "Typed \"5 Step Process\" title",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 5.0,
+   "ui_id": "harry-typed-step-title",
+   "desc": "White bold glowing \"5 Step Process\" typed letter by letter with a blue vertical cursor bar, lower third, then held (seen, video 1, 46 to 51 s).",
+   "layout": "Lower third, bottom left, over the face cam (seen).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "text typed letter by letter with blue cursor bar",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.9,
+     "what": "fully typed",
+     "conf": "measured"
+    },
+    {
+     "at_s": 0.9,
+     "what": "held on screen to about 5 s from start",
+     "conf": "seen"
+    }
+   ],
+   "refs": [
+    "typed_step_title_mid_type.jpg"
+   ]
+  },
+  {
+   "id": "bold-caption",
+   "name": "Bold caption",
+   "cat": "Emphasis",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "harry-bold-caption",
+   "desc": "White bold glowing caption \"That is suggested to everyone\".",
+   "layout": "Lower third over dark photo (seen at 15 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "shown as one frame",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "bold_caption_lower_third.jpg"
+   ]
+  },
+  {
+   "id": "golden-hour-timer",
+   "name": "Golden hour timer",
+   "cat": "Emphasis",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "harry-golden-hour-timer",
+   "desc": "Yellow ring counting down 29:15, 15:45, 02:14 beside the text \"The golden hour after you post on LinkedIn matters more than the post itself\".",
+   "layout": "Ring left, three text lines right, dark blue starry background (seen at 29 to 33 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#fbbf24",
+    "ink": "#ffffff",
+    "highlight": "#3b91fb"
+   },
+   "animation": [
+    {
+     "at_s": 29,
+     "what": "ring drains while the time counts down, \"the post itself\" turns blue",
+     "conf": "measured"
+    }
+   ],
+   "refs": [
+    "4hcu_golden_hour_ring_timer_countdown.jpg"
+   ]
+  },
+  {
+   "id": "tip-title-card",
+   "name": "Tip title card",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 1,
+   "ui_id": "harry-tip-title-card",
+   "desc": "Blue \"Tip 2\" label, five progress dots, big white two line title \"Reply To Every Comment\" over a faint \"in\" watermark.",
+   "layout": "Centred on dark blue background with light glow at the lower left (seen at 115, 249, 374, 426 and 488 s as Tip 2, 4, 5, 6, 7).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 115,
+     "what": "title appears in place; the other tips reuse the same layout",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "4hcu_tip_title_card_dots_watermark.jpg"
+   ]
+  },
+  {
+   "id": "floating-comment-pills",
+   "name": "Floating comment pills",
+   "cat": "UI",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "harry-floating-comment-pills",
+   "desc": "White rounded comment cards with small avatar and name (Sophie Carter, Hannah Cole, Daniel Reyes, Tom Whitfield) floating around the face cam.",
+   "layout": "Pills on both sides of a centred face cam (seen at 10 to 13 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 10,
+     "what": "pills slide in around the speaker",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "4hcu_floating_comment_pills_over_face_cam.jpg"
+   ]
+  },
+  {
+   "id": "numbered-checklist",
+   "name": "Numbered checklist",
+   "cat": "Structure",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "harry-numbered-checklist",
+   "desc": "Blue title \"The checklist\" above seven numbered white lines, from \"Add the first comment\" to \"Distribute your post\".",
+   "layout": "Left panel on dark blue, face cam on the right (seen at 600 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 600,
+     "what": "lines listed one under another",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "4hcu_numbered_checklist_left_panel_face_right.jpg"
+   ]
+  },
+  {
+   "id": "big-stat-bars",
+   "name": "Big stat with bars",
+   "cat": "Emphasis",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "harry-big-stat-bars",
+   "desc": "LinkedIn logo tile, large \"1.2 million\" with \"million\" in blue, rising blue bars behind it and a small white caption below.",
+   "layout": "Centred stat on dark blue (seen at 2 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 2,
+     "what": "bars rise behind the number",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "4hcu_big_stat_bars_linkedin_logo.jpg"
+   ]
+  },
+  {
+   "id": "highlight-word-caption",
+   "name": "Highlight word caption",
+   "cat": "Emphasis",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "harry-highlight-word-caption",
+   "desc": "Large white bold caption \"Link in the description\" with one word in blue.",
+   "layout": "Lower third over the grey room face cam with dartboard (seen at 369 and 652 s).",
+   "fonts": "Inter-like bold sans (inferred, closest match)",
+   "colours": {
+    "accent": "#3b91fb",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 369,
+     "what": "shown as one frame",
+     "conf": "measured"
+    }
+   ],
+   "refs": [
+    "4hcu_caption_white_blue_word_grey_room.jpg"
+   ]
+  }
+ ]
+}

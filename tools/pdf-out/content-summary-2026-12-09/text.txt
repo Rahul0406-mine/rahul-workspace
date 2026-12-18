@@ -1,0 +1,409 @@
+Content creation: what we did, what we found, how to repeat it
+Written 2026-12-09 for Rahul. Covers all content work of this day: founder profile, Taplio checks, post analysis, visual library, X and Substack
+library, creator list, and the first read of six personal branding videos (section 8). Evidence labels: measured = counted in our logs; belief = my
+reading, not tested. Nothing has been published yet, so no result below is a result of posting.
+
+
+  Summary in six lines.
+     1. We built a founder customer profile from belief (182 jobs, 437 pains, 409 gains, four segments), then went looking for
+        public evidence on three platforms.
+     2. We logged 1,162 LinkedIn posts, 1,076 X Articles and 1,948 Substack posts, all raw with links, plus 532 creators.
+     3. Across all three platforms the winners carry one concrete claim with a number, a named tool or a real result. Generic
+        tip lists lose. measured
+     4. Audience size explains most of the difference in likes; wording explains little. We cannot copy reach, only structure.
+        measured
+     5. Evidence on losing clients, capacity and selling without the founder is thin on every platform. New buyers is the only
+        well covered pain. measured
+     6. The method is ready to repeat. The strategy is untested until the first posts have results, and one risk stands: the
+        research serves founders, while the goal is a job (section 6).
+
+
+
+1. Steps we took and what happened
+
+ #      Step                                            What happened
+
+ 1      Wrote the founder customer profile with the     182 jobs, 437 pains, 409 gains, graded for a founder with 10 or more clients; 46
+        Value Proposition Design method                 important jobs ranked. All from belief.
+
+ 2      Grouped pains by underlying problem, built      Segments: not enough new buyers; selling stops without the founder; cannot take
+        four segments with their own value maps         more clients; losing clients about as fast as winning them. Which first: not decided.
+
+ 3      Asked Taplio blind (3 rounds), then ran 24      Taplio gave thin founder evidence. Strict filter (founder, own business, paying clients,
+        viral searches                                  growth stuck): 0 posts. Relaxed: 5 posts, 4 from one author. 524 posts logged.
+
+ 4      Ran 32 lead magnet searches                     410 posts. Main pattern: small accounts give away a bundle of Claude agents or
+                                                        skills and ask for a comment to get it.
+
+ 5      Analysed the 934 posts by fixed text rules      Followers explain most of the gap. Tags barely separate hit from miss. The biggest
+        (hook, context, problem, solution)              hits are one concrete story or result.
+
+ 6      Logged the 228 most viral posts in any          Leadership, career and news posts, not free offers. One creator is 35 percent of the
+        niche (30 broad queries)                        set.
+
+ 7      Built the visual library downloader             One post at a time with random gaps. 133 of 228 viral posts processed so far, run
+        (grab.py)                                       still going; the list for GTM posts has not started.
+
+ 8      Researched how X and Substack rank              X: public ranking code and reported studies. Substack: platform statements and
+        posts and who to read                           writer reports. Mostly self-reported, weighed below code and platform posts.
+
+ 9      Mapped X and Substack to the four               1,076 X Articles, 160 Substack articles from segment queries, 1,788 top posts from
+        segments, then built the library                150 Substack publications; 54 full articles extracted, 40 measured.
+
+ 10     Fixed the search tool order                     Tavily and TinyFish first, Exa last (decision 271). Orca tab isolation proven for X; the
+                                                        picture run must pause while X runs.
+
+ 11     Merged the earlier GTM creator lists with       532 creators, tagged by platform, segment and purpose; 17 appear in both old and
+        creators from the logs                          new sources.
+
+
+2. Top results and analysis
+
+ #       Finding                                                                                                                Evidence
+
+ 1       Audience beats wording. The top third of posts by likes per follower had a median of 2,100 followers; the              measured, 934
+         bottom third 75,000. Every tag looked important until followers were held equal; then no tag moved more                posts
+         than 10 points.
+ 2       The hit is a specific thing. Reading the nine biggest same-creator gaps: the hit is one person's named             measured, 9 pairs
+         result, a real job, a named handbook with its contents, or one buyer scene. The weaker post from the same          read by hand
+         person is a generic tip list.
+
+ 3       Inside one creator, three habits repeat: a number in the first line, a short first line, a named tool. Naming      measured, 95
+         the buyer's problem did worse than the same creator's other posts.                                                 creator pairs, 26
+                                                                                                                            tags tested so
+                                                                                                                            about one false hit
+                                                                                                                            expected
+
+ 4       Free giveaways from small accounts get 300 to 990 comments (comments 4 to 8 times likes), so part of               measured, 8 of
+         that is people commenting a word to get the file.                                                                  195 small-account
+                                                                                                                            posts
+
+ 5       The most viral posts are not our niche. Announcements by famous leaders, leadership stories, personal              measured, 228
+         low points. Only 29 percent mention sales, marketing or GTM. Reach there is mostly the author's audience.          posts, 63 authors
+
+ 6       On X, people save rather than share. Bookmarks run 10 to 40 times reposts on the biggest Articles.                 measured, 1,076
+         Winners promise an outcome with a number ("I Made My Client $3M Using Claude Code", 23,379                         Articles
+         bookmarks).
+
+ 7       Pain coverage is uneven. New buyers: strong on X. Selling without the founder and capacity: some                   measured; gap
+         Substack. Losing clients: nothing with traction on X; best Substack hit (256 likes) is a therapist writing about   may mean small
+         clients, not agency retention.                                                                                     audience,
+                                                                                                                            untested
+
+ 8       Founder evidence is thin on LinkedIn too. Taplio would not rank problems and said posts rarely show a              measured
+         founder has 10 or more clients.
+
+ 9       No failure set exists. Taplio, X search and Substack rankings only show posts with traction. We can                limit
+         describe winners; we cannot say what loses.
+
+
+3. Article analysis: my reading of how top articles are built
+Measured on 40 extracted X Articles and Substack posts (29 X, 11 Substack), then read closely on four. The reading is my
+interpretation; the structure counts are rough because the text includes page chrome.
+
+ Part                      What the winners do                                                                              Evidence
+
+ Opening                   A concrete claim, not a topic: a number, a position or a confession. Examples: "I run an         all 40 openings
+                           agency that does $40k a month. No employees." "I fired my marketing agency two months            read
+                           ago." Often followed by a run of short "No ..." lines.
+
+ Headings                  Used heavily (median 14 on X, 11 on Substack) and each names the thing: "The Weapons             measured
+                           Check", "The Email That Took Me to San Francisco". The belief that top pieces have no
+                           visible sections is wrong.
+
+ Order                     Payoff first, then the steps or numbered losses that explain it. Pattern seen: result claim,     belief, 4 articles
+                           four named stages in working order, gated offer, short close. Or: common mistakes,               read closely
+                           counterintuitive claim, one personal win, a template with a number, one closing line.
+
+ Length and voice          About 2,600 words, 20 to 26 words per paragraph, 14 per sentence; "you" 2.4 to 3.0 times         measured
+                           per 100 words, "I" or "we" about 1.2.
+
+ Gate                      Comment or follow to get the rest appears in the top B2B X Article, the same trick as the        1 top article, not a
+                           LinkedIn giveaway.                                                                               rate
+
+ Substack difference       Reference and scenario pieces are rewarded ("Simple Math to Set Up a Sales Team", 636            belief, 11 articles
+                           likes: scenario opening, one concept per section, glossary). Usefulness as a reference
+                           counts more than story.
+
+ My idea                   Every winner answers "what do I get and can I trust it" in the first lines (a number, a named    belief
+                           stage, a read time), then spends the rest proving it with a real case. For Rahul the claim
+                           must come from something he actually did, labelled as a demonstration where it is one.
+
+
+4. Numbers only
+
+ Data collected
+
+ Item                                                Count                   Source and limit
+ Founder jobs, pains, gains                         182, 437, 409           belief, not tested with founders
+
+ Important jobs ranked                              46                      belief
+
+ Taplio posts (niche)                               934                     524 viral search (24 queries) plus 410 lead magnet (32
+                                                                            searches)
+
+ Most viral posts, any niche                        228                     900 slots, 63 authors; Justin Welsh 79 posts
+
+ Viral post likes                                   2,000 to 30,000         median 3,100; comments about 9 percent of likes
+
+ X Articles logged                                  1,076                   612 authors; minimum 30 likes
+
+ Substack segment articles                          160                     14 queries on Tavily
+
+ Substack top posts                                 1,788                   149 of 150 publications returned posts
+
+ Full articles extracted                            54                      first analysis measured 40
+
+ Creators listed                                    532                     82 earlier only, 17 both, 433 logs only
+
+ Creators per segment (a search returned them)      81, 79, 55, 49          losing clients, capacity, selling stops, new buyers; overlap
+                                                                            allowed
+
+ Measured results
+
+ Measure                                                       Value                         Limit
+
+ Median followers, top third versus bottom third of posts      2,100 versus 75,000           by likes per follower
+
+ Largest tag gap with followers held equal                     10 points                     under about 8 is noise at 307 posts per side
+
+ Numbers as proof: hit versus miss                             49 versus 38 percent          borderline
+
+ Comment-gated giveaways among small-account posts             8 of 195                      about 4 percent
+
+ Small giveaway posts: followers, comments                     1k to 5k, 300 to 990          comments partly gate-driven
+
+ Viral posts mentioning sales, marketing or GTM                29 percent                    word match; niche sets 59 to 77 percent
+
+ Top X Article views, bookmarks                                450 million, 1.4 million      not B2B; outlier
+
+ Best B2B X Article bookmarks                                  23,379                        "I Made My Client $3M Using Claude Code"
+
+ Bookmarks to reposts, biggest Articles                        10 to 40 times
+
+ Median article length, X and Substack                         2,619 and 2,526 words         page chrome included
+
+ Best Substack on-pain hits                                    636, 283, 256 likes           selling, capacity, losing clients
+
+ Platform mechanics (reported by others or read from public code; not tested by us)
+
+ Item                                                          Value                         Source tier
+
+ X ranking weights, defaults in public code                    reply 5.0, like 0.5, repost   official code; the file says they may change
+                                                               1.0, copy-link share 20.0
+
+ X Articles views versus author's usual post                   about 2 times                 reported, 15,798 posts, 553 creators;
+                                                                                             engagement rate 0.7 percent
+
+ Breakouts that were X Articles                                19 of 58                      reported, 63 accounts that reached 10,000
+                                                                                             followers
+
+ Substack subscriptions from the app versus                    3 million versus 2 million    official, October 2024
+ Recommendations (one month)
+
+ Substack Notes per day and new subscribers per month          1 a day: 20 to 50; 3 a        reported, four writers
+                                                               day: 150 or more
+
+ Job side: employer descriptions that ask for application      9 of 113                      36 more show broader wording; Taplio
+ material                                                                                    Research, 2026-12-06
+
+
+5. Working strategy for LinkedIn, X and Substack (my view, from belief and the numbers
+above)
+The goal that governs all of it: get hired as a GTM Engineer. Content is proof of work. The founder segments are the topic
+source and the test audience, not the aim.
+ Platform       Role                             What to publish                                                    What to record
+
+ LinkedIn       Main channel. Most evidence,     Short post built on one real thing Rahul did: a named              Likes, comments, saves,
+                and where employers and          result or a demonstration labelled as one, a number or             profile visits, replies or
+                founders both sit.               named tool in the first line, proof in the body. A free asset      messages from the target
+                                                 only if it exists and is good. A comment gate is allowed           roles, followers gained
+                                                 once, understood as inflating comments.
+
+ X              Save-worthy reference.           One long Article of about 2,500 words with an outcome              Views, bookmarks,
+                Bookmarks mark winners.          and number in the title, descriptive headings, payoff first,       bookmark to view ratio,
+                                                 a copyable list. Mirror the same piece to LinkedIn as a            reposts
+                                                 short post. Replies on others' posts matter more than
+                                                 threads (one discovery slot per thread).
+
+ Substack       Slow, owned archive. Rewards     The same case study as a reference article for the selling         Likes, restacks, comments,
+                reference and scenario pieces.   and capacity pains, where some evidence exists. Notes              subscribers; saves are not
+                                                 one to three a day only if time allows (reported, weak             public
+                                                 evidence).
+
+Order I recommend: LinkedIn first, then the X Article and the Substack piece from the same case study. One piece of work
+becomes three formats, so the cost is one build. belief
+
+
+6. My diagnosis
+1. The method is ahead of the proof. We have many analysis notes and no post. The first real test is worth more than
+   another analysis. belief
+2. Aim mismatch risk. The founder segment work serves founders as buyers. The job hunt needs employers to see proof of
+   work. Only 9 of 113 retained job descriptions ask for application material, and 36 more show wording about showing work.
+   The segments are a good topic source but an unverified audience. count measured, reading is belief
+3. Followers dominate. With few followers, the only controllable parts are specificity and proof. Copying a famous post will
+   not copy its reach.
+4. Gaps may be low demand, not opportunity. No traction on losing clients and capacity could mean founders talk about
+   them elsewhere, or the audience is small. Untested.
+5. Evidence is only on winners. No failure set, so every pattern is a description, not a cause.
+6. Tags are crude. Word rules, not hand checked. A hand tag of about 60 posts and 60 articles is the cheapest way to firm
+   up section 2.
+7. Tooling is fragile. X collection needs the single active browser tab, so it stops the LinkedIn picture run. Plan runs in turns.
+
+
+7. Reverse engineering: steps to repeat the method and the same quality of result
+We cannot reverse-engineer a success because none has happened yet. What can be repeated is how we found what
+works. Each step names its action, output and check.
+
+ #   Step                       Do this                                                                          Output and check
+
+ 1   State the audience and     Write one sentence: who, what they want, scope. Grade jobs, pains and            Profile file; nothing left
+     job                        gains with the Value Proposition Design scales, every item marked                unmarked
+                                belief.
+
+ 2   Cut into segments          Group pains by underlying problem; one segment per problem; rank                 Segment list; each pain sits in
+                                jobs per segment.                                                                one place
+
+ 3   Write the search list      Per segment: 6 to 10 phrases in the buyer's own words, plus about 30             Query file; written before any
+                                broad topic phrases for the viral set.                                           search
+
+ 4   Log, never summarise       Run each query on the allowed tools in order (Tavily, TinyFish, then             Raw folder plus index; every
+                                Exa). Save the raw page, query, date and link.                                   row has a link
+
+ 5   Collect three layers per   (a) segment pains, (b) lead magnet and giveaway forms, (c) the most              Three logs; counts per layer
+     platform                   viral posts in any niche. Keep layers in separate folders.                       reported
+
+ 6   Aggregate by author        Posts, best and median reactions, followers, queries hit. Remove                 Author table; top author's
+                                duplicates by link.                                                              share reported (one was 35
+                                                                                                                 percent)
+
+ 7   Control for audience       Compare within follower bands and within the same creator (best post             Pair table; gaps under noise
+                                against weakest).                                                                are called noise
+ 8     Tag with fixed rules,      Write the word rules before looking at results; rewrite only after reading   Tag table; rules and sample
+       then by hand               actual text, and say so. Hand tag a sample of about 60.                      size stated
+
+ 9     Read the biggest gaps      Read the nine to twenty largest same-creator gaps in full and describe       Short reading, marked as
+                                  what the hit has that the miss lacks.                                        reading, not count
+
+ 10    Extract and measure        Save full text of the top articles; measure length, paragraph and            Structure table; page chrome
+       articles                   sentence length, headings, openings; read four in full for order.            noted
+
+ 11    Build the creator list     Merge earlier lists by name; add new creators only through a stated          Creator data file; passed
+                                  reach test per platform; keep the evidence tier; leave unsourced             counts match
+                                  handles blank.
+
+ 12    Write the test post from   One concrete result or scene, a number or named tool in the first line,      Draft; every claim traceable to
+       a real story               proof in the body, labelled demonstration where it is one. Rahul dictates    something Rahul did
+                                  the rough version; Claude adds sentences between his.
+
+ 13    Publish and record         Rahul sends. Record likes, comments, saves, replies, profile visits and      One result row per post
+                                  messages at 24 hours and 7 days.
+
+ 14    Compare with               Write the expected result before publishing. After five posts compare.       Decision note; one rule
+       prediction                 Change one rule, keep the rest.                                              changed
+
+ 15    Reach check                Find where the target buyers or hiring managers actually read: look at       Reach note; closes the biggest
+                                  the followings of ten of them, or ask ten. Adjust the platform order.        open gap
+
+ 16    Re-run when the world      Repeat steps 4 to 10 on new data every few months; platform weights          Dated analysis note
+       changes                    and trends change.
+
+
+8. Personal branding videos: what they say and what Rahul follows
+Rahul named personal branding as the next topic and gave six YouTube videos (Caleb Ralston full course, Alex Hormozi,
+Matt Gray twice, Joanna Wiebe, Dan Koe). Five transcripts are read; Matt Gray's 15 minute video is blocked by a rate limit
+and not read yet. Every claim is the speaker's own account of success, so it is belief for Rahul until tested. Full note:
+Brain/MACHINE/knowledge/research/brand-videos-what-they-say-2026-12-09.md; transcripts in
+Work/content-creation/brand-library/.
+Where they agree: credibility comes first (a body of work shown in public); brand is repeated pairing of you with one thing;
+the story is your own and includes failures; content builds trust before anything is sold; few platforms, one in focus. Where
+they differ: Wiebe and Ralston say own one niche early, Koe says skip niche and bio at first; Hormozi puts depth of
+accomplishment above volume, Ralston says post a lot early.
+
+ #     Strategy mentioned                                  Who                      Follow?         Why, for Rahul
+
+ 1     Have credibility first; with no accomplishment,     Hormozi, Koe,            Now             Rahul's gap is no clients. The builds,
+       document a large volume of work                     Ralston                                  company studies and analyses are the
+                                                                                                    work to show; labelled as demonstration,
+                                                                                                    never as client results.
+
+ 2     Pair yourself repeatedly with one thing             Hormozi, Ralston,        Now             One named idea, for example proof of
+                                                           Wiebe                                    work for GTM engineering. Exact line to
+                                                                                                    be decided.
+
+ 3     Decide what you refuse to be associated with        Ralston                  Now             No fake client results, no income claims,
+                                                                                                    no guru talk. Cheap and fast.
+
+ 4     Brand journey: outcome, known for, do, learn        Ralston                  Now             Outcome is hired as a GTM Engineer; the
+                                                                                                    chain gives the first week's work.
+
+ 5     Brand story: catalyst, core truth, proof            Ralston                  Now             Needs Rahul's answers in his own words.
+
+ 6,    Own story with turning points; share failures       Ralston, Koe, Wiebe      Now             The Secfix agent run (a third of tokens
+ 7     and lessons                                                                                  wasted on tooling bugs) is a true failure
+                                                                                                    story with numbers.
+
+ 8,    Study 20 to 30 high performing posts, copy          Koe, Ralston             Now             Data already held: 934 Taplio posts, 228
+ 9     structure; hook, problem, journey, lesson, call                                              viral posts, 1,076 X Articles, 532 creators.
+       to action                                                                                    Same as the hand tagging step.
+
+ 10,   Post often early; two or three platforms with       Ralston, Wiebe           Now             LinkedIn in focus, X second. Volume
+ 11,   one in focus; written posts that need no                                                     capped by the 50 hour week. Drafts only;
+ 12    explanation                                                                                  Rahul sends.
+ 14    Start narrow on one topic                        Ralston, Wiebe (Koe   Now           Hiring managers need a clear label.
+                                                        disagrees)
+
+ 17,   Stories over how-to; say who you advocate for;   Wiebe, Koe            Now           Cheap, fits the viral structure already
+ 18,   begin posts from a pain or desire                                                    found.
+ 23
+
+ 13    Name your method                                 Wiebe                 Now, after    Naming something not yet built is an
+                                                                              one build     overclaim.
+
+ 31    The product must fulfil the promise              Hormozi               Now, as a     Every claim is backed by a visible build or
+                                                                              rule          a labelled hypothetical.
+
+ 15,   Answer objections; listen to what early          Ralston               Later         Needs first posts. Conversion here means
+ 16,   audience praises; track off platform                                                 a reply or interview.
+ 25    conversions
+
+ 20,   Visual packaging; tribe language and rituals;    Wiebe, Koe, Ralston   Later         Needs a following. Polarising can read as
+ 21,   polarise on purpose                                                                  risk to hiring managers.
+ 22
+
+ 24,   Short and long video; collaborations; public     Ralston, Hormozi      Later         No video skill tested yet; needs reach
+ 26,   high stakes moments                                                                  first.
+ 27
+
+ 19    Alter ego to get past fear of being seen         Wiebe                 Optional      Rahul's call.
+
+ 29,   Monetise (products, services, community, ads);   Koe, Ralston          Skip          The goal is a job; one person, no team.
+ 30    team and hiring
+
+ 32    Wait five years, do not quit                     Hormozi, Koe          Conflict      The end of 2026 deadline means a hiring
+                                                                                            signal in months, not a five year loop.
+
+Order to follow: (1) story and positioning: Rahul answers catalyst, core truth and proof, I turn them into one pairing line and
+a refuse list; (2) hand tag about 60 posts and pick 3 to 5 structures; (3) draft and post from real builds, LinkedIn first; (4) after
+the first posts, objections, feedback and tracking.
+Gap: no video shows a person with no clients and no reach building a brand toward a job; all five are founders or creators
+selling to customers, and none describes hiring managers as the audience. Next source step: creators who started small,
+from the creator list.
+
+
+9. My summary and next move
+
+  We know what winning posts look like on three platforms and why audience size makes copying hard. We do not know
+  what loses, whether founders with ten or more clients read these platforms, or whether the founder topics help get Rahul
+  hired. The honest state: strong method, untested strategy, zero posts. The branding videos add a clear order: story and
+  pairing line first, then structures, then posts (section 8).
+  Next move I recommend: hand tag about 60 posts and articles (cheap, firms up section 2), run the reach check (step
+  15, closes the audience question), and in parallel have Rahul dictate one real story for the first LinkedIn post (step 12).
+  Drafts only; Rahul sends. The Taplio trial ends 2026-12-12, so any further Taplio pull must happen before then.
+
+Sources: Brain/MACHINE/knowledge/taplio-post-analysis.md, founder-taplio-verification.md, gtm-lead-magnets-
+taplio.md, research/x-substack-article-analysis-2026-12-09.md, research/x-substack-linkedin-comparison-2026-
+12-09.md, research/x-substack-segment-map-2026-12-09.md, research/x-and-substack-algorithm-and-reading-2026-
+12-09.md, creator-list-2026-12-09.md, founder-segments.md, research/brand-videos-what-they-say-2026-12-09.md,
+and the handoff for the job description counts.
+

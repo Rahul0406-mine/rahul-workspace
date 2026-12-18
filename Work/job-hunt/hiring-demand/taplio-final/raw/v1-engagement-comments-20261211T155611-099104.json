@@ -1,0 +1,135 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7467693758310977536)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "can't buy taste  \ud83d\ude05 \n",
+   "commenter": {
+    "name": "Solange Levy",
+    "headline": "Majors Sales Leader at Clay | former investor",
+    "linkedin_url": "https://www.linkedin.com/in/solangelevy",
+    "urn": "ACoAAAsvt3MBursG-JLvh5F70AnsdA0CZtPqmhs"
+   },
+   "posted_at": "2026-06-02T21:48:55.023Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7467654532513169409)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "thought this was a post from https://www.linkedin.com/company/javascript-developer/ \ud83d\ude00 (It would work well there)",
+   "commenter": {
+    "name": "Simon Hewins",
+    "headline": "Finance / Fintech / Blockchain / Crypto ITSM Technology Manager.",
+    "linkedin_url": "https://www.linkedin.com/in/simonhewins",
+    "urn": "ACoAAAHUN2oBvMDEjZJ6Sv8UWkHONY8Ct7AjZqw"
+   },
+   "posted_at": "2026-06-02T19:13:02.864Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7467629108349472768)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "non-engineer perspective -- this makes me weep a little in the inside.",
+   "commenter": {
+    "name": "Joseph L.",
+    "headline": "Lifecycle Systems Architect | Helping consumer brands launch without waiting on engineering | ex-OpenTable, eHarmony, Vimeo",
+    "linkedin_url": "https://www.linkedin.com/in/emailjlee",
+    "urn": "ACoAAAF2rqMBLlw-sRJAwm9ut19L8tHfJJd1QxU"
+   },
+   "posted_at": "2026-06-02T17:32:01.271Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7467620480988889088)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "Agree Nico, feels like a lot of folks forgot how clean one-liners are for basic stuff",
+   "commenter": {
+    "name": "S. Can Tima\u011fur",
+    "headline": "Founder @Allbound OS | Building AI-Native GTM Systems",
+    "linkedin_url": "https://www.linkedin.com/in/cantimagur",
+    "urn": "ACoAABoiKJgBb23gZNJ2TZrw_il8wEVU30YxTVc"
+   },
+   "posted_at": "2026-06-02T16:57:44.347Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7467607457968795648)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "it's wild how fast the default became \"just throw a model at it\" \n\ni get the instinct - especially with all the VC money behind any tool that says \"AI\" - but sometimes you're just reading the first character of a string",
+   "commenter": {
+    "name": "Yannic Schwock",
+    "headline": "Founded @sending.ac to stop cold-emailers from having to rebuild again & again.",
+    "linkedin_url": "https://www.linkedin.com/in/itsyannic",
+    "urn": "ACoAACmtfKYBw-SYwkTrRTOCNM8NnC8rW-BRUKI"
+   },
+   "posted_at": "2026-06-02T16:05:59.418Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7467596498277687296)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "Every new technology creates a phase where people apply it to everything before learning where it belongs.",
+   "commenter": {
+    "name": "Malik Muzamil",
+    "headline": "Growing Executive & Leadership Coaches Into Profitable Brands on LinkedIn | Done-for-You Profile, Content & Outreach |",
+    "linkedin_url": "https://www.linkedin.com/in/malikmuzamilai",
+    "urn": "ACoAAE0SBPoBkOL3pnI-a7u3L46XjIXCUjEhAfI"
+   },
+   "posted_at": "2026-06-02T15:22:26.423Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7467573962177380352)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "We're innovating in reverse now  \ud83e\udd21 ",
+   "commenter": {
+    "name": "John Joyce",
+    "headline": "Stop losing deals to a muddy message and broken plumbing | B2B Marketing & Sales Systems | Founder @ Brijr.io",
+    "linkedin_url": "https://www.linkedin.com/in/johnfjoyce",
+    "urn": "ACoAAADlPOgBZMPW8GRmgEBCTprLRO9AvpGyQ9c"
+   },
+   "posted_at": "2026-06-02T13:52:53.399Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7467565771632631810)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "architecture bloat kills performance",
+   "commenter": {
+    "name": "Yonathan Levy",
+    "headline": "Strong brands don\u2019t pitch",
+    "linkedin_url": "https://www.linkedin.com/in/yonathan-levy",
+    "urn": "ACoAADFsKccB0gJPu-pBEcfD2hQ2nHfHPQYTwSk"
+   },
+   "posted_at": "2026-06-02T13:20:20.621Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7467565229166505985)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "It was supposed to make it easier \ud83e\udd37\ud83c\udffb\u200d\u2642\ufe0f",
+   "commenter": {
+    "name": "Noam Nisand",
+    "headline": "content is the new sales",
+    "linkedin_url": "https://www.linkedin.com/in/noam-nisand",
+    "urn": "ACoAAC0JhlEB0nmgbxVYxAcgQbc_2t1pF6EkDVs"
+   },
+   "posted_at": "2026-06-02T13:18:11.287Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_MzzEB2LUKc",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

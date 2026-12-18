@@ -1,0 +1,107 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7437198245380030466,7437210868133720064)",
+   "post_urn": "urn:li:activity:7437198245380030466",
+   "text": "send the link \ud83d\udc40 ",
+   "commenter": {
+    "name": "Nicholas Chan",
+    "headline": "Marketing @ DataLane, writing about how to sell to SMBs",
+    "linkedin_url": "https://www.linkedin.com/in/nickchan60",
+    "urn": "ACoAABRnOccBxdIhyDWR7pYJT6L5_YyG-iDNTuc"
+   },
+   "posted_at": "2026-03-10T19:00:47.660Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7437198245380030466,7437210269744824320)",
+   "post_urn": "urn:li:activity:7437198245380030466",
+   "text": "Excited for the event! Thanks for the invite, Jai \ud83e\udee1 ",
+   "commenter": {
+    "name": "Young-Ghee 'YG' Hong",
+    "headline": "Applied AI @ Owner.com",
+    "linkedin_url": "https://www.linkedin.com/in/youngghee",
+    "urn": "ACoAACcKKnkBLSoxQCAB7jb1JZOupiJMO0WOtWk"
+   },
+   "posted_at": "2026-03-10T18:58:24.993Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7437198245380030466,7437210264569044992)",
+   "post_urn": "urn:li:activity:7437198245380030466",
+   "text": "Great lineup!",
+   "commenter": {
+    "name": "Kyle Norton",
+    "headline": "CRO at Lassie",
+    "linkedin_url": "https://www.linkedin.com/in/kylecnorton",
+    "urn": "ACoAAADzrZwBmdabG3CSsLfKINTFUDl-89L3DYg"
+   },
+   "posted_at": "2026-03-10T18:58:23.759Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7437198245380030466,7437208935801131009)",
+   "post_urn": "urn:li:activity:7437198245380030466",
+   "text": "How does a guy RSVP to this? ",
+   "commenter": {
+    "name": "Michael Slawson",
+    "headline": "Forward-deployed GTM implementation and systems, as a service",
+    "linkedin_url": "https://www.linkedin.com/in/michael-slawson",
+    "urn": "ACoAAAT4B1QBzhw7HNty2r4Rn8r6oU4vyjMdPus"
+   },
+   "posted_at": "2026-03-10T18:53:06.956Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7437198245380030466,7437207520646946816)",
+   "post_urn": "urn:li:activity:7437198245380030466",
+   "text": "Looking forward to this one! Will be great hanging",
+   "commenter": {
+    "name": "\ud83c\udfcdbenyamin \u200e",
+    "headline": "GTM Engineering for value creation and exit readiness",
+    "linkedin_url": "https://www.linkedin.com/in/benyaminholley",
+    "urn": "ACoAAC0BbREB37-eKXJI2LPvIDkUzhQFqZdgLrM"
+   },
+   "posted_at": "2026-03-10T18:47:29.557Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7437198245380030466,7437204007955349504)",
+   "post_urn": "urn:li:activity:7437198245380030466",
+   "text": "\ud83d\ude80 ",
+   "commenter": {
+    "name": "Ben Gusberg",
+    "headline": "AI for Partnerships, Events & Warm Intros | Co-founder, Cape | ex-Professor, ex-Stanford, Harvard",
+    "linkedin_url": "https://www.linkedin.com/in/bengusberg",
+    "urn": "ACoAABBQ4_0B7h_Lvnu514cKayu_g4iXL8o7nlk"
+   },
+   "posted_at": "2026-03-10T18:33:32.066Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7437198245380030466,7437198333364027392)",
+   "post_urn": "urn:li:activity:7437198245380030466",
+   "text": "Link to RSVP: https://luma.com/ycfvnrlq",
+   "commenter": {
+    "name": "Jai Toor",
+    "headline": "Co-Founder @ Deepline - GTM infrastructure for Coding Agents | Data + Growth | Ex-Uber, Capchase",
+    "linkedin_url": "https://www.linkedin.com/in/jai-toor",
+    "urn": "ACoAAAMmMRQBRf507GpdlmSCvHhjJ6jLv4EWHNs"
+   },
+   "posted_at": "2026-03-10T18:10:59.138Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_z6rhxUGxgY",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

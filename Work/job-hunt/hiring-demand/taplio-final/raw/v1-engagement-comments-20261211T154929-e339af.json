@@ -1,0 +1,51 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7447249393860247552,7447261844676755456)",
+   "post_urn": "urn:li:activity:7447249393860247552",
+   "text": "CFBR",
+   "commenter": {
+    "name": "Souvik Bera",
+    "headline": "GTM Engineer | Building Outbound and Workflow Automation Systems for B2B Companies | Clay \u2726 Hubspot \u2726 Claude Code & n8n",
+    "linkedin_url": "https://www.linkedin.com/in/souvikberaofficial",
+    "urn": "ACoAADlWtjYB1w9KEYrxaKnjfnCOBDsSTtonepc"
+   },
+   "posted_at": "2026-04-07T12:39:47.206Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7447249393860247552,7447256495471239168)",
+   "post_urn": "urn:li:activity:7447249393860247552",
+   "text": "reach++",
+   "commenter": {
+    "name": "Fatima Tahir",
+    "headline": "GTM Engineer | I build outbound systems: data, enrichment, cold email & deliverability | Clay, Claude Code, API automation",
+    "linkedin_url": "https://www.linkedin.com/in/fatima-badar-pk",
+    "urn": "ACoAAFQFMUoBfEwCCF1LucGz8RG787yn4eS8Eqg"
+   },
+   "posted_at": "2026-04-07T12:18:31.856Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7447249393860247552,7447254824066293761)",
+   "post_urn": "urn:li:activity:7447249393860247552",
+   "text": "Happy belated birthday, No\u00ebmie! May it be a truly joyful and rewarding year for you!",
+   "commenter": {
+    "name": "Marina Hramkova",
+    "headline": "Senior Marketing Operations Manager | GTM & Partnerships | Deep-Tech & B2B SaaS | Coach | ex-Canva",
+    "linkedin_url": "https://www.linkedin.com/in/marinahramkova",
+    "urn": "ACoAAAZLonsB8b3nQIqkskpi2r73qq2Yp7pOjCE"
+   },
+   "posted_at": "2026-04-07T12:11:53.362Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_XRsUDvfCN4",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

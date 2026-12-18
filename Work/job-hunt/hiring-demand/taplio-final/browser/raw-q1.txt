@@ -1,0 +1,1331 @@
+page: 8e9a2b05-8fb4-4513-a4f0-76910c3a90e2
+Explore | Viral posts | Taplio — https://app.taplio.com/viral-posts?tab=explore
+- generic
+  - generic
+    - generic
+      - button "Open the menu" [ref=e6]
+      - heading "Posts that match your profile and interests" [level=1, ref=e7]
+    - button "Adjust AI" [ref=e8]
+      - StaticText "Adjust AI"
+    - radiogroup
+      - LabelText [ref=e9] clickable [cursor:pointer]
+        - radio "For you" [checked=false, ref=e12]
+        - generic "For you"
+          - StaticText "For you"
+      - LabelText [ref=e10] clickable [cursor:pointer]
+        - radio "Explore more" [checked=true, ref=e13]
+        - generic "Explore more"
+          - StaticText "Explore more"
+      - LabelText [ref=e11] clickable [cursor:pointer]
+        - radio "Saved posts" [checked=false, ref=e14]
+        - generic "Saved posts"
+          - StaticText "Saved posts"
+    - generic
+      - textbox [ref=e22]: recruiter hiring a GTM Engineer for a client
+        - StaticText "recruiter hiring a GTM Engineer for a client"
+      - button "Clear search" [ref=e24]
+    - button "1 Published on" [expanded=false, ref=e16]
+      - StaticText "1"
+      - paragraph
+        - StaticText "Published on"
+    - button "Content" [expanded=false, ref=e17]
+      - paragraph
+        - StaticText "Content"
+    - button "Creator" [expanded=false, ref=e18]
+      - paragraph
+        - StaticText "Creator"
+    - button "Keywords" [expanded=false, ref=e19]
+      - paragraph
+        - StaticText "Keywords"
+    - LabelText [ref=e20] clickable [cursor:pointer, onclick]
+      - checkbox "Exact match" [checked=false, ref=e23]
+      - paragraph
+        - StaticText "Exact match"
+    - paragraph
+      - StaticText "Sort by"
+    - button "Most relevant" [expanded=false, ref=e21]
+      - paragraph
+        - StaticText "Most relevant"
+    - generic [ref=e25] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e115]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e116]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "1mo" [ref=e117]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e118] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e361]
+      - button "Sales" [ref=e119]
+      - button "Automation" [ref=e120]
+      - button "B2B" [ref=e121]
+      - paragraph
+        - StaticText "Everyone's hiring a GTM Engineer.\n(few know where the role is going)\nHere's the full story:\n\nWhat a GTM Engineer does:\n→ Builds the system that finds buyers\n→ Reaches them and books the meetings\n→ Mixes sales, ops and engineering\n\n2021: the title appears\n→ Scale AI posts a \"GTM Engineer\" job\n→ Almost nobody knows what it means yet\n\n2023: it becomes a real job\n→ Clayy turns the title into a role\n→ It mixes sales calls and data work\n\n2024: the first team\n→ Nine GTM Engineers at Clayy\n\n2025: everyone starts hiring\n→ Under 10 job posts a month to about 45\n\n2026: interest peaks\n→ Searches for it hit an all-time high\n\n2027: where it's going\n→ The role moves into the customer\n→ GTM Engineers work inside client teams\n\nThat's how we work at Arrel.ai\nOur GTM engineers sit inside your team.\n\n--\nFollow Nil Rasmussensen for more on GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "116"
+      - paragraph
+        - StaticText "65 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "4 reposts"
+    - button "Save" [expanded=false, ref=e26]
+      - StaticText "Save"
+    - button "Remix" [ref=e27]
+      - StaticText "Remix"
+    - generic [ref=e28] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e122]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e123]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "1w" [ref=e124]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e125] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e362]
+      - button "Hiring" [ref=e126]
+      - button "AI" [ref=e127]
+      - button "Automation" [ref=e128]
+      - button "Engineering" [ref=e129]
+      - paragraph
+        - StaticText "We're hiring a GTM Engineer.\n(show us what you built, not your CV)\nHere's what we actually look for:\n\n1. Ownership\n→ Walks us through a build, end to end\n→ Problem, build, result, with numbers\n\n2. Data Judgment\n→ Tests a source on a sample first\n→ Doesn't default to one provider\n\n3. Debugging\n→ Knows what broke and how they found out\n→ Shows the fix they shipped\n\n4. Discovery\n→ Asks how the process works first\n→ Then picks what to automate\n\n5. Measurement\n→ Ties every workflow to pipeline\n→ Knows which number moved\n\n6. Proof of Work\n→ Shares a repo or a workflow\n→ Explains one decision in it\n\nJoin us at Arrel.ai:\n→ Remote-friendly, team in Barcelona\n→ 1-3 years in GTM, RevOps or engineering\n→ Show us a build: a note or a Loom\n\nLink in the comments.\n\nP.S. What would you ask a GTM Engineer?\n\n--\nFollow Nil Rasmussen for more on GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "146"
+      - paragraph
+        - StaticText "82 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "2 reposts"
+    - button "Save" [expanded=false, ref=e29]
+      - StaticText "Save"
+    - button "Remix" [ref=e30]
+      - StaticText "Remix"
+    - generic [ref=e31] clickable [cursor:pointer, onclick]
+      - button "Michel Lieben 🧠" [ref=e130]
+        - image "Michel Lieben 🧠"
+          - StaticText "M�"
+      - button "Michel Lieben 🧠" [ref=e131]
+        - paragraph
+          - StaticText "Michel Lieben 🧠"
+      - link "2d" [ref=e132]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "80.4k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Advertising Services"
+      - generic [ref=e133] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e363]
+      - button "Hiring" [ref=e134]
+      - button "Sales" [ref=e135]
+      - button "Marketing" [ref=e136]
+      - button "Automation" [ref=e137]
+      - button "Entrepreneurship" [ref=e138]
+      - paragraph
+        - StaticText "POV: you're hiring for a GTM engineer for 2027\n⠀\nSteal this, whether you're searching for one or applying.\n⠀\nFor context, my GTM agency has ramped up > 35 GTM engineers, arguably more than Clay, the company that created the role. Maybe a handful of companies/agencies have hired more.\n⠀\n…and I believe agency GTM engineers are the closest to the field and the most creative out there. Several of the ones I’ve hired in the past now run their own successful GTM agencies.\n⠀\nIn-house, you sell 1-3 products to one ICP. You learn it once, then you go deep.\n⠀\nAt ColdIQ, we've had 320+ clients across 30+ industries… from recruiting firms to GTM tech and construction software.\n⠀\nEvery new client is a new ICP to crack, and a new playbook to build from scratch. Who to target, what to say, what to offer…\n⠀\nThat's why Clay made a huge bet on agencies. And it's one of the big reasons they're now valued at $7.1B, one of the best GTM tech stories of the last few years.\n⠀\nSo I broke down everything you need to know about the role in the cheat sheet below:\n⠀\n- What to look for: requirements and skills\n- What they own: the workflows they build\n- How to learn the role, for free\n- The stack to run it: ColdIQ: 40+ data sources, unlimited data | Mailpool: inboxes/deliverability | Instantly: email sending | Expandi: multichannel outreach | Claude Code: orchestration.\n⠀\nI'm also giving away everything we use internally for free (see visual below):\n⠀\n- Our entire hiring test, built from 200+ interviews\n- Our copywriting brain, built from 1000s of campaigns\n- 16 hours of video on Grok Bot and Claude Code for GTM, turned into a knowledge base\n- 12 of the best GTM workflows, explained step by step: from building your ICP to ABM orchestration\n⠀\n♻️ Repost this for someone hiring a GTM engineer"
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "212"
+      - paragraph
+        - StaticText "163 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "10 reposts"
+    - button "Save" [expanded=false, ref=e32]
+      - StaticText "Save"
+    - button "Remix" [ref=e33]
+      - StaticText "Remix"
+    - generic [ref=e34] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e139]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e140]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "1mo" [ref=e141]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e142] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e364]
+      - button "Sales" [ref=e143]
+      - button "Marketing" [ref=e144]
+      - button "AI" [ref=e145]
+      - button "Automation" [ref=e146]
+      - button "B2B" [ref=e147]
+      - paragraph
+        - StaticText "Hiring a GTM Engineer? Hand them this.\n(a pipeline from first signal to closed won)\nHere's the full breakdown:\n\n→ Signals\nWebsite visits, job changes, hiring spikes, funding, intent.\n\nTools: RB2B, Crunchbase, Bombora, G2\n\n→ Identify\nMatch company, find person, dedupe against CRM.\n\nTools: Bitscale, Ocean.io, Apollo.io, HubSpot\n\n→ Enrich\nWaterfall: work email, verify, mobile, account research.\n\nTools: Findymail, Prospeo, ZeroBounce, Linkup\n\n→ Score\nFit plus intent, one score per account.\n\nTools: Bitscale, Ocean.io, RB2B, Bombora\n\n→ Route\nTier A gets a human.\nTier B gets automation + personal touch.\nTier C gets nurture at scale.\n\nTools: Nooks, Aircall, Instantly.ai, lemlist\n\n→ Respond\nAI triages every reply:\nInterested, objection, not now, no reply.\n\nTools: Slack, HubSpot, Claude\n\n→ Book\nMeeting booked, or back to signals for a re-score.\n\nTools: Calendly, Chili Piper, Fireflies.ai\n\n→ Pipeline\nDiscovery, demo, proposal, signature. Closed won.\n\nTools: Loom, PandaDoc, Docusign\n\n--\nFollow Nil Rasmussen for more on GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "478"
+      - paragraph
+        - StaticText "85 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "76 reposts"
+    - button "Save" [expanded=false, ref=e35]
+      - StaticText "Save"
+    - button "Remix" [ref=e36]
+      - StaticText "Remix"
+    - generic [ref=e37] clickable [cursor:pointer, onclick]
+      - button "Soheil Saeidmehr" [ref=e148]
+        - image "Soheil Saeidmehr"
+          - StaticText "SS"
+      - button "Soheil Saeidmehr" [ref=e149]
+        - paragraph
+          - StaticText "Soheil Saeidmehr"
+      - link "2mo" [ref=e150]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "16.1k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e151] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e365]
+      - button "Sales" [ref=e152]
+      - button "Marketing" [ref=e153]
+      - button "Strategy" [ref=e154]
+      - paragraph
+        - StaticText "If I built a GTM team from scratch today, I would hire 4 people. \n\nHere is each seat and the tools it runs:\n\nWe've hired more than 30 GTM engineers at ColdIQ.\n\nSo I have strong opinions on the scope of work for each seat!\n\n1. GTM Strategist\nThey run the account and know the market better than anyone on the call.\nThey also lead the other three and read the results every week.\nClaap, Claude Code and Slack.\n\n2. GTM Engineer\nThey own every campaign end to end, from the list to the launch.\nThat includes the copy and the QA, so I would never hire a separate copywriter.\nColdIQ MCP, Instantly.ai and lemlist. Apollo.io and Prospeo plug in through the MCP.\n\n3. Deliverability Lead\nThis is the technical seat. They keep the inboxes healthy and every tool running.\nThey also build the support mechanisms around it and pick up the admin work.\nOn the email infra side, they mostly spend time in Hypertide.io.\n\n4. RevOps\nThey build every workflow behind the scenes, so the tools actually talk to each other.\nThey use a plethora of technical tools like Claude Code, n8n and folk CRM.\n\nThere is no SDR seat on this team, and that was on purpose!\nThe GTM engineer and Claude Code cover that work now.\n\nHowever, if you need someone to do cold calling for you, you can still rely on SDRs who work with GTM Engineers to maximize their conversion.\n\n-----\nWhich seat would you hire first?"
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "90"
+      - paragraph
+        - StaticText "46 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "4 reposts"
+    - button "Save" [expanded=false, ref=e38]
+      - StaticText "Save"
+    - button "Remix" [ref=e39]
+      - StaticText "Remix"
+    - generic [ref=e40] clickable [cursor:pointer, onclick]
+      - button "Jeremy Shackett" [ref=e155]
+        - image "Jeremy Shackett"
+          - StaticText "JS"
+      - button "Jeremy Shackett" [ref=e156]
+        - paragraph
+          - StaticText "Jeremy Shackett"
+      - link "1w" [ref=e157]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "5.9k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Software Development"
+      - generic [ref=e158] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e366]
+      - button "Startup Life" [ref=e159]
+      - button "Sales" [ref=e160]
+      - button "Marketing" [ref=e161]
+      - button "Hiring" [ref=e162]
+      - button "AI" [ref=e163]
+      - paragraph
+        - StaticText "Startup GTM job postings translated to English:\n\nSales = Sales\nGTM = Sales\nHead of GTM = 50% sales, 50% founder\n\"$300k OTE, uncapped commissions\" = great dental insurance\n\"We're looking for an Enterprise rep to help us move upmarket\" = Our biggest customer is JimBob's Auto Repair but investors told us our ACVs are too low\n\"We're looking for a full-cycle AE with a true hunter mentality\" = Outbound isn't working\n\"We're going after a $5 Trillion TAM\" = We're outsourcing difficult positioning decisions to our ICs\n\"We have achieved PMF\" = We spend $3 in acquisition for every $1 in revenue\n\"Work hard play hard\" = We can't ask, but we hope you have a substance use problem\n\"We're the AI-Enabled All-In-One Platform for XYZ\" = We raised too much money in 2021\n\"We're the [intelligence/decision/data/orchestration] layer for [segment]\" = We sniff our own farts"
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "232"
+      - paragraph
+        - StaticText "15 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e41]
+      - StaticText "Save"
+    - button "Remix" [ref=e42]
+      - StaticText "Remix"
+    - generic [ref=e43] clickable [cursor:pointer, onclick]
+      - button "Jan Rasmussen" [ref=e164]
+        - image "Jan Rasmussen"
+      - button "Jan Rasmussen" [ref=e165]
+        - paragraph
+          - StaticText "Jan Rasmussen"
+      - link "1w" [ref=e166]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "14.2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e167] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e367]
+      - button "AI" [ref=e168]
+      - button "Automation" [ref=e169]
+      - button "Sales" [ref=e170]
+      - button "Marketing" [ref=e171]
+      - button "Productivity" [ref=e172]
+      - paragraph
+        - StaticText "AI agents are taking over GTM.\n(your next hires won't be people)\nHere's the new GTM org chart:\n\nEveryone's waiting for AI to replace GTM teams.\n\nWe're watching something else happen at Arrel:\nThe team stays, the junior work leaves.\n\nLists, research, first drafts, CRM updates.\nAll agents now.\n\nHow we structure it:\n\n1. GTM Engineer\n→ Atlas /orchestrate runs the stack\n→ Scout /tam-builder, Pulse /signal-watch\n→ Bitscale, Claude Code, Windmill\n\n2. Content Engineer\n→ Muse /content-plan runs the week\n→ Quill /post-writer, Ariel /beautiful-design\n→ Taplio, Notion, Figma\n\n3. RevOps Engineer\n→ Ledger /crm-hygiene keeps the CRM clean\n→ Sync /crm-sync, Gauge /pipe-report\n→ HubSpot, Windmill\n\n4. Senior SDR\n→ Relay /multi-thread runs the plays\n→ Ink /first-lines, Strand /li-sequence\n→ HeyReach, Mailpool, Instantly\n\n5. SDR\n→ Dial /call-prep preps every call\n→ Sift /reply-triage, Flare /lead-router\n→ Aircall, HubSpot\n\n6. Account Executive\n→ Vega /deal-desk runs every open deal\n→ Nova /demo-brief, Forge /biz-case\n→ Gong, PandaDoc\n\nHeadcount stays flat, but output keeps growing.\n\nA new play's edge now lasts months, so...\nthe team that ships agents fastest compounds.\n\nThe best hire in 2027 is someone who runs agents well.\nThe 4th SDR can wait lol.\n\nP.S. How do agents play a part in your GTM team?\n--\nFollow Jan Rasmussen to see learn about agentic GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "174"
+      - paragraph
+        - StaticText "89 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e44]
+      - StaticText "Save"
+    - button "Remix" [ref=e45]
+      - StaticText "Remix"
+    - generic [ref=e46] clickable [cursor:pointer, onclick]
+      - button "Dima Bilous" [ref=e173]
+        - image "Dima Bilous"
+          - StaticText "DB"
+      - button "Dima Bilous" [ref=e174]
+        - paragraph
+          - StaticText "Dima Bilous"
+      - link "1mo" [ref=e175]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "9.2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "IT Services and IT Consulting"
+      - generic [ref=e176] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e368]
+      - button "AI" [ref=e177]
+      - button "Sales" [ref=e178]
+      - button "Marketing" [ref=e179]
+      - button "Automation" [ref=e180]
+      - button "Strategy" [ref=e181]
+      - paragraph
+        - StaticText "GTM engineering 2.0 just dropped...\n\nMeet Anfloy, your in-house AI GTM engine.\n\nGTM 1.0 was GTM engineering on rented tools:\n→ a new tool for every problem\n→ initiatives running from a dozen different places\n→ the same AI slop in every inbox\n\nAnd the calendar still empty :)\n\nGTM 2.0 runs on one GTM-wide context layer + in-house only.\n\nOne brain across sales, marketing and growth. It knows your market, your buyers and the exact message that gets them on a call + it's self-learning:\n\n→ every reply, call and booked meeting feeds back into the brain\n→ it re-ranks the next best play for every rep, every day\n→ winning messages get reused, losing ones get cut\n\nOn top of it, the engine:\n→ starts with a strategy and an architecture built only for you\n→ runs signal-based outbound, content, LinkedIn and phone from the same brain\n\nBuilt in-house. It scales with you, it learns every week, and it's yours.\n\nP.S. Do you believe in scaling in-house revenue infra? 🍀"
+      - paragraph
+        - StaticText "...more"
+      - generic [ref=e182] clickable [cursor:pointer, onclick]
+        - Video
+          - group "buffering"
+            - generic
+          - generic
+            - button "play" [ref=e393]
+            - generic
+              - button "mute" [disabled, ref=e399]
+            - button "enter full screen" [disabled, ref=e394]
+            - button "show more media controls" [ref=e395]
+          - slider "video time scrubber" [ref=e391]: 0
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "298"
+      - paragraph
+        - StaticText "90 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e47]
+      - StaticText "Save"
+    - button "Remix" [ref=e48]
+      - StaticText "Remix"
+    - generic [ref=e49] clickable [cursor:pointer, onclick]
+      - button "Jan Rasmussen" [ref=e183]
+        - image "Jan Rasmussen"
+      - button "Jan Rasmussen" [ref=e184]
+        - paragraph
+          - StaticText "Jan Rasmussen"
+      - link "1mo" [ref=e185]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "14.2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e186] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e369]
+      - button "Sales" [ref=e187]
+      - button "B2B" [ref=e188]
+      - button "Automation" [ref=e189]
+      - button "Analytics" [ref=e190]
+      - paragraph
+        - StaticText "GTM Engineer: expectation vs reality.\n(calm on top, paddling underneath)\nHere's what the job actually is:\n\nWhat people think it is:\n→ Builds tables: a spreadsheet with an AI column\n→ Sends emails: a sequence and a prayer\n\nWhat it actually is, in 7 kicks:\n\n1️⃣ ICP with the founder\n→ Start from your last 20 closed-won deals\n→ Find what they share: size, trigger, tech, who signed\n→ Write down who you won't sell to - it matters as much\n→ Tier the accounts: A gets research, C gets a template\n\n2️⃣ Clean data\n→ Waterfall 2-3 providers. One alone misses ~30%\n→ Verify every email before it sends. Bounces stay <2%\n→ Match every contact to the right account\n→ Re-check = 90 days. B2B data decays ~2% a month\n\n3️⃣ Signals wired\n→ Site visits, new hires, funding, job posts\n→ Competitor engagers tracked\n→ Every signal lands on an account, not in a tab\n→ Act within 48 hours or it's just trivia\n\n4️⃣ Email that lands\n→ Send from secondary domains, never your main one\n→ 2-3 mailboxes per domain, ~20-30 emails a day max\n→ Warm up for 2-3 weeks before the first send\n→ Keep spam complaints under 0.3%\n→ @Mailpool runs the domains and mailboxes\n\n5️⃣ CRM that's true\n→ One owner per account, one stage per deal\n→ Dedupe on domain, never on company name\n→ Every touch logs itself in @HubSpot\n→ If reps fix it by hand, it's already broken\n\n6️⃣ Fast routing\n→ Positive replies hit Slack in under 5 minutes\n→ Route by tier and territory, not round-robin\n→ Out-of-office and referrals get re-queued\n→ Wait an hour and the meeting rate can halve\n\n7️⃣ Reporting\n→ One weekly view: sent, replied, booked, pipeline\n→ Cut by segment and signal, not campaign name\n→ Pause anything under 1% replies after 500 sends\n→ Move the volume to what books meetings\n\nAnyone can build a table.\nThe job is keeping the engine running underneath.\n\nUse it for your first GTME hire.\n--\nFollow Jan Rasmussen to learn about GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "122"
+      - paragraph
+        - StaticText "65 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "5 reposts"
+    - button "Save" [expanded=false, ref=e50]
+      - StaticText "Save"
+    - button "Remix" [ref=e51]
+      - StaticText "Remix"
+    - generic [ref=e52] clickable [cursor:pointer, onclick]
+      - button "Kenny Damian" [ref=e191]
+        - image "Kenny Damian"
+          - StaticText "KD"
+      - button "Kenny Damian" [ref=e192]
+        - paragraph
+          - StaticText "Kenny Damian"
+      - link "3d" [ref=e193]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "15.4k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e194] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e370]
+      - button "AI" [ref=e195]
+      - button "Sales" [ref=e196]
+      - button "B2B" [ref=e197]
+      - button "Automation" [ref=e198]
+      - button "Analytics" [ref=e199]
+      - paragraph
+        - StaticText "In September, Clay raised its Series D. Then it put $1M into scholarships to train new GTM engineers.\n⠀\nThe demand behind it is real.\n⠀\n2 years ago I worked in fashion, with no tech background. Today we build these systems at Frontal AI for B2B teams every day.\n⠀\nSo what are companies actually buying when they want a GTM engineer?\n⠀\nHere's how we map the skills, and the part AI already runs 👇\n⠀\n1️⃣ WHERE THE PREMIUM GOES\n⠀\nDesigning the system everything else runs on.\n→ Agent workflows, CRM data models, scoring, routing\n→ Get one rule wrong here and it repeats in every run\n⠀\n2️⃣ WHERE EXPERIENCE PAYS\n⠀\nKnowing who to reach, why now, and who to leave out.\n→ ICP filters, signals, buying committees, messaging\n→ This is the part that comes from knowing your buyer\n⠀\n3️⃣ THE SKILL BECOMES RUNNING THE TOOL\n⠀\nClay tables, enrichment waterfalls, APIs, scraping, sequences.\n→ You set the logic, the tool does the work\n→ Still needed, but no longer the hard part\n⠀\n4️⃣ AI DOES IT END TO END\n⠀\nCRM data entry, list building, account research, reports.\n→ An agent can run these start to finish\n→ The work moves to checking what comes out\n⠀\nWe checked 100 rows of an AI-scored fit list and 27 were wrong. So a person still reads the list before anyone gets an email.\n⠀\nAI keeps taking more of the bottom half, and fast.\n⠀\nThe gap is the system between your data and your revenue. That's the GTM engineer's job."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "71"
+      - paragraph
+        - StaticText "59 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "2 reposts"
+    - button "Save" [expanded=false, ref=e53]
+      - StaticText "Save"
+    - button "Remix" [ref=e54]
+      - StaticText "Remix"
+    - generic [ref=e55] clickable [cursor:pointer, onclick]
+      - button "Louis Van Wyk" [ref=e200]
+        - image "Louis Van Wyk"
+          - StaticText "LW"
+      - button "Louis Van Wyk" [ref=e201]
+        - paragraph
+          - StaticText "Louis Van Wyk"
+      - link "2mo" [ref=e202]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6.1k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Advertising Services"
+      - generic [ref=e203] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e371]
+      - button "Hiring" [ref=e204]
+      - button "Sales" [ref=e205]
+      - button "Cold Outreach" [ref=e206]
+      - paragraph
+        - StaticText "Most hiring posts treat GTM engineer and SDR like the same seat with a fancier title.\n\nThey are not.\n\nIf that is not who you hired, you hired an SDR.\n\nGTM engineer:\n- Owns list quality\n- Owns signals\n- Owns the send system\n- Owns what happens after the first reply\n\nSDR:\n- Gets a list\n- Gets a script\n- Books the meeting\n- Hopes the calendar fills\n\nBoth jobs matter.\nThey are not the same job.\n\nIf you hired for meetings only, say that.\nIf you hired for the system, hire for the system.\n\nColdIQ sits in the second camp.\n\nWhich one did you actually hire for?\n\nColdIQ Apollo.io Prospeo.io FullEnrich PredictLeads TheirStack BuiltWith Exa n8n Clay Instantly.ai lemlist heyreach.io HubSpot Nooks Calendly Claap Slack"
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "209"
+      - paragraph
+        - StaticText "41 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "13 reposts"
+    - button "Save" [expanded=false, ref=e56]
+      - StaticText "Save"
+    - button "Remix" [ref=e57]
+      - StaticText "Remix"
+    - generic [ref=e58] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e207]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e208]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "2mo" [ref=e209]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "4.7k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e210] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e372]
+      - button "Sales" [ref=e211]
+      - button "B2B" [ref=e212]
+      - button "Automation" [ref=e213]
+      - button "Analytics" [ref=e214]
+      - paragraph
+        - StaticText "GTME postings grew 5,205% in <2 years.\n(SDRs are still booking the meetings though)\nHere’s what each one does all week:\n\n☎️  SDR → Conversations & Conversion\nThe job is people.\nA list goes in, conversations come out.\n\n→ Cold call blocks\n→ Objections handled live\n→ Discovery & qualification\n→ Video + voice-note prospecting\n→ Multithreading into the account\n→ Chasing no-shows and rebooking them\n\nWorks in Gong, Aircall, lemlist, LinkedIn.\n\n💻  GTM Engineer → Systems & Scale\nThe job is systems.\nData goes in, pipeline comes out, no dial needed.\n\n→ TAM mapping & tiering\n→ Waterfall enrichment\n→ Signal infrastructure\n→ Email infra & deliverability\n→ AI account research\n→ Evergreen workflows that run after launch\n\nWorks in Clay, Apollo.io, Instantly.ai, Trigify.io.\n\n🤝 The middle → Pipeline & Messaging\n\n→ Keeping the TAM clean in the CRM\n→ Deciding which signals get worked first\n→ A/B testing the message\n→ Handling replies\n→ Feeding what closes back into the ICP\n\nIt lives in HubSpot, Salesforce or Attio.\nAnd it’s where the handoff holds or breaks.\n\nThe usual mistake isn’t hiring the wrong one.\nIt’s hiring one and leaving the middle to nobody.\n\nThe SDR thinks the data is the engineer’s problem.\nThe engineer thinks the replies are the SDR’s.\nMeanwhile the CRM fills with leads nobody’s working.\n\nSave this for your next sales hire.\n--\nFollow Nil Rasmussen for more."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "49"
+      - paragraph
+        - StaticText "21 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "3 reposts"
+    - button "Save" [expanded=false, ref=e59]
+      - StaticText "Save"
+    - button "Remix" [ref=e60]
+      - StaticText "Remix"
+    - generic [ref=e61] clickable [cursor:pointer, onclick]
+      - button "🧠 Vika Guseva" [ref=e215]
+        - image "🧠 Vika Guseva"
+          - StaticText "�G"
+      - button "🧠 Vika Guseva" [ref=e216]
+        - paragraph
+          - StaticText "🧠 Vika Guseva"
+      - link "2mo" [ref=e217]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "IT Services and IT Consulting"
+      - generic [ref=e218] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e373]
+      - button "Hiring" [ref=e219]
+      - button "Automation" [ref=e220]
+      - button "AI" [ref=e221]
+      - button "Sales" [ref=e222]
+      - button "Engineering" [ref=e223]
+      - paragraph
+        - StaticText "Two companies can both be hiring a “GTM Engineer.”\n\n🔁 COMPANY A: AUTOMATE THE WORKFLOW\n↳ Enrichment, routing, outbound\n\n🛠️ COMPANY B: BUILD THE SYSTEM\n↳ Code, APIs, AI agents, production monitoring\n\nSame title. Completely different job.\n\nI recently took a fresh look at current GTM Engineer roles, and the same ingredients kept appearing:\n\nCRM · Enrichment · Automation · APIs · AI\n\nWhat is not becoming standardized is ownership.\n\n⟡ 𝗪𝗼𝗿𝗸𝗳𝗹𝗼𝘄 𝗼𝗽𝗲𝗿𝗮𝘁𝗼𝗿: 𝗧𝗵𝗲 𝗷𝗼𝗯 𝘀𝘁𝗮𝗿𝘁𝘀 𝗶𝗻𝘀𝗶𝗱𝗲 𝘁𝗵𝗲 𝘁𝗼𝗼𝗹𝘀\n\n↳ What shows up: CRM, enrichment, routing and outbound automation\n↳ What they own: configuring and improving individual workflows\n↳ The risk: activity increases, but nobody owns how the full system works\n\n⟡ 𝗦𝘆𝘀𝘁𝗲𝗺𝘀 𝗶𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗼𝗿: 𝗧𝗵𝗲 𝗷𝗼𝗯 𝘀𝘁𝗮𝗿𝘁𝘀 𝗯𝗲𝘁𝘄𝗲𝗲𝗻 𝘁𝗵𝗲 𝘁𝗼𝗼𝗹𝘀\n\n↳ What shows up: APIs, data flows, orchestration and CRM integration\n↳ What they own: moving context and decisions across the revenue system\n↳ The risk: the workflow succeeds in one function but breaks at the handoff\n\n⟡ 𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 𝗯𝘂𝗶𝗹𝗱𝗲𝗿: 𝗧𝗵𝗲 𝗷𝗼𝗯 𝘀𝘁𝗮𝗿𝘁𝘀 𝘄𝗵𝗲𝗿𝗲 𝗮𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻 𝗯𝗲𝗰𝗼𝗺𝗲𝘀 𝗶𝗻𝗳𝗿𝗮𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲\n\n↳ What shows up: code, APIs, AI agents, monitoring and production systems\n↳ What they own: reliability when automated decisions affect the pipeline\n↳ The risk: business-critical infrastructure is treated like another experiment\n\nNone of these mandates is inherently wrong. The problem is treating them as interchangeable.\n\nThat creates unclear hiring briefs, mismatched salary expectations and candidates being assessed for skills they were never hired to use.\n\nCompanies are standardizing the title faster than they are standardizing the job.\n\nBefore hiring a GTM Engineer, decide what you actually need them to engineer.\n\n📊 FULL REPORT: Mandates, skills, salaries and hiring patterns\nhttps://lnkd.in/e87bKp35"
+      - paragraph
+        - StaticText "...more"
+      - generic [ref=e224] clickable [cursor:pointer, onclick]
+        - Video
+          - group "buffering"
+            - generic
+          - generic
+            - button "play" [ref=e396]
+            - generic
+              - button "mute" [disabled, ref=e400]
+            - button "enter full screen" [disabled, ref=e397]
+            - button "show more media controls" [ref=e398]
+          - slider "video time scrubber" [ref=e392]: 0
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "99"
+      - paragraph
+        - StaticText "13 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "1 reposts"
+    - button "Save" [expanded=false, ref=e62]
+      - StaticText "Save"
+    - button "Remix" [ref=e63]
+      - StaticText "Remix"
+    - generic [ref=e64] clickable [cursor:pointer, onclick]
+      - button "Jan Rasmussen" [ref=e225]
+        - image "Jan Rasmussen"
+      - button "Jan Rasmussen" [ref=e226]
+        - paragraph
+          - StaticText "Jan Rasmussen"
+      - link "2w" [ref=e227]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "14.2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e228] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e374]
+      - button "AI" [ref=e229]
+      - button "Automation" [ref=e230]
+      - button "Sales" [ref=e231]
+      - button "Marketing" [ref=e232]
+      - button "B2B" [ref=e233]
+      - paragraph
+        - StaticText "AI agents are your newest GTM hire.\n(they still need you to manage)\nHere’s how to run them, in 9 steps:\n\n1. Anatomy of an Agent\n→ The model thinks, tools act, context knows\n→ A trigger starts it, a human gate checks it\n\n2. 4 Triggers\n→ Prompt, signal, schedule, event\n→ Signals Jungler.ai andRB2B, events from Luma\n\n3. The Agent Stack\n→ Build: Claude Code, Windmill\n→ Memory: Notion, GitHub, Supabase\n→ Data: AI Ark, @Bitscale\n\n4. The Full Workflow\n→ 10 steps, from signal to booked meeting\n→ Research with Exa andFirecrawl\n→ You approve in Slack\n→ Then it sends with Instantly, HeyReach\n\n5. 16 Agent Workflows\n→ Find: TAM builds, signal triage\n→ Reach: first lines, reply sorting\n→ Convert: follow-ups, meeting prep\n→ Run: CRM clean-up, churn alerts\n\n6. Agent vs Human\n→ Agents run research, drafts, CRM updates\n→ Humans own the ICP, relationships and closing\n\n7. Guardrails\n→ Approval gates, suppression lists, caps\n→ Logs, plus a test set before going live\n\n8. How to Fix a Bad Agent\n→ Made-up facts: ground it in research\n→ Generic copy: feed it your ICP + wins\n\n9. A Day of Agents (example)\n→ 06:00 signals, 10:00 drafts, 18:00 report\n\nAgents do the repetitive work.\nHumans make the calls that matter.\n\nP.S. Which workflow would you hand over first?\n--\nFollow Jan Rasmussen for more GTM tips."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "82"
+      - paragraph
+        - StaticText "46 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e65]
+      - StaticText "Save"
+    - button "Remix" [ref=e66]
+      - StaticText "Remix"
+    - generic [ref=e67] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e234]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e235]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "2mo" [ref=e236]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e237] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e375]
+      - button "Sales" [ref=e238]
+      - button "Automation" [ref=e239]
+      - button "Productivity" [ref=e240]
+      - button "AI" [ref=e241]
+      - paragraph
+        - StaticText "Go-to-market roles are up 300% in a year.\n(Half of hires won't last 6 months)\nWhat the job asks of you in 2026:\n\n→ Intent detection: who is researching your category right now\n(Common Room by Zoom, Vector 👻, G2)\n\n→ Buying committees: champion, budget owner and blocker\n(Clay, Sales Nav)\n\n→ Champion tracking: past buyers who change jobs become pipeline\n(UserGems 💎, Champify)\n\n→ CRM hygiene: duplicates merged, fields filled, owners right\n(HubSpot, Clearbit)\n\n→ Webhooks and APIs: every tool talks to the others in real time\n(Make, Postman)\n\n→ Speed to lead: inbound answered before the buyer opens a new tab\n(Chili Piper, RevenueHero)\n\n→ Agent workflows: research, write and QA, each step its own agent\n(Claude Code, n8n, Lindy)\n\n→ Reply handling: every reply sorted, tagged and answered\n(Instantly.ai, EmailBison, Slack)\n\n→ Forecasting: today's pipeline, next quarter's revenue\n(Clari, Google Sheets)\n\n→ Meeting booking: calendars that fill themselves from replies\n(Cal.com, Calendly)\n\n→ Account research: a one-page brief before every first call\n(Exa, Perplexity)\n\n→ Personalization at scale: a thousand first lines, every one of them true (Twain, Lavender 💜🔮)\n\n→ Product usage signals: usage spikes flag who is ready to expand\n(PostHog, Mixpanel)\n\n→ Territory planning: markets split so every rep owns a fair patch\n(Salesforce, ZoomInfo)\n\n→ Multi-touch attribution: which touches actually created the deal\n(HubSpot, Fibbler)\n\nP.S. Tag the GTM engineer who ticks the most boxes.\n--\nFollow Nil Rasmussen for more GTM insights."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "108"
+      - paragraph
+        - StaticText "39 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "3 reposts"
+    - button "Save" [expanded=false, ref=e68]
+      - StaticText "Save"
+    - button "Remix" [ref=e69]
+      - StaticText "Remix"
+    - generic [ref=e70] clickable [cursor:pointer, onclick]
+      - button "Jan Rasmussen" [ref=e242]
+        - image "Jan Rasmussen"
+      - button "Jan Rasmussen" [ref=e243]
+        - paragraph
+          - StaticText "Jan Rasmussen"
+      - link "4d" [ref=e244]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "14.2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e245] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e376]
+      - button "AI" [ref=e246]
+      - button "Automation" [ref=e247]
+      - button "Sales" [ref=e248]
+      - button "Productivity" [ref=e249]
+      - paragraph
+        - StaticText "GTM ran on 18 apps in 2021.\n(in 2026 it runs from 1 agent)\nHere's what changed, in 7 shifts:\n\n1. Lists\n→ 2021: exported once, refreshed every quarter\n→ 2026: accounts that hire, raise or switch tools (Jungler.ai)\n\n2. ICP\n→ 2021: industry + headcount, nothing else\n→ 2026: every account scored on fit data (Bitscale)\n\n3. Research\n→ 2021: 10 tabs open per prospect\n→ 2026: CC reads the site, posts and jobs\n\n4. Data\n→ 2021: one database, stale emails, high bounces\n→ 2026: waterfall enrichment, AI Ark →ColdIQ\n\n5. Sequences\n→ 2021: 8 steps, same template, 50 a day\n→ 2026: 2 steps, a relevant first line, sent across many inboxes (Mailpool, sending.ac)\n\n6. Team\n→ 2021: SDR per seat, more pipeline means more hires\n→ 2026: 1 GTM Engineer, more pipeline = better systems\n\n7. Pricing\n→ 2021: billed per seat, a license for every rep\n→ 2026: billed per run, pay for credits, not seats\n\nIn 2021, 18 apps waited for you to do the work.\nIn 2026, 1 agent does it and reports back.\n\nThe 2026 side is what we build @ Arrel.\n\nP.S. Which of the 18 is still on your phone?\n--\nFollow Jan Rasmussen to learn about GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "87"
+      - paragraph
+        - StaticText "46 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e71]
+      - StaticText "Save"
+    - button "Remix" [ref=e72]
+      - StaticText "Remix"
+    - generic [ref=e73] clickable [cursor:pointer, onclick]
+      - button "Darrell Clack" [ref=e250]
+        - image "Darrell Clack"
+          - StaticText "DC"
+      - button "Darrell Clack" [ref=e251]
+        - paragraph
+          - StaticText "Darrell Clack"
+      - link "1mo" [ref=e252]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "76.2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Aviation and Aerospace Component Manufacturing"
+      - generic [ref=e253] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e377]
+      - button "Hiring" [ref=e254]
+      - button "Cold Outreach" [ref=e255]
+      - button "Automation" [ref=e256]
+      - paragraph
+        - StaticText "How do you recruit someone who has absolutely no reason to leave?\n\n\n\nEngineers, technicians and project managers can spend years working on niche products and systems. Many earn great money, work on meaningful projects and see the impact of what they do.\n\nOne project rolls into another, keeping them interested and challenged.\nAnd honestly, why would they leave? 😅\n\nI spend more time speaking with people who aren't actively looking for work than those who are.\n\nAnd finding them is only half the challenge.\n\nYou need to understand the aircraft, products and projects they're working on, and how that experience translates to what your business needs. Job titles and certifications only tell you so much.\n\nRecruiters already juggle enough. Another tab, another login, another task to remember.\n\nThe best tools fit into your workflow and keep things moving.\n\nI've talked about fillmore by Metaview before, but their latest case studies have really impressed me, like this one for a Supply Chain Manager hire.\n\n🔥 27 days to offer. 54% outreach reply rate.\n\nWow. Those are some impressive numbers for a technical search.\n\nfillmore handles sourcing, personalized outreach, follow-ups and booking screens while recruiters guide the process.\n\nIf you're recruiting hard-to-find talent, fillmore is well worth a look. Link in the comments.\n\n#MetaviewPartner"
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "62"
+      - paragraph
+        - StaticText "20 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e74]
+      - StaticText "Save"
+    - button "Remix" [ref=e75]
+      - StaticText "Remix"
+    - generic [ref=e76] clickable [cursor:pointer, onclick]
+      - button "Petra Hajal" [ref=e257]
+        - image "Petra Hajal"
+      - button "Petra Hajal" [ref=e258]
+        - paragraph
+          - StaticText "Petra Hajal"
+      - link "1mo" [ref=e259]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "8.2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Technology, Information and Internet"
+      - generic [ref=e260] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e378]
+      - button "Hiring" [ref=e261]
+      - button "Agency Life" [ref=e262]
+      - button "Sales" [ref=e263]
+      - paragraph
+        - StaticText "I talked to a lot of agency founders and companies at Sculpt in SF. \nThey were all seeing the same thing. \n\nA lot of companies are hiring their own GTM engineers now. Sometimes that’s going well. Other times it isn’t, because nobody in the company is senior enough to guide, motivate and challenge that GTM engineer. \n\nAnd often, those companies come back to agencies. \n\nThey bring us in to work alongside the GTM engineer they hired: to accelerate them, teach them, help them grow and set up the right systems. \n\nI’ve written before about the missing senior layer in GTM engineering. What I heard in SF is that companies are starting to solve it this way. \n\nThe setup we’re seeing produce the best results is an in-house GTM engineer and an agency working together. \n\nI'm curious if you’re seeing the same inside your company."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "48"
+      - paragraph
+        - StaticText "30 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e77]
+      - StaticText "Save"
+    - button "Remix" [ref=e78]
+      - StaticText "Remix"
+    - generic [ref=e79] clickable [cursor:pointer, onclick]
+      - button "Alex Vacca " [ref=e264]
+        - image "Alex Vacca "
+          - StaticText "AV"
+      - button "Alex Vacca" [ref=e265]
+        - paragraph
+          - StaticText "Alex Vacca"
+      - link "1mo" [ref=e266]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "72.9k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e267] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e379]
+      - button "B2B" [ref=e268]
+      - button "Sales" [ref=e269]
+      - button "Automation" [ref=e270]
+      - button "AI" [ref=e271]
+      - button "Marketing" [ref=e272]
+      - paragraph
+        - StaticText "Reaching top level of GTM architecture is not as hard as you think.\n \nThe bar is lower than it looks. In pipeline audits at 310+ B2B companies, I keep seeing teams run one campaign across separate tabs.\nList building in one, enrichment in another, sequencing in a third.\n \nSome still update the CRM by hand.\nA head of marketing told us they had about 50 cold email mailboxes set up, and nobody was using them.\nYou would not guess it from the GTM bubble on LinkedIn.\n \nIf that's your team, you're probably at Level 1, however many tools you pay for.\n \nIf I were hiring for GTM today, I'd stop counting the tools someone has used and start looking at the systems they've built.\n \nHere's how to get to top level of GTM architecture in 2027 👇\n \n1️⃣ The Tool Operator\n \nI'd start every campaign here. Why would you send it to 5,000 people if you haven't made it work by hand for 25 first?\nThe problem is staying here, with an AI-powered stack and a human who still has to click everything.\n \n❌ Stop running one campaign across separate tabs.\n✅ Connect the stack by MCP, API or webhook.\n \n2️⃣ The Workflow Builder\n \nWe track signals and triggers in Clay.\nProspeo.io finds and verifies the email, the next provider fills the gaps, and Instantly.ai sends.\nSomeone on the team reads a sample of the rejects. If the AI threw out good accounts, we change its rules.\n \n❌ Stop paying for contact data before the person passes the fit score.\n✅ Hold the ones that fail it, and re-score them when something changes.\n \n3️⃣ The Context Engineer\n \nA Claude skill is like an onboarding doc for a new hire.\nIt reads one file with your ICP, personas, offers and rules, then runs Clay, Prospeo.io and lemlist by MCP.\nMy rule for AI is 10/80/10. A person decides the task, the skill does 80% of the work, and a person checks the last 10% before anything goes out.\n \n❌ Stop rewriting the copy when replies drop. It might be the last thing that's broken.\n✅ Turn the calls you make by feel, like what to test next, into skills.\n \n4️⃣ The GTM Architect\n \nImagine your ad, outbound and content teams each have a different phone book, and nobody knows who already picked up.\nHere they share one account list and one CRM, HubSpot or Attio, and Ergo writes up every call.\n \nFor AirOps, the ads and the outbound ran on 1 account list.\nThat came to $7.83M in qualified pipeline in 10 months.\n \nEvery reply, call and closed-won deal goes back in, because the people who just bought tell you who to go after next.\nPeople at target accounts who engage with your LinkedIn posts get enriched in Clay and sent to outbound in lemlist.\n \n❌ Stop counting meetings that never turn into pipeline. Any tool can inflate that number.\n✅ Test one thing per round, and judge it on pipeline.\n \nIt takes work (and sometimes it's the part nobody wants to do).\nPick the level above yours and build one thing from it this quarter.\n \nWhich level is your team on?"
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "286"
+      - paragraph
+        - StaticText "214 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "14 reposts"
+    - button "Save" [expanded=false, ref=e80]
+      - StaticText "Save"
+    - button "Remix" [ref=e81]
+      - StaticText "Remix"
+    - generic [ref=e82] clickable [cursor:pointer, onclick]
+      - button "Louis Van Wyk" [ref=e273]
+        - image "Louis Van Wyk"
+          - StaticText "LW"
+      - button "Louis Van Wyk" [ref=e274]
+        - paragraph
+          - StaticText "Louis Van Wyk"
+      - link "2mo" [ref=e275]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6.1k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Advertising Services"
+      - generic [ref=e276] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e380]
+      - button "Career Growth" [ref=e277]
+      - button "Entrepreneurship" [ref=e278]
+      - button "Agency Life" [ref=e279]
+      - paragraph
+        - StaticText "Want to become a GTM engineer? \n\nAfter nearly a decade in outbound and the last three as a GTM engineer at a $7M ARR agency this is what I see again and again happen, and here's my advice to help you make the best decision.\n\nMost SaaS companies hire a GTM agency for 6 months, then they bring the role in house.\n\nAnd this is generally what happens: \n\n1️⃣ The pattern\n→ A SaaS company hires an agency first to scope the work and test out PMF\n→ Then it brings the role in house, usually with a junior hire\n→ It buys a stack of tools that needs experience to run\n→ And it finds out clean mailbox infrastructure is harder than it looks\n\n2️⃣ What in house gets right\n→ One person on that one problem, 5 days a week\n→ Full focus on one product and one market\n\n3️⃣ My advice: start at an agency\n→ You work across many clients, stacks and problems at once\n→ You learn speed, fast\n→ The first 6 months are tough, and they teach you the most\n\n4️⃣ Where it can take you\n→ Founding GTM engineer\n→ GTM at a Series A, B or C startup\n→ Building a GTM team and sales motion from scratch\n→ A lot of agency GTM engineers end up going out on their own\n\nTo every aspiring GTM engineer: get your foot in the door at an agency.\n\nLearn as much as you can, as fast as you can.\n\nSurround yourself with extremely talented people.\n\nDo that, and you'll be miles ahead of most. You'll be a real asset to any SaaS company, or anywhere else you go next."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "104"
+      - paragraph
+        - StaticText "24 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "6 reposts"
+    - button "Save" [expanded=false, ref=e83]
+      - StaticText "Save"
+    - button "Remix" [ref=e84]
+      - StaticText "Remix"
+    - generic [ref=e85] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e280]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e281]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "1mo" [ref=e282]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e283] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e381]
+      - button "AI" [ref=e284]
+      - button "Sales" [ref=e285]
+      - button "Automation" [ref=e286]
+      - button "B2B" [ref=e287]
+      - button "Marketing" [ref=e288]
+      - paragraph
+        - StaticText "Hiring a GTM Engineer is the biggest growth hack.\n(most don't know what to build)\nHere's the whole system to steal:\n\nEnrichment Waterfall\n→ Prospeo → Findymail → LeadMagic.\n→ Only the misses go to the next provider.\n→ Reoon verifies, then it syncs to HubSpot.\n\nNumbers to Watch\n→ Data: match rate, bounces, accounts/tier\n→ Outbound: replies, positives, meetings/100\n→ Pipeline: signal pipe, win rate, speed to lead\n\nBuilt with Claude Code\n→ Skills, slash commands, sub-agents, MCPs, hooks.\n→ Cron: TAM 00:30, enrich 02:20, signals 06:00\n→ Briefs 09:40, replies 15:10, report 17:00\n\nWhen It Breaks\n→ Emails bounce? Verify + warm up.\n→ Replies, no meetings? Re-tier the ICP.\n→ Leads go cold? Send the signals to Slack.\n\nThe Full Flow\n→ CRM → ICP model → broad TAM → enrich + qualify\n→ Score in Bitscale + Claude → Tier 1, 2, 3\n→ Targets → signals → sequence → closed won\n\nAccount Tiers\n→ Tier 3 = ICP fit.\n→ Tier 2 = fit + a signal.\n→ Tier 1 = dream accounts.\n(Scored on firmographics,\ntechnographics + signals.)\n\nCRM Sync\n→ Every score + signal lands as a CRM property.\n→ Tier drives routing.\n→ ICP score drives priority.\n→ Last signal drives first-touch timing.\n\nSlack Alerts\n→ A Tier 1 account hits /pricing.\n→ Slack pings the owner.\n\nThe Toolkit\n→ Data: AI Ark, Limadata, Apollo.io\n→ Signals: RB2B, Jungler.ai, Trigify\n→ Enrichment: Prospeo, Findymail, LeadMagic\n→ Research: Parallel, Firecrawl, Exa\n→ Sequencing: Instantly.ai, HeyReach, Smartlead\n→ Infra: Mailpool, BounceBan\n→ CRM: HubSpot, Attio, Slack\n→ Build: Claude Code, n8n, Make\n\nThe tools change every 2 - 3 years.\nThe order doesn't: ICP, tiers, signals, then the sequence.\n--\nFollow Nil Rasmussen to see how GTM runs in 2026."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "88"
+      - paragraph
+        - StaticText "36 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "3 reposts"
+    - button "Save" [expanded=false, ref=e86]
+      - StaticText "Save"
+    - button "Remix" [ref=e87]
+      - StaticText "Remix"
+    - generic [ref=e88] clickable [cursor:pointer, onclick]
+      - button "Piyush Agarwal" [ref=e289]
+        - image "Piyush Agarwal"
+          - StaticText "PA"
+      - button "Piyush Agarwal" [ref=e290]
+        - paragraph
+          - StaticText "Piyush Agarwal"
+      - link "3w" [ref=e291]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "12.9k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Software Development"
+      - generic [ref=e292] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e382]
+      - button "Hiring" [ref=e293]
+      - button "People Ops" [ref=e294]
+      - button "Startup Life" [ref=e295]
+      - paragraph
+        - StaticText "🚨 Hiring Alert – Talent Acquisition | Reo.Dev 🚨\n\n📍 Location: Bangalore, India\n🖇️ JD & application link in the comments\n\nReo.Dev is the world's top Revenue Intelligence platform for Developer Tools, AI Infra companies, Security Infra, Data Infra and Quantum Computing companies.\n\nWe're growing fast and looking for someone exceptional to own Talent Acquisition and help us build a world-class team.\n\nYou'll own the entire talent acquisition engine – from identifying exceptional talent and building pipelines to closing candidates and creating a fantastic hiring experience.\n\n\n🎉 What will you be working on?\n\n(1) Own end-to-end hiring: Drive recruitment for all GTM functions - Sales, Demand Gen, Marketing, Brand, etc. working closely with hiring managers and founders.\n\n(2) Build talent pipelines: Proactively identify, engage and build relationships with exceptional talent, even before there's an open position.\n\n(3) Develop creative sourcing strategies: Go beyond job portals. Experiment with LinkedIn, communities, referrals, networks and unconventional ways of finding great people.\n\n(4) Own the candidate experience: Make sure every candidate interaction reflects the quality and ambition of the company we're building.\n\n(5) Build the recruitment engine: Develop processes, systems, metrics and workflows that make hiring more efficient and scalable.\n\n\n🎉 What We're Looking For\n\n(1) Strong Talent Acquisition experience: You've independently managed end-to-end recruitment and have a track record of closing quality candidates across multiple functions.\n(2) Exceptional sourcing skills: You know how to find people who aren't necessarily looking for jobs. You're resourceful and creative in identifying and reaching out to great talent.\n(3) Strong evaluation skills: You have a good eye for talent, can assess candidates beyond their resumes, and know how to distinguish exceptional people from merely good ones.\n(4) Startup mindset: You've worked in a fast-paced environment, are comfortable with ambiguity, and enjoy building things from scratch.\n(5) Stakeholder management: You can partner with founders and senior leaders, challenge hiring requirements when needed, and drive hiring decisions with conviction.\n\nPersonality traits we're looking for:\n(1) High agency and extreme ownership.\n(2) Relentless about finding exceptional talent.\n(3) Resourceful, persistent and creative.\n(4) Excellent communication and interpersonal skills.\n(5) Low ego, high ambition.\n\nThis is an opportunity to build the Talent Acquisition function at a fast-growing AI SaaS company and have a meaningful impact on the team we build.\n\n📂 Detailed Job Description in comments\n🖇️ Please apply using the application link in the comments.\n\nKnow someone who'd be a great fit? Send this their way!"
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "563"
+      - paragraph
+        - StaticText "100 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "13 reposts"
+    - button "Save" [expanded=false, ref=e89]
+      - StaticText "Save"
+    - button "Remix" [ref=e90]
+      - StaticText "Remix"
+    - generic [ref=e91] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e296]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e297]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "1mo" [ref=e298]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e299] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e383]
+      - button "Automation" [ref=e300]
+      - button "Analytics" [ref=e301]
+      - button "Sales" [ref=e302]
+      - button "AI" [ref=e303]
+      - paragraph
+        - StaticText "Hiring a RevOps Engineer? Hand them this.\n(from messy CRM to trusted forecast)\nHere's the breakdown:\n\nMonth 1: Audit & Clean\n\n→ Week 1: Stack Audit\nEvery tool, its owner and its cost.\nTools: HubSpot, Salesforce\n\n→ Week 2: CRM Clean-Up\nDedupe, merge, fix lifecycle stages.\nTools: HubSpot, Attio\n\n→ Week 3: One Source of Truth\nOne system owns each field.\nTools: HubSpot, Stripe\n\n→ Week 4: Pipeline Stages\nClear entry and exit rules per stage.\nTools: HubSpot\n\nMonth 2: Connect\n\n→ Week 5: Lead Routing\nThe right owner in minutes, not days.\nTools: Default, Chili Piper\n\n→ Week 6: Integrations\nBilling, calls and product data synced to the CRM.\nTools: Stripe, Gong, Zapier\n\n→ Week 7: Enrichment on Arrival\nEvery new record enriched automatically.\nTools: Prospeo, Findymail, Bitscale\n\n→ Week 8: Scoring\nFit + intent on every account.\nTools: Bitscale, AI Ark\n\nMonth 3: Automate & Report\n\n→ Week 9: Forecast\nOne weekly forecast everyone trusts.\nTools: HubSpot\n\n→ Week 10: Reporting\nPipeline by source, win rate, cycle.\nTools: HubSpot, Google Sheets\n\n→ Week 11: Alerts\nStuck deals, renewals and signals to Slack.\nTools: Slack\n\n→ Week 12: AI on the CRM\nAsk the CRM questions in plain English.\nTools: Claude, HubSpot\n\nDashboards come in week 10, not week 1.\nNothing built on a dirty CRM holds up.\n\n--\nFollow Nil Rasmussen for more on GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "109"
+      - paragraph
+        - StaticText "50 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "2 reposts"
+    - button "Save" [expanded=false, ref=e92]
+      - StaticText "Save"
+    - button "Remix" [ref=e93]
+      - StaticText "Remix"
+    - generic [ref=e94] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e304]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e305]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "3w" [ref=e306]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e307] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e384]
+      - button "Sales" [ref=e308]
+      - button "AI" [ref=e309]
+      - button "Strategy" [ref=e310]
+      - button "Automation" [ref=e311]
+      - paragraph
+        - StaticText "How GTM runs from $0 to $10M+.\n(what works early breaks at scale)\nHere's the workflow at each stage:\n\n1. $0-1M: Founder-led\n→ The founder builds the list in AI Ark\n→ Writes the outreach on HeyReach + Mailpool\n→ Takes the call, closes it in HubSpot\n\nThe founder is the system.\nIt works until the calendar is full.\n\n2. $1-10M: Team-led\n→ RevOps scores the list in Bitscale\n→ Jungler.ai and RB2B signals pick who's next\n→ SDRs sequence, Default routes inbound\n→ AEs run the deal, RevOps reports\n\nOne role per step.\nThe founder is out of the daily loop.\n\n3. $10M+: System-led\n→ A signal engine runs every day\n→ Agents in Claude research and draft\n→ SDRs and AEs work Tier 1 accounts only\n→ CS expands the account in Slack\n\nAgents do the volume.\nHumans do Tier 1.\n\nSame goal at every stage: a closed deal.\nWhat changes is who does each step.\n\nWhich stage is your team running?\n\n--\nFollow Nil Rasmussen for more on GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "70"
+      - paragraph
+        - StaticText "38 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "4 reposts"
+    - button "Save" [expanded=false, ref=e95]
+      - StaticText "Save"
+    - button "Remix" [ref=e96]
+      - StaticText "Remix"
+    - generic [ref=e97] clickable [cursor:pointer, onclick]
+      - button "Sangram Vajre" [ref=e312]
+        - image "Sangram Vajre"
+          - StaticText "SV"
+      - button "Sangram Vajre" [ref=e313]
+        - paragraph
+          - StaticText "Sangram Vajre"
+      - link "2mo" [ref=e314]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "58.2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Management Consulting"
+      - generic [ref=e315] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e385]
+      - button "Strategy" [ref=e316]
+      - button "Leadership" [ref=e317]
+      - button "Hiring" [ref=e318]
+      - button "Business Growth" [ref=e319]
+      - paragraph
+        - StaticText "in next 5 weeks, i plan to announce partnership with 3-5 GTM tech partners who are all going to be using GTM Partners  fractionals as exclusive Forward Deployment Operators (FDO).\n\nhere's why:\n\n- every tech company is now facing a massive retention question at renewal bcos there is no martech, sales tech or lines left in GTM - everyone is building a GTM teach and customer success teams that are in their 20s can't really have a exec conversation on a GTM strategy across all the functions. \n\nso what do you do?\n\n- well… some of the forward thinking tech companies are thinking of bring in GTM executives to help do strategy work first that connects to their tech for execution. \n\nthat's what we call Forward Deployment Operators (FDO).\n\nimagine having a peer level exec coming in like a Navy Seal for 10+ hrs to help your customer craft a GTM strategy and connect it to the execution and let you and your team keep going, really fast!\n\nthat's the new model (i am seeing this happen right now):\n\n1. GTM Fractional becomes a hired FDO for top customers\n\n2. GTM tech companies bring FDOs to connect strategy to execution\n\n3. Customers renew and expand faster than before and you avoid the massive churn \n\nwe have a GTM exec marketplace of roughly 200 vetted and certified GTM leaders so stay tuned for it.\n\nlike ABM created ABMers i am betting on the fact that AI transformation of GTM will create FDO roles that are the future of executive work.\n\nwhat do you say? \n\nlove,\nsangram\np.s. stay tuned for announcements in the coming weeks."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "101"
+      - paragraph
+        - StaticText "25 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e98]
+      - StaticText "Save"
+    - button "Remix" [ref=e99]
+      - StaticText "Remix"
+    - generic [ref=e100] clickable [cursor:pointer, onclick]
+      - button "Jan Rasmussen" [ref=e320]
+        - image "Jan Rasmussen"
+      - button "Jan Rasmussen" [ref=e321]
+        - paragraph
+          - StaticText "Jan Rasmussen"
+      - link "2mo" [ref=e322]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "10.6k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e323] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e386]
+      - button "Sales" [ref=e324]
+      - button "Marketing" [ref=e325]
+      - button "Automation" [ref=e326]
+      - button "AI" [ref=e327]
+      - paragraph
+        - StaticText "How to run GTM from the terminal.\n(this used to take a full team)\nHere’s what you can set up tonight:\n\n→ 00:30 TAM: every account you could sell to, pulled and tiered (AI Ark, Bitscale)\n\n→ 02:20 Waterfall enrichment: emails from cascading providers, verified (Findymail, LeadMagic)\n\n→ 04:10 CRM hygiene: duplicates, owners and stages fixed (Attio)\n\n→ 06:00 Signal monitoring: site visits, job posts and post engagers into Slack (RB2B, Treg.to)\n\nAnd what’s ready during work hours:\n\n→ 07:50 Deliverability: domains and DNS checked before every send (Mailpool)\n\n→ 09:40 Pre-call briefs: emails, open deal and 3 questions on one screen\n\n→ 11:30 Account research: website, LinkedIn and news into one brief (Firecrawl, Linkup)\n\n→ 13:20 Call to CRM: next steps, deal fields and a Slack recap (Fireflies.ai)\n\n→ 15:10 Reply handling: classified, drafted, one click to send (Instantly.ai)\n\n→ 17:00 Weekly GTM report: what every campaign did, every Friday\n\n→ 18:50 Inbound routing: form to booked call, no human in the middle\n\n→ 20:40 Sales assets: a custom page per prospect from one command (Vercel)\n\n→ 22:30 Campaign building: research to copy to sequence (HeyReach)\n\nThe terminal isn’t the point.\nWriting each workflow down once is.\nAfter that, the whole team reruns it.\n\nP.S. Which of the 13 is still manual for you?\n--\nJan Rasmussen to learn more about GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "112"
+      - paragraph
+        - StaticText "49 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "15 reposts"
+    - button "Save" [expanded=false, ref=e101]
+      - StaticText "Save"
+    - button "Remix" [ref=e102]
+      - StaticText "Remix"
+    - generic [ref=e103] clickable [cursor:pointer, onclick]
+      - button "Jan Rasmussen" [ref=e328]
+        - image "Jan Rasmussen"
+      - button "Jan Rasmussen" [ref=e329]
+        - paragraph
+          - StaticText "Jan Rasmussen"
+      - link "3w" [ref=e330]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "14.2k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e331] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e387]
+      - button "Sales" [ref=e332]
+      - button "Marketing" [ref=e333]
+      - button "AI" [ref=e334]
+      - button "Automation" [ref=e335]
+      - button "Analytics" [ref=e336]
+      - paragraph
+        - StaticText "GTM in 2026 runs on signals.\n(if you still work a static list, you’re late)\nHere’s the full engine, ready to steal:\n\nIt starts with 6 signals:\n→ Website visits, job changes, funding\n→ Hiring, post engagement, CRM activity\n→ Crunchbase, HubSpot, TheirStack, Jungler.ai\n\n1. Stack\n→ One signal is noise\n→ Three in 14 days is a reason\n→ Bitscale\n\n2. Clock\n→ Every signal expires\n→ A demo: hours. A hire: 90 days\n→ Bitscale\n\n3. Suppress\n→ Know who not to touch\n→ Customers, open deals, contacted last month\n→ HubSpot, Salesforce\n\n4. Group\n→ Find the people, not the person\n→ 3-5 people per account, not one contact\n→ AI Ark, Prospeo, FullEnrich\n\n5. Why now\n→ Write the reason down in one sentence\n→ \"New VP of Sales + 3 pricing page visits this week\"\n→ Claude Code\n\n6. Hand off\n→ The right team, not always sales\n→ Marketing retargets: LinkedIn, Google Ads, Meta\n→ SDR starts outreach: HeyReach, Instantly\n→ AE gets an open-deal alert: Slack, HubSpot\n→ CS sees expansion or churn risk: Gong\n\nThen closed-won deals re-weight the stack.\n\nMost of the value is in what the engine throws away.\n\nP.S. Which step is your team missing?\n--\nFollow Jan Rasmussen to see how GTM runs in 2026."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "193"
+      - paragraph
+        - StaticText "102 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e104]
+      - StaticText "Save"
+    - button "Remix" [ref=e105]
+      - StaticText "Remix"
+    - generic [ref=e106] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e337]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e338]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "1mo" [ref=e339]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "6k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e340] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e388]
+      - button "Sales" [ref=e341]
+      - button "Marketing" [ref=e342]
+      - button "Automation" [ref=e343]
+      - button "B2B" [ref=e344]
+      - button "AI" [ref=e345]
+      - paragraph
+        - StaticText "Top 12 GTM plays for 2026.\n(the plays behind 1,100+ meetings)\nHere's the full set:\n\n→ Signal to sequence.\nA new hire or a round fires the play.\nWe enrich, score and sequence same day.\nTier 1 gets a DM and a call.\nTools: Trigify.io, Clay, Instantly.ai\n\n→ Scheduled list refresh.\nEvery Monday the list checks itself.\nBounces and job changes drop out.\nThe CRM updates, nobody touches it.\nTools: MillionVerifier, HubSpot\n\n→ Out-of-office returners.\nAn auto-reply tells you two things.\nWho left, and who replaced them.\nWe pause one, and sequence the other.\nTools: Claude, Limadata, Clay\n\n→ Competitor steal.\nWe spot a competitor's tech on a site.\nRenewal timing sets the send date.\nEach account gets its own copy.\nTools: BuiltWith, G2, Claude Code\n\n→ Score before send.\nFit, intent and timing score every row.\nOnly Tier 1 and 2 get an email.\nNothing goes out below the bar.\nTools: Claude Code, Clay, Instantly.ai\n\nThe other 7 are in the image.\nTools at every step.\n\nPick one. Run it for a month.\n--\nFollow Nil Rasmussen for more on GTM."
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "60"
+      - paragraph
+        - StaticText "22 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "2 reposts"
+    - button "Save" [expanded=false, ref=e107]
+      - StaticText "Save"
+    - button "Remix" [ref=e108]
+      - StaticText "Remix"
+    - generic [ref=e109] clickable [cursor:pointer, onclick]
+      - button "Sara Stella Lattanzio" [ref=e346]
+        - image "Sara Stella Lattanzio"
+          - StaticText "SL"
+      - button "Sara Stella Lattanzio" [ref=e347]
+        - paragraph
+          - StaticText "Sara Stella Lattanzio"
+      - link "3w" [ref=e348]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "54.4k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Higher Education"
+      - generic [ref=e349] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e389]
+      - button "Hiring" [ref=e350]
+      - button "Marketing" [ref=e351]
+      - button "Automation" [ref=e352]
+      - button "Analytics" [ref=e353]
+      - paragraph
+        - StaticText "GTM engineer. Marketing engineer. AI-something-strategist.\n \nMarketing job titles are multiplying faster than anyone can write the job descriptions. And the requirements are getting ridiculous: \n\n→ 15+ years of experience\n→ Expertise in tools launched six months ago\n→ Proven track record in disciplines that barely existed last year.\n \nUnderneath shiny titles, you’ll usually find familiar skills: marketing ops, automation, analytics, content, GTM strategy.\n \nCompanies are so busy hunting for unicorns that they overlook people with strong fundamentals who could learn new skills and tools in a heartbeat. \n\nSometimes that person sits already on your team. \nSometimes you need to hire them.\n\nEither way, hiring for a shiny title vs. skills is a questionable bet now that everything in marketing is changing every six months.\n\n-\nP.S. I share the best marketing and GTM workflows I learn in The Workflow. Subscribe → theworkflow.digital"
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "89"
+      - paragraph
+        - StaticText "83 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "0 reposts"
+    - button "Save" [expanded=false, ref=e110]
+      - StaticText "Save"
+    - button "Remix" [ref=e111]
+      - StaticText "Remix"
+    - generic [ref=e112] clickable [cursor:pointer, onclick]
+      - button "Nil Rasmussen" [ref=e354]
+        - image "Nil Rasmussen"
+          - StaticText "NR"
+      - button "Nil Rasmussen" [ref=e355]
+        - paragraph
+          - StaticText "Nil Rasmussen"
+      - link "2mo" [ref=e356]
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "4.7k+ followers"
+      - paragraph
+        - StaticText "•"
+      - paragraph
+        - StaticText "Professional Services"
+      - generic [ref=e357] clickable [cursor:pointer, onclick]
+        - button "Post options" [expanded=false, ref=e390]
+      - button "Sales" [ref=e358]
+      - button "Automation" [ref=e359]
+      - button "AI" [ref=e360]
+      - paragraph
+        - StaticText "GTM Engineer: Your First 90 Days.\n(I've been one since the role started)\nFull breakdown below:\n\nThere are six main lessons a GTME starts with \n\n1. Buy sending domains on day one.\n→ Warm-up takes 2 to 3 weeks, so it goes first.\n\n2. Clean the CRM before you build on it.\n→ Every later step reads from those records.\n\n3. Build the ICP from closed-won vs lost.\n→ Keep only what the winners share.\n\n4. Run the email waterfall cheapest first.\n→ Stop at the first verified email.\n\n5. One campaign live before a second channel.\n→ One segment, one angle, 3 steps.\n\n6. Write down anything you did twice.\n→ It becomes a recipe the agent can rerun.\n\nMonth 1 fixes the data.\nMonth 2 builds the engine.\nMonth 3 automates it.\n\nSave this for your first week in the role.\n--\nFollow Nil Rasmussen for more GTM insights"
+      - paragraph
+        - StaticText "...more"
+      - generic
+        - image "like"
+        - image "love"
+        - image "celebrate"
+      - paragraph
+        - StaticText "225"
+      - paragraph
+        - StaticText "60 comments"
+      - paragraph
+        - StaticText "·"
+      - paragraph
+        - StaticText "12 reposts"
+    - button "Save" [expanded=false, ref=e113]
+      - StaticText "Save"
+    - button "Remix" [ref=e114]
+      - StaticText "Remix"
+  - alert
+  - button "Open Intercom Messenger" [expanded=false, ref=e1]
+    - image
+    - image

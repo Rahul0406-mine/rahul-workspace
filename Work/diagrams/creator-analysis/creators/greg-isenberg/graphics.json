@@ -1,0 +1,459 @@
+{
+ "creator": "Greg Isenberg",
+ "source_video": "pYsK9dfUnYA",
+ "how_read": "measured = number from script, seen = read from a frame by eye, inferred = guess. Fonts are closest matches. Most shapes read from frames by eye (see HANDOFF); animation timing is mostly inferred.",
+ "tool_facts": {
+  "library_title": "Motion graphics library",
+  "components_rebuilt_here": 17,
+  "components_not_rebuilt": "MISSION CONTROL title: not found on screen (no text match in any of the six videos)."
+ },
+ "graphics": [
+  {
+   "id": "podcast-bumper",
+   "name": "Podcast bumper",
+   "cat": "Bumper",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "bumper",
+   "desc": "Orange frame, black outline PODCAST word, small face cam in the middle, carton doodles around.",
+   "layout": "Full frame orange, word centred.",
+   "fonts": "Heavy display, closest Bowlby One",
+   "colours": {
+    "bg": "#f7931e",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "word pops in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "v1_0070s_podcast_bumper.jpg"
+   ]
+  },
+  {
+   "id": "title-caption",
+   "name": "Corner caption on face cam",
+   "cat": "Text",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "caption",
+   "desc": "White bold lower-left caption over full-frame face cam, last word a large letter.",
+   "layout": "Lower left.",
+   "fonts": "Bold rounded sans, closest Outfit",
+   "colours": {
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "caption rises in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "v1_0003s_title_caption.jpg"
+   ]
+  },
+  {
+   "id": "board-facecam",
+   "name": "Whiteboard with face cam inset",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "board",
+   "desc": "White board on orange gradient frame, small rounded face cam top left, boxes and arrows.",
+   "layout": "Face cam left, board right.",
+   "fonts": "Closest Inter",
+   "colours": {
+    "frame": "#f7931e",
+    "board": "#ffffff",
+    "ink": "#222222"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "boxes appear in sequence",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "v1_0100s_excalidraw_facecam.jpg",
+    "v1_1600s_flow_board.jpg"
+   ]
+  },
+  {
+   "id": "notes-table",
+   "name": "Notes table page",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "notes",
+   "desc": "Document page with a table of components, face cam inset left.",
+   "layout": "Page right, face cam left.",
+   "fonts": "Document sans",
+   "colours": {
+    "board": "#ffffff",
+    "ink": "#222222"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "rows appear, 0.5 s apart",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "v1_0045s_notes_page.jpg"
+   ]
+  },
+  {
+   "id": "bookshelf-facecam",
+   "name": "Bookshelf face cam",
+   "cat": "Layout",
+   "type": "static",
+   "dur": 0,
+   "ui_id": "face",
+   "desc": "Full frame warm bookshelf face cam.",
+   "layout": "Full frame",
+   "fonts": "none",
+   "colours": {
+    "bg": "#8a6a4a"
+   },
+   "animation": [],
+   "anim_conf": "seen",
+   "refs": [
+    "v1_0420s_bookshelf_facecam.jpg"
+   ]
+  },
+  {
+   "id": "rule2-title",
+   "name": "RULE #2 title",
+   "cat": "Text",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "rule2-title",
+   "desc": "Italic heavy orange RULE #2 with dark outline, white heavy Cash vs Accrual below with shadow, over the full face cam.",
+   "layout": "Lower left over face cam.",
+   "fonts": "Heavy italic display, closest Bowlby One",
+   "colours": {
+    "accent": "#f7931e",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "RULE #2 rises",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.4,
+     "what": "subtitle rises",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "DvKZ_0377s_rule2_title_facecam.jpg"
+   ]
+  },
+  {
+   "id": "brex-logo-card",
+   "name": "Brex logo card",
+   "cat": "Sponsor",
+   "type": "static",
+   "dur": 3,
+   "ui_id": "brex-logo-card",
+   "desc": "Black wordmark centred on white, sponsor card. Text only here, no real logo.",
+   "layout": "Centred full frame.",
+   "fonts": "Heavy sans",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#000000"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "logo pops in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "pYsK_0426s_brex_logo_black_on_white.jpg"
+   ]
+  },
+  {
+   "id": "brex-screenshot-facecam",
+   "name": "Brex screenshot with face cam",
+   "cat": "Sponsor",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "brex-screenshot-facecam",
+   "desc": "App screenshot full frame on orange to white gradient edge, rounded face cam box bottom left. Drawn as dim boxes.",
+   "layout": "Screenshot centre right, face cam bottom left (about 270 by 290 px at 1280).",
+   "fonts": "None",
+   "colours": {
+    "bg": "#f7931e to #ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "screenshot rises",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.5,
+     "what": "face cam fades in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "DvKZ_0996s_brex_app_facecam_orange_frame.jpg",
+    "pYsK_0390s_brex_dashboard_card.jpg"
+   ]
+  },
+  {
+   "id": "core-skills-tiles",
+   "name": "6 Core Skills tiles",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "core-skills-tiles",
+   "desc": "Near black to navy gradient, white title, six dim glassy navy tiles with blue icons in a row.",
+   "layout": "Title at about 40 percent height, tiles at about 62 percent.",
+   "fonts": "Bold sans",
+   "colours": {
+    "bg": "#050505 to #0c1a3a",
+    "tile": "#4a78e8"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "title rises",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.4,
+     "what": "tiles appear in turn",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "jJIO_0020s_6_core_skills.jpg"
+   ]
+  },
+  {
+   "id": "glow-bullets",
+   "name": "Glow bullets",
+   "cat": "Text",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "glow-bullets",
+   "desc": "Navy gradient with blue glowing dots and one line typing in, read as: No fancy degree or connections. The other two lines are grey placeholder bars.",
+   "layout": "Left aligned list below the title area.",
+   "fonts": "Sans",
+   "colours": {
+    "bg": "#050505 to #0c1a3a",
+    "accent": "#4a78e8"
+   },
+   "animation": [
+    {
+     "at_s": 0.3,
+     "what": "first line types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "next lines type in turn",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "jJIO_0020s_6_core_skills.jpg"
+   ]
+  },
+  {
+   "id": "caption-dim-word",
+   "name": "Caption with dimmed last word",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "caption-dim-word",
+   "desc": "White bold caption with shadow, last word shown dim.",
+   "layout": "Lower centre.",
+   "fonts": "Bold sans",
+   "colours": {
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "caption rises",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "v1_0003s_title_caption.jpg"
+   ]
+  },
+  {
+   "id": "excalidraw-board",
+   "name": "Excalidraw board",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "excalidraw-board",
+   "desc": "Dark rounded board on a dotted grid page, hand drawn style boxes, rounded face cam top left overlapping the edge.",
+   "layout": "Board about 80 percent of frame, face cam at left edge.",
+   "fonts": "Handwritten capitals, closest Caveat",
+   "colours": {
+    "board": "#242424",
+    "page": "#f4f4f2"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "face cam fades in",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.3,
+     "what": "boxes appear in turn",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "83fW_0044s_excalidraw_board_facecam.jpg",
+    "jJIO_0062s_board_facecam_spotify_chip.jpg",
+    "v1_0100s_excalidraw_facecam.jpg"
+   ]
+  },
+  {
+   "id": "dotted-grid-float",
+   "name": "Dotted grid float",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "dotted-grid-float",
+   "desc": "Floating screenshots and logos as dim cards on a white dotted grid, drifting gently.",
+   "layout": "Scattered across frame.",
+   "fonts": "None",
+   "colours": {
+    "bg": "#ffffff",
+    "dot": "#cfcfcb"
+   },
+   "animation": [
+    {
+     "at_s": 0.2,
+     "what": "cards fade in in turn",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0,
+     "what": "slow float",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "jJIO_0062s_board_facecam_spotify_chip.jpg"
+   ]
+  },
+  {
+   "id": "stock-broll",
+   "name": "Stock B-roll",
+   "cat": "Footage",
+   "type": "static",
+   "dur": 4,
+   "ui_id": "stock-broll",
+   "desc": "Full frame stock footage. Static placeholder gradient only.",
+   "layout": "Full frame.",
+   "fonts": "None",
+   "colours": {
+    "bg": "#2a3b4c"
+   },
+   "animation": [],
+   "refs": [
+    "83fW_0100s_bookshelf_facecam_full.jpg"
+   ]
+  },
+  {
+   "id": "bumper-stage-2",
+   "name": "Bumper stage 2 orange",
+   "cat": "Bumper",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "bumper-stage-2",
+   "desc": "Second stage of the carton bumper, orange with outlined word and doodle boxes.",
+   "layout": "Full frame.",
+   "fonts": "Heavy display, closest Bowlby One",
+   "colours": {
+    "bg": "#f7931e"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "word pops",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "v1_0070s_podcast_bumper.jpg"
+   ]
+  },
+  {
+   "id": "bumper-stage-3",
+   "name": "Bumper stage 3 lime",
+   "cat": "Bumper",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "bumper-stage-3",
+   "desc": "Third stage of the carton bumper, lime with black word and face cam.",
+   "layout": "Full frame.",
+   "fonts": "Heavy display, closest Bowlby One",
+   "colours": {
+    "bg": "#c8ee3c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "word pops",
+     "conf": "inferred"
+    },
+    {
+     "at_s": 0.4,
+     "what": "face cam fades in",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "v1_0070s_podcast_bumper.jpg"
+   ]
+  },
+  {
+   "id": "dark-slide-8ZC1",
+   "name": "Dark slide with file tree",
+   "cat": "Slide",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "dark-slide-8ZC1",
+   "desc": "Near black slide with a gold bordered box reading growth-os/ and a small face cam bottom right. All other text is shown as grey placeholder bars; the exact words are not reproduced.",
+   "layout": "Left column text, statement right.",
+   "fonts": "Bold sans",
+   "colours": {
+    "bg": "#161616",
+    "accent": "#d9a441"
+   },
+   "animation": [
+    {
+     "at_s": 0.1,
+     "what": "items rise in turn",
+     "conf": "inferred"
+    }
+   ],
+   "refs": [
+    "8ZC1_0500s_dark_slide_small_facecam.jpg"
+   ]
+  }
+ ]
+}

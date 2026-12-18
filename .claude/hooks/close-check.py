@@ -209,6 +209,25 @@ def check():
     except Exception:
         pass
 
+    # state.yaml schema and the wrap-up fact audit (only when this reply wrote state.yaml).
+    try:
+        if state_text and modified_since(state_path, since):
+            keys = re.findall(r'^([A-Za-z_]+):', state_text, re.M)
+            dup = sorted({k for k in keys if keys.count(k) > 1})
+            if dup:
+                warnings.append('state.yaml repeats top-level keys (' + ', '.join(dup) + '); keep each key once.')
+            alias = [k for k in ('decision_ids', 'parked_ids') if k in keys]
+            if alias:
+                warnings.append('state.yaml uses ' + ', '.join(alias) + '; rename to decisions and parked.')
+            wrapped = get_yaml_value(state_text, 'ended')
+            audit = get_yaml_value(state_text, 'fact_audit') or ''
+            if wrapped and not audit.startswith('complete') and not audit.startswith('incomplete'):
+                warnings.append('This chat was wrapped but state.yaml has no fact_audit line; re-read Rahul\'s messages against facts and HANDOFF, then write fact_audit: complete or incomplete with the reason.')
+            elif wrapped and audit.startswith('complete') and 'facts:' not in state_text:
+                warnings.append('fact_audit says complete but state.yaml has no facts list; add the facts Rahul stated, or write fact_audit: incomplete.')
+    except Exception:
+        pass
+
     # Em dashes and codes in the reply.
     try:
         if reply and reply['text']:

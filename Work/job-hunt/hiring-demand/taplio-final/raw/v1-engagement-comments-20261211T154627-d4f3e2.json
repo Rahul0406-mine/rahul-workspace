@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7429871783924715522,7429898465331232768)",
+   "post_urn": "urn:li:activity:7429871783924715522",
+   "text": "REACH ++++ Take my interview already lol ",
+   "commenter": {
+    "name": "Nayab Osaf",
+    "headline": "Scaling outbound? We engineer it to 7x \u2192 TALK TO YOUR REAL CUSTOMERS!",
+    "linkedin_url": "https://www.linkedin.com/in/nayab-osaf-7xgtm",
+    "urn": "ACoAADCLZygBv8BEabzAHZbQ2wy6erYu9wRKpi0"
+   },
+   "posted_at": "2026-02-18T14:43:54.974Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7429871783924715522,7429894849434378240)",
+   "post_urn": "urn:li:activity:7429871783924715522",
+   "text": "Gtm",
+   "commenter": {
+    "name": "mohammed khaled",
+    "headline": "I help B2B companies build lead generation systems that consistently deliver prospects month after month.",
+    "linkedin_url": "https://www.linkedin.com/in/mohammed-khaled-b74245115",
+    "urn": "ACoAABywlEgBLzEtdBCDuoWdZ_H1djoXqRPizNY"
+   },
+   "posted_at": "2026-02-18T14:29:32.876Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7429871783924715522,7429892712637820928)",
+   "post_urn": "urn:li:activity:7429871783924715522",
+   "text": "Dmed you",
+   "commenter": {
+    "name": "Nate Garcia",
+    "headline": "GTM Engineer & Growth Operator",
+    "linkedin_url": "https://www.linkedin.com/in/nathanaelgarcia",
+    "urn": "ACoAACoZqW0BxxOqmLGRr14QHtWedbJbdhllosc"
+   },
+   "posted_at": "2026-02-18T14:21:03.424Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7429871783924715522,7429886572285571072)",
+   "post_urn": "urn:li:activity:7429871783924715522",
+   "text": "1 million emails a month is a lot of infra to manage. hope you find someone who knows their way around deliverability because that's a lot of potential spam flags.\n",
+   "commenter": {
+    "name": "David Walker-Dobson",
+    "headline": "Founder @ Tentt | GTM Engineer",
+    "linkedin_url": "https://www.linkedin.com/in/david-walker-dobson",
+    "urn": "ACoAACEqDSYB58pp9rgExVFVibbthVWbTK7PmCE"
+   },
+   "posted_at": "2026-02-18T13:56:39.451Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7429871783924715522,7429884645237882880)",
+   "post_urn": "urn:li:activity:7429871783924715522",
+   "text": "Happy Wednesday No\u00ebmie J. \u2731",
+   "commenter": {
+    "name": "Alexander Willard",
+    "headline": "I have the best AI - Actual Intelligence.",
+    "linkedin_url": "https://www.linkedin.com/in/alexander-willard-business-growth-coach",
+    "urn": "ACoAAC-u_dMBian_xYHO_bjHR2ZBK-dXF_4JkKo"
+   },
+   "posted_at": "2026-02-18T13:49:00.006Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_SVMi0iJXDL4",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

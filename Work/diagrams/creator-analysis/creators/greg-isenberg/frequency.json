@@ -1,0 +1,286 @@
+{
+ "creator": "Greg Isenberg",
+ "colours_pYsK9dfUnYA": [
+  [
+   "#fcfcfc",
+   0.332
+  ],
+  [
+   "#fdfdfd",
+   0.09
+  ],
+  [
+   "#fdfcfc",
+   0.05
+  ],
+  [
+   "#fdfdfc",
+   0.042
+  ],
+  [
+   "#fbfbfa",
+   0.025
+  ],
+  [
+   "#fcfbfb",
+   0.014
+  ],
+  [
+   "#fbfafa",
+   0.013
+  ],
+  [
+   "#fcfbfc",
+   0.013
+  ]
+ ],
+ "colours_83fWzQSWB10": [
+  [
+   "#1e1e1d",
+   0.14
+  ],
+  [
+   "#1e1f1d",
+   0.072
+  ],
+  [
+   "#1f1f1d",
+   0.07
+  ],
+  [
+   "#1f1e1d",
+   0.05
+  ],
+  [
+   "#faf8f9",
+   0.046
+  ],
+  [
+   "#1f1f1e",
+   0.041
+  ],
+  [
+   "#fdfdfd",
+   0.021
+  ],
+  [
+   "#1e1e1c",
+   0.021
+  ]
+ ],
+ "colours_jJIOA4GroBw": [
+  [
+   "#1e1d1c",
+   0.079
+  ],
+  [
+   "#1f201e",
+   0.079
+  ],
+  [
+   "#1f1e1c",
+   0.046
+  ],
+  [
+   "#f5f3f4",
+   0.044
+  ],
+  [
+   "#1f1f1e",
+   0.033
+  ],
+  [
+   "#f4f2f3",
+   0.023
+  ],
+  [
+   "#1f201d",
+   0.02
+  ],
+  [
+   "#1f1f1d",
+   0.02
+  ]
+ ],
+ "colours_DvKZlIiiQGM": [
+  [
+   "#fefefe",
+   0.186
+  ],
+  [
+   "#fdfdfd",
+   0.021
+  ],
+  [
+   "#fefefd",
+   0.02
+  ],
+  [
+   "#fcfdfe",
+   0.012
+  ],
+  [
+   "#fefdfd",
+   0.01
+  ],
+  [
+   "#fbfcfd",
+   0.006
+  ],
+  [
+   "#1d1d1c",
+   0.004
+  ],
+  [
+   "#fafafa",
+   0.004
+  ]
+ ],
+ "colours_8ZC1G1ezN5o": [
+  [
+   "#181818",
+   0.2
+  ],
+  [
+   "#171717",
+   0.148
+  ],
+  [
+   "#161616",
+   0.123
+  ],
+  [
+   "#191919",
+   0.122
+  ],
+  [
+   "#191818",
+   0.067
+  ],
+  [
+   "#181717",
+   0.031
+  ],
+  [
+   "#181817",
+   0.022
+  ],
+  [
+   "#191918",
+   0.02
+  ]
+ ],
+ "colours_jEUHvkhUD_w": [
+  [
+   "#fcfcfc",
+   0.231
+  ],
+  [
+   "#fdfdfd",
+   0.153
+  ],
+  [
+   "#fcfdfd",
+   0.052
+  ],
+  [
+   "#fcfcfd",
+   0.038
+  ],
+  [
+   "#fdfcfd",
+   0.037
+  ],
+  [
+   "#fcfdfc",
+   0.034
+  ],
+  [
+   "#fbfcfc",
+   0.028
+  ],
+  [
+   "#fdfdfc",
+   0.012
+  ]
+ ],
+ "colour_labels": {
+  "colours_pYsK9dfUnYA": "pYsK (pYsK9dfUnYA), whole video average of the five top colours per second",
+  "colours_83fWzQSWB10": "83fW (83fWzQSWB10), whole video average of the five top colours per second",
+  "colours_jJIOA4GroBw": "jJIO (jJIOA4GroBw), whole video average of the five top colours per second",
+  "colours_DvKZlIiiQGM": "DvKZ (DvKZlIiiQGM), whole video average of the five top colours per second",
+  "colours_8ZC1G1ezN5o": "8ZC1 (8ZC1G1ezN5o), whole video average of the five top colours per second",
+  "colours_jEUHvkhUD_w": "jEUH (jEUHvkhUD_w), whole video average of the five top colours per second"
+ },
+ "fonts": [
+  {
+   "name": "Outfit bold",
+   "role": "captions and titles, closest match",
+   "conf": "inferred",
+   "note": "Typeface not named on screen; picked by eye."
+  },
+  {
+   "name": "Bowlby One",
+   "role": "bumper word",
+   "conf": "inferred",
+   "note": "Heavy rounded display look in the bumper frames."
+  },
+  {
+   "name": "Heavy italic condensed sans (Anton style)",
+   "role": "RULE number title",
+   "conf": "inferred",
+   "note": "Seen in the DvKZ second 377 frame."
+  },
+  {
+   "name": "Hand drawn caps (Caveat style)",
+   "role": "board titles and labels",
+   "conf": "inferred",
+   "note": "Seen in the 83fW second 44 board."
+  }
+ ],
+ "accent": {
+  "hex": "#f7931e",
+  "role": "orange frame and bumper",
+  "conf": "seen"
+ },
+ "emphasis_methods": [
+  {
+   "method": "Last word of a caption dim then brightening",
+   "conf": "seen"
+  },
+  {
+   "method": "Orange italic heavy title with dark outline on face cam (RULE number)",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow highlight on a screenshot (DvKZ second 34)",
+   "conf": "seen"
+  },
+  {
+   "method": "Gold small caps label above a white heading (8ZC1 second 500)",
+   "conf": "seen"
+  },
+  {
+   "method": "Blue glow dot before each bullet (jJIO second 20)",
+   "conf": "seen"
+  }
+ ],
+ "style_lab": {
+  "templates": 17,
+  "font_pairings": 8,
+  "colour_schemes": 4,
+  "backgrounds": 4,
+  "card_styles": 5,
+  "categories": {
+   "Bumper": 3,
+   "Text": 3,
+   "Board": 3,
+   "Layout": 3,
+   "Sponsor": 2,
+   "Caption": 1,
+   "Footage": 1,
+   "Slide": 1
+  },
+  "note": "Counts are for this rebuilt library, not a tool of his."
+ }
+}

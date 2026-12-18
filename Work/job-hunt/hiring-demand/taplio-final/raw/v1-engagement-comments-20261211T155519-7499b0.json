@@ -1,0 +1,135 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7441847337813073921,7444258928940589056)",
+   "post_urn": "urn:li:activity:7441847337813073921",
+   "text": "so real. all the best \"unit tests\" i've found for GTM happen in comment sections and DMs before a single cold email drops. i recycle the same message angle 10x as a comment and can instantly tell if it lands (chairman syndrome, folks debating, crickets, whatever). way noisier than code but at least it's fast feedback, not 3 weeks for \"we got 5 replies\". nobody ever budgets for meme-testing in GTM but it's where all the signal is hiding",
+   "commenter": {
+    "name": "Stefan Repin",
+    "headline": "Head of Demand Generation at Proxima Research",
+    "linkedin_url": "https://www.linkedin.com/in/stefan-repin-enterprisemarketing",
+    "urn": "ACoAABIDCEYBIMfprrSpfsnO3SF6acQpVzDwbVw"
+   },
+   "posted_at": "2026-03-30T05:47:16.302Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7441847337813073921,7442481756487716864)",
+   "post_urn": "urn:li:activity:7441847337813073921",
+   "text": "most loops exist, they're just too slow to be useful.",
+   "commenter": {
+    "name": "Oriol Serra \ud83d\udd01",
+    "headline": "Founder @ CA | GTM Engineering & RevOps",
+    "linkedin_url": "https://www.linkedin.com/in/oriol-serra-tca",
+    "urn": "ACoAABT2L2oBNSp7JbbW8SujWsUxT7BQgr1gZr8"
+   },
+   "posted_at": "2026-03-25T08:05:25.372Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7441847337813073921,7442064250652532737)",
+   "post_urn": "urn:li:activity:7441847337813073921",
+   "text": "Bang on, loop architecture will shape future revenue systems.",
+   "commenter": {
+    "name": "Sam Lawes",
+    "headline": "Sales Leader | AI GTM Engineer | Trainer | ResponseiQ & Lumenarc",
+    "linkedin_url": "https://www.linkedin.com/in/sam-lawes",
+    "urn": "ACoAAALo2jYB7tBx8ULcDI8eq9Ho7Htk1vOqxUA"
+   },
+   "posted_at": "2026-03-24T04:26:24.224Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7441847337813073921,7442034479902306304)",
+   "post_urn": "urn:li:activity:7441847337813073921",
+   "text": "Tying GTM into tight loops like code makes it possible to iterate campaigns, not just messages.",
+   "commenter": {
+    "name": "Gururaj Pandurangi",
+    "headline": "Founder, ThriveStack.ai. AI visibility & Revenue Intelligence | AI search | Revenue attribution | Ex, Bing, Oracle, Zscaler | 3x founder, 2 exits",
+    "linkedin_url": "https://www.linkedin.com/in/gururajp",
+    "urn": "ACoAAACCwzMBS9am2yviTEeVLNEWYgWhkJ8dWC4"
+   },
+   "posted_at": "2026-03-24T02:28:06.324Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7441847337813073921,7441930228412731393)",
+   "post_urn": "urn:li:activity:7441847337813073921",
+   "text": "This reminds me of an article i read recently, I think it was from Sequoia, on the idea that intelligence & judgement are a completely different concept\n\nThe GTM system you built can have intelligence, but if human judgement is not injected into it it's just going to get side tracked, start focusing on the wrong things, and completely failThat idea i read somewhere that AI is still a very intelligent and incredibly fast, responsible, junior with no judgement still feels more relevant than ever tbh",
+   "commenter": {
+    "name": "Sotiris Gianniris",
+    "headline": "GTM Engineer @Stealth | Documenting GTM builds @ sotirisgianniris.com",
+    "linkedin_url": "https://www.linkedin.com/in/sotirisgianniris",
+    "urn": "ACoAAFKEzQ8BKEjyD_MGmL5C9CiRLYPKrFTtDkc"
+   },
+   "posted_at": "2026-03-23T19:33:50.832Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7441847337813073921,7441924663665917952)",
+   "post_urn": "urn:li:activity:7441847337813073921",
+   "text": "The attribution layer is the closest thing I've found to a proxy signal. Not perfect, but tracking which source, which touchpoint, and which sequence actually correlates with closed deals gives you something to iterate on faster than waiting for reply rates. Still noisy, but directional enough to adjust inputs without a two-week lag....",
+   "commenter": {
+    "name": "Raiyan Alam",
+    "headline": "Founder @ Flowziv | Custom AI systems that automates day to day tasks for Businesses | Audit \u00b7 Build \u00b7 Adopt",
+    "linkedin_url": "https://www.linkedin.com/in/md-raiyan-alam",
+    "urn": "ACoAACaTWIUBNQswiFA60KCSaPMh_LN8lsdUUtI"
+   },
+   "posted_at": "2026-03-23T19:11:44.093Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7441847337813073921,7441895180955242496)",
+   "post_urn": "urn:li:activity:7441847337813073921",
+   "text": "Great insights, thanks for sharing Joe Rhew!",
+   "commenter": {
+    "name": "Christina Parker",
+    "headline": "Immigration Specialist at @Dreem",
+    "linkedin_url": "https://www.linkedin.com/in/christinaparker01",
+    "urn": "ACoAADSoA44BzKiaYnt_XSaN44PL4vrCrAusvww"
+   },
+   "posted_at": "2026-03-23T17:14:34.867Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7441847337813073921,7441888997896822784)",
+   "post_urn": "urn:li:activity:7441847337813073921",
+   "text": "Would love to know how you build the context layer, the scaffolding and all that",
+   "commenter": {
+    "name": "Elliot Roazen",
+    "headline": "Founding Growth @ Basis | Agents that do accounting work",
+    "linkedin_url": "https://www.linkedin.com/in/elliot-roazen",
+    "urn": "ACoAAANK6WoB1xtVA7qnjOm8LPaZjK5PRLoZMqs"
+   },
+   "posted_at": "2026-03-23T16:50:00.711Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7441847337813073921,7441856700208398336)",
+   "post_urn": "urn:li:activity:7441847337813073921",
+   "text": "Building this ourselves right now, it\u2019s such a fun project. Feels like I\u2019m building our very own \u201cJarvis\u201d \ud83d\ude06 \n\nHow did approach the iteration component? Curious how you\u2019re storing improvement and adjustment logs ",
+   "commenter": {
+    "name": "Roshan Kathir",
+    "headline": "Co-Founder @ Kale Acquisition",
+    "linkedin_url": "https://www.linkedin.com/in/roshankathir",
+    "urn": "ACoAAB0CwN0BGIxC-tzRH5UXRC__ZMmJ7xcWmhs"
+   },
+   "posted_at": "2026-03-23T14:41:40.342Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_lfb9HjY1MNA",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

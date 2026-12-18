@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7426625940144750593,7427862935311564800)",
+   "post_urn": "urn:li:activity:7426625940144750593",
+   "text": "tell it!",
+   "commenter": {
+    "name": "Loren S.",
+    "headline": "Senior Technical Product Manager @ Canva | ex-Hubspot",
+    "linkedin_url": "https://www.linkedin.com/in/lorenmscott",
+    "urn": "ACoAAAdpdaoB_pHAzJJfGqKzNvDyn494dEwW2PA"
+   },
+   "posted_at": "2026-02-12T23:55:26.799Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7426625940144750593,7427238340363653120)",
+   "post_urn": "urn:li:activity:7426625940144750593",
+   "text": "Spot on Nico, bad data is always the silent killer in GTM. Layer 1 is where most teams try to cut corners",
+   "commenter": {
+    "name": "S. Can Tima\u011fur",
+    "headline": "Founder @Allbound OS | Building AI-Native GTM Systems",
+    "linkedin_url": "https://www.linkedin.com/in/cantimagur",
+    "urn": "ACoAABoiKJgBb23gZNJ2TZrw_il8wEVU30YxTVc"
+   },
+   "posted_at": "2026-02-11T06:33:31.759Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7426625940144750593,7426788078062608384)",
+   "post_urn": "urn:li:activity:7426625940144750593",
+   "text": "I knew I liked you",
+   "commenter": {
+    "name": "Isaac Marks",
+    "headline": "Data @ WorkOS",
+    "linkedin_url": "https://www.linkedin.com/in/isaacmarks",
+    "urn": "ACoAAAxXFIkBE1mwpQXGaWi_AwluaaTZtt6Txuo"
+   },
+   "posted_at": "2026-02-10T00:44:20.861Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7426625940144750593,7426659247565869056)",
+   "post_urn": "urn:li:activity:7426625940144750593",
+   "text": "OMG this is soooo good! Nico Druelle afraid to ask you which tools you used there coz it might come across too basic \ud83d\ude06 - but I would kill for a visual of this architecture - do you have any schemas we can study?  \ud83d\ude4f ",
+   "commenter": {
+    "name": "Maja Voje",
+    "headline": "AI-native GTM motions, tested before shared | Author of the best-selling book Go-To-Market Strategist & GTM Strategist newsletter",
+    "linkedin_url": "https://www.linkedin.com/in/majavoje",
+    "urn": "ACoAAAL6OyYBCBQRTQk0GjfaC6CgpxPFlAC0Vsw"
+   },
+   "posted_at": "2026-02-09T16:12:25.277Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7426625940144750593,7426649004165263360)",
+   "post_urn": "urn:li:activity:7426625940144750593",
+   "text": "Fixing the foundation unlocked speed overnight.",
+   "commenter": {
+    "name": "Neha Mantri",
+    "headline": "VP Marketing | Brand to Pipeline | GTM & Demand Generation | B2B SaaS | EMEA | AI-First| Founder & Creator",
+    "linkedin_url": "https://www.linkedin.com/in/neha-mantri-vpmarketing",
+    "urn": "ACoAAAHnlo0BS6rvwVLoUgafAtWDX7cjpD5GpMk"
+   },
+   "posted_at": "2026-02-09T15:31:43.060Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_CLTK9hwJkpM",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "creator": "Nick Saraev",
+ "colours_final_intro_seconds_2539_to_2575": [
+  [
+   "#fcfcfc",
+   0.435
+  ],
+  [
+   "#cccccc",
+   0.177
+  ],
+  [
+   "#0c0c0c",
+   0.099
+  ],
+  [
+   "#6c6c54",
+   0.067
+  ],
+  [
+   "#9cb49c",
+   0.066
+  ],
+  [
+   "#9c9c9c",
+   0.043
+  ],
+  [
+   "#6c8484",
+   0.033
+  ],
+  [
+   "#b4b49c",
+   0.027
+  ]
+ ],
+ "colours_published_video_165_230": [
+  [
+   "#0c0c0c",
+   0.397
+  ],
+  [
+   "#fcfcfc",
+   0.135
+  ],
+  [
+   "#242424",
+   0.119
+  ],
+  [
+   "#6c6c54",
+   0.038
+  ],
+  [
+   "#9cb49c",
+   0.037
+  ],
+  [
+   "#9c9c84",
+   0.028
+  ],
+  [
+   "#cccccc",
+   0.027
+  ],
+  [
+   "#b4b49c",
+   0.026
+  ]
+ ],
+ "fonts": [
+  {
+   "name": "Chakra Petch 700",
+   "role": "titles, numbers, labels in the house style",
+   "count_in_final_intro_graphics": 6,
+   "conf": "measured",
+   "note": "He names it on screen: library header reads 'Chakra Petch'; style lab summary line reads 'Chakra Petch 700 + Chakra Petch'"
+  },
+  {
+   "name": "Instrument Serif + Manrope",
+   "role": "source style before the font test, and the published long videos",
+   "count_in_final_intro_graphics": 0,
+   "conf": "measured",
+   "note": "Pairing 0 in the style lab is labelled 'source'"
+  },
+  {
+   "name": "Inter-like sans",
+   "role": "page UI, captions",
+   "conf": "inferred"
+  }
+ ],
+ "accent": {
+  "hex": "#e53913",
+  "role": "single accent on the one point",
+  "conf": "measured"
+ },
+ "emphasis_methods": [
+  {
+   "method": "Accent colour on the number or the last phrase",
+   "conf": "seen"
+  },
+  {
+   "method": "Font swap serif to sans inside one headline",
+   "conf": "seen"
+  },
+  {
+   "method": "Strike-through of old prices",
+   "conf": "measured"
+  },
+  {
+   "method": "Pop scale on the key number",
+   "conf": "measured"
+  }
+ ],
+ "style_lab": {
+  "font_pairings": 31,
+  "colour_schemes": 9,
+  "backgrounds": 4,
+  "card_styles": 5,
+  "templates": 54,
+  "categories": {
+   "Data": 11,
+   "Process": 10,
+   "Compare": 10,
+   "UI": 11,
+   "Emphasis": 10,
+   "Explain": 1,
+   "Structure": 1
+  },
+  "conf": "measured"
+ }
+}

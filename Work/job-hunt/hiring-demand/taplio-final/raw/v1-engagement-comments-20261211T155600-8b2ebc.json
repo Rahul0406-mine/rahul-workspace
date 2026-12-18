@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7469481392868048896)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "No one would do this, not even Claude",
+   "commenter": {
+    "name": "Connor Slagle",
+    "headline": "AI Software Engineer | ML Engineer | Data Scientist | Chemical Engineer",
+    "linkedin_url": "https://www.linkedin.com/in/connorslagle",
+    "urn": "ACoAAAg5BkUBuE4ac773dku0exHOW0LQcNRfhxo"
+   },
+   "posted_at": "2026-06-07T20:12:20.314Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7468910578259042305)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "They will just be burning API credits on unnecessary features rather than using those same credits to fund features that their users actually need. ",
+   "commenter": {
+    "name": "Siddhant Singh",
+    "headline": "Founder @ Vinespire | Full-Stack Developer",
+    "linkedin_url": "https://www.linkedin.com/in/siddhant-singh-4376a0255",
+    "urn": "ACoAAD7thGsB-sm03jRxNiT4-Bljb3g2_67gfTI"
+   },
+   "posted_at": "2026-06-06T06:24:07.506Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7468890015436185600)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "This is a great reminder that technical discernment is more valuable than ever as we integrate these new tools into our workflows.",
+   "commenter": {
+    "name": "Artem Bredikhin",
+    "headline": "Developer",
+    "linkedin_url": "https://www.linkedin.com/in/artem-bredikhin-257570197",
+    "urn": "ACoAAC4t5GMBLxK9OLQlEZTQMHpRnOUU7L4pzxc"
+   },
+   "posted_at": "2026-06-06T05:02:24.946Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7468789175283113985)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "You ate the onion.\n\nThis is a joke, it's not real code. An LLM would not write code like this. This particular code has joke params that won't even run. A person might write code like this, if they were intentionally trying to write something as bad as possible I suppose. \n\nWhere are you \"seeing this everywhere right now\"?",
+   "commenter": {
+    "name": "Ryan Elkins",
+    "headline": "AI Product Manager | Building Voice AI Agents at Scale | Platform & Integration Expert | Ex-Founder",
+    "linkedin_url": "https://www.linkedin.com/in/ryanelkins",
+    "urn": "ACoAAACyMPQB5KnWsYLqNUL_mej-pe-gTKrDDGU"
+   },
+   "posted_at": "2026-06-05T22:21:42.781Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7468731694204948480)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "it makes perfect sense.  (1) if you are compensated based on number of tokens consumed then do this.  (2) if you asked an LLM to generate code for you then it will probably be verbose",
+   "commenter": {
+    "name": "Martin Ayers",
+    "headline": "Software Engineer",
+    "linkedin_url": "https://www.linkedin.com/in/martin-ayers-6150342a4",
+    "urn": "ACoAAElU0XEBoSJxTpG_ga8yb0vjRkSevwViuVE"
+   },
+   "posted_at": "2026-06-05T18:33:18.224Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7468656416891920384)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "Who would even code like that for such simple tasks. And this kind of \u201creasoning\u201d based solutions to basic tasks will not even be 100%. YMMV",
+   "commenter": {
+    "name": "Ajitesh Das",
+    "headline": "AI Product Manager | Shipped AI learning coach + automated customized assessments | Scaled Revenues $100K\u2192$3M MRR | Ex-Accenture, Ex-KPMG",
+    "linkedin_url": "https://www.linkedin.com/in/ajitesh-shankar-das",
+    "urn": "ACoAAAeh2kMBZakLLn3C9ZnyY5RC0k8HEK_2Jtg"
+   },
+   "posted_at": "2026-06-05T13:34:10.713Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7468643293317472258)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "Same thing happens in ecom. Brands bolt AI onto a process that a well-configured Klaviyo flow could handle, then wonder why it feels bloated. The skill is knowing which problems actually need intelligence and which just need execution.",
+   "commenter": {
+    "name": "Scott Overbeck",
+    "headline": "Founder @ SalesLead.ai | Fully managed client and customer follow-up | Former SVP, BNY Mellon",
+    "linkedin_url": "https://www.linkedin.com/in/scottdoverbeck",
+    "urn": "ACoAABKmRkoBRTpEa11ZSLbcETOThMEnIsdy4Wk"
+   },
+   "posted_at": "2026-06-05T12:42:01.810Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7468605797904867328)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "Hahahahahahaha absolute facts. AI Sales tools will literally prompt an LLM to check if a person hit their sales goal this week instead of a count >= target ",
+   "commenter": {
+    "name": "Samuel K.",
+    "headline": "I sell ads & build stuff",
+    "linkedin_url": "https://www.linkedin.com/in/samuel-willdridge-kalepa",
+    "urn": "ACoAABhyu9MBbwKLe5aW8_d-zYPRkv2ccP0AnMs"
+   },
+   "posted_at": "2026-06-05T10:13:02.206Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7468381432873115649)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "The wrapper instinct makes sense - AI is what everyone's reaching for.\nThe engineers who get promoted next year are the ones who knew when not to use it.",
+   "commenter": {
+    "name": "Alexandru G.",
+    "headline": "Mobile App Acquisition | Helping Founders Exit Profitable Digital Products | B2Lance",
+    "linkedin_url": "https://www.linkedin.com/in/alexandru-grimacovschi",
+    "urn": "ACoAAB5IK6YBW0QadXoyAG9YHll4LXe0IWtpUkc"
+   },
+   "posted_at": "2026-06-04T19:21:29.415Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7467556892869836802,7468244022608863233)",
+   "post_urn": "urn:li:activity:7467556892869836802",
+   "text": "what you'll find is that as attention tokens become cheaper, this will actually be a non-issue. \n\nWe are bypassing human memory just like we did when we invented stone tablets some 4-5000 years ago ",
+   "commenter": {
+    "name": "David Stubbs",
+    "headline": "Doing weird and useful AI things for good people",
+    "linkedin_url": "https://www.linkedin.com/in/davidstubbss",
+    "urn": "ACoAAB5JjIMBaSwAJpbl-uvR49GCh_Qh23eGveg"
+   },
+   "posted_at": "2026-06-04T10:15:28.255Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_OElWgjFzNjc",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

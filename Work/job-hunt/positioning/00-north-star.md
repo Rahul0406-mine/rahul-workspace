@@ -12,6 +12,10 @@ This remains a target story. A build can strengthen an application; it cannot gu
 
 ## The positioning
 
+**Core line (Rahul, decided in his 2026-12-10 ChatGPT conversation, recorded 2026-12-12): I am figuring out how to do the work of 2 to 10 person GTM teams.** One person learning to build and run a whole GTM engine with systems and automation, documenting experiments and failures. This is an experiment in progress, not a claim: never say the work of a team has already been replaced. Evidence for it comes from the builds below.
+
+**Direction behind it (DEC-280):** full-stack GTM as an experiment on how much of a GTM team's work one person can build and run with systems and AI. Flagship: the One-Person GTM Operating System, built one part at a time. Content is a documentary of what gets built, tested and learned. Base documents: `Work/condensed/linkedin-x-gtm-roadmap.md` (function map of 10 functions, 238 tasks). Next: classify tasks, pick first workflows, pick one test company. Main lane (DEC-281): GTM systems and automation, with this experiment as the larger story.
+
 For growing companies whose revenue work is constrained by disconnected data and manual handoffs, my target is to become a go-to-market engineer who turns a researched problem into a tested, maintainable system. Company-specific evidence is the basis of the pitch. Tools support that work; the tool list is not the positioning.
 
 Series A and Series B companies, full-time roles, and remote work at United States or United Kingdom companies are the preferred starting point. Other locations and onsite roles remain in scope. See [fit and limits](06-fit-and-limits.md).

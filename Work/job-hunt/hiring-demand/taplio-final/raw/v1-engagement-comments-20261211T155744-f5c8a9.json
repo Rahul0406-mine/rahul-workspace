@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7493141169523208193)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "Great initiative!",
+   "commenter": {
+    "name": "Martin Obretenov",
+    "headline": "Applied AI | GTM | Advisor | Builder",
+    "linkedin_url": "https://www.linkedin.com/in/gtmphd",
+    "urn": "ACoAAAmPZkABw6Pey3nw8uvOSGbyeqhu9i-A3po"
+   },
+   "posted_at": "2026-08-12T03:07:50.646Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7490098500727341058)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "Great stuff Jai!",
+   "commenter": {
+    "name": "Sotiris Gianniris",
+    "headline": "GTM Engineer @Stealth | Documenting GTM builds @ sotirisgianniris.com",
+    "linkedin_url": "https://www.linkedin.com/in/sotirisgianniris",
+    "urn": "ACoAAFKEzQ8BKEjyD_MGmL5C9CiRLYPKrFTtDkc"
+   },
+   "posted_at": "2026-08-03T17:37:21.876Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489945527418138624)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "Coming from RevOps/analytics, not engineering, and I've built our full company AI system anyway. The mental model transfer was much smaller than the syntax gap. GTMAsCode is real, but 'code' overstates the barrier for GTM people.\u00a0",
+   "commenter": {
+    "name": "Kareem Fareed",
+    "headline": "Founder @ NERV | AI & Automation Specialist | Turning Processes Into Reliable AI Systems",
+    "linkedin_url": "https://www.linkedin.com/in/kareem-fareed-5a817916b",
+    "urn": "ACoAAChs8xAB8Q9yGebwUixkXQsLNHBOmfStpk8"
+   },
+   "posted_at": "2026-08-03T07:29:30.196Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489299482174574592)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "What a combination, love this.",
+   "commenter": {
+    "name": "Jorge B. Mac\u00edas \ud83c\uddf5\ud83c\uddf7",
+    "headline": "Founder @ The GTM Engineering Company",
+    "linkedin_url": "https://www.linkedin.com/in/jorge-b-macias",
+    "urn": "ACoAAB-7Cn0B0Oev_QYfxUOKNMBNExJcv2azczA"
+   },
+   "posted_at": "2026-08-01T12:42:21.007Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489143401016131584)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "Sponsoring the scholarships is a good use of that budget.\n\nOn GTM as code, what usually decides whether it sticks is not whether the team can write code, it is whether the workflow being encoded is stable. Encoding a process that still changes every month just moves the maintenance somewhere less visible.\n\nThe teams getting real leverage tend to automate the steps that have not changed in a year first, and leave the moving parts manual until they settle.",
+   "commenter": {
+    "name": "Paul Crinigan",
+    "headline": "Agentic AI Systems, Training Data and Model Fine Tuning | Founder, AI Apps API | Built JoAeon, a 7B model that runs 24 hours a day.",
+    "linkedin_url": "https://www.linkedin.com/in/paul-crinigan-488124a",
+    "urn": "ACoAAAHMK6gBUlNjnzOuGeit6jGjNc0b1EETrFo"
+   },
+   "posted_at": "2026-08-01T02:22:08.358Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489116975462371328)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "So grateful for the sponsorship and the credits, and excited for what you're building and for the partnership overall, Jai Toor!",
+   "commenter": {
+    "name": "Nathan Lippi \ud83e\udd7e",
+    "headline": "Clay & Claude Code Sprints for B2B orgs. Trained 40+ Clay employees; life-changing GTM Engineering network. For teams and individuals.",
+    "linkedin_url": "https://www.linkedin.com/in/nathanlippi",
+    "urn": "ACoAAAMz7F8BRj8Vz9Vm9YSj-unwCUUQ9feXijY"
+   },
+   "posted_at": "2026-08-01T00:37:08.016Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489086292320731136)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "Great move! ",
+   "commenter": {
+    "name": "Jessica Ashar",
+    "headline": "VP of Revenue Operations | GTM Strategy, Operations & Enablement Leader | Passionate about helping Revenue Organizations Thrive!",
+    "linkedin_url": "https://www.linkedin.com/in/jessicaashar",
+    "urn": "ACoAAAFv-poBrQYEZlFW8p072RLLBk4fnXgPPpU"
+   },
+   "posted_at": "2026-07-31T22:35:12.584Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489078224367439872)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "Cooool ",
+   "commenter": {
+    "name": "Emils Veveris",
+    "headline": "The API for company ad data | Tinkering @ XO & Adyntel",
+    "linkedin_url": "https://www.linkedin.com/in/emilsveveris",
+    "urn": "ACoAAATcswoBIk0AGhgsqtANseL2KNllfF8_0YA"
+   },
+   "posted_at": "2026-07-31T22:03:09.035Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489070213842464769)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "Love this",
+   "commenter": {
+    "name": "Spencer Tahil",
+    "headline": "Agentic Revenue Growth, Fractional, 5.11c climber",
+    "linkedin_url": "https://www.linkedin.com/in/spencertahil",
+    "urn": "ACoAACYzy4QB6koefZAD7T06ElaEYB5WfsbZA8U"
+   },
+   "posted_at": "2026-07-31T21:31:19.177Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489043945922961408)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "So glad you are supporting the scholarships! Thank you!! ",
+   "commenter": {
+    "name": "Bharat Devana \ud83c\udf41",
+    "headline": "\ud83d\ude80 Clay Expert | \ud83e\udd7e Clay Bootcamp | Self-Taught Techie \ud83d\udc68\ud83c\udffb\u200d\ud83d\udcbb",
+    "linkedin_url": "https://www.linkedin.com/in/bharat-devana",
+    "urn": "ACoAACfYulsBhu3CiUhlsoLMMfVVE-1DDUC5ufQ"
+   },
+   "posted_at": "2026-07-31T19:46:56.417Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_kjiaDZWVwwI",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7431347146848628737,7431628308397658112)",
+   "post_urn": "urn:li:activity:7431347146848628737",
+   "text": "Malo Brinquin \ud83e\udd47 ",
+   "commenter": {
+    "name": "Valentin Roume",
+    "headline": "GTM Engineer",
+    "linkedin_url": "https://www.linkedin.com/in/valentinroume",
+    "urn": "ACoAABtEYXYBgX9-pk_Qxw9m2jnhnkj5TgZMA5w"
+   },
+   "posted_at": "2026-02-23T09:17:41.700Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7431347146848628737,7431624713669390336)",
+   "post_urn": "urn:li:activity:7431347146848628737",
+   "text": "Listening to Guillaume \"\ud835\udc6e\" Cabane on a podcast, he talked about the concept of \"effective craziness\" as a characteristic of top-growth operators. \n\nHis theory was that France produces a lot of those because of the latin culture/roots & I assume the low-budget theory checks out. \n\nI remember spending lots of time on growthhacking.fr back in the days, which was very active, and seeing the likes of Thomas Lucy, Brice Maurln & other FR SaaS founders. \n\nThat said, the best GTM Engineer I've seen isn't French, he's from the Dominican Republic (cc Kenny Damian)... & the Latin theory does check out!",
+   "commenter": {
+    "name": "Michel Lieben \ud83e\udde0",
+    "headline": "CEO at ColdIQ | Build GTM Systems with Unlimited Data \ud83d\udc49 coldiq.com",
+    "linkedin_url": "https://www.linkedin.com/in/michel-lieben",
+    "urn": "ACoAABz69VcBRJaBY9RjHepUO_eOzgx7ou7WMl8"
+   },
+   "posted_at": "2026-02-23T09:03:24.650Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7431347146848628737,7431602616050061313)",
+   "post_urn": "urn:li:activity:7431347146848628737",
+   "text": "Respect for calling this out Nico",
+   "commenter": {
+    "name": "S. Can Tima\u011fur",
+    "headline": "Founder @Allbound OS | Building AI-Native GTM Systems",
+    "linkedin_url": "https://www.linkedin.com/in/cantimagur",
+    "urn": "ACoAABoiKJgBb23gZNJ2TZrw_il8wEVU30YxTVc"
+   },
+   "posted_at": "2026-02-23T07:35:36.167Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7431347146848628737,7431599760739885056)",
+   "post_urn": "urn:li:activity:7431347146848628737",
+   "text": "I heard a rumor that they all work out of a single building in Paris, true? :)",
+   "commenter": {
+    "name": "Imran Patel \u26a1\ufe0f",
+    "headline": "Founder, Syft Data | Converting intent signals into pipeline for B2B GTM teams",
+    "linkedin_url": "https://www.linkedin.com/in/imranspatel",
+    "urn": "ACoAAAB23JQBIKpKqf1o2k-iHYMwculf2W8kKnA"
+   },
+   "posted_at": "2026-02-23T07:24:15.408Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7431347146848628737,7431423247331635200)",
+   "post_urn": "urn:li:activity:7431347146848628737",
+   "text": "100%. French GTM engineers are like special forces in the military: less budget, more autonomy, get it done anyway",
+   "commenter": {
+    "name": "Aurelien Aubert \ud83e\uddf1",
+    "headline": "GTM infra for coding agents (YC23) | Co-Founder @ Cargo",
+    "linkedin_url": "https://www.linkedin.com/in/auree",
+    "urn": "ACoAABD0gp0BR14ZXbYoHgYh-zRktl_bb8quK3Q"
+   },
+   "posted_at": "2026-02-22T19:42:51.332Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7431347146848628737,7431410016743669760)",
+   "post_urn": "urn:li:activity:7431347146848628737",
+   "text": "Edouard U., Max SUTRA, J\u00e9r\u00f4me Tabouis \ud83e\udde9 ",
+   "commenter": {
+    "name": "James Hunsberger",
+    "headline": "Head of GTM Technology at Harvey",
+    "linkedin_url": "https://www.linkedin.com/in/jbhunsberger",
+    "urn": "ACoAAAxJDIcBdhJ4Wq5R7Mco2y3EIv4H8a0Obyc"
+   },
+   "posted_at": "2026-02-22T18:50:16.914Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7431347146848628737,7431396841260220416)",
+   "post_urn": "urn:li:activity:7431347146848628737",
+   "text": "Martin Thomas & Kaio Araujo, for sure \ud83d\ude09",
+   "commenter": {
+    "name": "Hugo Cornu",
+    "headline": "Freelance RevOps & GTM Engineer (check my bio)",
+    "linkedin_url": "https://www.linkedin.com/in/hugo-cornu",
+    "urn": "ACoAABvs8TcBlfgYF02Zc28WsPFC1mjGcGAJuPo"
+   },
+   "posted_at": "2026-02-22T17:57:55.633Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_QA33x8xxpk",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

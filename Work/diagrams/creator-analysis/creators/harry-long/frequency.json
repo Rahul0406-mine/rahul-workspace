@@ -1,0 +1,123 @@
+{
+ "creator": "Harry Long",
+ "colours_niAKQyv5hZU_whole_video": [
+  [
+   "#03070b",
+   0.01
+  ],
+  [
+   "#f7f7f7",
+   0.009
+  ],
+  [
+   "#f9f9f7",
+   0.009
+  ],
+  [
+   "#f8f4eb",
+   0.008
+  ],
+  [
+   "#f3f4f4",
+   0.008
+  ],
+  [
+   "#fafaf8",
+   0.007
+  ],
+  [
+   "#f9f8f6",
+   0.007
+  ],
+  [
+   "#f5f5f6",
+   0.007
+  ]
+ ],
+ "colours_4HcU5leyATA_whole_video": [
+  [
+   "#0f141e",
+   0.038
+  ],
+  [
+   "#f9f9f9",
+   0.034
+  ],
+  [
+   "#cbd2c4",
+   0.03
+  ],
+  [
+   "#cad2c4",
+   0.02
+  ],
+  [
+   "#cad1c3",
+   0.019
+  ],
+  [
+   "#11151e",
+   0.018
+  ],
+  [
+   "#121620",
+   0.018
+  ],
+  [
+   "#cbd2c5",
+   0.016
+  ]
+ ],
+ "colour_labels": {
+  "colours_niAKQyv5hZU_whole_video": "Whole video niAKQyv5hZU (measured from palette.csv, mean share over all seconds)",
+  "colours_4HcU5leyATA_whole_video": "Whole video 4HcU5leyATA (measured from palette.csv, mean share over all seconds)"
+ },
+ "fonts": [
+  {
+   "name": "Inter-like bold sans",
+   "role": "headlines, step labels and titles",
+   "conf": "inferred",
+   "note": "Closest match by eye on frames of the first video; not named on screen."
+  }
+ ],
+ "accent": {
+  "hex": "#3b91fb",
+  "role": "Step labels, cursor, wipe",
+  "conf": "measured",
+  "note": "Palette colours within 60 of this blue in 228 of 917 seconds (first video) and 35 of 669 seconds (second video)."
+ },
+ "emphasis_methods": [
+  {
+   "method": "White glow on headline",
+   "conf": "seen"
+  },
+  {
+   "method": "Letters typed one by one with last letter dropped low",
+   "conf": "seen"
+  },
+  {
+   "method": "Blue accent on step labels",
+   "conf": "seen"
+  },
+  {
+   "method": "Punch-in zoom on the face cam",
+   "conf": "measured"
+  }
+ ],
+ "style_lab": {
+  "font_pairings": 8,
+  "colour_schemes": 2,
+  "backgrounds": 1,
+  "card_styles": 1,
+  "templates": 21,
+  "categories": {
+   "Emphasis": 6,
+   "Process": 3,
+   "UI": 7,
+   "Structure": 4,
+   "Brand": 1
+  },
+  "conf": "measured",
+  "note": "Counts of the rebuilt components, fonts and colour schemes in harry.js."
+ }
+}

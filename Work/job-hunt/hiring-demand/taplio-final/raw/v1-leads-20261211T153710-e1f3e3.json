@@ -1,0 +1,48 @@
+{
+ "data": [
+  {
+   "id": "880597348",
+   "username": "antoine-blitz-5581b7373",
+   "profile_url": "https://www.linkedin.com/in/antoine-blitz-5581b7373",
+   "name": "Antoine Blitz",
+   "headline": "Founder @BlitzAPI \u2014 B2B Data APIs",
+   "location": "New York, United States",
+   "country": "United States",
+   "job_title": "Founder \u2014 BlitzAPI",
+   "department": "Operations",
+   "company_name": "BlitzAPI",
+   "company_username": "blitz-api",
+   "company_industry": "Technology, Information and Media",
+   "company_size": 4,
+   "followers_count": 6262,
+   "connections_count": 500,
+   "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/lemlead-1550215508.jpg",
+   "refreshed_at": "2026-11-19 04:36:19 UTC"
+  },
+  {
+   "id": "796972350",
+   "username": "m-mudasir-chandio-5487b42ba",
+   "profile_url": "https://www.linkedin.com/in/m-mudasir-chandio-5487b42ba",
+   "name": "M Mudasir Chandio",
+   "headline": "Founder @Proventu AI | AI Forward Deployed Engineer | AI Agency Infrastructure & GTM Automation",
+   "location": "Hyderabad City Taluka, Hyderabad District, Sindh, Pakistan",
+   "country": "Pakistan",
+   "job_title": "Founder and CEO",
+   "job_level": "Executive Leadership",
+   "department": "Operations",
+   "company_name": "Proventu AI",
+   "company_username": "proventu-ai",
+   "company_size": 2,
+   "followers_count": 1957,
+   "connections_count": 500,
+   "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/lemlead-1285950728.jpg",
+   "refreshed_at": "2026-11-26 03:25:06 UTC"
+  }
+ ],
+ "meta": {
+  "request_id": "req_nX6z9TlUyVE",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJvZmZzZXQiOjV9"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7425523709609766912,7425527296393965569)",
+   "post_urn": "urn:li:activity:7425523709609766912",
+   "text": "Love this - really strong breakdown of a powerful GTM system ",
+   "commenter": {
+    "name": "Tom Grainger",
+    "headline": "Leading GTM @ Advanced Client",
+    "linkedin_url": "https://www.linkedin.com/in/tom-grainger-",
+    "urn": "ACoAAD1YRNMB7oyX1b4trr1XyllJDuaJCTYggb8"
+   },
+   "posted_at": "2026-02-06T13:14:27.087Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7425523709609766912,7425525873681813504)",
+   "post_urn": "urn:li:activity:7425523709609766912",
+   "text": "I've been running Google Ads for B2B since 2022, and connecting ad engagement directly to pipeline in HubSpot has completely changed how efficiently everything compounds.",
+   "commenter": {
+    "name": "Scott Gelber",
+    "headline": "Helping SaaS marketing leaders generate more qualified pipeline from their existing $10K+/mo ad spend | Trusted by 30+ SaaS companies | $10M+ in client pipeline since 2022",
+    "linkedin_url": "https://www.linkedin.com/in/scott-gelber",
+    "urn": "ACoAAAzCbYMBmCyaAqmF422UgTy1Uu25zlUrPgw"
+   },
+   "posted_at": "2026-02-06T13:08:47.886Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7425523709609766912,7425525101804216320)",
+   "post_urn": "urn:li:activity:7425523709609766912",
+   "text": "building a signal based funnel and taking full advantage of our content creation has been GOLD",
+   "commenter": {
+    "name": "Suji Goetzke",
+    "headline": "American Who Cold Calls the UK @ Trellus \u2013 Dial in a CRM, Not a New Tab",
+    "linkedin_url": "https://www.linkedin.com/in/suji-goetzke",
+    "urn": "ACoAADOM6cwB9VGHnu43BL34aP_EbYJNxMInluo"
+   },
+   "posted_at": "2026-02-06T13:05:43.855Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7425523709609766912,7425524887404019712)",
+   "post_urn": "urn:li:activity:7425523709609766912",
+   "text": "P.S. \ud83d\udea8 This post relates to my last one - Top GTM teams obsess over the 4% lifts no one else sees.\n\nSales is a game of marginal gains... across the entire funnel \n\n4% better connect rate, 7% more conversations can equate to millions in pipeline \n\nRevenue targets at an all time high \n\nBudgets on the floor \n\nThe only option is to optimise \n\nGood news if you've already got an outbound motion \n\nYou only need to make marginal gains across the entire funnel to hit your targets \n\nLet's do some maths:..\n\nLet's say your current metrics are:\n\nReps: 2\nDials per rep per day: 70\nConnect rate: 5%\nPitch rate: 50%\nConversation rate: 70%\nMeeting rate: 17%\n\nSo that's 8\u20139 meetings per month with these metrics.\n\n---\n\nNew numbers:\n\nReps: 2\nDials per rep per day: 100 \nConnect rate: 15%\nPitch rate: 50%\nConversation rate: 70%\nMeeting rate: 25%\n\nNOW you're looking at 52\u201358 meetings per month with these metrics.\n\nHUGE jump just by optimising the funnel. \n\nNow if you're still under budget pressure, you could let one rep go, still be booking 26 meetings and save $50k-$100k in rep fees. \n\n(Obviously, this isn\u2019t infinitely scalable due to TAM constraints. But with a smaller TAM, you can lower dial volume and run a more in-depth ABM play.) \n",
+   "commenter": {
+    "name": "Louis Young",
+    "headline": "Founder & COO @ Advanced Client | Complex GTM Engineering for B2B companies",
+    "linkedin_url": "https://www.linkedin.com/in/louis-young-ac",
+    "urn": "ACoAADrqI1EBYxgXGDsns9wuSxhc2wE6rk73EIM"
+   },
+   "posted_at": "2026-02-06T13:04:52.739Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7425523709609766912,7425524756617265152)",
+   "post_urn": "urn:li:activity:7425523709609766912",
+   "text": "our bread and butter!! \ud83e\udd29 \ud83e\udd1d ",
+   "commenter": {
+    "name": "Suji Goetzke",
+    "headline": "American Who Cold Calls the UK @ Trellus \u2013 Dial in a CRM, Not a New Tab",
+    "linkedin_url": "https://www.linkedin.com/in/suji-goetzke",
+    "urn": "ACoAADOM6cwB9VGHnu43BL34aP_EbYJNxMInluo"
+   },
+   "posted_at": "2026-02-06T13:04:21.556Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_VR7nceGES5k",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

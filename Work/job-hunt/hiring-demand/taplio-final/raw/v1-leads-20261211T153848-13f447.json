@@ -1,0 +1,30 @@
+{
+ "data": [
+  {
+   "id": "359600992",
+   "username": "jerry-yang-sjtu",
+   "profile_url": "https://www.linkedin.com/in/jerry-yang-sjtu",
+   "name": "Jerry Yang",
+   "headline": "GTM Engineering leadership. Commerce, Ads, Growth @Block",
+   "location": "Palo Alto, Santa Clara County, California, United States",
+   "country": "United States",
+   "job_title": "Head of GTM engineering",
+   "job_level": "Department Leadership",
+   "department": "Engineering",
+   "company_name": "Block",
+   "company_username": "joinblock",
+   "company_industry": "Financial Services",
+   "company_size": 11867,
+   "followers_count": 773,
+   "connections_count": 500,
+   "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/lemlead-100516484.jpg",
+   "refreshed_at": "2026-12-06 03:46:14 UTC"
+  }
+ ],
+ "meta": {
+  "request_id": "req_QKDxYJCKyaU",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJvZmZzZXQiOjE4fQ"
+ }
+}

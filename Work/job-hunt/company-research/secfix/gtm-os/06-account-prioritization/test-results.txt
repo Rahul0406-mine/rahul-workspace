@@ -1,0 +1,60 @@
+PASS ten rows, one per fit record
+PASS display positions are the whole positions 1 to 10, each once
+PASS only the five opportunity companies carry a triage rank, 1 to 5, each once
+PASS no opportunity rank 6 to 10 exists in the rows or the saved file
+PASS groups: opportunity triage holds the three no known objection, partial and cannot assess; Klarent is review; four are disposition
+PASS no row without a reason: every row passes row validation
+PASS no numeric score field anywhere in the saved rows
+PASS every row shows fit class and timing summary side by side with the counts
+PASS every row lists evidence gaps, unknown count and weak count
+PASS every row keeps review status pending
+PASS fit class on each row equals the saved fit class (priority never rewrites fit)
+PASS class names are the slice 4 version 2 names, none is called fit
+PASS the table says plainly that the ranking is a triage view and not evidence of prospect quality
+PASS the table has three separate groups and the no fit group says no rank
+PASS Klarent sits in the review group, has no triage rank, is not eligible for outreach and is not drafted for
+PASS Klarent has fresh signals and still stays in the review group below every opportunity company
+PASS no fit disposition companies have recheck flags and no rank, in the table and the file
+PASS every disposition flag names the provisional certificate basis (company claim, renewal unknown)
+PASS Kickscale flag says the update stamp is not a verified content change and asks for a comparison with an earlier copy
+PASS order groups are valid and a tampered order is rejected
+PASS a tampered order with Kickscale placed above the opportunity companies is rejected
+PASS a tampered order with Klarent placed above the opportunity companies is rejected
+PASS disposition order is identical with all signals removed (timing has no effect inside no fit)
+PASS a rule set that lets timing move no fit companies is refused
+PASS timing never lifts a no fit: with timing placed first in the key order, every no fit and review company still sits below every opportunity company
+PASS recheck flags do not move anyone: positions equal the slice 4 position
+PASS reebuild stays cannot assess, inside the opportunity group
+PASS no rank reason contains negative or purchase intent wording
+PASS not found and not checked signals give the same timing level as stale (unknown is never ranked below known old)
+PASS timing labels use the new wording and never the old overstated label or purchase intent
+PASS not checked and not found counts are shown, not hidden (Valuemize hiring not checked, Sipfront two not found)
+PASS a listed role is counted as listed, not fresh (Kickscale hiring)
+PASS synthetic fixtures never enter the real ranking: output identical with fixtures added
+PASS fixtures are on synthetic companies and the real signal file holds none
+PASS signals not counted as a timing indicator are flagged, not counted (Sipfront 1, Valuemize 2)
+PASS counted plus flagged equals all real signals per company, and fresh plus listed plus stale plus no rule equals counted
+PASS stale is counted only where a rule applied: Kickscale funding is the one stale signal in the cohort
+PASS synthetic setup: the two fit assessments are identical on class, unknown count, weak count and criteria
+PASS synthetic setup: the timing levels differ (A has no fresh signal, B has a fresh signal with hypothesized relevance)
+PASS control: with no signals, the company id decides and A comes first
+PASS DEFAULT TIMING TIE-BREAK: with a fresh signal on B only, B moves above A under the default rules
+PASS without allow_synthetic the synthetic signals are dropped, so the real build never uses them
+PASS a changed rule visibly changes the ranking (timing first and funding window 200 days: Valuemize moves above Sipfront and Delta Labs)
+PASS with timing only as a tie-break, the same shorter window changes timing labels but not the order (declared weakness)
+PASS a changed relevance rule changes counts and is shown (clarait loses its listed signal)
+PASS a rule set with an order that drops a key is refused
+PASS the ten rechecked after slice 5: default order equals the slice 4 order, no position changed
+PASS priority.jsonl on disk equals a fresh build from the inputs (nothing typed by hand)
+PASS DELIBERATE FAILURE: a row with no reason is rejected
+PASS DELIBERATE FAILURE: a row with the reason field missing is rejected
+PASS DELIBERATE FAILURE: a reason that turns unknown into a negative is rejected
+PASS DELIBERATE FAILURE: a triage rank on a no fit company is rejected
+PASS DELIBERATE FAILURE: the old overstated label in a reason is rejected
+PASS DELIBERATE FAILURE: a signal with no fit record (orphan) stops the build
+PASS interface test: fit.jsonl, signals.jsonl and records.jsonl join by company id with no orphans
+PASS interface test: every company has at least one signal record and the counts match signals.jsonl
+PASS interface test: names agree across the three files
+PASS event and version fields: account triaged, rule version 2, hypothetical
+PASS overfit check input: the criteria that change a class when left out are exactly the ones named in overfit-check.md
+59 of 59 passed

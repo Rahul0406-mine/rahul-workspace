@@ -1,0 +1,79 @@
+{
+ "creator": "Diandra Escobar",
+ "colours_bkx6g_whole_video": [
+  [
+   "#101010",
+   0.265
+  ],
+  [
+   "#301010",
+   0.184
+  ],
+  [
+   "#503010",
+   0.182
+  ],
+  [
+   "#503030",
+   0.061
+  ],
+  [
+   "#f0f0f0",
+   0.036
+  ],
+  [
+   "#905030",
+   0.033
+  ],
+  [
+   "#907050",
+   0.03
+  ],
+  [
+   "#b0b0b0",
+   0.026
+  ]
+ ],
+ "colour_labels": {
+  "colours_bkx6g_whole_video": "Whole video Bkx6G (quantised, warm because of the face cam)"
+ },
+ "fonts": [
+  {
+   "name": "Helvetica-like bold sans",
+   "role": "titles, captions, numerals",
+   "conf": "seen",
+   "note": "Closest Google match Inter or Archivo"
+  }
+ ],
+ "accent": {
+  "hex": "#4ecfcd",
+  "role": "key words and glow on dark teal",
+  "conf": "measured"
+ },
+ "emphasis_methods": [
+  {
+   "method": "Cyan on the key word or second line, white elsewhere",
+   "conf": "seen"
+  },
+  {
+   "method": "Capitals for the label",
+   "conf": "seen"
+  }
+ ],
+ "style_lab": {
+  "font_pairings": 8,
+  "colour_schemes": 2,
+  "backgrounds": 4,
+  "card_styles": 5,
+  "templates": 17,
+  "categories": {
+   "Layout": 3,
+   "List": 2,
+   "Text": 2,
+   "Explain": 2,
+   "Screenshot": 5,
+   "Icon": 3
+  },
+  "note": "Counts of this library, she has no tool"
+ }
+}

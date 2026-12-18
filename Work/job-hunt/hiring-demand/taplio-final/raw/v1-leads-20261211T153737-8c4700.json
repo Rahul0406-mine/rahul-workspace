@@ -1,0 +1,73 @@
+{
+ "data": [
+  {
+   "id": "138720763",
+   "username": "charlestidswell",
+   "profile_url": "https://www.linkedin.com/in/charlestidswell",
+   "name": "Charles Tidswell",
+   "headline": "Co-Founder | GTM Engineering | Forward Deployed Engineering | Revenue Transformation | #gtm-gallows",
+   "location": "Singapore",
+   "country": "Singapore",
+   "job_title": "Co-Founder",
+   "job_level": "Ownership / Firm Leadership",
+   "department": "Operations",
+   "company_name": "The GTM Studio",
+   "company_username": "thegtmstudio",
+   "company_industry": "Professional Services",
+   "company_size": 3,
+   "followers_count": 9024,
+   "connections_count": 500,
+   "refreshed_at": "2026-12-05 11:29:37 UTC"
+  },
+  {
+   "id": "137859329",
+   "username": "justinziccardi",
+   "profile_url": "https://www.linkedin.com/in/justinziccardi",
+   "name": "Justin Ziccardi",
+   "headline": "Founder GTM Engineering at True North Operators",
+   "location": "San Francisco, City and County of San Francisco, California, United States",
+   "country": "United States",
+   "job_title": "Founder GTM Engineering",
+   "job_level": "Ownership / Firm Leadership",
+   "department": "Operations",
+   "company_name": "True North Operators",
+   "company_username": "truenorthoperators",
+   "company_industry": "Professional Services",
+   "company_size": 3,
+   "followers_count": 1562,
+   "connections_count": 500,
+   "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/lemlead-1565278.jpg",
+   "refreshed_at": "2026-12-09 03:28:25 UTC"
+  },
+  {
+   "id": "341654788",
+   "username": "nicolasdruelle",
+   "profile_url": "https://www.linkedin.com/in/nicolasdruelle",
+   "name": "Nico Druelle",
+   "headline": "GTM Engineering for the best AI-native companies | Founder @ The Revenue Architects",
+   "location": "San Francisco, City and County of San Francisco, California, United States",
+   "country": "United States",
+   "job_title": "Founder & CEO",
+   "job_level": "Executive Leadership",
+   "department": "Operations",
+   "company_name": "The Revenue Architects",
+   "company_username": "the-revenue-architects",
+   "company_industry": "Technology, Information and Media",
+   "company_size": 6,
+   "followers_count": 11315,
+   "connections_count": 500,
+   "image": "https://ez4cast.s3.eu-west-1.amazonaws.com/linkedinProfilePictures/lemlead-237509454.jpg",
+   "languages": [
+    "Fran\u00e7ais",
+    "Anglais"
+   ],
+   "refreshed_at": "2026-12-06 06:01:15 UTC"
+  }
+ ],
+ "meta": {
+  "request_id": "req_rjaFxEQYqo",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJvZmZzZXQiOjV9"
+ }
+}

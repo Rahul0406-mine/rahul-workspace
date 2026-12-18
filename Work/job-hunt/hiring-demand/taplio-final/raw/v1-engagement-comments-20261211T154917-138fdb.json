@@ -1,0 +1,93 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7443270178714337280,7449011730506190848)",
+   "post_urn": "urn:li:activity:7443270178714337280",
+   "text": "Totally missed it \ud83e\udee0\n\nLove the beret",
+   "commenter": {
+    "name": "Jake Kitchiner",
+    "headline": "Co-Founder | ChannelCrawler | Worlds largest YouTube channel database | B2B Unplugged | Events for senior B2B marketers... ones you actually want to go to",
+    "linkedin_url": "https://www.linkedin.com/in/jakekitchiner",
+    "urn": "ACoAAAvyyXoBHliRQmL1LyOs51pAeSpXQ2f3Vrc"
+   },
+   "posted_at": "2026-04-12T08:33:12.499Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7443270178714337280,7443441566834372608)",
+   "post_urn": "urn:li:activity:7443270178714337280",
+   "text": "Link to register?",
+   "commenter": {
+    "name": "Neil Uko",
+    "headline": "GTM Engineer | GTM Strategy | Clay x n8n x Strategy x Claude Code | Driving Revenue Growth with Outbound, Strategy & AI Automations.",
+    "linkedin_url": "https://www.linkedin.com/in/neil-uko-20b450173",
+    "urn": "ACoAACkttisBJStBgfSGuejMy8DmmY5hteGgD-s"
+   },
+   "posted_at": "2026-03-27T23:39:21.991Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7443270178714337280,7443304008548646912)",
+   "post_urn": "urn:li:activity:7443270178714337280",
+   "text": "The beret >>",
+   "commenter": {
+    "name": "Aly Slater",
+    "headline": "GTM, Strategy & Ops | Clay, FutureFit AI, African Leadership Group",
+    "linkedin_url": "https://www.linkedin.com/in/alyslater",
+    "urn": "ACoAABgFBt4BnQXxDAotBCvgL_pU-vEc1kHI0Og"
+   },
+   "posted_at": "2026-03-27T14:32:45.539Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7443270178714337280,7443285500569735168)",
+   "post_urn": "urn:li:activity:7443270178714337280",
+   "text": "such an interesting closing rate..looking forward to it!",
+   "commenter": {
+    "name": "Amaijan Joseph",
+    "headline": "GTM Engineer | GTM Strategist | Fueling Revenue Growth Through Outbound, AI Automation & Business Growth Strategy | Sales & Growth Strategist for B2B Companies",
+    "linkedin_url": "https://www.linkedin.com/in/amaijan-joseph",
+    "urn": "ACoAAAbD_eQB1GcHfRBKvC4CzfskFyCq7JB1w6c"
+   },
+   "posted_at": "2026-03-27T13:19:12.894Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7443270178714337280,7443275804605579264)",
+   "post_urn": "urn:li:activity:7443270178714337280",
+   "text": "5000% closing rate, and it\u2019s all about Google Meet finesse? Now I have to tune in \ud83d\ude0e\n ",
+   "commenter": {
+    "name": "Timi Digifa",
+    "headline": "GTM Helping B2B leaders build scalable outbound systems",
+    "linkedin_url": "https://www.linkedin.com/in/timi-digifa",
+    "urn": "ACoAAEAPakUBm5WUdmuCwckiqR6mkt5WJXDKaSE"
+   },
+   "posted_at": "2026-03-27T12:40:41.195Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7443270178714337280,7443271015004037120)",
+   "post_urn": "urn:li:activity:7443270178714337280",
+   "text": "\ud83d\udd17 Register here: https://lgm.rocks/eg1",
+   "commenter": {
+    "name": "No\u00ebmie J.",
+    "headline": "\ud83c\udf0e 1st GTM Engineering Recruiter | Trusted by https://www.linkedin.com/redir/suspicious-page?url=Instantly%2eai, Salesforge & YC-backed SaaS | Hiring GTM Engineers, GTM Forward Deployed Engineers & RevOps Leaders | SF, NYC and London | Hiring Now? DM me!",
+    "linkedin_url": "https://www.linkedin.com/in/noemiejacquemin",
+    "urn": "ACoAACKZDW8BGcJMTcHrn7CXz2hbNiL03pNtIZs"
+   },
+   "posted_at": "2026-03-27T12:21:39.266Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_1y6TNpSnEts",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

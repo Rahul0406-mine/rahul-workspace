@@ -1,0 +1,142 @@
+{
+ "creator": "Nate Herk",
+ "colours_39_tricks": [
+  [
+   "#101010",
+   0.531
+  ],
+  [
+   "#f0f0f0",
+   0.125
+  ],
+  [
+   "#909090",
+   0.086
+  ],
+  [
+   "#303030",
+   0.075
+  ],
+  [
+   "#b0b0b0",
+   0.05
+  ],
+  [
+   "#707070",
+   0.028
+  ],
+  [
+   "#505050",
+   0.019
+  ],
+  [
+   "#90b0b0",
+   0.012
+  ]
+ ],
+ "colours_usage_limit": [
+  [
+   "#101010",
+   0.458
+  ],
+  [
+   "#f0f0f0",
+   0.141
+  ],
+  [
+   "#909090",
+   0.09
+  ],
+  [
+   "#b0d0d0",
+   0.083
+  ],
+  [
+   "#303030",
+   0.046
+  ],
+  [
+   "#103030",
+   0.039
+  ],
+  [
+   "#507070",
+   0.024
+  ],
+  [
+   "#101030",
+   0.022
+  ]
+ ],
+ "colour_labels": {
+  "colours_39_tricks": "39 tricks video",
+  "colours_usage_limit": "usage limit video"
+ },
+ "fonts": [
+  {
+   "name": "Clean geometric sans, bold",
+   "role": "headline cards",
+   "conf": "seen",
+   "note": "Large white headline with one coral or teal phrase (frames at 42, 182, 683, 775, 821, 941 s). Exact family not named on screen: closest Inter Tight / Plus Jakarta Sans"
+  },
+  {
+   "name": "Monospace",
+   "role": "terminal, CLAUDE.md code cards",
+   "conf": "seen",
+   "note": "Claude Code terminal and code cards use a mono face"
+  },
+  {
+   "name": "Serif on docs pages",
+   "role": "Claude docs screenshots (not his)",
+   "conf": "seen",
+   "note": "Third party page"
+  }
+ ],
+ "accent": {
+  "hex": "#d57755",
+  "role": "coral, the Claude Code brand colour; one phrase per headline, mascot, pill headers",
+  "conf": "measured"
+ },
+ "accent_2": {
+  "hex": "#55efe0",
+  "role": "teal on the second headline family (a day, 20 agents at once, cache)",
+  "conf": "measured"
+ },
+ "emphasis_methods": [
+  {
+   "method": "One phrase of the headline in coral or teal",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow highlighter on a docs sentence (#e9b711)",
+   "conf": "measured"
+  },
+  {
+   "method": "Orange outline box around a phrase on the terminal",
+   "conf": "seen"
+  },
+  {
+   "method": "Dim vs bright card for before and after (0% dim, 62% coral large)",
+   "conf": "seen"
+  }
+ ],
+ "style_lab": {
+  "templates": 22,
+  "font_pairings": 12,
+  "colour_schemes": 4,
+  "backgrounds": 4,
+  "card_styles": 5,
+  "categories": {
+   "Mascot": 2,
+   "Headline": 4,
+   "Callout": 2,
+   "Compare": 4,
+   "Terminal": 3,
+   "Docs": 1,
+   "Social": 1,
+   "Process": 1,
+   "Data": 4
+  },
+  "conf": "measured"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7440384372978929664,7445352350388727808)",
+   "post_urn": "urn:li:activity:7440384372978929664",
+   "text": "Great!!!!",
+   "commenter": {
+    "name": "Kashan Hussain",
+    "headline": "GTM Engineer & AI Aficionado | Clay Automation",
+    "linkedin_url": "https://www.linkedin.com/in/kashan-hussain-79067a208",
+    "urn": "ACoAADTHxtwBMAwTrgVcIFQhKFvZCWie_st5S3U"
+   },
+   "posted_at": "2026-04-02T06:12:08.290Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440384372978929664,7441278669161078784)",
+   "post_urn": "urn:li:activity:7440384372978929664",
+   "text": "excited to be a part of it !!",
+   "commenter": {
+    "name": "Ahmad Khan",
+    "headline": "GTM Engineer | Clay Automation | Signal-Based Outbound Systems",
+    "linkedin_url": "https://www.linkedin.com/in/ahmad-khan-gtme",
+    "urn": "ACoAAFGcJ0oBSvfLBld4xG9uiSNq7E6Sz_ExjPo"
+   },
+   "posted_at": "2026-03-22T00:24:47.001Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440384372978929664,7440736162031280128)",
+   "post_urn": "urn:li:activity:7440384372978929664",
+   "text": "This one is not to be missed! \ud83d\ude4f",
+   "commenter": {
+    "name": "Igor S.",
+    "headline": "GTME (Go-To-Market Engineer) at The Kiln",
+    "linkedin_url": "https://www.linkedin.com/in/igor-s-034a932a7",
+    "urn": "ACoAAEoFVWgBceCBpqAhq5OUBQq8eEcusx79if8"
+   },
+   "posted_at": "2026-03-20T12:29:03.222Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440384372978929664,7440715664564088833)",
+   "post_urn": "urn:li:activity:7440384372978929664",
+   "text": "Big yes to this. Most teams I talk to just want \"someone technical\" without really knowing if they need an engineer, builder, ops, or architect. It gets messy fast and then everyone is disappointed lol. Curious to hear your framework for getting this right!",
+   "commenter": {
+    "name": "Olivier Tytgat",
+    "headline": "Founder @ Outbound Catalyst | I build the GTM systems behind B2B teams that actually generate revenue - done for you, or built with you",
+    "linkedin_url": "https://www.linkedin.com/in/oliviertytgat",
+    "urn": "ACoAACKOhc8BQVLhse1eHJH8qU0VBS9SNpOdxGo"
+   },
+   "posted_at": "2026-03-20T11:07:36.245Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440384372978929664,7440564824176099329)",
+   "post_urn": "urn:li:activity:7440384372978929664",
+   "text": "Sounds fun, not gonna lie",
+   "commenter": {
+    "name": "Sotiris Gianniris",
+    "headline": "GTM Engineer @Stealth | Documenting GTM builds @ sotirisgianniris.com",
+    "linkedin_url": "https://www.linkedin.com/in/sotirisgianniris",
+    "urn": "ACoAAFKEzQ8BKEjyD_MGmL5C9CiRLYPKrFTtDkc"
+   },
+   "posted_at": "2026-03-20T01:08:13.094Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440384372978929664,7440418204021194752)",
+   "post_urn": "urn:li:activity:7440384372978929664",
+   "text": "amazing! ",
+   "commenter": {
+    "name": "Anthony Richards",
+    "headline": "GTM Engineer at TitanX",
+    "linkedin_url": "https://www.linkedin.com/in/arich1990",
+    "urn": "ACoAAAqTPOkBE9bCockFcrdWxtGenl-5iuQS4go"
+   },
+   "posted_at": "2026-03-19T15:25:36.125Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440384372978929664,7440412481593757696)",
+   "post_urn": "urn:li:activity:7440384372978929664",
+   "text": "Have a blast!!!! ",
+   "commenter": {
+    "name": "Chris Mbanta \ud83c\udf84",
+    "headline": "Brand Partnership | GTM Systems Engineer | Uber driver turned sales guy",
+    "linkedin_url": "https://www.linkedin.com/in/chrismbanta",
+    "urn": "ACoAACBbyOIBEMDNukkHbsoQHsvsoRemOdmMAEY"
+   },
+   "posted_at": "2026-03-19T15:02:51.791Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440384372978929664,7440407262101364736)",
+   "post_urn": "urn:li:activity:7440384372978929664",
+   "text": "Reach+++",
+   "commenter": {
+    "name": "Nayab Osaf",
+    "headline": "Scaling outbound? We engineer it to 7x \u2192 TALK TO YOUR REAL CUSTOMERS!",
+    "linkedin_url": "https://www.linkedin.com/in/nayab-osaf-7xgtm",
+    "urn": "ACoAADCLZygBv8BEabzAHZbQ2wy6erYu9wRKpi0"
+   },
+   "posted_at": "2026-03-19T14:42:07.368Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_QMNJMXxhY",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "creator": "Nate Herk",
+ "video": "hdFfDdPXRVk",
+ "voice_db_median": -17.6,
+ "gap_db_median": -33.5,
+ "quietest_gap_db": -41.7,
+ "wpm_overall": 256.5,
+ "wpm_while_speaking": 267.0,
+ "tempo_bpm_estimate": 117,
+ "tempo_note": "The tempo detector locked onto speech, not music. Do not use.",
+ "tempo_conf": "inferred",
+ "music": {
+  "continuous_bed_found": false,
+  "evidence": "Gaps between words sit at -33.5 dB against voice at -17.6 dB, down to -41.7 dB. A music bed would hold the gaps up.",
+  "conf": "measured"
+ },
+ "sound_effects": {
+  "strong_onsets_outside_speech": 10,
+  "within_0.4s_of_a_cut": 6,
+  "in_final_intro": 0,
+  "note": "Ten strong onsets outside speech in 1052 s, six within 0.4 s of a cut. Few effects. Type cannot be told from the detector.",
+  "conf": "measured",
+  "type_labels": "none assigned"
+ },
+ "onset_times_s": [
+  61.5,
+  230.4,
+  381.63,
+  439.78,
+  477.5,
+  477.54,
+  514.43,
+  637.02,
+  719.46,
+  789.06
+ ],
+ "loudness_10s_median_db": [
+  -18.3,
+  -19.4,
+  -18.6,
+  -20.8,
+  -18.6,
+  -19.0,
+  -17.5,
+  -20.5,
+  -18.2,
+  -18.1,
+  -18.0,
+  -20.9,
+  -17.9,
+  -19.6,
+  -20.1,
+  -19.1,
+  -18.5,
+  -20.4,
+  -19.4,
+  -18.6,
+  -19.8,
+  -20.1,
+  -19.2,
+  -19.0,
+  -20.2,
+  -17.8,
+  -19.0,
+  -19.1,
+  -17.9,
+  -19.9,
+  -19.1,
+  -18.3,
+  -20.3,
+  -19.6,
+  -19.7,
+  -18.4,
+  -18.8,
+  -20.9,
+  -19.8,
+  -19.0,
+  -19.1,
+  -18.1,
+  -18.4,
+  -20.1,
+  -18.9,
+  -20.1,
+  -19.4,
+  -19.0,
+  -20.9,
+  -18.4,
+  -18.6,
+  -18.2,
+  -20.2,
+  -20.6,
+  -18.9,
+  -19.8,
+  -19.0,
+  -18.0,
+  -19.3,
+  -18.2,
+  -19.1,
+  -19.9,
+  -20.4,
+  -18.0,
+  -19.8,
+  -19.9,
+  -18.6,
+  -18.4,
+  -18.3,
+  -17.9,
+  -19.8,
+  -20.3,
+  -18.5,
+  -20.3,
+  -18.3,
+  -20.1,
+  -20.0,
+  -19.8,
+  -19.1,
+  -18.8,
+  -19.4,
+  -18.8,
+  -19.0,
+  -18.4,
+  -19.1,
+  -18.0,
+  -20.6,
+  -19.0,
+  -20.8,
+  -18.1,
+  -18.0,
+  -20.0,
+  -19.1,
+  -18.8,
+  -18.7,
+  -18.9,
+  -19.2,
+  -19.9,
+  -19.5,
+  -18.2,
+  -19.2,
+  -17.9,
+  -17.5,
+  -20.4,
+  -19.1,
+  -29.4
+ ],
+ "segments": {
+  "39 tricks: Intro and level list": {
+   "voice_db_median": -18.9,
+   "wpm": 270.0
+  },
+  "39 tricks: Level 1 to early Level 2": {
+   "voice_db_median": -18.8,
+   "wpm": 243.8
+  },
+  "39 tricks: Mid video": {
+   "voice_db_median": -19.1,
+   "wpm": 263.6
+  },
+  "39 tricks: Level 3 to 4": {
+   "voice_db_median": -19.1,
+   "wpm": 250.4
+  },
+  "39 tricks: Outro": {
+   "voice_db_median": -19.0,
+   "wpm": 268.4
+  },
+  "Usage limit: Intro": {
+   "voice_db_median": -18.9,
+   "wpm": 239.0
+  },
+  "Usage limit: Middle": {
+   "voice_db_median": -19.6,
+   "wpm": 243.0
+  },
+  "Usage limit: End": {
+   "voice_db_median": -19.6,
+   "wpm": 248.3
+  },
+  "[unverified] csuq: First half": {
+   "voice_db_median": -18.6,
+   "wpm": 241.3
+  },
+  "[unverified] csuq: Second half": {
+   "voice_db_median": -19.6,
+   "wpm": 237.7
+  }
+ },
+ "usage_limit_video": {
+  "voice_db_median": -18.1,
+  "gap_db_median": -32.0,
+  "wpm": 244.9,
+  "onsets": [
+   19.46,
+   331.62
+  ]
+ },
+ "limits": [
+  "Soft whooshes under -40 dB would be missed by the onset detector.",
+  "Loudness per segment is the median over all seconds including gaps."
+ ]
+}

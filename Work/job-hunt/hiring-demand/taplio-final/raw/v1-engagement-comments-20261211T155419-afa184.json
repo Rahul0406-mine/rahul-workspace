@@ -1,0 +1,23 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7420115548430303232,7420116558561193985)",
+   "post_urn": "urn:li:activity:7420115549788979200",
+   "text": "You proved that speed without clarity is just a different kind of delay.",
+   "commenter": {
+    "name": "Tommy Gaston",
+    "headline": "LinkedIn Content \ud83d\udc10 | The reason your CEO went viral | 5 execs past 500K monthly impressions each",
+    "linkedin_url": "https://www.linkedin.com/in/tommygaston",
+    "urn": "ACoAACZfw7sBG5QUIb5l1FJWU8c0teiT4Re2F9k"
+   },
+   "posted_at": "2026-01-22T14:54:06.661Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_Q0P7ZzlIQBk",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

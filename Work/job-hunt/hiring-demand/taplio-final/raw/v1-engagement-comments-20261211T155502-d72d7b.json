@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7419571892711464960)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "This is awesome Joe Rhew! \n\nI did something similar for a client where we implemented our own version of Kellen Casebeer's MMF methodology. Quick, small, systematic tests. Same as you said in one of your replies, not looking for stat sig just directional signal.\n\nWe didn't automate as much as you though but I'm planning to do basically this at my new gig. \n\nAlso 100% agree with your thesis about the future.",
+   "commenter": {
+    "name": "Kyle Doherty",
+    "headline": "RevOps | GTM Engineer | xIntercom",
+    "linkedin_url": "https://www.linkedin.com/in/kylefdoherty",
+    "urn": "ACoAAAMgpGsB14R-tUd4vitre6MyRwJKMZUBqDc"
+   },
+   "posted_at": "2026-01-21T02:49:48.203Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7419554574472224768)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "Looks amazing, first time reading about this type of systems that are more scientific-driven. Sounds like early-Ramp outbound motion! Would love to chat",
+   "commenter": {
+    "name": "Manel Velasco Mairal",
+    "headline": "Product Manager @ Factorial Finance",
+    "linkedin_url": "https://www.linkedin.com/in/manelvelascomairal",
+    "urn": "ACoAACG2BoABDl0iSoIUJkuyVdCzOZXOgwe_QDc"
+   },
+   "posted_at": "2026-01-21T01:40:59.213Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7418639265472937986)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "Wait this is all just sending emails?",
+   "commenter": {
+    "name": "David K\u00fcbler",
+    "headline": "Scaling AI GTM Infrastructure",
+    "linkedin_url": "https://www.linkedin.com/in/david-k%C3%BCbler-b3b8b318a",
+    "urn": "ACoAACyglZ8BLhzY-iYIPrxsnT5YwDNSXXJ2g1g"
+   },
+   "posted_at": "2026-01-18T13:03:52.542Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7418041650750316544)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "how'd you figure out ensuring the pools of experiment targets are distinctive/unique and nonoverlapping?",
+   "commenter": {
+    "name": "Evan Dunn",
+    "headline": "Head of Marketing @TitanX. Create Conversations. Always Be Experimenting. AI + human expert on ABM, inbound, demand gen, pipeline creation, cold calling, SEO, paid media.",
+    "linkedin_url": "https://www.linkedin.com/in/evanpdunn",
+    "urn": "ACoAAAmmQEQBZmFYXc9gmaulJR0LrrMcN_eLxAs"
+   },
+   "posted_at": "2026-01-16T21:29:10.089Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7418019229544878080)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "This is about to be mainstream",
+   "commenter": {
+    "name": "Yusuf Ahmed \ud83e\uddea",
+    "headline": "Applied AI in GTM | Founder at Zevenue",
+    "linkedin_url": "https://www.linkedin.com/in/itsyusufahmed",
+    "urn": "ACoAABasDiYBORXANdt7Xvm6dzrweZcioqJXvOc"
+   },
+   "posted_at": "2026-01-16T20:00:04.456Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7418015692576296961)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "This is cool. What's your target (stat sig) # of prospects contacted to test a hypothesis? And what's your process after a hypothesis is validated...double down on messaging variations? ",
+   "commenter": {
+    "name": "Erik Hernal",
+    "headline": "Founder @ Lumos & Agentic | GTM Engineer & Clay Expert | Qualified meetings with AI outbound systems",
+    "linkedin_url": "https://www.linkedin.com/in/erikhernal",
+    "urn": "ACoAABqyNroBt7iGTfcR2pxtJKHMZB-MdSltb3w"
+   },
+   "posted_at": "2026-01-16T19:46:01.177Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7418012284872032256)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "the future of outbound is programmatic, amazing set up \ud83d\udcaa",
+   "commenter": {
+    "name": "gerardo teijeira \u267e\ufe0f",
+    "headline": "welcome to the loop \u267e\ufe0f",
+    "linkedin_url": "https://www.linkedin.com/in/gteijeira",
+    "urn": "ACoAABtOxQYBcKV894Z9Nj2QKG3TuXyQ5Yf_sWk"
+   },
+   "posted_at": "2026-01-16T19:32:28.718Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7417990144290471937)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "Very cool. . .can you say more about \"context repo?\"",
+   "commenter": {
+    "name": "John Humphrey",
+    "headline": "VP, Data & Operations | Building better businesses through people, systems, data & AI",
+    "linkedin_url": "https://www.linkedin.com/in/johnmhumphrey",
+    "urn": "ACoAAABDlaIBTO8Dgn05lJuWnKBVE-e2X65KUWs"
+   },
+   "posted_at": "2026-01-16T18:04:29.991Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7417989402850861056)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "GENIUS",
+   "commenter": {
+    "name": "Jeff Odarve",
+    "headline": "The Moatbuilder | Scaling Serial Disruptors to P100M",
+    "linkedin_url": "https://www.linkedin.com/in/jeff-odarve",
+    "urn": "ACoAADdCepEB_eWqBFFpau-PhPiAXx80tlM7nxo"
+   },
+   "posted_at": "2026-01-16T18:01:33.218Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7417985568497897472,7417987570707636224)",
+   "post_urn": "urn:li:activity:7417985568497897472",
+   "text": "how a very similar setup -- will share soon",
+   "commenter": {
+    "name": "Danny Chepenko",
+    "headline": "data x gtm x vc",
+    "linkedin_url": "https://www.linkedin.com/in/danielchepenko",
+    "urn": "ACoAAAtkGW0B1Is9Yz5Cl9xyizpaBPsVTlr8mbY"
+   },
+   "posted_at": "2026-01-16T17:54:16.402Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_nfnpk778qZ8",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjoyfQ"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7436110073401126913,7436759538671722498)",
+   "post_urn": "urn:li:activity:7436758136759365633",
+   "text": "Huge news for revops nerds",
+   "commenter": {
+    "name": "Tom Grainger",
+    "headline": "Leading GTM @ Advanced Client",
+    "linkedin_url": "https://www.linkedin.com/in/tom-grainger-",
+    "urn": "ACoAAD1YRNMB7oyX1b4trr1XyllJDuaJCTYggb8"
+   },
+   "posted_at": "2026-03-09T13:07:22.331Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_XkrogoDpEMA",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

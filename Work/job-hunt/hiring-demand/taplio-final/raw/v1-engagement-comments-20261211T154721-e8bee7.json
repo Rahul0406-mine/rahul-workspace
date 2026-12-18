@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7452354946689241088,7452388307327619072)",
+   "post_urn": "urn:li:activity:7452354947792433152",
+   "text": "The fact that you can't define it but Spencer could in 60 seconds is actually the definition. Culture lives in the people who don't have to think about it!",
+   "commenter": {
+    "name": "Faith Chang\ud83c\udf0b",
+    "headline": "Unlocking your growth and performance | Executive coaching, strategic communications and leadership branding for founders and their teams | 2000+ professionals coached | Trusted by VC-backed start-ups",
+    "linkedin_url": "https://www.linkedin.com/in/faithchang",
+    "urn": "ACoAAAS3qesBhTpjn25j3le78EhZ3lx62Fy98X8"
+   },
+   "posted_at": "2026-04-21T16:10:31.146Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7452354946689241088,7452379404036431872)",
+   "post_urn": "urn:li:activity:7452354947792433152",
+   "text": "Culture IS the vibe of a company, if by vibe you mean the felt pattern on how the team operates. It's implicit trust, shared standards, and how far everyone's willing to go. Great hires strenghten that, but timing and expectations make up the other half ot the equation. Spencer captured that well, cool guy",
+   "commenter": {
+    "name": "Lucio Amorim",
+    "headline": "Partner - Enterprise & Market Development @ Lovable | Built 0\u21921 revenue engines: Gamma Quant, Genial Prev | PLG \u00b7 CLG",
+    "linkedin_url": "https://www.linkedin.com/in/lucioamorim",
+    "urn": "ACoAAAC5JaoB3isnLhFMDSrKI4262YBHmsWauww"
+   },
+   "posted_at": "2026-04-21T15:35:08.436Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7452354946689241088,7452360089279168513)",
+   "post_urn": "urn:li:activity:7452354947792433152",
+   "text": "Thanks for chatting as always Varun Anand. For anyone considering Clay, come work with us! ",
+   "commenter": {
+    "name": "Spencer Chemtob",
+    "headline": "GTM Engineer @ Clay | Mayfield Fellow | Stanford PD",
+    "linkedin_url": "https://www.linkedin.com/in/chemtob",
+    "urn": "ACoAAC2f-XIBsmvOJYBuqqcZS_jTyGx3_KidabM"
+   },
+   "posted_at": "2026-04-21T14:18:23.440Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7452354946689241088,7452358756065038336)",
+   "post_urn": "urn:li:activity:7452354947792433152",
+   "text": "Clay culture - hard to describe, easy to spot ",
+   "commenter": {
+    "name": "Maja Voje",
+    "headline": "AI-native GTM motions, tested before shared | Author of the best-selling book Go-To-Market Strategist & GTM Strategist newsletter",
+    "linkedin_url": "https://www.linkedin.com/in/majavoje",
+    "urn": "ACoAAAL6OyYBCBQRTQk0GjfaC6CgpxPFlAC0Vsw"
+   },
+   "posted_at": "2026-04-21T14:13:05.577Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(ugcPost:7452354946689241088,7452357703756279808)",
+   "post_urn": "urn:li:activity:7452354947792433152",
+   "text": "my FAVVVVVSSS little bro Spencer Chemtob crushing this ",
+   "commenter": {
+    "name": "Mishti Sharma",
+    "headline": "Head of Narratives @ Clay | moonlight journalist",
+    "linkedin_url": "https://www.linkedin.com/in/vmsharma",
+    "urn": "ACoAAA5C6dYBKRaRpJzEXdbAX7O4AZ8xS2jOJfc"
+   },
+   "posted_at": "2026-04-21T14:08:54.686Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_IMJmqkzOQ",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

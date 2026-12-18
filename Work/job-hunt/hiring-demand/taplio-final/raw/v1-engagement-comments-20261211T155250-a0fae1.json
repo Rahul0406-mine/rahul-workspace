@@ -1,0 +1,150 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430724103193595904)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "YES. This is it Tatiana Maskaron",
+   "commenter": {
+    "name": "Lucio Amorim",
+    "headline": "Partner - Enterprise & Market Development @ Lovable | Built 0\u21921 revenue engines: Gamma Quant, Genial Prev | PLG \u00b7 CLG",
+    "linkedin_url": "https://www.linkedin.com/in/lucioamorim",
+    "urn": "ACoAAAC5JaoB3isnLhFMDSrKI4262YBHmsWauww"
+   },
+   "posted_at": "2026-02-20T21:24:42.379Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430711599176245249)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Claude Code for GTM is god!!!",
+   "commenter": {
+    "name": "David Ronen",
+    "headline": "Growth Architect",
+    "linkedin_url": "https://www.linkedin.com/in/david-ronen",
+    "urn": "ACoAABBRgxYBSeHK3fBh5NWMEG7mAz2v9VE1inA"
+   },
+   "posted_at": "2026-02-20T20:35:01.190Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430699362399322112)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "i like the idea\nbut most teams don\u2019t need bare metal\nthey need clean metal\nright now they don\u2019t even know what a qualified account is\n or who owns a contact\nso they duct tape clay to salesforce and call it innovation\nwriting your own enrichment logic is powerful\nbut if the data model is messy\n you just built custom chaos faster\nai didn\u2019t just make coding cheap\nit made iteration cheap\nthat\u2019s the real shift",
+   "commenter": {
+    "name": "Chloe Starr",
+    "headline": "Cofounder, OMPOM + Pushs | AI-native cinema & agentic software | Filmmaker & writer",
+    "linkedin_url": "https://www.linkedin.com/in/chloestarrai",
+    "urn": "ACoAAAld0OUB6KiVRchk4ovVMcLp-3XISxr4uU4"
+   },
+   "posted_at": "2026-02-20T19:46:23.714Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430698688945147904)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "The feedback loop collapse is the part that gets undersold. This was never really a tooling problem, it was translation tax.\nThe operators who win eliminate the gap between understanding the motion and building it. Hard to productize that.",
+   "commenter": {
+    "name": "Patrick Hogan",
+    "headline": "Aerospace Engineer turned GTM Operator | $55M Co-Sell Pipeline | Chief of Staff @ PerkyPet AI | Quantum Bridge Advisory",
+    "linkedin_url": "https://www.linkedin.com/in/patrick-hogan-0284754",
+    "urn": "ACoAAADHyOABjhCs_ZVI1cfdA0TTPY1Dl2wXKu0"
+   },
+   "posted_at": "2026-02-20T19:43:43.151Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430694785021100032)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Writing code becomes so cheap that it makes you think: should one invest in releasing an MCP or in building a robust, intelligent and flexible API ",
+   "commenter": {
+    "name": "Marc FRANCIS",
+    "headline": "The GTM Data Layer | Powering SaaS & Agents with Real-Time People, Company & Signals",
+    "linkedin_url": "https://www.linkedin.com/in/marcfrancis961",
+    "urn": "ACoAABCtPWcBOhAlRvzJR_XgbODxCxLxrcBF_dg"
+   },
+   "posted_at": "2026-02-20T19:28:12.383Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430692245630185472)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Joe Rhew excited to keep learning with you \ud83e\udd18",
+   "commenter": {
+    "name": "Luke Szendiuch",
+    "headline": "Head of GTM Engineering @ ZeroClick (zeroclick.ai)",
+    "linkedin_url": "https://www.linkedin.com/in/luke-szendiuch",
+    "urn": "ACoAABHUzoAB1L1AXR8Afqaisq0mWdDkKrcTc5Y"
+   },
+   "posted_at": "2026-02-20T19:18:06.945Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430691193111556096)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "It really does feel like there is something in the water. Your term \"bare metal GTM\" resonates. Right now I feel like throwing Claude Code at EVERYTHING.",
+   "commenter": {
+    "name": "Henry Hund",
+    "headline": "AI GTM systems for lean B2B marketing teams | Grew Aptible\u2019s organic qualified signups 3.4x with one marketer | Ex-COO, $100M+ in SaaS exits | Founder @ Protocol",
+    "linkedin_url": "https://www.linkedin.com/in/henryhund",
+    "urn": "ACoAAABgJMQBX6sUS1Du4DCf3CxgdvVnKl67b7Q"
+   },
+   "posted_at": "2026-02-20T19:13:56.005Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430680438266040320)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "This is the way  \ud83d\udd25 ",
+   "commenter": {
+    "name": "Clark Hess",
+    "headline": "GTM Engineer",
+    "linkedin_url": "https://www.linkedin.com/in/clarkhess",
+    "urn": "ACoAAAROjp0BE8wWTZoP_0fHn41E4fpVnrsKchg"
+   },
+   "posted_at": "2026-02-20T18:31:11.855Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430676775049015297)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "and manage all the technical complexity? it\u2019s more about knowing what tools you should buy off the shelf vs what you actually need to build internally",
+   "commenter": {
+    "name": "Steven M.",
+    "headline": "Uber",
+    "linkedin_url": "https://www.linkedin.com/in/stevensmiller",
+    "urn": "ACoAABXex-IBhiTucQysgvzQ2bOd_uMqJt3CA9w"
+   },
+   "posted_at": "2026-02-20T18:16:38.470Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7430626665610846208,7430659454708346880)",
+   "post_urn": "urn:li:activity:7430626665610846208",
+   "text": "Genius has the least moving parts and it pays by enabling drastically faster iteration tempo",
+   "commenter": {
+    "name": "Jacob Dietle",
+    "headline": "\ud83d\udfe0 Architecting Context Layers + Revenue Factories for GTM teams | Want to know what that means and how it can drive pipeline?",
+    "linkedin_url": "https://www.linkedin.com/in/jacob-dietle",
+    "urn": "ACoAACX7hvwBpoTbThdnLIwUeRJUsURVqFQsNQ8"
+   },
+   "posted_at": "2026-02-20T17:07:48.980Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_xbOYzvEP81o",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjo0fQ"
+ }
+}

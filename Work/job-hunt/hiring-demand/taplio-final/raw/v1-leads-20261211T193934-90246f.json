@@ -1,0 +1,13 @@
+{
+ "error": {
+  "code": "rate_limit_exceeded",
+  "message": "You have used today's allowance of 100 leads. It resets at 00:00 UTC.",
+  "details": {
+   "retryAfter": 15625
+  }
+ },
+ "meta": {
+  "request_id": "req_0t2BATHpgAw",
+  "api_version": "v1"
+ }
+}

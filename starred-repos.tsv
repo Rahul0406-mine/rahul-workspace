@@ -1,0 +1,150 @@
+pipecat-ai/pipecat	BSD-2-Clause	17841	Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and th
+RinDig/icm-architect	MIT	12853	Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent a
+frappe/hrms	GPL-3.0	9277	Open Source HR and Payroll Software
+baptisteArno/typebot.io	NOASSERTION	10751	💬 Typebot is a powerful chatbot builder that you can self-host.
+elmohq/elmo	MIT	893	Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Trac
+ActivityWatch/activitywatch	MPL-2.0	20101	The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.
+louislam/uptime-kuma	MIT	95620	A fancy self-hosted monitoring tool
+dgtlmoon/changedetection.io	Apache-2.0	36451	Best and simplest tool for website change detection, web page monitoring, and website change alerts.
+lfnovo/open-notebook	MIT	42935	An Open Source implementation of Notebook LM with more flexibility and features
+milind-soni/OpenMausBot	Apache-2.0	32526	Open-source Grok Bot alternative with a virtual machine that bots can use
+HKUDS/DeepTutor	Apache-2.0	67747	DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info
+OpenMontageInc/OpenMontage	AGPL-3.0	88838	Create and edit videos with AI agents. OpenMontage is an open-source video production system that tu
+documenso/documenso	AGPL-3.0	16117	The Open Source DocuSign Alternative.
+formbricks/formbricks	NOASSERTION	13395	The Open Source Qualtrics Alternative
+activepieces/activepieces	NOASSERTION	26130	AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Ag
+chatwoot/chatwoot	NOASSERTION	41534	Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesf
+docling-project/docling	MIT	72038	Get your documents ready for gen AI
+superdesigndev/treg	NOASSERTION	10978	OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
+langgenius/dify	NOASSERTION	163141	Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative wor
+m-bain/whisperX	BSD-2-Clause	26851	WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)
+gitroomhq/postiz-app	AGPL-3.0	43866	📨 The ultimate agentic social media scheduling tool 🤖
+knadh/listmonk	AGPL-3.0	24721	High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single b
+dubinc/dub.link	NOASSERTION	25318	The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobb
+invoiceninja/invoiceninja	NOASSERTION	10721	A source-available invoice, quote, project and time-tracking app built with Laravel
+paperless-ngx/paperless-ngx	GPL-3.0	49362	A community-supported supercharged document management system: scan, index and archive all your docu
+metabase/metabase	NOASSERTION	50966	The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone wor
+debpalash/VoiceStudio	AGPL-3.0	128659	VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, vi
+presenton/presenton	Apache-2.0	12328	Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations 
+shawnla90/gtm-coding-agent	MIT	185	Build your go-to-market engine with coding agents instead of a $2K/mo tool stack. 21 chapters, nine 
+wcksnrdn/flipfile	MIT	116	flipfile lives on your desktop as a single glass circle. Drag files onto it, a ring of formats opens
+stablyai/orca	MIT	187412	Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A
+deepseek-ai/deepseek-harness	MIT	295807	DeepSeek Harness: Everything is a Plugin.
+hypit-ai/hypit	NOASSERTION	33003	Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the word
+bcharleson/jev-gtm-cookbook	MIT	37	15 open-source outbound recipes on TypeSafe Jev. Score your LinkedIn network or any lead list agains
+karpathy/llm-council	none	27677	LLM Council works together to answer your hardest questions
+emirbartu/jev-for-all	MIT	15	Jev for every agentic development workflow — the System One decision model wired into whatever harne
+malevrigns/agent-jev	Apache-2.0	378	AgentJev-0.6B - a fast 'System One' decision model for AI Agents: feed it any unstructured state (di
+gargpratyush/jev-router	MIT	688	Route to the cheapest model in claude code for your task using jev-router
+superagents-lab/jev-search	MIT	568	Search the web with TypeSafe's Jev: source selection, query understanding and relevance ranking. Bui
+thruwire/foreman	MIT	862	An agent supervisor and software factory foreman powered by decision models
+devagrawal09/jev-review	MIT	712	A staged code-review workflow and local dashboard built with TypeSafe Jev.
+jarrodwatts/jev-trader	MIT	3173	One AI trade decision every Monad block. Jev on Kuru MON-USDC.
+tamaratran/fast-jev-compaction	MIT	8072	Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and resu
+heyjunpenn/awesome-jev	MIT	1119	A verified, community-maintained catalog of 997 open-source projects built with Jev.
+AbdelStark/awesome-typesafe-jev	MIT	624	Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agen
+Anil-matcha/open-genjutsu	MIT	1214	Local-first AI video recasting with draft review, explicit HD approval, and source-audio restoration
+yibie/awesome-jev	none	2690	A curated list of public projects, integrations, and discussions built on Jev — TypeSafe AI's System
+browser-use/jev-ultrafast	MIT	25074	Fastest and cheapest web agent
+AgriciDaniel/jev-seo	MIT	1125	Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports.
+UditAkhourii/quicksilver	MIT	145	Claude Code skill: hand bulk judgment calls to Jev. 86% fewer Claude tokens on a 12-task benchmark, 
+Larkspur-Wang/Jev_steer_or_queue	MIT	18	Let TypeSafe Jev decide whether a message you send mid-turn should steer, queue, or interrupt your c
+jonathanavis96/jev-kit	MIT	94	Everything you need to run TypeSafe's Jev with Claude Code: a tool-call guard, tier guard, file sear
+valentynkit/jev-belay	MIT	46	Claude Code Stop hook that blocks an unverified done: reads the transcript for evidence, asks Jev on
+Ying-Kai-Liao/jev-browser	MIT	139	Browser automation where an LLM plans and Jev (Typesafe System One) decides. Library, CLI and MCP se
+abides-sim/abides	NOASSERTION	614	ABIDES: Agent-Based Interactive Discrete Event Simulation
+RiskAverseTech/toolgate	MIT	31	A measured tool-call firewall for AI agents: allow, ask or deny before the agent acts. Claude Code m
+ItsssssJack/SlopMonster	MIT	1413	Turn AI-written copy into copy a human would ship. Lint for AI tells, cleanse with a rival model, li
+sergebulaev/linkedin-skills	MIT	6625	Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts
+Graphify-Labs/graphify	Apache-2.0	161521	Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. 
+bradautomates/claude-video	MIT	23740	Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it
+Unnati-23/annotated-illustrations-guide	none	1	Annotated Illustrations skill guide — free guide by @aiwithunnati
+ai-boost/awesome-harness-engineering	NOASSERTION	5376	Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, obs
+rohitg00/agentmemory	Apache-2.0	30953	#1 Persistent memory for AI coding agents based on real-world benchmarks
+cathrynlavery/diagram-design	MIT	82402	Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and P
+browser-use/browser-use	MIT	123644	Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
+OpenSelena/libreget	GPL-3.0	7982	Open-source download manager & offline media toolbox for YouTube, music, social media, learning plat
+chaseai-yt/claudex-loop	NOASSERTION	3755	Claude Code skill: four-phase plan hardening (recon, interrogate, Codex adversarial review, cross-mo
+D4Vinci/Scrapling	BSD-3-Clause	109606	🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale cra
+blader/humanizer	MIT	81250	Agent skill that removes signs of AI-generated writing from text
+Panniantong/Agent-Reach	MIT	121025	Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, 
+ACE-Music/ACE-Step-1.5	MIT	16073	The most powerful local music generation model that outperforms almost all commercial alternatives, 
+KarlRaf/gtm-starter-kit	none	222	A Claude Code repository for GTM teams. Context templates, skills, workflows, and a fully built-out 
+kenny589/gtm-flywheel	MIT	74	15 AI-powered GTM skills for Claude Code. Campaign tested frameworks for cold email, ICP research, s
+extruct-ai/gtm-skills	none	116	
+Cold-IQ/ColdIQ-s-GTM-Skills	none	341	Claude Code skills for Go-To-Market: 137 sales triggers, 34 email templates, 11 GTM plays, and Clay 
+rohitg00/ai-engineering-from-scratch	MIT	83354	Learn AI Engineering! Learn it. Build it. Ship it for others.
+twentyhq/twenty	NOASSERTION	62312	The open alternative to Salesforce, designed for AI.
+reacherhq/check-if-email-exists	MIT	10634	Check if an email address exists without sending any email, written in Rust. Comes with a ⚙️ HTTP ba
+LeadMagic/gtm-skills	MIT	97	GTM agent skills for Claude Code, Codex, and GitHub Copilot: sales, marketing, SEO, RevOps, and cust
+marketinguys/awesome-gtm-engineering	MIT	193	A curated list of tools, libraries, frameworks, and resources for Go-To-Market (GTM) Engineering — t
+excalidraw/excalidraw	MIT	137516	Virtual whiteboard for sketching hand-drawn like diagrams
+eliasstravik/open-source-gtm	NOASSERTION	40	A community directory of public repos for GTM teams and GTM engineers.
+gtmagents/gtm-agents	Apache-2.0	475	Production-ready collection of GTM agents and specialized skills for claude code. Covers sales, mark
+onvoyage-ai/gtm-engineer-skills	MIT	1381	Claude Code skill for improving website AEO (AI Engine Optimization) and GEO (Generative Engine Opti
+gtm-skills/gtm	MIT	200	GTM toolkit for AI agents. Research, intel, outreach, CRM.
+swan-gtm/gtm-skills	MIT	256	Open, production-grade GTM skills for AI agents.
+getaero-io/gtm-eng-skills	MIT	92	10 AI agent skills for Claude Code — waterfall email enrichment, TAM building, signal discovery, job
+growthenginenowoslawski/coldoutboundskills	MIT	883	Open-source Claude Code skills for cold email and outbound sales. Grade campaigns, export Prospeo se
+GTM-Strategist/gtm-strategist-skills	MIT	293	Your AI go-to-market co-pilot
+ayghri/i-have-adhd	MIT	66695	A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+barckley75/resolve-claude-mcp	MIT	411	Connect DaVinci Resolve Studio to Claude AI through the Model Context Protocol (MCP)
+jackwener/OpenCLI	Apache-2.0	33521	Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP).
+asgeirtj/system_prompts_leaks	CC0-1.0	74737	Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular
+livekit/livekit	Apache-2.0	22711	End-to-end realtime stack for connecting humans and AI
+nextlevelbuilder/ui-ux-pro-max-skill	MIT	164298	An AI skill that provides design intelligence for building professional UI/UX across multiple platfo
+motiondivision/motion	MIT	36715	A modern animation library for React and JavaScript
+anthropics/claude-code	none	159435	Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and he
+emilkowalski/skills	MIT	65837	Skills for Designers and Engineers.
+pbakaus/impeccable	Apache-2.0	127089	The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and 
+Leonxlnx/taste-skill	MIT	129786	Agent skills that give coding agents taste: art direction, reference images and a browser check inst
+google-labs-code/stitch-skills	Apache-2.0	18238	A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent 
+infiniflow/ragflow	Apache-2.0	95589	RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into co
+langflow-ai/langflow	MIT	157314	Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
+n8n-io/n8n	NOASSERTION	214294	Fair-code workflow automation platform with native AI capabilities. Combine visual building with cus
+microsoft/markitdown	MIT	202205	Python tool for converting files and office documents to Markdown.
+NousResearch/hermes-agent	NOASSERTION	273271	The agent that grows with you
+multica-ai/multica	NOASSERTION	60632	The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one share
+Alishahryar1/free-claude-code	NOASSERTION	80535	Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B
+anthropics/financial-services	Apache-2.0	41905	
+decolua/9router	MIT	33477	Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Cl
+anomalyco/opencode	MIT	233434	The open source coding agent.
+ComposioHQ/awesome-claude-skills	none	81732	A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
+msitarzewski/agency-agents	MIT	176266	A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whi
+thedotmack/claude-mem	Apache-2.0	123065	Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during ses
+avinash201199/founders-kit	MIT	2352	A curated collection of essential resources, tools, and playbooks to help founders build, launch, an
+shanraisshan/claude-code-best-practice	MIT	70610	from vibe coding to agentic engineering - practice makes claude perfect
+JuliusBrussee/caveman	Apache-2.0	126977	why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, 
+gsd-build/get-shit-done	MIT	64032	A light-weight and powerful meta-prompting, context engineering and spec-driven development system f
+tirth8205/code-review-graph	MIT	33180	Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI 
+openclaw/openclaw	MIT	396288	The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
+theNetworkChuck/openclaw-setup	none	121	Companion guide for the NetworkChuck OpenClaw video — every command, in order.
+Yeachan-Heo/oh-my-codex	MIT	33948	OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.
+sanbuphy/learn-coding-agent	none	12327	Research on Coding Agents
+ultraworkers/claw-code	MIT	194446	An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintaine
+Kuberwastaken/claurst	GPL-3.0	10371	Agentic Coding for Builders who Ship
+affaan-m/ECC	MIT	323682	The agent harness performance optimization system. Skills, instincts, memory, security, and research
+timkoda/koda-stack	MIT	115	The Koda Creative Stack — 10 creative agents for Claude Code that automate your full content pipelin
+garrytan/gstack	MIT	144276	Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry th
+she-llac/claude-counter	MIT	2530	A minimal browser extension that shows token count, cache timer, and usage bars on claude.ai.
+lugia19/Claude-Usage-Extension	GPL-3.0	486	Claude Usage Tracker
+googleworkspace/cli	Apache-2.0	32793	 Community CLI for Google Workspace APIs.
+davepoon/buildwithclaude	MIT	3866	A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to
+OthmanAdi/planning-with-files	MIT	28609	Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a con
+wshobson/agents	MIT	43776	Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI,
+teng-lin/notebooklm-py	MIT	20601	Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemi
+BayramAnnakov/claude-reflect	MIT	2031	A self-learning system for Claude Code that captures corrections, positive feedback, and preferences
+deanpeters/Product-Manager-Skills	NOASSERTION	8392	Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, a
+parcadei/Continuous-Claude-v3	MIT	3965	Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution wit
+Orchestra-Research/AI-Research-SKILLs	MIT	15270	Comprehensive open-source library of AI research and engineering skills for any AI model. Package th
+travisvn/awesome-claude-skills	none	16112	A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — 
+glittercowboy/taches-cc-resources	MIT	1987	A collection of my favorite custom Claude Code resources to make life easier.
+coreyhaines31/marketingskills	MIT	66625	Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth enginee
+yusufkaraaslan/Skill_Seekers	MIT	15513	Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic c
+danielmiessler/Fabric	MIT	44946	Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for 
+resemble-ai/chatterbox	MIT	28829	SoTA open-source TTS
+enescingoz/awesome-n8n-templates	NOASSERTION	26851	280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, Wha
+x1xhlol/system-prompts-and-models-of-ai-tools	GPL-3.0	145191	FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, L
+Zie619/n8n-workflows	MIT	57550	all of the workflows of n8n i could find (also from the site itself)
+pinokiocomputer/pinokio	MIT	8497	AI Browser
+Lightricks/LTX-Video	Apache-2.0	11715	Official repository for LTX-Video

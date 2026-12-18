@@ -1,0 +1,65 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7432495335761145856,7432812529300557824)",
+   "post_urn": "urn:li:activity:7432495335761145856",
+   "text": "inception hiring lol... but seriously the demand for good GTM engineers is getting out of hand. glad you found a spot for him.",
+   "commenter": {
+    "name": "David Walker-Dobson",
+    "headline": "Founder @ Tentt | GTM Engineer",
+    "linkedin_url": "https://www.linkedin.com/in/david-walker-dobson",
+    "urn": "ACoAACEqDSYB58pp9rgExVFVibbthVWbTK7PmCE"
+   },
+   "posted_at": "2026-02-26T15:43:21.965Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7432495335761145856,7432770681467097088)",
+   "post_urn": "urn:li:activity:7432495335761145856",
+   "text": "this is the cold email version of calling a shot then sinking it on camera \ud83e\udd23",
+   "commenter": {
+    "name": "Yannic Schwock",
+    "headline": "Founded @sending.ac to stop cold-emailers from having to rebuild again & again.",
+    "linkedin_url": "https://www.linkedin.com/in/itsyannic",
+    "urn": "ACoAACmtfKYBw-SYwkTrRTOCNM8NnC8rW-BRUKI"
+   },
+   "posted_at": "2026-02-26T12:57:04.664Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7432495335761145856,7432690199756771329)",
+   "post_urn": "urn:li:activity:7432495335761145856",
+   "text": "https://www.youtube.com/watch?v=lPk_zyRKs1Q",
+   "commenter": {
+    "name": "Bjion Henry",
+    "headline": "I help B2B sales teams grow without extra hires \u2022 Inbound/Outbound Sales \u2022 Ex-Google",
+    "linkedin_url": "https://www.linkedin.com/in/bjionhenry",
+    "urn": "ACoAABB8jQQBuI3DGZ-T9n0QJPe-W0V3YihR7oQ"
+   },
+   "posted_at": "2026-02-26T07:37:16.329Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7432495335761145856,7432517595217600514)",
+   "post_urn": "urn:li:activity:7432495335761145856",
+   "text": "C'mon Bjion Henry - Spell the name right!!",
+   "commenter": {
+    "name": "Ruadh\u00e1n \u00d3 C\u00fal\u00e1in",
+    "headline": "Principal @ The GTM Architects",
+    "linkedin_url": "https://www.linkedin.com/in/ruadhanoculain",
+    "urn": "ACoAADzXRmgBpVPQ2U6X8LvtCTkOOb6VF4yx3DY"
+   },
+   "posted_at": "2026-02-25T20:11:24.200Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_WDbL5c1fPOs",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

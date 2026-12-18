@@ -1,0 +1,108 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450188596332048385)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "Folder is structure helps a ton on context read ;)",
+   "commenter": {
+    "name": "Matteo Tittarelli",
+    "headline": "AI-pilled GTM + PMM + content for seed-Series C B2B SaaS | 70+ clients incl. Fiverr, Toast, Ahrefs, Common Room, Crescendo, Owner, Strapi, and more",
+    "linkedin_url": "https://www.linkedin.com/in/matteo-titta",
+    "urn": "ACoAABY__tMBtpo5rEJR8TFzPvOs3sGp0ve5ax0"
+   },
+   "posted_at": "2026-04-15T14:29:39.177Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450186017795477504)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "People update things, logic changes, data drifts and the agent keeps running like nothing\u2019s wrong maintaining context feels harder than building it",
+   "commenter": {
+    "name": "Vishal Gupta",
+    "headline": "AI Solutions Architect | Marketing & Agents for founders |Ex-UN",
+    "linkedin_url": "https://www.linkedin.com/in/aivishalgupta",
+    "urn": "ACoAADqk6dUBx23yEjRjTtke_n5PEqPidNi0WfM"
+   },
+   "posted_at": "2026-04-15T14:19:24.406Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450185068423065600)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "Nico Druelle are you using no code tools like n8n or the Claude Agent SDK to build your agents? How do you feed them the context? Using github repo?",
+   "commenter": {
+    "name": "Pierre Verhoeven",
+    "headline": "GTM Engineer @ TaxDome | RevOps | I deploy automations, AI agents and the systems to scale to USD 100M ARR | Clay \u221e Cargo \u221e HubSpot \u221e Claude Code",
+    "linkedin_url": "https://www.linkedin.com/in/pierre-verhoeven-paf",
+    "urn": "ACoAABK28jYBzc8aXoI64WJBMkDkkvUdh4OUalQ"
+   },
+   "posted_at": "2026-04-15T14:15:38.057Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450173052467892224)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "Love it!!",
+   "commenter": {
+    "name": "Pierre Jaou\u00ebn \u2601\ufe0f",
+    "headline": "Founding Sales at Collate | GTM strategy",
+    "linkedin_url": "https://www.linkedin.com/in/jaouenpierre",
+    "urn": "ACoAAAhgGUwBs_joYHveRA9MbnfZHiV32KMLys8"
+   },
+   "posted_at": "2026-04-15T13:27:53.231Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450166561027526656)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "inconsistent fields will lead to inconsistent outputs",
+   "commenter": {
+    "name": "Yonathan Levy",
+    "headline": "Strong brands don\u2019t pitch",
+    "linkedin_url": "https://www.linkedin.com/in/yonathan-levy",
+    "urn": "ACoAADFsKccB0gJPu-pBEcfD2hQ2nHfHPQYTwSk"
+   },
+   "posted_at": "2026-04-15T13:02:05.550Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450166192373325824)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "I already see the urgency gap. Newer companies seem to feel this shift earlier and are building around it. A lot of legacy SaaS still looks stuck in internal discussion while the architecture is already moving underneath them.",
+   "commenter": {
+    "name": "Tomer Hochma",
+    "headline": "AI & SaaS Pricing Architecture | Complex Commercial Structures | Founder, SaaS Pricing Consultants",
+    "linkedin_url": "https://www.linkedin.com/in/tomerhochma",
+    "urn": "ACoAABDHv_EBhGmRtIiBTbrcSiENwZO1ouOnh2w"
+   },
+   "posted_at": "2026-04-15T13:00:37.657Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7450162265145851904,7450165677610541056)",
+   "post_urn": "urn:li:activity:7450162265145851904",
+   "text": "clean context = smarter agent! Nico",
+   "commenter": {
+    "name": "Noam Nisand",
+    "headline": "content is the new sales",
+    "linkedin_url": "https://www.linkedin.com/in/noam-nisand",
+    "urn": "ACoAAC0JhlEB0nmgbxVYxAcgQbc_2t1pF6EkDVs"
+   },
+   "posted_at": "2026-04-15T12:58:34.927Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_EBgBSWiTikk",
+  "api_version": "v1",
+  "has_more": true,
+  "next_cursor": "eyJwYWdlIjozfQ"
+ }
+}

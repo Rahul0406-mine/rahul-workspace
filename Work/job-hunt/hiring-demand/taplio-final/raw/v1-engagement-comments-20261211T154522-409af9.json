@@ -1,0 +1,93 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7414018950507909120,7414040226706210816)",
+   "post_urn": "urn:li:activity:7414018950507909120",
+   "text": "What an opportunity",
+   "commenter": {
+    "name": "Oleg Deduchenko",
+    "headline": "Vibe-CTO & Partner @ \u200boneaway.io | Dark arts of GTM \ud83e\udd77 | Shipping revenue engines with AI | Passionate sailor.io",
+    "linkedin_url": "https://www.linkedin.com/in/oleg-deduchenko-138298166",
+    "urn": "ACoAACeNh7wBure-WJEgc6h1FozSz0ITX2HszYI"
+   },
+   "posted_at": "2026-01-05T20:28:56.253Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7414018950507909120,7414030873592909824)",
+   "post_urn": "urn:li:activity:7414018950507909120",
+   "text": "Reachhhh",
+   "commenter": {
+    "name": "Papa A. Sefa",
+    "headline": "$3M+ in client revenue from our outbound | We build predictable pipeline for B2B companies | Founder @ Leveraged Outbound",
+    "linkedin_url": "https://www.linkedin.com/in/papasefa",
+    "urn": "ACoAADVABkYBT3hxDSUXJnJSkP2k95sFFHIS8fk"
+   },
+   "posted_at": "2026-01-05T19:51:46.297Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7414018950507909120,7414027036094046208)",
+   "post_urn": "urn:li:activity:7414018950507909120",
+   "text": "Hi,\nCan you please share the JD for Junior GTM",
+   "commenter": {
+    "name": "Salman Habib",
+    "headline": "I help businesses automate manual/Boring work | N8N, Make & AI Workflows",
+    "linkedin_url": "https://www.linkedin.com/in/salman-habib-3479191b9",
+    "urn": "ACoAADLcC6cB6ozfgBhYfUbvNyF-OuPY3-phpxc"
+   },
+   "posted_at": "2026-01-05T19:36:31.367Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7414018950507909120,7414021703258914816)",
+   "post_urn": "urn:li:activity:7414018950507909120",
+   "text": "Looks like some great opportunities \ud83d\udc40",
+   "commenter": {
+    "name": "Johannes Fessler",
+    "headline": "We fill your calendar with qualified prospects. You focus on advising. Co-founder of Leads For Advisers, CEO of Rocksolidleadgeneration",
+    "linkedin_url": "https://www.linkedin.com/in/johannesfessler81",
+    "urn": "ACoAABgU99UBzLYuoi6uqyOEEdR8eyoY9M6GCwc"
+   },
+   "posted_at": "2026-01-05T19:15:19.919Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7414018950507909120,7414021420088971264)",
+   "post_urn": "urn:li:activity:7414018950507909120",
+   "text": "Ahh, so you weren't ignoring my messages...",
+   "commenter": {
+    "name": "Ruadh\u00e1n \u00d3 C\u00fal\u00e1in",
+    "headline": "Principal @ The GTM Architects",
+    "linkedin_url": "https://www.linkedin.com/in/ruadhanoculain",
+    "urn": "ACoAADzXRmgBpVPQ2U6X8LvtCTkOOb6VF4yx3DY"
+   },
+   "posted_at": "2026-01-05T19:14:12.407Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7414018950507909120,7414019050827096064)",
+   "post_urn": "urn:li:activity:7414018950507909120",
+   "text": "BACK TO WORKKKKK",
+   "commenter": {
+    "name": "No\u00ebmie J.",
+    "headline": "\ud83c\udf0e 1st GTM Engineering Recruiter | Trusted by https://www.linkedin.com/redir/suspicious-page?url=Instantly%2eai, Salesforge & YC-backed SaaS | Hiring GTM Engineers, GTM Forward Deployed Engineers & RevOps Leaders | SF, NYC and London | Hiring Now? DM me!",
+    "linkedin_url": "https://www.linkedin.com/in/noemiejacquemin",
+    "urn": "ACoAACKZDW8BGcJMTcHrn7CXz2hbNiL03pNtIZs"
+   },
+   "posted_at": "2026-01-05T19:04:47.531Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_QZxnNK7hc",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

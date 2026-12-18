@@ -1,0 +1,93 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7447613011516706817,7448003020807778304)",
+   "post_urn": "urn:li:activity:7447613011516706817",
+   "text": "mismatch shows in SLAs and OKRs: RevOps owns forecast accuracy, GTM Engineers own experiment velocity and reducing lead to first touch time",
+   "commenter": {
+    "name": "Adele Valentine",
+    "headline": "Accelerating Growth Through Sales Strategy & Business Development | Pipeline AI",
+    "linkedin_url": "https://www.linkedin.com/in/adele-valentine-6a15312b3",
+    "urn": "ACoAAEtc6ZkBldVzCfs7XEuY-ttJ6ZZt5MLY-04"
+   },
+   "posted_at": "2026-04-09T13:44:57.365Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7447613011516706817,7447707635912601600)",
+   "post_urn": "urn:li:activity:7447613011516706817",
+   "text": "I'm still trying to figure this out lol. I think a lot of the confusion comes down to companies mixing the names, but to be fair, sometimes they want both. Or they have different ideas of what falls under revops.\n\nEnd of the day you have to actually read the JDs. Though sometimes they also don't know what they're looking for which is an opportunity to define your own job  \ud83e\udd20 ",
+   "commenter": {
+    "name": "Arman Rafian",
+    "headline": "RevOps at Rox",
+    "linkedin_url": "https://www.linkedin.com/in/arman-rafian",
+    "urn": "ACoAABxf59QBMQuNwD-F17XxcUOiQ5z0ShtAxIw"
+   },
+   "posted_at": "2026-04-08T18:11:12.119Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7447613011516706817,7447707294076719104)",
+   "post_urn": "urn:li:activity:7447613011516706817",
+   "text": "Companies need to clarify what they actually want.",
+   "commenter": {
+    "name": "Alfredo Talib\ud83d\udcd0",
+    "headline": "Founder\u00a0@ Cornersight || Top 16 Clay Cup 26\u2019",
+    "linkedin_url": "https://www.linkedin.com/in/alfredo-iscandar-talib",
+    "urn": "ACoAADPzOx0B7pN0kKreilD6wspXVQTQQjfRXkQ"
+   },
+   "posted_at": "2026-04-08T18:09:50.619Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7447613011516706817,7447662864305377281)",
+   "post_urn": "urn:li:activity:7447613011516706817",
+   "text": "Well explained",
+   "commenter": {
+    "name": "Rajesh Chettri",
+    "headline": "Driving Commercial Excellence| Sales Ops & Strategy | Customer Success & Revenue Ops| Agile project management | Process Optimization & Workflow automation",
+    "linkedin_url": "https://www.linkedin.com/in/rajesh-chettri-6b49b931",
+    "urn": "ACoAAAa7t6gBVymGlRQ9d1iq96cEHd6rhQehLjo"
+   },
+   "posted_at": "2026-04-08T15:13:17.736Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7447613011516706817,7447642665774399488)",
+   "post_urn": "urn:li:activity:7447613011516706817",
+   "text": "This breakdown is so needed\u2014build vs run clarity changes hiring completely.",
+   "commenter": {
+    "name": "Mohd Asad Khan",
+    "headline": "DFY LinkedIn management & Lead Generation for B2B Founders & CEO\u2019s\u2014 built to get replies, not just views | Founder, Tendigix",
+    "linkedin_url": "https://www.linkedin.com/in/mohd-asad-khan-tendigix",
+    "urn": "ACoAADPOdn0BGHg4mVarID3WK0l2qRo11PmI90E"
+   },
+   "posted_at": "2026-04-08T13:53:02.030Z",
+   "reply_count": 0,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7447613011516706817,7447620633242562561)",
+   "post_urn": "urn:li:activity:7447613011516706817",
+   "text": "RevOps keeps the engine running. GTM Engineers build a faster one.",
+   "commenter": {
+    "name": "Gideon Akanni",
+    "headline": "SDR | GTM Engineer | Helping Commercial Drone Companies Book Qualified B2B Meetings",
+    "linkedin_url": "https://www.linkedin.com/in/gideon-akanni",
+    "urn": "ACoAAFA8waoBGPwJbyh0X4VKTGqgawMzGvwLQ5Y"
+   },
+   "posted_at": "2026-04-08T12:25:29.066Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_LqCNziQ2xk",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

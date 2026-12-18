@@ -591,8 +591,8 @@ def move_empty_chats(chats, exclude_session=None, days=1):
     return moved
 
 
-def format_chat_lines(c):
-    """A few plain lines about one chat, for the start hook and /lets-continue."""
+def format_chat_lines(c, compact=False):
+    """A few plain lines about one chat, for the start hook and /lets-continue. compact: header, first summary line, next steps cut short."""
     if c.ended:
         when = c.ended.strftime('%Y-%m-%d %H:%M')
     elif c.activity:
@@ -601,6 +601,12 @@ def format_chat_lines(c):
         when = ''
     scope = c.scope or 'scope not set'
     lines = ['- .machine/chats/%s/ (%s, %s)' % (c.name, scope, when)]
+    if compact:
+        if c.summary:
+            lines.append('    ' + c.summary[0][:230])
+        if c.next:
+            lines.append('    next: ' + '; '.join(c.next)[:200])
+        return lines
     for s in c.summary:
         lines.append('    ' + s)
     if c.next:

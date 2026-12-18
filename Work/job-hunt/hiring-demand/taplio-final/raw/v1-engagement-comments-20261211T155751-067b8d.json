@@ -1,0 +1,65 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489026883687247872)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "Awesome!",
+   "commenter": {
+    "name": "James Sheen",
+    "headline": "Driving GTM growth with systems, storytelling & scale | Certified Content Engineer (AirOps AI Cohort 2025) | \u26a1\ufe0fClay-Pilled",
+    "linkedin_url": "https://www.linkedin.com/in/sheenjames",
+    "urn": "ACoAAAojaEAB3FOMOomnVTK3GopSZwejfohd8YI"
+   },
+   "posted_at": "2026-07-31T18:39:08.463Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489025649609900034)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "dang! that's very cool",
+   "commenter": {
+    "name": "Willy Hernandez",
+    "headline": "12+ years on the Sales floor || Now helping founders and sales leaders with AI workflows end-to-end!",
+    "linkedin_url": "https://www.linkedin.com/in/willyalexishernandez",
+    "urn": "ACoAAA0-5DsBTwga2j4gSZya8b5zVn8U2qp1UJI"
+   },
+   "posted_at": "2026-07-31T18:34:14.235Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489023470647971841)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "This is awesome! #gtmascode is the future. glad the next generation of GTMEs will learn about deepline in the bootcamp ",
+   "commenter": {
+    "name": "\ud83e\udd16 Jacob Tuwiner",
+    "headline": "HubSpot & Clay managed services",
+    "linkedin_url": "https://www.linkedin.com/in/jacob-tuwiner",
+    "urn": "ACoAACKkNs4BcmsDQOjjwdJiTczv0Ryv4PXKNag"
+   },
+   "posted_at": "2026-07-31T18:25:34.731Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7489017150611857408,7489017323916472320)",
+   "post_urn": "urn:li:activity:7489017150611857408",
+   "text": "Apply for one of the six Bootprint scholarships:\nhttps://www.joinbootprint.com/scholarships?ref=deepline\n\nNathan\u2019s note on why Clay Bootcamp became Bootprint:\nhttps://www.joinbootprint.com/clay-bootcamp-is-now-bootprint",
+   "commenter": {
+    "name": "Jai Toor",
+    "headline": "Co-Founder @ Deepline - GTM infrastructure for Coding Agents | Data + Growth | Ex-Uber, Capchase",
+    "linkedin_url": "https://www.linkedin.com/in/jai-toor",
+    "urn": "ACoAAAMmMRQBRf507GpdlmSCvHhjJ6jLv4EWHNs"
+   },
+   "posted_at": "2026-07-31T18:01:09.235Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_lO4Mzas5UOY",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

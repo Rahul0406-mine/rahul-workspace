@@ -1,0 +1,107 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7440026688937349120,7440054117303185408)",
+   "post_urn": "urn:li:activity:7440026688937349120",
+   "text": "I almost reposted but then I realized this was merely COMEDY",
+   "commenter": {
+    "name": "Stuart Brent",
+    "headline": "Find SaaS companies/employees that aren't in other databases",
+    "linkedin_url": "https://www.linkedin.com/in/stuartbrent",
+    "urn": "ACoAAAwpEkEBBRLmfmdY4YtxUnycbxc_h6lLH80"
+   },
+   "posted_at": "2026-03-18T15:18:51.087Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440026688937349120,7440045316671750144)",
+   "post_urn": "urn:li:activity:7440026688937349120",
+   "text": "damn, I dont want to admit this got me\n\nI'm still looking for people with 25 years of Claude Code exp. tbh",
+   "commenter": {
+    "name": "Sotiris Gianniris",
+    "headline": "GTM Engineer @Stealth | Documenting GTM builds @ sotirisgianniris.com",
+    "linkedin_url": "https://www.linkedin.com/in/sotirisgianniris",
+    "urn": "ACoAAFKEzQ8BKEjyD_MGmL5C9CiRLYPKrFTtDkc"
+   },
+   "posted_at": "2026-03-18T14:43:52.853Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440026688937349120,7440040176925646848)",
+   "post_urn": "urn:li:activity:7440026688937349120",
+   "text": "got me \ud83d\ude02 ",
+   "commenter": {
+    "name": "Georgios Giatsidis",
+    "headline": "2x Founder | Start-up Enthusiast | GTM Advisor \ud83d\ude80",
+    "linkedin_url": "https://www.linkedin.com/in/georgios-giatsidis-63864b205",
+    "urn": "ACoAADQ-KcwBz6T_6se9cAA4Mb1VomN6ls_EtuU"
+   },
+   "posted_at": "2026-03-18T14:23:27.442Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440026688937349120,7440040085976256512)",
+   "post_urn": "urn:li:activity:7440026688937349120",
+   "text": "are you hiring from 2050?\ud83d\ude06",
+   "commenter": {
+    "name": "Roshan Kathir",
+    "headline": "Co-Founder @ Kale Acquisition",
+    "linkedin_url": "https://www.linkedin.com/in/roshankathir",
+    "urn": "ACoAAB0CwN0BGIxC-tzRH5UXRC__ZMmJ7xcWmhs"
+   },
+   "posted_at": "2026-03-18T14:23:05.758Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440026688937349120,7440036072677466113)",
+   "post_urn": "urn:li:activity:7440026688937349120",
+   "text": "Naming my next kid Claude so they get a jump on the market. Internship at 2 years old or bust",
+   "commenter": {
+    "name": "Scott Davidson",
+    "headline": "Founding Strategy & Operations at Affiniti",
+    "linkedin_url": "https://www.linkedin.com/in/scott-davidson-39502864",
+    "urn": "ACoAAA2HmiEBOaEAWiUfDerLw-BBzRFojmAo8OA"
+   },
+   "posted_at": "2026-03-18T14:07:08.912Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440026688937349120,7440032103041425408)",
+   "post_urn": "urn:li:activity:7440026688937349120",
+   "text": "The one who will apply \ud83e\udd23 ",
+   "commenter": {
+    "name": "Christian Oland",
+    "headline": "Founder of Revenue.Inc & Close3x | Helping businesses unlock 10x growth through growth hacking and AI",
+    "linkedin_url": "https://www.linkedin.com/in/c-oland",
+    "urn": "ACoAABfk_yQBbAaGWwPMSYJmPRFKUbT0bP8rwPg"
+   },
+   "posted_at": "2026-03-18T13:51:22.477Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7440026688937349120,7440028695739879424)",
+   "post_urn": "urn:li:activity:7440026688937349120",
+   "text": "Compacting our conversation so we can continue chatting...",
+   "commenter": {
+    "name": "Pat Hopkins",
+    "headline": "Revenue Operations Leader | Breaker of 80 | \u26f3\ufe0f \u2615\ufe0f \ud83d\udeb4\u200d\u2642\ufe0f \u24e5\u24e3",
+    "linkedin_url": "https://www.linkedin.com/in/phopkins01",
+    "urn": "ACoAAAViaVoBsHH8G-uA1B8KlFn7JnZRDa_1Hho"
+   },
+   "posted_at": "2026-03-18T13:37:50.114Z",
+   "reply_count": 0,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_s87jORYZoiQ",
+  "api_version": "v1",
+  "has_more": false
+ }
+}

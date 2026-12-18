@@ -1,0 +1,79 @@
+{
+ "data": [
+  {
+   "comment_urn": "urn:li:comment:(activity:7419004327270293504,7419010883919659008)",
+   "post_urn": "urn:li:activity:7419004327270293504",
+   "text": "Now that's cool  No\u00ebmie ",
+   "commenter": {
+    "name": "Houria Adnan \ud83e\udd7e",
+    "headline": "I build and automate go-to-market systems | Bootprint \ud83e\udd7e",
+    "linkedin_url": "https://www.linkedin.com/in/houria-adnan",
+    "urn": "ACoAADbg-WgBIoLdn6uGVjbhFHuKcrZWklL-JqU"
+   },
+   "posted_at": "2026-01-19T13:40:33.283Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7419004327270293504,7419008801061732352)",
+   "post_urn": "urn:li:activity:7419004327270293504",
+   "text": "Ben Shelygin",
+   "commenter": {
+    "name": "Frank Diepmaat",
+    "headline": "RevOps Manager @Hoxhunt \ud83d\udee1\ufe0f || Creator of Finland on Film \ud83d\udcf8",
+    "linkedin_url": "https://www.linkedin.com/in/frank-diepmaat",
+    "urn": "ACoAAAjH0A8BSJ6AOs9JdrLEKl9WT4GlhNMljDk"
+   },
+   "posted_at": "2026-01-19T13:32:16.692Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7419004327270293504,7419006604639068160)",
+   "post_urn": "urn:li:activity:7419004327270293504",
+   "text": "CFBR!",
+   "commenter": {
+    "name": "Vishnu Anand",
+    "headline": "Building PageInq",
+    "linkedin_url": "https://www.linkedin.com/in/vishnuanand36",
+    "urn": "ACoAACIc5sUBufLS--zVcP2YdVu3FG-HNRwqi90"
+   },
+   "posted_at": "2026-01-19T13:23:33.023Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7419004327270293504,7419005411116163073)",
+   "post_urn": "urn:li:activity:7419004327270293504",
+   "text": "Shotgun first dibs on the list!",
+   "commenter": {
+    "name": "Andrew McCourt",
+    "headline": "Founder, SourcedAI | That Scottish AI Sales & GTM Engineering Guy | Clay Expert (Data, not Pottery)",
+    "linkedin_url": "https://www.linkedin.com/in/andrewmccourtt",
+    "urn": "ACoAACUlrMgB7YQl0IYBpWrE9mbqhQwg6WY3M5A"
+   },
+   "posted_at": "2026-01-19T13:18:48.466Z",
+   "reply_count": 1,
+   "pinned": false
+  },
+  {
+   "comment_urn": "urn:li:comment:(activity:7419004327270293504,7419005343571017728)",
+   "post_urn": "urn:li:activity:7419004327270293504",
+   "text": "CFR!!!",
+   "commenter": {
+    "name": "Chris Mbanta \ud83c\udf84",
+    "headline": "Brand Partnership | GTM Systems Engineer | Uber driver turned sales guy",
+    "linkedin_url": "https://www.linkedin.com/in/chrismbanta",
+    "urn": "ACoAACBbyOIBEMDNukkHbsoQHsvsoRemOdmMAEY"
+   },
+   "posted_at": "2026-01-19T13:18:32.362Z",
+   "reply_count": 1,
+   "pinned": false
+  }
+ ],
+ "meta": {
+  "request_id": "req_UXvNXctLLoI",
+  "api_version": "v1",
+  "has_more": false
+ }
+}
