@@ -1,0 +1,880 @@
+{
+ "graphics": [
+  {
+   "id": "sh-caps-serif-chip-caption",
+   "name": "Seam chip caption, caps and serif swap",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-caps-serif-chip-caption",
+   "desc": "One to three words on a small dark rounded chip on the seam between the top card and the face. Most phrases are white heavy sans caps; some phrases are lowercase italic serif instead, and keywords are teal-green, red for problems (STALL, BLOCKED, PULLING). On full-screen dark cards the same caption sits low with no chip, coloured the same way.",
+   "layout": "Chip centred on the seam (about 45% down); on dark cards about 85% down",
+   "fonts": "heavy sans caps (closest: Inter Black, inferred) / condensed italic serif (closest: Instrument Serif Italic, inferred)",
+   "colours": {
+    "bg": "#1c1c1c",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "phrase replaces the previous one as spoken, no word build seen",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "style swaps to italic serif for a connecting phrase ('building an ai', 'customers')",
+     "conf": "seen"
+    },
+    {
+     "at_s": 12.75,
+     "what": "red caps for the problem phrase",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_0.6s_sh-caps-serif-chip-caption.jpg",
+    "sh_zmVtWmWrfFY_4.0s_sh-caps-serif-chip-caption.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 0.0
+    },
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 0.5
+    },
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 2.25
+    },
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 12.75
+    },
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 25.25
+    },
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 40.25
+    }
+   ]
+  },
+  {
+   "id": "sh-rocket-enterprise-hook",
+   "name": "Rocket to enterprise hook",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-rocket-enterprise-hook",
+   "desc": "Opening: a flat purple rocket launches with an orange flame trail, a ring pulses round it and an AI STARTUP pill appears; a dashed line draws to a purple building cluster with an ENTERPRISE pill (green), a green ring pulses and three gold coins pop above the buildings.",
+   "layout": "Top 45% on a peach-to-white gradient panel, face below",
+   "fonts": "small heavy sans caps in pills (closest: Inter ExtraBold, inferred)",
+   "colours": {
+    "bg": "#f6e2d0",
+    "ink": "#5b3fd6"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "rocket enters bottom left with flame",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "orange ring pulses outward, AI STARTUP pill shows",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "dashed path draws right",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.0,
+     "what": "buildings rise in, ENTERPRISE pill",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.5,
+     "what": "green ring pulse, rocket shakes off to the side",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.75,
+     "what": "three coins pop above buildings",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_0.9s_sh-rocket-enterprise-hook.jpg",
+    "sh_zmVtWmWrfFY_2.8s_sh-rocket-enterprise-hook.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-shield-optional-required",
+   "name": "Shield card, OPTIONAL struck to REQUIRED",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.7,
+   "ui_id": "sh-shield-optional-required",
+   "desc": "Full-screen near-black card with an orange radial glow and faint stars: a blue shield with a gear grows in, two teal outline pills SECURITY and COMPLIANCE pop above it, a ring pulses; grey caps OPTIONAL appears, gets a red strike line, then a tilted red outlined REQUIRED stamp lands under it.",
+   "layout": "Full frame, shield centre-top, word under it, caption low",
+   "fonts": "heavy sans caps (closest: Inter ExtraBold, inferred)",
+   "colours": {
+    "bg": "#140a06",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "shield scales up from small",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "SECURITY pill pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "COMPLIANCE pill and double ring pulse",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.2,
+     "what": "OPTIONAL fades in grey",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.95,
+     "what": "red strike line through OPTIONAL",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.45,
+     "what": "REQUIRED stamp lands tilted",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_4.0s_sh-shield-optional-required.jpg",
+    "sh_zmVtWmWrfFY_5.8s_sh-shield-optional-required.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 3.31
+    }
+   ]
+  },
+  {
+   "id": "sh-procurement-request-card",
+   "name": "Procurement request card typing",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 1.8,
+   "ui_id": "sh-procurement-request-card",
+   "desc": "White rounded message card with a purple building icon, bold sender line 'Enterprise Co. \u00b7 Procurement' and a grey subline; the request line types in under it ('Before we move forward, please share:').",
+   "layout": "Top panel, card centred, face below",
+   "fonts": "sans (closest: Inter, inferred)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card slides in from the left",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "request text starts typing",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "text complete",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_9.4s_sh-procurement-request-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 7.75
+    }
+   ]
+  },
+  {
+   "id": "sh-stalled-pipeline-bar",
+   "name": "Stalled deal pipeline bar",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 1.6,
+   "ui_id": "sh-stalled-pipeline-bar",
+   "desc": "White card 'Enterprise deal / Pipeline stage' with a four-stage track (Demo, Pricing, Security, Signed). The track is green to Security, turns red, a purple warning triangle pops at the right and a red STALLED pill drops under Security.",
+   "layout": "Top panel card, face below",
+   "fonts": "sans (closest: Inter SemiBold, inferred)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#e2362f"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card in, green fill to Security",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "fill turns red, warning triangle appears small",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "triangle grows, STALLED pill pops",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_13.6s_sh-stalled-pipeline-bar.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 12.75
+    }
+   ]
+  },
+  {
+   "id": "sh-orbit-question-reveal",
+   "name": "Orbit question mark reveals the brand",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 1.8,
+   "ui_id": "sh-orbit-question-reveal",
+   "desc": "Full-screen dark card with a purple radial glow, two thin orbit rings of dots turning round a dark circle with a grey question mark; the question mark becomes the white serif brand wordmark with a ring pulse, and a small product chip with a V tile rises under it.",
+   "layout": "Full frame, circle at centre, caption low",
+   "fonts": "serif wordmark (product art), sans chip (inferred)",
+   "colours": {
+    "bg": "#1a0f3a",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "orbit dots and ? circle fade in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.9,
+     "what": "? replaced by small wordmark",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.1,
+     "what": "wordmark grows, ring pulses",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.4,
+     "what": "product chip rises",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_14.8s_sh-orbit-question-reveal.jpg",
+    "sh_zmVtWmWrfFY_16.0s_sh-orbit-question-reveal.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 14.38
+    }
+   ]
+  },
+  {
+   "id": "sh-rank-tile-burst",
+   "name": "Rank tile with light burst",
+   "cat": "Headline",
+   "type": "motion",
+   "dur": 2.2,
+   "ui_id": "sh-rank-tile-burst",
+   "desc": "Full-screen dark card: rounded orange tile with '#1' in white bold, thin orange rays bursting out behind it, the serif brand name above and a white tagline that fades in below. A purple version with '<1' and MONTH appears in the case study (see sh-audit-ready-progress).",
+   "layout": "Full frame, tile centre-top, caption low",
+   "fonts": "bold sans (closest: Inter Bold, inferred); serif brand name is product art",
+   "colours": {
+    "bg": "#120a06",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "tile and rays on, brand above",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "tagline fades in under the tile",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "rays shimmer",
+     "conf": "inferred"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_17.5s_sh-rank-tile-burst.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 16.25
+    }
+   ]
+  },
+  {
+   "id": "sh-framework-badges",
+   "name": "Framework badges with check corners",
+   "cat": "Callout",
+   "type": "motion",
+   "dur": 2.4,
+   "ui_id": "sh-framework-badges",
+   "desc": "Round dark badges with the framework name (SOC 2, ISO 27001, HIPAA, GDPR) pop in one per spoken name in a row under the website card, each with a small green check dot at its top right.",
+   "layout": "Bottom edge of the top panel, left to right",
+   "fonts": "small sans caps (inferred)",
+   "colours": {
+    "bg": "#2a1f4f",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "first badge pops with check",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "second badge",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "third badge",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.25,
+     "what": "fourth badge",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_22.8s_sh-framework-badges.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 20.75
+    }
+   ]
+  },
+  {
+   "id": "sh-engineer-pulled-cards",
+   "name": "Engineer pulled from product to audit prep",
+   "cat": "Compare",
+   "type": "motion",
+   "dur": 2.4,
+   "ui_id": "sh-engineer-pulled-cards",
+   "desc": "Two cards side by side: PRODUCT (white, engineer icon) and AUDIT PREP (lilac, document icon). A red curved arrow draws from one to the other, the engineer icon moves onto the audit prep card, the product card is left with a grey question mark and gets a red cross.",
+   "layout": "Top panel, two cards, face below",
+   "fonts": "small heavy sans caps labels (inferred)",
+   "colours": {
+    "bg": "#f6e2d0",
+    "ink": "#5b3fd6"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "both cards on",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "red arrow draws, engineer lifts",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "engineer lands on audit prep, ? on product",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.0,
+     "what": "red cross on product card",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_25.3s_sh-engineer-pulled-cards.jpg",
+    "sh_zmVtWmWrfFY_27.4s_sh-engineer-pulled-cards.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 25.25
+    }
+   ]
+  },
+  {
+   "id": "sh-evidence-file-pile",
+   "name": "Manual evidence file pile",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-evidence-file-pile",
+   "desc": "Full-screen dark card with a deep red glow: a red MANUALLY pill top, a document icon, then white filename chips with coloured file squares (png, xlsx, docx, config, zip) drop in tilted one by one and pile up.",
+   "layout": "Full frame, pill and doc upper, chips middle, caption low",
+   "fonts": "sans for filenames (inferred)",
+   "colours": {
+    "bg": "#2a0606",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "pill and small doc",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.3,
+     "what": "doc grows",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.55,
+     "what": "first chip lands",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.8,
+     "what": "chips add about every 0.25 s up to five",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_29.5s_sh-evidence-file-pile.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 27.68
+    }
+   ]
+  },
+  {
+   "id": "sh-audit-ready-progress",
+   "name": "Audit-ready progress with tile",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 2.8,
+   "ui_id": "sh-audit-ready-progress",
+   "desc": "Full-screen dark card with purple glow: customer logo, a plus, the product name; a '30% audit-ready' bar fills green to the end, AUDIT-READY label and a check appear; a purple '<1' tile with rays and MONTH label, then a calendar icon pops beside it.",
+   "layout": "Full frame, logos top, tile middle, bar under it, caption low",
+   "fonts": "sans (inferred)",
+   "colours": {
+    "bg": "#170d33",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "logo and 30% bar",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.6,
+     "what": "product name under plus",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.3,
+     "what": "<1 tile with rays",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.8,
+     "what": "bar fills to full",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.1,
+     "what": "MONTH label, check, calendar icon pops",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_35.6s_sh-audit-ready-progress.jpg",
+    "sh_zmVtWmWrfFY_37.5s_sh-audit-ready-progress.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 35.18
+    }
+   ]
+  },
+  {
+   "id": "sh-upmarket-steps",
+   "name": "Startup to enterprise steps",
+   "cat": "Data",
+   "type": "motion",
+   "dur": 1.4,
+   "ui_id": "sh-upmarket-steps",
+   "desc": "Three steps grow left to right with rising heights: Startup (rocket icon), Mid-market (small chart icon), Enterprise (tall purple bar with buildings icon).",
+   "layout": "Top panel, bars bottom aligned, face below",
+   "fonts": "small sans labels (inferred)",
+   "colours": {
+    "bg": "#f6e2d0",
+    "ink": "#6a4cf0"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "first small block",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "three bars at height, labels",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "icons pop on top of each bar",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_43.6s_sh-upmarket-steps.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 42.5
+    }
+   ]
+  },
+  {
+   "id": "sh-won-lost-toggle",
+   "name": "CLOSED WON or LOST toggle",
+   "cat": "Compare",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-won-lost-toggle",
+   "desc": "Full-screen dark card with a green glow: handshake icon with a check badge, 'Enterprise deal', two dim dark buttons CLOSED WON and LOST with a small italic serif 'or' between; CLOSED WON lights with a green outline and text on 'actually closes', then LOST lights red on 'or not'.",
+   "layout": "Full frame, buttons centre, caption low",
+   "fonts": "heavy sans caps, italic serif 'or' (inferred)",
+   "colours": {
+    "bg": "#0a140c",
+    "ink": "#3ddc6a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "icon and title",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.27,
+     "what": "both buttons dim",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.77,
+     "what": "CLOSED WON outline lights green",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.27,
+     "what": "LOST lights red",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_48.3s_sh-won-lost-toggle.jpg",
+    "sh_zmVtWmWrfFY_48.8s_sh-won-lost-toggle.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 46.48
+    }
+   ]
+  },
+  {
+   "id": "sh-dm-notification-shine",
+   "name": "DM sent notification with shine",
+   "cat": "Callout",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-dm-notification-shine",
+   "desc": "Dark red-brown rounded notification banner low on the face shot: app icon square, bold sender name, 'sent you the ... link'; a light sheen sweeps across it once, then it holds to the end.",
+   "layout": "Bottom 8% of the full-face frame, under the comment keyword",
+   "fonts": "sans (inferred)",
+   "colours": {
+    "bg": "#4a2228",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "banner slides up",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "sheen moves left to right",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "sheen gone, banner holds",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zmVtWmWrfFY_51.4s_sh-dm-notification-shine.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zmVtWmWrfFY",
+     "at_s": 51.0
+    }
+   ]
+  }
+ ],
+ "seen_in_existing": {
+  "sh-split-top": [
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 0.0
+   },
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 7.51
+   },
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 18.48
+   },
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 29.71
+   }
+  ],
+  "sh-face-punch-in": [
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 6.01
+   },
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 44.08
+   }
+  ],
+  "sh-face-sans-caption": [
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 6.01
+   },
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 44.08
+   }
+  ],
+  "sh-stamp": [
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 5.75
+   }
+  ],
+  "sh-demo-window": [
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 23.0
+   }
+  ],
+  "sh-trace-box": [
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 39.0
+   },
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 41.0
+   }
+  ],
+  "sh-comment-keyword": [
+   {
+    "video": "zmVtWmWrfFY",
+    "at_s": 50.0
+   }
+  ]
+ },
+ "transitions": [
+  {
+   "name": "Hard cut between split (card over face), full-screen dark glow card and full face",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "zmVtWmWrfFY at 3.31, 6.01, 14.38 and 46.48 s"
+  },
+  {
+   "name": "Top-panel card swap with slide or scroll, no cut on the face",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "zmVtWmWrfFY at 7.51 and 9.75 s"
+  }
+ ],
+ "face_cam_layouts": [
+  {
+   "name": "Full-width face under a peach top panel, caption chip on the seam",
+   "where": "bottom 55%",
+   "conf": "seen",
+   "frames": [
+    "sh_zmVtWmWrfFY_0.6s_sh-caps-serif-chip-caption.jpg"
+   ]
+  },
+  {
+   "name": "Full-frame face with caps caption mid-chest",
+   "where": "full",
+   "conf": "seen",
+   "frames": [
+    "sh_zmVtWmWrfFY_51.4s_sh-dm-notification-shine.jpg"
+   ]
+  }
+ ],
+ "editing_shorts": {
+  "zmVtWmWrfFY": {
+   "caption_style": "short caps phrases on a dark seam chip, swapping to italic serif for connecting phrases; coloured caps low on dark cards; white or tinted caps over full face",
+   "zooms": "hard punch-in to a tight full face at 6.01 and 44.08 s",
+   "camera_moves": "none seen on the face footage",
+   "cuts": 14,
+   "cuts_per_min": 15.8,
+   "median_shot_s": 2.7,
+   "conf": "measured"
+  }
+ },
+ "sound_shorts": {
+  "zmVtWmWrfFY": {
+   "lufs": -14.0,
+   "voice_minus_nonvoice_db": 15.3,
+   "sfx_like_hits": [
+    3.3,
+    14.2,
+    14.5,
+    17.5,
+    17.8,
+    31.6,
+    42.4,
+    42.7,
+    45.7,
+    46.1
+   ],
+   "cuts_with_hit": 2,
+   "words_per_min": 248,
+   "conf": "measured"
+  }
+ },
+ "colours_shorts": {
+  "zmVtWmWrfFY": [
+   [
+    "#0c0c0c",
+    0.223
+   ],
+   [
+    "#fce4cc",
+    0.071
+   ],
+   [
+    "#fcfcfc",
+    0.069
+   ],
+   [
+    "#849c9c",
+    0.059
+   ],
+   [
+    "#0c0c24",
+    0.044
+   ]
+  ]
+ },
+ "emphasis_methods": [
+  {
+   "method": "caption colour by meaning: teal-green neutral, red problem, white plain",
+   "conf": "seen"
+  },
+  {
+   "method": "ring pulse round the icon being named",
+   "conf": "seen"
+  },
+  {
+   "method": "strike line then tilted stamp",
+   "conf": "seen"
+  },
+  {
+   "method": "button or status lighting up (green won, red lost, red STALLED)",
+   "conf": "seen"
+  },
+  {
+   "method": "full-screen dark card with a coloured radial glow for each beat (orange, purple, red, green)",
+   "conf": "seen"
+  }
+ ],
+ "fonts": [
+  {
+   "name": "Inter Black style",
+   "role": "caps captions and pills",
+   "conf": "inferred"
+  },
+  {
+   "name": "Instrument Serif Italic style",
+   "role": "connecting caption phrases, 'or', 'comment'",
+   "conf": "inferred"
+  }
+ ],
+ "not_rebuilt": [
+  "Real website and product screenshots scrolling in the top panel (drawn only as existing sh-split-top)",
+  "Brand wordmarks and logos (product art)",
+  "Small icon stickers popping on screenshots: money, shield, DEAL CLOSED pill at 39.5 to 42 s (seen in single frames)",
+  "AIS channel mark on the hoodie"
+ ]
+}
