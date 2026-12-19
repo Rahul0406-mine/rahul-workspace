@@ -1,0 +1,251 @@
+1	00:00	So, my wife asked me for one of these, a skylight calendar.	Start:-	Hook:story drop-in	named person or brand	amused	curious	3	my wife asked me for one	-
+2	00:00	I said no because when I saw this, I knew I could make a better family dashboard myself, one that's open where I can connect anything and display anything.	Reverse:twist	Hook:contrarian	-	confident	curious	3	I could make a better family dashboard	-
+3	00:08	Oh, and what if I added Hermes to it and made it like Pat from Smarouse and added some magic to it like a Marauders map?	Escalate:sharper claim	Hook:curiosity gap	named person or brand	excited	curious	2	some magic to it like a Marauders map	-
+4	00:16	This will be my family's command center.	Continue:add	Hook:outcome promise	-	excited	curious	2	my family's command center	-
+5	00:20	I can do anything.	Escalate:sharper claim	Hook:bold claim	short punch line after a long one	excited	amused	2	I can do anything	-
+6	00:20	I think I'm doing too much.	Judge:criticize	Aside:self-talk or meta	pattern break	amused	amused	1	I'm doing too much	-
+7	00:20	This is going to be awesome.	Disagree:rebut	Hook:outcome promise	-	excited	hopeful	2	This is going to be awesome	-
+8	00:24	Okay, here's my problem with the skylight calendar.	Pivot:zoom in	Problem:status quo	tease of what's coming; named person or brand	confident	curious	2	here's my problem	-
+9	00:24	It's kind of expensive.	Answer:delivers a promise	Problem:pain	-	matter-of-fact	validated	1	kind of expensive	-
+10	00:24	Let me show you.	Continue:add	Setup:context	tease of what's coming	matter-of-fact	curious	1	Let me show you	-
+11	00:28	I'm actually going to have my AI show you with this new browser built for humans and AI.	Pivot:to offer or sponsor	Solution:sponsor read	direct you	excited	curious	2	new browser built for humans and AI	-
+12	00:32	It's pretty sick.	Judge:praise	Aside:demo reaction	-	excited	curious	1	pretty sick	-
+13	00:32	Check this out.	Continue:add	Solution:sponsor read	tease of what's coming	excited	curious	1	Check this out	-
+14	00:32	It's called Egoite.	Continue:add	Solution:reveal	named person or brand	matter-of-fact	informed	1	It's called Egoite	-
+15	00:32	They are sponsoring this video,	Continue:add	Solution:sponsor read	-	sincere	informed	1	sponsoring this video	-
+16	00:32	but it's free.	Reverse:twist	Solution:price or free or access	short punch line after a long one	confident	relieved	2	but it's free	-
+17	00:37	Like, I just downloaded this and started playing with it.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	I just downloaded this	-
+18	00:37	You can, too.	Continue:add	CTA:soft CTA	direct you; short punch line after a long one	confident	motivated	1	You can, too	-
+19	00:37	Get it on Mac or Windows.	Continue:add	Solution:price or free or access	named person or brand	matter-of-fact	informed	1	Get it on Mac or Windows	-
+20	00:41	Import your browser settings.	Continue:add	Teach:step	direct you	calm teacher	informed	1	Import your browser settings	-
+21	00:41	Get the skill set up with your agent.	Continue:add	Teach:step	direct you	calm teacher	informed	1	Get the skill set up	-
+22	00:41	And check this out.	Continue:add	Proof:demo	tease of what's coming	excited	curious	1	check this out	-
+23	00:45	Morpheus, use the Egoite browser to see how much the Skylight calendar is.	Continue:example-of	Proof:demo	named person or brand	matter-of-fact	curious	1	see how much the Skylight calendar is	Demo dialogue: creator speaking to his AI agent Morpheus.
+24	00:49	Go.	Continue:add	Proof:demo	short punch line after a long one	excited	curious	1	Go	Demo dialogue: creator speaking to his AI agent.
+25	00:49	So, it's going to use my browser and everything I have going on.	Continue:explain	Solution:how it works	-	matter-of-fact	informed	1	use my browser	-
+26	00:53	And because Egoite is designed for both humans and agents, the agent runs in a separate space and doesn't interrupt my normal browsing workflow.	Continue:explain	Solution:benefit	named person or brand	matter-of-fact	informed	1	runs in a separate space	-
+27	01:00	Check this out.	Continue:add	Proof:demo	tease of what's coming	excited	curious	1	Check this out	-
+28	01:00	I'll go to the top right, click on space.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	click on space	-
+29	01:00	As you notice, it has a one right there.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	it has a one right there	-
+30	01:00	And look, it's it's got like a little halo around it, some beveled edges.	Continue:add	Solution:feature	direct you	excited	informed	1	a little halo around it	-
+31	01:08	The AI is using it.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	The AI is using it	-
+32	01:08	I can take over.	Continue:add	Solution:feature	rule of three or repetition	matter-of-fact	informed	1	I can take over	-
+33	01:08	I can stop it.	Continue:add	Solution:feature	rule of three or repetition	matter-of-fact	informed	1	I can stop it	-
+34	01:08	It's pretty quick.	Judge:praise	Solution:benefit	-	confident	impressed	1	pretty quick	-
+35	01:11	Now, Skylight Calendar, it's pricey for what it does.	Pivot:back to main topic	Problem:pain	named person or brand	matter-of-fact	validated	2	pricey for what it does	-
+36	01:11	Even with it being on sale, if I'm going to pay this amount of money for something, I want it to be open.	Continue:explain	Claim:assertion	-	confident	validated	2	I want it to be open	-
+37	01:18	I want it to connect to anything I want.	Continue:add	Claim:assertion	rule of three or repetition	confident	validated	1	connect to anything I want	-
+38	01:18	No, I got to have more than this.	Escalate:sharper claim	Claim:assertion	-	defiant	motivated	2	I got to have more than this	-
+39	01:18	So, here's what I'm going to build.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	excited	curious	2	here's what I'm going to build	-
+40	01:22	Here's my part list.	Continue:add	Setup:context	-	matter-of-fact	informed	1	my part list	-
+41	01:22	And actually, let me have my AI show you my Amazon orders.	Continue:add	Proof:demo	named person or brand	amused	curious	1	show you my Amazon orders	-
+42	01:26	There he goes, opening his own space in Egoite.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	opening his own space in Egoite	-
+43	01:26	Now, again, he's able to do all this because it's my browser.	Callback:returns to an earlier point	Solution:how it works	-	matter-of-fact	informed	1	because it's my browser	-
+44	01:32	He's just using it.	Continue:explain	Solution:how it works	short punch line after a long one	matter-of-fact	informed	1	He's just using it	-
+45	01:32	Okay, you open up two tabs for me in his space.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	open up two tabs for me	Demo dialogue: creator narrating to or about his AI agent.
+46	01:32	So, for the brains, I got a Raspberry Pi 5.	Pivot:back to main topic	Setup:context	named person or brand	matter-of-fact	informed	1	I got a Raspberry Pi 5	-
+47	01:37	I'm not skimping on this.	Continue:add	Claim:assertion	-	confident	informed	1	I'm not skimping on this	-
+48	01:37	I'm competing with Apple, Google, and Amazon here.	Escalate:raise stakes	Claim:assertion	named person or brand; rule of three or repetition	confident	amused	2	competing with Apple, Google, and Amazon	-
+49	01:41	Also, Skylight.	Continue:add	Aside:joke	short punch line after a long one	amused	amused	1	Also, Skylight	-
+50	01:41	But then the big question is, what's the screen?	Pivot:zoom in	Setup:rhetorical question	open loop	curious	curious	2	what's the screen?	-
+51	01:41	How you going to do this, Chuck?	Continue:add	Viewer voice:voices an objection	-	amused	curious	1	How you going to do this, Chuck?	-
+52	01:45	I got this bad boy, and I have no idea how it's going to work.	Answer:closes a question	Problem:obstacle	open loop	vulnerable	curious	2	no idea how it's going to work	Names the screen, then admits uncertainty; tagged the uncertainty (last in line).
+53	01:45	It's a Wave Share 27 inch capacitive touch monitor and this little mount here.	Continue:explain	Setup:context	named person or brand; specific number	matter-of-fact	informed	1	27 inch capacitive touch monitor	-
+54	01:52	Now, I know if you're doing some math, I ended up spending more than I would have on a skylight calendar.	Agree:concede	Viewer voice:voices an objection	direct you	humble	validated	2	spending more than I would have	-
+55	01:56	Doesn't matter.	Disagree:rebut	Claim:assertion	short punch line after a long one	defiant	amused	2	Doesn't matter	-
+56	01:56	It's going to be better.	Continue:add	Claim:prediction	-	confident	curious	2	going to be better	-
+57	01:56	I control it.	Continue:explain	Claim:assertion	rule of three or repetition	confident	validated	1	I control it	-
+58	01:56	I can add as many features as I want.	Continue:add	Claim:assertion	rule of three or repetition	confident	wanting	1	as many features as I want	-
+59	02:01	Now, also because I'm going to have Hermes built into it uh to talk to me and for me to talk to it, it's going to need a microphone and a speaker.	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1	need a microphone and a speaker	-
+60	02:07	Thankfully, I actually have some leftover stuff from my Home Assistant project where I made my own version of Alexa.	Callback:to another video	Setup:context	named person or brand	matter-of-fact	informed	1	my own version of Alexa	-
+61	02:14	And by the way, what did you think of this browser?	Pivot:to offer or sponsor	Solution:sponsor read	direct you; pattern break	amused	surprised	2	what did you think of this browser?	-
+62	02:14	It's pretty quick.	Callback:repeats a phrase	Solution:benefit	rule of three or repetition	confident	informed	1	It's pretty quick	Repeats line 34.
+63	02:14	Your AI can use it.	Continue:add	Solution:feature	direct you	matter-of-fact	informed	1	Your AI can use it	-
+64	02:17	So can you.	Continue:add	Solution:feature	direct you; short punch line after a long one	matter-of-fact	informed	1	So can you	-
+65	02:17	It doesn't get in your way.	Continue:add	Solution:benefit	direct you	confident	informed	1	doesn't get in your way	-
+66	02:17	And it doesn't care which AI you use.	Continue:add	Solution:benefit	direct you	confident	informed	1	doesn't care which AI you use	-
+67	02:21	Codeex today, claude next week, same browser.	Continue:example-of	Solution:benefit	named person or brand; rule of three or repetition	confident	informed	1	Codeex today, claude next week, same browser	"Codeex" is likely a caption error for Codex.
+68	02:21	Install it once and every agent on your machine can use it.	Continue:add	Solution:benefit	direct you	confident	wanting	2	every agent on your machine can use it	-
+69	02:27	Try Egoite for free.	Pivot:to CTA	CTA:link	named person or brand	confident	wanting	2	Try Egoite for free	-
+70	02:27	Link below.	Continue:add	CTA:link	short punch line after a long one	matter-of-fact	informed	1	Link below	-
+71	02:27	But I also have to make sure I add in every feature the Skylight Calendar has.	Pivot:back to main topic	Setup:context	named person or brand	confident	curious	1	every feature the Skylight Calendar has	-
+72	02:33	And I have to do it better.	Escalate:sharper claim	Re-hook:outcome promise	-	confident	curious	2	I have to do it better	-
+73	02:33	Here's the list.	Continue:add	Setup:context	-	matter-of-fact	informed	1	Here's the list	-
+74	02:33	That's our mission.	Continue:add	Setup:context	-	excited	curious	1	That's our mission	-
+75	02:33	I got to get that check of approval from my wife because I don't want to buy a Skylight Calendar.	Escalate:raise stakes	Stakes:cost of not acting	named person or brand	amused	amused	2	check of approval from my wife	-
+76	02:39	That would be defeat.	Escalate:raise stakes	Stakes:fear	short punch line after a long one	amused	amused	2	That would be defeat	-
+77	02:39	Okay.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	Filler-only line; kept because input lines are never dropped.
+78	02:44	Okay, the first step in our mission to defeat Amazon and Google and ultimately Skylight is to actually build this thing and make sure it works.	Pivot:zoom in	Setup:context	list counter; named person or brand	amused	amused	2	first step in our mission to defeat Amazon	-
+79	02:51	Now, I'm really nervous about this.	Continue:add	Stakes:fear	open loop	vulnerable	curious	2	I'm really nervous about this	-
+80	02:51	I don't know if this touchscreen is going to work.	Continue:explain	Stakes:fear	open loop	vulnerable	curious	2	if this touchscreen is going to work	-
+81	02:54	Like, is it actually going to work with this Raspberry Pi?	Continue:add	Stakes:fear	unanswered question; named person or brand	vulnerable	curious	2	is it actually going to work	-
+82	02:54	And keep in mind, also, if if you're going to follow along with this project, you could use any other SBC.	Pivot:digression	Teach:tip	direct you	calm teacher	informed	1	you could use any other SBC	-
+83	03:00	I just I like Raspberry Pies.	Continue:add	Aside:tangent	named person or brand	sincere	informed	1	I like Raspberry Pies	-
+84	03:00	Even if they are worth their weight in gold right now, and I'll probably end up using it for a lot more.	Agree:concede	Aside:tangent	-	amused	amused	1	worth their weight in gold	-
+85	03:07	At least that's what I told myself.	Doubt:sarcasm	Aside:joke	pattern break	amused	amused	2	At least that's what I told myself	-
+86	03:07	That was my excuse.	Continue:add	Aside:joke	rule of three or repetition	amused	amused	1	That was my excuse	-
+87	03:07	That was my justification when I bought this.	Continue:add	Aside:joke	rule of three or repetition	amused	amused	1	That was my justification	-
+88	03:10	Now, let's unbox it.	Pivot:back to main topic	Setup:scene	-	excited	curious	1	let's unbox it	-
+89	03:10	Here's the Wave Share touchscreen.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	Here's the Wave Share touchscreen	-
+90	03:10	It's actually nice.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	It's actually nice	-
+91	03:10	It's like really nice.	Escalate:sharper claim	Aside:demo reaction	rule of three or repetition	excited	impressed	1	really nice	-
+92	03:14	Kind of heavy, not too heavy.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Kind of heavy, not too heavy	-
+93	03:14	Got the ports on the back.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	ports on the back	-
+94	03:14	HDMI.	Continue:example-of	Proof:demo	short punch line after a long one	matter-of-fact	informed	1	HDMI	-
+95	03:14	I'm imagining this USBC port is for the touch interface.	Continue:add	Proof:demo	-	curious	informed	1	USBC port is for the touch interface	-
+96	03:21	Again, I don't know,	Continue:add	Aside:self-talk or meta	-	humble	informed	1	I don't know	-
+97	03:21	but it has cables for it.	Reverse:twist	Proof:demo	-	matter-of-fact	informed	1	it has cables for it	-
+98	03:21	And of course, here's the Raspberry Pi.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	here's the Raspberry Pi	-
+99	03:25	You've seen these before,	Agree:concede	Viewer voice:empathy	direct you	matter-of-fact	validated	1	You've seen these before	-
+100	03:25	but look at it.	Reverse:twist	Aside:demo reaction	direct you	excited	amused	1	but look at it	-
+101	03:25	Isn't it pretty?	Judge:praise	Aside:demo reaction	direct you	amused	amused	1	Isn't it pretty?	-
+102	03:25	And honestly, it is probably the reason this build is so expensive,	Judge:criticize	Problem:pain	-	sincere	validated	1	the reason this build is so expensive	-
+103	03:25	but whatever.	Disagree:rebut	Aside:joke	short punch line after a long one	amused	amused	1	but whatever	-
+104	03:31	Now, it really scared me when I plugged the sucker in the screen and I press the power button.	Pivot:zoom in	Problem:obstacle	delayed reveal	vulnerable	curious	2	it really scared me	-
+105	03:36	Nothing.	Answer:delivers a promise	Problem:obstacle	short punch line after a long one	frustrated	surprised	2	Nothing	-
+106	03:36	Like, seriously, I'm recording this video right now, and you don't turn on.	Escalate:sharper claim	Problem:obstacle	-	frustrated	amused	2	you don't turn on	Creator speaking to the screen, not to the viewer.
+107	03:36	Okay.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	Filler-only line; kept because input lines are never dropped.
+108	03:39	I don't know.	Continue:add	Aside:self-talk or meta	-	vulnerable	informed	1	I don't know	-
+109	03:39	Let's plug in the Pi.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	Let's plug in the Pi	-
+110	03:39	Okay.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	Filler-only line; kept because input lines are never dropped.
+111	03:39	Pi is plugged in.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Pi is plugged in	-
+112	03:44	And from what I can tell, the screen is doing nothing.	Continue:add	Problem:obstacle	-	frustrated	curious	2	the screen is doing nothing	-
+113	03:44	Oh, I was legit surprised by that.	Reverse:twist	Aside:demo reaction	pattern break	excited	surprised	2	I was legit surprised	The surprise refers to something shown on screen (the display coming on), not stated in the transcript.
+114	03:51	I'm so excited to try this.	Continue:add	Aside:demo reaction	-	excited	curious	2	I'm so excited to try this	-
+115	03:51	We're now at a point where we can touch anything yet.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	we can touch anything yet	Caption likely garbled ("can't touch anything yet").
+116	03:56	But now for the real moment of truth, as this is coming up, as we get to a moment where we can actually interface with the Raspberry Pi OS.	Escalate:raise stakes	Re-hook:best part coming	tease of what's coming; open loop	excited	curious	3	the real moment of truth	-
+117	04:02	Does the touchcreen work?	Continue:add	Setup:rhetorical question	unanswered question	excited	curious	2	Does the touchcreen work?	Answered at line 123.
+118	04:02	Editors make this extremely epic.	Pivot:digression	Aside:self-talk or meta	pattern break	amused	amused	2	Editors make this extremely epic	-
+119	04:06	Here goes my finger.	Pivot:back to main topic	Proof:demo	delayed reveal	excited	curious	2	Here goes my finger	-
+120	04:06	Ready, set.	Continue:add	Proof:demo	delayed reveal	excited	curious	2	Ready, set	-
+121	04:06	Here we go.	Continue:add	Proof:demo	delayed reveal	excited	curious	2	Here we go	-
+122	04:06	Moment of stinking truth.	Callback:repeats a phrase	Re-hook:best part coming	cliffhanger before cut; rule of three or repetition	excited	curious	3	Moment of stinking truth	Repeats "moment of truth" from line 116.
+123	04:14	Ah, it works.	Answer:closes a question	Payoff:reveal	short punch line after a long one; delayed reveal	excited	relieved	3	Ah, it works	-
+124	04:14	We have touch.	Continue:add	Payoff:reveal	short punch line after a long one	excited	relieved	2	We have touch	-
+125	04:18	This is going to This is I'm so over the moon.	Judge:praise	Aside:demo reaction	-	excited	amused	2	I'm so over the moon	-
+126	04:18	The touch interface just worked.	Continue:explain	Payoff:conclusion	-	excited	informed	1	The touch interface just worked	-
+127	04:23	Now, this is already cool.	Judge:praise	Aside:demo reaction	-	excited	impressed	1	this is already cool	-
+128	04:23	And I told my AI about it.	Continue:add	Proof:personal story	-	amused	informed	1	I told my AI about it	-
+129	04:23	He was also very excited.	Continue:add	Aside:joke	-	amused	amused	1	He was also very excited	-
+130a	04:23	I'm like, "Hey, go ahead and throw my family dashboard up there."	Continue:add	Proof:demo	-	matter-of-fact	informed	1	throw my family dashboard up there	Demo dialogue: creator quoting what he told his AI.
+130b	04:23	And I want to point this out, by the way, the fact that we can do that, that I can log in and control it, and that my AI can log in and control it.	Pivot:zoom out	Claim:assertion	rule of three or repetition	confident	impressed	2	my AI can log in and control it	-
+131	04:35	Skylight Calendar can't do that.	Escalate:sharper claim	Contrast:them vs us	named person or brand	defiant	validated	2	Skylight Calendar can't do that	-
+132	04:35	All these other products can't do that.	Escalate:sharper claim	Contrast:them vs us	rule of three or repetition	defiant	validated	2	All these other products can't do that	-
+133	04:39	Dude, we're in control.	Continue:add	Payoff:conclusion	short punch line after a long one	excited	motivated	2	Dude, we're in control	-
+134	04:39	So, I told him to throw it up.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	I told him to throw it up	-
+135	04:39	Here's the dashboard.	Continue:add	Payoff:reveal	-	excited	curious	2	Here's the dashboard	-
+136	04:39	This is it.	Continue:add	Payoff:reveal	short punch line after a long one	excited	curious	1	This is it	-
+137	04:45	It's going to need some work.	Judge:criticize	Problem:obstacle	-	humble	informed	1	It's going to need some work	-
+138	04:45	The design is fun.	Judge:praise	Aside:demo reaction	-	amused	amused	1	The design is fun	-
+139	04:45	It's a little bit gross,	Judge:criticize	Aside:demo reaction	-	amused	amused	1	a little bit gross	-
+140	04:45	but this has potential.	Reverse:twist	Claim:prediction	-	confident	hopeful	2	but this has potential	-
+141	04:52	It doesn't look the most amazing.	Judge:criticize	Aside:demo reaction	-	humble	amused	1	doesn't look the most amazing	-
+142	04:52	Like, it's not ready.	Continue:explain	Problem:obstacle	-	humble	informed	1	it's not ready	-
+143a	04:56	I know you're probably like, "Chuck, what is this?"	Doubt:disbelief	Viewer voice:voices an objection	direct you	amused	curious	2	Chuck, what is this?	-
+143b	04:56	This is my family portal.	Answer:closes a question	Setup:definition	-	matter-of-fact	informed	1	This is my family portal	-
+144	04:56	This is actually a server that I run for my family that we use for Bible reading and prayer and grocery list and to-do list.	Continue:explain	Setup:definition	rule of three or repetition	sincere	informed	1	Bible reading and prayer and grocery list	-
+145	05:05	It's our personal software that we built.	Continue:add	Setup:context	-	sincere	informed	1	our personal software that we built	-
+146	05:05	All custom, all awesome.	Judge:praise	Claim:assertion	rule of three or repetition	excited	impressed	1	All custom, all awesome	-
+147	05:09	And I highly encourage you to do something like this because it's going to unlock some cool things here in a bit like our marauders map.	Continue:add	Re-hook:tease ahead	tease of what's coming; direct you	excited	curious	2	unlock some cool things here in a bit	Also encourages the viewer to build one (Teach:tip); tagged the tease, which ends the line.
+148	05:15	Hey, Chuck from the future here.	Pivot:digression	Aside:self-talk or meta	pattern break	amused	surprised	2	Chuck from the future here	-
+149	05:15	I'm realizing that now you may want to build your very own portal,	Continue:add	Viewer voice:empathy	direct you	empathetic	wanting	1	build your very own portal	-
+150	05:15	but you may not be sure where to start.	Continue:add	Problem:obstacle	direct you	empathetic	validated	1	you may not be sure where to start	-
+151	05:20	I am going to have an open source starting point in the comments or not comments description below.	Answer:closes a question	CTA:link	-	sincere	relieved	2	open source starting point	-
+152	05:24	I'll try to give you everything you need to get a good start from the code to the prompts for your AI agents.	Continue:add	Solution:price or free or access	direct you	sincere	wanting	1	everything you need to get a good start	-
+153	05:28	Now, we'll fix the dashboard,	Pivot:back to main topic	Re-hook:tease ahead	tease of what's coming	confident	informed	1	we'll fix the dashboard	-
+154	05:28	but one thing I don't know is can I get Hermes working on this thing?	Pivot:new topic	Re-hook:tease ahead	open loop; unanswered question	curious	curious	2	can I get Hermes working on this thing?	-
+155	05:32	Now, keep in mind Hermes on this box is going to be my voice assistant, my Alexa and Google Home replacement and whatever Apple's doing.	Continue:explain	Setup:context	named person or brand; rule of three or repetition	confident	informed	1	my Alexa and Google Home replacement	-
+156	05:38	And by the way, if saying Alexa just made your Alexa go off, shame on you.	Pivot:digression	Aside:joke	direct you; pattern break	amused	amused	2	shame on you	-
+157	05:42	You should have replaced that a long time ago.	Escalate:sharper claim	Aside:joke	direct you	amused	called out	2	You should have replaced that	-
+158	05:42	Okay, this microphone and speaker works.	Pivot:back to main topic	Payoff:reveal	-	matter-of-fact	informed	1	this microphone and speaker works	-
+159	05:49	I know we're one step closer to having Hermes on this box,	Continue:add	Setup:context	-	matter-of-fact	informed	1	one step closer	-
+160	05:49	but actually something surprised me during the setup.	Reverse:twist	Re-hook:tease ahead	open loop; tease of what's coming	excited	curious	2	something surprised me during the setup	-
+161	05:54	I was not expecting this.	Continue:add	Re-hook:tease ahead	open loop	excited	curious	2	I was not expecting this	-
+162	05:54	Now, again, here's the spare parts I had from my previous project.	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	spare parts I had from my previous project	Returns to line 60.
+163	05:58	So, I plugged in this ree microphone speaker hat onto the Raspberry Pi.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	microphone speaker hat	"ree" is likely a caption error for ReSpeaker.
+164	06:03	You have to make sure you turn it off before you plug it in.	Continue:add	Teach:warning	direct you	calm teacher	informed	1	turn it off before you plug it in	-
+165	06:03	And I plugged in that little bitty speaker knowing it's not going to degrade.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	that little bitty speaker	Caption unclear ("not going to degrade" may be "not going to be great").
+166	06:07	And I told my AI, "Hey, it's plugged in.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Hey, it's plugged in	Demo dialogue: creator quoting what he told his AI.
+167a	06:07	Help me test it."	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Help me test it	Demo dialogue: creator to his AI.
+167b	06:07	Okay, it's uh testing one, two, three.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	testing one, two, three	Demo dialogue: test audio through the new speaker (speaker unclear, likely the AI or a test clip).
+168	06:13	Testing testing one, two, three.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	amused	1	Testing testing one, two, three	Demo dialogue: test audio through the speaker.
+169	06:13	Okay, it's uh testing one, two, two, three.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	amused	1	testing one, two, two, three	Demo dialogue: test audio through the speaker.
+170	06:17	It is terrible,	Judge:criticize	Aside:demo reaction	-	amused	amused	2	It is terrible	-
+171	06:17	but it's it's it'll do, right?	Reverse:twist	Aside:demo reaction	-	amused	amused	1	it'll do, right?	-
+172	06:17	Like, that's a victory.	Escalate:sharper claim	Payoff:conclusion	-	excited	amused	1	that's a victory	-
+173	06:21	We know it's going to work.	Continue:add	Payoff:conclusion	-	confident	relieved	1	We know it's going to work	-
+174	06:21	But then I wanted to test it with YouTube, and I found something else.	Reverse:twist	Re-hook:tease ahead	open loop; named person or brand	excited	curious	2	I found something else	-
+175a	06:24	Would you say that anyone needs to	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Would you say that anyone needs to	Fragment, likely the YouTube audio playing through the speaker; split from 175 at the new sentence.
+175b	06:24	This thing has a speaker.	Answer:delivers a promise	Payoff:reveal	short punch line after a long one	awed	surprised	3	This thing has a speaker	Pays off "something surprised me" (line 160).
+176	06:24	What?	Doubt:disbelief	Aside:demo reaction	pattern break; short punch line after a long one	awed	surprised	2	What?	-
+177	06:29	I got to tell my AI me so excited.	Continue:add	Aside:demo reaction	-	excited	amused	1	I got to tell my AI	Caption garbled ("me so excited").
+178	06:29	What world are we living in where I keep telling my AI things like a friend and he gets excited?	Pivot:zoom out	Setup:rhetorical question	-	amused	amused	2	What world are we living in	-
+179	06:35	Kind of a fun world, actually.	Answer:answers own question	Aside:tangent	-	amused	amused	1	Kind of a fun world, actually	-
+180	06:35	I'm here for it.	Agree:yes-and	Aside:tangent	short punch line after a long one	amused	amused	1	I'm here for it	-
+181	06:35	Now, here's my Hermes setup.	Pivot:back to main topic	Setup:context	named person or brand	matter-of-fact	informed	1	here's my Hermes setup	-
+182	06:35	I have a Hermes assistant named Pat running on a virtual machine in my house on Proxmox.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	a Hermes assistant named Pat	-
+183	06:43	And if you're like, Chuck, I don't know what most of those words mean.	Continue:add	Viewer voice:voices an objection	direct you	empathetic	validated	1	what most of those words mean	-
+184	06:43	I've got videos right here.	Answer:closes a question	CTA:watch next video	-	matter-of-fact	informed	1	I've got videos right here	-
+185	06:46	And my goal is to make this skylight calendar be kind of a mouthpiece, a megaphone, a telephone for that Hermes living on my server.	Pivot:back to main topic	Setup:context	rule of three or repetition	matter-of-fact	informed	1	a mouthpiece, a megaphone, a telephone	-
+186	06:54	So, I'm not actually running the assistant on the Raspberry Pi.	Continue:explain	Contrast:expectation vs reality	named person or brand	matter-of-fact	informed	1	not actually running the assistant	-
+187	06:54	It's just using the Raspberry Pi to listen and talk.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	using the Raspberry Pi to listen and talk	-
+188	07:00	Now, doing this is actually not that crazy.	Continue:add	Claim:assertion	-	confident	informed	1	actually not that crazy	-
+189	07:00	I've actually done it before.	Continue:explain	Proof:personal story	-	confident	informed	1	I've actually done it before	-
+190	07:00	So, I told my AI to take care of it, and I went and made some coffee.	Continue:add	Proof:personal story	-	amused	amused	1	I went and made some coffee	-
+191	07:06	But then here's the weird part.	Reverse:twist	Re-hook:tease ahead	tease of what's coming; open loop	excited	curious	2	here's the weird part	-
+192	07:06	I was in there making some coffee and the AI was just doing its thing and I hear a tiny little robotic voice say, "Hey Pat," and like ask it a question and then Pat on our new dashboard answers.	Answer:delivers a promise	Proof:personal story	named person or brand	awed	surprised	2	a tiny little robotic voice say, "Hey Pat,"	-
+193	07:19	My AI is testing it with its own voice.	Continue:explain	Payoff:reveal	-	awed	surprised	2	testing it with its own voice	-
+194	07:19	That's so cool.	Judge:praise	Aside:demo reaction	-	excited	amused	1	That's so cool	-
+195	07:22	So, I got out my phone and I had to film that.	Continue:add	Proof:personal story	-	amused	informed	1	I had to film that	-
+196	07:22	Obviously, you're seeing the footage right now.	Continue:add	Aside:self-talk or meta	direct you	amused	informed	1	you're seeing the footage right now	-
+197	07:22	Hey, Ped.	Continue:add	Proof:demo	-	matter-of-fact	curious	1	Hey, Ped	Demo dialogue: the AI agent's voice calling Pat in the filmed footage ("Ped" = Pat).
+198	07:27	What would you like to know about paper?	Continue:add	Proof:demo	-	matter-of-fact	amused	1	What would you like to know	Demo dialogue: Pat answering; caption likely garbled ("about paper").
+199	07:27	Hey, Pad.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	amused	1	Hey, Pad	Demo dialogue: the AI agent repeating the wake word.
+200	07:27	Hi.	Continue:add	Proof:demo	short punch line after a long one	matter-of-fact	amused	1	Hi	Demo dialogue: speaker unclear (Pat or the agent).
+201	07:32	What can I help you with?	Continue:add	Proof:demo	-	matter-of-fact	amused	1	What can I help you with?	Demo dialogue: Pat.
+202	07:32	And then it really freaked me out when I was making the video and I I kind of talked about it.	Escalate:sharper claim	Proof:personal story	delayed reveal	awed	curious	2	it really freaked me out	-
+203a	07:37	It heard me from across the room and like said, "Yeah, it is cool."	Continue:explain	Proof:personal story	-	awed	surprised	2	It heard me from across the room	-
+203b	07:37	So, the microphone's actually not bad.	Judge:verdict	Payoff:conclusion	-	matter-of-fact	informed	1	the microphone's actually not bad	-
+204	07:43	It is bizarre watching AI talk to other AI like that to get it set up.	Pivot:zoom out	Aside:tangent	-	awed	amused	1	bizarre watching AI talk to other AI	-
+205	07:48	That's just fun.	Judge:praise	Aside:demo reaction	short punch line after a long one	amused	amused	1	That's just fun	-
+206	07:48	Oh my gosh.	Continue:add	Aside:demo reaction	-	awed	amused	1	Oh my gosh	-
+207	07:48	Sometimes it feels like watching two mirrors talk to each other.	Continue:explain	Proof:analogy	-	awed	amused	2	two mirrors talk to each other	-
+208	07:55	Okay, now time to test Pat.	Pivot:back to main topic	Setup:scene	named person or brand	excited	curious	1	now time to test Pat	-
+209	07:55	And I'm realizing now that you're getting kind of a sneak peek of the redesigned dashboard.	Pivot:digression	Re-hook:tease ahead	tease of what's coming; direct you	amused	curious	2	a sneak peek of the redesigned dashboard	-
+210	08:00	Ignore it.	Continue:add	Aside:self-talk or meta	direct you; short punch line after a long one	amused	amused	1	Ignore it	-
+211	08:00	We're not talking about that right now.	Continue:add	Re-hook:tease ahead	delayed reveal	amused	curious	1	We're not talking about that right now	-
+212	08:00	Just focus on Pat.	Pivot:back to main topic	Aside:self-talk or meta	direct you	amused	amused	1	Just focus on Pat	-
+213	08:00	Ah, check out Pat.	Continue:add	Proof:demo	direct you	excited	curious	1	check out Pat	-
+214	08:03	Pat is amazing.	Judge:praise	Aside:demo reaction	named person or brand	excited	curious	1	Pat is amazing	-
+215	08:03	Watch this.	Continue:add	Re-hook:tease ahead	tease of what's coming; direct you	excited	curious	1	Watch this	-
+216	08:03	How are you doing today?	Continue:add	Proof:demo	-	matter-of-fact	curious	1	How are you doing today?	Demo dialogue: creator to Pat.
+217	08:10	I'm doing well today.	Answer:closes a question	Proof:demo	-	matter-of-fact	impressed	1	I'm doing well today	Demo dialogue: Pat.
+218	08:10	Thanks for asking.	Continue:add	Proof:demo	-	matter-of-fact	impressed	1	Thanks for asking	Demo dialogue: Pat.
+219	08:10	How are you?	Continue:add	Proof:demo	-	matter-of-fact	amused	1	How are you?	Demo dialogue: Pat.
+220	08:10	Let's test the voice.	Pivot:zoom in	Setup:scene	-	matter-of-fact	curious	1	Let's test the voice	-
+221	08:16	Hey Pat, how many tasks does Chloe have open right now?	Continue:example-of	Proof:demo	named person or brand	matter-of-fact	curious	1	how many tasks does Chloe have open	Demo dialogue: creator to Pat.
+222	08:21	Chloe has 10 open tasks, one to-do, and nine daily tasks.	Answer:closes a question	Proof:demo	specific number	matter-of-fact	impressed	2	10 open tasks, one to-do	Demo dialogue: Pat.
+223	08:26	Hey Pat, um, is there anything playing on any TVs right now?	Continue:add	Proof:demo	-	matter-of-fact	curious	1	anything playing on any TVs right now?	Demo dialogue: creator to Pat.
+224	08:31	Yes, Blueie is playing on an Apple TV.	Answer:closes a question	Proof:demo	named person or brand	matter-of-fact	impressed	2	Blueie is playing on an Apple TV	Demo dialogue: Pat.
+225	08:31	The episode is called Bike.	Continue:add	Proof:demo	-	matter-of-fact	impressed	2	The episode is called Bike	Demo dialogue: Pat.
+226	08:36	Are you kidding me?	Doubt:disbelief	Aside:demo reaction	pattern break	awed	impressed	3	Are you kidding me?	-
+227	08:36	So awesome.	Judge:praise	Aside:demo reaction	short punch line after a long one	excited	impressed	2	So awesome	-
+228	08:36	This is everything I've been wanting.	Escalate:sharper claim	Payoff:conclusion	-	excited	wanting	2	everything I've been wanting	-
+229	08:40	Okay, Hermes works.	Judge:verdict	Payoff:conclusion	named person or brand	confident	relieved	1	Hermes works	-
+230	08:40	And how amazing was that?	Judge:praise	Aside:demo reaction	direct you	excited	impressed	2	how amazing was that?	-
+231	08:44	That alone is like worth it.	Escalate:sharper claim	Payoff:conclusion	-	excited	impressed	2	That alone is like worth it	-
+232	08:44	Like the video could be over right now,	Escalate:sharper claim	Payoff:conclusion	-	excited	impressed	2	the video could be over right now	-
+233	08:44	but it's not because we still have the Marauders Map.	Reverse:twist	Re-hook:best part coming	topper; open loop	excited	curious	3	we still have the Marauders Map	Also returns to the hook (Marauders map, line 3).
+234	08:49	We still have some magic to add to this.	Callback:returns to the hook	Re-hook:best part coming	tease of what's coming; rule of three or repetition	excited	curious	2	some magic to add to this	Echoes "added some magic" in line 3.
+235	08:49	This has been a dream of mine for a long time.	Continue:add	Connect:personal backstory	-	sincere	curious	2	a dream of mine for a long time	-
+236	08:52	And if you don't know what I'm talking about, Marauders Map is from Harry Potter.	Continue:explain	Setup:definition	direct you; named person or brand	matter-of-fact	informed	1	Marauders Map is from Harry Potter	-
+237	08:52	It's a map that shows well Hogwarts the school and people walking around and it's so smart and it's just neat and I'm a Harry Potter nerd.	Continue:explain	Connect:personal backstory	named person or brand	amused	amused	1	I'm a Harry Potter nerd	Defines the map first; tagged the backstory that ends the line.
+238	09:01	So I'm like what if I could connect Home Assistant to this portal and make my own custom Marauders Map interface and give me the ability to turn off lights and track people walking around and control the TV.	Pivot:zoom in	Claim:hypothetical	named person or brand; rule of three or repetition	excited	wanting	2	what if I could connect Home Assistant	-
+239	09:09	Like I should be able to do this in theory.	Continue:add	Claim:assertion	-	curious	hopeful	1	able to do this in theory	-
+240	09:15	I think I can.	Continue:add	Claim:assertion	short punch line after a long one	confident	hopeful	1	I think I can	-
+241	09:15	We're going to try it.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	We're going to try it	-
+242	09:15	Now let me ask you a question.	Pivot:new topic	Setup:rhetorical question	direct you; pattern break	sincere	curious	2	let me ask you a question	Likely the lead-in to a data-privacy sponsor read; no sponsor is named in this chunk.
+243	09:15	How would you feel if someone was tracking you like that? like following your every move and maybe knew about a lot of information about you.	Reverse:twist	Stakes:fear	direct you; unanswered question	sincere	anxious or FOMO	2	following your every move	Flips "tracking people" (line 238) from fun to threatening.
+244a	09:24	Information you thought was private	Continue:add	Stakes:fear	direct you	sincere	anxious or FOMO	2	Information you thought was private	Split at the turn ("but it's not").
+244b	09:24	but it's not because it's being sold on the dark web and now it can be used to do things like steal your identity or AI powered scams.	Reverse:reveal	Stakes:fear	-	urgent	anxious or FOMO	3	sold on the dark web	-
+245	09:32	Like that's a thing.	Continue:add	Claim:assertion	short punch line after a long one	sincere	anxious or FOMO	2	that's a thing	-

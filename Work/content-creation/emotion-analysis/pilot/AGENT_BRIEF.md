@@ -12,3 +12,10 @@ Rules you must follow:
   `note` is `-` unless you used `other` or want to flag something unclear (one short sentence).
 - Do not call any tool whose name starts with mcp__hearthbot. Do not install anything. Do not write anywhere except the output paths you are given. Do not use web access.
 - Work carefully line by line; quality matters more than speed. When done, reply with only: files written, number of rows in each, and any `other` notes.
+
+## Full-run additions (v1 locked)
+- Spelling: write sub-tags without the bracketed examples or quote marks, for example `Hook:call-out`, `Solution:price or free or access`, `Aside:self-talk or meta`; write the device `direct you` without quotes.
+- Splitting: you may split an input line only if it clearly holds two or more sentences or a turn (tag-system section 1; this happens in unpunctuated captions). Number the parts with letters, for example 45a, 45b, and give each part the timestamp of the input line. Never merge lines.
+- If a context file is given, it holds the lines just before your chunk: read it for the Move of your first line, but do not tag or output its lines.
+- Output rows must stay in input order.
+- Scratch files: if you need helper scripts or drafts, put them ONLY in /home/claude/scratch/<your job id>/ (create it). Never use /tmp or any shared folder, because other taggers run at the same time.
