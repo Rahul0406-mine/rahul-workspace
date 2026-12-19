@@ -27,5 +27,5 @@ In `.machine/archive/2026-12-15-fresh-start/.claude/checklists/`. No company res
 
 Until they are restored, `test-analysis-runtime.py`, `test-analysis-execution-log.py` and `test-gate-checks.py` in `tools/checks/` fail on the missing files (they failed the same way before the move).
 
-## Broken links in `.agents/skills/` (deleting needs Rahul's yes)
+## Broken links in `.agents/skills/` (fixed 2026-12-19: skills restored from the context-diet archive)
 anti-ai, caveman, caveman-commit, caveman-help, caveman-review, diagram-design, dump-to-tasks, excalidraw-drawing, install-repo, sharp-analysis, simulate-perspectives

@@ -1,0 +1,23 @@
+# Study note: github/awesome-copilot (skills/excalidraw-diagram-generator) and tech-leads-club/agent-skills (excalidraw-studio)
+# Source: clones/github-awesome-copilot/ (16 files) and clones/tech-leads-club-agent-skills/ (17 files). Read awesome-copilot SKILL.md lines 1 to 330 only. Did not open the templates, scripts or schema files. The tech-leads skill file was not opened; the diff shows the two are the same skill with edits, and tech-leads adds an assets folder and an icon libraries file. Which came first is inferred, not read.
+license: MIT (GitHub LICENSE, checked 2026-10-30)
+what_it_is: A diagram-type picker (nine types) with eight starter templates, three small scripts (add arrow, add icon, split an icon library) and cloud icon support.
+
+rules_worth_taking:
+  - rule: "Element count limits for readability: flowchart 3 to 10 steps, 15 at most; relationship drawings 3 to 8 entities, 12 at most. Past that, split into a high-level drawing plus one per subsystem."
+    read: yes
+  - rule: Data flow drawings show data movement, not process order.
+    read: yes
+  - rule: "Swimlane: actors as header columns, lanes below, cross-lane handoffs drawn as arrows. Same shape as our lane layout."
+    read: yes
+  - rule: Spacing 200 to 300 pixels horizontal, 100 to 150 vertical.
+    read: yes
+  - rule: Eight template files exist as full example drawings of each type. Useful as reference for correct JSON, including swimlane.
+    read: listed only
+
+disagrees_with_us:
+  - Font family 5 (Excalifont) required on all text. Others use 3 or a mix. Pick one for our drawings and keep it.
+  - Our eng-skills drawing has 25 stages, above their 15 maximum. The five views per drawing already act as the split.
+
+gaps:
+  - The picker is generic; no rules about arrows, binding or overlap in the part I read.
