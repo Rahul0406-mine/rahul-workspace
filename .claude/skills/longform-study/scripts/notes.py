@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render videos/<creator>-<id>.md from media/<id>/pacing.json, transcript.txt and analysis.json (hand-written reads)."""
+"""Render notes/<creator>-<id>.md from media/<id>/pacing.json, transcript.txt and analysis.json (hand-written reads)."""
 import json, re
 from pathlib import Path
 
@@ -26,9 +26,9 @@ for i, a in A.items():
         out.append(f"- **Weak spot:** {a['weak']}")
     if p["chapters"]:
         out += ["", "## Chapters", *[f"- {c}" for c in p["chapters"]]]
-    (R / "videos" / name).write_text("\n".join(out) + "\n")
+    (R / "notes" / name).write_text("\n".join(out) + "\n")
     index.append((p["channel"], p["duration"], p["views"], p["words_per_min"], p["cuts_per_min"], p["title"], name))
 index.sort(key=lambda x: (x[0], x[5]))
-(R / "videos/INDEX.md").write_text("# Videos\n\n| Channel | Length | Views | Words/min | Cuts/min | Video |\n|---|---|---|---|---|---|\n" +
+(R / "notes/INDEX.md").write_text("# Videos\n\n| Channel | Length | Views | Words/min | Cuts/min | Video |\n|---|---|---|---|---|---|\n" +
     "".join(f"| {c} | {d} | {v:,} | {w} | {k} | [{t.replace('|', '-')}]({n}) |\n" for c, d, v, w, k, t, n in index))
 print(len(index), "notes")

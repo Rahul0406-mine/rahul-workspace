@@ -1,6 +1,6 @@
 # Andres Vidoza: why it is easy to binge
 
-5 videos, 12 to 26 minutes, 165 to 169 words a minute. Per-video notes: [index](../videos/INDEX.md). Quotes are from auto captions, so spelling is approximate.
+5 videos, 12 to 26 minutes, 165 to 169 words a minute. Per-video notes: [index](../notes/INDEX.md). Quotes are from auto captions, so spelling is approximate.
 
 **In one line:** he does not explain a product, he makes a decision about his own life in front of you.
 

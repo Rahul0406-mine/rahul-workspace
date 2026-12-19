@@ -1,6 +1,6 @@
 # AI LABS: retention with no presenter
 
-7 videos, about 13 to 15 minutes each, 218 to 234 words a minute, under 0.4 question marks a minute, 2.5 to 7.8 detected cuts a minute (animation inside a shot is not counted). Per-video notes: [index](../videos/INDEX.md). Visual claims come from a contact sheet of the first 150 seconds of one video (uGon) and are not checked across all seven.
+7 videos, about 13 to 15 minutes each, 218 to 234 words a minute, under 0.4 question marks a minute, 2.5 to 7.8 detected cuts a minute (animation inside a shot is not counted). Per-video notes: [index](../notes/INDEX.md). Visual claims come from a contact sheet of the first 150 seconds of one video (uGon) and are not checked across all seven.
 
 **In one line:** the script is a chain of problems and fixes, and the screen shows each sentence as it is said.
 

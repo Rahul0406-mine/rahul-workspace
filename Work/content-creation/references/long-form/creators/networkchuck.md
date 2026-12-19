@@ -1,6 +1,6 @@
 # NetworkChuck: how the excitement is built
 
-7 videos, 17 to 37 minutes, 217 to 232 words a minute. Per-video notes: [index](../videos/INDEX.md).
+7 videos, 17 to 37 minutes, 217 to 232 words a minute. Per-video notes: [index](../notes/INDEX.md).
 
 **In one line:** he shows you something that should not be possible, then does it with you, and tells you the next part is even better.
 
