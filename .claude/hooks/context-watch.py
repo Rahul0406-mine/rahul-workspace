@@ -2,7 +2,7 @@
 """context-watch.py: Stop and UserPromptSubmit hook.
 
 Measures this chat's context size. From 150K: warns Rahul (Stop) and tells Claude (UserPromptSubmit)
-to run /wrap-up before /compact or /clear. Warns again every 25K above the threshold, and at 200K.
+to hand heavy work to subagents and continue, not to stop. Warns again every 25K above the threshold, and at 200K.
 With orchestrate on in this chat's folder, the threshold is orchestrator_tokens and the 200K step is dropped.
 """
 import math
@@ -33,10 +33,10 @@ try:
         msg = ('Context %dK (orchestrator cap %dK). Finish the current step, run /wrap-up, then start the successor orchestrator '
                'session (successor in .claude/orchestration.yaml).' % (k, cap))
     elif ctx >= HARD:
-        msg = ('CONTEXT %dK (over 200K). Every reply now re-sends %dK tokens. Run /wrap-up now, then /clear (new task) or '
-               '/compact (same task).' % (k, k))
+        msg = ('Context %dK (over 200K). Every reply now re-sends %dK tokens. Do not stop: hand heavy reading and writing to '
+               'subagents and continue the task.' % (k, k))
     else:
-        msg = 'Context %dK (over 150K). Finish the current step, then run /wrap-up, then /clear or /compact.' % k
+        msg = 'Context %dK (over 150K). Do not stop: hand heavy parts to subagents and continue the task.' % k
 
     if inp.get('hook_event_name') == 'Stop':
         # Show Rahul once per 25K band, so it does not repeat after every reply.
@@ -56,7 +56,7 @@ try:
             out_json({'systemMessage': msg})
     else:
         # UserPromptSubmit: plain text is added to Claude's context.
-        out('[context-watch] %s Tell Rahul before starting new work.' % msg)
+        out('[context-watch] %s' % (msg + ' Tell Rahul before starting new work.' if orchestrating else msg))
 except SystemExit:
     raise
 except Exception:
