@@ -1,0 +1,218 @@
+{
+ "0LqLBHercIo": {
+  "promise": "Personal stakes, not a product: old PC is struggling, a Windows upgrade costs too much, 'should I just maybe switch to Mac completely?' (00:56).",
+  "loops": "One open question runs the whole video: does the Mac replace the PC? Feeds it with 'today is the day where I might just put Windows PCs on the side' (01:52), 'here comes what this laptop really is all about' (08:24), a real setup problem with the monitors (10:20).",
+  "spine": "Story in order of the day: desk problem, mall, unboxing, setup, network, problem, look at the hardware, verdict. Specs are dropped inside actions.",
+  "end": "Verdict on himself ('90% sure I'm going just back to Mac', 15:38), question to viewers, tease of next video. Asks for subscribe at 00:00 before anything else.",
+  "steal": "Make the review a decision you are making live, with your money.",
+  "weak": "The subscribe ask is the literal first line; 06:00 to 08:00 and 13:30 to 15:30 drift into spec description and the question goes quiet."
+ },
+ "VWWRnwN_wDE": {
+  "promise": "A rivalry stated as a claim: 'I think Nvidia is coming for Apple' (00:56), after a number cold open '$80 million... every single day' (00:00).",
+  "loops": "Title question opened at 00:56, asked again in the chapter 'Can It Beat a Mac at AI?' (21:33) and answered only at 24:45.",
+  "spine": "Number, context, product in hand, sponsor disclosed, claim; then industry story, a month of living with it, gaming, travel, power, AI test, verdict.",
+  "end": "Leaves it open: 'So is NVIDIA really coming for Apple? I guess uh it's to be seen.' (25:33).",
+  "steal": "Open a sponsored review with a company-sized number and a fight, not the product.",
+  "weak": "The closing answer is a shrug after 25 minutes."
+ },
+ "Xjldl31O3BA": {
+  "promise": "Warning title plus shared absurdity: 'Who the hell is buying $3,000 phones? Please explain.' (00:37).",
+  "loops": "'The main question you have to ask yourself is how many times are you going to fold and unfold this phone?' (00:52). Small loops inside the unboxing: the crease (06:08), pencil hover (17:16).",
+  "spine": "Real-time unboxing with a second voice off camera; opinion forms as he touches it.",
+  "end": "Sends the verdict to a follow-up: a week-in-the-life next Sunday (23:11).",
+  "steal": "A second person who asks the viewer's questions makes it conversation, not script.",
+  "weak": "No single payoff; it relies on liking him and on the launch week."
+ },
+ "AR3DJ_EniCk": {
+  "promise": "Frame: 'tablets had a bit of an identity crisis' (00:05); this one tries to fix it.",
+  "loops": "Question posed at the start, returned at 11:38 'So is this the everything tablet?'. 'Which I'll talk about in a bit' (03:22).",
+  "spine": "Sponsored: hardware, landscape use, reading, editing over his home network, demo, verdict.",
+  "end": "Short verdict with a limit ('doesn't replace my phone, but you guys know me'), link below.",
+  "steal": "A brand piece still sounds like him when each feature goes through his own network projects.",
+  "weak": "Least tension of his set; heavy cutting (19.9 a minute) does the work the script does elsewhere."
+ },
+ "HKPEUrd2H1Y": {
+  "promise": "Question, then admitted doubt: 'Does carrying a second screen actually change how you work?' and 'I wasn't really that interested at first until I tried it' (00:22).",
+  "loops": "Skeptic-to-convert arc. Viewer objections voiced as his own: 'battery life, how is that?' (04:42), what if one screen breaks (16:57).",
+  "spine": "Claim, trip footage, battery, office, feel, build, who it is for.",
+  "end": "Direct recommendation with its condition: 'If you travel a lot guys...' (18:06).",
+  "steal": "Say you did not want the thing before saying why you now do.",
+  "weak": ""
+ },
+ "c5TSRxrDEK8": {
+  "promise": "Command title plus outcome: 'by the end of this video, you'll know Git better than your AI agent' (00:17).",
+  "loops": "Forward references everywhere: 'we'll cover later in this video. Around right here.' (00:39), 'I'll show you why here in a second' (04:45), 'Don't look at that yet' (25:19).",
+  "spine": "One toy project (zombie story file) carried through every command; you break it on purpose ('Committing a timeline crime', 31:01) then fix it.",
+  "end": "A prayer for the viewer, after the last payoff.",
+  "steal": "Give a long tutorial a running story object that can be broken and saved.",
+  "weak": ""
+ },
+ "jHnQycWHW-s": {
+  "promise": "Enemy and ownership: GitHub goes down, 'You're still up. Microsoft no longer has control of your code.' (00:08).",
+  "loops": "Why first (two numbered reasons, 00:37), then waiting time is filled: 'while our VPS is brewing, we'll take a little sip of coffee' (03:10). A zombie story continues from the previous video (17:56, 20:49).",
+  "spine": "Server, install, push code, hand the agent work, mirror, lock down, honest 'should you?'.",
+  "end": "Ends on 'Should you self-host your Git?' then prayer.",
+  "steal": "Never leave an install bar silent: it is where the joke, the sponsor or the story goes.",
+  "weak": ""
+ },
+ "Ck7wB7pdebQ": {
+  "promise": "A paradox: 'seems kind of dumb... can't call tools... but everyone is freaking out' (00:00 to 00:08), then two impossible demos.",
+  "loops": "Question ladder: 'What is this? Let's figure it out' (00:22), 'But what YouTube comment?' (01:22), 'What's the difference? Why should we care?' (01:48), 'do you need it? Who is it actually for?' (09:55). A 'coming up' montage in the first 30s.",
+  "spine": "Demo before definition; each answer creates the next question; other people's voices give the argument.",
+  "end": "Demo race with 20 and 100 real comments, verdict table, 'hacked the YouTube algorithm today?' (18:48), prayer.",
+  "steal": "Write the outline as the viewer's next question, one per section.",
+  "weak": ""
+ },
+ "_rUMZwo_bY0": {
+  "promise": "Weird name plus dare: you might give it your credit cards, 'we're going to test that. And we're also going to try and trick it.' (00:26).",
+  "loops": "Two promised tests are the loops; prompt-injection test lands around 08:45, card test around 10:21. 'But Chuck, what about Hermes? I know you're thinking that.' (00:39).",
+  "spine": "Install, tour, vault, attack tests, card test, should you use it.",
+  "end": "Honest no: 'Am I going to use this? No. It's not for me.' (12:52), comment question, prayer.",
+  "steal": "Promise a risky test in the first 30 seconds and pay it past the middle.",
+  "weak": ""
+ },
+ "9_FzA-J9S2E": {
+  "promise": "Shows the end state in 40 seconds: agents opening panes and talking to each other (00:28 to 00:37).",
+  "loops": "'We have two amazing things coming up. The last one, I just can't, it's a bit too early right now.' (10:06). 'Okay, you're ready for my favorite thing?' (08:47).",
+  "spine": "Features ordered from basic to most astonishing; agents talking to agents is at 12:39, past halfway.",
+  "end": "His own change of mind about the terminal (16:42), comment question, prayer.",
+  "steal": "Order by rising surprise and say the best one is still ahead.",
+  "weak": ""
+ },
+ "qiE3QlP8YDc": {
+  "promise": "Family story: wife asked for a calendar, he said no because he could make a better one (00:00). 'I think I'm doing too much. This is going to be awesome.' (00:20).",
+  "loops": "Build stakes: will the agent run on it ('one thing I don't know is...', 05:28); magic-map feature teased at 00:08.",
+  "spine": "Buy vs build, hardware, dashboard, agent, voice, family using it.",
+  "end": "Returns to the opening bet: 'did I spend a little bit more...?' (16:04).",
+  "steal": "Start from a person at home asking for something; end by answering them. His most viewed video in this set.",
+  "weak": ""
+ },
+ "Z9q4S0Phq_Q": {
+  "promise": "Stakes before tool: Google holds every family photo and 'can look at it anytime they want... So I'm done. I'm taking them back and I think you should too.' (00:08 to 00:21).",
+  "loops": "Feature list escalates ('Plus it has an API', 00:45); a fake-forgotten reason: 'actually third, I lied. There's one more.' (01:49).",
+  "spine": "Why, install, settings, access anywhere, multiple users, the limit he found.",
+  "end": "Excited hand-off and prayer.",
+  "steal": "Name what the viewer loses by doing nothing, using your own family.",
+  "weak": ""
+ },
+ "uGon_IFPOpc": {
+  "promise": "Famous thing has 'one big problem'; a free version fixes it (00:00 to 00:10).",
+  "loops": "Problem chain: it only runs in ChatGPT, then how is it fast, then risk, then 'you will encounter a few problems' with three settings (06:32) solved one at a time.",
+  "spine": "Hook, channel line, why it matters, how it works, install, sponsor at 05:37, three fixes, three uses.",
+  "end": "Recap of three uses, paid community, Super Thanks. No question to viewers.",
+  "steal": "End each section on the problem that the next section solves.",
+  "weak": ""
+ },
+ "ruE12tnSDI8": {
+  "promise": "Trending number one tool, plus 'we ran into a problem... we'll show you that too' (00:20).",
+  "loops": "The withheld problem is paid off late, around 12:01 (model files too big).",
+  "spine": "Result claim, three promises, channel line, why old way is wrong, set up, verify, ship, fix.",
+  "end": "Template close: community and thanks.",
+  "steal": "Confess that something broke, in the intro, and fix it near the end.",
+  "weak": ""
+ },
+ "A7DCx2ZTEWg": {
+  "promise": "Named authority says you are doing it wrong; the fix is 'the opposite of what most people are doing' (00:00 to 00:08).",
+  "loops": "'Five questions that tell you if your setup is ready' promised at 00:16. 'So before we get to what they say, why would...' (00:44).",
+  "spine": "Authority claim, why it changed, parts of the guide with prompt and setup for each.",
+  "end": "Template close.",
+  "steal": "Borrow a named source's claim, then walk their parts in order.",
+  "weak": ""
+ },
+ "0niAU07t8cc": {
+  "promise": "Named engineer: you think you get 10x, you get less (00:07); concrete payoff '3 months now just takes 2 weeks' (00:26).",
+  "loops": "'Plus the one thing you need in place before you hand Claude code anything big' (00:46) is the withheld item.",
+  "spine": "Claim, reason from training data, four levels, sponsor around 08:09.",
+  "end": "Template close. The most viewed AI LABS video here (70,059).",
+  "steal": "Levels named by their multiplier give the viewer a ladder to climb to the end.",
+  "weak": ""
+ },
+ "X1M1ceOcGjs": {
+  "promise": "Big company released skills that fix agents' biggest design mistakes (00:00).",
+  "loops": "Each skill is a mistake then its fix; 'we found a problem' (04:00).",
+  "spine": "List of skills, one test each.",
+  "end": "Template close.",
+  "steal": "A list holds better when each item is phrased as a mistake being caught.",
+  "weak": "No single question spans the video."
+ },
+ "lF2SJeaDHFI": {
+  "promise": "Stripe design head names a villain: 'zombie UI' (00:04).",
+  "loops": "'The first thing Stripe tried didn't actually work' (00:20) opened in the intro, paid at 05:52.",
+  "spine": "Villain, why it happens (with a skip-ahead offer at 00:43), steps in order of use.",
+  "end": "Recap: can still look like anybody else's app (12:41), community.",
+  "steal": "Name the problem with a two-word label and reuse it.",
+  "weak": ""
+ },
+ "1mdFSbyKEB4": {
+  "promise": "The current way is broken; a new tool fixes it (00:00).",
+  "loops": "Test numbers up front (18% fewer tokens) plus one honest exception: 'one kind of check where the built-in version does a better job' (00:34). That exception is the loop.",
+  "spine": "Comparison test, how it works, setup, test your own app.",
+  "end": "Template close.",
+  "steal": "Admitting where the new thing loses is a loop and earns trust at once.",
+  "weak": ""
+ },
+ "10aZXUJWuzU": {
+  "promise": "Answers a question he keeps being asked: DMs about Floqer (00:06).",
+  "loops": "'We'll cover that later on' (02:21); pricing held to the last chapter (20:25) and anticipated: 'I know what you guys are thinking' (20:26).",
+  "spine": "Context, roadmap of what is covered, live build, one-prompt build, pricing.",
+  "end": "Offer link at 00:43, then requests for the next tool review.",
+  "steal": "Put the comparison everyone wants (price) last.",
+  "weak": "Roadmap intro lists features, so the first minute has no tension."
+ },
+ "G0EIIXZPgbI": {
+  "promise": "'Feature number nine is the biggest game changer' plus permission to skip (00:08 to 00:25).",
+  "loops": "The numbered list is the loop; little 'golden nuggets' promised mid-video (03:46).",
+  "spine": "Ten features, one demo each, even pacing.",
+  "end": "Sends viewers to his free 6 hour course.",
+  "steal": "Tease the best item by number.",
+  "weak": "Inviting the skip gives away the retention it just won."
+ },
+ "7eSWr0KFySQ": {
+  "promise": "Everything he knows, backed by numbers (00:06 to 00:46), then 'almost everything that I learned... was contradictory'.",
+  "loops": "17 numbered lessons; each opens with what most people get wrong. Questions he would ask a client voiced aloud (05:08).",
+  "spine": "Credential block, contrarian setup, lessons.",
+  "end": "Ends on an image: 'will you score or will you miss?' (40:21), course, subscribe.",
+  "steal": "Teach as dialogue: play the client and yourself.",
+  "weak": "46 seconds of credentials before the first value."
+ },
+ "RyfZTXiVkgc": {
+  "promise": "'This is the only video you need' plus full syllabus and follow-along (00:00 to 00:58).",
+  "loops": "Copy a famous system 'by the end of this course' (02:47); real waiting and a freeze narrated (34:33).",
+  "spine": "Course chapters; screen share with live agent runs.",
+  "end": "Offers, community, 'Shameless plugs all over the place' (58:12).",
+  "steal": "Ride a current event: recreate the system everyone just watched.",
+  "weak": "2.3 cuts a minute and long loads; a reference video, not a binge."
+ },
+ "7LLNao54H9Y": {
+  "promise": "A viewer's question as cold open, answered with a paradox: 'first post for no one' (00:00 to 00:04).",
+  "loops": "Best question previewed first, then asked in order at 04:23. Chocolate calendar ritual every episode.",
+  "spine": "Q&A list.",
+  "end": "Invites questions for the next Q&A; honest ask for a like because small channels need it.",
+  "steal": "Lift the best line of the video into second zero.",
+  "weak": "Gear questions first; the promised answer waits four minutes."
+ },
+ "fRW-8keafg8": {
+  "promise": "A moral stated as cold open, then he mocks it: 'That was so stupid. I never do that.' (00:13).",
+  "loops": "Will today's video get made on time? Named in the title, resolved at the end.",
+  "spine": "One day, in order.",
+  "end": "'I'll see you all tomorrow.'",
+  "steal": "Let the viewer see you catch your own cheesiness.",
+  "weak": "The stakes are small and thin in the middle."
+ },
+ "cqBK8d_AvdY": {
+  "promise": "Season framing plus a goal to join: 100,000 subscribers in 2027 (00:22).",
+  "loops": "Few: 'on my creator desk, which I'll get to in a second' (09:11). Objection voiced: 'you're probably thinking, why wouldn't I...' (08:17).",
+  "spine": "Walk the room zone by zone.",
+  "end": "Soft subscribe.",
+  "steal": "A physical order (left to right) replaces an outline.",
+  "weak": "No question to resolve; works only for people already interested."
+ },
+ "EUlCb_TGxuI": {
+  "promise": "Names the real blocker: not ideas, the discomfort of talking to camera (00:00 to 00:09); proof by one uncut take with mistakes visible.",
+  "loops": "'You'll notice this video is uncut... look at everything I do' (00:22 to 00:58): watching for the next mistake is the loop. 'So you saw I flubbed back there' (09:51).",
+  "spine": "Six numbered tips, each demonstrated on the take itself.",
+  "end": "'I just did a one-take video... that deserves a little subscription' (13:23).",
+  "steal": "The single most useful video for Rahul: it shows how to leave mistakes in and use them.",
+  "weak": ""
+ }
+}
