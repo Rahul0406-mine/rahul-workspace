@@ -1,0 +1,192 @@
+193	10:36	If the apps just stretch, and that's what I wanted to test with an app like Instagram, for example, specially when you open the phone or close it mid-scroll.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	If the apps just stretch	-
+194	10:44	Um well, it's actually pretty freaking smooth.	Answer:closes a question	Payoff:reveal	-	excited	impressed	2	actually pretty freaking smooth	-
+195	10:44	It is nice.	Judge:praise	Aside:demo reaction	-	sincere	informed	1	It is nice	-
+196	10:48	Layout stays in place, and some elements of the UI reorganize themselves very nicely.	Continue:explain	Proof:demo	-	matter-of-fact	impressed	1	reorganize themselves very nicely	-
+197	10:54	But, not all apps do this, really.	Disagree:correct	Problem:obstacle	-	matter-of-fact	informed	2	not all apps do this	-
+198	10:54	Um some examples are like Reddit.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	like Reddit	-
+199	10:59	UI elements will kind of definitely have a bit of a hard time resizing.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	hard time resizing	-
+200	11:05	I've noticed that.	Agree:confirm	Proof:personal story	-	matter-of-fact	informed	1	I've noticed that	-
+201	11:05	Very much I don't know, these are the main things to kind of expect, specially at early releases.	Continue:explain	Teach:warning	-	humble	informed	1	the main things to kind of expect	-
+202	11:12	Reddit is not like Twitter.	Continue:add	Contrast:them vs us	named person or brand	matter-of-fact	informed	1	Reddit is not like Twitter	-
+203	11:12	Twitter is very nice.	Judge:praise	Contrast:them vs us	named person or brand	sincere	informed	1	Twitter is very nice	-
+204	11:16	It's able to resize elements quite well from the main to the inner screen.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	resize elements quite well	-
+205	11:21	YouTube as well, it's nice,	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1	YouTube as well, it's nice	-
+206	11:21	but there will be apps that will not take advantage of the sidebar.	Disagree:correct	Problem:obstacle	-	matter-of-fact	informed	1	will not take advantage of the sidebar	-
+207	11:27	YouTube is sadly one of them.	Reverse:reveal	Problem:obstacle	named person or brand; short punch line after a long one	frustrated	surprised	2	YouTube is sadly one of them	-
+208	11:27	First impressions, okay, out there, That's the only weird UI part for me with this app.	Judge:verdict	Claim:assertion	-	matter-of-fact	informed	1	the only weird UI part	Start of the caption is garbled.
+209	11:36	I don't mind the curved edges at all, actually, when consuming content a lot of the time I feel like that's just like dead space.	Continue:add	Claim:assertion	-	sincere	informed	1	I don't mind the curved edges	-
+210	11:43	The animation as you are watching a video on the inner display is clean when transitioning to the outer display, so I'm happy with that.	Continue:add	Proof:demo	-	sincere	informed	1	so I'm happy with that	-
+211	11:50	Rotating it and watching it in landscape mode as you use the outer display, you'll notice some top bars.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	you'll notice some top bars	-
+212	11:57	It's not It's not bad at all.	Judge:verdict	Claim:assertion	-	matter-of-fact	informed	1	It's not bad at all	-
+213	11:57	The transition from outer to inner is definitely different from inner to outer,	Continue:add	Proof:demo	-	matter-of-fact	informed	1	definitely different from inner to outer	-
+214	11:57	but the video doesn't lag or stop.	Disagree:correct	Proof:demo	-	matter-of-fact	relieved	1	the video doesn't lag or stop	-
+215	12:05	I kind of like that.	Judge:praise	Aside:demo reaction	-	sincere	informed	1	I kind of like that	-
+216	12:05	And then full screen is nice with some top and bottom bars because of aspect ratio, kind of normal.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	full screen is nice	-
+217	12:14	Anyways, again, the most annoying part is the useless sidebar on this app.	Callback:returns to an earlier point	Problem:obstacle	superlative	frustrated	validated	2	the most annoying part is the useless sidebar	-
+218	12:20	You might find yourself trying to scroll and your finger might end up in that dead zone.	Continue:explain	Problem:pain	direct you	empathetic	validated	1	finger might end up in that dead zone	-
+219	12:25	Superhuman, more or less a third-party app I want to call it.	Pivot:new topic	Setup:context	named person or brand	matter-of-fact	informed	1	Superhuman, more or less a third-party app	-
+220	12:30	Seems to be up to date with this phone very nicely.	Judge:praise	Claim:assertion	-	matter-of-fact	informed	1	up to date with this phone	-
+221	12:30	The sidebar is very well taken care of here and it brings utility.	Continue:explain	Proof:demo	-	sincere	impressed	1	it brings utility	-
+222	12:37	I love that.	Judge:praise	Aside:demo reaction	-	excited	informed	1	I love that	-
+223	12:37	With TikTok, expect the same as YouTube.	Callback:returns to an earlier point	Claim:assertion	named person or brand; direct you	matter-of-fact	informed	1	expect the same as YouTube	-
+224	12:42	Okay, so I figured out how to split screen,	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	I figured out how to split screen	-
+225	12:42	but there has to be another way.	Doubt:disbelief	Aside:self-talk or meta	-	skeptical	curious	1	there has to be another way	-
+226	12:45	I haven't looked at any other videos,	Continue:explain	Aside:self-talk or meta	-	humble	informed	1	I haven't looked at any other videos	-
+227	12:45	but check this out.	Pivot:back to main topic	Re-hook:tease ahead	direct you	excited	curious	2	check this out	-
+228	12:45	Open in split view.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	Open in split view	Likely the creator reading the on-screen menu option.
+229	12:51	Uh you can't open another instance on this of the same app, so there's that.	Continue:add	Problem:obstacle	direct you	matter-of-fact	informed	1	you can't open another instance	-
+230	12:56	Uh I can open TikTok.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	I can open TikTok	-
+231	12:56	And I want to see what's going to play in terms of audio.	Continue:explain	Setup:context	open loop	curious	curious	1	what's going to play in terms of audio	-
+232	13:15	Okay, so it's one at a time.	Answer:closes a question	Payoff:reveal	-	matter-of-fact	informed	1	it's one at a time	-
+233	13:15	It's pretty glitchy,	Judge:criticize	Problem:obstacle	-	matter-of-fact	informed	1	It's pretty glitchy	-
+234	13:15	but it's a one app plays at a time if that even makes sense.	Callback:repeats a phrase	Claim:assertion	rule of three or repetition	matter-of-fact	informed	1	one app plays at a time	-
+235	13:22	Yeah, listen, you can only have a single video playback active at a time.	Agree:confirm	Claim:rule	direct you; rule of three or repetition	confident	informed	2	only have a single video playback active	-
+236	13:26	I kind of expected that.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	I kind of expected that	-
+237	13:26	Not sure who's trying to watch two videos at the same time.	Judge:verdict	Aside:joke	-	amused	amused	1	who's trying to watch two videos	-
+238	13:32	Okay, and then I noticed that on split screen every half acts like its own screen.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	every half acts like its own screen	-
+239	13:38	Does that make sense?	Continue:explain	Aside:self-talk or meta	direct you	matter-of-fact	informed	1	Does that make sense?	-
+240	13:38	I feel like this makes it easier to swap apps individually.	Continue:explain	Solution:benefit	-	matter-of-fact	informed	1	easier to swap apps individually	-
+241	13:43	I understand that.	Agree:concede	Aside:self-talk or meta	-	matter-of-fact	informed	1	I understand that	-
+242	13:43	I'm not a fan of the fixed split screen layout though.	Judge:criticize	Problem:obstacle	-	sincere	informed	2	not a fan of the fixed split screen	-
+243	13:47	It's like half or nothing.	Continue:explain	Claim:assertion	short punch line after a long one	matter-of-fact	informed	1	half or nothing	-
+244	13:47	Mhm, yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Mhm, yeah	Filler-only line; kept because every input line must be tagged.
+245	13:52	And to be honest, as a folded user, it's a bit confusing manipulating this entire multitasking workflow.	Continue:add	Problem:pain	-	sincere	validated	2	a bit confusing manipulating this entire multitasking workflow	-
+246	13:58	The whole multitasking is half cleverish because well, it also took me a bit of time to figure out how to split screen apps.	Callback:returns to an earlier point	Proof:personal story	-	humble	informed	1	took me a bit of time	-
+247	14:06	It seems like the UI takes a bit of time to trigger that action.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	takes a bit of time to trigger	-
+248	14:11	Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Yeah.	Filler-only line; kept because every input line must be tagged.
+249	14:11	Typing on this is awesome though,	Pivot:new topic	Claim:assertion	-	excited	informed	2	Typing on this is awesome	-
+250	14:11	but I do not recommend the full keyboard.	Disagree:correct	Teach:warning	-	confident	informed	2	I do not recommend the full keyboard	-
+251	14:16	It's just too big and too wide.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	too big and too wide	-
+252	14:16	The inner display, however, is very, very nice and extremely accurate.	Disagree:correct	Claim:assertion	-	sincere	impressed	2	very, very nice and extremely accurate	-
+253	14:24	The way you can get that cursor practically anywhere you want it on the screen is very smooth.	Continue:explain	Proof:demo	direct you	matter-of-fact	impressed	1	cursor practically anywhere you want it	-
+254	14:30	But yeah, use the split keyboard.	Callback:returns to an earlier point	Teach:tip	direct you	confident	informed	2	use the split keyboard	-
+255	14:30	It makes such a big difference.	Continue:explain	Claim:assertion	-	confident	informed	1	such a big difference	-
+256	14:35	I'm also happy to say that they've thought about proper non-native workflows.	Pivot:new topic	Claim:assertion	-	sincere	informed	1	proper non-native workflows	-
+257	14:39	Like, for example, Superhuman.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	for example, Superhuman	-
+258	14:39	You can have that emailing app on one side, then file manager on the left, for example, and easily drag files from the left to the right to attach them to emails.	Continue:explain	Proof:demo	direct you	matter-of-fact	impressed	1	easily drag files from the left	-
+259	14:51	That's nice.	Judge:praise	Aside:demo reaction	-	sincere	informed	1	That's nice	-
+260	14:51	I love that.	Escalate:sharper claim	Aside:demo reaction	-	excited	informed	1	I love that	-
+261	14:51	I think it's great that they added this to what it seems a global workflow, you know?	Judge:verdict	Claim:assertion	direct you	sincere	informed	1	a global workflow, you know?	-
+262	14:59	I just wish that iPhone Duo had a different file system,	Pivot:new topic	Problem:obstacle	named person or brand	sincere	informed	1	I just wish that iPhone Duo had	-
+263	14:59	but uh you know, like a real file system.	Escalate:sharper claim	Problem:obstacle	-	sincere	validated	1	like a real file system	The 'but' here sharpens the wish rather than turning it.
+264	15:05	At the end of the day, I know I'm able to still connect to my UniFi server and access my files without a problem and upload files.	Disagree:correct	Proof:personal story	named person or brand	matter-of-fact	relieved	1	connect to my UniFi server	-
+265	15:12	So, I guess that's good.	Judge:verdict	Aside:self-talk or meta	-	matter-of-fact	informed	1	I guess that's good	-
+266	15:12	Uh also, the app that stays on screen when you close your phone seems to always be the app on the left, if that makes sense.	Continue:add	Claim:assertion	direct you	matter-of-fact	informed	1	always be the app on the left	-
+267	15:20	Look, at the end of the day it is a phone with really cool transitions.	Pivot:zoom out	Payoff:conclusion	-	confident	informed	2	a phone with really cool transitions	-
+268	15:26	It just needs to evolve a bit within the market and a lot of apps need to optimize.	Continue:add	Payoff:conclusion	-	matter-of-fact	informed	1	a lot of apps need to optimize	-
+269	15:31	Uh but check this out.	Pivot:new topic	Re-hook:tease ahead	direct you	excited	curious	2	but check this out	-
+270	15:31	I really like how you can access control center like that.	Answer:delivers a promise	Proof:demo	direct you	excited	impressed	1	access control center like that	-
+271	15:36	You can also do it like this.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	You can also do it like this	-
+272	15:36	So, yeah, that's also very cool and this is just so so nice.	Judge:praise	Aside:demo reaction	rule of three or repetition	excited	impressed	1	this is just so so nice	-
+273	15:43	That is a very nice very nice.	Continue:add	Aside:demo reaction	rule of three or repetition	excited	informed	1	very nice very nice	-
+274	15:43	Compared to the Fold 8 though, it does feel incredibly incomplete.	Reverse:twist	Contrast:them vs us	named person or brand	skeptical	surprised	3	it does feel incredibly incomplete	-
+275	15:49	Uh One UI offers like One UI is capable of delivering multitasking features so well.	Continue:explain	Proof:example	named person or brand	matter-of-fact	informed	1	One UI is capable of delivering multitasking features	-
+276	15:58	It shows that they've been added for a while and it shows that iPhone just entered this market.	Continue:explain	Contrast:them vs us	named person or brand	confident	informed	2	iPhone just entered this market	-
+277	16:04	I feel like they delivered the bare minimum and they're going to keep evolving as they see consumers using uh the Duo.	Judge:verdict	Claim:prediction	-	confident	informed	2	they delivered the bare minimum	-
+278	16:12	Uh is it disappointing?	Continue:explain	Setup:rhetorical question	-	sincere	curious	2	is it disappointing?	-
+279	16:12	A bit,	Answer:answers own question	Payoff:conclusion	short punch line after a long one	sincere	validated	2	A bit	-
+280	16:12	but I still need to play with a few things.	Disagree:correct	Claim:assertion	-	humble	informed	1	I still need to play with	-
+281	16:18	Oh, and I did try that Delta emulator and it actually works right out of the box which I was surprised to see.	Pivot:new topic	Proof:personal story	named person or brand	excited	surprised	2	works right out of the box	-
+282	16:25	Delta emulator is sick cuz it supports classic gaming system, not just Nintendo DS.	Continue:explain	Solution:feature	named person or brand	excited	impressed	2	Delta emulator is sick	-
+283	16:30	I just wanted to test Nintendo DS because of the aspect ratio of the inner display.	Continue:explain	Setup:context	named person or brand	matter-of-fact	informed	1	the aspect ratio of the inner display	-
+284	16:34	It really does make it seem like you have this sort of mini NDS in your hands.	Continue:explain	Proof:analogy	direct you	excited	wanting	2	mini NDS in your hands	-
+285	16:41	So sick.	Judge:praise	Aside:demo reaction	short punch line after a long one	excited	impressed	1	So sick	-
+286	16:41	And then Apple Pencil support.	Pivot:new topic	Setup:context	named person or brand	matter-of-fact	informed	1	Apple Pencil support	-
+287	16:41	The phone Duo only works with the Apple Pencil USB-C, the one at $79.	Continue:explain	Solution:feature	specific number; named person or brand	matter-of-fact	informed	1	the one at $79	-
+288	16:50	Works on both screens, inner and outer.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	Works on both screens	-
+289	16:50	Limited though because well, that pen has no pressure sensitivity, double tap, squeeze, barrel haptics or fine my.	Disagree:correct	Problem:obstacle	rule of three or repetition	matter-of-fact	informed	1	that pen has no pressure sensitivity	'fine my' is likely a caption error for Find My.
+290	16:58	So, according to John if I update the phone to 27.2, I'll be able to use the Apple Pen.	Continue:add	Setup:context	named person or brand; open loop	matter-of-fact	curious	2	according to John	Sets up the pencil test that follows.
+291	17:07	Let's do that.	Continue:add	Re-hook:tease ahead	-	excited	curious	1	Let's do that	-
+292	17:07	So, wait.	Continue:add	Proof:demo	-	curious	curious	1	So, wait	Demo dialogue: creator talking with John during the pencil test.
+293	17:16	You said like I the pen?	Continue:explain	Proof:demo	-	curious	curious	1	You said like I the pen?	Demo dialogue; caption garbled.
+294	17:16	Yeah.	Agree:confirm	Proof:demo	-	matter-of-fact	informed	1	Yeah.	Demo dialogue; likely John answering.
+295	17:16	Oh, it works.	Answer:closes a question	Proof:demo	-	excited	surprised	2	Oh, it works	Demo dialogue.
+296	17:21	Really?	Doubt:disbelief	Proof:demo	-	skeptical	surprised	2	Really?	Demo dialogue; speaker unclear.
+297	17:21	Yeah.	Agree:confirm	Proof:demo	-	matter-of-fact	informed	1	Yeah.	Demo dialogue.
+298	17:21	Is there like a hover?	Continue:add	Proof:demo	-	curious	curious	1	Is there like a hover?	Demo dialogue.
+299	17:21	Like, can you see the movement?	Continue:explain	Proof:demo	-	curious	curious	1	can you see the movement?	Demo dialogue.
+300	17:21	Oh, there's no uh animation though when you hover.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	there's no uh animation though when you hover	Demo dialogue.
+301	17:28	Oh, there's no hover?	Doubt:disbelief	Proof:demo	-	skeptical	surprised	1	Oh, there's no hover?	Demo dialogue.
+302	17:28	No, no hover.	Agree:confirm	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	No, no hover	Demo dialogue.
+303	17:28	I guess cuz the USB-C pencil.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	cuz the USB-C pencil	Demo dialogue.
+304	17:33	There's definitely some latency.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	definitely some latency	-
+305	17:33	It's accurate,	Agree:concede	Claim:assertion	-	matter-of-fact	informed	1	It's accurate	-
+306	17:33	but it's nowhere near as good as the iPad.	Disagree:correct	Contrast:them vs us	named person or brand	matter-of-fact	informed	2	nowhere near as good as the iPad	-
+307	17:41	Yeah, the main screen is weird using it on the main screen.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	the main screen is weird	-
+308	17:51	A bit less latency, though.	Disagree:correct	Proof:demo	-	matter-of-fact	informed	1	A bit less latency, though	-
+309	17:51	Feels different.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Feels different	-
+310	18:01	He still has to connect it by the wire.	Continue:add	Problem:obstacle	-	matter-of-fact	informed	1	still has to connect it by the wire	Unclear who 'He' is; possibly John or a misheard 'It'.
+311	18:01	The cameras, um, kind of funky for a $3,500 Canadian phone.	Pivot:new topic	Claim:assertion	specific number	skeptical	curious	2	kind of funky for a $3,500 Canadian phone	-
+312	18:10	Uh, so it took us a bit of time, okay, to realize something.	Continue:explain	Re-hook:tease ahead	open loop; delayed reveal	matter-of-fact	curious	2	to realize something	-
+313	18:14	We thought originally both phones delivered different aspect ratios.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	We thought originally	-
+314	18:14	So, the three of us slightly started testing, and yes, John included, who's another YouTuber, he was part of this.	Continue:add	Proof:personal story	named person or brand	matter-of-fact	informed	1	John included, who's another YouTuber	-
+315	18:23	Eventually, though, John realized that both 1X lenses, so the main camera, not being the same had nothing to do with aspect ratios.	Reverse:reveal	Payoff:reveal	named person or brand	matter-of-fact	surprised	2	had nothing to do with aspect ratios	-
+316	18:31	In fact, both 1X lenses have different native focal lengths, if this makes sense.	Answer:delivers a promise	Payoff:reveal	-	matter-of-fact	informed	2	different native focal lengths	-
+317	18:39	Like, yes, you do get a very similar 48-megapixel main camera compared to the Pro and Pro Max,	Agree:concede	Proof:number	specific number; named person or brand	matter-of-fact	informed	1	a very similar 48-megapixel main camera	-
+318	18:39	but the dual starts at 26 mm, and then you can zoom to 35 directly.	Disagree:correct	Proof:number	specific number	matter-of-fact	informed	1	the dual starts at 26 mm	'dual' is likely the caption for Duo.
+319	18:52	Very different to the Pro at 24 mm, 28 mm, and then 35 mm.	Continue:explain	Contrast:them vs us	specific number; rule of three or repetition	matter-of-fact	informed	1	the Pro at 24 mm, 28 mm	-
+320	18:57	So, that's kind of interesting.	Judge:verdict	Aside:demo reaction	-	curious	informed	1	that's kind of interesting	-
+321	18:57	We did do some tests with the main cameras, and also the ultrawide.	Continue:add	Setup:context	-	matter-of-fact	informed	1	some tests with the main cameras	-
+322	19:03	I mean, honestly, the phone seems to output the same quality of image as the 18 Pro.	Continue:explain	Claim:assertion	named person or brand	sincere	informed	1	same quality of image as the 18 Pro	-
+323	19:09	White balance, though, it does differ.	Disagree:correct	Contrast:them vs us	-	matter-of-fact	informed	1	White balance, though, it does differ	-
+324	19:09	It seems like the Duo likes to uh chill in cooler magenta tones.	Continue:explain	Proof:demo	named person or brand	matter-of-fact	informed	1	chill in cooler magenta tones	-
+325	19:17	It's a bit off.	Judge:criticize	Claim:assertion	short punch line after a long one	matter-of-fact	informed	1	It's a bit off	-
+326	19:17	The exact same thing goes with the selfie cam, for example, in in video.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	exact same thing goes with the selfie cam	-
+327	19:24	I mean, it kind of looks the same,	Agree:concede	Claim:assertion	-	matter-of-fact	informed	1	it kind of looks the same	-
+328	19:24	but I will have to test this further.	Disagree:correct	Aside:self-talk or meta	-	humble	informed	1	I will have to test this further	-
+329	19:29	I think the one thing that really throws me off is the focal length mix with the different white balance behavior at auto.	Callback:recap	Problem:obstacle	-	sincere	informed	1	the one thing that really throws me off	-
+330	19:36	Like even for the ultra wide, it just throws me off because the difference in focal length makes it seem like it's not the same quality of picture even though it really is if you zoom in.	Continue:example-of	Contrast:expectation vs reality	rule of three or repetition	sincere	informed	1	even though it really is if you zoom	-
+331	19:49	I really am having a bit of a hard time trying to distinguish this from the Pro when it comes to the main and ultra wide lens.	Continue:explain	Claim:assertion	named person or brand	sincere	informed	1	trying to distinguish this from the Pro	-
+332	19:56	2x photos as well, they are practically the same.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	they are practically the same	-
+333	20:00	Where this starts to break down, it's obviously when you start zooming.	Reverse:twist	Problem:obstacle	direct you	confident	curious	2	Where this starts to break down	-
+334	20:04	Oh my god, like a 10x photo on the Duo and the 8 and Pro is not the same at all because well, I guess one is using the main lens to digital zoom and the other one is using a telephoto.	Escalate:sharper claim	Contrast:them vs us	specific number; named person or brand	frustrated	surprised	2	is not the same at all	'the 8 and Pro' is likely the caption for the 18 Pro.
+335	20:18	But yeah, there's no world where that comparison would even make sense doing.	Judge:verdict	Claim:assertion	-	confident	informed	2	there's no world where that comparison	-
+336	20:23	It's just Let's just leave it at that.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	Let's just leave it at that	-
+337	20:23	This is not a phone for its cameras,	Judge:verdict	Payoff:conclusion	-	confident	informed	2	This is not a phone for its cameras	-
+338	20:23	but from the looks of it, the native stuff is very similar to the 8 and Pro.	Disagree:correct	Claim:assertion	named person or brand	matter-of-fact	informed	1	the native stuff is very similar	'the 8 and Pro' is likely the caption for the 18 Pro.
+339	20:31	Compared to the Fold 8 though, it gets destroyed.	Reverse:twist	Contrast:them vs us	named person or brand; short punch line after a long one	confident	surprised	3	it gets destroyed	-
+340	20:36	I mean, the Duo has no raw, no log, no real camera control tools, and I'm not sure why at this price point Apple excluded that.	Continue:explain	Proof:example	rule of three or repetition; named person or brand	frustrated	validated	2	no raw, no log, no real camera	Line ends with a criticism of Apple leaving these out at this price.
+341	20:44	To be worked on again, I need to really work on this phone in that manner to deliver a proper camera review portion or segment.	Continue:add	Aside:self-talk or meta	tease of what's coming	humble	informed	1	deliver a proper camera review portion	-
+342	20:58	Again, I'm confused.	Callback:returns to an earlier point	Aside:self-talk or meta	-	vulnerable	validated	1	Again, I'm confused	'Again' points to an earlier mention outside this chunk (not checked).
+343	20:58	One thing's for sure though, talking about performance and how fast this phone feels and how snappy doesn't really make sense at this stage for me because there's so much background indexing happening right now and and I still need to use this phone to be able to tell you guys oh, this is this.	Pivot:new topic	Claim:assertion	direct you	sincere	informed	1	doesn't really make sense at this stage	-
+344	21:15	You know what I mean?	Continue:explain	Aside:self-talk or meta	direct you	matter-of-fact	informed	1	You know what I mean?	-
+345	21:15	Does that make sense?	Continue:add	Aside:self-talk or meta	direct you	matter-of-fact	informed	1	Does that make sense?	-
+346	21:19	However, I feel like we can do a quick battery charge test.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	2	a quick battery charge test	-
+347	21:23	I'm currently at 2%.	Continue:explain	Setup:scene	specific number	matter-of-fact	informed	1	I'm currently at 2%	-
+348	21:23	Let's see.	Continue:add	Aside:self-talk or meta	-	curious	curious	1	Let's see	-
+349	21:23	6:00 p.m.	Continue:add	Setup:scene	specific number	matter-of-fact	informed	1	6:00 p.m.	Spoken start time for the charge test.
+350	21:23	My 18 Pro charges incredibly fast.	Continue:add	Setup:context	named person or brand	confident	informed	1	My 18 Pro charges incredibly fast	-
+351	21:29	Let's see if this does it as well.	Continue:explain	Re-hook:tease ahead	open loop	curious	curious	1	Let's see if this does it as well	-
+352	21:29	Using a 90 W brick, which I guess doesn't matter cuz this caps at 60 W, the iPhone Duo in 20 minutes was able to go from 2% to 45%.	Answer:closes a question	Proof:number	specific number	matter-of-fact	impressed	2	from 2% to 45%	-
+353	21:38	Very similar to the iPhone 18 Pro from what I've been noticing over the past few weeks.	Continue:explain	Proof:personal story	named person or brand	matter-of-fact	informed	1	Very similar to the iPhone 18 Pro	-
+354	21:46	I know this has two batteries in here, one on each side.	Continue:add	Setup:context	-	matter-of-fact	informed	1	two batteries in here, one on each side	-
+355	21:50	Around 5,400 hours together.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	Around 5,400 hours together	'hours' is likely a caption error for mAh.
+356	21:50	That's basically the same as the Pro Max,	Continue:explain	Contrast:them vs us	named person or brand	matter-of-fact	informed	1	basically the same as the Pro Max	-
+357	21:50	but you're powering like a much bigger screen.	Disagree:correct	Problem:obstacle	direct you	matter-of-fact	informed	1	powering like a much bigger screen	-
+358	21:58	So, Apple, okay, apparently they say up to 24 hours of typical use.	Continue:add	Proof:authority or quote	specific number; named person or brand	skeptical	informed	1	up to 24 hours of typical use	-
+359	22:06	The Pro Max up to 30.	Continue:add	Contrast:them vs us	specific number	matter-of-fact	informed	1	The Pro Max up to 30	-
+360	22:06	I just wonder the fluctuation of battery as you open it and close it, open it and close it, and how many times you do that throughout your day.	Continue:explain	Claim:hypothetical	unanswered question; rule of three or repetition	curious	curious	1	I just wonder the fluctuation of battery	-
+361	22:14	I think that's what's going to be very interesting for a proper battery test.	Continue:explain	Re-hook:tease ahead	tease of what's coming	curious	curious	1	very interesting for a proper battery test	-
+362	22:21	Listen, I swear I really thought this whole transition was going to be more of like a gimmick,	Pivot:zoom out	Contrast:expectation vs reality	-	sincere	curious	2	going to be more of like a gimmick	-
+363	22:21	but it is so I don't want to say it's useful,	Reverse:twist	Contrast:expectation vs reality	-	sincere	curious	2	I don't want to say it's useful	-
+364	22:30	but I like I just like it.	Disagree:correct	Claim:assertion	-	sincere	informed	2	I just like it	-
+365	22:30	It It makes sense to my eyes.	Continue:explain	Claim:assertion	-	sincere	informed	1	makes sense to my eyes	-
+366	22:35	I don't know if I don't know if that even makes sense,	Continue:add	Aside:self-talk or meta	-	humble	informed	1	if that even makes sense	-
+367	22:35	but it's so nice.	Judge:praise	Payoff:conclusion	short punch line after a long one	sincere	wanting	2	but it's so nice	-
+368	22:40	I have a feeling that most of you who are watching this video right now have probably never used a foldable phone before.	Pivot:zoom out	Viewer voice:empathy	direct you	empathetic	called out	2	probably never used a foldable phone before	-
+369	22:48	You probably have been using iOS for the past few years.	Continue:add	Viewer voice:empathy	direct you; named person or brand	empathetic	called out	1	You probably have been using iOS	-
+370	22:52	But, you have to ask yourself this question.	Escalate:raise stakes	Re-hook:tease ahead	open loop; direct you	sincere	curious	2	you have to ask yourself this question	-
+371	22:52	How many times am I going to fold and unfold my phone to take advantage of the main display?	Answer:delivers a promise	Viewer voice:voices an objection	unanswered question	sincere	doubtful	2	How many times am I going to fold	-
+372	23:00	Cuz look, there's no denying it.	Agree:concede	Claim:assertion	-	confident	informed	1	there's no denying it	-
+373	23:00	The fold it's so nice the way it folds.	Continue:explain	Claim:assertion	-	sincere	wanting	1	so nice the way it folds	-
+374	23:06	I really really like that.	Judge:praise	Aside:demo reaction	rule of three or repetition	sincere	informed	1	I really really like that	-
+375	23:06	But is it really useful to your life?	Doubt:rhetorical really?	Viewer voice:voices an objection	unanswered question; direct you	sincere	doubtful	2	is it really useful to your life?	-
+376	23:11	Look, I'm going to rock this, okay, for the next week.	Pivot:to CTA	Re-hook:tease ahead	tease of what's coming	confident	curious	2	I'm going to rock this	-
+377	23:11	I'm going to make a week in the life for next Sunday and truthfully show you guys how you can use this in your everyday life and see if it's even worth it for you.	Continue:explain	CTA:watch next video	tease of what's coming; direct you	sincere	hopeful	2	a week in the life for next Sunday	-
+378	23:25	Cuz really, I mean, it's a very expensive phone.	Continue:explain	Problem:pain	-	sincere	validated	2	it's a very expensive phone	-
+379	23:25	Um so, really kind of want to save you guys some money and some of the hype and really show you what this is capable of.	Continue:explain	Connect:care or values	direct you	sincere	validated	2	save you guys some money	-
+380	23:34	Like and subscribe.	Pivot:to CTA	CTA:subscribe	-	matter-of-fact	informed	1	Like and subscribe	Also asks for a like (comes first), which has no CTA sub-tag.
+381	23:34	Turn on your notification bell.	Continue:add	CTA:subscribe	direct you	matter-of-fact	informed	1	Turn on your notification bell	Notification bell has no sub-tag of its own; tagged subscribe.
+382	23:39	That video is coming, I promise you.	Callback:returns to an earlier point	CTA:watch next video	tease of what's coming; direct you	sincere	curious	2	That video is coming, I promise you	-
+383	23:39	And it'll be a movie.	Escalate:sharper claim	CTA:watch next video	short punch line after a long one	excited	wanting	2	it'll be a movie	-
+384	23:39	Yeah.	Agree:confirm	Aside:self-talk or meta	-	matter-of-fact	informed	1	Yeah.	Filler-only line; kept because every input line must be tagged.
