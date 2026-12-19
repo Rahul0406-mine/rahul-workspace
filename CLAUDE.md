@@ -23,4 +23,16 @@ Goal: Rahul gets hired as a GTM Engineer. No deadline. First build the GTM syste
 - Decisions live in `Brain/MACHINE/decisions/`, dos and don'ts in `Brain/MACHINE/lessons/`.
 - Rules Claude must follow live in CLAUDE.md, skills, YAML or JSON. Shell commands run through the session's command tool.
 
+## FIXED: Rahul's rules (only Rahul changes this section)
+- Every document Claude writes (knowledge docs, MD files, skills, any doc) gets a FIXED section holding Rahul's rules in his words with dates. Claude never changes it unless he asks; only he decides or changes it. (Dec 19)
+- Artifacts are not a knowledge base. Use them only for reusable templates, reference consulted again and again, or things he needs to see to understand. Everything else, task handoff docs included, stays in the local workspace. (Dec 19)
+- vicky tasks do only the bare minimum that needs vicky. If the task needs resources cloud sessions can't reach, first curate them, compress and push them with `bash scripts/push-to-git.sh --push FOLDER...`, wait for `PUSH CONFIRMED`, and only then start the work. At the end, commit and push all results however big (anything large goes through the push script). (Dec 20)
+- At most 3 to 4 parallel agents per session. (Proposed by Claude Dec 20, awaiting Rahul's yes; not in force until he says so.)
+
+## Scripts and skills for this
+- `scripts/push-to-git.sh`: curate, zip, split into 45 MB parts, push in batches, confirm. Dry run by default. Plain bash, works when plan usage is out.
+- `scripts/restore-from-git.sh`: check, rejoin and unzip a backup folder.
+- `scripts/ingest-video.sh`: download a short or long video with the study scripts, then hand it to the push script.
+- Skills: `sentiment-analysis`, `handoff-audit`, `simulation-judge`, `gtm-pipeline` (research and offer built; segment and scoring held).
+
 `AGENTS.md` and `.codex/` are the Codex side; shared rules live here only.
