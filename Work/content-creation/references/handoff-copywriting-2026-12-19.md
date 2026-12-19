@@ -13,7 +13,7 @@ Matched-length openings, five creator topics, one change each, shuffled, two sep
 Rubric for openings, 100: pull 25, clarity 10, voice 25, rhythm 20, word choice 20.
 Rubric for full plans, 100: opening 20, tension 25, voice 20, rhythm 15, word choice 15, ending 5.
 Versions: O original, A base rewrite, F finished result, T test to pass, W worth-it sort, V verdict first with catch held, R plain voice.
-Run `agg.py` logic: scores1.json, scores2.json, key-openings.json.
+Table numbers come from scores1.json and scores2.json joined to names by key-openings.json.
 
 | Version | Mean of 100 | Voice (25) | Rhythm (20) |
 |---|---|---|---|
