@@ -1,0 +1,274 @@
+{
+ "1.1": {
+  "pull": 21,
+  "clarity": 9,
+  "voice": 18,
+  "rhythm": 16,
+  "words": 16,
+  "why": "Demo hook, clear tests, withheld failure; slightly tidy"
+ },
+ "1.2": {
+  "pull": 20,
+  "clarity": 9,
+  "voice": 22,
+  "rhythm": 18,
+  "words": 17,
+  "why": "Live playhead moment, believable speech, concrete stakes and specs"
+ },
+ "1.3": {
+  "pull": 18,
+  "clarity": 9,
+  "voice": 16,
+  "rhythm": 15,
+  "words": 15,
+  "why": "Price contrast is sharp but reads more constructed"
+ },
+ "1.4": {
+  "pull": 15,
+  "clarity": 8,
+  "voice": 15,
+  "rhythm": 12,
+  "words": 14,
+  "why": "Plain but flat, stiff short sentences, weaker tease"
+ },
+ "1.5": {
+  "pull": 6,
+  "clarity": 4,
+  "voice": 18,
+  "rhythm": 8,
+  "words": 7,
+  "why": "Subscribe plea, rambling, stakes arrive late, very authentic"
+ },
+ "1.6": {
+  "pull": 14,
+  "clarity": 9,
+  "voice": 13,
+  "rhythm": 13,
+  "words": 14,
+  "why": "Quiz framing repeats the three tests; redundant"
+ },
+ "1.7": {
+  "pull": 18,
+  "clarity": 9,
+  "voice": 17,
+  "rhythm": 15,
+  "words": 16,
+  "why": "Spoils answer yet keeps cost tease; some repetition"
+ },
+ "2.1": {
+  "pull": 22,
+  "clarity": 8,
+  "voice": 22,
+  "rhythm": 18,
+  "words": 17,
+  "why": "Playful footprint hook, vivid, real stakes and wife"
+ },
+ "2.2": {
+  "pull": 16,
+  "clarity": 9,
+  "voice": 16,
+  "rhythm": 13,
+  "words": 13,
+  "why": "Rules stated twice; redundant front load"
+ },
+ "2.3": {
+  "pull": 18,
+  "clarity": 8,
+  "voice": 17,
+  "rhythm": 15,
+  "words": 15,
+  "why": "Neat money paradox, slightly crafted, repeats wife setup"
+ },
+ "2.4": {
+  "pull": 11,
+  "clarity": 6,
+  "voice": 19,
+  "rhythm": 11,
+  "words": 9,
+  "why": "Excited rambling, sponsor read kills momentum, genuine voice"
+ },
+ "2.5": {
+  "pull": 21,
+  "clarity": 9,
+  "voice": 20,
+  "rhythm": 17,
+  "words": 17,
+  "why": "Magic map image, clear stakes, natural flow"
+ },
+ "2.6": {
+  "pull": 18,
+  "clarity": 8,
+  "voice": 18,
+  "rhythm": 15,
+  "words": 14,
+  "why": "Bold claim and open loop; repetitive better"
+ },
+ "2.7": {
+  "pull": 12,
+  "clarity": 10,
+  "voice": 12,
+  "rhythm": 7,
+  "words": 12,
+  "why": "Very clear but primer-like, monotone, little pull"
+ },
+ "3.1": {
+  "pull": 17,
+  "clarity": 7,
+  "voice": 15,
+  "rhythm": 14,
+  "words": 13,
+  "why": "Actionable challenge, then stock promises and dense claims"
+ },
+ "3.2": {
+  "pull": 14,
+  "clarity": 7,
+  "voice": 13,
+  "rhythm": 13,
+  "words": 11,
+  "why": "Direct accusation, vague, template-like payoffs"
+ },
+ "3.3": {
+  "pull": 9,
+  "clarity": 7,
+  "voice": 11,
+  "rhythm": 9,
+  "words": 7,
+  "why": "Wordy summary with filler and generic channel intro"
+ },
+ "3.4": {
+  "pull": 19,
+  "clarity": 8,
+  "voice": 16,
+  "rhythm": 16,
+  "words": 15,
+  "why": "Three months to three days; good question, boilerplate after"
+ },
+ "3.5": {
+  "pull": 16,
+  "clarity": 7,
+  "voice": 18,
+  "rhythm": 14,
+  "words": 17,
+  "why": "Plain, concrete, human; choppy and modest ending"
+ },
+ "3.6": {
+  "pull": 12,
+  "clarity": 7,
+  "voice": 12,
+  "rhythm": 12,
+  "words": 11,
+  "why": "Abstract thesis first, little curiosity"
+ },
+ "3.7": {
+  "pull": 20,
+  "clarity": 7,
+  "voice": 15,
+  "rhythm": 16,
+  "words": 15,
+  "why": "Strong mystery of finished feature; boilerplate follows"
+ },
+ "4.1": {
+  "pull": 20,
+  "clarity": 8,
+  "voice": 22,
+  "rhythm": 17,
+  "words": 17,
+  "why": "Specific, personal, funny useless item tease"
+ },
+ "4.2": {
+  "pull": 19,
+  "clarity": 8,
+  "voice": 19,
+  "rhythm": 16,
+  "words": 15,
+  "why": "Surprising wood hook and regret tease"
+ },
+ "4.3": {
+  "pull": 9,
+  "clarity": 8,
+  "voice": 10,
+  "rhythm": 6,
+  "words": 9,
+  "why": "Flat simple sentences, lifeless"
+ },
+ "4.4": {
+  "pull": 16,
+  "clarity": 8,
+  "voice": 18,
+  "rhythm": 15,
+  "words": 15,
+  "why": "Finished reveal nice, less tension"
+ },
+ "4.5": {
+  "pull": 12,
+  "clarity": 8,
+  "voice": 13,
+  "rhythm": 12,
+  "words": 11,
+  "why": "Criteria list feels formal and repeats"
+ },
+ "4.6": {
+  "pull": 18,
+  "clarity": 7,
+  "voice": 16,
+  "rhythm": 16,
+  "words": 14,
+  "why": "Curiosity teases, somewhat formulaic contrasts"
+ },
+ "4.7": {
+  "pull": 5,
+  "clarity": 6,
+  "voice": 18,
+  "rhythm": 9,
+  "words": 7,
+  "why": "Generic intro, subscribe ask, meandering banter"
+ },
+ "5.1": {
+  "pull": 7,
+  "clarity": 7,
+  "voice": 14,
+  "rhythm": 8,
+  "words": 8,
+  "why": "Long credential brag, repetitive, stock phrasing"
+ },
+ "5.2": {
+  "pull": 20,
+  "clarity": 8,
+  "voice": 18,
+  "rhythm": 17,
+  "words": 16,
+  "why": "Concrete overnight list result, strong gap, clear promise"
+ },
+ "5.3": {
+  "pull": 18,
+  "clarity": 9,
+  "voice": 19,
+  "rhythm": 16,
+  "words": 15,
+  "why": "Gives answer then opens better loop; candid"
+ },
+ "5.4": {
+  "pull": 21,
+  "clarity": 9,
+  "voice": 18,
+  "rhythm": 18,
+  "words": 16,
+  "why": "Self-test forces participation, clear stakes"
+ },
+ "5.5": {
+  "pull": 14,
+  "clarity": 8,
+  "voice": 13,
+  "rhythm": 10,
+  "words": 12,
+  "why": "Simplified questions, flat rhythm, weak promise"
+ },
+ "5.6": {
+  "pull": 16,
+  "clarity": 8,
+  "voice": 18,
+  "rhythm": 16,
+  "words": 13,
+  "why": "Relatable waste claim; some stock phrases"
+ }
+}

@@ -1,0 +1,66 @@
+import re,random,json,os
+S='/tmp/claude-1000/s/847367341884/scratchpad'
+M='/home/rahulk/Work/Workspace/Work/content-creation/references/long-form/media'
+def orig(v,n=175):
+    t=open(f'{M}/{v}/transcript.txt').read()
+    t=re.sub(r'\[[^\]]*\]','',t); t=' '.join(t.split())
+    w=t.split(); s=' '.join(w[:n+40])
+    cut=max(i for i in (m.end() for m in re.finditer(r'[.?!]( |$)',s)) if len(s[:i].split())<=n+15)
+    return s[:cut].strip()
+P={}
+# ---------- MAC
+tail="""So here's the question. Do I just leave Windows? I'm not going to do that on vibes. This PC does three jobs for me, and the Mac has to do all three. One, get to my footage that lives at the studio. Two, run my desk, both monitors. Three, edit that footage without stuttering. If it fails one, the PC stays. I'll tell you now, one of these did not go well."""
+P['mac']={'vid':'0LqLBHercIo',
+'A':"""Okay, watch the playhead. See that? I'm not doing anything crazy. That's FX3 footage, one layer, little bit of color, and my PC is just thinking about it. Guys, I've been fighting this for a while. This thing has a 3080 in it and only 16 gigs of RAM, and you can feel it. So I did the obvious thing and went to build a new PC, and I could not get it under ten thousand dollars the way I wanted it. There's a new MacBook Pro in the store in like two hours. """+tail,
+'F':"""This is the same edit that's been choking my PC for months, and that's it playing on a base model MacBook Pro. No stutter. It's on my desk, on my monitors, pulling footage from the studio across town. Three weeks ago I'd have told you this was impossible, because I'm a Windows guy with a 3080. """+tail,
+'T':"""Three tests. Can a base model MacBook pull my footage from the studio, run both my monitors, and edit FX3 clips without stuttering? My 3080 PC does the first two and chokes on the third, and pricing a new one came out near ten thousand dollars. There's a new MacBook Pro in the store in like two hours. """+tail,
+'W':"""A new Windows build that does what I need: about ten thousand dollars. A base model MacBook Pro: under half of that. One of those is a waste of money, and I honestly don't know which one yet. I've got a 3080 PC that stutters on FX3 footage, and there's a new MacBook in the store in like two hours. """+tail,
+'V':"""I'll save you sixteen minutes: I'm switching to the Mac. What I'm not going to tell you yet is what it cost me, because there's one job it fought me on, and it nearly sent it back to the store. My PC has a 3080 and 16 gigs of RAM, and FX3 footage makes it crawl. A new build came out near ten thousand dollars. """+tail,
+'R':"""Look at this. It's one clip, one layer, a bit of colour, and my computer is stuck. This has been happening for months. The graphics card is fine. The memory isn't, there's only 16 gigs. I tried pricing a new Windows computer and couldn't get it under ten thousand dollars. A new MacBook goes on sale in two hours. So should I leave Windows? I don't want to decide that on a feeling. My computer does three jobs, and the Mac has to do all of them. Get my footage from the studio. Run both my screens. Edit without stopping like that. If it fails one, I keep the old computer. One of them went badly. I'll show you which."""}
+# ---------- CALENDAR
+tail="""She showed me a Skylight, and I said no. It's a screen with a calendar that does what Skylight says it does. I want one that does what I say. So here are the rules. One: it has to do everything on the Skylight list. Two: it has to do things Skylight can't. Three, the only one that counts: she has to say yes. Lose any of those and I buy the Skylight. In shame."""
+P['cal']={'vid':'qiE3QlP8YDc',
+'A':"""Somebody is in my pantry. I know because my wall just told me. Footprints. Look. That's my wife. She asked me for one thing: a Skylight Calendar. And in about seventeen minutes she's going to tell you whether this thing I made instead is better, or whether I wasted her time and our money. """+tail,
+'F':"""This is our kitchen wall. It has the family calendar on it, it talks back when you ask it things, and it shows you where your kids are walking like a magic map. I built it because my wife asked me for something you can just buy. In about seventeen minutes she's going to say whether I should have bought it. """+tail,
+'T':"""Three rules. A screen I build has to do everything a Skylight Calendar does, it has to do things a Skylight can't, and my wife has to say yes. Fail one and I buy the Skylight. She asked me for that calendar, and I looked at the price and said I could do better. In about seventeen minutes you'll know. """+tail,
+'W':"""A Skylight Calendar is a few hundred dollars and works out of the box. The thing I built to replace it cost me more than that and worked out of nothing. So either I wasted our money, or I got something you can't buy at any price. My wife decides which, and she's the one who asked for the Skylight. """+tail,
+'V':"""Mine's better. I built a family calendar instead of buying the Skylight my wife asked for, and mine is better. She doesn't fully agree, and the one thing she still says Skylight does better, I couldn't fix. I'll get to it. First, you have to see what mine does. """+tail,
+'R':"""My wife asked me for a Skylight Calendar. It's a screen on the wall that shows the family's plans. I said no and built one. Mine shows the same things. It also talks, and it shows who is walking around the house. She hasn't decided if it's good enough. I set three rules so I can't cheat. It has to do everything the Skylight does. It has to do something the Skylight can't. And she has to say yes. If I miss one, I buy hers."""}
+# ---------- AGENTS
+tail="""That is the method Addy Osmani shared. The claim is that most people using agents believe they are getting ten times more done, and are getting far less. We're AutoMeta, and this is AI Labs. We use agents on our own products and on client work, and we share what holds up. By the end, you will know which of four levels you are on, you will have two prompts to run on your own project today, and you will know the one thing to set up before you hand an agent anything large."""
+P['agt']={'vid':'0niAU07t8cc',
+'A':"""A plan on screen says adding work account sign in for business customers will take three months. Now divide that by thirty. Three days. That sounds like nonsense, and part of it is. Some of that time cannot be removed by any model. But a large part of it is only there because software used to be slow to build. So which part is which? """+tail,
+'F':"""This sign in feature for business customers was planned at three months. It is finished, tested and running, and it did not take three months. The agent that built it is the same one that wrote the three month plan. It was not lying and it did not get smarter in between. Something in the request changed. """+tail,
+'T':"""Try this on your own agent. Ask it to plan the next big feature, then count the weeks in the answer. If the plan is measured in weeks, you are asking it the way most people do, and it is answering with timelines it learned from humans typing by hand. There is a way to tell which of those weeks are real. """+tail,
+'W':"""Some of the weeks in your agent's plan are real work, and most of them are a habit it copied from humans typing every line by hand. Sorting one from the other is worth more than any new model. On a three month sign in feature, getting that sort right is the difference between a quarter and a couple of weeks. """+tail,
+'V':"""You are asking your agent for jobs that are far too small, and that is the whole reason it saves you so little. Fixing it takes one change to how you ask. The catch is that a bigger request breaks something most teams have not built yet, and without it the speed turns into cleanup. """+tail,
+'R':"""Here is a plan. It says adding a company sign in will take three months. Cut that to three days and see what breaks. Some things do. Waiting for a customer to reply takes as long as it takes. But much of the plan is only long because people used to type everything by hand. The agent learned from those people. So it plans like them. Addy Osmani wrote about this. I tried to pull out what you can use today."""}
+# ---------- DESK
+tail="""So I went full time on videos, and I've never spent more hours in one chair in my life. The old five foot desk was done. Everything was touching everything. So I changed a bunch of it, and instead of just pointing at things and saying this is nice, I'm going to tell you for each one: keep, meh, or I wouldn't buy it again. Especially if you make videos, because some of this only makes sense if you're filming in the room."""
+P['desk']={'vid':'cqBK8d_AvdY',
+'A':"""There's a lot of stuff in this shot. Computer, forty inch screen, eight drives, a subwoofer that shakes the room. And at least one thing on this wall does basically nothing. I put it there myself. I'll show you which. """+tail,
+'F':"""This is the finished desk: six feet, a forty inch screen, a second desk in an L, and not one cable you can see. It's the first setup I've had where I can film, edit and work without moving anything. It took me a year of buying things, and some of them I shouldn't have. """+tail,
+'T':"""A desk for full time video work has to do three things: give you room, get out of your way while you edit, and look right on camera without a rebuild every time. My old five foot desk failed all three. I spent a year fixing it, and I'm going to hold every object to those three. """+tail,
+'W':"""Some of the things on this desk earned their money in a week. Some I could throw out today and not notice. The most expensive thing here is not the one I'd save in a fire, and the cheapest upgrade made the biggest difference. Let's sort them. """+tail,
+'V':"""The best upgrade on this desk this year was one extra foot of wood. Not the screen, not the computer. The thing I regret is also up here, and it's something I was sure about when I bought it. I'll show you that one near the end. """+tail,
+'R':"""This is my desk. There is a lot on it. Some of it helps me every day and some of it does nothing. I work here all day now, and the old desk had no space left. So I changed it. I will go through each thing and say one of three things: keep it, it is fine, or do not buy it. If you film at your desk, this matters more. One thing I put up myself turned out to be useless. You will see it near the end."""}
+# ---------- GTM
+tail="""My name's Tim. I've run a Clay certified GTM agency for two years and trained over eleven hundred people, and almost everything I got told at the start contradicted something else I got told. So this is the order I would do it in, seventeen recommendations. By the end you'll know exactly which part you're failing and what to do on Monday."""
+P['gtm']={'vid':'7eSWr0KFySQ',
+'A':"""Four questions. Answer them honestly, nobody's watching. One. If I showed you two company websites, could you tell me which one is sales led and which one is product led? Two. Could you explain any way of qualifying a lead before you opened ChatGPT? Three. Has anything you built produced a real result for a real person? Four. Is there one human who would vouch for that in writing? If you said no to two or more, you're not ready for a GTM engineering job yet. """+tail,
+'F':"""This is a list of two hundred companies that are actually worth emailing this week, with the reason next to each one. It builds itself overnight. Two years ago I couldn't have made this, and it has almost nothing to do with learning more tools. Getting from there to here is what this video is. """+tail,
+'W':"""Most of the GTM engineering roadmap you've been sent is a waste of your time. Some of it is worth more than a degree. The problem is they're written in the same list, in the same size font, and nobody tells you which is which. I've spent two years finding out the expensive way. """+tail,
+'V':"""Don't learn Clay first. Learn how a company sells first, then the tools. That's the answer, and you can leave now if you like. What you'll miss is the part where doing that still isn't enough to get hired, and what I'd add to it. """+tail,
+'R':"""Here are four questions. Can you tell how a company sells by looking at its website? Can you say how you would decide if a lead is worth calling? Has something you built ever helped a real person? Would that person put it in writing? If you said no twice, you are not ready for this job yet. That is fine. Most roadmaps give you a list of tools. A tool does not help if you do not know who you are selling to. Here is the order I would learn it in."""}
+random.seed(20261219)
+key={};out=[]
+for t,(name,d) in enumerate(P.items(),1):
+    d=dict(d); v=d.pop('vid'); d['O']=orig(v)
+    ks=list(d); random.shuffle(ks)
+    out.append(f'\n## Topic {t}\n')
+    for i,k in enumerate(ks,1):
+        key[f'{t}.{i}']=[name,k]; out.append(f'### {t}.{i}\n{d[k]}\n')
+open(f'{S}/blind/openings.md','w').write('\n'.join(out))
+json.dump(key,open(f'{S}/key/openings.json','w'))
+print(len(key),{n:{k:len(x.split()) for k,x in d.items() if k!='vid'} for n,d in P.items()})
+for d in P.values(): print(len(orig(d['vid']).split()),end=' ')

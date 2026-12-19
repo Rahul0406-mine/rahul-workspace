@@ -1,0 +1,10 @@
+{
+  "1.1": {"opening": 7, "tension": 4, "voice": 11, "rhythm": 4, "words": 11, "ending": 1, "why": "Flat object inventory, no open question, generic praise and sign-off."},
+  "1.2": {"opening": 16, "tension": 19, "voice": 17, "rhythm": 13, "words": 13, "ending": 3, "why": "Verdicts and promised dud pull you through; ending has several asks."},
+  "2.1": {"opening": 17, "tension": 21, "voice": 16, "rhythm": 13, "words": 12, "ending": 4, "why": "Self-test gates create stakes and payoff; ending returns to the four questions."},
+  "2.2": {"opening": 9, "tension": 6, "voice": 9, "rhythm": 4, "words": 10, "ending": 1, "why": "Numbered listicle, credible opener, no progression, stacked generic asks."},
+  "swap": {
+    "1": "1.2: keep, meh or waste verdicts and the promised useless item hold me to the end.",
+    "2": "2.1: I want to know which gate I fail, so each section matters."
+  }
+}

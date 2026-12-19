@@ -2,7 +2,7 @@
 
 Source video: "Anthropic Just Released A New Way Of Using Claude Code" (0niAU07t8cc, 13:27, 70,061 views, the most viewed of their seven). Spine question: why are people getting far less from agents than they think, and what changes that?
 
-All scripts below are new wording written for this study. Claims are the video's claims and are NOT verified here. Check before any use: the video calls Addy Osmani an engineer at Anthropic (my understanding is that Osmani has worked at Google), places Lauren Tan at Grok, and gives "3 months to 2 weeks" as Osmani's result.
+All scripts below are new wording written for this study. Claims are the video's claims and are NOT verified here. Check before any use: the video calls Addy Osmani an engineer at Anthropic (checked 2026-12-19: true, Osmani joined Anthropic from Google in September 2026, https://runtimewire.com/article/addy-osmani-joins-anthropic-claude-code-developer-experience), places Lauren Tan at Grok, and gives "3 months to 2 weeks" as Osmani's result.
 
 ## Inversions
 
