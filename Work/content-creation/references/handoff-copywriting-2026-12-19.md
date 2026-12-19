@@ -1,5 +1,7 @@
 # Handoff: copywriting knowledge base, stopped 2026-12-19
 
+**Finished 2026-12-20.** All three parts are published on the Creator studio page (version 1797711952-b66a). Current rules: `copywriting-learnings.md`. The "Left to do" list and round-one learnings below are history; round two reversed the list-against-decision rule.
+
 Stopped at about 174K context, after long-form testing. Nothing on the Creator studio page was changed.
 
 ## Left to do
