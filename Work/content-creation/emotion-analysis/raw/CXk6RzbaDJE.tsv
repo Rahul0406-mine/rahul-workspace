@@ -1,0 +1,13 @@
+1	00:00	You can now run your entire business from one app.	Start:-	Hook:bold claim	direct you	confident	curious	3	run your entire business from one app	-
+2	00:00	Before Kylon, everyone on my team had their own AI setup.	Continue:explain	Problem:status quo	named person or brand	matter-of-fact	informed	1	Before Kylon	Brand named without a sponsor disclosure; offer comes in line 13.
+3	00:04	Cloud code here, codex there, new tools every week.	Continue:example-of	Problem:status quo	named person or brand; rule of three or repetition	frustrated	validated	2	new tools every week	-
+4	00:04	And as the team grew, so did the amount of chaos.	Escalate:raise stakes	Problem:pain	-	frustrated	validated	2	so did the amount of chaos	-
+5	00:09	Everything felt like it was held together with digital duct tape, praying that every single connector just kept working.	Continue:explain	Problem:pain	-	frustrated	validated	2	held together with digital duct tape	-
+6	00:13	But now, everything is in one workspace.	Reverse:twist	Contrast:before/after	pattern break	confident	relieved	3	But now, everything is in one workspace	-
+7	00:13	Both the team and all of our agents.	Continue:explain	Solution:feature	-	matter-of-fact	informed	1	all of our agents	-
+8	00:19	So here's what my content process looks like these days.	Pivot:zoom in	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	2	here's what my content process looks like	-
+9	00:19	At 9am, there are content briefs ready for approval.	Answer:delivers a promise	Proof:example	specific number	matter-of-fact	informed	1	content briefs ready for approval	-
+10	00:23	At noon, carousels are built and published with two clicks.	Continue:add	Proof:example	specific number; rule of three or repetition	matter-of-fact	impressed	2	published with two clicks	-
+11	00:27	At 4pm, the content tracker and stats update automatically.	Continue:add	Proof:example	specific number; rule of three or repetition	matter-of-fact	impressed	2	update automatically	-
+12	00:31	And this is what multiplayer AI really looks like, and once you go multiplayer, you'll never go back.	Judge:verdict	Payoff:conclusion	direct you	confident	wanting	3	you'll never go back	-
+13	00:35	You can even get your first month of Kylon for free at link.kylon.io.nate, so just see the link in the description.	Pivot:to CTA	CTA:link	named person or brand; direct you	matter-of-fact	wanting	2	see the link in the description	Line also holds the free first month offer (Solution:price or free or access).

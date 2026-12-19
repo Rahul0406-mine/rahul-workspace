@@ -1,0 +1,17 @@
+1	00:00	Well, I built the scheduling tool that my business actually needed with Codex running on GPT-6-2 Astra.	Start:-	Hook:result first	named person or brand	confident	curious	3	the scheduling tool that my business actually needed	-
+2	00:04	It has my branding, my booking flow, full control on both sides.	Continue:add	Solution:feature	rule of three or repetition	confident	wanting	2	my branding, my booking flow, full control	-
+3	00:07	So for me and for everyone who books with me, and I didn't write the code at all.	Escalate:sharper claim	Hook:bold claim	short punch line after a long one	confident	surprised	3	I didn't write the code at all	Starts with a fragment finishing line 2; tagged the last part.
+4	00:11	I tried every scheduling tool that I could find and none of them worked the way that I needed.	Pivot:zoom out	Problem:pain	-	frustrated	validated	2	none of them worked the way that I needed	-
+5	00:15	So I basically just stopped looking and I started building myself.	Continue:add	Proof:personal story	-	defiant	motivated	2	started building myself	-
+6	00:17	And I just gave Codex one goal, which was to research the best scheduling tools out there, put together a plan, build it, and then test it on its own.	Continue:explain	Solution:how it works	named person or brand	matter-of-fact	informed	1	gave Codex one goal	-
+7	00:23	So the agents tested everything like the signup flow, the event creation, and the booking links.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	impressed	1	the agents tested everything	-
+8a	00:27	And once it passed all those checks, I just tried the flow myself	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	I just tried the flow myself	-
+8b	00:27	and the booking page was a little bit laggy still and the progress steps at the top weren't even clickable	Reverse:twist	Problem:obstacle	-	sincere	surprised	2	weren't even clickable	-
+8c	00:27	So I just went back and gave my own human feedback into Codex about what felt wrong	Continue:add	Proof:personal story	named person or brand	matter-of-fact	informed	1	gave my own human feedback	-
+8d	00:27	I reviewed the changes that it made	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	reviewed the changes	-
+8e	00:27	and then when I ran it again The buttons were actually clickable and the page felt way more responsive	Answer:closes a question	Payoff:reveal	-	confident	relieved	2	buttons were actually clickable	Pays off the problem in 8b.
+8f	00:27	So instead of adapting to someone else's tools, you can just describe the one that you need	Pivot:zoom out	Contrast:old way vs new way	direct you	confident	motivated	2	instead of adapting to someone else's tools	-
+8g	00:27	Plus you can fully own it	Continue:add	Solution:benefit	direct you	confident	wanting	2	you can fully own it	-
+8h	00:27	and Codex is built right into the chat gbt desktop app	Continue:add	Solution:price or free or access	named person or brand	matter-of-fact	informed	1	built right into the chat gbt desktop app	-
+8i	00:27	So there's no terminal and there's no code necessary.	Continue:explain	Solution:benefit	rule of three or repetition	confident	relieved	2	no terminal and there's no code	-
+9	00:51	So just download it and build the software that your business actually needs	Pivot:to CTA	CTA:soft CTA	direct you	confident	motivated	2	just download it and build	-

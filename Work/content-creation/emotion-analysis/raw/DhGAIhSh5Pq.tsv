@@ -1,0 +1,9 @@
+1	00:00	Someone just open sourced a version of OpenAI Skydive that runs on your iPhone and it's completely free.	Start:-	Hook:bold claim	named person or brand; direct you	excited	surprised	3	runs on your iPhone and it's completely free	-
+2	00:03	It's called Star Dive and it lets you control an entire iPhone with literally just your voice.	Continue:explain	Solution:reveal	named person or brand; direct you	excited	impressed	2	literally just your voice	-
+3	00:07	Just give it a task and it'll watch your screens, open your apps, and do the tapping and the typing for you.	Continue:explain	Solution:how it works	rule of three or repetition; direct you	excited	wanting	2	watch your screens, open your apps	-
+4	00:11	So now you can say, get me an Uber home and text my mom when I'm there.	Continue:example-of	Proof:example	named person or brand; direct you	excited	wanting	2	get me an Uber home	-
+5	00:15	And it'll book a ride and send her your message.	Continue:add	Proof:example	-	matter-of-fact	impressed	1	book a ride and send her your message	-
+6	00:15	And before it sends or pays anything, it can pause so you can cancel if you want.	Continue:add	Solution:feature	direct you	matter-of-fact	relieved	1	it can pause so you can cancel	-
+7	00:19	It also runs on your own API keys so you guys can use it with literally any app model you want.	Continue:add	Solution:feature	direct you	confident	wanting	1	runs on your own API keys	-
+8	00:23	Setting it up takes a bit more than just downloading an app.	Agree:concede	Problem:obstacle	-	sincere	informed	1	takes a bit more than just downloading	-
+9	00:27	So if you want the link and the setup guide free, just comment start and I'll send it to you.	Pivot:to CTA	CTA:comment keyword	direct you	matter-of-fact	wanting	2	just comment start	-
