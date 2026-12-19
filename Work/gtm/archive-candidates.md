@@ -1,13 +1,13 @@
-# Archive candidates (2026-12-19). Nothing moved.
+# Archive candidates (2026-12-19). The two "looks safe" rows were moved to `.machine/archive/2026-12-19-gtm-cleanup/` on 2026-12-19; nothing else moved.
 
 | Candidate | What points at it | Note |
 | --- | --- | --- |
-| `Work/job-hunt/next-ten-companies*.md` (12 files) | 3 tracked files, the ones sampled are old chat records under `Work/Taplio Research/` | looks safe |
+| `Work/job-hunt/next-ten-companies*.md` (12 files) | 3 tracked files, the ones sampled are old chat records under `Work/Taplio Research/` | archived; chat records name the files without paths, left unchanged |
 | `Work/Taplio Research/earlier-versions/` | 8 tracked files, including its README, maps and research notes, `Brain/MACHINE/timeline.md` | links would need updating |
 | `company-research-`, `company-analysis-`, `company-presentation-recommended-final.yaml` | each other, and the generated pipeline maps in `Brain/MACHINE/pipelines/` | pick one chain |
 | `.mcp.json.bak-2026-10-09` | `.gitignore` only | untracked |
 | `.venv-jobtools-windows-old/` | `.gitignore`, one old chat record | untracked |
-| `.claude/hooks/_windows-original/` | nothing | looks safe |
+| `.claude/hooks/_windows-original/` | nothing | archived |
 | `.claude/templates/handoff.template.md` | `close-check.py` and its old Windows copy | goes with that hook |
 | `.claude/hooks/close-check.py` | **still live for Codex** (`.codex/hooks.json`); not in Claude settings | not a candidate until Codex stops using it |
 
