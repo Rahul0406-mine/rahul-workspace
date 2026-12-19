@@ -57,7 +57,6 @@ sessions/
 __pycache__/
 *.pyc
 
-.machine/scripts/job-radar/__pycache__/
 
 # Scope: only GTM work, content creation and agent config are tracked
 .machine/

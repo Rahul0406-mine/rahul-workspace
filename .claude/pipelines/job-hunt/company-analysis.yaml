@@ -41,13 +41,13 @@ inputs:
 responsible: main session
 skills: []
 tools:
-- .machine/scripts/check-company-study.py
-- .machine/scripts/prepare-analysis-claims.py
-- .machine/scripts/render-analysis-job.py
-- .machine/scripts/check-analysis-outcomes.py
-- .machine/scripts/render-company-story.py
-- .machine/scripts/analysis-execution-log.py
-- .machine/scripts/excerpt-source.py
+- tools/checks/check-company-study.py
+- tools/checks/prepare-analysis-claims.py
+- tools/checks/render-analysis-job.py
+- tools/checks/check-analysis-outcomes.py
+- tools/checks/render-company-story.py
+- tools/checks/analysis-execution-log.py
+- tools/checks/excerpt-source.py
 templates:
 - .claude/templates/company-study.template.yaml
 - .claude/checklists/analysis-runtime.yaml

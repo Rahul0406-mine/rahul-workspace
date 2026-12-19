@@ -5,7 +5,7 @@ generated: true
 ---
 # job-hunt pipelines
 
-Generated from `.claude/pipelines/job-hunt/*.yaml` by `.machine/scripts/pipeline-map.py`. Edit the YAML, not this file.
+Generated from `.claude/pipelines/job-hunt/*.yaml` by `tools/checks/pipeline-map.py`. Edit the YAML, not this file.
 
 Run order: company-research-recommended-final > positioning > radar > company-analysis-recommended-final > qualify-lead > company-presentation-recommended-final > company-research > company-analysis > company-playbook > application > company-presentation
 
@@ -28,8 +28,8 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 - none
 
 **Tools:**
-- .machine/scripts/check-company-study-recommended.py
-- .machine/scripts/check-research-queries.py
+- tools/checks/check-company-study-recommended.py
+- tools/checks/check-research-queries.py
 
 **Templates:**
 - .claude/templates/company-study-recommended-final.template.yaml
@@ -44,7 +44,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
    - does: Run every slot of the library for this company, layer 1 first, then layer 2. Fill only the placeholders; no invented questions or queries. Main queries, then backups by slot type in order, then at most two custom queries, then a stop reason. Log every link in research-links.yaml.
    - reads: `.claude/checklists/research-queries.yaml`
    - writes: `Work/job-hunt/company-research/<company>/research-links.yaml`
-   - check: python3 .machine/scripts/check-research-queries.py <company> passes.
+   - check: python3 tools/checks/check-research-queries.py <company> passes.
 3. **Read company, founder and product evidence** (main session)
    - does: Inspect owning sources and dated founder statements, pricing, docs, public product experience, leadership and entity relationships. Separate offer from use and funding from business performance.
    - reads: `.claude/checklists/company-study-recommended-final.yaml`
@@ -140,39 +140,39 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 **Upstream:** none
 
 **Reads (inputs):**
-- `.machine/scripts/job-radar/` (required, from Rahul): Radar settings and watchlist
-- `.machine/scripts/job-radar/README.md` (required, from Rahul): Radar runbook
+- `tools/job-radar/` (required, from Rahul): Radar settings and watchlist
+- `tools/job-radar/README.md` (required, from Rahul): Radar runbook
 
 **Skills:**
 - none
 
 **Tools:**
-- .machine/scripts/job-radar/radar.py
-- .machine/scripts/job-radar/leads.py
-- .machine/scripts/job-radar/view.py
-- .machine/scripts/job-radar/gates.py
+- tools/job-radar/radar.py
+- tools/job-radar/leads.py
+- tools/job-radar/view.py
+- tools/job-radar/gates.py
 
 **Templates:**
 - none
 
 **Steps:**
-1. **Check the gates** (script:.machine/scripts/job-radar/gates.py)
-   - does: From the workspace root run "python3 -I .machine/scripts/job-radar/gates.py" to show today's caps and lockouts before any browser call.
+1. **Check the gates** (script:tools/job-radar/gates.py)
+   - does: From the workspace root run "python3 -I tools/job-radar/gates.py" to show today's caps and lockouts before any browser call.
    - reads: `Work/job-hunt/job-radar/ledger.json`
    - writes: nothing
    - check: The command prints today's caps and lockouts and no site needed is locked out.
-2. **Run the daily digest** (script:.machine/scripts/job-radar/radar.py)
-   - does: After explicit authorization, run "python3 -I .machine/scripts/job-radar/radar.py" for the full run, or "python3 -I .machine/scripts/job-radar/radar.py --no-browser" when no browser should be touched. Run only between 09:00 and 22:00 local time.
-   - reads: `.machine/scripts/job-radar/gates.py`, `Work/job-hunt/job-radar/watchlist.json`
+2. **Run the daily digest** (script:tools/job-radar/radar.py)
+   - does: After explicit authorization, run "python3 -I tools/job-radar/radar.py" for the full run, or "python3 -I tools/job-radar/radar.py --no-browser" when no browser should be touched. Run only between 09:00 and 22:00 local time.
+   - reads: `tools/job-radar/gates.py`, `Work/job-hunt/job-radar/watchlist.json`
    - writes: `Work/job-hunt/job-radar/digests/<date>.md`
    - check: The file Work/job-hunt/job-radar/digests/<date>.md exists for today and has the digest sections.
-3. **Collect leads** (script:.machine/scripts/job-radar/leads.py)
-   - does: After explicit authorization, run "python3 -I .machine/scripts/job-radar/leads.py" from the workspace root. The blocker remains controlling.
+3. **Collect leads** (script:tools/job-radar/leads.py)
+   - does: After explicit authorization, run "python3 -I tools/job-radar/leads.py" from the workspace root. The blocker remains controlling.
    - reads: `Work/job-hunt/job-radar/leads.json`
    - writes: `Work/job-hunt/job-radar/leads.json`
    - check: Work/job-hunt/job-radar/leads.json was updated today and holds leads with company, role, link and found date.
-4. **Build the leads view** (script:.machine/scripts/job-radar/view.py)
-   - does: From the workspace root run "python3 -I .machine/scripts/job-radar/view.py" to rebuild the local leads view.
+4. **Build the leads view** (script:tools/job-radar/view.py)
+   - does: From the workspace root run "python3 -I tools/job-radar/view.py" to rebuild the local leads view.
    - reads: `Work/job-hunt/job-radar/leads.json`
    - writes: `Work/job-hunt/job-radar/leads.html`
    - check: Work/job-hunt/job-radar/leads.html has a modified time later than leads.json.
@@ -205,7 +205,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 - none
 
 **Tools:**
-- .machine/scripts/check-company-study-recommended.py
+- tools/checks/check-company-study-recommended.py
 
 **Templates:**
 - .claude/templates/company-study-recommended-final.template.yaml
@@ -334,7 +334,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 - none
 
 **Tools:**
-- .machine/scripts/check-company-study-recommended.py
+- tools/checks/check-company-study-recommended.py
 
 **Templates:**
 - .claude/templates/company-study-recommended-final.template.yaml
@@ -391,11 +391,11 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 - none
 
 **Tools:**
-- .machine/scripts/check-company-study.py
-- .machine/scripts/check-research-queries.py
-- .machine/scripts/prepare-analysis-claims.py
-- .machine/scripts/analysis-execution-log.py
-- .machine/scripts/excerpt-source.py
+- tools/checks/check-company-study.py
+- tools/checks/check-research-queries.py
+- tools/checks/prepare-analysis-claims.py
+- tools/checks/analysis-execution-log.py
+- tools/checks/excerpt-source.py
 
 **Templates:**
 - .claude/templates/company-study.template.yaml
@@ -410,7 +410,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
    - does: Run every slot of the library for this company, layer 1 first, then layer 2. Fill only the placeholders; no invented questions or queries. Main queries, then backups by slot type in order, then at most two custom queries, then a stop reason. Log every link in research-links.yaml. Cost and logging rules from execution-economy.yaml, applying these. Split the slots across at most four fresh workers given a written brief, never forks of this chat; every search or fetch goes through analysis-execution-log.py start and finish, result cap 8,000 characters, raw response saved to disk and read back only with excerpt-source.py; workers return at most thirty lines and stop at 120,000 tokens of context. The main session merges the part files.
    - reads: `.claude/checklists/research-queries.yaml`
    - writes: `Work/job-hunt/company-research/<company>/research-links.yaml`
-   - check: python3 .machine/scripts/check-research-queries.py <company> passes.
+   - check: python3 tools/checks/check-research-queries.py <company> passes.
 3. **Read the owning sources** (main session)
    - does: Employer board and application page, product pages, pricing, docs, founder posts, customer stories, funding news, team pages. Save the posting snapshot. Log each claim with source, date and evidence type.
    - reads: `.claude/checklists/company-study.yaml`
@@ -432,7 +432,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
    - writes: nothing
    - check: No absence claim without the slot main query and every backup logged; check-research-queries.py passes.
 7. **Prepare the numbered analysis claim log** (main session)
-   - does: Extract atomic candidate claims from saved opened source passages into analysis/claim-candidates.yaml with exact quotations, checked and publication dates, entity scope and source paths. Preserve historical hand written study claim files; the script refuses to overwrite one, so a company with an old hand written file keeps it, the legacy view goes to study/claims-numbered-view.yaml and the manifest claims entry is changed to that path. Run python3 .machine/scripts/prepare-analysis-claims.py --candidates Work/job-hunt/company-research/<company>/analysis/claim-candidates.yaml --research-log Work/job-hunt/company-research/<company>/research-links.yaml --output Work/job-hunt/company-research/<company>/claims.yaml --mode production --legacy-view Work/job-hunt/company-research/<company>/study/claims.yaml (a new study), or study/claims-numbered-view.yaml when an old hand written claims file exists. The numbered claims file is the only evidence system; the legacy view exists so the older study checker keeps working. A failed fixed research gate blocks production preparation.
+   - does: Extract atomic candidate claims from saved opened source passages into analysis/claim-candidates.yaml with exact quotations, checked and publication dates, entity scope and source paths. Preserve historical hand written study claim files; the script refuses to overwrite one, so a company with an old hand written file keeps it, the legacy view goes to study/claims-numbered-view.yaml and the manifest claims entry is changed to that path. Run python3 tools/checks/prepare-analysis-claims.py --candidates Work/job-hunt/company-research/<company>/analysis/claim-candidates.yaml --research-log Work/job-hunt/company-research/<company>/research-links.yaml --output Work/job-hunt/company-research/<company>/claims.yaml --mode production --legacy-view Work/job-hunt/company-research/<company>/study/claims.yaml (a new study), or study/claims-numbered-view.yaml when an old hand written claims file exists. The numbered claims file is the only evidence system; the legacy view exists so the older study checker keeps working. A failed fixed research gate blocks production preparation.
    - reads: `.claude/checklists/analysis-runtime.yaml`, `Work/job-hunt/company-research/<company>/research-links.yaml`
    - writes: `Work/job-hunt/company-research/<company>/analysis/claim-candidates.yaml`, `Work/job-hunt/company-research/<company>/claims.yaml`, `Work/job-hunt/company-research/<company>/study/claims.yaml`, `Work/job-hunt/company-research/<company>/study/claims-numbered-view.yaml`
    - check: Every numbered claim matches its saved quotation and source hash; claim numbers remain stable; fixed research gate passes.
@@ -445,7 +445,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
    - does: A fresh reviewer agent checks the dossier against the contract. Fix findings in new files, re-review. Set the research verdict in the manifest, update the master document review status and run the checker.
    - reads: `.claude/checklists/company-study.yaml`
    - writes: `Work/job-hunt/company-research/<company>/study/review-research.yaml`, `Work/job-hunt/company-research/<company>/study/manifest.yaml`
-   - check: python3 .machine/scripts/check-company-study.py <manifest> --stage analysis passes.
+   - check: python3 tools/checks/check-company-study.py <manifest> --stage analysis passes.
 
 **Output:** [{"path": "Work/job-hunt/master_docs/<company>.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/filings.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/manifest.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/claims.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/claims-numbered-view.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/competitors.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/dossier.md", "format": "md"}, {"path": "Work/job-hunt/company-research/<company>/study/research.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/study/gate.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/sources.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/findings.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/competitors-long-list.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/vertical-research/product-gaps.yaml", "format": "yaml"}, {"path": "Work/job-hunt/company-research/<company>/claims.yaml", "format": "yaml"}]
 
@@ -474,13 +474,13 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 - none
 
 **Tools:**
-- .machine/scripts/check-company-study.py
-- .machine/scripts/prepare-analysis-claims.py
-- .machine/scripts/render-analysis-job.py
-- .machine/scripts/check-analysis-outcomes.py
-- .machine/scripts/render-company-story.py
-- .machine/scripts/analysis-execution-log.py
-- .machine/scripts/excerpt-source.py
+- tools/checks/check-company-study.py
+- tools/checks/prepare-analysis-claims.py
+- tools/checks/render-analysis-job.py
+- tools/checks/check-analysis-outcomes.py
+- tools/checks/render-company-story.py
+- tools/checks/analysis-execution-log.py
+- tools/checks/excerpt-source.py
 
 **Templates:**
 - .claude/templates/company-study.template.yaml
@@ -639,7 +639,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
 - none
 
 **Tools:**
-- .machine/scripts/check-company-study.py
+- tools/checks/check-company-study.py
 
 **Templates:**
 - .claude/templates/company-study.template.yaml
@@ -656,7 +656,7 @@ Run order: company-research-recommended-final > positioning > radar > company-an
    - writes: `Work/job-hunt/company-research/<company>/study/board.yaml`
    - check: Every kept frame is present; every card has a source mark.
 3. **Build the board** (main session)
-   - does: Run .machine/scripts/build-company-board.py to write Brain/MACHINE/company-boards/<company>/<company>.excalidraw.md. Never edit by hand and never write into Brain/HUMAN.
+   - does: Run tools/checks/build-company-board.py to write Brain/MACHINE/company-boards/<company>/<company>.excalidraw.md. Never edit by hand and never write into Brain/HUMAN.
    - reads: `.claude/skills/excalidraw-drawing/rules.yaml`
    - writes: `Brain/MACHINE/company-boards/<company>/<company>.excalidraw.md`
    - check: Builder structure and overlap checks report nothing.

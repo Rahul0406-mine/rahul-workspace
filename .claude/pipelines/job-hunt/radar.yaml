@@ -1,5 +1,5 @@
 # radar.yaml: the Job Hunt pipeline that finds GTM Engineer roles and newly funded startups.
-# Run the daily digest once a day between 09:00 and 22:00, and the lead search every few days. Run commands come from .machine/scripts/job-radar/README.md.
+# Run the daily digest once a day between 09:00 and 22:00, and the lead search every few days. Run commands come from tools/job-radar/README.md.
 # Follows .claude/templates/pipeline.template.yaml version 2.
 
 name: radar
@@ -10,46 +10,46 @@ purpose: Collect fresh GTM Engineer roles and funded startups into a daily diges
 trigger: A run requires Rahul to explicitly unblock the radar and authorize the sources and budget. The existing blocker controls execution.
 upstream_pipelines: []
 inputs:
-  - {name: Radar settings and watchlist, path: .machine/scripts/job-radar/, required: true, made_by: Rahul}
-  - {name: Radar runbook, path: .machine/scripts/job-radar/README.md, required: true, made_by: Rahul}
+  - {name: Radar settings and watchlist, path: tools/job-radar/, required: true, made_by: Rahul}
+  - {name: Radar runbook, path: tools/job-radar/README.md, required: true, made_by: Rahul}
 responsible: script
 skills: []
 tools:
-  - .machine/scripts/job-radar/radar.py    # daily digest of GTM Engineer roles and funded startups, run between 09:00 and 22:00
-  - .machine/scripts/job-radar/leads.py    # collects leads into Work/job-hunt/job-radar/leads.json
-  - .machine/scripts/job-radar/view.py     # builds leads.html from leads.json
-  - .machine/scripts/job-radar/gates.py    # hard gates for every browser call
+  - tools/job-radar/radar.py    # daily digest of GTM Engineer roles and funded startups, run between 09:00 and 22:00
+  - tools/job-radar/leads.py    # collects leads into Work/job-hunt/job-radar/leads.json
+  - tools/job-radar/view.py     # builds leads.html from leads.json
+  - tools/job-radar/gates.py    # hard gates for every browser call
 templates: []
 steps:
   - name: Check the gates
-    done_by: script:.machine/scripts/job-radar/gates.py
+    done_by: script:tools/job-radar/gates.py
     reads:
       - Work/job-hunt/job-radar/ledger.json
-    does: From the workspace root run "python3 -I .machine/scripts/job-radar/gates.py" to show today's caps and lockouts before any browser call.
+    does: From the workspace root run "python3 -I tools/job-radar/gates.py" to show today's caps and lockouts before any browser call.
     writes: []
     check: The command prints today's caps and lockouts and no site needed is locked out.
   - name: Run the daily digest
-    done_by: script:.machine/scripts/job-radar/radar.py
+    done_by: script:tools/job-radar/radar.py
     reads:
-      - .machine/scripts/job-radar/gates.py
+      - tools/job-radar/gates.py
       - Work/job-hunt/job-radar/watchlist.json
-    does: After explicit authorization, run "python3 -I .machine/scripts/job-radar/radar.py" for the full run, or "python3 -I .machine/scripts/job-radar/radar.py --no-browser" when no browser should be touched. Run only between 09:00 and 22:00 local time.
+    does: After explicit authorization, run "python3 -I tools/job-radar/radar.py" for the full run, or "python3 -I tools/job-radar/radar.py --no-browser" when no browser should be touched. Run only between 09:00 and 22:00 local time.
     writes:
       - Work/job-hunt/job-radar/digests/<date>.md
     check: The file Work/job-hunt/job-radar/digests/<date>.md exists for today and has the digest sections.
   - name: Collect leads
-    done_by: script:.machine/scripts/job-radar/leads.py
+    done_by: script:tools/job-radar/leads.py
     reads:
       - Work/job-hunt/job-radar/leads.json
-    does: After explicit authorization, run "python3 -I .machine/scripts/job-radar/leads.py" from the workspace root. The blocker remains controlling.
+    does: After explicit authorization, run "python3 -I tools/job-radar/leads.py" from the workspace root. The blocker remains controlling.
     writes:
       - Work/job-hunt/job-radar/leads.json
     check: Work/job-hunt/job-radar/leads.json was updated today and holds leads with company, role, link and found date.
   - name: Build the leads view
-    done_by: script:.machine/scripts/job-radar/view.py
+    done_by: script:tools/job-radar/view.py
     reads:
       - Work/job-hunt/job-radar/leads.json
-    does: From the workspace root run "python3 -I .machine/scripts/job-radar/view.py" to rebuild the local leads view.
+    does: From the workspace root run "python3 -I tools/job-radar/view.py" to rebuild the local leads view.
     writes:
       - Work/job-hunt/job-radar/leads.html
     check: Work/job-hunt/job-radar/leads.html has a modified time later than leads.json.

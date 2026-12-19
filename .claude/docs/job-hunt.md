@@ -26,7 +26,7 @@ Both, not one or the other. Whether a specific tool (Clay, a CRM, scripting) get
 
 ## Job search
 
-Runbook, sources and hard gates for logged-in accounts: `.machine/scripts/job-radar/README.md`.
+Runbook, sources and hard gates for logged-in accounts: `tools/job-radar/README.md`.
 - Lead search: `leads.py` every few days at a random time; leads in `Work/job-hunt/job-radar/leads.json`, table view in `leads.html`.
 - Funding radar: `radar.py` once a day.
 

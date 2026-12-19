@@ -1,7 +1,7 @@
 # pipeline.template.yaml, version 2, 2026-10-21: the template for every pipeline file.
 # Copy to .claude/pipelines/<project>/<name>.yaml and fill every field. Empty is not allowed; write [] or none plus a reason.
 # A new pipeline (for example Content later) is a new file under .claude/pipelines/<project>/ and needs no change to this template.
-# .machine/scripts/check-pipeline.py checks that every field below is present in every pipeline file.
+# tools/checks/check-pipeline.py checks that every field below is present in every pipeline file.
 # Method: continuous integration style. Each step names what it reads, does and writes, and its check must pass before the next step.
 
 name:                 # same as the file name without .yaml

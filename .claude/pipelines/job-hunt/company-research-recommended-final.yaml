@@ -33,8 +33,8 @@ inputs:
 responsible: main session
 skills: []
 tools:
-- .machine/scripts/check-company-study-recommended.py
-- .machine/scripts/check-research-queries.py
+- tools/checks/check-company-study-recommended.py
+- tools/checks/check-research-queries.py
 templates:
 - .claude/templates/company-study-recommended-final.template.yaml
 steps:
@@ -60,7 +60,7 @@ steps:
     queries, then a stop reason. Log every link in research-links.yaml.'
   writes:
   - Work/job-hunt/company-research/<company>/research-links.yaml
-  check: python3 .machine/scripts/check-research-queries.py <company> passes.
+  check: python3 tools/checks/check-research-queries.py <company> passes.
 - name: Read company, founder and product evidence
   done_by: main session
   reads:

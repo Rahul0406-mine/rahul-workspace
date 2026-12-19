@@ -27,7 +27,7 @@ inputs:
 responsible: main session
 skills: []
 tools:
-- .machine/scripts/check-company-study-recommended.py
+- tools/checks/check-company-study-recommended.py
 templates:
 - .claude/templates/company-study-recommended-final.template.yaml
 steps:

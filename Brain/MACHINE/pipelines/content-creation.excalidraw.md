@@ -24,7 +24,7 @@ review / no skill ^text4
 {
  "type": "excalidraw",
  "version": 2,
- "source": ".machine/scripts/pipeline-map.py",
+ "source": "tools/checks/pipeline-map.py",
  "elements": [
   {
    "id": "rectangle0",

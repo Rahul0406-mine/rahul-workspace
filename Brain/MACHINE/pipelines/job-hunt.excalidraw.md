@@ -36,7 +36,7 @@ company-presentation / no skill ^text10
 {
  "type": "excalidraw",
  "version": 2,
- "source": ".machine/scripts/pipeline-map.py",
+ "source": "tools/checks/pipeline-map.py",
  "elements": [
   {
    "id": "rectangle0",

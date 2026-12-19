@@ -9,7 +9,7 @@ Things read, studied, researched, planned. Nothing ships from here. Open `Brain/
 - `HUMAN/`: Rahul's. Claude reads it and copies out of it, never writes, edits, deletes or moves anything in it. A guard blocks it.
 - `MACHINE/`: Claude's. Claude creates and edits freely here.
   - `checklists/`: one checklist per approved plan, ticked as steps finish (`.machine/scripts/checklist.py`).
-  - `pipelines/`: the map of every pipeline plus an Excalidraw flow (`.machine/scripts/pipeline-map.py`).
+  - `pipelines/`: the map of every pipeline plus an Excalidraw flow (`tools/checks/pipeline-map.py`).
   - `knowledge/`: `study/` holds one note per source (rules and format in `knowledge/index.md`; frontmatter carries `source`, `last-verified`; a raw capture sits as `status: resource, studied when a task uses it`, see the `study` skill), plus `index.md` and `log.md`.
 - `TaskNotes/`, `Templates/`, `Excalidraw/`: plugin folders (TaskNotes, Templater, Excalidraw). `.obsidian/` is the vault's settings.
 

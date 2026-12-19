@@ -20,7 +20,7 @@ rules:
   python:
     - Install and run job and research Python tools only in .venv-jobtools (.venv-jobtools/bin/python -I). Never pip install into global Python. Exception - the treg CLI is installed for the user with pipx or pip --user (see treg below).
   social_accounts:
-    - Any call that reaches LinkedIn, X, Google or Reddit through opencli goes through .machine/scripts/job-radar/gates.py (read-only whitelist, daily caps, random waits, 24h lockout on a block signal). Limits - .machine/scripts/job-radar/README.md.
+    - Any call that reaches LinkedIn, X, Google or Reddit through opencli goes through tools/job-radar/gates.py (read-only whitelist, daily caps, random waits, 24h lockout on a block signal). Limits - tools/job-radar/README.md.
     - No tool may reach LinkedIn or X with Rahul's account outside gates.py, except staffspy under its own rules below.
   secrets:
     - Key names only outside .env and .mcp.json. Never print a key or a full MCP URL.
@@ -127,7 +127,7 @@ tools:
     auth: Rahul's Chrome session
     rules:
       - Run opencli doctor before relying on it in a session.
-      - LinkedIn, X, Google, Reddit only through .machine/scripts/job-radar/gates.py.
+      - LinkedIn, X, Google, Reddit only through tools/job-radar/gates.py.
     known_issues:
       - Google search through opencli fails with "Navigation rejected"; open.
     status: active

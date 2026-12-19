@@ -5,7 +5,7 @@ generated: true
 ---
 # content-creation pipelines
 
-Generated from `.claude/pipelines/content-creation/*.yaml` by `.machine/scripts/pipeline-map.py`. Edit the YAML, not this file.
+Generated from `.claude/pipelines/content-creation/*.yaml` by `tools/checks/pipeline-map.py`. Edit the YAML, not this file.
 
 Run order: discover > research > plan-content > draft > review
 

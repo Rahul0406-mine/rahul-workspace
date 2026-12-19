@@ -25,7 +25,7 @@ inputs:
 responsible: main session
 skills: []
 tools:
-- .machine/scripts/check-company-study.py
+- tools/checks/check-company-study.py
 templates:
 - .claude/templates/company-study.template.yaml
 steps:
@@ -50,7 +50,7 @@ steps:
   done_by: main session
   reads:
   - .claude/skills/excalidraw-drawing/rules.yaml
-  does: Run .machine/scripts/build-company-board.py to write Brain/MACHINE/company-boards/<company>/<company>.excalidraw.md. Never
+  does: Run tools/checks/build-company-board.py to write Brain/MACHINE/company-boards/<company>/<company>.excalidraw.md. Never
     edit by hand and never write into Brain/HUMAN.
   writes:
   - Brain/MACHINE/company-boards/<company>/<company>.excalidraw.md

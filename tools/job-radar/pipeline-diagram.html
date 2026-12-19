@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lead Search Pipeline</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:  #f5f5f5;
+      --color-ink:    #2d3142;
+      --color-muted:  #4f5d75;
+      --color-accent: #bf4520;
+      --font-sans:  'Geist', system-ui, sans-serif;
+      --font-serif: 'Instrument Serif', serif;
+      --font-mono:  'Geist Mono', ui-monospace, monospace;
+    }
+    body { font-family: var(--font-sans); background: var(--color-paper); color: var(--color-ink); padding: 3rem 1rem; }
+    .frame { max-width: 1200px; margin: 0 auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
+    h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
+    h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.5rem; margin: 3rem 0 0.4rem; }
+    .lede { font-size: 0.9rem; color: var(--color-muted); margin-bottom: 1.25rem; max-width: 60ch; }
+    svg { width: 100%; min-width: 960px; display: block; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+    .card { background: #fff; border: 1px solid rgba(45,49,66,0.14); border-radius: 6px; padding: 16px 18px; min-width: 0; }
+    .card.focal { border-color: var(--color-accent); }
+    .card .tag { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-muted); }
+    .card.focal .tag { color: var(--color-accent); }
+    .card h3 { font-size: 0.98rem; font-weight: 600; margin: 4px 0 10px; }
+    pre { font-family: var(--font-mono); font-size: 0.74rem; line-height: 1.6; white-space: pre-wrap; color: var(--color-ink); }
+    pre .c { color: var(--color-muted); }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Data flow · Job radar lead search</p>
+    <h1>How a GTM Engineer lead reaches the table</h1>
+
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="lead-pipeline-title lead-pipeline-desc">
+        <title id="lead-pipeline-title">Lead search pipeline</title>
+        <desc id="lead-pipeline-desc">Four sources (X and LinkedIn behind the gates, an Exa fallback, JobSpy) feed a classifier, deduplicated leads are saved to leads.json, rendered to leads.html, and Rahul marks which leads get researched.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/></pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+        <!-- gate boundary -->
+        <rect x="24" y="64" width="232" height="204" rx="8" fill="rgba(191,69,32,0.04)" stroke="#bf4520" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="40" y="82" font-family="Geist Mono, monospace" font-size="9" font-weight="600" letter-spacing="1.4" fill="#bf4520">GATES.PY · READ ONLY · CAPPED · PACED</text>
+
+        <!-- arrows first -->
+        <g fill="none" stroke="#4f5d75" stroke-width="1.2">
+          <!-- X to classify, corridor x=308, enters y=256 -->
+          <path d="M240 128 H300 Q308 128 308 136 V248 Q308 256 316 256 H324" marker-end="url(#arrow)"/>
+          <!-- LinkedIn to classify, corridor x=296, enters y=268 -->
+          <path d="M240 216 H288 Q296 216 296 224 V260 Q296 268 304 268 H324" marker-end="url(#arrow)"/>
+          <!-- Exa fallback, dashed, corridor x=296, enters y=280 -->
+          <path d="M240 328 H288 Q296 328 296 320 V288 Q296 280 304 280 H324" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+          <!-- JobSpy, corridor x=308, enters y=292 -->
+          <path d="M240 432 H300 Q308 432 308 424 V300 Q308 292 316 292 H324" marker-end="url(#arrow)"/>
+          <!-- classify to merge -->
+          <line x1="508" y1="276" x2="552" y2="276" marker-end="url(#arrow)"/>
+          <!-- merge to view -->
+          <line x1="736" y1="276" x2="780" y2="276" marker-end="url(#arrow)"/>
+        </g>
+        <!-- view to Rahul, accent -->
+        <line x1="860" y1="308" x2="860" y2="380" stroke="#bf4520" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+        <rect x="870" y="336" width="64" height="16" fill="#f5f5f5"/>
+        <text x="874" y="348" font-family="Geist Mono, monospace" font-size="9" font-weight="500" letter-spacing="1" fill="#bf4520">REVIEW</text>
+
+        <!-- nodes -->
+        <g font-family="Geist, sans-serif">
+          <!-- X -->
+          <rect x="40" y="96" width="200" height="64" rx="6" fill="#f5f5f5"/>
+          <rect x="40" y="96" width="200" height="64" rx="6" fill="#fff" stroke="#2d3142" stroke-width="1"/>
+          <rect x="48" y="104" width="52" height="14" rx="2" fill="rgba(45,49,66,0.08)"/>
+          <text x="74" y="114" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" letter-spacing="1" fill="#4f5d75">OPENCLI</text>
+          <text x="140" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="#2d3142">X hiring posts</text>
+          <text x="140" y="150" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="#4f5d75">4 queries · live · last 7 days</text>
+
+          <!-- LinkedIn -->
+          <rect x="40" y="184" width="200" height="64" rx="6" fill="#f5f5f5"/>
+          <rect x="40" y="184" width="200" height="64" rx="6" fill="#fff" stroke="#2d3142" stroke-width="1"/>
+          <rect x="48" y="192" width="52" height="14" rx="2" fill="rgba(45,49,66,0.08)"/>
+          <text x="74" y="202" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" letter-spacing="1" fill="#4f5d75">OPENCLI</text>
+          <text x="140" y="222" text-anchor="middle" font-size="13" font-weight="600" fill="#2d3142">LinkedIn jobs</text>
+          <text x="140" y="238" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="#4f5d75">3 titles × 5 locations · queued</text>
+
+          <!-- Exa -->
+          <rect x="40" y="296" width="200" height="64" rx="6" fill="#f5f5f5"/>
+          <rect x="40" y="296" width="200" height="64" rx="6" fill="#fff" stroke="#2d3142" stroke-width="1"/>
+          <rect x="48" y="304" width="64" height="14" rx="2" fill="rgba(45,49,66,0.08)"/>
+          <text x="80" y="314" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" letter-spacing="1" fill="#4f5d75">NO ACCOUNT</text>
+          <text x="140" y="334" text-anchor="middle" font-size="13" font-weight="600" fill="#2d3142">Exa search</text>
+          <text x="140" y="350" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="#4f5d75">LinkedIn posts · fallback for X</text>
+
+          <!-- JobSpy -->
+          <rect x="40" y="400" width="200" height="64" rx="6" fill="#f5f5f5"/>
+          <rect x="40" y="400" width="200" height="64" rx="6" fill="#fff" stroke="#2d3142" stroke-width="1"/>
+          <rect x="48" y="408" width="72" height="14" rx="2" fill="rgba(45,49,66,0.08)"/>
+          <text x="84" y="418" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" letter-spacing="1" fill="#4f5d75">NO ACCOUNT</text>
+          <text x="140" y="438" text-anchor="middle" font-size="13" font-weight="600" fill="#2d3142">JobSpy</text>
+          <text x="140" y="454" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="#4f5d75">LinkedIn + Indeed · US UK CA</text>
+
+          <!-- Classify -->
+          <rect x="328" y="244" width="180" height="64" rx="6" fill="#f5f5f5"/>
+          <rect x="328" y="244" width="180" height="64" rx="6" fill="#fff" stroke="#2d3142" stroke-width="1"/>
+          <rect x="336" y="252" width="40" height="14" rx="2" fill="rgba(45,49,66,0.08)"/>
+          <text x="356" y="262" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" letter-spacing="1" fill="#4f5d75">CLEAN</text>
+          <text x="418" y="282" text-anchor="middle" font-size="13" font-weight="600" fill="#2d3142">Classify</text>
+          <text x="418" y="298" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="#4f5d75">keep GTM roles · drop the rest</text>
+
+          <!-- Merge -->
+          <rect x="556" y="244" width="180" height="64" rx="6" fill="#f5f5f5"/>
+          <rect x="556" y="244" width="180" height="64" rx="6" fill="rgba(45,49,66,0.05)" stroke="#2d3142" stroke-width="1"/>
+          <rect x="564" y="252" width="40" height="14" rx="2" fill="rgba(45,49,66,0.08)"/>
+          <text x="584" y="262" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" letter-spacing="1" fill="#4f5d75">STORE</text>
+          <text x="646" y="282" text-anchor="middle" font-size="13" font-weight="600" fill="#2d3142">Merge into leads.json</text>
+          <text x="646" y="298" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="#4f5d75">dedupe · job detail · page check</text>
+
+          <!-- View -->
+          <rect x="784" y="244" width="152" height="64" rx="6" fill="#f5f5f5"/>
+          <rect x="784" y="244" width="152" height="64" rx="6" fill="#fff" stroke="#2d3142" stroke-width="1"/>
+          <rect x="792" y="252" width="40" height="14" rx="2" fill="rgba(45,49,66,0.08)"/>
+          <text x="812" y="262" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" letter-spacing="1" fill="#4f5d75">VIEW</text>
+          <text x="860" y="282" text-anchor="middle" font-size="13" font-weight="600" fill="#2d3142">view.py</text>
+          <text x="860" y="298" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="#4f5d75">→ leads.html table</text>
+
+          <!-- Rahul -->
+          <rect x="784" y="384" width="152" height="64" rx="6" fill="#f5f5f5"/>
+          <rect x="784" y="384" width="152" height="64" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.4"/>
+          <rect x="792" y="392" width="44" height="14" rx="2" fill="rgba(191,69,32,0.16)"/>
+          <text x="814" y="402" text-anchor="middle" font-family="Geist Mono, monospace" font-size="8" letter-spacing="1" fill="#bf4520">HUMAN</text>
+          <text x="860" y="422" text-anchor="middle" font-size="13" font-weight="600" fill="#2d3142">Rahul marks leads</text>
+          <text x="860" y="438" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="#4f5d75">marked → research</text>
+        </g>
+
+        <!-- legend strip -->
+        <line x1="24" y1="500" x2="936" y2="500" stroke="rgba(45,49,66,0.12)" stroke-width="0.8"/>
+        <g font-family="Geist Mono, monospace" font-size="9" letter-spacing="0.8" fill="#4f5d75">
+          <line x1="40" y1="528" x2="72" y2="528" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+          <text x="82" y="531">DATA HANDOFF</text>
+          <line x1="200" y1="528" x2="232" y2="528" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+          <text x="242" y="531">FALLBACK ONLY</text>
+          <rect x="370" y="520" width="28" height="16" rx="3" fill="rgba(191,69,32,0.04)" stroke="#bf4520" stroke-dasharray="5,4"/>
+          <text x="408" y="531">LOGGED-IN ACCOUNT, GATED</text>
+          <rect x="590" y="520" width="28" height="16" rx="3" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.4"/>
+          <text x="628" y="531">HUMAN DECISION</text>
+          <rect x="760" y="520" width="28" height="16" rx="3" fill="rgba(45,49,66,0.05)" stroke="#2d3142"/>
+          <text x="798" y="531">STORED STATE</text>
+        </g>
+      </svg>
+    </div>
+
+    <h2>Pseudo code</h2>
+    <p class="lede">What each script does, in plain steps. Real code: gates.py, leads.py, view.py in this folder.</p>
+
+    <div class="cards">
+      <div class="card focal">
+        <span class="tag">gates.py · every opencli call</span>
+        <h3>run_opencli(site, command, args, limit)</h3>
+<pre>if command not on site's read-only whitelist: refuse
+if limit &gt; max items for site: refuse
+if calls today for this command &gt;= cap: refuse
+wait a random time since this site's last call
+record the call in ledger.json
+run opencli, release the tab after
+if setup error (not logged in, navigation rejected):
+    stop this site for this run, <span class="c">no lockout</span>
+if block signal (captcha, 429, auth wall, timeout):
+    lock this site for 24 hours, <span class="c">no retry</span>
+if any other failure: stop this site for today
+return the results</pre>
+      </div>
+
+      <div class="card focal">
+        <span class="tag">gates.py · before a site runs</span>
+        <h3>start_site(site) and RadarLock</h3>
+<pre>RadarLock: if another run holds .radar.lock
+    (younger than 3 hours): refuse
+start_site:
+    if site not gated: refuse
+    if hour outside 09:00 to 22:00: refuse
+    if site locked out: refuse
+    if runs today &gt;= cap: refuse
+    runs today += 1
+
+<span class="c">caps per day</span>
+LinkedIn  2 runs · 8 search · 10 job detail · wait 45 to 180s
+X         2 runs · 10 search · 10 thread · 5 profile · wait 45 to 180s</pre>
+      </div>
+
+      <div class="card">
+        <span class="tag">leads.py · main</span>
+        <h3>One lead search run</h3>
+<pre>load leads.json (leads + search queue)
+take RadarLock
+X: run 7 hiring queries for the last 7 days
+   if X failed or &lt; 5 relevant: Exa fallback for X
+LinkedIn: queue = leftover searches + shuffled
+          (3 titles × 5 locations)
+   run searches until the daily cap stops it
+   unfinished searches stay in the queue
+   if LinkedIn failed or &lt; 5 relevant: Exa fallback
+Exa: 3 LinkedIn hiring post searches, last 7 days only
+JobSpy: 3 titles × 3 countries, no account
+classify every row, drop None
+merge into existing leads, keep only new ones
+job detail for up to 10 new LinkedIn jobs
+hiring page check: Ashby, Greenhouse, Lever links
+    get real posted date, remote type; gone = closed
+save leads.json with notes and run time</pre>
+      </div>
+
+      <div class="card">
+        <span class="tag">leads.py · classify(row)</span>
+        <h3>Keep or drop one row</h3>
+<pre>if job posting:
+    title has no GTM: drop
+    type = job posting
+else (tweet or post):
+    text has no GTM: drop
+    starts with @ (a reply): drop
+    first-person hiring words + GTM role: hiring post
+    asking for advice: warm signal
+    otherwise (commentary): drop
+tag remote, on site/hybrid, or not mentioned
+India and not remote: drop
+fill pay, company, requirements, status = new</pre>
+      </div>
+
+      <div class="card">
+        <span class="tag">leads.py · merge and details</span>
+        <h3>Dedupe, then enrich</h3>
+<pre>for each fresh lead:
+    same link, or same company + role,
+    or same first 200 characters of text?
+        yes: add its source to the old lead
+        no:  give it an id, add as new
+add_details (gated, up to 10):
+    remote leads first, India based last
+    fetch LinkedIn job detail
+    fill description, remote type, pay,
+    requirements, apply link</pre>
+      </div>
+
+      <div class="card">
+        <span class="tag">view.py</span>
+        <h3>Build the table</h3>
+<pre>read leads.json
+sort by found date, then posted date, newest first
+one row per lead, role links to the posting
+remote, type and status shown as tags
+write leads.html (click a column to sort)
+<span class="c">then Rahul marks leads; research runs
+on marked leads only</span></pre>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
