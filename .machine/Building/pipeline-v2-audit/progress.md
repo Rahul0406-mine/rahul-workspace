@@ -1,0 +1,2 @@
+handoff-01.md written (all 16 sections, v2 pasted, 45 bugs: 27 fixed unverified, 12 open, 4 awaiting owner, 2 won't fix). Not done: ChatGPT send, reply-01.md, handoff-02.md. Main session must move handoff to Work/gtm/runs/pipeline/handoffs/ if wanted there.
+Round 2 done: ChatGPT sent (temporary, unpersonalized), reply-01.md saved, handoff-02.md built by script (/tmp/claude-1000/s/683173531738/scratchpad/v2run/build.py). Only final report remains.
