@@ -1,0 +1,4 @@
+# downloaded media and intermediates: private study copies, never tracked
+shorts/**/*
+!shorts/**/
+!shorts/**/analysis.md
