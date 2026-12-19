@@ -1,6 +1,6 @@
 # Secfix run 1: customer profile
 
-Hypothetical, built from saved public research. Nothing sent, no Secfix internal data, no new web research.
+Hypothetical, built from saved public research. Nothing sent, no Secfix internal data, no new web research. The later [desk test](desk-test.md) did read public vendor stories.
 Segment: small (below about 50 staff, **assumption**) German-speaking software or service companies selling to larger companies. Small first and German first: Rahul, 2026-12-12.
 
 Sources: [master document](../../../../job-hunt/master_docs/secfix.md) (M, with section), [findings](../../../../job-hunt/company-research/secfix/vertical-research/findings.yaml) (F), [earlier profile](../../../../job-hunt/company-research/secfix/gtm-os/01-ideal-customer-profile.md).

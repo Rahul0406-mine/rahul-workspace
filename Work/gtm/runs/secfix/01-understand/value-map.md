@@ -19,4 +19,6 @@ Our compliance platform with expert support helps small German-speaking software
 - and measure the share that names a customer or tender request.
 - we are right if at least half of 20 accounts with a stated trigger name one.
 
+Result (2026-12-19): met, 27 of 37. See [desk test](desk-test.md).
+
 Limit: vendor-published stories favor this trigger. Conversations with founders would be the stronger test and need Rahul's approval.

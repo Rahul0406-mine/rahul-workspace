@@ -1,6 +1,6 @@
 # Secfix run 1: lead magnets by awareness stage
 
-All rows are **assumption**: ideas to test, not observed demand. None is built. Stage names are a placeholder (see `_shared/method.md`).
+All rows are **assumption**: ideas to test, not observed demand. None is built. Stage names: see `_shared/method.md`.
 
 | Stage | Buyer thinks | Lead magnet | Pain |
 | --- | --- | --- | --- |

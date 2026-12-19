@@ -10,4 +10,4 @@
 
 Value proposition sentence (page 43): "Our <product> help(s) <segment> who want to <job> by <reducing or avoiding pain> and <increasing gain> unlike <competing value proposition>."
 
-Awareness stages with lead magnets are Rahul's method as described. They are not spelled out in the course notes; runs use unaware, problem aware, solution aware, product aware, most aware until Rahul says otherwise.
+Awareness stages with lead magnets are Rahul's method as described. They are not spelled out in the course notes; runs use unaware, problem aware, solution aware, product aware, most aware (default confirmed 2026-12-19).
