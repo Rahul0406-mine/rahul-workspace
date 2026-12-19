@@ -4,7 +4,7 @@ Durable notes only. No work decisions here; those live in the archive and in NOW
 
 ## Who
 - Going into GTM engineering as a new field. No marketing background, no prior role in this field.
-- Goal: hired as a GTM Engineer (or Founding GTM Engineer, intern titles, GTM Systems Engineer) by 2026-12-31, keep going in 2027 if not. Remote preferred, anywhere in the world, about 60k to 150k a year; under 60k is tagged, not rejected. Judge roles by responsibilities, stack and tools, not title.
+- Goal: hired as a GTM Engineer (or Founding GTM Engineer, intern titles, GTM Systems Engineer), no deadline (removed 2026-12-19); GTM system and proof work first, applications after. Remote preferred, anywhere in the world, about 60k to 150k a year; under 60k is tagged, not rejected. Judge roles by responsibilities, stack and tools, not title.
 - Positioning: an experiment in figuring out how one person does the work of a 2 to 10 person GTM team, with systems and automation. Never claim it as already achieved.
 - Content goal: hiring managers should message him. Not follower growth.
 

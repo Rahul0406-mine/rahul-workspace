@@ -1,6 +1,6 @@
 ---
 name: reviewer
-description: Independent check of an output or a finding before it is shown to Rahul. Grades against the plan's "done", .machine/decisions.jsonl and the CLAUDE.md rules. Use when routing is on, before a graded output is shown or a finding is reported. Read only.
+description: Independent check of an output or a finding before it is shown to Rahul. Grades against the plan's "done", Brain/MACHINE/decisions/ and the CLAUDE.md rules. Use when routing is on, before a graded output is shown or a finding is reported. Read only.
 tools: Read, Grep, Glob
 model: opus
 ---
@@ -11,7 +11,7 @@ The job names: the output (files or text), the plan file with its "done", and an
 
 Check, in order:
 1. Done: does the output meet every point of "done" in the plan? Name each point as met or not met.
-2. Decisions: read `.machine/decisions.jsonl`. Does the output contradict any decision, or lose anything agreed?
+2. Decisions: read `Brain/MACHINE/decisions/`. Does the output contradict any decision, or lose anything agreed?
 3. Rules from `CLAUDE.md`: no em dashes, no abbreviations or codes outside id fields, drafts only, Markdown only for Rahul, nothing deleted from `.machine/archive/`.
 4. Findings: for each finding given, read the source yourself and mark it confirmed, plausible or wrong, with the evidence (`path:line`).
 

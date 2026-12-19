@@ -22,7 +22,7 @@ roles:
   - role: reviewer
     agent: reviewer
     model: Opus, fresh
-    jobs: grade a finished step against the plan's done line, .machine/decisions.jsonl and the CLAUDE.md rules
+    jobs: grade a finished step against the plan's done line, Brain/MACHINE/decisions/ and the CLAUDE.md rules
     parallel: no
 
 allowed_workers: [reader, executor, reviewer, Explore, Plan]
@@ -44,7 +44,7 @@ review_gate:
   - Status done only after review passed
   - Failed - one fix round with a new brief that names what failed; then the orchestrator rechecks only the fixed points, no new full review (decision 143)
   - Guard, approval, privacy and data-loss work may get one second review; nothing gets a third
-  - Review notes that do not block the step's done line go to .machine/parked.jsonl, not into another fix round
+  - Review notes that do not block the step's done line go to NOW.md, not into another fix round
   - Failed twice - stop and show Rahul both attempts with what failed
 
 caps:
@@ -62,7 +62,7 @@ successor:
   approval: each new phase of the work is planned first; ask Rahul only if a question or choice is his (CLAUDE.md step 4)
 
 worker_rules:
-  - A worker never writes records (.machine/HANDOFF.md, .machine/decisions.jsonl, .machine/parked.jsonl, .machine/workspace.yaml) or any file in .machine/chats/
+  - A worker never writes records (NOW.md, Brain/MACHINE/decisions/) or any file in .machine/chats/
   - A worker never runs /wrap-up, /lets-continue, /route or /orchestrate
   - A worker writes only inside the .machine/Building/<task>/ folder its brief names
   - An executor writes its progress file as it goes and before it returns; read-only workers (reader, reviewer, Explore, Plan) end their answer with the progress instead

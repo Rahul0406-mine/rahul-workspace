@@ -14,8 +14,8 @@ belief. See `.claude/docs/human-truth.md` for the rule this pillar enforces.
 3. Contradiction rate / single source of truth: one canonical place per fact.
 4. Retrieval accuracy: right memory/context surfaced for this task.
 5. Provenance / traceability: why this is stated, when last verified true.
-6. Goal-alignment: does this serve getting hired as a remote GTM Engineer by
-   2026-12-31 (study GTM in depth, build company playbooks as applications,
+6. Goal-alignment: does this serve getting hired as a remote GTM Engineer
+   (no deadline; build the GTM system and proof work first, applications after,
    post consistently on LinkedIn/X as proof of work), or is it dead weight
    from something retired.
 7. Reality contact: did this week's or this task's work touch a real human
@@ -45,7 +45,7 @@ HOW (pillars 3,5,7): does the method introduce a contradiction, is it
 
 CLOSE: re-score all 7. Sets WHEN-recheck (a revalidation trigger, so nothing
 goes stale silently). FAIL/UNKNOWN that isn't resolved goes under "Where each project is"
-in `.machine/HANDOFF.md` as a blocker: not archived-and-forgotten.
+in `NOW.md` as a blocker: not archived-and-forgotten.
 
 Skip the loop for trivial/read-only actions. Required for anything that
 writes, deletes, ships externally, or changes shared state.
@@ -74,6 +74,6 @@ Task type only helps recognize the shift, it doesn't get its own rule.
 
 ## Closure
 
-FAIL/UNKNOWN outcomes go in `.machine/HANDOFF.md` under "Where each project is", scanned
+FAIL/UNKNOWN outcomes go in `NOW.md` under "Where each project is", scanned
 at session start, raised unprompted once stale: not rediscovered by accident
 later.

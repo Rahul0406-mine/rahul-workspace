@@ -1,15 +1,15 @@
 # NOW
 
-Goal: hired as a GTM Engineer by 2026-12-31. Updated 2026-12-15 (16 days left).
+Goal: hired as a GTM Engineer. No deadline. Updated 2026-12-19.
+Priority: build the GTM system and proof work first. Applications come after.
 
 ## Live tasks (3 to 5; a new task replaces an old one)
-1. Send applications to the best-fit roles from Work/job-hunt/job-postings/current-postings.jsonl. Drafts by Claude, sent by Rahul. Applications were deferred so far; this comes first.
-2. Qualify the strongest talent hunters (Work/job-hunt/hiring-demand/talent-hunters.md) and hiring managers (Work/job-hunt/hiring-managers/), draft outreach.
-3. Secfix proof of work: slice 7 outreach drafts in Work/job-hunt/company-research/secfix/gtm-os/. Hypothetical, labelled, never sent.
-4. First post or video: Rahul picks the topic and dictates; Claude drafts (Work/content-creation/). In progress: video style library from five creators. Audit and Nick's library done (Work/diagrams/creator-analysis/AUDIT.md, Work/diagrams/creator-library/index.html); other four creators NOT built yet (2026-12-16). Done: build.py, engine.js and views.js now multi-creator (build.py <key> --out <file>; tabs switch by #key; src/<key>.js registers CREATORS.<key>); owners confirmed on screen (Nate H2nWsau3ItE, Diandra vXNrzWe5cNI, Greg 8ZC1G1ezN5o and jEUHvkhUD_w via Startup Ideas Podcast bumper; spelled Isenberg). Blocked: sub-agents die at a 150K context cap and a hook lets workers write only under .machine/Building/ (folder does not exist yet). Next, Claude: one creator per fresh session, small steps (view at most 20 images, write files as you go); briefs and notes in /tmp/claude-1000/s/218148176484/scratchpad/ (brief.md, schema.md, template-excerpt.js, nate/ and harry-progress.md). Diandra has 8 ref frames in creators/diandra-escobar/ref_frames. Still running when this was written: Greg and Diandra agents.
-5. Rahul cancels Taplio before 2026-12-19.
+1. Build the GTM system and proof work with the 4-phase method (Understand; Segment, score and map to lead magnets; Infrastructure, copy and channels; Deliver and report). Secfix is run 1, in Work/job-hunt/company-research/secfix/gtm-os/. Hypothetical, labelled, never sent. Audit: Work/gtm/icm-audit-2026-12-19.md (steps 3 to 5 wait for Rahul). On the next research run (phase 1), run /context and /context-mode:ctx-stats at the end to compare context use.
+2. Later, after the Secfix run: applications and outreach. Five drafts in Work/job-hunt/application-drafts/ (ranking.md plus secfix, redblack-software, gigarev, justworks, grepsr) stay as they are, unsent. Gigarev needs two workflow examples and a CV that do not exist yet. Also qualify talent hunters (Work/job-hunt/hiring-demand/talent-hunters.md) and hiring managers (Work/job-hunt/hiring-managers/).
+3. First post or video: Rahul picks the topic and dictates; Claude drafts (Work/content-creation/). In progress: video style library from five creators. Audit and Nick's library done (Work/diagrams/creator-analysis/AUDIT.md, Work/diagrams/creator-library/index.html); other four creators NOT built yet (2026-12-16). Done: build.py, engine.js and views.js now multi-creator (build.py <key> --out <file>; tabs switch by #key; src/<key>.js registers CREATORS.<key>); owners confirmed on screen (Nate H2nWsau3ItE, Diandra vXNrzWe5cNI, Greg 8ZC1G1ezN5o and jEUHvkhUD_w via Startup Ideas Podcast bumper; spelled Isenberg). Blocked: sub-agents die at a 150K context cap and a hook lets workers write only under .machine/Building/ (folder does not exist yet). Next, Claude: one creator per fresh session, small steps (view at most 20 images, write files as you go); briefs and notes in /tmp/claude-1000/s/218148176484/scratchpad/ (brief.md, schema.md, template-excerpt.js, nate/ and harry-progress.md). Diandra has 8 ref frames in creators/diandra-escobar/ref_frames. Still running when this was written: Greg and Diandra agents.
+4. Rahul cancels Taplio before 2026-12-19.
 
-## Weekly count (Rahul or Claude fills in)
+## Weekly count (starts when applications start)
 | Week starting | Applications sent | Replies | Interviews |
 | --- | --- | --- | --- |
 | 2026-12-14 | 0 | 0 | 0 |

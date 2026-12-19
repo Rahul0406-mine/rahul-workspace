@@ -26,7 +26,7 @@ Things that produce an output.
 
 - `handovers/`: per-job session records.
 - `sessions/`: full session transcripts from the `save-session` skill. Gitignored, local only.
-- `.machine/HANDOFF.md`: current state, overwritten each time, never a history log.
+- `NOW.md`: current state, overwritten each time, never a history log.
 - `.claude/HARNESS.md`: the self-check.
 - `.claude/plans/`: live plans only. Named for the task, never the harness's random default name. Relocate and rename here the moment a plan is approved.
 - `Old/`: archive, never deleted from. Never read without asking first.

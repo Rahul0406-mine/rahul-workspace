@@ -7,7 +7,7 @@ Confirmed facts only. Anything not listed here is genuinely undecided, don't inv
 - Role: judged by responsibilities, tech stack and tools, not title. In: GTM Engineer and Founding GTM Engineer (DEC-210, replaces the 2026-11-06 list), plus intern titles and GTM Systems Engineer (DEC-222). Head of GTM stays out.
 - Location: anywhere in the world, remote or on site, with more focus on remote. No role is dropped for location alone. Record onsite location, sponsorship, work authorization and any remote exception as verified or unknown.
 - Employment: full-time.
-- Deadline: hired by 2026-12-31.
+- No deadline. Priority: build the GTM system and proof work first; applications come after.
 - Pay: a legitimate role paying about 60k to 150k a year is accepted; a role under 60k is tagged, not rejected (decided 2026-11-06).
 - Rahul's availability: full-time on this, no other job right now.
 - Rahul's background: from India, just graduated, no prior job, no resume in this field. Presented as someone with decent GTM knowledge who builds in public, not a beginner. Proof of work substitutes for a resume.
@@ -52,9 +52,22 @@ Rank company problems only by problem size and impact on the company (DEC-237); 
 
 Track draft, review and approval separately. A playbook draft does not mark the approval stage complete. Inspect actual application fields before treating proof as a substitute for a resume. Never assume take-home reuse or permitted assistance before reading its instructions. Rahul sends through the requested channel.
 
+## Quick application (for later use)
+
+Used only once applications start, for a role with a master document but no playbook. A custom playbook remains the stronger path. Before a draft is shown to Rahul, check and note in the draft:
+
+1. The posting is live: source and checked date recorded, role description read in full.
+2. Onsite location, sponsorship, work authorization and remote exception are each verified or unknown.
+3. Every company fact traces to the master document or its evidence.
+4. Every claim about Rahul is confirmed by him; hypothetical work is labelled.
+5. The real form fields were inspected, or listed as not inspected.
+6. Missing items (CV, work samples) are listed.
+
+Rahul approves and sends. Tracker updated after.
+
 ## Current execution scope
 
-Rahul confirms no employment or internship experience and basic coding with mostly artificial intelligence assistance. Degree and graduation year remain unknown. Current sequence is Secfix problem research, bounded tested solution and shareable content. Applications and interview preparation are deferred under decision 221. Record assistant implementation separately from Rahul’s own explanation, execution and changes.
+Rahul confirms no employment or internship experience and basic coding with mostly artificial intelligence assistance. Degree and graduation year remain unknown. Current priority (2026-12-19, replaces decision 221): build the GTM system with the 4-phase method (Understand; Segment, score and map to lead magnets; Infrastructure, copy and channels; Deliver and report), with Secfix as run 1: problem research, bounded tested solution and shareable content. Applications and interview preparation come after. The drafts in `Work/job-hunt/application-drafts/` stay unsent. Record assistant implementation separately from Rahul’s own explanation, execution and changes.
 
 ## Company study to proof of work
 
@@ -70,6 +83,6 @@ The flow: read a company master document, think about it in a raw notebook, lear
 
 **Company-specific solution packages.** A package lives in the company playbook. It is justified by that company's product, model, customers, buyers, motion, market, triggers, constraints, evidence, role and data. Reusable technical components are encouraged; the business diagnosis, decision logic, configuration and justification must be company-specific. Substitution test: could the same diagnosis, workflow and justification go to another company by changing only the name? If yes, find the company evidence that should change the design, or admit the two companies need the same thing. Never invent differences. A package may hold several connected components when one business objective and the evidence justify them. The one-to-three proposal limit (decision 238) applies to the research stage and master document section 8 only. One demonstration is active at a time.
 
-**Timing (decision 223 clarified).** Studying, analyzing and planning packages for other companies is allowed now. Secfix is the first active demonstration. Building a demonstration for another company waits for the Secfix milestone unless Rahul explicitly approves a change. No application is drafted before then.
+**Timing (decision 223 clarified).** Studying, analyzing and planning packages for other companies is allowed now. Secfix is the first active demonstration. Building a demonstration for another company waits for the Secfix milestone unless Rahul explicitly approves a change. Applications come after the Secfix run.
 
 **Hypothetical demonstrations** are allowed when the problem cannot be verified from outside. Each one must: ground itself in real company or vertical research; state the business hypothesis; cite supporting evidence; list assumptions; say what cannot be verified; use synthetic or permitted public data; never present a simulation as company infrastructure or a hypothetical result as a measured outcome; say what real validation inside the company needs; and mark what is demonstrated versus proposed. Never claim a broken system, hours lost, a conversion gain, an integration or real customer records without evidence. Record these in `company-research/<company>/demonstration/` as the Secfix precedent does.

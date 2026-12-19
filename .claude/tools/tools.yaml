@@ -1,4 +1,4 @@
-# Tools registry. Current rules and facts only; history lives in git and .machine/decisions.jsonl.
+# Tools registry. Current rules and facts only; history lives in git and Brain/MACHINE/decisions/.
 # Every tool added to the workspace gets an entry here, or it is invisible next session.
 # Check all tools: /doctor-tools (.machine/scripts/doctor.py).
 

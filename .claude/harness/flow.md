@@ -16,7 +16,7 @@ Gate definitions: `gates.yaml`. Records: `runs/<id>/contract.json` and `output.j
        │ QUESTION       │ TASK
        ▼                ▼
 ┌──────────────┐ ┌──────────────────────────────┐   G0 CONTEXT GATE
-│ ANSWER       │ │ LOAD CONTEXT                 │   pass: .machine/HANDOFF.md + CLAUDE.md read,
+│ ANSWER       │ │ LOAD CONTEXT                 │   pass: NOW.md + CLAUDE.md read,
 │ no gates     │ │ HANDOFF, CLAUDE.md, read map │   memory checked
 └──────────────┘ └──────────────────────────────┘
                                 │
@@ -55,7 +55,7 @@ Gate definitions: `gates.yaml`. Records: `runs/<id>/contract.json` and `output.j
                                 ▼
                  ┌──────────────────────────────┐   G5 CLOSE GATE
                  │ WRITE output.json            │   every PASS cites evidence,
-                 │ score G0 to G5, files, opens │   .machine/HANDOFF.md updated
+                 │ score G0 to G5, files, opens │   NOW.md updated
                  └──────────────────────────────┘
                                 │
                                 ▼

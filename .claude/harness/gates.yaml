@@ -21,7 +21,7 @@ layer_a:
     check:
       - goal, output and done are stated
       - no fact left as an assumption
-      - nothing contradicts .machine/decisions.jsonl
+      - nothing contradicts Brain/MACHINE/decisions/
       - Rahul approved the plan (DEC-024)
     pass_evidence: plan-<name>.md in the chat folder plus Rahul's approval
     fail_action: ask Rahul; change nothing
@@ -57,8 +57,8 @@ layer_a:
     when: after each step and at the end
     check:
       - state.yaml overwritten
-      - .machine/decisions.jsonl, .machine/parked.jsonl, .machine/workspace.yaml updated when touched
-      - .machine/HANDOFF.md updated at session end
+      - Brain/MACHINE/decisions/, NOW.md, Brain/MACHINE/decisions/ updated when touched
+      - NOW.md updated at session end
       - report lists files changed, what is open, what is next
     pass_evidence: paths of updated files
     fail_action: record before replying

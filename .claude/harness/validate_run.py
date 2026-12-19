@@ -78,7 +78,7 @@ def validate(run_dir):
         errors.append(f"tokens: {e}")
 
     if output["files_changed"] and not output["handoff_updated"]:
-        errors.append("files changed but .machine/HANDOFF.md not updated")
+        errors.append("files changed but NOW.md not updated")
 
     texts = [output["summary"], output["reason"], json.dumps(contract, ensure_ascii=False)]
     for f in output["files_changed"]:

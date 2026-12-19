@@ -7,7 +7,7 @@ standing_request: Handing work to the role agents below counts as Rahul's standi
 roles:
   - role: thinker
     model: Opus (main session)
-    jobs: plan, decide, talk with Rahul, small reads, small edits, records (state, decisions, parked, handoff, .machine/workspace.yaml)
+    jobs: plan, decide, talk with Rahul, small reads, small edits, records (state, decisions, parked, handoff, Brain/MACHINE/decisions/)
   - role: reader
     agent: reader
     model: Haiku

@@ -29,6 +29,6 @@ Weekly review for this workspace. Named `/week-check` on purpose so it never col
 6. Goal-alignment: which part of the mission this week actually advanced, and which did not.
 7. Reality contact: what real human signal (replies, calls, quotes, hiring-side language) came in this week. Zero is a FAIL, state it plainly, don't soften it.
 
-**Next**: top 3 actions, ranked by goal-alignment x urgency x dependency.
+**Next**: top 3 actions, ranked by goal-alignment x dependency.
 
-Any FAIL or UNKNOWN goes into `.machine/HANDOFF.md` under "Where each project is", as a blocker of the project it belongs to (or under Workspace).
+Any FAIL or UNKNOWN goes into `NOW.md` under "Where each project is", as a blocker of the project it belongs to (or under Workspace).
