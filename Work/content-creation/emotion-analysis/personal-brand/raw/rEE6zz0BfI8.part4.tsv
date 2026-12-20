@@ -1,0 +1,262 @@
+775	42:42	but AI is making you dump, broke, and unproductive.	Continue:add	Proof:demo	rule of three or repetition	confident	called out	2	AI is making you dump, broke	Reel playback of Albert's generated reel (in-reel contrarian hook).
+776	42:46	Cool.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	Cool.	Creator cuts off the playback.
+777	42:46	Let's see how that goes.	Continue:add	Aside:self-talk or meta	-	curious	curious	1	Let's see how that goes	-
+778	42:48	And I think the other one is still editing.	Continue:add	Setup:context	-	matter-of-fact	informed	1	the other one is still editing	-
+779	42:49	Okay, now we have the other one as well.	Continue:add	Setup:context	-	matter-of-fact	informed	1	now we have the other one	-
+780	42:51	Let's see how that performed.	Continue:add	Aside:self-talk or meta	-	curious	curious	1	Let's see how that performed	-
+781	42:52	If you hate saving money, don't watch this because this one GitHub repo caught your cost with 95%.	Pivot:new topic	Proof:demo	specific number; direct you	confident	curious	2	one GitHub repo caught your cost with 95%	Reel playback (in-reel call-out hook).
+782a	42:57	It's called Omni Ralph and it	Continue:add	Proof:demo	named person or brand	confident	informed	1	It's called Omni Ralph	Reel playback, cut off mid-sentence.
+782b	42:57	I think the 95% should show for a little longer.	Judge:criticize	Proof:demo	specific number	matter-of-fact	informed	1	the 95% should show for a little longer	Creator dictating edit feedback to Claude.
+783	43:02	The 95% should show for just a tiny bit longer so it fits better with timing.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	show for just a tiny bit longer	Creator dictating edit feedback to Claude.
+784	43:06	When I then say mention the GitHub repo, it should then cut.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it should then cut	Creator dictating edit feedback to Claude.
+785	43:10	So make that transition a little more spiffy.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	make that transition a little more spiffy	Creator dictating edit feedback to Claude.
+786	43:12	I don't know if Cord knows the name spiffy,	Pivot:digression	Aside:joke	-	amused	amused	1	if Cord knows the name spiffy	-
+787	43:14	but but let's see.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	but but let's see	-
+788	43:14	Oh, actually before I run that, I want to run it all in one prompt.	Reverse:twist	Setup:context	-	matter-of-fact	informed	1	I want to run it all in one prompt	-
+789	43:17	So I'm going to stop it and then we can check the rest of the video.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	I'm going to stop it	-
+790	43:21	Has 45,000 stars on GitHub.	Pivot:back to main topic	Proof:demo	specific number; named person or brand	confident	impressed	2	Has 45,000 stars on GitHub	Reel playback resumes.
+791	43:24	When you use tools like Claude Code or Cursor, every request goes directly to the company and you're paying full price for every single token.	Continue:add	Proof:demo	named person or brand; direct you	confident	called out	2	paying full price for every single token	Reel playback (in-reel problem).
+792	43:32	Omni Route fixes that.	Answer:delivers a promise	Proof:demo	named person or brand; short punch line after a long one	confident	hopeful	2	Omni Route fixes that	Reel playback.
+793	43:32	Instead of paying full price, it checks 290 AI providers every single time.	Continue:explain	Proof:demo	specific number	confident	impressed	2	checks 290 AI providers every single time	Reel playback.
+794	43:37	It's completely free to use, open source, and it runs on your computer.	Continue:add	Proof:demo	rule of three or repetition	confident	wanting	2	completely free to use, open source	Reel playback.
+795	43:41	It even takes your prompt, compresses them, so they use less tokens.	Escalate:sharper claim	Proof:demo	topper	confident	impressed	2	It even takes your prompt, compresses them	Reel playback.
+796	43:45	And then the setup takes like 2 minutes.	Continue:add	Proof:demo	specific number	confident	wanting	1	the setup takes like 2 minutes	Reel playback.
+797	43:47	If you want the link, just comment brow, and I'll send it to you completely for free.	Pivot:to CTA	Proof:demo	direct you	confident	wanting	1	just comment brow	Reel playback (in-reel comment-keyword CTA).
+798	43:51	And then we have two reels that are ready to post where I didn't touch any editing at all.	Pivot:zoom out	Payoff:conclusion	specific number	excited	impressed	2	I didn't touch any editing at all	-
+799	43:56	How insane is that?	Judge:praise	Aside:demo reaction	-	awed	impressed	2	How insane is that?	-
+800	43:56	So, let's let these run and then I think the third time is the charm for all videos.	Continue:add	Setup:context	-	matter-of-fact	informed	1	the third time is the charm	-
+801	44:01	There was two back and forths until we have something that I really like.	Continue:explain	Setup:context	specific number	matter-of-fact	informed	1	two back and forths	-
+802	44:04	I think we should maybe change the audio as well, like the song.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	change the audio as well	-
+803	44:07	But let's see.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	curious	1	But let's see.	-
+804	44:07	And there we have it.	Answer:delivers a promise	Payoff:reveal	-	excited	curious	2	And there we have it.	-
+805	44:09	Both are now done.	Continue:add	Payoff:reveal	-	matter-of-fact	informed	1	Both are now done.	-
+806	44:09	Let's see what the result is.	Continue:add	Re-hook:tease ahead	tease of what's coming	curious	curious	1	Let's see what the result is	-
+807	44:12	I hate to say it,	Callback:repeats a phrase	Proof:demo	rule of three or repetition	confident	curious	2	I hate to say it	Reel playback of the final version (repeats the earlier reel hook).
+808	44:12	but AI is making you dump, broke, and unproductive.	Continue:add	Proof:demo	rule of three or repetition	confident	called out	2	AI is making you dump, broke	Reel playback (in-reel contrarian hook).
+809	44:16	That is at least how most people are using it.	Agree:concede	Proof:demo	-	confident	called out	1	how most people are using it	Reel playback.
+810	44:19	Instead, take a piece of paper and write down all of the things that you do on a day-to-day all the way down to the 5 minutes that you spend checking email.	Disagree:correct	Proof:demo	direct you; specific number	calm teacher	informed	1	Instead, take a piece of paper	Reel playback (in-reel teach step).
+811	44:27	Now, create one ranking for how much time you spend on it every week and one ranking for how much money that actually makes you.	Continue:add	Proof:demo	direct you	calm teacher	informed	1	create one ranking	Reel playback.
+812	44:33	Now, give this list to Claude together with this exact prompt and it will give you your hourly rate for each task and based on that plot will tell you exactly what you need to automate first.	Continue:add	Proof:demo	named person or brand; direct you	confident	wanting	2	tell you exactly what you need to automate	Reel playback.
+813	44:43	Building a new AI slop website will not be on that list.	Judge:criticize	Proof:demo	short punch line after a long one	sarcastic	amused	2	AI slop website will not be on that list	Reel playback (in-reel punch line).
+814	44:48	If you want the prompt, comment slob and I'll send it to you.	Pivot:to CTA	Proof:demo	direct you	confident	wanting	1	comment slob and I'll send it	Reel playback (in-reel comment-keyword CTA).
+815	44:50	I think that's pretty perfect, engaging, and I changed the hook so it shows like this lazy version of me first.	Judge:praise	Payoff:conclusion	-	confident	impressed	2	pretty perfect, engaging	-
+816	44:56	Let's see the other one.	Continue:add	Aside:self-talk or meta	-	curious	curious	1	Let's see the other one	-
+817	44:58	If you hate saving money, don't watch this because this one GitHub repo cop your cost with 95%.	Callback:repeats a phrase	Proof:demo	specific number; direct you	confident	curious	2	this one GitHub repo cop your cost	Reel playback of the second final version.
+818	45:02	It's called Omni Rob and it has 45,000 stars on GitHub.	Continue:add	Proof:demo	specific number; named person or brand	confident	impressed	2	it has 45,000 stars on GitHub	Reel playback.
+819	45:09	When you use tools like Claw Code or Cursor, every request goes directly to the company and you're paying full price for every single token.	Continue:add	Proof:demo	named person or brand; direct you	confident	called out	2	paying full price for every single token	Reel playback.
+820	45:17	Omni Route fixes that.	Answer:delivers a promise	Proof:demo	named person or brand; short punch line after a long one	confident	hopeful	2	Omni Route fixes that	Reel playback.
+821	45:17	Instead of paying full price, it checks 290 AI providers every single time.	Continue:explain	Proof:demo	specific number	confident	impressed	2	checks 290 AI providers	Reel playback.
+822	45:22	It's completely free to use, open source, and it runs on your computer.	Continue:add	Proof:demo	rule of three or repetition	confident	wanting	2	completely free to use, open source	Reel playback.
+823	45:26	It even takes a prompt, compresses them, so they use less tokens, and then the setup takes like 2 minutes.	Escalate:sharper claim	Proof:demo	topper; specific number	confident	wanting	2	setup takes like 2 minutes	Reel playback.
+824	45:33	If you want the link, just come and route, and I'll send it to you completely for free.	Pivot:to CTA	Proof:demo	direct you	confident	wanting	1	just come and route	Reel playback (in-reel comment-keyword CTA).
+825	45:36	I think that's pretty good as well.	Judge:praise	Aside:demo reaction	-	confident	informed	1	that's pretty good as well	-
+826	45:38	It took a decent amount of back and forth,	Agree:concede	Problem:obstacle	-	sincere	validated	1	a decent amount of back and forth	-
+827	45:39	but the way again I work, I just watch it, fix something, work on something else in the meantime, and then just go back and forth.	Disagree:rebut	Proof:personal story	rule of three or repetition	calm teacher	informed	1	I just watch it, fix something	-
+828	45:45	And maybe in total every day, it takes me like 30 minutes.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	2	it takes me like 30 minutes	-
+829	45:47	But these are ready to post.	Continue:add	Payoff:conclusion	-	confident	impressed	1	these are ready to post	-
+830	45:49	So I can just download this one now, and I can download the other one as well now.	Continue:add	Setup:context	-	matter-of-fact	informed	1	I can just download this one	-
+831	45:52	Done this.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Done this.	-
+832	45:52	Let's download this one, too.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Let's download this one, too	-
+833	45:54	I just need to air drop them to my phone, and then we can post them.	Continue:add	Setup:context	-	matter-of-fact	informed	1	air drop them to my phone	-
+834	45:59	I hope you see the power of this that you don't need to learn editing yourself anymore.	Pivot:zoom out	Payoff:lesson	direct you	sincere	relieved	2	don't need to learn editing yourself anymore	-
+835	46:02	And two, you don't need to hire a $2,000 a month editor when you're just starting out and you have 100 followers.	Continue:add	Payoff:lesson	list counter; specific number	sincere	relieved	2	hire a $2,000 a month editor	-
+836	46:08	This makes it extremely doable to get all of your content done in literally just like an hour a day.	Continue:add	Claim:assertion	specific number	confident	hopeful	2	literally just like an hour a day	-
+837	46:13	One of the biggest reasons that people don't start or stay consistent with posting on social media is that they simply just can't find the time.	Pivot:zoom out	Problem:obstacle	superlative	empathetic	called out	2	they simply just can't find the time	-
+838	46:21	Either they have a full-time job and that's taking all their time or they're running their business and they're focusing on working in their business.	Continue:explain	Problem:obstacle	-	empathetic	validated	1	they have a full-time job	-
+839a	46:27	So, they say, "Well, I don't have time to post content anyways."	Continue:add	Viewer voice:voices an objection	-	empathetic	called out	2	I don't have time to post content	-
+839b	46:27	But I guarantee you that if you scroll a little less on social media and instead you spend one hour a day using these skills, then you'll be able to create on the platform instead of consume on the platform.	Disagree:rebut	Contrast:old way vs new way	direct you	confident	motivated	2	create on the platform instead of consume	-
+840	46:40	And that difference is enormous.	Judge:verdict	Claim:assertion	short punch line after a long one	confident	motivated	2	that difference is enormous	-
+841	46:42	So what I'll do now is that I'll post one of these videos on my Instagram.	Pivot:back to main topic	Setup:context	named person or brand	matter-of-fact	informed	1	post one of these videos on my Instagram	-
+842	46:46	I'll take one I like the most and post that first and then I'm going to post one later in the evening as well.	Continue:add	Setup:context	-	matter-of-fact	informed	1	post one later in the evening	-
+843	46:51	Let me explain to you a bit about when you should post.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; direct you	calm teacher	curious	1	when you should post	-
+844	46:52	This only works when you have a bit of followers.	Continue:add	Teach:warning	-	calm teacher	informed	1	only works when you have a bit of followers	-
+845	46:54	So in the start, you're just posting out and you're getting data.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	you're getting data	-
+846	46:58	When you have a bit of data, you can go inside of your professional dashboard and you can go inside of views and then go inside of audience.	Continue:add	Teach:step	direct you	calm teacher	informed	1	go inside of your professional dashboard	-
+847	47:05	And what you'll be able to see right here is the follower active time.	Continue:add	Teach:step	-	calm teacher	informed	1	the follower active time	-
+848	47:10	And what you can see is that my followers are active at around 6:00 p.m.	Continue:example-of	Proof:example	specific number	matter-of-fact	informed	1	active at around 6:00 p.m.	-
+849	47:13	And usually you should post around 1 hour before that 6 p.m. window in order to get the video pushed as much as possible in the start.	Continue:add	Teach:tip	specific number; direct you	calm teacher	informed	2	post around 1 hour before	-
+850	47:19	So, I'm actually a little bit late already.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	a little bit late already	-
+851	47:20	I should have been posting like an hour ago,	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1	should have been posting like an hour ago	-
+852	47:22	but I think it's going to be all right if we post them.	Disagree:correct	Aside:self-talk or meta	-	confident	relieved	1	it's going to be all right	-
+853	47:25	You can post through APIs.	Pivot:new topic	Setup:context	-	matter-of-fact	informed	1	You can post through APIs	-
+854	47:27	However, I would usually recommend to build trust with Instagram.	Disagree:correct	Teach:tip	named person or brand	calm teacher	informed	2	build trust with Instagram	-
+855	47:29	And the way you do that is that you upload reels through your phone.	Continue:explain	Teach:step	-	calm teacher	informed	1	upload reels through your phone	-
+856	47:33	People say that it doesn't matter because it's official APIs,	Continue:add	Viewer voice:voices an objection	-	matter-of-fact	doubtful	1	People say that it doesn't matter	-
+857	47:36	but I swear I've seen a massive difference in views when I've posted it through an API or when I post it manually.	Disagree:rebut	Proof:personal story	-	confident	surprised	2	I swear I've seen a massive difference	-
+858	47:41	Let me see which one I like the most.	Pivot:back to main topic	Aside:self-talk or meta	-	matter-of-fact	informed	1	which one I like the most	-
+859	47:43	Is it this one?	Continue:add	Aside:self-talk or meta	-	curious	curious	1	Is it this one?	-
+860	47:44	[>>] I hate to say it,	Callback:repeats a phrase	Proof:demo	rule of three or repetition	confident	curious	1	I hate to say it	Reel playback on his phone (Albert in the reel).
+861	47:44	but AI is making me dumb, bro, and unproductive.	Continue:add	Proof:demo	rule of three or repetition	confident	called out	1	AI is making me dumb	Reel playback.
+862	47:46	That is	Continue:add	Proof:demo	-	matter-of-fact	informed	1	That is	Reel playback, cut off mid-line.
+863	47:49	[>>] I think I like the other one better.	Judge:verdict	Aside:self-talk or meta	-	matter-of-fact	informed	1	I like the other one better	Speaker change back to Albert live.
+864	47:49	So, we're going to choose that one posted.	Continue:add	Setup:context	-	matter-of-fact	informed	1	we're going to choose that one	-
+865	47:52	If you hate saving money, don't watch this because this one GitHub repo cut your cost with 95%.	Callback:repeats a phrase	Proof:demo	specific number; direct you	confident	curious	1	this one GitHub repo cut your cost	Reel playback on his phone.
+866a	47:56	It's called only routed and	Continue:add	Proof:demo	named person or brand	confident	informed	1	It's called only routed	Reel playback, cut off.
+866b	47:56	let's take it right here.	Pivot:back to main topic	Aside:self-talk or meta	-	matter-of-fact	informed	1	let's take it right here	-
+867	47:59	Say the CTA at the end is router if I remember correctly.	Continue:add	Setup:context	-	matter-of-fact	informed	1	the CTA at the end is router	-
+868	48:04	But let's see.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	But let's see.	-
+869	48:04	Yeah, route is what I tell people to comment.	Answer:answers own question	Setup:context	-	matter-of-fact	informed	1	route is what I tell people to comment	-
+870	48:08	So set like this and then I say in the caption I say comment route for the link like this.	Continue:explain	Teach:step	-	calm teacher	informed	1	comment route for the link	-
+871	48:14	And later in this video, I'll show you how you can set up automations as well in the best way possible and the cheapest way possible where you're not paying $500 a month for Mini Chat.	Pivot:digression	Re-hook:tease ahead	tease of what's coming; specific number	confident	wanting	2	not paying $500 a month for Mini Chat	-
+872	48:21	I have a trick there.	Continue:add	Re-hook:tease ahead	open loop	confident	curious	2	I have a trick there	-
+873	48:24	There we have it.	Pivot:back to main topic	Aside:demo reaction	-	matter-of-fact	informed	1	There we have it.	-
+874	48:25	Now we have to post.	Continue:add	Setup:context	-	matter-of-fact	informed	1	Now we have to post	-
+875	48:25	So now I can click share.	Continue:add	Teach:step	-	calm teacher	informed	1	I can click share	-
+876	48:27	Watch	Pivot:digression	Aside:tangent	-	matter-of-fact	informed	1	Watch	Likely the start of another creator's video playing in his feed (captions split "Watch [>>] this").
+877	48:28	[>>] this.	Continue:add	Aside:tangent	-	matter-of-fact	informed	1	this.	Another creator's video playing in his feed (inferred).
+878	48:28	I'm an 18year-old.	Continue:add	Aside:tangent	-	confident	curious	1	I'm an 18year-old	Another creator's video playing in his feed (inferred).
+879	48:30	[>>] This is a pretty good video.	Judge:praise	Aside:tangent	-	matter-of-fact	informed	1	This is a pretty good video	Speaker change back to Albert.
+880	48:30	So we'll save this for later.	Continue:add	Aside:tangent	-	matter-of-fact	informed	1	save this for later	-
+881	48:31	Might be inspiration.	Continue:explain	Aside:tangent	-	matter-of-fact	informed	1	Might be inspiration	-
+882	48:33	And you can see the carousel that we created earlier has 20K views now.	Callback:returns to an earlier point	Proof:number	specific number	excited	impressed	2	has 20K views now	-
+883	48:36	And it seems like it's growing.	Continue:add	Proof:number	-	confident	hopeful	1	it's growing	-
+884	48:38	It's a bit under baseline,	Agree:concede	Proof:number	-	matter-of-fact	informed	1	a bit under baseline	-
+885	48:38	but it looks like it's going to take over.	Disagree:correct	Claim:prediction	-	confident	hopeful	1	it's going to take over	-
+886	48:42	There we go.	Pivot:back to main topic	Aside:demo reaction	-	matter-of-fact	informed	1	There we go.	-
+887	48:42	Now you have seen the process for how you can edit reels just by using a claw skill.	Callback:recap	Payoff:conclusion	direct you; named person or brand	calm teacher	informed	2	edit reels just by using a claw skill	-
+888	48:45	Don't worry, it's going to get even more insane.	Escalate:raise stakes	Re-hook:best part coming	topper	excited	curious	2	it's going to get even more insane	-
+889	48:47	I have even more cool skills to show you.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	wanting	2	even more cool skills to show you	-
+890	48:48	But I hope you see the power of this that you don't have to spend 4 hours every single day creating content anymore.	Callback:returns to an earlier point	Payoff:lesson	specific number; direct you	sincere	relieved	2	don't have to spend 4 hours every single day	-
+891	48:53	If you know the right claw skills, which you will after watching this course, then you can literally spend not even an hour a day, maybe 45 minutes a day and get out two reels and two post every single day.	Continue:add	Stakes:gain	specific number; direct you	confident	motivated	2	two reels and two post every single day	-
+892	49:04	What a time to be alive.	Judge:verdict	Aside:demo reaction	short punch line after a long one	awed	motivated	2	What a time to be alive	-
+893	49:04	Now, we've given Claude a bunch of instructions.	Pivot:new topic	Setup:context	named person or brand	matter-of-fact	informed	1	we've given Claude a bunch of instructions	-
+894	49:05	We have this reel right here, which is kind of like a green theme that we created based on another theme.	Continue:add	Setup:context	-	matter-of-fact	informed	1	kind of like a green theme	-
+895	49:11	And we also have this one that's kind of like a dark green theme.	Continue:add	Setup:context	-	matter-of-fact	informed	1	kind of like a dark green theme	-
+896	49:14	So what I'm going to do is that I'm going to say I really like how this video turned out.	Continue:add	Teach:step	-	calm teacher	informed	1	I really like how this video turned out	-
+897	49:17	Please turn it into a skill that you call Albert real screen green.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	turn it into a skill	Creator dictating a prompt to Claude.
+898	49:22	Something like along those lines and then uh create everything that you've learned inside of this conversation.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	create everything that you've learned	Creator dictating a prompt to Claude.
+899	49:27	Read it over again.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Read it over again	Creator dictating a prompt to Claude.
+900	49:27	Put that inside of the skills so we can create videos exactly like this very easily.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	create videos exactly like this very easily	Creator dictating a prompt to Claude.
+901	49:32	Mess that up a bit.	Pivot:digression	Aside:self-talk or meta	-	amused	amused	1	Mess that up a bit	-
+902	49:32	So I'll let code type write it out better.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	let code type write it out better	-
+903	49:34	There we go.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	There we go.	-
+904	49:35	And then we hit enter.	Continue:add	Teach:step	-	matter-of-fact	informed	1	we hit enter	-
+905	49:35	And same in this.	Continue:add	Teach:step	-	matter-of-fact	informed	1	same in this	-
+906	49:37	I'm going to say I really like how this reel turned out.	Callback:repeats a phrase	Teach:step	rule of three or repetition	calm teacher	informed	1	I really like how this reel turned out	-
+907	49:40	I want you to create a skill that you call Albert real no screen bright green.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	create a skill that you call	Creator dictating a prompt to Claude.
+908	49:44	Something along those lines.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Something along those lines	Creator dictating a prompt to Claude.
+909	49:47	Again, we're going to let code type fix it up so it's a little better.	Continue:add	Setup:context	-	matter-of-fact	informed	1	let code type fix it up	-
+910	49:50	See, messed that up.	Continue:add	Aside:self-talk or meta	-	amused	amused	1	messed that up	-
+911	49:50	No screen bright green.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	No screen bright green	Creator re-dictating the skill name.
+912	49:52	Hit enter.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Hit enter.	-
+913	49:52	And now, basically what plot is going to do is that it's going to take all of the learnings that we have given it, all of the feedback back and forth about how to do this.	Continue:explain	Solution:how it works	-	calm teacher	informed	1	take all of the learnings	-
+914	49:59	It's going to take that and it's going to create a new skill.	Continue:add	Solution:how it works	-	calm teacher	informed	1	it's going to create a new skill	-
+915	50:01	In the next video, I'm going to show you how you can take a random format.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming	confident	curious	2	take a random format	-
+916	50:04	And this is super crucial to learn how to actually create skills.	Escalate:raise stakes	Claim:assertion	-	confident	motivated	2	this is super crucial to learn	-
+917	50:08	So when you have spent a lot of time doing something, you create a skill and then it becomes much much faster when you do it the next time.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	it becomes much much faster	-
+918	50:14	Now it's asking us what it should call it.	Pivot:back to main topic	Proof:demo	-	matter-of-fact	informed	1	it's asking us what it should call it	-
+919	50:15	It should call it Elbert real green.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	Elbert real green	Creator answering Claude's question.
+920	50:16	So let's submit that.	Continue:add	Teach:step	-	matter-of-fact	informed	1	let's submit that	-
+921	50:16	And the same one maybe here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	the same one maybe here	-
+922	50:18	Maybe it doesn't want to ask us that.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	it doesn't want to ask us that	-
+923	50:20	That's fine.	Agree:concede	Aside:self-talk or meta	-	matter-of-fact	informed	1	That's fine.	-
+924	50:20	But this is just the basics.	Pivot:zoom out	Re-hook:best part coming	topper	confident	curious	2	this is just the basics	-
+925	50:22	In the next part of the course, I'm going to show you how you can create some insane formats also with claw editing.	Continue:add	Re-hook:tease ahead	tease of what's coming	excited	curious	2	create some insane formats	-
+926	50:26	I'll basically show you how you can recreate some of the viral formats that you see online that would usually cost you an editor.	Continue:add	Re-hook:outcome promise	direct you	confident	wanting	2	recreate some of the viral formats	-
+927	50:34	It's going to be dope.	Judge:praise	Re-hook:best part coming	short punch line after a long one	excited	motivated	2	It's going to be dope	-
+928	50:34	Let's get into it.	Continue:add	Re-hook:tease ahead	signature phrase or ritual	excited	motivated	1	Let's get into it	-
+929	50:35	I'm about to show you something absolutely insane.	Pivot:new topic	Re-hook:tease ahead	superlative; tease of what's coming	excited	curious	3	something absolutely insane	-
+930	50:37	We just went over how you can build some already pre-existing skills, how you can take those and turn them into videos.	Callback:recap	Setup:context	-	calm teacher	informed	1	We just went over	-
+931	50:43	However, let me show you how you can create your own skills based on viral videos as well.	Pivot:new topic	Re-hook:tease ahead	direct you	confident	curious	2	create your own skills based on viral videos	-
+932	50:46	For example, I can go to my page and I can take a video format that I think works really well.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	take a video format that I think works	-
+933	50:52	Like this one right here, the worst and best niches to sell AI to.	Continue:example-of	Proof:demo	-	matter-of-fact	curious	1	the worst and best niches to sell AI to	-
+934	50:56	It's this tier list format right here.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	this tier list format	-
+935	50:58	We can recreate that with AI as well.	Continue:add	Claim:assertion	-	confident	hopeful	1	We can recreate that with AI	-
+936	51:00	All we need to do is just copy this URL right here and paste it in and say, "I want you to recreate this tier list video.	Continue:explain	Teach:step	-	calm teacher	informed	1	copy this URL right here and paste it	Ends with the start of a dictated prompt to Claude.
+937	51:07	I want you to take one of my Instagram real skills.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	take one of my Instagram real skills	Creator dictating a prompt to Claude.
+938	51:09	Look at how we cut it up.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Look at how we cut it up	Creator dictating a prompt to Claude.
+939a	51:12	And then I want you to take all of that information and build a new skill for this tier list type of video."	Continue:add	Proof:demo	-	matter-of-fact	informed	1	build a new skill for this tier list	Creator dictating a prompt to Claude.
+939b	51:12	I can even take like a screenshot of it as well so you can see what I mean and paste that in too.	Continue:add	Teach:tip	-	calm teacher	informed	1	take like a screenshot of it	-
+940	51:21	And then you want to say, "When you're done with this, then I want you to create a new skill for this tier list kind of video." And then we can just paste that in and hit enter.	Continue:add	Teach:step	-	calm teacher	informed	1	paste that in and hit enter	-
+941	51:31	Because what's going to happen now is that Claude is going to take one of our previous videos.	Continue:explain	Solution:how it works	named person or brand	calm teacher	informed	1	Claude is going to take one of our previous videos	-
+942	51:34	It's going to take the knowledge it already has, how to create B-roll and how to cut things up, and it's going to create a new skill in this format.	Continue:add	Solution:how it works	-	calm teacher	informed	1	create a new skill in this format	-
+943	51:41	And then, just like before, you go a bit back and forth about what needs to be better, what needs to be changed.	Continue:add	Teach:step	direct you	calm teacher	informed	1	go a bit back and forth	-
+944	51:47	You can literally just tell it anything and it's going to change it.	Escalate:sharper claim	Solution:benefit	direct you	confident	impressed	2	tell it anything and it's going to change it	-
+945	51:48	It can change anything in the video.	Continue:add	Solution:benefit	rule of three or repetition	confident	impressed	1	It can change anything in the video	-
+946	51:50	Basically, what I did is that I gave it two raw videos of me doing a tier list type of video for the best AIS for research.	Pivot:zoom in	Proof:demo	specific number	matter-of-fact	informed	1	I gave it two raw videos of me	-
+947	51:58	Again, a raw video of me just talking, no cuts in it at all.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	no cuts in it at all	-
+948	52:00	It's 2 minutes and 55 seconds long.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	2 minutes and 55 seconds long	-
+949	52:02	And I just took those clips, gave it to Claw, and told it to recreate this viral editing of like this tier list.	Continue:add	Proof:demo	named person or brand; rule of three or repetition	matter-of-fact	informed	1	recreate this viral editing	-
+950	52:08	And this is what we end up with.	Answer:delivers a promise	Payoff:reveal	delayed reveal	excited	curious	2	this is what we end up with	-
+951	52:10	Chat GPT is absolutely terrible for research in 2026.	Pivot:zoom in	Proof:demo	named person or brand; superlative	confident	surprised	2	absolutely terrible for research in 2026	Playback of the generated tier-list reel (in-reel contrarian hook).
+952	52:12	And anyone that says otherwise are stuck in 2023.	Escalate:sharper claim	Proof:demo	-	defiant	called out	2	stuck in 2023	Reel playback.
+953	52:17	Copilot is even worse.	Escalate:sharper claim	Proof:demo	named person or brand; topper	sarcastic	amused	2	Copilot is even worse	Reel playback.
+954	52:17	I'm convinced anyone using C-Pilot for anything is forced by their boss because it's made by Microsoft.	Continue:explain	Proof:demo	named person or brand	sarcastic	amused	2	forced by their boss	Reel playback.
+955	52:24	Perplexity is really good.	Continue:add	Proof:demo	named person or brand	confident	informed	1	Perplexity is really good	Reel playback.
+956	52:27	I really like the Plexity search API.	Continue:explain	Proof:demo	named person or brand	confident	informed	1	I really like the Plexity search API	Reel playback.
+957	52:29	Grog is also really good specifically for news related things because it has access to all of X.	Continue:add	Proof:demo	named person or brand	confident	informed	1	access to all of X	Reel playback.
+958	52:33	I'm putting it in A tier.	Judge:verdict	Proof:demo	-	confident	informed	1	I'm putting it in A tier	Reel playback.
+959	52:35	Menace is all right.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	Menace is all right	Reel playback.
+960	52:35	I wouldn't really recommend it for research.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	wouldn't really recommend it for research	Reel playback.
+961	52:37	So, I'm going to put it in B tier.	Judge:verdict	Proof:demo	-	matter-of-fact	informed	1	put it in B tier	Reel playback.
+962	52:39	Claude isn't really that good.	Continue:add	Proof:demo	named person or brand	matter-of-fact	informed	1	Claude isn't really that good	Reel playback.
+963	52:40	Isn't really that bad either.	Agree:concede	Proof:demo	-	matter-of-fact	informed	1	Isn't really that bad either	Reel playback.
+964	52:42	I'm going to put it in here because Gemini is the absolute goat of research because it's based on all the data from Google and because Notebook LLM is also based on Gemini.	Escalate:sharper claim	Proof:demo	superlative; named person or brand	confident	impressed	2	the absolute goat of research	Reel playback.
+965	52:53	It's also goed for research.	Continue:add	Proof:demo	-	confident	informed	1	also goed for research	Reel playback.
+966	52:53	If you want a fully free guide for what AIS to use and when, just come in free and I'll send it to you completely for free.	Pivot:to CTA	Proof:demo	direct you	confident	wanting	1	just come in free	Reel playback (in-reel comment-keyword CTA).
+967	53:01	That's pretty cool, huh?	Judge:praise	Aside:demo reaction	-	excited	impressed	2	That's pretty cool, huh?	-
+968	53:01	A fully edited reel.	Continue:add	Payoff:conclusion	short punch line after a long one	excited	impressed	2	A fully edited reel	-
+969	53:03	This one is arguably even better than the other ones that we created.	Escalate:sharper claim	Claim:assertion	topper	confident	impressed	2	arguably even better than the other ones	-
+970	53:06	Looks extremely professional.	Continue:add	Claim:assertion	-	confident	impressed	2	Looks extremely professional	-
+971	53:06	If an editor sent me this, I would have thought that they would edit it themselves.	Escalate:sharper claim	Claim:hypothetical	-	confident	impressed	2	If an editor sent me this	-
+972	53:11	This skill is so cool and it even has B-roll that it has done with Hicksfield to make it even more engaging.	Continue:add	Solution:feature	named person or brand; topper	excited	impressed	2	it even has B-roll	-
+973	53:16	It's almost scary for how realistic this looks.	Escalate:sharper claim	Claim:assertion	-	awed	impressed	2	almost scary for how realistic this looks	-
+974	53:18	Basically, what we're going to do now, if it didn't do it already, is that all of the things that you have learned in this session, recreate a new skill that you call Albert real tier list with all of these learnings so we can recreate videos like this in literally one.	Pivot:back to main topic	Teach:step	-	calm teacher	informed	1	recreate a new skill that you call	-
+975	53:32	I'm not sure if it already created a skill,	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	not sure if it already created a skill	-
+976	53:34	but I'm just going to ask it because now we literally have this skill which is one format, right?	Continue:explain	Setup:context	-	matter-of-fact	informed	1	this skill which is one format	-
+977	53:39	So what you want to build up is that you want to go on Instagram, you want to click search, and you want to find a bunch of formats that you can just recreate over and over again.	Pivot:zoom out	Teach:step	direct you; named person or brand	calm teacher	informed	2	find a bunch of formats	-
+978	53:44	For example, this with like different icons is also going viral right now.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	also going viral right now	-
+979	53:48	So that could be a format that we could use.	Continue:add	Proof:example	-	matter-of-fact	informed	1	a format that we could use	-
+980	53:51	There are a bunch of different formats that we can just take, recreate with another subject and then make that into a claw skill for every single one.	Continue:add	Teach:tip	-	calm teacher	informed	1	make that into a claw skill for every single one	-
+981	53:57	Cuz what will then happen is that you're going to have like 20 or 30 or 50 different formats and claw skills.	Escalate:bigger number	Stakes:gain	specific number; direct you	confident	motivated	2	20 or 30 or 50 different formats	-
+982	54:02	You just record it.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	You just record it	-
+983	54:04	It takes 10 minutes.	Continue:add	Claim:assertion	specific number	confident	informed	1	It takes 10 minutes	-
+984	54:04	You give it to Claude and it's going to recreate that format perfectly every single time.	Continue:add	Solution:benefit	named person or brand; superlative	confident	impressed	2	perfectly every single time	-
+985	54:09	If you build up that pack of skills that is your unique format because you can make it your own as well.	Continue:add	Stakes:gain	direct you	confident	motivated	1	your unique format	-
+986	54:14	You can tell Claude to add different things or remove different things or add sounds or whatever.	Continue:explain	Solution:benefit	direct you	calm teacher	informed	1	add different things or remove different things	-
+987	54:17	You can make it your own.	Continue:add	Solution:benefit	rule of three or repetition	confident	motivated	1	You can make it your own	-
+988	54:18	And then you basically have unlimited edits just by giving them to Claw.	Escalate:sharper claim	Stakes:gain	superlative	confident	wanting	2	unlimited edits	-
+989	54:22	So I'm going to let it create this skill.	Pivot:back to main topic	Setup:context	-	matter-of-fact	informed	1	let it create this skill	-
+990	54:23	I'm of course also going to give you this skill right here.	Pivot:to offer or sponsor	Solution:price or free or access	direct you	confident	wanting	2	also going to give you this skill	-
+991	54:26	So you have it as well if you want to steal this tier list format because you can basically do this in any industry.	Continue:explain	Solution:benefit	direct you	confident	wanting	1	do this in any industry	-
+992	54:30	In the next module, I'm going to show you how you create some insane Instagram stories.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; named person or brand	excited	curious	2	some insane Instagram stories	-
+993	54:34	Yeah, we can also do that with AI.	Continue:add	Claim:assertion	-	confident	curious	1	we can also do that with AI	-
+994	54:35	Let's get into it.	Continue:add	Re-hook:tease ahead	signature phrase or ritual	excited	motivated	1	Let's get into it	-
+995	54:35	The next skill I'm about to show you goes so dummy as well because that's one of the skills that actually directly makes you money.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; direct you	excited	wanting	2	directly makes you money	-
+996	54:42	One of the best ways to monetize on Instagram is through Instagram stories.	Continue:explain	Claim:assertion	superlative; named person or brand	confident	informed	2	One of the best ways to monetize	-
+997	54:47	This is one of the benefits from Instagram that Tik Tok and YouTube doesn't really have in the same way.	Continue:add	Contrast:them vs us	named person or brand	confident	informed	1	Tik Tok and YouTube doesn't really have	-
+998	54:50	You can either run traffic directly to a link or the best way is to run traffic directly to DMs.	Continue:add	Teach:tip	superlative	calm teacher	informed	2	the best way is to run traffic directly to DMs	-
+999	54:56	And we of course have a skill for that as well.	Continue:add	Solution:reveal	-	confident	wanting	1	we of course have a skill for that	-
+1000	54:58	If you write Elbert story and I'm of course going to give you all of these skills in the folder as well and you then insert this is basically just a folder with a bunch of kind of like aesthetic pictures that I have of the boys and of me of me different places.	Continue:explain	Teach:step	direct you	calm teacher	informed	1	If you write Elbert story	Also says he will give the skills in the folder.
+1001	55:13	This is me on a safari.	Continue:example-of	Setup:context	-	matter-of-fact	informed	1	This is me on a safari	-
+1002	55:15	This is just a picture of me working.	Continue:add	Setup:context	rule of three or repetition	matter-of-fact	informed	1	a picture of me working	-
+1003	55:17	This is me a picture of me speaking at an event.	Continue:add	Setup:context	rule of three or repetition	matter-of-fact	informed	1	speaking at an event	-
+1004	55:20	What I'm basically going to do is that I'm going to drag in this folder right here so it has the context.	Pivot:back to main topic	Teach:step	-	calm teacher	informed	1	drag in this folder	-
+1005	55:25	And then I'm going to say create a high converting IG story for my software product build myagent.io where anyone can build an AI agent in literally like 10 minutes.	Continue:add	Proof:demo	named person or brand; specific number	matter-of-fact	informed	1	create a high converting IG story	Creator dictating a prompt to Claude.
+1006	55:34	Something that usually would take multiple days and then hit enter.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	usually would take multiple days	Creator dictating a prompt to Claude.
+1007	55:38	What I'm talking about is this software product that I have right here.	Pivot:zoom in	Setup:context	-	matter-of-fact	informed	1	this software product that I have	-
+1008	55:41	It's called Build My Agent.io.	Continue:add	Setup:context	named person or brand	matter-of-fact	informed	1	It's called Build My Agent.io	-
+1009	55:43	You can build AI agents with it.	Continue:explain	Solution:feature	direct you	matter-of-fact	informed	1	You can build AI agents with it	-
+1010	55:45	And I'm basically just going to get it to create a high converting IG story that's going to use the images that I just showed you. and it's going to base it on this product.	Pivot:back to main topic	Setup:context	-	matter-of-fact	informed	1	use the images that I just showed you	-
+1011	55:51	And you can of course do that with any product, whatever your product is.	Pivot:zoom out	Claim:generalization	direct you	confident	hopeful	1	whatever your product is	-
+1012	55:54	What it's going to do now is that it's going to write out the script for what should be on each slide.	Pivot:back to main topic	Solution:how it works	-	calm teacher	informed	1	write out the script	-
+1013	55:58	You can see that now what is the story aimed at?	Continue:add	Proof:demo	-	matter-of-fact	informed	1	what is the story aimed at?	Creator reading Claude's question on screen.
+1014	56:00	Let's do agency owners, freelancers.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	agency owners, freelancers	Creator answering Claude's question.
+1015	56:02	What should the DM turn into?	Continue:add	Proof:demo	-	matter-of-fact	informed	1	What should the DM turn into?	Creator reading Claude's question on screen.
+1016	56:04	Book a call.	Answer:closes a question	Proof:demo	-	matter-of-fact	informed	1	Book a call.	Creator answering Claude's question.
+1017	56:04	Reinforce proof.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Reinforce proof.	Creator reading Claude's next heading on screen.
+1018	56:07	What real numbers can I use?	Continue:add	Proof:demo	-	matter-of-fact	informed	1	What real numbers can I use?	Creator reading Claude's question on screen.
+1019	56:07	Agents go for anywhere 200 to 500 bucks a month.	Answer:closes a question	Proof:demo	specific number	matter-of-fact	informed	1	200 to 500 bucks a month	Creator answering Claude's question.
+1020	56:13	It's not going to take this information and create that high converting IG story all without us having to do anything.	Continue:explain	Solution:how it works	-	confident	impressed	2	without us having to do anything	-
+1021	56:18	Usually, you would have to sit there on IG and you have to like create these Instagram stories and it would take like half an hour to create a good story.	Pivot:zoom out	Contrast:old way vs new way	specific number; direct you	matter-of-fact	validated	2	it would take like half an hour	-
+1022	56:23	But look at how fast we can do this.	Reverse:twist	Solution:benefit	-	excited	impressed	2	look at how fast we can do this	-
+1023	56:24	And again, while we're doing something else, that's the beauty of this.	Continue:add	Solution:benefit	-	confident	impressed	2	that's the beauty of this	-
+1024	56:28	It is that you can create content and you can do everything you would do in social media on the side while you're doing something else because talk can just run in the background.	Continue:explain	Solution:benefit	direct you	calm teacher	wanting	1	run in the background	-
+1025	56:36	This usually takes not as long as the video.	Pivot:zoom in	Setup:context	-	matter-of-fact	informed	1	not as long as the video	-
+1026	56:38	This usually takes like 5 minutes for it to do.	Continue:explain	Setup:context	specific number	matter-of-fact	informed	1	like 5 minutes	-
+1027	56:39	And there we have it.	Answer:delivers a promise	Payoff:reveal	-	excited	curious	2	And there we have it.	-
+1028	56:41	That took actually only about like 2 minutes and it gives us a fully finished Instagram story.	Escalate:sharper claim	Proof:number	specific number	excited	impressed	2	only about like 2 minutes	-
+1029	56:45	Look at this.	Continue:add	Proof:demo	direct you	excited	curious	1	Look at this.	-
+1030	56:48	This looks like the high converting Instagram stories that you see like coaches and consultants and people do on Instagram.	Judge:praise	Claim:assertion	-	confident	impressed	2	like the high converting Instagram stories	-
+1031	56:53	I don't really use them that much,	Agree:concede	Aside:tangent	-	sincere	informed	1	I don't really use them that much	-
+1032	56:54	but this skill literally creates them in like two minutes.	Disagree:correct	Solution:benefit	specific number	confident	impressed	2	creates them in like two minutes	-

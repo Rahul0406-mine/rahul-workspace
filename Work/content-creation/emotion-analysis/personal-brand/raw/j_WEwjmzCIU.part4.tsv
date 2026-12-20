@@ -1,0 +1,244 @@
+727	51:24	They're like your shoes.	Continue:add	Proof:personal story	-	amused	amused	1	They're like your shoes	guest (founder based in Hong Kong) speaking gym story
+728	51:25	I'm like hey [ __ ] off. [ __ ] off.	Escalate:sharper claim	Aside:joke	rule of three or repetition	defiant	amused	2	hey [ __ ] off	guest (founder based in Hong Kong) speaking
+729	51:28	They're like no no sir.	Continue:add	Proof:personal story	-	amused	amused	1	no no sir	guest (founder based in Hong Kong) speaking
+730	51:28	So I have like rent shoes and like what is it bowling.	Continue:add	Proof:personal story	-	amused	amused	1	rent shoes and like what is it bowling	guest (founder based in Hong Kong) speaking
+731	51:33	I'm like this is brutal.	Judge:verdict	Aside:joke	-	frustrated	amused	2	this is brutal	guest (founder based in Hong Kong) speaking
+732	51:35	[>>] You're right.	Agree:confirm	Aside:demo reaction	-	amused	amused	1	You're right	Matt Gray (host) or crew, backchannel
+733	51:36	[>>] You like you really found a way to tap the like any enjoyment ever from going to Gold's Gym here.	Judge:criticize	Aside:joke	named person or brand	amused	amused	2	tap the like any enjoyment ever	Matt Gray (host) or crew joking
+734	51:43	[>>] You can have all these B-rolls with you like working out in the gym with these bowling shoes.	Continue:add	Aside:joke	-	amused	amused	2	B-rolls ... with these bowling shoes	likely a crew member (videographer) joking
+735	51:50	[>>] Exactly.	Agree:confirm	Aside:demo reaction	-	amused	amused	1	Exactly	guest (founder based in Hong Kong) speaking, backchannel
+736	51:50	[>>] Like these clown shoes.	Escalate:sharper claim	Aside:joke	-	amused	amused	2	these clown shoes	speaker unclear (host or crew)
+737	51:52	[>>] Like Brooks like they're like old 70s Japanese Brooks shoes.	Continue:explain	Aside:joke	named person or brand	amused	amused	1	old 70s Japanese Brooks shoes	guest (founder based in Hong Kong) speaking
+738	51:58	It's like [ __ ] No, that's the funny thing too.	Pivot:zoom out	Aside:tangent	-	amused	curious	1	that's the funny thing too	guest (founder based in Hong Kong) speaking
+739	52:01	It's like you go to LA it's like the Gold's Gym is like you know epic you know.	Continue:explain	Contrast:expectation vs reality	named person or brand	amused	informed	1	the Gold's Gym is like you know epic	guest (founder based in Hong Kong) speaking
+740	52:04	You go to like Japan it's like a Gold's Gym in a mall.	Continue:add	Contrast:expectation vs reality	-	amused	amused	2	a Gold's Gym in a mall	guest (founder based in Hong Kong) speaking
+741	52:09	You know what I mean?	Continue:add	Aside:self-talk or meta	direct you	amused	amused	1	You know what I mean	guest (founder based in Hong Kong) speaking
+742	52:09	The ceiling is like 7 ft high.	Continue:example-of	Proof:example	specific number	amused	amused	1	The ceiling is like 7 ft high	guest (founder based in Hong Kong) speaking
+743	52:11	You it's just like it's so bizarre.	Judge:verdict	Aside:joke	-	amused	amused	1	it's so bizarre	guest (founder based in Hong Kong) speaking
+744	52:17	[>>] Yeah.	Agree:confirm	Aside:demo reaction	-	amused	amused	1	Yeah	host or crew, backchannel
+745	52:17	[>>] Wearing bowling shoes [ __ ] doing squats [ __ ] wanting to kill yourself.	Callback:repeats a phrase	Aside:joke	-	amused	amused	2	wanting to kill yourself	host or crew joking (figurative)
+746	52:22	What are you most using AI and stuff for right now?	Pivot:new topic	Setup:context	unanswered question	curious	curious	2	What are you most using AI	Matt Gray (host) asks the guest; no speaker marker in captions
+747	52:24	Any.	Continue:add	Setup:context	-	curious	curious	1	Any	Matt Gray (host)
+748	52:26	[>>] Oh my god dude if I show you how I use it you're going to it's going to blow your mind like.	Answer:closes a question	Re-hook:tease ahead	tease of what's coming	excited	curious	3	it's going to blow your mind	guest (founder based in Hong Kong) speaking
+749	52:32	[>>] I don't think I use.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	I don't think I use	guest (founder based in Hong Kong) speaking, false start
+750	52:35	I think I barely use any software um that I don't build myself anymore.	Continue:explain	Claim:assertion	-	confident	surprised	2	barely use any software um that I don't build myself	guest (founder based in Hong Kong) speaking
+751	52:41	Like I almost just build everything myself.	Escalate:sharper claim	Claim:assertion	-	confident	impressed	2	I almost just build everything myself	guest (founder based in Hong Kong) speaking
+752	52:45	[>>] Right.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Right	Matt Gray (host), backchannel
+753	52:45	[>>] From like my to do list just like my my whole to do app content app.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	my whole to do app content app	guest (founder based in Hong Kong) speaking
+754	52:50	So like this is like the product that I build myself.	Continue:explain	Proof:demo	-	confident	impressed	2	the product that I build myself	guest (founder based in Hong Kong) speaking showing his app
+755	52:52	It's kind of just like a notion board.	Continue:explain	Proof:analogy	named person or brand	matter-of-fact	informed	1	kind of just like a notion board	guest (founder based in Hong Kong) speaking
+756	52:53	So this is a page that I shared within there.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	a page that I shared within there	guest (founder based in Hong Kong) speaking
+757	52:55	I even have like a full-blown like Canva a kind of like Miro board within there.	Continue:add	Solution:feature	named person or brand	excited	impressed	2	full-blown like Canva a kind of like Miro board	guest (founder based in Hong Kong) speaking
+758	53:02	I can share it.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	I can share it	guest (founder based in Hong Kong) speaking
+759	53:02	I can show what it looks like.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	I can show what it looks like	guest (founder based in Hong Kong) speaking
+760	53:04	The team can work in it.	Continue:add	Solution:benefit	rule of three or repetition	matter-of-fact	informed	1	The team can work in it	guest (founder based in Hong Kong) speaking
+761	53:04	It's collaborative.	Continue:add	Solution:feature	-	matter-of-fact	informed	1	It's collaborative	guest (founder based in Hong Kong) speaking
+762	53:08	And it's all just like a like um an app that I just made myself.	Callback:returns to an earlier point	Claim:assertion	-	confident	impressed	2	an app that I just made myself	guest (founder based in Hong Kong) speaking
+763	53:12	And it just fully replaced like how I use Notion in a way where it's yeah.	Escalate:sharper claim	Payoff:conclusion	named person or brand	confident	impressed	2	fully replaced like how I use Notion	guest (founder based in Hong Kong) speaking
+764	53:19	[>>] That's for your content?	Continue:add	Setup:context	-	curious	curious	1	That's for your content?	Matt Gray (host) asks a clarifying question
+765	53:21	[>>] It's for to-do lists, content.	Answer:closes a question	Solution:feature	-	matter-of-fact	informed	1	It's for to-do lists, content	guest (founder based in Hong Kong) speaking
+766	53:24	But I also like I connected my email, connected Slack, connected I built my own MCP for it as well.	Escalate:bigger number	Solution:feature	named person or brand	excited	impressed	2	I built my own MCP for it	guest (founder based in Hong Kong) speaking
+767	53:31	So like usually like one really big thing for me is is I would go on a walk like this and I would spend 2 hours and I would do I I would just talk to AI.	Pivot:zoom in	Proof:personal story	specific number	matter-of-fact	curious	2	I would just talk to AI	guest (founder based in Hong Kong) speaking
+768	53:39	I would just talk to it for hours.	Continue:add	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1	talk to it for hours	guest (founder based in Hong Kong) speaking
+769	53:41	I would dump everything that's on my mind.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	dump everything that's on my mind	guest (founder based in Hong Kong) speaking
+770	53:43	It already has a lot of context.	Continue:explain	Proof:personal story	-	matter-of-fact	informed	1	It already has a lot of context	guest (founder based in Hong Kong) speaking
+771	53:45	And then I ask it to just you know to just give me MD files for each topic.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	MD files for each topic	guest (founder based in Hong Kong) speaking
+772	53:53	And you know then I would double tap and ask him like okay how can we turn this into actionables, whatever.	Continue:add	Proof:personal story	-	matter-of-fact	informed	1	turn this into actionables	guest (founder based in Hong Kong) speaking
+773	53:58	How can we delegate this?	Continue:add	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1	How can we delegate this	guest (founder based in Hong Kong) speaking
+774	53:59	How can we prepare this for everyone?	Continue:add	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1	prepare this for everyone	guest (founder based in Hong Kong) speaking
+775	54:01	And then dude I just feed it into a system and it just it does like half my work.	Answer:delivers a promise	Payoff:conclusion	specific number	excited	impressed	3	it does like half my work	guest (founder based in Hong Kong) speaking
+776	54:05	It is it is yeah.	Agree:confirm	Aside:self-talk or meta	-	amused	informed	1	It is it is yeah	guest (founder based in Hong Kong) speaking
+777	54:10	Hey Rob.	Pivot:digression	Aside:tangent	named person or brand	amused	surprised	1	Hey Rob	interruption: G greets a passer-by (speaker unclear)
+778	54:12	Oh [ __ ] Hey dude.	Continue:add	Aside:tangent	-	excited	amused	1	Oh [ __ ] Hey dude	passer-by encounter, speaker unclear
+779	54:12	How you doing?	Continue:add	Aside:tangent	-	excited	amused	1	How you doing	passer-by encounter, speaker unclear
+780	54:12	Hey Daniel, good to see you.	Continue:add	Aside:tangent	named person or brand	excited	amused	1	Hey Daniel, good to see you	passer-by encounter, speaker unclear
+781	54:17	Hey how you doing man?	Continue:add	Aside:tangent	-	excited	informed	1	Hey how you doing man	passer-by encounter, speaker unclear
+782	54:19	Yeah yeah it's been good.	Answer:closes a question	Aside:tangent	-	matter-of-fact	informed	1	it's been good	passer-by encounter, speaker unclear
+783	54:19	It's been good.	Continue:add	Aside:tangent	rule of three or repetition	matter-of-fact	informed	1	It's been good	passer-by encounter, speaker unclear
+784	54:21	Yeah.	Continue:add	Aside:tangent	-	matter-of-fact	informed	1	Yeah	passer-by encounter, speaker unclear
+785	54:23	He runs David Beckham's company.	Continue:explain	Setup:credential	named person or brand	excited	impressed	2	He runs David Beckham's company	guest (founder based in Hong Kong) speaking explains who the passer-by is
+786	54:26	[>>] Ah oh nice.	Judge:praise	Aside:demo reaction	-	awed	impressed	1	Ah oh nice	Matt Gray (host) reacts
+787	54:26	Yeah yeah he I've been in touch with him.	Continue:add	Setup:context	-	matter-of-fact	informed	1	I've been in touch with him	guest (founder based in Hong Kong) speaking
+788	54:29	He's been trying to grab coffee with uh	Continue:add	Setup:context	-	matter-of-fact	informed	1	trying to grab coffee	guest (founder based in Hong Kong) speaking
+789	54:31	[>>] Yeah yeah.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah yeah	Matt Gray (host), backchannel
+790	54:31	I can introduce you guys.	Continue:add	Connect:care or values	-	sincere	informed	1	I can introduce you guys	guest (founder based in Hong Kong) speaking
+791	54:33	[>>] Yeah yeah I think I think I already gave him my number actually.	Agree:yes-and	Setup:context	-	matter-of-fact	informed	1	I already gave him my number	Matt Gray (host), likely
+792	54:34	Yeah.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah	backchannel, speaker unclear
+793	54:34	Um but yeah anyway what I was saying was like simple example is like when we quote our customers you have pricing that needs to be checked.	Pivot:back to main topic	Problem:obstacle	-	calm teacher	informed	2	anyway what I was saying	guest (founder based in Hong Kong) speaking
+794	54:47	So we have our own APIs where we pull our pricing and we know what's possible.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	we have our own APIs	guest (founder based in Hong Kong) speaking
+795	54:52	So I told the team I was like guys here's the API keys.	Continue:add	Proof:personal story	-	confident	informed	1	here's the API keys	guest (founder based in Hong Kong) speaking
+796	54:54	Just go and build something that allows you to do what you do in now 10 times faster.	Continue:add	Proof:personal story	superlative	confident	impressed	2	10 times faster	guest (founder based in Hong Kong) speaking
+797	55:00	Like like just figure it out.	Continue:add	Proof:personal story	-	confident	informed	1	just figure it out	guest (founder based in Hong Kong) speaking
+798	55:03	You know come and pitch me and show me.	Continue:add	Proof:personal story	-	confident	informed	1	come and pitch me and show me	guest (founder based in Hong Kong) speaking
+799	55:05	You know and then like the like there were like three people that built something.	Continue:add	Proof:personal story	specific number	matter-of-fact	curious	1	three people that built something	guest (founder based in Hong Kong) speaking
+800	55:09	And you'll see the biggest risk with being able to build anything nowadays or giving anyone freedom to build stuff is that they over over engineer things.	Pivot:zoom out	Claim:generalization	superlative	confident	curious	2	they over over engineer things	guest (founder based in Hong Kong) speaking
+801	55:20	Because just because you can doesn't mean you should.	Continue:explain	Claim:rule	short punch line after a long one	confident	informed	2	just because you can doesn't mean you should	guest (founder based in Hong Kong) speaking
+802a	55:24	So then, like, what happens is, you know, I then coach the team a lot on how to build product, and I'm like, "Just, you know, keep it bare bones, keep it simple."	Continue:add	Teach:tip	-	calm teacher	informed	2	keep it bare bones, keep it simple	guest (founder based in Hong Kong) speaking; split at the sentence break
+802b	55:24	And then we build this like really meaningful, um, simple product that the team now uses to quote our customers, where it's great you know, you just upload a customer's website, it pulls all the data, it estimates the weight, um, you can upload it if you have it, uh, just does 99% automatically, and then you just like kind of drag and drop where the volume is is highest and, boom, spits out a customer quote, um, to try and match their pricing or beat their pricing.	Continue:example-of	Proof:case study	specific number	excited	impressed	2	just does 99% automatically	guest (founder based in Hong Kong) speaking
+803	56:01	Um you know and it's it's just like one person just becomes the equivalent of five people with just such a simple change.	Judge:verdict	Payoff:lesson	specific number	confident	impressed	3	one person just becomes the equivalent of five people	guest (founder based in Hong Kong) speaking
+804	56:10	[>>] Yeah.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah	-
+805	56:11	I saw like a there's like a quote from I think it was like Bill Gates yeah it was Bill Gates like in like the 80s I think or something and he's just kind of like you know after this whole wave like software will end up becoming like the ultimate form of content.	Pivot:zoom out	Proof:authority or quote	named person or brand	curious	curious	2	software will end up becoming like the ultimate form of content	-
+806	56:25	[>>] Wow.	Judge:praise	Aside:demo reaction	-	awed	impressed	1	Wow	guest (founder based in Hong Kong) speaking reacts
+807	56:26	[>>] And cuz, if you think about a lot of what we're building and all that, like say this conference you have going and that video that you made where you built that product, people will go and consume the video for 15 minutes,	Continue:explain	Proof:example	specific number	calm teacher	curious	2	consume the video for 15 minutes	likely Matt Gray (host) resuming
+808	56:36	but then they're on the product and bookmarking that and checking it every three months.	Continue:add	Contrast:expectation vs reality	specific number	calm teacher	curious	2	checking it every three months	-
+809	56:43	So they maybe end up spending say 30 minutes over the next six months on the product but 15 minutes on the video.	Escalate:bigger number	Proof:number	specific number	confident	surprised	2	30 minutes ... but 15 minutes on the video	-
+810	56:50	And so like the the software because it's so easy to spin up now	Continue:explain	Claim:generalization	-	confident	informed	1	so easy to spin up now	-
+811	56:53	[>>] Yeah.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah	guest (founder based in Hong Kong) speaking, backchannel
+812	56:54	[>>] is like the content you know in a way, right?	Continue:add	Claim:assertion	-	confident	surprised	2	is like the content	completes the sentence from line 810
+813	56:56	Like as an example you know you can create a given video say on personal branding let's say	Continue:example-of	Proof:example	-	calm teacher	informed	1	a given video say on personal branding	-
+814	57:04	[>>] Mm.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Mm	guest (founder based in Hong Kong) speaking, backchannel
+815	57:04	[>>] but then go spin up a product that allows people to in that like from that video go and define their own brand guidelines and everything, right?	Continue:example-of	Proof:example	-	excited	curious	2	go spin up a product	-
+816	57:10	Well, so they watch that video,	Continue:add	Proof:example	-	calm teacher	informed	1	they watch that video	-
+817	57:12	but they end up using that product as a piece of content in a way and engaging with that way more than even the the content in the first place itself, you know?	Reverse:twist	Contrast:expectation vs reality	-	confident	surprised	2	engaging with that way more	-
+818	57:20	So as it just becomes so much easier to build the [ __ ] and spin up these little micro products.	Continue:explain	Claim:generalization	-	confident	informed	1	spin up these little micro products	-
+819	57:26	In a sense, it is like a form of content in its own way.	Callback:repeats a phrase	Payoff:conclusion	rule of three or repetition	confident	informed	2	a form of content in its own way	-
+820	57:29	[>>] Yeah.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah	guest (founder based in Hong Kong) speaking, backchannel
+821	57:30	[>>] I think we could be doing a lot more though.	Pivot:new topic	Claim:assertion	-	confident	curious	2	we could be doing a lot more	Matt Gray (host) or a team member; refers to filming in LA
+822	57:31	I was watching some [ __ ] the other day in terms of just, I mean just yesterday just like what we could be doing with editing and stuff.	Continue:explain	Setup:context	-	curious	informed	1	what we could be doing with editing	same speaker as 821
+823a	57:37	Like, like, I think I think there's no reason why, like say when we're doing these things in LA or wherever, that we just like, like marrying like how we're filming stuff and the kind of cuts we need to nail a certain format, and then just knowing like, "Okay, then we upload that to a certain..."	Continue:explain	Claim:assertion	-	curious	informed	1	the kind of cuts we need to nail a certain format	same speaker as 821; split at the sentence break
+823b	57:37	Like, okay, the vlog format, let's say, has a certain way we always edit it.	Continue:example-of	Proof:example	-	matter-of-fact	informed	1	the vlog format ... always edit it	same speaker as 821
+824	57:57	It's got like you're saying like montage to then entertainment to then montage to then education to then final moment to montage, let's say it like more or less follows like a general format.	Continue:explain	Teach:framework name	rule of three or repetition	calm teacher	curious	2	montage to then entertainment to then montage	same speaker as 821
+825	58:08	So then just making sure then that the editing knows how to like how to create a montage, how to do the editing bit, like knows that.	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	knows how to create a montage	same speaker as 821
+826	58:15	[>>] I mean it comes also down to at least for how I look at that is like if you have 10 editors now, it's like for me it is like how can I have one editor with 10 the same output as 10 people.	Agree:yes-and	Contrast:old way vs new way	specific number	confident	impressed	2	one editor with 10 the same output	guest (founder based in Hong Kong) speaking
+827	58:25	So like what happens then is this like if they can then multiply their output and you you keep the best one because the only thing that AI doesn't have and can't replace is taste.	Escalate:sharper claim	Claim:assertion	superlative	confident	validated	3	AI doesn't have and can't replace is taste	guest (founder based in Hong Kong) speaking
+828	58:41	Only thing.	Continue:add	Claim:assertion	short punch line after a long one; rule of three or repetition	confident	validated	2	Only thing	guest (founder based in Hong Kong) speaking
+829	58:41	So like if you could find the best person with taste, give them the tools to have so much output.	Continue:explain	Teach:tip	-	confident	motivated	2	give them the tools to have so much output	guest (founder based in Hong Kong) speaking
+830	58:46	I mean look, I think companies simply just go as far as their founder is committed to.	Pivot:zoom out	Claim:generalization	-	confident	informed	2	as far as their founder is committed to	guest (founder based in Hong Kong) speaking
+831	58:53	I feel like a company really dies when the founder's lights go off.	Escalate:sharper claim	Claim:assertion	-	sincere	called out	2	a company really dies when the founder's lights go off	guest (founder based in Hong Kong) speaking
+832	58:58	I think I think I really I I really think that that is the only reason why companies succeed, not because of um there's there's a few really important elements I think.	Continue:explain	Claim:assertion	-	sincere	curious	1	the only reason why companies succeed	guest (founder based in Hong Kong) speaking
+833	59:12	The only thing that can that actually I think the most important thing, I'm going to take that back.	Disagree:correct	Aside:self-talk or meta	-	humble	curious	2	I'm going to take that back	guest (founder based in Hong Kong) speaking
+834	59:18	I think the most important thing is timing.	Reverse:reveal	Claim:assertion	superlative	confident	surprised	3	the most important thing is timing	guest (founder based in Hong Kong) speaking
+835	59:21	You can build the right product at the wrong time and it won't work.	Continue:explain	Claim:rule	-	confident	informed	2	the right product at the wrong time	guest (founder based in Hong Kong) speaking
+836	59:25	So like no matter how dedicated you are, no matter how much time, effort, energy you put into building this thing, if the timing's wrong, you are going to not succeed.	Escalate:raise stakes	Stakes:fear	rule of three or repetition	confident	anxious or FOMO	2	if the timing's wrong, you are going to not succeed	guest (founder based in Hong Kong) speaking
+837	59:34	But if the timing's right and you do apply this mindset, then I think, you know, like you can build some of the largest companies that, you know, this this this world will have seen,	Reverse:twist	Stakes:gain	superlative	confident	hopeful	2	some of the largest companies	guest (founder based in Hong Kong) speaking
+838	59:45	but	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	but	guest (founder based in Hong Kong) speaking; trailing word cut off by next speaker
+839	59:46	[>>] I always say I think it's like a for me like a toss up between like talent as a team and the market.	Disagree:correct	Claim:assertion	-	confident	curious	2	a toss up between like talent as a team and the market	likely Matt Gray (host)
+840	59:52	You know, like the market's like the waves.	Continue:explain	Proof:analogy	-	calm teacher	informed	1	the market's like the waves	-
+841	59:55	And if there's no good market, there's no waves, you ain't surfing.	Continue:explain	Proof:analogy	-	confident	informed	2	you ain't surfing	-
+842	59:57	You know, whereas a great market even if you're a decent surfer, you'll catch a couple waves.	Continue:add	Proof:analogy	-	calm teacher	informed	1	you'll catch a couple waves	-
+843	1:00:01	You know,	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	You know	filler fragment
+844	1:00:01	but then on the talent side, it's like you look at Instagram creating bourbon, let's say.	Pivot:zoom in	Proof:case study	named person or brand	calm teacher	curious	2	Instagram creating bourbon	-
+845	1:00:07	There's no product market fit there.	Continue:explain	Proof:case study	-	matter-of-fact	informed	1	There's no product market fit	-
+846	1:00:09	There isn't a market,	Continue:add	Proof:case study	-	matter-of-fact	informed	1	There isn't a market	-
+847	1:00:09	but they know and they're able to see that, oh, this whole photo thing, there's a market for that.	Reverse:twist	Proof:case study	-	confident	surprised	2	there's a market for that	-
+848	1:00:13	And so the right talent can actually just go and pivot a business	Judge:verdict	Payoff:lesson	-	confident	motivated	2	the right talent can actually just go and pivot	-
+849	1:00:17	[>>] Yeah.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah	guest (founder based in Hong Kong) speaking, backchannel
+850	1:00:17	Yeah.	Continue:add	Aside:demo reaction	rule of three or repetition	matter-of-fact	informed	1	Yeah	guest (founder based in Hong Kong) speaking, backchannel
+851	1:00:17	[>>] to the right market, right, and find it, you know?	Continue:add	Payoff:lesson	-	confident	informed	1	to the right market	completes line 848
+852	1:00:20	[>>] Yeah, yeah.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah, yeah	guest (founder based in Hong Kong) speaking
+853	1:00:20	I think it was right earlier.	Callback:returns to an earlier point	Claim:assertion	-	confident	informed	1	I think it was right earlier	guest (founder based in Hong Kong) speaking; caption unclear, may be a mis-captioned name
+854	1:00:23	Uh I remember someone having a conversation with him uh and they told me and they asked him was like, you know, what's your like one piece of advice you could give?	Continue:example-of	Proof:authority or quote	open loop	curious	curious	2	what's your like one piece of advice	guest (founder based in Hong Kong) speaking
+855	1:00:33	Uh this was like a private setting.	Continue:add	Setup:context	-	matter-of-fact	curious	1	a private setting	guest (founder based in Hong Kong) speaking
+856	1:00:35	And he was like timing.	Answer:closes a question	Proof:authority or quote	short punch line after a long one	confident	validated	3	And he was like timing	guest (founder based in Hong Kong) speaking
+857	1:00:39	It's like nothing matters.	Escalate:sharper claim	Proof:authority or quote	-	confident	surprised	2	nothing matters	guest (founder based in Hong Kong) speaking
+858	1:00:39	He's like it is solely timing.	Callback:repeats a phrase	Proof:authority or quote	rule of three or repetition	confident	validated	2	it is solely timing	guest (founder based in Hong Kong) speaking
+859	1:00:44	You just need to be doing the right thing at the right time.	Continue:explain	Payoff:lesson	-	calm teacher	informed	2	the right thing at the right time	guest (founder based in Hong Kong) speaking
+860	1:00:47	And I think like the way I look at it, there's two elements of it.	Pivot:zoom in	Teach:framework name	specific number	calm teacher	curious	2	there's two elements of it	guest (founder based in Hong Kong) speaking
+861	1:00:50	It's like I feel like that side where we're talking about is like the distribution side, the creative side and like all of that, I feel like that is almost going to be rather	Continue:explain	Claim:prediction	-	confident	curious	1	the distribution side, the creative side	guest (founder based in Hong Kong) speaking
+862	1:01:02	[>>] Monetized?	Continue:add	Aside:self-talk or meta	-	curious	curious	1	Monetized?	other speaker (likely Matt Gray) offers a word
+863	1:01:03	[>>] quick.	Disagree:correct	Claim:prediction	short punch line after a long one	confident	informed	1	quick	guest (founder based in Hong Kong) speaking finishes line 861
+864	1:01:03	It's going to just be a given, right?	Escalate:sharper claim	Claim:prediction	-	confident	informed	2	It's going to just be a given	guest (founder based in Hong Kong) speaking
+865	1:01:06	It's like, you know?	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	It's like, you know	guest (founder based in Hong Kong) speaking
+866	1:01:06	So then there's there's two sides of it, right?	Callback:returns to an earlier point	Teach:framework name	specific number	calm teacher	informed	1	there's two sides of it	guest (founder based in Hong Kong) speaking
+867	1:01:10	It's like you've got the the the the way of distributing and how easy it will become to do that.	Continue:explain	Claim:prediction	-	calm teacher	informed	1	how easy it will become	guest (founder based in Hong Kong) speaking
+868	1:01:15	And then the other side of the coin is, I think as a founder, you have to you know, like anyone who comes to me and asks me is like I want to start a personal brand.	Pivot:zoom in	Viewer voice:reads a viewer question	-	calm teacher	called out	2	I want to start a personal brand	guest (founder based in Hong Kong) speaking
+869	1:01:32	Who are you?	Doubt:rhetorical really?	Setup:rhetorical question	direct you; unanswered question	defiant	called out	3	Who are you?	guest (founder based in Hong Kong) speaking
+870	1:01:32	You know what I mean?	Continue:add	Aside:self-talk or meta	direct you	defiant	called out	1	You know what I mean	guest (founder based in Hong Kong) speaking
+871	1:01:32	Like like tell me.	Continue:add	Setup:rhetorical question	direct you	defiant	called out	2	tell me	guest (founder based in Hong Kong) speaking
+872	1:01:33	Like what significant thing have you done?	Escalate:sharper claim	Setup:rhetorical question	direct you; rule of three or repetition	defiant	called out	3	what significant thing have you done	guest (founder based in Hong Kong) speaking
+873	1:01:35	What do you know exceptionally well?	Continue:add	Setup:rhetorical question	direct you; rule of three or repetition	defiant	called out	2	What do you know exceptionally well	guest (founder based in Hong Kong) speaking
+874	1:01:40	You know?	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	You know	guest (founder based in Hong Kong) speaking
+875	1:01:40	Like what have you actually to contribute to the world, right?	Escalate:raise stakes	Setup:rhetorical question	direct you	defiant	called out	3	what have you actually to contribute to the world	guest (founder based in Hong Kong) speaking
+876	1:01:43	And I think that's the other side of the coin.	Callback:returns to an earlier point	Payoff:conclusion	-	calm teacher	informed	1	that's the other side of the coin	guest (founder based in Hong Kong) speaking
+877	1:01:46	It's like I think as founders, we have to be constantly innovating, challenging ourselves, growing, learning, doing hard stuff to actually be someone worth having a brand.	Continue:explain	Claim:rule	rule of three or repetition	sincere	motivated	3	to actually be someone worth having a brand	guest (founder based in Hong Kong) speaking
+878	1:02:00	Because if if distributing if that bar becomes, you know, and I don't think it's there yet, right?	Continue:explain	Claim:hypothetical	-	calm teacher	curious	1	I don't think it's there yet	guest (founder based in Hong Kong) speaking
+879	1:02:05	But like assume that if we were to even if we were to spend all weekend together and we would we would build like the [ __ ] unbelievable blueprint plus engine to distribute at scale.	Continue:explain	Claim:hypothetical	superlative	excited	curious	2	unbelievable blueprint plus engine to distribute at scale	guest (founder based in Hong Kong) speaking
+880	1:02:20	Top top top notch quality.	Escalate:sharper claim	Claim:hypothetical	rule of three or repetition	excited	impressed	2	Top top top notch quality	guest (founder based in Hong Kong) speaking
+881	1:02:20	Plug in your brand guide files.	Continue:add	Claim:hypothetical	direct you	excited	informed	1	Plug in your brand guide files	guest (founder based in Hong Kong) speaking
+882	1:02:24	Give it animations, give everything.	Continue:add	Claim:hypothetical	rule of three or repetition	excited	impressed	1	Give it animations, give everything	guest (founder based in Hong Kong) speaking
+883	1:02:27	Chop it up and like within an hour you could have a world-class video.	Escalate:bigger number	Claim:hypothetical	specific number; superlative	excited	impressed	2	within an hour you could have a world-class video	guest (founder based in Hong Kong) speaking
+884	1:02:29	What becomes the differentiator if if we were to give this to a thousand people?	Reverse:twist	Setup:rhetorical question	unanswered question; specific number	curious	curious	3	What becomes the differentiator	guest (founder based in Hong Kong) speaking
+885	1:02:35	[>>] Yeah, I think for me like one example of it is like access.	Answer:closes a question	Claim:assertion	-	confident	curious	2	like access	other speaker answers, likely Matt Gray (host) or a team member
+886	1:02:38	Like we're in LA and we're chopping it up with like Neil Patel one day and then you're with Brad Adkins another day and you're with the Whisper Flow person Adkins no he's	Continue:example-of	Proof:example	named person or brand	excited	impressed	2	chopping it up with like Neil Patel	same speaker as 885
+887	1:02:44	[>>] It's because of you.	Disagree:correct	Claim:assertion	direct you	sincere	validated	2	It's because of you	guest (founder based in Hong Kong) speaking credits the host
+888	1:02:44	Because like you are the person with that network.	Continue:explain	Claim:assertion	direct you	sincere	validated	2	you are the person with that network	guest (founder based in Hong Kong) speaking
+889	1:02:48	[>>] and you're getting in these rooms.	Continue:add	Proof:example	-	matter-of-fact	informed	1	you're getting in these rooms	speaker of 885 resumes
+890	1:02:48	So there's all these settings you could film something, put it out,	Continue:add	Claim:assertion	-	matter-of-fact	informed	1	film something, put it out	speaker of 885
+891	1:02:51	but you're in the rooms with these guys and people are like, well, that's actually	Continue:add	Contrast:them vs us	-	confident	impressed	2	you're in the rooms with these guys	speaker of 885
+892	1:02:55	[>>] Yeah, yeah, for sure. [clears throat]	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah, yeah, for sure	guest (founder based in Hong Kong) speaking
+893	1:02:56	[>>] And those people have their own distributions here also.	Continue:add	Claim:assertion	-	confident	informed	1	have their own distributions	speaker of 885
+894	1:02:57	You're getting your distribution and they're sharing it with their [ __ ] So you're you're going to you're going to crush people that are just going in a solo and filming just basic ass [ __ ]	Escalate:sharper claim	Contrast:them vs us	-	confident	motivated	3	you're going to crush people	speaker of 885
+895	1:03:06	[>>] 100% but like the point that I'm trying to make is that you end up in those rooms with those people because of you.	Reverse:twist	Contrast:reframe	superlative; direct you	confident	validated	3	because of you	guest (founder based in Hong Kong) speaking; concedes 100% then reframes, tagged by the reframe
+896	1:03:12	You know what I mean?	Continue:add	Aside:self-talk or meta	direct you	matter-of-fact	informed	1	You know what I mean	guest (founder based in Hong Kong) speaking
+897	1:03:12	Like it is you who continuously invest in themselves, becomes who they are to also get that leverage.	Continue:explain	Claim:assertion	-	sincere	motivated	2	continuously invest in themselves	guest (founder based in Hong Kong) speaking
+898	1:03:19	So it really just is this endless kind of cycle of becoming better yourself, attracting even, you know, better people.	Escalate:sharper claim	Claim:generalization	-	sincere	motivated	2	endless kind of cycle of becoming better yourself	guest (founder based in Hong Kong) speaking
+899	1:03:27	Um and that I think is also just like a very simple black and white leverage, right?	Judge:verdict	Payoff:conclusion	-	confident	informed	2	very simple black and white leverage	guest (founder based in Hong Kong) speaking
+900	1:03:36	And like a never ending uh and also like even in the the conversation we had earlier where we touched on a little bit of like, you know, say emotional, physical, and spiritual side.	Callback:returns to an earlier point	Setup:context	rule of three or repetition	sincere	informed	1	emotional, physical, and spiritual side	guest (founder based in Hong Kong) speaking
+901	1:03:44	It's like how can I be a good person?	Continue:explain	Connect:care or values	-	sincere	moved	2	How can I be a good person	guest (founder based in Hong Kong) speaking
+902	1:03:46	How can I be a uh a meaningful friend, a meaningful partner, a meaningful business partner within those relationships?	Continue:add	Connect:care or values	rule of three or repetition	sincere	moved	2	a meaningful friend, a meaningful partner	guest (founder based in Hong Kong) speaking
+903	1:03:53	Because again, like it's it's mutual, you know, like uh leverage which is which is yeah fascinating.	Judge:verdict	Payoff:lesson	-	sincere	moved	2	it's mutual	guest (founder based in Hong Kong) speaking
+904	1:04:06	[>>] Okay.	Pivot:new topic	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	scene change: host meets an older man on the street
+905	1:04:07	Tell me what are you doing in Hong Kong?	Continue:add	Setup:context	-	curious	curious	1	what are you doing in Hong Kong	likely Matt Gray (host) asking the older man
+906	1:04:11	[>>] I uh I live in Hong Kong.	Answer:closes a question	Setup:context	-	matter-of-fact	informed	1	I live in Hong Kong	older man on the street
+907	1:04:11	I've been here for 10 years.	Continue:add	Setup:context	specific number	matter-of-fact	informed	1	here for 10 years	older man
+908	1:04:14	[>>] Now what are you doing?	Continue:add	Aside:tangent	-	curious	amused	1	Now what are you doing	likely the older man asking about the filming
+909	1:04:16	[>>] Ah.	Continue:add	Aside:tangent	-	amused	amused	1	Ah	host
+910	1:04:17	This is just evidence so you behave yourself.	Answer:closes a question	Aside:joke	-	amused	amused	2	This is just evidence so you behave yourself	host joking
+911	1:04:20	We weren't sure.	Continue:add	Aside:joke	-	amused	amused	1	We weren't sure	host
+912	1:04:20	We figured if we weren't filming you might kill us.	Escalate:sharper claim	Aside:joke	-	amused	amused	2	you might kill us	host
+913	1:04:21	So like in this way there's evidence.	Callback:repeats a phrase	Aside:joke	-	amused	amused	1	there's evidence	host
+914	1:04:23	If you [ __ ] around it's on camera.	Continue:add	Aside:joke	direct you	amused	amused	1	it's on camera	host
+915	1:04:26	[>>] Yes.	Agree:confirm	Aside:joke	-	amused	amused	1	Yes	older man
+916	1:04:31	[>>] Yeah.	Agree:confirm	Aside:joke	-	amused	amused	1	Yeah	speaker unclear
+917	1:04:31	So let's just get there.	Pivot:new topic	Setup:context	-	amused	curious	1	let's just get there	host, likely
+918	1:04:31	No surprises.	Continue:add	Aside:joke	-	amused	amused	1	No surprises	host, likely
+919	1:04:33	How How old are you?	Pivot:zoom in	Setup:context	unanswered question; delayed reveal	curious	curious	2	How old are you	host asks the older man
+920	1:04:37	[>>] You guess.	Continue:add	Setup:context	participation	amused	curious	2	You guess	older man
+921	1:04:39	[>>] Huh?	Continue:add	Aside:self-talk or meta	-	curious	curious	1	Huh	host
+922	1:04:40	[>>] 21	Continue:add	Aside:joke	specific number	amused	amused	2	21	joking guess, speaker unclear
+923	1:04:41	[>>] 48	Continue:add	Setup:scene	specific number; delayed reveal	curious	curious	1	48	guess, speaker unclear
+924	1:04:42	[>>] No.	Disagree:correct	Setup:scene	delayed reveal	amused	curious	1	No	older man
+925	1:04:43	[>>] 50	Escalate:bigger number	Setup:scene	specific number	curious	curious	1	50	guess, speaker unclear
+926	1:04:45	[>>] I expect them.	Continue:add	Aside:self-talk or meta	-	amused	confused	1	I expect them	older man; caption unclear
+927	1:04:46	[>>] Really?	Doubt:disbelief	Aside:demo reaction	-	curious	curious	1	Really	speaker unclear
+928	1:04:48	60 60 70	Escalate:bigger number	Setup:scene	specific number; delayed reveal	curious	curious	2	60 60 70	guesses, speaker unclear
+929	1:04:53	[>>] 73	Answer:closes a question	Payoff:reveal	specific number	matter-of-fact	surprised	3	73	older man reveals his age
+930	1:04:54	[>>] Whoa.	Judge:praise	Aside:demo reaction	-	awed	surprised	2	Whoa	host or crew reacts
+931	1:04:54	[>>] Wow.	Continue:add	Aside:demo reaction	rule of three or repetition	awed	surprised	2	Wow	host or crew reacts
+932	1:04:55	[>>] Wow.	Continue:add	Aside:demo reaction	rule of three or repetition	awed	surprised	2	Wow	host or crew reacts
+933	1:04:56	[>>] Yeah.	Agree:confirm	Aside:demo reaction	-	amused	amused	1	Yeah	older man
+934	1:04:57	[>>] Man, you got like the energy of a 19 year old.	Judge:praise	Payoff:conclusion	specific number	awed	amused	2	the energy of a 19 year old	host, likely
+935	1:05:01	And the attitude of an 18 year old.	Escalate:sharper claim	Payoff:conclusion	specific number; rule of three or repetition	amused	amused	2	the attitude of an 18 year old	host, likely
+936	1:05:07	[>>] Yeah.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah	guest (founder based in Hong Kong) speaking, back with the guest after the encounter
+937	1:05:07	And and I feel like especially like the Chinese wealth is very hidden which is really crazy.	Pivot:zoom out	Claim:generalization	-	awed	surprised	2	the Chinese wealth is very hidden	guest (founder based in Hong Kong) speaking
+938	1:05:12	Like you could It's usually like the second or third generation that really goes all out and you know, drives around with a driver in uh full Rolls Colin, and you know, spends like 500k on a Sunday.	Continue:example-of	Proof:example	specific number; named person or brand	amused	surprised	2	spends like 500k on a Sunday	guest (founder based in Hong Kong) speaking
+939	1:05:26	Um like that there's usually like the second or third generation of the kids of the wealthy.	Callback:repeats a phrase	Proof:example	rule of three or repetition	matter-of-fact	informed	1	second or third generation	guest (founder based in Hong Kong) speaking
+940	1:05:31	[>>] Right.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Right	Matt Gray (host), backchannel
+941	1:05:31	[>>] Um which is I mean interesting in itself,	Judge:verdict	Aside:self-talk or meta	-	matter-of-fact	informed	1	interesting in itself	guest (founder based in Hong Kong) speaking
+942	1:05:35	but um the the the the amount of like wealthy Chinese that just walk around and you would That was like the other restaurant kind of type that I was going to tell you.	Pivot:back to main topic	Setup:context	-	matter-of-fact	curious	1	wealthy Chinese that just walk around	guest (founder based in Hong Kong) speaking
+943	1:05:44	There's also like restaurants where you can spend like five bucks and you have the best meal ever.	Continue:example-of	Proof:example	specific number; superlative	excited	wanting	2	five bucks and you have the best meal ever	guest (founder based in Hong Kong) speaking
+944	1:05:49	[>>] Yeah.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	Yeah	Matt Gray (host), backchannel
+945	1:05:49	[>>] So like the contrast is just really big.	Judge:verdict	Contrast:expectation vs reality	-	awed	informed	1	the contrast is just really big	guest (founder based in Hong Kong) speaking
+946	1:05:51	But in those restaurants you'll find uh I'll I'll take you to one of the food courts.	Continue:add	Setup:scene	-	excited	curious	1	I'll take you to one of the food courts	guest (founder based in Hong Kong) speaking
+947	1:05:55	It's one of my favorite places, super local in Shanghai.	Continue:explain	Setup:scene	named person or brand	excited	wanting	1	super local in Shanghai	guest (founder based in Hong Kong) speaking
+948	1:05:57	And dude like there could be You could quite literally be sitting next to a billionaire and you wouldn't know.	Reverse:reveal	Claim:assertion	direct you	awed	surprised	3	sitting next to a billionaire and you wouldn't know	guest (founder based in Hong Kong) speaking
+949	1:06:03	Like like you dude you would almost like you know you	Continue:add	Claim:assertion	-	amused	amused	1	you would almost	guest (founder based in Hong Kong) speaking; trails off
+950	1:06:10	[>>] Think it's a homeless guy.	Escalate:sharper claim	Aside:joke	-	amused	amused	2	Think it's a homeless guy	Matt Gray (host) finishes the sentence
+951	1:06:11	[>>] Yeah yeah like they really they really walk around on flip flops, you know.	Agree:yes-and	Proof:example	-	amused	surprised	2	walk around on flip flops	guest (founder based in Hong Kong) speaking
+952	1:06:15	Every now and then like one of them misses a tooth or something.	Escalate:sharper claim	Proof:example	-	amused	amused	2	misses a tooth	guest (founder based in Hong Kong) speaking
+953	1:06:16	It's just like they were you know like 10 figures.	Reverse:reveal	Proof:example	specific number	awed	surprised	2	like 10 figures	guest (founder based in Hong Kong) speaking
+954	1:06:24	Okay.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Okay	guest (founder based in Hong Kong) speaking
+955	1:06:28	Yeah.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Yeah	guest (founder based in Hong Kong) speaking
+956	1:06:29	Oh yeah it's uh it's it's special.	Judge:verdict	Payoff:conclusion	-	sincere	informed	1	it's special	guest (founder based in Hong Kong) speaking
+957	1:06:32	I feel like the the the amount of like wealth here and how grounded they are I think is uh yeah it's it's it's it's it's really crazy.	Callback:returns to an earlier point	Payoff:lesson	-	awed	impressed	2	how grounded they are	guest (founder based in Hong Kong) speaking
+958	1:06:47	[>>] There you go.	Pivot:new topic	Aside:tangent	-	matter-of-fact	informed	1	There you go	wrap-up of the meeting, speaker unclear
+959	1:06:49	[>>] Thank you guys.	Continue:add	Connect:gratitude	-	sincere	informed	1	Thank you guys	speaker unclear
+960	1:06:49	[>>] yeah yeah thank you very much.	Continue:add	Connect:gratitude	rule of three or repetition	sincere	informed	1	thank you very much	speaker unclear
+961	1:06:50	[>>] you both.	Continue:add	Connect:gratitude	-	sincere	informed	1	you both	speaker unclear
+962	1:06:51	[>>] Yeah what's up?	Continue:add	Connect:sign-off	-	amused	informed	1	what's up	speaker unclear
+963	1:06:52	[>>] I'll talk to you guys later.	Continue:add	Connect:sign-off	-	sincere	informed	1	I'll talk to you guys later	guest (founder based in Hong Kong) speaking, likely
+964	1:06:52	If you want to swing by the office let me know.	Continue:add	Connect:care or values	-	sincere	informed	1	swing by the office	guest (founder based in Hong Kong) speaking, likely
+965	1:06:54	[>>] Yeah. thanks Appreciate you.	Continue:add	Connect:gratitude	-	sincere	informed	1	Appreciate you	Matt Gray (host), likely
+966	1:06:55	[>>] See you.	Continue:add	Connect:sign-off	-	sincere	informed	1	See you	speaker unclear
+967	1:06:55	Ciao.	Continue:add	Connect:sign-off	-	sincere	informed	1	Ciao	speaker unclear
+968	1:06:56	[>>] Peace.	Continue:add	Connect:sign-off	-	sincere	informed	1	Peace	speaker unclear
