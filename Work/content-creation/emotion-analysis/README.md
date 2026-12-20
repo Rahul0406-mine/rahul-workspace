@@ -22,7 +22,7 @@
 - Found: 36 shorts (Greg Isenberg 16, Nate Herk 13, Nick Saraev 5, Harry Long 2) and 27 long videos (NetworkChuck 7, AI LABS 7, Andres Vidoza 5, Jordan Pulmano 4, Tim Yakubson 4). All 63 read and tagged: 9,667 lines (501 short, 9,166 long).
 - Source text: the transcripts in the content backup (.backup/content/20261220-0216, references zip, checksums verified), because the transcripts themselves are not tracked in git.
 - Every tagged file was checked by script against its transcript: every line present, text unchanged, only v1 tags used.
-- Not included: the 11 personal-brand course transcripts under Work/content-creation/brand-library/ (courses, not creator scripts in the reference set).
+- Personal-brand set: the 11 brand-library videos (8 creators, 12,093 lines) are tagged separately in `personal-brand/` (added Dec 20 on Rahul's ask).
 - Tagging: Opus 5.5 subagents, at most 4 at a time, 44 long-form chunks of about 250 lines plus 4 short batches.
 
 ## All scripts

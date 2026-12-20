@@ -1,0 +1,233 @@
+[
+ {
+  "kind": "long",
+  "id": "5rOIS7GHD5Y",
+  "creator": "Alex Hormozi",
+  "title": "How I Would Build a Personal Brand in 2027",
+  "path": "scripts/long-form/alex-hormozi-5rOIS7GHD5Y.md",
+  "counts": {
+   "lines": 239,
+   "agree": 8,
+   "disagree": 5,
+   "doubt": 0,
+   "reverse": 10,
+   "contrast": 8,
+   "contradictions": 23,
+   "statements": 121,
+   "stances": 12,
+   "feelings": 12,
+   "shifts": 187,
+   "mean_int": 1.58
+  }
+ },
+ {
+  "kind": "long",
+  "id": "Bkx6G_4zX6M",
+  "creator": "Diandra Escobar",
+  "title": "Optimize your LinkedIn profile",
+  "path": "scripts/long-form/diandra-escobar-Bkx6G_4zX6M.md",
+  "counts": {
+   "lines": 372,
+   "agree": 3,
+   "disagree": 6,
+   "doubt": 1,
+   "reverse": 14,
+   "contrast": 16,
+   "contradictions": 37,
+   "statements": 137,
+   "stances": 9,
+   "feelings": 12,
+   "shifts": 266,
+   "mean_int": 1.39
+  }
+ },
+ {
+  "kind": "long",
+  "id": "Ch4Sl0POBhU",
+  "creator": "Caleb Ralston",
+  "title": "How to Build a Personal Brand (Full Course)",
+  "path": "scripts/long-form/caleb-ralston-Ch4Sl0POBhU.md",
+  "counts": {
+   "lines": 4749,
+   "agree": 136,
+   "disagree": 123,
+   "doubt": 14,
+   "reverse": 100,
+   "contrast": 252,
+   "contradictions": 489,
+   "statements": 1923,
+   "stances": 16,
+   "feelings": 14,
+   "shifts": 3341,
+   "mean_int": 1.33
+  }
+ },
+ {
+  "kind": "long",
+  "id": "G4jMW7zapoQ",
+  "creator": "Joanna Wiebe",
+  "title": "The Psychology of Building a Personal Brand People Beg To Buy From",
+  "path": "scripts/long-form/joanna-wiebe-G4jMW7zapoQ.md",
+  "counts": {
+   "lines": 180,
+   "agree": 1,
+   "disagree": 5,
+   "doubt": 1,
+   "reverse": 7,
+   "contrast": 10,
+   "contradictions": 23,
+   "statements": 87,
+   "stances": 9,
+   "feelings": 13,
+   "shifts": 143,
+   "mean_int": 1.68
+  }
+ },
+ {
+  "kind": "long",
+  "id": "HA6XxtGNOm0",
+  "creator": "Dan Koe",
+  "title": "How To Build A Better Personal Brand Than 99% Of People",
+  "path": "scripts/long-form/dan-koe-HA6XxtGNOm0.md",
+  "counts": {
+   "lines": 318,
+   "agree": 4,
+   "disagree": 7,
+   "doubt": 0,
+   "reverse": 15,
+   "contrast": 18,
+   "contradictions": 40,
+   "statements": 106,
+   "stances": 14,
+   "feelings": 14,
+   "shifts": 224,
+   "mean_int": 1.42
+  }
+ },
+ {
+  "kind": "long",
+  "id": "Zc4E_K48v48",
+  "creator": "Diandra Escobar",
+  "title": "131 viral LinkedIn hooks",
+  "path": "scripts/long-form/diandra-escobar-Zc4E_K48v48.md",
+  "counts": {
+   "lines": 278,
+   "agree": 4,
+   "disagree": 4,
+   "doubt": 0,
+   "reverse": 9,
+   "contrast": 12,
+   "contradictions": 25,
+   "statements": 98,
+   "stances": 11,
+   "feelings": 13,
+   "shifts": 220,
+   "mean_int": 1.47
+  }
+ },
+ {
+  "kind": "long",
+  "id": "_ZFncQNrOhw",
+  "creator": "Diandra Escobar",
+  "title": "Growing on LinkedIn fast in 2026",
+  "path": "scripts/long-form/diandra-escobar-_ZFncQNrOhw.md",
+  "counts": {
+   "lines": 294,
+   "agree": 3,
+   "disagree": 3,
+   "doubt": 2,
+   "reverse": 11,
+   "contrast": 11,
+   "contradictions": 27,
+   "statements": 102,
+   "stances": 14,
+   "feelings": 14,
+   "shifts": 229,
+   "mean_int": 1.61
+  }
+ },
+ {
+  "kind": "long",
+  "id": "j_WEwjmzCIU",
+  "creator": "Matt Gray",
+  "title": "If You Only Watch One Personal Brand Video Before 2027",
+  "path": "scripts/long-form/matt-gray-j_WEwjmzCIU.md",
+  "counts": {
+   "lines": 976,
+   "agree": 183,
+   "disagree": 13,
+   "doubt": 6,
+   "reverse": 32,
+   "contrast": 41,
+   "contradictions": 92,
+   "statements": 385,
+   "stances": 14,
+   "feelings": 13,
+   "shifts": 729,
+   "mean_int": 1.45
+  }
+ },
+ {
+  "kind": "long",
+  "id": "rEE6zz0BfI8",
+  "creator": "Albert Olgaard",
+  "title": "How to Build a Personal Brand with AI (Full Course)",
+  "path": "scripts/long-form/albert-olgaard-rEE6zz0BfI8.md",
+  "counts": {
+   "lines": 3144,
+   "agree": 46,
+   "disagree": 52,
+   "doubt": 7,
+   "reverse": 74,
+   "contrast": 59,
+   "contradictions": 192,
+   "statements": 1362,
+   "stances": 16,
+   "feelings": 15,
+   "shifts": 1863,
+   "mean_int": 1.29
+  }
+ },
+ {
+  "kind": "long",
+  "id": "uAsAs8MoW9U",
+  "creator": "Chris Do (The Nathan Barry Show)",
+  "title": "How to Build an Unforgettable Personal Brand",
+  "path": "scripts/long-form/chris-do-the-nathan-barry-show-uAsAs8MoW9U.md",
+  "counts": {
+   "lines": 1237,
+   "agree": 193,
+   "disagree": 22,
+   "doubt": 10,
+   "reverse": 47,
+   "contrast": 60,
+   "contradictions": 139,
+   "statements": 452,
+   "stances": 16,
+   "feelings": 15,
+   "shifts": 967,
+   "mean_int": 1.52
+  }
+ },
+ {
+  "kind": "long",
+  "id": "vXNrzWe5cNI",
+  "creator": "Diandra Escobar",
+  "title": "Growing on LinkedIn really is this simple",
+  "path": "scripts/long-form/diandra-escobar-vXNrzWe5cNI.md",
+  "counts": {
+   "lines": 306,
+   "agree": 0,
+   "disagree": 3,
+   "doubt": 0,
+   "reverse": 19,
+   "contrast": 17,
+   "contradictions": 39,
+   "statements": 153,
+   "stances": 12,
+   "feelings": 13,
+   "shifts": 247,
+   "mean_int": 1.59
+  }
+ }
+]
