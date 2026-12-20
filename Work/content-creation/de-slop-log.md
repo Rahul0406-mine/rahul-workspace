@@ -1,0 +1,4 @@
+# de-slop log
+
+- 2026-12-20, Rahul (run by Claude for the write-short test). Output: short-form script on lead magnets, `taste/tests/2026-12-20-skill-test.md`. Verdict: Good to go, with a few things you might want to fix. Findings: Consistency (consistency.md, polish); Artifacts (artifacts.md, polish, review label only); Readability (readability.md, polish); Voice (voice.md, should-fix: claim rests on a made-up example, no personal receipt; two polish).
+- 2026-12-20, Rahul (run by Claude for the write-long test). Output: long-form opening and ending on fixed research queries, same file. Verdict: Good to go, with a few things you might want to fix. Findings: Factual accuracy (factual-accuracy.md, should-fix: "the first company" not in the record; two polish); Readability (readability.md, polish); Voice (voice.md, polish).

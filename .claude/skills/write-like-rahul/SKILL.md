@@ -1,6 +1,6 @@
 ---
 name: write-like-rahul
-description: DRAFT. Write or rewrite a script, post or line so it sounds like Rahul talking naturally, not like a script. Loads his voice profile, writing rules and examples from Work/content-creation/taste/. Use when Rahul asks for a script, a hook, a rewrite "in my voice", or when draft-post or a video script needs his voice. Never publishes.
+description: DRAFT. The shared voice layer. Write or rewrite a line, post or caption so it sounds like Rahul talking naturally, not like a script. Loads his voice profile, writing rules and examples from Work/content-creation/taste/. For a full short-form script use write-short, for long form use write-long; both load this first. Use when Rahul asks for a rewrite "in my voice", a post, a hook, or when draft-post needs his voice. Never publishes.
 ---
 
 # Write like Rahul (draft)
@@ -21,6 +21,14 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
 - "dont confuse expertise with experience i mean we have to share what we did rather than focusin on what i know" (questionnaire, Part II answer 6)
 - "the review process should check if my own involvment is present or not, like my own thoughts are there ... it is not about right or wrong but whether it is mine" (questionnaire, Part II answer 41)
 - "i only want to show people what they have to see while sharing my personal thoughts but they does not need to be my entire personal life" (questionnaire, Part III answer 1)
+- Answers to the five voice questions (Dec 20, 2026, main chat), quoted as he wrote them:
+  - Exact words or cleaned up: "i need a cleaned up version when we are writing a script"
+  - How many "okay", "right?" and "actually" in a written script: "keep them low"
+  - The short "It's not X. It's Y." line: "ban it"
+  - How X posts look (lowercase and casual, but spelled right): "mix"
+  - Strong words in public scripts: "only when i add them myself"
+- "we will now write a new taste doc so that you can use that particular taste doc for writing long and short form content" (Dec 20, 2026, main chat)
+- "i have in my vicky few skills like anti-ai, de-slop which would be helpful for us in avoiding some sentences that sound like ai, so include them also in this" (Dec 20, 2026, main chat)
 - Every document Claude writes gets a fixed section like this one, which only Rahul changes. (Dec 19, 2026)
 
 ## Load first
@@ -28,13 +36,14 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
 2. `Work/content-creation/taste/writing-rules.md`: levels, do and don't, checklist.
 3. `Work/content-creation/taste/examples.md`: before and after pairs.
 4. `Work/content-creation/voice-and-audience.md`: who he writes for and topics he avoids.
+5. `Work/content-creation/taste/check-pass.md`: the anti-ai and de-slop pass every piece goes through, and where they clash with his voice.
 
 ## Steps
 1. Get the facts from a real source (his work record, a study note, his own message). No source, no script. Never invent results, clients or numbers.
 2. Pick the level: raw, cleaned (default for scripts) or tight (shorts, X).
 3. Find his own sentences on the topic first (search `sources/` and his chat messages). Build from his lines and trim. Writing fresh and "adding his flavour" sounds scripted (test of Dec 20).
 4. Write, following the do and don't rules.
-5. Run the checklist in `writing-rules.md`.
+5. Run the checklist in `writing-rules.md`, then the check pass in `check-pass.md` (anti-ai reader-mode audit, then de-slop).
 6. Mark which sentences are his (quoted or cleaned from his words) and which are Claude's, as `draft-post` does.
 7. Hand it to Rahul as a draft. He reads it out loud; his changes go back into this folder as new evidence, never into the FIXED section unless he says so.
 

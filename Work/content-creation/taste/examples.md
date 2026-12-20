@@ -16,6 +16,14 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
 - "dont confuse expertise with experience i mean we have to share what we did rather than focusin on what i know" (questionnaire, Part II answer 6)
 - "the review process should check if my own involvment is present or not, like my own thoughts are there ... it is not about right or wrong but whether it is mine" (questionnaire, Part II answer 41)
 - "i only want to show people what they have to see while sharing my personal thoughts but they does not need to be my entire personal life" (questionnaire, Part III answer 1)
+- Answers to the five voice questions (Dec 20, 2026, main chat), quoted as he wrote them:
+  - Exact words or cleaned up: "i need a cleaned up version when we are writing a script"
+  - How many "okay", "right?" and "actually" in a written script: "keep them low"
+  - The short "It's not X. It's Y." line: "ban it"
+  - How X posts look (lowercase and casual, but spelled right): "mix"
+  - Strong words in public scripts: "only when i add them myself"
+- "we will now write a new taste doc so that you can use that particular taste doc for writing long and short form content" (Dec 20, 2026, main chat)
+- "i have in my vicky few skills like anti-ai, de-slop which would be helpful for us in avoiding some sentences that sound like ai, so include them also in this" (Dec 20, 2026, main chat)
 - Every document Claude writes gets a fixed section like this one, which only Rahul changes. (Dec 19, 2026)
 
 ## 1. Lead magnets
