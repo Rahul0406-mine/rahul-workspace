@@ -46,7 +46,7 @@ Rahul picked these on 2026-12-20, one question at a time. They were the seven op
 - **6a build:** one unit = one actor, one situation, one job, its top pain, its top gain. The relationship between them needs its own evidence. Segment mode: build units inside each segment. Each unit cites its ledger IDs.
 - **6b grade:** E0 to E4 for each part (job, pain, gain) and for the relationship, vendor cap applied (vendor-published or curated material is E1 at most). Where sources conflict on a part, give that part the lower grade, flag it "conflicted" and list both sides (Q9).
 - **Output:** candidate units with a grade per part and for the relationship.
-- **Pass:** all parts and the relationship supported (E1 or better, each grade citing its evidence).
+- **Pass:** every part and the relationship has a traceable grade (E1 or better), each citing its evidence. Passing step 6 does not make a unit selectable: the E2 floor in step 7 decides that.
 - **On fail:** split the unit, or mark it provisional.
 
 ## Step 7. Select and rank

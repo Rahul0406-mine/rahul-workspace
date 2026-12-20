@@ -34,11 +34,11 @@ Step text below follows "GTM pipeline v2.1 (Dec 20)". Where they differ, the doc
 
 ## Step 9. Microservice
 - **Input:** value map.
-- **Do:** select a company offer, an industry offer or a new slice using documented evidence of fit, starting from the ICP. State outcome, inputs, work, deliverable and exclusions. Test feasibility against required capabilities, dependencies, delivery effort, economics and operational constraints. Test distinctness against existing offers and alternatives: identify what is materially different and why the group needs a separate service. Record assumptions and unresolved feasibility questions. Do not present an unverified service as deliverable.
+- **Do:** choose from the group's lead unit only (supporting units never set the service), starting from the ICP. Company offer: when the client's existing offer already delivers the lead unit's outcome to that actor and situation without material scope changes. Industry offer: when a repeatable industry-specific delivery method already meets the lead unit's needs, with evidence. New slice: when neither does and a distinct, feasible service can be defined. For the option chosen, document the evidence of outcome fit, delivery capability, dependencies, economics, operational constraints and differentiation; reject an option that cannot meet the outcome or cannot be delivered reliably. State outcome, inputs, work, deliverable and exclusions. Test feasibility against required capabilities, dependencies, delivery effort, economics and operational constraints. Test distinctness against existing offers and alternatives: identify what is materially different and why the group needs a separate service. Record assumptions and unresolved feasibility questions. Do not present an unverified service as deliverable.
 - **Output:** one microservice per group.
 - **Pass:** solves that group's unit with a clear boundary.
 - **On fail:** redesign or reject.
-- Bug R06 is open: "documented evidence of fit" has no criteria yet. Write down which evidence you used and why it shows fit, so Rahul can judge it.
+- The choice criteria above came from the ChatGPT audit of handoff-03 (bug R06) and are in the v2.1 doc's step 9 since Dec 20. They are operating criteria, not a decision of Rahul's.
 
 ## Step 10. Lead magnet and test cards
 - **Input:** service, group.

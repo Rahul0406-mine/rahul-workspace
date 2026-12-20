@@ -32,9 +32,21 @@ Also: every document written for Rahul has a fixed section that only Rahul chang
 | Offer | Phase 1 steps 8 to 10 | `offer.md` | Built (groups come from the segment part's hand-over; Q6 answered Dec 20) |
 | Lists and scoring | Phase 2 steps 2 and 3 | `lists-and-scoring.md` | Built on Rahul's Dec 20 answers to Q4, N3 and N2 |
 
-Not in the skill yet, run from the v2.1 doc by hand: the phase 1 gate and step 11 first tests, phase 2 steps 1 and 4 to 6, and the phase 2 closing gate. Phase 3 (reporting) stays parked. Rahul's Dec 20 answers for those: Q10, the lead segment is the one where he can line up 15 qualified people fastest (ties: stronger action evidence); N2, step 11 test lists are locked (see `lists-and-scoring.md`).
+Not in the skill yet, run from the v2.1 doc by hand: the phase 1 gate and step 11 first tests (see "Step 11 checklist" below), phase 2 steps 1 and 4 to 6, and the phase 2 closing gate. Phase 3 (reporting) stays parked. Rahul's Dec 20 answers for those: Q10, the lead segment is the one where he can line up 15 qualified people fastest (ties: stronger action evidence); N2, step 11 test lists are locked (see `lists-and-scoring.md`).
 
 Note for Rahul: the v2.1 doc says "Skills: Build none until the manual pilot shows which rules hold." This skill was built on Dec 20 on his yes to building the research and offer parts now. It is the written procedure for running the manual pilot, not an automation; each part still stops at its check.
+
+## Step 11 checklist (first tests, run by hand from the v2.1 doc)
+Step 11 has no part file yet. Its rules sit in the doc's "Gate and step 11" section and in three part files; this list points to each, so none is missed. It adds no rule of its own.
+1. Rahul has approved the phase 1 gate (`offer.md` "Gate"; record in `gate.md`).
+2. Pick the groups to test, Category 1 first. Segment mode: the lead segment is the one where Rahul can line up 15 qualified people fastest; ties go to stronger action evidence in its Category 1; record it on the gate sheet (Q10).
+3. Build the locked list: 15 confirmed records per tested group (role, company profile and situation checked before the conversation), in a fixed order, saved as a version before any outreach (`lists-and-scoring.md`, "Step 11 test lists").
+4. One manual channel; a second only for the no-reply rule.
+5. Run three qualified conversations about past behaviour per tested group. Log every contact, reply, follow-up and swap; only people on the list count.
+6. Apply the thresholds in the doc's "Tests after phase 1": kill or redefine, inconclusive, signal only, problem-tested, or "inaccessible, untested" (with its recovery steps and a review date).
+7. Update the status labels with n (`problem-tested (n=3)`), add each result, trigger, date and channel to the ledger, and use the test cards from `offer.md`.
+8. Where a result contradicts an earlier decision, reopen that named step, revise it, repeat its checks and get approval at the gate before relying on it.
+9. Phase 2 starts only after the lead Category 1 result is recorded, whatever it is. A provisional Category 1 stays provisional.
 
 ## How to run
 1. Read this file, then the part file for the step you are on. Read the v2.1 doc if a step's wording here seems to differ from it; the doc wins, and the difference is a bug to log.
@@ -55,5 +67,5 @@ Note for Rahul: the v2.1 doc says "Skills: Build none until the manual pilot sho
 
 ## Open points that touch the built parts
 - OR7 says important outputs live in artifacts. Rahul's later rule (Dec 19, late) says artifacts are not a knowledge base, only reusable templates, reference consulted again and again, or visuals. This skill reads "artifact" in v2.1 as a named, versioned file in the run folder listed in the register, not a claude.ai artifact. Rahul to confirm.
-- Bugs still open in v2.1: R19 and D1 (see the doc's "Open bugs"). N1 is closed by Rahul's Q9 answer, N3 by Q4 and N3's own answer, N2 by the locked list, and H1 by the group limit in `segment.md`. Fix R06 (step 9 offer-type choice has no criteria) still needs a check.
+- Since Dec 20 (after the ChatGPT audit of handoff-03) the v2.1 doc has Rahul's answers written into its steps, and step 9 has criteria for the offer type (R06). Still open: R19 (relabel the Secfix desk test as a preliminary signal), outside the framework text. See the doc's "Bug status" and `Work/gtm/runs/pipeline/handoffs/handoff-04.md`.
 - Audits (Rahul, Q8, Dec 20): desk audits of the framework stop; the manual pilot starts now. Audit only what the pilot breaks, with the handoff-audit skill.
