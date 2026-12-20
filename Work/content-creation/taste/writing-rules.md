@@ -24,6 +24,7 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
   - Strong words in public scripts: "only when i add them myself"
 - "we will now write a new taste doc so that you can use that particular taste doc for writing long and short form content" (Dec 20, 2026, main chat)
 - "i have in my vicky few skills like anti-ai, de-slop which would be helpful for us in avoiding some sentences that sound like ai, so include them also in this" (Dec 20, 2026, main chat)
+- "no cause all those 120 compay docs didnt follow the new gtm pipeline we built, so first we have to work using the gtm pipeline only then we will write the script" (Dec 20, 2026, main chat, on using the company research as a script example)
 - Every document Claude writes gets a fixed section like this one, which only Rahul changes. (Dec 19, 2026)
 
 ## The one test
@@ -68,7 +69,7 @@ X posts (settled Dec 20, "mix"): his typed look, lowercase and casual, but spell
 
 13. **End with a real question or the next step, his way.** His natural close is an open door: "If you have done this differently, I would really like to know." A comment-keyword ask is not his. Evidence: trait 9.
 
-14. **Use numbers from his own work, exactly.** "120 companies", "238 tasks", "2 to 10 GTM engineers". Never round up, never invent. Evidence: CLAUDE.md "never even out counts", honesty rules.
+14. **GTM results only from GTM pipeline work, numbers exact.** A claim or number about GTM results must come from work done through the GTM pipeline (v2.1). The older company research did not follow the pipeline and is never used as an example (Rahul, Dec 20). If no pipeline work exists for the topic yet, stop and ask; never invent or borrow an example. Never round up. Evidence: CLAUDE.md "never even out counts", honesty rules.
 
 15. **Keep his Indian English words.** "What all", "the thing is", "kind of" stay. Grammar slips like "I am having the plan" get fixed. Evidence: trait 13.
 

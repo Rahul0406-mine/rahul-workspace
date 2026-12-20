@@ -24,6 +24,7 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
   - Strong words in public scripts: "only when i add them myself"
 - "we will now write a new taste doc so that you can use that particular taste doc for writing long and short form content" (Dec 20, 2026, main chat)
 - "i have in my vicky few skills like anti-ai, de-slop which would be helpful for us in avoiding some sentences that sound like ai, so include them also in this" (Dec 20, 2026, main chat)
+- "no cause all those 120 compay docs didnt follow the new gtm pipeline we built, so first we have to work using the gtm pipeline only then we will write the script" (Dec 20, 2026, main chat, on using the company research as a script example)
 - Every document Claude writes gets a fixed section like this one, which only Rahul changes. (Dec 19, 2026)
 
 ## Sources
@@ -58,7 +59,7 @@ Target for Rahul: 12 to 16 lines, 110 to 160 words, 40 to 60 seconds.
 
 4. **Run hotter than long form, and push against something.** Shorts almost never agree (4 lines in 36 shorts) and contradict 11 times per 100 lines. His way of pushing is his long negation: "It's not like we just shoot in the air and hope it lands." The short "It's not X. It's Y." couplet is banned (Dec 20).
 
-5. **One number, from his own work.** A specific number sits in 13.8% of short lines. His: "120 companies", "238 tasks", "2 to 10 GTM engineers", "59 project ideas". Never invent one.
+5. **One number, only from GTM pipeline work.** A specific number sits in 13.8% of short lines. For a GTM result, the number must come from work done through the GTM pipeline (v2.1) and be quoted exactly as recorded. The older company research (the 120 company docs) did not follow the pipeline and is not used (Rahul, Dec 20). If there is no pipeline number yet, use none. Never invent one.
 
 6. **Name the tool.** A named person or brand sits in 22% of short lines. His: Clay, Twenty, Claude, ChatGPT, Handy, Orca.
 

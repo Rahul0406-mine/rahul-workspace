@@ -1,6 +1,8 @@
-# Test: write-short and write-long, one GTM script each, with the check pass
+# Test: write-short and write-long, one script each, with the check pass
 
-Status: test run, Dec 20, 2026, by Claude. Both scripts follow the skills as written: voice first, then format rules, then the anti-ai audit and de-slop. Facts come only from Rahul's own messages. Not approved or ready to record.
+Status: test run, Dec 20, 2026, by Claude, revised the same day. Both scripts follow the skills as written: voice first, then format rules, then the anti-ai audit and de-slop. Not approved or ready to record.
+
+Revision (Dec 20): the first long script used the older 120-company research as its real example. Rahul said that research did not follow the GTM pipeline, so it is not used (FIXED section). The long script now uses the handoff-audit doc, which is real finished work. The short stays as a format test only.
 
 ## FIXED: Rahul's rules (only Rahul changes this section)
 
@@ -24,9 +26,12 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
   - Strong words in public scripts: "only when i add them myself"
 - "we will now write a new taste doc so that you can use that particular taste doc for writing long and short form content" (Dec 20, 2026, main chat)
 - "i have in my vicky few skills like anti-ai, de-slop which would be helpful for us in avoiding some sentences that sound like ai, so include them also in this" (Dec 20, 2026, main chat)
+- "no cause all those 120 compay docs didnt follow the new gtm pipeline we built, so first we have to work using the gtm pipeline only then we will write the script" (Dec 20, 2026, main chat, on using the company research as a script example)
 - Every document Claude writes gets a fixed section like this one, which only Rahul changes. (Dec 19, 2026)
 
-## Short: lead magnets (write-short)
+## Short: lead magnets (write-short), format test only
+
+This tests the short format and his voice, not a result. It states his belief about lead magnets and explains it with a "let's say" example that Claude made up. No GTM pipeline work backs it yet, so under the GTM results rule it is not for recording until a pipeline run gives a real example.
 
 Hook type: contrarian, glued to his frame word. 10 lines, 139 words, about 50 seconds.
 
@@ -46,96 +51,96 @@ Hook type: contrarian, glued to his frame word. 10 lines, 139 words, about 50 se
 | 1 | "the lead magnets should never be some kind of readiness scores, some randow information they can find online, but some kind of solution they can implement right after they complete reading" (chat, Dec 18) | His, cleaned |
 | 2 | "think of lead magents that does not define whether the icp knows the problem" (chat, Dec 18) | Claude, from his idea |
 | 3 | "only thing the company will do is application" (chat, Dec 18) | His, cleaned |
-| 4 to 6 | A stated hypothetical; the questionnaire answer library was an idea from the Dec 18 chat | Claude |
+| 4 to 6 | A made-up "let's say" example | Claude |
 | 7 | None | Claude |
 | 8 | "this lead magnet can be of different stages of information" (chat, Dec 18) | Close |
 | 9 | "that is the whole idea" (trait 5) | His |
 | 10 | His open-door close (trait 9), aimed at viewers | Claude, in his shape |
 
-## Long: why my research needed fixed queries (write-long)
+## Long: the handoff doc for AI audits (write-long)
 
-Spine question: can research with AI be predictable at all? Opening 151 words (about 55 seconds), ending 64 words.
+Real finished work: the handoff template (Dec 19 to 20) and the handoffs in `Work/gtm/runs/pipeline/handoffs/`. Spine question: how do you hand an audit to a new AI so it doesn't start from zero? Opening 142 words (about 55 seconds), ending 76 words.
 
 **Opening, word for word**
 
-> So what happened is, I researched 120 companies for my job hunt with AI, and then I found out the research was not predictable.
-> One company followed one method, and the rest followed a different one.
-> That is a huge blunder, and it was my mistake as much as the AI's, because I didn't actually read the method document.
-> So that means if I can't point to where exactly the research went right and where it went wrong, then a lot of that research is a waste of time.
-> And if you are doing company research with AI, this is the part I would check first.
-> So the question I had was, can research with AI be predictable at all?
-> By the end, you'll have the exact way I fixed the finding part: fixed queries for every kind of information, and backup queries for the information companies don't always put online.
+> So what happened is, every time I gave my GTM pipeline to a new AI to audit it, it found new mistakes.
+> And the conversation would end with, okay, the pipeline is fine, and then the next agent comes in with no context and finds more.
+> So that means a big part of the problem was the way I was giving the context, right?
+> A new agent had no idea what had already changed, or why the earlier fixes were made, so it started from zero every time.
+> And I think anyone who uses AI to review their own work runs into this sooner or later.
+> So the question I had was, how do you hand an audit to a new AI so it doesn't start from zero?
+> By the end, you'll have the handoff doc I use now, section by section.
 
-**Beat card for the middle** (anchor lines are his, from Handy)
+**Beat card for the middle** (anchor lines are his, from the main chat, Dec 19)
 
 | # | Point | Show on screen | Anchor line (his words) | Turn into next |
 |---|---|---|---|---|
-| 1 | The mess: one company on one method, the rest on another, and research split across many small files | The research folder with many split files per company | "if I decide to search for something about a company then I think it would take me some time to actually figure out where that piece of information is" (Nov 13) | "And the next thing is, why that matters" |
-| 2 | Why predictable matters | His decision 001 | "the whole idea on us doing stuff daily comes to only understanding and then building a predictable pipeline no matter what work it is" (Nov 24) | "So the first fix was the queries" |
-| 3 | Fix 1: fixed queries with placeholders | The query sheet with a company name placeholder | "the agent has just to give the input of company name ... the agent does not need to actually think what queries to run each and every time" (Nov 24) | "But not every query needs a backup" |
-| 4 | Direct queries need no backup | A website lookup coming back in one go | "find the company website page which is a direct question. So that means you will definitely get the website link" (Nov 24) | "The hard part is what companies don't put online" |
-| 5 | Several backups for reviews, Reddit and testimonials | A query failing, then the backup running | "let's say we are trying to search for testimonials of company but there are no publicly posted testimonials so that means that query will result with no information" (Nov 24) | "And if all of them fail?" |
-| 6 | The agent can write a new query when every backup fails | The fallback step | "the agent will have control on coming up with new queries if the queries which are in the option does not give any ... results" (Nov 24) | "So that is the finding part. The analysis part is a different problem" |
-| 7 | Honest turn: fixing queries has a cost, and analysis is still open | The list of hundreds of pains and gains | "there is a bit of disadvantage when it comes to fixing the queries" (Nov 24) | Into the ending |
+| 1 | The loop: each audit ends "fine", the next one finds more | Two audit results side by side | "why every new agent is actually finding mistakes and why the conversation is actually ending with, okay, the pipeline is fine" | "So I asked, are the errors actually going down?" |
+| 2 | The audits agreed on most of the doc and argued about a small part | The two audits' overlap | "the second audit have agreed with the 70% or 80% of the document, but just found a few other mistakes" | "So that means it's the context" |
+| 3 | The fix: pass what was found, and how | The handoff template's sections | "you have to migrate the information, migrate the context, migrate the things that you have already found" | "But the order matters" |
+| 4 | Fix old bugs first, then audit, then write the next handoff | The protocol section | "first it has to fix the old bugs, and then only after that it has to audit the system and then find the next bugs" | "And some things the AI should never touch" |
+| 5 | Fixed sections: his rules, changed only when he asks | A FIXED section in a real doc | "that fixed section should not be changed. For any reason, unless I ask you to change" | "And it has to work with one simple prompt" |
+| 6 | One doc, one prompt | Handing the doc to ChatGPT with "audit this" | "a single prompt that you will give it, like, or just audit this thing that I have uploaded you, that simple prompt would be enough" | "So I tested where it breaks" |
+| 7 | Stress test on past chats | The test handoffs | "see what are the different situations or like what are the different ways or places or kind of tasks where the template will break" | Into the ending |
 
 **Ending, word for word**
 
-> So can research with AI be predictable?
-> The finding part, mostly yes, because the agent doesn't have to think about what to search for every company.
-> The analysis part, I'm still working on that, and that is the next video.
-> And I'm not saying this is the only way to do it.
-> If you have done this differently, I would really like to know.
+> So does the handoff doc stop the loop?
+> I don't know that yet.
+> What I know is that every auditor now starts from what the last one found, and it has to fix those first before it looks for anything new.
+> And the handoff has fixed sections with my rules, and the AI can't change them unless I ask.
+> If you have a better way to pass context between agents, I would really like to know.
+
+Facts to show on screen only as recorded: the template's version and section count, and the round 2 handoffs. Round 2 still left open bugs, which is why the ending says "I don't know that yet".
 
 ## Check pass results
 
-### anti-ai, reader-mode audit (before and after)
+### anti-ai, reader-mode audit
 
 | Script | Before | Fixed | Left for Rahul (clash list) |
 |---|---|---|---|
-| Short | 5 hits: "Not X. Not Y. Just Z." split over lines 1, 3 and 4; rule of three ("they read it, they use it, and they remember"); rhetorical question at the end; recap line; "So the thing is" | Merged the negation back into his one-sentence form; cut the triad to two | Recap line, "the thing is", end question, and his own negation sentence |
-| Long | 2 hits: "One company ... the other hundred" (also wrong against his 120); spine question | Count fixed | Spine question (allowed by long-form rule 4) |
+| Short | 5 hits: "Not X. Not Y. Just Z." split over three lines; a rule of three; a rhetorical question at the end; a recap line; "So the thing is" | Merged the negation back into his one-sentence form; cut the triad to two | Recap line, "the thing is", the end question, his own negation sentence |
+| Long | 3 hits: the banned "not X. It's Y." shape ("the problem was not only the pipeline... The problem was the way..."); spine question; Q and A at the start of the ending | Rewrote the first one as one sentence | Spine question and its answer (allowed by long-form rule 4) |
 
 Tier 1 words: zero in both, before and after. Em dashes: zero.
 
-### de-slop scorecards (graded by 4 subagents, 3 checks each)
+### de-slop scorecards (graded by subagents, 3 checks each)
 
 **Short: Good to go, with a few things you might want to fix**
 
-| Check | Status | What's off | Suggestion | Done |
-|---|---|---|---|---|
-| AI writing tells | Aligned | None | | |
-| Factual accuracy | Aligned | Core claims match his Dec 18 message; hypothetical marked | | |
-| Consistency | Drift, polish | "the company" meant the buyer, then the seller | One name per party | Fixed: "for them" |
-| Artifacts | Drift, polish | The review label at the top of the file | Not part of the script | Not needed |
-| Readability | Drift, polish | "which kind" unclear | Name the kind | Fixed: "which kind of solution" |
-| Voice (`de-slop/voice.md`) | Drift, should-fix | The "never" claim rests on a made-up example, not something he did | Use a real incident from his work | **Open: needs a real story from Rahul** |
+| Check | Status | What's off | Done |
+|---|---|---|---|
+| AI writing tells | Aligned | None | |
+| Factual accuracy | Aligned | Core claims match his Dec 18 message; the example is marked as made up | |
+| Consistency | Drift, polish | "the company" meant the buyer, then the seller | Fixed: "for them" |
+| Artifacts | Drift, polish | The review label at the top of the file | Not part of the script |
+| Readability | Drift, polish | "which kind" unclear | Fixed: "which kind of solution" |
+| Voice (`de-slop/voice.md`) | Drift, should-fix | The "never" claim rests on a made-up example, not something he did | **Open: needs real pipeline work** |
 
-**Long: Good to go, with a few things you might want to fix**
+**Long (handoff doc): Good to go, with a few things you might want to fix**
 
-| Check | Status | What's off | Suggestion | Done |
-|---|---|---|---|---|
-| AI writing tells | Aligned | None | | |
-| Factual accuracy | Drift, should-fix | "The first company" is not in his record; he named one company | Say "one company" | Fixed |
-| Factual accuracy | Drift, polish | "backup queries" read as every query having one | Narrow it | Fixed: "for the information companies don't always put online" |
-| Factual accuracy | Drift, polish | "for my job hunt" not in his own words for this research | Confirm | Open: likely true (Handy, Nov 6: the company research is part of the job hunt) |
-| Consistency | Aligned | Opening question and ending answer match | | |
-| Artifacts | Aligned | None | | |
-| Readability | Drift, polish | "the document" not introduced | Name it | Fixed: "the method document" |
-| Voice (`de-slop/voice.md`) | Drift, polish | "kind of wasted" softens a flat claim | Say it flat | Fixed with his own words: "is a waste of time" |
+| Check | Status | What's off | Done |
+|---|---|---|---|
+| AI writing tells | Aligned | None | |
+| Factual accuracy | Drift, polish | "every doc has one fixed section that no AI is allowed to change, only me": the handoff has two fixed sections, and his rule lets the AI change them when he asks | Fixed: "fixed sections with my rules, and the AI can't change them unless I ask" |
+| Consistency | Aligned | Opening question and ending answer match | |
+| Artifacts | Aligned | None | |
+| Readability | Drift, polish | "that conclusion" had nothing to point to | Fixed: "or why the earlier fixes were made" |
+| Voice (`de-slop/voice.md`) | Aligned | Flat first-person opener, admits it is unproven, ends on the mechanism | |
 
-Logged in `Work/content-creation/de-slop-log.md`.
+Both logged in `Work/content-creation/de-slop-log.md`. The earlier long script (120-company research) was graded too and is dropped.
 
 ## What still reads as AI
 
-1. **Invented middles.** The weakest part of the short is lines 4 to 7, a made-up example that Claude wrote. de-slop's voice check flagged it as the one should-fix. Both AI checks came back clean on it, so the tell lists cannot catch this; only a real story from Rahul fixes it.
-2. **Tidy moral lines.** "So they use it, and they remember who gave it to them." has no source in his speech. It is the neat payoff a writer adds. He would more likely end on the recap.
-3. **The contract line.** "By the end, you'll have the exact way I fixed the finding part" is a NetworkChuck move. It does its job, but he has never said anything like it.
-4. **"This is the part I would check first."** A Claude line aimed at the viewer. It is not wrong, but it is not his.
-5. **Still too tidy.** Lines average about 14 words in the short and 22 in the long opening. The long opening is close to his 21-word median; the short is not.
-6. **Clean checks are not proof.** Both scripts passed the AI-tell checks. The real test is still Rahul reading them out loud, or recording the same idea unscripted and comparing.
+1. **Made-up middles.** The short's lines 4 to 7 are a Claude example. Both AI-tell checks passed it; only de-slop's voice check caught it. This is why the skills now stop and ask when no pipeline work exists.
+2. **Tidy payoff line.** "So they use it, and they remember who gave it to them." has no source in his speech.
+3. **The contract line.** "By the end, you'll have the handoff doc I use now, section by section." is a NetworkChuck move he has never said.
+4. **A Claude generalization.** "I think anyone who uses AI to review their own work runs into this sooner or later." is not his line. It is a guess about other people.
+5. **Still tidy.** The long opening averages about 18 words a line against his 21-word median; the short about 14.
+6. **Clean checks are not proof.** AI-tell checks passed every version. The real test is still Rahul reading them out loud.
 
 ## What worked
 
-- Building from his lines and then running the check pass caught a real counting error (120 vs "the other hundred") before it reached a script.
-- His own sentences passed both AI checks untouched, including the long negation in the short's first line, which de-slop chose not to flag because it is his real argument.
-- The beat card gives the middle his exact words without a script to read, which is what Andres Vidoza and NetworkChuck do.
+- The long script now rests on real work: of its 12 word-for-word lines, 7 trace to his own Dec 19 messages and one more is close.
+- The checks caught real factual slips in both long versions: a wrong company count in the first, and a wrong "one fixed section" in the second.
+- The beat card carries his exact words for the middle without a script to read.

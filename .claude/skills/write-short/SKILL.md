@@ -29,7 +29,11 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
   - Strong words in public scripts: "only when i add them myself"
 - "we will now write a new taste doc so that you can use that particular taste doc for writing long and short form content" (Dec 20, 2026, main chat)
 - "i have in my vicky few skills like anti-ai, de-slop which would be helpful for us in avoiding some sentences that sound like ai, so include them also in this" (Dec 20, 2026, main chat)
+- "no cause all those 120 compay docs didnt follow the new gtm pipeline we built, so first we have to work using the gtm pipeline only then we will write the script" (Dec 20, 2026, main chat, on using the company research as a script example)
 - Every document Claude writes gets a fixed section like this one, which only Rahul changes. (Dec 19, 2026)
+
+## GTM results rule (Rahul, Dec 20)
+A script about GTM results only uses work done through the GTM pipeline (v2.1, `Work/gtm/`). The older company research (the 120 company docs) did not follow the pipeline and is never used as an example. If no pipeline work exists for the topic yet, stop and ask Rahul; never invent an example or borrow one from older work. A "let's say" hypothetical is allowed only to explain an idea, never presented as a result.
 
 ## Layers, in this order
 1. **Voice (always first):** `.claude/skills/write-like-rahul/SKILL.md` and the files it loads (`Work/content-creation/taste/voice-profile.md`, `writing-rules.md`, `examples.md`). Voice wins over format.
