@@ -7,7 +7,7 @@ Version 3, Dec 20, after testing on 11 real handoffs. Protocol changes approved 
 ## How to use this template
 
 - What it is: one handoff file per round. It carries everything an auditor (ChatGPT or a fresh agent) needs. The auditor gets this file, any attachments listed in section 8, and one prompt: “Read this handoff and do what it says.”
-- Where it is stored: in the task’s folder in the local workspace, never as an artifact. Path: `Work/<area>/runs/<task>/handoffs/handoff-NN.md`, where NN is the round number.
+- Where it is stored: in the task’s folder, never as an artifact. Path: `Work/<area>/runs/<task>/handoffs/handoff-NN.md`, where NN is the round number. It is committed in the same pull request as the work cycle it covers (Rahul, Dec 20).
 - Rounds: round 0 is the original work, before any audit. Rounds 1, 2, 3 and so on are audit cycles; each auditor reads handoff-NN and writes handoff-(NN+1). A round always means one handoff cycle, never one message exchange inside a conversation. If audits ran before any handoff existed, count them as rounds and say so in section 1; the first file is then numbered after them.
 - Who writes it: round 0 is written by the agent that did the work, or by a third party from the transcript (section 1 says which). Each later round is written by that round’s auditor.
 - Auditors that cannot write or edit files (for example ChatGPT): they give each fix as exact before and after text and the full next handoff in their reply. The session that ran the audit applies the fixes, marks them in section 13, and saves the next file.

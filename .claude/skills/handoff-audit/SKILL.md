@@ -14,7 +14,7 @@ description: Audit any piece of work through handoff files. Write a handoff from
 - Artifacts are not a knowledge base: only reusable templates, reference consulted again and again, or visuals. (Rahul, Dec 19)
 
 ## Files
-- `template.md`: the handoff template, version 3 (Dec 20), 16 sections. Section 2 is the fixed audit protocol, approved by Rahul on Dec 20. Section 3 holds Rahul's rules for the task. The master copy is the artifact "Handoff template for audits" (https://claude.ai/artifact/XL56pRSwxRohYFNn8ARNZc). If they differ, the artifact wins; copy it here again.
+- `template.md`: the handoff template, version 3 (Dec 20), 16 sections. Section 2 is the fixed audit protocol, approved by Rahul on Dec 20. Section 3 holds Rahul's rules for the task. This file in GitHub is the authoritative copy. The artifact "Handoff template for audits" (https://claude.ai/artifact/XL56pRSwxRohYFNn8ARNZc) is a reference only and never overrides it; if they differ, this file wins.
 
 ## Where handoffs live
 `Work/<area>/runs/<task>/handoffs/handoff-NN.md`, NN = round number (00 = the original work). Auditor replies that are not a full handoff go beside them as `reply-NN.md`. Example: `Work/gtm/runs/pipeline/handoffs/`. The handoff is committed in the pull request for that work cycle and linked from the pull request description.
