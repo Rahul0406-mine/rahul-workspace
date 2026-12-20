@@ -1,0 +1,246 @@
+485	26:24	And it's an identity I've denied myself for a really long time because I'm a designer and there's a big difference between design and art.	Continue:explain	Connect:personal backstory	-	vulnerable	moved	2	an identity I've denied myself	-
+486	26:29	But now, as I'm creating content, I do it for myself.	Continue:add	Connect:personal backstory	-	sincere	informed	1	I do it for myself	-
+487	26:36	[>>] What's what's the difference between design and art?	Pivot:zoom in	Setup:context	unanswered question	curious	curious	2	difference between design and art	Nathan Barry (host) asks the guest a question
+488	26:38	[>>] And an artist and I I love this.	Agree:confirm	Aside:self-talk or meta	-	excited	curious	1	I I love this	-
+489	26:38	Art is invitation to look at the world from a different perspective.	Answer:closes a question	Setup:definition	-	confident	informed	2	Art is invitation to look at the world	-
+490	26:44	And artists have emotions and feelings about things they create it, whether it be music or sculpture or painting.	Continue:explain	Setup:definition	-	calm teacher	informed	1	artists have emotions and feelings	-
+491	26:48	And if you experience a similar emotion, it's good art.	Continue:add	Claim:rule	direct you	confident	informed	1	if you experience a similar emotion, it's good art	-
+492	26:53	[>>] Okay.	Agree:confirm	other	-	matter-of-fact	informed	1	Okay.	Nathan Barry (host) backchannel; no Function sub-tag fits
+493	26:54	[>>] So, if we look at it like that, design is is a process of achieving an outcome for a specific goal.	Continue:add	Setup:definition	-	calm teacher	informed	1	design is is a process of achieving an outcome	-
+494	26:59	So, it's not about what I want to say about the world.	Continue:explain	Contrast:reframe	-	calm teacher	informed	1	it's not about what I want to say	-
+495	27:01	It's like you have a problem, I need to solve that problem.	Continue:explain	Setup:definition	direct you	calm teacher	informed	1	you have a problem, I need to solve	-
+496	27:04	You're trying to get this kind of customer, are you trying to create this kind of feeling in your brand?	Continue:example-of	Proof:example	direct you	calm teacher	informed	1	this kind of customer	-
+497	27:08	This is what I try to design for you.	Continue:add	Setup:definition	direct you	calm teacher	informed	1	This is what I try to design for you	-
+498	27:11	The mistake that designers make is they think they're artists.	Judge:criticize	Problem:mistake	-	confident	called out	2	The mistake that designers make	-
+499	27:13	It's about my vision, my perspective, and that's very egocentric.	Judge:criticize	Problem:mistake	-	confident	called out	2	that's very egocentric	-
+500	27:16	I'm trying to help you solve a problem.	Disagree:correct	Contrast:reframe	direct you	sincere	informed	1	I'm trying to help you solve a problem	-
+501	27:18	And so, as a guide to an ultimate outcome, I have my opinions,	Continue:add	Claim:assertion	-	humble	informed	1	I have my opinions	-
+502	27:25	but it doesn't really matter.	Reverse:twist	Claim:assertion	short punch line after a long one	humble	surprised	2	it doesn't really matter	-
+503	27:25	Matters what you feel and think and need.	Continue:explain	Claim:rule	direct you	sincere	validated	2	Matters what you feel and think and need	-
+504	27:29	Because at the end of the day, I move on and you have to live with the things I create.	Continue:explain	Claim:assertion	direct you	sincere	informed	1	you have to live with the things I create	-
+505	27:32	So, if I create a really bad interface, I use colors that are not legible, your sales tank, and I walk away thinking, "That was my perspective in the world." Right?	Continue:example-of	Proof:example	direct you	sarcastic	amused	2	your sales tank	-
+506	27:42	[>>] Yeah.	Agree:confirm	other	-	matter-of-fact	informed	1	Yeah.	Nathan Barry (host) backchannel; no Function sub-tag fits
+507	27:42	[>>] There's a price to pay for being an artist.	Pivot:zoom out	Problem:obstacle	-	matter-of-fact	informed	2	There's a price to pay	-
+508	27:45	There's financial uncertainty.	Continue:add	Problem:obstacle	rule of three or repetition	matter-of-fact	informed	1	There's financial uncertainty	-
+509	27:47	There's no guaranteed outcomes, and you often will suffer for your art.	Escalate:sharper claim	Problem:pain	rule of three or repetition	matter-of-fact	anxious or FOMO	2	you often will suffer for your art	-
+510	27:49	In the world, there are many artists, there are very few successful artists.	Continue:add	Claim:generalization	-	matter-of-fact	informed	2	very few successful artists	-
+511	27:54	[>>] Mhm.	Agree:confirm	other	-	matter-of-fact	informed	1	Mhm.	Nathan Barry (host) backchannel; no Function sub-tag fits
+512	27:55	[>>] And And there's a big difference there.	Continue:add	Claim:assertion	-	confident	informed	1	there's a big difference there	-
+513	27:56	[>>] And And so, you're seeing art as that.	Callback:recap	Setup:context	-	curious	informed	1	you're seeing art as that	Nathan Barry (host) restates the guest's point
+514	27:59	You said the seeing a certain perspective, and then basically an invitation to to show other people that same perspective on the world they may not have seen otherwise.	Continue:explain	Setup:context	-	curious	informed	1	an invitation to to show other people	Nathan Barry (host)
+515	28:09	[>>] Yeah, it's it's an invitation for you to look at the world from a different perspective.	Agree:confirm	Setup:definition	rule of three or repetition	confident	informed	1	an invitation for you to look at the world	-
+516	28:12	[>>] yeah.	Agree:confirm	other	-	matter-of-fact	informed	1	yeah.	Nathan Barry (host) backchannel; no Function sub-tag fits
+517	28:12	[>>] So, when we when we move away from the realistic like paintings from Caravaggio,	Continue:example-of	Proof:example	named person or brand	calm teacher	informed	1	paintings from Caravaggio	-
+518	28:18	[>>] Mhm.	Agree:confirm	other	-	matter-of-fact	informed	1	Mhm	Nathan Barry (host) backchannel; no Function sub-tag fits
+519	28:19	[>>] [clears throat]	other	other	-	matter-of-fact	informed	1	[clears throat]	Marker-only line with no spoken words; kept because every input line must be output
+520	28:19	[>>] and we move into the world of Van Gogh, it is a totally different way of looking at the world.	Continue:example-of	Proof:example	named person or brand	calm teacher	curious	2	a totally different way of looking	-
+521	28:24	Right?	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Right?	-
+522	28:24	And if we take a Van Gogh painting and we turn it into a three-dimensional experience that you walk through, and you can literally walk into a painting, that is asking you to look at the world from a different point of view.	Continue:example-of	Proof:example	named person or brand	awed	impressed	2	you can literally walk into a painting	-
+523	28:35	When we listen to music or we watch a film that transports us another place in time and person, they're bringing us to look at the world from a different point of view.	Continue:example-of	Proof:example	-	calm teacher	informed	1	transports us another place in time	-
+524	28:45	So, my my goal, and I think about this, and I'm trying to figure out how to say this part,	Pivot:zoom out	Aside:self-talk or meta	-	humble	curious	1	I'm trying to figure out how to say this	-
+525	28:49	but I think you have two priorities in life.	Continue:add	Claim:rule	specific number	confident	curious	2	you have two priorities in life	-
+526	28:50	Your first priority is to be true to yourself, and your second priority is to refer to priority number one.	Answer:delivers a promise	Claim:rule	short punch line after a long one; direct you	amused	amused	3	refer to priority number one	-
+527	28:59	And so, my whole thing is, if helping you, making you happier, requires me to not be my truest self, then I'm not interested in that at all.	Continue:explain	Claim:rule	direct you	defiant	surprised	2	I'm not interested in that at all	-
+528	29:11	And this is a hard thing for for people to hear because we've been trained to believe the opposite.	Continue:add	Viewer voice:empathy	-	empathetic	defensive	2	a hard thing for for people to hear	-
+529	29:14	It's like, we we have to look out for people.	Continue:explain	Viewer voice:voices an objection	-	empathetic	validated	1	we have to look out for people	-
+530	29:16	You're lacking empathy or sympathy.	Continue:add	Viewer voice:voices an objection	direct you	empathetic	called out	1	You're lacking empathy or sympathy	-
+531	29:17	And I think I serve more people, especially myself, when I am myself.	Disagree:rebut	Claim:assertion	-	confident	surprised	2	I serve more people... when I am myself	-
+532	29:23	And I have many examples of any of that becomes interesting, you can talk about that and pick that apart,	Continue:add	Aside:tangent	-	matter-of-fact	informed	1	you can talk about that and pick that apart	-
+533	29:26	but I'm trying my best to just be my truest self.	Callback:returns to an earlier point	Claim:assertion	rule of three or repetition	sincere	informed	2	be my truest self	-
+534	29:32	And so, whatever that comes across, some people listen to this and say this guy's full of himself, he doesn't know what he's talking about, he's too aggressive, he's too direct.	Continue:add	Viewer voice:voices an objection	rule of three or repetition	defiant	amused	2	this guy's full of himself	-
+535	29:38	Some people say he's really charming, interesting, breath of fresh air.	Continue:add	Contrast:them vs us	-	amused	amused	1	breath of fresh air	-
+536	29:41	I don't really care either way.	Judge:verdict	Claim:assertion	short punch line after a long one	defiant	impressed	2	I don't really care either way	-
+537	29:44	I just need to be me.	Continue:add	Payoff:lesson	short punch line after a long one	defiant	motivated	3	I just need to be me	-
+538	29:45	[>>] Right.	Agree:confirm	other	-	matter-of-fact	informed	1	Right.	Nathan Barry (host) backchannel; no Function sub-tag fits
+539	29:46	I think that I don't know if this is to the level of like identity or something like that,	Pivot:new topic	Setup:context	-	humble	informed	1	I don't know if this is to the level	Nathan Barry (host)
+540	29:51	but what I what I think about the gift that I want to bring to the world.	Continue:add	Connect:care or values	-	sincere	curious	1	the gift that I want to bring to the world	Nathan Barry (host)
+541	29:56	I I think similar to you, I grew up in an environment where money was very scarce.	Continue:explain	Connect:personal backstory	-	vulnerable	moved	2	money was very scarce	Nathan Barry (host)
+542	30:00	And the amount of pain and anxiety and everything else that comes from that is um you know, people say money doesn't buy happiness, and I'm like, I don't know.	Continue:add	Contrast:myth vs truth	-	skeptical	validated	2	money doesn't buy happiness, and I'm like, I don't know	Nathan Barry (host)
+543	30:10	It's like,	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	It's like,	Nathan Barry (host); fragment, sentence completes in 544 and 546
+544	30:12	[>>] lack of money definitely uh causes	Continue:explain	Claim:assertion	-	confident	validated	2	lack of money definitely uh causes	Nathan Barry (host), likely; the speaker marker looks like caption noise
+545	30:15	[>>] Right.	Agree:confirm	other	-	matter-of-fact	informed	1	Right.	Chris Do backchannel; no Function sub-tag fits
+546	30:16	[>>] some negative side effects.	Continue:add	Claim:assertion	-	confident	validated	1	some negative side effects	Nathan Barry (host)
+547	30:16	So, somewhere in the spectrum, like money can be a positive thing.	Judge:verdict	Claim:assertion	-	confident	informed	1	money can be a positive thing	Nathan Barry (host)
+548	30:18	And I maybe from a observing the world perspective, like I look at things from almost like a physics perspective of like, why why did this business work?	Pivot:zoom out	Setup:context	-	curious	curious	1	almost like a physics perspective	Nathan Barry (host)
+549	30:30	Why does this job get paid more money?	Continue:example-of	Setup:rhetorical question	rule of three or repetition	curious	curious	1	Why does this job get paid more money?	Nathan Barry (host)
+550	30:31	Why like, why do you all of these things play out in a certain way?	Continue:add	Setup:rhetorical question	rule of three or repetition	curious	curious	1	play out in a certain way	Nathan Barry (host)
+551	30:35	Why do you recurring revenue businesses sell to private equity for more than, you know, one-time purchase sure, any of those things.	Continue:example-of	Setup:rhetorical question	rule of three or repetition	curious	curious	1	recurring revenue businesses sell to private equity	Nathan Barry (host)
+552	30:40	And what I've realized is anyone else who's built up a company has as well is that there's observable concrete things and concrete steps that you can do.	Answer:answers own question	Claim:assertion	-	confident	hopeful	2	observable concrete things and concrete steps	Nathan Barry (host)
+553	30:50	And I feel like my mission in this life is to map that out for people so that they don't have to go through the same level level of pain and suffering.	Continue:add	Connect:care or values	-	sincere	moved	2	my mission in this life is to map that out	Nathan Barry (host)
+554	30:58	You look at like one of the single biggest reasons that like relationships fail, it's like conflict over money and all that.	Continue:example-of	Problem:pain	direct you	sincere	anxious or FOMO	2	relationships fail, it's like conflict over money	Nathan Barry (host)
+555a	31:04	And you're like, "What if that just didn't have to be a thing?"	Continue:add	Claim:hypothetical	direct you	sincere	hopeful	2	What if that just didn't have to be a thing?	Nathan Barry (host)
+555b	31:04	And so when I think about the impact that I want to have on people and and and all that is I want to make as many of these things known.	Continue:add	Connect:care or values	-	sincere	informed	1	make as many of these things known	Nathan Barry (host)
+556	31:14	Like I I want to explain the laws of physics so that you go, "Oh, I just needed to do that?	Continue:explain	Solution:benefit	direct you	excited	hopeful	2	explain the laws of physics	Nathan Barry (host)
+557a	31:20	And now, you know, money doesn't have to be a point of stress for me, you know, and and all that."	Continue:add	Solution:benefit	-	sincere	relieved	2	money doesn't have to be a point of stress	Nathan Barry (host)
+557b	31:20	And so that's the thing that um I try to do as much as possible when like my identity or my brand or or all of that is or my my gift to the world would be, how do I make that as clear and as understandable as possible.	Callback:recap	Payoff:conclusion	-	sincere	informed	1	as clear and as understandable as possible	Nathan Barry (host)
+558	31:45	[>>] Mhm.	Agree:confirm	other	-	matter-of-fact	informed	1	Mhm.	Chris Do backchannel; no Function sub-tag fits
+559	31:45	[>>] Um and like that's my way of being of service to others.	Callback:recap	Connect:care or values	-	sincere	moved	1	my way of being of service to others	Nathan Barry (host)
+560	31:48	[>>] Mhm.	Agree:confirm	other	-	matter-of-fact	informed	1	Mhm.	Chris Do backchannel; no Function sub-tag fits
+561	31:51	I like that.	Judge:praise	Aside:demo reaction	-	sincere	validated	1	I like that.	-
+562	31:54	Well, I I think you provide um uh tools that have served you,	Continue:add	Claim:assertion	direct you	sincere	validated	1	tools that have served you	-
+563	31:58	but it happens to serve a lot of other people.	Judge:praise	Claim:assertion	-	sincere	validated	2	serve a lot of other people	-
+564	32:01	[>>] Right.	Agree:confirm	other	-	matter-of-fact	informed	1	Right.	Nathan Barry (host) backchannel; no Function sub-tag fits
+565	32:01	[>>] You could have chosen a lot of different things to make in this world and this is what I mean, sometimes I think about this.	Pivot:zoom out	Claim:assertion	direct you	curious	curious	1	You could have chosen a lot of different things	-
+566	32:07	Did you choose your job or did the job choose you?	Continue:add	Setup:rhetorical question	unanswered question; direct you	curious	curious	2	did the job choose you?	-
+567	32:08	Never for sure.	Answer:answers own question	Claim:assertion	short punch line after a long one	humble	curious	1	Never for sure.	-
+568	32:12	And and I think a lot of times you thought you made that decision because free will's an exciting idea,	Continue:explain	Claim:assertion	direct you	curious	curious	1	free will's an exciting idea	-
+569	32:17	but maybe that was your calling.	Reverse:twist	Claim:hypothetical	direct you	curious	curious	2	maybe that was your calling	-
+570	32:17	Who knows?	Doubt:rhetorical really?	Aside:self-talk or meta	-	humble	curious	1	Who knows?	-
+571	32:19	But you're still very young.	Pivot:zoom in	Claim:assertion	direct you	sincere	hopeful	1	you're still very young	-
+572a	32:19	You could kind of restart two more times and still be like, "Oh, this is what I was meant to do."	Continue:add	Claim:prediction	specific number; direct you	confident	hopeful	2	restart two more times	-
+572b	32:19	I'll give you the example.	Continue:example-of	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	I'll give you the example.	-
+573	32:28	So from my 20s on to my 40s, I thought my purpose was to make commercials and music videos and improve the world by making aesthetic things, especially in the motion space, right?	Continue:example-of	Proof:personal story	specific number	sincere	curious	1	from my 20s on to my 40s	-
+574	32:41	And then I found that towards the end of that arc, I didn't get any more joy from doing this.	Reverse:plot turn	Proof:personal story	-	vulnerable	curious	2	I didn't get any more joy	-
+575	32:46	And the the challenges got bigger, the budgets got bigger, and uh the consequences of making bad decisions got bigger,	Continue:add	Proof:personal story	rule of three or repetition	matter-of-fact	informed	1	the budgets got bigger	-
+576	32:52	but it's like I don't enjoy this really.	Reverse:twist	Proof:personal story	short punch line after a long one	vulnerable	moved	2	I don't enjoy this really	-
+577	32:53	And then I realized the whole point was to make money.	Reverse:reveal	Payoff:reveal	delayed reveal	vulnerable	surprised	3	the whole point was to make money	-
+578	32:59	I just did it to make money.	Continue:add	Payoff:reveal	rule of three or repetition	vulnerable	surprised	2	I just did it to make money	-
+579	32:59	It just I found a gift that I did I was able to do this in with less effort than most people, so I got to reap the rewards of that gift.	Continue:explain	Proof:personal story	-	humble	informed	1	with less effort than most people	-
+580	33:08	But now I'm faced with this idea like I don't need to make more money.	Reverse:plot turn	Problem:obstacle	-	vulnerable	curious	2	I don't need to make more money	-
+581	33:12	What do I need to do?	Continue:add	Setup:rhetorical question	unanswered question	vulnerable	curious	2	What do I need to do?	-
+582	33:15	And that sent me into kind of an inner journey	Continue:add	Proof:personal story	-	vulnerable	curious	1	an inner journey	-
+583	33:19	[>>] Yeah.	Agree:confirm	other	-	matter-of-fact	informed	1	Yeah.	Nathan Barry (host) backchannel; no Function sub-tag fits
+584	33:20	[>>] about what is I want to do with my life.	Continue:add	Proof:personal story	-	sincere	moved	1	what is I want to do with my life	-
+585	33:22	And it was by accident I found content creation as a as a form.	Answer:delivers a promise	Payoff:reveal	-	sincere	hopeful	2	by accident I found content creation	-
+586	33:24	So some some people's art is expressing through music, through physical things.	Continue:explain	Claim:generalization	-	calm teacher	informed	1	some people's art is expressing through music	-
+587	33:31	My art is like words and ideas.	Callback:returns to an earlier point	Payoff:conclusion	short punch line after a long one	sincere	moved	2	My art is like words and ideas	-
+588	33:33	And I just want to keep working on that.	Continue:add	Connect:care or values	-	sincere	moved	1	I just want to keep working on that	-
+589	33:36	[>>] Yeah.	Agree:confirm	other	-	matter-of-fact	informed	1	Yeah.	Nathan Barry (host) backchannel; no Function sub-tag fits
+590	33:36	That makes sense.	Judge:praise	Aside:demo reaction	-	sincere	validated	1	That makes sense.	Nathan Barry (host)
+591	33:36	We've talked a lot about what you stand for, right?	Callback:recap	Setup:context	-	matter-of-fact	informed	1	what you stand for	Nathan Barry (host)
+592	33:38	And in both in brands or who you are as a person.	Continue:add	Setup:context	-	matter-of-fact	informed	1	who you are as a person	Nathan Barry (host)
+593	33:42	Something I've heard you talk about in your content is like what you stand against.	Pivot:new topic	Setup:context	-	curious	curious	2	what you stand against	Nathan Barry (host)
+594	33:46	And how people are often very afraid.	Continue:add	Problem:obstacle	-	empathetic	validated	1	people are often very afraid	Nathan Barry (host)
+595	33:48	Like it's safe to say I stand for this.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	it's safe to say I stand for this	Nathan Barry (host)
+596	33:52	[>>] Yes, it is.	Agree:confirm	other	-	confident	informed	1	Yes, it is.	Chris Do short confirmation; no Function sub-tag fits
+597	33:53	[>>] Like all the things that we've talked about.	Continue:add	Setup:context	-	matter-of-fact	informed	1	all the things that we've talked about	Nathan Barry (host)
+598	33:54	No No one's going to listen to that and be like, oh those those you know?	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	No No one's going to listen to that	Nathan Barry (host)
+599	33:57	That sort of thing.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	That sort of thing.	Nathan Barry (host)
+600	33:59	But standing against something, that like actually one differentiates the brand,	Reverse:twist	Claim:assertion	list counter	curious	curious	2	standing against something... differentiates the brand	Nathan Barry (host)
+601	34:05	but two like it's it's risky.	Continue:add	Stakes:fear	list counter	matter-of-fact	anxious or FOMO	2	it's risky	Nathan Barry (host)
+602	34:05	Like how do you think about that and how do you encourage brands to think about it?	Pivot:zoom in	Setup:context	unanswered question	curious	curious	2	how do you encourage brands to think about it?	Nathan Barry (host) asks the guest a question
+603	34:09	Or or individuals more so than brands?	Continue:add	Setup:context	-	curious	curious	1	individuals more so than brands	Nathan Barry (host)
+604	34:13	[>>] It's less risky than we think.	Answer:closes a question	Contrast:expectation vs reality	short punch line after a long one	confident	surprised	3	It's less risky than we think	-
+605	34:14	[>>] Okay.	Agree:confirm	other	-	matter-of-fact	informed	1	Okay.	Nathan Barry (host) backchannel; no Function sub-tag fits
+606	34:15	[>>] It's something like I I'm I'm not going to tell you who the original person said this or the exact quote.	Continue:add	Aside:self-talk or meta	-	humble	informed	1	I'm not going to tell you who	-
+607	34:20	I'll just share an idea that's not mine, which is nothing unites people more than a common cause.	Continue:add	Proof:authority or quote	superlative	confident	informed	2	nothing unites people more than a common cause	-
+608	34:26	[>>] Mhm.	Agree:confirm	other	-	matter-of-fact	informed	1	Mhm.	Nathan Barry (host) backchannel; no Function sub-tag fits
+609	34:27	[>>] So we can hate the same things, it's pretty cool.	Continue:explain	Claim:assertion	-	amused	amused	2	we can hate the same things	-
+610	34:29	And we can see this play out in real time in politics right now that it seems less about what we stand for about but what we stand against.	Continue:example-of	Proof:example	-	matter-of-fact	informed	2	play out in real time in politics	-
+611	34:38	Right.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Right.	Speaker unclear (no marker); likely Chris Do
+612	34:38	And there's something very unifying about this.	Continue:add	Claim:assertion	-	confident	informed	1	something very unifying about this	-
+613	34:39	Both there are good parts and bad parts to this.	Agree:concede	Claim:assertion	-	calm teacher	informed	1	there are good parts and bad parts	-
+614	34:43	Most companies or individuals say I stand for freedom.	Pivot:zoom in	Problem:mistake	-	sarcastic	called out	2	I stand for freedom	-
+615	34:45	I stand for equality.	Continue:add	Problem:mistake	rule of three or repetition	sarcastic	amused	1	I stand for equality	-
+616	34:47	I'm like yeah, cool, cool.	Doubt:sarcasm	Aside:joke	short punch line after a long one	sarcastic	amused	2	yeah, cool, cool	-
+617	34:49	[>>] Or it's like saying I'm having the values of integrity, honesty, or whatever and you're like	Continue:example-of	Proof:example	-	amused	amused	1	values of integrity, honesty	Nathan Barry (host)
+618	34:53	[>>] Like Enron?	Doubt:sarcasm	Aside:joke	named person or brand	sarcastic	amused	3	Like Enron?	-
+619	34:53	Okay.	Agree:confirm	other	-	matter-of-fact	informed	1	Okay.	Speaker unclear (Chris Do or Nathan Barry); backchannel, no Function sub-tag fits
+620	34:55	[>>] So winds up being these empty platitudes.	Judge:verdict	Claim:assertion	-	confident	informed	2	empty platitudes	Speaker unclear from markers; likely Chris Do
+621	34:58	[>>] Yeah.	Agree:confirm	other	-	matter-of-fact	informed	1	Yeah.	Nathan Barry (host) backchannel, likely; no Function sub-tag fits
+622	34:58	[>>] So if you stand for something that no one can disagree with then do you stand for anything?	Escalate:sharper claim	Setup:rhetorical question	direct you	confident	called out	3	then do you stand for anything?	-
+623	35:02	Probably not.	Answer:answers own question	Payoff:conclusion	short punch line after a long one	confident	called out	2	Probably not.	-
+624	35:02	So then we say like what's the opposite of that?	Pivot:zoom in	Teach:step	-	calm teacher	curious	2	what's the opposite of that?	-
+625	35:05	So if you're trying to make sure people have safe drinking water, cool.	Continue:example-of	Proof:example	direct you	calm teacher	informed	1	safe drinking water	-
+626	35:09	We believe in that.	Agree:confirm	Claim:assertion	-	matter-of-fact	informed	1	We believe in that.	-
+627	35:11	What's the opposite of that?	Callback:repeats a phrase	Setup:rhetorical question	rule of three or repetition	calm teacher	curious	1	What's the opposite of that?	-
+628	35:13	Well, disease, safety, um and all kinds of things like when we don't have proper hydration or nutrients in our body, then we're dealing with the first tier which is health.	Answer:answers own question	Proof:example	-	calm teacher	informed	1	disease, safety	-
+629	35:25	[>>] Mhm.	Agree:confirm	other	-	matter-of-fact	informed	1	Mhm.	Nathan Barry (host) backchannel; no Function sub-tag fits
+630	35:26	[>>] And [clears throat] we want to move people along because I believe if my neighbors in the broadest sense of that definition are doing better, the world's a better place.	Continue:explain	Connect:care or values	-	sincere	moved	2	the world's a better place	-
+631	35:33	It's safer.	Continue:add	Claim:assertion	short punch line after a long one	sincere	informed	1	It's safer.	-
+632	35:34	It's like when they don't have more want then my family and the people I care about don't have to worry about people taking things away.	Continue:explain	Claim:assertion	-	sincere	informed	1	don't have to worry about people taking things away	-
+633	35:43	[>>] Right.	Agree:confirm	other	-	matter-of-fact	informed	1	Right.	Nathan Barry (host) backchannel; no Function sub-tag fits
+634	35:44	[>>] And it's better this way, yeah?	Judge:verdict	Claim:assertion	-	sincere	validated	1	it's better this way	-
+635	35:46	Uh so I I I tell people if you want to develop your personal brand, A, you need to know something uh your what your keyword is.	Pivot:back to main topic	Teach:step	list counter; direct you	calm teacher	informed	2	your what your keyword is	-
+636	35:53	Like what you want to be associated with.	Continue:explain	Teach:step	-	calm teacher	informed	1	what you want to be associated with	-
+637	35:55	So when people think of this word, they think of me.	Continue:explain	Teach:step	-	calm teacher	wanting	2	they think of me	-
+638	36:00	This is really important, okay?	Continue:add	Teach:warning	-	urgent	informed	2	This is really important, okay?	-
+639	36:00	So they think of this and they think of me.	Callback:repeats a phrase	Teach:step	rule of three or repetition	calm teacher	informed	1	they think of me	-
+640	36:04	And then then on the opposite side of that is who is your nemesis?	Continue:add	Teach:step	unanswered question; direct you	calm teacher	curious	2	who is your nemesis?	-
+641	36:06	What are you trying to rid the world of?	Continue:explain	Teach:step	direct you	calm teacher	curious	2	What are you trying to rid the world of?	-
+642	36:09	It's like when you go to sleep at night, what is the thing that bothers you about the way things work?	Continue:explain	Teach:tip	direct you	empathetic	curious	2	the thing that bothers you	-
+643	36:15	And it doesn't have to be a person.	Continue:add	Teach:tip	-	calm teacher	informed	1	it doesn't have to be a person	-
+644	36:17	It probably shouldn't be a person.	Escalate:sharper claim	Teach:warning	short punch line after a long one	calm teacher	informed	1	It probably shouldn't be a person	-
+645	36:19	An idea, a process, a system, something like that.	Continue:example-of	Teach:tip	rule of three or repetition	calm teacher	informed	1	An idea, a process, a system	-
+646	36:22	And you need to be able to articulate that.	Continue:add	Teach:step	direct you	calm teacher	informed	1	you need to be able to articulate that	-
+647	36:24	And they have to work against what you want to be known for.	Continue:explain	Teach:step	-	calm teacher	informed	1	work against what you want to be known for	-
+648	36:28	These are really important components.	Judge:verdict	Teach:warning	-	confident	informed	2	really important components	-
+649	36:30	And somebody had recently debated to me, "Well, I don't like this idea.	Disagree:rebut	Viewer voice:voices an objection	-	matter-of-fact	doubtful	2	I don't like this idea	-
+650	36:34	It seems so American or antagonistic or it seems so aggressive to have an enemy.	Continue:explain	Viewer voice:voices an objection	rule of three or repetition	matter-of-fact	doubtful	2	so aggressive to have an enemy	-
+651a	36:38	I want to do this without it."	Continue:add	Viewer voice:voices an objection	-	matter-of-fact	doubtful	1	I want to do this without it	-
+651b	36:38	You can.	Agree:concede	Viewer voice:permission	short punch line after a long one	calm teacher	relieved	2	You can.	-
+652	36:43	It is not what I teach and it is not what I've been able to observe.	Reverse:twist	Claim:assertion	-	confident	surprised	2	It is not what I teach	-
+653	36:46	[>>] resonate to the same extent.	Continue:add	Setup:context	-	curious	curious	1	resonate to the same extent	Nathan Barry (host); fragment, likely asking whether it resonates as much without an enemy
+654	36:47	[>>] I think so and I think of the strongest brands in the world, they have a pretty clearly defined mission that they're on.	Answer:closes a question	Claim:generalization	superlative	confident	informed	2	the strongest brands in the world	-
+655	36:53	They're trying to achieve this result while getting or getting rid of something else.	Continue:explain	Claim:rule	-	calm teacher	informed	1	while getting or getting rid of something else	-
+656	36:56	So, if there's a program to feed children, what are they trying to end?	Continue:example-of	Proof:example	unanswered question	calm teacher	curious	1	what are they trying to end?	-
+657	37:00	Probably poverty.	Answer:answers own question	Proof:example	short punch line after a long one	matter-of-fact	informed	1	Probably poverty.	-
+658	37:02	[>>] Yeah.	Agree:confirm	other	-	matter-of-fact	informed	1	Yeah.	Nathan Barry (host) backchannel; no Function sub-tag fits
+659	37:03	[>>] Right?	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Right?	-
+660	37:03	That that seems to make a lot of sense.	Judge:verdict	Claim:assertion	-	confident	validated	1	seems to make a lot of sense	-
+661	37:04	And as a comic book nerd myself, I've observed this and you might have a different perspective on this is who are the most enduring popular superheroes?	Pivot:digression	Proof:analogy	unanswered question	excited	curious	2	who are the most enduring popular superheroes?	-
+662	37:14	You can probably name a few.	Continue:add	Setup:rhetorical question	participation; direct you	curious	curious	1	You can probably name a few.	-
+663	37:14	Who are they?	Continue:add	Setup:rhetorical question	participation	curious	curious	1	Who are they?	-
+664	37:16	[>>] Batman, Superman, [clears throat] Spider-Man.	Answer:closes a question	Proof:example	named person or brand; rule of three or repetition	matter-of-fact	informed	1	Batman, Superman	Nathan Barry (host)
+665	37:17	[>>] There's a lot of man in here,	Judge:criticize	Aside:joke	-	amused	amused	2	There's a lot of man in here	-
+666	37:17	but yes.	Agree:confirm	Aside:self-talk or meta	-	amused	amused	1	but yes.	-
+667	37:19	Yeah.	Agree:confirm	other	-	matter-of-fact	informed	1	Yeah.	Chris Do backchannel; no Function sub-tag fits
+668	37:20	[>>] And and and maybe even Superman.	Continue:add	Proof:example	named person or brand	matter-of-fact	informed	1	maybe even Superman	Speaker unclear; likely Nathan Barry (host)
+669	37:20	Okay.	Agree:confirm	other	-	matter-of-fact	informed	1	Okay.	Speaker unclear, likely Chris Do; backchannel, no Function sub-tag fits
+670	37:23	So, from the DC universe, this is kind of wild.	Pivot:zoom in	Setup:context	named person or brand	excited	curious	2	this is kind of wild	-
+671	37:24	They have some of the most iconic characters.	Continue:add	Claim:assertion	superlative	confident	informed	1	some of the most iconic characters	-
+672	37:26	They're just designed really well and it seems like more of the world knows about the DC characters ish.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	more of the world knows about the DC characters	-
+673	37:34	And then Marvel is like more successful, doesn't have the same iconic characters.	Reverse:twist	Contrast:expectation vs reality	named person or brand	curious	surprised	2	Marvel is like more successful	-
+674	37:39	It's really weird.	Judge:verdict	Aside:self-talk or meta	open loop	curious	curious	1	It's really weird.	-
+675	37:39	Okay, here's my observation.	Continue:add	Re-hook:tease ahead	tease of what's coming	confident	curious	2	here's my observation	-
+676	37:43	The reason why heroes are the heroes that break through that the threshold or into like our consciousness is they have great enemies.	Answer:delivers a promise	Payoff:reveal	delayed reveal	confident	surprised	3	they have great enemies	-
+677	37:54	[>>] Mhm.	Agree:confirm	other	-	matter-of-fact	informed	1	Mhm.	Nathan Barry (host) backchannel; no Function sub-tag fits
+678	37:55	[>>] So, who's who's Batman's enemy?	Continue:example-of	Setup:rhetorical question	named person or brand; participation	curious	curious	1	who's Batman's enemy?	-
+679	37:57	[>>] The Joker.	Answer:closes a question	Proof:example	named person or brand	matter-of-fact	informed	1	The Joker.	Nathan Barry (host)
+680	37:58	[>>] The Joker.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	validated	1	The Joker.	Chris Do repeats the host's answer word for word
+681	37:58	The probably his primary He has a lot.	Continue:add	Proof:example	-	matter-of-fact	informed	1	He has a lot.	-
+682	38:01	He has a rogues' gallery.	Continue:add	Proof:example	-	amused	informed	1	a rogues' gallery	-
+683	38:01	And and in fact, when you think about it, when the creators of these characters build their world, the better the enemies, the better the hero cuz the hero needs to fight for something.	Escalate:sharper claim	Claim:rule	-	confident	informed	2	the better the enemies, the better the hero	-
+684	38:13	[>>] And it's even bigger than the individual enemy.	Agree:yes-and	Claim:assertion	-	excited	curious	2	even bigger than the individual enemy	Nathan Barry (host)
+685	38:15	It's it's the you know, what Gotham has become like the the crime the	Continue:example-of	Proof:example	named person or brand	excited	informed	1	what Gotham has become	Nathan Barry (host)
+686	38:20	[>>] Yeah.	Agree:confirm	other	-	matter-of-fact	informed	1	Yeah.	Chris Do backchannel; no Function sub-tag fits
+687	38:20	[>>] like	other	other	-	matter-of-fact	informed	1	like	Filler-only fragment by Nathan Barry (host); no spoken content to tag
+688	38:20	[>>] The city is a character in in this whole thing and that is also part of the personal brand.	Agree:yes-and	Claim:assertion	-	confident	informed	2	The city is a character	-
+689	38:25	So, and when we look at Batman and we look at the design of the Joker, there's something interesting about this.	Continue:example-of	Re-hook:tease ahead	open loop	curious	curious	2	there's something interesting about this	-
+690	38:31	Batman's a billionaire.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	Batman's a billionaire.	-
+691	38:33	Uh he had a tragic beginning.	Continue:add	Proof:example	-	matter-of-fact	informed	1	he had a tragic beginning	-
+692	38:33	Uh he's uh uh kind of a physical specimen.	Continue:add	Proof:example	-	matter-of-fact	informed	1	kind of a physical specimen	-
+693	38:36	He's the world's greatest detective.	Continue:add	Proof:example	superlative	matter-of-fact	informed	1	the world's greatest detective	-
+694	38:39	So, he's not only smart, he's strong and rich.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	impressed	1	smart, he's strong and rich	-
+695	38:40	Uh you know, like the joke in the movie was like, "Yeah, billionaire philanthropist, what's your problem?" Billionaire playboy philanthropist, what's your problem, right?	Continue:example-of	Aside:joke	-	amused	amused	2	Billionaire playboy philanthropist, what's your problem	-
+696	38:52	Who's the Joker?	Pivot:zoom in	Setup:rhetorical question	named person or brand	curious	curious	1	Who's the Joker?	-
+697	38:53	The Joker has a has a mysterious origin.	Answer:answers own question	Proof:example	-	matter-of-fact	informed	1	a mysterious origin	-
+698	38:56	He's a criminal.	Continue:add	Proof:example	-	matter-of-fact	informed	1	He's a criminal.	-
+699	38:56	He's chaotic.	Continue:add	Proof:example	rule of three or repetition	matter-of-fact	informed	1	He's chaotic.	-
+700	38:56	And he's intellectually superior to Batman but physically inferior.	Continue:add	Contrast:them vs us	-	matter-of-fact	informed	2	intellectually superior to Batman but physically inferior	-
+701	39:05	So, these heroes and these villains tend to be the equal and opposite of each other.	Continue:explain	Claim:rule	-	confident	informed	2	the equal and opposite of each other	-
+702	39:09	It's like I'm a big fan of the yin yang symbol, equal and opposite, they're balanced.	Continue:explain	Proof:analogy	-	excited	informed	1	the yin yang symbol	-
+703	39:13	So, if you look at Superman, his biggest enemy is Lex Luthor.	Continue:example-of	Proof:example	named person or brand	matter-of-fact	informed	1	his biggest enemy is Lex Luthor	-
+704	39:18	He's an alien, he's human.	Continue:add	Contrast:them vs us	-	matter-of-fact	informed	1	He's an alien, he's human.	-
+705	39:18	He's strong, he's dumb as a brick.	Continue:add	Contrast:them vs us	-	amused	amused	2	dumb as a brick	-
+706	39:22	Lex is a genius.	Continue:add	Contrast:them vs us	short punch line after a long one	matter-of-fact	informed	1	Lex is a genius.	-
+707	39:22	Right.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	Right.	Speaker unclear (no marker); likely Chris Do
+708	39:22	He's weak and rich.	Continue:add	Contrast:them vs us	-	matter-of-fact	informed	1	He's weak and rich.	-
+709	39:24	And he's physically very weak.	Continue:add	Contrast:them vs us	rule of three or repetition	matter-of-fact	informed	1	physically very weak	-
+710	39:27	So, this is kind of kind of interesting.	Judge:verdict	Aside:self-talk or meta	-	curious	curious	1	kind of kind of interesting	-
+711	39:29	So, when we look at world building we look at the two characters, they're not separate, they're part of the world.	Callback:recap	Claim:rule	-	calm teacher	informed	2	they're not separate, they're part of the world	-
+712	39:36	So, when we look at the world of you, your brand, you have what you perceive as your strengths but you also have the shadow side, which is the part that we hide.	Pivot:zoom in	Claim:assertion	direct you	calm teacher	curious	2	the shadow side, which is the part that we hide	-
+713	39:45	And so, if I were to tell you the Blue Beetle, can you name the Blue Beetle's enemy?	Continue:example-of	Setup:rhetorical question	named person or brand; participation	amused	curious	1	can you name the Blue Beetle's enemy?	-
+714	39:49	[>>] No.	Answer:closes a question	Proof:example	-	matter-of-fact	amused	1	No.	Nathan Barry (host)
+715	39:49	[>>] I couldn't either cuz I don't know.	Agree:confirm	Aside:joke	-	amused	amused	2	I couldn't either cuz I don't know	-
+716	39:51	That's the problem.	Judge:verdict	Payoff:conclusion	short punch line after a long one	confident	surprised	3	That's the problem.	-
+717	39:52	[>>] Right.	Agree:confirm	other	-	matter-of-fact	informed	1	Right.	Nathan Barry (host) backchannel; no Function sub-tag fits
+718	39:53	[>>] So, sometimes they overpower someone and then they don't give them a strong counterpart.	Continue:explain	Problem:mistake	-	calm teacher	informed	1	they don't give them a strong counterpart	-
+719	39:57	They're constantly foils each other.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	constantly foils each other	-
+720	39:59	So, in the world of fiction, these two components build that world.	Callback:recap	Claim:rule	-	calm teacher	informed	1	these two components build that world	-
+721	40:05	You take away one, it becomes much weaker.	Escalate:sharper claim	Stakes:cost of not acting	short punch line after a long one	confident	informed	2	You take away one, it becomes much weaker	-
+722	40:07	So, what I try to help people do is look into your shadow self, the things that you feel great shame or guilt or anxiety around and you've been hiding for a really long time cuz you feel the world will not accept you.	Pivot:zoom in	Solution:how it works	direct you	empathetic	called out	2	shame or guilt or anxiety	-
+723	40:18	Once you accept that, the world will love you.	Escalate:raise stakes	Payoff:lesson	short punch line after a long one	sincere	moved	3	the world will love you	-
+724	40:23	And it's hard deep work here.	Continue:add	Teach:warning	-	sincere	motivated	2	it's hard deep work here	-
+725	40:25	[>>] Mhm.	Agree:confirm	other	-	matter-of-fact	informed	1	Mhm.	Nathan Barry (host) backchannel; no Function sub-tag fits
+726	40:26	[>>] [clears throat]	other	other	-	matter-of-fact	informed	1	[clears throat]	Marker-only line with no spoken words; kept because every input line must be output

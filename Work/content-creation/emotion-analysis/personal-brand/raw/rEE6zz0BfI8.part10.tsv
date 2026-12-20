@@ -1,0 +1,258 @@
+2323	2:14:02	Here we have like the curve going on here.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	the curve going on here	-
+2324	2:14:04	We have me on it as well.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We have me on it	-
+2325	2:14:06	And then we have the revenue that we did from our agency.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	the revenue that we did	-
+2326	2:14:07	And then I also have an ad like this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I also have an ad like this	-
+2327	2:14:09	If this guy can do it, you can too. basically a bunch of different ad formats.	Continue:example-of	Proof:demo	direct you	matter-of-fact	informed	1	If this guy can do it, you can too	Reads ad copy then sums up; not split because the second part is a fragment.
+2328	2:14:13	This guy's giving you a free AI course and then stop paying for expensive courses for your AI agencies.	Continue:example-of	Proof:demo	-	matter-of-fact	informed	1	stop paying for expensive courses	-
+2329	2:14:19	Start for $7.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	Start for $7	Reads ad copy on screen.
+2330	2:14:19	All you need to start an AI agency 7 days free like this.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	7 days free like this	-
+2331	2:14:24	We can do can extend this backdrop a bit.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	extend this backdrop a bit	-
+2332	2:14:26	7 days free.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	7 days free	Reads ad copy on screen.
+2333	2:14:26	Start an agency in 7 days.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	Start an agency in 7 days	Reads ad copy on screen.
+2334	2:14:30	This one is good as well.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	This one is good as well	-
+2335	2:14:30	Add an agency in 7 days like this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Add an agency in 7 days	-
+2336	2:14:31	We can make it a little bigger.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	make it a little bigger	-
+2337	2:14:35	7 day free calls like this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	7 day free calls	-
+2338	2:14:38	This looks pretty good, too.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	This looks pretty good, too	-
+2339	2:14:39	I'm basically just taking this template, updating the messaging a little bit, updating the offer, stop paying for expensive software for agency before yada yada yada.	Continue:explain	Teach:step	-	matter-of-fact	informed	1	just taking this template, updating the messaging	-
+2340	2:14:46	Maybe we do cold instead. $20 a month, free for 7 days.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	$20 a month, free for 7 days	-
+2341	2:14:51	We just do like this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	We just do like this	-
+2342	2:14:51	Calls community agents free and total 7 days free like this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	7 days free like this	-
+2343	2:14:58	Do this.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Do this	-
+2344	2:14:58	Stop paying $9.97.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	Stop paying $9.97	Reads ad copy on screen.
+2345	2:14:58	Stop paying for a don't pay for a 997 AI agency course yada yada yada.	Continue:add	Proof:demo	specific number; rule of three or repetition	matter-of-fact	informed	1	don't pay for a 997 AI agency course	Restates the previous ad line in fuller form.
+2346	2:15:04	I like how this looks.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	I like how this looks	-
+2347	2:15:08	Delete that.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Delete that	-
+2348	2:15:08	Make this a little bigger.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Make this a little bigger	-
+2349	2:15:09	And there we go.	Answer:delivers a promise	Aside:demo reaction	-	matter-of-fact	informed	1	And there we go	-
+2350	2:15:09	Now we have the ads that we can run with a bunch of different formats, a bunch of different messaging.	Callback:recap	Payoff:conclusion	rule of three or repetition	confident	informed	2	a bunch of different formats, a bunch of different messaging	-
+2351	2:15:14	We can now click share.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click share	-
+2352	2:15:16	We can click download.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click download	-
+2353	2:15:16	I'm going to place it like a,000 by,000 like this.	Continue:add	Teach:step	specific number	matter-of-fact	informed	1	1,000 by 1,000	-
+2354	2:15:20	And then download everything.	Continue:add	Teach:step	-	matter-of-fact	informed	1	download everything	-
+2355	2:15:20	Download this one too.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Download this one too	-
+2356	2:15:22	1,000 by,000 by download.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	1,000 by,000 by download	-
+2357	2:15:25	Download this one too.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	Download this one too	Repeats line 2355 word for word.
+2358	2:15:25	And there we go.	Answer:delivers a promise	Aside:demo reaction	-	matter-of-fact	informed	1	And there we go	-
+2359	2:15:27	Now we have all of our ads for our first campaign.	Callback:recap	Payoff:conclusion	-	confident	informed	2	all of our ads for our first campaign	-
+2360	2:15:30	And I'm going to show you two campaign structures that I usually use when I'm running ads.	Pivot:new topic	Re-hook:tease ahead	tease of what's coming; specific number	confident	curious	2	two campaign structures that I usually use	-
+2361	2:15:33	It's going to be good.	Continue:add	Re-hook:best part coming	-	excited	curious	2	It's going to be good	-
+2362	2:15:34	Let's get into it.	Continue:add	Re-hook:tease ahead	-	excited	curious	1	Let's get into it	-
+2363	2:15:34	When we have all of our ads, a lot of them coming from organic content, both carousels, both winning ads, and then all of the static ads that we just created.	Callback:recap	Setup:context	-	matter-of-fact	informed	1	When we have all of our ads	-
+2364	2:15:42	Now, it's time to actually create the campaign.	Pivot:zoom in	Setup:context	-	matter-of-fact	informed	1	time to actually create the campaign	-
+2365	2:15:46	So, right now, I think we probably have around like 30 ads in here.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	around like 30 ads in here	-
+2366	2:15:49	And we probably have maybe like 10 10 ads in here.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	maybe like 10 10 ads	-
+2367	2:15:52	And then all of these image ads, we have around 15.	Continue:add	Proof:number	specific number	matter-of-fact	informed	1	we have around 15	-
+2368	2:15:54	So, we have maybe like 30 40 ads to start with that we can test.	Continue:add	Claim:assertion	specific number	matter-of-fact	informed	1	30 40 ads to start with	Sums the three counts before.
+2369	2:15:59	And you might think that that is a lot of volume,	Continue:add	Viewer voice:voices an objection	direct you	matter-of-fact	validated	1	you might think that that is a lot	-
+2370	2:16:01	but in ad terms, that's actually very low volume, especially when you start increasing the ad spend.	Disagree:correct	Contrast:expectation vs reality	-	confident	surprised	2	actually very low volume	-
+2371	2:16:07	For now, we're not going to spend an insane amount.	Continue:add	Setup:context	-	calm teacher	relieved	1	not going to spend an insane amount	-
+2372	2:16:08	I wouldn't recommend that when you start ads that you spend a crazy amount.	Continue:explain	Teach:warning	direct you	calm teacher	relieved	2	I wouldn't recommend	-
+2373	2:16:11	For now, we're just going to get it to a point where it's profitable to run.	Continue:add	Claim:assertion	-	calm teacher	informed	1	a point where it's profitable to run	-
+2374	2:16:14	So, go inside of your ads manager.	Continue:add	Teach:step	direct you	matter-of-fact	informed	1	go inside of your ads manager	-
+2375	2:16:16	And the first thing we need to do when setting up a campaign is that we need to set the success criteria.	Continue:add	Teach:step	-	calm teacher	informed	1	set the success criteria	-
+2376	2:16:21	And this, of course, depends on what kind of business that you're running your content to.	Continue:explain	Claim:assertion	direct you	calm teacher	informed	1	depends on what kind of business	-
+2377	2:16:25	So, this would usually be like booking appointments or getting sales or selling an e-commerce product or selling a digital product or whatever you're funneling your content to.	Continue:example-of	Setup:context	rule of three or repetition	calm teacher	informed	1	booking appointments or getting sales	-
+2378	2:16:35	That is what you want to set up your ads for.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	That is what you want to set up your ads for	-
+2379	2:16:37	What I want to run ads for is our community that's $7 a month where people get a 7-day free trial.	Pivot:zoom in	Proof:example	specific number	matter-of-fact	informed	1	our community that's $7 a month	-
+2380	2:16:41	There's already 165,000 members inside of here.	Escalate:bigger number	Proof:number	specific number	confident	impressed	2	already 165,000 members	-
+2381	2:16:46	So, basically what I want to do is that I want to run ads to this community.	Continue:add	Setup:context	-	matter-of-fact	informed	1	run ads to this community	-
+2382	2:16:50	People are going to sign up for a free trial.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	sign up for a free trial	-
+2383	2:16:51	Some of them are going to want to stay in the community.	Continue:add	Setup:context	-	matter-of-fact	informed	1	want to stay in the community	-
+2384	2:16:52	So, we want to set this like a free trial sign up as the success criteria.	Continue:add	Teach:step	-	calm teacher	informed	1	free trial sign up as the success criteria	-
+2385	2:16:56	And we're going to do that through the conversions API.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	through the conversions API	-
+2386	2:16:58	And school that I'm using already has a conversion API.	Continue:explain	Proof:demo	named person or brand	matter-of-fact	informed	1	school that I'm using already has	Skool is the community platform.
+2387	2:17:04	You can see that I have the meta pixel tracking on right here.	Continue:add	Proof:demo	direct you	matter-of-fact	informed	1	meta pixel tracking on right here	-
+2388	2:17:08	So, that's what we're going to be using.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	that's what we're going to be using	-
+2389	2:17:09	The way that you use the conversions API, this could also be when you book an appointment.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	could also be when you book an appointment	-
+2390	2:17:13	It could be when someone signs up as a lead, whatever you want to optimize for.	Continue:example-of	Claim:assertion	-	calm teacher	informed	1	whatever you want to optimize for	-
+2391	2:17:16	One thing I will say though that in 2026, the way to give Facebook the best data is to send something where it's a qualified lead.	Escalate:sharper claim	Teach:tip	specific number; named person or brand	confident	curious	2	best data is to send something where it's a qualified lead	-
+2392	2:17:25	Let me explain to you what I mean.	Continue:explain	Re-hook:tease ahead	direct you	calm teacher	curious	1	Let me explain to you what I mean	-
+2393	2:17:25	The way that Facebook ads work is that you set some kind of goal.	Continue:explain	Setup:definition	named person or brand	calm teacher	informed	1	you set some kind of goal	-
+2394	2:17:28	And what Facebook will then see is that okay, this is what you want.	Continue:explain	Setup:definition	-	calm teacher	informed	1	this is what you want	Voices Facebook's algorithm.
+2395	2:17:32	You want this kind of goal.	Continue:add	Setup:definition	-	calm teacher	informed	1	You want this kind of goal	Voices Facebook's algorithm.
+2396	2:17:34	So, I'm going to show your ads to people where you're going to reach that goal.	Continue:explain	Setup:definition	-	calm teacher	informed	1	show your ads to people	Voices Facebook's algorithm.
+2397	2:17:38	And there are kind of like two ways to how you can set this goal.	Continue:add	Teach:framework name	specific number; open loop	calm teacher	curious	1	two ways to how you can set this goal	-
+2398	2:17:40	First way is that you can set it early in the funnel.	Continue:add	Teach:step	list counter	calm teacher	informed	1	set it early in the funnel	-
+2399	2:17:45	Let's say this is your funnel and people in the start they see your content or they would see our ad.	Continue:explain	Proof:analogy	-	calm teacher	informed	1	Let's say this is your funnel	-
+2400	2:17:50	This is how people get to know us and then after that they sign up as a lead.	Continue:add	Proof:analogy	-	calm teacher	informed	1	then they sign up as a lead	-
+2401	2:17:53	After that they might book an appointment before they end up being a sale.	Continue:add	Proof:analogy	-	calm teacher	informed	1	book an appointment before they end up being a sale	-
+2402	2:17:58	This is what your basic funnel will look like right when it then comes to running ads and setting this goal.	Callback:recap	Setup:definition	-	calm teacher	informed	1	what your basic funnel will look like	-
+2403	2:18:06	Because this goal is extremely important and I'm going to show you how you set it in your campaign in just a second.	Continue:explain	Re-hook:tease ahead	tease of what's coming	confident	curious	2	this goal is extremely important	-
+2404	2:18:11	But when you set this goal, we can set it for different things.	Continue:add	Claim:assertion	-	calm teacher	informed	1	set it for different things	-
+2405	2:18:14	We could set the goal to be impressions or clicks.	Continue:example-of	Setup:context	-	calm teacher	informed	1	impressions or clicks	-
+2406	2:18:16	Like, I'm going to set this ad and my goal is just for you to show this ad to as many people as possible.	Continue:example-of	Proof:example	-	calm teacher	informed	1	show this ad to as many people as possible	-
+2407	2:18:23	The problem with that is that Facebook will then do whatever it takes to for you to reach this goal, which is to show your ad to a bunch of unqualified prospects.	Judge:criticize	Problem:mistake	-	confident	informed	2	a bunch of unqualified prospects	-
+2408	2:18:30	It's a little better if you set it to leads.	Continue:add	Claim:assertion	-	calm teacher	informed	1	a little better if you set it to leads	-
+2409	2:18:32	Let's say that you have a lead form.	Continue:example-of	Proof:example	-	calm teacher	informed	1	you have a lead form	-
+2410	2:18:34	So, basically, it's like a form where someone answers a couple of questions.	Continue:explain	Setup:definition	-	calm teacher	informed	1	a form where someone answers a couple of questions	-
+2411	2:18:38	If someone fills that out, it probably means they're interested in whatever service that you are providing. and that makes them a little more qualified.	Continue:explain	Claim:assertion	-	calm teacher	informed	1	makes them a little more qualified	-
+2412	2:18:43	So that's a little better.	Judge:verdict	Payoff:conclusion	-	calm teacher	informed	1	that's a little better	-
+2413	2:18:45	Even better is if you set the goal to be appointments because now Facebook is only going to show your ads to people that actually want to book an appointment.	Escalate:sharper claim	Claim:assertion	-	confident	informed	2	Even better is if you set the goal to be appointments	-
+2414	2:18:52	And if you can, and it's not all businesses that can do this,	Continue:add	Claim:assertion	-	calm teacher	informed	1	not all businesses that can do this	-
+2415	2:18:56	but if you can set it to a sale and send that data back to Facebook, so basically let people know, okay, these are the kind of people that convert from a sale, send that data back to Facebook, because now Facebook is going to start optimizing and show your ads to as many people that are similar to the people that actually buy.	Escalate:sharper claim	Teach:tip	-	confident	motivated	2	people that actually buy	-
+2416	2:19:11	And what you set your goal to depends on the kind of business that you're running.	Continue:explain	Claim:rule	-	calm teacher	informed	1	depends on the kind of business	-
+2417	2:19:17	Because sometimes if you're selling something for like $50,000 and you only have maybe like five clients, then sending this back would not be enough data for Facebook to work on.	Continue:example-of	Problem:obstacle	specific number	calm teacher	informed	1	$50,000 and you only have maybe like five clients	-
+2418	2:19:24	So then it makes sense to either do appointment or leads.	Continue:add	Teach:tip	-	calm teacher	informed	1	either do appointment or leads	-
+2419	2:19:27	So there are kind of like two ways that you can set the goal.	Callback:recap	Teach:framework name	specific number	calm teacher	informed	1	two ways that you can set the goal	-
+2420	2:19:29	You can either set it in what I call like the early part of the funnel.	Continue:add	Teach:step	list counter	calm teacher	informed	1	the early part of the funnel	-
+2421	2:19:33	And here you're going to get more volume, so you're going to get a lower cost per lead,	Continue:explain	Stakes:gain	-	calm teacher	informed	1	lower cost per lead	-
+2422	2:19:37	but the lead is also going to be more unqualified.	Reverse:twist	Problem:obstacle	-	calm teacher	informed	1	the lead is also going to be more unqualified	-
+2423	2:19:39	Or you can set it to the later stage. and then you're going to have fewer leads,	Continue:add	Teach:step	list counter	calm teacher	informed	1	set it to the later stage	Second option; ends with its downside (fewer leads).
+2424	2:19:42	but they are also going to be more qualified.	Reverse:twist	Stakes:gain	-	calm teacher	informed	1	they are also going to be more qualified	-
+2425	2:19:44	And when you have fewer leads, of course, you're paying more per lead as well.	Continue:add	Problem:obstacle	-	calm teacher	informed	1	paying more per lead	-
+2426	2:19:47	So, there is a trade-off.	Judge:verdict	Payoff:conclusion	-	calm teacher	informed	1	there is a trade-off	-
+2427	2:19:49	However, generally speaking, if you can optimize for the end of this to give Facebook better data on who actually converts, you will have a higher rorowaz, which basically just means your return on ad spend.	Reverse:twist	Payoff:lesson	-	confident	motivated	2	you will have a higher rorowaz	ROAS (return on ad spend), mis-captioned.
+2428	2:20:00	So, how much do you get in return?	Continue:explain	Setup:rhetorical question	-	calm teacher	informed	1	how much do you get in return	-
+2429	2:20:02	If you have a 2x rorowass, it means you pay $1 to Facebook and you get $2 back.	Answer:answers own question	Proof:example	specific number	calm teacher	informed	1	pay $1 to Facebook and you get $2 back	-
+2430	2:20:06	If you have a 5x rorowz, it means that you pay $1 to Facebook.	Escalate:bigger number	Proof:example	specific number	calm teacher	informed	1	If you have a 5x rorowz	-
+2431	2:20:10	So you invest $1 and you get $5 back.	Continue:explain	Proof:example	specific number	calm teacher	impressed	2	you get $5 back	-
+2432	2:20:12	So of course you try to have the highest rorowaz as possible, the highest return.	Judge:verdict	Payoff:conclusion	superlative	calm teacher	informed	1	the highest return	-
+2433	2:20:16	So in our example, for the ads that I'm setting up right now, we want to run it to this paid community cuz it's a pretty good balance.	Pivot:back to main topic	Proof:example	-	matter-of-fact	informed	1	it's a pretty good balance	-
+2434	2:20:22	It is at the point of sale because people sign up for a free trial, which means they're obviously committed,	Continue:explain	Claim:assertion	-	calm teacher	informed	1	they're obviously committed	Turn follows on the next line.
+2435	2:20:28	but it's still not too much of an ask.	Reverse:twist	Claim:assertion	-	calm teacher	informed	1	still not too much of an ask	-
+2436	2:20:30	Like if you just ran ads directed to a $50,000 product, I doubt you're going to get any to sign up to that.	Continue:example-of	Contrast:expectation vs reality	specific number	confident	amused	2	I doubt you're going to get any	-
+2437	2:20:34	So depending on the service, you want to choose a good point in the funnel.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	choose a good point in the funnel	-
+2438	2:20:37	But for our scenario right here, we can set it to a free trial.	Pivot:back to main topic	Teach:step	-	matter-of-fact	informed	1	set it to a free trial	-
+2439	2:20:40	The way that you send the data back cuz it's all a data game.	Continue:explain	Claim:assertion	-	confident	informed	2	it's all a data game	-
+2440	2:20:42	You want to give as good data as possible back to Facebook.	Continue:explain	Teach:tip	direct you	calm teacher	informed	1	give as good data as possible	-
+2441	2:20:46	And how you send the data back depends a bit on the platform or website or whatever it is that you're setting up.	Continue:add	Claim:assertion	-	calm teacher	informed	1	depends a bit on the platform	-
+2442	2:20:52	So what you need to do is that you just ask Claude, "How do I set this up?" Claude is going to give you a guide for how you set it up for a specific scenario.	Answer:delivers a promise	Teach:tip	named person or brand; direct you	calm teacher	relieved	2	just ask Claude, How do I set this up	-
+2443	2:20:58	But you can see in this data set right here, we have our free community.	Pivot:back to main topic	Proof:demo	direct you	matter-of-fact	informed	1	in this data set right here	-
+2444	2:21:01	And this is already tracking the amount of traffic that we are getting.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	already tracking the amount of traffic	-
+2445	2:21:06	Like we're getting around like a,000 views in traffic every day.	Continue:add	Proof:number	specific number	matter-of-fact	impressed	1	around like a,000 views in traffic every day	-
+2446	2:21:09	And it's also calculating the amount of signups that we are getting as well, which is kind of like the same as the purchase.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	calculating the amount of signups	-
+2447	2:21:14	However, right now I can see that it says no recent activity.	Reverse:twist	Problem:obstacle	-	matter-of-fact	informed	1	it says no recent activity	-
+2448	2:21:16	So I probably need to reconnect it again to make sure that the data is actually flowing.	Continue:explain	Proof:demo	-	matter-of-fact	informed	1	need to reconnect it again	-
+2449	2:21:22	So I'm going to do that right quick and then I'll be right back.	Continue:add	Aside:self-talk or meta	-	matter-of-fact	informed	1	I'll be right back	-
+2450	2:21:24	Great.	Answer:delivers a promise	Aside:demo reaction	-	matter-of-fact	informed	1	Great	-
+2451	2:21:24	Now it should be working.	Continue:add	Aside:demo reaction	-	matter-of-fact	relieved	1	Now it should be working	-
+2452	2:21:24	So, we should be able to go to campaigns and then set up our first campaign.	Continue:add	Teach:step	-	matter-of-fact	informed	1	set up our first campaign	-
+2453	2:21:29	In this course, I'm going to show you how to set up two different types of campaigns.	Continue:add	Re-hook:tease ahead	specific number; tease of what's coming	confident	curious	2	two different types of campaigns	-
+2454	2:21:32	The first one is just a cold campaign that goes out to a broad audience that just shows your content to more people, which also will get conversions.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	a cold campaign that goes out to a broad audience	-
+2455	2:21:40	And the second type of campaign will be a campaign that goes directly to your followers so you can convert more often.	Continue:add	Teach:framework name	list counter	calm teacher	informed	1	goes directly to your followers	-
+2456	2:21:47	Click create.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Click create	-
+2457	2:21:47	And now comes the campaign objective.	Continue:add	Teach:step	-	matter-of-fact	informed	1	now comes the campaign objective	-
+2458	2:21:49	So, this was the goal that we just talked about.	Callback:returns to an earlier point	Setup:context	-	matter-of-fact	informed	1	the goal that we just talked about	-
+2459	2:21:50	And for us, it's going to be sales.	Continue:add	Teach:step	-	matter-of-fact	informed	1	it's going to be sales	-
+2460	2:21:52	So, we can click continue.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click continue	-
+2461	2:21:53	And there we go.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	And there we go	-
+2462	2:21:53	And the first campaign I'm just going to call it broad signups free school free trial live video ad buying type set it to auction campaign objective set it to sales and then we set it to campaign budget and I'm going to start at around $30 a day.	Continue:add	Teach:step	specific number	matter-of-fact	informed	1	start at around $30 a day	Long unpunctuated run of settings.
+2463	2:22:09	Could also start with lower than that.	Continue:add	Teach:tip	-	calm teacher	informed	1	start with lower than that	-
+2464	2:22:11	Just be prepared that it's going to take longer for Facebook in order to find out what audience actually converts.	Continue:explain	Teach:warning	-	calm teacher	informed	1	going to take longer for Facebook	-
+2465	2:22:16	Campaign bid strategy.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Campaign bid strategy	-
+2466	2:22:16	We're going to set it to highest volume.	Continue:add	Teach:step	-	matter-of-fact	informed	1	set it to highest volume	-
+2467	2:22:17	And then we go to the ads set here on the left hand side.	Continue:add	Teach:step	-	matter-of-fact	informed	1	go to the ads set	-
+2468	2:22:21	I'm just going to call this broad campaign one.	Continue:add	Teach:step	-	matter-of-fact	informed	1	call this broad campaign one	-
+2469	2:22:23	Actually, in the this one right here, I'm going to call it broad campaign one.	Disagree:correct	Teach:step	-	matter-of-fact	informed	1	Actually, in the this one right here	Corrects where the name goes.
+2470	2:22:29	I already know it's going to be the free school.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	it's going to be the free school	-
+2471	2:22:30	So, I'm just going to write the date, which is the 18th of August.	Continue:add	Teach:step	-	matter-of-fact	informed	1	write the date	-
+2472	2:22:34	Same with this one.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	Same with this one	-
+2473	2:22:34	This just makes it easy to know, okay, when did I actually start the campaign.	Continue:explain	Teach:tip	-	calm teacher	informed	1	makes it easy to know	-
+2474	2:22:37	There we go.	Continue:add	Aside:demo reaction	-	matter-of-fact	informed	1	There we go	-
+2475	2:22:39	So, now we are inside of the adset.	Continue:add	Setup:context	-	matter-of-fact	informed	1	now we are inside of the adset	-
+2476	2:22:41	Customer life cycle strategy, we set it to get conversions from all audiences.	Continue:add	Teach:step	-	matter-of-fact	informed	1	get conversions from all audiences	-
+2477	2:22:44	And then conversion location, we set it to website.	Continue:add	Teach:step	-	matter-of-fact	informed	1	set it to website	-
+2478	2:22:47	The performance goal is going to be to maximize number of conversions.	Continue:add	Teach:step	-	matter-of-fact	informed	1	maximize number of conversions	-
+2479	2:22:51	And the data set is the one that we just created which is the free community.	Callback:returns to an earlier point	Teach:step	-	matter-of-fact	informed	1	the one that we just created	-
+2480	2:22:54	And then we can select the event which will be purchase like this.	Continue:add	Teach:step	-	matter-of-fact	informed	1	the event which will be purchase	-
+2481	2:22:59	This should fix itself because I just reconnected it.	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1	This should fix itself	-
+2482	2:23:01	And there we go.	Answer:delivers a promise	Aside:demo reaction	-	matter-of-fact	informed	1	And there we go	-
+2483	2:23:02	Cost per goal will be none.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Cost per goal will be none	-
+2484	2:23:02	We're not going to set a cost per goal.	Continue:add	Teach:step	rule of three or repetition	matter-of-fact	informed	1	not going to set a cost per goal	-
+2485	2:23:04	And the attribution model will just be standard.	Continue:add	Teach:step	-	matter-of-fact	informed	1	attribution model will just be standard	-
+2486	2:23:08	We don't need to set a spending limit.	Continue:add	Teach:step	-	matter-of-fact	informed	1	don't need to set a spending limit	-
+2487	2:23:10	We just go down.	Continue:add	Teach:step	-	matter-of-fact	informed	1	We just go down	-
+2488	2:23:10	And for the audience, I like to keep it as broad as possible.	Continue:add	Teach:tip	-	confident	informed	1	keep it as broad as possible	-
+2489	2:23:14	Right here, I have a list of countries.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	a list of countries	-
+2490	2:23:15	And what I'll do is that I'm going to paste this doc in the description of this video.	Continue:add	CTA:link	-	matter-of-fact	wanting	1	paste this doc in the description	-
+2491	2:23:18	But I can copy all of these countries and then we can go to locations and countries.	Continue:add	Teach:step	-	matter-of-fact	informed	1	copy all of these countries	-
+2492	2:23:21	I can click add locations in bulk and then type countries.	Continue:add	Teach:step	-	matter-of-fact	informed	1	add locations in bulk	-
+2493	2:23:26	And I'm going to paste all of these in and click match locations.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click match locations	-
+2494	2:23:27	And basically what's inside of this right here is all of the countries where I've seen conversions before.	Continue:explain	Claim:assertion	-	confident	informed	1	countries where I've seen conversions before	-
+2495	2:23:33	So these are a bit richer countries where it makes sense to put ad spend.	Continue:explain	Claim:assertion	-	matter-of-fact	informed	1	a bit richer countries	-
+2496	2:23:37	It says one location can be added.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	one location can be added	-
+2497	2:23:39	That's fine.	Agree:confirm	Aside:demo reaction	-	matter-of-fact	informed	1	That's fine	-
+2498	2:23:41	Click add 91 locations.	Continue:add	Teach:step	specific number	matter-of-fact	informed	1	add 91 locations	-
+2499	2:23:41	And this gives us a very very broad audience of a lot of countries that we can run ads to.	Continue:explain	Stakes:gain	rule of three or repetition	confident	informed	1	a very very broad audience	-
+2500	2:23:45	I can see right here the minimum age in Thailand is 20 instead of 18.	Reverse:twist	Problem:obstacle	named person or brand	matter-of-fact	informed	1	the minimum age in Thailand is 20	-
+2501	2:23:49	So what I'll do is that I'm going to find Thailand.	Continue:add	Teach:step	-	matter-of-fact	informed	1	I'm going to find Thailand	-
+2502	2:23:53	I'll remove that right quick.	Continue:add	Teach:step	-	matter-of-fact	informed	1	remove that right quick	-
+2503	2:23:56	That removes that issue.	Answer:closes a question	Aside:demo reaction	-	matter-of-fact	informed	1	That removes that issue	-
+2504	2:23:56	And then two tasks are required to deliver your ads to Singapore and Taiwan.	Continue:add	Problem:obstacle	named person or brand	matter-of-fact	informed	1	Singapore and Taiwan	-
+2505	2:24:00	Stick tasks.	Continue:add	Proof:demo	-	matter-of-fact	confused	1	Stick tasks	Garbled caption, likely reading the on-screen warning.
+2506	2:24:02	Actually, we also just going to remove those.	Continue:add	Teach:step	-	matter-of-fact	informed	1	we also just going to remove those	-
+2507	2:24:03	Can be asked to do that as well.	Continue:add	Proof:demo	-	matter-of-fact	confused	1	Can be asked to do that as well	Garbled caption.
+2508	2:24:05	Going to remove Taiwan and we'll remove Singapore.	Continue:add	Teach:step	-	matter-of-fact	informed	1	remove Taiwan and we'll remove Singapore	-
+2509	2:24:08	They have some additional rules when running ads.	Continue:explain	Problem:obstacle	-	matter-of-fact	informed	1	some additional rules	-
+2510	2:24:09	Don't want to bother setting that up right now.	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1	Don't want to bother	-
+2511	2:24:11	This looks good.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	This looks good	-
+2512	2:24:12	And then there's quickly need to take review requirements right here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	review requirements right here	-
+2513	2:24:15	Everything else right here, we're just going to keep broad.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	just going to keep broad	-
+2514	2:24:17	You need to set an advertiser profile if you don't have one already.	Continue:add	Teach:step	direct you	calm teacher	informed	1	You need to set an advertiser profile	-
+2515	2:24:21	Placements we also just keep broad.	Continue:add	Teach:tip	rule of three or repetition	matter-of-fact	informed	1	Placements we also just keep broad	-
+2516	2:24:22	If you're selling a higher ticket product, like $7 a month is not too much.	Continue:add	Claim:assertion	specific number	calm teacher	informed	1	$7 a month is not too much	-
+2517	2:24:26	But if you're selling a higher ticket product, then it makes sense to remove some of these countries.	Reverse:twist	Teach:tip	-	calm teacher	informed	1	makes sense to remove some of these countries	-
+2518	2:24:30	The second half is kind of like the tier 2 countries.	Continue:explain	Setup:definition	-	calm teacher	informed	1	the tier 2 countries	-
+2519	2:24:32	First half is the tier one countries in terms of like spending power in the country.	Continue:explain	Setup:definition	-	calm teacher	informed	1	the tier one countries	-
+2520	2:24:35	So you can remove the ones that you don't think would fit.	Continue:add	Teach:tip	direct you	calm teacher	informed	1	remove the ones that you don't think would fit	-
+2521	2:24:39	Scroll down and now comes the ad.	Pivot:zoom in	Teach:step	-	matter-of-fact	informed	1	now comes the ad	-
+2522	2:24:39	So I'm basically just going to write campaign one.	Continue:add	Teach:step	-	matter-of-fact	informed	1	write campaign one	-
+2523	2:24:44	Add one.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Add one	Ad one (caption spells add).
+2524	2:24:44	And now we are at the ad level.	Continue:add	Setup:context	-	matter-of-fact	informed	1	now we are at the ad level	-
+2525	2:24:46	I've called it campaign one.	Callback:repeats a phrase	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	I've called it campaign one	-
+2526	2:24:46	Add one.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	Add one	Repeats line 2523 word for word.
+2527	2:24:48	The Facebook page is going to be AI with Albert.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	AI with Albert	-
+2528	2:24:50	The Instagram profile is going to be the Instagram profile we added.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	the Instagram profile we added	-
+2529	2:24:53	And for the Brad's profile, we're just going to use our Instagram profile.	Continue:add	Teach:step	-	matter-of-fact	informed	1	just use our Instagram profile	-
+2530	2:24:57	Now we're going to click create ad.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click create ad	-
+2531	2:24:57	I'm going to show you in a second how we can also use an existing post.	Continue:add	Re-hook:tease ahead	tease of what's coming	matter-of-fact	curious	1	I'm going to show you in a second	-
+2532	2:25:00	But for now, click create ad.	Pivot:back to main topic	Teach:step	-	matter-of-fact	informed	1	for now, click create ad	-
+2533	2:25:03	And now for the website URL, I'm going to choose school.com/ regroup/about.	Continue:add	Teach:step	named person or brand	matter-of-fact	informed	1	school.com/ regroup/about	-
+2534	2:25:11	That's the link to the school community.	Continue:explain	Setup:context	-	matter-of-fact	informed	1	the link to the school community	-
+2535	2:25:13	Paste that in.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Paste that in	-
+2536	2:25:13	Now it's time to set up our ads.	Continue:add	Setup:context	-	matter-of-fact	informed	1	time to set up our ads	-
+2537	2:25:16	I can see that it right now says that the ad account doesn't have access to our Instagram account.	Reverse:twist	Problem:obstacle	-	matter-of-fact	informed	1	doesn't have access to our Instagram account	-
+2538	2:25:19	We can fix that by going into business settings right here.	Answer:closes a question	Teach:step	-	calm teacher	relieved	1	We can fix that	-
+2539	2:25:24	Then going into Instagram accounts, clicking on the Instagram account that we've just connected, and then click connected as, and then connect the ad account like this.	Continue:add	Teach:step	-	matter-of-fact	informed	1	connect the ad account like this	-
+2540	2:25:31	Bit of a funny setup,	Judge:criticize	Aside:self-talk or meta	-	amused	amused	1	Bit of a funny setup	-
+2541	2:25:33	but it needs to be done.	Agree:concede	Aside:self-talk or meta	-	matter-of-fact	informed	1	it needs to be done	-
+2542	2:25:34	Now the Instagram account is connected.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	the Instagram account is connected	-
+2543	2:25:37	And now this should work if I add it now.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	this should work if I add it now	-
+2544	2:25:39	Let me just refresh this right quick.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	refresh this right quick	-
+2545	2:25:41	Great.	Answer:delivers a promise	Aside:demo reaction	-	matter-of-fact	informed	1	Great	-
+2546	2:25:41	I just had to refresh a couple of times,	Continue:explain	Aside:self-talk or meta	-	matter-of-fact	informed	1	refresh a couple of times	Turn follows on the next line.
+2547	2:25:43	but now it shows my actual Instagram account.	Reverse:twist	Proof:demo	-	matter-of-fact	relieved	1	now it shows my actual Instagram account	-
+2548	2:25:44	We don't need to connect this.	Continue:add	Teach:step	-	matter-of-fact	informed	1	We don't need to connect this	-
+2549	2:25:46	That's good.	Judge:praise	Aside:demo reaction	-	matter-of-fact	informed	1	That's good	-
+2550	2:25:46	We click create ad and then we do manual upload and then we do a single image or video.	Continue:add	Teach:step	-	matter-of-fact	informed	1	single image or video	-
+2551	2:25:53	For the website URL, we've already inserted this link right here.	Callback:returns to an earlier point	Teach:step	-	matter-of-fact	informed	1	we've already inserted this link	-
+2552	2:25:54	We need to make sure that's 100% correct because we don't want to send traffic the wrong way.	Escalate:raise stakes	Teach:warning	superlative	confident	informed	2	100% correct	-
+2553	2:25:59	And then for the media, for now, I'm just going to delete this right here.	Continue:add	Teach:step	-	matter-of-fact	informed	1	delete this right here	-
+2554	2:26:02	And then we're going to click setup creative.	Continue:add	Teach:step	-	matter-of-fact	informed	1	click setup creative	-
+2555	2:26:04	We're going to set up an image ad.	Continue:add	Teach:step	-	matter-of-fact	informed	1	set up an image ad	-
+2556	2:26:06	And now it's time to set up all of our ads.	Continue:add	Setup:context	-	matter-of-fact	informed	1	time to set up all of our ads	-
+2557	2:26:07	So I'm just going to start with the ad one that we created from Canva.	Callback:returns to an earlier point	Teach:step	named person or brand	matter-of-fact	informed	1	the ad one that we created from Canva	-
+2558	2:26:11	Click next.	Continue:add	Teach:step	-	matter-of-fact	informed	1	Click next	-
+2559	2:26:11	And now it's time to write a primary text and a headline and then a call to action.	Continue:add	Teach:framework name	rule of three or repetition	calm teacher	informed	1	primary text and a headline and then a call to action	-
+2560	2:26:16	As the call to action, I always like to use learn more.	Continue:add	Teach:tip	-	confident	informed	1	I always like to use learn more	-
+2561	2:26:21	And for the primary text, I created this document right here.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	I created this document	-
+2562	2:26:23	I'll also leave a link for that below,	Continue:add	CTA:link	-	matter-of-fact	wanting	1	I'll also leave a link for that below	Turn follows on the next line.
+2563	2:26:25	but it basically says here's the harsh truth.	Pivot:zoom in	Proof:demo	-	matter-of-fact	curious	2	here's the harsh truth	Reads his ad copy.
+2564	2:26:29	If you don't learn AI, you will get left behind.	Continue:add	Proof:demo	-	matter-of-fact	anxious or FOMO	2	you will get left behind	Reads his ad copy.
+2565	2:26:30	But the good news is, and then it basically just says need to update this.	Reverse:twist	Proof:demo	-	matter-of-fact	informed	1	But the good news is	Reads ad copy then notes it needs updating.
+2566	2:26:34	We just launched the 7-day challenge that takes you from a beginner to an entrepreneur in 7 days.	Continue:add	Proof:demo	specific number	matter-of-fact	informed	1	from a beginner to an entrepreneur in 7 days	Reads his ad copy.
+2567	2:26:36	This how to join, try the challenge, copy the trigger, update your trigger.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	try the challenge, copy the trigger	Reads his ad copy.
+2568	2:26:39	And the best thing when you complete the trigger, this needs to update as well.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	this needs to update as well	-
+2569	2:26:43	It's basically based on an old ad I created that works well.	Continue:explain	Proof:personal story	-	confident	informed	1	based on an old ad I created that works well	-
+2570	2:26:45	When you complete the trigger, you get free software deals.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	you get free software deals	Reads his ad copy.
+2571	2:26:48	So, if you actually committed, you get to try everything.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	you get to try everything	Reads his ad copy.
+2572	2:26:51	Free go high level trial, free AI course, and network for free.	Continue:add	Proof:demo	rule of three or repetition	matter-of-fact	informed	1	Free go high level trial, free AI course	Reads his ad copy.
+2573	2:26:55	Free 7 days. subscribing the challenge below and then of course we're going to insert the link to the actual challenge below in the ad.	Continue:add	Proof:demo	-	matter-of-fact	informed	1	insert the link to the actual challenge	-
+2574	2:27:03	So the way that I usually create ads and I'll explain to you why I've created that like this when we actually create the ad,	Continue:explain	Re-hook:tease ahead	tease of what's coming	calm teacher	curious	1	I'll explain to you why	Turn follows on the next line.
+2575	2:27:08	but basically you want a hook that hooks people in that gets people to watch.	Continue:explain	Teach:framework name	-	calm teacher	informed	2	a hook that hooks people in	-
+2576	2:27:11	Then you want to explain what it is that you're doing and at the end you want to drop another link which gets people to click for the headline.	Continue:add	Teach:framework name	-	calm teacher	informed	1	drop another link which gets people to click	-
+2577	2:27:17	I like to split test a couple.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	I like to split test a couple	-
+2578	2:27:19	So we're also going to have start for free right here and we can add a couple of options.	Continue:example-of	Teach:step	-	matter-of-fact	informed	1	start for free right here	-
+2579	2:27:23	And basically how this works is that Facebook's then going to split test your headlines and find the ones that performs the best.	Continue:explain	Solution:how it works	named person or brand	calm teacher	informed	1	split test your headlines and find the ones	-
+2580	2:27:28	And then I usually don't include a description.	Continue:add	Teach:tip	-	matter-of-fact	informed	1	I usually don't include a description	-
