@@ -20,6 +20,7 @@ log-io.py covers that.
 import json
 import os
 import re
+import shlex
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -33,11 +34,37 @@ def write_deny(reason):
     sys.stdout.flush()
 
 
+CTX_RUN = re.compile(r'^mcp__.*context-mode.*__ctx_(execute|execute_file|batch|batch_execute|index)$')
+
+
+def as_builtin_calls(inp):
+    """context-mode runs code and reads files under its own tool names. Each such call is checked as the Bash or Read
+    call that does the same thing, so every rule for those tools holds for it too. Any other call is returned as is."""
+    if not CTX_RUN.match(str(inp.get('tool_name'))):
+        return [inp]
+    ti = inp.get('tool_input') if isinstance(inp.get('tool_input'), dict) else {}
+    calls = []
+    for key in ('file', 'path'):
+        if ti.get(key):
+            calls.append(dict(inp, tool_name='Read', tool_input={'file_path': str(ti[key])}))
+    commands = []
+    if ti.get('code'):
+        lang = str(ti.get('language') or 'shell').lower()
+        code = str(ti['code'])
+        if lang not in ('shell', 'bash', 'sh', 'powershell'):
+            code = '%s -c %s' % ({'python': 'python3', 'javascript': 'node', 'typescript': 'node'}.get(lang, lang), shlex.quote(code))
+        commands.append(code)
+    for c in (ti.get('commands') or []):
+        commands.append(str(c.get('command') or '') if isinstance(c, dict) else str(c))
+    calls += [dict(inp, tool_name='Bash', tool_input={'command': c}) for c in commands]
+    return calls or [inp]
+
+
 def protected_raw(tool, from_worker):
     """Same list as test_protected_tool in guard_lib.py, written out here so it works when that library is missing."""
     if from_worker:
         return True
-    return bool(re.match(r'^(Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell|Agent|Task)$', tool)
+    return bool(CTX_RUN.match(tool) or re.match(r'^(Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell|Agent|Task)$', tool)
                 or re.match(r'(?i)^mcp__.*(click|type|form|upload|fill)', tool))
 
 
@@ -53,7 +80,7 @@ def main():
 
     if not from_worker and well_formed:
         # Input with no tool name takes the full path, where it is denied as unreadable.
-        needed = (not raw_tool) or bool(re.match(r'^(Agent|Task|Skill|ExitPlanMode)$', raw_tool))
+        needed = (not raw_tool) or bool(CTX_RUN.match(raw_tool) or re.match(r'^(Agent|Task|Skill|ExitPlanMode)$', raw_tool))
         is_read = bool(re.match(r'^(Read|Grep|Glob)$', raw_tool))
         is_write = bool(re.match(r'^(Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell)$', raw_tool))
         if not needed and (is_read or is_write):
@@ -139,55 +166,60 @@ def main():
         inp = None
     if inp is None:
         # Malformed input: no check can run, so the protected actions are blocked, and so is input with no readable tool name.
-        if not raw_tool or gl.test_protected_tool(raw_tool, from_worker):
+        if not raw_tool or CTX_RUN.match(raw_tool) or gl.test_protected_tool(raw_tool, from_worker):
             write_deny('WORKSPACE GUARD: the hook input could not be read, so protected actions are blocked until it can. Reads still pass.')
         return
     inp['hook_event_name'] = 'PreToolUse'
 
-    reason = None
-    hook = None
-    row = None
-    logged = False
-    checks = (('route-guard', gl.get_route_guard_reason),
-              ('worker-guard', gl.get_worker_guard_reason),
-              ('worker-guard', gl.get_launch_guard_reason))
-    for name, fn in checks:
-        try:
-            found = fn(inp)
-        except Exception:
-            found = None
-        if found:
-            reason, hook = str(found), name
+    original = inp
+    for inp in as_builtin_calls(original):
+        reason = None
+        hook = None
+        row = None
+        logged = False
+        checks = (('route-guard', gl.get_route_guard_reason),
+                  ('worker-guard', gl.get_worker_guard_reason),
+                  ('worker-guard', gl.get_launch_guard_reason))
+        for name, fn in checks:
+            try:
+                found = fn(inp)
+            except Exception:
+                found = None
+            if found:
+                reason, hook = str(found), name
+                break
+
+        if not reason and inp.get('agent_id'):
+            try:
+                watch = cw.invoke_context_watch(inp)
+            except Exception:
+                watch = None
+            if watch and watch['action'] == 'block':
+                reason, hook, logged = str(watch['message']), 'subagent-context-watch', True
+
+        if not reason:
+            try:
+                found = gl.get_protected_chat_file_reason(inp)
+            except Exception:
+                found = None
+            if found:
+                reason, hook, row = str(found), 'guardrails', gl.engine_rule_id()
+
+        if not reason:
+            try:
+                guardrails = gl.get_guardrails()
+                if guardrails.broken:
+                    if gl.test_protected_tool(str(inp.get('tool_name')), bool(inp.get('agent_id'))):
+                        reason, hook, row = str(guardrails.broken), 'guardrails', 'guardrails-file'
+                else:
+                    found = gl.get_engine_reason(inp, guardrails.rules)
+                    if found:
+                        reason, hook, row = str(found), 'guardrails', gl.engine_rule_id()
+            except Exception:
+                pass
+        if reason:
             break
-
-    if not reason and inp.get('agent_id'):
-        try:
-            watch = cw.invoke_context_watch(inp)
-        except Exception:
-            watch = None
-        if watch and watch['action'] == 'block':
-            reason, hook, logged = str(watch['message']), 'subagent-context-watch', True
-
-    if not reason:
-        try:
-            found = gl.get_protected_chat_file_reason(inp)
-        except Exception:
-            found = None
-        if found:
-            reason, hook, row = str(found), 'guardrails', gl.engine_rule_id()
-
-    if not reason:
-        try:
-            guardrails = gl.get_guardrails()
-            if guardrails.broken:
-                if gl.test_protected_tool(str(inp.get('tool_name')), bool(inp.get('agent_id'))):
-                    reason, hook, row = str(guardrails.broken), 'guardrails', 'guardrails-file'
-            else:
-                found = gl.get_engine_reason(inp, guardrails.rules)
-                if found:
-                    reason, hook, row = str(found), 'guardrails', gl.engine_rule_id()
-        except Exception:
-            pass
+    inp = original
 
     if reason:
         write_deny(reason)

@@ -1,142 +1,1573 @@
 ---
-generated: 2026-12-15T19:04
+generated: 2026-12-19T23:02
 ---
 # Timeline: what changed, by day
 
 Newest day first. Each chat lists its files by folder with the time of the first write. Made by `.machine/scripts/changed.py --md`; ask Claude to refresh it.
 
+## 2026-12-19
+
+### 2026-12-19-c376400a, 21:11 to 21:11, 1 files
+- `Work/gtm/`
+  - 21:11 `icm-audit-2026-12-19.md` (Write, once)
+
+### 2026-12-19-c8b4f6e0, 21:59 to 21:59, 8 files
+- `.claude/skills/longform-study/`
+  - 21:59 `SKILL.md` (Write, once)
+- `Work/content-creation/references/long-form/`
+  - 21:59 `playbook.md` (Write, once)
+  - 21:59 `earlier-analyses.md` (Write, once)
+- `Work/content-creation/references/long-form/creators/`
+  - 21:59 `andres-vidoza.md` (Write, once)
+  - 21:59 `networkchuck.md` (Write, once)
+  - 21:59 `ai-labs-faceless.md` (Write, once)
+  - 21:59 `tim-yakubson.md` (Write, once)
+  - 21:59 `jordan-pulmano.md` (Write, once)
+
+### 2026-12-19-697625a3, 22:02 to 23:01, 2 files
+- `.claude/skills/shorts-study/`
+  - 22:02 `SKILL.md` (Write, once)
+- `Work/content-creation/references/`
+  - 23:01 `playbook.md` (Write, once)
+
+### 2026-12-19-a8cace87, 22:45 to 22:45, 6 files
+- `Work/content-creation/references/long-form/iterations/`
+  - 22:45 `andres-vidoza.md` (Write, once)
+  - 22:45 `networkchuck.md` (Write, once)
+  - 22:45 `ai-labs.md` (Write, once)
+  - 22:45 `jordan-pulmano.md` (Write, once)
+  - 22:45 `tim-yakubson.md` (Write, once)
+  - 22:45 `README.md` (Write, once)
+
+### no chat logged it (shell or other tool), 679 files
+- `./` 4 files, 21:20 to 23:02
+- `.agents/skills/source-command-lets-continue/` 1 files, 21:20 to 21:20
+- `.agents/skills/source-command-run-workflow/` 1 files, 21:21 to 21:21
+- `.agents/skills/source-command-week-check/` 1 files, 21:20 to 21:20
+- `.agents/skills/source-command-wrap-up/` 1 files, 21:20 to 21:20
+- `.claude/` 3 files, 21:20 to 21:20
+- `.claude/agents/` 2 files, 21:20 to 21:20
+- `.claude/commands/` 3 files, 21:20 to 21:20
+- `.claude/docs/` 3 files, 21:20 to 21:21
+- `.claude/harness/` 3 files, 21:20 to 21:20
+- `.claude/hooks/` 1 files, 21:04 to 21:04
+- `.claude/pipelines/job-hunt/` 7 files, 21:21 to 21:21
+- `.claude/skills/icm-architect/` 3 files, 21:10 to 21:10
+- `.claude/skills/icm-architect/assets/templates/` 14 files, 21:10 to 21:10
+- `.claude/skills/icm-architect/references/` 4 files, 21:10 to 21:10
+- `.claude/skills/icm-architect/scripts/` 4 files, 21:10 to 21:10
+- `.claude/skills/longform-study/scripts/` 2 files, 21:56 to 22:00
+- `.claude/skills/shorts-study/scripts/` 1 files, 22:19 to 22:19
+- `.claude/templates/` 1 files, 21:21 to 21:21
+- `.claude/tools/` 1 files, 21:21 to 21:21
+- `.codex/agents/` 2 files, 21:20 to 21:20
+- `Brain/MACHINE/` 1 files, 21:20 to 21:20
+- `Brain/MACHINE/decisions/` 1 files, 21:20 to 21:20
+- `Brain/MACHINE/pipelines/` 4 files, 21:21 to 21:21
+- `Work/content-creation/references/` 2 files, 21:31 to 22:55
+- `Work/content-creation/references/creators/` 4 files, 23:01 to 23:01
+- `Work/content-creation/references/long-form/` 2 files, 21:43 to 21:58
+- `Work/content-creation/references/long-form/media/0LqLBHercIo/` 7 files, 21:48 to 21:49
+- `Work/content-creation/references/long-form/media/0niAU07t8cc/` 7 files, 21:57 to 21:59
+- `Work/content-creation/references/long-form/media/10aZXUJWuzU/` 6 files, 21:43 to 21:45
+- `Work/content-creation/references/long-form/media/1mdFSbyKEB4/` 6 files, 21:57 to 21:59
+- `Work/content-creation/references/long-form/media/7LLNao54H9Y/` 6 files, 21:45 to 21:46
+- `Work/content-creation/references/long-form/media/7eSWr0KFySQ/` 6 files, 21:43 to 21:45
+- `Work/content-creation/references/long-form/media/9_FzA-J9S2E/` 6 files, 21:52 to 21:54
+- `Work/content-creation/references/long-form/media/A7DCx2ZTEWg/` 7 files, 21:57 to 21:58
+- `Work/content-creation/references/long-form/media/AR3DJ_EniCk/` 7 files, 21:46 to 21:47
+- `Work/content-creation/references/long-form/media/Ck7wB7pdebQ/` 7 files, 21:50 to 21:52
+- `Work/content-creation/references/long-form/media/EUlCb_TGxuI/` 6 files, 21:47 to 21:48
+- `Work/content-creation/references/long-form/media/G0EIIXZPgbI/` 6 files, 21:43 to 21:45
+- `Work/content-creation/references/long-form/media/HKPEUrd2H1Y/` 7 files, 21:46 to 21:48
+- `Work/content-creation/references/long-form/media/RyfZTXiVkgc/` 6 files, 21:45 to 21:47
+- `Work/content-creation/references/long-form/media/VWWRnwN_wDE/` 7 files, 21:48 to 21:50
+- `Work/content-creation/references/long-form/media/X1M1ceOcGjs/` 6 files, 21:57 to 21:59
+- `Work/content-creation/references/long-form/media/Xjldl31O3BA/` 7 files, 21:48 to 21:50
+- `Work/content-creation/references/long-form/media/Z9q4S0Phq_Q/` 8 files, 21:55 to 21:59
+- `Work/content-creation/references/long-form/media/_rUMZwo_bY0/` 7 files, 21:52 to 21:53
+- `Work/content-creation/references/long-form/media/c5TSRxrDEK8/` 7 files, 21:50 to 21:52
+- `Work/content-creation/references/long-form/media/cqBK8d_AvdY/` 6 files, 21:47 to 21:48
+- `Work/content-creation/references/long-form/media/fRW-8keafg8/` 6 files, 21:45 to 21:46
+- `Work/content-creation/references/long-form/media/jHnQycWHW-s/` 7 files, 21:49 to 21:51
+- `Work/content-creation/references/long-form/media/lF2SJeaDHFI/` 6 files, 21:57 to 21:59
+- `Work/content-creation/references/long-form/media/qiE3QlP8YDc/` 9 files, 21:54 to 21:58
+- `Work/content-creation/references/long-form/media/ruE12tnSDI8/` 6 files, 21:57 to 21:58
+- `Work/content-creation/references/long-form/media/uGon_IFPOpc/` 8 files, 21:55 to 21:57
+- `Work/content-creation/references/long-form/notes/` 28 files, 22:00 to 22:00
+- `Work/content-creation/references/long-form/tests/` 11 files, 22:54 to 22:55
+- `Work/content-creation/references/shorts/instagram/DhAYRmuAyt4/` 8 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/instagram/DhAncJEg_RI/` 8 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/instagram/DhFPY3lA3Xq/` 9 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/instagram/DhGAIhSh5Pq/` 8 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/instagram/DhIsxr5hCrX/` 9 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/youtube/0uwWzdWdaWg/` 10 files, 21:36 to 23:01
+- `Work/content-creation/references/shorts/youtube/5G9PAIUs5Pk/` 11 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/youtube/AWKnQEPqkmk/` 9 files, 21:34 to 23:01
+- `Work/content-creation/references/shorts/youtube/A_bVS6B_Ll8/` 8 files, 21:35 to 23:01
+- `Work/content-creation/references/shorts/youtube/BmHPUJnQmi0/` 10 files, 21:36 to 23:01
+- `Work/content-creation/references/shorts/youtube/CXk6RzbaDJE/` 9 files, 21:32 to 23:01
+- `Work/content-creation/references/shorts/youtube/DirGcMXm4zw/` 11 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/youtube/FwWuO8ZUzV8/` 9 files, 21:35 to 23:01
+- `Work/content-creation/references/shorts/youtube/MOhOTv1oG6o/` 10 files, 21:33 to 23:01
+- `Work/content-creation/references/shorts/youtube/W7jwa7aD0R0/` 9 files, 21:36 to 23:01
+- `Work/content-creation/references/shorts/youtube/WMysexc35qg/` 11 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/youtube/XJZS1CBMNjE/` 10 files, 21:34 to 23:01
+- `Work/content-creation/references/shorts/youtube/XubpWLQbqZg/` 9 files, 21:34 to 23:01
+- `Work/content-creation/references/shorts/youtube/ZithiWI0IbM/` 10 files, 21:34 to 23:01
+- `Work/content-creation/references/shorts/youtube/_gnKuGCk850/` 9 files, 21:35 to 23:01
+- `Work/content-creation/references/shorts/youtube/bjdJ51vWMR0/` 12 files, 21:32 to 23:01
+- `Work/content-creation/references/shorts/youtube/cUG0TGwE9-4/` 11 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/youtube/cf6WEZUVbEI/` 11 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/youtube/ei66ioxvD6s/` 9 files, 21:33 to 23:01
+- `Work/content-creation/references/shorts/youtube/hB5sq4QV6NA/` 10 files, 21:34 to 23:01
+- `Work/content-creation/references/shorts/youtube/jkyNtE7BXlc/` 9 files, 21:34 to 23:01
+- `Work/content-creation/references/shorts/youtube/lJXEzzYaktY/` 9 files, 21:36 to 23:01
+- `Work/content-creation/references/shorts/youtube/oiGL80JVD80/` 10 files, 21:35 to 23:01
+- `Work/content-creation/references/shorts/youtube/rITtk9H4d_w/` 11 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/youtube/sQtye43eyTs/` 10 files, 21:33 to 23:01
+- `Work/content-creation/references/shorts/youtube/sljH_6ptzrI/` 9 files, 21:34 to 23:01
+- `Work/content-creation/references/shorts/youtube/v4Ze_BUV9xw/` 9 files, 21:33 to 23:01
+- `Work/content-creation/references/shorts/youtube/xOYO3Zk7M98/` 11 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/youtube/yJK5GueSHmU/` 11 files, 21:31 to 23:01
+- `Work/content-creation/references/shorts/youtube/zVlFrK1WRL8/` 10 files, 21:36 to 23:01
+- `Work/content-creation/references/shorts/youtube/zmVtWmWrfFY/` 9 files, 21:34 to 23:01
+- `Work/gtm/` 2 files, 21:22 to 21:34
+- `Work/gtm/01_understand/` 1 files, 21:22 to 21:22
+- `Work/gtm/02_segment/` 1 files, 21:22 to 21:22
+- `Work/gtm/03_prepare/` 1 files, 21:22 to 21:22
+- `Work/gtm/04_deliver/` 1 files, 21:22 to 21:22
+- `Work/gtm/_shared/` 1 files, 21:32 to 21:32
+- `Work/gtm/_templates/` 6 files, 21:22 to 21:22
+- `Work/gtm/runs/secfix/01-understand/` 5 files, 21:31 to 21:32
+- `Work/gtm/runs/secfix/02-segment/` 1 files, 21:22 to 21:22
+- `Work/gtm/runs/secfix/03-prepare/` 1 files, 21:22 to 21:22
+- `Work/gtm/runs/secfix/04-deliver/` 1 files, 21:22 to 21:22
+- `tools/checks/` 8 files, 21:21 to 21:21
+- `tools/job-radar/` 7 files, 21:21 to 21:21
+
+## 2026-12-18
+
+### 2026-12-18-a252bcfb, 21:50 to 21:50, 1 files
+- `./`
+  - 21:50 `NOW.md` (Edit, once)
+
+### no chat logged it (shell or other tool), 13 files
+- `./` 1 files, 20:55 to 20:55
+- `Brain/MACHINE/decisions/` 2 files, 20:55 to 20:55
+- `Brain/MACHINE/lessons/` 1 files, 20:55 to 20:55
+- `Work/job-hunt/` 1 files, 21:50 to 21:50
+- `Work/job-hunt/application-drafts/` 6 files, 21:50 to 21:50
+- `Work/job-hunt/knowledge/` 1 files, 21:44 to 21:44
+- `scripts/` 1 files, 20:55 to 20:55
+
+## 2026-12-17
+
+### 2026-12-17-b4e77a29, 00:39 to 00:40, 3 files
+- `.machine/Building/creator-diandra/`
+  - 00:40 `HANDOFF_agent5.md` (Write, once)
+- `.machine/Building/creator-harry/`
+  - 00:40 `HANDOFF.md` (Edit, once)
+- `.machine/Building/creator-nate/`
+  - 00:39 `HANDOFF.md` (Edit, once)
+
+### no chat logged it (shell or other tool), 478 files
+- `.machine/Building/` 1 files, 00:38 to 00:38
+- `.machine/Building/backup-pre-fill/` 1 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/diandra-escobar/` 7 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/diandra-escobar/ref_frames/` 28 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/greg-isenberg/` 7 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/greg-isenberg/excalidraw_boards/` 64 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/greg-isenberg/ref_frames/` 15 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/harry-long/` 7 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/harry-long/ref_frames/` 25 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/nate-herk/` 7 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/nate-herk/ref_frames/` 38 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/nick-saraev/` 6 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/creators/nick-saraev/ref_frames/` 31 files, 00:42 to 00:42
+- `.machine/Building/backup-pre-fill/src/` 8 files, 00:42 to 00:42
+- `.machine/Building/creator-diandra/` 4 files, 00:38 to 00:41
+- `.machine/Building/creator-diandra/final/creators/diandra-escobar/` 3 files, 00:39 to 00:41
+- `.machine/Building/creator-diandra/final/creators/diandra-escobar/ref_frames/` 5 files, 00:41 to 00:41
+- `.machine/Building/creator-diandra/final/src/` 1 files, 00:41 to 00:41
+- `.machine/Building/creator-diandra/sheets/` 6 files, 00:38 to 00:38
+- `.machine/Building/creator-harry/` 1 files, 00:41 to 00:41
+- `.machine/Building/creator-harry/final/creators/harry-long/` 4 files, 00:41 to 00:41
+- `.machine/Building/creator-harry/final/src/` 1 files, 00:41 to 00:41
+- `.machine/Building/creator-harry/sheets/` 2 files, 00:38 to 00:40
+- `.machine/Building/creator-nate/` 1 files, 00:40 to 00:40
+- `.machine/Building/creator-nate/final/creators/nate-herk/` 3 files, 00:40 to 00:40
+- `.machine/Building/creator-nate/final/src/` 1 files, 00:40 to 00:40
+- `.machine/Building/creator-nate/shots/` 3 files, 00:40 to 00:41
+- `.machine/Building/creator-nate/stage/` 1 files, 00:40 to 00:40
+- `Work/diagrams/creator-analysis/creators/diandra-escobar/` 7 files, 00:42 to 00:42
+- `Work/diagrams/creator-analysis/creators/diandra-escobar/ref_frames/` 33 files, 00:42 to 00:42
+- `Work/diagrams/creator-analysis/creators/greg-isenberg/excalidraw_boards/` 1 files, 00:00 to 00:00
+- `Work/diagrams/creator-analysis/creators/harry-long/` 7 files, 00:42 to 00:42
+- `Work/diagrams/creator-analysis/creators/harry-long/ref_frames/` 25 files, 00:42 to 00:42
+- `Work/diagrams/creator-analysis/creators/nate-herk/` 7 files, 00:42 to 00:42
+- `Work/diagrams/creator-analysis/creators/nate-herk/ref_frames/` 38 files, 00:42 to 00:42
+- `Work/diagrams/creator-analysis/creators/nick-saraev/ref_frames/` 1 files, 00:44 to 00:44
+- `Work/diagrams/creator-library/` 1 files, 00:44 to 00:44
+- `Work/diagrams/creator-library/src/` 4 files, 00:41 to 00:42
+- `home-design-app/` 8 files, 18:55 to 20:13
+- `home-design-app/public/textures/Carpet001/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/Concrete034/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/Fabric086/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/Leather038/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/Marble006/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/Marble021/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/PavingStones136/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/Planks037A/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/Tiles036/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/Tiles052/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/Wood049/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/WoodFloor034/` 3 files, 20:03 to 20:03
+- `home-design-app/public/textures/WoodFloor064/` 3 files, 20:03 to 20:03
+- `home-design-app/server/` 1 files, 19:14 to 19:14
+- `home-design-app/src/` 6 files, 18:55 to 20:09
+- `home-design-app/src/catalog/` 3 files, 18:55 to 20:11
+- `home-design-app/src/model/` 4 files, 18:55 to 19:52
+- `home-design-app/src/three/` 5 files, 20:07 to 20:13
+- `home-design-app/src/ui/` 7 files, 18:55 to 20:09
+
+## 2026-12-16
+
+### 2026-12-16-f75d19b7, 21:21 to 21:21, 2 files
+- `./`
+  - 21:21 `NOW.md` (Edit, once)
+- `Work/diagrams/creator-analysis/`
+  - 21:21 `notes.md` (Write, once)
+
+### 2026-12-16-884ae81b, 22:39 to 22:45, 6 files
+- `Work/diagrams/creator-analysis/creators/nick-saraev/`
+  - 22:39 `graphics.json` (Write, once)
+- `Work/diagrams/creator-library/src/`
+  - 22:40 `shell.html` (Write, once)
+  - 22:43 `engine.js` (Write, once)
+  - 22:43 `views.js` (Write, once)
+  - 22:45 `nick.js` (Write, once)
+- `tmp/scripts/creator/`
+  - 22:39 `nick_data.py` (Write, once)
+
+### 2026-12-16-bce26fa7, 23:12 to 23:12, 1 files
+- `./`
+  - 23:12 `NOW.md` (Edit, once)
+
+### 2026-12-16-1e3e7bf2, 23:30 to 23:39, 7 files
+- `.machine/Building/creator-diandra/`
+  - 23:31 `HANDOFF.md` (Write, once)
+  - 23:32 `HANDOFF_agent2.md` (Write, once)
+  - 23:38 `gen2.py` (Write, once)
+- `.machine/Building/creator-greg/`
+  - 23:31 `HANDOFF.md` (Write, once)
+- `.machine/Building/creator-harry/`
+  - 23:30 `HANDOFF.md` (Write, once)
+  - 23:39 `gen3.py` (Write, once)
+- `.machine/Building/creator-nate/`
+  - 23:31 `HANDOFF.md` (Edit/Write, x2, last 23:34)
+
+### no chat logged it (shell or other tool), 71957 files
+- `./` 1 files, 14:37 to 14:37
+- `.claude/` 1 files, 14:29 to 14:29
+- `.claude/harness/` 1 files, 01:00 to 01:00
+- `.machine/` 1 files, 21:21 to 21:21
+- `.machine/Building/_brief/` 3 files, 23:31 to 23:38
+- `.machine/Building/creator-diandra/` 2 files, 23:31 to 23:34
+- `.machine/Building/creator-diandra/final/creators/diandra-escobar/` 4 files, 23:34 to 23:41
+- `.machine/Building/creator-diandra/final/creators/diandra-escobar/ref_frames/` 28 files, 23:34 to 23:37
+- `.machine/Building/creator-diandra/sheets/` 3 files, 23:31 to 23:31
+- `.machine/Building/creator-diandra/shots/` 3 files, 23:41 to 23:42
+- `.machine/Building/creator-greg/` 9 files, 23:12 to 23:40
+- `.machine/Building/creator-greg/final/creators/greg-isenberg/` 7 files, 23:32 to 23:40
+- `.machine/Building/creator-greg/final/creators/greg-isenberg/ref_frames/` 15 files, 23:32 to 23:33
+- `.machine/Building/creator-greg/final/src/` 1 files, 23:38 to 23:38
+- `.machine/Building/creator-greg/ref_frames/` 6 files, 23:12 to 23:12
+- `.machine/Building/creator-greg/shots/` 3 files, 23:40 to 23:40
+- `.machine/Building/creator-greg/src/` 1 files, 23:12 to 23:12
+- `.machine/Building/creator-harry/` 3 files, 23:32 to 23:37
+- `.machine/Building/creator-harry/final/creators/harry-long/` 3 files, 23:34 to 23:39
+- `.machine/Building/creator-harry/final/creators/harry-long/ref_frames/` 25 files, 23:34 to 23:38
+- `.machine/Building/creator-harry/sheets/` 4 files, 23:32 to 23:36
+- `.machine/Building/creator-harry/shots/` 3 files, 23:40 to 23:41
+- `.machine/Building/creator-nate/` 1 files, 23:37 to 23:37
+- `.machine/Building/creator-nate/Work/diagrams/creator-library/` 1 files, 23:29 to 23:29
+- `.machine/Building/creator-nate/Work/diagrams/creator-library/src/` 4 files, 23:29 to 23:29
+- `.machine/Building/creator-nate/final/creators/nate-herk/` 4 files, 23:33 to 23:37
+- `.machine/Building/creator-nate/final/creators/nate-herk/ref_frames/` 38 files, 23:33 to 23:36
+- `.machine/Building/creator-nate/stage/` 5 files, 23:33 to 23:33
+- `.machine/dl-pair/` 2 files, 18:18 to 18:20
+- `.machine/venv-frames/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/bin/` 14 files, 18:13 to 18:14
+- `.machine/venv-frames/images/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/PIL/` 114 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/` 11 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/Error/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/aruco/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/barcode/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/ccm/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/cuda/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/data/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/detail/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/dnn/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/fisheye/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/flann/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/instr/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/ipp/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/mat_wrapper/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/mcc/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/misc/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/ocl/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/ogl/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/parallel/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/samples/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/segmentation/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/slam/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/typing/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/utils/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/utils/fs/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/utils/logging/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/utils/nested/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/videoio_registry/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/cv2/viz3d/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/imagehash/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/imagehash-5.0.3.dist-info/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/imagehash-5.0.3.dist-info/licenses/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/` 28 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/` 5 files, 18:13 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/ma/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy.libs/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_core/` 66 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_core/include/numpy/` 25 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_core/include/numpy/random/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_core/lib/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_core/lib/pkgconfig/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_core/tests/` 68 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_core/tests/data/` 24 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_core/tests/examples/cython/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_core/tests/examples/limited_api/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_pyinstaller/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_pyinstaller/tests/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_typing/` 14 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/_utils/` 8 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/char/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/core/` 36 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/ctypeslib/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/doc/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/` 36 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/_backends/` 7 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/src/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/` 35 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/abstract_interface/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/array_from_pyobj/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/assumed_shape/` 5 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/block_docstring/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/callback/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/cli/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/common/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/` 21 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/f2cmap/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/inplace/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/isocintrin/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/kind/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/mixed/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/modules/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh25337/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh26920/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/negative_bounds/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/parameter/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/quoted_character/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/regression/` 12 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_character/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_complex/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_integer/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_logical/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_real/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/routines/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/size/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/string/` 9 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/value_attrspec/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/fft/` 7 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/fft/tests/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/lib/` 64 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/lib/tests/` 26 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/lib/tests/data/` 7 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/linalg/` 8 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/linalg/tests/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/ma/` 13 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/ma/tests/` 9 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/matrixlib/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/matrixlib/tests/` 8 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/polynomial/` 19 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/polynomial/tests/` 11 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/random/` 28 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/random/_examples/cffi/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/random/_examples/cython/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/random/_examples/numba/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/random/lib/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/random/tests/` 11 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/random/tests/data/` 14 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/rec/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/strings/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/testing/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/testing/_private/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/testing/tests/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/tests/` 12 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/typing/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/fail/` 47 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/misc/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/pass/` 35 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/reveal/` 61 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/opencv_python_headless-5.1.0.95.dist-info/` 8 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/opencv_python_headless-5.1.0.95.dist-info/sboms/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/opencv_python_headless.libs/` 13 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/pillow-13.0.0.dist-info/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pillow-13.0.0.dist-info/licenses/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pillow-13.0.0.dist-info/sboms/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pillow.libs/` 18 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/cachecontrol/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/certifi/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distlib/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distro/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/idna/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/msgpack/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pkg_resources/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/platformdirs/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pygments/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pyproject_hooks/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/requests/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/resolvelib/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/rich/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli_w/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/truststore/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/urllib3/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/` 8 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/build_env/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/cli/` 13 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/commands/` 19 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/distributions/` 5 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/index/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/locations/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/metadata/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/metadata/importlib/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/models/` 13 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/network/` 8 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/operations/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/operations/build/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/operations/install/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/req/` 8 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/resolution/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/resolution/legacy/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/resolution/resolvelib/` 9 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/utils/` 26 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_internal/vcs/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/cachecontrol/` 11 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/cachecontrol/caches/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/certifi/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/certifi/tests/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/distlib/` 12 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/distro/` 5 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/idna/` 12 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/msgpack/` 5 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/packaging/` 22 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/packaging/licenses/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/pkg_resources/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/platformdirs/` 11 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/` 16 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/filters/` 1 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/formatters/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/lexers/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/styles/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/` 2 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/requests/` 21 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/resolvelib/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/resolvelib/resolvers/` 5 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/rich/` 79 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/tomli/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/tomli_w/` 4 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/truststore/` 8 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/` 14 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/contrib/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/contrib/emscripten/` 6 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/http2/` 3 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/util/` 13 files, 18:13 to 18:13
+- `.machine/venv-frames/lib/python3.14/site-packages/pywavelets-1.10.0.dist-info/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/pywavelets-1.10.0.dist-info/licenses/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/pywavelets-1.10.0.dist-info/licenses/licenses_bundled/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/pywt/` 16 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/pywt/_extensions/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/pywt/data/` 8 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/pywt/tests/` 21 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/pywt/tests/data/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy-1.18.1.dist-info/` 5 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy-1.18.1.dist-info/sboms/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy.libs/` 5 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/common/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/cupy/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/dask/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/dask/array/` 5 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/numpy/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/torch/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_extra/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_extra/_lib/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_extra/_lib/_utils/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/cobyqa/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/cobyqa/subsolvers/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/cobyqa/utils/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/packaging_version/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/pyprima/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/pyprima/cobyla/` 7 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_external/pyprima/common/` 18 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_lib/` 24 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_lib/_uarray/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/_lib/tests/` 15 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/cluster/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/cluster/hierarchy/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/cluster/hierarchy/tests/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/cluster/vq/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/cluster/vq/tests/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/constants/` 5 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/constants/tests/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/datasets/` 5 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/datasets/tests/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/differentiate/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/differentiate/tests/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/fft/` 10 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/fft/_duccfft/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/fft/_duccfft/tests/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/fft/tests/` 8 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/fftpack/` 10 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/fftpack/tests/` 10 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/integrate/` 21 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/integrate/_ivp/` 9 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/integrate/_ivp/tests/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/integrate/_rules/` 5 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/integrate/tests/` 9 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/interpolate/` 34 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/interpolate/tests/` 14 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/interpolate/tests/data/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/` 10 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/_fast_matrix_market/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/_harwell_boeing/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/_harwell_boeing/tests/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/arff/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/arff/tests/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/arff/tests/data/` 16 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/matlab/` 19 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/matlab/tests/` 9 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/matlab/tests/data/` 112 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/tests/` 7 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/io/tests/data/` 88 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/linalg/` 52 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/linalg/tests/` 28 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/linalg/tests/_cython_examples/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/linalg/tests/data/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/misc/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/ndimage/` 21 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/ndimage/tests/` 11 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/ndimage/tests/data/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/odr/` 7 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/odr/tests/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/` 70 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/_highspy/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/_lsq/` 9 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/_shgo_lib/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/_trlib/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/_trustregion_constr/` 8 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/_trustregion_constr/tests/` 6 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/cython_optimize/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/tests/` 46 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/optimize/tests/_cython_examples/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/signal/` 39 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/signal/tests/` 24 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/signal/tests/data/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/signal/windows/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/` 35 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/csgraph/` 10 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/csgraph/tests/` 12 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/` 15 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_dsolve/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_dsolve/tests/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/arpack/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/arpack/tests/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/lobpcg/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/lobpcg/tests/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/tests/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_isolve/` 9 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_isolve/tests/` 8 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/tests/` 11 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/sparse/tests/` 18 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/spatial/` 19 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/spatial/qhull_src/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/spatial/tests/` 9 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/spatial/tests/data/` 31 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/spatial/transform/` 10 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/spatial/transform/tests/` 5 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/special/` 37 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/special/_precompute/` 14 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/special/tests/` 61 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/special/tests/_cython_examples/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/special/tests/data/` 4 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/` 73 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/_levy_stable/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/_rcont/` 2 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/_unuran/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/` 41 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/data/` 5 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/data/levy_stable/` 3 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/data/nist_anova/` 11 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/data/nist_linregress/` 1 files, 18:14 to 18:14
+- `.machine/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/test_generation/` 4 files, 18:14 to 18:14
+- `Videos/` 15 files, 18:25 to 18:55
+- `Work/` 1 files, 16:17 to 16:17
+- `Work/diagrams/` 2 files, 17:51 to 17:51
+- `Work/diagrams/creator-analysis/` 1 files, 22:49 to 22:49
+- `Work/diagrams/creator-analysis/creators/greg-isenberg/` 7 files, 23:42 to 23:42
+- `Work/diagrams/creator-analysis/creators/greg-isenberg/excalidraw_boards/` 63 files, 23:56 to 23:57
+- `Work/diagrams/creator-analysis/creators/greg-isenberg/ref_frames/` 15 files, 23:42 to 23:42
+- `Work/diagrams/creator-analysis/creators/nick-saraev/` 5 files, 22:39 to 22:49
+- `Work/diagrams/creator-analysis/creators/nick-saraev/ref_frames/` 31 files, 22:39 to 22:40
+- `Work/diagrams/creator-analysis/metrics/` 15 files, 22:36 to 22:36
+- `Work/diagrams/creator-analysis/raw/4HcU5leyATA/` 8 files, 21:15 to 21:18
+- `Work/diagrams/creator-analysis/raw/4HcU5leyATA/cut_windows/` 3217 files, 21:15 to 21:16
+- `Work/diagrams/creator-analysis/raw/4HcU5leyATA/frames_1s/` 669 files, 21:15 to 21:16
+- `Work/diagrams/creator-analysis/raw/5C_l4yBFeq8/` 8 files, 19:44 to 21:18
+- `Work/diagrams/creator-analysis/raw/5C_l4yBFeq8/cut_windows/` 4728 files, 19:44 to 19:46
+- `Work/diagrams/creator-analysis/raw/5C_l4yBFeq8/frames_1s/` 3410 files, 19:44 to 19:46
+- `Work/diagrams/creator-analysis/raw/5C_l4yBFeq8/frames_5fps/` 1500 files, 20:50 to 20:51
+- `Work/diagrams/creator-analysis/raw/83fWzQSWB10/` 8 files, 20:08 to 21:18
+- `Work/diagrams/creator-analysis/raw/83fWzQSWB10/cut_windows/` 1257 files, 20:08 to 20:09
+- `Work/diagrams/creator-analysis/raw/83fWzQSWB10/frames_1s/` 1564 files, 20:08 to 20:09
+- `Work/diagrams/creator-analysis/raw/8ZC1G1ezN5o/` 8 files, 20:47 to 21:18
+- `Work/diagrams/creator-analysis/raw/8ZC1G1ezN5o/cut_windows/` 740 files, 20:47 to 20:50
+- `Work/diagrams/creator-analysis/raw/8ZC1G1ezN5o/frames_1s/` 2119 files, 20:47 to 20:50
+- `Work/diagrams/creator-analysis/raw/Bkx6G_4zX6M/` 8 files, 20:22 to 21:18
+- `Work/diagrams/creator-analysis/raw/Bkx6G_4zX6M/cut_windows/` 3861 files, 20:22 to 20:25
+- `Work/diagrams/creator-analysis/raw/Bkx6G_4zX6M/frames_1s/` 1461 files, 20:22 to 20:25
+- `Work/diagrams/creator-analysis/raw/DvKZlIiiQGM/` 8 files, 20:02 to 21:18
+- `Work/diagrams/creator-analysis/raw/DvKZlIiiQGM/cut_windows/` 2454 files, 20:02 to 20:03
+- `Work/diagrams/creator-analysis/raw/DvKZlIiiQGM/frames_1s/` 1946 files, 20:02 to 20:03
+- `Work/diagrams/creator-analysis/raw/Gs7ijBsc4Yk/` 8 files, 20:50 to 21:18
+- `Work/diagrams/creator-analysis/raw/Gs7ijBsc4Yk/cut_windows/` 1911 files, 20:50 to 20:52
+- `Work/diagrams/creator-analysis/raw/Gs7ijBsc4Yk/frames_1s/` 785 files, 20:50 to 20:52
+- `Work/diagrams/creator-analysis/raw/H2nWsau3ItE/` 8 files, 21:07 to 21:18
+- `Work/diagrams/creator-analysis/raw/H2nWsau3ItE/cut_windows/` 3968 files, 21:07 to 21:08
+- `Work/diagrams/creator-analysis/raw/H2nWsau3ItE/frames_1s/` 706 files, 21:07 to 21:08
+- `Work/diagrams/creator-analysis/raw/csuqL67z0iE/` 8 files, 20:11 to 21:18
+- `Work/diagrams/creator-analysis/raw/csuqL67z0iE/cut_windows/` 434 files, 20:12 to 20:12
+- `Work/diagrams/creator-analysis/raw/csuqL67z0iE/frames_1s/` 467 files, 20:11 to 20:12
+- `Work/diagrams/creator-analysis/raw/hdFfDdPXRVk/` 8 files, 20:01 to 21:18
+- `Work/diagrams/creator-analysis/raw/hdFfDdPXRVk/cut_windows/` 5334 files, 20:01 to 20:02
+- `Work/diagrams/creator-analysis/raw/hdFfDdPXRVk/frames_1s/` 1052 files, 20:01 to 20:02
+- `Work/diagrams/creator-analysis/raw/jEUHvkhUD_w/` 8 files, 20:57 to 21:18
+- `Work/diagrams/creator-analysis/raw/jEUHvkhUD_w/cut_windows/` 1205 files, 20:57 to 20:59
+- `Work/diagrams/creator-analysis/raw/jEUHvkhUD_w/frames_1s/` 1050 files, 20:57 to 20:59
+- `Work/diagrams/creator-analysis/raw/jJIOA4GroBw/` 8 files, 20:30 to 21:18
+- `Work/diagrams/creator-analysis/raw/jJIOA4GroBw/cut_windows/` 855 files, 20:30 to 20:32
+- `Work/diagrams/creator-analysis/raw/jJIOA4GroBw/frames_1s/` 1794 files, 20:30 to 20:32
+- `Work/diagrams/creator-analysis/raw/niAKQyv5hZU/` 8 files, 20:21 to 21:18
+- `Work/diagrams/creator-analysis/raw/niAKQyv5hZU/cut_windows/` 2343 files, 20:21 to 20:23
+- `Work/diagrams/creator-analysis/raw/niAKQyv5hZU/frames_1s/` 917 files, 20:21 to 20:23
+- `Work/diagrams/creator-analysis/raw/pYsK9dfUnYA/` 8 files, 20:34 to 21:18
+- `Work/diagrams/creator-analysis/raw/pYsK9dfUnYA/cut_windows/` 3592 files, 20:34 to 20:36
+- `Work/diagrams/creator-analysis/raw/pYsK9dfUnYA/frames_1s/` 1746 files, 20:34 to 20:36
+- `Work/diagrams/creator-analysis/raw/vXNrzWe5cNI/` 8 files, 21:07 to 21:18
+- `Work/diagrams/creator-analysis/raw/vXNrzWe5cNI/cut_windows/` 2678 files, 21:07 to 21:09
+- `Work/diagrams/creator-analysis/raw/vXNrzWe5cNI/frames_1s/` 1118 files, 21:07 to 21:09
+- `Work/diagrams/creator-library/` 2 files, 23:08 to 23:09
+- `Work/diagrams/creator-library/src/` 1 files, 23:42 to 23:42
+- `Work/diagrams/design-systems/` 3 files, 18:51 to 19:05
+- `Work/diagrams/design-systems/guides/` 9 files, 18:51 to 18:51
+- `archive/2026-12-16-gtm-stack/` 1 files, 16:17 to 16:17
+- `scripts/` 1 files, 02:13 to 02:13
+- `tmp/frames/` 2 files, 18:38 to 18:41
+- `tmp/frames/5C_l4yBFeq8/` 122 files, 18:36 to 18:37
+- `tmp/frames/5C_l4yBFeq8/_raw/` 1 files, 18:37 to 18:37
+- `tmp/frames/83fWzQSWB10/` 19 files, 18:39 to 18:39
+- `tmp/frames/83fWzQSWB10/_raw/` 1 files, 18:39 to 18:39
+- `tmp/frames/8ZC1G1ezN5o/` 11 files, 18:40 to 18:41
+- `tmp/frames/8ZC1G1ezN5o/_raw/` 1 files, 18:41 to 18:41
+- `tmp/frames/DvKZlIiiQGM/` 29 files, 18:38 to 18:39
+- `tmp/frames/DvKZlIiiQGM/_raw/` 1 files, 18:39 to 18:39
+- `tmp/frames/H2nWsau3ItE/` 61 files, 18:41 to 18:41
+- `tmp/frames/H2nWsau3ItE/_raw/` 1 files, 18:41 to 18:41
+- `tmp/frames/csuqL67z0iE/` 7 files, 18:39 to 18:39
+- `tmp/frames/csuqL67z0iE/_raw/` 1 files, 18:39 to 18:39
+- `tmp/frames/hdFfDdPXRVk/` 82 files, 18:38 to 18:38
+- `tmp/frames/hdFfDdPXRVk/_raw/` 1 files, 18:38 to 18:38
+- `tmp/frames/jEUHvkhUD_w/` 10 files, 18:41 to 18:41
+- `tmp/frames/jEUHvkhUD_w/_raw/` 1 files, 18:41 to 18:41
+- `tmp/frames/jJIOA4GroBw/` 10 files, 18:39 to 18:40
+- `tmp/frames/jJIOA4GroBw/_raw/` 1 files, 18:40 to 18:40
+- `tmp/frames/pYsK9dfUnYA/` 16 files, 18:40 to 18:40
+- `tmp/frames/pYsK9dfUnYA/_raw/` 1 files, 18:40 to 18:40
+- `tmp/library/` 10 files, 18:47 to 18:47
+- `tmp/scripts/` 2 files, 18:36 to 18:38
+- `tmp/scripts/creator/` 9 files, 19:42 to 21:18
+- `tmp/sheets/` 35 files, 20:50 to 23:33
+- `tmp/venv-frames/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/bin/` 33 files, 18:20 to 19:41
+- `tmp/venv-frames/images/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/PIL/` 114 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/_soundfile_data/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/_yaml/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/anyio/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/anyio-4.16.0.dist-info/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/anyio-4.16.0.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/anyio/_backends/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/anyio/_core/` 18 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/anyio/abc/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/anyio/streams/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av/` 22 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av-19.1.0.dist-info/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av-19.1.0.dist-info/licenses/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av-19.1.0.dist-info/sboms/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av.libs/` 35 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av/audio/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av/codec/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av/container/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av/filter/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av/sidedata/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av/subtitles/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/av/video/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/certifi/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/certifi-2026.11.20.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/certifi-2026.11.20.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/certifi/tests/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/cffi/` 24 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/cffi-2.1.1.dist-info/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/cffi-2.1.1.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/charset_normalizer/` 13 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/charset_normalizer-3.5.3.dist-info/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/charset_normalizer-3.5.3.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/charset_normalizer/cli/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/click/` 18 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/click-8.5.1.dist-info/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/click-8.5.1.dist-info/licenses/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/cloudpickle/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/cloudpickle-3.1.3.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/cloudpickle-3.1.3.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/ctranslate2/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/ctranslate2-4.9.3.dist-info/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/ctranslate2-4.9.3.dist-info/sboms/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/ctranslate2.libs/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/ctranslate2/converters/` 13 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/ctranslate2/models/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/ctranslate2/specs/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/` 11 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/Error/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/aruco/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/barcode/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/cuda/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/data/` 18 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/detail/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/dnn/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/fisheye/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/flann/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/` 2 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/core/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/core/cpu/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/core/fluid/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/core/ocl/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/ie/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/ie/detail/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/imgproc/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/imgproc/fluid/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/oak/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/onnx/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/onnx/ep/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/ot/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/ot/cpu/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/ov/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/own/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/own/detail/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/render/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/render/ocv/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/streaming/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/video/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/wip/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/wip/draw/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/wip/gst/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/gapi/wip/onevpl/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/instr/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/ipp/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/mat_wrapper/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/misc/` 2 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/ml/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/ocl/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/ogl/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/parallel/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/samples/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/segmentation/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/typing/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/utils/` 2 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/utils/fs/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/utils/logging/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/utils/nested/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/cv2/videoio_registry/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/decorator/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/decorator-5.3.2.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/decorator-5.3.2.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/faster_whisper/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/faster_whisper-1.2.1.dist-info/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/faster_whisper/assets/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock-4.6.1.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock-4.6.1.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock-4.6.1.dist-info/sboms/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_async_lock/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_core/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_filesystem/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_filesystem/_windows/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_identity/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_native/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_soft/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_soft/_exclusive/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_soft/_read_write/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_soft/_strict/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/filelock/_sqlite/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/flatbuffers/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/flatbuffers-26.12.11.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/flatbuffers-26.12.11.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/fsspec/` 23 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/fsspec-2026.9.0.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/fsspec-2026.9.0.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/fsspec/implementations/` 27 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/fsspec/tests/abstract/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/google/_upb/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/google/protobuf/` 34 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/google/protobuf/compiler/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/google/protobuf/internal/` 19 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/google/protobuf/pyext/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/google/protobuf/testdata/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/google/protobuf/util/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/h11/` 12 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/h11-0.16.0.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/h11-0.16.0.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/hf_xet/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/hf_xet-1.8.2.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/hf_xet-1.8.2.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/hf_xet-1.8.2.dist-info/sboms/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpcore2/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpcore2-2.18.1.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpcore2-2.18.1.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpcore2/_async/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpcore2/_backends/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpcore2/_sync/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpx2/` 21 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpx2-2.18.1.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpx2-2.18.1.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpx2/_transports/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/httpx2/websockets/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/` 36 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub-2.7.0.dist-info/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub-2.7.0.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/_hot_reload/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/cli/` 35 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/inference/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/inference/_generated/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/inference/_generated/types/` 36 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/inference/_mcp/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/inference/_providers/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/serialization/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/templates/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/huggingface_hub/utils/` 36 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/idna/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/idna-3.22.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/idna-3.22.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/imagehash/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/imagehash-5.0.3.dist-info/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/imagehash-5.0.3.dist-info/licenses/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/joblib/` 22 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/joblib-1.6.0.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/joblib-1.6.0.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/joblib/externals/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/joblib/externals/loky/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/joblib/externals/loky/backend/` 15 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/joblib/test/` 25 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/joblib/test/data/` 67 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/lazy_loader/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/lazy_loader-0.6.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/lazy_loader-0.6.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/librosa/` 22 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/librosa-1.1.0.dist-info/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/librosa-1.1.0.dist-info/licenses/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/librosa/core/` 23 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/librosa/display/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/librosa/feature/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/librosa/util/` 16 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/librosa/util/example_data/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/licensing/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/llvmlite/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/llvmlite-0.50.0.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/llvmlite-0.50.0.dist-info/licenses/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/llvmlite/binding/` 19 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/llvmlite/ir/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/llvmlite/tests/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/msgpack/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/msgpack-1.2.4.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/msgpack-1.2.4.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/` 43 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals-2.31.0.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals-2.31.0.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_arrow/` 15 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_compliant/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_dask/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_duckdb/` 14 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_ibis/` 13 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_interchange/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_pandas_like/` 15 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_polars/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_spark_like/` 12 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/_sql/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/stable/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/stable/v1/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/stable/v2/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/testing/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/narwhals/testing/asserts/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/` 29 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba-0.68.1.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba-0.68.1.dist-info/licenses/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba-0.68.1.dist-info/sboms/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cext/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cloudpickle/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/core/` 66 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/core/annotations/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/core/datamodel/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/core/rewrites/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/core/runtime/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/core/typeconv/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/core/types/` 17 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/core/typing/` 18 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/core/unsafe/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cpython/` 20 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cpython/unsafe/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/` 41 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/cudadrv/` 15 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/kernels/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/simulator/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/simulator/cudadrv/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/tests/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/tests/cudadrv/` 29 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/tests/cudapy/` 86 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/tests/cudasim/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/tests/data/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/tests/doc_examples/` 12 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/tests/doc_examples/ffi/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/cuda/tests/nocuda/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/experimental/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/experimental/jitclass/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/misc/` 24 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/misc/help/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/np/` 12 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/np/math/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/np/polynomial/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/np/random/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/np/types/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/np/ufunc/` 19 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/np/unsafe/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/parfors/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/pycc/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/scripts/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/stencils/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/testing/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/tests/` 228 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/tests/doc_examples/` 14 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/tests/gdb/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/tests/npyufunc/` 14 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/tests/pycc_distutils_usecase/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/tests/pycc_distutils_usecase/nested/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/typed/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numba/types/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/` 28 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/ma/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy.libs/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_core/` 66 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_core/include/numpy/` 25 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_core/include/numpy/random/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_core/lib/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_core/lib/pkgconfig/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_core/tests/` 68 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_core/tests/data/` 24 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_core/tests/examples/cython/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_core/tests/examples/limited_api/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_pyinstaller/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_pyinstaller/tests/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_typing/` 14 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/_utils/` 8 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/char/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/core/` 36 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/ctypeslib/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/doc/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/` 36 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/_backends/` 7 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/src/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/` 35 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/abstract_interface/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/array_from_pyobj/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/assumed_shape/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/block_docstring/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/callback/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/cli/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/common/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/` 21 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/f2cmap/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/inplace/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/isocintrin/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/kind/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/mixed/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/modules/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh25337/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh26920/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/negative_bounds/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/parameter/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/quoted_character/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/regression/` 12 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_character/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_complex/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_integer/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_logical/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/return_real/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/routines/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/size/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/string/` 9 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/f2py/tests/src/value_attrspec/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/fft/` 7 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/fft/tests/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/lib/` 64 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/lib/tests/` 26 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/lib/tests/data/` 7 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/linalg/` 8 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/linalg/tests/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/ma/` 13 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/ma/tests/` 9 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/matrixlib/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/matrixlib/tests/` 8 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/polynomial/` 19 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/polynomial/tests/` 11 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/random/` 28 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/random/_examples/cffi/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/random/_examples/cython/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/random/_examples/numba/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/random/lib/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/random/tests/` 11 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/random/tests/data/` 14 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/rec/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/strings/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/testing/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/testing/_private/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/testing/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/tests/` 12 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/typing/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/fail/` 47 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/misc/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/pass/` 35 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/numpy/typing/tests/data/reveal/` 61 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime-1.32.0.dist-info/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/backend/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/capi/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/datasets/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/quantization/` 17 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/quantization/CalTableFlatBuffers/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/quantization/execution_providers/qnn/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/quantization/fusions/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/quantization/neural_compressor/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/quantization/operators/` 24 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/tools/` 18 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/tools/mobile_helpers/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/tools/ort_format_model/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/` 46 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/tools/qdq_helpers/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/tools/qnn/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/` 83 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/bart/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/bert/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/gpt2/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/llama/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/longformer/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/phi2/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/sam2/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/stable_diffusion/` 17 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/t5/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/onnxruntime/transformers/models/whisper/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/opencv_python_headless-4.14.0.94.dist-info/` 8 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/opencv_python_headless-4.14.0.94.dist-info/sboms/` 1 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/opencv_python_headless.libs/` 16 files, 18:36 to 18:36
+- `tmp/venv-frames/lib/python3.14/site-packages/packaging/` 21 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/packaging-26.4.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/packaging-26.4.dist-info/licenses/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/packaging/licenses/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pillow-13.0.0.dist-info/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pillow-13.0.0.dist-info/licenses/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pillow-13.0.0.dist-info/sboms/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pillow.libs/` 18 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/` 4 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/` 6 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/cachecontrol/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/certifi/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distlib/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/distro/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/idna/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/msgpack/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/packaging/` 3 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pkg_resources/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/platformdirs/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pygments/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/pyproject_hooks/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/requests/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/resolvelib/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/rich/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/tomli_w/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/truststore/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip-26.2.2.dist-info/licenses/src/pip/_vendor/urllib3/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/` 8 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/build_env/` 6 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/cli/` 13 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/commands/` 19 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/distributions/` 5 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/index/` 4 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/locations/` 4 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/metadata/` 4 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/metadata/importlib/` 4 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/models/` 13 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/network/` 8 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/operations/` 4 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/operations/build/` 6 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/operations/install/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/req/` 8 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/resolution/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/resolution/legacy/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/resolution/resolvelib/` 9 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/utils/` 26 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_internal/vcs/` 6 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/` 4 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/cachecontrol/` 11 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/cachecontrol/caches/` 3 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/certifi/` 6 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/certifi/tests/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/distlib/` 12 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/distro/` 5 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/idna/` 12 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/msgpack/` 5 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/packaging/` 22 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/packaging/licenses/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/pkg_resources/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/platformdirs/` 11 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/` 16 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/filters/` 1 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/formatters/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/lexers/` 3 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/pygments/styles/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/` 4 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/` 2 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/requests/` 21 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/resolvelib/` 6 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/resolvelib/resolvers/` 5 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/rich/` 79 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/tomli/` 6 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/tomli_w/` 4 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/truststore/` 8 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/` 14 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/contrib/` 3 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/contrib/emscripten/` 6 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/http2/` 3 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/pip/_vendor/urllib3/util/` 13 files, 18:20 to 18:20
+- `tmp/venv-frames/lib/python3.14/site-packages/platformdirs/` 16 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/platformdirs-4.15.1.dist-info/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/platformdirs-4.15.1.dist-info/licenses/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/platformdirs-4.15.1.dist-info/sboms/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pooch/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pooch-1.9.0.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pooch-1.9.0.dist-info/licenses/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pooch/tests/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pooch/tests/data/` 14 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pooch/tests/data/store/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pooch/tests/data/store/subdir/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pooch/typing/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/protobuf-7.37.0.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pycparser/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pycparser-3.12.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pycparser-3.12.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pywavelets-1.10.0.dist-info/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pywavelets-1.10.0.dist-info/licenses/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pywavelets-1.10.0.dist-info/licenses/licenses_bundled/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pywt/` 16 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pywt/_extensions/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pywt/data/` 8 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pywt/tests/` 21 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pywt/tests/data/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/pyyaml-6.0.5.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/pyyaml-6.0.5.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/requests/` 20 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/requests-2.34.2.dist-info/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/requests-2.34.2.dist-info/licenses/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/scenedetect/` 13 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scenedetect-0.7.4.dist-info/` 7 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scenedetect-0.7.4.dist-info/licenses/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scenedetect/_cli/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scenedetect/_thirdparty/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scenedetect/backends/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scenedetect/detectors/` 7 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scenedetect/output/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scikit_learn-1.10.0.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/scikit_learn-1.10.0.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/scikit_learn-1.10.0.dist-info/sboms/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/scikit_learn.libs/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy-1.18.1.dist-info/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy-1.18.1.dist-info/sboms/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy.libs/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/common/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/cupy/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/dask/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/dask/array/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/numpy/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_compat/torch/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_extra/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_extra/_lib/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/array_api_extra/_lib/_utils/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/cobyqa/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/cobyqa/subsolvers/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/cobyqa/utils/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/packaging_version/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/pyprima/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/pyprima/cobyla/` 7 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_external/pyprima/common/` 18 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_lib/` 24 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_lib/_uarray/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/_lib/tests/` 15 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/cluster/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/cluster/hierarchy/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/cluster/hierarchy/tests/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/cluster/vq/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/cluster/vq/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/constants/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/constants/tests/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/datasets/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/datasets/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/differentiate/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/differentiate/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/fft/` 10 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/fft/_duccfft/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/fft/_duccfft/tests/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/fft/tests/` 8 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/fftpack/` 10 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/fftpack/tests/` 10 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/integrate/` 21 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/integrate/_ivp/` 9 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/integrate/_ivp/tests/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/integrate/_rules/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/integrate/tests/` 9 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/interpolate/` 34 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/interpolate/tests/` 14 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/interpolate/tests/data/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/` 10 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/_fast_matrix_market/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/_harwell_boeing/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/_harwell_boeing/tests/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/arff/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/arff/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/arff/tests/data/` 16 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/matlab/` 19 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/matlab/tests/` 9 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/matlab/tests/data/` 112 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/tests/` 7 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/io/tests/data/` 88 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/linalg/` 52 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/linalg/tests/` 28 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/linalg/tests/_cython_examples/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/linalg/tests/data/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/misc/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/ndimage/` 21 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/ndimage/tests/` 11 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/ndimage/tests/data/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/odr/` 7 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/odr/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/` 70 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/_highspy/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/_lsq/` 9 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/_shgo_lib/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/_trlib/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/_trustregion_constr/` 8 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/_trustregion_constr/tests/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/cython_optimize/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/tests/` 46 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/optimize/tests/_cython_examples/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/signal/` 39 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/signal/tests/` 24 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/signal/tests/data/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/signal/windows/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/` 35 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/csgraph/` 10 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/csgraph/tests/` 12 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/` 15 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_dsolve/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_dsolve/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/arpack/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/arpack/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/lobpcg/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/lobpcg/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/tests/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_isolve/` 9 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/_isolve/tests/` 8 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/linalg/tests/` 11 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/sparse/tests/` 18 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/spatial/` 19 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/spatial/qhull_src/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/spatial/tests/` 9 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/spatial/tests/data/` 31 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/spatial/transform/` 10 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/spatial/transform/tests/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/special/` 37 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/special/_precompute/` 14 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/special/tests/` 61 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/special/tests/_cython_examples/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/special/tests/data/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/` 73 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/_levy_stable/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/_rcont/` 2 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/_unuran/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/` 41 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/data/` 5 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/data/levy_stable/` 3 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/data/nist_anova/` 11 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/data/nist_linregress/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/scipy/stats/tests/test_generation/` 4 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/` 22 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/__check_build/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/_build_utils/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/_loss/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/_loss/tests/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/callback/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/callback/_testing/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/callback/tests/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/cluster/` 27 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/cluster/_hdbscan/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/cluster/_hdbscan/tests/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/cluster/tests/` 14 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/compose/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/compose/tests/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/covariance/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/covariance/tests/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/cross_decomposition/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/cross_decomposition/tests/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/` 17 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/data/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/descr/` 15 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/images/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/` 14 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_1/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_1119/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_1590/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_2/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_292/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_3/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_40589/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_40675/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_40945/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_40966/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_42074/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_42585/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_561/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_61/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/datasets/tests/data/openml/id_62/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/decomposition/` 17 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/decomposition/tests/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/ensemble/` 13 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/ensemble/_hist_gradient_boosting/` 20 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/ensemble/_hist_gradient_boosting/tests/` 10 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/ensemble/tests/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/experimental/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/experimental/tests/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/_numpydoc/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/_packaging/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/_scipy/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/_scipy/sparse/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/_scipy/sparse/csgraph/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_compat/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_compat/common/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_compat/cupy/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_compat/dask/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_compat/dask/array/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_compat/numpy/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_compat/torch/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_extra/` 15 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_extra/_agnostic/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_extra/_lib/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/externals/array_api_extra/testing/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/feature_extraction/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/feature_extraction/tests/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/feature_selection/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/feature_selection/tests/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/frozen/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/frozen/tests/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/gaussian_process/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/gaussian_process/tests/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/impute/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/impute/tests/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/inspection/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/inspection/_plot/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/inspection/_plot/tests/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/inspection/tests/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/linear_model/` 23 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/linear_model/_glm/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/linear_model/_glm/tests/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/linear_model/tests/` 18 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/manifold/` 12 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/manifold/tests/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/metrics/` 14 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/metrics/_pairwise_distances_reduction/` 23 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/metrics/_plot/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/metrics/_plot/tests/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/metrics/cluster/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/metrics/cluster/tests/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/metrics/tests/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/mixture/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/mixture/tests/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/model_selection/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/model_selection/tests/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/neighbors/` 22 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/neighbors/tests/` 12 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/neural_network/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/neural_network/tests/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/preprocessing/` 13 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/preprocessing/tests/` 9 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/semi_supervised/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/semi_supervised/tests/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/svm/` 15 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/svm/src/liblinear/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/svm/src/libsvm/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/svm/src/newrand/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/svm/tests/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/tests/` 27 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/tree/` 20 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/tree/tests/` 8 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/utils/` 83 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/utils/_repr_html/` 11 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/utils/_repr_html/tests/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/utils/_test_common/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/utils/src/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/sklearn/utils/tests/` 47 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/soundfile-0.14.0.dist-info/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/soxr/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/soxr-1.2.0.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/soxr-1.2.0.dist-info/licenses/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/threadpoolctl-3.8.0.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/threadpoolctl-3.8.0.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers/` 5 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers-0.23.3.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers-0.23.3.dist-info/sboms/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers/decoders/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers/implementations/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers/models/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers/normalizers/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers/pre_tokenizers/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers/processors/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers/tools/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tokenizers/trainers/` 2 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/tqdm/` 24 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/tqdm-4.70.2.dist-info/` 6 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/tqdm-4.70.2.dist-info/licenses/` 1 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/tqdm/contrib/` 9 files, 18:21 to 18:21
+- `tmp/venv-frames/lib/python3.14/site-packages/truststore/` 7 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/truststore-0.10.5.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/truststore-0.10.5.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/typing_extensions-4.16.0.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/typing_extensions-4.16.0.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/urllib3/` 13 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/urllib3-2.8.1.dist-info/` 4 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/urllib3-2.8.1.dist-info/licenses/` 1 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/urllib3/contrib/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/urllib3/contrib/emscripten/` 6 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/urllib3/http2/` 3 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/urllib3/util/` 13 files, 19:41 to 19:41
+- `tmp/venv-frames/lib/python3.14/site-packages/yaml/` 18 files, 19:41 to 19:41
+- `tmp/videos/pair1/` 2 files, 18:29 to 18:30
+- `tools/` 1 files, 02:15 to 02:15
+- `tools/pdf-out/content-summary-2026-12-09/` 1 files, 02:15 to 02:15
+- `tools/pdf-out/town-baptist-church-75th-jubilee-programme/` 2 files, 02:13 to 02:13
+
 ## 2026-12-15
 
-### no chat logged it (shell or other tool), 21 files
-- `./` 1 files, 19:02 to 19:02
+### no chat logged it (shell or other tool), 6 files
 - `.claude/` 1 files, 18:56 to 18:56
 - `.claude/hooks/` 3 files, 19:02 to 19:02
-- `.machine/` 3 files, 19:02 to 19:04
-- `.machine/Building/context-bloat/` 6 files, 19:02 to 19:02
-- `.machine/Building/context-bloat/before/` 4 files, 19:02 to 19:02
-- `.machine/scripts/` 1 files, 19:02 to 19:02
-- `Brain/MACHINE/checklists/` 1 files, 19:03 to 19:03
+- `Brain/MACHINE/` 1 files, 19:04 to 19:04
 - `Brain/MACHINE/company-boards/bettercontact/` 1 files, 18:17 to 18:17
 
 ## 2026-12-14
 
-### 2026-12-14-gtm-learning-path-doc (job-hunt), 21:07 to 21:07, 1 files
-- `.machine/Building/gtm-learning-path/`
-  - 21:07 `gtm-learning-path.md` (Write, once)
-
-### no chat logged it (shell or other tool), 9 files
-- `.machine/` 2 files, 21:23 to 22:09
-- `.machine/Building/gtm-learning-path/` 1 files, 21:16 to 21:16
-- `.machine/Building/x-substack-articles-file/` 2 files, 21:18 to 21:18
-- `Brain/MACHINE/` 1 files, 22:09 to 22:09
-- `Brain/MACHINE/checklists/` 1 files, 21:08 to 21:08
+### no chat logged it (shell or other tool), 2 files
 - `Brain/MACHINE/knowledge/` 1 files, 21:16 to 21:16
 - `Brain/MACHINE/knowledge/research/` 1 files, 21:18 to 21:18
 
 ## 2026-12-12
 
-### 2026-12-12-taplio-second-pull (job-hunt), 19:04 to 19:04, 1 files
-- `.machine/Building/chatgpt-project-pack/`
-  - 19:04 `custom-instructions.txt` (Write, once)
-
-### 2026-12-12-taplio-cross-verify (job-hunt), 20:06 to 20:10, 2 files
-- `.machine/Building/taplio-cross-verify/`
-  - 20:06 `taplio-review-complete.md` (Write, once)
-  - 20:10 `taplio-review-complete.fixed.md` (Write, once)
-
-### 2026-12-12-secfix-gtm-os-first-run (job-hunt), 22:05 to 22:05, 1 files
-- `.machine/chats/2026-12-12-8cdd6a04/`
-  - 22:05 `session.yaml` (Edit, once)
-
-### 2026-12-12-handoff-split-os-removal (job-hunt), 22:21 to 22:21, 1 files
-- `Work/job-hunt/company-research/secfix/gtm-os/`
-  - 22:21 `plan-remaining-workflows.md` (Write, once)
-
-### 2026-12-12-secfix-plan-v2 (job-hunt), 22:41 to 22:41, 1 files
-- `.machine/Building/hooks-review/pack/`
-  - 22:41 `00-read-first.md` (Write, once)
-
-### 2026-12-12-secfix-slice-3-account-records (job-hunt), 22:59 to 22:59, 1 files
-- `Work/job-hunt/company-research/secfix/gtm-os/`
-  - 22:59 `03-measurement-fields.md` (Write, once)
-
-### 2026-12-12-secfix-slice-3-review-and-slice-5 (job-hunt), 23:19 to 23:46, 17 files
-- `.machine/Building/secfix-slice-5/05-timing-indicators/`
-  - 23:19 `timing-rules.md` (Write, once)
-  - 23:19 `procedure.md` (Write, once)
-  - 23:19 `failure-log.md` (Write, once)
-  - 23:19 `run-report-slice-5.md` (Write, once)
-- `.machine/Building/secfix-slice-6/06-account-prioritization/`
-  - 23:25 `prioritization-rules.md` (Write, once)
-  - 23:25 `overfit-check.md` (Write, once)
-  - 23:25 `failure-log.md` (Write, once)
-  - 23:25 `procedure.md` (Write, once)
-  - 23:25 `run-report-slice-6.md` (Write, once)
-- `.machine/Building/secfix-slices-4-6-fixes/`
-  - 23:41 `PROGRESS.md` (Write, once)
-- `.machine/Building/secfix-slices-4-6-fixes/04-account-fit/`
-  - 23:42 `write_table.py` (Write, once)
-- `.machine/Building/secfix-slices-4-6-fixes/06-account-prioritization/`
-  - 23:45 `build_priority.py` (Write, once)
-  - 23:46 `test_priority.py` (Write, once)
-- `.machine/Building/secfix-slices-4-6-fixes/_tools/`
-  - 23:40 `patch3.py` (Write, once)
-  - 23:41 `patch4.py` (Write, once)
-  - 23:42 `patch5.py` (Edit/Write, x2, last 23:42)
-  - 23:43 `docs4b.py` (Write, once)
-
-### no chat logged it (shell or other tool), 383 files
-- `.agents/skills/source-command-lets-continue/` 1 files, 22:57 to 22:57
-- `.agents/skills/source-command-wrap-up/` 1 files, 22:57 to 22:57
-- `.claude/commands/` 2 files, 22:57 to 22:57
+### no chat logged it (shell or other tool), 104 files
 - `.claude/hooks/` 1 files, 22:57 to 22:57
 - `.machine/` 1 files, 22:19 to 22:19
-- `.machine/Building/chatgpt-final-setup/` 8 files, 19:27 to 19:33
-- `.machine/Building/chatgpt-final-setup/out/delta-2026-12-12/` 1 files, 19:33 to 19:33
-- `.machine/Building/chatgpt-final-setup/out/full/` 16 files, 19:31 to 19:31
-- `.machine/Building/chatgpt-project-pack/` 3 files, 01:22 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/` 1 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/01-current-state/` 4 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/02-job-hunt/` 4 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/02-job-hunt/hiring-demand/` 5 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/02-job-hunt/positioning/` 2 files, 01:41 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/03-content/` 7 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/04-knowledge/` 10 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/05-recent-chats/2026-12-11-chatgpt-app-check/` 3 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/05-recent-chats/2026-12-11-gtm-repos-vs-roadmap/` 3 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/05-recent-chats/2026-12-11-talent-hunter-research/` 3 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/05-recent-chats/2026-12-11-taplio-chatgpt-pack/` 3 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/05-recent-chats/2026-12-11-taplio-results-and-hunters/` 3 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/05-recent-chats/2026-12-12-43cc54ba/` 3 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/05-recent-chats/2026-12-12-decisions-cleanup/` 3 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/05-recent-chats/2026-12-12-taplio-second-pull/` 2 files, 19:06 to 19:06
-- `.machine/Building/chatgpt-project-pack/pack/06-chatgpt-conversations/` 2 files, 19:06 to 19:06
-- `.machine/Building/classify-238-tasks/` 3 files, 19:10 to 19:10
-- `.machine/Building/decisions-cleanup/` 6 files, 01:02 to 01:04
-- `.machine/Building/hooks-review/` 9 files, 22:41 to 22:57
-- `.machine/Building/hooks-review/pack/` 10 files, 22:41 to 22:41
-- `.machine/Building/hooks-review/pack/chats/` 20 files, 22:41 to 22:41
-- `.machine/Building/secfix-plan-v2/` 3 files, 22:35 to 22:36
-- `.machine/Building/secfix-slice-3-review/` 15 files, 23:14 to 23:14
-- `.machine/Building/secfix-slice-4/` 1 files, 23:11 to 23:11
-- `.machine/Building/secfix-slice-4/04-account-fit/` 9 files, 23:10 to 23:11
-- `.machine/Building/secfix-slice-5/` 1 files, 23:20 to 23:20
-- `.machine/Building/secfix-slice-5/05-timing-indicators/` 5 files, 23:18 to 23:20
-- `.machine/Building/secfix-slice-6/06-account-prioritization/` 5 files, 23:24 to 23:24
-- `.machine/Building/secfix-slice-6/chatgpt-pack/` 1 files, 23:26 to 23:26
-- `.machine/Building/secfix-slice-6/chatgpt-pack/slice-6-review-pack/` 45 files, 23:26 to 23:26
-- `.machine/Building/secfix-slices-4-6-fixes/` 2 files, 23:47 to 23:48
-- `.machine/Building/secfix-slices-4-6-fixes/03-account-research-records/` 10 files, 23:04 to 23:40
-- `.machine/Building/secfix-slices-4-6-fixes/04-account-fit/` 9 files, 23:41 to 23:43
-- `.machine/Building/secfix-slices-4-6-fixes/05-timing-indicators/` 9 files, 23:44 to 23:47
-- `.machine/Building/secfix-slices-4-6-fixes/06-account-prioritization/` 8 files, 23:46 to 23:47
-- `.machine/Building/secfix-slices-4-6-fixes/_tools/` 10 files, 23:42 to 23:47
-- `.machine/Building/taplio-cross-verify/` 5 files, 20:10 to 20:24
-- `Brain/MACHINE/` 1 files, 01:04 to 01:04
-- `Brain/MACHINE/checklists/` 4 files, 01:03 to 23:20
 - `Brain/MACHINE/knowledge/` 1 files, 19:27 to 19:27
 - `Work/condensed/` 1 files, 01:43 to 01:43
-- `Work/job-hunt/company-research/secfix/gtm-os/` 9 files, 22:14 to 23:47
+- `Work/job-hunt/company-research/secfix/gtm-os/` 11 files, 22:14 to 23:48
 - `Work/job-hunt/company-research/secfix/gtm-os/03-account-research-records/` 10 files, 23:47 to 23:47
 - `Work/job-hunt/company-research/secfix/gtm-os/04-account-fit/` 10 files, 23:47 to 23:47
 - `Work/job-hunt/company-research/secfix/gtm-os/05-timing-indicators/` 9 files, 23:47 to 23:48
@@ -149,100 +1580,30 @@ Newest day first. Each chat lists its files by folder with the time of the first
 
 ## 2026-12-11
 
-### 2026-12-11-chatgpt-app-check (workspace), 20:17 to 20:17, 1 files
-- `.claude/skills/condense/`
-  - 20:17 `SKILL.md` (Write, once)
-
-### 2026-12-11-gtm-repos-vs-roadmap (job-hunt), 20:38 to 20:38, 1 files
-- `Brain/MACHINE/knowledge/`
-  - 20:38 `gtm-repos-vs-roadmap.md` (Write, once)
-
-### 2026-12-11-taplio-chatgpt-pack (job-hunt), 21:21 to 21:21, 1 files
-- `.machine/Building/taplio-final/`
-  - 21:21 `comments.py` (Edit, once)
-
-### 2026-12-11-taplio-results-and-hunters (job-hunt), 21:57 to 22:12, 2 files
-- `.machine/chats/2026-12-11-93f719ce/`
-  - 22:12 `plan-talent-hunter-research.md` (Write, once)
-- `Work/job-hunt/hiring-demand/`
-  - 21:57 `web-check-2026-12-11.md` (Write, once)
-
-### 2026-12-11-talent-hunter-research (job-hunt), 22:14 to 22:14, 1 files
-- `Work/job-hunt/hiring-demand/`
-  - 22:14 `talent-hunters.md` (Write, once)
-
-### no chat logged it (shell or other tool), 472 files
-- `.machine/Building/condense-skill/` 3 files, 20:19 to 20:19
-- `.machine/Building/taplio-chatgpt-pack/` 1 files, 20:47 to 20:47
-- `.machine/Building/taplio-chatgpt-pack/taplio-2026-12-11/` 4 files, 20:47 to 20:47
-- `.machine/Building/taplio-chatgpt-pack/taplio-2026-12-11/earlier-notes/` 3 files, 20:47 to 20:47
-- `.machine/Building/taplio-chatgpt-pack/taplio-2026-12-11/source-notes/` 7 files, 20:47 to 20:47
-- `.machine/Building/taplio-final/` 12 files, 21:06 to 21:29
-- `.machine/Building/taplio-final/raw/` 206 files, 21:06 to 21:27
-- `Brain/MACHINE/checklists/` 3 files, 20:19 to 22:14
+### no chat logged it (shell or other tool), 236 files
+- `.claude/skills/condense/` 1 files, 20:17 to 20:17
+- `Brain/MACHINE/knowledge/` 1 files, 20:38 to 20:38
 - `Work/content-creation/chatgpt-pack/taplio-2026-12-11/` 4 files, 20:47 to 20:47
 - `Work/content-creation/chatgpt-pack/taplio-2026-12-11/earlier-notes/` 3 files, 20:47 to 20:47
 - `Work/content-creation/chatgpt-pack/taplio-2026-12-11/source-notes/` 7 files, 20:47 to 20:47
+- `Work/job-hunt/hiring-demand/` 1 files, 21:57 to 21:57
 - `Work/job-hunt/hiring-demand/taplio-final/` 11 files, 21:29 to 22:10
 - `Work/job-hunt/hiring-demand/taplio-final/raw/` 208 files, 21:29 to 21:55
 
 ## 2026-12-10
 
-### 2026-12-10-brand-video-transcripts (content-creation), 19:14 to 19:19, 4 files
-- `Work/content-creation/brand-library/clean/`
-  - 19:14 `alex-hormozi-build-a-personal-brand-in-2027.md` (Write, once)
-  - 19:14 `joanna-wiebe-psychology-of-a-personal-brand.md` (Write, once)
-  - 19:15 `dan-koe-better-personal-brand-than-99-percent.md` (Write, once)
-  - 19:19 `caleb-ralston-personal-brand-full-course.md` (Write, once)
-
-### 2026-12-10-video-transcripts-seven (content-creation), 19:35 to 19:38, 6 files
-- `Work/content-creation/brand-library/clean/`
-  - 19:35 `diandra-escobar-optimize-your-linkedin-profile.md` (Write, once)
-  - 19:35 `diandra-escobar-growing-on-linkedin-is-this-simple.md` (Write, once)
-  - 19:35 `diandra-escobar-grow-your-linkedin-fast.md` (Write, once)
-  - 19:35 `diandra-escobar-131-viral-linkedin-hooks.md` (Write, once)
-  - 19:35 `chris-do-build-an-unforgettable-personal-brand.md` (Write, once)
-  - 19:38 `albert-olgaard-personal-brand-with-ai-full-course.md` (Write, once)
-
-### 2026-12-10-prompt-harness-audits (workspace), 20:25 to 20:25, 2 files
-- `.machine/chats/2026-12-10-prompt-harness-audits/`
-  - 20:25 `prompt-audit.md` (Write, once)
-  - 20:25 `harness-audit.md` (Edit/Write, x2, last 20:25)
-
-### 2026-12-10-a79a16a0 (workspace), 23:17 to 23:17, 4 files
-- `Work/content-creation/chatgpt-pack/`
-  - 23:17 `00-read-first.md` (Write, once)
-  - 23:17 `01-plan.md` (Write, once)
-  - 23:17 `02-findings.md` (Write, once)
-  - 23:17 `03-done-and-open.md` (Write, once)
-
-### no chat logged it (shell or other tool), 341 files
-- `.agents/skills/source-command-week-check/` 1 files, 20:26 to 20:26
-- `.claude/` 2 files, 20:26 to 20:26
-- `.claude/agents/` 2 files, 20:26 to 20:26
-- `.claude/commands/` 1 files, 20:26 to 20:26
+### no chat logged it (shell or other tool), 292 files
+- `.claude/agents/` 1 files, 20:26 to 20:26
 - `.claude/docs/` 1 files, 20:26 to 20:26
-- `.claude/harness/` 1 files, 23:03 to 23:03
 - `.claude/skills/caveman/` 1 files, 20:26 to 20:26
 - `.claude/skills/de-slop/` 1 files, 20:26 to 20:26
 - `.claude/skills/study/` 1 files, 20:26 to 20:26
-- `.codex/agents/` 2 files, 20:26 to 20:26
-- `.machine/Building/brand-video-transcripts/` 6 files, 19:07 to 19:15
-- `.machine/Building/brand-video-transcripts/clean/` 4 files, 19:15 to 19:21
-- `.machine/Building/chatgpt-pack/` 5 files, 23:17 to 23:17
-- `.machine/Building/chatgpt-pack/video-notes/` 10 files, 23:17 to 23:17
-- `.machine/Building/chatgpt-project-pack/pack/02-job-hunt/hiring-managers/` 1 files, 18:29 to 18:29
-- `.machine/Building/chatgpt-project-pack/pack/03-content/earlier-pack-2026-12-10/` 4 files, 23:17 to 23:17
-- `.machine/Building/chatgpt-project-pack/pack/03-content/earlier-pack-2026-12-10/video-notes/` 10 files, 23:17 to 23:17
-- `.machine/Building/chrome-gestures/` 4 files, 23:15 to 23:32
-- `.machine/Building/first-video/` 2 files, 21:07 to 21:07
-- `.machine/Building/hiring-people-posts/` 5 files, 19:32 to 19:37
-- `.machine/Building/lead-magnet-workbook/` 2 files, 18:12 to 18:12
-- `.machine/Building/remove-git-guard/` 2 files, 23:03 to 23:03
-- `Brain/MACHINE/checklists/` 1 files, 21:07 to 21:07
+- `.codex/agents/` 1 files, 20:26 to 20:26
 - `Work/content-creation/` 1 files, 21:07 to 21:07
+- `Work/content-creation/brand-library/clean/` 10 files, 19:14 to 19:38
 - `Work/content-creation/brand-library/raw/` 19 files, 01:03 to 19:33
 - `Work/content-creation/brand-library/transcripts/` 11 files, 19:07 to 19:34
+- `Work/content-creation/chatgpt-pack/` 4 files, 23:17 to 23:17
 - `Work/content-creation/chatgpt-pack/video-notes/` 10 files, 23:17 to 23:17
 - `Work/content-creation/lead-magnets/` 1 files, 18:12 to 18:12
 - `Work/content-creation/visual-library/gtm/` 177 files, 00:00 to 02:28
@@ -252,58 +1613,11 @@ Newest day first. Each chat lists its files by folder with the time of the first
 
 ## 2026-12-09
 
-### 2026-12-09-founder-segments (content-creation), 07:22 to 07:38, 5 files
-- `Brain/MACHINE/knowledge/`
-  - 07:22 `founder-segments.md` (Write, once)
-  - 07:27 `founder-segment-new-buyers.md` (Write, once)
-  - 07:37 `founder-segment-founder-bound-selling.md` (Write, once)
-  - 07:37 `founder-segment-delivery-capacity.md` (Write, once)
-  - 07:38 `founder-segment-losing-clients.md` (Write, once)
-
-### 2026-12-09-taplio-post-analysis (content-creation), 17:01 to 17:06, 2 files
-- `.machine/chats/2026-12-09-4e76fd9f/`
-  - 17:01 `session.yaml` (Edit, once)
-- `Brain/MACHINE/knowledge/`
-  - 17:06 `taplio-post-analysis.md` (Write, once)
-
-### 2026-12-09-visual-library (content-creation), 19:44 to 20:16, 2 files
-- `.machine/chats/2026-12-09-visual-library/`
-  - 19:44 `grab.py` (Write, once)
-- `Brain/MACHINE/knowledge/research/`
-  - 20:16 `x-and-substack-algorithm-and-reading-2026-12-09.md` (Write, once)
-
-### 2026-12-09-x-substack-research-mapping (content-creation), 20:19 to 20:19, 1 files
-- `Brain/MACHINE/knowledge/research/`
-  - 20:19 `x-substack-segment-map-2026-12-09.md` (Write, once)
-
-### 2026-12-09-x-substack-library (content-creation), 21:34 to 21:34, 1 files
-- `Brain/MACHINE/knowledge/research/`
-  - 21:34 `x-substack-article-analysis-2026-12-09.md` (Write, once)
-
-### 2026-12-09-linkedin-library-and-brand-research (content-creation), 22:22 to 22:23, 1 files
-- `Brain/MACHINE/knowledge/research/`
-  - 22:22 `brand-videos-what-they-say-2026-12-09.md` (Edit/Write, x2, last 22:23)
-
-### no chat logged it (shell or other tool), 899 files
-- `.claude/tools/` 1 files, 20:29 to 20:29
-- `.machine/Building/content-summary-pdf/` 10 files, 22:09 to 22:25
-- `.machine/Building/creator-list-merge/` 6 files, 22:02 to 22:02
-- `.machine/Building/founder-customer-profile/` 2 files, 03:58 to 03:58
-- `.machine/Building/founder-grading/` 13 files, 06:10 to 06:19
-- `.machine/Building/founder-pockets/` 14 files, 06:36 to 06:59
-- `.machine/Building/founder-ranking/` 4 files, 06:30 to 06:59
-- `.machine/Building/founder-rewrite/` 11 files, 06:22 to 06:23
-- `.machine/Building/founder-segments/` 13 files, 07:43 to 07:51
-- `.machine/Building/no-even-counts/` 2 files, 06:16 to 06:16
-- `.machine/Building/records-review/` 3 files, 01:49 to 01:58
-- `.machine/Building/taplio-post-analysis/` 6 files, 17:06 to 17:37
-- `.machine/Building/value-proposition-method/` 2 files, 03:35 to 03:36
-- `.machine/Building/x-substack-tool-order/` 3 files, 20:29 to 20:51
+### no chat logged it (shell or other tool), 810 files
 - `Brain/Excalidraw/` 1 files, 02:36 to 02:36
 - `Brain/MACHINE/` 1 files, 01:58 to 01:58
-- `Brain/MACHINE/checklists/` 9 files, 05:07 to 22:02
-- `Brain/MACHINE/knowledge/` 12 files, 06:59 to 22:25
-- `Brain/MACHINE/knowledge/research/` 1 files, 21:55 to 21:55
+- `Brain/MACHINE/knowledge/` 18 files, 06:59 to 22:25
+- `Brain/MACHINE/knowledge/research/` 5 files, 20:16 to 22:23
 - `Work/content-creation/brand-library/raw/` 10 files, 22:19 to 22:20
 - `Work/content-creation/creators/` 9 files, 21:59 to 22:02
 - `Work/content-creation/visual-library/` 3 files, 19:46 to 23:22
@@ -315,56 +1629,14 @@ Newest day first. Each chat lists its files by folder with the time of the first
 
 ## 2026-12-07
 
-### 2026-12-07-taplio-single-doc (content-creation), 16:39 to 16:39, 1 files
-- `Work/Taplio Research/`
-  - 16:39 `taplio-research-in-one.md` (Write, once)
-
 ### no chat logged it (shell or other tool), 2 files
-- `Brain/MACHINE/checklists/` 1 files, 16:39 to 16:39
-- `Work/Taplio Research/` 1 files, 16:39 to 16:39
+- `Work/Taplio Research/` 2 files, 16:39 to 16:39
 
 ## 2026-12-06
 
-### 2026-12-06-taplio-chat-first-research (content-creation), 21:24 to 21:28, 3 files
-- `.machine/chats/2026-12-06-taplio-chat-first-research/`
-  - 21:24 `plan-value-proposition-foundation.md` (Write, once)
-  - 21:25 `state.yaml` (Write, once)
-- `Work/content-creation/value-proposition/`
-  - 21:28 `foundation-and-pipeline-plan.md` (Write, once)
-
-### 2026-12-06-review-codex-value-proposition (content-creation), 22:11 to 22:32, 12 files
-- `.machine/Building/research-operating-plan/staged/codebook/`
-  - 22:11 `codebook-v2.yaml` (Write, once)
-- `.machine/Building/research-operating-plan/staged/creators/`
-  - 22:30 `shortlist.md` (Edit, x2, last 22:30)
-  - 22:30 `michel-lieben.md` (Write, once)
-  - 22:31 `luke-shalom.md` (Write, once)
-  - 22:31 `tim-yakubson.md` (Write, once)
-  - 22:31 `alex-vacca.md` (Write, once)
-  - 22:31 `salman-habib.md` (Write, once)
-  - 22:31 `imran-patel.md` (Write, once)
-  - 22:32 `joris-van-kappen.md` (Write, once)
-  - 22:32 `mike-fishbein.md` (Write, once)
-- `.machine/Building/research-operating-plan/staged/evidence/samples/`
-  - 22:11 `pilot-blind-check.md` (Write, once)
-- `.machine/Building/research-operating-plan/staged/research/`
-  - 22:11 `api-decisions.md` (Write, once)
-
-### no chat logged it (shell or other tool), 158 files
+### no chat logged it (shell or other tool), 108 files
 - `./` 1 files, 16:03 to 16:03
-- `.machine/Building/research-operating-plan/` 13 files, 21:53 to 22:37
-- `.machine/Building/research-operating-plan/staged/content/` 1 files, 22:37 to 22:37
-- `.machine/Building/research-operating-plan/staged/creators/` 1 files, 22:32 to 22:32
-- `.machine/Building/research-operating-plan/staged/evidence/coded/codebook-v2/` 11 files, 22:10 to 22:27
-- `.machine/Building/research-operating-plan/staged/maps/employers/` 1 files, 22:37 to 22:37
-- `.machine/Building/research-operating-plan/staged/research/` 4 files, 22:36 to 22:37
-- `.machine/Building/research-operating-plan/worker1-scratch/` 6 files, 22:06 to 22:08
-- `.machine/Building/taplio-research/` 2 files, 18:58 to 18:58
-- `.machine/Building/value-proposition-plan/` 2 files, 21:28 to 21:32
-- `.machine/Building/value-proposition-review/` 2 files, 21:42 to 21:42
-- `.machine/Building/value-proposition-review-fixes/` 3 files, 21:47 to 21:47
 - `.machine/scripts/` 2 files, 22:46 to 22:46
-- `Brain/MACHINE/checklists/` 4 files, 21:28 to 23:04
 - `Work/Taplio Research/` 5 files, 22:44 to 23:03
 - `Work/Taplio Research/analysis-tools/` 1 files, 23:02 to 23:02
 - `Work/Taplio Research/chat-records/` 5 files, 19:21 to 22:42
@@ -389,23 +1661,4 @@ Newest day first. Each chat lists its files by folder with the time of the first
 - `Work/Taplio Research/results/chats/` 1 files, 19:27 to 19:27
 - `Work/Taplio Research/results/raw/` 18 files, 18:57 to 22:12
 - `Work/Taplio Research/results/readable/` 12 files, 22:37 to 22:37
-
-## 2026-12-03
-
-### 2026-12-03-printing-and-bluetooth-fix (off-scope), 05:56 to 05:56, 1 files
-- `.machine/chats/2026-12-03-4f11ef61/`
-  - 05:56 `session.yaml` (Edit, once)
-
-### no chat logged it (shell or other tool), 3 files
-- `Brain/MACHINE/checklists/` 3 files, 08:29 to 09:06
-
-## 2026-12-02
-
-### 2026-12-02-monitor-layout-drag-tool (off-scope), 16:46 to 16:46, 1 files
-- `.machine/chats/2026-12-02-monitor-layout-drag-tool/`
-  - 16:46 `state.yaml` (Write, once)
-
-### 2026-12-02-55df2b29 (off-scope), 16:49 to 16:49, 1 files
-- `.machine/chats/2026-12-02-55df2b29/`
-  - 16:49 `session.yaml` (Edit, once)
 

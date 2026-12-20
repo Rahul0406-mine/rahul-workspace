@@ -16,6 +16,7 @@ Writes <root>/<platform>/<id>/: video.mp4, video.info.json, metrics.json, transc
 words.json, sheet_*.jpg. No browser cookies are ever used.
 """
 import argparse, json, re, subprocess as sp, sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -59,39 +60,40 @@ def cuts(v, thr=0.25):
     return out
 
 
-def sheets(v, d, dur, cs):
-    """One frame just after each cut plus one per second, 36 to a sheet, labelled.
+def sheets(v, d, dur, cs, per_s=4):
+    """One frame just after each cut plus per_s per second, 36 to a sheet, labelled.
     Returns how often something visibly changes on screen (catches animation that is not a cut)."""
-    W, H, FPS = 300, 534, 10
+    W, H, FPS = 300, 534, 20   # 20 so quarter-second sample times land on real frames
     raw = run("ffmpeg", "-i", v, "-an", "-vf",
               f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:-1:-1",
               "-f", "rawvideo", "-pix_fmt", "rgb24", "-").stdout
     fr = np.frombuffer(raw, np.uint8)
     fr = fr[:len(fr) // (W * H * 3) * W * H * 3].reshape(-1, H, W, 3)
-    g = fr[:, ::4, ::4].mean(3)
+    g = fr[::2, ::4, ::4].mean(3)   # change detection stays at 10 frames per second
     # share of pixels that differ from 0.4 s earlier; a new element changes more than 3% of the screen
     diff = (np.abs(g[4:] - g[:-4]) > 25).mean((1, 2))
+    mfps = FPS // 2
     events = []
     for i, x in enumerate(diff):
-        if x > 0.03 and (not events or i / FPS - events[-1] > 0.6):
-            events.append(i / FPS)
+        if x > 0.03 and (not events or i / mfps - events[-1] > 0.6):
+            events.append(i / mfps)
     motion = {"visual_changes": len(events), "seconds_per_visual_change": round(dur / max(len(events), 1), 2),
               "time_in_motion_pct": round(float((diff > 0.005).mean() * 100))}
     ts = {0.0: False}
     for c in cs:
         ts[round(min(c + 0.08, dur - 0.1), 2)] = True
-    t = 0.5
-    while t < dur - 0.1:
-        if all(abs(t - x) > 0.45 for x in ts):
-            ts[round(t, 2)] = False
-        t += 1
+    after_cut = [t for t, is_cut in ts.items() if is_cut]
+    for k in range(int((dur - 0.1) * per_s) + 1):
+        t = round(k / per_s, 2)
+        if all(abs(t - x) >= 0.45 / per_s for x in after_cut):
+            ts.setdefault(t, False)
     font = ImageFont.load_default(size=26)
     tiles = []
     for t, is_cut in sorted(ts.items()):
         im = Image.fromarray(fr[min(int(t * FPS), len(fr) - 1)])
         g = ImageDraw.Draw(im)
         g.rectangle((0, 0, 118, 32), fill="red" if is_cut else "black")
-        g.text((4, 2), f"{t:.1f}s", fill="white", font=font)
+        g.text((4, 2), f"{t:.2f}s", fill="white", font=font)
         tiles.append(im)
     for old in d.glob("sheet_*.jpg"):
         old.unlink()
@@ -102,6 +104,26 @@ def sheets(v, d, dur, cs):
             s.paste(im, (i % 6 * 300, i // 6 * 534))
         s.save(d / f"sheet_{n // 36 + 1}.jpg", quality=82)
     return motion
+
+
+def resheet(root, per_s, jobs):
+    """Redraw the frame sheets of already studied videos from their stored cut times. metrics.json is not written."""
+    dirs = sorted(p.parent for p in root.glob("*/*/metrics.json") if (p.parent / "video.mp4").exists())
+
+    def one(d):
+        try:
+            v, old = d / "video.mp4", json.loads((d / "metrics.json").read_text())["pacing"]
+            new = sheets(v, d, duration(v), old["cut_times"], per_s)
+            drift = {k: (old.get(k), x) for k, x in new.items() if old.get(k) != x}
+            print("frames", d.name, len(list(d.glob("sheet_*.jpg"))), "sheets", drift or "", flush=True)
+        except Exception as e:
+            print("FAIL", d.name, repr(e), flush=True)
+            return d.name
+
+    with ThreadPoolExecutor(jobs) as pool:
+        failed = [n for n in pool.map(one, dirs) if n]
+    print("DONE", len(dirs), "failed:", failed)
+    sys.exit(1 if failed else 0)
 
 
 def pacing(dur, cs):
@@ -174,11 +196,18 @@ def audio(v, cs, demucs):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("urls", nargs="+")
+    ap.add_argument("urls", nargs="*")
+    ap.add_argument("--fps", type=int, default=4, help="frames per second on the sheets")
+    ap.add_argument("--sheets-only", action="store_true", help="redraw sheets for every studied video, nothing else")
+    ap.add_argument("--jobs", type=int, default=4, help="videos in parallel for --sheets-only")
     ap.add_argument("--root", type=Path, default=ROOT)
     ap.add_argument("--whisper", default="large-v3-turbo")
     ap.add_argument("--redo", action="store_true")
     a = ap.parse_args()
+    if a.sheets_only:
+        resheet(a.root, a.fps, a.jobs)
+    if not a.urls:
+        ap.error("give video URLs, or --sheets-only")
     jobs, failed = [], []
     for u in a.urls:
         d = locate(u, a.root)
@@ -188,7 +217,7 @@ def main():
         if a.redo or not (d / "metrics.json").exists() or "visual_changes" not in (d / "metrics.json").read_text():
             v = d / "video.mp4"
             dur, cs = duration(v), cuts(v)
-            motion = sheets(v, d, dur, cs)
+            motion = sheets(v, d, dur, cs, a.fps)
             i = json.loads((d / "video.info.json").read_text())
             meta = {k: i.get(k) for k in ("id", "title", "channel", "uploader", "uploader_id", "description",
                                           "track", "artists", "upload_date", "view_count", "like_count",
