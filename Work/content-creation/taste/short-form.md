@@ -29,7 +29,7 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
 
 ## Sources
 
-On branch `content/emotion-analysis-2026-12-20`: `emotion-analysis/short-vs-long.md`, `hooks.md`, `retention-patterns.md` (36 shorts, 501 tagged lines, from Greg Isenberg 16, Nate Herk 13, Nick Saraev 5, Harry Long 2). On branch `content/shorts-library-2026-12-20`: `references/playbook.md`, `references/copywriting-learnings.md`. All scores in those files are AI judges, not viewers.
+On branch `content/emotion-analysis-2026-12-20`, commit `588e573`: `Work/content-creation/emotion-analysis/short-vs-long.md`, `hooks.md`, `retention-patterns.md` (36 shorts, 501 tagged lines, from Greg Isenberg 16, Nate Herk 13, Nick Saraev 5, Harry Long 2). On branch `content/shorts-library-2026-12-20`, commit `a92091f`: `Work/content-creation/references/playbook.md`, `references/copywriting-learnings.md`. These citations resolve only when the named branch files are merged or otherwise present in the checkout. The personal-brand comparison on the emotion-analysis branch is a set of 11 long videos, not short-form videos, so it is not evidence for these short-form rules. All scores are AI judges, not viewers.
 
 ## What a short is, in numbers
 
@@ -59,7 +59,7 @@ Target for Rahul: 12 to 16 lines, 110 to 160 words, 40 to 60 seconds.
 
 4. **Run hotter than long form, and push against something.** Shorts almost never agree (4 lines in 36 shorts) and contradict 11 times per 100 lines. His way of pushing is his long negation: "It's not like we just shoot in the air and hope it lands." The short "It's not X. It's Y." couplet is banned (Dec 20).
 
-5. **One number, only from GTM pipeline work.** A specific number sits in 13.8% of short lines. For a GTM result, the number must come from work done through the GTM pipeline (v2.1) and be quoted exactly as recorded. The older company research (the 120 company docs) did not follow the pipeline and is not used (Rahul, Dec 20). If there is no pipeline number yet, use none. Never invent one.
+5. **Use a real, sourced number where it helps.** A specific number sits in 13.8% of short lines. For a GTM result, the number must come from work done through the GTM pipeline (v2.1) and be quoted exactly as recorded. For a non-GTM topic, any factual number must come from a real source for that topic. The older company research (the 120 company docs) did not follow the pipeline and is not used (Rahul, Dec 20). If there is no pipeline number yet, use none. Never invent one.
 
 6. **Name the tool.** A named person or brand sits in 22% of short lines. His: Clay, Twenty, Claude, ChatGPT, Handy, Orca.
 

@@ -2,7 +2,7 @@
 
 Rahul's taste, starting with how he talks, so that scripts and copy written for him sound like him speaking, not like a script. Video presentation (motion vs static graphics, talking head layouts) comes later in this same folder.
 
-Status: draft v1, Dec 20, 2026. Nothing here has been reviewed by Rahul yet.
+Status: draft v1, Dec 20, 2026. Rahul has answered the five voice questions and supplied the anti-ai/de-slop and GTM-pipeline requirements recorded below. The taste rules and example scripts have not yet been reviewed or approved as a whole, and no script has been read aloud by Rahul.
 
 ## FIXED: Rahul's rules (only Rahul changes this section)
 
@@ -47,7 +47,7 @@ Skills (drafts), in layers:
 1. `.claude/skills/write-like-rahul/`: the shared voice. Both script skills load it first.
 2. `.claude/skills/write-short/`: shorts, adds `short-form.md`.
 3. `.claude/skills/write-long/`: long videos, adds `long-form.md`.
-All three end with the check pass in `check-pass.md`.
+Scripts from `write-short` and `write-long` end with the check pass in `check-pass.md`; posts follow `draft-post` and skip it unless Rahul asks.
 
 ## How it fits the other content files
 

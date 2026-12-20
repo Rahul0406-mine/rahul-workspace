@@ -29,7 +29,7 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
 
 ## Sources
 
-On branch `content/emotion-analysis-2026-12-20`: `emotion-analysis/short-vs-long.md`, `hooks.md`, `retention-patterns.md` (27 long videos, 9,166 tagged lines, from AI LABS 7, NetworkChuck 7, Andres Vidoza 5, Jordan Pulmano 4, Tim Yakubson 4). On branch `content/shorts-library-2026-12-20`: `references/long-form/creators/*.md`, `references/long-form/iterations/README.md`, `references/copywriting-learnings.md`, `references/handoff-copywriting-2026-12-19.md`. All scores are AI judges, not viewers.
+On branch `content/emotion-analysis-2026-12-20`, commit `588e573`: `Work/content-creation/emotion-analysis/short-vs-long.md`, `hooks.md`, `retention-patterns.md` (27 long videos, 9,166 tagged lines, from AI LABS 7, NetworkChuck 7, Andres Vidoza 5, Jordan Pulmano 4, Tim Yakubson 4), plus `emotion-analysis/personal-brand/README.md`, `openings.md`, `retention-patterns.md` and `personal-brand-vs-creator-long.md` (11 personal-brand videos, 12,093 tagged lines). On branch `content/shorts-library-2026-12-20`, commit `a92091f`: `Work/content-creation/references/long-form/creators/*.md`, `references/long-form/iterations/README.md`, `references/copywriting-learnings.md`, `references/handoff-copywriting-2026-12-19.md`. These citations resolve only when the named branch files are merged or otherwise present in the checkout. These are separate datasets; do not combine their averages. All scores are AI judges, not viewers.
 
 ## What a long video is, in numbers
 
@@ -55,6 +55,8 @@ On branch `content/emotion-analysis-2026-12-20`: `emotion-analysis/short-vs-long
 4. **One spine question, asked early and answered late.** Andres Vidoza does one per video ("maybe switch to Mac completely?" at 00:56, answered at 15:38). The verdict can come early if a concrete catch comes late.
    Fits him: his own work is full of open questions ("I'm just not sure if that is the right way to do").
 
+   **Opening evidence from the personal-brand set:** its 11 long videos open with a mix of curiosity gaps (10 tagged opening lines), outcome promises (8), story drop-ins (6), number promises (5), bold claims (4), contrarian openings (4), call-outs (3), cold opens (3), questions (2) and result-first openings (2). These are frequency counts, not quality scores. Keep the moment-first preference in rule 1, because the separate opening rewrite test favoured it; treat story, curiosity and outcome promises as other structures to consider when the real footage supports them. This count does not prove one hook is better.
+
 ## Middle
 
 5. **Loose sentences, tight order.** From Andres Vidoza, the creator Rahul named for sounding "not scripted": sentences ramble, but the order is fixed: problem, get the thing, set it up, hit a snag, verdict. His Handy notes already have loose sentences; the script supplies the tight order.
@@ -62,11 +64,14 @@ On branch `content/emotion-analysis-2026-12-20`: `emotion-analysis/short-vs-long
 6. **Show, then react.** The most common long-form run is Proof, Proof, Aside: 108 times across 17 videos (mostly NetworkChuck and Andres). A demo, then a human reaction.
    **Clash:** their reactions are hype or jokes ("Bam.", "Boom.", dad jokes). His are stakes and plain verdicts ("that is a huge blunder", "that is less than a beginner thing", "that is the whole idea"). Default: his kind of reaction. Jokes only if he adds them.
 
+   **Claim and teaching runs as alternatives to demo-first runs.** In the personal-brand set, frequent sequences include Teach, Proof, Proof (132 runs across 11 videos), Claim, Proof, Proof (94) and Proof, Proof, Claim (85). These are options for ordering a section: explain a point, show evidence, then add another proof or say what the evidence means. Keep the evidence real and write the turns in Rahul's words. This is a pattern count, not a template or proof of retention.
+
 7. **A small loop every 1 to 3 minutes, and pay every loop.** Re-hooks are 3.7% of lines. Turn words the creators share: "but I", "but the", "and that's", "so if", "by the way", "now let's", "let me".
    Fits him: "And the next thing is", "and another thing to address", "by the way", "so that means" are his own turn words. Use his, not "but where it gets crazy".
 
 8. **The viewer's question in his mouth.** NetworkChuck asks 1.3 to 2.7 questions a minute in the viewer's voice ("What's the difference? Why should we care?").
    **Clash:** Rahul asks the person he is working with ("do you have any questions", "right?"), not an imagined viewer. Default: at most one viewer question per section, worded as he would ask a colleague ("So you might ask, why not just use Clay?").
+   The personal-brand long-form set uses direct "you" about as often as the creator long-form set (15.2% against 15.5% of lines). That does not override his own I and we and colleague-like questions; use direct "you" only where it fits his wording.
 
 9. **Teach by a real case.** Tim Yakubson, the closest creator to his field, holds viewers with structure (numbered tips) more than tension, and plays the client's questions. The gap he leaves: "Make the same tutorial with one real account problem as the thread."
    Fits him: "let's say" (trait 2).

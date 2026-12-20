@@ -41,7 +41,7 @@ Hook type: contrarian, glued to his frame word. 10 lines, 139 words, about 50 se
 > Let's say a company sells security compliance to startups.
 > A score would tell a founder they are not audit ready.
 > The solution version gives them the answers for the security questionnaire their biggest customer just sent.
-> So they use it, and they remember who gave it to them.
+> ~~So they use it, and they remember who gave it to them.~~ (cut in audit round 1, B02: no source in his speech)
 > I'm still figuring out which kind of solution works at which stage.
 > But that's the whole idea.
 > What's the best lead magnet you have actually used, not just downloaded?
@@ -67,9 +67,9 @@ Real finished work: the handoff template (Dec 19 to 20) and the handoffs in `Wor
 > And the conversation would end with, okay, the pipeline is fine, and then the next agent comes in with no context and finds more.
 > So that means a big part of the problem was the way I was giving the context, right?
 > A new agent had no idea what had already changed, or why the earlier fixes were made, so it started from zero every time.
-> And I think anyone who uses AI to review their own work runs into this sooner or later.
+> ~~And I think anyone who uses AI to review their own work runs into this sooner or later.~~ (cut in audit round 1, B02: no source in his speech)
 > So the question I had was, how do you hand an audit to a new AI so it doesn't start from zero?
-> By the end, you'll have the handoff doc I use now, section by section.
+> ~~By the end, you'll have the handoff doc I use now, section by section.~~ (cut in audit round 1, B02: no source in his speech)
 
 **Beat card for the middle** (anchor lines are his, from the main chat, Dec 19)
 

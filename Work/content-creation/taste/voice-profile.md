@@ -179,11 +179,11 @@ He also almost never sounds excited in words. Hype words are near zero; his ener
 - "andres vidoza is like the best guy i really like to binge watch, i mean his quality of videos and also the way he talks like it is not scripted and will be very natural" (chat, Dec 19)
 - "network chuck also the same, i like to watch him because of his energy and how he is excited and make me excited on how next thing unfolds" (chat, Dec 19)
 
-Andres Vidoza's tagged scripts show the same kind of spoken markers Rahul has: "Listen, I've always thought...", "We all have our phones, right?", "when you think about it", "So you kind of know that..." (`emotion-analysis/scripts/long-form/andres-vidoza-AR3DJ_EniCk.md`, branch content/emotion-analysis-2026-12-20). So "right?" and "kind of" are not things to scrub; a creator he likes keeps them.
+Andres Vidoza's tagged scripts show the same kind of spoken markers Rahul has: "Listen, I've always thought...", "We all have our phones, right?", "when you think about it", "So you kind of know that..." (`Work/content-creation/emotion-analysis/scripts/long-form/andres-vidoza-AR3DJ_EniCk.md`, branch `content/emotion-analysis-2026-12-20`, commit `588e573`; available only when that branch's files are in the checkout). So "right?" and "kind of" are not things to scrub; a creator he likes keeps them.
 
 ## Where he differs from the creators we analysed
 
-From `emotion-analysis/short-vs-long.md` and `references/playbook.md` (branch content/emotion-analysis-2026-12-20). These are other people; use them as contrast, never as his voice.
+From `Work/content-creation/emotion-analysis/short-vs-long.md` (branch `content/emotion-analysis-2026-12-20`, commit `588e573`) and `Work/content-creation/references/playbook.md` (branch `content/shorts-library-2026-12-20`, commit `a92091f`). These references are available only when those branches' files are in the checkout. These are other people; use them as contrast, never as his voice.
 
 | | The analysed creators | Rahul |
 |---|---|---|

@@ -36,16 +36,17 @@ Quoted in his own words, typos kept. Claude never edits this section; only Rahul
 2. `Work/content-creation/taste/writing-rules.md`: levels, do and don't, checklist.
 3. `Work/content-creation/taste/examples.md`: before and after pairs.
 4. `Work/content-creation/voice-and-audience.md`: who he writes for and topics he avoids.
-5. `Work/content-creation/taste/check-pass.md`: the anti-ai and de-slop pass every piece goes through, and where they clash with his voice.
+5. `Work/content-creation/taste/check-pass.md`: the anti-ai and de-slop pass for scripts written with `write-short` and `write-long`, and where the checks clash with his voice. For LinkedIn and X posts, `draft-post` owns the workflow; do not add anti-ai or de-slop unless Rahul asks.
 
 ## Steps
-1. Get the facts from a real source (his work record, a study note, his own message). No source, no script. Never invent results, clients or numbers.
-2. Pick the level: raw, cleaned (default for scripts) or tight (shorts, X).
-3. Find his own sentences on the topic first (search `sources/` and his chat messages). Build from his lines and trim. Writing fresh and "adding his flavour" sounds scripted (test of Dec 20).
-4. Write, following the do and don't rules.
-5. Run the checklist in `writing-rules.md`, then the check pass in `check-pass.md` (anti-ai reader-mode audit, then de-slop).
-6. Mark which sentences are his (quoted or cleaned from his words) and which are Claude's, as `draft-post` does.
-7. Hand it to Rahul as a draft. He reads it out loud; his changes go back into this folder as new evidence, never into the FIXED section unless he says so.
+1. Get the facts from a real source (his work record, a study note, his own message). No source, no script. Never invent results, clients or numbers. Before handover, trace every factual, evaluative or generalising sentence to Rahul's words or a named source. Mark connective wording written by Claude as Claude's. A sentence marked Claude must not introduce an unsupported result, audience claim, promise or generalisation.
+2. For any claimed GTM result, use only work completed through the GTM pipeline (v2.1). Never use the older 120-company research as a GTM result. If no relevant pipeline work exists, stop and ask Rahul. A hypothetical may explain an idea but must never be presented as a result.
+3. Pick the level: cleaned for every video script, shorts included (his Dec 20 answer); raw only for his own draft quoted in a post; tight only for short posts or other non-script copy where Rahul asks for compression.
+4. Find his own sentences on the topic first (search `sources/` and his chat messages). Build from his lines and trim. Writing fresh and "adding his flavour" sounds scripted (test of Dec 20).
+5. Write, following the do and don't rules.
+6. Run the checklist in `writing-rules.md`. For video scripts, run the check pass in `check-pass.md` (anti-ai reader-mode audit, then de-slop). For posts, follow `draft-post`'s own instructions; do not run those checks unless Rahul asks.
+7. Mark which sentences are Rahul's (quoted or cleaned from his words) and which are Claude's. For posts, retain the attribution format required by `draft-post`.
+8. Hand it to Rahul as a draft. He reads it out loud; his changes go back into this folder as new evidence, never into the FIXED section unless he says so.
 
 ## Don't
 - Don't publish, post or schedule anything.
