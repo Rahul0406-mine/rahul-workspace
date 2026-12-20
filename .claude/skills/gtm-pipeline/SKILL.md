@@ -1,6 +1,6 @@
 ---
 name: gtm-pipeline
-description: Run Rahul's GTM pipeline (v2.1, Dec 20) for one company, part by part. Built parts are research (market, alpha, ICP, evidence ledger, jobs, pains and gains) and offer (value map, microservice, lead magnet and test cards). Segment and lists-and-scoring are held until Rahul answers Q1 to Q11 and bugs N1 and N3 are fixed. Use when Rahul asks to run the GTM pipeline, research a company's market or ICP, or build a value map, service or lead magnet.
+description: Run Rahul's GTM pipeline (v2.1, Dec 20) for one company, part by part. Built parts are research (market, alpha, ICP, evidence ledger, jobs, pains and gains), segment (grouping mode, units and grades, select and rank), offer (value map, microservice, lead magnet and test cards) and lists-and-scoring. Lists-and-scoring (phase 2 lists and qualification) is built too. Use when Rahul asks to run the GTM pipeline, research a company's market or ICP, or build a value map, service or lead magnet.
 ---
 
 # GTM pipeline
@@ -28,11 +28,11 @@ Also: every document written for Rahul has a fixed section that only Rahul chang
 | Part | v2.1 steps | File | Status |
 |---|---|---|---|
 | Research | Phase 1 steps 1 to 4 | `research.md` | Built |
-| Segment | Phase 1 steps 5 to 7 | `segment.md` | Held: Q1, Q2, Q3, Q4, Q5, Q7, Q9 and bugs N1 |
-| Offer | Phase 1 steps 8 to 10 | `offer.md` | Built (its input groups come from the held segment part; Q1 and Q6 may change it) |
-| Lists and scoring | Phase 2 steps 2 and 3 | `lists-and-scoring.md` | Held: Q4 and bug N3 |
+| Segment | Phase 1 steps 5 to 7 | `segment.md` | Built on Rahul's Dec 20 answers to Q1, Q2, Q3, Q4, Q5, Q7, Q9 (closes bug N1) |
+| Offer | Phase 1 steps 8 to 10 | `offer.md` | Built (groups come from the segment part's hand-over; Q6 answered Dec 20) |
+| Lists and scoring | Phase 2 steps 2 and 3 | `lists-and-scoring.md` | Built on Rahul's Dec 20 answers to Q4, N3 and N2 |
 
-Not in the skill yet, run from the v2.1 doc by hand: the phase 1 gate and step 11 first tests (open: Q8, Q10, Q11, bug N2), phase 2 steps 1 and 4 to 6, and the phase 2 closing gate. Phase 3 (reporting) stays parked.
+Not in the skill yet, run from the v2.1 doc by hand: the phase 1 gate and step 11 first tests, phase 2 steps 1 and 4 to 6, and the phase 2 closing gate. Phase 3 (reporting) stays parked. Rahul's Dec 20 answers for those: Q10, the lead segment is the one where he can line up 15 qualified people fastest (ties: stronger action evidence); N2, step 11 test lists are locked (see `lists-and-scoring.md`).
 
 Note for Rahul: the v2.1 doc says "Skills: Build none until the manual pilot shows which rules hold." This skill was built on Dec 20 on his yes to building the research and offer parts now. It is the written procedure for running the manual pilot, not an automation; each part still stops at its check.
 
@@ -40,7 +40,7 @@ Note for Rahul: the v2.1 doc says "Skills: Build none until the manual pilot sho
 1. Read this file, then the part file for the step you are on. Read the v2.1 doc if a step's wording here seems to differ from it; the doc wins, and the difference is a bug to log.
 2. One run per company: `Work/gtm/runs/<company>/`. Research and offer outputs go in `01-understand/` (the existing 4-phase layout in `Work/gtm/CONTEXT.md`); its `check.md` starts with `pass` or `fail: <why>`, and only Rahul's approval turns it to `pass`.
 3. Every output is a named, versioned file listed in `runs/<company>/register.md` (name, purpose, version, location, owner, date, upstream inputs). Never overwrite an input; write a new version (`ledger-v2.md`). Working notes may be temporary; decisions, evidence, specifications, tests and approvals are kept.
-4. Gate between steps (OR6): a step's pass condition must hold before the next starts. On fail, do what the step's "On fail" says. Rahul approves each phase gate.
+4. Gate between steps (OR6): a step's pass condition must hold before the next starts. On fail, do what the step's "On fail" says. Rahul approves each phase gate. Named exceptions (Rahul, Q11, Dec 20): an unresolved alpha (research step 2), a partly supported unit (step 6) and a Category 1 below the evidence bar (step 7) go on marked provisional and show on the gate sheet; every other failed check stops the run. OR6's own wording is Rahul's to change; a proposed rewording is in the v2.1 doc.
 5. Runs are hypothetical unless the company says otherwise. Label them. Never invent a company fact. Nothing is sent to anyone without Rahul.
 6. Subagents: `model: "opus"`, at most 4 at a time. Audits of a run use the handoff-audit skill (`Work/gtm/runs/<company>/handoffs/` or `Work/gtm/runs/pipeline/handoffs/` for the framework itself).
 
@@ -51,8 +51,9 @@ Note for Rahul: the v2.1 doc says "Skills: Build none until the manual pilot sho
 - Vendor cap: anything the vendor published or curated (case studies, customer stories, testimonials, quotes it chose) caps at E1, whatever its content and however many pages repeat it.
 - Independence: copies, quotes or summaries of one observation count as one source. Unknown independence does not count.
 - Provisional is never a validated priority. A provisional unit, group or Category 1 carries the word "provisional" on every artifact built from it: value map, service, magnet, test cards, gate sheet and phase 2 lists.
-- A run may contain at most 6 groups. Aim for 5 to 6 where evidence supports them; fewer are acceptable. Never merge unrelated items to hit the target.
+- A run may contain at most 6 groups; fewer are fine; never merge unrelated items to reach a number. The first real run (the pilot) builds at most 3 groups. (Rahul, Q7, Dec 20)
 
 ## Open points that touch the built parts
 - OR7 says important outputs live in artifacts. Rahul's later rule (Dec 19, late) says artifacts are not a knowledge base, only reusable templates, reference consulted again and again, or visuals. This skill reads "artifact" in v2.1 as a named, versioned file in the run folder listed in the register, not a claude.ai artifact. Rahul to confirm.
-- Bugs still open in v2.1: N1, N3 (major, framework), R19, N2, D1 (see the doc's "Open bugs"). Fixes R06 (step 9 offer-type choice has no criteria) and H1 (6-group limit not repeated for segments) still need a check.
+- Bugs still open in v2.1: R19 and D1 (see the doc's "Open bugs"). N1 is closed by Rahul's Q9 answer, N3 by Q4 and N3's own answer, N2 by the locked list, and H1 by the group limit in `segment.md`. Fix R06 (step 9 offer-type choice has no criteria) still needs a check.
+- Audits (Rahul, Q8, Dec 20): desk audits of the framework stop; the manual pilot starts now. Audit only what the pilot breaks, with the handoff-audit skill.
