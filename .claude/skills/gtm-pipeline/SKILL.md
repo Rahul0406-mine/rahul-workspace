@@ -1,6 +1,6 @@
 ---
 name: gtm-pipeline
-description: Run Rahul's GTM pipeline (v2.1, Dec 20) for one company, part by part. Built parts are research (market, alpha, ICP, evidence ledger, jobs, pains and gains) and offer (value map, microservice, lead magnet and test cards). Segment and lists-and-scoring are held until Rahul answers Q1 to Q11 and bugs N1 and N3 are fixed. Use when Rahul asks to run the GTM pipeline, research a company's market or ICP, or build a value map, service or lead magnet.
+description: Run Rahul's GTM pipeline (v2.1, Dec 20) for one company, part by part. Built parts are research (market, alpha, ICP, evidence ledger, jobs, pains and gains), segment (grouping mode, units and grades, select and rank) and offer (value map, microservice, lead magnet and test cards). Lists-and-scoring is held until bug N3 is fixed. Use when Rahul asks to run the GTM pipeline, research a company's market or ICP, or build a value map, service or lead magnet.
 ---
 
 # GTM pipeline
@@ -28,9 +28,9 @@ Also: every document written for Rahul has a fixed section that only Rahul chang
 | Part | v2.1 steps | File | Status |
 |---|---|---|---|
 | Research | Phase 1 steps 1 to 4 | `research.md` | Built |
-| Segment | Phase 1 steps 5 to 7 | `segment.md` | Held: Q1, Q2, Q3, Q4, Q5, Q7, Q9 and bugs N1 |
-| Offer | Phase 1 steps 8 to 10 | `offer.md` | Built (its input groups come from the held segment part; Q1 and Q6 may change it) |
-| Lists and scoring | Phase 2 steps 2 and 3 | `lists-and-scoring.md` | Held: Q4 and bug N3 |
+| Segment | Phase 1 steps 5 to 7 | `segment.md` | Built on Rahul's Dec 20 answers to Q1, Q2, Q3, Q4, Q5, Q7, Q9 (closes bug N1) |
+| Offer | Phase 1 steps 8 to 10 | `offer.md` | Built (groups come from the segment part's hand-over; Q6 may still change it) |
+| Lists and scoring | Phase 2 steps 2 and 3 | `lists-and-scoring.md` | Held: bug N3 remainder (Q4 answered Dec 20) |
 
 Not in the skill yet, run from the v2.1 doc by hand: the phase 1 gate and step 11 first tests (open: Q8, Q10, Q11, bug N2), phase 2 steps 1 and 4 to 6, and the phase 2 closing gate. Phase 3 (reporting) stays parked.
 
@@ -51,8 +51,8 @@ Note for Rahul: the v2.1 doc says "Skills: Build none until the manual pilot sho
 - Vendor cap: anything the vendor published or curated (case studies, customer stories, testimonials, quotes it chose) caps at E1, whatever its content and however many pages repeat it.
 - Independence: copies, quotes or summaries of one observation count as one source. Unknown independence does not count.
 - Provisional is never a validated priority. A provisional unit, group or Category 1 carries the word "provisional" on every artifact built from it: value map, service, magnet, test cards, gate sheet and phase 2 lists.
-- A run may contain at most 6 groups. Aim for 5 to 6 where evidence supports them; fewer are acceptable. Never merge unrelated items to hit the target.
+- A run may contain at most 6 groups; fewer are fine; never merge unrelated items to reach a number. The first real run (the pilot) builds at most 3 groups. (Rahul, Q7, Dec 20)
 
 ## Open points that touch the built parts
 - OR7 says important outputs live in artifacts. Rahul's later rule (Dec 19, late) says artifacts are not a knowledge base, only reusable templates, reference consulted again and again, or visuals. This skill reads "artifact" in v2.1 as a named, versioned file in the run folder listed in the register, not a claude.ai artifact. Rahul to confirm.
-- Bugs still open in v2.1: N1, N3 (major, framework), R19, N2, D1 (see the doc's "Open bugs"). Fixes R06 (step 9 offer-type choice has no criteria) and H1 (6-group limit not repeated for segments) still need a check.
+- Bugs still open in v2.1: N3 (major, framework; partly closed by Q4), R19, N2, D1 (see the doc's "Open bugs"). N1 is closed by Rahul's Q9 answer (E2 floor), and H1 is covered by the group limit in `segment.md`. Fix R06 (step 9 offer-type choice has no criteria) still needs a check.

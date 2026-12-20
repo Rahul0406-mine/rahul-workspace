@@ -9,8 +9,9 @@
 Step text below follows "GTM pipeline v2.1 (Dec 20)". Where they differ, the doc wins.
 
 ## Before you start
-- Input groups come from the segment part (steps 5 to 7), which is held until Rahul answers its questions. Until then this part runs only on groups Rahul names himself, or as a dry run on a group marked "provisional" on every file.
-- Open questions that can change this part: Q1 (is a category one evidence-backed unit or a wider set of top jobs, pains and gains; a wider set changes steps 6 to 9 and makes one microservice per group harder) and Q6 (one magnet per group at one stage and one narrow outcome, versus per-stage magnets and a broader solution, which OR10 and OR11 allow). Say on the output which reading you used.
+- Input groups come from the segment part's hand-over (`segment.md`, "Handing over to the offer part"), after Rahul approves its gate.
+- A group is one lead unit plus up to 2 supporting units with the same actor and situation (Rahul, Q1, Dec 20). Only the lead unit sets the microservice and the lead magnet; supporting units add pains and gains to the value map only.
+- Open question that can change this part: Q6 (one magnet per group at one stage and one narrow outcome, versus per-stage magnets and a broader solution, which OR10 and OR11 allow). Say on the output which reading you used.
 
 ## Outputs (in `Work/gtm/runs/<company>/01-understand/`, each listed in `register.md`)
 | File | Step |
@@ -25,7 +26,7 @@ Step text below follows "GTM pipeline v2.1 (Dec 20)". Where they differ, the doc
 
 ## Step 8. Groups and value map
 - **Input:** ranked units, alpha profile (from research step 2).
-- **Do:** category mode: the top 5 or 6 ranked units become categories, in rank order; the rest go to a backlog with their reason. Segment mode: each segment from step 5 is a group, led by its top-ranked unit (at most 6 groups; bug H1 notes the doc does not repeat the limit here). Then, per group: the current alternative (from the alpha profile and the evidence) with its cost, time or risk; pain relievers; gain creators.
+- **Do:** take the groups from the segment part's hand-over: category mode, categories in the order it set, with Category 1 first; segment mode, one group per segment, led by its top-ranked unit. At most 6 groups, and at most 3 in the pilot (Rahul, Q7, Dec 20); the rest go to a backlog with their reason. Then, per group: the current alternative (from the alpha profile and the evidence) with its cost, time or risk; pain relievers; gain creators.
 - **Output:** group definitions, backlog, one value map each.
 - **Pass:** exclusive; each claim beats the current alternative.
 - **On fail:** back to step 7, or research the alternative.

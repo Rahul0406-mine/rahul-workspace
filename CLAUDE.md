@@ -33,6 +33,6 @@ Goal: Rahul gets hired as a GTM Engineer. No deadline. First build the GTM syste
 - `scripts/push-to-git.sh`: curate, zip, split into 45 MB parts, push in batches, confirm. Dry run by default. Plain bash, works when plan usage is out.
 - `scripts/restore-from-git.sh`: check, rejoin and unzip a backup folder.
 - `scripts/ingest-video.sh`: download a short or long video with the study scripts, then hand it to the push script.
-- Skills: `sentiment-analysis`, `handoff-audit`, `simulation-judge`, `gtm-pipeline` (research and offer built; segment and scoring held).
+- Skills: `sentiment-analysis`, `handoff-audit`, `simulation-judge`, `gtm-pipeline` (research, segment and offer built; lists and scoring held).
 
 `AGENTS.md` and `.codex/` are the Codex side; shared rules live here only.
