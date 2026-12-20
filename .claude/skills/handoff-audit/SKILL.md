@@ -8,7 +8,8 @@ description: Audit any piece of work through handoff files. Write a handoff from
 ## FIXED (only Rahul changes this section)
 - Audits use a HANDOFF doc. Each auditor gets a handoff with the full context: what was attempted and how, and the mistakes already found. The auditor first fixes the old bugs, then re-audits, finds new bugs, attempts fixes, and writes the next handoff (what it fixed plus new bugs found). It must not re-find old bugs. (Rahul, Dec 19)
 - The template is sections plus a description of each, with no rules on content. Only the template is stored as an artifact. (Rahul, Dec 19)
-- Handoff docs live in the local workspace (vicky), never as artifacts, and are given to ChatGPT or a new agent with one simple prompt like "audit this"; the doc alone must carry complete context. (Rahul, Dec 19)
+- Handoff docs are never artifacts, and are given to ChatGPT or a new agent with one simple prompt like "audit this"; the doc alone must carry complete context. (Rahul, Dec 19) The part saying they live only in the local workspace is replaced by the next line.
+- GitHub is the source of truth. One pull request is one meaningful work cycle and its handoff is committed in that same pull request; small tasks need no pull request or handoff. Preserve history, promote only reusable knowledge. Never commit secrets or sensitive information. (Rahul, Dec 20)
 - Every document has a fixed section that is never changed unless Rahul asks; only he decides or changes it. (Rahul, Dec 19)
 - Artifacts are not a knowledge base: only reusable templates, reference consulted again and again, or visuals. (Rahul, Dec 19)
 
@@ -16,7 +17,7 @@ description: Audit any piece of work through handoff files. Write a handoff from
 - `template.md`: the handoff template, version 3 (Dec 20), 16 sections. Section 2 is the fixed audit protocol, approved by Rahul on Dec 20. Section 3 holds Rahul's rules for the task. The master copy is the artifact "Handoff template for audits" (https://claude.ai/artifact/XL56pRSwxRohYFNn8ARNZc). If they differ, the artifact wins; copy it here again.
 
 ## Where handoffs live
-`Work/<area>/runs/<task>/handoffs/handoff-NN.md`, NN = round number (00 = the original work). Auditor replies that are not a full handoff go beside them as `reply-NN.md`. Example: `Work/gtm/runs/pipeline/handoffs/`.
+`Work/<area>/runs/<task>/handoffs/handoff-NN.md`, NN = round number (00 = the original work). Auditor replies that are not a full handoff go beside them as `reply-NN.md`. Example: `Work/gtm/runs/pipeline/handoffs/`. The handoff is committed in the pull request for that work cycle and linked from the pull request description.
 
 ## Bug statuses (section 13)
 open, suspected, fixed unverified, fixed verified, won't fix, disputed, awaiting owner. A bug ID never changes and is never reused. Each bug keeps its status history across rounds, for example "r1 fixed (auditor 1); r2 disputed (auditor 2: reason); r3 fixed verified (auditor 3)".
@@ -46,7 +47,7 @@ The handoff must stand alone. The prompt is only:
 3. In the next handoff's section 13, set each applied fix to "fixed unverified" with a pointer to the change. Only a later independent checker may set "fixed verified".
 4. If the reply changed sections 2 or 3 without Rahul saying so, undo that part and log it as a process bug.
 5. Check that no rule in section 3 was dropped (section 14). A dropped rule is a bug.
-6. Save `handoff-(NN+1).md`. Commit and push it with the work if Rahul asked for git.
+6. Save `handoff-(NN+1).md`. It is committed in the same pull request as the work it covers (Dec 20 rule). Git steps still run only when Rahul asks.
 
 ### 4. Decide whether to run another round
 Use the stopping rule in section 4. Put anything only Rahul can decide in section 16 and tell him; do not decide it for him.
