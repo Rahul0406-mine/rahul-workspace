@@ -85,8 +85,9 @@ How the ranked units become groups, so `offer.md` gets the same groups every tim
 Add to `check.md` one line per pass condition above, with evidence. Then stop and give Rahul: the mode and why, the groups (lead and supporting units, with grades), Category 1 and whether it is provisional, what went to the assumption register, what was parked or deferred, and the tie tiers. Start the offer part only after he approves.
 
 ## Still open around this part
-- Bug N3 remainder: phase 2 now has a membership rule (a record joins the category whose situation it shows, or the higher-ranked one if it shows two), but how much evidence a record needs to "show" a situation is not set yet. That sits in `lists-and-scoring.md`.
-- Q6 (one magnet per group at one stage) affects the offer part. Q8 (stopping rule), Q10 (how the lead segment is chosen for the first test) and Q11 (whether named failed checks may continue) affect the gate and step 11.
+- Q11 (Rahul, Dec 20): only named failed checks go on, marked provisional. In this part that is a partly supported unit (step 6) and a Category 1 below the evidence bar (step 7). Every other failed check stops the run.
+- Q10 (Rahul, Dec 20): in segment mode, the lead segment for the first test is the one where Rahul can line up 15 qualified people fastest; ties go to stronger action evidence in its Category 1. Record it on the gate sheet.
+- How records join categories in phase 2 (bug N3) is in `lists-and-scoring.md`.
 - None of these decisions has been tried in a run yet.
 
 Source: "GTM pipeline v2.1 (Dec 20)" (https://claude.ai/artifact/EyLP6qXtHQWYVeki6dKNXu), steps 5 to 7, "Fixed checks inside phase 1" and "Segment decisions (Dec 20)"; Rahul's answers in the Duet task "Answer the GTM pipeline segment questions", Dec 20.

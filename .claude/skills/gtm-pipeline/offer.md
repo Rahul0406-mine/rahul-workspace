@@ -11,7 +11,7 @@ Step text below follows "GTM pipeline v2.1 (Dec 20)". Where they differ, the doc
 ## Before you start
 - Input groups come from the segment part's hand-over (`segment.md`, "Handing over to the offer part"), after Rahul approves its gate.
 - A group is one lead unit plus up to 2 supporting units with the same actor and situation (Rahul, Q1, Dec 20). Only the lead unit sets the microservice and the lead magnet; supporting units add pains and gains to the value map only.
-- Open question that can change this part: Q6 (one magnet per group at one stage and one narrow outcome, versus per-stage magnets and a broader solution, which OR10 and OR11 allow). Say on the output which reading you used.
+- Magnets (Rahul, Q6, Dec 20): one magnet per group now, at one awareness stage, with the complete method for one narrow outcome. A group gets a magnet for a second stage only after its first magnet passes its test in step 11.
 
 ## Outputs (in `Work/gtm/runs/<company>/01-understand/`, each listed in `register.md`)
 | File | Step |
@@ -42,7 +42,7 @@ Step text below follows "GTM pipeline v2.1 (Dec 20)". Where they differ, the doc
 
 ## Step 10. Lead magnet and test cards
 - **Input:** service, group.
-- **Do:** full what and how for one narrow outcome at one awareness stage; the company sells the doing. Run the free-resource audit and the AI walkthrough. Write test cards and kill criteria.
+- **Do:** full what and how for one narrow outcome at one awareness stage; the company sells the doing. One magnet per group for now (Q6). Run the free-resource audit and the AI walkthrough. Write test cards and kill criteria.
 - **Output:** one lead magnet per group, audit log, walkthrough log, test cards, status.
 - **Pass:** all checks pass.
 - **On fail:** narrow, apply to a specific audience, or park the group.
