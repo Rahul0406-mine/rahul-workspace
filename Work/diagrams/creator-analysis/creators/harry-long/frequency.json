@@ -70,7 +70,9 @@
  ],
  "colour_labels": {
   "colours_niAKQyv5hZU_whole_video": "Whole video niAKQyv5hZU (measured from palette.csv, mean share over all seconds)",
-  "colours_4HcU5leyATA_whole_video": "Whole video 4HcU5leyATA (measured from palette.csv, mean share over all seconds)"
+  "colours_4HcU5leyATA_whole_video": "Whole video 4HcU5leyATA (measured from palette.csv, mean share over all seconds)",
+  "colours_zVlFrK1WRL8": "Short zVlFrK1WRL8",
+  "colours_BmHPUJnQmi0": "Short BmHPUJnQmi0"
  },
  "fonts": [
   {
@@ -78,6 +80,26 @@
    "role": "headlines, step labels and titles",
    "conf": "inferred",
    "note": "Closest match by eye on frames of the first video; not named on screen."
+  },
+  {
+   "name": "Inter",
+   "role": "slide titles, pills, banners",
+   "conf": "inferred"
+  },
+  {
+   "name": "Great Vibes",
+   "role": "gold script accents",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter-like sans",
+   "role": "slide and banner text",
+   "conf": "inferred"
+  },
+  {
+   "name": "Gold connected script",
+   "role": "day and date accents",
+   "conf": "inferred"
   }
  ],
  "accent": {
@@ -102,6 +124,34 @@
   {
    "method": "Punch-in zoom on the face cam",
    "conf": "measured"
+  },
+  {
+   "method": "one phrase of the title in gold or blue",
+   "conf": "seen"
+  },
+  {
+   "method": "pill labels popping in under the card (navy, gold, red, green)",
+   "conf": "seen"
+  },
+  {
+   "method": "dim the other rows and box the chosen one",
+   "conf": "seen"
+  },
+  {
+   "method": "one accent-coloured word in a heading (blue for wrong or neutral, gold for good)",
+   "conf": "seen"
+  },
+  {
+   "method": "coloured outline box around the key line",
+   "conf": "seen"
+  },
+  {
+   "method": "red cross or green tick badge",
+   "conf": "seen"
+  },
+  {
+   "method": "status pills that pop in as points are said",
+   "conf": "seen"
   }
  ],
  "style_lab": {
@@ -119,5 +169,49 @@
   },
   "conf": "measured",
   "note": "Counts of the rebuilt components, fonts and colour schemes in harry.js."
- }
+ },
+ "colours_zVlFrK1WRL8": [
+  [
+   "#ffffff",
+   0.218
+  ],
+  [
+   "#ddf3ff",
+   0.162
+  ],
+  [
+   "#bcbcb1",
+   0.027
+  ],
+  [
+   "#f3ffff",
+   0.023
+  ],
+  [
+   "#c7bcb1",
+   0.022
+  ]
+ ],
+ "colours_BmHPUJnQmi0": [
+  [
+   "#fcfcfc",
+   0.248
+  ],
+  [
+   "#e4fcfc",
+   0.167
+  ],
+  [
+   "#ccccb4",
+   0.043
+  ],
+  [
+   "#848484",
+   0.03
+  ],
+  [
+   "#b4b4b4",
+   0.03
+  ]
+ ]
 }

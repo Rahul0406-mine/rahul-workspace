@@ -210,7 +210,23 @@
   "colours_jJIOA4GroBw": "jJIO (jJIOA4GroBw), whole video average of the five top colours per second",
   "colours_DvKZlIiiQGM": "DvKZ (DvKZlIiiQGM), whole video average of the five top colours per second",
   "colours_8ZC1G1ezN5o": "8ZC1 (8ZC1G1ezN5o), whole video average of the five top colours per second",
-  "colours_jEUHvkhUD_w": "jEUH (jEUHvkhUD_w), whole video average of the five top colours per second"
+  "colours_jEUHvkhUD_w": "jEUH (jEUHvkhUD_w), whole video average of the five top colours per second",
+  "colours_bjdJ51vWMR0": "Short bjdJ51vWMR0",
+  "colours_MOhOTv1oG6o": "Short MOhOTv1oG6o",
+  "colours_sQtye43eyTs": "Short sQtye43eyTs",
+  "colours_0uwWzdWdaWg": "Short 0uwWzdWdaWg",
+  "colours_XJZS1CBMNjE": "Short XJZS1CBMNjE",
+  "colours_ZithiWI0IbM": "Short ZithiWI0IbM",
+  "colours_cUG0TGwE9-4": "Short cUG0TGwE9-4",
+  "colours_cf6WEZUVbEI": "Short cf6WEZUVbEI",
+  "colours_ei66ioxvD6s": "Short ei66ioxvD6s",
+  "colours_WMysexc35qg": "Short WMysexc35qg",
+  "colours_5G9PAIUs5Pk": "Short 5G9PAIUs5Pk",
+  "colours_rITtk9H4d_w": "Short rITtk9H4d_w",
+  "colours_v4Ze_BUV9xw": "Short v4Ze_BUV9xw",
+  "colours_xOYO3Zk7M98": "Short xOYO3Zk7M98",
+  "colours_DirGcMXm4zw": "Short DirGcMXm4zw",
+  "colours_yJK5GueSHmU": "Short yJK5GueSHmU"
  },
  "fonts": [
   {
@@ -236,6 +252,61 @@
    "role": "board titles and labels",
    "conf": "inferred",
    "note": "Seen in the 83fW second 44 board."
+  },
+  {
+   "name": "Patrick Hand (closest match)",
+   "role": "shorts captions and title",
+   "conf": "inferred"
+  },
+  {
+   "name": "Patrick Hand",
+   "role": "all on-screen lettering",
+   "conf": "inferred"
+  },
+  {
+   "name": "Georgia (closest match)",
+   "role": "captions and labels",
+   "conf": "inferred"
+  },
+  {
+   "name": "Caveat",
+   "role": "closest match for marker capitals",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter 800",
+   "role": "captions",
+   "conf": "inferred"
+  },
+  {
+   "name": "Fraunces (closest serif match)",
+   "role": "captions and labels",
+   "conf": "inferred"
+  },
+  {
+   "name": "Pixel block display (closest monospace bold)",
+   "role": "Claude Code title",
+   "conf": "inferred"
+  },
+  {
+   "name": "Newsreader",
+   "role": "captions and labels",
+   "conf": "inferred"
+  },
+  {
+   "name": "Heavy sans, Inter Tight ExtraBold as closest match",
+   "role": "captions and title card",
+   "conf": "inferred"
+  },
+  {
+   "name": "Poppins",
+   "role": "message bubbles and interface text",
+   "conf": "inferred"
+  },
+  {
+   "name": "Fraunces",
+   "role": "closest match for the heavy serif captions",
+   "conf": "inferred"
   }
  ],
  "accent": {
@@ -263,6 +334,182 @@
   {
    "method": "Blue glow dot before each bullet (jJIO second 20)",
    "conf": "seen"
+  },
+  {
+   "method": "Yellow swipe under key phrase",
+   "conf": "seen"
+  },
+  {
+   "method": "Red strike through old price",
+   "conf": "seen"
+  },
+  {
+   "method": "Object recolours to show a state change",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow highlighter swipe under the typed section word",
+   "conf": "seen"
+  },
+  {
+   "method": "Red cross over the rejected option",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow swipe behind the typed key phrase",
+   "conf": "seen"
+  },
+  {
+   "method": "Red X over the rejected option",
+   "conf": "seen"
+  },
+  {
+   "method": "Green or teal tick lands on the accepted point",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow highlighter swipe behind key words",
+   "conf": "seen"
+  },
+  {
+   "method": "Blue hand underline",
+   "conf": "seen"
+  },
+  {
+   "method": "Red hand-drawn circle",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow sticky note",
+   "conf": "seen"
+  },
+  {
+   "method": "Burst lines around a popping item",
+   "conf": "seen"
+  },
+  {
+   "method": "Marker swipe highlight behind typed words (yellow, blue, green)",
+   "conf": "seen"
+  },
+  {
+   "method": "Red text for negative takeaway",
+   "conf": "seen"
+  },
+  {
+   "method": "Character face changes with the mood",
+   "conf": "seen"
+  },
+  {
+   "method": "Strike-through and red X",
+   "conf": "seen"
+  },
+  {
+   "method": "Hand-drawn red circle",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow highlighter swipe leading the typed word",
+   "conf": "seen"
+  },
+  {
+   "method": "Red text for the rejected word and the takeaway line",
+   "conf": "seen"
+  },
+  {
+   "method": "Strike-through and red X on the wrong option",
+   "conf": "seen"
+  },
+  {
+   "method": "Crown and taller green bar for the winner",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow highlighter swipe behind typed key words",
+   "conf": "seen"
+  },
+  {
+   "method": "Red typed takeaway line at the end of each scene",
+   "conf": "seen"
+  },
+  {
+   "method": "White text on a solid red, navy or green bar inside a card",
+   "conf": "seen"
+  },
+  {
+   "method": "Italic key words in a second colour",
+   "conf": "seen"
+  },
+  {
+   "method": "Slanted or boxed highlight behind words",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow highlighter swipe behind key word",
+   "conf": "seen"
+  },
+  {
+   "method": "Coloured box behind every caption",
+   "conf": "seen"
+  },
+  {
+   "method": "Key phrase in teal italic inside dark serif caption",
+   "conf": "seen"
+  },
+  {
+   "method": "Red italic for the threshold to remember",
+   "conf": "seen"
+  },
+  {
+   "method": "Red highlight swipe behind a number",
+   "conf": "seen"
+  },
+  {
+   "method": "Red cross drawn over the wrong action",
+   "conf": "seen"
+  },
+  {
+   "method": "Key word in teal",
+   "conf": "seen"
+  },
+  {
+   "method": "Dim everything else behind one element",
+   "conf": "seen"
+  },
+  {
+   "method": "Coloured marker swipe behind the second line of the caption",
+   "conf": "seen"
+  },
+  {
+   "method": "Each price in its own small caption box, stepping up one at a time",
+   "conf": "seen"
+  },
+  {
+   "method": "Evidence card under the caption when a market or product is named",
+   "conf": "seen"
+  },
+  {
+   "method": "Key word large, italic and teal or white in a stacked caption",
+   "conf": "seen"
+  },
+  {
+   "method": "Background and footage turn grey while a phrase is said",
+   "conf": "seen"
+  },
+  {
+   "method": "Teal border on the speaking tile",
+   "conf": "seen"
+  },
+  {
+   "method": "Alternate rows turn teal",
+   "conf": "seen"
+  },
+  {
+   "method": "Italic teal key word inside a dark serif line",
+   "conf": "seen"
+  },
+  {
+   "method": "Red highlight bar behind the typed terminal command",
+   "conf": "seen"
   }
  ],
  "style_lab": {
@@ -282,5 +529,357 @@
    "Slide": 1
   },
   "note": "Counts are for this rebuilt library, not a tool of his."
- }
+ },
+ "colours_bjdJ51vWMR0": [
+  [
+   "#e4e4e4",
+   0.384
+  ],
+  [
+   "#fcfcfc",
+   0.148
+  ],
+  [
+   "#fcfce4",
+   0.105
+  ],
+  [
+   "#fce4e4",
+   0.079
+  ],
+  [
+   "#cccccc",
+   0.069
+  ]
+ ],
+ "colours_MOhOTv1oG6o": [
+  [
+   "#f3f3f3",
+   0.269
+  ],
+  [
+   "#e8e8e8",
+   0.188
+  ],
+  [
+   "#dddddd",
+   0.093
+  ],
+  [
+   "#f3f3e8",
+   0.057
+  ],
+  [
+   "#f3e8e8",
+   0.051
+  ]
+ ],
+ "colours_sQtye43eyTs": [
+  [
+   "#e4e4e4",
+   0.403
+  ],
+  [
+   "#fcfcfc",
+   0.181
+  ],
+  [
+   "#fcfce4",
+   0.106
+  ],
+  [
+   "#cccccc",
+   0.075
+  ],
+  [
+   "#e4e4cc",
+   0.023
+  ]
+ ],
+ "colours_0uwWzdWdaWg": [
+  [
+   "#e8e8e8",
+   0.207
+  ],
+  [
+   "#f3f3f3",
+   0.2
+  ],
+  [
+   "#dddddd",
+   0.109
+  ],
+  [
+   "#f3f3e8",
+   0.085
+  ],
+  [
+   "#d2d2d2",
+   0.056
+  ]
+ ],
+ "colours_XJZS1CBMNjE": [
+  [
+   "#f0f0f0",
+   0.533
+  ],
+  [
+   "#d8d8d8",
+   0.196
+  ],
+  [
+   "#f0d8d8",
+   0.039
+  ],
+  [
+   "#f0f0d8",
+   0.032
+  ],
+  [
+   "#c0c0c0",
+   0.025
+  ]
+ ],
+ "colours_ZithiWI0IbM": [
+  [
+   "#e4e4e4",
+   0.395
+  ],
+  [
+   "#fcfce4",
+   0.132
+  ],
+  [
+   "#fcfcfc",
+   0.101
+  ],
+  [
+   "#cccccc",
+   0.082
+  ],
+  [
+   "#e4e4cc",
+   0.044
+  ]
+ ],
+ "colours_cUG0TGwE9-4": [
+  [
+   "#e8dddd",
+   0.13
+  ],
+  [
+   "#dddddd",
+   0.122
+  ],
+  [
+   "#ddd2d2",
+   0.109
+  ],
+  [
+   "#e8e8dd",
+   0.07
+  ],
+  [
+   "#212c21",
+   0.05
+  ]
+ ],
+ "colours_cf6WEZUVbEI": [
+  [
+   "#e8e8dd",
+   0.549
+  ],
+  [
+   "#e8dddd",
+   0.017
+  ],
+  [
+   "#000000",
+   0.011
+  ],
+  [
+   "#161616",
+   0.009
+  ],
+  [
+   "#0b0b0b",
+   0.008
+  ]
+ ],
+ "colours_ei66ioxvD6s": [
+  [
+   "#e4e4e4",
+   0.401
+  ],
+  [
+   "#fcfcfc",
+   0.188
+  ],
+  [
+   "#cccccc",
+   0.086
+  ],
+  [
+   "#fcfce4",
+   0.079
+  ],
+  [
+   "#e4e4cc",
+   0.022
+  ]
+ ],
+ "colours_WMysexc35qg": [
+  [
+   "#a69b90",
+   0.048
+  ],
+  [
+   "#c7d2dd",
+   0.027
+  ],
+  [
+   "#c7c7d2",
+   0.021
+  ],
+  [
+   "#d2d2dd",
+   0.021
+  ],
+  [
+   "#b1a69b",
+   0.013
+  ]
+ ],
+ "colours_5G9PAIUs5Pk": [
+  [
+   "#9c9c9c",
+   0.126
+  ],
+  [
+   "#b4b4b4",
+   0.117
+  ],
+  [
+   "#cccccc",
+   0.102
+  ],
+  [
+   "#848484",
+   0.083
+  ],
+  [
+   "#54846c",
+   0.053
+  ]
+ ],
+ "colours_rITtk9H4d_w": [
+  [
+   "#efe5e5",
+   0.832
+  ],
+  [
+   "#fafafa",
+   0.028
+  ],
+  [
+   "#1a2f25",
+   0.016
+  ],
+  [
+   "#faefef",
+   0.006
+  ],
+  [
+   "#050505",
+   0.006
+  ]
+ ],
+ "colours_v4Ze_BUV9xw": [
+  [
+   "#e4e4e4",
+   0.411
+  ],
+  [
+   "#fcfcfc",
+   0.174
+  ],
+  [
+   "#fcfce4",
+   0.086
+  ],
+  [
+   "#cccccc",
+   0.072
+  ],
+  [
+   "#fce4e4",
+   0.026
+  ]
+ ],
+ "colours_xOYO3Zk7M98": [
+  [
+   "#fcfcfc",
+   0.066
+  ],
+  [
+   "#cccccc",
+   0.052
+  ],
+  [
+   "#9c9c84",
+   0.049
+  ],
+  [
+   "#9c9c9c",
+   0.041
+  ],
+  [
+   "#cccce4",
+   0.036
+  ]
+ ],
+ "colours_DirGcMXm4zw": [
+  [
+   "#d8f0f0",
+   0.221
+  ],
+  [
+   "#181818",
+   0.082
+  ],
+  [
+   "#f0f0f0",
+   0.068
+  ],
+  [
+   "#303030",
+   0.061
+  ],
+  [
+   "#183030",
+   0.039
+  ]
+ ],
+ "colours_yJK5GueSHmU": [
+  [
+   "#9c9c9c",
+   0.133
+  ],
+  [
+   "#cccccc",
+   0.1
+  ],
+  [
+   "#b4b4b4",
+   0.099
+  ],
+  [
+   "#242424",
+   0.098
+  ],
+  [
+   "#ccccb4",
+   0.047
+  ]
+ ]
 }

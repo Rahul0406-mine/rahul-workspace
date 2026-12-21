@@ -87,6 +87,31 @@
    "name": "Inter-like sans",
    "role": "page UI, captions",
    "conf": "inferred"
+  },
+  {
+   "name": "Poppins",
+   "role": "captions and titles",
+   "conf": "inferred"
+  },
+  {
+   "name": "Caveat",
+   "role": "handwritten accent",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter Tight",
+   "role": "titles",
+   "conf": "inferred"
+  },
+  {
+   "name": "Bricolage Grotesque",
+   "role": "captions and titles",
+   "conf": "inferred"
+  },
+  {
+   "name": "JetBrains Mono",
+   "role": "terminal mocks",
+   "conf": "inferred"
   }
  ],
  "accent": {
@@ -110,6 +135,78 @@
   {
    "method": "Pop scale on the key number",
    "conf": "measured"
+  },
+  {
+   "method": "yellow highlight or block on the key value",
+   "conf": "seen"
+  },
+  {
+   "method": "green check ticks",
+   "conf": "seen"
+  },
+  {
+   "method": "cursor acting on the UI",
+   "conf": "seen"
+  },
+  {
+   "method": "orange underline under script line",
+   "conf": "seen"
+  },
+  {
+   "method": "box wipe behind title words",
+   "conf": "seen"
+  },
+  {
+   "method": "keyword box in caption",
+   "conf": "seen"
+  },
+  {
+   "method": "grey to solid word fill",
+   "conf": "seen"
+  },
+  {
+   "method": "marker highlight sweep",
+   "conf": "seen"
+  },
+  {
+   "method": "bracket focus with dimming",
+   "conf": "seen"
+  },
+  {
+   "method": "fake cursor click ring",
+   "conf": "seen"
+  },
+  {
+   "method": "red zero count",
+   "conf": "seen"
+  },
+  {
+   "method": "Keyword pill in captions",
+   "conf": "seen"
+  },
+  {
+   "method": "Dim everything but the spoken item",
+   "conf": "seen"
+  },
+  {
+   "method": "Corner-dot box moving to the spoken item",
+   "conf": "seen"
+  },
+  {
+   "method": "Oversized blue number with handwritten note",
+   "conf": "seen"
+  },
+  {
+   "method": "Handwritten line against bold sans",
+   "conf": "seen"
+  },
+  {
+   "method": "Counting numbers and filling bars",
+   "conf": "seen"
+  },
+  {
+   "method": "Side-by-side against the known tool",
+   "conf": "seen"
   }
  ],
  "style_lab": {
@@ -128,5 +225,115 @@
    "Structure": 1
   },
   "conf": "measured"
- }
+ },
+ "colours_DhAncJEg_RI": [
+  [
+   "#181818",
+   0.483
+  ],
+  [
+   "#ffffff",
+   0.043
+  ],
+  [
+   "#f0f0f0",
+   0.025
+  ],
+  [
+   "#90a8a8",
+   0.023
+  ],
+  [
+   "#c0c0d8",
+   0.02
+  ]
+ ],
+ "colours_DhAYRmuAyt4": [
+  [
+   "#f0f0f0",
+   0.468
+  ],
+  [
+   "#181818",
+   0.085
+  ],
+  [
+   "#181830",
+   0.045
+  ],
+  [
+   "#ffffff",
+   0.043
+  ],
+  [
+   "#a8a8a8",
+   0.019
+  ]
+ ],
+ "colours_DhFPY3lA3Xq": [
+  [
+   "#0c0c0c",
+   0.26
+  ],
+  [
+   "#fcfce4",
+   0.099
+  ],
+  [
+   "#cccccc",
+   0.046
+  ],
+  [
+   "#242424",
+   0.046
+  ],
+  [
+   "#fcfcfc",
+   0.041
+  ]
+ ],
+ "colours_DhGAIhSh5Pq": [
+  [
+   "#fcfce4",
+   0.279
+  ],
+  [
+   "#0c0c0c",
+   0.089
+  ],
+  [
+   "#fcfcfc",
+   0.081
+  ],
+  [
+   "#242424",
+   0.077
+  ],
+  [
+   "#b4b4b4",
+   0.037
+  ]
+ ],
+ "colours_DhIsxr5hCrX": [
+  [
+   "#0c0c0c",
+   0.31
+  ],
+  [
+   "#0c2424",
+   0.14
+  ],
+  [
+   "#fce4e4",
+   0.13
+  ],
+  [
+   "#fcfcfc",
+   0.08
+  ],
+  [
+   "#242424",
+   0.05
+  ]
+ ]
 }

@@ -471,5 +471,68 @@
  "limits": [
   "Soft whooshes under -40 dB would be missed by the onset detector.",
   "The edited stretches are on-screen playback of his published videos, so their music or effects are re-recorded through the screen share, not the original mix."
- ]
+ ],
+ "shorts": {
+  "DhAncJEg_RI": {
+   "lufs": -14.1,
+   "voice_minus_nonvoice_db": 27.5,
+   "sfx_like_hits": [],
+   "cuts_with_hit": 0,
+   "words_per_min": 257,
+   "conf": "measured"
+  },
+  "DhAYRmuAyt4": {
+   "lufs": -14.2,
+   "voice_minus_nonvoice_db": 28.9,
+   "sfx_like_hits": [],
+   "cuts_with_hit": 0,
+   "words_per_min": 271,
+   "conf": "measured"
+  },
+  "DhFPY3lA3Xq": {
+   "lufs": -14.3,
+   "voice_minus_nonvoice_db": 26.5,
+   "sfx_like_hits": [
+    13.5,
+    17.3,
+    22.8,
+    28.7,
+    29.4,
+    38.7,
+    41.5,
+    51.8
+   ],
+   "cuts_with_hit": 1,
+   "words_per_min": 266,
+   "conf": "measured"
+  },
+  "DhGAIhSh5Pq": {
+   "lufs": -14.1,
+   "voice_minus_nonvoice_db": 28.6,
+   "sfx_like_hits": [
+    8.6
+   ],
+   "cuts_with_hit": 1,
+   "words_per_min": 296,
+   "conf": "measured"
+  },
+  "DhIsxr5hCrX": {
+   "lufs": -14.4,
+   "voice_minus_nonvoice_db": 23.8,
+   "sfx_like_hits": [
+    1.4,
+    10.6,
+    10.9,
+    27.3,
+    29.8,
+    30.1,
+    31.8,
+    35.2,
+    37.2
+   ],
+   "cuts_with_hit": 2,
+   "words_per_min": 247,
+   "conf": "measured"
+  }
+ }
 }

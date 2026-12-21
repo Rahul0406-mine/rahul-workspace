@@ -551,6 +551,150 @@
    "name": "Dissolve or push",
    "conf": "inferred",
    "evidence": "No frame pair showed a dissolve; every boundary read as a hard cut on the 1 s frames"
+  },
+  {
+   "name": "Object tips flat into the road",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "hB5sq4QV6NA at 3.25 s"
+  },
+  {
+   "name": "Fly past the document",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "hB5sq4QV6NA at 15.0 s"
+  },
+  {
+   "name": "Dive past the padlock",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "hB5sq4QV6NA at 46.25 s"
+  },
+  {
+   "name": "Pass the road sign",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "hB5sq4QV6NA at 62.25 s"
+  },
+  {
+   "name": "Road shrinks into a phone screen",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "hB5sq4QV6NA at 70.5 s"
+  },
+  {
+   "name": "Hard cut between card, split and full face",
+   "duration_s": 0,
+   "conf": "measured",
+   "evidence": "oiGL80JVD80 at 7.13 s"
+  },
+  {
+   "name": "Blur push-in within a shot",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "oiGL80JVD80 at 10.0 s"
+  },
+  {
+   "name": "Fade-up of next job icon tile",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "oiGL80JVD80 at 22.81 s"
+  },
+  {
+   "name": "Card crossfade inside story frame",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "A_bVS6B_Ll8 at 1.5 s and 3.0 s"
+  },
+  {
+   "name": "Card ghost crossfade",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "AWKnQEPqkmk at 6.0, 15.75, 51.75 s (about 0.25 to 0.5 s)"
+  },
+  {
+   "name": "Hard cut between story card, white split and full face",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "A_bVS6B_Ll8 at 4.27 s"
+  },
+  {
+   "name": "Card fade swap",
+   "duration_s": 0.5,
+   "conf": "seen",
+   "evidence": "CXk6RzbaDJE at 15.5 s"
+  },
+  {
+   "name": "Hard cut between layouts",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "jkyNtE7BXlc at 3.55 s"
+  },
+  {
+   "name": "Card blur zoom",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "jkyNtE7BXlc at 22.0 s"
+  },
+  {
+   "name": "Blur swap to closer card",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "FwWuO8ZUzV8 at 3.25 s"
+  },
+  {
+   "name": "Hard cut between face, split and card layouts",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "FwWuO8ZUzV8 at 2.45 s"
+  },
+  {
+   "name": "Hard cut between card, full face and full screen graphic",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "lJXEzzYaktY at 19.11 s"
+  },
+  {
+   "name": "Hard cut",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "sljH_6ptzrI at 2.93 s"
+  },
+  {
+   "name": "Interstitial fade-in from blank ground",
+   "duration_s": 0.3,
+   "conf": "seen",
+   "evidence": "sljH_6ptzrI at 4.48 s"
+  },
+  {
+   "name": "Hard cut between face, split and full screen",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "W7jwa7aD0R0 at 2.23 s"
+  },
+  {
+   "name": "Hard cut between full card, split and full face",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "_gnKuGCk850 at 4.88, 9.98 and 11.88 s"
+  },
+  {
+   "name": "Hard cut between split, full face and glow scene",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "zmVtWmWrfFY at 3.31, 6.01, 7.51, 14.38 s"
+  },
+  {
+   "name": "Icon and pill grow in after a cut",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "zmVtWmWrfFY at 3.31 and 27.68 s"
+  },
+  {
+   "name": "Hard cut between face, split and card layouts",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "XubpWLQbqZg at 5.73 s"
   }
  ],
  "camera_moves": {
@@ -574,6 +718,183 @@
    "conf": "seen",
    "frames": [
     "f_outro_card_1043.jpg"
+   ]
+  },
+  {
+   "name": "Rounded-top window under a card",
+   "where": "lower 40 percent, head breaks above",
+   "conf": "seen",
+   "frames": [
+    "sh_oiGL80JVD80_12.5s_sh-split-card-facecam.jpg"
+   ]
+  },
+  {
+   "name": "Full-screen punch-in",
+   "where": "whole frame",
+   "conf": "seen",
+   "frames": [
+    "sh_oiGL80JVD80_8.5s_sh-punchin-facecam-mark.jpg"
+   ]
+  },
+  {
+   "name": "Rounded-top cam window under white card and caption",
+   "where": "bottom half",
+   "conf": "seen",
+   "frames": [
+    "sh_A_bVS6B_Ll8_4.75s_sh-split-card-roundcam.jpg"
+   ]
+  },
+  {
+   "name": "Full frame face with white card on lower third",
+   "where": "full frame",
+   "conf": "seen",
+   "frames": [
+    "sh_AWKnQEPqkmk_3.5s_sh-face-top-card.jpg"
+   ]
+  },
+  {
+   "name": "Full-face punch-in",
+   "where": "full frame",
+   "conf": "seen",
+   "frames": [
+    "sh_AWKnQEPqkmk_23.0s_sh-face-punch-mark.jpg",
+    "sh_A_bVS6B_Ll8_18.5s_sh-face-punch-mark.jpg"
+   ]
+  },
+  {
+   "name": "No face: story card full screen",
+   "where": "hidden",
+   "conf": "seen",
+   "frames": [
+    "sh_A_bVS6B_Ll8_0.75s_sh-wrapped-heatgrid.jpg"
+   ]
+  },
+  {
+   "name": "Face top, interface card below",
+   "where": "CXk6RzbaDJE",
+   "conf": "seen",
+   "frames": [
+    "sh_CXk6RzbaDJE_0s_hook-white-card.jpg"
+   ]
+  },
+  {
+   "name": "Card top, caption, face in rounded window below",
+   "where": "jkyNtE7BXlc",
+   "conf": "seen",
+   "frames": [
+    "sh_jkyNtE7BXlc_1.5s_sent-counter-card.jpg"
+   ]
+  },
+  {
+   "name": "Full-face punch-in",
+   "where": "jkyNtE7BXlc 2.28 s",
+   "conf": "seen",
+   "frames": [
+    "sh_jkyNtE7BXlc_20.75s_full-face-punch-in.jpg"
+   ]
+  },
+  {
+   "name": "Rounded-top face window",
+   "where": "bottom, under card and caption",
+   "conf": "seen",
+   "frames": [
+    "sh_FwWuO8ZUzV8_1s_sh-face-window-split.jpg"
+   ]
+  },
+  {
+   "name": "Full screen face punch-in",
+   "where": "whole frame",
+   "conf": "seen",
+   "frames": [
+    "sh_FwWuO8ZUzV8_21s_sh-face-sans-caption.jpg"
+   ]
+  },
+  {
+   "name": "Rounded-top face window under a card",
+   "where": "lower half",
+   "conf": "seen",
+   "frames": [
+    "sh_lJXEzzYaktY_5s_sh-card-over-face.jpg"
+   ]
+  },
+  {
+   "name": "Full face punch-in",
+   "where": "full frame, captions low",
+   "conf": "seen",
+   "frames": [
+    "sh_lJXEzzYaktY_46s_sh-comment-keyword.jpg"
+   ]
+  },
+  {
+   "name": "Rounded-top window under card",
+   "where": "bottom of frame",
+   "conf": "seen",
+   "frames": [
+    "sh_sljH_6ptzrI_19.5s_sh-face-window-card.jpg"
+   ]
+  },
+  {
+   "name": "Full-frame punch-in",
+   "where": "whole frame",
+   "conf": "seen",
+   "frames": [
+    "sh_sljH_6ptzrI_3.5s_sh-punch-caption.jpg"
+   ]
+  },
+  {
+   "name": "Face bottom under top visual",
+   "where": "lower half",
+   "conf": "seen",
+   "frames": [
+    "sh_W7jwa7aD0R0_0.5s_sh-split-top.jpg"
+   ]
+  },
+  {
+   "name": "Full face punch-in, caption mid chest",
+   "where": "full frame",
+   "conf": "seen",
+   "frames": [
+    "sh_W7jwa7aD0R0_29.25s_sh-serif-accent.jpg"
+   ]
+  },
+  {
+   "name": "Rounded-top face window under card",
+   "where": "bottom 45%",
+   "conf": "seen",
+   "frames": [
+    "sh__gnKuGCk850_5.0s_sh-split-card-face.jpg"
+   ]
+  },
+  {
+   "name": "Full-frame face with sans caption",
+   "where": "full",
+   "conf": "seen",
+   "frames": [
+    "sh__gnKuGCk850_11.0s_sh-face-sans-caption.jpg"
+   ]
+  },
+  {
+   "name": "Visual panel on top, face below",
+   "where": "face in the lower half",
+   "conf": "seen",
+   "frames": [
+    "sh_zmVtWmWrfFY_2.25s_sh-hook-journey.jpg"
+   ]
+  },
+  {
+   "name": "Rounded-top face window",
+   "where": "bottom, under card and caption",
+   "conf": "seen",
+   "frames": [
+    "sh_XubpWLQbqZg_10s_sh-face-window-split.jpg"
+   ]
+  },
+  {
+   "name": "Full screen face punch-in",
+   "where": "whole frame",
+   "conf": "seen",
+   "frames": [
+    "sh_XubpWLQbqZg_35s_sh-face-punch-in.jpg"
    ]
   }
  ],
@@ -604,5 +925,124 @@
    "conf": "measured"
   }
  ],
- "rhythm_by_segment_note": "Cuts per minute stay between 8.8 and 11.8 in the 39 tricks video. The usage limit video opens faster (15 cuts per minute in the first minute). Words per minute stay near 240 to 270."
+ "rhythm_by_segment_note": "Cuts per minute stay between 8.8 and 11.8 in the 39 tricks video. The usage limit video opens faster (15 cuts per minute in the first minute). Words per minute stay near 240 to 270.",
+ "shorts": {
+  "hB5sq4QV6NA": {
+   "caption_style": "word-by-word build at top, current word bold white with blur-in, past words grey, blue selection box on key words",
+   "zooms": "continuous forward camera moves, close-up on a chip at 69 s",
+   "camera_moves": "one fly-through along a 3D road with tilts; no face cam",
+   "cuts": 0,
+   "cuts_per_min": 0.0,
+   "median_shot_s": 75.55,
+   "conf": "measured"
+  },
+  "oiGL80JVD80": {
+   "caption_style": "One to three words: italic serif caps under full-screen cards, bold sans in split and face shots, coral for keywords",
+   "zooms": "Full-face punch-ins and blur push-ins on documents",
+   "camera_moves": "Static camera; slow scale on cards",
+   "cuts": 32,
+   "cuts_per_min": 25.4,
+   "median_shot_s": 2.2,
+   "conf": "measured"
+  },
+  "A_bVS6B_Ll8": {
+   "caption_style": "Italic condensed serif caps under story cards (keyword coral); black bold sans on white splits; bold white sans over face, with faded italic word stacked above",
+   "zooms": "Punch-in to full face on hard cuts; slow push-in on the first-prompt card (8.0 s)",
+   "camera_moves": "Cuts alternate story card full screen, white split and full face; crossfade between cards inside the story frame",
+   "cuts": 14,
+   "cuts_per_min": 25.8,
+   "median_shot_s": 1.56,
+   "conf": "measured"
+  },
+  "AWKnQEPqkmk": {
+   "caption_style": "Bold white sans phrase below the face; spoken words white, upcoming grey",
+   "zooms": "One full-face punch-in (21.68 to 25.73 s); zoom and pan inside the screen recording",
+   "camera_moves": "Almost no cuts; change comes from card content swapping",
+   "cuts": 2,
+   "cuts_per_min": 1.8,
+   "median_shot_s": 21.6,
+   "conf": "measured"
+  },
+  "CXk6RzbaDJE": {
+   "caption_style": "phrase captions mid chest, unspoken words grey",
+   "zooms": "none seen",
+   "camera_moves": "none seen",
+   "cuts": 0,
+   "cuts_per_min": 0.0,
+   "median_shot_s": 42.23,
+   "conf": "measured"
+  },
+  "jkyNtE7BXlc": {
+   "caption_style": "italic serif caps or sans phrase under card; one word at a time on full face",
+   "zooms": "cuts to full-face punch-in; one card blur zoom at 22 s",
+   "camera_moves": "none seen",
+   "cuts": 19,
+   "cuts_per_min": 28.2,
+   "median_shot_s": 1.8,
+   "conf": "measured"
+  },
+  "FwWuO8ZUzV8": {
+   "cuts": 19,
+   "cuts_per_min": 19.8,
+   "median_shot_s": 2.55,
+   "caption_style": "italic serif caps on cards, black bold sans in split, white sans on face",
+   "zooms": "slow push-in on cards and face",
+   "camera_moves": "none seen beyond push-ins",
+   "conf": "measured"
+  },
+  "lJXEzzYaktY": {
+   "caption_style": "Caps phrases on a dark rounded bar, keyword teal or red",
+   "zooms": "Full face punch-ins at 19.11, 40.21 and 44.28 s",
+   "camera_moves": "none seen",
+   "cuts": 21,
+   "cuts_per_min": 26.8,
+   "median_shot_s": 2.18,
+   "conf": "measured"
+  },
+  "sljH_6ptzrI": {
+   "caption_style": "Italic condensed serif caps on card screens; bold sans phrases over face and in split layout; coral keywords",
+   "zooms": "Cards change size slightly while held",
+   "camera_moves": "Static camera; alternates full face, split and full-screen cards",
+   "cuts": 27,
+   "cuts_per_min": 25.3,
+   "median_shot_s": 2.19,
+   "conf": "measured"
+  },
+  "W7jwa7aD0R0": {
+   "caption_style": "heavy caps, white with teal names, green good, red bad, lowercase serif accents; dark pill over screens",
+   "zooms": "face framing changes between cuts",
+   "camera_moves": "handheld pan over spreadsheet b-roll (32.5 to 34.5 s)",
+   "cuts": 35,
+   "cuts_per_min": 32.2,
+   "median_shot_s": 1.67,
+   "conf": "measured"
+  },
+  "_gnKuGCk850": {
+   "caption_style": "italic serif word build on cards; bold white sans over full face",
+   "zooms": "tight full-face punch-in at 29.28 s",
+   "camera_moves": "none seen on the face footage",
+   "cuts": 20,
+   "cuts_per_min": 21.0,
+   "median_shot_s": 2.1,
+   "conf": "measured"
+  },
+  "zmVtWmWrfFY": {
+   "caption_style": "Caps sans on a dark rounded box, white, green, teal or red by meaning, alternating with teal italic serif lower case",
+   "zooms": "Punch-in to full face on hard cuts",
+   "camera_moves": "Page cards scroll; face camera steady",
+   "cuts": 14,
+   "cuts_per_min": 15.8,
+   "median_shot_s": 2.7,
+   "conf": "measured"
+  },
+  "XubpWLQbqZg": {
+   "caption_style": "italic serif caps on full screen and card screens, black bold sans with mint italic serif words in split, white sans on face",
+   "zooms": "face punch-ins; slow zoom inside the car card to the license plate 32.08-34.25 and out on the watch card 21.85-23",
+   "camera_moves": "moves come from the shown renders and game recording",
+   "cuts": 19,
+   "cuts_per_min": 26.3,
+   "median_shot_s": 2.0,
+   "conf": "measured"
+  }
+ }
 }

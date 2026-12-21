@@ -13,3 +13,13 @@ Source: one video (niAKQyv5hZU), 917 s. Evidence tags: measured, seen, inferred.
 - Typed "5 Step Process" title confirmed on screen (video 1, 46.0 to 46.9 s typing, held to about 51 s).
 - No blurred whip transition found; card to face cam changes use a cyan light bloom wipe, about 0.4 s.
 - Second video (4HcU5leyATA) numbers now appear as v2_ rows in cut rhythm, in the caveat and in the sound notes.
+
+## Shorts
+
+2 videos, 19 new components. Stored in the `shorts` keys of editing.json and sound.json.
+
+Not rebuilt:
+- physical wooden advent calendar, santa hat and teddy desk set
+- snowflake and tree background artwork (simplified)
+- desk footage, santa hat, toys and calendar props (drawn as flat placeholders)
+- snow and tree artwork (simplified shapes)

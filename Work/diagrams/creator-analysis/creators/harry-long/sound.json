@@ -270,5 +270,23 @@
    "Soft whooshes under -40 dB would be missed by the onset detector.",
    "Voice and music are mixed in one file, so a music bed is judged only from the gap level."
   ]
+ },
+ "shorts": {
+  "zVlFrK1WRL8": {
+   "lufs": -24.6,
+   "voice_minus_nonvoice_db": 13.5,
+   "sfx_like_hits": [],
+   "cuts_with_hit": 0,
+   "words_per_min": 213,
+   "conf": "measured"
+  },
+  "BmHPUJnQmi0": {
+   "lufs": -25.8,
+   "voice_minus_nonvoice_db": 13.5,
+   "sfx_like_hits": [],
+   "cuts_with_hit": 0,
+   "words_per_min": 234,
+   "conf": "measured"
+  }
  }
 }

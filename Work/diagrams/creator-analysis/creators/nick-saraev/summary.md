@@ -11,3 +11,24 @@ Source: one 57 minute tutorial (5C_l4yBFeq8). Evidence tags: measured, seen, inf
 **Sound (measured).** Voice -21.8 dB, gaps -37.5 dB: no continuous music bed. 79 strong non-speech sounds in 57 minutes, mostly clicks; 5 within 0.4 s of a cut, none in the final intro. Pace 251 words a minute. Effect types are not named because the data cannot tell them apart.
 
 **Gaps.** 41 of 54 templates not rebuilt. 5 fps frames cover about 300 of 3,410 s. UI font of his page is inferred. See `AUDIT.md`.
+
+## Shorts
+
+5 videos, 61 new components. Stored in the `shorts` keys of editing.json and sound.json.
+
+Not rebuilt:
+- cut-out speaker footage and head pop-out (placeholder boxes)
+- product photos and brand logos (text placeholders)
+- pixel mascot artwork (orange placeholder)
+- exact entry easing (generic staggered pop in the js)
+- reuse of library prompt-card: DhAncJEg_RI 1.75, 8.45 s and DhAYRmuAyt4 15.18 s
+- cut-out speaker footage
+- real footage and film clips (grey blocks)
+- brand logos
+- glossy key illustration (flat shape)
+- exact pixel mascot art
+- blurred copy of footage behind framed demo
+- Speaker footage and cut-out matte
+- Real screen recordings (jcode terminal panes, GitHub page, RAM table, install page): rebuilt as generic mocks only
+- Pixel mascots and product logos
+- Sound: numbers only

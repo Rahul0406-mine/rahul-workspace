@@ -185,6 +185,66 @@
    "name": "Scroll in tool: graphic plays when it enters view",
    "conf": "seen",
    "evidence": "library page 1812 to 1852 s"
+  },
+  {
+   "name": "Hard cut between face card, full face and graphic-only",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "DhAncJEg_RI at 13.03 s, DhAYRmuAyt4 at 5.43 s"
+  },
+  {
+   "name": "Card flip edge-on into next card",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DhAYRmuAyt4 at 1.0 s"
+  },
+  {
+   "name": "Title blur-in",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DhAncJEg_RI at 22.18 s"
+  },
+  {
+   "name": "Sideways document slide",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DhAncJEg_RI at 16.5 s"
+  },
+  {
+   "name": "Hard cut with background colour swap",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "DhFPY3lA3Xq at 2.5 s"
+  },
+  {
+   "name": "Device shrinks into card stack",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DhGAIhSh5Pq at 0.75 s"
+  },
+  {
+   "name": "Horizontal slide to next graphic",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DhGAIhSh5Pq at 23.5 s"
+  },
+  {
+   "name": "Next screen grows from a small card",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DhGAIhSh5Pq at 16.75 s"
+  },
+  {
+   "name": "Hard cut with background colour swap",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "DhIsxr5hCrX at 2.32 s, 5.45 s, 16.80 s"
+  },
+  {
+   "name": "Card grows in after a cut",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "DhIsxr5hCrX at 5.45 s, 14.13 s, 27.34 s"
   }
  ],
  "camera_moves": {
@@ -232,6 +292,65 @@
    "frames": [
     "r_0196.jpg"
    ]
+  },
+  {
+   "name": "Rounded bottom card with head popping out",
+   "where": "bottom 40 percent",
+   "conf": "seen",
+   "frames": [
+    "sh_DhAncJEg_RI_0.90s_sh-split-face-window.jpg",
+    "sh_DhAYRmuAyt4_0.90s_sh-split-face-window.jpg"
+   ]
+  },
+  {
+   "name": "Full frame talking head",
+   "where": "whole frame",
+   "conf": "seen",
+   "frames": [
+    "sh_DhAncJEg_RI_19.61s_sh-full-bleed-footage.jpg",
+    "sh_DhAYRmuAyt4_6.41s_sh-full-bleed-footage.jpg"
+   ]
+  },
+  {
+   "name": "Cut-out head over rounded window, bottom",
+   "where": "lower third",
+   "conf": "seen",
+   "frames": [
+    "sh_DhGAIhSh5Pq_2.0s_sh-split-face-window.jpg",
+    "sh_DhFPY3lA3Xq_14.6s_sh-split-face-window.jpg"
+   ]
+  },
+  {
+   "name": "Full frame face",
+   "where": "whole frame",
+   "conf": "seen",
+   "frames": [
+    "sh_DhGAIhSh5Pq_28.5s_sh-face-punch-in.jpg"
+   ]
+  },
+  {
+   "name": "Cut-out face over rounded window, bottom",
+   "where": "under graphic and caption",
+   "conf": "seen",
+   "frames": [
+    "sh_DhIsxr5hCrX_9.5s_sh-split-face-window.jpg"
+   ]
+  },
+  {
+   "name": "Full-frame face",
+   "where": "4.35 s and the call to action",
+   "conf": "seen",
+   "frames": [
+    "sh_DhIsxr5hCrX_4.75s_sh-full-face.jpg"
+   ]
+  },
+  {
+   "name": "No face, graphic and caption only",
+   "where": "demo beats on dark or green",
+   "conf": "seen",
+   "frames": [
+    "sh_DhIsxr5hCrX_3.25s_sh-speed-sliders.jpg"
+   ]
   }
  ],
  "captions": {
@@ -260,5 +379,52 @@
    "conf": "seen"
   }
  ],
- "rhythm_by_segment_note": "The published-video stretches cut every 0.7 to 0.8 s at the median (26 to 45 cuts per minute). The final intro holds shots about 6 s. These are two different paces and should not be averaged."
+ "rhythm_by_segment_note": "The published-video stretches cut every 0.7 to 0.8 s at the median (26 to 45 cuts per minute). The final intro holds shots about 6 s. These are two different paces and should not be averaged.",
+ "shorts": {
+  "DhAncJEg_RI": {
+   "caption_style": "1-3 word white phrase on dark pill; script plus yellow block for keywords",
+   "zooms": "none seen; face switches between card crop and full frame by cuts",
+   "camera_moves": "none seen",
+   "cuts": 5,
+   "cuts_per_min": 9.5,
+   "median_shot_s": 5.13,
+   "conf": "measured"
+  },
+  "DhAYRmuAyt4": {
+   "caption_style": "1-3 word white phrase on dark pill; script plus yellow block for keywords",
+   "zooms": "none seen; face switches between card crop and full frame by cuts",
+   "camera_moves": "none seen",
+   "cuts": 9,
+   "cuts_per_min": 15.6,
+   "median_shot_s": 2.92,
+   "conf": "measured"
+  },
+  "DhFPY3lA3Xq": {
+   "caption_style": "1 to 3 words, grey to solid, keyword in a box",
+   "zooms": "bracket focus zoom, magnified crop, zoom into browser page",
+   "camera_moves": "graphics scroll and slide; face window stays put",
+   "cuts": 26,
+   "cuts_per_min": 25.8,
+   "median_shot_s": 2.3,
+   "conf": "measured"
+  },
+  "DhGAIhSh5Pq": {
+   "caption_style": "1 to 3 words in a dark pill; handwritten comment plus keyword box at the end",
+   "zooms": "zoom into browser page, punch in to full face at 27.8",
+   "camera_moves": "horizontal pan between scenes near 23.5; mostly static face",
+   "cuts": 6,
+   "cuts_per_min": 11.6,
+   "median_shot_s": 4.34,
+   "conf": "measured"
+  },
+  "DhIsxr5hCrX": {
+   "caption_style": "1 to 3 words, grey to solid, keyword pill",
+   "zooms": "punch-in to full face at 4.35 s and 38.42 s; cards scale up",
+   "camera_moves": "none seen on the face; page cards scroll",
+   "cuts": 15,
+   "cuts_per_min": 21.7,
+   "median_shot_s": 2.44,
+   "conf": "measured"
+  }
+ }
 }

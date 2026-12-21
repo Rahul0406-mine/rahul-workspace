@@ -557,6 +557,807 @@
    "refs": [
     "4hcu_caption_white_blue_word_grey_room.jpg"
    ]
+  },
+  {
+   "id": "sh-series-banner",
+   "name": "Series day banner",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 5.5,
+   "ui_id": "sh-series-banner",
+   "desc": "Navy snow-capped banner with gold border: LinkedIn logo, series name, gold script day line. Reused at the end as next-day sign-off (83.5 s).",
+   "layout": "top of desk shot",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#0c2a5c",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "slides down from top",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.2,
+     "what": "slides up out",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_2s_sh-series-banner.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 0.25
+    }
+   ]
+  },
+  {
+   "id": "sh-door-reveal",
+   "name": "Calendar door reveal",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-door-reveal",
+   "desc": "Cut to snowy blue screen, cream double door with gold day number slides apart to a white date card.",
+   "layout": "centred full screen",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#1555a8",
+    "ink": "#d8a638"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "closed door",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.45,
+     "what": "doors slide apart",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.1,
+     "what": "date card shown",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_14.25s_sh-door-reveal.jpg",
+    "sh_BmHPUJnQmi0_8.75s_sh-door-reveal.jpg",
+    "sh_BmHPUJnQmi0_9.25s_sh-door-reveal.jpg",
+    "sh_BmHPUJnQmi0_9.75s_sh-door-reveal.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 13.68
+    },
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 8.55
+    }
+   ]
+  },
+  {
+   "id": "sh-tip-banner",
+   "name": "Tip banner with gold pill",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4.8,
+   "ui_id": "sh-tip-banner",
+   "desc": "Gold DAY TIP pill over navy snow banner; tip text with one word in gold script.",
+   "layout": "top of desk shot",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#0c2a5c",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "slides in from top",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_17s_sh-tip-banner.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 15.75
+    }
+   ]
+  },
+  {
+   "id": "sh-advent-slide",
+   "name": "Slide card with circle cam",
+   "cat": "Layout",
+   "type": "static",
+   "dur": 3,
+   "ui_id": "sh-advent-slide",
+   "desc": "Pale blue tree pattern, day pill, white card with title (one phrase coloured), circle face cam with blue ring and name tag below.",
+   "layout": "card top, face bottom left",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#dbf0fb",
+    "ink": "#111111"
+   },
+   "animation": [],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_21s_sh-advent-slide.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 20.68
+    }
+   ]
+  },
+  {
+   "id": "sh-post-hook-box",
+   "name": "Post mock with hook outline",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-post-hook-box",
+   "desc": "Mock LinkedIn post; gold outline draws round the first two lines, then a gold label pill pops.",
+   "layout": "inside slide card",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#d8a638"
+   },
+   "animation": [
+    {
+     "at_s": 2.6,
+     "what": "outline draws left to right",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.9,
+     "what": "label pill pops",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_25s_sh-post-hook-box.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 21
+    }
+   ]
+  },
+  {
+   "id": "sh-cursor-see-more",
+   "name": "Cursor clicks see more",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 6,
+   "ui_id": "sh-cursor-see-more",
+   "desc": "Fake mouse cursor glides to see more, link turns blue, post expands.",
+   "layout": "inside slide card",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#0a66c2"
+   },
+   "animation": [
+    {
+     "at_s": 1,
+     "what": "navy pill appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.5,
+     "what": "cursor glides",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.25,
+     "what": "link turns blue",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.5,
+     "what": "post expands",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_31s_sh-cursor-see-more.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 26.75
+    }
+   ]
+  },
+  {
+   "id": "sh-donut-count",
+   "name": "Donut count up",
+   "cat": "Emphasis",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "sh-donut-count",
+   "desc": "Gold donut fills while centre number counts from 0 to 80%; pills stack below (navy, navy, red).",
+   "layout": "inside slide card",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#d8a638"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "crossfade in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "fill and count start",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "reaches 80%",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4,
+     "what": "pill appears",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_39s_sh-donut-count.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 36.75
+    }
+   ]
+  },
+  {
+   "id": "sh-tagged-list",
+   "name": "Colour tagged example list",
+   "cat": "Structure",
+   "type": "motion",
+   "dur": 8,
+   "ui_id": "sh-tagged-list",
+   "desc": "Rows fade in one at a time, each with a coloured tag pill and one example line; summary pill last.",
+   "layout": "inside slide card",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "row 1",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "row 2",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.5,
+     "what": "row 3",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.25,
+     "what": "row 4",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.5,
+     "what": "row 5",
+     "conf": "seen"
+    },
+    {
+     "at_s": 7.25,
+     "what": "gold summary pill",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_62.5s_sh-tagged-list.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 55
+    }
+   ]
+  },
+  {
+   "id": "sh-pick-winner",
+   "name": "Speech bubble and winner highlight",
+   "cat": "Emphasis",
+   "type": "motion",
+   "dur": 7,
+   "ui_id": "sh-pick-winner",
+   "desc": "Outlined question bubble; chosen row gets gold box and green check while others dim; verdict pills navy then green.",
+   "layout": "inside slide card",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#108a4e"
+   },
+   "animation": [
+    {
+     "at_s": 3,
+     "what": "bubble appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6,
+     "what": "row highlighted, others dim",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.25,
+     "what": "green check",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_71s_sh-pick-winner.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 64.25
+    }
+   ]
+  },
+  {
+   "id": "sh-takeaway-card",
+   "name": "Takeaway title card",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-takeaway-card",
+   "desc": "Small navy rounded card with gold border: bold line and smaller sub line over the desk shot.",
+   "layout": "top centre",
+   "fonts": "bold sans; script for accents (closest match, inferred)",
+   "colours": {
+    "bg": "#0c2a5c",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "scales in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.75,
+     "what": "shrinks out",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_zVlFrK1WRL8_78s_sh-takeaway-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "zVlFrK1WRL8",
+     "at_s": 76.5
+    }
+   ]
+  },
+  {
+   "id": "sh-advent-desk-scene",
+   "name": "Advent desk scene",
+   "cat": "Layout",
+   "type": "static",
+   "dur": 3,
+   "ui_id": "sh-advent-desk-scene",
+   "desc": "Static desk shot: presenter in santa hat behind a wooden advent calendar, plush toy in front, shelf behind.",
+   "layout": "Calendar left third, face centre right, toy bottom centre, top area kept free for banners.",
+   "fonts": "Inter-like bold sans (closest match)",
+   "colours": {
+    "bg": "#a8a49c",
+    "ink": "#d8c49c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "static camera",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_BmHPUJnQmi0_7.0s_sh-advent-desk-scene.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-day-banner",
+   "name": "Advent day banner",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 6,
+   "ui_id": "sh-day-banner",
+   "desc": "Navy snow-topped banner with a LinkedIn tile, bold white title and gold script day line. Used for the opener and the sign off.",
+   "layout": "Full width minus margins, top of frame.",
+   "fonts": "Bold sans title, gold script line (closest match)",
+   "colours": {
+    "bg": "#0f2a5c",
+    "ink": "#f2c14e"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "slides down from above the frame in about 0.25 s",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.9,
+     "what": "slides back up",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_BmHPUJnQmi0_2.0s_sh-day-banner.jpg",
+    "sh_BmHPUJnQmi0_68.5s_sh-day-banner.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 0.25
+    }
+   ]
+  },
+  {
+   "id": "sh-gold-tip-banner",
+   "name": "Snow tip banner",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-gold-tip-banner",
+   "desc": "Navy gold-bordered snow banner with a gold day tip pill; the tip in white with its last word in gold script.",
+   "layout": "Top of frame.",
+   "fonts": "Bold sans plus gold script (closest match)",
+   "colours": {
+    "bg": "#0f2a5c",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "slides down",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.9,
+     "what": "slides up and out",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_BmHPUJnQmi0_12.0s_sh-gold-tip-banner.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 10.35
+    }
+   ]
+  },
+  {
+   "id": "sh-navy-hook-box",
+   "name": "Navy two-line box",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-navy-hook-box",
+   "desc": "Small navy box with gold border: bold white line and a small gold line. Frames the question, the call to try it and the comment ask.",
+   "layout": "Centred at top.",
+   "fonts": "Inter-like bold sans (closest match)",
+   "colours": {
+    "bg": "#14224a",
+    "ink": "#e8c46a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "scales up from small in about 0.25 s",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.75,
+     "what": "shrinks out",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_BmHPUJnQmi0_19.0s_sh-navy-hook-box.jpg",
+    "sh_BmHPUJnQmi0_62.5s_sh-navy-hook-box.jpg",
+    "sh_BmHPUJnQmi0_66.0s_sh-navy-hook-box.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 17.25
+    }
+   ]
+  },
+  {
+   "id": "sh-post-teardown-slide",
+   "name": "Post slide with circle face cam",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-post-teardown-slide",
+   "desc": "Full slide on a pale blue Christmas tree pattern: day pill, white card with heading and mock post, circular face cam and name plate below.",
+   "layout": "Pill top, card upper two thirds, circle bottom left, name plate beside it.",
+   "fonts": "Inter-like bold sans (closest match)",
+   "colours": {
+    "bg": "#def0fb",
+    "ink": "#111418"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "hard cut in",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_BmHPUJnQmi0_22.0s_sh-post-teardown-slide.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 21.38
+    }
+   ]
+  },
+  {
+   "id": "sh-fade-out-fail",
+   "name": "Mock post fail build",
+   "cat": "Emphasis",
+   "type": "motion",
+   "dur": 8,
+   "ui_id": "sh-fade-out-fail",
+   "desc": "Mock post labelled with a navy pill; a weak closer line appears, hashtags pile up in steps, then a red cross badge and red verdict pill.",
+   "layout": "Inside the white card.",
+   "fonts": "Inter-like bold sans (closest match)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#e5392d"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "navy label pill pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.75,
+     "what": "closer line appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4,
+     "what": "hashtags added three at a time",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.5,
+     "what": "red cross and red pill pop",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_BmHPUJnQmi0_27.5s_sh-fade-out-fail.jpg",
+    "sh_BmHPUJnQmi0_29.0s_sh-fade-out-fail.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 22.75
+    }
+   ]
+  },
+  {
+   "id": "sh-hard-stop-question",
+   "name": "Boxed hard stop and question",
+   "cat": "Emphasis",
+   "type": "motion",
+   "dur": 9,
+   "ui_id": "sh-hard-stop-question",
+   "desc": "Good version of the post: closer boxed in gold, dashed pause divider, question boxed in blue, matching pills, then one green outcome pill.",
+   "layout": "Inside the white card.",
+   "fonts": "Inter-like bold sans (closest match)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#d9a93f"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "heading crossfades",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "gold box and gold pill",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "blue question",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.25,
+     "what": "box and navy pill",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.75,
+     "what": "dashed divider",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6,
+     "what": "pills swap for green outcome pill",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_BmHPUJnQmi0_33.0s_sh-hard-stop-question.jpg",
+    "sh_BmHPUJnQmi0_37.0s_sh-hard-stop-question.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 30.0
+    }
+   ]
+  },
+  {
+   "id": "sh-question-check-rows",
+   "name": "Cross and tick question rows",
+   "cat": "Emphasis",
+   "type": "motion",
+   "dur": 11,
+   "ui_id": "sh-question-check-rows",
+   "desc": "A blue question mark disc, then option rows: weak ones get red crosses, the good one a green border and tick, then three trait pills.",
+   "layout": "Rows stacked in the white card.",
+   "fonts": "Inter-like bold sans (closest match)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#0b63c4"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "question disc pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "first row with cross",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3,
+     "what": "second row with cross",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5,
+     "what": "green row with tick",
+     "conf": "seen"
+    },
+    {
+     "at_s": 8,
+     "what": "pills pop one by one",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_BmHPUJnQmi0_43.75s_sh-question-check-rows.jpg",
+    "sh_BmHPUJnQmi0_50.25s_sh-question-check-rows.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 40.25
+    }
+   ]
+  },
+  {
+   "id": "sh-why-chain",
+   "name": "Numbered cause chain",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 10,
+   "ui_id": "sh-why-chain",
+   "desc": "Heading, navy summary pill, then numbered rows joined by small down arrows; the last row is highlighted gold.",
+   "layout": "Stacked in the white card.",
+   "fonts": "Inter-like bold sans (closest match)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#14224a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "heading and pill pop",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "row 1",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.5,
+     "what": "row 2",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.5,
+     "what": "row 3",
+     "conf": "seen"
+    },
+    {
+     "at_s": 9,
+     "what": "row 4 gold",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_BmHPUJnQmi0_58.0s_sh-why-chain.jpg",
+    "sh_BmHPUJnQmi0_60.5s_sh-why-chain.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "BmHPUJnQmi0",
+     "at_s": 51.0
+    }
+   ]
   }
  ]
 }

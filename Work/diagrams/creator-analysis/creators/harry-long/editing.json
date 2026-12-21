@@ -184,6 +184,42 @@
    "name": "Cyan light bloom wipe between a graphic and the face cam",
    "conf": "seen",
    "evidence": "sweeps in from the lower right and turns the frame pale cyan for about 0.2 to 0.4 s at 84.8 to 85.0 s and 102.9 to 103.5 s, video 1; length read off frame spacing of about 33 ms, so approximate"
+  },
+  {
+   "name": "calendar door slide open",
+   "duration_s": 0.75,
+   "conf": "seen",
+   "evidence": "zVlFrK1WRL8 at 14.0 s"
+  },
+  {
+   "name": "card content crossfade",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "zVlFrK1WRL8 at 36.75 and 49.5 s"
+  },
+  {
+   "name": "hard cut between desk and slides",
+   "duration_s": 0,
+   "conf": "measured",
+   "evidence": "zVlFrK1WRL8 at 20.6 and 76.3 s"
+  },
+  {
+   "name": "Calendar door split into date card",
+   "duration_s": 0.5,
+   "conf": "seen",
+   "evidence": "BmHPUJnQmi0 at 9.0 s"
+  },
+  {
+   "name": "Hard cut camera to slide and back",
+   "duration_s": 0,
+   "conf": "seen",
+   "evidence": "BmHPUJnQmi0 at 21.38 s and 61.48 s"
+  },
+  {
+   "name": "Card content crossfade on the same slide",
+   "duration_s": 0.25,
+   "conf": "seen",
+   "evidence": "BmHPUJnQmi0 at 30.0, 40.25, 51.0 s"
   }
  ],
  "camera_moves": {
@@ -208,6 +244,38 @@
    "conf": "seen",
    "frames": [
     "lower_third_white_glow_title.jpg"
+   ]
+  },
+  {
+   "name": "desk shot with banner on top",
+   "where": "full frame, face right of the calendar",
+   "conf": "seen",
+   "frames": [
+    "sh_zVlFrK1WRL8_2s_sh-series-banner.jpg"
+   ]
+  },
+  {
+   "name": "circle cam with name tag under card",
+   "where": "bottom left",
+   "conf": "seen",
+   "frames": [
+    "sh_zVlFrK1WRL8_21s_sh-advent-slide.jpg"
+   ]
+  },
+  {
+   "name": "Full desk shot with top banners",
+   "where": "0 to 21.38 s and 61.48 s to end",
+   "conf": "seen",
+   "frames": [
+    "sh_BmHPUJnQmi0_7.0s_sh-advent-desk-scene.jpg"
+   ]
+  },
+  {
+   "name": "Circle cam bottom left with name plate under card",
+   "where": "21.38 to 61.48 s",
+   "conf": "seen",
+   "frames": [
+    "sh_BmHPUJnQmi0_22.0s_sh-post-teardown-slide.jpg"
    ]
   }
  ],
@@ -436,5 +504,25 @@
   ],
   "rhythm_by_segment_note": "Cuts per minute by stretch: opening 14.0, middle 11.0, late 13.0. Stretches are 60 s samples, not the whole video."
  },
- "second_video_note": "Second video numbers are now in segments (v2_ rows), caveat and rhythm note."
+ "second_video_note": "Second video numbers are now in segments (v2_ rows), caveat and rhythm note.",
+ "shorts": {
+  "zVlFrK1WRL8": {
+   "caption_style": "no running captions; text pills and banners only",
+   "zooms": "none seen",
+   "camera_moves": "static desk shot",
+   "cuts": 4,
+   "cuts_per_min": 2.7,
+   "median_shot_s": 11.69,
+   "conf": "measured"
+  },
+  "BmHPUJnQmi0": {
+   "caption_style": "no running captions; titled banners and slide text",
+   "zooms": "none seen",
+   "camera_moves": "none seen, static",
+   "cuts": 4,
+   "cuts_per_min": 3.3,
+   "median_shot_s": 10.29,
+   "conf": "measured"
+  }
+ }
 }

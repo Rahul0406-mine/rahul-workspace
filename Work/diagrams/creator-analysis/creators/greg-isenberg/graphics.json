@@ -454,6 +454,8298 @@
    "refs": [
     "8ZC1_0500s_dark_slide_small_facecam.jpg"
    ]
+  },
+  {
+   "id": "sh-icon-tally",
+   "name": "Icon tally rows",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-icon-tally",
+   "desc": "Small phone icons pop one by one into a row, then a second row in red",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Small phone icons pop one by one into a row, then a second row in red",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_9.5s_sh-icon-tally.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 7.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 117.0
+    }
+   ]
+  },
+  {
+   "id": "sh-slide-carry",
+   "name": "Slide wipe with carried object",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 1,
+   "ui_id": "sh-slide-carry",
+   "desc": "Drawing slides out left or up; one object stays and starts the next scene",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Drawing slides out left or up; one object stays and starts the next scene",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_10.75s_sh-slide-carry.jpg",
+    "sh_bjdJ51vWMR0_24.0s_sh-slide-carry.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 10.75
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 24.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 40.5
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 59.5
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 74.25
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 99.25
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 126.25
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 138.25
+    }
+   ]
+  },
+  {
+   "id": "sh-place-unit",
+   "name": "Place with label and status icon",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 6,
+   "ui_id": "sh-place-unit",
+   "desc": "Drawn shop, label, phone that changes red to teal, then a figure with a short caption",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Drawn shop, label, phone that changes red to teal, then a figure with a short caption",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_18.0s_sh-place-unit.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 11.75
+    }
+   ]
+  },
+  {
+   "id": "sh-split-one-vs-many",
+   "name": "Split one versus many",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-split-one-vs-many",
+   "desc": "Dashed divider: one large shop left, twenty small shops popping in right, red verdict line",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Dashed divider: one large shop left, twenty small shops popping in right, red verdict line",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_21.0s_sh-split-one-vs-many.jpg",
+    "sh_bjdJ51vWMR0_23.5s_sh-split-one-vs-many.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 19.5
+    }
+   ]
+  },
+  {
+   "id": "sh-coin-flow",
+   "name": "Coin looping along an arrow",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-coin-flow",
+   "desc": "Building, labelled curved arrow and figure; a coin travels the arc repeatedly",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Building, labelled curved arrow and figure; a coin travels the arc repeatedly",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_33.0s_sh-coin-flow.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 30.5
+    }
+   ]
+  },
+  {
+   "id": "sh-speech-disguise",
+   "name": "Speech bubble on a disguised figure",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-speech-disguise",
+   "desc": "Figure gains sunglasses and an outlined speech bubble that types its words",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Figure gains sunglasses and an outlined speech bubble that types its words",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_37.0s_sh-speech-disguise.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 36.25
+    }
+   ]
+  },
+  {
+   "id": "sh-checklist-tick",
+   "name": "Clipboard scorecard ticking",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-checklist-tick",
+   "desc": "Three empty rows; each question types in, then its box ticks",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Three empty rows; each question types in, then its box ticks",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_42.75s_sh-checklist-tick.jpg",
+    "sh_bjdJ51vWMR0_44.75s_sh-checklist-tick.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 41.75
+    }
+   ]
+  },
+  {
+   "id": "sh-price-tag",
+   "name": "Price tag drop",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-price-tag",
+   "desc": "Red price tag appears under the drawing while the price is highlighted in the caption",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Red price tag appears under the drawing while the price is highlighted in the caption",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_53.25s_sh-price-tag.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 52.25
+    }
+   ]
+  },
+  {
+   "id": "sh-month-strip",
+   "name": "Month strip with ticks",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "sh-month-strip",
+   "desc": "J to D strip wipes in, some months get red ticks, red line types below",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "J to D strip wipes in, some months get red ticks, red line types below",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_59.0s_sh-month-strip.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 54.75
+    }
+   ]
+  },
+  {
+   "id": "sh-price-swap",
+   "name": "Old price struck, new price coin",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-price-swap",
+   "desc": "Old tag gets a red strike; teal lower price types with yellow swipe and a gold coin pops",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Old tag gets a red strike; teal lower price types with yellow swipe and a gold coin pops",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_64.5s_sh-price-swap.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 62.5
+    }
+   ]
+  },
+  {
+   "id": "sh-mascot-caller",
+   "name": "Mascot calling locations",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 6,
+   "ui_id": "sh-mascot-caller",
+   "desc": "Mascot with magnifier and call arcs; shops, a teal promise line and a clock badge pop in turn",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Mascot with magnifier and call arcs; shops, a teal promise line and a clock badge pop in turn",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_71.5s_sh-mascot-caller.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 0.5
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 66.0
+    }
+   ]
+  },
+  {
+   "id": "sh-chip-row",
+   "name": "Three small tag chips",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-chip-row",
+   "desc": "Three coloured pill chips pop one after another",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Three coloured pill chips pop one after another",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_73.5s_sh-chip-row.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 72.5
+    }
+   ]
+  },
+  {
+   "id": "sh-report-grow",
+   "name": "Icon grows into report panel",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-report-grow",
+   "desc": "A small document icon enlarges into a titled report panel, then an owner figure appears",
+   "layout": "Below title and speaker box of the doodle template, vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f4f2f0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "A small document icon enlarges into a titled report panel, then an owner figure appears",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_76.0s_sh-report-grow.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 74.0
+    }
+   ]
+  },
+  {
+   "id": "sh-report-rows",
+   "name": "Report card filling row by row",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 9,
+   "ui_id": "sh-report-rows",
+   "desc": "Titled report card with a stick-figure owner; status rows scribble in one at a time, each in its own colour with a mark at the end.",
+   "layout": "Card left of centre, owner figure right, red caption below",
+   "fonts": "Hand-drawn uppercase (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#1a1a1a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "empty card and owner",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "teal row writes in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.5,
+     "what": "red row",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.5,
+     "what": "orange row and red caption word by word",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_81.0s_sh-report-rows.jpg",
+    "sh_bjdJ51vWMR0_86.75s_sh-report-rows.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 81.5
+    }
+   ]
+  },
+  {
+   "id": "sh-card-collapse",
+   "name": "Card shrinks to summary lines",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 1.5,
+   "ui_id": "sh-card-collapse",
+   "desc": "Card rows become three coloured lines, the card shrinks and moves, then refills small inside the next drawing.",
+   "layout": "Same card, carried to centre",
+   "fonts": "Hand-drawn uppercase (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#1a1a1a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "rows turn into lines",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "card shrinks",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "small rows refill",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_88.25s_sh-card-collapse.jpg",
+    "sh_bjdJ51vWMR0_89.0s_sh-card-collapse.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 88.25
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 113.5
+    }
+   ]
+  },
+  {
+   "id": "sh-growth-arrow",
+   "name": "Growth arrow behind card",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-growth-arrow",
+   "desc": "A teal curved arrow draws up behind the small card; mascot pops at one side and a figure with spark lines at the other.",
+   "layout": "Card centred on a rising arrow",
+   "fonts": "Hand-drawn uppercase (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#1a1a1a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "arrow draws up",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "mascot pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 7,
+     "what": "spark lines and figure pop",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_89.75s_sh-growth-arrow.jpg",
+    "sh_bjdJ51vWMR0_96.75s_sh-growth-arrow.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 89.0
+    }
+   ]
+  },
+  {
+   "id": "sh-option-tiles",
+   "name": "Three icon tiles pop in",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-option-tiles",
+   "desc": "Square tinted tiles with a line icon and label pop in one at a time, left to right, as each option is named.",
+   "layout": "Row of three under the section head",
+   "fonts": "Hand-drawn uppercase (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#1a1a1a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "first tile scribbles in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "second",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "third",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_105.5s_sh-option-tiles.jpg",
+    "sh_bjdJ51vWMR0_150.75s_sh-option-tiles.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 103.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 146.0
+    }
+   ]
+  },
+  {
+   "id": "sh-typed-message",
+   "name": "Typed one-line message card",
+   "cat": "Text",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "sh-typed-message",
+   "desc": "Scribble-filled card with a small header; the message types letter by letter and the offer words get a yellow box.",
+   "layout": "Card under the tiles, large coloured echo line below",
+   "fonts": "Hand-drawn uppercase (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#1a1a1a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card scribble fills",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "header types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "body types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5,
+     "what": "yellow box on offer words",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_110.5s_sh-typed-message.jpg",
+    "sh_bjdJ51vWMR0_112.75s_sh-typed-message.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 108.0
+    }
+   ]
+  },
+  {
+   "id": "sh-coin-stack",
+   "name": "Price pill with growing coin stack",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 7,
+   "ui_id": "sh-coin-stack",
+   "desc": "A coin carried from the last scene becomes a price pill; coins stack beside it one at a time.",
+   "layout": "Pill left, stack right, under the head",
+   "fonts": "Hand-drawn uppercase (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#1a1a1a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "coin grows into pill",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "first coin",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.25,
+     "what": "stack grows one by one",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_128.0s_sh-coin-stack.jpg",
+    "sh_bjdJ51vWMR0_134.0s_sh-coin-stack.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 126.5
+    }
+   ]
+  },
+  {
+   "id": "sh-leak-fix",
+   "name": "Leaking pipe patched",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 6,
+   "ui_id": "sh-leak-fix",
+   "desc": "Red drops fall from a pipe bar with a red problem label; a patch appears, drops stop, label turns teal.",
+   "layout": "Pipe above the mascot, left of the frame",
+   "fonts": "Hand-drawn uppercase (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#1a1a1a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "pipe draws, drops loop",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "red label types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.5,
+     "what": "patch on, label swaps to teal",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_bjdJ51vWMR0_140.5s_sh-leak-fix.jpg",
+    "sh_bjdJ51vWMR0_144.75s_sh-leak-fix.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 139.0
+    }
+   ]
+  },
+  {
+   "id": "sh-mascot-popin",
+   "name": "Headset mascot pop-in",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 1.5,
+   "ui_id": "sh-mascot-popin",
+   "desc": "Teal blob with a headset and stick legs pops into the empty canvas and stands for the AI agent",
+   "layout": "Small figure in the open area under the step label",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "mascot pops in",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_1.0s_sh-mascot-popin.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 0.5
+    }
+   ]
+  },
+  {
+   "id": "sh-icon-row-card",
+   "name": "Card with icons popping one by one",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-icon-row-card",
+   "desc": "Blue card, small shop icons appear one at a time, then a label types in",
+   "layout": "Card in the open area below the face box",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "icons pop one by one",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "label types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_8.5s_sh-icon-row-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 7.25
+    }
+   ]
+  },
+  {
+   "id": "sh-icon-flow",
+   "name": "Icon chain with drawn arrow",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 4.5,
+   "ui_id": "sh-icon-flow",
+   "desc": "Clock and moon icon with a typed time label, arrow draws to a red ringing phone, then a VOICEMAIL label",
+   "layout": "Left to right chain of two icons",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "clock and moon pop",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "time label types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.5,
+     "what": "arrow draws to phone",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.75,
+     "what": "VOICEMAIL label",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_13.75s_sh-icon-flow.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 9.75
+    }
+   ]
+  },
+  {
+   "id": "sh-carryover-shift",
+   "name": "Carry-over scene change",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 1.25,
+   "ui_id": "sh-carryover-shift",
+   "desc": "One element of the finished scene stays and slides to its new place while the rest leaves, then the next step label types",
+   "layout": "Whole canvas under the fixed title and face box",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "other elements exit sideways or upward",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "kept element slides to new spot",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "step label retypes",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_14.5s_sh-carryover-shift.jpg",
+    "sh_MOhOTv1oG6o_87.25s_sh-carryover-shift.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 14.25
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 27.25
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 41.25
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 53.25
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 67.25
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 77.5
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 87.25
+    }
+   ]
+  },
+  {
+   "id": "sh-quote-script-box",
+   "name": "Quoted script box",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-quote-script-box",
+   "desc": "Red outlined box draws, then the exact words to say type inside it in quotes",
+   "layout": "Wide box under an OWNER label",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "box draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "quoted lines type",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_20.5s_sh-quote-script-box.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 19.25
+    }
+   ]
+  },
+  {
+   "id": "sh-arrow-number-card",
+   "name": "Arrow to call-number card",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-arrow-number-card",
+   "desc": "Arrow drops from the script box to a teal card holding the number to call",
+   "layout": "Stacked under the quote box",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "arrow draws down",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "teal card appears",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_25.0s_sh-arrow-number-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 23.0
+    }
+   ]
+  },
+  {
+   "id": "sh-tick-checklist",
+   "name": "Checklist panel with ticks",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-tick-checklist",
+   "desc": "Blue panel with a header, rows type and green ticks land one by one; a later third row is orange",
+   "layout": "Panel in the lower canvas",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "panel and header draw",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "rows type and tick one by one",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "third row in orange",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_36.0s_sh-tick-checklist.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 34.0
+    }
+   ]
+  },
+  {
+   "id": "sh-call-waves",
+   "name": "Call in progress with sound arcs",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 6,
+   "ui_id": "sh-call-waves",
+   "desc": "Stick figure and mascot face each other with sound-wave arcs between, a speech bubble, then a ticked verdict pill",
+   "layout": "Two figures side by side, bubble above, pill below",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "figures with arcs",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "bubble ANSWERED RIGHT",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5,
+     "what": "pill CASE MADE with tick",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_52.5s_sh-call-waves.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 47.0
+    }
+   ]
+  },
+  {
+   "id": "sh-tall-card-pair",
+   "name": "Side-by-side tall rule cards",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 9,
+   "ui_id": "sh-tall-card-pair",
+   "desc": "Teal and blue tall cards, each with a header, a drawing and a foot line (crossed tape, or a tick)",
+   "layout": "Two equal cards side by side",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "teal card draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.75,
+     "what": "tape icon pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.5,
+     "what": "red X and label",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.5,
+     "what": "blue card with two figures",
+     "conf": "seen"
+    },
+    {
+     "at_s": 8.75,
+     "what": "tick and foot line",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_64.0s_sh-tall-card-pair.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 54.75
+    }
+   ]
+  },
+  {
+   "id": "sh-tick-pill",
+   "name": "Verdict pill with tick",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-tick-pill",
+   "desc": "Outlined teal pill types a short verdict and ends with a tick",
+   "layout": "Centred strip under the diagram, above the red/teal takeaway line",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "pill wipes in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "text types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "tick lands",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_67.0s_sh-tick-pill.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 52.0
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 65.25
+    }
+   ]
+  },
+  {
+   "id": "sh-coin-compare",
+   "name": "Coin stack comparison",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-coin-compare",
+   "desc": "Small bill card with one coin, a less-than sign, then a bigger card with tall coin stacks",
+   "layout": "Two cards side by side with a sign between",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "YOUR BILL card with one coin",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "sign and coin stacks appear",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "INCOME PRODUCED card draws and label types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_74.0s_sh-coin-compare.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 71.25
+    }
+   ]
+  },
+  {
+   "id": "sh-ranked-report",
+   "name": "Report card that fills with ranked rows",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "sh-ranked-report",
+   "desc": "Document card with a header band, a weekday calendar chip, arrow to the owner figure, then numbered rows fill in teal, blue and orange",
+   "layout": "Document left, chip top right, figure right",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "arrow to OWNER",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "EVERY MONDAY chip",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.75,
+     "what": "row 1",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.5,
+     "what": "row 2",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.5,
+     "what": "row 3",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_85.5s_sh-ranked-report.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 79.75
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 81.5
+    }
+   ]
+  },
+  {
+   "id": "sh-year-chain",
+   "name": "Year chain with ticks",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 1.5,
+   "ui_id": "sh-year-chain",
+   "desc": "Wide teal card with a headline and a chain YR 1, YR 2, YR 3+, each ticked in turn with arrows between",
+   "layout": "Full-width card under the diagram",
+   "fonts": "hand-drawn marker capitals (closest match, inferred)",
+   "colours": {
+    "bg": "#f2f1ef",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card wipes in with mascot",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "headline types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "years tick one by one",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_MOhOTv1oG6o_99.25s_sh-year-chain.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 97.25
+    }
+   ]
+  },
+  {
+   "id": "sh-doodle-template",
+   "name": "Doodle explainer frame",
+   "cat": "Layout",
+   "type": "static",
+   "desc": "Off-white paper, fixed two-line marker title, framed speaker box top right with handle and role, podcast name and three platform icons at bottom",
+   "refs": [
+    "sh_sQtye43eyTs_0.5s_sh-doodle-template.jpg",
+    "sh_XJZS1CBMNjE_9.0s_sh-doodle-template.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 0.0
+    },
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 0.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 0.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 81.0
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 0.0
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 0.0
+    },
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-typed-highlight",
+   "name": "Typed words with highlighter swipe",
+   "cat": "Caption",
+   "type": "motion",
+   "desc": "Capital marker words type letter by letter left of speaker box; yellow swipe leads the key phrase, red for the contrasted word",
+   "refs": [
+    "sh_sQtye43eyTs_9.75s_sh-typed-highlight.jpg",
+    "sh_XJZS1CBMNjE_3.25s_sh-typed-highlight.jpg",
+    "sh_XJZS1CBMNjE_15.75s_sh-typed-highlight.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 0.75
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 6.5
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 9.75
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 17.25
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 61.5
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 66.25
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 71.5
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 5.75
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 9.0
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 18.25
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 20.0
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 22.5
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 30.25
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 43.5
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 44.5
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 51.75
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 58.25
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 66.75
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 69.25
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 80.0
+    },
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 2.5
+    },
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 15.75
+    },
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 41.25
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 3.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 21.25
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 27.75
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 52.75
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 63.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 80.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 93.25
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 100.75
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 122.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 128.75
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 143.75
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 4.0
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 15.0
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 69.25
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 82.25
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 97.75
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 1.25
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 23.5
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 41.25
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 45.25
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 52.75
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 70.0
+    },
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 0.5
+    },
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 6.75
+    },
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 18.0
+    }
+   ]
+  },
+  {
+   "id": "sh-url-search-dock",
+   "name": "Search bar types URL then docks",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Search bar types a URL, then shrinks into the address bar of a browser window",
+   "refs": [
+    "sh_sQtye43eyTs_2.25s_sh-url-search-dock.jpg",
+    "sh_sQtye43eyTs_4.5s_sh-url-search-dock.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 1.75
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 4.25
+    }
+   ]
+  },
+  {
+   "id": "sh-check-badge-pop",
+   "name": "Check badges popping down",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Round check badges pop onto items one after another",
+   "refs": [
+    "sh_sQtye43eyTs_17.5s_sh-check-badge-pop.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 5.0
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 6.25
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 16.75
+    }
+   ]
+  },
+  {
+   "id": "sh-money-drop",
+   "name": "Banknotes and coins drop",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Banknotes fall into the scene, coins pile on top",
+   "refs": [
+    "sh_sQtye43eyTs_10.5s_sh-money-drop.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 8.0
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 9.5
+    }
+   ]
+  },
+  {
+   "id": "sh-page-push",
+   "name": "Page-push slide",
+   "cat": "Transition",
+   "type": "motion",
+   "desc": "Whole drawing slides out sideways while the next slides in; no hard cut",
+   "refs": [
+    "sh_sQtye43eyTs_14.75s_sh-page-push.jpg",
+    "sh_sQtye43eyTs_79.0s_sh-page-push.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 14.75
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 36.5
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 79.0
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 81.0
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 6.25
+    },
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 4.0
+    }
+   ]
+  },
+  {
+   "id": "sh-list-rows-fly",
+   "name": "List rows fly in from side",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Rows of a list enter from the side one by one",
+   "refs": [
+    "sh_sQtye43eyTs_15.75s_sh-list-rows-fly.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 15.0
+    }
+   ]
+  },
+  {
+   "id": "sh-clock-sunrise",
+   "name": "Spinning clock with sunrise",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Clock hands spin while a sun rises, for a daily schedule",
+   "refs": [
+    "sh_sQtye43eyTs_19.25s_sh-clock-sunrise.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 18.0
+    }
+   ]
+  },
+  {
+   "id": "sh-magnifier-sweep",
+   "name": "Magnifier sweep and zoom-through",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Magnifier sweeps over rows, then grows so the view passes through it to a globe",
+   "refs": [
+    "sh_sQtye43eyTs_21.0s_sh-magnifier-sweep.jpg",
+    "sh_sQtye43eyTs_22.5s_sh-magnifier-sweep.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 18.75
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 22.25
+    }
+   ]
+  },
+  {
+   "id": "sh-speech-tag",
+   "name": "Name tag on mascot",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Small name tag with tail pops beside the round mascot",
+   "refs": [
+    "sh_sQtye43eyTs_86.0s_sh-speech-tag.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 20.0
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 85.5
+    }
+   ]
+  },
+  {
+   "id": "sh-source-tab-cards",
+   "name": "Source cards collapse into tabs",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Source cards fly in from top right; the older card shrinks behind and collapses into a tab row",
+   "refs": [
+    "sh_sQtye43eyTs_25.25s_sh-source-tab-cards.jpg",
+    "sh_sQtye43eyTs_28.5s_sh-source-tab-cards.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 23.75
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 27.75
+    }
+   ]
+  },
+  {
+   "id": "sh-magnifier-wipe",
+   "name": "Magnifier circle wipe",
+   "cat": "Transition",
+   "type": "motion",
+   "desc": "Magnifier lens grows into a circle that reveals the next scene",
+   "refs": [
+    "sh_sQtye43eyTs_30.0s_sh-magnifier-wipe.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 30.0
+    }
+   ]
+  },
+  {
+   "id": "sh-upload-ring",
+   "name": "Circular upload ring",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Ring fills clockwise while the card rises",
+   "refs": [
+    "sh_sQtye43eyTs_38.75s_sh-upload-ring.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 37.5
+    }
+   ]
+  },
+  {
+   "id": "sh-focus-isolate",
+   "name": "Focus isolate by fading others",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Everything else fades and one item stays, then is zoomed",
+   "refs": [
+    "sh_sQtye43eyTs_43.25s_sh-focus-isolate.jpg",
+    "sh_sQtye43eyTs_60.0s_sh-focus-isolate.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 42.75
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 59.5
+    }
+   ]
+  },
+  {
+   "id": "sh-card-grid",
+   "name": "Zoom out into card grid",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "One card zooms out into a growing three by three grid",
+   "refs": [
+    "sh_sQtye43eyTs_45.5s_sh-card-grid.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 43.75
+    }
+   ]
+  },
+  {
+   "id": "sh-count-circle-sticky",
+   "name": "Big count chip with red circle and sticky note",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Large number chip circled by hand in red, yellow sticky with new-today count",
+   "refs": [
+    "sh_sQtye43eyTs_47.75s_sh-count-circle-sticky.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 46.75
+    }
+   ]
+  },
+  {
+   "id": "sh-card-stack",
+   "name": "Screenshot shrinks into card stack",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Screenshot shrinks onto a stack of cards",
+   "refs": [
+    "sh_sQtye43eyTs_49.5s_sh-card-stack.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 48.5
+    }
+   ]
+  },
+  {
+   "id": "sh-labelled-arrows-stack",
+   "name": "Two labelled arrows to the stack",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Two characters with short labels draw arrows to one card stack, then it is circled red",
+   "refs": [
+    "sh_sQtye43eyTs_52.5s_sh-labelled-arrows-stack.jpg",
+    "sh_sQtye43eyTs_53.5s_sh-labelled-arrows-stack.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 50.5
+    }
+   ]
+  },
+  {
+   "id": "sh-envelope-handover",
+   "name": "Card becomes envelope handover",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Card lifts from the stack into an envelope that the mascot hands to a stick figure under a masthead",
+   "refs": [
+    "sh_sQtye43eyTs_57.5s_sh-envelope-handover.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 55.0
+    }
+   ]
+  },
+  {
+   "id": "sh-audience-ring",
+   "name": "Audience ring around envelope",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Small subscriber avatars pop around an envelope with dashed links, later shrinking to dots",
+   "refs": [
+    "sh_sQtye43eyTs_63.0s_sh-audience-ring.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 60.5
+    }
+   ]
+  },
+  {
+   "id": "sh-ring-delivery",
+   "name": "Mascot delivery ring with clock",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Mascot holds an envelope under a running clock; arrows send envelopes to four avatars",
+   "refs": [
+    "sh_sQtye43eyTs_66.0s_sh-ring-delivery.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 65.0
+    }
+   ]
+  },
+  {
+   "id": "sh-ad-space-slot",
+   "name": "Ad slot filled by advertiser",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Coins stack by a browser card with a dashed ad space; an advertiser figure flips a coin and an orange ad banner slides into the slot",
+   "refs": [
+    "sh_sQtye43eyTs_71.5s_sh-ad-space-slot.jpg",
+    "sh_sQtye43eyTs_74.0s_sh-ad-space-slot.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 68.25
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 70.0
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 72.5
+    }
+   ]
+  },
+  {
+   "id": "sh-social-profile-phones",
+   "name": "Social profile phone cards",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Profile phone cards with follow and subscribe buttons grow from icons, cursor clicks, small avatars gather below",
+   "refs": [
+    "sh_sQtye43eyTs_77.0s_sh-social-profile-phones.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 75.25
+    },
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 76.5
+    }
+   ]
+  },
+  {
+   "id": "sh-clock-to-coin",
+   "name": "Clock shrinks into coin burst",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Clock shrinks and becomes a dollar coin with burst lines; platform icons scatter off",
+   "refs": [
+    "sh_sQtye43eyTs_83.5s_sh-clock-to-coin.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "sQtye43eyTs",
+     "at_s": 82.5
+    }
+   ]
+  },
+  {
+   "id": "sh-expert-header-facebox",
+   "name": "Fixed headline with expert face box",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-expert-header-facebox",
+   "desc": "Persistent two-line headline with a red expert label and one highlighted word; small speaker video box with handle and title; podcast name and platform icons at the foot. Drawings change around it.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Header, face box and footer stay while the centre changes",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_1.0s_sh-expert-header-facebox.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-hook-feel-behind",
+   "name": "Feel behind? You are ahead hook",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-hook-feel-behind",
+   "desc": "Question headline answered in the same title, payoff word highlighted, over an anxious character and a piling stack of news; flips to relief.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Headline on from first frame",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.5,
+     "what": "Character turns happy, pile clears",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_3.0s_sh-hook-feel-behind.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-weekly-badge-pile",
+   "name": "Weekly badge pile-up",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-weekly-badge-pile",
+   "desc": "Calendar week counter while notification chips with red alert dots stack up.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Three chips",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "New chip about every 0.75 s",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.25,
+     "what": "Pile collapses to a few chips",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_2.5s_sh-weekly-badge-pile.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-app-windows-killed",
+   "name": "Mini app windows typed then crossed out",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-app-windows-killed",
+   "desc": "Small app windows fill with typed sample text by a moving cursor, later greyed, struck through and marked with a red X.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Windows slide in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "Cursor types in each",
+     "conf": "seen"
+    },
+    {
+     "at_s": 7.5,
+     "what": "Strike and red X",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_7.0s_sh-app-windows-killed.jpg",
+    "sh_0uwWzdWdaWg_13.0s_sh-app-windows-killed.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 4.75
+    }
+   ]
+  },
+  {
+   "id": "sh-logo-row",
+   "name": "Logo row with category label",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-logo-row",
+   "desc": "Product logos pop in one by one with names, then a typed category label underneath.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "First logo",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "Second logo",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3,
+     "what": "Third logo, label types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_18.5s_sh-logo-row.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 14.0
+    }
+   ]
+  },
+  {
+   "id": "sh-sketch-to-app",
+   "name": "Wireframe sketch becomes real app",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-sketch-to-app",
+   "desc": "A card wireframe is drawn line by line, an arrow draws, and a finished phone screen appears beside it.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Sketch draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.5,
+     "what": "Arrow",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5,
+     "what": "Phone screen appears",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_20.75s_sh-sketch-to-app.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 14.25
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 44.25
+    }
+   ]
+  },
+  {
+   "id": "sh-code-lines",
+   "name": "Code window filling with coloured lines",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-code-lines",
+   "desc": "Window with coloured bars drawing in one after another beside the phone, cursor following.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Lines draw over about 2 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_23.0s_sh-code-lines.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 21.75
+    }
+   ]
+  },
+  {
+   "id": "sh-cursor-trail",
+   "name": "Branded cursor flies with trail",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-cursor-trail",
+   "desc": "A product cursor leaves a drawn path toward the phone and stays on screen while the rest of the scene is replaced.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Cursor and trail draw",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.25,
+     "what": "Scene clears, cursor stays into next scene",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_26.25s_sh-cursor-trail.jpg",
+    "sh_0uwWzdWdaWg_27.75s_sh-cursor-trail.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 24.5
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 27.75
+    }
+   ]
+  },
+  {
+   "id": "sh-prompt-retry-pile",
+   "name": "Prompt box with crumpled paper pile",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-prompt-retry-pile",
+   "desc": "Prompt box types and sends again and again; each try drops a crumpled paper ball; the character looks anxious.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Box slides in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "Typing",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3,
+     "what": "Send, ball drops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 8,
+     "what": "Three balls",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_41.0s_sh-prompt-retry-pile.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 28.0
+    }
+   ]
+  },
+  {
+   "id": "sh-thought-bubble-voice",
+   "name": "Speech bubble with typed line",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-thought-bubble-voice",
+   "desc": "Tinted speech bubble appears, then the quote types inside it; pink for worry, blue for a spoken command.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Empty bubble",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "Text types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_41.5s_sh-thought-bubble-voice.jpg",
+    "sh_0uwWzdWdaWg_53.75s_sh-thought-bubble-voice.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 38.75
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 51.5
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 72.5
+    }
+   ]
+  },
+  {
+   "id": "sh-keyword-burst",
+   "name": "Red keyword with burst ticks",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-keyword-burst",
+   "desc": "Single large red keyword with small tick marks on both sides.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Word types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Ticks appear",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_38.0s_sh-keyword-burst.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 37.0
+    }
+   ]
+  },
+  {
+   "id": "sh-live-toggle",
+   "name": "Live language toggle on phone",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-live-toggle",
+   "desc": "Toggle switches, button text changes, and a small from-to label with arrow confirms it.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Toggle and button text change",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "From label",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "To label",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_59.0s_sh-live-toggle.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 56.0
+    }
+   ]
+  },
+  {
+   "id": "sh-circle-annotation",
+   "name": "Red hand-drawn circle on a problem",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-circle-annotation",
+   "desc": "Red ellipse with tick marks drawn around the truncated button.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Ellipse draws",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_62.0s_sh-circle-annotation.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 61.25
+    },
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 71.0
+    }
+   ]
+  },
+  {
+   "id": "sh-before-after-check",
+   "name": "Before and after window with check",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-before-after-check",
+   "desc": "Two labelled buttons stacked, arrow between, green check pops on.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "First row",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "Second row",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.5,
+     "what": "Arrow",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3,
+     "what": "Check",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_67.25s_sh-before-after-check.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 64.0
+    }
+   ]
+  },
+  {
+   "id": "sh-command-resize",
+   "name": "Command bubble then element stretches",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-command-resize",
+   "desc": "Typed request, then a larger copy of the button grows wide enough for the full label, with outward arrows.",
+   "layout": "Vertical frame on off-white paper",
+   "fonts": "Hand-drawn all caps (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0ea",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Request types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "Arrows",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3,
+     "what": "Button widens, full label",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_0uwWzdWdaWg_75.5s_sh-command-resize.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 72.5
+    }
+   ]
+  },
+  {
+   "id": "sh-red-takeaway",
+   "name": "Red takeaway line",
+   "cat": "Caption",
+   "type": "motion",
+   "desc": "One red line types above the footer",
+   "refs": [
+    "sh_XJZS1CBMNjE_8.75s_sh-red-takeaway.jpg",
+    "sh_XJZS1CBMNjE_19.75s_sh-red-takeaway.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "0uwWzdWdaWg",
+     "at_s": 12.5
+    },
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 5.25
+    },
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 18.25
+    },
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 72.5
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 9.75
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 22.25
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 58.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 86.5
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 97.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 117.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 152.5
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 4.0
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 65.5
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 75.75
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 83.5
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 99.0
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 17.25
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 31.5
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 43.0
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 51.0
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 64.75
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 71.75
+    }
+   ]
+  },
+  {
+   "id": "sh-hook-corrective",
+   "name": "Corrective advice hook",
+   "cat": "Hook",
+   "type": "motion",
+   "desc": "Title already up, then ASK ... QUESTIONS > PROMPTS types in beside the speaker while cards build",
+   "refs": [
+    "sh_XJZS1CBMNjE_1.25s_sh-hook-corrective.jpg",
+    "sh_XJZS1CBMNjE_4.5s_sh-hook-corrective.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 0.0
+    }
+   ],
+   "layout": "Typed lines left of speaker box, cards underneath",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 5,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "title and speaker already on screen",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "first word types, model card draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.5,
+     "what": "QUESTIONS types large",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4,
+     "what": "PROMPTS types in red",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-winner-crossed",
+   "name": "Winner card vs crossed card",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Green card, greater-than or arrow, red card struck with an X",
+   "refs": [
+    "sh_XJZS1CBMNjE_4.75s_sh-winner-crossed.jpg",
+    "sh_XJZS1CBMNjE_50.5s_sh-winner-crossed.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 3.5
+    },
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 49.25
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 45.0
+    },
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 9.0
+    }
+   ],
+   "layout": "Two cards side by side under the typed lines",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 3,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "first card up",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "sign or arrow",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "second card types, then struck with a red X",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-branch-cards",
+   "name": "Arrows to three small cards",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Arrows draw from a parent card, small icon cards pop one at a time",
+   "refs": [
+    "sh_XJZS1CBMNjE_10.0s_sh-branch-cards.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 6.0
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 88.25
+    },
+    {
+     "video": "MOhOTv1oG6o",
+     "at_s": 92.5
+    }
+   ],
+   "layout": "Three small cards in a row under a parent card",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 4,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "arrow draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "card pops, label types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "second card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.5,
+     "what": "third card",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-stickman-analogy",
+   "name": "Stick figure analogy scene",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Court line, small figure with question mark or megaphone, crowned figure in jersey 23 with ball",
+   "refs": [
+    "sh_XJZS1CBMNjE_15.75s_sh-stickman-analogy.jpg",
+    "sh_XJZS1CBMNjE_18.25s_sh-stickman-analogy.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 11.5
+    }
+   ],
+   "layout": "Court line across lower half, small figure left, crowned figure right",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 5,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "court line draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "small figure with question mark",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.25,
+     "what": "crowned figure with ball appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.75,
+     "what": "question mark swaps to megaphone",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-struck-bubbles",
+   "name": "Struck-through command bubbles",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Red quote bubbles type, then get struck and marked with a cross",
+   "refs": [
+    "sh_XJZS1CBMNjE_22.25s_sh-struck-bubbles.jpg",
+    "sh_XJZS1CBMNjE_23.25s_sh-struck-bubbles.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 21.0
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 122.75
+    }
+   ],
+   "layout": "Red quote bubbles stacked above the figures",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 2.5,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "bubble draws, quote types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "struck through, X added",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "second bubble",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-numbered-questions",
+   "name": "Numbered question stack",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Four green numbered bars type in one at a time beside the figure",
+   "refs": [
+    "sh_XJZS1CBMNjE_30.0s_sh-numbered-questions.jpg",
+    "sh_XJZS1CBMNjE_33.25s_sh-numbered-questions.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 27.0
+    }
+   ],
+   "layout": "Four green bars stacked right of the figures",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 7,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "bar 1 types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "bar 2",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.75,
+     "what": "bar 3",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.75,
+     "what": "bar 4 with sparkle",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-seesaw",
+   "name": "Seesaw weighing two words",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Balance tips so the green word outweighs the red one",
+   "refs": [
+    "sh_XJZS1CBMNjE_37.5s_sh-seesaw.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 35.25
+    },
+    {
+     "video": "bjdJ51vWMR0",
+     "at_s": 130.0
+    }
+   ],
+   "layout": "Small beam on a triangle under the stack",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 3,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "level beam with two tags",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "tips so green side is down",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-crown-bars",
+   "name": "Bar ranking with crown",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Grey bars rise in turn, tall green bar last with crown and yellow tag",
+   "refs": [
+    "sh_XJZS1CBMNjE_48.0s_sh-crown-bars.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 43.75
+    }
+   ],
+   "layout": "Four bars on one baseline, tallest green on the right",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 4,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "baseline draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "grey bars rise in turn",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.25,
+     "what": "green bar rises, label types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.5,
+     "what": "crown and yellow tag",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-question-cards",
+   "name": "Question cards under an illustration",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Drawn controller and game engine panel, then wide green question cards with a yellow badge",
+   "refs": [
+    "sh_XJZS1CBMNjE_57.5s_sh-question-cards.jpg",
+    "sh_XJZS1CBMNjE_60.0s_sh-question-cards.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 53.75
+    }
+   ],
+   "layout": "Two drawings on top, two wide green cards below",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 6,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "controller then engine panel",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "card 1 types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.5,
+     "what": "yellow badge",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.25,
+     "what": "card 2 types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-command-to-question",
+   "name": "Command struck, question below",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Red command box is struck, arrow drops to a larger green question box",
+   "refs": [
+    "sh_XJZS1CBMNjE_71.75s_sh-command-to-question.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 63.0
+    }
+   ],
+   "layout": "Red box over green box joined by a down arrow",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 4,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "red command box types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "struck",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2,
+     "what": "arrow drops, green question box types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-year-slider",
+   "name": "Time-horizon slider",
+   "cat": "Overlay",
+   "type": "motion",
+   "desc": "Yellow panel with slider track; 10 YEARS FROM NOW types on",
+   "refs": [
+    "sh_XJZS1CBMNjE_73.75s_sh-year-slider.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XJZS1CBMNjE",
+     "at_s": 72.75
+    }
+   ],
+   "layout": "Yellow panel inside the question card, label over a thin track",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f0f0f0",
+    "ink": "#202020",
+    "red": "#c0392b",
+    "highlight": "#ffd23c",
+    "green": "#b8d8c8",
+    "blue": "#cfe3f3"
+   },
+   "dur": 3,
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "panel draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "10 YEARS FROM NOW types over the track",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen"
+  },
+  {
+   "id": "sh-hook-random-dm",
+   "name": "Random DM story hook",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-hook-random-dm",
+   "desc": "Story opener: typed A RANDOM DM, a new-message card, then the sender as a small avatar card",
+   "layout": "Text left of speaker box, notification card under it, avatar card below",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#f0f0ee",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0.25,
+     "what": "caption types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "message card appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "avatar card pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "yellow swipe on McDonald's worker",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_1.5s_sh-hook-random-dm.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-notify-card",
+   "name": "New message notification card",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-notify-card",
+   "desc": "Pale blue pill with envelope icon and red dot; headline then a smaller second line type in",
+   "layout": "Small wide card left of speaker box",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#dceaf5",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "headline types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "second line types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_3.0s_sh-notify-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 0.5
+    }
+   ]
+  },
+  {
+   "id": "sh-story-chain",
+   "name": "Arrow-linked story cards",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 10,
+   "ui_id": "sh-story-chain",
+   "desc": "Avatar card, arrow, then a card where a money bag, arrow and house build; each gets a red label bar",
+   "layout": "Two square cards side by side joined by an arrow",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#f0f0ee",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "first card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.75,
+     "what": "red label types on first card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 6.25,
+     "what": "arrow and second card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 7.0,
+     "what": "money bag pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 9.0,
+     "what": "house pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 9.75,
+     "what": "second label types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_11.0s_sh-story-chain.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 1.0
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 7.25
+    }
+   ]
+  },
+  {
+   "id": "sh-summary-card",
+   "name": "Wide summary card",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-summary-card",
+   "desc": "Tinted wide card recapping the scene: small tag, bold line with yellow swipe, small sub-line",
+   "layout": "Full-width card under the scene cards, above the red takeaway",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#f6eedd",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card grows from small to full",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "text shown",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_17.0s_sh-summary-card.jpg",
+    "sh_ZithiWI0IbM_42.75s_sh-summary-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 16.5
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 42.25
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 50.5
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 64.0
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 71.0
+    }
+   ]
+  },
+  {
+   "id": "sh-board-swipe-carry",
+   "name": "Board swipe with a carried object",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 0.75,
+   "ui_id": "sh-board-swipe-carry",
+   "desc": "Old scene cards slide off (left, up or right) while one small object from it flies over into the next scene; title, speaker and footer stay",
+   "layout": "Only the lower board moves",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#f0f0ee",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "cards slide off, one object detaches",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "board empty, new caption types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_21.0s_sh-board-swipe-carry.jpg",
+    "sh_ZithiWI0IbM_44.25s_sh-board-swipe-carry.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 21.0
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 32.25
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 44.25
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 51.75
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 66.25
+    }
+   ]
+  },
+  {
+   "id": "sh-option-vs",
+   "name": "Option 1 vs Option 2 cards",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 9,
+   "ui_id": "sh-option-vs",
+   "desc": "Source pill splits by two arrows into a red option card and a blue option card with a yellow VS coin between",
+   "layout": "Pill on top, two tall cards below",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#f6dcdc",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "red arrow and option 1",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.0,
+     "what": "VS coin",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.75,
+     "what": "blue arrow and option 2",
+     "conf": "seen"
+    },
+    {
+     "at_s": 7.75,
+     "what": "blue label and bar",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_31.25s_sh-option-vs.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 23.0
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 28.25
+    }
+   ]
+  },
+  {
+   "id": "sh-app-window",
+   "name": "Mini app window card",
+   "cat": "Overlay",
+   "type": "static",
+   "dur": 3,
+   "ui_id": "sh-app-window",
+   "desc": "Tiny browser window with dot bar, app name and a coloured status pill, placed inside a card with a dark tag under it",
+   "layout": "Inside a square tinted card",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#dcebe2",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "window pops into card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "dark tag types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_37.5s_sh-app-window.jpg",
+    "sh_ei66ioxvD6s_14s_sh-app-window.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 29.25
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 36.0
+    },
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 12.25
+    },
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 23.25
+    }
+   ]
+  },
+  {
+   "id": "sh-price-block",
+   "name": "Big price block",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-price-block",
+   "desc": "Dark green block with a large price and small yellow period line, typed on inside a cream card, then a white note below",
+   "layout": "Right card of a pair",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#fbf0d2",
+    "ink": "#14482c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "cream card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "price types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.5,
+     "what": "note types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_42.75s_sh-price-block.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 39.75
+    }
+   ]
+  },
+  {
+   "id": "sh-warning-card",
+   "name": "Disclaimer warning card",
+   "cat": "Overlay",
+   "type": "static",
+   "dur": 3,
+   "ui_id": "sh-warning-card",
+   "desc": "Orange-tinted pill with a round ! icon, bold warning and small sub-line",
+   "layout": "Left of speaker box",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#fde9d0",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card appears",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_46.0s_sh-warning-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 45.0
+    }
+   ]
+  },
+  {
+   "id": "sh-uneven-compare",
+   "name": "Big card vs narrow card",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "sh-uneven-compare",
+   "desc": "Wide red risk card next to a narrow green low-cost card; red bar types on the big one",
+   "layout": "Two cards, about 2 to 1 width",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#f6dcdc",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "narrow card already there",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.5,
+     "what": "wide card draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.0,
+     "what": "house pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.5,
+     "what": "red bar types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_49.0s_sh-uneven-compare.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 44.5
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 47.5
+    }
+   ]
+  },
+  {
+   "id": "sh-lock-belief",
+   "name": "Belief card with padlock",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-lock-belief",
+   "desc": "Green card headed WIRED TO THINK: house pops, padlock hangs on it, dark quote bar types",
+   "layout": "Single square card lower left",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#dcebe2",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "house pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "padlock and quote bar",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_55.25s_sh-lock-belief.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 53.75
+    }
+   ]
+  },
+  {
+   "id": "sh-source-quote-cards",
+   "name": "Source-badged quote cards",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 6,
+   "ui_id": "sh-source-quote-cards",
+   "desc": "Small cards each with a source logo badge (X, Anthropic) and a quoted headline on a red or black bar, stacking downward",
+   "layout": "Column to the right of the belief card",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#f6dcdc",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "first card draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "quote types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.0,
+     "what": "second card",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_63.5s_sh-source-quote-cards.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 58.75
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 62.75
+    }
+   ]
+  },
+  {
+   "id": "sh-multiply-apps",
+   "name": "One house vs a grid of tiny apps",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-multiply-apps",
+   "desc": "Greyed rental card, arrow, then a wide card filling with small app windows one by one and a price bar",
+   "layout": "Narrow card left, wide card right",
+   "fonts": "Hand-drawn marker capitals (closest match: Patrick Hand), inferred",
+   "colours": {
+    "bg": "#dcebe2",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "grey rental card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "arrow and wide card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.0,
+     "what": "app windows pop one by one",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.25,
+     "what": "price bar types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ZithiWI0IbM_71.25s_sh-multiply-apps.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 67.5
+    },
+    {
+     "video": "ZithiWI0IbM",
+     "at_s": 69.0
+    }
+   ]
+  },
+  {
+   "id": "sh-stacked-screens-scroll",
+   "name": "Three stacked screens scrolling",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-stacked-screens-scroll",
+   "desc": "Three rounded dark site screenshots stacked on cream, content scrolling, slow zoom out",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Screens scroll and shrink over about 1.5 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_0.5s_sh-stacked-screens-scroll.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-app-wall-zoomout",
+   "name": "Wall of app screens zoom out",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-app-wall-zoomout",
+   "desc": "Many phone and dashboard screenshots with soft shadows fill the frame as the camera pulls back",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Screens fly in from the edges at 1.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_2.25s_sh-app-wall-zoomout.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 1.75
+    }
+   ]
+  },
+  {
+   "id": "sh-node-pipeline",
+   "name": "Icon tile pipeline",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-node-pipeline",
+   "desc": "Green rounded tiles with icon and italic teal label joined by dotted lines, one step per tile",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Tiles appear one at a time, dotted lines join them",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_4.0s_sh-node-pipeline.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 3.5
+    }
+   ]
+  },
+  {
+   "id": "sh-tile-zoom-wipe",
+   "name": "Zoom into tile wipe",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-tile-zoom-wipe",
+   "desc": "Camera pushes into one tile until its green fills the frame and becomes the next background",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Push in of about 0.25 to 0.5 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_5.75s_sh-tile-zoom-wipe.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 5.75
+    }
+   ]
+  },
+  {
+   "id": "sh-prompt-typing-card",
+   "name": "Prompt card typing",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-prompt-typing-card",
+   "desc": "Rounded input card rises on a flat background and the prompt types in, key words in italic",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#1e3325",
+    "ink": "#f2efea"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Card slides up, text types; light and dark variants (dark at 14.75 s)",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_7.25s_sh-prompt-typing-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 6.75
+    },
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 14.75
+    },
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 45.75
+    }
+   ]
+  },
+  {
+   "id": "sh-highlighter-swipe",
+   "name": "Push in with slanted highlight bar",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-highlighter-swipe",
+   "desc": "Camera jumps close on the sent prompt and a slanted teal bar sweeps behind the italic words",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#1e3325",
+    "ink": "#f2efea"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Bar wipes left to right from 9.1 to 9.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_9.6s_sh-highlighter-swipe.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 9.1
+    }
+   ]
+  },
+  {
+   "id": "sh-record-demo-checklist",
+   "name": "App demo with ticking checklist",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-record-demo-checklist",
+   "desc": "Phone mock in the centre with cursor press and live waveform, two checkboxes underneath tick in turn",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#1e3325",
+    "ink": "#f2efea"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Button turns red at 11.5 s, ticks at 12.0 and 12.5 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_11.75s_sh-record-demo-checklist.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 11.25
+    }
+   ]
+  },
+  {
+   "id": "sh-stair-serif-caption",
+   "name": "Stair step serif caption",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-stair-serif-caption",
+   "desc": "Serif words step down and right one at a time, one key word large in teal, last word italic",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "One word about every 0.25 s, leaves with a vertical blur",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_14.0s_sh-stair-serif-caption.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 13.5
+    },
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 26.5
+    },
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 34.75
+    },
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 36.25
+    },
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 0.25
+    },
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 39.0
+    },
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 48.0
+    }
+   ]
+  },
+  {
+   "id": "sh-burst-answer-scroll",
+   "name": "Giant faded logo behind scrolling answer",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-burst-answer-scroll",
+   "desc": "Brand burst grows huge and pale behind the prompt while the written answer scrolls up",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Burst grows at 17.75 s, text scrolls 19.0 to 19.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_18.5s_sh-burst-answer-scroll.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 18.0
+    }
+   ]
+  },
+  {
+   "id": "sh-app-icon-tiles",
+   "name": "App icon tiles choose one",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-app-icon-tiles",
+   "desc": "Two large app tiles stacked, one is dropped and the chosen one stays with its name under it",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Second tile leaves at about 20.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_20.5s_sh-app-icon-tiles.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 20.0
+    }
+   ]
+  },
+  {
+   "id": "sh-image-grid-picks",
+   "name": "Image grid with green tinted picks",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-image-grid-picks",
+   "desc": "Search page grid of reference images; picked ones turn green one by one, the rest fade and picks fly up",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Picks tint 22.75 to 23.75 s, others fade at 24.0 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_22.0s_sh-image-grid-picks.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 21.5
+    }
+   ]
+  },
+  {
+   "id": "sh-pixel-logo-assemble",
+   "name": "Pixel blocks build a logo",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-pixel-logo-assemble",
+   "desc": "Falling image strips break into square blocks that settle into the next tool logo",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Blocks settle from 25.5 to 26.25 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_25.5s_sh-pixel-logo-assemble.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 25.5
+    }
+   ]
+  },
+  {
+   "id": "sh-model-dropdown-pick",
+   "name": "Model dropdown pick",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-model-dropdown-pick",
+   "desc": "Small green MODELS menu drops three options, one lights teal and the others vanish",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Options appear 27.75 s, pick at 28.25 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_28.25s_sh-model-dropdown-pick.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 27.75
+    },
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 39.0
+    }
+   ]
+  },
+  {
+   "id": "sh-node-canvas-generate",
+   "name": "Node canvas prompt to output",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-node-canvas-generate",
+   "desc": "Prompt card, file card and output card joined by dotted lines; output fills in and the camera pans along",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Type, then output reveals by a vertical wipe; pans between steps",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_29.75s_sh-node-canvas-generate.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 29.25
+    }
+   ]
+  },
+  {
+   "id": "sh-ui-kit-callouts",
+   "name": "UI parts linked to source",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-ui-kit-callouts",
+   "desc": "Separate interface pieces float in a column, dotted lines run back to the source card, stair caption on top",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Pieces slide in 34.25 to 34.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_35.0s_sh-ui-kit-callouts.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 34.5
+    }
+   ]
+  },
+  {
+   "id": "sh-icon-grid-missing",
+   "name": "Icon grid with missing logo",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-icon-grid-missing",
+   "desc": "Phone of outline icons with one dark question mark tile standing for the logo, punch in on it",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Phone rises 36.25 s, punch in 37.1 s, out 37.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_37.0s_sh-icon-grid-missing.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 36.5
+    }
+   ]
+  },
+  {
+   "id": "sh-negative-prompt-card",
+   "name": "Negative prompt list highlight",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-negative-prompt-card",
+   "desc": "Prompt card types the request then a list of No lines, each boxed in green highlight",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Types 41.0 to 41.75 s, highlights at 41.75 to 42.25 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_40.5s_sh-negative-prompt-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 40.0
+    }
+   ]
+  },
+  {
+   "id": "sh-generated-output-wipe",
+   "name": "Output card generates result",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-generated-output-wipe",
+   "desc": "Output card under the prompt reveals the generated logo with a band wiping open",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Wipe 42.25 to 42.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_42.25s_sh-generated-output-wipe.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 42.25
+    }
+   ]
+  },
+  {
+   "id": "sh-final-product-hero",
+   "name": "Finished product end card",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-final-product-hero",
+   "desc": "Finished app screen alone and centred, red spark at its top corner, held to the end",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Screen grows in 49.0 to 49.5 s, spark at 49.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cUG0TGwE9-4_50.0s_sh-final-product-hero.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cUG0TGwE9-4",
+     "at_s": 49.5
+    }
+   ]
+  },
+  {
+   "id": "sh-media-player-window",
+   "name": "Speaker inside a retro media player",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-media-player-window",
+   "desc": "Speaker plays inside an old desktop media player window while stair captions build over them",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#8d9196",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Window grows toward the camera 0 to 0.5 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cf6WEZUVbEI_0.5s_sh-media-player-window.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-pixel-glow-title",
+   "name": "Glowing pixel title card",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-pixel-glow-title",
+   "desc": "Dark screen with large orange pixel lettering that glitches in over the speaker",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Glitch in 0.75 to 1.0 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cf6WEZUVbEI_1.25s_sh-pixel-glow-title.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 0.75
+    }
+   ]
+  },
+  {
+   "id": "sh-retro-computer-zoomout",
+   "name": "Pull back to a retro computer",
+   "cat": "Zoom",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-retro-computer-zoomout",
+   "desc": "The screen content is revealed to sit on a vintage computer with keyboard over a teal circle",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Pull back 2.25 to 2.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cf6WEZUVbEI_2.75s_sh-retro-computer-zoomout.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 2.25
+    }
+   ]
+  },
+  {
+   "id": "sh-ad-wall-timer",
+   "name": "Wall of ads with running timer",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-ad-wall-timer",
+   "desc": "Many black and white ad variants fill the frame behind a centre clock box counting up",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Clock counts 8:00 to 30:00 from 3.0 to 4.75 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cf6WEZUVbEI_3.5s_sh-ad-wall-timer.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 3.0
+    }
+   ]
+  },
+  {
+   "id": "sh-lone-serif-word",
+   "name": "Single step word on blank page",
+   "cat": "Caption",
+   "type": "static",
+   "dur": 3,
+   "ui_id": "sh-lone-serif-word",
+   "desc": "One italic serif word alone in the centre of an empty cream frame marks the step",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Held 5.5 to 6.0 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cf6WEZUVbEI_5.75s_sh-lone-serif-word.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 5.5
+    }
+   ]
+  },
+  {
+   "id": "sh-logo-pop-drift",
+   "name": "Logo pops then drifts up",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-logo-pop-drift",
+   "desc": "Large tool logo pops in at centre then drifts to the top as the next diagram draws below",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Pop 6.25 s, drift 6.5 to 7.0 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cf6WEZUVbEI_6.25s_sh-logo-pop-drift.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 6.25
+    }
+   ]
+  },
+  {
+   "id": "sh-brief-engine-flow",
+   "name": "Brief card feeds code engine",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-brief-engine-flow",
+   "desc": "Dark card types the brief and a dotted pin links it down into a code card with gear bar",
+   "layout": "Vertical 9:16 frame",
+   "fonts": "Serif, closest match Georgia",
+   "colours": {
+    "bg": "#e8e4df",
+    "ink": "#1e3325"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Code card draws 6.75 s, brief types 7.75 to 8.5 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_cf6WEZUVbEI_7.75s_sh-brief-engine-flow.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "cf6WEZUVbEI",
+     "at_s": 7.25
+    }
+   ]
+  },
+  {
+   "id": "sh-model-pipe",
+   "name": "App window over model bar",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-model-pipe",
+   "desc": "App window above a blue AI MODEL bar; dashed links, labelled request arrow down, result arrow up",
+   "layout": "Lower half of 9:16 doodle frame",
+   "fonts": "Hand-drawn marker capitals (closest: Caveat)",
+   "colours": {
+    "bg": "#f0f0ec",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Bar rises, labels type, dot travels down, teal arrow returns",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ei66ioxvD6s_21s_sh-model-pipe.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 17.5
+    }
+   ]
+  },
+  {
+   "id": "sh-chat-window",
+   "name": "Drawn chat window",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-chat-window",
+   "desc": "Chat frame: attached image, typed prompt, sent bubble, progress bar",
+   "layout": "Lower half of 9:16 doodle frame",
+   "fonts": "Hand-drawn marker capitals (closest: Caveat)",
+   "colours": {
+    "bg": "#f0f0ec",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Prompt types, sends, progress bar fills",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ei66ioxvD6s_29s_sh-chat-window.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 26.0
+    }
+   ]
+  },
+  {
+   "id": "sh-scan-wipe",
+   "name": "Scan line background removal",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-scan-wipe",
+   "desc": "Vertical line sweeps an image and removes its checker background, then a check badge",
+   "layout": "Lower half of 9:16 doodle frame",
+   "fonts": "Hand-drawn marker capitals (closest: Caveat)",
+   "colours": {
+    "bg": "#f0f0ec",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Line sweeps left to right",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ei66ioxvD6s_31s_sh-scan-wipe.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 30.5
+    }
+   ]
+  },
+  {
+   "id": "sh-verdict-pill",
+   "name": "Struck verdict pill",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-verdict-pill",
+   "desc": "Pink pill with struck scissors icon and a typed verdict under the window",
+   "layout": "Lower half of 9:16 doodle frame",
+   "fonts": "Hand-drawn marker capitals (closest: Caveat)",
+   "colours": {
+    "bg": "#f0f0ec",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Pill appears, text types, underline draws",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ei66ioxvD6s_33.5s_sh-verdict-pill.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 32.5
+    }
+   ]
+  },
+  {
+   "id": "sh-mascot-card",
+   "name": "Mascot pointing with screenshot card",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-mascot-card",
+   "desc": "Black ball mascot with yellow cursor and typed name above a dark web screenshot card",
+   "layout": "Lower half of 9:16 doodle frame",
+   "fonts": "Hand-drawn marker capitals (closest: Caveat)",
+   "colours": {
+    "bg": "#f0f0ec",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Slides in, name types",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ei66ioxvD6s_37.75s_sh-mascot-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 36.75
+    },
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 42.75
+    }
+   ]
+  },
+  {
+   "id": "sh-power-burst",
+   "name": "Starburst power-up",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-power-burst",
+   "desc": "Orange and yellow starburst with lightning behind the subject as it grows",
+   "layout": "Lower half of 9:16 doodle frame",
+   "fonts": "Hand-drawn marker capitals (closest: Caveat)",
+   "colours": {
+    "bg": "#f0f0ec",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Subject scales up, burst pops",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ei66ioxvD6s_40s_sh-power-burst.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 6.75
+    },
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 39.75
+    }
+   ]
+  },
+  {
+   "id": "sh-today-test",
+   "name": "Today vs test side by side",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-today-test",
+   "desc": "Two page thumbnails headed TODAY and TEST, new signup bar inserted in the test one, arrow to it",
+   "layout": "Lower half of 9:16 doodle frame",
+   "fonts": "Hand-drawn marker capitals (closest: Caveat)",
+   "colours": {
+    "bg": "#f0f0ec",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Second card appears, bar drops in, teal arrow draws",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ei66ioxvD6s_45s_sh-today-test.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 42.75
+    }
+   ]
+  },
+  {
+   "id": "sh-converge-cards",
+   "name": "Two sources converge on one site",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-converge-cards",
+   "desc": "SEO and AEO cards with arrows and travelling dots into one destination bar",
+   "layout": "Lower half of 9:16 doodle frame",
+   "fonts": "Hand-drawn marker capitals (closest: Caveat)",
+   "colours": {
+    "bg": "#f0f0ec",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Cards fill, arrows draw, dots travel repeatedly",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_ei66ioxvD6s_50.25s_sh-converge-cards.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "ei66ioxvD6s",
+     "at_s": 47.25
+    }
+   ]
+  },
+  {
+   "id": "sh-biz-idea-card",
+   "name": "Business idea title card",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 6,
+   "ui_id": "sh-biz-idea-card",
+   "desc": "Orange card naming the idea: underlined label BUSINESS IDEA, two-line white name, a box icon on each side.",
+   "layout": "Card about 90% of frame width at chest height over the talking head",
+   "fonts": "Wide heavy sans (label), bold sans (name); closest match",
+   "colours": {
+    "bg": "#f7941d",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0.25,
+     "what": "smears in sideways with motion blur",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.75,
+     "what": "smears out sideways, gone by 6.25",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_WMysexc35qg_1s_biz-idea-card.jpg",
+    "sh_WMysexc35qg_5s_biz-idea-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "WMysexc35qg",
+     "at_s": 1.0
+    },
+    {
+     "video": "WMysexc35qg",
+     "at_s": 5.0
+    }
+   ]
+  },
+  {
+   "id": "sh-orange-box-caption",
+   "name": "Orange box caption",
+   "cat": "Caption",
+   "type": "static",
+   "dur": 3,
+   "ui_id": "sh-orange-box-caption",
+   "desc": "White bold capitals with dark outline, one or two lines, 2 to 5 words, on a translucent orange box.",
+   "layout": "Centred at chest height, about three quarters down",
+   "fonts": "Heavy sans, closest match Inter 800",
+   "colours": {
+    "bg": "#f7941d",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 6.25,
+     "what": "first caption after the title card",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_WMysexc35qg_7.5s_orange-box-caption.jpg",
+    "sh_WMysexc35qg_47.5s_orange-box-caption.jpg",
+    "sh_xOYO3Zk7M98_14.0s_sh-orange-box-caption.jpg",
+    "sh_xOYO3Zk7M98_28.8s_sh-orange-box-caption.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "WMysexc35qg",
+     "at_s": 7.5
+    },
+    {
+     "video": "WMysexc35qg",
+     "at_s": 47.5
+    },
+    {
+     "video": "xOYO3Zk7M98",
+     "at_s": 4.75
+    },
+    {
+     "video": "xOYO3Zk7M98",
+     "at_s": 7.0
+    },
+    {
+     "video": "xOYO3Zk7M98",
+     "at_s": 18.5
+    },
+    {
+     "video": "xOYO3Zk7M98",
+     "at_s": 28.2
+    },
+    {
+     "video": "xOYO3Zk7M98",
+     "at_s": 37.25
+    }
+   ]
+  },
+  {
+   "id": "sh-caption-blur-pop",
+   "name": "Caption blur pop",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 1,
+   "ui_id": "sh-caption-blur-pop",
+   "desc": "Each new caption lands blurred and sharpens within about 0.25 s.",
+   "layout": "Applied to the caption box only",
+   "fonts": "",
+   "colours": {
+    "bg": "#f7941d",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "new caption blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "sharp",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_WMysexc35qg_9.25s_caption-blur-pop.jpg",
+    "sh_WMysexc35qg_42s_caption-blur-pop.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "WMysexc35qg",
+     "at_s": 9.25
+    },
+    {
+     "video": "WMysexc35qg",
+     "at_s": 42.0
+    },
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 8.75
+    },
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 31.95
+    }
+   ]
+  },
+  {
+   "id": "sh-laptop-pixel-decode",
+   "name": "Glowing laptop pixel title hook",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-laptop-pixel-decode",
+   "desc": "Dark green room: a glowing laptop screen fills the frame, the camera pulls back and a pixel-block title decodes on the screen.",
+   "layout": "Laptop centred, title on its screen",
+   "fonts": "Pixel block, closest match monospace bold",
+   "colours": {
+    "bg": "#12201a",
+    "ink": "#cfeee0"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "screen fills frame, pulls back",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "pixel blocks decode into the title by 1.25",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_0.5s_sh-laptop-pixel-decode.jpg",
+    "sh_5G9PAIUs5Pk_1.25s_sh-laptop-pixel-decode.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 0
+    },
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 1.25
+    }
+   ]
+  },
+  {
+   "id": "sh-squares-to-wand",
+   "name": "Squares morph into magic wand",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-squares-to-wand",
+   "desc": "Tumbling translucent squares collapse into a glowing orb, a stick grows under it and spikes burst out, making a wand for the spoken \"magic wand\".",
+   "layout": "Centred on dark green",
+   "fonts": "",
+   "colours": {
+    "bg": "#12201a",
+    "ink": "#cfeee0"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "squares stack and rotate",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "orb and short stick",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "spikes burst out",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_1.75s_sh-squares-to-wand.jpg",
+    "sh_5G9PAIUs5Pk_2.75s_sh-squares-to-wand.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 1.75
+    }
+   ]
+  },
+  {
+   "id": "sh-zoom-into-orb",
+   "name": "Zoom into orb match cut",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 0.75,
+   "ui_id": "sh-zoom-into-orb",
+   "desc": "Camera dives into the glowing orb, a tiny copy of the next terminal card sits inside it, and the cut lands on the card on a cream background.",
+   "layout": "Orb grows to fill the frame, then cut",
+   "fonts": "",
+   "colours": {
+    "bg": "#12201a",
+    "ink": "#cfeee0"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "push into orb, tiny card visible inside",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.3,
+     "what": "cut to cream scene with the card",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_3.45s_sh-zoom-into-orb.jpg",
+    "sh_5G9PAIUs5Pk_3.75s_sh-zoom-into-orb.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 3.25
+    }
+   ]
+  },
+  {
+   "id": "sh-cli-card-punch-type",
+   "name": "Terminal card types prompt then punches in",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-cli-card-punch-type",
+   "desc": "Flat teal terminal card with a pixel title; the prompt types in, the camera pushes in and anchors left as server output appears and a cursor clicks the link.",
+   "layout": "Card centred, after push-in it bleeds off the right edge",
+   "fonts": "Pixel block title; serif prompt; mono output",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#1d2a22"
+   },
+   "animation": [
+    {
+     "at_s": 0.25,
+     "what": "prompt types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "push in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.25,
+     "what": "server output",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.75,
+     "what": "cursor moves to link and clicks",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_4.75s_sh-cli-card-punch-type.jpg",
+    "sh_5G9PAIUs5Pk_6.5s_sh-cli-card-punch-type.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 3.75
+    }
+   ]
+  },
+  {
+   "id": "sh-meme-over-blur",
+   "name": "Meme card over blurred screen",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-meme-over-blur",
+   "desc": "The screen behind blurs and a small titled meme card pops in front, holds, then leaves with a sideways smear.",
+   "layout": "Card centre right, about 55% of frame width",
+   "fonts": "Bold sans on card",
+   "colours": {
+    "bg": "#66a98c",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card pops, background blurs",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "background slides away",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "card smears out",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_7.5s_sh-meme-over-blur.jpg",
+    "sh_5G9PAIUs5Pk_8s_sh-meme-over-blur.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 7
+    }
+   ]
+  },
+  {
+   "id": "sh-step-number-pill",
+   "name": "Step number with typed tool pill",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-step-number-pill",
+   "desc": "A large serif step number over a teal pill in which the tool name types in; the pill then turns fully rounded and moves up.",
+   "layout": "Centred, number above pill",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "number and pill appear",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "name types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "pill rounds and rises",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_11.75s_sh-step-number-pill.jpg",
+    "sh_5G9PAIUs5Pk_13s_sh-step-number-pill.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 10.25
+    }
+   ]
+  },
+  {
+   "id": "sh-context-menu-paste",
+   "name": "Cursor context menu pastes prompt",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-context-menu-paste",
+   "desc": "A cursor opens a dark right-click menu over a terminal window, steps through select all, copy, paste, and the full prompt appears highlighted in the input box.",
+   "layout": "Window under the step pill",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#1d2a22"
+   },
+   "animation": [
+    {
+     "at_s": 0.25,
+     "what": "menu: select all",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "copy",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "paste",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "prompt appears, box flashes red",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_12.5s_sh-context-menu-paste.jpg",
+    "sh_5G9PAIUs5Pk_13.5s_sh-context-menu-paste.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 12.25
+    }
+   ]
+  },
+  {
+   "id": "sh-burst-working-spinner",
+   "name": "Spinning burst working indicator",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-burst-working-spinner",
+   "desc": "The quoted prompt card flies to the top and a teal starburst spins below it with an italic working word typing under it.",
+   "layout": "Prompt card top, burst centre",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#66a98c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "card moves up, burst appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "word types; burst spins with motion blur",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_14.75s_sh-burst-working-spinner.jpg",
+    "sh_5G9PAIUs5Pk_15.25s_sh-burst-working-spinner.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 14.25
+    }
+   ]
+  },
+  {
+   "id": "sh-tabbed-folder-checklist",
+   "name": "Tabbed folder checklist cards",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 5.5,
+   "ui_id": "sh-tabbed-folder-checklist",
+   "desc": "A folder card with a tab lists questions and ticks each box; new folders swing in tilted on top, cream then teal then dark, adding a tab each time.",
+   "layout": "Card centred under the burst",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#1d2a22"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "first card swings in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "boxes tick one by one",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.25,
+     "what": "teal card swings in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.0,
+     "what": "dark card swings in",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_18.5s_sh-tabbed-folder-checklist.jpg",
+    "sh_5G9PAIUs5Pk_21s_sh-tabbed-folder-checklist.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 16.75
+    }
+   ]
+  },
+  {
+   "id": "sh-funnel-stretch-caption",
+   "name": "Funnel shape stretch transition",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-funnel-stretch-caption",
+   "desc": "A teal funnel tapering to the burst logo drops from the top as the old card falls away with vertical blur; a caption sits in it, then the teal floods the frame.",
+   "layout": "Funnel from top edge to lower third",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#e4e0dc"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "funnel drops, old card smears down",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "caption rows rise",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.0,
+     "what": "teal fills the frame",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_23.25s_sh-funnel-stretch-caption.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 22.25
+    }
+   ]
+  },
+  {
+   "id": "sh-red-cross-bad-prompt",
+   "name": "Red cross over the wrong prompt",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-red-cross-bad-prompt",
+   "desc": "A dark terminal window types the bad prompt while a large red cross draws over it.",
+   "layout": "Window centred on teal",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#66a98c",
+    "ink": "#e8654f"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "window scales in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "prompt types",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "red cross draws",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_25.25s_sh-red-cross-bad-prompt.jpg",
+    "sh_5G9PAIUs5Pk_26s_sh-red-cross-bad-prompt.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 24.5
+    }
+   ]
+  },
+  {
+   "id": "sh-bar-breaks-into-tiles",
+   "name": "Input bar breaks into feature tiles",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-bar-breaks-into-tiles",
+   "desc": "The empty input bar breaks off piece by piece; each piece flies up, spins and becomes a lettered feature icon tile with its label.",
+   "layout": "Three tiles in a row above the caption",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#66a98c",
+    "ink": "#1d2a22"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "caption and bar",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "first piece flies, tile a",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "tile b",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "tile c",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_27.25s_sh-bar-breaks-into-tiles.jpg",
+    "sh_5G9PAIUs5Pk_29s_sh-bar-breaks-into-tiles.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 27
+    }
+   ]
+  },
+  {
+   "id": "sh-tile-build-check",
+   "name": "Build and check each tile",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 2.25,
+   "ui_id": "sh-tile-build-check",
+   "desc": "A terminal window sits above the three feature tiles; the active tile lights up and a check badge pops on the window, one feature at a time.",
+   "layout": "Window top, tiles below",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#66a98c",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "tiles move down, window appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "tile a checked",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "tile b",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "tile c",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_30.5s_sh-tile-build-check.jpg",
+    "sh_5G9PAIUs5Pk_31.25s_sh-tile-build-check.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 29.5
+    }
+   ]
+  },
+  {
+   "id": "sh-side-push-smear",
+   "name": "Sideways push with smear",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 0.5,
+   "ui_id": "sh-side-push-smear",
+   "desc": "The whole scene slides out left with motion blur and the cream caption scene follows in.",
+   "layout": "Full frame",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#1d2a22"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "scene moves left, smeared",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "new caption lands blurred then sharp",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_31.75s_sh-side-push-smear.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 31.75
+    }
+   ]
+  },
+  {
+   "id": "sh-slash-command-output",
+   "name": "Slash command chip and typed output",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-slash-command-output",
+   "desc": "A teal chip shows the slash command, moves up, and a light card below types the command output line by line.",
+   "layout": "Chip centred, then card under it",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "chip alone",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "chip rises, card opens",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "lines type",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_34s_sh-slash-command-output.jpg",
+    "sh_5G9PAIUs5Pk_35.75s_sh-slash-command-output.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 33.75
+    }
+   ]
+  },
+  {
+   "id": "sh-mascot-forgets-windows",
+   "name": "Robot mascot forgets windows",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-mascot-forgets-windows",
+   "desc": "A round robot avatar with a serif caption; small windows appear above it and then vanish one by one to show forgetting.",
+   "layout": "Avatar centre, windows above, caption below",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#1d2a22"
+   },
+   "animation": [
+    {
+     "at_s": 0.25,
+     "what": "caption",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "three windows appear",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "windows fade one by one",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_40s_sh-mascot-forgets-windows.jpg",
+    "sh_5G9PAIUs5Pk_40.75s_sh-mascot-forgets-windows.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 39
+    }
+   ]
+  },
+  {
+   "id": "sh-context-meter-knob",
+   "name": "Context meter with mascot knob",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 4.25,
+   "ui_id": "sh-context-meter-knob",
+   "desc": "A capacity bar with the robot as its knob and 200K at the end; a red ring marks the middle, then the knob slides back as a fresh window opens.",
+   "layout": "Bar upper third, caption or window below",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#d9533c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "bar fills to 100K",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "red ring draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.0,
+     "what": "caption with red italic range",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.5,
+     "what": "knob slides back",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_43s_sh-context-meter-knob.jpg",
+    "sh_5G9PAIUs5Pk_45.5s_sh-context-meter-knob.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 41.75
+    }
+   ]
+  },
+  {
+   "id": "sh-file-chips-into-input",
+   "name": "File chips stack then drop into input",
+   "cat": "Process",
+   "type": "motion",
+   "dur": 3.75,
+   "ui_id": "sh-file-chips-into-input",
+   "desc": "Under a terminal window, file chips pop in one by one, fly into a dark input box, and the words Final product type with a code card popping up.",
+   "layout": "Window top, chips below",
+   "fonts": "Serif, closest match Fraunces 700",
+   "colours": {
+    "bg": "#e4e0dc",
+    "ink": "#66a98c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "window",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "chip 1",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "chip 2",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "chip 3",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.25,
+     "what": "dark box opens, chips enter",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3.25,
+     "what": "Final product and code card",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_5G9PAIUs5Pk_47.75s_sh-file-chips-into-input.jpg",
+    "sh_5G9PAIUs5Pk_49.75s_sh-file-chips-into-input.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 46.25
+    }
+   ]
+  },
+  {
+   "id": "sh-serif-stack-caption",
+   "name": "Serif stacked caption",
+   "cat": "Caption",
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 8.75
+    },
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 20.5
+    },
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 32.25
+    },
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 43.5
+    },
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 0.0
+    },
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 4.5
+    },
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 6.25
+    },
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 14.5
+    },
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 25.0
+    },
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 53.0
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 3.0
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 9.5
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 16.25
+    }
+   ],
+   "refs": [
+    "sh_rITtk9H4d_w_5.5s_sh-serif-stack-caption.jpg",
+    "sh_rITtk9H4d_w_26s_sh-serif-stack-caption.jpg"
+   ]
+  },
+  {
+   "id": "sh-blur-push-into-doc",
+   "name": "Blur push into document",
+   "cat": "Zoom",
+   "seen_in": [
+    {
+     "video": "5G9PAIUs5Pk",
+     "at_s": 36.25
+    }
+   ]
+  },
+  {
+   "id": "sh-line-caption",
+   "name": "One-line typed caption under object",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-line-caption",
+   "desc": "Small serif sentence builds word by word under the diagram",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Small serif sentence builds word by word under the diagram",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_35s_sh-line-caption.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 34.0
+    },
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 43.75
+    },
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 56.0
+    }
+   ]
+  },
+  {
+   "id": "sh-avatar-grid",
+   "name": "Avatar grid",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-avatar-grid",
+   "desc": "Grid of round user icons, 3 by 5, pale then solid black and teal",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Grid of round user icons, 3 by 5, pale then solid black and teal",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_1.5s_sh-avatar-grid.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 1.25
+    }
+   ]
+  },
+  {
+   "id": "sh-wheel-label-chip",
+   "name": "Object with teal label chip",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-wheel-label-chip",
+   "desc": "Hamster wheel illustration with a teal label chip below",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Hamster wheel illustration with a teal label chip below",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_2.5s_sh-wheel-label-chip.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 2.25
+    }
+   ]
+  },
+  {
+   "id": "sh-ui-card-collage",
+   "name": "Flying dashboard card collage",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-ui-card-collage",
+   "desc": "Small UI cards fly into a tight collage, then slide out left at 6 s",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Small UI cards fly into a tight collage, then slide out left at 6 s",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_4s_sh-ui-card-collage.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 3.0
+    }
+   ]
+  },
+  {
+   "id": "sh-cursor-button",
+   "name": "Cursor clicks a button",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-cursor-button",
+   "desc": "Cursor moves to a teal Submit button; dark squares pop around it",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Cursor moves to a teal Submit button; dark squares pop around it",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_9.5s_sh-cursor-button.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 7.5
+    }
+   ]
+  },
+  {
+   "id": "sh-phone-headline",
+   "name": "Phone mockup under headline",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-phone-headline",
+   "desc": "Phone screen slides up from the bottom with a serif headline above",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Phone screen slides up from the bottom with a serif headline above",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_13s_sh-phone-headline.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 11.75
+    }
+   ]
+  },
+  {
+   "id": "sh-metric-chips",
+   "name": "Stacked metric chips",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-metric-chips",
+   "desc": "Dark label bars scale in one at a time and stack",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Dark label bars scale in one at a time and stack",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_19s_sh-metric-chips.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 16.5
+    }
+   ]
+  },
+  {
+   "id": "sh-chips-to-badge",
+   "name": "Chips collapse into logo badge",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-chips-to-badge",
+   "desc": "Bars merge into one, then morph into a round logo badge",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Bars merge into one, then morph into a round logo badge",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_20.5s_sh-chips-to-badge.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 19.75
+    }
+   ]
+  },
+  {
+   "id": "sh-logo-badge-row",
+   "name": "Main logo badge with smaller row",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-logo-badge-row",
+   "desc": "Large round badge with name, three small badges rise below",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Large round badge with name, three small badges rise below",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_22.25s_sh-logo-badge-row.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 21.25
+    }
+   ]
+  },
+  {
+   "id": "sh-cutout-to-circle",
+   "name": "Cut-out person shrinks to circle headshot",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-cutout-to-circle",
+   "desc": "Black and white cut-out slides in, then shrinks into a teal circle",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Black and white cut-out slides in, then shrinks into a teal circle",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_27s_sh-cutout-to-circle.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 27.25
+    }
+   ]
+  },
+  {
+   "id": "sh-circle-quote",
+   "name": "Circle headshot with typed quote",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-circle-quote",
+   "desc": "Headshot in teal circle, quote types below, last word teal",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Headshot in teal circle, quote types below, last word teal",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_31s_sh-circle-quote.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 28.5
+    }
+   ]
+  },
+  {
+   "id": "sh-dashed-definition",
+   "name": "Dashed definition box",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-dashed-definition",
+   "desc": "Dashed rectangle holding an icon badge and a two-colour term",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Dashed rectangle holding an icon badge and a two-colour term",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_33s_sh-dashed-definition.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 32.25
+    }
+   ]
+  },
+  {
+   "id": "sh-icon-tile-row",
+   "name": "Three icon tiles rise in",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-icon-tile-row",
+   "desc": "Teal square icon tiles with labels rise and fade in one by one",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Teal square icon tiles with labels rise and fade in one by one",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_38.5s_sh-icon-tile-row.jpg",
+    "sh_rITtk9H4d_w_52.5s_sh-icon-tile-row.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 36.25
+    },
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 48.75
+    }
+   ]
+  },
+  {
+   "id": "sh-dim-spotlight-icon",
+   "name": "Dim scene, icon on top",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-dim-spotlight-icon",
+   "desc": "Whole diagram fades to faint while one dark icon tile sits on top",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Whole diagram fades to faint while one dark icon tile sits on top",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_40s_sh-dim-spotlight-icon.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 39.25
+    }
+   ]
+  },
+  {
+   "id": "sh-connector-to-user",
+   "name": "Dashed connector to user",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-connector-to-user",
+   "desc": "Camera pans up and a dashed line draws down to a user avatar",
+   "layout": "Vertical frame, pale pink background",
+   "fonts": "Serif, closest match Newsreader or Lora",
+   "colours": {
+    "bg": "#ece3e0",
+    "ink": "#1e2e23"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Camera pans up and a dashed line draws down to a user avatar",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_rITtk9H4d_w_46.25s_sh-connector-to-user.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "rITtk9H4d_w",
+     "at_s": 45.75
+    }
+   ]
+  },
+  {
+   "id": "sh-versus-hook",
+   "name": "Versus title hook",
+   "cat": "Hook",
+   "type": "static",
+   "dur": 3,
+   "ui_id": "sh-versus-hook",
+   "desc": "Two-line \"X VS. Y\" title up from frame one and held for the whole video",
+   "layout": "Centred at top of the vertical frame",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f4f3ef",
+    "ink": "#1b1b1b"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Title already on screen",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_v4Ze_BUV9xw_0.5s_sh-versus-hook.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-voice-listening-blob",
+   "name": "Voice listening blob",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-voice-listening-blob",
+   "desc": "Blue blob with a triangle cursor, side waveforms and a LISTENING pill",
+   "layout": "Left of the speaker box",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f4f3ef",
+    "ink": "#1b1b1b"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Waveform bars move while the blob holds",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_v4Ze_BUV9xw_0.5s_sh-voice-listening-blob.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-compare-windows",
+   "name": "Two labelled windows side by side",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-compare-windows",
+   "desc": "One calendar window splits into two, grey COMPUTER USE and blue SKYDIVE, each with its own cursor",
+   "layout": "Lower half, two equal windows with highlighted labels",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f4f3ef",
+    "ink": "#1b1b1b"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Single window",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "Splits into two labelled windows",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "Both cursors move at once",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_v4Ze_BUV9xw_2.0s_sh-compare-windows.jpg",
+    "sh_v4Ze_BUV9xw_6.25s_sh-compare-windows.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 1.25
+    }
+   ]
+  },
+  {
+   "id": "sh-scene-slide",
+   "name": "Scene slides out, next slides in",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 1,
+   "ui_id": "sh-scene-slide",
+   "desc": "The drawing under the title slides away and the next drawing follows; title and speaker box stay put",
+   "layout": "Drawing area only",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f4f3ef",
+    "ink": "#1b1b1b"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Old scene moves off",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "New scene in place",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_v4Ze_BUV9xw_7.0s_sh-scene-slide.jpg",
+    "sh_v4Ze_BUV9xw_43.75s_sh-scene-slide.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 7.0
+    },
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 43.75
+    }
+   ]
+  },
+  {
+   "id": "sh-prop-pop",
+   "name": "Prop shrinks away, new prop pops in",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 1,
+   "ui_id": "sh-prop-pop",
+   "desc": "A drawn object shrinks to nothing and another grows in its place",
+   "layout": "Inside the drawing scene",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f4f3ef",
+    "ink": "#1b1b1b"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Old prop shrinks",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "New prop grows to size",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_v4Ze_BUV9xw_11.0s_sh-prop-pop.jpg",
+    "sh_v4Ze_BUV9xw_30.5s_sh-prop-pop.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 10.75
+    },
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 30.5
+    },
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 45.75
+    }
+   ]
+  },
+  {
+   "id": "sh-verdict-marks",
+   "name": "Drawn verdict marks",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-verdict-marks",
+   "desc": "Green ticks and red crosses drawn onto the scene to judge an outcome",
+   "layout": "On the drawing, next to the item judged",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f4f3ef",
+    "ink": "#1b1b1b"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Mark appears on the item",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_v4Ze_BUV9xw_6.5s_sh-verdict-marks.jpg",
+    "sh_v4Ze_BUV9xw_24.75s_sh-verdict-marks.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 6.0
+    },
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 24.75
+    },
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 26.75
+    },
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 54.25
+    }
+   ]
+  },
+  {
+   "id": "sh-chart-build",
+   "name": "Sheet rows fill and stacked bar grows",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-chart-build",
+   "desc": "Inside a drawn laptop, table rows appear one by one while a two-colour bar grows; later the stack splits into two bars",
+   "layout": "Laptop screen, table left and chart right",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f4f3ef",
+    "ink": "#1b1b1b",
+    "blue": "#1e7be0",
+    "pink": "#e8386a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Empty grid and axes",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Rows appear one at a time",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "Blue bar rises, pink segment stacks on top",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_v4Ze_BUV9xw_18.75s_sh-chart-build.jpg",
+    "sh_v4Ze_BUV9xw_50.0s_sh-chart-build.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 16.5
+    },
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 38.5
+    },
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 49.75
+    }
+   ]
+  },
+  {
+   "id": "sh-voice-bubble",
+   "name": "Voice wave with chart speech bubble",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-voice-bubble",
+   "desc": "Figure talks: waveform runs to the agent blob and a speech bubble shows the chart being asked about",
+   "layout": "Between the figure and the robot",
+   "fonts": "Hand-drawn marker capitals (closest: Patrick Hand)",
+   "colours": {
+    "bg": "#f4f3ef",
+    "ink": "#1b1b1b",
+    "blue": "#1e9bd0"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Waveform pulses",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Bubble with mini chart pops in",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_v4Ze_BUV9xw_46.5s_sh-voice-bubble.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 36.5
+    },
+    {
+     "video": "v4Ze_BUV9xw",
+     "at_s": 45.75
+    }
+   ]
+  },
+  {
+   "id": "sh-idea-title-card",
+   "name": "Business idea title card",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 4.5,
+   "ui_id": "sh-idea-title-card",
+   "desc": "Orange card: BUSINESS IDEA in wide black caps with underline, idea name in white caps, a carton doodle on each side. Slides in and out with motion blur.",
+   "layout": "Lower third over full face cam, over the mic",
+   "fonts": "Heavy wide sans (closest match, inferred)",
+   "colours": {
+    "bg": "#f7941d",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0.25,
+     "what": "slides in from left, blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "holds",
+     "conf": "seen"
+    },
+    {
+     "at_s": 4.25,
+     "what": "blurs and slides out right",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_xOYO3Zk7M98_2.0s_sh-idea-title-card.jpg",
+    "sh_xOYO3Zk7M98_0.25s_sh-idea-title-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "xOYO3Zk7M98",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-chart-card",
+   "name": "Source chart card slides under caption",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 5,
+   "ui_id": "sh-chart-card",
+   "desc": "White rounded card holding a titled pie chart with legend and source line.",
+   "layout": "Bottom of frame, below the caption, over face cam",
+   "fonts": "Sans (inferred)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#1b1b4b"
+   },
+   "animation": [
+    {
+     "at_s": 4.5,
+     "what": "slides in from left, blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 5.25,
+     "what": "settles",
+     "conf": "seen"
+    },
+    {
+     "at_s": 9.5,
+     "what": "slides out right, blurred",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_xOYO3Zk7M98_6.0s_sh-chart-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "xOYO3Zk7M98",
+     "at_s": 4.5
+    }
+   ]
+  },
+  {
+   "id": "sh-product-screen-card",
+   "name": "Product screen recording card",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 6.5,
+   "ui_id": "sh-product-screen-card",
+   "desc": "Rounded browser window screen recording with moving cursor and typing, shown when the named product is mentioned.",
+   "layout": "Bottom of frame, below the caption, over face cam",
+   "fonts": "Product page fonts (inferred)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 53.0,
+     "what": "slides in from left, blurred",
+     "conf": "seen"
+    },
+    {
+     "at_s": 53.5,
+     "what": "settles, recording plays",
+     "conf": "seen"
+    },
+    {
+     "at_s": 59.25,
+     "what": "slides out right, blurred",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_xOYO3Zk7M98_55.0s_sh-product-screen-card.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "xOYO3Zk7M98",
+     "at_s": 53.0
+    }
+   ]
+  },
+  {
+   "id": "sh-logo-orbit-hook",
+   "name": "Tool logos orbiting a mascot",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 1.1,
+   "ui_id": "sh-logo-orbit-hook",
+   "desc": "Six tool logo discs on a thin ring with dots turn around the product mascot face",
+   "layout": "Centre of a pale mint frame, faint diamond behind the ring",
+   "fonts": "None",
+   "colours": {
+    "bg": "#dfece8",
+    "ink": "#222222"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Ring of six logo discs turns around the mascot",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Mascot face blinks",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_0.5s_sh-logo-orbit-hook.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-top-panel-head-split",
+   "name": "Top panel with talking head below",
+   "cat": "Layout",
+   "type": "static",
+   "dur": 3,
+   "ui_id": "sh-top-panel-head-split",
+   "desc": "Interface, footage or mascot fills the top half, the presenter fills the bottom half, the caption pill sits on the seam",
+   "layout": "Top half panel, bottom half face camera",
+   "fonts": "None",
+   "colours": {
+    "bg": "#222222",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Frame splits into top panel and presenter",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "Presenter and footage can turn grey to stress the words",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_1.5s_sh-top-panel-head-split.jpg",
+    "sh_DirGcMXm4zw_5.0s_sh-top-panel-head-split.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 1.08
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 4.62
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 11.75
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 20.25
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 21.83
+    }
+   ]
+  },
+  {
+   "id": "sh-dark-pill-word-caption",
+   "name": "One word in a dark pill",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-dark-pill-word-caption",
+   "desc": "One or two spoken words at a time, small teal serif inside a dark rounded pill",
+   "layout": "Centred on the split seam, or lower middle over the presenter",
+   "fonts": "Serif (closest: Newsreader)",
+   "colours": {
+    "bg": "#222222",
+    "ink": "#61a18d"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Word swaps in place on each spoken word",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_24.5s_sh-dark-pill-word-caption.jpg",
+    "sh_DirGcMXm4zw_36.0s_sh-dark-pill-word-caption.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 4.62
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 11.75
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 20.5
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 24.2
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 31.12
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 35.29
+    }
+   ]
+  },
+  {
+   "id": "sh-signup-form-type",
+   "name": "Sign-up form typed and clicked",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 1.75,
+   "ui_id": "sh-signup-form-type",
+   "desc": "Product sign-up form on a dark panel: the email types itself and a white cursor clicks the blue button",
+   "layout": "Top half panel",
+   "fonts": "Sans",
+   "colours": {
+    "bg": "#2e2e2e",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Email types into the field",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Cursor moves to Sign up",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "Button presses",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_5.5s_sh-signup-form-type.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 4.62
+    }
+   ]
+  },
+  {
+   "id": "sh-app-logos-zoomout",
+   "name": "Big app logos slide past then spread out",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.3,
+   "ui_id": "sh-app-logos-zoomout",
+   "desc": "One large app logo at a time on grid paper slides sideways to the next, then the view pulls back to show them all, tilted grid",
+   "layout": "Full frame",
+   "fonts": "None",
+   "colours": {
+    "bg": "#dfece8",
+    "ink": "#222222"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "First large logo",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Next logo pushes it out sideways",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "Camera pulls back, many logos fly in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.0,
+     "what": "Logos settle in a loose ring",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_7.5s_sh-app-logos-zoomout.jpg",
+    "sh_DirGcMXm4zw_8.75s_sh-app-logos-zoomout.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 6.91
+    }
+   ]
+  },
+  {
+   "id": "sh-panel-push-down",
+   "name": "White panel pushes the head down",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 0.5,
+   "ui_id": "sh-panel-push-down",
+   "desc": "A white panel enters from the top and pushes the full screen presenter down into the bottom half",
+   "layout": "Full frame",
+   "fonts": "None",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#222222"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Presenter full screen",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Panel edge enters, presenter slides down",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Split layout in place",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_11.5s_sh-panel-push-down.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 11.25
+    }
+   ]
+  },
+  {
+   "id": "sh-imessage-bubbles",
+   "name": "Sent message bubbles slide in",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.25,
+   "ui_id": "sh-imessage-bubbles",
+   "desc": "Blue sent message bubbles slide in from the right one after another on a white panel",
+   "layout": "Top half panel, right aligned",
+   "fonts": "Sans (closest: Poppins)",
+   "colours": {
+    "bg": "#ffffff",
+    "ink": "#0a7cff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "First bubble slides in with blur",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "Second bubble slides in under it",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_12.5s_sh-imessage-bubbles.jpg",
+    "sh_DirGcMXm4zw_13.5s_sh-imessage-bubbles.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 11.75
+    }
+   ]
+  },
+  {
+   "id": "sh-imessage-phone",
+   "name": "Phone with assistant chat",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-imessage-phone",
+   "desc": "Phone mockup of the assistant chat: it arrives by zooming out from the panel or rising from below, then the reply bubble appears",
+   "layout": "Centred phone on pale mint or dark teal",
+   "fonts": "Sans (closest: Poppins)",
+   "colours": {
+    "bg": "#dfece8",
+    "ink": "#222222"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Phone zooms out or rises into place",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "Grey reply bubble appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "Second reply appears",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_15.0s_sh-imessage-phone.jpg",
+    "sh_DirGcMXm4zw_30.75s_sh-imessage-phone.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 14.25
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 29.0
+    }
+   ]
+  },
+  {
+   "id": "sh-context-chip-pile",
+   "name": "Context chips fall into a pile",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-context-chip-pile",
+   "desc": "Teal chips with words, picture icons and sound waveforms fall from the top and stack into a full pile",
+   "layout": "Full frame",
+   "fonts": "Serif (closest: Newsreader)",
+   "colours": {
+    "bg": "#dfece8",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Empty frame",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Chips drop from the top with blur",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "Pile settles and tilts",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_18.25s_sh-context-chip-pile.jpg",
+    "sh_DirGcMXm4zw_19.25s_sh-context-chip-pile.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 17.58
+    }
+   ]
+  },
+  {
+   "id": "sh-broll-voice-record",
+   "name": "Footage with message bubbles and record bar",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 1.5,
+   "ui_id": "sh-broll-voice-record",
+   "desc": "Footage of a person speaking into a phone, with small white message bubbles, a subtitle and a white record bar over it",
+   "layout": "Top half panel",
+   "fonts": "Sans",
+   "colours": {
+    "bg": "#3a2a1e",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Footage drops in from the top",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Message bubbles and subtitle show",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Record bar appears",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_20.75s_sh-broll-voice-record.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 20.25
+    }
+   ]
+  },
+  {
+   "id": "sh-call-tile-stack",
+   "name": "Three stacked call tiles",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-call-tile-stack",
+   "desc": "Three video call tiles stacked with names: assistant, host, guest. The speaking tile has a teal border and colour, the others are muted",
+   "layout": "Three rounded tiles on near black",
+   "fonts": "Sans",
+   "colours": {
+    "bg": "#141414",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Three tiles in place",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "Lower tiles slide out of the bottom, assistant tile moves to centre",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_26.5s_sh-call-tile-stack.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 25.79
+    }
+   ]
+  },
+  {
+   "id": "sh-ripple-rings",
+   "name": "Ripple rings around the assistant tile",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 1.25,
+   "ui_id": "sh-ripple-rings",
+   "desc": "Thin white rings spread out from the assistant tile while the tile shrinks, on a dark teal radial background",
+   "layout": "Centre of frame",
+   "fonts": "None",
+   "colours": {
+    "bg": "#2f5e50",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "First ring appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "More rings spread, tile shrinks",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "Phone rises from the bottom",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_28.75s_sh-ripple-rings.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 28.0
+    }
+   ]
+  },
+  {
+   "id": "sh-task-card-pop",
+   "name": "Task card grows and fills row by row",
+   "cat": "Board",
+   "type": "motion",
+   "dur": 2.3,
+   "ui_id": "sh-task-card-pop",
+   "desc": "A dark bar grows into a tall card, task rows pop in one by one, a serif italic title wipes in last, later every other row turns teal",
+   "layout": "Tall card centred on pale mint",
+   "fonts": "Serif (closest: Newsreader)",
+   "colours": {
+    "bg": "#222222",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Dark bar",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Bar grows into a card",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Rows pop in one by one",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "Title wipes in",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_34.75s_sh-task-card-pop.jpg",
+    "sh_DirGcMXm4zw_37.75s_sh-task-card-pop.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 32.7
+    },
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 37.5
+    }
+   ]
+  },
+  {
+   "id": "sh-rows-breakaway-sweep",
+   "name": "Rows break out and get swept away",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-rows-breakaway-sweep",
+   "desc": "The card vanishes, the teal rows tilt apart, then the mascot badge flies in, clears the rows and stays with its name",
+   "layout": "Full frame",
+   "fonts": "Serif (closest: Newsreader)",
+   "colours": {
+    "bg": "#dfece8",
+    "ink": "#222222"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Card shrinks away, teal rows tilt",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "Mascot badge flies in from the right and pushes rows out",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "Badge and name hold as end card",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_DirGcMXm4zw_39.0s_sh-rows-breakaway-sweep.jpg",
+    "sh_DirGcMXm4zw_40.25s_sh-rows-breakaway-sweep.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "DirGcMXm4zw",
+     "at_s": 38.5
+    }
+   ]
+  },
+  {
+   "id": "sh-card-pocket",
+   "name": "Word cards rise from an icon pocket",
+   "cat": "Hook",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-card-pocket",
+   "desc": "A large rounded app icon with a frosted front pocket; small dark word cards rise out of it one by one",
+   "layout": "Icon centred on a cream vignette",
+   "fonts": "Old-style serif (closest: Fraunces)",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#549c88"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Icon shrinks back from a close view",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Cards rise out one at a time and fan",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_1s_sh-card-pocket.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 0.0
+    }
+   ]
+  },
+  {
+   "id": "sh-tile-flip-glow",
+   "name": "Tile flip to glowing burst",
+   "cat": "Transition",
+   "type": "motion",
+   "dur": 1,
+   "ui_id": "sh-tile-flip-glow",
+   "desc": "The icon turns edge on and comes back showing a glowing starburst, then the camera enters a dark scene with the burst",
+   "layout": "Centred tile, then full frame",
+   "fonts": "none",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#1c3428"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Tile turns edge on",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Back face shows the burst",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "Dark scene fills the frame",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_1.75s_sh-tile-flip-glow.jpg",
+    "sh_yJK5GueSHmU_2s_sh-tile-flip-glow.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 1.5
+    }
+   ]
+  },
+  {
+   "id": "sh-word-spokes",
+   "name": "Hook words on cards around a burst",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-word-spokes",
+   "desc": "Each spoken word sits on its own small note card, joined by dotted lines to a glowing centre",
+   "layout": "Cards scattered top to bottom on dark green",
+   "fonts": "Old-style serif (closest: Fraunces)",
+   "colours": {
+    "bg": "#1c3428",
+    "ink": "#549c88"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Cards fly in from depth",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Dotted spokes connect them",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "Layout holds",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_3.25s_sh-word-spokes.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 2.25
+    }
+   ]
+  },
+  {
+   "id": "sh-serif-stack",
+   "name": "Stacked serif caption with italic key word",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-serif-stack",
+   "desc": "Two or three short centred lines build one by one; the key word is italic teal",
+   "layout": "Centre of cream frame, or under a panel",
+   "fonts": "Heavy old-style serif (closest: Fraunces), italic for key words",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#0c1c14"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "First line appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Next lines sharpen in from a blur",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "Holds",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_5s_sh-serif-stack.jpg",
+    "sh_yJK5GueSHmU_25s_sh-serif-stack.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 4.25
+    },
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 24.25
+    },
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 42.0
+    }
+   ]
+  },
+  {
+   "id": "sh-feature-stack",
+   "name": "Feature panels stack then tumble",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-feature-stack",
+   "desc": "Dark feature panels with title and text pile up with overlap, then tip and fall away under a logo tile",
+   "layout": "Centred column",
+   "fonts": "Interface sans (closest: Inter)",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "One panel, then others slide in above",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "Panels tilt and drop out",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_6.25s_sh-feature-stack.jpg",
+    "sh_yJK5GueSHmU_7s_sh-feature-stack.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 5.25
+    }
+   ]
+  },
+  {
+   "id": "sh-logo-note-list",
+   "name": "Logo tile over a filling note list",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-logo-note-list",
+   "desc": "App logo tile with a dark panel under it; note rows drop in, gain file labels, then a vault bar rises at the foot",
+   "layout": "Logo top, panel below, centred",
+   "fonts": "Old-style serif (closest: Fraunces)",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#1c1c1c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Panel slides up and rows drop in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "File labels appear beside each row",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.5,
+     "what": "Panel enlarges and vault bar grows",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_9.75s_sh-logo-note-list.jpg",
+    "sh_yJK5GueSHmU_11s_sh-logo-note-list.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 7.5
+    }
+   ]
+  },
+  {
+   "id": "sh-dotted-link-travel",
+   "name": "Dotted link between two note pills",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-dotted-link-travel",
+   "desc": "One dark note pill; a dashed curve draws out of it and the view travels to a second pill, showing the link",
+   "layout": "Diagonal pair on cream",
+   "fonts": "Old-style serif (closest: Fraunces)",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#1c3428"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Single pill holds",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Dashed curve draws",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "View pulls back to both pills",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_13s_sh-dotted-link-travel.jpg",
+    "sh_yJK5GueSHmU_15.5s_sh-dotted-link-travel.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 11.85
+    },
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 14.25
+    }
+   ]
+  },
+  {
+   "id": "sh-terminal-zoom",
+   "name": "Terminal window zoom into the screen",
+   "cat": "Zoom",
+   "type": "motion",
+   "dur": 4,
+   "ui_id": "sh-terminal-zoom",
+   "desc": "Small terminal window with a highlighted command grows, then the camera pushes in until the dark screen fills the frame",
+   "layout": "Centred window on cream",
+   "fonts": "Monospace and serif mix (closest: monospace)",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#0c0c0c"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Small window holds",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "Window jumps larger, command highlighted red",
+     "conf": "seen"
+    },
+    {
+     "at_s": 3,
+     "what": "Push in until dark fills the frame",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_18.5s_sh-terminal-zoom.jpg",
+    "sh_yJK5GueSHmU_20s_sh-terminal-zoom.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 16.25
+    }
+   ]
+  },
+  {
+   "id": "sh-graph-web",
+   "name": "Note graph gathers into a glowing web",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3.5,
+   "ui_id": "sh-graph-web",
+   "desc": "Dark scene: dots on long stalks gather into one bright connected cluster, with a serif line above and another below",
+   "layout": "Title top, graph middle, line bottom",
+   "fonts": "Heavy old-style serif (closest: Fraunces)",
+   "colours": {
+    "bg": "#3c3c3c",
+    "ink": "#549c88"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Top line appears over stalks",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.5,
+     "what": "Dots gather into a cluster",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "Bottom line appears word by word",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_21s_sh-graph-web.jpg",
+    "sh_yJK5GueSHmU_23s_sh-graph-web.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 20.25
+    }
+   ]
+  },
+  {
+   "id": "sh-squiggle-boxes",
+   "name": "Drawn squiggle to two category boxes",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-squiggle-boxes",
+   "desc": "A hand-like line snakes down from the top, then two teal boxes pop one under the other, first word italic",
+   "layout": "Two boxes stacked in the middle",
+   "fonts": "Heavy old-style serif (closest: Fraunces)",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#549c88"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Line draws from the top",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "First box pops",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "Second box pops",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_27.5s_sh-squiggle-boxes.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 26.25
+    },
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 36.75
+    }
+   ]
+  },
+  {
+   "id": "sh-command-window",
+   "name": "Pixel title window typing a slash command",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-command-window",
+   "desc": "Teal app window with a large blocky title; a slash command types into the input line",
+   "layout": "Window centred on cream",
+   "fonts": "Blocky pixel capitals for the title, serif for the command",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#549c88"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Blank window pops from small",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Title appears",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "Command types letter by letter",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_30s_sh-command-window.jpg",
+    "sh_yJK5GueSHmU_39.25s_sh-command-window.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 28.5
+    },
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 38.25
+    }
+   ]
+  },
+  {
+   "id": "sh-context-panels",
+   "name": "Source panels feed in then fold to bars",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-context-panels",
+   "desc": "Dark panels for calendar, tasks and notes slide in under the window in turn; each folds to a header bar when the next arrives",
+   "layout": "Stack under the command window",
+   "fonts": "Old-style serif (closest: Fraunces)",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#1c3428"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "First panel slides in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "It folds and the second slides in",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "Third panel arrives",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_31.75s_sh-context-panels.jpg",
+    "sh_yJK5GueSHmU_33.25s_sh-context-panels.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 31.25
+    }
+   ]
+  },
+  {
+   "id": "sh-window-grows-plan",
+   "name": "Command window grows and fills with output",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 3,
+   "ui_id": "sh-window-grows-plan",
+   "desc": "The window stretches downward, the panels drop away and the output list fills the new space",
+   "layout": "Tall window, centred",
+   "fonts": "Small interface text and serif rows",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#549c88"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Window stretches down",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "Panels fall away",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "Rows fill the window",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_35s_sh-window-grows-plan.jpg",
+    "sh_yJK5GueSHmU_41s_sh-window-grows-plan.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 34.0
+    },
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 39.75
+    }
+   ]
+  },
+  {
+   "id": "sh-graph-zoomout",
+   "name": "Note graph zooms out to a single dot",
+   "cat": "Zoom",
+   "type": "motion",
+   "dur": 1.5,
+   "ui_id": "sh-graph-zoomout",
+   "desc": "A full screen note graph shrinks fast from readable labels to a dense cloud and then one dark dot",
+   "layout": "Full frame, centred",
+   "fonts": "Interface sans labels",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#242424"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Labelled graph fills the frame",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.5,
+     "what": "Graph shrinks to a cloud",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1,
+     "what": "Cloud becomes one dot",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_43.75s_sh-graph-zoomout.jpg",
+    "sh_yJK5GueSHmU_44.5s_sh-graph-zoomout.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 43.5
+    }
+   ]
+  },
+  {
+   "id": "sh-word-orbit",
+   "name": "Words step around a centre dot",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 1.5,
+   "ui_id": "sh-word-orbit",
+   "desc": "Closing line breaks into single words placed around a dark dot, reading from top left to bottom right",
+   "layout": "Around the centre",
+   "fonts": "Heavy old-style serif (closest: Fraunces)",
+   "colours": {
+    "bg": "#e4e4e4",
+    "ink": "#549c88"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "Words appear one at a time around the dot",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_yJK5GueSHmU_45.5s_sh-word-orbit.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "yJK5GueSHmU",
+     "at_s": 44.75
+    }
+   ]
   }
  ]
 }

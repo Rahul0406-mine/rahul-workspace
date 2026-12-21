@@ -70,7 +70,20 @@
  ],
  "colour_labels": {
   "colours_39_tricks": "39 tricks video",
-  "colours_usage_limit": "usage limit video"
+  "colours_usage_limit": "usage limit video",
+  "colours_hB5sq4QV6NA": "Short hB5sq4QV6NA",
+  "colours_oiGL80JVD80": "Short oiGL80JVD80",
+  "colours_A_bVS6B_Ll8": "Short A_bVS6B_Ll8",
+  "colours_AWKnQEPqkmk": "Short AWKnQEPqkmk",
+  "colours_CXk6RzbaDJE": "Short CXk6RzbaDJE",
+  "colours_jkyNtE7BXlc": "Short jkyNtE7BXlc",
+  "colours_FwWuO8ZUzV8": "Short FwWuO8ZUzV8",
+  "colours_lJXEzzYaktY": "Short lJXEzzYaktY",
+  "colours_sljH_6ptzrI": "Short sljH_6ptzrI",
+  "colours_W7jwa7aD0R0": "Short W7jwa7aD0R0",
+  "colours__gnKuGCk850": "Short _gnKuGCk850",
+  "colours_zmVtWmWrfFY": "Short zmVtWmWrfFY",
+  "colours_XubpWLQbqZg": "Short XubpWLQbqZg"
  },
  "fonts": [
   {
@@ -90,6 +103,91 @@
    "role": "Claude docs screenshots (not his)",
    "conf": "seen",
    "note": "Third party page"
+  },
+  {
+   "name": "Figtree",
+   "role": "captions and UI",
+   "conf": "inferred"
+  },
+  {
+   "name": "JetBrains Mono",
+   "role": "counters and year labels",
+   "conf": "inferred"
+  },
+  {
+   "name": "Instrument Serif italic (closest match)",
+   "role": "caps captions and prices",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter 700 (closest match)",
+   "role": "split and face captions",
+   "conf": "inferred"
+  },
+  {
+   "name": "Playfair Display Italic (closest match)",
+   "role": "serif captions and highlight phrases",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter (closest match)",
+   "role": "sans captions and card text",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter",
+   "role": "captions and card headings",
+   "conf": "inferred"
+  },
+  {
+   "name": "Instrument Serif",
+   "role": "italic emphasis",
+   "conf": "inferred"
+  },
+  {
+   "name": "Instrument Serif italic (closest)",
+   "role": "card captions and numbers",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter (closest)",
+   "role": "face captions",
+   "conf": "inferred"
+  },
+  {
+   "name": "JetBrains Mono (closest)",
+   "role": "terminal cards",
+   "conf": "inferred"
+  },
+  {
+   "name": "Montserrat",
+   "role": "short caption caps (closest match)",
+   "conf": "inferred"
+  },
+  {
+   "name": "DM Serif Display",
+   "role": "short caption serif accent (closest match)",
+   "conf": "inferred"
+  },
+  {
+   "name": "Instrument Serif Italic style (condensed)",
+   "role": "card captions",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter Bold style",
+   "role": "face captions and UI mocks",
+   "conf": "inferred"
+  },
+  {
+   "name": "Instrument Serif Italic (closest match)",
+   "role": "serif caption phrases",
+   "conf": "inferred"
+  },
+  {
+   "name": "Space Mono",
+   "role": "small spaced labels",
+   "conf": "inferred"
   }
  ],
  "accent": {
@@ -118,6 +216,186 @@
   {
    "method": "Dim vs bright card for before and after (0% dim, 62% coral large)",
    "conf": "seen"
+  },
+  {
+   "method": "current word bold white, earlier words grey",
+   "conf": "seen"
+  },
+  {
+   "method": "blue selection box with corner handles on a key word",
+   "conf": "seen"
+  },
+  {
+   "method": "text highlight sweep on a quoted line",
+   "conf": "seen"
+  },
+  {
+   "method": "yellow glow on the active line or object",
+   "conf": "seen"
+  },
+  {
+   "method": "Coral keyword in captions",
+   "conf": "seen"
+  },
+  {
+   "method": "Tilted paid or not paid stamp",
+   "conf": "seen"
+  },
+  {
+   "method": "Text-selection highlight",
+   "conf": "seen"
+  },
+  {
+   "method": "Coral ring drawn on a detail",
+   "conf": "seen"
+  },
+  {
+   "method": "Oversized figure",
+   "conf": "seen"
+  },
+  {
+   "method": "Count-up number",
+   "conf": "seen"
+  },
+  {
+   "method": "Coral keyword in serif caps caption",
+   "conf": "seen"
+  },
+  {
+   "method": "Grey-to-white word fill",
+   "conf": "seen"
+  },
+  {
+   "method": "Blue highlight block behind italic serif phrase",
+   "conf": "seen"
+  },
+  {
+   "method": "Strikethrough of the old way",
+   "conf": "seen"
+  },
+  {
+   "method": "Glowing keyword for the comment call to action",
+   "conf": "seen"
+  },
+  {
+   "method": "Count-up numbers",
+   "conf": "seen"
+  },
+  {
+   "method": "italic serif word on colour block",
+   "conf": "seen"
+  },
+  {
+   "method": "underline sweep",
+   "conf": "seen"
+  },
+  {
+   "method": "text highlight sweep",
+   "conf": "seen"
+  },
+  {
+   "method": "red stamp",
+   "conf": "seen"
+  },
+  {
+   "method": "coloured keyword in one-word caption (mint, peach)",
+   "conf": "seen"
+  },
+  {
+   "method": "glowing quoted keyword",
+   "conf": "seen"
+  },
+  {
+   "method": "hand-drawn underline, circle and arrow",
+   "conf": "seen"
+  },
+  {
+   "method": "blue key word or number in serif caption",
+   "conf": "seen"
+  },
+  {
+   "method": "red-pink or green glow on key word",
+   "conf": "seen"
+  },
+  {
+   "method": "text selection highlight on source",
+   "conf": "seen"
+  },
+  {
+   "method": "Keyword colour inside the caption bar",
+   "conf": "seen"
+  },
+  {
+   "method": "Outline box drawn round the key phrase",
+   "conf": "seen"
+  },
+  {
+   "method": "Large italic serif figure counting",
+   "conf": "seen"
+  },
+  {
+   "method": "Coral keyword inside a caption",
+   "conf": "seen"
+  },
+  {
+   "method": "Coral outline draw",
+   "conf": "seen"
+  },
+  {
+   "method": "Yellow highlight",
+   "conf": "seen"
+  },
+  {
+   "method": "Red strikethrough then green value",
+   "conf": "seen"
+  },
+  {
+   "method": "Blue selection sweep",
+   "conf": "seen"
+  },
+  {
+   "method": "Colour keyword by meaning: teal names, green good, red bad",
+   "conf": "seen"
+  },
+  {
+   "method": "Serif lowercase word inside sans caps",
+   "conf": "seen"
+  },
+  {
+   "method": "keyword tinted in the caption (coral, red, green)",
+   "conf": "seen"
+  },
+  {
+   "method": "outline box or circle drawn on screenshot",
+   "conf": "seen"
+  },
+  {
+   "method": "tilted stamp",
+   "conf": "seen"
+  },
+  {
+   "method": "status pill above or on a card",
+   "conf": "seen"
+  },
+  {
+   "method": "red cross or diagonal strike",
+   "conf": "seen"
+  },
+  {
+   "method": "Caption colour changes by meaning: green good, red bad, teal named items",
+   "conf": "seen"
+  },
+  {
+   "method": "Outline drawn round the proof line",
+   "conf": "seen"
+  },
+  {
+   "method": "mint italic serif key word or number",
+   "conf": "seen"
+  },
+  {
+   "method": "faded italic word under a bold mint word",
+   "conf": "seen"
   }
  ],
  "style_lab": {
@@ -138,5 +416,291 @@
    "Data": 4
   },
   "conf": "measured"
- }
+ },
+ "colours_hB5sq4QV6NA": [
+  [
+   "#050505",
+   0.289
+  ],
+  [
+   "#1a1a1a",
+   0.124
+  ],
+  [
+   "#05050f",
+   0.061
+  ],
+  [
+   "#0f0f0f",
+   0.058
+  ],
+  [
+   "#1a1a25",
+   0.045
+  ]
+ ],
+ "colours_oiGL80JVD80": [
+  [
+   "#fcfcfc",
+   0.232
+  ],
+  [
+   "#0c0c0c",
+   0.204
+  ],
+  [
+   "#e4e4e4",
+   0.098
+  ],
+  [
+   "#849c9c",
+   0.041
+  ],
+  [
+   "#0c0c24",
+   0.037
+  ]
+ ],
+ "colours_A_bVS6B_Ll8": [
+  [
+   "#0c0c0c",
+   0.299
+  ],
+  [
+   "#fcfcfc",
+   0.051
+  ],
+  [
+   "#0c0c24",
+   0.037
+  ],
+  [
+   "#6c3ce4",
+   0.033
+  ],
+  [
+   "#e4e4e4",
+   0.03
+  ]
+ ],
+ "colours_AWKnQEPqkmk": [
+  [
+   "#0c0c0c",
+   0.296
+  ],
+  [
+   "#fcfcfc",
+   0.094
+  ],
+  [
+   "#0c0c24",
+   0.063
+  ],
+  [
+   "#849c9c",
+   0.042
+  ],
+  [
+   "#0c243c",
+   0.039
+  ]
+ ],
+ "colours_CXk6RzbaDJE": [
+  [
+   "#000000",
+   0.318
+  ],
+  [
+   "#f0f0f0",
+   0.105
+  ],
+  [
+   "#000018",
+   0.059
+  ],
+  [
+   "#789090",
+   0.04
+  ],
+  [
+   "#001830",
+   0.037
+  ]
+ ],
+ "colours_jkyNtE7BXlc": [
+  [
+   "#f0f0f0",
+   0.311
+  ],
+  [
+   "#000000",
+   0.29
+  ],
+  [
+   "#000018",
+   0.072
+  ],
+  [
+   "#d8c0c0",
+   0.052
+  ],
+  [
+   "#d8d8d8",
+   0.027
+  ]
+ ],
+ "colours_FwWuO8ZUzV8": [
+  [
+   "#fcfcfc",
+   0.236
+  ],
+  [
+   "#0c0c0c",
+   0.211
+  ],
+  [
+   "#e4e4e4",
+   0.109
+  ],
+  [
+   "#849c9c",
+   0.045
+  ],
+  [
+   "#3c3c3c",
+   0.038
+  ]
+ ],
+ "colours_lJXEzzYaktY": [
+  [
+   "#e4e4e4",
+   0.263
+  ],
+  [
+   "#fcfcfc",
+   0.13
+  ],
+  [
+   "#e4e4cc",
+   0.128
+  ],
+  [
+   "#0c0c0c",
+   0.082
+  ],
+  [
+   "#0c0c24",
+   0.065
+  ]
+ ],
+ "colours_sljH_6ptzrI": [
+  [
+   "#ffffff",
+   0.221
+  ],
+  [
+   "#0b0b16",
+   0.157
+  ],
+  [
+   "#f4f4f4",
+   0.07
+  ],
+  [
+   "#e9e9e9",
+   0.053
+  ],
+  [
+   "#0b0b0b",
+   0.038
+  ]
+ ],
+ "colours_W7jwa7aD0R0": [
+  [
+   "#fafafa",
+   0.114
+  ],
+  [
+   "#faefef",
+   0.065
+  ],
+  [
+   "#050505",
+   0.056
+  ],
+  [
+   "#c5c5c5",
+   0.048
+  ],
+  [
+   "#efefef",
+   0.031
+  ]
+ ],
+ "colours__gnKuGCk850": [
+  [
+   "#0c0c0c",
+   0.349
+  ],
+  [
+   "#fcfcfc",
+   0.147
+  ],
+  [
+   "#e4e4e4",
+   0.129
+  ],
+  [
+   "#242424",
+   0.048
+  ],
+  [
+   "#0c0c24",
+   0.034
+  ]
+ ],
+ "colours_zmVtWmWrfFY": [
+  [
+   "#0c0c0c",
+   0.288
+  ],
+  [
+   "#0c0c24",
+   0.056
+  ],
+  [
+   "#fcfcfc",
+   0.055
+  ],
+  [
+   "#849c9c",
+   0.044
+  ],
+  [
+   "#fce4cc",
+   0.04
+  ]
+ ],
+ "colours_XubpWLQbqZg": [
+  [
+   "#0c0c0c",
+   0.27
+  ],
+  [
+   "#e4e4e4",
+   0.091
+  ],
+  [
+   "#0c0c24",
+   0.03
+  ],
+  [
+   "#0c243c",
+   0.028
+  ],
+  [
+   "#fcfcfc",
+   0.026
+  ]
+ ]
 }
