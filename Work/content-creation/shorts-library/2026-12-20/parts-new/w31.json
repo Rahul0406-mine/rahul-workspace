@@ -1,0 +1,547 @@
+{
+ "graphics": [
+  {
+   "id": "sh-sans-serif-keyword-caption",
+   "name": "Black sans caption with teal serif keyword",
+   "cat": "Caption",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-sans-serif-keyword-caption",
+   "desc": "On the light card-over-face layout: sentence-case bold black sans words build one at a time under the clip card; a name or number is set in teal-green italic serif instead ('3D', '20,000', 'Higgsfield', 'Last Flight', 'license plate'), sometimes alone on screen before the sans words join it.",
+   "layout": "Centred between the clip card and the face window (about 45% down)",
+   "fonts": "bold sans (closest: Inter Bold, inferred) / italic serif (closest: Instrument Serif Italic, inferred)",
+   "colours": {
+    "bg": "#eeeeee",
+    "ink": "#111111"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "keyword appears alone in teal serif",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.75,
+     "what": "sans word added after it on the same line",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.0,
+     "what": "next phrase replaces the line",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_XubpWLQbqZg_4.6s_sh-sans-serif-keyword-caption.jpg",
+    "sh_XubpWLQbqZg_11.1s_sh-sans-serif-keyword-caption.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 3.95
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 9.78
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 21.85
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 27.85
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 32.08
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 38.08
+    }
+   ]
+  },
+  {
+   "id": "sh-sponsor-tag",
+   "name": "Small sponsor line top centre",
+   "cat": "Overlay",
+   "type": "static",
+   "dur": 1,
+   "ui_id": "sh-sponsor-tag",
+   "desc": "Tiny centred line 'Sponsored by <brand>' at the very top of the frame, dark grey on the light layout and white on dark render shots; held through the first shots.",
+   "layout": "Top 2% of the frame, centred",
+   "fonts": "small sans (inferred)",
+   "colours": {
+    "bg": "#eeeeee",
+    "ink": "#333333"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "present from the first frame",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.98,
+     "what": "still present over the full-bleed render",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_XubpWLQbqZg_1.0s_sh-sponsor-tag.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 0.0
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 1.98
+    }
+   ]
+  },
+  {
+   "id": "sh-fullbleed-render-caption",
+   "name": "Full-bleed render with serif caps caption",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 2,
+   "ui_id": "sh-fullbleed-render-caption",
+   "desc": "A rendered clip or game footage fills the whole vertical frame (bottom fades darker) with a white italic condensed serif caps caption low, building word by word; a keyword is teal-green ('INSANE').",
+   "layout": "Full frame, caption about 85% down",
+   "fonts": "condensed italic serif caps (closest: Instrument Serif Italic, inferred)",
+   "colours": {
+    "bg": "#101010",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "hard cut to the full render",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "caption adds one word per spoken word",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.25,
+     "what": "keyword shown in teal",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_XubpWLQbqZg_3.5s_sh-fullbleed-render-caption.jpg",
+    "sh_XubpWLQbqZg_30.4s_sh-fullbleed-render-caption.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 1.98
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 13.08
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 29.18
+    }
+   ]
+  },
+  {
+   "id": "sh-source-render-pair",
+   "name": "Source clip over render clip, labelled",
+   "cat": "Compare",
+   "type": "motion",
+   "dur": 2.2,
+   "ui_id": "sh-source-render-pair",
+   "desc": "Two equal rounded clip cards stacked, playing in sync: the source clip on top and the 3D render under it, each with a tiny corner label (dark version: plain 'Higgsfield' and 'Blender' text; light cream version: small black pills 'Original' and 'Frame by frame'). Serif caps caption under them.",
+   "layout": "Two cards top 60%, caption under",
+   "fonts": "condensed italic serif caps caption; tiny sans labels (inferred)",
+   "colours": {
+    "bg": "#0c0e12",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "both cards on at the cut",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "clips play in sync (the eye blinks in both)",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.7,
+     "what": "keyword 'HIGGSFIELD' in teal",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_XubpWLQbqZg_8.0s_sh-source-render-pair.jpg",
+    "sh_XubpWLQbqZg_20.5s_sh-source-render-pair.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 7.55
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 19.81
+    }
+   ]
+  },
+  {
+   "id": "sh-mono-label-render",
+   "name": "Mono project label over a render on dark",
+   "cat": "Layout",
+   "type": "motion",
+   "dur": 2.5,
+   "ui_id": "sh-mono-label-render",
+   "desc": "Near-black frame: a tiny spaced monospace label in the form 'NAME / BLENDER' at the top, a wide render filling the middle band, white italic serif caps caption below; in the whale shot a small source clip sits under the label and the wide render below it, numbers in teal ('15').",
+   "layout": "Label top 7%, render middle, caption about 75% down",
+   "fonts": "monospace label (closest: JetBrains Mono, inferred); condensed italic serif caps",
+   "colours": {
+    "bg": "#0c0e12",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "label and render on at the cut",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.6,
+     "what": "render pulls back as the screens separate (in the footage)",
+     "conf": "seen"
+    },
+    {
+     "at_s": 2.0,
+     "what": "caption number in teal",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_XubpWLQbqZg_15.5s_sh-mono-label-render.jpg",
+    "sh_XubpWLQbqZg_25.0s_sh-mono-label-render.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 14.41
+    },
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 24.35
+    }
+   ]
+  },
+  {
+   "id": "sh-clip-corner-tag",
+   "name": "Count tag in clip corner",
+   "cat": "Overlay",
+   "type": "static",
+   "dur": 1,
+   "ui_id": "sh-clip-corner-tag",
+   "desc": "Small dark rounded tag in the top-left corner of the clip card with a green count ('20,736 pins'); the same corner-tag style carries source names on the paired clips.",
+   "layout": "Inside the clip card, top-left",
+   "fonts": "tiny sans (inferred)",
+   "colours": {
+    "bg": "#1a1a1a",
+    "ink": "#7fe08a"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "tag on with the clip, holds",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_XubpWLQbqZg_10.5s_sh-clip-corner-tag.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 9.78
+    }
+   ]
+  },
+  {
+   "id": "sh-timeline-playhead",
+   "name": "Editor timeline with moving playhead",
+   "cat": "Overlay",
+   "type": "motion",
+   "dur": 1.8,
+   "ui_id": "sh-timeline-playhead",
+   "desc": "Dark frame: tiny teal mono title, a row of three clip thumbnails, a purple clip track with segments of two shades, a mint waveform track, a blue track; a white playhead with a triangle head moves left to right across all tracks while the serif caps caption builds below.",
+   "layout": "Timeline top 60%, caption about 70% down",
+   "fonts": "monospace title (inferred); condensed italic serif caps caption",
+   "colours": {
+    "bg": "#0c0e12",
+    "ink": "#ffffff"
+   },
+   "animation": [
+    {
+     "at_s": 0,
+     "what": "timeline on at the cut, playhead at left",
+     "conf": "seen"
+    },
+    {
+     "at_s": 0.25,
+     "what": "playhead moves right at a steady pace",
+     "conf": "seen"
+    },
+    {
+     "at_s": 1.75,
+     "what": "playhead near the right end",
+     "conf": "seen"
+    }
+   ],
+   "anim_conf": "seen",
+   "refs": [
+    "sh_XubpWLQbqZg_36.5s_sh-timeline-playhead.jpg",
+    "sh_XubpWLQbqZg_37.6s_sh-timeline-playhead.jpg"
+   ],
+   "seen_in": [
+    {
+     "video": "XubpWLQbqZg",
+     "at_s": 35.98
+    }
+   ]
+  }
+ ],
+ "seen_in_existing": {
+  "sh-split-card-face": [
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 0.0
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 3.95
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 9.78
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 18.48
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 21.85
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 27.85
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 32.08
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 38.08
+   }
+  ],
+  "sh-serif-word-caption": [
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 1.98
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 7.55
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 13.08
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 19.81
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 35.98
+   }
+  ],
+  "sh-punch-caption": [
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 5.81
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 34.48
+   }
+  ],
+  "sh-face-punch-in": [
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 5.81
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 26.81
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 34.48
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 39.71
+   }
+  ],
+  "sh-stacked-keyword": [
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 7.25
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 27.25
+   },
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 40.75
+   }
+  ],
+  "sh-comment-keyword": [
+   {
+    "video": "XubpWLQbqZg",
+    "at_s": 41.75
+   }
+  ]
+ },
+ "transitions": [
+  {
+   "name": "Hard cut between light card-over-face, full-bleed render, dark labelled render and full face",
+   "duration_s": null,
+   "conf": "seen",
+   "evidence": "XubpWLQbqZg at 1.98, 3.95, 5.81, 7.55 and 13.08 s"
+  }
+ ],
+ "face_cam_layouts": [
+  {
+   "name": "Rounded-top face window under a clip card on light grey",
+   "where": "bottom 50%",
+   "conf": "seen",
+   "frames": [
+    "sh_XubpWLQbqZg_4.6s_sh-sans-serif-keyword-caption.jpg"
+   ]
+  },
+  {
+   "name": "No face: full render or dark labelled render shots",
+   "where": "none",
+   "conf": "seen",
+   "frames": [
+    "sh_XubpWLQbqZg_3.5s_sh-fullbleed-render-caption.jpg"
+   ]
+  }
+ ],
+ "editing_shorts": {
+  "XubpWLQbqZg": {
+   "caption_style": "word-by-word: black sans with teal serif keyword on the light layout; white condensed serif caps on renders; white sans on full face",
+   "zooms": "hard punch-in to a tight full face at 5.81, 26.81, 34.48 and 39.71 s; slow push-in on the license plate inside the clip card 32.08 to 34.25 s (may be in the footage)",
+   "camera_moves": "pull-backs and orbits are inside the rendered footage",
+   "cuts": 19,
+   "cuts_per_min": 26.3,
+   "median_shot_s": 2.0,
+   "conf": "measured"
+  }
+ },
+ "sound_shorts": {
+  "XubpWLQbqZg": {
+   "lufs": -14.4,
+   "voice_minus_nonvoice_db": 14.2,
+   "sfx_like_hits": [
+    32.6
+   ],
+   "cuts_with_hit": 0,
+   "words_per_min": 248,
+   "conf": "measured"
+  }
+ },
+ "colours_shorts": {
+  "XubpWLQbqZg": [
+   [
+    "#0c0c0c",
+    0.252
+   ],
+   [
+    "#e4e4e4",
+    0.094
+   ],
+   [
+    "#0c0c24",
+    0.039
+   ],
+   [
+    "#0c243c",
+    0.035
+   ],
+   [
+    "#242424",
+    0.033
+   ]
+  ]
+ },
+ "emphasis_methods": [
+  {
+   "method": "keyword or number switched to teal-green italic serif inside a sans caption",
+   "conf": "seen"
+  },
+  {
+   "method": "keyword tinted teal in serif caps caption over renders",
+   "conf": "seen"
+  },
+  {
+   "method": "script directs the eye ('watch', 'see', 'look') while the matching clip is shown",
+   "conf": "seen"
+  },
+  {
+   "method": "source and result clips stacked and played in sync",
+   "conf": "seen"
+  }
+ ],
+ "fonts": [
+  {
+   "name": "Instrument Serif Italic style (condensed)",
+   "role": "render captions and keywords",
+   "conf": "inferred"
+  },
+  {
+   "name": "Inter Bold style",
+   "role": "card and face captions",
+   "conf": "inferred"
+  },
+  {
+   "name": "JetBrains Mono style",
+   "role": "tiny project labels",
+   "conf": "inferred"
+  }
+ ],
+ "not_rebuilt": [
+  "The 3D renders and game footage themselves (pins eye, TV wall whale, sliced horse, watch, car and plane game)",
+  "In-game HUD distance counter 26 M to 0 M (part of the game footage)",
+  "AIS channel mark"
+ ]
+}
