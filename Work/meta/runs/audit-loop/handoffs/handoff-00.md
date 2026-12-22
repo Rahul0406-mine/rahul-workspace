@@ -60,6 +60,7 @@ None, original work. (Fixes made after ChatGPT's findings are in section 13.)
 
 ## 11. Decisions and assumptions
 - D1: ChatGPT Instructions edited in place, not replaced, so Rahul's earlier rules stay. Claude changed the 31 Dec goal, the "local workspace is source of truth" line and the authority list. Rahul asked for the setup; he approved Sources changes. Not confirmed line by line.
+- D1 confirmed by Rahul Dec 22.
 - D2: No second checklist for ChatGPT; the guide in the repo is its skill equivalent (ChatGPT recommended this).
 - D3: The skill and template section 2 say the auditor "fixes" bugs. For ChatGPT this means exact before and after text. The clarification is in the new section, not the FIXED text (Rahul's). Whether to amend the FIXED text is section 16.
 - D4: The project handoff is not updated in this pull request, because `Work/meta/handoffs/project-handoff.md` exists only on PR 8's branch and editing it here would conflict. Assumption: add the PR 9 row after PR 8 merges. This departs from R1 until done; flagged in section 16.
@@ -71,7 +72,7 @@ None, original work. (Fixes made after ChatGPT's findings are in section 13.)
 - Limit: ChatGPT cannot verify its own project settings screen; Claude read the saved Instructions back and confirmed no "31 Dec 2026" text.
 - Limit: ChatGPT still sees a cached `/mnt/data/current-state.md` in the old chat only.
 - Roll back: revert the branch commits; restore Instructions from `/tmp/gptsync/old.txt` (local only, so copy it to the repo if wanted).
-- Pre-audit check output is run for this handoff and pasted in the pull request.
+- Pre-audit check on this handoff: pass, 12 bug rows (Dec 22).
 
 ## 13. Bug log
 | ID | Item | What is wrong | Kind | Severity | Found | Status | Fix or note | Checked by |
@@ -83,11 +84,11 @@ None, original work. (Fixes made after ChatGPT's findings are in section 13.)
 | B05 | A1 | Guide understated ChatGPT's repo access | work defect | minor | ChatGPT | fixed verified | Access line replaced | ChatGPT |
 | B06 | A1 | Guide step 2 and instructions said the auditor fixes or re-reports bugs, conflicting with a read-only role | work defect | minor | ChatGPT | fixed verified | Reworded in guide and `project-instructions.md` | ChatGPT |
 | B07 | A1 | FIXED check was noisy: flagged unrelated untracked files, and the script flagged itself as a banned-string hit | work defect | minor | Claude | fixed verified | Scope limited to the task folder; script and skill excluded | Claude only |
-| B08 | A1 | `proposed-claude-md-rules.md` still said "not in force" after approval | work defect | minor | Claude | fixed unverified | Header note added in this pull request | none yet |
-| B09 | A1 | Skill FIXED text and template section 2 say the auditor fixes bugs, conflicting with a read-only ChatGPT | process defect | minor | ChatGPT | awaiting owner | Clarified in new skill section only | none |
-| B10 | A1 | Project handoff not updated in this pull request (R1) | process defect | minor | Claude | awaiting owner | Deferred to avoid conflict with PR 8; see D4 | none |
+| B08 | A1 | `proposed-claude-md-rules.md` still said "not in force" after approval | work defect | minor | Claude | fixed unverified | Header note added in this pull request | Claude only, not independent |
+| B09 | A1 | Skill FIXED text and template section 2 say the auditor fixes bugs, conflicting with a read-only ChatGPT | process defect | minor | ChatGPT | fixed unverified | Rahul answered yes Dec 22: owner note added to template section 2 and a bullet to the skill FIXED section (both dated Dec 22, his approval) | none yet |
+| B10 | A1 | Project handoff not updated in this pull request (R1) | process defect | minor | Claude | awaiting owner | Rahul answered yes Dec 22 to a follow-up after PR 8 merges; not yet done, PR 8 still open | none |
 | B11 | A1 | Script not yet run on a real handoff | environment | minor | Claude | open | First real use: PR 8 `handoff-04.md` | none |
-| B12 | A1 | Dec 22 rule not in `anchor-decisions-live.jsonl` (ChatGPT's copy ends at DEC-282) | out of scope | minor | ChatGPT | won't fix | Rahul's rules say no decision IDs; rule lives in `CLAUDE.md` | none |
+| B12 | A1 | Dec 22 rule not in `anchor-decisions-live.jsonl` (ChatGPT's copy ends at DEC-282) | out of scope | minor | ChatGPT | fixed unverified | Rahul answered yes Dec 22: decision file `Brain/MACHINE/decisions/2026-12-22-claude-chatgpt-audit-loop.md` (no ID, per rule). ChatGPT's uploaded ledger copy is unchanged | none yet |
 
 ## 14. Dropped-rules check
 | Rule | Where it appears |
@@ -107,6 +108,7 @@ None, original work. (Fixes made after ChatGPT's findings are in section 13.)
 - Next for the work: use the loop on PR 8's real audit; run the script on `handoff-04.md` (B11).
 
 ## 16. For the owner
+Answers, Dec 22: question 1 yes (merge), 2 yes, 3 yes, 4 yes, 5 yes. Questions as asked:
 1. Merge pull request 9 after reading this? (Waits on you.)
 2. B09: amend the FIXED wording in the skill and template section 2 so it says the auditor proposes exact fixes where it cannot edit, or keep the clarification only in the new section?
 3. B10: after PR 8 merges, add the PR 9 row to `Work/meta/handoffs/project-handoff.md`. OK to do that as a small follow-up?

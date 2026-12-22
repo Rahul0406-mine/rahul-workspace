@@ -12,6 +12,7 @@ description: Audit any piece of work through handoff files. Write a handoff from
 - GitHub is the source of truth. One pull request is one meaningful work cycle and its handoff is committed in that same pull request; small tasks need no pull request or handoff. Preserve history, promote only reusable knowledge. Never commit secrets or sensitive information. (Rahul, Dec 20)
 - Every document has a fixed section that is never changed unless Rahul asks; only he decides or changes it. (Rahul, Dec 19)
 - Artifacts are not a knowledge base: only reusable templates, reference consulted again and again, or visuals. (Rahul, Dec 19)
+- Where an auditor cannot edit files (ChatGPT), "fix" in the protocol means returning each fix as exact before and after text; the session that ran the audit applies it, and only Claude writes to the repo. The Claude and ChatGPT loop in the section below is approved. (Rahul, Dec 22)
 
 ## Files
 - `template.md`: the handoff template, version 3 (Dec 20), 16 sections. Section 2 is the fixed audit protocol, approved by Rahul on Dec 20. Section 3 holds Rahul's rules for the task. This file in GitHub is the authoritative copy. The artifact "Handoff template for audits" (https://claude.ai/artifact/XL56pRSwxRohYFNn8ARNZc) is a reference only and never overrides it; if they differ, this file wins.
