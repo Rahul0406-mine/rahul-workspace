@@ -21,7 +21,7 @@ done < <( { git diff --name-only "$base"...HEAD --diff-filter=AM; git ls-files -
 
 # 2. banned stale strings in changed files
 for b in "${banned[@]}"; do
-  hits=$( { git diff --name-only "$base"...HEAD --diff-filter=AM; git ls-files --others --exclude-standard; } 2>/dev/null | sort -u | while read -r f; do [ -f "$f" ] && grep -l -- "$b" "$f"; done | grep -v -e '/handoffs/' -e 'scripts/pre-audit-check.sh' -e 'handoff-audit/SKILL.md')
+  hits=$( { git diff --name-only "$base"...HEAD --diff-filter=AM; git ls-files --others --exclude-standard; } 2>/dev/null | sort -u | while read -r f; do [ -f "$f" ] && grep -l -- "$b" "$f"; done | grep -v -e '/handoffs/' -e '^Work/meta/chatgpt/logs/' -e 'scripts/pre-audit-check.sh' -e 'handoff-audit/SKILL.md')
   [ -n "$hits" ] && { echo "BANNED STRING '$b' in:"; echo "$hits"; fail=1; }
 done
 

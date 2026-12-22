@@ -3,6 +3,7 @@
 ## FIXED (only Rahul changes this section)
 - "Have a chat with chatgpt" means the Orca browser at chatgpt.com, in the project "Workspace". (Rahul, Dec 22)
 - The auditor gets the handoff and the one-line prompt, never a hint-laden prompt unless Rahul asks. (Rahul, Dec 22)
+- Every conversation with ChatGPT is logged in the repo, one file per chat. (Approved by Rahul, Dec 22)
 
 ## Steps (Orca command line: `ORCA_CLI_COMMAND`, else `orca-ide`; never bare `orca` on Linux)
 1. `tab list --json` to get the browser page id. Pin it.
@@ -12,6 +13,7 @@
 5. Read the reply with `exec --command read`; cut at "Latest response". Check only the tail first: if it ends in "Thinking" or a status line, it is still working.
 6. Wait time is 3 to 10 minutes for an audit. Poll at most every 2 minutes, in the background, never a foreground sleep over 100 seconds (the command times out).
 7. Never paste ChatGPT's suggested text unchecked: check each before text against the file, apply, then log it.
+8. After every exchange, save the chat: `bash scripts/save-chatgpt-chat.sh <chat-url> Work/meta/chatgpt/logs/YYYY-MM-DD-<topic>.md "<title>"`. Add a row to `Work/meta/chatgpt/logs/README.md` and commit both in the same pull request as the work. The script never overwrites: when a saved chat continues, save it again under a new topic name.
 
 ## Before sending
 `bash scripts/pre-audit-check.sh <handoff>` passes, branch is pushed, Sources match `sources-expected.md`, handoff section 8 names the commit.
