@@ -145,8 +145,11 @@ def main():
         del topics[tid]
     for t in topics.values():
         t["related"] = {k: v for k, v in t["related"].items() if k in topics}
-    data["sources"][src["id"]] = {k: src.get(k) for k in ("title", "speaker", "file", "link")}
-    data["sources"][src["id"]]["interests"] = interests
+    if any(src["id"] in t["sources"] for t in topics.values()):
+        data["sources"][src["id"]] = {k: src.get(k) for k in ("title", "speaker", "file", "link")}
+        data["sources"][src["id"]]["interests"] = interests
+    else:
+        data["sources"].pop(src["id"], None)
 
     fixed = f"{FIXED}\nNone yet.\n"
     if page.exists():
