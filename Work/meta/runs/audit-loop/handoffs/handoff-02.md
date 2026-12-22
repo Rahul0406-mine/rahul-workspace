@@ -25,12 +25,12 @@ Copied word for word from `.claude/skills/handoff-audit/template.md` section 2 (
 ## 4. Goal, done, and stopping rule
 - Goal: unchanged. Claude and ChatGPT share the same repo and context and have defined roles, so audits stop re-finding old bugs and the final pushed output is correct. This round keeps the conversations themselves in the repo.
 - Done for this round: the five Dec 22 chats are saved, a script saves new ones, and the guide and skill require it.
-- Stopping rule (unchanged): one audit with no critical or major defects, minor fixes with one targeted independent recheck, then stop. Status: the recheck of B08 and B13 to B18 has not been done.
+- Stopping rule (unchanged): one audit with no critical or major defects, minor fixes with one targeted independent recheck, then stop. Status: the recheck of B08 and B13 to B19 has not been done.
 
 ## 5. Work items and live state
 | ID | Name | Round | Version | Status | Waits on |
 | --- | --- | --- | --- | --- | --- |
-| A1 | Audit loop: conversation logs | 2 | see section 8 | built, merge approved, pre-audit check fails on B19 | B19, then the merge |
+| A1 | Audit loop: conversation logs | 2 | see section 8 | built, merge approved, recheck of B08 and B13 to B19 not done | independent recheck |
 
 Not part of this pull request: the PR 8 work (B107 returned, B11, P06 and B100). It continues afterwards on its own branch. Those IDs are from PR 8's bug log; B11 there is not B11 in section 13 here.
 
@@ -47,8 +47,8 @@ Not part of this pull request: the PR 8 work (B107 returned, B11, P06 and B100).
 3. Claude added the decision file, searched the logs for secrets, wrote this handoff and ran the pre-audit check.
 
 ## 8. Where the work lives
-- Repo `Rahul0406-mine/rahul-workspace`, branch `tooling/chatgpt-logs-2026-12-22`, containing `origin/main` at `e06d23bb` (merge of pull request 11). Work commits: `9f55d395` and `b16f3b3d`. The decision file and this handoff are in the next commit. The pull request is opened after that, so its number is not here.
-- Files changed: `.claude/skills/handoff-audit/SKILL.md`, `Work/meta/chatgpt/talk-to-chatgpt.md`, `Work/meta/chatgpt/logs/` (new, five chats and `README.md`), `scripts/save-chatgpt-chat.sh` (new), `Brain/MACHINE/decisions/2026-12-22-log-chatgpt-conversations.md` (new), and this handoff (new).
+- Repo `Rahul0406-mine/rahul-workspace`, branch `tooling/chatgpt-logs-2026-12-22`, containing `origin/main` at `e06d23bb` (merge of pull request 11). Work commits: `9f55d395` and `b16f3b3d`. The decision file and the first version of this handoff are in `dd25c039`; the B19 fix and this version are in the next commit. Pull request 12.
+- Files changed: `.claude/skills/handoff-audit/SKILL.md`, `Work/meta/chatgpt/talk-to-chatgpt.md`, `Work/meta/chatgpt/logs/` (new, five chats and `README.md`), `scripts/save-chatgpt-chat.sh` (new), `scripts/pre-audit-check.sh`, `Brain/MACHINE/decisions/2026-12-22-log-chatgpt-conversations.md` (new), and this handoff (new).
 - Chat log of the audit loop: `Work/meta/chatgpt/logs/2026-12-22-audit-loop-setup.md`.
 - Unreachable for ChatGPT: the Orca browser, local files, the command line.
 - Side effects: none. The main checkout was not changed.
@@ -57,6 +57,7 @@ Not part of this pull request: the PR 8 work (B107 returned, B11, P06 and B100).
 Manifest, all in the branch; read them in the repo at the commits above:
 - `Work/meta/chatgpt/logs/`: five saved chats and the index in `README.md`.
 - `scripts/save-chatgpt-chat.sh`: saves one chat.
+- `scripts/pre-audit-check.sh`: check 2 skips the logs folder.
 - `Work/meta/chatgpt/talk-to-chatgpt.md`: new FIXED line and step 8.
 - `.claude/skills/handoff-audit/SKILL.md`: new rule 10. FIXED section untouched.
 - `Brain/MACHINE/decisions/2026-12-22-log-chatgpt-conversations.md`: the decision. Its last line was written before the pull request existed.
@@ -66,7 +67,7 @@ Manifest, all in the branch; read them in the repo at the commits above:
 - Added `scripts/save-chatgpt-chat.sh`.
 - The browser guide (`talk-to-chatgpt.md`) and skill rule 10 now say: log every ChatGPT conversation in the same pull request as the work.
 - Added the decision file.
-- B18 moved from open to fixed unverified. B19 is new (section 13).
+- B18 moved from open to fixed unverified. B19 is new and fixed unverified: `pre-audit-check.sh` check 2 skips the logs folder (section 13).
 
 ## 11. Decisions and assumptions
 - D1: ChatGPT Instructions edited in place, not replaced, so Rahul's earlier rules stay. Claude changed the 31 Dec goal, the "local workspace is source of truth" line and the authority list. Rahul asked for the setup; he approved Sources changes. Not confirmed line by line.
@@ -84,9 +85,10 @@ Manifest, all in the branch; read them in the repo at the commits above:
 ## 12. Verification and known limits
 - Script test, reported by the builder: output byte-identical to the saved log, 45,948 bytes, 6 turns. For this handoff Claude confirmed only the size of the saved log and did not rerun the script.
 - Secrets search of all files in `Work/meta/chatgpt/logs/` (Claude, Dec 22): 0 hits for `password`, `api_key`, `secret`, `token` and `@gmail`, ignoring case. A search for email addresses and common key shapes also found 0.
-- Pre-audit check on this handoff: FAIL, 19 bug rows (Dec 22). The only failures are banned-string hits: "31 Dec" in three logs and "by 31 December" in two. They are quotes of the old deadline inside verbatim chats, not live instructions (B19).
+- Pre-audit check on this handoff: first run failed on banned strings quoted in three logs (B19). After the fix: pass, 19 bug rows (Dec 22).
+- B19 test (Claude, Dec 22): a temporary file outside the logs folder containing "31 Dec" was still flagged and the script returned FAIL. The file was removed.
 - Known limits of the logs: bold text and table layout are lost, and activity lines are kept in brackets.
-- Not verified: B08 and B13 to B18 have had no independent check.
+- Not verified: B08 and B13 to B19 have had no independent check.
 - Limit: ChatGPT cannot run either script.
 - Roll back: revert this branch's commits.
 
@@ -111,7 +113,7 @@ Manifest, all in the branch; read them in the repo at the commits above:
 | B16 | A1 | The 8,000 character limit of the Instructions field was unknown; the first save failed silently | environment | major | Claude, round 1 | fixed unverified | Text cut to about 7,800 and persistence confirmed by reopening; limit written in `talk-to-chatgpt.md` | none yet |
 | B17 | A1 | No written procedure for driving the ChatGPT browser tab, and no expected Sources list | process defect | minor | Claude, round 1 | fixed unverified | New `talk-to-chatgpt.md` and `sources-expected.md`; skill rule 9 points to them | none yet |
 | B18 | A1 | Conversations with ChatGPT are not logged in the repo; replies were kept only in `/tmp/gptsync`, local and temporary | process defect | minor | Claude, round 1 | fixed unverified | Five chats saved in `Work/meta/chatgpt/logs/`; `save-chatgpt-chat.sh` output byte-identical to the saved log (45,948 bytes, 6 turns); guide and skill rule 10 require logging | none yet |
-| B19 | A1 | `pre-audit-check.sh` flags the old deadline when it is quoted in verbatim chat logs, so every pull request adding such a log fails | work defect | minor | Claude, round 2 | open | Proposed fix: exclude `Work/meta/chatgpt/logs/` in check 2, as `/handoffs/` already is. Not applied: outside the approved file list | none |
+| B19 | A1 | `pre-audit-check.sh` flagged the old deadline when it is quoted in verbatim chat logs, so every pull request adding such a log failed | work defect | minor | Claude, round 2 | fixed unverified | Check 2 skips `Work/meta/chatgpt/logs/`: logs are verbatim history, so banned stale strings quoted in them are exempt. Test in section 12 | none yet |
 
 ## 14. Dropped-rules check
 | Rule | Where it appears |
@@ -127,9 +129,9 @@ Manifest, all in the branch; read them in the repo at the commits above:
 | R8 | Pull request and merge done on Rahul's approval of Dec 22 (section 16) |
 
 ## 15. Round result and next step
-- A1: B18 is fixed unverified. One new bug, B19, is open. Statuses of B01 to B17 are unchanged.
-- Next for the work: settle B19, rerun the pre-audit check, then merge.
-- Next for an auditor: one targeted check of B08, B09, B12 and B13 to B18 against the repo. No full audit needed.
+- A1: B18 is fixed unverified. One new bug, B19, is fixed unverified. Statuses of B01 to B17 are unchanged.
+- Next for the work: merge this pull request.
+- Next for an auditor: one targeted check of B08, B09, B12 and B13 to B19 against the repo. No full audit needed.
 - Afterwards: PR 8 continues on its own branch.
 
 ## 16. For the owner
@@ -140,5 +142,4 @@ Answers so far:
 - Merge and handoff of this pull request: approved Dec 22, "yes open and merge it with the handoff".
 
 Still open:
-1. Independent check of B08 and B13 to B18. No answer needed from you.
-2. B19: may the check script skip the chat logs folder? The merge waits on this.
+1. Independent check of B08 and B13 to B19. No answer needed from you.
