@@ -1,3 +1,5 @@
+> History only. Written before the handoff-audit template was used, and superseded by `handoff-04.md` in this folder. Its bug and fix lists are carried into the bug log there. Do not audit this file as the current state.
+
 # Handoff: Secfix segmentation artifact, pilot run and audit (2026-12-22)
 
 ## FIXED (only Rahul changes this section)

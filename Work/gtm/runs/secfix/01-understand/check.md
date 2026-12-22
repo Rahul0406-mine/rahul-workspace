@@ -1,6 +1,9 @@
-pass
+fail: Rahul's approval is open (desk-test threshold met on a vendor-story sample)
 
-Reason: the desk test met its threshold: 27 of 37 published accounts with a stated trigger name a buyer request or requirement (needed: half of at least 20). This is evidence from vendor-published stories, not proof for small German-speaking companies. Passed on Rahul's delegation of 2026-12-19; Rahul's review is still open and must happen before phase 2 starts. The segment work in `../02-segment/` is a method-only dry run, not an approved move into phase 2. The evidence ledger now exists: `evidence-ledger.md`.
+## FIXED (only Rahul changes this section)
+- Rahul approves each phase gate before the next step. (Rahul, Dec 19)
+
+Reason: the desk test met its threshold: 27 of 37 published accounts with a stated trigger name a buyer request or requirement (needed: half of at least 20) (27 of all 54 accounts, exactly half, on the harsher count). This is evidence from vendor-published stories, not proof for small German-speaking companies. Desk-test threshold met; the gate is not passed until Rahul approves. Rahul's review is still open and must happen before phase 2 starts. The segment work in `../02-segment/` is a method-only dry run, not an approved move into phase 2. The evidence ledger now exists: `evidence-ledger.md`.
 
 | Gate condition | Met | Note |
 | --- | --- | --- |
