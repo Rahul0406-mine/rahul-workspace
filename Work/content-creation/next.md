@@ -29,12 +29,12 @@ Everything below is a plan by Claude. Rahul can change any of it.
 
 | Step | Result | Needs from Rahul | State on Dec 23, 1:20 AM |
 |---|---|---|---|
-| 1. Brand color and design | One locked look with colors, fonts, layouts and a video cover | Pick one of three looks | Three samples being made |
-| 2. Idea bank from YouTube | A topic map built from the 67 channels | Yes to the 30 test videos, then to each round | Video list being pulled on vicky |
-| 3. Pilot and lead magnet | One pilot run through its gate and one built lead magnet | Approve the gate, pick the lead magnet | Not started with the current pipeline |
+| 1. Brand color and design | One locked look with colors, fonts, layouts and a video cover | Pick one of three looks | Three looks made, no pick yet. On hold since 1:18 AM (Rahul: "for now keep the design on hold and only work on the yt work") |
+| 2. Idea bank from YouTube | A topic map built from the 67 channels | Yes to the 30 test videos, then to each round | First in line now. Video list being pulled on vicky |
+| 3. Pilot and lead magnet | One pilot run through its gate and one built lead magnet | Approve the gate, pick the lead magnet | Only a trial of the segment part exists (pull request 8, open). It chose no group because the evidence was too weak. The pilot itself has not started |
 | 4. The video | One finished video | Record it, approve it, publish it | Waits for steps 1 to 3 |
 
-Step 2 may start pulling while step 1 is being finished, because vicky does that work alone. Steps 3 and 4 wait their turn.
+Rahul put step 1 on hold for now, so step 2 runs first. Steps 3 and 4 wait their turn.
 
 ## Step 1: brand color and design
 
@@ -70,7 +70,7 @@ X and Instagram come after this. Full method: `plan.md` in pull request 17.
 
 The pilot is read here as the Secfix run, the first one with the current pipeline (v2.1, skill `gtm-pipeline`). It is hypothetical work, labelled as that, and nothing is sent to Secfix. The earlier Secfix files in `Work/gtm/runs/secfix/` follow the old method, so they are input, not finished steps.
 
-1. Run the research part, then the segment part, with at most 3 groups (Rahul, Dec 20). Each step's check must pass before the next.
+1. Read what the trial in pull request 8 found, so the same weak evidence is not used again. Then run the research part and the segment part, with at most 3 groups (Rahul, Dec 20). Each step's check must pass before the next.
 2. Run the offer part. It gives each group one service and one lead magnet idea, and the magnet gives the complete solution (Rahul, Dec 19).
 3. **Gate: Rahul approves the groups and offers.**
 4. Rahul picks one lead magnet. The five old ideas in `01-understand/lead-magnets.md` are untested and can only be a starting point.
@@ -101,11 +101,13 @@ The pilot is read here as the Secfix run, the first one with the current pipelin
 
 ## Wednesday, Dec 23
 
-1. Pick a look from the three samples, and finish the round of fixes.
-2. Say yes or no to the 30 test videos.
-3. vicky pulls the first 10 and reports what they used.
+Only the YouTube work, until Rahul takes the design up again.
 
-**Good day:** the look is locked and the first 10 scripts are in.
+1. Check the video list for all 67 channels.
+2. Say yes or no to the 30 test videos.
+3. vicky pulls the scripts of the first 10 and reports what they used.
+
+**Good day:** the first 10 scripts are read and we know what they cost in limits.
 
 ## Open questions for Rahul
 
@@ -114,5 +116,5 @@ The pilot is read here as the Secfix run, the first one with the current pipelin
 
 ## Later, in one sitting
 
-- Settle pull requests 2, 6, 8, 10, 17 and 18, and the style library branches. Don't merge pull request 18 as it is, because it brings in the whole unmerged library.
+- Settle pull requests 2, 8, 10, 17 and 18, and the style library branches. Don't merge pull request 18 as it is, because it brings in the whole unmerged library.
 - Content library in Notion: on hold until there is something published.
