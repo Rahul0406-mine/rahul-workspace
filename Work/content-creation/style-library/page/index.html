@@ -95,7 +95,7 @@ const btns=id=>L.map(m=>`<button data-m="${m}" aria-pressed="${P[id]?.mark===m}"
 function paint(id){const c=document.querySelector(`.c[data-id="${id}"]`);if(c){c.className='c '+(P[id]?.mark||'');c.querySelector('.marks').innerHTML=btns(id)}if(cur===id)$('dm').innerHTML=btns(id)}
 const media=(x,big)=>x.file.endsWith('.mp4')?`<video src="${esc(x.file)}" poster="${esc(x.file.replace('.mp4','.jpg'))}" muted loop playsinline preload="none" ${big?'autoplay controls':''}></video>`:`<img src="${esc(x.file)}" alt="${esc(x.shows)}" loading="lazy" decoding="async">`;
 const E=['','Minutes','Under an hour','An hour or two','Half a day','Specialist work'];
-const card=e=>`<article class="c ${P[e.id]?.mark||''}" data-id="${e.id}"><button class="pic" data-o aria-label="Open ${esc(e.name)}">${media(e.examples[0])}</button><button class="t" data-o tabindex="-1">${esc(e.name)}<span>Effort ${e.effort.score} of 5</span></button><div class="marks">${btns(e.id)}</div></article>`;
+const card=e=>`<article class="c ${P[e.id]?.mark||''}" data-id="${e.id}"><button class="pic" data-o aria-label="Open ${esc(e.name)}">${e.examples[0]?media(e.examples[0]):`<span style="display:grid;place-items:center;height:100%;min-height:160px;padding:16px">Link only</span>`}</button><button class="t" data-o tabindex="-1">${esc(e.name)}<span>Effort ${e.effort.score} of 5</span></button><div class="marks">${btns(e.id)}</div></article>`;
 function tabs(){const n=g=>D.filter(e=>g==='all'||e.group===g).length;$('tabs').innerHTML=[['all','All'],...G].map(g=>`<button data-g="${g[0]}" aria-pressed="${S.g===g[0]}">${g[1]}<small>${n(g[0])}</small></button>`).join('');
  const c=m=>Object.entries(P).filter(([i,p])=>by[i]&&p.mark===m).length;$('sub').textContent=`${D.length} styles. Marked so far: ${c('yes')} yes, ${c('maybe')} maybe, ${c('no')} no. Open a style for bigger examples, a prompt and a recipe.`}
 function fams(){$('fam').innerHTML='<option value="">All families</option>'+[...new Set(D.filter(e=>S.g==='all'||e.group===S.g).map(e=>e.family))].map(f=>`<option>${esc(f)}</option>`).join('');$('fam').value=S.fam;if($('fam').selectedIndex<0){S.fam='';$('fam').value=''}}
@@ -109,7 +109,7 @@ function fig(e,x){const o=e.group==='color'&&x.file.includes('-portrait')?'portr
  return`<figure class="ex">${m}<figcaption><b>${esc(x.shows)}</b><br>${x.kind==='real'?cred(x):k+(x.uses||[]).map(u=>'Photo: '+cred(u)).join('. ')}</figcaption></figure>`}
 function open(id){cur=id;const e=by[id],r=e.recognize;
  $('dm').innerHTML=btns(id);
- $('body').innerHTML=`<div>${e.examples.map(x=>fig(e,x)).join('')}</div><div class="tx"><h2>${esc(e.name)}</h2><p>${esc(e.oneLine)}</p>
+ $('body').innerHTML=`<div>${e.examples.map(x=>fig(e,x)).join('')||`<p>${esc(e.noPicture)}</p>`}</div><div class="tx"><h2>${esc(e.name)}</h2><p>${esc(e.oneLine)}</p>
  ${e.palette?.length?`<div class="sw">${e.palette.map(c=>`<i style="background:${esc(c.hex)}" title="${esc(c.role)} ${esc(c.hex)}"></i>`).join('')}</div>`:''}
  <h3>In a GTM post or video</h3><p>${esc(e.gtm)}</p>
  <h3>How to recognize it</h3><dl>${Object.entries({Color:r.color,Type:r.type,Light:r.light,Shape:r.shape,...(e.sound?{Sound:e.sound}:{})}).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>

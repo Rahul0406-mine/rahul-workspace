@@ -24,15 +24,22 @@ A set of looks to choose Rahul's brand design from: art and illustration, photog
 | Group | Styles | With two examples | With one | Found pictures | Made by us |
 |---|---|---|---|---|---|
 | Art and illustration | 44 | 22 | 22 | 43 | 23 |
+| Art: artists (`art-d.json`) | 35 | 16 | 10 | 38 | 4 |
+| Art: tools and materials (`art-e.json`) | 20 | 8 | 12 | 24 | 4 |
+| Art: Japanese and world traditions (`art-f.json`) | 30 | 21 | 9 | 50 | 1 |
 | Photography | 36 | 32 | 4 | 68 | 0 |
 | Film looks and color grades | 31 | 31 | 0 | 0 | 62 |
 | Graphic design | 52 | 21 | 31 | 8 | 65 |
 | Video and motion | 18 | 0 | 18 | 0 | 18 |
-| All | 181 | 106 | 75 | 119 | 168 |
+| All | 266 | 151 | 106 | 231 | 177 |
+
+9 artists have no picture, because their work is still in copyright: they link to a museum or the artist's official site.
 
 ## What one entry holds
 
 Name, one line, how to recognize it (color, type, light, shape), where it is used well, how it could look in a GTM post or video, effort from 1 to 5 for one person, a prompt, a recipe with free tools, what goes wrong, close neighbors, links, and 1 or 2 examples.
+
+Most pictures are stored here. The free pictures for artists, tools and traditions are linked instead: the example has a `url` (a direct Wikimedia address) in place of a `file`. An entry with no free picture has an empty `examples` list and a `noPicture` reason.
 
 Each example has a kind:
 - `real`: a found image, public domain or Creative Commons, with author, source link and license.
@@ -58,7 +65,7 @@ To add a style: add an entry, add its picture with `find.py add` or a render, lo
 ## Left out
 
 - Paid preset and LUT packs, and exact copies of any brand's film simulation. Ours are approximations.
-- Art: Minimalist and abstract expressionist painting, Dada and Surrealist paintings still in copyright, street murals, tattoo flash, Chinese ink painting, Indian miniature and folk art such as Madhubani and Warli, graphic novel noir.
+- Art: Minimalist painting, Dada and Surrealist paintings still in copyright, street murals, tattoo flash, graphic novel noir.
 - Photography: wedding, food, sports, wildlife, fashion editorial, underwater, star trails, tilt-shift, pinhole, cyanotype.
 - Film and color: CineStill 50D, Ilford HP5, Kodak Vision3 stocks, Polaroid variants, split toning as its own look.
 - Design: Victorian and Art Nouveau lettering, corporate slide template look, skeuomorphic app icons, acid graphics, Frutiger Aero, solarpunk, fluid blob shapes.

@@ -14,6 +14,17 @@ Written Dec 23, 2026. Branch `content/style-library-2026-12-22`. Not merged, no 
 - `python3 tools/check.py` prints ALL GOOD. All Wikipedia and Wikimedia Commons pages linked before the last seven second examples exist (bulk query). blender.org refuses automated checks.
 - No painting or historic print picture is missing: 22 styles, two each.
 
+## Added on Dec 22 in the cloud: the real art
+
+Branch `content/style-library-real-art-2026-12-22`, based on this one. Not merged, no pull request. Work is paused on Rahul's word until ChatGPT has done its part.
+
+- 85 new entries: 35 artists, 20 tools and materials, 30 Japanese and world traditions. 76 have a picture, 9 are link only (still in copyright).
+- 112 pictures are linked from Wikimedia, not stored, because the cloud machine could not download them. Author and license were read from each file's Commons data. Each was looked at as a small preview, not full size. If Wikimedia renames a file, the picture breaks.
+- 9 pictures are our own, drawn by `renders/art/real_art.py`. None copies a real painting.
+- `check.py`, `build.py` and the page now accept linked pictures and link-only entries. The page change was not opened in a browser. Published as an artifact, the page may block pictures from other sites, so download them first.
+- Facts, dates and "used well" lines come mostly from memory. Copyright status differs by country and is not legal advice. Prompts were not run.
+- Weak pictures: Gond (shows a painter at work), Aboriginal dot painting (a dish, painter not named), truck art and papel picado second pictures (small files), graffiti (wall painters not named). Warli second picture: the license covers the photo, the painting may have its own rights.
+
 ## Left to do
 
 1. Build the page: `python3 tools/build.py OUTPUT_FOLDER` (needs ImageMagick). It writes `index.html`, `data.json`, the media and `files.txt`. About 300 files, over the 256 file limit of one artifact publish call, so publish in two calls.

@@ -23,9 +23,12 @@ for g in a or['art','photo','color','design','video']:
                 if k!='examples'and re.search('[\u2013\u2014]',json.dumps(v,ensure_ascii=False)):p('dash character in '+k)
             if 'FILL' in json.dumps(e):p('FILL left in')
             xs=e.get('examples',[]);ex+=len(xs)
-            if not 1<=len(xs)<=2:p(f'{len(xs)} examples, need 1 or 2')
+            if not xs and e.get('noPicture'):pass # still in copyright: linked only, reason is given
+            elif not 1<=len(xs)<=2:p(f'{len(xs)} examples, need 1 or 2')
             for x in xs:
-                if not(R/x.get('file','none')).is_file():p('file missing '+str(x.get('file')))
+                if x.get('url'): # free picture kept at its source, not stored here
+                    if not re.match(r'https://(upload|thumb)\.wikimedia\.org/\S+$',x['url'])or x.get('file'):p('linked picture needs one direct Wikimedia url')
+                elif not(R/x.get('file','none')).is_file():p('file missing '+str(x.get('file')))
                 used.add(x.get('file'));used.update(u['file'] for u in x.get('uses',[]))
                 for k in('kind','title','author','source','license','shows'):
                     if not x.get(k):p('example missing '+k)
