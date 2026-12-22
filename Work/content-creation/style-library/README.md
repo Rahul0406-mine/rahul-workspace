@@ -17,6 +17,7 @@ A set of looks to choose Rahul's brand design from: art and illustration, photog
 | `luts/` | 31 color looks as `.cube` files for DaVinci Resolve, CapCut or Premiere. Our own approximations. |
 | `renders/` | HTML source of every example we made. Change the words and render again to get a real post. |
 | `page/` | The browse page. |
+| `sheets/` | All pictures on 10 labelled sheets, for looking at everything at once or giving to ChatGPT. `index.md` lists every number with a direct link to each picture. Made by `tools/sheets.py`. |
 | `tools/` | `find.py` (free images), `render.mjs` (HTML to image or clip), `luts.py` (color looks), `check.py` (format check), `build.py` (page data). |
 
 ## How many
