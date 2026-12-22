@@ -25,7 +25,7 @@ python3 .claude/skills/pick-videos/scripts/pick_videos.py LIST... --out picks.md
 ## How it ranks
 
 - Each creator is judged alone, short videos (180 seconds or less, Shorts and Reels) apart from long ones.
-- Score = views divided by the median views of the videos published nearest in time (up to `--window`, itself excluded), so old videos are not favoured for having had longer to collect views.
+- Score = views divided by the median views of the videos published nearest in time (up to `--window`, itself excluded), so old videos are not favoured for having had longer to collect views. This only works when a group has more than `--window` + 1 videos; otherwise every video is compared with all the others, and the pick list says so.
 - Videos younger than `--min-age-days` are left out of picks and of the median.
 - A group with fewer than `--min-group` usable videos gets no picks.
 - Rows with missing views or date are listed as skipped, never guessed.

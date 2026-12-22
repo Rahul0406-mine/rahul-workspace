@@ -94,6 +94,8 @@ def main():
         if len(vids) < a.min_group:
             lines += [f"Too few to judge (need {a.min_group}). No picks.", ""]
             continue
+        if len(vids) - 1 <= a.window:
+            lines += [f"Only {len(vids)} videos, so each one is compared with all the others and age is not adjusted: older videos may score higher.", ""]
         vids.sort(key=lambda v: v["date"])
         for i, v in enumerate(vids):
             near = sorted((j for j in range(len(vids)) if j != i),
