@@ -23,6 +23,11 @@ def get(u,**k):
         return r
     raise SystemExit('rate limited, try again later: '+u)
 txt=lambda s:re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',s or ''))).strip()
+def small(i):
+    # full-size originals are throttled hard, scaled copies are not
+    u=(i.get('thumburl')or i['url']).split('?')[0]
+    if '/thumb/' in u or i['width']<=330 or '/commons/' not in u:return u
+    return u.replace('/commons/','/commons/thumb/')+('/500px-' if i['width']>500 else '/330px-')+u.rsplit('/',1)[1]+('.jpg' if u.lower().endswith(('.tif','.tiff')) else '')
 def commons(params):
     q=dict(action='query',format='json',prop='imageinfo',iiprop='url|extmetadata|size|mime',iiurlwidth=960,**params)
     ps=get('https://commons.wikimedia.org/w/api.php',params=q).json().get('query',{}).get('pages',{})
@@ -30,7 +35,7 @@ def commons(params):
     for p in sorted(ps.values(),key=lambda p:p.get('index',0)):
         if 'imageinfo' not in p:continue
         i=p['imageinfo'][0];m={k:txt(str(v.get('value','')))for k,v in i.get('extmetadata',{}).items()}
-        o.append(dict(id=p['title'],title=re.sub(r'\.\w+$','',p['title'][5:]),author=m.get('Artist','')[:120]or'Unknown',date=m.get('DateTimeOriginal','')[:40],license=m.get('LicenseShortName',''),licenseUrl=m.get('LicenseUrl',''),source=i['descriptionurl'],img=i.get('thumburl')or i['url'],size=f"{i['width']}x{i['height']}",desc=m.get('ImageDescription','')[:160]))
+        o.append(dict(id=p['title'],title=re.sub(r'\.\w+$','',p['title'][5:]),author=m.get('Artist','')[:120]or'Unknown',date=m.get('DateTimeOriginal','')[:40],license=m.get('LicenseShortName',''),licenseUrl=m.get('LicenseUrl',''),source=i['descriptionurl'],img=small(i),size=f"{i['width']}x{i['height']}",desc=m.get('ImageDescription','')[:160]))
     return o
 def ov(r):
     l=r['license'];n={'cc0':'CC0','pdm':'Public domain'}.get(l,f"CC {l.upper()} {r.get('license_version')or''}".strip())

@@ -12,19 +12,24 @@
    "shape": "Very wide 2.39:1 frame, slow push-ins, shots of 1.5 to 4 seconds, plain cuts."
   },
   "sound": "Slow music, room sound, calm voice over.",
-  "usedWell": "Travel and day in the life videos.",
-  "gtm": "You drive to a buyer meeting while a subtitle gives the one lesson.",
+  "usedWell": "The film The Secret Life of Walter Mitty from 2013 for wide travel shots, and Peter McKinnon's YouTube videos.",
+  "gtm": "The morning of your first client meeting: coat, train window, notebook, door. One subtitle per shot tells what you prepared and what you left out.",
   "effort": {
    "score": 3,
    "why": "Filming several good shots takes longer than the edit."
   },
   "prompt": "Cinematic travel vlog shot, bearded man in a red beanie beside a mountain road, 2.39:1 frame with black bars, teal shadows and warm skin, soft evening light, slow handheld push-in, shallow focus, light film grain, small white widely spaced title in the center.",
-  "recipe": "DaVinci Resolve: 24 fps, 2.39:1 output blanking, shadows toward #0B5A66, highlights toward #FF9A4A, grain low. Hold shots 2 to 4 seconds.",
+  "recipe": "Film at 24 fps with a shutter of 1/50, near sunset or beside a window. In DaVinci Resolve set output blanking to 2.39:1, push shadows toward #0B5A66 and highlights toward #FF9A4A, grain low. Hold shots 2 to 4 seconds with a slow 100 to 106% push. Title in Jost 40 px, letters spaced wide.",
   "watchOut": "Bars and a heavy teal grade over dull shots.",
   "related": [
    "archive-pan-zoom"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Peter McKinnon",
+    "url": "https://www.youtube.com/@PeterMcKinnon"
+   }
+  ],
   "examples": [
    {
     "file": "images/video/cinematic-vlog-letterbox-made.mp4",
@@ -82,19 +87,24 @@
    "shape": "One slow move per photo toward a detail, 3 to 6 seconds each, long dissolves."
   },
   "sound": "Calm narrator, solo piano or fiddle.",
-  "usedWell": "Ken Burns films such as The Civil War.",
-  "gtm": "A 1900s telephone exchange opens your post on how cold calling began.",
+  "usedWell": "Ken Burns's series The Civil War from 1990, and the 1957 Canadian film City of Gold, which came before it.",
+  "gtm": "A one minute history of the sales call: slow moves across old photos of switchboards and travelling salesmen, ending on a plain photo of your own desk today.",
   "effort": {
    "score": 2,
    "why": "Free archive photos and one zoom each."
   },
   "prompt": "Black and white archive photograph of telephone operators at a switchboard, early 1900s, warm sepia tint, dust specks and fine scratches, very slow zoom toward one worker, soft dissolve to the next photo, small cream italic serif caption at lower left, documentary mood.",
-  "recipe": "CapCut: photo 5 seconds, scale keyframes 110 to 150%, grayscale, light sepia, 0.6 second dissolve. Photos from the Library of Congress.",
+  "recipe": "Get free photos at 2000 px or wider from the Library of Congress. In CapCut give each photo 5 seconds, with scale keyframes from 110 to 150% moving toward a face or hand. Turn it grey, add light sepia, and use 0.6 second dissolves. Captions in Libre Caslon Italic 44 px, #F3E6CC, lower left.",
   "watchOut": "Zooming fast, or moving toward nothing important.",
   "related": [
    "cinematic-vlog-letterbox"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Ken Burns effect, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ken_Burns_effect"
+   }
+  ],
   "examples": [
    {
     "file": "images/video/archive-pan-zoom-made.mp4",
@@ -152,14 +162,14 @@
    "shape": "8 to 12 poses a second, visible jumps, locked camera."
   },
   "sound": "Paper taps and clicks, light ukulele or percussion.",
-  "usedWell": "Aardman films such as Wallace and Gromit; small product clips.",
-  "gtm": "Paper notes hop across your desk and spell SIGNAL.",
+  "usedWell": "Aardman's Wallace and Gromit films, and the short film Fresh Guacamole by PES, made with everyday objects.",
+  "gtm": "A messy pile of business cards on your desk sorts itself into two stacks, fits and does not fit, and one card walks forward to the camera.",
   "effort": {
    "score": 4,
    "why": "Each second needs about ten photos."
   },
   "prompt": "Stop motion top view of a wooden desk, coffee cup sliding by itself, orange, yellow and teal paper squares hopping in and spelling a word, handmade cut edges, real shadows, slight light flicker, ten poses per second, small position jumps, locked camera.",
-  "recipe": "Phone on a tripod, locked exposure, Stop Motion Studio at 10 fps, move objects 1 cm per photo.",
+  "recipe": "Fix a phone above the desk on an arm and lock focus and exposure. Close the curtains and use one lamp. In Stop Motion Studio set 10 fps and move each object about 1 cm per photo, so 5 seconds needs 50 photos. Add 3 still frames at each stop, and a paper tap on every landing.",
   "watchOut": "Automatic exposure and a bumped camera.",
   "related": [
    "object-turntable"
@@ -209,19 +219,24 @@
    "shape": "Rolling noise band, bent bottom edge, handheld zooms."
   },
   "sound": "Tape hiss, muffled synth.",
-  "usedWell": "Nostalgic intros and music videos.",
-  "gtm": "A joke clip: how sales outreach looked in 1994.",
+  "usedWell": "The horror film V/H/S from 2012 and the short film Kung Fury from 2015, both made to look like worn tapes.",
+  "gtm": "A fake 1994 training tape on how to sell by phone, with you as the overly cheerful trainer and PLAY blinking in the corner.",
   "effort": {
    "score": 1,
    "why": "One preset does most of it."
   },
   "prompt": "1990s home video of a teal vintage car parked by a red brick building, soft low resolution, color bleeding to the right, purple blacks, scan lines, white tracking noise rolling through frame, bent bottom edge, blocky white PLAY text, slow handheld zoom.",
-  "recipe": "CapCut VHS effect, or in Resolve shrink to 480p, blur color 9 px, shift it 20 px right, add noise. VT323 text.",
+  "recipe": "In CapCut add a VHS effect at about 60%. Or in DaVinci Resolve shrink the clip to 480p and scale it back, blur the color 9 px and shift it 20 px right, then add noise. Crop to 4:3. Roll a noise band through every 3 to 4 seconds. VT323 text at 70 px.",
   "watchOut": "Clean sharp text on top of damaged footage.",
   "related": [
    "glitch-look"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Kung Fury, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kung_Fury"
+   }
+  ],
   "examples": [
    {
     "file": "images/video/vhs-look-made.mp4",
@@ -261,19 +276,24 @@
    "shape": "Bursts of 0.2 to 0.5 second, sideways slices, blocks, then calm."
   },
   "sound": "Digital stutter, buzz, sudden silence.",
-  "usedWell": "Tech intros and transitions.",
-  "gtm": "NOISE breaks and turns into SIGNAL over your face.",
+  "usedWell": "Spider-Man: Into the Spider-Verse, where characters glitch between worlds, and Ubisoft's Watch Dogs games.",
+  "gtm": "You read a bad automated email aloud. The picture breaks up on the wrong first name, then snaps back to calm for your fixed version.",
   "effort": {
    "score": 2,
    "why": "Presets are quick; timing takes care."
   },
   "prompt": "High contrast black and white portrait of a woman, digital glitch burst, horizontal slices shifted sideways, red green blue channel split, small cyan, magenta and yellow blocks, huge white sans word across the lower third, thin scan lines, sudden break then a calm frame.",
-  "recipe": "CapCut glitch for 6 to 10 frames on a cut, or three copies in screen mode, each one channel, moved 20 px.",
+  "recipe": "In CapCut place a glitch effect for 6 to 10 frames right on a cut. By hand: stack three copies in screen mode, keep one color channel in each, move them 20 px apart for 2 frames at a time, and slide 5 to 8 level slices sideways. Then hold at least 1 second of clean picture.",
   "watchOut": "Constant glitching that hides the message.",
   "related": [
    "vhs-look"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Glitch art, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Glitch_art"
+   }
+  ],
   "examples": [
    {
     "file": "images/video/glitch-look-made.mp4",
@@ -313,19 +333,24 @@
    "shape": "Camera follows the line tip, pins pop at stops, then pulls out."
   },
   "sound": "Soft whoosh, a tap per pin.",
-  "usedWell": "Travel videos and Indiana Jones style map scenes.",
-  "gtm": "The route runs from Signal to First reply to Meeting.",
+  "usedWell": "The red travel line in Raiders of the Lost Ark, and the map scenes in Johnny Harris's videos.",
+  "gtm": "A post on how one deal really happened: the line leaves a conference, stops at a comment, a coffee and a long silence, then reaches the signed contract.",
   "effort": {
    "score": 2,
    "why": "One path and one camera move."
   },
   "prompt": "Flat abstract city map, cream streets and pale blocks, light blue river, thick red route line drawing itself along the streets, camera following the tip, navy pins with white labels popping up at each stop, then a smooth pull out to the full route.",
-  "recipe": "After Effects trim paths, or HTML canvas with setLineDash. Line 12 px, white edge 20 px, 3 seconds with easing.",
+  "recipe": "Draw a simple map in Figma, never a copied one, and export SVG. In HTML animate the line with stroke-dashoffset over 3 seconds, ease in and out. Line 12 px #F0452E on a 20 px white edge. Follow the tip at 2x zoom, pop each pin over 0.25 seconds, then pull out over 1 second.",
   "watchOut": "Copying a real map service or adding too many stops.",
   "related": [
    "minimal-mono-motion"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Johnny Harris",
+    "url": "https://www.youtube.com/@johnnyharris"
+   }
+  ],
   "examples": [
    {
     "file": "images/video/animated-route-line-made.mp4",
@@ -353,19 +378,24 @@
    "shape": "One dot becomes many, wide empty space, eased moves, full screen invert."
   },
   "sound": "One soft tick per move, near silence.",
-  "usedWell": "Product teasers and title cards.",
-  "gtm": "Many dots, one grows: that is the signal.",
+  "usedWell": "Apple's 2013 film about its design values, all dots and lines, and Saul Bass's titles for The Man with the Golden Arm.",
+  "gtm": "A teaser for your post on focus: a hundred small dots drift apart until ten are left, then three, and the line says who you should write to.",
   "effort": {
    "score": 3,
    "why": "Simple shapes, but timing must be exact."
   },
   "prompt": "Minimal black and white motion graphic, one solid black circle on a white screen, it splits into an even grid of small dots, one dot grows, then expands until the screen turns black, a single white sans line appears, flat, precise eased movement, wide empty space.",
-  "recipe": "Figma Smart Animate or Jitter, 600 ms ease in and out, one move at a time, Inter Medium.",
+  "recipe": "In Figma draw each state as its own 1080 x 1080 frame and join them with Smart Animate, or use Jitter. Moves last 600 ms with ease in and out, with 300 ms of stillness between them. Only #000000 and #FFFFFF, one line of Inter Medium at 56 px. Move one thing at a time.",
   "watchOut": "Adding extra shapes because it feels empty.",
   "related": [
    "animated-route-line"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "The Man with the Golden Arm, Art of the Title",
+    "url": "https://www.artofthetitle.com/title/the-man-with-the-golden-arm/"
+   }
+  ],
   "examples": [
    {
     "file": "images/video/minimal-mono-motion-made.mp4",
@@ -393,19 +423,24 @@
    "shape": "Corner brackets follow people, one lead line to a panel, slow zoom."
   },
   "sound": "Quiet beeps, low hum.",
-  "usedWell": "Technology films and product teasers.",
-  "gtm": "Software scans a crowd and marks one company with a first sales job.",
+  "usedWell": "The surveillance views in the series Person of Interest, and the red machine vision in The Terminator.",
+  "gtm": "A walk down a shopping street: brackets land on shop signs, not people, and one turns amber on a now hiring notice while a small panel says why it matters.",
   "effort": {
    "score": 4,
    "why": "Labels must follow the footage."
   },
   "prompt": "Dimmed city crosswalk footage with many walking people, thin mint green corner brackets tracking several of them, small numbered tags, one bracket turns amber with a lead line to a dark panel, monospace labels, slow zoom in, faint scan line, clean technical look.",
-  "recipe": "DaVinci Resolve Fusion planar tracker, 3 px brackets, one amber highlight. Keep labels few.",
+  "recipe": "Film a street or office from above on a stand. In DaVinci Resolve lower the footage about 40%, then use the Fusion tracker so each bracket follows one object. Brackets 3 px #7CFFB2, JetBrains Mono 28 px labels, one #FFB020 highlight. Let it lock on over 0.4 seconds, with a push from 100 to 108%.",
   "watchOut": "Fake data everywhere, or labeling real people as targets.",
   "related": [
    "cinematic-vlog-letterbox"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Person of Interest, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)"
+   }
+  ],
   "examples": [
    {
     "file": "images/video/interface-overlay-made.mp4",
@@ -445,14 +480,14 @@
    "shape": "Object centered, one even turn in 5 seconds, seamless loop."
   },
   "sound": "Soft pad, no speech.",
-  "usedWell": "Product pages and 3D portfolios.",
-  "gtm": "Your podcast mug turns while the offer appears beside it.",
+  "usedWell": "Sketchfab, where people show 3D models you can turn, and the 3D view on many IKEA product pages.",
+  "gtm": "A giveaway post for a printed outreach playbook: the closed book turns slowly on a plain color while three short lines beside it say what is inside.",
   "effort": {
    "score": 3,
    "why": "Modeling once is work; later turns are quick."
   },
   "prompt": "Single glossy orange ceramic mug with a cream label patch, centered on a seamless peach studio backdrop, slow full 360 degree turntable rotation, soft key light from upper left, small highlight sliding across the surface, soft floor shadow, fixed camera slightly above, seamless loop.",
-  "recipe": "Blender: rotate 360 degrees over 120 frames, linear keys, area light upper left, peach plane, Eevee.",
+  "recipe": "In Blender set the object at the center, key a 360 degree turn from frame 1 to 121 with linear keys, and render frames 1 to 120 at 24 fps for a 5 second loop. One large area light upper left, peach plane curved up behind, Eevee, 1080 x 1080. Trick: roughness 0.3 gives a clean moving highlight.",
   "watchOut": "Uneven speed or a jump at the loop.",
   "related": [
    "stop-motion-video"

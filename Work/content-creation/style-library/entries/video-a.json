@@ -12,14 +12,14 @@
    "shape": "One to three words low on screen, a pop per word, punch-in cuts each phrase."
   },
   "sound": "Clear close voice, quiet beat.",
-  "usedWell": "Shorts, Reels and LinkedIn clips.",
-  "gtm": "You say the hook to camera while SIGNAL pops in yellow.",
+  "usedWell": "Alex Hormozi's short clips made this caption style widely copied. Submagic sells ready templates for it.",
+  "gtm": "You tell the camera about one email that got ignored and why. The caption turns yellow on the single word that was wrong with it.",
   "effort": {
    "score": 1,
    "why": "Auto captions do most of it."
   },
   "prompt": "Person in a gray hoodie talking to camera against a dark background, medium close-up, huge white capital captions with thick black outline, one or two words at a time, spoken word bright yellow, wide gaps between words, quick punch-in cuts, soft side light.",
-  "recipe": "CapCut auto captions, Montserrat Black, 10 px black outline, active word #FFE500, zoom 100 to 130% on phrase cuts.",
+  "recipe": "Film 1080 x 1920 with your eyes in the top third. In CapCut run auto captions, one to three words at a time, Montserrat Black about 110 px, white with a 10 px black outline, active word #FFE500. Pop each word from 80 to 100% over 3 frames. Zoom 100 to 130% on phrase cuts.",
   "watchOut": "Captions over the mouth, or every word shouting.",
   "related": [
    "podcast-two-camera"
@@ -69,14 +69,14 @@
    "shape": "Hard cuts between close-ups, a silent reaction shot, then a wide."
   },
   "sound": "Close dry voices, no music under talk.",
-  "usedWell": "Interview shows and their clips.",
-  "gtm": "You ask a sales lead which signal they trust, then cut to the answer.",
+  "usedWell": "The Diary of a CEO and the Lex Fridman Podcast.",
+  "gtm": "You ask a sales lead which event makes them contact a company the same day. Cut to their face thinking, then to the answer with a name tag.",
   "effort": {
    "score": 3,
    "why": "Needs a guest, two phones and sync."
   },
   "prompt": "Two people recording a podcast, separate close camera angles, large steel microphone in front of each, warm light on the host, dark background for the guest, quick cuts between speakers, short split screen with both, simple orange name bar at lower left.",
-  "recipe": "Two phones at 4K, clap to sync, DaVinci Resolve multicam, cut just after a speaker starts.",
+  "recipe": "Two phones at 4K and 24 fps, one per person, each 1.5 m away at eye height, plus one close microphone each. Clap once to sync. In DaVinci Resolve make a multicam clip and cut 3 to 6 frames after a new speaker starts. Hold shots 4 seconds or more and add a silent reaction every 20 seconds.",
   "watchOut": "Cutting on every sentence.",
   "related": [
    "word-by-word-captions"
@@ -144,14 +144,14 @@
    "shape": "Torn white edges, jitter at 12 frames a second, a drawn red circle."
   },
   "sound": "Paper rustle, calm voice.",
-  "usedWell": "Vox explainers are a known example.",
-  "gtm": "A cut-out job post gets a red circle: This is the signal.",
+  "usedWell": "Vox explainer videos, and Terry Gilliam's cut-out animations for Monty Python.",
+  "gtm": "A short history of the cold email: a cut-out typewriter, then a fax, then a laptop slide in over torn paper while you say what changed each time.",
   "effort": {
    "score": 4,
    "why": "Cutting and layering take hours."
   },
   "prompt": "Paper collage animation, black and white photo cut outs of two people with thick white edges, torn red, teal and yellow paper, cream background, bold serif words on paper strips, hand drawn red circle, soft shadows, pieces sliding in with jerky twelve poses per second.",
-  "recipe": "Cut photos in Canva, add white edges, animate in DaVinci Resolve at 12 fps with 2 px jitter.",
+  "recipe": "Remove photo backgrounds in Canva and add a 12 px white edge. Scan or photograph real torn paper in #C8402B, #2F5D62 and #F2B632. In DaVinci Resolve animate at 12 fps: slide each piece in over 5 poses, then let it jitter 2 px every second pose. Shadow 8 px, soft. Draw the red circle on over 0.5 seconds.",
   "watchOut": "Smooth motion kills the paper feel.",
   "related": [
    "whiteboard-drawing"
@@ -210,7 +210,7 @@
    "shape": "One window floats on a backdrop. The view eases to about 1.8x on each click, holds, then pulls back. The cursor is enlarged and moves in smooth curves."
   },
   "sound": "Soft click sounds and a calm voice. Music very low or absent.",
-  "usedWell": "Product demos and tutorials. Screen Studio is a well known tool built around this look.",
+  "usedWell": "The demo clips on Screen Studio's own site, a tool built around this look, and those of Cap, an open source recorder.",
   "gtm": "Record your signal list. Zoom on the First sales job filter, click one company, then zoom on the email draft beside it.",
   "effort": {
    "score": 2,
@@ -256,8 +256,8 @@
    "shape": "Words fill the frame, slam, stretch, push and type on. Full color wipes on the beat, a new idea about every 0.8 s."
   },
   "sound": "Cut to a beat with a hit on each big word. Works with voice or music alone.",
-  "usedWell": "Saul Bass titles for North by Northwest, lyric videos and product launch films.",
-  "gtm": "Open a video with your hook alone: FIND slams in, SIGNAL sends out rings, WRITE types itself, then the full sentence holds.",
+  "usedWell": "Saul Bass's titles for North by Northwest from 1959, and Apple's Don't Blink film from its September 2016 event.",
+  "gtm": "Open a video on follow-ups with words only: WAIT stretches slowly across the frame, ASK snaps in small, then the full sentence holds still.",
   "effort": {
    "score": 3,
    "why": "One to two hours for five seconds by hand, faster once you reuse the same moves."
@@ -302,14 +302,14 @@
    "shape": "The line grows left to right with a dot and a counting number at its tip. The scale shrinks as values rise. A note lands last."
   },
   "sound": "Voice first. A light rising tone while the line grows and one soft tick on the note.",
-  "usedWell": "Hans Rosling and Gapminder made moving charts famous. Works for one clear change over time.",
+  "usedWell": "Hans Rosling's 200 countries in 200 years clip from The Joy of Stats, and John Burn-Murdoch's moving bar charts for the Financial Times.",
   "gtm": "Your own test results: grey line for a general pitch, orange line for emails that name the change, with one note at the turning point.",
   "effort": {
    "score": 2,
    "why": "With a saved template you only change the numbers. The first build takes an hour or two."
   },
   "prompt": "Minimal animated line chart on cream paper color, one bold orange line and one grey line drawing from left to right, round dot at each tip with a counting number, thin beige grid lines sliding down as the scale grows, bold dark headline top left, one short note with a pointer, flat, no 3D.",
-  "recipe": "Flourish free plan or HTML with SVG. Draw for 2.6 s with ease in and out, then pause 0.5 s before the note. Line 9 px, grey line 6 px. Name the source under the headline.",
+  "recipe": "Use the Flourish free plan or HTML with SVG at 1080 x 1350. Draw the line for 2.6 seconds with ease in and out, then pause 0.5 seconds before the note. Main line 9 px, grey line 6 px, labels 32 px or larger. Name the source under the headline and hold the last frame for 2 seconds.",
   "watchOut": "Showing made-up or tiny numbers as proof. Also racing through so nobody can read the end value.",
   "related": [
    "screen-recording-zooms",
@@ -348,7 +348,7 @@
    "shape": "A hard vertical split, mirrored layouts and matching timing. The divider moves toward the winner at the end."
   },
   "sound": "One steady track. A small pop on each change and a short stop before the verdict.",
-  "usedWell": "Before and after edits, product tests and phone camera comparisons.",
+  "usedWell": "The Expectations and Reality scene in 500 Days of Summer, and Digital Foundry's side by side game comparisons.",
   "gtm": "Left: one general email copied into a pile. Right: one email with the job post highlighted. Both type at the same speed.",
   "effort": {
    "score": 2,
@@ -361,7 +361,12 @@
    "screen-recording-zooms",
    "animated-chart"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Digital Foundry",
+    "url": "https://www.youtube.com/@DigitalFoundry"
+   }
+  ],
   "examples": [
    {
     "file": "images/video/split-screen-compare-made.mp4",
@@ -389,7 +394,7 @@
    "shape": "Circles, boxes and simple people. Things grow from the ground, overshoot, settle and hand over to the next move."
   },
   "sound": "Light plucky music with a pop, whoosh or click on each landing.",
-  "usedWell": "Kurzgesagt is the best known rich version. App explainers use simpler ones.",
+  "usedWell": "Kurzgesagt is the best known rich version. Dumb Ways to Die, the 2012 train safety film from Melbourne, is a simpler one.",
   "gtm": "A shop hangs up a First sales job sign. A person spots it with a magnifier and sends one envelope to the door.",
   "effort": {
    "score": 4,
@@ -435,7 +440,7 @@
    "shape": "A hand and marker follow every stroke. The picture builds left to right and stays up until the full diagram is visible."
   },
   "sound": "Voice leads. Marker squeaks low in the mix and little or no music.",
-  "usedWell": "RSA Animate talks are the famous example. Good for explaining a process.",
+  "usedWell": "The RSA Animate talks, and MinutePhysics, where a hand draws each idea in marker.",
   "gtm": "Draw a house with a HIRING sign, an arrow to a magnifier marked good fit, then one envelope.",
   "effort": {
    "score": 2,
@@ -447,7 +452,12 @@
   "related": [
    "flat-2d-motion-graphics"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "MinutePhysics",
+    "url": "https://www.youtube.com/@MinutePhysics"
+   }
+  ],
   "examples": [
    {
     "file": "images/video/whiteboard-drawing-made.mp4",

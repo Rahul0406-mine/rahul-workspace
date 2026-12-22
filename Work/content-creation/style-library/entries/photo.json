@@ -32,7 +32,30 @@
     "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2344"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/window-light-1.jpg",
+    "kind": "real",
+    "title": "WINDOW LIGHT PORTRAIT",
+    "author": "oihanabidart",
+    "date": "",
+    "source": "https://www.flickr.com/photos/144045944@N07/31476119036",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "shows": "One window from the side, soft shadow across the far cheek, plain wall."
+   },
+   {
+    "file": "images/photo/window-light-2.jpg",
+    "kind": "real",
+    "title": "Looking Out The Car Window (Unsplash)",
+    "author": "João Silas joaosilas",
+    "date": "2017-03-21",
+    "source": "https://commons.wikimedia.org/wiki/File:Looking_Out_The_Car_Window_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Daylight through a car window falls on the face, the inside stays dark."
+   }
+  ]
  },
  {
   "id": "environmental-portrait",
@@ -67,7 +90,19 @@
     "url": "https://arnoldnewman.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/environmental-portrait-1.jpg",
+    "kind": "real",
+    "title": "Indian man standing in doorway (Unsplash)",
+    "author": "Abhas Mishra abhas1108",
+    "date": "2016-10-27",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_man_standing_in_doorway_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A man stands in a painted doorway, clothes and place tell who he is."
+   }
+  ]
  },
  {
   "id": "desk-and-workspace",
@@ -102,7 +137,30 @@
     "url": "https://www.workspaces.xyz/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/desk-and-workspace-1.jpg",
+    "kind": "real",
+    "title": "Laptop on a desk",
+    "author": "Radek Grzybowski",
+    "date": "2016-02-19",
+    "source": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Laptop, lamp and notebook at night, one warm lamp doing most of the work."
+   },
+   {
+    "file": "images/photo/desk-and-workspace-2.jpg",
+    "kind": "real",
+    "title": "Desktop Workspace (Unsplash)",
+    "author": "Carl Heyerdahl carlheyerdahl",
+    "date": "2016-12-29",
+    "source": "https://commons.wikimedia.org/wiki/File:Desktop_Workspace_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Bright daylight desk with a large screen, keyboard and plants, no person."
+   }
+  ]
  },
  {
   "id": "clean-studio-headshot",
@@ -137,7 +195,30 @@
     "url": "https://peterhurley.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/clean-studio-headshot-1.jpg",
+    "kind": "real",
+    "title": "Gray-haired man portrait (Unsplash)",
+    "author": "Foto Sushi fotosushi",
+    "date": "2016-08-25",
+    "source": "https://commons.wikimedia.org/wiki/File:Gray-haired_man_portrait_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Plain grey backdrop with a soft glow, even light on the face, simple shirt."
+   },
+   {
+    "file": "images/photo/clean-studio-headshot-2.jpg",
+    "kind": "real",
+    "title": "Young Woman Headshot in Black and White For Resume",
+    "author": "Richard's Photography San Antonio",
+    "date": "",
+    "source": "https://www.flickr.com/photos/7587144@N04/39101514312",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "shows": "Black and white version: head and shoulders, smile, plain dark backdrop, soft light."
+   }
+  ]
  },
  {
   "id": "behind-the-scenes",
@@ -172,7 +253,30 @@
     "url": "https://www.magnumphotos.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/behind-the-scenes-1.jpg",
+    "kind": "real",
+    "title": "Filming with an iPhone in Downtown Las Vegas (Unsplash)",
+    "author": "NeONBRAND neonbrand",
+    "date": "2016-12-20",
+    "source": "https://commons.wikimedia.org/wiki/File:Filming_with_an_iPhone_in_Downtown_Las_Vegas_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A camera operator with the full rig on the shoulder, so the tool is the subject, not the finished film."
+   },
+   {
+    "file": "images/photo/behind-the-scenes-2.jpg",
+    "kind": "real",
+    "title": "Film Director and Crew",
+    "author": "AiClassEland at English Wikibooks",
+    "date": "7 June 2007 (original upload date)",
+    "source": "https://commons.wikimedia.org/wiki/File:Film_Director_and_Crew.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "shows": "A film crew around a camera outdoors, gear and people in full view."
+   }
+  ]
  },
  {
   "id": "shallow-depth-of-field",
@@ -201,8 +305,36 @@
    "golden-hour-photo",
    "widescreen-cinematic-still"
   ],
-  "links": [],
-  "examples": []
+  "links": [
+   {
+    "label": "Shallow focus, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shallow_focus"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/shallow-depth-of-field-1.jpg",
+    "kind": "real",
+    "title": "Cup of Bokeh anyone? (Unsplash lWHzv HT zM)",
+    "author": "Clem Onojeghuo clemono2",
+    "date": "2016-12-17",
+    "source": "https://commons.wikimedia.org/wiki/File:Cup_of_Bokeh_anyone%3F_(Unsplash_lWHzv_HT_zM).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "The mug and fingers are sharp, the forest behind is only soft green."
+   },
+   {
+    "file": "images/photo/shallow-depth-of-field-2.jpg",
+    "kind": "real",
+    "title": "Light over linear bokeh. (Unsplash)",
+    "author": "Christopher James Scheller cjscheller",
+    "date": "2017-05-27",
+    "source": "https://commons.wikimedia.org/wiki/File:Light_over_linear_bokeh._(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "The bulb is sharp and the room behind melts into blur."
+   }
+  ]
  },
  {
   "id": "hands-and-detail",
@@ -237,7 +369,30 @@
     "url": "https://en.wikipedia.org/wiki/Alfred_Stieglitz"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/hands-and-detail-1.jpg",
+    "kind": "real",
+    "title": "Black and white pottery (Unsplash)",
+    "author": "Quino Al quinoal",
+    "date": "2016-06-11",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_pottery_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Close view of wet hands on clay, side light picking out skin and grooves."
+   },
+   {
+    "file": "images/photo/hands-and-detail-2.jpg",
+    "kind": "real",
+    "title": "Making pottery (Unsplash)",
+    "author": "Jared Sluyter jaredsluyter",
+    "date": "2017-03-29",
+    "source": "https://commons.wikimedia.org/wiki/File:Making_pottery_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Hands and spinning clay from above, no face, the circle holds the eye."
+   }
+  ]
  },
  {
   "id": "flat-lay-photo",
@@ -272,7 +427,30 @@
     "url": "https://www.tomsachs.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/flat-lay-photo-1.jpg",
+    "kind": "real",
+    "title": "Camera keys notebook coffee (Unsplash)",
+    "author": "Melinda Pack melindapack",
+    "date": "2017-04-06",
+    "source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Keyboard, phone, glasses, camera and coffee from straight above on white, with space between them."
+   },
+   {
+    "file": "images/photo/flat-lay-photo-2.jpg",
+    "kind": "real",
+    "title": "Clothing flatlay (Unsplash)",
+    "author": "NordWood Themes nordwood",
+    "date": "2016-11-13",
+    "source": "https://commons.wikimedia.org/wiki/File:Clothing_flatlay_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Boots, belt, watch and folded clothes laid out in a tidy grid on white boards."
+   }
+  ]
  },
  {
   "id": "lifestyle-candid",
@@ -307,7 +485,30 @@
     "url": "https://www.kinfolk.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/lifestyle-candid-1.jpg",
+    "kind": "real",
+    "title": "Men laughing by green valley (Unsplash)",
+    "author": "Matheus Ferrero matheusferrero",
+    "date": "2017-03-26",
+    "source": "https://commons.wikimedia.org/wiki/File:Men_laughing_by_green_valley_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Four friends from behind looking at a view, nobody poses for the camera."
+   },
+   {
+    "file": "images/photo/lifestyle-candid-2.jpg",
+    "kind": "real",
+    "title": "Friends talking over tea (Unsplash)",
+    "author": "Matthew Henry matthewhenry",
+    "date": "2016-04-25",
+    "source": "https://commons.wikimedia.org/wiki/File:Friends_talking_over_tea_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Two people with drinks in soft daylight, relaxed hands, no look at the camera."
+   }
+  ]
  },
  {
   "id": "golden-hour-photo",
@@ -342,7 +543,30 @@
     "url": "https://en.wikipedia.org/wiki/Days_of_Heaven"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/golden-hour-photo-1.jpg",
+    "kind": "real",
+    "title": "Man with bible sunset (Unsplash)",
+    "author": "Priscilla Du Preez artographybyp",
+    "date": "2016-11-21",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_with_bible_sunset_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Low sun behind a person in a field, warm haze and a pale gold horizon."
+   },
+   {
+    "file": "images/photo/golden-hour-photo-2.jpg",
+    "kind": "real",
+    "title": "Golden Hour With Some Ponies (Unsplash)",
+    "author": "Elijah Hail elijahhail",
+    "date": "2016-12-30",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Hour_With_Some_Ponies_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Low sun from behind gives the horse and the flowers a glowing edge."
+   }
+  ]
  },
  {
   "id": "documentary-photo",
@@ -377,7 +601,30 @@
     "url": "https://guides.loc.gov/migrant-mother"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/documentary-photo-1.jpg",
+    "kind": "real",
+    "title": "BLM fired up at the People's Climate March (Unsplash)",
+    "author": "Vlad Tchompalov tchompalov",
+    "date": "2017-05-07",
+    "source": "https://commons.wikimedia.org/wiki/File:BLM_fired_up_at_the_People%27s_Climate_March_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A speaker in the middle of a real march, flags and other people left in the frame for context."
+   },
+   {
+    "file": "images/photo/documentary-photo-2.jpg",
+    "kind": "real",
+    "title": "Marching in Cusco (Unsplash)",
+    "author": "Peter Hershey peterhershey",
+    "date": "2016-12-20",
+    "source": "https://commons.wikimedia.org/wiki/File:Marching_in_Cusco_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A row of trumpet players caught in the act, daylight as it was, nobody posing."
+   }
+  ]
  },
  {
   "id": "street-photo",
@@ -412,7 +659,30 @@
     "url": "https://en.wikipedia.org/wiki/Vivian_Maier"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/street-photo-1.jpg",
+    "kind": "real",
+    "title": "Crosswalk in Sapporo (Unsplash)",
+    "author": "JJ Ying jjying",
+    "date": "2017-02-28",
+    "source": "https://commons.wikimedia.org/wiki/File:Crosswalk_in_Sapporo_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "People crossing a wide road in hard daylight, each caught mid step."
+   },
+   {
+    "file": "images/photo/street-photo-2.jpg",
+    "kind": "real",
+    "title": "Crosswalk (Unsplash)",
+    "author": "Redd Angelo reddangelo16",
+    "date": "2017-03-30",
+    "source": "https://commons.wikimedia.org/wiki/File:Crosswalk_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A dark crowd waits under one red signal, an ordinary moment arranged by timing."
+   }
+  ]
  },
  {
   "id": "high-contrast-black-and-white",
@@ -447,7 +717,30 @@
     "url": "https://www.moriyamadaido.com/en/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/high-contrast-black-and-white-1.jpg",
+    "kind": "real",
+    "title": "Friends 1 (Unsplash)",
+    "author": "Joel Mwakasege joelmwakasege",
+    "date": "2016-10-04",
+    "source": "https://commons.wikimedia.org/wiki/File:Friends_1_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Hard light carves half a laughing face out of pure black."
+   },
+   {
+    "file": "images/photo/high-contrast-black-and-white-2.jpg",
+    "kind": "real",
+    "title": "Black and white portrait (Unsplash)",
+    "author": "A. Xromatik axromatik",
+    "date": "2017-03-18",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_portrait_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Hard sun and branch shadows break the face into black and white patches."
+   }
+  ]
  },
  {
   "id": "direct-flash",
@@ -481,7 +774,30 @@
     "url": "https://www.martinparr.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/direct-flash-1.jpg",
+    "kind": "real",
+    "title": "House Party, Montclair Film Festival",
+    "author": "Tony Turner / Montclair Film",
+    "date": "2017-05-05 10:55",
+    "source": "https://commons.wikimedia.org/wiki/File:0061-House_Party-Tony_Turner-0062-House_Party-Tony_Turner-Anthony_Turner_-_MFF_2017_TT-5842_(34547547065).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "A smiling man lit from the front, with the room behind him falling to near black."
+   },
+   {
+    "file": "images/photo/direct-flash-2.jpg",
+    "kind": "real",
+    "title": "House Party, Montclair Film Festival",
+    "author": "Tony Turner / Montclair Film",
+    "date": "2017-05-05 11:31",
+    "source": "https://commons.wikimedia.org/wiki/File:0100-House_Party-Tony_Turner-0101-House_Party-Tony_Turner-Anthony_Turner_-_MFF_2017_TT-6129_(33704870354).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "A laughing woman with shine on her skin; the flash fades before it reaches the crowd."
+   }
+  ]
  },
  {
   "id": "low-key-portrait",
@@ -516,7 +832,30 @@
     "url": "https://karsh.org/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/low-key-portrait-1.jpg",
+    "kind": "real",
+    "title": "Alamsyah Rauf",
+    "author": "Alamsyah Rauf",
+    "date": "2009-12-29 21:56:19",
+    "source": "https://commons.wikimedia.org/wiki/File:Alamsyah_Rauf.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Mostly black frame, narrow light on face edges, shoulders and camera."
+   },
+   {
+    "file": "images/photo/low-key-portrait-2.jpg",
+    "kind": "real",
+    "title": "Albert watson photo",
+    "author": "Christopher Michel",
+    "date": "2016-08-02",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_watson_photo.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Only face and hands are lit, dark clothes vanish into black."
+   }
+  ]
  },
  {
   "id": "rembrandt-light",
@@ -551,7 +890,30 @@
     "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4050"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/rembrandt-light-1.jpg",
+    "kind": "real",
+    "title": "Red Sweater 2",
+    "author": "phil41dean",
+    "date": "",
+    "source": "https://www.flickr.com/photos/27073653@N04/8415236367",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "shows": "One main light from the side, shadow on the far side of nose and cheek with a lit patch under the eye. A mild version."
+   },
+   {
+    "file": "images/photo/rembrandt-light-2.jpg",
+    "kind": "real",
+    "title": "Rembrandt Lighting",
+    "author": "Jacopo188",
+    "date": "2013-03-24 13:47:16",
+    "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Lighting.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "shows": "Darker version: strong side light, the far cheek mostly in shadow with light under the eye."
+   }
+  ]
  },
  {
   "id": "split-light",
@@ -586,7 +948,19 @@
     "url": "https://www.thebeatles.com/beatles"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/split-light-1.jpg",
+    "kind": "real",
+    "title": "Rembrandt",
+    "author": "Powderruns",
+    "date": "",
+    "source": "https://www.flickr.com/photos/99913448@N00/423363523",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "shows": "One side of the face is lit and the other drops into black."
+   }
+  ]
  },
  {
   "id": "silhouette-and-rim-light",
@@ -615,8 +989,36 @@
    "negative-space-photo",
    "blue-hour-photo"
   ],
-  "links": [],
-  "examples": []
+  "links": [
+   {
+    "label": "Silhouette, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Silhouette"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/silhouette-and-rim-light-1.jpg",
+    "kind": "real",
+    "title": "Man standing beach silhouette (Unsplash)",
+    "author": "Arnaud Mesureur tbzr",
+    "date": "2016-12-05",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_standing_beach_silhouette_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A person as a plain dark shape against an evening sky."
+   },
+   {
+    "file": "images/photo/silhouette-and-rim-light-2.jpg",
+    "kind": "real",
+    "title": "Mercedes minimal silhouette (Unsplash)",
+    "author": "Samuele Errico Piccarini samuele_piccarini",
+    "date": "2017-01-24",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes_minimal_silhouette_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Rim light only: a thin bright line draws a black car on black."
+   }
+  ]
  },
  {
   "id": "high-key-portrait",
@@ -651,7 +1053,30 @@
     "url": "https://www.avedonfoundation.org/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/high-key-portrait-1.jpg",
+    "kind": "real",
+    "title": "Camilla Rose Henley (6313353430)",
+    "author": "Lies Thru a Lens ",
+    "date": "2011-01-22 13:39",
+    "source": "https://commons.wikimedia.org/wiki/File:Camilla_Rose_Henley_(6313353430).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "White shirt, white background and pale skin, only eyes, lips and hair keep any depth."
+   },
+   {
+    "file": "images/photo/high-key-portrait-2.jpg",
+    "kind": "real",
+    "title": "3234595hkb",
+    "author": "Osi",
+    "date": "2007-09",
+    "source": "https://commons.wikimedia.org/wiki/File:3234595hkb.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "shows": "Two faces on pure white with almost no skin shadow, hair and lips carry the color."
+   }
+  ]
  },
  {
   "id": "negative-space-photo",
@@ -690,7 +1115,30 @@
     "url": "https://www.sugimotohiroshi.com/seascapes-1"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/negative-space-photo-1.jpg",
+    "kind": "real",
+    "title": "Lonely woman at beach (Unsplash)",
+    "author": "Jean Gerber the_gerbs1",
+    "date": "2015-09-29",
+    "source": "https://commons.wikimedia.org/wiki/File:Lonely_woman_at_beach_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "One seated person low on the right, empty sea and sky around them."
+   },
+   {
+    "file": "images/photo/negative-space-photo-2.jpg",
+    "kind": "real",
+    "title": "Lone ear of wheat (Unsplash)",
+    "author": "Jez Timms jeztimms",
+    "date": "2014-11-09",
+    "source": "https://commons.wikimedia.org/wiki/File:Lone_ear_of_wheat_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A single stem on a smooth beige sky, most of the frame free for words."
+   }
+  ]
  },
  {
   "id": "widescreen-cinematic-still",
@@ -725,7 +1173,30 @@
     "url": "https://gagosian.com/artists/gregory-crewdson/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/widescreen-cinematic-still-1.jpg",
+    "kind": "real",
+    "title": "Man in car sunset (Unsplash)",
+    "author": "Avel Chuklanov chuklanov",
+    "date": "2015-05-15",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_in_car_sunset_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A driver lit by low sun through the window, looks like a paused film. The frame is not extra wide, crop it to 2.39 to 1."
+   },
+   {
+    "file": "images/photo/widescreen-cinematic-still-2.jpg",
+    "kind": "real",
+    "title": "Man with burnt out car (Unsplash)",
+    "author": "Romain Lours loursbarbu",
+    "date": "2016-09-07",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_with_burnt_out_car_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A lone person in a dark room, muted color, lots of black. Crop it to 2.39 to 1 for the full look."
+   }
+  ]
  },
  {
   "id": "studio-product",
@@ -760,7 +1231,30 @@
     "url": "https://www.irvingpenn.org/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/studio-product-1.jpg",
+    "kind": "real",
+    "title": "Casio Edifice WR100M, 1811051918, ako",
+    "author": "Ansgar Koreng",
+    "date": "2018-11-05 19:18",
+    "source": "https://commons.wikimedia.org/wiki/File:Casio_Edifice_WR100M,_1811051918,_ako.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "A watch on black with its reflection, long clean highlights on metal and strap."
+   },
+   {
+    "file": "images/photo/studio-product-2.jpg",
+    "kind": "real",
+    "title": "Bartool22",
+    "author": "Jan Lehnen",
+    "date": "2015-09-27 18:01:31",
+    "source": "https://commons.wikimedia.org/wiki/File:Bartool22.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "A copper colored bottle on a dark plain background, one long highlight shows the round shape."
+   }
+  ]
  },
  {
   "id": "film-snapshot",
@@ -794,7 +1288,19 @@
     "url": "https://www.fujifilm.com/us/en/consumer/films/quicksnap"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/film-snapshot-1.jpg",
+    "kind": "real",
+    "title": "Beach strip, San Diego, California",
+    "author": "Exploratorium efimeros",
+    "date": "2018-06-22 14:02:21",
+    "source": "https://commons.wikimedia.org/wiki/File:Beach_strip,_San_Diego,_California.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Shot on a Diana F+ plastic toy camera: heavy grain, dark corners and an orange light leak. Daylight, no flash."
+   }
+  ]
  },
  {
   "id": "two-color-gel-light",
@@ -822,8 +1328,36 @@
    "split-light",
    "low-key-portrait"
   ],
-  "links": [],
-  "examples": []
+  "links": [
+   {
+    "label": "Color gel, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Color_gel"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/two-color-gel-light-1.jpg",
+    "kind": "real",
+    "title": "Guitarist on stage with blue and red lights (Unsplash)",
+    "author": "William White wrwhite3",
+    "date": "2015-11-17",
+    "source": "https://commons.wikimedia.org/wiki/File:Guitarist_on_stage_with_blue_and_red_lights_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Blue from one side and red from the other on a guitarist. Stage light, same idea as two gel lamps."
+   },
+   {
+    "file": "images/photo/two-color-gel-light-2.jpg",
+    "kind": "real",
+    "title": "House Party, Montclair Film Festival",
+    "author": "Tony Turner / Montclair Film",
+    "date": "2017-05-05 10:50",
+    "source": "https://commons.wikimedia.org/wiki/File:0055-House_Party-Tony_Turner-0056-House_Party-Tony_Turner-Anthony_Turner_-_MFF_2017_TT-5814_(34547554885).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "A dancing couple at a party, lit magenta on one side and blue on the other. Stage light, not a studio setup."
+   }
+  ]
  },
  {
   "id": "neon-night-portrait",
@@ -858,7 +1392,30 @@
     "url": "https://www.liamwong.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/neon-night-portrait-1.jpg",
+    "kind": "real",
+    "title": "Man red neon window display (Unsplash)",
+    "author": "Timothy Paul Smith timothypaulsmith",
+    "date": "2017-01-02",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_red_neon_window_display_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A hooded person in front of pink and yellow signs, the signs are the only light."
+   },
+   {
+    "file": "images/photo/neon-night-portrait-2.jpg",
+    "kind": "real",
+    "title": "Man in Cafe by Neon Lights (Unsplash)",
+    "author": "Clem Onojeghuo clemono2",
+    "date": "2017-02-07",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_in_Cafe_by_Neon_Lights_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Orange sign glow through a window touches a person in a dark room."
+   }
+  ]
  },
  {
   "id": "macro-photo",
@@ -892,7 +1449,30 @@
     "url": "https://microsculpture.net/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/macro-photo-1.jpg",
+    "kind": "real",
+    "title": "Droplets on a maple leaf (Unsplash)",
+    "author": "Sander Smeekes sandersmeekes",
+    "date": "2015-05-18",
+    "source": "https://commons.wikimedia.org/wiki/File:Droplets_on_a_maple_leaf_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Water drops standing on a leaf, dark background, every vein visible."
+   },
+   {
+    "file": "images/photo/macro-photo-2.jpg",
+    "kind": "real",
+    "title": "Colorful Insect (Unsplash)",
+    "author": "Mahdi Shakhesi mahdishakhesi",
+    "date": "2017-01-30",
+    "source": "https://commons.wikimedia.org/wiki/File:Colorful_Insect_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A small red and black insect fills the focus, purple leaves blur around it."
+   }
+  ]
  },
  {
   "id": "blue-hour-photo",
@@ -920,8 +1500,36 @@
    "light-trails",
    "neon-night-portrait"
   ],
-  "links": [],
-  "examples": []
+  "links": [
+   {
+    "label": "Blue hour, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blue_hour"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/photo/blue-hour-photo-1.jpg",
+    "kind": "real",
+    "title": "Cowboy at Twilight (Unsplash)",
+    "author": "Priscilla Du Preez artographybyp",
+    "date": "2016-12-28",
+    "source": "https://commons.wikimedia.org/wiki/File:Cowboy_at_Twilight_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Deep blue sky, a dark figure and one small warm lantern."
+   },
+   {
+    "file": "images/photo/blue-hour-photo-2.jpg",
+    "kind": "real",
+    "title": "Helicopter and city at dusk (Unsplash)",
+    "author": "Austin Neill arstyy",
+    "date": "2017-01-12",
+    "source": "https://commons.wikimedia.org/wiki/File:Helicopter_and_city_at_dusk_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Blue evening air over a city with the lamps already on, seen from a helicopter cockpit."
+   }
+  ]
  },
  {
   "id": "moody-still-life",
@@ -955,7 +1563,30 @@
     "url": "https://www.rijksmuseum.nl/en/collection/SK-A-199"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/moody-still-life-1.jpg",
+    "kind": "real",
+    "title": "Still Life at Casal Moinho 2 (Unsplash)",
+    "author": "Filipa Campos filipanoscampos",
+    "date": "2016-12-06",
+    "source": "https://commons.wikimedia.org/wiki/File:Still_Life_at_Casal_Moinho_2_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Vegetables on a plate come out of the dark, side light on the rims."
+   },
+   {
+    "file": "images/photo/moody-still-life-2.jpg",
+    "kind": "real",
+    "title": "Wine and grapes from above (Unsplash)",
+    "author": "Roberta Sorge robertina",
+    "date": "2016-09-24",
+    "source": "https://commons.wikimedia.org/wiki/File:Wine_and_grapes_from_above_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Fruit and a glass against black, one soft light, painting-like color."
+   }
+  ]
  },
  {
   "id": "minimal-architecture-photo",
@@ -989,7 +1620,30 @@
     "url": "https://www.helenebinet.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/minimal-architecture-photo-1.jpg",
+    "kind": "real",
+    "title": "Bright white building facade (Unsplash)",
+    "author": "Matthew Hamilton thatsmrbio",
+    "date": "2017-02-03",
+    "source": "https://commons.wikimedia.org/wiki/File:Bright_white_building_facade_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A white window grid against plain blue sky, only repeated blocks and shadow."
+   },
+   {
+    "file": "images/photo/minimal-architecture-photo-2.jpg",
+    "kind": "real",
+    "title": "Curve in white marble stairs (Unsplash)",
+    "author": "Daniel von Appen daniel_von_appen",
+    "date": "2017-06-03",
+    "source": "https://commons.wikimedia.org/wiki/File:Curve_in_white_marble_stairs_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "One curved stair in pale stone, nearly no color, just line and plane."
+   }
+  ]
  },
  {
   "id": "motion-blur-photo",
@@ -1023,7 +1677,30 @@
     "url": "https://ernst-haas.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/motion-blur-photo-1.jpg",
+    "kind": "real",
+    "title": "BlurryUnderground",
+    "author": "Anna Dziubinska",
+    "date": "2013-07-08",
+    "source": "https://commons.wikimedia.org/wiki/File:BlurryUnderground.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Walking crowd smears while the station and stairs stay sharp."
+   },
+   {
+    "file": "images/photo/motion-blur-photo-2.jpg",
+    "kind": "real",
+    "title": "Blurry bus in motion (Unsplash)",
+    "author": "Scott Webb scottwebb",
+    "date": "2016-01-14",
+    "source": "https://commons.wikimedia.org/wiki/File:Blurry_bus_in_motion_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A passing tram becomes a streak of light beside a sharp, still stop."
+   }
+  ]
  },
  {
   "id": "light-trails",
@@ -1057,7 +1734,30 @@
     "url": "https://www.life.com/arts-entertainment/behind-the-picture-picasso-draws-with-light/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/light-trails-1.jpg",
+    "kind": "real",
+    "title": "Lines of Night Traffic (Unsplash)",
+    "author": "Caleb George seemoris",
+    "date": "Taken on 29 May 2014",
+    "source": "https://commons.wikimedia.org/wiki/File:Lines_of_Night_Traffic_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Car lights drawn as long red and white lines along a curved road."
+   },
+   {
+    "file": "images/photo/light-trails-2.jpg",
+    "kind": "real",
+    "title": "Cityscape and traffic light trails (Unsplash)",
+    "author": "Thaddaeus Lim _th4d_",
+    "date": "2015-10-19",
+    "source": "https://commons.wikimedia.org/wiki/File:Cityscape_and_traffic_light_trails_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "White and red traffic lines bend in front of a sharp city skyline."
+   }
+  ]
  },
  {
   "id": "wide-angle-pov",
@@ -1091,7 +1791,30 @@
     "url": "https://gopro.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/wide-angle-pov-1.jpg",
+    "kind": "real",
+    "title": "Feet dangling from a building (Unsplash)",
+    "author": "Jake Ingle ingle_jake",
+    "date": "2016-04-14",
+    "source": "https://commons.wikimedia.org/wiki/File:Feet_dangling_from_a_building_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Own legs and shoes hang over a street far below, seen through the person's eyes."
+   },
+   {
+    "file": "images/photo/wide-angle-pov-2.jpg",
+    "kind": "real",
+    "title": "Bicycle handlebars (Unsplash)",
+    "author": "Markus Spiske markusspiske",
+    "date": "2016-09-01",
+    "source": "https://commons.wikimedia.org/wiki/File:Bicycle_handlebars_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Handlebar and front wheel from the rider's own view."
+   }
+  ]
  },
  {
   "id": "double-exposure-photo",
@@ -1125,7 +1848,30 @@
     "url": "https://en.wikipedia.org/wiki/Harry_Callahan_(photographer)"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/double-exposure-photo-1.jpg",
+    "kind": "real",
+    "title": "Guitarist in double exposure (Unsplash)",
+    "author": "Ana Grave anagrave",
+    "date": "2016-10-31",
+    "source": "https://commons.wikimedia.org/wiki/File:Guitarist_in_double_exposure_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "A guitarist appears twice in one grey frame, the two shapes overlapping and see-through."
+   },
+   {
+    "file": "images/photo/double-exposure-photo-2.jpg",
+    "kind": "real",
+    "title": "(Portrait of Stan Kenton and Buddy Childers, Richmond, Va., 1947 or 1948) (LOC) (5020405288)",
+    "author": "The Library of Congress",
+    "date": "1947",
+    "source": "https://commons.wikimedia.org/wiki/File:(Portrait_of_Stan_Kenton_and_Buddy_Childers,_Richmond,_Va.,_1947_or_1948)_(LOC)_(5020405288).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "A trumpet player appears several times over himself, see-through, beside a second man in one frame."
+   }
+  ]
  },
  {
   "id": "aerial-top-down",
@@ -1159,7 +1905,30 @@
     "url": "https://www.over-view.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/aerial-top-down-1.jpg",
+    "kind": "real",
+    "title": "Aerial view of a forest road (Unsplash)",
+    "author": "Aaron Burden aaronburden",
+    "date": "16 October 2016 (according to Exif data)",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_forest_road_(Unsplash).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Straight down view of a road cutting a forest in two, autumn trees turned into dots of color."
+   },
+   {
+    "file": "images/photo/aerial-top-down-2.jpg",
+    "kind": "real",
+    "title": "Drone view of road on beach (Unsplash 11tyGpWHDYM)",
+    "author": "Aaron Burden aaronburden",
+    "date": "2017-04-11",
+    "source": "https://commons.wikimedia.org/wiki/File:Drone_view_of_road_on_beach_(Unsplash_11tyGpWHDYM).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Straight down view of sea, white sand and a road, three plain bands with no horizon."
+   }
+  ]
  },
  {
   "id": "infrared-photo",
@@ -1193,7 +1962,30 @@
     "url": "https://www.richardmosse.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/infrared-photo-1.jpg",
+    "kind": "real",
+    "title": "24 June 2012 Infrared HDR Colorado Springs (7434067314)",
+    "author": "David from Colorado Springs, United States",
+    "date": "2012-06-24 12:05",
+    "source": "https://commons.wikimedia.org/wiki/File:24_June_2012_Infrared_HDR_Colorado_Springs_(7434067314).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "Trees turn white under a deep blue sky, false color infrared."
+   },
+   {
+    "file": "images/photo/infrared-photo-2.jpg",
+    "kind": "real",
+    "title": "2023-06-04 16-57-57 Dom St. Peter, Worms",
+    "author": "Norbert Rau",
+    "date": "2023-06-04 16:57:57",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-06-04_16-57-57_Dom_St._Peter,_Worms.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Leaves glow pale gold around a dark church, normal greens are gone."
+   }
+  ]
  },
  {
   "id": "tintype-wet-plate",
@@ -1227,6 +2019,18 @@
     "url": "https://www.victoriawill.com/"
    }
   ],
-  "examples": []
+  "examples": [
+   {
+    "file": "images/photo/tintype-wet-plate-1.jpg",
+    "kind": "real",
+    "title": "Bust portrait, young girl, cap with tassel. Cased tintype, ninth plate",
+    "author": "Beinecke Library",
+    "date": "2008-06-17 18:01:14",
+    "source": "https://commons.wikimedia.org/wiki/File:Bust_portrait,_young_girl,_cap_with_tassel._Cased_tintype,_ninth_plate.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "Dark metal plate portrait with brown grey tones in its old case, still pose and soft edges."
+   }
+  ]
  }
 ]

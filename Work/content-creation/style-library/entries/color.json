@@ -779,7 +779,7 @@
   "group": "color",
   "family": "Film stock",
   "name": "Kodachrome 64",
-  "oneLine": "The slide film of mid-century magazines: deep reds, dense shadows, warm clean light. Kodak ended it in 2009.",
+  "oneLine": "The slide film of 1970s and 1980s magazines: deep reds, dense shadows, warm clean light. Kodak ended it in 2009.",
   "recognize": {
    "color": "Rich brick red, dense blue, golden skin",
    "type": "1950s and 60s magazine type: bold serif or gothic",
@@ -799,7 +799,12 @@
    "technicolor",
    "ektar-100"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Kodachrome, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kodachrome"
+   }
+  ],
   "lut": "luts/kodachrome-64.cube",
   "examples": [
    {
@@ -947,7 +952,12 @@
    "faded-matte",
    "kodak-gold-200"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Instant film, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Instant_film"
+   }
+  ],
   "lut": "luts/instant-film.cube",
   "examples": [
    {
@@ -1692,7 +1702,12 @@
    "cool-steel",
    "silver-noir"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Bleach bypass, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bleach_bypass"
+   }
+  ],
   "lut": "luts/bleach-bypass.cube",
   "examples": [
    {
@@ -1766,7 +1781,12 @@
    "faded-matte",
    "neon-night"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Cross processing, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cross_processing"
+   }
+  ],
   "lut": "luts/cross-process.cube",
   "examples": [
    {
@@ -1988,7 +2008,12 @@
    "cool-steel",
    "cinestill-800t"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Day for night, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Day_for_night"
+   }
+  ],
   "lut": "luts/day-for-night.cube",
   "examples": [
    {
@@ -2062,7 +2087,12 @@
    "kodachrome-64",
    "velvia-50"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Technicolor, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Technicolor"
+   }
+  ],
   "lut": "luts/technicolor.cube",
   "examples": [
    {
@@ -2136,7 +2166,12 @@
    "soft-mono",
    "instant-film"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Sepia (color), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sepia_(color)"
+   }
+  ],
   "lut": "luts/sepia.cube",
   "examples": [
    {
@@ -2210,7 +2245,12 @@
    "silver-noir",
    "sepia"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Duotone, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Duotone"
+   }
+  ],
   "lut": "luts/duotone.cube",
   "examples": [
    {
@@ -2284,7 +2324,12 @@
    "clean-neutral",
    "faded-matte"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Log profile, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Log_profile"
+   }
+  ],
   "lut": "luts/flat-log.cube",
   "examples": [
    {

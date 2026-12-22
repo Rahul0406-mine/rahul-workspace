@@ -69,7 +69,12 @@
    "monoline-line-art",
    "crayon-naive"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Doodle, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Doodle"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/doodle-sketch-made.jpg",
@@ -109,7 +114,12 @@
    "flat-vector",
    "low-poly"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Isometric projection, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Isometric_projection"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/isometric-illustration-made.jpg",
@@ -149,7 +159,12 @@
    "doodle-sketch",
    "flat-vector"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Line art, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Line_art"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/monoline-line-art-made.jpg",
@@ -247,7 +262,12 @@
    "manga",
    "ligne-claire"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "American comic book, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/American_comic_book"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/american-comic-made.jpg",
@@ -287,7 +307,12 @@
    "american-comic",
    "ligne-claire"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Manga, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Manga"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/manga-made.jpg",
@@ -417,7 +442,12 @@
   "related": [
    "low-poly"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Pixel art, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pixel_art"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/pixel-art-made.jpg",
@@ -457,7 +487,12 @@
    "gouache-midcentury",
    "flat-vector"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Papercutting, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Papercutting"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/paper-cut-made.jpg",
@@ -497,7 +532,12 @@
    "paper-cut",
    "stencil-street-art"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Photomontage, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Photomontage"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/photomontage-collage-made.jpg",
@@ -567,7 +607,12 @@
    "pop-art",
    "gouache-midcentury"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Risograph, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Risograph"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/risograph-made.jpg",
@@ -696,7 +741,12 @@
   "related": [
    "flat-vector"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Corporate Memphis, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Corporate_Memphis"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/corporate-memphis-made.jpg",
@@ -736,7 +786,12 @@
    "doodle-sketch",
    "isometric-illustration"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Blueprint, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blueprint"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/blueprint-drawing-made.jpg",
@@ -776,7 +831,12 @@
    "paper-cut",
    "risograph"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Gouache, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gouache"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/gouache-midcentury-made.jpg",
@@ -816,7 +876,12 @@
    "isometric-illustration",
    "pixel-art"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Low poly, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Low_poly"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/low-poly-made.jpg",
@@ -855,7 +920,12 @@
   "related": [
    "pop-art"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Op art, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Op_art"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/op-art-made.jpg",
@@ -895,7 +965,12 @@
    "paper-cut",
    "pop-art"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Street stencil, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Street_stencil"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/stencil-street-art-made.jpg",
@@ -934,7 +1009,12 @@
   "related": [
    "doodle-sketch"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Naïve art, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Na%C3%AFve_art"
+   }
+  ],
   "examples": [
    {
     "file": "images/art/crayon-naive-made.jpg",

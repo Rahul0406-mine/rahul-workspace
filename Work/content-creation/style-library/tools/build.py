@@ -4,6 +4,7 @@ import json,pathlib,sys,subprocess,shutil,concurrent.futures as cf
 R=pathlib.Path(__file__).resolve().parent.parent;O=pathlib.Path(sys.argv[1]);D=[]
 for g in('art','photo','color','design','video'):
     for f in sorted(R.glob(f'entries/{g}*.json')):D+=json.load(open(f))
+D=[e for e in D if e['examples']]
 want=set(['images/color/original-portrait.jpg','images/color/original-scene.jpg'])
 for e in D:
     for x in e['examples']:

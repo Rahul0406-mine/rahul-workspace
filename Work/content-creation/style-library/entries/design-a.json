@@ -24,7 +24,12 @@
    "bauhaus-design",
    "quiet-minimal-page"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Josef Müller-Brockmann, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/swiss-international-style-made.jpg",
@@ -64,7 +69,12 @@
    "swiss-international-style",
    "constructivist-design"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Joost Schmidt, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Joost_Schmidt"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/bauhaus-design-made.jpg",
@@ -103,7 +113,12 @@
   "related": [
    "bauhaus-design"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "A. M. Cassandre, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cassandre_(artist)"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/art-deco-design-made.jpg",
@@ -143,7 +158,12 @@
    "flat-design",
    "bauhaus-design"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Paul Rand, official archive",
+    "url": "https://www.paulrand.design/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/mid-century-modern-design-made.jpg",
@@ -183,7 +203,12 @@
    "memphis-design",
    "flat-design"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Gumroad, official site",
+    "url": "https://gumroad.com/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/neo-brutalism-made.jpg",
@@ -223,7 +248,12 @@
    "mid-century-modern-design",
    "neo-brutalism"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Flat design, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flat_design"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/flat-design-made.jpg",
@@ -263,7 +293,12 @@
    "bauhaus-design",
    "punk-zine"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Alexander Rodchenko, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Rodchenko"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/constructivist-design-made.jpg",
@@ -303,7 +338,12 @@
    "neo-brutalism",
    "y2k-design"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Memphis Milano, official site",
+    "url": "https://memphis.it/it/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/memphis-design-made.jpg",
@@ -343,7 +383,12 @@
    "punk-zine",
    "memphis-design"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Wes Wilson, official site",
+    "url": "https://www.wes-wilson.com/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/psychedelic-poster-design-made.jpg",
@@ -383,7 +428,12 @@
    "constructivist-design",
    "psychedelic-poster-design"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Jamie Reid, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jamie_Reid"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/punk-zine-made.jpg",
@@ -423,7 +473,12 @@
    "memphis-design",
    "flat-design"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Aqua interface, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aqua_(user_interface)"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/y2k-design-made.jpg",
@@ -463,7 +518,12 @@
    "text-post-card",
    "japanese-minimal"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Notion, official site",
+    "url": "https://www.notion.com/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/quiet-minimal-page-made.jpg",
@@ -490,7 +550,7 @@
    "light": "None",
    "shape": "Stacked blocks of words with tiny gaps"
   },
-  "usedWell": "Many protest and boxing posters, and Spotify Wrapped cards",
+  "usedWell": "The I AM A MAN signs of the 1968 Memphis strike, and Anthony Burrill's poster Work Hard and Be Nice to People",
   "gtm": "A carousel cover or thumbnail with one word, SIGNAL, in a different color",
   "effort": {
    "score": 1,
@@ -503,7 +563,12 @@
    "constructivist-design",
    "text-post-card"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Anthony Burrill, official site",
+    "url": "https://anthonyburrill.com/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/giant-type-only-made.jpg",
@@ -543,7 +608,12 @@
    "quiet-minimal-page",
    "giant-type-only"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Poet.so, post image tool",
+    "url": "https://poet.so/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/text-post-card-made.jpg",
@@ -570,7 +640,7 @@
    "light": "Dark screen, bright text",
    "shape": "Left aligned lines, prompts, numbered blocks, block cursor"
   },
-  "usedWell": "GitHub's and Vercel's developer pages",
+  "usedWell": "The GitHub CLI home page and Vercel's developer pages",
   "gtm": "A typed-out video where each command reveals watch, check and write",
   "effort": {
    "score": 1,
@@ -582,7 +652,12 @@
   "related": [
    "quiet-minimal-page"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "GitHub CLI, official site",
+    "url": "https://cli.github.com/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/terminal-and-code-made.jpg",
@@ -622,7 +697,12 @@
    "quiet-minimal-page",
    "swiss-international-style"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Kenya Hara, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kenya_Hara"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/japanese-minimal-made.jpg",

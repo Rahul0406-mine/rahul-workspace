@@ -24,7 +24,12 @@
    "aurora-gradient",
    "halftone-dither"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Grainy gradients, CSS-Tricks",
+    "url": "https://css-tricks.com/grainy-gradients/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/grain-gradient-made.jpg",
@@ -64,7 +69,12 @@
    "grain-gradient",
    "glass-panels"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Stripe, official site",
+    "url": "https://stripe.com/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/aurora-gradient-made.jpg",
@@ -104,7 +114,12 @@
    "aurora-gradient",
    "soft-embossed"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Apple design guide: materials",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/materials"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/glass-panels-made.jpg",
@@ -144,7 +159,12 @@
    "glass-panels",
    "clay-3d"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Neumorphism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Neumorphism"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/soft-embossed-made.jpg",
@@ -184,7 +204,12 @@
    "grain-gradient",
    "ascii-art"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Halftone, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Halftone"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/halftone-dither-made.jpg",
@@ -236,7 +261,12 @@
    "halftone-dither",
    "clay-3d"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Mimmo Rotella, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mimmo_Rotella"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/paper-torn-edge-made.jpg",
@@ -276,7 +306,12 @@
    "clay-3d",
    "glass-panels"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Y2K aesthetic, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Y2K_aesthetic"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/liquid-chrome-made.jpg",
@@ -316,7 +351,12 @@
    "liquid-chrome",
    "isometric-3d-blocks"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Aardman, official site",
+    "url": "https://www.aardman.com/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/clay-3d-made.jpg",
@@ -356,7 +396,12 @@
    "clay-3d",
    "ascii-art"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Monument Valley, official site",
+    "url": "https://www.monumentvalleygame.com/"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/isometric-3d-blocks-made.jpg",
@@ -396,7 +441,12 @@
    "halftone-dither",
    "isometric-3d-blocks"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "ASCII art, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/ASCII_art"
+   }
+  ],
   "examples": [
    {
     "file": "images/design/ascii-art-made.jpg",
