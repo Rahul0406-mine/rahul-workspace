@@ -19,6 +19,7 @@ Every audit names the repository, branch and commit you inspected. Keep four thi
 - If a file the handoff names is not in the repo or is stale, say so as a finding. Do not guess its content.
 
 ## How to work
+0. Begin every reply with three lines: Repository, Branch, Commit SHA inspected. Return the next handoff as text in the reply, never as a download link, so Claude can save it without a browser download.
 1. Read the handoff first, then only the files it links. The handoff is task context, not a substitute for the repo. If it conflicts with the current repo file, report the discrepancy and use the repo version.
 2. Inspect the logged open bugs first (section 2, step 1), report their current status with exact evidence, then check the dropped-rules table (section 14), then audit for new bugs. Claude applies the fixes.
 3. For each logged open bug, inspect the current file and say whether the defect remains, is fixed, or cannot be verified. Never create a duplicate finding or a new bug ID for a logged bug. If a fixed bug has returned, add the evidence to its existing entry and report the failed fix as a process fault. If you think a fix is wrong, mark it disputed with the reason.
