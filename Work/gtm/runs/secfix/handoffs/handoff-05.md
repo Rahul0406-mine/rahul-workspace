@@ -82,7 +82,7 @@ Round 0 (commit a1aa36af): ran research steps and the segment step once by one C
 
 ## 8. Where the work lives
 - Repository `Rahul0406-mine/rahul-workspace`, branch `claude/project-thread-0ikpwc`, pull request 8.
-- Commit to inspect: COMMIT_SHA_PLACEHOLDER
+- Commit to inspect: 4e9e199c1ee52c7169c5bb34487a56e466368cfd (later commits on this branch only fill in this field)
 - Files changed this round, all under `Work/gtm/runs/secfix/`: `01-understand/profile.md`, `01-understand/desk-test.md`, `01-understand/evidence-ledger.md`, `01-understand/lead-magnets.md`, `01-understand/value-map.md`, `03-prepare/check.md`, `04-deliver/check.md`, `register.md`, `handoffs/handoff-04.md`, `handoffs/handoff-05.md` (new). The first round 5 fixes (B109, B110) are in commit `a610b15b`; the rest are in the commit above.
 - Sources of the work: `Work/job-hunt/master_docs/secfix.md`, `Work/job-hunt/company-research/secfix/vertical-research/`.
 - What ChatGPT cannot see: Rahul's machine and the local worktree `~/Work/pr8-fix`, anything not pushed, the browser test itself, the working notes of the reviewer agent and the second reader (only their recorded results), and a script run. It cannot run scripts. An unreachable file is an access limit; name the exact path.
