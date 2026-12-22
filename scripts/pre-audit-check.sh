@@ -5,6 +5,8 @@
 h="$1"; base="${2:-main}"; fail=0
 scope="$(dirname "$(dirname "$h")")"   # the task folder that holds handoffs/; only its files are checked
 [ -f "$h" ] || { echo "usage: $0 <handoff.md> [base-branch]"; exit 2; }
+git rev-parse --verify "$base^{commit}" >/dev/null 2>&1 || { echo "ERROR: base ref '$base' does not resolve to a commit"; exit 2; }
+git rev-parse --verify HEAD >/dev/null 2>&1 || { echo "ERROR: HEAD does not resolve to a commit"; exit 2; }
 banned=("31 Dec" "Dec 31 deadline" "by 31 December")
 echo "== pre-audit check $(date +%F) for $h =="
 
@@ -27,9 +29,14 @@ done
 rows=$(grep -E '^\| *(B|P)[0-9]+ *\|' "$h")
 dups=$(echo "$rows" | awk -F'|' '{gsub(/ /,"",$2); print $2}' | sort | uniq -d)
 [ -n "$dups" ] && { echo "DUPLICATE BUG IDS: $dups"; fail=1; }
-valid='open|suspected|fixed unverified|fixed verified|won.t fix|disputed|awaiting owner|closed'
-bad=$(echo "$rows" | grep -Eiv "$valid" | awk -F'|' '{print $2}')
-[ -n "$bad" ] && { echo "BUG ROWS WITHOUT A VALID STATUS: $bad"; fail=1; }
+bad=$(printf '%s\n' "$rows" | awk -F'|' '
+function trim(s) { gsub(/^[[:space:]]+|[[:space:]]+$/, "", s); return s }
+{
+  status = tolower(trim($8))   # column 8 of the section 13 table is the status
+  if (status !~ /^(open|suspected|fixed unverified|fixed verified|won.t fix|disputed|awaiting owner)$/)
+    print trim($2) ": " status
+}')
+[ -n "$bad" ] && { echo "BUG ROWS WITHOUT A VALID STATUS:"; echo "$bad"; fail=1; }
 echo "bug rows: $(echo "$rows" | grep -c .)"
 
 # 4. rule ids in section 3 appear again in section 14
