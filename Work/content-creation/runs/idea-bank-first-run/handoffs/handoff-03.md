@@ -71,7 +71,7 @@ Owner note, Dec 22: where the auditor cannot edit files, "fix" means exact befor
 6. Counted with `report.py` and `agree.py`, then wrote the report.
 
 ## 8. Where the work lives
-Repo `Rahul0406-mine/rahul-workspace`, branch `content/topic-map-b13-fix-2026-12-22`.
+Repo `Rahul0406-mine/rahul-workspace`, branch `content/topic-map-b13-fix-2026-12-22`, pull request #16, fix commit `ac8b6958`.
 - `.claude/skills/topic-map/scripts/merge_map.py`
 - `Work/content-creation/idea-bank/topic-map.json` and `topic-map.md`
 - `Work/content-creation/runs/idea-bank-first-run/handoffs/handoff-03.md` and `reply-02.md`
