@@ -1,0 +1,45 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel=stylesheet>
+<style>*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden;background:#ffc9a3;font-family:Fredoka;color:#5a2438}canvas{position:absolute;left:0;top:0;width:1080px;height:1350px}
+h1{position:absolute;left:0;right:0;top:62px;text-align:center;font-weight:700;font-size:92px;line-height:.98;letter-spacing:-.02em;text-wrap:balance;padding:0 60px}
+p,b{position:absolute;bottom:52px;font-weight:600;font-size:34px;line-height:1.2}p{left:64px}b{right:64px}</style>
+<canvas id=c width=1080 height=1350></canvas><h1>Find the buying signal before you write the email</h1><p>Watch: a company posts<br>its first sales job.</p><b>Rahul on GTM</b>
+<script>
+const W=1080,H=1350,x=c.getContext('2d'),I=x.createImageData(W,H),D=I.data;const {sin,cos,sqrt,abs,max,min,exp,hypot,floor}=Math;
+const h3=(a,b,c)=>{let n=Math.imul(a,374761393)+Math.imul(b,668265263)+Math.imul(c,1274126177)|0;n=Math.imul(n^n>>>13,1274126177);return((n^n>>>16)>>>0)/4294967296};
+const N=(X,Y,Z)=>{const a=floor(X),b=floor(Y),c=floor(Z);let u=X-a,v=Y-b,w=Z-c;u=u*u*(3-2*u);v=v*v*(3-2*v);w=w*w*(3-2*w);const l=(p,q,t)=>p+(q-p)*t;return l(l(l(h3(a,b,c),h3(a+1,b,c),u),l(h3(a,b+1,c),h3(a+1,b+1,c),u),v),l(l(h3(a,b,c+1),h3(a+1,b,c+1),u),l(h3(a,b+1,c+1),h3(a+1,b+1,c+1),u),v),w)};
+const box=(x,y,z,a,b,c,r)=>{const p=abs(x)-a+r,q=abs(y)-b+r,s=abs(z)-c+r;return hypot(max(p,0),max(q,0),max(s,0))+min(max(p,q,s),0)-r};
+const cap=(x,y,z,ax,ay,az,bx,by,bz,r)=>{const X=x-ax,Y=y-ay,Z=z-az,a=bx-ax,b=by-ay,c=bz-az,t=max(0,min(1,(X*a+Y*b+Z*c)/(a*a+b*b+c*c)));return hypot(X-a*t,Y-b*t,Z-c*t)-r};
+// 1 body blue, 2 door/inside dark, 3 flag red, 4 post, 5 letter cream, 6 ground, 7 green, 8 heart/seal
+let M=0;
+function f(X,Y,Z){let d=Y+1.55,m=6;const s=(e,k)=>{if(e<d){d=e;m=k}};
+ // mailbox: box + half cylinder, axis along z (front +z)
+ {const y=Y-.35;let b;{const qx=abs(X),up=y>0?hypot(X,y)-.62:max(qx-.62,-y-.55);const wz=abs(Z)-.95;const r=.12,a=up+r,e=wz+r;b=hypot(max(a,0),max(e,0))+min(max(a,e),0)-r}
+  // hollow mouth at the front
+  const qx=abs(X),up2=(y>0?hypot(X,y)-.48:max(qx-.48,-y-.42)),hole=max(up2,.35-Z);if(-hole>b){b=-hole;s(b,2)}else s(b,1);
+  // rim
+  const u3=abs(y>0?hypot(X,y)-.57:max(qx-.57,-y-.5));s(hypot(u3,Z-.95)-.085,9)}
+ // letter sticking out
+ {const a=-.16,y=Y-.27,yy=y*cos(a)-(Z-1.05)*sin(a),zz=y*sin(a)+(Z-1.05)*cos(a);const rx=X*.995+yy*.1;s(box(rx,yy,zz,.36,.29,.075,.07),5);
+  const v=Math.max(abs(abs(rx)*.62-(.17-yy)*.98+.04)*.8,abs(rx)-.3);s(hypot(max(v,0),zz-.075)-.017,10);s(hypot(rx,(yy-.02),(zz-.085)*1.5)-.085,8)}
+ // flag raised on the right side
+ s(cap(X,Y,Z,.74,.3,.25,.74,1.5,.25,.065),3);s(box(X-.74,Y-1.38,Z-.5,.075,.2,.3,.07),3);s(hypot(X-.72,Y-.3,Z-.25)-.12,11);
+ // post
+ s(cap(X,Y,Z,0,-1.6,0,0,-.3,0,.2),4);
+ // grass mounds and pebbles
+ s((hypot(X*.8,(Y+1.62)*1.7,Z*.8)-.62)*.6,7);s((hypot((X+1.25)*.9,(Y+1.58)*1.5,(Z-.3)*.9)-.34)*.65,7);s(hypot(X-1.2,Y+1.42,Z-.7)-.2,11);s(hypot(X-1.52,Y+1.47,Z-.35)-.13,3);
+ M=m;return d}
+const bump=(X,Y,Z)=>.030*N(X*2.6+9,Y*2.6,Z*2.6)+.010*N(X*8,Y*8+4,Z*8)+.0022*N(X*26,Y*26,Z*26)+.0016*sin(46*(X*.5+Y+.35*N(X*3,Y*3,Z*3+7))+Z*17)*max(0,N(X*2.2+3,Y*2.2,Z*2.2+5)*3-1.6);
+const g=(X,Y,Z)=>f(X,Y,Z)-(M==6?bump(X,Y,Z)*.25:bump(X,Y,Z));
+const C={1:[74,140,232],2:[34,66,140],3:[236,72,58],4:[236,170,92],5:[255,246,226],6:[255,186,146],7:[104,190,118],8:[236,72,58],9:[116,176,250],10:[214,182,150],11:[255,206,74]};
+const nm=v=>{const l=hypot(...v);return v.map(q=>q/l)},cr=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dt=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const ro=[-3.7,1.75,6.4],ta=[.08,.36,0],ww=nm(ta.map((q,i)=>q-ro[i])),uu=nm(cr(ww,[0,1,0])),vv=cr(uu,ww),Lg=nm([-.55,.85,.62]);
+function px(i,j){const u=(i-540)/540,v=-(j-675)/540,rd=nm([0,1,2].map(k=>uu[k]*u+vv[k]*v+ww[k]*2.55));let T=4.2,h=1;for(let n=0;n<130&&T<22;n++){h=g(ro[0]+rd[0]*T,ro[1]+rd[1]*T,ro[2]+rd[2]*T);if(h<.0014*1)break;T+=h*.85}
+ const sky=[255,201,163];if(T>=22)return sky;const p=ro.map((q,k)=>q+rd[k]*T);g(...p);const m=M,e=.004;
+ const n=nm([g(p[0]+e,p[1],p[2])-g(p[0]-e,p[1],p[2]),g(p[0],p[1]+e,p[2])-g(p[0],p[1]-e,p[2]),g(p[0],p[1],p[2]+e)-g(p[0],p[1],p[2]-e)]);
+ let sh=1,t=.05;for(let k=0;k<34&&t<5;k++){const q=f(p[0]+n[0]*.03+Lg[0]*t,p[1]+n[1]*.03+Lg[1]*t,p[2]+n[2]*.03+Lg[2]*t);sh=min(sh,.5+.5*q/(.13*t));if(sh<0)break;t+=max(.02,min(.2,q))}sh=max(0,sh);sh=sh*sh*(3-2*sh);
+ let ao=0,w=1;for(let k=1;k<6;k++){const r=.07*k;ao+=w*max(0,r-f(p[0]+n[0]*r,p[1]+n[1]*r,p[2]+n[2]*r));w*=.75}ao=max(0,1-ao*1.9);
+ const df=max(0,dt(n,Lg)),wrap=max(0,(dt(n,Lg)+.35)/1.35),hv=nm(Lg.map((q,k)=>q-rd[k])),sp=max(0,dt(n,hv))**22*.16,rim=(1-max(0,-dt(n,rd)))**3*.22,up=.5+.5*n[1];
+ const a=C[m];const l=[0,1,2].map(k=>{const amb=[.40,.36,.44][k]*(.65+.5*up)*ao,key=[.80,.74,.64][k]*(df*.75+wrap*.25)*(.12+.88*sh),bn=[.16,.08,.05][k]*(1-up)*ao;return amb+key+bn});
+ let o=a.map((q,k)=>q*l[k]*1.0+255*(sp*sh+rim*.35*ao));if(m==6){const fd=min(1,max(0,(hypot(p[0],p[2])-2.6)/5));const lit=[255,201,163];const k=.86/ (1);o=o.map((q,z)=>q+(lit[z]-q)*fd*fd*(3-2*fd))}return o}
+for(let j=0;j<H;j++)for(let i=0;i<W;i++){const q=(j*W+i)*4;let s=[0,0,0];const A=[[.25,.3],[.75,.7]];for(const[a,b]of A){const k=px(i+a,j+b);s[0]+=k[0]/2;s[1]+=k[1]/2;s[2]+=k[2]/2}D[q]=s[0];D[q+1]=s[1];D[q+2]=s[2];D[q+3]=255}
+x.putImageData(I,0,0)</script>

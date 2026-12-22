@@ -1,0 +1,640 @@
+[
+ {
+  "id": "swiss-international-style",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Swiss International Style",
+  "oneLine": "Swiss poster and book design of the 1950s and 1960s: a strict grid, plain sans type and one strong abstract shape.",
+  "recognize": {
+   "color": "Off-white #F3F1EC, black #111111, one red #E2231A",
+   "type": "One plain sans, two sizes, set left, often all lowercase",
+   "light": "None, fully flat",
+   "shape": "Text locked to columns, large empty areas, a cropped geometric form"
+  },
+  "usedWell": "Josef Müller-Brockmann's concert posters for the Tonhalle in Zurich",
+  "gtm": "A post card titled 'find the buying signal' with black arcs spreading from one red dot, the signal, and three steps in three columns",
+  "effort": {
+   "score": 2,
+   "why": "One grid file, then only the shape and words change"
+  },
+  "prompt": "Flat graphic poster, off-white ground, thick black concentric arc segments that double in width spreading from one small red dot, large empty space, bold lowercase neutral sans headline aligned left on a strict four column grid, three small text columns below, no texture, no shadow. Vertical 4:5 poster.",
+  "recipe": "In Figma use a 1080 x 1350 frame, 60 px margins, columns starting at 60, 390 and 720. Inter Tight 700 at 92 px with -3.5% spacing, steps at 31 px. Draw arcs with the ellipse arc handle, each ring about twice the last.",
+  "watchOut": "Small neat text with no bold shape looks like an unfinished slide",
+  "related": [
+   "bauhaus-design",
+   "quiet-minimal-page"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/swiss-international-style-made.jpg",
+    "kind": "made",
+    "title": "Swiss International Style post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/swiss-international-style.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Black arcs of growing width around a red dot, lowercase type set left, three text columns on one grid"
+   }
+  ]
+ },
+ {
+  "id": "bauhaus-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Bauhaus",
+  "oneLine": "German art school look of 1919 to 1933: circle, square and triangle, thick bars and simple lowercase type.",
+  "recognize": {
+   "color": "Cream #ECDFC6, black #17140F, red #C8301F, blue #1F4E8C, yellow #E9B02C",
+   "type": "Geometric sans built on circles, lowercase, some lines turned sideways",
+   "light": "Flat print color, no shading",
+   "shape": "Split circles, heavy bars, upright and level structure"
+  },
+  "usedWell": "Joost Schmidt's poster for the 1923 Bauhaus exhibition in Weimar",
+  "gtm": "A carousel cover with a split circle as an eye, and a triangle, square and circle marking watch, check and write",
+  "effort": {
+   "score": 2,
+   "why": "Basic shapes only, but balance takes a few tries"
+  },
+  "prompt": "Flat geometric poster on cream paper, one large circle split into black and red halves with smaller yellow and blue circles inside, thick black horizontal bars crossing it, solid red vertical band with sideways lowercase lettering, bold round geometric sans, primary colors only. Vertical 4:5 poster.",
+  "recipe": "In Figma place a 240 px red band at left and a 540 px circle split in two. Use Jost 800 at 88 px for the title and 33 px for steps. Mark steps with a yellow triangle, red square and blue circle.",
+  "watchOut": "Scattering random shapes: every shape needs a job, such as marking a step",
+  "related": [
+   "swiss-international-style",
+   "constructivist-design"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/bauhaus-design-made.jpg",
+    "kind": "made",
+    "title": "Bauhaus post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/bauhaus-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Split black and red circle, thick bars, sideways lowercase name, triangle, square and circle as step markers"
+   }
+  ]
+ },
+ {
+  "id": "art-deco-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Art Deco",
+  "oneLine": "Luxury style of the 1920s and 1930s with sunbursts, stepped frames and metallic lines.",
+  "recognize": {
+   "color": "Near black green #0D1A1C, gold #C0934A to #F4DFA6, deep teal #1F5A58",
+   "type": "High contrast display capitals with wide spacing",
+   "light": "Polished metal shine made with gradients",
+   "shape": "Strict symmetry, sun rays, stepped corners, thin double lines"
+  },
+  "usedWell": "The Chrysler Building in New York and A. M. Cassandre's travel posters",
+  "gtm": "A year-end or milestone post: a gold envelope at the top of a stepped tower, rays behind it, three steps in columns",
+  "effort": {
+   "score": 3,
+   "why": "The frame is reusable, but new center art takes time"
+  },
+  "prompt": "Symmetrical poster, near black green background, gold metallic sunburst rays alternating with deep teal, stepped tower holding a gold envelope, thin double gold frame with stepped corners, elegant high contrast capital lettering in pale gold, everything centered. Vertical 4:5 poster.",
+  "recipe": "In Figma build a 36 slice sunburst, coloring every second slice. Use a gold gradient #8D6527, #F4DFA6, #C0934A. Limelight at 82 px for the title and Josefin Sans at 29 px for steps. Reuse the frame.",
+  "watchOut": "Too many thin gold ornaments turn it into a wedding invitation",
+  "related": [
+   "bauhaus-design"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/art-deco-design-made.jpg",
+    "kind": "made",
+    "title": "Art Deco post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/art-deco-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Gold and teal sunburst, stepped tower and frame, centered high contrast capitals"
+   }
+  ]
+ },
+ {
+  "id": "mid-century-modern-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Mid-century modern",
+  "oneLine": "Playful print design of the 1950s: cut paper shapes, overlapping inks and simple animals or objects.",
+  "recognize": {
+   "color": "Cream #F2E6CB, teal #1F6F78, mustard #E2A52B, brick #D1492E, sage #8FB3A3",
+   "type": "Warm slab serif titles with a clean geometric sans",
+   "light": "Flat ink, darker where two colors overlap",
+   "shape": "Loose blobs, starbursts, thin legs and lines, simple figures"
+  },
+  "usedWell": "Paul Rand's book covers and Charley Harper's bird prints",
+  "gtm": "A big-eyed bird watching an envelope, with watch, check and write below, as a friendly explainer cover",
+  "effort": {
+   "score": 4,
+   "why": "Each post needs a new simple drawing"
+  },
+  "prompt": "Flat cut paper illustration on cream, large round-eyed bird made of overlapping teal circles and a mustard blob, inks darkening where shapes overlap, thin dark legs, small tilted envelope, eight point starburst, sage green hill, chunky slab serif title, slight hand cut edges. Vertical 4:5 poster.",
+  "recipe": "Draw shapes in Figma with the pen tool and set the blend mode to Multiply. Besley 900 at 74 px for the title, Josefin Sans 600 at 32 px for steps. Limit it to five colors.",
+  "watchOut": "Adding fake paper stains and too many starbursts makes it a diner menu",
+  "related": [
+   "flat-design",
+   "bauhaus-design"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/mid-century-modern-design-made.jpg",
+    "kind": "made",
+    "title": "Mid-century modern post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/mid-century-modern-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Overlapping teal and mustard inks, big-eyed geometric bird, starburst, slab serif title"
+   }
+  ]
+ },
+ {
+  "id": "neo-brutalism",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Neo-brutalism",
+  "oneLine": "Web and app style of the 2020s: thick black outlines, hard offset shadows and loud flat color.",
+  "recognize": {
+   "color": "Yellow #FFD93D, pink #FF90C2, blue #7CC6FF, green #6EE7A0, pure black lines",
+   "type": "Very heavy wide sans with a quirky plain sans",
+   "light": "No soft light; shadows are solid black blocks",
+   "shape": "Boxes with 7 px borders, shadows offset 14 px, staggered stack"
+  },
+  "usedWell": "Gumroad's redesigned site and brand",
+  "gtm": "A checklist post with three offset boxes for watch, check and write under a browser window holding the title",
+  "effort": {
+   "score": 1,
+   "why": "Reusable boxes make a post in minutes"
+  },
+  "prompt": "Flat interface style graphic, bright yellow background, white browser window with thick black outline and solid black offset shadow, three staggered boxes in pink, blue and green with black line icons, extra heavy black sans headline, green highlighter on two words, no gradients, no blur. Vertical 4:5 poster.",
+  "recipe": "In Figma set stroke 7 px #000, corner radius 0, drop shadow X 14, Y 14, blur 0. Archivo Black at 90 px and Space Grotesk at 35 px. Save the box as a component.",
+  "watchOut": "Every box shouting at once: keep one color per step and one main title",
+  "related": [
+   "memphis-design",
+   "flat-design"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/neo-brutalism-made.jpg",
+    "kind": "made",
+    "title": "Neo-brutalism post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/neo-brutalism.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Thick black borders, hard offset shadows, flat bright boxes, very heavy title"
+   }
+  ]
+ },
+ {
+  "id": "flat-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Flat design",
+  "oneLine": "App and web style of the early 2010s: solid color shapes and simple icons, sometimes with a long diagonal shadow.",
+  "recognize": {
+   "color": "Turquoise #1ABC9C, slate #2C3E50, red #E74C3C, yellow #F1C40F, blue #3498DB",
+   "type": "Friendly plain sans, white on color",
+   "light": "No real light; one darker shade or a long flat shadow",
+   "shape": "Simple objects from basic shapes, icons in circles"
+  },
+  "usedWell": "Microsoft's Windows 8 screens and Google's early Material icons",
+  "gtm": "A laptop with a highlighted line under a magnifying glass, and three circle icons for the steps",
+  "effort": {
+   "score": 2,
+   "why": "Free icon sets do most of the work"
+  },
+  "prompt": "Flat vector illustration, turquoise upper half and dark slate lower half, simple laptop with one yellow highlighted line under a red magnifying glass, three circular icons with long diagonal shadows showing an eye, a check mark and an envelope, white rounded sans title, no gradients. Vertical 4:5 poster.",
+  "recipe": "In Figma or Canva use solid fills only. Lato 900 at 76 px. For the long shadow, extend a darker shape at 45 degrees and mask it with the icon circle.",
+  "watchOut": "Stock people and default icons make it look like an old office slide",
+  "related": [
+   "mid-century-modern-design",
+   "neo-brutalism"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/flat-design-made.jpg",
+    "kind": "made",
+    "title": "Flat design post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/flat-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Solid shapes, long diagonal shadows in circle icons, laptop and magnifier with no shading"
+   }
+  ]
+ },
+ {
+  "id": "constructivist-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Russian Constructivism",
+  "oneLine": "Russian graphic style of the 1910s and 1920s: red, black and paper, steep diagonals and type used like a machine part.",
+  "recognize": {
+   "color": "Red #C5221A, black #14110F, aged paper #E8DCC3",
+   "type": "Heavy condensed capitals, tilted or growing in size",
+   "light": "Flat two color print",
+   "shape": "Wedges, circles, beams, everything on a diagonal"
+  },
+  "usedWell": "Alexander Rodchenko's 1924 poster for the Lengiz publishing house",
+  "gtm": "The word SIGNAL shouted out of a red wedge as a video thumbnail or a strong opinion post",
+  "effort": {
+   "score": 3,
+   "why": "Stretched type and diagonals need care each time"
+  },
+  "prompt": "Two color print poster on aged paper, black ring with red center at left, large red wedge bursting to the upper right with cream block capitals growing inside it, black diagonal beams, tilted condensed capital headline, flat ink, strong tension. Vertical 4:5 poster.",
+  "recipe": "In Figma tilt the lower title by -10.5 degrees and match all beams to it. Anton for titles, Oswald 500 at 33 px for steps. Use Photopea's Perspective tool on rasterized type to make letters grow.",
+  "watchOut": "Fists, stars and slogans turn a design reference into political costume",
+  "related": [
+   "bauhaus-design",
+   "punk-zine"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/constructivist-design-made.jpg",
+    "kind": "made",
+    "title": "Russian Constructivism post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/constructivist-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Red wedge with growing letters, black ring, tilted headline, red, black and paper only"
+   }
+  ]
+ },
+ {
+  "id": "memphis-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Memphis, 1980s",
+  "oneLine": "Loud Italian design look started in Milan in 1981: squiggles, stripes, clashing pastels and odd shapes.",
+  "recognize": {
+   "color": "Mint #8FDCD0, pink #FF5FA2, yellow #FFD23F, violet #5B4BE0, black pattern",
+   "type": "Chunky wide display type, slightly tilted",
+   "light": "Flat color with solid black drop blocks",
+   "shape": "Squiggle pattern, zigzags, half circles, triangles, stripes"
+  },
+  "usedWell": "The Memphis group led by Ettore Sottsass",
+  "gtm": "A fun tip post with the title on a tilted yellow slab and one patterned card per step",
+  "effort": {
+   "score": 2,
+   "why": "A saved pattern sheet makes it quick"
+  },
+  "prompt": "Playful 1980s graphic, mint background, tilted yellow title slab with solid black block shadow, black squiggle pattern on white, pink and yellow split circle, violet triangle, pink zigzag line, diagonal black stripes, three patterned cards, chunky black display lettering, flat color. Vertical 4:5 poster.",
+  "recipe": "Make one 120 px squiggle tile, one stripe tile and one dot tile in Figma. Bowlby One at 86 px rotated -4 degrees and Outfit 600 at 32 px. Use each pattern once.",
+  "watchOut": "Patterns behind small text: keep them at the edges",
+  "related": [
+   "neo-brutalism",
+   "y2k-design"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/memphis-design-made.jpg",
+    "kind": "made",
+    "title": "Memphis, 1980s post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/memphis-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Black squiggle pattern, zigzag, stripes, split circle, tilted yellow title slab"
+   }
+  ]
+ },
+ {
+  "id": "psychedelic-poster-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "1960s psychedelic poster",
+  "oneLine": "San Francisco concert poster look of the late 1960s: melting letters and colors that seem to vibrate.",
+  "recognize": {
+   "color": "Orange red #FF3D1F, hot pink #FF2F92, amber #FFB000 on violet #2B1A78",
+   "type": "Swollen hand drawn letters bent to fill waves",
+   "light": "No shading; glow comes from clashing colors",
+   "shape": "Rippling contour bands, an eye, curved lines of text"
+  },
+  "usedWell": "Wes Wilson's posters for the Fillmore in San Francisco",
+  "gtm": "A video cover where the eye holds a tiny envelope and the title melts below",
+  "effort": {
+   "score": 4,
+   "why": "Letters must be bent and checked by hand"
+  },
+  "prompt": "Late 1960s concert poster feel, rippling contour bands in orange, hot pink, amber and violet spreading from a large yellow eye, tiny envelope in the pupil, swollen capital letters bent to fill wavy rows, clashing saturated flat colors, no outlines, no shading. Vertical 4:5 poster.",
+  "recipe": "Set Chango in Inkscape, then use Path Effects, Envelope Deformation to bend each line between two waves. Make neighboring rows share the same wave. Keep steps in Chicle at about 50 px with a mild bend.",
+  "watchOut": "Bending the small text too: only the title may be slow to read",
+  "related": [
+   "punk-zine",
+   "memphis-design"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/psychedelic-poster-design-made.jpg",
+    "kind": "made",
+    "title": "1960s psychedelic poster post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/psychedelic-poster-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Letter rows bent to fit shared waves, vibrating contour bands, eye with envelope"
+   }
+  ]
+ },
+ {
+  "id": "punk-zine",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Punk zine and photocopy",
+  "oneLine": "Homemade look of 1970s punk flyers: cut out letters, tape, marker and rough photocopy grain.",
+  "recognize": {
+   "color": "Copy gray #D9D7D1, black, one hot pink #FF2E88",
+   "type": "Ransom note letters, typewriter text, black marker",
+   "light": "Harsh contrast with toner specks",
+   "shape": "Torn edges, crooked strips, tape, rough arrows"
+  },
+  "usedWell": "Jamie Reid's work for the Sex Pistols and the zine Sniffin' Glue",
+  "gtm": "A blunt opinion post about bad cold emails, with the title in cut letters and steps on taped strips",
+  "effort": {
+   "score": 3,
+   "why": "A kit of cut letters helps, but layout is by hand"
+  },
+  "prompt": "Rough photocopied zine page, gray paper with toner specks, headline of mismatched cut out letters in black, white and pink, torn hot pink strip, high contrast photocopied eye taped at an angle, typewriter text on crooked white strips, black marker notes. Vertical 4:5 poster.",
+  "recipe": "Cut letters from print, photograph them and raise contrast in Photopea, or build in Canva with Special Elite and Permanent Marker. Rotate strips 2 to 7 degrees and add a noise layer at about 15%.",
+  "watchOut": "Clean edges and even spacing expose it as a template",
+  "related": [
+   "constructivist-design",
+   "psychedelic-poster-design"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/punk-zine-made.jpg",
+    "kind": "made",
+    "title": "Punk zine and photocopy post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/punk-zine.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Mismatched cut letters, torn pink strip, tape, toner specks, typewriter and marker text"
+   }
+  ]
+ },
+ {
+  "id": "y2k-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Y2K",
+  "oneLine": "Shiny tech look from about 1998 to 2003: chrome, bubbles, icy blue and glossy buttons.",
+  "recognize": {
+   "color": "Ice blue #CFEAFF, sky #6DB4F2, deep blue #1C4FB8, silver",
+   "type": "Wide rounded techno sans",
+   "light": "Glossy highlights, chrome bands, sparkles",
+   "shape": "Pills, rings, spheres, wire globes"
+  },
+  "usedWell": "Apple's early Mac OS X Aqua buttons",
+  "gtm": "A tool tip post with a chrome envelope in orbit and three glossy buttons for the steps",
+  "effort": {
+   "score": 3,
+   "why": "Gloss layers can be saved, the chrome object takes longer"
+  },
+  "prompt": "Glossy early 2000s tech graphic, icy blue radial background, chrome rounded envelope circled by a tilted chrome ring, white wireframe globe behind, shiny blue bubbles, four point sparkles, three translucent aqua pill buttons with bright top highlights, wide techno lettering. Vertical 4:5 poster.",
+  "recipe": "In Figma make chrome with a gradient white, #B9CBE4, #27406F, #7F9FCE, white. Pills get a white highlight on the top third. Michroma at 66 px and Oxanium at 32 px.",
+  "watchOut": "Chrome text is hard to read: keep the title dark on light",
+  "related": [
+   "memphis-design",
+   "flat-design"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/y2k-design-made.jpg",
+    "kind": "made",
+    "title": "Y2K post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/y2k-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Chrome envelope and ring, wire globe, bubbles, sparkles, glossy aqua pills"
+   }
+  ]
+ },
+ {
+  "id": "quiet-minimal-page",
+  "group": "design",
+  "family": "Layout",
+  "name": "Quiet minimal software page",
+  "oneLine": "The calm look of modern note and document apps: white page, dark gray text, thin lines.",
+  "recognize": {
+   "color": "White, warm gray text #2F2E2B and #6B6862, one blue #2F6FED",
+   "type": "One neutral sans in two weights",
+   "light": "None",
+   "shape": "Single column, checkboxes, hairlines, wide margins"
+  },
+  "usedWell": "Notion's document pages",
+  "gtm": "A saved checklist post where watch, check and write are three rows with boxes",
+  "effort": {
+   "score": 1,
+   "why": "Type into a fixed template"
+  },
+  "prompt": "Clean white document page, small gray breadcrumb at top, large dark gray neutral sans title aligned left, three checklist rows split by hairlines, first checkbox filled blue, wide margins, no images, no shadows. Vertical 4:5 poster.",
+  "recipe": "In Figma use 110 px side margins, Inter 600 at 74 px and 34 px body, dividers 2 px #ECEBE8. One accent color only. A real screenshot of your own notes page also works.",
+  "watchOut": "It disappears in a feed unless the title is large",
+  "related": [
+   "text-post-card",
+   "japanese-minimal"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/quiet-minimal-page-made.jpg",
+    "kind": "made",
+    "title": "Quiet minimal software page post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/quiet-minimal-page.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "White page, breadcrumb, checklist rows, hairlines and one blue checkbox"
+   }
+  ]
+ },
+ {
+  "id": "giant-type-only",
+  "group": "design",
+  "family": "Layout",
+  "name": "Giant type only",
+  "oneLine": "No picture at all: the title fills the whole frame from edge to edge.",
+  "recognize": {
+   "color": "Two or three flat colors: orange red #FF4B1F, near black #140A06, cream #FFF3E6",
+   "type": "Heavy condensed capitals, each line stretched to full width",
+   "light": "None",
+   "shape": "Stacked blocks of words with tiny gaps"
+  },
+  "usedWell": "Many protest and boxing posters, and Spotify Wrapped cards",
+  "gtm": "A carousel cover or thumbnail with one word, SIGNAL, in a different color",
+  "effort": {
+   "score": 1,
+   "why": "Only the words and color change"
+  },
+  "prompt": "Typography only poster, flat orange red background, very heavy condensed capitals filling the frame edge to edge in five stacked lines, each line scaled to full width, near black letters with one line in cream, tiny gaps, no images, no texture. Vertical 4:5 poster.",
+  "recipe": "In Figma set Anton, outline each line, then stretch to 1020 px wide with 16 px gaps. Give one key word a second color.",
+  "watchOut": "Too many words: past about ten it stops being giant",
+  "related": [
+   "constructivist-design",
+   "text-post-card"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/giant-type-only-made.jpg",
+    "kind": "made",
+    "title": "Giant type only post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/giant-type-only.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Five stacked lines filling the frame, one word in cream, no image"
+   }
+  ]
+ },
+ {
+  "id": "text-post-card",
+  "group": "design",
+  "family": "Layout",
+  "name": "Text post card",
+  "oneLine": "A plain picture of a short social post, with a round avatar, a name and a few lines.",
+  "recognize": {
+   "color": "White, near black text #0F1419, gray #5B6670",
+   "type": "Default looking sans at normal weight",
+   "light": "None",
+   "shape": "Avatar row, short paragraphs, empty space below"
+  },
+  "usedWell": "Common on Instagram and LinkedIn, where people repost their own short posts as images",
+  "gtm": "One short GTM lesson as a card, shown on screen while you talk in a video",
+  "effort": {
+   "score": 1,
+   "why": "Write, paste, export"
+  },
+  "prompt": "Plain white social post card, round dark green avatar with a single letter, bold name with gray line under it, five short paragraphs in a neutral sans, generous line spacing, thin gray divider, no logos, no buttons, no numbers. Vertical 4:5 poster.",
+  "recipe": "In Canva or Figma use 80 px margins, a 112 px avatar and Inter 400 at 45 px with 1.36 line height. Leave out like counts and app logos.",
+  "watchOut": "Faking another person's post or like counts destroys trust",
+  "related": [
+   "quiet-minimal-page",
+   "giant-type-only"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/text-post-card-made.jpg",
+    "kind": "made",
+    "title": "Text post card post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/text-post-card.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Letter avatar, name row, short paragraphs in plain sans, no decoration"
+   }
+  ]
+ },
+ {
+  "id": "terminal-and-code",
+  "group": "design",
+  "family": "Layout",
+  "name": "Terminal and code",
+  "oneLine": "A command line screen used as a layout, with prompts, comments and one glowing cursor.",
+  "recognize": {
+   "color": "Near black #0C0F0D, green #5AF78E, amber #F3C969, gray #6D7D72",
+   "type": "One monospace font for everything",
+   "light": "Dark screen, bright text",
+   "shape": "Left aligned lines, prompts, numbered blocks, block cursor"
+  },
+  "usedWell": "GitHub's and Vercel's developer pages",
+  "gtm": "A typed-out video where each command reveals watch, check and write",
+  "effort": {
+   "score": 1,
+   "why": "Text only, easy to animate by typing"
+  },
+  "prompt": "Dark terminal window, near black green background, monospace text, bright green dollar prompts, amber numbered steps, gray comments, large pale monospace title as a heading comment, solid green block cursor at the end, thin top bar, no glow. Vertical 4:5 poster.",
+  "recipe": "Use JetBrains Mono at 33 px and 60 px for the title. For video, reveal text with a typewriter effect in CapCut. Color only prompts and step names.",
+  "watchOut": "Fake code that would make no sense to a developer",
+  "related": [
+   "quiet-minimal-page"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/terminal-and-code-made.jpg",
+    "kind": "made",
+    "title": "Terminal and code post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/terminal-and-code.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Green prompts, amber steps, monospace title, block cursor on near black"
+   }
+  ]
+ },
+ {
+  "id": "japanese-minimal",
+  "group": "design",
+  "family": "Layout",
+  "name": "Japanese minimal",
+  "oneLine": "Very quiet layout with one object, a lot of empty space and small text, as in modern Japanese design.",
+  "recognize": {
+   "color": "Warm white #F4F2ED, soft charcoal #33302C, stone gray, one red dot #B5382A",
+   "type": "Small light Mincho serif with open line spacing",
+   "light": "Soft daylight, one gentle shadow",
+   "shape": "One object off center, a thin horizon line"
+  },
+  "usedWell": "MUJI's posters and Kenya Hara's work for the brand",
+  "gtm": "A single stone on an empty page for a post about waiting for the right signal",
+  "effort": {
+   "score": 2,
+   "why": "Fast to lay out, but the object must be good"
+  },
+  "prompt": "Quiet minimal poster, warm white space, one smooth gray stone placed right of center on a faint horizon line, soft natural shadow, small charcoal serif text in the upper left, tiny red dot near the bottom, three quarters of the page empty. Vertical 4:5 poster.",
+  "recipe": "Photograph one object by a window on white paper. In Figma use Zen Old Mincho at 50 px and 31 px with 1.75 line height. Keep about 70% of the frame empty.",
+  "watchOut": "Text too small on a phone, or an object with no link to the idea",
+  "related": [
+   "quiet-minimal-page",
+   "swiss-international-style"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/japanese-minimal-made.jpg",
+    "kind": "made",
+    "title": "Japanese minimal post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/japanese-minimal.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "One stone on a horizon line, small serif text, large empty area, red dot"
+   }
+  ]
+ }
+]

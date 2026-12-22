@@ -1,0 +1,414 @@
+[
+ {
+  "id": "grain-gradient",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "Grain gradient",
+  "oneLine": "A glowing colour fade covered in fine sand-like noise, common in current posters, album covers and app sites.",
+  "recognize": {
+   "color": "near black #0B0A1C into violet #341254, orange #FF5426 and cream #FFECBE",
+   "type": "tight heavy grotesque in cream, such as Bricolage Grotesque",
+   "light": "one light source, the fade breaks into visible specks",
+   "shape": "simple discs, arcs and spheres with soft inner shading"
+  },
+  "usedWell": "Works for covers, thumbnails and quote cards, where one glow has to carry the whole frame.",
+  "gtm": "A grid of nine dark spheres, one lit orange, for a post about spotting the one company with a buying signal.",
+  "effort": {
+   "score": 1,
+   "why": "Swap the colours and title in a saved file."
+  },
+  "prompt": "Poster of nine dark navy spheres in a grid on near black, one sphere glowing orange and cream, its light catching the rims of the others, heavy fine film grain breaking the shadows into visible specks, violet haze, clean empty space at the bottom for a title, vertical 4:5",
+  "recipe": "Figma: draw a circle, radial fill #FFECBE to #FF5426 to #341254, add the Noise effect at small size, medium density. Canvas or HTML: add random noise to the gradient position, not only to the final colour, so the edge breaks up.",
+  "watchOut": "Grain laid on weakly looks like a bad export. Make it clearly visible at phone size.",
+  "related": [
+   "aurora-gradient",
+   "halftone-dither"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/grain-gradient-made.jpg",
+    "kind": "made",
+    "title": "Grain gradient post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/grain-gradient.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Fine noise in every fade, orange rims dissolving into navy specks, one glowing disc among dark ones."
+   }
+  ]
+ },
+ {
+  "id": "aurora-gradient",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "Mesh or aurora gradient",
+  "oneLine": "Several bright colours melting into each other with no grain, like silk or northern lights, common on software sites.",
+  "recognize": {
+   "color": "peach #FFB078, coral #FF5482, violet #844AFF, blue #4678FF, aqua #1CC4C8 on white",
+   "type": "clean medium weight sans such as Instrument Sans in ink #14123A",
+   "light": "even glow with pale silky folds, no hard shadow",
+   "shape": "wavy bands with no edges, crisp white cards on top"
+  },
+  "usedWell": "Works behind product shots and short announcements. Stripe's website is a well known example of a moving colour gradient.",
+  "gtm": "A white alert card saying a company posted its first sales job, sitting on the colour wave.",
+  "effort": {
+   "score": 1,
+   "why": "One background can serve many posts."
+  },
+  "prompt": "Abstract smooth mesh gradient background, coral, peach, violet, electric blue and aqua melting together in wide silky waves, soft pale folds of light, fading to pure white in the top third, no grain, no objects, crisp and luminous, vertical 4:5",
+  "recipe": "Figma: place 6 large circles in the listed colours, layer blur 200, then a white fade on top. Put a #FFFFFF card with 34 px corners and a violet shadow over it.",
+  "watchOut": "It is used so often that it looks like any software start-up. Own a fixed set of colours.",
+  "related": [
+   "grain-gradient",
+   "glass-panels"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/aurora-gradient-made.jpg",
+    "kind": "made",
+    "title": "Mesh or aurora gradient post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/aurora-gradient.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Coral, violet, blue and aqua blend without edges, pale silk folds, white fade at the top, one crisp card."
+   }
+  ]
+ },
+ {
+  "id": "glass-panels",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "Glass panels",
+  "oneLine": "See-through frosted cards that blur what is behind them, often called glassmorphism.",
+  "recognize": {
+   "color": "indigo #1B1464 to violet #7A2FB0 with coral, cyan and amber behind white tinted glass",
+   "type": "white bold sans such as Manrope",
+   "light": "blurred background inside the card, bright top edge, soft shadow",
+   "shape": "stacked rounded rectangles overlapping colourful shapes"
+  },
+  "usedWell": "Works for layered steps and interface style graphics. Apple's macOS and iOS use blurred see-through panels.",
+  "gtm": "Three glass cards, Watch, Check and Write, step down over a night city of lit office windows.",
+  "effort": {
+   "score": 2,
+   "why": "The cards are a template, the background needs care."
+  },
+  "prompt": "Three frosted glass cards stepping diagonally over a night city with small lit windows and glossy coral, cyan and amber spheres, strong background blur inside each card, thin bright edge at the top left, soft shadow, indigo and violet sky, vertical 4:5",
+  "recipe": "Figma: rectangle, white fill at 15 to 30 percent, background blur 26, 2 px white stroke at 40 percent, 44 px corners. In HTML use backdrop-filter: blur(26px) saturate(1.5).",
+  "watchOut": "Text gets lost when the background is pale or busy. Darken the glass and keep words large.",
+  "related": [
+   "aurora-gradient",
+   "soft-embossed"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/glass-panels-made.jpg",
+    "kind": "made",
+    "title": "Glass panels post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/glass-panels.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Windows and spheres blur inside the cards, thin light edges, three overlapping layers."
+   }
+  ]
+ },
+ {
+  "id": "soft-embossed",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "Soft embossed interface (neumorphism)",
+  "oneLine": "Controls that look pressed out of one pale sheet, a design trend from around 2020.",
+  "recognize": {
+   "color": "one cool grey #E3E8F0, slate text #38445C, single orange accent #FF6A2B",
+   "type": "rounded sans such as Nunito, extra bold",
+   "light": "white highlight at top left and grey shadow at bottom right on every part",
+   "shape": "round dials, pill buttons, pressed-in wells"
+  },
+  "usedWell": "Works for a single control or dial as an illustration. It suits concept screens more than real apps.",
+  "gtm": "A large dial turned to Signal, with Watch pressed in and glowing orange.",
+  "effort": {
+   "score": 2,
+   "why": "Two shadows per shape, easy to copy once built."
+  },
+  "prompt": "Soft embossed control panel in one pale blue grey material, large round dial labelled Signal with a small glowing orange dot, three pill buttons with one pressed in, white highlights top left and soft grey shadows bottom right, very clean, vertical 4:5",
+  "recipe": "Fill page and shapes with #E3E8F0. Raised: shadows 22 22 48 #B9C1CF and -22 -22 48 #FFFFFF. Pressed: same two as inner shadows. One accent only.",
+  "watchOut": "Low contrast makes buttons and words hard to see. Keep text dark.",
+  "related": [
+   "glass-panels",
+   "clay-3d"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/soft-embossed-made.jpg",
+    "kind": "made",
+    "title": "Soft embossed interface (neumorphism) post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/soft-embossed.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Dial and buttons share the page colour and are shaped only by light and shadow, one orange light."
+   }
+  ]
+ },
+ {
+  "id": "halftone-dither",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "Halftone and dither",
+  "oneLine": "A picture built from printed dots or square pixels, from newspaper printing and early computer screens.",
+  "recognize": {
+   "color": "two inks on paper: navy #16204F and orange #FF5A36 on cream #F6ECD6",
+   "type": "heavy wide sans such as Archivo Black",
+   "light": "no smooth grey, dark areas are only bigger or closer dots",
+   "shape": "round dots on a 45 degree grid, square pixels in a repeating pattern"
+  },
+  "usedWell": "Works for turning any plain photo into a strong cover. Newspaper photos and old black and white Macintosh screens are the roots.",
+  "gtm": "A coin telescope in navy dots against an orange pixel sun, for a post on watching for signals.",
+  "effort": {
+   "score": 2,
+   "why": "One photo and one filter, but the crop matters."
+  },
+  "prompt": "Coin operated telescope pointing over the sea, printed as large navy halftone dots at 45 degrees on cream paper, behind it a round orange glow made of square dithered pixels, two ink colours only, high contrast, vertical 4:5 with empty space below",
+  "recipe": "Raise photo contrast. In Photopea use Filter, Pixelate, Color Halftone, or in canvas draw a dot every 11 px with its area set by darkness. Print navy over an orange 4x4 Bayer dither.",
+  "watchOut": "Dots too small turn to grey mush on a phone, and a busy photo becomes unreadable.",
+  "related": [
+   "grain-gradient",
+   "ascii-art"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/halftone-dither-made.jpg",
+    "kind": "made",
+    "title": "Halftone and dither post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/halftone-dither.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Navy dots grow and shrink to form the telescope and sea, over an orange glow of square pixels.",
+    "uses": [
+     {
+      "file": "images/design/halftone-dither-3.jpg",
+      "title": "Oceanside telescope (Unsplash)",
+      "author": "Peter Kasprzyk petekasprzyk",
+      "date": "2016-09-09",
+      "source": "https://commons.wikimedia.org/wiki/File:Oceanside_telescope_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photo: Oceanside telescope (Unsplash) by Peter Kasprzyk petekasprzyk, CC0, https://commons.wikimedia.org/wiki/File:Oceanside_telescope_(Unsplash).jpg"
+   }
+  ]
+ },
+ {
+  "id": "paper-torn-edge",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "Paper and torn edge",
+  "oneLine": "Layers of ripped paper with white fibre edges and real shadows, from collage and old street posters.",
+  "recognize": {
+   "color": "paper #F0E8D6, red #D63022, white torn rim",
+   "type": "typewriter text with tall condensed capitals such as Anton",
+   "light": "side light on wrinkles, dark shadow under the lifted edge",
+   "shape": "uneven ripped lines, stacked sheets"
+  },
+  "usedWell": "Works for before and after, myth and truth, or reveal posts.",
+  "gtm": "A stale cold email is torn open to reveal the real advice on red paper.",
+  "effort": {
+   "score": 2,
+   "why": "Scan or render a few tears once and reuse them."
+  },
+  "prompt": "A cream typed letter torn open across the middle to reveal wrinkled bright red paper beneath, ragged white fibre edges, soft shadow under the torn sheets, side light showing paper texture, flat top view, large empty red area for a headline, vertical 4:5",
+  "recipe": "Tear real paper, photograph it by a window, remove the background in Photopea. Add a drop shadow of 12 px, 40 percent black, and put the sheet over #D63022.",
+  "watchOut": "The same stock tear on every post, or a tear without a white edge and shadow, looks fake.",
+  "related": [
+   "halftone-dither",
+   "clay-3d"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/paper-torn-edge-made.jpg",
+    "kind": "made",
+    "title": "Paper and torn edge post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/paper-torn-edge.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Ragged white fibre rims, wrinkled cream and red sheets, shadow below the upper tear."
+   }
+  ]
+ },
+ {
+  "id": "liquid-chrome",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "Liquid chrome",
+  "oneLine": "Melted mirror-like metal shapes, linked to year 2000 graphics and current music and fashion posters.",
+  "recognize": {
+   "color": "silver with near black #10112A bands and hints of pink and sky blue",
+   "type": "very wide heavy sans such as Unbounded",
+   "light": "sharp mirror reflections, white next to black",
+   "shape": "swollen letters, thick melted joins, floating drops"
+  },
+  "usedWell": "Works for one bold symbol on a launch or cover.",
+  "gtm": "A melting chrome @ sign floats above the title, for a post on what comes before the email.",
+  "effort": {
+   "score": 4,
+   "why": "The object needs 3D work or a custom render."
+  },
+  "prompt": "A large melted liquid chrome at sign floating on a pale lilac and sky blue background, mirror reflections with sharp black and white bands, slight pink and blue tint, swollen joins, small round metal drops around it, clean studio light, vertical 4:5",
+  "recipe": "Blender: text object, convert to mesh, remesh, smooth, metallic 1, roughness 0.03, light with a studio HDRI that has dark stripes. Place on #D9DCEF.",
+  "watchOut": "Grey, low contrast reflections look like plastic. Chrome needs real black next to white.",
+  "related": [
+   "clay-3d",
+   "glass-panels"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/liquid-chrome-made.jpg",
+    "kind": "made",
+    "title": "Liquid chrome post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/liquid-chrome.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Mirror bands of black and white bend around a swollen @ sign, melted joins and loose drops."
+   }
+  ]
+ },
+ {
+  "id": "clay-3d",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "Clay 3D",
+  "oneLine": "Rounded toy-like objects that look hand pressed from modelling clay.",
+  "recognize": {
+   "color": "peach #FFC9A3 with toy blue #4A8CE8, red #EC483A and green #68BE76",
+   "type": "round friendly sans such as Fredoka",
+   "light": "matte surface, soft wide shadows",
+   "shape": "thick simple forms with uneven, dented surfaces"
+  },
+  "usedWell": "Works for friendly explainers. Aardman's Wallace and Gromit films are the famous real clay example.",
+  "gtm": "A blue clay mailbox with its red flag up and a letter inside: the flag is the signal.",
+  "effort": {
+   "score": 4,
+   "why": "Each new object must be modelled and lit."
+  },
+  "prompt": "A chubby blue clay mailbox with a raised red flag and a cream envelope in its open mouth, small green clay mounds at the base, matte surface with dents and faint fingerprints, soft daylight, peach background, simple toy-like shapes, vertical 4:5",
+  "recipe": "Blender: rounded shapes with bevel, a displace modifier with cloud noise at 0.02, roughness 0.8, one large area light, background #FFC9A3.",
+  "watchOut": "Perfectly smooth shapes look like stock plastic icons. Add dents.",
+  "related": [
+   "liquid-chrome",
+   "isometric-3d-blocks"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/clay-3d-made.jpg",
+    "kind": "made",
+    "title": "Clay 3D post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/clay-3d.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Chubby matte blue mailbox with dents, red flag up, soft shadows, green clay mounds."
+   }
+  ]
+ },
+ {
+  "id": "isometric-3d-blocks",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "Isometric 3D blocks",
+  "oneLine": "Small block worlds drawn at a fixed angle with no vanishing point, known from city building games.",
+  "recognize": {
+   "color": "pale blue #CFE3FF, blues #3F66D0 and #2C429C, one orange #FF6A34",
+   "type": "sturdy rounded sans such as Rubik",
+   "light": "three flat tones per block: light top, mid left, dark right",
+   "shape": "30 degree lines, cubes on a tile"
+  },
+  "usedWell": "Works for maps, systems and flows. The game Monument Valley is a well known isometric look.",
+  "gtm": "A city tile where one orange office carries a flag, meaning this company shows a signal.",
+  "effort": {
+   "score": 3,
+   "why": "A block kit makes later scenes much faster."
+  },
+  "prompt": "Isometric city block on a square tile, blue and white office buildings with small windows, green planters, one orange tower in the centre with a red flag on top, flat three tone shading, no outlines, pale blue background, no perspective, vertical 4:5",
+  "recipe": "Figma or SVG: draw on a 30 degree grid. Give each cube three fills, such as #FFB27A top, #FF6A34 left, #D9401A right. Draw back to front.",
+  "watchOut": "Mixed angles or light directions break it at once, and too many tiny blocks hide the point.",
+  "related": [
+   "clay-3d",
+   "ascii-art"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/isometric-3d-blocks-made.jpg",
+    "kind": "made",
+    "title": "Isometric 3D blocks post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/isometric-3d-blocks.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Fixed angle city tile, three flat tones per building, one orange tower with a flag."
+   }
+  ]
+ },
+ {
+  "id": "ascii-art",
+  "group": "design",
+  "family": "Texture and 3D",
+  "name": "ASCII art",
+  "oneLine": "Pictures made only from keyboard characters, from early computer terminals and text files.",
+  "recognize": {
+   "color": "dark green black #07120D, green #3FAE72, amber #FFB42E",
+   "type": "one fixed width font such as JetBrains Mono",
+   "light": "light and dark come from dense or thin characters",
+   "shape": "strict grid of letters, stepped edges"
+  },
+  "usedWell": "Works for posts about code, automation and tools.",
+  "gtm": "A lighthouse built from characters throws an amber beam: the signal in the dark.",
+  "effort": {
+   "score": 2,
+   "why": "A free converter or short script does most of it."
+  },
+  "prompt": "A lighthouse at night made entirely of small green keyboard characters on a near black terminal screen, its beam made of amber characters sweeping right, sparse dots for stars, waves of dashes and equals signs, strict character grid, vertical 4:5",
+  "recipe": "Turn a high contrast image into a 100 column grid and map brightness to the string ' .:-=+*#%@'. Set it in JetBrains Mono 18 px, line height 18 px, and colour one part amber.",
+  "watchOut": "Too many columns become grey noise on a phone. Pick a subject with a clear outline.",
+  "related": [
+   "halftone-dither",
+   "isometric-3d-blocks"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/ascii-art-made.jpg",
+    "kind": "made",
+    "title": "ASCII art post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/ascii-art.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Tower, beam and sea are built only from characters on a fixed grid, dense marks read as light."
+   }
+  ]
+ }
+]

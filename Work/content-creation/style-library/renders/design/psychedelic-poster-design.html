@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Chango&family=Chicle&display=block" rel=stylesheet>
+<style>*{margin:0}body{width:1080px;height:1350px;background:#2b0f5c;overflow:hidden}canvas{display:block}</style><canvas id=c width=1080 height=1350></canvas>
+<script>
+const g=c.getContext('2d');
+Promise.all([document.fonts.load('100px Chango'),document.fonts.load('100px Chicle')]).then(()=>{
+g.fillStyle='#1d7a3a';g.fillRect(0,0,1080,1350);
+// flowing contour lines round an eye
+const C=['#ff3d1f','#ff2f92','#ff9d00','#2b1a78'];
+for(let i=26;i>=0;i--){const r=150+i*30;g.beginPath();for(let a=0;a<=6.30;a+=.02){const w=1+.13*Math.sin(3*a+i*.22)+.07*Math.sin(7*a-i*.3),x=540+r*w*Math.cos(a)*1.05,y=320+r*w*Math.sin(a)*.86;a?g.lineTo(x,y):g.moveTo(x,y)}g.closePath();g.fillStyle=C[i%4];g.fill()}
+// eye
+g.fillStyle='#ffe25a';g.beginPath();g.moveTo(330,320);g.bezierCurveTo(420,190,660,190,750,320);g.bezierCurveTo(660,450,420,450,330,320);g.fill();
+for(const [r,f] of [[92,'#ff3d1f'],[72,'#ff2f92'],[54,'#1d7a3a'],[34,'#2b1a78']]){g.fillStyle=f;g.beginPath();g.arc(540,320,r,0,7);g.fill()}
+g.fillStyle='#ffe25a';g.fillRect(516,304,48,33);g.strokeStyle='#2b1a78';g.lineWidth=5;g.beginPath();g.moveTo(516,304);g.lineTo(540,322);g.lineTo(564,304);g.stroke();
+// lettering band background
+const f=(k,x)=>k(x);
+function warp(t,font,col,x0,x1,top,bot){const o=document.createElement('canvas');let q=o.getContext('2d');q.font='300px '+font;const m=q.measureText(t),A=m.actualBoundingBoxAscent,D=m.actualBoundingBoxDescent,L=m.actualBoundingBoxLeft,W=L+m.actualBoundingBoxRight;o.width=W;o.height=A+D;q=o.getContext('2d');q.font='300px '+font;q.fillStyle=col;q.fillText(t,L,A);
+for(let x=x0;x<x1;x+=.5){const u=(x-x0)/(x1-x0)*W,T=top(x),B=bot(x);g.drawImage(o,Math.min(u,W-1),0,1,A+D,x,T,1,B-T)}}
+const S=Math.sin,a=x=>540+58*S((x-120)/170),b=x=>690-46*S((x)/150),d=x=>850+44*S((x+120)/160),e=x=>985-34*S((x-60)/140);
+g.fillStyle='#2b1a78';g.beginPath();g.moveTo(0,a(0)-22);for(let x=0;x<=1080;x+=4)g.lineTo(x,a(x)-22);g.lineTo(1080,1350);g.lineTo(0,1350);g.fill();
+warp('FIND THE','Chango','#ff3d1f',42,1038,a,x=>b(x)-12);
+warp('BUYING SIGNAL','Chango','#ffb000',36,1044,b,x=>d(x)-12);
+warp('BEFORE YOU WRITE','Chango','#ff2f92',42,1038,d,x=>e(x)-10);
+const h=x=>1072+18*S((x+40)/130);warp('THE EMAIL','Chango','#3ddc6a',150,930,e,h);
+const l=(y,k)=>x=>y+12*S((x+k)/150);
+warp('WATCH a company posts its first sales job','Chicle','#ffe25a',70,1010,l(1096,0),l(1146,0));
+warp('CHECK is it a company you can help?','Chicle','#ff9a5a',120,960,l(1164,60),l(1214,60));
+warp('WRITE one email about that one change','Chicle','#ffe25a',95,985,l(1232,120),l(1280,120));
+g.font='34px Chicle';g.fillStyle='#ff7ab8';g.textAlign='center';g.fillText('Rahul on GTM',540,1330);
+})</script>

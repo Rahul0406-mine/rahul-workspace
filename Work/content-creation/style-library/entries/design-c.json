@@ -1,0 +1,585 @@
+[
+ {
+  "id": "bento-grid",
+  "group": "design",
+  "family": "Layout",
+  "name": "Bento grid",
+  "oneLine": "Rounded tiles of different sizes packed into one block, one idea per tile, named after the Japanese lunch box.",
+  "recognize": {
+   "color": "Pale grey #E9E8E4 page, one black tile, two or three flat tile colors",
+   "type": "Bold rounded sans such as Manrope 800",
+   "light": "Flat tiles, no texture",
+   "shape": "Equal gaps, large corner radius, mixed tile sizes"
+  },
+  "usedWell": "Apple uses it for product summary slides.",
+  "gtm": "One tile shows a job post, one a target, one an envelope.",
+  "effort": {
+   "score": 2,
+   "why": "Tiles are easy, small pictures take time"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Equal gaps, large corner radius, mixed tile sizes. Colors: Pale grey #E9E8E4 page, one black tile, two or three flat tile colors. Lettering: Bold rounded sans such as Manrope 800. Surface: Flat tiles, no texture. Scene: One tile shows a job post, one a target, one an envelope. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Figma: 1080 x 1350, gap 24 px, radius 44 px, Manrope, tiles #FF6B35, #C9D8FF, #F6D86B",
+  "watchOut": "Too many equal tiles: make one clearly bigger.",
+  "related": [
+   "dark-software-look"
+  ],
+  "links": [
+   {
+    "label": "Apple, official site",
+    "url": "https://www.apple.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/bento-grid-made.jpg",
+    "kind": "made",
+    "title": "Post card, Bento grid",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/bento-grid.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Equal gaps, large corner radius, mixed tile sizes. Flat tiles, no texture."
+   }
+  ]
+ },
+ {
+  "id": "dark-software-look",
+  "group": "design",
+  "family": "Layout",
+  "name": "Dark software look",
+  "oneLine": "Near black page with a soft glow and a thin-lined product panel, common on software sites in the 2020s.",
+  "recognize": {
+   "color": "#08090B with grey text and one violet blue #8B93FF",
+   "type": "Inter 600, tight spacing, white fading to grey",
+   "light": "Soft glow behind the panel, bright hairline on its top edge",
+   "shape": "One wide panel, thin borders, calm rows"
+  },
+  "usedWell": "Linear made this look widely known.",
+  "gtm": "A panel lists the three steps, with Watch lit up.",
+  "effort": {
+   "score": 2,
+   "why": "One template, new rows each week"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. One wide panel, thin borders, calm rows. Colors: #08090B with grey text and one violet blue #8B93FF. Lettering: Inter 600, tight spacing, white fading to grey. Surface: Soft glow behind the panel, bright hairline on its top edge. Scene: A panel lists the three steps, with Watch lit up. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Figma: fill #08090B, blurred ellipse #2B2F63, panel #17181D with 1 px white border at 12 percent, Inter",
+  "watchOut": "Grey text too dark for a phone.",
+  "related": [
+   "bento-grid"
+  ],
+  "links": [
+   {
+    "label": "Linear, official site",
+    "url": "https://linear.app/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/dark-software-look-made.jpg",
+    "kind": "made",
+    "title": "Post card, Dark software look",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/dark-software-look.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "One wide panel, thin borders, calm rows. Soft glow behind the panel, bright hairline on its top edge."
+   }
+  ]
+ },
+ {
+  "id": "editorial-magazine",
+  "group": "design",
+  "family": "Layout",
+  "name": "Editorial magazine",
+  "oneLine": "A feature opening page: one strong photo, elegant serif title, small text in columns.",
+  "recognize": {
+   "color": "Photo colors plus black and warm white",
+   "type": "High contrast serif such as Bodoni Moda with italic, small spaced caps",
+   "light": "Natural photo light",
+   "shape": "Title over empty photo space, drop cap, narrow columns"
+  },
+  "usedWell": "Vogue and Harper's Bazaar are the classic models.",
+  "gtm": "A calm studio portrait of the person you interviewed, looking up at the title.",
+  "effort": {
+   "score": 2,
+   "why": "The photo search is the main work"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Title over empty photo space, drop cap, narrow columns. Colors: Photo colors plus black and warm white. Lettering: High contrast serif such as Bodoni Moda with italic, small spaced caps. Surface: Natural photo light. Scene: A studio portrait of a person in glasses looking up toward the title, plain grey background. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Canva: full width photo, Bodoni Moda 142 px, Newsreader 36 px, drop cap over three lines",
+  "watchOut": "A busy photo behind thin letters.",
+  "related": [
+   "newspaper-front-page"
+  ],
+  "links": [
+   {
+    "label": "Vogue, official site",
+    "url": "https://www.vogue.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/editorial-magazine-made.jpg",
+    "kind": "made",
+    "title": "Post card, Editorial magazine",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/editorial-magazine.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Studio portrait on grey, thin serif title set in the empty space above, large drop cap, narrow text columns on warm white.",
+    "uses": [
+     {
+      "file": "images/design/editorial-magazine-2.jpg",
+      "title": "Gray-haired man portrait (Unsplash)",
+      "author": "Foto Sushi fotosushi",
+      "date": "2016-08-25",
+      "source": "https://commons.wikimedia.org/wiki/File:Gray-haired_man_portrait_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photo: Gray-haired man portrait (Unsplash), Foto Sushi fotosushi, CC0, https://commons.wikimedia.org/wiki/File:Gray-haired_man_portrait_(Unsplash).jpg"
+   }
+  ]
+ },
+ {
+  "id": "chart-led-journalism",
+  "group": "design",
+  "family": "Layout",
+  "name": "Chart-led data journalism",
+  "oneLine": "One annotated chart carries the story and the headline says what it means.",
+  "recognize": {
+   "color": "Cream #FBF7F0, grey lines, one red #C8452B",
+   "type": "Serif headline, plain sans labels",
+   "light": "Flat",
+   "shape": "One thick line, light grid, notes tied to points"
+  },
+  "usedWell": "The Economist and the Financial Times do this daily.",
+  "gtm": "A reply curve with Watch, Check and Write marked on it.",
+  "effort": {
+   "score": 3,
+   "why": "Real data must be found and checked"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. One thick line, light grid, notes tied to points. Colors: Cream #FBF7F0, grey lines, one red #C8452B. Lettering: Serif headline, plain sans labels. Surface: Flat. Scene: A reply curve with Watch, Check and Write marked on it. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Datawrapper or Figma: grey for context, one color for the point, labels on the line, Source Serif 4",
+  "watchOut": "Invented data shown as real. Label samples.",
+  "related": [
+   "spec-sheet-manual"
+  ],
+  "links": [
+   {
+    "label": "Datawrapper, free chart tool",
+    "url": "https://www.datawrapper.de/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/chart-led-journalism-made.jpg",
+    "kind": "made",
+    "title": "Post card, Chart-led data journalism",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/chart-led-journalism.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "One thick line, light grid, notes tied to points. Flat."
+   }
+  ]
+ },
+ {
+  "id": "handwritten-notebook",
+  "group": "design",
+  "family": "Layout",
+  "name": "Handwritten notebook page",
+  "oneLine": "A lined page with pen writing, highlighter and small sketches.",
+  "recognize": {
+   "color": "Cream paper, blue ink #1E3A8A, red #D3352B, yellow marker",
+   "type": "Caveat for titles, Kalam for notes",
+   "light": "Soft shadow at the page edge",
+   "shape": "Ruled lines, punched holes, wobbly drawings"
+  },
+  "usedWell": "Works for lessons and thinking out loud.",
+  "gtm": "An eye, a ticked box and an envelope beside three notes.",
+  "effort": {
+   "score": 1,
+   "why": "Write on real paper and take a photo"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Ruled lines, punched holes, wobbly drawings. Colors: Cream paper, blue ink #1E3A8A, red #D3352B, yellow marker. Lettering: Caveat for titles, Kalam for notes. Surface: Soft shadow at the page edge. Scene: An eye, a ticked box and an envelope beside three notes. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Excalidraw or paper: blue pen, red for one point, one highlighter stroke, Kalam 42 px",
+  "watchOut": "Perfectly even fake handwriting.",
+  "related": [
+   "spec-sheet-manual"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/handwritten-notebook-made.jpg",
+    "kind": "made",
+    "title": "Post card, Handwritten notebook page",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/handwritten-notebook.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Ruled lines, punched holes, wobbly drawings. Soft shadow at the page edge."
+   }
+  ]
+ },
+ {
+  "id": "newspaper-front-page",
+  "group": "design",
+  "family": "Layout",
+  "name": "Newspaper front page",
+  "oneLine": "An old front page with a blackletter name, big headline, dotted picture and ruled columns.",
+  "recognize": {
+   "color": "Black #1B1814 on newsprint #E9E2D0",
+   "type": "UnifrakturCook name, Playfair Display 900 headline, Old Standard text",
+   "light": "Picture made of printed dots",
+   "shape": "Centered headline, double rules, three columns"
+  },
+  "usedWell": "The New York Times still uses a blackletter name.",
+  "gtm": "A shop with a job notice in the window as lead picture.",
+  "effort": {
+   "score": 2,
+   "why": "Fixed template, new picture each time"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Centered headline, double rules, three columns. Colors: Black #1B1814 on newsprint #E9E2D0. Lettering: UnifrakturCook name, Playfair Display 900 headline, Old Standard text. Surface: Picture made of printed dots. Scene: A shop with a job notice in the window as lead picture. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Figma: rules 2 px, three columns, photo with a halftone plugin",
+  "watchOut": "Fake news claims or text too small to read.",
+  "related": [
+   "editorial-magazine"
+  ],
+  "links": [
+   {
+    "label": "The New York Times, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_New_York_Times"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/newspaper-front-page-made.jpg",
+    "kind": "made",
+    "title": "Post card, Newspaper front page",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/newspaper-front-page.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Centered headline, double rules, three columns. Picture made of printed dots."
+   }
+  ]
+ },
+ {
+  "id": "spec-sheet-manual",
+  "group": "design",
+  "family": "Layout",
+  "name": "Spec sheet and manual",
+  "oneLine": "A technical page with an exploded line drawing, numbered parts and a table.",
+  "recognize": {
+   "color": "Black on off-white #F7F7F4, one orange #F04E1A",
+   "type": "IBM Plex Sans Condensed with IBM Plex Mono",
+   "light": "Line only, no shading",
+   "shape": "Frame, dashed axis, circled numbers, table"
+  },
+  "usedWell": "Familiar from flat-pack furniture and machine manuals.",
+  "gtm": "The outreach system drawn as three stacked parts.",
+  "effort": {
+   "score": 3,
+   "why": "Each new drawing takes an hour or so"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Frame, dashed axis, circled numbers, table. Colors: Black on off-white #F7F7F4, one orange #F04E1A. Lettering: IBM Plex Sans Condensed with IBM Plex Mono. Surface: Line only, no shading. Scene: The outreach system drawn as three stacked parts. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Figma: isometric plates, 4 px lines, dashed axis 2 px, table below",
+  "watchOut": "Decorative numbers that explain nothing.",
+  "related": [
+   "chart-led-journalism"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/spec-sheet-manual-made.jpg",
+    "kind": "made",
+    "title": "Post card, Spec sheet and manual",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/spec-sheet-manual.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Frame, dashed axis, circled numbers, table. Line only, no shading."
+   }
+  ]
+ },
+ {
+  "id": "de-stijl-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "De Stijl",
+  "oneLine": "Dutch movement started in 1917: straight bars and primary color blocks.",
+  "recognize": {
+   "color": "Red #D8261C, blue #1F47A3, yellow #F2C500, black, off-white",
+   "type": "Square letters built from bars",
+   "light": "Completely flat",
+   "shape": "Only level and upright lines, uneven blocks"
+  },
+  "usedWell": "The De Stijl magazine and the Rietveld Schroder House.",
+  "gtm": "Each step sits in its own cell of the grid.",
+  "effort": {
+   "score": 2,
+   "why": "Simple shapes, balance needs care"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Only level and upright lines, uneven blocks. Colors: Red #D8261C, blue #1F47A3, yellow #F2C500, black, off-white. Lettering: Square letters built from bars. Surface: Completely flat. Scene: Each step sits in its own cell of the grid. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Figma: bars 14 to 26 px, no curves, Archivo 800, letters on a 5 by 5 square",
+  "watchOut": "Filling every cell with color.",
+  "related": [
+   "dada-typography"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/de-stijl-design-made.jpg",
+    "kind": "made",
+    "title": "Post card, De Stijl",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/de-stijl-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Only level and upright lines, uneven blocks. Completely flat."
+   },
+   {
+    "file": "images/design/de-stijl-design-2.jpg",
+    "kind": "real",
+    "title": "Titelhoofd voor De Stijl Maandblad voor de beeldende vakken, RP-D-1986-19-206",
+    "author": "Rijksmuseum",
+    "date": "between 1917 and 1928 date QS:P,+1950-00",
+    "source": "https://commons.wikimedia.org/wiki/File:Titelhoofd_voor_De_Stijl_Maandblad_voor_de_beeldende_vakken,_RP-D-1986-19-206.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Magazine title built from separate straight bars, with square blocks of capitals and heavy rules below."
+   }
+  ]
+ },
+ {
+  "id": "dada-typography",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Dada typography",
+  "oneLine": "Anti-order print from about 1916 to the early 1920s, mixing metal and wood type at odd sizes.",
+  "recognize": {
+   "color": "Black and red #C8301F on tan #DFD2B4",
+   "type": "Fat, slab, blackletter and italic letters in one word",
+   "light": "Rough ink, red printed under black",
+   "shape": "Turned letters, heavy rules, a pointing hand"
+  },
+  "usedWell": "Kurt Schwitters and Theo van Doesburg made Dada print work.",
+  "gtm": "The word signal breaks into mismatched letters over a giant red S.",
+  "effort": {
+   "score": 3,
+   "why": "Every word is placed by hand"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Turned letters, heavy rules, a pointing hand. Colors: Black and red #C8301F on tan #DFD2B4. Lettering: Fat, slab, blackletter and italic letters in one word. Surface: Rough ink, red printed under black. Scene: The word signal breaks into mismatched letters over a giant red S. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Figma: Abril Fatface, Rye, Anton, UnifrakturCook, red layer on multiply",
+  "watchOut": "Random mess: keep one straight text row.",
+  "related": [
+   "grunge-typography"
+  ],
+  "links": [
+   {
+    "label": "Dada, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dada"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/dada-typography-made.jpg",
+    "kind": "made",
+    "title": "Post card, Dada typography",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/dada-typography.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Turned letters, heavy rules, a pointing hand. Rough ink, red printed under black."
+   }
+  ]
+ },
+ {
+  "id": "new-wave-postmodern",
+  "group": "design",
+  "family": "Design movement",
+  "name": "New Wave postmodern",
+  "oneLine": "Swiss type rules bent on purpose, from the 1970s and 1980s.",
+  "recognize": {
+   "color": "Pink #F6B8C6, mint #8CCFC6, red, black",
+   "type": "One sans with weights and spacing changed inside words",
+   "light": "Large printed dots",
+   "shape": "Stair steps, tilted bands, visible grid"
+  },
+  "usedWell": "Wolfgang Weingart and April Greiman are key names.",
+  "gtm": "Signal climbs a diagonal while the steps walk down.",
+  "effort": {
+   "score": 3,
+   "why": "Loose balance needs a trained eye"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Stair steps, tilted bands, visible grid. Colors: Pink #F6B8C6, mint #8CCFC6, red, black. Lettering: One sans with weights and spacing changed inside words. Surface: Large printed dots. Scene: Signal climbs a diagonal while the steps walk down. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Figma: Inter 300 and 900, wide spacing, 14 degree tilt, halftone layers",
+  "watchOut": "Tilting everything: keep the text level.",
+  "related": [
+   "de-stijl-design"
+  ],
+  "links": [
+   {
+    "label": "April Greiman, official site",
+    "url": "https://aprilgreiman.com/"
+   },
+   {
+    "label": "New Wave typography, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/New_Wave_(design)"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/new-wave-postmodern-made.jpg",
+    "kind": "made",
+    "title": "Post card, New Wave postmodern",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/new-wave-postmodern.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Stair steps, tilted bands, visible grid. Large printed dots."
+   }
+  ]
+ },
+ {
+  "id": "grunge-typography",
+  "group": "design",
+  "family": "Design movement",
+  "name": "1990s grunge",
+  "oneLine": "Worn, colliding type on dirty layered surfaces.",
+  "recognize": {
+   "color": "Ochre #A98D55, brown, black, rust #B23A1B",
+   "type": "Eroded Anton with typewriter text",
+   "light": "Stains, scratches, blur",
+   "shape": "Overlaps, uneven baselines, cropped shapes"
+  },
+  "usedWell": "David Carson's Ray Gun magazine is the known example.",
+  "gtm": "The title looks scraped off a wall, steps are typed below.",
+  "effort": {
+   "score": 3,
+   "why": "Texture and legibility need testing"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Overlaps, uneven baselines, cropped shapes. Colors: Ochre #A98D55, brown, black, rust #B23A1B. Lettering: Eroded Anton with typewriter text. Surface: Stains, scratches, blur. Scene: The title looks scraped off a wall, steps are typed below. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Photopea: Anton, Special Elite, paper texture, eroded layer mask",
+  "watchOut": "Unreadable steps on dark stains.",
+  "related": [
+   "dada-typography"
+  ],
+  "links": [
+   {
+    "label": "David Carson, official site",
+    "url": "https://www.davidcarsondesign.com/"
+   },
+   {
+    "label": "Ray Gun magazine, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ray_Gun_(magazine)"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/grunge-typography-made.jpg",
+    "kind": "made",
+    "title": "Post card, 1990s grunge",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/grunge-typography.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Overlaps, uneven baselines, cropped shapes. Stains, scratches, blur."
+   }
+  ]
+ },
+ {
+  "id": "vaporwave-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Vaporwave",
+  "oneLine": "Internet style of the early 2010s built from old computers, sunsets and classical ruins.",
+  "recognize": {
+   "color": "Purple #2B1A6B to pink #FF7AC8, cyan #5FF6FF",
+   "type": "Wide sans, Japanese title, pixel text",
+   "light": "Glowing sunset fade",
+   "shape": "Striped sun, grid floor, columns, old windows"
+  },
+  "usedWell": "Macintosh Plus's album Floral Shoppe is the known example.",
+  "gtm": "Each step opens as an old computer window.",
+  "effort": {
+   "score": 2,
+   "why": "Reusable background"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Striped sun, grid floor, columns, old windows. Colors: Purple #2B1A6B to pink #FF7AC8, cyan #5FF6FF. Lettering: Wide sans, Japanese title, pixel text. Surface: Glowing sunset fade. Scene: Each step opens as an old computer window. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Figma: gradient, sliced circle, grid in perspective, Michroma and VT323",
+  "watchOut": "Can feel like a joke or a dated meme.",
+  "related": [
+   "maximalism-design"
+  ],
+  "links": [
+   {
+    "label": "Floral Shoppe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Floral_Shoppe"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/design/vaporwave-design-made.jpg",
+    "kind": "made",
+    "title": "Post card, Vaporwave",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/vaporwave-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Striped sun, grid floor, columns, old windows. Glowing sunset fade."
+   }
+  ]
+ },
+ {
+  "id": "maximalism-design",
+  "group": "design",
+  "family": "Design movement",
+  "name": "Maximalism",
+  "oneLine": "More is more: pattern, bright color and ornament fill the page.",
+  "recognize": {
+   "color": "Magenta #E3178A, yellow #FFD21F, teal, cobalt, purple outline",
+   "type": "Fat display type such as Chango with outline",
+   "light": "Flat color, thick outlines",
+   "shape": "Dense flowers, checks, frames inside frames"
+  },
+  "usedWell": "Good for launches and covers that must stop the scroll.",
+  "gtm": "A yellow arch holds the title inside a crowd of flowers.",
+  "effort": {
+   "score": 3,
+   "why": "Pattern takes time, then can be reused"
+  },
+  "prompt": "Portrait 4:5 social post about finding a buying signal. Dense flowers, checks, frames inside frames. Colors: Magenta #E3178A, yellow #FFD21F, teal, cobalt, purple outline. Lettering: Fat display type such as Chango with outline. Surface: Flat color, thick outlines. Scene: A yellow arch holds the title inside a crowd of flowers. Clear short headline, three short text blocks, readable on a phone, crisp print quality.",
+  "recipe": "Figma: repeat 6 flower shapes, 50 px checks, one calm panel for text",
+  "watchOut": "No quiet area, so nothing can be read.",
+  "related": [
+   "vaporwave-design"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/design/maximalism-design-made.jpg",
+    "kind": "made",
+    "title": "Post card, Maximalism",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/design/maximalism-design.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Dense flowers, checks, frames inside frames. Flat color, thick outlines."
+   }
+  ]
+ }
+]

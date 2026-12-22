@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#FCFBF7}svg{display:block}.c{font-family:'Libre Caslon Text';font-style:italic;font-size:50px;fill:#1b1a18}.s{font-family:'Libre Caslon Text';font-size:30px;fill:#1b1a18}</style>
+<svg id="v" width="1080" height="1350" viewBox="0 0 1080 1350"><defs><filter id="w" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence baseFrequency=".022" numOctaves="3" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="7"/></filter>
+<filter id="wash" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="4" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="34" result="d"/><feColorMatrix in="t" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.5 0 0 .15" result="m"/><feComposite in="d" in2="m" operator="in"/><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+<rect width="1080" height="1350" fill="#FCFBF7"/>
+<!-- grey ink washes -->
+<g filter="url(#wash)" fill="#4a4a4c"><path d="M640 200H985V960H640z" opacity=".3"/><path d="M80 940H1000V1040H80z" opacity=".34"/><path d="M80 720L240 560 360 640 520 930H90z" opacity=".26"/><path d="M452 640h80v220h-80z" opacity=".65"/><path d="M720 520H890V950H720z" opacity=".45"/></g>
+<g id="ink" filter="url(#w)" stroke="#161514" fill="none" stroke-linecap="round" stroke-linejoin="round"></g>
+<text class="c" x="540" y="1180" text-anchor="middle">“I’ve written to everyone on the street.</text><text class="c" x="540" y="1244" text-anchor="middle">Still no idea what anyone needs.”</text><text class="s" x="996" y="1312" text-anchor="end">Rahul on GTM</text></svg>
+<script>
+let q=1;const r=()=>(q=(q*16807)%2147483647)/2147483647,o=[];
+const P=(d,w=4,f='none')=>o.push(`<path d="${d}" stroke-width="${w}" fill="${f}"/>`);
+const hatch=(x,y,w,h,gap,sl,k=2.2)=>{for(let a=0;a<w;a+=gap)P(`M${x+a+r()*4} ${y+r()*14}q${sl/2+r()*4} ${h/2} ${sl} ${h-r()*h*.25}`,k*(.6+r()*.7))};
+const W='#FCFBF7',K='#161514';
+// house
+P('M640 960V330L812 170 990 330V962',5);P('M606 352L812 158 1020 350',8);P('M892 236v-90h48v136',5);
+hatch(650,340,60,600,11,-6,1.8);hatch(910,345,74,590,11,-5,2);
+for(let y=250;y<330;y+=22)P(`M${812-(y-190)*.9} ${y}q60 6 ${(y-190)*1.8} 0`,1.8);
+P('M732 954V560q0-60 76-62 78 2 78 62V954',5);P('M752 950V572q4-50 56-52 56 2 58 52V950',3);P('M770 600h76v110h-76zM770 744h76v150h-76z',3);P('M856 770a8 8 0 1 0 .1 0',4,K);
+P('M700 958h226l24 40H678z',4,W);
+// sign on door
+o.push(`<g transform="rotate(-4 800 420)"><path d="M660 352h290v124H660z" stroke-width="5" fill="${W}"/><path d="M740 352l66-46 66 46" stroke-width="3"/></g>`);
+// lamp post
+P('M590 966V330M604 966V330',4);P('M566 330h62l-10-74h-42zM560 256h74l-37-36z',4,W);
+// ground
+P('M70 996q300-14 600 2M930 1000q50-2 90 0',5);for(let i=0;i<60;i++){let x=80+r()*900,y=1010+r()*40;P(`M${x} ${y}l${30+r()*50} ${r()*4-2}`,1.8)}
+// pile of envelopes
+const E=(x,y,a,s=1)=>o.push(`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path d="M-52-33h104v66h-104z" fill="${W}" stroke-width="3.6"/><path d="M-52-33L0 8 52-33" stroke-width="3"/><path d="M-44 24h30M-44 17h20" stroke-width="1.6"/></g>`);
+const rows=[[962,6,66],[912,5,70],[860,5,62],[808,4,66],[756,3,70],[704,3,58],[654,2,60],[610,1,60]];
+rows.forEach(([y,n,g])=>{for(let i=0;i<n;i++)E(236+(i-(n-1)/2)*g+r()*18-9,y+r()*12-6,r()*56-28)});
+E(180,440,-28,.8);E(300,330,18,.7);E(410,430,-12,.8);P('M150 490q-14 20-10 42M330 372q14 20 8 44M438 478q10 18 4 36',2.5);
+// man: long coat, big nose, hat, holding one more letter, back to the sign
+P('M462 850L450 984M520 850L528 984',20,'none');P('M470 984q-60-22-66 8 20 8 66 6zM546 984q-56-24-66 8 26 8 66 6z',4,K);
+P('M452 610q-26 110-30 256 70 18 134 0 0-140-30-256-34-16-74 0z',5,'#8b8b8b');hatch(500,625,44,225,8,6,2.4);hatch(436,660,30,190,10,-6,2);
+P('M462 610l26 60 22-60',4,W);P('M488 628l-8 16 10 60 12-58-8-18z',3,K);
+P('M526 636q34 60 26 130-4 40-22 62',22);P('M524 828q-10 20 4 28 14-4 14-26',4,W);
+P('M456 634q-40 40-100 40',24);P('M352 662q-24-8-30 8 8 22 32 16z',4,W);E(290,662,-8,.95);
+P('M448 540q-6-54 42-56 44 2 42 56-2 56-42 62-34-4-42-62z',4.5,W);P('M448 536q-44 0-44 20 8 18 46 8',4.5,W);P('M470 534v8',6);P('M458 516q12-8 26-1',4);P('M446 574q18-14 40-2-18 12-40 2z',3,K);P('M456 592q10 4 20 0',3);P('M512 540q20-6 18 12-4 14-18 8',4,W);
+P('M430 494q60 18 120-4M448 492q-2-62 44-60 44 0 42 56z',5,'#2a2928');P('M426 496q64 22 130-6',9);
+
+ink.innerHTML=o.join('')+`<g transform="rotate(-4 800 420)" fill="#161514" stroke="none" style="font-family:'Libre Caslon Text';font-size:40px" text-anchor="middle"><text x="805" y="406">WE NEED</text><text x="805" y="454">SALES HELP</text></g>`;
+</script>

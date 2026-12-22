@@ -1,0 +1,37 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#EEF0FF}svg{display:block}text{font-family:Outfit}</style><svg id="s" width="1080" height="1350" viewBox="0 0 1080 1350"></svg>
+<script>
+const C=Math.cos(Math.PI/6),S=.5;let O=[540,600],h='';
+const P=(x,y,z)=>[(O[0]+(x-y)*C).toFixed(1),(O[1]+(x+y)*S-z).toFixed(1)].join();
+const poly=(p,f,e='')=>h+=`<polygon points="${p.map(q=>P(...q)).join(' ')}" fill="${f}" ${e}/>`;
+function box(x,y,z,w,d,t,[a,l,r]){poly([[x,y+d,z],[x+w,y+d,z],[x+w,y+d,z+t],[x,y+d,z+t]],l);poly([[x+w,y,z],[x+w,y+d,z],[x+w,y+d,z+t],[x+w,y,z+t]],r);poly([[x,y,z+t],[x+w,y,z+t],[x+w,y+d,z+t],[x,y+d,z+t]],a)}
+const W=['#fff','#D5D9F7','#B9BFEE'],I=['#7C83F5','#5B61D9','#4549B0'],K=['#FF9E7A','#F27A54','#D45C39'],G=['#57D6B4','#34B394','#22907A'],N=['#3B3F7A','#2B2E5E','#20224A'],Y=['#FFD873','#F2BC3D','#D69B1E'];
+const lab=(t,x,y,z,s,f)=>{const p=P(x,y,z).split(',');h+=`<text transform="matrix(${C},${S},${-C},${S},${p[0]},${p[1]})" font-size="${s}" font-weight="800" fill="${f}">${t}</text>`};
+const shadow=(x,y,w,d)=>poly([[x,y,0],[x+w,y,0],[x+w,y+d,0],[x,y+d,0]],'#D3D7F5');
+h+=`<rect width="1080" height="1350" fill="#EEF0FF"/><text x="80" y="140" font-size="72" font-weight="800" fill="#2B2E5E"><tspan x="80">Find the buying signal</tspan><tspan x="80" dy="80">before you write the email</tspan></text>`;
+// platform 1: watch, building with hiring sign
+function plat(x,y,c,n){shadow(x+26,y+26,300,300);box(x,y,0,300,300,34,W);box(x+12,y+12,34,276,276,8,c)}
+O=[400,480];plat(0,0,I);lab('WATCH',30,268,42,44,'#fff');
+box(70,40,42,150,120,190,W);for(let r=0;r<4;r++)for(let k=0;k<3;k++){poly([[86+k*44,160,64+r*42],[112+k*44,160,64+r*42],[112+k*44,160,90+r*42],[86+k*44,160,90+r*42]],(r+k)%3?'#7C83F5':'#FFD873');if(k<2)poly([[220,56+k*50,64+r*42],[220,86+k*50,64+r*42],[220,86+k*50,90+r*42],[220,56+k*50,90+r*42]],(r+k)%2?'#4549B0':'#FFD873')}
+box(90,60,232,60,50,26,K);box(180,60,232,6,6,70,N);box(180,60,280,6,60,30,K);
+// connector 1
+O=[400,480];
+box(300,130,10,130,40,14,Y);
+// platform 2
+plat(430,0,G);lab('CHECK',455,268,42,44,'#fff');
+box(480,50,42,170,20,150,N);poly([[492,70,56],[638,70,56],[638,70,178],[492,70,178]],'#fff');
+for(let i=0;i<3;i++){poly([[504,70,150-i*34],[522,70,150-i*34],[522,70,168-i*34],[504,70,168-i*34]],i<2?'#34B394':'#F27A54');poly([[534,70,154-i*34],[626-i*16,70,154-i*34],[626-i*16,70,164-i*34],[534,70,164-i*34]],'#B9BFEE')}
+box(500,110,42,60,50,40,Y);box(580,120,42,60,50,64,K);
+// connector 2 goes down-left
+box(560,300,10,40,130,14,Y);
+plat(430,430,K);lab('WRITE',455,698,42,44,'#fff');
+// envelope standing
+box(480,480,42,170,40,120,W);h+=(()=>{const a=P(480,520,162),b=P(565,520,92),c=P(650,520,162),d=P(480,520,42),e=P(650,520,42);return `<polyline points="${a} ${b} ${c}" fill="none" stroke="#7C83F5" stroke-width="7" stroke-linejoin="round"/>`})();
+poly([[626,520,146],[646,520,146],[646,520,160],[626,520,160]],'#F27A54');
+box(490,560,42,110,60,12,N);for(let i=0;i<3;i++)for(let j=0;j<6;j++)box(497+j*17,566+i*17,54,12,12,4,W);
+// people as simple iso pawns
+function pawn(x,y,z,c){const p=P(x,y,z).split(',').map(Number);h+=`<ellipse cx="${p[0]}" cy="${p[1]}" rx="24" ry="12" fill="#0002"/><path d="M${p[0]-20} ${p[1]-4}q0-62 20-62t20 62q-20 14-40 0z" fill="${c[1]}"/><path d="M${p[0]} ${p[1]-66}q20 0 20 62-9 7-20 7z" fill="${c[2]}"/><circle cx="${p[0]}" cy="${p[1]-80}" r="19" fill="#C98A62"/><path d="M${p[0]-20} ${p[1]-80}a20 20 0 0 1 40 0q-20-14-40 0z" fill="#2B2E5E"/>`}
+pawn(250,220,42,K);pawn(690,200,42,I);pawn(690,600,42,G);
+h+=`<g fill="#2B2E5E" font-size="33" font-weight="500"><text x="690" y="1062"><tspan x="690">A company posts</tspan><tspan x="690" dy="40">its first sales job.</tspan></text><text x="690" y="1160"><tspan x="690">Can you help it?</tspan></text><text x="690" y="1218"><tspan x="690">One email about</tspan><tspan x="690" dy="40">that one change.</tspan></text><text x="80" y="1284" font-weight="800">Rahul on GTM</text></g>`;
+document.getElementById('s').innerHTML=h;
+</script>

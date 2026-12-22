@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Visual style library</title>
+<meta name="claude:search" content="A browsable library of visual styles for choosing a personal brand look: art and illustration, photography, film looks and color grades, graphic design, and video motion. Filter by group, open a style to see examples, prompt and recipe, mark each one yes, maybe or no, add notes and copy the list. A quiet neutral gallery, like a moodboard or swatch book.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;650&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ececec,#191919);--card:light-dark(#fff,#242424);--ink:light-dark(#141414,#f2f2f2);--dim:light-dark(#5a5a5a,#adadad);--line:light-dark(#cfcfcf,#3d3d3d);--yes:light-dark(#0b7a43,#4fd08c);--maybe:light-dark(#8a5a00,#f0b646);--no:light-dark(#a8322a,#f08a80);--on:light-dark(#fff,#141414)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid light-dark(#1558d6,#8ab4ff);outline-offset:2px}
+.wrap{padding-inline:max(3vw,16px)}
+header{padding-block:26px 14px;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;font-weight:650;letter-spacing:-.02em;margin:0;text-wrap:balance}
+header p{margin:6px 0 0;color:var(--dim);max-width:62ch}
+#bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:8px;display:grid;gap:8px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-inline:-4px;padding:2px 4px}
+.tabs button{flex:none;min-height:44px;padding:0 14px;border-radius:22px;font-weight:500;white-space:nowrap}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tabs small{opacity:.7;font-size:14px;margin-left:4px;font-variant-numeric:tabular-nums}
+input[type=search],select{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:0 12px}
+input[type=search]{flex:1 1 180px}select{flex:0 1 190px}
+.pill{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-weight:500;white-space:nowrap}
+.pill.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{padding-block:26px 10px}
+h2{font-size:26px;line-height:1.1;font-weight:650;margin:0 0 4px;letter-spacing:-.01em}
+section>p{margin:0 0 16px;color:var(--dim);max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--w,220px)),1fr));gap:18px 14px}
+.c{background:var(--card);border-radius:6px;overflow:clip;display:flex;flex-direction:column;content-visibility:auto;contain-intrinsic-size:auto 380px}
+.c.no .pic{opacity:.28}.c.yes{box-shadow:0 0 0 3px var(--yes)}.c.maybe{box-shadow:0 0 0 3px var(--maybe)}
+.pic{display:block;width:100%;aspect-ratio:var(--r,1);background:var(--line);position:relative}
+.pic img,.pic video{width:100%;height:100%;object-fit:cover;display:block}
+.c .t{padding:10px 12px 4px;flex:1;text-align:left;font-weight:500;line-height:1.25}
+.c .t span{display:block;font-weight:400;font-size:14px;color:var(--dim);margin-top:3px}
+.marks{display:flex}
+.marks button{flex:1;min-height:44px;font-size:15px;color:var(--dim)}
+.marks button[aria-pressed=true]{color:var(--on);font-weight:650}
+.marks [data-m=yes][aria-pressed=true]{background:var(--yes)}.marks [data-m=maybe][aria-pressed=true]{background:var(--maybe)}.marks [data-m=no][aria-pressed=true]{background:var(--no)}
+@media(hover:hover){.marks button:not([aria-pressed=true]):hover{background:var(--bg);color:var(--ink)}}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(1240px,100vw);height:min(94dvh,1000px);max-width:none;max-height:none;border-radius:10px;overflow:hidden}
+dialog::backdrop{background:#000a}
+#d[open]{display:grid;grid-template-rows:auto 1fr}
+.dh{display:flex;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}
+.dh .marks{flex:1;max-width:300px;border:1px solid var(--line);border-radius:8px;overflow:clip;background:var(--card)}
+.db{overflow-y:auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;padding:20px;align-items:start}
+.ex{margin:0 0 20px}.ex img,.ex video{width:100%;height:auto;max-height:80vh;object-fit:contain;object-position:left;display:block;border-radius:4px}
+figcaption{font-size:14px;color:var(--dim);margin-top:6px;overflow-wrap:anywhere}figcaption b{color:var(--ink);font-weight:500}
+a{color:inherit;text-underline-offset:3px}
+.tx h2{font-size:32px}.tx h3{font-size:16px;font-weight:650;margin:20px 0 4px}.tx p{margin:0}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:4px 14px}dt{color:var(--dim)}dd{margin:0}
+.box{background:var(--card);border-radius:6px;padding:12px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+textarea{width:100%;min-height:76px;border:1px solid var(--line);border-radius:6px;background:var(--card);padding:10px 12px;font-size:16px;resize:vertical}
+.sw{display:flex;border-radius:6px;overflow:clip;margin-top:6px}.sw i{flex:1;height:44px}
+.cmp{position:relative;touch-action:pan-y}.cmp img{pointer-events:none;user-select:none}.cmp .o{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}.cmp::after{content:"";position:absolute;inset-block:0;left:var(--x,50%);width:3px;margin-left:-1px;background:#fff;box-shadow:0 0 4px #000}
+.cmp+input{width:100%;height:44px;accent-color:var(--ink);margin:0}
+.rel{display:flex;flex-wrap:wrap;gap:8px}.rel .pill{font-size:15px}
+#msg{position:fixed;bottom:18px;left:50%;translate:-50%;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:8px;z-index:9;opacity:0;pointer-events:none;transition:opacity .15s}#msg.on{opacity:1}
+#list{width:min(640px,94vw);height:auto;max-height:90dvh;padding:20px}#list textarea{height:46vh;margin-block:12px}
+@media(max-width:760px){#bar{position:static}.db{grid-template-columns:minmax(0,1fr);padding:14px}#d{width:100vw;height:100dvh;border-radius:0}.grid{--w:150px!important;gap:12px 10px}.dh .pill{padding:0 12px}#bar .row select{flex:1 1 40%}.marks button{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap"><div><h1>Visual style library</h1><p id="sub">Mark what fits your brand. Open a style for bigger examples, a prompt and a recipe.</p></div><p id="save"></p></header>
+<div id="bar" class="wrap">
+<nav class="tabs" id="tabs" aria-label="Group"></nav>
+<div class="row"><input type="search" id="q" placeholder="Search name, color, tool" aria-label="Search">
+<select id="fam" aria-label="Family"></select>
+<select id="eff" aria-label="Effort"><option value="5">Any effort</option><option value="1">Minutes only</option><option value="2">Effort up to 2</option><option value="3">Effort up to 3</option></select>
+<select id="mk" aria-label="My marks"><option value="">All marks</option><option value="yes">Yes</option><option value="maybe">Maybe</option><option value="ym">Yes and maybe</option><option value="no">No</option><option value="none">Not marked yet</option></select>
+<button class="pill main" id="copy">Copy my list</button></div>
+</div>
+<main id="out" class="wrap"><p style="padding:40px 0">Loading the library</p></main>
+<dialog id="d" aria-label="Style details"><div class="dh"><button class="pill" id="prev" aria-label="Previous style">Prev</button><button class="pill" id="next" aria-label="Next style">Next</button><div class="marks" id="dm"></div><button class="pill" id="x" style="margin-left:auto">Close</button></div><div class="db" id="body" tabindex="-1"></div></dialog>
+<dialog id="list" aria-label="My list"><b>My list</b><textarea id="ltxt" readonly></textarea><div class="row"><button class="pill main" id="lcopy">Copy</button><button class="pill" id="lx">Close</button></div></dialog>
+<div id="msg" role="status"></div>
+<script type="module">
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const G=[['art','Art and illustration','1','220px'],['photo','Photography','1','220px'],['color','Film looks and color grades','3/2','270px','Every look on the same two free photos. All are our own approximations, not official LUTs.'],['design','Graphic design','4/5','220px','Most cards carry the same post, so you compare the look and not the words.'],['video','Video and motion','16/9','300px','Short clips made for this library. They play when you point at them or open them.']];
+const L=['yes','maybe','no'],S={g:'all',q:'',fam:'',eff:'5',mk:''};let D=[],by={},P={},shown=[],cur=null,db=null,timer;
+const say=t=>{$('msg').textContent=t;$('msg').classList.add('on');clearTimeout(timer);timer=setTimeout(()=>$('msg').classList.remove('on'),1800)};
+const local=()=>{try{localStorage.setItem('style-picks',JSON.stringify(P))}catch{}};
+try{P=JSON.parse(localStorage.getItem('style-picks'))||{}}catch{}
+const q={};
+async function put(id){local();if(!db)return;if(q[id]){q[id]=2;return}q[id]=1;
+ try{do{q[id]=1;await db.doc('picks/'+id).set({mark:P[id]?.mark||'',note:P[id]?.note||'',name:by[id].name,group:by[id].group,at:new Date().toISOString()})}while(q[id]===2);$('save').textContent='Marks are saved'}catch(e){$('save').textContent='Not saved online, kept in this browser. Use Copy my list.'}q[id]=0}
+const mark=(id,m)=>{P[id]={...P[id],mark:P[id]?.mark===m?'':m};paint(id);put(id);tabs()};
+const btns=id=>L.map(m=>`<button data-m="${m}" aria-pressed="${P[id]?.mark===m}">${m[0].toUpperCase()+m.slice(1)}</button>`).join('');
+function paint(id){const c=document.querySelector(`.c[data-id="${id}"]`);if(c){c.className='c '+(P[id]?.mark||'');c.querySelector('.marks').innerHTML=btns(id)}if(cur===id)$('dm').innerHTML=btns(id)}
+const media=(x,big)=>x.file.endsWith('.mp4')?`<video src="${esc(x.file)}" poster="${esc(x.file.replace('.mp4','.jpg'))}" muted loop playsinline preload="none" ${big?'autoplay controls':''}></video>`:`<img src="${esc(x.file)}" alt="${esc(x.shows)}" loading="lazy" decoding="async">`;
+const E=['','Minutes','Under an hour','An hour or two','Half a day','Specialist work'];
+const card=e=>`<article class="c ${P[e.id]?.mark||''}" data-id="${e.id}"><button class="pic" data-o aria-label="Open ${esc(e.name)}">${media(e.examples[0])}</button><button class="t" data-o tabindex="-1">${esc(e.name)}<span>Effort ${e.effort.score} of 5</span></button><div class="marks">${btns(e.id)}</div></article>`;
+function tabs(){const n=g=>D.filter(e=>g==='all'||e.group===g).length;$('tabs').innerHTML=[['all','All'],...G].map(g=>`<button data-g="${g[0]}" aria-pressed="${S.g===g[0]}">${g[1]}<small>${n(g[0])}</small></button>`).join('');
+ const c=m=>Object.entries(P).filter(([i,p])=>by[i]&&p.mark===m).length;$('sub').textContent=`${D.length} styles. Marked so far: ${c('yes')} yes, ${c('maybe')} maybe, ${c('no')} no. Open a style for bigger examples, a prompt and a recipe.`}
+function fams(){$('fam').innerHTML='<option value="">All families</option>'+[...new Set(D.filter(e=>S.g==='all'||e.group===S.g).map(e=>e.family))].map(f=>`<option>${esc(f)}</option>`).join('');$('fam').value=S.fam;if($('fam').selectedIndex<0){S.fam='';$('fam').value=''}}
+function draw(){const w=S.q.toLowerCase().split(/\s+/).filter(Boolean);
+ shown=D.filter(e=>(S.g==='all'||e.group===S.g)&&(!S.fam||e.family===S.fam)&&e.effort.score<=+S.eff&&(!S.mk||(S.mk==='none'?!P[e.id]?.mark:S.mk==='ym'?/yes|maybe/.test(P[e.id]?.mark):P[e.id]?.mark===S.mk))&&w.every(x=>e._t.includes(x)));
+ $('out').innerHTML=G.map(([g,n,r,wd,p])=>{const a=shown.filter(e=>e.group===g);return a.length?`<section style="--r:${r};--w:${wd}"><h2>${n}</h2>${p?`<p>${p}</p>`:''}<div class="grid">${a.map(card).join('')}</div></section>`:''}).join('')||'<p style="padding:40px 0">Nothing matches. Clear the search or pick another filter.</p>'}
+const cred=u=>`${esc(u.title)}, ${esc(u.author)}. <a href="${esc(u.source)}">Source</a>, ${u.licenseUrl?`<a href="${esc(u.licenseUrl)}">${esc(u.license)}</a>`:esc(u.license)}`;
+function fig(e,x){const o=e.group==='color'&&x.file.includes('-portrait')?'portrait':'scene';
+ const m=e.group==='color'?`<div class="cmp">${media(x,1)}<img class="o" src="images/color/original-${o}.jpg" alt=""></div><input type="range" min="0" max="100" value="50" aria-label="Slide between original and graded">`:media(x,1);
+ const k={real:'',made:'Made for this library. ',approximation:'Our approximation. '}[x.kind];
+ return`<figure class="ex">${m}<figcaption><b>${esc(x.shows)}</b><br>${x.kind==='real'?cred(x):k+(x.uses||[]).map(u=>'Photo: '+cred(u)).join('. ')}</figcaption></figure>`}
+function open(id){cur=id;const e=by[id],r=e.recognize;
+ $('dm').innerHTML=btns(id);
+ $('body').innerHTML=`<div>${e.examples.map(x=>fig(e,x)).join('')}</div><div class="tx"><h2>${esc(e.name)}</h2><p>${esc(e.oneLine)}</p>
+ ${e.palette?.length?`<div class="sw">${e.palette.map(c=>`<i style="background:${esc(c.hex)}" title="${esc(c.role)} ${esc(c.hex)}"></i>`).join('')}</div>`:''}
+ <h3>In a GTM post or video</h3><p>${esc(e.gtm)}</p>
+ <h3>How to recognize it</h3><dl>${Object.entries({Color:r.color,Type:r.type,Light:r.light,Shape:r.shape,...(e.sound?{Sound:e.sound}:{})}).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+ <h3>Works well in</h3><p>${esc(e.usedWell)}</p>
+ <h3>Effort ${e.effort.score} of 5: ${E[e.effort.score].toLowerCase()}</h3><p>${esc(e.effort.why)}</p>
+ <h3>Prompt</h3><div class="box">${esc(e.prompt)}</div><button class="pill" id="cp" style="margin-top:8px">Copy prompt</button>
+ <h3>Recipe by hand</h3><p>${esc(e.recipe)}</p>
+ ${e.watchOut?`<h3>Watch out</h3><p>${esc(e.watchOut)}</p>`:''}
+ <h3>My note</h3><textarea id="note" aria-label="My note" placeholder="What do you like or dislike here?">${esc(P[id]?.note)}</textarea>
+ ${e.links?.length?`<h3>See more</h3><p>${e.links.map(l=>`<a href="${esc(l.url)}">${esc(l.label)}</a>`).join('<br>')}</p>`:''}
+ ${e.related?.length?`<h3>Close to this</h3><div class="rel">${e.related.filter(i=>by[i]).map(i=>`<button class="pill" data-r="${i}">${esc(by[i].name)}</button>`).join('')}</div>`:''}</div>`;
+ if(!$('d').open)$('d').showModal();$('body').scrollTop=0}
+const step=n=>{let i=shown.findIndex(e=>e.id===cur);if(shown.length)open(shown[(i+n+shown.length)%shown.length].id)};
+function text(){const o=['My style picks, '+new Date().toLocaleDateString('en-CA')];for(const m of L){const a=D.filter(e=>P[e.id]?.mark===m);if(a.length)o.push('',m.toUpperCase()+' ('+a.length+')',...a.map(e=>`- ${e.name} [${e.id}] (${G.find(g=>g[0]===e.group)[1]})${P[e.id].note?': '+P[e.id].note.replace(/\s+/g,' '):''}`))}
+ const n=D.filter(e=>!P[e.id]?.mark&&P[e.id]?.note);if(n.length)o.push('','NOTES ONLY',...n.map(e=>`- ${e.name} [${e.id}]: ${P[e.id].note.replace(/\s+/g,' ')}`));if(o.length===1)o.push('','Nothing marked yet.');return o.join('\n')}
+const clip=async(t,ok)=>{try{await navigator.clipboard.writeText(t);say(ok);return true}catch{return false}};
+$('tabs').onclick=e=>{const b=e.target.closest('[data-g]');if(b){S.g=b.dataset.g;S.fam='';tabs();fams();draw();scrollTo(0,0)}};
+$('q').oninput=e=>{S.q=e.target.value;draw()};for(const k of['fam','eff','mk'])$(k).onchange=e=>{S[k]=e.target.value;draw()};
+$('out').onclick=e=>{const c=e.target.closest('.c');if(!c)return;const m=e.target.closest('[data-m]');if(m)mark(c.dataset.id,m.dataset.m);else if(e.target.closest('[data-o]'))open(c.dataset.id)};
+$('out').addEventListener('pointerover',e=>{const v=e.target.closest('.pic')?.querySelector('video');if(v)v.play().catch(()=>{})});
+$('out').addEventListener('pointerout',e=>{const v=e.target.closest('.pic')?.querySelector('video');if(v)v.pause()});
+$('dm').onclick=e=>{const m=e.target.closest('[data-m]');if(m)mark(cur,m.dataset.m)};
+$('body').onclick=e=>{const r=e.target.closest('[data-r]');if(r)open(r.dataset.r);if(e.target.id==='cp')clip(by[cur].prompt,'Prompt copied').then(k=>k||say('Select the prompt text and copy it'))};
+let nt;$('body').oninput=e=>{if(e.target.type==='range')e.target.previousElementSibling.style.setProperty('--x',e.target.value+'%');if(e.target.id==='note'){const id=cur;P[id]={...P[id],note:e.target.value};local();clearTimeout(nt);nt=setTimeout(()=>put(id),600)}};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('x').onclick=()=>$('d').close();$('d').onclose=()=>{cur=null;$('body').innerHTML='';if(S.mk)draw()};
+for(const i of['d','list'])$(i).addEventListener('click',e=>{if(e.target===$(i))$(i).close()});
+addEventListener('keydown',e=>{if(!$('d').open||/TEXTAREA|INPUT/.test(e.target.tagName)||e.metaKey||e.ctrlKey||e.altKey)return;const m={y:'yes',m:'maybe',n:'no'}[e.key.toLowerCase()];if(e.key==='ArrowRight')step(1);else if(e.key==='ArrowLeft')step(-1);else if(m)mark(cur,m)});
+$('copy').onclick=async()=>{const t=text();if(!await clip(t,'List copied')){$('ltxt').value=t;$('list').showModal()}};
+$('lcopy').onclick=async()=>{if(!await clip($('ltxt').value,'List copied'))$('ltxt').select()};$('lx').onclick=()=>$('list').close();
+addEventListener('claude:export',e=>e.detail.setRows('#out',D.map(x=>({Style:x.name,Group:x.group,Family:x.family,What:x.oneLine,Effort:x.effort.score,Mark:P[x.id]?.mark||'',Note:P[x.id]?.note||'',Prompt:x.prompt,Sources:x.examples.map(y=>y.source).join(' ')}))));
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...S,y:scrollY}));
+const start=d=>{for(const k in S)if(d&&d[k]!=null)S[k]=d[k];$('q').value=S.q;$('eff').value=S.eff;$('mk').value=S.mk;tabs();fams();draw();if(d?.y)scrollTo(0,d.y)};
+try{D=await(await fetch('data.json')).json();for(const e of D){by[e.id]=e;e._t=[e.name,e.family,e.oneLine,e.usedWell,e.gtm,e.recipe,...Object.values(e.recognize)].join(' ').toLowerCase()}
+ hot?.ready?hot.ready(start):start(hot?.data)}catch(e){$('out').textContent='The library did not load. Reload the page.'}
+if(D.length)try{db=await window.claude?.use?.('db');if(db)db.collection('picks').onSnapshot(s=>{for(const x of s.docs){const v=x.data();if(!by[x.id]||q[x.id]||(cur===x.id&&document.activeElement?.id==='note'))continue;if(v.mark!==P[x.id]?.mark||v.note!==P[x.id]?.note){P[x.id]={mark:v.mark,note:v.note};paint(x.id)}}local();tabs()},()=>{$('save').textContent='Marks are kept in this browser only'});else $('save').textContent='Marks are kept in this browser only'}catch{$('save').textContent='Marks are kept in this browser only'}
+</script>
+</body>
+</html>

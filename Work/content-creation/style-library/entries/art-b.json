@@ -1,0 +1,952 @@
+[
+ {
+  "id": "flat-vector",
+  "group": "art",
+  "family": "Digital illustration",
+  "name": "Flat vector illustration",
+  "oneLine": "Simple scenes built from solid color shapes with no outlines, common in apps and explainers since the early 2010s.",
+  "recognize": {
+   "color": "Cream #FFF3E0, navy #1F2A5C, red #E8573A, teal #2A9D8F, one yellow",
+   "type": "Rounded geometric sans such as Poppins Bold",
+   "light": "No real light; one darker flat shape stands for shadow",
+   "shape": "Clean geometric shapes, normal body proportions, no outlines"
+  },
+  "usedWell": "Explainer videos and app onboarding; Kurzgesagt is a rich, detailed cousin of it.",
+  "gtm": "A person at a laptop; a bubble slides in saying a company posted its first sales job.",
+  "effort": {
+   "score": 3,
+   "why": "Free shape kits help, but a new scene still takes an hour or two."
+  },
+  "prompt": "Flat vector illustration of a person at a desk with a laptop, side view, solid color shapes without outlines, cream background, navy, coral red, teal and yellow palette, one darker flat shape per object for shadow, simple window and plant, large empty space at the top for a title, crisp edges",
+  "recipe": "In Figma draw with rectangles, ellipses and the pen tool. Use five colors only: #FFF3E0, #1F2A5C, #E8573A, #2A9D8F, #F6B93B. Shade by copying a shape, clipping it to half and darkening it 15 percent. Title in Poppins Bold.",
+  "watchOut": "Mixing stock figures from different kits makes it look like a template.",
+  "related": [
+   "corporate-memphis",
+   "isometric-illustration"
+  ],
+  "links": [
+   {
+    "label": "Kurzgesagt official site",
+    "url": "https://kurzgesagt.org/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/flat-vector-made.jpg",
+    "kind": "made",
+    "title": "Flat vector illustration post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/flat-vector.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Solid shapes with no outlines, five colors, one darker shape for shadow on the arm and shirt."
+   }
+  ]
+ },
+ {
+  "id": "doodle-sketch",
+  "group": "art",
+  "family": "Hand drawn",
+  "name": "Whiteboard doodle",
+  "oneLine": "Quick marker drawings and arrows on white, like someone explaining an idea at a board.",
+  "recognize": {
+   "color": "White board #FDFDFB, black marker #1D1D1F, red, green and blue only for marks",
+   "type": "Marker handwriting such as Permanent Marker and Gochi Hand",
+   "light": "No shading, at most a pale yellow fill",
+   "shape": "Wobbly boxes, stick people, arrows joining the steps"
+  },
+  "usedWell": "Teaching a process fast; whiteboard explainer videos use it.",
+  "gtm": "The whole signal to email flow drawn on one board, each arrow appearing as you speak.",
+  "effort": {
+   "score": 1,
+   "why": "Excalidraw gives the look in minutes."
+  },
+  "prompt": "Hand drawn whiteboard sketch explaining a process, black marker lines with slight wobble, stick figure with binoculars, simple office building, red arrows, green check marks, envelope and light bulb, pale yellow highlights, clean white board, lots of space, no shading",
+  "recipe": "In Excalidraw set sloppiness to artist, stroke bold, hand drawn font. Use black for objects, #E03131 for arrows, #2F9E44 for checks, fill #FFF3BF once or twice. Record the screen while drawing for video.",
+  "watchOut": "Too many boxes and colors turn it into a messy meeting photo.",
+  "related": [
+   "monoline-line-art",
+   "crayon-naive"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/doodle-sketch-made.jpg",
+    "kind": "made",
+    "title": "Whiteboard doodle post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/doodle-sketch.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Wobbly marker lines, stick person, red arrows, green checks and handwritten labels."
+   }
+  ]
+ },
+ {
+  "id": "isometric-illustration",
+  "group": "art",
+  "family": "Digital illustration",
+  "name": "Isometric illustration",
+  "oneLine": "Small 3D looking worlds drawn at a fixed angle with no perspective, so far objects stay the same size.",
+  "recognize": {
+   "color": "Pale lilac #EEF0FF, violet #6C6FF0, mint #4FD1AE, coral #FF8A65",
+   "type": "Friendly bold sans such as Outfit",
+   "light": "Each object has a light top, a middle side and a dark side",
+   "shape": "Parallel edges at 30 degrees, floating tiles, tiny people"
+  },
+  "usedWell": "Showing systems and steps; the game Monument Valley is a famous artistic use.",
+  "gtm": "Three tiles named Watch, Check and Write, joined by bridges, camera sliding from one to the next.",
+  "effort": {
+   "score": 4,
+   "why": "Every object must follow the grid, so scenes are slow to draw."
+  },
+  "prompt": "Isometric illustration of three floating platforms joined by small bridges, office building, computer screen with checklist, envelope with keyboard, tiny people, parallel edges at thirty degrees, no perspective, violet, mint and coral tops, pale lilac background, three flat tones per object",
+  "recipe": "In Figma draw a flat square, rotate it 45 degrees and squash the height to 57.7 percent for a floor tile. Give top, left and right faces three tones of one color. In Blender use an orthographic camera at 54.7 degrees X and 45 degrees Z.",
+  "watchOut": "One object at a different angle breaks the whole scene.",
+  "related": [
+   "flat-vector",
+   "low-poly"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/isometric-illustration-made.jpg",
+    "kind": "made",
+    "title": "Isometric illustration post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/isometric-illustration.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Three tiles at one fixed angle, parallel edges, light top and darker side faces."
+   }
+  ]
+ },
+ {
+  "id": "monoline-line-art",
+  "group": "art",
+  "family": "Hand drawn",
+  "name": "Monoline line art",
+  "oneLine": "Drawings made with one line of even thickness, often with one or two soft color shapes behind.",
+  "recognize": {
+   "color": "Warm off white #F5EFE8, dark green black line #22332B, peach #F4B8A0",
+   "type": "Light geometric sans such as Jost",
+   "light": "None; flat color shapes sit loosely behind the line",
+   "shape": "One even line weight, open ends, few details"
+  },
+  "usedWell": "Calm brands, wellness and coffee packaging, icon sets.",
+  "gtm": "A person at a laptop in one line, with only the new message dot in red.",
+  "effort": {
+   "score": 2,
+   "why": "Tracing a photo with one stroke takes under an hour."
+  },
+  "prompt": "Minimal monoline illustration of a person at a laptop in side view, single even dark green line, open ended strokes, almost no detail, loose peach circle and pale green shape behind, one small red dot on an envelope, warm off white background, generous empty space",
+  "recipe": "Place a photo in Figma, trace it with the pen tool at 5 px, round caps and joins, then delete the photo and half of the lines. Put one #F4B8A0 circle behind, off center. Animate with a trim path in a free tool or a simple wipe.",
+  "watchOut": "Changing line thickness or adding detail loses the calm.",
+  "related": [
+   "doodle-sketch",
+   "flat-vector"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/monoline-line-art-made.jpg",
+    "kind": "made",
+    "title": "Monoline line art post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/monoline-line-art.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "One even line draws person, laptop and envelope; loose peach circle behind; one red dot."
+   }
+  ]
+ },
+ {
+  "id": "stipple-hedcut",
+  "group": "art",
+  "family": "Hand drawn",
+  "name": "Stipple portrait (hedcut)",
+  "oneLine": "A portrait built only from ink dots and short dashes that follow the face, made famous by The Wall Street Journal from 1979.",
+  "recognize": {
+   "color": "One black ink #111111 on warm white #FBF9F3",
+   "type": "Heavy newspaper serif such as Playfair Display, small text in Old Standard",
+   "light": "No grey at all: bigger dots make shadow, bare paper makes light",
+   "shape": "Head and shoulders with no background, dots strung in rows along cheeks, wrinkles and cloth"
+  },
+  "usedWell": "The Wall Street Journal uses it for the small portraits beside its stories.",
+  "gtm": "A dotted portrait of the person you interviewed about sales beside the three steps, or your own as a fixed profile picture.",
+  "effort": {
+   "score": 3,
+   "why": "A script does the dots, but every face needs a clean photo and a cut-out"
+  },
+  "prompt": "Black ink stipple portrait of an older man with glasses and a white beard, head and shoulders, thousands of small round dots arranged in rows that follow the curves of the face, larger dots in shadow, bare paper in the highlights, short dashes on the jacket, no grey, no background, warm white paper, newspaper engraving look",
+  "recipe": "Take a sharp photo with side light and cut out the background. The HTML file here traces lines along the face and strings dots 6 px apart, from 0.6 to 3.7 px in radius by darkness. By hand: trace over the photo in Krita with a hard round brush, shadows first.",
+  "watchOut": "Dots on a plain square grid. That is a halftone filter; here the rows must bend with the face.",
+  "related": [
+   "editorial-cartoon",
+   "monoline-line-art"
+  ],
+  "links": [
+   {
+    "label": "Hedcut, history of the style",
+    "url": "https://en.wikipedia.org/wiki/Hedcut"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/stipple-hedcut-made.jpg",
+    "kind": "made",
+    "title": "Stipple portrait post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/stipple-hedcut.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Only black dots, rows bending round forehead, cheeks and collar, larger dots in shadow, no background, newspaper serif.",
+    "uses": [
+     {
+      "file": "images/art/stipple-hedcut-3.jpg",
+      "title": "Man with a white beard and glasses, by Angelina Litvin, 2015-10-05 (Unsplash)",
+      "author": "Angelina Litvin",
+      "date": "2015-10-05",
+      "source": "https://commons.wikimedia.org/wiki/File:Man_with_a_white_beard_and_glasses,_by_Angelina_Litvin,_2015-10-05_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photo: Man with a white beard and glasses, by Angelina Litvin, 2015-10-05 (Unsplash), Angelina Litvin, CC0, https://commons.wikimedia.org/wiki/File:Man_with_a_white_beard_and_glasses,_by_Angelina_Litvin,_2015-10-05_(Unsplash).jpg"
+   }
+  ]
+ },
+ {
+  "id": "american-comic",
+  "group": "art",
+  "family": "Comics and cartoon",
+  "name": "American comic book",
+  "oneLine": "Bold inked panels with bright printed color, the look of mid 20th century comic books.",
+  "recognize": {
+   "color": "Primary red #D8352A, blue #1F5FA8, yellow #F9D648 on aged paper #F3E7C4",
+   "type": "Slanted capitals such as Bangers style sound words",
+   "light": "Solid black shadows and dots for half tones",
+   "shape": "Thick outlines, panels with gutters, bubbles, speed lines"
+  },
+  "usedWell": "Telling a short story with a hero and a turn; Marvel and DC built their names on it.",
+  "gtm": "Four panels: job posted, phone pings, one question asked, email sent.",
+  "effort": {
+   "score": 4,
+   "why": "Several drawings and a story are needed each time."
+  },
+  "prompt": "Vintage American comic page with four panels, thick black ink outlines, red office building with hiring sign, hand holding a phone, serious man in a suit, flying envelope with speed lines, primary red, blue and yellow, visible print dots, aged cream paper, caption boxes and speech bubbles",
+  "recipe": "In Figma draw panels with 8 px black strokes and 20 px gaps. Fill flat #D8352A, #1F5FA8, #F9D648, then overlay a dot pattern at 40 percent. Titles in Bangers, bubbles in Comic Neue Bold. Multiply a paper texture on top.",
+  "watchOut": "Too much text in bubbles kills the pace.",
+  "related": [
+   "pop-art",
+   "manga",
+   "ligne-claire"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/american-comic-made.jpg",
+    "kind": "made",
+    "title": "American comic book post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/american-comic.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Black outlined panels, caption boxes, print dots, sound word and speed lines."
+   }
+  ]
+ },
+ {
+  "id": "manga",
+  "group": "art",
+  "family": "Comics and cartoon",
+  "name": "Manga",
+  "oneLine": "Japanese comic style in black and white with dot tones and strong motion lines.",
+  "recognize": {
+   "color": "Black ink, white paper, grey made of dots",
+   "type": "Heavy slanted sound words, plain small type in bubbles",
+   "light": "Dot screens for grey, solid black hair, white eye highlights",
+   "shape": "Slanted panels, big eyes, speed and focus lines"
+  },
+  "usedWell": "Tension and reaction moments; Osamu Tezuka shaped the modern form.",
+  "gtm": "Close up of eyes noticing a job post, then a finger tapping send.",
+  "effort": {
+   "score": 4,
+   "why": "Faces and hands need drawing skill."
+  },
+  "prompt": "Black and white manga page, slanted panels, extreme close up of wide determined eyes, tall office building with hiring sign, finger hitting a keyboard key, envelope with radiating focus lines, dot screen greys, solid blacks, crisp ink lines, dramatic low angle",
+  "recipe": "In Krita, which is free, use the built in comic panel tools and a 45 degree dot pattern for grey. Draw focus lines from one point and leave the center white. Stay in pure #000000 and #FFFFFF.",
+  "watchOut": "Adding soft grey gradients or color makes it look like a filter.",
+  "related": [
+   "american-comic",
+   "ligne-claire"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/manga-made.jpg",
+    "kind": "made",
+    "title": "Manga post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/manga.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Slanted panels, close up eyes, dot greys, focus lines, black and white only."
+   }
+  ]
+ },
+ {
+  "id": "painted-anime-background",
+  "group": "art",
+  "family": "Comics and cartoon",
+  "name": "Painted anime background",
+  "oneLine": "The hand painted sky and town scenery behind Japanese animated films: huge clouds, clean air and warm late light.",
+  "recognize": {
+   "color": "Deep sky blue #1F66AD down to peach #FBDCAE, cream clouds, grass greens, one red object",
+   "type": "Rounded sans in white, such as Zen Maru Gothic",
+   "light": "Low warm sun from one side, blue-violet shade, far things paler",
+   "shape": "Tall heaped clouds, low horizon, small houses, power poles leading the eye into the distance"
+  },
+  "usedWell": "Kazuo Oga painted backgrounds for My Neighbor Totoro at Studio Ghibli.",
+  "gtm": "A quiet seaside town under a tall cloud with one red postbox in front: the signal. Works as a video opening with slow drift.",
+  "effort": {
+   "score": 4,
+   "why": "Painting is a skill; one scene can be reused with small changes"
+  },
+  "prompt": "Hand painted animation background, tall cream cumulus cloud in a deep blue sky, warm late sun from the left, small seaside town with tiled roofs, power poles along a path to the sea, distant pale blue hills, one red postbox in the grass in front, visible gouache brush marks, soft haze in the distance, no people",
+  "recipe": "In Krita paint back to front on separate layers: sky, clouds, hills, town, grass. Clouds need three tones, cream #FFFDF4, peach #F6DCC0 and shade #93AECB. Mix peach into anything far away. In CapCut move the layers at different speeds for depth.",
+  "watchOut": "A photo with a paint filter. Clouds need clear lit and shaded sides, and far things must fade.",
+  "related": [
+   "ligne-claire",
+   "manga",
+   "gouache-midcentury"
+  ],
+  "links": [
+   {
+    "label": "Studio Ghibli, official site",
+    "url": "https://www.ghibli.jp/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/painted-anime-background-made.jpg",
+    "kind": "made",
+    "title": "Painted anime background post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/painted-anime-background.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Tall cloud with cream light and blue shade, sky fading to peach, houses and poles shrinking toward the sea, one red postbox."
+   }
+  ]
+ },
+ {
+  "id": "pop-art",
+  "group": "art",
+  "family": "Comics and cartoon",
+  "name": "Pop art",
+  "oneLine": "1950s and 1960s art that turned adverts, packaging and comics into loud pictures.",
+  "recognize": {
+   "color": "Pure yellow #FFD60A, red #E8112D, blue #0A5BE0, pink, black",
+   "type": "Heavy comic capitals such as Bangers",
+   "light": "Flat color with big regular dots, no soft light",
+   "shape": "Repeated object in a grid, starbursts, thick black outline"
+  },
+  "usedWell": "Attention for an everyday object; Andy Warhol and Roy Lichtenstein are the best known names.",
+  "gtm": "One envelope repeated four times in clashing colors, with the line This one had a signal.",
+  "effort": {
+   "score": 2,
+   "why": "One object recolored four times is quick once drawn."
+  },
+  "prompt": "Pop art grid of four panels, the same envelope repeated in different clashing colors, thick black outlines, spiky starburst behind each, large regular dots, pure yellow, red, cyan and pink, flat color, bold comic banner at the bottom, high contrast",
+  "recipe": "In Canva or Figma draw one envelope with 10 px black strokes. Duplicate into a 2 by 2 grid and swap colors. Add a dot pattern, 8 px dots every 20 px, and a starburst shape. Title in Bangers.",
+  "watchOut": "Clashing colors plus long text becomes unreadable.",
+  "related": [
+   "american-comic",
+   "risograph"
+  ],
+  "links": [
+   {
+    "label": "Roy Lichtenstein Foundation",
+    "url": "https://lichtensteinfoundation.org/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/pop-art-made.jpg",
+    "kind": "made",
+    "title": "Pop art post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/pop-art.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Same envelope four times, clashing pure colors, large dots, starbursts and black outline."
+   }
+  ]
+ },
+ {
+  "id": "pixel-art",
+  "group": "art",
+  "family": "Digital illustration",
+  "name": "Pixel art",
+  "oneLine": "Pictures made from visible square pixels and few colors, from 1980s video games.",
+  "recognize": {
+   "color": "Small fixed palette: night blue #29366F, red #B13E53, gold #FFCD75, green #38B764",
+   "type": "Pixel font such as Press Start 2P",
+   "light": "Dots of two colors mixed in a checker pattern instead of gradients",
+   "shape": "Square blocks, stair step edges, side view game scene"
+  },
+  "usedWell": "Playful lessons and progress stories; Super Mario Bros. and Stardew Valley are known examples.",
+  "gtm": "A small hero finds a hiring sign, and a game menu asks Check, Write or Wait.",
+  "effort": {
+   "score": 3,
+   "why": "Small sprites are quick, but each scene needs care."
+  },
+  "prompt": "Pixel art side view game scene at night, small hero with an exclamation mark above the head, red office building with hiring sign, city skyline, dithered sky bands, sixteen color palette, visible square pixels, dialog box at the bottom, crisp hard edges, no blur",
+  "recipe": "Draw at 135 by 169 pixels in Piskel, which is free, with a 16 color palette. Export scaled 8 times with no smoothing. Text in Press Start 2P at multiples of 8 px.",
+  "watchOut": "Mixing pixel sizes or blurry scaling looks fake.",
+  "related": [
+   "low-poly"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/pixel-art-made.jpg",
+    "kind": "made",
+    "title": "Pixel art post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/pixel-art.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Visible square pixels, checker mixed sky bands, small palette, game dialog box."
+   }
+  ]
+ },
+ {
+  "id": "paper-cut",
+  "group": "art",
+  "family": "Print and paper craft",
+  "name": "Paper cut layers",
+  "oneLine": "Scenes made of stacked cut paper, or a digital copy with soft shadows between layers.",
+  "recognize": {
+   "color": "Deep blue #0E3A5C, teal #1F8A8A, cream #FFE8B0, red #D9503A",
+   "type": "Soft rounded heavy sans such as Fredoka",
+   "light": "Each layer drops a soft shadow on the one below; fine paper grain",
+   "shape": "Nested openings that lead to the center, simple cut shapes"
+  },
+  "usedWell": "Covers and title cards with depth; Lotte Reiniger made films from cut paper silhouettes.",
+  "gtm": "Layers part to show an office and a sealed envelope inside.",
+  "effort": {
+   "score": 3,
+   "why": "The layering is easy, choosing good shapes takes time."
+  },
+  "prompt": "Layered paper cut illustration, nested wavy openings in deep blue and teal paper, warm cream center with red and orange paper buildings and an envelope with a seal, paper leaves, soft shadow under every layer, fine paper grain, top left light, centered composition",
+  "recipe": "In Figma stack five blob shapes, darkest in front. Give each a drop shadow: y 12, blur 24, black at 30 percent. Overlay a paper texture at 15 percent. For video move layers at different speeds in DaVinci Resolve.",
+  "watchOut": "Shadows pointing in different directions break the illusion.",
+  "related": [
+   "gouache-midcentury",
+   "flat-vector"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/paper-cut-made.jpg",
+    "kind": "made",
+    "title": "Paper cut layers post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/paper-cut.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Nested teal layers, soft shadow under each sheet, grain and simple cut shapes."
+   }
+  ]
+ },
+ {
+  "id": "photomontage-collage",
+  "group": "art",
+  "family": "Print and paper craft",
+  "name": "Photomontage collage",
+  "oneLine": "Photos cut out and glued together at the wrong sizes to make one new idea, a method made famous by Berlin Dada artists around 1920.",
+  "recognize": {
+   "color": "Black and white photos on flat teal #2F6F78, orange #E4572C and paper #E9DEC4",
+   "type": "Cut strips with mixed faces: Anton, Abril Fatface, Alfa Slab One, typewriter",
+   "light": "Each photo keeps its own light; soft shadows under cut edges",
+   "shape": "Rough white cut edges, wild scale jumps, a flat disc behind the main object"
+  },
+  "usedWell": "Hannah Hoch and John Heartfield are the classic names. It suits opinion posts and article covers.",
+  "gtm": "A viewing telescope aimed at an office tower that grows out of a typewriter, with one window circled in red.",
+  "effort": {
+   "score": 3,
+   "why": "Finding three photos that fit takes longer than cutting them"
+  },
+  "prompt": "Cut paper photomontage, black and white office tower rising out of a giant old typewriter, a metal viewing telescope pointing up at one window circled in red, rough white cut edges, soft paper shadows, flat teal and orange paper shapes behind, large orange disc, torn title strips in mixed lettering, light print grain",
+  "recipe": "In Photopea cut three CC0 photos with the Polygonal Lasso. Set two to black and white, add contrast, give each an 11 px cream #F7F1E1 stroke and a soft shadow 8 px right and 12 px down. Put one flat disc behind. Titles on separate strips turned 1 to 3 degrees.",
+  "watchOut": "Too many objects. Three photos with one clear link between them say more than ten.",
+  "related": [
+   "paper-cut",
+   "stencil-street-art"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/photomontage-collage-made.jpg",
+    "kind": "made",
+    "title": "Photomontage collage post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/photomontage-collage.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Three cut-out photos at impossible sizes, cream cut edges, flat orange disc and teal paper, title on pasted strips.",
+    "uses": [
+     {
+      "file": "images/art/photomontage-collage-3.jpg",
+      "title": "Vintage typewriter (Unsplash)",
+      "author": "Florian Klauer florianklauer",
+      "date": "2014-02-04",
+      "source": "https://commons.wikimedia.org/wiki/File:Vintage_typewriter_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     },
+     {
+      "file": "images/art/photomontage-collage-4.jpg",
+      "title": "Skyscraper building in Toronto (Unsplash)",
+      "author": "Sohum Raninga sohumr",
+      "date": "2016-08-01",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyscraper_building_in_Toronto_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     },
+     {
+      "file": "images/art/photomontage-collage-5.jpg",
+      "title": "Oceanside telescope (Unsplash)",
+      "author": "Peter Kasprzyk petekasprzyk",
+      "date": "2016-09-09",
+      "source": "https://commons.wikimedia.org/wiki/File:Oceanside_telescope_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photo: Vintage typewriter (Unsplash), Florian Klauer florianklauer, CC0, https://commons.wikimedia.org/wiki/File:Vintage_typewriter_(Unsplash).jpg; Skyscraper building in Toronto (Unsplash), Sohum Raninga sohumr, CC0, https://commons.wikimedia.org/wiki/File:Skyscraper_building_in_Toronto_(Unsplash).jpg; Oceanside telescope (Unsplash), Peter Kasprzyk petekasprzyk, CC0, https://commons.wikimedia.org/wiki/File:Oceanside_telescope_(Unsplash).jpg"
+   }
+  ]
+ },
+ {
+  "id": "risograph",
+  "group": "art",
+  "family": "Print and paper craft",
+  "name": "Risograph print",
+  "oneLine": "Look of a Japanese stencil duplicator that prints one bright ink at a time, loved by small press artists.",
+  "recognize": {
+   "color": "Yellow #F5D020, fluorescent pink #FF48B0, blue #1F5FBF on uncoated cream",
+   "type": "Wide heavy display type, printed slightly out of line",
+   "light": "Grain and dots; darker tones come from inks overlapping",
+   "shape": "Simple shapes, visible overlap, small shift between colors"
+  },
+  "usedWell": "Zines, gig posters and art prints.",
+  "gtm": "A radio tower sending signals, with an envelope printed where two inks cross.",
+  "effort": {
+   "score": 2,
+   "why": "A saved template with three layers makes it repeatable."
+  },
+  "prompt": "Risograph print of a radio tower with signal arcs in front of a large yellow sun, small buildings and an envelope, only yellow, fluorescent pink and blue inks, inks overlapping to make orange and dark tones, heavy grain, halftone dots, colors slightly misaligned, uncoated cream paper",
+  "recipe": "In Figma or Photopea make one layer per ink: #F5D020, #FF48B0, #1F5FBF. Set each to multiply, add grain to each, and shift one layer 5 px. Background #F6F0E4.",
+  "watchOut": "Using more than three inks makes it a normal grainy picture.",
+  "related": [
+   "pop-art",
+   "gouache-midcentury"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/risograph-made.jpg",
+    "kind": "made",
+    "title": "Risograph print post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/risograph.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Three inks, overlap colors, grain, dots and a pink layer printed out of line."
+   }
+  ]
+ },
+ {
+  "id": "editorial-cartoon",
+  "group": "art",
+  "family": "Comics and cartoon",
+  "name": "Editorial cartoon",
+  "oneLine": "One ink drawing with a caption that makes a single dry point, long used in newspapers and magazines.",
+  "recognize": {
+   "color": "Black ink and grey wash on warm white #FCFBF7",
+   "type": "Italic serif caption under the drawing, such as Libre Caslon",
+   "light": "Loose grey wash and pen hatching",
+   "shape": "Wobbly pen line, one scene, one gag, big empty space"
+  },
+  "usedWell": "Opinion with humor; The New Yorker is the best known home for it.",
+  "gtm": "A man beside a pile of letters ignores the sign saying what the company needs.",
+  "effort": {
+   "score": 4,
+   "why": "The drawing can be rough, but a good joke each week is hard."
+  },
+  "prompt": "Single panel magazine cartoon, loose black pen line with grey ink wash, small man in a bowler hat beside a huge pile of envelopes, narrow house behind with a sign he has not noticed, light hatching, warm white paper, large empty margins, understated humor",
+  "recipe": "Sketch on paper or in Krita with one 4 px ink brush, add one grey wash layer at 30 percent on multiply. Write the caption first. Set it in Libre Caslon Italic, centered under the picture.",
+  "watchOut": "Explaining the joke in the post text, or labels on everything.",
+  "related": [
+   "stipple-hedcut",
+   "ligne-claire"
+  ],
+  "links": [
+   {
+    "label": "New Yorker cartoons",
+    "url": "https://www.newyorker.com/cartoons"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/editorial-cartoon-made.jpg",
+    "kind": "made",
+    "title": "Editorial cartoon post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/editorial-cartoon.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Pen line, grey wash, hatching, one gag and an italic caption below."
+   }
+  ]
+ },
+ {
+  "id": "ligne-claire",
+  "group": "art",
+  "family": "Comics and cartoon",
+  "name": "Ligne claire",
+  "oneLine": "Belgian comic style with even clear outlines and flat color, linked to Herge and Tintin.",
+  "recognize": {
+   "color": "Brick #D9664A, sky #BFE0EC, sand #EAD9B0, muted and natural",
+   "type": "Small neat hand lettered capitals",
+   "light": "Flat color, almost no shadow or hatching",
+   "shape": "Even outline everywhere, detailed tidy backgrounds, simple faces"
+  },
+  "usedWell": "Calm storytelling with real places.",
+  "gtm": "A character in a coat points at a hiring notice on a street.",
+  "effort": {
+   "score": 5,
+   "why": "Accurate buildings and figures take real drawing time."
+  },
+  "prompt": "Clear line comic panel, even black outlines on everything, flat muted colors, no shading, young person in a trench coat pointing at a hiring notice beside a shop door, tidy European street with brick buildings, bicycle and lamp post, simple face, detailed background, one speech bubble",
+  "recipe": "In Figma or Inkscape use one 5 px black stroke for all objects. Fill flat #D9664A, #BFE0EC, #EAD9B0. Trace a street photo for the background. Letter in Patrick Hand SC.",
+  "watchOut": "Adding shadows or varied line weight turns it into another comic style.",
+  "related": [
+   "american-comic",
+   "manga"
+  ],
+  "links": [
+   {
+    "label": "Official Tintin site",
+    "url": "https://www.tintin.com/"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/art/ligne-claire-made.jpg",
+    "kind": "made",
+    "title": "Ligne claire post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/ligne-claire.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Even outlines, flat natural color, detailed street, simple face and one bubble."
+   }
+  ]
+ },
+ {
+  "id": "corporate-memphis",
+  "group": "art",
+  "family": "Digital illustration",
+  "name": "Corporate Memphis",
+  "oneLine": "Tech company figures with tiny heads and huge bendy limbs, everywhere in the late 2010s.",
+  "recognize": {
+   "color": "Purple skin #7C5CD6, yellow #FFC53D, blue #5B4BE8, coral #FF7A59 on white",
+   "type": "Clean sans such as DM Sans ExtraBold",
+   "light": "Flat, one darker tone at most",
+   "shape": "Tiny head, giant arms and legs, blob behind, floating bits"
+  },
+  "usedWell": "Friendly product pages; Facebook's Alegria system made it famous.",
+  "gtm": "A giant striding figure lifts an envelope past a hiring sign, perhaps as a joke about bland outreach.",
+  "effort": {
+   "score": 2,
+   "why": "Free kits exist and need little change."
+  },
+  "prompt": "Flat corporate illustration of a striding person with a tiny head and huge bendy limbs, purple skin, yellow sweater, blue trousers, coral shoes, holding up a large envelope, pale lilac blob behind, small floating shapes, simple plant, white background, no outlines",
+  "recipe": "In Figma draw limbs as 100 px strokes with round caps, then add a small head. Use #7C5CD6, #FFC53D, #5B4BE8, #FF7A59. Put one #E9E4FF blob behind. Title in DM Sans.",
+  "watchOut": "Many people see it as generic, so it can make a personal brand forgettable.",
+  "related": [
+   "flat-vector"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/corporate-memphis-made.jpg",
+    "kind": "made",
+    "title": "Corporate Memphis post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/corporate-memphis.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Tiny head, huge limbs, purple skin, blob behind and floating shapes."
+   }
+  ]
+ },
+ {
+  "id": "blueprint-drawing",
+  "group": "art",
+  "family": "Hand drawn",
+  "name": "Blueprint drawing",
+  "oneLine": "White technical lines on deep blue, from a copying process used for building plans since the 1800s.",
+  "recognize": {
+   "color": "Prussian blue #123F82, white and pale blue lines",
+   "type": "Engineer style capitals such as Architects Daughter",
+   "light": "No light; hatching marks cut surfaces",
+   "shape": "Thin lines, dimension arrows, numbered callouts, title block"
+  },
+  "usedWell": "Explaining how a thing is built.",
+  "gtm": "Your outreach system as a machine with a funnel, gears and an email coming out.",
+  "effort": {
+   "score": 2,
+   "why": "A frame and title block can be reused each week."
+  },
+  "prompt": "Blueprint technical drawing of an imaginary machine with funnel, three gears and an output tray holding an envelope, side view, thin white lines on deep Prussian blue paper, dimension arrows, numbered callout circles, faint grid, double border, title block at the bottom, slight paper fading",
+  "recipe": "In Figma set the background to #123F82, a white grid at 8 percent, strokes 2 and 4 px in white. Add numbered circles and a title block. Letter in Architects Daughter. Overlay light noise.",
+  "watchOut": "Fake numbers and random lines make it decoration, not explanation.",
+  "related": [
+   "doodle-sketch",
+   "isometric-illustration"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/blueprint-drawing-made.jpg",
+    "kind": "made",
+    "title": "Blueprint drawing post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/blueprint-drawing.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "White lines on blue, gears, dimension arrows, numbered notes and title block."
+   }
+  ]
+ },
+ {
+  "id": "gouache-midcentury",
+  "group": "art",
+  "family": "Print and paper craft",
+  "name": "Midcentury gouache",
+  "oneLine": "Matte painted shapes with dry brush streaks, as in 1950s picture books and adverts.",
+  "recognize": {
+   "color": "Mustard #E0A52B, teal #1F6F70, brick #D9583B, charcoal, cream #EFE3C8",
+   "type": "Uneven cut letters such as Chelsea Market with Josefin Sans",
+   "light": "Matte paint; streaky dry brush for the dark side",
+   "shape": "Stylized animals and trees, simple blocks, rough edges"
+  },
+  "usedWell": "Warm storytelling; Charley Harper and Mary Blair are well known names near this look.",
+  "gtm": "A bird carries an envelope over a small town of offices.",
+  "effort": {
+   "score": 3,
+   "why": "Shapes are simple, but texture and color need care."
+  },
+  "prompt": "Midcentury gouache illustration of a stylized dark bird carrying an envelope over blocky city buildings, mustard sun, teal and brick red palette on cream, matte paint, rough edges, streaky dry brush texture on the shaded sides, lollipop trees with thin white branches, simple flat shapes",
+  "recipe": "In Krita paint flat shapes with a gouache brush, then drag a dry bristle brush in charcoal over one side. Limit colors to #E0A52B, #1F6F70, #D9583B, #2B2A2C, #EFE3C8.",
+  "watchOut": "Clean vector edges remove the painted feel.",
+  "related": [
+   "paper-cut",
+   "risograph"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/gouache-midcentury-made.jpg",
+    "kind": "made",
+    "title": "Midcentury gouache post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/gouache-midcentury.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Matte shapes, dry brush streaks, rough edges, mustard, teal and brick palette."
+   }
+  ]
+ },
+ {
+  "id": "low-poly",
+  "group": "art",
+  "family": "Digital illustration",
+  "name": "Low poly",
+  "oneLine": "Scenes built from visible flat triangles, rooted in early 3D games and later used as a style.",
+  "recognize": {
+   "color": "Peach sky #F9B69A, mauve, pine green #2F8F7A",
+   "type": "Squared sans such as Rajdhani Bold",
+   "light": "Each triangle has one flat tone set by its angle to the light",
+   "shape": "Sharp facets, simple trees and mountains"
+  },
+  "usedWell": "Atmospheric scene setting and simple 3D loops.",
+  "gtm": "A lighthouse beam sweeps across a valley as a picture of watching for signals.",
+  "effort": {
+   "score": 4,
+   "why": "Needs basic Blender skill."
+  },
+  "prompt": "Low poly landscape at sunset, faceted mountains with pale peaks, white lighthouse with a red roof casting a beam, small geometric pine trees, lake, every surface made of visible flat triangles, peach, mauve and green palette, soft side light, no textures, wide empty sky",
+  "recipe": "In Blender add a grid, displace it with a clouds texture, apply a decimate modifier at 0.2 and keep shade flat. Add cone trees. One sun light at strength 3, plain colors only.",
+  "watchOut": "Random triangles over a photo look dated.",
+  "related": [
+   "isometric-illustration",
+   "pixel-art"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/low-poly-made.jpg",
+    "kind": "made",
+    "title": "Low poly post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/low-poly.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Visible triangle facets on sky, mountains and ground, one tone per facet."
+   }
+  ]
+ },
+ {
+  "id": "op-art",
+  "group": "art",
+  "family": "Digital illustration",
+  "name": "Op art",
+  "oneLine": "1960s abstract art whose patterns seem to bulge or move.",
+  "recognize": {
+   "color": "Black and white, with one red #E10600 accent",
+   "type": "Heavy wide sans such as Archivo Black, kept off the pattern",
+   "light": "No shading; bending the pattern creates depth",
+   "shape": "Repeated checks or lines, stretched into a bulge"
+  },
+  "usedWell": "Stopping the scroll; Bridget Riley and Victor Vasarely are the key names.",
+  "gtm": "A pattern of sameness bulges around one red dot, the signal.",
+  "effort": {
+   "score": 2,
+   "why": "One script or warp filter makes many versions."
+  },
+  "prompt": "Op art pattern of black and white checks covering the frame, bulging outward like a sphere in the center, one small solid red dot at the middle, perfectly crisp edges, strong illusion of depth, no shading, clean white band at the bottom for a title",
+  "recipe": "Make a black and white checkerboard in Photopea, then use Filter, Distort, Spherize at 100 percent. Add one #E10600 circle. Keep text on a plain white band.",
+  "watchOut": "Fast moving or flashing patterns can hurt viewers; keep it still or slow.",
+  "related": [
+   "pop-art"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/op-art-made.jpg",
+    "kind": "made",
+    "title": "Op art post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/op-art.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Checks bulge into a sphere using only black and white, with one red dot."
+   }
+  ]
+ },
+ {
+  "id": "stencil-street-art",
+  "group": "art",
+  "family": "Print and paper craft",
+  "name": "Stencil street art",
+  "oneLine": "Spray paint through cut card on a wall, quick to repeat and strong from afar.",
+  "recognize": {
+   "color": "Black #151515 and one red #D11E1E on concrete grey",
+   "type": "Stencil capitals such as Saira Stencil One",
+   "light": "Flat paint with soft spray haze and a few drips",
+   "shape": "Hard silhouettes with bridges, the thin gaps that hold the stencil together"
+  },
+  "usedWell": "Short blunt messages; Banksy and Blek le Rat are the best known names.",
+  "gtm": "A black bird on a wall carrying a red envelope with a five word line.",
+  "effort": {
+   "score": 2,
+   "why": "One silhouette and one wall photo are enough."
+  },
+  "prompt": "Black spray paint stencil of a bird carrying a red envelope on a pale concrete wall, hard cut edges, thin gaps between shapes, light spray haze, two red drips, stencil lettering above, panel seams and small holes in the concrete, flat daylight, straight on view",
+  "recipe": "In Photopea turn a photo into two tones with Threshold, cut thin gaps, and set it to multiply over a CC0 wall photo. Add small speckles at the edges. Text in Saira Stencil One, red #D11E1E once.",
+  "watchOut": "A perfect clean edge on a fake wall looks like a sticker.",
+  "related": [
+   "paper-cut",
+   "pop-art"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/stencil-street-art-made.jpg",
+    "kind": "made",
+    "title": "Stencil street art post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/stencil-street-art.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Black silhouette with gaps, one red object with drips, stencil letters on concrete."
+   }
+  ]
+ },
+ {
+  "id": "crayon-naive",
+  "group": "art",
+  "family": "Hand drawn",
+  "name": "Childlike crayon",
+  "oneLine": "Deliberately simple wax crayon drawing with wrong proportions and scribbled color.",
+  "recognize": {
+   "color": "Red #E23B2E, blue #2F7FD6, yellow #F7B916, green #3AA648 on cream paper",
+   "type": "Uneven handwriting such as Gaegu, drawn in crayon",
+   "light": "No shading; paper shows through the wax",
+   "shape": "Big head, stick limbs, scribbles that miss the outline"
+  },
+  "usedWell": "Warm, funny or honest messages.",
+  "gtm": "A smiling person beside a hiring sign holds up one email.",
+  "effort": {
+   "score": 1,
+   "why": "Paper, crayons and a phone photo are enough."
+  },
+  "prompt": "Childlike wax crayon drawing on cream paper, smiling person with a big head and stick arms holding an envelope, red building with yellow windows and purple roof, sun with rays, strip of blue sky, scribbled green grass, uneven outlines, visible paper grain through the wax",
+  "recipe": "Draw on rough paper with real crayons, photograph in daylight, and raise contrast in Photopea. Digitally use a crayon brush in Krita at 14 px. Do not fix mistakes.",
+  "watchOut": "Too neat a drawing feels like an adult pretending.",
+  "related": [
+   "doodle-sketch"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/art/crayon-naive-made.jpg",
+    "kind": "made",
+    "title": "Childlike crayon post card",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/art/crayon-naive.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Waxy grain, scribbled fill outside the lines, big head, stick limbs."
+   }
+  ]
+ }
+]

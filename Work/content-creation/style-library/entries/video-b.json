@@ -1,0 +1,480 @@
+[
+ {
+  "id": "cinematic-vlog-letterbox",
+  "group": "video",
+  "family": "Footage looks",
+  "name": "Cinematic vlog with letterbox",
+  "oneLine": "Daily life filmed like a movie, with black bars and a warm and teal grade.",
+  "recognize": {
+   "color": "Teal shadows, warm orange skin, black bars.",
+   "type": "Small wide-spaced sans such as Jost, plus film subtitles.",
+   "light": "Low sun or window light, soft contrast, light grain.",
+   "shape": "Very wide 2.39:1 frame, slow push-ins, shots of 1.5 to 4 seconds, plain cuts."
+  },
+  "sound": "Slow music, room sound, calm voice over.",
+  "usedWell": "Travel and day in the life videos.",
+  "gtm": "You drive to a buyer meeting while a subtitle gives the one lesson.",
+  "effort": {
+   "score": 3,
+   "why": "Filming several good shots takes longer than the edit."
+  },
+  "prompt": "Cinematic travel vlog shot, bearded man in a red beanie beside a mountain road, 2.39:1 frame with black bars, teal shadows and warm skin, soft evening light, slow handheld push-in, shallow focus, light film grain, small white widely spaced title in the center.",
+  "recipe": "DaVinci Resolve: 24 fps, 2.39:1 output blanking, shadows toward #0B5A66, highlights toward #FF9A4A, grain low. Hold shots 2 to 4 seconds.",
+  "watchOut": "Bars and a heavy teal grade over dull shots.",
+  "related": [
+   "archive-pan-zoom"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/video/cinematic-vlog-letterbox-made.mp4",
+    "kind": "made",
+    "title": "Cinematic vlog with letterbox clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/cinematic-vlog-letterbox.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A simulation from three stills: black bars slide in, slow push and pan, teal and warm grade, spaced title and a film subtitle.",
+    "uses": [
+     {
+      "file": "images/video/cinematic-vlog-letterbox-1.jpg",
+      "title": "Long road into the mountains (Unsplash)",
+      "author": "Bruno Bergher bbergher",
+      "date": "2016-10-31",
+      "source": "https://commons.wikimedia.org/wiki/File:Long_road_into_the_mountains_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     },
+     {
+      "file": "images/video/cinematic-vlog-letterbox-2.jpg",
+      "title": "Bearded man by the road (Unsplash)",
+      "author": "Mika Matin mikamatin",
+      "date": "2016-10-31",
+      "source": "https://commons.wikimedia.org/wiki/File:Bearded_man_by_the_road_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     },
+     {
+      "file": "images/video/vlog-drive-1.jpg",
+      "title": "Bearded man driving a car (Unsplash)",
+      "author": "Abdiel Ibarra aibaye",
+      "date": "2017-05-01",
+      "source": "https://commons.wikimedia.org/wiki/File:Bearded_man_driving_a_car_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photos: Long road into the mountains (Unsplash), Bruno Bergher bbergher, CC0; Bearded man by the road (Unsplash), Mika Matin mikamatin, CC0; Bearded man driving a car (Unsplash), Abdiel Ibarra aibaye, CC0"
+   }
+  ]
+ },
+ {
+  "id": "archive-pan-zoom",
+  "group": "video",
+  "family": "Footage looks",
+  "name": "Archive documentary pan and zoom",
+  "oneLine": "Old photos brought to life with a slow camera move, known as the Ken Burns effect.",
+  "recognize": {
+   "color": "Warm gray and sepia, cream captions #F3E6CC.",
+   "type": "Italic book serif such as Libre Caslon.",
+   "light": "Faded print light, dust and grain.",
+   "shape": "One slow move per photo toward a detail, 3 to 6 seconds each, long dissolves."
+  },
+  "sound": "Calm narrator, solo piano or fiddle.",
+  "usedWell": "Ken Burns films such as The Civil War.",
+  "gtm": "A 1900s telephone exchange opens your post on how cold calling began.",
+  "effort": {
+   "score": 2,
+   "why": "Free archive photos and one zoom each."
+  },
+  "prompt": "Black and white archive photograph of telephone operators at a switchboard, early 1900s, warm sepia tint, dust specks and fine scratches, very slow zoom toward one worker, soft dissolve to the next photo, small cream italic serif caption at lower left, documentary mood.",
+  "recipe": "CapCut: photo 5 seconds, scale keyframes 110 to 150%, grayscale, light sepia, 0.6 second dissolve. Photos from the Library of Congress.",
+  "watchOut": "Zooming fast, or moving toward nothing important.",
+  "related": [
+   "cinematic-vlog-letterbox"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/video/archive-pan-zoom-made.mp4",
+    "kind": "made",
+    "title": "Archive documentary pan and zoom clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/archive-pan-zoom.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "Three real public domain photos with slow zooms toward people, dissolves, sepia tint, dust and serif captions.",
+    "uses": [
+     {
+      "file": "images/video/archive-pan-zoom-1.jpg",
+      "title": "4 women at tel. (i.e., telephone) switchboard LOC matpc.08799",
+      "author": "Matson Collection",
+      "date": "between 1898 and 1946 date QS:P,+1500-00",
+      "source": "https://commons.wikimedia.org/wiki/File:4_women_at_tel._(i.e.,_telephone)_switchboard_LOC_matpc.08799.jpg",
+      "license": "Public domain",
+      "licenseUrl": ""
+     },
+     {
+      "file": "images/video/archive-pan-zoom-2.jpg",
+      "title": "Frankfurter stand LOC det.4a13502",
+      "author": "Detroit Publishing Company",
+      "date": "circa 1906 date QS:P,+1906-00-00T00:00:0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frankfurter_stand_LOC_det.4a13502.jpg",
+      "license": "Public domain",
+      "licenseUrl": ""
+     },
+     {
+      "file": "images/video/archive-cab-1.jpg",
+      "title": "Cab strike, New York LCCN2014688729 (cropped)",
+      "author": "Bain News Service, publisher",
+      "date": "1900",
+      "source": "https://commons.wikimedia.org/wiki/File:Cab_strike,_New_York_LCCN2014688729_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": ""
+     }
+    ],
+    "credit": "Photos: 4 women at tel. (i.e., telephone) switchboard LOC matpc.08799, Matson Collection, Public domain; Frankfurter stand LOC det.4a13502, Detroit Publishing Company, Public domain; Cab strike, New York LCCN2014688729 (cropped), Bain News Service, publisher, Public domain"
+   }
+  ]
+ },
+ {
+  "id": "stop-motion-video",
+  "group": "video",
+  "family": "Drawn and built",
+  "name": "Stop motion",
+  "oneLine": "Real objects moved a little between photos so they seem to walk on their own.",
+  "recognize": {
+   "color": "Real material colors, here #F25C3B, #F7C63C and #2F8F83 paper on wood.",
+   "type": "Hand cut or handwritten letters.",
+   "light": "Fixed lamp, small flicker, real shadows.",
+   "shape": "8 to 12 poses a second, visible jumps, locked camera."
+  },
+  "sound": "Paper taps and clicks, light ukulele or percussion.",
+  "usedWell": "Aardman films such as Wallace and Gromit; small product clips.",
+  "gtm": "Paper notes hop across your desk and spell SIGNAL.",
+  "effort": {
+   "score": 4,
+   "why": "Each second needs about ten photos."
+  },
+  "prompt": "Stop motion top view of a wooden desk, coffee cup sliding by itself, orange, yellow and teal paper squares hopping in and spelling a word, handmade cut edges, real shadows, slight light flicker, ten poses per second, small position jumps, locked camera.",
+  "recipe": "Phone on a tripod, locked exposure, Stop Motion Studio at 10 fps, move objects 1 cm per photo.",
+  "watchOut": "Automatic exposure and a bumped camera.",
+  "related": [
+   "object-turntable"
+  ],
+  "links": [
+   {
+    "label": "Aardman",
+    "url": "https://www.aardman.com"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/stop-motion-video-made.mp4",
+    "kind": "made",
+    "title": "Stop motion clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/stop-motion-video.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A simulation at 10 poses a second: a cup cut from a desk photo slides and drawn paper notes hop in with jitter and flicker.",
+    "uses": [
+     {
+      "file": "images/video/stop-motion-video-1.jpg",
+      "title": "Laptop and coffee on a desk",
+      "author": "Lauren Mancke",
+      "date": "2016-01-27",
+      "source": "https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photos: Laptop and coffee on a desk, Lauren Mancke, CC0"
+   }
+  ]
+ },
+ {
+  "id": "vhs-look",
+  "group": "video",
+  "family": "Damaged screen looks",
+  "name": "VHS tape look",
+  "oneLine": "Home video from the 1980s and 1990s, soft and smeared with tape damage.",
+  "recognize": {
+   "color": "Bleeding reds and cyans, lifted purple blacks.",
+   "type": "White blocky VCR letters such as VT323.",
+   "light": "Soft low detail, scan lines, noise.",
+   "shape": "Rolling noise band, bent bottom edge, handheld zooms."
+  },
+  "sound": "Tape hiss, muffled synth.",
+  "usedWell": "Nostalgic intros and music videos.",
+  "gtm": "A joke clip: how sales outreach looked in 1994.",
+  "effort": {
+   "score": 1,
+   "why": "One preset does most of it."
+  },
+  "prompt": "1990s home video of a teal vintage car parked by a red brick building, soft low resolution, color bleeding to the right, purple blacks, scan lines, white tracking noise rolling through frame, bent bottom edge, blocky white PLAY text, slow handheld zoom.",
+  "recipe": "CapCut VHS effect, or in Resolve shrink to 480p, blur color 9 px, shift it 20 px right, add noise. VT323 text.",
+  "watchOut": "Clean sharp text on top of damaged footage.",
+  "related": [
+   "glitch-look"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/video/vhs-look-made.mp4",
+    "kind": "made",
+    "title": "VHS tape look clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/vhs-look.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A simulation from a still: smeared color, scan lines, a rolling noise band, bent lower edge and VCR text.",
+    "uses": [
+     {
+      "file": "images/video/vhs-look-1.jpg",
+      "title": "Cyan car on street in autumn (Unsplash)",
+      "author": "paul presnail paulpresnail",
+      "date": "2017-05-18",
+      "source": "https://commons.wikimedia.org/wiki/File:Cyan_car_on_street_in_autumn_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photos: Cyan car on street in autumn (Unsplash), paul presnail paulpresnail, CC0"
+   }
+  ]
+ },
+ {
+  "id": "glitch-look",
+  "group": "video",
+  "family": "Damaged screen looks",
+  "name": "Digital glitch",
+  "oneLine": "The picture breaks into shifted slices and split colors for a few frames.",
+  "recognize": {
+   "color": "Black and white base, #00F0FF, #FF0055, #F6FF00.",
+   "type": "Heavy sans such as Archivo Black, split into red, green and blue.",
+   "light": "Hard contrast, screen lines.",
+   "shape": "Bursts of 0.2 to 0.5 second, sideways slices, blocks, then calm."
+  },
+  "sound": "Digital stutter, buzz, sudden silence.",
+  "usedWell": "Tech intros and transitions.",
+  "gtm": "NOISE breaks and turns into SIGNAL over your face.",
+  "effort": {
+   "score": 2,
+   "why": "Presets are quick; timing takes care."
+  },
+  "prompt": "High contrast black and white portrait of a woman, digital glitch burst, horizontal slices shifted sideways, red green blue channel split, small cyan, magenta and yellow blocks, huge white sans word across the lower third, thin scan lines, sudden break then a calm frame.",
+  "recipe": "CapCut glitch for 6 to 10 frames on a cut, or three copies in screen mode, each one channel, moved 20 px.",
+  "watchOut": "Constant glitching that hides the message.",
+  "related": [
+   "vhs-look"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/video/glitch-look-made.mp4",
+    "kind": "made",
+    "title": "Digital glitch clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/glitch-look.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A simulation from a still: short bursts of slices, color split and blocks turn NOISE into SIGNAL.",
+    "uses": [
+     {
+      "file": "images/video/glitch-look-1.jpg",
+      "title": "Brunette woman portrait (Unsplash)",
+      "author": "Christopher Campbell chrisjoelcampbell",
+      "date": "2015-10-21",
+      "source": "https://commons.wikimedia.org/wiki/File:Brunette_woman_portrait_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photos: Brunette woman portrait (Unsplash), Christopher Campbell chrisjoelcampbell, CC0"
+   }
+  ]
+ },
+ {
+  "id": "animated-route-line",
+  "group": "video",
+  "family": "Screen and data",
+  "name": "Animated route line",
+  "oneLine": "A line travels across a map and stops at each step of a journey.",
+  "recognize": {
+   "color": "Cream #FBF8F1, red line #F0452E, navy labels.",
+   "type": "Bold friendly sans such as DM Sans.",
+   "light": "Flat, no shading.",
+   "shape": "Camera follows the line tip, pins pop at stops, then pulls out."
+  },
+  "sound": "Soft whoosh, a tap per pin.",
+  "usedWell": "Travel videos and Indiana Jones style map scenes.",
+  "gtm": "The route runs from Signal to First reply to Meeting.",
+  "effort": {
+   "score": 2,
+   "why": "One path and one camera move."
+  },
+  "prompt": "Flat abstract city map, cream streets and pale blocks, light blue river, thick red route line drawing itself along the streets, camera following the tip, navy pins with white labels popping up at each stop, then a smooth pull out to the full route.",
+  "recipe": "After Effects trim paths, or HTML canvas with setLineDash. Line 12 px, white edge 20 px, 3 seconds with easing.",
+  "watchOut": "Copying a real map service or adding too many stops.",
+  "related": [
+   "minimal-mono-motion"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/video/animated-route-line-made.mp4",
+    "kind": "made",
+    "title": "Animated route line clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/animated-route-line.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A red line draws across an invented map, the camera follows, labels pop and the view pulls out."
+   }
+  ]
+ },
+ {
+  "id": "minimal-mono-motion",
+  "group": "video",
+  "family": "Type in motion",
+  "name": "Minimal black and white motion",
+  "oneLine": "A few plain shapes move with perfect timing in only black and white.",
+  "recognize": {
+   "color": "Pure #000000 and #FFFFFF.",
+   "type": "One line in a clean sans such as Inter.",
+   "light": "None, fully flat.",
+   "shape": "One dot becomes many, wide empty space, eased moves, full screen invert."
+  },
+  "sound": "One soft tick per move, near silence.",
+  "usedWell": "Product teasers and title cards.",
+  "gtm": "Many dots, one grows: that is the signal.",
+  "effort": {
+   "score": 3,
+   "why": "Simple shapes, but timing must be exact."
+  },
+  "prompt": "Minimal black and white motion graphic, one solid black circle on a white screen, it splits into an even grid of small dots, one dot grows, then expands until the screen turns black, a single white sans line appears, flat, precise eased movement, wide empty space.",
+  "recipe": "Figma Smart Animate or Jitter, 600 ms ease in and out, one move at a time, Inter Medium.",
+  "watchOut": "Adding extra shapes because it feels empty.",
+  "related": [
+   "animated-route-line"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/video/minimal-mono-motion-made.mp4",
+    "kind": "made",
+    "title": "Minimal black and white motion clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/minimal-mono-motion.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A dot drops, splits into a grid, one grows and the screen inverts to one short line."
+   }
+  ]
+ },
+ {
+  "id": "interface-overlay",
+  "group": "video",
+  "family": "Footage looks",
+  "name": "Interface overlay on footage",
+  "oneLine": "Tracking boxes and labels sit on real footage as if software is reading it.",
+  "recognize": {
+   "color": "Dark dull footage, mint #7CFFB2, amber #FFB020 for the find.",
+   "type": "Monospace such as JetBrains Mono.",
+   "light": "Footage dimmed about 40%, crisp glowing lines.",
+   "shape": "Corner brackets follow people, one lead line to a panel, slow zoom."
+  },
+  "sound": "Quiet beeps, low hum.",
+  "usedWell": "Technology films and product teasers.",
+  "gtm": "Software scans a crowd and marks one company with a first sales job.",
+  "effort": {
+   "score": 4,
+   "why": "Labels must follow the footage."
+  },
+  "prompt": "Dimmed city crosswalk footage with many walking people, thin mint green corner brackets tracking several of them, small numbered tags, one bracket turns amber with a lead line to a dark panel, monospace labels, slow zoom in, faint scan line, clean technical look.",
+  "recipe": "DaVinci Resolve Fusion planar tracker, 3 px brackets, one amber highlight. Keep labels few.",
+  "watchOut": "Fake data everywhere, or labeling real people as targets.",
+  "related": [
+   "cinematic-vlog-letterbox"
+  ],
+  "links": [],
+  "examples": [
+   {
+    "file": "images/video/interface-overlay-made.mp4",
+    "kind": "made",
+    "title": "Interface overlay on footage clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/interface-overlay.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A simulation from a still: brackets follow people during a zoom and one turns amber with a label panel.",
+    "uses": [
+     {
+      "file": "images/video/interface-overlay-1.jpg",
+      "title": "Crosswalk in Sapporo (Unsplash)",
+      "author": "JJ Ying jjying",
+      "date": "2017-02-28",
+      "source": "https://commons.wikimedia.org/wiki/File:Crosswalk_in_Sapporo_(Unsplash).jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ],
+    "credit": "Photos: Crosswalk in Sapporo (Unsplash), JJ Ying jjying, CC0"
+   }
+  ]
+ },
+ {
+  "id": "object-turntable",
+  "group": "video",
+  "family": "Drawn and built",
+  "name": "3D object turntable",
+  "oneLine": "One 3D object turns slowly on a plain backdrop so you see every side.",
+  "recognize": {
+   "color": "Orange #EE5A32 on peach.",
+   "type": "Short bold sans such as Syne.",
+   "light": "Soft key from upper left, highlight sliding over the surface, floor shadow.",
+   "shape": "Object centered, one even turn in 5 seconds, seamless loop."
+  },
+  "sound": "Soft pad, no speech.",
+  "usedWell": "Product pages and 3D portfolios.",
+  "gtm": "Your podcast mug turns while the offer appears beside it.",
+  "effort": {
+   "score": 3,
+   "why": "Modeling once is work; later turns are quick."
+  },
+  "prompt": "Single glossy orange ceramic mug with a cream label patch, centered on a seamless peach studio backdrop, slow full 360 degree turntable rotation, soft key light from upper left, small highlight sliding across the surface, soft floor shadow, fixed camera slightly above, seamless loop.",
+  "recipe": "Blender: rotate 360 degrees over 120 frames, linear keys, area light upper left, peach plane, Eevee.",
+  "watchOut": "Uneven speed or a jump at the loop.",
+  "related": [
+   "stop-motion-video"
+  ],
+  "links": [
+   {
+    "label": "Blender",
+    "url": "https://www.blender.org"
+   }
+  ],
+  "examples": [
+   {
+    "file": "images/video/object-turntable-made.mp4",
+    "kind": "made",
+    "title": "3D object turntable clip",
+    "author": "Style library",
+    "date": "2026",
+    "source": "renders/video/object-turntable.html",
+    "license": "Made for this library",
+    "licenseUrl": "",
+    "shows": "A shaded mug built from plain JavaScript faces makes one full turn, with a moving highlight and soft shadow."
+   }
+  ]
+ }
+]
