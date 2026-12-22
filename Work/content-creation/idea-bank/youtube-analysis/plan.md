@@ -204,7 +204,7 @@ Views show that a title pulled people in, not that the information is good. So v
 - the 15 closest under the same topic
 - the 5 closest under each of the 3 nearest linked topics
 
-The limit stays 45 however big the bank gets. I tried it on the 37 known matches between different videos in the bank:
+The limit stays 45 however big the bank gets. I tried it on the 37 known matches between different videos in the bank ([search-test.py](search-test.py)):
 
 | Search | Found | Groups read per point |
 |---|---|---|
