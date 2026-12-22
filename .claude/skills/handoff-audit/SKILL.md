@@ -84,6 +84,7 @@ Fix, run `scripts/pre-audit-check.sh`, independent reviewer agent over every fix
 7. **Old bugs.** An auditor never makes a duplicate finding or new ID for a logged bug. If a fixed bug has returned, it adds evidence to the existing entry and reports a failed fix as a process fault. Claude records it.
 8. **Verification.** A changed file is not a verified fix. Mark fixed verified only after an independent checker inspected the implementation and its evidence. The bug log keeps original defect, exact correction, location, verification method, result and status history. Pre-audit check output is supporting evidence, not an audit certificate.
 9. **Mechanics.** How to drive the ChatGPT browser tab: `Work/meta/chatgpt/talk-to-chatgpt.md`. The expected Sources list: `Work/meta/chatgpt/sources-expected.md`. The live Instructions text: `Work/meta/chatgpt/project-instructions.md`. Every audit reply must open with repository, branch and commit SHA.
+10. **Logs.** Log every ChatGPT conversation in `Work/meta/chatgpt/logs/` with `scripts/save-chatgpt-chat.sh`, in the same pull request. Handoff section 8 links the log.
 
 ## Lessons from the template test (Dec 20, 11 real handoffs)
 - A coordinator chat that spans many items gives a thin handoff once items have their own files. Keep it as an index of items and cross-item rules.
