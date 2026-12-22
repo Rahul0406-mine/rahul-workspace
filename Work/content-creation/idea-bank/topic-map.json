@@ -4,19 +4,65 @@
    "title": "I Tried sending 62,000 Cold Emails in a week (raw results)",
    "speaker": "Jayden Leilua",
    "file": "Work/condensed/cold-email-62000-in-a-week.md",
-   "link": "https://www.youtube.com/watch?v=xmaYkKmE0aM"
+   "link": "https://www.youtube.com/watch?v=xmaYkKmE0aM",
+   "interests": {
+    "His cold email service": {
+     "kind": "own-offer",
+     "seen_in": "xmaYkKmE0aM",
+     "where": "Side topics, line 89"
+    },
+    "Outbound Room community": {
+     "kind": "own-offer",
+     "seen_in": "xmaYkKmE0aM",
+     "where": "Side topics, line 90"
+    },
+    "Peeker AI": {
+     "kind": "partner",
+     "seen_in": "xmaYkKmE0aM",
+     "where": "Step 1: sending infrastructure, line 33"
+    }
+   }
   },
   "xLgUmmygR2I": {
    "title": "How To Send 1,000 Cold Emails/day So You Never Have to Cold Call Again",
    "speaker": "Jayden Leilua",
    "file": "Work/condensed/cold-email-1000-a-day.md",
-   "link": "https://www.youtube.com/watch?v=xLgUmmygR2I"
+   "link": "https://www.youtube.com/watch?v=xLgUmmygR2I",
+   "interests": {
+    "His cold email service": {
+     "kind": "own-offer",
+     "seen_in": "xLgUmmygR2I",
+     "where": "Side topics, line 70"
+    },
+    "Outbound Room community": {
+     "kind": "own-offer",
+     "seen_in": "xLgUmmygR2I",
+     "where": "Side topics, line 71"
+    },
+    "Peeker AI": {
+     "kind": "partner",
+     "seen_in": "xmaYkKmE0aM",
+     "where": "Step 1: sending infrastructure, line 33"
+    }
+   }
   },
   "t2G1N1pS_dY": {
    "title": "How To Write Copy So Good it Feels Illegal (with claude code)",
    "speaker": "Jayden Leilua",
    "file": "Work/condensed/cold-email-copy-with-claude.md",
-   "link": "https://www.youtube.com/watch?v=t2G1N1pS_dY"
+   "link": "https://www.youtube.com/watch?v=t2G1N1pS_dY",
+   "interests": {
+    "His cold email service": {
+     "kind": "own-offer",
+     "seen_in": "t2G1N1pS_dY",
+     "where": "Side topics, line 54"
+    },
+    "Outbound Room community": {
+     "kind": "own-offer",
+     "seen_in": "t2G1N1pS_dY",
+     "where": "Side topics, line 55"
+    }
+   }
   }
  },
  "topics": {
@@ -28,6 +74,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "His cold email service",
      "text": "Main claim: cold email is not dead; he calls it one of the best client sources in 2026. [16:03, 16:28]",
      "quote": "Main claim: cold email is not dead; he calls it one of the best client sources in 2026. [16:03, 16:28]",
      "where": "Position and results, line 11",
@@ -36,10 +84,26 @@
    ],
    "related": {
     "cold email results": [
-     "xmaYkKmE0aM"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "supports",
+      "from": "cold email results",
+      "to": "is cold email dead",
+      "reason": "He uses the week's booked calls as proof that cold email is not dead.",
+      "quote": "Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44]",
+      "where": "Position and results, line 12"
+     }
     ],
     "cold email versus cold calling and ads": [
-     "xmaYkKmE0aM"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "supports",
+      "from": "cold email versus cold calling and ads",
+      "to": "is cold email dead",
+      "reason": "Lower cost per customer than ads is one of his reasons that it still works.",
+      "quote": "Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22]",
+      "where": "Position and results, line 18"
+     }
     ]
    },
    "sources": [
@@ -54,6 +118,7 @@
    "items": [
     {
      "type": "example",
+     "interest": "His cold email service",
      "text": "Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44]",
      "quote": "Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44]",
      "where": "Position and results, line 12",
@@ -61,6 +126,7 @@
     },
     {
      "type": "example",
+     "interest": "His cold email service",
      "text": "Of those calls, about 55 showed up. [15:50]",
      "quote": "Of those calls, about 55 showed up. [15:50]",
      "where": "Position and results, line 13",
@@ -68,6 +134,7 @@
     },
     {
      "type": "example",
+     "interest": "His cold email service",
      "text": "About 11 proposals went out that week. [15:50]",
      "quote": "About 11 proposals went out that week. [15:50]",
      "where": "Position and results, line 14",
@@ -75,6 +142,8 @@
     },
     {
      "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
      "text": "He says parts of the results dashboard, which he built with Claude, are not accurate. [15:46]",
      "quote": "He says parts of the results dashboard, which he built with Claude, are not accurate. [15:46]",
      "where": "Position and results, line 15",
@@ -82,6 +151,8 @@
     },
     {
      "type": "claim",
+     "kind": "prediction",
+     "interest": "His cold email service",
      "text": "His projection: a 10 percent close rate on 62 calls is five to six deals, stated as per month. [16:10]",
      "quote": "His projection: a 10 percent close rate on 62 calls is five to six deals, stated as per month. [16:10]",
      "where": "Position and results, line 16",
@@ -89,6 +160,8 @@
     },
     {
      "type": "claim",
+     "kind": "result",
+     "interest": "His cold email service",
      "text": "Credential: over 2 million emails sent and thousands of sales calls booked. [00:40]",
      "quote": "Credential: over 2 million emails sent and thousands of sales calls booked. [00:40]",
      "where": "Position, line 13",
@@ -96,6 +169,8 @@
     },
     {
      "type": "claim",
+     "kind": "result",
+     "interest": "His cold email service",
      "text": "Credential: over a million cold emails sent; later in the video he says millions. [00:00, 11:39]",
      "quote": "Credential: over a million cold emails sent; later in the video he says millions. [00:00, 11:39]",
      "where": "Position, line 12",
@@ -103,20 +178,76 @@
     }
    ],
    "related": {
-    "is cold email dead": [
-     "xmaYkKmE0aM"
-    ],
     "cold email versus cold calling and ads": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "unknown",
+      "from": "cold email versus cold calling and ads",
+      "to": "cold email results",
+      "reason": null,
+      "quote": null,
+      "where": null
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "unknown",
+      "from": "cold email versus cold calling and ads",
+      "to": "cold email results",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ],
     "offer testing": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "cold email results",
+      "to": "offer testing",
+      "reason": "The reply rate decides which offers go to the next round.",
+      "quote": "Test: 1,000 emails a day per offer; the three or four with the highest reply rate go to the next phase, until one wins. [09:29, 09:38]",
+      "where": "Step 3: offer, line 65"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "cold email results",
+      "to": "offer testing",
+      "reason": "The offer that performs better stays and meets the next one.",
+      "quote": "Keep the winner and test it against a new offer until one clearly wins. [11:33]",
+      "where": "Step 4: offer, line 61"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "unknown",
+      "from": "cold email results",
+      "to": "offer testing",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "is cold email dead": [
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "supports",
+      "from": "cold email results",
+      "to": "is cold email dead",
+      "reason": "He uses the week's booked calls as proof that cold email is not dead.",
+      "quote": "Result: 62,000 emails gave about 300 interested replies and 62 discovery calls booked. [15:36, 15:44]",
+      "where": "Position and results, line 12"
+     }
     ],
     "reply handling": [
-     "xmaYkKmE0aM"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "reply handling",
+      "to": "cold email results",
+      "reason": "He says a fast reply raises the share of calls booked.",
+      "quote": "Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58]",
+      "where": "Step 5: replies, line 85"
+     }
     ]
    },
    "sources": [
@@ -131,6 +262,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "His cold email service",
      "text": "Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22]",
      "quote": "Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22]",
      "where": "Position and results, line 18",
@@ -138,6 +271,8 @@
     },
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "His cold email service",
      "text": "Main claim: automated cold email brings calls to you, so cold calling in 2026 wastes hours. [00:00, 00:08]",
      "quote": "Main claim: automated cold email brings calls to you, so cold calling in 2026 wastes hours. [00:00, 00:08]",
      "where": "Position, line 11",
@@ -145,12 +280,36 @@
     }
    ],
    "related": {
-    "is cold email dead": [
-     "xmaYkKmE0aM"
-    ],
     "cold email results": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "unknown",
+      "from": "cold email versus cold calling and ads",
+      "to": "cold email results",
+      "reason": null,
+      "quote": null,
+      "where": null
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "unknown",
+      "from": "cold email versus cold calling and ads",
+      "to": "cold email results",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "is cold email dead": [
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "supports",
+      "from": "cold email versus cold calling and ads",
+      "to": "is cold email dead",
+      "reason": "Lower cost per customer than ads is one of his reasons that it still works.",
+      "quote": "Cost view: lowest cost per customer, better than ads; saves the time of cold calling. No figures given. [16:22]",
+      "where": "Position and results, line 18"
+     }
     ]
    },
    "sources": [
@@ -166,6 +325,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: the first offer is unlikely to win, so test several. [09:20]",
      "quote": "Rule: the first offer is unlikely to win, so test several. [09:20]",
      "where": "Step 3: offer, line 64",
@@ -173,6 +334,8 @@
     },
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "Test: 1,000 emails a day per offer; the three or four with the highest reply rate go to the next phase, until one wins. [09:29, 09:38]",
      "quote": "Test: 1,000 emails a day per offer; the three or four with the highest reply rate go to the next phase, until one wins. [09:29, 09:38]",
      "where": "Step 3: offer, line 65",
@@ -180,6 +343,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: only the market decides which script is good; test scripts, and test the pains too. [13:31, 13:40]",
      "quote": "Rule: only the market decides which script is good; test scripts, and test the pains too. [13:31, 13:40]",
      "where": "Step 4: copy, line 79",
@@ -187,6 +352,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: let the market choose; run at least two offers side by side. [11:00, 11:12]",
      "quote": "Rule: let the market choose; run at least two offers side by side. [11:00, 11:12]",
      "where": "Step 4: offer, line 59",
@@ -194,6 +361,8 @@
     },
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "Test: 500 emails a day per offer for two days, because an offer needs at least 1,000 sends to be judged. [11:12, 11:16]",
      "quote": "Test: 500 emails a day per offer for two days, because an offer needs at least 1,000 sends to be judged. [11:12, 11:16]",
      "where": "Step 4: offer, line 60",
@@ -201,6 +370,8 @@
     },
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "Keep the winner and test it against a new offer until one clearly wins. [11:33]",
      "quote": "Keep the winner and test it against a new offer until one clearly wins. [11:33]",
      "where": "Step 4: offer, line 61",
@@ -208,6 +379,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: write several versions, because nobody knows in advance what works and the market has grown sophisticated. [10:28, 10:35]",
      "quote": "Rule: write several versions, because nobody knows in advance what works and the market has grown sophisticated. [10:28, 10:35]",
      "where": "Step 4: write the copy, line 41",
@@ -216,19 +389,91 @@
    ],
    "related": {
     "cold email results": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "cold email results",
+      "to": "offer testing",
+      "reason": "The reply rate decides which offers go to the next round.",
+      "quote": "Test: 1,000 emails a day per offer; the three or four with the highest reply rate go to the next phase, until one wins. [09:29, 09:38]",
+      "where": "Step 3: offer, line 65"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "cold email results",
+      "to": "offer testing",
+      "reason": "The offer that performs better stays and meets the next one.",
+      "quote": "Keep the winner and test it against a new offer until one clearly wins. [11:33]",
+      "where": "Step 4: offer, line 61"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "unknown",
+      "from": "cold email results",
+      "to": "offer testing",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ],
     "offer creation": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "step-before",
+      "from": "offer creation",
+      "to": "offer testing",
+      "reason": "The first offer rarely wins, so several are written and then tested.",
+      "quote": "Rule: the first offer is unlikely to win, so test several. [09:20]",
+      "where": "Step 3: offer, line 64"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "step-before",
+      "from": "offer creation",
+      "to": "offer testing",
+      "reason": "At least two offers are made, then run side by side.",
+      "quote": "Rule: let the market choose; run at least two offers side by side. [11:00, 11:12]",
+      "where": "Step 4: offer, line 59"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "unknown",
+      "from": "offer creation",
+      "to": "offer testing",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ],
     "cold email copy": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "offer testing",
+      "to": "cold email copy",
+      "reason": "Only market tests show which script is good.",
+      "quote": "Rule: only the market decides which script is good; test scripts, and test the pains too. [13:31, 13:40]",
+      "where": "Step 4: copy, line 79"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "unknown",
+      "from": "offer testing",
+      "to": "cold email copy",
+      "reason": null,
+      "quote": null,
+      "where": null
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "shapes",
+      "from": "offer testing",
+      "to": "cold email copy",
+      "reason": "Several versions are written because nobody knows which will work.",
+      "quote": "Rule: write several versions, because nobody knows in advance what works and the market has grown sophisticated. [10:28, 10:35]",
+      "where": "Step 4: write the copy, line 41"
+     }
     ]
    },
    "sources": [
@@ -245,6 +490,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17]",
      "quote": "Rule: answer within 3 to 5 minutes, qualify, then book the call. [14:11, 14:17]",
      "where": "Step 5: replies, line 82",
@@ -252,6 +499,8 @@
     },
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53]",
      "quote": "Framework ACA: acknowledge, give context, ask a question; repeat until the call is booked. [14:36, 14:53]",
      "where": "Step 5: replies, line 83",
@@ -259,6 +508,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41]",
      "quote": "Example: asked about cost, he acknowledges it, says it depends on volume, then asks a question. [14:41]",
      "where": "Step 5: replies, line 84",
@@ -266,6 +516,8 @@
     },
     {
      "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
      "text": "Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58]",
      "quote": "Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58]",
      "where": "Step 5: replies, line 85",
@@ -273,6 +525,8 @@
     },
     {
      "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
      "text": "Reason: a prospect who just replied is still in their inbox. [15:12]",
      "quote": "Reason: a prospect who just replied is still in their inbox. [15:12]",
      "where": "Step 5: replies, line 86",
@@ -281,7 +535,15 @@
    ],
    "related": {
     "cold email results": [
-     "xmaYkKmE0aM"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "reply handling",
+      "to": "cold email results",
+      "reason": "He says a fast reply raises the share of calls booked.",
+      "quote": "Claim: replying or calling within 1 to 5 minutes raises the booking rate by 80 percent. No source given. [14:58]",
+      "where": "Step 5: replies, line 85"
+     }
     ]
    },
    "sources": [
@@ -296,6 +558,7 @@
    "items": [
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Target: 62,000 emails in 5 days, about 12,400 a day [00:52]",
      "quote": "| Target | 62,000 emails in 5 days, about 12,400 a day | 00:52 |",
      "where": "Step 1: sending infrastructure, line 23",
@@ -303,6 +566,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Sends per inbox per day: 5 [00:59]",
      "quote": "| Sends per inbox per day | 5 | 00:59 |",
      "where": "Step 1: sending infrastructure, line 24",
@@ -310,6 +574,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Inboxes needed: about 2,480 [01:05]",
      "quote": "| Inboxes needed | about 2,480 | 01:05 |",
      "where": "Step 1: sending infrastructure, line 25",
@@ -317,6 +582,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Inboxes per domain: 99 Microsoft Azure accounts [01:08]",
      "quote": "| Inboxes per domain | 99 Microsoft Azure accounts | 01:08 |",
      "where": "Step 1: sending infrastructure, line 26",
@@ -324,6 +590,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Domains needed: about 26, giving about 12,900 sends a day [01:10]",
      "quote": "| Domains needed | about 26, giving about 12,900 sends a day | 01:10 |",
      "where": "Step 1: sending infrastructure, line 27",
@@ -331,6 +598,7 @@
     },
     {
      "type": "example",
+     "interest": "Peeker AI",
      "text": "Inbox price: about $2.80, $3.00 or $3.50 each, by plan [01:35]",
      "quote": "| Inbox price | about $2.80, $3.00 or $3.50 each, by plan | 01:35 |",
      "where": "Step 1: sending infrastructure, line 28",
@@ -338,6 +606,7 @@
     },
     {
      "type": "example",
+     "interest": "Peeker AI",
      "text": "Domain price: about $11.49 a year each [04:06]",
      "quote": "| Domain price | about $11.49 a year each | 04:06 |",
      "where": "Step 1: sending infrastructure, line 29",
@@ -345,6 +614,7 @@
     },
     {
      "type": "tool",
+     "interest": "Peeker AI",
      "text": "Tool: Peeker AI, sold as self-healing inboxes; shows inbox health and burned domains so they can be swapped. [01:10, 01:42, 05:04]",
      "quote": "Tool: Peeker AI, sold as self-healing inboxes; shows inbox health and burned domains so they can be swapped. [01:10, 01:42, 05:04]",
      "where": "Step 1: sending infrastructure, line 32",
@@ -352,6 +622,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "Peeker AI",
      "text": "Inboxes can be bought anywhere; Peeker AI is only his recommendation. [05:17]",
      "quote": "Inboxes can be bought anywhere; Peeker AI is only his recommendation. [05:17]",
      "where": "Step 1: sending infrastructure, line 34",
@@ -359,6 +631,7 @@
     },
     {
      "type": "tool",
+     "interest": "Peeker AI",
      "text": "Domains can be bought on Porkbun or inside Peeker AI; he prefers inside, because DNS and SPF are set up for you. [02:39, 02:50]",
      "quote": "Domains can be bought on Porkbun or inside Peeker AI; he prefers inside, because DNS and SPF are set up for you. [02:39, 02:50]",
      "where": "Step 1: sending infrastructure, line 35",
@@ -366,6 +639,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: without the right infrastructure, a good list and offer still land in spam. [00:52]",
      "quote": "Rule: without the right infrastructure, a good list and offer still land in spam. [00:52]",
      "where": "Step 1: sending infrastructure, line 17",
@@ -373,6 +648,7 @@
     },
     {
      "type": "tool",
+     "interest": "Peeker AI",
      "text": "Tool: Peeker AI for inboxes; it shows account health, so burned domains can be swapped. [01:00, 01:29, 01:38]",
      "quote": "Tool: Peeker AI for inboxes; it shows account health, so burned domains can be swapped. [01:00, 01:29, 01:38]",
      "where": "Step 1: sending infrastructure, line 18",
@@ -380,6 +656,8 @@
     },
     {
      "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
      "text": "Google inboxes: better deliverability; against: much more expensive [02:15]",
      "quote": "| Google inboxes | Better deliverability | Much more expensive | 02:15 |",
      "where": "Step 1: sending infrastructure, line 23",
@@ -387,6 +665,8 @@
     },
     {
      "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
      "text": "Microsoft inboxes: much cheaper; against: weaker deliverability, still good enough [02:25]",
      "quote": "| Microsoft inboxes | Much cheaper | Weaker deliverability, still good enough | 02:25 |",
      "where": "Step 1: sending infrastructure, line 24",
@@ -394,6 +674,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "On a tight budget he picks Microsoft Azure. [02:29]",
      "quote": "On a tight budget he picks Microsoft Azure. [02:29]",
      "where": "Step 1: sending infrastructure, line 27",
@@ -401,6 +683,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Setup for 1,000 a day: 3 domains with 99 Azure accounts each. [02:32, 02:40]",
      "quote": "Setup for 1,000 a day: 3 domains with 99 Azure accounts each. [02:32, 02:40]",
      "where": "Step 1: sending infrastructure, line 28",
@@ -408,6 +691,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "He gives the total as around 150 inboxes; 3 times 99 is 297, so his figures do not agree. [02:46, 02:51]",
      "quote": "He gives the total as around 150 inboxes; 3 times 99 is 297, so his figures do not agree. [02:46, 02:51]",
      "where": "Step 1: sending infrastructure, line 29",
@@ -416,16 +700,64 @@
    ],
    "related": {
     "cold email deliverability": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "Look-alike domains keep the main domain's reputation safe.",
+      "quote": "Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20]",
+      "where": "Step 1: sending infrastructure, line 38"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "Without the right infrastructure, emails land in spam.",
+      "quote": "Rule: without the right infrastructure, a good list and offer still land in spam. [00:52]",
+      "where": "Step 1: sending infrastructure, line 17"
+     }
     ],
     "email warm up": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "part-of",
+      "from": "email warm up",
+      "to": "sending infrastructure",
+      "reason": "He calls warm-up the most important part of infrastructure.",
+      "quote": "Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20]",
+      "where": "Step 1: sending infrastructure, line 40"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "step-before",
+      "from": "sending infrastructure",
+      "to": "email warm up",
+      "reason": "Inboxes are bought first and warmed next.",
+      "quote": "Order: infrastructure, warm-up, lead list, offer, launch. [14:23]",
+      "where": "Position, line 14"
+     }
     ],
     "ai assistants in outbound": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "sending infrastructure",
+      "reason": "Claude Code makes the list of look-alike domains.",
+      "quote": "Step: ask Claude Code for 26 professional look-alike domains of the main domain, in comma format, then bulk search them. [02:58, 03:21, 03:29]",
+      "where": "Step 1: sending infrastructure, line 36"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "sending infrastructure",
+      "reason": "Claude makes the look-alike domains.",
+      "quote": "Step: ask Claude for three look-alike domains of the main domain, then bulk search and buy them. [03:02, 03:50]",
+      "where": "Step 1: sending infrastructure, line 30"
+     }
     ]
    },
    "sources": [
@@ -442,6 +774,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17]",
      "quote": "Rule: an email that misses the primary inbox is worth nothing, so fix deliverability first. [01:17]",
      "where": "Step 1: sending infrastructure, line 31",
@@ -449,6 +783,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20]",
      "quote": "Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20]",
      "where": "Step 1: sending infrastructure, line 38",
@@ -456,6 +792,8 @@
     },
     {
      "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
      "text": "Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18]",
      "quote": "Objection he answers: 1,000 a day means spam. He agrees it does if set up wrong. [00:14, 00:18]",
      "where": "Position, line 12",
@@ -463,6 +801,8 @@
     },
     {
      "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
      "text": "Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41]",
      "quote": "Reason: prospects click the domain, and one that leads nowhere looks like spam; forward it to the real site. [03:26, 03:41]",
      "where": "Step 1: sending infrastructure, line 31",
@@ -471,12 +811,44 @@
    ],
    "related": {
     "sending infrastructure": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "Look-alike domains keep the main domain's reputation safe.",
+      "quote": "Forward the look-alike domains to the main domain, so clicks reach the real site and the main domain's reputation is protected. [04:20]",
+      "where": "Step 1: sending infrastructure, line 38"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "sending infrastructure",
+      "to": "cold email deliverability",
+      "reason": "Without the right infrastructure, emails land in spam.",
+      "quote": "Rule: without the right infrastructure, a good list and offer still land in spam. [00:52]",
+      "where": "Step 1: sending infrastructure, line 17"
+     }
     ],
     "email warm up": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "email warm up",
+      "to": "cold email deliverability",
+      "reason": "Two weeks of warm-up builds the domain's reputation.",
+      "quote": "Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20]",
+      "where": "Step 1: sending infrastructure, line 40"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "email warm up",
+      "to": "cold email deliverability",
+      "reason": "Skipping warm-up leads to spam.",
+      "quote": "Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47]",
+      "where": "Step 2: warm-up, line 34"
+     }
     ]
    },
    "sources": [
@@ -492,6 +864,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20]",
      "quote": "Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20]",
      "where": "Step 1: sending infrastructure, line 40",
@@ -499,6 +873,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47]",
      "quote": "Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47]",
      "where": "Step 2: warm-up, line 34",
@@ -507,16 +883,64 @@
    ],
    "related": {
     "sending infrastructure": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "part-of",
+      "from": "email warm up",
+      "to": "sending infrastructure",
+      "reason": "He calls warm-up the most important part of infrastructure.",
+      "quote": "Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20]",
+      "where": "Step 1: sending infrastructure, line 40"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "step-before",
+      "from": "sending infrastructure",
+      "to": "email warm up",
+      "reason": "Inboxes are bought first and warmed next.",
+      "quote": "Order: infrastructure, warm-up, lead list, offer, launch. [14:23]",
+      "where": "Position, line 14"
+     }
     ],
     "cold email deliverability": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "email warm up",
+      "to": "cold email deliverability",
+      "reason": "Two weeks of warm-up builds the domain's reputation.",
+      "quote": "Rule: warm the inboxes for 2 weeks to build domain reputation; he calls this the most important part of infrastructure. [05:20]",
+      "where": "Step 1: sending infrastructure, line 40"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "email warm up",
+      "to": "cold email deliverability",
+      "reason": "Skipping warm-up leads to spam.",
+      "quote": "Rule: warm every email account for 2 weeks; skipping it leads to spam. [04:45, 04:47]",
+      "where": "Step 2: warm-up, line 34"
+     }
     ],
     "email sequencers": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "unknown",
+      "from": "email warm up",
+      "to": "email sequencers",
+      "reason": null,
+      "quote": null,
+      "where": null
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "email sequencers",
+      "to": "email warm up",
+      "reason": "The sequencer warms the accounts.",
+      "quote": "A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03]",
+      "where": "Step 2: warm-up, line 35"
+     }
     ]
    },
    "sources": [
@@ -532,6 +956,7 @@
    "items": [
     {
      "type": "tool",
+     "interest": "unknown",
      "text": "Email sequencers: Email Bison for advanced users, Plus 5 for beginners; Smartlead and Instantly also named. [05:29, 05:35]",
      "quote": "Email sequencers: Email Bison for advanced users, Plus 5 for beginners; Smartlead and Instantly also named. [05:29, 05:35]",
      "where": "Step 1: sending infrastructure, line 41",
@@ -539,6 +964,8 @@
     },
     {
      "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
      "text": "A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03]",
      "quote": "A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03]",
      "where": "Step 2: warm-up, line 35",
@@ -546,6 +973,7 @@
     },
     {
      "type": "tool",
+     "interest": "unknown",
      "text": "Email Bison is for very high volume; Plus 5, Smartlead or Instantly for starting out. [04:26, 04:30]",
      "quote": "Email Bison is for very high volume; Plus 5, Smartlead or Instantly for starting out. [04:26, 04:30]",
      "where": "Step 2: warm-up, line 36",
@@ -553,6 +981,7 @@
     },
     {
      "type": "tool",
+     "interest": "unknown",
      "text": "He used Plus 5 before moving to Email Bison and recommends it. [04:33]",
      "quote": "He used Plus 5 before moving to Email Bison and recommends it. [04:33]",
      "where": "Step 2: warm-up, line 37",
@@ -560,6 +989,7 @@
     },
     {
      "type": "tool",
+     "interest": "unknown",
      "text": "Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11]",
      "quote": "Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11]",
      "where": "Step 5: launch, line 67",
@@ -568,11 +998,35 @@
    ],
    "related": {
     "email warm up": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "unknown",
+      "from": "email warm up",
+      "to": "email sequencers",
+      "reason": null,
+      "quote": null,
+      "where": null
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "email sequencers",
+      "to": "email warm up",
+      "reason": "The sequencer warms the accounts.",
+      "quote": "A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03]",
+      "where": "Step 2: warm-up, line 35"
+     }
     ],
     "personalization": [
-     "xLgUmmygR2I"
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "email sequencers",
+      "to": "personalization",
+      "reason": "The sequencer fills in fields such as first name for each prospect.",
+      "quote": "A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03]",
+      "where": "Step 2: warm-up, line 35"
+     }
     ]
    },
    "sources": [
@@ -588,6 +1042,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
      "text": "Old way: scraping Apollo by hand, where he says half the list is noise. [06:33]",
      "quote": "Old way: scraping Apollo by hand, where he says half the list is noise. [06:33]",
      "where": "Step 2: lead list, line 47",
@@ -595,6 +1051,7 @@
     },
     {
      "type": "tool",
+     "interest": "unknown",
      "text": "New way: Claude Code connected to Get Leads, which he describes as unlimited verified business contacts. [06:39, 06:43]",
      "quote": "New way: Claude Code connected to Get Leads, which he describes as unlimited verified business contacts. [06:39, 06:43]",
      "where": "Step 2: lead list, line 48",
@@ -602,6 +1059,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example prompt: 50,000 manufacturing leads, 5 campaigns of 10,000 by sub-industry, founders, owners and CEOs, 10 to 50 employees, United States. [07:10, 07:24, 07:30]",
      "quote": "Example prompt: 50,000 manufacturing leads, 5 campaigns of 10,000 by sub-industry, founders, owners and CEOs, 10 to 50 employees, United States. [07:10, 07:24, 07:30]",
      "where": "Step 2: lead list, line 50",
@@ -609,6 +1067,8 @@
     },
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
      "text": "He says Clay tables take hours by hand and do not matter for this. [07:40]",
      "quote": "He says Clay tables take hours by hand and do not matter for this. [07:40]",
      "where": "Step 2: lead list, line 51",
@@ -616,6 +1076,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Result: the scrape returned 80,000 leads. [08:01]",
      "quote": "Result: the scrape returned 80,000 leads. [08:01]",
      "where": "Step 2: lead list, line 52",
@@ -623,6 +1084,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: 1,000 a day over five sending days needs about 5,000 prospects a week. [07:06]",
      "quote": "Rule: 1,000 a day over five sending days needs about 5,000 prospects a week. [07:06]",
      "where": "Step 3: lead list, line 40",
@@ -630,6 +1093,7 @@
     },
     {
      "type": "tool",
+     "interest": "unknown",
      "text": "Tool: Get Leads, used through Claude or another assistant, with no cap on contacts. [05:46, 06:09]",
      "quote": "Tool: Get Leads, used through Claude or another assistant, with no cap on contacts. [05:46, 06:09]",
      "where": "Step 3: lead list, line 41",
@@ -637,6 +1101,8 @@
     },
     {
      "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
      "text": "He says over 30 percent of an Apollo list is noise, against about 97 percent accuracy with Claude and Get Leads. [06:32, 06:42]",
      "quote": "He says over 30 percent of an Apollo list is noise, against about 97 percent accuracy with Claude and Get Leads. [06:32, 06:42]",
      "where": "Step 3: lead list, line 42",
@@ -644,6 +1110,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example prompt: 5,000 United States staffing firms, 10 to 50 employees, over $300,000 yearly revenue, founder, owner, CEO or president. [07:22, 07:33]",
      "quote": "Example prompt: 5,000 United States staffing firms, 10 to 50 employees, over $300,000 yearly revenue, founder, owner, CEO or president. [07:22, 07:33]",
      "where": "Step 3: lead list, line 43",
@@ -651,15 +1118,47 @@
     }
    ],
    "related": {
-    "market segmentation": [
-     "xmaYkKmE0aM"
-    ],
     "ai assistants in outbound": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "list building",
+      "reason": "Claude Code runs the lead search through Get Leads.",
+      "quote": "New way: Claude Code connected to Get Leads, which he describes as unlimited verified business contacts. [06:39, 06:43]",
+      "where": "Step 2: lead list, line 48"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "list building",
+      "reason": "Get Leads is run through Claude or another assistant.",
+      "quote": "Tool: Get Leads, used through Claude or another assistant, with no cap on contacts. [05:46, 06:09]",
+      "where": "Step 3: lead list, line 41"
+     }
+    ],
+    "market segmentation": [
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "list building",
+      "reason": "The segments set how the lead search is split into campaigns.",
+      "quote": "Example prompt: 50,000 manufacturing leads, 5 campaigns of 10,000 by sub-industry, founders, owners and CEOs, 10 to 50 employees, United States. [07:10, 07:24, 07:30]",
+      "where": "Step 2: lead list, line 50"
+     }
     ],
     "personalization": [
-     "xLgUmmygR2I"
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "The data in the lead list decides which fields can be used.",
+      "quote": "These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37]",
+      "where": "Step 3: lead list, line 46"
+     }
     ]
    },
    "sources": [
@@ -675,6 +1174,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44]",
      "quote": "Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44]",
      "where": "Step 2: lead list, line 44",
@@ -682,6 +1183,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: split a market into segments, for example 50,000 leads as 10 segments of 5,000 or 5 of 10,000. [06:08]",
      "quote": "Rule: split a market into segments, for example 50,000 leads as 10 segments of 5,000 or 5 of 10,000. [06:08]",
      "where": "Step 2: lead list, line 45",
@@ -689,6 +1192,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example: manufacturing split into industrial and automotive manufacturing. [06:18]",
      "quote": "Example: manufacturing split into industrial and automotive manufacturing. [06:18]",
      "where": "Step 2: lead list, line 46",
@@ -697,13 +1201,37 @@
    ],
    "related": {
     "list building": [
-     "xmaYkKmE0aM"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "list building",
+      "reason": "The segments set how the lead search is split into campaigns.",
+      "quote": "Example prompt: 50,000 manufacturing leads, 5 campaigns of 10,000 by sub-industry, founders, owners and CEOs, 10 to 50 employees, United States. [07:10, 07:24, 07:30]",
+      "where": "Step 2: lead list, line 50"
+     }
     ],
     "pain research": [
-     "xmaYkKmE0aM"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "unknown",
+      "from": "market segmentation",
+      "to": "pain research",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ],
     "cold email copy": [
-     "xmaYkKmE0aM"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email copy",
+      "reason": "One message to everyone cannot name a specific pain; segments fix that.",
+      "quote": "Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44]",
+      "where": "Step 2: lead list, line 44"
+     }
     ]
    },
    "sources": [
@@ -718,6 +1246,7 @@
    "items": [
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Step: ask Claude Code for 26 professional look-alike domains of the main domain, in comma format, then bulk search them. [02:58, 03:21, 03:29]",
      "quote": "Step: ask Claude Code for 26 professional look-alike domains of the main domain, in comma format, then bulk search them. [02:58, 03:21, 03:29]",
      "where": "Step 1: sending infrastructure, line 36",
@@ -725,6 +1254,7 @@
     },
     {
      "type": "tool",
+     "interest": "Outbound Room community",
      "text": "Tool: his own cold email copy skill, holding his internal procedures. [11:05]",
      "quote": "Tool: his own cold email copy skill, holding his internal procedures. [11:05]",
      "where": "Step 4: copy, line 72",
@@ -732,6 +1262,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Step: ask Claude for three look-alike domains of the main domain, then bulk search and buy them. [03:02, 03:50]",
      "quote": "Step: ask Claude for three look-alike domains of the main domain, then bulk search and buy them. [03:02, 03:50]",
      "where": "Step 1: sending infrastructure, line 30",
@@ -739,6 +1270,7 @@
     },
     {
      "type": "tool",
+     "interest": "unknown",
      "text": "He dictates the prompt with Wispr Flow. [07:15]",
      "quote": "He dictates the prompt with Wispr Flow. [07:15]",
      "where": "Step 3: lead list, line 44",
@@ -746,6 +1278,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Claude objected, because his own saved procedure says trade subreddits are not buyers; he told it to go on for the video. [03:06, 03:17]",
      "quote": "Claude objected, because his own saved procedure says trade subreddits are not buyers; he told it to go on for the video. [03:06, 03:17]",
      "where": "Step 1: research the pain, line 23",
@@ -753,6 +1286,7 @@
     },
     {
      "type": "tool",
+     "interest": "Outbound Room community",
      "text": "Tool: his cold email copy skill, holding his procedures. [09:45]",
      "quote": "Tool: his cold email copy skill, holding his procedures. [09:45]",
      "where": "Step 4: write the copy, line 40",
@@ -761,21 +1295,93 @@
    ],
    "related": {
     "list building": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "list building",
+      "reason": "Claude Code runs the lead search through Get Leads.",
+      "quote": "New way: Claude Code connected to Get Leads, which he describes as unlimited verified business contacts. [06:39, 06:43]",
+      "where": "Step 2: lead list, line 48"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "list building",
+      "reason": "Get Leads is run through Claude or another assistant.",
+      "quote": "Tool: Get Leads, used through Claude or another assistant, with no cap on contacts. [05:46, 06:09]",
+      "where": "Step 3: lead list, line 41"
+     }
     ],
     "pain research": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "pain research",
+      "reason": "Claude turns the ideal customer into keywords, pains and subreddits.",
+      "quote": "| 1 | The ideal customer | Keywords, pain phrases, subreddits, lead magnet signal phrases | 08:31 |",
+      "where": "Step 3: offer, line 60"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "pain research",
+      "reason": "Claude turns the ideal customer into keywords, pains and subreddits.",
+      "quote": "| 1 | The ideal customer | Keywords, pain phrases, subreddits, lead magnet signal phrases | 09:19 |",
+      "where": "Step 4: offer, line 53"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "pain research",
+      "reason": "A prompt makes Claude do the pain research.",
+      "quote": "Method: Reddit demand mining, a prompt that makes Claude act as a business market strategist. [01:38, 02:02]",
+      "where": "Step 1: research the pain, line 18"
+     }
     ],
     "choosing an ai model for writing": [
-     "xmaYkKmE0aM",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "part-of",
+      "from": "choosing an ai model for writing",
+      "to": "ai assistants in outbound",
+      "reason": "Choosing the model is one step of working with Claude.",
+      "quote": "Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54]",
+      "where": "Step 4: copy, line 71"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "part-of",
+      "from": "choosing an ai model for writing",
+      "to": "ai assistants in outbound",
+      "reason": "Choosing among Claude's models is part of using it.",
+      "quote": "Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16]",
+      "where": "Step 4: write the copy, line 39"
+     }
     ],
     "sending infrastructure": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "sending infrastructure",
+      "reason": "Claude Code makes the list of look-alike domains.",
+      "quote": "Step: ask Claude Code for 26 professional look-alike domains of the main domain, in comma format, then bulk search them. [02:58, 03:21, 03:29]",
+      "where": "Step 1: sending infrastructure, line 36"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "sending infrastructure",
+      "reason": "Claude makes the look-alike domains.",
+      "quote": "Step: ask Claude for three look-alike domains of the main domain, then bulk search and buy them. [03:02, 03:50]",
+      "where": "Step 1: sending infrastructure, line 30"
+     }
     ]
    },
    "sources": [
@@ -792,6 +1398,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "Method: three-step Reddit demand mining, used when he does not know the market. [08:18]",
      "quote": "Method: three-step Reddit demand mining, used when he does not know the market. [08:18]",
      "where": "Step 3: offer, line 56",
@@ -799,6 +1407,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Step 1: give the ideal customer; get back keywords, pain phrases, subreddits, lead magnet signal phrases [08:31]",
      "quote": "| 1 | The ideal customer | Keywords, pain phrases, subreddits, lead magnet signal phrases | 08:31 |",
      "where": "Step 3: offer, line 60",
@@ -806,6 +1415,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Step 2: give step 1 data; get back pains with intensity 1 to 10, exact wording, a poke-the-bear question, email hooks [08:44]",
      "quote": "| 2 | Step 1 data | Pains with intensity 1 to 10, exact wording, a poke-the-bear question, email hooks | 08:44 |",
      "where": "Step 3: offer, line 61",
@@ -813,6 +1423,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example: five manufacturing pains came back; the top one was living off the same customers for 20 years, meaning dependence on referrals. [09:59, 10:05]",
      "quote": "Example: five manufacturing pains came back; the top one was living off the same customers for 20 years, meaning dependence on referrals. [09:59, 10:05]",
      "where": "Step 3: offer, line 66",
@@ -820,6 +1431,8 @@
     },
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "Method: the three-step Reddit demand mining prompts, which he says he lives by. [09:12]",
      "quote": "Method: the three-step Reddit demand mining prompts, which he says he lives by. [09:12]",
      "where": "Step 4: offer, line 49",
@@ -827,6 +1440,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Step 1: give the ideal customer; get back keywords, pain phrases, subreddits, lead magnet signal phrases [09:19]",
      "quote": "| 1 | The ideal customer | Keywords, pain phrases, subreddits, lead magnet signal phrases | 09:19 |",
      "where": "Step 4: offer, line 53",
@@ -834,6 +1448,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Step 2: give step 1 data; get back pains with intensity 1 to 10, exact wording, a poke-the-bear question, email hooks [09:40]",
      "quote": "| 2 | Step 1 data | Pains with intensity 1 to 10, exact wording, a poke-the-bear question, email hooks | 09:40 |",
      "where": "Step 4: offer, line 54",
@@ -841,6 +1456,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Before writing anything, understand what the prospect wants. [00:51]",
      "quote": "Before writing anything, understand what the prospect wants. [00:51]",
      "where": "Position, line 13",
@@ -848,6 +1465,8 @@
     },
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
      "text": "The process is the same for one niche or many. [01:30]",
      "quote": "The process is the same for one niche or many. [01:30]",
      "where": "Position, line 15",
@@ -855,6 +1474,8 @@
     },
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "Method: Reddit demand mining, a prompt that makes Claude act as a business market strategist. [01:38, 02:02]",
      "quote": "Method: Reddit demand mining, a prompt that makes Claude act as a business market strategist. [01:38, 02:02]",
      "where": "Step 1: research the pain, line 18",
@@ -862,6 +1483,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "It searches Reddit and Hacker News for demand signals. [02:11]",
      "quote": "It searches Reddit and Hacker News for demand signals. [02:11]",
      "where": "Step 1: research the pain, line 20",
@@ -869,6 +1491,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Output: keywords, pain phrases, subreddits and lead magnet signal phrases. [02:15]",
      "quote": "Output: keywords, pain phrases, subreddits and lead magnet signal phrases. [02:15]",
      "where": "Step 1: research the pain, line 21",
@@ -876,6 +1499,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Pains found: losing jobs to the cheapest bid, and customers unable to reach whoever installed the unit. [04:51, 05:00]",
      "quote": "Pains found: losing jobs to the cheapest bid, and customers unable to reach whoever installed the unit. [04:51, 05:00]",
      "where": "Step 1: research the pain, line 24",
@@ -883,6 +1507,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example: six pains came back, including a price war, one bad bid being ruinous, and no good technicians left. [06:03, 06:10, 06:17, 06:20]",
      "quote": "Example: six pains came back, including a price war, one bad bid being ruinous, and no good technicians left. [06:03, 06:10, 06:17, 06:20]",
      "where": "Step 2: choose the problem, line 28",
@@ -890,6 +1515,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example: competing on price against 17 others. [06:46]",
      "quote": "Example: competing on price against 17 others. [06:46]",
      "where": "Step 2: choose the problem, line 30",
@@ -897,6 +1523,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Data gap: Claude reported a nearly full disk, so the pains came from the first 192 items only; he went on. [07:47, 07:59]",
      "quote": "Data gap: Claude reported a nearly full disk, so the pains came from the first 192 items only; he went on. [07:47, 07:59]",
      "where": "Step 3: turn problems into an offer angle, line 34",
@@ -904,6 +1531,8 @@
     },
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "He uses the same research for new clients in fields he does not know. [11:47]",
      "quote": "He uses the same research for new clients in fields he does not know. [11:47]",
      "where": "Step 4: write the copy, line 50",
@@ -911,23 +1540,103 @@
     }
    ],
    "related": {
-    "market segmentation": [
-     "xmaYkKmE0aM"
-    ],
     "offer creation": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "step-before",
+      "from": "pain research",
+      "to": "offer creation",
+      "reason": "The problems found are the input for the offer.",
+      "quote": "| 3 | The problems | An offer, ranked by cluster | 09:07 |",
+      "where": "Step 3: offer, line 62"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "step-before",
+      "from": "pain research",
+      "to": "offer creation",
+      "reason": "The problems found are the input for the offer.",
+      "quote": "| 3 | The problems | Pains ranked in clusters by how many people raise them | 10:08 |",
+      "where": "Step 4: offer, line 55"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "step-before",
+      "from": "pain research",
+      "to": "offer creation",
+      "reason": "The pains are grouped first, then turned into an offer angle.",
+      "quote": "A third prompt groups the pains with evidence and the outcome people want. [06:59, 08:12]",
+      "where": "Step 3: turn problems into an offer angle, line 33"
+     }
     ],
     "cold email copy": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "pain research",
+      "to": "cold email copy",
+      "reason": "Knowing the pain makes the copy easier to write.",
+      "quote": "Claim: once the pain is known, the copy is 10 times easier to write. [10:43]",
+      "where": "Step 4: copy, line 70"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "pain research",
+      "to": "cold email copy",
+      "reason": "The copy asks about the problem in the prospect's own words.",
+      "quote": "Copy pattern 2: ask if they have the problem, in their words, then offer to send something that solves it. [12:05, 12:13]",
+      "where": "Step 4: offer, line 63"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "shapes",
+      "from": "pain research",
+      "to": "cold email copy",
+      "reason": "Copy that misses the prospect's pain does not convert.",
+      "quote": "Main claim: good infrastructure and a good list do not convert if the copy misses the prospect's pain. [00:06, 00:09]",
+      "where": "Position, line 11"
+     }
     ],
     "ai assistants in outbound": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "pain research",
+      "reason": "Claude turns the ideal customer into keywords, pains and subreddits.",
+      "quote": "| 1 | The ideal customer | Keywords, pain phrases, subreddits, lead magnet signal phrases | 08:31 |",
+      "where": "Step 3: offer, line 60"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "pain research",
+      "reason": "Claude turns the ideal customer into keywords, pains and subreddits.",
+      "quote": "| 1 | The ideal customer | Keywords, pain phrases, subreddits, lead magnet signal phrases | 09:19 |",
+      "where": "Step 4: offer, line 53"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "pain research",
+      "reason": "A prompt makes Claude do the pain research.",
+      "quote": "Method: Reddit demand mining, a prompt that makes Claude act as a business market strategist. [01:38, 02:02]",
+      "where": "Step 1: research the pain, line 18"
+     }
+    ],
+    "market segmentation": [
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "unknown",
+      "from": "market segmentation",
+      "to": "pain research",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ]
    },
    "sources": [
@@ -944,6 +1653,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
      "text": "Sender name: generated female names or a real first name makes no real difference, he says; his own first name works best because people can look him up. [04:35, 04:40]",
      "quote": "Sender name: generated female names or a real first name makes no real difference, he says; his own first name works best because people can look him up. [04:35, 04:40]",
      "where": "Step 1: sending infrastructure, line 39",
@@ -951,6 +1662,8 @@
     },
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
      "text": "Claim: once the pain is known, the copy is 10 times easier to write. [10:43]",
      "quote": "Claim: once the pain is known, the copy is 10 times easier to write. [10:43]",
      "where": "Step 4: copy, line 70",
@@ -958,6 +1671,8 @@
     },
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
      "text": "He says the subject line does not matter much. [11:47]",
      "quote": "He says the subject line does not matter much. [11:47]",
      "where": "Step 4: copy, line 73",
@@ -965,6 +1680,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: open with the prospect's own pain wording, so they feel understood. [12:01, 12:33]",
      "quote": "Rule: open with the prospect's own pain wording, so they feel understood. [12:01, 12:33]",
      "where": "Step 4: copy, line 74",
@@ -972,6 +1689,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example script 1: shops your size still live on the same customers; referrals are drying up; we set up calls with buyers. [11:56, 12:16]",
      "quote": "Example script 1: shops your size still live on the same customers; referrals are drying up; we set up calls with buyers. [11:56, 12:16]",
      "where": "Step 4: copy, line 75",
@@ -979,6 +1697,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example script 2: you run mostly on repeat business, fine until one client leaves; three to five buyer calls this quarter. [12:42, 12:48]",
      "quote": "Example script 2: you run mostly on repeat business, fine until one client leaves; three to five buyer calls this quarter. [12:42, 12:48]",
      "where": "Step 4: copy, line 76",
@@ -986,6 +1705,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example script 3: a plain offer of a few extra meetings with buyers who need parts made. [13:09]",
      "quote": "Example script 3: a plain offer of a few extra meetings with buyers who need parts made. [13:09]",
      "where": "Step 4: copy, line 77",
@@ -993,6 +1713,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Warning: the extra sentences are where the AI shows, so edit them out. [13:03, 13:09]",
      "quote": "Warning: the extra sentences are where the AI shows, so edit them out. [13:03, 13:09]",
      "where": "Step 4: copy, line 78",
@@ -1000,6 +1722,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Copy pattern 1: say you made a quick video on solving their problem. [11:45]",
      "quote": "Copy pattern 1: say you made a quick video on solving their problem. [11:45]",
      "where": "Step 4: offer, line 62",
@@ -1007,6 +1730,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Copy pattern 2: ask if they have the problem, in their words, then offer to send something that solves it. [12:05, 12:13]",
      "quote": "Copy pattern 2: ask if they have the problem, in their words, then offer to send something that solves it. [12:05, 12:13]",
      "where": "Step 4: offer, line 63",
@@ -1014,6 +1738,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Copy pattern 3: ask about the problem, then offer a lead magnet as a question. [12:14, 12:17]",
      "quote": "Copy pattern 3: ask about the problem, then offer a lead magnet as a question. [12:14, 12:17]",
      "where": "Step 4: offer, line 64",
@@ -1021,6 +1746,8 @@
     },
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
      "text": "Main claim: good infrastructure and a good list do not convert if the copy misses the prospect's pain. [00:06, 00:09]",
      "quote": "Main claim: good infrastructure and a good list do not convert if the copy misses the prospect's pain. [00:06, 00:09]",
      "where": "Position, line 11",
@@ -1028,6 +1755,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Framework A: Clean offer, no pain, Stop missed calls each week without hiring; worth a quick look? [10:37, 10:41]",
      "quote": "| A | Clean offer, no pain | Stop missed calls each week without hiring; worth a quick look? | 10:37, 10:41 |",
      "where": "Step 4: write the copy, line 45",
@@ -1035,6 +1763,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Framework B: Pain question, then the offer, How many calls go to voicemail while you are in an attic? [10:53, 10:58]",
      "quote": "| B | Pain question, then the offer | How many calls go to voicemail while you are in an attic? | 10:53, 10:58 |",
      "where": "Step 4: write the copy, line 46",
@@ -1042,6 +1771,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Framework C: The same pain in three variations, None read out [11:27]",
      "quote": "| C | The same pain in three variations | None read out | 11:27 |",
      "where": "Step 4: write the copy, line 47",
@@ -1049,6 +1779,8 @@
     },
     {
      "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
      "text": "Aim: the prospect should feel that you understand their world. [11:14]",
      "quote": "Aim: the prospect should feel that you understand their world. [11:14]",
      "where": "Step 4: write the copy, line 49",
@@ -1056,6 +1788,8 @@
     },
     {
      "type": "claim",
+     "kind": "result",
+     "interest": "His cold email service",
      "text": "Claim: the process gives winning copy every time. This conflicts with his advice to test because nobody knows what works. [11:54, 10:28]",
      "quote": "Claim: the process gives winning copy every time. This conflicts with his advice to test because nobody knows what works. [11:54, 10:28]",
      "where": "Step 4: write the copy, line 51",
@@ -1063,30 +1797,134 @@
     }
    ],
    "related": {
-    "market segmentation": [
-     "xmaYkKmE0aM"
-    ],
     "pain research": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "pain research",
+      "to": "cold email copy",
+      "reason": "Knowing the pain makes the copy easier to write.",
+      "quote": "Claim: once the pain is known, the copy is 10 times easier to write. [10:43]",
+      "where": "Step 4: copy, line 70"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "pain research",
+      "to": "cold email copy",
+      "reason": "The copy asks about the problem in the prospect's own words.",
+      "quote": "Copy pattern 2: ask if they have the problem, in their words, then offer to send something that solves it. [12:05, 12:13]",
+      "where": "Step 4: offer, line 63"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "shapes",
+      "from": "pain research",
+      "to": "cold email copy",
+      "reason": "Copy that misses the prospect's pain does not convert.",
+      "quote": "Main claim: good infrastructure and a good list do not convert if the copy misses the prospect's pain. [00:06, 00:09]",
+      "where": "Position, line 11"
+     }
     ],
     "offer creation": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "He says copy is 80 percent offer.",
+      "quote": "Claim: cold email copy is 80 percent offer. [10:34]",
+      "where": "Step 4: copy, line 69"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "He says the offer is 80 to 90 percent of a cold email.",
+      "quote": "Claim: the offer is 80 to 90 percent of a cold email. [10:38, 12:22]",
+      "where": "Step 4: offer, line 57"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "A clear offer is needed before writing.",
+      "quote": "You need a clear offer first; he points to another video for that. [01:01, 01:17]",
+      "where": "Position, line 14"
+     }
     ],
     "offer testing": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "offer testing",
+      "to": "cold email copy",
+      "reason": "Only market tests show which script is good.",
+      "quote": "Rule: only the market decides which script is good; test scripts, and test the pains too. [13:31, 13:40]",
+      "where": "Step 4: copy, line 79"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "unknown",
+      "from": "offer testing",
+      "to": "cold email copy",
+      "reason": null,
+      "quote": null,
+      "where": null
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "shapes",
+      "from": "offer testing",
+      "to": "cold email copy",
+      "reason": "Several versions are written because nobody knows which will work.",
+      "quote": "Rule: write several versions, because nobody knows in advance what works and the market has grown sophisticated. [10:28, 10:35]",
+      "where": "Step 4: write the copy, line 41"
+     }
     ],
     "choosing an ai model for writing": [
-     "xmaYkKmE0aM",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "choosing an ai model for writing",
+      "to": "cold email copy",
+      "reason": "He picks the model he thinks writes the best cold email copy.",
+      "quote": "Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54]",
+      "where": "Step 4: copy, line 71"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "shapes",
+      "from": "choosing an ai model for writing",
+      "to": "cold email copy",
+      "reason": "He says Sonnet writes better copy than other models.",
+      "quote": "Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16]",
+      "where": "Step 4: write the copy, line 39"
+     }
+    ],
+    "market segmentation": [
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "market segmentation",
+      "to": "cold email copy",
+      "reason": "One message to everyone cannot name a specific pain; segments fix that.",
+      "quote": "Mistake: pulling 50,000 people into one campaign, because the message cannot name a specific pain. [05:44]",
+      "where": "Step 2: lead list, line 44"
+     }
     ],
     "personalization": [
-     "xLgUmmygR2I"
+     {
+      "source": "xLgUmmygR2I",
+      "type": "part-of",
+      "from": "personalization",
+      "to": "cold email copy",
+      "reason": "Fields are added inside the email copy.",
+      "quote": "Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11]",
+      "where": "Step 5: launch, line 67"
+     }
     ]
    },
    "sources": [
@@ -1101,6 +1939,8 @@
    "items": [
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "He uses four mechanisms in every offer but does not name them here. [08:12]",
      "quote": "He uses four mechanisms in every offer but does not name them here. [08:12]",
      "where": "Step 3: offer, line 55",
@@ -1108,6 +1948,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Step 3: give the problems; get back an offer, ranked by cluster [09:07]",
      "quote": "| 3 | The problems | An offer, ranked by cluster | 09:07 |",
      "where": "Step 3: offer, line 62",
@@ -1115,6 +1956,8 @@
     },
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
      "text": "Claim: cold email copy is 80 percent offer. [10:34]",
      "quote": "Claim: cold email copy is 80 percent offer. [10:34]",
      "where": "Step 4: copy, line 69",
@@ -1122,6 +1965,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Step 3: give the problems; get back pains ranked in clusters by how many people raise them [10:08]",
      "quote": "| 3 | The problems | Pains ranked in clusters by how many people raise them | 10:08 |",
      "where": "Step 4: offer, line 55",
@@ -1129,6 +1973,8 @@
     },
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
      "text": "Claim: the offer is 80 to 90 percent of a cold email. [10:38, 12:22]",
      "quote": "Claim: the offer is 80 to 90 percent of a cold email. [10:38, 12:22]",
      "where": "Step 4: offer, line 57",
@@ -1136,6 +1982,8 @@
     },
     {
      "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
      "text": "Claim: a strong offer put in the prospect's exact pain books the call nine times out of ten. [10:50]",
      "quote": "Claim: a strong offer put in the prospect's exact pain books the call nine times out of ten. [10:50]",
      "where": "Step 4: offer, line 58",
@@ -1143,6 +1991,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "You need a clear offer first; he points to another video for that. [01:01, 01:17]",
      "quote": "You need a clear offer first; he points to another video for that. [01:01, 01:17]",
      "where": "Position, line 14",
@@ -1150,6 +2000,8 @@
     },
     {
      "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
      "text": "Rule: pick the pain your offer fixes, not the most intense one; Claude advised the second pain for someone selling booked meetings. [06:23, 06:36]",
      "quote": "Rule: pick the pain your offer fixes, not the most intense one; Claude advised the second pain for someone selling booked meetings. [06:23, 06:36]",
      "where": "Step 2: choose the problem, line 29",
@@ -1157,6 +2009,8 @@
     },
     {
      "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
      "text": "A third prompt groups the pains with evidence and the outcome people want. [06:59, 08:12]",
      "quote": "A third prompt groups the pains with evidence and the outcome people want. [06:59, 08:12]",
      "where": "Step 3: turn problems into an offer angle, line 33",
@@ -1164,6 +2018,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example: not knowing if they charge enough; the wanted outcome is knowing their numbers so each job makes money. [08:10, 08:15]",
      "quote": "Example: not knowing if they charge enough; the wanted outcome is knowing their numbers so each job makes money. [08:10, 08:15]",
      "where": "Step 3: turn problems into an offer angle, line 35",
@@ -1171,6 +2026,7 @@
     },
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Example: stuck in the field, so calls and cash slip away; this is the one he picks. [08:25, 08:30]",
      "quote": "Example: stuck in the field, so calls and cash slip away; this is the one he picks. [08:25, 08:30]",
      "where": "Step 3: turn problems into an offer angle, line 36",
@@ -1179,19 +2035,91 @@
    ],
    "related": {
     "pain research": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "step-before",
+      "from": "pain research",
+      "to": "offer creation",
+      "reason": "The problems found are the input for the offer.",
+      "quote": "| 3 | The problems | An offer, ranked by cluster | 09:07 |",
+      "where": "Step 3: offer, line 62"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "step-before",
+      "from": "pain research",
+      "to": "offer creation",
+      "reason": "The problems found are the input for the offer.",
+      "quote": "| 3 | The problems | Pains ranked in clusters by how many people raise them | 10:08 |",
+      "where": "Step 4: offer, line 55"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "step-before",
+      "from": "pain research",
+      "to": "offer creation",
+      "reason": "The pains are grouped first, then turned into an offer angle.",
+      "quote": "A third prompt groups the pains with evidence and the outcome people want. [06:59, 08:12]",
+      "where": "Step 3: turn problems into an offer angle, line 33"
+     }
     ],
     "offer testing": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "step-before",
+      "from": "offer creation",
+      "to": "offer testing",
+      "reason": "The first offer rarely wins, so several are written and then tested.",
+      "quote": "Rule: the first offer is unlikely to win, so test several. [09:20]",
+      "where": "Step 3: offer, line 64"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "step-before",
+      "from": "offer creation",
+      "to": "offer testing",
+      "reason": "At least two offers are made, then run side by side.",
+      "quote": "Rule: let the market choose; run at least two offers side by side. [11:00, 11:12]",
+      "where": "Step 4: offer, line 59"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "unknown",
+      "from": "offer creation",
+      "to": "offer testing",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
     ],
     "cold email copy": [
-     "xmaYkKmE0aM",
-     "xLgUmmygR2I",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "He says copy is 80 percent offer.",
+      "quote": "Claim: cold email copy is 80 percent offer. [10:34]",
+      "where": "Step 4: copy, line 69"
+     },
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "He says the offer is 80 to 90 percent of a cold email.",
+      "quote": "Claim: the offer is 80 to 90 percent of a cold email. [10:38, 12:22]",
+      "where": "Step 4: offer, line 57"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "shapes",
+      "from": "offer creation",
+      "to": "cold email copy",
+      "reason": "A clear offer is needed before writing.",
+      "quote": "You need a clear offer first; he points to another video for that. [01:01, 01:17]",
+      "where": "Position, line 14"
+     }
     ]
    },
    "sources": [
@@ -1206,6 +2134,7 @@
    "items": [
     {
      "type": "tool",
+     "interest": "unknown",
      "text": "Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54]",
      "quote": "Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54]",
      "where": "Step 4: copy, line 71",
@@ -1213,6 +2142,8 @@
     },
     {
      "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
      "text": "Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16]",
      "quote": "Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16]",
      "where": "Step 4: write the copy, line 39",
@@ -1221,12 +2152,44 @@
    ],
    "related": {
     "cold email copy": [
-     "xmaYkKmE0aM",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "shapes",
+      "from": "choosing an ai model for writing",
+      "to": "cold email copy",
+      "reason": "He picks the model he thinks writes the best cold email copy.",
+      "quote": "Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54]",
+      "where": "Step 4: copy, line 71"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "shapes",
+      "from": "choosing an ai model for writing",
+      "to": "cold email copy",
+      "reason": "He says Sonnet writes better copy than other models.",
+      "quote": "Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16]",
+      "where": "Step 4: write the copy, line 39"
+     }
     ],
     "ai assistants in outbound": [
-     "xmaYkKmE0aM",
-     "t2G1N1pS_dY"
+     {
+      "source": "xmaYkKmE0aM",
+      "type": "part-of",
+      "from": "choosing an ai model for writing",
+      "to": "ai assistants in outbound",
+      "reason": "Choosing the model is one step of working with Claude.",
+      "quote": "Tool: Claude Sonnet 5, which he calls the best model for cold email copy. [10:54]",
+      "where": "Step 4: copy, line 71"
+     },
+     {
+      "source": "t2G1N1pS_dY",
+      "type": "part-of",
+      "from": "choosing an ai model for writing",
+      "to": "ai assistants in outbound",
+      "reason": "Choosing among Claude's models is part of using it.",
+      "quote": "Claim: Claude Sonnet writes better copy than Fable 5 or Opus 5.5; in his view simpler models write better. He gives no test. [09:01, 09:11, 09:16]",
+      "where": "Step 4: write the copy, line 39"
+     }
     ]
    },
    "sources": [
@@ -1242,6 +2205,7 @@
    "items": [
     {
      "type": "example",
+     "interest": "His cold email service",
      "text": "Sells a done-for-you cold email system by free call. [09:47]",
      "quote": "Sells a done-for-you cold email system by free call. [09:47]",
      "where": "Side topics, line 89",
@@ -1249,6 +2213,7 @@
     },
     {
      "type": "example",
+     "interest": "Outbound Room community",
      "text": "Sells a school community, the Outbound Room, which includes the copy skill. [11:19]",
      "quote": "Sells a school community, the Outbound Room, which includes the copy skill. [11:19]",
      "where": "Side topics, line 90",
@@ -1256,6 +2221,7 @@
     },
     {
      "type": "example",
+     "interest": "Peeker AI",
      "text": "He gives a discount code for Peeker AI, so he may have a commercial interest. [02:04]",
      "quote": "He gives a discount code for Peeker AI, so he may have a commercial interest. [02:04]",
      "where": "Step 1: sending infrastructure, line 33",
@@ -1263,6 +2229,7 @@
     },
     {
      "type": "example",
+     "interest": "His cold email service",
      "text": "Sells a done-for-you system by free call. [08:41]",
      "quote": "Sells a done-for-you system by free call. [08:41]",
      "where": "Side topics, line 70",
@@ -1270,6 +2237,7 @@
     },
     {
      "type": "example",
+     "interest": "Outbound Room community",
      "text": "Sells coaching through the Outbound Room. [08:49]",
      "quote": "Sells coaching through the Outbound Room. [08:49]",
      "where": "Side topics, line 71",
@@ -1277,6 +2245,7 @@
     },
     {
      "type": "example",
+     "interest": "His cold email service",
      "text": "Sells a done-for-you system by free call. [05:51]",
      "quote": "Sells a done-for-you system by free call. [05:51]",
      "where": "Side topics, line 54",
@@ -1284,6 +2253,7 @@
     },
     {
      "type": "example",
+     "interest": "Outbound Room community",
      "text": "Sells the Outbound Room community, which includes the copy skill. [05:59, 10:11]",
      "quote": "Sells the Outbound Room community, which includes the copy skill. [05:59, 10:11]",
      "where": "Side topics, line 55",
@@ -1305,6 +2275,7 @@
    "items": [
     {
      "type": "example",
+     "interest": "unknown",
      "text": "Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07]",
      "quote": "Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07]",
      "where": "Step 3: lead list, line 45",
@@ -1312,6 +2283,8 @@
     },
     {
      "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
      "text": "These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37]",
      "quote": "These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37]",
      "where": "Step 3: lead list, line 46",
@@ -1320,13 +2293,37 @@
    ],
    "related": {
     "email sequencers": [
-     "xLgUmmygR2I"
+     {
+      "source": "xLgUmmygR2I",
+      "type": "tool-for",
+      "from": "email sequencers",
+      "to": "personalization",
+      "reason": "The sequencer fills in fields such as first name for each prospect.",
+      "quote": "A sequencer does two jobs: it warms accounts, and it sends the copy to each prospect with fields such as first name filled in. [04:39, 04:52, 05:03]",
+      "where": "Step 2: warm-up, line 35"
+     }
     ],
     "list building": [
-     "xLgUmmygR2I"
+     {
+      "source": "xLgUmmygR2I",
+      "type": "shapes",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "The data in the lead list decides which fields can be used.",
+      "quote": "These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37]",
+      "where": "Step 3: lead list, line 46"
+     }
     ],
     "cold email copy": [
-     "xLgUmmygR2I"
+     {
+      "source": "xLgUmmygR2I",
+      "type": "part-of",
+      "from": "personalization",
+      "to": "cold email copy",
+      "reason": "Fields are added inside the email copy.",
+      "quote": "Email Bison order: create an outbound campaign, import the lead file, add copy with fields, pick a schedule, set 1,000 a day, add warmed sender accounts, launch. [12:57, 13:07, 13:11, 13:18, 13:44, 13:55, 14:11]",
+      "where": "Step 5: launch, line 67"
+     }
     ]
    },
    "sources": [
