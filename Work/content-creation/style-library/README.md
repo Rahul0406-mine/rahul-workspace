@@ -18,7 +18,17 @@ A set of looks to choose Rahul's brand design from: art and illustration, photog
 | `renders/` | HTML source of every example we made. Change the words and render again to get a real post. |
 | `page/` | The browse page. |
 | `tools/` | `find.py` (free images), `render.mjs` (HTML to image or clip), `luts.py` (color looks), `check.py` (format check), `build.py` (page data). |
-COUNTS
+
+## How many
+
+| Group | Styles | With two examples | With one | Found pictures | Made by us |
+|---|---|---|---|---|---|
+| Art and illustration | 44 | 22 | 22 | 43 | 23 |
+| Photography | 36 | 32 | 4 | 68 | 0 |
+| Film looks and color grades | 31 | 31 | 0 | 0 | 62 |
+| Graphic design | 52 | 14 | 38 | 1 | 65 |
+| Video and motion | 18 | 0 | 18 | 0 | 18 |
+| All | 181 | 99 | 82 | 112 | 168 |
 
 ## What one entry holds
 
@@ -45,4 +55,13 @@ node tools/render.mjs design swiss-international-style
 
 To add a style: add an entry, add its picture with `find.py add` or a render, look at the picture, run the check.
 
-LEFTOUT
+## Left out
+
+- Paid preset and LUT packs, and exact copies of any brand's film simulation. Ours are approximations.
+- Art: Minimalist and abstract expressionist painting, Dada and Surrealist paintings still in copyright, street murals, tattoo flash, Chinese ink painting, Indian miniature and folk art such as Madhubani and Warli, graphic novel noir.
+- Photography: wedding, food, sports, wildlife, fashion editorial, underwater, star trails, tilt-shift, pinhole, cyanotype.
+- Film and color: CineStill 50D, Ilford HP5, Kodak Vision3 stocks, Polaroid variants, split toning as its own look.
+- Design: Victorian and Art Nouveau lettering, corporate slide template look, skeuomorphic app icons, acid graphics, Frutiger Aero, solarpunk, fluid blob shapes.
+- Video: talking head on its own (a format, not a look), drone reel, reaction split, hyperlapse, whip-pan travel edit, character animation, full visual effects.
+
+Reason for all of these: less known, hard to do alone, close to an entry that is already here, or no free example that shows it clearly.
