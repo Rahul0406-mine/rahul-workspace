@@ -1,4 +1,4 @@
-# Proposed CLAUDE.md wording (draft, Dec 22). Not in force until Rahul says yes.
+# CLAUDE.md wording for the audit loop. Approved by Rahul Dec 22 and applied to CLAUDE.md. Kept as history.
 
 Add under "FIXED: Rahul's rules" (his section, so only he approves):
 
