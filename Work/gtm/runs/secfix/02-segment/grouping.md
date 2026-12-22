@@ -7,10 +7,10 @@ Mode: segment mode. Audiences differ by company size and regulation, which chang
 | Segment | Includes | Excludes |
 | --- | --- | --- |
 | A small blocked | Under about 50 staff, German-speaking software or service company, selling to larger firms, no certificate yet | Already certified; no enterprise customers; outside Europe |
-| B mid-sized stalled | About 50 to 500 staff, selling to enterprises, has at least one certificate, questionnaires stall deals | Under 50; no enterprise customers |
+| B mid-sized stalled (unproven situation) | Possibly about 50 to 500 staff (a guess, no source ties the pain to size), selling to enterprises, already has a certificate, questionnaires stall deals | No certificate yet (that is A); no enterprise customers |
 | C regulated | Banks, energy and their suppliers needing NIS2 or DORA proof | Anything in A or B |
 Overlap test: a small regulated supplier fits A and C. Per rule OR8 it becomes its own segment. It has no evidence of spending or a workaround, so it is parked (review after any real source appears). C itself has no action evidence, so it is parked too.
-Result: 2 groups run (A, B). C and the overlap audience are parked. Within the limit of 3.
+Gap check (2026-12-22): small certified firms fit A and B only by size, so they are unassigned until B's size is proven; mid-sized uncertified firms fit nowhere and are deferred. Result: 2 groups run (A, B), B marked as an unproven situation. C and the overlap audience are parked. Within the limit of 3.
 
 ## Step 6 and 7: units, grades, selection
 Vendor cap applies: vendor-published or curated material is E1 at most. Almost all Secfix evidence is vendor-published or Secfix claims.
@@ -33,3 +33,6 @@ Category 1 for A: A1, labelled **Provisional Category 1: evidence insufficient**
 
 ## Gate (stop here)
 The skill says to stop for Rahul before the offer part. Q10 lead segment: A (stronger action evidence); whether Rahul can line up 15 qualified people fastest is unknown.
+
+## Update 2026-12-22 after audit
+Grades written as plain words in `../01-understand/evidence-ledger.md`. B's invented pain removed, its price pain moved to A. See `../changes-2026-12-22.md`.
