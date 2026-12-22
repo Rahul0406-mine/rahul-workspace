@@ -57,6 +57,32 @@ Use the stopping rule in section 4. Put anything only Rahul can decide in sectio
 - Prompt: "Audit this work. List every defect you find with its severity (critical, major, minor), where it is, and a proposed fix as exact before and after text." Add the work's goal in one sentence only if the output cannot be judged without it.
 - Afterwards the session that ran it compares the findings with section 13: mark each as new, already logged (add the evidence to the existing entry), or deliberate (a decision in section 11). Log the new ones and write the next handoff. Example: "GTM pipeline: blind audit, Dec 19" found 16 serious issues, of which 3 were new, 11 were lost in condensing and 2 were deliberate.
 
+## Claude and ChatGPT working loop (v2, Dec 22; from the PR 8 audit session)
+This section is not part of the FIXED section. It is Claude's working method and Rahul may change it.
+
+### Roles
+- Claude builds, fixes and is the only writer to the repo and the only one who pushes. One writer means no merge conflicts.
+- ChatGPT audits and reports findings as exact before and after text. It never edits the repo.
+- Claude checks every finding against the file it cites, never pastes the suggested text unchecked, then sets the status: fixed unverified, disputed or won't fix (accepted limit, with the reason).
+- Rahul decides anything in section 16.
+
+### What "fix" means for ChatGPT
+Template section 2 and the FIXED section say the auditor fixes bugs. ChatGPT cannot and must not edit, so for ChatGPT it means exact before and after text, and Claude applies it. (ChatGPT flagged this wording conflict on Dec 22; the FIXED text is Rahul's and is unchanged.)
+
+### Order of work
+Fix, run `scripts/pre-audit-check.sh`, independent reviewer agent over every fixed-unverified bug, write the handoff, sources sync, audit, apply and check findings, one dispute round, stop under the stopping rule, merge.
+
+### Rules
+1. **Pre-audit check.** Run `bash scripts/pre-audit-check.sh <handoff file>` before every audit and paste its output into section 12 of the handoff. ChatGPT cannot run it, so it reads the output. The check fails on a changed document with no FIXED section, a banned stale string, a duplicate or invalid bug row, or a section 3 rule with no row in section 14.
+2. **Sources sync.** Before every audit, compare the ChatGPT project Sources with the repo. Replace or remove any stale copy. Prefer the connected repo over uploaded copies. Record the sync in section 8 of the handoff.
+3. **Commit manifest.** Section 8 of every handoff names the repository, branch, exact commit, changed files, files unavailable to the auditor, and where each piece of test evidence came from. The new files must be pushed before the audit, or the auditor cannot read them.
+3a. **Protocol in the handoff.** The handoff states the roles above in section 1 and links this skill and `Work/meta/chatgpt/auditor-guide.md`. The prompt stays the one line.
+4. **Dispute round.** One exchange per disputed finding, in the same ChatGPT chat. Claude gives the exact current file, source evidence and test evidence. A changed file must be inspected, an explanation is not proof. ChatGPT confirms or holds with reasons. Unresolved goes to Rahul in section 16. No second exchange.
+5. **Stopping rule.** Stop after one audit finds no critical or major defects. Fix the minor findings and get one independent, targeted recheck of those fixes, their acceptance tests and directly affected behavior. If it passes, stop auditing and return to the work. If it finds a critical or major defect, reopen the audit for that defect only. Rahul may override. This is the default for section 4.
+6. **Dropped-rules table.** Every dated owner rule in the FIXED sections of `CLAUDE.md` and of the files in the pull request gets a row in section 14.
+7. **Old bugs.** An auditor never makes a duplicate finding or new ID for a logged bug. If a fixed bug has returned, it adds evidence to the existing entry and reports a failed fix as a process fault. Claude records it.
+8. **Verification.** A changed file is not a verified fix. Mark fixed verified only after an independent checker inspected the implementation and its evidence. The bug log keeps original defect, exact correction, location, verification method, result and status history. Pre-audit check output is supporting evidence, not an audit certificate.
+
 ## Lessons from the template test (Dec 20, 11 real handoffs)
 - A coordinator chat that spans many items gives a thin handoff once items have their own files. Keep it as an index of items and cross-item rules.
 - Upload limits for ChatGPT are not solved by the template; list what was attached and what was only summarized.
