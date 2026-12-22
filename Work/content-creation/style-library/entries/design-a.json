@@ -41,6 +41,17 @@
     "license": "Made for this library",
     "licenseUrl": "",
     "shows": "Black arcs of growing width around a red dot, lowercase type set left, three text columns on one grid"
+   },
+   {
+    "file": "images/design/swiss-international-style-2.jpg",
+    "kind": "real",
+    "title": "1959 - Kunsthalle Basel - 4 Bildhauer",
+    "author": "Armin Hofmann",
+    "date": "1959",
+    "source": "https://commons.wikimedia.org/wiki/File:1959_-_Kunsthalle_Basel_-_4_Bildhauer.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Tight black sans letters stagger down a flat red sheet, ragged right, with small facts set in the same face on a second column."
    }
   ]
  },
@@ -86,6 +97,17 @@
     "license": "Made for this library",
     "licenseUrl": "",
     "shows": "Split black and red circle, thick bars, sideways lowercase name, triangle, square and circle as step markers"
+   },
+   {
+    "file": "images/design/bauhaus-design-2.jpg",
+    "kind": "real",
+    "title": "Joost Schmidt Bauhausausstellung 1923",
+    "author": "Joost Schmidt",
+    "date": "1923",
+    "source": "https://commons.wikimedia.org/wiki/File:Joost_Schmidt_Bauhausausstellung_1923.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Red, black and cream circles and bars on a warm yellow ground, set on a diagonal, with plain geometric lettering bent around the shapes."
    }
   ]
  },
@@ -130,6 +152,17 @@
     "license": "Made for this library",
     "licenseUrl": "",
     "shows": "Gold and teal sunburst, stepped tower and frame, centered high contrast capitals"
+   },
+   {
+    "file": "images/design/art-deco-design-2.jpg",
+    "kind": "real",
+    "title": "1930s Japan Travel Poster - 13",
+    "author": "Japanese Government Railways",
+    "date": "1930s date QS:P,+1930-00-00T00:00:00Z/8",
+    "source": "https://commons.wikimedia.org/wiki/File:1930s_Japan_Travel_Poster_-_13.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Flat color and a sleek outlined figure in an orange swim cap, a sharp stylised mountain and wave curves, with tall drawn lettering."
    }
   ]
  },
@@ -175,6 +208,17 @@
     "license": "Made for this library",
     "licenseUrl": "",
     "shows": "Overlapping teal and mustard inks, big-eyed geometric bird, starburst, slab serif title"
+   },
+   {
+    "file": "images/design/mid-century-modern-design-2.jpg",
+    "kind": "real",
+    "title": "Philippines - Fly Northwest Orient Airlines",
+    "author": "Unknown",
+    "date": "circa 1955 date QS:P,+1955-00-00T00:00:0",
+    "source": "https://commons.wikimedia.org/wiki/File:Philippines_-_Fly_Northwest_Orient_Airlines.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Flat simple shapes on solid yellow, small stylised figures, hand lettering mixed with bold capitals"
    }
   ]
  },
@@ -310,6 +354,17 @@
     "license": "Made for this library",
     "licenseUrl": "",
     "shows": "Red wedge with growing letters, black ring, tilted headline, red, black and paper only"
+   },
+   {
+    "file": "images/design/constructivist-design-2.jpg",
+    "kind": "real",
+    "title": "El Lissitzky, Wendingen, 1921 (published 1923), NGA 93943",
+    "author": "El Lissitzky",
+    "date": "1921 (published 1923)",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Lissitzky,_Wendingen,_1921_(published_1923),_NGA_93943.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "shows": "Red square, black circle and thin ruled lines on bare cream paper, with a slanted bar and the title set on a diagonal."
    }
   ]
  },
@@ -432,6 +487,10 @@
    {
     "label": "Jamie Reid, Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Jamie_Reid"
+   },
+   {
+    "label": "Photo of 1970s fanzines, Wikimedia Commons (linked only, shows covers by others)",
+    "url": "https://commons.wikimedia.org/wiki/File:1970s_fanzines_(21224199545).jpg"
    }
   ],
   "examples": [
@@ -669,6 +728,17 @@
     "license": "Made for this library",
     "licenseUrl": "",
     "shows": "Green prompts, amber steps, monospace title, block cursor on near black"
+   },
+   {
+    "file": "images/design/terminal-and-code-2.jpg",
+    "kind": "real",
+    "title": "Neovim v0.9.0-dev-a0a1125 Material Theme",
+    "author": "Alexander Davronov",
+    "date": "2023-01-27",
+    "source": "https://commons.wikimedia.org/wiki/File:Neovim_v0.9.0-dev-a0a1125_Material_Theme.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "shows": "Dark code editor, one monospace font, colored words, a small menu and a bright status bar"
    }
   ]
  },

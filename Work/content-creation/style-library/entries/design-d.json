@@ -220,19 +220,19 @@
     "source": "renders/design/halftone-dither.html",
     "license": "Made for this library",
     "licenseUrl": "",
-    "shows": "Navy dots grow and shrink to form the telescope and sea, over an orange glow of square pixels.",
+    "shows": "Navy dots grow and shrink to form a striped lighthouse and clouds, over an orange glow of square pixels.",
     "uses": [
      {
-      "file": "images/design/halftone-dither-3.jpg",
-      "title": "Oceanside telescope (Unsplash)",
-      "author": "Peter Kasprzyk petekasprzyk",
-      "date": "2016-09-09",
-      "source": "https://commons.wikimedia.org/wiki/File:Oceanside_telescope_(Unsplash).jpg",
+      "file": "images/design/halftone-dither-4.jpg",
+      "title": "Lighthouse on a cloudy day (Unsplash)",
+      "author": "Kyaw Tun mahuyar",
+      "date": "2017-02-06",
+      "source": "https://commons.wikimedia.org/wiki/File:Lighthouse_on_a_cloudy_day_(Unsplash).jpg",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
      }
     ],
-    "credit": "Photo: Oceanside telescope (Unsplash) by Peter Kasprzyk petekasprzyk, CC0, https://commons.wikimedia.org/wiki/File:Oceanside_telescope_(Unsplash).jpg"
+    "credit": "Photo: Lighthouse on a cloudy day (Unsplash) by Kyaw Tun mahuyar, CC0, https://commons.wikimedia.org/wiki/File:Lighthouse_on_a_cloudy_day_(Unsplash).jpg"
    }
   ]
  },

@@ -26,9 +26,9 @@ A set of looks to choose Rahul's brand design from: art and illustration, photog
 | Art and illustration | 44 | 22 | 22 | 43 | 23 |
 | Photography | 36 | 32 | 4 | 68 | 0 |
 | Film looks and color grades | 31 | 31 | 0 | 0 | 62 |
-| Graphic design | 52 | 14 | 38 | 1 | 65 |
+| Graphic design | 52 | 21 | 31 | 8 | 65 |
 | Video and motion | 18 | 0 | 18 | 0 | 18 |
-| All | 181 | 99 | 82 | 112 | 168 |
+| All | 181 | 106 | 75 | 119 | 168 |
 
 ## What one entry holds
 

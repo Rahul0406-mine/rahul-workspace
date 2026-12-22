@@ -184,6 +184,17 @@
     "license": "Made for this library",
     "licenseUrl": "",
     "shows": "One thick line, light grid, notes tied to points. Flat."
+   },
+   {
+    "file": "images/design/chart-led-journalism-2.jpg",
+    "kind": "real",
+    "title": "Nightingale-mortality",
+    "author": "Florence Nightingale",
+    "date": "1858",
+    "source": "https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "shows": "Colored wedges sized by deaths per month, few colors, the reading rule written beside the chart"
    }
   ]
  },
