@@ -220,6 +220,8 @@ Kinds: work, process, environment, out of scope. Statuses as in the template. "C
 | B106 | S1 | Job 1 said ISO 27001 only; the certificate can be TISAX; segment outputs deviation (units, register, ranking inside grouping.md) undeclared; Q10, Q11 missing from section 3 | work | minor | R4 third check | fixed verified | wording, deviation notes, rows added | reviewer agent (independent of fixer), round 4 fourth check |
 | B107 | S1 | Phase 1 profile still said 'The blocked deal closes', credited a chief executive via M section 4, and 'takes 12 to 18 months' (old bugs B54, B66, B98 left in an input file) | work | major | R4 fourth check | fixed unverified | profile.md lines 21, 24, 30 corrected, ledger ids added | none |
 | B108 | S1 | Handoff said no critical or major defects in the third check; B98 and B99 were major | process | major | R4 fourth check | fixed unverified | counts corrected | none |
+| B109 | S1 | Phase 1 profile.md was edited but had no FIXED section (rule T9) | process | minor | R5 ChatGPT audit (fresh session, handoff only) | fixed unverified | FIXED section added | none |
+| B110 | S1 | register.md said the profile was unchanged although it was corrected | work | minor | R5 ChatGPT audit (fresh session, handoff only) | fixed unverified | register row corrected | none |
 
 ## 14. Dropped-rules check
 | Rule | Where it appears |
@@ -228,6 +230,7 @@ Kinds: work, process, environment, out of scope. Statuses as in the template. "C
 | T2 no evened counts | artifact A has 5 pains, B 1, overlap audience none; gains marked unranked |
 | T3 drafts only, no git unless asked | nothing sent; push to PR 8 approved by Rahul in this chat |
 | T6 no deadline | NOW.md line 3; local current-state.md corrected |
+| T9 FIXED section in every document Claude writes | grouping, both checks, ledger, source check, change log, register, profile (after B109), handoff, project handoff |
 | T10, T11 | this handoff; section 13 |
 | OR3, OR4, OR8, Q4, Q7 | `02-segment/grouping.md` step 5 |
 | OR5 | artifact tags and ledger types |

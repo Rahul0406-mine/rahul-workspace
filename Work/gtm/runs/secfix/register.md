@@ -9,7 +9,7 @@ Dates are the files' real dates. Version v1 is the first saved version.
 
 | File | Step | Purpose | Version | State | Owner, date, inputs |
 | --- | --- | --- | --- | --- | --- |
-| `01-understand/profile.md` | phase 1 research and offer drafts | Customer profile of the company | v1 | existing, unchanged this pull request | Claude, 2026-12-19, saved research |
+| `01-understand/profile.md` | phase 1 research and offer drafts | Customer profile of the company | v1 | existing, corrected this pull request: pain and gain wording and ledger references | Claude, 2026-12-19, saved research |
 | `01-understand/value-map.md` | phase 1 research and offer drafts | Value map of jobs, pains and gains | v1 | existing, one line added this pull request (desk test count) | Claude, 2026-12-19, saved research |
 | `01-understand/lead-magnets.md` | phase 1 research and offer drafts | Lead magnet ideas | v1 | existing, unchanged this pull request | Claude, 2026-12-19, saved research |
 | `01-understand/desk-test.md` | phase 1 research and offer drafts | Desk test of the buyer-request trigger | v1 | existing, unchanged this pull request | Claude, 2026-12-19, saved research |

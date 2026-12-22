@@ -1,5 +1,10 @@
 # Secfix run 1: customer profile
 
+## FIXED (only Rahul changes this section)
+- Internal test only; hypothetical, nothing sent. (Rahul, Dec 22)
+- Tag every claim as evidence with its source or as assumption. (Rahul, Dec 19)
+- Do not even out counts. (Rahul, Dec 22)
+
 Hypothetical, built from saved public research. Nothing sent, no Secfix internal data, no new web research. The later [desk test](desk-test.md) did read public vendor stories.
 Segment: small (below about 50 staff, **assumption**) German-speaking software or service companies selling to larger companies. Small first and German first: Rahul, 2026-12-12.
 
