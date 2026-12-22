@@ -71,7 +71,7 @@ Rahul's rules. IDs T = task and workspace rules; OR and Q = pipeline rules copie
 ## 6. Background and terms
 - Secfix: German compliance software company (ISO 27001 and similar). Run 1 of Rahul's four-phase GTM method on it is hypothetical proof work.
 - Segment mode, units, E0 to E4, the E2 floor, vendor cap, overlap rule, relationship: defined in `.claude/skills/gtm-pipeline/segment.md` and `SKILL.md`. The relationship is the link between actor, situation, job, pain and gain and needs its own evidence.
-- Ledger: `01-understand/evidence-ledger.md` (L01 to L17 and L06c). Desk test: `01-understand/desk-test.md` (27 of 37 stated triggers, 27 of 54 on the harshest count).
+- Ledger: `01-understand/evidence-ledger.md` (L01 to L17 and L06c). Desk test: `01-understand/desk-test.md` (27 of 37 stated triggers, 27 of 54 on the harshest count; a second reader counts 22 of 37 and 22 of 54, see B120).
 - Constraints: existing research only, no new research, nothing sent.
 
 ## 7. How the work was done
@@ -84,7 +84,7 @@ Round 0 (commit a1aa36af): ran research steps and the segment step once by one C
 - Side effects: local `current-state.md` in the archive folder had its deadline line changed; CLAUDE.md FIXED section got two rules (T10, T11), uncommitted on main. Other uncommitted work on main was left alone.
 
 ## 9. The work under review
-Manifest (all in the pull request): `01-understand/evidence-ledger.md` (changed), `01-understand/check.md` (changed), `01-understand/desk-test.md` (unchanged), `02-segment/grouping.md` (rewritten), `02-segment/check.md` (rewritten), `artifact/gen.py` and `artifact/index.html` (changed; index.html is generated), `changes-2026-12-22.md`, `handoffs/`. Read them from the repository at the commit named in section 1.
+Manifest (all in the pull request): `01-understand/evidence-ledger.md` (changed), `01-understand/check.md` (changed), `01-understand/ledger-source-check-2026-12-22.md` (new), `01-understand/profile.md` (changed), `01-understand/value-map.md` (changed), `01-understand/desk-test.md` (result unchanged; FIXED section and one limit line added), `01-understand/lead-magnets.md`, `03-prepare/check.md` and `04-deliver/check.md` (FIXED section added), `02-segment/grouping.md` (rewritten), `02-segment/check.md` (rewritten), `artifact/gen.py` and `artifact/index.html` (changed; index.html is generated), `changes-2026-12-22.md`, `register.md` (new), `handoffs/`, `NOW.md`, `Work/meta/handoffs/project-handoff.md`. Read them from the repository at the commit named in section 1.
 
 ## 10. Changes this round
 Grouping rebuilt on certificate status (B15, B35, B36); evidence scale restored to E0 to E4 with words (B10, B20, B37, P05); ledger rows rechecked and split (B17 to B19, B47 to B50, B53 to B58); artifact aligned, offers parked, ids linked (B21, B24, B32, B46, B52); verification run (B34); old handoff moved (B41, B42); NOW.md updated; deadline line removed from the local `current-state.md` (B44, P06).
@@ -99,11 +99,11 @@ Grouping rebuilt on certificate status (B15, B35, B36); evidence scale restored 
 ## 12. Verification and known limits
 - Source check: a read-only agent opened each ledger row's cited source (round 4). Its table is summarised in the ledger limits. A second read-only agent then checked every fix (section 13).
 - Artifact: `gen.py` run from another directory wrote `index.html` beside itself. All three tabs opened in the Orca browser; after the final regeneration, all three views show 14 source labels and 28 ledger links (checked in the Orca browser). No narrow-screen check.
-- Known limits: all evidence is vendor-picked or small samples; no buyer conversations; no second reader on desk-test rows (B11); DEC-249 and ChatGPT project files not visible from the repository.
+- Known limits: all evidence is vendor-picked or small samples; no buyer conversations; the second reader of the desk-test rows was only partly blind and counts 22 of 37, not 27 (B11, B120); DEC-249 and ChatGPT project files not visible from the repository.
 - Roll back: revert the commit on the branch.
 
 ## 13. Bug log
-Kinds: work, process, environment, out of scope. Statuses as in the template. "Checked by" names the independent checker; the writer of this round made every fix. In round 4 a read-only reviewer agent checked B01 to P06 twice. Check one: 36 verified, 14 failed, 22 new defects (B59 to B80). Check two: 27 verified, 10 failed, 17 new defects (B81 to B97). Check three: 23 verified, 4 failed, 9 new defects (B98 to B106; B98 and B99 major). Check four: 12 verified, 1 failed (B100 date), 2 new major defects (B107, B108). Rows still fixed unverified await a third independent check.
+Kinds: work, process, environment, out of scope. Statuses as in the template. "Checked by" names the independent checker; the writer of this round made every fix. In round 4 a read-only reviewer agent checked B01 to P06 twice. Check one: 36 verified, 14 failed, 22 new defects (B59 to B80). Check two: 27 verified, 10 failed, 17 new defects (B81 to B97). Check three: 23 verified, 4 failed, 9 new defects (B98 to B106; B98 and B99 major). Check four: 12 verified, 1 failed (B100 date), 2 new major defects (B107, B108). Four checks ran in round 4; round 5 added an independent recheck and a second reader (B113 to B120). 16 rows are now fixed unverified and await the next independent check.
 | ID | Item | What is wrong | Kind | Severity | Found | Status | Fix or note | Checked by |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | B01 | S1 | Invented B pain (review work lands on one person); B price pain belonged to A | work | major | R1 reviewer | fixed verified | gen.py pains for A and B; ledger L06a, L10a | reviewer agent (independent of fixer), round 4 |
@@ -116,7 +116,7 @@ Kinds: work, process, environment, out of scope. Statuses as in the template. "C
 | B08 | S1 | Regulated and mid-market counter-evidence missing in the artifact | work | minor | R1 reviewer | fixed verified | L13 and the parked overlap audience shown | reviewer agent (independent of fixer), round 4 |
 | B09 | S1 | Free-resource audit of the offers not run | work | minor | R1 reviewer | awaiting owner | needs Rahul to approve the segments first (section 16) | n/a |
 | B10 | S1 | Grade codes such as E1 shown in files | work | minor | R1 reviewer | disputed | R2 to R4: Rahul's pipeline scale is E0 to E4 (SKILL.md); round 4 shows the E grade with a plain word beside it. Section 16 asks which he wants | n/a |
-| B11 | S1 | Borderline desk-test rows not recoded by a second reader | work | major | R1 reviewer | open | needs a fresh reader; not done (no new research this round) | n/a |
+| B11 | S1 | Borderline desk-test rows not recoded by a second reader | work | major | R1 reviewer | fixed unverified | second reader, round 5, partly blind (saw first reader codes for 16 rows): coded 22 of 37 (59 percent) against 27 of 37 (73 percent); 7 disagreements (rows 1, 4, 18, 20, 22, 25, 28); harshest reading 22 of 54 (41 percent), not met; five generic requirements rows (13, 16, 33, 35, 37) decide whether the stated-trigger threshold is met; belief says specific customer or tender but coding accepted any customer requirement; see B120 | none |
 | B12 | S1 | A1-1 Gate said nothing selectable but A named lead, Category 1 | work | critical | R2 ChatGPT | fixed verified | grouping.md 'Selection and ranking': selection none | reviewer agent (independent of fixer), round 4 |
 | B13 | S1 | A1-2 Phase gate looked crossed; dry run not marked | work | critical | R2 ChatGPT | fixed verified | scope status at top of grouping.md and in 01-understand/check.md | reviewer agent (independent of fixer), round 4 |
 | B14 | S1 | A1-3 Invalid A versus B action comparison | work | critical | R2 ChatGPT | fixed verified | comparison removed; 27 of 37 and 27 of 54 stated | reviewer agent (independent of fixer), round 4 |
@@ -169,7 +169,7 @@ Kinds: work, process, environment, out of scope. Statuses as in the template. "C
 | P03 | S1 | Round 2 reported as 23 findings; it had 34 (tool output was cut), and 11 were never fixed | process | major | R4 Claude | fixed verified | all 34 logged (B12 to B45) | reviewer agent (independent of fixer), round 4 |
 | P04 | S1 | Auditor replacement text was pasted without checking it against sources | process | major | R4 owner | fixed verified | source-check table saved as `01-understand/ledger-source-check-2026-12-22.md` | reviewer agent (independent of fixer), round 4 recheck |
 | P05 | S1 | An invented evidence threshold replaced Rahul's E2 floor, and the E scale was replaced by words | process | major | R4 Claude | fixed verified | owner scale restored with words beside it (B10, B37). Round 4 check failed, refixed in round 4 (history: r4 failed, r4 refixed) | reviewer agent (independent of fixer), round 4 recheck |
-| P06 | S1 | ChatGPT project copy of current-state.md held a stale 31 Dec deadline, which fed B44 | environment | minor | R4 owner | open | local copy fixed; project Sources copy to be replaced (section 16) | n/a |
+| P06 | S1 | ChatGPT project copy of current-state.md held a stale 31 Dec deadline, which fed B44 | environment | minor | R4 owner | fixed unverified | project Sources copy of current-state.md removed Dec 22; a cached copy remains inside one old chat only | none |
 | B59 | S1 | Ledger L01 limit named wrong desk-test rows for assumptions | work | minor | R4 independent check | fixed verified | D lines 21 to 23 | reviewer agent (independent of fixer), round 4 recheck |
 | B60 | S1 | L02 missed company statements in research.md (R lines 11, 73) | work | minor | R4 independent check | fixed verified | L02 cites them | reviewer agent (independent of fixer), round 4 recheck |
 | B61 | S1 | L06a described a cost report (vr-sf-07) as a complaint | work | minor | R4 independent check | fixed verified | L06a wording | reviewer agent (independent of fixer), round 4 recheck |
@@ -211,17 +211,29 @@ Kinds: work, process, environment, out of scope. Statuses as in the template. "C
 | B97 | S1 | Ledger L06b typed rival vendors as interested practitioners | work | minor | R4 independent recheck | fixed verified | L06c company claim for rivals | reviewer agent (independent of fixer), round 4 third check |
 | B98 | S1 | L17 said 'small teams must' and 'blocked deal closes' cited a row saying a deal waits | work | major | R4 third check | fixed verified | gen.py gain, L16, L17 wording | reviewer agent (independent of fixer), round 4 fourth check |
 | B99 | S1 | B job 'keep certificates current' cited L15 that no longer says it | work | major | R4 third check | fixed verified | B job reworded to ongoing audits and repeat cycles | reviewer agent (independent of fixer), round 4 fourth check |
-| B100 | S1 | register.md lacked purpose and version columns and had a wrong date | process | minor | R4 third check | fixed unverified | columns and dates fixed. Round 4 fourth check failed (dates), refixed | none |
+| B100 | S1 | register.md lacked purpose and version columns and had a wrong date | process | minor | R4 third check | fixed unverified | columns and dates fixed. Round 4 fourth check failed (dates), refixed; r5 recheck failed on dates, refixed | none |
 | B101 | S1 | Banks and energy firms in inclusion rule but also parked separately | work | minor | R4 third check | fixed verified | second parked audience in grouping, check, gen.py | reviewer agent (independent of fixer), round 4 fourth check |
 | B102 | S1 | Handoff had a stale 'to be recorded' line and ten rows with an extra cell | process | minor | R4 third check | fixed verified | removed; every row has 9 cells | reviewer agent (independent of fixer), round 4 fourth check |
 | B103 | S1 | value-map.md showed 27 of 37 without the harsher count | work | minor | R4 third check | fixed verified | added | reviewer agent (independent of fixer), round 4 fourth check |
 | B104 | S1 | L10a and L11 attributed the framing to the master document; it is the mid-market page paraphrase (research.md line 74) | work | minor | R4 third check | fixed verified | limits corrected | reviewer agent (independent of fixer), round 4 fourth check |
 | B105 | S1 | Staff-time pain called best-supported though price ties it | work | minor | R4 third check | fixed verified | gen.py wording | reviewer agent (independent of fixer), round 4 fourth check |
 | B106 | S1 | Job 1 said ISO 27001 only; the certificate can be TISAX; segment outputs deviation (units, register, ranking inside grouping.md) undeclared; Q10, Q11 missing from section 3 | work | minor | R4 third check | fixed verified | wording, deviation notes, rows added | reviewer agent (independent of fixer), round 4 fourth check |
-| B107 | S1 | Phase 1 profile still said 'The blocked deal closes', credited a chief executive via M section 4, and 'takes 12 to 18 months' (old bugs B54, B66, B98 left in an input file) | work | major | R4 fourth check | fixed unverified | profile.md lines 21, 24, 30 corrected, ledger ids added | none |
+| B107 | S1 | Phase 1 profile still said 'The blocked deal closes', credited a chief executive via M section 4, and 'takes 12 to 18 months' (old bugs B54, B66, B98 left in an input file) | work | major | R4 fourth check | fixed unverified | profile.md rows corrected: Pains 1 and 4, Gains 1; ledger ids added | none |
 | B108 | S1 | Handoff said no critical or major defects in the third check; B98 and B99 were major | process | major | R4 fourth check | fixed unverified | counts corrected | none |
 | B109 | S1 | Phase 1 profile.md was edited but had no FIXED section (rule T9) | process | minor | R5 ChatGPT audit (fresh session, handoff only) | fixed unverified | FIXED section added | none |
 | B110 | S1 | register.md said the profile was unchanged although it was corrected | work | minor | R5 ChatGPT audit (fresh session, handoff only) | fixed unverified | register row corrected | none |
+| B111 | S1 | `01-understand/value-map.md` was changed in this pull request but has no FIXED section (rule T9) | process | minor | R6 pre-audit check script | fixed unverified | FIXED section added, same three rules as profile.md | none |
+| B112 | S1 | Section 14 had no rows for rules T4, T5, T7, T8 and T12, so a dropped rule could go unseen | process | minor | R6 pre-audit check script | fixed unverified | five rows added to section 14 | none |
+| B113 | S1 | Ledger cited profile.md and desk-test.md by line number; adding a FIXED section moved the lines (L14 pointed at the wrong text) | work | minor | R5 independent recheck | fixed unverified | L01, L08, L10b and L14 now cite headings or quoted text | none |
+| B114 | S1 | value-map.md row on 12 to 18 months dropped 'used to take' and 'by the company's account' (B66 wording left in another file) | work | minor | R5 independent recheck | fixed unverified | wording restored, label unchanged | none |
+| B115 | S1 | register.md did not say a FIXED section was added to profile.md and value-map.md | work | minor | R5 independent recheck | fixed unverified | register rows and date rule updated | none |
+| B116 | S1 | Handoff counts and the 'third check' wording were stale | process | minor | R5 independent recheck | fixed unverified | sections 12, 13 and 15 recounted from the log | none |
+| B117 | S1 | Section 14 row T9 did not list every document with a FIXED section | process | minor | R5 independent recheck | fixed unverified | full list; FIXED section also added to desk-test.md, lead-magnets.md and the phase 3 and 4 checks | none |
+| B118 | S1 | Section 14 had no rows for OR1, OR7, OR11, Q1, Q2, Q5, Q10, Q11 and Grades | process | minor | R5 independent recheck | fixed unverified | rows added; rules found not applied are logged as B121 and B122 | none |
+| B119 | S1 | Section 9 manifest left out profile.md, value-map.md, register.md and the source check | process | minor | R5 independent recheck | fixed unverified | manifest completed | none |
+| B120 | S1 | desk-test.md headline '27 of 37 (73 percent) met' is not supported by the second reading; gate 1 pass needs Rahul's decision | work | major | R5 second reader | awaiting owner | see B11 for the second count; question 10 in section 16; result and gate left unchanged | n/a |
+| B121 | S1 | Rules Q1 (lead unit plus supporting units) and Q2 (pairwise order) are not applied in the segment files, and the files do not say so by rule | work | minor | R5 worker, while fixing B118 | open | no category was formed and no ranking ran, because no unit reaches the E2 floor; grouping.md names no lead or supporting unit. To state in grouping.md or apply when the step is run for real | none |
+| B122 | S1 | Rule Q10 (lead segment is the one where Rahul can line up 15 qualified people fastest, recorded on the gate sheet) is not applied; A is called the situation tested first without that reason | work | minor | R5 worker, while fixing B118 | open | needs Rahul's view of whom he can line up; nothing recorded in 02-segment/check.md | none |
 
 ## 14. Dropped-rules check
 | Rule | Where it appears |
@@ -229,19 +241,34 @@ Kinds: work, process, environment, out of scope. Statuses as in the template. "C
 | T1 internal test only | artifact header and status note |
 | T2 no evened counts | artifact A has 5 pains, B 1, overlap audience none; gains marked unranked |
 | T3 drafts only, no git unless asked | nothing sent; push to PR 8 approved by Rahul in this chat |
+| T4 no invented facts, label hypothetical work, no evened counts | ledger and source check; hypothetical labels on profile, value map, artifact |
+| T5 no secrets | no secret or `.env` file read, printed or committed in this pull request |
+| T7 one pull request, handoff in it, GitHub as source | pull request 8 carries this handoff and `Work/meta/handoffs/project-handoff.md` |
+| T8 vicky bare minimum, at most 3 to 4 agents | no vicky task; at most 4 parallel agents per check (agent limit is proposed, not in force) |
+| T12 handoff plus one-line prompt, no hints | round 5 ChatGPT audit used this handoff and "Read this handoff and do what it says." |
 | T6 no deadline | NOW.md line 3; local current-state.md corrected |
-| T9 FIXED section in every document Claude writes | grouping, both checks, ledger, source check, change log, register, profile (after B109), handoff, project handoff |
+| T9 FIXED section in every document Claude writes | in `01-understand/`: profile, value-map, lead-magnets, desk-test, evidence-ledger, ledger-source-check-2026-12-22, check; in `02-segment/`: grouping, check; `03-prepare/check.md`; `04-deliver/check.md`; `register.md`; `changes-2026-12-22.md`; `handoffs/handoff-04.md` (sections 2 and 3); `handoffs/handoff-pre-skill-2026-12-22.md`; `Work/meta/handoffs/project-handoff.md`. No document in the run folder is without one; `NOW.md`, also changed in this pull request, has none (live task list) |
 | T10, T11 | this handoff; section 13 |
 | OR3, OR4, OR8, Q4, Q7 | `02-segment/grouping.md` step 5 |
 | OR5 | artifact tags and ledger types |
 | OR6, OR9 | grouping gate; no ranking made |
 | Q3, Q9 | grouping and check; fallback not applied (section 16) |
 | OR2, OR10 | 2 groups run, 1 parked; lead magnet is a hypothesis, parked |
-No rule found dropped.
+| OR1 analyse, do not list | `02-segment/grouping.md` "Selection and ranking": a judgement (nothing selected) with the evidence and its limits; artifact pains ordered by judgment with the basis stated |
+| OR7 important outputs in artifacts | `artifact/index.html` as the internal test copy; the work itself is in the repository (note in section 3) |
+| OR11 magnets for different stages of information | `01-understand/lead-magnets.md`, one idea for each of five awareness stages |
+| Q1 lead unit plus up to 2 supporting units | not applied: no category formed and no lead unit named (B121) |
+| Q2 pairwise order | not applied: ranking not run (B121) |
+| Q5 thin overlap audience: one research pass or park | `02-segment/grouping.md` step 5: no spend or workaround (L12), so parked with review date 2026-12-29 |
+| Q10 lead segment by 15 qualified people | not applied, nothing recorded on the gate sheet (B122) |
+| Q11 only named failed checks go on | `02-segment/check.md` and the gate in `02-segment/grouping.md`: the run stopped, nothing goes on |
+| Grades E0 to E4 | `01-understand/evidence-ledger.md` and the units table in `02-segment/grouping.md` |
+
+Every rule in section 3 has a row above. Three are not applied in this dry run: Q1 and Q2 (B121) and Q10 (B122).
 
 ## 15. Round result and next step
-- Round 4 result: 98 fixed verified, 5 disputed, 4 awaiting owner, 3 fixed unverified, 2 open, 2 won't fix. Four independent checks ran in round 4. The 3 rows still fixed unverified (B100, B107, B108) need one more check by the next auditor. B11 (second reader on desk-test rows) stays open.
-- New this round: B53 to B106, P01 to P06.
+- Log status now: 98 fixed verified, 16 fixed unverified, 5 disputed, 5 awaiting owner, 2 open, 2 won't fix. Four independent checks ran in round 4, then an independent recheck and a second reader in round 5. The 16 rows fixed unverified (B11, P06, B100, B107, B108, B109, B110, B111, B112, B113, B114, B115, B116, B117, B118, B119) need a check by the next auditor. Open: B121 and B122. The second reading (B11) is done and its result is with Rahul (B120).
+- New in round 4: B53 to B108, P01 to P06. New after it: B109 to B122.
 - Another audit round: worth running once, to recheck the entries that are fixed unverified. After that, under the default stopping rule, stop.
 - Next step for the auditor: follow section 2. Re-check each fixed unverified bug against the files and sources and set it to fixed verified or reopen it; do not re-report any logged bug as new.
 - Next step for anyone continuing the work: wait for Rahul's answers in section 16.
@@ -253,6 +280,10 @@ No rule found dropped.
 4. Q3: with no ranking run, should a "Provisional Category 1: evidence insufficient" label ever be given, and only after the two ranking runs?
 5. DEC-249 and "five segment tests" (B26): where is the live decision, so it can be copied into the repository?
 6. Proof relevance (B51): Secfix described a different problem (separate data, outreach and communication setups, account identity, source precedence, ownership). Should the next proof piece address it?
-7. Replace `current-state.md` in the ChatGPT project Sources with the corrected local copy (P06). Do you want me to?
+7. Done, no answer needed: the stale `current-state.md` was removed from the ChatGPT project Sources on Dec 22 (P06).
 8. Stopping rule: use the default in section 4?
 9. Approve the phase 1 evidence pack (desk-test threshold met on a vendor-story sample, which does not validate the target) so the company list can start?
+10. Desk test and gate 1 (B120): a second reader counts 22 of 37 (59 percent), not 27 of 37 (73 percent), and 22 of 54 on the harshest count. Which do you want?
+   - (1) Keep gate 1 passed with the wording "buyer requirements are the most common stated reason".
+   - (2) Re-run the test with a specific-request definition (one named deal or tender).
+   - (3) Reopen gate 1.

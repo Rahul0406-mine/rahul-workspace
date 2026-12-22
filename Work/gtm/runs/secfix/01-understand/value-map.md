@@ -1,11 +1,16 @@
 # Secfix run 1: value map
 
+## FIXED (only Rahul changes this section)
+- Internal test only; hypothetical, nothing sent. (Rahul, Dec 22)
+- Tag every claim as evidence with its source or as assumption. (Rahul, Dec 19)
+- Do not even out counts. (Rahul, Dec 22)
+
 | Pain or gain | Pain reliever or gain creator | Label | Source |
 | --- | --- | --- | --- |
 | Deal waits for certificate | Guided route to the certificate, platform plus experts | product is evidence (claim); speed effect is **assumption** | M2 |
 | Work still takes staff time | Automated checks (250 plus) and expert support | features are evidence (claim); hours saved untested | M2, F |
 | Onboarding effort | A first-30-days plan that names who does what | **assumption**, a proposal, not a Secfix feature | M7 problem 11 |
-| 12 to 18 months alone | Faster certification (fastest claimed four weeks) | evidence (claim), no method shown | M2 |
+| Doing it yourself used to take 12 to 18 months, by the company's account | Faster certification (fastest claimed four weeks) | evidence (claim), no method shown | M2 |
 | Price hard to forecast | A plain scope and renewal explanation | **assumption**, a proposal | M8 problem 4 |
 
 M is the [master document](../../../../job-hunt/master_docs/secfix.md), F the [findings](../../../../job-hunt/company-research/secfix/vertical-research/findings.yaml).

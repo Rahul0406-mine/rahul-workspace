@@ -12,7 +12,7 @@ One page for the whole product. Each pull request keeps its own handoff with the
 ## Index of pull request handoffs
 | Pull request | Work | Handoff | State |
 | --- | --- | --- | --- |
-| 8 | Secfix run 1 segment pilot (method-only dry run) | `Work/gtm/runs/secfix/handoffs/handoff-04.md` | open; round 4 fixes pushed, independent check and Rahul's answers pending |
+| 8 | Secfix run 1 segment pilot (method-only dry run) | `Work/gtm/runs/secfix/handoffs/handoff-05.md` | open; round 5 fixes pushed, one targeted recheck by ChatGPT pending, Rahul's answers pending (B120 desk test, B121, B122) |
 | earlier | GTM pipeline framework | `Work/gtm/runs/pipeline/handoffs/` | see that folder |
 
 ## State of the work
@@ -25,4 +25,4 @@ One page for the whole product. Each pull request keeps its own handoff with the
 - Check each fix against its source and by an agent that did not make it, before the next audit.
 
 ## For Rahul
-Open questions are in section 16 of each pull request handoff. Right now: `handoff-04.md` section 16.
+Open questions are in section 16 of each pull request handoff. Right now: `handoff-05.md` section 16.
