@@ -9,3 +9,4 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 16:48,h8u840Wm-BI,4-label,p1,35299,0,6375,56,53.0,42.0
 2026-12-23 16:49,h8u840Wm-BI,4-label,p31,43292,0,7146,65,53.0,42.0
 2026-12-23 16:49,h8u840Wm-BI,4-second,all,40174,0,791,10,55.0,43.0
+2026-12-23 16:51,h8u840Wm-BI,5-tag,p1,9283,2309,17369,139,56.0,43.0
