@@ -1,6 +1,6 @@
 # How Air.inc runs outbound as a state machine (condensed)
 
-Source: Tom Bonagura, Deepline, YouTube, 2026-09-24, 09:38. https://www.youtube.com/watch?v=xcmKswWJSY0 (number not checked)
+Source: Tom Bonagura, Deepline, YouTube, 2026-09-24, 09:38. https://www.youtube.com/watch?v=xcmKswWJSY0
 What it is: a talk by a GTM engineer on rebuilding outbound as modular code where every account sits in one named state, recorded at GTM as Code, New York City, 2026-09-22, with audience questions.
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps.
 

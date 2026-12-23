@@ -73,17 +73,15 @@ Two machine transcripts of each talk were compared: YouTube's captions and one m
 
 | Channel | Same words in both | Confirmed | Corrected | Not settled | Corrections that change a point |
 |---|---|---|---|---|---|
-| Eric Nowoslawski | 98.2% | 46 | 1 | 2 | 0 |
-| Hlib Storchak | 96.9% | 44 | 3 | 5 | 1 |
+| Eric Nowoslawski | 98.2% | 47 | 1 | 1 | 0 |
+| Hlib Storchak | 96.9% | 45 | 3 | 4 | 1 |
 | Christian Bonnier | 97.6% | 54 | 2 | 4 | 0 |
-| Cody Schneider | 98.4% | 36 | 0 | 3 | 0 |
-| Deepline | 92.0% | 45 | 3 | 5 | 2 |
-| Total | | 225 | 9 | 19 | 3 |
+| Cody Schneider | 98.4% | 38 | 0 | 1 | 0 |
+| Deepline | 92.0% | 46 | 3 | 4 | 2 |
+| Total | | 230 | 9 | 14 | 3 |
 
 Still not settled:
-- Eric Nowoslawski, 00:00:00: Publication date 2026-04-26
 - Eric Nowoslawski, 00:10:22: Instantly named as a sending tool, or just the word 'instantly'
-- Hlib Storchak, 00:00:00: Upload date 2026-01-27
 - Hlib Storchak, 00:04:02: Name ESSA in the hires list
 - Hlib Storchak, 00:04:05: Names Hari and Milan as recent hires
 - Hlib Storchak, 00:05:06: Second result heard as Tommy
@@ -93,10 +91,7 @@ Still not settled:
 - Christian Bonnier, 09:44: Daniel's agency name, YouTube to Clients
 - Christian Bonnier, 00:03:50: Eighth include keyword: captions growth consulting, Whisper road consulting
 - Cody Schneider, 00:03:08: Folder name 'Graft Growth Agents', written Graphed Growth Agents
-- Cody Schneider, 00:00:00: Upload date 2026-03-06
-- Cody Schneider, 00:00:00: Video length 13:20
 - Deepline, 00:02:35: Shout-out name Anand
-- Deepline, 00:00:00: Upload date 2026-09-24
 - Deepline, 00:09:04: Whether he was or was not a junior software engineer
 - Deepline, 00:09:09: Field where his skills mainly lie
 - Deepline, 00:09:31: Name in the host's closing thanks

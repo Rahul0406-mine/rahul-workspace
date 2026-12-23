@@ -1,6 +1,6 @@
 # Claude Code for cold email lead generation (condensed)
 
-Source: Eric Nowoslawski, YouTube, 2026-04-26, 11:53. https://www.youtube.com/watch?v=RLHzU2_Xl5g (number not checked)
+Source: Eric Nowoslawski, YouTube, 2026-04-26, 11:53. https://www.youtube.com/watch?v=RLHzU2_Xl5g
 What it is: a tutorial on four ways his agency uses Claude Code for cold email lead generation, with a live list build.
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps.
 

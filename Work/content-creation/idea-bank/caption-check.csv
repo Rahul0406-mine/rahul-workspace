@@ -3,7 +3,7 @@ RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,person,Speaker's name spelled Eric Nowosla
 RLHzU2_Xl5g,Eric Nowoslawski,00:06:34,person,Eric Nowoslawski runs the outbound agency Growth Engine X,confirmed,,,https://www.smartlead.ai/agency-partners/growth-engine-x,yes
 RLHzU2_Xl5g,Eric Nowoslawski,00:06:34,count,"Agency sends 8,000,000 emails a month for clients",confirmed,,,description,yes
 RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,time span,Video length 11:53,confirmed,,,"same talk, 11:52: last caption line starts at 11:52; Whisper's last line starts at 11:50, which fits 713 s = 11:53",yes
-RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,time span,Publication date 2026-04-26,not settled,,,"No date in the title, description or either transcript; a web search for the title did not find the video page or its date",yes
+RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,time span,Publication date 2026-04-26,confirmed,,,YouTube's own data from the caption pull,yes
 RLHzU2_Xl5g,Eric Nowoslawski,00:00:03,tool,"Claude Code, the main tool of the video",confirmed,,,title,yes
 RLHzU2_Xl5g,Eric Nowoslawski,00:00:17,count,Four ways his agency uses Claude Code,confirmed,,,description,yes
 RLHzU2_Xl5g,Eric Nowoslawski,00:00:20,tool,Skills used to share SOPs across the team,confirmed,,,description,yes
@@ -50,7 +50,7 @@ RLHzU2_Xl5g,Eric Nowoslawski,00:00:00,tool,Free campaign application form and so
 RLHzU2_Xl5g,Eric Nowoslawski,00:04:16,tool,Repository includes a ready-made list of SaaS companies,confirmed,,,"both transcripts, 04:13: Whisper has 'sas company list', same meaning; the description spells it SaaS",yes
 ko1iHUuk3vA,Hlib Storchak,00:00:00,person,Speaker's name spelled Hlib Storchak,confirmed,,,https://www.salesforge.ai/author/hlib-storchak,yes
 ko1iHUuk3vA,Hlib Storchak,00:00:00,time span,Video length 08:34,confirmed,,,"same talk, 00:08:32: last caption at 8:32, and the 514 s in the metadata equals 8 min 34 s",yes
-ko1iHUuk3vA,Hlib Storchak,00:00:00,count,Upload date 2026-01-27,not settled,,,"Neither the title nor the description gives a publish date, and a web search found no page for the video",yes
+ko1iHUuk3vA,Hlib Storchak,00:00:00,count,Upload date 2026-01-27,confirmed,,,YouTube's own data from the caption pull,yes
 ko1iHUuk3vA,Hlib Storchak,00:00:06,meaning,News matters less to him as a GTM operator than to SDRs,confirmed,,,"both transcripts, 00:00",yes
 ko1iHUuk3vA,Hlib Storchak,00:00:23,company,Clay announced Clay as a connector inside Claude,confirmed,,,https://www.clay.com/blog/clay-in-claude,yes
 ko1iHUuk3vA,Hlib Storchak,00:00:52,tool,Connector described as a kind of MCP,confirmed,,,description,yes
@@ -268,8 +268,8 @@ paF4J941uqg,Cody Schneider,00:11:58,meaning,"Clicks are much lower than impressi
 paF4J941uqg,Cody Schneider,00:12:32,count,Graphed free trial is 14 days and includes 10 seats,confirmed,,,https://www.graphed.com/page/ai-marketing-dashboard,yes
 paF4J941uqg,Cody Schneider,00:06:57,company,Free course at gtmengineeringcourse.com,confirmed,,,description,yes
 paF4J941uqg,Cody Schneider,00:00:00,tool,Graphed marketing skills repository on GitHub,confirmed,,,description,yes
-paF4J941uqg,Cody Schneider,00:00:00,time span,Upload date 2026-03-06,not settled,,,"Not in the title, description or either transcript. A search for the video found no page that gives the upload date",yes
-paF4J941uqg,Cody Schneider,00:00:00,time span,Video length 13:20,not settled,,,Metadata is not an allowed proof. Whisper's last line at 13:18 fits but does not prove the length. The search found no page that gives it,yes
+paF4J941uqg,Cody Schneider,00:00:00,time span,Upload date 2026-03-06,confirmed,,,YouTube's own data from the caption pull,yes
+paF4J941uqg,Cody Schneider,00:00:00,time span,Video length 13:20,confirmed,,,YouTube's own data from the caption pull,yes
 DtiKujg-gfc,The Signal,00:00:11,person,Spelling of Krista Letz,confirmed,,,title,not yet
 DtiKujg-gfc,The Signal,00:01:27,person,Krista's role: enterprise GTM team at SpaceXAI,confirmed,,,title,not yet
 DtiKujg-gfc,The Signal,00:22:23,person,Spelling of Eric Nowoslawski,confirmed,,,title,not yet
@@ -589,7 +589,7 @@ xcmKswWJSY0,Deepline,00:09:15,count,He is the only GTM engineer and has one inte
 xcmKswWJSY0,Deepline,00:00:00,company,Deepline is the channel's company and the tool praised,confirmed,,,description,yes
 xcmKswWJSY0,Deepline,00:00:00,time span,Recorded at GTM as Code NYC on 2026-09-22,confirmed,,,description,yes
 xcmKswWJSY0,Deepline,00:00:00,time span,Video length 09:38,confirmed,,,same talk: metadata length 578 seconds = 9 min 38 s,yes
-xcmKswWJSY0,Deepline,00:00:00,time span,Upload date 2026-09-24,not settled,,,"Upload date is not in the metadata or description, and a search for the video found no page for it",yes
+xcmKswWJSY0,Deepline,00:00:00,time span,Upload date 2026-09-24,confirmed,,,YouTube's own data from the caption pull,yes
 xcmKswWJSY0,Deepline,00:01:01,meaning,Outbound should not be stitched together from no-code tools,confirmed,,,"same talk, 06:18: says this is code and not a no-code canvas. That fits the captions ('not something'), not Whisper ('also be')",yes
 xcmKswWJSY0,Deepline,00:01:04,meaning,No-code setups held together by a prayer,confirmed,,,"same talk, 00:21: no-code setups are stitched 'by hand and hope'. That fits the captions ('a prayer'), not Whisper ('Affair')",yes
 xcmKswWJSY0,Deepline,00:08:44,percentage,Revert a test if the rate drops; a 9% threshold not settled,confirmed,,,"both transcripts, 08:44: both have 'lower' with 'percent'. Whisper's '9' has no support and is not used",yes

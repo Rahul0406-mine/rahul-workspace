@@ -1,6 +1,6 @@
 # Clay inside Claude (condensed)
 
-Source: Hlib Storchak, YouTube, 2026-01-27, 08:34. https://www.youtube.com/watch?v=ko1iHUuk3vA (number not checked)
+Source: Hlib Storchak, YouTube, 2026-01-27, 08:34. https://www.youtube.com/watch?v=ko1iHUuk3vA
 What it is: a short demo of the Clay connector in Claude. It researches a company's recent hires, finds a decision maker, writes a personalised cold email and finds the email address.
 Condensed in Claude's words from the auto captions. Every claim and figure is the speaker's, not checked. Times in brackets are video timestamps. Lines marked [description] come from the video description, not the spoken video.
 
