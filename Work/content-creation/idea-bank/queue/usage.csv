@@ -39,3 +39,7 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 17:20,Vo9VUnzYqpw,3-extract,all,9215,0,28636,208,81.0,45.0
 2026-12-23 17:20,Vo9VUnzYqpw,3-topic-names,all,2707,0,103,4,83.0,45.0
 2026-12-23 17:21,Vo9VUnzYqpw,3-merge,all,8644,0,12619,94,83.0,45.0
+2026-12-23 17:22,Vo9VUnzYqpw,4-label,p1,45951,0,5401,47,85.0,45.0
+2026-12-23 17:22,Vo9VUnzYqpw,4-label,p65,49068,0,6149,54,85.0,45.0
+2026-12-23 17:22,Vo9VUnzYqpw,4-label,p33,53325,0,6375,57,85.0,45.0
+2026-12-23 17:23,Vo9VUnzYqpw,4-second,all,64204,0,859,11,90.0,45.0
