@@ -28,7 +28,7 @@ None yet.
 ## Where they started: hand-recorded Looms
 - Taylor: they began about two and a half to three years ago, recording Loom after Loom in an Airbnb in the bush. [02:12]
 - Taylor: each video was made on the prospect's own website. [02:12]
-- Taylor: Daniel was the one recording, and a clip of him is shown on screen. [02:12]
+- Taylor: Daniel was the one recording, and a clip of him is shown on screen. (name not checked) [02:12]
 - Daniel: the video opens with a friendly greeting by first name and his own name. [02:12]
 - Daniel: he says he wanted to get in touch and so made a quick Loom. [02:41]
 - Taylor: an example opener apologised for adding to the prospect's emails and said a quick video was made about their website. [02:12]
