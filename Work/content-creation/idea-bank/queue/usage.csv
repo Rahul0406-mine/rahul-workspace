@@ -43,3 +43,5 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 17:22,Vo9VUnzYqpw,4-label,p65,49068,0,6149,54,85.0,45.0
 2026-12-23 17:22,Vo9VUnzYqpw,4-label,p33,53325,0,6375,57,85.0,45.0
 2026-12-23 17:23,Vo9VUnzYqpw,4-second,all,64204,0,859,11,90.0,45.0
+2026-12-23 17:24,Vo9VUnzYqpw,5-tag,p1,7281,2309,12838,101,91.0,46.0
+2026-12-23 17:24,Vo9VUnzYqpw,5-tag,p2,7644,2309,13325,107,91.0,46.0
