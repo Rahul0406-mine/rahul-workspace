@@ -464,6 +464,29 @@
      "where": "Side topics, line 184"
     }
    }
+  },
+  "pudUuhy5BgQ": {
+   "title": "If I Started as a GTM Engineer in 2026, I'd Do This",
+   "speaker": "Michael Saruggia",
+   "file": "Work/condensed/if-i-started-as-a-gtm-engineer-in.md",
+   "link": "https://www.youtube.com/watch?v=pudUuhy5BgQ",
+   "interests": {
+    "GTM engineer training program": {
+     "kind": "own-offer",
+     "seen_in": "pudUuhy5BgQ",
+     "where": "Side topics, line 132"
+    },
+    "GTM engineering consulting and implementations": {
+     "kind": "own-offer",
+     "seen_in": "pudUuhy5BgQ",
+     "where": "Side topics, line 134"
+    },
+    "AI and GTM engineering playbooks": {
+     "kind": "own-offer",
+     "seen_in": "pudUuhy5BgQ",
+     "where": "Side topics, line 135"
+    }
+   }
   }
  },
  "topics": {
@@ -3083,6 +3106,15 @@
      "quote": "The captions say this allows a \"limited number\" of users and of LinkedIn accounts; the meaning is unclear and may be the reverse. [00:04:30]",
      "where": "Step 3: sequences in Salesforge, line 76",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Layer 2 of the tech stack, sending providers, covers email, LinkedIn DM and cold calling, with Smartlead, HeyReach and Salesfinity. Learn these three senders, since any other need is a mix of them; sending tools have many variants, such as Instantly or EmailBison in place of Smartlead, with the same interface and features. [00:03:03, 00:03:30, 00:03:54]",
+     "quote": "| 2. Sending providers | Email, LinkedIn DM and cold calling | Smartlead, HeyReach, Salesfinity | 00:03:03, 00:03:30 |",
+     "where": "Tech stack, line 36",
+     "source": "pudUuhy5BgQ"
     }
    ],
    "related": {
@@ -3191,6 +3223,17 @@
       "quote": null,
       "where": null
      }
+    ],
+    "gtm engineering": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "part-of",
+      "from": "email sequencers",
+      "to": "gtm engineering",
+      "reason": "Sending providers are one layer of the GTM engineering stack.",
+      "quote": "| 2. Sending providers | Email, LinkedIn DM and cold calling | Smartlead, HeyReach, Salesfinity | 00:03:03, 00:03:30 |",
+      "where": "Tech stack, line 36"
+     }
     ]
    },
    "sources": [
@@ -3205,7 +3248,8 @@
     "h8u840Wm-BI",
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
-    "Ouq5ayjDmmI"
+    "Ouq5ayjDmmI",
+    "pudUuhy5BgQ"
    ]
   },
   "list building": {
@@ -6470,6 +6514,15 @@
      "quote": "she uses Dock and finds it addictive",
      "where": "Side topics, line 163",
      "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Advanced route: an API call uses JSON, which you do not need to learn; describe the need to regular Claude (not Claude Code), let it write the JSON, then change the variables. He puts this at 99.99 percent of cases. [00:06:16, 00:06:45]",
+     "quote": "Example, advanced route: an API call uses JSON, which you do not need to learn. [00:06:16]",
+     "where": "Coding, line 60",
+     "source": "pudUuhy5BgQ"
     }
    ],
    "related": {
@@ -6743,6 +6796,28 @@
       "quote": "built with Claude Code",
       "where": "How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4"
      }
+    ],
+    "winning first clients": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "winning first clients",
+      "reason": "Claude is used to generate the lead generation ideas pitched to past colleagues.",
+      "quote": "Generate the ideas with Claude for a target domain, then pitch them. [00:15:52, 00:16:23]",
+      "where": "Actions and next steps (his route to a first client), line 25"
+     }
+    ],
+    "workflow automation": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "contrasts-with",
+      "from": "ai assistants in outbound",
+      "to": "workflow automation",
+      "reason": "He says automation tools are now useless because Claude can put the described need live.",
+      "quote": "Claim: Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20]",
+      "where": "Tech stack, line 48"
+     }
     ]
    },
    "sources": [
@@ -6760,7 +6835,8 @@
     "dWLu_pxswo8",
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
-    "SIXvzGXWwPk"
+    "SIXvzGXWwPk",
+    "pudUuhy5BgQ"
    ]
   },
   "pain research": {
@@ -8575,6 +8651,33 @@
      "quote": "The description sells a done-for-you RevOps build service through a Frontal link (go.frontal.so); the speaker gains from it. [description]",
      "where": "Side topics, line 184",
      "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "GTM engineer training program",
+     "text": "He sells a GTM engineer training program, linked in the description: more than 100 people trained and 50 reviews, a refund if you don't land a client within 90 days, one-to-one support on skills, offers and clients, and a full curriculum and prospecting routine built for his students (number not checked). [00:17:44]",
+     "quote": "He sells a GTM engineer training program (link in the description): more than 100 people trained and 50 reviews, a refund if you don't land a client within 90 days, plus one-to-one support on skills, offers and clients. (number not checked) [00:17:44]",
+     "where": "Side topics, line 132",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "GTM engineering consulting and implementations",
+     "text": "He sells outbound and GTM engineering implementations to B2B tech companies by call, per the video description. [00:00:00]",
+     "quote": "He sells outbound and GTM engineering implementations to B2B tech companies by call (description). [00:00:00]",
+     "where": "Side topics, line 134",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "AI and GTM engineering playbooks",
+     "text": "He sells AI and GTM engineering playbooks, a 99 dollar guide, per the video description. [00:00:00]",
+     "quote": "He sells AI and GTM engineering playbooks, a 99 dollar guide (description). [00:00:00]",
+     "where": "Side topics, line 135",
+     "source": "pudUuhy5BgQ"
     }
    ],
    "related": {},
@@ -8597,7 +8700,8 @@
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
     "DoPx2vGYkoA",
-    "Ouq5ayjDmmI"
+    "Ouq5ayjDmmI",
+    "pudUuhy5BgQ"
    ]
   },
   "personalization": {
@@ -9801,6 +9905,42 @@
      "quote": "The channel names him as ColdIQ co-founder; ColdIQ is not pitched in the video itself. [channel name]",
      "where": "Side topics, line 185",
      "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "GTM engineer training program",
+     "text": "He says he has trained over 120 GTM engineers one to one, which he calls probably a world record (number not checked). [00:00:50]",
+     "quote": "Credential: he has trained over 120 GTM engineers one to one, which he calls probably a world record. (number not checked) [00:00:50]",
+     "where": "Position, line 13",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "He calls himself one of the first GTM engineers in the world. [00:00:50]",
+     "quote": "Credential: he calls himself one of the first GTM engineers in the world. [00:00:50]",
+     "where": "Position, line 14",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "GTM engineering consulting and implementations",
+     "text": "He consults well-known companies on GTM engineering processes and AI operations. The video description lists past advisory clients: Beamery, Vidyard, Teramind, Carepay, Sendcloud, Procore, Appcues, HeyReach and Isendu (exited) (names not checked). [00:00:00, 00:01:13]",
+     "quote": "Credential: he consults well-known companies on GTM engineering processes and AI operations. [00:01:13]",
+     "where": "Position, line 15",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He calls himself probably the most expensive GTM engineer out there. [00:05:18]",
+     "quote": "Credential: he calls himself probably the most expensive GTM engineer out there. [00:05:18]",
+     "where": "Position, line 16",
+     "source": "pudUuhy5BgQ"
     }
    ],
    "related": {},
@@ -9820,7 +9960,8 @@
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
     "SIXvzGXWwPk",
-    "Ouq5ayjDmmI"
+    "Ouq5ayjDmmI",
+    "pudUuhy5BgQ"
    ]
   },
   "data enrichment": {
@@ -10163,6 +10304,15 @@
      "quote": "You can look up each prospect's role. [00:08:51]",
      "where": "Step 6: finding prospects with LeadsForge, line 105",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Claude has no data of its own and needs Deepline to connect the stack, while Clay already has this built in. [00:03:03]",
+     "quote": "Claude has no data of its own and needs Deepline to connect the stack; Clay already has this built in. [00:03:03]",
+     "where": "Tech stack, line 45",
+     "source": "pudUuhy5BgQ"
     }
    ],
    "related": {
@@ -10328,7 +10478,8 @@
     "dWLu_pxswo8",
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "pudUuhy5BgQ"
    ]
   },
   "account research": {
@@ -11340,6 +11491,159 @@
      "quote": "The speaker says anyone can take a workshop and build an outreach system. [00:11:11]",
      "where": "What to look for in a GTM engineer, line 46",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Most people making GTM engineering content are confused because the role is new, so following them leads the wrong way. Many with the GTM engineer title or headline have earned close to nothing, so their advice earns nothing either. [00:00:22, 00:00:50]",
+     "quote": "Main claim: most people making GTM engineering content are confused because the role is new, so following them leads the wrong way. [00:00:22]",
+     "where": "Position, line 11",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "GTM engineering job descriptions all list different tools and requirements, so he splits the stack into four or five layers. [00:01:42, 00:02:09]",
+     "quote": "Job descriptions all list different tools and requirements; he splits the stack into four or five layers. [00:01:42, 00:02:09]",
+     "where": "Tech stack, line 31",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Layer 1 of the tech stack, sales operations, covers managing and organising B2B data for outbound, RevOps, content or anything else. For that layer Claude and Clay are the only tools worth learning, and they are enough; he claims anyone naming a different tool is selling it or is broke. [00:02:09, 00:02:38]",
+     "quote": "| 1. Sales operations | Managing and organising B2B data for outbound, RevOps, content or anything else | Claude and Clay | 00:02:09, 00:02:38 |",
+     "where": "Tech stack, line 35",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He calls the sales operations layer the most important layer of the GTM engineering stack. [00:02:09]",
+     "quote": "He calls the sales operations layer the most important. [00:02:09]",
+     "where": "Tech stack, line 40",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Clay is better with bigger companies, while Claude plus Deepline is better for a smaller productised service and for moving faster (Deepline name not checked). [00:02:38, 00:03:03]",
+     "quote": "Clay is better with bigger companies. [00:02:38]",
+     "where": "Tech stack, line 43",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "You do not need to code to be a GTM engineer, especially now that Claude exists; he cannot code and says he has not written code himself in five years while seeing almost every case possible. He claims people saying non-coders are not GTM engineers are broke and do not know what they are talking about. [00:05:18, 00:05:47]",
+     "quote": "Claim: people saying non-coders are not GTM engineers are broke and do not know what they are talking about. [00:05:18]",
+     "where": "Coding, line 56",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For anything custom, ask the admin, though he says it will never come up. [00:06:45]",
+     "quote": "For anything custom, ask the admin, though he says it will never come up. [00:06:45]",
+     "where": "Coding, line 63",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "He uses a chart by an unknown author, shown on screen, that splits GTM engineering into business acumen, technical skills and soft skills, and agrees that most viewers lack technical skills. [00:12:06]",
+     "quote": "He uses a chart by an unknown author (shown on screen): GTM engineering is business acumen, technical skills and soft skills. [00:12:06]",
+     "where": "Skills, line 97",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Technical skills for GTM engineering are not programming: they are the tech stack, deliverability, connecting the stack, Clay and Claude, basic sending providers (especially inside Clay and Claude), prompt engineering and basic if/else logic. [00:13:29, 00:13:59]",
+     "quote": "| Technical | Not programming; the tech stack; deliverability; connecting the stack; Clay and Claude; basic sending providers, especially inside Clay and Claude; prompt engineering; basic if/else logic | 00:13:29, 00:13:59 |",
+     "where": "Skills, line 107",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Business acumen for GTM engineering covers sales psychology and messaging, writing copy, building lists, offers and lead magnets, and knowing which KPIs matter to VPs. [00:13:59, 00:14:26]",
+     "quote": "| Business acumen | Sales psychology and messaging; writing copy; building lists, offers and lead magnets; knowing which KPIs matter to VPs | 00:13:59, 00:14:26 |",
+     "where": "Skills, line 108",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Soft skills for GTM engineering cover empathy and communication, collaborating and negotiating, managing expectations, building things that make sense, and picking use cases well, a point he stresses as huge. [00:13:00, 00:14:26]",
+     "quote": "Soft skills cover managing expectations and building things that make sense. [00:13:00]",
+     "where": "Skills, line 102",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Engineers make poor GTM engineering candidates because they are too technical and overcomplicate. [00:12:06, 00:12:34]",
+     "quote": "Claim: engineers make poor GTM engineering candidates because they are too technical and overcomplicate. [00:12:06, 00:12:34]",
+     "where": "Skills, line 99",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Aim to be the best at bringing business results. Few can speak with a board or a VP, find the team's real problems, propose fixes and share them with the team. [00:12:34, 00:13:00]",
+     "quote": "Rule: aim to be the best at bringing business results. [00:12:34]",
+     "where": "Skills, line 100",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Many people join as GTM engineers, build technical things for nights, bring no results and are fired 90 days later. [00:13:00]",
+     "quote": "Warning: many join, build technical things for nights, bring no results and are fired 90 days later. [00:13:00]",
+     "where": "Skills, line 103",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "GTM engineering is here to stay, like the growth marketer in B2C, still around after 20 years; the captions mention 'five years' with unclear meaning. [00:18:13, 00:18:43]",
+     "quote": "He says GTM engineering is here to stay; the captions mention \"five years\" with unclear meaning. [00:18:13, 00:18:43]",
+     "where": "Future of the role, line 125",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "GTM engineer is one of the most trending job titles in tech. It is now mainly in the US, Canada and London and expanding, so he expects it to grow 100 times. [00:18:43]",
+     "quote": "He calls it one of the most trending job titles in tech. [00:18:43]",
+     "where": "Future of the role, line 127",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Build your own territory in GTM engineering; there are many openings. [00:19:07]",
+     "quote": "Rule: build your own territory; there are many openings. [00:19:07]",
+     "where": "Future of the role, line 129",
+     "source": "pudUuhy5BgQ"
     }
    ],
    "related": {
@@ -11385,6 +11689,15 @@
       "reason": "Building systems and connecting tools is listed as one of the GTM engineer's technical skills.",
       "quote": "Building systems and connecting tools",
       "where": "Skill stack, line 70"
+     },
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "part-of",
+      "from": "workflow automation",
+      "to": "gtm engineering",
+      "reason": "Automation is one layer of the GTM engineering stack.",
+      "quote": "| 3. Automation | Workflow tools | Make, n8n, Zapier | 00:03:54 |",
+      "where": "Tech stack, line 37"
      }
     ],
     "offer testing": [
@@ -11418,11 +11731,29 @@
       "reason": null,
       "quote": null,
       "where": null
+     },
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "hiring and job search",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ],
     "career development": [
      {
       "source": "DoPx2vGYkoA",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "career development",
+      "reason": null,
+      "quote": null,
+      "where": null
+     },
+     {
+      "source": "pudUuhy5BgQ",
       "type": "unknown",
       "from": "gtm engineering",
       "to": "career development",
@@ -11441,6 +11772,50 @@
       "quote": null,
       "where": null
      }
+    ],
+    "service business models": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "service business models",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "winning first clients": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "winning first clients",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "email sequencers": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "part-of",
+      "from": "email sequencers",
+      "to": "gtm engineering",
+      "reason": "Sending providers are one layer of the GTM engineering stack.",
+      "quote": "| 2. Sending providers | Email, LinkedIn DM and cold calling | Smartlead, HeyReach, Salesfinity | 00:03:03, 00:03:30 |",
+      "where": "Tech stack, line 36"
+     }
+    ],
+    "crm and pipeline management": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "part-of",
+      "from": "crm and pipeline management",
+      "to": "gtm engineering",
+      "reason": "CRM is one layer of the GTM engineering stack.",
+      "quote": "| 4. CRM | Customer records | HubSpot, Salesforce | 00:04:20 |",
+      "where": "Tech stack, line 38"
+     }
     ]
    },
    "sources": [
@@ -11448,7 +11823,8 @@
     "DtiKujg-gfc",
     "dWLu_pxswo8",
     "dvSdi86fa9A",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "pudUuhy5BgQ"
    ]
   },
   "seo content": {
@@ -13002,11 +13378,50 @@
      "quote": "Create deal for each opportunity, so Apollo works as the CRM.",
      "where": "Part 7: website visitors, tasks and pipeline, line 170",
      "source": "9ZgJyU9OCx0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Layer 4 of the tech stack, CRM, holds customer records in HubSpot or Salesforce, which is where the money is. Attio is for broke companies, so he says not to learn it (Attio name not checked). [00:04:20]",
+     "quote": "| 4. CRM | Customer records | HubSpot, Salesforce | 00:04:20 |",
+     "where": "Tech stack, line 38",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Only basic fluency in HubSpot or Salesforce is needed, not expertise, because client companies on these CRMs usually already have an admin and you just talk to them. [00:04:20, 00:04:48]",
+     "quote": "Rule: only basic fluency in HubSpot or Salesforce is needed, not expertise. [00:04:20]",
+     "where": "Tech stack, line 51",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Ask the HubSpot admin for a list of closed-lost deals, then pull it into Clay, or into Claude through Deepline. [00:04:48, 00:05:18]",
+     "quote": "Example: ask the HubSpot admin for a list of closed-lost deals, then pull it into Clay, or into Claude through Deepline. [00:04:48, 00:05:18]",
+     "where": "Tech stack, line 53",
+     "source": "pudUuhy5BgQ"
     }
    ],
-   "related": {},
+   "related": {
+    "gtm engineering": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "part-of",
+      "from": "crm and pipeline management",
+      "to": "gtm engineering",
+      "reason": "CRM is one layer of the GTM engineering stack.",
+      "quote": "| 4. CRM | Customer records | HubSpot, Salesforce | 00:04:20 |",
+      "where": "Tech stack, line 38"
+     }
+    ]
+   },
    "sources": [
-    "9ZgJyU9OCx0"
+    "9ZgJyU9OCx0",
+    "pudUuhy5BgQ"
    ]
   },
   "workflow automation": {
@@ -13106,6 +13521,23 @@
      "quote": "His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47]",
      "where": "Which actors fit which agency, line 74",
      "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Layer 3 of the tech stack, automation, is workflow tools such as Make, n8n and Zapier. He claims Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20]",
+     "quote": "| 3. Automation | Workflow tools | Make, n8n, Zapier | 00:03:54 |",
+     "where": "Tech stack, line 37",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Simple route without code: send a notification from Claude or Clay to Slack with a ready-made connector at the click of a button. [00:05:47, 00:06:16]",
+     "quote": "Example, simple route: send a notification from Claude or Clay to Slack with a ready-made connector at the click of a button. [00:05:47, 00:06:16]",
+     "where": "Coding, line 59",
+     "source": "pudUuhy5BgQ"
     }
    ],
    "related": {
@@ -13118,6 +13550,15 @@
       "reason": "Building systems and connecting tools is listed as one of the GTM engineer's technical skills.",
       "quote": "Building systems and connecting tools",
       "where": "Skill stack, line 70"
+     },
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "part-of",
+      "from": "workflow automation",
+      "to": "gtm engineering",
+      "reason": "Automation is one layer of the GTM engineering stack.",
+      "quote": "| 3. Automation | Workflow tools | Make, n8n, Zapier | 00:03:54 |",
+      "where": "Tech stack, line 37"
      }
     ],
     "outbound system architecture": [
@@ -13141,13 +13582,25 @@
       "quote": "| Automation agency | Any actor | A step inside larger workflows | 00:04:47 |",
       "where": "Which actors fit which agency, line 72"
      }
+    ],
+    "ai assistants in outbound": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "contrasts-with",
+      "from": "ai assistants in outbound",
+      "to": "workflow automation",
+      "reason": "He says automation tools are now useless because Claude can put the described need live.",
+      "quote": "Claim: Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20]",
+      "where": "Tech stack, line 48"
+     }
     ]
    },
    "sources": [
     "9ZgJyU9OCx0",
     "dWLu_pxswo8",
     "dvSdi86fa9A",
-    "Ouq5ayjDmmI"
+    "Ouq5ayjDmmI",
+    "pudUuhy5BgQ"
    ]
   },
   "work logging and handoff": {
@@ -15333,6 +15786,51 @@
      "quote": "Owns a number. [00:11:11]",
      "where": "What to look for in a GTM engineer, line 43",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Good full-time GTM engineer openings are mainly in the US and Canada: Toronto in Canada, and New York, San Francisco and perhaps Miami in the US; outside the US and Canada there is basically nothing full-time. Pay is six figures, 150K to 200K, with extreme cases at 300K to 500K a year. [00:08:11, 00:08:40, 00:09:38]",
+     "quote": "| Full-time job | Good openings mainly in the US and Canada | Six figures, 150K to 200K; extreme cases 300K to 500K a year | 00:08:11, 00:08:40, 00:09:38 |",
+     "where": "Three ways to earn, line 74",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A full-time GTM engineer job suits people who already have mid-market or startup experience. [00:08:40]",
+     "quote": "Full-time suits people who already have mid-market or startup experience. [00:08:40]",
+     "where": "Three ways to earn, line 80",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "To check GTM engineer pay, search LinkedIn Jobs for 'GTM engineer', sort by this week, and check the ranges. The ranges he reads out are 150K to 250K, 110K to 150K and 130K to 175K. [00:10:37]",
+     "quote": "Method: search LinkedIn Jobs for \"GTM engineer\", sort by this week, and check the ranges. [00:10:37]",
+     "where": "Salary evidence, line 88",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Very few people apply to GTM engineer roles; by comparison, he says an OpenAI role in that pay range could get 500 applications in two hours (OpenAI name not checked). [00:10:37, 00:11:07]",
+     "quote": "Claim: very few people apply to these roles. [00:10:37]",
+     "where": "Salary evidence, line 90",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Some companies pay a lot, so position yourself for the best openings. Outside the US, companies offering a Clay or GTM expert about 600 a month are simply not your ideal customer, so do not get angry; he also saw VP sales roles in the US offered at 7,000 dollars a year, which he calls a joke. [00:11:07, 00:11:36]",
+     "quote": "Outside the US, companies offering a Clay or GTM expert about 600 a month are simply not your ideal customer; do not get angry. [00:11:07, 00:11:36]",
+     "where": "Salary evidence, line 92",
+     "source": "pudUuhy5BgQ"
     }
    ],
    "related": {
@@ -15345,13 +15843,34 @@
       "reason": null,
       "quote": null,
       "where": null
+     },
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "hiring and job search",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "service business models": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "unknown",
+      "from": "service business models",
+      "to": "hiring and job search",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ]
    },
    "sources": [
     "Wnwr4UOdpjQ",
     "dWLu_pxswo8",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "pudUuhy5BgQ"
    ]
   },
   "outbound metrics": {
@@ -16235,6 +16754,33 @@
      "quote": "The speaker says people who become GTM engineers stop waiting for others to build infrastructure and build it themselves. [00:11:40]",
      "where": "Actions and next steps, line 25",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The first milestone for a new GTM engineer is the first client, not a certification, and he calls it the biggest unlock. Skip learning to code and certifications and go straight to closing a first client. [00:18:13, 00:19:07]",
+     "quote": "First milestone is the first client, not a certification; he calls it the biggest unlock. [00:18:13]",
+     "where": "Position, line 17",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Put time and energy into what helps you earn from the skill. The end goal is earning the most, not being the most technical, and he calls the most technical the most stupid. [00:06:45]",
+     "quote": "Rule: put time and energy into what helps you earn from the skill. [00:06:45]",
+     "where": "Position, line 19",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "No entrepreneur hires you for a certification. He calls certification procrastination that only feels productive, and unpaid work for nothing. [00:07:15, 00:07:45]",
+     "quote": "Claim: no entrepreneur hires you for a certification. [00:07:15]",
+     "where": "Certifications, line 66",
+     "source": "pudUuhy5BgQ"
     }
    ],
    "related": {
@@ -16247,12 +16793,22 @@
       "reason": null,
       "quote": null,
       "where": null
+     },
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "career development",
+      "reason": null,
+      "quote": null,
+      "where": null
      }
     ]
    },
    "sources": [
     "dWLu_pxswo8",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "pudUuhy5BgQ"
    ]
   },
   "ideal customer profile": {
@@ -17282,6 +17838,192 @@
    },
    "sources": [
     "Ouq5ayjDmmI"
+   ]
+  },
+  "service business models": {
+   "name": "Service business models",
+   "aliases": [
+    "agency model",
+    "consulting",
+    "pilot pricing",
+    "productised service",
+    "retainers"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "GTM engineering consulting and implementations",
+     "text": "Consulting is his own business and the route he rates best and picks: a few high-ticket clients, a 90-day pilot then a retainer, embedded with the team, at a 10,000 a month retainer per client. The pilot is usually 25,000 dollars over 90 days with set KPIs and deliverables; after it he sells a retainer, selling a retainer directly happens far less often, and his pitch is working one to one with the team as an embedded operator. [00:08:40, 00:09:08, 00:10:07]",
+     "quote": "| Consulting (his route, his pick) | Few high-ticket clients, 90-day pilot then retainer, embedded with the team | 10,000 a month retainer per client | 00:08:40, 00:10:07 |",
+     "where": "Three ways to earn, line 75",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A productised service or agency charges pay per meeting, pay per lead or a small retainer, for example a 2K service across 50 clients. [00:09:08, 00:09:38, 00:10:07]",
+     "quote": "| Productised service / agency | Pay per meeting, pay per lead or small retainer | For example a 2K service across 50 clients | 00:09:08, 00:09:38, 00:10:07 |",
+     "where": "Three ways to earn, line 76",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "GTM engineering consulting and implementations",
+     "text": "An agency has lower margin and profit because of costs and a pricier tech stack, while as a consultant he does not pay for the tech stack. [00:10:07]",
+     "quote": "Agency has lower margin and profit because of costs and a pricier tech stack. [00:10:07]",
+     "where": "Three ways to earn, line 84",
+     "source": "pudUuhy5BgQ"
+    }
+   ],
+   "related": {
+    "gtm engineering": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "service business models",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "hiring and job search": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "unknown",
+      "from": "service business models",
+      "to": "hiring and job search",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "pudUuhy5BgQ"
+   ]
+  },
+  "winning first clients": {
+   "name": "Winning first clients",
+   "aliases": [
+    "client acquisition",
+    "first client",
+    "landing clients",
+    "lead magnets for clients",
+    "network outreach",
+    "personal positioning"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Rebrand your profile purely as a GTM engineer and do not mix it with a VP sales positioning. GTM engineering is very hot now, so a pure positioning makes services easier to sell. [00:14:26, 00:14:54]",
+     "quote": "Rebrand your profile purely as a GTM engineer; do not mix it with a VP sales positioning. [00:14:26, 00:14:54]",
+     "where": "Actions and next steps (his route to a first client), line 23",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "Using the GTM engineer keyword alone should bring leads to your DMs. He says people cold email him with openings all the time. [00:14:54, 00:15:23]",
+     "quote": "Using the GTM engineer keyword alone should bring leads to the DMs; he says people cold email him with openings all the time. [00:14:54, 00:15:23]",
+     "where": "First client, details, line 113",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Reach out to past colleagues and offer three lead generation ideas for their current company. The message notes it is great they now work at their company, says you wrote down three lead generation ideas and asks if you can send them; it shows what Clay and GTM engineering can do. [00:15:23, 00:15:52]",
+     "quote": "Reach out to past colleagues and offer three lead generation ideas for their current company. [00:15:23]",
+     "where": "Actions and next steps (his route to a first client), line 24",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Generate the lead generation ideas with Claude for a target domain, then pitch them. Example prompt for a HubSpot target: using Clay and Claude knowledge, find three creative lead generation ideas for HubSpot.com; he says the ideas come back fairly decent. [00:15:52, 00:16:23]",
+     "quote": "Generate the ideas with Claude for a target domain, then pitch them. [00:15:52, 00:16:23]",
+     "where": "Actions and next steps (his route to a first client), line 25",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Record a Loom showing how each lead generation idea would work. [00:16:23]",
+     "quote": "Record a Loom showing how each idea would work. [00:16:23]",
+     "where": "Actions and next steps (his route to a first client), line 26",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Post content on one channel, starting with LinkedIn, about your work, your flows and the problems you solve. [00:16:23]",
+     "quote": "Post content on one channel, starting with LinkedIn, about your work, flows and the problems you solve. [00:16:23]",
+     "where": "Actions and next steps (his route to a first client), line 27",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Build a lead magnet that gives value at scale, then upsell services; the favour through a lead magnet starts the conversation. Example lead magnet target: San Francisco startups that recently raised money. [00:16:49, 00:17:17]",
+     "quote": "Build a lead magnet that gives value at scale, then upsell services. [00:16:49]",
+     "where": "Actions and next steps (his route to a first client), line 28",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Avoid asking 'do you want more leads', since everybody does it. Instead say you built a list of their ideal customer, such as San Francisco e-commerce managers with phone numbers and a call script, and ask to send it; the e-commerce managers were an invented example, so build the list for their own ideal customer. [00:16:49, 00:17:17]",
+     "quote": "Avoid asking \"do you want more leads\", since everybody does it. [00:16:49, 00:17:17]",
+     "where": "First client, details, line 119",
+     "source": "pudUuhy5BgQ"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "He built a bot that gives creative lead generation ideas for a domain; how to get it is not said. [00:16:23]",
+     "quote": "He built a bot that gives creative lead generation ideas for a domain; how to get it is not said. [00:16:23]",
+     "where": "Side topics, line 136",
+     "source": "pudUuhy5BgQ"
+    }
+   ],
+   "related": {
+    "gtm engineering": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "unknown",
+      "from": "gtm engineering",
+      "to": "winning first clients",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ],
+    "ai assistants in outbound": [
+     {
+      "source": "pudUuhy5BgQ",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "winning first clients",
+      "reason": "Claude is used to generate the lead generation ideas pitched to past colleagues.",
+      "quote": "Generate the ideas with Claude for a target domain, then pitch them. [00:15:52, 00:16:23]",
+      "where": "Actions and next steps (his route to a first client), line 25"
+     }
+    ]
+   },
+   "sources": [
+    "pudUuhy5BgQ"
    ]
   }
  }
