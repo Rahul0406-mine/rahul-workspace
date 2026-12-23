@@ -356,6 +356,29 @@
      "where": "Side topics, line 158"
     }
    }
+  },
+  "dWLu_pxswo8": {
+   "title": "How to Become a GTM Engineer in 2026 (Even With No Experience)",
+   "speaker": "Hlib Storchak",
+   "file": "Work/condensed/how-to-become-a-gtm-engineer-in-2026.md",
+   "link": "https://www.youtube.com/watch?v=dWLu_pxswo8",
+   "interests": {
+    "One-on-one GTM career calls": {
+     "kind": "own-offer",
+     "seen_in": "dWLu_pxswo8",
+     "where": "Side topics, line 156"
+    },
+    "Outbound and GTM execution service": {
+     "kind": "own-offer",
+     "seen_in": "dWLu_pxswo8",
+     "where": "Side topics, line 157"
+    },
+    "Description tool referral links": {
+     "kind": "partner",
+     "seen_in": "dWLu_pxswo8",
+     "where": "Side topics, line 159"
+    }
+   }
   }
  },
  "topics": {
@@ -617,6 +640,15 @@
      "quote": "reply rates fell 1 percent from 2023 to 2024",
      "where": "Why the old way stopped working, line 27",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Outbound and GTM execution service",
+     "text": "His team builds and runs outbound systems for B2B companies and claims to book over 1,500 sales calls a month using Clay, cold email, cold calling and LinkedIn. [description]",
+     "quote": "claims to book over 1,500 sales calls a month",
+     "where": "Side topics, line 158",
+     "source": "dWLu_pxswo8"
     }
    ],
    "related": {
@@ -730,7 +762,8 @@
     "N_HAfuyMlpM",
     "xcmKswWJSY0",
     "DtiKujg-gfc",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "dWLu_pxswo8"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -3709,6 +3742,17 @@
       "quote": "the five C's, in order, are creating, capturing, contacting, connecting and converting",
       "where": "Position, line 14"
      }
+    ],
+    "sales intelligence platforms": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "tool-for",
+      "from": "sales intelligence platforms",
+      "to": "list building",
+      "reason": "ZoomInfo or Apollo connected to Claude Code are used to pull lead lists.",
+      "quote": "for lead lists and bulk account research",
+      "where": "Tool stack, line 135"
+     }
     ]
    },
    "sources": [
@@ -3720,7 +3764,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "F1U-YNM3zoA",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "dWLu_pxswo8"
    ]
   },
   "market segmentation": {
@@ -5240,6 +5285,59 @@
      "quote": "Zapmail plans more features that let users run their work through agents, where he sees adoption heading",
      "where": "What comes next, line 117",
      "source": "EWSGECVxbCc"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Automate the work, but keep the thinking. [04:57]",
+     "quote": "automate the work, keep the thinking",
+     "where": "Position, line 18",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "AI brings the speed, while you bring the judgment and are the last check before anything launches: keep ICPs and offers human and worked out without AI, keep the company's top tier one messaging strategy human, keep final QA human before any campaign or workflow launches, and keep knowing what good looks like, such as judging a cold email at a glance, as a human skill. [05:27, 05:52]",
+     "quote": "AI brings the speed, you bring the judgment",
+     "where": "Position, line 19",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Automate research and enrichment, first drafts, scoring and classification, and repetitive grind such as reply handling. [04:57]",
+     "quote": "Research and enrichment | 04:57",
+     "where": "What to automate and what to keep, line 81",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "The idea that GTM engineering needs many tools is a misconception. [10:05, 10:29]",
+     "quote": "the need for many tools a misconception",
+     "where": "Tool stack, line 132",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Often a GTM engineer does not even need Clay now. [10:29]",
+     "quote": "often you do not even need Clay now",
+     "where": "Tool stack, line 133",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Connect the tools your company already has inside Claude Code and run campaigns and enrichment logic from there; in the US, connect ZoomInfo or Apollo to Claude Code for lead lists and bulk account research. [10:29, 10:55]",
+     "quote": "connect the tools your company already has inside Claude Code",
+     "where": "Tool stack, line 134",
+     "source": "dWLu_pxswo8"
     }
    ],
    "related": {
@@ -5428,6 +5526,15 @@
       "reason": "Emails and phones are enriched before AI research runs.",
       "quote": "Order: source the list, enrich emails and phones, then Research with AI.",
       "where": "Part 4: AI enrichment and research, line 121"
+     },
+     {
+      "source": "dWLu_pxswo8",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "data enrichment",
+      "reason": "Claude Code, with company tools connected, is used to run enrichment logic.",
+      "quote": "run campaigns and enrichment logic from there",
+      "where": "Tool stack, line 134"
      }
     ],
     "account research": [
@@ -5497,7 +5604,8 @@
     "xcmKswWJSY0",
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "dWLu_pxswo8"
    ]
   },
   "pain research": {
@@ -7093,6 +7201,32 @@
      "quote": "He points to a full Instantly tutorial video",
      "where": "Side topics, line 159",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "One-on-one GTM career calls",
+     "text": "He offers one-on-one calls about becoming a GTM engineer, booked from the description link. [14:18, 14:44]",
+     "quote": "offers one-on-one calls about becoming a GTM engineer",
+     "where": "Side topics, line 156",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Outbound and GTM execution service",
+     "text": "He sells outbound and GTM execution to B2B companies through the same booking link. [14:44]",
+     "quote": "sells outbound and GTM execution to B2B companies",
+     "where": "Side topics, line 157",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "tool",
+     "interest": "Description tool referral links",
+     "text": "The description lists tools he uses, some with referral links that support the channel: Clay (3,000 free credits), Prospeo, Salesforge, Agent Frank, Leadsforge, Mailforge, Primeforge, Warmforge and Infraforge. [description]",
+     "quote": "some with referral links that support the channel",
+     "where": "Side topics, line 159",
+     "source": "dWLu_pxswo8"
     }
    ],
    "related": {},
@@ -7110,7 +7244,8 @@
     "Wnwr4UOdpjQ",
     "F1U-YNM3zoA",
     "EWSGECVxbCc",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "dWLu_pxswo8"
    ]
   },
   "personalization": {
@@ -8041,6 +8176,51 @@
      "quote": "the examples shown are not typical results",
      "where": "Side topics, line 160",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Hlib Storchak worked as an account executive at several outbound agencies, sourcing his own pipeline with no SDR. [05:52, 06:22]",
+     "quote": "worked as an account executive at several outbound agencies",
+     "where": "His own path, line 94",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "Outbound and GTM execution service",
+     "text": "Cold calling got Hlib Storchak results, and to scale he launched cold email campaigns into several markets; his record is 256 demos booked in one month. [06:22]",
+     "quote": "Cold calling got him results",
+     "where": "His own path, line 96",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Sourcing his own pipeline taught Hlib Storchak creative outbound plays and unusual thinking. [06:45]",
+     "quote": "creative outbound plays and unusual thinking",
+     "where": "His own path, line 99",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Hlib Storchak's next job was account executive at a Clay agency that is a Clay enterprise partner, where he learned Clay, enrichments and workflows. [06:45]",
+     "quote": "account executive at a Clay agency",
+     "where": "His own path, line 100",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Hlib Storchak moved into GTM engineering just over a year ago by combining sales and technical skills. [06:45]",
+     "quote": "moved into GTM engineering just over a year ago",
+     "where": "His own path, line 102",
+     "source": "dWLu_pxswo8"
     }
    ],
    "related": {},
@@ -8055,7 +8235,8 @@
     "Wnwr4UOdpjQ",
     "F1U-YNM3zoA",
     "EWSGECVxbCc",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "dWLu_pxswo8"
    ]
   },
   "data enrichment": {
@@ -8257,6 +8438,23 @@
      "quote": "Click find emails to enrich each profile",
      "where": "Building the list in Instantly, line 98",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Clay is still a valuable tool to learn, and for an in-house GTM engineer at one company it is worth learning alongside Claude Code or other tools. [10:55]",
+     "quote": "Clay is still a valuable tool to learn",
+     "where": "Tool stack, line 136",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Most GTM agencies serving many clients do not use Clay, as it does not suit the agency model. [10:55]",
+     "quote": "most GTM agencies serving many clients do not use Clay",
+     "where": "Tool stack, line 137",
+     "source": "dWLu_pxswo8"
     }
    ],
    "related": {
@@ -8278,6 +8476,15 @@
       "reason": "Emails and phones are enriched before AI research runs.",
       "quote": "Order: source the list, enrich emails and phones, then Research with AI.",
       "where": "Part 4: AI enrichment and research, line 121"
+     },
+     {
+      "source": "dWLu_pxswo8",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "data enrichment",
+      "reason": "Claude Code, with company tools connected, is used to run enrichment logic.",
+      "quote": "run campaigns and enrichment logic from there",
+      "where": "Tool stack, line 134"
      }
     ],
     "account scoring": [
@@ -8343,6 +8550,17 @@
       "quote": "split coverage by segment, such as region or industry, because provider fill rates differ across them",
       "where": "Contacting: coverage, line 111"
      }
+    ],
+    "gtm engineering": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "part-of",
+      "from": "data enrichment",
+      "to": "gtm engineering",
+      "reason": "Enriching data at scale is listed as one of the GTM engineer's technical skills.",
+      "quote": "Enriching data at scale, such as emails and phone numbers",
+      "where": "Skill stack, line 72"
+     }
     ]
    },
    "sources": [
@@ -8351,7 +8569,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "F1U-YNM3zoA",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "dWLu_pxswo8"
    ]
   },
   "account research": {
@@ -8395,6 +8614,32 @@
      "quote": "It then watches YouTube videos and listens to podcasts, which she says she has no time for.",
      "where": "Krista: GTM use cases, line 83",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "A first build for SDRs and account executives is an agent that researches an account in 30 seconds, made by combining about five research agents into one behind a simple interface. It takes the company website as input and outputs the company's background, location, current stage, current activity and plans. [09:39, 10:05]",
+     "quote": "an agent that researches an account in 30 seconds",
+     "where": "First build: account research agent, line 123",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The account research agent helps with better cold call pitches, or knowing how to sell as an account executive. [10:05]",
+     "quote": "better cold call pitches, or knowing how to sell",
+     "where": "First build: account research agent, line 127",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "He estimates the account research agent takes about one hour to build. [10:05]",
+     "quote": "He estimates about one hour to build",
+     "where": "First build: account research agent, line 128",
+     "source": "dWLu_pxswo8"
     }
    ],
    "related": {
@@ -8450,11 +8695,23 @@
       "quote": "to reach Brendan she would have the bot scan his X feed and watch his YouTube videos, then personalise from that",
       "where": "Krista: GTM use cases, line 77"
      }
+    ],
+    "cold calling": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "shapes",
+      "from": "account research",
+      "to": "cold calling",
+      "reason": "The account research agent's output is used to make better cold call pitches.",
+      "quote": "better cold call pitches, or knowing how to sell",
+      "where": "First build: account research agent, line 127"
+     }
     ]
    },
    "sources": [
     "ko1iHUuk3vA",
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "dWLu_pxswo8"
    ]
   },
   "stakeholder mapping": {
@@ -8945,6 +9202,114 @@
      "quote": "Grok Build in the CLI did the work and Grok Bot orchestrated it",
      "where": "Eric: use case 2, custom audits, line 145",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Go-to-market is the whole system a B2B company uses to find, reach and win clients, and is neither marketing nor only sales. It spans choosing targets, getting in front of them, closing them and sometimes retaining them. [00:30, 00:59]",
+     "quote": "the whole system a B2B company uses",
+     "where": "Position, line 13",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The main goal of go-to-market is bringing in new clients. [00:59]",
+     "quote": "Its main goal is bringing in new clients",
+     "where": "Position, line 16",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The GTM engineer's job is turning the company's client-winning approach into a system. [00:59]",
+     "quote": "turning that client-winning approach into a system",
+     "where": "Position, line 17",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "SDRs and account executives on LinkedIn call themselves GTM, which he says is not quite right. [01:21]",
+     "quote": "SDRs and account executives on LinkedIn calling themselves GTM",
+     "where": "GTM engineer versus account executive, line 34",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The account executive works front of house, taking calls, running demos and closing deals inside a pipeline built by someone else. The GTM engineer works on the back end and runs the whole go-to-market system, finding the core accounts, connecting the tools and building a machine that produces pipeline on autopilot over time, so the account executive works the pipeline while the GTM engineer builds what produces it. [01:21, 01:46]",
+     "quote": "The account executive works front of house",
+     "where": "GTM engineer versus account executive, line 35",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "One GTM engineer can source pipeline for a whole sales team, supplying 6 to 10 salespeople or an entire SMB sales department. [01:46, 02:14]",
+     "quote": "can source pipeline for a whole sales team",
+     "where": "Why it is high leverage, line 42",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "As a sales team grows, more GTM engineers are needed to support it. [02:14]",
+     "quote": "more GTM engineers are needed to support it",
+     "where": "Why it is high leverage, line 44",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Companies used to rely on many SDRs and BDRs; now one GTM engineer can cover much of that work. [02:43]",
+     "quote": "now one person can cover much of that work",
+     "where": "Why it is high leverage, line 46",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "He believes the term GTM engineer did not exist before 2023 and credits someone at Clay he names as Yash (name not checked) with coining it. [03:09]",
+     "quote": "the term did not exist before 2023",
+     "where": "Demand and market figures, line 49",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A GTM engineer needs both a sales side and a technical side; most people have only one, which is why their results are inconsistent. [04:05]",
+     "quote": "you need both a sales side and a technical side",
+     "where": "Skill stack, line 60",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A GTM engineer also needs the sales skills an account executive should know: how to sell and what to sell, the ideal customer profile, offers and why people buy, handling objections, and value propositions. [04:05, 04:30]",
+     "quote": "The sales skills are what an account executive should know",
+     "where": "Skill stack, line 61",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Technical skills a GTM engineer needs: building systems and connecting tools, finding good accounts and scoring them, enriching data at scale such as emails and phone numbers, and building agents and workflows so GTM work needs less human labour. [04:30, 04:57]",
+     "quote": "Building systems and connecting tools",
+     "where": "Skill stack, line 70",
+     "source": "dWLu_pxswo8"
     }
    ],
    "related": {
@@ -8958,11 +9323,45 @@
       "quote": "The term now covers customer experience, product, paid ads, SEO and any go-to-market work built with AI.",
       "where": "Position, line 22"
      }
+    ],
+    "data enrichment": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "part-of",
+      "from": "data enrichment",
+      "to": "gtm engineering",
+      "reason": "Enriching data at scale is listed as one of the GTM engineer's technical skills.",
+      "quote": "Enriching data at scale, such as emails and phone numbers",
+      "where": "Skill stack, line 72"
+     }
+    ],
+    "account scoring": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "part-of",
+      "from": "account scoring",
+      "to": "gtm engineering",
+      "reason": "Finding and scoring good accounts is listed as one of the GTM engineer's technical skills.",
+      "quote": "Finding good accounts and scoring them",
+      "where": "Skill stack, line 71"
+     }
+    ],
+    "workflow automation": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "part-of",
+      "from": "workflow automation",
+      "to": "gtm engineering",
+      "reason": "Building systems and connecting tools is listed as one of the GTM engineer's technical skills.",
+      "quote": "Building systems and connecting tools",
+      "where": "Skill stack, line 70"
+     }
     ]
    },
    "sources": [
     "paF4J941uqg",
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "dWLu_pxswo8"
    ]
   },
   "seo content": {
@@ -9516,6 +9915,15 @@
      "quote": "he admits evaluation is somewhat naive",
      "where": "Questions, line 116",
      "source": "xcmKswWJSY0"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Build the outbound system once, feed it new data and leads daily, and it books calls for sales every day. [02:14, 02:43]",
+     "quote": "build the system once, feed it new data",
+     "where": "Why it is high leverage, line 45",
+     "source": "dWLu_pxswo8"
     }
    ],
    "related": {
@@ -9532,7 +9940,8 @@
     ]
    },
    "sources": [
-    "xcmKswWJSY0"
+    "xcmKswWJSY0",
+    "dWLu_pxswo8"
    ]
   },
   "account scoring": {
@@ -9735,12 +10144,24 @@
       "quote": "It picks five contacts per account, steered to leadership or the warmest contacts.",
       "where": "Krista: GTM use cases, line 81"
      }
+    ],
+    "gtm engineering": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "part-of",
+      "from": "account scoring",
+      "to": "gtm engineering",
+      "reason": "Finding and scoring good accounts is listed as one of the GTM engineer's technical skills.",
+      "quote": "Finding good accounts and scoring them",
+      "where": "Skill stack, line 71"
+     }
     ]
    },
    "sources": [
     "xcmKswWJSY0",
     "9ZgJyU9OCx0",
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "dWLu_pxswo8"
    ]
   },
   "buying signals": {
@@ -9912,9 +10333,22 @@
      "source": "9ZgJyU9OCx0"
     }
    ],
-   "related": {},
+   "related": {
+    "list building": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "tool-for",
+      "from": "sales intelligence platforms",
+      "to": "list building",
+      "reason": "ZoomInfo or Apollo connected to Claude Code are used to pull lead lists.",
+      "quote": "for lead lists and bulk account research",
+      "where": "Tool stack, line 135"
+     }
+    ]
+   },
    "sources": [
-    "9ZgJyU9OCx0"
+    "9ZgJyU9OCx0",
+    "dWLu_pxswo8"
    ]
   },
   "cold calling": {
@@ -9979,9 +10413,22 @@
      "source": "9ZgJyU9OCx0"
     }
    ],
-   "related": {},
+   "related": {
+    "account research": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "shapes",
+      "from": "account research",
+      "to": "cold calling",
+      "reason": "The account research agent's output is used to make better cold call pitches.",
+      "quote": "better cold call pitches, or knowing how to sell",
+      "where": "First build: account research agent, line 127"
+     }
+    ]
+   },
    "sources": [
-    "9ZgJyU9OCx0"
+    "9ZgJyU9OCx0",
+    "dWLu_pxswo8"
    ]
   },
   "crm and pipeline management": {
@@ -10095,11 +10542,33 @@
      "quote": "Connecting Google Sheets adds leads to a sheet automatically.",
      "where": "Part 8: workflows and integrations, line 181",
      "source": "9ZgJyU9OCx0"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A GTM engineer should aim, in time, to take themselves out of the work. [04:57]",
+     "quote": "in time, take yourself out of the work",
+     "where": "Skill stack, line 75",
+     "source": "dWLu_pxswo8"
     }
    ],
-   "related": {},
+   "related": {
+    "gtm engineering": [
+     {
+      "source": "dWLu_pxswo8",
+      "type": "part-of",
+      "from": "workflow automation",
+      "to": "gtm engineering",
+      "reason": "Building systems and connecting tools is listed as one of the GTM engineer's technical skills.",
+      "quote": "Building systems and connecting tools",
+      "where": "Skill stack, line 70"
+     }
+    ]
+   },
    "sources": [
-    "9ZgJyU9OCx0"
+    "9ZgJyU9OCx0",
+    "dWLu_pxswo8"
    ]
   },
   "work logging and handoff": {
@@ -11711,7 +12180,13 @@
    "aliases": [
     "hiring",
     "interviewing",
-    "getting hired"
+    "getting hired",
+    "compensation",
+    "job demand",
+    "job posts",
+    "pay negotiation",
+    "performance bonuses",
+    "salaries"
    ],
    "items": [
     {
@@ -11776,11 +12251,174 @@
      "quote": "disliking order-taking suggests a strategic person",
      "where": "Hiring a product marketer, line 240",
      "source": "Wnwr4UOdpjQ"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "No role in sales and go-to-market is growing faster or paying better than GTM engineer right now. [00:00, 00:30]",
+     "quote": "is growing faster or paying better than GTM engineer",
+     "where": "Position, line 11",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The GTM engineer role does not need a degree; in GTM engineering, employers look at what you can do, not at degrees. [00:30, 12:56]",
+     "quote": "the role does not need a degree",
+     "where": "Position, line 12",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "To land a GTM engineer role, build your first agents and systems while still in sales and put them in a portfolio. [12:30, 12:56]",
+     "quote": "make your first agents and systems while still in sales",
+     "where": "Actions: how to land the role, line 22",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Apply directly to GTM agencies and in-house GTM teams, which he says are hiring for the role now. [12:56]",
+     "quote": "apply directly to GTM agencies and in-house GTM teams",
+     "where": "Actions: how to land the role, line 23",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Join Slack communities run by Clay and other tools to see job posts and changes in the field. [12:56, 13:26]",
+     "quote": "Join Slack communities run by Clay and other tools",
+     "where": "Actions: how to land the role, line 24",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Connect with people across platforms so updates and news about the field keep reaching you. [13:26]",
+     "quote": "Connect with people across platforms so updates and news",
+     "where": "Actions: how to land the role, line 25",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Send a Loom of an agent you built plus your outbound results with each job application. [13:26]",
+     "quote": "send a Loom of an agent you built",
+     "where": "Actions: how to land the role, line 26",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Show your proof of work even if it feels small, and present it as strongly as you can. [13:52]",
+     "quote": "Show your proof even if it feels small",
+     "where": "Actions: how to land the role, line 27",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start before you feel ready; doing the work comes first and the GTM engineer title follows. [13:52]",
+     "quote": "Start before you feel ready",
+     "where": "Actions: how to land the role, line 28",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "When applying for GTM engineer roles, proof of work wins over a resume every time. [13:26]",
+     "quote": "proof wins over a resume every time",
+     "where": "Actions: how to land the role, line 31",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The GTM engineer role grew from 2024 onward, from around 1,400 job posts for GTM engineer or related roles in mid 2025 to over 3,000 active posts in January 2026, and he thinks it is higher now. He calls this 200 percent growth over a year, though 1,400 to 3,000 is about 114 percent, so his figures do not agree. [03:09, 03:37]",
+     "quote": "The role grew from 2024 onward",
+     "where": "Demand and market figures, line 51",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "GTM engineer job posts grow 13 times faster than the wider tech job market. [03:37]",
+     "quote": "grow 13 times faster than the wider tech job market",
+     "where": "Demand and market figures, line 55",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Average GTM engineer pay is 127,000 USD a year, and skilled, valuable GTM engineers can earn more than the average. [03:37]",
+     "quote": "Average pay: 127,000 USD a year",
+     "where": "Demand and market figures, line 56",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "A GTM engineer starting out earns around 5,000 USD a month, a very good GTM engineer at an agency earns up to 10,000 USD or EUR a month in base plus performance bonuses, and one at a big company or funded startup earns up to 20,000 a month, possibly 30,000 for the best. [11:23, 11:47]",
+     "quote": "Starting out | Around 5,000 USD",
+     "where": "Pay, line 143",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Always negotiate performance bonuses and keep improving your pay plan with bonuses tied to how many clients or projects you handle, to grow your earnings each year. [11:47, 12:07]",
+     "quote": "performance bonuses tied to how many clients or projects",
+     "where": "Pay, line 147",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Some companies hire a GTM engineer, then give them RevOps and other non-GTM work such as churn dashboards, churn analytics and inbound qualification. [12:07, 12:30]",
+     "quote": "hire a GTM engineer, then give them RevOps work",
+     "where": "Scope, line 151",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Agree the scope of a GTM engineer role before signing the contract, so the company does not ask for work outside it. [12:30]",
+     "quote": "agree the scope before signing the contract",
+     "where": "Scope, line 153",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "He expects viewers who follow his roadmap to land a well-paid GTM engineer role, make an impact and build a personal brand. [14:18]",
+     "quote": "land a well-paid role, make an impact",
+     "where": "Side topics, line 160",
+     "source": "dWLu_pxswo8"
     }
    ],
    "related": {},
    "sources": [
-    "Wnwr4UOdpjQ"
+    "Wnwr4UOdpjQ",
+    "dWLu_pxswo8"
    ]
   },
   "outbound metrics": {
@@ -12564,6 +13202,102 @@
    },
    "sources": [
     "h8u840Wm-BI"
+   ]
+  },
+  "career development": {
+   "name": "Career development",
+   "aliases": [
+    "career path",
+    "career switching",
+    "moving into a new role",
+    "skill building"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start from your current role; do not jump straight into GTM engineering. [07:15, 07:20]",
+     "quote": "do not jump straight into GTM engineering",
+     "where": "Path he recommends, line 105",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "From sales or marketing, spend 6 to 12 months in your job building technical skills while improving at offers and selling. [07:20, 07:47]",
+     "quote": "6 to 12 months in your job building technical skills",
+     "where": "Path he recommends, line 106",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "From a technical role, spend 6 to 12 months learning to sell, build offers and tell good accounts from bad. [07:47]",
+     "quote": "learning to sell, build offers and tell good accounts",
+     "where": "Path he recommends, line 107",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "After building the missing side, combine both and move into GTM engineering. [07:47]",
+     "quote": "Then combine both and move into GTM engineering",
+     "where": "Path he recommends, line 108",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Joining a GTM agency is the faster route into GTM engineering, the one he took: you deliver for a whole roster of clients at once so practice piles up quickly, you see many company types and their sales problems from the inside and learn to solve them, and what you learn can become case studies or proofs of concept to sell to other companies. [07:47, 08:15, 08:42]",
+     "quote": "joining a GTM agency the faster route",
+     "where": "Fast track: join a GTM agency, line 111",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "3 months at a GTM agency teaches more than 2 to 3 years in a corporate sales job. [08:42]",
+     "quote": "3 months at a GTM agency teaches more than",
+     "where": "Fast track: join a GTM agency, line 115",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "If you get the chance to join a GTM agency, take it. [08:42]",
+     "quote": "join a GTM agency, take it",
+     "where": "Fast track: join a GTM agency, line 116",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "No new title or permission is needed; automate your own repetitive sales tasks with small agents, which makes you a GTM engineer in practice before on paper. [09:10]",
+     "quote": "automate your own repetitive tasks with small agents",
+     "where": "Start building while in sales, line 119",
+     "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Building the account research agent already counts as GTM engineering in practice. [10:05]",
+     "quote": "building this already counts as GTM engineering in practice",
+     "where": "First build: account research agent, line 129",
+     "source": "dWLu_pxswo8"
+    }
+   ],
+   "related": {},
+   "sources": [
+    "dWLu_pxswo8"
    ]
   }
  }
