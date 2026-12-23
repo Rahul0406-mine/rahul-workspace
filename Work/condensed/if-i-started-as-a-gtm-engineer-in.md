@@ -10,7 +10,7 @@ None yet.
 ## Position
 - Main claim: most people making GTM engineering content are confused because the role is new, so following them leads the wrong way. [00:00:22]
 - Claim: many with the GTM engineer title or headline have earned close to nothing, so their advice earns nothing either. [00:00:22, 00:00:50]
-- Credential: he has trained over 120 GTM engineers one to one, which he calls probably a world record. [00:00:50]
+- Credential: he has trained over 120 GTM engineers one to one, which he calls probably a world record. (number not checked) [00:00:50]
 - Credential: he calls himself one of the first GTM engineers in the world. [00:00:50]
 - Credential: he consults well-known companies on GTM engineering processes and AI operations. [00:01:13]
 - Credential: he calls himself probably the most expensive GTM engineer out there. [00:05:18]
@@ -41,12 +41,12 @@ None yet.
 - Claim: for that layer, Claude and Clay are the only tools worth learning, and they are enough. [00:02:38]
 - Claim: anyone naming a different tool is selling it or is broke. [00:02:38]
 - Clay is better with bigger companies. [00:02:38]
-- Claude plus Deepline is better for a smaller productised service and for moving faster. [00:03:03]
+- Claude plus Deepline is better for a smaller productised service and for moving faster. (name not checked) [00:03:03]
 - Claude has no data of its own and needs Deepline to connect the stack; Clay already has this built in. [00:03:03]
 - Sending tools have many variants, such as Instantly or EmailBison in place of Smartlead, with the same interface and features. [00:03:30, 00:03:54]
 - Rule: learn these three senders; any other need is a mix of them. [00:03:54]
 - Claim: Make, n8n, Zapier and most automation tools are now useless, because you can describe the need and Claude puts it live. [00:03:54, 00:04:20]
-- Attio is for broke companies; he says not to learn it. [00:04:20]
+- Attio is for broke companies; he says not to learn it. (name not checked) [00:04:20]
 - HubSpot and Salesforce are where the money is. [00:04:20]
 - Rule: only basic fluency in HubSpot or Salesforce is needed, not expertise. [00:04:20]
 - Client companies on these CRMs usually already have an admin, so you just talk to them. [00:04:48]
@@ -88,7 +88,7 @@ None yet.
 - Method: search LinkedIn Jobs for "GTM engineer", sort by this week, and check the ranges. [00:10:37]
 - Ranges he reads out: 150K to 250K, 110K to 150K, 130K to 175K. [00:10:37]
 - Claim: very few people apply to these roles. [00:10:37]
-- Comparison: he says an OpenAI role in that range could get 500 applications in two hours. [00:11:07]
+- Comparison: he says an OpenAI role in that range could get 500 applications in two hours. (name not checked) [00:11:07]
 - Outside the US, companies offering a Clay or GTM expert about 600 a month are simply not your ideal customer; do not get angry. [00:11:07, 00:11:36]
 - Example: he saw VP sales roles in the US offered at 7,000 dollars a year, which he calls a joke. [00:11:36]
 - Rule: some companies pay a lot; position yourself for the best openings. [00:11:36]
@@ -129,13 +129,13 @@ None yet.
 - Rule: build your own territory; there are many openings. [00:19:07]
 
 ## Side topics
-- He sells a GTM engineer training program (link in the description): more than 100 people trained and 50 reviews, a refund if you don't land a client within 90 days, plus one-to-one support on skills, offers and clients. [00:17:44]
+- He sells a GTM engineer training program (link in the description): more than 100 people trained and 50 reviews, a refund if you don't land a client within 90 days, plus one-to-one support on skills, offers and clients. (number not checked) [00:17:44]
 - He mentions a full curriculum and prospecting routine built for his students, part of that program. [00:17:44]
 - He sells outbound and GTM engineering implementations to B2B tech companies by call (description). [00:00:00]
 - He sells AI and GTM engineering playbooks, a 99 dollar guide (description). [00:00:00]
 - He built a bot that gives creative lead generation ideas for a domain; how to get it is not said. [00:16:23]
 - His consulting is the route he rates best and is his own business. [00:08:40]
-- The description lists past advisory clients: Beamery, Vidyard, Teramind, Carepay, Sendcloud, Procore, Appcues, HeyReach, Isendu (exited). [00:00:00]
+- The description lists past advisory clients: Beamery, Vidyard, Teramind, Carepay, Sendcloud, Procore, Appcues, HeyReach, Isendu (exited). (name not checked) [00:00:00]
 
 ## Left out
 - Opening list of questions the video answers: merged into the sections.
