@@ -64,7 +64,7 @@ None yet.
 
 ### Tool facts
 - Get Leads is a tool he recently discovered. [07:52]
-- It was just launched by Ryan (surname not given). [08:21]
+- It was just launched by Ryan (surname not given). (name not checked) [08:21]
 - It offers unlimited data scraping. [08:21]
 - It connects directly to AI tools such as Claude and Codex. [08:21, 08:38]
 - Claude is currently his AI of choice. [09:01]
@@ -86,7 +86,7 @@ None yet.
 - The sample search took about 50 seconds. [10:56]
 - It found 82,000 people, too many for him to export for the demo. [10:56]
 - Including managers takes the count up to 150,000. [10:56]
-- The example search (San Francisco SaaS CEOs and founders, 5 to 50 employees) returned about 2,000 contacts; the spoken figure is garbled (2,005, 2,006 or 2,206). [11:53, 13:02, 13:31]
+- The example search (San Francisco SaaS CEOs and founders, 5 to 50 employees) returned about 2,000 contacts; the spoken figure is garbled (2,005, 2,006 or 2,206). (number not checked) [11:53, 13:02, 13:31]
 - Export includes first name, last name, validated email, job title, business function, website and LinkedIn. [13:42]
 - Location check: results show San Francisco or a place name containing it, such as Union San Francisco (name not checked). [13:42]
 - He points pretty much everyone to this tool first, for its simplicity. [13:02]
@@ -95,7 +95,7 @@ None yet.
 ## Method 2: several tools combined
 - Claim: the most comprehensive coverage always comes from combining multiple data tools. [14:18]
 - Reason: each tool has different data sources and data points. [14:18, 14:48]
-- Order: DiscoLike for companies, Apollo or Clay for contacts, ListMint for validation. [14:48, 19:34, 21:18]
+- Order: DiscoLike for companies, Apollo or Clay for contacts, ListMint for validation. (name not checked) [14:48, 19:34, 21:18]
 
 ### DiscoLike: find companies
 - DiscoLike is a company scraper more than a database. [14:48]

@@ -772,3 +772,60 @@ I8hLGFE2YNY,Hoani Taylor,132,number,Taylor: offers an eight-hour video that goes
 I8hLGFE2YNY,Hoani Taylor,140,company,"Carrots Not Sticks, description link",confirmed,,Carrots Not Sticks,title or description
 I8hLGFE2YNY,Hoani Taylor,140,tool,"Outengine, description sign-up link",confirmed,,Outengine,title or description
 I8hLGFE2YNY,Hoani Taylor,140,tool,"Smartlead, description sign-up link",confirmed,,Smartlead,title or description
+J04_XStLzP0,Matt Lucero,3,person,Speaker and channel name,confirmed,,Matt Lucero,title or description
+J04_XStLzP0,Matt Lucero,3,company,Video platform,not settled,,YouTube,none
+J04_XStLzP0,Matt Lucero,5,tool,"Claude, AI tool",confirmed,,Claude,transcript
+J04_XStLzP0,Matt Lucero,7,person,"Rahul, named in FIXED section header",not settled,,Rahul,none
+J04_XStLzP0,Matt Lucero,11,number,Opening example: a client's list of just under,confirmed,,"10,000",transcript
+J04_XStLzP0,Matt Lucero,14,number,Number of methods,confirmed,,two,transcript
+J04_XStLzP0,Matt Lucero,15,company,Speaker's outreach agency,confirmed,,Anevo,title or description
+J04_XStLzP0,Matt Lucero,16,number,Credential: the agency sends over 1 million cold,confirmed,,1 million,transcript
+J04_XStLzP0,Matt Lucero,30,number,ICP example: US manufacturers with at least $5,confirmed,,$5 million,transcript
+J04_XStLzP0,Matt Lucero,54,number,Headcount: 5 to 50 employees.,confirmed,,5,transcript
+J04_XStLzP0,Matt Lucero,54,number,Headcount: 5 to 50 employees.,confirmed,,50,transcript
+J04_XStLzP0,Matt Lucero,58,tool,All-in-one lead data tool,confirmed,,Getleads,title or description
+J04_XStLzP0,Matt Lucero,59,tool,Get Leads web address,confirmed,,Getleads.io,title or description
+J04_XStLzP0,Matt Lucero,67,person,Person who launched Get Leads,not settled,,Ryan,none
+J04_XStLzP0,Matt Lucero,69,tool,"Codex, AI tool",confirmed,,Codex,transcript
+J04_XStLzP0,Matt Lucero,74,company,LinkedIn,confirmed,,LinkedIn,transcript
+J04_XStLzP0,Matt Lucero,75,number,Price: he thinks $500 a month for unlimited,confirmed,,$500,transcript
+J04_XStLzP0,Matt Lucero,77,number,"Free plan: he thinks there is one, with",confirmed,,100,transcript
+J04_XStLzP0,Matt Lucero,77,number,"Free plan: he thinks there is one, with",confirmed,,"1,000",transcript
+J04_XStLzP0,Matt Lucero,78,number,"Get Leads database size, later figure",confirmed,,405 million,transcript
+J04_XStLzP0,Matt Lucero,78,number,"Database size: he first says 32 million, corrects",confirmed,,32 million,transcript
+J04_XStLzP0,Matt Lucero,78,number,"Database size: he first says 32 million, corrects",confirmed,,402 million,transcript
+J04_XStLzP0,Matt Lucero,78,number,"Database size: he first says 32 million, corrects",confirmed,,400 million,transcript
+J04_XStLzP0,Matt Lucero,80,number,Filter example: companies that raised funding in the,confirmed,,six,transcript
+J04_XStLzP0,Matt Lucero,81,tool,Apple's app store,confirmed,,Apple App Store,transcript
+J04_XStLzP0,Matt Lucero,85,number,Sample prompt: US marketing decision makers at companies,confirmed,,10,transcript
+J04_XStLzP0,Matt Lucero,85,number,Sample prompt: US marketing decision makers at companies,confirmed,,200,transcript
+J04_XStLzP0,Matt Lucero,86,number,The sample search took about 50 seconds.,confirmed,,50,transcript
+J04_XStLzP0,Matt Lucero,87,number,"It found 82,000 people, too many for him",confirmed,,"82,000",transcript
+J04_XStLzP0,Matt Lucero,88,number,"Including managers takes the count up to 150,000.",confirmed,,"150,000",transcript
+J04_XStLzP0,Matt Lucero,89,number,Approximate contacts in example search,confirmed,,2005,transcript
+J04_XStLzP0,Matt Lucero,89,number,"Possible exact contact count 2,206",not settled,,"2,002,206",transcript
+J04_XStLzP0,Matt Lucero,89,number,The example search (San Francisco SaaS CEOs and,confirmed,,5,transcript
+J04_XStLzP0,Matt Lucero,89,number,The example search (San Francisco SaaS CEOs and,confirmed,,50,transcript
+J04_XStLzP0,Matt Lucero,89,number,The example search (San Francisco SaaS CEOs and,confirmed,,"2,006",transcript
+J04_XStLzP0,Matt Lucero,91,other,Place name in location results,not settled,,Union San Francisco,none
+J04_XStLzP0,Matt Lucero,98,tool,Company scraping tool,not settled,,DiscoLike,none
+J04_XStLzP0,Matt Lucero,98,tool,Contact finding tool Apollo,confirmed,,Apollo,transcript
+J04_XStLzP0,Matt Lucero,98,tool,Contact finding tool Clay,confirmed,,Clay,transcript
+J04_XStLzP0,Matt Lucero,98,tool,Email validation tool,not settled,,ListMint,none
+J04_XStLzP0,Matt Lucero,103,tool,Google Maps,confirmed,,Google Maps,transcript
+J04_XStLzP0,Matt Lucero,104,number,"His understanding from the founder, about six months",confirmed,,six,transcript
+J04_XStLzP0,Matt Lucero,110,number,DiscoLike headcount lower bound,confirmed,,11,transcript
+J04_XStLzP0,Matt Lucero,110,number,"Set headcount; he used 11 to 50, thinking",confirmed,,50,transcript
+J04_XStLzP0,Matt Lucero,110,number,"Set headcount; he used 11 to 50, thinking",confirmed,,5,transcript
+J04_XStLzP0,Matt Lucero,110,number,"Set headcount; he used 11 to 50, thinking",confirmed,,50,transcript
+J04_XStLzP0,Matt Lucero,111,number,First DiscoLike run record count,confirmed,,100,transcript
+J04_XStLzP0,Matt Lucero,113,number,"The California search hit the 10,000-company cap, so",confirmed,,"10,000",transcript
+J04_XStLzP0,Matt Lucero,114,tool,"Cold email tool, lookalike domain",confirmed,,instantly.ai,transcript
+J04_XStLzP0,Matt Lucero,114,tool,"Cold email tool, lookalike domain",confirmed,,smartlead.ai,transcript
+J04_XStLzP0,Matt Lucero,116,number,Lookalike search record cap,confirmed,,100,transcript
+J04_XStLzP0,Matt Lucero,119,number,He calls the validated list a couple of,confirmed,,hundred,transcript
+J04_XStLzP0,Matt Lucero,119,number,He calls the validated list a couple of,confirmed,,100,transcript
+J04_XStLzP0,Matt Lucero,133,number,Demo result: 426 people at 92 cold email,confirmed,,426,transcript
+J04_XStLzP0,Matt Lucero,133,number,Demo result: 426 people at 92 cold email,confirmed,,92,transcript
+J04_XStLzP0,Matt Lucero,143,number,All-in-one (Get Leads) Easiest and simplest Limited to,confirmed,,400 million,transcript
+J04_XStLzP0,Matt Lucero,167,tool,"Screen board tool, captioned 'mirror board'",not settled,,Miro,none
