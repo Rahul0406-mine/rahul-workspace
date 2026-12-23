@@ -1,0 +1,63 @@
+video_id,channel,line,kind,item,status,old,written,source
+h8u840Wm-BI,Instantly,3,person,"Austin Schneider, the speaker",confirmed,,Austin Schneider,title or description
+h8u840Wm-BI,Instantly,3,company,"Instantly, the channel and tool",confirmed,,Instantly,title or description
+h8u840Wm-BI,Instantly,3,company,YouTube,confirmed,,YouTube,title or description
+h8u840Wm-BI,Instantly,3,number,Upload date,not settled,,2026-01-29,none
+h8u840Wm-BI,Instantly,3,number,Video length,not settled,,14:41,none
+h8u840Wm-BI,Instantly,4,number,Three pillars,confirmed,,three pillar,transcript
+h8u840Wm-BI,Instantly,11,number,Year 2026 in the main claim,confirmed,,2026,title or description
+h8u840Wm-BI,Instantly,12,number,Top users' reply rates,confirmed,,five to 10%,transcript
+h8u840Wm-BI,Instantly,12,number,Most senders' reply rates,confirmed,,one to 5%,transcript
+h8u840Wm-BI,Instantly,13,number,Hundreds of demos booked,confirmed,,hundreds of demos,transcript
+h8u840Wm-BI,Instantly,19,number,Old method volume per month,confirmed,,10 000 emails a month,transcript
+h8u840Wm-BI,Instantly,21,number,Seven-touch old sequence,confirmed,,seven touch,transcript
+h8u840Wm-BI,Instantly,23,number,Years of the old method,confirmed,,2022 and 2023,transcript
+h8u840Wm-BI,Instantly,24,company,Gmail,confirmed,,Gmail,transcript
+h8u840Wm-BI,Instantly,24,company,Yahoo,confirmed,,Yahoo,transcript
+h8u840Wm-BI,Instantly,24,number,Year AI spam filters arrived,confirmed,,2024,transcript
+h8u840Wm-BI,Instantly,26,company,Microsoft,confirmed,,Microsoft,transcript
+h8u840Wm-BI,Instantly,26,number,Year Microsoft followed,confirmed,,2025,transcript
+h8u840Wm-BI,Instantly,27,number,Reply rate drop 2023 to 2024,confirmed,,one percent,transcript
+h8u840Wm-BI,Instantly,28,number,Current average reply rate,confirmed,,one to five percent,transcript
+h8u840Wm-BI,Instantly,29,number,Bulk sender inbox placement drop,confirmed,,10 to 27 percent,transcript
+h8u840Wm-BI,Instantly,29,number,Comparison period Q1 2025,confirmed,,q1 2025,transcript
+h8u840Wm-BI,Instantly,29,number,Baseline period Q1 2024,confirmed,,q1 of 2024,transcript
+h8u840Wm-BI,Instantly,34,number,CEOs' daily emails,confirmed,,hundreds of emails every single day,transcript
+h8u840Wm-BI,Instantly,43,tool,SPF records,confirmed,,SPF,transcript
+h8u840Wm-BI,Instantly,43,tool,"DKIM, captions 'dk I am'",confirmed,,DKIM,transcript
+h8u840Wm-BI,Instantly,43,tool,DMARC authentication,confirmed,,DMARC,transcript
+h8u840Wm-BI,Instantly,44,number,Spam complaint rate limit,confirmed,,0.1%,transcript
+h8u840Wm-BI,Instantly,46,number,"Emails per account, cut-off sentence",confirmed,,30 emails per,transcript
+h8u840Wm-BI,Instantly,49,number,Email accounts per domain,confirmed,,five emails per domain,transcript
+h8u840Wm-BI,Instantly,50,number,Daily sends per account,confirmed,,30 to 40 sometimes maybe 50,transcript
+h8u840Wm-BI,Instantly,51,number,Max daily sends per domain,confirmed,,250 emails a day max,transcript
+h8u840Wm-BI,Instantly,60,tool,Done-for-you email setup feature,not settled,,done for you email setup,none
+h8u840Wm-BI,Instantly,66,number,Annual cost for two domains,confirmed,,30 for two domains,transcript
+h8u840Wm-BI,Instantly,66,number,Monthly cost for ten accounts,confirmed,,50 for the 10 emails,transcript
+h8u840Wm-BI,Instantly,66,company,Google as account provider,confirmed,,Google,transcript
+h8u840Wm-BI,Instantly,68,number,Suggested starting daily volume,confirmed,,around 30,transcript
+h8u840Wm-BI,Instantly,74,number,Warm-up period,confirmed,,two weeks,transcript
+h8u840Wm-BI,Instantly,74,number,Target health score,confirmed,,100%,transcript
+h8u840Wm-BI,Instantly,78,number,Small campaign size threshold,confirmed,,under 50 recipients,transcript
+h8u840Wm-BI,Instantly,78,number,Small campaign reply rate,confirmed,,5.8%,transcript
+h8u840Wm-BI,Instantly,78,number,Large campaign reply rate,confirmed,,2.1%,transcript
+h8u840Wm-BI,Instantly,78,number,Large campaign size threshold,confirmed,,over a thousand recipients,transcript
+h8u840Wm-BI,Instantly,79,number,Almost threefold gap,confirmed,,almost a three times difference,transcript
+h8u840Wm-BI,Instantly,81,number,Lists of only 50,confirmed,,50,transcript
+h8u840Wm-BI,Instantly,83,number,"10,000 agency CEOs example",confirmed,,"10,000 people who are CEOs",transcript
+h8u840Wm-BI,Instantly,88,tool,Super search feature,not settled,,super search,none
+h8u840Wm-BI,Instantly,97,number,"Example list size, recruiting CEOs",confirmed,,over a thousand CEOs,transcript
+h8u840Wm-BI,Instantly,97,other,United States as location,confirmed,,United States,transcript
+h8u840Wm-BI,Instantly,99,company,LinkedIn,confirmed,,LinkedIn,transcript
+h8u840Wm-BI,Instantly,106,tool,Claude as AI model,confirmed,,Claude,transcript
+h8u840Wm-BI,Instantly,112,number,25 personalized emails,confirmed,,25 people,transcript
+h8u840Wm-BI,Instantly,120,number,100 leads free sample,confirmed,,100 leads,transcript
+h8u840Wm-BI,Instantly,124,tool,Loom video,confirmed,,Loom,transcript
+h8u840Wm-BI,Instantly,131,number,First follow-up reply lift,confirmed,,49,transcript
+h8u840Wm-BI,Instantly,132,number,Third email fewer responses,confirmed,,20 fewer responses,transcript
+h8u840Wm-BI,Instantly,132,number,Third email lift in 2023,confirmed,,nine percent lift in 2023,transcript
+h8u840Wm-BI,Instantly,133,number,Response drop by fourth follow-up,confirmed,,55 percent,transcript
+h8u840Wm-BI,Instantly,137,number,No reply after email two or three,confirmed,,email number two or three,transcript
+h8u840Wm-BI,Instantly,152,tool,Unibox reply inbox,not settled,,Unibox,none
+h8u840Wm-BI,Instantly,158,company,Facebook group,confirmed,,facebook,title or description
+h8u840Wm-BI,Instantly,158,company,Instagram,confirmed,,instagram,title or description

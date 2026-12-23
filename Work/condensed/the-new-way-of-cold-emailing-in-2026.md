@@ -57,7 +57,7 @@ None yet.
 - He once hired a team to do the setup because it took so long. [03:59]
 
 ### In Instantly
-1. Click add new, then the done-for-you email setup. [03:59]
+1. Click add new, then the done-for-you email setup. (name not checked) [03:59]
 2. Type your domain; it suggests similar domains to buy. [03:59, 04:27]
 3. Pick domains (he picks two) and click next. [04:27]
 4. It fills in five accounts per domain. [04:27]
@@ -85,7 +85,7 @@ None yet.
 - Objection he answers: narrow lists bring fewer replies and personal lines take forever; he says no. [06:36, 06:55]
 
 ### Building the list in Instantly
-- Use Instantly's AI search, called super search. [06:55, 11:01]
+- Use Instantly's AI search, called super search. (name not checked) [06:55, 11:01]
 - His example filter: job title CEO, industry recruiting. [06:55]
 - Filter: management level. [06:55]
 - Filter: employee count. [06:55]
@@ -149,7 +149,7 @@ None yet.
 7. Click launch. [13:37]
 
 - Instantly rotates sending across all loaded accounts to protect reputation. [13:37, 14:06]
-- Replies land in the Unibox, where they can be answered and leads organized. [14:06, 14:16]
+- Replies land in the Unibox, where they can be answered and leads organized. (name not checked) [14:06, 14:16]
 
 ## Side topics
 - The channel is Instantly and the method is shown in Instantly, so the speaker gains from viewers using it. [03:59, 14:16]
