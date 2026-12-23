@@ -21,3 +21,4 @@ time,video_id,step,call,input_tokens,cached_input_tokens,output_tokens,seconds,f
 2026-12-23 17:00,dWLu_pxswo8,4-label,p1,36193,0,4086,36,63.0,43.0
 2026-12-23 17:00,dWLu_pxswo8,4-label,p32,40406,0,4018,37,64.0,43.0
 2026-12-23 17:00,dWLu_pxswo8,4-second,all,42024,0,856,12,66.0,43.0
+2026-12-23 17:02,dWLu_pxswo8,5-tag,p1,9075,2309,12494,99,66.0,43.0
