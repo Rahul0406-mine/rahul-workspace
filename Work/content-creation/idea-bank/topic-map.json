@@ -451,6 +451,19 @@
      "where": "Side topics, line 120"
     }
    }
+  },
+  "Ouq5ayjDmmI": {
+   "title": "Apify Tutorial / How to Scrape Leads 2026",
+   "speaker": "Alex Vacca",
+   "file": "Work/condensed/apify-tutorial-how-to-scrape-leads-2026.md",
+   "link": "https://www.youtube.com/watch?v=Ouq5ayjDmmI",
+   "interests": {
+    "Frontal done-for-you RevOps build service": {
+     "kind": "own-offer",
+     "seen_in": "Ouq5ayjDmmI",
+     "where": "Side topics, line 184"
+    }
+   }
   }
  },
  "topics": {
@@ -3157,6 +3170,15 @@
       "reason": "Prospects found in LeadsForge are exported to Salesforge with a workspace and tag.",
       "quote": "Export to Salesforge, choose the workspace (captions say \"job area\", not checked) and add a tag. [00:08:51]",
       "where": "Step 6: finding prospects with LeadsForge, line 108"
+     },
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "step-before",
+      "from": "list building",
+      "to": "email sequencers",
+      "reason": "His flow scrapes with Apify, pushes to Clay or a CRM, then starts an outreach sequence in Instantly.",
+      "quote": "His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47]",
+      "where": "Which actors fit which agency, line 74"
      }
     ],
     "linkedin outreach": [
@@ -3182,7 +3204,8 @@
     "EWSGECVxbCc",
     "h8u840Wm-BI",
     "Vo9VUnzYqpw",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "Ouq5ayjDmmI"
    ]
   },
   "list building": {
@@ -3999,6 +4022,140 @@
      "quote": "Export to Salesforge, choose the workspace (captions say \"job area\", not checked) and add a tag. [00:08:51]",
      "where": "Step 6: finding prospects with LeadsForge, line 108",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Apify surfaces leads a manual search would never find. [00:00:37]",
+     "quote": "Claim: it surfaces leads a manual search would never find. [00:00:37]",
+     "where": "Position, line 18",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For lead gen agencies targeting local businesses (restaurants, dentists, contractors, gyms), ad agencies with local clients and anyone needing businesses in one area, the Google Maps scraper is the main tool and builds a local list for any city in minutes. [00:03:48, 00:04:18, 00:04:47, 00:05:16]",
+     "quote": "| Lead gen for local businesses (restaurants, dentists, contractors, gyms) | Google Maps scraper | Main tool; a local list for any city in minutes | 00:03:48, 00:04:18 |",
+     "where": "Which actors fit which agency, line 68",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "For B2B lead gen agencies, outbound teams and anyone prospecting companies and decision makers, LinkedIn scrapers find founders, VPs, heads of marketing or any target title. [00:04:18, 00:07:02]",
+     "quote": "| B2B lead gen | LinkedIn scrapers | Founders, VPs, heads of marketing or any target title | 00:04:18 |",
+     "where": "Which actors fit which agency, line 69",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ad agencies can use Google Maps scrapers for local clients, LinkedIn scrapers for tech clients, and Instagram or TikTok scrapers for research on creatives, UGC trends and competitor ads. [00:04:18]",
+     "quote": "| Ad agency | Google Maps for local clients, LinkedIn for tech clients, Instagram or TikTok for research | Creatives, UGC trends, competitor ads | 00:04:18 |",
+     "where": "Which actors fit which agency, line 70",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "For Google Maps he picks the Google Maps Scraper by Compass as reliable and widely used. [00:05:16]",
+     "quote": "Actor: Google Maps Scraper; he picks the one by Compass as reliable and widely used. [00:05:16]",
+     "where": "Use case 1: local businesses from Google Maps, line 78",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Google Maps Scraper inputs: a search query for the business type (such as dentist, real estate agency, gym, roofing contractor), a location (a city, region or country, broad or narrow), and max results of 100 to 200 for a test, scaling up once it works. [00:05:16, 00:05:45]",
+     "quote": "| Search query | Business type, such as dentist, real estate agency, gym, roofing contractor | 00:05:16 |",
+     "where": "Use case 1: local businesses from Google Maps, line 82",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "A Google Maps Scraper run usually takes a few minutes and returns per business: name, category, full address, phone, website, Google rating, review count and opening hours. Email comes back only sometimes, when listed. [00:05:45, 00:06:14]",
+     "quote": "Run time: usually a few minutes. [00:05:45]",
+     "where": "Use case 1: local businesses from Google Maps, line 86",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Filter Google Maps results: has a website when selling to businesses already online, or no website when selling website builds; 50 or more reviews, usually an established business with revenue that can pay; 4 stars or above for decent businesses to work with; and category to remove off-target results. Example: query \"dental clinic\", location Miami, filter for website, over 50 reviews and over 4 stars, then export the qualified list as CSV. [00:06:14, 00:06:44]",
+     "quote": "| Has a website | When selling to businesses already online | 00:06:14 |",
+     "where": "Use case 1: local businesses from Google Maps, line 92",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "LinkedIn has two routes, depending on whether profile URLs are already in hand. With URLs already in hand (from a Sales Navigator export or a list from someone else), use a LinkedIn profile scraper, found by searching \"LinkedIn profile\" in the Apify store, paste the profile URLs and click Start. [00:07:02, 00:07:32]",
+     "quote": "Two routes, depending on whether profile URLs are already in hand. [00:07:02]",
+     "where": "Use case 2: B2B leads from LinkedIn, line 102",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "A LinkedIn profile scraper returns full name and headline, present employer and role title, location, past positions, education and skills, which is enough to qualify the lead and personalise outreach. [00:07:32]",
+     "quote": "Output: full name and headline, present employer and role title, location, past positions, education, and skills. [00:07:32]",
+     "where": "Use case 2: B2B leads from LinkedIn, line 109",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "With no LinkedIn profile URLs yet, use a LinkedIn search scraper, which runs a LinkedIn search and saves results to a spreadsheet. Inputs: job title or keywords (founder, head of marketing, VP of sales), location (country, city or region), industry if the actor supports it, and company size if available. [00:07:02, 00:07:32, 00:08:01]",
+     "quote": "Two routes, depending on whether profile URLs are already in hand. [00:07:02]",
+     "where": "Use case 2: B2B leads from LinkedIn, line 102",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "A LinkedIn search scraper returns names, headlines, profile URLs and current companies; for fuller data, feed those URLs into a profile scraper. [00:08:01]",
+     "quote": "Output: names, headlines, profile URLs, current companies. [00:08:01]",
+     "where": "Use case 2: B2B leads from LinkedIn, line 122",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Filter LinkedIn results by job title (a decision maker such as founder, CEO, VP or head of, not an individual contributor without buying power), location inside the target region, and company fit (right industry, size and stage). Example: US SaaS founders at 10 to 50 employee firms, 100 results, filtered to founder and CEO titles. [00:08:30, 00:08:51]",
+     "quote": "| Job title | Decision maker (founder, CEO, VP, head of) or an individual contributor without buying power | 00:08:30 |",
+     "where": "Use case 2: B2B leads from LinkedIn, line 127",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start with small, tightly targeted lists rather than scraping thousands at once; he says 50 well-matched prospects beat 500 random names. [00:08:51]",
+     "quote": "Rule: start with small, tightly targeted lists rather than scraping thousands at once. [00:08:51]",
+     "where": "Use case 2: B2B leads from LinkedIn, line 132",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "B2B angle: find creators who post on a topic and also sell services; they may need help with lead gen. [00:11:07]",
+     "quote": "B2B angle: find creators who post on a topic and also sell services; they may need help with lead gen. [00:11:07]",
+     "where": "Use case 3: creator and brand research, line 166",
+     "source": "Ouq5ayjDmmI"
     }
    ],
    "related": {
@@ -4060,6 +4217,15 @@
       "reason": "The data in the lead list decides which fields can be used.",
       "quote": "These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37]",
       "where": "Step 3: lead list, line 46"
+     },
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "shapes",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "Scraped LinkedIn profile data is enough to qualify the lead and personalise outreach.",
+      "quote": "Use: enough to qualify the lead and personalise outreach. [00:07:32]",
+      "where": "Use case 2: B2B leads from LinkedIn, line 110"
      }
     ],
     "automated experimentation": [
@@ -4215,6 +4381,26 @@
       "reason": "Prospects found in LeadsForge are exported to Salesforge with a workspace and tag.",
       "quote": "Export to Salesforge, choose the workspace (captions say \"job area\", not checked) and add a tag. [00:08:51]",
       "where": "Step 6: finding prospects with LeadsForge, line 108"
+     },
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "step-before",
+      "from": "list building",
+      "to": "email sequencers",
+      "reason": "His flow scrapes with Apify, pushes to Clay or a CRM, then starts an outreach sequence in Instantly.",
+      "quote": "His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47]",
+      "where": "Which actors fit which agency, line 74"
+     }
+    ],
+    "web scraping tools": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "list building",
+      "reason": "Apify is used to pull local business leads from Google Maps and B2B leads from LinkedIn.",
+      "quote": "Three use cases: local businesses from Google Maps, B2B leads from LinkedIn, creator and brand research from Instagram, TikTok and YouTube. [00:00:37]",
+      "where": "Position, line 19"
      }
     ]
    },
@@ -4230,7 +4416,8 @@
     "h8u840Wm-BI",
     "dWLu_pxswo8",
     "Vo9VUnzYqpw",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "Ouq5ayjDmmI"
    ]
   },
   "market segmentation": {
@@ -8380,6 +8567,14 @@
      "quote": "The channel is Salesforge's own, so the recommended platform is the company's own product. [00:03:02]",
      "where": "Side topics, line 118",
      "source": "DoPx2vGYkoA"
+    },
+    {
+     "type": "example",
+     "interest": "Frontal done-for-you RevOps build service",
+     "text": "The video description sells a done-for-you RevOps build service through a Frontal link (go.frontal.so), and the speaker gains from it.",
+     "quote": "The description sells a done-for-you RevOps build service through a Frontal link (go.frontal.so); the speaker gains from it. [description]",
+     "where": "Side topics, line 184",
+     "source": "Ouq5ayjDmmI"
     }
    ],
    "related": {},
@@ -8401,7 +8596,8 @@
     "dWLu_pxswo8",
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "Ouq5ayjDmmI"
    ]
   },
   "personalization": {
@@ -8649,6 +8845,15 @@
       "reason": "The data in the lead list decides which fields can be used.",
       "quote": "These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37]",
       "where": "Step 3: lead list, line 46"
+     },
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "shapes",
+      "from": "list building",
+      "to": "personalization",
+      "reason": "Scraped LinkedIn profile data is enough to qualify the lead and personalise outreach.",
+      "quote": "Use: enough to qualify the lead and personalise outreach. [00:07:32]",
+      "where": "Use case 2: B2B leads from LinkedIn, line 110"
      }
     ],
     "cold email copy": [
@@ -8740,7 +8945,8 @@
     "DtiKujg-gfc",
     "Wnwr4UOdpjQ",
     "h8u840Wm-BI",
-    "DoPx2vGYkoA"
+    "DoPx2vGYkoA",
+    "Ouq5ayjDmmI"
    ]
   },
   "automated experimentation": {
@@ -9587,6 +9793,14 @@
      "quote": "Sophie recommends Molinet's newsletter",
      "where": "Side topics, line 162",
      "source": "SIXvzGXWwPk"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "The channel names Alex Vacca as ColdIQ co-founder; ColdIQ is not pitched in the video itself.",
+     "quote": "The channel names him as ColdIQ co-founder; ColdIQ is not pitched in the video itself. [channel name]",
+     "where": "Side topics, line 185",
+     "source": "Ouq5ayjDmmI"
     }
    ],
    "related": {},
@@ -9605,7 +9819,8 @@
     "dWLu_pxswo8",
     "dvSdi86fa9A",
     "Vo9VUnzYqpw",
-    "SIXvzGXWwPk"
+    "SIXvzGXWwPk",
+    "Ouq5ayjDmmI"
    ]
   },
   "data enrichment": {
@@ -12873,6 +13088,24 @@
      "quote": "mostly meant moving data between tools",
      "where": "Old way: piping data between tools, line 30",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Automation agencies can use any Apify actor as a step inside larger workflows. [00:04:47]",
+     "quote": "| Automation agency | Any actor | A step inside larger workflows | 00:04:47 |",
+     "where": "Which actors fit which agency, line 72",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47]",
+     "quote": "His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47]",
+     "where": "Which actors fit which agency, line 74",
+     "source": "Ouq5ayjDmmI"
     }
    ],
    "related": {
@@ -12897,12 +13130,24 @@
       "quote": "anyone can inspect, share and test the logic",
       "where": "Old way: piping data between tools, line 33"
      }
+    ],
+    "web scraping tools": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "part-of",
+      "from": "web scraping tools",
+      "to": "workflow automation",
+      "reason": "Automation agencies use any actor as a step inside larger workflows.",
+      "quote": "| Automation agency | Any actor | A step inside larger workflows | 00:04:47 |",
+      "where": "Which actors fit which agency, line 72"
+     }
     ]
    },
    "sources": [
     "9ZgJyU9OCx0",
     "dWLu_pxswo8",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "Ouq5ayjDmmI"
    ]
   },
   "work logging and handoff": {
@@ -13254,11 +13499,44 @@
      "quote": "Brendan and Eric want GTM talk to move to X from LinkedIn.",
      "where": "Side topics, line 266",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "With Apify, competitor research stops taking hours. [00:00:08, 00:00:37]",
+     "quote": "Claim: competitor research stops taking hours. [00:00:08, 00:00:37]",
+     "where": "Position, line 17",
+     "source": "Ouq5ayjDmmI"
     }
    ],
-   "related": {},
+   "related": {
+    "web scraping tools": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "market and competitor monitoring",
+      "reason": "He says Apify makes competitor research stop taking hours.",
+      "quote": "Claim: competitor research stops taking hours. [00:00:08, 00:00:37]",
+      "where": "Position, line 17"
+     }
+    ],
+    "creator and content research": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "unknown",
+      "from": "creator and content research",
+      "to": "market and competitor monitoring",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
    "sources": [
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "Ouq5ayjDmmI"
    ]
   },
   "campaign monitoring": {
@@ -13617,12 +13895,61 @@
      "quote": "He calls it the best money they spend.",
      "where": "Building your own (his advice), line 144",
      "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Start on the Apify free plan, test the actors you need, and upgrade once something works. [00:12:52]",
+     "quote": "Recommended start: free plan, test the actors needed, upgrade once something works. [00:12:52]",
+     "where": "Position, line 21",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Some Apify actors are free and some are paid; paid actors are billed either by Apify or by community developers. Some actors, mostly community-built ones, add their own charge per result or per run on top of Apify credits, so check before running. [00:01:28, 00:12:23, 00:12:52]",
+     "quote": "Some actors are free and some are paid. [00:01:28]",
+     "where": "How Apify works, line 28",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Apify runs on credits and each run uses some, depending on data volume and run length. A free plan gives a limited monthly credit amount, usually enough to test actors and run small jobs; paid plans give more credits and are needed for heavy scraping, and pricing scales with usage. [00:12:07, 00:12:23]",
+     "quote": "Apify runs on credits; each run uses some. [00:12:07, 00:12:23]",
+     "where": "Pricing, line 175",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "An upside he names: the same Apify credits can test many different scrapers. [00:12:23]",
+     "quote": "Upside he names: the same credits can test many different scrapers. [00:12:23]",
+     "where": "Pricing, line 180",
+     "source": "Ouq5ayjDmmI"
     }
    ],
-   "related": {},
+   "related": {
+    "web scraping tools": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "unknown",
+      "from": "web scraping tools",
+      "to": "gtm tool spend",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
    "sources": [
     "DtiKujg-gfc",
-    "Vo9VUnzYqpw"
+    "Vo9VUnzYqpw",
+    "Ouq5ayjDmmI"
    ]
   },
   "ai and jobs": {
@@ -16652,6 +16979,309 @@
    },
    "sources": [
     "DoPx2vGYkoA"
+   ]
+  },
+  "web scraping tools": {
+   "name": "Web scraping tools",
+   "aliases": [
+    "Apify",
+    "Apify actors",
+    "scrapers"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Apify pulls data from almost any website automatically, and any data that exists on a platform can be extracted. [00:00:00, 00:00:08]",
+     "quote": "Main claim: Apify pulls data from almost any website automatically. [00:00:00]",
+     "where": "Position, line 11",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Apify covers Google Maps, LinkedIn, Instagram, TikTok and YouTube, and returns data such as names, emails, phone numbers, websites, follower counts and engagement figures. Each actor targets one platform; LinkedIn has many, and there are hundreds more beyond these five. [00:00:08, 00:01:06]",
+     "quote": "Platforms named: Google Maps, LinkedIn, Instagram, TikTok and YouTube. [00:00:08]",
+     "where": "Position, line 12",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Every Apify actor follows the same flow, so learning it once covers the whole platform: open the Apify store and pick the actor for the platform, fill the required fields in the Input tab (usually keywords, URLs, locations or search settings), click Start, wait for the run to end (30 seconds to several minutes depending on data volume), open the Dataset tab to view the rows of results, filter, and export as CSV, Excel or JSON. [00:00:08, 00:01:38, 00:02:07, 00:12:52]",
+     "quote": "Basic idea: choose a platform, say what to look for, get a spreadsheet to export. [00:00:08]",
+     "where": "Position, line 13",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Apify returns hundreds or thousands of results in minutes, replacing one-by-one copy and paste. [00:00:08]",
+     "quote": "Claim: it returns hundreds or thousands of results in minutes, replacing one-by-one copy and paste. [00:00:08]",
+     "where": "Position, line 14",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "Apify has three use cases: local businesses from Google Maps, B2B leads from LinkedIn, and creator and brand research from Instagram, TikTok and YouTube. [00:00:37]",
+     "quote": "Three use cases: local businesses from Google Maps, B2B leads from LinkedIn, creator and brand research from Instagram, TikTok and YouTube. [00:00:37]",
+     "where": "Position, line 19",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Choose the Apify use case that fits your agency and begin testing. [00:12:52]",
+     "quote": "Closing advice: choose the use case that fits your agency and begin testing. [00:12:52]",
+     "where": "Position, line 22",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Apify is a platform of ready-made scrapers called actors, and its store works like an app store for scrapers. An actor is the scraper, built for one platform or task; a run is one execution of an actor, one extraction job; the dataset is the results table; the input is what the actor is told to look for (keywords, URLs, location, filters, settings); the output is the data the actor returns from the inputs. [00:01:06, 00:02:32, 00:02:58]",
+     "quote": "Apify is a platform of ready-made scrapers, each called an actor. [00:01:06]",
+     "where": "How Apify works, line 25",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "unknown",
+     "text": "No coding is needed for any Apify actor. [00:01:28]",
+     "quote": "No coding is needed for any actor. [00:01:28]",
+     "where": "How Apify works, line 30",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "The Apify store often has several actors per platform (three Google Maps and five LinkedIn scrapers shown on screen), and actor quality varies a lot in speed and reliability. Before any run, spend about two minutes checking reviews and ratings (more and higher usually means more reliable), number of users (high usage usually means it works and is maintained), documentation (confirms the inputs needed and data returned) and pricing (per result or per run, matched to volume), to save time and credits. [00:02:58, 00:03:19, 00:03:48, 00:12:07]",
+     "quote": "The store often has several actors per platform; shown on screen are three Google Maps and five LinkedIn scrapers. [00:02:58]",
+     "where": "Choosing between actors, line 52",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Some Apify actors, including some LinkedIn scrapers, need session cookies pasted from the platform while others need no login; read the actor description first, as the docs say which and explain how, and he says it is not hard. [00:03:19, 00:03:48, 00:07:02, 00:07:32, 00:11:37, 00:11:43]",
+     "quote": "| Login needed | Some need session cookies pasted from the platform; the docs say | 00:03:19, 00:03:48 |",
+     "where": "Choosing between actors, line 59",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Platforms may briefly block requests when scraping is too heavy or too fast, so start small and scale slowly. [00:11:43]",
+     "quote": "Platforms may briefly block requests when scraping is too heavy or too fast; start small and scale slowly. [00:11:43]",
+     "where": "Limits, line 170",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Only public data can be scraped; private LinkedIn or Instagram profiles are out of reach. [00:11:43, 00:12:07]",
+     "quote": "Only public data can be scraped; private LinkedIn or Instagram profiles are out of reach. [00:11:43, 00:12:07]",
+     "where": "Limits, line 171",
+     "source": "Ouq5ayjDmmI"
+    }
+   ],
+   "related": {
+    "list building": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "list building",
+      "reason": "Apify is used to pull local business leads from Google Maps and B2B leads from LinkedIn.",
+      "quote": "Three use cases: local businesses from Google Maps, B2B leads from LinkedIn, creator and brand research from Instagram, TikTok and YouTube. [00:00:37]",
+      "where": "Position, line 19"
+     }
+    ],
+    "creator and content research": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "creator and content research",
+      "reason": "Apify is used for creator and brand research on Instagram, TikTok and YouTube.",
+      "quote": "Three use cases: local businesses from Google Maps, B2B leads from LinkedIn, creator and brand research from Instagram, TikTok and YouTube. [00:00:37]",
+      "where": "Position, line 19"
+     }
+    ],
+    "market and competitor monitoring": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "market and competitor monitoring",
+      "reason": "He says Apify makes competitor research stop taking hours.",
+      "quote": "Claim: competitor research stops taking hours. [00:00:08, 00:00:37]",
+      "where": "Position, line 17"
+     }
+    ],
+    "workflow automation": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "part-of",
+      "from": "web scraping tools",
+      "to": "workflow automation",
+      "reason": "Automation agencies use any actor as a step inside larger workflows.",
+      "quote": "| Automation agency | Any actor | A step inside larger workflows | 00:04:47 |",
+      "where": "Which actors fit which agency, line 72"
+     }
+    ],
+    "gtm tool spend": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "unknown",
+      "from": "web scraping tools",
+      "to": "gtm tool spend",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "Ouq5ayjDmmI"
+   ]
+  },
+  "creator and content research": {
+   "name": "Creator and content research",
+   "aliases": [
+    "UGC research",
+    "creator research",
+    "social content research"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Content agencies doing competitor research can use Instagram Reels, TikTok and YouTube scrapers to see what competitors post, what gets views and which formats work; the same research suits ad agencies looking for UGC patterns and creative ideas, and anyone tracking what performs on social. [00:04:47, 00:09:20]",
+     "quote": "| Content agency | Instagram Reels, TikTok and YouTube scrapers | What competitors post, what gets views, which formats work | 00:04:47 |",
+     "where": "Which actors fit which agency, line 71",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Scraping Instagram, TikTok and YouTube is for research, not cold outreach lists: finding creators to collaborate with, seeing which content works, spotting active brands in a niche and learning which formats get engagement. [00:09:20]",
+     "quote": "Purpose is research, not cold outreach lists. [00:09:20]",
+     "where": "Use case 3: creator and brand research, line 136",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "For Instagram, the Instagram Reel Scraper takes usernames, profile URLs or direct reel URLs and returns caption, hashtags, accounts mentioned, views, likes, comments, shares and video length; some actors also return transcripts. [00:09:52]",
+     "quote": "Instagram:",
+     "where": "Use case 3: creator and brand research, line 140",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Content agencies can use Instagram reel data to see what competitors post and which reels and formats work or fail. [00:09:52]",
+     "quote": "Content agency use: see what competitors post and which reels and formats work or fail. [00:09:52]",
+     "where": "Use case 3: creator and brand research, line 145",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ad agencies can use Instagram reel data to find UGC patterns, working hooks and angles that get engagement, so creative choices rest on data instead of guesses. [00:09:52, 00:10:21]",
+     "quote": "Ad agency use: find UGC patterns, working hooks and angles that get engagement. [00:09:52, 00:10:21]",
+     "where": "Use case 3: creator and brand research, line 146",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "For TikTok, the TikTok Scraper by Clockworks takes hashtags, keywords or usernames and returns user data (follower counts and bio), video figures (likes, shares, comments, views) and video details (captions, hashtags, posting dates). [00:10:21, 00:10:38]",
+     "quote": "TikTok:",
+     "where": "Use case 3: creator and brand research, line 149",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Search a client's industry hashtags on TikTok to find creators posting and gaining traction, and build a list of possible UGC creators or collaboration partners. [00:10:38]",
+     "quote": "Use: search a client's industry hashtags to find creators posting and gaining traction. [00:10:38]",
+     "where": "Use case 3: creator and brand research, line 155",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Use TikTok scraper data to see which content style works in the niche now. [00:10:38]",
+     "quote": "Use: see which content style works in the niche now. [00:10:38]",
+     "where": "Use case 3: creator and brand research, line 157",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "For known YouTube channels, a YouTube channel scraper with channel URLs as input returns every video with views, upload date, likes and comments, for deep competitor research on set channels. [00:10:38, 00:11:07]",
+     "quote": "YouTube:",
+     "where": "Use case 3: creator and brand research, line 159",
+     "source": "Ouq5ayjDmmI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "To find new YouTube channels, a YouTube search results scraper with a niche keyword as input returns videos and channels ranking for that keyword, for finding creators not known before. [00:11:07]",
+     "quote": "Route B, new channels: a YouTube search results scraper with a niche keyword as input. [00:11:07]",
+     "where": "Use case 3: creator and brand research, line 163",
+     "source": "Ouq5ayjDmmI"
+    }
+   ],
+   "related": {
+    "web scraping tools": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "tool-for",
+      "from": "web scraping tools",
+      "to": "creator and content research",
+      "reason": "Apify is used for creator and brand research on Instagram, TikTok and YouTube.",
+      "quote": "Three use cases: local businesses from Google Maps, B2B leads from LinkedIn, creator and brand research from Instagram, TikTok and YouTube. [00:00:37]",
+      "where": "Position, line 19"
+     }
+    ],
+    "market and competitor monitoring": [
+     {
+      "source": "Ouq5ayjDmmI",
+      "type": "unknown",
+      "from": "creator and content research",
+      "to": "market and competitor monitoring",
+      "reason": null,
+      "quote": null,
+      "where": null
+     }
+    ]
+   },
+   "sources": [
+    "Ouq5ayjDmmI"
    ]
   }
  }

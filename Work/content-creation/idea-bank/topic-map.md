@@ -5,7 +5,7 @@ The word in brackets after claim is its kind. "Sells" means the speaker gains fr
 
 ## Creator business model
 
-Sources: 18
+Sources: 19
 Also called: selling through videos
 
 - example: Sells a done-for-you cold email system by free call. [09:47] Sells: His cold email service (own-offer). [xmaYkKmE0aM; Side topics, line 89]
@@ -62,6 +62,80 @@ Also called: selling through videos
 - claim (product): Taylor Haren says: He co-founded Outfound, with a waitlist link in the description [05:15, 14:10] Sells: Outfound (own-offer). [Vo9VUnzYqpw; Side topics, line 160]
 - claim (product): Taylor Haren says: His agency's accelerator plan clients pay $100k a month to send 5 million emails, launched within one to three weeks of signing [15:11] Sells: Taylor Haren's cold email agency (own-offer). [Vo9VUnzYqpw; Side topics, line 161]
 - example: The channel is Salesforge's own, so the recommended platform is the company's own product, and a free Salesforge signup is pushed through the first link in the description. [00:03:02] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Side topics, line 118]
+- example: The video description sells a done-for-you RevOps build service through a Frontal link (go.frontal.so), and the speaker gains from it. Sells: Frontal done-for-you RevOps build service (own-offer). [Ouq5ayjDmmI; Side topics, line 184]
+
+## Speaker background
+
+Sources: 16
+Also called: guest background, who is speaking
+
+- claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
+- example: The video description says the integration works in Claude.ai, but the title and opening of the description say Claude Code [description] [ko1iHUuk3vA; Side topics, line 82]
+- example: Christian says Daniel is a new ListKit customer who has never sent a cold email [00:01, 00:05] [N_HAfuyMlpM; Position, line 11]
+- example: Daniel's agency builds YouTube channels for coaches, consultants and agency owners so they win clients [00:40, 00:43, 00:45] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Position, line 15]
+- example: Daniel wants to test whether cold email works for his agency [00:47, 00:48] [N_HAfuyMlpM; Position, line 16]
+- claim (unknown): Cody Schneider says: Cody Schneider says he is co-founder of Graphed with over 15 years in marketing [00:48, 00:51] [paF4J941uqg; Position, line 19]
+- claim (unknown): Cody Schneider says: Cody Schneider asks viewers to subscribe to his YouTube channel, post questions as comments and follow him on Twitter and LinkedIn [07:09, 12:48, 12:54, 12:56, 12:59, 13:01] [paF4J941uqg; Side topics, line 96]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura is a GTM engineer who works at Air.inc, where he is the only GTM engineer and works with an intern. [00:00, 00:02, 09:13, 09:15] [xcmKswWJSY0; Position, line 11]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: The talk covers how he built his company's outbound motion as a state machine. [00:04, 00:06, 00:07] [xcmKswWJSY0; Position, line 12]
+- claim (opinion): Tom Bonagura (audience members ask questions) says: Tom Bonagura calls himself very results-driven. [09:11] [xcmKswWJSY0; Questions, line 117]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura gives a shout-out to Jai Toor, Deepline co-founder, and to Anand. [02:35] [xcmKswWJSY0; Side topics, line 123]
+- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura says the Deepline tool is named after what he called his outbound engine. [02:37, 02:39] [xcmKswWJSY0; Side topics, line 124]
+- claim (prediction): Tim Yakubson says: He says that by the end of the video viewers will have a clean Apollo setup and know every key feature for 2026. [00:40, 00:46] [9ZgJyU9OCx0; Position, line 12]
+- claim (unknown): Tim Yakubson says: The tutorial assumes the viewer has already picked a plan on Apollo.io. [02:31, 02:35] [9ZgJyU9OCx0; Position, line 16]
+- claim (unknown): Tim Yakubson says: He offers separate videos on Apollo's dialers and workflows if viewers request them. [29:40, 33:09] [9ZgJyU9OCx0; Side topics, line 192]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista works on the SpaceXAI enterprise GTM team that sells Grok Bot and Cursor, so she gains from the product [00:01:27, 00:02:44] [DtiKujg-gfc; Side topics, line 255]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric runs GrowthEngineX, an agency of four years, and promotes his public coldoutboundskills repo [00:22:26, 00:49:36] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 258]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric was employee 11 at Clay, and his workflows run on the Clay CLI [00:22:28] [DtiKujg-gfc; Side topics, line 259]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's agency clients have included Reddit, HubSpot, Intercom, Notion and Instantly.ai [00:22:33, 00:22:39] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 260]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric prefers direct response and dislikes enterprise sales [00:22:44, 00:22:47] [DtiKujg-gfc; Side topics, line 261]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has used OpenClaw and Hermes and pays for all major AI subscriptions [00:22:56, 00:22:58] [DtiKujg-gfc; Side topics, line 262]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric is a sub-affiliate for firms buying business data to sell to frontier labs [00:51:36, 00:51:42] Sells: Business data reselling (partner). [DtiKujg-gfc; Side topics, line 263]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric presented with the SellBetter team the day before on fully autonomous AI campaigns [00:50:55, 00:51:01] [DtiKujg-gfc; Side topics, line 264]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt started in public relations, then moved into product marketing. [03:09] [Wnwr4UOdpjQ; Panel, line 21]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio is head of growth and product marketing at Navattic and is based in New York. She is not a trained product marketer, is taking on more product marketing this quarter, and set up the session partly to learn how to structure a product marketing function. [05:52, 05:56, 06:00, 06:05, 06:09, 06:17] [Wnwr4UOdpjQ; Panel, line 22]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley lives in Collingwood, Ontario, and has always been a founding product marketer, the first product marketer at a startup. [06:27, 06:30] [Wnwr4UOdpjQ; Panel, line 26]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley runs Productive PMM, which sells services to and helps other founding product marketers. [06:36] Sells: Productive PMM (own-offer). [Wnwr4UOdpjQ; Panel, line 28]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley makes interactive demos with Eric Holland through their agency DemoDash. [06:44] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 29]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland co-runs DemoDash on the side. [07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 34]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley and Eric Holland sell interactive demos through their agency DemoDash. [06:44, 07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Side topics, line 252]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland lives in Carlisle, Pennsylvania, and has about six years in product marketing, half in large manufacturing and half in tech, plus some sales and customer success. He just started as senior product marketer at Betterworks and does a podcast called We're Not Marketers. [06:54, 07:00, 07:04, 07:09, 07:22, 07:26] [Wnwr4UOdpjQ; Panel, line 30]
+- claim (product): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio works for Navattic, which sells interactive demos, and plugs demos as a one-pager replacement. [48:39] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 250]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley is a Navattic adviser. [23:28] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 251]
+- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt promotes the podcast LinkedIn Famous by Brad Zomick through a hat and says it is not a paid plug. [01:03, 01:10] [Wnwr4UOdpjQ; Side topics, line 254]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The session covers only pre-opportunity metrics. [00:03:29] [F1U-YNM3zoA; Position, line 13]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: As a lifelong seller, Bedard complained about bad data himself. [00:44:09, 00:44:13] [F1U-YNM3zoA; Connecting: correctness, line 164]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Mark Bedard is a former ZoomInfo and Cognism executive with about 15 years in data who founded Upcell a couple of years ago. [00:01:20, 00:01:25, 00:01:28] [F1U-YNM3zoA; Side topics, line 195]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell has held sales roles from BDR to managing AEs and now manages SDRs. [00:01:51, 00:01:56] [F1U-YNM3zoA; Side topics, line 196]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell is a long-standing Upcell customer. [00:01:32, 00:01:48] Sells: Upcell (own-offer). [F1U-YNM3zoA; Side topics, line 200]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Volm shared O'Connell's LinkedIn profile and the upcell.io site in chat. [00:53:40, 00:53:46] [F1U-YNM3zoA; Side topics, line 203]
+- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Webinar attendees get a two-question feedback survey on leaving. [00:53:55] [F1U-YNM3zoA; Side topics, line 204]
+- claim (result): Alan D'Souza and Abhishek says: Alan has been cold emailing across startups since 2010; he got into cold email because it worked for him in his earlier startups, then turned that knowledge into a product. [00:03:32, 00:03:35, 00:03:38, 00:14:48, 00:14:52] [EWSGECVxbCc; Zapmail growth story, line 31]
+- claim (explanation): Alan D'Souza and Abhishek says: Before Zapmail, Alan looked for people to set up infrastructure for his own outreach, and he started Zapmail out of frustration with infrastructure providers. [00:06:31, 00:06:32, 00:06:37] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 57]
+- claim (unknown): Alan D'Souza and Abhishek says: Alan is founder and CEO of Zapmail, so every Zapmail figure and comparison he gives is about his own product. [00:05:09, 00:07:49, 00:19:38] Sells: Zapmail (own-offer). [EWSGECVxbCc; Side topics, line 155]
+- claim (unknown): Austin Schneider says: The video description says the examples shown are not typical results. [description] [h8u840Wm-BI; Side topics, line 160]
+- claim (method): Hlib Storchak says: Hlib Storchak worked as an account executive at several outbound agencies, sourcing his own pipeline with no SDR. [05:52, 06:22] [dWLu_pxswo8; His own path, line 94]
+- claim (result): Hlib Storchak says: Cold calling got Hlib Storchak results, and to scale he launched cold email campaigns into several markets; his record is 256 demos booked in one month. [06:22] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; His own path, line 96]
+- claim (explanation): Hlib Storchak says: Sourcing his own pipeline taught Hlib Storchak creative outbound plays and unusual thinking. [06:45] [dWLu_pxswo8; His own path, line 99]
+- claim (method): Hlib Storchak says: Hlib Storchak's next job was account executive at a Clay agency that is a Clay enterprise partner, where he learned Clay, enrichments and workflows. [06:45] [dWLu_pxswo8; His own path, line 100]
+- claim (method): Hlib Storchak says: Hlib Storchak moved into GTM engineering just over a year ago by combining sales and technical skills. [06:45] [dWLu_pxswo8; His own path, line 102]
+- claim (unknown): Jai Toor says: The talk is aimed at outbound teams, growth engineers, RevOps and anyone building systems to find, qualify and reach buyers. [00:00] [dvSdi86fa9A; Position, line 12]
+- claim (unknown): Jai Toor says: Jai Toor has years in growth and data at Uber, Ferishop (name not checked) and Capchase, and felt the shift directly because he moved often between coding and go-to-market work. [00:14, 00:32] [dvSdi86fa9A; Position, line 14]
+- tool: He links a skill for the signal audit in the video comments. [12:06] [dvSdi86fa9A; Side topics, line 150]
+- claim (unknown): Taylor Haren says: Neither Taylor Haren nor James, his right-hand man, can write code [00:00] [Vo9VUnzYqpw; Position, line 12]
+- claim (explanation): Taylor Haren says: The video is an unscripted look behind the curtain because authenticity is one of his core principles [01:02] [Vo9VUnzYqpw; Position, line 19]
+- claim (result): Mike Molinet (guest), Sophie (host) says: His first company, Branch, a mobile linking business, reached 500 employees and $100M ARR. [00:02:33] [SIXvzGXWwPk; What Dock is, line 35]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet studied the AI agent space long before committing to Dock. [00:06:23] [SIXvzGXWwPk; How his thinking evolved, line 67]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet started his first company in 2014, which he calls 10 years ago, and started another company at the end of 2022, before AI was really useful. About a year ago he decided to go fully into AI. [00:06:23, 00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 68]
+- claim (method): Mike Molinet (guest), Sophie (host) says: His team built agents for themselves first, starting with the small things they needed. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 71]
+- claim (method): Mike Molinet (guest), Sophie (host) says: He held hundreds of conversations, probably 500, over at least the last six months. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 72]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: GTMfund, which owns GTMnow, is an investor in Dock. [00:00:54] [SIXvzGXWwPk; Side topics, line 156]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is one of the portfolio company founders of GTMfund, a VC firm in early-stage B2B software, backed by 350 go-to-market leaders. [00:00:00] [SIXvzGXWwPk; Side topics, line 157]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: The event audience was 150 go-to-market leaders, founders and investors. [00:00:00] [SIXvzGXWwPk; Side topics, line 159]
+- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is selling Dock, which he co-founded, and gives the room a waitlist bypass. [00:17:25, 00:18:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Side topics, line 160]
+- claim (opinion): Mike Molinet (guest), Sophie (host) says: Molinet is deep in AI agents and the person to go to on them. [00:00:54] [SIXvzGXWwPk; Side topics, line 161]
+- claim (advice): Mike Molinet (guest), Sophie (host) says: Sophie recommends Molinet's newsletter. [00:00:54] [SIXvzGXWwPk; Side topics, line 162]
+- example: The channel names Alex Vacca as ColdIQ co-founder; ColdIQ is not pitched in the video itself. [Ouq5ayjDmmI; Side topics, line 185]
 
 ## AI assistants in outbound
 
@@ -296,81 +370,9 @@ Items:
 - example: She screenshotted the agent's text and sent it to a couple of people, and the check-in issue got resolved. [00:18:19] [SIXvzGXWwPk; Meeting business users where they are, line 153]
 - claim (product): Mike Molinet (guest), Sophie (host) says: Sophie says she uses Dock and finds it addictive. [00:18:49] Sells: Dock (own-offer). [SIXvzGXWwPk; Side topics, line 163]
 
-## Speaker background
-
-Sources: 15
-Also called: guest background, who is speaking
-
-- claim (unknown): Eric Nowoslawski says: He mentions a follow-up video on Claude Code for lead generation. [00:11:48] [RLHzU2_Xl5g; Side topics, line 120]
-- example: The video description says the integration works in Claude.ai, but the title and opening of the description say Claude Code [description] [ko1iHUuk3vA; Side topics, line 82]
-- example: Christian says Daniel is a new ListKit customer who has never sent a cold email [00:01, 00:05] [N_HAfuyMlpM; Position, line 11]
-- example: Daniel's agency builds YouTube channels for coaches, consultants and agency owners so they win clients [00:40, 00:43, 00:45] Sells: Daniel's YouTube agency (own-offer). [N_HAfuyMlpM; Position, line 15]
-- example: Daniel wants to test whether cold email works for his agency [00:47, 00:48] [N_HAfuyMlpM; Position, line 16]
-- claim (unknown): Cody Schneider says: Cody Schneider says he is co-founder of Graphed with over 15 years in marketing [00:48, 00:51] [paF4J941uqg; Position, line 19]
-- claim (unknown): Cody Schneider says: Cody Schneider asks viewers to subscribe to his YouTube channel, post questions as comments and follow him on Twitter and LinkedIn [07:09, 12:48, 12:54, 12:56, 12:59, 13:01] [paF4J941uqg; Side topics, line 96]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura is a GTM engineer who works at Air.inc, where he is the only GTM engineer and works with an intern. [00:00, 00:02, 09:13, 09:15] [xcmKswWJSY0; Position, line 11]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: The talk covers how he built his company's outbound motion as a state machine. [00:04, 00:06, 00:07] [xcmKswWJSY0; Position, line 12]
-- claim (opinion): Tom Bonagura (audience members ask questions) says: Tom Bonagura calls himself very results-driven. [09:11] [xcmKswWJSY0; Questions, line 117]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura gives a shout-out to Jai Toor, Deepline co-founder, and to Anand. [02:35] [xcmKswWJSY0; Side topics, line 123]
-- claim (unknown): Tom Bonagura (audience members ask questions) says: Tom Bonagura says the Deepline tool is named after what he called his outbound engine. [02:37, 02:39] [xcmKswWJSY0; Side topics, line 124]
-- claim (prediction): Tim Yakubson says: He says that by the end of the video viewers will have a clean Apollo setup and know every key feature for 2026. [00:40, 00:46] [9ZgJyU9OCx0; Position, line 12]
-- claim (unknown): Tim Yakubson says: The tutorial assumes the viewer has already picked a plan on Apollo.io. [02:31, 02:35] [9ZgJyU9OCx0; Position, line 16]
-- claim (unknown): Tim Yakubson says: He offers separate videos on Apollo's dialers and workflows if viewers request them. [29:40, 33:09] [9ZgJyU9OCx0; Side topics, line 192]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista works on the SpaceXAI enterprise GTM team that sells Grok Bot and Cursor, so she gains from the product [00:01:27, 00:02:44] [DtiKujg-gfc; Side topics, line 255]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric runs GrowthEngineX, an agency of four years, and promotes his public coldoutboundskills repo [00:22:26, 00:49:36] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 258]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric was employee 11 at Clay, and his workflows run on the Clay CLI [00:22:28] [DtiKujg-gfc; Side topics, line 259]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's agency clients have included Reddit, HubSpot, Intercom, Notion and Instantly.ai [00:22:33, 00:22:39] Sells: GrowthEngineX (own-offer). [DtiKujg-gfc; Side topics, line 260]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric prefers direct response and dislikes enterprise sales [00:22:44, 00:22:47] [DtiKujg-gfc; Side topics, line 261]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric has used OpenClaw and Hermes and pays for all major AI subscriptions [00:22:56, 00:22:58] [DtiKujg-gfc; Side topics, line 262]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric is a sub-affiliate for firms buying business data to sell to frontier labs [00:51:36, 00:51:42] Sells: Business data reselling (partner). [DtiKujg-gfc; Side topics, line 263]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric presented with the SellBetter team the day before on fully autonomous AI campaigns [00:50:55, 00:51:01] [DtiKujg-gfc; Side topics, line 264]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt started in public relations, then moved into product marketing. [03:09] [Wnwr4UOdpjQ; Panel, line 21]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio is head of growth and product marketing at Navattic and is based in New York. She is not a trained product marketer, is taking on more product marketing this quarter, and set up the session partly to learn how to structure a product marketing function. [05:52, 05:56, 06:00, 06:05, 06:09, 06:17] [Wnwr4UOdpjQ; Panel, line 22]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley lives in Collingwood, Ontario, and has always been a founding product marketer, the first product marketer at a startup. [06:27, 06:30] [Wnwr4UOdpjQ; Panel, line 26]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley runs Productive PMM, which sells services to and helps other founding product marketers. [06:36] Sells: Productive PMM (own-offer). [Wnwr4UOdpjQ; Panel, line 28]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley makes interactive demos with Eric Holland through their agency DemoDash. [06:44] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 29]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland co-runs DemoDash on the side. [07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Panel, line 34]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley and Eric Holland sell interactive demos through their agency DemoDash. [06:44, 07:30] Sells: DemoDash (own-offer). [Wnwr4UOdpjQ; Side topics, line 252]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Eric Holland lives in Carlisle, Pennsylvania, and has about six years in product marketing, half in large manufacturing and half in tech, plus some sales and customer success. He just started as senior product marketer at Betterworks and does a podcast called We're Not Marketers. [06:54, 07:00, 07:04, 07:09, 07:22, 07:26] [Wnwr4UOdpjQ; Panel, line 30]
-- claim (product): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Natalie Marcotullio works for Navattic, which sells interactive demos, and plugs demos as a one-pager replacement. [48:39] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 250]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Jason Oakley is a Navattic adviser. [23:28] Sells: Navattic (own-offer). [Wnwr4UOdpjQ; Side topics, line 251]
-- claim (unknown): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Dave Gerhardt promotes the podcast LinkedIn Famous by Brad Zomick through a hat and says it is not a paid plug. [01:03, 01:10] [Wnwr4UOdpjQ; Side topics, line 254]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: The session covers only pre-opportunity metrics. [00:03:29] [F1U-YNM3zoA; Position, line 13]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: As a lifelong seller, Bedard complained about bad data himself. [00:44:09, 00:44:13] [F1U-YNM3zoA; Connecting: correctness, line 164]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Mark Bedard is a former ZoomInfo and Cognism executive with about 15 years in data who founded Upcell a couple of years ago. [00:01:20, 00:01:25, 00:01:28] [F1U-YNM3zoA; Side topics, line 195]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell has held sales roles from BDR to managing AEs and now manages SDRs. [00:01:51, 00:01:56] [F1U-YNM3zoA; Side topics, line 196]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Matt O'Connell is a long-standing Upcell customer. [00:01:32, 00:01:48] Sells: Upcell (own-offer). [F1U-YNM3zoA; Side topics, line 200]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Volm shared O'Connell's LinkedIn profile and the upcell.io site in chat. [00:53:40, 00:53:46] [F1U-YNM3zoA; Side topics, line 203]
-- claim (unknown): Mark Bedard, Matt O'Connell, Matt Volm says: Webinar attendees get a two-question feedback survey on leaving. [00:53:55] [F1U-YNM3zoA; Side topics, line 204]
-- claim (result): Alan D'Souza and Abhishek says: Alan has been cold emailing across startups since 2010; he got into cold email because it worked for him in his earlier startups, then turned that knowledge into a product. [00:03:32, 00:03:35, 00:03:38, 00:14:48, 00:14:52] [EWSGECVxbCc; Zapmail growth story, line 31]
-- claim (explanation): Alan D'Souza and Abhishek says: Before Zapmail, Alan looked for people to set up infrastructure for his own outreach, and he started Zapmail out of frustration with infrastructure providers. [00:06:31, 00:06:32, 00:06:37] [EWSGECVxbCc; What sits behind Google and Outlook mailboxes, line 57]
-- claim (unknown): Alan D'Souza and Abhishek says: Alan is founder and CEO of Zapmail, so every Zapmail figure and comparison he gives is about his own product. [00:05:09, 00:07:49, 00:19:38] Sells: Zapmail (own-offer). [EWSGECVxbCc; Side topics, line 155]
-- claim (unknown): Austin Schneider says: The video description says the examples shown are not typical results. [description] [h8u840Wm-BI; Side topics, line 160]
-- claim (method): Hlib Storchak says: Hlib Storchak worked as an account executive at several outbound agencies, sourcing his own pipeline with no SDR. [05:52, 06:22] [dWLu_pxswo8; His own path, line 94]
-- claim (result): Hlib Storchak says: Cold calling got Hlib Storchak results, and to scale he launched cold email campaigns into several markets; his record is 256 demos booked in one month. [06:22] Sells: Outbound and GTM execution service (own-offer). [dWLu_pxswo8; His own path, line 96]
-- claim (explanation): Hlib Storchak says: Sourcing his own pipeline taught Hlib Storchak creative outbound plays and unusual thinking. [06:45] [dWLu_pxswo8; His own path, line 99]
-- claim (method): Hlib Storchak says: Hlib Storchak's next job was account executive at a Clay agency that is a Clay enterprise partner, where he learned Clay, enrichments and workflows. [06:45] [dWLu_pxswo8; His own path, line 100]
-- claim (method): Hlib Storchak says: Hlib Storchak moved into GTM engineering just over a year ago by combining sales and technical skills. [06:45] [dWLu_pxswo8; His own path, line 102]
-- claim (unknown): Jai Toor says: The talk is aimed at outbound teams, growth engineers, RevOps and anyone building systems to find, qualify and reach buyers. [00:00] [dvSdi86fa9A; Position, line 12]
-- claim (unknown): Jai Toor says: Jai Toor has years in growth and data at Uber, Ferishop (name not checked) and Capchase, and felt the shift directly because he moved often between coding and go-to-market work. [00:14, 00:32] [dvSdi86fa9A; Position, line 14]
-- tool: He links a skill for the signal audit in the video comments. [12:06] [dvSdi86fa9A; Side topics, line 150]
-- claim (unknown): Taylor Haren says: Neither Taylor Haren nor James, his right-hand man, can write code [00:00] [Vo9VUnzYqpw; Position, line 12]
-- claim (explanation): Taylor Haren says: The video is an unscripted look behind the curtain because authenticity is one of his core principles [01:02] [Vo9VUnzYqpw; Position, line 19]
-- claim (result): Mike Molinet (guest), Sophie (host) says: His first company, Branch, a mobile linking business, reached 500 employees and $100M ARR. [00:02:33] [SIXvzGXWwPk; What Dock is, line 35]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet studied the AI agent space long before committing to Dock. [00:06:23] [SIXvzGXWwPk; How his thinking evolved, line 67]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet started his first company in 2014, which he calls 10 years ago, and started another company at the end of 2022, before AI was really useful. About a year ago he decided to go fully into AI. [00:06:23, 00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 68]
-- claim (method): Mike Molinet (guest), Sophie (host) says: His team built agents for themselves first, starting with the small things they needed. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 71]
-- claim (method): Mike Molinet (guest), Sophie (host) says: He held hundreds of conversations, probably 500, over at least the last six months. [00:06:48] [SIXvzGXWwPk; How his thinking evolved, line 72]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: GTMfund, which owns GTMnow, is an investor in Dock. [00:00:54] [SIXvzGXWwPk; Side topics, line 156]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is one of the portfolio company founders of GTMfund, a VC firm in early-stage B2B software, backed by 350 go-to-market leaders. [00:00:00] [SIXvzGXWwPk; Side topics, line 157]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: The event audience was 150 go-to-market leaders, founders and investors. [00:00:00] [SIXvzGXWwPk; Side topics, line 159]
-- claim (unknown): Mike Molinet (guest), Sophie (host) says: Molinet is selling Dock, which he co-founded, and gives the room a waitlist bypass. [00:17:25, 00:18:19] Sells: Dock (own-offer). [SIXvzGXWwPk; Side topics, line 160]
-- claim (opinion): Mike Molinet (guest), Sophie (host) says: Molinet is deep in AI agents and the person to go to on them. [00:00:54] [SIXvzGXWwPk; Side topics, line 161]
-- claim (advice): Mike Molinet (guest), Sophie (host) says: Sophie recommends Molinet's newsletter. [00:00:54] [SIXvzGXWwPk; Side topics, line 162]
-
 ## List building
 
-Sources: 12
+Sources: 13
 Also called: lead scraping, list enrichment, ICP filtering, contact sourcing, self-sourcing
 
 Links:
@@ -387,6 +389,7 @@ Links:
 - comes before: Data enrichment. After the Maps scrape, AI enrichment searches for contacts at each company. [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 83]
 - includes: Data enrichment. LeadsForge enriches the prospect data from the web as part of finding prospects. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
 - comes before: Email sequencers. Prospects found in LeadsForge are exported to Salesforge with a workspace and tag. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
+- comes before: Email sequencers. His flow scrapes with Apify, pushes to Clay or a CRM, then starts an outreach sequence in Instantly. [Ouq5ayjDmmI; Which actors fit which agency, line 74]
 - comes before: Email verification. The list is pulled and then verified before the campaign launches. [N_HAfuyMlpM; Step 4: launch, line 130]
 - includes: Email verification. The verified email status is one of the people search filters. [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
 - is shaped by: Market segmentation. The segments set how the lead search is split into campaigns. [xmaYkKmE0aM; Step 2: lead list, line 50]
@@ -394,7 +397,9 @@ Links:
 - comes before: Outbound metrics. Creating (sourcing) comes before capturing in the five C's order. [F1U-YNM3zoA; Position, line 14]
 - link not explained: Outbound system architecture. [DoPx2vGYkoA]
 - shapes: Personalization. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
+- shapes: Personalization. Scraped LinkedIn profile data is enough to qualify the lead and personalise outreach. [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 110]
 - is done with: Sales intelligence platforms. ZoomInfo or Apollo connected to Claude Code are used to pull lead lists. [dWLu_pxswo8; Tool stack, line 135]
+- is done with: Web scraping tools. Apify is used to pull local business leads from Google Maps and B2B leads from LinkedIn. [Ouq5ayjDmmI; Position, line 19]
 
 Items:
 - claim (product): Jayden Leilua says: Old way: scraping Apollo by hand, where he says half the list is noise. [06:33] [xmaYkKmE0aM; Step 2: lead list, line 47]
@@ -490,10 +495,25 @@ Items:
 - example: Example LeadsForge search: lead generation agencies in the USA with under 50 employees (name not checked), with the roles CEOs, directors, managers and sales roles. [00:07:51, 00:08:17] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 100]
 - example: The example LeadsForge search returned 42,000 prospects; you can select all of them or only a few. [00:08:51] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 104]
 - claim (method): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Export the prospects to Salesforge, choose the workspace (captions say "job area", not checked) and add a tag. [00:08:51] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
+- claim (product): Alex Vacca says: Apify surfaces leads a manual search would never find. [00:00:37] [Ouq5ayjDmmI; Position, line 18]
+- claim (advice): Alex Vacca says: For lead gen agencies targeting local businesses (restaurants, dentists, contractors, gyms), ad agencies with local clients and anyone needing businesses in one area, the Google Maps scraper is the main tool and builds a local list for any city in minutes. [00:03:48, 00:04:18, 00:04:47, 00:05:16] [Ouq5ayjDmmI; Which actors fit which agency, line 68]
+- claim (advice): Alex Vacca says: For B2B lead gen agencies, outbound teams and anyone prospecting companies and decision makers, LinkedIn scrapers find founders, VPs, heads of marketing or any target title. [00:04:18, 00:07:02] [Ouq5ayjDmmI; Which actors fit which agency, line 69]
+- claim (advice): Alex Vacca says: Ad agencies can use Google Maps scrapers for local clients, LinkedIn scrapers for tech clients, and Instagram or TikTok scrapers for research on creatives, UGC trends and competitor ads. [00:04:18] [Ouq5ayjDmmI; Which actors fit which agency, line 70]
+- tool: For Google Maps he picks the Google Maps Scraper by Compass as reliable and widely used. [00:05:16] [Ouq5ayjDmmI; Use case 1: local businesses from Google Maps, line 78]
+- claim (method): Alex Vacca says: Google Maps Scraper inputs: a search query for the business type (such as dentist, real estate agency, gym, roofing contractor), a location (a city, region or country, broad or narrow), and max results of 100 to 200 for a test, scaling up once it works. [00:05:16, 00:05:45] [Ouq5ayjDmmI; Use case 1: local businesses from Google Maps, line 82]
+- claim (product): Alex Vacca says: A Google Maps Scraper run usually takes a few minutes and returns per business: name, category, full address, phone, website, Google rating, review count and opening hours. Email comes back only sometimes, when listed. [00:05:45, 00:06:14] [Ouq5ayjDmmI; Use case 1: local businesses from Google Maps, line 86]
+- claim (advice): Alex Vacca says: Filter Google Maps results: has a website when selling to businesses already online, or no website when selling website builds; 50 or more reviews, usually an established business with revenue that can pay; 4 stars or above for decent businesses to work with; and category to remove off-target results. Example: query "dental clinic", location Miami, filter for website, over 50 reviews and over 4 stars, then export the qualified list as CSV. [00:06:14, 00:06:44] [Ouq5ayjDmmI; Use case 1: local businesses from Google Maps, line 92]
+- claim (method): Alex Vacca says: LinkedIn has two routes, depending on whether profile URLs are already in hand. With URLs already in hand (from a Sales Navigator export or a list from someone else), use a LinkedIn profile scraper, found by searching "LinkedIn profile" in the Apify store, paste the profile URLs and click Start. [00:07:02, 00:07:32] [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 102]
+- claim (product): Alex Vacca says: A LinkedIn profile scraper returns full name and headline, present employer and role title, location, past positions, education and skills, which is enough to qualify the lead and personalise outreach. [00:07:32] [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 109]
+- claim (method): Alex Vacca says: With no LinkedIn profile URLs yet, use a LinkedIn search scraper, which runs a LinkedIn search and saves results to a spreadsheet. Inputs: job title or keywords (founder, head of marketing, VP of sales), location (country, city or region), industry if the actor supports it, and company size if available. [00:07:02, 00:07:32, 00:08:01] [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 102]
+- claim (advice): Alex Vacca says: A LinkedIn search scraper returns names, headlines, profile URLs and current companies; for fuller data, feed those URLs into a profile scraper. [00:08:01] [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 122]
+- claim (advice): Alex Vacca says: Filter LinkedIn results by job title (a decision maker such as founder, CEO, VP or head of, not an individual contributor without buying power), location inside the target region, and company fit (right industry, size and stage). Example: US SaaS founders at 10 to 50 employee firms, 100 results, filtered to founder and CEO titles. [00:08:30, 00:08:51] [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 127]
+- claim (advice): Alex Vacca says: Start with small, tightly targeted lists rather than scraping thousands at once; he says 50 well-matched prospects beat 500 random names. [00:08:51] [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 132]
+- claim (advice): Alex Vacca says: B2B angle: find creators who post on a topic and also sell services; they may need help with lead gen. [00:11:07] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 166]
 
 ## Email sequencers
 
-Sources: 11
+Sources: 12
 Also called: sending tools, sales engagement platform, SEP
 
 Links:
@@ -504,6 +524,7 @@ Links:
 - is a tool for: Email warm-up. The sequencer warms the accounts. [xLgUmmygR2I; Step 2: warm-up, line 35]
 - link not explained: LinkedIn outreach. [DoPx2vGYkoA]
 - comes after: List building. Prospects found in LeadsForge are exported to Salesforge with a workspace and tag. [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 108]
+- comes after: List building. His flow scrapes with Apify, pushes to Clay or a CRM, then starts an outreach sequence in Instantly. [Ouq5ayjDmmI; Which actors fit which agency, line 74]
 - is a tool for: Personalization. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
 - comes after: Sending infrastructure. The domains and inboxes had to be set up before the campaign was set up. [N_HAfuyMlpM; Position, line 17]
 
@@ -725,6 +746,51 @@ Items:
 - claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: LeadsForge enriches the prospect data from the web and passes it to Salesforge. [00:08:21] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 103]
 - claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: In LeadsForge you can look up each prospect's role, LinkedIn page and phone number. [00:08:51] Sells: LeadsForge (own-offer). [DoPx2vGYkoA; Step 6: finding prospects with LeadsForge, line 105]
 
+## Personalization
+
+Sources: 9
+Also called: custom fields
+
+Links:
+- is shaped by: Account research. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
+- comes after: Account research. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
+- is done with: AI assistants in outbound. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
+- is part of: Cold email copy. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
+- shapes: Cold email copy. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
+- link not explained: Cold email copy. [DoPx2vGYkoA]
+- is done with: Email sequencers. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
+- is shaped by: List building. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
+- is shaped by: List building. Scraped LinkedIn profile data is enough to qualify the lead and personalise outreach. [Ouq5ayjDmmI; Use case 2: B2B leads from LinkedIn, line 110]
+- is shaped by: Reply handling. Marking positive replies tells the AI that writes the emails what works. [DoPx2vGYkoA; Step 7: replies, line 113]
+
+Items:
+- example: Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07] [xLgUmmygR2I; Step 3: lead list, line 45]
+- claim (opinion): Jayden Leilua says: These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37] [xLgUmmygR2I; Step 3: lead list, line 46]
+- example: Demo prompt: write the decision maker a personalised email referencing the recent hiring in sales and growth, asking how he plans to ramp up and train new people, and offering a free trial of a cold calling training tool [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52] [ko1iHUuk3vA; Demo: from research to email, line 56]
+- claim (opinion): Hlib Storchak says: He calls the AI-written email excellent because it references a specific trigger, heavy sales hiring [06:41, 06:44, 06:47, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 74]
+- claim (opinion): Tim Yakubson says: The step that matters most is turning leads into personalised outreach at scale, which the video touched on only briefly. [35:09, 35:16] [9ZgJyU9OCx0; Position, line 20]
+- example: His icebreaker prompt first asks the AI to summarise anything personal about the prospect or company usable as an icebreaker, then asks for one sentence under 12 words with a non-obvious observation from the company, LinkedIn or recent news, and finally ties the line to automating and saving time on market research reports. [22:44, 22:46, 22:50, 22:57, 23:01, 23:04, 23:08] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 124]
+- example: A sample AI icebreaker, drawn from the prospect's LinkedIn headline and job description, said the prospect, Sura, automates military health surveys to reclaim research time. [23:35, 23:39, 23:40, 23:47] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 129]
+- claim (advice): Tim Yakubson says: He calls the AI icebreaker dry and suggests allowing more than 12 words for a better one. [23:54, 23:59, 24:05] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 131]
+- claim (product): Tim Yakubson says: In Apollo sequences, variables such as first name or company name come from the curly bracket bottom right; the preview showed a first name variable filled in as "Christian". [26:04, 26:11, 26:17, 26:25] [9ZgJyU9OCx0; Part 5: sequences, line 141]
+- claim (opinion): Tim Yakubson says: A strong Apollo list usually hits the same bottleneck: personalisation. [20:30, 20:36] [9ZgJyU9OCx0; Side topics, line 185]
+- claim (opinion): Tim Yakubson says: He claims the top 0.01% of teams personalise at scale in Clay. [20:46, 20:57] Sells: Unlock Clay course (own-offer). [9ZgJyU9OCx0; Side topics, line 186]
+- claim (opinion): Tim Yakubson says: He claims his free training beats Apollo's own AI personalisation. [21:20] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Side topics, line 188]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: In prospecting, personal hooks work better than general company news or growth figures [00:11:50, 00:12:01] [DtiKujg-gfc; Krista: GTM use cases, line 76]
+- example: To reach Brendan, Krista would have the bot scan his X feed and watch his YouTube videos, then personalise from that [00:12:06, 00:12:10, 00:12:14] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 77]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each sentence of each email is personalised from company age, description and recent coverage in major outlets [00:28:51, 00:28:54, 00:29:02] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 135]
+- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Her reps want material that feels custom-made for the prospect, which risks off-brand messaging. [50:08, 50:16] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 224]
+- example: A startup had people such as product marketers personalise a one-pager template per company on a rep's request, with plans to move it to AI. [50:24, 50:37, 50:45, 50:47] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 225]
+- claim (prediction): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He expects a template that reads the Salesforce deal and the prospect's website and tailors itself. [50:57, 51:03] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 226]
+- claim (opinion): Austin Schneider says: He rejects the objection that narrow lists bring fewer replies and personal lines take forever. [06:36, 06:55] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 85]
+- tool: To write emails with AI in Instantly, click add a column, then use AI. He outputs the AI email to a new column and picks Claude as the model, generates test output to get a personalized email, and clicks generate to build the whole AI-written campaign. [07:37, 08:06, 08:41] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 103]
+- claim (advice): Austin Schneider says: Write an AI prompt that draws on the lead's headline, summary and company website, and give the AI-written email a template and clear direction. Data the AI prompt can use: company, industry, website, LinkedIn headline, email, employer and location. [07:37, 11:50, 12:13] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 104]
+- claim (advice): Austin Schneider says: Relevance in AI-written cold emails comes from the prompt; test and rewrite the AI prompt several times to raise relevance. [08:18, 11:50] [h8u840Wm-BI; Writing at scale with AI, line 109]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI pulls data on each prospect from LinkedIn and from the company website. The captions say "Microsoft Intellect" (name not checked). [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 81]
+- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI looks for the prospect problem that your product solves. [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 84]
+- example: In an example email shown on screen, the AI read the prospect's platform and what they do, named their problem as doing cold outreach without landing in spam, and used the prospect's name, their company and product details. [00:05:25, 00:06:52] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 82]
+
 ## Sending infrastructure
 
 Sources: 9
@@ -825,50 +891,6 @@ Items:
 - claim (product): Austin Schneider says: Instantly shows a health score, warm-ups sent and emails sent per domain. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 70]
 - claim (product): Austin Schneider says: Instantly rotates sending across all loaded accounts to protect reputation. [13:37, 14:06] Sells: Instantly (own-offer). [h8u840Wm-BI; Launch in Instantly, line 151]
 - claim (opinion): Taylor Haren says: Most senders cannot reach 100,000 emails a month, which his team treats as entry level [06:39] [Vo9VUnzYqpw; Stack, line 74]
-
-## Personalization
-
-Sources: 8
-Also called: custom fields
-
-Links:
-- is shaped by: Account research. The researched hiring news is what the personalised email refers to. [ko1iHUuk3vA; Demo: from research to email, line 56]
-- comes after: Account research. The bot researches the person's X feed and videos, then personalises from that. [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- is done with: AI assistants in outbound. Sonnet sub agents inside Claude Code write the personalised lines. [RLHzU2_Xl5g; Use 3: Sonnet sub agents instead of API calls, line 78]
-- is done with: AI assistants in outbound. Custom AI prompts are used to personalise the email. [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 123]
-- is part of: Cold email copy. Fields are added inside the email copy. [xLgUmmygR2I; Step 5: launch, line 67]
-- shapes: Cold email copy. He calls the email excellent because it references a specific trigger. [ko1iHUuk3vA; The email Claude wrote, line 74]
-- link not explained: Cold email copy. [DoPx2vGYkoA]
-- is done with: Email sequencers. The sequencer fills in fields such as first name for each prospect. [xLgUmmygR2I; Step 2: warm-up, line 35]
-- is shaped by: List building. The data in the lead list decides which fields can be used. [xLgUmmygR2I; Step 3: lead list, line 46]
-- is shaped by: Reply handling. Marking positive replies tells the AI that writes the emails what works. [DoPx2vGYkoA; Step 7: replies, line 113]
-
-Items:
-- example: Data returned: names, job title, email, company name, domain, employee count, revenue range, LinkedIn page and state. [08:07] [xLgUmmygR2I; Step 3: lead list, line 45]
-- claim (opinion): Jayden Leilua says: These fields can personalise an email; naming the company and state is possible, but he would not use it. [08:18, 08:28, 08:37] [xLgUmmygR2I; Step 3: lead list, line 46]
-- example: Demo prompt: write the decision maker a personalised email referencing the recent hiring in sales and growth, asking how he plans to ramp up and train new people, and offering a free trial of a cold calling training tool [05:30, 05:34, 05:39, 05:42, 05:46, 05:49, 05:52] [ko1iHUuk3vA; Demo: from research to email, line 56]
-- claim (opinion): Hlib Storchak says: He calls the AI-written email excellent because it references a specific trigger, heavy sales hiring [06:41, 06:44, 06:47, 06:50] [ko1iHUuk3vA; The email Claude wrote, line 74]
-- claim (opinion): Tim Yakubson says: The step that matters most is turning leads into personalised outreach at scale, which the video touched on only briefly. [35:09, 35:16] [9ZgJyU9OCx0; Position, line 20]
-- example: His icebreaker prompt first asks the AI to summarise anything personal about the prospect or company usable as an icebreaker, then asks for one sentence under 12 words with a non-obvious observation from the company, LinkedIn or recent news, and finally ties the line to automating and saving time on market research reports. [22:44, 22:46, 22:50, 22:57, 23:01, 23:04, 23:08] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 124]
-- example: A sample AI icebreaker, drawn from the prospect's LinkedIn headline and job description, said the prospect, Sura, automates military health surveys to reclaim research time. [23:35, 23:39, 23:40, 23:47] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 129]
-- claim (advice): Tim Yakubson says: He calls the AI icebreaker dry and suggests allowing more than 12 words for a better one. [23:54, 23:59, 24:05] [9ZgJyU9OCx0; Part 4: AI enrichment and research, line 131]
-- claim (product): Tim Yakubson says: In Apollo sequences, variables such as first name or company name come from the curly bracket bottom right; the preview showed a first name variable filled in as "Christian". [26:04, 26:11, 26:17, 26:25] [9ZgJyU9OCx0; Part 5: sequences, line 141]
-- claim (opinion): Tim Yakubson says: A strong Apollo list usually hits the same bottleneck: personalisation. [20:30, 20:36] [9ZgJyU9OCx0; Side topics, line 185]
-- claim (opinion): Tim Yakubson says: He claims the top 0.01% of teams personalise at scale in Clay. [20:46, 20:57] Sells: Unlock Clay course (own-offer). [9ZgJyU9OCx0; Side topics, line 186]
-- claim (opinion): Tim Yakubson says: He claims his free training beats Apollo's own AI personalisation. [21:20] Sells: Tim Yakubson free resources (own-offer). [9ZgJyU9OCx0; Side topics, line 188]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: In prospecting, personal hooks work better than general company news or growth figures [00:11:50, 00:12:01] [DtiKujg-gfc; Krista: GTM use cases, line 76]
-- example: To reach Brendan, Krista would have the bot scan his X feed and watch his YouTube videos, then personalise from that [00:12:06, 00:12:10, 00:12:14] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 77]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Each sentence of each email is personalised from company age, description and recent coverage in major outlets [00:28:51, 00:28:54, 00:29:02] [DtiKujg-gfc; Eric: use case 1, daily campaign monitoring, line 135]
-- claim (explanation): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: Her reps want material that feels custom-made for the prospect, which risks off-brand messaging. [50:08, 50:16] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 224]
-- example: A startup had people such as product marketers personalise a one-pager template per company on a rep's request, with plans to move it to AI. [50:24, 50:37, 50:45, 50:47] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 225]
-- claim (prediction): Dave Gerhardt (host), Natalie Marcotullio, Jason Oakley, Eric Holland says: He expects a template that reads the Salesforce deal and the prospect's website and tailors itself. [50:57, 51:03] [Wnwr4UOdpjQ; One-pagers and what replaces them, line 226]
-- claim (opinion): Austin Schneider says: He rejects the objection that narrow lists bring fewer replies and personal lines take forever. [06:36, 06:55] [h8u840Wm-BI; Pillar 2: micro-targeted value campaigns, line 85]
-- tool: To write emails with AI in Instantly, click add a column, then use AI. He outputs the AI email to a new column and picks Claude as the model, generates test output to get a personalized email, and clicks generate to build the whole AI-written campaign. [07:37, 08:06, 08:41] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 103]
-- claim (advice): Austin Schneider says: Write an AI prompt that draws on the lead's headline, summary and company website, and give the AI-written email a template and clear direction. Data the AI prompt can use: company, industry, website, LinkedIn headline, email, employer and location. [07:37, 11:50, 12:13] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 104]
-- claim (advice): Austin Schneider says: Relevance in AI-written cold emails comes from the prompt; test and rewrite the AI prompt several times to raise relevance. [08:18, 11:50] [h8u840Wm-BI; Writing at scale with AI, line 109]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI pulls data on each prospect from LinkedIn and from the company website. The captions say "Microsoft Intellect" (name not checked). [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 81]
-- claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: The AI looks for the prospect problem that your product solves. [00:05:25] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 84]
-- example: In an example email shown on screen, the AI read the prospect's platform and what they do, named their problem as doing cold outreach without landing in spam, and used the prospect's name, their company and product details. [00:05:25, 00:06:52] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 4: AI-written emails, line 82]
 
 ## Market segmentation
 
@@ -1393,6 +1415,28 @@ Items:
 - claim (product): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Running dozens of inboxes and LinkedIn accounts makes conversations hard to track; the fix is that all conversations sit in one place (feature name not given), and from there you decide whether to reply. [00:09:49] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 111]
 - claim (explanation): Unnamed Salesforge speaker (the video description links Frank Sondors' LinkedIn, not confirmed) says: Marking positive replies tells the AI what works. [00:09:49] Sells: Salesforge (own-offer). [DoPx2vGYkoA; Step 7: replies, line 113]
 
+## Workflow automation
+
+Sources: 4
+Also called: workflows, tool integrations, Zapier
+
+Links:
+- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
+- is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
+- includes: Web scraping tools. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+
+Items:
+- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
+- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
+- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
+- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
+- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
+- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
+- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
+- claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
+- claim (advice): Alex Vacca says: Automation agencies can use any Apify actor as a step inside larger workflows. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+- claim (method): Alex Vacca says: His own flow: scrape with Apify, push to Clay or a CRM, then start an outreach sequence in Instantly automatically. [00:04:47] [Ouq5ayjDmmI; Which actors fit which agency, line 74]
+
 ## AI and jobs
 
 Sources: 3
@@ -1467,6 +1511,31 @@ Items:
 - claim (product): Christian Bonnier, Daniel says: Christian says other data tools need the list verified and the CSV formatted, and ListKit does this, so no CSVs, email checks or spreadsheet formatting are needed [06:36, 06:37, 06:39, 11:57, 11:59, 12:00] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 2: lead list, line 92]
 - claim (product): Christian Bonnier, Daniel says: Christian says the list is already pulled and verified by launch time, and that list verification takes a few minutes [10:14, 10:15, 11:30, 11:33] Sells: ListKit (own-offer). [N_HAfuyMlpM; Step 4: launch, line 130]
 - claim (advice): Tim Yakubson says: Tick verified in Apollo's email status filter so every result has a verified email. [14:53, 14:58] [9ZgJyU9OCx0; Part 2: people and company lists, line 86]
+
+## GTM tool spend
+
+Sources: 3
+Also called: AI subscription costs, inference costs
+
+Links:
+- link not explained: Web scraping tools. [Ouq5ayjDmmI]
+
+Items:
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Subscriptions for Cursor team plan, SuperGrok Heavy for Grok Build, Claude and Codex for everyone cost $3,000 to $4,000 a month [00:44:38, 00:44:43, 00:45:04, 00:45:11, 00:45:17] [DtiKujg-gfc; Eric: spend, line 228]
+- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Inference for personalised email copy costs $6,000 to $8,000 a month [00:45:20, 00:45:26] [DtiKujg-gfc; Eric: spend, line 229]
+- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's team is close to cancelling Claude [00:45:06] [DtiKujg-gfc; Eric: spend, line 231]
+- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
+- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
+- claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
+- claim (result): Taylor Haren says: The running cost of their own lead system is $19.66 a month. Their Railway lead processor cost shows $20.12 on screen, which he says was $19.12 earlier, and their Railway bill stays very low [00:29, 03:24, 05:40] [Vo9VUnzYqpw; Position, line 16]
+- tool: Cursor was their first build tool, costing about $3,000 in a month and $450 a day with two users [02:13, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 44]
+- tool: Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26] [Vo9VUnzYqpw; Build tools and spend, line 45]
+- claim (result): Taylor Haren says: Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 88]
+- claim (opinion): Taylor Haren says: He calls Claude Code licences the best money his team spends [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 144]
+- claim (advice): Alex Vacca says: Start on the Apify free plan, test the actors you need, and upgrade once something works. [00:12:52] [Ouq5ayjDmmI; Position, line 21]
+- claim (product): Alex Vacca says: Some Apify actors are free and some are paid; paid actors are billed either by Apify or by community developers. Some actors, mostly community-built ones, add their own charge per result or per run on top of Apify credits, so check before running. [00:01:28, 00:12:23, 00:12:52] [Ouq5ayjDmmI; How Apify works, line 28]
+- claim (product): Alex Vacca says: Apify runs on credits and each run uses some, depending on data volume and run length. A free plan gives a limited monthly credit amount, usually enough to test actors and run small jobs; paid plans give more credits and are needed for heavy scraping, and pricing scales with usage. [00:12:07, 00:12:23] [Ouq5ayjDmmI; Pricing, line 175]
+- claim (opinion): Alex Vacca says: An upside he names: the same Apify credits can test many different scrapers. [00:12:23] [Ouq5ayjDmmI; Pricing, line 180]
 
 ## Hiring and job search
 
@@ -1576,25 +1645,6 @@ Items:
 - claim (opinion): Tim Yakubson says: Using only one of Apollo's five areas leaves most of the subscription's value unused. [02:17, 02:21] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 19]
 - tool: AI Ark, a favourite vendor found recently, has replaced Apollo for his team [08:35] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 92]
 
-## Workflow automation
-
-Sources: 3
-Also called: workflows, tool integrations, Zapier
-
-Links:
-- is part of: GTM engineering. Building systems and connecting tools is listed as one of the GTM engineer's technical skills. [dWLu_pxswo8; Skill stack, line 70]
-- is set against: Outbound system architecture. He sets the old way of piping data between tools against keeping GTM logic in code. [dvSdi86fa9A; Old way: piping data between tools, line 33]
-
-Items:
-- claim (product): Tim Yakubson says: Apollo's automation area covers workflows, routing and integrations such as Clay. [02:06, 02:13] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Position, line 28]
-- claim (product): Tim Yakubson says: Create an Apollo workflow via Tools and automations, Workflows, Create workflow; workflows automate manual Apollo work in a Zapier-like way. [32:26, 32:30, 32:34, 32:40] Sells: Apollo.io (partner). [9ZgJyU9OCx0; Part 8: workflows and integrations, line 173]
-- claim (advice): Tim Yakubson says: Use Explore all templates in Apollo workflows for ideas, such as a template that handles a no-show meeting, for a replied lead who missed the meeting. [32:45, 32:50, 32:54] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 175]
-- claim (advice): Tim Yakubson says: Preview the workflow, click Create, then Launch workflow top right. [32:58, 33:00, 33:23] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 177]
-- claim (product): Tim Yakubson says: Apollo integrations are found via settings, Integrations, and include Clay, RB2B and Zapier; searching "Clay" shows all Clay integrations. [33:30, 33:34, 33:41, 33:47] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 178]
-- claim (product): Tim Yakubson says: Connecting Google Sheets to Apollo adds leads to a sheet automatically. [33:53, 33:58] [9ZgJyU9OCx0; Part 8: workflows and integrations, line 181]
-- claim (advice): Hlib Storchak says: A GTM engineer should aim, in time, to take themselves out of the work. [04:57] [dWLu_pxswo8; Skill stack, line 75]
-- claim (opinion): Jai Toor says: Recent GTM engineering mostly meant moving data between tools, such as a typical build that enriches accounts, qualifies and classifies them, pushes results elsewhere, then redoes a variant for the next customer. Piping data between tools is powerful but still deterministic workflow thinking. [01:21, 01:36] [dvSdi86fa9A; Old way: piping data between tools, line 30]
-
 ## Account management
 
 Sources: 2
@@ -1668,23 +1718,6 @@ Items:
 - claim (product): Austin Schneider says: He says Instantly's done-for-you setup saves him a lot of time and hassle. [05:11] Sells: Instantly (own-offer). [h8u840Wm-BI; In Instantly, line 71]
 - claim (product): Austin Schneider says: He frames AI writing as avoiding writing 25 personal emails by hand. [07:37, 08:18] Sells: Instantly (own-offer). [h8u840Wm-BI; Writing at scale with AI, line 112]
 
-## GTM tool spend
-
-Sources: 2
-Also called: AI subscription costs, inference costs
-
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Subscriptions for Cursor team plan, SuperGrok Heavy for Grok Build, Claude and Codex for everyone cost $3,000 to $4,000 a month [00:44:38, 00:44:43, 00:45:04, 00:45:11, 00:45:17] [DtiKujg-gfc; Eric: spend, line 228]
-- claim (result): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Inference for personalised email copy costs $6,000 to $8,000 a month [00:45:20, 00:45:26] [DtiKujg-gfc; Eric: spend, line 229]
-- claim (method): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric's team is close to cancelling Claude [00:45:06] [DtiKujg-gfc; Eric: spend, line 231]
-- claim (product): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Eric cannot move his account from the Cursor team usage pool to SuperGrok Heavy [00:44:46, 00:44:50] [DtiKujg-gfc; Eric: spend, line 232]
-- claim (unknown): Brendan Short (host), Krista Letz, Eric Nowoslawski says: A speaker asked whether it had been posted that Cursor Ultra shares a usage pool with SuperGrok Heavy [00:54:38, 00:54:43] [DtiKujg-gfc; Eric: spend, line 233]
-- claim (prediction): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Krista's team will work on making the Grok and Cursor subscriptions simpler [00:54:50, 00:54:53] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Eric: spend, line 234]
-- claim (result): Taylor Haren says: The running cost of their own lead system is $19.66 a month. Their Railway lead processor cost shows $20.12 on screen, which he says was $19.12 earlier, and their Railway bill stays very low [00:29, 03:24, 05:40] [Vo9VUnzYqpw; Position, line 16]
-- tool: Cursor was their first build tool, costing about $3,000 in a month and $450 a day with two users [02:13, 02:28] [Vo9VUnzYqpw; Build tools and spend, line 44]
-- tool: Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26] [Vo9VUnzYqpw; Build tools and spend, line 45]
-- claim (result): Taylor Haren says: Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28] [Vo9VUnzYqpw; Tool 1: Google Maps scraper, line 88]
-- claim (opinion): Taylor Haren says: He calls Claude Code licences the best money his team spends [14:26] [Vo9VUnzYqpw; Building your own (his advice), line 144]
-
 ## Ideal customer profile
 
 Sources: 2
@@ -1703,6 +1736,24 @@ Items:
 - claim (advice): Jai Toor says: Ask the agent to send borderline accounts to you for feedback, which yields the ICP rules. [05:46, 06:14] [dvSdi86fa9A; Coding agents, line 87]
 - claim (explanation): Jai Toor says: You can declare any ICP, but reality may contradict it: a customer named HIPAA-compliant customers as their best fit, but the data showed lower win rates, longer sales cycles and lower ACVs for that group. He asked whether they really wanted HIPAA-compliant companies as the ICP, since more opportunity sat elsewhere. [09:11, 09:41] [dvSdi86fa9A; Signal audit, line 122]
 - claim (explanation): Taylor Haren says: Clients are sometimes confused when a reply comes from someone outside the ideal customer, because the person's other job is the fit [09:41, 10:11] [Vo9VUnzYqpw; Tool 2: AI lead finder, line 101]
+
+## Market and competitor monitoring
+
+Sources: 2
+Also called: trend tracking, competitor launches, news monitoring
+
+Links:
+- link not explained: Creator and content research. [Ouq5ayjDmmI]
+- is done with: Web scraping tools. He says Apify makes competitor research stop taking hours. [Ouq5ayjDmmI; Position, line 17]
+
+Items:
+- example: One request went from chief of staff to X bot to slides designer and came back as a deck on X trends [00:09:49, 00:10:02, 00:10:22] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 71]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: X shows AI news first, and LinkedIn and the news days or weeks later [00:10:31, 00:10:42] [DtiKujg-gfc; Krista: GTM use cases, line 72]
+- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: GTM people do not need to post on X but should follow trends there [00:10:50] [DtiKujg-gfc; Krista: GTM use cases, line 73]
+- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Customers ask about wider news, so staying current makes a seller more of a consultant [00:10:58, 00:11:05] [DtiKujg-gfc; Krista: GTM use cases, line 74]
+- example: Krista had a bot watch Amplitude's last launch and asked for a rundown of Decagon's latest launch video [00:11:19, 00:11:28, 00:11:35] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 75]
+- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan and Eric want GTM talk to move to X from LinkedIn [00:21:44, 00:21:51] [DtiKujg-gfc; Side topics, line 266]
+- claim (product): Alex Vacca says: With Apify, competitor research stops taking hours. [00:00:08, 00:00:37] [Ouq5ayjDmmI; Position, line 17]
 
 ## Sales call support
 
@@ -1820,6 +1871,27 @@ Items:
 - claim (result): Mark Bedard, Matt O'Connell, Matt Volm says: From long-established static databases, about 30% of exported records are out of date at once. [00:49:33, 00:49:37, 00:49:40] [F1U-YNM3zoA; Poll: correctness or freshness, line 183]
 - claim (explanation): Mark Bedard, Matt O'Connell, Matt Volm says: Reaching someone who left months ago demoralizes reps. [00:49:49, 00:49:53] [F1U-YNM3zoA; Poll: correctness or freshness, line 184]
 
+## Creator and content research
+
+Sources: 1
+Also called: UGC research, creator research, social content research
+
+Links:
+- link not explained: Market and competitor monitoring. [Ouq5ayjDmmI]
+- is done with: Web scraping tools. Apify is used for creator and brand research on Instagram, TikTok and YouTube. [Ouq5ayjDmmI; Position, line 19]
+
+Items:
+- claim (advice): Alex Vacca says: Content agencies doing competitor research can use Instagram Reels, TikTok and YouTube scrapers to see what competitors post, what gets views and which formats work; the same research suits ad agencies looking for UGC patterns and creative ideas, and anyone tracking what performs on social. [00:04:47, 00:09:20] [Ouq5ayjDmmI; Which actors fit which agency, line 71]
+- claim (explanation): Alex Vacca says: Scraping Instagram, TikTok and YouTube is for research, not cold outreach lists: finding creators to collaborate with, seeing which content works, spotting active brands in a niche and learning which formats get engagement. [00:09:20] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 136]
+- tool: For Instagram, the Instagram Reel Scraper takes usernames, profile URLs or direct reel URLs and returns caption, hashtags, accounts mentioned, views, likes, comments, shares and video length; some actors also return transcripts. [00:09:52] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 140]
+- claim (advice): Alex Vacca says: Content agencies can use Instagram reel data to see what competitors post and which reels and formats work or fail. [00:09:52] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 145]
+- claim (advice): Alex Vacca says: Ad agencies can use Instagram reel data to find UGC patterns, working hooks and angles that get engagement, so creative choices rest on data instead of guesses. [00:09:52, 00:10:21] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 146]
+- tool: For TikTok, the TikTok Scraper by Clockworks takes hashtags, keywords or usernames and returns user data (follower counts and bio), video figures (likes, shares, comments, views) and video details (captions, hashtags, posting dates). [00:10:21, 00:10:38] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 149]
+- claim (advice): Alex Vacca says: Search a client's industry hashtags on TikTok to find creators posting and gaining traction, and build a list of possible UGC creators or collaboration partners. [00:10:38] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 155]
+- claim (advice): Alex Vacca says: Use TikTok scraper data to see which content style works in the niche now. [00:10:38] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 157]
+- claim (method): Alex Vacca says: For known YouTube channels, a YouTube channel scraper with channel URLs as input returns every video with views, upload date, likes and comments, for deep competitor research on set channels. [00:10:38, 00:11:07] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 159]
+- claim (method): Alex Vacca says: To find new YouTube channels, a YouTube search results scraper with a niche keyword as input returns videos and channels ranking for that keyword, for finding creators not known before. [00:11:07] [Ouq5ayjDmmI; Use case 3: creator and brand research, line 163]
+
 ## CRM and pipeline management
 
 Sources: 1
@@ -1922,18 +1994,6 @@ Also called: agent management, agents per person, human-to-agent ratio, span of 
 - claim (method): Mike Molinet (guest), Sophie (host) says: On an average day he works directly with 3 to 4 agents, while 20 to 25 agents sit under him and hand work to each other as peers or subordinates. Later he puts it as 25 agents with maybe five direct reports. [00:14:56, 00:15:18, 00:16:03] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 130]
 - claim (opinion): Mike Molinet (guest), Sophie (host) says: An agent setup with direct reports sounds like a human org chart; Molinet agrees. [00:16:30] [SIXvzGXWwPk; Human-to-agent ratio and span of control, line 133]
 - example: The security agent drives the whole SOC 2 process with the outside firm and auditor and escalates to him. He does not talk to the security agent; it reports to the chief of staff agent, whom he deals with. [00:16:03] [SIXvzGXWwPk; Example: SOC 2 kickoff, line 142]
-
-## Market and competitor monitoring
-
-Sources: 1
-Also called: trend tracking, competitor launches, news monitoring
-
-- example: One request went from chief of staff to X bot to slides designer and came back as a deck on X trends [00:09:49, 00:10:02, 00:10:22] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 71]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: X shows AI news first, and LinkedIn and the news days or weeks later [00:10:31, 00:10:42] [DtiKujg-gfc; Krista: GTM use cases, line 72]
-- claim (advice): Brendan Short (host), Krista Letz, Eric Nowoslawski says: GTM people do not need to post on X but should follow trends there [00:10:50] [DtiKujg-gfc; Krista: GTM use cases, line 73]
-- claim (explanation): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Customers ask about wider news, so staying current makes a seller more of a consultant [00:10:58, 00:11:05] [DtiKujg-gfc; Krista: GTM use cases, line 74]
-- example: Krista had a bot watch Amplitude's last launch and asked for a rundown of Decagon's latest launch video [00:11:19, 00:11:28, 00:11:35] Sells: Grok Bot (own-offer). [DtiKujg-gfc; Krista: GTM use cases, line 75]
-- claim (opinion): Brendan Short (host), Krista Letz, Eric Nowoslawski says: Brendan and Eric want GTM talk to move to X from LinkedIn [00:21:44, 00:21:51] [DtiKujg-gfc; Side topics, line 266]
 
 ## Marketing analytics
 
@@ -2155,6 +2215,32 @@ Items:
 - claim (prediction): Cody Schneider says: Cody Schneider says the basic version of the post is pretty good and will rank [08:35, 08:38] [paF4J941uqg; Example: versus keyword campaign, line 65]
 - claim (advice): Cody Schneider says: For better content, have an AI interview you for about 30 minutes on the topic and use the transcript for your perspective, opinions and point of view, combining it with the scraped pages, your tone of voice and a style guide as source material. Cody Schneider says writing from these together gives the best output [08:11, 08:13, 08:15, 08:16, 08:18, 08:24, 08:26, 08:29, 08:31, 08:33, 08:34] [paF4J941uqg; Better content (described, not shown), line 68]
 
+## Web scraping tools
+
+Sources: 1
+Also called: Apify, Apify actors, scrapers
+
+Links:
+- is a tool for: Creator and content research. Apify is used for creator and brand research on Instagram, TikTok and YouTube. [Ouq5ayjDmmI; Position, line 19]
+- link not explained: GTM tool spend. [Ouq5ayjDmmI]
+- is a tool for: List building. Apify is used to pull local business leads from Google Maps and B2B leads from LinkedIn. [Ouq5ayjDmmI; Position, line 19]
+- is a tool for: Market and competitor monitoring. He says Apify makes competitor research stop taking hours. [Ouq5ayjDmmI; Position, line 17]
+- is part of: Workflow automation. Automation agencies use any actor as a step inside larger workflows. [Ouq5ayjDmmI; Which actors fit which agency, line 72]
+
+Items:
+- claim (product): Alex Vacca says: Apify pulls data from almost any website automatically, and any data that exists on a platform can be extracted. [00:00:00, 00:00:08] [Ouq5ayjDmmI; Position, line 11]
+- claim (product): Alex Vacca says: Apify covers Google Maps, LinkedIn, Instagram, TikTok and YouTube, and returns data such as names, emails, phone numbers, websites, follower counts and engagement figures. Each actor targets one platform; LinkedIn has many, and there are hundreds more beyond these five. [00:00:08, 00:01:06] [Ouq5ayjDmmI; Position, line 12]
+- claim (method): Alex Vacca says: Every Apify actor follows the same flow, so learning it once covers the whole platform: open the Apify store and pick the actor for the platform, fill the required fields in the Input tab (usually keywords, URLs, locations or search settings), click Start, wait for the run to end (30 seconds to several minutes depending on data volume), open the Dataset tab to view the rows of results, filter, and export as CSV, Excel or JSON. [00:00:08, 00:01:38, 00:02:07, 00:12:52] [Ouq5ayjDmmI; Position, line 13]
+- claim (product): Alex Vacca says: Apify returns hundreds or thousands of results in minutes, replacing one-by-one copy and paste. [00:00:08] [Ouq5ayjDmmI; Position, line 14]
+- claim (product): Alex Vacca says: Apify has three use cases: local businesses from Google Maps, B2B leads from LinkedIn, and creator and brand research from Instagram, TikTok and YouTube. [00:00:37] [Ouq5ayjDmmI; Position, line 19]
+- claim (advice): Alex Vacca says: Choose the Apify use case that fits your agency and begin testing. [00:12:52] [Ouq5ayjDmmI; Position, line 22]
+- claim (explanation): Alex Vacca says: Apify is a platform of ready-made scrapers called actors, and its store works like an app store for scrapers. An actor is the scraper, built for one platform or task; a run is one execution of an actor, one extraction job; the dataset is the results table; the input is what the actor is told to look for (keywords, URLs, location, filters, settings); the output is the data the actor returns from the inputs. [00:01:06, 00:02:32, 00:02:58] [Ouq5ayjDmmI; How Apify works, line 25]
+- claim (product): Alex Vacca says: No coding is needed for any Apify actor. [00:01:28] [Ouq5ayjDmmI; How Apify works, line 30]
+- claim (advice): Alex Vacca says: The Apify store often has several actors per platform (three Google Maps and five LinkedIn scrapers shown on screen), and actor quality varies a lot in speed and reliability. Before any run, spend about two minutes checking reviews and ratings (more and higher usually means more reliable), number of users (high usage usually means it works and is maintained), documentation (confirms the inputs needed and data returned) and pricing (per result or per run, matched to volume), to save time and credits. [00:02:58, 00:03:19, 00:03:48, 00:12:07] [Ouq5ayjDmmI; Choosing between actors, line 52]
+- claim (advice): Alex Vacca says: Some Apify actors, including some LinkedIn scrapers, need session cookies pasted from the platform while others need no login; read the actor description first, as the docs say which and explain how, and he says it is not hard. [00:03:19, 00:03:48, 00:07:02, 00:07:32, 00:11:37, 00:11:43] [Ouq5ayjDmmI; Choosing between actors, line 59]
+- claim (advice): Alex Vacca says: Platforms may briefly block requests when scraping is too heavy or too fast, so start small and scale slowly. [00:11:43] [Ouq5ayjDmmI; Limits, line 170]
+- claim (explanation): Alex Vacca says: Only public data can be scraped; private LinkedIn or Instagram profiles are out of reach. [00:11:43, 00:12:07] [Ouq5ayjDmmI; Limits, line 171]
+
 ## Work logging and handoff
 
 Sources: 1
@@ -2180,6 +2266,7 @@ Items:
 - EWSGECVxbCc: Building Email Infra That Actually Scales w/ Alan DSouza | S02 EP03, Alan D'Souza and Abhishek. https://www.youtube.com/watch?v=EWSGECVxbCc
 - F1U-YNM3zoA: Where Outbound Goes to Die: The Only SDR Metrics That Actually Matter, Mark Bedard, Matt O'Connell, Matt Volm. https://www.youtube.com/watch?v=F1U-YNM3zoA
 - N_HAfuyMlpM: Watch Me Build a $200,000 Cold Email System for a Stranger in 30 minutes, Christian Bonnier, Daniel. https://www.youtube.com/watch?v=N_HAfuyMlpM
+- Ouq5ayjDmmI: Apify Tutorial / How to Scrape Leads 2026, Alex Vacca. https://www.youtube.com/watch?v=Ouq5ayjDmmI
 - RLHzU2_Xl5g: Claude Code Just Changed Lead Generation Forever (Tutorial + Use Cases), Eric Nowoslawski. https://www.youtube.com/watch?v=RLHzU2_Xl5g
 - SIXvzGXWwPk: Inside A 2-Person Company Run By 50 AI Agents / Mike Molinet (Co-Founder, Dock), Mike Molinet (guest), Sophie (host). https://www.youtube.com/watch?v=SIXvzGXWwPk
 - Vo9VUnzYqpw: How I Get Unlimited Leads Using Claude Code (For Cold Email), Taylor Haren. https://www.youtube.com/watch?v=Vo9VUnzYqpw
