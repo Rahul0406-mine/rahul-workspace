@@ -392,6 +392,29 @@
      "where": "Side topics, line 149"
     }
    }
+  },
+  "Vo9VUnzYqpw": {
+   "title": "How I Get Unlimited Leads Using Claude Code (For Cold Email)",
+   "speaker": "Taylor Haren",
+   "file": "Work/condensed/how-i-get-unlimited-leads-using-claude-code.md",
+   "link": "https://www.youtube.com/watch?v=Vo9VUnzYqpw",
+   "interests": {
+    "Taylor Haren's cold email agency": {
+     "kind": "own-offer",
+     "seen_in": "Vo9VUnzYqpw",
+     "where": "Side topics, line 158"
+    },
+    "coldemailinfrastructure.com": {
+     "kind": "own-offer",
+     "seen_in": "Vo9VUnzYqpw",
+     "where": "Side topics, line 159"
+    },
+    "Outfound": {
+     "kind": "own-offer",
+     "seen_in": "Vo9VUnzYqpw",
+     "where": "Side topics, line 160"
+    }
+   }
   }
  },
  "topics": {
@@ -662,6 +685,46 @@
      "quote": "claims to book over 1,500 sales calls a month",
      "where": "Side topics, line 158",
      "source": "dWLu_pxswo8"
+    },
+    {
+     "type": "example",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "RB2B reached $4 million annual recurring revenue in four months, 42% from his agency's cold email [16:26]",
+     "quote": "RB2B reached $4 million annual recurring revenue in four months",
+     "where": "Side topics, line 162",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "example",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "His agency generated $4.3 million annual pipeline for Fyxer AI [16:26]",
+     "quote": "$4.3 million annual pipeline for Fyxer AI.",
+     "where": "Side topics, line 163",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "example",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "Covering Fyxer AI's whole market every 60 days would have meant $32.2 million recurring, counted as signups to paid [16:26, 16:55]",
+     "quote": "would have meant $32.2 million recurring",
+     "where": "Side topics, line 164",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "Directive Consulting books 15 to 20 meetings a day through cold email [16:55]",
+     "quote": "Directive Consulting books 15 to 20 meetings a day",
+     "where": "Side topics, line 165",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "example",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "He points to another video on the Fyxer AI setup sending 8.8 million emails a month [16:55, 17:24]",
+     "quote": "sending 8.8 million emails a month",
+     "where": "Side topics, line 166",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -776,7 +839,8 @@
     "xcmKswWJSY0",
     "DtiKujg-gfc",
     "h8u840Wm-BI",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "Vo9VUnzYqpw"
    ]
   },
   "cold email versus cold calling and ads": {
@@ -1856,6 +1920,15 @@
      "quote": "Instantly rotates sending across all loaded accounts",
      "where": "Launch in Instantly, line 151",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Most senders cannot reach 100,000 emails a month, which his team treats as entry level [06:39]",
+     "quote": "most senders cannot reach 100,000 emails a month",
+     "where": "Stack, line 74",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -2004,7 +2077,8 @@
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
     "EWSGECVxbCc",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "Vo9VUnzYqpw"
    ]
   },
   "cold email deliverability": {
@@ -2807,6 +2881,31 @@
      "quote": "select the warmed accounts you trust",
      "where": "Launch in Instantly, line 148",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "He is considering moving all sending to Email Bison because of per-lead billing. He names Smartlead and Email Bison alongside Instantly and says he likes Email Bison [12:37]",
+     "quote": "moving all sending to Email Bison because of per-lead billing",
+     "where": "Plans in progress (his), line 23",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Their Friday Analytics tool automatically cleans out Instantly workspaces because Instantly bills by leads loaded, deleting leads from campaigns and loading the correct lead list into campaigns [12:08, 12:37]",
+     "quote": "Automatically cleans out Instantly workspaces",
+     "where": "Tool 5: Friday Analytics, line 121",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Auto refill deletes old leads from Instantly and uploads new ones when a client runs low, which avoids paying to store leads not being emailed and cuts the Instantly bill [13:41]",
+     "quote": "when a client runs low, old leads are deleted",
+     "where": "Tool 6: private lead database, line 136",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -2895,7 +2994,8 @@
     "DtiKujg-gfc",
     "F1U-YNM3zoA",
     "EWSGECVxbCc",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "Vo9VUnzYqpw"
    ]
   },
   "list building": {
@@ -3609,6 +3709,68 @@
      "quote": "His example filter: job title CEO, industry recruiting",
      "where": "Building the list in Instantly, line 89",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Their private lead database is a development build, not in production yet, and the version on screen shows example data, mostly zeros [13:17]",
+     "quote": "Lead database is a development build, not in production yet.",
+     "where": "Plans in progress (his), line 26",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "His team built a custom Google Maps scraper for local business leads, with a front end the whole team can use [07:04, 07:31]",
+     "quote": "Custom scraper for local business leads.",
+     "where": "Tool 1: Google Maps scraper, line 78",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His team scrapes Google Maps zip code by zip code, not by city or state, so every query returns results. He puts the number of US zip codes at over 32,000, unsure [07:31]",
+     "quote": "scrape zip code by zip code, not by city",
+     "where": "Tool 1: Google Maps scraper, line 81",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Their private lead database holds nearly 50 million leads [12:37]",
+     "quote": "Nearly 50 million leads.",
+     "where": "Tool 6: private lead database, line 128",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Their private lead database stores every lead ever pulled for a client unless an NDA forbids it [12:37]",
+     "quote": "Stores every lead ever pulled for a client",
+     "where": "Tool 6: private lead database, line 129",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Most of the time his team buys no new data and fetches only people new to the market [13:06]",
+     "quote": "only people new to the market are fetched",
+     "where": "Tool 6: private lead database, line 130",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "With auto refill, his clients never run out of leads [13:41]",
+     "quote": "Clients never run out of leads.",
+     "where": "Tool 6: private lead database, line 138",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -3732,6 +3894,15 @@
       "reason": "Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source.",
       "quote": "this halves the TAM; at a rough 50% provider fill, half of good-fit contacts are cut",
       "where": "Call out: high fill rates as a warning, line 140"
+     },
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "step-before",
+      "from": "list building",
+      "to": "data enrichment",
+      "reason": "After the Maps scrape, AI enrichment searches for contacts at each company.",
+      "quote": "AI enrichment then searches public sources for contacts",
+      "where": "Tool 1: Google Maps scraper, line 83"
      }
     ],
     "campaign monitoring": [
@@ -3766,6 +3937,17 @@
       "quote": "for lead lists and bulk account research",
       "where": "Tool stack, line 135"
      }
+    ],
+    "buying signals": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "Ad library scrapes target companies running ads, which he treats as warmer leads.",
+      "quote": "so they are warmer leads",
+      "where": "Tool 3: ad library scrapers, line 107"
+     }
     ]
    },
    "sources": [
@@ -3778,7 +3960,8 @@
     "DtiKujg-gfc",
     "F1U-YNM3zoA",
     "h8u840Wm-BI",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "Vo9VUnzYqpw"
    ]
   },
   "market segmentation": {
@@ -3956,6 +4139,15 @@
      "quote": "more specific leads to more replies",
      "where": "Pillar 2: micro-targeted value campaigns, line 84",
      "source": "h8u840Wm-BI"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "A second AI layer segments scraped companies further, for example multi-location medical practice or 20 years in business, with a confidence score for each finding. Its purpose is to narrow to the ideal customer before any outreach [07:48, 08:04]",
+     "quote": "A second AI layer segments further",
+     "where": "Tool 1: Google Maps scraper, line 84",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -4021,6 +4213,15 @@
       "reason": "Provider fill rates differ by region or industry segment.",
       "quote": "split coverage by segment, such as region or industry, because provider fill rates differ across them",
       "where": "Contacting: coverage, line 111"
+     },
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "step-before",
+      "from": "data enrichment",
+      "to": "market segmentation",
+      "reason": "After enrichment, a second AI layer segments the companies further.",
+      "quote": "A second AI layer segments further",
+      "where": "Tool 1: Google Maps scraper, line 84"
      }
     ],
     "cold email results": [
@@ -4052,7 +4253,8 @@
     "Wnwr4UOdpjQ",
     "F1U-YNM3zoA",
     "EWSGECVxbCc",
-    "h8u840Wm-BI"
+    "h8u840Wm-BI",
+    "Vo9VUnzYqpw"
    ]
   },
   "ai assistants in outbound": {
@@ -5495,6 +5697,76 @@
      "quote": "promising a running setup within minutes",
      "where": "Side topics, line 151",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Ralph loops had reached Claude Code a week or two before they built the system [02:28]",
+     "quote": "Ralph loops had reached Claude Code",
+     "where": "Build tools and spend, line 47",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Their lead tools were vibe coded in Cursor or Claude Code, with most credit to James [07:04]",
+     "quote": "vibe coded in Cursor or Claude Code",
+     "where": "Build tools and spend, line 49",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He could not vibe code Outfound today [05:15]",
+     "quote": "He could not vibe code Outfound today.",
+     "where": "Stack, line 68",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "prediction",
+     "interest": "unknown",
+     "text": "He expects an AI model could build what Outfound does within a year or two [05:15]",
+     "quote": "a model could build what Outfound does within a year",
+     "where": "Stack, line 71",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "James built the Google Maps scraper in Cursor in three or four hours [07:31]",
+     "quote": "Built by James in Cursor in three or four hours.",
+     "where": "Tool 1: Google Maps scraper, line 80",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "example",
+     "interest": "unknown",
+     "text": "His executive assistant uses Claude Code to process CSVs faster [14:26]",
+     "quote": "His executive assistant uses it to process CSVs faster.",
+     "where": "Building your own (his advice), line 143",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Ask Claude Code how to integrate a tool, for example get the LeadMagic API and walk through setup step by step [15:28, 15:57]",
+     "quote": "Ask Claude Code how to integrate a tool",
+     "where": "Building your own (his advice), line 150",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "He would not release his vibe-coded apps publicly because he does not yet understand their security, so they stay internal [15:57]",
+     "quote": "does not yet understand their security",
+     "where": "Building your own (his advice), line 154",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -5757,6 +6029,17 @@
       "quote": null,
       "where": null
      }
+    ],
+    "build versus buy": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "build versus buy",
+      "reason": "Claude Code is what the team used to build its own lead system instead of buying one.",
+      "quote": "built with Claude Code",
+      "where": "How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4"
+     }
     ]
    },
    "sources": [
@@ -5772,7 +6055,8 @@
     "DtiKujg-gfc",
     "EWSGECVxbCc",
     "dWLu_pxswo8",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "Vo9VUnzYqpw"
    ]
   },
   "pain research": {
@@ -6378,6 +6662,42 @@
      "quote": "he sees much better results from a strong offer and strong copy, not AI written, sent to a relevant audience",
      "where": "AI agents sending email, line 111",
      "source": "EWSGECVxbCc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His goal is to know which copy elements to use for a given role and industry, such as a director of marketing at a paper manufacturer [11:11, 11:40]",
+     "quote": "which copy elements to use for a given role",
+     "where": "Plans in progress (his), line 28",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Their copy analysis matches every email template to a schema covering subject line, question or curiosity statement, AI personalisation, hook type, call to action, body message category, social proof category and the client's ideal customer [11:40]",
+     "quote": "Copy analysis matches every email template to a schema.",
+     "where": "Tool 4: executive summary, line 114",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The executive summary generates copy recommendations from the schema [11:40]",
+     "quote": "It generates recommendations from the schema.",
+     "where": "Tool 4: executive summary, line 116",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The executive summary borrows what works for other ideal customers that could suit a client [12:08]",
+     "quote": "Borrows what works for other ideal customers",
+     "where": "Tool 4: executive summary, line 118",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -6589,6 +6909,28 @@
       "quote": "inbox filters on the receiving side are AI too and learn which copy is irrelevant or overly personalised",
       "where": "AI agents sending email, line 110"
      }
+    ],
+    "ideal customer profile": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "shapes",
+      "from": "ideal customer profile",
+      "to": "cold email copy",
+      "reason": "The goal is to know which copy elements to use for a given role and industry.",
+      "quote": "which copy elements to use for a given role",
+      "where": "Plans in progress (his), line 28"
+     }
+    ],
+    "campaign monitoring": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "shapes",
+      "from": "campaign monitoring",
+      "to": "cold email copy",
+      "reason": "The daily executive summary analyses templates and generates copy recommendations.",
+      "quote": "It generates recommendations from the schema.",
+      "where": "Tool 4: executive summary, line 116"
+     }
     ]
    },
    "sources": [
@@ -6599,7 +6941,8 @@
     "ko1iHUuk3vA",
     "N_HAfuyMlpM",
     "9ZgJyU9OCx0",
-    "EWSGECVxbCc"
+    "EWSGECVxbCc",
+    "Vo9VUnzYqpw"
    ]
   },
   "offer creation": {
@@ -7402,6 +7745,69 @@
      "quote": "the description sells Deepline for building GTM systems",
      "where": "Side topics, line 149",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Outfound",
+     "text": "He is considering putting these lead system features into Outfound if it launches to the public [14:10]",
+     "quote": "putting these features into Outfound if it launches",
+     "where": "Plans in progress (his), line 27",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "Outfound",
+     "text": "Outfound is being built with their developer stimuli, his co-founder on it [05:15]",
+     "quote": "being built with their developer stimuli",
+     "where": "Stack, line 69",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Outfound",
+     "text": "Outfound will include a lead database for all users [05:15]",
+     "quote": "Outfound will include a lead database for all users.",
+     "where": "Stack, line 70",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "He offers a free intro call to have his agency run your cold email system, via the salesautomation.systems link in the description [06:39, 16:26]",
+     "quote": "free intro call to have his agency run",
+     "where": "Side topics, line 158",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "coldemailinfrastructure.com",
+     "text": "His coldemailinfrastructure.com offers infrastructure setup, linked in the description but not said in the video [description]",
+     "quote": "coldemailinfrastructure.com for infrastructure setup",
+     "where": "Side topics, line 159",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Outfound",
+     "text": "He co-founded Outfound, with a waitlist link in the description [05:15, 14:10]",
+     "quote": "Outfound, which he co-founded; waitlist link in the description",
+     "where": "Side topics, line 160",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "product",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "His agency's accelerator plan clients pay $100k a month to send 5 million emails, launched within one to three weeks of signing [15:11]",
+     "quote": "clients pay $100k a month to send 5 million emails",
+     "where": "Side topics, line 161",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {},
@@ -7421,7 +7827,8 @@
     "EWSGECVxbCc",
     "h8u840Wm-BI",
     "dWLu_pxswo8",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "Vo9VUnzYqpw"
    ]
   },
   "personalization": {
@@ -7901,6 +8308,15 @@
      "quote": "testing and evaluation costs are falling toward zero",
      "where": "Why it changes now, line 135",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His team plans to have the system create campaigns automatically from the report data [12:08]",
+     "quote": "create campaigns automatically from the report data",
+     "where": "Plans in progress (his), line 25",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -7952,7 +8368,8 @@
    "sources": [
     "RLHzU2_Xl5g",
     "DtiKujg-gfc",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "Vo9VUnzYqpw"
    ]
   },
   "speaker background": {
@@ -8433,6 +8850,24 @@
      "quote": "links a skill for the signal audit",
      "where": "Side topics, line 150",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "unknown",
+     "interest": "unknown",
+     "text": "Neither Taylor Haren nor James, his right-hand man, can write code [00:00]",
+     "quote": "Neither he nor James, his right-hand man, can write code",
+     "where": "Position, line 12",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "The video is an unscripted look behind the curtain because authenticity is one of his core principles [01:02]",
+     "quote": "because authenticity is one of his core principles",
+     "where": "Position, line 19",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {},
@@ -8449,7 +8884,8 @@
     "EWSGECVxbCc",
     "h8u840Wm-BI",
     "dWLu_pxswo8",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "Vo9VUnzYqpw"
    ]
   },
   "data enrichment": {
@@ -8686,6 +9122,94 @@
      "quote": "internet data is now effectively free and easy to access",
      "where": "Why it changes now, line 133",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "After a Maps scrape, AI enrichment searches public sources for contacts at each company [07:48]",
+     "quote": "AI enrichment then searches public sources for contacts",
+     "where": "Tool 1: Google Maps scraper, line 83",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Their AI lead finder was later added to the regular process, not only Maps scrapes, and can find anyone online [08:35]",
+     "quote": "it can find anyone online",
+     "where": "Tool 2: AI lead finder, line 91",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "When AI Ark has no match for a company, their AI search finds the contacts [08:35]",
+     "quote": "When AI Ark has no match for a company",
+     "where": "Tool 2: AI lead finder, line 93",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "With no valid email for a person, their AI lead finder looks for their other emails, personal or from another job. Senior people often partner or consult at several companies, so they are contacted at the other address about the company that fits [09:01, 09:12]",
+     "quote": "looks for their other emails, personal or from another job",
+     "where": "Tool 2: AI lead finder, line 95",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "The AI lead finder runs for every company where the first extraction returned data [09:12]",
+     "quote": "Runs for every company where the first extraction returned data.",
+     "where": "Tool 2: AI lead finder, line 97",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "The AI lead finder outputs a LinkedIn profile, confidence level and reasoning on fit for each lead [09:12]",
+     "quote": "LinkedIn profile, confidence level and reasoning on fit",
+     "where": "Tool 2: AI lead finder, line 98",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Each LinkedIn URL goes through their usual waterfall to get the email [09:41]",
+     "quote": "goes through their usual waterfall to get the email",
+     "where": "Tool 2: AI lead finder, line 99",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Apollo or LinkedIn yield about 30% of a list validated, while their system reaches over 95% of target contacts with a valid email [09:41]",
+     "quote": "reaches over 95% of target contacts with a valid email",
+     "where": "Tool 2: AI lead finder, line 100",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Their lead database tracks where each lead came from so vendors can be compared in real time on which has the most valid data for each ideal customer. For example, LeadMagic might lead on cybersecurity contacts while Wiza does better on ecommerce [13:06, 13:17, 13:41]",
+     "quote": "Compares which vendor has the most valid data",
+     "where": "Tool 6: private lead database, line 131",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Vendor comparison lets his team tune the enrichment waterfall per client and industry [13:41]",
+     "quote": "tune the waterfall per client and industry",
+     "where": "Tool 6: private lead database, line 135",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -8756,6 +9280,15 @@
       "reason": "Filtering by provider phone and email fill cuts half of good-fit contacts from what reps source.",
       "quote": "this halves the TAM; at a rough 50% provider fill, half of good-fit contacts are cut",
       "where": "Call out: high fill rates as a warning, line 140"
+     },
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "step-before",
+      "from": "list building",
+      "to": "data enrichment",
+      "reason": "After the Maps scrape, AI enrichment searches for contacts at each company.",
+      "quote": "AI enrichment then searches public sources for contacts",
+      "where": "Tool 1: Google Maps scraper, line 83"
      }
     ],
     "outbound metrics": [
@@ -8789,6 +9322,15 @@
       "reason": "Provider fill rates differ by region or industry segment.",
       "quote": "split coverage by segment, such as region or industry, because provider fill rates differ across them",
       "where": "Contacting: coverage, line 111"
+     },
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "step-before",
+      "from": "data enrichment",
+      "to": "market segmentation",
+      "reason": "After enrichment, a second AI layer segments the companies further.",
+      "quote": "A second AI layer segments further",
+      "where": "Tool 1: Google Maps scraper, line 84"
      }
     ],
     "gtm engineering": [
@@ -8801,6 +9343,17 @@
       "quote": "Enriching data at scale, such as emails and phone numbers",
       "where": "Skill stack, line 72"
      }
+    ],
+    "ideal customer profile": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "shapes",
+      "from": "ideal customer profile",
+      "to": "data enrichment",
+      "reason": "The lead database compares which vendor has the most valid data for each ideal customer.",
+      "quote": "Compares which vendor has the most valid data",
+      "where": "Tool 6: private lead database, line 131"
+     }
     ]
    },
    "sources": [
@@ -8811,7 +9364,8 @@
     "F1U-YNM3zoA",
     "h8u840Wm-BI",
     "dWLu_pxswo8",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "Vo9VUnzYqpw"
    ]
   },
   "account research": {
@@ -9080,6 +9634,24 @@
      "quote": "at a previous company, a rep met activity benchmarks but sourced and worked 70 contacts at one large bank",
      "where": "Call out: depth against spread, line 56",
      "source": "F1U-YNM3zoA"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His team targets three leads per company from the Maps scrape [08:04]",
+     "quote": "Target: three leads per company.",
+     "where": "Tool 1: Google Maps scraper, line 87",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Their AI lead finder always tries to find three more contacts per company [09:01]",
+     "quote": "always tries to find three more contacts per company",
+     "where": "Tool 2: AI lead finder, line 94",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -9110,7 +9682,8 @@
     "ko1iHUuk3vA",
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
-    "F1U-YNM3zoA"
+    "F1U-YNM3zoA",
+    "Vo9VUnzYqpw"
    ]
   },
   "cold email workload": {
@@ -10418,6 +10991,89 @@
      "quote": "rules, examples, constraints, evaluations and review gates",
      "where": "Why it changes now, line 144",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Their own lead system processes 272,000 leads per second, given as 1 million in five seconds, though that figure works out to under 4 seconds per million, so the five seconds is rounded up [00:00, 00:29, 06:09]",
+     "quote": "272,000 leads per second, given as 1 million",
+     "where": "Position, line 15",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "His team is moving lead data from Postgres to Convex, the planned replacement for Postgres in their stack, for better real-time handling [04:52]",
+     "quote": "Moving lead data from Postgres to Convex",
+     "where": "Plans in progress (his), line 22",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "GitHub is their cloud store for code, kept organised and backed up [02:58]",
+     "quote": "Cloud store for code, kept organised and backed up",
+     "where": "Stack, line 55",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Railway runs the workers that process their code and leads [02:58, 03:24]",
+     "quote": "Runs workers that process the code and leads",
+     "where": "Stack, line 56",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Postgres on Railway holds every lead, validation result and enrichment [04:23, 04:52]",
+     "quote": "Holds every lead, validation result and enrichment",
+     "where": "Stack, line 57",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Vercel hosts their dashboards and visual interfaces and syncs with GitHub so new code can be previewed [05:40]",
+     "quote": "Hosts dashboards and visual interfaces",
+     "where": "Stack, line 59",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "WorkOS provides login protection on their internal tools [15:57]",
+     "quote": "Login protection on the internal tools",
+     "where": "Stack, line 60",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Workers are like little robots processing leads around the clock, and about 50 workers run at the same time in their lead system [03:54]",
+     "quote": "like little robots processing leads around the clock",
+     "where": "Stack, line 62",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "An older n8n instance on Railway processed about 12 million items an hour [03:24, 03:54]",
+     "quote": "processed about 12 million items an hour",
+     "where": "Stack, line 66",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Convex is not for everything, and Outfound will use a custom Postgres database [04:52, 05:15]",
+     "quote": "Outfound will use a custom Postgres database.",
+     "where": "Stack, line 67",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -10456,7 +11112,8 @@
    "sources": [
     "xcmKswWJSY0",
     "dWLu_pxswo8",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "Vo9VUnzYqpw"
    ]
   },
   "account scoring": {
@@ -10847,6 +11504,32 @@
      "quote": "disprove what you believed, not build a statistically",
      "where": "Signal audit, line 121",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "His team built scrapers for the Google and LinkedIn ad libraries that find every company running ads in the last 30 or 60 days, or any window set, and can filter by how many ads a company runs [10:11]",
+     "quote": "Built for the Google and LinkedIn ad libraries.",
+     "where": "Tool 3: ad library scrapers, line 104",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Advertisers are trying to grow and likely have budget set aside for winning clients, so they are warmer leads [10:38]",
+     "quote": "likely have budget set aside for winning clients",
+     "where": "Tool 3: ad library scrapers, line 107",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Nobody else has ad library scraping at his team's scale [10:38]",
+     "quote": "nobody else has this at their scale",
+     "where": "Tool 3: ad library scrapers, line 108",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -10898,13 +11581,25 @@
       "quote": "what disqualifies, which signals count",
       "where": "Problem: logic spread across tools, line 51"
      }
+    ],
+    "list building": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "shapes",
+      "from": "buying signals",
+      "to": "list building",
+      "reason": "Ad library scrapes target companies running ads, which he treats as warmer leads.",
+      "quote": "so they are warmer leads",
+      "where": "Tool 3: ad library scrapers, line 107"
+     }
     ]
    },
    "sources": [
     "xcmKswWJSY0",
     "9ZgJyU9OCx0",
     "DtiKujg-gfc",
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "Vo9VUnzYqpw"
    ]
   },
   "sales intelligence platforms": {
@@ -10958,6 +11653,14 @@
      "quote": "Claim: using only one of the five areas below leaves most of the subscription's value unused.",
      "where": "Position, line 19",
      "source": "9ZgJyU9OCx0"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "AI Ark, a favourite vendor found recently, has replaced Apollo for his team [08:35]",
+     "quote": "has replaced Apollo for them",
+     "where": "Tool 2: AI lead finder, line 92",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -10975,7 +11678,8 @@
    },
    "sources": [
     "9ZgJyU9OCx0",
-    "dWLu_pxswo8"
+    "dWLu_pxswo8",
+    "Vo9VUnzYqpw"
    ]
   },
   "cold calling": {
@@ -11589,6 +12293,50 @@
      "quote": "If too few emails sent by 12 noon, refill the campaign with leads automatically",
      "where": "Eric: use case 1, daily campaign monitoring, line 128",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His team will soon turn the AI executive summary into weekly client reports [12:08]",
+     "quote": "Turning the executive summary into weekly client reports soon.",
+     "where": "Plans in progress (his), line 24",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Their dashboards show what is happening across campaigns [05:40]",
+     "quote": "Dashboards show what is happening across campaigns.",
+     "where": "Stack, line 72",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Fast lead processing lets a failing campaign switch to new lists almost at once [06:09]",
+     "quote": "lets a failing campaign switch to new lists almost at once",
+     "where": "Stack, line 73",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "An AI reviews all campaigns and sends Taylor Haren and James a daily executive summary covering average rates, email-to-lead ratios and meetings per campaign, using the last week's sends plus each client's history. The summary shown is a snapshot of 15 randomly picked clients [10:38, 11:07, 11:11, 12:08]",
+     "quote": "sends him and James a daily report",
+     "where": "Tool 4: executive summary, line 111",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "Friday Analytics tracks everything and sends a report every Friday, hence the name [12:37]",
+     "quote": "sends a report every Friday, hence the name",
+     "where": "Tool 5: Friday Analytics, line 125",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -11635,10 +12383,22 @@
       "quote": "it pulls the Smartlead API daily for all domain analytics and replies and kills domains under 7 percent",
       "where": "Eric: use case 1, daily campaign monitoring, line 138"
      }
+    ],
+    "cold email copy": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "shapes",
+      "from": "campaign monitoring",
+      "to": "cold email copy",
+      "reason": "The daily executive summary analyses templates and generates copy recommendations.",
+      "quote": "It generates recommendations from the schema.",
+      "where": "Tool 4: executive summary, line 116"
+     }
     ]
    },
    "sources": [
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "Vo9VUnzYqpw"
    ]
   },
   "evaluating ai tools": {
@@ -11783,11 +12543,55 @@
      "quote": "her team will work on making the subscriptions simpler",
      "where": "Eric: spend, line 234",
      "source": "DtiKujg-gfc"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "The running cost of their own lead system is $19.66 a month. Their Railway lead processor cost shows $20.12 on screen, which he says was $19.12 earlier, and their Railway bill stays very low [00:29, 03:24, 05:40]",
+     "quote": "Running cost claim: $19.66 a month.",
+     "where": "Position, line 16",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Cursor was their first build tool, costing about $3,000 in a month and $450 a day with two users [02:13, 02:28]",
+     "quote": "$450 a day with two users",
+     "where": "Build tools and spend, line 44",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Claude Code replaced Cursor as better and cheaper, at $200 a month per seat, now their biggest cost. He bought Claude Code licences for the whole team and dropped Cursor [02:28, 05:40, 14:26]",
+     "quote": "$200 a month per seat; their biggest cost",
+     "where": "Build tools and spend, line 45",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Three qualified leads cost a fifth of a penny, also given as 0.002 cents, figures that differ by 100 times [08:04, 08:28]",
+     "quote": "a fifth of a penny for three qualified leads",
+     "where": "Tool 1: Google Maps scraper, line 88",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He calls Claude Code licences the best money his team spends [14:26]",
+     "quote": "He calls it the best money they spend.",
+     "where": "Building your own (his advice), line 144",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {},
    "sources": [
-    "DtiKujg-gfc"
+    "DtiKujg-gfc",
+    "Vo9VUnzYqpw"
    ]
   },
   "ai and jobs": {
@@ -14027,6 +14831,15 @@
      "quote": "named HIPAA-compliant customers as a best fit",
      "where": "Signal audit, line 122",
      "source": "dvSdi86fa9A"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Clients are sometimes confused when a reply comes from someone outside the ideal customer, because the person's other job is the fit [09:41, 10:11]",
+     "quote": "Clients are sometimes confused when a reply comes",
+     "where": "Tool 2: AI lead finder, line 101",
+     "source": "Vo9VUnzYqpw"
     }
    ],
    "related": {
@@ -14040,10 +14853,229 @@
       "quote": "what disqualifies, which signals count",
       "where": "Problem: logic spread across tools, line 51"
      }
+    ],
+    "data enrichment": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "shapes",
+      "from": "ideal customer profile",
+      "to": "data enrichment",
+      "reason": "The lead database compares which vendor has the most valid data for each ideal customer.",
+      "quote": "Compares which vendor has the most valid data",
+      "where": "Tool 6: private lead database, line 131"
+     }
+    ],
+    "cold email copy": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "shapes",
+      "from": "ideal customer profile",
+      "to": "cold email copy",
+      "reason": "The goal is to know which copy elements to use for a given role and industry.",
+      "quote": "which copy elements to use for a given role",
+      "where": "Plans in progress (his), line 28"
+     }
     ]
    },
    "sources": [
-    "dvSdi86fa9A"
+    "dvSdi86fa9A",
+    "Vo9VUnzYqpw"
+   ]
+  },
+  "build versus buy": {
+   "name": "Build versus buy",
+   "aliases": [
+    "building your own tools",
+    "in-house tools",
+    "replacing Clay"
+   ],
+   "items": [
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "Last week his team ran 5 million leads through their own system, built with Claude Code [00:00]",
+     "quote": "ran 5 million leads through their own system",
+     "where": "Position, line 11",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "James learned Claude Code only three weeks before building the lead system, and built the whole core lead system in a week while new to all the tools [00:00, 02:28]",
+     "quote": "James built the whole core system in a week",
+     "where": "Build tools and spend, line 48",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His team is about to remove Clay from their stack entirely [00:00]",
+     "quote": "about to remove Clay from their stack entirely",
+     "where": "Position, line 14",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "At one point his team was Clay's largest user, at 17.3 million hits a week [00:29]",
+     "quote": "they were Clay's largest user, at 17.3 million hits",
+     "where": "Position, line 17",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "He still likes Clay and says everyone should use it, but it could not keep up with their scale. One client, Fyxer AI, alone needed 9 million leads a month at peak [00:29, 01:25]",
+     "quote": "it could not keep up with their scale",
+     "where": "Position, line 18",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "tool",
+     "interest": "unknown",
+     "text": "Clay limits tables to 50,000 rows and workspaces to 12.5 million rows, and deleted Clay tables take a few days to clear [01:25]",
+     "quote": "50,000 rows per table and 12.5 million rows per workspace",
+     "where": "Why they built their own, line 32",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "At millions of leads, Clay meant clicking run thousands of times and waiting days. In Clay, 1 million leads takes 27 hours at best, and errors force reruns [01:55, 06:09]",
+     "quote": "clicking run thousands of times and waiting days",
+     "where": "Why they built their own, line 34",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "Clay began testing charges per custom HTTP row and custom columns, so his team moved before it hurt [01:55, 02:13]",
+     "quote": "testing charges per custom HTTP row and custom columns",
+     "where": "Why they built their own, line 35",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A tool built for one team is faster because it only needs tuning for that team and can be fixed when it breaks [04:23]",
+     "quote": "a tool built for one team only needs tuning",
+     "where": "Why they built their own, line 37",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "explanation",
+     "interest": "unknown",
+     "text": "A 1% error rate at Clay affects hundreds of thousands of users, so Clay and an in-house tool are built for different needs [04:23]",
+     "quote": "A 1% error rate at Clay affects hundreds of thousands",
+     "where": "Why they built their own, line 38",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "Building your own lead tools needs no developer skills, he says, giving himself as proof, though it can still be a lot [14:10, 14:26]",
+     "quote": "No developer skills needed; he gives himself as proof",
+     "where": "Building your own (his advice), line 141",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "When building your own tools, start with one pain point, not everything at once, and pick the task that slows you down most as the first thing to build [14:45]",
+     "quote": "Start with one pain point, not everything at once.",
+     "where": "Building your own (his advice), line 145",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "method",
+     "interest": "unknown",
+     "text": "His team's first build tackled processing speed and rate limits [14:45, 15:28]",
+     "quote": "Their first: processing speed and rate limits.",
+     "where": "Building your own (his advice), line 147",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "result",
+     "interest": "unknown",
+     "text": "High-volume lead prep used to take a month and now takes a few days [14:45, 15:11]",
+     "quote": "High-volume lead prep used to take a month",
+     "where": "Building your own (his advice), line 148",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "After solving one problem with your own tool, move to the next [15:28]",
+     "quote": "After solving one problem, move to the next.",
+     "where": "Building your own (his advice), line 149",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "unknown",
+     "text": "To build your own tools, ask good questions and be willing to learn [15:57]",
+     "quote": "Ask good questions and be willing to learn.",
+     "where": "Building your own (his advice), line 151",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "Building your own still takes time and the tools are imperfect, but effort up front buys time back through automation [15:28]",
+     "quote": "effort up front buys time back through automation",
+     "where": "Building your own (his advice), line 152",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "opinion",
+     "interest": "unknown",
+     "text": "What matters when building with AI is knowing the goal, not understanding the code [15:57]",
+     "quote": "What matters is knowing the goal, not understanding the code.",
+     "where": "Building your own (his advice), line 153",
+     "source": "Vo9VUnzYqpw"
+    },
+    {
+     "type": "claim",
+     "kind": "advice",
+     "interest": "Taylor Haren's cold email agency",
+     "text": "There are two paths: build your own lead system one piece at a time, or hire his agency [16:26]",
+     "quote": "one piece at a time, or hire them",
+     "where": "Building your own (his advice), line 155",
+     "source": "Vo9VUnzYqpw"
+    }
+   ],
+   "related": {
+    "ai assistants in outbound": [
+     {
+      "source": "Vo9VUnzYqpw",
+      "type": "tool-for",
+      "from": "ai assistants in outbound",
+      "to": "build versus buy",
+      "reason": "Claude Code is what the team used to build its own lead system instead of buying one.",
+      "quote": "built with Claude Code",
+      "where": "How I Get Unlimited Leads Using Claude Code (For Cold Email) (condensed), line 4"
+     }
+    ]
+   },
+   "sources": [
+    "Vo9VUnzYqpw"
    ]
   }
  }
